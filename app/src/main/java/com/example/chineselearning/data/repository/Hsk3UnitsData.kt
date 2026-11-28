@@ -899,6 +899,105 @@ val hsk3Units: List<UnitCourse> by lazy {
                     exercisesPart2 = bab39Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 40: Kehidupan Sekolah, Kelas & Perlengkapan Akademik (菁菁校园、班级学业与文具课业)
+        UnitCourse(
+            id = "unit_40",
+            unitNumber = 40,
+            title = "Kehidupan Sekolah & Akademik",
+            subtitle = "Jenjang kelas, SMP, buku pelajaran, alat tulis, PR, matematika, dan nilai prestasi",
+            bannerTitle = "Kehidupan Sekolah",
+            emoji = "🏫",
+            level = "Level 40 (HSK 3)",
+            story = stories.getOrElse(39) { stories.first() },
+            nodes = listOf(
+                PathNode("u40_n1", "Jenjang & Kelas", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u40_l1"),
+                PathNode("u40_n2", "Kepala Sekolah & Buku", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u40_l2"),
+                PathNode("u40_n3", "Catatan & Pensil", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u40_l3"),
+                PathNode("u40_n4", "Papan Tulis & PR", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u40_l4"),
+                PathNode("u40_n5", "Matematika & Nilai", Color(0xFFFFC107), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u40_l5"),
+                PathNode("u40_n6", "Kuis Cerita Bab 40", Color(0xFFFFC107), NodeIconType.BOOK, isCompleted = false, lessonId = "u40_l1"),
+                PathNode("u40_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u40_l1"),
+                PathNode("u40_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u40_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u40_l1",
+                    title = "Jenjang Kelas, Institusi Sekolah & Kampus",
+                    subtitle = "Kosakata 班级, 年级, 初中, dan 校园",
+                    grammarNote = "Penyebutan tingkatan sekolah dan rombel: 班级 (bānjí - rombongan kelas), 年级 (niánjí - tingkat tahun: 二年级), 初中 (chūzhōng - SMP), 校园 (xiàoyuán - lingkungan kampus/sekolah).",
+                    newWords = listOf(
+                        Word("w40_1", "班级", "bānjí", "Rombongan belajar / kelas", "Sekolah", "班级共有四十名学生。", "Bānjí gòngyǒu sìshí míng xuésheng.", "Kelas memiliki empat puluh murid."),
+                        Word("w40_2", "年级", "niánjí", "Tingkat kelas", "Sekolah", "读初中二年级。", "Dú chūzhōng èr niánjí.", "Bersekolah di kelas dua SMP."),
+                        Word("w40_3", "初中", "chūzhōng", "SMP", "Pendidikan", "初中科目增多了。", "Chūzhōng kēmù zēngduō le.", "Mata pelajaran SMP bertambah."),
+                        Word("w40_4", "校园", "xiàoyuán", "Lingkungan sekolah", "Sekolah", "秋天校园树叶飘落。", "Qiūtiān xiàoyuán shùyè piāoluò.", "Musim gugur dedaunan sekolah berguguran.")
+                    ),
+                    exercises = bab40Stage1Part1Exercises,
+                    exercisesPart1 = bab40Stage1Part1Exercises,
+                    exercisesPart2 = bab40Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u40_l2",
+                    title = "Bahan Ajar & Periode Semester",
+                    subtitle = "Kosakata 校长, 课本, 课文, dan 学期",
+                    grammarNote = "Struktur akademis dan bahan ajar: 校长 (xiàozhǎng - kepala sekolah/rektor), 课本 (kèběn - buku teks pelajaran), 课文 (kèwén - bacaan teks materi), 学期 (xuéqī - masa semester).",
+                    newWords = listOf(
+                        Word("w40_5", "校长", "xiàozhǎng", "Kepala sekolah", "Profesi", "校长发表开学讲话。", "Xiàozhǎng fābiǎo kāixué jiǎnghuà.", "Kepala sekolah berpidato pembukaan."),
+                        Word("w40_6", "课本", "kèběn", "Buku pelajaran", "Buku", "打开语文课本。", "Dǎkāi yǔwén kèběn.", "Buka buku pelajaran bahasa."),
+                        Word("w40_7", "课文", "kèwén", "Teks bacaan", "Materi", "课文讲述友谊故事。", "Kèwén jiǎngshù yǒuyì gùshi.", "Teks pelajaran menceritakan persahabatan."),
+                        Word("w40_8", "学期", "xuéqī", "Semester", "Waktu", "新学期制定计划。", "Xīn xuéqī zhìdìng jìhuà.", "Semester baru membuat rencana.")
+                    ),
+                    exercises = bab40Stage2Part1Exercises,
+                    exercisesPart1 = bab40Stage2Part1Exercises,
+                    exercisesPart2 = bab40Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u40_l3",
+                    title = "Alat Tulis, Catatan & Kamus Referensi",
+                    subtitle = "Kosakata 纸, 笔记, 笔记本, dan 铅笔",
+                    grammarNote = "Perlengkapan tulis mencatat: 纸 (zhǐ - kertas: 一张纸), 笔记 (bǐjì - catatan kuliah/kelas), 笔记本 (bǐjìběn - buku catatan/notes), 铅笔 (qiānbǐ - pensil tulis).",
+                    newWords = listOf(
+                        Word("w40_9", "纸", "zhǐ", "Kertas", "Alat Tulis", "桌上放着一张白纸。", "Zhuō shang fàng zhe yì zhāng báizhǐ.", "Di atas meja ada selembar kertas putih."),
+                        Word("w40_10", "笔记", "bǐjì", "Catatan ringkas", "Belajar", "课堂笔记非常工整。", "Kètáng bǐjì fēicháng gōngzhěng.", "Catatan kelas sangat rapi."),
+                        Word("w40_11", "笔记本", "bǐjìběn", "Buku catatan", "Alat Tulis", "在笔记本上记想法。", "Zài bǐjìběn shang jì xiǎngfǎ.", "Mencatat ide di buku catatan."),
+                        Word("w40_12", "铅笔", "qiānbǐ", "Pensil", "Alat Tulis", "考试用2B铅笔。", "Kǎoshì yòng 2B qiānbǐ.", "Ujian memakai pensil 2B.")
+                    ),
+                    exercises = bab40Stage3Part1Exercises,
+                    exercisesPart1 = bab40Stage3Part1Exercises,
+                    exercisesPart2 = bab40Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u40_l4",
+                    title = "Papan Tulis, Tugas Rumah & Mengulang Materi",
+                    subtitle = "Kosakata 字典, 黑板, 作业, dan 复习",
+                    grammarNote = "Aktivitas belajar dan papan kelas: 字典 (zìdiǎn - kamus karakter Hanzi: 查字典), 黑板 (hēibǎn - papan tulis hitam), 作业 (zuòyè - pekerjaan rumah: 写作业), 复习 (fùxí - mengulang materi).",
+                    newWords = listOf(
+                        Word("w40_13", "字典", "zìdiǎn", "Kamus karakter", "Referensi", "查字典认识生字。", "Chá zìdiǎn rènshi shēngzì.", "Memeriksa kamus mengenal huruf baru."),
+                        Word("w40_14", "黑板", "hēibǎn", "Papan tulis", "Kelas", "在黑板上写下重点。", "Zài hēibǎn shang xiě xià zhòngdiǎn.", "Menuliskan poin penting di papan tulis."),
+                        Word("w40_15", "作业", "zuòyè", "Tugas PR", "Belajar", "认真完成当天作业。", "Rènzhēn wánchéng dāngtiān zuòyè.", "Tekun menyelesaikan tugas PR hari itu."),
+                        Word("w40_16", "复习", "fùxí", "Mengulang pelajaran", "Belajar", "考前复习巩固记忆。", "Kǎo qián fùxí gǒnggù jìyì.", "Sebelum ujian mengulang menguatkan ingatan.")
+                    ),
+                    exercises = bab40Stage4Part1Exercises,
+                    exercisesPart1 = bab40Stage4Part1Exercises,
+                    exercisesPart2 = bab40Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u40_l5",
+                    title = "Matematika, Nilai Prestasi, Jam Pulang & Evaluasi Bab 40",
+                    subtitle = "Kosakata 难题, 数学, 成绩, dan 放学",
+                    grammarNote = "Capaian akademik & evaluasi: 难题 (nántí - soal problem rumit), 数学 (shùxué - ilmu matematika), 成绩 (chéngjì - nilai prestasi akademik: 取得好成绩), 放学 (fàngxué - usai jam pelajaran sekolah).",
+                    newWords = listOf(
+                        Word("w40_17", "难题", "nántí", "Soal sulit", "Akademik", "数学难题终于解决。", "Shùxué nántí zhōngyú jiějué.", "Soal sulit matematika akhirnya terpecahkan."),
+                        Word("w40_18", "数学", "shùxué", "Matematika", "Pelajaran", "数学考试拿满分。", "Shùxué kǎoshì ná mǎnfēn.", "Ujian matematika meraih nilai sempurna."),
+                        Word("w40_19", "成绩", "chéngjì", "Nilai prestasi", "Evaluasi", "取得优秀的成绩。", "Qǔdé yōuxiù de chéngjì.", "Meraih prestasi nilai yang unggul."),
+                        Word("w40_20", "放学", "fàngxué", "Pulang sekolah", "Aktivitas", "放学后广播响音乐。", "Fàngxué hòu guǎngbō xiǎng yīnyuè.", "Setelah pulang sekolah radio berbunyi musik.")
+                    ),
+                    exercises = bab40Stage5Part1Exercises,
+                    exercisesPart1 = bab40Stage5Part1Exercises,
+                    exercisesPart2 = bab40Stage5Part2Exercises
+                )
+            )
         )
     )
 }
