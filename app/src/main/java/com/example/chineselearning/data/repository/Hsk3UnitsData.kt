@@ -1889,6 +1889,105 @@ val hsk3Units: List<UnitCourse> by lazy {
                     exercisesPart2 = bab49Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 50: Waktu, Urutan Kronologis, Kalender & Sejarah (时序流转、岁月刻度与历史印记)
+        UnitCourse(
+            id = "unit_50",
+            unitNumber = 50,
+            title = "Waktu Kronologis & Sejarah",
+            subtitle = "Sebelum, sesudah, kemudian, masa lalu, baru-baru ini, sejarah, tahun baru, akhir pekan, kuartal jam, dan akhirnya",
+            bannerTitle = "Waktu & Sejarah",
+            emoji = "⏳",
+            level = "Level 50 (HSK 3)",
+            story = stories.getOrElse(49) { stories.first() },
+            nodes = listOf(
+                PathNode("u50_n1", "Sebelum & Sesudah", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u50_l1"),
+                PathNode("u50_n2", "Sejarah & Tahun Baru", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u50_l2"),
+                PathNode("u50_n3", "Kuartal Jam & Kemarin", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u50_l3"),
+                PathNode("u50_n4", "Lusa & Baru Saja", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u50_l4"),
+                PathNode("u50_n5", "Segera & Akhirnya", Color(0xFFFFC107), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u50_l5"),
+                PathNode("u50_n6", "Kuis Cerita Bab 50", Color(0xFFFFC107), NodeIconType.BOOK, isCompleted = false, lessonId = "u50_l1"),
+                PathNode("u50_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u50_l1"),
+                PathNode("u50_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u50_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u50_l1",
+                    title = "Rentang Masa Lampau, Masa Depan & Alur Kilas",
+                    subtitle = "Kosakata 以前, 以后, 后来, dan 过去",
+                    grammarNote = "Alur kronologis masa lalu & depan: 以前 (yǐqián - sebelum/dahulu), 以后 (yǐhòu - setelah/kelak), 后来 (hòulái - kemudian/belakangan), 过去 (guòqù - masa lalu/masa lampau).",
+                    newWords = listOf(
+                        Word("w50_1", "以前", "yǐqián", "Dahulu / sebelum", "Waktu", "留学以前没学过。", "Liúxué yǐqián méi xuéguo.", "Sebelum kuliah belum pernah belajar."),
+                        Word("w50_2", "以后", "yǐhòu", "Setelah / kelak", "Waktu", "毕业以后留城市。", "Bìyè yǐhòu liú chéngshì.", "Setelah tamat menetap di kota."),
+                        Word("w50_3", "后来", "hòulái", "Kemudian / belakangan", "Waktu", "后来慢慢习惯了。", "Hòulái mànmàn xíguàn le.", "Kemudian perlahan menjadi terbiasa."),
+                        Word("w50_4", "过去", "guòqù", "Masa lalu / lampau", "Waktu", "过去的宝贵经历。", "Guòqù de bǎoguì jīnglì.", "Pengalaman berharga masa lalu.")
+                    ),
+                    exercises = bab50Stage1Part1Exercises,
+                    exercisesPart1 = bab50Stage1Part1Exercises,
+                    exercisesPart2 = bab50Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u50_l2",
+                    title = "Kekinian, Catatan Sejarah & Liburan Kalender",
+                    subtitle = "Kosakata 最近, 历史, 新年, dan 周末",
+                    grammarNote = "Waktu sekarang, catatan peradaban & perayaan: 最近 (zuìjìn - baru-baru ini), 历史 (lìshǐ - sejarah peradaban), 新年 (xīnnián - tahun baru), 周末 (zhōumò - akhir pekan Sabtu-Minggu).",
+                    newWords = listOf(
+                        Word("w50_5", "最近", "zuìjìn", "Akhir-akhir ini", "Waktu", "最近忙于考试。", "Zuìjìn máng yú kǎoshì.", "Akhir-akhir ini sibuk ujian."),
+                        Word("w50_6", "历史", "lìshǐ", "Sejarah", "Bidang", "见证悠久历史。", "Jiànzhèng yōujiǔ lìshǐ.", "Menyaksikan sejarah panjang."),
+                        Word("w50_7", "新年", "xīnnián", "Tahun baru", "Acara", "祝大家新年快乐。", "Zhù dàjiā xīnnián kuàilè.", "Mengucapkan selamat tahun baru."),
+                        Word("w50_8", "周末", "zhōumò", "Akhir pekan", "Waktu", "周末去郊外散心。", "Zhōumò qù jiāowài sànxīn.", "Akhir pekan berlibur ke luar kota.")
+                    ),
+                    exercises = bab50Stage2Part1Exercises,
+                    exercisesPart1 = bab50Stage2Part1Exercises,
+                    exercisesPart2 = bab50Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u50_l3",
+                    title = "Kuartal Jam, Durasi Panjang & Urutan Dua Hari",
+                    subtitle = "Kosakata 刻, 半天, 前天, dan 前年",
+                    grammarNote = "Ketepatan menit & selisih multi-waktu: 刻 (kè - seperempat jam 15 menit), 半天 (bàntiān - setengah hari/lama sekali), 前天 (qiántiān - kemarin lusa), 前年 (qiánnián - dua tahun lalu).",
+                    newWords = listOf(
+                        Word("w50_9", "刻", "kè", "Seperempat jam", "Satuan", "现在七点一刻整。", "Xiànzài qī diǎn yí kè zhěng.", "Sekarang jam 7 lewat seperempat."),
+                        Word("w50_10", "半天", "bàntiān", "Setengah hari / lama", "Satuan", "车站等了大半天。", "Chēzhàn děng le dàbàntiān.", "Di stasiun menunggu setengah hari."),
+                        Word("w50_11", "前天", "qiántiān", "Kemarin lusa", "Waktu", "前天去书店买书。", "Qiántiān qù shūdiàn mǎi shū.", "Kemarin lusa beli buku."),
+                        Word("w50_12", "前年", "qiánnián", "Dua tahun lalu", "Waktu", "前年秋天去登山。", "Qiánnián qiūtiān qù dēngshān.", "Dua tahun lalu pergi mendaki.")
+                    ),
+                    exercises = bab50Stage3Part1Exercises,
+                    exercisesPart1 = bab50Stage3Part1Exercises,
+                    exercisesPart2 = bab50Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u50_l4",
+                    title = "Penanggalan Lusa, Masa Mendatang & Baru Saja",
+                    subtitle = "Kosakata 后天, 后年, 刚才, dan 刚",
+                    grammarNote = "Proyeksi masa depan & kebaruan seketika: 后天 (hòutiān - lusa), 后年 (hòunián - dua tahun mendatang), 刚才 (gāngcái - baru saja/tadi), 刚 (gāng - baru saja seketika: 刚到家).",
+                    newWords = listOf(
+                        Word("w50_13", "后天", "hòutiān", "Lusa mendatang", "Waktu", "后天举行培训。", "Hòutiān jǔxíng péixùn.", "Lusa mengadakan pelatihan."),
+                        Word("w50_14", "后年", "hòunián", "Dua tahun lagi", "Waktu", "后年夏天毕业。", "Hòunián xiàtiān bìyè.", "Dua tahun lagi lulus."),
+                        Word("w50_15", "刚才", "gāngcái", "Baru saja / tadi", "Waktu", "刚才桌上的信件。", "Gāngcái zhuōshang de xìnjiàn.", "Surat di atas meja tadi."),
+                        Word("w50_16", "刚", "gāng", "Baru saja", "Keterangan", "列车刚进站停稳。", "Lièchē gāng jìnzhàn tíngwěn.", "Kereta baru saja masuk stasiun.")
+                    ),
+                    exercises = bab50Stage4Part1Exercises,
+                    exercisesPart1 = bab50Stage4Part1Exercises,
+                    exercisesPart2 = bab50Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u50_l5",
+                    title = "Ketepatan Menit, Urgensi Segera & Evaluasi Bab 50",
+                    subtitle = "Kosakata 刚刚, 马上, 终于, dan 久",
+                    grammarNote = "Evaluasi menyeluruh rentang kronologi waktu: 刚刚 (gānggāng - baru saja terjadi), 马上 (mǎshàng - segera seketika), 终于 (zhōngyú - akhirnya tercapai), 久 (jiǔ - berdurasi lama bertahun-tahun).",
+                    newWords = listOf(
+                        Word("w50_17", "刚刚", "gānggāng", "Baru saja", "Keterangan", "刚刚播送完新闻。", "Gānggāng bōsòng wán xīnwén.", "Baru saja menyiarkan berita."),
+                        Word("w50_18", "马上", "mǎshàng", "Segera / sekejap", "Keterangan", "大巴马上就出发。", "Dàbā mǎshàng jiù chūfā.", "Bus segera akan berangkat."),
+                        Word("w50_19", "终于", "zhōngyú", "Akhirnya", "Keterangan", "终于攻克了难关。", "Zhōngyú gōngkè le nánguān.", "Akhirnya menaklukkan kesulitan."),
+                        Word("w50_20", "久", "jiǔ", "Lama durasi", "Sifat", "珍藏了相当久。", "Zhēncáng le xiāngdāng jiǔ.", "Disimpan dalam waktu lama.")
+                    ),
+                    exercises = bab50Stage5Part1Exercises,
+                    exercisesPart1 = bab50Stage5Part1Exercises,
+                    exercisesPart2 = bab50Stage5Part2Exercises
+                )
+            )
         )
     )
 }
