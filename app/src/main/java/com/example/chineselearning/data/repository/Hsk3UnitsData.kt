@@ -1691,6 +1691,105 @@ val hsk3Units: List<UnitCourse> by lazy {
                     exercisesPart2 = bab47Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 48: Fauna, Flora, Satwa Liar & Ekologi Alam (自然生灵、动植生趣与生态天地)
+        UnitCourse(
+            id = "unit_48",
+            unitNumber = 48,
+            title = "Satwa Liar & Ekologi Alam",
+            subtitle = "Satwa, kebun binatang, panda raksasa, memelihara, mekar bunga, matahari, bulan, dan bentang alam",
+            bannerTitle = "Satwa & Ekologi Alam",
+            emoji = "🐼",
+            level = "Level 48 (HSK 3)",
+            story = stories.getOrElse(47) { stories.first() },
+            nodes = listOf(
+                PathNode("u48_n1", "Satwa & Panda Raksasa", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u48_l1"),
+                PathNode("u48_n2", "Mekar Bunga & Mentari", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u48_l2"),
+                PathNode("u48_n3", "Gunung, Sungai & Laut", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u48_l3"),
+                PathNode("u48_n4", "Peta & Segala Penjuru", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u48_l4"),
+                PathNode("u48_n5", "Bumi & Alam Semesta", Color(0xFFFFC107), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u48_l5"),
+                PathNode("u48_n6", "Kuis Cerita Bab 48", Color(0xFFFFC107), NodeIconType.BOOK, isCompleted = false, lessonId = "u48_l1"),
+                PathNode("u48_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u48_l1"),
+                PathNode("u48_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u48_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u48_l1",
+                    title = "Dunia Satwa, Kebun Binatang & Ikon Panda",
+                    subtitle = "Kosakata 动物, 动物园, 大熊猫, dan 养",
+                    grammarNote = "Pelestarian satwa & pemeliharaan: 动物 (dòngwù - satwa/hewan), 动物园 (dòngwùyuán - kebun binatang), 大熊猫 (dàxióngmāo - panda raksasa), 养 (yǎng - memelihara/merawat binatang).",
+                    newWords = listOf(
+                        Word("w48_1", "动物", "dòngwù", "Hewan / satwa", "Fauna", "保护野生动物。", "Bǎohù yěshēng dòngwù.", "Melindungi satwa liar."),
+                        Word("w48_2", "动物园", "dòngwùyuán", "Kebun binatang", "Lokasi", "去动物园看熊猫。", "Qù dòngwùyuán kàn xióngmāo.", "Pergi ke kebun binatang melihat panda."),
+                        Word("w48_3", "大熊猫", "dàxióngmāo", "Panda raksasa", "Fauna", "可爱的大熊猫。", "Kě’ài de dàxióngmāo.", "Panda raksasa yang lucu."),
+                        Word("w48_4", "养", "yǎng", "Memelihara", "Aksi", "在家里养宠物。", "Zài jiā lǐ yǎng chǒngwù.", "Memelihara hewan di rumah.")
+                    ),
+                    exercises = bab48Stage1Part1Exercises,
+                    exercisesPart1 = bab48Stage1Part1Exercises,
+                    exercisesPart2 = bab48Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u48_l2",
+                    title = "Karakter Lucu, Mekar Bunga & Surya Mentari",
+                    subtitle = "Kosakata 可爱, 开花, 太阳, dan 月亮",
+                    grammarNote = "Karakter satwa, flora & benda langit: 可爱 (kě’ài - lucu menggemaskan), 开花 (kāihuā - mekar berbunga), 太阳 (tàiyáng - matahari surya), 月亮 (yuèliang - bulan rembulan).",
+                    newWords = listOf(
+                        Word("w48_5", "可爱", "kě’ài", "Lucu / menggemaskan", "Sifat", "样子特别可爱。", "Yàngzi tèbié kě’ài.", "Raut wajahnya sangat menggemaskan."),
+                        Word("w48_6", "开花", "kāihuā", "Berbunga / mekar", "Flora", "春天树木开花。", "Chūntiān shùmù kāihuā.", "Musim semi pepohonan berbunga."),
+                        Word("w48_7", "太阳", "tàiyáng", "Matahari / mentari", "Alam", "温暖的太阳照耀。", "Wēnnuǎn de tàiyáng zhàoyào.", "Matahari hangat menyinari."),
+                        Word("w48_8", "月亮", "yuèliang", "Bulan", "Alam", "夜空中明亮月亮。", "Yèkōng zhōng míngliàng yuèliang.", "Bulan terang di langit malam.")
+                    ),
+                    exercises = bab48Stage2Part1Exercises,
+                    exercisesPart1 = bab48Stage2Part1Exercises,
+                    exercisesPart2 = bab48Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u48_l3",
+                    title = "Lanskap Pegunungan, Aliran Sungai & Samudra",
+                    subtitle = "Kosakata 山, 河, 海, dan 地",
+                    grammarNote = "Bentang alam bumi dan hidrologi: 山 (shān - gunung/perbukitan), 河 (hé - sungai mengalir), 海 (hǎi - lautan samudra), 地 (dì - daratan tanah bumi).",
+                    newWords = listOf(
+                        Word("w48_9", "山", "shān", "Gunung / bukit", "Geografi", "远方巍峨高山。", "Yuǎnfāng wēi’é gāoshān.", "Gunung tinggi di kejauhan."),
+                        Word("w48_10", "河", "hé", "Sungai / kali", "Geografi", "清澈的小河流过。", "Qīngchè de xiǎohé liúguò.", "Sungai kecil jernih mengalir."),
+                        Word("w48_11", "海", "hǎi", "Laut / samudra", "Geografi", "一望无际的大海。", "Yíwàngwújì de dàhǎi.", "Lautan luas tanpa batas."),
+                        Word("w48_12", "地", "dì", "Tanah / daratan", "Geografi", "肥沃广阔的土地。", "Féiwò guǎngkuò de tǔdì.", "Tanah luas yang subur.")
+                    ),
+                    exercises = bab48Stage3Part1Exercises,
+                    exercisesPart1 = bab48Stage3Part1Exercises,
+                    exercisesPart2 = bab48Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u48_l4",
+                    title = "Peta Geografis, Persebaran Luas & Akhiran Nama",
+                    subtitle = "Kosakata 地图, 到处, 子, dan 带",
+                    grammarNote = "Navigasi geografis & morfem: 地图 (dìtú - peta perjalanan), 到处 (dàochù - merata di mana-mana), 子 (zi - sufiks nomina benda: 杯子/果子), 带 (dài - membawa serta/menuntun).",
+                    newWords = listOf(
+                        Word("w48_13", "地图", "dìtú", "Peta", "Alat", "查看交通地图。", "Chákàn jiāotōng dìtú.", "Memeriksa peta transportasi."),
+                        Word("w48_14", "到处", "dàochù", "Di mana-mana", "Arah", "到处弥漫着花香。", "Dàochù mímàn zhe huāxiāng.", "Di mana-mana semerbak wangi bunga."),
+                        Word("w48_15", "子", "zi", "Akhiran benda", "Morfem", "草地上拾松果子。", "Cǎodì shang shí sōngguǒzi.", "Memungut buah cemara di rumput."),
+                        Word("w48_16", "带", "dài", "Membawa / menuntun", "Aksi", "出门随身带伞。", "Chūmén suíshēn dài sǎn.", "Keluar rumah membawa serta payung.")
+                    ),
+                    exercises = bab48Stage4Part1Exercises,
+                    exercisesPart1 = bab48Stage4Part1Exercises,
+                    exercisesPart2 = bab48Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u48_l5",
+                    title = "Di Hadapan Mata, Asal Wilayah & Evaluasi Bab 48",
+                    subtitle = "Kosakata 面前, 来自, 常用, dan 以下",
+                    grammarNote = "Evaluasi paripurna ekologi alam: 面前 (miànqián - di hadapan pandangan mata), 来自 (láizì - berasal dari sumber/wilayah), 常用 (chángyòng - lazim digunakan sehari-hari), 以下 (yǐxià - di bawah batasan/kurang dari).",
+                    newWords = listOf(
+                        Word("w48_17", "面前", "miànqián", "Di hadapan / depan", "Arah", "在自然面前谦逊。", "Zài zìrán miànqián qiānxùn.", "Rendah hati di hadapan alam."),
+                        Word("w48_18", "来自", "láizì", "Berasal dari", "Aksi", "志愿者来自各地。", "Zhìyuànzhě láizì gèdì.", "Relawan berasal dari berbagai tempat."),
+                        Word("w48_19", "常用", "chángyòng", "Lazim digunakan", "Sifat", "学习常用核心汉字。", "Xuéxí chángyòng héxīn hànzì.", "Belajar hanzi inti yang lazim digunakan."),
+                        Word("w48_20", "以下", "yǐxià", "Di bawah / kurang dari", "Arah", "一米二以下儿童。", "Yì mǐ èr yǐxià értóng.", "Anak-anak di bawah 1,2 meter.")
+                    ),
+                    exercises = bab48Stage5Part1Exercises,
+                    exercisesPart1 = bab48Stage5Part1Exercises,
+                    exercisesPart2 = bab48Stage5Part2Exercises
+                )
+            )
         )
     )
 }
