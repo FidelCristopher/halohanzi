@@ -998,6 +998,105 @@ val hsk3Units: List<UnitCourse> by lazy {
                     exercisesPart2 = bab40Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 41: Kemahiran Berbahasa Mandarin & Studi Luar Negeri (汉语进阶、双向沟通与跨国研学)
+        UnitCourse(
+            id = "unit_41",
+            unitNumber = 41,
+            title = "Kemahiran Bahasa Mandarin",
+            subtitle = "Unit bahasa, kamus, kalimat, paragraf, dialog, pemahaman logika, dan bahasa asing",
+            bannerTitle = "Kemahiran Berbahasa",
+            emoji = "🗣️",
+            level = "Level 41 (HSK 3)",
+            story = stories.getOrElse(40) { stories.first() },
+            nodes = listOf(
+                PathNode("u41_n1", "Bahasa & Kalimat", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u41_l1"),
+                PathNode("u41_n2", "Paragraf & Dialog", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u41_l2"),
+                PathNode("u41_n3", "Jawaban & Daya Simak", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u41_l3"),
+                PathNode("u41_n4", "Paham & Kemahiran", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u41_l4"),
+                PathNode("u41_n5", "Latihan & Bahasa Asing", Color(0xFFFFC107), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u41_l5"),
+                PathNode("u41_n6", "Kuis Cerita Bab 41", Color(0xFFFFC107), NodeIconType.BOOK, isCompleted = false, lessonId = "u41_l1"),
+                PathNode("u41_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u41_l1"),
+                PathNode("u41_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u41_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u41_l1",
+                    title = "Unit Kebahasaan & Struktur Kalimat",
+                    subtitle = "Kosakata 语言, 词典, 句, dan 句子",
+                    grammarNote = "Unit bahasa & referensi leksikal: 语言 (yǔyán - bahasa komunikasi), 词典 (cídiǎn - kamus leksikon). Satuan ujaran & sintaksis: 句 (jù - penggolong kalimat: 一句话), 句子 (jùzi - kalimat utuh).",
+                    newWords = listOf(
+                        Word("w41_1", "语言", "yǔyán", "Bahasa", "Bahasa", "学习一门新语言。", "Xuéxí yì mén xīn yǔyán.", "Mempelajari bahasa baru."),
+                        Word("w41_2", "词典", "cídiǎn", "Kamus bahasa", "Referensi", "查现代汉英词典。", "Chá xiàndài Hàn-Yīng cídiǎn.", "Memeriksa kamus modern Mandarin-Inggris."),
+                        Word("w41_3", "句", "jù", "Kalimat (satuan)", "Satuan", "用这个新词造句。", "Yòng zhège xīn cí zàojù.", "Pakai kata baru ini membuat kalimat."),
+                        Word("w41_4", "句子", "jùzi", "Kalimat", "Tata Bahasa", "这个句子很工整。", "Zhège jùzi hěn gōngzhěng.", "Kalimat ini sangat rapi.")
+                    ),
+                    exercises = bab41Stage1Part1Exercises,
+                    exercisesPart1 = bab41Stage1Part1Exercises,
+                    exercisesPart2 = bab41Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u41_l2",
+                    title = "Paragraf, Halaman & Dialog Percakapan",
+                    subtitle = "Kosakata 段, 页, 对话, dan 讲",
+                    grammarNote = "Paragraf teks bacaan & dialog aktif: 段 (duàn - petikan/paragraf: 第一段), 页 (yè - lembar halaman: 第十页), 对话 (duìhuà - dialog percakapan), 讲 (jiǎng - menerangkan/bercerita: 讲故事).",
+                    newWords = listOf(
+                        Word("w41_5", "段", "duàn", "Paragraf / petikan", "Satuan", "朗读课文第三段。", "Lǎngdú kèwén dì sān duàn.", "Membaca nyaring paragraf tiga."),
+                        Word("w41_6", "页", "yè", "Halaman", "Satuan", "教材翻到第十页。", "Jiàocái fān dào dìshí yè.", "Buku pelajaran buka ke halaman sepuluh."),
+                        Word("w41_7", "对话", "duìhuà", "Dialog percakapan", "Komunikasi", "用流利中文对话。", "Yòng liúlì Zhōngwén duìhuà.", "Berdialog pakai bahasa Mandarin lancar."),
+                        Word("w41_8", "讲", "jiǎng", "Berbicara / jelaskan", "Aksi", "在黑板前讲课文。", "Zài hēibǎn qián jiǎng kèwén.", "Di depan kelas menjelaskan teks.")
+                    ),
+                    exercises = bab41Stage2Part1Exercises,
+                    exercisesPart1 = bab41Stage2Part1Exercises,
+                    exercisesPart2 = bab41Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u41_l3",
+                    title = "Respons, Penjelasan & Daya Simak",
+                    subtitle = "Kosakata 回答, 听说, 清楚, dan 懂得",
+                    grammarNote = "Interaksi tanya jawab & pemahaman makna: 回答 (huídá - menjawab pertanyaan), 听说 (tīngshuō - kabar mendengar bahwa), 清楚 (qīngchu - jelas/terang: 听清楚), 懂得 (dǒngde - memahami makna hakiki).",
+                    newWords = listOf(
+                        Word("w41_9", "回答", "huídá", "Menjawab", "Komunikasi", "自信地回答问题。", "Zìxìn de huídá wèntí.", "Menjawab soal dengan percaya diri."),
+                        Word("w41_10", "听说", "tīngshuō", "Kabarnya mendengar", "Komunikasi", "听说暑假有很多学生。", "Tīngshuō shǔjià yǒu hěnduō xuésheng.", "Dengar kabar liburan ada banyak murid."),
+                        Word("w41_11", "清楚", "qīngchu", "Jelas / terang", "Sifat", "声音非常清楚。", "Shēngyīn fēicháng qīngchu.", "Suara sangat jelas terdengar."),
+                        Word("w41_12", "懂得", "dǒngde", "Memahami makna", "Pikiran", "懂得友谊的可贵。", "Dǒngde yǒuyì de kěguì.", "Memahami betapa berharganya persahabatan.")
+                    ),
+                    exercises = bab41Stage3Part1Exercises,
+                    exercisesPart1 = bab41Stage3Part1Exercises,
+                    exercisesPart2 = bab41Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u41_l4",
+                    title = "Pemahaman Mendalam & Peningkatan Kemahiran",
+                    subtitle = "Kosakata 明白, 了解, 提高, dan 水平",
+                    grammarNote = "Proses kognitif & kenaikan kemahiran: 明白 (míngbai - mengerti logika berpikir), 了解 (liǎojiě - mengenal seluk-beluk), 提高 (tígāo - meningkatkan), 水平 (shuǐpíng - tingkat kemahiran standar).",
+                    newWords = listOf(
+                        Word("w41_13", "明白", "míngbai", "Paham / mengerti", "Pikiran", "彻底明白了道理。", "Chèdǐ míngbai le dàolǐ.", "Benar-benar paham alasannya."),
+                        Word("w41_14", "了解", "liǎojiě", "Mengenal baik", "Pikiran", "深入了解中国文化。", "Shēnrù liǎojiě Zhōngguó wénhuà.", "Mengenal mendalam budaya Tiongkok."),
+                        Word("w41_15", "提高", "tígāo", "Meningkatkan", "Kemajuan", "提高听力和口语。", "Tígāo tīnglì hé kǒuyǔ.", "Meningkatkan pendengaran dan percakapan."),
+                        Word("w41_16", "水平", "shuǐpíng", "Tingkat kemahiran", "Standar", "汉语水平大有长进。", "Hànyǔ shuǐpíng dàyǒu zhǎngjìn.", "Kemahiran bahasa Mandarin maju pesat.")
+                    ),
+                    exercises = bab41Stage4Part1Exercises,
+                    exercisesPart1 = bab41Stage4Part1Exercises,
+                    exercisesPart2 = bab41Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u41_l5",
+                    title = "Latihan Intensif, Riset Kamus & Evaluasi Bab 41",
+                    subtitle = "Kosakata 练, 练习, 查, dan 外语",
+                    grammarNote = "Metode latihan dan bahasa dunia: 练 (liàn - melatih fisik/keterampilan), 练习 (liànxí - lembar latihan tugas), 查 (chá - mencari data/arti kamus), 外语 (wàiyǔ - bahasa asing internasional).",
+                    newWords = listOf(
+                        Word("w41_17", "练", "liàn", "Melatih", "Aksi", "在公园里练太极。", "Zài gōngyuán lǐ liàn tàijí.", "Di taman melatih senam taiji."),
+                        Word("w41_18", "练习", "liànxí", "Berlatih / latihan", "Belajar", "做课后练习题。", "Zuò kèhòu liànxítí.", "Mengerjakan latihan setelah kelas."),
+                        Word("w41_19", "查", "chá", "Memeriksa / cari", "Aksi", "遇到生词上网查。", "Yùdào shēngcí shàngwǎng chá.", "Ketemu kata baru cari di internet."),
+                        Word("w41_20", "外语", "wàiyǔ", "Bahasa asing", "Bahasa", "掌握一门实用外语。", "Zhǎngwò yì mén shíyòng wàiyǔ.", "Menguasai bahasa asing praktis.")
+                    ),
+                    exercises = bab41Stage5Part1Exercises,
+                    exercisesPart1 = bab41Stage5Part1Exercises,
+                    exercisesPart2 = bab41Stage5Part2Exercises
+                )
+            )
         )
     )
 }
