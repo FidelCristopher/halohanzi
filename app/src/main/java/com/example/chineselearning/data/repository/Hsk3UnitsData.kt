@@ -1295,6 +1295,105 @@ val hsk3Units: List<UnitCourse> by lazy {
                     exercisesPart2 = bab43Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 44: Pasar & Swalayan, Belanja, Satuan Timbang & Pembayaran (商超采购、价格结算与品质消费)
+        UnitCourse(
+            id = "unit_44",
+            unitNumber = 44,
+            title = "Pasar, Belanja & Pembayaran",
+            subtitle = "Bank, kartu kredit, satuan timbang jin/kg, harga jiao/mao, buah segar, dan daging",
+            bannerTitle = "Pasar & Belanja",
+            emoji = "🛒",
+            level = "Level 44 (HSK 3)",
+            story = stories.getOrElse(43) { stories.first() },
+            nodes = listOf(
+                PathNode("u44_n1", "Bank & Kartu Pembayaran", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u44_l1"),
+                PathNode("u44_n2", "Satuan Timbang & Uang", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u44_l2"),
+                PathNode("u44_n3", "Kesegaran & Makanan Antar", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u44_l3"),
+                PathNode("u44_n4", "Pangan Pokok & Buah", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u44_l4"),
+                PathNode("u44_n5", "Ternak Daging & Pilihan", Color(0xFFFFC107), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u44_l5"),
+                PathNode("u44_n6", "Kuis Cerita Bab 44", Color(0xFFFFC107), NodeIconType.BOOK, isCompleted = false, lessonId = "u44_l1"),
+                PathNode("u44_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u44_l1"),
+                PathNode("u44_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u44_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u44_l1",
+                    title = "Lembaga Perbankan & Kartu Pembayaran",
+                    subtitle = "Kosakata 银行, 银行卡, 信用卡, dan 卡",
+                    grammarNote = "Transaksi keuangan & metode bayar: 银行 (yínháng - bank), 银行卡 (yínhángkǎ - kartu debit bank), 信用卡 (xìnyòngkǎ - kartu kredit), 卡 (kǎ - kartu akses/bayar).",
+                    newWords = listOf(
+                        Word("w44_1", "银行", "yínháng", "Bank", "Keuangan", "去银行换零钱。", "Qù yínháng huàn língqián.", "Pergi ke bank menukar receh."),
+                        Word("w44_2", "银行卡", "yínhángkǎ", "Kartu bank / debit", "Keuangan", "刷银行卡购物方便。", "Shuā yínhángkǎ gòuwù fāngbiàn.", "Gesek kartu bank belanja praktis."),
+                        Word("w44_3", "信用卡", "xìnyòngkǎ", "Kartu kredit", "Keuangan", "商场支持用信用卡。", "Shāngchǎng zhīchí yòng xìnyòngkǎ.", "Mall mendukung kartu kredit."),
+                        Word("w44_4", "卡", "kǎ", "Kartu", "Barang", "进出大门请刷卡。", "Jìnchū dàmén qǐng shuākǎ.", "Keluar masuk gerbang harap tap kartu.")
+                    ),
+                    exercises = bab44Stage1Part1Exercises,
+                    exercisesPart1 = bab44Stage1Part1Exercises,
+                    exercisesPart2 = bab44Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u44_l2",
+                    title = "Satuan Ukur Bobot & Nilai Nominal Uang",
+                    subtitle = "Kosakata 斤, 公斤, 角, dan 毛",
+                    grammarNote = "Metrik bobot & pecahan mata uang: 斤 (jīn - setengah kilogram/500g), 公斤 (gōngjīn - kilogram), 角 (jiǎo - sepersepuluh yuan ragam tulis), 毛 (máo - jiao ragam lisan).",
+                    newWords = listOf(
+                        Word("w44_5", "斤", "jīn", "Jin (500g)", "Satuan", "新鲜西红柿五块一斤。", "Xīnxiān xīhóngshì wǔ kuài yì jīn.", "Tomat segar lima yuan satu jin."),
+                        Word("w44_6", "公斤", "gōngjīn", "Kilogram (kg)", "Satuan", "水果大约有五公斤。", "Shuǐguǒ dàyuē yǒu wǔ gōngjīn.", "Buah kira-kira seberat lima kilogram."),
+                        Word("w44_7", "角", "jiǎo", "Jiao (formal)", "Satuan", "铅笔卖一块五角。", "Qiānbǐ mài yí kuài wǔ jiǎo.", "Pensil dijual satu yuan lima jiao."),
+                        Word("w44_8", "毛", "máo", "Mao (lisan)", "Satuan", "五毛钱可以找零。", "Wǔ máo qián kěyǐ zhǎolíng.", "Lima mao uang bisa dikembalikan.")
+                    ),
+                    exercises = bab44Stage2Part1Exercises,
+                    exercisesPart1 = bab44Stage2Part1Exercises,
+                    exercisesPart2 = bab44Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u44_l3",
+                    title = "Kategori Ragam, Kesegaran & Barang Lama",
+                    subtitle = "Kosakata 种, 新鲜, 旧, dan 外卖",
+                    grammarNote = "Kualitas komoditas & layanan pesan: 种 (zhǒng - macam/ragam varietas), 新鲜 (xīnxiān - segar bugar), 旧 (jiù - lama/usang bekas), 外卖 (wàimài - makanan pesan-antar delivery).",
+                    newWords = listOf(
+                        Word("w44_9", "种", "zhǒng", "Macam / jenis", "Satuan", "摆满各种各样水果。", "Bǎimǎn gèzhǒng gèyàng shuǐguǒ.", "Tertata berbagai macam buah."),
+                        Word("w44_10", "新鲜", "xīnxiān", "Segar", "Sifat", "刚摘的蔬菜很新鲜。", "Gāng zhāi de shūcài hěn xīnxiān.", "Sayur yang baru dipetik sangat segar."),
+                        Word("w44_11", "旧", "jiù", "Lama / bekas", "Sifat", "旧自行车很好骑。", "Jiù zìxíngchē hěn hǎoqí.", "Sepeda lama enak dikendarai."),
+                        Word("w44_12", "外卖", "wàimài", "Makanan antar", "Kuliner", "用手机点热外卖。", "Yòng shǒujī diǎn rè wàimài.", "Pakai ponsel pesan makanan antar hangat.")
+                    ),
+                    exercises = bab44Stage3Part1Exercises,
+                    exercisesPart1 = bab44Stage3Part1Exercises,
+                    exercisesPart2 = bab44Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u44_l4",
+                    title = "Rencana Pembelian, Pangan Pokok & Buah Segar",
+                    subtitle = "Kosakata 打算, 米, 西瓜, dan 香蕉",
+                    grammarNote = "Rencana belanja & produk agrikultur: 打算 (dǎsuàn - berencana/berniat belanja), 米 (mǐ - beras pangan pokok), 西瓜 (xīguā - buah semangka), 香蕉 (xiāngjiāo - buah pisang).",
+                    newWords = listOf(
+                        Word("w44_13", "打算", "dǎsuàn", "Berencana / niat", "Pikiran", "周末打算去超市。", "Zhōumò dǎsuàn qù chāoshì.", "Akhir pekan berencana ke supermarket."),
+                        Word("w44_14", "米", "mǐ", "Beras / nasi", "Kuliner", "南方人偏爱吃大米。", "Nánfāngrén piān'ài chī dàmǐ.", "Orang selatan lebih suka beras."),
+                        Word("w44_15", "西瓜", "xīguā", "Semangka", "Buah", "冰镇西瓜特别解渴。", "Bīngzhèn xīguā tèbié jiěkě.", "Semangka dingin sangat menyegarkan dahaga."),
+                        Word("w44_16", "香蕉", "xiāngjiāo", "Pisang", "Buah", "盘子里放着甜香蕉。", "Pánzi lǐ fàng zhe tián xiāngjiāo.", "Di piring ada buah pisang manis.")
+                    ),
+                    exercises = bab44Stage4Part1Exercises,
+                    exercisesPart1 = bab44Stage4Part1Exercises,
+                    exercisesPart2 = bab44Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u44_l5",
+                    title = "Ternak Daging, Seleksi Pilihan & Evaluasi Bab 44",
+                    subtitle = "Kosakata 羊, 鸡, 牛, dan 选",
+                    grammarNote = "Produk daging & tindakan memilih: 羊 (yáng - domba/kambing), 鸡 (jī - ayam unggas), 牛 (niú - sapi/lembu), 选 (xuǎn - memilih/menyeleksi barang terbaik: 挑选).",
+                    newWords = listOf(
+                        Word("w44_17", "羊", "yáng", "Kambing / domba", "Hewan", "草原上群羊吃草。", "Cǎoyuán shang qún yáng chī cǎo.", "Di padang rumput kawanan kambing makan rumput."),
+                        Word("w44_18", "鸡", "jī", "Ayam", "Hewan", "公鸡清晨啼鸣叫醒。", "Gōngjī qīngchén tímíng jiàoxǐng.", "Ayam jantan berkokok membangunkan."),
+                        Word("w44_19", "牛", "niú", "Sapi / lembu", "Hewan", "老黄牛在田里耕地。", "Lǎo huángniú zài tián lǐ gēngdì.", "Lembu membajak sawah di ladang."),
+                        Word("w44_20", "选", "xuǎn", "Memilih", "Aksi", "在水果摊前选苹果。", "Zài shuǐguǒtān qián xuǎn píngguǒ.", "Di depan kios buah memilih apel.")
+                    ),
+                    exercises = bab44Stage5Part1Exercises,
+                    exercisesPart1 = bab44Stage5Part1Exercises,
+                    exercisesPart2 = bab44Stage5Part2Exercises
+                )
+            )
         )
     )
 }
