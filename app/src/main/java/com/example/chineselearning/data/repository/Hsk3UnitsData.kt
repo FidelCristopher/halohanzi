@@ -206,6 +206,105 @@ val hsk3Units: List<UnitCourse> by lazy {
                     exercisesPart2 = bab32Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 33: Busana Sehari-hari, Aksesoris & Kebersihan Diri (日常服饰、穿戴穿搭与鞋帽雨具)
+        UnitCourse(
+            id = "unit_33",
+            unitNumber = 33,
+            title = "Busana & Kebersihan Diri",
+            subtitle = "Pakaian harian, mantel, celana, alas kaki, perlengkapan hujan, dan koper",
+            bannerTitle = "Busana & Kebersihan Diri",
+            emoji = "👕",
+            level = "Level 33 (HSK 3)",
+            story = stories.getOrElse(32) { stories.first() },
+            nodes = listOf(
+                PathNode("u33_n1", "Atasan & Mantel", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u33_l1"),
+                PathNode("u33_n2", "Rok & Celana Pendek", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u33_l2"),
+                PathNode("u33_n3", "Sepatu & Perawatan", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u33_l3"),
+                PathNode("u33_n4", "Jas Hujan & Warna", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u33_l4"),
+                PathNode("u33_n5", "Koper & Sanitasi", Color(0xFFFFC107), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u33_l5"),
+                PathNode("u33_n6", "Kuis Cerita Bab 33", Color(0xFFFFC107), NodeIconType.BOOK, isCompleted = false, lessonId = "u33_l1"),
+                PathNode("u33_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u33_l1"),
+                PathNode("u33_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u33_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u33_l1",
+                    title = "Atasan, Mantel & Panjang Pendek",
+                    subtitle = "Kosakata 衬衫, 大衣, 上衣, dan 短",
+                    grammarNote = "Busana bagian atas: 衬衫 (chènshān - kemeja), 大衣 (dàyī - mantel tebal), 上衣 (shàngyī - atasan). Satuan potong: 一件 (yí jiàn). Dimensi panjang-pendek benda: 短 (duǎn) vs 长 (cháng).",
+                    newWords = listOf(
+                        Word("w33_1", "衬衫", "chènshān", "Kemeja", "Pakaian", "他穿了一件白衬衫。", "Tā chuān le yí jiàn bái chènshān.", "Dia memakai sebuah kemeja putih."),
+                        Word("w33_2", "大衣", "dàyī", "Mantel / overcoat", "Pakaian", "冬天出门穿厚大衣。", "Dōngtiān chūmén chuān hòu dàyī.", "Musim dingin keluar rumah memakai mantel tebal."),
+                        Word("w33_3", "上衣", "shàngyī", "Baju atasan", "Pakaian", "他穿了蓝色上衣。", "Tā chuān le lánsè shàngyī.", "Dia memakai baju atasan biru."),
+                        Word("w33_4", "短", "duǎn", "Pendek (benda)", "Ukuran", "裤子显得有点儿短。", "Kùzi xiǎnde yǒudiǎnr duǎn.", "Celana tampak agak pendek.")
+                    ),
+                    exercises = bab33Stage1Part1Exercises,
+                    exercisesPart1 = bab33Stage1Part1Exercises,
+                    exercisesPart2 = bab33Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u33_l2",
+                    title = "Bawahan, Rok & Pilihan Busana",
+                    subtitle = "Kosakata 裙子, 短裤, 合适, dan 试",
+                    grammarNote = "Busana bagian bawah: 裙子 (qúnzi - rok), 短裤 (duǎnkù - celana pendek). Kecocokan dan mencoba: 合适 (héshì - pas/cocok), 试 (shì - mencoba: 试穿, 试一试).",
+                    newWords = listOf(
+                        Word("w33_5", "裙子", "qúnzi", "Rok", "Pakaian", "妹妹穿了红裙子。", "Mèimei chuān le hóng qúnzi.", "Adik perempuan memakai rok merah."),
+                        Word("w33_6", "短裤", "duǎnkù", "Celana pendek", "Pakaian", "夏天喜欢穿短裤。", "Xiàtiān xǐhuan chuān duǎnkù.", "Musim panas suka memakai celana pendek."),
+                        Word("w33_7", "合适", "héshì", "Pas / cocok", "Sifat", "这件衣服很合适。", "Zhè jiàn yīfu hěn héshì.", "Pakaian ini sangat pas."),
+                        Word("w33_8", "试", "shì", "Mencoba", "Tindakan", "试穿一下那双鞋。", "Shìchuān yíxià nà shuāng xié.", "Mencoba memakai sepasang sepatu itu sebentar.")
+                    ),
+                    exercises = bab33Stage2Part1Exercises,
+                    exercisesPart1 = bab33Stage2Part1Exercises,
+                    exercisesPart2 = bab33Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u33_l3",
+                    title = "Alas Kaki, Satuan Pasang & Perawatan",
+                    subtitle = "Kosakata 鞋, 双, 刷, dan 换",
+                    grammarNote = "Satuan barang berpasangan: 双 (shuāng - sepasang: 一双鞋). Perawatan dan pergantian: 刷 (shuā - menyikat sepatu/gigi), 换 (huàn - menukar/ganti pakaian).",
+                    newWords = listOf(
+                        Word("w33_9", "鞋", "xié", "Sepatu", "Pakaian", "运动鞋穿起来轻便。", "Yùndòngxié chuān qǐlái qīngbiàn.", "Sepatu olahraga dipakai sangat ringan."),
+                        Word("w33_10", "双", "shuāng", "Pasang", "Penggolong", "买了一双新鞋。", "Mǎi le yì shuāng xīn xié.", "Membeli sepasang sepatu baru."),
+                        Word("w33_11", "刷", "shuā", "Menyikat", "Tindakan", "在阳台刷运动鞋。", "Zài yángtái shuā yùndòng xié.", "Menyikat sepatu olahraga di balkon."),
+                        Word("w33_12", "换", "huàn", "Menukar / ganti", "Tindakan", "回家先去换衣服。", "Huíjiā xiān qù huàn yīfu.", "Pulang ke rumah berganti pakaian dulu.")
+                    ),
+                    exercises = bab33Stage3Part1Exercises,
+                    exercisesPart1 = bab33Stage3Part1Exercises,
+                    exercisesPart2 = bab33Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u33_l4",
+                    title = "Perlengkapan Hujan & Spektrum Warna",
+                    subtitle = "Kosakata 雨衣, 伞, 黄色, dan 蓝",
+                    grammarNote = "Perlindungan cuaca basah: 雨衣 (yǔyī - jas hujan), 伞 (sǎn - payung). Frasa spektrum warna: 黄色 (huángsè - kuning), 蓝 (lán - biru).",
+                    newWords = listOf(
+                        Word("w33_13", "雨衣", "yǔyī", "Jas hujan", "Cuaca", "下雨必须穿雨衣。", "Xiàyǔ bìxū chuān yǔyī.", "Hujan harus memakai jas hujan."),
+                        Word("w33_14", "伞", "sǎn", "Payung", "Cuaca", "出门记得带把伞。", "Chūmén jìde dài bǎ sǎn.", "Keluar rumah ingat membawa payung."),
+                        Word("w33_15", "黄色", "huángsè", "Warna kuning", "Warna", "树叶变成了黄色。", "Shùyè biàn chéng le huángsè.", "Dedaunan berubah warna menjadi kuning."),
+                        Word("w33_16", "蓝", "lán", "Warna biru", "Warna", "天空显得格外蓝。", "Tiānkōng xiǎnde géwài lán.", "Langit tampak sangat biru.")
+                    ),
+                    exercises = bab33Stage4Part1Exercises,
+                    exercisesPart1 = bab33Stage4Part1Exercises,
+                    exercisesPart2 = bab33Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u33_l5",
+                    title = "Barang Bawaan, Sanitasi & Evaluasi Bab 33",
+                    subtitle = "Kosakata 箱子, 行李, 牙刷, dan 洗澡",
+                    grammarNote = "Peralatan bepergian: 箱子 (xiāngzi - koper/kotak), 行李 (xíngli - bagasi barang). Kebersihan dan sanitasi diri: 牙刷 (yáshuā - sikat gigi), 洗澡 (xǐzǎo - mandi).",
+                    newWords = listOf(
+                        Word("w33_17", "箱子", "xiāngzi", "Koper / kotak", "Barang", "箱子里装厚衣服。", "Xiāngzi lǐ zhuāng hòu yīfu.", "Di dalam koper memuat pakaian tebal."),
+                        Word("w33_18", "行李", "xíngli", "Bagasi", "Barang", "我们在那里等行李。", "Wǒmen zài nàlǐ děng xíngli.", "Kita menunggu bagasi di sana."),
+                        Word("w33_19", "牙刷", "yáshuā", "Sikat gigi", "Sanitasi", "最好换把新牙刷。", "Zuìhǎo huàn bǎ xīn yáshuā.", "Sebaiknya ganti sikat gigi baru."),
+                        Word("w33_20", "洗澡", "xǐzǎo", "Mandi", "Tindakan", "出汗了先去洗澡。", "Chūhàn le xiān qù xǐzǎo.", "Berkeringat pergilah mandi dulu.")
+                    ),
+                    exercises = bab33Stage5Part1Exercises,
+                    exercisesPart1 = bab33Stage5Part1Exercises,
+                    exercisesPart2 = bab33Stage5Part2Exercises
+                )
+            )
         )
     )
 }
