@@ -18,7 +18,7 @@ val bab32Stage1Part1Exercises = listOf(
         correctAnswer = "pendek",
         audioToSpeak = "矮",
         pictureOptions = listOf(
-            PictureOption("u32_s1_p1_opt1", "pendek", "", R.drawable.art_child_boy, true),
+            PictureOption("u32_s1_p1_opt1", "pendek", "", R.drawable.art_body_height, true),
             PictureOption("u32_s1_p1_opt2", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u32_s1_p1_opt3", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u32_s1_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
@@ -259,7 +259,7 @@ val bab32Stage1Part2Exercises = listOf(
         correctAnswer = "tinggi badan",
         audioToSpeak = "身高",
         pictureOptions = listOf(
-            PictureOption("u32_s1_p2_opt7_1", "tinggi badan", "", R.drawable.art_person_guru, true),
+            PictureOption("u32_s1_p2_opt7_1", "tinggi badan", "", R.drawable.art_body_height, true),
             PictureOption("u32_s1_p2_opt7_2", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u32_s1_p2_opt7_3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u32_s1_p2_opt7_4", "rumah", "", R.drawable.art_fam_home, false)

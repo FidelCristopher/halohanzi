@@ -18,7 +18,7 @@ val bab31Stage4Part1Exercises = listOf(
         correctAnswer = "tetangga",
         audioToSpeak = "邻居",
         pictureOptions = listOf(
-            PictureOption("u31_s4_p1_opt1", "tetangga", "", R.drawable.ic_two_friends, true),
+            PictureOption("u31_s4_p1_opt1", "tetangga", "", R.drawable.art_rel_neighbor, true),
             PictureOption("u31_s4_p1_opt2", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u31_s4_p1_opt3", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u31_s4_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)

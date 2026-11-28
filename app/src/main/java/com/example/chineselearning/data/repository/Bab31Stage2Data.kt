@@ -18,8 +18,8 @@ val bab31Stage2Part1Exercises = listOf(
         correctAnswer = "bibi / tante",
         audioToSpeak = "阿姨",
         pictureOptions = listOf(
-            PictureOption("u31_s2_p1_opt1", "bibi / tante", "", R.drawable.ic_fam_mother, true),
-            PictureOption("u31_s2_p1_opt2", "paman", "", R.drawable.ic_fam_father, false),
+            PictureOption("u31_s2_p1_opt1", "bibi / tante", "", R.drawable.art_rel_aunt, true),
+            PictureOption("u31_s2_p1_opt2", "paman", "", R.drawable.art_rel_uncle, false),
             PictureOption("u31_s2_p1_opt3", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u31_s2_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
@@ -108,8 +108,8 @@ val bab31Stage2Part1Exercises = listOf(
         correctAnswer = "paman",
         audioToSpeak = "叔叔",
         pictureOptions = listOf(
-            PictureOption("u31_s2_p1_opt7_1", "paman", "", R.drawable.ic_fam_father, true),
-            PictureOption("u31_s2_p1_opt7_2", "bibi", "", R.drawable.ic_fam_mother, false),
+            PictureOption("u31_s2_p1_opt7_1", "paman", "", R.drawable.art_rel_uncle, true),
+            PictureOption("u31_s2_p1_opt7_2", "bibi", "", R.drawable.art_rel_aunt, false),
             PictureOption("u31_s2_p1_opt3", "murid", "", R.drawable.art_person_murid, false),
             PictureOption("u31_s2_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )

@@ -108,7 +108,7 @@ val bab31Stage5Part1Exercises = listOf(
         correctAnswer = "merawat / menjaga",
         audioToSpeak = "照顾",
         pictureOptions = listOf(
-            PictureOption("u31_s5_p1_opt7_1", "merawat / menjaga", "", R.drawable.ic_fam_mother, true),
+            PictureOption("u31_s5_p1_opt7_1", "merawat / menjaga", "", R.drawable.art_rel_care, true),
             PictureOption("u31_s5_p1_opt7_2", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u31_s5_p1_opt7_3", "murid", "", R.drawable.art_person_murid, false),
             PictureOption("u31_s5_p1_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
@@ -169,7 +169,7 @@ val bab31Stage5Part2Exercises = listOf(
         correctAnswer = "peduli / perhatian",
         audioToSpeak = "关心",
         pictureOptions = listOf(
-            PictureOption("u31_s5_p2_opt1", "peduli / perhatian", "", R.drawable.ic_fam_family_group, true),
+            PictureOption("u31_s5_p2_opt1", "peduli / perhatian", "", R.drawable.art_rel_care, true),
             PictureOption("u31_s5_p2_opt2", "anak laki-laki", "", R.drawable.art_child_boy, false),
             PictureOption("u31_s5_p2_opt3", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u31_s5_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)

@@ -18,9 +18,9 @@ val bab32Stage2Part1Exercises = listOf(
         correctAnswer = "rambut",
         audioToSpeak = "头发",
         pictureOptions = listOf(
-            PictureOption("u32_s2_p1_opt1", "rambut", "", R.drawable.art_child_girl, true),
-            PictureOption("u32_s2_p1_opt2", "wajah", "", R.drawable.art_child_boy, false),
-            PictureOption("u32_s2_p1_opt3", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u32_s2_p1_opt1", "rambut", "", R.drawable.art_body_hair, true),
+            PictureOption("u32_s2_p1_opt2", "wajah", "", R.drawable.art_body_face, false),
+            PictureOption("u32_s2_p1_opt3", "hidung", "", R.drawable.art_body_nose, false),
             PictureOption("u32_s2_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),
@@ -108,8 +108,8 @@ val bab32Stage2Part1Exercises = listOf(
         correctAnswer = "wajah / muka",
         audioToSpeak = "脸",
         pictureOptions = listOf(
-            PictureOption("u32_s2_p1_opt7_1", "wajah / muka", "", R.drawable.art_child_boy, true),
-            PictureOption("u32_s2_p1_opt7_2", "rambut", "", R.drawable.art_child_girl, false),
+            PictureOption("u32_s2_p1_opt7_1", "wajah / muka", "", R.drawable.art_body_face, true),
+            PictureOption("u32_s2_p1_opt7_2", "rambut", "", R.drawable.art_body_hair, false),
             PictureOption("u32_s2_p1_opt7_3", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u32_s2_p1_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
         )
@@ -169,9 +169,9 @@ val bab32Stage2Part2Exercises = listOf(
         correctAnswer = "telinga",
         audioToSpeak = "耳朵",
         pictureOptions = listOf(
-            PictureOption("u32_s2_p2_opt1", "telinga", "", R.drawable.ic_body_eye, true),
-            PictureOption("u32_s2_p2_opt2", "wajah", "", R.drawable.art_child_boy, false),
-            PictureOption("u32_s2_p2_opt3", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u32_s2_p2_opt1", "telinga", "", R.drawable.art_body_ear, true),
+            PictureOption("u32_s2_p2_opt2", "wajah", "", R.drawable.art_body_face, false),
+            PictureOption("u32_s2_p2_opt3", "hidung", "", R.drawable.art_body_nose, false),
             PictureOption("u32_s2_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),
@@ -259,9 +259,9 @@ val bab32Stage2Part2Exercises = listOf(
         correctAnswer = "mulut",
         audioToSpeak = "嘴",
         pictureOptions = listOf(
-            PictureOption("u32_s2_p2_opt7_1", "mulut", "", R.drawable.art_person_murid, true),
-            PictureOption("u32_s2_p2_opt7_2", "telinga", "", R.drawable.ic_body_eye, false),
-            PictureOption("u32_s2_p2_opt7_3", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u32_s2_p2_opt7_1", "mulut", "", R.drawable.art_body_mouth, true),
+            PictureOption("u32_s2_p2_opt7_2", "telinga", "", R.drawable.art_body_ear, false),
+            PictureOption("u32_s2_p2_opt7_3", "hidung", "", R.drawable.art_body_nose, false),
             PictureOption("u32_s2_p2_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),
