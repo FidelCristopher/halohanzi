@@ -503,6 +503,105 @@ val hsk3Units: List<UnitCourse> by lazy {
                     exercisesPart2 = bab35Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 36: Gedung, Lingkungan Perumahan & Fasilitas Publik (楼宇社区、建筑格局与安全门禁)
+        UnitCourse(
+            id = "unit_36",
+            unitNumber = 36,
+            title = "Gedung & Fasilitas Publik",
+            subtitle = "Kompleks perumahan, struktur gedung, tangga, lift, taman, dan keamanan lingkungan",
+            bannerTitle = "Gedung & Fasilitas Publik",
+            emoji = "🏢",
+            level = "Level 36 (HSK 3)",
+            story = stories.getOrElse(35) { stories.first() },
+            nodes = listOf(
+                PathNode("u36_n1", "Kompleks & Lift", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u36_l1"),
+                PathNode("u36_n2", "Lantai & Keamanan", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u36_l2"),
+                PathNode("u36_n3", "Lokasi & Taman", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u36_l3"),
+                PathNode("u36_n4", "Taman Kota & Pohon", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u36_l4"),
+                PathNode("u36_n5", "Solusi & Hati-hati", Color(0xFFFFC107), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u36_l5"),
+                PathNode("u36_n6", "Kuis Cerita Bab 36", Color(0xFFFFC107), NodeIconType.BOOK, isCompleted = false, lessonId = "u36_l1"),
+                PathNode("u36_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u36_l1"),
+                PathNode("u36_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u36_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u36_l1",
+                    title = "Kompleks Hunian & Fasilitas Vertikal",
+                    subtitle = "Kosakata 附近, 小区, 楼梯, dan 电梯",
+                    grammarNote = "Fasilitas gedung pemukiman: 附近 (fùjìn - di sekitar/dekat), 小区 (xiǎoqū - kompleks hunian). Sarana vertikal bertingkat: 楼梯 (lóutī - tangga), 电梯 (diàntī - lift/elevator).",
+                    newWords = listOf(
+                        Word("w36_1", "附近", "fùjìn", "Dekat / sekitar", "Lokasi", "我家附近有超市。", "Wǒ jiā fùjìn yǒu chāoshì.", "Di dekat rumah saya ada supermarket."),
+                        Word("w36_2", "小区", "xiǎoqū", "Kompleks perumahan", "Hunian", "小区环境非常好。", "Xiǎoqū huánjìng fēicháng hǎo.", "Lingkungan kompleks perumahan sangat baik."),
+                        Word("w36_3", "楼梯", "lóutī", "Tangga", "Fasilitas", "锻炼身体走楼梯。", "Duànliàn shēntǐ zǒu lóutī.", "Olahraga tubuh lewat tangga."),
+                        Word("w36_4", "电梯", "diàntī", "Lift / elevator", "Fasilitas", "在电梯旁边等候。", "Zài diàntī pángbiān děnghòu.", "Menunggu di samping lift.")
+                    ),
+                    exercises = bab36Stage1Part1Exercises,
+                    exercisesPart1 = bab36Stage1Part1Exercises,
+                    exercisesPart2 = bab36Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u36_l2",
+                    title = "Tingkat Lantai & Suasana Hunian",
+                    subtitle = "Kosakata 层, 安全, 安静, dan 环境",
+                    grammarNote = "Tingkat lantai bangunan: Angka + 层 (céng - lantai/tingkat). Suasana pemukiman: 安全 (ānquán - aman selamat), 安静 (ānjìng - tenang sunyi), 环境 (huánjìng - lingkungan hidup).",
+                    newWords = listOf(
+                        Word("w36_5", "层", "céng", "Lantai / tingkat", "Satuan", "办公室在第八层。", "Bàngōngshì zài dì bā céng.", "Kantor berada di lantai delapan."),
+                        Word("w36_6", "安全", "ānquán", "Aman / keselamatan", "Kondisi", "过马路注意安全。", "Guò mǎlù zhùyì ānquán.", "Menyeberang jalan perhatikan keselamatan."),
+                        Word("w36_7", "安静", "ānjìng", "Tenang / sunyi", "Kondisi", "图书馆里很安静。", "Túshūguǎn lǐ hěn ānjìng.", "Di dalam perpustakaan sangat tenang."),
+                        Word("w36_8", "环境", "huánjìng", "Lingkungan", "Hunian", "生活环境很优美。", "Shēnghuó huánjìng hěn yōuměi.", "Lingkungan hidup sangat asri.")
+                    ),
+                    exercises = bab36Stage2Part1Exercises,
+                    exercisesPart1 = bab36Stage2Part1Exercises,
+                    exercisesPart2 = bab36Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u36_l3",
+                    title = "Penunjuk Lokasi & Ruang Terbuka Hijau",
+                    subtitle = "Kosakata 地方, 地点, 园, dan 花园",
+                    grammarNote = "Penunjuk koordinat lokasi: 地方 (dìfang - tempat daerah), 地点 (dìdiǎn - titik lokasi temu). Ruang hijau tanaman: 园 (yuán - kebun/taman), 花园 (huāyuán - taman bunga).",
+                    newWords = listOf(
+                        Word("w36_9", "地方", "dìfang", "Tempat / lokasi", "Lokasi", "中国是美丽的地方。", "Zhōngguó shì měilì de dìfang.", "Tiongkok adalah tempat yang indah."),
+                        Word("w36_10", "地点", "dìdiǎn", "Titik lokasi", "Lokasi", "开会地点在会议室。", "Kāihuì dìdiǎn zài huìyìshì.", "Lokasi rapat di ruang rapat."),
+                        Word("w36_11", "园", "yuán", "Taman / kebun", "Tempat", "果园里的树开花。", "Guǒyuán lǐ de shù kāihuā.", "Pohon di kebun buah berbunga."),
+                        Word("w36_12", "花园", "huāyuán", "Taman bunga", "Tempat", "在楼下花园种花。", "Zài lóuxià huāyuán zhònghuā.", "Menanam bunga di taman bunga bawah lantai.")
+                    ),
+                    exercises = bab36Stage3Part1Exercises,
+                    exercisesPart1 = bab36Stage3Part1Exercises,
+                    exercisesPart2 = bab36Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u36_l4",
+                    title = "Taman Kota & Lanskap Pepohonan",
+                    subtitle = "Kosakata 公园, 草, 草地, dan 树",
+                    grammarNote = "Alam terbuka dan flora perkotaan: 公园 (gōngyuán - taman kota), 草 (cǎo - rumput), 草地 (cǎodì - padang rumput), 树 (shù - pohon rindang).",
+                    newWords = listOf(
+                        Word("w36_13", "公园", "gōngyuán", "Taman kota", "Tempat", "带孩子去公园玩。", "Dài háizi qù gōngyuán wán.", "Membawa anak ke taman kota bermain."),
+                        Word("w36_14", "草", "cǎo", "Rumput", "Alam", "春天绿草长出来。", "Chūntiān lǜ cǎo zhǎng chūlái.", "Musim semi rumput hijau tumbuh."),
+                        Word("w36_15", "草地", "cǎodì", "Padang rumput", "Alam", "在草地上奔跑。", "Zài cǎodì shang bēnpǎo.", "Berlari di atas padang rumput."),
+                        Word("w36_16", "树", "shù", "Pohon", "Alam", "马路两边种满树。", "Mǎlù liǎngbiān zhòng mǎn shù.", "Kedua sisi jalan ditanami pohon.")
+                    ),
+                    exercises = bab36Stage4Part1Exercises,
+                    exercisesPart1 = bab36Stage4Part1Exercises,
+                    exercisesPart2 = bab36Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u36_l5",
+                    title = "Urusan Administrasi, Kehati-hatian & Evaluasi Bab 36",
+                    subtitle = "Kosakata 办, 办法, 丢, dan 小心",
+                    grammarNote = "Penyelesaian urusan & ketelitian diri: 办 (bàn - mengurus urusan: 办卡), 办法 (bànfǎ - jalan keluar/solusi), 丢 (diū - hilang/kehilangan), 小心 (xiǎoxīn - cermat hati-hati: 小心翼翼).",
+                    newWords = listOf(
+                        Word("w36_17", "办", "bàn", "Mengurus", "Tindakan", "去银行办一张卡。", "Qù yínháng bàn yì zhāng kǎ.", "Pergi ke bank mengurus sebuah kartu."),
+                        Word("w36_18", "办法", "bànfǎ", "Cara / solusi", "Pikiran", "商量解决的办法。", "Shāngliang jiějué de bànfǎ.", "Mendiskusikan solusi pemecahan."),
+                        Word("w36_19", "丢", "diū", "Hilang / kehilangan", "Kejadian", "钱包不小心丢了。", "Qiánbāo bùxiǎoxīn diū le.", "Dompet tidak sengaja hilang."),
+                        Word("w36_20", "小心", "xiǎoxīn", "Hati-hati", "Sikap", "走路一定要小心。", "Zǒulù yídìng yào xiǎoxīn.", "Berjalan harus berhati-hati.")
+                    ),
+                    exercises = bab36Stage5Part1Exercises,
+                    exercisesPart1 = bab36Stage5Part1Exercises,
+                    exercisesPart2 = bab36Stage5Part2Exercises
+                )
+            )
         )
     )
 }
