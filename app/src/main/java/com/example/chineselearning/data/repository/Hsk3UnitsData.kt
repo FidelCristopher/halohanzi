@@ -1493,6 +1493,105 @@ val hsk3Units: List<UnitCourse> by lazy {
                     exercisesPart2 = bab45Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 46: Olahraga Atletik, Permainan Bola & Kompetisi (体育强身、竞技对抗与赛事风采)
+        UnitCourse(
+            id = "unit_46",
+            unitNumber = 46,
+            title = "Olahraga & Kompetisi Atletik",
+            subtitle = "Pertandingan, pekan olahraga, atlet, lapangan bola, tenis, bulu tangkis, dan ketahanan",
+            bannerTitle = "Olahraga & Kompetisi",
+            emoji = "🏆",
+            level = "Level 46 (HSK 3)",
+            story = stories.getOrElse(45) { stories.first() },
+            nodes = listOf(
+                PathNode("u46_n1", "Lomba & Lapangan Bola", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u46_l1"),
+                PathNode("u46_n2", "Tenis, Badminton & Tubuh", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u46_l2"),
+                PathNode("u46_n3", "GOR, Lompat & Daki", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u46_l3"),
+                PathNode("u46_n4", "Ikut, Gigih & Peluang", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u46_l4"),
+                PathNode("u46_n5", "Raih Prestasi & Kuda", Color(0xFFFFC107), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u46_l5"),
+                PathNode("u46_n6", "Kuis Cerita Bab 46", Color(0xFFFFC107), NodeIconType.BOOK, isCompleted = false, lessonId = "u46_l1"),
+                PathNode("u46_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u46_l1"),
+                PathNode("u46_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u46_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u46_l1",
+                    title = "Pesta Olahraga, Atlet & Lapangan Kompetisi",
+                    subtitle = "Kosakata 比赛, 运动会, 运动员, dan 球场",
+                    grammarNote = "Kompetisi & sarana atletik: 比赛 (bǐsài - pertandingan/lomba), 运动会 (yùndònghuì - pekan olahraga/sports day), 运动员 (yùndòngyuán - atlet/olahragawan), 球场 (qiúchǎng - lapangan bola/court).",
+                    newWords = listOf(
+                        Word("w46_1", "比赛", "bǐsài", "Pertandingan / lomba", "Olahraga", "展开激烈比赛。", "Zhǎnkāi jīliè bǐsài.", "Menggelar pertandingan sengit."),
+                        Word("w46_2", "运动会", "yùndònghuì", "Pekan olahraga", "Acara", "举办秋季运动会。", "Jǔbàn qiūjì yùndònghuì.", "Mengadakan pekan olahraga musim gugur."),
+                        Word("w46_3", "运动员", "yùndòngyuán", "Atlet / olahragawan", "Profesi", "优秀的长跑运动员。", "Yōuxiù de chángpǎo yùndòngyuán.", "Atlet lari jarak jauh yang hebat."),
+                        Word("w46_4", "球场", "qiúchǎng", "Lapangan bola / court", "Lokasi", "在足球场上踢球。", "Zài zúqiú chǎng shang tīqiú.", "Bermain bola di lapangan sepak bola.")
+                    ),
+                    exercises = bab46Stage1Part1Exercises,
+                    exercisesPart1 = bab46Stage1Part1Exercises,
+                    exercisesPart2 = bab46Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u46_l2",
+                    title = "Tenis, Bulu Tangkis & Olah Kebugaran Fisik",
+                    subtitle = "Kosakata 网球, 羽毛球, 锻炼, dan 体育",
+                    grammarNote = "Permainan raket & kebugaran jasmani: 网球 (wǎngqiú - tenis lapangan), 羽毛球 (yǔmáoqiú - bulu tangkis), 锻炼 (duànliàn - berolahraga menempa fisik), 体育 (tǐyù - olahraga jasmani).",
+                    newWords = listOf(
+                        Word("w46_5", "网球", "wǎngqiú", "Tenis lapangan", "Olahraga", "在球场打网球。", "Zài qiúchǎng dǎ wǎngqiú.", "Main tenis di lapangan."),
+                        Word("w46_6", "羽毛球", "yǔmáoqiú", "Bulu tangkis", "Olahraga", "买新羽毛球拍。", "Mǎi xīn yǔmáoqiú pāi.", "Membeli raket bulu tangkis baru."),
+                        Word("w46_7", "锻炼", "duànliàn", "Berolahraga / menempa", "Aksi", "每天早起锻炼身体。", "Měitiān zǎoqǐ duànliàn shēntǐ.", "Setiap hari bangun pagi berolahraga."),
+                        Word("w46_8", "体育", "tǐyù", "Olahraga jasmani", "Bidang", "重视开展体育活动。", "Zhòngshì kāizhǎn tǐyù huódòng.", "Mementingkan kegiatan jasmani.")
+                    ),
+                    exercises = bab46Stage2Part1Exercises,
+                    exercisesPart1 = bab46Stage2Part1Exercises,
+                    exercisesPart2 = bab46Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u46_l3",
+                    title = "Gedung Olahraga, Aksi Lompat & Pendakian",
+                    subtitle = "Kosakata 体育馆, 跳, 爬, dan 得分",
+                    grammarNote = "Sarana gedung, aksi fisik & skor: 体育馆 (tǐyùguǎn - gedung olahraga gymnasium), 跳 (tiào - melompat/meloncat), 爬 (pá - mendaki/merangkak), 得分 (défēn - meraih angka/skor).",
+                    newWords = listOf(
+                        Word("w46_9", "体育馆", "tǐyùguǎn", "Gedung olahraga", "Lokasi", "新建的大型体育馆。", "Xīnjiàn de dàxíng tǐyùguǎn.", "Gedung olahraga besar yang baru dibangun."),
+                        Word("w46_10", "跳", "tiào", "Melompat / meloncat", "Aksi", "小猫灵巧地跳起。", "Xiǎo māo língqiǎo de tiào qǐ.", "Kucing melompat dengan lincah."),
+                        Word("w46_11", "爬", "pá", "Mendaki / merangkak", "Aksi", "结伴去爬香山。", "Jiébàn qù pá Xiāngshān.", "Bersama pergi mendaki gunung Xiangshan."),
+                        Word("w46_12", "得分", "défēn", "Meraih skor poin", "Hasil", "三分远投顺利得分。", "Sānfēn yuǎntóu shùnlì défēn.", "Tembakan tiga angka berhasil meraih skor.")
+                    ),
+                    exercises = bab46Stage3Part1Exercises,
+                    exercisesPart1 = bab46Stage3Part1Exercises,
+                    exercisesPart2 = bab46Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u46_l4",
+                    title = "Partisipasi Laga, Kegigihan & Tambahan Kekuatan",
+                    subtitle = "Kosakata 参加, 坚持, 加, dan 机会",
+                    grammarNote = "Partisipasi aktif & semangat juang: 参加 (cānjiā - berpartisipasi/mengikuti), 坚持 (jiānchí - bertahan konsisten/gigih), 加 (jiā - menambah tenaga/meningkatkan kecepatan), 机会 (jīhuì - kesempatan/peluang berharga).",
+                    newWords = listOf(
+                        Word("w46_13", "参加", "cānjiā", "Mengikuti / berpartisipasi", "Aksi", "积极参加马拉松赛。", "Jījí cānjiā mǎlāsōng sài.", "Aktif mengikuti lomba maraton."),
+                        Word("w46_14", "坚持", "jiānchí", "Bertahan gigih", "Sikap", "坚持到底就能成功。", "Jiānchí dàodǐ jiù néng chénggōng.", "Bertahan sampai akhir pasti sukses."),
+                        Word("w46_15", "加", "jiā", "Menambah / tingkatkan", "Aksi", "加大速度向前跑。", "Jiā dà sùdù xiàng qián pǎo.", "Menambah kecepatan berlari ke depan."),
+                        Word("w46_16", "机会", "jīhuì", "Peluang / kesempatan", "Kondisi", "把握住难得的机会。", "Bǎwò zhù nándé de jīhuì.", "Meraih peluang yang berharga.")
+                    ),
+                    exercises = bab46Stage4Part1Exercises,
+                    exercisesPart1 = bab46Stage4Part1Exercises,
+                    exercisesPart2 = bab46Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u46_l5",
+                    title = "Pencapaian Prestasi, Tokoh Terkenal & Evaluasi Bab 46",
+                    subtitle = "Kosakata 得到, 得, 有名, dan 马",
+                    grammarNote = "Evaluasi kompetisi & raihan gemilang: 得到 (dédào - mendapatkan hasil/meraih penghargaan), 得 (dé - memperoleh skor/gelar: 得第一名), 有名 (yǒumíng - terkenal/masyhur), 马 (mǎ - kuda tangguh).",
+                    newWords = listOf(
+                        Word("w46_17", "得到", "dédào", "Mendapatkan / meraih", "Hasil", "终于得到冠军奖杯。", "Zhōngyú dédào guànjūn jiǎngbēi.", "Akhirnya mendapatkan piala juara."),
+                        Word("w46_18", "得", "dé", "Memperoleh", "Hasil", "比赛中得了一等奖。", "Bǐsài zhōng dé le yīděngjiǎng.", "Dalam pertandingan meraih juara pertama."),
+                        Word("w46_19", "有名", "yǒumíng", "Terkenal / masyhur", "Sifat", "在国际上非常有名。", "Zài guójì shang fēicháng yǒumíng.", "Sangat terkenal di kancah internasional."),
+                        Word("w46_20", "马", "mǎ", "Kuda", "Hewan", "骏马在草原奔跑。", "Jùn mǎ zài cǎoyuán bēnpǎo.", "Kuda gagah berlari di padang rumput.")
+                    ),
+                    exercises = bab46Stage5Part1Exercises,
+                    exercisesPart1 = bab46Stage5Part1Exercises,
+                    exercisesPart2 = bab46Stage5Part2Exercises
+                )
+            )
         )
     )
 }
