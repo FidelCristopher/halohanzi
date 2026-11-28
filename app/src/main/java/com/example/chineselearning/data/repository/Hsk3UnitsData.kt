@@ -404,6 +404,105 @@ val hsk3Units: List<UnitCourse> by lazy {
                     exercisesPart2 = bab34Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 35: Kehidupan Rumah Tangga, Perabotan & Perlengkapan Hunian (居家生活、日常家具与家用电器)
+        UnitCourse(
+            id = "unit_35",
+            unitNumber = 35,
+            title = "Rumah Tangga & Perabotan",
+            subtitle = "Ruang hunian, perabotan, barang elektronik, sanitasi, dan kebiasaan hidup",
+            bannerTitle = "Rumah Tangga & Perabotan",
+            emoji = "🛋️",
+            level = "Level 35 (HSK 3)",
+            story = stories.getOrElse(34) { stories.first() },
+            nodes = listOf(
+                PathNode("u35_n1", "Ruang Hunian & Kamar", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u35_l1"),
+                PathNode("u35_n2", "Furnitur & Pendingin", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u35_l2"),
+                PathNode("u35_n3", "Elektronik & Bersih", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u35_l3"),
+                PathNode("u35_n4", "Pindah & Menata", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u35_l4"),
+                PathNode("u35_n5", "Gaya Hidup & Evaluasi", Color(0xFFFFC107), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u35_l5"),
+                PathNode("u35_n6", "Kuis Cerita Bab 35", Color(0xFFFFC107), NodeIconType.BOOK, isCompleted = false, lessonId = "u35_l1"),
+                PathNode("u35_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u35_l1"),
+                PathNode("u35_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u35_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u35_l1",
+                    title = "Ruang Hunian & Tata Ruang Kamar",
+                    subtitle = "Kosakata 房子, 屋子, 卫生间, dan 室",
+                    grammarNote = "Ruang hunian dan kamar: 房子 (fángzi - rumah bangunan), 屋子 (wūzi - kamar ruangan), 卫生间 (wèishēngjiān - toilet/kamar mandi), 室 (shì - ruangan kamar: 卧室, 会议室).",
+                    newWords = listOf(
+                        Word("w35_1", "房子", "fángzi", "Rumah", "Hunian", "在学校附近租房子。", "Zài xuéxiào fùjìn zū fángzi.", "Menyewa rumah di dekat sekolah."),
+                        Word("w35_2", "屋子", "wūzi", "Kamar / ruangan", "Hunian", "屋子很温暖干净。", "Wūzi hěn wēnnuǎn gānjìng.", "Kamar sangat hangat dan bersih."),
+                        Word("w35_3", "卫生间", "wèishēngjiān", "Toilet", "Sanitasi", "卫生间准备了毛巾。", "Wèishēngjiān zhǔnbèi le máojīn.", "Toilet disiapkan handuk."),
+                        Word("w35_4", "室", "shì", "Ruangan / kamar", "Hunian", "房子包含两个卧室。", "Fángzi bāohán liǎng gè wòshì.", "Rumah berisi dua kamar tidur.")
+                    ),
+                    exercises = bab35Stage1Part1Exercises,
+                    exercisesPart1 = bab35Stage1Part1Exercises,
+                    exercisesPart2 = bab35Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u35_l2",
+                    title = "Furnitur Ruang Tamu & Sumber Listrik",
+                    subtitle = "Kosakata 沙发, 灯, 电, dan 空调",
+                    grammarNote = "Perabotan dan kelistrikan: 沙发 (shāfā - sofa), 灯 (dēng - lampu: 关灯, 开灯), 电 (diàn - listrik baterai), 空调 (kōngtiáo - pendingin AC).",
+                    newWords = listOf(
+                        Word("w35_5", "沙发", "shāfā", "Sofa", "Perabot", "坐在客厅沙发上看报纸。", "Zuò zài kètīng shāfā shang kàn bàozhǐ.", "Duduk di sofa ruang tamu membaca koran."),
+                        Word("w35_6", "灯", "dēng", "Lampu", "Elektronik", "睡觉前把台灯关掉。", "Shuìjiào qián bǎ táidēng guāndiào.", "Sebelum tidur matikan lampu meja."),
+                        Word("w35_7", "电", "diàn", "Listrik", "Energi", "手机没电要充电。", "Shǒujī méidiàn yào chōngdiàn.", "Ponsel habis baterai harus dicas."),
+                        Word("w35_8", "空调", "kōngtiáo", "AC", "Elektronik", "夏天太热打开空调。", "Xiàtiān tài rè dǎkāi kōngtiáo.", "Musim panas terlalu terik nyalakan AC.")
+                    ),
+                    exercises = bab35Stage2Part1Exercises,
+                    exercisesPart1 = bab35Stage2Part1Exercises,
+                    exercisesPart2 = bab35Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u35_l3",
+                    title = "Peralatan Elektronik Dapur & Laundry",
+                    subtitle = "Kosakata 冰箱, 洗衣机, 打扫, dan 扫",
+                    grammarNote = "Elektronik rumah dan kebersihan: 冰箱 (bīngxiāng - kulkas), 洗衣机 (xǐyījī - mesin cuci), 打扫 (dǎsǎo - membersihkan), 扫 (sǎo - menyapu: 扫地).",
+                    newWords = listOf(
+                        Word("w35_9", "冰箱", "bīngxiāng", "Kulkas", "Elektronik", "剩菜放进冰箱保鲜。", "Shèngcài fàng jìn bīngxiāng bǎoxiān.", "Sisa makanan masukkan kulkas."),
+                        Word("w35_10", "洗衣机", "xǐyījī", "Mesin cuci", "Elektronik", "脏衣服放进洗衣机。", "Zāng yīfu fàng jìn xǐyījī.", "Baju kotor masukkan mesin cuci."),
+                        Word("w35_11", "打扫", "dǎsǎo", "Membersihkan", "Aktivitas", "周末全家打扫房间。", "Zhōumò quánjiā dǎsǎo fángjiān.", "Akhir pekan sekeluarga membersihkan kamar."),
+                        Word("w35_12", "扫", "sǎo", "Menyapu", "Aktivitas", "把地上的灰尘扫干净。", "Bǎ dìshang de huīchén sǎo gānjìng.", "Sapu debu di lantai hingga bersih.")
+                    ),
+                    exercises = bab35Stage3Part1Exercises,
+                    exercisesPart1 = bab35Stage3Part1Exercises,
+                    exercisesPart2 = bab35Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u35_l4",
+                    title = "Aktivitas Memindahkan, Menaruh & Mematikan",
+                    subtitle = "Kosakata 搬, 搬家, 放, dan 关",
+                    grammarNote = "Aksi dinamis perabot: 搬 (bān - mengangkat/memindahkan), 搬家 (bānjiā - pindah rumah), 放 (fàng - menaruh/meletakkan), 关 (guān - menutup pintu/mematikan alat).",
+                    newWords = listOf(
+                        Word("w35_13", "搬", "bān", "Memindahkan", "Aksi", "把木桌搬出去。", "Bǎ mùzhuō bān chūqù.", "Pindahkan meja kayu keluar."),
+                        Word("w35_14", "搬家", "bānjiā", "Pindah rumah", "Aksi", "全家准备搬家。", "Quánjiā zhǔnbèi bānjiā.", "Sekeluarga bersiap pindah rumah."),
+                        Word("w35_15", "放", "fàng", "Menaruh", "Aksi", "把书本放回去。", "Bǎ shūběn fàng huíqù.", "Taruh buku kembali."),
+                        Word("w35_16", "关", "guān", "Menutup / matikan", "Aksi", "离开前关好门窗。", "Líkāi qián guān hǎo ménchuāng.", "Sebelum pergi tutup pintu jendela.")
+                    ),
+                    exercises = bab35Stage4Part1Exercises,
+                    exercisesPart1 = bab35Stage4Part1Exercises,
+                    exercisesPart2 = bab35Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u35_l5",
+                    title = "Pinjam-Meminjam, Kebiasaan Hidup & Evaluasi Bab 35",
+                    subtitle = "Kosakata 借, 还, 生活, dan 习惯",
+                    grammarNote = "Tindakan pinjam-kembalikan & rutinitas hidup: 借 (jiè - meminjam), 还 (huán - mengembalikan barang pinjaman), 生活 (shēnghuó - kehidupan/menjalani hidup), 习惯 (xíguàn - kebiasaan: 好习惯).",
+                    newWords = listOf(
+                        Word("w35_17", "借", "jiè", "Meminjam", "Aksi", "向你借用一下字典。", "Xiàng nǐ jièyòng yíxià zìdiǎn.", "Meminjam kamus darimu sebentar."),
+                        Word("w35_18", "还", "huán", "Mengembalikan", "Aksi", "按时把书还给图书馆。", "Ànshí bǎ shū huán gěi túshūguǎn.", "Tepat waktu kembalikan buku ke perpustakaan."),
+                        Word("w35_19", "生活", "shēnghuó", "Kehidupan", "Sosial", "在中国的生活很充实。", "Zài Zhōngguó de shēnghuó hěn chōngshí.", "Kehidupan di Tiongkok sangat bermakna."),
+                        Word("w35_20", "习惯", "xíguàn", "Kebiasaan", "Sikap", "早睡早起好习惯。", "Zǎoshuì zǎoqǐ hǎo xíguàn.", "Tidur awal bangun pagi kebiasaan baik.")
+                    ),
+                    exercises = bab35Stage5Part1Exercises,
+                    exercisesPart1 = bab35Stage5Part1Exercises,
+                    exercisesPart2 = bab35Stage5Part2Exercises
+                )
+            )
         )
     )
 }
