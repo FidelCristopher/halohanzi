@@ -1988,6 +1988,105 @@ val hsk3Units: List<UnitCourse> by lazy {
                     exercisesPart2 = bab50Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 51: Emosi Batin, Suasana Hati & Reaksi Afektif (喜怒哀乐、心境情绪与情感共鸣)
+        UnitCourse(
+            id = "unit_51",
+            unitNumber = 51,
+            title = "Emosi Batin & Suasana Hati",
+            subtitle = "Gembira, sedih, marah, cemas, takut, menangis, puas, percaya, aneh, dan ingatan",
+            bannerTitle = "Emosi & Suasana Hati",
+            emoji = "😊",
+            level = "Level 51 (HSK 3)",
+            story = stories.getOrElse(50) { stories.first() },
+            nodes = listOf(
+                PathNode("u51_n1", "Gembira, Sedih & Marah", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u51_l1"),
+                PathNode("u51_n2", "Takut, Mendesak & Tangis", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u51_l2"),
+                PathNode("u51_n3", "Puas, Yakin & Aneh", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u51_l3"),
+                PathNode("u51_n4", "Kenal, Ingat & Tiba-tiba", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u51_l4"),
+                PathNode("u51_n5", "Rela, Sulit & Melimpah", Color(0xFFFFC107), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u51_l5"),
+                PathNode("u51_n6", "Kuis Cerita Bab 51", Color(0xFFFFC107), NodeIconType.BOOK, isCompleted = false, lessonId = "u51_l1"),
+                PathNode("u51_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u51_l1"),
+                PathNode("u51_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u51_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u51_l1",
+                    title = "Spektrum Sukacita, Kesedihan & Kemarahan",
+                    subtitle = "Kosakata 开心, 难过, 生气, dan 着急",
+                    grammarNote = "Ekspresi afektif primer manusia: 开心 (kāixīn - bahagia riang gembira), 难过 (nánguò - sedih berduka lara), 生气 (shēngqì - marah gusar), 着急 (zháojí - cemas tergesa-gesa).",
+                    newWords = listOf(
+                        Word("w51_1", "开心", "kāixīn", "Gembira / bahagia", "Emosi", "全家感到无比开心。", "Quánjiā gǎndào wúbǐ kāixīn.", "Sekeluarga merasa amat bahagia."),
+                        Word("w51_2", "难过", "nánguò", "Sedih / duka", "Emosi", "心里感到非常难过。", "Xīnlǐ gǎndào fēicháng nánguò.", "Dalam hati merasa sangat sedih."),
+                        Word("w51_3", "生气", "shēngqì", "Marah / gusar", "Emosi", "不要轻易发火生气。", "Búyào qīngyì fāhuǒ shēngqì.", "Jangan mudah meledak marah."),
+                        Word("w51_4", "着急", "zháojí", "Cemas tergesa", "Emosi", "车快开了十分着急。", "Chē kuài kāi le shífēn zháojí.", "Kereta mau jalan amat cemas.")
+                    ),
+                    exercises = bab51Stage1Part1Exercises,
+                    exercisesPart1 = bab51Stage1Part1Exercises,
+                    exercisesPart2 = bab51Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u51_l2",
+                    title = "Rasa Gentar, Ketakutan, Urgensi & Tangisan",
+                    subtitle = "Kosakata 害怕, 怕, 急, dan 哭",
+                    grammarNote = "Rasa gentar, desakan waktu & air mata: 害怕 (hàipà - takut gentar waswas), 怕 (pà - takut pada/khawatir), 急 (jí - mendesak/tergesa-gesa), 哭 (kū - menangis tersedu).",
+                    newWords = listOf(
+                        Word("w51_5", "害怕", "hàipà", "Takut waswas", "Emosi", "登台演讲难免害怕。", "Dēngtái yǎnjiǎng nánmiǎn hàipà.", "Pidato di panggung tak pelak takut."),
+                        Word("w51_6", "怕", "pà", "Takut pada", "Emosi", "从小非常怕黑夜。", "Cóngxiǎo fēicháng pà hēiyè.", "Sejak kecil sangat takut gelap."),
+                        Word("w51_7", "急", "jí", "Mendesak", "Kondisi", "这件事情非常急。", "Zhè jiàn shìqing fēicháng jí.", "Urusan ini sangat mendesak."),
+                        Word("w51_8", "哭", "kū", "Menangis", "Aksi", "委屈地放声大哭。", "Wěiqu de fàngshēng dàkū.", "Menangis tersedu dengan pilu.")
+                    ),
+                    exercises = bab51Stage2Part1Exercises,
+                    exercisesPart1 = bab51Stage2Part1Exercises,
+                    exercisesPart2 = bab51Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u51_l3",
+                    title = "Kepuasan Hati, Kepercayaan & Keheranan",
+                    subtitle = "Kosakata 满意, 相信, 奇怪, dan 认为",
+                    grammarNote = "Kognisi mental & penilaian diri: 满意 (mǎnyì - puas menyenangkan hati), 相信 (xiāngxìn - percaya meyakini), 奇怪 (qíguài - aneh janggal), 认为 (rènwéi - berpendapat menganggap).",
+                    newWords = listOf(
+                        Word("w51_9", "满意", "mǎnyì", "Puas hati", "Emosi", "对优质服务很满意。", "Duì yōuzhì fúwù hěn mǎnyì.", "Puas pada layanan berkualitas."),
+                        Word("w51_10", "相信", "xiāngxìn", "Percaya / meyakini", "Pikiran", "相信你一定能成功。", "Xiāngxìn nǐ yídìng néng chénggōng.", "Percaya kamu pasti berhasil."),
+                        Word("w51_11", "奇怪", "qíguài", "Aneh / janggal", "Sifat", "响起奇怪的敲门声。", "Xiǎngqǐ qíguài de qiāoménshēng.", "Terdengar ketukan pintu aneh."),
+                        Word("w51_12", "认为", "rènwéi", "Berpendapat", "Pikiran", "认为健康最宝贵。", "Rènwéi jiànkāng zuì bǎoguì.", "Berpendapat kesehatan paling berharga.")
+                    ),
+                    exercises = bab51Stage3Part1Exercises,
+                    exercisesPart1 = bab51Stage3Part1Exercises,
+                    exercisesPart2 = bab51Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u51_l4",
+                    title = "Daya Ingat, Kelupaan & Perubahan Tiba-tiba",
+                    subtitle = "Kosakata 认得, 记, 忘记, dan 突然",
+                    grammarNote = "Memori otak & kejadian tak terduga: 认得 (rènde - mengenali wajah/tulisan), 记 (jì - mengingat mencatat), 忘记 (wàngjì - lupa melupakan), 突然 (tūrán - tiba-tiba mendadak).",
+                    newWords = listOf(
+                        Word("w51_13", "认得", "rènde", "Mengenali rupa", "Pikiran", "一眼就认得老友。", "Yìyǎn jiù rènde lǎoyǒu.", "Langsung mengenali kawan lama."),
+                        Word("w51_14", "记", "jì", "Mengingat / mencatat", "Aksi", "牢牢记在脑海中。", "Láoláo jì zài nǎohǎi zhōng.", "Mengingat kuat di dalam benak."),
+                        Word("w51_15", "忘记", "wàngjì", "Lupa / melupakan", "Pikiran", "千万别忘记带钥匙。", "Qiānwàn bié wàngjì dài yàoshi.", "Sama sekali jangan lupa bawa kunci."),
+                        Word("w51_16", "突然", "tūrán", "Tiba-tiba", "Keadaan", "天空突然下起大雨。", "Tiānkōng tūrán xiàqǐ dàyǔ.", "Langit tiba-tiba turun hujan lebat.")
+                    ),
+                    exercises = bab51Stage4Part1Exercises,
+                    exercisesPart1 = bab51Stage4Part1Exercises,
+                    exercisesPart2 = bab51Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u51_l5",
+                    title = "Kerelaan Sikap, Kesulitan & Evaluasi Bab 51",
+                    subtitle = "Kosakata 愿意, 难, 好多, dan 以外",
+                    grammarNote = "Sikap kerelaan & batasan luar: 愿意 (yuànyì - bersedia rela mau), 难 (nán - sulit sukar pelik), 好多 (hǎoduō - sangat banyak berlimpah), 以外 (yǐwài - selain/di luar batasan).",
+                    newWords = listOf(
+                        Word("w51_17", "愿意", "yuànyì", "Bersedia / rela", "Sikap", "大家愿意伸出援手。", "Dàjiā yuànyì shēnchū yuánshǒu.", "Semua bersedia mengulur bantuan."),
+                        Word("w51_18", "难", "nán", "Sulit / sukar", "Sifat", "克服所有难关题目。", "Kèfú suǒyǒu nánguān tímù.", "Menaklukkan semua soal rintangan."),
+                        Word("w51_19", "好多", "hǎoduō", "Sangat banyak", "Kuantitas", "书店里好多读者。", "Shūdiàn lǐ hǎoduō dúzhě.", "Di toko buku banyak pembaca."),
+                        Word("w51_20", "以外", "yǐwài", "Selain / di luar", "Arah", "除周日以外每天开。", "Chú zhōurì yǐwài měitiān kāi.", "Selain hari Minggu buka tiap hari.")
+                    ),
+                    exercises = bab51Stage5Part1Exercises,
+                    exercisesPart1 = bab51Stage5Part1Exercises,
+                    exercisesPart2 = bab51Stage5Part2Exercises
+                )
+            )
         )
     )
 }
