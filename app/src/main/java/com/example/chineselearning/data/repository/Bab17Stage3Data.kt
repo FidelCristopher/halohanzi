@@ -18,10 +18,10 @@ val bab17Stage3Part1Exercises = listOf(
         correctAnswer = "waktu kecil",
         audioToSpeak = "小时候",
         pictureOptions = listOf(
-            PictureOption("u17_s3_p1_opt1", "waktu kecil", "", R.drawable.ic_fam_child, true),
+            PictureOption("u17_s3_p1_opt1", "waktu kecil", "", R.drawable.art_child_boy, true),
             PictureOption("u17_s3_p1_opt2", "dewasa", "", R.drawable.ic_work_gentleman, false),
             PictureOption("u17_s3_p1_opt3", "kakek", "", R.drawable.art_fam_grandfather, false),
-            PictureOption("u17_s3_p1_opt4", "rumah", "", R.drawable.ic_fam_home, false)
+            PictureOption("u17_s3_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),
 
@@ -108,10 +108,10 @@ val bab17Stage3Part1Exercises = listOf(
         correctAnswer = "sejak kecil",
         audioToSpeak = "从小",
         pictureOptions = listOf(
-            PictureOption("u17_s3_p1_opt7_1", "sejak kecil", "", R.drawable.ic_fam_child, true),
+            PictureOption("u17_s3_p1_opt7_1", "sejak kecil", "", R.drawable.art_child_boy, true),
             PictureOption("u17_s3_p1_opt7_2", "orang tua", "", R.drawable.ic_fam_father, false),
-            PictureOption("u17_s3_p1_opt7_3", "guru", "", R.drawable.ic_person_guru, false),
-            PictureOption("u17_s3_p1_opt7_4", "rumah", "", R.drawable.ic_fam_home, false)
+            PictureOption("u17_s3_p1_opt7_3", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u17_s3_p1_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),
 
@@ -170,7 +170,7 @@ val bab17Stage3Part2Exercises = listOf(
         audioToSpeak = "生日",
         pictureOptions = listOf(
             PictureOption("u17_s3_p2_opt1", "ulang tahun", "", R.drawable.ic_birthday_cake, true),
-            PictureOption("u17_s3_p2_opt2", "rumah", "", R.drawable.ic_fam_home, false),
+            PictureOption("u17_s3_p2_opt2", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u17_s3_p2_opt3", "kursi", "", R.drawable.ic_fam_chair, false),
             PictureOption("u17_s3_p2_opt4", "meja", "", R.drawable.ic_fam_table, false)
         )
@@ -262,7 +262,7 @@ val bab17Stage3Part2Exercises = listOf(
             PictureOption("u17_s3_p2_opt7_1", "ulang tahun", "", R.drawable.ic_birthday_cake, true),
             PictureOption("u17_s3_p2_opt7_2", "buku", "", R.drawable.ic_comm_know, false),
             PictureOption("u17_s3_p2_opt7_3", "orang", "", R.drawable.ic_person_saya, false),
-            PictureOption("u17_s3_p2_opt7_4", "rumah", "", R.drawable.ic_fam_home, false)
+            PictureOption("u17_s3_p2_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),
 

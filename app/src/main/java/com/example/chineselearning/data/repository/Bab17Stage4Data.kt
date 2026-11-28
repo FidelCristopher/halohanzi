@@ -19,7 +19,7 @@ val bab17Stage4Part1Exercises = listOf(
         audioToSpeak = "姓",
         pictureOptions = listOf(
             PictureOption("u17_s4_p1_opt1", "marga", "", R.drawable.ic_comm_know, true),
-            PictureOption("u17_s4_p1_opt2", "rumah", "", R.drawable.ic_fam_home, false),
+            PictureOption("u17_s4_p1_opt2", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u17_s4_p1_opt3", "kursi", "", R.drawable.ic_fam_chair, false),
             PictureOption("u17_s4_p1_opt4", "meja", "", R.drawable.ic_fam_table, false)
         )
@@ -110,7 +110,7 @@ val bab17Stage4Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u17_s4_p1_opt7_1", "nama lengkap", "", R.drawable.ic_comm_know, true),
             PictureOption("u17_s4_p1_opt7_2", "orang", "", R.drawable.ic_person_saya, false),
-            PictureOption("u17_s4_p1_opt7_3", "rumah", "", R.drawable.ic_fam_home, false),
+            PictureOption("u17_s4_p1_opt7_3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u17_s4_p1_opt7_4", "kue", "", R.drawable.ic_birthday_cake, false)
         )
     ),
@@ -172,7 +172,7 @@ val bab17Stage4Part2Exercises = listOf(
             PictureOption("u17_s4_p2_opt1", "diri sendiri", "", R.drawable.ic_person_saya, true),
             PictureOption("u17_s4_p2_opt2", "banyak orang", "", R.drawable.ic_people_group, false),
             PictureOption("u17_s4_p2_opt3", "teman", "", R.drawable.ic_two_friends, false),
-            PictureOption("u17_s4_p2_opt4", "rumah", "", R.drawable.ic_fam_home, false)
+            PictureOption("u17_s4_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),
 
@@ -261,7 +261,7 @@ val bab17Stage4Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u17_s4_p2_opt7_1", "orang formal", "", R.drawable.ic_person_single, true),
             PictureOption("u17_s4_p2_opt7_2", "banyak orang", "", R.drawable.ic_people_group, false),
-            PictureOption("u17_s4_p2_opt7_3", "rumah", "", R.drawable.ic_fam_home, false),
+            PictureOption("u17_s4_p2_opt7_3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u17_s4_p2_opt7_4", "kue", "", R.drawable.ic_birthday_cake, false)
         )
     ),

@@ -260,9 +260,9 @@ val bab11Stage1Part2Exercises = listOf(
         audioToSpeak = "大学生",
         pictureOptions = listOf(
             PictureOption("u11_s1_p2_opt7_1", "mahasiswa", "", R.drawable.ic_edu_college_student, true),
-            PictureOption("u11_s1_p2_opt7_2", "guru", "", R.drawable.ic_teacher_avatar, false),
-            PictureOption("u11_s1_p2_opt7_3", "dokter", "", R.drawable.ic_med_doctor, false),
-            PictureOption("u11_s1_p2_opt7_4", "murid SD", "", R.drawable.ic_edu_primary_school, false)
+            PictureOption("u11_s1_p2_opt7_2", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u11_s1_p2_opt7_3", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u11_s1_p2_opt7_4", "murid SD", "", R.drawable.art_person_murid, false)
         )
     ),
 

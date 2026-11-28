@@ -23,7 +23,7 @@ val bab3Stage3Part1Exercises = listOf(
             PictureOption("u3_s3_p1_opt1", "berapa banyak", "", R.drawable.ic_question_quantity, true),
             PictureOption("u3_s3_p1_opt2", "satu", "1", R.drawable.ic_num_1, false),
             PictureOption("u3_s3_p1_opt3", "teman", "", R.drawable.ic_two_friends, false),
-            PictureOption("u3_s3_p1_opt4", "guru", "", R.drawable.ic_teacher_avatar, false)
+            PictureOption("u3_s3_p1_opt4", "guru", "", R.drawable.art_person_guru, false)
         )
     ),
 

@@ -260,7 +260,7 @@ val bab6Stage6Part2Exercises = listOf(
         audioToSpeak = "孩子",
         pictureOptions = listOf(
             PictureOption("u6_s6_p2_opt7_1", "anak", "", R.drawable.ic_fam_child, true),
-            PictureOption("u6_s6_p2_opt7_2", "guru", "", R.drawable.ic_teacher_avatar, false),
+            PictureOption("u6_s6_p2_opt7_2", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u6_s6_p2_opt7_3", "ibu", "", R.drawable.ic_fam_mother, false),
             PictureOption("u6_s6_p2_opt7_4", "rumah", "", R.drawable.ic_fam_home, false)
         )

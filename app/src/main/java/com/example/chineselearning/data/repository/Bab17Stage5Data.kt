@@ -20,8 +20,8 @@ val bab17Stage5Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u17_s5_p1_opt1", "kakek", "", R.drawable.art_fam_grandfather, true),
             PictureOption("u17_s5_p1_opt2", "nenek", "", R.drawable.art_fam_grandmother, false),
-            PictureOption("u17_s5_p1_opt3", "anak", "", R.drawable.ic_fam_child, false),
-            PictureOption("u17_s5_p1_opt4", "rumah", "", R.drawable.ic_fam_home, false)
+            PictureOption("u17_s5_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
+            PictureOption("u17_s5_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),
 
@@ -110,8 +110,8 @@ val bab17Stage5Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u17_s5_p1_opt7_1", "suami", "", R.drawable.ic_work_gentleman, true),
             PictureOption("u17_s5_p1_opt7_2", "istri", "", R.drawable.ic_work_lady, false),
-            PictureOption("u17_s5_p1_opt7_3", "anak", "", R.drawable.ic_fam_child, false),
-            PictureOption("u17_s5_p1_opt7_4", "rumah", "", R.drawable.ic_fam_home, false)
+            PictureOption("u17_s5_p1_opt7_3", "anak", "", R.drawable.art_child_boy, false),
+            PictureOption("u17_s5_p1_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),
 
@@ -172,7 +172,7 @@ val bab17Stage5Part2Exercises = listOf(
             PictureOption("u17_s5_p2_opt1", "diri sendiri", "", R.drawable.ic_person_saya, true),
             PictureOption("u17_s5_p2_opt2", "banyak orang", "", R.drawable.ic_people_group, false),
             PictureOption("u17_s5_p2_opt3", "teman", "", R.drawable.ic_two_friends, false),
-            PictureOption("u17_s5_p2_opt4", "rumah", "", R.drawable.ic_fam_home, false)
+            PictureOption("u17_s5_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),
 
@@ -261,7 +261,7 @@ val bab17Stage5Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u17_s5_p2_opt7_1", "ulang tahun", "", R.drawable.ic_birthday_cake, true),
             PictureOption("u17_s5_p2_opt7_2", "orang", "", R.drawable.ic_person_saya, false),
-            PictureOption("u17_s5_p2_opt7_3", "rumah", "", R.drawable.ic_fam_home, false),
+            PictureOption("u17_s5_p2_opt7_3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u17_s5_p2_opt7_4", "kursi", "", R.drawable.ic_fam_chair, false)
         )
     ),
