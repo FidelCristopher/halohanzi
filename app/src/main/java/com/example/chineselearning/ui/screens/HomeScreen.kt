@@ -212,7 +212,7 @@ fun HomeScreen(
                             listOf(
                                 1 to Pair("HSK 1: Pemula", "16 Bab - 300 Kosakata"),
                                 2 to Pair("HSK 2: Dasar", "14 Bab - 200 Kosakata"),
-                                3 to Pair("HSK 3: Menengah", "333 Graded Stories"),
+                                3 to Pair("HSK 3: Menengah", "25 Bab - 500 Kosakata"),
                                 4 to Pair("HSK 4: Menengah Atas", "1200 Kosakata"),
                                 5 to Pair("HSK 5: Lanjutan", "2500 Kosakata"),
                                 6 to Pair("HSK 6: Mahir", "5000+ Kosakata")
@@ -275,8 +275,8 @@ fun HomeScreen(
             }
         }
 
-        // IF USER CHOOSES HSK 3 - 6: Friendly placeholder banner
-        if (selectedHskLevel > 2) {
+        // IF USER CHOOSES HSK 4 - 6: Friendly placeholder banner
+        if (selectedHskLevel > 3) {
             item {
                 Column(
                     modifier = Modifier
@@ -300,7 +300,7 @@ fun HomeScreen(
                     )
                     Spacer(modifier = Modifier.height(8.dp))
                     Text(
-                        text = "Saat ini kita berfokus menuntaskan seluruh 500 kosakata dan 30 bab lengkap di HSK 1 dan HSK 2 terlebih dahulu.",
+                        text = "Saat ini kita berfokus menuntaskan seluruh 1000 kosakata dan 55 bab lengkap di HSK 1, HSK 2, dan HSK 3 terlebih dahulu.",
                         fontFamily = NunitoFontFamily,
                         fontSize = 13.sp,
                         color = SlateGray,
@@ -317,11 +317,11 @@ fun HomeScreen(
                 }
             }
         } else {
-            // RENDER CHAPTERS IN ONE CONTINUOUS ROAD (HSK 1: Bab 1-16, HSK 2: Bab 17-30)
-            val currentUnits = if (selectedHskLevel == 1) {
-                allUnits.filter { it.unitNumber in 1..16 }
-            } else {
-                allUnits.filter { it.unitNumber in 17..30 }
+            // RENDER CHAPTERS IN ONE CONTINUOUS ROAD (HSK 1: Bab 1-16, HSK 2: Bab 17-30, HSK 3: Bab 31-55)
+            val currentUnits = when (selectedHskLevel) {
+                1 -> allUnits.filter { it.unitNumber in 1..16 }
+                2 -> allUnits.filter { it.unitNumber in 17..30 }
+                else -> allUnits.filter { it.unitNumber in 31..55 }
             }
 
             currentUnits.forEachIndexed { unitIdx, chapterUnit ->
