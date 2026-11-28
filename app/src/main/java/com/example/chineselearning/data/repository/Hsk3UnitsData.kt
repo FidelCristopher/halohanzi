@@ -800,6 +800,105 @@ val hsk3Units: List<UnitCourse> by lazy {
                     exercisesPart2 = bab38Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 39: Pariwisata, Penginapan, Tamu & Dokumentasi Liburan (假日文旅、宾馆下榻与光影纪实)
+        UnitCourse(
+            id = "unit_39",
+            unitNumber = 39,
+            title = "Pariwisata & Dokumentasi",
+            subtitle = "Hotel, paspor, wisatawan, bertamu, memotret foto, negara, dan hari raya liburan",
+            bannerTitle = "Pariwisata & Dokumentasi",
+            emoji = "📸",
+            level = "Level 39 (HSK 3)",
+            story = stories.getOrElse(38) { stories.first() },
+            nodes = listOf(
+                PathNode("u39_n1", "Hotel & Paspor", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u39_l1"),
+                PathNode("u39_n2", "Bertamu & Hadiah", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u39_l2"),
+                PathNode("u39_n3", "Fotografi & Kamera", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u39_l3"),
+                PathNode("u39_n4", "Negara & Destinasi", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u39_l4"),
+                PathNode("u39_n5", "Liburan & Festival", Color(0xFFFFC107), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u39_l5"),
+                PathNode("u39_n6", "Kuis Cerita Bab 39", Color(0xFFFFC107), NodeIconType.BOOK, isCompleted = false, lessonId = "u39_l1"),
+                PathNode("u39_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u39_l1"),
+                PathNode("u39_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u39_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u39_l1",
+                    title = "Akomodasi Hotel & Identitas Perjalanan",
+                    subtitle = "Kosakata 宾馆, 护照, 游客, dan 客人",
+                    grammarNote = "Akomodasi & identitas turis: 宾馆 (bīnguǎn - hotel/wisma), 护照 (hùzhào - paspor perjalanan), 游客 (yóukè - wisatawan), 客人 (kèrén - tamu/pengunjung).",
+                    newWords = listOf(
+                        Word("w39_1", "宾馆", "bīnguǎn", "Hotel / wisma", "Akomodasi", "宾馆服务很周到。", "Bīnguǎn fúwù hěn zhōudào.", "Pelayanan hotel sangat baik."),
+                        Word("w39_2", "护照", "hùzhào", "Paspor", "Identitas", "出国出示有效护照。", "Chūguó chūshì yǒuxiào hùzhào.", "Keluar negeri tunjukkan paspor berlaku."),
+                        Word("w39_3", "游客", "yóukè", "Wisatawan", "Wisata", "很多外国游客参观。", "Hěnduō wàiguó yóukè cānguān.", "Banyak wisatawan asing berkunjung."),
+                        Word("w39_4", "客人", "kèrén", "Tamu", "Sosial", "家里来了远方客人。", "Jiālǐ láile yuǎnfāng kèrén.", "Di rumah kedatangan tamu dari jauh.")
+                    ),
+                    exercises = bab39Stage1Part1Exercises,
+                    exercisesPart1 = bab39Stage1Part1Exercises,
+                    exercisesPart2 = bab39Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u39_l2",
+                    title = "Etiket Bertamu, Menjamu & Keramahan",
+                    subtitle = "Kosakata 做客, 请客, 欢迎, dan 礼物",
+                    grammarNote = "Etiket sosial bertamu dan menjamu: 做客 (zuòkè - bertamu), 请客 (qǐngkè - mentraktir/menjamu makan), 欢迎 (huānyíng - menyambut hangat), 礼物 (lǐwù - bingkisan/hadiah).",
+                    newWords = listOf(
+                        Word("w39_5", "做客", "zuòkè", "Bertamu", "Sosial", "去朋友家里做客。", "Qù péngyou jiālǐ zuòkè.", "Pergi ke rumah kawan bertamu."),
+                        Word("w39_6", "请客", "qǐngkè", "Mentraktir", "Sosial", "今天由我来请客。", "Jīntiān yóu wǒ lái qǐngkè.", "Hari ini saya yang mentraktir."),
+                        Word("w39_7", "欢迎", "huānyíng", "Menyambut", "Etiket", "热烈欢迎新朋友。", "Rèliè huānyíng xīn péngyou.", "Menyambut hangat teman baru."),
+                        Word("w39_8", "礼物", "lǐwù", "Hadiah / kado", "Barang", "带回特色的礼物。", "Dài huí tèsè de lǐwù.", "Membawa pulang kado khas.")
+                    ),
+                    exercises = bab39Stage2Part1Exercises,
+                    exercisesPart1 = bab39Stage2Part1Exercises,
+                    exercisesPart2 = bab39Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u39_l3",
+                    title = "Seni Fotografi & Dokumentasi Visual",
+                    subtitle = "Kosakata 照, 照相, 照片, dan 相机",
+                    grammarNote = "Dokumentasi visual kenangan: 照 (zhào - memotret: 照相), 照相 (zhàoxiàng - berfoto), 照片 (zhàopiàn - lembar foto), 相机 (xiàngjī - kamera fotografi).",
+                    newWords = listOf(
+                        Word("w39_9", "照", "zhào", "Memotret", "Aksi", "照一张合影留念。", "Zhào yì zhāng héyǐng liúniàn.", "Memotret foto bersama kenangan."),
+                        Word("w39_10", "照相", "zhàoxiàng", "Berfoto", "Aksi", "在长城上面照相。", "Zài Chángchéng shàngmian zhàoxiàng.", "Berfoto di atas Tembok Besar."),
+                        Word("w39_11", "照片", "zhàopiàn", "Foto", "Barang", "相册里保存照片。", "Xiàngcè lǐ bǎocún zhàopiàn.", "Di album tersimpan foto."),
+                        Word("w39_12", "相机", "xiàngjī", "Kamera", "Barang", "用相机记录风景。", "Yòng xiàngjī jìlù fēngjǐng.", "Memakai kamera merekam pemandangan.")
+                    ),
+                    exercises = bab39Stage3Part1Exercises,
+                    exercisesPart1 = bab39Stage3Part1Exercises,
+                    exercisesPart2 = bab39Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u39_l4",
+                    title = "Mengambil Gambar, Negara & Destinasi Global",
+                    subtitle = "Kosakata 拍照, 国家, 世界, dan 外地",
+                    grammarNote = "Cakupan geografi internasional: 拍照 (pāizhào - mengambil gambar foto), 国家 (guójiā - negara), 世界 (shìjiè - dunia global), 外地 (wàidì - luar kota / daerah lain).",
+                    newWords = listOf(
+                        Word("w39_13", "拍照", "pāizhào", "Mengambil foto", "Aksi", "在樱花树下拍照。", "Zài yīnghuāshù xià pāizhào.", "Mengambil foto di bawah pohon sakura."),
+                        Word("w39_14", "国家", "guójiā", "Negara", "Geografi", "不同国家有文化。", "Bùtóng guójiā yǒu wénhuà.", "Negara berbeda memiliki kebudayaan."),
+                        Word("w39_15", "世界", "shìjiè", "Dunia", "Geografi", "看看精彩的世界。", "Kànkan jīngcǎi de shìjiè.", "Melihat indahnya dunia."),
+                        Word("w39_16", "外地", "wàidì", "Luar kota", "Lokasi", "从外地出差回来。", "Cóng wàidì chūchāi huílái.", "Pulang dari dinas luar kota.")
+                    ),
+                    exercises = bab39Stage4Part1Exercises,
+                    exercisesPart1 = bab39Stage4Part1Exercises,
+                    exercisesPart2 = bab39Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u39_l5",
+                    title = "Masa Liburan, Perayaan Tradisi & Evaluasi Bab 39",
+                    subtitle = "Kosakata 假期, 放假, 过节, dan 节日",
+                    grammarNote = "Waktu luang libur & festival tradisi: 假期 (jiàqī - masa liburan), 放假 (fàngjià - mulai libur/cuti), 过节 (guòjié - merayakan hari raya), 节日 (jiérì - festival/hari perayaan besar).",
+                    newWords = listOf(
+                        Word("w39_17", "假期", "jiàqī", "Masa liburan", "Waktu", "难得假期去自驾。", "Nándé jiàqī qù zìjià.", "Masa liburan langka pergi road trip."),
+                        Word("w39_18", "放假", "fàngjià", "Mulai libur", "Waktu", "下周学校正式放假。", "Xià zhōu xuéxiào zhèngshì fàngjià.", "Pekan depan sekolah resmi mulai libur."),
+                        Word("w39_19", "过节", "guòjié", "Merayakan festival", "Aksi", "过节吃团圆饭。", "Guòjié chī tuányuánfàn.", "Merayakan hari raya makan bersama."),
+                        Word("w39_20", "节日", "jiérì", "Hari raya", "Waktu", "中秋是传统节日。", "Zhōngqiū shì chuántǒng jiérì.", "Festival Musim Gugur adalah hari raya tradisi.")
+                    ),
+                    exercises = bab39Stage5Part1Exercises,
+                    exercisesPart1 = bab39Stage5Part1Exercises,
+                    exercisesPart2 = bab39Stage5Part2Exercises
+                )
+            )
         )
     )
 }
