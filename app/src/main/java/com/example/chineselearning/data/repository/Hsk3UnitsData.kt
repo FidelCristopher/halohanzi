@@ -1196,6 +1196,105 @@ val hsk3Units: List<UnitCourse> by lazy {
                     exercisesPart2 = bab42Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 43: Internet, Komunikasi Digital & Surat Menyurat (网络互联、即时通信与电子时代)
+        UnitCourse(
+            id = "unit_43",
+            unitNumber = 43,
+            title = "Internet & Digital",
+            subtitle = "Situs web, e-book, earphone, berita, surat, email, gawai, dan game budaya",
+            bannerTitle = "Internet & Digital",
+            emoji = "🌐",
+            level = "Level 43 (HSK 3)",
+            story = stories.getOrElse(42) { stories.first() },
+            nodes = listOf(
+                PathNode("u43_n1", "Web & Media", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u43_l1"),
+                PathNode("u43_n2", "Berita & Surel", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u43_l2"),
+                PathNode("u43_n3", "Inbox & Nomor", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u43_l3"),
+                PathNode("u43_n4", "Penerimaan & Perhatian", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u43_l4"),
+                PathNode("u43_n5", "Game & Kebudayaan", Color(0xFFFFC107), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u43_l5"),
+                PathNode("u43_n6", "Kuis Cerita Bab 43", Color(0xFFFFC107), NodeIconType.BOOK, isCompleted = false, lessonId = "u43_l1"),
+                PathNode("u43_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u43_l1"),
+                PathNode("u43_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u43_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u43_l1",
+                    title = "Portal Web, Bacaan Digital & Media Berita",
+                    subtitle = "Kosakata 网站, 电子书, 耳机, dan 报纸",
+                    grammarNote = "Media digital & bacaan: 网站 (wǎngzhàn - situs web portal), 电子书 (diànzǐshū - buku elektronik e-book), 耳机 (ěrjī - earphone/headphone), 报纸 (bàozhǐ - surat kabar cetak).",
+                    newWords = listOf(
+                        Word("w43_1", "网站", "wǎngzhàn", "Situs web", "Digital", "登录学校的网站。", "Dēnglù xuéxiào de wǎngzhàn.", "Login ke website sekolah."),
+                        Word("w43_2", "电子书", "diànzǐshū", "Buku elektronik", "Digital", "在电脑上看电子书。", "Zài diànnǎo shang kàn diànzǐshū.", "Membaca e-book di komputer."),
+                        Word("w43_3", "耳机", "ěrjī", "Headphone / earphone", "Digital", "听音乐时戴耳机。", "Tīng yīnyuè shí dài ěrjī.", "Dengar musik pakai earphone."),
+                        Word("w43_4", "报纸", "bàozhǐ", "Koran cetak", "Media", "早晨喝茶读报纸。", "Zǎochen hē chá dú bàozhǐ.", "Pagi hari minum teh baca koran.")
+                    ),
+                    exercises = bab43Stage1Part1Exercises,
+                    exercisesPart1 = bab43Stage1Part1Exercises,
+                    exercisesPart2 = bab43Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u43_l2",
+                    title = "Warta Berita & Korespondensi Surat-Menyurat",
+                    subtitle = "Kosakata 新闻, 信, 封, dan 邮件",
+                    grammarNote = "Korespondensi berita & surat: 新闻 (xīnwén - warta berita kabar), 信 (xìn - surat pos), 封 (fēng - kata penggolong pucuk surat), 邮件 (yóujiàn - pos surel/email).",
+                    newWords = listOf(
+                        Word("w43_5", "新闻", "xīnwén", "Berita warta", "Media", "收看电视新闻。", "Shōukàn diànshì xīnwén.", "Menonton siaran berita TV."),
+                        Word("w43_6", "信", "xìn", "Surat pos", "Komunikasi", "收到远方来的信。", "Shōudào yuǎnfāng lái de xìn.", "Menerima surat dari jauh."),
+                        Word("w43_7", "封", "fēng", "Pucuk surat", "Penggolong", "写了一封感谢信。", "Xiě le yì fēng gǎnxièxìn.", "Menulis sepucuk surat terima kasih."),
+                        Word("w43_8", "邮件", "yóujiàn", "Email / surel", "Digital", "发电子邮件附件。", "Fā diànzǐ yóujiàn fùjiàn.", "Mengirim lampiran email.")
+                    ),
+                    exercises = bab43Stage2Part1Exercises,
+                    exercisesPart1 = bab43Stage2Part1Exercises,
+                    exercisesPart2 = bab43Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u43_l3",
+                    title = "Kotak Surat, Daya Perangkat & Nomor Kontak",
+                    subtitle = "Kosakata 邮箱, 开机, 关机, dan 号码",
+                    grammarNote = "Operasi perangkat gawai & kontak: 邮箱 (yóuxiāng - inbox/kotak surat surel), 开机 (kāijī - menyalakan perangkat), 关机 (guānjī - mematikan perangkat), 号码 (hàomǎ - nomor telepon/kontak).",
+                    newWords = listOf(
+                        Word("w43_9", "邮箱", "yóuxiāng", "Kotak surat / inbox", "Digital", "写下电子邮箱。", "Xiě xià diànzǐ yóuxiāng.", "Tuliskan alamat inbox email."),
+                        Word("w43_10", "开机", "kāijī", "Menyalakan gawai", "Operasi", "按电源键开机。", "Àn diànyuánjiàn kāijī.", "Tekan tombol daya nyalakan gawai."),
+                        Word("w43_11", "关机", "guānjī", "Mematikan gawai", "Operasi", "乘机将手机关机。", "Chéngjī jiāng shǒujī guānjī.", "Naik pesawat matikan ponsel."),
+                        Word("w43_12", "号码", "hàomǎ", "Nomor telepon", "Komunikasi", "留下电话号码。", "Liú xià diànhuà hàomǎ.", "Tinggalkan nomor telepon.")
+                    ),
+                    exercises = bab43Stage3Part1Exercises,
+                    exercisesPart1 = bab43Stage3Part1Exercises,
+                    exercisesPart2 = bab43Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u43_l4",
+                    title = "Penerimaan Sinyal & Perhatian Tematik",
+                    subtitle = "Kosakata 收到, 受到, 受, dan 关注",
+                    grammarNote = "Pola penerimaan & perhatian: 收到 (shōudào - menerima kiriman konkret), 受到 (shòudào - menerima sambutan/dukungan abstrak), 受 (shòu - menanggung/menderita), 关注 (guānzhù - mengikuti/memperhatikan).",
+                    newWords = listOf(
+                        Word("w43_13", "收到", "shōudào", "Menerima kiriman", "Aksi", "收到合同确认函。", "Shōudào hétong quèrènhán.", "Menerima surat konfirmasi kontrak."),
+                        Word("w43_14", "受到", "shòudào", "Mendapat sambutan", "Aksi", "受到学生热烈欢迎。", "Shòudào xuésheng rèliè huānyíng.", "Mendapatkan sambutan hangat murid."),
+                        Word("w43_15", "受", "shòu", "Menanggung beban", "Sikap", "工作中不怕受累。", "Gōngzuò zhōng bú pà shòulèi.", "Dalam kerja tidak takut lelah."),
+                        Word("w43_16", "关注", "guānzhù", "Menaruh perhatian", "Pikiran", "关注事件的发展。", "Guānzhù shìjiàn de fāzhǎn.", "Memperhatikan perkembangan peristiwa.")
+                    ),
+                    exercises = bab43Stage4Part1Exercises,
+                    exercisesPart1 = bab43Stage4Part1Exercises,
+                    exercisesPart2 = bab43Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u43_l5",
+                    title = "Topik Bahasan, Game Interaktif & Evaluasi Bab 43",
+                    subtitle = "Kosakata 关于, 有关, 游戏, dan 文化",
+                    grammarNote = "Keterkaitan topik & hiburan budaya: 关于 (guānyú - tentang/mengenai topik), 有关 (yǒuguān - berkaitan/relevan), 游戏 (yóuxì - permainan game digital), 文化 (wénhuà - kebudayaan luhur).",
+                    newWords = listOf(
+                        Word("w43_17", "关于", "guānyú", "Tentang / mengenai", "Kata Depan", "关于建筑艺术的书。", "Guānyú jiànzhù yìshù de shū.", "Buku tentang seni bangunan."),
+                        Word("w43_18", "有关", "yǒuguān", "Berkaitan / relevan", "Relasi", "与天气恶劣有关。", "Yǔ tiānqì èliè yǒuguān.", "Berkaitan dengan cuaca buruk."),
+                        Word("w43_19", "游戏", "yóuxì", "Permainan / game", "Hiburan", "玩益智游戏放松。", "Wán yìzhì yóuxì fàngsōng.", "Bermain game asah otak santai."),
+                        Word("w43_20", "文化", "wénhuà", "Kebudayaan", "Sosial", "中华文化博大精深。", "Zhōnghuá wénhuà bódàjīngshēn.", "Kebudayaan Tiongkok luhur mendalam.")
+                    ),
+                    exercises = bab43Stage5Part1Exercises,
+                    exercisesPart1 = bab43Stage5Part1Exercises,
+                    exercisesPart2 = bab43Stage5Part2Exercises
+                )
+            )
         )
     )
 }
