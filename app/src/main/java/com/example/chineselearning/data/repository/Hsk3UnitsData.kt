@@ -305,6 +305,105 @@ val hsk3Units: List<UnitCourse> by lazy {
                     exercisesPart2 = bab33Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 34: Kuliner, Makanan, Buah & Cita Rasa (佳肴美食、水果甘饴与餐桌滋味)
+        UnitCourse(
+            id = "unit_34",
+            unitNumber = 34,
+            title = "Kuliner & Cita Rasa",
+            subtitle = "Hidangan lezat, kudapan manis, sensasi rasa, peralatan makan, dan aneka minuman",
+            bannerTitle = "Kuliner & Cita Rasa",
+            emoji = "🍰",
+            level = "Level 34 (HSK 3)",
+            story = stories.getOrElse(33) { stories.first() },
+            nodes = listOf(
+                PathNode("u34_n1", "Kudapan & Sensasi", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u34_l1"),
+                PathNode("u34_n2", "Cita Rasa & Menu", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u34_l2"),
+                PathNode("u34_n3", "Peralatan Makan", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u34_l3"),
+                PathNode("u34_n4", "Wadah & Minuman", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u34_l4"),
+                PathNode("u34_n5", "Es Krim & Evaluasi", Color(0xFFFFC107), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u34_l5"),
+                PathNode("u34_n6", "Kuis Cerita Bab 34", Color(0xFFFFC107), NodeIconType.BOOK, isCompleted = false, lessonId = "u34_l1"),
+                PathNode("u34_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u34_l1"),
+                PathNode("u34_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u34_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u34_l1",
+                    title = "Sensasi Tubuh & Kudapan Manis",
+                    subtitle = "Kosakata 蛋糕, 饱, 渴, dan 饿",
+                    grammarNote = "Sensasi tubuh dan perut: 饱 (bǎo - kenyang: 吃饱了), 渴 (kě - haus: 又渴又饿), 饿 (è - lapar: 肚子饿了). Makanan pesta: 蛋糕 (dàngāo - kue bolu/tart).",
+                    newWords = listOf(
+                        Word("w34_1", "蛋糕", "dàngāo", "Kue tart", "Kuliner", "朋友为他定做蛋糕。", "Péngyou wèi tā dìngzuò dàngāo.", "Teman memesankan kue tart untuknya."),
+                        Word("w34_2", "饱", "bǎo", "Kenyang", "Kondisi", "中午吃得很饱。", "Zhōngwǔ chī de hěn bǎo.", "Siang hari makan sangat kenyang."),
+                        Word("w34_3", "渴", "kě", "Haus", "Kondisi", "跑步之后口渴想喝水。", "Pǎobù zhīhòu kǒukě xiǎng hēshuǐ.", "Setelah lari haus ingin minum air."),
+                        Word("w34_4", "饿", "è", "Lapar", "Kondisi", "没吃东西肚子饿了。", "Méi chī dōngxi dùzi è le.", "Tidak makan perut sudah lapar.")
+                    ),
+                    exercises = bab34Stage1Part1Exercises,
+                    exercisesPart1 = bab34Stage1Part1Exercises,
+                    exercisesPart2 = bab34Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u34_l2",
+                    title = "Cita Rasa & Membaca Menu",
+                    subtitle = "Kosakata 甜, 糖, 尝, dan 菜单",
+                    grammarNote = "Rasa manis: 甜 (tián - manis), 糖 (táng - gula/permen). Aksi mencicipi dan memesan: 尝 (cháng - mencicipi: 尝一尝), 菜单 (càidān - daftar menu).",
+                    newWords = listOf(
+                        Word("w34_5", "甜", "tián", "Manis", "Rasa", "西瓜味道非常甜。", "Xīguā wèidào fēicháng tián.", "Semangka rasanya sangat manis."),
+                        Word("w34_6", "糖", "táng", "Gula / permen", "Kuliner", "睡觉前别吃太多糖。", "Shuìjiào qián bié chī tài duō táng.", "Sebelum tidur jangan makan terlalu banyak gula."),
+                        Word("w34_7", "尝", "cháng", "Mencicipi", "Tindakan", "快来尝尝刚做的菜。", "Kuài lái chángchang gāng zuò de cài.", "Cepatlah datang mencicipi masakan yang baru dibuat."),
+                        Word("w34_8", "菜单", "càidān", "Daftar menu", "Kuliner", "请拿一份菜单。", "Qǐng ná yí fèn càidān.", "Tolong ambilkan satu daftar menu.")
+                    ),
+                    exercises = bab34Stage2Part1Exercises,
+                    exercisesPart1 = bab34Stage2Part1Exercises,
+                    exercisesPart2 = bab34Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u34_l3",
+                    title = "Peralatan Makan di Meja Hidangan",
+                    subtitle = "Kosakata 筷子, 碗, 勺子, dan 盘子",
+                    grammarNote = "Peralatan makan meja makan: 筷子 (kuàizi - sumpit: 一双筷子), 碗 (wǎn - mangkuk: 一碗米饭), 勺子 (sháozi - sendok: 一把勺子), 盘子 (pánzi - piring saji).",
+                    newWords = listOf(
+                        Word("w34_9", "筷子", "kuàizi", "Sumpit", "Peralatan", "留学生学会用筷子。", "Liúxuéshēng xuéhuì yòng kuàizi.", "Mahasiswa asing belajar memakai sumpit."),
+                        Word("w34_10", "碗", "wǎn", "Mangkuk", "Peralatan", "早晨喝一碗牛奶。", "Zǎochen hē yì wǎn niúnǎi.", "Pagi hari minum semangkuk susu."),
+                        Word("w34_11", "勺子", "sháozi", "Sendok", "Peralatan", "喝汤可以用勺子。", "Hē tāng kěyǐ yòng sháozi.", "Minum sup bisa menggunakan sendok."),
+                        Word("w34_12", "盘子", "pánzi", "Piring", "Peralatan", "盘子里放着苹果。", "Pánzi lǐ fàng zhe píngguǒ.", "Di dalam piring ada buah apel.")
+                    ),
+                    exercises = bab34Stage3Part1Exercises,
+                    exercisesPart1 = bab34Stage3Part1Exercises,
+                    exercisesPart2 = bab34Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u34_l4",
+                    title = "Wadah Minuman & Bir Tradisional",
+                    subtitle = "Kosakata 瓶子, 饮料, 啤酒, dan 酒",
+                    grammarNote = "Wadah minuman: 瓶子 (píngzi - botol: 两瓶水). Ragam minuman meja: 饮料 (yǐnliào - minuman dingin), 啤酒 (píjiǔ - bir), 酒 (jiǔ - alkohol/arak).",
+                    newWords = listOf(
+                        Word("w34_13", "瓶子", "píngzi", "Botol", "Wadah", "把空瓶子扔进垃圾桶。", "Bǎ kōng píngzi rēng jìn lājītǒng.", "Buang botol kosong ke tempat sampah."),
+                        Word("w34_14", "饮料", "yǐnliào", "Minuman", "Minuman", "冰箱里有果汁饮料。", "Bīngxiāng lǐ yǒu guǒzhī yǐnliào.", "Di kulkas ada minuman jus buah."),
+                        Word("w34_15", "啤酒", "píjiǔ", "Bir", "Minuman", "喝一杯冰啤酒。", "Hē yì bēi bīng píjiǔ.", "Minum segelas bir dingin."),
+                        Word("w34_16", "酒", "jiǔ", "Arak / alkohol", "Minuman", "开车绝对不能喝酒。", "Kāichē juéduì bù néng hējiǔ.", "Mengemudi sama sekali tidak boleh minum alkohol.")
+                    ),
+                    exercises = bab34Stage4Part1Exercises,
+                    exercisesPart1 = bab34Stage4Part1Exercises,
+                    exercisesPart2 = bab34Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u34_l5",
+                    title = "Air Segar, Mi Instan, Es Krim & Evaluasi Bab 34",
+                    subtitle = "Kosakata 矿泉水, 方便面, 冰, dan 冰激凌",
+                    grammarNote = "Pangan cepat saji & pendingin: 矿泉水 (kuàngquánshuǐ - air mineral), 方便面 (fāngbiànmiàn - mi instan), 冰 (bīng - es batu), 冰激凌 (bīngjīlíng - es krim).",
+                    newWords = listOf(
+                        Word("w34_17", "矿泉水", "kuàngquánshuǐ", "Air mineral", "Minuman", "登山带两瓶矿泉水。", "Dēngshān dài liǎng píng kuàngquánshuǐ.", "Mendaki membawa dua botol air mineral."),
+                        Word("w34_18", "方便面", "fāngbiànmiàn", "Mi instan", "Kuliner", "在办公室吃方便面。", "Zài bàngōngshì chī fāngbiànmiàn.", "Makan mi instan di kantor."),
+                        Word("w34_19", "冰", "bīng", "Es batu", "Rasa", "在红茶里加点儿冰。", "Zài hóngchá lǐ jiā diǎnr bīng.", "Tambahkan sedikit es di dalam teh hitam."),
+                        Word("w34_20", "冰激凌", "bīngjīlíng", "Es krim", "Kudapan", "夏天喜欢吃冰激凌。", "Xiàtiān xǐhuan chī bīngjīlíng.", "Musim panas suka makan es krim.")
+                    ),
+                    exercises = bab34Stage5Part1Exercises,
+                    exercisesPart1 = bab34Stage5Part1Exercises,
+                    exercisesPart2 = bab34Stage5Part2Exercises
+                )
+            )
         )
     )
 }
