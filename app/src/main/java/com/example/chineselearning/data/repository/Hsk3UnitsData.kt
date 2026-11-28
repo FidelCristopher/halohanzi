@@ -1394,6 +1394,105 @@ val hsk3Units: List<UnitCourse> by lazy {
                     exercisesPart2 = bab44Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 45: Kesehatan Tubuh, Rumah Sakit & Pemulihan Sakit (身体安康、病痛问诊与医疗就诊)
+        UnitCourse(
+            id = "unit_45",
+            unitNumber = 45,
+            title = "Kesehatan Tubuh & Rumah Sakit",
+            subtitle = "Pasien, rawat inap, sembuh keluar RS, demam, flu, periksa dokter, dan imun kesehatan",
+            bannerTitle = "Kesehatan Tubuh",
+            emoji = "🏥",
+            level = "Level 45 (HSK 3)",
+            story = stories.getOrElse(44) { stories.first() },
+            nodes = listOf(
+                PathNode("u45_n1", "Pasien & Rawat Inap", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u45_l1"),
+                PathNode("u45_n2", "Demam, Flu & Periksa", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u45_l2"),
+                PathNode("u45_n3", "Lahir, Tua & Muda", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u45_l3"),
+                PathNode("u45_n4", "Peristiwa & Tenang", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u45_l4"),
+                PathNode("u45_n5", "Batin & Dampak Imun", Color(0xFFFFC107), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u45_l5"),
+                PathNode("u45_n6", "Kuis Cerita Bab 45", Color(0xFFFFC107), NodeIconType.BOOK, isCompleted = false, lessonId = "u45_l1"),
+                PathNode("u45_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u45_l1"),
+                PathNode("u45_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u45_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u45_l1",
+                    title = "Status Pasien, Rawat Inap & Pemulihan",
+                    subtitle = "Kosakata 病人, 住院, 出院, dan 健康",
+                    grammarNote = "Prosedur medis & kondisi badan: 病人 (bìngrén - pasien orang sakit), 住院 (zhùyuàn - rawat inap opname), 出院 (chūyuàn - pulih keluar rumah sakit), 健康 (jiànkāng - sehat jasmani bugar).",
+                    newWords = listOf(
+                        Word("w45_1", "病人", "bìngrén", "Pasien / orang sakit", "Medis", "护士询问病人状况。", "Hùshi xúnwèn bìngrén zhuàngkuàng.", "Perawat menanyakan kondisi pasien."),
+                        Word("w45_2", "住院", "zhùyuàn", "Rawat inap", "Medis", "生重病建议住院。", "Shēng zhòngbìng jiànyì zhùyuàn.", "Sakit parah disarankan rawat inap."),
+                        Word("w45_3", "出院", "chūyuàn", "Keluar RS (sembuh)", "Medis", "今天康复出院了。", "Jīntiān kāngfù chūyuàn le.", "Hari ini sembuh keluar RS."),
+                        Word("w45_4", "健康", "jiànkāng", "Sehat / kesehatan", "Kondisi", "身体永远健康。", "Shēntǐ yǒngyuǎn jiànkāng.", "Tubuh senantiasa sehat.")
+                    ),
+                    exercises = bab45Stage1Part1Exercises,
+                    exercisesPart1 = bab45Stage1Part1Exercises,
+                    exercisesPart2 = bab45Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u45_l2",
+                    title = "Gejala Demam, Flu, Cek Medis & Sensasi Tubuh",
+                    subtitle = "Kosakata 发烧, 感冒, 检查, dan 感到",
+                    grammarNote = "Gejala klinis & sensasi rasa: 发烧 (fāshāo - bersuhu badan demam), 感冒 (gǎnmào - flu/masuk angin), 检查 (jiǎnchá - pemeriksaan medis/check-up), 感到 (gǎndào - merasakan sensasi tubuh).",
+                    newWords = listOf(
+                        Word("w45_5", "发烧", "fāshāo", "Demam tinggi", "Gejala", "量体温孩子发烧了。", "Liáng tǐwēn háizi fāshāo le.", "Ukur suhu anak demam."),
+                        Word("w45_6", "感冒", "gǎnmào", "Flu / masuk angin", "Gejala", "天冷容易着凉感冒。", "Tiān lěng róngyì zháoliáng gǎnmào.", "Hari dingin mudah kena flu."),
+                        Word("w45_7", "检查", "jiǎnchá", "Memeriksa / check-up", "Medis", "仔细检查身体。", "Zǐxì jiǎnchá shēntǐ.", "Memeriksa tubuh dengan teliti."),
+                        Word("w45_8", "感到", "gǎndào", "Merasa / merasakan", "Pikiran", "感到非常疲劳。", "Gǎndào fēicháng píláo.", "Merasa sangat letih lelah.")
+                    ),
+                    exercises = bab45Stage2Part1Exercises,
+                    exercisesPart1 = bab45Stage2Part1Exercises,
+                    exercisesPart2 = bab45Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u45_l3",
+                    title = "Kelahiran, Usia Tua, Usia Muda & Penekanan Khusus",
+                    subtitle = "Kosakata 出生, 老, 年轻, dan 特别",
+                    grammarNote = "Siklus usia kehidupan: 出生 (chūshēng - lahir terlahir), 老 (lǎo - usia lanjut tua), 年轻 (niánqīng - generasi muda belia), 特别 (tèbié - istimewa/sangat khusus: 特别注意).",
+                    newWords = listOf(
+                        Word("w45_9", "出生", "chūshēng", "Lahir / terlahir", "Kehidupan", "小婴儿健康出生。", "Xiǎo yīng'ér jiànkāng chūshēng.", "Bayi kecil lahir sehat."),
+                        Word("w45_10", "老", "lǎo", "Tua / lanjut usia", "Usia", "人都会慢慢变老。", "Rén dōu huì mànmàn biàn lǎo.", "Orang akan perlahan menua."),
+                        Word("w45_11", "年轻", "niánqīng", "Muda / belia", "Usia", "年轻人追逐梦想。", "Niánqīngrén zhuīzhú mèngxiǎng.", "Kaum muda mengejar impian."),
+                        Word("w45_12", "特别", "tèbié", "Khusus / sangat", "Sifat", "生病特别注意喝水。", "Shēngbìng tèbié zhùyì hēshuǐ.", "Sakit khusus perhatikan banyak minum.")
+                    ),
+                    exercises = bab45Stage3Part1Exercises,
+                    exercisesPart1 = bab45Stage3Part1Exercises,
+                    exercisesPart2 = bab45Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u45_l4",
+                    title = "Peristiwa Klinis, Temuan Diagnostik & Emosi",
+                    subtitle = "Kosakata 发生, 发现, 担心, dan 放心",
+                    grammarNote = "Dinamika kejadian & reaksi emosi batin: 发生 (fāshēng - terjadi berlangsung), 发现 (fāxiàn - menyadari/menemukan fakta), 担心 (dānxīn - cemas khawatir), 放心 (fàngxīn - merasa lega dan tenang).",
+                    newWords = listOf(
+                        Word("w45_13", "发生", "fāshēng", "Terjadi / berlangsung", "Kejadian", "医院门口发生车祸。", "Yīyuàn ménkǒu fāshēng chēhuò.", "Di pintu RS terjadi kecelakaan."),
+                        Word("w45_14", "发现", "fāxiàn", "Menyadari / temukan", "Pikiran", "医生发现血压问题。", "Yīshēng fāxiàn xuèyā wèntí.", "Dokter menyadari masalah tensi darah."),
+                        Word("w45_15", "担心", "dānxīn", "Khawatir / cemas", "Emosi", "在门外担心病人。", "Zài mén wài dānxīn bìngrén.", "Di luar pintu cemas khawatir pasien."),
+                        Word("w45_16", "放心", "fàngxīn", "Tenang / lega hati", "Emosi", "检查正常终于放心。", "Jiǎnchá zhèngcháng zhōngyú fàngxīn.", "Pemeriksaan normal akhirnya lega.")
+                    ),
+                    exercises = bab45Stage4Part1Exercises,
+                    exercisesPart1 = bab45Stage4Part1Exercises,
+                    exercisesPart2 = bab45Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u45_l5",
+                    title = "Perhatian Medis, Kondisi Batin & Evaluasi Bab 45",
+                    subtitle = "Kosakata 注意, 心里, 重要, dan 影响",
+                    grammarNote = "Evaluasi kesehatan paripurna: 注意 (zhùyì - cermat memperhatikan), 心里 (xīnlǐ - dalam lubuk hati benak), 重要 (zhòngyào - paling krusial penting), 影响 (yǐngxiǎng - dampak pengaruh kesehatan).",
+                    newWords = listOf(
+                        Word("w45_17", "注意", "zhùyì", "Memperhatikan", "Sikap", "注意饮食清淡。", "Zhùyì yǐnshí qīngdàn.", "Memperhatikan makanan hambar."),
+                        Word("w45_18", "心里", "xīnlǐ", "Dalam hati", "Emosi", "心里感到很轻松。", "Xīnlǐ gǎndào hěn qīngsōng.", "Dalam hati merasa sangat lega."),
+                        Word("w45_19", "重要", "zhòngyào", "Penting / krusial", "Sifat", "身体健康最重要。", "Shēntǐ jiànkāng zuì zhòngyào.", "Kesehatan badan paling penting."),
+                        Word("w45_20", "影响", "yǐngxiǎng", "Dampak pengaruh", "Kondisi", "睡眠严重影响健康。", "Shuìmián yánzhòng yǐngxiǎng jiànkāng.", "Tidur sangat berdampak pada kesehatan.")
+                    ),
+                    exercises = bab45Stage5Part1Exercises,
+                    exercisesPart1 = bab45Stage5Part1Exercises,
+                    exercisesPart2 = bab45Stage5Part2Exercises
+                )
+            )
         )
     )
 }
