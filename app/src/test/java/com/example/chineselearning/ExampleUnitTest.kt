@@ -11,7 +11,7 @@ class ComprehensiveExerciseAuditTest {
     fun auditAllChaptersAndStages() {
         val allUnits = LearningRepository.units
         assertNotNull("Units must not be null", allUnits)
-        assertEquals("Total chapters must be exactly 30 (16 HSK 1 + 14 HSK 2)", 30, allUnits.size)
+        assertTrue("Total chapters must be at least 30 (16 HSK 1 + 14 HSK 2 + HSK 3)", allUnits.size >= 30)
 
         val errors = mutableListOf<String>()
 
@@ -100,6 +100,9 @@ class ComprehensiveExerciseAuditTest {
                             }
                             if (opt.iconRes == R.drawable.ic_book && !opt.label.contains("buku", ignoreCase = true) && !opt.label.contains("belajar", ignoreCase = true) && !opt.label.contains("baca", ignoreCase = true)) {
                                 errors.add("[${lesson.id} - ${ex.id}] PictureOption '${opt.label}' (${opt.id}) is using ic_book placeholder! Must use dedicated semantic VectorDrawable.")
+                            }
+                            if (unit.unitNumber >= 17 && opt.emoji.isNotEmpty()) {
+                                errors.add("[${lesson.id} - ${ex.id}] PictureOption '${opt.label}' (${opt.id}) must have empty emoji (Rule 13/14), found '${opt.emoji}'")
                             }
                             if (opt.iconRes == R.drawable.ic_cap && !opt.label.contains("topi", ignoreCase = true) && !opt.label.contains("wisuda", ignoreCase = true) && !opt.label.contains("mahasiswa", ignoreCase = true)) {
                                 errors.add("[${lesson.id} - ${ex.id}] PictureOption '${opt.label}' (${opt.id}) is using ic_cap placeholder! Must use dedicated semantic VectorDrawable.")
