@@ -1592,6 +1592,105 @@ val hsk3Units: List<UnitCourse> by lazy {
                     exercisesPart2 = bab46Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 47: Seni Panggung, Musik, Hiburan & Cerita Budaya (文艺舞台、影音雅趣与文化鉴赏)
+        UnitCourse(
+            id = "unit_47",
+            unitNumber = 47,
+            title = "Seni Musik & Hiburan Budaya",
+            subtitle = "Musik, pesta gala malam, acara pertunjukan, pelukis, cerita dongeng, dan obrolan santai",
+            bannerTitle = "Seni & Hiburan Budaya",
+            emoji = "🎭",
+            level = "Level 47 (HSK 3)",
+            story = stories.getOrElse(46) { stories.first() },
+            nodes = listOf(
+                PathNode("u47_n1", "Musik & Pesta Malam", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u47_l1"),
+                PathNode("u47_n2", "Pelukis & Cerita Buku", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u47_l2"),
+                PathNode("u47_n3", "Apresiasi & Bincang", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u47_l3"),
+                PathNode("u47_n4", "Tokoh Figur & Tiket", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u47_l4"),
+                PathNode("u47_n5", "Ketekunan & Budaya", Color(0xFFFFC107), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u47_l5"),
+                PathNode("u47_n6", "Kuis Cerita Bab 47", Color(0xFFFFC107), NodeIconType.BOOK, isCompleted = false, lessonId = "u47_l1"),
+                PathNode("u47_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u47_l1"),
+                PathNode("u47_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u47_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u47_l1",
+                    title = "Alunan Melodi, Malam Gala & Pentas Seni",
+                    subtitle = "Kosakata 音乐, 晚会, 节目, dan 表演",
+                    grammarNote = "Pentas & aktivitas panggung: 音乐 (yīnyuè - seni musik/melodi), 晚会 (wǎnhuì - pesta gala malam kesenian), 节目 (jiémù - acara/program pertunjukan), 表演 (biǎoyǎn - menampilkan atraksi seni).",
+                    newWords = listOf(
+                        Word("w47_1", "音乐", "yīnyuè", "Musik / melodi", "Seni", "听优美古典音乐。", "Tīng yōuměi gǔdiǎn yīnyuè.", "Mendengarkan musik klasik yang indah."),
+                        Word("w47_2", "晚会", "wǎnhuì", "Pesta gala malam", "Acara", "举办新年联欢晚会。", "Jǔbàn xīnnián liánhuān wǎnhuì.", "Menyelenggarakan pesta malam tahun baru."),
+                        Word("w47_3", "节目", "jiémù", "Acara pertunjukan", "Seni", "精彩的戏曲节目。", "Jīngcǎi de xìqǔ jiémù.", "Acara opera yang sangat seru."),
+                        Word("w47_4", "表演", "biǎoyǎn", "Menampilkan pentas", "Aksi", "在舞台精彩表演。", "Zài wǔtái jīngcǎi biǎoyǎn.", "Menampilkan pentas seru di panggung.")
+                    ),
+                    exercises = bab47Stage1Part1Exercises,
+                    exercisesPart1 = bab47Stage1Part1Exercises,
+                    exercisesPart2 = bab47Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u47_l2",
+                    title = "Maestro Pelukis, Kisah Klasik & Pustaka",
+                    subtitle = "Kosakata 画家, 故事, 图书馆, dan 兴趣",
+                    grammarNote = "Karya seni & literasi bacaan: 画家 (huàjiā - pelukis perupa seni), 故事 (gùshi - kisah dongeng/cerita), 图书馆 (túshūguǎn - perpustakaan kota/kampus), 兴趣 (xìngqù - minat hobi kecenderungan).",
+                    newWords = listOf(
+                        Word("w47_5", "画家", "huàjiā", "Pelukis / perupa", "Profesi", "著名国画大画家。", "Zhùmíng guóhuà dà huàjiā.", "Pelukis lukisan tradisional terkemuka."),
+                        Word("w47_6", "故事", "gùshi", "Cerita / kisah", "Sastra", "讲民间童话故事。", "Jiǎng mínjiān tónghuà gùshi.", "Menceritakan kisah dongeng rakyat."),
+                        Word("w47_7", "图书馆", "túshūguǎn", "Perpustakaan", "Lokasi", "在图书馆借阅图书。", "Zài túshūguǎn jièyuè túshū.", "Meminjam buku di perpustakaan."),
+                        Word("w47_8", "兴趣", "xìngqù", "Minat / hobi", "Karakter", "培养良好的兴趣。", "Péiyǎng liánghǎo de xìngqù.", "Membina minat yang baik.")
+                    ),
+                    exercises = bab47Stage2Part1Exercises,
+                    exercisesPart1 = bab47Stage2Part1Exercises,
+                    exercisesPart2 = bab47Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u47_l3",
+                    title = "Apresiasi Minat, Kesukaan & Obrolan Santai",
+                    subtitle = "Kosakata 感兴趣, 喜爱, 聊, dan 聊天儿",
+                    grammarNote = "Ekspresi preferensi & komunikasi santai: 感兴趣 (gǎnxìngqù - berminat/tertarik pada...), 喜爱 (xǐ’ài - menggemari/sangat menyukai), 聊 (liáo - mengobrol/berbincang), 聊天儿 (liáotiānr - mengobrol santai).",
+                    newWords = listOf(
+                        Word("w47_9", "感兴趣", "gǎnxìngqù", "Tertarik / berminat", "Pikiran", "对京剧脸谱感兴趣。", "Duì jīngjù liǎnpǔ gǎnxìngqù.", "Tertarik pada riasan topeng opera."),
+                        Word("w47_10", "喜爱", "xǐ’ài", "Menggemari", "Emosi", "深受年轻人喜爱。", "Shēnshòu niánqīngrén xǐ’ài.", "Sangat digemari kalangan muda."),
+                        Word("w47_11", "聊", "liáo", "Mengobrol / bincang", "Komunikasi", "坐在一起聊往事。", "Zuò zài yìqǐ liáo wǎngshì.", "Duduk bersama mengobrol masa lalu."),
+                        Word("w47_12", "聊天儿", "liáotiānr", "Ngobrol santai", "Komunikasi", "在庭院里聊天儿。", "Zài tíngyuàn lǐ liáotiānr.", "Ngobrol santai di halaman rumah.")
+                    ),
+                    exercises = bab47Stage3Part1Exercises,
+                    exercisesPart1 = bab47Stage3Part1Exercises,
+                    exercisesPart2 = bab47Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u47_l4",
+                    title = "Momen Perayaan, Tokoh Figur & Lembaran Tiket",
+                    subtitle = "Kosakata 节, 名人, 张, dan 聪明",
+                    grammarNote = "Penghitungan sesi, figur & lembaran: 节 (jié - sesi jam pelajaran), 名人 (míngrén - tokoh termasyhur), 张 (zhāng - kata bantu lembar kertas/tiket), 聪明 (cōngmíng - cerdas/pandai tanggap).",
+                    newWords = listOf(
+                        Word("w47_13", "节", "jié", "Jam pelajaran / sesi", "Penggolong", "上午第三节艺术课。", "Shàngwǔ dìsān jié yìshù kè.", "Pagi jam pelajaran ketiga seni."),
+                        Word("w47_14", "名人", "míngrén", "Tokoh ternama", "Sosial", "学习历史名人精神。", "Xuéxí lìshǐ míngrén jīngshén.", "Mempelajari semangat tokoh sejarah."),
+                        Word("w47_15", "张", "zhāng", "Lembar / keping", "Penggolong", "一张珍贵的门票。", "Yì zhāng zhēnguì de ménpiào.", "Selembar tiket masuk berharga."),
+                        Word("w47_16", "聪明", "cōngmíng", "Cerdas / pintar", "Karakter", "聪明伶俐的孩子。", "Cōngmíng línglì de háizi.", "Anak yang cerdas dan cerdik.")
+                    ),
+                    exercises = bab47Stage4Part1Exercises,
+                    exercisesPart1 = bab47Stage4Part1Exercises,
+                    exercisesPart2 = bab47Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u47_l5",
+                    title = "Ketekunan, Semangat, Nostalgia & Evaluasi Bab 47",
+                    subtitle = "Kosakata 认真, 热情, 好久, dan 常见",
+                    grammarNote = "Evaluasi menyeluruh apresiasi budaya: 认真 (rènzhēn - sungguh-sungguh tekun), 热情 (rèqíng - hangat ramah bersemangat), 好久 (hǎojiǔ - sudah sekian lama: 好久不见), 常见 (chángjiàn - sering dijumpai/lumrah lazim).",
+                    newWords = listOf(
+                        Word("w47_17", "认真", "rènzhēn", "Sungguh-sungguh / tekun", "Sikap", "保持认真的学习态度。", "Bǎochí rènzhēn de xuéxí tàidu.", "Menjaga sikap belajar tekun."),
+                        Word("w47_18", "热情", "rèqíng", "Ramah hangat", "Karakter", "热情接待每位观众。", "Rèqíng jiēdài měi wèi guānzhòng.", "Ramah menyambut setiap penonton."),
+                        Word("w47_19", "好久", "hǎojiǔ", "Sudah lama", "Waktu", "好久没有欢聚重逢。", "Hǎojiǔ méiyǒu huānjù chóngféng.", "Sudah lama tak berkumpul bersua."),
+                        Word("w47_20", "常见", "chángjiàn", "Sering dijumpai", "Kondisi", "北方常见的民俗装饰。", "Běifāng chángjiàn de mínsú zhuāngshì.", "Hiasan adat lumrah di utara.")
+                    ),
+                    exercises = bab47Stage5Part1Exercises,
+                    exercisesPart1 = bab47Stage5Part1Exercises,
+                    exercisesPart2 = bab47Stage5Part2Exercises
+                )
+            )
         )
     )
 }
