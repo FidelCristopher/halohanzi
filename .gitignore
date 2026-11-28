@@ -10,3 +10,5 @@
 local.properties
 .kotlin/
 docs/uploads/
+__pycache__/
+*.pyc
