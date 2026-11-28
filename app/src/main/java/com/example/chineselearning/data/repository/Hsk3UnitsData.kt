@@ -701,6 +701,105 @@ val hsk3Units: List<UnitCourse> by lazy {
                     exercisesPart2 = bab37Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 38: Transportasi Publik, Kereta Cepat, Stasiun & Mobilitas Kota (交通枢纽、车船出行与换乘路况)
+        UnitCourse(
+            id = "unit_38",
+            unitNumber = 38,
+            title = "Transportasi & Mobilitas Kota",
+            subtitle = "Mobil, sepeda, kereta cepat, stasiun, jadwal keberangkatan, dan rambu jalan",
+            bannerTitle = "Transportasi Publik",
+            emoji = "🚆",
+            level = "Level 38 (HSK 3)",
+            story = stories.getOrElse(37) { stories.first() },
+            nodes = listOf(
+                PathNode("u38_n1", "Moda Transportasi", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u38_l1"),
+                PathNode("u38_n2", "Stasiun & Transit", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u38_l2"),
+                PathNode("u38_n3", "Keberangkatan & Waktu", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u38_l3"),
+                PathNode("u38_n4", "Pengemudi & Rambu", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u38_l4"),
+                PathNode("u38_n5", "Tiket & Arah Tujuan", Color(0xFFFFC107), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u38_l5"),
+                PathNode("u38_n6", "Kuis Cerita Bab 38", Color(0xFFFFC107), NodeIconType.BOOK, isCompleted = false, lessonId = "u38_l1"),
+                PathNode("u38_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u38_l1"),
+                PathNode("u38_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u38_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u38_l1",
+                    title = "Ragam Moda Transportasi Darat & Air",
+                    subtitle = "Kosakata 汽车, 自行车, 高铁, dan 船",
+                    grammarNote = "Moda transportasi darat & perairan: 汽车 (qìchē - mobil), 自行车 (zìxíngchē - sepeda), 高铁 (gāotiě - kereta cepat), 船 (chuán - perahu/kapal). Satuan kendaraan beroda: 辆 (liàng).",
+                    newWords = listOf(
+                        Word("w38_1", "汽车", "qìchē", "Mobil", "Transportasi", "买了白色的汽车。", "Mǎi le báisè de qìchē.", "Membeli mobil putih."),
+                        Word("w38_2", "自行车", "zìxíngchē", "Sepeda", "Transportasi", "骑自行车很方便。", "Qí zìxíngchē hěn fāngbiàn.", "Bersepeda sangat praktis."),
+                        Word("w38_3", "高铁", "gāotiě", "Kereta cepat", "Transportasi", "乘坐高铁去北京。", "Chéngzuò gāotiě qù Běijīng.", "Menaiki kereta cepat ke Beijing."),
+                        Word("w38_4", "船", "chuán", "Kapal / perahu", "Transportasi", "坐轮船看夜景。", "Zuò lúnchuán kàn yèjǐng.", "Naik kapal memandang pemandangan malam.")
+                    ),
+                    exercises = bab38Stage1Part1Exercises,
+                    exercisesPart1 = bab38Stage1Part1Exercises,
+                    exercisesPart2 = bab38Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u38_l2",
+                    title = "Stasiun Transit, Mengendarai & Menjemput",
+                    subtitle = "Kosakata 站, 经过, 骑, dan 接",
+                    grammarNote = "Aktivitas transit dan mobilitas: 站 (zhàn - stasiun/halte), 经过 (jīngguò - melewati/melalui), 骑 (qí - mengendarai sepeda/motor), 接 (jiē - menjemput orang: 接朋友).",
+                    newWords = listOf(
+                        Word("w38_5", "站", "zhàn", "Stasiun / halte", "Transportasi", "下一站是市中心。", "Xià yí zhàn shì shìzhōngxīn.", "Pemberhentian berikutnya adalah pusat kota."),
+                        Word("w38_6", "经过", "jīngguò", "Melewati", "Aksi", "火车经过两座城。", "Huǒchē jīngguò liǎng zuò chéng.", "Kereta melewati dua kota."),
+                        Word("w38_7", "骑", "qí", "Mengendarai", "Aksi", "每天骑车去上班。", "Měitiān qíchē qù shàngbān.", "Setiap hari bersepeda berangkat kerja."),
+                        Word("w38_8", "接", "jiē", "Menjemput", "Aksi", "去机场接朋友。", "Qù jīchǎng jiē péngyou.", "Pergi ke bandara menjemput teman.")
+                    ),
+                    exercises = bab38Stage2Part1Exercises,
+                    exercisesPart1 = bab38Stage2Part1Exercises,
+                    exercisesPart2 = bab38Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u38_l3",
+                    title = "Keberangkatan, Meninggalkan & Keterlambatan",
+                    subtitle = "Kosakata 起飞, 离开, 出发, dan 迟到",
+                    grammarNote = "Jadwal dan ketepatan perjalanan: 起飞 (qǐfēi - pesawat lepas landas), 离开 (líkāi - meninggalkan tempat), 出发 (chūfā - berangkat jalan), 迟到 (chídào - terlambat datang).",
+                    newWords = listOf(
+                        Word("w38_9", "起飞", "qǐfēi", "Lepas landas", "Aksi", "飞机准时起飞。", "Fēijī zhǔnshí qǐfēi.", "Pesawat tepat waktu lepas landas."),
+                        Word("w38_10", "离开", "líkāi", "Meninggalkan", "Aksi", "依依不舍离开了。", "Yīyībùshě líkāi le.", "Dengan berat hati meninggalkan."),
+                        Word("w38_11", "出发", "chūfā", "Berangkat", "Aksi", "清晨准时出发。", "Qīngchén zhǔnshí chūfā.", "Pagi hari tepat waktu berangkat."),
+                        Word("w38_12", "迟到", "chídào", "Terlambat", "Waktu", "路上堵车迟到了。", "Lùshang dǔchē chídào le.", "Jalan macet terlambat.")
+                    ),
+                    exercises = bab38Stage3Part1Exercises,
+                    exercisesPart1 = bab38Stage3Part1Exercises,
+                    exercisesPart2 = bab38Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u38_l4",
+                    title = "Kemudahan Akses, Pengemudi & Sinyal Jalan",
+                    subtitle = "Kosakata 方便, 辆, 司机, dan 红绿灯",
+                    grammarNote = "Kelancaran transportasi darat: 方便 (fāngbiàn - praktis/mudah), 辆 (liàng - penggolong kendaraan), 司机 (sījī - supir pengemudi), 红绿灯 (hóng-lǜdēng - lampu lalu lintas).",
+                    newWords = listOf(
+                        Word("w38_13", "方便", "fāngbiàn", "Praktis / mudah", "Sifat", "交通非常方便。", "Jiāotōng fēicháng fāngbiàn.", "Transportasi sangat praktis."),
+                        Word("w38_14", "辆", "liàng", "Unit kendaraan", "Penggolong", "一辆黑色小汽车。", "Yí liàng hēisè xiǎo qìchē.", "Sebuah mobil kecil hitam."),
+                        Word("w38_15", "司机", "sījī", "Supir / pengemudi", "Profesi", "出租车司机师傅。", "Chūzūchē sījī shīfu.", "Pak supir taksi."),
+                        Word("w38_16", "红绿灯", "hóng-lǜdēng", "Lampu lalu lintas", "Lalin", "过路口看红绿灯。", "Guò lùkǒu kàn hóng-lǜdēng.", "Lewat persimpangan lihat lampu lalu lintas.")
+                    ),
+                    exercises = bab38Stage4Part1Exercises,
+                    exercisesPart1 = bab38Stage4Part1Exercises,
+                    exercisesPart2 = bab38Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u38_l5",
+                    title = "Pemeriksaan Tiket, Jadwal Kereta & Evaluasi Bab 38",
+                    subtitle = "Kosakata 检票, 晚点, 方向, dan 向",
+                    grammarNote = "Pemeriksaan dan orientasi arah: 检票 (jiǎnpiào - tap periksa tiket masuk), 晚点 (wǎndiǎn - delay/terlambat jadwal), 方向 (fāngxiàng - arah tujuan), 向 (xiàng - menuju/ke arah: 向前走, 向右转).",
+                    newWords = listOf(
+                        Word("w38_17", "检票", "jiǎnpiào", "Periksa tiket", "Aksi", "排队刷卡检票。", "Páiduì shuākǎ jiǎnpiào.", "Mengantre tap periksa tiket."),
+                        Word("w38_18", "晚点", "wǎndiǎn", "Delay / telat", "Waktu", "列车晚点两小时。", "Lièchē wǎndiǎn liǎng xiǎoshí.", "Kereta delay dua jam."),
+                        Word("w38_19", "方向", "fāngxiàng", "Arah / haluan", "Arah", "迷失前进方向。", "Míshī qiánjìn fāngxiàng.", "Kehilangan arah maju."),
+                        Word("w38_20", "向", "xiàng", "Menuju / ke arah", "Arah", "一直向前走。", "Yìzhí xiàng qián zǒu.", "Lurus terus ke arah depan.")
+                    ),
+                    exercises = bab38Stage5Part1Exercises,
+                    exercisesPart1 = bab38Stage5Part1Exercises,
+                    exercisesPart2 = bab38Stage5Part2Exercises
+                )
+            )
         )
     )
 }
