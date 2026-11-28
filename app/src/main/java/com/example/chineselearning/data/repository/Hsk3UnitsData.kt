@@ -2087,6 +2087,105 @@ val hsk3Units: List<UnitCourse> by lazy {
                     exercisesPart2 = bab51Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 52: Konstruksi Kalimat 把 (bǎ) dan 被 (bèi), Aksi Dinamis & Perubahan (把字句式、被动形态与动作变换)
+        UnitCourse(
+            id = "unit_52",
+            unitNumber = 52,
+            title = "Pola Kalimat 把 & 被",
+            subtitle = "Struktur 把, pasif 被, berubah jadi, memisahkan, selesai, menjumpai, bekerja, dan cara metode",
+            bannerTitle = "Pola Kalimat 把 & 被",
+            emoji = "🔄",
+            level = "Level 52 (HSK 3)",
+            story = stories.getOrElse(51) { stories.first() },
+            nodes = listOf(
+                PathNode("u52_n1", "Pola 把 & Bentuk 被", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u52_l1"),
+                PathNode("u52_n2", "Selesai & Berjumpa", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u52_l2"),
+                PathNode("u52_n3", "Bekerja, Pakai & Bantu", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u52_l3"),
+                PathNode("u52_n4", "Kemajuan & Metode", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u52_l4"),
+                PathNode("u52_n5", "Pilihan & Kepastian", Color(0xFFFFC107), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u52_l5"),
+                PathNode("u52_n6", "Kuis Cerita Bab 52", Color(0xFFFFC107), NodeIconType.BOOK, isCompleted = false, lessonId = "u52_l1"),
+                PathNode("u52_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u52_l1"),
+                PathNode("u52_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u52_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u52_l1",
+                    title = "Konstruksi Predikat 把 & Bentuk Pasif 被",
+                    subtitle = "Kosakata 把, 被, 变成, dan 分开",
+                    grammarNote = "Konstruksi kalimat penanganan objek & pasif: 把 (bǎ - memindahkan/menangani objek), 被 (bèi - penanda pasif oleh...), 变成 (biànchéng - berubah menjadi), 分开 (fēnkāi - memisahkan).",
+                    newWords = listOf(
+                        Word("w52_1", "把", "bǎ", "Partikel disposisi bǎ", "Tata Bahasa", "把桌子擦拭干净。", "Bǎ zhuōzi cāshì gānjìng.", "Membersihkan meja sampai bersih."),
+                        Word("w52_2", "被", "bèi", "Oleh (penanda pasif)", "Tata Bahasa", "自行车被树枝砸伤。", "Zìxíngchē bèi shùzhī záshāng.", "Sepeda tertimpa dahan pohon."),
+                        Word("w52_3", "变成", "biànchéng", "Berubah menjadi", "Aksi", "沙漠变成了绿洲。", "Shāmò biànchéng le lǜzhōu.", "Gurun berubah jadi oase."),
+                        Word("w52_4", "分开", "fēnkāi", "Memisahkan", "Aksi", "把各类垃圾分开。", "Bǎ gèlèi lājī fēnkāi.", "Memisahkan aneka jenis sampah.")
+                    ),
+                    exercises = bab52Stage1Part1Exercises,
+                    exercisesPart1 = bab52Stage1Part1Exercises,
+                    exercisesPart2 = bab52Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u52_l2",
+                    title = "Penuntasan Aksi, Perjumpaan & Permulaan",
+                    subtitle = "Kosakata 结束, 遇到, 遇见, dan 起",
+                    grammarNote = "Penyelesaian aksi & perjumpaan tak sengaja: 结束 (jiéshù - berakhir selesai), 遇到 (yùdào - menjumpai kendala masalah), 遇见 (yùjiàn - bertemu secara kebetulan), 起 (qǐ - bangkit/bangun).",
+                    newWords = listOf(
+                        Word("w52_5", "结束", "jiéshù", "Selesai / berakhir", "Aksi", "期末考试圆满结束。", "Qīmò kǎoshì yuánmǎn jiéshù.", "Ujian akhir selesai tuntas."),
+                        Word("w52_6", "遇到", "yùdào", "Menjumpai kendala", "Aksi", "人生路上遇到挫折。", "Rénshēng lùshang yùdào cuòzhé.", "Menjumpai rintangan dalam hidup."),
+                        Word("w52_7", "遇见", "yùjiàn", "Bertemu kebetulan", "Aksi", "意外遇见了老邻居。", "Yìwài yùjiàn le lǎolínjū.", "Kebetulan bertemu tetangga lama."),
+                        Word("w52_8", "起", "qǐ", "Bangkit / bangun", "Aksi", "每天早起出门晨跑。", "Měitiān zǎoqǐ chūmén chénpǎo.", "Setiap hari bangun pagi lari.")
+                    ),
+                    exercises = bab52Stage2Part1Exercises,
+                    exercisesPart1 = bab52Stage2Part1Exercises,
+                    exercisesPart2 = bab52Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u52_l3",
+                    title = "Tindakan Nyata, Pemanfaatan & Bantuan",
+                    subtitle = "Kosakata 干, 用, 有用, dan 帮助",
+                    grammarNote = "Kerja giat & pemanfaatan sarana: 干 (gàn - mengerjakan/bekerja giat), 用 (yòng - menggunakan alat/sarana), 有用 (yǒuyòng - bermanfaat/berguna), 帮助 (bāngzhù - menolong membantu).",
+                    newWords = listOf(
+                        Word("w52_9", "干", "gàn", "Bekerja / mengerjakan", "Aksi", "齐心协力加油干。", "Qíxīnxiélì jiāyóu gàn.", "Bahu membahu bekerja giat."),
+                        Word("w52_10", "用", "yòng", "Menggunakan / memakai", "Aksi", "习惯用手机管理日程。", "Xíguàn yòng shǒujī guǎnlǐ rìchéng.", "Terbiasa pakai ponsel kelola jadwal."),
+                        Word("w52_11", "有用", "yǒuyòng", "Berguna / berfaedah", "Sifat", "学习方法很有用。", "Xuéxí fāngfǎ hěn yǒuyòng.", "Metode belajar amat bermanfaat."),
+                        Word("w52_12", "帮助", "bāngzhù", "Membantu / menolong", "Aksi", "主动提供热情帮助。", "Zhǔdòng tígōng rèqíng bāngzhù.", "Inisiatif memberi bantuan tulus.")
+                    ),
+                    exercises = bab52Stage3Part1Exercises,
+                    exercisesPart1 = bab52Stage3Part1Exercises,
+                    exercisesPart2 = bab52Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u52_l4",
+                    title = "Pertumbuhan, Solusi Metodis & Kemudahan",
+                    subtitle = "Kosakata 发展, 方法, 简单, dan 容易",
+                    grammarNote = "Kemajuan & tingkat kepraktisan: 发展 (fāzhǎn - berkembang pesat), 方法 (fāngfǎ - cara kerja/metode sistematis), 简单 (jiǎndān - ringkas sederhana), 容易 (róngyì - gampang/mudah dilaksanakan).",
+                    newWords = listOf(
+                        Word("w52_13", "发展", "fāzhǎn", "Kemajuan / berkembang", "Keadaan", "产业迎来快速发展。", "Chǎnyè yínglái kuàisù fāzhǎn.", "Sektor industri raih kemajuan cepat."),
+                        Word("w52_14", "方法", "fāngfǎ", "Metode / cara kerja", "Konsep", "掌握科学高效的方法。", "Zhǎngwò kēxué gāoxiào de fāngfǎ.", "Menguasai cara ilmiah efisien."),
+                        Word("w52_15", "简单", "jiǎndān", "Sederhana / ringkas", "Sifat", "操作面板非常简单。", "Cāozuò miànbǎn fēicháng jiǎndān.", "Panel operasi amat sederhana."),
+                        Word("w52_16", "容易", "róngyì", "Mudah / gampang", "Sifat", "试卷相对容易做完。", "Shìjuàn xiāngduì róngyì zuòwán.", "Soal ujian relatif mudah selesai.")
+                    ),
+                    exercises = bab52Stage4Part1Exercises,
+                    exercisesPart1 = bab52Stage4Part1Exercises,
+                    exercisesPart2 = bab52Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u52_l5",
+                    title = "Alternatif Pilihan, Ketidakhadiran & Evaluasi Bab 52",
+                    subtitle = "Kosakata 选择, 不见, 不行, dan 行",
+                    grammarNote = "Evaluasi keputusan & kepastian: 选择 (xuǎnzé - memilih alternatif), 不见 (bújiàn - hilang raib tak tampak), 不行 (bùxíng - tidak boleh/tak bisa), 行 (xíng - bisa/boleh oke).",
+                    newWords = listOf(
+                        Word("w52_17", "选择", "xuǎnzé", "Memilih / opsi", "Aksi", "做出慎重的重要选择。", "Zuòchū shènzhòng de zhòngyào xuǎnzé.", "Membuat pilihan penting matang."),
+                        Word("w52_18", "不见", "bújiàn", "Hilang / raib", "Keadaan", "口袋里手套不见了。", "Kǒudài lǐ shǒutào bújiàn le.", "Sarung tangan di saku lenyap."),
+                        Word("w52_19", "不行", "bùxíng", "Tidak boleh / tak bisa", "Penilaian", "横穿公路绝对不行。", "Héngchuān gōnglù juéduì bùxíng.", "Menyeberang jalan tol tidak boleh."),
+                        Word("w52_20", "行", "xíng", "Boleh / bisa", "Penilaian", "明天去晨跑行不行。", "Míngtiān qù chénpǎo xíngbùxíng.", "Besok lari pagi boleh tidak.")
+                    ),
+                    exercises = bab52Stage5Part1Exercises,
+                    exercisesPart1 = bab52Stage5Part1Exercises,
+                    exercisesPart2 = bab52Stage5Part2Exercises
+                )
+            )
         )
     )
 }
