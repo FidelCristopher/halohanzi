@@ -1790,6 +1790,105 @@ val hsk3Units: List<UnitCourse> by lazy {
                     exercisesPart2 = bab48Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 49: Fenomena Cuaca, Suhu Udara & Siklus Empat Musim (风云气象、四时冷暖与自然天象)
+        UnitCourse(
+            id = "unit_49",
+            unitNumber = 49,
+            title = "Fenomena Cuaca & Empat Musim",
+            subtitle = "Angin, bertiup, sejuk, musim semi, panas, gugur, dingin, empat musim, dan variasi iklim",
+            bannerTitle = "Cuaca & Empat Musim",
+            emoji = "🌤️",
+            level = "Level 49 (HSK 3)",
+            story = stories.getOrElse(48) { stories.first() },
+            nodes = listOf(
+                PathNode("u49_n1", "Angin & Musim Semi", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u49_l1"),
+                PathNode("u49_n2", "Panas, Gugur & Dingin", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u49_l2"),
+                PathNode("u49_n3", "Siklus Musim & Selisih", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u49_l3"),
+                PathNode("u49_n4", "Perubahan & Derajat", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u49_l4"),
+                PathNode("u49_n5", "Penegasan & Prediksi", Color(0xFFFFC107), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u49_l5"),
+                PathNode("u49_n6", "Kuis Cerita Bab 49", Color(0xFFFFC107), NodeIconType.BOOK, isCompleted = false, lessonId = "u49_l1"),
+                PathNode("u49_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u49_l1"),
+                PathNode("u49_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u49_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u49_l1",
+                    title = "Tiupan Angin, Sejuk Udara & Musim Semi",
+                    subtitle = "Kosakata 风, 刮, 凉快, dan 春天",
+                    grammarNote = "Hembusan angin & kesejukan semi: 风 (fēng - angin), 刮 (guā - bertiup kencang), 凉快 (liángkuai - sejuk menyegarkan), 春天 (chūntiān - musim semi mekar).",
+                    newWords = listOf(
+                        Word("w49_1", "风", "fēng", "Angin", "Cuaca", "微风吹拂海面。", "Wēifēng chuīfú hǎimiàn.", "Angin sepoi meniup permukaan laut."),
+                        Word("w49_2", "刮", "guā", "Bertiup kencang", "Cuaca", "外面刮起大风。", "Wàimiàn guāqǐ dàfēng.", "Di luar bertiup angin kencang."),
+                        Word("w49_3", "凉快", "liángkuai", "Sejuk / adem", "Sifat", "雨后天气凉快。", "Yǔ hòu tiānqì liángkuai.", "Sehabis hujan cuaca sejuk."),
+                        Word("w49_4", "春天", "chūntiān", "Musim semi", "Musim", "春天万物复苏。", "Chūntiān wànwù fùsū.", "Musim semi semesta bangkit.")
+                    ),
+                    exercises = bab49Stage1Part1Exercises,
+                    exercisesPart1 = bab49Stage1Part1Exercises,
+                    exercisesPart2 = bab49Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u49_l2",
+                    title = "Musim Panas, Musim Gugur & Musim Dingin",
+                    subtitle = "Kosakata 夏天, 秋天, 冬天, dan 四季",
+                    grammarNote = "Siklus empat musim tahunan: 夏天 (xiàtiān - musim panas), 秋天 (qiūtiān - musim gugur), 冬天 (dōngtiān - musim dingin), 四季 (sìjì - empat musim setahun).",
+                    newWords = listOf(
+                        Word("w49_5", "夏天", "xiàtiān", "Musim panas", "Musim", "夏天去海边游泳。", "Xiàtiān qù hǎibiān yóuyǒng.", "Musim panas berenang di laut."),
+                        Word("w49_6", "秋天", "qiūtiān", "Musim gugur", "Musim", "秋天果实丰收。", "Qiūtiān guǒshí fēngshōu.", "Musim gugur panen buah."),
+                        Word("w49_7", "冬天", "dōngtiān", "Musim dingin", "Musim", "北方冬天常下雪。", "Běifāng dōngtiān cháng xiàxuě.", "Musim dingin utara sering salju."),
+                        Word("w49_8", "四季", "sìjì", "Empat musim", "Waktu", "一年四季景色迷人。", "Yìnián sìjì jǐngsè mírén.", "Empat musim panoramanya memikat.")
+                    ),
+                    exercises = bab49Stage2Part1Exercises,
+                    exercisesPart1 = bab49Stage2Part1Exercises,
+                    exercisesPart2 = bab49Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u49_l3",
+                    title = "Siklus Musiman, Komparasi Relatif & Selisih",
+                    subtitle = "Kosakata 季节, 季, 比较, dan 差",
+                    grammarNote = "Kategori musim & komparasi: 季节 (jìjié - musim cuaca), 季 (jì - periode musim/triwulan), 比较 (bǐjiào - diperbandingkan/lumayan agak), 差 (chà - selisih/kurang memuaskan).",
+                    newWords = listOf(
+                        Word("w49_9", "季节", "jìjié", "Musim", "Waktu", "最喜欢的季节。", "Zuì xǐhuan de jìjié.", "Musim yang paling disukai."),
+                        Word("w49_10", "季", "jì", "Periode musim", "Waktu", "雨季检查排水。", "Yǔjì jiǎnchá páishuǐ.", "Musim hujan periksa saluran air."),
+                        Word("w49_11", "比较", "bǐjiào", "Dibandingkan / lumayan", "Keterangan", "今天天气比较暖和。", "Jīntiān tiānqì bǐjiào nuǎnhuo.", "Hari ini cuaca lumayan hangat."),
+                        Word("w49_12", "差", "chà", "Kurang / buruk", "Sifat", "空气质量比较差。", "Kōngqì zhìliàng bǐjiào chà.", "Kualitas udara agak buruk.")
+                    ),
+                    exercises = bab49Stage3Part1Exercises,
+                    exercisesPart1 = bab49Stage3Part1Exercises,
+                    exercisesPart2 = bab49Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u49_l4",
+                    title = "Kemiripan Derajat, Perubahan Suhu & Titik Ekstrem",
+                    subtitle = "Kosakata 差不多, 变化, 变, dan 极",
+                    grammarNote = "Derajat kemiripan & fluktuasi iklim: 差不多 (chàbuduō - kira-kira sama/mirip), 变化 (biànhuà - perubahan variasi iklim), 变 (biàn - berubah menjadi), 极 (jí - amat sangat dingin/panas: 暖和极了).",
+                    newWords = listOf(
+                        Word("w49_13", "差不多", "chàbuduō", "Hampir sama / mirip", "Keterangan", "最高气温差不多三十度。", "Zuìgāo qìwēn chàbuduō sānshí dù.", "Suhu tertinggi hampir sama 30 derajat."),
+                        Word("w49_14", "变化", "biànhuà", "Perubahan", "Keadaan", "山区天气变化迅速。", "Shānqū tiānqì biànhuà xùnsù.", "Cuaca pegunungan berubah cepat."),
+                        Word("w49_15", "变", "biàn", "Berubah menjadi", "Aksi", "天色突然变暗。", "Tiānsè tūrán biàn àn.", "Warna langit mendadak berubah gelap."),
+                        Word("w49_16", "极", "jí", "Amat sangat", "Keterangan", "喝热汤感觉暖和极了。", "Hē rètāng gǎnjué nuǎnhuo jíle.", "Minum sup panas terasa hangat sekali.")
+                    ),
+                    exercises = bab49Stage4Part1Exercises,
+                    exercisesPart1 = bab49Stage4Part1Exercises,
+                    exercisesPart2 = bab49Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u49_l5",
+                    title = "Penegasan Derajat, Persepsi Visual & Evaluasi Bab 49",
+                    subtitle = "Kosakata 挺, 更, 好像, dan 看来",
+                    grammarNote = "Evaluasi menyeluruh dinamika cuaca: 挺 (tǐng - cukup/lumayan), 更 (gèng - lebih lagi/makin), 好像 (hǎoxiàng - seolah-olah/tampaknya), 看来 (kànlái - rupanya/terlihat dari tanda alam).",
+                    newWords = listOf(
+                        Word("w49_17", "挺", "tǐng", "Cukup / lumayan", "Keterangan", "今天天气挺好。", "Jīntiān tiānqì tǐng hǎo.", "Hari ini cuaca cukup bagus."),
+                        Word("w49_18", "更", "gèng", "Makin / lebih", "Keterangan", "山顶气温更加寒冷。", "Shāndǐng qìwēn gèngjiā hánlěng.", "Suhu puncak makin dingin."),
+                        Word("w49_19", "好像", "hǎoxiàng", "Tampaknya / seolah", "Pikiran", "好像要下大雨。", "Hǎoxiàng yào xià dàyǔ.", "Tampaknya akan turun hujan lebat."),
+                        Word("w49_20", "看来", "kànlái", "Rupanya terlihat", "Keterangan", "看来明天可以登山。", "Kànlái míngtiān kěyǐ dēngshān.", "Rupanya besok bisa mendaki.")
+                    ),
+                    exercises = bab49Stage5Part1Exercises,
+                    exercisesPart1 = bab49Stage5Part1Exercises,
+                    exercisesPart2 = bab49Stage5Part2Exercises
+                )
+            )
         )
     )
 }
