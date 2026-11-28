@@ -602,6 +602,105 @@ val hsk3Units: List<UnitCourse> by lazy {
                     exercisesPart2 = bab36Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 37: Arah Mata Angin, Tata Ruang & Geografi Wilayah (四方八位、地理空间与城市脉络)
+        UnitCourse(
+            id = "unit_37",
+            unitNumber = 37,
+            title = "Arah Mata Angin & Kota",
+            subtitle = "Empat penjuru, delapan arah kompas, titik pusat, lanskap kota, dan persimpangan",
+            bannerTitle = "Arah Mata Angin & Kota",
+            emoji = "🧭",
+            level = "Level 37 (HSK 3)",
+            story = stories.getOrElse(36) { stories.first() },
+            nodes = listOf(
+                PathNode("u37_n1", "Timur & Barat", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u37_l1"),
+                PathNode("u37_n2", "Selatan & Utara", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u37_l2"),
+                PathNode("u37_n3", "Penjuru Intermediat", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u37_l3"),
+                PathNode("u37_n4", "Pusat & Metropolitan", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u37_l4"),
+                PathNode("u37_n5", "Jalan & Persimpangan", Color(0xFFFFC107), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u37_l5"),
+                PathNode("u37_n6", "Kuis Cerita Bab 37", Color(0xFFFFC107), NodeIconType.BOOK, isCompleted = false, lessonId = "u37_l1"),
+                PathNode("u37_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u37_l1"),
+                PathNode("u37_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u37_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u37_l1",
+                    title = "Empat Penjuru Utama Timur & Barat",
+                    subtitle = "Kosakata 东, 东方, 西, dan 西方",
+                    grammarNote = "Mata angin timur-barat: 东 (dōng - timur), 东方 (dōngfāng - kawasan timur), 西 (xī - barat), 西方 (xīfāng - negeri/arah barat). Contoh: 朝东 (menghadap ke timur), 西方文化 (budaya barat).",
+                    newWords = listOf(
+                        Word("w37_1", "东", "dōng", "Timur", "Arah", "太阳从东方升起。", "Tàiyáng cóng dōngfāng shēngqǐ.", "Matahari terbit dari timur."),
+                        Word("w37_2", "东方", "dōngfāng", "Arah timur", "Arah", "中国位于东方。", "Zhōngguó wèiyú dōngfāng.", "Tiongkok terletak di timur."),
+                        Word("w37_3", "西", "xī", "Barat", "Arah", "太阳从西方落下。", "Tàiyáng cóng xīfāng luòxià.", "Matahari terbenam di barat."),
+                        Word("w37_4", "西方", "xīfāng", "Arah barat", "Arah", "了解西方文化。", "Liǎojiě xīfāng wénhuà.", "Memahami budaya barat.")
+                    ),
+                    exercises = bab37Stage1Part1Exercises,
+                    exercisesPart1 = bab37Stage1Part1Exercises,
+                    exercisesPart2 = bab37Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u37_l2",
+                    title = "Mata Angin Utara, Selatan & Kawasan Regional",
+                    subtitle = "Kosakata 南, 南方, 北, dan 北方",
+                    grammarNote = "Mata angin selatan-utara: 南 (nán - selatan), 南方 (nánfāng - daerah selatan), 北 (běi - utara), 北方 (běifāng - daerah utara). Perbedaan iklim: 南方温暖 (selatan hangat), 北方下雪 (utara bersalju).",
+                    newWords = listOf(
+                        Word("w37_5", "南", "nán", "Selatan", "Arah", "候鸟飞向南方。", "Hòuniǎo fēi xiàng nánfāng.", "Burung terbang ke selatan."),
+                        Word("w37_6", "南方", "nánfāng", "Daerah selatan", "Arah", "南方气候温暖。", "Nánfāng qìhòu wēnnuǎn.", "Iklim selatan hangat."),
+                        Word("w37_7", "北", "běi", "Utara", "Arah", "北京位于北部。", "Běijīng wèiyú běibù.", "Beijing terletak di utara."),
+                        Word("w37_8", "北方", "běifāng", "Daerah utara", "Arah", "北方冬天很冷。", "Běifāng dōngtiān hěn lěng.", "Musim dingin di utara sangat dingin.")
+                    ),
+                    exercises = bab37Stage2Part1Exercises,
+                    exercisesPart1 = bab37Stage2Part1Exercises,
+                    exercisesPart2 = bab37Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u37_l3",
+                    title = "Arah Penjuru Diagonal Intermediat",
+                    subtitle = "Kosakata 东北, 东南, 西北, dan 西南",
+                    grammarNote = "Delapan penjuru mata angin intermediat: 东北 (dōngběi - timur laut), 东南 (dōngnán - tenggara), 西北 (xīběi - barat laut), 西南 (xīnán - barat daya).",
+                    newWords = listOf(
+                        Word("w37_9", "东北", "dōngběi", "Timur laut", "Arah", "东北冬天雪景美。", "Dōngběi dōngtiān xuějǐng měi.", "Salju musim dingin di timur laut indah."),
+                        Word("w37_10", "东南", "dōngnán", "Tenggara", "Arah", "上海在东南部。", "Shànghǎi zài dōngnánbù.", "Shanghai berada di bagian tenggara."),
+                        Word("w37_11", "西北", "xīběi", "Barat laut", "Arah", "西北地区很广阔。", "Xīběi dìqū hěn guǎngkuò.", "Kawasan barat laut sangat luas."),
+                        Word("w37_12", "西南", "xīnán", "Barat daya", "Arah", "四川在西南地区。", "Sìchuān zài xīnán dìqū.", "Sichuan ada di kawasan barat daya.")
+                    ),
+                    exercises = bab37Stage3Part1Exercises,
+                    exercisesPart1 = bab37Stage3Part1Exercises,
+                    exercisesPart2 = bab37Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u37_l4",
+                    title = "Titik Tengah & Lanskap Metropolitan",
+                    subtitle = "Kosakata 中, 中间, 城市, dan 市",
+                    grammarNote = "Titik sentral & wilayah perkotaan: 中 (zhōng - tengah/dalam: 心中), 中间 (zhōngjiān - di antara/tengah), 城市 (chéngshì - kota perkotaan), 市 (shì - kota administratif: 北京市).",
+                    newWords = listOf(
+                        Word("w37_13", "中", "zhōng", "Tengah / dalam", "Posisi", "这事在心中有数。", "Zhè shì zài xīnzhōng yǒushù.", "Hal ini sudah dipahami dalam hati."),
+                        Word("w37_14", "中间", "zhōngjiān", "Di tengah", "Posisi", "坐在排的最中间。", "Zuò zài pái de zuì zhōngjiān.", "Duduk di paling tengah baris."),
+                        Word("w37_15", "城市", "chéngshì", "Kota", "Tempat", "现代城市发展快。", "Xiàndài chéngshì fāzhǎn kuài.", "Kota modern berkembang cepat."),
+                        Word("w37_16", "市", "shì", "Kota administratif", "Wilayah", "北京市本地人。", "Běijīng shì běndì rén.", "Orang asli Kota Beijing.")
+                    ),
+                    exercises = bab37Stage4Part1Exercises,
+                    exercisesPart1 = bab37Stage4Part1Exercises,
+                    exercisesPart2 = bab37Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u37_l5",
+                    title = "Sistem Jalan Raya, Simpang Navigasi & Evaluasi Bab 37",
+                    subtitle = "Kosakata 街, 马路, 路边, dan 路口",
+                    grammarNote = "Navigasi jalan perkotaan: 街 (jiē - jalanan kota: 商业街), 马路 (mǎlù - jalan raya besar), 路边 (lùbiān - tepi jalan), 路口 (lùkǒu - persimpangan jalan: 十字路口).",
+                    newWords = listOf(
+                        Word("w37_17", "街", "jiē", "Jalan kota", "Fasilitas", "商业街很热闹。", "Shāngyè jiē hěn rènao.", "Jalan komersial sangat ramai."),
+                        Word("w37_18", "马路", "mǎlù", "Jalan raya", "Fasilitas", "过马路走斑马线。", "Guò mǎlù zǒu bānmǎxiàn.", "Menyeberang jalan lewat zebra cross."),
+                        Word("w37_19", "路边", "lùbiān", "Tepi jalan", "Posisi", "车停在路边。", "Chē tíng zài lùbiān.", "Mobil parkir di tepi jalan."),
+                        Word("w37_20", "路口", "lùkǒu", "Persimpangan", "Posisi", "在十字路口向右转。", "Zài shízì lùkǒu xiàng yòu zhuǎn.", "Di persimpangan jalan belok kanan.")
+                    ),
+                    exercises = bab37Stage5Part1Exercises,
+                    exercisesPart1 = bab37Stage5Part1Exercises,
+                    exercisesPart2 = bab37Stage5Part2Exercises
+                )
+            )
         )
     )
 }
