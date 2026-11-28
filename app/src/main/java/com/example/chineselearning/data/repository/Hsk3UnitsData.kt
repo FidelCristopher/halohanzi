@@ -1097,6 +1097,105 @@ val hsk3Units: List<UnitCourse> by lazy {
                     exercisesPart2 = bab41Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 42: Dunia Kerja, Rapat Kantor & Administrasi Bisnis (职场办公、业务统筹与会议协作)
+        UnitCourse(
+            id = "unit_42",
+            unitNumber = 42,
+            title = "Dunia Kerja & Kantor",
+            subtitle = "Ruang kantor, rekan kerja, manajer, rapat dinas, cuti, dan solusi masalah",
+            bannerTitle = "Dunia Kerja & Kantor",
+            emoji = "💼",
+            level = "Level 42 (HSK 3)",
+            story = stories.getOrElse(41) { stories.first() },
+            nodes = listOf(
+                PathNode("u42_n1", "Kantor & Manajer", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u42_l1"),
+                PathNode("u42_n2", "Rapat & Persetujuan", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u42_l2"),
+                PathNode("u42_n3", "Target & Standar Kerja", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u42_l3"),
+                PathNode("u42_n4", "Izin Cuti & Layanan", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u42_l4"),
+                PathNode("u42_n5", "Staf & Solusi Masalah", Color(0xFFFFC107), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u42_l5"),
+                PathNode("u42_n6", "Kuis Cerita Bab 42", Color(0xFFFFC107), NodeIconType.BOOK, isCompleted = false, lessonId = "u42_l1"),
+                PathNode("u42_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u42_l1"),
+                PathNode("u42_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u42_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u42_l1",
+                    title = "Ruang Kerja Kantor, Rekan & Manajer",
+                    subtitle = "Kosakata 办公室, 同事, 经理, dan 工作日",
+                    grammarNote = "Ruang kerja & hierarki kantor: 办公室 (bàngōngshì - ruang kerja kantor), 同事 (tóngshì - rekan kerja), 经理 (jīnglǐ - manajer/pimpinan), 工作日 (gōngzuòrì - hari kerja resmi).",
+                    newWords = listOf(
+                        Word("w42_1", "办公室", "bàngōngshì", "Ruang kantor", "Kantor", "在办公室看文件。", "Zài bàngōngshì kàn wénjiàn.", "Di kantor memeriksa berkas."),
+                        Word("w42_2", "同事", "tóngshì", "Rekan kerja", "Profesi", "和部门同事配合。", "Hé bùmén tóngshì pèihé.", "Bekerja sama dengan rekan kerja."),
+                        Word("w42_3", "经理", "jīnglǐ", "Manajer", "Profesi", "部门经理表扬表现。", "Bùmén jīnglǐ biǎoyáng biǎoxiàn.", "Manajer bagian memuji performa kerja."),
+                        Word("w42_4", "工作日", "gōngzuòrì", "Hari kerja", "Waktu", "周一至周五工作日。", "Zhōuyī zhì zhōuwǔ gōngzuòrì.", "Senin hingga Jumat adalah hari kerja.")
+                    ),
+                    exercises = bab42Stage1Part1Exercises,
+                    exercisesPart1 = bab42Stage1Part1Exercises,
+                    exercisesPart2 = bab42Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u42_l2",
+                    title = "Forum Rapat, Pertemuan & Kemampuan",
+                    subtitle = "Kosakata 会议, 开会, 会, dan 同意",
+                    grammarNote = "Partisipasi forum kerja: 会议 (huìyì - forum rapat), 开会 (kāihuì - mengadakan rapat), 会 (huì - akan/bisa), 同意 (tóngyì - menyetujui usulan).",
+                    newWords = listOf(
+                        Word("w42_5", "会议", "huìyì", "Rapat dinas", "Kantor", "召开项目紧急会议。", "Zhàokāi xiàngmù jǐnjí huìyì.", "Mengadakan rapat darurat proyek."),
+                        Word("w42_6", "开会", "kāihuì", "Mengadakan rapat", "Aksi", "在会议室开会讨论。", "Zài huìyìshì kāihuì tǎolùn.", "Di ruang rapat mengadakan diskusi."),
+                        Word("w42_7", "会", "huì", "Bisa / akan", "Bantu", "这事一定会成功。", "Zhè shì yídìng huì chénggōng.", "Hal ini pasti akan berhasil."),
+                        Word("w42_8", "同意", "tóngyì", "Setuju", "Sikap", "同意创新方案。", "Tóngyì chuàngxīn fāng'àn.", "Menyetujui rancangan usulan baru.")
+                    ),
+                    exercises = bab42Stage2Part1Exercises,
+                    exercisesPart1 = bab42Stage2Part1Exercises,
+                    exercisesPart2 = bab42Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u42_l3",
+                    title = "Pengambilan Keputusan, Target & Standar Kerja",
+                    subtitle = "Kosakata 决定, 完成, 要求, dan 努力",
+                    grammarNote = "Pencapaian target & keputusan: 决定 (juédìng - memutuskan langkah), 完成 (wánchéng - menuntaskan tugas), 要求 (yāoqiú - persyaratan standar), 努力 (nǔlì - tekun berusaha keras).",
+                    newWords = listOf(
+                        Word("w42_9", "决定", "juédìng", "Memutuskan", "Pikiran", "公司最终决定采纳。", "Gōngsī zuìzhōng juédìng cǎinà.", "Perusahaan akhirnya memutuskan menerima."),
+                        Word("w42_10", "完成", "wánchéng", "Menyelesaikan", "Aksi", "提前完成重要任务。", "Tíqián wánchéng zhòngyào rènwu.", "Menyelesaikan tugas penting lebih awal."),
+                        Word("w42_11", "要求", "yāoqiú", "Syarat / tuntutan", "Standar", "对语言有高要求。", "Duì yǔyán yǒu gāo yāoqiú.", "Menuntut kemampuan bahasa yang tinggi."),
+                        Word("w42_12", "努力", "nǔlì", "Berusaha keras", "Sikap", "在岗位努力工作。", "Zài gǎngwèi nǔlì gōngzuò.", "Bekerja keras di posisi tugas.")
+                    ),
+                    exercises = bab42Stage3Part1Exercises,
+                    exercisesPart1 = bab42Stage3Part1Exercises,
+                    exercisesPart2 = bab42Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u42_l4",
+                    title = "Administrasi Cuti, Libur Kerja & Layanan",
+                    subtitle = "Kosakata 请假, 休假, 服务, dan 发",
+                    grammarNote = "Administrasi karyawan & layanan jasa: 请假 (qǐngjià - izin cuti kerja), 休假 (xiūjià - mengambil masa libur), 服务 (fúwù - melayani pelanggan), 发 (fā - menerbitkan/mengirim surel).",
+                    newWords = listOf(
+                        Word("w42_13", "请假", "qǐngjià", "Izin cuti", "Administrasi", "家里有事请假一天。", "Jiālǐ yǒushì qǐngjià yì tiān.", "Di rumah ada urusan izin cuti sehari."),
+                        Word("w42_14", "休假", "xiūjià", "Berlibur cuti", "Administrasi", "下周休假去海边。", "Xiàzhōu xiūjià qù hǎibiān.", "Pekan depan cuti libur ke pantai."),
+                        Word("w42_15", "服务", "fúwù", "Pelayanan", "Jasa", "客户服务非常周到。", "Kèhù fúwù fēicháng zhōudào.", "Pelayanan pelanggan sangat ramah."),
+                        Word("w42_16", "发", "fā", "Mengirim / bagi", "Aksi", "给员工发了手册。", "Gěi yuángōng fā le shǒucè.", "Membagikan buku panduan kepada staf.")
+                    ),
+                    exercises = bab42Stage4Part1Exercises,
+                    exercisesPart1 = bab42Stage4Part1Exercises,
+                    exercisesPart2 = bab42Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u42_l5",
+                    title = "Penerimaan Dokumen, Roster Kerja & Evaluasi Bab 42",
+                    subtitle = "Kosakata 收, 名单, 员, dan 解决",
+                    grammarNote = "Manajemen dokumen & pemecahan kendala: 收 (shōu - menerima/mengumpulkan berkas), 名单 (míngdān - daftar nama karyawan), 员 (yuán - staf/pegawai), 解决 (jiějué - menyelesaikan masalah kendala).",
+                    newWords = listOf(
+                        Word("w42_17", "收", "shōu", "Menerima / kumpul", "Aksi", "把所有作业收齐。", "Bǎ suǒyǒu zuòyè shōuqí.", "Kumpulkan semua PR hingga lengkap."),
+                        Word("w42_18", "名单", "míngdān", "Daftar nama", "Dokumen", "人员名单正式公布。", "Rényuán míngdān zhèngshì gōngbù.", "Daftar nama karyawan resmi diumumkan."),
+                        Word("w42_19", "员", "yuán", "Pegawai / anggota", "Profesi", "服务员微笑着迎接。", "Fúwùyuán wēixiào zhe yíngjiē.", "Pelayan tersenyum menyambut."),
+                        Word("w42_20", "解决", "jiějué", "Menyelesaikan", "Solusi", "一切难题都能解决。", "Yíqiè nántí dōu néng jiějué.", "Semua kesulitan bisa dipecahkan.")
+                    ),
+                    exercises = bab42Stage5Part1Exercises,
+                    exercisesPart1 = bab42Stage5Part1Exercises,
+                    exercisesPart2 = bab42Stage5Part2Exercises
+                )
+            )
         )
     )
 }
