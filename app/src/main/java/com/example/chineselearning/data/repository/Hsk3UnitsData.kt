@@ -2186,6 +2186,105 @@ val hsk3Units: List<UnitCourse> by lazy {
                     exercisesPart2 = bab52Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 53: Pola Komparasi Lanjutan & Kalimat Majemuk Bertingkat (递进比较、关联复句与逻辑关联)
+        UnitCourse(
+            id = "unit_53",
+            unitNumber = 53,
+            title = "Komparasi & Kalimat Majemuk",
+            subtitle = "Korelasi progresif, bertingkat, syarat cukup, syarat mutlak, pengandaian, dan disjungsi alternatif",
+            bannerTitle = "Komparasi & Kalimat Majemuk",
+            emoji = "🔗",
+            level = "Level 53 (HSK 3)",
+            story = stories.getOrElse(52) { stories.first() },
+            nodes = listOf(
+                PathNode("u53_n1", "Kian & Syarat Mutlak", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u53_l1"),
+                PathNode("u53_n2", "Asalkan & Hanya Bisa", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u53_l2"),
+                PathNode("u53_n3", "Jika & Tetapi Namun", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u53_l3"),
+                PathNode("u53_n4", "Atau, Lalu & Hingga", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u53_l4"),
+                PathNode("u53_n5", "Selain, Sangka & Nyata", Color(0xFFFFC107), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u53_l5"),
+                PathNode("u53_n6", "Kuis Cerita Bab 53", Color(0xFFFFC107), NodeIconType.BOOK, isCompleted = false, lessonId = "u53_l1"),
+                PathNode("u53_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u53_l1"),
+                PathNode("u53_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u53_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u53_l1",
+                    title = "Korelasi Progresif, Bertingkat & Syarat Mutlak",
+                    subtitle = "Kosakata 越, 而且, 不但, dan 只有",
+                    grammarNote = "Pola progresif bertingkat & syarat mutlak: 越 (yuè - makin bertambah), 而且 (érqiě - bahkan lagipula serta), 不但 (búdàn - tidak hanya), 只有 (zhǐyǒu - hanya jika).",
+                    newWords = listOf(
+                        Word("w53_1", "越", "yuè", "Makin bertambah", "Keterangan", "树叶变得越来越红。", "Shùyè biànde yuèláiyuè hóng.", "Dedaunan berubah makin merah."),
+                        Word("w53_2", "而且", "érqiě", "Bahkan / serta", "Hubung", "价格实惠而且营养。", "Jiàgé shíhuì érqiě yíngyǎng.", "Harga hemat serta bergizi."),
+                        Word("w53_3", "不但", "búdàn", "Tidak hanya", "Hubung", "不但助人而且优秀。", "Búdàn zhùrén érqiě yōuxiù.", "Tidak hanya membantu tapi juga unggul."),
+                        Word("w53_4", "只有", "zhǐyǒu", "Hanya jika", "Hubung", "只有坚持才能掌握。", "Zhǐyǒu jiānchí cáinéng zhǎngwò.", "Hanya jika gigih baru bisa menguasai.")
+                    ),
+                    exercises = bab53Stage1Part1Exercises,
+                    exercisesPart1 = bab53Stage1Part1Exercises,
+                    exercisesPart2 = bab53Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u53_l2",
+                    title = "Syarat Cukup, Pembatasan Tunggal & Kondisional",
+                    subtitle = "Kosakata 只要, 只能, 只是, dan 只",
+                    grammarNote = "Syarat memadai & pembatasan: 只要 (zhǐyào - asalkan), 只能 (zhǐnéng - hanya bisa/terpaksa), 只是 (zhǐshì - hanya saja/cuma), 只 (zhǐ - cuma/hanya).",
+                    newWords = listOf(
+                        Word("w53_5", "只要", "zhǐyào", "Asalkan", "Hubung", "只要努力就能成功。", "Zhǐyào nǔlì jiù néng chénggōng.", "Asalkan rajin pasti berhasil."),
+                        Word("w53_6", "只能", "zhǐnéng", "Hanya bisa", "Keterangan", "大巴只能原路返回。", "Dàbā zhǐnéng yuánlù fǎnhuí.", "Bus hanya bisa putar balik."),
+                        Word("w53_7", "只是", "zhǐshì", "Hanya saja", "Hubung", "味道好只是偏咸。", "Wèidào hǎo zhǐshì piānxián.", "Rasa sedap cuma agak asin."),
+                        Word("w53_8", "只", "zhǐ", "Hanya / cuma", "Keterangan", "钱包里只剩十元。", "Qiánbāo lǐ zhǐ shèng shí yuán.", "Di dompet cuma sisa 10 yuan.")
+                    ),
+                    exercises = bab53Stage2Part1Exercises,
+                    exercisesPart1 = bab53Stage2Part1Exercises,
+                    exercisesPart2 = bab53Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u53_l3",
+                    title = "Asumsi Pengandaian, Penekanan Tutur & Pilihan Logis",
+                    subtitle = "Kosakata 如果, 的话, 可是, dan 可",
+                    grammarNote = "Pengandaian & pertentangan tuturan: 如果 (rúguǒ - jika seandainya), 的话 (dehuà - jika/bila), 可是 (kěshì - tetapi/namun), 可 (kě - namun/sungguh penegas).",
+                    newWords = listOf(
+                        Word("w53_9", "如果", "rúguǒ", "Jika / seandainya", "Hubung", "如果下雨比赛顺延。", "Rúguǒ xiàyǔ bǐsài shùnyán.", "Jika hujan lomba ditunda."),
+                        Word("w53_10", "的话", "dehuà", "Jika / bila", "Partikel", "时间允许的话去参观。", "Shíjiān yǔnxǔ dehuà qù cānguān.", "Bila waktu izinkan pergi berkunjung."),
+                        Word("w53_11", "可是", "kěshì", "Tetapi / namun", "Hubung", "疲劳可是依然坚持。", "Píláo kěshì yīrán jiānchí.", "Lelah tapi tetap bertahan."),
+                        Word("w53_12", "可", "kě", "Namun / sungguh", "Keterangan", "古代名题可不简单。", "Gǔdài mingtí kě bù jiǎndān.", "Soal terkenal sungguh tak mudah.")
+                    ),
+                    exercises = bab53Stage3Part1Exercises,
+                    exercisesPart1 = bab53Stage3Part1Exercises,
+                    exercisesPart2 = bab53Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u53_l4",
+                    title = "Disjungsi Opsi, Urutan Langkah & Batas Akhir",
+                    subtitle = "Kosakata 或, 或者, 然后, dan 直到",
+                    grammarNote = "Alternatif pilihan, urutan sekuensial & limit waktu: 或 (huò - atau), 或者 (huòzhě - atau/ataupun), 然后 (ránhòu - kemudian setelah itu), 直到 (zhídào - hingga/sampai dengan).",
+                    newWords = listOf(
+                        Word("w53_13", "或", "huò", "Atau", "Hubung", "一寸或两寸照片。", "Yícùn huò liǎngcùn zhàopiàn.", "Foto satu atau dua inci."),
+                        Word("w53_14", "或者", "huòzhě", "Atau alternatif", "Hubung", "看书或者去徒步。", "Kànshū huòzhě qù túbù.", "Membaca atau pergi trekking."),
+                        Word("w53_15", "然后", "ránhòu", "Kemudian", "Hubung", "登记然后进考场。", "Dēngjì ránhòu jìn kǎochǎng.", "Daftar lalu masuk ujian."),
+                        Word("w53_16", "直到", "zhídào", "Hingga / sampai", "Depan", "持续讨论直到深夜。", "Chíxù tǎolùn zhídào shēnyè.", "Diskusi lanjut hingga larut malam.")
+                    ),
+                    exercises = bab53Stage4Part1Exercises,
+                    exercisesPart1 = bab53Stage4Part1Exercises,
+                    exercisesPart2 = bab53Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u53_l5",
+                    title = "Eksklusi, Koreksi Asumsi, Fakta Sejati & Evaluasi Bab 53",
+                    subtitle = "Kosakata 除了, 以为, 其实, dan 其他",
+                    grammarNote = "Eksklusi, prasangka keliru vs realitas sejati: 除了 (chúle - selain di samping itu), 以为 (yǐwéi - mengira secara keliru), 其实 (qíshí - sebenarnya/faktanya), 其他 (qítā - yang lain/lainnya).",
+                    newWords = listOf(
+                        Word("w53_17", "除了", "chúle", "Selain", "Depan", "除请假外全部到齐。", "Chú qǐngjià wài quánbù dàoqí.", "Selain izin semua hadir lengkap."),
+                        Word("w53_18", "以为", "yǐwéi", "Mengira keliru", "Pikiran", "以为很难实际轻松。", "Yǐwéi hěn nán shíjì qīngsōng.", "Mengira sulit faktanya santai."),
+                        Word("w53_19", "其实", "qíshí", "Sebenarnya", "Keterangan", "其实掌握非常容易。", "Qíshí zhǎngwò fēicháng róngyì.", "Sebenarnya dikuasai sangat mudah."),
+                        Word("w53_20", "其他", "qítā", "Yang lain", "Ganti", "其他办公室已锁门。", "Qítā bàngōngshì yǐ suǒmén.", "Kantor lain sudah dikunci.")
+                    ),
+                    exercises = bab53Stage5Part1Exercises,
+                    exercisesPart1 = bab53Stage5Part1Exercises,
+                    exercisesPart2 = bab53Stage5Part2Exercises
+                )
+            )
         )
     )
 }
