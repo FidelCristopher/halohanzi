@@ -18,7 +18,7 @@ val bab33Stage2Part1Exercises = listOf(
         correctAnswer = "rok",
         audioToSpeak = "裙子",
         pictureOptions = listOf(
-            PictureOption("u33_s2_p1_opt1", "rok", "", R.drawable.ic_shop_clothes, true),
+            PictureOption("u33_s2_p1_opt1", "rok", "", R.drawable.art_cloth_skirt, true),
             PictureOption("u33_s2_p1_opt2", "celana", "", R.drawable.ic_cloth_pants, false),
             PictureOption("u33_s2_p1_opt3", "anak perempuan", "", R.drawable.art_child_girl, false),
             PictureOption("u33_s2_p1_opt4", "kakek", "", R.drawable.art_fam_grandfather, false)
@@ -109,7 +109,7 @@ val bab33Stage2Part1Exercises = listOf(
         audioToSpeak = "短裤",
         pictureOptions = listOf(
             PictureOption("u33_s2_p1_opt7_1", "celana pendek", "", R.drawable.ic_cloth_pants, true),
-            PictureOption("u33_s2_p1_opt7_2", "baju", "", R.drawable.ic_shop_clothes, false),
+            PictureOption("u33_s2_p1_opt7_2", "baju", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u33_s2_p1_opt7_3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u33_s2_p1_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
         )
@@ -259,7 +259,7 @@ val bab33Stage2Part2Exercises = listOf(
         correctAnswer = "mencoba",
         audioToSpeak = "试",
         pictureOptions = listOf(
-            PictureOption("u33_s2_p2_opt7_1", "mencoba", "", R.drawable.ic_shop_clothes, true),
+            PictureOption("u33_s2_p2_opt7_1", "mencoba", "", R.drawable.art_cloth_coat, true),
             PictureOption("u33_s2_p2_opt7_2", "murid", "", R.drawable.art_person_murid, false),
             PictureOption("u33_s2_p2_opt3", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u33_s2_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)

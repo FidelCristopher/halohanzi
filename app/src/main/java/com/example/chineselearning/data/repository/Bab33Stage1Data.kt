@@ -18,7 +18,7 @@ val bab33Stage1Part1Exercises = listOf(
         correctAnswer = "kemeja",
         audioToSpeak = "衬衫",
         pictureOptions = listOf(
-            PictureOption("u33_s1_p1_opt1", "kemeja", "", R.drawable.ic_shop_clothes, true),
+            PictureOption("u33_s1_p1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, true),
             PictureOption("u33_s1_p1_opt2", "celana", "", R.drawable.ic_cloth_pants, false),
             PictureOption("u33_s1_p1_opt3", "tas", "", R.drawable.ic_cloth_bag, false),
             PictureOption("u33_s1_p1_opt4", "kakek", "", R.drawable.art_fam_grandfather, false)
@@ -108,8 +108,8 @@ val bab33Stage1Part1Exercises = listOf(
         correctAnswer = "mantel / overcoat",
         audioToSpeak = "大衣",
         pictureOptions = listOf(
-            PictureOption("u33_s1_p1_opt7_1", "mantel / overcoat", "", R.drawable.ic_shop_piece_clothes, true),
-            PictureOption("u33_s1_p1_opt7_2", "kemeja", "", R.drawable.ic_shop_clothes, false),
+            PictureOption("u33_s1_p1_opt7_1", "mantel / overcoat", "", R.drawable.art_cloth_coat, true),
+            PictureOption("u33_s1_p1_opt7_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u33_s1_p1_opt7_3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u33_s1_p1_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
         )
@@ -169,7 +169,7 @@ val bab33Stage1Part2Exercises = listOf(
         correctAnswer = "baju atasan",
         audioToSpeak = "上衣",
         pictureOptions = listOf(
-            PictureOption("u33_s1_p2_opt1", "baju atasan", "", R.drawable.ic_shop_clothes, true),
+            PictureOption("u33_s1_p2_opt1", "baju atasan", "", R.drawable.art_cloth_shirt, true),
             PictureOption("u33_s1_p2_opt2", "celana", "", R.drawable.ic_cloth_pants, false),
             PictureOption("u33_s1_p2_opt3", "anak perempuan", "", R.drawable.art_child_girl, false),
             PictureOption("u33_s1_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
