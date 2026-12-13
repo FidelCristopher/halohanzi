@@ -2285,6 +2285,105 @@ val hsk3Units: List<UnitCourse> by lazy {
                     exercisesPart2 = bab53Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 54: Modalitas, Derajat Kepastian & Ekspresi Sikap (能愿助词、情态副词与确证语气)
+        UnitCourse(
+            id = "unit_54",
+            unitNumber = 54,
+            title = "Modalitas & Derajat Kepastian",
+            subtitle = "Keharusan mutlak, kewajiban moral, estimasi probabilitas, opsi terbaik, tujuan, dan rujukan",
+            bannerTitle = "Modalitas & Derajat Kepastian",
+            emoji = "⚖️",
+            level = "Level 54 (HSK 3)",
+            story = stories.getOrElse(53) { stories.first() },
+            nodes = listOf(
+                PathNode("u54_n1", "Harus, Seharusnya & Mesti", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u54_l1"),
+                PathNode("u54_n2", "Kepastian & Estimasi", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u54_l2"),
+                PathNode("u54_n3", "Opsi Terbaik & Kebutuhan", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u54_l3"),
+                PathNode("u54_n4", "Solusi & Tujuan", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u54_l4"),
+                PathNode("u54_n5", "Rujukan, Analogi & Batas", Color(0xFFFFC107), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u54_l5"),
+                PathNode("u54_n6", "Kuis Cerita Bab 54", Color(0xFFFFC107), NodeIconType.BOOK, isCompleted = false, lessonId = "u54_l1"),
+                PathNode("u54_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u54_l1"),
+                PathNode("u54_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u54_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u54_l1",
+                    title = "Keharusan Mutlak, Kewajiban Moral & Mesti",
+                    subtitle = "Kosakata 必须, 应该, 该, dan 得",
+                    grammarNote = "Modalitas keharusan mutlak & kewajiban: 必须 (bìxū - harus/wajib mutlak), 应该 (yīnggāi - seharusnya/sepatutnya), 该 (gāi - sepatutnya/giliran tiba), 得 (děi - harus/mesti ragam lisan).",
+                    newWords = listOf(
+                        Word("w54_1", "必须", "bìxū", "Harus / wajib mutlak", "Kerja Bantu", "进入实验室必须佩戴眼镜。", "Jìnrù shíyànshì bìxū pèidài yǎnjìng.", "Masuk laboratorium harus memakai kacamata."),
+                        Word("w54_2", "应该", "yīnggāi", "Seharusnya", "Kerja Bantu", "我们都应该维护公共卫生。", "Wǒmen dōu yīnggāi wéihù gōnggòng wèishēng.", "Kita semua seharusnya menjaga kebersihan umum."),
+                        Word("w54_3", "该", "gāi", "Sepatutnya / giliran", "Kerja Bantu", "大家该回家吃午饭了。", "Dàjiā gāi huíjiā chī wǔfàn le.", "Semua sudah waktunya pulang makan siang."),
+                        Word("w54_4", "得", "děi", "Harus / mesti", "Kerja Bantu", "我今晚得早点休息。", "Wǒ jīnwǎn děi zǎodiǎn xiūxi.", "Saya malam ini mesti istirahat lebih awal.")
+                    ),
+                    exercises = bab54Stage1Part1Exercises,
+                    exercisesPart1 = bab54Stage1Part1Exercises,
+                    exercisesPart2 = bab54Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u54_l2",
+                    title = "Kepastian Tegas, Estimasi Derajat & Kepastian Mutlak",
+                    subtitle = "Kosakata 当然, 大概, 几乎, dan 一定",
+                    grammarNote = "Derajat kepastian & estimasi: 当然 (dāngrán - tentu saja), 大概 (dàgài - kira-kira/kemungkinan besar), 几乎 (jīhū - hampir/nyaris saja), 一定 (yídìng - pasti/tentu).",
+                    newWords = listOf(
+                        Word("w54_5", "当然", "dāngrán", "Tentu saja", "Keterangan", "孝敬父母当然是应该的。", "Xiàojìng fùmǔ dāngrán shì yīnggāi de.", "Berbakti pada orang tua tentu saja wajar."),
+                        Word("w54_6", "大概", "dàgài", "Kira-kira", "Keterangan", "坐高铁大概需要一小时。", "Zuò gāotiě dàgài xūyào yì xiǎoshí.", "Naik kereta cepat kira-kira perlu satu jam."),
+                        Word("w54_7", "几乎", "jīhū", "Hampir / nyaris", "Keterangan", "大家累得几乎走不动了。", "Dàjiā lèi de jīhū zǒubudòng le.", "Semua lelah hingga hampir tak sanggup berjalan."),
+                        Word("w54_8", "一定", "yídìng", "Pasti / tentu", "Keterangan", "我们的愿望一定能实现。", "Wǒmen de yuànwàng yídìng néng shíxiàn.", "Harapan kita pasti dapat terwujud.")
+                    ),
+                    exercises = bab54Stage2Part1Exercises,
+                    exercisesPart1 = bab54Stage2Part1Exercises,
+                    exercisesPart2 = bab54Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u54_l3",
+                    title = "Opsi Terbaik, Urutan Terakhir & Kebutuhan Esensial",
+                    subtitle = "Kosakata 最好, 最后, 需要, dan 不用",
+                    grammarNote = "Saran terbaik, urutan akhir & kebutuhan: 最好 (zuìhǎo - sebaiknya), 最后 (zuìhòu - terakhir), 需要 (xūyào - membutuhkan), 不用 (búyòng - tidak perlu/tidak usah).",
+                    newWords = listOf(
+                        Word("w54_9", "最好", "zuìhǎo", "Sebaiknya", "Keterangan", "出门前最好带把伞。", "Chūmén qián zuìhǎo dài bǎ sǎn.", "Sebelum keluar sebaiknya membawa payung."),
+                        Word("w54_10", "最后", "zuìhòu", "Terakhir", "Keterangan", "评委在最后宣读获奖名单。", "Píngwěi zài zuìhòu xuāndú huòjiǎng míngdān.", "Juri di akhir membacakan daftar pemenang."),
+                        Word("w54_11", "需要", "xūyào", "Membutuhkan", "Kerja", "乡村小学需要英语老师。", "Xiāngcūn xiǎoxué xūyào Yīngyǔ lǎoshī.", "Sekolah desa membutuhkan guru bahasa Inggris."),
+                        Word("w54_12", "不用", "búyòng", "Tidak perlu", "Keterangan", "天气温暖不用穿厚大衣。", "Tiānqì wēnnuǎn búyòng chuān hòu dàyī.", "Cuaca hangat tidak usah memakai mantel tebal.")
+                    ),
+                    exercises = bab54Stage3Part1Exercises,
+                    exercisesPart1 = bab54Stage3Part1Exercises,
+                    exercisesPart2 = bab54Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u54_l4",
+                    title = "Resolusi Solutif, Eksplorasi Cara & Kaidah Tujuan",
+                    subtitle = "Kosakata 怎么办, 怎样, 为, dan 为了",
+                    grammarNote = "Pemecahan masalah & tujuan tindakan: 怎么办 (zěnme bàn - bagaimana caranya/harus berbuat apa), 怎样 (zěnyàng - bagaimana/seperti apa), 为 (wèi - demi/untuk), 为了 (wèile - demi/guna mencapai tujuan).",
+                    newWords = listOf(
+                        Word("w54_13", "怎么办", "zěnme bàn", "Bagaimana caranya", "Ungkapan", "准考证不见了该怎么办？", "Zhǔnkǎozhèng bújiàn le gāi zěnmebàn?", "Kartu ujian hilang harus berbuat apa?"),
+                        Word("w54_14", "怎样", "zěnyàng", "Bagaimana", "Ganti", "怎样才能高效推进项目？", "Zěnyàng cáinéng gāoxiào tuījìn xiàngmù?", "Bagaimana agar proyek maju efisien?"),
+                        Word("w54_15", "为", "wèi", "Demi / untuk", "Depan", "年轻人应为世界和平贡献智慧。", "Niánqīngrén yīng wèi shìjiè hépíng gòngxiàn zhìhuì.", "Generasi muda patut berkontribusi demi perdamaian."),
+                        Word("w54_16", "为了", "wèile", "Guna tujuan", "Depan", "为了完成科研任务大家奋战。", "Wèile wánchéng kēyán rènwu dàjiā fènzhàn.", "Demi menuntaskan riset semua berjuang.")
+                    ),
+                    exercises = bab54Stage4Part1Exercises,
+                    exercisesPart1 = bab54Stage4Part1Exercises,
+                    exercisesPart2 = bab54Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u54_l5",
+                    title = "Kaidah Rujukan, Analogi Teladan, Batas Atas & Evaluasi Bab 54",
+                    subtitle = "Kosakata 根据, 比如, 遍, dan 以上",
+                    grammarNote = "Landasan rujukan, contoh, frekuensi tuntas & ambang batas: 根据 (gēnjù - berdasarkan pada), 比如 (bǐrú - misalnya/contohnya), 遍 (biàn - kali awal hingga akhir), 以上 (yǐshàng - ke atas/lebih dari).",
+                    newWords = listOf(
+                        Word("w54_17", "根据", "gēnjù", "Berdasarkan pada", "Depan", "请根据课文内容回答问题。", "Qǐng gēnjù kèwén nèiróng huídá wèntí.", "Jawablah pertanyaan berdasarkan isi teks."),
+                        Word("w54_18", "比如", "bǐrú", "Misalnya", "Hubung", "传统美食很多，比如烤鸭。", "Chuántǒng měishí hěnduō, bǐrú kǎoyā.", "Kuliner tradisional banyak, misalnya bebek panggang."),
+                        Word("w54_19", "遍", "biàn", "Kali (tuntas)", "Penggolong", "这篇散文我朗读了十遍。", "Zhèpiān sǎnwén wǒ lǎngdú le shíbiàn.", "Esai ini sudah saya baca nyaring sepuluh kali."),
+                        Word("w54_20", "以上", "yǐshàng", "Ke atas / lebih dari", "Arah", "九十五分以上可获得嘉奖。", "Jiǔshíwǔfēn yǐshàng kě huòdé jiājiǎng.", "Nilai 95 ke atas dapat memperoleh penghargaan.")
+                    ),
+                    exercises = bab54Stage5Part1Exercises,
+                    exercisesPart1 = bab54Stage5Part1Exercises,
+                    exercisesPart2 = bab54Stage5Part2Exercises
+                )
+            )
         )
     )
 }
