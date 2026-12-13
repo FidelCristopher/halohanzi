@@ -18,9 +18,9 @@ val bab34Stage1Part1Exercises = listOf(
         correctAnswer = "kue tart",
         audioToSpeak = "蛋糕",
         pictureOptions = listOf(
-            PictureOption("u34_s1_p1_opt1", "kue tart", "", R.drawable.ic_birthday_cake, true),
-            PictureOption("u34_s1_p1_opt2", "roti", "", R.drawable.ic_food_bread, false),
-            PictureOption("u34_s1_p1_opt3", "teh", "", R.drawable.ic_food_tea, false),
+            PictureOption("u34_s1_p1_opt1", "kue tart", "", R.drawable.art_food_cake, true),
+            PictureOption("u34_s1_p1_opt2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u34_s1_p1_opt3", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u34_s1_p1_opt4", "anak", "", R.drawable.art_child_boy, false)
         )
     ),
@@ -110,7 +110,7 @@ val bab34Stage1Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u34_s1_p1_opt7_1", "kenyang", "", R.drawable.ic_food_delicious, true),
             PictureOption("u34_s1_p1_opt7_2", "lapar", "", R.drawable.ic_food_want_to_eat, false),
-            PictureOption("u34_s1_p1_opt7_3", "kue", "", R.drawable.ic_birthday_cake, false),
+            PictureOption("u34_s1_p1_opt7_3", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u34_s1_p1_opt7_4", "anak", "", R.drawable.art_child_girl, false)
         )
     ),
@@ -169,9 +169,9 @@ val bab34Stage1Part2Exercises = listOf(
         correctAnswer = "haus",
         audioToSpeak = "渴",
         pictureOptions = listOf(
-            PictureOption("u34_s1_p2_opt1", "haus", "", R.drawable.ic_food_water, true),
+            PictureOption("u34_s1_p2_opt1", "haus", "", R.drawable.art_food_water, true),
             PictureOption("u34_s1_p2_opt2", "makan", "", R.drawable.ic_action_eat, false),
-            PictureOption("u34_s1_p2_opt3", "roti", "", R.drawable.ic_food_bread, false),
+            PictureOption("u34_s1_p2_opt3", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u34_s1_p2_opt4", "anak", "", R.drawable.art_child_boy, false)
         )
     ),

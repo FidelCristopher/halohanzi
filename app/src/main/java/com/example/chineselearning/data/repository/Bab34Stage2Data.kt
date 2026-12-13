@@ -19,7 +19,7 @@ val bab34Stage2Part1Exercises = listOf(
         audioToSpeak = "甜",
         pictureOptions = listOf(
             PictureOption("u34_s2_p1_opt1", "manis", "", R.drawable.ic_food_fruits, true),
-            PictureOption("u34_s2_p1_opt2", "air", "", R.drawable.ic_food_water, false),
+            PictureOption("u34_s2_p1_opt2", "air", "", R.drawable.art_food_water, false),
             PictureOption("u34_s2_p1_opt3", "anak", "", R.drawable.art_child_girl, false),
             PictureOption("u34_s2_p1_opt4", "kakek", "", R.drawable.art_fam_grandfather, false)
         )

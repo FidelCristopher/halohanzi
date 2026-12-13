@@ -18,8 +18,8 @@ val bab34Stage4Part1Exercises = listOf(
         correctAnswer = "botol",
         audioToSpeak = "瓶子",
         pictureOptions = listOf(
-            PictureOption("u34_s4_p1_opt1", "botol", "", R.drawable.ic_food_water, true),
-            PictureOption("u34_s4_p1_opt2", "teh", "", R.drawable.ic_food_tea, false),
+            PictureOption("u34_s4_p1_opt1", "botol", "", R.drawable.art_food_water, true),
+            PictureOption("u34_s4_p1_opt2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u34_s4_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u34_s4_p1_opt4", "kakek", "", R.drawable.art_fam_grandfather, false)
         )
@@ -108,8 +108,8 @@ val bab34Stage4Part1Exercises = listOf(
         correctAnswer = "minuman",
         audioToSpeak = "饮料",
         pictureOptions = listOf(
-            PictureOption("u34_s4_p1_opt7_1", "minuman", "", R.drawable.ic_food_water, true),
-            PictureOption("u34_s4_p1_opt7_2", "roti", "", R.drawable.ic_food_bread, false),
+            PictureOption("u34_s4_p1_opt7_1", "minuman", "", R.drawable.art_food_water, true),
+            PictureOption("u34_s4_p1_opt7_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u34_s4_p1_opt7_3", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u34_s4_p1_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
         )
@@ -169,7 +169,7 @@ val bab34Stage4Part2Exercises = listOf(
         correctAnswer = "bir",
         audioToSpeak = "啤酒",
         pictureOptions = listOf(
-            PictureOption("u34_s4_p2_opt1", "bir", "", R.drawable.ic_drink_green_tea, true),
+            PictureOption("u34_s4_p2_opt1", "bir", "", R.drawable.art_food_tea, true),
             PictureOption("u34_s4_p2_opt2", "kopi", "", R.drawable.ic_drink_coffee, false),
             PictureOption("u34_s4_p2_opt3", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u34_s4_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
@@ -260,7 +260,7 @@ val bab34Stage4Part2Exercises = listOf(
         audioToSpeak = "酒",
         pictureOptions = listOf(
             PictureOption("u34_s4_p2_opt7_1", "minuman beralkohol", "", R.drawable.ic_drink_black_tea, true),
-            PictureOption("u34_s4_p2_opt7_2", "teh", "", R.drawable.ic_food_tea, false),
+            PictureOption("u34_s4_p2_opt7_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u34_s4_p2_opt7_3", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u34_s4_p2_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
         )

@@ -18,10 +18,10 @@ val bab7Stage2Part1Exercises = listOf(
         correctAnswer = "nasi putih",
         audioToSpeak = "米饭",
         pictureOptions = listOf(
-            PictureOption("u7_s2_p1_opt1", "nasi putih", "", R.drawable.ic_food_rice, true),
-            PictureOption("u7_s2_p1_opt2", "mie", "", R.drawable.ic_food_noodles, false),
-            PictureOption("u7_s2_p1_opt3", "roti", "", R.drawable.ic_food_bread, false),
-            PictureOption("u7_s2_p1_opt4", "teh", "", R.drawable.ic_food_tea, false)
+            PictureOption("u7_s2_p1_opt1", "nasi putih", "", R.drawable.art_food_rice, true),
+            PictureOption("u7_s2_p1_opt2", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u7_s2_p1_opt3", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u7_s2_p1_opt4", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -108,10 +108,10 @@ val bab7Stage2Part1Exercises = listOf(
         correctAnswer = "mie",
         audioToSpeak = "面条儿",
         pictureOptions = listOf(
-            PictureOption("u7_s2_p1_opt7_1", "mie", "", R.drawable.ic_food_noodles, true),
-            PictureOption("u7_s2_p1_opt7_2", "nasi putih", "", R.drawable.ic_food_rice, false),
-            PictureOption("u7_s2_p1_opt7_3", "roti", "", R.drawable.ic_food_bread, false),
-            PictureOption("u7_s2_p1_opt7_4", "air", "", R.drawable.ic_food_water, false)
+            PictureOption("u7_s2_p1_opt7_1", "mie", "", R.drawable.art_food_noodles, true),
+            PictureOption("u7_s2_p1_opt7_2", "nasi putih", "", R.drawable.art_food_rice, false),
+            PictureOption("u7_s2_p1_opt7_3", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u7_s2_p1_opt7_4", "air", "", R.drawable.art_food_water, false)
         )
     ),
 
@@ -169,10 +169,10 @@ val bab7Stage2Part2Exercises = listOf(
         correctAnswer = "roti",
         audioToSpeak = "面包",
         pictureOptions = listOf(
-            PictureOption("u7_s2_p2_opt1", "roti", "", R.drawable.ic_food_bread, true),
-            PictureOption("u7_s2_p2_opt2", "nasi putih", "", R.drawable.ic_food_rice, false),
-            PictureOption("u7_s2_p2_opt3", "mie", "", R.drawable.ic_food_noodles, false),
-            PictureOption("u7_s2_p2_opt4", "teh", "", R.drawable.ic_food_tea, false)
+            PictureOption("u7_s2_p2_opt1", "roti", "", R.drawable.art_food_bread, true),
+            PictureOption("u7_s2_p2_opt2", "nasi putih", "", R.drawable.art_food_rice, false),
+            PictureOption("u7_s2_p2_opt3", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u7_s2_p2_opt4", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 

@@ -18,8 +18,8 @@ val bab34Stage5Part1Exercises = listOf(
         correctAnswer = "air mineral",
         audioToSpeak = "矿泉水",
         pictureOptions = listOf(
-            PictureOption("u34_s5_p1_opt1", "air mineral", "", R.drawable.ic_food_water, true),
-            PictureOption("u34_s5_p1_opt2", "mi", "", R.drawable.ic_food_noodles, false),
+            PictureOption("u34_s5_p1_opt1", "air mineral", "", R.drawable.art_food_water, true),
+            PictureOption("u34_s5_p1_opt2", "mi", "", R.drawable.art_food_noodles, false),
             PictureOption("u34_s5_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u34_s5_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
@@ -108,8 +108,8 @@ val bab34Stage5Part1Exercises = listOf(
         correctAnswer = "mi instan",
         audioToSpeak = "方便面",
         pictureOptions = listOf(
-            PictureOption("u34_s5_p1_opt7_1", "mi instan", "", R.drawable.ic_food_noodles, true),
-            PictureOption("u34_s5_p1_opt7_2", "air", "", R.drawable.ic_food_water, false),
+            PictureOption("u34_s5_p1_opt7_1", "mi instan", "", R.drawable.art_food_noodles, true),
+            PictureOption("u34_s5_p1_opt7_2", "air", "", R.drawable.art_food_water, false),
             PictureOption("u34_s5_p1_opt7_3", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u34_s5_p1_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
         )
@@ -170,7 +170,7 @@ val bab34Stage5Part2Exercises = listOf(
         audioToSpeak = "冰",
         pictureOptions = listOf(
             PictureOption("u34_s5_p2_opt1", "es batu / dingin", "", R.drawable.ic_weather_cold, true),
-            PictureOption("u34_s5_p2_opt2", "teh", "", R.drawable.ic_food_tea, false),
+            PictureOption("u34_s5_p2_opt2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u34_s5_p2_opt3", "anak", "", R.drawable.art_child_girl, false),
             PictureOption("u34_s5_p2_opt4", "kakek", "", R.drawable.art_fam_grandfather, false)
         )
@@ -259,8 +259,8 @@ val bab34Stage5Part2Exercises = listOf(
         correctAnswer = "es krim",
         audioToSpeak = "冰激凌",
         pictureOptions = listOf(
-            PictureOption("u34_s5_p2_opt7_1", "es krim", "", R.drawable.ic_birthday_cake, true),
-            PictureOption("u34_s5_p2_opt7_2", "teh", "", R.drawable.ic_food_tea, false),
+            PictureOption("u34_s5_p2_opt7_1", "es krim", "", R.drawable.art_food_cake, true),
+            PictureOption("u34_s5_p2_opt7_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u34_s5_p2_opt7_3", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u34_s5_p2_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
         )

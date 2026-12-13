@@ -18,8 +18,8 @@ val bab34Stage3Part1Exercises = listOf(
         correctAnswer = "sumpit",
         audioToSpeak = "筷子",
         pictureOptions = listOf(
-            PictureOption("u34_s3_p1_opt1", "sumpit", "", R.drawable.ic_food_noodles, true),
-            PictureOption("u34_s3_p1_opt2", "nasi", "", R.drawable.ic_food_rice, false),
+            PictureOption("u34_s3_p1_opt1", "sumpit", "", R.drawable.art_food_noodles, true),
+            PictureOption("u34_s3_p1_opt2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u34_s3_p1_opt3", "piring", "", R.drawable.ic_food_baozi, false),
             PictureOption("u34_s3_p1_opt4", "kakek", "", R.drawable.art_fam_grandfather, false)
         )
@@ -108,9 +108,9 @@ val bab34Stage3Part1Exercises = listOf(
         correctAnswer = "mangkuk",
         audioToSpeak = "碗",
         pictureOptions = listOf(
-            PictureOption("u34_s3_p1_opt7_1", "mangkuk", "", R.drawable.ic_food_rice, true),
-            PictureOption("u34_s3_p1_opt7_2", "sumpit", "", R.drawable.ic_food_noodles, false),
-            PictureOption("u34_s3_p1_opt7_3", "roti", "", R.drawable.ic_food_bread, false),
+            PictureOption("u34_s3_p1_opt7_1", "mangkuk", "", R.drawable.art_food_rice, true),
+            PictureOption("u34_s3_p1_opt7_2", "sumpit", "", R.drawable.art_food_noodles, false),
+            PictureOption("u34_s3_p1_opt7_3", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u34_s3_p1_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),

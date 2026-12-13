@@ -19,9 +19,9 @@ val bab7Stage4Part1Exercises = listOf(
         audioToSpeak = "菜",
         pictureOptions = listOf(
             PictureOption("u7_s4_p1_opt1", "sayur / hidangan", "", R.drawable.ic_food_vegetables, true),
-            PictureOption("u7_s4_p1_opt2", "nasi putih", "", R.drawable.ic_food_rice, false),
-            PictureOption("u7_s4_p1_opt3", "air", "", R.drawable.ic_food_water, false),
-            PictureOption("u7_s4_p1_opt4", "teh", "", R.drawable.ic_food_tea, false)
+            PictureOption("u7_s4_p1_opt2", "nasi putih", "", R.drawable.art_food_rice, false),
+            PictureOption("u7_s4_p1_opt3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u7_s4_p1_opt4", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -109,9 +109,9 @@ val bab7Stage4Part1Exercises = listOf(
         audioToSpeak = "中国菜",
         pictureOptions = listOf(
             PictureOption("u7_s4_p1_opt7_1", "masakan Tiongkok", "", R.drawable.ic_food_chinese_cuisine, true),
-            PictureOption("u7_s4_p1_opt7_2", "roti", "", R.drawable.ic_food_bread, false),
+            PictureOption("u7_s4_p1_opt7_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u7_s4_p1_opt7_3", "buah-buahan", "", R.drawable.ic_food_fruits, false),
-            PictureOption("u7_s4_p1_opt7_4", "air", "", R.drawable.ic_food_water, false)
+            PictureOption("u7_s4_p1_opt7_4", "air", "", R.drawable.art_food_water, false)
         )
     ),
 
@@ -171,8 +171,8 @@ val bab7Stage4Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u7_s4_p2_opt1", "buah-buahan", "", R.drawable.ic_food_fruits, true),
             PictureOption("u7_s4_p2_opt2", "sayur", "", R.drawable.ic_food_vegetables, false),
-            PictureOption("u7_s4_p2_opt3", "mie", "", R.drawable.ic_food_noodles, false),
-            PictureOption("u7_s4_p2_opt4", "teh", "", R.drawable.ic_food_tea, false)
+            PictureOption("u7_s4_p2_opt3", "mie", "", R.drawable.art_food_noodles, false),
+            PictureOption("u7_s4_p2_opt4", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -261,8 +261,8 @@ val bab7Stage4Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u7_s4_p2_opt7_1", "apel", "", R.drawable.ic_food_apple, true),
             PictureOption("u7_s4_p2_opt7_2", "buah-buahan", "", R.drawable.ic_food_fruits, false),
-            PictureOption("u7_s4_p2_opt7_3", "nasi putih", "", R.drawable.ic_food_rice, false),
-            PictureOption("u7_s4_p2_opt7_4", "roti", "", R.drawable.ic_food_bread, false)
+            PictureOption("u7_s4_p2_opt7_3", "nasi putih", "", R.drawable.art_food_rice, false),
+            PictureOption("u7_s4_p2_opt7_4", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
 
