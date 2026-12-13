@@ -260,7 +260,7 @@ val bab7Stage6Part2Exercises = listOf(
         audioToSpeak = "饭店",
         pictureOptions = listOf(
             PictureOption("u7_s6_p2_opt7_1", "restoran", "", R.drawable.ic_food_restaurant, true),
-            PictureOption("u7_s6_p2_opt7_2", "rumah", "", R.drawable.ic_fam_home, false),
+            PictureOption("u7_s6_p2_opt7_2", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u7_s6_p2_opt7_3", "kamar", "", R.drawable.ic_fam_room, false),
             PictureOption("u7_s6_p2_opt7_4", "meja", "", R.drawable.ic_fam_table, false)
         )

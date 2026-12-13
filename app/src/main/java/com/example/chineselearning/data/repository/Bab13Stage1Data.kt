@@ -20,7 +20,7 @@ val bab13Stage1Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u13_s1_p1_opt1", "cuaca", "", R.drawable.ic_weather_forecast, true),
             PictureOption("u13_s1_p1_opt2", "air", "", R.drawable.ic_food_water, false),
-            PictureOption("u13_s1_p1_opt3", "buku", "", R.drawable.ic_book_chinese, false),
+            PictureOption("u13_s1_p1_opt3", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u13_s1_p1_opt4", "uang", "", R.drawable.ic_yuan_currency, false)
         )
     ),

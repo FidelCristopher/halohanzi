@@ -21,7 +21,7 @@ val bab16Stage1Part1Exercises = listOf(
             PictureOption("u16_s1_p1_opt1", "rumah sakit", "", R.drawable.ic_med_hospital, true),
             PictureOption("u16_s1_p1_opt2", "sekolah", "", R.drawable.ic_edu_school, false),
             PictureOption("u16_s1_p1_opt3", "toko", "", R.drawable.ic_shop_store, false),
-            PictureOption("u16_s1_p1_opt4", "rumah", "", R.drawable.ic_fam_home, false)
+            PictureOption("u16_s1_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),
 
@@ -262,7 +262,7 @@ val bab16Stage1Part2Exercises = listOf(
             PictureOption("u16_s1_p2_opt7_1", "penyakit", "", R.drawable.ic_med_disease, true),
             PictureOption("u16_s1_p2_opt7_2", "makanan", "", R.drawable.ic_food_chinese_cuisine, false),
             PictureOption("u16_s1_p2_opt7_3", "uang", "", R.drawable.ic_yuan_currency, false),
-            PictureOption("u16_s1_p2_opt7_4", "buku", "", R.drawable.ic_book_chinese, false)
+            PictureOption("u16_s1_p2_opt7_4", "buku", "", R.drawable.art_edu_book_chinese, false)
         )
     ),
 

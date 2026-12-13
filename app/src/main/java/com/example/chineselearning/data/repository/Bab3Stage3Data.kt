@@ -170,7 +170,7 @@ val bab3Stage3Part2Exercises = listOf(
         audioToSpeak = "块",
         pictureOptions = listOf(
             PictureOption("u3_s3_p2_opt1", "yuan (uang)", "", R.drawable.ic_yuan_currency, true),
-            PictureOption("u3_s3_p2_opt2", "buku", "", R.drawable.ic_book_chinese, false),
+            PictureOption("u3_s3_p2_opt2", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u3_s3_p2_opt3", "teman", "", R.drawable.ic_two_friends, false),
             PictureOption("u3_s3_p2_opt4", "orang", "", R.drawable.ic_person_single, false)
         )

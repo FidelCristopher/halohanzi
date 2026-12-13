@@ -110,7 +110,7 @@ val bab4Stage5Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u4_s5_p1_opt7_1", "sampai jumpa hari Minggu", "", R.drawable.ic_cal_sunday, true),
             PictureOption("u4_s5_p1_opt7_2", "hari ini", "", R.drawable.ic_cal_today, false),
-            PictureOption("u4_s5_p1_opt7_3", "belajar", "", R.drawable.ic_book_chinese, false),
+            PictureOption("u4_s5_p1_opt7_3", "belajar", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u4_s5_p1_opt7_4", "kemarin", "", R.drawable.ic_cal_yesterday, false)
         )
     ),

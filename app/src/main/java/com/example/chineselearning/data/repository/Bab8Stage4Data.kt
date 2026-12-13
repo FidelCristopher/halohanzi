@@ -19,7 +19,7 @@ val bab8Stage4Part1Exercises = listOf(
         audioToSpeak = "衣服",
         pictureOptions = listOf(
             PictureOption("u8_s4_p1_opt1", "pakaian / baju", "", R.drawable.ic_shop_clothes, true),
-            PictureOption("u8_s4_p1_opt2", "buku", "", R.drawable.ic_book_chinese, false),
+            PictureOption("u8_s4_p1_opt2", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u8_s4_p1_opt3", "meja", "", R.drawable.ic_fam_table, false),
             PictureOption("u8_s4_p1_opt4", "kursi", "", R.drawable.ic_fam_chair, false)
         )
@@ -262,7 +262,7 @@ val bab8Stage4Part2Exercises = listOf(
             PictureOption("u8_s4_p2_opt7_1", "helai (baju)", "", R.drawable.ic_shop_piece_clothes, true),
             PictureOption("u8_s4_p2_opt7_2", "buah (benda)", "", R.drawable.ic_shop_goods, false),
             PictureOption("u8_s4_p2_opt7_3", "cangkir", "", R.drawable.ic_food_cup, false),
-            PictureOption("u8_s4_p2_opt7_4", "buku", "", R.drawable.ic_book_chinese, false)
+            PictureOption("u8_s4_p2_opt7_4", "buku", "", R.drawable.art_edu_book_chinese, false)
         )
     ),
 

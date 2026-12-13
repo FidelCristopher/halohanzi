@@ -21,7 +21,7 @@ val bab14Stage3Part1Exercises = listOf(
             PictureOption("u14_s3_p1_opt1", "televisi", "", R.drawable.ic_hobby_tv, true),
             PictureOption("u14_s3_p1_opt2", "komputer", "", R.drawable.ic_work_computer, false),
             PictureOption("u14_s3_p1_opt3", "telepon", "", R.drawable.ic_comm_phone, false),
-            PictureOption("u14_s3_p1_opt4", "buku", "", R.drawable.ic_book_chinese, false)
+            PictureOption("u14_s3_p1_opt4", "buku", "", R.drawable.art_edu_book_chinese, false)
         )
     ),
 
@@ -109,7 +109,7 @@ val bab14Stage3Part1Exercises = listOf(
         audioToSpeak = "电视",
         pictureOptions = listOf(
             PictureOption("u14_s3_p1_opt7_1", "televisi", "", R.drawable.ic_hobby_tv, true),
-            PictureOption("u14_s3_p1_opt7_2", "buku", "", R.drawable.ic_book_chinese, false),
+            PictureOption("u14_s3_p1_opt7_2", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u14_s3_p1_opt7_3", "mobil", "", R.drawable.ic_trans_car, false),
             PictureOption("u14_s3_p1_opt7_4", "komputer", "", R.drawable.ic_work_computer, false)
         )
@@ -171,7 +171,7 @@ val bab14Stage3Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u14_s3_p2_opt1", "film", "", R.drawable.ic_hobby_movie, true),
             PictureOption("u14_s3_p2_opt2", "televisi", "", R.drawable.ic_hobby_tv, false),
-            PictureOption("u14_s3_p2_opt3", "buku", "", R.drawable.ic_book_chinese, false),
+            PictureOption("u14_s3_p2_opt3", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u14_s3_p2_opt4", "komputer", "", R.drawable.ic_work_computer, false)
         )
     ),
@@ -261,7 +261,7 @@ val bab14Stage3Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u14_s3_p2_opt7_1", "bioskop", "", R.drawable.ic_hobby_cinema, true),
             PictureOption("u14_s3_p2_opt7_2", "sekolah", "", R.drawable.ic_edu_school, false),
-            PictureOption("u14_s3_p2_opt7_3", "rumah", "", R.drawable.ic_fam_home, false),
+            PictureOption("u14_s3_p2_opt7_3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u14_s3_p2_opt7_4", "rumah sakit", "", R.drawable.ic_med_hospital, false)
         )
     ),

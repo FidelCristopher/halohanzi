@@ -21,7 +21,7 @@ val bab6Stage1Part1Exercises = listOf(
             PictureOption("u6_s1_p1_opt1", "ayah", "", R.drawable.ic_fam_father, true),
             PictureOption("u6_s1_p1_opt2", "ibu", "", R.drawable.ic_fam_mother, false),
             PictureOption("u6_s1_p1_opt3", "kakak laki-laki", "", R.drawable.ic_fam_older_brother, false),
-            PictureOption("u6_s1_p1_opt4", "rumah", "", R.drawable.ic_fam_home, false)
+            PictureOption("u6_s1_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),
 
@@ -111,7 +111,7 @@ val bab6Stage1Part1Exercises = listOf(
             PictureOption("u6_s1_p1_opt7_1", "ibu", "", R.drawable.ic_fam_mother, true),
             PictureOption("u6_s1_p1_opt7_2", "ayah", "", R.drawable.ic_fam_father, false),
             PictureOption("u6_s1_p1_opt7_3", "kakak laki-laki", "", R.drawable.ic_fam_older_brother, false),
-            PictureOption("u6_s1_p1_opt7_4", "rumah", "", R.drawable.ic_fam_home, false)
+            PictureOption("u6_s1_p1_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),
 

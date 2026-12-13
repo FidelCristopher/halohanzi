@@ -21,7 +21,7 @@ val bab9Stage5Part1Exercises = listOf(
             PictureOption("u9_s5_p1_opt1", "di sini", "", R.drawable.ic_pos_here, true),
             PictureOption("u9_s5_p1_opt2", "di sana", "", R.drawable.ic_pos_there, false),
             PictureOption("u9_s5_p1_opt3", "di mana", "", R.drawable.ic_pos_where, false),
-            PictureOption("u9_s5_p1_opt4", "rumah", "", R.drawable.ic_fam_home, false)
+            PictureOption("u9_s5_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),
 
@@ -172,7 +172,7 @@ val bab9Stage5Part2Exercises = listOf(
             PictureOption("u9_s5_p2_opt1", "di mana", "", R.drawable.ic_pos_where, true),
             PictureOption("u9_s5_p2_opt2", "di sini", "", R.drawable.ic_pos_here, false),
             PictureOption("u9_s5_p2_opt3", "di sana", "", R.drawable.ic_pos_there, false),
-            PictureOption("u9_s5_p2_opt4", "rumah", "", R.drawable.ic_fam_home, false)
+            PictureOption("u9_s5_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),
 

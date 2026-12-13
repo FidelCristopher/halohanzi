@@ -111,7 +111,7 @@ val bab6Stage2Part1Exercises = listOf(
             PictureOption("u6_s2_p1_opt7_1", "anak perempuan", "", R.drawable.ic_fam_daughter, true),
             PictureOption("u6_s2_p1_opt7_2", "anak laki-laki", "", R.drawable.ic_fam_son, false),
             PictureOption("u6_s2_p1_opt7_3", "ayah", "", R.drawable.ic_fam_father, false),
-            PictureOption("u6_s2_p1_opt7_4", "rumah", "", R.drawable.ic_fam_home, false)
+            PictureOption("u6_s2_p1_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),
 
@@ -172,7 +172,7 @@ val bab6Stage2Part2Exercises = listOf(
             PictureOption("u6_s2_p2_opt1", "anak", "", R.drawable.ic_fam_child, true),
             PictureOption("u6_s2_p2_opt2", "ayah", "", R.drawable.ic_fam_father, false),
             PictureOption("u6_s2_p2_opt3", "ibu", "", R.drawable.ic_fam_mother, false),
-            PictureOption("u6_s2_p2_opt4", "rumah", "", R.drawable.ic_fam_home, false)
+            PictureOption("u6_s2_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),
 
@@ -260,7 +260,7 @@ val bab6Stage2Part2Exercises = listOf(
         audioToSpeak = "口",
         pictureOptions = listOf(
             PictureOption("u6_s2_p2_opt7_1", "satuan keluarga", "", R.drawable.ic_fam_counter_mouth, true),
-            PictureOption("u6_s2_p2_opt7_2", "rumah", "", R.drawable.ic_fam_home, false),
+            PictureOption("u6_s2_p2_opt7_2", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u6_s2_p2_opt7_3", "ayah", "", R.drawable.ic_fam_father, false),
             PictureOption("u6_s2_p2_opt7_4", "anak", "", R.drawable.ic_fam_child, false)
         )

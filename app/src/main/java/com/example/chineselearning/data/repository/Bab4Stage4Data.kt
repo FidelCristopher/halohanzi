@@ -110,7 +110,7 @@ val bab4Stage4Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u4_s4_p1_opt7_1", "waktu", "", R.drawable.ic_time_moment, true),
             PictureOption("u4_s4_p1_opt7_2", "jam (pukul)", "", R.drawable.ic_clock_analog, false),
-            PictureOption("u4_s4_p1_opt7_3", "buku", "", R.drawable.ic_book_chinese, false),
+            PictureOption("u4_s4_p1_opt7_3", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u4_s4_p1_opt7_4", "orang", "", R.drawable.ic_person_single, false)
         )
     ),
@@ -262,7 +262,7 @@ val bab4Stage4Part2Exercises = listOf(
             PictureOption("u4_s4_p2_opt7_1", "saat / waktu", "", R.drawable.ic_time_moment, true),
             PictureOption("u4_s4_p2_opt7_2", "jam (durasi)", "", R.drawable.ic_hourglass_duration, false),
             PictureOption("u4_s4_p2_opt7_3", "orang", "", R.drawable.ic_person_single, false),
-            PictureOption("u4_s4_p2_opt7_4", "buku", "", R.drawable.ic_book_chinese, false)
+            PictureOption("u4_s4_p2_opt7_4", "buku", "", R.drawable.art_edu_book_chinese, false)
         )
     ),
 

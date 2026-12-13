@@ -20,7 +20,7 @@ val bab16Stage3Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u16_s3_p1_opt1", "mau / harus", "", R.drawable.ic_mod_must, true),
             PictureOption("u16_s3_p1_opt2", "jangan", "", R.drawable.ic_mod_dont, false),
-            PictureOption("u16_s3_p1_opt3", "buku", "", R.drawable.ic_book_chinese, false),
+            PictureOption("u16_s3_p1_opt3", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u16_s3_p1_opt4", "tidur", "", R.drawable.ic_action_sleep, false)
         )
     ),
@@ -171,7 +171,7 @@ val bab16Stage3Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u16_s3_p2_opt1", "benar", "", R.drawable.ic_mod_correct, true),
             PictureOption("u16_s3_p2_opt2", "salah", "", R.drawable.ic_mod_wrong, false),
-            PictureOption("u16_s3_p2_opt3", "buku", "", R.drawable.ic_book_chinese, false),
+            PictureOption("u16_s3_p2_opt3", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u16_s3_p2_opt4", "tidur", "", R.drawable.ic_action_sleep, false)
         )
     ),

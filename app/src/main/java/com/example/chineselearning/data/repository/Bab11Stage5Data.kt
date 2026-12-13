@@ -110,7 +110,7 @@ val bab11Stage5Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u11_s5_p1_opt7_1", "karakter Hanzi", "", R.drawable.ic_edu_hanzi_char, true),
             PictureOption("u11_s5_p1_opt7_2", "angka", "", R.drawable.ic_num_10, false),
-            PictureOption("u11_s5_p1_opt7_3", "buku", "", R.drawable.ic_book_chinese, false),
+            PictureOption("u11_s5_p1_opt7_3", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u11_s5_p1_opt7_4", "uang", "", R.drawable.ic_yuan_currency, false)
         )
     ),
@@ -170,7 +170,7 @@ val bab11Stage5Part2Exercises = listOf(
         audioToSpeak = "汉语",
         pictureOptions = listOf(
             PictureOption("u11_s5_p2_opt1", "bahasa Mandarin", "", R.drawable.ic_edu_mandarin_lang, true),
-            PictureOption("u11_s5_p2_opt2", "buku pelajaran", "", R.drawable.ic_book_chinese, false),
+            PictureOption("u11_s5_p2_opt2", "buku pelajaran", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u11_s5_p2_opt3", "karakter Hanzi", "", R.drawable.ic_edu_hanzi_char, false),
             PictureOption("u11_s5_p2_opt4", "menulis", "", R.drawable.ic_edu_write, false)
         )
@@ -260,7 +260,7 @@ val bab11Stage5Part2Exercises = listOf(
         audioToSpeak = "中文",
         pictureOptions = listOf(
             PictureOption("u11_s5_p2_opt7_1", "bahasa Mandarin", "", R.drawable.ic_edu_mandarin_lang, true),
-            PictureOption("u11_s5_p2_opt7_2", "buku", "", R.drawable.ic_book_chinese, false),
+            PictureOption("u11_s5_p2_opt7_2", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u11_s5_p2_opt7_3", "sekolah", "", R.drawable.ic_edu_school, false),
             PictureOption("u11_s5_p2_opt7_4", "mobil", "", R.drawable.ic_trans_car, false)
         )

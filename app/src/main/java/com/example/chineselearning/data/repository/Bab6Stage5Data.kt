@@ -21,7 +21,7 @@ val bab6Stage5Part1Exercises = listOf(
             PictureOption("u6_s5_p1_opt1", "tahun (umur)", "", R.drawable.ic_birthday_cake, true),
             PictureOption("u6_s5_p1_opt2", "jam", "", R.drawable.ic_clock_analog, false),
             PictureOption("u6_s5_p1_opt3", "uang", "", R.drawable.ic_yuan_currency, false),
-            PictureOption("u6_s5_p1_opt4", "buku", "", R.drawable.ic_book_chinese, false)
+            PictureOption("u6_s5_p1_opt4", "buku", "", R.drawable.art_edu_book_chinese, false)
         )
     ),
 

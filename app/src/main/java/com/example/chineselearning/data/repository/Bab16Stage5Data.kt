@@ -110,7 +110,7 @@ val bab16Stage5Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u16_s5_p1_opt7_1", "juga", "", R.drawable.ic_gram_some, true),
             PictureOption("u16_s5_p1_opt7_2", "tidak", "", R.drawable.ic_mod_forbidden, false),
-            PictureOption("u16_s5_p1_opt7_3", "buku", "", R.drawable.ic_book_chinese, false),
+            PictureOption("u16_s5_p1_opt7_3", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u16_s5_p1_opt7_4", "uang", "", R.drawable.ic_yuan_currency, false)
         )
     ),

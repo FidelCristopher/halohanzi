@@ -261,7 +261,7 @@ val bab20Stage5Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u20_s5_p2_opt7_1", "gedung", "", R.drawable.ic_work_office_building, true),
             PictureOption("u20_s5_p2_opt7_2", "kamar", "", R.drawable.ic_fam_room, false),
-            PictureOption("u20_s5_p2_opt7_3", "rumah", "", R.drawable.ic_fam_home, false),
+            PictureOption("u20_s5_p2_opt7_3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u20_s5_p2_opt7_4", "kursi", "", R.drawable.ic_fam_chair, false)
         )
     ),

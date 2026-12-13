@@ -171,7 +171,7 @@ val bab15Stage2Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u15_s2_p2_opt1", "pertanyaan", "", R.drawable.ic_etq_question, true),
             PictureOption("u15_s2_p2_opt2", "jawaban", "", R.drawable.ic_comm_understand, false),
-            PictureOption("u15_s2_p2_opt3", "buku", "", R.drawable.ic_book_chinese, false),
+            PictureOption("u15_s2_p2_opt3", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u15_s2_p2_opt4", "uang", "", R.drawable.ic_yuan_currency, false)
         )
     ),

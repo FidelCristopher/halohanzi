@@ -21,7 +21,7 @@ val bab8Stage3Part1Exercises = listOf(
             PictureOption("u8_s3_p1_opt1", "mahal", "", R.drawable.ic_shop_expensive, true),
             PictureOption("u8_s3_p1_opt2", "murah", "", R.drawable.ic_shop_cheap, false),
             PictureOption("u8_s3_p1_opt3", "baru", "", R.drawable.ic_shop_new, false),
-            PictureOption("u8_s3_p1_opt4", "buku", "", R.drawable.ic_book_chinese, false)
+            PictureOption("u8_s3_p1_opt4", "buku", "", R.drawable.art_edu_book_chinese, false)
         )
     ),
 
@@ -172,7 +172,7 @@ val bab8Stage3Part2Exercises = listOf(
             PictureOption("u8_s3_p2_opt1", "murah", "", R.drawable.ic_shop_cheap, true),
             PictureOption("u8_s3_p2_opt2", "mahal", "", R.drawable.ic_shop_expensive, false),
             PictureOption("u8_s3_p2_opt3", "baru", "", R.drawable.ic_shop_new, false),
-            PictureOption("u8_s3_p2_opt4", "buku", "", R.drawable.ic_book_chinese, false)
+            PictureOption("u8_s3_p2_opt4", "buku", "", R.drawable.art_edu_book_chinese, false)
         )
     ),
 

@@ -19,8 +19,8 @@ val bab11Stage6Part1Exercises = listOf(
         audioToSpeak = "学校",
         pictureOptions = listOf(
             PictureOption("u11_s6_p1_opt1", "sekolah", "", R.drawable.ic_edu_school, true),
-            PictureOption("u11_s6_p1_opt2", "rumah", "", R.drawable.ic_fam_home, false),
-            PictureOption("u11_s6_p1_opt3", "buku", "", R.drawable.ic_book_chinese, false),
+            PictureOption("u11_s6_p1_opt2", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u11_s6_p1_opt3", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u11_s6_p1_opt4", "toko", "", R.drawable.ic_shop_store, false)
         )
     ),
@@ -110,7 +110,7 @@ val bab11Stage6Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u11_s6_p1_opt7_1", "toko buku", "", R.drawable.ic_edu_bookstore, true),
             PictureOption("u11_s6_p1_opt7_2", "sekolah", "", R.drawable.ic_edu_school, false),
-            PictureOption("u11_s6_p1_opt7_3", "rumah", "", R.drawable.ic_fam_home, false),
+            PictureOption("u11_s6_p1_opt7_3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u11_s6_p1_opt7_4", "toko", "", R.drawable.ic_shop_store, false)
         )
     ),

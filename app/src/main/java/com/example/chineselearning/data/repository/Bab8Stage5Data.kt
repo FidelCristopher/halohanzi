@@ -262,7 +262,7 @@ val bab8Stage5Part2Exercises = listOf(
             PictureOption("u8_s5_p2_opt7_1", "setengah / separuh", "", R.drawable.ic_clock_half, true),
             PictureOption("u8_s5_p2_opt7_2", "penuh", "", R.drawable.ic_gram_all, false),
             PictureOption("u8_s5_p2_opt7_3", "kosong", "", R.drawable.ic_mod_wrong, false),
-            PictureOption("u8_s5_p2_opt7_4", "buku", "", R.drawable.ic_book_chinese, false)
+            PictureOption("u8_s5_p2_opt7_4", "buku", "", R.drawable.art_edu_book_chinese, false)
         )
     ),
 

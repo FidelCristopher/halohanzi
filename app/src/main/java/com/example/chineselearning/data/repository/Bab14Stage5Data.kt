@@ -19,7 +19,7 @@ val bab14Stage5Part1Exercises = listOf(
         audioToSpeak = "电影",
         pictureOptions = listOf(
             PictureOption("u14_s5_p1_opt1", "film", "", R.drawable.ic_hobby_movie, true),
-            PictureOption("u14_s5_p1_opt2", "buku", "", R.drawable.ic_book_chinese, false),
+            PictureOption("u14_s5_p1_opt2", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u14_s5_p1_opt3", "mobil", "", R.drawable.ic_trans_car, false),
             PictureOption("u14_s5_p1_opt4", "uang", "", R.drawable.ic_yuan_currency, false)
         )
@@ -172,7 +172,7 @@ val bab14Stage5Part2Exercises = listOf(
             PictureOption("u14_s5_p2_opt1", "bioskop", "", R.drawable.ic_hobby_cinema, true),
             PictureOption("u14_s5_p2_opt2", "toko", "", R.drawable.ic_shop_store, false),
             PictureOption("u14_s5_p2_opt3", "sekolah", "", R.drawable.ic_edu_school, false),
-            PictureOption("u14_s5_p2_opt4", "rumah", "", R.drawable.ic_fam_home, false)
+            PictureOption("u14_s5_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),
 

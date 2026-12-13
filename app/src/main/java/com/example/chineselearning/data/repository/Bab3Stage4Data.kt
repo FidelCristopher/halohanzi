@@ -23,7 +23,7 @@ val bab3Stage4Part1Exercises = listOf(
             PictureOption("u3_s4_p1_opt1", "tahun (umur)", "", R.drawable.ic_birthday_cake, true),
             PictureOption("u3_s4_p1_opt2", "uang", "", R.drawable.ic_yuan_currency, false),
             PictureOption("u3_s4_p1_opt3", "orang", "", R.drawable.ic_person_single, false),
-            PictureOption("u3_s4_p1_opt4", "buku", "", R.drawable.ic_book_chinese, false)
+            PictureOption("u3_s4_p1_opt4", "buku", "", R.drawable.art_edu_book_chinese, false)
         )
     ),
 
