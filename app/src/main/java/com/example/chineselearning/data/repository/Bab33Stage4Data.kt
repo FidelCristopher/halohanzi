@@ -18,8 +18,8 @@ val bab33Stage4Part1Exercises = listOf(
         correctAnswer = "jas hujan",
         audioToSpeak = "雨衣",
         pictureOptions = listOf(
-            PictureOption("u33_s4_p1_opt1", "jas hujan", "", R.drawable.ic_weather_rain, true),
-            PictureOption("u33_s4_p1_opt2", "baju", "", R.drawable.ic_shop_clothes, false),
+            PictureOption("u33_s4_p1_opt1", "jas hujan", "", R.drawable.art_cloth_umbrella, true),
+            PictureOption("u33_s4_p1_opt2", "baju", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u33_s4_p1_opt3", "celana", "", R.drawable.ic_cloth_pants, false),
             PictureOption("u33_s4_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
@@ -108,7 +108,7 @@ val bab33Stage4Part1Exercises = listOf(
         correctAnswer = "payung",
         audioToSpeak = "伞",
         pictureOptions = listOf(
-            PictureOption("u33_s4_p1_opt7_1", "payung", "", R.drawable.ic_weather_rain, true),
+            PictureOption("u33_s4_p1_opt7_1", "payung", "", R.drawable.art_cloth_umbrella, true),
             PictureOption("u33_s4_p1_opt7_2", "tas", "", R.drawable.ic_cloth_bag, false),
             PictureOption("u33_s4_p1_opt7_3", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u33_s4_p1_opt7_4", "rumah", "", R.drawable.art_fam_home, false)

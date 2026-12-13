@@ -18,8 +18,8 @@ val bab33Stage3Part1Exercises = listOf(
         correctAnswer = "sepatu",
         audioToSpeak = "鞋",
         pictureOptions = listOf(
-            PictureOption("u33_s3_p1_opt1", "sepatu", "", R.drawable.art_child_boy, true),
-            PictureOption("u33_s3_p1_opt2", "baju", "", R.drawable.ic_shop_clothes, false),
+            PictureOption("u33_s3_p1_opt1", "sepatu", "", R.drawable.art_cloth_shoes, true),
+            PictureOption("u33_s3_p1_opt2", "baju", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u33_s3_p1_opt3", "celana", "", R.drawable.ic_cloth_pants, false),
             PictureOption("u33_s3_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
@@ -108,7 +108,7 @@ val bab33Stage3Part1Exercises = listOf(
         correctAnswer = "pasang",
         audioToSpeak = "双",
         pictureOptions = listOf(
-            PictureOption("u33_s3_p1_opt7_1", "pasang", "", R.drawable.art_child_boy, true),
+            PictureOption("u33_s3_p1_opt7_1", "pasang", "", R.drawable.art_cloth_shoes, true),
             PictureOption("u33_s3_p1_opt7_2", "tas", "", R.drawable.ic_cloth_bag, false),
             PictureOption("u33_s3_p1_opt7_3", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u33_s3_p1_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
@@ -169,7 +169,7 @@ val bab33Stage3Part2Exercises = listOf(
         correctAnswer = "menyikat",
         audioToSpeak = "刷",
         pictureOptions = listOf(
-            PictureOption("u33_s3_p2_opt1", "menyikat", "", R.drawable.art_fam_home, true),
+            PictureOption("u33_s3_p2_opt1", "menyikat", "", R.drawable.art_clean_bath, true),
             PictureOption("u33_s3_p2_opt2", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u33_s3_p2_opt3", "murid", "", R.drawable.art_person_murid, false),
             PictureOption("u33_s3_p2_opt4", "guru", "", R.drawable.art_person_guru, false)
@@ -259,7 +259,7 @@ val bab33Stage3Part2Exercises = listOf(
         correctAnswer = "menukar / mengganti",
         audioToSpeak = "换",
         pictureOptions = listOf(
-            PictureOption("u33_s3_p2_opt7_1", "menukar / mengganti", "", R.drawable.ic_shop_clothes, true),
+            PictureOption("u33_s3_p2_opt7_1", "menukar / mengganti", "", R.drawable.art_cloth_shirt, true),
             PictureOption("u33_s3_p2_opt7_2", "anak perempuan", "", R.drawable.art_child_girl, false),
             PictureOption("u33_s3_p2_opt7_3", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u33_s3_p2_opt7_4", "rumah", "", R.drawable.art_fam_home, false)

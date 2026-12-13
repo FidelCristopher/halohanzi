@@ -19,7 +19,7 @@ val bab33Stage5Part1Exercises = listOf(
         audioToSpeak = "箱子",
         pictureOptions = listOf(
             PictureOption("u33_s5_p1_opt1", "koper / kotak", "", R.drawable.ic_cloth_bag, true),
-            PictureOption("u33_s5_p1_opt2", "baju", "", R.drawable.ic_shop_clothes, false),
+            PictureOption("u33_s5_p1_opt2", "baju", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u33_s5_p1_opt3", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u33_s5_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
@@ -169,8 +169,8 @@ val bab33Stage5Part2Exercises = listOf(
         correctAnswer = "sikat gigi",
         audioToSpeak = "牙刷",
         pictureOptions = listOf(
-            PictureOption("u33_s5_p2_opt1", "sikat gigi", "", R.drawable.art_person_dokter, true),
-            PictureOption("u33_s5_p2_opt2", "baju", "", R.drawable.ic_shop_clothes, false),
+            PictureOption("u33_s5_p2_opt1", "sikat gigi", "", R.drawable.art_clean_bath, true),
+            PictureOption("u33_s5_p2_opt2", "baju", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u33_s5_p2_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u33_s5_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
@@ -259,7 +259,7 @@ val bab33Stage5Part2Exercises = listOf(
         correctAnswer = "mandi",
         audioToSpeak = "洗澡",
         pictureOptions = listOf(
-            PictureOption("u33_s5_p2_opt7_1", "mandi", "", R.drawable.art_fam_home, true),
+            PictureOption("u33_s5_p2_opt7_1", "mandi", "", R.drawable.art_clean_bath, true),
             PictureOption("u33_s5_p2_opt7_2", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u33_s5_p2_opt7_3", "anak perempuan", "", R.drawable.art_child_girl, false),
             PictureOption("u33_s5_p2_opt7_4", "dokter", "", R.drawable.art_person_dokter, false)
