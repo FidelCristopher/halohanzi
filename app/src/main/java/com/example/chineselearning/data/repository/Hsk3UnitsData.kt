@@ -2384,6 +2384,105 @@ val hsk3Units: List<UnitCourse> by lazy {
                     exercisesPart2 = bab54Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 55: Grand Sintesis HSK 3: Wacana Wawasan, Evaluasi Akhir & Refleksi Belajar (考评大成、篇章融通与终极实战)
+        UnitCourse(
+            id = "unit_55",
+            unitNumber = 55,
+            title = "Grand Sintesis HSK 3",
+            subtitle = "Prioritas wacana, frekuensi rutin, studi lintas budaya, keragaman, dan evaluasi akhir 500 kosakata HSK 3",
+            bannerTitle = "Grand Sintesis HSK 3",
+            emoji = "🎓",
+            level = "Level 55 (HSK 3)",
+            story = stories.getOrElse(54) { stories.first() },
+            nodes = listOf(
+                PathNode("u55_n1", "Prioritas & Kontinuitas", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u55_l1"),
+                PathNode("u55_n2", "Kesetaraan & Totalitas", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u55_l2"),
+                PathNode("u55_n3", "Konsistensi & Frekuensi", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u55_l3"),
+                PathNode("u55_n4", "Temporal & Studi Global", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u55_l4"),
+                PathNode("u55_n5", "Evaluasi Akbar HSK 3", Color(0xFFFFC107), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u55_l5"),
+                PathNode("u55_n6", "Kuis Cerita Bab 55", Color(0xFFFFC107), NodeIconType.BOOK, isCompleted = false, lessonId = "u55_l1"),
+                PathNode("u55_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u55_l1"),
+                PathNode("u55_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u55_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u55_l1",
+                    title = "Prioritas Utama, Karakter Umum & Kontinuitas",
+                    subtitle = "Kosakata 主要, 一般, 一直, dan 一边",
+                    grammarNote = "Integrasi wacana & kontinuitas aksi: 主要 (zhǔyào - pokok/utama), 一般 (yìbān - umumnya/biasanya), 一直 (yìzhí - lurus terus/terus-menerus), 一边...一边... (yìbiān...yìbiān... - sambil melakukan dua hal serentak).",
+                    newWords = listOf(
+                        Word("w55_1", "主要", "zhǔyào", "Utama / pokok", "Sifat", "这篇文章主要探讨青年价值观。", "Zhèpiān wénzhāng zhǔyào tàntǎo qīngnián jiàzhíguān.", "Artikel ini terutama membahas nilai kaum muda."),
+                        Word("w55_2", "一般", "yìbān", "Umumnya / biasanya", "Keterangan", "学校一般在七点半升旗。", "Xuéxiào yìbān zài qīdiǎnbàn shēngqí.", "Sekolah biasanya menaikkan bendera pukul 7.30."),
+                        Word("w55_3", "一直", "yìzhí", "Lurus terus / selalu", "Keterangan", "顺着路一直往前走。", "Shùnzhe lù yìzhí wǎngqián zǒu.", "Ikuti jalan lurus terus ke depan."),
+                        Word("w55_4", "一边", "yìbiān", "Sambil", "Hubung", "爷爷一边喝茶一边听广播。", "Yéye yìbiān hēchá yìbiān tīng guǎngbō.", "Kakek sambil minum teh sambil dengar radio.")
+                    ),
+                    exercises = bab55Stage1Part1Exercises,
+                    exercisesPart1 = bab55Stage1Part1Exercises,
+                    exercisesPart2 = bab55Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u55_l2",
+                    title = "Kesetaraan Wujud, Agregasi Totalitas & Kolaborasi",
+                    subtitle = "Kosakata 一样, 一共, 一块儿, dan 总",
+                    grammarNote = "Kesetaraan, totalitas & kebersamaan: 一样 (yíyàng - sama persis), 一共 (yígòng - total keseluruhan), 一块儿 (yíkuàir - bersama-sama), 总 (zǒng - selalu/bagaimanapun jua).",
+                    newWords = listOf(
+                        Word("w55_5", "一样", "yíyàng", "Sama persis", "Sifat", "两件风衣的款式几乎一样。", "Liǎngjiàn fēngyī de kuǎnshì jīhū yíyàng.", "Model kedua mantel ini hampir sama persis."),
+                        Word("w55_6", "一共", "yígòng", "Total keseluruhan", "Keterangan", "三年级一共有三百五十人。", "Sānniánjí yígòng yǒu sānbǎiwǔshí rén.", "Tingkat tiga total ada 350 siswa."),
+                        Word("w55_7", "一块儿", "yíkuàir", "Bersama-sama", "Keterangan", "大家一块儿去打羽毛球。", "Dàjiā yíkuàir qù dǎ yǔmáoqiú.", "Semua bersama-sama pergi main bulu tangkis."),
+                        Word("w55_8", "总", "zǒng", "Selalu / pasti jua", "Keterangan", "努力付出总会有收获。", "Nǔlì fùchū zǒng huì yǒu shōuhuò.", "Usaha keras selalu akan membuahkan hasil.")
+                    ),
+                    exercises = bab55Stage2Part1Exercises,
+                    exercisesPart1 = bab55Stage2Part1Exercises,
+                    exercisesPart2 = bab55Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u55_l3",
+                    title = "Konsistensi Selalu, Ritme Keseharian & Frekuensi Rutin",
+                    subtitle = "Kosakata 总是, 平时, 常常, dan 常",
+                    grammarNote = "Adverbia frekuensi & kebiasaan harian: 总是 (zǒngshì - selalu tiada henti), 平时 (píngshí - hari-hari biasa), 常常 (chángcháng - sering kali), 常 (cháng - sering/lazim).",
+                    newWords = listOf(
+                        Word("w55_9", "总是", "zǒngshì", "Selalu", "Keterangan", "他对同学总是彬彬有礼。", "Tā duì tóngxué zǒngshì bīnbīnyǒulǐ.", "Dia selalu sopan santun terhadap teman."),
+                        Word("w55_10", "平时", "píngshí", "Hari-hari biasa", "Waktu", "平时上课必须专注听讲。", "Píngshí shàngkè bìxū zhuānzhù tīngjiǎng.", "Hari biasa di kelas harus fokus menyimak."),
+                        Word("w55_11", "常常", "chángcháng", "Sering kali", "Keterangan", "汉语角常常充满欢声笑语。", "Hànyǔjiǎo chángcháng chōngmǎn huānshēngxiàoyǔ.", "Sudut Mandarin sering penuh tawa ceria."),
+                        Word("w55_12", "常", "cháng", "Sering / lazim", "Keterangan", "积极锻炼精力常保充沛。", "Jījí duànliàn jīnglì cháng bǎo chōngpèi.", "Rajin berolahraga energi selalu tetap bugar.")
+                    ),
+                    exercises = bab55Stage3Part1Exercises,
+                    exercisesPart1 = bab55Stage3Part1Exercises,
+                    exercisesPart2 = bab55Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u55_l4",
+                    title = "Ketepatan Temporal Baru, Pengulangan Lagi & Urutan Pertama",
+                    subtitle = "Kosakata 才, 又, 先, dan 留学",
+                    grammarNote = "Temporalitas, pengulangan & studi luar negeri: 才 (cái - baru/barulah), 又 (yòu - lagi untuk peristiwa lampau), 先 (xiān - terlebih dahulu), 留学 (liúxué - belajar di luar negeri).",
+                    newWords = listOf(
+                        Word("w55_13", "才", "cái", "Baru / barulah", "Keterangan", "刻苦训练后口语才有飞跃。", "Kèkǔ xùnliàn hòu kǒuyǔ cái yǒu fēiyuè.", "Usai latihan tekun baru bahasa lisan melesat."),
+                        Word("w55_14", "又", "yòu", "Lagi (lampau)", "Keterangan", "院子里的桃树又开花了。", "Yuànzi lǐ de táoshù yòu kāihuā le.", "Pohon persik di halaman mekar berbunga lagi."),
+                        Word("w55_15", "先", "xiān", "Terlebih dahulu", "Keterangan", "做题前最好先浏览关键词。", "Zuòtí qián zuìhǎo xiān liúlǎn guānjiàncí.", "Sebelum mengerjakan sebaiknya baca kata kunci dulu."),
+                        Word("w55_16", "留学", "liúxué", "Studi luar negeri", "Kerja", "他获得奖学金前往中国留学。", "Tā huòdé jiǎngxuéjīn qiánwǎng Zhōngguó liúxué.", "Dia meraih beasiswa berangkat studi ke Tiongkok.")
+                    ),
+                    exercises = bab55Stage4Part1Exercises,
+                    exercisesPart1 = bab55Stage4Part1Exercises,
+                    exercisesPart2 = bab55Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u55_l5",
+                    title = "Duta Global Pelajar, Rentang Waktu, Keragaman & Evaluasi Akbar HSK 3",
+                    subtitle = "Kosakata 留学生, 不久, 不同, dan 别的",
+                    grammarNote = "Sintesis 500 kosakata HSK 3: 留学生 (liúxuéshēng - mahasiswa asing/pelajar internasional), 不久 (bùjiǔ - tidak lama kemudian), 不同 (bù tóng - berbeda ragam), 别的 (biéde - yang lain).",
+                    newWords = listOf(
+                        Word("w55_17", "留学生", "liúxuéshēng", "Mahasiswa asing", "Profesi", "各国留学生欢度中秋佳节。", "Gèguó liúxuéshēng huāndù Zhōngqiū jiājié.", "Pelajar asing dari berbagai negara rayakan Mid-Autumn."),
+                        Word("w55_18", "不久", "bùjiǔ", "Tidak lama kemudian", "Waktu", "离开故土不久便融入校园。", "Líkāi gùtǔ bùjiǔ biàn róngrù xiàoyuán.", "Tak lama tinggalkan kampung halaman ia menyatu dengan kampus."),
+                        Word("w55_19", "不同", "bù tóng", "Berbeda", "Sifat", "尊重不同文明的文化差异。", "Zūnzhòng bùtóng wénmíng de wénhuà chāyì.", "Menghormati perbedaan budaya antar peradaban."),
+                        Word("w55_20", "别的", "biéde", "Yang lain", "Ganti", "完成作业后可读别的参考书。", "Wánchéng zuòyè hòu kě dú biéde cānkǎoshū.", "Selesai tugas boleh membaca buku referensi lain.")
+                    ),
+                    exercises = bab55Stage5Part1Exercises,
+                    exercisesPart1 = bab55Stage5Part1Exercises,
+                    exercisesPart2 = bab55Stage5Part2Exercises
+                )
+            )
         )
     )
 }
