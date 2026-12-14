@@ -158,7 +158,7 @@ val bab54Stage1Part2Exercises = listOf(
         correctAnswer = "sudah waktunya",
         audioToSpeak = "该",
         pictureOptions = listOf(
-            PictureOption("u54_s1_p2_opt1_1", "sudah waktunya", "", R.drawable.ic_calendar_clock, true),
+            PictureOption("u54_s1_p2_opt1_1", "sudah waktunya", "", R.drawable.art_calendar_clock, true),
             PictureOption("u54_s1_p2_opt1_2", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u54_s1_p2_opt1_3", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u54_s1_p2_opt1_4", "salju", "", R.drawable.ic_weather_snow, false)

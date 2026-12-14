@@ -18,7 +18,7 @@ val bab40Stage1Part1Exercises = listOf(
         correctAnswer = "kelas",
         audioToSpeak = "班级",
         pictureOptions = listOf(
-            PictureOption("u40_s1_p1_opt1", "kelas", "", R.drawable.ic_edu_classroom, true),
+            PictureOption("u40_s1_p1_opt1", "kelas", "", R.drawable.art_edu_classroom, true),
             PictureOption("u40_s1_p1_opt2", "sekolah", "", R.drawable.art_edu_school, false),
             PictureOption("u40_s1_p1_opt3", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u40_s1_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
@@ -109,7 +109,7 @@ val bab40Stage1Part1Exercises = listOf(
         audioToSpeak = "年级",
         pictureOptions = listOf(
             PictureOption("u40_s1_p1_opt7_1", "tingkat kelas", "", R.drawable.art_edu_school, true),
-            PictureOption("u40_s1_p1_opt7_2", "kelas", "", R.drawable.ic_edu_classroom, false),
+            PictureOption("u40_s1_p1_opt7_2", "kelas", "", R.drawable.art_edu_classroom, false),
             PictureOption("u40_s1_p1_opt7_3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u40_s1_p1_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
         )
@@ -170,7 +170,7 @@ val bab40Stage1Part2Exercises = listOf(
         audioToSpeak = "初中",
         pictureOptions = listOf(
             PictureOption("u40_s1_p2_opt1", "SMP", "", R.drawable.ic_edu_high_school, true),
-            PictureOption("u40_s1_p2_opt2", "kelas", "", R.drawable.ic_edu_classroom, false),
+            PictureOption("u40_s1_p2_opt2", "kelas", "", R.drawable.art_edu_classroom, false),
             PictureOption("u40_s1_p2_opt3", "murid", "", R.drawable.art_person_murid, false),
             PictureOption("u40_s1_p2_opt4", "guru", "", R.drawable.art_person_guru, false)
         )
@@ -260,7 +260,7 @@ val bab40Stage1Part2Exercises = listOf(
         audioToSpeak = "校园",
         pictureOptions = listOf(
             PictureOption("u40_s1_p2_opt7_1", "lingkungan sekolah", "", R.drawable.art_edu_school, true),
-            PictureOption("u40_s1_p2_opt7_2", "kelas", "", R.drawable.ic_edu_classroom, false),
+            PictureOption("u40_s1_p2_opt7_2", "kelas", "", R.drawable.art_edu_classroom, false),
             PictureOption("u40_s1_p2_opt7_3", "anak", "", R.drawable.art_child_girl, false),
             PictureOption("u40_s1_p2_opt7_4", "kakek", "", R.drawable.art_fam_grandfather, false)
         )

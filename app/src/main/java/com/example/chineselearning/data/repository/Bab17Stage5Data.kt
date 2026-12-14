@@ -262,7 +262,7 @@ val bab17Stage5Part2Exercises = listOf(
             PictureOption("u17_s5_p2_opt7_1", "ulang tahun", "", R.drawable.ic_birthday_cake, true),
             PictureOption("u17_s5_p2_opt7_2", "orang", "", R.drawable.ic_person_saya, false),
             PictureOption("u17_s5_p2_opt7_3", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u17_s5_p2_opt7_4", "kursi", "", R.drawable.ic_fam_chair, false)
+            PictureOption("u17_s5_p2_opt7_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
 

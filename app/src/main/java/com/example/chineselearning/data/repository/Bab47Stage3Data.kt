@@ -18,7 +18,7 @@ val bab47Stage3Part1Exercises = listOf(
         correctAnswer = "menggemari",
         audioToSpeak = "喜爱",
         pictureOptions = listOf(
-            PictureOption("u47_s3_p1_opt1", "menggemari", "", R.drawable.ic_hobby_painting, true),
+            PictureOption("u47_s3_p1_opt1", "menggemari", "", R.drawable.art_hobby_painting, true),
             PictureOption("u47_s3_p1_opt2", "musik", "", R.drawable.ic_digi_music_sing, false),
             PictureOption("u47_s3_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u47_s3_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)

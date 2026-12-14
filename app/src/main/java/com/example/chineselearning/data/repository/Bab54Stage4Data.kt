@@ -161,7 +161,7 @@ val bab54Stage4Part2Exercises = listOf(
             PictureOption("u54_s4_p2_opt1_1", "demi untuk", "", R.drawable.ic_log_cause_effect, true),
             PictureOption("u54_s4_p2_opt1_2", "tetangga", "", R.drawable.art_rel_neighbor, false),
             PictureOption("u54_s4_p2_opt1_3", "dingin", "", R.drawable.art_weather_cold, false),
-            PictureOption("u54_s4_p2_opt1_4", "jam", "", R.drawable.ic_calendar_clock, false)
+            PictureOption("u54_s4_p2_opt1_4", "jam", "", R.drawable.art_calendar_clock, false)
         )
     ),
 

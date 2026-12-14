@@ -19,7 +19,7 @@ val bab24Stage1Part1Exercises = listOf(
         audioToSpeak = "高中",
         pictureOptions = listOf(
             PictureOption("u24_s1_p1_opt1", "SMA", "", R.drawable.ic_edu_high_school, true),
-            PictureOption("u24_s1_p1_opt2", "ruang kelas", "", R.drawable.ic_edu_classroom, false),
+            PictureOption("u24_s1_p1_opt2", "ruang kelas", "", R.drawable.art_edu_classroom, false),
             PictureOption("u24_s1_p1_opt3", "masuk sekolah", "", R.drawable.ic_edu_school_start, false),
             PictureOption("u24_s1_p1_opt4", "ujian", "", R.drawable.ic_edu_exam_test, false)
         )
@@ -108,9 +108,9 @@ val bab24Stage1Part1Exercises = listOf(
         correctAnswer = "kelas / rombongan belajar",
         audioToSpeak = "班",
         pictureOptions = listOf(
-            PictureOption("u24_s1_p1_opt7_1", "kelas", "", R.drawable.ic_edu_classroom, true),
+            PictureOption("u24_s1_p1_opt7_1", "kelas", "", R.drawable.art_edu_classroom, true),
             PictureOption("u24_s1_p1_opt7_2", "SMA", "", R.drawable.ic_edu_high_school, false),
-            PictureOption("u24_s1_p1_opt7_3", "pena", "", R.drawable.ic_edu_pen_pencil, false),
+            PictureOption("u24_s1_p1_opt7_3", "pena", "", R.drawable.art_edu_pen_pencil, false),
             PictureOption("u24_s1_p1_opt7_4", "buku catatan", "", R.drawable.art_edu_notebook, false)
         )
     ),
@@ -169,7 +169,7 @@ val bab24Stage1Part2Exercises = listOf(
         correctAnswer = "ruang kelas",
         audioToSpeak = "教室",
         pictureOptions = listOf(
-            PictureOption("u24_s1_p2_opt1", "ruang kelas", "", R.drawable.ic_edu_classroom, true),
+            PictureOption("u24_s1_p2_opt1", "ruang kelas", "", R.drawable.art_edu_classroom, true),
             PictureOption("u24_s1_p2_opt2", "masuk sekolah", "", R.drawable.ic_edu_school_start, false),
             PictureOption("u24_s1_p2_opt3", "SMA", "", R.drawable.ic_edu_high_school, false),
             PictureOption("u24_s1_p2_opt4", "ujian", "", R.drawable.ic_edu_exam_test, false)
@@ -260,9 +260,9 @@ val bab24Stage1Part2Exercises = listOf(
         audioToSpeak = "开学",
         pictureOptions = listOf(
             PictureOption("u24_s1_p2_opt7_1", "masuk sekolah", "", R.drawable.ic_edu_school_start, true),
-            PictureOption("u24_s1_p2_opt7_2", "ruang kelas", "", R.drawable.ic_edu_classroom, false),
+            PictureOption("u24_s1_p2_opt7_2", "ruang kelas", "", R.drawable.art_edu_classroom, false),
             PictureOption("u24_s1_p2_opt7_3", "buku catatan", "", R.drawable.art_edu_notebook, false),
-            PictureOption("u24_s1_p2_opt7_4", "pena", "", R.drawable.ic_edu_pen_pencil, false)
+            PictureOption("u24_s1_p2_opt7_4", "pena", "", R.drawable.art_edu_pen_pencil, false)
         )
     ),
 

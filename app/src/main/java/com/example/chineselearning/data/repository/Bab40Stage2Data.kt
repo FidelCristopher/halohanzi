@@ -109,7 +109,7 @@ val bab40Stage2Part1Exercises = listOf(
         audioToSpeak = "课本",
         pictureOptions = listOf(
             PictureOption("u40_s2_p1_opt7_1", "buku paket", "", R.drawable.art_edu_notebook, true),
-            PictureOption("u40_s2_p1_opt7_2", "pensil", "", R.drawable.ic_edu_pen_pencil, false),
+            PictureOption("u40_s2_p1_opt7_2", "pensil", "", R.drawable.art_edu_pen_pencil, false),
             PictureOption("u40_s2_p1_opt7_3", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u40_s2_p1_opt7_4", "anak", "", R.drawable.art_child_boy, false)
         )
@@ -170,7 +170,7 @@ val bab40Stage2Part2Exercises = listOf(
         audioToSpeak = "课文",
         pictureOptions = listOf(
             PictureOption("u40_s2_p2_opt1", "teks bacaan", "", R.drawable.art_edu_notebook, true),
-            PictureOption("u40_s2_p2_opt2", "papan tulis", "", R.drawable.ic_edu_classroom, false),
+            PictureOption("u40_s2_p2_opt2", "papan tulis", "", R.drawable.art_edu_classroom, false),
             PictureOption("u40_s2_p2_opt3", "murid", "", R.drawable.art_person_murid, false),
             PictureOption("u40_s2_p2_opt4", "guru", "", R.drawable.art_person_guru, false)
         )

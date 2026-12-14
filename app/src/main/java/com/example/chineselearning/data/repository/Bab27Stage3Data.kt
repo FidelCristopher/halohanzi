@@ -21,7 +21,7 @@ val bab27Stage3Part1Exercises = listOf(
             PictureOption("u27_s3_p1_opt1", "internet", "", R.drawable.ic_digi_surf_internet, true),
             PictureOption("u27_s3_p1_opt2", "kamera", "", R.drawable.ic_digi_camera_photo, false),
             PictureOption("u27_s3_p1_opt3", "musik", "", R.drawable.ic_digi_music_sing, false),
-            PictureOption("u27_s3_p1_opt4", "lukisan", "", R.drawable.ic_hobby_painting, false)
+            PictureOption("u27_s3_p1_opt4", "lukisan", "", R.drawable.art_hobby_painting, false)
         )
     ),
 
@@ -111,7 +111,7 @@ val bab27Stage3Part1Exercises = listOf(
             PictureOption("u27_s3_p1_opt7_1", "di internet", "", R.drawable.ic_digi_surf_internet, true),
             PictureOption("u27_s3_p1_opt7_2", "foto", "", R.drawable.ic_digi_camera_photo, false),
             PictureOption("u27_s3_p1_opt7_3", "musik", "", R.drawable.ic_digi_music_sing, false),
-            PictureOption("u27_s3_p1_opt7_4", "lukisan", "", R.drawable.ic_hobby_painting, false)
+            PictureOption("u27_s3_p1_opt7_4", "lukisan", "", R.drawable.art_hobby_painting, false)
         )
     ),
 
@@ -172,7 +172,7 @@ val bab27Stage3Part2Exercises = listOf(
             PictureOption("u27_s3_p2_opt1", "membuka", "", R.drawable.ic_digi_surf_internet, true),
             PictureOption("u27_s3_p2_opt2", "foto", "", R.drawable.ic_digi_camera_photo, false),
             PictureOption("u27_s3_p2_opt3", "musik", "", R.drawable.ic_digi_music_sing, false),
-            PictureOption("u27_s3_p2_opt4", "lukisan", "", R.drawable.ic_hobby_painting, false)
+            PictureOption("u27_s3_p2_opt4", "lukisan", "", R.drawable.art_hobby_painting, false)
         )
     ),
 
@@ -262,7 +262,7 @@ val bab27Stage3Part2Exercises = listOf(
             PictureOption("u27_s3_p2_opt7_1", "komputer", "", R.drawable.ic_digi_surf_internet, true),
             PictureOption("u27_s3_p2_opt7_2", "kamera", "", R.drawable.ic_digi_camera_photo, false),
             PictureOption("u27_s3_p2_opt7_3", "musik", "", R.drawable.ic_digi_music_sing, false),
-            PictureOption("u27_s3_p2_opt7_4", "lukisan", "", R.drawable.ic_hobby_painting, false)
+            PictureOption("u27_s3_p2_opt7_4", "lukisan", "", R.drawable.art_hobby_painting, false)
         )
     ),
 

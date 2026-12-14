@@ -18,7 +18,7 @@ val bab35Stage2Part1Exercises = listOf(
         correctAnswer = "sofa",
         audioToSpeak = "沙发",
         pictureOptions = listOf(
-            PictureOption("u35_s2_p1_opt1", "sofa", "", R.drawable.ic_fam_chair, true),
+            PictureOption("u35_s2_p1_opt1", "sofa", "", R.drawable.art_fam_chair, true),
             PictureOption("u35_s2_p1_opt2", "meja", "", R.drawable.ic_fam_table, false),
             PictureOption("u35_s2_p1_opt3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u35_s2_p1_opt4", "anak", "", R.drawable.art_child_boy, false)
@@ -109,7 +109,7 @@ val bab35Stage2Part1Exercises = listOf(
         audioToSpeak = "灯",
         pictureOptions = listOf(
             PictureOption("u35_s2_p1_opt7_1", "lampu", "", R.drawable.art_fam_home, true),
-            PictureOption("u35_s2_p1_opt7_2", "sofa", "", R.drawable.ic_fam_chair, false),
+            PictureOption("u35_s2_p1_opt7_2", "sofa", "", R.drawable.art_fam_chair, false),
             PictureOption("u35_s2_p1_opt7_3", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u35_s2_p1_opt7_4", "anak", "", R.drawable.art_child_girl, false)
         )
@@ -170,7 +170,7 @@ val bab35Stage2Part2Exercises = listOf(
         audioToSpeak = "空调",
         pictureOptions = listOf(
             PictureOption("u35_s2_p2_opt1", "AC / pendingin", "", R.drawable.art_weather_cold, true),
-            PictureOption("u35_s2_p2_opt2", "sofa", "", R.drawable.ic_fam_chair, false),
+            PictureOption("u35_s2_p2_opt2", "sofa", "", R.drawable.art_fam_chair, false),
             PictureOption("u35_s2_p2_opt3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u35_s2_p2_opt4", "anak", "", R.drawable.art_child_boy, false)
         )

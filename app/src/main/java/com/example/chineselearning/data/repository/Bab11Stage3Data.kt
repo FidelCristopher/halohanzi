@@ -21,7 +21,7 @@ val bab11Stage3Part1Exercises = listOf(
             PictureOption("u11_s3_p1_opt1", "buku", "", R.drawable.art_edu_book_chinese, true),
             PictureOption("u11_s3_p1_opt2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u11_s3_p1_opt3", "meja", "", R.drawable.ic_fam_table, false),
-            PictureOption("u11_s3_p1_opt4", "kursi", "", R.drawable.ic_fam_chair, false)
+            PictureOption("u11_s3_p1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
 

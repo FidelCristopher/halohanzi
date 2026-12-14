@@ -18,7 +18,7 @@ val bab37Stage4Part1Exercises = listOf(
         correctAnswer = "di tengah",
         audioToSpeak = "中间",
         pictureOptions = listOf(
-            PictureOption("u37_s4_p1_opt1", "di tengah", "", R.drawable.ic_pos_in, true),
+            PictureOption("u37_s4_p1_opt1", "di tengah", "", R.drawable.art_pos_in, true),
             PictureOption("u37_s4_p1_opt2", "samping", "", R.drawable.ic_pos_right, false),
             PictureOption("u37_s4_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u37_s4_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
@@ -108,7 +108,7 @@ val bab37Stage4Part1Exercises = listOf(
         correctAnswer = "tengah",
         audioToSpeak = "中",
         pictureOptions = listOf(
-            PictureOption("u37_s4_p1_opt7_1", "tengah", "", R.drawable.ic_pos_in, true),
+            PictureOption("u37_s4_p1_opt7_1", "tengah", "", R.drawable.art_pos_in, true),
             PictureOption("u37_s4_p1_opt7_2", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u37_s4_p1_opt7_3", "anak", "", R.drawable.art_child_girl, false),
             PictureOption("u37_s4_p1_opt7_4", "rumah", "", R.drawable.art_fam_home, false)

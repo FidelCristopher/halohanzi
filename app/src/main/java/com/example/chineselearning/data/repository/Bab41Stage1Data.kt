@@ -109,7 +109,7 @@ val bab41Stage1Part1Exercises = listOf(
         audioToSpeak = "词典",
         pictureOptions = listOf(
             PictureOption("u41_s1_p1_opt7_1", "kamus", "", R.drawable.art_edu_notebook, true),
-            PictureOption("u41_s1_p1_opt7_2", "pensil", "", R.drawable.ic_edu_pen_pencil, false),
+            PictureOption("u41_s1_p1_opt7_2", "pensil", "", R.drawable.art_edu_pen_pencil, false),
             PictureOption("u41_s1_p1_opt7_3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u41_s1_p1_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
         )

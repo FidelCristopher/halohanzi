@@ -19,7 +19,7 @@ val bab40Stage4Part1Exercises = listOf(
         audioToSpeak = "字典",
         pictureOptions = listOf(
             PictureOption("u40_s4_p1_opt1", "kamus", "", R.drawable.art_edu_notebook, true),
-            PictureOption("u40_s4_p1_opt2", "papan tulis", "", R.drawable.ic_edu_classroom, false),
+            PictureOption("u40_s4_p1_opt2", "papan tulis", "", R.drawable.art_edu_classroom, false),
             PictureOption("u40_s4_p1_opt3", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u40_s4_p1_opt4", "anak", "", R.drawable.art_child_boy, false)
         )
@@ -108,7 +108,7 @@ val bab40Stage4Part1Exercises = listOf(
         correctAnswer = "papan tulis",
         audioToSpeak = "黑板",
         pictureOptions = listOf(
-            PictureOption("u40_s4_p1_opt7_1", "papan tulis", "", R.drawable.ic_edu_classroom, true),
+            PictureOption("u40_s4_p1_opt7_1", "papan tulis", "", R.drawable.art_edu_classroom, true),
             PictureOption("u40_s4_p1_opt7_2", "buku", "", R.drawable.art_edu_notebook, false),
             PictureOption("u40_s4_p1_opt7_3", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u40_s4_p1_opt7_4", "anak", "", R.drawable.art_child_girl, false)
@@ -170,7 +170,7 @@ val bab40Stage4Part2Exercises = listOf(
         audioToSpeak = "作业",
         pictureOptions = listOf(
             PictureOption("u40_s4_p2_opt1", "tugas PR", "", R.drawable.art_edu_notebook, true),
-            PictureOption("u40_s4_p2_opt2", "pensil", "", R.drawable.ic_edu_pen_pencil, false),
+            PictureOption("u40_s4_p2_opt2", "pensil", "", R.drawable.art_edu_pen_pencil, false),
             PictureOption("u40_s4_p2_opt3", "murid", "", R.drawable.art_person_murid, false),
             PictureOption("u40_s4_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
@@ -259,8 +259,8 @@ val bab40Stage4Part2Exercises = listOf(
         correctAnswer = "mengulang pelajaran",
         audioToSpeak = "复习",
         pictureOptions = listOf(
-            PictureOption("u40_s4_p2_opt7_1", "mengulang", "", R.drawable.ic_edu_classroom, true),
-            PictureOption("u40_s4_p2_opt7_2", "pensil", "", R.drawable.ic_edu_pen_pencil, false),
+            PictureOption("u40_s4_p2_opt7_1", "mengulang", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u40_s4_p2_opt7_2", "pensil", "", R.drawable.art_edu_pen_pencil, false),
             PictureOption("u40_s4_p2_opt7_3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u40_s4_p2_opt7_4", "guru", "", R.drawable.art_person_guru, false)
         )

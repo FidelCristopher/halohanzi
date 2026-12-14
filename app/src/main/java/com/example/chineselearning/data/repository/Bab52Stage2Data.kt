@@ -19,7 +19,7 @@ val bab52Stage2Part1Exercises = listOf(
         audioToSpeak = "结束",
         pictureOptions = listOf(
             PictureOption("u52_s2_p1_opt1", "selesai", "", R.drawable.ic_work_clock_out, true),
-            PictureOption("u52_s2_p1_opt2", "jam", "", R.drawable.ic_calendar_clock, false),
+            PictureOption("u52_s2_p1_opt2", "jam", "", R.drawable.art_calendar_clock, false),
             PictureOption("u52_s2_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u52_s2_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )

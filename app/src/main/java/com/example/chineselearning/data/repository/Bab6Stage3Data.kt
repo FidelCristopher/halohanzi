@@ -21,7 +21,7 @@ val bab6Stage3Part1Exercises = listOf(
             PictureOption("u6_s3_p1_opt1", "rumah / keluarga", "", R.drawable.art_fam_home, true),
             PictureOption("u6_s3_p1_opt2", "ayah", "", R.drawable.ic_fam_father, false),
             PictureOption("u6_s3_p1_opt3", "kamar", "", R.drawable.ic_fam_room, false),
-            PictureOption("u6_s3_p1_opt4", "kursi", "", R.drawable.ic_fam_chair, false)
+            PictureOption("u6_s3_p1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
 

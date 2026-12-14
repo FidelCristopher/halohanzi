@@ -259,7 +259,7 @@ val bab47Stage5Part2Exercises = listOf(
         correctAnswer = "sering dijumpai",
         audioToSpeak = "常见",
         pictureOptions = listOf(
-            PictureOption("u47_s5_p2_opt7_1", "sering dijumpai", "", R.drawable.ic_hobby_painting, true),
+            PictureOption("u47_s5_p2_opt7_1", "sering dijumpai", "", R.drawable.art_hobby_painting, true),
             PictureOption("u47_s5_p2_opt7_2", "piala", "", R.drawable.art_trophy_celebration, false),
             PictureOption("u47_s5_p2_opt3", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u47_s5_p2_opt4", "anak", "", R.drawable.art_child_girl, false)

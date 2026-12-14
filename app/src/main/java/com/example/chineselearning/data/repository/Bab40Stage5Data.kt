@@ -19,7 +19,7 @@ val bab40Stage5Part1Exercises = listOf(
         audioToSpeak = "数学",
         pictureOptions = listOf(
             PictureOption("u40_s5_p1_opt1", "matematika", "", R.drawable.ic_edu_exam_test, true),
-            PictureOption("u40_s5_p1_opt2", "kelas", "", R.drawable.ic_edu_classroom, false),
+            PictureOption("u40_s5_p1_opt2", "kelas", "", R.drawable.art_edu_classroom, false),
             PictureOption("u40_s5_p1_opt3", "murid", "", R.drawable.art_person_murid, false),
             PictureOption("u40_s5_p1_opt4", "anak", "", R.drawable.art_child_boy, false)
         )
@@ -109,7 +109,7 @@ val bab40Stage5Part1Exercises = listOf(
         audioToSpeak = "难题",
         pictureOptions = listOf(
             PictureOption("u40_s5_p1_opt7_1", "soal sulit", "", R.drawable.ic_edu_exam_test, true),
-            PictureOption("u40_s5_p1_opt7_2", "pensil", "", R.drawable.ic_edu_pen_pencil, false),
+            PictureOption("u40_s5_p1_opt7_2", "pensil", "", R.drawable.art_edu_pen_pencil, false),
             PictureOption("u40_s5_p1_opt7_3", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u40_s5_p1_opt7_4", "anak", "", R.drawable.art_child_girl, false)
         )

@@ -18,7 +18,7 @@ val bab50Stage1Part1Exercises = listOf(
         correctAnswer = "sebelum",
         audioToSpeak = "以前",
         pictureOptions = listOf(
-            PictureOption("u50_s1_p1_opt1", "sebelum", "", R.drawable.ic_calendar_clock, true),
+            PictureOption("u50_s1_p1_opt1", "sebelum", "", R.drawable.art_calendar_clock, true),
             PictureOption("u50_s1_p1_opt2", "sekarang", "", R.drawable.ic_time_now, false),
             PictureOption("u50_s1_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u50_s1_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)

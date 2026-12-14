@@ -171,7 +171,7 @@ val bab20Stage5Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u20_s5_p2_opt1", "di atas", "", R.drawable.art_pos_up, true),
             PictureOption("u20_s5_p2_opt2", "di bawah", "", R.drawable.art_pos_down, false),
-            PictureOption("u20_s5_p2_opt3", "di dalam", "", R.drawable.ic_pos_in, false),
+            PictureOption("u20_s5_p2_opt3", "di dalam", "", R.drawable.art_pos_in, false),
             PictureOption("u20_s5_p2_opt4", "di luar", "", R.drawable.ic_pos_out, false)
         )
     ),
@@ -262,7 +262,7 @@ val bab20Stage5Part2Exercises = listOf(
             PictureOption("u20_s5_p2_opt7_1", "gedung", "", R.drawable.art_work_office, true),
             PictureOption("u20_s5_p2_opt7_2", "kamar", "", R.drawable.ic_fam_room, false),
             PictureOption("u20_s5_p2_opt7_3", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u20_s5_p2_opt7_4", "kursi", "", R.drawable.ic_fam_chair, false)
+            PictureOption("u20_s5_p2_opt7_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
 

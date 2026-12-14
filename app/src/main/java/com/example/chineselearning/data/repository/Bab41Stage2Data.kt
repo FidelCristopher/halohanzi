@@ -19,7 +19,7 @@ val bab41Stage2Part1Exercises = listOf(
         audioToSpeak = "页",
         pictureOptions = listOf(
             PictureOption("u41_s2_p1_opt1", "halaman", "", R.drawable.art_edu_notebook, true),
-            PictureOption("u41_s2_p1_opt2", "pensil", "", R.drawable.ic_edu_pen_pencil, false),
+            PictureOption("u41_s2_p1_opt2", "pensil", "", R.drawable.art_edu_pen_pencil, false),
             PictureOption("u41_s2_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u41_s2_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )

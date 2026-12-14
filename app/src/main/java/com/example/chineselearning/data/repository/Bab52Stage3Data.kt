@@ -19,7 +19,7 @@ val bab52Stage3Part1Exercises = listOf(
         audioToSpeak = "干",
         pictureOptions = listOf(
             PictureOption("u52_s3_p1_opt1", "mengerjakan", "", R.drawable.ic_edu_study, true),
-            PictureOption("u52_s3_p1_opt2", "jam", "", R.drawable.ic_calendar_clock, false),
+            PictureOption("u52_s3_p1_opt2", "jam", "", R.drawable.art_calendar_clock, false),
             PictureOption("u52_s3_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u52_s3_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
@@ -170,7 +170,7 @@ val bab52Stage3Part2Exercises = listOf(
         audioToSpeak = "帮助",
         pictureOptions = listOf(
             PictureOption("u52_s3_p2_opt1", "membantu", "", R.drawable.art_rel_care, true),
-            PictureOption("u52_s3_p2_opt2", "jam", "", R.drawable.ic_calendar_clock, false),
+            PictureOption("u52_s3_p2_opt2", "jam", "", R.drawable.art_calendar_clock, false),
             PictureOption("u52_s3_p2_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u52_s3_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )

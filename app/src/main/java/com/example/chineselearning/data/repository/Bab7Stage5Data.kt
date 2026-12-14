@@ -21,7 +21,7 @@ val bab7Stage5Part1Exercises = listOf(
             PictureOption("u7_s5_p1_opt1", "restoran", "", R.drawable.ic_food_restaurant, true),
             PictureOption("u7_s5_p1_opt2", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u7_s5_p1_opt3", "kamar", "", R.drawable.ic_fam_room, false),
-            PictureOption("u7_s5_p1_opt4", "kursi", "", R.drawable.ic_fam_chair, false)
+            PictureOption("u7_s5_p1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
 

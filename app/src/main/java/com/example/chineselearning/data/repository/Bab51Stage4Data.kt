@@ -19,7 +19,7 @@ val bab51Stage4Part1Exercises = listOf(
         audioToSpeak = "认得",
         pictureOptions = listOf(
             PictureOption("u51_s4_p1_opt1", "mengenali", "", R.drawable.art_rel_neighbor, true),
-            PictureOption("u51_s4_p1_opt2", "jam", "", R.drawable.ic_calendar_clock, false),
+            PictureOption("u51_s4_p1_opt2", "jam", "", R.drawable.art_calendar_clock, false),
             PictureOption("u51_s4_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u51_s4_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
@@ -260,7 +260,7 @@ val bab51Stage4Part2Exercises = listOf(
         audioToSpeak = "忘记",
         pictureOptions = listOf(
             PictureOption("u51_s4_p2_opt7_1", "lupa", "", R.drawable.art_body_face, true),
-            PictureOption("u51_s4_p2_opt7_2", "jam", "", R.drawable.ic_calendar_clock, false),
+            PictureOption("u51_s4_p2_opt7_2", "jam", "", R.drawable.art_calendar_clock, false),
             PictureOption("u51_s4_p2_opt3", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u51_s4_p2_opt4", "anak", "", R.drawable.art_child_girl, false)
         )

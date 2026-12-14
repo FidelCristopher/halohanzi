@@ -20,7 +20,7 @@ val bab6Stage4Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u6_s4_p1_opt1", "kamar / ruangan", "", R.drawable.ic_fam_room, true),
             PictureOption("u6_s4_p1_opt2", "meja", "", R.drawable.ic_fam_table, false),
-            PictureOption("u6_s4_p1_opt3", "kursi", "", R.drawable.ic_fam_chair, false),
+            PictureOption("u6_s4_p1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u6_s4_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),
@@ -109,7 +109,7 @@ val bab6Stage4Part1Exercises = listOf(
         audioToSpeak = "桌子",
         pictureOptions = listOf(
             PictureOption("u6_s4_p1_opt7_1", "meja", "", R.drawable.ic_fam_table, true),
-            PictureOption("u6_s4_p1_opt7_2", "kursi", "", R.drawable.ic_fam_chair, false),
+            PictureOption("u6_s4_p1_opt7_2", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u6_s4_p1_opt7_3", "kamar", "", R.drawable.ic_fam_room, false),
             PictureOption("u6_s4_p1_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
         )
@@ -169,7 +169,7 @@ val bab6Stage4Part2Exercises = listOf(
         correctAnswer = "kursi",
         audioToSpeak = "椅子",
         pictureOptions = listOf(
-            PictureOption("u6_s4_p2_opt1", "kursi", "", R.drawable.ic_fam_chair, true),
+            PictureOption("u6_s4_p2_opt1", "kursi", "", R.drawable.art_fam_chair, true),
             PictureOption("u6_s4_p2_opt2", "meja", "", R.drawable.ic_fam_table, false),
             PictureOption("u6_s4_p2_opt3", "kamar", "", R.drawable.ic_fam_room, false),
             PictureOption("u6_s4_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
