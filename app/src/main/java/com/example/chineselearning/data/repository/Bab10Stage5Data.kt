@@ -261,8 +261,8 @@ val bab10Stage5Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u10_s5_p2_opt7_1", "menyetir mobil", "", R.drawable.ic_trans_drive_car, true),
             PictureOption("u10_s5_p2_opt7_2", "jalan kaki", "", R.drawable.ic_trans_go, false),
-            PictureOption("u10_s5_p2_opt7_3", "tidur", "", R.drawable.ic_action_sleep, false),
-            PictureOption("u10_s5_p2_opt7_4", "makan", "", R.drawable.ic_action_eat, false)
+            PictureOption("u10_s5_p2_opt7_3", "tidur", "", R.drawable.art_action_sleep, false),
+            PictureOption("u10_s5_p2_opt7_4", "makan", "", R.drawable.art_action_eat, false)
         )
     ),
 

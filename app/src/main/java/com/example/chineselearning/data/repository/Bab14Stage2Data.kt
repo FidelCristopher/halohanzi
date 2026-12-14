@@ -110,8 +110,8 @@ val bab14Stage2Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u14_s2_p1_opt7_1", "mendengar", "", R.drawable.ic_hobby_listen, true),
             PictureOption("u14_s2_p1_opt7_2", "melihat", "", R.drawable.ic_work_search, false),
-            PictureOption("u14_s2_p1_opt7_3", "makan", "", R.drawable.ic_action_eat, false),
-            PictureOption("u14_s2_p1_opt7_4", "tidur", "", R.drawable.ic_action_sleep, false)
+            PictureOption("u14_s2_p1_opt7_3", "makan", "", R.drawable.art_action_eat, false),
+            PictureOption("u14_s2_p1_opt7_4", "tidur", "", R.drawable.art_action_sleep, false)
         )
     ),
 
@@ -172,7 +172,7 @@ val bab14Stage2Part2Exercises = listOf(
             PictureOption("u14_s2_p2_opt1", "menyanyi", "", R.drawable.ic_hobby_sing, true),
             PictureOption("u14_s2_p2_opt2", "mendengar", "", R.drawable.ic_hobby_listen, false),
             PictureOption("u14_s2_p2_opt3", "menulis", "", R.drawable.ic_edu_write, false),
-            PictureOption("u14_s2_p2_opt4", "makan", "", R.drawable.ic_action_eat, false)
+            PictureOption("u14_s2_p2_opt4", "makan", "", R.drawable.art_action_eat, false)
         )
     ),
 

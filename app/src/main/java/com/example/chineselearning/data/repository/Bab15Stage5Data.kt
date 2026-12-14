@@ -262,7 +262,7 @@ val bab15Stage5Part2Exercises = listOf(
             PictureOption("u15_s5_p2_opt7_1", "kenal", "", R.drawable.ic_comm_know, true),
             PictureOption("u15_s5_p2_opt7_2", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u15_s5_p2_opt7_3", "makanan", "", R.drawable.ic_food_chinese_cuisine, false),
-            PictureOption("u15_s5_p2_opt7_4", "tidur", "", R.drawable.ic_action_sleep, false)
+            PictureOption("u15_s5_p2_opt7_4", "tidur", "", R.drawable.art_action_sleep, false)
         )
     ),
 

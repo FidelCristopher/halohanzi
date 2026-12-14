@@ -18,8 +18,8 @@ val bab43Stage5Part1Exercises = listOf(
         correctAnswer = "tentang",
         audioToSpeak = "关于",
         pictureOptions = listOf(
-            PictureOption("u43_s5_p1_opt1", "tentang", "", R.drawable.ic_edu_notebook, true),
-            PictureOption("u43_s5_p1_opt2", "kantor", "", R.drawable.ic_work_office_building, false),
+            PictureOption("u43_s5_p1_opt1", "tentang", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u43_s5_p1_opt2", "kantor", "", R.drawable.art_work_office, false),
             PictureOption("u43_s5_p1_opt3", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u43_s5_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )

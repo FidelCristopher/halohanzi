@@ -109,8 +109,8 @@ val bab15Stage1Part1Exercises = listOf(
         audioToSpeak = "打电话",
         pictureOptions = listOf(
             PictureOption("u15_s1_p1_opt7_1", "menelepon", "", R.drawable.ic_comm_call, true),
-            PictureOption("u15_s1_p1_opt7_2", "makan", "", R.drawable.ic_action_eat, false),
-            PictureOption("u15_s1_p1_opt7_3", "tidur", "", R.drawable.ic_action_sleep, false),
+            PictureOption("u15_s1_p1_opt7_2", "makan", "", R.drawable.art_action_eat, false),
+            PictureOption("u15_s1_p1_opt7_3", "tidur", "", R.drawable.art_action_sleep, false),
             PictureOption("u15_s1_p1_opt7_4", "membaca", "", R.drawable.ic_action_reading, false)
         )
     ),
@@ -260,8 +260,8 @@ val bab15Stage1Part2Exercises = listOf(
         audioToSpeak = "说话",
         pictureOptions = listOf(
             PictureOption("u15_s1_p2_opt7_1", "berbicara", "", R.drawable.ic_comm_speak, true),
-            PictureOption("u15_s1_p2_opt7_2", "tidur", "", R.drawable.ic_action_sleep, false),
-            PictureOption("u15_s1_p2_opt7_3", "makan", "", R.drawable.ic_action_eat, false),
+            PictureOption("u15_s1_p2_opt7_2", "tidur", "", R.drawable.art_action_sleep, false),
+            PictureOption("u15_s1_p2_opt7_3", "makan", "", R.drawable.art_action_eat, false),
             PictureOption("u15_s1_p2_opt7_4", "pergi", "", R.drawable.ic_trans_go, false)
         )
     ),

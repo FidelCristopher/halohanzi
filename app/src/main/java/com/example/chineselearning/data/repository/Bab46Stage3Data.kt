@@ -18,7 +18,7 @@ val bab46Stage3Part1Exercises = listOf(
         correctAnswer = "gedung olahraga",
         audioToSpeak = "体育馆",
         pictureOptions = listOf(
-            PictureOption("u46_s3_p1_opt1", "gedung olahraga", "", R.drawable.ic_work_office_building, true),
+            PictureOption("u46_s3_p1_opt1", "gedung olahraga", "", R.drawable.art_work_office, true),
             PictureOption("u46_s3_p1_opt2", "piala", "", R.drawable.ic_trophy_celebration, false),
             PictureOption("u46_s3_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u46_s3_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)

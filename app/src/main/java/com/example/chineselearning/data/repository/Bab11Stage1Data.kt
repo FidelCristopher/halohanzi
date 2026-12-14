@@ -18,7 +18,7 @@ val bab11Stage1Part1Exercises = listOf(
         correctAnswer = "sekolah",
         audioToSpeak = "学校",
         pictureOptions = listOf(
-            PictureOption("u11_s1_p1_opt1", "sekolah", "", R.drawable.ic_edu_school, true),
+            PictureOption("u11_s1_p1_opt1", "sekolah", "", R.drawable.art_edu_school, true),
             PictureOption("u11_s1_p1_opt2", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u11_s1_p1_opt3", "toko", "", R.drawable.ic_shop_store, false),
             PictureOption("u11_s1_p1_opt4", "buku", "", R.drawable.art_edu_book_chinese, false)

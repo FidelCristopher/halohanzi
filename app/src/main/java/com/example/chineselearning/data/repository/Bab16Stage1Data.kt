@@ -19,7 +19,7 @@ val bab16Stage1Part1Exercises = listOf(
         audioToSpeak = "医院",
         pictureOptions = listOf(
             PictureOption("u16_s1_p1_opt1", "rumah sakit", "", R.drawable.ic_med_hospital, true),
-            PictureOption("u16_s1_p1_opt2", "sekolah", "", R.drawable.ic_edu_school, false),
+            PictureOption("u16_s1_p1_opt2", "sekolah", "", R.drawable.art_edu_school, false),
             PictureOption("u16_s1_p1_opt3", "toko", "", R.drawable.ic_shop_store, false),
             PictureOption("u16_s1_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
@@ -110,8 +110,8 @@ val bab16Stage1Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u16_s1_p1_opt7_1", "jatuh sakit", "", R.drawable.ic_med_sick, true),
             PictureOption("u16_s1_p1_opt7_2", "sehat", "", R.drawable.ic_mod_can, false),
-            PictureOption("u16_s1_p1_opt7_3", "makan", "", R.drawable.ic_action_eat, false),
-            PictureOption("u16_s1_p1_opt7_4", "tidur", "", R.drawable.ic_action_sleep, false)
+            PictureOption("u16_s1_p1_opt7_3", "makan", "", R.drawable.art_action_eat, false),
+            PictureOption("u16_s1_p1_opt7_4", "tidur", "", R.drawable.art_action_sleep, false)
         )
     ),
 
@@ -171,8 +171,8 @@ val bab16Stage1Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u16_s1_p2_opt1", "berobat", "", R.drawable.ic_med_doctor, true),
             PictureOption("u16_s1_p2_opt2", "baca buku", "", R.drawable.ic_action_reading, false),
-            PictureOption("u16_s1_p2_opt3", "makan", "", R.drawable.ic_action_eat, false),
-            PictureOption("u16_s1_p2_opt4", "tidur", "", R.drawable.ic_action_sleep, false)
+            PictureOption("u16_s1_p2_opt3", "makan", "", R.drawable.art_action_eat, false),
+            PictureOption("u16_s1_p2_opt4", "tidur", "", R.drawable.art_action_sleep, false)
         )
     ),
 

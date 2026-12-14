@@ -169,7 +169,7 @@ val bab48Stage5Part2Exercises = listOf(
         correctAnswer = "lazim",
         audioToSpeak = "常用",
         pictureOptions = listOf(
-            PictureOption("u48_s5_p2_opt1", "lazim", "", R.drawable.ic_edu_notebook, true),
+            PictureOption("u48_s5_p2_opt1", "lazim", "", R.drawable.art_edu_notebook, true),
             PictureOption("u48_s2_p2_opt2", "matahari", "", R.drawable.ic_sun_morning, false),
             PictureOption("u48_s5_p2_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u48_s5_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)

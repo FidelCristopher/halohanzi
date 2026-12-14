@@ -170,7 +170,7 @@ val bab43Stage4Part2Exercises = listOf(
         audioToSpeak = "关注",
         pictureOptions = listOf(
             PictureOption("u43_s4_p2_opt1", "memperhatikan", "", R.drawable.ic_comm_understand, true),
-            PictureOption("u43_s4_p2_opt2", "kantor", "", R.drawable.ic_work_office_building, false),
+            PictureOption("u43_s4_p2_opt2", "kantor", "", R.drawable.art_work_office, false),
             PictureOption("u43_s4_p2_opt3", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u43_s4_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )

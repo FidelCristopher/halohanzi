@@ -259,7 +259,7 @@ val bab51Stage5Part2Exercises = listOf(
         correctAnswer = "selain",
         audioToSpeak = "以外",
         pictureOptions = listOf(
-            PictureOption("u51_s5_p2_opt7_1", "selain", "", R.drawable.ic_work_office_building, true),
+            PictureOption("u51_s5_p2_opt7_1", "selain", "", R.drawable.art_work_office, true),
             PictureOption("u51_s5_p2_opt7_2", "piala", "", R.drawable.ic_trophy_celebration, false),
             PictureOption("u51_s5_p2_opt3", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u51_s5_p2_opt4", "anak", "", R.drawable.art_child_girl, false)

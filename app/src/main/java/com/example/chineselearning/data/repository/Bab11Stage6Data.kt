@@ -18,7 +18,7 @@ val bab11Stage6Part1Exercises = listOf(
         correctAnswer = "sekolah",
         audioToSpeak = "学校",
         pictureOptions = listOf(
-            PictureOption("u11_s6_p1_opt1", "sekolah", "", R.drawable.ic_edu_school, true),
+            PictureOption("u11_s6_p1_opt1", "sekolah", "", R.drawable.art_edu_school, true),
             PictureOption("u11_s6_p1_opt2", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u11_s6_p1_opt3", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u11_s6_p1_opt4", "toko", "", R.drawable.ic_shop_store, false)
@@ -109,7 +109,7 @@ val bab11Stage6Part1Exercises = listOf(
         audioToSpeak = "书店",
         pictureOptions = listOf(
             PictureOption("u11_s6_p1_opt7_1", "toko buku", "", R.drawable.ic_edu_bookstore, true),
-            PictureOption("u11_s6_p1_opt7_2", "sekolah", "", R.drawable.ic_edu_school, false),
+            PictureOption("u11_s6_p1_opt7_2", "sekolah", "", R.drawable.art_edu_school, false),
             PictureOption("u11_s6_p1_opt7_3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u11_s6_p1_opt7_4", "toko", "", R.drawable.ic_shop_store, false)
         )
@@ -171,7 +171,7 @@ val bab11Stage6Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u11_s6_p2_opt1", "menulis Hanzi", "", R.drawable.ic_edu_hanzi_char, true),
             PictureOption("u11_s6_p2_opt2", "membaca buku", "", R.drawable.ic_action_reading, false),
-            PictureOption("u11_s6_p2_opt3", "sekolah", "", R.drawable.ic_edu_school, false),
+            PictureOption("u11_s6_p2_opt3", "sekolah", "", R.drawable.art_edu_school, false),
             PictureOption("u11_s6_p2_opt4", "uang", "", R.drawable.ic_yuan_currency, false)
         )
     ),
@@ -261,8 +261,8 @@ val bab11Stage6Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u11_s6_p2_opt7_1", "membaca", "", R.drawable.ic_edu_read_aloud, true),
             PictureOption("u11_s6_p2_opt7_2", "menulis", "", R.drawable.ic_edu_write, false),
-            PictureOption("u11_s6_p2_opt7_3", "tidur", "", R.drawable.ic_action_sleep, false),
-            PictureOption("u11_s6_p2_opt7_4", "makan", "", R.drawable.ic_action_eat, false)
+            PictureOption("u11_s6_p2_opt7_3", "tidur", "", R.drawable.art_action_sleep, false),
+            PictureOption("u11_s6_p2_opt7_4", "makan", "", R.drawable.art_action_eat, false)
         )
     ),
 

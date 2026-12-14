@@ -259,8 +259,8 @@ val bab5Stage3Part2Exercises = listOf(
         correctAnswer = "makan",
         audioToSpeak = "吃饭",
         pictureOptions = listOf(
-            PictureOption("u5_s3_p2_opt7_1", "makan", "", R.drawable.ic_action_eat, true),
-            PictureOption("u5_s3_p2_opt7_2", "tidur", "", R.drawable.ic_action_sleep, false),
+            PictureOption("u5_s3_p2_opt7_1", "makan", "", R.drawable.art_action_eat, true),
+            PictureOption("u5_s3_p2_opt7_2", "tidur", "", R.drawable.art_action_sleep, false),
             PictureOption("u5_s3_p2_opt7_3", "minum", "", R.drawable.ic_action_drink, false),
             PictureOption("u5_s3_p2_opt7_4", "belajar", "", R.drawable.art_edu_book_chinese, false)
         )

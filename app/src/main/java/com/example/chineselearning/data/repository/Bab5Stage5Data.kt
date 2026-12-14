@@ -108,8 +108,8 @@ val bab5Stage5Part1Exercises = listOf(
         correctAnswer = "tidur",
         audioToSpeak = "睡觉",
         pictureOptions = listOf(
-            PictureOption("u5_s5_p1_opt7_1", "tidur", "", R.drawable.ic_action_sleep, true),
-            PictureOption("u5_s5_p1_opt7_2", "makan", "", R.drawable.ic_action_eat, false),
+            PictureOption("u5_s5_p1_opt7_1", "tidur", "", R.drawable.art_action_sleep, true),
+            PictureOption("u5_s5_p1_opt7_2", "makan", "", R.drawable.art_action_eat, false),
             PictureOption("u5_s5_p1_opt7_3", "minum", "", R.drawable.ic_action_drink, false),
             PictureOption("u5_s5_p1_opt7_4", "membaca buku", "", R.drawable.ic_action_reading, false)
         )
@@ -171,7 +171,7 @@ val bab5Stage5Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u5_s5_p2_opt1", "sarapan", "", R.drawable.ic_meal_breakfast, true),
             PictureOption("u5_s5_p2_opt2", "makan malam", "", R.drawable.ic_meal_dinner, false),
-            PictureOption("u5_s5_p2_opt3", "tidur", "", R.drawable.ic_action_sleep, false),
+            PictureOption("u5_s5_p2_opt3", "tidur", "", R.drawable.art_action_sleep, false),
             PictureOption("u5_s5_p2_opt4", "beristirahat", "", R.drawable.ic_action_rest, false)
         )
     ),
@@ -262,7 +262,7 @@ val bab5Stage5Part2Exercises = listOf(
             PictureOption("u5_s5_p2_opt7_1", "beristirahat", "", R.drawable.ic_action_rest, true),
             PictureOption("u5_s5_p2_opt7_2", "bangun tidur", "", R.drawable.ic_action_wakeup, false),
             PictureOption("u5_s5_p2_opt7_3", "membaca buku", "", R.drawable.ic_action_reading, false),
-            PictureOption("u5_s5_p2_opt7_4", "makan", "", R.drawable.ic_action_eat, false)
+            PictureOption("u5_s5_p2_opt7_4", "makan", "", R.drawable.art_action_eat, false)
         )
     ),
 

@@ -19,8 +19,8 @@ val bab5Stage2Part1Exercises = listOf(
         audioToSpeak = "起床",
         pictureOptions = listOf(
             PictureOption("u5_s2_p1_opt1", "bangun tidur", "", R.drawable.ic_action_wakeup, true),
-            PictureOption("u5_s2_p1_opt2", "tidur", "", R.drawable.ic_action_sleep, false),
-            PictureOption("u5_s2_p1_opt3", "makan", "", R.drawable.ic_action_eat, false),
+            PictureOption("u5_s2_p1_opt2", "tidur", "", R.drawable.art_action_sleep, false),
+            PictureOption("u5_s2_p1_opt3", "makan", "", R.drawable.art_action_eat, false),
             PictureOption("u5_s2_p1_opt4", "belajar", "", R.drawable.art_edu_book_chinese, false)
         )
     ),
@@ -108,9 +108,9 @@ val bab5Stage2Part1Exercises = listOf(
         correctAnswer = "tidur",
         audioToSpeak = "睡觉",
         pictureOptions = listOf(
-            PictureOption("u5_s2_p1_opt7_1", "tidur", "", R.drawable.ic_action_sleep, true),
+            PictureOption("u5_s2_p1_opt7_1", "tidur", "", R.drawable.art_action_sleep, true),
             PictureOption("u5_s2_p1_opt7_2", "bangun", "", R.drawable.ic_action_wakeup, false),
-            PictureOption("u5_s2_p1_opt7_3", "makan", "", R.drawable.ic_action_eat, false),
+            PictureOption("u5_s2_p1_opt7_3", "makan", "", R.drawable.art_action_eat, false),
             PictureOption("u5_s2_p1_opt7_4", "minum", "", R.drawable.ic_action_drink, false)
         )
     ),
@@ -172,7 +172,7 @@ val bab5Stage2Part2Exercises = listOf(
             PictureOption("u5_s2_p2_opt1", "beristirahat", "", R.drawable.ic_action_rest, true),
             PictureOption("u5_s2_p2_opt2", "belajar", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u5_s2_p2_opt3", "bangun tidur", "", R.drawable.ic_action_wakeup, false),
-            PictureOption("u5_s2_p2_opt4", "tidur", "", R.drawable.ic_action_sleep, false)
+            PictureOption("u5_s2_p2_opt4", "tidur", "", R.drawable.art_action_sleep, false)
         )
     ),
 
@@ -259,9 +259,9 @@ val bab5Stage2Part2Exercises = listOf(
         correctAnswer = "tidur",
         audioToSpeak = "睡",
         pictureOptions = listOf(
-            PictureOption("u5_s2_p2_opt7_1", "tidur", "", R.drawable.ic_action_sleep, true),
+            PictureOption("u5_s2_p2_opt7_1", "tidur", "", R.drawable.art_action_sleep, true),
             PictureOption("u5_s2_p2_opt7_2", "bangun", "", R.drawable.ic_action_wakeup, false),
-            PictureOption("u5_s2_p2_opt7_3", "makan", "", R.drawable.ic_action_eat, false),
+            PictureOption("u5_s2_p2_opt7_3", "makan", "", R.drawable.art_action_eat, false),
             PictureOption("u5_s2_p2_opt7_4", "minum", "", R.drawable.ic_action_drink, false)
         )
     ),

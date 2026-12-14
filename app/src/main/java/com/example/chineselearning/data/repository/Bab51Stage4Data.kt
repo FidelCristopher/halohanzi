@@ -108,7 +108,7 @@ val bab51Stage4Part1Exercises = listOf(
         correctAnswer = "mencatat",
         audioToSpeak = "记",
         pictureOptions = listOf(
-            PictureOption("u51_s4_p1_opt7_1", "mencatat", "", R.drawable.ic_edu_notebook, true),
+            PictureOption("u51_s4_p1_opt7_1", "mencatat", "", R.drawable.art_edu_notebook, true),
             PictureOption("u51_s4_p1_opt7_2", "kalender", "", R.drawable.ic_cal_date, false),
             PictureOption("u51_s4_p1_opt3", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u51_s4_p1_opt4", "anak", "", R.drawable.art_child_girl, false)

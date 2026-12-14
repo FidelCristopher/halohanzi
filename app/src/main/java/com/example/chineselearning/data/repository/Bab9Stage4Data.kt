@@ -171,8 +171,8 @@ val bab9Stage4Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u9_s4_p2_opt1", "tiba / sampai", "", R.drawable.ic_pos_arrive, true),
             PictureOption("u9_s4_p2_opt2", "pergi", "", R.drawable.ic_trans_go, false),
-            PictureOption("u9_s4_p2_opt3", "makan", "", R.drawable.ic_action_eat, false),
-            PictureOption("u9_s4_p2_opt4", "tidur", "", R.drawable.ic_action_sleep, false)
+            PictureOption("u9_s4_p2_opt3", "makan", "", R.drawable.art_action_eat, false),
+            PictureOption("u9_s4_p2_opt4", "tidur", "", R.drawable.art_action_sleep, false)
         )
     ),
 
@@ -261,8 +261,8 @@ val bab9Stage4Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u9_s4_p2_opt7_1", "sudah sampai", "", R.drawable.ic_pos_arrive, true),
             PictureOption("u9_s4_p2_opt7_2", "berangkat", "", R.drawable.ic_trans_go, false),
-            PictureOption("u9_s4_p2_opt7_3", "makan", "", R.drawable.ic_action_eat, false),
-            PictureOption("u9_s4_p2_opt7_4", "tidur", "", R.drawable.ic_action_sleep, false)
+            PictureOption("u9_s4_p2_opt7_3", "makan", "", R.drawable.art_action_eat, false),
+            PictureOption("u9_s4_p2_opt7_4", "tidur", "", R.drawable.art_action_sleep, false)
         )
     ),
 

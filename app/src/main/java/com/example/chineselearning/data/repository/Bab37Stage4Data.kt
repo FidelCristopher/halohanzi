@@ -169,8 +169,8 @@ val bab37Stage4Part2Exercises = listOf(
         correctAnswer = "kota",
         audioToSpeak = "城市",
         pictureOptions = listOf(
-            PictureOption("u37_s4_p2_opt1", "kota", "", R.drawable.ic_work_office_building, true),
-            PictureOption("u37_s2_p2_opt2", "sekolah", "", R.drawable.ic_edu_school, false),
+            PictureOption("u37_s4_p2_opt1", "kota", "", R.drawable.art_work_office, true),
+            PictureOption("u37_s2_p2_opt2", "sekolah", "", R.drawable.art_edu_school, false),
             PictureOption("u37_s4_p2_opt3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u37_s4_p2_opt4", "anak", "", R.drawable.art_child_boy, false)
         )
@@ -259,7 +259,7 @@ val bab37Stage4Part2Exercises = listOf(
         correctAnswer = "kota administratif",
         audioToSpeak = "市",
         pictureOptions = listOf(
-            PictureOption("u37_s4_p2_opt7_1", "kota administratif", "", R.drawable.ic_work_office_building, true),
+            PictureOption("u37_s4_p2_opt7_1", "kota administratif", "", R.drawable.art_work_office, true),
             PictureOption("u37_s4_p2_opt7_2", "stasiun", "", R.drawable.ic_place_station, false),
             PictureOption("u37_s4_p2_opt7_3", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u37_s4_p2_opt7_4", "anak", "", R.drawable.art_child_girl, false)

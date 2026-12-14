@@ -19,7 +19,7 @@ val bab41Stage1Part1Exercises = listOf(
         audioToSpeak = "语言",
         pictureOptions = listOf(
             PictureOption("u41_s1_p1_opt1", "bahasa", "", R.drawable.ic_comm_speak, true),
-            PictureOption("u41_s1_p1_opt2", "kamus", "", R.drawable.ic_edu_notebook, false),
+            PictureOption("u41_s1_p1_opt2", "kamus", "", R.drawable.art_edu_notebook, false),
             PictureOption("u41_s1_p1_opt3", "murid", "", R.drawable.art_person_murid, false),
             PictureOption("u41_s1_p1_opt4", "guru", "", R.drawable.art_person_guru, false)
         )
@@ -108,7 +108,7 @@ val bab41Stage1Part1Exercises = listOf(
         correctAnswer = "kamus",
         audioToSpeak = "词典",
         pictureOptions = listOf(
-            PictureOption("u41_s1_p1_opt7_1", "kamus", "", R.drawable.ic_edu_notebook, true),
+            PictureOption("u41_s1_p1_opt7_1", "kamus", "", R.drawable.art_edu_notebook, true),
             PictureOption("u41_s1_p1_opt7_2", "pensil", "", R.drawable.ic_edu_pen_pencil, false),
             PictureOption("u41_s1_p1_opt7_3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u41_s1_p1_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
@@ -169,7 +169,7 @@ val bab41Stage1Part2Exercises = listOf(
         correctAnswer = "kalimat",
         audioToSpeak = "句子",
         pictureOptions = listOf(
-            PictureOption("u41_s1_p2_opt1", "kalimat", "", R.drawable.ic_edu_notebook, true),
+            PictureOption("u41_s1_p2_opt1", "kalimat", "", R.drawable.art_edu_notebook, true),
             PictureOption("u41_s1_p2_opt2", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u41_s1_p2_opt3", "anak", "", R.drawable.art_child_girl, false),
             PictureOption("u41_s1_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
@@ -260,7 +260,7 @@ val bab41Stage1Part2Exercises = listOf(
         audioToSpeak = "句",
         pictureOptions = listOf(
             PictureOption("u41_s1_p2_opt7_1", "kalimat", "", R.drawable.ic_comm_speak, true),
-            PictureOption("u41_s1_p2_opt7_2", "buku", "", R.drawable.ic_edu_notebook, false),
+            PictureOption("u41_s1_p2_opt7_2", "buku", "", R.drawable.art_edu_notebook, false),
             PictureOption("u41_s1_p2_opt7_3", "murid", "", R.drawable.art_person_murid, false),
             PictureOption("u41_s1_p2_opt7_4", "dokter", "", R.drawable.art_person_dokter, false)
         )

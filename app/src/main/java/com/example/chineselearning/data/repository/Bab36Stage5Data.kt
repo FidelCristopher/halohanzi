@@ -18,8 +18,8 @@ val bab36Stage5Part1Exercises = listOf(
         correctAnswer = "mengurus",
         audioToSpeak = "办",
         pictureOptions = listOf(
-            PictureOption("u36_s5_p1_opt1", "mengurus", "", R.drawable.ic_work_office_building, true),
-            PictureOption("u36_s5_p1_opt2", "sekolah", "", R.drawable.ic_edu_school, false),
+            PictureOption("u36_s5_p1_opt1", "mengurus", "", R.drawable.art_work_office, true),
+            PictureOption("u36_s5_p1_opt2", "sekolah", "", R.drawable.art_edu_school, false),
             PictureOption("u36_s5_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u36_s5_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )

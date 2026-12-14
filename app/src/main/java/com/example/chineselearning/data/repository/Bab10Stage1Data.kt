@@ -110,8 +110,8 @@ val bab10Stage1Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u10_s1_p1_opt7_1", "naik / duduk", "", R.drawable.ic_fam_sit, true),
             PictureOption("u10_s1_p1_opt7_2", "berdiri", "", R.drawable.ic_trans_go, false),
-            PictureOption("u10_s1_p1_opt7_3", "makan", "", R.drawable.ic_action_eat, false),
-            PictureOption("u10_s1_p1_opt7_4", "tidur", "", R.drawable.ic_action_sleep, false)
+            PictureOption("u10_s1_p1_opt7_3", "makan", "", R.drawable.art_action_eat, false),
+            PictureOption("u10_s1_p1_opt7_4", "tidur", "", R.drawable.art_action_sleep, false)
         )
     ),
 
@@ -261,8 +261,8 @@ val bab10Stage1Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u10_s1_p2_opt7_1", "naik mobil", "", R.drawable.ic_trans_ride_car, true),
             PictureOption("u10_s1_p2_opt7_2", "jalan kaki", "", R.drawable.ic_trans_go, false),
-            PictureOption("u10_s1_p2_opt7_3", "makan", "", R.drawable.ic_action_eat, false),
-            PictureOption("u10_s1_p2_opt7_4", "tidur", "", R.drawable.ic_action_sleep, false)
+            PictureOption("u10_s1_p2_opt7_3", "makan", "", R.drawable.art_action_eat, false),
+            PictureOption("u10_s1_p2_opt7_4", "tidur", "", R.drawable.art_action_sleep, false)
         )
     ),
 

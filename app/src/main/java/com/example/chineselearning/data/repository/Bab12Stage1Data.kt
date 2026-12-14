@@ -18,8 +18,8 @@ val bab12Stage1Part1Exercises = listOf(
         correctAnswer = "perusahaan",
         audioToSpeak = "公司",
         pictureOptions = listOf(
-            PictureOption("u12_s1_p1_opt1", "perusahaan", "", R.drawable.ic_work_office_building, true),
-            PictureOption("u12_s1_p1_opt2", "sekolah", "", R.drawable.ic_edu_school, false),
+            PictureOption("u12_s1_p1_opt1", "perusahaan", "", R.drawable.art_work_office, true),
+            PictureOption("u12_s1_p1_opt2", "sekolah", "", R.drawable.art_edu_school, false),
             PictureOption("u12_s1_p1_opt3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u12_s1_p1_opt4", "rumah sakit", "", R.drawable.ic_place_hospital, false)
         )
@@ -109,8 +109,8 @@ val bab12Stage1Part1Exercises = listOf(
         audioToSpeak = "工作",
         pictureOptions = listOf(
             PictureOption("u12_s1_p1_opt7_1", "bekerja", "", R.drawable.ic_work_job, true),
-            PictureOption("u12_s1_p1_opt7_2", "tidur", "", R.drawable.ic_action_sleep, false),
-            PictureOption("u12_s1_p1_opt7_3", "makan", "", R.drawable.ic_action_eat, false),
+            PictureOption("u12_s1_p1_opt7_2", "tidur", "", R.drawable.art_action_sleep, false),
+            PictureOption("u12_s1_p1_opt7_3", "makan", "", R.drawable.art_action_eat, false),
             PictureOption("u12_s1_p1_opt7_4", "belajar", "", R.drawable.ic_edu_study, false)
         )
     ),
@@ -172,7 +172,7 @@ val bab12Stage1Part2Exercises = listOf(
             PictureOption("u12_s1_p2_opt1", "masuk kerja", "", R.drawable.ic_work_clock_in, true),
             PictureOption("u12_s1_p2_opt2", "pulang kerja", "", R.drawable.ic_work_clock_out, false),
             PictureOption("u12_s1_p2_opt3", "masuk kelas", "", R.drawable.ic_edu_start_class, false),
-            PictureOption("u12_s1_p2_opt4", "tidur", "", R.drawable.ic_action_sleep, false)
+            PictureOption("u12_s1_p2_opt4", "tidur", "", R.drawable.art_action_sleep, false)
         )
     ),
 
@@ -261,8 +261,8 @@ val bab12Stage1Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u12_s1_p2_opt7_1", "pulang kerja", "", R.drawable.ic_work_clock_out, true),
             PictureOption("u12_s1_p2_opt7_2", "masuk kerja", "", R.drawable.ic_work_clock_in, false),
-            PictureOption("u12_s1_p2_opt7_3", "makan", "", R.drawable.ic_action_eat, false),
-            PictureOption("u12_s1_p2_opt7_4", "tidur", "", R.drawable.ic_action_sleep, false)
+            PictureOption("u12_s1_p2_opt7_3", "makan", "", R.drawable.art_action_eat, false),
+            PictureOption("u12_s1_p2_opt7_4", "tidur", "", R.drawable.art_action_sleep, false)
         )
     ),
 

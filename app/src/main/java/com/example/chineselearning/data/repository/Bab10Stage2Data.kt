@@ -21,7 +21,7 @@ val bab10Stage2Part1Exercises = listOf(
             PictureOption("u10_s2_p1_opt1", "menyetir mobil", "", R.drawable.ic_trans_drive_car, true),
             PictureOption("u10_s2_p1_opt2", "jalan kaki", "", R.drawable.ic_trans_go, false),
             PictureOption("u10_s2_p1_opt3", "duduk", "", R.drawable.ic_fam_sit, false),
-            PictureOption("u10_s2_p1_opt4", "tidur", "", R.drawable.ic_action_sleep, false)
+            PictureOption("u10_s2_p1_opt4", "tidur", "", R.drawable.art_action_sleep, false)
         )
     ),
 
@@ -110,8 +110,8 @@ val bab10Stage2Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u10_s2_p1_opt7_1", "membuka / menyetir", "", R.drawable.ic_trans_drive_car, true),
             PictureOption("u10_s2_p1_opt7_2", "pulang ke rumah", "", R.drawable.ic_trans_return_home, false),
-            PictureOption("u10_s2_p1_opt7_3", "makan", "", R.drawable.ic_action_eat, false),
-            PictureOption("u10_s2_p1_opt7_4", "tidur", "", R.drawable.ic_action_sleep, false)
+            PictureOption("u10_s2_p1_opt7_3", "makan", "", R.drawable.art_action_eat, false),
+            PictureOption("u10_s2_p1_opt7_4", "tidur", "", R.drawable.art_action_sleep, false)
         )
     ),
 
@@ -260,7 +260,7 @@ val bab10Stage2Part2Exercises = listOf(
         audioToSpeak = "回家",
         pictureOptions = listOf(
             PictureOption("u10_s2_p2_opt7_1", "pulang ke rumah", "", R.drawable.ic_trans_return_home, true),
-            PictureOption("u10_s2_p2_opt7_2", "ke sekolah", "", R.drawable.ic_edu_school, false),
+            PictureOption("u10_s2_p2_opt7_2", "ke sekolah", "", R.drawable.art_edu_school, false),
             PictureOption("u10_s2_p2_opt7_3", "ke toko", "", R.drawable.ic_shop_store, false),
             PictureOption("u10_s2_p2_opt7_4", "ke stasiun", "", R.drawable.ic_trans_train_station, false)
         )

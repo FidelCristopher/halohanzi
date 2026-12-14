@@ -20,7 +20,7 @@ val bab8Stage1Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u8_s1_p1_opt1", "membeli", "", R.drawable.ic_shop_buy, true),
             PictureOption("u8_s1_p1_opt2", "menjual", "", R.drawable.ic_price_tag, false),
-            PictureOption("u8_s1_p1_opt3", "makan", "", R.drawable.ic_action_eat, false),
+            PictureOption("u8_s1_p1_opt3", "makan", "", R.drawable.art_action_eat, false),
             PictureOption("u8_s1_p1_opt4", "minum", "", R.drawable.ic_action_drink, false)
         )
     ),
@@ -170,7 +170,7 @@ val bab8Stage1Part2Exercises = listOf(
         audioToSpeak = "商店",
         pictureOptions = listOf(
             PictureOption("u8_s1_p2_opt1", "toko", "", R.drawable.ic_shop_store, true),
-            PictureOption("u8_s1_p2_opt2", "sekolah", "", R.drawable.ic_edu_school, false),
+            PictureOption("u8_s1_p2_opt2", "sekolah", "", R.drawable.art_edu_school, false),
             PictureOption("u8_s1_p2_opt3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u8_s1_p2_opt4", "kamar", "", R.drawable.ic_fam_room, false)
         )
@@ -260,7 +260,7 @@ val bab8Stage1Part2Exercises = listOf(
         audioToSpeak = "超市",
         pictureOptions = listOf(
             PictureOption("u8_s1_p2_opt7_1", "supermarket", "", R.drawable.ic_shop_supermarket, true),
-            PictureOption("u8_s1_p2_opt7_2", "sekolah", "", R.drawable.ic_edu_school, false),
+            PictureOption("u8_s1_p2_opt7_2", "sekolah", "", R.drawable.art_edu_school, false),
             PictureOption("u8_s1_p2_opt7_3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u8_s1_p2_opt7_4", "kamar", "", R.drawable.ic_fam_room, false)
         )

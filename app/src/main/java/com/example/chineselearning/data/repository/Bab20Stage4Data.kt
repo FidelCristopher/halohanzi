@@ -18,7 +18,7 @@ val bab20Stage4Part1Exercises = listOf(
         correctAnswer = "gedung / lantai",
         audioToSpeak = "楼",
         pictureOptions = listOf(
-            PictureOption("u20_s4_p1_opt1", "gedung", "", R.drawable.ic_work_office_building, true),
+            PictureOption("u20_s4_p1_opt1", "gedung", "", R.drawable.art_work_office, true),
             PictureOption("u20_s4_p1_opt2", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u20_s4_p1_opt3", "kamar", "", R.drawable.ic_fam_room, false),
             PictureOption("u20_s4_p1_opt4", "kursi", "", R.drawable.ic_fam_chair, false)
@@ -108,7 +108,7 @@ val bab20Stage4Part1Exercises = listOf(
         correctAnswer = "gedung bertingkat",
         audioToSpeak = "大楼",
         pictureOptions = listOf(
-            PictureOption("u20_s4_p1_opt7_1", "gedung", "", R.drawable.ic_work_office_building, true),
+            PictureOption("u20_s4_p1_opt7_1", "gedung", "", R.drawable.art_work_office, true),
             PictureOption("u20_s4_p1_opt7_2", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u20_s4_p1_opt7_3", "kamar", "", R.drawable.ic_fam_room, false),
             PictureOption("u20_s4_p1_opt7_4", "kursi", "", R.drawable.ic_fam_chair, false)
@@ -170,7 +170,7 @@ val bab20Stage4Part2Exercises = listOf(
         audioToSpeak = "间",
         pictureOptions = listOf(
             PictureOption("u20_s4_p2_opt1", "ruangan", "", R.drawable.ic_fam_room, true),
-            PictureOption("u20_s4_p2_opt2", "gedung", "", R.drawable.ic_work_office_building, false),
+            PictureOption("u20_s4_p2_opt2", "gedung", "", R.drawable.art_work_office, false),
             PictureOption("u20_s4_p2_opt3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u20_s4_p2_opt4", "kursi", "", R.drawable.ic_fam_chair, false)
         )
@@ -260,7 +260,7 @@ val bab20Stage4Part2Exercises = listOf(
         audioToSpeak = "房间",
         pictureOptions = listOf(
             PictureOption("u20_s4_p2_opt7_1", "kamar", "", R.drawable.ic_fam_room, true),
-            PictureOption("u20_s4_p2_opt7_2", "gedung", "", R.drawable.ic_work_office_building, false),
+            PictureOption("u20_s4_p2_opt7_2", "gedung", "", R.drawable.art_work_office, false),
             PictureOption("u20_s4_p2_opt7_3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u20_s4_p2_opt7_4", "kursi", "", R.drawable.ic_fam_chair, false)
         )

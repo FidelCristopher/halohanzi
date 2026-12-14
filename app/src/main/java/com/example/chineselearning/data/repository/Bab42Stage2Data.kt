@@ -18,7 +18,7 @@ val bab42Stage2Part1Exercises = listOf(
         correctAnswer = "rapat",
         audioToSpeak = "会议",
         pictureOptions = listOf(
-            PictureOption("u42_s2_p1_opt1", "rapat", "", R.drawable.ic_work_office_building, true),
+            PictureOption("u42_s2_p1_opt1", "rapat", "", R.drawable.art_work_office, true),
             PictureOption("u42_s2_p1_opt2", "tugas", "", R.drawable.ic_work_clipboard_task, false),
             PictureOption("u42_s2_p1_opt3", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u42_s2_p1_opt4", "anak", "", R.drawable.art_child_boy, false)
@@ -108,7 +108,7 @@ val bab42Stage2Part1Exercises = listOf(
         correctAnswer = "mengadakan rapat",
         audioToSpeak = "开会",
         pictureOptions = listOf(
-            PictureOption("u42_s2_p1_opt7_1", "mengadakan rapat", "", R.drawable.ic_work_office_building, true),
+            PictureOption("u42_s2_p1_opt7_1", "mengadakan rapat", "", R.drawable.art_work_office, true),
             PictureOption("u42_s2_p1_opt7_2", "manajer", "", R.drawable.ic_work_gentleman, false),
             PictureOption("u42_s2_p1_opt7_3", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u42_s2_p1_opt7_4", "rumah", "", R.drawable.art_fam_home, false)

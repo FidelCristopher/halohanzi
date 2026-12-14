@@ -18,8 +18,8 @@ val bab12Stage5Part1Exercises = listOf(
         correctAnswer = "perusahaan",
         audioToSpeak = "公司",
         pictureOptions = listOf(
-            PictureOption("u12_s5_p1_opt1", "perusahaan", "", R.drawable.ic_work_office_building, true),
-            PictureOption("u12_s5_p1_opt2", "sekolah", "", R.drawable.ic_edu_school, false),
+            PictureOption("u12_s5_p1_opt1", "perusahaan", "", R.drawable.art_work_office, true),
+            PictureOption("u12_s5_p1_opt2", "sekolah", "", R.drawable.art_edu_school, false),
             PictureOption("u12_s5_p1_opt3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u12_s5_p1_opt4", "buku", "", R.drawable.art_edu_book_chinese, false)
         )
@@ -111,7 +111,7 @@ val bab12Stage5Part1Exercises = listOf(
             PictureOption("u12_s5_p1_opt7_1", "tuan / bapak", "", R.drawable.ic_work_gentleman, true),
             PictureOption("u12_s5_p1_opt7_2", "nyonya", "", R.drawable.ic_work_lady, false),
             PictureOption("u12_s5_p1_opt7_3", "murid", "", R.drawable.art_person_murid, false),
-            PictureOption("u12_s5_p1_opt7_4", "sekolah", "", R.drawable.ic_edu_school, false)
+            PictureOption("u12_s5_p1_opt7_4", "sekolah", "", R.drawable.art_edu_school, false)
         )
     ),
 
@@ -171,8 +171,8 @@ val bab12Stage5Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u12_s5_p2_opt1", "masuk kerja", "", R.drawable.ic_work_clock_in, true),
             PictureOption("u12_s5_p2_opt2", "pulang kerja", "", R.drawable.ic_work_clock_out, false),
-            PictureOption("u12_s5_p2_opt3", "tidur", "", R.drawable.ic_action_sleep, false),
-            PictureOption("u12_s5_p2_opt4", "makan", "", R.drawable.ic_action_eat, false)
+            PictureOption("u12_s5_p2_opt3", "tidur", "", R.drawable.art_action_sleep, false),
+            PictureOption("u12_s5_p2_opt4", "makan", "", R.drawable.art_action_eat, false)
         )
     ),
 

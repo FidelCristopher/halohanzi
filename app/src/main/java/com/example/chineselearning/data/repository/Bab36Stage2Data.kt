@@ -18,8 +18,8 @@ val bab36Stage2Part1Exercises = listOf(
         correctAnswer = "lantai / tingkat",
         audioToSpeak = "层",
         pictureOptions = listOf(
-            PictureOption("u36_s2_p1_opt1", "lantai / tingkat", "", R.drawable.ic_work_office_building, true),
-            PictureOption("u36_s2_p1_opt2", "sekolah", "", R.drawable.ic_edu_school, false),
+            PictureOption("u36_s2_p1_opt1", "lantai / tingkat", "", R.drawable.art_work_office, true),
+            PictureOption("u36_s2_p1_opt2", "sekolah", "", R.drawable.art_edu_school, false),
             PictureOption("u36_s2_p1_opt3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u36_s2_p1_opt4", "anak", "", R.drawable.art_child_boy, false)
         )
@@ -260,7 +260,7 @@ val bab36Stage2Part2Exercises = listOf(
         audioToSpeak = "环境",
         pictureOptions = listOf(
             PictureOption("u36_s2_p2_opt7_1", "lingkungan", "", R.drawable.art_fam_home, true),
-            PictureOption("u36_s2_p2_opt7_2", "sekolah", "", R.drawable.ic_edu_school, false),
+            PictureOption("u36_s2_p2_opt7_2", "sekolah", "", R.drawable.art_edu_school, false),
             PictureOption("u36_s2_p2_opt7_3", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u36_s2_p2_opt7_4", "kakek", "", R.drawable.art_fam_grandfather, false)
         )

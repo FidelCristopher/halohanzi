@@ -18,7 +18,7 @@ val bab54Stage4Part1Exercises = listOf(
         audioToSpeak = "怎么办",
         pictureOptions = listOf(
             PictureOption("u54_s4_p1_opt1_1", "bagaimana caranya", "", R.drawable.ic_etq_question, true),
-            PictureOption("u54_s4_p1_opt1_2", "kantor", "", R.drawable.ic_work_office_building, false),
+            PictureOption("u54_s4_p1_opt1_2", "kantor", "", R.drawable.art_work_office, false),
             PictureOption("u54_s4_p1_opt1_3", "anak laki-laki", "", R.drawable.art_child_boy, false),
             PictureOption("u54_s4_p1_opt1_4", "nenek", "", R.drawable.art_fam_grandmother, false)
         )

@@ -108,7 +108,7 @@ val bab52Stage3Part1Exercises = listOf(
         correctAnswer = "menggunakan",
         audioToSpeak = "用",
         pictureOptions = listOf(
-            PictureOption("u52_s3_p1_opt7_1", "menggunakan", "", R.drawable.ic_edu_notebook, true),
+            PictureOption("u52_s3_p1_opt7_1", "menggunakan", "", R.drawable.art_edu_notebook, true),
             PictureOption("u52_s3_p1_opt7_2", "piala", "", R.drawable.ic_trophy_celebration, false),
             PictureOption("u52_s3_p1_opt3", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u52_s3_p1_opt4", "anak", "", R.drawable.art_child_girl, false)

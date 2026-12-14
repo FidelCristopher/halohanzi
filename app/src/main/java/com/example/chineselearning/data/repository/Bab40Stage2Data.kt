@@ -20,8 +20,8 @@ val bab40Stage2Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u40_s2_p1_opt1", "kepala sekolah", "", R.drawable.art_person_guru, true),
             PictureOption("u40_s2_p1_opt2", "murid", "", R.drawable.art_person_murid, false),
-            PictureOption("u40_s2_p1_opt3", "sekolah", "", R.drawable.ic_edu_school, false),
-            PictureOption("u40_s2_p1_opt4", "buku", "", R.drawable.ic_edu_notebook, false)
+            PictureOption("u40_s2_p1_opt3", "sekolah", "", R.drawable.art_edu_school, false),
+            PictureOption("u40_s2_p1_opt4", "buku", "", R.drawable.art_edu_notebook, false)
         )
     ),
 
@@ -108,7 +108,7 @@ val bab40Stage2Part1Exercises = listOf(
         correctAnswer = "buku paket",
         audioToSpeak = "课本",
         pictureOptions = listOf(
-            PictureOption("u40_s2_p1_opt7_1", "buku paket", "", R.drawable.ic_edu_notebook, true),
+            PictureOption("u40_s2_p1_opt7_1", "buku paket", "", R.drawable.art_edu_notebook, true),
             PictureOption("u40_s2_p1_opt7_2", "pensil", "", R.drawable.ic_edu_pen_pencil, false),
             PictureOption("u40_s2_p1_opt7_3", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u40_s2_p1_opt7_4", "anak", "", R.drawable.art_child_boy, false)
@@ -169,7 +169,7 @@ val bab40Stage2Part2Exercises = listOf(
         correctAnswer = "teks bacaan",
         audioToSpeak = "课文",
         pictureOptions = listOf(
-            PictureOption("u40_s2_p2_opt1", "teks bacaan", "", R.drawable.ic_edu_notebook, true),
+            PictureOption("u40_s2_p2_opt1", "teks bacaan", "", R.drawable.art_edu_notebook, true),
             PictureOption("u40_s2_p2_opt2", "papan tulis", "", R.drawable.ic_edu_classroom, false),
             PictureOption("u40_s2_p2_opt3", "murid", "", R.drawable.art_person_murid, false),
             PictureOption("u40_s2_p2_opt4", "guru", "", R.drawable.art_person_guru, false)
@@ -259,8 +259,8 @@ val bab40Stage2Part2Exercises = listOf(
         correctAnswer = "semester",
         audioToSpeak = "学期",
         pictureOptions = listOf(
-            PictureOption("u40_s2_p2_opt7_1", "semester", "", R.drawable.ic_edu_school, true),
-            PictureOption("u40_s2_p2_opt7_2", "buku", "", R.drawable.ic_edu_notebook, false),
+            PictureOption("u40_s2_p2_opt7_1", "semester", "", R.drawable.art_edu_school, true),
+            PictureOption("u40_s2_p2_opt7_2", "buku", "", R.drawable.art_edu_notebook, false),
             PictureOption("u40_s2_p2_opt7_3", "anak", "", R.drawable.art_child_girl, false),
             PictureOption("u40_s2_p2_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
         )

@@ -259,7 +259,7 @@ val bab53Stage3Part2Exercises = listOf(
         correctAnswer = "sungguh",
         audioToSpeak = "可",
         pictureOptions = listOf(
-            PictureOption("u53_s3_p2_opt7_1", "sungguh", "", R.drawable.ic_edu_notebook, true),
+            PictureOption("u53_s3_p2_opt7_1", "sungguh", "", R.drawable.art_edu_notebook, true),
             PictureOption("u53_s3_p2_opt7_2", "bunga", "", R.drawable.ic_nature_flower_bloom, false),
             PictureOption("u53_s3_p2_opt3", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u53_s3_p2_opt4", "anak", "", R.drawable.art_child_girl, false)

@@ -19,7 +19,7 @@ val bab43Stage2Part1Exercises = listOf(
         audioToSpeak = "新闻",
         pictureOptions = listOf(
             PictureOption("u43_s2_p1_opt1", "berita", "", R.drawable.ic_hobby_tv, true),
-            PictureOption("u43_s2_p1_opt2", "surat", "", R.drawable.ic_edu_notebook, false),
+            PictureOption("u43_s2_p1_opt2", "surat", "", R.drawable.art_edu_notebook, false),
             PictureOption("u43_s2_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u43_s2_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
@@ -108,7 +108,7 @@ val bab43Stage2Part1Exercises = listOf(
         correctAnswer = "surat pos",
         audioToSpeak = "信",
         pictureOptions = listOf(
-            PictureOption("u43_s2_p1_opt7_1", "surat pos", "", R.drawable.ic_edu_notebook, true),
+            PictureOption("u43_s2_p1_opt7_1", "surat pos", "", R.drawable.art_edu_notebook, true),
             PictureOption("u43_s2_p1_opt7_2", "telepon", "", R.drawable.ic_comm_phone, false),
             PictureOption("u43_s2_p1_opt3", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u43_s2_p1_opt4", "anak", "", R.drawable.art_child_girl, false)
@@ -170,7 +170,7 @@ val bab43Stage2Part2Exercises = listOf(
         audioToSpeak = "邮件",
         pictureOptions = listOf(
             PictureOption("u43_s2_p2_opt1", "email", "", R.drawable.ic_work_computer, true),
-            PictureOption("u43_s2_p2_opt2", "surat", "", R.drawable.ic_edu_notebook, false),
+            PictureOption("u43_s2_p2_opt2", "surat", "", R.drawable.art_edu_notebook, false),
             PictureOption("u43_s2_p2_opt3", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u43_s2_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
@@ -259,7 +259,7 @@ val bab43Stage2Part2Exercises = listOf(
         correctAnswer = "pucuk surat",
         audioToSpeak = "封",
         pictureOptions = listOf(
-            PictureOption("u43_s2_p2_opt7_1", "pucuk surat", "", R.drawable.ic_edu_notebook, true),
+            PictureOption("u43_s2_p2_opt7_1", "pucuk surat", "", R.drawable.art_edu_notebook, true),
             PictureOption("u43_s2_p2_opt7_2", "komputer", "", R.drawable.ic_work_computer, false),
             PictureOption("u43_s2_p2_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u43_s2_p2_opt4", "kakek", "", R.drawable.art_fam_grandfather, false)

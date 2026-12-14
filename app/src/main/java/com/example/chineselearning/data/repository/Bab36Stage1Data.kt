@@ -19,7 +19,7 @@ val bab36Stage1Part1Exercises = listOf(
         audioToSpeak = "附近",
         pictureOptions = listOf(
             PictureOption("u36_s1_p1_opt1", "sekitar / dekat", "", R.drawable.art_fam_home, true),
-            PictureOption("u36_s1_p1_opt2", "sekolah", "", R.drawable.ic_edu_school, false),
+            PictureOption("u36_s1_p1_opt2", "sekolah", "", R.drawable.art_edu_school, false),
             PictureOption("u36_s1_p1_opt3", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u36_s1_p1_opt4", "anak", "", R.drawable.art_child_boy, false)
         )
@@ -109,7 +109,7 @@ val bab36Stage1Part1Exercises = listOf(
         audioToSpeak = "小区",
         pictureOptions = listOf(
             PictureOption("u36_s1_p1_opt7_1", "kompleks perumahan", "", R.drawable.art_fam_home, true),
-            PictureOption("u36_s1_p1_opt7_2", "kantor", "", R.drawable.ic_work_office_building, false),
+            PictureOption("u36_s1_p1_opt7_2", "kantor", "", R.drawable.art_work_office, false),
             PictureOption("u36_s1_p1_opt7_3", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u36_s1_p1_opt7_4", "anak", "", R.drawable.art_child_girl, false)
         )
@@ -169,8 +169,8 @@ val bab36Stage1Part2Exercises = listOf(
         correctAnswer = "tangga",
         audioToSpeak = "楼梯",
         pictureOptions = listOf(
-            PictureOption("u36_s1_p2_opt1", "tangga", "", R.drawable.ic_work_office_building, true),
-            PictureOption("u36_s1_p2_opt2", "sekolah", "", R.drawable.ic_edu_school, false),
+            PictureOption("u36_s1_p2_opt1", "tangga", "", R.drawable.art_work_office, true),
+            PictureOption("u36_s1_p2_opt2", "sekolah", "", R.drawable.art_edu_school, false),
             PictureOption("u36_s1_p2_opt3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u36_s1_p2_opt4", "anak", "", R.drawable.art_child_boy, false)
         )
@@ -259,8 +259,8 @@ val bab36Stage1Part2Exercises = listOf(
         correctAnswer = "lift / elevator",
         audioToSpeak = "电梯",
         pictureOptions = listOf(
-            PictureOption("u36_s1_p2_opt7_1", "lift / elevator", "", R.drawable.ic_work_office_building, true),
-            PictureOption("u36_s1_p2_opt7_2", "sekolah", "", R.drawable.ic_edu_school, false),
+            PictureOption("u36_s1_p2_opt7_1", "lift / elevator", "", R.drawable.art_work_office, true),
+            PictureOption("u36_s1_p2_opt7_2", "sekolah", "", R.drawable.art_edu_school, false),
             PictureOption("u36_s1_p2_opt7_3", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u36_s1_p2_opt7_4", "anak", "", R.drawable.art_child_girl, false)
         )

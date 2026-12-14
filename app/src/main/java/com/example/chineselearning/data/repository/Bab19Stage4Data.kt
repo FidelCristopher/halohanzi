@@ -259,7 +259,7 @@ val bab19Stage4Part2Exercises = listOf(
         correctAnswer = "membosankan",
         audioToSpeak = "没意思",
         pictureOptions = listOf(
-            PictureOption("u19_s4_p2_opt7_1", "membosankan", "", R.drawable.ic_action_sleep, true),
+            PictureOption("u19_s4_p2_opt7_1", "membosankan", "", R.drawable.art_action_sleep, true),
             PictureOption("u19_s4_p2_opt7_2", "gembira", "", R.drawable.ic_comm_happy, false),
             PictureOption("u19_s4_p2_opt7_3", "restoran", "", R.drawable.ic_food_restaurant, false),
             PictureOption("u19_s4_p2_opt7_4", "teh", "", R.drawable.art_food_tea, false)

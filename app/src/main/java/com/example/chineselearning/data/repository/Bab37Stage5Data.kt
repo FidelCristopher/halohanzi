@@ -18,7 +18,7 @@ val bab37Stage5Part1Exercises = listOf(
         correctAnswer = "jalan kota",
         audioToSpeak = "街",
         pictureOptions = listOf(
-            PictureOption("u37_s5_p1_opt1", "jalan kota", "", R.drawable.ic_work_office_building, true),
+            PictureOption("u37_s5_p1_opt1", "jalan kota", "", R.drawable.art_work_office, true),
             PictureOption("u37_s5_p1_opt2", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u37_s5_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u37_s5_p1_opt4", "kakek", "", R.drawable.art_fam_grandfather, false)
@@ -108,8 +108,8 @@ val bab37Stage5Part1Exercises = listOf(
         correctAnswer = "jalan raya",
         audioToSpeak = "马路",
         pictureOptions = listOf(
-            PictureOption("u37_s5_p1_opt7_1", "jalan raya", "", R.drawable.ic_work_office_building, true),
-            PictureOption("u37_s5_p1_opt7_2", "sekolah", "", R.drawable.ic_edu_school, false),
+            PictureOption("u37_s5_p1_opt7_1", "jalan raya", "", R.drawable.art_work_office, true),
+            PictureOption("u37_s5_p1_opt7_2", "sekolah", "", R.drawable.art_edu_school, false),
             PictureOption("u37_s5_p1_opt7_3", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u37_s5_p1_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
         )
@@ -170,7 +170,7 @@ val bab37Stage5Part2Exercises = listOf(
         audioToSpeak = "路口",
         pictureOptions = listOf(
             PictureOption("u37_s5_p2_opt1", "persimpangan jalan", "", R.drawable.ic_pos_arrive, true),
-            PictureOption("u37_s2_p2_opt2", "gedung", "", R.drawable.ic_work_office_building, false),
+            PictureOption("u37_s2_p2_opt2", "gedung", "", R.drawable.art_work_office, false),
             PictureOption("u37_s5_p2_opt3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u37_s5_p2_opt4", "guru", "", R.drawable.art_person_guru, false)
         )

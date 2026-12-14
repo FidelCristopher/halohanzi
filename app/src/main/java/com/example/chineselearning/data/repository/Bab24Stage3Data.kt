@@ -20,7 +20,7 @@ val bab24Stage3Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u24_s3_p1_opt1", "mengajar", "", R.drawable.ic_edu_classroom, true),
             PictureOption("u24_s3_p1_opt2", "ujian", "", R.drawable.ic_edu_exam_test, false),
-            PictureOption("u24_s3_p1_opt3", "buku catatan", "", R.drawable.ic_edu_notebook, false),
+            PictureOption("u24_s3_p1_opt3", "buku catatan", "", R.drawable.art_edu_notebook, false),
             PictureOption("u24_s3_p1_opt4", "pena", "", R.drawable.ic_edu_pen_pencil, false)
         )
     ),
@@ -169,7 +169,7 @@ val bab24Stage3Part2Exercises = listOf(
         correctAnswer = "mengerti / paham",
         audioToSpeak = "懂",
         pictureOptions = listOf(
-            PictureOption("u24_s3_p2_opt1", "mengerti", "", R.drawable.ic_edu_notebook, true),
+            PictureOption("u24_s3_p2_opt1", "mengerti", "", R.drawable.art_edu_notebook, true),
             PictureOption("u24_s3_p2_opt2", "ujian", "", R.drawable.ic_edu_exam_test, false),
             PictureOption("u24_s3_p2_opt3", "ruang kelas", "", R.drawable.ic_edu_classroom, false),
             PictureOption("u24_s3_p2_opt4", "sekolah", "", R.drawable.ic_edu_high_school, false)
@@ -259,7 +259,7 @@ val bab24Stage3Part2Exercises = listOf(
         correctAnswer = "kata / kosakata",
         audioToSpeak = "词",
         pictureOptions = listOf(
-            PictureOption("u24_s3_p2_opt7_1", "kosakata", "", R.drawable.ic_edu_notebook, true),
+            PictureOption("u24_s3_p2_opt7_1", "kosakata", "", R.drawable.art_edu_notebook, true),
             PictureOption("u24_s3_p2_opt7_2", "pena", "", R.drawable.ic_edu_pen_pencil, false),
             PictureOption("u24_s3_p2_opt7_3", "ruang kelas", "", R.drawable.ic_edu_classroom, false),
             PictureOption("u24_s3_p2_opt7_4", "ujian", "", R.drawable.ic_edu_exam_test, false)

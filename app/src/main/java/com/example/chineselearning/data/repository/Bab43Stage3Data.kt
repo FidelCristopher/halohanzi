@@ -18,7 +18,7 @@ val bab43Stage3Part1Exercises = listOf(
         correctAnswer = "inbox surel",
         audioToSpeak = "邮箱",
         pictureOptions = listOf(
-            PictureOption("u43_s3_p1_opt1", "inbox surel", "", R.drawable.ic_work_office_building, true),
+            PictureOption("u43_s3_p1_opt1", "inbox surel", "", R.drawable.art_work_office, true),
             PictureOption("u43_s3_p1_opt2", "komputer", "", R.drawable.ic_work_computer, false),
             PictureOption("u43_s3_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u43_s3_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
@@ -260,7 +260,7 @@ val bab43Stage3Part2Exercises = listOf(
         audioToSpeak = "号码",
         pictureOptions = listOf(
             PictureOption("u43_s3_p2_opt7_1", "nomor telepon", "", R.drawable.ic_comm_phone, true),
-            PictureOption("u43_s3_p2_opt7_2", "kantor", "", R.drawable.ic_work_office_building, false),
+            PictureOption("u43_s3_p2_opt7_2", "kantor", "", R.drawable.art_work_office, false),
             PictureOption("u43_s3_p2_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u43_s3_p2_opt4", "kakek", "", R.drawable.art_fam_grandfather, false)
         )

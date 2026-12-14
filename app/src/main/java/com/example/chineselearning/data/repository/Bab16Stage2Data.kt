@@ -20,8 +20,8 @@ val bab16Stage2Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u16_s2_p1_opt1", "bisa / sanggup", "", R.drawable.ic_mod_can, true),
             PictureOption("u16_s2_p1_opt2", "tidak bisa", "", R.drawable.ic_mod_forbidden, false),
-            PictureOption("u16_s2_p1_opt3", "tidur", "", R.drawable.ic_action_sleep, false),
-            PictureOption("u16_s2_p1_opt4", "makan", "", R.drawable.ic_action_eat, false)
+            PictureOption("u16_s2_p1_opt3", "tidur", "", R.drawable.art_action_sleep, false),
+            PictureOption("u16_s2_p1_opt4", "makan", "", R.drawable.art_action_eat, false)
         )
     ),
 
@@ -111,7 +111,7 @@ val bab16Stage2Part1Exercises = listOf(
             PictureOption("u16_s2_p1_opt7_1", "bisa", "", R.drawable.ic_mod_can, true),
             PictureOption("u16_s2_p1_opt7_2", "tidak", "", R.drawable.ic_mod_wrong, false),
             PictureOption("u16_s2_p1_opt7_3", "buku", "", R.drawable.art_edu_book_chinese, false),
-            PictureOption("u16_s2_p1_opt7_4", "tidur", "", R.drawable.ic_action_sleep, false)
+            PictureOption("u16_s2_p1_opt7_4", "tidur", "", R.drawable.art_action_sleep, false)
         )
     ),
 
@@ -171,8 +171,8 @@ val bab16Stage2Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u16_s2_p2_opt1", "boleh / bisa", "", R.drawable.ic_mod_allow, true),
             PictureOption("u16_s2_p2_opt2", "jangan", "", R.drawable.ic_mod_dont, false),
-            PictureOption("u16_s2_p2_opt3", "makan", "", R.drawable.ic_action_eat, false),
-            PictureOption("u16_s2_p2_opt4", "tidur", "", R.drawable.ic_action_sleep, false)
+            PictureOption("u16_s2_p2_opt3", "makan", "", R.drawable.art_action_eat, false),
+            PictureOption("u16_s2_p2_opt4", "tidur", "", R.drawable.art_action_sleep, false)
         )
     ),
 
@@ -261,8 +261,8 @@ val bab16Stage2Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u16_s2_p2_opt7_1", "tidak boleh", "", R.drawable.ic_mod_forbidden, true),
             PictureOption("u16_s2_p2_opt7_2", "boleh", "", R.drawable.ic_mod_allow, false),
-            PictureOption("u16_s2_p2_opt7_3", "makan", "", R.drawable.ic_action_eat, false),
-            PictureOption("u16_s2_p2_opt7_4", "tidur", "", R.drawable.ic_action_sleep, false)
+            PictureOption("u16_s2_p2_opt7_3", "makan", "", R.drawable.art_action_eat, false),
+            PictureOption("u16_s2_p2_opt7_4", "tidur", "", R.drawable.art_action_sleep, false)
         )
     ),
 

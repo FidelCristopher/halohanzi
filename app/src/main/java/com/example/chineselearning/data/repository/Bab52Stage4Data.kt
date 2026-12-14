@@ -18,7 +18,7 @@ val bab52Stage4Part1Exercises = listOf(
         correctAnswer = "kemajuan",
         audioToSpeak = "发展",
         pictureOptions = listOf(
-            PictureOption("u52_s4_p1_opt1", "kemajuan", "", R.drawable.ic_work_office_building, true),
+            PictureOption("u52_s4_p1_opt1", "kemajuan", "", R.drawable.art_work_office, true),
             PictureOption("u52_s4_p1_opt2", "jam", "", R.drawable.ic_calendar_clock, false),
             PictureOption("u52_s4_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u52_s4_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
@@ -169,7 +169,7 @@ val bab52Stage4Part2Exercises = listOf(
         correctAnswer = "sederhana",
         audioToSpeak = "简单",
         pictureOptions = listOf(
-            PictureOption("u52_s4_p2_opt1", "sederhana", "", R.drawable.ic_edu_notebook, true),
+            PictureOption("u52_s4_p2_opt1", "sederhana", "", R.drawable.art_edu_notebook, true),
             PictureOption("u52_s4_p2_opt2", "jam", "", R.drawable.ic_clock_analog, false),
             PictureOption("u52_s4_p2_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u52_s4_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)

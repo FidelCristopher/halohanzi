@@ -260,9 +260,9 @@ val bab6Stage4Part2Exercises = listOf(
         audioToSpeak = "坐",
         pictureOptions = listOf(
             PictureOption("u6_s4_p2_opt7_1", "duduk", "", R.drawable.ic_fam_sit, true),
-            PictureOption("u6_s4_p2_opt7_2", "tidur", "", R.drawable.ic_action_sleep, false),
+            PictureOption("u6_s4_p2_opt7_2", "tidur", "", R.drawable.art_action_sleep, false),
             PictureOption("u6_s4_p2_opt7_3", "beristirahat", "", R.drawable.ic_action_rest, false),
-            PictureOption("u6_s4_p2_opt7_4", "makan", "", R.drawable.ic_action_eat, false)
+            PictureOption("u6_s4_p2_opt7_4", "makan", "", R.drawable.art_action_eat, false)
         )
     ),
 

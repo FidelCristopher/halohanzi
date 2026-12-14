@@ -104,7 +104,7 @@ val bab55Stage4Part1Exercises = listOf(
             PictureOption("u55_s4_p1_opt7_1", "lagi", "", R.drawable.ic_nature_flower_bloom, true),
             PictureOption("u55_s4_p1_opt7_2", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u55_s4_p1_opt7_3", "anak laki-laki", "", R.drawable.art_child_boy, false),
-            PictureOption("u55_s4_p1_opt7_4", "kantor", "", R.drawable.ic_work_office_building, false)
+            PictureOption("u55_s4_p1_opt7_4", "kantor", "", R.drawable.art_work_office, false)
         )
     ),
 

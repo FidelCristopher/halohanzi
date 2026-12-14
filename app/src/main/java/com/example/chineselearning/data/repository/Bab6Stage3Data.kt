@@ -171,8 +171,8 @@ val bab6Stage3Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u6_s3_p2_opt1", "tinggal / menetap", "", R.drawable.art_fam_home, true),
             PictureOption("u6_s3_p2_opt2", "duduk", "", R.drawable.ic_fam_sit, false),
-            PictureOption("u6_s3_p2_opt3", "makan", "", R.drawable.ic_action_eat, false),
-            PictureOption("u6_s3_p2_opt4", "tidur", "", R.drawable.ic_action_sleep, false)
+            PictureOption("u6_s3_p2_opt3", "makan", "", R.drawable.art_action_eat, false),
+            PictureOption("u6_s3_p2_opt4", "tidur", "", R.drawable.art_action_sleep, false)
         )
     ),
 
@@ -260,8 +260,8 @@ val bab6Stage3Part2Exercises = listOf(
         audioToSpeak = "住在",
         pictureOptions = listOf(
             PictureOption("u6_s3_p2_opt7_1", "tinggal di", "", R.drawable.art_fam_home, true),
-            PictureOption("u6_s3_p2_opt7_2", "tidur", "", R.drawable.ic_action_sleep, false),
-            PictureOption("u6_s3_p2_opt7_3", "makan", "", R.drawable.ic_action_eat, false),
+            PictureOption("u6_s3_p2_opt7_2", "tidur", "", R.drawable.art_action_sleep, false),
+            PictureOption("u6_s3_p2_opt7_3", "makan", "", R.drawable.art_action_eat, false),
             PictureOption("u6_s3_p2_opt7_4", "beristirahat", "", R.drawable.ic_action_rest, false)
         )
     ),

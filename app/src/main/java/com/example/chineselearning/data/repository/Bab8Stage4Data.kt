@@ -109,9 +109,9 @@ val bab8Stage4Part1Exercises = listOf(
         audioToSpeak = "穿",
         pictureOptions = listOf(
             PictureOption("u8_s4_p1_opt7_1", "memakai", "", R.drawable.ic_shop_wear, true),
-            PictureOption("u8_s4_p1_opt7_2", "makan", "", R.drawable.ic_action_eat, false),
+            PictureOption("u8_s4_p1_opt7_2", "makan", "", R.drawable.art_action_eat, false),
             PictureOption("u8_s4_p1_opt7_3", "minum", "", R.drawable.ic_action_drink, false),
-            PictureOption("u8_s4_p1_opt7_4", "tidur", "", R.drawable.ic_action_sleep, false)
+            PictureOption("u8_s4_p1_opt7_4", "tidur", "", R.drawable.art_action_sleep, false)
         )
     ),
 
