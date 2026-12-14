@@ -103,7 +103,7 @@ val bab55Stage2Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u55_s2_p1_opt7_1", "total semua", "", R.drawable.ic_gram_all, true),
             PictureOption("u55_s2_p1_opt7_2", "tetangga", "", R.drawable.art_rel_neighbor, false),
-            PictureOption("u55_s2_p1_opt7_3", "jam", "", R.drawable.ic_clock_analog, false),
+            PictureOption("u55_s2_p1_opt7_3", "jam", "", R.drawable.art_time_clock, false),
             PictureOption("u55_s2_p1_opt7_4", "piala", "", R.drawable.ic_trophy_celebration, false)
         )
     ),
@@ -245,7 +245,7 @@ val bab55Stage2Part2Exercises = listOf(
             PictureOption("u55_s2_p2_opt7_1", "selalu jua", "", R.drawable.ic_eval_mastery_trophy, true),
             PictureOption("u55_s2_p2_opt7_2", "peduli", "", R.drawable.art_rel_care, false),
             PictureOption("u55_s2_p2_opt7_3", "kakek", "", R.drawable.art_fam_grandfather, false),
-            PictureOption("u55_s2_p2_opt7_4", "hujan", "", R.drawable.ic_weather_rain, false)
+            PictureOption("u55_s2_p2_opt7_4", "hujan", "", R.drawable.art_weather_rain, false)
         )
     ),
 

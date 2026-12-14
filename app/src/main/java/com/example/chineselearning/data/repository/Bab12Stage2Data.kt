@@ -262,7 +262,7 @@ val bab12Stage2Part2Exercises = listOf(
             PictureOption("u12_s2_p2_opt7_1", "urusan", "", R.drawable.ic_work_clipboard_task, true),
             PictureOption("u12_s2_p2_opt7_2", "uang", "", R.drawable.ic_yuan_currency, false),
             PictureOption("u12_s2_p2_opt7_3", "buku", "", R.drawable.art_edu_book_chinese, false),
-            PictureOption("u12_s2_p2_opt7_4", "mobil", "", R.drawable.ic_trans_car, false)
+            PictureOption("u12_s2_p2_opt7_4", "mobil", "", R.drawable.art_trans_car, false)
         )
     ),
 

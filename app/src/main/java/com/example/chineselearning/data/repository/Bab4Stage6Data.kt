@@ -111,7 +111,7 @@ val bab4Stage6Part1Exercises = listOf(
             PictureOption("u4_s6_p1_opt7_1", "setengah / separuh", "", R.drawable.ic_clock_half, true),
             PictureOption("u4_s6_p1_opt7_2", "satu", "", R.drawable.ic_num_1, false),
             PictureOption("u4_s6_p1_opt7_3", "nol", "", R.drawable.ic_num_0, false),
-            PictureOption("u4_s6_p1_opt7_4", "jam (pukul)", "", R.drawable.ic_clock_analog, false)
+            PictureOption("u4_s6_p1_opt7_4", "jam (pukul)", "", R.drawable.art_time_clock, false)
         )
     ),
 

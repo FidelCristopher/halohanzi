@@ -21,7 +21,7 @@ val bab4Stage2Part1Exercises = listOf(
             PictureOption("u4_s2_p1_opt1", "bulan", "", R.drawable.ic_cal_month, true),
             PictureOption("u4_s2_p1_opt2", "hari ini", "", R.drawable.ic_cal_today, false),
             PictureOption("u4_s2_p1_opt3", "tahun", "", R.drawable.ic_cal_year, false),
-            PictureOption("u4_s2_p1_opt4", "jam", "", R.drawable.ic_clock_analog, false)
+            PictureOption("u4_s2_p1_opt4", "jam", "", R.drawable.art_time_clock, false)
         )
     ),
 
@@ -172,7 +172,7 @@ val bab4Stage2Part2Exercises = listOf(
             PictureOption("u4_s2_p2_opt1", "tahun", "", R.drawable.ic_cal_year, true),
             PictureOption("u4_s2_p2_opt2", "hari ini", "", R.drawable.ic_cal_today, false),
             PictureOption("u4_s2_p2_opt3", "bulan", "", R.drawable.ic_cal_month, false),
-            PictureOption("u4_s2_p2_opt4", "jam", "", R.drawable.ic_clock_analog, false)
+            PictureOption("u4_s2_p2_opt4", "jam", "", R.drawable.art_time_clock, false)
         )
     ),
 

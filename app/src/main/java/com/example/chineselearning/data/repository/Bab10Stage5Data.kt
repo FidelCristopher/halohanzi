@@ -19,8 +19,8 @@ val bab10Stage5Part1Exercises = listOf(
         audioToSpeak = "飞机",
         pictureOptions = listOf(
             PictureOption("u10_s5_p1_opt1", "pesawat terbang", "", R.drawable.ic_trans_airplane, true),
-            PictureOption("u10_s5_p1_opt2", "kereta", "", R.drawable.ic_trans_train, false),
-            PictureOption("u10_s5_p1_opt3", "mobil", "", R.drawable.ic_trans_car, false),
+            PictureOption("u10_s5_p1_opt2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u10_s5_p1_opt3", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u10_s5_p1_opt4", "taksi", "", R.drawable.ic_trans_taxi, false)
         )
     ),
@@ -108,9 +108,9 @@ val bab10Stage5Part1Exercises = listOf(
         correctAnswer = "kereta api",
         audioToSpeak = "火车",
         pictureOptions = listOf(
-            PictureOption("u10_s5_p1_opt7_1", "kereta api", "", R.drawable.ic_trans_train, true),
+            PictureOption("u10_s5_p1_opt7_1", "kereta api", "", R.drawable.art_trans_train, true),
             PictureOption("u10_s5_p1_opt7_2", "pesawat", "", R.drawable.ic_trans_airplane, false),
-            PictureOption("u10_s5_p1_opt7_3", "mobil", "", R.drawable.ic_trans_car, false),
+            PictureOption("u10_s5_p1_opt7_3", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u10_s5_p1_opt7_4", "taksi", "", R.drawable.ic_trans_taxi, false)
         )
     ),
@@ -170,7 +170,7 @@ val bab10Stage5Part2Exercises = listOf(
         audioToSpeak = "出租车",
         pictureOptions = listOf(
             PictureOption("u10_s5_p2_opt1", "taksi", "", R.drawable.ic_trans_taxi, true),
-            PictureOption("u10_s5_p2_opt2", "kereta", "", R.drawable.ic_trans_train, false),
+            PictureOption("u10_s5_p2_opt2", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u10_s5_p2_opt3", "pesawat", "", R.drawable.ic_trans_airplane, false),
             PictureOption("u10_s5_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )

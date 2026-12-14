@@ -19,7 +19,7 @@ val bab6Stage5Part1Exercises = listOf(
         audioToSpeak = "岁",
         pictureOptions = listOf(
             PictureOption("u6_s5_p1_opt1", "tahun (umur)", "", R.drawable.ic_birthday_cake, true),
-            PictureOption("u6_s5_p1_opt2", "jam", "", R.drawable.ic_clock_analog, false),
+            PictureOption("u6_s5_p1_opt2", "jam", "", R.drawable.art_time_clock, false),
             PictureOption("u6_s5_p1_opt3", "uang", "", R.drawable.ic_yuan_currency, false),
             PictureOption("u6_s5_p1_opt4", "buku", "", R.drawable.art_edu_book_chinese, false)
         )
@@ -261,7 +261,7 @@ val bab6Stage5Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u6_s5_p2_opt7_1", "berapa umur (anak)", "", R.drawable.ic_cake_two_candles, true),
             PictureOption("u6_s5_p2_opt7_2", "anggota keluarga", "", R.drawable.ic_fam_family_group, false),
-            PictureOption("u6_s5_p2_opt7_3", "jam", "", R.drawable.ic_clock_analog, false),
+            PictureOption("u6_s5_p2_opt7_3", "jam", "", R.drawable.art_time_clock, false),
             PictureOption("u6_s5_p2_opt7_4", "berapa harga", "", R.drawable.ic_price_tag, false)
         )
     ),

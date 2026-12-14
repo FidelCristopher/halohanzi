@@ -18,7 +18,7 @@ val bab55Stage5Part1Exercises = listOf(
         audioToSpeak = "留学生",
         pictureOptions = listOf(
             PictureOption("u55_s5_p1_opt1_1", "mahasiswa asing", "", R.drawable.ic_edu_college_student, true),
-            PictureOption("u55_s5_p1_opt1_2", "hujan", "", R.drawable.ic_weather_rain, false),
+            PictureOption("u55_s5_p1_opt1_2", "hujan", "", R.drawable.art_weather_rain, false),
             PictureOption("u55_s5_p1_opt1_3", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u55_s5_p1_opt1_4", "rumah", "", R.drawable.art_fam_home, false)
         )
@@ -160,8 +160,8 @@ val bab55Stage5Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u55_s5_p2_opt1_1", "berbeda ragam", "", R.drawable.ic_log_contrast_switch, true),
             PictureOption("u55_s5_p2_opt1_2", "anak perempuan", "", R.drawable.art_child_girl, false),
-            PictureOption("u55_s5_p2_opt1_3", "kereta", "", R.drawable.ic_trans_train, false),
-            PictureOption("u55_s5_p2_opt1_4", "jam", "", R.drawable.ic_clock_analog, false)
+            PictureOption("u55_s5_p2_opt1_3", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u55_s5_p2_opt1_4", "jam", "", R.drawable.art_time_clock, false)
         )
     ),
 

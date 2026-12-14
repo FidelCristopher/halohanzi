@@ -18,7 +18,7 @@ val bab35Stage3Part1Exercises = listOf(
         correctAnswer = "kulkas",
         audioToSpeak = "冰箱",
         pictureOptions = listOf(
-            PictureOption("u35_s3_p1_opt1", "kulkas", "", R.drawable.ic_weather_cold, true),
+            PictureOption("u35_s3_p1_opt1", "kulkas", "", R.drawable.art_weather_cold, true),
             PictureOption("u35_s3_p1_opt2", "toilet", "", R.drawable.ic_loc_toilet, false),
             PictureOption("u35_s3_p1_opt3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u35_s3_p1_opt4", "anak", "", R.drawable.art_child_girl, false)
@@ -109,7 +109,7 @@ val bab35Stage3Part1Exercises = listOf(
         audioToSpeak = "洗衣机",
         pictureOptions = listOf(
             PictureOption("u35_s3_p1_opt7_1", "mesin cuci", "", R.drawable.ic_shop_clothes, true),
-            PictureOption("u35_s3_p1_opt7_2", "kulkas", "", R.drawable.ic_weather_cold, false),
+            PictureOption("u35_s3_p1_opt7_2", "kulkas", "", R.drawable.art_weather_cold, false),
             PictureOption("u35_s3_p1_opt7_3", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u35_s3_p1_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
         )

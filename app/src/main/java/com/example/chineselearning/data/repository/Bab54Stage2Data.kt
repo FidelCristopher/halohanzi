@@ -18,7 +18,7 @@ val bab54Stage2Part1Exercises = listOf(
         audioToSpeak = "当然",
         pictureOptions = listOf(
             PictureOption("u54_s2_p1_opt1_1", "tentu saja", "", R.drawable.ic_mod_allow, true),
-            PictureOption("u54_s2_p1_opt1_2", "dingin", "", R.drawable.ic_weather_cold, false),
+            PictureOption("u54_s2_p1_opt1_2", "dingin", "", R.drawable.art_weather_cold, false),
             PictureOption("u54_s2_p1_opt1_3", "anak perempuan", "", R.drawable.art_child_girl, false),
             PictureOption("u54_s2_p1_opt1_4", "rumah", "", R.drawable.art_fam_home, false)
         )

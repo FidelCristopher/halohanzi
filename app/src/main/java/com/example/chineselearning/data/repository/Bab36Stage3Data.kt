@@ -169,7 +169,7 @@ val bab36Stage3Part2Exercises = listOf(
         correctAnswer = "taman bunga",
         audioToSpeak = "花园",
         pictureOptions = listOf(
-            PictureOption("u36_s3_p2_opt1", "taman bunga", "", R.drawable.ic_nature_flower_bloom, true),
+            PictureOption("u36_s3_p2_opt1", "taman bunga", "", R.drawable.art_nature_flower, true),
             PictureOption("u36_s3_p2_opt2", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u36_s3_p2_opt3", "anak", "", R.drawable.art_child_girl, false),
             PictureOption("u36_s3_p2_opt4", "kakek", "", R.drawable.art_fam_grandfather, false)
@@ -259,7 +259,7 @@ val bab36Stage3Part2Exercises = listOf(
         correctAnswer = "taman / kebun",
         audioToSpeak = "园",
         pictureOptions = listOf(
-            PictureOption("u36_s3_p2_opt7_1", "taman / kebun", "", R.drawable.ic_nature_flower_bloom, true),
+            PictureOption("u36_s3_p2_opt7_1", "taman / kebun", "", R.drawable.art_nature_flower, true),
             PictureOption("u36_s3_p2_opt7_2", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u36_s3_p2_opt7_3", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u36_s3_p2_opt7_4", "anak", "", R.drawable.art_child_boy, false)

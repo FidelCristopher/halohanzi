@@ -18,7 +18,7 @@ val bab36Stage4Part1Exercises = listOf(
         correctAnswer = "taman kota",
         audioToSpeak = "公园",
         pictureOptions = listOf(
-            PictureOption("u36_s4_p1_opt1", "taman kota", "", R.drawable.ic_nature_flower_bloom, true),
+            PictureOption("u36_s4_p1_opt1", "taman kota", "", R.drawable.art_nature_flower, true),
             PictureOption("u36_s4_p1_opt2", "sekolah", "", R.drawable.art_edu_school, false),
             PictureOption("u36_s4_p1_opt3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u36_s4_p1_opt4", "anak", "", R.drawable.art_child_boy, false)
@@ -108,7 +108,7 @@ val bab36Stage4Part1Exercises = listOf(
         correctAnswer = "rumput",
         audioToSpeak = "草",
         pictureOptions = listOf(
-            PictureOption("u36_s4_p1_opt7_1", "rumput", "", R.drawable.ic_nature_flower_bloom, true),
+            PictureOption("u36_s4_p1_opt7_1", "rumput", "", R.drawable.art_nature_flower, true),
             PictureOption("u36_s4_p1_opt7_2", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u36_s4_p1_opt7_3", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u36_s4_p1_opt7_4", "anak", "", R.drawable.art_child_girl, false)
@@ -169,7 +169,7 @@ val bab36Stage4Part2Exercises = listOf(
         correctAnswer = "padang rumput",
         audioToSpeak = "草地",
         pictureOptions = listOf(
-            PictureOption("u36_s4_p2_opt1", "padang rumput", "", R.drawable.ic_nature_flower_bloom, true),
+            PictureOption("u36_s4_p2_opt1", "padang rumput", "", R.drawable.art_nature_flower, true),
             PictureOption("u36_s4_p2_opt2", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u36_s4_p2_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u36_s4_p2_opt4", "kakek", "", R.drawable.art_fam_grandfather, false)
@@ -259,7 +259,7 @@ val bab36Stage4Part2Exercises = listOf(
         correctAnswer = "pohon",
         audioToSpeak = "树",
         pictureOptions = listOf(
-            PictureOption("u36_s4_p2_opt7_1", "pohon", "", R.drawable.ic_nature_flower_bloom, true),
+            PictureOption("u36_s4_p2_opt7_1", "pohon", "", R.drawable.art_nature_flower, true),
             PictureOption("u36_s4_p2_opt7_2", "sekolah", "", R.drawable.art_edu_school, false),
             PictureOption("u36_s4_p2_opt7_3", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u36_s4_p2_opt7_4", "rumah", "", R.drawable.art_fam_home, false)

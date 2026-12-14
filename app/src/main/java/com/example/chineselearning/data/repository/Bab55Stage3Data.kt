@@ -20,7 +20,7 @@ val bab55Stage3Part1Exercises = listOf(
             PictureOption("u55_s3_p1_opt1_1", "selalu", "", R.drawable.ic_cal_week_cycle, true),
             PictureOption("u55_s3_p1_opt1_2", "pasangan", "", R.drawable.art_rel_couple, false),
             PictureOption("u55_s3_p1_opt1_3", "anak laki-laki", "", R.drawable.art_child_boy, false),
-            PictureOption("u55_s3_p1_opt1_4", "dingin", "", R.drawable.ic_weather_cold, false)
+            PictureOption("u55_s3_p1_opt1_4", "dingin", "", R.drawable.art_weather_cold, false)
         )
     ),
 
@@ -160,8 +160,8 @@ val bab55Stage3Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u55_s3_p2_opt1_1", "sering kali", "", R.drawable.ic_comm_speak, true),
             PictureOption("u55_s3_p2_opt1_2", "nenek", "", R.drawable.art_fam_grandmother, false),
-            PictureOption("u55_s3_p2_opt1_3", "hujan", "", R.drawable.ic_weather_rain, false),
-            PictureOption("u55_s3_p2_opt1_4", "kereta", "", R.drawable.ic_trans_train, false)
+            PictureOption("u55_s3_p2_opt1_3", "hujan", "", R.drawable.art_weather_rain, false),
+            PictureOption("u55_s3_p2_opt1_4", "kereta", "", R.drawable.art_trans_train, false)
         )
     ),
 

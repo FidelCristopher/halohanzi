@@ -18,7 +18,7 @@ val bab53Stage3Part1Exercises = listOf(
         correctAnswer = "jika",
         audioToSpeak = "如果",
         pictureOptions = listOf(
-            PictureOption("u53_s3_p1_opt1", "jika", "", R.drawable.ic_weather_rain, true),
+            PictureOption("u53_s3_p1_opt1", "jika", "", R.drawable.art_weather_rain, true),
             PictureOption("u53_s3_p1_opt2", "matahari", "", R.drawable.ic_sun_morning, false),
             PictureOption("u53_s3_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u53_s3_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
@@ -170,7 +170,7 @@ val bab53Stage3Part2Exercises = listOf(
         audioToSpeak = "可是",
         pictureOptions = listOf(
             PictureOption("u53_s3_p2_opt1", "tetapi", "", R.drawable.ic_edu_study, true),
-            PictureOption("u53_s3_p2_opt2", "jam", "", R.drawable.ic_clock_analog, false),
+            PictureOption("u53_s3_p2_opt2", "jam", "", R.drawable.art_time_clock, false),
             PictureOption("u53_s3_p2_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u53_s3_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
@@ -260,7 +260,7 @@ val bab53Stage3Part2Exercises = listOf(
         audioToSpeak = "可",
         pictureOptions = listOf(
             PictureOption("u53_s3_p2_opt7_1", "sungguh", "", R.drawable.art_edu_notebook, true),
-            PictureOption("u53_s3_p2_opt7_2", "bunga", "", R.drawable.ic_nature_flower_bloom, false),
+            PictureOption("u53_s3_p2_opt7_2", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u53_s3_p2_opt3", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u53_s3_p2_opt4", "anak", "", R.drawable.art_child_girl, false)
         )

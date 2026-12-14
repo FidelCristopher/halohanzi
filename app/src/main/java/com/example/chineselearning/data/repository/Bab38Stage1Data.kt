@@ -18,7 +18,7 @@ val bab38Stage1Part1Exercises = listOf(
         correctAnswer = "mobil",
         audioToSpeak = "汽车",
         pictureOptions = listOf(
-            PictureOption("u38_s1_p1_opt1", "mobil", "", R.drawable.ic_trans_car, true),
+            PictureOption("u38_s1_p1_opt1", "mobil", "", R.drawable.art_trans_car, true),
             PictureOption("u38_s1_p1_opt2", "bus", "", R.drawable.ic_trans_bus, false),
             PictureOption("u38_s1_p1_opt3", "stasiun", "", R.drawable.ic_trans_train_station, false),
             PictureOption("u38_s1_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
@@ -108,7 +108,7 @@ val bab38Stage1Part1Exercises = listOf(
         correctAnswer = "sepeda",
         audioToSpeak = "自行车",
         pictureOptions = listOf(
-            PictureOption("u38_s1_p1_opt7_1", "sepeda", "", R.drawable.ic_trans_car, true),
+            PictureOption("u38_s1_p1_opt7_1", "sepeda", "", R.drawable.art_trans_car, true),
             PictureOption("u38_s1_p1_opt7_2", "bus", "", R.drawable.ic_trans_bus, false),
             PictureOption("u38_s1_p1_opt7_3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u38_s1_p1_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
@@ -169,8 +169,8 @@ val bab38Stage1Part2Exercises = listOf(
         correctAnswer = "kereta cepat",
         audioToSpeak = "高铁",
         pictureOptions = listOf(
-            PictureOption("u38_s1_p2_opt1", "kereta cepat", "", R.drawable.ic_trans_train, true),
-            PictureOption("u38_s1_p2_opt2", "mobil", "", R.drawable.ic_trans_car, false),
+            PictureOption("u38_s1_p2_opt1", "kereta cepat", "", R.drawable.art_trans_train, true),
+            PictureOption("u38_s1_p2_opt2", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u38_s1_p2_opt3", "stasiun", "", R.drawable.ic_trans_train_station, false),
             PictureOption("u38_s1_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
@@ -259,8 +259,8 @@ val bab38Stage1Part2Exercises = listOf(
         correctAnswer = "kapal / perahu",
         audioToSpeak = "船",
         pictureOptions = listOf(
-            PictureOption("u38_s1_p2_opt7_1", "kapal / perahu", "", R.drawable.ic_trans_train, true),
-            PictureOption("u38_s1_p2_opt7_2", "mobil", "", R.drawable.ic_trans_car, false),
+            PictureOption("u38_s1_p2_opt7_1", "kapal / perahu", "", R.drawable.art_trans_train, true),
+            PictureOption("u38_s1_p2_opt7_2", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u38_s1_p2_opt7_3", "anak", "", R.drawable.art_child_girl, false),
             PictureOption("u38_s1_p2_opt7_4", "kakek", "", R.drawable.art_fam_grandfather, false)
         )

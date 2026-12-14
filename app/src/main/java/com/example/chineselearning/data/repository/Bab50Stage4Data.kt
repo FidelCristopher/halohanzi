@@ -109,7 +109,7 @@ val bab50Stage4Part1Exercises = listOf(
         audioToSpeak = "后年",
         pictureOptions = listOf(
             PictureOption("u50_s4_p1_opt7_1", "dua tahun lagi", "", R.drawable.ic_cal_next_year, true),
-            PictureOption("u50_s4_p1_opt7_2", "jam", "", R.drawable.ic_clock_analog, false),
+            PictureOption("u50_s4_p1_opt7_2", "jam", "", R.drawable.art_time_clock, false),
             PictureOption("u50_s4_p1_opt3", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u50_s4_p1_opt4", "anak", "", R.drawable.art_child_girl, false)
         )

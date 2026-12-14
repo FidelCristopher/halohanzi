@@ -108,7 +108,7 @@ val bab48Stage4Part1Exercises = listOf(
         correctAnswer = "di mana-mana",
         audioToSpeak = "到处",
         pictureOptions = listOf(
-            PictureOption("u48_s4_p1_opt7_1", "di mana-mana", "", R.drawable.ic_nature_flower_bloom, true),
+            PictureOption("u48_s4_p1_opt7_1", "di mana-mana", "", R.drawable.art_nature_flower, true),
             PictureOption("u48_s4_p1_opt7_2", "tiket", "", R.drawable.ic_tour_flight_ticket, false),
             PictureOption("u48_s4_p1_opt3", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u48_s4_p1_opt4", "anak", "", R.drawable.art_child_girl, false)

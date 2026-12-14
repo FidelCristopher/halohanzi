@@ -262,7 +262,7 @@ val bab11Stage5Part2Exercises = listOf(
             PictureOption("u11_s5_p2_opt7_1", "bahasa Mandarin", "", R.drawable.ic_edu_mandarin_lang, true),
             PictureOption("u11_s5_p2_opt7_2", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u11_s5_p2_opt7_3", "sekolah", "", R.drawable.art_edu_school, false),
-            PictureOption("u11_s5_p2_opt7_4", "mobil", "", R.drawable.ic_trans_car, false)
+            PictureOption("u11_s5_p2_opt7_4", "mobil", "", R.drawable.art_trans_car, false)
         )
     ),
 

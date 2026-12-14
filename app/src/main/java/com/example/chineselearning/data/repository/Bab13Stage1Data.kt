@@ -172,7 +172,7 @@ val bab13Stage1Part2Exercises = listOf(
             PictureOption("u13_s1_p2_opt1", "hari / langit", "", R.drawable.ic_weather_sky, true),
             PictureOption("u13_s1_p2_opt2", "bulan", "", R.drawable.ic_cal_month, false),
             PictureOption("u13_s1_p2_opt3", "salju", "", R.drawable.ic_weather_snow, false),
-            PictureOption("u13_s1_p2_opt4", "hujan", "", R.drawable.ic_weather_rain, false)
+            PictureOption("u13_s1_p2_opt4", "hujan", "", R.drawable.art_weather_rain, false)
         )
     ),
 
@@ -260,9 +260,9 @@ val bab13Stage1Part2Exercises = listOf(
         audioToSpeak = "好",
         pictureOptions = listOf(
             PictureOption("u13_s1_p2_opt7_1", "bagus / baik", "", R.drawable.ic_weather_good, true),
-            PictureOption("u13_s1_p2_opt7_2", "dingin", "", R.drawable.ic_weather_cold, false),
+            PictureOption("u13_s1_p2_opt7_2", "dingin", "", R.drawable.art_weather_cold, false),
             PictureOption("u13_s1_p2_opt7_3", "panas", "", R.drawable.ic_weather_hot, false),
-            PictureOption("u13_s1_p2_opt7_4", "hujan", "", R.drawable.ic_weather_rain, false)
+            PictureOption("u13_s1_p2_opt7_4", "hujan", "", R.drawable.art_weather_rain, false)
         )
     ),
 

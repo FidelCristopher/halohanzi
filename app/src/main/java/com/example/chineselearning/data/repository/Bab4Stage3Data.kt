@@ -18,7 +18,7 @@ val bab4Stage3Part1Exercises = listOf(
         correctAnswer = "jam (pukul)",
         audioToSpeak = "点",
         pictureOptions = listOf(
-            PictureOption("u4_s3_p1_opt1", "jam (pukul)", "", R.drawable.ic_clock_analog, true),
+            PictureOption("u4_s3_p1_opt1", "jam (pukul)", "", R.drawable.art_time_clock, true),
             PictureOption("u4_s3_p1_opt2", "menit", "", R.drawable.ic_stopwatch_min, false),
             PictureOption("u4_s3_p1_opt3", "tanggal", "", R.drawable.ic_cal_date, false),
             PictureOption("u4_s3_p1_opt4", "tahun", "", R.drawable.ic_cal_year, false)
@@ -109,7 +109,7 @@ val bab4Stage3Part1Exercises = listOf(
         audioToSpeak = "半",
         pictureOptions = listOf(
             PictureOption("u4_s3_p1_opt7_1", "setengah / separuh", "", R.drawable.ic_clock_half, true),
-            PictureOption("u4_s3_p1_opt7_2", "jam (pukul)", "", R.drawable.ic_clock_analog, false),
+            PictureOption("u4_s3_p1_opt7_2", "jam (pukul)", "", R.drawable.art_time_clock, false),
             PictureOption("u4_s3_p1_opt7_3", "menit", "", R.drawable.ic_stopwatch_min, false),
             PictureOption("u4_s3_p1_opt7_4", "tanggal", "", R.drawable.ic_cal_date, false)
         )
@@ -170,7 +170,7 @@ val bab4Stage3Part2Exercises = listOf(
         audioToSpeak = "分",
         pictureOptions = listOf(
             PictureOption("u4_s3_p2_opt1", "menit", "", R.drawable.ic_stopwatch_min, true),
-            PictureOption("u4_s3_p2_opt2", "jam (pukul)", "", R.drawable.ic_clock_analog, false),
+            PictureOption("u4_s3_p2_opt2", "jam (pukul)", "", R.drawable.art_time_clock, false),
             PictureOption("u4_s3_p2_opt3", "jam (durasi)", "", R.drawable.ic_hourglass_duration, false),
             PictureOption("u4_s3_p2_opt4", "tanggal", "", R.drawable.ic_cal_date, false)
         )

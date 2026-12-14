@@ -110,7 +110,7 @@ val bab14Stage3Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u14_s3_p1_opt7_1", "televisi", "", R.drawable.ic_hobby_tv, true),
             PictureOption("u14_s3_p1_opt7_2", "buku", "", R.drawable.art_edu_book_chinese, false),
-            PictureOption("u14_s3_p1_opt7_3", "mobil", "", R.drawable.ic_trans_car, false),
+            PictureOption("u14_s3_p1_opt7_3", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u14_s3_p1_opt7_4", "komputer", "", R.drawable.ic_work_computer, false)
         )
     ),

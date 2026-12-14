@@ -159,9 +159,9 @@ val bab54Stage5Part2Exercises = listOf(
         audioToSpeak = "遍",
         pictureOptions = listOf(
             PictureOption("u54_s5_p2_opt1_1", "kali tuntas", "", R.drawable.ic_edu_read_aloud, true),
-            PictureOption("u54_s5_p2_opt1_2", "kereta", "", R.drawable.ic_trans_train, false),
+            PictureOption("u54_s5_p2_opt1_2", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u54_s5_p2_opt1_3", "nenek", "", R.drawable.art_fam_grandmother, false),
-            PictureOption("u54_s5_p2_opt1_4", "dingin", "", R.drawable.ic_weather_cold, false)
+            PictureOption("u54_s5_p2_opt1_4", "dingin", "", R.drawable.art_weather_cold, false)
         )
     ),
 
@@ -245,7 +245,7 @@ val bab54Stage5Part2Exercises = listOf(
             PictureOption("u54_s5_p2_opt7_1", "ke atas", "", R.drawable.ic_trophy_celebration, true),
             PictureOption("u54_s5_p2_opt7_2", "peduli", "", R.drawable.art_rel_care, false),
             PictureOption("u54_s5_p2_opt7_3", "anak laki-laki", "", R.drawable.art_child_boy, false),
-            PictureOption("u54_s5_p2_opt7_4", "hujan", "", R.drawable.ic_weather_rain, false)
+            PictureOption("u54_s5_p2_opt7_4", "hujan", "", R.drawable.art_weather_rain, false)
         )
     ),
 

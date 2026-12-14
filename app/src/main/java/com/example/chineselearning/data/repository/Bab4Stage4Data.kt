@@ -109,7 +109,7 @@ val bab4Stage4Part1Exercises = listOf(
         audioToSpeak = "时间",
         pictureOptions = listOf(
             PictureOption("u4_s4_p1_opt7_1", "waktu", "", R.drawable.ic_time_moment, true),
-            PictureOption("u4_s4_p1_opt7_2", "jam (pukul)", "", R.drawable.ic_clock_analog, false),
+            PictureOption("u4_s4_p1_opt7_2", "jam (pukul)", "", R.drawable.art_time_clock, false),
             PictureOption("u4_s4_p1_opt7_3", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u4_s4_p1_opt7_4", "orang", "", R.drawable.ic_person_single, false)
         )

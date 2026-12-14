@@ -101,7 +101,7 @@ val bab55Stage4Part1Exercises = listOf(
         correctAnswer = "lagi",
         audioToSpeak = "又",
         pictureOptions = listOf(
-            PictureOption("u55_s4_p1_opt7_1", "lagi", "", R.drawable.ic_nature_flower_bloom, true),
+            PictureOption("u55_s4_p1_opt7_1", "lagi", "", R.drawable.art_nature_flower, true),
             PictureOption("u55_s4_p1_opt7_2", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u55_s4_p1_opt7_3", "anak laki-laki", "", R.drawable.art_child_boy, false),
             PictureOption("u55_s4_p1_opt7_4", "kantor", "", R.drawable.art_work_office, false)
@@ -245,7 +245,7 @@ val bab55Stage4Part2Exercises = listOf(
             PictureOption("u55_s4_p2_opt7_1", "studi luar negeri", "", R.drawable.ic_tour_passport_abroad, true),
             PictureOption("u55_s4_p2_opt7_2", "peduli", "", R.drawable.art_rel_care, false),
             PictureOption("u55_s4_p2_opt7_3", "nenek", "", R.drawable.art_fam_grandmother, false),
-            PictureOption("u55_s4_p2_opt7_4", "dingin", "", R.drawable.ic_weather_cold, false)
+            PictureOption("u55_s4_p2_opt7_4", "dingin", "", R.drawable.art_weather_cold, false)
         )
     ),
 

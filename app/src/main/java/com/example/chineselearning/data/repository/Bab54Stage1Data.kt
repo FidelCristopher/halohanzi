@@ -20,7 +20,7 @@ val bab54Stage1Part1Exercises = listOf(
             PictureOption("u54_s1_p1_opt1_1", "harus wajib", "", R.drawable.ic_mod_must, true),
             PictureOption("u54_s1_p1_opt1_2", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u54_s1_p1_opt1_3", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u54_s1_p1_opt1_4", "hujan", "", R.drawable.ic_weather_rain, false)
+            PictureOption("u54_s1_p1_opt1_4", "hujan", "", R.drawable.art_weather_rain, false)
         )
     ),
 
@@ -104,7 +104,7 @@ val bab54Stage1Part1Exercises = listOf(
             PictureOption("u54_s1_p1_opt7_1", "seharusnya", "", R.drawable.ic_mod_correct, true),
             PictureOption("u54_s1_p1_opt7_2", "dilarang", "", R.drawable.ic_mod_forbidden, false),
             PictureOption("u54_s1_p1_opt7_3", "anak laki-laki", "", R.drawable.art_child_boy, false),
-            PictureOption("u54_s1_p1_opt7_4", "jam", "", R.drawable.ic_clock_analog, false)
+            PictureOption("u54_s1_p1_opt7_4", "jam", "", R.drawable.art_time_clock, false)
         )
     ),
 
@@ -244,7 +244,7 @@ val bab54Stage1Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u54_s1_p2_opt7_1", "mesti", "", R.drawable.ic_work_clipboard_task, true),
             PictureOption("u54_s1_p2_opt7_2", "murid", "", R.drawable.art_person_murid, false),
-            PictureOption("u54_s1_p2_opt7_3", "kereta", "", R.drawable.ic_trans_train, false),
+            PictureOption("u54_s1_p2_opt7_3", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u54_s1_p2_opt7_4", "nenek", "", R.drawable.art_fam_grandmother, false)
         )
     ),

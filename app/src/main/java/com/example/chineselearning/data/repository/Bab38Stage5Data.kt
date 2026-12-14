@@ -19,7 +19,7 @@ val bab38Stage5Part1Exercises = listOf(
         audioToSpeak = "检票",
         pictureOptions = listOf(
             PictureOption("u38_s5_p1_opt1", "periksa tiket", "", R.drawable.ic_trans_train_station, true),
-            PictureOption("u38_s5_p1_opt2", "kereta", "", R.drawable.ic_trans_train, false),
+            PictureOption("u38_s5_p1_opt2", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u38_s5_p1_opt3", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u38_s5_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
@@ -108,7 +108,7 @@ val bab38Stage5Part1Exercises = listOf(
         correctAnswer = "delay / terlambat",
         audioToSpeak = "晚点",
         pictureOptions = listOf(
-            PictureOption("u38_s5_p1_opt7_1", "delay / terlambat", "", R.drawable.ic_trans_train, true),
+            PictureOption("u38_s5_p1_opt7_1", "delay / terlambat", "", R.drawable.art_trans_train, true),
             PictureOption("u38_s5_p1_opt7_2", "pesawat", "", R.drawable.ic_tour_airplane_fly, false),
             PictureOption("u38_s5_p1_opt7_3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u38_s5_p1_opt7_4", "kakek", "", R.drawable.art_fam_grandfather, false)

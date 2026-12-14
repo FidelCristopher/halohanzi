@@ -19,7 +19,7 @@ val bab49Stage5Part1Exercises = listOf(
         audioToSpeak = "挺",
         pictureOptions = listOf(
             PictureOption("u49_s5_p1_opt1", "cukup", "", R.drawable.ic_weather_really_good, true),
-            PictureOption("u49_s5_p1_opt2", "hujan", "", R.drawable.ic_weather_rain, false),
+            PictureOption("u49_s5_p1_opt2", "hujan", "", R.drawable.art_weather_rain, false),
             PictureOption("u49_s5_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u49_s5_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
@@ -108,7 +108,7 @@ val bab49Stage5Part1Exercises = listOf(
         correctAnswer = "makin",
         audioToSpeak = "更",
         pictureOptions = listOf(
-            PictureOption("u49_s5_p1_opt7_1", "makin", "", R.drawable.ic_weather_cold, true),
+            PictureOption("u49_s5_p1_opt7_1", "makin", "", R.drawable.art_weather_cold, true),
             PictureOption("u49_s5_p1_opt7_2", "matahari", "", R.drawable.ic_sun_noon, false),
             PictureOption("u49_s5_p1_opt3", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u49_s5_p1_opt4", "anak", "", R.drawable.art_child_girl, false)
@@ -260,7 +260,7 @@ val bab49Stage5Part2Exercises = listOf(
         audioToSpeak = "看来",
         pictureOptions = listOf(
             PictureOption("u49_s5_p2_opt7_1", "rupanya", "", R.drawable.ic_weather_good, true),
-            PictureOption("u49_s5_p2_opt7_2", "hujan", "", R.drawable.ic_weather_rain, false),
+            PictureOption("u49_s5_p2_opt7_2", "hujan", "", R.drawable.art_weather_rain, false),
             PictureOption("u49_s5_p2_opt3", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u49_s5_p2_opt4", "anak", "", R.drawable.art_child_girl, false)
         )

@@ -19,7 +19,7 @@ val bab22Stage3Part1Exercises = listOf(
         audioToSpeak = "路",
         pictureOptions = listOf(
             PictureOption("u22_s3_p1_opt1", "jalan", "", R.drawable.ic_pos_front, true),
-            PictureOption("u22_s3_p1_opt2", "mobil", "", R.drawable.ic_trans_car, false),
+            PictureOption("u22_s3_p1_opt2", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u22_s3_p1_opt3", "stasiun", "", R.drawable.ic_place_station, false),
             PictureOption("u22_s3_p1_opt4", "gedung", "", R.drawable.art_work_office, false)
         )
@@ -109,7 +109,7 @@ val bab22Stage3Part1Exercises = listOf(
         audioToSpeak = "大路",
         pictureOptions = listOf(
             PictureOption("u22_s3_p1_opt7_1", "jalan", "", R.drawable.ic_pos_front, true),
-            PictureOption("u22_s3_p1_opt7_2", "mobil", "", R.drawable.ic_trans_car, false),
+            PictureOption("u22_s3_p1_opt7_2", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u22_s3_p1_opt7_3", "gedung", "", R.drawable.art_work_office, false),
             PictureOption("u22_s3_p1_opt7_4", "stasiun", "", R.drawable.ic_place_station, false)
         )
@@ -170,7 +170,7 @@ val bab22Stage3Part2Exercises = listOf(
         audioToSpeak = "路上",
         pictureOptions = listOf(
             PictureOption("u22_s3_p2_opt1", "di jalan", "", R.drawable.ic_pos_front, true),
-            PictureOption("u22_s3_p2_opt2", "mobil", "", R.drawable.ic_trans_car, false),
+            PictureOption("u22_s3_p2_opt2", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u22_s3_p2_opt3", "stasiun", "", R.drawable.ic_place_station, false),
             PictureOption("u22_s3_p2_opt4", "gedung", "", R.drawable.art_work_office, false)
         )
@@ -260,7 +260,7 @@ val bab22Stage3Part2Exercises = listOf(
         audioToSpeak = "路上小心",
         pictureOptions = listOf(
             PictureOption("u22_s3_p2_opt7_1", "di jalan", "", R.drawable.ic_pos_front, true),
-            PictureOption("u22_s3_p2_opt7_2", "mobil", "", R.drawable.ic_trans_car, false),
+            PictureOption("u22_s3_p2_opt7_2", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u22_s3_p2_opt7_3", "stasiun", "", R.drawable.ic_place_station, false),
             PictureOption("u22_s3_p2_opt7_4", "gedung", "", R.drawable.art_work_office, false)
         )

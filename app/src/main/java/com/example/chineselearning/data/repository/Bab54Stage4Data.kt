@@ -103,7 +103,7 @@ val bab54Stage4Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u54_s4_p1_opt7_1", "bagaimana", "", R.drawable.ic_log_question_why, true),
             PictureOption("u54_s4_p1_opt7_2", "pasangan", "", R.drawable.art_rel_couple, false),
-            PictureOption("u54_s4_p1_opt7_3", "hujan", "", R.drawable.ic_weather_rain, false),
+            PictureOption("u54_s4_p1_opt7_3", "hujan", "", R.drawable.art_weather_rain, false),
             PictureOption("u54_s4_p1_opt7_4", "piala", "", R.drawable.ic_trophy_celebration, false)
         )
     ),
@@ -160,7 +160,7 @@ val bab54Stage4Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u54_s4_p2_opt1_1", "demi untuk", "", R.drawable.ic_log_cause_effect, true),
             PictureOption("u54_s4_p2_opt1_2", "tetangga", "", R.drawable.art_rel_neighbor, false),
-            PictureOption("u54_s4_p2_opt1_3", "dingin", "", R.drawable.ic_weather_cold, false),
+            PictureOption("u54_s4_p2_opt1_3", "dingin", "", R.drawable.art_weather_cold, false),
             PictureOption("u54_s4_p2_opt1_4", "jam", "", R.drawable.ic_calendar_clock, false)
         )
     ),

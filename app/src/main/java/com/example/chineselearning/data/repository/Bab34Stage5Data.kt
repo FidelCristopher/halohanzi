@@ -169,7 +169,7 @@ val bab34Stage5Part2Exercises = listOf(
         correctAnswer = "es batu / dingin",
         audioToSpeak = "冰",
         pictureOptions = listOf(
-            PictureOption("u34_s5_p2_opt1", "es batu / dingin", "", R.drawable.ic_weather_cold, true),
+            PictureOption("u34_s5_p2_opt1", "es batu / dingin", "", R.drawable.art_weather_cold, true),
             PictureOption("u34_s5_p2_opt2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u34_s5_p2_opt3", "anak", "", R.drawable.art_child_girl, false),
             PictureOption("u34_s5_p2_opt4", "kakek", "", R.drawable.art_fam_grandfather, false)

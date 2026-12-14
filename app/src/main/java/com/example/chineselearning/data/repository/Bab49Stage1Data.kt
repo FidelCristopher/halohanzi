@@ -108,8 +108,8 @@ val bab49Stage1Part1Exercises = listOf(
         correctAnswer = "bertiup",
         audioToSpeak = "刮",
         pictureOptions = listOf(
-            PictureOption("u49_s1_p1_opt7_1", "bertiup", "", R.drawable.ic_weather_cold, true),
-            PictureOption("u49_s1_p1_opt7_2", "bunga", "", R.drawable.ic_nature_flower_bloom, false),
+            PictureOption("u49_s1_p1_opt7_1", "bertiup", "", R.drawable.art_weather_cold, true),
+            PictureOption("u49_s1_p1_opt7_2", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u49_s1_p1_opt3", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u49_s1_p1_opt4", "anak", "", R.drawable.art_child_girl, false)
         )
@@ -169,7 +169,7 @@ val bab49Stage1Part2Exercises = listOf(
         correctAnswer = "sejuk",
         audioToSpeak = "凉快",
         pictureOptions = listOf(
-            PictureOption("u49_s1_p2_opt1", "sejuk", "", R.drawable.ic_weather_cold, true),
+            PictureOption("u49_s1_p2_opt1", "sejuk", "", R.drawable.art_weather_cold, true),
             PictureOption("u49_s1_p2_opt2", "panas", "", R.drawable.ic_weather_hot, false),
             PictureOption("u49_s1_p2_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u49_s1_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
@@ -259,7 +259,7 @@ val bab49Stage1Part2Exercises = listOf(
         correctAnswer = "musim semi",
         audioToSpeak = "春天",
         pictureOptions = listOf(
-            PictureOption("u49_s1_p2_opt7_1", "musim semi", "", R.drawable.ic_nature_flower_bloom, true),
+            PictureOption("u49_s1_p2_opt7_1", "musim semi", "", R.drawable.art_nature_flower, true),
             PictureOption("u49_s1_p2_opt7_2", "salju", "", R.drawable.ic_weather_snow, false),
             PictureOption("u49_s1_p2_opt3", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u49_s1_p2_opt4", "anak", "", R.drawable.art_child_girl, false)

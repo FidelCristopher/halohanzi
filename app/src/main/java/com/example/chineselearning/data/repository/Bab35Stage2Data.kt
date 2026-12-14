@@ -169,7 +169,7 @@ val bab35Stage2Part2Exercises = listOf(
         correctAnswer = "AC / pendingin",
         audioToSpeak = "空调",
         pictureOptions = listOf(
-            PictureOption("u35_s2_p2_opt1", "AC / pendingin", "", R.drawable.ic_weather_cold, true),
+            PictureOption("u35_s2_p2_opt1", "AC / pendingin", "", R.drawable.art_weather_cold, true),
             PictureOption("u35_s2_p2_opt2", "sofa", "", R.drawable.ic_fam_chair, false),
             PictureOption("u35_s2_p2_opt3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u35_s2_p2_opt4", "anak", "", R.drawable.art_child_boy, false)

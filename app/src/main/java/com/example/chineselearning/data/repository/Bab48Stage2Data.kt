@@ -108,7 +108,7 @@ val bab48Stage2Part1Exercises = listOf(
         correctAnswer = "berbunga",
         audioToSpeak = "开花",
         pictureOptions = listOf(
-            PictureOption("u48_s2_p1_opt7_1", "berbunga", "", R.drawable.ic_nature_flower_bloom, true),
+            PictureOption("u48_s2_p1_opt7_1", "berbunga", "", R.drawable.art_nature_flower, true),
             PictureOption("u48_s2_p1_opt7_2", "kucing", "", R.drawable.ic_pet_cat, false),
             PictureOption("u48_s2_p1_opt3", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u48_s2_p1_opt4", "anak", "", R.drawable.art_child_girl, false)

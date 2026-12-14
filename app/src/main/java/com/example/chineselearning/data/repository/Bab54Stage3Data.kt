@@ -18,7 +18,7 @@ val bab54Stage3Part1Exercises = listOf(
         audioToSpeak = "最好",
         pictureOptions = listOf(
             PictureOption("u54_s3_p1_opt1_1", "sebaiknya", "", R.drawable.ic_gram_superlative_podium, true),
-            PictureOption("u54_s3_p1_opt1_2", "hujan", "", R.drawable.ic_weather_rain, false),
+            PictureOption("u54_s3_p1_opt1_2", "hujan", "", R.drawable.art_weather_rain, false),
             PictureOption("u54_s3_p1_opt1_3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u54_s3_p1_opt1_4", "murid", "", R.drawable.art_person_murid, false)
         )
@@ -161,7 +161,7 @@ val bab54Stage3Part2Exercises = listOf(
             PictureOption("u54_s3_p2_opt1_1", "membutuhkan", "", R.drawable.art_rel_care, true),
             PictureOption("u54_s3_p2_opt1_2", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u54_s3_p2_opt1_3", "salju", "", R.drawable.ic_weather_snow, false),
-            PictureOption("u54_s3_p2_opt1_4", "jam", "", R.drawable.ic_clock_analog, false)
+            PictureOption("u54_s3_p2_opt1_4", "jam", "", R.drawable.art_time_clock, false)
         )
     ),
 

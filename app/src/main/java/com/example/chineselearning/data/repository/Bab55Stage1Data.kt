@@ -18,7 +18,7 @@ val bab55Stage1Part1Exercises = listOf(
         audioToSpeak = "主要",
         pictureOptions = listOf(
             PictureOption("u55_s1_p1_opt1_1", "utama pokok", "", R.drawable.ic_gram_superlative_podium, true),
-            PictureOption("u55_s1_p1_opt1_2", "hujan", "", R.drawable.ic_weather_rain, false),
+            PictureOption("u55_s1_p1_opt1_2", "hujan", "", R.drawable.art_weather_rain, false),
             PictureOption("u55_s1_p1_opt1_3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u55_s1_p1_opt1_4", "dokter", "", R.drawable.art_person_dokter, false)
         )
@@ -161,7 +161,7 @@ val bab55Stage1Part2Exercises = listOf(
             PictureOption("u55_s1_p2_opt1_1", "lurus terus", "", R.drawable.ic_dir_go_there, true),
             PictureOption("u55_s1_p2_opt1_2", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u55_s1_p2_opt1_3", "kakek", "", R.drawable.art_fam_grandfather, false),
-            PictureOption("u55_s1_p2_opt1_4", "dingin", "", R.drawable.ic_weather_cold, false)
+            PictureOption("u55_s1_p2_opt1_4", "dingin", "", R.drawable.art_weather_cold, false)
         )
     ),
 
@@ -244,7 +244,7 @@ val bab55Stage1Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u55_s1_p2_opt7_1", "sambil", "", R.drawable.ic_action_in_progress, true),
             PictureOption("u55_s1_p2_opt7_2", "murid", "", R.drawable.art_person_murid, false),
-            PictureOption("u55_s1_p2_opt7_3", "kereta", "", R.drawable.ic_trans_train, false),
+            PictureOption("u55_s1_p2_opt7_3", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u55_s1_p2_opt7_4", "nenek", "", R.drawable.art_fam_grandmother, false)
         )
     ),

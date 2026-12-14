@@ -262,7 +262,7 @@ val bab14Stage4Part2Exercises = listOf(
             PictureOption("u14_s4_p2_opt7_1", "cantik", "", R.drawable.ic_hobby_pretty, true),
             PictureOption("u14_s4_p2_opt7_2", "jelek", "", R.drawable.ic_mod_wrong, false),
             PictureOption("u14_s4_p2_opt7_3", "makanan", "", R.drawable.ic_food_rice, false),
-            PictureOption("u14_s4_p2_opt7_4", "mobil", "", R.drawable.ic_trans_car, false)
+            PictureOption("u14_s4_p2_opt7_4", "mobil", "", R.drawable.art_trans_car, false)
         )
     ),
 

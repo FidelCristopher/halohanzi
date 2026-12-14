@@ -20,7 +20,7 @@ val bab14Stage6Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u14_s6_p1_opt1", "film", "", R.drawable.ic_hobby_movie, true),
             PictureOption("u14_s6_p1_opt2", "buku", "", R.drawable.art_edu_book_chinese, false),
-            PictureOption("u14_s6_p1_opt3", "mobil", "", R.drawable.ic_trans_car, false),
+            PictureOption("u14_s6_p1_opt3", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u14_s6_p1_opt4", "teh", "", R.drawable.ic_food_tea, false)
         )
     ),
@@ -262,7 +262,7 @@ val bab14Stage6Part2Exercises = listOf(
             PictureOption("u14_s6_p2_opt7_1", "cantik", "", R.drawable.ic_hobby_pretty, true),
             PictureOption("u14_s6_p2_opt7_2", "buruk", "", R.drawable.ic_mod_wrong, false),
             PictureOption("u14_s6_p2_opt7_3", "makanan", "", R.drawable.ic_food_rice, false),
-            PictureOption("u14_s6_p2_opt7_4", "mobil", "", R.drawable.ic_trans_car, false)
+            PictureOption("u14_s6_p2_opt7_4", "mobil", "", R.drawable.art_trans_car, false)
         )
     ),
 

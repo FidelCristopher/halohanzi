@@ -170,7 +170,7 @@ val bab53Stage2Part2Exercises = listOf(
         audioToSpeak = "只是",
         pictureOptions = listOf(
             PictureOption("u53_s2_p2_opt1", "hanya saja", "", R.drawable.art_rel_neighbor, true),
-            PictureOption("u53_s2_p2_opt2", "jam", "", R.drawable.ic_clock_analog, false),
+            PictureOption("u53_s2_p2_opt2", "jam", "", R.drawable.art_time_clock, false),
             PictureOption("u53_s2_p2_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u53_s2_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
@@ -260,7 +260,7 @@ val bab53Stage2Part2Exercises = listOf(
         audioToSpeak = "只",
         pictureOptions = listOf(
             PictureOption("u53_s2_p2_opt7_1", "cuma", "", R.drawable.art_edu_notebook, true),
-            PictureOption("u53_s2_p2_opt7_2", "bunga", "", R.drawable.ic_nature_flower_bloom, false),
+            PictureOption("u53_s2_p2_opt7_2", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u53_s2_p2_opt3", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u53_s2_p2_opt4", "anak", "", R.drawable.art_child_girl, false)
         )

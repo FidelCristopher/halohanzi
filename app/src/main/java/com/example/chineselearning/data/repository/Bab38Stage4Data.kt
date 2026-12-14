@@ -20,7 +20,7 @@ val bab38Stage4Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u38_s4_p1_opt1", "praktis", "", R.drawable.art_fam_home, true),
             PictureOption("u38_s4_p1_opt2", "stasiun", "", R.drawable.ic_trans_train_station, false),
-            PictureOption("u38_s4_p1_opt3", "mobil", "", R.drawable.ic_trans_car, false),
+            PictureOption("u38_s4_p1_opt3", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u38_s4_p1_opt4", "dokter", "", R.drawable.art_person_dokter, false)
         )
     ),
@@ -108,7 +108,7 @@ val bab38Stage4Part1Exercises = listOf(
         correctAnswer = "unit kendaraan",
         audioToSpeak = "辆",
         pictureOptions = listOf(
-            PictureOption("u38_s4_p1_opt7_1", "unit kendaraan", "", R.drawable.ic_trans_car, true),
+            PictureOption("u38_s4_p1_opt7_1", "unit kendaraan", "", R.drawable.art_trans_car, true),
             PictureOption("u38_s4_p1_opt7_2", "bus", "", R.drawable.ic_trans_bus, false),
             PictureOption("u38_s4_p1_opt7_3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u38_s4_p1_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
@@ -170,7 +170,7 @@ val bab38Stage4Part2Exercises = listOf(
         audioToSpeak = "司机",
         pictureOptions = listOf(
             PictureOption("u38_s4_p2_opt1", "supir", "", R.drawable.art_person_guru, true),
-            PictureOption("u38_s4_p2_opt2", "mobil", "", R.drawable.ic_trans_car, false),
+            PictureOption("u38_s4_p2_opt2", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u38_s4_p2_opt3", "stasiun", "", R.drawable.ic_trans_train_station, false),
             PictureOption("u38_s4_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
@@ -260,7 +260,7 @@ val bab38Stage4Part2Exercises = listOf(
         audioToSpeak = "红绿灯",
         pictureOptions = listOf(
             PictureOption("u38_s4_p2_opt7_1", "lampu lalu lintas", "", R.drawable.ic_pos_arrive, true),
-            PictureOption("u38_s4_p2_opt7_2", "mobil", "", R.drawable.ic_trans_car, false),
+            PictureOption("u38_s4_p2_opt7_2", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u38_s4_p2_opt7_3", "anak", "", R.drawable.art_child_girl, false),
             PictureOption("u38_s4_p2_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
         )

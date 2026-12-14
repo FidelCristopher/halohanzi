@@ -260,7 +260,7 @@ val bab52Stage3Part2Exercises = listOf(
         audioToSpeak = "有用",
         pictureOptions = listOf(
             PictureOption("u52_s3_p2_opt7_1", "berguna", "", R.drawable.ic_story_book_open, true),
-            PictureOption("u52_s3_p2_opt7_2", "bunga", "", R.drawable.ic_nature_flower_bloom, false),
+            PictureOption("u52_s3_p2_opt7_2", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u52_s3_p2_opt3", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u52_s3_p2_opt4", "anak", "", R.drawable.art_child_girl, false)
         )

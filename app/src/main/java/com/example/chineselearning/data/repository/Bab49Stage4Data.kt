@@ -19,7 +19,7 @@ val bab49Stage4Part1Exercises = listOf(
         audioToSpeak = "差不多",
         pictureOptions = listOf(
             PictureOption("u49_s4_p1_opt1", "hampir sama", "", R.drawable.art_child_boy, true),
-            PictureOption("u49_s4_p1_opt2", "dingin", "", R.drawable.ic_weather_cold, false),
+            PictureOption("u49_s4_p1_opt2", "dingin", "", R.drawable.art_weather_cold, false),
             PictureOption("u49_s4_p1_opt3", "anak", "", R.drawable.art_child_girl, false),
             PictureOption("u49_s4_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
@@ -259,7 +259,7 @@ val bab49Stage4Part2Exercises = listOf(
         correctAnswer = "amat sangat",
         audioToSpeak = "极",
         pictureOptions = listOf(
-            PictureOption("u49_s4_p2_opt7_1", "amat sangat", "", R.drawable.ic_weather_cold, true),
+            PictureOption("u49_s4_p2_opt7_1", "amat sangat", "", R.drawable.art_weather_cold, true),
             PictureOption("u49_s4_p2_opt7_2", "cerah", "", R.drawable.ic_weather_sunny_clear, false),
             PictureOption("u49_s4_p2_opt3", "nenek", "", R.drawable.art_fam_grandmother, false),
             PictureOption("u49_s4_p2_opt4", "anak", "", R.drawable.art_child_girl, false)

@@ -18,9 +18,9 @@ val bab10Stage1Part1Exercises = listOf(
         correctAnswer = "mobil / kendaraan",
         audioToSpeak = "车",
         pictureOptions = listOf(
-            PictureOption("u10_s1_p1_opt1", "mobil / kendaraan", "", R.drawable.ic_trans_car, true),
+            PictureOption("u10_s1_p1_opt1", "mobil / kendaraan", "", R.drawable.art_trans_car, true),
             PictureOption("u10_s1_p1_opt2", "buku", "", R.drawable.art_edu_book_chinese, false),
-            PictureOption("u10_s1_p1_opt3", "jam", "", R.drawable.ic_clock_analog, false),
+            PictureOption("u10_s1_p1_opt3", "jam", "", R.drawable.art_time_clock, false),
             PictureOption("u10_s1_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),
@@ -171,8 +171,8 @@ val bab10Stage1Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u10_s1_p2_opt1", "taksi", "", R.drawable.ic_trans_taxi, true),
             PictureOption("u10_s1_p2_opt2", "pesawat", "", R.drawable.ic_trans_airplane, false),
-            PictureOption("u10_s1_p2_opt3", "kereta", "", R.drawable.ic_trans_train, false),
-            PictureOption("u10_s1_p2_opt4", "mobil", "", R.drawable.ic_trans_car, false)
+            PictureOption("u10_s1_p2_opt3", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u10_s1_p2_opt4", "mobil", "", R.drawable.art_trans_car, false)
         )
     ),
 
