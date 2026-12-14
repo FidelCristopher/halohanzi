@@ -264,7 +264,13 @@ fun HomeScreen(
                                         }
                                     },
                                     onClick = {
-                                        onHskLevelChange(level)
+                                        if (level != selectedHskLevel) {
+                                            onHskLevelChange(level)
+                                            activePopupNodeId = null
+                                            coroutineScope.launch {
+                                                lazyListState.scrollToItem(0)
+                                            }
+                                        }
                                         showHskMenu = false
                                     }
                                 )
@@ -308,7 +314,13 @@ fun HomeScreen(
                     )
                     Spacer(modifier = Modifier.height(20.dp))
                     Button(
-                        onClick = { onHskLevelChange(1) },
+                        onClick = {
+                            onHskLevelChange(1)
+                            activePopupNodeId = null
+                            coroutineScope.launch {
+                                lazyListState.scrollToItem(0)
+                            }
+                        },
                         shape = RoundedCornerShape(20.dp),
                         colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF00C48C))
                     ) {
@@ -495,7 +507,7 @@ fun HomeScreen(
                         currXOffset = currXOffset,
                         nextXOffset = nextXOffset,
                         lineColor = if (node.iconType == NodeIconType.REST_AREA) Color(0xFF81D4FA) else connectorColor,
-                        hasNextNode = (nodeIdx < chapterUnit.nodes.lastIndex || unitIdx < allUnits.lastIndex),
+                        hasNextNode = (nodeIdx < chapterUnit.nodes.lastIndex || unitIdx < currentUnits.lastIndex),
                         isPopupActive = (activePopupNodeId == node.id),
                         progressCount = progressCount,
                         onClick = {
