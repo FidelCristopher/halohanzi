@@ -261,7 +261,7 @@ val bab8Stage4Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u8_s4_p2_opt7_1", "helai (baju)", "", R.drawable.ic_shop_piece_clothes, true),
             PictureOption("u8_s4_p2_opt7_2", "buah (benda)", "", R.drawable.ic_shop_goods, false),
-            PictureOption("u8_s4_p2_opt7_3", "cangkir", "", R.drawable.ic_food_cup, false),
+            PictureOption("u8_s4_p2_opt7_3", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u8_s4_p2_opt7_4", "buku", "", R.drawable.art_edu_book_chinese, false)
         )
     ),

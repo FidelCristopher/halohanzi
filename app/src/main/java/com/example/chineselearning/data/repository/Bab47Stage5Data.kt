@@ -19,7 +19,7 @@ val bab47Stage5Part1Exercises = listOf(
         audioToSpeak = "认真",
         pictureOptions = listOf(
             PictureOption("u47_s5_p1_opt1", "tekun", "", R.drawable.ic_edu_study, true),
-            PictureOption("u47_s5_p1_opt2", "tiket", "", R.drawable.ic_tour_flight_ticket, false),
+            PictureOption("u47_s5_p1_opt2", "tiket", "", R.drawable.art_tour_flight_ticket, false),
             PictureOption("u47_s5_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u47_s5_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
@@ -170,7 +170,7 @@ val bab47Stage5Part2Exercises = listOf(
         audioToSpeak = "好久",
         pictureOptions = listOf(
             PictureOption("u47_s5_p2_opt1", "sudah lama", "", R.drawable.art_rel_couple, true),
-            PictureOption("u47_s5_p2_opt2", "tiket", "", R.drawable.ic_tour_flight_ticket, false),
+            PictureOption("u47_s5_p2_opt2", "tiket", "", R.drawable.art_tour_flight_ticket, false),
             PictureOption("u47_s5_p2_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u47_s5_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
@@ -260,7 +260,7 @@ val bab47Stage5Part2Exercises = listOf(
         audioToSpeak = "常见",
         pictureOptions = listOf(
             PictureOption("u47_s5_p2_opt7_1", "sering dijumpai", "", R.drawable.ic_hobby_painting, true),
-            PictureOption("u47_s5_p2_opt7_2", "piala", "", R.drawable.ic_trophy_celebration, false),
+            PictureOption("u47_s5_p2_opt7_2", "piala", "", R.drawable.art_trophy_celebration, false),
             PictureOption("u47_s5_p2_opt3", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u47_s5_p2_opt4", "anak", "", R.drawable.art_child_girl, false)
         )

@@ -20,7 +20,7 @@ val bab39Stage1Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u39_s1_p1_opt1", "hotel", "", R.drawable.ic_tour_hotel, true),
             PictureOption("u39_s1_p1_opt2", "paspor", "", R.drawable.ic_tour_passport_abroad, false),
-            PictureOption("u39_s1_p1_opt3", "koper", "", R.drawable.ic_cloth_bag, false),
+            PictureOption("u39_s1_p1_opt3", "koper", "", R.drawable.art_cloth_bag, false),
             PictureOption("u39_s1_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),

@@ -109,7 +109,7 @@ val bab33Stage3Part1Exercises = listOf(
         audioToSpeak = "双",
         pictureOptions = listOf(
             PictureOption("u33_s3_p1_opt7_1", "pasang", "", R.drawable.art_cloth_shoes, true),
-            PictureOption("u33_s3_p1_opt7_2", "tas", "", R.drawable.ic_cloth_bag, false),
+            PictureOption("u33_s3_p1_opt7_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u33_s3_p1_opt7_3", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u33_s3_p1_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
         )

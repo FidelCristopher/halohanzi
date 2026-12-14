@@ -260,7 +260,7 @@ val bab47Stage1Part2Exercises = listOf(
         audioToSpeak = "表演",
         pictureOptions = listOf(
             PictureOption("u47_s1_p2_opt7_1", "atraksi pentas", "", R.drawable.ic_digi_music_sing, true),
-            PictureOption("u47_s1_p2_opt7_2", "piala", "", R.drawable.ic_trophy_celebration, false),
+            PictureOption("u47_s1_p2_opt7_2", "piala", "", R.drawable.art_trophy_celebration, false),
             PictureOption("u47_s1_p2_opt3", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u47_s1_p2_opt4", "anak", "", R.drawable.art_child_girl, false)
         )

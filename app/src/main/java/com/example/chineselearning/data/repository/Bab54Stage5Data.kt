@@ -242,7 +242,7 @@ val bab54Stage5Part2Exercises = listOf(
         correctAnswer = "ke atas",
         audioToSpeak = "以上",
         pictureOptions = listOf(
-            PictureOption("u54_s5_p2_opt7_1", "ke atas", "", R.drawable.ic_trophy_celebration, true),
+            PictureOption("u54_s5_p2_opt7_1", "ke atas", "", R.drawable.art_trophy_celebration, true),
             PictureOption("u54_s5_p2_opt7_2", "peduli", "", R.drawable.art_rel_care, false),
             PictureOption("u54_s5_p2_opt7_3", "anak laki-laki", "", R.drawable.art_child_boy, false),
             PictureOption("u54_s5_p2_opt7_4", "hujan", "", R.drawable.art_weather_rain, false)

@@ -19,7 +19,7 @@ val bab46Stage4Part1Exercises = listOf(
         audioToSpeak = "参加",
         pictureOptions = listOf(
             PictureOption("u46_s4_p1_opt1", "mengikuti", "", R.drawable.ic_sport_running, true),
-            PictureOption("u46_s4_p1_opt2", "piala", "", R.drawable.ic_trophy_celebration, false),
+            PictureOption("u46_s4_p1_opt2", "piala", "", R.drawable.art_trophy_celebration, false),
             PictureOption("u46_s4_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u46_s4_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
@@ -169,7 +169,7 @@ val bab46Stage4Part2Exercises = listOf(
         correctAnswer = "peluang",
         audioToSpeak = "机会",
         pictureOptions = listOf(
-            PictureOption("u46_s4_p2_opt1", "peluang", "", R.drawable.ic_trophy_celebration, true),
+            PictureOption("u46_s4_p2_opt1", "peluang", "", R.drawable.art_trophy_celebration, true),
             PictureOption("u46_s4_p2_opt2", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u46_s4_p2_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u46_s4_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
@@ -260,7 +260,7 @@ val bab46Stage4Part2Exercises = listOf(
         audioToSpeak = "加",
         pictureOptions = listOf(
             PictureOption("u46_s4_p2_opt7_1", "menambah", "", R.drawable.ic_sport_fitness, true),
-            PictureOption("u46_s4_p2_opt7_2", "piala", "", R.drawable.ic_trophy_celebration, false),
+            PictureOption("u46_s4_p2_opt7_2", "piala", "", R.drawable.art_trophy_celebration, false),
             PictureOption("u46_s4_p2_opt3", "anak", "", R.drawable.art_child_girl, false),
             PictureOption("u46_s4_p2_opt4", "kakek", "", R.drawable.art_fam_grandfather, false)
         )

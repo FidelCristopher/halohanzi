@@ -18,7 +18,7 @@ val bab46Stage5Part1Exercises = listOf(
         correctAnswer = "meraih",
         audioToSpeak = "得到",
         pictureOptions = listOf(
-            PictureOption("u46_s5_p1_opt1", "meraih", "", R.drawable.ic_trophy_celebration, true),
+            PictureOption("u46_s5_p1_opt1", "meraih", "", R.drawable.art_trophy_celebration, true),
             PictureOption("u46_s5_p1_opt2", "lari", "", R.drawable.ic_sport_running, false),
             PictureOption("u46_s5_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u46_s5_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
@@ -108,7 +108,7 @@ val bab46Stage5Part1Exercises = listOf(
         correctAnswer = "memperoleh",
         audioToSpeak = "得",
         pictureOptions = listOf(
-            PictureOption("u46_s5_p1_opt7_1", "memperoleh", "", R.drawable.ic_trophy_celebration, true),
+            PictureOption("u46_s5_p1_opt7_1", "memperoleh", "", R.drawable.art_trophy_celebration, true),
             PictureOption("u46_s5_p1_opt7_2", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u46_s5_p1_opt3", "anak", "", R.drawable.art_child_girl, false),
             PictureOption("u46_s5_p1_opt4", "kakek", "", R.drawable.art_fam_grandfather, false)
@@ -169,7 +169,7 @@ val bab46Stage5Part2Exercises = listOf(
         correctAnswer = "terkenal",
         audioToSpeak = "有名",
         pictureOptions = listOf(
-            PictureOption("u46_s5_p2_opt1", "terkenal", "", R.drawable.ic_trophy_celebration, true),
+            PictureOption("u46_s5_p2_opt1", "terkenal", "", R.drawable.art_trophy_celebration, true),
             PictureOption("u46_s5_p2_opt2", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u46_s5_p2_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u46_s5_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
@@ -260,7 +260,7 @@ val bab46Stage5Part2Exercises = listOf(
         audioToSpeak = "马",
         pictureOptions = listOf(
             PictureOption("u46_s5_p2_opt7_1", "kuda", "", R.drawable.art_child_boy, true),
-            PictureOption("u46_s5_p2_opt7_2", "piala", "", R.drawable.ic_trophy_celebration, false),
+            PictureOption("u46_s5_p2_opt7_2", "piala", "", R.drawable.art_trophy_celebration, false),
             PictureOption("u46_s5_p2_opt3", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u46_s5_p2_opt4", "anak", "", R.drawable.art_child_girl, false)
         )

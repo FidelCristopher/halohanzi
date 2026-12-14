@@ -109,7 +109,7 @@ val bab53Stage5Part1Exercises = listOf(
         audioToSpeak = "以为",
         pictureOptions = listOf(
             PictureOption("u53_s5_p1_opt7_1", "mengira", "", R.drawable.art_body_face, true),
-            PictureOption("u53_s5_p1_opt7_2", "piala", "", R.drawable.ic_trophy_celebration, false),
+            PictureOption("u53_s5_p1_opt7_2", "piala", "", R.drawable.art_trophy_celebration, false),
             PictureOption("u53_s5_p1_opt3", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u53_s5_p1_opt4", "anak", "", R.drawable.art_child_girl, false)
         )
@@ -259,7 +259,7 @@ val bab53Stage5Part2Exercises = listOf(
         correctAnswer = "lainnya",
         audioToSpeak = "其他",
         pictureOptions = listOf(
-            PictureOption("u53_s5_p2_opt7_1", "lainnya", "", R.drawable.ic_tour_flight_ticket, true),
+            PictureOption("u53_s5_p2_opt7_1", "lainnya", "", R.drawable.art_tour_flight_ticket, true),
             PictureOption("u53_s5_p2_opt7_2", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u53_s5_p2_opt3", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u53_s5_p2_opt4", "anak", "", R.drawable.art_child_girl, false)

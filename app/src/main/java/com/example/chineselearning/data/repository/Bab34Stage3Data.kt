@@ -169,7 +169,7 @@ val bab34Stage3Part2Exercises = listOf(
         correctAnswer = "sendok",
         audioToSpeak = "勺子",
         pictureOptions = listOf(
-            PictureOption("u34_s3_p2_opt1", "sendok", "", R.drawable.ic_food_cup, true),
+            PictureOption("u34_s3_p2_opt1", "sendok", "", R.drawable.art_food_cup, true),
             PictureOption("u34_s3_p2_opt2", "piring", "", R.drawable.ic_food_baozi, false),
             PictureOption("u34_s3_p2_opt3", "anak", "", R.drawable.art_child_girl, false),
             PictureOption("u34_s3_p2_opt4", "dokter", "", R.drawable.art_person_dokter, false)
@@ -260,7 +260,7 @@ val bab34Stage3Part2Exercises = listOf(
         audioToSpeak = "盘子",
         pictureOptions = listOf(
             PictureOption("u34_s3_p2_opt7_1", "piring", "", R.drawable.ic_food_baozi, true),
-            PictureOption("u34_s3_p2_opt7_2", "cangkir", "", R.drawable.ic_food_cup, false),
+            PictureOption("u34_s3_p2_opt7_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u34_s3_p2_opt7_3", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u34_s3_p2_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
         )

@@ -102,7 +102,7 @@ val bab54Stage2Part1Exercises = listOf(
         audioToSpeak = "大概",
         pictureOptions = listOf(
             PictureOption("u54_s2_p1_opt7_1", "kira-kira", "", R.drawable.ic_gram_compare_scale, true),
-            PictureOption("u54_s2_p1_opt7_2", "piala", "", R.drawable.ic_trophy_celebration, false),
+            PictureOption("u54_s2_p1_opt7_2", "piala", "", R.drawable.art_trophy_celebration, false),
             PictureOption("u54_s2_p1_opt7_3", "tetangga", "", R.drawable.art_rel_neighbor, false),
             PictureOption("u54_s2_p1_opt7_4", "hujan", "", R.drawable.ic_weather_raining, false)
         )

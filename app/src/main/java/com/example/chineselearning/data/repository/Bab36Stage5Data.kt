@@ -259,7 +259,7 @@ val bab36Stage5Part2Exercises = listOf(
         correctAnswer = "hilang / membuang",
         audioToSpeak = "丢",
         pictureOptions = listOf(
-            PictureOption("u36_s5_p2_opt7_1", "hilang / membuang", "", R.drawable.ic_cloth_bag, true),
+            PictureOption("u36_s5_p2_opt7_1", "hilang / membuang", "", R.drawable.art_cloth_bag, true),
             PictureOption("u36_s5_p2_opt7_2", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u36_s5_p2_opt7_3", "anak", "", R.drawable.art_child_girl, false),
             PictureOption("u36_s5_p2_opt7_4", "rumah", "", R.drawable.art_fam_home, false)

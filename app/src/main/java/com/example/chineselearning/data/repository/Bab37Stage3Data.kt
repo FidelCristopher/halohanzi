@@ -19,7 +19,7 @@ val bab37Stage3Part1Exercises = listOf(
         audioToSpeak = "东北",
         pictureOptions = listOf(
             PictureOption("u37_s3_p1_opt1", "timur laut", "", R.drawable.ic_pos_right, true),
-            PictureOption("u37_s3_p1_opt2", "tenggara", "", R.drawable.ic_pos_down, false),
+            PictureOption("u37_s3_p1_opt2", "tenggara", "", R.drawable.art_pos_down, false),
             PictureOption("u37_s3_p1_opt3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u37_s3_p1_opt4", "kakek", "", R.drawable.art_fam_grandfather, false)
         )
@@ -108,7 +108,7 @@ val bab37Stage3Part1Exercises = listOf(
         correctAnswer = "tenggara",
         audioToSpeak = "东南",
         pictureOptions = listOf(
-            PictureOption("u37_s3_p1_opt7_1", "tenggara", "", R.drawable.ic_pos_down, true),
+            PictureOption("u37_s3_p1_opt7_1", "tenggara", "", R.drawable.art_pos_down, true),
             PictureOption("u37_s3_p1_opt7_2", "timur laut", "", R.drawable.ic_pos_right, false),
             PictureOption("u37_s3_p1_opt7_3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u37_s3_p1_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
@@ -170,7 +170,7 @@ val bab37Stage3Part2Exercises = listOf(
         audioToSpeak = "西北",
         pictureOptions = listOf(
             PictureOption("u37_s3_p2_opt1", "barat laut", "", R.drawable.ic_pos_left, true),
-            PictureOption("u37_s3_p2_opt2", "barat daya", "", R.drawable.ic_pos_down, false),
+            PictureOption("u37_s3_p2_opt2", "barat daya", "", R.drawable.art_pos_down, false),
             PictureOption("u37_s3_p2_opt3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u37_s3_p2_opt4", "guru", "", R.drawable.art_person_guru, false)
         )
@@ -259,7 +259,7 @@ val bab37Stage3Part2Exercises = listOf(
         correctAnswer = "barat daya",
         audioToSpeak = "西南",
         pictureOptions = listOf(
-            PictureOption("u37_s3_p2_opt7_1", "barat daya", "", R.drawable.ic_pos_down, true),
+            PictureOption("u37_s3_p2_opt7_1", "barat daya", "", R.drawable.art_pos_down, true),
             PictureOption("u37_s3_p2_opt7_2", "barat laut", "", R.drawable.ic_pos_left, false),
             PictureOption("u37_s3_p2_opt7_3", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u37_s3_p2_opt7_4", "anak", "", R.drawable.art_child_girl, false)

@@ -19,7 +19,7 @@ val bab46Stage3Part1Exercises = listOf(
         audioToSpeak = "体育馆",
         pictureOptions = listOf(
             PictureOption("u46_s3_p1_opt1", "gedung olahraga", "", R.drawable.art_work_office, true),
-            PictureOption("u46_s3_p1_opt2", "piala", "", R.drawable.ic_trophy_celebration, false),
+            PictureOption("u46_s3_p1_opt2", "piala", "", R.drawable.art_trophy_celebration, false),
             PictureOption("u46_s3_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u46_s3_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
@@ -170,7 +170,7 @@ val bab46Stage3Part2Exercises = listOf(
         audioToSpeak = "爬",
         pictureOptions = listOf(
             PictureOption("u46_s3_p2_opt1", "mendaki", "", R.drawable.ic_sport_fitness, true),
-            PictureOption("u46_s3_p2_opt2", "piala", "", R.drawable.ic_trophy_celebration, false),
+            PictureOption("u46_s3_p2_opt2", "piala", "", R.drawable.art_trophy_celebration, false),
             PictureOption("u46_s3_p2_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u46_s3_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
@@ -259,7 +259,7 @@ val bab46Stage3Part2Exercises = listOf(
         correctAnswer = "meraih skor",
         audioToSpeak = "得分",
         pictureOptions = listOf(
-            PictureOption("u46_s3_p2_opt7_1", "meraih skor", "", R.drawable.ic_trophy_celebration, true),
+            PictureOption("u46_s3_p2_opt7_1", "meraih skor", "", R.drawable.art_trophy_celebration, true),
             PictureOption("u46_s3_p2_opt7_2", "bola", "", R.drawable.ic_sport_soccer, false),
             PictureOption("u46_s3_p2_opt3", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u46_s3_p2_opt4", "anak", "", R.drawable.art_child_girl, false)

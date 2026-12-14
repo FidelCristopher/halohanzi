@@ -20,7 +20,7 @@ val bab33Stage1Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u33_s1_p1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, true),
             PictureOption("u33_s1_p1_opt2", "celana", "", R.drawable.ic_cloth_pants, false),
-            PictureOption("u33_s1_p1_opt3", "tas", "", R.drawable.ic_cloth_bag, false),
+            PictureOption("u33_s1_p1_opt3", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u33_s1_p1_opt4", "kakek", "", R.drawable.art_fam_grandfather, false)
         )
     ),

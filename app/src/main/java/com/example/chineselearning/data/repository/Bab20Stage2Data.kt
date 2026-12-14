@@ -170,8 +170,8 @@ val bab20Stage2Part2Exercises = listOf(
         audioToSpeak = "旁边",
         pictureOptions = listOf(
             PictureOption("u20_s2_p2_opt1", "di samping", "", R.drawable.ic_pos_left, true),
-            PictureOption("u20_s2_p2_opt2", "di atas", "", R.drawable.ic_pos_up, false),
-            PictureOption("u20_s2_p2_opt3", "di bawah", "", R.drawable.ic_pos_down, false),
+            PictureOption("u20_s2_p2_opt2", "di atas", "", R.drawable.art_pos_up, false),
+            PictureOption("u20_s2_p2_opt3", "di bawah", "", R.drawable.art_pos_down, false),
             PictureOption("u20_s2_p2_opt4", "di dalam", "", R.drawable.ic_pos_in, false)
         )
     ),
@@ -261,8 +261,8 @@ val bab20Stage2Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u20_s2_p2_opt7_1", "sisi / arah", "", R.drawable.ic_pos_right, true),
             PictureOption("u20_s2_p2_opt7_2", "di dalam", "", R.drawable.ic_pos_in, false),
-            PictureOption("u20_s2_p2_opt7_3", "di atas", "", R.drawable.ic_pos_up, false),
-            PictureOption("u20_s2_p2_opt7_4", "di bawah", "", R.drawable.ic_pos_down, false)
+            PictureOption("u20_s2_p2_opt7_3", "di atas", "", R.drawable.art_pos_up, false),
+            PictureOption("u20_s2_p2_opt7_4", "di bawah", "", R.drawable.art_pos_down, false)
         )
     ),
 

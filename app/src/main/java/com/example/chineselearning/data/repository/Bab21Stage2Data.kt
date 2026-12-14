@@ -20,8 +20,8 @@ val bab21Stage2Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u21_s2_p1_opt1", "keluar ke sini", "", R.drawable.ic_dir_exit, true),
             PictureOption("u21_s2_p1_opt2", "masuk ke sini", "", R.drawable.ic_dir_enter, false),
-            PictureOption("u21_s2_p1_opt3", "naik ke atas", "", R.drawable.ic_pos_up, false),
-            PictureOption("u21_s2_p1_opt4", "turun ke bawah", "", R.drawable.ic_pos_down, false)
+            PictureOption("u21_s2_p1_opt3", "naik ke atas", "", R.drawable.art_pos_up, false),
+            PictureOption("u21_s2_p1_opt4", "turun ke bawah", "", R.drawable.art_pos_down, false)
         )
     ),
 
@@ -261,8 +261,8 @@ val bab21Stage2Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u21_s2_p2_opt7_1", "keluar rumah", "", R.drawable.ic_dir_exit, true),
             PictureOption("u21_s2_p2_opt7_2", "masuk rumah", "", R.drawable.ic_dir_enter, false),
-            PictureOption("u21_s2_p2_opt7_3", "naik ke atas", "", R.drawable.ic_pos_up, false),
-            PictureOption("u21_s2_p2_opt7_4", "turun ke bawah", "", R.drawable.ic_pos_down, false)
+            PictureOption("u21_s2_p2_opt7_3", "naik ke atas", "", R.drawable.art_pos_up, false),
+            PictureOption("u21_s2_p2_opt7_4", "turun ke bawah", "", R.drawable.art_pos_down, false)
         )
     ),
 

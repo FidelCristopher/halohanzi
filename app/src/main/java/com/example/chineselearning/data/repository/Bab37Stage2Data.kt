@@ -18,8 +18,8 @@ val bab37Stage2Part1Exercises = listOf(
         correctAnswer = "selatan",
         audioToSpeak = "南",
         pictureOptions = listOf(
-            PictureOption("u37_s2_p1_opt1", "selatan", "", R.drawable.ic_pos_down, true),
-            PictureOption("u37_s2_p1_opt2", "utara", "", R.drawable.ic_pos_up, false),
+            PictureOption("u37_s2_p1_opt1", "selatan", "", R.drawable.art_pos_down, true),
+            PictureOption("u37_s2_p1_opt2", "utara", "", R.drawable.art_pos_up, false),
             PictureOption("u37_s2_p1_opt3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u37_s2_p1_opt4", "kakek", "", R.drawable.art_fam_grandfather, false)
         )
@@ -108,8 +108,8 @@ val bab37Stage2Part1Exercises = listOf(
         correctAnswer = "daerah selatan",
         audioToSpeak = "南方",
         pictureOptions = listOf(
-            PictureOption("u37_s2_p1_opt7_1", "daerah selatan", "", R.drawable.ic_pos_down, true),
-            PictureOption("u37_s2_p1_opt7_2", "utara", "", R.drawable.ic_pos_up, false),
+            PictureOption("u37_s2_p1_opt7_1", "daerah selatan", "", R.drawable.art_pos_down, true),
+            PictureOption("u37_s2_p1_opt7_2", "utara", "", R.drawable.art_pos_up, false),
             PictureOption("u37_s2_p1_opt7_3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u37_s2_p1_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
         )
@@ -169,8 +169,8 @@ val bab37Stage2Part2Exercises = listOf(
         correctAnswer = "utara",
         audioToSpeak = "北",
         pictureOptions = listOf(
-            PictureOption("u37_s2_p2_opt1", "utara", "", R.drawable.ic_pos_up, true),
-            PictureOption("u37_s2_p2_opt2", "selatan", "", R.drawable.ic_pos_down, false),
+            PictureOption("u37_s2_p2_opt1", "utara", "", R.drawable.art_pos_up, true),
+            PictureOption("u37_s2_p2_opt2", "selatan", "", R.drawable.art_pos_down, false),
             PictureOption("u37_s2_p2_opt3", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u37_s2_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
@@ -259,8 +259,8 @@ val bab37Stage2Part2Exercises = listOf(
         correctAnswer = "daerah utara",
         audioToSpeak = "北方",
         pictureOptions = listOf(
-            PictureOption("u37_s2_p2_opt7_1", "daerah utara", "", R.drawable.ic_pos_up, true),
-            PictureOption("u37_s2_p2_opt7_2", "selatan", "", R.drawable.ic_pos_down, false),
+            PictureOption("u37_s2_p2_opt7_1", "daerah utara", "", R.drawable.art_pos_up, true),
+            PictureOption("u37_s2_p2_opt7_2", "selatan", "", R.drawable.art_pos_down, false),
             PictureOption("u37_s2_p2_opt7_3", "anak", "", R.drawable.art_child_girl, false),
             PictureOption("u37_s2_p2_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
         )

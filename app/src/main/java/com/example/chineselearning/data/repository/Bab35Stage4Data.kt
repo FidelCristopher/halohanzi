@@ -18,7 +18,7 @@ val bab35Stage4Part1Exercises = listOf(
         correctAnswer = "memindahkan",
         audioToSpeak = "搬",
         pictureOptions = listOf(
-            PictureOption("u35_s4_p1_opt1", "memindahkan", "", R.drawable.ic_cloth_bag, true),
+            PictureOption("u35_s4_p1_opt1", "memindahkan", "", R.drawable.art_cloth_bag, true),
             PictureOption("u35_s4_p1_opt2", "meja", "", R.drawable.ic_fam_table, false),
             PictureOption("u35_s4_p1_opt3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u35_s4_p1_opt4", "anak", "", R.drawable.art_child_boy, false)
@@ -109,7 +109,7 @@ val bab35Stage4Part1Exercises = listOf(
         audioToSpeak = "搬家",
         pictureOptions = listOf(
             PictureOption("u35_s4_p1_opt7_1", "pindah rumah", "", R.drawable.art_fam_home, true),
-            PictureOption("u35_s4_p1_opt7_2", "koper", "", R.drawable.ic_cloth_bag, false),
+            PictureOption("u35_s4_p1_opt7_2", "koper", "", R.drawable.art_cloth_bag, false),
             PictureOption("u35_s4_p1_opt7_3", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u35_s4_p1_opt7_4", "dokter", "", R.drawable.art_person_dokter, false)
         )

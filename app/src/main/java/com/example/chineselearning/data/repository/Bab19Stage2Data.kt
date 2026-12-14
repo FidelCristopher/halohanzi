@@ -21,7 +21,7 @@ val bab19Stage2Part1Exercises = listOf(
             PictureOption("u19_s2_p1_opt1", "daging", "", R.drawable.ic_food_meat, true),
             PictureOption("u19_s2_p1_opt2", "ikan", "", R.drawable.ic_food_fish, false),
             PictureOption("u19_s2_p1_opt3", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u19_s2_p1_opt4", "cangkir", "", R.drawable.ic_food_cup, false)
+            PictureOption("u19_s2_p1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
 
@@ -110,7 +110,7 @@ val bab19Stage2Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u19_s2_p1_opt7_1", "ikan", "", R.drawable.ic_food_fish, true),
             PictureOption("u19_s2_p1_opt7_2", "daging", "", R.drawable.ic_food_meat, false),
-            PictureOption("u19_s2_p1_opt7_3", "cangkir", "", R.drawable.ic_food_cup, false),
+            PictureOption("u19_s2_p1_opt7_3", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u19_s2_p1_opt7_4", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
@@ -172,7 +172,7 @@ val bab19Stage2Part2Exercises = listOf(
             PictureOption("u19_s2_p2_opt1", "ikan", "", R.drawable.ic_food_fish, true),
             PictureOption("u19_s2_p2_opt2", "daging", "", R.drawable.ic_food_meat, false),
             PictureOption("u19_s2_p2_opt3", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u19_s2_p2_opt4", "cangkir", "", R.drawable.ic_food_cup, false)
+            PictureOption("u19_s2_p2_opt4", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
 
@@ -262,7 +262,7 @@ val bab19Stage2Part2Exercises = listOf(
             PictureOption("u19_s2_p2_opt7_1", "daging sapi", "", R.drawable.ic_food_meat, true),
             PictureOption("u19_s2_p2_opt7_2", "ikan", "", R.drawable.ic_food_fish, false),
             PictureOption("u19_s2_p2_opt7_3", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u19_s2_p2_opt7_4", "cangkir", "", R.drawable.ic_food_cup, false)
+            PictureOption("u19_s2_p2_opt7_4", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
 

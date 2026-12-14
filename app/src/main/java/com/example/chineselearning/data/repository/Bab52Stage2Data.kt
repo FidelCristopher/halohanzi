@@ -109,7 +109,7 @@ val bab52Stage2Part1Exercises = listOf(
         audioToSpeak = "遇到",
         pictureOptions = listOf(
             PictureOption("u52_s2_p1_opt7_1", "menjumpai", "", R.drawable.art_body_face, true),
-            PictureOption("u52_s2_p1_opt7_2", "piala", "", R.drawable.ic_trophy_celebration, false),
+            PictureOption("u52_s2_p1_opt7_2", "piala", "", R.drawable.art_trophy_celebration, false),
             PictureOption("u52_s2_p1_opt3", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u52_s2_p1_opt4", "anak", "", R.drawable.art_child_girl, false)
         )

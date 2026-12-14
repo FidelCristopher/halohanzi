@@ -108,7 +108,7 @@ val bab48Stage5Part1Exercises = listOf(
         correctAnswer = "berasal dari",
         audioToSpeak = "来自",
         pictureOptions = listOf(
-            PictureOption("u48_s5_p1_opt7_1", "berasal dari", "", R.drawable.ic_tour_flight_ticket, true),
+            PictureOption("u48_s5_p1_opt7_1", "berasal dari", "", R.drawable.art_tour_flight_ticket, true),
             PictureOption("u48_s5_p1_opt7_2", "kucing", "", R.drawable.ic_pet_cat, false),
             PictureOption("u48_s5_p1_opt3", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u48_s5_p1_opt4", "anak", "", R.drawable.art_child_girl, false)

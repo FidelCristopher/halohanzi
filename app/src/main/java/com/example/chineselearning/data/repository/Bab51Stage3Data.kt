@@ -108,7 +108,7 @@ val bab51Stage3Part1Exercises = listOf(
         correctAnswer = "percaya",
         audioToSpeak = "相信",
         pictureOptions = listOf(
-            PictureOption("u51_s3_p1_opt7_1", "percaya", "", R.drawable.ic_trophy_celebration, true),
+            PictureOption("u51_s3_p1_opt7_1", "percaya", "", R.drawable.art_trophy_celebration, true),
             PictureOption("u51_s3_p1_opt7_2", "jam", "", R.drawable.art_time_clock, false),
             PictureOption("u51_s3_p1_opt3", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u51_s3_p1_opt4", "anak", "", R.drawable.art_child_girl, false)

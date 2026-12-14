@@ -18,7 +18,7 @@ val bab48Stage4Part1Exercises = listOf(
         correctAnswer = "peta",
         audioToSpeak = "地图",
         pictureOptions = listOf(
-            PictureOption("u48_s4_p1_opt1", "peta", "", R.drawable.ic_tour_flight_ticket, true),
+            PictureOption("u48_s4_p1_opt1", "peta", "", R.drawable.art_tour_flight_ticket, true),
             PictureOption("u48_s4_p1_opt2", "buku", "", R.drawable.ic_story_book_open, false),
             PictureOption("u48_s4_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u48_s4_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
@@ -109,7 +109,7 @@ val bab48Stage4Part1Exercises = listOf(
         audioToSpeak = "到处",
         pictureOptions = listOf(
             PictureOption("u48_s4_p1_opt7_1", "di mana-mana", "", R.drawable.art_nature_flower, true),
-            PictureOption("u48_s4_p1_opt7_2", "tiket", "", R.drawable.ic_tour_flight_ticket, false),
+            PictureOption("u48_s4_p1_opt7_2", "tiket", "", R.drawable.art_tour_flight_ticket, false),
             PictureOption("u48_s4_p1_opt3", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u48_s4_p1_opt4", "anak", "", R.drawable.art_child_girl, false)
         )
@@ -169,7 +169,7 @@ val bab48Stage4Part2Exercises = listOf(
         correctAnswer = "membawa",
         audioToSpeak = "带",
         pictureOptions = listOf(
-            PictureOption("u48_s4_p2_opt1", "membawa", "", R.drawable.ic_tour_flight_ticket, true),
+            PictureOption("u48_s4_p2_opt1", "membawa", "", R.drawable.art_tour_flight_ticket, true),
             PictureOption("u48_s4_p2_opt2", "kucing", "", R.drawable.ic_pet_cat, false),
             PictureOption("u48_s4_p2_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u48_s4_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)

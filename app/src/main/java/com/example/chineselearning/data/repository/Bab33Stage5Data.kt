@@ -18,7 +18,7 @@ val bab33Stage5Part1Exercises = listOf(
         correctAnswer = "koper / kotak",
         audioToSpeak = "箱子",
         pictureOptions = listOf(
-            PictureOption("u33_s5_p1_opt1", "koper / kotak", "", R.drawable.ic_cloth_bag, true),
+            PictureOption("u33_s5_p1_opt1", "koper / kotak", "", R.drawable.art_cloth_bag, true),
             PictureOption("u33_s5_p1_opt2", "baju", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u33_s5_p1_opt3", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u33_s5_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
@@ -108,7 +108,7 @@ val bab33Stage5Part1Exercises = listOf(
         correctAnswer = "bagasi / barang bawaan",
         audioToSpeak = "行李",
         pictureOptions = listOf(
-            PictureOption("u33_s5_p1_opt7_1", "bagasi / barang bawaan", "", R.drawable.ic_cloth_bag, true),
+            PictureOption("u33_s5_p1_opt7_1", "bagasi / barang bawaan", "", R.drawable.art_cloth_bag, true),
             PictureOption("u33_s5_p1_opt7_2", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u33_s5_p1_opt7_3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u33_s5_p1_opt7_4", "rumah", "", R.drawable.art_fam_home, false)

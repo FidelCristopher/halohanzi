@@ -104,7 +104,7 @@ val bab55Stage2Part1Exercises = listOf(
             PictureOption("u55_s2_p1_opt7_1", "total semua", "", R.drawable.ic_gram_all, true),
             PictureOption("u55_s2_p1_opt7_2", "tetangga", "", R.drawable.art_rel_neighbor, false),
             PictureOption("u55_s2_p1_opt7_3", "jam", "", R.drawable.art_time_clock, false),
-            PictureOption("u55_s2_p1_opt7_4", "piala", "", R.drawable.ic_trophy_celebration, false)
+            PictureOption("u55_s2_p1_opt7_4", "piala", "", R.drawable.art_trophy_celebration, false)
         )
     ),
 

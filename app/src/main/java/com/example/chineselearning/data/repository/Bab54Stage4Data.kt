@@ -104,7 +104,7 @@ val bab54Stage4Part1Exercises = listOf(
             PictureOption("u54_s4_p1_opt7_1", "bagaimana", "", R.drawable.ic_log_question_why, true),
             PictureOption("u54_s4_p1_opt7_2", "pasangan", "", R.drawable.art_rel_couple, false),
             PictureOption("u54_s4_p1_opt7_3", "hujan", "", R.drawable.art_weather_rain, false),
-            PictureOption("u54_s4_p1_opt7_4", "piala", "", R.drawable.ic_trophy_celebration, false)
+            PictureOption("u54_s4_p1_opt7_4", "piala", "", R.drawable.art_trophy_celebration, false)
         )
     ),
 

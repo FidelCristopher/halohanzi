@@ -108,8 +108,8 @@ val bab53Stage2Part1Exercises = listOf(
         correctAnswer = "hanya bisa",
         audioToSpeak = "只能",
         pictureOptions = listOf(
-            PictureOption("u53_s2_p1_opt7_1", "hanya bisa", "", R.drawable.ic_tour_flight_ticket, true),
-            PictureOption("u53_s2_p1_opt7_2", "piala", "", R.drawable.ic_trophy_celebration, false),
+            PictureOption("u53_s2_p1_opt7_1", "hanya bisa", "", R.drawable.art_tour_flight_ticket, true),
+            PictureOption("u53_s2_p1_opt7_2", "piala", "", R.drawable.art_trophy_celebration, false),
             PictureOption("u53_s2_p1_opt3", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u53_s2_p1_opt4", "anak", "", R.drawable.art_child_girl, false)
         )

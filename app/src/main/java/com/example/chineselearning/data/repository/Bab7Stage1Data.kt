@@ -111,7 +111,7 @@ val bab7Stage1Part1Exercises = listOf(
             PictureOption("u7_s1_p1_opt7_1", "air", "", R.drawable.art_food_water, true),
             PictureOption("u7_s1_p1_opt7_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u7_s1_p1_opt7_3", "susu", "", R.drawable.ic_food_milk, false),
-            PictureOption("u7_s1_p1_opt7_4", "cangkir / gelas", "", R.drawable.ic_food_cup, false)
+            PictureOption("u7_s1_p1_opt7_4", "cangkir / gelas", "", R.drawable.art_food_cup, false)
         )
     ),
 
@@ -259,7 +259,7 @@ val bab7Stage1Part2Exercises = listOf(
         correctAnswer = "cangkir / gelas",
         audioToSpeak = "杯子",
         pictureOptions = listOf(
-            PictureOption("u7_s1_p2_opt7_1", "cangkir / gelas", "", R.drawable.ic_food_cup, true),
+            PictureOption("u7_s1_p2_opt7_1", "cangkir / gelas", "", R.drawable.art_food_cup, true),
             PictureOption("u7_s1_p2_opt7_2", "meja", "", R.drawable.ic_fam_table, false),
             PictureOption("u7_s1_p2_opt7_3", "kursi", "", R.drawable.ic_fam_chair, false),
             PictureOption("u7_s1_p2_opt7_4", "teh", "", R.drawable.art_food_tea, false)
