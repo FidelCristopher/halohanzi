@@ -21,7 +21,7 @@ val bab24Stage5Part1Exercises = listOf(
             PictureOption("u24_s5_p1_opt1", "SMA", "", R.drawable.ic_edu_high_school, true),
             PictureOption("u24_s5_p1_opt2", "ruang kelas", "", R.drawable.art_edu_classroom, false),
             PictureOption("u24_s5_p1_opt3", "masuk sekolah", "", R.drawable.ic_edu_school_start, false),
-            PictureOption("u24_s5_p1_opt4", "ujian", "", R.drawable.ic_edu_exam_test, false)
+            PictureOption("u24_s5_p1_opt4", "ujian", "", R.drawable.art_edu_exam_test, false)
         )
     ),
 
@@ -111,7 +111,7 @@ val bab24Stage5Part1Exercises = listOf(
             PictureOption("u24_s5_p1_opt7_1", "ruang kelas", "", R.drawable.art_edu_classroom, true),
             PictureOption("u24_s5_p1_opt7_2", "buku catatan", "", R.drawable.art_edu_notebook, false),
             PictureOption("u24_s5_p1_opt7_3", "pena", "", R.drawable.art_edu_pen_pencil, false),
-            PictureOption("u24_s5_p1_opt7_4", "ujian", "", R.drawable.ic_edu_exam_test, false)
+            PictureOption("u24_s5_p1_opt7_4", "ujian", "", R.drawable.art_edu_exam_test, false)
         )
     ),
 
@@ -169,7 +169,7 @@ val bab24Stage5Part2Exercises = listOf(
         correctAnswer = "ujian",
         audioToSpeak = "考试",
         pictureOptions = listOf(
-            PictureOption("u24_s5_p2_opt1", "ujian", "", R.drawable.ic_edu_exam_test, true),
+            PictureOption("u24_s5_p2_opt1", "ujian", "", R.drawable.art_edu_exam_test, true),
             PictureOption("u24_s5_p2_opt2", "buku catatan", "", R.drawable.art_edu_notebook, false),
             PictureOption("u24_s5_p2_opt3", "pena", "", R.drawable.art_edu_pen_pencil, false),
             PictureOption("u24_s5_p2_opt4", "sekolah", "", R.drawable.ic_edu_high_school, false)
@@ -259,7 +259,7 @@ val bab24Stage5Part2Exercises = listOf(
         correctAnswer = "salah / keliru",
         audioToSpeak = "错",
         pictureOptions = listOf(
-            PictureOption("u24_s5_p2_opt7_1", "keliru", "", R.drawable.ic_edu_exam_test, true),
+            PictureOption("u24_s5_p2_opt7_1", "keliru", "", R.drawable.art_edu_exam_test, true),
             PictureOption("u24_s5_p2_opt7_2", "buku catatan", "", R.drawable.art_edu_notebook, false),
             PictureOption("u24_s5_p2_opt7_3", "pena", "", R.drawable.art_edu_pen_pencil, false),
             PictureOption("u24_s5_p2_opt7_4", "sekolah", "", R.drawable.ic_edu_high_school, false)

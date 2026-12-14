@@ -19,7 +19,7 @@ val bab31Stage1Part1Exercises = listOf(
         audioToSpeak = "爱人",
         pictureOptions = listOf(
             PictureOption("u31_s1_p1_opt1", "pasangan", "", R.drawable.art_rel_couple, true),
-            PictureOption("u31_s1_p1_opt2", "suami", "", R.drawable.ic_work_gentleman, false),
+            PictureOption("u31_s1_p1_opt2", "suami", "", R.drawable.art_work_gentleman, false),
             PictureOption("u31_s1_p1_opt3", "istri", "", R.drawable.ic_work_lady, false),
             PictureOption("u31_s1_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
@@ -259,7 +259,7 @@ val bab31Stage1Part2Exercises = listOf(
         correctAnswer = "saudari perempuan",
         audioToSpeak = "姐妹",
         pictureOptions = listOf(
-            PictureOption("u31_s1_p2_opt7_1", "saudari perempuan", "", R.drawable.ic_two_friends, true),
+            PictureOption("u31_s1_p2_opt7_1", "saudari perempuan", "", R.drawable.art_two_friends, true),
             PictureOption("u31_s1_p2_opt7_2", "anak laki-laki", "", R.drawable.art_child_boy, false),
             PictureOption("u31_s1_p2_opt7_3", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u31_s1_p2_opt7_4", "rumah", "", R.drawable.art_fam_home, false)

@@ -171,7 +171,7 @@ val bab17Stage2Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u17_s2_p2_opt1", "anak kecil", "", R.drawable.art_child_boy, true),
             PictureOption("u17_s2_p2_opt2", "ayah", "", R.drawable.ic_fam_father, false),
-            PictureOption("u17_s2_p2_opt3", "pria dewasa", "", R.drawable.ic_work_gentleman, false),
+            PictureOption("u17_s2_p2_opt3", "pria dewasa", "", R.drawable.art_work_gentleman, false),
             PictureOption("u17_s2_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),
@@ -261,7 +261,7 @@ val bab17Stage2Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u17_s2_p2_opt7_1", "anak kecil", "", R.drawable.art_child_boy, true),
             PictureOption("u17_s2_p2_opt7_2", "wanita", "", R.drawable.ic_work_lady, false),
-            PictureOption("u17_s2_p2_opt7_3", "pria", "", R.drawable.ic_work_gentleman, false),
+            PictureOption("u17_s2_p2_opt7_3", "pria", "", R.drawable.art_work_gentleman, false),
             PictureOption("u17_s2_p2_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),

@@ -169,7 +169,7 @@ val bab31Stage2Part2Exercises = listOf(
         correctAnswer = "orang dewasa",
         audioToSpeak = "大人",
         pictureOptions = listOf(
-            PictureOption("u31_s2_p2_opt1", "orang dewasa", "", R.drawable.ic_work_gentleman, true),
+            PictureOption("u31_s2_p2_opt1", "orang dewasa", "", R.drawable.art_work_gentleman, true),
             PictureOption("u31_s2_p2_opt2", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u31_s2_p2_opt3", "nenek", "", R.drawable.art_fam_grandmother, false),
             PictureOption("u31_s2_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)

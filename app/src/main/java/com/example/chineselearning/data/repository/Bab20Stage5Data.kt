@@ -172,7 +172,7 @@ val bab20Stage5Part2Exercises = listOf(
             PictureOption("u20_s5_p2_opt1", "di atas", "", R.drawable.art_pos_up, true),
             PictureOption("u20_s5_p2_opt2", "di bawah", "", R.drawable.art_pos_down, false),
             PictureOption("u20_s5_p2_opt3", "di dalam", "", R.drawable.art_pos_in, false),
-            PictureOption("u20_s5_p2_opt4", "di luar", "", R.drawable.ic_pos_out, false)
+            PictureOption("u20_s5_p2_opt4", "di luar", "", R.drawable.art_pos_out, false)
         )
     ),
 

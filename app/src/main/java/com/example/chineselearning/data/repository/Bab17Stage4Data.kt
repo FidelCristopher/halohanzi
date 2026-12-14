@@ -171,7 +171,7 @@ val bab17Stage4Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u17_s4_p2_opt1", "diri sendiri", "", R.drawable.ic_person_saya, true),
             PictureOption("u17_s4_p2_opt2", "banyak orang", "", R.drawable.ic_people_group, false),
-            PictureOption("u17_s4_p2_opt3", "teman", "", R.drawable.ic_two_friends, false),
+            PictureOption("u17_s4_p2_opt3", "teman", "", R.drawable.art_two_friends, false),
             PictureOption("u17_s4_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),

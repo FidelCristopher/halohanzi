@@ -21,7 +21,7 @@ val bab21Stage5Part1Exercises = listOf(
             PictureOption("u21_s5_p1_opt1", "datang kemari", "", R.drawable.ic_dir_come_here, true),
             PictureOption("u21_s5_p1_opt2", "pergi ke sana", "", R.drawable.ic_dir_go_there, false),
             PictureOption("u21_s5_p1_opt3", "masuk ke sini", "", R.drawable.art_pos_in, false),
-            PictureOption("u21_s5_p1_opt4", "keluar ke sana", "", R.drawable.ic_pos_out, false)
+            PictureOption("u21_s5_p1_opt4", "keluar ke sana", "", R.drawable.art_pos_out, false)
         )
     ),
 
@@ -111,7 +111,7 @@ val bab21Stage5Part1Exercises = listOf(
             PictureOption("u21_s5_p1_opt7_1", "pergi ke sana", "", R.drawable.ic_dir_go_there, true),
             PictureOption("u21_s5_p1_opt7_2", "datang kemari", "", R.drawable.ic_dir_come_here, false),
             PictureOption("u21_s5_p1_opt7_3", "masuk ke sini", "", R.drawable.art_pos_in, false),
-            PictureOption("u21_s5_p1_opt7_4", "keluar ke sana", "", R.drawable.ic_pos_out, false)
+            PictureOption("u21_s5_p1_opt7_4", "keluar ke sana", "", R.drawable.art_pos_out, false)
         )
     ),
 
@@ -172,7 +172,7 @@ val bab21Stage5Part2Exercises = listOf(
             PictureOption("u21_s5_p2_opt1", "pulang kemari", "", R.drawable.ic_trans_return_home, true),
             PictureOption("u21_s5_p2_opt2", "pergi ke sana", "", R.drawable.ic_dir_go_there, false),
             PictureOption("u21_s5_p2_opt3", "masuk ke sini", "", R.drawable.art_pos_in, false),
-            PictureOption("u21_s5_p2_opt4", "keluar ke sana", "", R.drawable.ic_pos_out, false)
+            PictureOption("u21_s5_p2_opt4", "keluar ke sana", "", R.drawable.art_pos_out, false)
         )
     ),
 
@@ -262,7 +262,7 @@ val bab21Stage5Part2Exercises = listOf(
             PictureOption("u21_s5_p2_opt7_1", "kembali ke sana", "", R.drawable.ic_dir_go_there, true),
             PictureOption("u21_s5_p2_opt7_2", "pulang ke sini", "", R.drawable.ic_trans_return_home, false),
             PictureOption("u21_s5_p2_opt7_3", "masuk ke sini", "", R.drawable.art_pos_in, false),
-            PictureOption("u21_s5_p2_opt7_4", "keluar ke luar", "", R.drawable.ic_pos_out, false)
+            PictureOption("u21_s5_p2_opt7_4", "keluar ke luar", "", R.drawable.art_pos_out, false)
         )
     ),
 

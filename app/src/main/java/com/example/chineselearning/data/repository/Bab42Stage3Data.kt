@@ -19,7 +19,7 @@ val bab42Stage3Part1Exercises = listOf(
         audioToSpeak = "决定",
         pictureOptions = listOf(
             PictureOption("u42_s3_p1_opt1", "memutuskan", "", R.drawable.ic_work_clipboard_task, true),
-            PictureOption("u42_s3_p1_opt2", "pimpinan", "", R.drawable.ic_work_gentleman, false),
+            PictureOption("u42_s3_p1_opt2", "pimpinan", "", R.drawable.art_work_gentleman, false),
             PictureOption("u42_s3_p1_opt3", "murid", "", R.drawable.art_person_murid, false),
             PictureOption("u42_s3_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )

@@ -21,7 +21,7 @@ val bab24Stage1Part1Exercises = listOf(
             PictureOption("u24_s1_p1_opt1", "SMA", "", R.drawable.ic_edu_high_school, true),
             PictureOption("u24_s1_p1_opt2", "ruang kelas", "", R.drawable.art_edu_classroom, false),
             PictureOption("u24_s1_p1_opt3", "masuk sekolah", "", R.drawable.ic_edu_school_start, false),
-            PictureOption("u24_s1_p1_opt4", "ujian", "", R.drawable.ic_edu_exam_test, false)
+            PictureOption("u24_s1_p1_opt4", "ujian", "", R.drawable.art_edu_exam_test, false)
         )
     ),
 
@@ -172,7 +172,7 @@ val bab24Stage1Part2Exercises = listOf(
             PictureOption("u24_s1_p2_opt1", "ruang kelas", "", R.drawable.art_edu_classroom, true),
             PictureOption("u24_s1_p2_opt2", "masuk sekolah", "", R.drawable.ic_edu_school_start, false),
             PictureOption("u24_s1_p2_opt3", "SMA", "", R.drawable.ic_edu_high_school, false),
-            PictureOption("u24_s1_p2_opt4", "ujian", "", R.drawable.ic_edu_exam_test, false)
+            PictureOption("u24_s1_p2_opt4", "ujian", "", R.drawable.art_edu_exam_test, false)
         )
     ),
 

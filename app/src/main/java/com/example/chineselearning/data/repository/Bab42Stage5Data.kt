@@ -169,7 +169,7 @@ val bab42Stage5Part2Exercises = listOf(
         correctAnswer = "pegawai",
         audioToSpeak = "员",
         pictureOptions = listOf(
-            PictureOption("u42_s5_p2_opt1", "pegawai", "", R.drawable.ic_work_gentleman, true),
+            PictureOption("u42_s5_p2_opt1", "pegawai", "", R.drawable.art_work_gentleman, true),
             PictureOption("u42_s5_p2_opt2", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u42_s5_p2_opt3", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u42_s5_p2_opt4", "anak", "", R.drawable.art_child_boy, false)

@@ -19,7 +19,7 @@ val bab20Stage3Part1Exercises = listOf(
         audioToSpeak = "里面",
         pictureOptions = listOf(
             PictureOption("u20_s3_p1_opt1", "di dalam", "", R.drawable.art_pos_in, true),
-            PictureOption("u20_s3_p1_opt2", "di luar", "", R.drawable.ic_pos_out, false),
+            PictureOption("u20_s3_p1_opt2", "di luar", "", R.drawable.art_pos_out, false),
             PictureOption("u20_s3_p1_opt3", "di atas", "", R.drawable.art_pos_up, false),
             PictureOption("u20_s3_p1_opt4", "di bawah", "", R.drawable.art_pos_down, false)
         )
@@ -108,7 +108,7 @@ val bab20Stage3Part1Exercises = listOf(
         correctAnswer = "bagian luar / di luar",
         audioToSpeak = "外面",
         pictureOptions = listOf(
-            PictureOption("u20_s3_p1_opt7_1", "di luar", "", R.drawable.ic_pos_out, true),
+            PictureOption("u20_s3_p1_opt7_1", "di luar", "", R.drawable.art_pos_out, true),
             PictureOption("u20_s3_p1_opt7_2", "di dalam", "", R.drawable.art_pos_in, false),
             PictureOption("u20_s3_p1_opt7_3", "di atas", "", R.drawable.art_pos_up, false),
             PictureOption("u20_s3_p1_opt7_4", "di bawah", "", R.drawable.art_pos_down, false)
@@ -172,7 +172,7 @@ val bab20Stage3Part2Exercises = listOf(
             PictureOption("u20_s3_p2_opt1", "di atas", "", R.drawable.art_pos_up, true),
             PictureOption("u20_s3_p2_opt2", "di bawah", "", R.drawable.art_pos_down, false),
             PictureOption("u20_s3_p2_opt3", "di dalam", "", R.drawable.art_pos_in, false),
-            PictureOption("u20_s3_p2_opt4", "di luar", "", R.drawable.ic_pos_out, false)
+            PictureOption("u20_s3_p2_opt4", "di luar", "", R.drawable.art_pos_out, false)
         )
     ),
 
@@ -262,7 +262,7 @@ val bab20Stage3Part2Exercises = listOf(
             PictureOption("u20_s3_p2_opt7_1", "di bawah", "", R.drawable.art_pos_down, true),
             PictureOption("u20_s3_p2_opt7_2", "di atas", "", R.drawable.art_pos_up, false),
             PictureOption("u20_s3_p2_opt7_3", "di dalam", "", R.drawable.art_pos_in, false),
-            PictureOption("u20_s3_p2_opt7_4", "di luar", "", R.drawable.ic_pos_out, false)
+            PictureOption("u20_s3_p2_opt7_4", "di luar", "", R.drawable.art_pos_out, false)
         )
     ),
 

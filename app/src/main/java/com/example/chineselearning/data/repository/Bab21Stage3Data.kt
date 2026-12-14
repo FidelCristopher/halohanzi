@@ -21,7 +21,7 @@ val bab21Stage3Part1Exercises = listOf(
             PictureOption("u21_s3_p1_opt1", "naik ke sini", "", R.drawable.art_pos_up, true),
             PictureOption("u21_s3_p1_opt2", "turun ke bawah", "", R.drawable.art_pos_down, false),
             PictureOption("u21_s3_p1_opt3", "masuk ke dalam", "", R.drawable.art_pos_in, false),
-            PictureOption("u21_s3_p1_opt4", "keluar ke luar", "", R.drawable.ic_pos_out, false)
+            PictureOption("u21_s3_p1_opt4", "keluar ke luar", "", R.drawable.art_pos_out, false)
         )
     ),
 
@@ -110,7 +110,7 @@ val bab21Stage3Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u21_s3_p1_opt7_1", "naik kemari", "", R.drawable.art_pos_up, true),
             PictureOption("u21_s3_p1_opt7_2", "turun ke bawah", "", R.drawable.art_pos_down, false),
-            PictureOption("u21_s3_p1_opt7_3", "keluar ke sana", "", R.drawable.ic_pos_out, false),
+            PictureOption("u21_s3_p1_opt7_3", "keluar ke sana", "", R.drawable.art_pos_out, false),
             PictureOption("u21_s3_p1_opt7_4", "masuk ke dalam", "", R.drawable.art_pos_in, false)
         )
     ),
@@ -172,7 +172,7 @@ val bab21Stage3Part2Exercises = listOf(
             PictureOption("u21_s3_p2_opt1", "naik ke sana", "", R.drawable.art_pos_up, true),
             PictureOption("u21_s3_p2_opt2", "turun ke bawah", "", R.drawable.art_pos_down, false),
             PictureOption("u21_s3_p2_opt3", "masuk ke sini", "", R.drawable.art_pos_in, false),
-            PictureOption("u21_s3_p2_opt4", "keluar ke sana", "", R.drawable.ic_pos_out, false)
+            PictureOption("u21_s3_p2_opt4", "keluar ke sana", "", R.drawable.art_pos_out, false)
         )
     ),
 
@@ -261,7 +261,7 @@ val bab21Stage3Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u21_s3_p2_opt7_1", "naik ke sana", "", R.drawable.art_pos_up, true),
             PictureOption("u21_s3_p2_opt7_2", "turun ke bawah", "", R.drawable.art_pos_down, false),
-            PictureOption("u21_s3_p2_opt7_3", "keluar ke sana", "", R.drawable.ic_pos_out, false),
+            PictureOption("u21_s3_p2_opt7_3", "keluar ke sana", "", R.drawable.art_pos_out, false),
             PictureOption("u21_s3_p2_opt7_4", "masuk ke sini", "", R.drawable.art_pos_in, false)
         )
     ),

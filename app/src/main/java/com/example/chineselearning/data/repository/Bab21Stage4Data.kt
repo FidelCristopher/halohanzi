@@ -21,7 +21,7 @@ val bab21Stage4Part1Exercises = listOf(
             PictureOption("u21_s4_p1_opt1", "turun ke sini", "", R.drawable.art_pos_down, true),
             PictureOption("u21_s4_p1_opt2", "naik ke sini", "", R.drawable.art_pos_up, false),
             PictureOption("u21_s4_p1_opt3", "masuk ke sini", "", R.drawable.art_pos_in, false),
-            PictureOption("u21_s4_p1_opt4", "keluar ke sana", "", R.drawable.ic_pos_out, false)
+            PictureOption("u21_s4_p1_opt4", "keluar ke sana", "", R.drawable.art_pos_out, false)
         )
     ),
 
@@ -111,7 +111,7 @@ val bab21Stage4Part1Exercises = listOf(
             PictureOption("u21_s4_p1_opt7_1", "turun ke sini", "", R.drawable.art_pos_down, true),
             PictureOption("u21_s4_p1_opt7_2", "naik ke sini", "", R.drawable.art_pos_up, false),
             PictureOption("u21_s4_p1_opt7_3", "masuk", "", R.drawable.art_pos_in, false),
-            PictureOption("u21_s4_p1_opt7_4", "keluar", "", R.drawable.ic_pos_out, false)
+            PictureOption("u21_s4_p1_opt7_4", "keluar", "", R.drawable.art_pos_out, false)
         )
     ),
 
@@ -172,7 +172,7 @@ val bab21Stage4Part2Exercises = listOf(
             PictureOption("u21_s4_p2_opt1", "turun ke sana", "", R.drawable.art_pos_down, true),
             PictureOption("u21_s4_p2_opt2", "naik ke sana", "", R.drawable.art_pos_up, false),
             PictureOption("u21_s4_p2_opt3", "masuk", "", R.drawable.art_pos_in, false),
-            PictureOption("u21_s4_p2_opt4", "keluar", "", R.drawable.ic_pos_out, false)
+            PictureOption("u21_s4_p2_opt4", "keluar", "", R.drawable.art_pos_out, false)
         )
     ),
 
@@ -262,7 +262,7 @@ val bab21Stage4Part2Exercises = listOf(
             PictureOption("u21_s4_p2_opt7_1", "turun ke sana", "", R.drawable.art_pos_down, true),
             PictureOption("u21_s4_p2_opt7_2", "naik ke atas", "", R.drawable.art_pos_up, false),
             PictureOption("u21_s4_p2_opt7_3", "masuk ke sini", "", R.drawable.art_pos_in, false),
-            PictureOption("u21_s4_p2_opt7_4", "keluar ke sana", "", R.drawable.ic_pos_out, false)
+            PictureOption("u21_s4_p2_opt7_4", "keluar ke sana", "", R.drawable.art_pos_out, false)
         )
     ),
 

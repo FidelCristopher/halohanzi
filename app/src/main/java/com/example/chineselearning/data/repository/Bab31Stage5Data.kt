@@ -18,7 +18,7 @@ val bab31Stage5Part1Exercises = listOf(
         correctAnswer = "bertemu / jumpa muka",
         audioToSpeak = "见面",
         pictureOptions = listOf(
-            PictureOption("u31_s5_p1_opt1", "bertemu / jumpa muka", "", R.drawable.ic_two_friends, true),
+            PictureOption("u31_s5_p1_opt1", "bertemu / jumpa muka", "", R.drawable.art_two_friends, true),
             PictureOption("u31_s5_p1_opt2", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u31_s5_p1_opt3", "anak perempuan", "", R.drawable.art_child_girl, false),
             PictureOption("u31_s5_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
@@ -259,7 +259,7 @@ val bab31Stage5Part2Exercises = listOf(
         correctAnswer = "hubungan / relasi",
         audioToSpeak = "关系",
         pictureOptions = listOf(
-            PictureOption("u31_s5_p2_opt7_1", "hubungan / relasi", "", R.drawable.ic_two_friends, true),
+            PictureOption("u31_s5_p2_opt7_1", "hubungan / relasi", "", R.drawable.art_two_friends, true),
             PictureOption("u31_s5_p2_opt7_2", "nenek", "", R.drawable.art_fam_grandmother, false),
             PictureOption("u31_s5_p2_opt7_3", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u31_s5_p2_opt7_4", "rumah", "", R.drawable.art_fam_home, false)

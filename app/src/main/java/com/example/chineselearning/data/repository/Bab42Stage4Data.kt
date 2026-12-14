@@ -19,7 +19,7 @@ val bab42Stage4Part1Exercises = listOf(
         audioToSpeak = "请假",
         pictureOptions = listOf(
             PictureOption("u42_s4_p1_opt1", "izin cuti", "", R.drawable.ic_work_clipboard_task, true),
-            PictureOption("u42_s4_p1_opt2", "pimpinan", "", R.drawable.ic_work_gentleman, false),
+            PictureOption("u42_s4_p1_opt2", "pimpinan", "", R.drawable.art_work_gentleman, false),
             PictureOption("u42_s4_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u42_s4_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )

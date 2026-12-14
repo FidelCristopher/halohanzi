@@ -260,7 +260,7 @@ val bab7Stage5Part2Exercises = listOf(
         audioToSpeak = "多少钱",
         pictureOptions = listOf(
             PictureOption("u7_s5_p2_opt7_1", "berapa harganya", "", R.drawable.ic_price_tag, true),
-            PictureOption("u7_s5_p2_opt7_2", "berapa orang", "", R.drawable.ic_two_friends, false),
+            PictureOption("u7_s5_p2_opt7_2", "berapa orang", "", R.drawable.art_two_friends, false),
             PictureOption("u7_s5_p2_opt7_3", "jam berapa", "", R.drawable.art_time_clock, false),
             PictureOption("u7_s5_p2_opt7_4", "kapan", "", R.drawable.ic_question_when, false)
         )

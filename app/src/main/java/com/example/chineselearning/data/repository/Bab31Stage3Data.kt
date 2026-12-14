@@ -18,7 +18,7 @@ val bab31Stage3Part1Exercises = listOf(
         correctAnswer = "pria dewasa",
         audioToSpeak = "男人",
         pictureOptions = listOf(
-            PictureOption("u31_s3_p1_opt1", "pria dewasa", "", R.drawable.ic_work_gentleman, true),
+            PictureOption("u31_s3_p1_opt1", "pria dewasa", "", R.drawable.art_work_gentleman, true),
             PictureOption("u31_s3_p1_opt2", "wanita dewasa", "", R.drawable.ic_work_lady, false),
             PictureOption("u31_s3_p1_opt3", "anak perempuan", "", R.drawable.art_child_girl, false),
             PictureOption("u31_s3_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
@@ -109,7 +109,7 @@ val bab31Stage3Part1Exercises = listOf(
         audioToSpeak = "女人",
         pictureOptions = listOf(
             PictureOption("u31_s3_p1_opt7_1", "wanita dewasa", "", R.drawable.ic_work_lady, true),
-            PictureOption("u31_s3_p1_opt7_2", "pria dewasa", "", R.drawable.ic_work_gentleman, false),
+            PictureOption("u31_s3_p1_opt7_2", "pria dewasa", "", R.drawable.art_work_gentleman, false),
             PictureOption("u31_s3_p1_opt7_3", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u31_s3_p1_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
         )

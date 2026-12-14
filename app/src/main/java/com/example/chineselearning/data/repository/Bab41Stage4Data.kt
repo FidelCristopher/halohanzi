@@ -169,7 +169,7 @@ val bab41Stage4Part2Exercises = listOf(
         correctAnswer = "meningkatkan",
         audioToSpeak = "提高",
         pictureOptions = listOf(
-            PictureOption("u41_s4_p2_opt1", "meningkatkan", "", R.drawable.ic_edu_exam_test, true),
+            PictureOption("u41_s4_p2_opt1", "meningkatkan", "", R.drawable.art_edu_exam_test, true),
             PictureOption("u41_s4_p2_opt2", "murid", "", R.drawable.art_person_murid, false),
             PictureOption("u41_s4_p2_opt3", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u41_s4_p2_opt4", "anak", "", R.drawable.art_child_boy, false)
@@ -259,7 +259,7 @@ val bab41Stage4Part2Exercises = listOf(
         correctAnswer = "tingkat kemahiran",
         audioToSpeak = "水平",
         pictureOptions = listOf(
-            PictureOption("u41_s4_p2_opt7_1", "tingkat kemahiran", "", R.drawable.ic_edu_exam_test, true),
+            PictureOption("u41_s4_p2_opt7_1", "tingkat kemahiran", "", R.drawable.art_edu_exam_test, true),
             PictureOption("u41_s4_p2_opt7_2", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u41_s4_p2_opt7_3", "anak", "", R.drawable.art_child_girl, false),
             PictureOption("u41_s4_p2_opt7_4", "rumah", "", R.drawable.art_fam_home, false)

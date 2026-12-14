@@ -21,7 +21,7 @@ val bab24Stage2Part1Exercises = listOf(
             PictureOption("u24_s2_p1_opt1", "buku catatan", "", R.drawable.art_edu_notebook, true),
             PictureOption("u24_s2_p1_opt2", "pena", "", R.drawable.art_edu_pen_pencil, false),
             PictureOption("u24_s2_p1_opt3", "ruang kelas", "", R.drawable.art_edu_classroom, false),
-            PictureOption("u24_s2_p1_opt4", "ujian", "", R.drawable.ic_edu_exam_test, false)
+            PictureOption("u24_s2_p1_opt4", "ujian", "", R.drawable.art_edu_exam_test, false)
         )
     ),
 
@@ -111,7 +111,7 @@ val bab24Stage2Part1Exercises = listOf(
             PictureOption("u24_s2_p1_opt7_1", "pena", "", R.drawable.art_edu_pen_pencil, true),
             PictureOption("u24_s2_p1_opt7_2", "buku catatan", "", R.drawable.art_edu_notebook, false),
             PictureOption("u24_s2_p1_opt7_3", "ruang kelas", "", R.drawable.art_edu_classroom, false),
-            PictureOption("u24_s2_p1_opt7_4", "ujian", "", R.drawable.ic_edu_exam_test, false)
+            PictureOption("u24_s2_p1_opt7_4", "ujian", "", R.drawable.art_edu_exam_test, false)
         )
     ),
 
@@ -172,7 +172,7 @@ val bab24Stage2Part2Exercises = listOf(
             PictureOption("u24_s2_p2_opt1", "tas sekolah", "", R.drawable.art_edu_notebook, true),
             PictureOption("u24_s2_p2_opt2", "pena", "", R.drawable.art_edu_pen_pencil, false),
             PictureOption("u24_s2_p2_opt3", "ruang kelas", "", R.drawable.art_edu_classroom, false),
-            PictureOption("u24_s2_p2_opt4", "ujian", "", R.drawable.ic_edu_exam_test, false)
+            PictureOption("u24_s2_p2_opt4", "ujian", "", R.drawable.art_edu_exam_test, false)
         )
     ),
 

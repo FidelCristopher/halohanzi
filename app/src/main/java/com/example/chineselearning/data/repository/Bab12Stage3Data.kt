@@ -18,7 +18,7 @@ val bab12Stage3Part1Exercises = listOf(
         correctAnswer = "tuan / bapak",
         audioToSpeak = "先生",
         pictureOptions = listOf(
-            PictureOption("u12_s3_p1_opt1", "tuan / bapak", "", R.drawable.ic_work_gentleman, true),
+            PictureOption("u12_s3_p1_opt1", "tuan / bapak", "", R.drawable.art_work_gentleman, true),
             PictureOption("u12_s3_p1_opt2", "nyonya", "", R.drawable.ic_work_lady, false),
             PictureOption("u12_s3_p1_opt3", "murid", "", R.drawable.art_person_murid, false),
             PictureOption("u12_s3_p1_opt4", "anak", "", R.drawable.art_child_boy, false)
@@ -109,7 +109,7 @@ val bab12Stage3Part1Exercises = listOf(
         audioToSpeak = "女士",
         pictureOptions = listOf(
             PictureOption("u12_s3_p1_opt7_1", "nyonya / nona", "", R.drawable.ic_work_lady, true),
-            PictureOption("u12_s3_p1_opt7_2", "tuan / bapak", "", R.drawable.ic_work_gentleman, false),
+            PictureOption("u12_s3_p1_opt7_2", "tuan / bapak", "", R.drawable.art_work_gentleman, false),
             PictureOption("u12_s3_p1_opt7_3", "murid", "", R.drawable.art_person_murid, false),
             PictureOption("u12_s3_p1_opt7_4", "guru", "", R.drawable.art_person_guru, false)
         )

@@ -108,7 +108,7 @@ val bab12Stage5Part1Exercises = listOf(
         correctAnswer = "tuan / bapak",
         audioToSpeak = "先生",
         pictureOptions = listOf(
-            PictureOption("u12_s5_p1_opt7_1", "tuan / bapak", "", R.drawable.ic_work_gentleman, true),
+            PictureOption("u12_s5_p1_opt7_1", "tuan / bapak", "", R.drawable.art_work_gentleman, true),
             PictureOption("u12_s5_p1_opt7_2", "nyonya", "", R.drawable.ic_work_lady, false),
             PictureOption("u12_s5_p1_opt7_3", "murid", "", R.drawable.art_person_murid, false),
             PictureOption("u12_s5_p1_opt7_4", "sekolah", "", R.drawable.art_edu_school, false)

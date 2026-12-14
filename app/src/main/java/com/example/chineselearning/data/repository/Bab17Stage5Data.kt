@@ -108,7 +108,7 @@ val bab17Stage5Part1Exercises = listOf(
         correctAnswer = "suami",
         audioToSpeak = "丈夫",
         pictureOptions = listOf(
-            PictureOption("u17_s5_p1_opt7_1", "suami", "", R.drawable.ic_work_gentleman, true),
+            PictureOption("u17_s5_p1_opt7_1", "suami", "", R.drawable.art_work_gentleman, true),
             PictureOption("u17_s5_p1_opt7_2", "istri", "", R.drawable.ic_work_lady, false),
             PictureOption("u17_s5_p1_opt7_3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u17_s5_p1_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
@@ -171,7 +171,7 @@ val bab17Stage5Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u17_s5_p2_opt1", "diri sendiri", "", R.drawable.ic_person_saya, true),
             PictureOption("u17_s5_p2_opt2", "banyak orang", "", R.drawable.ic_people_group, false),
-            PictureOption("u17_s5_p2_opt3", "teman", "", R.drawable.ic_two_friends, false),
+            PictureOption("u17_s5_p2_opt3", "teman", "", R.drawable.art_two_friends, false),
             PictureOption("u17_s5_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),

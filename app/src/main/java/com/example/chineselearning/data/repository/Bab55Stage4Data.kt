@@ -158,7 +158,7 @@ val bab55Stage4Part2Exercises = listOf(
         correctAnswer = "terlebih dahulu",
         audioToSpeak = "先",
         pictureOptions = listOf(
-            PictureOption("u55_s4_p2_opt1_1", "terlebih dahulu", "", R.drawable.ic_edu_exam_test, true),
+            PictureOption("u55_s4_p2_opt1_1", "terlebih dahulu", "", R.drawable.art_edu_exam_test, true),
             PictureOption("u55_s4_p2_opt1_2", "wajah", "", R.drawable.art_body_face, false),
             PictureOption("u55_s4_p2_opt1_3", "hujan", "", R.drawable.ic_weather_raining, false),
             PictureOption("u55_s4_p2_opt1_4", "pasangan", "", R.drawable.art_rel_couple, false)

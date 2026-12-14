@@ -108,7 +108,7 @@ val bab38Stage3Part1Exercises = listOf(
         correctAnswer = "meninggalkan",
         audioToSpeak = "离开",
         pictureOptions = listOf(
-            PictureOption("u38_s3_p1_opt7_1", "meninggalkan", "", R.drawable.ic_two_friends, true),
+            PictureOption("u38_s3_p1_opt7_1", "meninggalkan", "", R.drawable.art_two_friends, true),
             PictureOption("u38_s3_p1_opt7_2", "stasiun", "", R.drawable.ic_trans_train_station, false),
             PictureOption("u38_s3_p1_opt7_3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u38_s3_p1_opt7_4", "kakek", "", R.drawable.art_fam_grandfather, false)

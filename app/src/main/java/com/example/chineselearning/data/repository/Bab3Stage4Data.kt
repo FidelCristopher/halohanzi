@@ -171,7 +171,7 @@ val bab3Stage4Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u3_s4_p2_opt1", "berapa usia", "", R.drawable.ic_birthday_cake, true),
             PictureOption("u3_s4_p2_opt2", "berapa uang", "", R.drawable.ic_price_tag, false),
-            PictureOption("u3_s4_p2_opt3", "berapa orang", "", R.drawable.ic_two_friends, false),
+            PictureOption("u3_s4_p2_opt3", "berapa orang", "", R.drawable.art_two_friends, false),
             PictureOption("u3_s4_p2_opt4", "siapa", "", R.drawable.ic_person_single, false)
         )
     ),

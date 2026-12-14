@@ -18,7 +18,7 @@ val bab35Stage5Part1Exercises = listOf(
         correctAnswer = "meminjam",
         audioToSpeak = "借",
         pictureOptions = listOf(
-            PictureOption("u35_s5_p1_opt1", "meminjam", "", R.drawable.ic_two_friends, true),
+            PictureOption("u35_s5_p1_opt1", "meminjam", "", R.drawable.art_two_friends, true),
             PictureOption("u35_s5_p1_opt2", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u35_s5_p1_opt3", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u35_s5_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
@@ -108,7 +108,7 @@ val bab35Stage5Part1Exercises = listOf(
         correctAnswer = "mengembalikan",
         audioToSpeak = "还",
         pictureOptions = listOf(
-            PictureOption("u35_s5_p1_opt7_1", "mengembalikan", "", R.drawable.ic_two_friends, true),
+            PictureOption("u35_s5_p1_opt7_1", "mengembalikan", "", R.drawable.art_two_friends, true),
             PictureOption("u35_s5_p1_opt7_2", "anak", "", R.drawable.art_child_girl, false),
             PictureOption("u35_s5_p1_opt7_3", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u35_s5_p1_opt7_4", "rumah", "", R.drawable.art_fam_home, false)

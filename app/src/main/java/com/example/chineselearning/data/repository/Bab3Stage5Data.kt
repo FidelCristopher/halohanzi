@@ -21,7 +21,7 @@ val bab3Stage5Part1Exercises = listOf(
         audioToSpeak = "两块钱",
         pictureOptions = listOf(
             PictureOption("u3_s5_p1_opt1", "dua yuan uang", "", R.drawable.ic_two_yuan, true),
-            PictureOption("u3_s5_p1_opt2", "dua orang", "", R.drawable.ic_two_friends, false),
+            PictureOption("u3_s5_p1_opt2", "dua orang", "", R.drawable.art_two_friends, false),
             PictureOption("u3_s5_p1_opt3", "dua tahun", "", R.drawable.ic_cake_two_candles, false),
             PictureOption("u3_s5_p1_opt4", "dua buku", "", R.drawable.ic_two_books, false)
         )

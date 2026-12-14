@@ -169,7 +169,7 @@ val bab31Stage4Part2Exercises = listOf(
         correctAnswer = "kita (inklusif)",
         audioToSpeak = "咱们",
         pictureOptions = listOf(
-            PictureOption("u31_s4_p2_opt1", "kita (inklusif)", "", R.drawable.ic_two_friends, true),
+            PictureOption("u31_s4_p2_opt1", "kita (inklusif)", "", R.drawable.art_two_friends, true),
             PictureOption("u31_s4_p2_opt2", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u31_s4_p2_opt3", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u31_s4_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
@@ -259,7 +259,7 @@ val bab31Stage4Part2Exercises = listOf(
         correctAnswer = "di sisi / samping",
         audioToSpeak = "身边",
         pictureOptions = listOf(
-            PictureOption("u31_s4_p2_opt7_1", "di sisi / samping", "", R.drawable.ic_two_friends, true),
+            PictureOption("u31_s4_p2_opt7_1", "di sisi / samping", "", R.drawable.art_two_friends, true),
             PictureOption("u31_s4_p2_opt7_2", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u31_s4_p2_opt7_3", "nenek", "", R.drawable.art_fam_grandmother, false),
             PictureOption("u31_s4_p2_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
