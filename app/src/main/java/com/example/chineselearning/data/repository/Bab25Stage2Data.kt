@@ -261,7 +261,7 @@ val bab25Stage2Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u25_s2_p2_opt7_1", "main basket", "", R.drawable.ic_sport_basketball, true),
             PictureOption("u25_s2_p2_opt7_2", "tendang bola", "", R.drawable.ic_sport_kick_ball, false),
-            PictureOption("u25_s2_p2_opt7_3", "lari", "", R.drawable.ic_sport_running, false),
+            PictureOption("u25_s2_p2_opt7_3", "lari", "", R.drawable.art_sport_running, false),
             PictureOption("u25_s2_p2_opt7_4", "renang", "", R.drawable.ic_sport_swim, false)
         )
     ),

@@ -19,7 +19,7 @@ val bab46Stage1Part1Exercises = listOf(
         audioToSpeak = "比赛",
         pictureOptions = listOf(
             PictureOption("u46_s1_p1_opt1", "pertandingan", "", R.drawable.art_trophy_celebration, true),
-            PictureOption("u46_s1_p1_opt2", "lari", "", R.drawable.ic_sport_running, false),
+            PictureOption("u46_s1_p1_opt2", "lari", "", R.drawable.art_sport_running, false),
             PictureOption("u46_s1_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u46_s1_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
@@ -108,7 +108,7 @@ val bab46Stage1Part1Exercises = listOf(
         correctAnswer = "pekan olahraga",
         audioToSpeak = "运动会",
         pictureOptions = listOf(
-            PictureOption("u46_s1_p1_opt7_1", "pekan olahraga", "", R.drawable.ic_sport_running, true),
+            PictureOption("u46_s1_p1_opt7_1", "pekan olahraga", "", R.drawable.art_sport_running, true),
             PictureOption("u46_s1_p1_opt7_2", "piala", "", R.drawable.art_trophy_celebration, false),
             PictureOption("u46_s1_p1_opt3", "murid", "", R.drawable.art_person_murid, false),
             PictureOption("u46_s1_p1_opt4", "guru", "", R.drawable.art_person_guru, false)
@@ -169,7 +169,7 @@ val bab46Stage1Part2Exercises = listOf(
         correctAnswer = "atlet",
         audioToSpeak = "运动员",
         pictureOptions = listOf(
-            PictureOption("u46_s1_p2_opt1", "atlet", "", R.drawable.ic_sport_running, true),
+            PictureOption("u46_s1_p2_opt1", "atlet", "", R.drawable.art_sport_running, true),
             PictureOption("u46_s1_p2_opt2", "lapangan", "", R.drawable.ic_sport_soccer, false),
             PictureOption("u46_s1_p2_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u46_s1_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
@@ -260,7 +260,7 @@ val bab46Stage1Part2Exercises = listOf(
         audioToSpeak = "球场",
         pictureOptions = listOf(
             PictureOption("u46_s1_p2_opt7_1", "lapangan bola", "", R.drawable.ic_sport_soccer, true),
-            PictureOption("u46_s1_p2_opt7_2", "atlet", "", R.drawable.ic_sport_running, false),
+            PictureOption("u46_s1_p2_opt7_2", "atlet", "", R.drawable.art_sport_running, false),
             PictureOption("u46_s1_p2_opt3", "anak", "", R.drawable.art_child_girl, false),
             PictureOption("u46_s1_p2_opt4", "kakek", "", R.drawable.art_fam_grandfather, false)
         )
