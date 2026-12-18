@@ -40,6 +40,10 @@ import com.example.chineselearning.data.model.Lesson
 import com.example.chineselearning.data.model.MatchPairItem
 import com.example.chineselearning.data.model.PictureOption
 import com.example.chineselearning.data.repository.LearningRepository
+import com.example.chineselearning.ui.components.HaloHanziAnswerBadge
+import com.example.chineselearning.ui.components.HaloHanziExerciseProgressBar
+import com.example.chineselearning.ui.components.HaloHanziMotionSpecs
+import com.example.chineselearning.ui.components.HaloHanziOptionSparkle
 import com.example.chineselearning.ui.components.bouncyClick
 import com.example.chineselearning.ui.components.shake
 import com.example.chineselearning.ui.theme.*
@@ -125,6 +129,7 @@ fun LessonExerciseScreen(
     var isSubmitted by remember { mutableStateOf(false) }
     var isCorrect by remember { mutableStateOf(false) }
     var comboCount by remember { mutableStateOf(0) }
+    var correctPulseCount by remember { mutableIntStateOf(0) }
     var isLessonCompleted by remember { mutableStateOf(false) }
     var typedPinyin by remember(exercise?.id) { mutableStateOf("") }
 
@@ -174,6 +179,7 @@ fun LessonExerciseScreen(
 
         if (isCorrect) {
             comboCount++
+            correctPulseCount++
             SoundFxManager.playCorrect()
             if (exercise.audioToSpeak.isNotBlank()) {
                 ttsManager?.speak(exercise.audioToSpeak)
@@ -326,12 +332,17 @@ fun LessonExerciseScreen(
                         Icon(imageVector = Icons.Default.Close, contentDescription = "Tutup", tint = SlateGray)
                     }
 
-                    // Combo / Encouragement Text
-                    AnimatedVisibility(
-                        visible = true,
-                        enter = fadeIn() + scaleIn(),
-                        exit = fadeOut()
-                    ) {
+                    // Combo / Encouragement Text with bouncy pop transition
+                    val headerKey = if (isReviewMode) {
+                        "rev_${wrongExercises.size - currentReviewIdx}"
+                    } else {
+                        "main_${mainExercises.size - currentExerciseIdx}_$comboCount"
+                    }
+                    AnimatedContent(
+                        targetState = headerKey,
+                        transitionSpec = { HaloHanziMotionSpecs.comboHeaderTransition() },
+                        label = "comboHeaderMotion"
+                    ) { _ ->
                         if (isReviewMode) {
                             val revRemaining = (wrongExercises.size - currentReviewIdx).coerceAtLeast(1)
                             Text(
@@ -398,109 +409,57 @@ fun LessonExerciseScreen(
 
                 Spacer(modifier = Modifier.height(4.dp))
 
-                // Dynamic Fire / Gradient Progress Bar with Target Bullseye
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    verticalAlignment = Alignment.CenterVertically
-                ) {
-                    Box(
-                        modifier = Modifier
-                            .weight(1f)
-                            .height(10.dp)
-                            .clip(RoundedCornerShape(5.dp))
-                            .background(Color(0xFFEEEEEE))
-                    ) {
-                        // Base Green Bar (Color(0xFF00C48C))
-                        Box(
-                            modifier = Modifier
-                                .fillMaxHeight()
-                                .fillMaxWidth(fraction = animatedProgress)
-                                .clip(RoundedCornerShape(5.dp))
-                                .background(Color(0xFF00C48C))
-                        )
-
-                        // Smooth crossfade to Fire/Orange gradient on streak >= 3
-                        if (streakFireTransition > 0f) {
-                            Box(
-                                modifier = Modifier
-                                    .fillMaxHeight()
-                                    .fillMaxWidth(fraction = animatedProgress)
-                                    .clip(RoundedCornerShape(5.dp))
-                                    .graphicsLayer { alpha = streakFireTransition }
-                                    .background(
-                                        brush = Brush.horizontalGradient(
-                                            colors = listOf(
-                                                Color(0xFFFF9800),
-                                                Color(0xFFFF5722),
-                                                Color(0xFFFFEB3B)
-                                            )
-                                        )
-                                    )
-                            )
-                        }
-                    }
-
-                    Spacer(modifier = Modifier.width(6.dp))
-
-                    Icon(
-                        painter = painterResource(R.drawable.ic_target),
-                        contentDescription = "Target",
-                        tint = Color.Unspecified,
-                        modifier = Modifier.size(20.dp)
-                    )
-                }
+                // Smooth progress bar with gloss highlight & tip sparkle burst on increment
+                HaloHanziExerciseProgressBar(
+                    progress = animatedProgress,
+                    streakFireTransition = streakFireTransition,
+                    burstTrigger = correctPulseCount
+                )
             }
         },
         bottomBar = {
-            // BOTTOM BAR / FEEDBACK SHEET with tactile shake on incorrect answer
-            Column(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .shake(isSubmitted && !isCorrect) // Shake animation if wrong!
-                    .background(
-                        when {
-                            isSubmitted && isCorrect -> Color(0xFFE6F8F0)
-                            isSubmitted && !isCorrect -> Color(0xFFFFEEEE)
-                            else -> MaterialTheme.colorScheme.surface
-                        }
-                    )
-                    .navigationBarsPadding()
-                    .padding(horizontal = 20.dp, vertical = 14.dp)
-            ) {
-                if (isSubmitted) {
-                    // Result Header (Luar biasa! / Mantap!)
-                    Row(
-                        modifier = Modifier.fillMaxWidth(),
-                        horizontalArrangement = Arrangement.SpaceBetween,
-                        verticalAlignment = Alignment.CenterVertically
-                    ) {
-                        Row(verticalAlignment = Alignment.CenterVertically) {
-                            Box(
-                                modifier = Modifier
-                                    .size(32.dp)
-                                    .graphicsLayer {
-                                        scaleX = checkmarkScale
-                                        scaleY = checkmarkScale
-                                    }
-                                    .clip(CircleShape)
-                                    .background(if (isCorrect) Color(0xFF00C48C) else RubyCoral),
-                                contentAlignment = Alignment.Center
-                            ) {
-                                Icon(
-                                    imageVector = if (isCorrect) Icons.Default.Check else Icons.Default.Close,
-                                    contentDescription = null,
-                                    tint = Color.White,
-                                    modifier = Modifier.size(20.dp)
+            // Animated bottom bar / feedback sheet with spring slide-up and error shake
+            AnimatedContent(
+                targetState = isSubmitted,
+                transitionSpec = {
+                    HaloHanziMotionSpecs.feedbackSheetTransition(isEnteringFeedback = targetState)
+                },
+                label = "answerFeedbackSheetTransition"
+            ) { submitted ->
+                Column(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .shake(submitted && !isCorrect)
+                        .background(
+                            when {
+                                submitted && isCorrect -> Color(0xFFE6F8F0)
+                                submitted && !isCorrect -> Color(0xFFFFEEEE)
+                                else -> MaterialTheme.colorScheme.surface
+                            }
+                        )
+                        .navigationBarsPadding()
+                        .padding(horizontal = 20.dp, vertical = 14.dp)
+                ) {
+                    if (submitted) {
+                        // Result Header (Luar biasa! / Mantap!)
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            horizontalArrangement = Arrangement.SpaceBetween,
+                            verticalAlignment = Alignment.CenterVertically
+                        ) {
+                            Row(verticalAlignment = Alignment.CenterVertically) {
+                                HaloHanziAnswerBadge(
+                                    isCorrect = isCorrect,
+                                    triggerKey = "${exercise.id}_${submitted}_$correctPulseCount"
+                                )
+                                Spacer(modifier = Modifier.width(6.dp))
+                                Text(
+                                    text = if (isCorrect) (if (exercise.id == "u1_l5_p1_q2") "Bagus!" else if (comboCount > 2) "Mantap!" else "Luar biasa!") else "Belum tepat!",
+                                    fontSize = 19.sp,
+                                    fontWeight = FontWeight.Bold,
+                                    color = if (isCorrect) Color(0xFF008966) else RubyCoral
                                 )
                             }
-                            Spacer(modifier = Modifier.width(10.dp))
-                            Text(
-                                text = if (isCorrect) (if (exercise.id == "u1_l5_p1_q2") "Bagus!" else if (comboCount > 2) "Mantap!" else "Luar biasa!") else "Belum tepat!",
-                                fontSize = 19.sp,
-                                fontWeight = FontWeight.Bold,
-                                color = if (isCorrect) Color(0xFF008966) else RubyCoral
-                            )
-                        }
 
                         Row {
                             IconButton(onClick = {}) {
@@ -616,6 +575,7 @@ fun LessonExerciseScreen(
                                 if (canCheck) {
                                     Modifier.bouncyClick {
                                         if (isMatchPairsAllDone) {
+                                            correctPulseCount++
                                             if (!isReviewMode && !answeredExerciseIds.contains(exercise.id)) {
                                                 answeredExerciseIds.add(exercise.id)
                                                 if (wrongExercises.none { it.id == exercise.id }) {
@@ -641,12 +601,21 @@ fun LessonExerciseScreen(
                     }
                 }
             }
+            }
         }
     ) { innerPadding ->
+        val exerciseTransitionKey = "${exercise.id}_${isReviewMode}_$currentReviewIdx"
+        AnimatedContent(
+            targetState = exerciseTransitionKey,
+            transitionSpec = { HaloHanziMotionSpecs.stageSlideTransition() },
+            modifier = Modifier
+                .fillMaxSize()
+                .padding(innerPadding),
+            label = "haloHanziStageExerciseTransition"
+        ) { _ ->
         Column(
             modifier = Modifier
                 .fillMaxSize()
-                .padding(innerPadding)
                 .padding(horizontal = 20.dp, vertical = 10.dp)
                 .verticalScroll(rememberScrollState()),
             horizontalAlignment = Alignment.CenterHorizontally
@@ -801,16 +770,39 @@ fun LessonExerciseScreen(
                                 val isSelected = selectedPictureId == opt.id
                                 val isTwoOptions = exercise.pictureOptions.size == 2
                                 val boxHeight = if (isTwoOptions) 150.dp else 118.dp
+                                val isCorrectSelected = isSubmitted && isSelected && opt.isCorrect
+                                val isWrongSelected = isSubmitted && isSelected && !opt.isCorrect
+
+                                val cardBorderColor by animateColorAsState(
+                                    targetValue = when {
+                                        isCorrectSelected -> Color(0xFF00C48C)
+                                        isWrongSelected -> RubyCoral
+                                        isSelected -> Color(0xFF007AFF)
+                                        else -> Color(0xFFE2E8F0)
+                                    },
+                                    animationSpec = tween(durationMillis = 200),
+                                    label = "picCardBorder"
+                                )
+                                val cardContainerColor by animateColorAsState(
+                                    targetValue = when {
+                                        isCorrectSelected -> Color(0xFFE6F8F0)
+                                        isWrongSelected -> Color(0xFFFFEEEE)
+                                        else -> Color.White
+                                    },
+                                    animationSpec = tween(durationMillis = 200),
+                                    label = "picCardBg"
+                                )
 
                                 Card(
                                     shape = RoundedCornerShape(18.dp),
-                                    colors = CardDefaults.cardColors(containerColor = Color.White),
+                                    colors = CardDefaults.cardColors(containerColor = cardContainerColor),
                                     elevation = CardDefaults.cardElevation(defaultElevation = if (isSelected) 3.dp else 1.dp),
                                     modifier = Modifier
                                         .weight(1f)
+                                        .shake(isWrongSelected)
                                         .border(
                                             width = if (isSelected) 2.5.dp else 1.2.dp,
-                                            color = if (isSelected) Color(0xFF007AFF) else Color(0xFFE2E8F0),
+                                            color = cardBorderColor,
                                             shape = RoundedCornerShape(18.dp)
                                         )
                                         .bouncyClick {
@@ -819,6 +811,7 @@ fun LessonExerciseScreen(
                                             }
                                         }
                                 ) {
+                                    Box(modifier = Modifier.fillMaxWidth()) {
                                     Column(
                                         horizontalAlignment = Alignment.CenterHorizontally,
                                         modifier = Modifier.fillMaxWidth()
@@ -853,10 +846,22 @@ fun LessonExerciseScreen(
                                                 fontFamily = NunitoFontFamily,
                                                 fontSize = 16.sp,
                                                 fontWeight = FontWeight.Bold,
-                                                color = if (isSelected) Color(0xFF007AFF) else DeepNavy,
+                                                color = when {
+                                                    isWrongSelected -> RubyCoral
+                                                    isCorrectSelected -> Color(0xFF008966)
+                                                    isSelected -> Color(0xFF007AFF)
+                                                    else -> DeepNavy
+                                                },
                                                 textAlign = TextAlign.Center
                                             )
                                         }
+                                    }
+                                    HaloHanziOptionSparkle(
+                                        visible = isCorrectSelected,
+                                        modifier = Modifier
+                                            .align(Alignment.TopEnd)
+                                            .padding(6.dp)
+                                    )
                                     }
                                 }
                             }
@@ -1743,6 +1748,7 @@ fun LessonExerciseScreen(
                     ttsManager = ttsManager
                 )
             }
+        }
         }
     }
 }
