@@ -108,7 +108,7 @@ val bab47Stage4Part1Exercises = listOf(
         correctAnswer = "jam pelajaran",
         audioToSpeak = "节",
         pictureOptions = listOf(
-            PictureOption("u47_s4_p1_opt7_1", "jam pelajaran", "", R.drawable.ic_edu_study, true),
+            PictureOption("u47_s4_p1_opt7_1", "jam pelajaran", "", R.drawable.art_edu_study, true),
             PictureOption("u47_s4_p1_opt7_2", "lukisan", "", R.drawable.art_hobby_painting, false),
             PictureOption("u47_s4_p1_opt3", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u47_s4_p1_opt4", "anak", "", R.drawable.art_child_girl, false)

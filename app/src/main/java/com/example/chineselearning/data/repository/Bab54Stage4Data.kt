@@ -242,7 +242,7 @@ val bab54Stage4Part2Exercises = listOf(
         correctAnswer = "guna tujuan",
         audioToSpeak = "为了",
         pictureOptions = listOf(
-            PictureOption("u54_s4_p2_opt7_1", "guna tujuan", "", R.drawable.ic_edu_study, true),
+            PictureOption("u54_s4_p2_opt7_1", "guna tujuan", "", R.drawable.art_edu_study, true),
             PictureOption("u54_s4_p2_opt7_2", "wajah", "", R.drawable.art_body_face, false),
             PictureOption("u54_s4_p2_opt7_3", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u54_s4_p2_opt7_4", "hujan", "", R.drawable.ic_weather_raining, false)

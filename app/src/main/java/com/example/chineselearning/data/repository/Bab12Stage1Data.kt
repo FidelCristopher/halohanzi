@@ -111,7 +111,7 @@ val bab12Stage1Part1Exercises = listOf(
             PictureOption("u12_s1_p1_opt7_1", "bekerja", "", R.drawable.ic_work_job, true),
             PictureOption("u12_s1_p1_opt7_2", "tidur", "", R.drawable.art_action_sleep, false),
             PictureOption("u12_s1_p1_opt7_3", "makan", "", R.drawable.art_action_eat, false),
-            PictureOption("u12_s1_p1_opt7_4", "belajar", "", R.drawable.ic_edu_study, false)
+            PictureOption("u12_s1_p1_opt7_4", "belajar", "", R.drawable.art_edu_study, false)
         )
     ),
 

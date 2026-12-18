@@ -259,7 +259,7 @@ val bab45Stage4Part2Exercises = listOf(
         correctAnswer = "tenang lega",
         audioToSpeak = "放心",
         pictureOptions = listOf(
-            PictureOption("u45_s4_p2_opt7_1", "tenang lega", "", R.drawable.ic_med_comfort_healthy, true),
+            PictureOption("u45_s4_p2_opt7_1", "tenang lega", "", R.drawable.art_med_healthy, true),
             PictureOption("u45_s4_p2_opt7_2", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u45_s4_p2_opt3", "anak", "", R.drawable.art_child_girl, false),
             PictureOption("u45_s4_p2_opt4", "kakek", "", R.drawable.art_fam_grandfather, false)

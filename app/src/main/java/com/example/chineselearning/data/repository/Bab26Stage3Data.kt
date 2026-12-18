@@ -18,7 +18,7 @@ val bab26Stage3Part1Exercises = listOf(
         correctAnswer = "membantu / menolong",
         audioToSpeak = "帮",
         pictureOptions = listOf(
-            PictureOption("u26_s3_p1_opt1", "membantu", "", R.drawable.ic_med_comfort_healthy, true),
+            PictureOption("u26_s3_p1_opt1", "membantu", "", R.drawable.art_med_healthy, true),
             PictureOption("u26_s3_p1_opt2", "istirahat", "", R.drawable.ic_med_rest_sleep, false),
             PictureOption("u26_s3_p1_opt3", "obat", "", R.drawable.ic_med_pharmacy_drug, false),
             PictureOption("u26_s3_p1_opt4", "ranjang", "", R.drawable.ic_med_bed_rest, false)
@@ -108,7 +108,7 @@ val bab26Stage3Part1Exercises = listOf(
         correctAnswer = "memberi bantuan",
         audioToSpeak = "帮忙",
         pictureOptions = listOf(
-            PictureOption("u26_s3_p1_opt7_1", "bantuan", "", R.drawable.ic_med_comfort_healthy, true),
+            PictureOption("u26_s3_p1_opt7_1", "bantuan", "", R.drawable.art_med_healthy, true),
             PictureOption("u26_s3_p1_opt7_2", "pusing", "", R.drawable.ic_med_headache, false),
             PictureOption("u26_s3_p1_opt7_3", "ranjang", "", R.drawable.ic_med_bed_rest, false),
             PictureOption("u26_s3_p1_opt7_4", "obat", "", R.drawable.ic_med_pharmacy_drug, false)
@@ -261,7 +261,7 @@ val bab26Stage3Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u26_s3_p2_opt7_1", "menunggu", "", R.drawable.ic_med_rest_sleep, true),
             PictureOption("u26_s3_p2_opt7_2", "obat", "", R.drawable.ic_med_pharmacy_drug, false),
-            PictureOption("u26_s3_p2_opt7_3", "sehat", "", R.drawable.ic_med_comfort_healthy, false),
+            PictureOption("u26_s3_p2_opt7_3", "sehat", "", R.drawable.art_med_healthy, false),
             PictureOption("u26_s3_p2_opt7_4", "ranjang", "", R.drawable.ic_med_bed_rest, false)
         )
     ),

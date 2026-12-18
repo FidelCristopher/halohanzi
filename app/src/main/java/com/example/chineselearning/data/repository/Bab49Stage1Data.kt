@@ -170,7 +170,7 @@ val bab49Stage1Part2Exercises = listOf(
         audioToSpeak = "凉快",
         pictureOptions = listOf(
             PictureOption("u49_s1_p2_opt1", "sejuk", "", R.drawable.art_weather_cold, true),
-            PictureOption("u49_s1_p2_opt2", "panas", "", R.drawable.ic_weather_hot, false),
+            PictureOption("u49_s1_p2_opt2", "panas", "", R.drawable.art_weather_hot, false),
             PictureOption("u49_s1_p2_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u49_s1_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )

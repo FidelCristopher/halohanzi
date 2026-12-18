@@ -109,7 +109,7 @@ val bab16Stage6Part1Exercises = listOf(
         audioToSpeak = "看病",
         pictureOptions = listOf(
             PictureOption("u16_s6_p1_opt7_1", "berobat", "", R.drawable.ic_med_doctor, true),
-            PictureOption("u16_s6_p1_opt7_2", "belajar", "", R.drawable.ic_edu_study, false),
+            PictureOption("u16_s6_p1_opt7_2", "belajar", "", R.drawable.art_edu_study, false),
             PictureOption("u16_s6_p1_opt7_3", "makan", "", R.drawable.art_action_eat, false),
             PictureOption("u16_s6_p1_opt7_4", "tidur", "", R.drawable.art_action_sleep, false)
         )

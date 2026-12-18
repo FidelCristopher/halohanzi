@@ -108,7 +108,7 @@ val bab9Stage5Part1Exercises = listOf(
         correctAnswer = "di depan",
         audioToSpeak = "前面",
         pictureOptions = listOf(
-            PictureOption("u9_s5_p1_opt7_1", "di depan", "", R.drawable.ic_pos_front, true),
+            PictureOption("u9_s5_p1_opt7_1", "di depan", "", R.drawable.art_pos_front, true),
             PictureOption("u9_s5_p1_opt7_2", "di belakang", "", R.drawable.ic_pos_back, false),
             PictureOption("u9_s5_p1_opt7_3", "di atas", "", R.drawable.art_pos_up, false),
             PictureOption("u9_s5_p1_opt7_4", "di bawah", "", R.drawable.art_pos_down, false)
@@ -259,7 +259,7 @@ val bab9Stage5Part2Exercises = listOf(
         correctAnswer = "di depan",
         audioToSpeak = "前面",
         pictureOptions = listOf(
-            PictureOption("u9_s5_p2_opt7_1", "di depan", "", R.drawable.ic_pos_front, true),
+            PictureOption("u9_s5_p2_opt7_1", "di depan", "", R.drawable.art_pos_front, true),
             PictureOption("u9_s5_p2_opt7_2", "di belakang", "", R.drawable.ic_pos_back, false),
             PictureOption("u9_s5_p2_opt7_3", "di dalam", "", R.drawable.art_pos_in, false),
             PictureOption("u9_s5_p2_opt7_4", "di luar", "", R.drawable.art_pos_out, false)

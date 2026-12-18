@@ -104,7 +104,7 @@ val bab55Stage5Part1Exercises = listOf(
             PictureOption("u55_s5_p1_opt7_1", "sebentar lagi", "", R.drawable.ic_hourglass_duration, true),
             PictureOption("u55_s5_p1_opt7_2", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u55_s5_p1_opt7_3", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u55_s5_p1_opt7_4", "cerah", "", R.drawable.ic_weather_sunny_clear, false)
+            PictureOption("u55_s5_p1_opt7_4", "cerah", "", R.drawable.art_weather_sunny, false)
         )
     ),
 

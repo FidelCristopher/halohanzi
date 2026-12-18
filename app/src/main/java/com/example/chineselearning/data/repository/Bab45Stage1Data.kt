@@ -169,7 +169,7 @@ val bab45Stage1Part2Exercises = listOf(
         correctAnswer = "keluar RS",
         audioToSpeak = "出院",
         pictureOptions = listOf(
-            PictureOption("u45_s1_p2_opt1", "keluar RS", "", R.drawable.ic_med_comfort_healthy, true),
+            PictureOption("u45_s1_p2_opt1", "keluar RS", "", R.drawable.art_med_healthy, true),
             PictureOption("u45_s1_p2_opt2", "rumah sakit", "", R.drawable.ic_place_hospital, false),
             PictureOption("u45_s1_p2_opt3", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u45_s1_p2_opt4", "anak", "", R.drawable.art_child_girl, false)
@@ -259,7 +259,7 @@ val bab45Stage1Part2Exercises = listOf(
         correctAnswer = "sehat",
         audioToSpeak = "健康",
         pictureOptions = listOf(
-            PictureOption("u45_s1_p2_opt7_1", "sehat", "", R.drawable.ic_med_comfort_healthy, true),
+            PictureOption("u45_s1_p2_opt7_1", "sehat", "", R.drawable.art_med_healthy, true),
             PictureOption("u45_s1_p2_opt7_2", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u45_s1_p2_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u45_s1_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)

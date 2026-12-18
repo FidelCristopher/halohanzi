@@ -20,7 +20,7 @@ val bab30Stage3Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u30_s3_p1_opt1", "frekuensi kali", "", R.drawable.ic_eval_mastery_trophy, true),
             PictureOption("u30_s3_p1_opt2", "pekan", "", R.drawable.art_cal_week_cycle, false),
-            PictureOption("u30_s3_p1_opt3", "cerah", "", R.drawable.ic_weather_sunny_clear, false),
+            PictureOption("u30_s3_p1_opt3", "cerah", "", R.drawable.art_weather_sunny, false),
             PictureOption("u30_s3_p1_opt4", "10.000", "", R.drawable.ic_fin_ten_thousand, false)
         )
     ),
@@ -111,7 +111,7 @@ val bab30Stage3Part1Exercises = listOf(
             PictureOption("u30_s3_p1_opt7_1", "panggilan sopan", "", R.drawable.ic_eval_mastery_trophy, true),
             PictureOption("u30_s3_p1_opt7_2", "mall", "", R.drawable.ic_shop_mall_plaza, false),
             PictureOption("u30_s3_p1_opt7_3", "pekan", "", R.drawable.art_cal_week_cycle, false),
-            PictureOption("u30_s3_p1_opt7_4", "cerah", "", R.drawable.ic_weather_sunny_clear, false)
+            PictureOption("u30_s3_p1_opt7_4", "cerah", "", R.drawable.art_weather_sunny, false)
         )
     ),
 
@@ -262,7 +262,7 @@ val bab30Stage3Part2Exercises = listOf(
             PictureOption("u30_s3_p2_opt7_1", "dua orang sopan", "", R.drawable.ic_eval_mastery_trophy, true),
             PictureOption("u30_s3_p2_opt7_2", "mall", "", R.drawable.ic_shop_mall_plaza, false),
             PictureOption("u30_s3_p2_opt7_3", "10.000", "", R.drawable.ic_fin_ten_thousand, false),
-            PictureOption("u30_s3_p2_opt7_4", "cerah", "", R.drawable.ic_weather_sunny_clear, false)
+            PictureOption("u30_s3_p2_opt7_4", "cerah", "", R.drawable.art_weather_sunny, false)
         )
     ),
 

@@ -108,7 +108,7 @@ val bab52Stage4Part1Exercises = listOf(
         correctAnswer = "metode",
         audioToSpeak = "方法",
         pictureOptions = listOf(
-            PictureOption("u52_s4_p1_opt7_1", "metode", "", R.drawable.ic_edu_study, true),
+            PictureOption("u52_s4_p1_opt7_1", "metode", "", R.drawable.art_edu_study, true),
             PictureOption("u52_s4_p1_opt7_2", "kalender", "", R.drawable.ic_cal_date, false),
             PictureOption("u52_s4_p1_opt3", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u52_s4_p1_opt4", "anak", "", R.drawable.art_child_girl, false)

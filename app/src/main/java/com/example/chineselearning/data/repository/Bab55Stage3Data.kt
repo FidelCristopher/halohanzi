@@ -103,7 +103,7 @@ val bab55Stage3Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u55_s3_p1_opt7_1", "hari biasa", "", R.drawable.ic_cal_today, true),
             PictureOption("u55_s3_p1_opt7_2", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u55_s3_p1_opt7_3", "cerah", "", R.drawable.ic_weather_sunny_clear, false),
+            PictureOption("u55_s3_p1_opt7_3", "cerah", "", R.drawable.art_weather_sunny, false),
             PictureOption("u55_s3_p1_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),

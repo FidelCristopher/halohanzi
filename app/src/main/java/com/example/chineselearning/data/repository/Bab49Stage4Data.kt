@@ -109,7 +109,7 @@ val bab49Stage4Part1Exercises = listOf(
         audioToSpeak = "变化",
         pictureOptions = listOf(
             PictureOption("u49_s4_p1_opt7_1", "perubahan", "", R.drawable.ic_weather_forecast, true),
-            PictureOption("u49_s4_p1_opt7_2", "panas", "", R.drawable.ic_weather_hot, false),
+            PictureOption("u49_s4_p1_opt7_2", "panas", "", R.drawable.art_weather_hot, false),
             PictureOption("u49_s4_p1_opt3", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u49_s4_p1_opt4", "anak", "", R.drawable.art_child_girl, false)
         )
@@ -260,7 +260,7 @@ val bab49Stage4Part2Exercises = listOf(
         audioToSpeak = "极",
         pictureOptions = listOf(
             PictureOption("u49_s4_p2_opt7_1", "amat sangat", "", R.drawable.art_weather_cold, true),
-            PictureOption("u49_s4_p2_opt7_2", "cerah", "", R.drawable.ic_weather_sunny_clear, false),
+            PictureOption("u49_s4_p2_opt7_2", "cerah", "", R.drawable.art_weather_sunny, false),
             PictureOption("u49_s4_p2_opt3", "nenek", "", R.drawable.art_fam_grandmother, false),
             PictureOption("u49_s4_p2_opt4", "anak", "", R.drawable.art_child_girl, false)
         )

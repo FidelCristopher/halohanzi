@@ -18,7 +18,7 @@ val bab11Stage2Part1Exercises = listOf(
         correctAnswer = "belajar",
         audioToSpeak = "学习",
         pictureOptions = listOf(
-            PictureOption("u11_s2_p1_opt1", "belajar", "", R.drawable.ic_edu_study, true),
+            PictureOption("u11_s2_p1_opt1", "belajar", "", R.drawable.art_edu_study, true),
             PictureOption("u11_s2_p1_opt2", "tidur", "", R.drawable.art_action_sleep, false),
             PictureOption("u11_s2_p1_opt3", "makan", "", R.drawable.art_action_eat, false),
             PictureOption("u11_s2_p1_opt4", "lari", "", R.drawable.ic_trans_go, false)
@@ -108,7 +108,7 @@ val bab11Stage2Part1Exercises = listOf(
         correctAnswer = "kelas / pelajaran",
         audioToSpeak = "课",
         pictureOptions = listOf(
-            PictureOption("u11_s2_p1_opt7_1", "kelas", "", R.drawable.ic_edu_study, true),
+            PictureOption("u11_s2_p1_opt7_1", "kelas", "", R.drawable.art_edu_study, true),
             PictureOption("u11_s2_p1_opt7_2", "makan", "", R.drawable.art_action_eat, false),
             PictureOption("u11_s2_p1_opt7_3", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u11_s2_p1_opt7_4", "tidur", "", R.drawable.art_action_sleep, false)

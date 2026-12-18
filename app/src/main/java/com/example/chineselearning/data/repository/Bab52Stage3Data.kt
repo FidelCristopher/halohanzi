@@ -18,7 +18,7 @@ val bab52Stage3Part1Exercises = listOf(
         correctAnswer = "mengerjakan",
         audioToSpeak = "干",
         pictureOptions = listOf(
-            PictureOption("u52_s3_p1_opt1", "mengerjakan", "", R.drawable.ic_edu_study, true),
+            PictureOption("u52_s3_p1_opt1", "mengerjakan", "", R.drawable.art_edu_study, true),
             PictureOption("u52_s3_p1_opt2", "jam", "", R.drawable.art_calendar_clock, false),
             PictureOption("u52_s3_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u52_s3_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)

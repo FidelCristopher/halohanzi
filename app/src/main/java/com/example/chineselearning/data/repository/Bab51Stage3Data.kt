@@ -259,7 +259,7 @@ val bab51Stage3Part2Exercises = listOf(
         correctAnswer = "berpendapat",
         audioToSpeak = "认为",
         pictureOptions = listOf(
-            PictureOption("u51_s3_p2_opt7_1", "berpendapat", "", R.drawable.ic_edu_study, true),
+            PictureOption("u51_s3_p2_opt7_1", "berpendapat", "", R.drawable.art_edu_study, true),
             PictureOption("u51_s3_p2_opt7_2", "buku", "", R.drawable.ic_story_book_open, false),
             PictureOption("u51_s3_p2_opt3", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u51_s3_p2_opt4", "anak", "", R.drawable.art_child_girl, false)

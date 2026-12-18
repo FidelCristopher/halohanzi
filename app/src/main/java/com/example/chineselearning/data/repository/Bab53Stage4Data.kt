@@ -169,7 +169,7 @@ val bab53Stage4Part2Exercises = listOf(
         correctAnswer = "kemudian",
         audioToSpeak = "然后",
         pictureOptions = listOf(
-            PictureOption("u53_s4_p2_opt1", "kemudian", "", R.drawable.ic_edu_study, true),
+            PictureOption("u53_s4_p2_opt1", "kemudian", "", R.drawable.art_edu_study, true),
             PictureOption("u53_s4_p2_opt2", "jam", "", R.drawable.art_time_clock, false),
             PictureOption("u53_s4_p2_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u53_s4_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)

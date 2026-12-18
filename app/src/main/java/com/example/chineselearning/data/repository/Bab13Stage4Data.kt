@@ -21,7 +21,7 @@ val bab13Stage4Part1Exercises = listOf(
             PictureOption("u13_s4_p1_opt1", "amat sangat", "", R.drawable.ic_weather_really_good, true),
             PictureOption("u13_s4_p1_opt2", "sedikit", "", R.drawable.ic_shop_little_bit, false),
             PictureOption("u13_s4_p1_opt3", "dingin", "", R.drawable.art_weather_cold, false),
-            PictureOption("u13_s4_p1_opt4", "panas", "", R.drawable.ic_weather_hot, false)
+            PictureOption("u13_s4_p1_opt4", "panas", "", R.drawable.art_weather_hot, false)
         )
     ),
 
@@ -262,7 +262,7 @@ val bab13Stage4Part2Exercises = listOf(
             PictureOption("u13_s4_p2_opt7_1", "sungguh bagus", "", R.drawable.ic_weather_really_good, true),
             PictureOption("u13_s4_p2_opt7_2", "hujan", "", R.drawable.art_weather_rain, false),
             PictureOption("u13_s4_p2_opt7_3", "dingin", "", R.drawable.art_weather_cold, false),
-            PictureOption("u13_s4_p2_opt7_4", "panas", "", R.drawable.ic_weather_hot, false)
+            PictureOption("u13_s4_p2_opt7_4", "panas", "", R.drawable.art_weather_hot, false)
         )
     ),
 

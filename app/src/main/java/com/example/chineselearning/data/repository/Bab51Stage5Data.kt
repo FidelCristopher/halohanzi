@@ -108,7 +108,7 @@ val bab51Stage5Part1Exercises = listOf(
         correctAnswer = "sulit",
         audioToSpeak = "难",
         pictureOptions = listOf(
-            PictureOption("u51_s5_p1_opt7_1", "sulit", "", R.drawable.ic_edu_study, true),
+            PictureOption("u51_s5_p1_opt7_1", "sulit", "", R.drawable.art_edu_study, true),
             PictureOption("u51_s5_p1_opt7_2", "piala", "", R.drawable.art_trophy_celebration, false),
             PictureOption("u51_s5_p1_opt3", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u51_s5_p1_opt4", "anak", "", R.drawable.art_child_girl, false)

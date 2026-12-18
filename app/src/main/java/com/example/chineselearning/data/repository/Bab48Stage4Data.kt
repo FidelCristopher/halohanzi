@@ -259,7 +259,7 @@ val bab48Stage4Part2Exercises = listOf(
         correctAnswer = "akhiran kata",
         audioToSpeak = "子",
         pictureOptions = listOf(
-            PictureOption("u48_s4_p2_opt7_1", "akhiran kata", "", R.drawable.ic_edu_study, true),
+            PictureOption("u48_s4_p2_opt7_1", "akhiran kata", "", R.drawable.art_edu_study, true),
             PictureOption("u48_s4_p2_opt7_2", "burung", "", R.drawable.ic_nature_bird_singing, false),
             PictureOption("u48_s4_p2_opt3", "nenek", "", R.drawable.art_fam_grandmother, false),
             PictureOption("u48_s4_p2_opt4", "anak", "", R.drawable.art_child_girl, false)

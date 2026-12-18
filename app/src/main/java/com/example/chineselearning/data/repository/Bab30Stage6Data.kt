@@ -111,7 +111,7 @@ val bab30Stage6Part1Exercises = listOf(
             PictureOption("u30_s6_p1_opt7_1", "mall", "", R.drawable.ic_shop_mall_plaza, true),
             PictureOption("u30_s6_p1_opt7_2", "trofi", "", R.drawable.ic_eval_mastery_trophy, false),
             PictureOption("u30_s6_p1_opt7_3", "10.000", "", R.drawable.ic_fin_ten_thousand, false),
-            PictureOption("u30_s6_p1_opt7_4", "cerah", "", R.drawable.ic_weather_sunny_clear, false)
+            PictureOption("u30_s6_p1_opt7_4", "cerah", "", R.drawable.art_weather_sunny, false)
         )
     ),
 

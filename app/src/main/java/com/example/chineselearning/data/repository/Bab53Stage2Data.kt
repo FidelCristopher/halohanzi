@@ -18,7 +18,7 @@ val bab53Stage2Part1Exercises = listOf(
         correctAnswer = "asalkan",
         audioToSpeak = "只要",
         pictureOptions = listOf(
-            PictureOption("u53_s2_p1_opt1", "asalkan", "", R.drawable.ic_edu_study, true),
+            PictureOption("u53_s2_p1_opt1", "asalkan", "", R.drawable.art_edu_study, true),
             PictureOption("u53_s2_p1_opt2", "jam", "", R.drawable.art_calendar_clock, false),
             PictureOption("u53_s2_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u53_s2_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)

@@ -18,7 +18,7 @@ val bab20Stage2Part1Exercises = listOf(
         correctAnswer = "bagian depan / di depan",
         audioToSpeak = "前面",
         pictureOptions = listOf(
-            PictureOption("u20_s2_p1_opt1", "di depan", "", R.drawable.ic_pos_front, true),
+            PictureOption("u20_s2_p1_opt1", "di depan", "", R.drawable.art_pos_front, true),
             PictureOption("u20_s2_p1_opt2", "di belakang", "", R.drawable.ic_pos_back, false),
             PictureOption("u20_s2_p1_opt3", "di kiri", "", R.drawable.ic_pos_left, false),
             PictureOption("u20_s2_p1_opt4", "di kanan", "", R.drawable.ic_pos_right, false)
@@ -109,7 +109,7 @@ val bab20Stage2Part1Exercises = listOf(
         audioToSpeak = "后面",
         pictureOptions = listOf(
             PictureOption("u20_s2_p1_opt7_1", "di belakang", "", R.drawable.ic_pos_back, true),
-            PictureOption("u20_s2_p1_opt7_2", "di depan", "", R.drawable.ic_pos_front, false),
+            PictureOption("u20_s2_p1_opt7_2", "di depan", "", R.drawable.art_pos_front, false),
             PictureOption("u20_s2_p1_opt7_3", "di kanan", "", R.drawable.ic_pos_right, false),
             PictureOption("u20_s2_p1_opt7_4", "di kiri", "", R.drawable.ic_pos_left, false)
         )

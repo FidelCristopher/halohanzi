@@ -169,7 +169,7 @@ val bab45Stage5Part2Exercises = listOf(
         correctAnswer = "penting",
         audioToSpeak = "重要",
         pictureOptions = listOf(
-            PictureOption("u45_s5_p2_opt1", "penting", "", R.drawable.ic_med_comfort_healthy, true),
+            PictureOption("u45_s5_p2_opt1", "penting", "", R.drawable.art_med_healthy, true),
             PictureOption("u45_s5_p2_opt2", "rumah sakit", "", R.drawable.ic_place_hospital, false),
             PictureOption("u45_s2_p2_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u45_s5_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)

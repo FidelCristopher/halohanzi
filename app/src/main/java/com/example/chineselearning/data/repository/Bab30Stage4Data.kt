@@ -111,7 +111,7 @@ val bab30Stage4Part1Exercises = listOf(
             PictureOption("u30_s4_p1_opt7_1", "langsung", "", R.drawable.ic_eval_mastery_trophy, true),
             PictureOption("u30_s4_p1_opt7_2", "pekan", "", R.drawable.art_cal_week_cycle, false),
             PictureOption("u30_s4_p1_opt7_3", "mendung", "", R.drawable.ic_weather_overcast_cloud, false),
-            PictureOption("u30_s4_p1_opt7_4", "cerah", "", R.drawable.ic_weather_sunny_clear, false)
+            PictureOption("u30_s4_p1_opt7_4", "cerah", "", R.drawable.art_weather_sunny, false)
         )
     ),
 
@@ -262,7 +262,7 @@ val bab30Stage4Part2Exercises = listOf(
             PictureOption("u30_s4_p2_opt7_1", "terbuka", "", R.drawable.ic_eval_mastery_trophy, true),
             PictureOption("u30_s4_p2_opt7_2", "pekan", "", R.drawable.art_cal_week_cycle, false),
             PictureOption("u30_s4_p2_opt7_3", "mall", "", R.drawable.ic_shop_mall_plaza, false),
-            PictureOption("u30_s4_p2_opt7_4", "cerah", "", R.drawable.ic_weather_sunny_clear, false)
+            PictureOption("u30_s4_p2_opt7_4", "cerah", "", R.drawable.art_weather_sunny, false)
         )
     ),
 

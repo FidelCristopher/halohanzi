@@ -20,7 +20,7 @@ val bab20Stage1Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u20_s1_p1_opt1", "sebelah kiri", "", R.drawable.ic_pos_left, true),
             PictureOption("u20_s1_p1_opt2", "sebelah kanan", "", R.drawable.ic_pos_right, false),
-            PictureOption("u20_s1_p1_opt3", "di depan", "", R.drawable.ic_pos_front, false),
+            PictureOption("u20_s1_p1_opt3", "di depan", "", R.drawable.art_pos_front, false),
             PictureOption("u20_s1_p1_opt4", "di belakang", "", R.drawable.ic_pos_back, false)
         )
     ),
@@ -171,7 +171,7 @@ val bab20Stage1Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u20_s1_p2_opt1", "sebelah kanan", "", R.drawable.ic_pos_right, true),
             PictureOption("u20_s1_p2_opt2", "sebelah kiri", "", R.drawable.ic_pos_left, false),
-            PictureOption("u20_s1_p2_opt3", "di depan", "", R.drawable.ic_pos_front, false),
+            PictureOption("u20_s1_p2_opt3", "di depan", "", R.drawable.art_pos_front, false),
             PictureOption("u20_s1_p2_opt4", "di belakang", "", R.drawable.ic_pos_back, false)
         )
     ),
@@ -261,7 +261,7 @@ val bab20Stage1Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u20_s1_p2_opt7_1", "kanan", "", R.drawable.ic_pos_right, true),
             PictureOption("u20_s1_p2_opt7_2", "kiri", "", R.drawable.ic_pos_left, false),
-            PictureOption("u20_s1_p2_opt7_3", "depan", "", R.drawable.ic_pos_front, false),
+            PictureOption("u20_s1_p2_opt7_3", "depan", "", R.drawable.art_pos_front, false),
             PictureOption("u20_s1_p2_opt7_4", "belakang", "", R.drawable.ic_pos_back, false)
         )
     ),

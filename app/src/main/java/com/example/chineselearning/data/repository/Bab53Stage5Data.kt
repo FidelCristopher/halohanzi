@@ -169,7 +169,7 @@ val bab53Stage5Part2Exercises = listOf(
         correctAnswer = "sebenarnya",
         audioToSpeak = "其实",
         pictureOptions = listOf(
-            PictureOption("u53_s5_p2_opt1", "sebenarnya", "", R.drawable.ic_edu_study, true),
+            PictureOption("u53_s5_p2_opt1", "sebenarnya", "", R.drawable.art_edu_study, true),
             PictureOption("u53_s5_p2_opt2", "jam", "", R.drawable.art_time_clock, false),
             PictureOption("u53_s5_p2_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u53_s5_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
