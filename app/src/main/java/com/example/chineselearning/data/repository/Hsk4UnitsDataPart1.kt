@@ -605,6 +605,105 @@ val hsk4UnitsPart1: List<UnitCourse> by lazy {
                     exercisesPart2 = bab61Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 62: Penelitian, Ujian & Prestasi Belajar (学术研究、考试评估与学业)
+        UnitCourse(
+            id = "unit_62",
+            unitNumber = 62,
+            title = "Penelitian, Ujian & Prestasi",
+            subtitle = "Pendaftaran ujian, hafalan, riset ilmiah, nilai akademik, belajar mandiri, dan bukti kompetensi",
+            bannerTitle = "Penelitian, Ujian & Prestasi",
+            emoji = "📝",
+            level = "Level 62 (HSK 4)",
+            story = stories.getOrElse(61) { stories.first() },
+            nodes = listOf(
+                PathNode("u62_n1", "Daftar Ujian, Hafal & Tulis", Color(0xFF00BFA5), NodeIconType.CAP, isCompleted = false, lessonId = "u62_l1"),
+                PathNode("u62_n2", "Capai, Survei, Cara & Nilai", Color(0xFF00BFA5), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u62_l2"),
+                PathNode("u62_n3", "Gaokao, Lewat, Soal & Sekalian", Color(0xFF00BFA5), NodeIconType.CAP, isCompleted = false, lessonId = "u62_l3"),
+                PathNode("u62_n4", "Lulus, Apapun, Riset & Pratinjau", Color(0xFF00BFA5), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u62_l4"),
+                PathNode("u62_n5", "Sertifikat, Bukti & Belajar Mandiri", Color(0xFF00BFA5), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u62_l5"),
+                PathNode("u62_n6", "Kuis Cerita Bab 62", Color(0xFF00BFA5), NodeIconType.BOOK, isCompleted = false, lessonId = "u62_l1"),
+                PathNode("u62_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u62_l1"),
+                PathNode("u62_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u62_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u62_l1",
+                    title = "Fondasi Kosakata Inti Bab 62",
+                    subtitle = "Kosakata 报考, 背, 笔试, dan 不论",
+                    grammarNote = "Persiapan ujian & konjungsi tak bersyarat: 报考 (bàokǎo - mendaftar ujian seleksi), 背 (bēi/bèi - menghafal/menggendong), 笔试 (bǐshì - ujian tertulis), 不论 (búlùn - tidak peduli / apapun).",
+                    newWords = listOf(
+                        Word("w62_1", "报考", "bàokǎo", "Mendaftar ujian", "Akademik", "她决定今年报考北京大学。", "Tā juédìng jīnnián bàokǎo Běijīng dàxué.", "Dia memutuskan mendaftar ujian Univ. Beijing tahun ini."),
+                        Word("w62_2", "背", "bēi", "Menghafal / menggendong", "Belajar", "他每天早上都大声背生词。", "Tā měitiān zǎoshang dōu dàshēng bèi shēngcí.", "Setiap pagi dia menghafal kosakata baru dengan lantang."),
+                        Word("w62_3", "笔试", "bǐshì", "Ujian tertulis", "Evaluasi", "笔试成绩下周就会公布。", "Bǐshì chéngjì xiàzhōu jiù huì gōngbù.", "Nilai ujian tertulis akan diumumkan minggu depan."),
+                        Word("w62_4", "不论", "búlùn", "Tidak peduli / apapun", "Konjungsi", "不论遇到什么困难我们都要坚持。", "Búlùn yùdào shénme kùnnan wǒmen dōu yào jiānchí.", "Apapun kesulitan yang dihadapi, kita harus bertahan.")
+                    ),
+                    exercises = bab62Stage1Part1Exercises,
+                    exercisesPart1 = bab62Stage1Part1Exercises,
+                    exercisesPart2 = bab62Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u62_l2",
+                    title = "Ekspansi Konteks & Kolokasi Bab 62",
+                    subtitle = "Kosakata 达到, 调查, 方式, dan 分数",
+                    grammarNote = "Target capaian & riset evaluasi: 达到 (dádào - mencapai standar), 调查 (diàochá - survei/investigasi), 方式 (fāngshì - cara/metode), 分数 (fēnshù - skor/nilai angka).",
+                    newWords = listOf(
+                        Word("w62_5", "达到", "dádào", "Mencapai", "Prestasi", "她的汉语水平已经达到了高级。", "Tā de Hànyǔ shuǐpíng yǐjīng dádào le gāojí.", "Tingkat bahasa Mandarinnya sudah mencapai level mahir."),
+                        Word("w62_6", "调查", "diàochá", "Survei / penyelidikan", "Penelitian", "研究小组正在进行问卷调查。", "Yánjiū xiǎozǔ zhèngzài jìnxíng wènjuàn diàochá.", "Tim riset sedang melakukan survei kuesioner."),
+                        Word("w62_7", "方式", "fāngshì", "Cara / metode", "Strategi", "找到适合自己的学习方式很重要。", "Zhǎodào shìhé zìjǐ de xuéxí fāngshì hěn zhòngyào.", "Menemukan metode belajar yang cocok sangat penting."),
+                        Word("w62_8", "分数", "fēnshù", "Nilai / skor", "Evaluasi", "这次期末考试她的分数非常高。", "Zhècì qīmò kǎoshì tā de fēnshù fēicháng gāo.", "Skor ujian akhir semesternya kali ini sangat tinggi.")
+                    ),
+                    exercises = bab62Stage2Part1Exercises,
+                    exercisesPart1 = bab62Stage2Part1Exercises,
+                    exercisesPart2 = bab62Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u62_l3",
+                    title = "Penguasaan Pola & Wacana Bab 62",
+                    subtitle = "Kosakata 高考, 路过, 试题, dan 顺便",
+                    grammarNote = "Ujian nasional & aktivitas keseharian: 高考 (gāokǎo - ujian masuk perguruan tinggi), 路过 (lùguò - melintas/lewat), 试题 (shìtí - soal ujian), 顺便 (shùnbiàn - sekalian/mumpung).",
+                    newWords = listOf(
+                        Word("w62_9", "高考", "gāokǎo", "Ujian masuk universitas", "Evaluasi", "高三学生正在积极准备高考。", "Gāosān xuésheng zhèngzài jījí zhǔnbèi gāokǎo.", "Siswa kelas 12 sedang giat mempersiapkan Gaokao."),
+                        Word("w62_10", "路过", "lùguò", "Melintas / lewat", "Tindakan", "我回家的时候刚好路过图书馆。", "Wǒ huíjiā de shíhou gānghǎo lùguò túshūguǎn.", "Saat pulang saya kebetulan melintas di perpustakaan."),
+                        Word("w62_11", "试题", "shìtí", "Soal ujian", "Evaluasi", "今年的数学试题难度比较大。", "Jīnnián de shùxué shìtí nándù bǐjiào dà.", "Tingkat kesulitan soal ujian matematika tahun ini cukup tinggi."),
+                        Word("w62_12", "顺便", "shùnbiàn", "Sekalian / mumpung", "Adverbia", "你去书店时顺便帮我买词典。", "Nǐ qù shūdiàn shí shùnbiàn bāng wǒ mǎi cídiǎn.", "Saat ke toko buku sekalian bantu saya beli kamus.")
+                    ),
+                    exercises = bab62Stage3Part1Exercises,
+                    exercisesPart1 = bab62Stage3Part1Exercises,
+                    exercisesPart2 = bab62Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u62_l4",
+                    title = "Integrasi Kalimat Kompleks Bab 62",
+                    subtitle = "Kosakata 通过, 无论, 研究, dan 预习",
+                    grammarNote = "Kelulusan & disiplin riset: 通过 (tōngguò - lulus/melalui), 无论 (wúlùn - bagaimanapun/apapun + 都), 研究 (yánjiū - meneliti/riset), 预习 (yùxí - mempelajari sebelum kelas).",
+                    newWords = listOf(
+                        Word("w62_13", "通过", "tōngguò", "Lulus / melalui", "Prestasi", "他凭着努力顺利通过了考试。", "Tā píngzhe nǔlì shùnlì tōngguò le kǎoshì.", "Berkat kerja keras dia berhasil lulus ujian."),
+                        Word("w62_14", "无论", "wúlùn", "Apapun / bagaimanapun", "Konjungsi", "无论天气多冷他都坚持跑步。", "Wúlùn tiānqì duō lěng tā dōu jiānchí pǎobù.", "Sedingin apapun cuacanya dia tetap konsisten berlari."),
+                        Word("w62_15", "研究", "yánjiū", "Meneliti / penelitian", "Penelitian", "教授带领我们研究古代历史。", "Jiàoshòu dàilǐng wǒmen yánjiū gǔdài lìshǐ.", "Profesor membimbing kami meneliti sejarah kuno."),
+                        Word("w62_16", "预习", "yùxí", "Mempelajari lebih dulu", "Belajar", "上课前认真预习新课效果很好。", "Shàngkè qián rènzhēn yùxí xīnkè xiàoguǒ hěn hǎo.", "Mempelajari materi baru sebelum kelas hasilnya sangat baik.")
+                    ),
+                    exercises = bab62Stage4Part1Exercises,
+                    exercisesPart1 = bab62Stage4Part1Exercises,
+                    exercisesPart2 = bab62Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u62_l5",
+                    title = "Sintesis & Evaluasi Akhir Bab 62",
+                    subtitle = "Kosakata 证, 证明, 自习, dan 做法",
+                    grammarNote = "Bukti kompetensi & metode mandiri: 证 (zhèng - sertifikat/kartu bukti), 证明 (zhèngmíng - membuktikan/surat keterangan), 自习 (zìxí - belajar mandiri), 做法 (zuòfǎ - pendekatan/cara melakukan).",
+                    newWords = listOf(
+                        Word("w62_17", "证", "zhèng", "Kartu / sertifikat", "Dokumen", "进入图书馆需要出示学生证。", "Jìnrù túshūguǎn xūyào chūshì xuéshengzhèng.", "Masuk perpustakaan perlu menunjukkan kartu mahasiswa."),
+                        Word("w62_18", "证明", "zhèngmíng", "Membuktikan / bukti", "Penelitian", "实验结果证明这个理论是正确的。", "Shíyàn jiéguǒ zhèngmíng zhège lǐlùn shì zhèngquè de.", "Hasil eksperimen membuktikan teori ini benar."),
+                        Word("w62_19", "自习", "zìxí", "Belajar mandiri", "Belajar", "晚饭后许多同学去教室自习。", "Wǎnfàn hòu xǔduō tóngxué qù jiàoshì zìxí.", "Setelah makan malam banyak siswa belajar mandiri di kelas."),
+                        Word("w62_20", "做法", "zuòfǎ", "Cara / pendekatan", "Strategi", "大家都很赞成她这种公平的做法。", "Dàjiā dōu hěn zànchéng tā zhèzhǒng gōngpíng de zuòfǎ.", "Semua sangat menyetujui pendekatannya yang adil ini.")
+                    ),
+                    exercises = bab62Stage5Part1Exercises,
+                    exercisesPart1 = bab62Stage5Part1Exercises,
+                    exercisesPart2 = bab62Stage5Part2Exercises
+                )
+            )
         )
     )
 }
