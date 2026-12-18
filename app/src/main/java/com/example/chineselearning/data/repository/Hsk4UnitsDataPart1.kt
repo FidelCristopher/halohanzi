@@ -308,6 +308,105 @@ val hsk4UnitsPart1: List<UnitCourse> by lazy {
                     exercisesPart2 = bab58Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 59: Karakter Pribadi, Sikap & Watak (性格特质、品德修养与态度)
+        UnitCourse(
+            id = "unit_59",
+            unitNumber = 59,
+            title = "Karakter & Sikap Pribadi",
+            subtitle = "Kepribadian, kejujuran, kesabaran, ketelitian, disiplin ketat, keberanian, dan percaya diri",
+            bannerTitle = "Karakter & Sikap Pribadi",
+            emoji = "🌟",
+            level = "Level 59 (HSK 4)",
+            story = stories.getOrElse(58) { stories.first() },
+            nodes = listOf(
+                PathNode("u59_n1", "Jujur, Tebal & Ceroboh", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u59_l1"),
+                PathNode("u59_n2", "Berani, Positif & Malas", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u59_l2"),
+                PathNode("u59_n3", "Sabar, Watak & Matang", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u59_l3"),
+                PathNode("u59_n4", "Sikap, Teliti & Karakter", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u59_l4"),
+                PathNode("u59_n5", "Ketat, Berani & Percaya Diri", Color(0xFFFFC107), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u59_l5"),
+                PathNode("u59_n6", "Kuis Cerita Bab 59", Color(0xFFFFC107), NodeIconType.BOOK, isCompleted = false, lessonId = "u59_l1"),
+                PathNode("u59_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u59_l1"),
+                PathNode("u59_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u59_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u59_l1",
+                    title = "Fondasi Kosakata Inti Bab 59",
+                    subtitle = "Kosakata 笨, 诚实, 粗, dan 粗心",
+                    grammarNote = "Kontras sifat & integritas: 笨 (bèn - lamban/kurang cerdas), 诚实 (chéngshí - jujur), 粗 (cū - tebal/kasar), 粗心 (cūxīn - ceroboh).",
+                    newWords = listOf(
+                        Word("w59_1", "笨", "bèn", "Kurang cerdas / lamban", "Sifat", "他其实不笨，只是练习得少。", "Tā qíshí bù bèn, zhǐshì liànxí de shǎo.", "Dia sebenarnya tidak bodoh, hanya kurang berlatih."),
+                        Word("w59_2", "诚实", "chéngshí", "Jujur", "Karakter", "诚实是最受大家尊重的品质。", "Chéngshí shì zuì shòu dàjiā zūnzhòng de pǐnzhì.", "Kejujuran adalah sifat yang paling dihormati."),
+                        Word("w59_3", "粗", "cū", "Tebal / kasar", "Sifat", "学校门口那棵老树非常粗。", "Xuéxiào ménkǒu nàkē lǎo shù fēicháng cū.", "Pohon tua di depan sekolah sangat tebal."),
+                        Word("w59_4", "粗心", "cūxīn", "Ceroboh", "Sifat", "做考试题时千万别粗心。", "Zuò kǎoshì tí shí qiānwàn bié cūxīn.", "Saat mengerjakan ujian jangan ceroboh.")
+                    ),
+                    exercises = bab59Stage1Part1Exercises,
+                    exercisesPart1 = bab59Stage1Part1Exercises,
+                    exercisesPart2 = bab59Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u59_l2",
+                    title = "Ekspansi Konteks & Kolokasi Bab 59",
+                    subtitle = "Kosakata 敢, 积极, 将要, dan 懒",
+                    grammarNote = "Inisiatif vs kemalasan: 敢 (gǎn - berani), 积极 (jījí - positif/aktif), 将要 (jiāngyào - akan segera), 懒 (lǎn - malas).",
+                    newWords = listOf(
+                        Word("w59_5", "敢", "gǎn", "Berani", "Sikap", "学习外语要敢于大声开口说。", "Xuéxí wàiyǔ yào gǎn yú dàshēng kāikǒu shuō.", "Belajar bahasa asing harus berani berbicara."),
+                        Word("w59_6", "积极", "jījí", "Positif / aktif", "Sikap", "她总是积极参加班级的活动。", "Tā zǒngshì jījí cānjiā bānjí de huódòng.", "Dia selalu aktif mengikuti kegiatan kelas."),
+                        Word("w59_7", "将要", "jiāngyào", "Akan segera", "Keterangan", "新的学期下周就将要开始了。", "Xīnde xuéqī xiàzhōu jiù jiāngyào kāishǐ le.", "Semester baru akan segera mulai minggu depan."),
+                        Word("w59_8", "懒", "lǎn", "Malas", "Sifat", "天气太冷，他今天懒得出门。", "Tiānqì tài lěng, tā jīntiān lǎn de chūmén.", "Cuaca dingin, hari ini dia malas keluar rumah.")
+                    ),
+                    exercises = bab59Stage2Part1Exercises,
+                    exercisesPart1 = bab59Stage2Part1Exercises,
+                    exercisesPart2 = bab59Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u59_l3",
+                    title = "Aplikasi Kalimat & Wacana Bab 59",
+                    subtitle = "Kosakata 耐心, 脾气, 实在, dan 熟",
+                    grammarNote = "Kesabaran, temperamen & kematangan: 耐心 (nàixīn - sabar), 脾气 (píqi - temperamen/watak), 实在 (shízài - sungguh/jujur), 熟 (shú - matang/masak).",
+                    newWords = listOf(
+                        Word("w59_9", "耐心", "nàixīn", "Sabar", "Karakter", "老师耐心地讲解了这道语法题。", "Lǎoshī nàixīn de jiǎngjiě le zhèdào yǔfǎ tí.", "Guru dengan sabar menjelaskan soal tata bahasa."),
+                        Word("w59_10", "脾气", "píqi", "Temperamen / watak", "Karakter", "他的脾气很温和，很少生气。", "Tāde píqi hěn wēnhé, hěnshǎo shēngqì.", "Wataknya lembut, jarang sekali marah."),
+                        Word("w59_11", "实在", "shízài", "Sungguh / jujur", "Keterangan", "今天的晚霞实在太美丽了。", "Jīntiān de wǎnxiá shízài tài měilì le.", "Senja hari ini sungguh terlalu indah."),
+                        Word("w59_12", "熟", "shú", "Matang", "Sifat", "果园里的苹果都熟了。", "Guǒyuán lǐ de píngguǒ dōu shú le.", "Buah apel di kebun semuanya sudah matang.")
+                    ),
+                    exercises = bab59Stage3Part1Exercises,
+                    exercisesPart1 = bab59Stage3Part1Exercises,
+                    exercisesPart2 = bab59Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u59_l4",
+                    title = "Pendalaman Nuansa & Struktur Bab 59",
+                    subtitle = "Kosakata 态度, 细心, 性, dan 性格",
+                    grammarNote = "Sikap, ketelitian & kepribadian: 态度 (tàidù - sikap), 细心 (xìxīn - teliti/cermat), 性 (xìng - sufiks sifat/kualitas: 重要性), 性格 (xìnggé - kepribadian).",
+                    newWords = listOf(
+                        Word("w59_13", "态度", "tàidù", "Sikap", "Karakter", "她认真的学习态度值得学习。", "Tā rènzhēn de xuéxí tàidù zhídé xuéxí.", "Sikap belajarnya yang tekun patut diteladani."),
+                        Word("w59_14", "细心", "xìxīn", "Teliti / cermat", "Sifat", "那位护士工作非常细心周到。", "Nàwèi hùshi gōngzuò fēicháng xìxīn zhōudào.", "Perawat itu bekerja sangat teliti dan saksama."),
+                        Word("w59_15", "性", "xìng", "Sifat / kualitas (-itas)", "Akhiran", "大家意识到了安全的重要性。", "Dàjiā yìshi dào le ānquán de zhòngyàoxìng.", "Semua menyadari pentingnya keamanan."),
+                        Word("w59_16", "性格", "xìnggé", "Kepribadian", "Karakter", "她的性格很开朗，容易相处。", "Tāde xìnggé hěn kāilǎng, róngyì xiāngchǔ.", "Kepribadiannya ceria dan mudah bergaul.")
+                    ),
+                    exercises = bab59Stage4Part1Exercises,
+                    exercisesPart1 = bab59Stage4Part1Exercises,
+                    exercisesPart2 = bab59Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u59_l5",
+                    title = "Sintesis & Evaluasi Akhir Bab 59",
+                    subtitle = "Kosakata 严格, 勇敢, 仔细, dan 自信",
+                    grammarNote = "Disiplin, keberanian & keyakinan diri: 严格 (yángé - ketat/disiplin), 勇敢 (yǒnggǎn - berani), 仔细 (zǐxì - saksama/teliti), 自信 (zìxìn - percaya diri).",
+                    newWords = listOf(
+                        Word("w59_17", "严格", "yángé", "Ketat / disiplin", "Sifat", "教练对运动员的要求非常严格。", "Jiàoliàn duì yùndòngyuán de yāoqiú fēicháng yángé.", "Pelatih menerapkan standar ketat bagi atlet."),
+                        Word("w59_18", "勇敢", "yǒnggǎn", "Berani / gagah", "Sifat", "面对新的挑战我们要勇敢前进。", "Miànduì xīnde tiǎozhàn wǒmen yào yǒnggǎn qiánjìn.", "Menghadapi tantangan baru kita harus berani maju."),
+                        Word("w59_19", "仔细", "zǐxì", "Saksama / teliti", "Sifat", "签合同前请仔细阅读每条内容。", "Qiān hétong qián qǐng zǐxì yuèdú měitiáo nèiróng.", "Sebelum tanda tangan kontrak baca dengan saksama."),
+                        Word("w59_20", "自信", "zìxìn", "Percaya diri", "Karakter", "她自信地站在舞台上演讲。", "Tā zìxìn de zhàn zài wǔtái shang yǎnjiǎng.", "Dia berdiri di panggung berpidato dengan percaya diri.")
+                    ),
+                    exercises = bab59Stage5Part1Exercises,
+                    exercisesPart1 = bab59Stage5Part1Exercises,
+                    exercisesPart2 = bab59Stage5Part2Exercises
+                )
+            )
         )
     )
 }
