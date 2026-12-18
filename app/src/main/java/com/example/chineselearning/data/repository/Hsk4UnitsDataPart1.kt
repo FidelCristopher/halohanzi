@@ -407,6 +407,105 @@ val hsk4UnitsPart1: List<UnitCourse> by lazy {
                     exercisesPart2 = bab59Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 60: Komunikasi, Diskusi & Ekspresi Pendapat (沟通对话、观点表达与交流)
+        UnitCourse(
+            id = "unit_60",
+            unitNumber = 60,
+            title = "Komunikasi & Diskusi",
+            subtitle = "Menyampaikan argumen, memuji, menyarankan, menerima, menolak, dan merespons pendapat",
+            bannerTitle = "Komunikasi & Diskusi",
+            emoji = "💬",
+            level = "Level 60 (HSK 4)",
+            story = stories.getOrElse(59) { stories.first() },
+            nodes = listOf(
+                PathNode("u60_n1", "Nyatakan, Puji & Jawab", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u60_l1"),
+                PathNode("u60_n2", "Balasan, Saran & Terima", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u60_l2"),
+                PathNode("u60_n3", "Jelaskan, Tolak & Kritik", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u60_l3"),
+                PathNode("u60_n4", "Bincang, Diskusi & Sebut", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u60_l4"),
+                PathNode("u60_n5", "Sebaliknya, Opini & Fokus", Color(0xFFFFC107), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u60_l5"),
+                PathNode("u60_n6", "Kuis Cerita Bab 60", Color(0xFFFFC107), NodeIconType.BOOK, isCompleted = false, lessonId = "u60_l1"),
+                PathNode("u60_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u60_l1"),
+                PathNode("u60_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u60_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u60_l1",
+                    title = "Fondasi Kosakata Inti Bab 60",
+                    subtitle = "Kosakata 表示, 表扬, 答应, dan 答",
+                    grammarNote = "Verba tuturan & respons: 表示 (biǎoshì - menyatakan/mengungkapkan), 表扬 (biǎoyáng - memuji), 答应 (dāying - menyetujui/berjanji), 答 (dá - menjawab).",
+                    newWords = listOf(
+                        Word("w60_1", "表示", "biǎoshì", "Menyatakan", "Komunikasi", "她向大家表示真诚的感谢。", "Tā xiàng dàjiā biǎoshì zhēnchéng de gǎnxiè.", "Dia menyatakan terima kasih tulus kepada semua."),
+                        Word("w60_2", "表扬", "biǎoyáng", "Memuji", "Komunikasi", "老师表扬了他这学期的进步。", "Lǎoshī biǎoyáng le tā zhè xuéqī de jìnbù.", "Guru memuji kemajuan pesatnya semester ini."),
+                        Word("w60_3", "答应", "dāying", "Menyetujui / berjanji", "Komunikasi", "答应别人的事情必须做到。", "Dāying biérén de shìqing bìxū zuòdào.", "Hal yang sudah dijanjikan wajib ditepati."),
+                        Word("w60_4", "答", "dá", "Menjawab", "Komunikasi", "她很快答对了老师的问题。", "Tā hěnkuài dá duì le lǎoshī de wèntí.", "Dia cepat menjawab benar pertanyaan guru.")
+                    ),
+                    exercises = bab60Stage1Part1Exercises,
+                    exercisesPart1 = bab60Stage1Part1Exercises,
+                    exercisesPart2 = bab60Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u60_l2",
+                    title = "Ekspansi Konteks & Kolokasi Bab 60",
+                    subtitle = "Kosakata 答案, 回复, 建议, dan 接受",
+                    grammarNote = "Solusi, balasan & penerimaan saran: 答案 (dá’àn - jawaban/solusi), 回复 (huífù - membalas pesan), 建议 (jiànyì - saran/menyarankan), 接受 (jiēshòu - menerima).",
+                    newWords = listOf(
+                        Word("w60_5", "答案", "dá’àn", "Jawaban / solusi", "Akademik", "请检查这道题的答案是否正确。", "Qǐng jiǎnchá zhèdào tí de dá’àn shìfǒu zhèngquè.", "Periksa apakah jawaban soal ini sudah tepat."),
+                        Word("w60_6", "回复", "huífù", "Membalas", "Komunikasi", "收到邮件后我及时回复了对方。", "Shōudào yóujiàn hòu wǒ jíshí huífù le duìfāng.", "Setelah menerima surel saya segera membalas."),
+                        Word("w60_7", "建议", "jiànyì", "Saran / menyarankan", "Komunikasi", "我建议大家提前出发避免堵车。", "Wǒ jiànyì dàjiā tíqián chūfā bìmiǎn dǔchē.", "Saya menyarankan berangkat awal hindari macet."),
+                        Word("w60_8", "接受", "jiēshòu", "Menerima", "Tindakan", "他虚心接受了同事的宝贵建议。", "Tā xūxīn jiēshòu le tóngshì de bǎoguì jiànyì.", "Dia rendah hati menerima saran berharga rekan.")
+                    ),
+                    exercises = bab60Stage2Part1Exercises,
+                    exercisesPart1 = bab60Stage2Part1Exercises,
+                    exercisesPart2 = bab60Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u60_l3",
+                    title = "Aplikasi Kalimat & Wacana Bab 60",
+                    subtitle = "Kosakata 解释, 拒绝, 批评, dan 说明",
+                    grammarNote = "Klarifikasi, penolakan & evaluasi: 解释 (jiěshì - menjelaskan), 拒绝 (jùjué - menolak), 批评 (pīpíng - mengkritik), 说明 (shuōmíng - menjelaskan/petunjuk).",
+                    newWords = listOf(
+                        Word("w60_9", "解释", "jiěshì", "Menjelaskan", "Komunikasi", "请听我解释今天迟到的原因。", "Qǐng tīng wǒ jiěshì jīntiān chídào de yuányīn.", "Dengarkan saya menjelaskan alasan terlambat."),
+                        Word("w60_10", "拒绝", "jùjué", "Menolak", "Komunikasi", "她礼貌地拒绝了那个请求。", "Tā lǐmào de jùjué le nàge qǐngqiú.", "Dia dengan sopan menolak permintaan itu."),
+                        Word("w60_11", "批评", "pīpíng", "Mengkritik", "Komunikasi", "善意的批评能帮助我们改正缺点。", "Shànyì de pīpíng néng bāngzhù wǒmen gǎizhèng quēdiǎn.", "Kritik membangun membantu perbaiki kekurangan."),
+                        Word("w60_12", "说明", "shuōmíng", "Menjelaskan / petunjuk", "Komunikasi", "这个事实说明我们的方法有效。", "Zhège shìshí shuōmíng wǒmen de fāngfǎ yǒuxiào.", "Fakta ini membuktikan metode kita efektif.")
+                    ),
+                    exercises = bab60Stage3Part1Exercises,
+                    exercisesPart1 = bab60Stage3Part1Exercises,
+                    exercisesPart2 = bab60Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u60_l4",
+                    title = "Pendalaman Nuansa & Struktur Bab 60",
+                    subtitle = "Kosakata 谈, 讨论, 提, dan 提到",
+                    grammarNote = "Dialog & perujukan topik: 谈 (tán - berbincang), 讨论 (tǎolùn - berdiskusi), 提 (tí - mengajukan/menjinjing), 提到 (tídào - menyebutkan/merujuk).",
+                    newWords = listOf(
+                        Word("w60_13", "谈", "tán", "Berbincang", "Komunikasi", "下午我们喝茶谈了未来的计划。", "Xiàwǔ wǒmen hēchá tán le wèilái de jìhuà.", "Sore kami minum teh berbincang rencana depan."),
+                        Word("w60_14", "讨论", "tǎolùn", "Berdiskusi", "Komunikasi", "大家正在会议室热烈讨论新方案。", "Dàjiā zhèngzài huìyìshì rèliè tǎolùn xīn fāng’àn.", "Semua sedang berdiskusi hangat di ruang rapat."),
+                        Word("w60_15", "提", "tí", "Mengajukan / menjinjing", "Tindakan", "今天课堂上大家可以提问题。", "Jīntiān kètáng shang dàjiā kěyǐ tí wèntí.", "Di kelas hari ini semua boleh mengajukan tanya."),
+                        Word("w60_16", "提到", "tídào", "Menyebutkan", "Komunikasi", "他在演讲中提到了留学经历。", "Tā zài yǎnjiǎng zhōng tídào le liúxué jīnglì.", "Dalam pidato dia menyebut pengalaman studi luar.")
+                    ),
+                    exercises = bab60Stage4Part1Exercises,
+                    exercisesPart1 = bab60Stage4Part1Exercises,
+                    exercisesPart2 = bab60Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u60_l5",
+                    title = "Sintesis & Evaluasi Akhir Bab 60",
+                    subtitle = "Kosakata 相反, 笑话, 意见, dan 重点",
+                    grammarNote = "Kontras argumen & penekanan utama: 相反 (xiāngfǎn - berlawanan/sebaliknya), 笑话 (xiàohua - lelucon), 意见 (yìjiàn - pendapat/masukan), 重点 (zhòngdiǎn - poin kunci).",
+                    newWords = listOf(
+                        Word("w60_17", "相反", "xiāngfǎn", "Sebaliknya / berlawanan", "Logika", "他们俩对这件事的看法完全相反。", "Tāmen liǎ duì zhèjiànshì de kànfǎ wánquán xiāngfǎn.", "Pandangan keduanya sepenuhnya berlawanan."),
+                        Word("w60_18", "笑话", "xiàohua", "Lelucon / candaan", "Hiburan", "他很幽默，常讲笑话逗大家开心。", "Tā hěn yōumò, cháng jiǎng xiàohua dòu dàjiā kāixīn.", "Dia humoris, sering bercerita lelucon."),
+                        Word("w60_19", "意见", "yìjiàn", "Pendapat / masukan", "Komunikasi", "我们欢迎大家提出宝贵意见。", "Wǒmen huānyíng dàjiā tíchū bǎoguì yìjiàn.", "Kami menyambut masukan berharga dari semua."),
+                        Word("w60_20", "重点", "zhòngdiǎn", "Poin kunci / fokus", "Akademik", "考前复习要先掌握重点内容。", "Kǎoqián fùxí yào xiān zhǎngwò zhòngdiǎn nèiróng.", "Mengulas jelang ujian kuasai poin kunci dulu.")
+                    ),
+                    exercises = bab60Stage5Part1Exercises,
+                    exercisesPart1 = bab60Stage5Part1Exercises,
+                    exercisesPart2 = bab60Stage5Part2Exercises
+                )
+            )
         )
     )
 }
