@@ -206,6 +206,105 @@ val hsk4UnitsPart2: List<UnitCourse> by lazy {
                     exercisesPart2 = bab82Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 83: Pariwisata, Pemandangan & Akomodasi (旅游观光、风景名胜与住宿)
+        UnitCourse(
+            id = "unit_83",
+            unitNumber = 83,
+            title = "Pariwisata, Pemandangan & Akomodasi",
+            subtitle = "Destinasi wisata, pemandu, penginapan, pemandangan indah, foto kenangan, dan pengalaman liburan",
+            bannerTitle = "Pariwisata & Pemandangan",
+            emoji = "🏞️",
+            level = "Level 83 (HSK 4)",
+            story = stories.getOrElse(82) { stories.first() },
+            nodes = listOf(
+                PathNode("u83_n1", "Tur, Lobi & Pemandu", Color(0xFF7C3AED), NodeIconType.CAP, isCompleted = false, lessonId = "u83_l1"),
+                PathNode("u83_n2", "Liburan & Pertunjukan", Color(0xFF7C3AED), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u83_l2"),
+                PathNode("u83_n3", "Objek & Kawasan Wisata", Color(0xFF7C3AED), NodeIconType.CAP, isCompleted = false, lessonId = "u83_l3"),
+                PathNode("u83_n4", "Penginapan & Panorama", Color(0xFF7C3AED), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u83_l4"),
+                PathNode("u83_n5", "Foto Kenangan & Situs", Color(0xFF7C3AED), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u83_l5"),
+                PathNode("u83_n6", "Kuis Cerita Bab 83", Color(0xFF7C3AED), NodeIconType.BOOK, isCompleted = false, lessonId = "u83_l1"),
+                PathNode("u83_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u83_l1"),
+                PathNode("u83_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u83_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u83_l1",
+                    title = "Fondasi Kosakata Inti Bab 83",
+                    subtitle = "Kosakata 白酒, 参观, 大厅, dan 导游",
+                    grammarNote = "Rekomendasi wisata & pemanduan: 白酒 (báijiǔ - arak putih tradisional), 参观 (cānguān - mengunjungi/tur), 大厅 (dàtīng - lobi/aula), 导游 (dǎoyóu - pemandu wisata). Gunakan 值得 + V untuk merekomendasikan destinasi.",
+                    newWords = listOf(
+                        Word("w83_1", "白酒", "báijiǔ", "Arak putih tradisional", "Benda", "晚宴上，爷爷品尝了一点当地白酒。", "Wǎnyàn shàng, yéye pǐncháng le yìdiǎn dāngdì báijiǔ.", "Saat jamuan malam, kakek mencicipi sedikit arak putih lokal."),
+                        Word("w83_2", "参观", "cānguān", "Mengunjungi / tur", "Kerja", "这座历史博物馆非常值得一去参观。", "Zhèzuò lìshǐ bówùguǎn fēicháng zhídé yí qù cānguān.", "Museum sejarah ini sangat layak dikunjungi."),
+                        Word("w83_3", "大厅", "dàtīng", "Lobi / aula", "Benda", "我们早上八点在酒店大厅集合。", "Wǒmen zǎoshang bādiǎn zài jiǔdiàn dàtīng jíhé.", "Kami berkumpul di lobi hotel pukul delapan pagi."),
+                        Word("w83_4", "导游", "dǎoyóu", "Pemandu wisata", "Profesi", "导游热情地给我们讲解古城历史。", "Dǎoyóu rèqíng de gěi wǒmen jiǎngjiě gǔchéng lìshǐ.", "Pemandu wisata ramah menjelaskan sejarah kota kuno.")
+                    ),
+                    exercises = bab83Stage1Part1Exercises,
+                    exercisesPart1 = bab83Stage1Part1Exercises,
+                    exercisesPart2 = bab83Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u83_l2",
+                    title = "Ekspansi Konteks & Kolokasi Bab 83",
+                    subtitle = "Kosakata 度假, 风景, 观看, dan 寒假",
+                    grammarNote = "Liburan & deskripsi lanskap: 度假 (dùjià - berlibur), 风景 (fēngjǐng - pemandangan), 观看 (guānkàn - menonton/menyaksikan), 寒假 (hánjià - liburan musim dingin). Padukan kata sifat 壮观, 迷人, 清澈.",
+                    newWords = listOf(
+                        Word("w83_5", "度假", "dùjià", "Berlibur", "Kerja", "今年夏天我们全家想去海边度假。", "Jīnnián xiàtiān wǒmen quánjiā xiǎng qù hǎibiān dùjià.", "Musim panas ini kami sekeluarga ingin berlibur ke pantai."),
+                        Word("w83_6", "风景", "fēngjǐng", "Pemandangan", "Benda", "巴厘岛的自然风景非常迷人。", "Bālídǎo de zìrán fēngjǐng fēicháng mírén.", "Pemandangan alam Pulau Bali sangat mempesona."),
+                        Word("w83_7", "观看", "guānkàn", "Menonton / menyaksikan", "Kerja", "晚上我们去剧院观看了传统演出。", "Wǎnshang wǒmen qù jùyuàn guānkàn le chuántǒng yǎnchū.", "Malam hari kami menonton pertunjukan tradisional di teater."),
+                        Word("w83_8", "寒假", "hánjià", "Liburan musim dingin", "Waktu", "这个寒假我打算去哈尔滨滑雪。", "Zhège hánjià wǒ dǎsuàn qù Hā’ěrbīn huáxuě.", "Liburan musim dingin ini saya berencana ski ke Harbin.")
+                    ),
+                    exercises = bab83Stage2Part1Exercises,
+                    exercisesPart1 = bab83Stage2Part1Exercises,
+                    exercisesPart2 = bab83Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u83_l3",
+                    title = "Aplikasi Kalimat & Wacana Bab 83",
+                    subtitle = "Kosakata 假日, 景点, 景区, dan 景色",
+                    grammarNote = "Destinasi & etika wisata: 假日 (jiàrì - hari libur), 景点 (jǐngdiǎn - objek wisata), 景区 (jǐngqū - kawasan wisata), 景色 (jǐngsè - panorama).",
+                    newWords = listOf(
+                        Word("w83_9", "假日", "jiàrì", "Hari libur", "Waktu", "假日期间，各地旅游的人特别多。", "Jiàrì qījiān, gèdì lǚyóu de rén tèbié duō.", "Selama hari libur, wisatawan di berbagai tempat sangat ramai."),
+                        Word("w83_10", "景点", "jǐngdiǎn", "Objek wisata", "Benda", "这个独特的景点每年吸引很多游客。", "Zhège dútè de jǐngdiǎn měinián xīyǐn hěnduō yóukè.", "Objek wisata unik ini menarik banyak wisatawan tiap tahun."),
+                        Word("w83_11", "景区", "jǐngqū", "Kawasan wisata", "Benda", "这个景区里面提供免费观光车服务。", "Zhège jǐngqū lǐmiàn tígōng miǎnfèi guānguāngchē fúwù.", "Di dalam kawasan wisata ini tersedia bus wisata gratis."),
+                        Word("w83_12", "景色", "jǐngsè", "Panorama / pemandangan", "Benda", "西湖的春天和秋天景色都非常迷人。", "Xīhú de chūntiān hé qiūtiān jǐngsè dōu fēicháng mírén.", "Panorama Danau Barat di musim semi dan gugur sangat indah.")
+                    ),
+                    exercises = bab83Stage3Part1Exercises,
+                    exercisesPart1 = bab83Stage3Part1Exercises,
+                    exercisesPart2 = bab83Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u83_l4",
+                    title = "Pendalaman Nuansa & Struktur Bab 83",
+                    subtitle = "Kosakata 客厅, 旅馆, 旅行, dan 美景",
+                    grammarNote = "Akomodasi & pengalaman perjalanan: 客厅 (kètīng - ruang tamu), 旅馆 (lǚguǎn - penginapan/hotel), 旅行 (lǚxíng - bepergian), 美景 (měijǐng - pemandangan indah).",
+                    newWords = listOf(
+                        Word("w83_13", "客厅", "kètīng", "Ruang tamu", "Benda", "这家民宿的客厅里有舒适的沙发。", "Zhèjiā mínsù de kètīng lǐ yǒu shūshì de shāfā.", "Di ruang tamu homestay ini ada sofa yang nyaman."),
+                        Word("w83_14", "旅馆", "lǚguǎn", "Penginapan / hotel", "Benda", "车站附近这家小旅馆非常干净实惠。", "Chēzhàn fùjìn zhèjiā xiǎo lǚguǎn fēicháng gānjìng shíhuì.", "Penginapan kecil dekat stasiun ini bersih dan terjangkau."),
+                        Word("w83_15", "旅行", "lǚxíng", "Bepergian / berwisata", "Kerja", "和好朋友一起旅行可以开阔眼界。", "Hé hǎopéngyou yìqǐ lǚxíng kěyǐ kāikuò yǎnjiè.", "Berwisata bersama sahabat dapat memperluas wawasan."),
+                        Word("w83_16", "美景", "měijǐng", "Pemandangan indah", "Benda", "一路上的美景让我们忘记了疲劳。", "Yílù shàng de měijǐng ràng wǒmen wàngjì le píláo.", "Pemandangan indah di jalan membuat kami lupa lelah.")
+                    ),
+                    exercises = bab83Stage4Part1Exercises,
+                    exercisesPart1 = bab83Stage4Part1Exercises,
+                    exercisesPart2 = bab83Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u83_l5",
+                    title = "Sintesis & Evaluasi Akhir Bab 83",
+                    subtitle = "Kosakata 拍, 暑假, 图片, dan 著名",
+                    grammarNote = "Sintesis dokumentasi liburan & situs terkenal: 拍 (pāi - memotret), 暑假 (shǔjià - liburan musim panas), 图片 (túpiàn - gambar/foto), 著名 (zhùmíng - terkenal). Gunakan 过 untuk pengalaman masa lalu.",
+                    newWords = listOf(
+                        Word("w83_17", "拍", "pāi", "Memotret / menepuk", "Kerja", "旅游时我们拍了很多漂亮的照片。", "Lǚyóu shí wǒmen pāi le hěnduō piàoliang de zhàopiàn.", "Saat berwisata kami memotret banyak foto indah."),
+                        Word("w83_18", "暑假", "shǔjià", "Liburan musim panas", "Waktu", "今年暑假我想参加国际夏令营。", "Jīnnián shǔjià wǒ xiǎng cānjiā guójì xiàlìngyíng.", "Liburan musim panas ini saya ingin ikut summer camp internasional."),
+                        Word("w83_19", "图片", "túpiàn", "Gambar / foto", "Benda", "这本旅游指南上的图片很清晰。", "Zhè běn lǚyóu zhǐnán shàng de túpiàn hěn qīngxī.", "Gambar-gambar pada buku panduan wisata ini sangat jernih."),
+                        Word("w83_20", "著名", "zhùmíng", "Terkenal / tersohor", "Sifat", "长城是世界著名的历史古迹。", "Chángchéng shì shìjiè zhùmíng de lìshǐ gǔjì.", "Tembok Besar adalah situs bersejarah terkenal di dunia.")
+                    ),
+                    exercises = bab83Stage5Part1Exercises,
+                    exercisesPart1 = bab83Stage5Part1Exercises,
+                    exercisesPart2 = bab83Stage5Part2Exercises
+                )
+            )
         )
     )
 }
