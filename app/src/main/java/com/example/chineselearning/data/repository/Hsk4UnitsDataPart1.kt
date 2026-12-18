@@ -209,6 +209,105 @@ val hsk4UnitsPart1: List<UnitCourse> by lazy {
                     exercisesPart2 = bab57Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 58: Dinamika Emosi, Ketenangan & Ketegangan (情绪波动、心理状态与心态)
+        UnitCourse(
+            id = "unit_58",
+            unitNumber = 58,
+            title = "Emosi & Psikologi Batin",
+            subtitle = "Spektrum emosi, ketenangan pikiran, ketegangan, penyesalan, dan pengelolaan stres",
+            bannerTitle = "Emosi & Psikologi Batin",
+            emoji = "🧘",
+            level = "Level 58 (HSK 4)",
+            story = stories.getOrElse(57) { stories.first() },
+            nodes = listOf(
+                PathNode("u58_n1", "Puas Diri, Risau & Santai", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u58_l1"),
+                PathNode("u58_n2", "Perasaan, Sesal & Haru", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u58_l2"),
+                PathNode("u58_n3", "Bangga, Gugup & Tenang", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u58_l3"),
+                PathNode("u58_n4", "Sedih, Kehilangan & Kagum", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u58_l4"),
+                PathNode("u58_n5", "Suasana Hati & Stres", Color(0xFFFFC107), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u58_l5"),
+                PathNode("u58_n6", "Kuis Cerita Bab 58", Color(0xFFFFC107), NodeIconType.BOOK, isCompleted = false, lessonId = "u58_l1"),
+                PathNode("u58_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u58_l1"),
+                PathNode("u58_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u58_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u58_l1",
+                    title = "Fondasi Kosakata Inti Bab 58",
+                    subtitle = "Kosakata 得意, 烦, 烦恼, dan 放松",
+                    grammarNote = "Kontras ketegangan & relaksasi batin: 得意 (déyì - puas diri/bangga), 烦 (fán - kesal/jengkel), 烦恼 (fánnǎo - risau/khawatir), 放松 (fàngsōng - bersantai/rileks).",
+                    newWords = listOf(
+                        Word("w58_1", "得意", "déyì", "Puas diri / bangga", "Sifat", "取得一点成绩不要太得意。", "Qǔdé yìdiǎn chéngjì búyào tài déyì.", "Meraih sedikit prestasi jangan terlalu puas diri."),
+                        Word("w58_2", "烦", "fán", "Kesal / jengkel", "Sifat", "最近事情太多，他心里有点烦。", "Zuìjìn shìqing tài duō, tā xīnlǐ yǒudiǎn fán.", "Belakangan urusan banyak, hatinya agak kesal."),
+                        Word("w58_3", "烦恼", "fánnǎo", "Risau / khawatir", "Perasaan", "别为这些小事感到烦恼。", "Bié wèi zhèxiē xiǎoshì gǎndào fánnǎo.", "Jangan risau karena hal-hal kecil ini."),
+                        Word("w58_4", "放松", "fàngsōng", "Bersantai / rileks", "Tindakan", "听轻音乐能帮助我们放松心情。", "Tīng qīngyīnyuè néng bāngzhù wǒmen fàngsōng xīnqíng.", "Mendengarkan musik lembut membantu kita rileks.")
+                    ),
+                    exercises = bab58Stage1Part1Exercises,
+                    exercisesPart1 = bab58Stage1Part1Exercises,
+                    exercisesPart2 = bab58Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u58_l2",
+                    title = "Ekspansi Konteks & Kolokasi Bab 58",
+                    subtitle = "Kosakata 感觉, 感情, 后悔, dan 激动",
+                    grammarNote = "Perasaan & reaksi emosional: 感觉 (gǎnjué - merasakan/rasa), 感情 (gǎnqíng - ikatan perasaan/emosi), 后悔 (hòuhuǐ - menyesal), 激动 (jīdòng - terharu/bersemangat).",
+                    newWords = listOf(
+                        Word("w58_5", "感觉", "gǎnjué", "Perasaan / merasa", "Perasaan", "运动以后我感觉全身很轻松。", "Yùndòng yǐhòu wǒ gǎnjué quánshēn hěn qīngsōng.", "Usai olahraga saya merasa seluruh tubuh segar."),
+                        Word("w58_6", "感情", "gǎnqíng", "Ikatan perasaan", "Relasi", "他们认识多年，感情非常深厚。", "Tāmen rènshi duōnián, gǎnqíng fēicháng shēnhòu.", "Mereka kenal lama, ikatan perasaannya dalam."),
+                        Word("w58_7", "后悔", "hòuhuǐ", "Menyesal", "Tindakan", "错过了那个机会，他非常后悔。", "Cuòguòle nàge jīhuì, tā fēicháng hòuhuǐ.", "Melewatkan peluang itu, dia sangat menyesal."),
+                        Word("w58_8", "激动", "jīdòng", "Terharu / semangat", "Sifat", "听到录取消息她激动得说不出话。", "Tīngdào lùqǔ xiāoxi tā jīdòng de shuōbuchūhuà.", "Mendengar kabar lulus dia sangat terharu.")
+                    ),
+                    exercises = bab58Stage2Part1Exercises,
+                    exercisesPart1 = bab58Stage2Part1Exercises,
+                    exercisesPart2 = bab58Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u58_l3",
+                    title = "Aplikasi Kalimat & Wacana Bab 58",
+                    subtitle = "Kosakata 骄傲, 今后, 紧张, dan 冷静",
+                    grammarNote = "Sikap mental & ketenangan: 骄傲 (jiāo’ào - bangga/sombong), 今后 (jīnhòu - mulai sekarang/kelak), 紧张 (jǐnzhāng - gugup/tegang), 冷静 (lěngjìng - tenang/berkepala dingin).",
+                    newWords = listOf(
+                        Word("w58_9", "骄傲", "jiāo’ào", "Bangga / sombong", "Sifat", "父母为你的成功感到骄傲。", "Fùmǔ wèi nǐ de chénggōng gǎndào jiāo’ào.", "Orang tua merasa bangga atas keberhasilanmu."),
+                        Word("w58_10", "今后", "jīnhòu", "Mulai sekarang", "Waktu", "今后我会更加努力练习口语。", "Jīnhòu wǒ huì gèngjiā nǔlì liànxí kǒuyǔ.", "Mulai sekarang saya akan lebih giat berlatih."),
+                        Word("w58_11", "紧张", "jǐnzhāng", "Gugup / tegang", "Sifat", "面试前别太紧张，深呼吸一下。", "Miànshì qián bié tài jǐnzhāng, shēnhūxī yíxià.", "Sebelum wawancara jangan gugup, tarik napas."),
+                        Word("w58_12", "冷静", "lěngjìng", "Tenang / kepala dingin", "Sifat", "遇到紧急情况必须保持冷静。", "Yùdào jǐnjí qíngkuàng bìxū bǎochí lěngjìng.", "Menghadapi situasi darurat harus tetap tenang.")
+                    ),
+                    exercises = bab58Stage3Part1Exercises,
+                    exercisesPart1 = bab58Stage3Part1Exercises,
+                    exercisesPart2 = bab58Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u58_l4",
+                    title = "Pendalaman Nuansa & Struktur Bab 58",
+                    subtitle = "Kosakata 伤心, 失去, 头痛, dan 羡慕",
+                    grammarNote = "Duka, kehilangan & kekaguman: 伤心 (shāngxīn - sedih/patah hati), 失去 (shīqù - kehilangan), 头痛 (tóutòng - sakit kepala/pusing), 羡慕 (xiànmù - iri/mengagumi).",
+                    newWords = listOf(
+                        Word("w58_13", "伤心", "shāngxīn", "Sedih / patah hati", "Sifat", "听到坏消息她伤心地哭了。", "Tīngdào huài xiāoxi tā shāngxīn de kū le.", "Mendengar kabar buruk dia menangis pilu."),
+                        Word("w58_14", "失去", "shīqù", "Kehilangan", "Tindakan", "即使失败了也不要失去信心。", "Jíshǐ shībài le yě búyào shīqù xìnxīn.", "Meski gagal jangan sampai kehilangan percaya diri."),
+                        Word("w58_15", "头痛", "tóutòng", "Sakit kepala", "Kondisi", "昨晚没睡好，今天有点头痛。", "Zuówǎn méi shuìhǎo, jīntiān yǒudiǎn tóutòng.", "Semalam kurang tidur, hari ini agak sakit kepala."),
+                        Word("w58_16", "羡慕", "xiànmù", "Mengagumi / iri", "Tindakan", "我很羡慕他流利的汉语水平。", "Wǒ hěn xiànmù tā liúlì de Hànyǔ shuǐpíng.", "Saya mengagumi kemampuan Mandarinnya yang fasih.")
+                    ),
+                    exercises = bab58Stage4Part1Exercises,
+                    exercisesPart1 = bab58Stage4Part1Exercises,
+                    exercisesPart2 = bab58Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u58_l5",
+                    title = "Sintesis & Evaluasi Akhir Bab 58",
+                    subtitle = "Kosakata 心情, 兴奋, 压, dan 压力",
+                    grammarNote = "Suasana hati & pengelolaan tekanan: 心情 (xīnqíng - suasana hati), 兴奋 (xīngfèn - bersemangat gembira), 压 (yā - menekan/menindih), 压力 (yālì - tekanan/stres).",
+                    newWords = listOf(
+                        Word("w58_17", "心情", "xīnqíng", "Suasana hati", "Perasaan", "今天阳光灿烂，我心情非常愉快。", "Jīntiān yángguāng cànlàn, wǒ xīnqíng fēicháng yúkuài.", "Hari ini cerah, suasana hati saya sangat gembira."),
+                        Word("w58_18", "兴奋", "xīngfèn", "Bersemangat gembira", "Sifat", "明天要去郊游，孩子们非常兴奋。", "Míngtiān yào qù jiāoyóu, háizimen fēicháng xīngfèn.", "Besok bertamasya, anak-anak sangat bersemangat."),
+                        Word("w58_19", "压", "yā", "Menekan / menindih", "Tindakan", "用书把纸压住，别吹跑了。", "Yòng shū bǎ zhǐ yā zhù, bié chuīpǎo le.", "Tindih kertas dengan buku agar tak tertiup."),
+                        Word("w58_20", "压力", "yālì", "Tekanan / stres", "Kondisi", "我们要学会把压力变成动力。", "Wǒmen yào xuéhuì bǎ yālì biànchéng dònglì.", "Kita harus belajar mengubah tekanan menjadi motivasi.")
+                    ),
+                    exercises = bab58Stage5Part1Exercises,
+                    exercisesPart1 = bab58Stage5Part1Exercises,
+                    exercisesPart2 = bab58Stage5Part2Exercises
+                )
+            )
         )
     )
 }
