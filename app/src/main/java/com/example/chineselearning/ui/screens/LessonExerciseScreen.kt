@@ -749,7 +749,8 @@ fun LessonExerciseScreen(
                         targetPinyin = exercise.targetPinyin,
                         hanziFontSize = 28.sp,
                         pinyinFontSize = 15.sp,
-                        hanziFontWeight = FontWeight.Bold
+                        hanziFontWeight = FontWeight.Bold,
+                        horizontalAlignment = Alignment.CenterHorizontally
                     )
                 }
 
@@ -1242,8 +1243,8 @@ fun LessonExerciseScreen(
                                             val pinyin = selectedOption!!.substringBefore("\n")
                                             val hanzi = selectedOption!!.substringAfter("\n")
                                             Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                                                if (pinyin.isNotBlank()) Text(text = pinyin, fontSize = 13.sp, color = SlateGray)
-                                                Text(text = hanzi, fontFamily = KaiTiFontFamily, fontSize = 19.sp, fontWeight = FontWeight.Normal, color = DeepNavy)
+                                                if (pinyin.isNotBlank()) Text(text = pinyin, fontSize = 13.sp, color = SlateGray, textAlign = TextAlign.Center)
+                                                Text(text = hanzi, fontFamily = KaiTiFontFamily, fontSize = 19.sp, fontWeight = FontWeight.Normal, color = DeepNavy, textAlign = TextAlign.Center)
                                             }
                                         } else {
                                             Box(
@@ -1298,9 +1299,9 @@ fun LessonExerciseScreen(
                                         if (selectedOption != null) {
                                             val pinyin = selectedOption!!.substringBefore("\n")
                                             val hanzi = selectedOption!!.substringAfter("\n")
-                                            Column {
-                                                if (pinyin.isNotBlank()) Text(text = pinyin, fontSize = 13.sp, color = SlateGray)
-                                                Text(text = hanzi, fontFamily = KaiTiFontFamily, fontSize = 19.sp, fontWeight = FontWeight.Normal, color = DeepNavy)
+                                            Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                                                if (pinyin.isNotBlank()) Text(text = pinyin, fontSize = 13.sp, color = SlateGray, textAlign = TextAlign.Center)
+                                                Text(text = hanzi, fontFamily = KaiTiFontFamily, fontSize = 19.sp, fontWeight = FontWeight.Normal, color = DeepNavy, textAlign = TextAlign.Center)
                                             }
                                         } else {
                                             Box(
@@ -1330,11 +1331,11 @@ fun LessonExerciseScreen(
                                         modifier = Modifier.padding(horizontal = 14.dp, vertical = 10.dp),
                                         verticalAlignment = Alignment.CenterVertically
                                     ) {
-                                        Column {
+                                        Column(horizontalAlignment = Alignment.CenterHorizontally) {
                                             if (exercise.dialogueSpeakerPinyin.isNotBlank()) {
-                                                Text(text = exercise.dialogueSpeakerPinyin, fontSize = 13.sp, color = SlateGray)
+                                                Text(text = exercise.dialogueSpeakerPinyin, fontSize = 13.sp, color = SlateGray, textAlign = TextAlign.Center)
                                             }
-                                            Text(text = exercise.dialogueSpeakerText, fontFamily = KaiTiFontFamily, fontSize = 19.sp, fontWeight = FontWeight.Normal, color = DeepNavy)
+                                            Text(text = exercise.dialogueSpeakerText, fontFamily = KaiTiFontFamily, fontSize = 19.sp, fontWeight = FontWeight.Normal, color = DeepNavy, textAlign = TextAlign.Center)
                                         }
                                         Spacer(modifier = Modifier.width(10.dp))
                                         Box(
@@ -1406,11 +1407,11 @@ fun LessonExerciseScreen(
                                             Icon(imageVector = Icons.AutoMirrored.Filled.VolumeUp, contentDescription = "Audio", tint = Color.White, modifier = Modifier.size(20.dp))
                                         }
                                         Spacer(modifier = Modifier.width(10.dp))
-                                        Column {
+                                        Column(horizontalAlignment = Alignment.CenterHorizontally) {
                                             if (exercise.dialogueSpeakerPinyin.isNotBlank()) {
-                                                Text(text = exercise.dialogueSpeakerPinyin, fontSize = 13.sp, color = SlateGray)
+                                                Text(text = exercise.dialogueSpeakerPinyin, fontSize = 13.sp, color = SlateGray, textAlign = TextAlign.Center)
                                             }
-                                            Text(text = exercise.dialogueSpeakerText, fontFamily = KaiTiFontFamily, fontSize = 19.sp, fontWeight = FontWeight.Normal, color = DeepNavy)
+                                            Text(text = exercise.dialogueSpeakerText, fontFamily = KaiTiFontFamily, fontSize = 19.sp, fontWeight = FontWeight.Normal, color = DeepNavy, textAlign = TextAlign.Center)
                                         }
                                     }
                                 }
@@ -1435,8 +1436,8 @@ fun LessonExerciseScreen(
                                             val pinyin = selectedOption!!.substringBefore("\n")
                                             val hanzi = selectedOption!!.substringAfter("\n")
                                             Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                                                if (pinyin.isNotBlank()) Text(text = pinyin, fontSize = 13.sp, color = SlateGray)
-                                                Text(text = hanzi, fontFamily = KaiTiFontFamily, fontSize = 19.sp, fontWeight = FontWeight.Normal, color = DeepNavy)
+                                                if (pinyin.isNotBlank()) Text(text = pinyin, fontSize = 13.sp, color = SlateGray, textAlign = TextAlign.Center)
+                                                Text(text = hanzi, fontFamily = KaiTiFontFamily, fontSize = 19.sp, fontWeight = FontWeight.Normal, color = DeepNavy, textAlign = TextAlign.Center)
                                             }
                                         } else {
                                             Box(
@@ -1501,16 +1502,17 @@ fun LessonExerciseScreen(
                                     )
                                 }
                                 Spacer(modifier = Modifier.width(10.dp))
-                                Column {
+                                Column(horizontalAlignment = Alignment.CenterHorizontally) {
                                     if (exercise.dialogueSpeakerPinyin.isNotBlank()) {
-                                        Text(text = exercise.dialogueSpeakerPinyin, fontSize = 13.sp, color = SlateGray)
+                                        Text(text = exercise.dialogueSpeakerPinyin, fontSize = 13.sp, color = SlateGray, textAlign = TextAlign.Center)
                                     }
                                     Text(
                                         text = exercise.dialogueSpeakerText,
                                         fontFamily = KaiTiFontFamily,
                                         fontSize = 20.sp,
                                         fontWeight = FontWeight.SemiBold,
-                                        color = DeepNavy
+                                        color = DeepNavy,
+                                        textAlign = TextAlign.Center
                                     )
                                 }
                             }
@@ -2013,13 +2015,11 @@ fun AlignedHanziPinyinText(
 
     if (rawHzTokens.isEmpty()) return
 
-    val pairs: List<Pair<String, String>> = if (rawHzTokens.size == rawPyTokens.size) {
-        rawHzTokens.zip(rawPyTokens)
-    } else {
-        rawHzTokens.mapIndexed { idx, hz ->
-            val py = rawPyTokens.getOrNull(idx) ?: ""
-            Pair(hz, py)
-        }
+    val pairs: List<Pair<String, String>> = when {
+        rawHzTokens.size == rawPyTokens.size -> rawHzTokens.zip(rawPyTokens)
+        rawHzTokens.size == 1 -> listOf(Pair(rawHzTokens[0], targetPinyin.trim()))
+        rawPyTokens.size == 1 -> listOf(Pair(rawHzTokens.joinToString(""), rawPyTokens[0]))
+        else -> listOf(Pair(targetHanzi.trim(), targetPinyin.trim()))
     }
 
     FlowRow(
@@ -2039,6 +2039,7 @@ fun AlignedHanziPinyinText(
             val coreHanzi = withoutLeading.dropLast(trailingPunct.length)
 
             val cleanPinyin = pyToken.trim().trim(*punctuationChars.toCharArray()).trim()
+            val isMultiWordFallback = coreHanzi.contains(" ")
 
             Row(verticalAlignment = Alignment.Bottom) {
                 if (leadingPunct.isNotBlank()) {
@@ -2057,8 +2058,9 @@ fun AlignedHanziPinyinText(
                                 text = cleanPinyin,
                                 fontSize = pinyinFontSize,
                                 color = pinyinColor,
-                                maxLines = 1,
-                                softWrap = false
+                                textAlign = TextAlign.Center,
+                                maxLines = if (isMultiWordFallback) Int.MAX_VALUE else 1,
+                                softWrap = isMultiWordFallback
                             )
                             Spacer(modifier = Modifier.height(2.dp))
                         }
@@ -2068,7 +2070,9 @@ fun AlignedHanziPinyinText(
                             fontSize = hanziFontSize,
                             fontWeight = hanziFontWeight,
                             color = hanziColor,
-                            maxLines = 1
+                            textAlign = TextAlign.Center,
+                            maxLines = if (isMultiWordFallback) Int.MAX_VALUE else 1,
+                            softWrap = isMultiWordFallback
                         )
                     }
                 }

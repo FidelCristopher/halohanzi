@@ -15,6 +15,7 @@ import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
@@ -725,104 +726,15 @@ fun IllustrationSentenceBuilder(
 
     Spacer(modifier = Modifier.height(if (usesUnderlineDropZone) 45.dp else 40.dp))
 
-    // Chips (1 or 2 rows)
-    val chipRows = if (exercise.id == "u1_l4_p3_q5") {
-        listOf(exercise.wordChips) // all 7 chips in 1 row (matches soal-kelima.jpeg)
-    } else if (exercise.wordChips.size > 5) {
-        listOf(exercise.wordChips.take(5), exercise.wordChips.drop(5)) // 5 in row 1, 2 in row 2 (matches soal-kedua.jpeg)
-    } else {
-        listOf(exercise.wordChips)
-    }
-
-    Column(
-        modifier = Modifier.fillMaxWidth(),
-        verticalArrangement = Arrangement.spacedBy(10.dp),
-        horizontalAlignment = Alignment.CenterHorizontally
-    ) {
-        chipRows.forEach { rowChips ->
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.spacedBy(if (rowChips.size >= 7) 4.dp else 8.dp, Alignment.CenterHorizontally)
-            ) {
-                rowChips.forEach { chip ->
-                    val isUsed = selectedChips.contains(chip)
-                    val hanzi = chip.substringBefore(":")
-                    val pinyin = if (chip.contains(":")) chip.substringAfter(":") else ""
-                    val isWide = hanzi.length >= 2
-
-                    val chipModifier = if (rowChips.size <= 2 && chipRows.size > 1) {
-                        Modifier.width(66.dp).height(70.dp)
-                    } else if (isWide && rowChips.size <= 5) {
-                        Modifier.weight(1.5f).height(70.dp)
-                    } else if (isWide && rowChips.size > 5) {
-                        Modifier.weight(1.35f).height(70.dp)
-                    } else {
-                        Modifier.weight(1f).height(70.dp)
-                    }
-
-                    if (isUsed) {
-                        Box(
-                            modifier = chipModifier
-                                .clip(RoundedCornerShape(14.dp))
-                                .background(Color(0xFFE2E8F0))
-                        )
-                    } else {
-                        Surface(
-                            shape = RoundedCornerShape(14.dp),
-                            color = Color.White,
-                            shadowElevation = 2.dp,
-                            border = androidx.compose.foundation.BorderStroke(1.dp, Color(0xFFE2E8F0)),
-                            modifier = chipModifier.bouncyClick {
-                                val expCount = if (exercise.correctAnswer.contains(",")) exercise.correctAnswer.split(",").size else 1
-                                if (!isSubmitted && selectedChips.size < expCount) {
-                                    onChipAdded(chip)
-                                    ttsManager?.speak(hanzi)
-                                }
-                            }
-                        ) {
-                            Column(
-                                horizontalAlignment = Alignment.CenterHorizontally,
-                                verticalArrangement = Arrangement.Center,
-                                modifier = Modifier
-                                    .fillMaxSize()
-                                    .padding(horizontal = 2.dp, vertical = 4.dp)
-                            ) {
-                                if (pinyin.isNotBlank()) {
-                                    val chipPinyinSize = when {
-                                        rowChips.size >= 5 && pinyin.length >= 7 -> 11.sp
-                                        pinyin.length >= 10 -> 10.5.sp
-                                        pinyin.length >= 8 -> 12.sp
-                                        else -> 14.5.sp
-                                    }
-                                    Text(
-                                        text = pinyin,
-                                        fontSize = chipPinyinSize,
-                                        color = DeepNavy,
-                                        maxLines = 1,
-                                        softWrap = false
-                                    )
-                                }
-                                val chipHzSize = when {
-                                    rowChips.size >= 5 && hanzi.length >= 2 -> 19.sp
-                                    rowChips.size >= 7 -> 17.5.sp
-                                    isWide -> 19.sp
-                                    else -> 25.sp
-                                }
-                                Text(
-                                    text = hanzi,
-                                    fontFamily = KaiTiFontFamily,
-                                    fontSize = chipHzSize,
-                                    fontWeight = FontWeight.Normal,
-                                    color = DeepNavy,
-                                    maxLines = 1
-                                )
-                            }
-                        }
-                    }
-                }
-            }
-        }
-    }
+    val expectedCount = if (exercise.correctAnswer.contains(",")) exercise.correctAnswer.split(",").size else 1
+    AdaptiveWordChipBank(
+        wordChips = exercise.wordChips,
+        selectedChips = selectedChips,
+        maxSelections = expectedCount,
+        isSubmitted = isSubmitted,
+        onChipAdded = onChipAdded,
+        ttsManager = ttsManager
+    )
 }
 
 @Composable
@@ -1507,85 +1419,17 @@ fun ImmersiveSentenceBuilder(
             }
 
             // Middle: Chips (1 or 2 rows)
-            Column(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .padding(horizontal = 2.dp),
-                verticalArrangement = Arrangement.spacedBy(8.dp),
-                horizontalAlignment = Alignment.CenterHorizontally
-            ) {
-                val chipRows = if (exercise.id == "u1_l3_p1_q8") {
-                    listOf(exercise.wordChips.take(6), exercise.wordChips.drop(6))
-                } else if (exercise.wordChips.size > 5) {
-                    listOf(exercise.wordChips.take(5), exercise.wordChips.drop(5))
-                } else {
-                    listOf(exercise.wordChips)
-                }
-
-                chipRows.forEach { rowChips ->
-                    Row(
-                        modifier = Modifier.fillMaxWidth(),
-                        horizontalArrangement = Arrangement.spacedBy(6.dp, Alignment.CenterHorizontally)
-                    ) {
-                        rowChips.forEach { chip ->
-                            val isUsed = selectedChips.contains(chip)
-                            val hanzi = chip.substringBefore(":")
-                            val pinyin = if (chip.contains(":")) chip.substringAfter(":") else ""
-
-                            val chipModifier = if (rowChips.size == 1 && chipRows.size > 1) {
-                                Modifier.width(66.dp).height(70.dp)
-                            } else {
-                                Modifier.weight(1f).height(70.dp)
-                            }
-
-                            if (isUsed) {
-                                Box(
-                                    modifier = chipModifier
-                                        .clip(RoundedCornerShape(14.dp))
-                                        .background(Color(0x2E000000))
-                                )
-                            } else {
-                                Surface(
-                                    shape = RoundedCornerShape(14.dp),
-                                    color = Color.White,
-                                    shadowElevation = 2.dp,
-                                    border = androidx.compose.foundation.BorderStroke(1.dp, Color(0xFFE2E8F0)),
-                                    modifier = chipModifier.bouncyClick {
-                                        val expCount = if (exercise.correctAnswer.contains(",")) exercise.correctAnswer.split(",").size else 1
-                                        if (!isSubmitted && selectedChips.size < expCount) {
-                                            onChipAdded(chip)
-                                            ttsManager?.speak(hanzi)
-                                        }
-                                    }
-                                ) {
-                                    Column(
-                                        horizontalAlignment = Alignment.CenterHorizontally,
-                                        verticalArrangement = Arrangement.Center,
-                                        modifier = Modifier.fillMaxSize().padding(horizontal = 2.dp, vertical = 4.dp)
-                                    ) {
-                                        if (pinyin.isNotBlank()) {
-                                            val chipPinyinSize = when {
-                                                rowChips.size >= 5 && pinyin.length >= 7 -> 11.sp
-                                                pinyin.length >= 10 -> 10.5.sp
-                                                pinyin.length >= 8 -> 12.sp
-                                                else -> 14.5.sp
-                                            }
-                                            Text(text = pinyin, fontSize = chipPinyinSize, color = DeepNavy, maxLines = 1, softWrap = false)
-                                        }
-                                        val chipHzSize = when {
-                                            rowChips.size >= 5 && hanzi.length >= 2 -> 19.sp
-                                            hanzi.length >= 4 -> 17.sp
-                                            hanzi.length >= 2 -> 20.sp
-                                            else -> 25.sp
-                                        }
-                                        Text(text = hanzi, fontFamily = KaiTiFontFamily, fontSize = chipHzSize, fontWeight = FontWeight.Normal, color = DeepNavy, maxLines = 1)
-                                    }
-                                }
-                            }
-                        }
-                    }
-                }
-            }
+            val expectedCount = if (exercise.correctAnswer.contains(",")) exercise.correctAnswer.split(",").size else 1
+            AdaptiveWordChipBank(
+                wordChips = exercise.wordChips,
+                selectedChips = selectedChips,
+                maxSelections = expectedCount,
+                isSubmitted = isSubmitted,
+                onChipAdded = onChipAdded,
+                ttsManager = ttsManager,
+                usedContainerColor = Color(0x2E000000),
+                modifier = Modifier.padding(horizontal = 2.dp)
+            )
 
             // Bottom: Snail, Play, Chevron Audio Player Controls
             Row(
@@ -1695,8 +1539,39 @@ fun FullTranslationSentenceBuilder(
                         horizontalAlignment = Alignment.CenterHorizontally,
                         modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp)
                     ) {
-                        if (pinyin.isNotBlank()) Text(text = pinyin, fontSize = 14.5.sp, color = DeepNavy)
-                        Text(text = hanzi, fontFamily = KaiTiFontFamily, fontSize = 24.sp, fontWeight = FontWeight.Normal, color = DeepNavy)
+                        if (pinyin.isNotBlank()) {
+                            val slotPinyinSize = when {
+                                pinyin.length >= 12 -> 11.sp
+                                pinyin.length >= 9 -> 12.5.sp
+                                pinyin.length >= 7 -> 13.5.sp
+                                else -> 14.5.sp
+                            }
+                            Text(
+                                text = pinyin,
+                                fontSize = slotPinyinSize,
+                                color = DeepNavy,
+                                textAlign = TextAlign.Center,
+                                maxLines = 1,
+                                softWrap = false
+                            )
+                        }
+                        val slotHanziSize = when {
+                            hanzi.length >= 5 -> 17.sp
+                            hanzi.length >= 4 -> 19.sp
+                            hanzi.length >= 3 -> 21.sp
+                            hanzi.length == 2 -> 23.sp
+                            else -> 24.sp
+                        }
+                        Text(
+                            text = hanzi,
+                            fontFamily = KaiTiFontFamily,
+                            fontSize = slotHanziSize,
+                            fontWeight = FontWeight.Normal,
+                            color = DeepNavy,
+                            textAlign = TextAlign.Center,
+                            maxLines = 1,
+                            softWrap = false
+                        )
                     }
                 }
                 Spacer(modifier = Modifier.height(4.dp))
@@ -1727,68 +1602,14 @@ fun FullTranslationSentenceBuilder(
 
     Spacer(modifier = Modifier.height(50.dp))
 
-    val chipRows = if (exercise.id == "u1_l5_p1_q6") {
-        listOf(exercise.wordChips.take(5), exercise.wordChips.drop(5))
-    } else if (exercise.wordChips.size > 5) {
-        listOf(exercise.wordChips.take(4), exercise.wordChips.drop(4))
-    } else {
-        listOf(exercise.wordChips)
-    }
-
-    Column(
-        modifier = Modifier.fillMaxWidth(),
-        verticalArrangement = Arrangement.spacedBy(10.dp),
-        horizontalAlignment = Alignment.CenterHorizontally
-    ) {
-        chipRows.forEach { rowChips ->
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally)
-            ) {
-                rowChips.forEach { chip ->
-                    val isUsed = selectedChips.contains(chip)
-                    val hanzi = chip.substringBefore(":")
-                    val pinyin = if (chip.contains(":")) chip.substringAfter(":") else ""
-                    val isWide = hanzi.length >= 4
-                    val chipModifier = if (isWide) Modifier.weight(1.8f).height(70.dp) else Modifier.weight(1f).height(70.dp)
-
-                    if (isUsed) {
-                        Box(modifier = chipModifier.clip(RoundedCornerShape(14.dp)).background(Color(0xFFE2E8F0)))
-                    } else {
-                        Surface(
-                            shape = RoundedCornerShape(14.dp),
-                            color = Color.White,
-                            shadowElevation = 2.dp,
-                            border = androidx.compose.foundation.BorderStroke(1.dp, Color(0xFFE2E8F0)),
-                            modifier = chipModifier.bouncyClick {
-                                val expectedCount = if (exercise.correctAnswer.contains(",")) exercise.correctAnswer.split(",").size else 4
-                                if (!isSubmitted && selectedChips.size < expectedCount) {
-                                    onChipAdded(chip)
-                                    ttsManager?.speak(hanzi)
-                                }
-                            }
-                        ) {
-                            Column(
-                                horizontalAlignment = Alignment.CenterHorizontally,
-                                verticalArrangement = Arrangement.Center,
-                                modifier = Modifier.fillMaxSize().padding(horizontal = 2.dp, vertical = 4.dp)
-                            ) {
-                                if (pinyin.isNotBlank()) {
-                                    val chipPinyinSize = when {
-                                        pinyin.length >= 10 -> 11.5.sp
-                                        pinyin.length >= 8 -> 13.5.sp
-                                        else -> 15.sp
-                                    }
-                                    Text(text = pinyin, fontSize = chipPinyinSize, color = DeepNavy, maxLines = 1, softWrap = false)
-                                }
-                                Text(text = hanzi, fontFamily = KaiTiFontFamily, fontSize = if (isWide) 20.sp else 25.sp, fontWeight = FontWeight.Normal, color = DeepNavy, maxLines = 1)
-                            }
-                        }
-                    }
-                }
-            }
-        }
-    }
+    AdaptiveWordChipBank(
+        wordChips = exercise.wordChips,
+        selectedChips = selectedChips,
+        maxSelections = expectedSlots,
+        isSubmitted = isSubmitted,
+        onChipAdded = onChipAdded,
+        ttsManager = ttsManager
+    )
 
     Spacer(modifier = Modifier.height(24.dp))
 
@@ -1821,7 +1642,10 @@ private fun BuilderSlot(
                     color = Color.White,
                     shadowElevation = 2.dp,
                     border = androidx.compose.foundation.BorderStroke(1.dp, Color(0xFFE2E8F0)),
-                    modifier = Modifier.bouncyClick { if (!isSubmitted) onChipRemovedAt(index) }
+                    modifier = Modifier
+                        .wrapContentWidth()
+                        .widthIn(min = width)
+                        .bouncyClick { if (!isSubmitted) onChipRemovedAt(index) }
                 ) {
                     Column(
                         horizontalAlignment = Alignment.CenterHorizontally,
@@ -1829,13 +1653,37 @@ private fun BuilderSlot(
                     ) {
                         if (pinyin.isNotBlank()) {
                             val slotPinyinSize = when {
+                                pinyin.length >= 12 -> 11.sp
                                 pinyin.length >= 10 -> 12.sp
                                 pinyin.length >= 8 -> 13.5.sp
                                 else -> 15.sp
                             }
-                            Text(text = pinyin, fontSize = slotPinyinSize, color = DeepNavy, maxLines = 1, softWrap = false)
+                            Text(
+                                text = pinyin,
+                                fontSize = slotPinyinSize,
+                                color = DeepNavy,
+                                textAlign = TextAlign.Center,
+                                maxLines = 1,
+                                softWrap = false
+                            )
                         }
-                        Text(text = hanzi, fontFamily = KaiTiFontFamily, fontSize = 25.sp, fontWeight = FontWeight.Normal, color = DeepNavy)
+                        val slotHanziSize = when {
+                            hanzi.length >= 5 -> 17.sp
+                            hanzi.length >= 4 -> 19.sp
+                            hanzi.length >= 3 -> 21.sp
+                            hanzi.length == 2 -> 23.sp
+                            else -> 25.sp
+                        }
+                        Text(
+                            text = hanzi,
+                            fontFamily = KaiTiFontFamily,
+                            fontSize = slotHanziSize,
+                            fontWeight = FontWeight.Normal,
+                            color = DeepNavy,
+                            textAlign = TextAlign.Center,
+                            maxLines = 1,
+                            softWrap = false
+                        )
                     }
                 }
             } else {
@@ -2280,82 +2128,14 @@ fun StandardSentenceBuilder(
 
     Spacer(modifier = Modifier.height(if (exercise.wordChips.size > 5) 60.dp else 110.dp))
 
-    // Chips
-    Column(
-        modifier = Modifier.fillMaxWidth(),
-        verticalArrangement = Arrangement.spacedBy(10.dp),
-        horizontalAlignment = Alignment.CenterHorizontally
-    ) {
-        val chipRows = if (exercise.id == "u1_l3_p1_q10") {
-            listOf(exercise.wordChips)
-        } else if (exercise.id == "u1_l2_p2_q2" || exercise.id == "u1_l5_p1_q1") {
-            listOf(exercise.wordChips.take(5), exercise.wordChips.drop(5))
-        } else if (exercise.wordChips.size > 5) {
-            listOf(exercise.wordChips.take(4), exercise.wordChips.drop(4))
-        } else {
-            listOf(exercise.wordChips)
-        }
-
-        chipRows.forEach { rowChips ->
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally)
-            ) {
-                rowChips.forEach { chip ->
-                    val isUsed = selectedChips.contains(chip)
-                    val hanzi = chip.substringBefore(":")
-                    val pinyin = if (chip.contains(":")) chip.substringAfter(":") else ""
-
-                    val chipModifier = if (rowChips.size <= 2 && chipRows.size > 1) {
-                        Modifier.width(66.dp).height(70.dp)
-                    } else {
-                        Modifier.weight(1f).height(70.dp)
-                    }
-
-                    if (isUsed) {
-                        Box(modifier = chipModifier.clip(RoundedCornerShape(14.dp)).background(Color(0xFFE2E8F0)))
-                    } else {
-                        Surface(
-                            shape = RoundedCornerShape(14.dp),
-                            color = Color.White,
-                            shadowElevation = 2.dp,
-                            border = androidx.compose.foundation.BorderStroke(1.dp, Color(0xFFE2E8F0)),
-                            modifier = chipModifier.bouncyClick {
-                                val expectedCount = if (exercise.correctAnswer.contains(",")) exercise.correctAnswer.split(",").size else 1
-                                if (!isSubmitted && selectedChips.size < expectedCount) {
-                                    onChipAdded(chip)
-                                    ttsManager?.speak(hanzi)
-                                }
-                            }
-                        ) {
-                            Column(
-                                horizontalAlignment = Alignment.CenterHorizontally,
-                                verticalArrangement = Arrangement.Center,
-                                modifier = Modifier.fillMaxSize().padding(horizontal = 2.dp, vertical = 4.dp)
-                            ) {
-                                if (pinyin.isNotBlank()) {
-                                    val chipPinyinSize = when {
-                                        rowChips.size >= 5 && pinyin.length >= 7 -> 11.sp
-                                        pinyin.length >= 10 -> 10.5.sp
-                                        pinyin.length >= 8 -> 12.sp
-                                        else -> 14.5.sp
-                                    }
-                                    Text(text = pinyin, fontSize = chipPinyinSize, color = DeepNavy, maxLines = 1, softWrap = false)
-                                }
-                                val chipHzSize = when {
-                                    rowChips.size >= 5 && hanzi.length >= 2 -> 19.sp
-                                    hanzi.length >= 4 -> 17.sp
-                                    hanzi.length >= 2 -> 20.sp
-                                    else -> 25.sp
-                                }
-                                Text(text = hanzi, fontFamily = KaiTiFontFamily, fontSize = chipHzSize, fontWeight = FontWeight.Normal, color = DeepNavy, maxLines = 1)
-                            }
-                        }
-                    }
-                }
-            }
-        }
-    }
+    AdaptiveWordChipBank(
+        wordChips = exercise.wordChips,
+        selectedChips = selectedChips,
+        maxSelections = expectedSlots,
+        isSubmitted = isSubmitted,
+        onChipAdded = onChipAdded,
+        ttsManager = ttsManager
+    )
 }
 
 @Composable
@@ -2512,55 +2292,133 @@ fun DialogueBuilderExercise(
 
     Spacer(modifier = Modifier.height(50.dp))
 
-    // Chips bank (4 chips in 1 row)
-    Row(
-        modifier = Modifier.fillMaxWidth(),
-        horizontalArrangement = Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally)
+    val expectedCount = if (exercise.correctAnswer.contains(",")) exercise.correctAnswer.split(",").size else 4
+    AdaptiveWordChipBank(
+        wordChips = exercise.wordChips,
+        selectedChips = selectedChips,
+        maxSelections = expectedCount,
+        isSubmitted = isSubmitted,
+        onChipAdded = onChipAdded,
+        ttsManager = ttsManager
+    )
+}
+
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun AdaptiveWordChipBank(
+    wordChips: List<String>,
+    selectedChips: List<String>,
+    maxSelections: Int,
+    isSubmitted: Boolean,
+    onChipAdded: (String) -> Unit,
+    ttsManager: TtsManager?,
+    usedContainerColor: Color = Color(0xFFE2E8F0),
+    modifier: Modifier = Modifier
+) {
+    FlowRow(
+        modifier = modifier.fillMaxWidth(),
+        horizontalArrangement = Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally),
+        verticalArrangement = Arrangement.spacedBy(10.dp)
     ) {
-        exercise.wordChips.forEach { chip ->
+        wordChips.forEach { chip ->
             val isUsed = selectedChips.contains(chip)
             val hanzi = chip.substringBefore(":")
             val pinyin = if (chip.contains(":")) chip.substringAfter(":") else ""
-            val isWide = hanzi.length >= 2
 
-            val chipModifier = if (isWide) Modifier.weight(1.5f).height(70.dp) else Modifier.weight(1f).height(70.dp)
+            val chipPinyinSize = when {
+                pinyin.length >= 12 -> 11.sp
+                pinyin.length >= 9 -> 12.5.sp
+                pinyin.length >= 7 -> 13.5.sp
+                else -> 14.5.sp
+            }
+            val chipHanziSize = when {
+                hanzi.length >= 5 -> 17.sp
+                hanzi.length >= 4 -> 19.sp
+                hanzi.length >= 3 -> 21.sp
+                hanzi.length == 2 -> 23.sp
+                else -> 25.sp
+            }
 
             if (isUsed) {
                 Box(
-                    modifier = chipModifier
+                    modifier = Modifier
+                        .wrapContentWidth()
+                        .widthIn(min = 64.dp)
+                        .heightIn(min = 66.dp)
                         .clip(RoundedCornerShape(14.dp))
-                        .background(Color(0xFFE2E8F0))
-                )
+                        .background(usedContainerColor),
+                    contentAlignment = Alignment.Center
+                ) {
+                    Column(
+                        horizontalAlignment = Alignment.CenterHorizontally,
+                        verticalArrangement = Arrangement.Center,
+                        modifier = Modifier
+                            .alpha(0f)
+                            .padding(horizontal = 12.dp, vertical = 6.dp)
+                    ) {
+                        if (pinyin.isNotBlank()) {
+                            Text(
+                                text = pinyin,
+                                fontSize = chipPinyinSize,
+                                color = DeepNavy,
+                                textAlign = TextAlign.Center,
+                                maxLines = 1,
+                                softWrap = false
+                            )
+                        }
+                        Text(
+                            text = hanzi,
+                            fontFamily = KaiTiFontFamily,
+                            fontSize = chipHanziSize,
+                            fontWeight = FontWeight.Normal,
+                            color = DeepNavy,
+                            textAlign = TextAlign.Center,
+                            maxLines = 1,
+                            softWrap = false
+                        )
+                    }
+                }
             } else {
                 Surface(
                     shape = RoundedCornerShape(14.dp),
                     color = Color.White,
                     shadowElevation = 2.dp,
                     border = androidx.compose.foundation.BorderStroke(1.dp, Color(0xFFE2E8F0)),
-                    modifier = chipModifier.bouncyClick {
-                        if (!isSubmitted && selectedChips.size < 4) {
-                            onChipAdded(chip)
-                            ttsManager?.speak(hanzi)
+                    modifier = Modifier
+                        .wrapContentWidth()
+                        .widthIn(min = 64.dp)
+                        .heightIn(min = 66.dp)
+                        .bouncyClick {
+                            if (!isSubmitted && selectedChips.size < maxSelections) {
+                                onChipAdded(chip)
+                                ttsManager?.speak(hanzi)
+                            }
                         }
-                    }
                 ) {
                     Column(
                         horizontalAlignment = Alignment.CenterHorizontally,
                         verticalArrangement = Arrangement.Center,
-                        modifier = Modifier
-                            .fillMaxSize()
-                            .padding(horizontal = 2.dp, vertical = 4.dp)
+                        modifier = Modifier.padding(horizontal = 12.dp, vertical = 6.dp)
                     ) {
                         if (pinyin.isNotBlank()) {
-                            Text(text = pinyin, fontSize = 15.sp, color = DeepNavy, maxLines = 1)
+                            Text(
+                                text = pinyin,
+                                fontSize = chipPinyinSize,
+                                color = DeepNavy,
+                                textAlign = TextAlign.Center,
+                                maxLines = 1,
+                                softWrap = false
+                            )
                         }
                         Text(
                             text = hanzi,
                             fontFamily = KaiTiFontFamily,
-                            fontSize = if (isWide) 20.sp else 25.sp,
+                            fontSize = chipHanziSize,
                             fontWeight = FontWeight.Normal,
                             color = DeepNavy,
-                            maxLines = 1
+                            textAlign = TextAlign.Center,
+                            maxLines = 1,
+                            softWrap = false
                         )
                     }
                 }

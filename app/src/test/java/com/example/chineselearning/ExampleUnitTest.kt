@@ -141,4 +141,89 @@ class ComprehensiveExerciseAuditTest {
             violations.isEmpty()
         )
     }
+
+    @Test
+    fun auditHanziPinyinConsistencyAcrossAllChapters() {
+        val allUnits = LearningRepository.units
+        assertTrue("Expected at least 55 chapters (Bab 1-55), found ${allUnits.size}", allUnits.size >= 55)
+
+        val punctuationOnlyRegex = Regex("^[，。？！,?.!：；、\\s]+$")
+        val violations = mutableListOf<String>()
+
+        allUnits.forEach { unit ->
+            unit.lessons.forEach { lesson ->
+                val allExercises = lesson.exercisesPart1 + lesson.exercisesPart2 + lesson.exercisesPart3
+                allExercises.forEach { ex ->
+                    // 1. Audit wordChips Hanzi:Pinyin pairing completeness (Rule 16)
+                    ex.wordChips.forEachIndexed { idx, chip ->
+                        if (chip.isBlank()) {
+                            violations.add("[${lesson.id}/${ex.id}] wordChips[$idx] is blank")
+                        } else if (chip.contains(":")) {
+                            val parts = chip.split(":")
+                            val hanziPart = parts[0].trim()
+                            val pinyinPart = parts.getOrNull(1)?.trim().orEmpty()
+                            if (parts.size != 2) {
+                                violations.add("[${lesson.id}/${ex.id}] wordChips[$idx] has malformed colon format: '$chip'")
+                            }
+                            if (hanziPart.isBlank()) {
+                                violations.add("[${lesson.id}/${ex.id}] wordChips[$idx] missing Hanzi before ':': '$chip'")
+                            }
+                            if (pinyinPart.isBlank() && !punctuationOnlyRegex.matches(hanziPart)) {
+                                violations.add("[${lesson.id}/${ex.id}] wordChips[$idx] missing Pinyin after ':': '$chip'")
+                            }
+                        } else if (!punctuationOnlyRegex.matches(chip.trim())) {
+                            // Non-punctuation wordChip in SENTENCE_BUILDER should carry Hanzi:Pinyin pair
+                            if (ex.type == ExerciseType.SENTENCE_BUILDER && ex.wordChips.any { it.contains(":") }) {
+                                violations.add("[${lesson.id}/${ex.id}] wordChips[$idx] missing ':pinyin' pair: '$chip'")
+                            }
+                        }
+                    }
+
+                    // 2. Audit targetHanzi / targetPinyin completeness on PICTURE_CHOICE & vocabulary prompts (Rule 16)
+                    if (ex.type == ExerciseType.PICTURE_CHOICE) {
+                        if (ex.targetHanzi.isBlank()) {
+                            violations.add("[${lesson.id}/${ex.id}] PICTURE_CHOICE missing targetHanzi")
+                        }
+                        if (ex.targetPinyin.isBlank()) {
+                            violations.add("[${lesson.id}/${ex.id}] PICTURE_CHOICE missing targetPinyin for '${ex.targetHanzi}'")
+                        }
+                    }
+
+                    // 3. Audit targetHanzi & targetPinyin non-blank pairing when both are provided
+                    if (ex.targetHanzi.isNotBlank() && ex.targetPinyin.isNotBlank()) {
+                        val hzTokens = ex.targetHanzi.trim().split(Regex("\\s+")).filter { it.isNotBlank() && !punctuationOnlyRegex.matches(it) }
+                        val pyTokens = ex.targetPinyin.trim().split(Regex("\\s+")).filter { it.isNotBlank() && !punctuationOnlyRegex.matches(it) }
+                        if (hzTokens.isEmpty()) {
+                            violations.add("[${lesson.id}/${ex.id}] targetHanzi has no non-punctuation tokens: '${ex.targetHanzi}'")
+                        }
+                        if (pyTokens.isEmpty()) {
+                            violations.add("[${lesson.id}/${ex.id}] targetPinyin has no non-punctuation tokens: '${ex.targetPinyin}'")
+                        }
+                        // Disallow broken multi-token Hanzi paired with only 1 Pinyin token on PICTURE_CHOICE
+                        if (ex.type == ExerciseType.PICTURE_CHOICE && hzTokens.size > 1 && pyTokens.size == 1) {
+                            violations.add("[${lesson.id}/${ex.id}] PICTURE_CHOICE multi-token Hanzi paired with single Pinyin token: '${ex.targetHanzi}' / '${ex.targetPinyin}'")
+                        }
+                    }
+                }
+            }
+        }
+
+        // Regression check for Bab 31 Stage 2 Part 1 (Rule 16)
+        val u31 = allUnits.find { it.unitNumber == 31 }
+        assertNotNull("Bab 31 must exist", u31)
+        val u31Exercises = u31!!.lessons.flatMap { it.exercisesPart1 + it.exercisesPart2 + it.exercisesPart3 }
+        val q1 = u31Exercises.find { it.id == "u31_s2_p1_q1" }
+        assertNotNull("u31_s2_p1_q1 must exist", q1)
+        assertEquals("阿姨", q1!!.targetHanzi)
+        assertEquals("āyí", q1.targetPinyin)
+
+        val q2 = u31Exercises.find { it.id == "u31_s2_p1_q2" }
+        assertNotNull("u31_s2_p1_q2 must exist", q2)
+        assertTrue("u31_s2_p1_q2 must contain intact 好吃。:hǎochī. chip", q2!!.wordChips.contains("好吃。:hǎochī."))
+
+        assertTrue(
+            "Found ${violations.size} Hanzi-Pinyin consistency violations (Rule 16):\n" + violations.joinToString("\n"),
+            violations.isEmpty()
+        )
+    }
 }
