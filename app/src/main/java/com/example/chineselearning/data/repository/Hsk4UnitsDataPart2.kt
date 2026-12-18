@@ -602,6 +602,105 @@ val hsk4UnitsPart2: List<UnitCourse> by lazy {
                     exercisesPart2 = bab86Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 87: Olahraga, Kebugaran & Semangat Kompetisi (体育健身、竞技赛事与活力)
+        UnitCourse(
+            id = "unit_87",
+            unitNumber = 87,
+            title = "Olahraga, Kebugaran & Semangat Kompetisi",
+            subtitle = "Cabang olahraga, latihan kebugaran, pertandingan, skor, kemenangan, kekalahan, dan sportivitas",
+            bannerTitle = "Olahraga & Kompetisi",
+            emoji = "🏆",
+            level = "Level 87 (HSK 4)",
+            story = stories.getOrElse(86) { stories.first() },
+            nodes = listOf(
+                PathNode("u87_n1", "Kompetisi & Tim Inti", Color(0xFF7C3AED), NodeIconType.CAP, isCompleted = false, lessonId = "u87_l1"),
+                PathNode("u87_n2", "Pemain, Keringat & Aksi", Color(0xFF7C3AED), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u87_l2"),
+                PathNode("u87_n3", "Kebugaran, Gym & Voli", Color(0xFF7C3AED), NodeIconType.CAP, isCompleted = false, lessonId = "u87_l3"),
+                PathNode("u87_n4", "Rekor, Kekuatan & Suporter", Color(0xFF7C3AED), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u87_l4"),
+                PathNode("u87_n5", "Sportivitas & Kemenangan", Color(0xFF7C3AED), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u87_l5"),
+                PathNode("u87_n6", "Kuis Cerita Bab 87", Color(0xFF7C3AED), NodeIconType.BOOK, isCompleted = false, lessonId = "u87_l1"),
+                PathNode("u87_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u87_l1"),
+                PathNode("u87_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u87_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u87_l1",
+                    title = "Fondasi Kosakata Inti Bab 87",
+                    subtitle = "Kosakata 参赛, 打败, 大赛, dan 队",
+                    grammarNote = "Partisipasi & hasil pertandingan: 参赛 (cānsài - ikut bertanding), 打败 (dǎbài - mengalahkan), 大赛 (dàsài - kejuaraan besar), 队 (duì - tim/regu). Padukan ungkapan sportivitas 加油, 重在参与, 不放弃.",
+                    newWords = listOf(
+                        Word("w87_1", "参赛", "cānsài", "Ikut bertanding", "Kerja", "今年有数百名年轻选手报名参赛。", "Jīnnián yǒu shùbǎi míng niánqīng xuǎnshǒu bàomíng cānsài.", "Tahun ini ratusan atlet muda mendaftar ikut bertanding."),
+                        Word("w87_2", "打败", "dǎbài", "Mengalahkan", "Kerja", "我们队成功打败对手，获得了冠军。", "Wǒmen duì chénggōng dǎbài duìshǒu, huòdé le guànjūn.", "Tim kami berhasil mengalahkan lawan dan meraih juara."),
+                        Word("w87_3", "大赛", "dàsài", "Kejuaraan besar", "Benda", "这场国际体育大赛将于下月在体育场举行。", "Zhèchǎng guójì tǐyù dàsài jiāngyú xiàyuè zài tǐyùchǎng jǔxíng.", "Kejuaraan olahraga internasional ini digelar bulan depan."),
+                        Word("w87_4", "队", "duì", "Tim / regu", "Benda", "我们国家队直到最后一秒也不放弃。", "Wǒmen guójiā duì zhídào zuìhòu yì miǎo yě bú fàngqì.", "Tim nasional kami tak pernah menyerah hingga detik terakhir.")
+                    ),
+                    exercises = bab87Stage1Part1Exercises,
+                    exercisesPart1 = bab87Stage1Part1Exercises,
+                    exercisesPart2 = bab87Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u87_l2",
+                    title = "Ekspansi Konteks & Kolokasi Bab 87",
+                    subtitle = "Kosakata 队员, 汗, 活, dan 活动",
+                    grammarNote = "Kekompakan tim & aktivitas bugar: 队员 (duìyuán - anggota tim), 汗 (hàn - keringat), 活 (huó - hidup/lincah), 活动 (huódòng - aktivitas/bergerak). Gunakan 通过锻炼... untuk manfaat kebugaran.",
+                    newWords = listOf(
+                        Word("w87_5", "队员", "duìyuán", "Anggota tim", "Benda", "队员们互相鼓励，配合得越来越默契。", "Duìyuán men hùxiāng gǔlì, pèihé de yuèláiyuè mòqì.", "Para anggota tim saling menyemangati dan makin kompak."),
+                        Word("w87_6", "汗", "hàn", "Keringat", "Benda", "虽然满头大汗，大家依然笑得很开心。", "Suīrán mǎntóu dà hàn, dàjiā yīrán xiào de hěn kāixīn.", "Meski berkeringat deras, semua tetap tersenyum bahagia."),
+                        Word("w87_7", "活", "huó", "Hidup / lincah", "Kerja", "通过锻炼身体，我们活得更加健康快乐。", "Tōngguò duànliàn shēntǐ, wǒmen huó de gèngjiā jiànkāng kuàilè.", "Dengan berolahraga, kita hidup lebih sehat dan bahagia."),
+                        Word("w87_8", "活动", "huódòng", "Aktivitas / bergerak", "Kerja", "坐久了要站起来活动一下筋骨。", "Zuò jiǔ le yào zhàn qǐlái huódòng yíxià jīngǔ.", "Duduk lama perlu berdiri menggerakkan badan.")
+                    ),
+                    exercises = bab87Stage2Part1Exercises,
+                    exercisesPart1 = bab87Stage2Part1Exercises,
+                    exercisesPart2 = bab87Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u87_l3",
+                    title = "Aplikasi Kalimat & Wacana Bab 87",
+                    subtitle = "Kosakata 加上, 健身, 健身房, dan 排球",
+                    grammarNote = "Latihan kebugaran & cabang bola: 加上 (jiāshàng - ditambah lagi), 健身 (jiànshēn - kebugaran/fitness), 健身房 (jiànshēnfáng - gym), 排球 (páiqiú - bola voli).",
+                    newWords = listOf(
+                        Word("w87_9", "加上", "jiāshàng", "Ditambah lagi", "Sambung", "坚持健身，加上充足睡眠，身体会更棒。", "Jiānchí jiànshēn, jiāshàng chōngzú shuìmián, shēntǐ huì gèng bàng.", "Rutin fitness ditambah tidur cukup membuat tubuh prima."),
+                        Word("w87_10", "健身", "jiànshēn", "Olahraga kebugaran", "Kerja", "通过坚持健身，他的精力比以前更充沛。", "Tōngguò jiānchí jiànshēn, tā de jīnglì bǐ yǐqián gèng chōngpèi.", "Melalui latihan rutin, staminanya jauh lebih prima."),
+                        Word("w87_11", "健身房", "jiànshēnfáng", "Pusat kebugaran / gym", "Benda", "我每周下班后去健身房锻炼三次。", "Wǒ měizhōu xiàbān hòu qù jiànshēnfáng duànliàn sān cì.", "Saya ke gym tiga kali seminggu sepulang kerja."),
+                        Word("w87_12", "排球", "páiqiú", "Bola voli", "Benda", "姐姐是大学女子排球队的主力队员。", "Jiějie shì dàxué nǚzǐ páiqiú duì de zhǔlì duìyuán.", "Kakak adalah pemain inti tim bola voli universitas.")
+                    ),
+                    exercises = bab87Stage3Part1Exercises,
+                    exercisesPart1 = bab87Stage3Part1Exercises,
+                    exercisesPart2 = bab87Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u87_l4",
+                    title = "Pendalaman Nuansa & Struktur Bab 87",
+                    subtitle = "Kosakata 破, 强, 球队, dan 球迷",
+                    grammarNote = "Pemecahan rekor & dukungan suporter: 破 (pò - memecahkan/rusak), 强 (qiáng - kuat), 球队 (qiúduì - tim bola), 球迷 (qiúmí - penggemar bola).",
+                    newWords = listOf(
+                        Word("w87_13", "破", "pò", "Memecahkan / rusak", "Kerja", "那位选手成功破了学校百米纪录。", "Nà wèi xuǎnshǒu chénggōng pò le xuéxiào bǎimǐ jìlù.", "Atlet itu berhasil memecahkan rekor lari 100m sekolah."),
+                        Word("w87_14", "强", "qiáng", "Kuat / tangguh", "Sifat", "这次对手实力很强，我们必须认真备战。", "Zhècì duìshǒu shílì hěn qiáng, wǒmen bìxū rènzhēn bèizhàn.", "Lawan kali ini sangat tangguh, kita harus serius bersiap."),
+                        Word("w87_15", "球队", "qiúduì", "Tim bola", "Benda", "这支足球球队正在积极准备决赛。", "Zhè zhī zúqiú qiúduì zhèngzài jījí zhǔnbèi juésài.", "Tim sepak bola ini sedang giat menyiapkan final."),
+                        Word("w87_16", "球迷", "qiúmí", "Penggemar bola", "Benda", "进球那一刻，全场球迷激动地欢呼起来。", "Jìnqiú nà yí kè, quánchǎng qiúmí jīdòng de huānhū qǐlái.", "Saat gol tercipta, seluruh suporter bersorak gembira.")
+                    ),
+                    exercises = bab87Stage4Part1Exercises,
+                    exercisesPart1 = bab87Stage4Part1Exercises,
+                    exercisesPart2 = bab87Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u87_l5",
+                    title = "Sintesis & Evaluasi Akhir Bab 87",
+                    subtitle = "Kosakata 失望, 输, 赢, dan 赢得",
+                    grammarNote = "Sintesis sportivitas menang & kalah: 失望 (shīwàng - kecewa), 输 (shū - kalah), 赢 (yíng - menang), 赢得 (yíngdé - memenangkan/meraih).",
+                    newWords = listOf(
+                        Word("w87_17", "失望", "shīwàng", "Kecewa", "Sifat", "虽然这次没夺冠，但别失望，继续加油。", "Suīrán zhècì méi duóguàn, dàn bié shīwàng, jìxù jiāyóu.", "Meski belum juara, jangan kecewa, terus semangat."),
+                        Word("w87_18", "输", "shū", "Kalah", "Kerja", "输了一场比赛没关系，重要的是总结经验。", "Shū le yì chǎng bǐsài méiguānxi, zhòngyào de shì zǒngjié jīngyàn.", "Kalah satu laga tidak masalah, yang penting evaluasi."),
+                        Word("w87_19", "赢", "yíng", "Menang", "Kerja", "我们排球队终于赢了这场激烈的比赛。", "Wǒmen páiqiú duì zhōngyú yíng le zhè chǎng jīliè de bǐsài.", "Tim voli kami akhirnya menang di pertandingan ketat ini."),
+                        Word("w87_20", "赢得", "yíngdé", "Memenangkan / meraih", "Kerja", "他的体育精神赢得了全场观众的掌声。", "Tā de tǐyù jīngshén yíngdé le quánchǎng guānzhòng de zhǎngshēng.", "Sikap sportifnya meraih tepuk tangan seluruh penonton.")
+                    ),
+                    exercises = bab87Stage5Part1Exercises,
+                    exercisesPart1 = bab87Stage5Part1Exercises,
+                    exercisesPart2 = bab87Stage5Part2Exercises
+                )
+            )
         )
     )
 }
