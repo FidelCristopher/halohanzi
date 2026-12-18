@@ -17,7 +17,7 @@ val bab55Stage2Part1Exercises = listOf(
         correctAnswer = "sama persis",
         audioToSpeak = "一样",
         pictureOptions = listOf(
-            PictureOption("u55_s2_p1_opt1_1", "sama persis", "", R.drawable.ic_gram_compare_scale, true),
+            PictureOption("u55_s2_p1_opt1_1", "sama persis", "", R.drawable.art_gram_compare_scale, true),
             PictureOption("u55_s2_p1_opt1_2", "anak perempuan", "", R.drawable.art_child_girl, false),
             PictureOption("u55_s2_p1_opt1_3", "hujan", "", R.drawable.ic_weather_raining, false),
             PictureOption("u55_s2_p1_opt1_4", "rumah", "", R.drawable.art_fam_home, false)
@@ -161,7 +161,7 @@ val bab55Stage2Part2Exercises = listOf(
             PictureOption("u55_s2_p2_opt1_1", "bersama-sama", "", R.drawable.ic_people_group, true),
             PictureOption("u55_s2_p2_opt1_2", "wajah", "", R.drawable.art_body_face, false),
             PictureOption("u55_s2_p2_opt1_3", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u55_s2_p2_opt1_4", "salju", "", R.drawable.ic_weather_snow, false)
+            PictureOption("u55_s2_p2_opt1_4", "salju", "", R.drawable.art_weather_snow, false)
         )
     ),
 

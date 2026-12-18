@@ -260,7 +260,7 @@ val bab49Stage1Part2Exercises = listOf(
         audioToSpeak = "春天",
         pictureOptions = listOf(
             PictureOption("u49_s1_p2_opt7_1", "musim semi", "", R.drawable.art_nature_flower, true),
-            PictureOption("u49_s1_p2_opt7_2", "salju", "", R.drawable.ic_weather_snow, false),
+            PictureOption("u49_s1_p2_opt7_2", "salju", "", R.drawable.art_weather_snow, false),
             PictureOption("u49_s1_p2_opt3", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u49_s1_p2_opt4", "anak", "", R.drawable.art_child_girl, false)
         )

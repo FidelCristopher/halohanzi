@@ -109,7 +109,7 @@ val bab42Stage4Part1Exercises = listOf(
         audioToSpeak = "休假",
         pictureOptions = listOf(
             PictureOption("u42_s4_p1_opt7_1", "berlibur cuti", "", R.drawable.art_fam_home, true),
-            PictureOption("u42_s4_p1_opt7_2", "stasiun", "", R.drawable.ic_trans_train_station, false),
+            PictureOption("u42_s4_p1_opt7_2", "stasiun", "", R.drawable.art_trans_train_station, false),
             PictureOption("u42_s4_p1_opt7_3", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u42_s4_p1_opt7_4", "kakek", "", R.drawable.art_fam_grandfather, false)
         )

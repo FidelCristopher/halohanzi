@@ -21,7 +21,7 @@ val bab17Stage4Part1Exercises = listOf(
             PictureOption("u17_s4_p1_opt1", "marga", "", R.drawable.ic_comm_know, true),
             PictureOption("u17_s4_p1_opt2", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u17_s4_p1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u17_s4_p1_opt4", "meja", "", R.drawable.ic_fam_table, false)
+            PictureOption("u17_s4_p1_opt4", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
 

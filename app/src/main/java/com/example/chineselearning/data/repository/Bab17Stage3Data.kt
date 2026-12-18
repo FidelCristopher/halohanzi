@@ -172,7 +172,7 @@ val bab17Stage3Part2Exercises = listOf(
             PictureOption("u17_s3_p2_opt1", "ulang tahun", "", R.drawable.ic_birthday_cake, true),
             PictureOption("u17_s3_p2_opt2", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u17_s3_p2_opt3", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u17_s3_p2_opt4", "meja", "", R.drawable.ic_fam_table, false)
+            PictureOption("u17_s3_p2_opt4", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
 

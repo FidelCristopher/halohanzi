@@ -109,7 +109,7 @@ val bab13Stage4Part1Exercises = listOf(
         audioToSpeak = "好",
         pictureOptions = listOf(
             PictureOption("u13_s4_p1_opt7_1", "bagus", "", R.drawable.ic_weather_good, true),
-            PictureOption("u13_s4_p1_opt7_2", "salju", "", R.drawable.ic_weather_snow, false),
+            PictureOption("u13_s4_p1_opt7_2", "salju", "", R.drawable.art_weather_snow, false),
             PictureOption("u13_s4_p1_opt7_3", "sedikit", "", R.drawable.ic_shop_little_bit, false),
             PictureOption("u13_s4_p1_opt7_4", "dingin", "", R.drawable.art_weather_cold, false)
         )

@@ -245,7 +245,7 @@ val bab55Stage5Part2Exercises = listOf(
             PictureOption("u55_s5_p2_opt7_1", "yang lain", "", R.drawable.ic_edu_book_volume, true),
             PictureOption("u55_s5_p2_opt7_2", "piala", "", R.drawable.art_trophy_celebration, false),
             PictureOption("u55_s5_p2_opt7_3", "anak laki-laki", "", R.drawable.art_child_boy, false),
-            PictureOption("u55_s5_p2_opt7_4", "salju", "", R.drawable.ic_weather_snow, false)
+            PictureOption("u55_s5_p2_opt7_4", "salju", "", R.drawable.art_weather_snow, false)
         )
     ),
 

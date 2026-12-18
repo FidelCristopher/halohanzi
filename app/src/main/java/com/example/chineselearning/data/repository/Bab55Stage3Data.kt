@@ -245,7 +245,7 @@ val bab55Stage3Part2Exercises = listOf(
             PictureOption("u55_s3_p2_opt7_1", "sering", "", R.drawable.ic_sport_fitness, true),
             PictureOption("u55_s3_p2_opt7_2", "murid", "", R.drawable.art_person_murid, false),
             PictureOption("u55_s3_p2_opt7_3", "anak perempuan", "", R.drawable.art_child_girl, false),
-            PictureOption("u55_s3_p2_opt7_4", "salju", "", R.drawable.ic_weather_snow, false)
+            PictureOption("u55_s3_p2_opt7_4", "salju", "", R.drawable.art_weather_snow, false)
         )
     ),
 

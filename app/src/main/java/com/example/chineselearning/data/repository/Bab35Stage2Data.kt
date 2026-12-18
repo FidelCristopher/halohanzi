@@ -19,7 +19,7 @@ val bab35Stage2Part1Exercises = listOf(
         audioToSpeak = "沙发",
         pictureOptions = listOf(
             PictureOption("u35_s2_p1_opt1", "sofa", "", R.drawable.art_fam_chair, true),
-            PictureOption("u35_s2_p1_opt2", "meja", "", R.drawable.ic_fam_table, false),
+            PictureOption("u35_s2_p1_opt2", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u35_s2_p1_opt3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u35_s2_p1_opt4", "anak", "", R.drawable.art_child_boy, false)
         )

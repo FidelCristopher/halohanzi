@@ -21,7 +21,7 @@ val bab22Stage1Part1Exercises = listOf(
             PictureOption("u22_s1_p1_opt1", "bus umum", "", R.drawable.ic_trans_bus, true),
             PictureOption("u22_s1_p1_opt2", "taksi", "", R.drawable.ic_trans_taxi, false),
             PictureOption("u22_s1_p1_opt3", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u22_s1_p1_opt4", "stasiun", "", R.drawable.ic_trans_train_station, false)
+            PictureOption("u22_s1_p1_opt4", "stasiun", "", R.drawable.art_trans_train_station, false)
         )
     ),
 
@@ -111,7 +111,7 @@ val bab22Stage1Part1Exercises = listOf(
             PictureOption("u22_s1_p1_opt7_1", "MRT", "", R.drawable.ic_trans_subway, true),
             PictureOption("u22_s1_p1_opt7_2", "bus", "", R.drawable.ic_trans_bus, false),
             PictureOption("u22_s1_p1_opt7_3", "taksi", "", R.drawable.ic_trans_taxi, false),
-            PictureOption("u22_s1_p1_opt7_4", "stasiun", "", R.drawable.ic_trans_train_station, false)
+            PictureOption("u22_s1_p1_opt7_4", "stasiun", "", R.drawable.art_trans_train_station, false)
         )
     ),
 

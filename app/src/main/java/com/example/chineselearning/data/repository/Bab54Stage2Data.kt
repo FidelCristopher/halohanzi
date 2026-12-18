@@ -101,7 +101,7 @@ val bab54Stage2Part1Exercises = listOf(
         correctAnswer = "kira-kira",
         audioToSpeak = "大概",
         pictureOptions = listOf(
-            PictureOption("u54_s2_p1_opt7_1", "kira-kira", "", R.drawable.ic_gram_compare_scale, true),
+            PictureOption("u54_s2_p1_opt7_1", "kira-kira", "", R.drawable.art_gram_compare_scale, true),
             PictureOption("u54_s2_p1_opt7_2", "piala", "", R.drawable.art_trophy_celebration, false),
             PictureOption("u54_s2_p1_opt7_3", "tetangga", "", R.drawable.art_rel_neighbor, false),
             PictureOption("u54_s2_p1_opt7_4", "hujan", "", R.drawable.ic_weather_raining, false)
@@ -158,7 +158,7 @@ val bab54Stage2Part2Exercises = listOf(
         correctAnswer = "hampir saja",
         audioToSpeak = "几乎",
         pictureOptions = listOf(
-            PictureOption("u54_s2_p2_opt1_1", "hampir saja", "", R.drawable.ic_gram_degree_speedometer, true),
+            PictureOption("u54_s2_p2_opt1_1", "hampir saja", "", R.drawable.art_gram_speedometer, true),
             PictureOption("u54_s2_p2_opt1_2", "wajah", "", R.drawable.art_body_face, false),
             PictureOption("u54_s2_p2_opt1_3", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u54_s2_p2_opt1_4", "pasangan", "", R.drawable.art_rel_couple, false)

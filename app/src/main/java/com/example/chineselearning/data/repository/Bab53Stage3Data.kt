@@ -109,7 +109,7 @@ val bab53Stage3Part1Exercises = listOf(
         audioToSpeak = "的话",
         pictureOptions = listOf(
             PictureOption("u53_s3_p1_opt7_1", "jika", "", R.drawable.art_calendar_clock, true),
-            PictureOption("u53_s3_p1_opt7_2", "salju", "", R.drawable.ic_weather_snow, false),
+            PictureOption("u53_s3_p1_opt7_2", "salju", "", R.drawable.art_weather_snow, false),
             PictureOption("u53_s3_p1_opt3", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u53_s3_p1_opt4", "anak", "", R.drawable.art_child_girl, false)
         )

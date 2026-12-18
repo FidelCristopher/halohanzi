@@ -171,7 +171,7 @@ val bab13Stage1Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u13_s1_p2_opt1", "hari / langit", "", R.drawable.ic_weather_sky, true),
             PictureOption("u13_s1_p2_opt2", "bulan", "", R.drawable.ic_cal_month, false),
-            PictureOption("u13_s1_p2_opt3", "salju", "", R.drawable.ic_weather_snow, false),
+            PictureOption("u13_s1_p2_opt3", "salju", "", R.drawable.art_weather_snow, false),
             PictureOption("u13_s1_p2_opt4", "hujan", "", R.drawable.art_weather_rain, false)
         )
     ),

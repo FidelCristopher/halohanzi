@@ -109,7 +109,7 @@ val bab6Stage6Part1Exercises = listOf(
         audioToSpeak = "房间",
         pictureOptions = listOf(
             PictureOption("u6_s6_p1_opt7_1", "kamar / ruangan", "", R.drawable.art_fam_room, true),
-            PictureOption("u6_s6_p1_opt7_2", "meja", "", R.drawable.ic_fam_table, false),
+            PictureOption("u6_s6_p1_opt7_2", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u6_s6_p1_opt7_3", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u6_s6_p1_opt7_4", "anggota keluarga", "", R.drawable.ic_fam_family_group, false)
         )
@@ -169,7 +169,7 @@ val bab6Stage6Part2Exercises = listOf(
         correctAnswer = "meja",
         audioToSpeak = "桌子",
         pictureOptions = listOf(
-            PictureOption("u6_s6_p2_opt1", "meja", "", R.drawable.ic_fam_table, true),
+            PictureOption("u6_s6_p2_opt1", "meja", "", R.drawable.art_fam_table, true),
             PictureOption("u6_s6_p2_opt2", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u6_s6_p2_opt3", "kamar", "", R.drawable.art_fam_room, false),
             PictureOption("u6_s6_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)

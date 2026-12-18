@@ -20,7 +20,7 @@ val bab38Stage3Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u38_s3_p1_opt1", "lepas landas", "", R.drawable.ic_tour_airplane_fly, true),
             PictureOption("u38_s3_p1_opt2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u38_s3_p1_opt3", "stasiun", "", R.drawable.ic_trans_train_station, false),
+            PictureOption("u38_s3_p1_opt3", "stasiun", "", R.drawable.art_trans_train_station, false),
             PictureOption("u38_s3_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),
@@ -109,7 +109,7 @@ val bab38Stage3Part1Exercises = listOf(
         audioToSpeak = "离开",
         pictureOptions = listOf(
             PictureOption("u38_s3_p1_opt7_1", "meninggalkan", "", R.drawable.art_two_friends, true),
-            PictureOption("u38_s3_p1_opt7_2", "stasiun", "", R.drawable.ic_trans_train_station, false),
+            PictureOption("u38_s3_p1_opt7_2", "stasiun", "", R.drawable.art_trans_train_station, false),
             PictureOption("u38_s3_p1_opt7_3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u38_s3_p1_opt7_4", "kakek", "", R.drawable.art_fam_grandfather, false)
         )
@@ -170,7 +170,7 @@ val bab38Stage3Part2Exercises = listOf(
         audioToSpeak = "出发",
         pictureOptions = listOf(
             PictureOption("u38_s3_p2_opt1", "berangkat", "", R.drawable.art_trans_car, true),
-            PictureOption("u38_s3_p2_opt2", "stasiun", "", R.drawable.ic_trans_train_station, false),
+            PictureOption("u38_s3_p2_opt2", "stasiun", "", R.drawable.art_trans_train_station, false),
             PictureOption("u38_s3_p2_opt3", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u38_s3_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )

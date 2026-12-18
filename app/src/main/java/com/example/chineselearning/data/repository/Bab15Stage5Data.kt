@@ -20,7 +20,7 @@ val bab15Stage5Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u15_s5_p1_opt1", "ponsel", "", R.drawable.ic_comm_phone, true),
             PictureOption("u15_s5_p1_opt2", "buku", "", R.drawable.art_edu_book_chinese, false),
-            PictureOption("u15_s5_p1_opt3", "meja", "", R.drawable.ic_fam_table, false),
+            PictureOption("u15_s5_p1_opt3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u15_s5_p1_opt4", "uang", "", R.drawable.art_yuan_currency, false)
         )
     ),

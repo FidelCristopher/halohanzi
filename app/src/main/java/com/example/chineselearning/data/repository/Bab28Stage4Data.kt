@@ -20,8 +20,8 @@ val bab28Stage4Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u28_s4_p1_opt1", "sering", "", R.drawable.ic_gram_manner_so_much, true),
             PictureOption("u28_s4_p1_opt2", "waktu masa depan", "", R.drawable.ic_gram_timeline_future, false),
-            PictureOption("u28_s4_p1_opt3", "derajat", "", R.drawable.ic_gram_degree_speedometer, false),
-            PictureOption("u28_s4_p1_opt4", "skala", "", R.drawable.ic_gram_compare_scale, false)
+            PictureOption("u28_s4_p1_opt3", "derajat", "", R.drawable.art_gram_speedometer, false),
+            PictureOption("u28_s4_p1_opt4", "skala", "", R.drawable.art_gram_compare_scale, false)
         )
     ),
 
@@ -110,8 +110,8 @@ val bab28Stage4Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u28_s4_p1_opt7_1", "kadang-kadang", "", R.drawable.ic_gram_manner_so_much, true),
             PictureOption("u28_s4_p1_opt7_2", "waktu", "", R.drawable.ic_gram_timeline_future, false),
-            PictureOption("u28_s4_p1_opt7_3", "kecepatan", "", R.drawable.ic_gram_degree_speedometer, false),
-            PictureOption("u28_s4_p1_opt7_4", "skala", "", R.drawable.ic_gram_compare_scale, false)
+            PictureOption("u28_s4_p1_opt7_3", "kecepatan", "", R.drawable.art_gram_speedometer, false),
+            PictureOption("u28_s4_p1_opt7_4", "skala", "", R.drawable.art_gram_compare_scale, false)
         )
     ),
 
@@ -171,8 +171,8 @@ val bab28Stage4Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u28_s4_p2_opt1", "sebentar", "", R.drawable.ic_gram_timeline_future, true),
             PictureOption("u28_s4_p2_opt2", "sering", "", R.drawable.ic_gram_manner_so_much, false),
-            PictureOption("u28_s4_p2_opt3", "derajat", "", R.drawable.ic_gram_degree_speedometer, false),
-            PictureOption("u28_s4_p2_opt4", "skala", "", R.drawable.ic_gram_compare_scale, false)
+            PictureOption("u28_s4_p2_opt3", "derajat", "", R.drawable.art_gram_speedometer, false),
+            PictureOption("u28_s4_p2_opt4", "skala", "", R.drawable.art_gram_compare_scale, false)
         )
     ),
 
@@ -261,8 +261,8 @@ val bab28Stage4Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u28_s4_p2_opt7_1", "sebentar", "", R.drawable.ic_gram_timeline_future, true),
             PictureOption("u28_s4_p2_opt7_2", "sering", "", R.drawable.ic_gram_manner_so_much, false),
-            PictureOption("u28_s4_p2_opt7_3", "derajat", "", R.drawable.ic_gram_degree_speedometer, false),
-            PictureOption("u28_s4_p2_opt7_4", "skala", "", R.drawable.ic_gram_compare_scale, false)
+            PictureOption("u28_s4_p2_opt7_3", "derajat", "", R.drawable.art_gram_speedometer, false),
+            PictureOption("u28_s4_p2_opt7_4", "skala", "", R.drawable.art_gram_compare_scale, false)
         )
     ),
 

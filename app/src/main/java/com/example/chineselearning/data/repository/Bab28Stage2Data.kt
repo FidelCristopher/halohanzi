@@ -18,8 +18,8 @@ val bab28Stage2Part1Exercises = listOf(
         correctAnswer = "partikel komplemen derajat",
         audioToSpeak = "得",
         pictureOptions = listOf(
-            PictureOption("u28_s2_p1_opt1", "derajat", "", R.drawable.ic_gram_degree_speedometer, true),
-            PictureOption("u28_s2_p1_opt2", "timbangan", "", R.drawable.ic_gram_compare_scale, false),
+            PictureOption("u28_s2_p1_opt1", "derajat", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u28_s2_p1_opt2", "timbangan", "", R.drawable.art_gram_compare_scale, false),
             PictureOption("u28_s2_p1_opt3", "podium", "", R.drawable.ic_gram_superlative_podium, false),
             PictureOption("u28_s2_p1_opt4", "waktu", "", R.drawable.ic_gram_timeline_future, false)
         )
@@ -108,10 +108,10 @@ val bab28Stage2Part1Exercises = listOf(
         correctAnswer = "menulis dengan baik",
         audioToSpeak = "写得好",
         pictureOptions = listOf(
-            PictureOption("u28_s2_p1_opt7_1", "derajat baik", "", R.drawable.ic_gram_degree_speedometer, true),
+            PictureOption("u28_s2_p1_opt7_1", "derajat baik", "", R.drawable.art_gram_speedometer, true),
             PictureOption("u28_s2_p1_opt7_2", "berlari", "", R.drawable.ic_gram_manner_running, false),
             PictureOption("u28_s2_p1_opt7_3", "podium", "", R.drawable.ic_gram_superlative_podium, false),
-            PictureOption("u28_s2_p1_opt7_4", "timbangan", "", R.drawable.ic_gram_compare_scale, false)
+            PictureOption("u28_s2_p1_opt7_4", "timbangan", "", R.drawable.art_gram_compare_scale, false)
         )
     ),
 
@@ -170,8 +170,8 @@ val bab28Stage2Part2Exercises = listOf(
         audioToSpeak = "地",
         pictureOptions = listOf(
             PictureOption("u28_s2_p2_opt1", "cara bertindak", "", R.drawable.ic_gram_manner_running, true),
-            PictureOption("u28_s2_p2_opt2", "kecepatan", "", R.drawable.ic_gram_degree_speedometer, false),
-            PictureOption("u28_s2_p2_opt3", "timbangan", "", R.drawable.ic_gram_compare_scale, false),
+            PictureOption("u28_s2_p2_opt2", "kecepatan", "", R.drawable.art_gram_speedometer, false),
+            PictureOption("u28_s2_p2_opt3", "timbangan", "", R.drawable.art_gram_compare_scale, false),
             PictureOption("u28_s2_p2_opt4", "podium", "", R.drawable.ic_gram_superlative_podium, false)
         )
     ),
@@ -261,8 +261,8 @@ val bab28Stage2Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u28_s2_p2_opt7_1", "perlahan", "", R.drawable.ic_gram_manner_running, true),
             PictureOption("u28_s2_p2_opt7_2", "podium", "", R.drawable.ic_gram_superlative_podium, false),
-            PictureOption("u28_s2_p2_opt7_3", "skala", "", R.drawable.ic_gram_compare_scale, false),
-            PictureOption("u28_s2_p2_opt7_4", "kecepatan", "", R.drawable.ic_gram_degree_speedometer, false)
+            PictureOption("u28_s2_p2_opt7_3", "skala", "", R.drawable.art_gram_compare_scale, false),
+            PictureOption("u28_s2_p2_opt7_4", "kecepatan", "", R.drawable.art_gram_speedometer, false)
         )
     ),
 

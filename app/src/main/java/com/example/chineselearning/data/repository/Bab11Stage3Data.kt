@@ -20,7 +20,7 @@ val bab11Stage3Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u11_s3_p1_opt1", "buku", "", R.drawable.art_edu_book_chinese, true),
             PictureOption("u11_s3_p1_opt2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u11_s3_p1_opt3", "meja", "", R.drawable.ic_fam_table, false),
+            PictureOption("u11_s3_p1_opt3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u11_s3_p1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
@@ -262,7 +262,7 @@ val bab11Stage3Part2Exercises = listOf(
             PictureOption("u11_s3_p2_opt7_1", "toko buku", "", R.drawable.ic_edu_bookstore, true),
             PictureOption("u11_s3_p2_opt7_2", "restoran", "", R.drawable.ic_food_restaurant, false),
             PictureOption("u11_s3_p2_opt7_3", "sekolah", "", R.drawable.art_edu_school, false),
-            PictureOption("u11_s3_p2_opt7_4", "stasiun", "", R.drawable.ic_trans_train_station, false)
+            PictureOption("u11_s3_p2_opt7_4", "stasiun", "", R.drawable.art_trans_train_station, false)
         )
     ),
 

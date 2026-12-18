@@ -20,7 +20,7 @@ val bab38Stage1Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u38_s1_p1_opt1", "mobil", "", R.drawable.art_trans_car, true),
             PictureOption("u38_s1_p1_opt2", "bus", "", R.drawable.ic_trans_bus, false),
-            PictureOption("u38_s1_p1_opt3", "stasiun", "", R.drawable.ic_trans_train_station, false),
+            PictureOption("u38_s1_p1_opt3", "stasiun", "", R.drawable.art_trans_train_station, false),
             PictureOption("u38_s1_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),
@@ -171,7 +171,7 @@ val bab38Stage1Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u38_s1_p2_opt1", "kereta cepat", "", R.drawable.art_trans_train, true),
             PictureOption("u38_s1_p2_opt2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u38_s1_p2_opt3", "stasiun", "", R.drawable.ic_trans_train_station, false),
+            PictureOption("u38_s1_p2_opt3", "stasiun", "", R.drawable.art_trans_train_station, false),
             PictureOption("u38_s1_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),

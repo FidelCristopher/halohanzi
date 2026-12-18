@@ -110,7 +110,7 @@ val bab8Stage6Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u8_s6_p1_opt7_1", "pakaian / baju", "", R.drawable.ic_shop_clothes, true),
             PictureOption("u8_s6_p1_opt7_2", "buku", "", R.drawable.art_edu_book_chinese, false),
-            PictureOption("u8_s6_p1_opt7_3", "meja", "", R.drawable.ic_fam_table, false),
+            PictureOption("u8_s6_p1_opt7_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u8_s6_p1_opt7_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
@@ -172,7 +172,7 @@ val bab8Stage6Part2Exercises = listOf(
             PictureOption("u8_s6_p2_opt1", "pakaian baru", "", R.drawable.ic_shop_new, true),
             PictureOption("u8_s6_p2_opt2", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u8_s6_p2_opt3", "uang", "", R.drawable.ic_money_pouch, false),
-            PictureOption("u8_s6_p2_opt4", "meja", "", R.drawable.ic_fam_table, false)
+            PictureOption("u8_s6_p2_opt4", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
 

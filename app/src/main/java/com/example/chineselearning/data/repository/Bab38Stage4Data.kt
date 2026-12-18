@@ -19,7 +19,7 @@ val bab38Stage4Part1Exercises = listOf(
         audioToSpeak = "方便",
         pictureOptions = listOf(
             PictureOption("u38_s4_p1_opt1", "praktis", "", R.drawable.art_fam_home, true),
-            PictureOption("u38_s4_p1_opt2", "stasiun", "", R.drawable.ic_trans_train_station, false),
+            PictureOption("u38_s4_p1_opt2", "stasiun", "", R.drawable.art_trans_train_station, false),
             PictureOption("u38_s4_p1_opt3", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u38_s4_p1_opt4", "dokter", "", R.drawable.art_person_dokter, false)
         )
@@ -171,7 +171,7 @@ val bab38Stage4Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u38_s4_p2_opt1", "supir", "", R.drawable.art_person_guru, true),
             PictureOption("u38_s4_p2_opt2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u38_s4_p2_opt3", "stasiun", "", R.drawable.ic_trans_train_station, false),
+            PictureOption("u38_s4_p2_opt3", "stasiun", "", R.drawable.art_trans_train_station, false),
             PictureOption("u38_s4_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),
