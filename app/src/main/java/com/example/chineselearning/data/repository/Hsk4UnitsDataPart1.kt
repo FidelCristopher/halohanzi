@@ -506,6 +506,105 @@ val hsk4UnitsPart1: List<UnitCourse> by lazy {
                     exercisesPart2 = bab60Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 61: Kehidupan Kampus, Jurusan & Gelar (校园生活、专业选择与学位)
+        UnitCourse(
+            id = "unit_61",
+            unitNumber = 61,
+            title = "Kampus, Jurusan & Gelar",
+            subtitle = "Perkuliahan, pemilihan jurusan, fakultas, beasiswa, wisuda, dan jenjang pascasarjana",
+            bannerTitle = "Kampus, Jurusan & Gelar",
+            emoji = "🎓",
+            level = "Level 61 (HSK 4)",
+            story = stories.getOrElse(60) { stories.first() },
+            nodes = listOf(
+                PathNode("u61_n1", "Daftar, Wisuda & Doktor", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u61_l1"),
+                PathNode("u61_n2", "Beasiswa, Profesor & Ajar", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u61_l2"),
+                PathNode("u61_n3", "Pendidikan, Kelas & Akhir", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u61_l3"),
+                PathNode("u61_n4", "Masuk, KTP, Lamar & Guru", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u61_l4"),
+                PathNode("u61_n5", "Fakultas, Dekan & Jurusan", Color(0xFFFFC107), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u61_l5"),
+                PathNode("u61_n6", "Kuis Cerita Bab 61", Color(0xFFFFC107), NodeIconType.BOOK, isCompleted = false, lessonId = "u61_l1"),
+                PathNode("u61_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u61_l1"),
+                PathNode("u61_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u61_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u61_l1",
+                    title = "Fondasi Kosakata Inti Bab 61",
+                    subtitle = "Kosakata 报名, 毕业, 毕业生, dan 博士",
+                    grammarNote = "Tahap studi & gelar tinggi: 报名 (bàomíng - mendaftar), 毕业 (bìyè - lulus: 从...毕业), 毕业生 (bìyèshēng - wisudawan/lulusan), 博士 (bóshì - doktor S3/PhD).",
+                    newWords = listOf(
+                        Word("w61_1", "报名", "bàomíng", "Mendaftar", "Akademik", "我已经报名参加汉语考试。", "Wǒ yǐjīng bàomíng cānjiā Hànyǔ kǎoshì.", "Saya sudah mendaftar ujian bahasa Mandarin."),
+                        Word("w61_2", "毕业", "bìyè", "Lulus kuliah", "Akademik", "明年夏天她将从北京大学毕业。", "Míngnián xiàtiān tā jiāng cóng Běijīng dàxué bìyè.", "Musim panas depan dia lulus dari Univ. Beijing."),
+                        Word("w61_3", "毕业生", "bìyèshēng", "Lulusan / wisudawan", "Orang", "学校为今年的毕业生举办招聘会。", "Xuéxiào wèi jīnnián de bìyèshēng jǔbàn zhāopìnhuì.", "Kampus adakan bursa kerja bagi lulusan."),
+                        Word("w61_4", "博士", "bóshì", "Doktor (S3)", "Gelar", "我哥哥正在攻读物理博士学位。", "Wǒ gēge zhèngzài gōngdú wùlǐ bóshì xuéwèi.", "Kakak saya sedang menempuh gelar doktor fisika.")
+                    ),
+                    exercises = bab61Stage1Part1Exercises,
+                    exercisesPart1 = bab61Stage1Part1Exercises,
+                    exercisesPart2 = bab61Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u61_l2",
+                    title = "Ekspansi Konteks & Kolokasi Bab 61",
+                    subtitle = "Kosakata 多数, 奖学金, 教授, dan 教学",
+                    grammarNote = "Prestasi & pengajaran kampus: 多数 (duōshù - mayoritas), 奖学金 (jiǎngxuéjīn - beasiswa), 教授 (jiàoshòu - profesor), 教学 (jiàoxué - pengajaran).",
+                    newWords = listOf(
+                        Word("w61_5", "多数", "duōshù", "Mayoritas", "Kuantitas", "我们班多数同学喜欢文化课。", "Wǒmen bān duōshù tóngxué xǐhuan wénhuàkè.", "Mayoritas mahasiswa di kelas suka kelas budaya."),
+                        Word("w61_6", "奖学金", "jiǎngxuéjīn", "Beasiswa", "Akademik", "因为成绩优秀她获得了奖学金。", "Yīnwèi chéngjì yōuxiù tā huòdé le jiǎngxuéjīn.", "Karena nilai unggul dia meraih beasiswa."),
+                        Word("w61_7", "教授", "jiàoshòu", "Profesor", "Profesi", "李教授今天下午将做历史讲座。", "Lǐ jiàoshòu jīntiān xiàwǔ jiāng zuò lìshǐ jiǎngzuò.", "Profesor Li sore ini memberi kuliah umum sejarah."),
+                        Word("w61_8", "教学", "jiàoxué", "Pengajaran", "Akademik", "这位老师的教学方法非常生动。", "Zhèwèi lǎoshī de jiàoxué fāngfǎ fēicháng shēngdòng.", "Metode pengajaran guru ini sangat hidup.")
+                    ),
+                    exercises = bab61Stage2Part1Exercises,
+                    exercisesPart1 = bab61Stage2Part1Exercises,
+                    exercisesPart2 = bab61Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u61_l3",
+                    title = "Aplikasi Kalimat & Wacana Bab 61",
+                    subtitle = "Kosakata 教育, 课堂, 期, dan 期末",
+                    grammarNote = "Sistem pendidikan & kalender akademik: 教育 (jiàoyù - pendidikan), 课堂 (kètáng - ruang kelas), 期 (qī - periode/edisi), 期末 (qīmò - akhir semester).",
+                    newWords = listOf(
+                        Word("w61_9", "教育", "jiàoyù", "Pendidikan", "Akademik", "良好的教育对孩子很重要。", "Liánghǎo de jiàoyù duì háizi hěn zhòngyào.", "Pendidikan yang baik penting bagi anak."),
+                        Word("w61_10", "课堂", "kètáng", "Ruang kelas", "Tempat", "今天课堂上的讨论气氛很活跃。", "Jīntiān kètáng shang de tǎolùn qìfēn hěn huóyuè.", "Suasana diskusi di kelas hari ini sangat aktif."),
+                        Word("w61_11", "期", "qī", "Periode / edisi", "Satuan", "这一期校园杂志的文章很精彩。", "Zhè yìqī xiàoyuán zázhì de wénzhāng hěn jīngcǎi.", "Artikel majalah kampus edisi ini sangat menarik."),
+                        Word("w61_12", "期末", "qīmò", "Akhir semester", "Waktu", "期末考试快到了，大家忙着复习。", "Qīmò kǎoshì kuài dào le, dàjiā mángzhe fùxí.", "Ujian akhir semester dekat, semua sibuk belajar.")
+                    ),
+                    exercises = bab61Stage3Part1Exercises,
+                    exercisesPart1 = bab61Stage3Part1Exercises,
+                    exercisesPart2 = bab61Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u61_l4",
+                    title = "Pendalaman Nuansa & Struktur Bab 61",
+                    subtitle = "Kosakata 入学, 身份证, 申请, dan 师生",
+                    grammarNote = "Administrasi masuk & komunitas kampus: 入学 (rùxué - masuk kuliah/sekolah), 身份证 (shēnfènzhèng - kartu identitas), 申请 (shēnqǐng - mengajukan/melamar), 师生 (shīshēng - guru dan murid).",
+                    newWords = listOf(
+                        Word("w61_13", "入学", "rùxué", "Masuk sekolah / kuliah", "Akademik", "每年九月新生办理入学手续。", "Měinián jiǔyuè xīnshēng bànlǐ rùxué shǒuxù.", "Tiap September mahasiswa baru urus administrasi masuk."),
+                        Word("w61_14", "身份证", "shēnfènzhèng", "Kartu identitas", "Dokumen", "办理入学时请带好身份证。", "Bànlǐ rùxué shí qǐng dàihǎo shēnfènzhèng.", "Saat mengurus masuk harap bawa kartu identitas."),
+                        Word("w61_15", "申请", "shēnqǐng", "Mengajukan / melamar", "Tindakan", "她正在准备材料申请奖学金。", "Tā zhèngzài zhǔnbèi cáiliào shēnqǐng jiǎngxuéjīn.", "Dia sedang menyiapkan berkas melamar beasiswa."),
+                        Word("w61_16", "师生", "shīshēng", "Guru dan murid", "Komunitas", "这所学校的师生关系非常融洽。", "Zhèsuǒ xuéxiào de shīshēng guānxi fēicháng róngqià.", "Hubungan guru dan murid sekolah ini sangat akrab.")
+                    ),
+                    exercises = bab61Stage4Part1Exercises,
+                    exercisesPart1 = bab61Stage4Part1Exercises,
+                    exercisesPart2 = bab61Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u61_l5",
+                    title = "Sintesis & Evaluasi Akhir Bab 61",
+                    subtitle = "Kosakata 学院, 研究生, 院长, dan 专业",
+                    grammarNote = "Struktur fakultas & spesialisasi studi: 学院 (xuéyuàn - fakultas/akademi), 研究生 (yánjiūshēng - mahasiswa pascasarjana), 院长 (yuànzhǎng - dekan), 专业 (zhuānyè - jurusan/profesional).",
+                    newWords = listOf(
+                        Word("w61_17", "学院", "xuéyuàn", "Fakultas / akademi", "Institusi", "她在著名的艺术学院学习绘画。", "Tā zài zhùmíng de yìshù xuéyuàn xuéxí huìhuà.", "Dia belajar melukis di fakultas seni ternama."),
+                        Word("w61_18", "研究生", "yánjiūshēng", "Mahasiswa pascasarjana", "Akademik", "今年他顺利考上了研究生。", "Jīnnián tā shùnlì kǎoshàng le yánjiūshēng.", "Tahun ini dia lulus seleksi masuk pascasarjana."),
+                        Word("w61_19", "院长", "yuànzhǎng", "Dekan", "Profesi", "院长在毕业典礼上发表讲话。", "Yuànzhǎng zài bìyè diǎnlǐ shang fābiǎo jiǎnghuà.", "Dekan menyampaikan pidato di upacara wisuda."),
+                        Word("w61_20", "专业", "zhuānyè", "Jurusan / profesional", "Akademik", "她在大学学的专业是计算机。", "Tā zài dàxué xué de zhuānyè shì jìsuànjī.", "Jurusan kuliahnya adalah ilmu komputer.")
+                    ),
+                    exercises = bab61Stage5Part1Exercises,
+                    exercisesPart1 = bab61Stage5Part1Exercises,
+                    exercisesPart2 = bab61Stage5Part2Exercises
+                )
+            )
         )
     )
 }
