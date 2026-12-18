@@ -213,7 +213,7 @@ fun HomeScreen(
                                 1 to Pair("HSK 1: Pemula", "16 Bab - 300 Kosakata"),
                                 2 to Pair("HSK 2: Dasar", "14 Bab - 200 Kosakata"),
                                 3 to Pair("HSK 3: Menengah", "25 Bab - 500 Kosakata"),
-                                4 to Pair("HSK 4: Menengah Atas", "1200 Kosakata"),
+                                4 to Pair("HSK 4: Menengah Atas", "50 Bab - 1000 Kosakata"),
                                 5 to Pair("HSK 5: Lanjutan", "2500 Kosakata"),
                                 6 to Pair("HSK 6: Mahir", "5000+ Kosakata")
                             ).forEach { (level, info) ->
@@ -281,8 +281,8 @@ fun HomeScreen(
             }
         }
 
-        // IF USER CHOOSES HSK 4 - 6: Friendly placeholder banner
-        if (selectedHskLevel > 3) {
+        // IF USER CHOOSES HSK 5 - 6: Friendly placeholder banner
+        if (selectedHskLevel > 4) {
             item {
                 Column(
                     modifier = Modifier
@@ -306,7 +306,7 @@ fun HomeScreen(
                     )
                     Spacer(modifier = Modifier.height(8.dp))
                     Text(
-                        text = "Saat ini kita berfokus menuntaskan seluruh 1000 kosakata dan 55 bab lengkap di HSK 1, HSK 2, dan HSK 3 terlebih dahulu.",
+                        text = "Saat ini kita berfokus menuntaskan seluruh 2000 kosakata dan 105 bab lengkap di HSK 1, HSK 2, HSK 3, dan HSK 4 terlebih dahulu.",
                         fontFamily = NunitoFontFamily,
                         fontSize = 13.sp,
                         color = SlateGray,
@@ -329,11 +329,12 @@ fun HomeScreen(
                 }
             }
         } else {
-            // RENDER CHAPTERS IN ONE CONTINUOUS ROAD (HSK 1: Bab 1-16, HSK 2: Bab 17-30, HSK 3: Bab 31-55)
+            // RENDER CHAPTERS IN ONE CONTINUOUS ROAD (HSK 1: Bab 1-16, HSK 2: Bab 17-30, HSK 3: Bab 31-55, HSK 4: Bab 56-105)
             val currentUnits = when (selectedHskLevel) {
                 1 -> allUnits.filter { it.unitNumber in 1..16 }
                 2 -> allUnits.filter { it.unitNumber in 17..30 }
-                else -> allUnits.filter { it.unitNumber in 31..55 }
+                3 -> allUnits.filter { it.unitNumber in 31..55 }
+                else -> allUnits.filter { it.unitNumber in 56..105 }
             }
 
             currentUnits.forEachIndexed { unitIdx, chapterUnit ->
