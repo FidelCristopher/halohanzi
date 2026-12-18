@@ -18,7 +18,7 @@ val bab44Stage1Part1Exercises = listOf(
         correctAnswer = "bank",
         audioToSpeak = "银行",
         pictureOptions = listOf(
-            PictureOption("u44_s1_p1_opt1", "bank", "", R.drawable.ic_shop_mall_plaza, true),
+            PictureOption("u44_s1_p1_opt1", "bank", "", R.drawable.art_shop_mall, true),
             PictureOption("u44_s1_p1_opt2", "dompet", "", R.drawable.ic_money_pouch, false),
             PictureOption("u44_s1_p1_opt3", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u44_s1_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)

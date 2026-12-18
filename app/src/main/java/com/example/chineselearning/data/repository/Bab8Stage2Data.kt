@@ -21,7 +21,7 @@ val bab8Stage2Part1Exercises = listOf(
             PictureOption("u8_s2_p1_opt1", "uang", "", R.drawable.ic_money_pouch, true),
             PictureOption("u8_s2_p1_opt2", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u8_s2_p1_opt3", "jam", "", R.drawable.art_time_clock, false),
-            PictureOption("u8_s2_p1_opt4", "orang", "", R.drawable.ic_person_single, false)
+            PictureOption("u8_s2_p1_opt4", "orang", "", R.drawable.art_person_single, false)
         )
     ),
 
@@ -172,7 +172,7 @@ val bab8Stage2Part2Exercises = listOf(
             PictureOption("u8_s2_p2_opt1", "yuan (lisan)", "", R.drawable.art_yuan_currency, true),
             PictureOption("u8_s2_p2_opt2", "jam", "", R.drawable.art_time_clock, false),
             PictureOption("u8_s2_p2_opt3", "buku", "", R.drawable.art_edu_book_chinese, false),
-            PictureOption("u8_s2_p2_opt4", "orang", "", R.drawable.ic_person_single, false)
+            PictureOption("u8_s2_p2_opt4", "orang", "", R.drawable.art_person_single, false)
         )
     ),
 

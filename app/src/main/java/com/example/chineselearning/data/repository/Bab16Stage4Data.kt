@@ -170,7 +170,7 @@ val bab16Stage4Part2Exercises = listOf(
         audioToSpeak = "大家",
         pictureOptions = listOf(
             PictureOption("u16_s4_p2_opt1", "semua orang", "", R.drawable.ic_gram_everyone, true),
-            PictureOption("u16_s4_p2_opt2", "satu orang", "", R.drawable.ic_person_single, false),
+            PictureOption("u16_s4_p2_opt2", "satu orang", "", R.drawable.art_person_single, false),
             PictureOption("u16_s4_p2_opt3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u16_s4_p2_opt4", "buku", "", R.drawable.art_edu_book_chinese, false)
         )

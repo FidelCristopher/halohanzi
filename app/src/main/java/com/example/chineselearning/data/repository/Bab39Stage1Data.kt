@@ -169,7 +169,7 @@ val bab39Stage1Part2Exercises = listOf(
         correctAnswer = "wisatawan",
         audioToSpeak = "游客",
         pictureOptions = listOf(
-            PictureOption("u39_s1_p2_opt1", "wisatawan", "", R.drawable.ic_tour_travel, true),
+            PictureOption("u39_s1_p2_opt1", "wisatawan", "", R.drawable.art_tour_travel, true),
             PictureOption("u39_s1_p2_opt2", "tamu", "", R.drawable.art_two_friends, false),
             PictureOption("u39_s1_p2_opt3", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u39_s1_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
@@ -260,7 +260,7 @@ val bab39Stage1Part2Exercises = listOf(
         audioToSpeak = "客人",
         pictureOptions = listOf(
             PictureOption("u39_s1_p2_opt7_1", "tamu", "", R.drawable.art_two_friends, true),
-            PictureOption("u39_s1_p2_opt7_2", "turis", "", R.drawable.ic_tour_travel, false),
+            PictureOption("u39_s1_p2_opt7_2", "turis", "", R.drawable.art_tour_travel, false),
             PictureOption("u39_s1_p2_opt7_3", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u39_s1_p2_opt7_4", "anak", "", R.drawable.art_child_girl, false)
         )

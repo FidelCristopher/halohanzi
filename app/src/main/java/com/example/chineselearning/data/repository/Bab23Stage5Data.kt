@@ -18,7 +18,7 @@ val bab23Stage5Part1Exercises = listOf(
         correctAnswer = "berwisata",
         audioToSpeak = "旅游",
         pictureOptions = listOf(
-            PictureOption("u23_s5_p1_opt1", "berwisata", "", R.drawable.ic_tour_travel, true),
+            PictureOption("u23_s5_p1_opt1", "berwisata", "", R.drawable.art_tour_travel, true),
             PictureOption("u23_s5_p1_opt2", "paspor", "", R.drawable.ic_tour_passport_abroad, false),
             PictureOption("u23_s5_p1_opt3", "bandara", "", R.drawable.ic_tour_airport, false),
             PictureOption("u23_s5_p1_opt4", "tiket pesawat", "", R.drawable.art_tour_flight_ticket, false)

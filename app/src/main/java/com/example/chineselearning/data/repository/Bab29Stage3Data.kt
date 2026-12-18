@@ -19,7 +19,7 @@ val bab29Stage3Part1Exercises = listOf(
         audioToSpeak = "还是",
         pictureOptions = listOf(
             PictureOption("u29_s3_p1_opt1", "pilihan atau", "", R.drawable.ic_log_contrast_switch, true),
-            PictureOption("u29_s3_p1_opt2", "kenapa", "", R.drawable.ic_log_question_why, false),
+            PictureOption("u29_s3_p1_opt2", "kenapa", "", R.drawable.art_log_question, false),
             PictureOption("u29_s3_p1_opt3", "sebab", "", R.drawable.ic_log_cause_effect, false),
             PictureOption("u29_s3_p1_opt4", "sopan", "", R.drawable.ic_etq_formal_bow, false)
         )
@@ -110,7 +110,7 @@ val bab29Stage3Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u29_s3_p1_opt7_1", "menyuruh", "", R.drawable.ic_etq_gift_giving, true),
             PictureOption("u29_s3_p1_opt7_2", "pertentangan", "", R.drawable.ic_log_contrast_switch, false),
-            PictureOption("u29_s3_p1_opt7_3", "kenapa", "", R.drawable.ic_log_question_why, false),
+            PictureOption("u29_s3_p1_opt7_3", "kenapa", "", R.drawable.art_log_question, false),
             PictureOption("u29_s3_p1_opt7_4", "sebab", "", R.drawable.ic_log_cause_effect, false)
         )
     ),
@@ -169,7 +169,7 @@ val bab29Stage3Part2Exercises = listOf(
         correctAnswer = "mungkin / barangkali",
         audioToSpeak = "可能",
         pictureOptions = listOf(
-            PictureOption("u29_s3_p2_opt1", "mungkin", "", R.drawable.ic_log_question_why, true),
+            PictureOption("u29_s3_p2_opt1", "mungkin", "", R.drawable.art_log_question, true),
             PictureOption("u29_s3_p2_opt2", "kontras", "", R.drawable.ic_log_contrast_switch, false),
             PictureOption("u29_s3_p2_opt3", "sebab", "", R.drawable.ic_log_cause_effect, false),
             PictureOption("u29_s3_p2_opt4", "sopan", "", R.drawable.ic_etq_formal_bow, false)
@@ -259,7 +259,7 @@ val bab29Stage3Part2Exercises = listOf(
         correctAnswer = "kemungkinan",
         audioToSpeak = "可能",
         pictureOptions = listOf(
-            PictureOption("u29_s3_p2_opt7_1", "mungkin", "", R.drawable.ic_log_question_why, true),
+            PictureOption("u29_s3_p2_opt7_1", "mungkin", "", R.drawable.art_log_question, true),
             PictureOption("u29_s3_p2_opt7_2", "kontras", "", R.drawable.ic_log_contrast_switch, false),
             PictureOption("u29_s3_p2_opt7_3", "sebab", "", R.drawable.ic_log_cause_effect, false),
             PictureOption("u29_s3_p2_opt7_4", "sopan", "", R.drawable.ic_etq_formal_bow, false)

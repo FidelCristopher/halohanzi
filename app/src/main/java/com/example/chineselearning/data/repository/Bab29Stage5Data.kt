@@ -21,7 +21,7 @@ val bab29Stage5Part1Exercises = listOf(
             PictureOption("u29_s5_p1_opt1", "jangan", "", R.drawable.ic_etq_welcome_door, true),
             PictureOption("u29_s5_p1_opt2", "sopan", "", R.drawable.ic_etq_formal_bow, false),
             PictureOption("u29_s5_p1_opt3", "hadiah", "", R.drawable.ic_etq_gift_giving, false),
-            PictureOption("u29_s5_p1_opt4", "kenapa", "", R.drawable.ic_log_question_why, false)
+            PictureOption("u29_s5_p1_opt4", "kenapa", "", R.drawable.art_log_question, false)
         )
     ),
 
@@ -111,7 +111,7 @@ val bab29Stage5Part1Exercises = listOf(
             PictureOption("u29_s5_p1_opt7_1", "partikel kagum", "", R.drawable.ic_etq_gift_giving, true),
             PictureOption("u29_s5_p1_opt7_2", "jangan", "", R.drawable.ic_etq_welcome_door, false),
             PictureOption("u29_s5_p1_opt7_3", "sopan", "", R.drawable.ic_etq_formal_bow, false),
-            PictureOption("u29_s5_p1_opt7_4", "kenapa", "", R.drawable.ic_log_question_why, false)
+            PictureOption("u29_s5_p1_opt7_4", "kenapa", "", R.drawable.art_log_question, false)
         )
     ),
 
@@ -172,7 +172,7 @@ val bab29Stage5Part2Exercises = listOf(
             PictureOption("u29_s5_p2_opt1", "bersama", "", R.drawable.ic_etq_gift_giving, true),
             PictureOption("u29_s5_p2_opt2", "jangan", "", R.drawable.ic_etq_welcome_door, false),
             PictureOption("u29_s5_p2_opt3", "sopan", "", R.drawable.ic_etq_formal_bow, false),
-            PictureOption("u29_s5_p2_opt4", "kenapa", "", R.drawable.ic_log_question_why, false)
+            PictureOption("u29_s5_p2_opt4", "kenapa", "", R.drawable.art_log_question, false)
         )
     ),
 
@@ -262,7 +262,7 @@ val bab29Stage5Part2Exercises = listOf(
             PictureOption("u29_s5_p2_opt7_1", "jangan lupa", "", R.drawable.ic_etq_welcome_door, true),
             PictureOption("u29_s5_p2_opt7_2", "hadiah", "", R.drawable.ic_etq_gift_giving, false),
             PictureOption("u29_s5_p2_opt7_3", "sopan", "", R.drawable.ic_etq_formal_bow, false),
-            PictureOption("u29_s5_p2_opt7_4", "kenapa", "", R.drawable.ic_log_question_why, false)
+            PictureOption("u29_s5_p2_opt7_4", "kenapa", "", R.drawable.art_log_question, false)
         )
     ),
 

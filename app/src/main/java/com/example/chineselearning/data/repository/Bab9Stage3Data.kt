@@ -262,7 +262,7 @@ val bab9Stage3Part2Exercises = listOf(
             PictureOption("u9_s3_p2_opt7_1", "di mana", "", R.drawable.ic_pos_where, true),
             PictureOption("u9_s3_p2_opt7_2", "di sini", "", R.drawable.ic_pos_here, false),
             PictureOption("u9_s3_p2_opt7_3", "di sana", "", R.drawable.ic_pos_there, false),
-            PictureOption("u9_s3_p2_opt7_4", "siapa", "", R.drawable.ic_person_single, false)
+            PictureOption("u9_s3_p2_opt7_4", "siapa", "", R.drawable.art_person_single, false)
         )
     ),
 

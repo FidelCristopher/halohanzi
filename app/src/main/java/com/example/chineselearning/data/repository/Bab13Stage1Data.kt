@@ -110,7 +110,7 @@ val bab13Stage1Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u13_s1_p1_opt7_1", "bagaimana", "", R.drawable.ic_weather_how, true),
             PictureOption("u13_s1_p1_opt7_2", "di mana", "", R.drawable.ic_pos_where, false),
-            PictureOption("u13_s1_p1_opt7_3", "siapa", "", R.drawable.ic_person_single, false),
+            PictureOption("u13_s1_p1_opt7_3", "siapa", "", R.drawable.art_person_single, false),
             PictureOption("u13_s1_p1_opt7_4", "kapan", "", R.drawable.ic_question_when, false)
         )
     ),

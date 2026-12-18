@@ -260,7 +260,7 @@ val bab46Stage2Part2Exercises = listOf(
         audioToSpeak = "体育",
         pictureOptions = listOf(
             PictureOption("u46_s2_p2_opt7_1", "olahraga", "", R.drawable.ic_sport_fitness, true),
-            PictureOption("u46_s2_p2_opt7_2", "renang", "", R.drawable.ic_sport_swim, false),
+            PictureOption("u46_s2_p2_opt7_2", "renang", "", R.drawable.art_sport_swim, false),
             PictureOption("u46_s2_p2_opt3", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u46_s2_p2_opt4", "anak", "", R.drawable.art_child_girl, false)
         )

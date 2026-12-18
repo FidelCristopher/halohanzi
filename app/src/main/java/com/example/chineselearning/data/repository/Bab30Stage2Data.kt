@@ -21,7 +21,7 @@ val bab30Stage2Part1Exercises = listOf(
             PictureOption("u30_s2_p1_opt1", "pekan", "", R.drawable.art_cal_week_cycle, true),
             PictureOption("u30_s2_p1_opt2", "cerah", "", R.drawable.art_weather_sunny, false),
             PictureOption("u30_s2_p1_opt3", "mendung", "", R.drawable.ic_weather_overcast_cloud, false),
-            PictureOption("u30_s2_p1_opt4", "mall", "", R.drawable.ic_shop_mall_plaza, false)
+            PictureOption("u30_s2_p1_opt4", "mall", "", R.drawable.art_shop_mall, false)
         )
     ),
 
@@ -111,7 +111,7 @@ val bab30Stage2Part1Exercises = listOf(
             PictureOption("u30_s2_p1_opt7_1", "cerah", "", R.drawable.art_weather_sunny, true),
             PictureOption("u30_s2_p1_opt7_2", "mendung", "", R.drawable.ic_weather_overcast_cloud, false),
             PictureOption("u30_s2_p1_opt7_3", "pekan", "", R.drawable.art_cal_week_cycle, false),
-            PictureOption("u30_s2_p1_opt7_4", "mall", "", R.drawable.ic_shop_mall_plaza, false)
+            PictureOption("u30_s2_p1_opt7_4", "mall", "", R.drawable.art_shop_mall, false)
         )
     ),
 
@@ -172,7 +172,7 @@ val bab30Stage2Part2Exercises = listOf(
             PictureOption("u30_s2_p2_opt1", "mendung", "", R.drawable.ic_weather_overcast_cloud, true),
             PictureOption("u30_s2_p2_opt2", "cerah", "", R.drawable.art_weather_sunny, false),
             PictureOption("u30_s2_p2_opt3", "pekan", "", R.drawable.art_cal_week_cycle, false),
-            PictureOption("u30_s2_p2_opt4", "trofi", "", R.drawable.ic_eval_mastery_trophy, false)
+            PictureOption("u30_s2_p2_opt4", "trofi", "", R.drawable.art_eval_trophy, false)
         )
     ),
 
@@ -262,7 +262,7 @@ val bab30Stage2Part2Exercises = listOf(
             PictureOption("u30_s2_p2_opt7_1", "pekan", "", R.drawable.art_cal_week_cycle, true),
             PictureOption("u30_s2_p2_opt7_2", "mendung", "", R.drawable.ic_weather_overcast_cloud, false),
             PictureOption("u30_s2_p2_opt7_3", "cerah", "", R.drawable.art_weather_sunny, false),
-            PictureOption("u30_s2_p2_opt7_4", "mall", "", R.drawable.ic_shop_mall_plaza, false)
+            PictureOption("u30_s2_p2_opt7_4", "mall", "", R.drawable.art_shop_mall, false)
         )
     ),
 

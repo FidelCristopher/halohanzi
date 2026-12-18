@@ -19,9 +19,9 @@ val bab30Stage1Part1Exercises = listOf(
         audioToSpeak = "万",
         pictureOptions = listOf(
             PictureOption("u30_s1_p1_opt1", "sepuluh ribu", "", R.drawable.ic_fin_ten_thousand, true),
-            PictureOption("u30_s1_p1_opt2", "pusat belanja", "", R.drawable.ic_shop_mall_plaza, false),
+            PictureOption("u30_s1_p1_opt2", "pusat belanja", "", R.drawable.art_shop_mall, false),
             PictureOption("u30_s1_p1_opt3", "pekan", "", R.drawable.art_cal_week_cycle, false),
-            PictureOption("u30_s1_p1_opt4", "trofi", "", R.drawable.ic_eval_mastery_trophy, false)
+            PictureOption("u30_s1_p1_opt4", "trofi", "", R.drawable.art_eval_trophy, false)
         )
     ),
 
@@ -108,7 +108,7 @@ val bab30Stage1Part1Exercises = listOf(
         correctAnswer = "pusat perbelanjaan / mall",
         audioToSpeak = "商场",
         pictureOptions = listOf(
-            PictureOption("u30_s1_p1_opt7_1", "mall", "", R.drawable.ic_shop_mall_plaza, true),
+            PictureOption("u30_s1_p1_opt7_1", "mall", "", R.drawable.art_shop_mall, true),
             PictureOption("u30_s1_p1_opt7_2", "sepuluh ribu", "", R.drawable.ic_fin_ten_thousand, false),
             PictureOption("u30_s1_p1_opt7_3", "pekan", "", R.drawable.art_cal_week_cycle, false),
             PictureOption("u30_s1_p1_opt7_4", "cerah", "", R.drawable.art_weather_sunny, false)
@@ -169,10 +169,10 @@ val bab30Stage1Part2Exercises = listOf(
         correctAnswer = "mall",
         audioToSpeak = "商场",
         pictureOptions = listOf(
-            PictureOption("u30_s1_p2_opt1", "mall", "", R.drawable.ic_shop_mall_plaza, true),
+            PictureOption("u30_s1_p2_opt1", "mall", "", R.drawable.art_shop_mall, true),
             PictureOption("u30_s1_p2_opt2", "uang 10.000", "", R.drawable.ic_fin_ten_thousand, false),
             PictureOption("u30_s1_p2_opt3", "pekan", "", R.drawable.art_cal_week_cycle, false),
-            PictureOption("u30_s1_p2_opt4", "piala", "", R.drawable.ic_eval_mastery_trophy, false)
+            PictureOption("u30_s1_p2_opt4", "piala", "", R.drawable.art_eval_trophy, false)
         )
     ),
 
@@ -260,7 +260,7 @@ val bab30Stage1Part2Exercises = listOf(
         audioToSpeak = "万",
         pictureOptions = listOf(
             PictureOption("u30_s1_p2_opt7_1", "10.000", "", R.drawable.ic_fin_ten_thousand, true),
-            PictureOption("u30_s1_p2_opt7_2", "mall", "", R.drawable.ic_shop_mall_plaza, false),
+            PictureOption("u30_s1_p2_opt7_2", "mall", "", R.drawable.art_shop_mall, false),
             PictureOption("u30_s1_p2_opt7_3", "pekan", "", R.drawable.art_cal_week_cycle, false),
             PictureOption("u30_s1_p2_opt7_4", "cerah", "", R.drawable.art_weather_sunny, false)
         )

@@ -259,7 +259,7 @@ val bab17Stage4Part2Exercises = listOf(
         correctAnswer = "orang (formal)",
         audioToSpeak = "名",
         pictureOptions = listOf(
-            PictureOption("u17_s4_p2_opt7_1", "orang formal", "", R.drawable.ic_person_single, true),
+            PictureOption("u17_s4_p2_opt7_1", "orang formal", "", R.drawable.art_person_single, true),
             PictureOption("u17_s4_p2_opt7_2", "banyak orang", "", R.drawable.ic_people_group, false),
             PictureOption("u17_s4_p2_opt7_3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u17_s4_p2_opt7_4", "kue", "", R.drawable.ic_birthday_cake, false)

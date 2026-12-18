@@ -111,7 +111,7 @@ val bab4Stage2Part1Exercises = listOf(
             PictureOption("u4_s2_p1_opt7_1", "nomor / tanggal", "", R.drawable.ic_cal_date, true),
             PictureOption("u4_s2_p1_opt7_2", "hari ini", "", R.drawable.ic_cal_today, false),
             PictureOption("u4_s2_p1_opt7_3", "uang", "", R.drawable.art_yuan_currency, false),
-            PictureOption("u4_s2_p1_opt7_4", "orang", "", R.drawable.ic_person_single, false)
+            PictureOption("u4_s2_p1_opt7_4", "orang", "", R.drawable.art_person_single, false)
         )
     ),
 

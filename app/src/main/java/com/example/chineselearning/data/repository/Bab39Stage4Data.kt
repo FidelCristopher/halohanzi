@@ -19,7 +19,7 @@ val bab39Stage4Part1Exercises = listOf(
         audioToSpeak = "拍照",
         pictureOptions = listOf(
             PictureOption("u39_s4_p1_opt1", "memotret", "", R.drawable.ic_digi_camera_photo, true),
-            PictureOption("u39_s4_p1_opt2", "turis", "", R.drawable.ic_tour_travel, false),
+            PictureOption("u39_s4_p1_opt2", "turis", "", R.drawable.art_tour_travel, false),
             PictureOption("u39_s4_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u39_s4_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
@@ -108,7 +108,7 @@ val bab39Stage4Part1Exercises = listOf(
         correctAnswer = "negara",
         audioToSpeak = "国家",
         pictureOptions = listOf(
-            PictureOption("u39_s4_p1_opt7_1", "negara", "", R.drawable.ic_tour_travel, true),
+            PictureOption("u39_s4_p1_opt7_1", "negara", "", R.drawable.art_tour_travel, true),
             PictureOption("u39_s4_p1_opt7_2", "paspor", "", R.drawable.ic_tour_passport_abroad, false),
             PictureOption("u39_s4_p1_opt7_3", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u39_s4_p1_opt7_4", "anak", "", R.drawable.art_child_girl, false)
@@ -169,7 +169,7 @@ val bab39Stage4Part2Exercises = listOf(
         correctAnswer = "dunia",
         audioToSpeak = "世界",
         pictureOptions = listOf(
-            PictureOption("u39_s4_p2_opt1", "dunia", "", R.drawable.ic_tour_travel, true),
+            PictureOption("u39_s4_p2_opt1", "dunia", "", R.drawable.art_tour_travel, true),
             PictureOption("u39_s4_p2_opt2", "hotel", "", R.drawable.art_tour_hotel, false),
             PictureOption("u39_s4_p2_opt3", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u39_s4_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)

@@ -109,7 +109,7 @@ val bab15Stage2Part1Exercises = listOf(
         audioToSpeak = "您",
         pictureOptions = listOf(
             PictureOption("u15_s2_p1_opt7_1", "Anda (sopan)", "", R.drawable.ic_etq_respect, true),
-            PictureOption("u15_s2_p1_opt7_2", "kamu", "", R.drawable.ic_person_single, false),
+            PictureOption("u15_s2_p1_opt7_2", "kamu", "", R.drawable.art_person_single, false),
             PictureOption("u15_s2_p1_opt7_3", "dia", "", R.drawable.art_work_gentleman, false),
             PictureOption("u15_s2_p1_opt7_4", "mereka", "", R.drawable.ic_gram_everyone, false)
         )

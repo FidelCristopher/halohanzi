@@ -242,7 +242,7 @@ val bab55Stage2Part2Exercises = listOf(
         correctAnswer = "selalu jua",
         audioToSpeak = "总",
         pictureOptions = listOf(
-            PictureOption("u55_s2_p2_opt7_1", "selalu jua", "", R.drawable.ic_eval_mastery_trophy, true),
+            PictureOption("u55_s2_p2_opt7_1", "selalu jua", "", R.drawable.art_eval_trophy, true),
             PictureOption("u55_s2_p2_opt7_2", "peduli", "", R.drawable.art_rel_care, false),
             PictureOption("u55_s2_p2_opt7_3", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u55_s2_p2_opt7_4", "hujan", "", R.drawable.art_weather_rain, false)

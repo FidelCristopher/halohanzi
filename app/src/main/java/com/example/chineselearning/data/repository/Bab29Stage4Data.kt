@@ -21,7 +21,7 @@ val bab29Stage4Part1Exercises = listOf(
             PictureOption("u29_s4_p1_opt1", "memperkenalkan", "", R.drawable.ic_etq_formal_bow, true),
             PictureOption("u29_s4_p1_opt2", "hadiah", "", R.drawable.ic_etq_gift_giving, false),
             PictureOption("u29_s4_p1_opt3", "masuk pintu", "", R.drawable.ic_etq_welcome_door, false),
-            PictureOption("u29_s4_p1_opt4", "mengapa", "", R.drawable.ic_log_question_why, false)
+            PictureOption("u29_s4_p1_opt4", "mengapa", "", R.drawable.art_log_question, false)
         )
     ),
 
@@ -111,7 +111,7 @@ val bab29Stage4Part1Exercises = listOf(
             PictureOption("u29_s4_p1_opt7_1", "ingat", "", R.drawable.ic_etq_formal_bow, true),
             PictureOption("u29_s4_p1_opt7_2", "hadiah", "", R.drawable.ic_etq_gift_giving, false),
             PictureOption("u29_s4_p1_opt7_3", "pintu", "", R.drawable.ic_etq_welcome_door, false),
-            PictureOption("u29_s4_p1_opt7_4", "kenapa", "", R.drawable.ic_log_question_why, false)
+            PictureOption("u29_s4_p1_opt7_4", "kenapa", "", R.drawable.art_log_question, false)
         )
     ),
 
@@ -172,7 +172,7 @@ val bab29Stage4Part2Exercises = listOf(
             PictureOption("u29_s4_p2_opt1", "sungkan", "", R.drawable.ic_etq_formal_bow, true),
             PictureOption("u29_s4_p2_opt2", "hadiah", "", R.drawable.ic_etq_gift_giving, false),
             PictureOption("u29_s4_p2_opt3", "masuk pintu", "", R.drawable.ic_etq_welcome_door, false),
-            PictureOption("u29_s4_p2_opt4", "mengapa", "", R.drawable.ic_log_question_why, false)
+            PictureOption("u29_s4_p2_opt4", "mengapa", "", R.drawable.art_log_question, false)
         )
     ),
 
@@ -259,7 +259,7 @@ val bab29Stage4Part2Exercises = listOf(
         correctAnswer = "makna",
         audioToSpeak = "意思",
         pictureOptions = listOf(
-            PictureOption("u29_s4_p2_opt7_1", "makna", "", R.drawable.ic_log_question_why, true),
+            PictureOption("u29_s4_p2_opt7_1", "makna", "", R.drawable.art_log_question, true),
             PictureOption("u29_s4_p2_opt7_2", "sopan", "", R.drawable.ic_etq_formal_bow, false),
             PictureOption("u29_s4_p2_opt7_3", "pintu", "", R.drawable.ic_etq_welcome_door, false),
             PictureOption("u29_s4_p2_opt7_4", "hadiah", "", R.drawable.ic_etq_gift_giving, false)

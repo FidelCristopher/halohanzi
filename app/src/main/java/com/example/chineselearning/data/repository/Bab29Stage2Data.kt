@@ -20,7 +20,7 @@ val bab29Stage2Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u29_s2_p1_opt1", "pertentangan", "", R.drawable.ic_log_contrast_switch, true),
             PictureOption("u29_s2_p1_opt2", "sebab-akibat", "", R.drawable.ic_log_cause_effect, false),
-            PictureOption("u29_s2_p1_opt3", "tanya kenapa", "", R.drawable.ic_log_question_why, false),
+            PictureOption("u29_s2_p1_opt3", "tanya kenapa", "", R.drawable.art_log_question, false),
             PictureOption("u29_s2_p1_opt4", "sopan", "", R.drawable.ic_etq_formal_bow, false)
         )
     ),
@@ -110,7 +110,7 @@ val bab29Stage2Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u29_s2_p1_opt7_1", "tetapi", "", R.drawable.ic_log_contrast_switch, true),
             PictureOption("u29_s2_p1_opt7_2", "sebab-akibat", "", R.drawable.ic_log_cause_effect, false),
-            PictureOption("u29_s2_p1_opt7_3", "pertanyaan", "", R.drawable.ic_log_question_why, false),
+            PictureOption("u29_s2_p1_opt7_3", "pertanyaan", "", R.drawable.art_log_question, false),
             PictureOption("u29_s2_p1_opt7_4", "salam", "", R.drawable.ic_etq_formal_bow, false)
         )
     ),
@@ -171,7 +171,7 @@ val bab29Stage2Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u29_s2_p2_opt1", "tetapi", "", R.drawable.ic_log_contrast_switch, true),
             PictureOption("u29_s2_p2_opt2", "sebab-akibat", "", R.drawable.ic_log_cause_effect, false),
-            PictureOption("u29_s2_p2_opt3", "kenapa", "", R.drawable.ic_log_question_why, false),
+            PictureOption("u29_s2_p2_opt3", "kenapa", "", R.drawable.art_log_question, false),
             PictureOption("u29_s2_p2_opt4", "hadiah", "", R.drawable.ic_etq_gift_giving, false)
         )
     ),
@@ -261,7 +261,7 @@ val bab29Stage2Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u29_s2_p2_opt7_1", "kontras tapi", "", R.drawable.ic_log_contrast_switch, true),
             PictureOption("u29_s2_p2_opt7_2", "sebab akibat", "", R.drawable.ic_log_cause_effect, false),
-            PictureOption("u29_s2_p2_opt7_3", "tanya kenapa", "", R.drawable.ic_log_question_why, false),
+            PictureOption("u29_s2_p2_opt7_3", "tanya kenapa", "", R.drawable.art_log_question, false),
             PictureOption("u29_s2_p2_opt7_4", "hadiah", "", R.drawable.ic_etq_gift_giving, false)
         )
     ),

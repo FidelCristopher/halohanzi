@@ -111,7 +111,7 @@ val bab8Stage1Part1Exercises = listOf(
             PictureOption("u8_s1_p1_opt7_1", "barang / benda", "", R.drawable.ic_shop_goods, true),
             PictureOption("u8_s1_p1_opt7_2", "uang", "", R.drawable.ic_money_pouch, false),
             PictureOption("u8_s1_p1_opt7_3", "air", "", R.drawable.ic_food_water, false),
-            PictureOption("u8_s1_p1_opt7_4", "orang", "", R.drawable.ic_person_single, false)
+            PictureOption("u8_s1_p1_opt7_4", "orang", "", R.drawable.art_person_single, false)
         )
     ),
 

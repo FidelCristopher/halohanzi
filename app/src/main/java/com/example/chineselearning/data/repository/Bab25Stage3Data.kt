@@ -18,7 +18,7 @@ val bab25Stage3Part1Exercises = listOf(
         correctAnswer = "berenang",
         audioToSpeak = "游泳",
         pictureOptions = listOf(
-            PictureOption("u25_s3_p1_opt1", "renang", "", R.drawable.ic_sport_swim, true),
+            PictureOption("u25_s3_p1_opt1", "renang", "", R.drawable.art_sport_swim, true),
             PictureOption("u25_s3_p1_opt2", "lari", "", R.drawable.art_sport_running, false),
             PictureOption("u25_s3_p1_opt3", "sepak bola", "", R.drawable.art_sport_soccer, false),
             PictureOption("u25_s3_p1_opt4", "basket", "", R.drawable.ic_sport_basketball, false)
@@ -108,7 +108,7 @@ val bab25Stage3Part1Exercises = listOf(
         correctAnswer = "berenang",
         audioToSpeak = "游",
         pictureOptions = listOf(
-            PictureOption("u25_s3_p1_opt7_1", "berenang", "", R.drawable.ic_sport_swim, true),
+            PictureOption("u25_s3_p1_opt7_1", "berenang", "", R.drawable.art_sport_swim, true),
             PictureOption("u25_s3_p1_opt7_2", "lari", "", R.drawable.art_sport_running, false),
             PictureOption("u25_s3_p1_opt7_3", "basket", "", R.drawable.ic_sport_basketball, false),
             PictureOption("u25_s3_p1_opt7_4", "fitness", "", R.drawable.ic_sport_fitness, false)
@@ -170,7 +170,7 @@ val bab25Stage3Part2Exercises = listOf(
         audioToSpeak = "跳舞",
         pictureOptions = listOf(
             PictureOption("u25_s3_p2_opt1", "menari", "", R.drawable.ic_sport_fitness, true),
-            PictureOption("u25_s3_p2_opt2", "renang", "", R.drawable.ic_sport_swim, false),
+            PictureOption("u25_s3_p2_opt2", "renang", "", R.drawable.art_sport_swim, false),
             PictureOption("u25_s3_p2_opt3", "lari", "", R.drawable.art_sport_running, false),
             PictureOption("u25_s3_p2_opt4", "sepak bola", "", R.drawable.art_sport_soccer, false)
         )
@@ -262,7 +262,7 @@ val bab25Stage3Part2Exercises = listOf(
             PictureOption("u25_s3_p2_opt7_1", "menari", "", R.drawable.ic_sport_fitness, true),
             PictureOption("u25_s3_p2_opt7_2", "lari", "", R.drawable.art_sport_running, false),
             PictureOption("u25_s3_p2_opt7_3", "sepak bola", "", R.drawable.art_sport_soccer, false),
-            PictureOption("u25_s3_p2_opt7_4", "renang", "", R.drawable.ic_sport_swim, false)
+            PictureOption("u25_s3_p2_opt7_4", "renang", "", R.drawable.art_sport_swim, false)
         )
     ),
 

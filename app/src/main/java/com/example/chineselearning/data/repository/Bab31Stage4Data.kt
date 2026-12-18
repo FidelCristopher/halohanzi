@@ -108,7 +108,7 @@ val bab31Stage4Part1Exercises = listOf(
         correctAnswer = "orang lain",
         audioToSpeak = "别人",
         pictureOptions = listOf(
-            PictureOption("u31_s4_p1_opt7_1", "orang lain", "", R.drawable.ic_person_single, true),
+            PictureOption("u31_s4_p1_opt7_1", "orang lain", "", R.drawable.art_person_single, true),
             PictureOption("u31_s4_p1_opt7_2", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u31_s4_p1_opt7_3", "nenek", "", R.drawable.art_fam_grandmother, false),
             PictureOption("u31_s4_p1_opt7_4", "rumah", "", R.drawable.art_fam_home, false)

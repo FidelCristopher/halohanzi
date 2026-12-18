@@ -21,7 +21,7 @@ val bab23Stage2Part1Exercises = listOf(
             PictureOption("u23_s2_p1_opt1", "bandara", "", R.drawable.ic_tour_airport, true),
             PictureOption("u23_s2_p1_opt2", "tiket pesawat", "", R.drawable.art_tour_flight_ticket, false),
             PictureOption("u23_s2_p1_opt3", "hotel", "", R.drawable.art_tour_hotel, false),
-            PictureOption("u23_s2_p1_opt4", "wisata", "", R.drawable.ic_tour_travel, false)
+            PictureOption("u23_s2_p1_opt4", "wisata", "", R.drawable.art_tour_travel, false)
         )
     ),
 

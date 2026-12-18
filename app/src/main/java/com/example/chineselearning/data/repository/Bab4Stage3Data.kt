@@ -262,7 +262,7 @@ val bab4Stage3Part2Exercises = listOf(
             PictureOption("u4_s3_p2_opt7_1", "menit (durasi)", "", R.drawable.ic_stopwatch_min, true),
             PictureOption("u4_s3_p2_opt7_2", "jam (durasi)", "", R.drawable.ic_hourglass_duration, false),
             PictureOption("u4_s3_p2_opt7_3", "uang", "", R.drawable.art_yuan_currency, false),
-            PictureOption("u4_s3_p2_opt7_4", "orang", "", R.drawable.ic_person_single, false)
+            PictureOption("u4_s3_p2_opt7_4", "orang", "", R.drawable.art_person_single, false)
         )
     ),
 

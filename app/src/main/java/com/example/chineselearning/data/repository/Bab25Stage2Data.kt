@@ -21,7 +21,7 @@ val bab25Stage2Part1Exercises = listOf(
             PictureOption("u25_s2_p1_opt1", "sepak bola", "", R.drawable.art_sport_soccer, true),
             PictureOption("u25_s2_p1_opt2", "basket", "", R.drawable.ic_sport_basketball, false),
             PictureOption("u25_s2_p1_opt3", "menendang bola", "", R.drawable.ic_sport_kick_ball, false),
-            PictureOption("u25_s2_p1_opt4", "renang", "", R.drawable.ic_sport_swim, false)
+            PictureOption("u25_s2_p1_opt4", "renang", "", R.drawable.art_sport_swim, false)
         )
     ),
 
@@ -111,7 +111,7 @@ val bab25Stage2Part1Exercises = listOf(
             PictureOption("u25_s2_p1_opt7_1", "menendang bola", "", R.drawable.ic_sport_kick_ball, true),
             PictureOption("u25_s2_p1_opt7_2", "sepak bola", "", R.drawable.art_sport_soccer, false),
             PictureOption("u25_s2_p1_opt7_3", "basket", "", R.drawable.ic_sport_basketball, false),
-            PictureOption("u25_s2_p1_opt7_4", "renang", "", R.drawable.ic_sport_swim, false)
+            PictureOption("u25_s2_p1_opt7_4", "renang", "", R.drawable.art_sport_swim, false)
         )
     ),
 
@@ -172,7 +172,7 @@ val bab25Stage2Part2Exercises = listOf(
             PictureOption("u25_s2_p2_opt1", "basket", "", R.drawable.ic_sport_basketball, true),
             PictureOption("u25_s2_p2_opt2", "sepak bola", "", R.drawable.art_sport_soccer, false),
             PictureOption("u25_s2_p2_opt3", "menendang bola", "", R.drawable.ic_sport_kick_ball, false),
-            PictureOption("u25_s2_p2_opt4", "renang", "", R.drawable.ic_sport_swim, false)
+            PictureOption("u25_s2_p2_opt4", "renang", "", R.drawable.art_sport_swim, false)
         )
     ),
 
@@ -262,7 +262,7 @@ val bab25Stage2Part2Exercises = listOf(
             PictureOption("u25_s2_p2_opt7_1", "main basket", "", R.drawable.ic_sport_basketball, true),
             PictureOption("u25_s2_p2_opt7_2", "tendang bola", "", R.drawable.ic_sport_kick_ball, false),
             PictureOption("u25_s2_p2_opt7_3", "lari", "", R.drawable.art_sport_running, false),
-            PictureOption("u25_s2_p2_opt7_4", "renang", "", R.drawable.ic_sport_swim, false)
+            PictureOption("u25_s2_p2_opt7_4", "renang", "", R.drawable.art_sport_swim, false)
         )
     ),
 

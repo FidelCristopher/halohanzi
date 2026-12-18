@@ -171,7 +171,7 @@ val bab16Stage5Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u16_s5_p2_opt1", "bagaimana", "", R.drawable.ic_weather_how, true),
             PictureOption("u16_s5_p2_opt2", "di mana", "", R.drawable.ic_pos_where, false),
-            PictureOption("u16_s5_p2_opt3", "siapa", "", R.drawable.ic_person_single, false),
+            PictureOption("u16_s5_p2_opt3", "siapa", "", R.drawable.art_person_single, false),
             PictureOption("u16_s5_p2_opt4", "kapan", "", R.drawable.ic_question_when, false)
         )
     ),
