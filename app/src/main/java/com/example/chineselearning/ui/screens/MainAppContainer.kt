@@ -1,5 +1,6 @@
 package com.example.chineselearning.ui.screens
 
+import androidx.compose.animation.AnimatedContent
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
@@ -13,6 +14,7 @@ import androidx.compose.ui.Modifier
 import com.example.chineselearning.audio.TtsManager
 import com.example.chineselearning.data.model.Lesson
 import com.example.chineselearning.data.model.Story
+import com.example.chineselearning.ui.components.HaloHanziMotionSpecs
 import com.example.chineselearning.ui.components.HaloHanziNavBar
 import com.example.chineselearning.ui.theme.AppBg
 
@@ -44,88 +46,106 @@ fun MainAppContainer(
 
     val saveableStateHolder = rememberSaveableStateHolder()
 
-    // Graded Story Reader Mode
-    if (activeStory != null) {
-        StoryReaderScreen(
-            story = activeStory!!,
-            ttsManager = ttsManager,
-            onBackClick = {
-                activeStory = null
-            }
-        )
-        return
+    val screenMode = when {
+        activeStory != null -> "story"
+        activeLesson != null -> "lesson"
+        else -> "main"
     }
 
-    // Lesson / Exercise Mode
-    if (activeLesson != null) {
-        LessonExerciseScreen(
-            lesson = activeLesson!!,
-            partNumber = activePartNumber,
-            ttsManager = ttsManager,
-            onFinish = {
-                activeNodeId?.let { id ->
-                    val maxParts = if (activeLesson?.id == "u1_l2" || activeLesson?.id == "u1_l4" || activeNodeId == "u1_n3" || activeNodeId == "u1_n5" || activeLesson?.exercisesPart3?.isNotEmpty() == true) 3 else 2
-                    com.example.chineselearning.data.repository.LearningRepository.toggleStageProgress(id, maxParts)
+    AnimatedContent(
+        targetState = screenMode,
+        transitionSpec = {
+            HaloHanziMotionSpecs.screenEntryTransition(isOpeningLesson = targetState != "main")
+        },
+        label = "haloHanziScreenTransition"
+    ) { mode ->
+        when (mode) {
+            "story" -> {
+                val story = activeStory
+                if (story != null) {
+                    StoryReaderScreen(
+                        story = story,
+                        ttsManager = ttsManager,
+                        onBackClick = {
+                            activeStory = null
+                        }
+                    )
                 }
-                activeLesson = null
-                activeNodeId = null
-            },
-            onBackClick = {
-                activeLesson = null
-                activeNodeId = null
             }
-        )
-        return
-    }
-
-    // Edge-to-edge Fullscreen container with seamless floating bottom navigation bar
-    Box(
-        modifier = Modifier
-            .fillMaxSize()
-            .background(AppBg)
-    ) {
-        // Main Screen Content (flows edge-to-edge behind the floating navbar)
-        Box(modifier = Modifier.fillMaxSize()) {
-            saveableStateHolder.SaveableStateProvider(selectedTab) {
-                when (selectedTab) {
-                    0 -> HomeScreen(
-                        lazyListState = homeListState,
-                        selectedHskLevel = belajarHskLevel,
-                        onHskLevelChange = { belajarHskLevel = it },
-                        onSelectLesson = { lesson, nodeId ->
-                            activeNodeId = nodeId
-                            activePartNumber = com.example.chineselearning.data.repository.LearningRepository.getStageProgress(nodeId)
-                            activeLesson = lesson
+            "lesson" -> {
+                val lesson = activeLesson
+                if (lesson != null) {
+                    LessonExerciseScreen(
+                        lesson = lesson,
+                        partNumber = activePartNumber,
+                        ttsManager = ttsManager,
+                        onFinish = {
+                            activeNodeId?.let { id ->
+                                val maxParts = if (activeLesson?.id == "u1_l2" || activeLesson?.id == "u1_l4" || activeNodeId == "u1_n3" || activeNodeId == "u1_n5" || activeLesson?.exercisesPart3?.isNotEmpty() == true) 3 else 2
+                                com.example.chineselearning.data.repository.LearningRepository.toggleStageProgress(id, maxParts)
+                            }
+                            activeLesson = null
+                            activeNodeId = null
                         },
-                        onSelectStory = { story -> activeStory = story }
+                        onBackClick = {
+                            activeLesson = null
+                            activeNodeId = null
+                        }
                     )
-                    1 -> SavedVocabScreen(ttsManager = ttsManager)
-                    2 -> StoryListScreen(
-                        lazyListState = storyListState,
-                        selectedHskFilter = storyHskFilter,
-                        onHskFilterChange = { storyHskFilter = it },
-                        selectedCategoryFilter = storyCategoryFilter,
-                        onCategoryFilterChange = { storyCategoryFilter = it },
-                        searchQuery = storySearchQuery,
-                        onSearchQueryChange = { storySearchQuery = it },
-                        onSelectStory = { story -> activeStory = story }
-                    )
-                    3 -> ImersiScreen()
-                    4 -> ProfileScreen()
                 }
             }
-        }
+            else -> {
+                // Edge-to-edge Fullscreen container with seamless floating bottom navigation bar
+                Box(
+                    modifier = Modifier
+                        .fillMaxSize()
+                        .background(AppBg)
+                ) {
+                    // Main Screen Content (flows edge-to-edge behind the floating navbar)
+                    Box(modifier = Modifier.fillMaxSize()) {
+                        saveableStateHolder.SaveableStateProvider(selectedTab) {
+                            when (selectedTab) {
+                                0 -> HomeScreen(
+                                    lazyListState = homeListState,
+                                    selectedHskLevel = belajarHskLevel,
+                                    onHskLevelChange = { belajarHskLevel = it },
+                                    onSelectLesson = { lesson, nodeId ->
+                                        activeNodeId = nodeId
+                                        activePartNumber = com.example.chineselearning.data.repository.LearningRepository.getStageProgress(nodeId)
+                                        activeLesson = lesson
+                                    },
+                                    onSelectStory = { story -> activeStory = story }
+                                )
+                                1 -> SavedVocabScreen(ttsManager = ttsManager)
+                                2 -> StoryListScreen(
+                                    lazyListState = storyListState,
+                                    selectedHskFilter = storyHskFilter,
+                                    onHskFilterChange = { storyHskFilter = it },
+                                    selectedCategoryFilter = storyCategoryFilter,
+                                    onCategoryFilterChange = { storyCategoryFilter = it },
+                                    searchQuery = storySearchQuery,
+                                    onSearchQueryChange = { storySearchQuery = it },
+                                    onSelectStory = { story -> activeStory = story }
+                                )
+                                3 -> ImersiScreen()
+                                4 -> ProfileScreen()
+                            }
+                        }
+                    }
 
-        // Floating rounded bottom navigation bar overlay
-        Box(
-            modifier = Modifier
-                .align(Alignment.BottomCenter)
-                .fillMaxWidth()
-        ) {
-            HaloHanziNavBar(
-                selectedTab = selectedTab,
-                onTabSelected = { selectedTab = it }
-            )
+                    // Floating rounded bottom navigation bar overlay
+                    Box(
+                        modifier = Modifier
+                            .align(Alignment.BottomCenter)
+                            .fillMaxWidth()
+                    ) {
+                        HaloHanziNavBar(
+                            selectedTab = selectedTab,
+                            onTabSelected = { selectedTab = it }
+                        )
+                    }
+                }
+            }
         }
     }
 }
