@@ -404,6 +404,105 @@ val hsk4UnitsPart2: List<UnitCourse> by lazy {
                     exercisesPart2 = bab84Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 85: Geografi, Wilayah & Arah Spasial (地理风貌、区域位置与空间)
+        UnitCourse(
+            id = "unit_85",
+            unitNumber = 85,
+            title = "Geografi, Wilayah & Arah Spasial",
+            subtitle = "Wilayah geografis, batas negara, samudra, arah mata angin, jarak, dan posisi spasial",
+            bannerTitle = "Geografi & Wilayah",
+            emoji = "🗺️",
+            level = "Level 85 (HSK 4)",
+            story = stories.getOrElse(84) { stories.first() },
+            nodes = listOf(
+                PathNode("u85_n1", "Utara, Timur & Arah", Color(0xFF7C3AED), NodeIconType.CAP, isCompleted = false, lessonId = "u85_l1"),
+                PathNode("u85_n2", "Samudra & Sungai Besar", Color(0xFF7C3AED), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u85_l2"),
+                PathNode("u85_n3", "Jarak, Selatan & Desa", Color(0xFF7C3AED), NodeIconType.CAP, isCompleted = false, lessonId = "u85_l3"),
+                PathNode("u85_n4", "Distrik, Hutan & Provinsi", Color(0xFF7C3AED), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u85_l4"),
+                PathNode("u85_n5", "Ibu Kota, Peta & Barat", Color(0xFF7C3AED), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u85_l5"),
+                PathNode("u85_n6", "Kuis Cerita Bab 85", Color(0xFF7C3AED), NodeIconType.BOOK, isCompleted = false, lessonId = "u85_l1"),
+                PathNode("u85_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u85_l1"),
+                PathNode("u85_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u85_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u85_l1",
+                    title = "Fondasi Kosakata Inti Bab 85",
+                    subtitle = "Kosakata 北部, 从中, 到底, dan 东部",
+                    grammarNote = "Letak geografis & arah mata angin: 北部 (běibù - bagian utara), 从中 (cóngzhōng - dari antaranya), 到底 (dàodǐ - sebenarnya/sampai akhir), 东部 (dōngbù - bagian timur). Gunakan 位于... untuk menyatakan lokasi.",
+                    newWords = listOf(
+                        Word("w85_1", "北部", "běibù", "Bagian utara", "Benda", "冬天这个国家的北部非常寒冷。", "Dōngtiān zhè gè guójiā de běibù fēicháng hánlěng.", "Musim dingin bagian utara negara ini sangat dingin."),
+                        Word("w85_2", "从中", "cóngzhōng", "Dari antaranya", "Keterangan", "我们从中学到了很多地理知识。", "Wǒmen cóngzhōng xuédào le hěnduō dìlǐ zhīshi.", "Kami belajar banyak pengetahuan geografi darinya."),
+                        Word("w85_3", "到底", "dàodǐ", "Sebenarnya / akhir", "Keterangan", "从这里到海边到底有多远？", "Cóng zhèlǐ dào hǎibiān dàodǐ yǒu duō yuǎn?", "Sebenarnya seberapa jauh dari sini ke pantai?"),
+                        Word("w85_4", "东部", "dōngbù", "Bagian timur", "Benda", "东部沿海地区的经济非常发达。", "Dōngbù yánhǎi dìqū de jīngjì fēicháng fādá.", "Perekonomian wilayah pesisir timur sangat maju.")
+                    ),
+                    exercises = bab85Stage1Part1Exercises,
+                    exercisesPart1 = bab85Stage1Part1Exercises,
+                    exercisesPart2 = bab85Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u85_l2",
+                    title = "Ekspansi Konteks & Kolokasi Bab 85",
+                    subtitle = "Kosakata 对面, 方面, 海洋, dan 江",
+                    grammarNote = "Posisi spasial & perairan: 对面 (duìmiàn - seberang), 方面 (fāngmiàn - aspek/bidang), 海洋 (hǎiyáng - samudra), 江 (jiāng - sungai besar).",
+                    newWords = listOf(
+                        Word("w85_5", "对面", "duìmiàn", "Seberang / hadapan", "Benda", "我们学校的对面有一座大图书馆。", "Wǒmen xuéxiào de duìmiàn yǒu yí zuò dà túshūguǎn.", "Di seberang sekolah kami ada perpustakaan besar."),
+                        Word("w85_6", "方面", "fāngmiàn", "Aspek / sisi", "Benda", "两座城市在气候和交通方面各有特点。", "Liǎng zuò chéngshì zài qìhòu hé jiāotōng fāngmiàn gèyǒu tèdiǎn.", "Kedua kota punya ciri khas dalam iklim dan transportasi."),
+                        Word("w85_7", "海洋", "hǎiyáng", "Samudra / lautan", "Benda", "海洋占了地球表面的大部分面积。", "Hǎiyáng zhàn le dìqiú biǎomiàn de dàbùfen miànjī.", "Samudra menutupi sebagian besar permukaan bumi."),
+                        Word("w85_8", "江", "jiāng", "Sungai besar", "Benda", "长江是中国最长的一条大江。", "Chángjiāng shì Zhōngguó zuì cháng de yì tiáo dà jiāng.", "Sungai Yangtze adalah sungai terpanjang di Tiongkok.")
+                    ),
+                    exercises = bab85Stage2Part1Exercises,
+                    exercisesPart1 = bab85Stage2Part1Exercises,
+                    exercisesPart2 = bab85Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u85_l3",
+                    title = "Aplikasi Kalimat & Wacana Bab 85",
+                    subtitle = "Kosakata 距离, 南部, 农村, dan 期中",
+                    grammarNote = "Pola jarak & bentang wilayah: 距离 (jùlí - jarak), 南部 (nánbù - bagian selatan), 农村 (nóngcūn - pedesaan), 期中 (qīzhōng - tengah semester). Gunakan 从A到B大约有...公里.",
+                    newWords = listOf(
+                        Word("w85_9", "距离", "jùlí", "Jarak", "Benda", "从雅加达到万隆的距离大约一百五十公里。", "Cóng Yǎjiādá dào Wànlóng de jùlí dàyuē yìbǎiwǔshí gōnglǐ.", "Jarak Jakarta ke Bandung sekitar 150 kilometer."),
+                        Word("w85_10", "南部", "nánbù", "Bagian selatan", "Benda", "南部地区气候温暖，四季如春。", "Nánbù dìqū qìhòu wēnnuǎn, sìjì rúchūn.", "Wilayah selatan iklimnya hangat sepanjang tahun."),
+                        Word("w85_11", "农村", "nóngcūn", "Pedesaan", "Benda", "近几年，农村的变化非常大。", "Jìn jǐ nián, nóngcūn de biànhuà fēicháng dà.", "Beberapa tahun terakhir, perubahan pedesaan sangat besar."),
+                        Word("w85_12", "期中", "qīzhōng", "Tengah semester", "Waktu", "下周就是我们的地理期中考试了。", "Xiàzhōu jiù shì wǒmen de dìlǐ qīzhōng kǎoshì le.", "Minggu depan ujian tengah semester geografi kami.")
+                    ),
+                    exercises = bab85Stage3Part1Exercises,
+                    exercisesPart1 = bab85Stage3Part1Exercises,
+                    exercisesPart2 = bab85Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u85_l4",
+                    title = "Pendalaman Nuansa & Struktur Bab 85",
+                    subtitle = "Kosakata 前方, 区, 森林, dan 省",
+                    grammarNote = "Pembagian administratif & ekosistem alam: 前方 (qiánfāng - depan), 区 (qū - distrik/wilayah), 森林 (sēnlín - hutan), 省 (shěng - provinsi). Padukan 属于... dan 靠近....",
+                    newWords = listOf(
+                        Word("w85_13", "前方", "qiánfāng", "Bagian depan", "Benda", "前方道路正在施工，请小心驾驶。", "Qiánfāng dàolù zhèngzài shīgōng, qǐng xiǎoxīn jiàshǐ.", "Jalan di depan sedang diperbaiki, harap hati-hati."),
+                        Word("w85_14", "区", "qū", "Distrik / wilayah", "Benda", "这所大学属于城市的文化教育区。", "Zhè suǒ dàxué shǔyú chéngshì de wénhuà jiàoyù qū.", "Universitas ini termasuk distrik budaya dan pendidikan."),
+                        Word("w85_15", "森林", "sēnlín", "Hutan", "Benda", "这片热带森林里生活着很多野生动物。", "Zhè piàn rèdài sēnlín lǐ shēnghuó zhe hěnduō yěshēng dòngwù.", "Di hutan tropis ini hidup banyak satwa liar."),
+                        Word("w85_16", "省", "shěng", "Provinsi", "Benda", "云南省风景优美，民族文化非常丰富。", "Yúnnán shěng fēngjǐng yōuměi, mínzú wénhuà fēicháng fēngfù.", "Provinsi Yunnan indah dan kaya budaya etnis.")
+                    ),
+                    exercises = bab85Stage4Part1Exercises,
+                    exercisesPart1 = bab85Stage4Part1Exercises,
+                    exercisesPart2 = bab85Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u85_l5",
+                    title = "Sintesis & Evaluasi Akhir Bab 85",
+                    subtitle = "Kosakata 首都, 图, 西部, dan 中年",
+                    grammarNote = "Sintesis geografi & demografi: 首都 (shǒudū - ibu kota), 图 (tú - peta/gambar), 西部 (xībù - bagian barat), 中年 (zhōngnián - paruh baya).",
+                    newWords = listOf(
+                        Word("w85_17", "首都", "shǒudū", "Ibu kota", "Benda", "北京是中国的首都，历史非常悠久。", "Běijīng shì Zhōngguó de shǒudū, lìshǐ fēicháng yōujiǔ.", "Beijing adalah ibu kota Tiongkok yang bersejarah panjang."),
+                        Word("w85_18", "图", "tú", "Peta / gambar", "Benda", "看这张地铁路线图，我们在下站下车。", "Kàn zhè zhāng dìtiě lùxiàn tú, wǒmen zài xià zhàn xiàchē.", "Lihat peta rute MRT ini, kita turun di stasiun depan."),
+                        Word("w85_19", "西部", "xībù", "Bagian barat", "Benda", "西部地区有壮观的高山和沙漠风景。", "Xībù dìqū yǒu zhuàngguān de gāoshān hé shāmò fēngjǐng.", "Wilayah barat punya pegunungan tinggi dan gurun megah."),
+                        Word("w85_20", "中年", "zhōngnián", "Usia paruh baya", "Benda", "很多中年人喜欢周末爬山保持健康。", "Hěnduō zhōngnián rén xǐhuan zhōumò páshān bǎochí jiànkāng.", "Banyak orang paruh baya suka mendaki gunung akhir pekan.")
+                    ),
+                    exercises = bab85Stage5Part1Exercises,
+                    exercisesPart1 = bab85Stage5Part1Exercises,
+                    exercisesPart2 = bab85Stage5Part2Exercises
+                )
+            )
         )
     )
 }
