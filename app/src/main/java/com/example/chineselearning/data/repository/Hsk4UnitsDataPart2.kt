@@ -503,6 +503,105 @@ val hsk4UnitsPart2: List<UnitCourse> by lazy {
                     exercisesPart2 = bab85Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 86: Kesehatan Fisik, Gejala & Medis (身体健康、病症诊疗与医疗)
+        UnitCourse(
+            id = "unit_86",
+            unitNumber = 86,
+            title = "Kesehatan Fisik, Gejala & Medis",
+            subtitle = "Pemeriksaan medis, gejala penyakit, pengobatan, pencegahan, nutrisi tubuh, dan pemulihan kesehatan",
+            bannerTitle = "Kesehatan & Medis",
+            emoji = "🩺",
+            level = "Level 86 (HSK 4)",
+            story = stories.getOrElse(85) { stories.first() },
+            nodes = listOf(
+                PathNode("u86_n1", "Gejala & Suntikan", Color(0xFF7C3AED), NodeIconType.CAP, isCompleted = false, lessonId = "u86_l1"),
+                PathNode("u86_n2", "Perawat & Batuk", Color(0xFF7C3AED), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u86_l2"),
+                PathNode("u86_n3", "Kulit & Kebugaran Tubuh", Color(0xFF7C3AED), NodeIconType.CAP, isCompleted = false, lessonId = "u86_l3"),
+                PathNode("u86_n4", "Cek Medis & Suhu Tubuh", Color(0xFF7C3AED), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u86_l4"),
+                PathNode("u86_n5", "Nyeri, Darah & Jantung", Color(0xFF7C3AED), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u86_l5"),
+                PathNode("u86_n6", "Kuis Cerita Bab 86", Color(0xFF7C3AED), NodeIconType.BOOK, isCompleted = false, lessonId = "u86_l1"),
+                PathNode("u86_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u86_l1"),
+                PathNode("u86_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u86_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u86_l1",
+                    title = "Fondasi Kosakata Inti Bab 86",
+                    subtitle = "Kosakata 鼻子, 打针, 肚子, dan 感",
+                    grammarNote = "Keluhan kesehatan & saran medis: 鼻子 (bízi - hidung), 打针 (dǎzhēn - disuntik), 肚子 (dùzi - perut), 感 (gǎn - rasa/sensasi). Gunakan 动词 + 得 + 很厉害 untuk intensitas gejala dan 千万别 untuk pantangan.",
+                    newWords = listOf(
+                        Word("w86_1", "鼻子", "bízi", "Hidung", "Benda", "今天我感冒了，鼻子非常不舒服。", "Jīntiān wǒ gǎnmào le, bízi fēicháng bù shūfu.", "Hari ini saya flu sehingga hidung sangat tidak nyaman."),
+                        Word("w86_2", "打针", "dǎzhēn", "Disuntik / vaksin", "Kerja", "医生说不用打针，按时吃药多休息就行。", "Yīshēng shuō búyòng dǎzhēn, ànshí chīyào duō xiūxi jiù xíng.", "Dokter bilang tidak perlu suntik, cukup minum obat dan istirahat."),
+                        Word("w86_3", "肚子", "dùzi", "Perut", "Benda", "我肚子疼得很厉害，最好去医院检查。", "Wǒ dùzi téng de hěn lìhai, zuìhǎo qù yīyuàn jiǎnchá.", "Perut saya sakit parah, sebaiknya periksa ke rumah sakit."),
+                        Word("w86_4", "感", "gǎn", "Rasa / perasaan", "Akhiran", "坚持锻炼能带来轻松感并增强免疫力。", "Jiānchí duànliàn néng dàilái qīngsōng gǎn bìng zēngqiáng miǎnyìlì.", "Rutin olahraga memberi rasa segar dan meningkatkan imun.")
+                    ),
+                    exercises = bab86Stage1Part1Exercises,
+                    exercisesPart1 = bab86Stage1Part1Exercises,
+                    exercisesPart2 = bab86Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u86_l2",
+                    title = "Ekspansi Konteks & Kolokasi Bab 86",
+                    subtitle = "Kosakata 胳膊, 护士, 咳, dan 咳嗽",
+                    grammarNote = "Perawatan klinis & gejala pernapasan: 胳膊 (gēbo - lengan), 护士 (hùshi - perawat), 咳 (ké - batuk), 咳嗽 (késou - batuk-batuk). Gunakan 尽量少 untuk anjuran membatasi pantangan.",
+                    newWords = listOf(
+                        Word("w86_5", "胳膊", "gēbo", "Lengan", "Benda", "他昨天运动时不小心碰伤了右胳膊。", "Tā zuótiān yùndòng shí bùxiǎoxīn pèngshāng le yòu gēbo.", "Kemarin saat olahraga ia tak sengaja melukai lengan kanannya."),
+                        Word("w86_6", "护士", "hùshi", "Perawat", "Profesi", "这家医院的护士非常耐心地照顾病人。", "Zhèjiā yīyuàn de hùshi fēicháng nàixīn de zhàogu bìngrén.", "Perawat di rumah sakit ini sangat sabar merawat pasien."),
+                        Word("w86_7", "咳", "ké", "Batuk", "Kerja", "昨晚他咳得很厉害，几乎没睡好。", "Zuówǎn tā ké de hěn lìhai, jīhū méi shuìhǎo.", "Semalam dia batuk sangat parah hingga hampir tak bisa tidur."),
+                        Word("w86_8", "咳嗽", "késou", "Batuk-batuk", "Kerja", "咳嗽时要多喝温水，尽量少喝冰饮料。", "Késou shí yào duō hē wēnshuǐ, jǐnliàngshǎo hē bīng yǐnliào.", "Saat batuk banyak minum air hangat dan kurangi minuman dingin.")
+                    ),
+                    exercises = bab86Stage2Part1Exercises,
+                    exercisesPart1 = bab86Stage2Part1Exercises,
+                    exercisesPart2 = bab86Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u86_l3",
+                    title = "Aplikasi Kalimat & Wacana Bab 86",
+                    subtitle = "Kosakata 内心, 皮肤, 全身, dan 身",
+                    grammarNote = "Keseimbangan batin & kebugaran fisik: 内心 (nèixīn - hati/batin), 皮肤 (pífū - kulit), 全身 (quánshēn - seluruh tubuh), 身 (shēn - tubuh/setelan).",
+                    newWords = listOf(
+                        Word("w86_9", "内心", "nèixīn", "Hati / batin", "Benda", "保持内心平静对身体健康很重要。", "Bǎochí nèixīn píngjìng duì shēntǐ jiànkāng hěn zhòngyào.", "Menjaga ketenangan batin sangat penting bagi kesehatan."),
+                        Word("w86_10", "皮肤", "pífū", "Kulit", "Benda", "多喝水和吃水果能让皮肤保持健康。", "Duō hē shuǐ hé chī shuǐguǒ néng ràng pífū bǎochí jiànkāng.", "Banyak minum air dan buah membuat kulit tetap sehat."),
+                        Word("w86_11", "全身", "quánshēn", "Seluruh tubuh", "Benda", "发烧时感觉全身没有力气，很想休息。", "Fāshāo shí gǎnjué quánshēn méiyǒu lìqi, hěn xiǎng xiūxi.", "Saat demam seluruh tubuh terasa lemah dan ingin istirahat."),
+                        Word("w86_12", "身", "shēn", "Tubuh / setelan", "Benda", "晨跑半小时后，我出了一身汗。", "Chénpǎo bàn xiǎoshí hòu, wǒ chūle yì shēn hàn.", "Setelah lari pagi setengah jam, seluruh tubuh berkeringat.")
+                    ),
+                    exercises = bab86Stage3Part1Exercises,
+                    exercisesPart1 = bab86Stage3Part1Exercises,
+                    exercisesPart2 = bab86Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u86_l4",
+                    title = "Pendalaman Nuansa & Struktur Bab 86",
+                    subtitle = "Kosakata 受伤, 体检, 体温, dan 体重",
+                    grammarNote = "Pencegahan cedera & pemeriksaan rutin: 受伤 (shòushāng - terluka), 体检 (tǐjiǎn - pemeriksaan medis), 体温 (tǐwēn - suhu tubuh), 体重 (tǐzhòng - berat badan).",
+                    newWords = listOf(
+                        Word("w86_13", "受伤", "shòushāng", "Terluka / cedera", "Kerja", "运动前做好热身，才不容易受伤。", "Yùndòng qián zuò hǎo rèshēn, cái bù róngyì shòushāng.", "Lakukan pemanasan sebelum olahraga agar tak mudah cedera."),
+                        Word("w86_14", "体检", "tǐjiǎn", "Pemeriksaan medis", "Kerja", "我们公司每年都安排员工定期体检。", "Wǒmen gōngsī měinián dōu ānpái yuángōng dìngqī tǐjiǎn.", "Perusahaan kami rutin mengadakan cek kesehatan karyawan tiap tahun."),
+                        Word("w86_15", "体温", "tǐwēn", "Suhu tubuh", "Benda", "护士刚帮我量了体温，一切正常。", "Hùshi gāng bāng wǒ liáng le tǐwēn, yíqiè zhèngcháng.", "Perawat baru mengukur suhu tubuh saya, semua normal."),
+                        Word("w86_16", "体重", "tǐzhòng", "Berat badan", "Benda", "合理饮食和运动有助于保持健康体重。", "Hélǐ yǐnshí hé yùndòng yǒuzhùyú bǎochí jiànkāng tǐzhòng.", "Pola makan seimbang dan olahraga menjaga berat badan ideal.")
+                    ),
+                    exercises = bab86Stage4Part1Exercises,
+                    exercisesPart1 = bab86Stage4Part1Exercises,
+                    exercisesPart2 = bab86Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u86_l5",
+                    title = "Sintesis & Evaluasi Akhir Bab 86",
+                    subtitle = "Kosakata 痛, 吸, 血, dan 心",
+                    grammarNote = "Sintesis gejala nyeri & organ vital: 痛 (tòng - sakit/perih), 吸 (xī - menghirup), 血 (xiě - darah), 心 (xīn - jantung/hati).",
+                    newWords = listOf(
+                        Word("w86_17", "痛", "tòng", "Sakit / perih", "Sifat", "如果牙齿痛得厉害，请赶紧去看牙医。", "Rúguǒ yáchǐ tòng de lìhai, qǐng gǎnjǐn qù kàn yáyī.", "Jika gigi sakit parah, segera periksa ke dokter gigi."),
+                        Word("w86_18", "吸", "xī", "Menghirup", "Kerja", "早晨在公园吸一口新鲜空气真舒服。", "Zǎochén zài gōngyuán xī yì kǒu xīnxiān kōngqì zhēn shūfu.", "Pagi di taman menghirup udara segar terasa sangat nyaman."),
+                        Word("w86_19", "血", "xiě", "Darah", "Benda", "他的手指不小心划破，流了一点血。", "Tā de shǒuzhǐ bùxiǎoxīn huápò, liú le yìdiǎn xiě.", "Jarinya tak sengaja tergores dan mengeluarkan sedikit darah."),
+                        Word("w86_20", "心", "xīn", "Jantung / hati", "Benda", "规律运动对保护心和血管很有益处。", "Guīlǜ yùndòng duì bǎohù xīn hé xuèguǎn hěn yǒu yìchù.", "Olahraga teratur sangat bermanfaat bagi jantung dan pembuluh darah.")
+                    ),
+                    exercises = bab86Stage5Part1Exercises,
+                    exercisesPart1 = bab86Stage5Part1Exercises,
+                    exercisesPart2 = bab86Stage5Part2Exercises
+                )
+            )
         )
     )
 }
