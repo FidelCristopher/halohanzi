@@ -305,6 +305,105 @@ val hsk4UnitsPart2: List<UnitCourse> by lazy {
                     exercisesPart2 = bab83Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 84: Tata Ruang Kota, Bangunan & Lingkungan Hunian (城市建筑、街区布局与居住)
+        UnitCourse(
+            id = "unit_84",
+            unitNumber = 84,
+            title = "Tata Ruang Kota, Bangunan & Lingkungan Hunian",
+            subtitle = "Arsitektur, apartemen, sewa rumah, fasilitas umum, tata kota, dan kenyamanan lingkungan tempat tinggal",
+            bannerTitle = "Tata Kota & Hunian",
+            emoji = "🏙️",
+            level = "Level 84 (HSK 4)",
+            story = stories.getOrElse(83) { stories.first() },
+            nodes = listOf(
+                PathNode("u84_n1", "Akses Kota & Sewa", Color(0xFF7C3AED), NodeIconType.CAP, isCompleted = false, lessonId = "u84_l1"),
+                PathNode("u84_n2", "Dapur, Jendela & Desa", Color(0xFF7C3AED), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u84_l2"),
+                PathNode("u84_n3", "Sewa Rumah & Pinggiran", Color(0xFF7C3AED), NodeIconType.CAP, isCompleted = false, lessonId = "u84_l3"),
+                PathNode("u84_n4", "Fasilitas & Akses Masuk", Color(0xFF7C3AED), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u84_l4"),
+                PathNode("u84_n5", "Pusat Kota & Halaman", Color(0xFF7C3AED), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u84_l5"),
+                PathNode("u84_n6", "Kuis Cerita Bab 84", Color(0xFF7C3AED), NodeIconType.BOOK, isCompleted = false, lessonId = "u84_l1"),
+                PathNode("u84_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u84_l1"),
+                PathNode("u84_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u84_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u84_l1",
+                    title = "Fondasi Kosakata Inti Bab 84",
+                    subtitle = "Kosakata 便于, 城, 出口, dan 出租",
+                    grammarNote = "Lokasi strategis & penyewaan properti: 便于 (biànyú - memudahkan), 城 (chéng - kota), 出口 (chūkǒu - pintu keluar), 出租 (chūzū - menyewakan). Gunakan 离...很近/很远 dan satuan bangunan 栋/层/套.",
+                    newWords = listOf(
+                        Word("w84_1", "便于", "biànyú", "Memudahkan", "Kerja", "这个小区离地铁很近，便于上班。", "Zhège xiǎoqū lí dìtiě hěn jìn, biànyú shàngbān.", "Komplek ini dekat MRT sehingga memudahkan berangkat kerja."),
+                        Word("w84_2", "城", "chéng", "Kota", "Benda", "楼前有一个大广场，供城里人休息。", "Lóu qián yǒu yígè dà guǎngchǎng, gōng chéng lǐ rén xiūxi.", "Di depan gedung ada alun-alun besar untuk warga kota bersantai."),
+                        Word("w84_3", "出口", "chūkǒu", "Pintu keluar", "Benda", "从地铁出口出来，就能看到这栋大楼。", "Cóng dìtiě chūkǒu chūlái, jiùnéng kàndào zhè dòng dàlóu.", "Keluar dari pintu MRT langsung terlihat gedung ini."),
+                        Word("w84_4", "出租", "chūzū", "Menyewakan", "Kerja", "小区门口贴着一套房子出租的信息。", "Xiǎoqū ménkǒu tiē zhe yí tào fángzi chūzū de xìnxī.", "Di depan komplek tertempel info apartemen disewakan.")
+                    ),
+                    exercises = bab84Stage1Part1Exercises,
+                    exercisesPart1 = bab84Stage1Part1Exercises,
+                    exercisesPart2 = bab84Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u84_l2",
+                    title = "Ekspansi Konteks & Kolokasi Bab 84",
+                    subtitle = "Kosakata 厨房, 窗, 窗户, dan 村",
+                    grammarNote = "Ruang dalam rumah & suasana desa: 厨房 (chúfáng - dapur), 窗 (chuāng - jendela), 窗户 (chuānghu - jendela rumah), 村 (cūn - desa). Perhatikan kalimat eksistensial 存现句 (窗边放着一张书桌).",
+                    newWords = listOf(
+                        Word("w84_5", "厨房", "chúfáng", "Dapur", "Benda", "新家的厨房很宽敞，设备也很齐全。", "Xīnjiā de chúfáng hěn kuānchǎng, shèbèi yě hěn qíquán.", "Dapur rumah baru ini luas dan peralatannya lengkap."),
+                        Word("w84_6", "窗", "chuāng", "Jendela", "Benda", "书房窗边放着一张木头书桌。", "Shūfáng chuāng biān fàng zhe yì zhāng mùtou shūzhuō.", "Di dekat jendela ruang belajar diletakkan meja kayu."),
+                        Word("w84_7", "窗户", "chuānghu", "Jendela rumah", "Benda", "出门之前别忘了把窗户关好。", "Chūmén zhīqián bié wàng le bǎ chuānghu guān hǎo.", "Sebelum keluar jangan lupa menutup jendela rapat."),
+                        Word("w84_8", "村", "cūn", "Desa", "Benda", "这个小村空气清新，环境十分安静。", "Zhège xiǎo cūn kōngqì qīngxīn, huánjìng shífēn ānjìng.", "Desa kecil ini udaranya segar dan lingkungannya tenang.")
+                    ),
+                    exercises = bab84Stage2Part1Exercises,
+                    exercisesPart1 = bab84Stage2Part1Exercises,
+                    exercisesPart2 = bab84Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u84_l3",
+                    title = "Aplikasi Kalimat & Wacana Bab 84",
+                    subtitle = "Kosakata 大量, 房东, 房租, dan 郊区",
+                    grammarNote = "Sewa-menyewa & hunian pinggiran: 大量 (dàliàng - jumlah besar), 房东 (fángdōng - pemilik rumah), 房租 (fángzū - uang sewa), 郊区 (jiāoqū - pinggiran kota).",
+                    newWords = listOf(
+                        Word("w84_9", "大量", "dàliàng", "Jumlah besar", "Sifat", "这座城市在路边种了大量树木。", "Zhèzuò chéngshì zài lùbiān zhòng le dàliàng shùmù.", "Kota ini menanam pepohonan dalam jumlah besar di tepi jalan."),
+                        Word("w84_10", "房东", "fángdōng", "Pemilik rumah", "Benda", "我们的房东非常热情，经常帮助我们。", "Wǒmen de fángdōng fēicháng rèqíng, jīngcháng bāngzhù wǒmen.", "Pemilik rumah kami sangat ramah dan sering membantu."),
+                        Word("w84_11", "房租", "fángzū", "Uang sewa rumah", "Benda", "每个月初我都按时交房租。", "Měigè yuèchū wǒ dōu ànshí jiāo fángzū.", "Setiap awal bulan saya membayar uang sewa tepat waktu."),
+                        Word("w84_12", "郊区", "jiāoqū", "Pinggiran kota", "Benda", "郊区空气很好，房租也比市中心便宜。", "Jiāoqū kōngqì hěn hǎo, fángzū yě bǐ shìzhōngxīn piányi.", "Udara di pinggiran kota bagus dan sewanya lebih murah.")
+                    ),
+                    exercises = bab84Stage3Part1Exercises,
+                    exercisesPart1 = bab84Stage3Part1Exercises,
+                    exercisesPart2 = bab84Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u84_l4",
+                    title = "Pendalaman Nuansa & Struktur Bab 84",
+                    subtitle = "Kosakata 普遍, 入, 入口, dan 上门",
+                    grammarNote = "Fasilitas umum & layanan rumah: 普遍 (pǔbiàn - umum/meluas), 入 (rù - masuk), 入口 (rùkǒu - pintu masuk), 上门 (shàngmén - datang ke rumah).",
+                    newWords = listOf(
+                        Word("w84_13", "普遍", "pǔbiàn", "Umum / meluas", "Sifat", "大城市里，高层公寓已经非常普遍。", "Dà chéngshì lǐ, gāocéng gōngyù yǐjīng fēicháng pǔbiàn.", "Di kota besar, apartemen bertingkat sudah sangat umum."),
+                        Word("w84_14", "入", "rù", "Masuk", "Kerja", "外来访客入小区时需要登记信息。", "Wàilái fǎngkè rù xiǎoqū shí xūyào dēngjì xìnxī.", "Tamu yang masuk komplek wajib mendaftar data diri."),
+                        Word("w84_15", "入口", "rùkǒu", "Pintu masuk", "Benda", "公园入口处立着一块地图牌。", "Gōngyuán rùkǒu chù lì zhe yí kuài dìtú pái.", "Di pintu masuk taman berdiri papan peta."),
+                        Word("w84_16", "上门", "shàngmén", "Datang ke rumah", "Kerja", "洗衣机坏了，师傅可以上门维修。", "Xǐyījī huài le, shīfu kěyǐ shàngmén wéixiū.", "Mesin cuci rusak, teknisi bisa datang ke rumah memperbaiki.")
+                    ),
+                    exercises = bab84Stage4Part1Exercises,
+                    exercisesPart1 = bab84Stage4Part1Exercises,
+                    exercisesPart2 = bab84Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u84_l5",
+                    title = "Sintesis & Evaluasi Akhir Bab 84",
+                    subtitle = "Kosakata 市区, 随便, 院子, dan 租",
+                    grammarNote = "Sintesis lingkungan hunian & tata kota: 市区 (shìqū - pusat kota), 随便 (suíbiàn - santai/sesuka hati), 院子 (yuànzi - halaman rumah), 租 (zū - menyewa).",
+                    newWords = listOf(
+                        Word("w84_17", "市区", "shìqū", "Pusat kota", "Benda", "市区里有很多高楼和现代商场。", "Shìqū lǐ yǒu hěnduō gāolóu hé xiàndài shāngchǎng.", "Di pusat kota banyak gedung tinggi dan mal modern."),
+                        Word("w84_18", "随便", "suíbiàn", "Santai / terserah", "Sifat", "到我家来请随便坐，别客气。", "Dào wǒ jiā lái qǐng suíbiàn zuò, bié kèqi.", "Datang ke rumah saya silakan duduk santai, jangan sungkan."),
+                        Word("w84_19", "院子", "yuànzi", "Halaman rumah", "Benda", "奶奶家的院子里种着很多花草。", "Nǎinai jiā de yuànzi lǐ zhòng zhe hěnduō huācǎo.", "Di halaman rumah nenek tertanam banyak bunga dan tanaman."),
+                        Word("w84_20", "租", "zū", "Menyewa", "Kerja", "大学毕业后，我在公司附近租了一间房。", "Dàxué bìyè hòu, wǒ zài gōngsī fùjìn zū le yì jiān fáng.", "Setelah lulus kuliah, saya menyewa satu kamar dekat kantor.")
+                    ),
+                    exercises = bab84Stage5Part1Exercises,
+                    exercisesPart1 = bab84Stage5Part1Exercises,
+                    exercisesPart2 = bab84Stage5Part2Exercises
+                )
+            )
         )
     )
 }
