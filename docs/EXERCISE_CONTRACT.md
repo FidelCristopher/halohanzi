@@ -194,5 +194,24 @@ Imports: `import com.example.chineselearning.data.model.*` and `import com.examp
 - **Rule 6 (Automated QA Audit & Production Verification)**:
   - Dalam setiap audit tahap rilis, QA wajib memverifikasi tampilan kartu pilihan gambar langsung di emulator Android untuk memastikan seluruh opsi tampil hidup, ceria, memiliki kepribadian, tidak *plain*, dan tidak terpotong.
 
+---
+
+## 15. MANDAT KODE ORISINAL & BERSIH (ZERO COMPETITOR / REFERENCE NAMING MANDATE)
+**CRITICAL**: Seluruh source code, komentar, nama function, nama class, nama file, maupun dokumentasi kode **WAJIB 100% bersih dan orisinal**:
+- **Rule 1 (Zero Competitor/Reference Identifiers)**: **DILARANG KERAS** menambahkan komentar, nama function, nama composable, nama variabel, atau nama file yang mengandung kata terkait aplikasi referensi/kompetitor (seperti `HelloChinese`, `ChineseLearning`, `Duolingo`, `soal-kelima.jpeg`, dll.).
+  - *Pengecualian teknis*: `package com.example.chineselearning` yang sudah menjadi Android applicationId/package root proyek tidak boleh diubah agar tidak mematahkan build/instalasi.
+- **Rule 2 (Clean Self-Developed Naming)**: Semua komponen baru, fungsi animasi, dan komentar arsitektur wajib memakai penamaan produk sendiri (`HaloHanzi` atau istilah domain murni seperti `StageTransition`, `ExerciseProgressBar`, `AnswerFeedbackBanner`).
+- **Rule 3 (Audit Enforcement)**: Setiap commit dari `dev1`, `dev2`, dan `designer` wajib diaudit QA agar bebas dari komentar/nama function yang menyebut aplikasi referensi.
+
+---
+
+## 16. MANDAT PRESISI HANZI-PINYIN CHIP & PROMPT ALIGNMENT (ZERO TRUNCATION & EXACT CENTERING)
+**CRITICAL**: Seluruh tampilan pasangan Hanzi dan Pinyin pada `SentenceBuilderExercise`, `LessonExerciseScreen`, dan komponen latihan lainnya:
+- **Rule 1 (Zero Chip Truncation — FlowRow / Dynamic Width)**: Chip `wordChips` (termasuk kata 2, 3, atau 4 karakter Hanzi maupun tanda baca) **DILARANG KERAS** terpotong secara horizontal atau terlipat vertikal ke baris tersembunyi (seperti kasus `好吃。` terpotong menjadi `好` dengan pinyin `hǎochī.`). Wajib menggunakan layout adaptif (`FlowRow` / `wrapContentWidth` + `widthIn(min = ...)` + auto-scaling font + `softWrap = false` dengan lebar cukup) agar 100% karakter Hanzi dan Pinyin selalu tampil utuh!
+- **Rule 2 (Clean Chip Punctuation)**: Chip kata pada `SENTENCE_BUILDER` sebaiknya bersih dari tanda baca berlebih yang tidak konsisten, atau jika memakai tanda baca wajib tampil utuh dan serasi antara Hanzi dan Pinyin.
+- **Rule 3 (Exact Centered Pinyin-Hanzi Alignment)**: Pada prompt `PICTURE_CHOICE` (misal `āyí` di atas `阿姨`) dan seluruh kartu soal/opsi, kontainer `Column` Pinyin + Hanzi **WAJIB** menggunakan `horizontalAlignment = Alignment.CenterHorizontally` dan `textAlign = TextAlign.Center` sehingga Pinyin selalu presisi tepat di tengah atas karakter Hanzi, tidak pernah rata kiri atau bergeser.
+- **Rule 4 (Automated Regression Test)**: Wajib ada unit test di `ExampleUnitTest.kt` yang memverifikasi kesesuaian pasangan Hanzi-Pinyin pada `wordChips` dan `options` di seluruh bab agar tidak pernah lolos lagi.
+
+
 
 
