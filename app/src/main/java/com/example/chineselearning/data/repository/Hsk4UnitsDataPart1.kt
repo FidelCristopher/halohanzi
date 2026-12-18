@@ -704,6 +704,105 @@ val hsk4UnitsPart1: List<UnitCourse> by lazy {
                     exercisesPart2 = bab62Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 63: Membaca, Menulis & Literasi Bahasa (阅读写作、文字表达与语言)
+        UnitCourse(
+            id = "unit_63",
+            unitNumber = 63,
+            title = "Membaca, Menulis & Literasi",
+            subtitle = "Kosakata literasi, penerjemahan, buku harian, struktur artikel, tata bahasa, dan kepenulisan",
+            bannerTitle = "Membaca, Menulis & Literasi",
+            emoji = "✍️",
+            level = "Level 63 (HSK 4)",
+            story = stories.getOrElse(62) { stories.first() },
+            nodes = listOf(
+                PathNode("u63_n1", "Frasa, Terjemah & Surat", Color(0xFFAB47BC), NodeIconType.CAP, isCompleted = false, lessonId = "u63_l1"),
+                PathNode("u63_n2", "Lisan, Satuan, Isi & Diari", Color(0xFFAB47BC), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u63_l2"),
+                PathNode("u63_n3", "Tanggal, Hari, Isi & Web", Color(0xFFAB47BC), NodeIconType.CAP, isCompleted = false, lessonId = "u63_l3"),
+                PathNode("u63_n4", "Artikel, Aksara & Baca", Color(0xFFAB47BC), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u63_l4"),
+                PathNode("u63_n5", "Penulis, Esai & Pengarang", Color(0xFFAB47BC), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u63_l5"),
+                PathNode("u63_n6", "Kuis Cerita Bab 63", Color(0xFFAB47BC), NodeIconType.BOOK, isCompleted = false, lessonId = "u63_l1"),
+                PathNode("u63_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u63_l1"),
+                PathNode("u63_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u63_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u63_l1",
+                    title = "Fondasi Kosakata Inti Bab 63",
+                    subtitle = "Kosakata 词语, 翻译, 父母, dan 回信",
+                    grammarNote = "Literasi dasar & korespondensi: 词语 (cíyǔ - kata/frasa), 翻译 (fānyì - menerjemahkan: 翻译成...), 父母 (fùmǔ - orang tua), 回信 (huíxìn - membalas surat / surat balasan).",
+                    newWords = listOf(
+                        Word("w63_1", "词语", "cíyǔ", "Kata / frasa", "Bahasa", "老师在课堂上解释几个新词语。", "Lǎoshī zài kètáng shang jiěshì jǐge xīn cíyǔ.", "Guru menjelaskan beberapa kata baru di kelas."),
+                        Word("w63_2", "翻译", "fānyì", "Menerjemahkan / terjemahan", "Bahasa", "她把这本小说翻译成了中文。", "Tā bǎ zhèběn xiǎoshuō fānyì chéng le Zhōngwén.", "Dia menerjemahkan novel ini ke bahasa Mandarin."),
+                        Word("w63_3", "父母", "fùmǔ", "Orang tua", "Keluarga", "每个周末我都给父母打电话。", "Měige zhōumò wǒ dōu gěi fùmǔ dǎdiànhuà.", "Setiap akhir pekan saya menelepon orang tua."),
+                        Word("w63_4", "回信", "huíxìn", "Membalas surat / balasan", "Komunikasi", "我非常期待收到父母的回信。", "Wǒ fēicháng qīdài shōudào fùmǔ de huíxìn.", "Saya sangat menantikan surat balasan dari orang tua.")
+                    ),
+                    exercises = bab63Stage1Part1Exercises,
+                    exercisesPart1 = bab63Stage1Part1Exercises,
+                    exercisesPart2 = bab63Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u63_l2",
+                    title = "Ekspansi Konteks & Kolokasi Bab 63",
+                    subtitle = "Kosakata 口语, 两, 内容, dan 日记",
+                    grammarNote = "Keterampilan lisan & tulisan harian: 口语 (kǒuyǔ - bahasa lisan), 两 (liǎng - satuan 50 gram / tael), 内容 (nèiróng - isi/substansi), 日记 (rìjì - buku harian).",
+                    newWords = listOf(
+                        Word("w63_5", "口语", "kǒuyǔ", "Bahasa lisan", "Bahasa", "经常聊天能提高汉语口语。", "Jīngcháng liáotiān néng tígāo Hànyǔ kǒuyǔ.", "Sering mengobrol dapat meningkatkan bahasa lisan Mandarin."),
+                        Word("w63_6", "两", "liǎng", "Satuan 50 gram (tael)", "Satuan", "爸爸买了三两清香的绿茶。", "Bàba mǎi le sān liǎng qīngxiāng de lǜchá.", "Ayah membeli tiga tael teh hijau wangi."),
+                        Word("w63_7", "内容", "nèiróng", "Isi / substansi", "Literasi", "这本故事书的内容既有趣又实用。", "Zhèběn gùshishū de nèiróng jì yǒuqù yòu shíyòng.", "Isi buku cerita ini menarik sekaligus bermanfaat."),
+                        Word("w63_8", "日记", "rìjì", "Buku harian", "Literasi", "每天睡前我坚持用中文写日记。", "Měitiān shuìqián wǒ jiānchí yòng Zhōngwén xiě rìjì.", "Setiap malam saya rutin menulis buku harian berbahasa Mandarin.")
+                    ),
+                    exercises = bab63Stage2Part1Exercises,
+                    exercisesPart1 = bab63Stage2Part1Exercises,
+                    exercisesPart2 = bab63Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u63_l3",
+                    title = "Aplikasi Kalimat & Wacana Bab 63",
+                    subtitle = "Kosakata 日期, 日子, 填写, dan 网页",
+                    grammarNote = "Penanggalan & literasi digital: 日期 (rìqī - tanggal), 日子 (rìzi - hari/kehidupan/masa), 填写 (tiánxiě - mengisi formulir), 网页 (wǎngyè - halaman web).",
+                    newWords = listOf(
+                        Word("w63_9", "日期", "rìqī", "Tanggal", "Waktu", "考试的日期已经定在下周六了。", "Kǎoshì de rìqī yǐjīng dìng zài xià zhōuliù le.", "Tanggal ujian sudah ditetapkan Sabtu depan."),
+                        Word("w63_10", "日子", "rìzi", "Hari / kehidupan", "Waktu", "跟同学们一起学习的日子十分难忘。", "Gēn tóngxuémen yìqǐ xuéxí de rìzi shífēn nánwàng.", "Hari-hari belajar bersama teman sekelas sangat berkesan."),
+                        Word("w63_11", "填写", "tiánxiě", "Mengisi formulir", "Administrasi", "请认真填写姓名和联系电话。", "Qǐng rènzhēn tiánxiě xìngmíng hé liánxì diànhuà.", "Harap isi nama lengkap dan nomor telepon dengan cermat."),
+                        Word("w63_12", "网页", "wǎngyè", "Halaman web", "Digital", "她打开大学网页查找报名资料。", "Tā dǎkāi dàxué wǎngyè cházhǎo bàomíng zīliào.", "Dia membuka halaman web universitas mencari info pendaftaran.")
+                    ),
+                    exercises = bab63Stage3Part1Exercises,
+                    exercisesPart1 = bab63Stage3Part1Exercises,
+                    exercisesPart2 = bab63Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u63_l4",
+                    title = "Pendalaman Nuansa & Struktur Bab 63",
+                    subtitle = "Kosakata 文章, 文字, 语法, dan 阅读",
+                    grammarNote = "Struktur wacana & membaca: 文章 (wénzhāng - artikel/esai, satuan 篇), 文字 (wénzì - aksara/tulisan), 语法 (yǔfǎ - tata bahasa), 阅读 (yuèdú - membaca).",
+                    newWords = listOf(
+                        Word("w63_13", "文章", "wénzhāng", "Artikel / esai", "Literasi", "这篇文章结构清楚观点明确。", "Zhèpiān wénzhāng jiégòu qīngchu guāndiǎn míngquè.", "Artikel ini strukturnya jelas dan gagasannya tegas."),
+                        Word("w63_14", "文字", "wénzì", "Aksara / tulisan", "Bahasa", "汉字是世界上最古老的文字之一。", "Hànzì shì shìjièshang zuì gǔlǎo de wénzì zhīyī.", "Aksara Tionghoa adalah salah satu tulisan tertua di dunia."),
+                        Word("w63_15", "语法", "yǔfǎ", "Tata bahasa", "Bahasa", "学好语法有助于写出准确的句子。", "Xuéhǎo yǔfǎ yǒuzhùyú xiěchū zhǔnquè de jùzi.", "Menguasai tata bahasa membantu menulis kalimat tepat."),
+                        Word("w63_16", "阅读", "yuèdú", "Membaca", "Literasi", "养成每天阅读的好习惯能开阔眼界。", "Yǎngchéng měitiān yuèdú de hǎo xíguàn néng kāikuò yǎnjiè.", "Membiasakan membaca setiap hari dapat memperluas wawasan.")
+                    ),
+                    exercises = bab63Stage4Part1Exercises,
+                    exercisesPart1 = bab63Stage4Part1Exercises,
+                    exercisesPart2 = bab63Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u63_l5",
+                    title = "Sintesis & Evaluasi Akhir Bab 63",
+                    subtitle = "Kosakata 者, 作家, 作文, dan 作者",
+                    grammarNote = "Akhiran pelaku & dunia kepenulisan: 者 (zhě - pelaku/orang yang: 读者/志愿者), 作家 (zuòjiā - sastrawan/penulis), 作文 (zuòwén - karangan/menulis esai), 作者 (zuòzhě - pengarang).",
+                    newWords = listOf(
+                        Word("w63_17", "者", "zhě", "Pelaku / orang yang", "Partikel", "许多读者都非常喜欢这本新书。", "Xǔduō dúzhě dōu fēicháng xǐhuan zhèběn xīnshū.", "Banyak pembaca sangat menyukai buku baru ini."),
+                        Word("w63_18", "作家", "zuòjiā", "Sastrawan / penulis", "Profesi", "那位著名作家出版了一部新小说。", "Nàwèi zhùmíng zuòjiā chūbǎn le yíbù xīn xiǎoshuō.", "Sastrawan ternama itu menerbitkan novel baru."),
+                        Word("w63_19", "作文", "zuòwén", "Karangan / esai", "Akademik", "她写的中文作文得到了老师表扬。", "Tā xiě de Zhōngwén zuòwén dédào le lǎoshī biǎoyáng.", "Karangan Mandarinnya mendapat pujian dari guru."),
+                        Word("w63_20", "作者", "zuòzhě", "Pengarang / penulis", "Literasi", "这篇文章的作者表达了深刻的看法。", "Zhèpiān wénzhāng de zuòzhě biǎodá le shēnkè de kànfǎ.", "Pengarang artikel ini menyampaikan pandangan mendalam.")
+                    ),
+                    exercises = bab63Stage5Part1Exercises,
+                    exercisesPart1 = bab63Stage5Part1Exercises,
+                    exercisesPart2 = bab63Stage5Part2Exercises
+                )
+            )
         )
     )
 }
