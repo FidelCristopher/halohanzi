@@ -21,7 +21,7 @@ val bab16Stage4Part1Exercises = listOf(
             PictureOption("u16_s4_p1_opt1", "ini semua", "", R.drawable.ic_pos_this_one, true),
             PictureOption("u16_s4_p1_opt2", "itu semua", "", R.drawable.ic_pos_that_one, false),
             PictureOption("u16_s4_p1_opt3", "buku", "", R.drawable.art_edu_book_chinese, false),
-            PictureOption("u16_s4_p1_opt4", "uang", "", R.drawable.ic_yuan_currency, false)
+            PictureOption("u16_s4_p1_opt4", "uang", "", R.drawable.art_yuan_currency, false)
         )
     ),
 
@@ -111,7 +111,7 @@ val bab16Stage4Part1Exercises = listOf(
             PictureOption("u16_s4_p1_opt7_1", "itu semua", "", R.drawable.ic_pos_that_one, true),
             PictureOption("u16_s4_p1_opt7_2", "ini semua", "", R.drawable.ic_pos_this_one, false),
             PictureOption("u16_s4_p1_opt7_3", "buku", "", R.drawable.art_edu_book_chinese, false),
-            PictureOption("u16_s4_p1_opt7_4", "uang", "", R.drawable.ic_yuan_currency, false)
+            PictureOption("u16_s4_p1_opt7_4", "uang", "", R.drawable.art_yuan_currency, false)
         )
     ),
 

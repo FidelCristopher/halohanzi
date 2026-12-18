@@ -170,7 +170,7 @@ val bab39Stage4Part2Exercises = listOf(
         audioToSpeak = "世界",
         pictureOptions = listOf(
             PictureOption("u39_s4_p2_opt1", "dunia", "", R.drawable.ic_tour_travel, true),
-            PictureOption("u39_s4_p2_opt2", "hotel", "", R.drawable.ic_tour_hotel, false),
+            PictureOption("u39_s4_p2_opt2", "hotel", "", R.drawable.art_tour_hotel, false),
             PictureOption("u39_s4_p2_opt3", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u39_s4_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )

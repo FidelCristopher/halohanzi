@@ -111,7 +111,7 @@ val bab11Stage5Part1Exercises = listOf(
             PictureOption("u11_s5_p1_opt7_1", "karakter Hanzi", "", R.drawable.ic_edu_hanzi_char, true),
             PictureOption("u11_s5_p1_opt7_2", "angka", "", R.drawable.ic_num_10, false),
             PictureOption("u11_s5_p1_opt7_3", "buku", "", R.drawable.art_edu_book_chinese, false),
-            PictureOption("u11_s5_p1_opt7_4", "uang", "", R.drawable.ic_yuan_currency, false)
+            PictureOption("u11_s5_p1_opt7_4", "uang", "", R.drawable.art_yuan_currency, false)
         )
     ),
 

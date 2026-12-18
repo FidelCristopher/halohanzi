@@ -18,7 +18,7 @@ val bab23Stage3Part1Exercises = listOf(
         correctAnswer = "hotel / penginapan",
         audioToSpeak = "酒店",
         pictureOptions = listOf(
-            PictureOption("u23_s3_p1_opt1", "hotel", "", R.drawable.ic_tour_hotel, true),
+            PictureOption("u23_s3_p1_opt1", "hotel", "", R.drawable.art_tour_hotel, true),
             PictureOption("u23_s3_p1_opt2", "bandara", "", R.drawable.ic_tour_airport, false),
             PictureOption("u23_s3_p1_opt3", "wisata", "", R.drawable.ic_tour_travel, false),
             PictureOption("u23_s3_p1_opt4", "tiket", "", R.drawable.art_tour_flight_ticket, false)
@@ -108,7 +108,7 @@ val bab23Stage3Part1Exercises = listOf(
         correctAnswer = "penginapan",
         audioToSpeak = "酒店",
         pictureOptions = listOf(
-            PictureOption("u23_s3_p1_opt7_1", "hotel", "", R.drawable.ic_tour_hotel, true),
+            PictureOption("u23_s3_p1_opt7_1", "hotel", "", R.drawable.art_tour_hotel, true),
             PictureOption("u23_s3_p1_opt7_2", "bandara", "", R.drawable.ic_tour_airport, false),
             PictureOption("u23_s3_p1_opt7_3", "wisata", "", R.drawable.ic_tour_travel, false),
             PictureOption("u23_s3_p1_opt7_4", "paspor", "", R.drawable.ic_tour_passport_abroad, false)
@@ -170,7 +170,7 @@ val bab23Stage3Part2Exercises = listOf(
         audioToSpeak = "过年",
         pictureOptions = listOf(
             PictureOption("u23_s3_p2_opt1", "merayakan Imlek", "", R.drawable.ic_tour_travel, true),
-            PictureOption("u23_s3_p2_opt2", "hotel", "", R.drawable.ic_tour_hotel, false),
+            PictureOption("u23_s3_p2_opt2", "hotel", "", R.drawable.art_tour_hotel, false),
             PictureOption("u23_s3_p2_opt3", "bandara", "", R.drawable.ic_tour_airport, false),
             PictureOption("u23_s3_p2_opt4", "tiket", "", R.drawable.art_tour_flight_ticket, false)
         )
@@ -261,7 +261,7 @@ val bab23Stage3Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u23_s3_p2_opt7_1", "melewati hari", "", R.drawable.ic_tour_travel, true),
             PictureOption("u23_s3_p2_opt7_2", "tiket", "", R.drawable.art_tour_flight_ticket, false),
-            PictureOption("u23_s3_p2_opt7_3", "hotel", "", R.drawable.ic_tour_hotel, false),
+            PictureOption("u23_s3_p2_opt7_3", "hotel", "", R.drawable.art_tour_hotel, false),
             PictureOption("u23_s3_p2_opt7_4", "bandara", "", R.drawable.ic_tour_airport, false)
         )
     ),

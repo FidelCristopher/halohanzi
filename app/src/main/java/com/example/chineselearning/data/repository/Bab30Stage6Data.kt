@@ -21,7 +21,7 @@ val bab30Stage6Part1Exercises = listOf(
             PictureOption("u30_s6_p1_opt1", "10.000", "", R.drawable.ic_fin_ten_thousand, true),
             PictureOption("u30_s6_p1_opt2", "mall", "", R.drawable.ic_shop_mall_plaza, false),
             PictureOption("u30_s6_p1_opt3", "trofi", "", R.drawable.ic_eval_mastery_trophy, false),
-            PictureOption("u30_s6_p1_opt4", "pekan", "", R.drawable.ic_cal_week_cycle, false)
+            PictureOption("u30_s6_p1_opt4", "pekan", "", R.drawable.art_cal_week_cycle, false)
         )
     ),
 
@@ -172,7 +172,7 @@ val bab30Stage6Part2Exercises = listOf(
             PictureOption("u30_s6_p2_opt1", "tuntas", "", R.drawable.ic_eval_mastery_trophy, true),
             PictureOption("u30_s6_p2_opt2", "mall", "", R.drawable.ic_shop_mall_plaza, false),
             PictureOption("u30_s6_p2_opt3", "10.000", "", R.drawable.ic_fin_ten_thousand, false),
-            PictureOption("u30_s6_p2_opt4", "pekan", "", R.drawable.ic_cal_week_cycle, false)
+            PictureOption("u30_s6_p2_opt4", "pekan", "", R.drawable.art_cal_week_cycle, false)
         )
     ),
 
@@ -260,7 +260,7 @@ val bab30Stage6Part2Exercises = listOf(
         audioToSpeak = "成功",
         pictureOptions = listOf(
             PictureOption("u30_s6_p2_opt7_1", "sukses", "", R.drawable.ic_eval_mastery_trophy, true),
-            PictureOption("u30_s6_p2_opt7_2", "pekan", "", R.drawable.ic_cal_week_cycle, false),
+            PictureOption("u30_s6_p2_opt7_2", "pekan", "", R.drawable.art_cal_week_cycle, false),
             PictureOption("u30_s6_p2_opt7_3", "mall", "", R.drawable.ic_shop_mall_plaza, false),
             PictureOption("u30_s6_p2_opt7_4", "10.000", "", R.drawable.ic_fin_ten_thousand, false)
         )

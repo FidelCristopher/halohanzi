@@ -19,7 +19,7 @@ val bab39Stage5Part1Exercises = listOf(
         audioToSpeak = "假期",
         pictureOptions = listOf(
             PictureOption("u39_s5_p1_opt1", "masa liburan", "", R.drawable.ic_tour_travel, true),
-            PictureOption("u39_s5_p1_opt2", "hotel", "", R.drawable.ic_tour_hotel, false),
+            PictureOption("u39_s5_p1_opt2", "hotel", "", R.drawable.art_tour_hotel, false),
             PictureOption("u39_s5_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u39_s5_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )

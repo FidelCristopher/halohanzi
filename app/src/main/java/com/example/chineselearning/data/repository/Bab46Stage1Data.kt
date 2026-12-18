@@ -170,7 +170,7 @@ val bab46Stage1Part2Exercises = listOf(
         audioToSpeak = "运动员",
         pictureOptions = listOf(
             PictureOption("u46_s1_p2_opt1", "atlet", "", R.drawable.art_sport_running, true),
-            PictureOption("u46_s1_p2_opt2", "lapangan", "", R.drawable.ic_sport_soccer, false),
+            PictureOption("u46_s1_p2_opt2", "lapangan", "", R.drawable.art_sport_soccer, false),
             PictureOption("u46_s1_p2_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u46_s1_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
@@ -259,7 +259,7 @@ val bab46Stage1Part2Exercises = listOf(
         correctAnswer = "lapangan bola",
         audioToSpeak = "球场",
         pictureOptions = listOf(
-            PictureOption("u46_s1_p2_opt7_1", "lapangan bola", "", R.drawable.ic_sport_soccer, true),
+            PictureOption("u46_s1_p2_opt7_1", "lapangan bola", "", R.drawable.art_sport_soccer, true),
             PictureOption("u46_s1_p2_opt7_2", "atlet", "", R.drawable.art_sport_running, false),
             PictureOption("u46_s1_p2_opt3", "anak", "", R.drawable.art_child_girl, false),
             PictureOption("u46_s1_p2_opt4", "kakek", "", R.drawable.art_fam_grandfather, false)

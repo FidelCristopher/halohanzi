@@ -169,7 +169,7 @@ val bab8Stage2Part2Exercises = listOf(
         correctAnswer = "yuan (uang lisan)",
         audioToSpeak = "块",
         pictureOptions = listOf(
-            PictureOption("u8_s2_p2_opt1", "yuan (lisan)", "", R.drawable.ic_yuan_currency, true),
+            PictureOption("u8_s2_p2_opt1", "yuan (lisan)", "", R.drawable.art_yuan_currency, true),
             PictureOption("u8_s2_p2_opt2", "jam", "", R.drawable.art_time_clock, false),
             PictureOption("u8_s2_p2_opt3", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u8_s2_p2_opt4", "orang", "", R.drawable.ic_person_single, false)
@@ -261,7 +261,7 @@ val bab8Stage2Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u8_s2_p2_opt7_1", "yuan (resmi)", "", R.drawable.ic_two_yuan, true),
             PictureOption("u8_s2_p2_opt7_2", "dolar", "", R.drawable.ic_money_pouch, false),
-            PictureOption("u8_s2_p2_opt7_3", "emas", "", R.drawable.ic_yuan_currency, false),
+            PictureOption("u8_s2_p2_opt7_3", "emas", "", R.drawable.art_yuan_currency, false),
             PictureOption("u8_s2_p2_opt7_4", "jam", "", R.drawable.art_time_clock, false)
         )
     ),

@@ -17,7 +17,7 @@ val bab55Stage3Part1Exercises = listOf(
         correctAnswer = "selalu",
         audioToSpeak = "总是",
         pictureOptions = listOf(
-            PictureOption("u55_s3_p1_opt1_1", "selalu", "", R.drawable.ic_cal_week_cycle, true),
+            PictureOption("u55_s3_p1_opt1_1", "selalu", "", R.drawable.art_cal_week_cycle, true),
             PictureOption("u55_s3_p1_opt1_2", "pasangan", "", R.drawable.art_rel_couple, false),
             PictureOption("u55_s3_p1_opt1_3", "anak laki-laki", "", R.drawable.art_child_boy, false),
             PictureOption("u55_s3_p1_opt1_4", "dingin", "", R.drawable.art_weather_cold, false)

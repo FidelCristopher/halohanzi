@@ -170,7 +170,7 @@ val bab35Stage4Part2Exercises = listOf(
         audioToSpeak = "放",
         pictureOptions = listOf(
             PictureOption("u35_s4_p2_opt1", "menaruh", "", R.drawable.ic_fam_table, true),
-            PictureOption("u35_s4_p2_opt2", "kamar", "", R.drawable.ic_fam_room, false),
+            PictureOption("u35_s4_p2_opt2", "kamar", "", R.drawable.art_fam_room, false),
             PictureOption("u35_s4_p2_opt3", "anak", "", R.drawable.art_child_girl, false),
             PictureOption("u35_s4_p2_opt4", "guru", "", R.drawable.art_person_guru, false)
         )

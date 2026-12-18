@@ -172,7 +172,7 @@ val bab11Stage6Part2Exercises = listOf(
             PictureOption("u11_s6_p2_opt1", "menulis Hanzi", "", R.drawable.ic_edu_hanzi_char, true),
             PictureOption("u11_s6_p2_opt2", "membaca buku", "", R.drawable.ic_action_reading, false),
             PictureOption("u11_s6_p2_opt3", "sekolah", "", R.drawable.art_edu_school, false),
-            PictureOption("u11_s6_p2_opt4", "uang", "", R.drawable.ic_yuan_currency, false)
+            PictureOption("u11_s6_p2_opt4", "uang", "", R.drawable.art_yuan_currency, false)
         )
     ),
 

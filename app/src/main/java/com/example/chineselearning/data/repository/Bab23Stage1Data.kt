@@ -21,7 +21,7 @@ val bab23Stage1Part1Exercises = listOf(
             PictureOption("u23_s1_p1_opt1", "berwisata", "", R.drawable.ic_tour_travel, true),
             PictureOption("u23_s1_p1_opt2", "luar negeri", "", R.drawable.ic_tour_passport_abroad, false),
             PictureOption("u23_s1_p1_opt3", "bandara", "", R.drawable.ic_tour_airport, false),
-            PictureOption("u23_s1_p1_opt4", "hotel", "", R.drawable.ic_tour_hotel, false)
+            PictureOption("u23_s1_p1_opt4", "hotel", "", R.drawable.art_tour_hotel, false)
         )
     ),
 
@@ -111,7 +111,7 @@ val bab23Stage1Part1Exercises = listOf(
             PictureOption("u23_s1_p1_opt7_1", "luar negeri", "", R.drawable.ic_tour_passport_abroad, true),
             PictureOption("u23_s1_p1_opt7_2", "berwisata", "", R.drawable.ic_tour_travel, false),
             PictureOption("u23_s1_p1_opt7_3", "tiket pesawat", "", R.drawable.art_tour_flight_ticket, false),
-            PictureOption("u23_s1_p1_opt7_4", "hotel", "", R.drawable.ic_tour_hotel, false)
+            PictureOption("u23_s1_p1_opt7_4", "hotel", "", R.drawable.art_tour_hotel, false)
         )
     ),
 
@@ -170,7 +170,7 @@ val bab23Stage1Part2Exercises = listOf(
         audioToSpeak = "出国",
         pictureOptions = listOf(
             PictureOption("u23_s1_p2_opt1", "pergi ke luar negeri", "", R.drawable.ic_tour_passport_abroad, true),
-            PictureOption("u23_s1_p2_opt2", "hotel", "", R.drawable.ic_tour_hotel, false),
+            PictureOption("u23_s1_p2_opt2", "hotel", "", R.drawable.art_tour_hotel, false),
             PictureOption("u23_s1_p2_opt3", "pesawat terbang", "", R.drawable.ic_tour_airplane_fly, false),
             PictureOption("u23_s1_p2_opt4", "bandara", "", R.drawable.ic_tour_airport, false)
         )
@@ -261,7 +261,7 @@ val bab23Stage1Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u23_s1_p2_opt7_1", "berwisata", "", R.drawable.ic_tour_travel, true),
             PictureOption("u23_s1_p2_opt7_2", "tiket pesawat", "", R.drawable.art_tour_flight_ticket, false),
-            PictureOption("u23_s1_p2_opt7_3", "hotel", "", R.drawable.ic_tour_hotel, false),
+            PictureOption("u23_s1_p2_opt7_3", "hotel", "", R.drawable.art_tour_hotel, false),
             PictureOption("u23_s1_p2_opt7_4", "bandara", "", R.drawable.ic_tour_airport, false)
         )
     ),

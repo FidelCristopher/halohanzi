@@ -20,7 +20,7 @@ val bab30Stage5Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u30_s5_p1_opt1", "selesai", "", R.drawable.ic_eval_mastery_trophy, true),
             PictureOption("u30_s5_p1_opt2", "mall", "", R.drawable.ic_shop_mall_plaza, false),
-            PictureOption("u30_s5_p1_opt3", "pekan", "", R.drawable.ic_cal_week_cycle, false),
+            PictureOption("u30_s5_p1_opt3", "pekan", "", R.drawable.art_cal_week_cycle, false),
             PictureOption("u30_s5_p1_opt4", "cerah", "", R.drawable.ic_weather_sunny_clear, false)
         )
     ),
@@ -110,7 +110,7 @@ val bab30Stage5Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u30_s5_p1_opt7_1", "bersama", "", R.drawable.ic_eval_mastery_trophy, true),
             PictureOption("u30_s5_p1_opt7_2", "mall", "", R.drawable.ic_shop_mall_plaza, false),
-            PictureOption("u30_s5_p1_opt7_3", "pekan", "", R.drawable.ic_cal_week_cycle, false),
+            PictureOption("u30_s5_p1_opt7_3", "pekan", "", R.drawable.art_cal_week_cycle, false),
             PictureOption("u30_s5_p1_opt7_4", "cerah", "", R.drawable.ic_weather_sunny_clear, false)
         )
     ),
@@ -171,7 +171,7 @@ val bab30Stage5Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u30_s5_p2_opt1", "selesai", "", R.drawable.ic_eval_mastery_trophy, true),
             PictureOption("u30_s5_p2_opt2", "mall", "", R.drawable.ic_shop_mall_plaza, false),
-            PictureOption("u30_s5_p2_opt3", "pekan", "", R.drawable.ic_cal_week_cycle, false),
+            PictureOption("u30_s5_p2_opt3", "pekan", "", R.drawable.art_cal_week_cycle, false),
             PictureOption("u30_s5_p2_opt4", "mendung", "", R.drawable.ic_weather_overcast_cloud, false)
         )
     ),
@@ -261,7 +261,7 @@ val bab30Stage5Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u30_s5_p2_opt7_1", "semua orang", "", R.drawable.ic_eval_mastery_trophy, true),
             PictureOption("u30_s5_p2_opt7_2", "mall", "", R.drawable.ic_shop_mall_plaza, false),
-            PictureOption("u30_s5_p2_opt7_3", "pekan", "", R.drawable.ic_cal_week_cycle, false),
+            PictureOption("u30_s5_p2_opt7_3", "pekan", "", R.drawable.art_cal_week_cycle, false),
             PictureOption("u30_s5_p2_opt7_4", "cerah", "", R.drawable.ic_weather_sunny_clear, false)
         )
     ),

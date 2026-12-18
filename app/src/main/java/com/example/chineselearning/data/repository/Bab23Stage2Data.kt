@@ -20,7 +20,7 @@ val bab23Stage2Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u23_s2_p1_opt1", "bandara", "", R.drawable.ic_tour_airport, true),
             PictureOption("u23_s2_p1_opt2", "tiket pesawat", "", R.drawable.art_tour_flight_ticket, false),
-            PictureOption("u23_s2_p1_opt3", "hotel", "", R.drawable.ic_tour_hotel, false),
+            PictureOption("u23_s2_p1_opt3", "hotel", "", R.drawable.art_tour_hotel, false),
             PictureOption("u23_s2_p1_opt4", "wisata", "", R.drawable.ic_tour_travel, false)
         )
     ),
@@ -110,7 +110,7 @@ val bab23Stage2Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u23_s2_p1_opt7_1", "tiket pesawat", "", R.drawable.art_tour_flight_ticket, true),
             PictureOption("u23_s2_p1_opt7_2", "bandara", "", R.drawable.ic_tour_airport, false),
-            PictureOption("u23_s2_p1_opt7_3", "hotel", "", R.drawable.ic_tour_hotel, false),
+            PictureOption("u23_s2_p1_opt7_3", "hotel", "", R.drawable.art_tour_hotel, false),
             PictureOption("u23_s2_p1_opt7_4", "paspor", "", R.drawable.ic_tour_passport_abroad, false)
         )
     ),
@@ -170,7 +170,7 @@ val bab23Stage2Part2Exercises = listOf(
         audioToSpeak = "飞",
         pictureOptions = listOf(
             PictureOption("u23_s2_p2_opt1", "terbang", "", R.drawable.ic_tour_airplane_fly, true),
-            PictureOption("u23_s2_p2_opt2", "hotel", "", R.drawable.ic_tour_hotel, false),
+            PictureOption("u23_s2_p2_opt2", "hotel", "", R.drawable.art_tour_hotel, false),
             PictureOption("u23_s2_p2_opt3", "tiket", "", R.drawable.art_tour_flight_ticket, false),
             PictureOption("u23_s2_p2_opt4", "bandara", "", R.drawable.ic_tour_airport, false)
         )
@@ -261,7 +261,7 @@ val bab23Stage2Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u23_s2_p2_opt7_1", "tiket masuk", "", R.drawable.art_tour_flight_ticket, true),
             PictureOption("u23_s2_p2_opt7_2", "terbang", "", R.drawable.ic_tour_airplane_fly, false),
-            PictureOption("u23_s2_p2_opt7_3", "hotel", "", R.drawable.ic_tour_hotel, false),
+            PictureOption("u23_s2_p2_opt7_3", "hotel", "", R.drawable.art_tour_hotel, false),
             PictureOption("u23_s2_p2_opt7_4", "bandara", "", R.drawable.ic_tour_airport, false)
         )
     ),

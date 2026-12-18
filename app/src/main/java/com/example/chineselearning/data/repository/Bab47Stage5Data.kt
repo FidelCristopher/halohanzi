@@ -109,7 +109,7 @@ val bab47Stage5Part1Exercises = listOf(
         audioToSpeak = "热情",
         pictureOptions = listOf(
             PictureOption("u47_s5_p1_opt7_1", "ramah hangat", "", R.drawable.art_rel_neighbor, true),
-            PictureOption("u47_s5_p1_opt7_2", "musik", "", R.drawable.ic_digi_music_sing, false),
+            PictureOption("u47_s5_p1_opt7_2", "musik", "", R.drawable.art_digi_music_sing, false),
             PictureOption("u47_s5_p1_opt3", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u47_s5_p1_opt4", "anak", "", R.drawable.art_child_girl, false)
         )

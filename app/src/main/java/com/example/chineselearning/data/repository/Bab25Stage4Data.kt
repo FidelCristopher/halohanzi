@@ -20,7 +20,7 @@ val bab25Stage4Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u25_s4_p1_opt1", "bangun", "", R.drawable.ic_sport_fitness, true),
             PictureOption("u25_s4_p1_opt2", "lari", "", R.drawable.art_sport_running, false),
-            PictureOption("u25_s4_p1_opt3", "sepak bola", "", R.drawable.ic_sport_soccer, false),
+            PictureOption("u25_s4_p1_opt3", "sepak bola", "", R.drawable.art_sport_soccer, false),
             PictureOption("u25_s4_p1_opt4", "renang", "", R.drawable.ic_sport_swim, false)
         )
     ),
@@ -172,7 +172,7 @@ val bab25Stage4Part2Exercises = listOf(
             PictureOption("u25_s4_p2_opt1", "tubuh sehat", "", R.drawable.ic_sport_fitness, true),
             PictureOption("u25_s4_p2_opt2", "lelah", "", R.drawable.art_sport_running, false),
             PictureOption("u25_s4_p2_opt3", "renang", "", R.drawable.ic_sport_swim, false),
-            PictureOption("u25_s4_p2_opt4", "sepak bola", "", R.drawable.ic_sport_soccer, false)
+            PictureOption("u25_s4_p2_opt4", "sepak bola", "", R.drawable.art_sport_soccer, false)
         )
     ),
 
@@ -261,7 +261,7 @@ val bab25Stage4Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u25_s4_p2_opt7_1", "lelah", "", R.drawable.art_sport_running, true),
             PictureOption("u25_s4_p2_opt7_2", "kebugaran", "", R.drawable.ic_sport_fitness, false),
-            PictureOption("u25_s4_p2_opt7_3", "sepak bola", "", R.drawable.ic_sport_soccer, false),
+            PictureOption("u25_s4_p2_opt7_3", "sepak bola", "", R.drawable.art_sport_soccer, false),
             PictureOption("u25_s4_p2_opt7_4", "renang", "", R.drawable.ic_sport_swim, false)
         )
     ),

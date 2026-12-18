@@ -19,7 +19,7 @@ val bab35Stage1Part1Exercises = listOf(
         audioToSpeak = "房子",
         pictureOptions = listOf(
             PictureOption("u35_s1_p1_opt1", "rumah", "", R.drawable.art_fam_home, true),
-            PictureOption("u35_s1_p1_opt2", "kamar", "", R.drawable.ic_fam_room, false),
+            PictureOption("u35_s1_p1_opt2", "kamar", "", R.drawable.art_fam_room, false),
             PictureOption("u35_s1_p1_opt3", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u35_s1_p1_opt4", "sofa", "", R.drawable.art_fam_chair, false)
         )
@@ -108,7 +108,7 @@ val bab35Stage1Part1Exercises = listOf(
         correctAnswer = "kamar / ruangan",
         audioToSpeak = "屋子",
         pictureOptions = listOf(
-            PictureOption("u35_s1_p1_opt7_1", "kamar / ruangan", "", R.drawable.ic_fam_room, true),
+            PictureOption("u35_s1_p1_opt7_1", "kamar / ruangan", "", R.drawable.art_fam_room, true),
             PictureOption("u35_s1_p1_opt7_2", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u35_s1_p1_opt7_3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u35_s1_p1_opt7_4", "dokter", "", R.drawable.art_person_dokter, false)
@@ -170,7 +170,7 @@ val bab35Stage1Part2Exercises = listOf(
         audioToSpeak = "卫生间",
         pictureOptions = listOf(
             PictureOption("u35_s1_p2_opt1", "kamar mandi", "", R.drawable.ic_loc_toilet, true),
-            PictureOption("u35_s1_p2_opt2", "kamar", "", R.drawable.ic_fam_room, false),
+            PictureOption("u35_s1_p2_opt2", "kamar", "", R.drawable.art_fam_room, false),
             PictureOption("u35_s1_p2_opt3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u35_s1_p2_opt4", "guru", "", R.drawable.art_person_guru, false)
         )
@@ -259,7 +259,7 @@ val bab35Stage1Part2Exercises = listOf(
         correctAnswer = "kamar / ruangan",
         audioToSpeak = "室",
         pictureOptions = listOf(
-            PictureOption("u35_s1_p2_opt7_1", "kamar / ruangan", "", R.drawable.ic_fam_room, true),
+            PictureOption("u35_s1_p2_opt7_1", "kamar / ruangan", "", R.drawable.art_fam_room, true),
             PictureOption("u35_s1_p2_opt7_2", "toilet", "", R.drawable.ic_loc_toilet, false),
             PictureOption("u35_s1_p2_opt7_3", "anak", "", R.drawable.art_child_girl, false),
             PictureOption("u35_s1_p2_opt7_4", "kakek", "", R.drawable.art_fam_grandfather, false)

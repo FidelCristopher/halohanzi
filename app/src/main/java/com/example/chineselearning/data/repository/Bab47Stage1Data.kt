@@ -18,7 +18,7 @@ val bab47Stage1Part1Exercises = listOf(
         correctAnswer = "musik",
         audioToSpeak = "音乐",
         pictureOptions = listOf(
-            PictureOption("u47_s1_p1_opt1", "musik", "", R.drawable.ic_digi_music_sing, true),
+            PictureOption("u47_s1_p1_opt1", "musik", "", R.drawable.art_digi_music_sing, true),
             PictureOption("u47_s1_p1_opt2", "melukis", "", R.drawable.art_hobby_painting, false),
             PictureOption("u47_s1_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u47_s1_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
@@ -108,7 +108,7 @@ val bab47Stage1Part1Exercises = listOf(
         correctAnswer = "pesta gala",
         audioToSpeak = "晚会",
         pictureOptions = listOf(
-            PictureOption("u47_s1_p1_opt7_1", "pesta gala", "", R.drawable.ic_digi_music_sing, true),
+            PictureOption("u47_s1_p1_opt7_1", "pesta gala", "", R.drawable.art_digi_music_sing, true),
             PictureOption("u47_s1_p1_opt7_2", "cerita", "", R.drawable.ic_story_book_open, false),
             PictureOption("u47_s1_p1_opt3", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u47_s1_p1_opt4", "anak", "", R.drawable.art_child_girl, false)
@@ -169,7 +169,7 @@ val bab47Stage1Part2Exercises = listOf(
         correctAnswer = "acara",
         audioToSpeak = "节目",
         pictureOptions = listOf(
-            PictureOption("u47_s1_p2_opt1", "acara", "", R.drawable.ic_digi_music_sing, true),
+            PictureOption("u47_s1_p2_opt1", "acara", "", R.drawable.art_digi_music_sing, true),
             PictureOption("u47_s1_p2_opt2", "lukisan", "", R.drawable.art_hobby_painting, false),
             PictureOption("u47_s1_p2_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u47_s1_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
@@ -259,7 +259,7 @@ val bab47Stage1Part2Exercises = listOf(
         correctAnswer = "atraksi pentas",
         audioToSpeak = "表演",
         pictureOptions = listOf(
-            PictureOption("u47_s1_p2_opt7_1", "atraksi pentas", "", R.drawable.ic_digi_music_sing, true),
+            PictureOption("u47_s1_p2_opt7_1", "atraksi pentas", "", R.drawable.art_digi_music_sing, true),
             PictureOption("u47_s1_p2_opt7_2", "piala", "", R.drawable.art_trophy_celebration, false),
             PictureOption("u47_s1_p2_opt3", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u47_s1_p2_opt4", "anak", "", R.drawable.art_child_girl, false)

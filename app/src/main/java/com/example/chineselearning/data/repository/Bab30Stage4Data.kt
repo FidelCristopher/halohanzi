@@ -19,7 +19,7 @@ val bab30Stage4Part1Exercises = listOf(
         audioToSpeak = "从",
         pictureOptions = listOf(
             PictureOption("u30_s4_p1_opt1", "dari", "", R.drawable.ic_eval_mastery_trophy, true),
-            PictureOption("u30_s4_p1_opt2", "pekan", "", R.drawable.ic_cal_week_cycle, false),
+            PictureOption("u30_s4_p1_opt2", "pekan", "", R.drawable.art_cal_week_cycle, false),
             PictureOption("u30_s4_p1_opt3", "mall", "", R.drawable.ic_shop_mall_plaza, false),
             PictureOption("u30_s4_p1_opt4", "10.000", "", R.drawable.ic_fin_ten_thousand, false)
         )
@@ -109,7 +109,7 @@ val bab30Stage4Part1Exercises = listOf(
         audioToSpeak = "就",
         pictureOptions = listOf(
             PictureOption("u30_s4_p1_opt7_1", "langsung", "", R.drawable.ic_eval_mastery_trophy, true),
-            PictureOption("u30_s4_p1_opt7_2", "pekan", "", R.drawable.ic_cal_week_cycle, false),
+            PictureOption("u30_s4_p1_opt7_2", "pekan", "", R.drawable.art_cal_week_cycle, false),
             PictureOption("u30_s4_p1_opt7_3", "mendung", "", R.drawable.ic_weather_overcast_cloud, false),
             PictureOption("u30_s4_p1_opt7_4", "cerah", "", R.drawable.ic_weather_sunny_clear, false)
         )
@@ -170,7 +170,7 @@ val bab30Stage4Part2Exercises = listOf(
         audioToSpeak = "着",
         pictureOptions = listOf(
             PictureOption("u30_s4_p2_opt1", "duratif keadaan", "", R.drawable.ic_eval_mastery_trophy, true),
-            PictureOption("u30_s4_p2_opt2", "pekan", "", R.drawable.ic_cal_week_cycle, false),
+            PictureOption("u30_s4_p2_opt2", "pekan", "", R.drawable.art_cal_week_cycle, false),
             PictureOption("u30_s4_p2_opt3", "mall", "", R.drawable.ic_shop_mall_plaza, false),
             PictureOption("u30_s4_p2_opt4", "10.000", "", R.drawable.ic_fin_ten_thousand, false)
         )
@@ -260,7 +260,7 @@ val bab30Stage4Part2Exercises = listOf(
         audioToSpeak = "开着",
         pictureOptions = listOf(
             PictureOption("u30_s4_p2_opt7_1", "terbuka", "", R.drawable.ic_eval_mastery_trophy, true),
-            PictureOption("u30_s4_p2_opt7_2", "pekan", "", R.drawable.ic_cal_week_cycle, false),
+            PictureOption("u30_s4_p2_opt7_2", "pekan", "", R.drawable.art_cal_week_cycle, false),
             PictureOption("u30_s4_p2_opt7_3", "mall", "", R.drawable.ic_shop_mall_plaza, false),
             PictureOption("u30_s4_p2_opt7_4", "cerah", "", R.drawable.ic_weather_sunny_clear, false)
         )

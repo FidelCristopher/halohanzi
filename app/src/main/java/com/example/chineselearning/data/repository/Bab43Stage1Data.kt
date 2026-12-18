@@ -169,7 +169,7 @@ val bab43Stage1Part2Exercises = listOf(
         correctAnswer = "headphone",
         audioToSpeak = "耳机",
         pictureOptions = listOf(
-            PictureOption("u43_s1_p2_opt1", "headphone", "", R.drawable.ic_digi_music_sing, true),
+            PictureOption("u43_s1_p2_opt1", "headphone", "", R.drawable.art_digi_music_sing, true),
             PictureOption("u43_s1_p2_opt2", "koran", "", R.drawable.art_edu_notebook, false),
             PictureOption("u43_s1_p2_opt3", "anak perempuan", "", R.drawable.art_child_girl, false),
             PictureOption("u43_s1_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)

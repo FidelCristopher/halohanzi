@@ -260,7 +260,7 @@ val bab46Stage3Part2Exercises = listOf(
         audioToSpeak = "得分",
         pictureOptions = listOf(
             PictureOption("u46_s3_p2_opt7_1", "meraih skor", "", R.drawable.art_trophy_celebration, true),
-            PictureOption("u46_s3_p2_opt7_2", "bola", "", R.drawable.ic_sport_soccer, false),
+            PictureOption("u46_s3_p2_opt7_2", "bola", "", R.drawable.art_sport_soccer, false),
             PictureOption("u46_s3_p2_opt3", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u46_s3_p2_opt4", "anak", "", R.drawable.art_child_girl, false)
         )

@@ -19,7 +19,7 @@ val bab47Stage3Part1Exercises = listOf(
         audioToSpeak = "喜爱",
         pictureOptions = listOf(
             PictureOption("u47_s3_p1_opt1", "menggemari", "", R.drawable.art_hobby_painting, true),
-            PictureOption("u47_s3_p1_opt2", "musik", "", R.drawable.ic_digi_music_sing, false),
+            PictureOption("u47_s3_p1_opt2", "musik", "", R.drawable.art_digi_music_sing, false),
             PictureOption("u47_s3_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u47_s3_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
@@ -108,7 +108,7 @@ val bab47Stage3Part1Exercises = listOf(
         correctAnswer = "tertarik",
         audioToSpeak = "感兴趣",
         pictureOptions = listOf(
-            PictureOption("u47_s3_p1_opt7_1", "tertarik", "", R.drawable.ic_digi_music_sing, true),
+            PictureOption("u47_s3_p1_opt7_1", "tertarik", "", R.drawable.art_digi_music_sing, true),
             PictureOption("u47_s3_p1_opt7_2", "buku", "", R.drawable.ic_story_book_open, false),
             PictureOption("u47_s3_p1_opt3", "murid", "", R.drawable.art_person_murid, false),
             PictureOption("u47_s3_p1_opt4", "anak", "", R.drawable.art_child_girl, false)
@@ -170,7 +170,7 @@ val bab47Stage3Part2Exercises = listOf(
         audioToSpeak = "聊天儿",
         pictureOptions = listOf(
             PictureOption("u47_s3_p2_opt1", "ngobrol", "", R.drawable.art_rel_neighbor, true),
-            PictureOption("u47_s3_p2_opt2", "musik", "", R.drawable.ic_digi_music_sing, false),
+            PictureOption("u47_s3_p2_opt2", "musik", "", R.drawable.art_digi_music_sing, false),
             PictureOption("u47_s3_p2_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u47_s3_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )

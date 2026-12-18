@@ -261,7 +261,7 @@ val bab16Stage1Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u16_s1_p2_opt7_1", "penyakit", "", R.drawable.ic_med_disease, true),
             PictureOption("u16_s1_p2_opt7_2", "makanan", "", R.drawable.ic_food_chinese_cuisine, false),
-            PictureOption("u16_s1_p2_opt7_3", "uang", "", R.drawable.ic_yuan_currency, false),
+            PictureOption("u16_s1_p2_opt7_3", "uang", "", R.drawable.art_yuan_currency, false),
             PictureOption("u16_s1_p2_opt7_4", "buku", "", R.drawable.art_edu_book_chinese, false)
         )
     ),

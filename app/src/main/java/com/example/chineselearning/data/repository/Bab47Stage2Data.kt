@@ -19,7 +19,7 @@ val bab47Stage2Part1Exercises = listOf(
         audioToSpeak = "画家",
         pictureOptions = listOf(
             PictureOption("u47_s2_p1_opt1", "pelukis", "", R.drawable.art_hobby_painting, true),
-            PictureOption("u47_s2_p1_opt2", "musik", "", R.drawable.ic_digi_music_sing, false),
+            PictureOption("u47_s2_p1_opt2", "musik", "", R.drawable.art_digi_music_sing, false),
             PictureOption("u47_s2_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u47_s2_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
@@ -170,7 +170,7 @@ val bab47Stage2Part2Exercises = listOf(
         audioToSpeak = "图书馆",
         pictureOptions = listOf(
             PictureOption("u47_s2_p2_opt1", "perpustakaan", "", R.drawable.ic_story_book_open, true),
-            PictureOption("u47_s2_p2_opt2", "musik", "", R.drawable.ic_digi_music_sing, false),
+            PictureOption("u47_s2_p2_opt2", "musik", "", R.drawable.art_digi_music_sing, false),
             PictureOption("u47_s2_p2_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u47_s2_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
