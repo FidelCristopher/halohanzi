@@ -108,7 +108,7 @@ val bab19Stage4Part1Exercises = listOf(
         correctAnswer = "rusak / basi",
         audioToSpeak = "坏",
         pictureOptions = listOf(
-            PictureOption("u19_s4_p1_opt7_1", "rusak", "", R.drawable.ic_mod_wrong, true),
+            PictureOption("u19_s4_p1_opt7_1", "rusak", "", R.drawable.art_mod_wrong, true),
             PictureOption("u19_s4_p1_opt7_2", "lezat", "", R.drawable.ic_food_delicious, false),
             PictureOption("u19_s4_p1_opt7_3", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u19_s4_p1_opt7_4", "cangkir", "", R.drawable.art_food_cup, false)

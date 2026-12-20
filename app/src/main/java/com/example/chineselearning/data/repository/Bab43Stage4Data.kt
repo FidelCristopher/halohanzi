@@ -18,7 +18,7 @@ val bab43Stage4Part1Exercises = listOf(
         correctAnswer = "menerima",
         audioToSpeak = "收到",
         pictureOptions = listOf(
-            PictureOption("u43_s4_p1_opt1", "menerima", "", R.drawable.ic_work_clipboard_task, true),
+            PictureOption("u43_s4_p1_opt1", "menerima", "", R.drawable.art_work_clipboard, true),
             PictureOption("u43_s4_p1_opt2", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u43_s4_p1_opt3", "anak", "", R.drawable.art_child_girl, false),
             PictureOption("u43_s4_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)

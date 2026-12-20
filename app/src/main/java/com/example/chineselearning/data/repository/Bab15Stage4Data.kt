@@ -110,7 +110,7 @@ val bab15Stage4Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u15_s4_p1_opt7_1", "senang", "", R.drawable.ic_comm_happy, true),
             PictureOption("u15_s4_p1_opt7_2", "sedih", "", R.drawable.ic_med_sick, false),
-            PictureOption("u15_s4_p1_opt7_3", "marah", "", R.drawable.ic_mod_wrong, false),
+            PictureOption("u15_s4_p1_opt7_3", "marah", "", R.drawable.art_mod_wrong, false),
             PictureOption("u15_s4_p1_opt7_4", "tidur", "", R.drawable.art_action_sleep, false)
         )
     ),

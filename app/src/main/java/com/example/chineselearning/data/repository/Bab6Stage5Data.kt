@@ -111,7 +111,7 @@ val bab6Stage5Part1Exercises = listOf(
             PictureOption("u6_s5_p1_opt7_1", "berapa umur", "", R.drawable.ic_birthday_cake, true),
             PictureOption("u6_s5_p1_opt7_2", "berapa harga", "", R.drawable.ic_price_tag, false),
             PictureOption("u6_s5_p1_opt7_3", "kapan", "", R.drawable.ic_question_when, false),
-            PictureOption("u6_s5_p1_opt7_4", "siapa", "", R.drawable.ic_fam_father, false)
+            PictureOption("u6_s5_p1_opt7_4", "siapa", "", R.drawable.art_fam_father, false)
         )
     ),
 

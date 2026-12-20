@@ -21,7 +21,7 @@ val bab8Stage5Part1Exercises = listOf(
             PictureOption("u8_s5_p1_opt1", "sedikit", "", R.drawable.ic_shop_little_bit, true),
             PictureOption("u8_s5_p1_opt2", "banyak", "", R.drawable.ic_shop_some_items, false),
             PictureOption("u8_s5_p1_opt3", "semua", "", R.drawable.ic_gram_all, false),
-            PictureOption("u8_s5_p1_opt4", "tidak ada", "", R.drawable.ic_mod_wrong, false)
+            PictureOption("u8_s5_p1_opt4", "tidak ada", "", R.drawable.art_mod_wrong, false)
         )
     ),
 
@@ -110,7 +110,7 @@ val bab8Stage5Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u8_s5_p1_opt7_1", "agak", "", R.drawable.ic_shop_little_bit, true),
             PictureOption("u8_s5_p1_opt7_2", "sangat", "", R.drawable.ic_weather_really_good, false),
-            PictureOption("u8_s5_p1_opt7_3", "tidak", "", R.drawable.ic_mod_wrong, false),
+            PictureOption("u8_s5_p1_opt7_3", "tidak", "", R.drawable.art_mod_wrong, false),
             PictureOption("u8_s5_p1_opt7_4", "semua", "", R.drawable.ic_gram_all, false)
         )
     ),
@@ -261,7 +261,7 @@ val bab8Stage5Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u8_s5_p2_opt7_1", "setengah / separuh", "", R.drawable.ic_clock_half, true),
             PictureOption("u8_s5_p2_opt7_2", "penuh", "", R.drawable.ic_gram_all, false),
-            PictureOption("u8_s5_p2_opt7_3", "kosong", "", R.drawable.ic_mod_wrong, false),
+            PictureOption("u8_s5_p2_opt7_3", "kosong", "", R.drawable.art_mod_wrong, false),
             PictureOption("u8_s5_p2_opt7_4", "buku", "", R.drawable.art_edu_book_chinese, false)
         )
     ),

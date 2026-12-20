@@ -18,7 +18,7 @@ val bab42Stage3Part1Exercises = listOf(
         correctAnswer = "memutuskan",
         audioToSpeak = "决定",
         pictureOptions = listOf(
-            PictureOption("u42_s3_p1_opt1", "memutuskan", "", R.drawable.ic_work_clipboard_task, true),
+            PictureOption("u42_s3_p1_opt1", "memutuskan", "", R.drawable.art_work_clipboard, true),
             PictureOption("u42_s3_p1_opt2", "pimpinan", "", R.drawable.art_work_gentleman, false),
             PictureOption("u42_s3_p1_opt3", "murid", "", R.drawable.art_person_murid, false),
             PictureOption("u42_s3_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
@@ -108,7 +108,7 @@ val bab42Stage3Part1Exercises = listOf(
         correctAnswer = "menyelesaikan",
         audioToSpeak = "完成",
         pictureOptions = listOf(
-            PictureOption("u42_s3_p1_opt7_1", "menyelesaikan", "", R.drawable.ic_work_clipboard_task, true),
+            PictureOption("u42_s3_p1_opt7_1", "menyelesaikan", "", R.drawable.art_work_clipboard, true),
             PictureOption("u42_s3_p1_opt7_2", "kantor", "", R.drawable.art_work_office, false),
             PictureOption("u42_s3_p1_opt7_3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u42_s3_p1_opt7_4", "dokter", "", R.drawable.art_person_dokter, false)
@@ -259,7 +259,7 @@ val bab42Stage3Part2Exercises = listOf(
         correctAnswer = "syarat",
         audioToSpeak = "要求",
         pictureOptions = listOf(
-            PictureOption("u42_s3_p2_opt7_1", "syarat", "", R.drawable.ic_work_clipboard_task, true),
+            PictureOption("u42_s3_p2_opt7_1", "syarat", "", R.drawable.art_work_clipboard, true),
             PictureOption("u42_s3_p2_opt7_2", "kantor", "", R.drawable.art_work_office, false),
             PictureOption("u42_s3_p2_opt7_3", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u42_s3_p2_opt7_4", "rumah", "", R.drawable.art_fam_home, false)

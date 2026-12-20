@@ -20,7 +20,7 @@ val bab17Stage2Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u17_s2_p1_opt1", "anak laki-laki", "", R.drawable.art_child_boy, true),
             PictureOption("u17_s2_p1_opt2", "anak perempuan", "", R.drawable.art_child_girl, false),
-            PictureOption("u17_s2_p1_opt3", "ayah", "", R.drawable.ic_fam_father, false),
+            PictureOption("u17_s2_p1_opt3", "ayah", "", R.drawable.art_fam_father, false),
             PictureOption("u17_s2_p1_opt4", "ibu", "", R.drawable.ic_fam_mother, false)
         )
     ),
@@ -110,7 +110,7 @@ val bab17Stage2Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u17_s2_p1_opt7_1", "anak perempuan", "", R.drawable.art_child_girl, true),
             PictureOption("u17_s2_p1_opt7_2", "anak laki-laki", "", R.drawable.art_child_boy, false),
-            PictureOption("u17_s2_p1_opt7_3", "ayah", "", R.drawable.ic_fam_father, false),
+            PictureOption("u17_s2_p1_opt7_3", "ayah", "", R.drawable.art_fam_father, false),
             PictureOption("u17_s2_p1_opt7_4", "ibu", "", R.drawable.ic_fam_mother, false)
         )
     ),
@@ -170,7 +170,7 @@ val bab17Stage2Part2Exercises = listOf(
         audioToSpeak = "小孩儿",
         pictureOptions = listOf(
             PictureOption("u17_s2_p2_opt1", "anak kecil", "", R.drawable.art_child_boy, true),
-            PictureOption("u17_s2_p2_opt2", "ayah", "", R.drawable.ic_fam_father, false),
+            PictureOption("u17_s2_p2_opt2", "ayah", "", R.drawable.art_fam_father, false),
             PictureOption("u17_s2_p2_opt3", "pria dewasa", "", R.drawable.art_work_gentleman, false),
             PictureOption("u17_s2_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )

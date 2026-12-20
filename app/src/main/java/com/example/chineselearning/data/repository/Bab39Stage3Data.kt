@@ -260,7 +260,7 @@ val bab39Stage3Part2Exercises = listOf(
         audioToSpeak = "相机",
         pictureOptions = listOf(
             PictureOption("u39_s3_p2_opt7_1", "kamera", "", R.drawable.art_digi_camera, true),
-            PictureOption("u39_s3_p2_opt7_2", "paspor", "", R.drawable.ic_tour_passport_abroad, false),
+            PictureOption("u39_s3_p2_opt7_2", "paspor", "", R.drawable.art_tour_passport, false),
             PictureOption("u39_s3_p2_opt7_3", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u39_s3_p2_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
         )

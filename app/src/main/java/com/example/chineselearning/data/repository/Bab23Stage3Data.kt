@@ -111,7 +111,7 @@ val bab23Stage3Part1Exercises = listOf(
             PictureOption("u23_s3_p1_opt7_1", "hotel", "", R.drawable.art_tour_hotel, true),
             PictureOption("u23_s3_p1_opt7_2", "bandara", "", R.drawable.art_tour_airport, false),
             PictureOption("u23_s3_p1_opt7_3", "wisata", "", R.drawable.art_tour_travel, false),
-            PictureOption("u23_s3_p1_opt7_4", "paspor", "", R.drawable.ic_tour_passport_abroad, false)
+            PictureOption("u23_s3_p1_opt7_4", "paspor", "", R.drawable.art_tour_passport, false)
         )
     ),
 

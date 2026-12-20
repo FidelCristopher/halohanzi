@@ -259,7 +259,7 @@ val bab42Stage1Part2Exercises = listOf(
         correctAnswer = "hari kerja",
         audioToSpeak = "工作日",
         pictureOptions = listOf(
-            PictureOption("u42_s1_p2_opt7_1", "hari kerja", "", R.drawable.ic_work_clipboard_task, true),
+            PictureOption("u42_s1_p2_opt7_1", "hari kerja", "", R.drawable.art_work_clipboard, true),
             PictureOption("u42_s1_p2_opt7_2", "manajer", "", R.drawable.art_work_gentleman, false),
             PictureOption("u42_s1_p2_opt7_3", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u42_s1_p2_opt7_4", "rumah", "", R.drawable.art_fam_home, false)

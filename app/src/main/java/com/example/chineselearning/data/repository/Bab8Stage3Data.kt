@@ -111,7 +111,7 @@ val bab8Stage3Part1Exercises = listOf(
             PictureOption("u8_s3_p1_opt7_1", "terlalu", "", R.drawable.ic_shop_too_expensive, true),
             PictureOption("u8_s3_p1_opt7_2", "sedikit", "", R.drawable.ic_shop_little_bit, false),
             PictureOption("u8_s3_p1_opt7_3", "banyak", "", R.drawable.ic_shop_some_items, false),
-            PictureOption("u8_s3_p1_opt7_4", "tidak", "", R.drawable.ic_mod_wrong, false)
+            PictureOption("u8_s3_p1_opt7_4", "tidak", "", R.drawable.art_mod_wrong, false)
         )
     ),
 

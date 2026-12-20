@@ -19,7 +19,7 @@ val bab48Stage3Part1Exercises = listOf(
         audioToSpeak = "山",
         pictureOptions = listOf(
             PictureOption("u48_s3_p1_opt1", "gunung", "", R.drawable.art_hobby_painting, true),
-            PictureOption("u48_s3_p1_opt2", "burung", "", R.drawable.ic_nature_bird_singing, false),
+            PictureOption("u48_s3_p1_opt2", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u48_s3_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u48_s3_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )

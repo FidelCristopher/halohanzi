@@ -108,7 +108,7 @@ val bab43Stage5Part1Exercises = listOf(
         correctAnswer = "berkaitan",
         audioToSpeak = "有关",
         pictureOptions = listOf(
-            PictureOption("u43_s5_p1_opt7_1", "berkaitan", "", R.drawable.ic_work_clipboard_task, true),
+            PictureOption("u43_s5_p1_opt7_1", "berkaitan", "", R.drawable.art_work_clipboard, true),
             PictureOption("u43_s5_p1_opt7_2", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u43_s5_p1_opt3", "anak", "", R.drawable.art_child_girl, false),
             PictureOption("u43_s5_p1_opt4", "kakek", "", R.drawable.art_fam_grandfather, false)

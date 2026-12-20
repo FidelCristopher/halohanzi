@@ -19,7 +19,7 @@ val bab14Stage1Part1Exercises = listOf(
         audioToSpeak = "喜欢",
         pictureOptions = listOf(
             PictureOption("u14_s1_p1_opt1", "suka / gemar", "", R.drawable.ic_hobby_like, true),
-            PictureOption("u14_s1_p1_opt2", "benci", "", R.drawable.ic_mod_wrong, false),
+            PictureOption("u14_s1_p1_opt2", "benci", "", R.drawable.art_mod_wrong, false),
             PictureOption("u14_s1_p1_opt3", "tidur", "", R.drawable.art_action_sleep, false),
             PictureOption("u14_s1_p1_opt4", "makan", "", R.drawable.art_action_eat, false)
         )
@@ -260,7 +260,7 @@ val bab14Stage1Part2Exercises = listOf(
         audioToSpeak = "好玩儿",
         pictureOptions = listOf(
             PictureOption("u14_s1_p2_opt7_1", "menyenangkan", "", R.drawable.ic_hobby_fun, true),
-            PictureOption("u14_s1_p2_opt7_2", "membosankan", "", R.drawable.ic_mod_wrong, false),
+            PictureOption("u14_s1_p2_opt7_2", "membosankan", "", R.drawable.art_mod_wrong, false),
             PictureOption("u14_s1_p2_opt7_3", "makanan", "", R.drawable.ic_food_chinese_cuisine, false),
             PictureOption("u14_s1_p2_opt7_4", "tidur", "", R.drawable.art_action_sleep, false)
         )
