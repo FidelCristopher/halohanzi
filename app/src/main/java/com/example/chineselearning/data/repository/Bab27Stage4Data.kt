@@ -261,7 +261,7 @@ val bab27Stage4Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u27_s4_p2_opt7_1", "lupa", "", R.drawable.art_digi_camera, true),
             PictureOption("u27_s4_p2_opt7_2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u27_s4_p2_opt7_3", "burung", "", R.drawable.ic_nature_bird_singing, false),
+            PictureOption("u27_s4_p2_opt7_3", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u27_s4_p2_opt7_4", "musik", "", R.drawable.art_digi_music_sing, false)
         )
     ),

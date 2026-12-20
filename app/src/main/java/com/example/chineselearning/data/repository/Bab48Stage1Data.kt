@@ -18,7 +18,7 @@ val bab48Stage1Part1Exercises = listOf(
         correctAnswer = "satwa",
         audioToSpeak = "动物",
         pictureOptions = listOf(
-            PictureOption("u48_s1_p1_opt1", "satwa", "", R.drawable.ic_nature_bird_singing, true),
+            PictureOption("u48_s1_p1_opt1", "satwa", "", R.drawable.art_nature_bird, true),
             PictureOption("u48_s1_p1_opt2", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u48_s1_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u48_s1_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
@@ -260,7 +260,7 @@ val bab48Stage1Part2Exercises = listOf(
         audioToSpeak = "养",
         pictureOptions = listOf(
             PictureOption("u48_s1_p2_opt7_1", "memelihara", "", R.drawable.ic_pet_dog, true),
-            PictureOption("u48_s1_p2_opt7_2", "burung", "", R.drawable.ic_nature_bird_singing, false),
+            PictureOption("u48_s1_p2_opt7_2", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u48_s1_p2_opt3", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u48_s1_p2_opt4", "anak", "", R.drawable.art_child_girl, false)
         )

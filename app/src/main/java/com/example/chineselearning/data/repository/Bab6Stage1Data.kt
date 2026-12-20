@@ -18,7 +18,7 @@ val bab6Stage1Part1Exercises = listOf(
         correctAnswer = "ayah",
         audioToSpeak = "爸爸",
         pictureOptions = listOf(
-            PictureOption("u6_s1_p1_opt1", "ayah", "", R.drawable.ic_fam_father, true),
+            PictureOption("u6_s1_p1_opt1", "ayah", "", R.drawable.art_fam_father, true),
             PictureOption("u6_s1_p1_opt2", "ibu", "", R.drawable.ic_fam_mother, false),
             PictureOption("u6_s1_p1_opt3", "kakak laki-laki", "", R.drawable.ic_fam_older_brother, false),
             PictureOption("u6_s1_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
@@ -109,7 +109,7 @@ val bab6Stage1Part1Exercises = listOf(
         audioToSpeak = "妈妈",
         pictureOptions = listOf(
             PictureOption("u6_s1_p1_opt7_1", "ibu", "", R.drawable.ic_fam_mother, true),
-            PictureOption("u6_s1_p1_opt7_2", "ayah", "", R.drawable.ic_fam_father, false),
+            PictureOption("u6_s1_p1_opt7_2", "ayah", "", R.drawable.art_fam_father, false),
             PictureOption("u6_s1_p1_opt7_3", "kakak laki-laki", "", R.drawable.ic_fam_older_brother, false),
             PictureOption("u6_s1_p1_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
         )
@@ -171,7 +171,7 @@ val bab6Stage1Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u6_s1_p2_opt1", "adik laki-laki", "", R.drawable.ic_fam_younger_brother, true),
             PictureOption("u6_s1_p2_opt2", "kakak perempuan", "", R.drawable.ic_fam_older_sister, false),
-            PictureOption("u6_s1_p2_opt3", "ayah", "", R.drawable.ic_fam_father, false),
+            PictureOption("u6_s1_p2_opt3", "ayah", "", R.drawable.art_fam_father, false),
             PictureOption("u6_s1_p2_opt4", "ibu", "", R.drawable.ic_fam_mother, false)
         )
     ),
@@ -260,7 +260,7 @@ val bab6Stage1Part2Exercises = listOf(
         audioToSpeak = "妹妹",
         pictureOptions = listOf(
             PictureOption("u6_s1_p2_opt7_1", "adik perempuan", "", R.drawable.ic_fam_younger_sister, true),
-            PictureOption("u6_s1_p2_opt7_2", "ayah", "", R.drawable.ic_fam_father, false),
+            PictureOption("u6_s1_p2_opt7_2", "ayah", "", R.drawable.art_fam_father, false),
             PictureOption("u6_s1_p2_opt7_3", "adik laki-laki", "", R.drawable.ic_fam_younger_brother, false),
             PictureOption("u6_s1_p2_opt7_4", "kakak perempuan", "", R.drawable.ic_fam_older_sister, false)
         )

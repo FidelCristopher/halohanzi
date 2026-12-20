@@ -19,7 +19,7 @@ val bab26Stage4Part1Exercises = listOf(
         audioToSpeak = "告诉",
         pictureOptions = listOf(
             PictureOption("u26_s4_p1_opt1", "memberitahu", "", R.drawable.art_med_healthy, true),
-            PictureOption("u26_s4_p1_opt2", "sakit", "", R.drawable.ic_med_headache, false),
+            PictureOption("u26_s4_p1_opt2", "sakit", "", R.drawable.art_med_headache, false),
             PictureOption("u26_s4_p1_opt3", "obat", "", R.drawable.art_med_pharmacy, false),
             PictureOption("u26_s4_p1_opt4", "ranjang", "", R.drawable.art_med_bed_rest, false)
         )
@@ -110,7 +110,7 @@ val bab26Stage4Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u26_s4_p1_opt7_1", "harapan sembuh", "", R.drawable.art_med_healthy, true),
             PictureOption("u26_s4_p1_opt7_2", "demam", "", R.drawable.ic_med_thermometer_fever, false),
-            PictureOption("u26_s4_p1_opt7_3", "pusing", "", R.drawable.ic_med_headache, false),
+            PictureOption("u26_s4_p1_opt7_3", "pusing", "", R.drawable.art_med_headache, false),
             PictureOption("u26_s4_p1_opt7_4", "istirahat", "", R.drawable.ic_med_rest_sleep, false)
         )
     ),
@@ -171,7 +171,7 @@ val bab26Stage4Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u26_s4_p2_opt1", "sembuh", "", R.drawable.art_med_healthy, true),
             PictureOption("u26_s4_p2_opt2", "demam", "", R.drawable.ic_med_thermometer_fever, false),
-            PictureOption("u26_s4_p2_opt3", "pusing", "", R.drawable.ic_med_headache, false),
+            PictureOption("u26_s4_p2_opt3", "pusing", "", R.drawable.art_med_headache, false),
             PictureOption("u26_s4_p2_opt4", "ranjang", "", R.drawable.art_med_bed_rest, false)
         )
     ),
@@ -261,7 +261,7 @@ val bab26Stage4Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u26_s4_p2_opt7_1", "sehat", "", R.drawable.art_med_healthy, true),
             PictureOption("u26_s4_p2_opt7_2", "demam", "", R.drawable.ic_med_thermometer_fever, false),
-            PictureOption("u26_s4_p2_opt7_3", "pusing", "", R.drawable.ic_med_headache, false),
+            PictureOption("u26_s4_p2_opt7_3", "pusing", "", R.drawable.art_med_headache, false),
             PictureOption("u26_s4_p2_opt7_4", "ranjang", "", R.drawable.art_med_bed_rest, false)
         )
     ),

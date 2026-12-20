@@ -242,7 +242,7 @@ val bab54Stage1Part2Exercises = listOf(
         correctAnswer = "mesti",
         audioToSpeak = "得",
         pictureOptions = listOf(
-            PictureOption("u54_s1_p2_opt7_1", "mesti", "", R.drawable.ic_work_clipboard_task, true),
+            PictureOption("u54_s1_p2_opt7_1", "mesti", "", R.drawable.art_work_clipboard, true),
             PictureOption("u54_s1_p2_opt7_2", "murid", "", R.drawable.art_person_murid, false),
             PictureOption("u54_s1_p2_opt7_3", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u54_s1_p2_opt7_4", "nenek", "", R.drawable.art_fam_grandmother, false)

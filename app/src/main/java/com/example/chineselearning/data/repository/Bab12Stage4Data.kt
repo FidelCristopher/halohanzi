@@ -260,7 +260,7 @@ val bab12Stage4Part2Exercises = listOf(
         audioToSpeak = "没事",
         pictureOptions = listOf(
             PictureOption("u12_s4_p2_opt7_1", "tidak masalah", "", R.drawable.ic_work_no_problem, true),
-            PictureOption("u12_s4_p2_opt7_2", "ada urusan", "", R.drawable.ic_work_clipboard_task, false),
+            PictureOption("u12_s4_p2_opt7_2", "ada urusan", "", R.drawable.art_work_clipboard, false),
             PictureOption("u12_s4_p2_opt7_3", "bekerja", "", R.drawable.ic_work_job, false),
             PictureOption("u12_s4_p2_opt7_4", "terima kasih", "", R.drawable.ic_handshake, false)
         )

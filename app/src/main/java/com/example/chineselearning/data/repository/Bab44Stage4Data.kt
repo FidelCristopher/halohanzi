@@ -108,7 +108,7 @@ val bab44Stage4Part1Exercises = listOf(
         correctAnswer = "berencana",
         audioToSpeak = "打算",
         pictureOptions = listOf(
-            PictureOption("u44_s4_p1_opt7_1", "berencana", "", R.drawable.ic_work_clipboard_task, true),
+            PictureOption("u44_s4_p1_opt7_1", "berencana", "", R.drawable.art_work_clipboard, true),
             PictureOption("u44_s4_p1_opt7_2", "beras", "", R.drawable.ic_food_rice, false),
             PictureOption("u44_s4_p1_opt3", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u44_s4_p1_opt4", "anak", "", R.drawable.art_child_boy, false)

@@ -242,7 +242,7 @@ val bab55Stage4Part2Exercises = listOf(
         correctAnswer = "studi luar negeri",
         audioToSpeak = "留学",
         pictureOptions = listOf(
-            PictureOption("u55_s4_p2_opt7_1", "studi luar negeri", "", R.drawable.ic_tour_passport_abroad, true),
+            PictureOption("u55_s4_p2_opt7_1", "studi luar negeri", "", R.drawable.art_tour_passport, true),
             PictureOption("u55_s4_p2_opt7_2", "peduli", "", R.drawable.art_rel_care, false),
             PictureOption("u55_s4_p2_opt7_3", "nenek", "", R.drawable.art_fam_grandmother, false),
             PictureOption("u55_s4_p2_opt7_4", "dingin", "", R.drawable.art_weather_cold, false)

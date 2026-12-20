@@ -109,7 +109,7 @@ val bab39Stage4Part1Exercises = listOf(
         audioToSpeak = "国家",
         pictureOptions = listOf(
             PictureOption("u39_s4_p1_opt7_1", "negara", "", R.drawable.art_tour_travel, true),
-            PictureOption("u39_s4_p1_opt7_2", "paspor", "", R.drawable.ic_tour_passport_abroad, false),
+            PictureOption("u39_s4_p1_opt7_2", "paspor", "", R.drawable.art_tour_passport, false),
             PictureOption("u39_s4_p1_opt7_3", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u39_s4_p1_opt7_4", "anak", "", R.drawable.art_child_girl, false)
         )

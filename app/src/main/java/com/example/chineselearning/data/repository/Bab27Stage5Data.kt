@@ -20,7 +20,7 @@ val bab27Stage5Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u27_s5_p1_opt1", "melukis", "", R.drawable.art_hobby_painting, true),
             PictureOption("u27_s5_p1_opt2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u27_s5_p1_opt3", "burung", "", R.drawable.ic_nature_bird_singing, false),
+            PictureOption("u27_s5_p1_opt3", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u27_s5_p1_opt4", "internet", "", R.drawable.ic_digi_surf_internet, false)
         )
     ),
@@ -109,7 +109,7 @@ val bab27Stage5Part1Exercises = listOf(
         audioToSpeak = "花",
         pictureOptions = listOf(
             PictureOption("u27_s5_p1_opt7_1", "bunga", "", R.drawable.art_nature_flower, true),
-            PictureOption("u27_s5_p1_opt7_2", "burung", "", R.drawable.ic_nature_bird_singing, false),
+            PictureOption("u27_s5_p1_opt7_2", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u27_s5_p1_opt7_3", "melukis", "", R.drawable.art_hobby_painting, false),
             PictureOption("u27_s5_p1_opt7_4", "foto", "", R.drawable.art_digi_camera, false)
         )
@@ -171,7 +171,7 @@ val bab27Stage5Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u27_s5_p2_opt1", "internet", "", R.drawable.ic_digi_surf_internet, true),
             PictureOption("u27_s5_p2_opt2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u27_s5_p2_opt3", "burung", "", R.drawable.ic_nature_bird_singing, false),
+            PictureOption("u27_s5_p2_opt3", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u27_s5_p2_opt4", "musik", "", R.drawable.art_digi_music_sing, false)
         )
     ),

@@ -109,7 +109,7 @@ val bab14Stage5Part1Exercises = listOf(
         audioToSpeak = "喜欢",
         pictureOptions = listOf(
             PictureOption("u14_s5_p1_opt7_1", "suka", "", R.drawable.ic_hobby_like, true),
-            PictureOption("u14_s5_p1_opt7_2", "benci", "", R.drawable.ic_mod_wrong, false),
+            PictureOption("u14_s5_p1_opt7_2", "benci", "", R.drawable.art_mod_wrong, false),
             PictureOption("u14_s5_p1_opt7_3", "tidur", "", R.drawable.art_action_sleep, false),
             PictureOption("u14_s5_p1_opt7_4", "makan", "", R.drawable.ic_food_rice, false)
         )
