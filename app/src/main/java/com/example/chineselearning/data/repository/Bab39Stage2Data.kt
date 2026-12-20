@@ -170,7 +170,7 @@ val bab39Stage2Part2Exercises = listOf(
         audioToSpeak = "欢迎",
         pictureOptions = listOf(
             PictureOption("u39_s2_p2_opt1", "menyambut", "", R.drawable.ic_etq_welcome, true),
-            PictureOption("u39_s2_p2_opt2", "kado", "", R.drawable.ic_etq_gift_giving, false),
+            PictureOption("u39_s2_p2_opt2", "kado", "", R.drawable.art_etq_gift, false),
             PictureOption("u39_s2_p2_opt3", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u39_s2_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
@@ -259,7 +259,7 @@ val bab39Stage2Part2Exercises = listOf(
         correctAnswer = "kado / hadiah",
         audioToSpeak = "礼物",
         pictureOptions = listOf(
-            PictureOption("u39_s2_p2_opt7_1", "kado / hadiah", "", R.drawable.ic_etq_gift_giving, true),
+            PictureOption("u39_s2_p2_opt7_1", "kado / hadiah", "", R.drawable.art_etq_gift, true),
             PictureOption("u39_s2_p2_opt7_2", "menyambut", "", R.drawable.ic_etq_welcome, false),
             PictureOption("u39_s2_p2_opt7_3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u39_s2_p2_opt7_4", "dokter", "", R.drawable.art_person_dokter, false)

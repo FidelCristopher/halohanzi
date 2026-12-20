@@ -111,7 +111,7 @@ val bab29Stage1Part1Exercises = listOf(
             PictureOption("u29_s1_p1_opt7_1", "maka", "", R.drawable.ic_log_cause_effect, true),
             PictureOption("u29_s1_p1_opt7_2", "tetapi", "", R.drawable.ic_log_contrast_switch, false),
             PictureOption("u29_s1_p1_opt7_3", "tanya kenapa", "", R.drawable.art_log_question, false),
-            PictureOption("u29_s1_p1_opt7_4", "hadiah", "", R.drawable.ic_etq_gift_giving, false)
+            PictureOption("u29_s1_p1_opt7_4", "hadiah", "", R.drawable.art_etq_gift, false)
         )
     ),
 

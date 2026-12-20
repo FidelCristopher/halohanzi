@@ -169,7 +169,7 @@ val bab39Stage5Part2Exercises = listOf(
         correctAnswer = "hari raya",
         audioToSpeak = "节日",
         pictureOptions = listOf(
-            PictureOption("u39_s5_p2_opt1", "hari raya", "", R.drawable.ic_etq_gift_giving, true),
+            PictureOption("u39_s5_p2_opt1", "hari raya", "", R.drawable.art_etq_gift, true),
             PictureOption("u39_s5_p2_opt2", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u39_s5_p2_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u39_s5_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
@@ -260,7 +260,7 @@ val bab39Stage5Part2Exercises = listOf(
         audioToSpeak = "过节",
         pictureOptions = listOf(
             PictureOption("u39_s5_p2_opt7_1", "merayakan hari raya", "", R.drawable.ic_etq_welcome_door, true),
-            PictureOption("u39_s5_p2_opt7_2", "kado", "", R.drawable.ic_etq_gift_giving, false),
+            PictureOption("u39_s5_p2_opt7_2", "kado", "", R.drawable.art_etq_gift, false),
             PictureOption("u39_s5_p2_opt7_3", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u39_s5_p2_opt7_4", "anak", "", R.drawable.art_child_girl, false)
         )

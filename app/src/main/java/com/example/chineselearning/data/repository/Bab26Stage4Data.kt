@@ -20,7 +20,7 @@ val bab26Stage4Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u26_s4_p1_opt1", "memberitahu", "", R.drawable.art_med_healthy, true),
             PictureOption("u26_s4_p1_opt2", "sakit", "", R.drawable.ic_med_headache, false),
-            PictureOption("u26_s4_p1_opt3", "obat", "", R.drawable.ic_med_pharmacy_drug, false),
+            PictureOption("u26_s4_p1_opt3", "obat", "", R.drawable.art_med_pharmacy, false),
             PictureOption("u26_s4_p1_opt4", "ranjang", "", R.drawable.art_med_bed_rest, false)
         )
     ),

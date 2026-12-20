@@ -19,7 +19,7 @@ val bab33Stage1Part1Exercises = listOf(
         audioToSpeak = "衬衫",
         pictureOptions = listOf(
             PictureOption("u33_s1_p1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, true),
-            PictureOption("u33_s1_p1_opt2", "celana", "", R.drawable.ic_cloth_pants, false),
+            PictureOption("u33_s1_p1_opt2", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u33_s1_p1_opt3", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u33_s1_p1_opt4", "kakek", "", R.drawable.art_fam_grandfather, false)
         )
@@ -170,7 +170,7 @@ val bab33Stage1Part2Exercises = listOf(
         audioToSpeak = "上衣",
         pictureOptions = listOf(
             PictureOption("u33_s1_p2_opt1", "baju atasan", "", R.drawable.art_cloth_shirt, true),
-            PictureOption("u33_s1_p2_opt2", "celana", "", R.drawable.ic_cloth_pants, false),
+            PictureOption("u33_s1_p2_opt2", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u33_s1_p2_opt3", "anak perempuan", "", R.drawable.art_child_girl, false),
             PictureOption("u33_s1_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )

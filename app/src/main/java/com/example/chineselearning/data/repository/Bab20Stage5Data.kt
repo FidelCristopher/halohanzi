@@ -18,8 +18,8 @@ val bab20Stage5Part1Exercises = listOf(
         correctAnswer = "sebelah kiri",
         audioToSpeak = "左边",
         pictureOptions = listOf(
-            PictureOption("u20_s5_p1_opt1", "sebelah kiri", "", R.drawable.ic_pos_left, true),
-            PictureOption("u20_s5_p1_opt2", "sebelah kanan", "", R.drawable.ic_pos_right, false),
+            PictureOption("u20_s5_p1_opt1", "sebelah kiri", "", R.drawable.art_pos_left, true),
+            PictureOption("u20_s5_p1_opt2", "sebelah kanan", "", R.drawable.art_pos_right, false),
             PictureOption("u20_s5_p1_opt3", "di depan", "", R.drawable.art_pos_front, false),
             PictureOption("u20_s5_p1_opt4", "di belakang", "", R.drawable.ic_pos_back, false)
         )
@@ -110,8 +110,8 @@ val bab20Stage5Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u20_s5_p1_opt7_1", "di depan", "", R.drawable.art_pos_front, true),
             PictureOption("u20_s5_p1_opt7_2", "di belakang", "", R.drawable.ic_pos_back, false),
-            PictureOption("u20_s5_p1_opt7_3", "di kanan", "", R.drawable.ic_pos_right, false),
-            PictureOption("u20_s5_p1_opt7_4", "di kiri", "", R.drawable.ic_pos_left, false)
+            PictureOption("u20_s5_p1_opt7_3", "di kanan", "", R.drawable.art_pos_right, false),
+            PictureOption("u20_s5_p1_opt7_4", "di kiri", "", R.drawable.art_pos_left, false)
         )
     ),
 

@@ -20,8 +20,8 @@ val bab20Stage2Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u20_s2_p1_opt1", "di depan", "", R.drawable.art_pos_front, true),
             PictureOption("u20_s2_p1_opt2", "di belakang", "", R.drawable.ic_pos_back, false),
-            PictureOption("u20_s2_p1_opt3", "di kiri", "", R.drawable.ic_pos_left, false),
-            PictureOption("u20_s2_p1_opt4", "di kanan", "", R.drawable.ic_pos_right, false)
+            PictureOption("u20_s2_p1_opt3", "di kiri", "", R.drawable.art_pos_left, false),
+            PictureOption("u20_s2_p1_opt4", "di kanan", "", R.drawable.art_pos_right, false)
         )
     ),
 
@@ -110,8 +110,8 @@ val bab20Stage2Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u20_s2_p1_opt7_1", "di belakang", "", R.drawable.ic_pos_back, true),
             PictureOption("u20_s2_p1_opt7_2", "di depan", "", R.drawable.art_pos_front, false),
-            PictureOption("u20_s2_p1_opt7_3", "di kanan", "", R.drawable.ic_pos_right, false),
-            PictureOption("u20_s2_p1_opt7_4", "di kiri", "", R.drawable.ic_pos_left, false)
+            PictureOption("u20_s2_p1_opt7_3", "di kanan", "", R.drawable.art_pos_right, false),
+            PictureOption("u20_s2_p1_opt7_4", "di kiri", "", R.drawable.art_pos_left, false)
         )
     ),
 
@@ -169,7 +169,7 @@ val bab20Stage2Part2Exercises = listOf(
         correctAnswer = "samping / sebelah",
         audioToSpeak = "旁边",
         pictureOptions = listOf(
-            PictureOption("u20_s2_p2_opt1", "di samping", "", R.drawable.ic_pos_left, true),
+            PictureOption("u20_s2_p2_opt1", "di samping", "", R.drawable.art_pos_left, true),
             PictureOption("u20_s2_p2_opt2", "di atas", "", R.drawable.art_pos_up, false),
             PictureOption("u20_s2_p2_opt3", "di bawah", "", R.drawable.art_pos_down, false),
             PictureOption("u20_s2_p2_opt4", "di dalam", "", R.drawable.art_pos_in, false)
@@ -259,7 +259,7 @@ val bab20Stage2Part2Exercises = listOf(
         correctAnswer = "sisi / arah",
         audioToSpeak = "面",
         pictureOptions = listOf(
-            PictureOption("u20_s2_p2_opt7_1", "sisi / arah", "", R.drawable.ic_pos_right, true),
+            PictureOption("u20_s2_p2_opt7_1", "sisi / arah", "", R.drawable.art_pos_right, true),
             PictureOption("u20_s2_p2_opt7_2", "di dalam", "", R.drawable.art_pos_in, false),
             PictureOption("u20_s2_p2_opt7_3", "di atas", "", R.drawable.art_pos_up, false),
             PictureOption("u20_s2_p2_opt7_4", "di bawah", "", R.drawable.art_pos_down, false)

@@ -19,7 +19,7 @@ val bab28Stage3Part1Exercises = listOf(
         audioToSpeak = "这么",
         pictureOptions = listOf(
             PictureOption("u28_s3_p1_opt1", "sebegini", "", R.drawable.ic_gram_manner_so_much, true),
-            PictureOption("u28_s3_p1_opt2", "waktu", "", R.drawable.ic_gram_timeline_future, false),
+            PictureOption("u28_s3_p1_opt2", "waktu", "", R.drawable.art_gram_future, false),
             PictureOption("u28_s3_p1_opt3", "skala", "", R.drawable.art_gram_compare_scale, false),
             PictureOption("u28_s3_p1_opt4", "podium", "", R.drawable.ic_gram_superlative_podium, false)
         )
@@ -111,7 +111,7 @@ val bab28Stage3Part1Exercises = listOf(
             PictureOption("u28_s3_p1_opt7_1", "seperti ini", "", R.drawable.ic_gram_manner_running, true),
             PictureOption("u28_s3_p1_opt7_2", "begitu banyak", "", R.drawable.ic_gram_manner_so_much, false),
             PictureOption("u28_s3_p1_opt7_3", "kecepatan", "", R.drawable.art_gram_speedometer, false),
-            PictureOption("u28_s3_p1_opt7_4", "waktu", "", R.drawable.ic_gram_timeline_future, false)
+            PictureOption("u28_s3_p1_opt7_4", "waktu", "", R.drawable.art_gram_future, false)
         )
     ),
 
@@ -170,7 +170,7 @@ val bab28Stage3Part2Exercises = listOf(
         audioToSpeak = "那么",
         pictureOptions = listOf(
             PictureOption("u28_s3_p2_opt1", "sebegitu", "", R.drawable.ic_gram_manner_so_much, true),
-            PictureOption("u28_s3_p2_opt2", "waktu", "", R.drawable.ic_gram_timeline_future, false),
+            PictureOption("u28_s3_p2_opt2", "waktu", "", R.drawable.art_gram_future, false),
             PictureOption("u28_s3_p2_opt3", "kecepatan", "", R.drawable.art_gram_speedometer, false),
             PictureOption("u28_s3_p2_opt4", "skala", "", R.drawable.art_gram_compare_scale, false)
         )
@@ -262,7 +262,7 @@ val bab28Stage3Part2Exercises = listOf(
             PictureOption("u28_s3_p2_opt7_1", "seperti itu", "", R.drawable.ic_gram_manner_running, true),
             PictureOption("u28_s3_p2_opt7_2", "begitu banyak", "", R.drawable.ic_gram_manner_so_much, false),
             PictureOption("u28_s3_p2_opt7_3", "derajat", "", R.drawable.art_gram_speedometer, false),
-            PictureOption("u28_s3_p2_opt7_4", "waktu", "", R.drawable.ic_gram_timeline_future, false)
+            PictureOption("u28_s3_p2_opt7_4", "waktu", "", R.drawable.art_gram_future, false)
         )
     ),
 

@@ -18,8 +18,8 @@ val bab37Stage1Part1Exercises = listOf(
         correctAnswer = "timur",
         audioToSpeak = "东",
         pictureOptions = listOf(
-            PictureOption("u37_s1_p1_opt1", "timur", "", R.drawable.ic_pos_right, true),
-            PictureOption("u37_s1_p1_opt2", "barat", "", R.drawable.ic_pos_left, false),
+            PictureOption("u37_s1_p1_opt1", "timur", "", R.drawable.art_pos_right, true),
+            PictureOption("u37_s1_p1_opt2", "barat", "", R.drawable.art_pos_left, false),
             PictureOption("u37_s1_p1_opt3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u37_s1_p1_opt4", "kakek", "", R.drawable.art_fam_grandfather, false)
         )
@@ -108,8 +108,8 @@ val bab37Stage1Part1Exercises = listOf(
         correctAnswer = "arah timur",
         audioToSpeak = "东方",
         pictureOptions = listOf(
-            PictureOption("u37_s1_p1_opt7_1", "arah timur", "", R.drawable.ic_pos_right, true),
-            PictureOption("u37_s1_p1_opt7_2", "barat", "", R.drawable.ic_pos_left, false),
+            PictureOption("u37_s1_p1_opt7_1", "arah timur", "", R.drawable.art_pos_right, true),
+            PictureOption("u37_s1_p1_opt7_2", "barat", "", R.drawable.art_pos_left, false),
             PictureOption("u37_s1_p1_opt7_3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u37_s1_p1_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
         )
@@ -169,8 +169,8 @@ val bab37Stage1Part2Exercises = listOf(
         correctAnswer = "barat",
         audioToSpeak = "西",
         pictureOptions = listOf(
-            PictureOption("u37_s1_p2_opt1", "barat", "", R.drawable.ic_pos_left, true),
-            PictureOption("u37_s1_p2_opt2", "timur", "", R.drawable.ic_pos_right, false),
+            PictureOption("u37_s1_p2_opt1", "barat", "", R.drawable.art_pos_left, true),
+            PictureOption("u37_s1_p2_opt2", "timur", "", R.drawable.art_pos_right, false),
             PictureOption("u37_s1_p2_opt3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u37_s1_p2_opt4", "guru", "", R.drawable.art_person_guru, false)
         )
@@ -259,8 +259,8 @@ val bab37Stage1Part2Exercises = listOf(
         correctAnswer = "arah barat",
         audioToSpeak = "西方",
         pictureOptions = listOf(
-            PictureOption("u37_s1_p2_opt7_1", "arah barat", "", R.drawable.ic_pos_left, true),
-            PictureOption("u37_s1_p2_opt7_2", "timur", "", R.drawable.ic_pos_right, false),
+            PictureOption("u37_s1_p2_opt7_1", "arah barat", "", R.drawable.art_pos_left, true),
+            PictureOption("u37_s1_p2_opt7_2", "timur", "", R.drawable.art_pos_right, false),
             PictureOption("u37_s1_p2_opt7_3", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u37_s1_p2_opt7_4", "anak", "", R.drawable.art_child_girl, false)
         )
