@@ -1892,6 +1892,105 @@ val hsk4UnitsPart1: List<UnitCourse> by lazy {
                     exercisesPart2 = bab74Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 75: Investasi, Pendapatan & Pembangunan Ekonomi (经济贸易、收入增长与发展)
+        UnitCourse(
+            id = "unit_75",
+            unitNumber = 75,
+            title = "Ekonomi & Pertumbuhan",
+            subtitle = "Ekonomi makro, perdagangan global, efisiensi biaya, pendapatan, dan tren pertumbuhan ekonomi",
+            bannerTitle = "Ekonomi & Pertumbuhan",
+            emoji = "🌐",
+            level = "Level 75 (HSK 4)",
+            story = stories.getOrElse(74) { stories.first() },
+            nodes = listOf(
+                PathNode("u75_n1", "Sumber Daya & Internasional", Color(0xFF00897B), NodeIconType.CAP, isCompleted = false, lessonId = "u75_l1"),
+                PathNode("u75_n2", "Gabung, Kurangi & Ringan", Color(0xFF00897B), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u75_l2"),
+                PathNode("u75_n3", "Turun, Biaya & Ekonomi", Color(0xFF00897B), NodeIconType.CAP, isCompleted = false, lessonId = "u75_l3"),
+                PathNode("u75_n4", "Global, Langka & Pendapatan", Color(0xFF00897B), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u75_l4"),
+                PathNode("u75_n5", "Turun, Tambah & Tumbuh", Color(0xFF00897B), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u75_l5"),
+                PathNode("u75_n6", "Kuis Cerita Bab 75", Color(0xFF00897B), NodeIconType.BOOK, isCompleted = false, lessonId = "u75_l1"),
+                PathNode("u75_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u75_l1"),
+                PathNode("u75_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u75_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u75_l1",
+                    title = "Fondasi Kosakata Inti Bab 75",
+                    subtitle = "Kosakata 掉, 丰富, 赶上, dan 国际",
+                    grammarNote = "Sumber daya & dinamika global: 掉 (diào - jatuh/turun), 丰富 (fēngfù - kaya/berlimpah), 赶上 (gǎnshàng - mengejar/bertepatan), 国际 (guójì - internasional).",
+                    newWords = listOf(
+                        Word("w75_1", "掉", "diào", "Jatuh / turun", "Perubahan", "掉在地上的硬币被弟弟捡起来了。", "Diào zài dìshang de yìngbì bèi dìdi jiǎn qǐlái le.", "Koin yang jatuh ke lantai segera dipungut adik."),
+                        Word("w75_2", "丰富", "fēngfù", "Kaya / berlimpah", "Sumber Daya", "这个地区拥有非常丰富的自然资源。", "Zhège dìqū yōngyǒu fēicháng fēngfù de zìrán zīyuán.", "Kawasan ini memiliki sumber daya alam yang berlimpah."),
+                        Word("w75_3", "赶上", "gǎnshàng", "Mengejar / bertepatan", "Kemajuan", "我们要不断学习才能赶上时代发展。", "Wǒmen yào búduàn xuéxí cáinéng gǎnshàng shídài fāzhǎn.", "Kita harus terus belajar agar mengikuti perkembangan zaman."),
+                        Word("w75_4", "国际", "guójì", "Internasional", "Global", "我们公司积极拓展国际经济贸易合作。", "Wǒmen gōngsī jījí tuòzhǎn guójì jīngjì màoyì hézuò.", "Perusahaan kami aktif memperluas perdagangan internasional.")
+                    ),
+                    exercises = bab75Stage1Part1Exercises,
+                    exercisesPart1 = bab75Stage1Part1Exercises,
+                    exercisesPart2 = bab75Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u75_l2",
+                    title = "Ekspansi Konteks & Kolokasi Bab 75",
+                    subtitle = "Kosakata 加入, 减, 减轻, dan 减少",
+                    grammarNote = "Kolaborasi & efisiensi: 加入 (jiārù - bergabung), 减 (jiǎn - mengurangi/kurang), 减轻 (jiǎnqīng - meringankan beban), 减少 (jiǎnshǎo - mengurangi/berkurang).",
+                    newWords = listOf(
+                        Word("w75_5", "加入", "jiārù", "Bergabung / menambahkan", "Kerja Sama", "越来越多国家加入了绿色经济合作。", "Yuèláiyuè duō guójiā jiārù le lǜsè jīngjì hézuò.", "Semakin banyak negara bergabung dalam ekonomi hijau."),
+                        Word("w75_6", "减", "jiǎn", "Mengurangi / kurang", "Hitungan", "今天促销消费满两百元直接减三十。", "Jīntiān cùxiāo xiāofèi mǎn liǎngbǎiyuán zhíjiē jiǎn sānshí.", "Promo hari ini belanja 200 yuan langsung dikurangi 30."),
+                        Word("w75_7", "减轻", "jiǎnqīng", "Meringankan beban", "Kebijakan", "这项新政策有效减轻了企业的负担。", "Zhèxiàng xīn zhèngcè yǒuxiào jiǎnqīng le qǐyè de fùdān.", "Kebijakan baru ini efektif meringankan beban usaha."),
+                        Word("w75_8", "减少", "jiǎnshǎo", "Mengurangi / berkurang", "Efisiensi", "优化生产流程有助于减少材料浪费。", "Yōuhuà shēngchǎn liúchéng yǒuzhùyú jiǎnshǎo cáiliào làngfèi.", "Optimalisasi proses produksi mengurangi pemborosan bahan.")
+                    ),
+                    exercises = bab75Stage2Part1Exercises,
+                    exercisesPart1 = bab75Stage2Part1Exercises,
+                    exercisesPart2 = bab75Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u75_l3",
+                    title = "Aplikasi Kalimat & Wacana Bab 75",
+                    subtitle = "Kosakata 降, 降低, 经济, dan 零下",
+                    grammarNote = "Penurunan biaya & ekonomi: 降 (jiàng - turun), 降低 (jiàngdī - menurunkan biaya/tingkat), 经济 (jīngjì - ekonomi/ekonomis), 零下 (língxià - di bawah nol).",
+                    newWords = listOf(
+                        Word("w75_9", "降", "jiàng", "Turun / menurunkan", "Perubahan", "随着技术成熟手机价格降了不少。", "Suízhe jìshù chéngshú shǒujī jiàgé jiàng le bùshǎo.", "Seiring matangnya teknologi harga ponsel turun banyak."),
+                        Word("w75_10", "降低", "jiàngdī", "Menurunkan biaya", "Efisiensi", "采用智能设备成功降低了生产成本。", "Cǎiyòng zhìnéng shèbèi chénggōng jiàngdī le shēngchǎn chéngběn.", "Pemakaian alat pintar berhasil menurunkan biaya produksi."),
+                        Word("w75_11", "经济", "jīngjì", "Ekonomi / ekonomis", "Ekonomi", "数字经济推动了新兴产业快速发展。", "Shùzì jīngjì tuīdòng le xīnxīng chǎnyè kuàisù fāzhǎn.", "Ekonomi digital mendorong pertumbuhan pesat industri baru."),
+                        Word("w75_12", "零下", "língxià", "Di bawah nol", "Suhu", "北方冬天气温常常低到零下十度。", "Běifāng dōngtiān qìwēn chángcháng dī dào língxià shídù.", "Musim dingin di utara suhu sering turun hingga minus sepuluh.")
+                    ),
+                    exercises = bab75Stage3Part1Exercises,
+                    exercisesPart1 = bab75Stage3Part1Exercises,
+                    exercisesPart2 = bab75Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u75_l4",
+                    title = "Pendalaman Nuansa & Struktur Bab 75",
+                    subtitle = "Kosakata 内, 全球, 少见, dan 收入",
+                    grammarNote = "Skala global & kesejahteraan: 内 (nèi - dalam kurun/di dalam), 全球 (quánqiú - global), 少见 (shǎojiàn - langka), 收入 (shōurù - pendapatan).",
+                    newWords = listOf(
+                        Word("w75_13", "内", "nèi", "Di dalam / dalam kurun", "Waktu", "三个工作日内银行将办理好申请。", "Sānge gōngzuòrì nèi yínháng jiāng bànlǐ hǎo shēnqǐng.", "Dalam tiga hari kerja bank akan memproses pengajuan."),
+                        Word("w75_14", "全球", "quánqiú", "Seluruh dunia / global", "Global", "这个创新品牌在全球拥有数百万用户。", "Zhège chuàngxīn pǐnpái zài quánqiú yōngyǒu shùbǎiwàn yònghù.", "Merek inovatif ini memiliki jutaan pengguna di seluruh dunia."),
+                        Word("w75_15", "少见", "shǎojiàn", "Langka / jarang ditemui", "Sifat", "如此快速的经济增长速度十分少见。", "Rúcǐ kuàisù de jīngjì zēngzhǎng sùdù shífēn shǎojiàn.", "Laju pertumbuhan ekonomi secepat ini sangat jarang ditemui."),
+                        Word("w75_16", "收入", "shōurù", "Pendapatan / pemasukan", "Ekonomi", "近几年居民的平均收入提高了不少。", "Jìn jǐnián jūmín de píngjūn shōurù tígāo le bùshǎo.", "Beberapa tahun terakhir pendapatan rata-rata warga meningkat.")
+                    ),
+                    exercises = bab75Stage4Part1Exercises,
+                    exercisesPart1 = bab75Stage4Part1Exercises,
+                    exercisesPart2 = bab75Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u75_l5",
+                    title = "Sintesis & Evaluasi Akhir Bab 75",
+                    subtitle = "Kosakata 下降, 增加, 增长, dan 至少",
+                    grammarNote = "Indikator arah pertumbuhan: 下降 (xiàjiàng - menurun), 增加 (zēngjiā - menambah/meningkat), 增长 (zēngzhǎng - bertumbuh), 至少 (zhìshǎo - setidaknya).",
+                    newWords = listOf(
+                        Word("w75_17", "下降", "xiàjiàng", "Menurun / turun", "Tren", "今年公司的运营成本下降了百分之十。", "Jīnnián gōngsī de yùnyíng chéngběn xiàjiàng le bǎifēnzhīshí.", "Tahun ini biaya operasional perusahaan turun sepuluh persen."),
+                        Word("w75_18", "增加", "zēngjiā", "Menambah / meningkat", "Tren", "新园区建设为当地增加了就业机会。", "Xīn yuánqū jiànshè wèi dāngdì zēngjiā le jiùyè jīhuì.", "Kawasan industri baru menambah banyak lapangan kerja."),
+                        Word("w75_19", "增长", "zēngzhǎng", "Bertumbuh / meningkat", "Tren", "今年出口额比去年增长了百分之二十。", "Jīnnián chūkǒu'é bǐ qùnián zēngzhǎng le bǎifēnzhī'èrshí.", "Volume ekspor tahun ini bertumbuh dua puluh persen."),
+                        Word("w75_20", "至少", "zhìshǎo", "Setidaknya", "Adverbia", "每个月我们至少应该存下百分之二十。", "Měigèyuè wǒmen zhìshǎo yīnggāi cúnxià bǎifēnzhī'èrshí.", "Setiap bulan kita sebaiknya menabung setidaknya 20 persen.")
+                    ),
+                    exercises = bab75Stage5Part1Exercises,
+                    exercisesPart1 = bab75Stage5Part1Exercises,
+                    exercisesPart2 = bab75Stage5Part2Exercises
+                )
+            )
         )
     )
 }
