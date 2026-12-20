@@ -800,6 +800,105 @@ val hsk4UnitsPart2: List<UnitCourse> by lazy {
                     exercisesPart2 = bab88Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 89: Rumah Tangga, Perabot & Kebersihan (居家生活、日用器具与整理)
+        UnitCourse(
+            id = "unit_89",
+            unitNumber = 89,
+            title = "Rumah Tangga, Perabot & Kebersihan",
+            subtitle = "Perlengkapan rumah tangga, perabotan, pekerjaan rumah, kerapian, dan kenyamanan domestik",
+            bannerTitle = "Rumah Tangga & Kebersihan",
+            emoji = "🛋️",
+            level = "Level 89 (HSK 4)",
+            story = stories.getOrElse(88) { stories.first() },
+            nodes = listOf(
+                PathNode("u89_n1", "Lap, Kantong & Kotak", Color(0xFF7C3AED), NodeIconType.CAP, isCompleted = false, lessonId = "u89_l1"),
+                PathNode("u89_n2", "Perabot, Cermin & Acara", Color(0xFF7C3AED), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u89_l2"),
+                PathNode("u89_n3", "Sampah, Rapi & Handuk", Color(0xFF7C3AED), NodeIconType.CAP, isCompleted = false, lessonId = "u89_l3"),
+                PathNode("u89_n4", "Pingpong, Beres & Ember", Color(0xFF7C3AED), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u89_l4"),
+                PathNode("u89_n5", "Kunci, Tata & Teruskan", Color(0xFF7C3AED), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u89_l5"),
+                PathNode("u89_n6", "Kuis Cerita Bab 89", Color(0xFF7C3AED), NodeIconType.BOOK, isCompleted = false, lessonId = "u89_l1"),
+                PathNode("u89_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u89_l1"),
+                PathNode("u89_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u89_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u89_l1",
+                    title = "Fondasi Kosakata Inti Bab 89",
+                    subtitle = "Kosakata 擦, 袋子, 关键, dan 盒子",
+                    grammarNote = "Kalimat 把 & pelengkap hasil kebersihan: 擦 (cā - mengelap), 袋子 (dàizi - tas/kantong), 关键 (guānjiàn - kunci/krusial), 盒子 (hézi - kotak). Gunakan 擦干净, 擦亮, 放回原处.",
+                    newWords = listOf(
+                        Word("w89_1", "擦", "cā", "Mengelap / menyeka", "Kerja", "吃完晚饭后，请把餐桌擦干净。", "Chīwán wǎnfàn hòu, qǐng bǎ cānzhuō cā gānjìng.", "Setelah makan malam, tolong lap meja makan hingga bersih."),
+                        Word("w89_2", "袋子", "dàizi", "Tas / kantong", "Benda", "去超市购物时，最好自带环保袋子。", "Qù chāoshì gòuwù shí, zuìhǎo zìdài huánbǎo dàizi.", "Saat belanja di supermarket sebaiknya bawa tas ramah lingkungan."),
+                        Word("w89_3", "关键", "guānjiàn", "Kunci / krusial", "Sifat", "保持整齐的关键是把东西放回原处。", "Bǎochí zhěngqí de guānjiàn shì bǎ dōngxi fànghuí yuánchù.", "Kunci menjaga kerapian adalah mengembalikan barang ke tempat semula."),
+                        Word("w89_4", "盒子", "hézi", "Kotak", "Benda", "我把小物品都收进了纸盒子里。", "Wǒ bǎ xiǎo wùpǐn dōu shōujìn le zhǐ hézi lǐ.", "Saya menyimpan semua barang kecil ke dalam kotak kertas.")
+                    ),
+                    exercises = bab89Stage1Part1Exercises,
+                    exercisesPart1 = bab89Stage1Part1Exercises,
+                    exercisesPart2 = bab89Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u89_l2",
+                    title = "Ekspansi Konteks & Kolokasi Bab 89",
+                    subtitle = "Kosakata 家具, 家庭, 镜子, dan 举办",
+                    grammarNote = "Tata letak perabot & kehidupan rumah: 家具 (jiājù - mebel/perabot), 家庭 (jiātíng - keluarga), 镜子 (jìngzi - cermin), 举办 (jǔbàn - menyelenggarakan). Gunakan kalimat eksistensial 摆着 / 挂着.",
+                    newWords = listOf(
+                        Word("w89_5", "家具", "jiājù", "Perabot / mebel", "Benda", "新家客厅里摆着一套简约木质家具。", "Xīnjiā kètīng lǐ bǎi zhe yí tào jiǎnyuē mùzhì jiājù.", "Di ruang tamu rumah baru tertata satu set mebel kayu."),
+                        Word("w89_6", "家庭", "jiātíng", "Keluarga", "Benda", "每个家庭成员都应该一起分担家务。", "Měigè jiātíng chéngyuán dōu yīnggāi yìqǐ fēndān jiāwù.", "Setiap anggota keluarga hendaknya berbagi pekerjaan rumah."),
+                        Word("w89_7", "镜子", "jìngzi", "Cermin", "Benda", "洗手间墙上挂着一面圆镜子。", "Xǐshǒujiān qiáng shàng guà zhe yí miàn yuán jìngzi.", "Di dinding kamar mandi tergantung sebuah cermin bulat."),
+                        Word("w89_8", "举办", "jǔbàn", "Menyelenggarakan", "Kerja", "这个周末我们打算在家举办家庭聚会。", "Zhège zhōumò wǒmen dǎsuàn zài jiā jǔbàn jiātíng jùhuì.", "Akhir pekan ini kami berencana mengadakan kumpul keluarga.")
+                    ),
+                    exercises = bab89Stage2Part1Exercises,
+                    exercisesPart1 = bab89Stage2Part1Exercises,
+                    exercisesPart2 = bab89Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u89_l3",
+                    title = "Aplikasi Kalimat & Wacana Bab 89",
+                    subtitle = "Kosakata 垃圾, 老家, 乱, dan 毛巾",
+                    grammarNote = "Kebersihan harian & kerapian: 垃圾 (lājī - sampah), 老家 (lǎojiā - kampung halaman), 乱 (luàn - berantakan), 毛巾 (máojīn - handuk). Perhatikan satuan 条 untuk handuk.",
+                    newWords = listOf(
+                        Word("w89_9", "垃圾", "lājī", "Sampah", "Benda", "请把垃圾分类后放进对应的桶里。", "Qǐng bǎ lājī fēnlèi hòu fàngjìn duìyìng de tǒng lǐ.", "Tolong pilah sampah lalu buang ke tong yang sesuai."),
+                        Word("w89_10", "老家", "lǎojiā", "Kampung halaman", "Benda", "每年春节我们全家都回老家看望爷爷奶奶。", "Měinián chūnjié wǒmen quánjiā dōu huí lǎojiā kànwàng yéye nǎinai.", "Setiap Imlek kami pulang kampung menjenguk kakek nenek."),
+                        Word("w89_11", "乱", "luàn", "Berantakan", "Sifat", "书桌上太乱了，赶紧收拾整齐吧。", "Shūzhuō shàng tài luàn le, gǎnjǐn shōushi zhěngqí ba.", "Meja belajar terlalu berantakan, ayo cepat rapikan."),
+                        Word("w89_12", "毛巾", "máojīn", "Handuk", "Benda", "洗完脸后，把湿毛巾挂在阳台晾干。", "Xǐwán liǎn hòu, bǎ shī máojīn guà zài yángtái liànggān.", "Setelah cuci muka, gantung handuk basah di balkon.")
+                    ),
+                    exercises = bab89Stage3Part1Exercises,
+                    exercisesPart1 = bab89Stage3Part1Exercises,
+                    exercisesPart2 = bab89Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u89_l4",
+                    title = "Pendalaman Nuansa & Struktur Bab 89",
+                    subtitle = "Kosakata 乒乓球, 稍微, 收拾, dan 桶",
+                    grammarNote = "Aktivitas rumah & merapikan: 乒乓球 (pīngpāngqiú - pingpong), 稍微 (shāowēi - sedikit), 收拾 (shōushi - merapikan/mengemas), 桶 (tǒng - ember/tong).",
+                    newWords = listOf(
+                        Word("w89_13", "乒乓球", "pīngpāngqiú", "Tenis meja / pingpong", "Benda", "收拾完房间后，爸爸带我去打乒乓球。", "Shōushi wán fángjiān hòu, bàba dài wǒ qù dǎ pīngpāngqiú.", "Usai merapikan kamar, ayah mengajak saya main pingpong."),
+                        Word("w89_14", "稍微", "shāowēi", "Sedikit / agak", "Keterangan", "把沙发往左稍微挪一点，客厅更宽敞。", "Bǎ shāfā wǎng zuǒ shāowēi nuó yìdiǎn, kètīng gèng kuānchǎng.", "Geser sofa sedikit ke kiri agar ruang tamu lebih lega."),
+                        Word("w89_15", "收拾", "shōushi", "Merapikan / mengemas", "Kerja", "睡前弟弟总是自己把书包和玩具收拾好。", "Shuìqián dìdi zǒngshì zìjǐ bǎ shūbāo hé wánjù shōushi hǎo.", "Sebelum tidur adik selalu merapikan tas dan mainannya."),
+                        Word("w89_16", "桶", "tǒng", "Ember / tong", "Benda", "爸爸接了一桶清水准备拖地。", "Bàba jiē le yì tǒng qīngshuǐ zhǔnbèi tuōdì.", "Ayah mengisi satu ember air bersih untuk mengepel.")
+                    ),
+                    exercises = bab89Stage4Part1Exercises,
+                    exercisesPart1 = bab89Stage4Part1Exercises,
+                    exercisesPart2 = bab89Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u89_l5",
+                    title = "Sintesis & Evaluasi Akhir Bab 89",
+                    subtitle = "Kosakata 牙膏, 钥匙, 整理, dan 转发",
+                    grammarNote = "Sintesis perlengkapan harian & manajemen rumah: 牙膏 (yágāo - pasta gigi), 钥匙 (yàoshi - kunci), 整理 (zhěnglǐ - menata/merapikan), 转发 (zhuǎnfā - meneruskan pesan).",
+                    newWords = listOf(
+                        Word("w89_17", "牙膏", "yágāo", "Pasta gigi", "Benda", "洗手间的牙膏快用完了，记得去买一支。", "Xǐshǒujiān de yágāo kuài yòngwán le, jìde qù mǎi yì zhī.", "Pasta gigi di kamar mandi hampir habis, ingat beli satu."),
+                        Word("w89_18", "钥匙", "yàoshi", "Kunci", "Benda", "出门前检查一下家门钥匙带了没。", "Chūmén qián jiǎnchá yíxià jiā mén yàoshi dài le méi.", "Sebelum keluar periksa apakah kunci rumah sudah dibawa."),
+                        Word("w89_19", "整理", "zhěnglǐ", "Menata / merapikan", "Kerja", "每到周末我都把书架和衣柜整理干净。", "Měidào zhōumò wǒ dōu bǎ shūjià hé yīguì zhěnglǐ gānjìng.", "Setiap akhir pekan saya merapikan rak buku dan lemari."),
+                        Word("w89_20", "转发", "zhuǎnfā", "Meneruskan pesan", "Kerja", "我把这篇收纳技巧文章转发到家庭群。", "Wǒ bǎ zhè piān shōunà jìqiǎo wénzhāng zhuǎnfā dào jiātíng qún.", "Saya meneruskan artikel tips penyimpanan ini ke grup keluarga.")
+                    ),
+                    exercises = bab89Stage5Part1Exercises,
+                    exercisesPart1 = bab89Stage5Part1Exercises,
+                    exercisesPart2 = bab89Stage5Part2Exercises
+                )
+            )
         )
     )
 }
