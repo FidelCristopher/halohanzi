@@ -1295,6 +1295,105 @@ val hsk4UnitsPart2: List<UnitCourse> by lazy {
                     exercisesPart2 = bab93Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 94: Alam Semesta, Cuaca & Ekosistem (自然生态、气候变化与景物)
+        UnitCourse(
+            id = "unit_94",
+            unitNumber = 94,
+            title = "Alam Semesta, Cuaca & Ekosistem",
+            subtitle = "Iklim, cuaca ekstrem, musim, bentang alam, fenomena langit, dan dinamika ekosistem bumi",
+            bannerTitle = "Alam & Iklim",
+            emoji = "🌦️",
+            level = "Level 94 (HSK 4)",
+            story = stories.getOrElse(93) { stories.first() },
+            nodes = listOf(
+                PathNode("u94_n1", "Angin, Alam & Suhu Rendah", Color(0xFF7C3AED), NodeIconType.CAP, isCompleted = false, lessonId = "u94_l1"),
+                PathNode("u94_n2", "Cuaca Ekstrem & Musim", Color(0xFF7C3AED), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u94_l2"),
+                PathNode("u94_n3", "Hutan, Langit & Udara Sejuk", Color(0xFF7C3AED), NodeIconType.CAP, isCompleted = false, lessonId = "u94_l3"),
+                PathNode("u94_n4", "Iklim, Celsius & Tanah", Color(0xFF7C3AED), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u94_l4"),
+                PathNode("u94_n5", "Suhu, Kabut & Awan", Color(0xFF7C3AED), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u94_l5"),
+                PathNode("u94_n6", "Kuis Cerita Bab 94", Color(0xFF7C3AED), NodeIconType.BOOK, isCompleted = false, lessonId = "u94_l1"),
+                PathNode("u94_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u94_l1"),
+                PathNode("u94_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u94_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u94_l1",
+                    title = "Fondasi Kosakata Inti Bab 94",
+                    subtitle = "Kosakata 吹, 大自然, 倒, dan 低温",
+                    grammarNote = "Fondasi fenomena alam & cuaca: 吹 (chuī - bertiup/meniup), 大自然 (dàzìrán - alam semesta), 倒 (dào - justru/sebaliknya), 低温 (dīwēn - suhu rendah). Kenali proses alam 结冰 (membeku) dan 融化 (mencair).",
+                    newWords = listOf(
+                        Word("w94_1", "吹", "chuī", "Bertiup / meniup", "Kerja", "傍晚凉爽的海风轻轻吹过沙滩。", "Bàngwǎn liángshuǎng de hǎifēng qīngqīng chuī guò shātān.", "Angin laut sejuk bertiup pelan melintasi pantai saat senja."),
+                        Word("w94_2", "大自然", "dàzìrán", "Alam semesta", "Benda", "保护生态平衡就是守护美丽的大自然。", "Bǎohù shēngtài pínghéng jiùshì shǒuhù měilì de dàzìrán.", "Menjaga keseimbangan ekosistem berarti melindungi keindahan alam."),
+                        Word("w94_3", "倒", "dào", "Justru / sebaliknya", "Keterangan", "今天虽然多云，天气倒显得十分凉爽。", "Jīntiān suīrán duōyún, tiānqì dào xiǎnde shífēn liángshuǎng.", "Meski hari ini berawan, udaranya justru terasa sangat sejuk."),
+                        Word("w94_4", "低温", "dīwēn", "Suhu rendah", "Benda", "持续的低温让北方湖面结了厚冰。", "Chíxù de dīwēn ràng běifāng húmiàn jié le hòubīng.", "Suhu rendah berkepanjangan membuat permukaan danau utara membeku.")
+                    ),
+                    exercises = bab94Stage1Part1Exercises,
+                    exercisesPart1 = bab94Stage1Part1Exercises,
+                    exercisesPart2 = bab94Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u94_l2",
+                    title = "Ekspansi Konteks & Kolokasi Bab 94",
+                    subtitle = "Kosakata 干, 高温, 寒冷, dan 忽然",
+                    grammarNote = "Cuaca ekstrem & perubahan mendadak: 干 (gān - kering), 高温 (gāowēn - suhu tinggi), 寒冷 (hánlěng - sangat dingin), 忽然 (hūrán - tiba-tiba). Pola: 刮起大风, 下起暴雨, 加速蒸发.",
+                    newWords = listOf(
+                        Word("w94_5", "干", "gān", "Kering", "Sifat", "因为很久没有下雨，田里的泥土非常干。", "Yīnwèi hěnjiǔ méiyǒu xiàyǔ, tiánlǐ de nítǔ fēicháng gān.", "Karena lama tidak hujan, tanah di ladang menjadi sangat kering."),
+                        Word("w94_6", "高温", "gāowēn", "Suhu tinggi", "Benda", "连续高温导致河水加速蒸发并明显下降。", "Liánxù gāowēn dǎozhì héshuǐ jiāsù zhēngfā bìng míngxiǎn xiàjiàng.", "Suhu tinggi terus-menerus membuat air sungai cepat menguap."),
+                        Word("w94_7", "寒冷", "hánlěng", "Sangat dingin", "Sifat", "寒冷的冬天来临时，候鸟飞往南方。", "Hánlěng de dōngtiān láilín shí, hòuniǎo fēi wǎng nánfāng.", "Saat musim dingin sangat dingin tiba, burung migran terbang ke selatan."),
+                        Word("w94_8", "忽然", "hūrán", "Tiba-tiba", "Keterangan", "原本晴朗的天空忽然刮起大风下起暴雨。", "Yuánběn qínglǎng de tiānkōng hūrán guāqǐ dàfēng xiàqǐ bàoyǔ.", "Langit cerah tiba-tiba bertiup angin kencang dan turun hujan badai.")
+                    ),
+                    exercises = bab94Stage2Part1Exercises,
+                    exercisesPart1 = bab94Stage2Part1Exercises,
+                    exercisesPart2 = bab94Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u94_l3",
+                    title = "Aplikasi Kalimat & Wacana Bab 94",
+                    subtitle = "Kosakata 火, 降温, 空, dan 凉",
+                    grammarNote = "Transisi musim & ekosistem hutan: 火 (huǒ - api/kebakaran), 降温 (jiàngwēn - penurunan suhu), 空 (kōng - langit/kosong), 凉 (liáng - sejuk/dingin). Pola: 随着季节的变化, 渐渐转凉.",
+                    newWords = listOf(
+                        Word("w94_9", "火", "huǒ", "Api / kebakaran", "Benda", "干燥季节严禁在森林里用火防止火灾。", "Gānzào jìjié yánjìn zài sēnlín lǐ yòng huǒ fángzhǐ huǒzāi.", "Di musim kering dilarang menyalakan api di hutan mencegah kebakaran."),
+                        Word("w94_10", "降温", "jiàngwēn", "Penurunan suhu", "Kerja", "受冷空气影响，明天全市将大幅降温。", "Shòu lěngkōngqì yǐngxiǎng, míngtiān quánshì jiāng dàfú jiàngwēn.", "Dipengaruhi udara dingin, besok seluruh kota turun suhu drastis."),
+                        Word("w94_11", "空", "kōng", "Langit / kosong", "Sifat", "一群海鸥在蔚蓝的空中自由飞翔。", "Yì qún hǎiōu zài wèilán de kōngzhōng zìyóu fēixiáng.", "Sekawanan burung camar terbang bebas di angkasa biru."),
+                        Word("w94_12", "凉", "liáng", "Sejuk / dingin", "Sifat", "随着季节的变化，早晚天气渐渐转凉。", "Suízhe jìjié de biànhuà, zǎowǎn tiānqì jiànjiàn zhuǎn liáng.", "Seiring pergantian musim, udara pagi dan malam perlahan sejuk.")
+                    ),
+                    exercises = bab94Stage3Part1Exercises,
+                    exercisesPart1 = bab94Stage3Part1Exercises,
+                    exercisesPart2 = bab94Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u94_l4",
+                    title = "Pendalaman Nuansa & Struktur Bab 94",
+                    subtitle = "Kosakata 气候, 气温, 摄氏度, dan 土",
+                    grammarNote = "Iklim global & pengukuran suhu: 气候 (qìhòu - iklim), 气温 (qìwēn - suhu udara), 摄氏度 (shèshìdù - derajat Celsius), 土 (tǔ - tanah). Pola: 气温渐渐转暖 dan 鲜花纷纷绽放.",
+                    newWords = listOf(
+                        Word("w94_13", "气候", "qìhòu", "Iklim", "Benda", "全球气候变化对地球生态产生了深远影响。", "Quánqiú qìhòu biànhuà duì dìqiú shēngtài chǎnshēng le shēnyuǎn yǐngxiǎng.", "Perubahan iklim global berdampak mendalam bagi ekosistem bumi."),
+                        Word("w94_14", "气温", "qìwēn", "Suhu udara", "Benda", "进入春季后，气温渐渐转暖，鲜花纷纷绽放。", "Jìnrù chūnjì hòu, qìwēn jiànjiàn zhuǎnnuǎn, xiānhuā fēnfēn zhànfàng.", "Memasuki musim semi, suhu menghangat dan bunga bermekaran."),
+                        Word("w94_15", "摄氏度", "shèshìdù", "Derajat Celsius", "Satuan", "水在零摄氏度以下就会结冰变成固体。", "Shuǐ zài líng shèshìdù yǐxià jiù huì jiébīng biànchéng gùtǐ.", "Air di bawah nol derajat Celsius akan membeku menjadi padat."),
+                        Word("w94_16", "土", "tǔ", "Tanah", "Benda", "春雨滋润了土地，种子开始破土发芽。", "Chūnyǔ zīrùn le tǔdì, zhǒngzi kāishǐ pò tǔ fāyá.", "Hujan musim semi membasahi tanah, benih mulai menembus tanah bertunas.")
+                    ),
+                    exercises = bab94Stage4Part1Exercises,
+                    exercisesPart1 = bab94Stage4Part1Exercises,
+                    exercisesPart2 = bab94Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u94_l5",
+                    title = "Sintesis & Evaluasi Akhir Bab 94",
+                    subtitle = "Kosakata 温度, 烟, 云, dan 着",
+                    grammarNote = "Sintesis fenomena langit & keselamatan cuaca: 温度 (wēndù - temperatur/suhu), 烟 (yān - asap/kabut tipis), 云 (yún - awan), 着 (zháo - tersulut/terkena, seperti 着凉 dan 着火).",
+                    newWords = listOf(
+                        Word("w94_17", "温度", "wēndù", "Temperatur / suhu", "Benda", "海水温度持续升高威胁着珊瑚的生存。", "Hǎishuǐ wēndù chíxù shēnggāo wēixié zhe shānhú de shēngcún.", "Suhu air laut yang terus naik mengancam kelangsungan terumbu karang."),
+                        Word("w94_18", "烟", "yān", "Asap / kabut tipis", "Benda", "远处的火山口正缓缓冒出白色的烟。", "Yuǎnchù de huǒshānkǒu zhèng huǎnhuǎn màochū báisè de yān.", "Kawah gunung berapi di kejauhan mengepulkan asap putih pelan."),
+                        Word("w94_19", "云", "yún", "Awan", "Benda", "蓝天上的白云随着山风缓缓飘动。", "Lántiān shàng de bái yún suízhe shānfēng huǎnhuǎn piāodòng.", "Awan putih di langit biru bergerak perlahan mengikuti angin gunung."),
+                        Word("w94_20", "着", "zháo", "Tersulut / terkena", "Kerja", "今晚气温骤降，在山里露营千万别着凉。", "Jīnwǎn qìwēn zhòujiàng, zài shānlǐ lùyíng qiānwàn bié zháo liáng.", "Malam ini suhu turun drastis, jangan sampai kedinginan saat berkemah.")
+                    ),
+                    exercises = bab94Stage5Part1Exercises,
+                    exercisesPart1 = bab94Stage5Part1Exercises,
+                    exercisesPart2 = bab94Stage5Part2Exercises
+                )
+            )
         )
     )
 }
