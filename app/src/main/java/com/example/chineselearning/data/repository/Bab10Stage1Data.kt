@@ -109,7 +109,7 @@ val bab10Stage1Part1Exercises = listOf(
         audioToSpeak = "坐",
         pictureOptions = listOf(
             PictureOption("u10_s1_p1_opt7_1", "naik / duduk", "", R.drawable.ic_fam_sit, true),
-            PictureOption("u10_s1_p1_opt7_2", "berdiri", "", R.drawable.ic_trans_go, false),
+            PictureOption("u10_s1_p1_opt7_2", "berdiri", "", R.drawable.art_trans_go, false),
             PictureOption("u10_s1_p1_opt7_3", "makan", "", R.drawable.art_action_eat, false),
             PictureOption("u10_s1_p1_opt7_4", "tidur", "", R.drawable.art_action_sleep, false)
         )
@@ -169,7 +169,7 @@ val bab10Stage1Part2Exercises = listOf(
         correctAnswer = "taksi",
         audioToSpeak = "出租车",
         pictureOptions = listOf(
-            PictureOption("u10_s1_p2_opt1", "taksi", "", R.drawable.ic_trans_taxi, true),
+            PictureOption("u10_s1_p2_opt1", "taksi", "", R.drawable.art_trans_taxi, true),
             PictureOption("u10_s1_p2_opt2", "pesawat", "", R.drawable.ic_trans_airplane, false),
             PictureOption("u10_s1_p2_opt3", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u10_s1_p2_opt4", "mobil", "", R.drawable.art_trans_car, false)
@@ -260,7 +260,7 @@ val bab10Stage1Part2Exercises = listOf(
         audioToSpeak = "坐车",
         pictureOptions = listOf(
             PictureOption("u10_s1_p2_opt7_1", "naik mobil", "", R.drawable.ic_trans_ride_car, true),
-            PictureOption("u10_s1_p2_opt7_2", "jalan kaki", "", R.drawable.ic_trans_go, false),
+            PictureOption("u10_s1_p2_opt7_2", "jalan kaki", "", R.drawable.art_trans_go, false),
             PictureOption("u10_s1_p2_opt7_3", "makan", "", R.drawable.art_action_eat, false),
             PictureOption("u10_s1_p2_opt7_4", "tidur", "", R.drawable.art_action_sleep, false)
         )

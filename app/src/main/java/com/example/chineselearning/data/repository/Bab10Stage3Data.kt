@@ -21,7 +21,7 @@ val bab10Stage3Part1Exercises = listOf(
             PictureOption("u10_s3_p1_opt1", "kereta api", "", R.drawable.art_trans_train, true),
             PictureOption("u10_s3_p1_opt2", "pesawat", "", R.drawable.ic_trans_airplane, false),
             PictureOption("u10_s3_p1_opt3", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u10_s3_p1_opt4", "taksi", "", R.drawable.ic_trans_taxi, false)
+            PictureOption("u10_s3_p1_opt4", "taksi", "", R.drawable.art_trans_taxi, false)
         )
     ),
 
@@ -172,7 +172,7 @@ val bab10Stage3Part2Exercises = listOf(
             PictureOption("u10_s3_p2_opt1", "pesawat terbang", "", R.drawable.ic_trans_airplane, true),
             PictureOption("u10_s3_p2_opt2", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u10_s3_p2_opt3", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u10_s3_p2_opt4", "taksi", "", R.drawable.ic_trans_taxi, false)
+            PictureOption("u10_s3_p2_opt4", "taksi", "", R.drawable.art_trans_taxi, false)
         )
     ),
 
@@ -262,7 +262,7 @@ val bab10Stage3Part2Exercises = listOf(
             PictureOption("u10_s3_p2_opt7_1", "naik pesawat", "", R.drawable.ic_trans_ride_airplane, true),
             PictureOption("u10_s3_p2_opt7_2", "kereta api", "", R.drawable.art_trans_train, false),
             PictureOption("u10_s3_p2_opt7_3", "naik mobil", "", R.drawable.ic_trans_ride_car, false),
-            PictureOption("u10_s3_p2_opt7_4", "pergi", "", R.drawable.ic_trans_go, false)
+            PictureOption("u10_s3_p2_opt7_4", "pergi", "", R.drawable.art_trans_go, false)
         )
     ),
 

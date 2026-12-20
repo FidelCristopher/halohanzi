@@ -64,13 +64,14 @@ import com.example.chineselearning.audio.TtsManager
 import com.example.chineselearning.data.repository.HanziStrokeRepository
 import com.example.chineselearning.data.repository.HskVocabularyRepository
 import com.example.chineselearning.data.repository.HskWordItem
+import com.example.chineselearning.ui.components.BotanicalSkyBackdrop
 import com.example.chineselearning.ui.components.bouncyClick
 import com.example.chineselearning.ui.theme.*
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.isActive
 
-private val ActivePurple = Color(0xFF6A4CE4)
-private val SoftPurpleBg = Color(0xFFF3EDFF)
+private val ActivePurple = ForestBanner
+private val SoftPurpleBg = LeafSoftBg
 
 data class HskLevelOption(
     val level: Int,
@@ -150,12 +151,19 @@ fun SavedVocabScreen(
     Box(
         modifier = Modifier
             .fillMaxSize()
-            .background(AppBg)
-            .statusBarsPadding()
+            .background(BotanicalCanvas)
     ) {
+        BotanicalSkyBackdrop(
+            modifier = Modifier
+                .fillMaxWidth()
+                .height(320.dp)
+                .align(Alignment.TopCenter)
+        )
+
         Column(
             modifier = Modifier
                 .fillMaxSize()
+                .statusBarsPadding()
                 .padding(horizontal = 16.dp)
         ) {
             Spacer(modifier = Modifier.height(14.dp))

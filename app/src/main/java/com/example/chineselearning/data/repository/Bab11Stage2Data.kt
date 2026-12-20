@@ -21,7 +21,7 @@ val bab11Stage2Part1Exercises = listOf(
             PictureOption("u11_s2_p1_opt1", "belajar", "", R.drawable.art_edu_study, true),
             PictureOption("u11_s2_p1_opt2", "tidur", "", R.drawable.art_action_sleep, false),
             PictureOption("u11_s2_p1_opt3", "makan", "", R.drawable.art_action_eat, false),
-            PictureOption("u11_s2_p1_opt4", "lari", "", R.drawable.ic_trans_go, false)
+            PictureOption("u11_s2_p1_opt4", "lari", "", R.drawable.art_trans_go, false)
         )
     ),
 

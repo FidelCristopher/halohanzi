@@ -19,7 +19,7 @@ val bab39Stage2Part1Exercises = listOf(
         audioToSpeak = "做客",
         pictureOptions = listOf(
             PictureOption("u39_s2_p1_opt1", "bertamu", "", R.drawable.ic_etq_welcome_door, true),
-            PictureOption("u39_s2_p1_opt2", "mentraktir", "", R.drawable.ic_food_restaurant, false),
+            PictureOption("u39_s2_p1_opt2", "mentraktir", "", R.drawable.art_food_restaurant, false),
             PictureOption("u39_s2_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u39_s2_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
@@ -108,7 +108,7 @@ val bab39Stage2Part1Exercises = listOf(
         correctAnswer = "mentraktir",
         audioToSpeak = "请客",
         pictureOptions = listOf(
-            PictureOption("u39_s2_p1_opt7_1", "mentraktir", "", R.drawable.ic_food_restaurant, true),
+            PictureOption("u39_s2_p1_opt7_1", "mentraktir", "", R.drawable.art_food_restaurant, true),
             PictureOption("u39_s2_p1_opt7_2", "bertamu", "", R.drawable.ic_etq_welcome_door, false),
             PictureOption("u39_s2_p1_opt7_3", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u39_s2_p1_opt7_4", "anak", "", R.drawable.art_child_girl, false)

@@ -170,7 +170,7 @@ val bab34Stage2Part2Exercises = listOf(
         audioToSpeak = "尝",
         pictureOptions = listOf(
             PictureOption("u34_s2_p2_opt1", "mencicipi", "", R.drawable.ic_food_delicious, true),
-            PictureOption("u34_s2_p2_opt2", "menu", "", R.drawable.ic_food_restaurant, false),
+            PictureOption("u34_s2_p2_opt2", "menu", "", R.drawable.art_food_restaurant, false),
             PictureOption("u34_s2_p2_opt3", "murid", "", R.drawable.art_person_murid, false),
             PictureOption("u34_s2_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
@@ -259,7 +259,7 @@ val bab34Stage2Part2Exercises = listOf(
         correctAnswer = "daftar menu",
         audioToSpeak = "菜单",
         pictureOptions = listOf(
-            PictureOption("u34_s2_p2_opt7_1", "daftar menu", "", R.drawable.ic_food_restaurant, true),
+            PictureOption("u34_s2_p2_opt7_1", "daftar menu", "", R.drawable.art_food_restaurant, true),
             PictureOption("u34_s2_p2_opt7_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u34_s2_p2_opt7_3", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u34_s2_p2_opt7_4", "rumah", "", R.drawable.art_fam_home, false)

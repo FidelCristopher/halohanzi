@@ -19,7 +19,7 @@ val bab10Stage2Part1Exercises = listOf(
         audioToSpeak = "开车",
         pictureOptions = listOf(
             PictureOption("u10_s2_p1_opt1", "menyetir mobil", "", R.drawable.ic_trans_drive_car, true),
-            PictureOption("u10_s2_p1_opt2", "jalan kaki", "", R.drawable.ic_trans_go, false),
+            PictureOption("u10_s2_p1_opt2", "jalan kaki", "", R.drawable.art_trans_go, false),
             PictureOption("u10_s2_p1_opt3", "duduk", "", R.drawable.ic_fam_sit, false),
             PictureOption("u10_s2_p1_opt4", "tidur", "", R.drawable.art_action_sleep, false)
         )
@@ -172,7 +172,7 @@ val bab10Stage2Part2Exercises = listOf(
             PictureOption("u10_s2_p2_opt1", "menyetir mobil", "", R.drawable.ic_trans_drive_car, true),
             PictureOption("u10_s2_p2_opt2", "pesawat", "", R.drawable.ic_trans_airplane, false),
             PictureOption("u10_s2_p2_opt3", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u10_s2_p2_opt4", "berjalan", "", R.drawable.ic_trans_go, false)
+            PictureOption("u10_s2_p2_opt4", "berjalan", "", R.drawable.art_trans_go, false)
         )
     ),
 

@@ -18,7 +18,7 @@ val bab19Stage1Part1Exercises = listOf(
         correctAnswer = "restoran / rumah makan",
         audioToSpeak = "饭馆",
         pictureOptions = listOf(
-            PictureOption("u19_s1_p1_opt1", "restoran", "", R.drawable.ic_food_restaurant, true),
+            PictureOption("u19_s1_p1_opt1", "restoran", "", R.drawable.art_food_restaurant, true),
             PictureOption("u19_s1_p1_opt2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u19_s1_p1_opt3", "masakan", "", R.drawable.ic_food_chinese_cuisine, false),
             PictureOption("u19_s1_p1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
@@ -109,7 +109,7 @@ val bab19Stage1Part1Exercises = listOf(
         audioToSpeak = "点菜",
         pictureOptions = listOf(
             PictureOption("u19_s1_p1_opt7_1", "memesan hidangan", "", R.drawable.ic_food_chinese_cuisine, true),
-            PictureOption("u19_s1_p1_opt7_2", "restoran", "", R.drawable.ic_food_restaurant, false),
+            PictureOption("u19_s1_p1_opt7_2", "restoran", "", R.drawable.art_food_restaurant, false),
             PictureOption("u19_s1_p1_opt7_3", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u19_s1_p1_opt7_4", "teh", "", R.drawable.art_food_tea, false)
         )
@@ -170,7 +170,7 @@ val bab19Stage1Part2Exercises = listOf(
         audioToSpeak = "点",
         pictureOptions = listOf(
             PictureOption("u19_s1_p2_opt1", "memesan", "", R.drawable.ic_food_chinese_cuisine, true),
-            PictureOption("u19_s1_p2_opt2", "restoran", "", R.drawable.ic_food_restaurant, false),
+            PictureOption("u19_s1_p2_opt2", "restoran", "", R.drawable.art_food_restaurant, false),
             PictureOption("u19_s1_p2_opt3", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u19_s1_p2_opt4", "teh", "", R.drawable.art_food_tea, false)
         )
@@ -259,7 +259,7 @@ val bab19Stage1Part2Exercises = listOf(
         correctAnswer = "rumah makan",
         audioToSpeak = "饭馆",
         pictureOptions = listOf(
-            PictureOption("u19_s1_p2_opt7_1", "rumah makan", "", R.drawable.ic_food_restaurant, true),
+            PictureOption("u19_s1_p2_opt7_1", "rumah makan", "", R.drawable.art_food_restaurant, true),
             PictureOption("u19_s1_p2_opt7_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u19_s1_p2_opt7_3", "hidangan", "", R.drawable.ic_food_chinese_cuisine, false),
             PictureOption("u19_s1_p2_opt7_4", "teh", "", R.drawable.art_food_tea, false)
