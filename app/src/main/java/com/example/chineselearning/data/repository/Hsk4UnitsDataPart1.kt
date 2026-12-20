@@ -1694,6 +1694,105 @@ val hsk4UnitsPart1: List<UnitCourse> by lazy {
                     exercisesPart2 = bab72Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 73: Perusahaan, Pasar & Pemasaran (企业运营、市场竞争与营销)
+        UnitCourse(
+            id = "unit_73",
+            unitNumber = 73,
+            title = "Perusahaan & Pemasaran",
+            subtitle = "Strategi pasar, iklan kreatif, persaingan sehat, perdagangan Asia, profit, dan nilai bisnis",
+            bannerTitle = "Perusahaan & Pemasaran",
+            emoji = "📈",
+            level = "Level 73 (HSK 4)",
+            story = stories.getOrElse(72) { stories.first() },
+            nodes = listOf(
+                PathNode("u73_n1", "Produk, Lapangan & Angguk", Color(0xFFFFA726), NodeIconType.CAP, isCompleted = false, lessonId = "u73_l1"),
+                PathNode("u73_n2", "Beragam, Iklan & Raih", Color(0xFFFFA726), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u73_l2"),
+                PathNode("u73_n3", "Saing, Bisnis & Pasar", Color(0xFFFFA726), NodeIconType.CAP, isCompleted = false, lessonId = "u73_l3"),
+                PathNode("u73_n4", "Sediakan, Dorong & Tarik", Color(0xFFFFA726), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u73_l4"),
+                PathNode("u73_n5", "Asia, Untung & Akhirnya", Color(0xFFFFA726), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u73_l5"),
+                PathNode("u73_n6", "Kuis Cerita Bab 73", Color(0xFFFFA726), NodeIconType.BOOK, isCompleted = false, lessonId = "u73_l1"),
+                PathNode("u73_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u73_l1"),
+                PathNode("u73_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u73_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u73_l1",
+                    title = "Fondasi Kosakata Inti Bab 73",
+                    subtitle = "Kosakata 饼干, 操场, 低于, dan 点头",
+                    grammarNote = "Produk konsumen & perbandingan harga: 饼干 (bǐnggān - biskuit), 操场 (cāochǎng - lapangan), 低于 (dīyú - lebih rendah dari), 点头 (diǎntóu - mengangguk).",
+                    newWords = listOf(
+                        Word("w73_1", "饼干", "bǐnggān", "Biskuit", "Produk", "这家公司生产的低糖饼干很受欢迎。", "Zhèjiā gōngsī shēngchǎn de dītáng bǐnggān hěn shòu huānyíng.", "Biskuit rendah gula buatan perusahaan ini sangat diminati."),
+                        Word("w73_2", "操场", "cāochǎng", "Lapangan olahraga", "Tempat", "每天早晨许多学生在学校操场上跑步。", "Měitiān zǎochen xǔduō xuésheng zài xuéxiào cāochǎng shang pǎobù.", "Tiap pagi banyak siswa berlari di lapangan sekolah."),
+                        Word("w73_3", "低于", "dīyú", "Lebih rendah dari", "Perbandingan", "这款商品的售价明显低于市场平均价。", "Zhèkuǎn shāngpǐn de shòujià míngxiǎn dīyú shìchǎng píngjūn jià.", "Harga produk ini jauh lebih rendah dari rata-rata pasar."),
+                        Word("w73_4", "点头", "diǎntóu", "Mengangguk", "Komunikasi", "听完方案后经理微笑着点头表示同意。", "Tīngwán fāng'àn hòu jīnglǐ wēixiào zhe diǎntóu biǎoshì tóngyì.", "Usai mendengar rancangan, manajer tersenyum mengangguk setuju.")
+                    ),
+                    exercises = bab73Stage1Part1Exercises,
+                    exercisesPart1 = bab73Stage1Part1Exercises,
+                    exercisesPart2 = bab73Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u73_l2",
+                    title = "Ekspansi Konteks & Kolokasi Bab 73",
+                    subtitle = "Kosakata 多样, 放弃, 广告, dan 获得",
+                    grammarNote = "Promosi & ketekunan merek: 多样 (duōyàng - beragam), 放弃 (fàngqì - menyerah), 广告 (guǎnggào - iklan), 获得 (huòdé - memperoleh/meraih).",
+                    newWords = listOf(
+                        Word("w73_5", "多样", "duōyàng", "Beragam / bervariasi", "Produk", "我们产品款式多样能满足市场需求。", "Wǒmen chǎnpǐn kuǎnshì duōyàng néng mǎnzú shìchǎng xūqiú.", "Model produk kami beragam memenuhi kebutuhan pasar."),
+                        Word("w73_6", "放弃", "fàngqì", "Menyerah", "Sikap", "虽然竞争激烈但我们从未放弃创新。", "Suīrán jìngzhēng jīliè dàn wǒmen cóngwèi fàngqì chuàngxīn.", "Walau persaingan ketat kami tidak pernah menyerah berinovasi."),
+                        Word("w73_7", "广告", "guǎnggào", "Iklan", "Pemasaran", "这则创意广告让品牌受到年轻人关注。", "Zhèzé chuàngyì guǎnggào ràng pǐnpái shòudào niánqīngrén guānzhù.", "Iklan kreatif ini membuat merek dilirik kaum muda."),
+                        Word("w73_8", "获得", "huòdé", "Memperoleh / meraih", "Prestasi", "这款新产品获得了消费者的一致好评。", "Zhèkuǎn xīn chǎnpǐn huòdé le xiāofèizhě de yízhì hǎopíng.", "Produk baru ini meraih ulasan positif dari konsumen.")
+                    ),
+                    exercises = bab73Stage2Part1Exercises,
+                    exercisesPart1 = bab73Stage2Part1Exercises,
+                    exercisesPart2 = bab73Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u73_l3",
+                    title = "Aplikasi Kalimat & Wacana Bab 73",
+                    subtitle = "Kosakata 竞争, 生意, 市场, dan 酸奶",
+                    grammarNote = "Dinamika pasar & bisnis: 竞争 (jìngzhēng - bersaing), 生意 (shēngyi - bisnis/dagang), 市场 (shìchǎng - pasar), 酸奶 (suānnǎi - yogurt).",
+                    newWords = listOf(
+                        Word("w73_9", "竞争", "jìngzhēng", "Bersaing / kompetisi", "Bisnis", "良性竞争促使企业不断提升服务质量。", "Liángxìng jìngzhēng cùshǐ qǐyè búduàn tíshēng fúwù zhìliàng.", "Persaingan sehat mendorong perusahaan tingkatkan layanan."),
+                        Word("w73_10", "生意", "shēngyi", "Bisnis / dagang", "Bisnis", "他经营的茶馆生意越做越红火。", "Tā jīngyíng de cháguǎn shēngyi yuè zuò yuè hónghuo.", "Bisnis kedai teh miliknya makin hari makin ramai."),
+                        Word("w73_11", "市场", "shìchǎng", "Pasar", "Ekonomi", "随着经济发展消费市场需求不断扩大。", "Suízhe jīngjì fāzhǎn xiāofèi shìchǎng xūqiú búduàn kuòdà.", "Seiring pertumbuhan ekonomi permintaan pasar terus meluas."),
+                        Word("w73_12", "酸奶", "suānnǎi", "Yogurt", "Produk", "这款天然果味酸奶在超市销量很高。", "Zhèkuǎn tiānrán guǒwèi suānnǎi zài chāoshì xiāoliàng hěn gāo.", "Yogurt rasa buah alami ini terjual laris di supermarket.")
+                    ),
+                    exercises = bab73Stage3Part1Exercises,
+                    exercisesPart1 = bab73Stage3Part1Exercises,
+                    exercisesPart2 = bab73Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u73_l4",
+                    title = "Pendalaman Nuansa & Struktur Bab 73",
+                    subtitle = "Kosakata 提供, 推, 吸引, dan 小伙子",
+                    grammarNote = "Layanan & daya tarik pelanggan: 提供 (tígōng - menyediakan), 推 (tuī - mendorong), 吸引 (xīyǐn - menarik minat), 小伙子 (xiǎohuǒzi - pemuda).",
+                    newWords = listOf(
+                        Word("w73_13", "提供", "tígōng", "Menyediakan / menawarkan", "Layanan", "我们公司为客户提供优质的售后服务。", "Wǒmen gōngsī wèi kèhù tígōng yōuzhì de shòuhòu fúwù.", "Perusahaan kami menyediakan layanan purnajual bermutu."),
+                        Word("w73_14", "推", "tuī", "Mendorong", "Tindakan", "妈妈推着购物车在超市里挑选蔬菜。", "Māma tuīzhe gòuwùchē zài chāoshì li tiāoxuǎn shūcài.", "Ibu mendorong troli belanja sambil memilih sayuran."),
+                        Word("w73_15", "吸引", "xīyǐn", "Menarik minat", "Pemasaran", "这家店独特的设计吸引了众多顾客。", "Zhèjiā diàn dútè de shèjì xīyǐn le zhòngduō gùkè.", "Desain unik gerai ini menarik banyak pengunjung."),
+                        Word("w73_16", "小伙子", "xiǎohuǒzi", "Pemuda / anak muda", "Orang", "市场部新来的小伙子既勤快又能干。", "Shìchǎngbù xīnlái de xiǎohuǒzi jì qínkuài yòu nénggàn.", "Pemuda baru di divisi pemasaran ini rajin dan cakap.")
+                    ),
+                    exercises = bab73Stage4Part1Exercises,
+                    exercisesPart1 = bab73Stage4Part1Exercises,
+                    exercisesPart2 = bab73Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u73_l5",
+                    title = "Sintesis & Evaluasi Akhir Bab 73",
+                    subtitle = "Kosakata 亚洲, 有着, 赚, dan 最终",
+                    grammarNote = "Ekspansi regional & profitabilitas: 亚洲 (Yàzhōu - Asia), 有着 (yǒuzhe - memiliki), 赚 (zhuàn - menghasilkan untung), 最终 (zuìzhōng - akhirnya/final).",
+                    newWords = listOf(
+                        Word("w73_17", "亚洲", "Yàzhōu", "Asia", "Geografi", "我们公司的产品远销亚洲多个国家。", "Wǒmen gōngsī de chǎnpǐn yuǎnxiāo Yàzhōu duōge guójiā.", "Produk perusahaan kami dipasarkan ke berbagai negara Asia."),
+                        Word("w73_18", "有着", "yǒuzhe", "Memiliki / mempunyai", "Karakteristik", "这个传统品牌有着超过百年的历史。", "Zhège chuántǒng pǐnpái yǒuzhe chāoguò bǎinián de lìshǐ.", "Merek tradisional ini memiliki sejarah lebih dari seratus tahun."),
+                        Word("w73_19", "赚", "zhuàn", "Menghasilkan untung", "Bisnis", "他们的网店今年赚了不少利润。", "Tāmen de wǎngdiàn jīnnián zhuàn le bùshǎo lìrùn.", "Toko daring mereka tahun ini menghasilkan banyak laba."),
+                        Word("w73_20", "最终", "zuìzhōng", "Akhirnya / final", "Hasil", "经过多次谈判两家公司最终签署协议。", "Jīngguò duōcì tánpàn liǎngjiā gōngsī zuìzhōng qiānshǔ xiéyì.", "Usai beberapa perundingan kedua pihak akhirnya meneken perjanjian.")
+                    ),
+                    exercises = bab73Stage5Part1Exercises,
+                    exercisesPart1 = bab73Stage5Part1Exercises,
+                    exercisesPart2 = bab73Stage5Part2Exercises
+                )
+            )
         )
     )
 }
