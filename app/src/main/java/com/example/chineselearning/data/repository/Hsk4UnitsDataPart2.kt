@@ -2285,6 +2285,105 @@ val hsk4UnitsPart2: List<UnitCourse> by lazy {
                     exercisesPart2 = bab103Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 104: Modalitas, Derajat Penegasan & Nuansa Tutur (语气副词、程度表达与情态)
+        UnitCourse(
+            id = "unit_104",
+            unitNumber = 104,
+            title = "Modalitas, Derajat Penegasan & Nuansa Tutur",
+            subtitle = "Adverbia modal, derajat kepastian, penegasan retoris, perkiraan, dan nuansa pragmatis penutur asli",
+            bannerTitle = "Modalitas & Nuansa",
+            emoji = "💬",
+            level = "Level 104 (HSK 4)",
+            story = stories.getOrElse(103) { stories.first() },
+            nodes = listOf(
+                PathNode("u104_n1", "Penegasan & Hampir Saja", Color(0xFF7C3AED), NodeIconType.CAP, isCompleted = false, lessonId = "u104_l1"),
+                PathNode("u104_n2", "Pembatasan & Penyelidikan", Color(0xFF7C3AED), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u104_l2"),
+                PathNode("u104_n3", "Kepastian & Perkiraan", Color(0xFF7C3AED), NodeIconType.CAP, isCompleted = false, lessonId = "u104_l3"),
+                PathNode("u104_n4", "Derajat & Fakta Sebenarnya", Color(0xFF7C3AED), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u104_l4"),
+                PathNode("u104_n5", "Pragmatika Penutur Asli", Color(0xFF7C3AED), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u104_l5"),
+                PathNode("u104_n6", "Kuis Cerita Bab 104", Color(0xFF7C3AED), NodeIconType.BOOK, isCompleted = false, lessonId = "u104_l1"),
+                PathNode("u104_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u104_l1"),
+                PathNode("u104_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u104_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u104_l1",
+                    title = "Fondasi Kosakata Inti Bab 104",
+                    subtitle = "Kosakata 并, 差点儿, 底, dan 光",
+                    grammarNote = "Fondasi modalitas & penekanan tutur: 并 (bìng - sesungguhnya/dan juga), 差点儿 (chàdiǎnr - hampir saja), 底 (dǐ - dasar/akhir), 光 (guāng - hanya/cahaya). Pola: 其实...并没有...",
+                    newWords = listOf(
+                        Word("w104_1", "并", "bìng", "Sesungguhnya / dan juga", "Keterangan", "其实这道题并没有想象中那么难。", "Qíshí zhè dào tí bìng méiyǒu xiǎngxiàng zhōng nàme nán.", "Sebenarnya soal ini tidak sesulit yang dibayangkan."),
+                        Word("w104_2", "差点儿", "chàdiǎnr", "Hampir saja", "Keterangan", "今早我差点儿错过高铁，幸亏提前出门了。", "Jīnzǎo wǒ chàdiǎnr cuòguò gāotiě, xìngkuī tíqián chūmén le.", "Pagi ini saya hampir ketinggalan kereta cepat, untung berangkat awal."),
+                        Word("w104_3", "底", "dǐ", "Dasar / akhir", "Benda", "月底之前我们必须完成全部财务核算工作。", "Yuèdǐ zhīqián wǒmen bìxū wánchéng quánbù cáiwù hésuàn gōngzuò.", "Sebelum akhir bulan kita wajib tuntaskan seluruh audit keuangan."),
+                        Word("w104_4", "光", "guāng", "Hanya / cahaya", "Keterangan", "光说不做是永远无法实现目标的。", "Guāng shuō bú zuò shì yǒngyuǎn wúfǎ shíxiàn mùbiāo de.", "Hanya bicara tanpa bertindak tidak akan pernah mencapai target.")
+                    ),
+                    exercises = bab104Stage1Part1Exercises,
+                    exercisesPart1 = bab104Stage1Part1Exercises,
+                    exercisesPart2 = bab104Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u104_l2",
+                    title = "Ekspansi Konteks & Kolokasi Bab 104",
+                    subtitle = "Kosakata 仅, 仅仅, 究竟, dan 就是",
+                    grammarNote = "Pembatasan & penegasan retoris: 仅 (jǐn - hanya), 仅仅 (jǐnjǐn - semata-mata), 究竟 (jiūjìng - sebenarnya), 就是 (jiùshì - justru/bahkan jika). Pola: 就是...也...",
+                    newWords = listOf(
+                        Word("w104_5", "仅", "jǐn", "Hanya / semata-mata", "Keterangan", "本册子内容仅供参考，具体以公告为准。", "Běn cèzi nèiróng jǐn gōng cānkǎo, jùtǐ yǐ gōnggào wéizhǔn.", "Isi brosur ini hanya referensi, acuan resmi merujuk pengumuman."),
+                        Word("w104_6", "仅仅", "jǐnjǐn", "Semata-mata / hanya", "Keterangan", "取得这点成绩仅仅是开始，不能骄傲。", "Qǔdé zhè diǎn chéngjì jǐnjǐn shì kāishǐ, bùnéng jiāoào.", "Meraih hasil ini hanyalah langkah awal, jangan cepat berpuas diri."),
+                        Word("w104_7", "究竟", "jiūjìng", "Sebenarnya / tepatnya", "Keterangan", "这次实验究竟是什么原因失败的，我们要查明。", "Zhècì shíyàn jiūjìng shì shénme yuányīn shībài de, wǒmen yào chámíng.", "Sebenarnya apa penyebab eksperimen gagal, kita harus selidiki."),
+                        Word("w104_8", "就是", "jiùshì", "Justru / bahkan jika", "Sambung", "就是遇到再大的阻力，我们也要坚持到底。", "Jiùshì yùdào zài dà de zǔlì, wǒmen yě yào jiānchí dàodǐ.", "Bahkan jika menghadapi hambatan besar, kita tetap bertahan tuntas.")
+                    ),
+                    exercises = bab104Stage2Part1Exercises,
+                    exercisesPart1 = bab104Stage2Part1Exercises,
+                    exercisesPart2 = bab104Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u104_l3",
+                    title = "Aplikasi Kalimat & Wacana Bab 104",
+                    subtitle = "Kosakata 肯定, 恐怕, 全, dan 确实",
+                    grammarNote = "Derajat kepastian & pengakuan: 肯定 (kěndìng - pasti/menegaskan), 恐怕 (kǒngpà - khawatirnya/mungkin), 全 (quán - seluruhnya), 确实 (quèshí - memang/sungguh).",
+                    newWords = listOf(
+                        Word("w104_9", "肯定", "kěndìng", "Pasti / menegaskan", "Keterangan", "准备得这么充分，你肯定能顺利通过考试。", "Zhǔnbèi de zhème chōngfèn, nǐ kěndìng néng shùnlì tōngguò kǎoshì.", "Dengan persiapan sematang ini, kamu pasti lulus ujian lancar."),
+                        Word("w104_10", "恐怕", "kǒngpà", "Khawatirnya / barangkali", "Keterangan", "天边乌云密布，下午恐怕要下一场大雨。", "Tiānbiān wūyún mìbù, xiàwǔ kǒngpà yào xià yì chǎng dàyǔ.", "Awan gelap menyelimuti langit, khawatirnya sore hujan deras."),
+                        Word("w104_11", "全", "quán", "Seluruhnya / lengkap", "Keterangan", "音乐会的成功全靠全体志愿者的默默付出。", "Yīnyuèhuì de chénggōng quán kào quántǐ zhìyuànzhě de mòmò fùchū.", "Kesuksesan konser sepenuhnya berkat pengabdian seluruh relawan."),
+                        Word("w104_12", "确实", "quèshí", "Memang / sungguh", "Keterangan", "老师推荐的学习方法确实非常实用有效。", "Lǎoshī tuījiàn de xuéxí fāngfǎ quèshí fēicháng shíyòng yǒuxiào.", "Metode belajar rekomendasi guru memang sangat praktis dan efektif.")
+                    ),
+                    exercises = bab104Stage3Part1Exercises,
+                    exercisesPart1 = bab104Stage3Part1Exercises,
+                    exercisesPart2 = bab104Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u104_l4",
+                    title = "Pendalaman Nuansa & Struktur Bab 104",
+                    subtitle = "Kosakata 稍, 十分, 实际上, dan 完全",
+                    grammarNote = "Skala derajat & kontras realitas: 稍 (shāo - sedikit/sebentar), 十分 (shífēn - amat sangat), 实际上 (shíjìshàng - pada kenyataannya), 完全 (wánquán - sepenuhnya).",
+                    newWords = listOf(
+                        Word("w104_13", "稍", "shāo", "Sedikit / sebentar", "Keterangan", "请您稍等片刻，工作人员马上为您办理。", "Qǐng nín shāo děng piànkè, gōngzuòrényuán mǎshàng wèi nín bànlǐ.", "Mohon tunggu sebentar, petugas segera melayani Anda."),
+                        Word("w104_14", "十分", "shífēn", "Sangat / amat", "Keterangan", "我们十分感谢各位老师一直以来的耐心指导。", "Wǒmen shífēn gǎnxiè gèwèi lǎoshī yìzhíyǐlái de nàixīn zhǐdǎo.", "Kami sangat berterima kasih atas bimbingan sabar para guru."),
+                        Word("w104_15", "实际上", "shíjìshàng", "Sebenarnya / faktanya", "Keterangan", "这两个词看似相同，实际上用法各有侧重。", "Zhè liǎng ge cí kànsì xiāngtóng, shíjìshàng yòngfǎ gè yǒu cèzhòng.", "Dua kata ini tampak sama, faktanya pemakaiannya berbeda fokus."),
+                        Word("w104_16", "完全", "wánquán", "Sepenuhnya / mutlak", "Keterangan", "我完全同意你刚才提出的客观分析和建议。", "Wǒ wánquán tóngyì nǐ gāngcái tíchū de kèguān fēnxī hé jiànyì.", "Saya sepenuhnya setuju dengan analisis objektif dan saranmu.")
+                    ),
+                    exercises = bab104Stage4Part1Exercises,
+                    exercisesPart1 = bab104Stage4Part1Exercises,
+                    exercisesPart2 = bab104Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u104_l5",
+                    title = "Sintesis & Evaluasi Akhir Bab 104",
+                    subtitle = "Kosakata 也许, 尤其, 真正, dan 自然",
+                    grammarNote = "Sintesis nuansa pragmatis penutur asli: 也许 (yěxǔ - barangkali), 尤其 (yóuqí - khususnya), 真正 (zhēnzhèng - sejati/sungguh), 自然 (zìrán - alami/tentu saja).",
+                    newWords = listOf(
+                        Word("w104_17", "也许", "yěxǔ", "Mungkin / barangkali", "Keterangan", "换个角度思考，也许会找到更简单的办法。", "Huàn ge jiǎodù sīkǎo, yěxǔ huì zhǎodào gèng jiǎndān de bànfǎ.", "Ubah sudut pandang berpikir, barangkali ketemu cara lebih mudah."),
+                        Word("w104_18", "尤其", "yóuqí", "Khususnya / terutama", "Keterangan", "每个单元都很实用，尤其是语气表达部分。", "Měi ge dānyuán dōu hěn shíyòng, yóuqí shì yǔqì biǎodá bùfen.", "Setiap bab sangat praktis, khususnya bagian ekspresi nuansa."),
+                        Word("w104_19", "真正", "zhēnzhèng", "Sejati / sungguh-sungguh", "Sifat", "只有在交流中运用，才算真正掌握了语言。", "Zhǐyǒu zài jiāoliú zhōng yùnyòng, cái suàn zhēnzhèng zhǎngwò le yǔyán.", "Hanya saat dipakai berkomunikasi barulah sungguh menguasai bahasa."),
+                        Word("w104_20", "自然", "zìrán", "Alami / tentu saja", "Keterangan", "只要每天坚持练习，口语自然会越来越流利。", "Zhǐyào měitiān jiānchí liànxí, kǒuyǔ zìrán huì yuèláiyuè liúlì.", "Asal tekun berlatih tiap hari, lisan tentu kian fasih alami.")
+                    ),
+                    exercises = bab104Stage5Part1Exercises,
+                    exercisesPart1 = bab104Stage5Part1Exercises,
+                    exercisesPart2 = bab104Stage5Part2Exercises
+                )
+            )
         )
     )
 }
