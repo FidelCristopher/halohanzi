@@ -1592,6 +1592,105 @@ val hsk4UnitsPart2: List<UnitCourse> by lazy {
                     exercisesPart2 = bab96Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 97: Isu Sosial, Kesejahteraan & Komunitas (社会民生、公益福利与社区)
+        UnitCourse(
+            id = "unit_97",
+            unitNumber = 97,
+            title = "Isu Sosial, Kesejahteraan & Komunitas",
+            subtitle = "Kehidupan bermasyarakat, kepedulian sosial, sukarelawan, generasi, demografi, dan kesejahteraan publik",
+            bannerTitle = "Sosial & Komunitas",
+            emoji = "🤝",
+            level = "Level 97 (HSK 4)",
+            story = stories.getOrElse(96) { stories.first() },
+            nodes = listOf(
+                PathNode("u97_n1", "Komunitas, Publik & Lansia", Color(0xFF7C3AED), NodeIconType.CAP, isCompleted = false, lessonId = "u97_l1"),
+                PathNode("u97_n2", "Demografi & Kepedulian", Color(0xFF7C3AED), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u97_l2"),
+                PathNode("u97_n3", "Pemuda, Amal & Partisipasi", Color(0xFF7C3AED), NodeIconType.CAP, isCompleted = false, lessonId = "u97_l3"),
+                PathNode("u97_n4", "Remaja, Harmoni & Etika", Color(0xFF7C3AED), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u97_l4"),
+                PathNode("u97_n5", "Kesetaraan & Kebersamaan", Color(0xFF7C3AED), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u97_l5"),
+                PathNode("u97_n6", "Kuis Cerita Bab 97", Color(0xFF7C3AED), NodeIconType.BOOK, isCompleted = false, lessonId = "u97_l1"),
+                PathNode("u97_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u97_l1"),
+                PathNode("u97_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u97_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u97_l1",
+                    title = "Fondasi Kosakata Inti Bab 97",
+                    subtitle = "Kosakata 抱歉, 公共, 共, dan 老年",
+                    grammarNote = "Fondasi layanan publik & kepedulian lansia: 抱歉 (bàoqiàn - mohon maaf), 公共 (gōnggòng - umum/publik), 共 (gòng - total/bersama), 老年 (lǎonián - lansia). Pola: 作为...的一员 dan 越来越多的人开始...",
+                    newWords = listOf(
+                        Word("w97_1", "抱歉", "bàoqiàn", "Mohon maaf", "Sifat", "非常抱歉，社区设施维修因暴雨推迟了。", "Fēicháng bàoqiàn, shèqū shèshī wéixiū yīn bàoyǔ tuīchí le.", "Mohon maaf perbaikan fasilitas komunitas tertunda karena hujan badai."),
+                        Word("w97_2", "公共", "gōnggòng", "Umum / publik", "Sifat", "作为社区一员，大家要共同爱护公共设施。", "Zuòwéi shèqū yìyuán, dàjiā yào gòngtóng àihù gōnggòng shèshī.", "Sebagai anggota komunitas, semua wajib menjaga fasilitas umum."),
+                        Word("w97_3", "共", "gòng", "Total / bersama", "Keterangan", "这次公益募捐共筹集了两千本爱心图书。", "Zhècì gōngyì mùjuān gòng chóují le liǎngqiān běn àixīn túshū.", "Penggalangan sosial ini total mengumpulkan dua ribu buku."),
+                        Word("w97_4", "老年", "lǎonián", "Lansia / usia lanjut", "Benda", "社区老年活动中心为老人提供免费体检。", "Shèqū lǎonián huódòng zhōngxīn wèi lǎorén tígōng miǎnfèi tǐjiǎn.", "Pusat kegiatan lansia menyediakan cek kesehatan gratis.")
+                    ),
+                    exercises = bab97Stage1Part1Exercises,
+                    exercisesPart1 = bab97Stage1Part1Exercises,
+                    exercisesPart2 = bab97Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u97_l2",
+                    title = "Ekspansi Konteks & Kolokasi Bab 97",
+                    subtitle = "Kosakata 老是, 男性, 年底, dan 女性",
+                    grammarNote = "Demografi & aksi solidaritas warga: 老是 (lǎoshì - selalu), 男性 (nánxìng - pria), 年底 (niándǐ - akhir tahun), 女性 (nǚxìng - wanita). Gunakan 伸出援手 (mengulurkan bantuan).",
+                    newWords = listOf(
+                        Word("w97_5", "老是", "lǎoshì", "Selalu / terus-menerus", "Keterangan", "那位热心邻居老是主动向困难家庭伸出援手。", "Nàwèi rèxīn línjū lǎoshì zhǔdòng xiàng kùnnan jiātíng shēnchū yuánshǒu.", "Tetangga baik itu selalu mengulurkan tangan membantu warga kesulitan."),
+                        Word("w97_6", "男性", "nánxìng", "Pria / laki-laki", "Benda", "许多男性志愿者主动帮忙搬运救灾物资。", "Xǔduō nánxìng zhìyuànzhě zhǔdòng bāngmáng bānyùn jiùzāi wùzī.", "Banyak relawan pria sigap membantu mengangkut logistik bantuan."),
+                        Word("w97_7", "年底", "niándǐ", "Akhir tahun", "Benda", "年底前，公益组织为困难群众送去温暖。", "Niándǐ qián, gōngyì zǔzhī wèi kùnnan qúnzhòng sòngqù wēnnuǎn.", "Menjelang akhir tahun yayasan sosial menyalurkan bantuan hangat."),
+                        Word("w97_8", "女性", "nǚxìng", "Wanita / perempuan", "Benda", "如今越来越多的女性在社会各界发挥重要作用。", "Rújīn yuèláiyuèduō de nǚxìng zài shèhuì gèjiè fāhuī zhòngyào zuòyòng.", "Kini makin banyak perempuan berperan penting di berbagai bidang.")
+                    ),
+                    exercises = bab97Stage2Part1Exercises,
+                    exercisesPart1 = bab97Stage2Part1Exercises,
+                    exercisesPart2 = bab97Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u97_l3",
+                    title = "Aplikasi Kalimat & Wacana Bab 97",
+                    subtitle = "Kosakata 暖和, 平常, 青年, dan 人数",
+                    grammarNote = "Kepedulian keseharian & peran pemuda: 暖和 (nuǎnhuo - hangat), 平常 (píngcháng - biasa/biasanya), 青年 (qīngnián - pemuda), 人数 (rénshù - jumlah orang). Pola: 积极参与公益 dan 奉献爱心.",
+                    newWords = listOf(
+                        Word("w97_9", "暖和", "nuǎnhuo", "Hangat", "Sifat", "大家捐赠厚棉衣让山区孩子冬天更暖和。", "Dàjiā juānzèng hòu miányī ràng shānqū háizi dōngtiān gèng nuǎnhuo.", "Warga menyumbang mantel tebal agar anak pegunungan tetap hangat."),
+                        Word("w97_10", "平常", "píngcháng", "Biasa / biasanya", "Sifat", "他平常也经常去探望社区里的独居老人。", "Tā píngcháng yě jīngcháng qù tànwàng shèqū lǐ de dújū lǎorén.", "Di hari biasa pun dia sering menjenguk lansia yang tinggal sendiri."),
+                        Word("w97_11", "青年", "qīngnián", "Pemuda / kaum muda", "Benda", "青年志愿者积极参与社区公益献血活动。", "Qīngnián zhìyuànzhě jījí cānyù shèqū gōngyì xiànxuè huódòng.", "Relawan pemuda aktif ikut kegiatan bakti sosial donor darah."),
+                        Word("w97_12", "人数", "rénshù", "Jumlah orang", "Benda", "今年报名参加慈善长跑的人数翻了一倍。", "Jīnnián bàomíng cānjiā císhàn chángpǎo de rénshù fānle yíbèi.", "Jumlah pendaftar lari amal tahun ini meningkat dua kali lipat.")
+                    ),
+                    exercises = bab97Stage3Part1Exercises,
+                    exercisesPart1 = bab97Stage3Part1Exercises,
+                    exercisesPart2 = bab97Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u97_l4",
+                    title = "Pendalaman Nuansa & Struktur Bab 97",
+                    subtitle = "Kosakata 少年, 社会, 脱, dan 响",
+                    grammarNote = "Dampak sosial & tata krama bertetangga: 少年 (shàonián - remaja), 社会 (shèhuì - masyarakat), 脱 (tuō - melepas), 响 (xiǎng - berbunyi/nyaring). Pola: 对社会产生了深远影响.",
+                    newWords = listOf(
+                        Word("w97_13", "少年", "shàonián", "Remaja", "Benda", "全社会都应该关心少年儿童的健康成长。", "Quán shèhuì dōu yīnggāi guānxīn shàonián értóng de jiànkāng chéngzhǎng.", "Seluruh masyarakat seharusnya peduli tumbuh kembang sehat remaja."),
+                        Word("w97_14", "社会", "shèhuì", "Masyarakat / sosial", "Benda", "这项教育公益项目对社会产生了深远影响。", "Zhè xiàng jiàoyù gōngyì xiàngmù duì shèhuì chǎnshēng le shēnyuǎn yǐngxiǎng.", "Program pendidikan sosial ini berdampak mendalam bagi masyarakat."),
+                        Word("w97_15", "脱", "tuō", "Melepas pakaian/sepatu", "Kerja", "进入社区亲子阅览室请先脱鞋保持干净。", "Jìnrù shèqū qīnzǐ yuèlǎnshì qǐng xiān tuō xié bǎochí gānjìng.", "Masuk ruang baca anak komunitas harap melepas sepatu demi kebersihan."),
+                        Word("w97_16", "响", "xiǎng", "Berbunyi / nyaring", "Kerja", "演讲结束后，礼堂里响起了热烈的掌声。", "Yǎnjiǎng jiéshù hòu, lǐtáng lǐ xiǎng qǐ le rèliè de zhǎngshēng.", "Usai pidato, aula bergemuruh dengan tepuk tangan meriah.")
+                    ),
+                    exercises = bab97Stage4Part1Exercises,
+                    exercisesPart1 = bab97Stage4Part1Exercises,
+                    exercisesPart2 = bab97Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u97_l5",
+                    title = "Sintesis & Evaluasi Akhir Bab 97",
+                    subtitle = "Kosakata 性别, 兄弟, 幽默, dan 周围",
+                    grammarNote = "Sintesis kesetaraan & keakraban warga: 性别 (xìngbié - jenis kelamin), 兄弟 (xiōngdì - saudara laki-laki), 幽默 (yōumò - humoris), 周围 (zhōuwéi - sekitar).",
+                    newWords = listOf(
+                        Word("w97_17", "性别", "xìngbié", "Jenis kelamin", "Benda", "公平就业机会不应受到性别或年龄限制。", "Gōngpíng jiùyè jīhuì bù yīng shòudào xìngbié huò niánlíng xiànzhì.", "Kesempatan kerja yang adil tak boleh dibatasi gender maupun usia."),
+                        Word("w97_18", "兄弟", "xiōngdì", "Saudara laki-laki", "Benda", "他们兄弟俩合力为乡村建了一座书屋。", "Tāmen xiōngdì liǎ hélì wèi xiāngcūn jiànle yí zuò shūwū.", "Kedua bersaudara itu bersama-sama membangun rumah baca desa."),
+                        Word("w97_19", "幽默", "yōumò", "Humoris / jenaka", "Sifat", "社区主任说话十分幽默，会议气氛很融洽。", "Shèqū zhǔrèn shuōhuà shífēn yōumò, huìyì qìfēn hěn róngqià.", "Ketua komunitas berbicara humoris sehingga suasana rapat akrab."),
+                        Word("w97_20", "周围", "zhōuwéi", "Sekitar / sekeliling", "Benda", "让我们从关心周围的人做起，传递温暖。", "Ràng wǒmen cóng guānxīn zhōuwéi de rén zuòqǐ, chuándì wēnnuǎn.", "Mari mulai dari peduli pada orang sekitar untuk menebar kehangatan.")
+                    ),
+                    exercises = bab97Stage5Part1Exercises,
+                    exercisesPart1 = bab97Stage5Part1Exercises,
+                    exercisesPart2 = bab97Stage5Part2Exercises
+                )
+            )
         )
     )
 }
