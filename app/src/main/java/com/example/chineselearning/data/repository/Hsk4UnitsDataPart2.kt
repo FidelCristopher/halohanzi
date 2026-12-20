@@ -2384,6 +2384,103 @@ val hsk4UnitsPart2: List<UnitCourse> by lazy {
                     exercisesPart2 = bab104Stage5Part2Exercises
                 )
             )
+        ),
+        UnitCourse(
+            id = "unit_105",
+            unitNumber = 105,
+            title = "Grand Sintesis HSK 4: Wacana Akademik & Evaluasi Akhir",
+            subtitle = "Integrasi 1.000 kosakata New HSK 4 dalam wacana analitis, abstraksi konsep, dan evaluasi akhir",
+            bannerTitle = "Grand Sintesis HSK 4",
+            emoji = "🏆",
+            level = "Level 105 (HSK 4)",
+            story = stories.getOrElse(104) { stories.first() },
+            nodes = listOf(
+                PathNode("u105_n1", "Nuansa & Keharusan", Color(0xFF7C3AED), NodeIconType.CAP, isCompleted = false, lessonId = "u105_l1"),
+                PathNode("u105_n2", "Dasar, Tujuan & Situasi", Color(0xFF7C3AED), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u105_l2"),
+                PathNode("u105_n3", "Keseluruhan & Kausalitas", Color(0xFF7C3AED), NodeIconType.CAP, isCompleted = false, lessonId = "u105_l3"),
+                PathNode("u105_n4", "Ketelitian & Konjungsi", Color(0xFF7C3AED), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u105_l4"),
+                PathNode("u105_n5", "Evaluasi Akhir HSK 4", Color(0xFF7C3AED), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u105_l5"),
+                PathNode("u105_n6", "Kuis Cerita Bab 105", Color(0xFF7C3AED), NodeIconType.BOOK, isCompleted = false, lessonId = "u105_l1"),
+                PathNode("u105_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u105_l1"),
+                PathNode("u105_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u105_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u105_l1",
+                    title = "Fondasi Wacana & Keharusan Bab 105",
+                    subtitle = "Kosakata 啊, 不必, 不得不, dan 不仅",
+                    grammarNote = "Struktur penekanan & gradasi wacana: 啊 (ā - partikel seru), 不必 (búbì - tidak perlu), 不得不 (bùdébù - terpaksa/mau tidak mau), 不仅 (bùjǐn - tidak hanya... melainkan juga...).",
+                    newWords = listOf(
+                        Word("w105_1", "啊", "ā", "Ah / partikel seru", "Seruan", "啊，这里的风景真是太美了！", "Ā, zhèlǐ de fēngjǐng zhēnshì tài měi le!", "Ah, pemandangan di sini sungguh sangat indah!"),
+                        Word("w105_2", "不必", "búbì", "Tidak perlu", "Keterangan", "事情已经解决了，你不必再担心了。", "Shìqing yǐjīng jiějué le, nǐ búbì zài dānxīn le.", "Masalahnya sudah selesai, kamu tidak perlu khawatir lagi."),
+                        Word("w105_3", "不得不", "bùdébù", "Terpaksa / mau tidak mau", "Keterangan", "因为天气突变，我们不得不改变行程。", "Yīnwèi tiānqì tūbiàn, wǒmen bùdébù gǎibiàn xíngchéng.", "Karena cuaca berubah mendadak, kami terpaksa mengubah jadwal."),
+                        Word("w105_4", "不仅", "bùjǐn", "Tidak hanya", "Konjungsi", "学习中文不仅有趣，而且非常实用。", "Xuéxí Zhōngwén bùjǐn yǒuqù, érqiě fēicháng shíyòng.", "Belajar bahasa Mandarin tidak hanya menarik, tetapi juga sangat praktis.")
+                    ),
+                    exercises = bab105Stage1Part1Exercises,
+                    exercisesPart1 = bab105Stage1Part1Exercises,
+                    exercisesPart2 = bab105Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u105_l2",
+                    title = "Analisis Dasar, Tujuan & Situasi",
+                    subtitle = "Kosakata 基本, 目的, 偶尔, dan 情况",
+                    grammarNote = "Kerangka analisis objektif: 基本 (jīběn - dasar/pada dasarnya), 目的 (mùdì - tujuan), 偶尔 (ǒu'ěr - sesekali), 情况 (qíngkuàng - situasi/keadaan). Pola: 从...方面来看.",
+                    newWords = listOf(
+                        Word("w105_5", "基本", "jīběn", "Dasar / pada dasarnya", "Sifat", "我们已经基本完成了这项研究任务。", "Wǒmen yǐjīng jīběn wánchéng le zhè xiàng yánjiū rènwu.", "Kami pada dasarnya sudah menyelesaikan tugas penelitian ini."),
+                        Word("w105_6", "目的", "mùdì", "Tujuan", "Benda", "制定学习计划的目的是提高复习效率。", "Zhìdìng xuéxí jìhuà de mùdì shì tígāo fùxí xiàolǜ.", "Tujuan menyusun rencana belajar adalah meningkatkan efisiensi review."),
+                        Word("w105_7", "偶尔", "ǒu'ěr", "Sesekali", "Keterangan", "虽然工作很忙，但我偶尔还是会去爬山。", "Suīrán gōngzuò hěn máng, dàn wǒ ǒu'ěr háishì huì qù páshān.", "Meski kerja sangat sibuk, saya sesekali tetap pergi mendaki gunung."),
+                        Word("w105_8", "情况", "qíngkuàng", "Situasi / keadaan", "Benda", "请先了解实际情况，然后再做决定。", "Qǐng xiān liǎojiě shíjì qíngkuàng, ránhòu zài zuò juédìng.", "Tolong pahami situasi sebenarnya dulu, baru ambil keputusan.")
+                    ),
+                    exercises = bab105Stage2Part1Exercises,
+                    exercisesPart1 = bab105Stage2Part1Exercises,
+                    exercisesPart2 = bab105Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u105_l3",
+                    title = "Cakupan Total, Penekanan & Kausalitas",
+                    subtitle = "Kosakata 全部, 全都, 甚至, dan 使",
+                    grammarNote = "Cakupan menyeluruh & kausalitas formal: 全部 (quánbù - seluruhnya), 全都 (quándōu - semuanya), 甚至 (shènzhì - bahkan), 使 (shǐ - membuat/menyebabkan).",
+                    newWords = listOf(
+                        Word("w105_9", "全部", "quánbù", "Seluruh / semua", "Benda", "我已经把全部复习资料整理好了。", "Wǒ yǐjīng bǎ quánbù fùxí zīliào zhěnglǐ hǎo le.", "Saya sudah merapikan seluruh materi ulasan."),
+                        Word("w105_10", "全都", "quándōu", "Semuanya", "Keterangan", "大家全都顺利通过了这次水平测试。", "Dàjiā quándōu shùnlì tōngguò le zhè cì shuǐpíng cèshì.", "Semuanya lulus uji kemahiran kali ini dengan lancar."),
+                        Word("w105_11", "甚至", "shènzhì", "Bahkan", "Konjungsi", "他非常热爱阅读，甚至在旅途中也带着书。", "Tā fēicháng rè'ài yuèdú, shènzhì zài lǚtú zhōng yě dàizhe shū.", "Dia sangat gemar membaca, bahkan saat bepergian pun membawa buku."),
+                        Word("w105_12", "使", "shǐ", "Membuat / menyebabkan", "Kerja", "坚持不懈的努力使他取得了优异的成绩。", "Jiānchí bùxiè de nǔlì shǐ tā qǔdé le yōuyì de chéngjì.", "Usaha yang tak kenal lelah membuatnya meraih prestasi gemilang.")
+                    ),
+                    exercises = bab105Stage3Part1Exercises,
+                    exercisesPart1 = bab105Stage3Part1Exercises,
+                    exercisesPart2 = bab105Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u105_l4",
+                    title = "Kepastian, Ketelitian & Konjungsi Formal",
+                    subtitle = "Kosakata 是否, 细, 夜晚, dan 因此",
+                    grammarNote = "Presisi argumen & kohesi sebab-akibat: 是否 (shìfǒu - apakah atau tidak), 细 (xì - halus/teliti/tipis), 夜晚 (yèwǎn - malam hari), 因此 (yīncǐ - oleh karena itu).",
+                    newWords = listOf(
+                        Word("w105_13", "是否", "shìfǒu", "Apakah atau tidak", "Keterangan", "我不确定他是否会参加明天的学术会议。", "Wǒ bù quèdìng tā shìfǒu huì cānjiā míngtiān de xuéshù huìyì.", "Saya tidak yakin apakah dia akan menghadiri konferensi akademik besok."),
+                        Word("w105_14", "细", "xì", "Halus / teliti / tipis", "Sifat", "做研究工作一定要心细，不能忽略细节。", "Zuò yánjiū gōngzuò yídìng yào xīnxì, bù néng hūlüè xìjié.", "Mengerjakan riset harus sangat teliti dan tidak mengabaikan detail."),
+                        Word("w105_15", "夜晚", "yèwǎn", "Malam hari", "Benda", "安静的夜晚最适合静下心来读书和思考。", "Ānjìng de yèwǎn zuì shìhé jìngxià xīn lái dúshū hé sīkǎo.", "Malam hari yang tenang paling cocok untuk membaca dan berpikir."),
+                        Word("w105_16", "因此", "yīncǐ", "Oleh karena itu", "Konjungsi", "他准备得很充分，因此顺利通过了考试。", "Tā zhǔnbèi de hěn chōngfèn, yīncǐ shùnlì tōngguò le kǎoshì.", "Dia bersiap dengan matang, oleh karena itu lulus ujian dengan lancar.")
+                    ),
+                    exercises = bab105Stage4Part1Exercises,
+                    exercisesPart1 = bab105Stage4Part1Exercises,
+                    exercisesPart2 = bab105Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u105_l5",
+                    title = "Grand Sintesis & Evaluasi Akhir HSK 4",
+                    subtitle = "Kosakata 与, 整, 总结, dan 作用",
+                    grammarNote = "Penutup wacana akademik (总而言之 / 综上所述 / 从整体来看): 与 (yǔ - dengan/dan), 整 (zhěng - utuh/seluruh), 总结 (zǒngjié - menyimpulkan/ringkasan), 作用 (zuòyòng - peran/fungsi). Siap melangkah ke HSK 5!",
+                    newWords = listOf(
+                        Word("w105_17", "与", "yǔ", "Dengan / dan", "Konjungsi", "科技与教育的结合带来了许多新的学习机会。", "Kējì yǔ jiàoyù de jiéhé dàilái le xǔduō xīn de xuéxí jīhuì.", "Perpaduan teknologi dan pendidikan membawa banyak peluang belajar baru."),
+                        Word("w105_18", "整", "zhěng", "Utuh / genap / seluruh", "Sifat", "从整体来看，你已经完成了整个HSK4课程。", "Cóng zhěngtǐ lái kàn, nǐ yǐjīng wánchéng le zhěnggè HSK4 kèchéng.", "Dilihat secara keseluruhan, kamu telah menuntaskan seluruh kursus HSK 4."),
+                        Word("w105_19", "总结", "zǒngjié", "Menyimpulkan / ringkasan", "Kerja", "每次学习之后认真总结经验，进步会更快。", "Měi cì xuéxí zhīhòu rènzhēn zǒngjié jīngyàn, jìnbù huì gèng kuài.", "Menyimpulkan pengalaman dengan tekun tiap usai belajar membuat kemajuan lebih cepat."),
+                        Word("w105_20", "作用", "zuòyòng", "Peran / fungsi", "Benda", "大量阅读对语言能力的提升起着重要作用。", "Dàliàng yuèdú duì yǔyán nénglì de tíshēng qǐzhe zhòngyào zuòyòng.", "Banyak membaca memainkan peran penting bagi peningkatan kemampuan bahasa.")
+                    ),
+                    exercises = bab105Stage5Part1Exercises,
+                    exercisesPart1 = bab105Stage5Part1Exercises,
+                    exercisesPart2 = bab105Stage5Part2Exercises
+                )
+            )
         )
     )
 }
