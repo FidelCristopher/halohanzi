@@ -46,6 +46,7 @@ import androidx.compose.ui.unit.sp
 import com.example.chineselearning.R
 import com.example.chineselearning.data.model.Story
 import com.example.chineselearning.data.repository.LearningRepository
+import com.example.chineselearning.ui.components.BotanicalSkyBackdrop
 import com.example.chineselearning.ui.theme.*
 
 @Composable
@@ -109,8 +110,15 @@ fun StoryListScreen(
     Box(
         modifier = Modifier
             .fillMaxSize()
-            .background(AppBg)
+            .background(BotanicalCanvas)
     ) {
+        BotanicalSkyBackdrop(
+            modifier = Modifier
+                .fillMaxWidth()
+                .height(320.dp)
+                .align(Alignment.TopCenter)
+        )
+
         LazyColumn(
             state = lazyListState,
             modifier = Modifier.fillMaxSize(),
@@ -328,7 +336,7 @@ fun StoryListScreen(
             },
             modifier = Modifier.size(46.dp),
             shape = CircleShape,
-            containerColor = PastelBlueBrand,
+            containerColor = ForestBanner,
             contentColor = Color.White,
             elevation = FloatingActionButtonDefaults.elevation(
                 defaultElevation = 6.dp,
@@ -426,15 +434,15 @@ private fun HskLevelFilterChip(
     onSelect: () -> Unit
 ) {
     val backgroundColor by animateColorAsState(
-        targetValue = if (isSelected) PastelBlue else Color.White,
+        targetValue = if (isSelected) ForestBanner else BotanicalSurface,
         animationSpec = spring(),
         label = "chipBg"
     )
     val contentColor by animateColorAsState(
-        targetValue = if (isSelected) PastelBlueText else DeepNavy,
+        targetValue = if (isSelected) Color.White else DeepNavy,
         label = "chipContent"
     )
-    val borderColor = if (isSelected) Color(0xFF38BDF8) else BorderGray
+    val borderColor = if (isSelected) ForestBanner else BotanicalBorder
 
     Surface(
         onClick = onSelect,
@@ -464,14 +472,14 @@ private fun HskLevelFilterChip(
             // Pill count
             Surface(
                 shape = CircleShape,
-                color = if (isSelected) PastelBlueBorder else LightSlate
+                color = if (isSelected) Color.White.copy(alpha = 0.2f) else LightSlate
             ) {
                 Text(
                     text = count.toString(),
                     fontFamily = AppFontFamily,
                     fontSize = 11.sp,
                     fontWeight = FontWeight.Bold,
-                    color = if (isSelected) PastelBlueText else SlateGray,
+                    color = if (isSelected) Color.White else SlateGray,
                     modifier = Modifier.padding(horizontal = 7.dp, vertical = 1.dp)
                 )
             }
@@ -521,7 +529,7 @@ private fun ModernStoryCard(
         onClick = onCardClick,
         shape = RoundedCornerShape(22.dp),
         colors = CardDefaults.cardColors(containerColor = Color.White),
-        border = BorderStroke(1.dp, Color(0xFFE2E8F0)),
+        border = BorderStroke(1.dp, BotanicalBorder),
         elevation = CardDefaults.cardElevation(defaultElevation = 2.dp),
         modifier = Modifier.fillMaxWidth()
     ) {
@@ -563,9 +571,9 @@ private fun ModernStoryCard(
                             .background(
                                 Brush.horizontalGradient(
                                     colors = listOf(
-                                        Color(0xFF007557),
-                                        Color(0xFF008C69),
-                                        Color(0xFF0D9488)
+                                        ForestDeep,
+                                        ForestBanner,
+                                        ForestRich
                                     )
                                 )
                             )
@@ -808,8 +816,8 @@ private fun ModernStoryCard(
                     // "Baca Cerita" Action Pill Button
                     Surface(
                         shape = RoundedCornerShape(12.dp),
-                        color = PastelBlue,
-                        border = BorderStroke(1.dp, PastelBlueBorder)
+                        color = LeafSoftBg,
+                        border = BorderStroke(1.dp, LeafSoftBorder)
                     ) {
                         Row(
                             modifier = Modifier.padding(horizontal = 12.dp, vertical = 6.dp),
@@ -818,7 +826,7 @@ private fun ModernStoryCard(
                             Icon(
                                 painter = painterResource(R.drawable.ic_story_book_open),
                                 contentDescription = null,
-                                tint = PastelBlueBrand,
+                                tint = ForestBanner,
                                 modifier = Modifier.size(13.dp)
                             )
                             Spacer(modifier = Modifier.width(6.dp))
@@ -827,13 +835,13 @@ private fun ModernStoryCard(
                                 fontFamily = AppFontFamily,
                                 fontSize = 12.sp,
                                 fontWeight = FontWeight.Bold,
-                                color = PastelBlueBrand
+                                color = ForestBanner
                             )
                             Spacer(modifier = Modifier.width(4.dp))
                             Icon(
                                 imageVector = Icons.AutoMirrored.Filled.ArrowForward,
                                 contentDescription = null,
-                                tint = PastelBlueBrand,
+                                tint = ForestBanner,
                                 modifier = Modifier.size(12.dp)
                             )
                         }

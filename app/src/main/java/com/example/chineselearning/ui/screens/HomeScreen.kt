@@ -46,6 +46,7 @@ import androidx.compose.ui.window.Popup
 import androidx.compose.ui.window.PopupProperties
 import com.example.chineselearning.data.model.*
 import com.example.chineselearning.data.repository.LearningRepository
+import com.example.chineselearning.ui.components.BotanicalSkyBackdrop
 import com.example.chineselearning.ui.components.GoldenStagePopup
 import com.example.chineselearning.ui.components.bouncyClick
 import com.example.chineselearning.ui.theme.*
@@ -661,54 +662,6 @@ fun HomeScreen(
                 )
             }
         }
-    }
-}
-
-/**
- * BotanicalSkyBackdrop:
- * Renders the fresh lime-mint top ambient glow fading cleanly into BotanicalCanvas,
- * layered with delicate translucent white cloud silhouettes.
- */
-@Composable
-private fun BotanicalSkyBackdrop(modifier: Modifier = Modifier) {
-    Canvas(modifier = modifier) {
-        // Soft vertical lime-mint sky gradient
-        drawRect(
-            brush = Brush.verticalGradient(
-                colorStops = arrayOf(
-                    0.0f to BotanicalLimeTop,
-                    0.42f to BotanicalMintMid,
-                    0.82f to BotanicalCanvas,
-                    1.0f to BotanicalCanvas.copy(alpha = 0f)
-                )
-            )
-        )
-
-        // Subtle sunlit radial glow at top-right
-        drawCircle(
-            brush = Brush.radialGradient(
-                colors = listOf(
-                    Color(0x66FFFFFF),
-                    Color.Transparent
-                ),
-                center = Offset(size.width * 0.86f, size.height * 0.14f),
-                radius = size.width * 0.45f
-            ),
-            radius = size.width * 0.45f,
-            center = Offset(size.width * 0.86f, size.height * 0.14f)
-        )
-
-        // Delicate translucent cloud silhouettes
-        val cloudColor = BotanicalCloudTint.copy(alpha = 0.55f)
-        // Left mid cloud
-        drawCircle(color = cloudColor, radius = 26.dp.toPx(), center = Offset(size.width * 0.14f, size.height * 0.48f))
-        drawCircle(color = cloudColor, radius = 34.dp.toPx(), center = Offset(size.width * 0.22f, size.height * 0.46f))
-        drawCircle(color = cloudColor, radius = 22.dp.toPx(), center = Offset(size.width * 0.30f, size.height * 0.49f))
-
-        // Right lower cloud
-        drawCircle(color = cloudColor.copy(alpha = 0.48f), radius = 28.dp.toPx(), center = Offset(size.width * 0.72f, size.height * 0.64f))
-        drawCircle(color = cloudColor.copy(alpha = 0.48f), radius = 38.dp.toPx(), center = Offset(size.width * 0.82f, size.height * 0.62f))
-        drawCircle(color = cloudColor.copy(alpha = 0.48f), radius = 24.dp.toPx(), center = Offset(size.width * 0.91f, size.height * 0.65f))
     }
 }
 
