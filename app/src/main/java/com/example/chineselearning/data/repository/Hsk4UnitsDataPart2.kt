@@ -1790,6 +1790,105 @@ val hsk4UnitsPart2: List<UnitCourse> by lazy {
                     exercisesPart2 = bab98Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 99: Perubahan, Tren & Dinamika Zaman (时代变迁、趋势发展与改革)
+        UnitCourse(
+            id = "unit_99",
+            unitNumber = 99,
+            title = "Perubahan, Tren & Dinamika Zaman",
+            subtitle = "Transformasi sosial, inovasi zaman, tren masa depan, reformasi, dan adaptasi perubahan",
+            bannerTitle = "Tren & Transformasi",
+            emoji = "🚀",
+            level = "Level 99 (HSK 4)",
+            story = stories.getOrElse(98) { stories.first() },
+            nodes = listOf(
+                PathNode("u99_n1", "Era Baru & Tren Global", Color(0xFF7C3AED), NodeIconType.CAP, isCompleted = false, lessonId = "u99_l1"),
+                PathNode("u99_n2", "Masa Lalu vs Masa Kini", Color(0xFF7C3AED), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u99_l2"),
+                PathNode("u99_n3", "Reformasi & Gaya Hidup", Color(0xFF7C3AED), NodeIconType.CAP, isCompleted = false, lessonId = "u99_l3"),
+                PathNode("u99_n4", "Inovasi & Logistik Modern", Color(0xFF7C3AED), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u99_l4"),
+                PathNode("u99_n5", "Terobosan & Transformasi", Color(0xFF7C3AED), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u99_l5"),
+                PathNode("u99_n6", "Kuis Cerita Bab 99", Color(0xFF7C3AED), NodeIconType.BOOK, isCompleted = false, lessonId = "u99_l1"),
+                PathNode("u99_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u99_l1"),
+                PathNode("u99_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u99_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u99_l1",
+                    title = "Fondasi Kosakata Inti Bab 99",
+                    subtitle = "Kosakata 不够, 出现, 此, dan 从来",
+                    grammarNote = "Fondasi dinamika zaman & tren: 不够 (búgòu - tidak cukup), 出现 (chūxiàn - muncul), 此 (cǐ - ini), 从来 (cónglái - sejak dulu). Pola: 随着时代的变迁 dan 逐步代替.",
+                    newWords = listOf(
+                        Word("w99_1", "不够", "búgòu", "Tidak cukup", "Sifat", "在快速变化的时代，只靠旧经验远远不够。", "Zài kuàisù biànhuà de shídài, zhǐ kào jiù jīngyàn yuǎnyuǎn búgòu.", "Di era berubah cepat, hanya mengandalkan pengalaman lama tidak cukup."),
+                        Word("w99_2", "出现", "chūxiàn", "Muncul", "Kerja", "随着时代的变迁，许多新职业不断出现。", "Suízhe shídài de biànqiān, xǔduō xīn zhíyè búduàn chūxiàn.", "Seiring perubahan zaman, banyak profesi baru terus bermunculan."),
+                        Word("w99_3", "此", "cǐ", "Ini", "Ganti", "自此以后，移动支付逐步代替了传统现金。", "Zì cǐ yǐhòu, yídòng zhīfù zhúbù dàitì le chuántǒng xiànjīn.", "Sejak saat ini, pembayaran seluler bertahap menggantikan uang tunai."),
+                        Word("w99_4", "从来", "cónglái", "Sejak dulu / selalu", "Keterangan", "科技创新的脚步从来没有停止过。", "Kējì chuàngxīn de jiǎobù cónglái méiyǒu tíngzhǐ guò.", "Langkah inovasi teknologi sejak dulu tak pernah berhenti.")
+                    ),
+                    exercises = bab99Stage1Part1Exercises,
+                    exercisesPart1 = bab99Stage1Part1Exercises,
+                    exercisesPart2 = bab99Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u99_l2",
+                    title = "Ekspansi Konteks & Kolokasi Bab 99",
+                    subtitle = "Kosakata 存, 当, 当时, dan 多么",
+                    grammarNote = "Perbandingan dulu & sekarang: 存 (cún - menyimpan), 当 (dāng - saat/menjadi), 当时 (dāngshí - pada saat itu), 多么 (duōme - betapa). Pola: 过去...而如今...",
+                    newWords = listOf(
+                        Word("w99_5", "存", "cún", "Menyimpan / menabung", "Kerja", "如今人们习惯把重要资料直接存在云端。", "Rújīn rénmen xíguàn bǎ zhòngyào zīliào zhíjiē cún zài yúnduān.", "Kini orang terbiasa menyimpan data penting langsung di awan."),
+                        Word("w99_6", "当", "dāng", "Saat / menjadi", "Preposisi", "当新技术普及时，机遇与挑战并存。", "Dāng xīn jìshù pǔjí shí, jīyù yǔ tiǎozhàn bìngcún.", "Saat teknologi baru meluas, peluang dan tantangan hadir bersamaan."),
+                        Word("w99_7", "当时", "dāngshí", "Pada saat itu", "Benda", "二十年前当时这里还没有高速铁路。", "Èrshí nián qián dāngshí zhèlǐ hái méiyǒu gāosù tiělù.", "Dua puluh tahun lalu pada saat itu belum ada kereta cepat di sini."),
+                        Word("w99_8", "多么", "duōme", "Betapa / sungguh", "Keterangan", "在数字时代，终身学习是多么重要啊！", "Zài shùzì shídài, zhōngshēn xuéxí shì duōme zhòngyào a!", "Di era digital, betapa pentingnya belajar sepanjang hayat!")
+                    ),
+                    exercises = bab99Stage2Part1Exercises,
+                    exercisesPart1 = bab99Stage2Part1Exercises,
+                    exercisesPart2 = bab99Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u99_l3",
+                    title = "Aplikasi Kalimat & Wacana Bab 99",
+                    subtitle = "Kosakata 改, 改变, 各个, dan 更加",
+                    grammarNote = "Transformasi industri & gaya hidup: 改 (gǎi - mengubah), 改变 (gǎibiàn - berubah/mengubah), 各个 (gègè - setiap/berbagai), 更加 (gèngjiā - semakin). Gunakan 日益 (semakin hari kian).",
+                    newWords = listOf(
+                        Word("w99_9", "改", "gǎi", "Mengubah / merevisi", "Kerja", "这座老厂房被改造成了时尚文创园。", "Zhè zuò lǎo chǎngfáng bèi gǎi zàochéng le shíshàng wénchuàngyuán.", "Pabrik tua ini diubah menjadi taman kreatif yang modern."),
+                        Word("w99_10", "改变", "gǎibiàn", "Berubah / mengubah", "Kerja", "智能手机和网购深刻改变了人们的生活方式。", "Zhìnéng shǒujī hé wǎnggòu shēnkè gǎibiàn le rénmen de shēnghuó fāngshì.", "Ponsel pintar dan belanja daring mengubah gaya hidup masyarakat."),
+                        Word("w99_11", "各个", "gègè", "Setiap / berbagai", "Ganti", "人工智能正在广泛应用于社会的各个行业。", "Réngōngzhìnéng zhèngzài guǎngfàn yìngyòngyú shèhuì de gègè hángyè.", "Kecerdasan buatan diterapkan luas di berbagai sektor industri."),
+                        Word("w99_12", "更加", "gèngjiā", "Semakin / lebih", "Keterangan", "智慧交通让城市出行变得更加高效环保。", "Zhìhuì jiāotōng ràng chéngshì chūxíng biànde gèngjiā gāoxiào huánbǎo.", "Transportasi cerdas membuat perjalanan kota kian efisien dan hijau.")
+                    ),
+                    exercises = bab99Stage3Part1Exercises,
+                    exercisesPart1 = bab99Stage3Part1Exercises,
+                    exercisesPart2 = bab99Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u99_l4",
+                    title = "Pendalaman Nuansa & Struktur Bab 99",
+                    subtitle = "Kosakata 继续, 来不及, 葡萄, dan 前后",
+                    grammarNote = "Kecepatan adaptasi & modernisasi logistik: 继续 (jìxù - melanjutkan), 来不及 (láibují - terlambat/tidak sempat), 葡萄 (pútao - anggur), 前后 (qiánhòu - sebelum & sesudah / sekitar).",
+                    newWords = listOf(
+                        Word("w99_13", "继续", "jìxù", "Melanjutkan", "Kerja", "科技企业将继续加大研发投入推动创新。", "Kējì qǐyè jiāng jìxù jiādà yánfā tóurù tuīdòng chuàngxīn.", "Perusahaan teknologi akan melanjutkan investasi riset demi inovasi."),
+                        Word("w99_14", "来不及", "láibují", "Tidak sempat / terlambat", "Kerja", "市场变化迅速，若不及时转型就来不及了。", "Shìchǎng biànhuà xùnsù, ruò bù jíshí zhuǎnxíng jiù láibují le.", "Pasar berubah cepat, bila tidak segera bertransformasi akan terlambat."),
+                        Word("w99_15", "葡萄", "pútao", "Anggur", "Benda", "借助冷链物流，新鲜葡萄次日就能送达。", "Jièzhù lěngliàn wùliú, xīnxiān pútao cìrì jiù néng sòngdá.", "Berkat logistik rantai dingin, anggur segar tiba keesokan harinya."),
+                        Word("w99_16", "前后", "qiánhòu", "Sebelum & sesudah", "Benda", "对比改造前后的照片，街区发生了巨大变化。", "Duìbǐ gǎizào qiánhòu de zhàopiàn, jiēqū fāshēng le jùdà biànhuà.", "Membandingkan foto sebelum dan sesudah, kawasan berubah drastis.")
+                    ),
+                    exercises = bab99Stage4Part1Exercises,
+                    exercisesPart1 = bab99Stage4Part1Exercises,
+                    exercisesPart2 = bab99Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u99_l5",
+                    title = "Sintesis & Evaluasi Akhir Bab 99",
+                    subtitle = "Kosakata 月份, 再次, 之后, dan 转",
+                    grammarNote = "Sintesis terobosan & pergeseran peran: 月份 (yuèfèn - bulan), 再次 (zàicì - sekali lagi), 之后 (zhīhòu - setelah itu), 转 (zhuǎn - beralih/bergeser). Pola: 从...转变为...",
+                    newWords = listOf(
+                        Word("w99_17", "月份", "yuèfèn", "Bulan", "Benda", "趋势报告分析了今年各个月份的消费增长。", "Qūshì bàogào fēnxī le jīnnián gègè yuèfèn de xiāofèi zēngzhǎng.", "Laporan tren menganalisis pertumbuhan konsumsi tiap bulan tahun ini."),
+                        Word("w99_18", "再次", "zàicì", "Sekali lagi", "Keterangan", "科研团队在清洁能源领域再次实现重大突破。", "Kēyán tuánduì zài qīngjié néngyuán lǐngyù zàicì shíxiàn zhòngdà tūpò.", "Tim riset sekali lagi mencetak terobosan besar energi bersih."),
+                        Word("w99_19", "之后", "zhīhòu", "Setelah itu", "Benda", "新网络建成之后，远程医疗服务迅速发展。", "Xīn wǎngluò jiànchéng zhīhòu, yuǎnchéng yīliáo fúwù xùnsù fāzhǎn.", "Setelah jaringan baru dibangun, layanan telemedis tumbuh pesat."),
+                        Word("w99_20", "转", "zhuǎn", "Beralih / bergeser", "Kerja", "经济发展正从高速增长转变为高质量发展。", "Jīngjì fāzhǎn zhèng cóng gāosù zēngzhǎng zhuǎn biànwéi gāozhìliàng fāzhǎn.", "Ekonomi beralih dari pertumbuhan cepat menjadi berkualitas tinggi.")
+                    ),
+                    exercises = bab99Stage5Part1Exercises,
+                    exercisesPart1 = bab99Stage5Part1Exercises,
+                    exercisesPart2 = bab99Stage5Part2Exercises
+                )
+            )
         )
     )
 }
