@@ -2189,6 +2189,105 @@ val hsk4UnitsPart1: List<UnitCourse> by lazy {
                     exercisesPart2 = bab77Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 78: Media Massa, Berita & Iklan (新闻传媒、广播出版与广告)
+        UnitCourse(
+            id = "unit_78",
+            unitNumber = 78,
+            title = "Media Massa & Berita",
+            subtitle = "Jurnalisme, penyiaran televisi dan radio, majalah, penonton, pendengar, dan opini publik",
+            bannerTitle = "Media Massa & Berita",
+            emoji = "📺",
+            level = "Level 78 (HSK 4)",
+            story = stories.getOrElse(77) { stories.first() },
+            nodes = listOf(
+                PathNode("u78_n1", "Sarjana, Siar & Bepergian", Color(0xFFE53935), NodeIconType.CAP, isCompleted = false, lessonId = "u78_l1"),
+                PathNode("u78_n2", "Maaf, Pembaca & Terbit", Color(0xFFE53935), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u78_l2"),
+                PathNode("u78_n3", "Penonton, Radio & Tren", Color(0xFFE53935), NodeIconType.CAP, isCompleted = false, lessonId = "u78_l3"),
+                PathNode("u78_n4", "Tuan, Meriah & Pendengar", Color(0xFFE53935), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u78_l4"),
+                PathNode("u78_n5", "Aroma, Majalah & Soroti", Color(0xFFE53935), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u78_l5"),
+                PathNode("u78_n6", "Kuis Cerita Bab 78", Color(0xFFE53935), NodeIconType.BOOK, isCompleted = false, lessonId = "u78_l1"),
+                PathNode("u78_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u78_l1"),
+                PathNode("u78_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u78_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u78_l1",
+                    title = "Fondasi Kosakata Inti Bab 78",
+                    subtitle = "Kosakata 本科, 播放, 不满, dan 出行",
+                    grammarNote = "Jurnalisme & penyiaran: 本科 (běnkē - sarjana S1), 播放 (bōfàng - menyiarkan/memutar), 不满 (bùmǎn - tidak puas), 出行 (chūxíng - bepergian).",
+                    newWords = listOf(
+                        Word("w78_1", "本科", "běnkē", "Program sarjana S1", "Akademik", "她大学本科学的专业是新闻传播。", "Tā dàxué běnkē xué de zhuānyè shì xīnwén chuánbō.", "Jurusan sarjana S1 yang dia ambil adalah jurnalistik."),
+                        Word("w78_2", "播放", "bōfàng", "Menyiarkan / memutar", "Media", "电视台今晚八点准时播放纪录片。", "Diànshìtái jīnwǎn bādiǎn zhǔnshí bōfàng jìlùpiàn.", "TV malam ini pukul delapan menyiarkan dokumenter."),
+                        Word("w78_3", "不满", "bùmǎn", "Tidak puas", "Opini", "部分观众对节目推迟播出表示不满。", "Bùfen guānzhòng duì jiémù tuīchí bōchū biǎoshì bùmǎn.", "Sebagian penonton tidak puas atas penundaan acara."),
+                        Word("w78_4", "出行", "chūxíng", "Bepergian", "Mobilitas", "早间新闻提醒市民出行注意天气。", "Zǎojiān xīnwén tíxǐng shìmín chūxíng zhùyì tiānqì.", "Berita pagi mengingatkan warga cek cuaca saat bepergian.")
+                    ),
+                    exercises = bab78Stage1Part1Exercises,
+                    exercisesPart1 = bab78Stage1Part1Exercises,
+                    exercisesPart2 = bab78Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u78_l2",
+                    title = "Ekspansi Konteks & Kolokasi Bab 78",
+                    subtitle = "Kosakata 道, 道歉, 读者, dan 发出",
+                    grammarNote = "Etika redaksi & publikasi: 道 (dào - jalan/satuan), 道歉 (dàoqiàn - meminta maaf), 读者 (dúzhě - pembaca), 发出 (fāchū - mengirim/mengeluarkan).",
+                    newWords = listOf(
+                        Word("w78_5", "道", "dào", "Jalan / satuan berkas", "Satuan", "雨停以后天空中出现了一道彩虹。", "Yǔtíng yǐhòu tiānkōng zhōng chūxiàn le yí dào cǎihóng.", "Setelah hujan reda muncul seberkas pelangi di langit."),
+                        Word("w78_6", "道歉", "dàoqiàn", "Meminta maaf", "Etika", "报社就印刷失误向读者诚恳道歉。", "Bàoshè jiù yìnshuā shīwù xiàng dúzhě chéngkěn dàoqiàn.", "Redaksi koran meminta maaf tulus atas kesalahan cetak."),
+                        Word("w78_7", "读者", "dúzhě", "Pembaca", "Media", "这份报纸的评论专栏很受读者欢迎。", "Zhèfèn bàozhǐ de pínglùn zhuānlán hěn shòu dúzhě huānyíng.", "Kolom opini koran ini sangat disukai para pembaca."),
+                        Word("w78_8", "发出", "fāchū", "Mengirim / mengeluarkan", "Publikasi", "气象台向全市居民发出了暴雨预警。", "Qìxiàngtái xiàng quánshì jūmín fāchū le bàoyǔ yùjǐng.", "Badan meteorologi mengeluarkan peringatan hujan lebat.")
+                    ),
+                    exercises = bab78Stage2Part1Exercises,
+                    exercisesPart1 = bab78Stage2Part1Exercises,
+                    exercisesPart2 = bab78Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u78_l3",
+                    title = "Aplikasi Kalimat & Wacana Bab 78",
+                    subtitle = "Kosakata 观众, 广播, 流行, dan 目的地",
+                    grammarNote = "Penyiaran & tren populer: 观众 (guānzhòng - penonton), 广播 (guǎngbō - siaran radio), 流行 (liúxíng - populer/tren), 目的地 (mùdìdì - destinasi).",
+                    newWords = listOf(
+                        Word("w78_9", "观众", "guānzhòng", "Penonton / hadirin", "Media", "今晚的演出精彩极了观众纷纷鼓掌。", "Jīnwǎn de yǎnchū jīngcǎi jíle guānzhòng fēnfēn gǔzhǎng.", "Pertunjukan malam ini memukau, penonton bertepuk tangan."),
+                        Word("w78_10", "广播", "guǎngbō", "Siaran radio", "Media", "每天早上开车时他都收听交通广播。", "Měitiān zǎoshang kāichē shí tā dōu shōutīng jiāotōng guǎngbō.", "Tiap pagi menyetir dia mendengarkan siaran lalu lintas."),
+                        Word("w78_11", "流行", "liúxíng", "Populer / tren", "Budaya", "这首新歌最近在年轻人中非常流行。", "Zhèshǒu xīngē zuìjìn zài niánqīngrén zhōng fēicháng liúxíng.", "Lagu baru ini sedang sangat populer di kalangan muda."),
+                        Word("w78_12", "目的地", "mùdìdì", "Destinasi / tujuan", "Wisata", "据旅游杂志报道这座古城是热门目的地。", "Jù lǚyóu zázhì bàodào zhèzuò gǔchéng shì rèmén mùdìdì.", "Menurut majalah wisata kota kuno ini destinasi favorit.")
+                    ),
+                    exercises = bab78Stage3Part1Exercises,
+                    exercisesPart1 = bab78Stage3Part1Exercises,
+                    exercisesPart2 = bab78Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u78_l4",
+                    title = "Pendalaman Nuansa & Struktur Bab 78",
+                    subtitle = "Kosakata 难道, 男士, 热闹, dan 听众",
+                    grammarNote = "Retorika & audiens siaran: 难道 (nándào - mungkinkah/masakan), 男士 (nánshì - pria/tuan), 热闹 (rènao - ramai/meriah), 听众 (tīngzhòng - pendengar).",
+                    newWords = listOf(
+                        Word("w78_13", "难道", "nándào", "Mungkinkah / masakan", "Retorika", "难道你还没看到今天的头条新闻吗？", "Nándào nǐ hái méi kàndào jīntiān de tóutiáo xīnwén ma?", "Mungkinkah kamu belum melihat berita utama hari ini?"),
+                        Word("w78_14", "男士", "nánshì", "Pria / tuan", "Sapaan", "那位穿蓝色西装的男士是新闻主播。", "Nàwèi chuān lánsè xīzhuāng de nánshì shì xīnwén zhǔbō.", "Tuan berjas biru itu adalah pembawa acara berita."),
+                        Word("w78_15", "热闹", "rènao", "Ramai / meriah", "Suasana", "今晚文化节的商业街显得格外热闹。", "Jīnwǎn wénhuàjié de shāngyèjiē xiǎnde géwài rènao.", "Malam ini jalan utama festival budaya sangat meriah."),
+                        Word("w78_16", "听众", "tīngzhòng", "Pendengar", "Media", "电台主持人热情接听听众的电话。", "Diàntái zhǔchírén rèqíng jiētīng tīngzhòng de diànhuà.", "Penyiar radio ramah menyambut telepon para pendengar.")
+                    ),
+                    exercises = bab78Stage4Part1Exercises,
+                    exercisesPart1 = bab78Stage4Part1Exercises,
+                    exercisesPart2 = bab78Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u78_l5",
+                    title = "Sintesis & Evaluasi Akhir Bab 78",
+                    subtitle = "Kosakata 闻, 杂志, 指出, dan 纸巾",
+                    grammarNote = "Media cetak & analisis berita: 闻 (wén - mencium aroma), 杂志 (zázhì - majalah), 指出 (zhǐchū - menunjukkan/menyoroti), 纸巾 (zhǐjīn - tisu kertas).",
+                    newWords = listOf(
+                        Word("w78_17", "闻", "wén", "Mencium aroma", "Indra", "一进门我就闻到了香浓的咖啡味。", "Yī jìnmén wǒ jiù wén dào le xiāngnóng de kāfēiwèi.", "Begitu masuk pintu saya langsung mencium harum kopi."),
+                        Word("w78_18", "杂志", "zázhì", "Majalah", "Media", "我每个月都订阅科技和财经杂志。", "Wǒ měigèyuè dōu dìngyuè kējì hé cáijīng zázhì.", "Tiap bulan saya berlangganan majalah sains dan ekonomi."),
+                        Word("w78_19", "指出", "zhǐchū", "Menunjukkan / menyoroti", "Opini", "专家在采访中指出保护数据很重要。", "Zhuānjiā zài cǎifǎng zhōng zhǐchū bǎohù shùjù hěn zhòngyào.", "Pakar menyoroti pentingnya perlindungan data pribadi."),
+                        Word("w78_20", "纸巾", "zhǐjīn", "Tisu / serbet kertas", "Benda", "餐桌上已经放好了一盒干净的纸巾。", "Cānzhuō shang yǐjīng fànghǎo le yìhé gānjìng de zhǐjīn.", "Di meja makan sudah tersedia sekotak tisu bersih.")
+                    ),
+                    exercises = bab78Stage5Part1Exercises,
+                    exercisesPart1 = bab78Stage5Part1Exercises,
+                    exercisesPart2 = bab78Stage5Part2Exercises
+                )
+            )
         )
     )
 }
