@@ -701,6 +701,105 @@ val hsk4UnitsPart2: List<UnitCourse> by lazy {
                     exercisesPart2 = bab87Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 88: Kuliner, Cita Rasa & Pola Makan (饮食烹饪、风味口感与营养)
+        UnitCourse(
+            id = "unit_88",
+            unitNumber = 88,
+            title = "Kuliner, Cita Rasa & Pola Makan",
+            subtitle = "Bahan makanan, teknik memasak, cita rasa, gizi, restoran, dan etika bersantap",
+            bannerTitle = "Kuliner & Cita Rasa",
+            emoji = "🍜",
+            level = "Level 88 (HSK 4)",
+            story = stories.getOrElse(87) { stories.first() },
+            nodes = listOf(
+                PathNode("u88_n1", "Panggang, Pedas & Camilan", Color(0xFF7C3AED), NodeIconType.CAP, isCompleted = false, lessonId = "u88_l1"),
+                PathNode("u88_n2", "Kuliner Lezat & Segar", Color(0xFF7C3AED), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u88_l2"),
+                PathNode("u88_n3", "Sup, Asam & Cita Rasa", Color(0xFF7C3AED), NodeIconType.CAP, isCompleted = false, lessonId = "u88_l3"),
+                PathNode("u88_n4", "Tomat, Gurih & Harum", Color(0xFF7C3AED), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u88_l4"),
+                PathNode("u88_n5", "Jajanan, Bumbu & Tionghoa", Color(0xFF7C3AED), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u88_l5"),
+                PathNode("u88_n6", "Kuis Cerita Bab 88", Color(0xFF7C3AED), NodeIconType.BOOK, isCompleted = false, lessonId = "u88_l1"),
+                PathNode("u88_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u88_l1"),
+                PathNode("u88_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u88_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u88_l1",
+                    title = "Fondasi Kosakata Inti Bab 88",
+                    subtitle = "Kosakata 烤, 苦, 辣, dan 零食",
+                    grammarNote = "Teknik memasak & deskripsi rasa: 烤 (kǎo - memanggang), 苦 (kǔ - pahit), 辣 (là - pedas), 零食 (língshí - camilan). Gunakan pola 又...又... (又香又脆 / 又香又辣) untuk mendeskripsikan cita rasa.",
+                    newWords = listOf(
+                        Word("w88_1", "烤", "kǎo", "Memanggang", "Kerja", "刚烤出来的面包又香又脆。", "Gāng kǎo chūlái de miànbāo yòu xiāng yòu cuì.", "Roti yang baru dipanggang ini harum dan renyah."),
+                        Word("w88_2", "苦", "kǔ", "Pahit", "Sifat", "这杯黑咖啡有点苦，但是很香。", "Zhè bēi hēi kāfēi yǒudiǎn kǔ, dànshì hěn xiāng.", "Kopi hitam ini sedikit pahit namun harum."),
+                        Word("w88_3", "辣", "là", "Pedas", "Sifat", "这道四川菜又香又辣，特别下饭。", "Zhè dào Sìchuān cài yòu xiāng yòu là, tèbié xiàfàn.", "Masakan Sichuan ini harum sekaligus pedas, sangat nikmat."),
+                        Word("w88_4", "零食", "língshí", "Camilan / snack", "Benda", "为了营养均衡，饭前最好少吃零食。", "Wèile yíngyǎng jūnhéng, fànqián zuìhǎo shǎo chī língshí.", "Demi gizi seimbang, sebaiknya kurangi camilan sebelum makan.")
+                    ),
+                    exercises = bab88Stage1Part1Exercises,
+                    exercisesPart1 = bab88Stage1Part1Exercises,
+                    exercisesPart2 = bab88Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u88_l2",
+                    title = "Ekspansi Konteks & Kolokasi Bab 88",
+                    subtitle = "Kosakata 满, 美食, 葡萄酒, dan 生",
+                    grammarNote = "Jamuan & kesegaran bahan: 满 (mǎn - penuh), 美食 (měishí - kuliner lezat), 葡萄酒 (pútaojiǔ - minuman anggur), 生 (shēng - mentah/segar). Gunakan kalimat 把 untuk instruksi resep.",
+                    newWords = listOf(
+                        Word("w88_5", "满", "mǎn", "Penuh / terisi", "Sifat", "餐桌上摆满了各种美味的家常菜。", "Cānzhuō shàng bǎi mǎn le gèzhǒng měiwèi de jiāchángcài.", "Di meja makan terhidang penuh berbagai masakan rumahan."),
+                        Word("w88_6", "美食", "měishí", "Kuliner lezat", "Benda", "这条美食街汇聚了来自各地的特色菜。", "Zhètiáo měishí jiē huìjù le láizì gèdì de tèsè cài.", "Jalan kuliner ini menghimpun hidangan khas dari berbagai daerah."),
+                        Word("w88_7", "葡萄酒", "pútaojiǔ", "Minuman anggur", "Benda", "庆祝晚宴上，爸爸打开了一瓶葡萄酒。", "Qìngzhù wǎnyàn shàng, bàba dǎkāi le yì píng pútaojiǔ.", "Saat jamuan perayaan, ayah membuka sebotol anggur."),
+                        Word("w88_8", "生", "shēng", "Mentah / segar", "Sifat", "肉类必须煮熟再吃，不要吃生的。", "Ròulèi bìxū zhǔshú zài chī, búyào chī shēng de.", "Daging harus dimasak matang dulu, jangan dimakan mentah.")
+                    ),
+                    exercises = bab88Stage2Part1Exercises,
+                    exercisesPart1 = bab88Stage2Part1Exercises,
+                    exercisesPart2 = bab88Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u88_l3",
+                    title = "Aplikasi Kalimat & Wacana Bab 88",
+                    subtitle = "Kosakata 酸, 汤, 味, dan 味道",
+                    grammarNote = "Ragam rasa & satuan hidangan: 酸 (suān - asam), 汤 (tāng - sup/kuah), 味 (wèi - cita rasa), 味道 (wèidào - rasa/aroma). Perhatikan satuan 道, 盘, 碗, 杯.",
+                    newWords = listOf(
+                        Word("w88_9", "酸", "suān", "Asam", "Sifat", "这个橘子又甜又酸，非常爽口。", "Zhège júzi yòu tián yòu suān, fēicháng shuǎngkǒu.", "Jeruk ini manis sekaligus asam, sangat segar."),
+                        Word("w88_10", "汤", "tāng", "Sup / kuah", "Benda", "冬天喝一碗热鸡汤特别暖和。", "Dōngtiān hē yì wǎn rè jī tāng tèbié nuǎnhuo.", "Musim dingin minum semangkuk sup ayam hangat sangat menghangatkan."),
+                        Word("w88_11", "味", "wèi", "Cita rasa", "Benda", "妈妈做的菜充满了家的味。", "Māma zuò de cài chōngmǎn le jiā de wèi.", "Masakan ibu penuh dengan cita rasa kehangatan rumah."),
+                        Word("w88_12", "味道", "wèidào", "Rasa / aroma", "Benda", "这家老饭馆的菜味道非常正宗。", "Zhèjiā lǎo fànguǎn de cài wèidào fēicháng zhèngzōng.", "Rasa masakan di restoran tua ini sangat autentik.")
+                    ),
+                    exercises = bab88Stage3Part1Exercises,
+                    exercisesPart1 = bab88Stage3Part1Exercises,
+                    exercisesPart2 = bab88Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u88_l4",
+                    title = "Pendalaman Nuansa & Struktur Bab 88",
+                    subtitle = "Kosakata 西红柿, 鲜, 咸, dan 香",
+                    grammarNote = "Bahan masakan & keseimbangan rasa: 西红柿 (xīhóngshì - tomat), 鲜 (xiān - segar/gurih), 咸 (xián - asin), 香 (xiāng - harum/wangi).",
+                    newWords = listOf(
+                        Word("w88_13", "西红柿", "xīhóngshì", "Tomat", "Benda", "把西红柿洗干净切块，然后放进锅里炒。", "Bǎ xīhóngshì xǐ gānjìng qiēkuài, ránhòu fàngjìn guōlǐ chǎo.", "Cuci bersih tomat lalu potong dan tumis di wajan."),
+                        Word("w88_14", "鲜", "xiān", "Segar / gurih", "Sifat", "爸爸今天炖的鱼汤味道真鲜。", "Bàba jīntiān dùn de yú tāng wèidào zhēn xiān.", "Sup ikan buatan ayah hari ini rasanya sungguh gurih segar."),
+                        Word("w88_15", "咸", "xián", "Asin", "Sifat", "这碗汤有点咸，加点热水就刚好。", "Zhè wǎn tāng yǒudiǎn xián, jiā diǎn rèshuǐ jiù gānghǎo.", "Sup ini agak asin, tambah sedikit air panas langsung pas."),
+                        Word("w88_16", "香", "xiāng", "Harum / wangi", "Sifat", "厨房里刚炒好的蛋炒饭闻起来真香。", "Chúfáng lǐ gāng chǎo hǎo de dànchǎofàn wén qǐlái zhēn xiāng.", "Nasi goreng telur yang baru matang aromanya harum sekali.")
+                    ),
+                    exercises = bab88Stage4Part1Exercises,
+                    exercisesPart1 = bab88Stage4Part1Exercises,
+                    exercisesPart2 = bab88Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u88_l5",
+                    title = "Sintesis & Evaluasi Akhir Bab 88",
+                    subtitle = "Kosakata 小吃, 盐, 油, dan 中餐",
+                    grammarNote = "Sintesis kuliner sehat & etika makan: 小吃 (xiǎochī - jajanan/camilan), 盐 (yán - garam), 油 (yóu - minyak), 中餐 (zhōngcān - masakan Tionghoa). Gunakan 忌口 dan 清淡 saat memesan makanan.",
+                    newWords = listOf(
+                        Word("w88_17", "小吃", "xiǎochī", "Jajanan / camilan", "Benda", "夜市上有各种各样的传统特色小吃。", "Yèshì shàng yǒu gèzhǒnggèyàng de chuántǒng tèsè xiǎochī.", "Di pasar malam ada beragam jajanan tradisional khas."),
+                        Word("w88_18", "盐", "yán", "Garam", "Benda", "做汤时放一点点盐就够了。", "Zuò tāng shí fàng yìdiǎndiǎn yán jiù gòu le.", "Saat memasak sup cukup beri sedikit garam saja."),
+                        Word("w88_19", "油", "yóu", "Minyak", "Benda", "炒菜时少放油和盐对身体更健康。", "Chǎocài shí shǎo fàng yóu hé yán duì shēntǐ gèng jiànkāng.", "Menumis dengan sedikit minyak dan garam lebih menyehatkan."),
+                        Word("w88_20", "中餐", "zhōngcān", "Masakan Tionghoa", "Benda", "中餐非常讲究菜肴的色香味。", "Zhōngcān fēicháng jiǎngjiu càiyáo de sè xiāng wèi.", "Masakan Tionghoa sangat mengutamakan warna, aroma, dan rasa.")
+                    ),
+                    exercises = bab88Stage5Part1Exercises,
+                    exercisesPart1 = bab88Stage5Part1Exercises,
+                    exercisesPart2 = bab88Stage5Part2Exercises
+                )
+            )
         )
     )
 }
