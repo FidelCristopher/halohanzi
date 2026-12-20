@@ -2288,6 +2288,105 @@ val hsk4UnitsPart1: List<UnitCourse> by lazy {
                     exercisesPart2 = bab78Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 79: Sains, Eksperimen & Inovasi Teknologi (科学探索、实验发现与创新)
+        UnitCourse(
+            id = "unit_79",
+            unitNumber = 79,
+            title = "Sains & Inovasi Teknologi",
+            subtitle = "Ilmu pengetahuan alam, eksperimen, bumi, teknologi mutakhir, energi surya, dan inovasi",
+            bannerTitle = "Sains & Inovasi Teknologi",
+            emoji = "🔬",
+            level = "Level 79 (HSK 4)",
+            story = stories.getOrElse(78) { stories.first() },
+            nodes = listOf(
+                PathNode("u79_n1", "Hebat, Terkejut & Bumi", Color(0xFF1E88E5), NodeIconType.CAP, isCompleted = false, lessonId = "u79_l1"),
+                PathNode("u79_n2", "Fondasi & Teknologi", Color(0xFF1E88E5), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u79_l2"),
+                PathNode("u79_n3", "Iptek, Sains & Luar Biasa", Color(0xFF1E88E5), NodeIconType.CAP, isCompleted = false, lessonId = "u79_l3"),
+                PathNode("u79_n4", "Jumlah, Luncur & Seru", Color(0xFF1E88E5), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u79_l4"),
+                PathNode("u79_n5", "Rinci, Surya & Batas", Color(0xFF1E88E5), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u79_l5"),
+                PathNode("u79_n6", "Kuis Cerita Bab 79", Color(0xFF1E88E5), NodeIconType.BOOK, isCompleted = false, lessonId = "u79_l1"),
+                PathNode("u79_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u79_l1"),
+                PathNode("u79_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u79_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u79_l1",
+                    title = "Fondasi Kosakata Inti Bab 79",
+                    subtitle = "Kosakata 棒, 吃惊, 地球, dan 反对",
+                    grammarNote = "Eksplorasi & reaksi ilmiah: 棒 (bàng - hebat/luar biasa), 吃惊 (chījīng - terkejut), 地球 (dìqiú - bumi), 反对 (fǎnduì - menentang).",
+                    newWords = listOf(
+                        Word("w79_1", "棒", "bàng", "Hebat / luar biasa", "Evaluasi", "你们团队提出的实验创意真是太棒了。", "Nǐmen tuánduì tíchū de shíyàn chuàngyì zhēnshì tài bàng le.", "Gagasan eksperimen tim kalian luar biasa sekali."),
+                        Word("w79_2", "吃惊", "chījīng", "Terkejut", "Emosi", "这个实验结果让大家十分吃惊。", "Zhège shíyàn jiéguǒ ràng dàjiā shífēn chījīng.", "Hasil eksperimen ini membuat semua peneliti terkejut."),
+                        Word("w79_3", "地球", "dìqiú", "Bumi", "Sains", "保护地球生态环境是全人类的责任。", "Bǎohù dìqiú shēngtài huánjìng shì quánrénlèi de zérèn.", "Melindungi lingkungan bumi adalah tanggung jawab bersama."),
+                        Word("w79_4", "反对", "fǎnduì", "Menentang", "Sikap", "科学家们坚决反对破坏自然生态。", "Kēxuéjiāmen jiānjué fǎnduì pòhuài zìrán shēngtài.", "Para ilmuwan menentang keras perusakan alam.")
+                    ),
+                    exercises = bab79Stage1Part1Exercises,
+                    exercisesPart1 = bab79Stage1Part1Exercises,
+                    exercisesPart2 = bab79Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u79_l2",
+                    title = "Ekspansi Konteks & Kolokasi Bab 79",
+                    subtitle = "Kosakata 挂, 基本上, 基础, dan 技术",
+                    grammarNote = "Fondasi & teknologi terapan: 挂 (guà - menggantung), 基本上 (jīběnshàng - pada dasarnya), 基础 (jīchǔ - dasar/fondasi), 技术 (jìshù - teknologi).",
+                    newWords = listOf(
+                        Word("w79_5", "挂", "guà", "Menggantung", "Tindakan", "实验室的墙上挂着一幅星空图。", "Shíyànshì de qiáng shang guàzhe yìfú xīngkōngtú.", "Di dinding lab terpasang sebuah peta langit berbintang."),
+                        Word("w79_6", "基本上", "jīběnshàng", "Pada dasarnya", "Adverbia", "新设备的第一阶段测试基本上完成了。", "Xīn shèbèi de dì-yī jiēduàn cèshì jīběnshàng wánchéng le.", "Uji coba tahap pertama perangkat baru pada dasarnya selesai."),
+                        Word("w79_7", "基础", "jīchǔ", "Dasar / fondasi", "Ilmu", "数学和物理是科学研究的重要基础。", "Shùxué hé wùlǐ shì kēxué yánjiū de zhòngyào jīchǔ.", "Matematika dan fisika adalah fondasi penting riset sains."),
+                        Word("w79_8", "技术", "jìshù", "Teknologi", "Iptek", "这项新技术不仅节能而且非常环保。", "Zhèxiàng xīn jìshù bùjǐn jiénéng érqiě fēicháng huánbǎo.", "Teknologi baru ini hemat energi sekaligus ramah lingkungan.")
+                    ),
+                    exercises = bab79Stage2Part1Exercises,
+                    exercisesPart1 = bab79Stage2Part1Exercises,
+                    exercisesPart2 = bab79Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u79_l3",
+                    title = "Aplikasi Kalimat & Wacana Bab 79",
+                    subtitle = "Kosakata 考生, 科技, 科学, dan 厉害",
+                    grammarNote = "Sains & metodologi: 考生 (kǎoshēng - peserta ujian), 科技 (kējì - sains & teknologi), 科学 (kēxué - sains/ilmiah), 厉害 (lìhai - hebat/dahsyat).",
+                    newWords = listOf(
+                        Word("w79_9", "考生", "kǎoshēng", "Peserta ujian", "Akademik", "所有考生按顺序安静地进入考场。", "Suǒyǒu kǎoshēng àn shùnxù ānjìng de jìnrù kǎochǎng.", "Semua peserta ujian memasuki ruang dengan tertib."),
+                        Word("w79_10", "科技", "kējì", "Sains & teknologi", "Iptek", "现代科技创新推动了社会快速进步。", "Xiàndài kējì chuàngxīn tuīdòng le shèhuì kuàisù jìnbù.", "Inovasi iptek modern mendorong kemajuan masyarakat pesat."),
+                        Word("w79_11", "科学", "kēxué", "Sains / ilmiah", "Iptek", "科学的学习方法能提高记忆效率。", "Kēxué de xuéxí fāngfǎ néng tígāo jìyì xiàolǜ.", "Metode belajar ilmiah meningkatkan efisiensi ingatan."),
+                        Word("w79_12", "厉害", "lìhai", "Hebat / dahsyat", "Evaluasi", "这位年轻工程师真厉害一天写出程序。", "Zhèwèi niánqīng gōngchéngshī zhēn lìhai yìtiān xiěchū chéngxù.", "Insinyur muda ini hebat, sehari sudah menulis program.")
+                    ),
+                    exercises = bab79Stage3Part1Exercises,
+                    exercisesPart1 = bab79Stage3Part1Exercises,
+                    exercisesPart2 = bab79Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u79_l4",
+                    title = "Pendalaman Nuansa & Struktur Bab 79",
+                    subtitle = "Kosakata 数量, 说法, 推出, dan 无聊",
+                    grammarNote = "Data, argumen & peluncuran produk: 数量 (shùliàng - jumlah/kuantitas), 说法 (shuōfǎ - pernyataan), 推出 (tuīchū - meluncurkan), 无聊 (wúliáo - membosankan).",
+                    newWords = listOf(
+                        Word("w79_13", "数量", "shùliàng", "Jumlah / kuantitas", "Data", "今年申请的科技专利数量大幅增长。", "Jīnnián shēnqǐng de kējì zhuānlì shùliàng dàfú zēngzhǎng.", "Jumlah paten teknologi tahun ini meningkat pesat."),
+                        Word("w79_14", "说法", "shuōfǎ", "Pernyataan / pendapat", "Opini", "那种说法没有科学依据不能随便相信。", "Nàzhǒng shuōfǎ méiyǒu kēxué yījù bùnéng suíbiàn xiāngxìn.", "Pernyataan itu tanpa dasar ilmiah, jangan asal percaya."),
+                        Word("w79_15", "推出", "tuīchū", "Meluncurkan", "Inovasi", "公司正式推出了新一代节能汽车。", "Gōngsī zhèngshì tuīchū le xīn yídài jiénéng qìchē.", "Perusahaan meluncurkan mobil hemat energi generasi baru."),
+                        Word("w79_16", "无聊", "wúliáo", "Membosankan", "Perasaan", "这些动手科学实验一点也不无聊。", "Zhèxiē dòngshǒu kēxué shíyàn yìdiǎn yěbù wúliáo.", "Eksperimen sains praktis ini sama sekali tidak membosankan.")
+                    ),
+                    exercises = bab79Stage4Part1Exercises,
+                    exercisesPart1 = bab79Stage4Part1Exercises,
+                    exercisesPart2 = bab79Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u79_l5",
+                    title = "Sintesis & Evaluasi Akhir Bab 79",
+                    subtitle = "Kosakata 现有, 详细, 阳光, dan 以内",
+                    grammarNote = "Dokumentasi riset & energi bersih: 现有 (xiànyǒu - yang ada saat ini), 详细 (xiángxì - rinci/detail), 阳光 (yángguāng - sinar matahari), 以内 (yǐnèi - dalam batas).",
+                    newWords = listOf(
+                        Word("w79_17", "现有", "xiànyǒu", "Yang ada saat ini", "Sumber Daya", "我们要充分利用现有的实验设备。", "Wǒmen yào chōngfèn lìyòng xiànyǒu de shíyàn shèbèi.", "Kita perlu manfaatkan optimal peralatan lab yang ada."),
+                        Word("w79_18", "详细", "xiángxì", "Rinci / detail", "Sifat", "研究员详细记录了实验的每个步骤。", "Yánjiūyuán xiángxì jìlù le shíyàn de měige bùzhòu.", "Peneliti mencatat setiap langkah eksperimen dengan rinci."),
+                        Word("w79_19", "阳光", "yángguāng", "Sinar matahari", "Energi", "太阳能板能把阳光转化为清洁电能。", "Tàiyángnéngbǎn néng bǎ yángguāng zhuǎnhuà wéi qīngjié diànnéng.", "Panel surya mengubah sinar matahari jadi listrik bersih."),
+                        Word("w79_20", "以内", "yǐnèi", "Dalam batas / di dalam", "Batasan", "这个程序能在一分钟以内完成计算。", "Zhège chéngxù néng zài yìfēnzhōng yǐnèi wánchéng jìsuàn.", "Program ini menyelesaikan hitungan dalam satu menit.")
+                    ),
+                    exercises = bab79Stage5Part1Exercises,
+                    exercisesPart1 = bab79Stage5Part1Exercises,
+                    exercisesPart2 = bab79Stage5Part2Exercises
+                )
+            )
         )
     )
 }
