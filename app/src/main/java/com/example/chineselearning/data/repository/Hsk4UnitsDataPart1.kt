@@ -1595,6 +1595,105 @@ val hsk4UnitsPart1: List<UnitCourse> by lazy {
                     exercisesPart2 = bab71Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 72: Keuangan Pribadi, Bank & Anggaran (理财储蓄、银行金融与预算)
+        UnitCourse(
+            id = "unit_72",
+            unitNumber = 72,
+            title = "Keuangan, Bank & Anggaran",
+            subtitle = "Perbankan, tabungan, uang saku, pembayaran QR, efisiensi anggaran, dan ketepatan finansial",
+            bannerTitle = "Keuangan, Bank & Anggaran",
+            emoji = "🏦",
+            level = "Level 72 (HSK 4)",
+            story = stories.getOrElse(71) { stories.first() },
+            nodes = listOf(
+                PathNode("u72_n1", "Cabang, Transit & Akses", Color(0xFF66BB6A), NodeIconType.CAP, isCompleted = false, lessonId = "u72_l1"),
+                PathNode("u72_n2", "Percepat, Harga & Proses", Color(0xFF66BB6A), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u72_l2"),
+                PathNode("u72_n3", "Cemerlang, Contoh & Hemat", Color(0xFF66BB6A), NodeIconType.CAP, isCompleted = false, lessonId = "u72_l3"),
+                PathNode("u72_n4", "Uang Saku, Raih & Scan QR", Color(0xFF66BB6A), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u72_l4"),
+                PathNode("u72_n5", "Hidup, SPP, Menarik & Akurat", Color(0xFF66BB6A), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u72_l5"),
+                PathNode("u72_n6", "Kuis Cerita Bab 72", Color(0xFF66BB6A), NodeIconType.BOOK, isCompleted = false, lessonId = "u72_l1"),
+                PathNode("u72_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u72_l1"),
+                PathNode("u72_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u72_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u72_l1",
+                    title = "Fondasi Kosakata Inti Bab 72",
+                    subtitle = "Kosakata 各地, 故意, 换乘, dan 获取",
+                    grammarNote = "Jaringan layanan & akses informasi: 各地 (gèdì - berbagai tempat), 故意 (gùyì - sengaja), 换乘 (huànchéng - transit/pindah kendaraan), 获取 (huòqǔ - memperoleh).",
+                    newWords = listOf(
+                        Word("w72_1", "各地", "gèdì", "Berbagai tempat", "Geografi", "这家银行在全国各地都设有分行。", "Zhèjiā yínháng zài quánguó gèdì dōu shèyǒu fēnháng.", "Bank ini memiliki cabang di berbagai tempat seluruh negeri."),
+                        Word("w72_2", "故意", "gùyì", "Sengaja", "Adverbia", "真对不起我绝对不是故意迟到的。", "Zhēn duìbuqǐ wǒ juéduì búshì gùyì chídào de.", "Maaf, saya sama sekali tidak sengaja terlambat."),
+                        Word("w72_3", "换乘", "huànchéng", "Transit / pindah kendaraan", "Transportasi", "去银行分行请在前面车站换乘二号线。", "Qù yínháng fēnháng qǐng zài qiánmiàn chēzhàn huànchéng èrhàoxiàn.", "Ke cabang bank harap transit jalur dua di stasiun depan."),
+                        Word("w72_4", "获取", "huòqǔ", "Memperoleh / mendapatkan", "Akses", "我们可以通过银行官网获取最新信息。", "Wǒmen kěyǐ tōngguò yínháng guānwǎng huòqǔ zuìxīn xìnxī.", "Kita dapat memperoleh info terbaru lewat situs resmi bank.")
+                    ),
+                    exercises = bab72Stage1Part1Exercises,
+                    exercisesPart1 = bab72Stage1Part1Exercises,
+                    exercisesPart2 = bab72Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u72_l2",
+                    title = "Ekspansi Konteks & Kolokasi Bab 72",
+                    subtitle = "Kosakata 加快, 价钱, 进入, dan 进行",
+                    grammarNote = "Proses perbankan & transaksi: 加快 (jiākuài - mempercepat), 价钱 (jiàqián - harga), 进入 (jìnrù - memasuki), 进行 (jìnxíng - melaksanakan/berlangsung).",
+                    newWords = listOf(
+                        Word("w72_5", "加快", "jiākuài", "Mempercepat", "Efisiensi", "银行加快了企业贷款的审批速度。", "Yínháng jiākuài le qǐyè dàikuǎn de shěnpī sùdù.", "Bank mempercepat proses persetujuan pinjaman usaha."),
+                        Word("w72_6", "价钱", "jiàqián", "Harga", "Keuangan", "这家店衣服的价钱很公道款式也好。", "Zhèjiā diàn yīfu de jiàqián hěn gōngdao kuǎnshì yě hǎo.", "Harga pakaian toko ini wajar dan modelnya bagus."),
+                        Word("w72_7", "进入", "jìnrù", "Memasuki / masuk", "Prosedur", "进入银行大厅后请先在机器上取号。", "Jìnrù yínháng dàtīng hòu qǐng xiān zài jīqì shang qǔhào.", "Setelah masuk lobi bank harap ambil nomor antrean dulu."),
+                        Word("w72_8", "进行", "jìnxíng", "Melaksanakan / berlangsung", "Proses", "年度预算讨论会议正在顺利进行中。", "Niándù yùsuàn tǎolùn huìyì zhèngzài shùnlì jìnxíng zhōng.", "Rapat pembahasan anggaran tahunan sedang berlangsung lancar.")
+                    ),
+                    exercises = bab72Stage2Part1Exercises,
+                    exercisesPart1 = bab72Stage2Part1Exercises,
+                    exercisesPart2 = bab72Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u72_l3",
+                    title = "Aplikasi Kalimat & Wacana Bab 72",
+                    subtitle = "Kosakata 精彩, 举例, 浪费, dan 浪漫",
+                    grammarNote = "Literasi finansial & kebiasaan hemat: 精彩 (jīngcǎi - memukau), 举例 (jǔlì - memberi contoh), 浪费 (làngfèi - memboroskan), 浪漫 (làngmàn - romantis).",
+                    newWords = listOf(
+                        Word("w72_9", "精彩", "jīngcǎi", "Memukau / cemerlang", "Evaluasi", "今天的理财讲座讲得非常精彩实用。", "Jīntiān de lǐcái jiǎngzuò jiǎngde fēicháng jīngcǎi shíyòng.", "Seminar pengelolaan keuangan hari ini sangat memukau."),
+                        Word("w72_10", "举例", "jǔlì", "Memberi contoh", "Edukasi", "老师举例说明如何制定每月预算。", "Lǎoshī jǔlì shuōmíng rúhé zhìdìng měiyuè yùsuàn.", "Guru memberi contoh cara menyusun anggaran bulanan."),
+                        Word("w72_11", "浪费", "làngfèi", "Memboroskan", "Anggaran", "我们要养成节约习惯不要浪费粮食。", "Wǒmen yào yǎngchéng jiéyuē xíguàn búyào làngfèi liángshi.", "Kita harus biasakan berhemat, jangan memboroskan makanan."),
+                        Word("w72_12", "浪漫", "làngmàn", "Romantis", "Nuansa", "海边傍晚的夕阳风景显得十分浪漫。", "Hǎibiān bàngwǎn de xīyáng fēngjǐng xiǎnde shífēn làngmàn.", "Pemandangan senja di tepi laut tampak sangat romantis.")
+                    ),
+                    exercises = bab72Stage3Part1Exercises,
+                    exercisesPart1 = bab72Stage3Part1Exercises,
+                    exercisesPart2 = bab72Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u72_l4",
+                    title = "Pendalaman Nuansa & Struktur Bab 72",
+                    subtitle = "Kosakata 零花钱, 取得, 散步, dan 扫码",
+                    grammarNote = "Tabungan harian & transaksi digital: 零花钱 (línghuāqián - uang saku), 取得 (qǔdé - meraih), 散步 (sànbù - berjalan santai), 扫码 (sǎomǎ - memindai kode QR).",
+                    newWords = listOf(
+                        Word("w72_13", "零花钱", "línghuāqián", "Uang saku", "Keuangan", "弟弟每周都把部分零花钱存起来。", "Dìdi měizhōu dōu bǎ bùfen línghuāqián cún qǐlái.", "Adik tiap minggu menabung sebagian uang sakunya."),
+                        Word("w72_14", "取得", "qǔdé", "Meraih / memperoleh", "Capaian", "经过一年努力她在专业上取得了进步。", "Jīngguò yìnián nǔlì tā zài zhuānyè shang qǔdé le jìnbù.", "Berkat usaha setahun dia meraih kemajuan besar."),
+                        Word("w72_15", "散步", "sànbù", "Berjalan-jalan santai", "Gaya Hidup", "晚饭后爷爷奶奶常常去公园散步。", "Wǎnfàn hòu yéye nǎinai chángcháng qù gōngyuán sànbù.", "Usai makan malam kakek nenek sering berjalan santai di taman."),
+                        Word("w72_16", "扫码", "sǎomǎ", "Memindai kode QR", "Digital", "在这家店顾客可以直接扫码付款。", "Zài zhèjiā diàn gùkè kěyǐ zhíjiē sǎomǎ fùkuǎn.", "Di toko ini pelanggan dapat langsung memindai QR untuk bayar.")
+                    ),
+                    exercises = bab72Stage4Part1Exercises,
+                    exercisesPart1 = bab72Stage4Part1Exercises,
+                    exercisesPart2 = bab72Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u72_l5",
+                    title = "Sintesis & Evaluasi Akhir Bab 72",
+                    subtitle = "Kosakata 生命, 学费, 有趣, dan 准确",
+                    grammarNote = "Prioritas dana & ketepatan pembukuan: 生命 (shēngmìng - kehidupan/nyawa), 学费 (xuéfèi - biaya pendidikan), 有趣 (yǒuqù - menarik), 准确 (zhǔnquè - akurat/tepat).",
+                    newWords = listOf(
+                        Word("w72_17", "生命", "shēngmìng", "Kehidupan / nyawa", "Nilai", "清洁的水源和空气对生命非常重要。", "Qīngjié de shuǐyuán hé kōngqì duì shēngmìng fēicháng zhòngyào.", "Air bersih dan udara segar sangat vital bagi kehidupan."),
+                        Word("w72_18", "学费", "xuéfèi", "Biaya pendidikan / SPP", "Keuangan", "她通过网上银行交了这学期的学费。", "Tā tōngguò wǎngshang yínháng jiāo le zhèxuéqī de xuéfèi.", "Dia membayar biaya kuliah semester ini via bank daring."),
+                        Word("w72_19", "有趣", "yǒuqù", "Menarik / menyenangkan", "Sifat", "这本经济科普书写得非常生动有趣。", "Zhèběn jīngjì kēpǔ shū xiěde fēicháng shēngdòng yǒuqù.", "Buku pengantar ekonomi ini ditulis dengan sangat menarik."),
+                        Word("w72_20", "准确", "zhǔnquè", "Akurat / tepat", "Akuntansi", "这份财务报表里的数据必须准确无误。", "Zhèfèn cáiwù bàobiǎo li de shùjù bìxū zhǔnquè wúwù.", "Data dalam laporan keuangan ini harus akurat tanpa kesalahan.")
+                    ),
+                    exercises = bab72Stage5Part1Exercises,
+                    exercisesPart1 = bab72Stage5Part1Exercises,
+                    exercisesPart2 = bab72Stage5Part2Exercises
+                )
+            )
         )
     )
 }
