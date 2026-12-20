@@ -50,6 +50,9 @@ import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.unit.dp
 import com.example.chineselearning.R
+import com.example.chineselearning.ui.theme.GoldChest
+import com.example.chineselearning.ui.theme.LeafGreen
+import com.example.chineselearning.ui.theme.LeafGreenBright
 import com.example.chineselearning.ui.theme.RubyCoral
 import kotlin.math.PI
 import kotlin.math.cos
@@ -196,9 +199,9 @@ fun HaloHanziExerciseProgressBar(
                     .fillMaxWidth()
                     .height(11.dp)
                     .clip(RoundedCornerShape(6.dp))
-                    .background(Color(0xFFEEEEEE))
+                    .background(Color(0xFFE5EFE0))
             ) {
-                // Base Emerald Fill
+                // Base Botanical Leaf Green Fill
                 Box(
                     modifier = Modifier
                         .fillMaxHeight()
@@ -207,8 +210,8 @@ fun HaloHanziExerciseProgressBar(
                         .background(
                             brush = Brush.horizontalGradient(
                                 colors = listOf(
-                                    Color(0xFF00C48C),
-                                    Color(0xFF1CE0A8)
+                                    LeafGreen,
+                                    LeafGreenBright
                                 )
                             )
                         )
@@ -279,9 +282,9 @@ fun HaloHanziExerciseProgressBar(
                         )
                         drawLine(
                             color = if (i % 2 == 0) {
-                                Color(0xFFFFB300).copy(alpha = alpha)
+                                GoldChest.copy(alpha = alpha)
                             } else {
-                                Color(0xFF00D69B).copy(alpha = alpha)
+                                LeafGreenBright.copy(alpha = alpha)
                             },
                             start = start,
                             end = end,
@@ -370,7 +373,7 @@ fun HaloHanziAnswerBadge(
                 for (i in 0 until 8) {
                     val rad = (i * 45.0) * PI / 180.0
                     drawLine(
-                        color = Color(0xFF00C48C).copy(alpha = alpha),
+                        color = LeafGreen.copy(alpha = alpha),
                         start = Offset(
                             x = cx + (cos(rad) * innerR).toFloat(),
                             y = cy + (sin(rad) * innerR).toFloat()
@@ -395,7 +398,7 @@ fun HaloHanziAnswerBadge(
                     scaleY = s
                 }
                 .clip(CircleShape)
-                .background(if (isCorrect) Color(0xFF00C48C) else RubyCoral),
+                .background(if (isCorrect) LeafGreen else RubyCoral),
             contentAlignment = Alignment.Center
         ) {
             Icon(
@@ -415,7 +418,7 @@ fun HaloHanziAnswerBadge(
 fun HaloHanziOptionSparkle(
     visible: Boolean,
     modifier: Modifier = Modifier,
-    sparkleColor: Color = Color(0xFF00C48C)
+    sparkleColor: Color = LeafGreen
 ) {
     val progress = remember { Animatable(0f) }
 

@@ -299,7 +299,7 @@ fun LessonExerciseScreen(
         label = "progressBar"
     )
 
-    // Transisi halus: Hijau saat awal (Color(0xFF00C48C)), beralih ke Oren/Api saat streak >= 3
+    // Transisi halus: Hijau saat awal (LeafGreen), beralih ke Oren/Api saat streak >= 3
     val streakFireTransition by animateFloatAsState(
         targetValue = if (comboCount >= 3) 1f else 0f,
         animationSpec = tween(durationMillis = 600, easing = FastOutSlowInEasing),
@@ -393,7 +393,7 @@ fun LessonExerciseScreen(
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         Surface(
                             shape = CircleShape,
-                            color = Color(0xFF26A69A),
+                            color = LeafGreen,
                             modifier = Modifier.size(26.dp)
                         ) {
                             Box(contentAlignment = Alignment.Center) {
@@ -401,7 +401,7 @@ fun LessonExerciseScreen(
                             }
                         }
                         Spacer(modifier = Modifier.width(8.dp))
-                        Icon(imageVector = Icons.Default.Translate, contentDescription = "Terjemahan", tint = Color(0xFF26A69A))
+                        Icon(imageVector = Icons.Default.Translate, contentDescription = "Terjemahan", tint = LeafGreen)
                         Spacer(modifier = Modifier.width(8.dp))
                         Icon(imageVector = Icons.Default.MoreHoriz, contentDescription = "Menu", tint = SlateGray)
                     }
@@ -432,7 +432,7 @@ fun LessonExerciseScreen(
                         .shake(submitted && !isCorrect)
                         .background(
                             when {
-                                submitted && isCorrect -> Color(0xFFE6F8F0)
+                                submitted && isCorrect -> LeafSoftBg
                                 submitted && !isCorrect -> Color(0xFFFFEEEE)
                                 else -> MaterialTheme.colorScheme.surface
                             }
@@ -457,7 +457,7 @@ fun LessonExerciseScreen(
                                     text = if (isCorrect) (if (exercise.id == "u1_l5_p1_q2") "Bagus!" else if (comboCount > 2) "Mantap!" else "Luar biasa!") else "Belum tepat!",
                                     fontSize = 19.sp,
                                     fontWeight = FontWeight.Bold,
-                                    color = if (isCorrect) Color(0xFF008966) else RubyCoral
+                                    color = if (isCorrect) ForestBanner else RubyCoral
                                 )
                             }
 
@@ -467,7 +467,7 @@ fun LessonExerciseScreen(
                             }
                             if (exercise.audioToSpeak.isNotBlank()) {
                                 IconButton(onClick = { ttsManager?.speak(exercise.audioToSpeak) }) {
-                                    Icon(imageVector = Icons.AutoMirrored.Filled.VolumeUp, contentDescription = "Dengar", tint = Color(0xFF00C48C))
+                                    Icon(imageVector = Icons.AutoMirrored.Filled.VolumeUp, contentDescription = "Dengar", tint = LeafGreen)
                                 }
                             }
                         }
@@ -486,11 +486,11 @@ fun LessonExerciseScreen(
                             Row(verticalAlignment = Alignment.Top) {
                                 Surface(
                                     shape = RoundedCornerShape(6.dp),
-                                    color = Color(0xFFD4F5EC),
+                                    color = LeafSoftBg,
                                     modifier = Modifier.size(24.dp)
                                 ) {
                                     Box(contentAlignment = Alignment.Center) {
-                                        Text(text = "A", fontWeight = FontWeight.Bold, color = Color(0xFF008966), fontSize = 13.sp)
+                                        Text(text = "A", fontWeight = FontWeight.Bold, color = ForestBanner, fontSize = 13.sp)
                                     }
                                 }
                                 Spacer(modifier = Modifier.width(10.dp))
@@ -504,11 +504,11 @@ fun LessonExerciseScreen(
                             Row(verticalAlignment = Alignment.Top) {
                                 Surface(
                                     shape = RoundedCornerShape(6.dp),
-                                    color = Color(0xFFD4F5EC),
+                                    color = LeafSoftBg,
                                     modifier = Modifier.size(24.dp)
                                 ) {
                                     Box(contentAlignment = Alignment.Center) {
-                                        Text(text = "B", fontWeight = FontWeight.Bold, color = Color(0xFF008966), fontSize = 13.sp)
+                                        Text(text = "B", fontWeight = FontWeight.Bold, color = ForestBanner, fontSize = 13.sp)
                                     }
                                 }
                                 Spacer(modifier = Modifier.width(10.dp))
@@ -544,33 +544,45 @@ fun LessonExerciseScreen(
 
                     Spacer(modifier = Modifier.height(14.dp))
 
-                    // Bouncy continue button
-                    Surface(
-                        shape = RoundedCornerShape(26.dp),
-                        color = if (isCorrect) Color(0xFF00C48C) else RubyCoral,
+                    // Bouncy 3D beveled continue button
+                    val continueRim = if (isCorrect) LeafGreenRim else Color(0xFFC81E45)
+                    val continueFace = if (isCorrect) LeafGreen else RubyCoral
+                    Box(
                         modifier = Modifier
                             .fillMaxWidth()
-                            .height(52.dp)
+                            .height(54.dp)
+                            .clip(RoundedCornerShape(26.dp))
+                            .background(continueRim)
                             .bouncyClick { nextExercise() }
                     ) {
-                        Box(contentAlignment = Alignment.Center) {
+                        Box(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .height(50.dp)
+                                .clip(RoundedCornerShape(26.dp))
+                                .background(continueFace),
+                            contentAlignment = Alignment.Center
+                        ) {
                             Text(
                                 text = "LANJUTKAN",
-                                fontWeight = FontWeight.Bold,
+                                fontWeight = FontWeight.ExtraBold,
                                 fontSize = 16.sp,
-                                color = Color.White
+                                color = Color.White,
+                                letterSpacing = 0.5.sp
                             )
                         }
                     }
                 } else {
-                    // Default PERIKSA / LANJUTKAN button with tactile Bouncy click
+                    // Default PERIKSA / LANJUTKAN 3D beveled button with tactile Bouncy click
                     val isMatchPairsAllDone = exercise.type == ExerciseType.MATCH_PAIRS && matchedPairIds.size == exercise.matchPairs.size
-                    Surface(
-                        shape = RoundedCornerShape(26.dp),
-                        color = if (canCheck) Color(0xFF00C48C) else Color(0xFFE0E0E0),
+                    val checkRim = if (canCheck) LeafGreenRim else Color(0xFFCBD4C8)
+                    val checkFace = if (canCheck) LeafGreen else Color(0xFFE3EAE0)
+                    Box(
                         modifier = Modifier
                             .fillMaxWidth()
-                            .height(52.dp)
+                            .height(54.dp)
+                            .clip(RoundedCornerShape(26.dp))
+                            .background(checkRim)
                             .then(
                                 if (canCheck) {
                                     Modifier.bouncyClick {
@@ -590,12 +602,20 @@ fun LessonExerciseScreen(
                                 } else Modifier
                             )
                     ) {
-                        Box(contentAlignment = Alignment.Center) {
+                        Box(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .height(50.dp)
+                                .clip(RoundedCornerShape(26.dp))
+                                .background(checkFace),
+                            contentAlignment = Alignment.Center
+                        ) {
                             Text(
                                 text = if (exercise.type == ExerciseType.MATCH_PAIRS) "LANJUTKAN" else "PERIKSA",
-                                fontWeight = FontWeight.Bold,
+                                fontWeight = FontWeight.ExtraBold,
                                 fontSize = 16.sp,
-                                color = if (canCheck) Color.White else Color(0xFF9E9E9E)
+                                color = if (canCheck) Color.White else Color(0xFF8C978A),
+                                letterSpacing = 0.5.sp
                             )
                         }
                     }
@@ -730,7 +750,7 @@ fun LessonExerciseScreen(
                         modifier = Modifier
                             .size(48.dp)
                             .clip(RoundedCornerShape(14.dp))
-                            .background(Color(0xFF00D592))
+                            .background(LeafGreenBright)
                             .bouncyClick { ttsManager?.speak(exercise.audioToSpeak) },
                         contentAlignment = Alignment.Center
                     ) {
@@ -776,18 +796,19 @@ fun LessonExerciseScreen(
 
                                 val cardBorderColor by animateColorAsState(
                                     targetValue = when {
-                                        isCorrectSelected -> Color(0xFF00C48C)
+                                        isCorrectSelected -> LeafGreen
                                         isWrongSelected -> RubyCoral
-                                        isSelected -> Color(0xFF007AFF)
-                                        else -> Color(0xFFE2E8F0)
+                                        isSelected -> ForestBanner
+                                        else -> BotanicalBorder
                                     },
                                     animationSpec = tween(durationMillis = 200),
                                     label = "picCardBorder"
                                 )
                                 val cardContainerColor by animateColorAsState(
                                     targetValue = when {
-                                        isCorrectSelected -> Color(0xFFE6F8F0)
+                                        isCorrectSelected -> LeafSoftBg
                                         isWrongSelected -> Color(0xFFFFEEEE)
+                                        isSelected -> Color(0xFFF4FAEE)
                                         else -> Color.White
                                     },
                                     animationSpec = tween(durationMillis = 200),
@@ -849,8 +870,8 @@ fun LessonExerciseScreen(
                                                 fontWeight = FontWeight.Bold,
                                                 color = when {
                                                     isWrongSelected -> RubyCoral
-                                                    isCorrectSelected -> Color(0xFF008966)
-                                                    isSelected -> Color(0xFF007AFF)
+                                                    isCorrectSelected -> ForestBanner
+                                                    isSelected -> ForestBanner
                                                     else -> DeepNavy
                                                 },
                                                 textAlign = TextAlign.Center
@@ -881,7 +902,7 @@ fun LessonExerciseScreen(
                         modifier = Modifier
                             .size(54.dp)
                             .clip(CircleShape)
-                            .background(Color(0xFF00C48C))
+                            .background(LeafGreen)
                             .bouncyClick { ttsManager?.speak(exercise.audioToSpeak) },
                         contentAlignment = Alignment.Center
                     ) {
@@ -965,7 +986,7 @@ fun LessonExerciseScreen(
                                 .fillMaxWidth()
                                 .defaultMinSize(minWidth = 96.dp)
                                 .height(2.dp)
-                                .background(Color(0xFF00C48C), shape = RoundedCornerShape(1.dp))
+                                .background(LeafGreen, shape = RoundedCornerShape(1.dp))
                         )
                     }
 
@@ -1063,7 +1084,7 @@ fun LessonExerciseScreen(
                                         modifier = Modifier
                                             .size(50.dp)
                                             .clip(CircleShape)
-                                            .background(Color(0xFF00C48C))
+                                            .background(LeafGreen)
                                             .bouncyClick { ttsManager?.speak(exercise.audioToSpeak) },
                                         contentAlignment = Alignment.Center
                                     ) {
@@ -1073,11 +1094,11 @@ fun LessonExerciseScreen(
                                         modifier = Modifier
                                             .size(50.dp)
                                             .clip(CircleShape)
-                                            .background(Color(0xFFD4F5EC))
+                                            .background(LeafSoftBg)
                                             .bouncyClick { ttsManager?.speak(exercise.audioToSpeak, speedRate = 0.55f) },
                                         contentAlignment = Alignment.Center
                                     ) {
-                                        Icon(painter = painterResource(R.drawable.ic_snail), contentDescription = "Slow", tint = Color(0xFF00B386), modifier = Modifier.size(24.dp))
+                                        Icon(painter = painterResource(R.drawable.ic_snail), contentDescription = "Slow", tint = LeafGreenRim, modifier = Modifier.size(24.dp))
                                     }
                                 }
                             }
@@ -1093,7 +1114,7 @@ fun LessonExerciseScreen(
                                 modifier = Modifier
                                     .size(54.dp)
                                     .clip(CircleShape)
-                                    .background(Color(0xFF00C48C))
+                                    .background(LeafGreen)
                                     .bouncyClick { ttsManager?.speak(exercise.audioToSpeak) },
                                 contentAlignment = Alignment.Center
                             ) {
@@ -1123,7 +1144,7 @@ fun LessonExerciseScreen(
                             modifier = Modifier
                                 .size(58.dp)
                                 .clip(RoundedCornerShape(16.dp))
-                                .background(Color(0xFF00C48C))
+                                .background(LeafGreen)
                                 .bouncyClick { ttsManager?.speak(exercise.audioToSpeak) },
                             contentAlignment = Alignment.Center
                         ) {
@@ -1133,11 +1154,11 @@ fun LessonExerciseScreen(
                             modifier = Modifier
                                 .size(58.dp)
                                 .clip(RoundedCornerShape(16.dp))
-                                .background(Color(0xFFD4F5EC))
+                                .background(LeafSoftBg)
                                 .bouncyClick { ttsManager?.speak(exercise.audioToSpeak, speedRate = 0.55f) },
                             contentAlignment = Alignment.Center
                         ) {
-                            Icon(painter = painterResource(R.drawable.ic_snail), contentDescription = "Slow audio", tint = Color(0xFF00B386), modifier = Modifier.size(28.dp))
+                            Icon(painter = painterResource(R.drawable.ic_snail), contentDescription = "Slow audio", tint = LeafGreenRim, modifier = Modifier.size(28.dp))
                         }
                     }
 
@@ -1186,7 +1207,7 @@ fun LessonExerciseScreen(
                                             modifier = Modifier
                                                 .size(38.dp)
                                                 .clip(CircleShape)
-                                                .background(Color(0xFF00C48C))
+                                                .background(LeafGreen)
                                                 .bouncyClick { ttsManager?.speak(exercise.audioToSpeak) },
                                             contentAlignment = Alignment.Center
                                         ) {
@@ -1203,7 +1224,7 @@ fun LessonExerciseScreen(
                                                     modifier = Modifier
                                                         .width(3.dp)
                                                         .height(barHeight.dp)
-                                                        .background(Color(0xFF00C48C), shape = RoundedCornerShape(1.5.dp))
+                                                        .background(LeafGreen, shape = RoundedCornerShape(1.5.dp))
                                                 )
                                             }
                                         }
@@ -1212,11 +1233,11 @@ fun LessonExerciseScreen(
                                             modifier = Modifier
                                                 .size(38.dp)
                                                 .clip(RoundedCornerShape(12.dp))
-                                                .background(Color(0xFFD4F5EC))
+                                                .background(LeafSoftBg)
                                                 .bouncyClick { ttsManager?.speak(exercise.audioToSpeak, speedRate = 0.55f) },
                                             contentAlignment = Alignment.Center
                                         ) {
-                                            Icon(painter = painterResource(R.drawable.ic_snail), contentDescription = "Slow audio", tint = Color(0xFF00B386), modifier = Modifier.size(22.dp))
+                                            Icon(painter = painterResource(R.drawable.ic_snail), contentDescription = "Slow audio", tint = LeafGreenRim, modifier = Modifier.size(22.dp))
                                         }
                                     }
                                 }
@@ -1251,7 +1272,7 @@ fun LessonExerciseScreen(
                                                 modifier = Modifier
                                                     .width(120.dp)
                                                     .height(2.dp)
-                                                    .background(Color(0xFF00C48C), shape = RoundedCornerShape(1.dp))
+                                                    .background(LeafGreen, shape = RoundedCornerShape(1.dp))
                                             )
                                         }
                                     }
@@ -1259,11 +1280,11 @@ fun LessonExerciseScreen(
                                 Spacer(modifier = Modifier.width(8.dp))
                                 Surface(
                                     shape = CircleShape,
-                                    color = Color(0xFFD4F5EC),
+                                    color = LeafSoftBg,
                                     modifier = Modifier.size(36.dp)
                                 ) {
                                     Box(contentAlignment = Alignment.Center) {
-                                        Icon(imageVector = Icons.AutoMirrored.Filled.VolumeUp, contentDescription = null, tint = Color(0xFF00B386), modifier = Modifier.size(20.dp))
+                                        Icon(imageVector = Icons.AutoMirrored.Filled.VolumeUp, contentDescription = null, tint = LeafGreenRim, modifier = Modifier.size(20.dp))
                                     }
                                 }
                             }
@@ -1308,7 +1329,7 @@ fun LessonExerciseScreen(
                                                 modifier = Modifier
                                                     .width(120.dp)
                                                     .height(2.5.dp)
-                                                    .background(Color(0xFF00C48C), shape = RoundedCornerShape(2.dp))
+                                                    .background(LeafGreen, shape = RoundedCornerShape(2.dp))
                                             )
                                         }
                                     }
@@ -1342,7 +1363,7 @@ fun LessonExerciseScreen(
                                             modifier = Modifier
                                                 .size(36.dp)
                                                 .clip(CircleShape)
-                                                .background(Color(0xFF00C48C))
+                                                .background(LeafGreen)
                                                 .bouncyClick { ttsManager?.speak(exercise.audioToSpeak) },
                                             contentAlignment = Alignment.Center
                                         ) {
@@ -1400,7 +1421,7 @@ fun LessonExerciseScreen(
                                             modifier = Modifier
                                                 .size(36.dp)
                                                 .clip(CircleShape)
-                                                .background(Color(0xFF00C48C))
+                                                .background(LeafGreen)
                                                 .bouncyClick { ttsManager?.speak(exercise.audioToSpeak) },
                                             contentAlignment = Alignment.Center
                                         ) {
@@ -1424,8 +1445,8 @@ fun LessonExerciseScreen(
                             ) {
                                 Surface(
                                     shape = RoundedCornerShape(topStart = 18.dp, topEnd = 4.dp, bottomEnd = 18.dp, bottomStart = 18.dp),
-                                    color = Color(0xFFE0F2F1),
-                                    border = androidx.compose.foundation.BorderStroke(1.dp, Color(0xFF80CBC4)),
+                                    color = LeafSoftBg,
+                                    border = androidx.compose.foundation.BorderStroke(1.dp, LeafSoftBorder),
                                     modifier = Modifier.defaultMinSize(minWidth = 140.dp, minHeight = 48.dp)
                                 ) {
                                     Box(
@@ -1444,7 +1465,7 @@ fun LessonExerciseScreen(
                                                 modifier = Modifier
                                                     .width(120.dp)
                                                     .height(2.5.dp)
-                                                    .background(Color(0xFF00C48C), shape = RoundedCornerShape(2.dp))
+                                                    .background(LeafGreen, shape = RoundedCornerShape(2.dp))
                                             )
                                         }
                                     }
@@ -1490,7 +1511,7 @@ fun LessonExerciseScreen(
                                     modifier = Modifier
                                         .size(42.dp)
                                         .clip(CircleShape)
-                                        .background(Color(0xFF00C48C))
+                                        .background(LeafGreen)
                                         .bouncyClick { ttsManager?.speak(exercise.audioToSpeak) },
                                     contentAlignment = Alignment.Center
                                 ) {
@@ -1530,7 +1551,7 @@ fun LessonExerciseScreen(
                             modifier = Modifier
                                 .size(64.dp)
                                 .clip(CircleShape)
-                                .background(Color(0xFF00C48C))
+                                .background(LeafGreen)
                                 .bouncyClick { ttsManager?.speak(exercise.audioToSpeak) },
                             contentAlignment = Alignment.Center
                         ) {
@@ -1577,7 +1598,7 @@ fun LessonExerciseScreen(
                                         shadowElevation = if (isSelected) 2.dp else 1.dp,
                                         border = androidx.compose.foundation.BorderStroke(
                                             width = if (isSelected) 2.5.dp else 1.dp,
-                                            color = if (isSelected) Color(0xFF007AFF) else Color(0xFFE2E8F0)
+                                            color = if (isSelected) LeafGreen else Color(0xFFE2E8F0)
                                         ),
                                         modifier = Modifier
                                             .weight(1f)
@@ -1605,8 +1626,8 @@ fun LessonExerciseScreen(
                                                     targetPinyin = pinyin,
                                                     hanziFontSize = 25.sp,
                                                     pinyinFontSize = 14.5.sp,
-                                                    hanziColor = if (isSelected) Color(0xFF007AFF) else HanziColor,
-                                                    pinyinColor = if (isSelected) Color(0xFF007AFF) else SlateGray,
+                                                    hanziColor = if (isSelected) LeafGreen else HanziColor,
+                                                    pinyinColor = if (isSelected) LeafGreen else SlateGray,
                                                     horizontalAlignment = Alignment.CenterHorizontally
                                                 )
                                             } else {
@@ -1614,7 +1635,7 @@ fun LessonExerciseScreen(
                                                     text = opt,
                                                     fontSize = 19.sp,
                                                     fontWeight = if (isSelected) FontWeight.Medium else FontWeight.Normal,
-                                                    color = if (isSelected) Color(0xFF007AFF) else DeepNavy,
+                                                    color = if (isSelected) LeafGreen else DeepNavy,
                                                     textAlign = TextAlign.Center
                                                 )
                                             }
@@ -1633,7 +1654,7 @@ fun LessonExerciseScreen(
                             shadowElevation = if (isSelected) 2.dp else 1.dp,
                             border = androidx.compose.foundation.BorderStroke(
                                 width = if (isSelected) 2.dp else 1.dp,
-                                color = if (isSelected) Color(0xFF007AFF) else Color(0xFFE2E8F0)
+                                color = if (isSelected) LeafGreen else Color(0xFFE2E8F0)
                             ),
                             modifier = Modifier
                                 .fillMaxWidth()
@@ -1657,15 +1678,15 @@ fun LessonExerciseScreen(
                                         targetPinyin = pinyinPart,
                                         hanziFontSize = 27.sp,
                                         pinyinFontSize = 16.sp,
-                                        hanziColor = if (isSelected) Color(0xFF007AFF) else DeepNavy,
-                                        pinyinColor = if (isSelected) Color(0xFF007AFF) else SlateGray
+                                        hanziColor = if (isSelected) LeafGreen else DeepNavy,
+                                        pinyinColor = if (isSelected) LeafGreen else SlateGray
                                     )
                                 } else {
                                     Text(
                                         text = opt,
                                         fontSize = 19.sp,
                                         fontWeight = if (isSelected) FontWeight.Medium else FontWeight.Normal,
-                                        color = if (isSelected) Color(0xFF007AFF) else DeepNavy,
+                                        color = if (isSelected) LeafGreen else DeepNavy,
                                         lineHeight = 26.sp
                                     )
                                 }
@@ -1865,7 +1886,7 @@ fun LessonCelebrationScreen(
             Surface(
                 shape = RoundedCornerShape(16.dp),
                 color = MaterialTheme.colorScheme.surface,
-                border = androidx.compose.foundation.BorderStroke(1.5.dp, Color(0xFF00C48C)),
+                border = androidx.compose.foundation.BorderStroke(1.5.dp, LeafGreen),
                 modifier = Modifier.fillMaxWidth()
             ) {
                 Row(
@@ -1881,7 +1902,7 @@ fun LessonCelebrationScreen(
                         Spacer(modifier = Modifier.width(12.dp))
                         Text(text = "Total XP", fontSize = 15.sp, fontWeight = FontWeight.Bold, color = DeepNavy)
                     }
-                    Text(text = "${animatedXp.value.toInt()}", fontSize = 20.sp, fontWeight = FontWeight.Bold, color = Color(0xFF00C48C))
+                    Text(text = "${animatedXp.value.toInt()}", fontSize = 20.sp, fontWeight = FontWeight.Bold, color = LeafGreen)
                 }
             }
 

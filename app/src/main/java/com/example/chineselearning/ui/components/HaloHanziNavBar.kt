@@ -31,10 +31,10 @@ import androidx.compose.ui.unit.sp
 import com.example.chineselearning.R
 import com.example.chineselearning.ui.theme.*
 
-// Modern Soft Pastel Palette (Biru Muda & Kuning Soft - Zero Green)
-private val ActiveNavColor = PastelBlueBrand
-private val InactiveGray = Color(0xFF8E8E98)
-private val FloatingBorderColor = Color(0xFFE2E8F0)
+// Fresh Botanical Floating Pill Navigation Palette
+private val ActiveNavColor = ForestBanner
+private val InactiveNavColor = Color(0xFF7D8B7B)
+private val FloatingBorderColor = BotanicalBorder
 
 data class NavTabItem(
     val title: String,
@@ -81,28 +81,28 @@ fun HaloHanziNavBar(
         modifier = Modifier
             .fillMaxWidth()
             .navigationBarsPadding()
-            .padding(horizontal = 14.dp, vertical = 8.dp),
+            .padding(horizontal = 16.dp, vertical = 10.dp),
         contentAlignment = Alignment.Center
     ) {
-        // Floating Island Surface with soft brand-tinted ambient glow
+        // Floating white pill surface with subtle forest-tinted ambient shadow
         Surface(
             modifier = Modifier
                 .fillMaxWidth()
                 .shadow(
                     elevation = 16.dp,
-                    shape = RoundedCornerShape(30.dp),
-                    spotColor = Color(0x202563EB),
-                    ambientColor = Color(0x10000000)
+                    shape = RoundedCornerShape(28.dp),
+                    spotColor = Color(0x221B3E13),
+                    ambientColor = Color(0x101B3E13)
                 ),
-            shape = RoundedCornerShape(30.dp),
-            color = Color.White,
-            border = BorderStroke(1.2.dp, FloatingBorderColor)
+            shape = RoundedCornerShape(28.dp),
+            color = BotanicalSurface,
+            border = BorderStroke(1.dp, FloatingBorderColor)
         ) {
             Row(
                 modifier = Modifier
                     .fillMaxWidth()
                     .padding(horizontal = 6.dp, vertical = 6.dp)
-                    .height(62.dp),
+                    .height(60.dp),
                 horizontalArrangement = Arrangement.SpaceAround,
                 verticalAlignment = Alignment.CenterVertically
             ) {
@@ -110,9 +110,8 @@ fun HaloHanziNavBar(
                     val isSelected = selectedTab == index
                     val interactionSource = remember { MutableInteractionSource() }
 
-                    // Bouncy spring animation for selected icon scale
                     val iconScale by animateFloatAsState(
-                        targetValue = if (isSelected) 1.15f else 1.0f,
+                        targetValue = if (isSelected) 1.12f else 1.0f,
                         animationSpec = spring(
                             dampingRatio = Spring.DampingRatioMediumBouncy,
                             stiffness = Spring.StiffnessLow
@@ -120,7 +119,6 @@ fun HaloHanziNavBar(
                         label = "iconScale"
                     )
 
-                    // Smooth fade and scale for pill container
                     val pillAlpha by animateFloatAsState(
                         targetValue = if (isSelected) 1f else 0f,
                         animationSpec = tween(durationMillis = 200),
@@ -128,7 +126,7 @@ fun HaloHanziNavBar(
                     )
 
                     val activeColor by animateColorAsState(
-                        targetValue = if (isSelected) ActiveNavColor else InactiveGray,
+                        targetValue = if (isSelected) ActiveNavColor else InactiveNavColor,
                         animationSpec = tween(durationMillis = 200),
                         label = "activeColor"
                     )
@@ -147,46 +145,42 @@ fun HaloHanziNavBar(
                             )
                             .padding(vertical = 2.dp)
                     ) {
-                        // Capsule indicator box around the icon
                         Box(
                             contentAlignment = Alignment.Center,
                             modifier = Modifier
-                                .height(32.dp)
-                                .width(52.dp)
+                                .height(30.dp)
+                                .width(50.dp)
                         ) {
-                            // Subtle pastel blue gradient pill with hairline border for selected tab
                             if (pillAlpha > 0.01f) {
                                 Box(
                                     modifier = Modifier
                                         .fillMaxSize()
-                                        .clip(RoundedCornerShape(16.dp))
+                                        .clip(RoundedCornerShape(15.dp))
                                         .background(
                                             Brush.verticalGradient(
                                                 listOf(
-                                                    PastelBlue.copy(alpha = pillAlpha),
-                                                    PastelBlueLight.copy(alpha = pillAlpha)
+                                                    BotanicalMintMid.copy(alpha = 0.85f * pillAlpha),
+                                                    LeafSoftBg.copy(alpha = 0.9f * pillAlpha)
                                                 )
                                             )
                                         )
                                         .border(
                                             width = 1.dp,
-                                            color = PastelBlueBorder.copy(alpha = 0.8f * pillAlpha),
-                                            shape = RoundedCornerShape(16.dp)
+                                            color = LeafSoftBorder.copy(alpha = 0.75f * pillAlpha),
+                                            shape = RoundedCornerShape(15.dp)
                                         )
                                 )
                             }
 
-                            // Bespoke Vector Icon (Custom AOSP VectorDrawable with dual-state assets)
                             Icon(
                                 painter = painterResource(if (isSelected) tab.selectedIconRes else tab.unselectedIconRes),
                                 contentDescription = tab.title,
                                 tint = activeColor,
                                 modifier = Modifier
-                                    .size(24.dp)
+                                    .size(23.dp)
                                     .scale(iconScale)
                             )
 
-                            // Modern badge with crisp white outline ring
                             if (tab.hasNotificationDot) {
                                 Box(
                                     modifier = Modifier
@@ -194,7 +188,7 @@ fun HaloHanziNavBar(
                                         .align(Alignment.TopEnd)
                                         .offset(x = (-7).dp, y = 1.dp)
                                         .clip(CircleShape)
-                                        .background(Color(0xFFFF3B30))
+                                        .background(RubyCoral)
                                         .border(1.5.dp, Color.White, CircleShape)
                                 )
                             }
@@ -202,14 +196,13 @@ fun HaloHanziNavBar(
 
                         Spacer(modifier = Modifier.height(3.dp))
 
-                        // Text label with Nunito typography
                         Text(
                             text = tab.title,
                             fontFamily = NunitoFontFamily,
                             fontSize = 11.sp,
-                            fontWeight = if (isSelected) FontWeight.Bold else FontWeight.SemiBold,
+                            fontWeight = if (isSelected) FontWeight.Bold else FontWeight.Medium,
                             color = activeColor,
-                            letterSpacing = 0.25.sp
+                            letterSpacing = 0.2.sp
                         )
                     }
                 }
