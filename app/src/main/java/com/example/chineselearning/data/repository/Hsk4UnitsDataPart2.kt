@@ -1196,6 +1196,105 @@ val hsk4UnitsPart2: List<UnitCourse> by lazy {
                     exercisesPart2 = bab92Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 93: Tradisi, Adat Istiadat & Warisan Budaya (传统文化、风俗习惯与遗产)
+        UnitCourse(
+            id = "unit_93",
+            unitNumber = 93,
+            title = "Tradisi, Adat Istiadat & Warisan Budaya",
+            subtitle = "Sejarah, perayaan tradisional, adat istiadat, warisan budaya, dan pertukaran lintas budaya",
+            bannerTitle = "Tradisi & Warisan",
+            emoji = "🏮",
+            level = "Level 93 (HSK 4)",
+            story = stories.getOrElse(92) { stories.first() },
+            nodes = listOf(
+                PathNode("u93_n1", "Kota Kuno & Adat Rakyat", Color(0xFF7C3AED), NodeIconType.CAP, isCompleted = false, lessonId = "u93_l1"),
+                PathNode("u93_n2", "Pertukaran & Festival", Color(0xFF7C3AED), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u93_l2"),
+                PathNode("u93_n3", "Warisan Leluhur & Etnis", Color(0xFF7C3AED), NodeIconType.CAP, isCompleted = false, lessonId = "u93_l3"),
+                PathNode("u93_n4", "Perayaan & Kerajinan Kuno", Color(0xFF7C3AED), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u93_l4"),
+                PathNode("u93_n5", "Pelestarian & Doa Baik", Color(0xFF7C3AED), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u93_l5"),
+                PathNode("u93_n6", "Kuis Cerita Bab 93", Color(0xFF7C3AED), NodeIconType.BOOK, isCompleted = false, lessonId = "u93_l1"),
+                PathNode("u93_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u93_l1"),
+                PathNode("u93_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u93_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u93_l1",
+                    title = "Fondasi Kosakata Inti Bab 93",
+                    subtitle = "Kosakata 不便, 不如, 大夫, dan 逛",
+                    grammarNote = "Fondasi tradisi & perbandingan pengalaman: 不便 (búbiàn - tidak praktis), 不如 (bùrú - tidak sebaik / lebih baik), 大夫 (dàifu - dokter/tabib), 逛 (guàng - berkeliling). Pola: 与其..., 不如... dan 世代相传.",
+                    newWords = listOf(
+                        Word("w93_1", "不便", "búbiàn", "Tidak praktis / merepotkan", "Sifat", "古镇的石板路较窄，开车进出有些不便。", "Gǔzhèn de shíbǎnlù jiào zhǎi, kāichē jìnchū yǒuxiē búbiàn.", "Jalan batu kota kuno sempit sehingga agak tidak praktis dilalui mobil."),
+                        Word("w93_2", "不如", "bùrú", "Tidak sebaik / lebih baik", "Kerja", "与其只看书，不如亲自去体验传统风俗。", "Yǔqí zhǐ kàn shū, bùrú qīnzì qù tǐyàn chuántǒng fēngsú.", "Daripada hanya membaca buku, lebih baik alami langsung adat tradisi."),
+                        Word("w93_3", "大夫", "dàifu", "Dokter / tabib", "Benda", "那位老中医大夫掌握着世代相传的医术。", "Nàwèi lǎo zhōngyī dàifu zhǎngwò zhe shìdài xiāngchuán de yīshù.", "Tabib senior pengobatan tradisional itu mewarisi ilmu turun-temurun."),
+                        Word("w93_4", "逛", "guàng", "Berjalan-jalan / keliling", "Kerja", "春节期间，全家人都喜欢去逛庙会。", "Chūnjié qījiān, quánjiā rén dōu xǐhuan qù guàng miàohuì.", "Saat Imlek, seluruh keluarga suka berkeliling pasar festival klenteng.")
+                    ),
+                    exercises = bab93Stage1Part1Exercises,
+                    exercisesPart1 = bab93Stage1Part1Exercises,
+                    exercisesPart2 = bab93Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u93_l2",
+                    title = "Ekspansi Konteks & Kolokasi Bab 93",
+                    subtitle = "Kosakata 交流, 节假日, 经历, dan 举行",
+                    grammarNote = "Pertukaran lintas budaya & penyelenggaraan festival: 交流 (jiāoliú - pertukaran/komunikasi), 节假日 (jiéjiàrì - hari libur & perayaan), 经历 (jīnglì - mengalami/pengalaman), 举行 (jǔxíng - menyelenggarakan).",
+                    newWords = listOf(
+                        Word("w93_5", "交流", "jiāoliú", "Pertukaran / komunikasi", "Kerja", "文化交流活动增进了各国青年的友谊。", "Wénhuà jiāoliú huódòng zēngjìn le gèguó qīngnián de yǒuyì.", "Kegiatan pertukaran budaya mempererat persahabatan pemuda antarnegara."),
+                        Word("w93_6", "节假日", "jiéjiàrì", "Hari libur & perayaan", "Benda", "每逢节假日，大街小巷都挂起红灯笼。", "Měiféng jiéjiàrì, dàjiē xiǎoxiàng dōu guàqǐ hóng dēnglong.", "Setiap hari libur perayaan, jalanan dihiasi lentera merah."),
+                        Word("w93_7", "经历", "jīnglì", "Mengalami / pengalaman", "Kerja", "这座古城经历了百年沧桑却依然保存完好。", "Zhè zuò gǔchéng jīnglì le bǎinián cāngsāng què yīrán bǎocún wánhǎo.", "Kota kuno ini melewati perubahan ratusan tahun namun tetap terjaga."),
+                        Word("w93_8", "举行", "jǔxíng", "Menyelenggarakan", "Kerja", "每年端午节河上都会举行热闹的龙舟赛。", "Měinián Duānwǔjié hé shàng dōu huì jǔxíng rènào de lóngzhōusài.", "Setiap Festival Perahu Naga digelar lomba dayung meriah di sungai.")
+                    ),
+                    exercises = bab93Stage2Part1Exercises,
+                    exercisesPart1 = bab93Stage2Part1Exercises,
+                    exercisesPart2 = bab93Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u93_l3",
+                    title = "Aplikasi Kalimat & Wacana Bab 93",
+                    subtitle = "Kosakata 留, 流, 留下, dan 民族",
+                    grammarNote = "Pelestarian sejarah & identitas etnis: 留 (liú - menyimpan/tinggal), 流 (liú - mengalir/beredar), 留下 (liúxia - meninggalkan/mewariskan), 民族 (mínzú - suku bangsa). Pola: 具有...特色 dan 体现了...精神.",
+                    newWords = listOf(
+                        Word("w93_9", "留", "liú", "Menyimpan / tinggal", "Kerja", "我们要把这些古建筑完整地留给后人。", "Wǒmen yào bǎ zhèxiē gǔ jiànzhù wánzhěng de liú gěi hòurén.", "Kita harus melestarikan bangunan kuno ini utuh bagi generasi mendatang."),
+                        Word("w93_10", "流", "liú", "Mengalir / beredar", "Kerja", "这条长河静静流过古村已经上千年。", "Zhè tiáo chánghé jìngjìng liú guò gǔcūn yǐjīng shàngqiānnián.", "Sungai panjang ini mengalir tenang melewati desa kuno ribuan tahun."),
+                        Word("w93_11", "留下", "liúxia", "Meninggalkan / mewariskan", "Kerja", "祖先为我们留下了极其宝贵的文化财富。", "Zǔxiān wèi wǒmen liúxia le jíqí bǎoguì de wénhuà cáifù.", "Leluhur mewariskan kekayaan budaya yang sangat berharga bagi kita."),
+                        Word("w93_12", "民族", "mínzú", "Suku bangsa / etnis", "Benda", "每个民族都具有独特的服饰和舞蹈。", "Měi ge mínzú dōu jùyǒu dútè de fúshì hé wǔdǎo.", "Setiap suku bangsa memiliki pakaian adat dan tarian yang unik.")
+                    ),
+                    exercises = bab93Stage3Part1Exercises,
+                    exercisesPart1 = bab93Stage3Part1Exercises,
+                    exercisesPart2 = bab93Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u93_l4",
+                    title = "Pendalaman Nuansa & Struktur Bab 93",
+                    subtitle = "Kosakata 末, 庆祝, 少数, dan 首先",
+                    grammarNote = "Sejarah, perayaan & pelestarian kerajinan: 末 (mò - akhir/penghujung), 庆祝 (qìngzhù - merayakan), 少数 (shǎoshù - minoritas/sedikit), 首先 (shǒuxiān - pertama-tama). Pola: 有着悠久的历史.",
+                    newWords = listOf(
+                        Word("w93_13", "末", "mò", "Akhir / penghujung", "Benda", "这座古桥建于十九世纪末，历史悠久。", "Zhè zuò gǔqiáo jiàn yú shíjiǔ shìjì mò, lìshǐ yōujiǔ.", "Jembatan kuno ini dibangun akhir abad ke-19 dan bersejarah panjang."),
+                        Word("w93_14", "庆祝", "qìngzhù", "Merayakan", "Kerja", "大家聚集在广场上一起庆祝传统佳节。", "Dàjiā jùjí zài guǎngchǎng shàng yìqǐ qìngzhù chuántǒng jiājié.", "Semua orang berkumpul di alun-alun merayakan hari raya tradisional."),
+                        Word("w93_15", "少数", "shǎoshù", "Minoritas / sebagian kecil", "Benda", "这种少数民族刺绣具有鲜明的艺术特色。", "Zhè zhǒng shǎoshù mínzú cìxiù jùyǒu xiānmíng de yìshù tèsè.", "Sulaman etnis minoritas ini memiliki ciri khas seni yang mencolok."),
+                        Word("w93_16", "首先", "shǒuxiān", "Pertama-tama", "Keterangan", "保护文化遗产，首先要了解它的历史背景。", "Bǎohù wénhuà yíchǎn, shǒuxiān yào liǎojiě tā de lìshǐ bèijǐng.", "Melindungi warisan budaya, pertama-tama pahami latar sejarahnya.")
+                    ),
+                    exercises = bab93Stage4Part1Exercises,
+                    exercisesPart1 = bab93Stage4Part1Exercises,
+                    exercisesPart2 = bab93Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u93_l5",
+                    title = "Sintesis & Evaluasi Akhir Bab 93",
+                    subtitle = "Kosakata 信心, 引起, 远离, dan 祝",
+                    grammarNote = "Sintesis pelestarian warisan & ucapan hari raya: 信心 (xìnxīn - keyakinan), 引起 (yǐnqǐ - menimbulkan/menarik), 远离 (yuǎnlí - menjauhi), 祝 (zhù - mendoakan/mengucapkan selamat).",
+                    newWords = listOf(
+                        Word("w93_17", "信心", "xìnxīn", "Keyakinan / percaya diri", "Benda", "我们对传承优秀传统文化充满信心。", "Wǒmen duì chuánchéng yōuxiù chuántǒng wénhuà chōngmǎn xìnxīn.", "Kita penuh keyakinan melestarikan budaya tradisional yang luhur."),
+                        Word("w93_18", "引起", "yǐnqǐ", "Menimbulkan / menarik", "Kerja", "这处古迹的发现引起了广泛关注。", "Zhè chù gǔjì de fāxiàn yǐnqǐ le guǎngfàn guānzhù.", "Penemuan situs bersejarah ini menarik perhatian luas."),
+                        Word("w93_19", "远离", "yuǎnlí", "Menjauhi / jauh dari", "Kerja", "这座远离喧嚣的古村保留着纯朴民风。", "Zhè zuò yuǎnlí xuānxiāo de gǔcūn bǎoliú zhe chúnpǔ mínfēng.", "Desa kuno yang jauh dari kebisingan ini menjaga tradisi yang murni."),
+                        Word("w93_20", "祝", "zhù", "Mendoakan / selamat", "Kerja", "佳节来临，祝您全家幸福安康，吉祥如意。", "Jiājié láilín, zhù nín quánjiā xìngfú ānkāng, jíxiáng rúyì.", "Menyambut hari raya, semoga keluarga Anda sehat, bahagia, dan sejahtera.")
+                    ),
+                    exercises = bab93Stage5Part1Exercises,
+                    exercisesPart1 = bab93Stage5Part1Exercises,
+                    exercisesPart2 = bab93Stage5Part2Exercises
+                )
+            )
         )
     )
 }
