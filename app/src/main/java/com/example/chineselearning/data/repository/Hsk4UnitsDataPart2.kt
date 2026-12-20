@@ -1394,6 +1394,105 @@ val hsk4UnitsPart2: List<UnitCourse> by lazy {
                     exercisesPart2 = bab94Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 95: Lingkungan Hidup, Konservasi & Hewan (环保节能、生态保护与生物)
+        UnitCourse(
+            id = "unit_95",
+            unitNumber = 95,
+            title = "Lingkungan Hidup, Konservasi & Hewan",
+            subtitle = "Perlindungan lingkungan, polusi, daur ulang, flora, fauna, dan keberlanjutan bumi",
+            bannerTitle = "Lingkungan & Satwa",
+            emoji = "🌿",
+            level = "Level 95 (HSK 4)",
+            story = stories.getOrElse(94) { stories.first() },
+            nodes = listOf(
+                PathNode("u95_n1", "Konservasi & Cagar Alam", Color(0xFF7C3AED), NodeIconType.CAP, isCompleted = false, lessonId = "u95_l1"),
+                PathNode("u95_n2", "Ramah Lingkungan & Satwa", Color(0xFF7C3AED), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u95_l2"),
+                PathNode("u95_n3", "Taman Nasional & Hutan", Color(0xFF7C3AED), NodeIconType.CAP, isCompleted = false, lessonId = "u95_l3"),
+                PathNode("u95_n4", "Kebersihan, Flora & Fauna", Color(0xFF7C3AED), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u95_l4"),
+                PathNode("u95_n5", "Penghijauan & Bumi Lestari", Color(0xFF7C3AED), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u95_l5"),
+                PathNode("u95_n6", "Kuis Cerita Bab 95", Color(0xFF7C3AED), NodeIconType.BOOK, isCompleted = false, lessonId = "u95_l1"),
+                PathNode("u95_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u95_l1"),
+                PathNode("u95_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u95_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u95_l1",
+                    title = "Fondasi Kosakata Inti Bab 95",
+                    subtitle = "Kosakata 保护, 茶叶, 大约, dan 感动",
+                    grammarNote = "Fondasi konservasi & kepedulian alam: 保护 (bǎohù - melindungi), 茶叶 (cháyè - daun teh), 大约 (dàyuē - kira-kira), 感动 (gǎndòng - terharu/menyentuh). Pola: 保护环境人人有责 dan 采取措施.",
+                    newWords = listOf(
+                        Word("w95_1", "保护", "bǎohù", "Melindungi", "Kerja", "保护环境和减少污染，人人有责。", "Bǎohù huánjìng hé jiǎnshǎo wūrǎn, rénrén yǒuzé.", "Melindungi lingkungan dan mengurangi polusi adalah tanggung jawab bersama."),
+                        Word("w95_2", "茶叶", "cháyè", "Daun teh", "Benda", "高山生态茶园产的有机茶叶清香扑鼻。", "Gāoshān shēngtài cháyuán chǎn de yǒujī cháyè qīngxiāng pūbí.", "Daun teh organik dari kebun ekologi pegunungan beraroma segar."),
+                        Word("w95_3", "大约", "dàyuē", "Kira-kira / sekitar", "Keterangan", "这片自然保护区大约栖息着两百只珍稀鸟类。", "Zhè piàn zìrán bǎohùqū dàyuē qīxī zhe liǎngbǎi zhī zhēnxī niǎolèi.", "Cagar alam ini dihuni sekitar dua ratus ekor burung langka."),
+                        Word("w95_4", "感动", "gǎndòng", "Terharu / menyentuh", "Kerja", "志愿者救助海龟的故事让我们深受感动。", "Zhìyuànzhě jiùzhù hǎiguī de gùshi ràng wǒmen shēnshòu gǎndòng.", "Kisah sukarelawan menyelamatkan penyu laut sangat menyentuh hati.")
+                    ),
+                    exercises = bab95Stage1Part1Exercises,
+                    exercisesPart1 = bab95Stage1Part1Exercises,
+                    exercisesPart2 = bab95Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u95_l2",
+                    title = "Ekspansi Konteks & Kolokasi Bab 95",
+                    subtitle = "Kosakata 环保, 节约, 老虎, dan 年龄",
+                    grammarNote = "Kampanye ramah lingkungan & hemat sumber daya: 环保 (huánbǎo - ramah lingkungan), 节约 (jiéyuē - menghemat), 老虎 (lǎohǔ - harimau), 年龄 (niánlíng - usia). Pola: 呼吁/提倡 dan 如果不...就会...",
+                    newWords = listOf(
+                        Word("w95_5", "环保", "huánbǎo", "Ramah lingkungan", "Sifat", "我们提倡购物时自带环保布袋减少塑料。", "Wǒmen tíchàng gòuwù shí zìdài huánbǎo bùdài jiǎnshǎo sùliào.", "Kami menganjurkan membawa tas kain ramah lingkungan saat belanja."),
+                        Word("w95_6", "节约", "jiéyuē", "Menghemat", "Kerja", "如果不节约水电，地球资源就会越来越少。", "Rúguǒ bù jiéyuē shuǐdiàn, dìqiú zīyuán jiù huì yuèláiyuè shǎo.", "Jika tidak menghemat air dan listrik, sumber daya bumi menipis."),
+                        Word("w95_7", "老虎", "lǎohǔ", "Harimau", "Benda", "野生老虎是珍稀保护动物，需要守护栖息地。", "Yěshēng lǎohǔ shì zhēnxī bǎohù dòngwù, xūyào shǒuhù qīxīdì.", "Harimau liar adalah satwa dilindungi yang habitatnya perlu dijaga."),
+                        Word("w95_8", "年龄", "niánlíng", "Usia / umur", "Benda", "科学家通过年轮判断这棵古树的年龄。", "Kēxuéjiā tōngguò niánlún pànduàn zhè kē gǔshù de niánlíng.", "Ilmuwan memperkirakan usia pohon kuno lewat lingkaran tahunnya.")
+                    ),
+                    exercises = bab95Stage2Part1Exercises,
+                    exercisesPart1 = bab95Stage2Part1Exercises,
+                    exercisesPart2 = bab95Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u95_l3",
+                    title = "Aplikasi Kalimat & Wacana Bab 95",
+                    subtitle = "Kosakata 千万, 生, 食物, dan 树林",
+                    grammarNote = "Etika wisata alam & pelestarian hutan: 千万 (qiānwàn - pastikan/jangan sekali-kali), 生 (shēng - melahirkan/tumbuh), 食物 (shíwù - makanan), 树林 (shùlín - hutan). Gunakan kata penggolong 片, 群, 只.",
+                    newWords = listOf(
+                        Word("w95_9", "千万", "qiānwàn", "Jangan sekali-kali", "Keterangan", "去国家公园游玩时，千万不要乱扔垃圾。", "Qù guójiā gōngyuán yóuwán shí, qiānwàn búyào luànrēng lājī.", "Saat berkunjung ke taman nasional, jangan membuang sampah sembarangan."),
+                        Word("w95_10", "生", "shēng", "Melahirkan / tumbuh", "Kerja", "保护基地的大熊猫妈妈刚刚生了双胞胎。", "Bǎohù jīdì de dàxióngmāo māma gānggāng shēng le shuāngbāotāi.", "Induk panda raksasa di pusat konservasi baru melahirkan kembar."),
+                        Word("w95_11", "食物", "shíwù", "Makanan", "Benda", "新鲜的竹子是大熊猫最主要的食物。", "Xīnxiān de zhúzi shì dàxióngmāo zuì zhǔyào de shíwù.", "Bambu segar merupakan makanan utama panda raksasa."),
+                        Word("w95_12", "树林", "shùlín", "Hutan / rimba", "Benda", "那片茂密的树林里住着一群小鸟。", "Nà piàn màomì de shùlín lǐ zhù zhe yì qún xiǎoniǎo.", "Di dalam hutan rimbun itu tinggal sekawanan burung kecil.")
+                    ),
+                    exercises = bab95Stage3Part1Exercises,
+                    exercisesPart1 = bab95Stage3Part1Exercises,
+                    exercisesPart2 = bab95Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u95_l4",
+                    title = "Pendalaman Nuansa & Struktur Bab 95",
+                    subtitle = "Kosakata 躺, 卫生, 鲜花, dan 熊",
+                    grammarNote = "Flora, fauna & kebersihan ruang publik: 躺 (tǎng - berbaring), 卫生 (wèishēng - kebersihan/sanitasi), 鲜花 (xiānhuā - bunga segar), 熊 (xióng - beruang). Gunakan kata penggolong 朵, 头, 只.",
+                    newWords = listOf(
+                        Word("w95_13", "躺", "tǎng", "Berbaring", "Kerja", "一只小熊猫悠闲地躺在草地上晒太阳。", "Yì zhī xiǎoxióngmāo yōuxián de tǎng zài cǎodì shàng shài tàiyáng.", "Seekor panda kecil berbaring santai di rumput berjemur."),
+                        Word("w95_14", "卫生", "wèishēng", "Kebersihan / sanitasi", "Benda", "爱护公共卫生能让城市变得更加整洁美丽。", "Àihù gōnggòng wèishēng néng ràng chéngshì biànde gèngjiā zhěngjié měilì.", "Menjaga kebersihan umum membuat kota semakin bersih dan indah."),
+                        Word("w95_15", "鲜花", "xiānhuā", "Bunga segar", "Benda", "春天的植物园里盛开着一朵朵鲜花。", "Chūntiān de zhíwùyuán lǐ shèngkāi zhe yì duǒduǒ xiānhuā.", "Di kebun raya musim semi bermekaran sekuntum demi sekuntum bunga."),
+                        Word("w95_16", "熊", "xióng", "Beruang", "Benda", "海冰融化严重影响了北极熊的生存。", "Hǎibīng rónghuà yánzhòng yǐngxiǎng le běijí xióng de shēngcún.", "Mencairnya es laut berdampak serius bagi kelangsungan beruang kutub.")
+                    ),
+                    exercises = bab95Stage4Part1Exercises,
+                    exercisesPart1 = bab95Stage4Part1Exercises,
+                    exercisesPart2 = bab95Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u95_l5",
+                    title = "Sintesis & Evaluasi Akhir Bab 95",
+                    subtitle = "Kosakata 叶子, 一生, 植物, dan 种",
+                    grammarNote = "Sintesis penghijauan & keberlanjutan bumi: 叶子 (yèzi - daun), 一生 (yìshēng - seumur hidup), 植物 (zhíwù - tumbuhan), 种 (zhòng - menanam). Gunakan kata penggolong 棵 untuk pohon.",
+                    newWords = listOf(
+                        Word("w95_17", "叶子", "yèzi", "Daun", "Benda", "绿色的叶子能吸收二氧化碳并释放氧气。", "Lǜsè de yèzi néng xīshōu èryǎnghuàtàn bìng shìfàng yǎngqì.", "Daun hijau menyerap karbon dioksida dan melepaskan oksigen."),
+                        Word("w95_18", "一生", "yìshēng", "Seumur hidup", "Benda", "这位植物学家把一生都奉献给了环保事业。", "Zhèwèi zhíwùxuéjiā bǎ yìshēng dōu fèngxiàn gěi le huánbǎo shìyè.", "Ahli botani ini mendedikasikan seluruh hidupnya bagi pelestarian alam."),
+                        Word("w95_19", "植物", "zhíwù", "Tumbuhan / tanaman", "Benda", "绿色植物不仅美化环境，还能净化空气。", "Lǜsè zhíwù bùjǐn měihuà huánjìng, hái néng jìnghuà kōngqì.", "Tumbuhan hijau memperindah lingkungan sekaligus menjernihkan udara."),
+                        Word("w95_20", "种", "zhòng", "Menanam", "Kerja", "植树节那天，同学们在山坡上种了许多树苗。", "Zhíshùjié nàtiān, tóngxuémen zài shānpō shàng zhòng le xǔduō shùmiáo.", "Pada Hari Menanam Pohon, para siswa menanam banyak bibit pohon.")
+                    ),
+                    exercises = bab95Stage5Part1Exercises,
+                    exercisesPart1 = bab95Stage5Part1Exercises,
+                    exercisesPart2 = bab95Stage5Part2Exercises
+                )
+            )
         )
     )
 }
