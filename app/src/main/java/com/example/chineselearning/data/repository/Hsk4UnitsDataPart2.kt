@@ -1988,6 +1988,105 @@ val hsk4UnitsPart2: List<UnitCourse> by lazy {
                     exercisesPart2 = bab100Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 101: Waktu, Durasi, Urutan & Momentum (时间节点、过程顺序与节奏)
+        UnitCourse(
+            id = "unit_101",
+            unitNumber = 101,
+            title = "Waktu, Durasi, Urutan & Momentum",
+            subtitle = "Penanda waktu presisi, durasi, urutan kronologis, frekuensi, ketepatan waktu, dan momentum aksi",
+            bannerTitle = "Waktu & Momentum",
+            emoji = "⏱️",
+            level = "Level 101 (HSK 4)",
+            story = stories.getOrElse(100) { stories.first() },
+            nodes = listOf(
+                PathNode("u101_n1", "Jadwal, Tempo & Disiplin", Color(0xFF7C3AED), NodeIconType.CAP, isCompleted = false, lessonId = "u101_l1"),
+                PathNode("u101_n2", "Waktu Luang & Detik Berharga", Color(0xFF7C3AED), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u101_l2"),
+                PathNode("u101_n3", "Konsistensi & Simultan", Color(0xFF7C3AED), NodeIconType.CAP, isCompleted = false, lessonId = "u101_l3"),
+                PathNode("u101_n4", "Malam, Durasi & Keabadian", Color(0xFF7C3AED), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u101_l4"),
+                PathNode("u101_n5", "Jeda, Batas & Ketepatan", Color(0xFF7C3AED), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u101_l5"),
+                PathNode("u101_n6", "Kuis Cerita Bab 101", Color(0xFF7C3AED), NodeIconType.BOOK, isCompleted = false, lessonId = "u101_l1"),
+                PathNode("u101_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u101_l1"),
+                PathNode("u101_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u101_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u101_l1",
+                    title = "Fondasi Kosakata Inti Bab 101",
+                    subtitle = "Kosakata 按时, 迟, 重, dan 既然",
+                    grammarNote = "Fondasi ketepatan jadwal & urutan aksi: 按时 (ànshí - sesuai jadwal), 迟 (chí - terlambat), 重 (chóng - mengulangi), 既然 (jìrán - karena sudah). Gunakan 立刻 (segera) dan 趁早 (selagi dini).",
+                    newWords = listOf(
+                        Word("w101_1", "按时", "ànshí", "Tepat waktu / sesuai jadwal", "Keterangan", "团队严格把握节奏，按时完成了全部任务。", "Tuánduì yángé bǎwò jiézòu, ànshí wánchéng le quánbù rènwu.", "Tim menjaga ritme disiplin dan menyelesaikan tugas sesuai jadwal."),
+                        Word("w101_2", "迟", "chí", "Terlambat / tertunda", "Sifat", "准备工作应该趁早进行，千万别太迟。", "Zhǔnbèi gōngzuò yīnggāi chènzǎo jìnxíng, qiānwàn bié tài chí.", "Persiapan sebaiknya dilakukan dini, jangan sampai terlambat."),
+                        Word("w101_3", "重", "chóng", "Mengulangi / sekali lagi", "Keterangan", "因为顺序有误，我们需要重排时间表。", "Yīnwèi shùnxù yǒuwù, wǒmen xūyào chóng pái shíjiānbiǎo.", "Karena urutan keliru, kita perlu menyusun ulang jadwal."),
+                        Word("w101_4", "既然", "jìrán", "Karena sudah / mengingat", "Sambung", "既然已经定好时间，我们就立刻开始讨论。", "Jìrán yǐjīng dìnghǎo shíjiān, wǒmen jiù lìkè kāishǐ tǎolùn.", "Mengingat waktu sudah ditetapkan, mari segera mulai diskusi.")
+                    ),
+                    exercises = bab101Stage1Part1Exercises,
+                    exercisesPart1 = bab101Stage1Part1Exercises,
+                    exercisesPart2 = bab101Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u101_l2",
+                    title = "Ekspansi Konteks & Kolokasi Bab 101",
+                    subtitle = "Kosakata 竟然, 空, 来得及, dan 秒",
+                    grammarNote = "Waktu luang & momentum detik: 竟然 (jìngrán - ternyata tak terduga), 空 (kòng - waktu luang), 来得及 (láidejí - masih sempat), 秒 (miǎo - detik). Gunakan 抽空 (meluangkan waktu).",
+                    newWords = listOf(
+                        Word("w101_5", "竟然", "jìngrán", "Ternyata / tak terduga", "Keterangan", "那项复杂任务他们竟然三天就顺利完成了。", "Nà xiàng fùzá rènwu tāmen jìngrán sāntiān jiù shùnlì wánchéng le.", "Tugas rumit itu ternyata selesai lancar hanya dalam tiga hari."),
+                        Word("w101_6", "空", "kòng", "Waktu luang / kosong", "Benda", "工作再忙，他每天也会抽空读书半小时。", "Gōngzuò zài máng, tā měitiān yě huì chōu kòng dúshū bàn xiǎoshí.", "Sesibuk apa pun, ia selalu meluangkan waktu membaca tiap hari."),
+                        Word("w101_7", "来得及", "láidejí", "Masih sempat", "Kerja", "别着急，离发车还有半小时，肯定来得及。", "Bié zháojí, lí fāchē hái yǒu bàn xiǎoshí, kěndìng láidejí.", "Jangan cemas, masih setengah jam sebelum berangkat, pasti sempat."),
+                        Word("w101_8", "秒", "miǎo", "Detik", "Satuan", "在紧急救援中，每一分每一秒都极其宝贵。", "Zài jǐnjí jiùyuán zhōng, měi yì fēn měi yì miǎo dōu jíqí bǎoguì.", "Dalam penyelamatan darurat, setiap menit dan detik amat berharga.")
+                    ),
+                    exercises = bab101Stage2Part1Exercises,
+                    exercisesPart1 = bab101Stage2Part1Exercises,
+                    exercisesPart2 = bab101Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u101_l3",
+                    title = "Aplikasi Kalimat & Wacana Bab 101",
+                    subtitle = "Kosakata 仍, 仍然, 提前, dan 同时",
+                    grammarNote = "Adverbia kontinuitas & aksi serentak: 仍 (réng - masih), 仍然 (réngrán - masih tetap), 提前 (tíqián - lebih awal), 同时 (tóngshí - pada saat bersamaan).",
+                    newWords = listOf(
+                        Word("w101_9", "仍", "réng", "Masih / tetap", "Keterangan", "虽然已是深夜，实验室的灯光仍亮着。", "Suīrán yǐ shì shēnyè, shíyànshì de dēngguāng réng liàngzhe.", "Meskipun sudah larut malam, lampu laboratorium masih menyala."),
+                        Word("w101_10", "仍然", "réngrán", "Masih tetap", "Keterangan", "多年过去，他对学习的热情仍然不减。", "Duōnián guòqù, tā duì xuéxí de rèqíng réngrán bùjiǎn.", "Bertahun-tahun berlalu, semangat belajarnya tetap tidak surut."),
+                        Word("w101_11", "提前", "tíqián", "Lebih awal / memajukan", "Kerja", "由于进展顺利，这项工程提前一周完工了。", "Yóuyú jìnzhǎn shùnlì, zhè xiàng gōngchéng tíqián yìzhōu wángōng le.", "Karena lancar, proyek ini rampung satu minggu lebih awal."),
+                        Word("w101_12", "同时", "tóngshí", "Pada saat bersamaan", "Benda", "我们提高速度的同时，也要保证工作质量。", "Wǒmen tígāo sùdù de tóngshí, yě yào bǎozhèng gōngzuò zhìliàng.", "Meningkatkan kecepatan sekaligus wajib menjaga kualitas kerja.")
+                    ),
+                    exercises = bab101Stage3Part1Exercises,
+                    exercisesPart1 = bab101Stage3Part1Exercises,
+                    exercisesPart2 = bab101Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u101_l4",
+                    title = "Pendalaman Nuansa & Struktur Bab 101",
+                    subtitle = "Kosakata 夜, 已, 永远, dan 再说",
+                    grammarNote = "Durasi, batas waktu & penundaan: 夜 (yè - malam), 已 (yǐ - sudah/telah), 永远 (yǒngyuǎn - selamanya), 再说 (zàishuō - lagi pula/bahas nanti). Pola: 直到...才... dan 自从...以来.",
+                    newWords = listOf(
+                        Word("w101_13", "夜", "yè", "Malam", "Benda", "大雨下了一整夜，直到黎明才渐渐停歇。", "Dàyǔ xià le yì zhěng yè, zhídào límíng cái jiànjiàn tíngxiē.", "Hujan deras turun semalaman hingga fajar baru perlahan reda."),
+                        Word("w101_14", "已", "yǐ", "Sudah / telah", "Keterangan", "展厅的各项筹备工作已全部准备就绪。", "Zhǎntīng de gèxiàng chóubèi gōngzuò yǐ quánbù zhǔnbèi jiùxù.", "Seluruh persiapan ruang pameran telah sepenuhnya siap."),
+                        Word("w101_15", "永远", "yǒngyuǎn", "Selamanya", "Keterangan", "时间不断流逝，错过的青春永远不会重来。", "Shíjiān búduàn liúshì, cuòguò de qīngchūn yǒngyuǎn búhuì chónglái.", "Waktu terus berlalu, masa muda yang lewat takkan kembali."),
+                        Word("w101_16", "再说", "zàishuō", "Lagi pula / bahas nanti", "Sambung", "今天先完成核心任务，其他细节明天再说。", "Jīntiān xiān wánchéng héxīn rènwu, qítā xìjié míngtiān zàishuō.", "Hari ini selesaikan tugas inti dulu, detail lain bahas besok.")
+                    ),
+                    exercises = bab101Stage4Part1Exercises,
+                    exercisesPart1 = bab101Stage4Part1Exercises,
+                    exercisesPart2 = bab101Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u101_l5",
+                    title = "Sintesis & Evaluasi Akhir Bab 101",
+                    subtitle = "Kosakata 暂时, 之, 准时, dan 自",
+                    grammarNote = "Sintesis jeda sementara & ketepatan waktu: 暂时 (zànshí - sementara), 之 (zhī - partikel klasik), 准时 (zhǔnshí - tepat waktu), 自 (zì - sejak/dari).",
+                    newWords = listOf(
+                        Word("w101_17", "暂时", "zànshí", "Sementara", "Sifat", "因为道路施工，公交线路暂时调整为绕行。", "Yīnwèi dàolù shīgōng, gōngjiāo xiànlù zànshí tiáozhěng wéi ràoxíng.", "Karena perbaikan jalan, rute bus sementara dialihkan."),
+                        Word("w101_18", "之", "zhī", "Partikel penghubung", "Partikel", "守时是职场人最重要的习惯之一。", "Shǒushí shì zhíchǎng rén zuì zhòngyào de xíguàn zhī yī.", "Disiplin waktu adalah salah satu kebiasaan terpenting di dunia kerja."),
+                        Word("w101_19", "准时", "zhǔnshí", "Tepat waktu", "Sifat", "这趟高铁每天都准时发车并准点到达。", "Zhè tàng gāotiě měitiān dōu zhǔnshí fāchē bìng zhǔndiǎn dàodá.", "Kereta cepat ini setiap hari berangkat dan tiba tepat waktu."),
+                        Word("w101_20", "自", "zì", "Sejak / dari", "Preposisi", "自今年年初以来，公司实行了弹性考勤制度。", "Zì jīnnián niánchū yǐlái, gōngsī shíxíng le tánxìng kǎoqín zhìdù.", "Sejak awal tahun ini, perusahaan menerapkan jam kerja fleksibel.")
+                    ),
+                    exercises = bab101Stage5Part1Exercises,
+                    exercisesPart1 = bab101Stage5Part1Exercises,
+                    exercisesPart2 = bab101Stage5Part2Exercises
+                )
+            )
         )
     )
 }
