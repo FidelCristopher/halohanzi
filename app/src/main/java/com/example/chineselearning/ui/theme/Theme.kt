@@ -1,6 +1,5 @@
 package com.example.chineselearning.ui.theme
 
-import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.lightColorScheme
@@ -8,35 +7,37 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
 
 private val LightColorScheme = lightColorScheme(
-    primary = PastelBlueBrand,
+    primary = LeafGreen,
     onPrimary = Color.White,
-    primaryContainer = PastelBlue,
-    onPrimaryContainer = PastelBlueText,
-    secondary = PastelYellow,
-    onSecondary = PastelYellowText,
-    secondaryContainer = PastelYellow,
-    onSecondaryContainer = PastelYellowText,
-    tertiary = PastelPink,
-    background = AppBg,
-    surface = Color.White,
+    primaryContainer = LeafSoftBg,
+    onPrimaryContainer = ForestBanner,
+    secondary = ForestBanner,
+    onSecondary = Color.White,
+    secondaryContainer = BotanicalMintMid,
+    onSecondaryContainer = ForestDeep,
+    tertiary = GoldChest,
+    background = BotanicalCanvas,
+    surface = BotanicalSurface,
     onBackground = DeepNavy,
-    onSurface = DeepNavy
+    onSurface = DeepNavy,
+    outline = BotanicalBorder
 )
 
 private val DarkColorScheme = darkColorScheme(
-    primary = PastelBlueBrand,
+    primary = LeafGreenBright,
     onPrimary = Color.White,
-    primaryContainer = PastelBlue,
-    onPrimaryContainer = PastelBlueText,
-    secondary = PastelYellow,
-    onSecondary = PastelYellowText,
-    secondaryContainer = PastelYellow,
-    onSecondaryContainer = PastelYellowText,
-    tertiary = PastelPink,
-    background = AppBg,
-    surface = Color.White,
+    primaryContainer = LeafSoftBg,
+    onPrimaryContainer = ForestBanner,
+    secondary = ForestRich,
+    onSecondary = Color.White,
+    secondaryContainer = BotanicalMintMid,
+    onSecondaryContainer = ForestDeep,
+    tertiary = GoldChest,
+    background = BotanicalCanvas,
+    surface = BotanicalSurface,
     onBackground = DeepNavy,
-    onSurface = DeepNavy
+    onSurface = DeepNavy,
+    outline = BotanicalBorder
 )
 
 @Composable
