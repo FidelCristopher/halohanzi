@@ -803,6 +803,105 @@ val hsk4UnitsPart1: List<UnitCourse> by lazy {
                     exercisesPart2 = bab63Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 64: Keterampilan, Bakat & Pertumbuhan Diri (技能提升、才华培养与成长)
+        UnitCourse(
+            id = "unit_64",
+            unitNumber = 64,
+            title = "Keterampilan & Pertumbuhan",
+            subtitle = "Pelatihan keahlian, bakat, cita-cita, target belajar, kebiasaan baik, dan pengembangan potensi diri",
+            bannerTitle = "Keterampilan & Pertumbuhan",
+            emoji = "🌟",
+            level = "Level 64 (HSK 4)",
+            story = stories.getOrElse(63) { stories.first() },
+            nodes = listOf(
+                PathNode("u64_n1", "Sukses, Jadi, Kirim & Kungfu", Color(0xFF26A69A), NodeIconType.CAP, isCompleted = false, lessonId = "u64_l1"),
+                PathNode("u64_n2", "Kampung, Ideal & Impian", Color(0xFF26A69A), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u64_l2"),
+                PathNode("u64_n3", "Target, Mampu & Terampil", Color(0xFF26A69A), NodeIconType.CAP, isCompleted = false, lessonId = "u64_l3"),
+                PathNode("u64_n4", "Cokelat, Gagal, Ahli & S2", Color(0xFF26A69A), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u64_l4"),
+                PathNode("u64_n5", "Simak, Kebiasaan & Mimpi", Color(0xFF26A69A), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u64_l5"),
+                PathNode("u64_n6", "Kuis Cerita Bab 64", Color(0xFF26A69A), NodeIconType.BOOK, isCompleted = false, lessonId = "u64_l1"),
+                PathNode("u64_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u64_l1"),
+                PathNode("u64_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u64_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u64_l1",
+                    title = "Fondasi Kosakata Inti Bab 64",
+                    subtitle = "Kosakata 成功, 成为, 发送, dan 功夫",
+                    grammarNote = "Pencapaian & keterampilan: 成功 (chénggōng - berhasil/sukses), 成为 (chéngwéi - menjadi), 发送 (fāsòng - mengirim pesan/berkas), 功夫 (gōngfu - kungfu/keterampilan/usaha).",
+                    newWords = listOf(
+                        Word("w64_1", "成功", "chénggōng", "Berhasil / sukses", "Prestasi", "只有不断努力才能够取得成功。", "Zhǐyǒu búduàn nǔlì cái nénggòu qǔdé chénggōng.", "Hanya dengan terus berusaha baru bisa meraih kesuksesan."),
+                        Word("w64_2", "成为", "chéngwéi", "Menjadi", "Transformasi", "毕业以后他成为了一名优秀医生。", "Bìyè yǐhòu tā chéngwéi le yìmíng yōuxiù yīshēng.", "Setelah lulus dia menjadi seorang dokter yang unggul."),
+                        Word("w64_3", "发送", "fāsòng", "Mengirim", "Komunikasi", "我已经把报告文件发送给老师了。", "Wǒ yǐjīng bǎ bàogào wénjiàn fāsòng gěi lǎoshī le.", "Saya sudah mengirim berkas laporan kepada guru."),
+                        Word("w64_4", "功夫", "gōngfu", "Kungfu / keterampilan", "Keahlian", "他非常喜爱中国功夫并且刻苦练习。", "Tā fēicháng xǐ'ài Zhōngguó gōngfu bìngqiě kèkǔ liànxí.", "Dia sangat menyukai kungfu Tiongkok dan giat berlatih.")
+                    ),
+                    exercises = bab64Stage1Part1Exercises,
+                    exercisesPart1 = bab64Stage1Part1Exercises,
+                    exercisesPart2 = bab64Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u64_l2",
+                    title = "Ekspansi Konteks & Kolokasi Bab 64",
+                    subtitle = "Kosakata 家乡, 理想, 梦, dan 梦想",
+                    grammarNote = "Akar asal & visi masa depan: 家乡 (jiāxiāng - kampung halaman), 理想 (lǐxiǎng - cita-cita/ideal), 梦 (mèng - mimpi), 梦想 (mèngxiǎng - impian: 实现梦想).",
+                    newWords = listOf(
+                        Word("w64_5", "家乡", "jiāxiāng", "Kampung halaman", "Tempat", "我家乡春天的风景美丽极了。", "Wǒ jiāxiāng chūntiān de fēngjǐng měilì jíle.", "Pemandangan musim semi di kampung halaman sangat indah."),
+                        Word("w64_6", "理想", "lǐxiǎng", "Cita-cita / ideal", "Visi", "每个年轻人都应该有自己的理想。", "Měige niánqīngrén dōu yīnggāi yǒu zìjǐ de lǐxiǎng.", "Setiap anak muda hendaknya memiliki cita-cita sendiri."),
+                        Word("w64_7", "梦", "mèng", "Mimpi", "Pengalaman", "昨晚我做了一个非常美好的梦。", "Zuówǎn wǒ zuò le yíge fēicháng měihǎo de mèng.", "Semalam saya bermimpi sebuah mimpi yang indah."),
+                        Word("w64_8", "梦想", "mèngxiǎng", "Impian / bermimpi", "Visi", "只要我们坚持下去就一定能实现梦想。", "Zhǐyào wǒmen jiānchí xiàqù jiù yídìng néng shíxiàn mèngxiǎng.", "Asalkan terus berjuang pasti bisa mewujudkan impian.")
+                    ),
+                    exercises = bab64Stage2Part1Exercises,
+                    exercisesPart1 = bab64Stage2Part1Exercises,
+                    exercisesPart2 = bab64Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u64_l3",
+                    title = "Aplikasi Kalimat & Wacana Bab 64",
+                    subtitle = "Kosakata 目标, 能够, 能力, dan 巧",
+                    grammarNote = "Target & kompetensi diri: 目标 (mùbiāo - target/sasaran), 能够 (nénggòu - mampu/dapat), 能力 (nénglì - kemampuan: 具备...能力), 巧 (qiǎo - kebetulan/terampil).",
+                    newWords = listOf(
+                        Word("w64_9", "目标", "mùbiāo", "Target / sasaran", "Rencana", "我们今年的目标是顺利通过四级考试。", "Wǒmen jīnnián de mùbiāo shì shùnlì tōngguò sìjí kǎoshì.", "Target kami tahun ini adalah lulus ujian HSK 4."),
+                        Word("w64_10", "能够", "nénggòu", "Mampu / dapat", "Modalitas", "我相信你能够独立完成这项任务。", "Wǒ xiāngxìn nǐ nénggòu dúlì wánchéng zhèxiàng rènwu.", "Saya percaya kamu mampu menyelesaikan tugas ini secara mandiri."),
+                        Word("w64_11", "能力", "nénglì", "Kemampuan / kapabilitas", "Keahlian", "她具备很强的解决问题的能力。", "Tā jùbèi hěnqiáng de jiějué wèntí de nénglì.", "Dia memiliki kemampuan pemecahan masalah yang sangat kuat."),
+                        Word("w64_12", "巧", "qiǎo", "Terampil / kebetulan", "Sifat", "真巧我们俩竟然在火车站遇见了。", "Zhēn qiǎo wǒmen liǎ jìngrán zài huǒchēzhàn yùjiàn le.", "Sungguh kebetulan kita berdua bertemu di stasiun kereta.")
+                    ),
+                    exercises = bab64Stage3Part1Exercises,
+                    exercisesPart1 = bab64Stage3Part1Exercises,
+                    exercisesPart2 = bab64Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u64_l4",
+                    title = "Pendalaman Nuansa & Struktur Bab 64",
+                    subtitle = "Kosakata 巧克力, 失败, 师傅, dan 硕士",
+                    grammarNote = "Ketangguhan & jenjang keahlian: 巧克力 (qiǎokèlì - cokelat), 失败 (shībài - gagal/kegagalan), 师傅 (shīfu - master/sapaan hormat pekerja terampil), 硕士 (shuòshì - gelar magister S2).",
+                    newWords = listOf(
+                        Word("w64_13", "巧克力", "qiǎokèlì", "Cokelat", "Makanan", "好友送给我一盒手工巧克力。", "Hǎoyǒu sòng gěi wǒ yìhé shǒugōng qiǎokèlì.", "Sahabat menghadiahkan saya sekotak cokelat buatan tangan."),
+                        Word("w64_14", "失败", "shībài", "Gagal / kegagalan", "Pengalaman", "不要害怕失败因为失败是成功之母。", "Búyào hàipà shībài yīnwèi shībài shì chénggōng zhīmǔ.", "Jangan takut gagal karena kegagalan adalah ibu kesuksesan."),
+                        Word("w64_15", "师傅", "shīfu", "Master / guru ahli", "Sapaan", "他跟着一位老师傅学习传统手艺。", "Tā gēnzhe yíwèi lǎo shīfu xuéxí chuántǒng shǒuyì.", "Dia belajar kerajinan tradisional bersama seorang master senior."),
+                        Word("w64_16", "硕士", "shuòshì", "Gelar magister (S2)", "Akademik", "姐姐今年顺利获得了教育硕士学位。", "Jiějie jīnnián shùnlì huòdé le jiàoyù shuòshì xuéwèi.", "Kakak perempuan meraih gelar magister pendidikan tahun ini.")
+                    ),
+                    exercises = bab64Stage4Part1Exercises,
+                    exercisesPart1 = bab64Stage4Part1Exercises,
+                    exercisesPart2 = bab64Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u64_l5",
+                    title = "Sintesis & Evaluasi Akhir Bab 64",
+                    subtitle = "Kosakata 听力, 无法, 养成, dan 做梦",
+                    grammarNote = "Pembentukan kebiasaan & keterampilan bahasa: 听力 (tīnglì - kemampuan menyimak), 无法 (wúfǎ - tidak mampu/tak dapat), 养成 (yǎngchéng - membentuk: 养成...习惯), 做梦 (zuòmèng - bermimpi).",
+                    newWords = listOf(
+                        Word("w64_17", "听力", "tīnglì", "Kemampuan menyimak", "Bahasa", "每天听中文录音可以快速提高听力。", "Měitiān tīng Zhōngwén lùyīn kěyǐ kuàisù tígāo tīnglì.", "Mendengarkan rekaman Mandarin tiap hari meningkatkan menyimak."),
+                        Word("w64_18", "无法", "wúfǎ", "Tidak mampu / tak dapat", "Modalitas", "因为下大雨飞机无法按时起飞。", "Yīnwèi xià dàyǔ fēijī wúfǎ ànshí qǐfēi.", "Karena hujan deras pesawat tidak dapat lepas landas tepat waktu."),
+                        Word("w64_19", "养成", "yǎngchéng", "Membentuk kebiasaan", "Pengembangan", "从小要养成早睡早起的好习惯。", "Cóngxiǎo yào yǎngchéng zǎoshuì zǎoqǐ de hǎo xíguàn.", "Sejak kecil harus membentuk kebiasaan tidur dan bangun pagi."),
+                        Word("w64_20", "做梦", "zuòmèng", "Bermimpi", "Pengalaman", "昨天晚上我做梦自己在海边度假。", "Zuótiān wǎnshang wǒ zuòmèng zìjǐ zài hǎibiān dùjià.", "Malam tadi saya bermimpi sedang berlibur di tepi pantai.")
+                    ),
+                    exercises = bab64Stage5Part1Exercises,
+                    exercisesPart1 = bab64Stage5Part1Exercises,
+                    exercisesPart2 = bab64Stage5Part2Exercises
+                )
+            )
         )
     )
 }
