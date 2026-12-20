@@ -2387,6 +2387,105 @@ val hsk4UnitsPart1: List<UnitCourse> by lazy {
                     exercisesPart2 = bab79Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 80: Energi, Mesin & Infrastruktur Modern (能源动力、机械工程与设施)
+        UnitCourse(
+            id = "unit_80",
+            unitNumber = 80,
+            title = "Energi & Infrastruktur Modern",
+            subtitle = "Pabrik pintar, energi bersih, pom bensin, jembatan, pencegahan polusi, dan perawatan mesin",
+            bannerTitle = "Energi & Infrastruktur Modern",
+            emoji = "⚡",
+            level = "Level 80 (HSK 4)",
+            story = stories.getOrElse(79) { stories.first() },
+            nodes = listOf(
+                PathNode("u80_n1", "Pabrik, Bawah & Di Atas", Color(0xFFFB8C00), NodeIconType.CAP, isCompleted = false, lessonId = "u80_l1"),
+                PathNode("u80_n2", "Akumulasi, BBM & SPBU", Color(0xFFFB8C00), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u80_l2"),
+                PathNode("u80_n3", "Udara, Tenaga & Dapatkah", Color(0xFFFB8C00), NodeIconType.CAP, isCompleted = false, lessonId = "u80_l3"),
+                PathNode("u80_n4", "Gas, Jembatan & Polusi", Color(0xFFFB8C00), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u80_l4"),
+                PathNode("u80_n5", "Bangun, Servis & Antarkota", Color(0xFFFB8C00), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u80_l5"),
+                PathNode("u80_n6", "Kuis Cerita Bab 80", Color(0xFFFB8C00), NodeIconType.BOOK, isCompleted = false, lessonId = "u80_l1"),
+                PathNode("u80_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u80_l1"),
+                PathNode("u80_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u80_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u80_l1",
+                    title = "Fondasi Kosakata Inti Bab 80",
+                    subtitle = "Kosakata 厂, 底下, 高于, dan 工厂",
+                    grammarNote = "Industri & standar efisiensi: 厂 (chǎng - pabrik/instalasi), 底下 (dǐxia - di bawah), 高于 (gāoyú - lebih tinggi dari), 工厂 (gōngchǎng - pabrik).",
+                    newWords = listOf(
+                        Word("w80_1", "厂", "chǎng", "Pabrik / instalasi", "Industri", "郊区这座发电厂提供清洁电力。", "Jiāoqū zhèzuò fādiànchǎng tígōng qīngjié diànlì.", "Pembangkit listrik di pinggir kota memasok listrik bersih."),
+                        Word("w80_2", "底下", "dǐxia", "Di bawah", "Lokasi", "这座大桥底下是河道和绿道。", "Zhèzuò dàqiáo dǐxia shì hédào hé lǜdào.", "Di bawah jembatan besar ini terdapat sungai dan jalur hijau."),
+                        Word("w80_3", "高于", "gāoyú", "Lebih tinggi dari", "Perbandingan", "这台新机器的效率远高于标准。", "Zhètái xīn jīqì de xiàolǜ yuǎn gāoyú biāozhǔn.", "Efisiensi mesin baru ini jauh melampaui standar."),
+                        Word("w80_4", "工厂", "gōngchǎng", "Pabrik", "Industri", "这座现代工厂使用太阳能运行。", "Zhèzuò xiàndài gōngchǎng shǐyòng tàiyángnéng yùnxíng.", "Pabrik modern ini beroperasi memakai tenaga surya.")
+                    ),
+                    exercises = bab80Stage1Part1Exercises,
+                    exercisesPart1 = bab80Stage1Part1Exercises,
+                    exercisesPart2 = bab80Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u80_l2",
+                    title = "Ekspansi Konteks & Kolokasi Bab 80",
+                    subtitle = "Kosakata 功课, 积累, 加油, dan 加油站",
+                    grammarNote = "Persiapan teknis & energi kendaraan: 功课 (gōngkè - tugas pelajaran), 积累 (jīlěi - mengakumulasi), 加油 (jiāyóu - isi BBM / semangat), 加油站 (jiāyóuzhàn - pom bensin).",
+                    newWords = listOf(
+                        Word("w80_5", "功课", "gōngkè", "Tugas pelajaran", "Belajar", "动工前工程师们做足了技术功课。", "Dònggōng qián gōngchéngshīmen zuòzú le jìshù gōngkè.", "Sebelum proyek dimulai teknisi menyiapkan riset matang."),
+                        Word("w80_6", "积累", "jīlěi", "Mengakumulasi", "Pengembangan", "多年积累的工程经验十分宝贵。", "Duōnián jīlěi de gōngchéng jīngyàn shífēn bǎoguì.", "Pengalaman rekayasa bertahun-tahun sangat berharga."),
+                        Word("w80_7", "加油", "jiāyóu", "Isi BBM / semangat", "Energi", "大家一起为团队加油按时完工。", "Dàjiā yìqǐ wèi tuánduì jiāyóu ànshí wángōng.", "Semua memberi semangat tim menuntaskan proyek tepat waktu."),
+                        Word("w80_8", "加油站", "jiāyóuzhàn", "Pom bensin / SPBU", "Fasilitas", "高速路口附近有加油站和充电设施。", "Gāosù lùkǒu fùjìn yǒu jiāyóuzhàn hé chōngdiàn shèshī.", "Dekat gerbang tol ada SPBU dan stasiun pengisian listrik.")
+                    ),
+                    exercises = bab80Stage2Part1Exercises,
+                    exercisesPart1 = bab80Stage2Part1Exercises,
+                    exercisesPart2 = bab80Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u80_l3",
+                    title = "Aplikasi Kalimat & Wacana Bab 80",
+                    subtitle = "Kosakata 叫作, 空气, 力气, dan 能否",
+                    grammarNote = "Definisi teknis & kelayakan proyek: 叫作 (jiàozuò - disebut/dinamakan), 空气 (kōngqì - udara), 力气 (lìqi - tenaga fisik), 能否 (néngfǒu - dapatkah/apakah bisa).",
+                    newWords = listOf(
+                        Word("w80_9", "叫作", "jiàozuò", "Disebut / dinamakan", "Definisi", "风能和太阳能叫作清洁能源。", "Fēngnéng hé tàiyángnéng jiàozuò qīngjié néngyuán.", "Energi angin dan surya disebut energi bersih."),
+                        Word("w80_10", "空气", "kōngqì", "Udara / atmosfer", "Lingkungan", "城市绿化改善后空气越来越清新。", "Chéngshì lǜhuà gǎishàn hòu kōngqì yuèláiyuè qīngxīn.", "Setelah penghijauan kota udara kian segar."),
+                        Word("w80_11", "力气", "lìqi", "Tenaga fisik", "Fisik", "自动起重机器为工人省下许多力气。", "Zìdòng qǐzhòng jīqì wèi gōngrén shěngxià xǔduō lìqi.", "Mesin angkat otomatis menghemat banyak tenaga pekerja."),
+                        Word("w80_12", "能否", "néngfǒu", "Apakah bisa / dapatkah", "Tanya", "请问这座新大桥能否按期通车？", "Qǐngwèn zhèzuò xīn dàqiáo néngfǒu ànqī tōngchē?", "Dapatkah jembatan baru ini dibuka sesuai jadwal?")
+                    ),
+                    exercises = bab80Stage3Part1Exercises,
+                    exercisesPart1 = bab80Stage3Part1Exercises,
+                    exercisesPart2 = bab80Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u80_l4",
+                    title = "Pendalaman Nuansa & Struktur Bab 80",
+                    subtitle = "Kosakata 气, 桥, 受不了, dan 污染",
+                    grammarNote = "Infrastruktur & perlindungan lingkungan: 气 (qì - udara/gas/napas), 桥 (qiáo - jembatan), 受不了 (shòubuliǎo - tak tahan), 污染 (wūrǎn - polusi/mencemari).",
+                    newWords = listOf(
+                        Word("w80_13", "气", "qì", "Udara / gas / napas", "Fisika", "自行车轮胎没气了去前面打气。", "Zìxíngchē lúntāi méi qì le qù qiánmiàn dǎqì.", "Ban sepeda kurang angin, mari pompa di depan."),
+                        Word("w80_14", "桥", "qiáo", "Jembatan", "Infrastruktur", "这座现代大桥牢固连接河岸两边。", "Zhèzuò xiàndài dàqiáo láogù liánjiē hé'àn liǎngbiān.", "Jembatan modern ini menghubungkan kedua sisi sungai."),
+                        Word("w80_15", "受不了", "shòubuliǎo", "Tak tahan", "Ekspresi", "外面噪音太大实在让人受不了。", "Wàimiàn zàoyīn tàidà shízài ràng rén shòubuliǎo.", "Kebisingan di luar terlalu keras hingga tak tertahankan."),
+                        Word("w80_16", "污染", "wūrǎn", "Polusi / mencemari", "Lingkungan", "新工厂安装环保设备防止污染。", "Xīn gōngchǎng ānzhuāng huánbǎo shèbèi fángzhǐ wūrǎn.", "Pabrik baru memasang alat hijau mencegah polusi.")
+                    ),
+                    exercises = bab80Stage4Part1Exercises,
+                    exercisesPart1 = bab80Stage4Part1Exercises,
+                    exercisesPart2 = bab80Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u80_l5",
+                    title = "Sintesis & Evaluasi Akhir Bab 80",
+                    subtitle = "Kosakata 修, 修理, 愉快, dan 之间",
+                    grammarNote = "Pembangunan, perawatan & sinergi: 修 (xiū - membangun/memperbaiki), 修理 (xiūlǐ - memperbaiki/servis), 愉快 (yúkuài - menyenangkan), 之间 (zhījiān - di antara).",
+                    newWords = listOf(
+                        Word("w80_17", "修", "xiū", "Membangun / memperbaiki", "Konstruksi", "政府为乡村修了宽阔的新公路。", "Zhèngfǔ wèi xiāngcūn xiū le kuānkuò de xīn gōnglù.", "Pemerintah membangun jalan raya baru bagi desa."),
+                        Word("w80_18", "修理", "xiūlǐ", "Memperbaiki / servis", "Teknis", "那台故障机器已经被师傅修理好了。", "Nàtái gùzhàng jīqì yǐjīng bèi shīfu xiūlǐ hǎo le.", "Mesin rusak itu sudah diperbaiki tuntas oleh teknisi."),
+                        Word("w80_19", "愉快", "yúkuài", "Gembira / menyenangkan", "Emosi", "两个团队之间的项目合作十分愉快。", "Liǎngge tuánduì zhījiān de xiàngmù hézuò shífēn yúkuài.", "Kerja sama proyek antara kedua tim sangat menyenangkan."),
+                        Word("w80_20", "之间", "zhījiān", "Di antara", "Relasi", "高铁让两座城市之间的距离变近了。", "Gāotiě ràng liǎngzuò chéngshì zhījiān de jùlí biànjìn le.", "Kereta cepat mendekatkan jarak antara dua kota.")
+                    ),
+                    exercises = bab80Stage5Part1Exercises,
+                    exercisesPart1 = bab80Stage5Part1Exercises,
+                    exercisesPart2 = bab80Stage5Part2Exercises
+                )
+            )
         )
     )
 }
