@@ -902,6 +902,105 @@ val hsk4UnitsPart1: List<UnitCourse> by lazy {
                     exercisesPart2 = bab64Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 65: Pengetahuan, Pengalaman & Kebijaksanaan (知识积累、实践经验与智慧)
+        UnitCourse(
+            id = "unit_65",
+            unitNumber = 65,
+            title = "Pengetahuan & Kebijaksanaan",
+            subtitle = "Wawasan hidup, logika berpikir, ingatan, pemahaman mendalam, pengalaman, dan inspirasi",
+            bannerTitle = "Pengetahuan & Kebijaksanaan",
+            emoji = "💡",
+            level = "Level 65 (HSK 4)",
+            story = stories.getOrElse(64) { stories.first() },
+            nodes = listOf(
+                PathNode("u65_n1", "Tebak, Rasa, Kira & Lucu", Color(0xFF5C6BC0), NodeIconType.CAP, isCompleted = false, lessonId = "u65_l1"),
+                PathNode("u65_n2", "Ragu, Kenang, Pengalaman", Color(0xFF5C6BC0), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u65_l2"),
+                PathNode("u65_n3", "Paham, Berkesan & Nilai", Color(0xFF5C6BC0), NodeIconType.CAP, isCompleted = false, lessonId = "u65_l3"),
+                PathNode("u65_n4", "Ingatkan, Gagasan & Ramah", Color(0xFF5C6BC0), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u65_l4"),
+                PathNode("u65_n5", "Sebab, Ilmu, Terpaksa & Ide", Color(0xFF5C6BC0), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u65_l5"),
+                PathNode("u65_n6", "Kuis Cerita Bab 65", Color(0xFF5C6BC0), NodeIconType.BOOK, isCompleted = false, lessonId = "u65_l1"),
+                PathNode("u65_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u65_l1"),
+                PathNode("u65_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u65_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u65_l1",
+                    title = "Fondasi Kosakata Inti Bab 65",
+                    subtitle = "Kosakata 猜, 感受, 估计, dan 好笑",
+                    grammarNote = "Persepsi & dugaan logis: 猜 (cāi - menebak), 感受 (gǎnshòu - merasakan/perasaan), 估计 (gūjì - memperkirakan), 好笑 (hǎoxiào - lucu/menggelikan).",
+                    newWords = listOf(
+                        Word("w65_1", "猜", "cāi", "Menebak", "Kognisi", "你猜一猜我给你买了什么礼物。", "Nǐ cāi yicāi wǒ gěi nǐ mǎi le shénme lǐwù.", "Coba tebak hadiah apa yang kubelikan untukmu."),
+                        Word("w65_2", "感受", "gǎnshòu", "Merasakan / perasaan", "Emosi", "在这座城市我感受到了大家的温暖。", "Zài zhèzuò chéngshì wǒ gǎnshòu dào le dàjiā de wēnnuǎn.", "Di kota ini saya merasakan kehangatan masyarakat setempat."),
+                        Word("w65_3", "估计", "gūjì", "Memperkirakan", "Logika", "我估计火车再过十分钟就到站了。", "Wǒ gūjì huǒchē zài guò shífēnzhōng jiù dàozhàn le.", "Saya perkirakan kereta tiba dalam sepuluh menit lagi."),
+                        Word("w65_4", "好笑", "hǎoxiào", "Lucu / menggelikan", "Ekspresi", "他讲的故事太好笑逗得大家大笑。", "Tā jiǎng de gùshi tài hǎoxiào dòude dàjiā dàxiào.", "Cerita yang dia kisahkan sangat lucu membuat semua tertawa.")
+                    ),
+                    exercises = bab65Stage1Part1Exercises,
+                    exercisesPart1 = bab65Stage1Part1Exercises,
+                    exercisesPart2 = bab65Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u65_l2",
+                    title = "Ekspansi Konteks & Kolokasi Bab 65",
+                    subtitle = "Kosakata 怀疑, 回忆, 经验, dan 考虑",
+                    grammarNote = "Refleksi & pertimbangan: 怀疑 (huáiyí - meragukan/curiga), 回忆 (huíyì - kenangan/mengenang), 经验 (jīngyàn - pengalaman), 考虑 (kǎolǜ - mempertimbangkan).",
+                    newWords = listOf(
+                        Word("w65_5", "怀疑", "huáiyí", "Meragukan / curiga", "Kognisi", "我从来没有怀疑过他的诚实和能力。", "Wǒ cónglái méiyǒu huáiyí guo tā de chéngshí hé nénglì.", "Saya tidak pernah meragukan ketulusan dan kemampuannya."),
+                        Word("w65_6", "回忆", "huíyì", "Kenangan / mengenang", "Memori", "这张老照片勾起了美好的童年回忆。", "Zhèzhāng lǎozhàopiàn gōuqǐ le měihǎo de tóngnián huíyì.", "Foto lama ini membangkitkan kenangan indah masa kecil."),
+                        Word("w65_7", "经验", "jīngyàn", "Pengalaman", "Wawasan", "这位老医生拥有非常丰富的经验。", "Zhèwèi lǎo yīshēng yōngyǒu fēicháng fēngfù de jīngyàn.", "Dokter senior ini memiliki pengalaman yang sangat kaya."),
+                        Word("w65_8", "考虑", "kǎolǜ", "Mempertimbangkan", "Logika", "这件重要的事情需要我们仔细考虑。", "Zhèjiàn zhòngyào de shìqing xūyào wǒmen zǐxì kǎolǜ.", "Masalah penting ini perlu kita pertimbangkan dengan saksama.")
+                    ),
+                    exercises = bab65Stage2Part1Exercises,
+                    exercisesPart1 = bab65Stage2Part1Exercises,
+                    exercisesPart2 = bab65Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u65_l3",
+                    title = "Aplikasi Kalimat & Wacana Bab 65",
+                    subtitle = "Kosakata 理解, 难忘, 判断, dan 深",
+                    grammarNote = "Pemahaman & penilaian mendalam: 理解 (lǐjiě - memahami), 难忘 (nánwàng - tak terlupakan), 判断 (pànduàn - menilai/menentukan), 深 (shēn - dalam/mendalam).",
+                    newWords = listOf(
+                        Word("w65_9", "理解", "lǐjiě", "Memahami", "Kognisi", "互相理解是保持深厚友谊的基础。", "Hùxiāng lǐjiě shì bǎochí shēnhòu yǒuyì de jīchǔ.", "Saling memahami adalah dasar penting persahabatan sejati."),
+                        Word("w65_10", "难忘", "nánwàng", "Tak terlupakan", "Memori", "这次旅行给我们留下了难忘的印象。", "Zhècì lǚxíng gěi wǒmen liúxià le nánwàng de yìnxiàng.", "Perjalanan kali ini memberi kami kesan tak terlupakan."),
+                        Word("w65_11", "判断", "pànduàn", "Menilai / menentukan", "Logika", "事实证明他当初的判断完全正确。", "Shìshí zhèngmíng tā dāngchū de pànduàn wánquán zhèngquè.", "Fakta membuktikan penilaian awalnya benar sekali."),
+                        Word("w65_12", "深", "shēn", "Dalam / mendalam", "Sifat", "这部经典作品给读者留下很深的印象。", "Zhèbù jīngdiǎn zuòpǐn gěi dúzhě liúxià hěn shēn de yìnxiàng.", "Karya klasik ini meninggalkan kesan yang sangat mendalam.")
+                    ),
+                    exercises = bab65Stage3Part1Exercises,
+                    exercisesPart1 = bab65Stage3Part1Exercises,
+                    exercisesPart2 = bab65Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u65_l4",
+                    title = "Pendalaman Nuansa & Struktur Bab 65",
+                    subtitle = "Kosakata 提醒, 想法, 醒, dan 友好",
+                    grammarNote = "Interaksi & kesadaran: 提醒 (tíxǐng - mengingatkan), 想法 (xiǎngfǎ - gagasan/pemikiran), 醒 (xǐng - bangun/sadar), 友好 (yǒuhǎo - ramah/bersahabat).",
+                    newWords = listOf(
+                        Word("w65_13", "提醒", "tíxǐng", "Mengingatkan", "Komunikasi", "谢谢你及时提醒我带上身份证。", "Xièxie nǐ jíshí tíxǐng wǒ dàishàng shēnfènzhèng.", "Terima kasih sudah mengingatkan saya membawa KTP."),
+                        Word("w65_14", "想法", "xiǎngfǎ", "Gagasan / pemikiran", "Kognisi", "你提出的这个新想法非常有创意。", "Nǐ tíchū de zhège xīn xiǎngfǎ fēicháng yǒu chuàngyì.", "Gagasan baru yang kamu ajukan sungguh kreatif."),
+                        Word("w65_15", "醒", "xǐng", "Bangun / sadar", "Aktivitas", "今天早上六点整我就自然醒了。", "Jīntiān zǎoshang liùdiǎn zhěng wǒ jiù zìrán xǐng le.", "Pagi ini jam enam tepat saya sudah bangun sendiri."),
+                        Word("w65_16", "友好", "yǒuhǎo", "Ramah / bersahabat", "Sikap", "隔壁的新邻居对人非常友好热情。", "Gébì de xīn línjū duì rén fēicháng yǒuhǎo rèqíng.", "Tetangga baru di sebelah sangat ramah dan hangat.")
+                    ),
+                    exercises = bab65Stage4Part1Exercises,
+                    exercisesPart1 = bab65Stage4Part1Exercises,
+                    exercisesPart2 = bab65Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u65_l5",
+                    title = "Sintesis & Evaluasi Akhir Bab 65",
+                    subtitle = "Kosakata 原因, 知识, 只好, dan 主意",
+                    grammarNote = "Sintesis kebijaksanaan: 原因 (yuányīn - sebab/alasan), 知识 (zhīshi - pengetahuan), 只好 (zhǐhǎo - terpaksa), 主意 (zhǔyi - ide/rencana).",
+                    newWords = listOf(
+                        Word("w65_17", "原因", "yuányīn", "Sebab / alasan", "Logika", "我们必须找出发生错误的主要原因。", "Wǒmen bìxū zhǎochū fāshēng cuòwù de zhǔyào yuányīn.", "Kita harus menemukan sebab utama terjadinya kesalahan."),
+                        Word("w65_18", "知识", "zhīshi", "Pengetahuan", "Wawasan", "多读好书可以不断丰富我们的知识。", "Duō dú hǎoshū kěyǐ búduàn fēngfù wǒmen de zhīshi.", "Banyak membaca buku bermutu memperkaya pengetahuan kita."),
+                        Word("w65_19", "只好", "zhǐhǎo", "Terpaksa", "Adverbia", "外面下大雨了我们只好待在家里。", "Wàimiàn xià dàyǔ le wǒmen zhǐhǎo dāi zài jiālǐ.", "Di luar hujan deras, kami terpaksa tinggal di rumah."),
+                        Word("w65_20", "主意", "zhǔyi", "Ide / rencana", "Kognisi", "你想出的好主意得到了大家赞成。", "Nǐ xiǎngchū de hǎo zhǔyi dédào le dàjiā zànchéng.", "Ide bagus yang kamu usulkan disetujui semua teman.")
+                    ),
+                    exercises = bab65Stage5Part1Exercises,
+                    exercisesPart1 = bab65Stage5Part1Exercises,
+                    exercisesPart2 = bab65Stage5Part2Exercises
+                )
+            )
         )
     )
 }
