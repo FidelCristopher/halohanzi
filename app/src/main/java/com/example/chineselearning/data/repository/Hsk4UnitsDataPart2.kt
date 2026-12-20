@@ -2186,6 +2186,105 @@ val hsk4UnitsPart2: List<UnitCourse> by lazy {
                     exercisesPart2 = bab102Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 103: Kausalitas, Syarat & Hubungan Logis (因果条件、转折递进与逻辑)
+        UnitCourse(
+            id = "unit_103",
+            unitNumber = 103,
+            title = "Kausalitas, Syarat & Hubungan Logis",
+            subtitle = "Konjungsi kompleks, kalimat majemuk bertingkat, hubungan sebab-akibat, konsesif, dan syarat logis",
+            bannerTitle = "Logika & Konjungsi",
+            emoji = "🔗",
+            level = "Level 103 (HSK 4)",
+            story = stories.getOrElse(102) { stories.first() },
+            nodes = listOf(
+                PathNode("u103_n1", "Aturan, Tambahan & Syarat", Color(0xFF7C3AED), NodeIconType.CAP, isCompleted = false, lessonId = "u103_l1"),
+                PathNode("u103_n2", "Bertingkat, Rujukan & Kontras", Color(0xFF7C3AED), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u103_l2"),
+                PathNode("u103_n3", "Konsekuensi & Konsesif", Color(0xFF7C3AED), NodeIconType.CAP, isCompleted = false, lessonId = "u103_l3"),
+                PathNode("u103_n4", "Nuansa Pertentangan", Color(0xFF7C3AED), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u103_l4"),
+                PathNode("u103_n5", "Pengandaian & Sebab-Akibat", Color(0xFF7C3AED), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u103_l5"),
+                PathNode("u103_n6", "Kuis Cerita Bab 103", Color(0xFF7C3AED), NodeIconType.BOOK, isCompleted = false, lessonId = "u103_l1"),
+                PathNode("u103_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u103_l1"),
+                PathNode("u103_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u103_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u103_l1",
+                    title = "Fondasi Kosakata Inti Bab 103",
+                    subtitle = "Kosakata 按, 并且, 不过, dan 不管",
+                    grammarNote = "Fondasi konjungsi logis & syarat universal: 按 (àn - menurut/sesuai), 并且 (bìngqiě - dan juga), 不过 (búguò - namun/hanya saja), 不管 (bùguǎn - bagaimanapun). Pola: 不管...都...",
+                    newWords = listOf(
+                        Word("w103_1", "按", "àn", "Menurut / sesuai", "Preposisi", "请按字母顺序整理档案，以免查找困难。", "Qǐng àn zìmǔ shùnxù zhěnglǐ dàngàn, yǐmiǎn cházhǎo kùnnan.", "Susun berkas sesuai urutan abjad agar tidak sulit dicari."),
+                        Word("w103_2", "并且", "bìngqiě", "Dan juga / serta", "Sambung", "这个建议逻辑严密，并且执行成本很低。", "Zhège jiànyì luójí yánmì, bìngqiě zhíxíng chéngběn hěn dī.", "Usulan ini logis ketat dan juga berbiaya rendah."),
+                        Word("w103_3", "不过", "búguò", "Namun / hanya saja", "Sambung", "这个想法很棒，不过我们还需核实细节。", "Zhège xiǎngfǎ hěn bàng, búguò wǒmen hái xū héshí xìjié.", "Ide ini bagus, hanya saja perlu memverifikasi rinciannya."),
+                        Word("w103_4", "不管", "bùguǎn", "Bagaimanapun / tak peduli", "Sambung", "不管外部条件怎么变，我们都要坚持原则。", "Bùguǎn wàibù tiáojiàn zěnme biàn, wǒmen dōu yào jiānchí yuánzé.", "Bagaimanapun kondisi berubah, kita tetap pegang prinsip.")
+                    ),
+                    exercises = bab103Stage1Part1Exercises,
+                    exercisesPart1 = bab103Stage1Part1Exercises,
+                    exercisesPart2 = bab103Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u103_l2",
+                    title = "Ekspansi Konteks & Kolokasi Bab 103",
+                    subtitle = "Kosakata 不光, 此外, 对于, dan 而",
+                    grammarNote = "Konjungsi bertingkat, rujukan & kontras: 不光 (bùguāng - tidak hanya), 此外 (cǐwài - selain itu), 对于 (duìyú - mengenai), 而 (ér - sedangkan/melainkan). Pola: 不光...而且...",
+                    newWords = listOf(
+                        Word("w103_5", "不光", "bùguāng", "Tidak hanya", "Sambung", "学语言不光要记单词，而且要多练习表达。", "Xué yǔyán bùguāng yào jì dāncí, érqiě yào duō liànxí biǎodá.", "Belajar bahasa tidak hanya hafal kata, juga latih ekspresi."),
+                        Word("w103_6", "此外", "cǐwài", "Selain itu", "Sambung", "此外，报告还附带了近五年的趋势图表。", "Cǐwài, bàogào hái fùdài le jìn wǔnián de qūshì túbiǎo.", "Selain itu laporan melampirkan grafik tren lima tahun terakhir."),
+                        Word("w103_7", "对于", "duìyú", "Mengenai / terhadap", "Preposisi", "对于这项改革提议，大家一致表示赞同。", "Duìyú zhè xiàng gǎigé tíyì, dàjiā yízhì biǎoshì zàntóng.", "Mengenai usulan reformasi ini semua sepakat mendukung."),
+                        Word("w103_8", "而", "ér", "Sedangkan / namun", "Sambung", "哥哥偏爱科学研究，而妹妹更喜欢文学创作。", "Gēge piānài kēxué yánjiū, ér mèimei gèng xǐhuan wénxué chuàngzuò.", "Kakak gemar riset sains, sedangkan adik suka karya sastra.")
+                    ),
+                    exercises = bab103Stage2Part1Exercises,
+                    exercisesPart1 = bab103Stage2Part1Exercises,
+                    exercisesPart2 = bab103Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u103_l3",
+                    title = "Aplikasi Kalimat & Wacana Bab 103",
+                    subtitle = "Kosakata 否则, 管, 即使, dan 既",
+                    grammarNote = "Konsekuensi, konsesif & paralel: 否则 (fǒuzé - jika tidak), 管 (guǎn - mengelola/mengurus), 即使 (jíshǐ - sekalipun), 既 (jì - baik ... maupun ...). Pola: 即使...也... dan 既...又...",
+                    newWords = listOf(
+                        Word("w103_9", "否则", "fǒuzé", "Jika tidak", "Sambung", "我们必须现在就出发，否则会赶上晚高峰。", "Wǒmen bìxū xiànzài jiù chūfā, fǒuzé huì gǎnshàng wǎngāofēng.", "Kita harus berangkat sekarang, jika tidak kena macet sore."),
+                        Word("w103_10", "管", "guǎn", "Mengelola / mengurus", "Kerja", "每个成员都要管好自己负责的模块。", "Měi ge chéngyuán dōu yào guǎn hǎo zìjǐ fùzé de mókuài.", "Setiap anggota wajib mengelola modul tanggung jawabnya."),
+                        Word("w103_11", "即使", "jíshǐ", "Meskipun / sekalipun", "Sambung", "即使今天下大雨，志愿活动也照常举行。", "Jíshǐ jīntiān xià dàyǔ, zhìyuàn huódòng yě zhàocháng jǔxíng.", "Sekalipun hari ini hujan deras, aksi relawan tetap berjalan."),
+                        Word("w103_12", "既", "jì", "Baik ... maupun ...", "Sambung", "这座建筑设计既美观大方，又非常实用。", "Zhèzuò jiànzhù shèjì jì měiguān dàfāng, yòu fēicháng shíyòng.", "Desain gedung ini baik indah elegan maupun sangat fungsional.")
+                    ),
+                    exercises = bab103Stage3Part1Exercises,
+                    exercisesPart1 = bab103Stage3Part1Exercises,
+                    exercisesPart2 = bab103Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u103_l4",
+                    title = "Pendalaman Nuansa & Struktur Bab 103",
+                    subtitle = "Kosakata 尽管, 另外, 却, dan 然而",
+                    grammarNote = "Nuansa pertentangan & tambahan formal: 尽管 (jǐnguǎn - walaupun/silakan), 另外 (lìngwài - selain itu), 却 (què - namun/padahal), 然而 (rán'ér - akan tetapi). Pola: 尽管...还是...",
+                    newWords = listOf(
+                        Word("w103_13", "尽管", "jǐnguǎn", "Meskipun / jangan ragu", "Sambung", "尽管筹备时间紧迫，大家还是圆满完成了任务。", "Jǐnguǎn chóubèi shíjiān jǐnpò, dàjiā háishì yuánmǎn wánchéng le rènwu.", "Meski waktu persiapan sempit, semua sukses menyelesaikan tugas."),
+                        Word("w103_14", "另外", "lìngwài", "Selain itu / yang lain", "Sambung", "另外，请在论文结尾补充完整的参考资料。", "Lìngwài, qǐng zài lùnwén jiéwěi bǔchōng wánzhěng de cānkǎo zīliào.", "Selain itu, lengkapi daftar referensi di akhir makalah."),
+                        Word("w103_15", "却", "què", "Namun / padahal", "Keterangan", "这道题看似简单，实际上却很考验逻辑。", "Zhè dào tí kànsì jiǎndān, shíjìshàng què hěn kǎoyàn luójí.", "Soal ini tampak mudah, padahal amat menguji logika."),
+                        Word("w103_16", "然而", "rán'ér", "Namun / akan tetapi", "Sambung", "原计划看似完美，然而实施中遇到了新问题。", "Yuán jìhuà kànsì wánměi, rán'ér shíshī zhōng yùdào le xīn wèntí.", "Rencana awal tampak sempurna, namun muncul kendala baru saat jalan.")
+                    ),
+                    exercises = bab103Stage4Part1Exercises,
+                    exercisesPart1 = bab103Stage4Part1Exercises,
+                    exercisesPart2 = bab103Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u103_l5",
+                    title = "Sintesis & Evaluasi Akhir Bab 103",
+                    subtitle = "Kosakata 要是, 由, 由于, dan 于是",
+                    grammarNote = "Sintesis pengandaian & kausalitas formal: 要是 (yàoshi - jika/seandainya), 由 (yóu - oleh/dari), 由于 (yóuyú - karena), 于是 (yúshì - maka). Pola: 由于...因此...",
+                    newWords = listOf(
+                        Word("w103_17", "要是", "yàoshi", "Jika / seandainya", "Sambung", "要是明天天气晴朗，我们就在校园草坪讨论。", "Yàoshi míngtiān tiānqì qínglǎng, wǒmen jiù zài xiàoyuán cǎopíng tǎolùn.", "Jika besok cerah, kita berdiskusi di taman kampus."),
+                        Word("w103_18", "由", "yóu", "Oleh / dari", "Preposisi", "今天上午的项目协调会由技术总监主持。", "Jīntiān shàngwǔ de xiàngmù xiétiáohuì yóu jìshù zǒngjiān zhǔchí.", "Rapat koordinasi pagi ini dipimpin oleh direktur teknis."),
+                        Word("w103_19", "由于", "yóuyú", "Karena / disebabkan oleh", "Preposisi", "由于前期准备充分，因此活动举办得非常成功。", "Yóuyú qiánqī zhǔnbèi chōngfèn, yīncǐ huódòng jǔbàn de fēicháng chénggōng.", "Karena persiapan matang, acara berlangsung sangat sukses."),
+                        Word("w103_20", "于是", "yúshì", "Maka / oleh karena itu", "Sambung", "他发现旧流程效率低，于是立刻设计了新方案。", "Tā fāxiàn jiù liúchéng xiàolǜ dī, yúshì lìkè shèjì le xīn fāngàn.", "Ia melihat alur lama lambat, maka segera merancang solusi baru.")
+                    ),
+                    exercises = bab103Stage5Part1Exercises,
+                    exercisesPart1 = bab103Stage5Part1Exercises,
+                    exercisesPart2 = bab103Stage5Part2Exercises
+                )
+            )
         )
     )
 }
