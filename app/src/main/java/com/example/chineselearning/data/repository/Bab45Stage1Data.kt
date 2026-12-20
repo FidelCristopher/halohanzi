@@ -108,7 +108,7 @@ val bab45Stage1Part1Exercises = listOf(
         correctAnswer = "rawat inap",
         audioToSpeak = "住院",
         pictureOptions = listOf(
-            PictureOption("u45_s1_p1_opt7_1", "rawat inap", "", R.drawable.ic_med_bed_rest, true),
+            PictureOption("u45_s1_p1_opt7_1", "rawat inap", "", R.drawable.art_med_bed_rest, true),
             PictureOption("u45_s1_p1_opt7_2", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u45_s1_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u45_s1_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)

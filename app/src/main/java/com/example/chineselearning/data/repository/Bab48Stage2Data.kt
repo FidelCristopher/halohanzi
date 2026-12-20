@@ -19,7 +19,7 @@ val bab48Stage2Part1Exercises = listOf(
         audioToSpeak = "可爱",
         pictureOptions = listOf(
             PictureOption("u48_s2_p1_opt1", "lucu", "", R.drawable.ic_pet_cat, true),
-            PictureOption("u48_s2_p1_opt2", "matahari", "", R.drawable.ic_sun_morning, false),
+            PictureOption("u48_s2_p1_opt2", "matahari", "", R.drawable.art_sun_morning, false),
             PictureOption("u48_s2_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u48_s2_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
@@ -169,7 +169,7 @@ val bab48Stage2Part2Exercises = listOf(
         correctAnswer = "matahari",
         audioToSpeak = "太阳",
         pictureOptions = listOf(
-            PictureOption("u48_s2_p2_opt1", "matahari", "", R.drawable.ic_sun_morning, true),
+            PictureOption("u48_s2_p2_opt1", "matahari", "", R.drawable.art_sun_morning, true),
             PictureOption("u48_s2_p2_opt2", "bulan", "", R.drawable.ic_moon_night, false),
             PictureOption("u48_s2_p2_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u48_s2_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
@@ -260,7 +260,7 @@ val bab48Stage2Part2Exercises = listOf(
         audioToSpeak = "月亮",
         pictureOptions = listOf(
             PictureOption("u48_s2_p2_opt7_1", "bulan", "", R.drawable.ic_moon_night, true),
-            PictureOption("u48_s2_p2_opt7_2", "matahari", "", R.drawable.ic_sun_morning, false),
+            PictureOption("u48_s2_p2_opt7_2", "matahari", "", R.drawable.art_sun_morning, false),
             PictureOption("u48_s2_p2_opt3", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u48_s2_p2_opt4", "anak", "", R.drawable.art_child_girl, false)
         )

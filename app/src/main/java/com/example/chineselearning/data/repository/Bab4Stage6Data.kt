@@ -171,7 +171,7 @@ val bab4Stage6Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u4_s6_p2_opt1", "besok", "", R.drawable.ic_cal_tomorrow, true),
             PictureOption("u4_s6_p2_opt2", "kemarin", "", R.drawable.ic_cal_yesterday, false),
-            PictureOption("u4_s6_p2_opt3", "hari ini", "", R.drawable.ic_cal_today, false),
+            PictureOption("u4_s6_p2_opt3", "hari ini", "", R.drawable.art_cal_today, false),
             PictureOption("u4_s6_p2_opt4", "minggu", "", R.drawable.ic_cal_week, false)
         )
     ),
@@ -260,7 +260,7 @@ val bab4Stage6Part2Exercises = listOf(
         audioToSpeak = "昨天",
         pictureOptions = listOf(
             PictureOption("u4_s6_p2_opt7_1", "kemarin", "", R.drawable.ic_cal_yesterday, true),
-            PictureOption("u4_s6_p2_opt7_2", "hari ini", "", R.drawable.ic_cal_today, false),
+            PictureOption("u4_s6_p2_opt7_2", "hari ini", "", R.drawable.art_cal_today, false),
             PictureOption("u4_s6_p2_opt7_3", "besok", "", R.drawable.ic_cal_tomorrow, false),
             PictureOption("u4_s6_p2_opt7_4", "minggu", "", R.drawable.ic_cal_week, false)
         )

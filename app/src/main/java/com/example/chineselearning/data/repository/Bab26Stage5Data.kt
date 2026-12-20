@@ -20,7 +20,7 @@ val bab26Stage5Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u26_s5_p1_opt1", "sakit kepala", "", R.drawable.ic_med_headache, true),
             PictureOption("u26_s5_p1_opt2", "obat", "", R.drawable.ic_med_pharmacy_drug, false),
-            PictureOption("u26_s5_p1_opt3", "ranjang", "", R.drawable.ic_med_bed_rest, false),
+            PictureOption("u26_s5_p1_opt3", "ranjang", "", R.drawable.art_med_bed_rest, false),
             PictureOption("u26_s5_p1_opt4", "sehat", "", R.drawable.art_med_healthy, false)
         )
     ),
@@ -109,7 +109,7 @@ val bab26Stage5Part1Exercises = listOf(
         audioToSpeak = "药",
         pictureOptions = listOf(
             PictureOption("u26_s5_p1_opt7_1", "obat", "", R.drawable.ic_med_pharmacy_drug, true),
-            PictureOption("u26_s5_p1_opt7_2", "ranjang", "", R.drawable.ic_med_bed_rest, false),
+            PictureOption("u26_s5_p1_opt7_2", "ranjang", "", R.drawable.art_med_bed_rest, false),
             PictureOption("u26_s5_p1_opt7_3", "sehat", "", R.drawable.art_med_healthy, false),
             PictureOption("u26_s5_p1_opt7_4", "tidur", "", R.drawable.ic_med_rest_sleep, false)
         )
@@ -169,7 +169,7 @@ val bab26Stage5Part2Exercises = listOf(
         correctAnswer = "ranjang",
         audioToSpeak = "床",
         pictureOptions = listOf(
-            PictureOption("u26_s5_p2_opt1", "ranjang", "", R.drawable.ic_med_bed_rest, true),
+            PictureOption("u26_s5_p2_opt1", "ranjang", "", R.drawable.art_med_bed_rest, true),
             PictureOption("u26_s5_p2_opt2", "obat", "", R.drawable.ic_med_pharmacy_drug, false),
             PictureOption("u26_s5_p2_opt3", "sehat", "", R.drawable.art_med_healthy, false),
             PictureOption("u26_s5_p2_opt4", "istirahat", "", R.drawable.ic_med_rest_sleep, false)
@@ -262,7 +262,7 @@ val bab26Stage5Part2Exercises = listOf(
             PictureOption("u26_s5_p2_opt7_1", "sehat", "", R.drawable.art_med_healthy, true),
             PictureOption("u26_s5_p2_opt7_2", "obat", "", R.drawable.ic_med_pharmacy_drug, false),
             PictureOption("u26_s5_p2_opt7_3", "pusing", "", R.drawable.ic_med_headache, false),
-            PictureOption("u26_s5_p2_opt7_4", "ranjang", "", R.drawable.ic_med_bed_rest, false)
+            PictureOption("u26_s5_p2_opt7_4", "ranjang", "", R.drawable.art_med_bed_rest, false)
         )
     ),
 

@@ -18,7 +18,7 @@ val bab25Stage5Part1Exercises = listOf(
         correctAnswer = "olahraga",
         audioToSpeak = "运动",
         pictureOptions = listOf(
-            PictureOption("u25_s5_p1_opt1", "olahraga", "", R.drawable.ic_sport_fitness, true),
+            PictureOption("u25_s5_p1_opt1", "olahraga", "", R.drawable.art_sport_fitness, true),
             PictureOption("u25_s5_p1_opt2", "lari", "", R.drawable.art_sport_running, false),
             PictureOption("u25_s5_p1_opt3", "sepak bola", "", R.drawable.art_sport_soccer, false),
             PictureOption("u25_s5_p1_opt4", "renang", "", R.drawable.art_sport_swim, false)

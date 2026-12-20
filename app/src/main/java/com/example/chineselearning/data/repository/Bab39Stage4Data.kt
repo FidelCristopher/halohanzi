@@ -18,7 +18,7 @@ val bab39Stage4Part1Exercises = listOf(
         correctAnswer = "memotret",
         audioToSpeak = "拍照",
         pictureOptions = listOf(
-            PictureOption("u39_s4_p1_opt1", "memotret", "", R.drawable.ic_digi_camera_photo, true),
+            PictureOption("u39_s4_p1_opt1", "memotret", "", R.drawable.art_digi_camera, true),
             PictureOption("u39_s4_p1_opt2", "turis", "", R.drawable.art_tour_travel, false),
             PictureOption("u39_s4_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u39_s4_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)

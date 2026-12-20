@@ -21,7 +21,7 @@ val bab26Stage1Part1Exercises = listOf(
             PictureOption("u26_s1_p1_opt1", "sakit", "", R.drawable.ic_med_headache, true),
             PictureOption("u26_s1_p1_opt2", "nyaman", "", R.drawable.art_med_healthy, false),
             PictureOption("u26_s1_p1_opt3", "obat", "", R.drawable.ic_med_pharmacy_drug, false),
-            PictureOption("u26_s1_p1_opt4", "ranjang", "", R.drawable.ic_med_bed_rest, false)
+            PictureOption("u26_s1_p1_opt4", "ranjang", "", R.drawable.art_med_bed_rest, false)
         )
     ),
 
@@ -261,7 +261,7 @@ val bab26Stage1Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u26_s1_p2_opt7_1", "kurang enak badan", "", R.drawable.ic_med_headache, true),
             PictureOption("u26_s1_p2_opt7_2", "sehat", "", R.drawable.art_med_healthy, false),
-            PictureOption("u26_s1_p2_opt7_3", "ranjang", "", R.drawable.ic_med_bed_rest, false),
+            PictureOption("u26_s1_p2_opt7_3", "ranjang", "", R.drawable.art_med_bed_rest, false),
             PictureOption("u26_s1_p2_opt7_4", "obat", "", R.drawable.ic_med_pharmacy_drug, false)
         )
     ),

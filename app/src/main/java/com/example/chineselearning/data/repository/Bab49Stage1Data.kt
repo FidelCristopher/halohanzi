@@ -19,7 +19,7 @@ val bab49Stage1Part1Exercises = listOf(
         audioToSpeak = "风",
         pictureOptions = listOf(
             PictureOption("u49_s1_p1_opt1", "angin", "", R.drawable.ic_weather_overcast_cloud, true),
-            PictureOption("u49_s1_p1_opt2", "matahari", "", R.drawable.ic_sun_morning, false),
+            PictureOption("u49_s1_p1_opt2", "matahari", "", R.drawable.art_sun_morning, false),
             PictureOption("u49_s1_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u49_s1_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )

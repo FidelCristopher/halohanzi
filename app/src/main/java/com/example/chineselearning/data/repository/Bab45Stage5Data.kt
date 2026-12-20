@@ -259,7 +259,7 @@ val bab45Stage5Part2Exercises = listOf(
         correctAnswer = "dampak",
         audioToSpeak = "影响",
         pictureOptions = listOf(
-            PictureOption("u45_s5_p2_opt7_1", "dampak", "", R.drawable.ic_med_bed_rest, true),
+            PictureOption("u45_s5_p2_opt7_1", "dampak", "", R.drawable.art_med_bed_rest, true),
             PictureOption("u45_s5_p2_opt7_2", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u45_s5_p2_opt3", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u45_s5_p2_opt4", "anak", "", R.drawable.art_child_girl, false)

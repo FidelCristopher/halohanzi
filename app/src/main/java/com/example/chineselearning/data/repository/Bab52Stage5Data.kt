@@ -170,7 +170,7 @@ val bab52Stage5Part2Exercises = listOf(
         audioToSpeak = "不行",
         pictureOptions = listOf(
             PictureOption("u52_s5_p2_opt1", "tidak boleh", "", R.drawable.art_weather_cold, true),
-            PictureOption("u52_s5_p2_opt2", "matahari", "", R.drawable.ic_sun_morning, false),
+            PictureOption("u52_s5_p2_opt2", "matahari", "", R.drawable.art_sun_morning, false),
             PictureOption("u52_s5_p2_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u52_s5_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )

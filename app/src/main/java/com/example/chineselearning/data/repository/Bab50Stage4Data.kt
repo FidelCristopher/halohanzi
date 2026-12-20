@@ -260,7 +260,7 @@ val bab50Stage4Part2Exercises = listOf(
         audioToSpeak = "刚",
         pictureOptions = listOf(
             PictureOption("u50_s4_p2_opt7_1", "baru saja", "", R.drawable.ic_time_moment, true),
-            PictureOption("u50_s2_p1_opt1", "hari ini", "", R.drawable.ic_cal_today, false),
+            PictureOption("u50_s2_p1_opt1", "hari ini", "", R.drawable.art_cal_today, false),
             PictureOption("u50_s4_p2_opt3", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u50_s4_p2_opt4", "anak", "", R.drawable.art_child_girl, false)
         )
