@@ -1793,6 +1793,105 @@ val hsk4UnitsPart1: List<UnitCourse> by lazy {
                     exercisesPart2 = bab73Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 74: Kualitas Produk, Merek & Produksi (产品质量、品牌口碑与生产)
+        UnitCourse(
+            id = "unit_74",
+            unitNumber = 74,
+            title = "Kualitas Produk & Merek",
+            subtitle = "Bahan baku, kontrol mutu, spesifikasi fisik, merek dagang, evaluasi cacat, dan jaminan kualitas",
+            bannerTitle = "Kualitas Produk & Merek",
+            emoji = "🏭",
+            level = "Level 74 (HSK 4)",
+            story = stories.getOrElse(73) { stories.first() },
+            nodes = listOf(
+                PathNode("u74_n1", "Jamin, Ransel & Bahan", Color(0xFF8D6E63), NodeIconType.CAP, isCompleted = false, lessonId = "u74_l1"),
+                PathNode("u74_n2", "Beragam, Angpao & Tebal", Color(0xFF8D6E63), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u74_l2"),
+                PathNode("u74_n3", "Ukur, Tanda & Merek", Color(0xFF8D6E63), NodeIconType.CAP, isCompleted = false, lessonId = "u74_l3"),
+                PathNode("u74_n4", "Sepatu, Soda & Ringan", Color(0xFF8D6E63), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u74_l4"),
+                PathNode("u74_n5", "Cacat, Runding & Mutu", Color(0xFF8D6E63), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u74_l5"),
+                PathNode("u74_n6", "Kuis Cerita Bab 74", Color(0xFF8D6E63), NodeIconType.BOOK, isCompleted = false, lessonId = "u74_l1"),
+                PathNode("u74_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u74_l1"),
+                PathNode("u74_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u74_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u74_l1",
+                    title = "Fondasi Kosakata Inti Bab 74",
+                    subtitle = "Kosakata 保证, 背包, 材料, dan 产生",
+                    grammarNote = "Bahan baku & jaminan produksi: 保证 (bǎozhèng - menjamin/jaminan), 背包 (bēibāo - tas ransel), 材料 (cáiliào - bahan/materi: 由...材料制成), 产生 (chǎnshēng - menghasilkan).",
+                    newWords = listOf(
+                        Word("w74_1", "保证", "bǎozhèng", "Menjamin / jaminan", "Mutu", "工厂严格检查每件产品以保证质量。", "Gōngchǎng yángé jiǎnchá měijiàn chǎnpǐn yǐ bǎozhèng zhìliàng.", "Pabrik memeriksa ketat setiap produk demi menjamin mutu."),
+                        Word("w74_2", "背包", "bēibāo", "Tas ransel", "Produk", "这款旅行背包不仅轻便而且非常结实。", "Zhèkuǎn lǚxíng bēibāo bùjǐn qīngbiàn érqiě fēicháng jiēshi.", "Tas ransel perjalanan ini ringan sekaligus sangat kokoh."),
+                        Word("w74_3", "材料", "cáiliào", "Bahan / materi", "Produksi", "这套家具全部由环保材料制成。", "Zhètào jiājù quánbù yóu huánbǎo cáiliào zhìchéng.", "Perabot ini seluruhnya dibuat dari bahan ramah lingkungan."),
+                        Word("w74_4", "产生", "chǎnshēng", "Menghasilkan / muncul", "Proses", "这次设计改进产生了积极的市场影响。", "Zhècì shèjì gǎijìn chǎnshēng le jījí de shìchǎng yǐngxiǎng.", "Peningkatan desain ini menghasilkan dampak pasar positif.")
+                    ),
+                    exercises = bab74Stage1Part1Exercises,
+                    exercisesPart1 = bab74Stage1Part1Exercises,
+                    exercisesPart2 = bab74Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u74_l2",
+                    title = "Ekspansi Konteks & Kolokasi Bab 74",
+                    subtitle = "Kosakata 各种, 红包, 厚, dan 假",
+                    grammarNote = "Ragam spesifikasi & keaslian barang: 各种 (gèzhǒng - bermacam-macam), 红包 (hóngbāo - amplop merah), 厚 (hòu - tebal), 假 (jiǎ - palsu/tiruan).",
+                    newWords = listOf(
+                        Word("w74_5", "各种", "gèzhǒng", "Bermacam-macam", "Kuantitas", "展会上展出了各种环保科技新产品。", "Zhǎnhuìshang zhǎnchū le gèzhǒng huánbǎo kējì xīn chǎnpǐn.", "Pameran menampilkan bermacam produk teknologi hijau."),
+                        Word("w74_6", "红包", "hóngbāo", "Amplop merah / angpao", "Budaya", "春节时长辈给孩子们发红包送祝福。", "Chūnjié shí zhǎngbèi gěi háizimen fā hóngbāo sòng zhùfú.", "Saat Imlek sesepuh memberi amplop merah dan doa restu."),
+                        Word("w74_7", "厚", "hòu", "Tebal", "Fisik", "这件冬天大衣的面料非常厚又保暖。", "Zhèjiàn dōngtiān dàyī de miànliào fēicháng hòu yòu bǎonuǎn.", "Kain mantel musim dingin ini sangat tebal dan hangat."),
+                        Word("w74_8", "假", "jiǎ", "Palsu / tiruan", "Mutu", "买名牌商品时要仔细辨别防止买假货。", "Mǎi míngpái shāngpǐn shí yào zǐxì biànbié fángzhǐ mǎi jiǎhuò.", "Membeli barang bermerek perlu teliti agar tak beli palsu.")
+                    ),
+                    exercises = bab74Stage2Part1Exercises,
+                    exercisesPart1 = bab74Stage2Part1Exercises,
+                    exercisesPart2 = bab74Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u74_l3",
+                    title = "Aplikasi Kalimat & Wacana Bab 74",
+                    subtitle = "Kosakata 量, 难受, 牌, dan 牌子",
+                    grammarNote = "Pengukuran & identitas merek: 量 (liáng - mengukur), 难受 (nánshòu - tidak nyaman), 牌 (pái - papan tanda/medali), 牌子 (páizi - merek/label).",
+                    newWords = listOf(
+                        Word("w74_9", "量", "liáng", "Mengukur", "Produksi", "买新柜子前请先量一下房间尺寸。", "Mǎi xīn guìzi qián qǐng xiān liáng yíxià fángjiān chǐcùn.", "Sebelum beli lemari baru harap ukur dimensi ruangan dulu."),
+                        Word("w74_10", "难受", "nánshòu", "Tidak nyaman / sakit", "Sensasi", "这双鞋子太紧穿起来脚很难受。", "Zhèshuāng xiézi tài jǐn chuān qǐlái jiǎo hěn nánshòu.", "Sepatu ini terlalu sempit sehingga kaki terasa tidak nyaman."),
+                        Word("w74_11", "牌", "pái", "Papan tanda / medali", "Benda", "公园入口处挂着清晰的路线指示牌。", "Gōngyuán rùkǒu chù guàzhe qīngxī de lùxiàn zhǐshìpái.", "Di pintu masuk taman terpasang papan petunjuk jalur jelas."),
+                        Word("w74_12", "牌子", "páizi", "Merek / label", "Merek", "这个国产运动鞋牌子质量好口碑高。", "Zhège guóchǎn yùndòngxié páizi zhìliàng hǎo kǒubēi gāo.", "Merek sepatu olahraga lokal ini mutunya bagus dan tepercaya.")
+                    ),
+                    exercises = bab74Stage3Part1Exercises,
+                    exercisesPart1 = bab74Stage3Part1Exercises,
+                    exercisesPart2 = bab74Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u74_l4",
+                    title = "Pendalaman Nuansa & Struktur Bab 74",
+                    subtitle = "Kosakata 皮鞋, 汽水, 轻, dan 轻松",
+                    grammarNote = "Kenyamanan & bobot produk: 皮鞋 (píxié - sepatu kulit), 汽水 (qìshuǐ - minuman soda), 轻 (qīng - ringan), 轻松 (qīngsōng - santai/ringan).",
+                    newWords = listOf(
+                        Word("w74_13", "皮鞋", "píxié", "Sepatu kulit", "Produk", "这双黑色皮鞋做工精致穿着很舒服。", "Zhèshuāng hēisè píxié zuògōng jīngzhì chuānzhe hěn shūfu.", "Sepatu kulit hitam ini jahitannya rapi dan nyaman dipakai."),
+                        Word("w74_14", "汽水", "qìshuǐ", "Minuman soda", "Minuman", "夏天喝一杯冰镇柠檬汽水十分清爽。", "Xiàtiān hē yìbēi bīngzhèn níngméng qìshuǐ shífēn qīngshuǎng.", "Musim panas minum segelas soda lemon dingin sangat segar."),
+                        Word("w74_15", "轻", "qīng", "Ringan / lembut", "Fisik", "这款新款笔记本电脑非常轻方便携带。", "Zhèkuǎn xīnkuǎn bǐjìběn diànnǎo fēicháng qīng fāngbiàn xiédài.", "Laptop model baru ini sangat ringan dan mudah dibawa."),
+                        Word("w74_16", "轻松", "qīngsōng", "Santai / ringan", "Perasaan", "考完所有期末考试后她感到非常轻松。", "Kǎowán suǒyǒu qīmò kǎoshì hòu tā gǎndào fēicháng qīngsōng.", "Usai seluruh ujian akhir dia merasa sangat lega dan santai.")
+                    ),
+                    exercises = bab74Stage4Part1Exercises,
+                    exercisesPart1 = bab74Stage4Part1Exercises,
+                    exercisesPart2 = bab74Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u74_l5",
+                    title = "Sintesis & Evaluasi Akhir Bab 74",
+                    subtitle = "Kosakata 缺点, 商量, 塑料, dan 质量",
+                    grammarNote = "Kontrol mutu & keberlanjutan: 缺点 (quēdiǎn - kekurangan/cacat), 商量 (shāngliang - berdiskusi), 塑料 (sùliào - plastik), 质量 (zhìliàng - kualitas/mutu).",
+                    newWords = listOf(
+                        Word("w74_17", "缺点", "quēdiǎn", "Kekurangan / cacat", "Evaluasi", "我们要及时发现产品的缺点并改进。", "Wǒmen yào jíshí fāxiàn chǎnpǐn de quēdiǎn bìng gǎijìn.", "Kita harus cepat menemukan kekurangan produk lalu perbaiki."),
+                        Word("w74_18", "商量", "shāngliang", "Berdiskusi / berunding", "Kolaborasi", "设计团队正在一起商量质量提升方案。", "Shèjì tuánduì zhèngzài yìqǐ shāngliang zhìliàng tíshēng fāng'àn.", "Tim desain sedang berunding menyusun rencana peningkatan mutu."),
+                        Word("w74_19", "塑料", "sùliào", "Plastik", "Material", "为了保护环境我们应该少用塑料袋。", "Wèile bǎohù huánjìng wǒmen yīnggāi shǎo yòng sùliàodài.", "Demi menjaga lingkungan kita harus kurangi kantong plastik."),
+                        Word("w74_20", "质量", "zhìliàng", "Kualitas / mutu", "Mutu", "过硬的产品质量是品牌口碑的基础。", "Guòyìng de chǎnpǐn zhìliàng shì pǐnpái kǒubēi de jīchǔ.", "Kualitas produk unggul adalah dasar reputasi merek.")
+                    ),
+                    exercises = bab74Stage5Part1Exercises,
+                    exercisesPart1 = bab74Stage5Part1Exercises,
+                    exercisesPart2 = bab74Stage5Part2Exercises
+                )
+            )
         )
     )
 }
