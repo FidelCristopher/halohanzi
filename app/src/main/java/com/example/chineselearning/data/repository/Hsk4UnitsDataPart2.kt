@@ -1889,6 +1889,105 @@ val hsk4UnitsPart2: List<UnitCourse> by lazy {
                     exercisesPart2 = bab99Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 100: Perbandingan, Penilaian & Standar Mutu (比较衡量、评价标准与优劣)
+        UnitCourse(
+            id = "unit_100",
+            unitNumber = 100,
+            title = "Perbandingan, Penilaian & Standar Mutu",
+            subtitle = "Evaluasi objektif, kelebihan dan kekurangan, kriteria penilaian, kemiripan, serta perbedaan",
+            bannerTitle = "Evaluasi & Mutu",
+            emoji = "📊",
+            level = "Level 100 (HSK 4)",
+            story = stories.getOrElse(99) { stories.first() },
+            nodes = listOf(
+                PathNode("u100_n1", "Kriteria & Evaluasi Mutu", Color(0xFF7C3AED), NodeIconType.CAP, isCompleted = false, lessonId = "u100_l1"),
+                PathNode("u100_n2", "Perbandingan & Prioritas", Color(0xFF7C3AED), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u100_l2"),
+                PathNode("u100_n3", "Ciri Khas & Perbedaan", Color(0xFF7C3AED), NodeIconType.CAP, isCompleted = false, lessonId = "u100_l3"),
+                PathNode("u100_n4", "Keunggulan & Prestasi", Color(0xFF7C3AED), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u100_l4"),
+                PathNode("u100_n5", "Nilai, Bobot & Akurasi", Color(0xFF7C3AED), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u100_l5"),
+                PathNode("u100_n6", "Kuis Cerita Bab 100", Color(0xFF7C3AED), NodeIconType.BOOK, isCompleted = false, lessonId = "u100_l1"),
+                PathNode("u100_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u100_l1"),
+                PathNode("u100_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u100_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u100_l1",
+                    title = "Fondasi Kosakata Inti Bab 100",
+                    subtitle = "Kosakata 等, 等到, 好好, dan 将",
+                    grammarNote = "Fondasi evaluasi objektif & standar mutu: 等 (děng - dan lain-lain/kelas), 等到 (děngdào - sampai saat), 好好 (hǎohǎo - dengan saksama), 将 (jiāng - akan). Gunakan 综合考虑 untuk evaluasi menyeluruh.",
+                    newWords = listOf(
+                        Word("w100_1", "等", "děng", "Dan lain-lain / peringkat", "Partikel", "评价产品要综合考虑质量、价格等因素。", "Píngjià chǎnpǐn yào zōnghé kǎolǜ zhìliàng, jiàgé děng yīnsù.", "Menilai produk mempertimbangkan mutu, harga, dan faktor lainnya."),
+                        Word("w100_2", "等到", "děngdào", "Sampai saatnya", "Preposisi", "等到全部检测结果出来后，再做客观评价。", "Děngdào quánbù jiǎncè jiéguǒ chūlái hòu, zài zuò kèguān píngjià.", "Tunggu hingga semua hasil uji keluar, baru buat evaluasi objektif."),
+                        Word("w100_3", "好好", "hǎohǎo", "Dengan saksama", "Keterangan", "购买重要设备前，要好好比较各项性能。", "Gòumǎi zhòngyào shèbèi qián, yào hǎohǎo bǐjiào gèxiàng xìngnéng.", "Sebelum membeli alat penting, bandingkan kinerjanya dengan saksama."),
+                        Word("w100_4", "将", "jiāng", "Akan / dengan", "Keterangan", "评委将依据统一标准对作品进行评分。", "Píngwěi jiāng yījù tǒngyī biāozhǔn duì zuòpǐn jìnxíng píngfēn.", "Juri akan menilai karya berdasarkan standar yang seragam.")
+                    ),
+                    exercises = bab100Stage1Part1Exercises,
+                    exercisesPart1 = bab100Stage1Part1Exercises,
+                    exercisesPart2 = bab100Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u100_l2",
+                    title = "Ekspansi Konteks & Kolokasi Bab 100",
+                    subtitle = "Kosakata 棵, 另, 普通, dan 其次",
+                    grammarNote = "Perbandingan komprehensif & urutan kriteria: 棵 (kē - satuan pohon), 另 (lìng - yang lain), 普通 (pǔtōng - biasa), 其次 (qícì - kedua/berikutnya). Pola: 与...相比 dan 比起...来.",
+                    newWords = listOf(
+                        Word("w100_5", "棵", "kē", "Satuan pohon / tanaman", "Satuan", "与那棵小树相比，这棵古树更加茂盛。", "Yǔ nà kē xiǎoshù xiāngbǐ, zhè kē gǔshù gèngjiā màoshèng.", "Dibanding pohon muda itu, pohon tua ini jauh lebih rimbun."),
+                        Word("w100_6", "另", "lìng", "Yang lain / terpisah", "Ganti", "从另一个角度看，这个设计优势很明显。", "Cóng lìng yí ge jiǎodù kàn, zhège shèjì yōushì hěn míngxiǎn.", "Dari sudut pandang lain, keunggulan desain ini sangat nyata."),
+                        Word("w100_7", "普通", "pǔtōng", "Biasa / umum", "Sifat", "比起普通材料来，这种新材料更轻更耐用。", "Bǐqǐ pǔtōng cáiliào lái, zhèzhǒng xīn cáiliào gèng qīng gèng nàiyòng.", "Dibanding bahan biasa, bahan baru ini lebih ringan dan awet."),
+                        Word("w100_8", "其次", "qícì", "Kedua / berikutnya", "Ganti", "选产品首先看安全，其次才考虑价格外观。", "Xuǎn chǎnpǐn shǒuxiān kàn ānquán, qícì cái kǎolǜ jiàgé wàiguān.", "Memilih produk pertama lihat keamanan, kedua harga dan tampilan.")
+                    ),
+                    exercises = bab100Stage2Part1Exercises,
+                    exercisesPart1 = bab100Stage2Part1Exercises,
+                    exercisesPart2 = bab100Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u100_l3",
+                    title = "Aplikasi Kalimat & Wacana Bab 100",
+                    subtitle = "Kosakata 区别, 缺, 特点, dan 同样",
+                    grammarNote = "Membedakan ciri khas & kelemahan: 区别 (qūbié - perbedaan), 缺 (quē - kekurangan), 特点 (tèdiǎn - ciri khas), 同样 (tóngyàng - sama/serupa). Gunakan kata sifat presisi 突出 dan 明显.",
+                    newWords = listOf(
+                        Word("w100_9", "区别", "qūbié", "Perbedaan / membedakan", "Benda", "这两款手机外观相似，但续航区别很明显。", "Zhè liǎngkuǎn shǒujī wàiguān xiāngsì, dàn xùháng qūbié hěn míngxiǎn.", "Dua ponsel ini mirip tampilannya, tetapi beda jauh daya baterainya."),
+                        Word("w100_10", "缺", "quē", "Kekurangan", "Kerja", "这个方案创意突出，就是缺关键数据支撑。", "Zhège fāngàn chuàngyì tūchū, jiùshì quē guānjiàn shùjù zhīchēng.", "Rencana ini idenya menonjol, hanya kurang data pendukung kunci."),
+                        Word("w100_11", "特点", "tèdiǎn", "Ciri khas / karakteristik", "Benda", "这款机器最突出的特点是节能又易用。", "Zhèkuǎn jīqì zuì tūchū de tèdiǎn shì jiénéng yòu yìyòng.", "Ciri khas paling menonjol mesin ini adalah hemat daya dan mudah dipakai."),
+                        Word("w100_12", "同样", "tóngyàng", "Sama / serupa", "Sifat", "评价餐厅时，味道重要，环境卫生同样重要。", "Píngjià cāntīng shí, wèidào zhòngyào, huánjìng wèishēng tóngyàng zhòngyào.", "Menilai restoran, rasa penting, kebersihan juga sama pentingnya.")
+                    ),
+                    exercises = bab100Stage3Part1Exercises,
+                    exercisesPart1 = bab100Stage3Part1Exercises,
+                    exercisesPart2 = bab100Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u100_l4",
+                    title = "Pendalaman Nuansa & Struktur Bab 100",
+                    subtitle = "Kosakata 相比, 相同, 优点, dan 优秀",
+                    grammarNote = "Evaluasi seimbang & penanda kontras: 相比 (xiāngbǐ - dibandingkan dengan), 相同 (xiāngtóng - identik/sama), 优点 (yōudiǎn - kelebihan), 优秀 (yōuxiù - unggul). Pola: 相比之下 dan 既有优点，也有不足.",
+                    newWords = listOf(
+                        Word("w100_13", "相比", "xiāngbǐ", "Dibandingkan dengan", "Kerja", "与旧版软件相比，新版运行速度提升显着。", "Yǔ jiùbǎn ruǎnjiàn xiāngbǐ, xīnbǎn yùnxíng sùdù tíshēng xiǎnzhù.", "Dibanding versi lama, kecepatan versi baru meningkat signifikan."),
+                        Word("w100_14", "相同", "xiāngtóng", "Sama / identik", "Sifat", "虽然原料相同，但精细工艺决定了最终品质。", "Suīrán yuánliào xiāngtóng, dàn jīngxì gōngyì juédìng le zuìzhōng pǐnzhì.", "Meski bahan baku sama, teknik halus menentukan kualitas akhir."),
+                        Word("w100_15", "优点", "yōudiǎn", "Kelebihan / keunggulan", "Benda", "任何系统都既有优点，也有不足，要客观看待。", "Rènhé xìtǒng dōu jìyǒu yōudiǎn, yě yǒu bùzú, yào kèguānkàndài.", "Setiap sistem punya kelebihan dan kekurangan, nilai secara objektif."),
+                        Word("w100_16", "优秀", "yōuxiù", "Unggul / luar biasa", "Sifat", "优秀的产品不仅外观精美，而且体验极佳。", "Yōuxiù de chǎnpǐn bùjǐn wàiguān jīngměi, érqiě tǐyàn jíjiā.", "Produk unggul tidak hanya indah tampilannya, juga nyaman dipakai.")
+                    ),
+                    exercises = bab100Stage4Part1Exercises,
+                    exercisesPart1 = bab100Stage4Part1Exercises,
+                    exercisesPart2 = bab100Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u100_l5",
+                    title = "Sintesis & Evaluasi Akhir Bab 100",
+                    subtitle = "Kosakata 之前, 值, 重, dan 准",
+                    grammarNote = "Sintesis nilai guna, bobot & presisi: 之前 (zhīqián - sebelumnya), 值 (zhí - bernilai/sepadan), 重 (zhòng - berat/bobot), 准 (zhǔn - akurat/tepat).",
+                    newWords = listOf(
+                        Word("w100_17", "之前", "zhīqián", "Sebelumnya", "Benda", "产品上市之前，必须通过全部质量检测。", "Chǎnpǐn shàngshì zhīqián, bìxū tōngguò quánbù zhìliàng jiǎncè.", "Sebelum produk dipasarkan, wajib lolos seluruh pengujian mutu."),
+                        Word("w100_18", "值", "zhí", "Bernilai / sepadan", "Sifat", "这款相机画质出色，花这个价钱非常值。", "Zhèkuǎn xiàngjī huàzhì chūsè, huā zhège jiàqian fēicháng zhí.", "Kamera ini kualitas gambarnya mantap, harganya sangat sepadan."),
+                        Word("w100_19", "重", "zhòng", "Berat / bobot", "Sifat", "在综合评分表中，创新能力所占比重最重。", "Zài zōnghé píngfēn biǎo zhōng, chuàngxīn nénglì suǒ zhàn bǐzhòng zuì zhòng.", "Dalam tabel penilaian, inovasi memiliki bobot paling berat."),
+                        Word("w100_20", "准", "zhǔn", "Akurat / tepat", "Sifat", "这台精密仪器测量出来的数据非常准。", "Zhè tái jīngmì yíqì cèliáng chūlái de shùjù fēicháng zhǔn.", "Data yang diukur instrumen presisi ini sangat akurat.")
+                    ),
+                    exercises = bab100Stage5Part1Exercises,
+                    exercisesPart1 = bab100Stage5Part1Exercises,
+                    exercisesPart2 = bab100Stage5Part2Exercises
+                )
+            )
         )
     )
 }
