@@ -899,6 +899,105 @@ val hsk4UnitsPart2: List<UnitCourse> by lazy {
                     exercisesPart2 = bab89Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 90: Mode, Penampilan & Kebiasaan Harian (衣着打扮、外貌形象与作息)
+        UnitCourse(
+            id = "unit_90",
+            unitNumber = 90,
+            title = "Mode, Penampilan & Kebiasaan Harian",
+            subtitle = "Busana, gaya penampilan, perawatan diri, rutinitas harian, dan keseimbangan hidup",
+            bannerTitle = "Mode & Rutinitas",
+            emoji = "🧥",
+            level = "Level 90 (HSK 4)",
+            story = stories.getOrElse(89) { stories.first() },
+            nodes = listOf(
+                PathNode("u90_n1", "Busana, Aksesori & Rambut", Color(0xFF7C3AED), NodeIconType.CAP, isCompleted = false, lessonId = "u90_l1"),
+                PathNode("u90_n2", "Sweter, Topi & Estetika", Color(0xFF7C3AED), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u90_l2"),
+                PathNode("u90_n3", "Keindahan & Rutinitas", Color(0xFF7C3AED), NodeIconType.CAP, isCompleted = false, lessonId = "u90_l3"),
+                PathNode("u90_n4", "Kecocokan & Adaptasi", Color(0xFF7C3AED), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u90_l4"),
+                PathNode("u90_n5", "Jaket, Kacamata & Citra", Color(0xFF7C3AED), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u90_l5"),
+                PathNode("u90_n6", "Kuis Cerita Bab 90", Color(0xFF7C3AED), NodeIconType.BOOK, isCompleted = false, lessonId = "u90_l1"),
+                PathNode("u90_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u90_l1"),
+                PathNode("u90_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u90_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u90_l1",
+                    title = "Fondasi Kosakata Inti Bab 90",
+                    subtitle = "Kosakata 餐厅, 戴, 符合, dan 理发",
+                    grammarNote = "Perbedaan 穿 (pakaian) vs 戴 (aksesori) & perawatan diri: 餐厅 (cāntīng - restoran), 戴 (dài - memakai aksesori), 符合 (fúhé - sesuai), 理发 (lǐfà - potong rambut). Gunakan 显得 + kata sifat untuk kesan penampilan.",
+                    newWords = listOf(
+                        Word("w90_1", "餐厅", "cāntīng", "Restoran / ruang makan", "Benda", "去正式餐厅用餐最好穿得整齐一些。", "Qù zhèngshì cāntīng yòngcān zuìhǎo chuān de zhěngqí yìxiē.", "Pergi makan di restoran resmi sebaiknya berpakaian rapi."),
+                        Word("w90_2", "戴", "dài", "Memakai aksesori", "Kerja", "他喜欢戴手表和眼镜，显得很精神。", "Tā xǐhuan dài shǒubiǎo hé yǎnjìng, xiǎnde hěn jīngshén.", "Dia suka memakai jam tangan dan kacamata agar tampak segar."),
+                        Word("w90_3", "符合", "fúhé", "Sesuai / cocok", "Kerja", "这种简约风格非常符合年轻人的审美。", "Zhèzhǒng jiǎnyuē fēnggé fēicháng fúhé niánqīngrén de shěnměi.", "Gaya sederhana ini sangat sesuai selera anak muda."),
+                        Word("w90_4", "理发", "lǐfà", "Potong rambut", "Kerja", "我的头发长了，这个周末想去理发。", "Wǒ de tóufa cháng le, zhège zhōumò xiǎng qù lǐfà.", "Rambut saya sudah panjang, akhir pekan ini ingin potong rambut.")
+                    ),
+                    exercises = bab90Stage1Part1Exercises,
+                    exercisesPart1 = bab90Stage1Part1Exercises,
+                    exercisesPart2 = bab90Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u90_l2",
+                    title = "Ekspansi Konteks & Kolokasi Bab 90",
+                    subtitle = "Kosakata 亮, 毛衣, 帽子, dan 美",
+                    grammarNote = "Padu padan warna & ukuran busana: 亮 (liàng - cerah/terang), 毛衣 (máoyī - sweter wol), 帽子 (màozi - topi), 美 (měi - cantik/indah). Gunakan 大小正好 dan 颜色很搭配.",
+                    newWords = listOf(
+                        Word("w90_5", "亮", "liàng", "Cerah / terang", "Sifat", "这件衣服颜色很亮，搭配白裤子很好看。", "Zhè jiàn yīfu yánsè hěn liàng, dāpèi bái kùzi hěn hǎokàn.", "Warna baju ini cerah sekali dan serasi dengan celana putih."),
+                        Word("w90_6", "毛衣", "máoyī", "Sweter wol", "Benda", "妈妈织的这件毛衣大小正好，很暖和。", "Māma zhī de zhè jiàn máoyī dàxiǎo zhènghǎo, hěn nuǎnhuo.", "Sweter rajutan ibu ini ukurannya pas dan hangat."),
+                        Word("w90_7", "帽子", "màozi", "Topi", "Benda", "这顶白帽子和你的蓝外套很搭配。", "Zhè dǐng bái màozi hé nǐ de lán wàitào hěn dāpèi.", "Topi putih ini sangat serasi dengan jaket birumu."),
+                        Word("w90_8", "美", "měi", "Cantik / indah", "Sifat", "姐姐今天穿这条花裙子显得真美。", "Jiějie jīntiān chuān zhè tiáo huā qúnzi xiǎnde zhēn měi.", "Kakak mengenakan gaun bunga ini tampak sungguh cantik.")
+                    ),
+                    exercises = bab90Stage2Part1Exercises,
+                    exercisesPart1 = bab90Stage2Part1Exercises,
+                    exercisesPart2 = bab90Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u90_l3",
+                    title = "Aplikasi Kalimat & Wacana Bab 90",
+                    subtitle = "Kosakata 美好, 美丽, 缺少, dan 日常",
+                    grammarNote = "Rutinitas harian & keseimbangan hidup: 美好 (měihǎo - indah), 美丽 (měilì - cantik/jelita), 缺少 (quēshǎo - kekurangan), 日常 (rìcháng - sehari-hari). Terapkan pola 早睡早起, 规律作息, 劳逸结合.",
+                    newWords = listOf(
+                        Word("w90_9", "美好", "měihǎo", "Indah / luar biasa", "Sifat", "早睡早起的习惯让每天的生活都很美好。", "Zǎoshuìzǎoqǐ de xíguàn ràng měitiān de shēnghuó dōu hěn měihǎo.", "Kebiasaan tidur dan bangun pagi membuat setiap hari indah."),
+                        Word("w90_10", "美丽", "měilì", "Cantik / jelita", "Sifat", "自信真诚的微笑让人显得格外美丽。", "Zìxìn zhēnchéng de wēixiào ràng rén xiǎnde géwài měilì.", "Senyum tulus percaya diri membuat orang tampak sangat cantik."),
+                        Word("w90_11", "缺少", "quēshǎo", "Kekurangan", "Kerja", "长期缺少睡眠会影响健康和气色。", "Chángqī quēshǎo shuìmián huì yǐngxiǎng jiànkāng hé qìsè.", "Kurang tidur berkepanjangan memengaruhi kesehatan dan rona wajah."),
+                        Word("w90_12", "日常", "rìcháng", "Sehari-hari", "Sifat", "日常生活中要保持规律作息和劳逸结合。", "Rìcháng shēnghuó zhōng yào bǎochí guīlǜ zuòxī hé láoyìjiéhé.", "Dalam keseharian harus menjaga jadwal teratur dan seimbang.")
+                    ),
+                    exercises = bab90Stage3Part1Exercises,
+                    exercisesPart1 = bab90Stage3Part1Exercises,
+                    exercisesPart2 = bab90Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u90_l4",
+                    title = "Pendalaman Nuansa & Struktur Bab 90",
+                    subtitle = "Kosakata 适合, 适应, 帅, dan 袜子",
+                    grammarNote = "Perbedaan 适合 (cocok) vs 适应 (beradaptasi): 适合 (shìhé - cocok), 适应 (shìyìng - beradaptasi), 帅 (shuài - tampan/gagah), 袜子 (wàzi - kaus kaki).",
+                    newWords = listOf(
+                        Word("w90_13", "适合", "shìhé", "Cocok / sesuai", "Kerja", "这双运动鞋轻便舒适，很适合走路。", "Zhè shuāng yùndòngxié qīngbiàn shūshì, hěn shìhé zǒulù.", "Sepatu kets ini ringan dan nyaman, sangat cocok untuk jalan."),
+                        Word("w90_14", "适应", "shìyìng", "Beradaptasi", "Kerja", "他很快就适应了新城市的生活节奏。", "Tā hěn kuài jiù shìyìng le xīn chéngshì de shēnghuó jiézòu.", "Dia cepat beradaptasi dengan ritme hidup kota baru."),
+                        Word("w90_15", "帅", "shuài", "Tampan / gagah", "Sifat", "哥哥穿这件蓝衬衫显得特别帅。", "Gēge chuān zhè jiàn lán chènshān xiǎnde tèbié shuài.", "Kakak memakai kemeja biru ini terlihat sangat tampan."),
+                        Word("w90_16", "袜子", "wàzi", "Kaus kaki", "Benda", "运动时最好穿一双透气的棉袜子。", "Yùndòng shí zuìhǎo chuān yì shuāng tòuqì de mián wàzi.", "Saat olahraga sebaiknya pakai sepasang kaus kaki katun sejuk.")
+                    ),
+                    exercises = bab90Stage4Part1Exercises,
+                    exercisesPart1 = bab90Stage4Part1Exercises,
+                    exercisesPart2 = bab90Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u90_l5",
+                    title = "Sintesis & Evaluasi Akhir Bab 90",
+                    subtitle = "Kosakata 外套, 眼镜, 眼前, dan 样子",
+                    grammarNote = "Sintesis citra diri & gaya hidup: 外套 (wàitào - jaket/mantel), 眼镜 (yǎnjìng - kacamata), 眼前 (yǎnqián - di depan mata), 样子 (yàngzi - penampilan/model).",
+                    newWords = listOf(
+                        Word("w90_17", "外套", "wàitào", "Jaket / mantel", "Benda", "晚上有点凉，出门记得带一件薄外套。", "Wǎnshang yǒudiǎn liáng, chūmén jìde dài yí jiàn báo wàitào.", "Malam agak dingin, ingat bawa satu jaket tipis saat keluar."),
+                        Word("w90_18", "眼镜", "yǎnjìng", "Kacamata", "Benda", "戴上这副眼镜后，他显得非常斯文。", "Dài shàng zhè fù yǎnjìng hòu, tā xiǎnde fēicháng sīwén.", "Setelah memakai kacamata ini, ia terlihat sangat santun."),
+                        Word("w90_19", "眼前", "yǎnqián", "Di depan mata", "Benda", "我们应该珍惜眼前的幸福和机会。", "Wǒmen yīnggāi zhēnxī yǎnqián de xìngfú hé jīhuì.", "Kita harus menghargai kebahagiaan dan peluang di depan mata."),
+                        Word("w90_20", "样子", "yàngzi", "Penampilan / rupa", "Benda", "看到她认真快乐的样子，大家都很开心。", "Kàndào tā rènzhēn kuàilè de yàngzi, dàjiā dōu hěn kāixīn.", "Melihat penampilannya yang ceria, semua orang merasa senang.")
+                    ),
+                    exercises = bab90Stage5Part1Exercises,
+                    exercisesPart1 = bab90Stage5Part1Exercises,
+                    exercisesPart2 = bab90Stage5Part2Exercises
+                )
+            )
         )
     )
 }
