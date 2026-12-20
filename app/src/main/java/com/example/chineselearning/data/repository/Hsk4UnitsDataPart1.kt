@@ -1991,6 +1991,105 @@ val hsk4UnitsPart1: List<UnitCourse> by lazy {
                     exercisesPart2 = bab75Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 76: Internet, Aplikasi & Komunikasi Digital (网络应用、数字通信与信息)
+        UnitCourse(
+            id = "unit_76",
+            unitNumber = 76,
+            title = "Internet & Komunikasi Digital",
+            subtitle = "Dunia daring, pesan singkat, keamanan sandi, video, belanja online, sinyal, dan literasi data",
+            bannerTitle = "Internet & Komunikasi Digital",
+            emoji = "💻",
+            level = "Level 76 (HSK 4)",
+            story = stories.getOrElse(75) { stories.first() },
+            nodes = listOf(
+                PathNode("u76_n1", "Absen, SMS & Internet", Color(0xFF29B6F6), NodeIconType.CAP, isCompleted = false, lessonId = "u76_l1"),
+                PathNode("u76_n2", "Sandi, Video & Digital", Color(0xFF29B6F6), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u76_l2"),
+                PathNode("u76_n3", "Belanja Online & URL", Color(0xFF29B6F6), NodeIconType.CAP, isCompleted = false, lessonId = "u76_l3"),
+                PathNode("u76_n4", "Daring, Luring & Berita", Color(0xFF29B6F6), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u76_l4"),
+                PathNode("u76_n5", "Sinyal, Info & Materi", Color(0xFF29B6F6), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u76_l5"),
+                PathNode("u76_n6", "Kuis Cerita Bab 76", Color(0xFF29B6F6), NodeIconType.BOOK, isCompleted = false, lessonId = "u76_l1"),
+                PathNode("u76_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u76_l1"),
+                PathNode("u76_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u76_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u76_l1",
+                    title = "Fondasi Kosakata Inti Bab 76",
+                    subtitle = "Kosakata 点名, 短信, 互联网, dan 接着",
+                    grammarNote = "Komunikasi daring dasar: 点名 (diǎnmíng - memanggil absen), 短信 (duǎnxìn - pesan singkat), 互联网 (hùliánwǎng - internet), 接着 (jiēzhe - lalu/melanjutkan).",
+                    newWords = listOf(
+                        Word("w76_1", "点名", "diǎnmíng", "Memanggil absen", "Kelas", "线上课程开始前老师会先点名。", "Xiànshàng kèchéng kāishǐ qián lǎoshī huì xiān diǎnmíng.", "Sebelum kelas daring dimulai guru memanggil absen dulu."),
+                        Word("w76_2", "短信", "duǎnxìn", "Pesan singkat / SMS", "Komunikasi", "我收到了一条快递到达的手机短信。", "Wǒ shōudào le yìtiáo kuàidì dàodá de shǒujī duǎnxìn.", "Saya menerima pesan singkat pemberitahuan paket tiba."),
+                        Word("w76_3", "互联网", "hùliánwǎng", "Internet", "Teknologi", "互联网让世界各地的交流更加便捷。", "Hùliánwǎng ràng shìjiègèdì de jiāoliú gèngjiā biànjié.", "Internet membuat komunikasi dunia makin praktis."),
+                        Word("w76_4", "接着", "jiēzhe", "Lalu / melanjutkan", "Urutan", "休息十分钟后我们接着讨论话题。", "Xiūxi shífēnzhōng hòu wǒmen jiēzhe tǎolùn huàtí.", "Usai istirahat sepuluh menit kita lanjut berdiskusi.")
+                    ),
+                    exercises = bab76Stage1Part1Exercises,
+                    exercisesPart1 = bab76Stage1Part1Exercises,
+                    exercisesPart2 = bab76Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u76_l2",
+                    title = "Ekspansi Konteks & Kolokasi Bab 76",
+                    subtitle = "Kosakata 连, 密码, 视频, dan 数字",
+                    grammarNote = "Keamanan akun & media digital: 连 (lián - bahkan/menghubungkan), 密码 (mìmǎ - kata sandi), 视频 (shìpín - video), 数字 (shùzì - angka/digital).",
+                    newWords = listOf(
+                        Word("w76_5", "连", "lián", "Bahkan / menghubungkan", "Konektor", "这个软件很好用连爷爷都学会了。", "Zhège ruǎnjiàn hěn hǎoyòng lián yéye dōu xuéhuì le.", "Aplikasi ini mudah dipakai bahkan kakek pun cepat paham."),
+                        Word("w76_6", "密码", "mìmǎ", "Kata sandi / password", "Keamanan", "为了账号安全千万不要告诉别人密码。", "Wèile zhànghào ānquán qiānwàn búyào gàosu biérén mìmǎ.", "Demi keamanan akun jangan beri tahu kata sandi ke orang lain."),
+                        Word("w76_7", "视频", "shìpín", "Video / klip video", "Media", "这段汉语教学视频讲解得清楚有趣。", "Zhèduàn Hànyǔ jiàoxué shìpín jiǎngjiě de qīngchu yǒuqù.", "Video belajar Mandarin ini jelas sekaligus menarik."),
+                        Word("w76_8", "数字", "shùzì", "Angka / digital", "Teknologi", "安全的密码最好由字母和数字组成。", "Ānquán de mìmǎ zuìhǎo yóu zìmǔ hé shùzì zǔchéng.", "Sandi yang aman sebaiknya gabungan huruf dan angka.")
+                    ),
+                    exercises = bab76Stage2Part1Exercises,
+                    exercisesPart1 = bab76Stage2Part1Exercises,
+                    exercisesPart2 = bab76Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u76_l3",
+                    title = "Aplikasi Kalimat & Wacana Bab 76",
+                    subtitle = "Kosakata 随着, 网购, 网友, dan 网址",
+                    grammarNote = "Ekosistem web & komunitas daring: 随着 (suízhe - seiring dengan), 网购 (wǎnggòu - belanja daring), 网友 (wǎngyǒu - warganet), 网址 (wǎngzhǐ - alamat web/URL).",
+                    newWords = listOf(
+                        Word("w76_9", "随着", "suízhe", "Seiring dengan", "Preposisi", "随着互联网普及网购越来越流行。", "Suízhe hùliánwǎng pǔjí wǎnggòu yuèláiyuè liúxíng.", "Seiring meluasnya internet belanja daring kian populer."),
+                        Word("w76_10", "网购", "wǎnggòu", "Belanja daring", "Digital", "网购不仅省时省力而且选择丰富。", "Wǎnggòu bùjǐn shěngshí shěnglì érqiě xuǎnzé fēngfù.", "Belanja daring hemat waktu sekaligus kaya pilihan."),
+                        Word("w76_11", "网友", "wǎngyǒu", "Warganet / netizen", "Komunitas", "许多网友在论坛上分享学习心得。", "Xǔduō wǎngyǒu zài lùntán shang fēnxiǎng xuéxí xīndé.", "Banyak warganet berbagi tips belajar di forum daring."),
+                        Word("w76_12", "网址", "wǎngzhǐ", "Alamat situs web / URL", "Digital", "千万不要随便点击陌生的网址链接。", "Qiānwàn búyào suíbiàn diǎnjī mòshēng de wǎngzhǐ liànjiē.", "Jangan mengklik tautan alamat situs web tak dikenal.")
+                    ),
+                    exercises = bab76Stage3Part1Exercises,
+                    exercisesPart1 = bab76Stage3Part1Exercises,
+                    exercisesPart2 = bab76Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u76_l4",
+                    title = "Pendalaman Nuansa & Struktur Bab 76",
+                    subtitle = "Kosakata 无, 线上, 线下, dan 消息",
+                    grammarNote = "Integrasi daring-luring: 无 (wú - tanpa/tidak ada), 线上 (xiànshàng - daring/online), 线下 (xiànxià - luring/offline), 消息 (xiāoxi - berita/pesan).",
+                    newWords = listOf(
+                        Word("w76_13", "无", "wú", "Tanpa / tidak ada", "Negasi", "这款词典在无网络时也能查询。", "Zhèkuǎn cídiǎn zài wú wǎngluò shí yě néng cháxún.", "Kamus ini tetap bisa dipakai mencari kata tanpa internet."),
+                        Word("w76_14", "线上", "xiànshàng", "Daring / online", "Digital", "通过线上课堂各地学生能一起学习。", "Tōngguò xiànshàng kètáng gèdì xuésheng néng yìqǐ xuéxí.", "Lewat kelas daring pelajar berbagai kota belajar bersama."),
+                        Word("w76_15", "线下", "xiànxià", "Luring / offline", "Aktivitas", "这家书店结合了线上销售和线下体验。", "Zhèjiā shūdiàn jiéhé le xiànshàng xiāoshòu hé xiànxià tǐyàn.", "Toko buku ini memadukan penjualan daring dan luring."),
+                        Word("w76_16", "消息", "xiāoxi", "Berita / pesan", "Komunikasi", "我有一个好消息想马上告诉大家。", "Wǒ yǒu yíge hǎo xiāoxi xiǎng mǎshàng gàosu dàjiā.", "Saya punya kabar gembira yang ingin segera kubagikan.")
+                    ),
+                    exercises = bab76Stage4Part1Exercises,
+                    exercisesPart1 = bab76Stage4Part1Exercises,
+                    exercisesPart2 = bab76Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u76_l5",
+                    title = "Sintesis & Evaluasi Akhir Bab 76",
+                    subtitle = "Kosakata 信号, 信息, 专门, dan 资料",
+                    grammarNote = "Konektivitas & literasi data: 信号 (xìnhào - sinyal), 信息 (xìnxī - informasi), 专门 (zhuānmén - secara khusus), 资料 (zīliào - data/bahan materi).",
+                    newWords = listOf(
+                        Word("w76_17", "信号", "xìnhào", "Sinyal", "Teknologi", "这片办公区的网络信号稳定流畅。", "Zhèpiàn bàngōngqū de wǎngluò xìnhào wěndìng liúchàng.", "Sinyal internet di kawasan kantor ini stabil dan lancar."),
+                        Word("w76_18", "信息", "xìnxī", "Informasi / pesan", "Data", "上网时我们务必保护好个人隐私信息。", "Shàngwǎng shí wǒmen wùbì bǎohù hǎo gèrén yǐnsī xìnxī.", "Saat daring kita wajib melindungi informasi pribadi."),
+                        Word("w76_19", "专门", "zhuānmén", "Secara khusus", "Adverbia", "这款应用是专门为学习汉语设计的。", "Zhèkuǎn yìngyòng shì zhuānmén wèi xuéxí Hànyǔ shèjì de.", "Aplikasi ini dirancang khusus untuk belajar Mandarin."),
+                        Word("w76_20", "资料", "zīliào", "Data / bahan materi", "Data", "我已经把学习资料下载并保存好了。", "Wǒ yǐjīng bǎ xuéxí zīliào xiàzài bìng bǎocún hǎo le.", "Saya sudah mengunduh dan menyimpan materi belajar.")
+                    ),
+                    exercises = bab76Stage5Part1Exercises,
+                    exercisesPart1 = bab76Stage5Part1Exercises,
+                    exercisesPart2 = bab76Stage5Part2Exercises
+                )
+            )
         )
     )
 }
