@@ -21,7 +21,6 @@ import kotlinx.coroutines.launch
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.draw.rotate
 import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.geometry.Offset
@@ -30,7 +29,6 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.PathEffect
 import androidx.compose.ui.graphics.StrokeCap
-import androidx.compose.ui.graphics.StrokeJoin
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.platform.LocalDensity
@@ -46,6 +44,7 @@ import androidx.compose.ui.window.Popup
 import androidx.compose.ui.window.PopupProperties
 import com.example.chineselearning.data.model.*
 import com.example.chineselearning.data.repository.LearningRepository
+import com.example.chineselearning.ui.components.BotanicalHillsFooter
 import com.example.chineselearning.ui.components.BotanicalSkyBackdrop
 import com.example.chineselearning.ui.components.GoldenStagePopup
 import com.example.chineselearning.ui.components.bouncyClick
@@ -81,20 +80,19 @@ fun HomeScreen(
     }
     val coroutineScope = rememberCoroutineScope()
 
-    // Winding path horizontal offsets (serpentine botanical trail)
+    // Gentle organic serpentine offsets for floating 3D stage coins
     val pathXOffsets = listOf(
         0.dp,        // Stage 1 (Center)
-        72.dp,       // Stage 2 (Right)
-        0.dp,        // Stage 3 (Center)
-        (-72).dp,    // Stage 4 (Left)
-        0.dp,        // Stage 5 (Center)
-        72.dp,       // Stage 6 (Right)
-        0.dp,        // Stage 7 (Center)
+        (-42).dp,    // Stage 2 (Soft Left)
+        (-34).dp,    // Stage 3 (Mid Left)
+        12.dp,       // Stage 4 (Soft Right)
+        42.dp,       // Stage 5 (Right)
+        12.dp,       // Stage 6 (Soft Right)
+        (-36).dp,    // Stage 7 (Soft Left)
         0.dp,        // Stage 8: Golden Checkpoint Chest (Center)
         0.dp         // Transition: Rest area (Center)
     )
 
-    // Dynamic streak & score summary derived from repository progress
     val completedCount = remember(allUnits, LearningRepository.stageProgress.size) {
         allUnits.sumOf { unit -> unit.nodes.count { it.isCompleted } }
     }
@@ -103,14 +101,22 @@ fun HomeScreen(
     Box(
         modifier = Modifier
             .fillMaxSize()
-            .background(BotanicalCanvas)
+            .background(Color.White)
     ) {
-        // Fresh Botanical Lime-Mint Top Ambient Sky & Subtle Cloud Silhouettes
+        // Upper & Mid Ambient Lime-Mint Sky with Dreamy Pastel Clouds
         BotanicalSkyBackdrop(
             modifier = Modifier
                 .fillMaxWidth()
-                .height(380.dp)
+                .height(540.dp)
                 .align(Alignment.TopCenter)
+        )
+
+        // Bottom Rolling Botanical Hills, Bushes & Lush Cartoon Shade Trees
+        BotanicalHillsFooter(
+            modifier = Modifier
+                .fillMaxWidth()
+                .height(190.dp)
+                .align(Alignment.BottomCenter)
         )
 
         LazyColumn(
@@ -118,7 +124,7 @@ fun HomeScreen(
             modifier = Modifier
                 .fillMaxSize()
                 .background(Color.Transparent),
-            contentPadding = PaddingValues(bottom = 114.dp),
+            contentPadding = PaddingValues(bottom = 140.dp),
             horizontalAlignment = Alignment.CenterHorizontally
         ) {
             // FLOATING WHITE PILL TOP BAR (HSK Selector + Streak & Score Pills)
@@ -142,7 +148,7 @@ fun HomeScreen(
                             shape = RoundedCornerShape(22.dp),
                             color = BotanicalSurface,
                             border = BorderStroke(1.dp, BotanicalBorder),
-                            shadowElevation = 4.dp,
+                            shadowElevation = 3.dp,
                             modifier = Modifier.bouncyClick { showHskMenu = true }
                         ) {
                             Row(
@@ -151,7 +157,7 @@ fun HomeScreen(
                             ) {
                                 Box(
                                     modifier = Modifier
-                                        .size(24.dp)
+                                        .size(22.dp)
                                         .clip(CircleShape)
                                         .background(ForestBanner),
                                     contentAlignment = Alignment.Center
@@ -160,7 +166,7 @@ fun HomeScreen(
                                         painter = painterResource(R.drawable.ic_story_level_badge),
                                         contentDescription = null,
                                         tint = Color.White,
-                                        modifier = Modifier.size(13.dp)
+                                        modifier = Modifier.size(12.dp)
                                     )
                                 }
                                 Spacer(modifier = Modifier.width(8.dp))
@@ -278,7 +284,7 @@ fun HomeScreen(
                         shape = RoundedCornerShape(22.dp),
                         color = BotanicalSurface,
                         border = BorderStroke(1.dp, BotanicalBorder),
-                        shadowElevation = 4.dp
+                        shadowElevation = 3.dp
                     ) {
                         Row(
                             modifier = Modifier.padding(horizontal = 13.dp, vertical = 7.dp),
@@ -412,178 +418,139 @@ fun HomeScreen(
                 }
 
                 currentUnits.forEachIndexed { unitIdx, chapterUnit ->
-                    // Determine the first uncompleted learning node in this chapter for the "Mulai" callout
                     val activeNodeIndex = chapterUnit.nodes.indexOfFirst {
                         !it.isCompleted && it.iconType != NodeIconType.CHEST && it.iconType != NodeIconType.REST_AREA
                     }.let { idx -> if (idx >= 0) idx else 0 }
 
-                    // CHAPTER HEADER: Deep Forest Green Banner with Dashed Vertical Divider & Guidebook Icon
-                    item(key = "chapter_header_${chapterUnit.id}") {
-                        Column(
-                            modifier = Modifier
-                                .fillMaxWidth()
-                                .padding(horizontal = 16.dp, vertical = 10.dp)
-                        ) {
-                            // Greeting Mascot on first chapter of selected HSK level
-                            if (unitIdx == 0) {
-                                Row(
-                                    modifier = Modifier
-                                        .fillMaxWidth()
-                                        .padding(bottom = 8.dp, start = 4.dp),
-                                    verticalAlignment = Alignment.Bottom
-                                ) {
-                                    Icon(
-                                        painter = painterResource(R.drawable.ic_avatar_teacher),
-                                        contentDescription = "Pengajar",
-                                        tint = Color.Unspecified,
-                                        modifier = Modifier.size(52.dp)
-                                    )
-                                    Box(
-                                        modifier = Modifier
-                                            .padding(bottom = 8.dp, start = 8.dp)
-                                            .shadow(elevation = 4.dp, shape = RoundedCornerShape(16.dp))
-                                            .clip(RoundedCornerShape(16.dp))
-                                            .background(LeafGreenRim)
-                                    ) {
-                                        Box(
-                                            modifier = Modifier
-                                                .padding(bottom = 3.dp)
-                                                .clip(RoundedCornerShape(topStart = 16.dp, topEnd = 16.dp, bottomStart = 13.dp, bottomEnd = 13.dp))
-                                                .background(
-                                                    Brush.verticalGradient(
-                                                        listOf(LeafGreenBright, LeafGreen)
-                                                    )
-                                                )
-                                                .padding(horizontal = 14.dp, vertical = 6.dp)
-                                        ) {
-                                            Text(
-                                                text = if (selectedHskLevel == 1) "你好！" else "加油！",
-                                                fontFamily = KaiTiFontFamily,
-                                                color = Color.White,
-                                                fontWeight = FontWeight.Bold,
-                                                fontSize = 14.sp
-                                            )
-                                        }
-                                    }
-                                }
-                            }
-
-                            // Deep Forest Green Chapter Banner (#1A3B12 -> #244F19)
-                            Box(
+                    // CHAPTER DIVIDER FOR SUBSEQUENT CHAPTERS (──── Bab 2 ────)
+                    if (unitIdx > 0) {
+                        item(key = "chapter_divider_${chapterUnit.id}") {
+                            Row(
                                 modifier = Modifier
                                     .fillMaxWidth()
-                                    .shadow(
-                                        elevation = 8.dp,
-                                        shape = RoundedCornerShape(22.dp),
-                                        spotColor = Color(0x281A3B12)
-                                    )
-                                    .clip(RoundedCornerShape(22.dp))
-                                    .background(ForestRim)
+                                    .padding(horizontal = 24.dp, vertical = 10.dp),
+                                verticalAlignment = Alignment.CenterVertically
                             ) {
+                                HorizontalDivider(
+                                    modifier = Modifier.weight(1f),
+                                    thickness = 1.dp,
+                                    color = Color(0xFFE4EAE1)
+                                )
+                                Text(
+                                    text = "Bab ${chapterUnit.unitNumber}",
+                                    fontFamily = NunitoFontFamily,
+                                    fontSize = 12.sp,
+                                    fontWeight = FontWeight.SemiBold,
+                                    color = Color(0xFF97A495),
+                                    modifier = Modifier.padding(horizontal = 12.dp)
+                                )
+                                HorizontalDivider(
+                                    modifier = Modifier.weight(1f),
+                                    thickness = 1.dp,
+                                    color = Color(0xFFE4EAE1)
+                                )
+                            }
+                        }
+                    }
+
+                    // SLEEK DEEP FOREST GREEN CHAPTER BANNER (Directly below Top Bar / Divider)
+                    item(key = "chapter_header_${chapterUnit.id}") {
+                        Box(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .padding(horizontal = 16.dp, vertical = 6.dp)
+                                .shadow(
+                                    elevation = 6.dp,
+                                    shape = RoundedCornerShape(20.dp),
+                                    spotColor = Color(0x281A3B12)
+                                )
+                                .clip(RoundedCornerShape(20.dp))
+                                .background(
+                                    Brush.horizontalGradient(
+                                        listOf(ForestDeep, ForestBanner, ForestRich)
+                                    )
+                                )
+                                .bouncyClick {
+                                    activePopupNodeId = chapterUnit.nodes.getOrNull(activeNodeIndex)?.id
+                                        ?: chapterUnit.nodes.firstOrNull()?.id
+                                }
+                        ) {
+                            Row(
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .height(IntrinsicSize.Min),
+                                verticalAlignment = Alignment.CenterVertically
+                            ) {
+                                // Left: Chapter Title & Soft Sage Subtitle
+                                Column(
+                                    modifier = Modifier
+                                        .weight(1f)
+                                        .padding(start = 18.dp, end = 12.dp, top = 14.dp, bottom = 14.dp)
+                                ) {
+                                    Text(
+                                        text = chapterUnit.bannerTitle,
+                                        fontFamily = NunitoFontFamily,
+                                        fontSize = 16.5.sp,
+                                        fontWeight = FontWeight.Bold,
+                                        color = Color.White,
+                                        maxLines = 1,
+                                        overflow = TextOverflow.Ellipsis
+                                    )
+                                    Spacer(modifier = Modifier.height(3.dp))
+                                    Text(
+                                        text = "Bab ${chapterUnit.unitNumber} · ${chapterUnit.subtitle}",
+                                        fontFamily = NunitoFontFamily,
+                                        fontSize = 12.sp,
+                                        fontWeight = FontWeight.Medium,
+                                        color = ForestSageSubtitle,
+                                        maxLines = 1,
+                                        overflow = TextOverflow.Ellipsis
+                                    )
+                                }
+
+                                // Full-Height Crisp White Dashed Vertical Divider
+                                Canvas(
+                                    modifier = Modifier
+                                        .width(2.dp)
+                                        .fillMaxHeight()
+                                ) {
+                                    drawLine(
+                                        color = Color.White.copy(alpha = 0.72f),
+                                        start = Offset(size.width / 2f, 0f),
+                                        end = Offset(size.width / 2f, size.height),
+                                        strokeWidth = 1.8.dp.toPx(),
+                                        pathEffect = PathEffect.dashPathEffect(
+                                            floatArrayOf(6.dp.toPx(), 5.dp.toPx()),
+                                            0f
+                                        ),
+                                        cap = StrokeCap.Round
+                                    )
+                                }
+
+                                // Right: Clean Solid White Guidebook Icon (no stiff box border)
                                 Box(
                                     modifier = Modifier
-                                        .fillMaxWidth()
-                                        .padding(bottom = 4.dp)
-                                        .clip(RoundedCornerShape(topStart = 22.dp, topEnd = 22.dp, bottomStart = 18.dp, bottomEnd = 18.dp))
-                                        .background(
-                                            Brush.horizontalGradient(
-                                                listOf(ForestDeep, ForestBanner, ForestRich)
-                                            )
-                                        )
-                                        .bouncyClick {
-                                            activePopupNodeId = chapterUnit.nodes.getOrNull(activeNodeIndex)?.id
-                                                ?: chapterUnit.nodes.firstOrNull()?.id
-                                        }
+                                        .width(68.dp)
+                                        .fillMaxHeight(),
+                                    contentAlignment = Alignment.Center
                                 ) {
-                                    Row(
-                                        modifier = Modifier
-                                            .fillMaxWidth()
-                                            .height(IntrinsicSize.Min)
-                                            .padding(horizontal = 18.dp, vertical = 14.dp),
-                                        verticalAlignment = Alignment.CenterVertically
-                                    ) {
-                                        // Left: Chapter Title & Sage Subtitle
-                                        Column(
-                                            modifier = Modifier
-                                                .weight(1f)
-                                                .padding(end = 12.dp)
-                                        ) {
-                                            Text(
-                                                text = "Bab ${chapterUnit.unitNumber} · ${chapterUnit.bannerTitle}",
-                                                fontFamily = NunitoFontFamily,
-                                                fontSize = 16.5.sp,
-                                                fontWeight = FontWeight.ExtraBold,
-                                                color = Color.White,
-                                                maxLines = 1,
-                                                overflow = TextOverflow.Ellipsis
-                                            )
-                                            Spacer(modifier = Modifier.height(3.dp))
-                                            Text(
-                                                text = chapterUnit.subtitle,
-                                                fontFamily = NunitoFontFamily,
-                                                fontSize = 12.sp,
-                                                fontWeight = FontWeight.Medium,
-                                                color = ForestSageSubtitle,
-                                                maxLines = 1,
-                                                overflow = TextOverflow.Ellipsis
-                                            )
-                                        }
-
-                                        // Dashed Vertical Divider
-                                        Canvas(
-                                            modifier = Modifier
-                                                .width(2.dp)
-                                                .fillMaxHeight()
-                                                .padding(vertical = 2.dp)
-                                        ) {
-                                            drawLine(
-                                                color = ForestDividerDash,
-                                                start = Offset(size.width / 2f, 0f),
-                                                end = Offset(size.width / 2f, size.height),
-                                                strokeWidth = 2.dp.toPx(),
-                                                pathEffect = PathEffect.dashPathEffect(
-                                                    floatArrayOf(8.dp.toPx(), 6.dp.toPx()),
-                                                    0f
-                                                ),
-                                                cap = StrokeCap.Round
-                                            )
-                                        }
-
-                                        Spacer(modifier = Modifier.width(14.dp))
-
-                                        // Right: Clean White Guidebook Icon Badge
-                                        Surface(
-                                            shape = RoundedCornerShape(14.dp),
-                                            color = Color.White.copy(alpha = 0.14f),
-                                            border = BorderStroke(1.dp, Color.White.copy(alpha = 0.22f)),
-                                            modifier = Modifier.size(44.dp)
-                                        ) {
-                                            Box(contentAlignment = Alignment.Center) {
-                                                Icon(
-                                                    painter = painterResource(R.drawable.ic_book),
-                                                    contentDescription = "Panduan Bab",
-                                                    tint = Color.White,
-                                                    modifier = Modifier.size(22.dp)
-                                                )
-                                            }
-                                        }
-                                    }
+                                    Icon(
+                                        painter = painterResource(R.drawable.ic_book),
+                                        contentDescription = "Panduan Bab",
+                                        tint = Color.White,
+                                        modifier = Modifier.size(26.dp)
+                                    )
                                 }
                             }
                         }
                     }
 
-                    // CHAPTER NODES (Botanical Winding Path - 7-9 Stages per Chapter)
+                    // CHAPTER NODES (Clean Floating 3D Coins - No Connector Road)
                     itemsIndexed(
                         items = chapterUnit.nodes,
                         key = { _, node -> "${chapterUnit.id}_${node.id}" }
                     ) { nodeIdx, node ->
                         val currXOffset = pathXOffsets.getOrElse(nodeIdx) { 0.dp }
-                        val nextXOffset = if (nodeIdx < chapterUnit.nodes.lastIndex) {
-                            pathXOffsets.getOrElse(nodeIdx + 1) { 0.dp }
-                        } else {
-                            0.dp
-                        }
                         val progressCount = LearningRepository.getStageProgress(node.id)
                         val isCurrentActiveNode = (unitIdx == 0 && nodeIdx == activeNodeIndex) ||
                             (unitIdx > 0 && nodeIdx == 0 && !node.isCompleted)
@@ -596,9 +563,6 @@ fun HomeScreen(
                         StageNodeRow(
                             node = node,
                             currXOffset = currXOffset,
-                            nextXOffset = nextXOffset,
-                            lineColor = if (isUpcomingLockedStyle) Color(0xFFDDE5DA) else LeafConnectorPath,
-                            hasNextNode = (nodeIdx < chapterUnit.nodes.lastIndex || unitIdx < currentUnits.lastIndex),
                             isPopupActive = (activePopupNodeId == node.id),
                             isCurrentActive = isCurrentActiveNode,
                             isLockedVisual = isUpcomingLockedStyle,
@@ -638,7 +602,7 @@ fun HomeScreen(
             exit = fadeOut() + scaleOut(),
             modifier = Modifier
                 .align(Alignment.BottomEnd)
-                .padding(end = 20.dp, bottom = 132.dp)
+                .padding(end = 20.dp, bottom = 128.dp)
         ) {
             FloatingActionButton(
                 onClick = {
@@ -667,217 +631,189 @@ fun HomeScreen(
 
 /**
  * StageNodeRow:
- * Draws a smooth winding botanical trail with depth shadow and 3D pushable stage nodes
- * (Leaf Green active/completed nodes, white-and-green "Mulai" callout pill, Golden Chest,
- * and soft stone-gray upcoming nodes).
+ * Renders clean floating solid 3D coin stage nodes (no connector road line):
+ * - Solid green 3D coin (#4B9F1B face + #2C6B0D 6dp base thickness) without plastic gloss or outer white border
+ * - Active node highlighted with a soft white halo ring + thin green-tinted outer border + "Mulai" callout pill
+ * - Locked upcoming node as a clean solid soft-gray 3D coin (#BDBDBD face + #9E9E9E 5dp base)
+ * - Golden 3D treasure chest checkpoint coin
  */
 @Composable
 fun StageNodeRow(
     node: PathNode,
     currXOffset: Dp,
-    nextXOffset: Dp,
-    lineColor: Color,
-    hasNextNode: Boolean,
     isPopupActive: Boolean = false,
     isCurrentActive: Boolean = false,
     isLockedVisual: Boolean = false,
     progressCount: Int = 1,
-    rowHeight: Dp = 110.dp,
+    rowHeight: Dp = 96.dp,
     onClick: () -> Unit,
     onDismissPopup: () -> Unit = {},
     onTogglePartClick: () -> Unit = {},
     onStartLesson: () -> Unit = {}
 ) {
+    val effectiveHeight = if (isCurrentActive) 120.dp else rowHeight
+
     Box(
         modifier = Modifier
             .fillMaxWidth()
-            .height(rowHeight),
+            .height(effectiveHeight),
         contentAlignment = Alignment.Center
     ) {
-        // 1. DUAL-LAYER BEZIER ROAD (Soft shadow + smooth botanical trail)
-        if (hasNextNode) {
-            val roadPath = remember(currXOffset, nextXOffset, rowHeight) { Path() }
-
-            Spacer(
-                modifier = Modifier
-                    .fillMaxSize()
-                    .graphicsLayer()
-                    .drawBehind {
-                        val centerX = size.width / 2f
-                        val yCenter = size.height / 2f
-                        val xCurr = centerX + currXOffset.toPx()
-                        val xNext = centerX + nextXOffset.toPx()
-                        val yNext = yCenter + size.height
-
-                        roadPath.reset()
-                        roadPath.moveTo(xCurr, yCenter)
-                        roadPath.cubicTo(
-                            xCurr, yCenter + (yNext - yCenter) * 0.5f,
-                            xNext, yCenter + (yNext - yCenter) * 0.5f,
-                            xNext, yNext
-                        )
-
-                        drawPath(
-                            path = roadPath,
-                            color = Color(0x141B3E13),
-                            style = Stroke(
-                                width = 14.dp.toPx(),
-                                cap = StrokeCap.Round,
-                                join = StrokeJoin.Round
-                            )
-                        )
-
-                        drawPath(
-                            path = roadPath,
-                            color = lineColor,
-                            style = Stroke(
-                                width = 10.dp.toPx(),
-                                cap = StrokeCap.Round,
-                                join = StrokeJoin.Round
-                            )
-                        )
-                    }
-            )
-        }
-
-        // 2. THE 3D PUSHABLE BUTTON NODE CIRCLE
         Box(
             modifier = Modifier
                 .offset(x = currXOffset)
                 .graphicsLayer(),
             contentAlignment = Alignment.Center
         ) {
-            val faceTopColor = if (isLockedVisual) Color(0xFFC5CDC5) else LeafGreenBright
-            val faceBottomColor = if (isLockedVisual) LockedNodeGray else LeafGreenNode
-            val rimColor = if (isLockedVisual) LockedNodeRim else LeafGreenNodeRim
+            val coinFaceColor = if (isLockedVisual) Color(0xFFBDBDBD) else Color(0xFF4B9F1B)
+            val coinRimColor = if (isLockedVisual) Color(0xFF9E9E9E) else Color(0xFF2C6B0D)
+            val coinRimDepth = if (isLockedVisual) 5.dp else 6.dp
 
             when (node.iconType) {
                 NodeIconType.CAP, NodeIconType.DUMBBELL, NodeIconType.SHUFFLE, NodeIconType.BOOK -> {
-                    Box(contentAlignment = Alignment.TopCenter) {
-                        // Modern 3D Pushable Circular Node
-                        Box(
-                            modifier = Modifier
-                                .size(width = 78.dp, height = 82.dp)
-                                .clip(RoundedCornerShape(40.dp))
-                                .bouncyClick(scaleDown = 0.90f, onClick = onClick),
-                            contentAlignment = Alignment.TopCenter
-                        ) {
-                            // 3D Bottom Base Rim
-                            Box(
-                                modifier = Modifier
-                                    .size(74.dp)
-                                    .offset(y = 5.dp)
-                                    .clip(CircleShape)
-                                    .background(rimColor)
-                            )
-
-                            // Top Elevated Circular Face with crisp white border and glossy highlight
-                            Box(
-                                modifier = Modifier
-                                    .size(74.dp)
-                                    .clip(CircleShape)
-                                    .background(
-                                        Brush.verticalGradient(
-                                            listOf(faceTopColor, faceBottomColor)
-                                        )
-                                    )
-                                    .border(3.5.dp, Color.White, CircleShape),
-                                contentAlignment = Alignment.Center
-                            ) {
-                                // Gloss specular highlight at top rim
-                                Box(
-                                    modifier = Modifier
-                                        .size(width = 42.dp, height = 18.dp)
-                                        .align(Alignment.TopCenter)
-                                        .offset(y = 5.dp)
-                                        .clip(CircleShape)
-                                        .background(Color.White.copy(alpha = if (isLockedVisual) 0.25f else 0.34f))
-                                )
-
-                                // Vector Icon inside Node
-                                val iconTint = if (isLockedVisual) Color(0xFF7D867D) else Color.White
-                                when {
-                                    isLockedVisual -> {
-                                        Icon(
-                                            imageVector = Icons.Default.Lock,
-                                            contentDescription = "Tahap Berikutnya",
-                                            tint = iconTint,
-                                            modifier = Modifier.size(30.dp)
-                                        )
-                                    }
-                                    node.isCompleted -> {
-                                        Icon(
-                                            imageVector = Icons.Default.Check,
-                                            contentDescription = "Selesai",
-                                            tint = Color.White,
-                                            modifier = Modifier.size(34.dp)
-                                        )
-                                    }
-                                    node.iconType == NodeIconType.CAP -> {
-                                        Icon(
-                                            painter = painterResource(R.drawable.ic_cap),
-                                            contentDescription = "Belajar",
-                                            tint = iconTint,
-                                            modifier = Modifier.size(34.dp)
-                                        )
-                                    }
-                                    node.iconType == NodeIconType.DUMBBELL -> {
-                                        Icon(
-                                            painter = painterResource(R.drawable.ic_dumbbell),
-                                            contentDescription = "Latihan",
-                                            tint = iconTint,
-                                            modifier = Modifier.size(32.dp)
-                                        )
-                                    }
-                                    node.iconType == NodeIconType.SHUFFLE -> {
-                                        Icon(
-                                            painter = painterResource(R.drawable.ic_shuffle),
-                                            contentDescription = "Review",
-                                            tint = iconTint,
-                                            modifier = Modifier.size(32.dp)
-                                        )
-                                    }
-                                    node.iconType == NodeIconType.BOOK -> {
-                                        Icon(
-                                            painter = painterResource(R.drawable.ic_book),
-                                            contentDescription = "Kuis",
-                                            tint = iconTint,
-                                            modifier = Modifier.size(34.dp)
-                                        )
-                                    }
-                                }
-                            }
-                        }
-
+                    Column(
+                        horizontalAlignment = Alignment.CenterHorizontally,
+                        verticalArrangement = Arrangement.Center
+                    ) {
                         // Floating white callout pill with green border ("Mulai") above current active node
                         if (isCurrentActive && !isPopupActive) {
                             Column(
                                 horizontalAlignment = Alignment.CenterHorizontally,
-                                modifier = Modifier.offset(y = (-34).dp)
+                                modifier = Modifier.padding(bottom = 4.dp)
                             ) {
                                 Surface(
-                                    shape = RoundedCornerShape(12.dp),
-                                    color = BotanicalSurface,
-                                    border = BorderStroke(1.5.dp, LeafGreen),
-                                    shadowElevation = 4.dp
+                                    shape = RoundedCornerShape(10.dp),
+                                    color = Color.White,
+                                    border = BorderStroke(1.2.dp, Color(0xFF6BBF3B)),
+                                    shadowElevation = 2.dp
                                 ) {
                                     Text(
                                         text = "Mulai",
                                         fontFamily = NunitoFontFamily,
-                                        fontSize = 12.sp,
-                                        fontWeight = FontWeight.ExtraBold,
-                                        color = LeafGreen,
-                                        modifier = Modifier.padding(horizontal = 12.dp, vertical = 4.dp)
+                                        fontSize = 12.5.sp,
+                                        fontWeight = FontWeight.Bold,
+                                        color = Color(0xFF4B9F1B),
+                                        modifier = Modifier.padding(horizontal = 16.dp, vertical = 4.dp)
                                     )
                                 }
-                                Canvas(modifier = Modifier.size(width = 10.dp, height = 6.dp)) {
+                                // Crisp white-filled green-stroked pointer notch
+                                Canvas(modifier = Modifier.size(width = 12.dp, height = 6.dp)) {
                                     val tri = Path().apply {
                                         moveTo(0f, 0f)
                                         lineTo(size.width, 0f)
                                         lineTo(size.width / 2f, size.height)
                                         close()
                                     }
-                                    drawPath(path = tri, color = LeafGreen)
+                                    drawPath(path = tri, color = Color.White)
+                                    drawLine(
+                                        color = Color(0xFF6BBF3B),
+                                        start = Offset(0f, 0f),
+                                        end = Offset(size.width / 2f, size.height),
+                                        strokeWidth = 1.2.dp.toPx()
+                                    )
+                                    drawLine(
+                                        color = Color(0xFF6BBF3B),
+                                        start = Offset(size.width / 2f, size.height),
+                                        end = Offset(size.width, 0f),
+                                        strokeWidth = 1.2.dp.toPx()
+                                    )
+                                }
+                            }
+                        }
+
+                        // Optional soft white halo ring + thin green-tinted outer border ONLY for Active ("Mulai") node
+                        Box(
+                            modifier = if (isCurrentActive) {
+                                Modifier
+                                    .size(82.dp)
+                                    .shadow(
+                                        elevation = 4.dp,
+                                        shape = CircleShape,
+                                        spotColor = Color(0x182C6B0D)
+                                    )
+                                    .clip(CircleShape)
+                                    .background(Color.White.copy(alpha = 0.94f))
+                                    .border(1.2.dp, Color(0xFFD5E9C9), CircleShape)
+                            } else {
+                                Modifier
+                            },
+                            contentAlignment = Alignment.Center
+                        ) {
+                            // Solid Thick 3D Coin Node (Clean flat top + solid 3D bottom rim, zero plastic gloss)
+                            Box(
+                                modifier = Modifier
+                                    .size(width = 64.dp, height = 64.dp + coinRimDepth)
+                                    .bouncyClick(scaleDown = 0.92f, onClick = onClick),
+                                contentAlignment = Alignment.TopCenter
+                            ) {
+                                // Solid 3D bottom thickness
+                                Box(
+                                    modifier = Modifier
+                                        .size(64.dp)
+                                        .offset(y = coinRimDepth)
+                                        .clip(CircleShape)
+                                        .background(coinRimColor)
+                                )
+
+                                // Clean flat top circular face
+                                Box(
+                                    modifier = Modifier
+                                        .size(64.dp)
+                                        .clip(CircleShape)
+                                        .background(coinFaceColor),
+                                    contentAlignment = Alignment.Center
+                                ) {
+                                    val iconTint = if (isLockedVisual) Color(0xFF8C8C8C) else Color.White
+                                    when {
+                                        isLockedVisual -> {
+                                            Icon(
+                                                imageVector = Icons.Default.Lock,
+                                                contentDescription = "Tahap Berikutnya",
+                                                tint = iconTint,
+                                                modifier = Modifier.size(26.dp)
+                                            )
+                                        }
+                                        node.isCompleted -> {
+                                            Icon(
+                                                imageVector = Icons.Default.Check,
+                                                contentDescription = "Selesai",
+                                                tint = Color.White,
+                                                modifier = Modifier.size(30.dp)
+                                            )
+                                        }
+                                        node.iconType == NodeIconType.CAP -> {
+                                            Icon(
+                                                painter = painterResource(R.drawable.ic_cap),
+                                                contentDescription = "Belajar",
+                                                tint = iconTint,
+                                                modifier = Modifier.size(30.dp)
+                                            )
+                                        }
+                                        node.iconType == NodeIconType.DUMBBELL -> {
+                                            Icon(
+                                                painter = painterResource(R.drawable.ic_dumbbell),
+                                                contentDescription = "Latihan",
+                                                tint = iconTint,
+                                                modifier = Modifier.size(28.dp)
+                                            )
+                                        }
+                                        node.iconType == NodeIconType.SHUFFLE -> {
+                                            Icon(
+                                                painter = painterResource(R.drawable.ic_shuffle),
+                                                contentDescription = "Review",
+                                                tint = iconTint,
+                                                modifier = Modifier.size(28.dp)
+                                            )
+                                        }
+                                        node.iconType == NodeIconType.BOOK -> {
+                                            Icon(
+                                                painter = painterResource(R.drawable.ic_book),
+                                                contentDescription = "Kuis",
+                                                tint = iconTint,
+                                                modifier = Modifier.size(28.dp)
+                                            )
+                                        }
+                                    }
                                 }
                             }
                         }
@@ -885,69 +821,64 @@ fun StageNodeRow(
                 }
 
                 NodeIconType.CHEST -> {
+                    // Solid Golden 3D Treasure Coin
                     Box(
                         modifier = Modifier
-                            .size(width = 78.dp, height = 82.dp)
-                            .clip(RoundedCornerShape(22.dp))
-                            .bouncyClick(scaleDown = 0.90f, onClick = onClick),
+                            .size(width = 66.dp, height = 72.dp)
+                            .bouncyClick(scaleDown = 0.92f, onClick = onClick),
                         contentAlignment = Alignment.TopCenter
                     ) {
-                        // 3D Bottom Base Rim
                         Box(
                             modifier = Modifier
-                                .size(74.dp)
-                                .offset(y = 5.dp)
-                                .clip(RoundedCornerShape(20.dp))
+                                .size(66.dp)
+                                .offset(y = 6.dp)
+                                .clip(CircleShape)
                                 .background(GoldChestRim)
                         )
-
-                        // Top Elevated Golden Chest Face
                         Box(
                             modifier = Modifier
-                                .size(74.dp)
-                                .clip(RoundedCornerShape(20.dp))
-                                .background(
-                                    Brush.verticalGradient(
-                                        listOf(Color(0xFFFFCA28), GoldChest)
-                                    )
-                                )
-                                .border(3.5.dp, Color.White, RoundedCornerShape(20.dp)),
+                                .size(66.dp)
+                                .clip(CircleShape)
+                                .background(GoldChest),
                             contentAlignment = Alignment.Center
                         ) {
-                            Box(
-                                modifier = Modifier
-                                    .size(width = 40.dp, height = 14.dp)
-                                    .align(Alignment.TopCenter)
-                                    .offset(y = 5.dp)
-                                    .clip(RoundedCornerShape(8.dp))
-                                    .background(Color.White.copy(alpha = 0.35f))
-                            )
                             Icon(
                                 painter = painterResource(R.drawable.ic_handshake),
                                 contentDescription = "Checkpoint",
                                 tint = Color.White,
-                                modifier = Modifier.size(36.dp)
+                                modifier = Modifier.size(32.dp)
                             )
                         }
                     }
                 }
 
                 NodeIconType.REST_AREA -> {
-                    Surface(
-                        shape = CircleShape,
-                        color = LeafSoftBg,
-                        border = BorderStroke(3.dp, LeafGreen),
-                        shadowElevation = 5.dp,
+                    // Clean Botanical Rest Coin
+                    Box(
                         modifier = Modifier
-                            .size(72.dp)
-                            .bouncyClick(scaleDown = 0.88f, onClick = onClick)
+                            .size(width = 62.dp, height = 67.dp)
+                            .bouncyClick(scaleDown = 0.90f, onClick = onClick),
+                        contentAlignment = Alignment.TopCenter
                     ) {
-                        Box(contentAlignment = Alignment.Center) {
+                        Box(
+                            modifier = Modifier
+                                .size(62.dp)
+                                .offset(y = 5.dp)
+                                .clip(CircleShape)
+                                .background(Color(0xFFCDE2BF))
+                        )
+                        Box(
+                            modifier = Modifier
+                                .size(62.dp)
+                                .clip(CircleShape)
+                                .background(LeafSoftBg),
+                            contentAlignment = Alignment.Center
+                        ) {
                             Icon(
                                 painter = painterResource(R.drawable.ic_gas_station),
                                 contentDescription = "Rest Area",
                                 tint = ForestBanner,
-                                modifier = Modifier.size(34.dp)
+                                modifier = Modifier.size(28.dp)
                             )
                         }
                     }
@@ -955,10 +886,10 @@ fun StageNodeRow(
             }
         }
 
-        // 3. FLOATING STAGE POPUP OVERLAY
+        // FLOATING STAGE POPUP OVERLAY
         if (isPopupActive) {
             val density = LocalDensity.current
-            val offsetY = remember(density) { with(density) { 74.dp.roundToPx() } }
+            val offsetY = remember(density) { with(density) { 68.dp.roundToPx() } }
 
             Popup(
                 alignment = Alignment.TopCenter,

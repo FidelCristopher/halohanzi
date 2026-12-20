@@ -3,55 +3,307 @@ package com.example.chineselearning.ui.components
 import androidx.compose.foundation.Canvas
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.Path
+import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.unit.dp
-import com.example.chineselearning.ui.theme.BotanicalCanvas
-import com.example.chineselearning.ui.theme.BotanicalCloudTint
 import com.example.chineselearning.ui.theme.BotanicalLimeTop
 import com.example.chineselearning.ui.theme.BotanicalMintMid
 
 /**
- * Shared HaloHanzi Fresh Botanical Lime-Mint top ambient sky backdrop
- * fading smoothly into BotanicalCanvas, layered with delicate translucent cloud silhouettes.
+ * Shared HaloHanzi Fresh Botanical Lime-Mint ambient sky backdrop
+ * featuring soft lime-mint top glow, gentle sunlit edge aura, and dreamy
+ * layered pastel mint-white cloud silhouettes.
  */
 @Composable
 fun BotanicalSkyBackdrop(modifier: Modifier = Modifier) {
     Canvas(modifier = modifier) {
+        // Primary soft lime-mint sky gradient fading smoothly into crisp white
         drawRect(
             brush = Brush.verticalGradient(
                 colorStops = arrayOf(
                     0.0f to BotanicalLimeTop,
-                    0.42f to BotanicalMintMid,
-                    0.82f to BotanicalCanvas,
-                    1.0f to BotanicalCanvas.copy(alpha = 0f)
+                    0.26f to BotanicalMintMid,
+                    0.58f to Color(0xFFF6FCEB),
+                    0.86f to Color.White,
+                    1.0f to Color.White.copy(alpha = 0f)
                 )
             )
         )
 
-        // Subtle sunlit radial glow at top-right
+        // Subtle sunlit white highlight near upper-right
         drawCircle(
             brush = Brush.radialGradient(
                 colors = listOf(
-                    Color(0x66FFFFFF),
+                    Color(0x99FFFFFF),
                     Color.Transparent
                 ),
-                center = Offset(size.width * 0.86f, size.height * 0.14f),
-                radius = size.width * 0.45f
+                center = Offset(size.width * 0.64f, size.height * 0.14f),
+                radius = size.width * 0.38f
             ),
-            radius = size.width * 0.45f,
-            center = Offset(size.width * 0.86f, size.height * 0.14f)
+            radius = size.width * 0.38f,
+            center = Offset(size.width * 0.64f, size.height * 0.14f)
         )
 
-        // Delicate translucent cloud silhouettes
-        val cloudColor = BotanicalCloudTint.copy(alpha = 0.55f)
-        drawCircle(color = cloudColor, radius = 26.dp.toPx(), center = Offset(size.width * 0.14f, size.height * 0.48f))
-        drawCircle(color = cloudColor, radius = 34.dp.toPx(), center = Offset(size.width * 0.22f, size.height * 0.46f))
-        drawCircle(color = cloudColor, radius = 22.dp.toPx(), center = Offset(size.width * 0.30f, size.height * 0.49f))
+        // Soft lime edge mist on upper-left and mid-right
+        drawCircle(
+            brush = Brush.radialGradient(
+                colors = listOf(
+                    Color(0x45C5EC84),
+                    Color.Transparent
+                ),
+                center = Offset(size.width * 0.04f, size.height * 0.36f),
+                radius = size.width * 0.42f
+            ),
+            radius = size.width * 0.42f,
+            center = Offset(size.width * 0.04f, size.height * 0.36f)
+        )
 
-        drawCircle(color = cloudColor.copy(alpha = 0.48f), radius = 28.dp.toPx(), center = Offset(size.width * 0.72f, size.height * 0.64f))
-        drawCircle(color = cloudColor.copy(alpha = 0.48f), radius = 38.dp.toPx(), center = Offset(size.width * 0.82f, size.height * 0.62f))
-        drawCircle(color = cloudColor.copy(alpha = 0.48f), radius = 24.dp.toPx(), center = Offset(size.width * 0.91f, size.height * 0.65f))
+        drawCircle(
+            brush = Brush.radialGradient(
+                colors = listOf(
+                    Color(0x40C5EC84),
+                    Color.Transparent
+                ),
+                center = Offset(size.width * 0.96f, size.height * 0.42f),
+                radius = size.width * 0.44f
+            ),
+            radius = size.width * 0.44f,
+            center = Offset(size.width * 0.96f, size.height * 0.42f)
+        )
+
+        // Dreamy layered pastel mint-white clouds
+        drawBotanicalCloud(
+            centerX = size.width * 0.21f,
+            centerY = size.height * 0.44f,
+            scale = 1.0f,
+            baseColor = Color(0xFFF3FBE8),
+            shadowColor = Color(0xFFDDF0C7)
+        )
+        drawBotanicalCloud(
+            centerX = size.width * 0.72f,
+            centerY = size.height * 0.56f,
+            scale = 1.25f,
+            baseColor = Color(0xFFF4FCEB),
+            shadowColor = Color(0xFFE0F2CC)
+        )
+        drawBotanicalCloud(
+            centerX = size.width * 0.16f,
+            centerY = size.height * 0.78f,
+            scale = 1.35f,
+            baseColor = Color(0xFFF4FAEE),
+            shadowColor = Color(0xFFE3F2D4)
+        )
+        drawBotanicalCloud(
+            centerX = size.width * 0.84f,
+            centerY = size.height * 0.86f,
+            scale = 1.1f,
+            baseColor = Color(0xFFF3FAEC),
+            shadowColor = Color(0xFFE1F1D0)
+        )
     }
+}
+
+private fun DrawScope.drawBotanicalCloud(
+    centerX: Float,
+    centerY: Float,
+    scale: Float,
+    baseColor: Color,
+    shadowColor: Color
+) {
+    val u = 18.dp.toPx() * scale
+    // Soft mint-tinted underside shadow
+    drawCircle(color = shadowColor, radius = u * 0.85f, center = Offset(centerX - u * 1.15f, centerY + u * 0.30f))
+    drawCircle(color = shadowColor, radius = u * 1.10f, center = Offset(centerX, centerY + u * 0.18f))
+    drawCircle(color = shadowColor, radius = u * 0.90f, center = Offset(centerX + u * 1.18f, centerY + u * 0.30f))
+    drawRoundRect(
+        color = shadowColor,
+        topLeft = Offset(centerX - u * 1.65f, centerY + u * 0.20f),
+        size = Size(u * 3.30f, u * 0.82f),
+        cornerRadius = CornerRadius(u * 0.45f, u * 0.45f)
+    )
+
+    // Fluffy upper cloud puffs
+    drawCircle(color = baseColor, radius = u * 0.82f, center = Offset(centerX - u * 1.15f, centerY + u * 0.16f))
+    drawCircle(color = baseColor, radius = u * 1.15f, center = Offset(centerX - u * 0.12f, centerY - u * 0.12f))
+    drawCircle(color = baseColor, radius = u * 0.96f, center = Offset(centerX + u * 0.86f, centerY + u * 0.04f))
+    drawCircle(color = baseColor, radius = u * 0.72f, center = Offset(centerX + u * 1.48f, centerY + u * 0.26f))
+    drawRoundRect(
+        color = baseColor,
+        topLeft = Offset(centerX - u * 1.68f, centerY + u * 0.10f),
+        size = Size(u * 3.45f, u * 0.76f),
+        cornerRadius = CornerRadius(u * 0.40f, u * 0.40f)
+    )
+}
+
+/**
+ * Lush rolling botanical green hills with layered bushes and cartoon shade trees
+ * anchored at the bottom of the Learning Path screen.
+ */
+@Composable
+fun BotanicalHillsFooter(modifier: Modifier = Modifier) {
+    Canvas(modifier = modifier) {
+        val w = size.width
+        val h = size.height
+
+        // 1. Subtle distant horizon bushes along the hill ridge
+        val distantBush = Color(0xFF83CE2E)
+        val midBush = Color(0xFF63B420)
+        val deepBush = Color(0xFF499315)
+
+        // Left small bush cluster
+        drawCircle(color = midBush, radius = 14.dp.toPx(), center = Offset(w * 0.19f, h * 0.65f))
+        drawCircle(color = distantBush, radius = 10.dp.toPx(), center = Offset(w * 0.21f, h * 0.63f))
+
+        // Mid-right rolling hedge bushes
+        drawCircle(color = midBush, radius = 15.dp.toPx(), center = Offset(w * 0.54f, h * 0.66f))
+        drawCircle(color = distantBush, radius = 17.dp.toPx(), center = Offset(w * 0.60f, h * 0.63f))
+        drawCircle(color = midBush, radius = 14.dp.toPx(), center = Offset(w * 0.65f, h * 0.65f))
+        drawCircle(color = distantBush, radius = 18.dp.toPx(), center = Offset(w * 0.72f, h * 0.61f))
+        drawCircle(color = midBush, radius = 16.dp.toPx(), center = Offset(w * 0.78f, h * 0.63f))
+        drawCircle(color = deepBush, radius = 14.dp.toPx(), center = Offset(w * 0.84f, h * 0.62f))
+        drawCircle(color = distantBush, radius = 17.dp.toPx(), center = Offset(w * 0.92f, h * 0.59f))
+
+        // 2. Left small lush cartoon tree
+        drawLushTree(
+            baseX = w * 0.08f,
+            baseY = h * 0.66f,
+            scale = 0.62f
+        )
+
+        // 3. Right large lush cartoon shade tree
+        drawLushTree(
+            baseX = w * 0.90f,
+            baseY = h * 0.61f,
+            scale = 1.18f
+        )
+
+        // Tiny cozy wooden stump / bench accent beside the right tree
+        val stumpW = 20.dp.toPx()
+        val stumpH = 11.dp.toPx()
+        drawRoundRect(
+            color = Color(0xFF7B4A26),
+            topLeft = Offset(w * 0.83f, h * 0.59f),
+            size = Size(stumpW, stumpH),
+            cornerRadius = CornerRadius(3.dp.toPx(), 3.dp.toPx())
+        )
+        drawRoundRect(
+            color = Color(0xFF9C6235),
+            topLeft = Offset(w * 0.825f, h * 0.575f),
+            size = Size(stumpW * 1.08f, 4.5.dp.toPx()),
+            cornerRadius = CornerRadius(2.5.dp.toPx(), 2.5.dp.toPx())
+        )
+
+        // 4. Back sunlit rolling hill
+        val backHill = Path().apply {
+            moveTo(0f, h * 0.67f)
+            cubicTo(
+                w * 0.24f, h * 0.58f,
+                w * 0.52f, h * 0.70f,
+                w, h * 0.59f
+            )
+            lineTo(w, h)
+            lineTo(0f, h)
+            close()
+        }
+        drawPath(
+            path = backHill,
+            brush = Brush.verticalGradient(
+                colors = listOf(Color(0xFFA8E23D), Color(0xFF7FC71F)),
+                startY = h * 0.58f,
+                endY = h
+            )
+        )
+
+        // 5. Front rich meadow hill
+        val frontHill = Path().apply {
+            moveTo(0f, h * 0.65f)
+            cubicTo(
+                w * 0.30f, h * 0.60f,
+                w * 0.64f, h * 0.74f,
+                w, h * 0.66f
+            )
+            lineTo(w, h)
+            lineTo(0f, h)
+            close()
+        }
+        drawPath(
+            path = frontHill,
+            brush = Brush.verticalGradient(
+                colors = listOf(Color(0xFF9AD632), Color(0xFF76BD1D)),
+                startY = h * 0.62f,
+                endY = h
+            )
+        )
+    }
+}
+
+private fun DrawScope.drawLushTree(
+    baseX: Float,
+    baseY: Float,
+    scale: Float
+) {
+    val u = 22.dp.toPx() * scale
+    val trunkDark = Color(0xFF5D351A)
+    val trunkWarm = Color(0xFF7C4A27)
+
+    // Slightly curved warm brown trunk & upper branches
+    val trunkPath = Path().apply {
+        moveTo(baseX - u * 0.18f, baseY)
+        quadraticTo(baseX - u * 0.10f, baseY - u * 0.75f, baseX - u * 0.38f, baseY - u * 1.45f)
+        lineTo(baseX - u * 0.14f, baseY - u * 1.50f)
+        quadraticTo(baseX + u * 0.08f, baseY - u * 0.85f, baseX + u * 0.18f, baseY)
+        close()
+    }
+    drawPath(path = trunkPath, color = trunkDark)
+
+    // Branch strokes
+    drawLine(
+        color = trunkWarm,
+        start = Offset(baseX - u * 0.08f, baseY - u * 0.90f),
+        end = Offset(baseX - u * 0.65f, baseY - u * 1.45f),
+        strokeWidth = u * 0.16f,
+        cap = StrokeCap.Round
+    )
+    drawLine(
+        color = trunkWarm,
+        start = Offset(baseX - u * 0.02f, baseY - u * 0.95f),
+        end = Offset(baseX + u * 0.36f, baseY - u * 1.50f),
+        strokeWidth = u * 0.15f,
+        cap = StrokeCap.Round
+    )
+
+    // Layered leafy canopy puffs (deep shadow -> vibrant mid leaf -> sunlit lime crown)
+    val leafDeep = Color(0xFF479416)
+    val leafMid = Color(0xFF6BC224)
+    val leafSun = Color(0xFF9AE03A)
+    val leafGlow = Color(0xFFB7EE56)
+
+    val cx = baseX - u * 0.32f
+    val cy = baseY - u * 2.05f
+
+    // Back deep shadow puffs
+    drawCircle(color = leafDeep, radius = u * 0.88f, center = Offset(cx - u * 0.68f, cy + u * 0.36f))
+    drawCircle(color = leafDeep, radius = u * 0.92f, center = Offset(cx + u * 0.56f, cy + u * 0.32f))
+    drawCircle(color = leafDeep, radius = u * 0.98f, center = Offset(cx, cy + u * 0.44f))
+
+    // Vibrant mid-tone foliage
+    drawCircle(color = leafMid, radius = u * 0.82f, center = Offset(cx - u * 0.72f, cy + u * 0.10f))
+    drawCircle(color = leafMid, radius = u * 0.86f, center = Offset(cx + u * 0.58f, cy + u * 0.06f))
+    drawCircle(color = leafMid, radius = u * 0.98f, center = Offset(cx - u * 0.04f, cy - u * 0.02f))
+
+    // Sunlit lime upper crown puffs
+    drawCircle(color = leafSun, radius = u * 0.68f, center = Offset(cx - u * 0.48f, cy - u * 0.38f))
+    drawCircle(color = leafSun, radius = u * 0.72f, center = Offset(cx + u * 0.34f, cy - u * 0.36f))
+    drawCircle(color = leafSun, radius = u * 0.66f, center = Offset(cx - u * 0.04f, cy - u * 0.68f))
+
+    // Delicate sunlit highlight tips
+    drawCircle(color = leafGlow, radius = u * 0.34f, center = Offset(cx - u * 0.46f, cy - u * 0.52f))
+    drawCircle(color = leafGlow, radius = u * 0.36f, center = Offset(cx + u * 0.02f, cy - u * 0.78f))
+    drawCircle(color = leafGlow, radius = u * 0.30f, center = Offset(cx + u * 0.42f, cy - u * 0.44f))
 }
