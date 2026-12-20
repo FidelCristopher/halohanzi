@@ -1493,6 +1493,105 @@ val hsk4UnitsPart2: List<UnitCourse> by lazy {
                     exercisesPart2 = bab95Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 96: Hukum, Aturan & Ketertiban Umum (法律法规、制度规范与秩序)
+        UnitCourse(
+            id = "unit_96",
+            unitNumber = 96,
+            title = "Hukum, Aturan & Ketertiban Umum",
+            subtitle = "Undang-undang, hak dan kewajiban warga, keadilan, ketertiban, kontrak, dan kepatuhan aturan",
+            bannerTitle = "Hukum & Ketertiban",
+            emoji = "⚖️",
+            level = "Level 96 (HSK 4)",
+            story = stories.getOrElse(95) { stories.first() },
+            nodes = listOf(
+                PathNode("u96_n1", "Prosedur, Keamanan & Hukum", Color(0xFF7C3AED), NodeIconType.CAP, isCompleted = false, lessonId = "u96_l1"),
+                PathNode("u96_n2", "Hak Warga & Lalu Lintas", Color(0xFF7C3AED), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u96_l2"),
+                PathNode("u96_n3", "Batas Waktu & Tata Tertib", Color(0xFF7C3AED), NodeIconType.CAP, isCompleted = false, lessonId = "u96_l3"),
+                PathNode("u96_n4", "Izin, Disiplin & Standar", Color(0xFF7C3AED), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u96_l4"),
+                PathNode("u96_n5", "Regulasi Resmi & Keadilan", Color(0xFF7C3AED), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u96_l5"),
+                PathNode("u96_n6", "Kuis Cerita Bab 96", Color(0xFF7C3AED), NodeIconType.BOOK, isCompleted = false, lessonId = "u96_l1"),
+                PathNode("u96_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u96_l1"),
+                PathNode("u96_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u96_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u96_l1",
+                    title = "Fondasi Kosakata Inti Bab 96",
+                    subtitle = "Kosakata 办公, 刀, 儿童, dan 法",
+                    grammarNote = "Fondasi regulasi & perlindungan hukum: 办公 (bàngōng - urusan resmi), 刀 (dāo - pisau), 儿童 (értóng - anak-anak), 法 (fǎ - hukum). Pola: 严禁..., 受到法律保护, 被依法追究责任.",
+                    newWords = listOf(
+                        Word("w96_1", "办公", "bàngōng", "Urusan resmi / bekerja", "Kerja", "政务中心工作人员严格依法规范办公。", "Zhèngwù zhōngxīn gōngzuòrényuán yángé yīfǎ guīfàn bàngōng.", "Petugas layanan publik bekerja tertib sesuai hukum."),
+                        Word("w96_2", "刀", "dāo", "Pisau / benda tajam", "Benda", "安检规定严禁乘客携带水果刀上车。", "Ānjiǎn guīdìng yánjìn chéngkè xiédài shuǐguǒ dāo shàngchē.", "Aturan keamanan melarang keras penumpang membawa pisau naik kereta."),
+                        Word("w96_3", "儿童", "értóng", "Anak-anak", "Benda", "儿童的合法权益受到国家法律保护。", "Értóng de héfǎ quányì shòudào guójiā fǎlǜ bǎohù.", "Hak sah anak-anak dilindungi penuh oleh hukum negara."),
+                        Word("w96_4", "法", "fǎ", "Hukum / undang-undang", "Benda", "违法行为将被依法追究相应责任。", "Wéifǎ xíngwéi jiāng bèi yīfǎ zhuījiū xiāngyìng zérèn.", "Pelanggaran hukum akan ditindak sesuai tanggung jawab hukum.")
+                    ),
+                    exercises = bab96Stage1Part1Exercises,
+                    exercisesPart1 = bab96Stage1Part1Exercises,
+                    exercisesPart2 = bab96Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u96_l2",
+                    title = "Ekspansi Konteks & Kolokasi Bab 96",
+                    subtitle = "Kosakata 法律, 交警, 禁止, dan 俩",
+                    grammarNote = "Kesetaraan hukum & ketertiban lalu lintas: 法律 (fǎlǜ - hukum), 交警 (jiāojǐng - polisi lalu lintas), 禁止 (jìnzhǐ - melarang), 俩 (liǎ - berdua). Bedakan 必须 (wajib mutlak) vs 应当 (sepatutnya).",
+                    newWords = listOf(
+                        Word("w96_5", "法律", "fǎlǜ", "Hukum / peraturan", "Benda", "在法律面前，每个人都享有平等的权利。", "Zài fǎlǜ miànqián, měigè rén dōu xiǎngyǒu píngděng de quánlì.", "Di hadapan hukum, setiap orang memiliki hak yang setara."),
+                        Word("w96_6", "交警", "jiāojǐng", "Polisi lalu lintas", "Benda", "交警在路口指挥车辆，维护交通秩序。", "Jiāojǐng zài lùkǒu zhǐhuī chēliàng, wéihù jiāotōng zhìxù.", "Polisi lalu lintas mengatur kendaraan demi menjaga ketertiban."),
+                        Word("w96_7", "禁止", "jìnzhǐ", "Melarang", "Kerja", "医院和图书馆等公共场所禁止吸烟。", "Yīyuàn hé túshūguǎn děng gōnggòng chǎngsuǒ jìnzhǐ xīyān.", "Tempat umum seperti rumah sakit dan perpustakaan melarang merokok."),
+                        Word("w96_8", "俩", "liǎ", "Berdua / keduanya", "Bilangan", "他们俩依照规定公平解决了纠纷。", "Tāmen liǎ yīzhào guīdìng gōngpíng jiějué le jiūfēn.", "Mereka berdua menyelesaikan perselisihan secara adil sesuai aturan.")
+                    ),
+                    exercises = bab96Stage2Part1Exercises,
+                    exercisesPart1 = bab96Stage2Part1Exercises,
+                    exercisesPart2 = bab96Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u96_l3",
+                    title = "Aplikasi Kalimat & Wacana Bab 96",
+                    subtitle = "Kosakata 剩, 世纪, 顺序, dan 死",
+                    grammarNote = "Tata tertib pelayanan & supremasi hukum: 剩 (shèng - tersisa), 世纪 (shìjì - abad), 顺序 (shùnxù - urutan), 死 (sǐ - kaku/mati). Gunakan 按照先后顺序排队 untuk budaya antre tertib.",
+                    newWords = listOf(
+                        Word("w96_9", "剩", "shèng", "Tersisa", "Kerja", "申报截止时间只剩三天，请及时办理。", "Shēnbào jiézhǐ shíjiān zhǐ shèng sāntiān, qǐng jíshí bànlǐ.", "Batas waktu pelaporan tinggal tiga hari, harap segera diurus."),
+                        Word("w96_10", "世纪", "shìjì", "Abad", "Benda", "二十一世纪以来，信息保护制度日益完善。", "Èrshíyī shìjì yǐlái, xìnxī bǎohù zhìdù rìyì wánshàn.", "Sejak abad ke-21, sistem perlindungan informasi kian sempurna."),
+                        Word("w96_11", "顺序", "shùnxù", "Urutan / antrean", "Benda", "请大家按照先后顺序排队，不要插队。", "Qǐng dàjiā ànzhào xiānhòu shùnxù páiduì, búyào chāduì.", "Harap semua mengantre sesuai urutan dan tidak menyerobot."),
+                        Word("w96_12", "死", "sǐ", "Kaku / mati", "Sifat", "规则必须遵守，但执行方法不能太死。", "Guīzé bìxū zūnshǒu, dàn zhíxíng fāngfǎ bùnéng tài sǐ.", "Aturan wajib dipatuhi, tetapi pelaksanaannya tidak boleh terlalu kaku.")
+                    ),
+                    exercises = bab96Stage3Part1Exercises,
+                    exercisesPart1 = bab96Stage3Part1Exercises,
+                    exercisesPart2 = bab96Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u96_l4",
+                    title = "Pendalaman Nuansa & Struktur Bab 96",
+                    subtitle = "Kosakata 许多, 允许, 早餐, dan 正常",
+                    grammarNote = "Izin, disiplin & standar ruang publik: 许多 (xǔduō - banyak sekali), 允许 (yǔnxǔ - mengizinkan), 早餐 (zǎocān - sarapan), 正常 (zhèngcháng - normal). Pola: 任何人都必须... / 不得...",
+                    newWords = listOf(
+                        Word("w96_13", "许多", "xǔduō", "Banyak sekali", "Bilangan", "许多市民参加了社区举办的普法讲座。", "Xǔduō shìmín cānjiā le shèqū jǔbàn de pǔfǎ jiǎngzuò.", "Banyak sekali warga mengikuti seminar penyuluhan hukum."),
+                        Word("w96_14", "允许", "yǔnxǔ", "Mengizinkan", "Kerja", "未经书面允许，不得随意复制本文件。", "Wèijīng shūmiàn yǔnxǔ, bùdé suíyì fùzhì běn wénjiàn.", "Tanpa izin tertulis, dilarang menyalin dokumen ini sembarangan."),
+                        Word("w96_15", "早餐", "zǎocān", "Sarapan", "Benda", "所有早餐店都必须符合食品安全标准。", "Suǒyǒu zǎocān diàn dōu bìxū fúhé shípǐn ānquán biāozhǔn.", "Semua kedai sarapan wajib memenuhi standar keamanan pangan."),
+                        Word("w96_16", "正常", "zhèngcháng", "Normal / teratur", "Sifat", "任何人不得干扰公共机构的正常秩序。", "Rènhé rén bùdé gānrǎo gōnggòng jīgòu de zhèngcháng zhìxù.", "Siapa pun tidak boleh mengganggu ketertiban normal instansi publik.")
+                    ),
+                    exercises = bab96Stage4Part1Exercises,
+                    exercisesPart1 = bab96Stage4Part1Exercises,
+                    exercisesPart2 = bab96Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u96_l5",
+                    title = "Sintesis & Evaluasi Akhir Bab 96",
+                    subtitle = "Kosakata 正好, 正确, 正式, dan 左右",
+                    grammarNote = "Sintesis regulasi resmi & pembelaan hak: 正好 (zhènghǎo - kebetulan/tepat), 正确 (zhèngquè - benar), 正式 (zhèngshì - resmi/formal), 左右 (zuǒyòu - sekitar/kiri-kanan).",
+                    newWords = listOf(
+                        Word("w96_17", "正好", "zhènghǎo", "Kebetulan / tepat sekali", "Keterangan", "今天正好是宪法日，学校举办法治宣传展。", "Jīntiān zhènghǎo shì xiànfǎrì, xuéxiào jǔbàn fǎzhì xuānchuán zhǎn.", "Kebetulan hari ini Hari Konstitusi, sekolah menggelar pameran hukum."),
+                        Word("w96_18", "正确", "zhèngquè", "Benar / tepat", "Sifat", "公民应当采取正确合法的途径维护权利。", "Gōngmín yīngdāng cǎiqǔ zhèngquè héfǎ de tújìng wéihù quánlì.", "Warga sepatutnya menempuh jalur benar dan sah untuk membela hak."),
+                        Word("w96_19", "正式", "zhèngshì", "Resmi / formal", "Sifat", "新的交通安全法规将于下月正式实施。", "Xīn de jiāotōng ānquán fǎguī jiāng yú xiàyuè zhèngshì shíshī.", "Peraturan lalu lintas baru akan resmi diberlakukan bulan depan."),
+                        Word("w96_20", "左右", "zuǒyòu", "Sekitar / kiri-kanan", "Benda", "过马路时必须注意观察左右来往车辆。", "Guò mǎlù shí bìxū zhùyì guānchá zuǒyòu láiwǎng chēliàng.", "Saat menyeberang jalan wajib memperhatikan kendaraan kiri dan kanan.")
+                    ),
+                    exercises = bab96Stage5Part1Exercises,
+                    exercisesPart1 = bab96Stage5Part1Exercises,
+                    exercisesPart2 = bab96Stage5Part2Exercises
+                )
+            )
         )
     )
 }
