@@ -998,6 +998,105 @@ val hsk4UnitsPart2: List<UnitCourse> by lazy {
                     exercisesPart2 = bab90Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 91: Film, Musik & Seni Pertunjukan (影视音乐、舞台演出与娱乐)
+        UnitCourse(
+            id = "unit_91",
+            unitNumber = 91,
+            title = "Film, Musik & Seni Pertunjukan",
+            subtitle = "Perfilman, musik, konser, teater, akting, hiburan, dan apresiasi karya pertunjukan",
+            bannerTitle = "Film, Musik & Pentas",
+            emoji = "🎭",
+            level = "Level 91 (HSK 4)",
+            story = stories.getOrElse(90) { stories.first() },
+            nodes = listOf(
+                PathNode("u91_n1", "Naskah, Akting & Serial TV", Color(0xFF7C3AED), NodeIconType.CAP, isCompleted = false, lessonId = "u91_l1"),
+                PathNode("u91_n2", "Piano, Vokal & Teater", Color(0xFF7C3AED), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u91_l2"),
+                PathNode("u91_n3", "Gedung Teater & Alat Musik", Color(0xFF7C3AED), NodeIconType.CAP, isCompleted = false, lessonId = "u91_l3"),
+                PathNode("u91_n4", "Panggung, Bintang & Peran", Color(0xFF7C3AED), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u91_l4"),
+                PathNode("u91_n5", "Konser, Pentas & Rekreasi", Color(0xFF7C3AED), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u91_l5"),
+                PathNode("u91_n6", "Kuis Cerita Bab 91", Color(0xFF7C3AED), NodeIconType.BOOK, isCompleted = false, lessonId = "u91_l1"),
+                PathNode("u91_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u91_l1"),
+                PathNode("u91_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u91_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u91_l1",
+                    title = "Fondasi Kosakata Inti Bab 91",
+                    subtitle = "Kosakata 按照, 表现, 不断, dan 电视剧",
+                    grammarNote = "Fondasi ulasan karya seni & layar kaca: 按照 (ànzhào - berdasarkan/sesuai), 表现 (biǎoxiàn - penampilan/akting), 不断 (búduàn - terus-menerus), 电视剧 (diànshìjù - serial TV/drama). Pola: 按照 + standar/rencana + kata kerja.",
+                    newWords = listOf(
+                        Word("w91_1", "按照", "ànzhào", "Berdasarkan / sesuai", "Preposisi", "演员们按照剧本的要求认真排练。", "Yǎnyuánmen ànzhào jùběn de yāoqiú rènzhēn páiliàn.", "Para aktor berlatih sungguh-sungguh sesuai tuntutan naskah."),
+                        Word("w91_2", "表现", "biǎoxiàn", "Penampilan / ekspresi", "Kerja", "这位年轻演员在剧中的表现非常出色。", "Zhè wèi niánqīng yǎnyuán zài jùzhōng de biǎoxiàn fēicháng chūsè.", "Penampilan aktor muda ini dalam drama sangat luar biasa."),
+                        Word("w91_3", "不断", "búduàn", "Terus-menerus", "Keterangan", "精彩的表演赢得了观众不断的掌声。", "Jīngcǎi de biǎoyǎn yíngdé le guānzhòng búduàn de zhǎngshēng.", "Penampilan memukau meraih tepuk tangan penonton terus-menerus."),
+                        Word("w91_4", "电视剧", "diànshìjù", "Serial TV / drama", "Benda", "这部历史电视剧的剧情紧凑又感人。", "Zhè bù lìshǐ diànshìjù de jùqíng jǐncòu yòu gǎnrén.", "Alur cerita serial TV sejarah ini padat dan menyentuh.")
+                    ),
+                    exercises = bab91Stage1Part1Exercises,
+                    exercisesPart1 = bab91Stage1Part1Exercises,
+                    exercisesPart2 = bab91Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u91_l2",
+                    title = "Ekspansi Konteks & Kolokasi Bab 91",
+                    subtitle = "Kosakata 钢琴, 歌声, 话剧, dan 京剧",
+                    grammarNote = "Musik & seni panggung klasik: 钢琴 (gāngqín - piano), 歌声 (gēshēng - suara nyanyian), 话剧 (huàjù - drama panggung), 京剧 (jīngjù - opera Peking). Gunakan 弹钢琴 (bermain piano) dan 看话剧/京剧.",
+                    newWords = listOf(
+                        Word("w91_5", "钢琴", "gāngqín", "Piano", "Benda", "妹妹每天坚持练习弹钢琴一个小时。", "Mèimei měitiān jiānchí liànxí tán gāngqín yí ge xiǎoshí.", "Adik perempuan tekun berlatih piano satu jam setiap hari."),
+                        Word("w91_6", "歌声", "gēshēng", "Suara nyanyian", "Benda", "她清亮甜美的歌声打动了所有听众。", "Tā qīngliàng tiánměi de gēshēng dǎdòng le suǒyǒu tīngzhòng.", "Suara nyanyiannya yang merdu menyentuh seluruh pendengar."),
+                        Word("w91_7", "话剧", "huàjù", "Drama panggung / teater", "Benda", "周末我们去市中心看了一场经典话剧。", "Zhōumò wǒmen qù shìzhōngxīn kàn le yì chǎng jīngdiǎn huàjù.", "Akhir pekan kami menonton drama panggung klasik di pusat kota."),
+                        Word("w91_8", "京剧", "jīngjù", "Opera Peking", "Benda", "京剧是极具代表性的中国传统艺术。", "Jīngjù shì jíjù dàibiǎoxìng de Zhōngguó chuántǒng yìshù.", "Opera Peking adalah seni tradisional Tiongkok yang sangat khas.")
+                    ),
+                    exercises = bab91Stage2Part1Exercises,
+                    exercisesPart1 = bab91Stage2Part1Exercises,
+                    exercisesPart2 = bab91Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u91_l3",
+                    title = "Aplikasi Kalimat & Wacana Bab 91",
+                    subtitle = "Kosakata 剧院, 起到, 琴, dan 售票员",
+                    grammarNote = "Lokasi pentas & peran musik: 剧院 (jùyuàn - gedung teater), 起到 (qǐdào - memainkan peran/memberi efek), 琴 (qín - alat musik petik/tuts), 售票员 (shòupiàoyuán - penjual tiket). Pola: 起到...的作用.",
+                    newWords = listOf(
+                        Word("w91_9", "剧院", "jùyuàn", "Gedung teater", "Benda", "这座新剧院的灯光和音响效果都很好。", "Zhè zuò xīn jùyuàn de dēngguāng hé yīnxiǎng xiàoguǒ dōu hěn hǎo.", "Efek pencahayaan dan audio gedung teater baru ini sangat baik."),
+                        Word("w91_10", "起到", "qǐdào", "Memainkan peran / berefek", "Kerja", "柔和的背景音乐起到了很好的放松作用。", "Róuhé de bèijǐng yīnyuè qǐdào le hěn hǎo de fàngsōng zuòyòng.", "Musik latar yang lembut memberi efek relaksasi yang baik."),
+                        Word("w91_11", "琴", "qín", "Alat musik (piano/kecapi)", "Benda", "爷爷年轻时会拉胡琴，也会弹古琴。", "Yéye niánqīng shí huì lā húqín, yě huì tán gǔqín.", "Saat muda kakek bisa menggesek huqin dan memetik guqin."),
+                        Word("w91_12", "售票员", "shòupiàoyuán", "Penjual tiket", "Benda", "售票员热情地帮我们选了视野好的座位。", "Shòupiàoyuán rèqíng de bāng wǒmen xuǎn le shìyě hǎo de zuòwèi.", "Penjual tiket dengan ramah memilihkan kursi bersudut pandang bagus.")
+                    ),
+                    exercises = bab91Stage3Part1Exercises,
+                    exercisesPart1 = bab91Stage3Part1Exercises,
+                    exercisesPart2 = bab91Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u91_l4",
+                    title = "Pendalaman Nuansa & Struktur Bab 91",
+                    subtitle = "Kosakata 台, 为, 星星, dan 演",
+                    grammarNote = "Panggung & seni peran: 台 (tái - panggung / kata satuan perangkat), 为 (wéi - menjadi/sebagai), 星星 (xīngxing - bintang), 演 (yǎn - berakting/memerankan). Pola: 在台上演出, 以...为主.",
+                    newWords = listOf(
+                        Word("w91_13", "台", "tái", "Panggung / unit perangkat", "Benda", "幕布拉开后，演员们自信地走上了台。", "Mùbù lākāi hòu, yǎnyuánmen zìxìn de zǒu shàng le tái.", "Setelah tirai dibuka, para aktor melangkah percaya diri ke panggung."),
+                        Word("w91_14", "为", "wéi", "Menjadi / sebagai", "Kerja", "这场音乐会以古典交响乐曲目为主。", "Zhè chǎng yīnyuèhuì yǐ gǔdiǎn jiāoxiǎngyuè qǔmù wéizhǔ.", "Konser ini berfokus pada repertoar simfoni klasik."),
+                        Word("w91_15", "星星", "xīngxing", "Bintang", "Benda", "露天演唱会的夜空中闪烁着明亮的星星。", "Lùtiān yǎnchànghuì de yèkōng zhōng shǎnshuò zhe míngliàng de xīngxing.", "Di langit malam konser terbuka berkelap-kelip bintang terang."),
+                        Word("w91_16", "演", "yǎn", "Berakting / memerankan", "Kerja", "她把剧中的母亲角色演得十分生动感人。", "Tā bǎ jùzhōng de mǔqīn juésè yǎn de shífēn shēngdòng gǎnrén.", "Dia memerankan tokoh ibu dalam drama dengan sangat hidup.")
+                    ),
+                    exercises = bab91Stage4Part1Exercises,
+                    exercisesPart1 = bab91Stage4Part1Exercises,
+                    exercisesPart2 = bab91Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u91_l5",
+                    title = "Sintesis & Evaluasi Akhir Bab 91",
+                    subtitle = "Kosakata 演唱, 演出, 游玩, dan 作为",
+                    grammarNote = "Sintesis pertunjukan, konser & hiburan: 演唱 (yǎnchàng - tampil menyanyi), 演出 (yǎnchū - pertunjukan/pementasan), 游玩 (yóuwán - berekreasi), 作为 (zuòwéi - sebagai). Pola: 作为 + identitas/peran, ...",
+                    newWords = listOf(
+                        Word("w91_17", "演唱", "yǎnchàng", "Tampil menyanyi", "Kerja", "合唱团深情演唱了一首传统民歌。", "Héchàngtuán shēnqíng yǎnchàng le yì shǒu chuántǒng míngē.", "Paduan suara menyanyikan lagu daerah tradisional dengan penuh perasaan."),
+                        Word("w91_18", "演出", "yǎnchū", "Pertunjukan / pementasan", "Benda", "今晚的杂技演出座无虚席，非常精彩。", "Jīnwǎn de zájì yǎnchū zuòwúxūxí, fēicháng jīngcǎi.", "Pertunjukan akrobat malam ini penuh sesak dan sangat memukau."),
+                        Word("w91_19", "游玩", "yóuwán", "Berekreasi / jalan-jalan", "Kerja", "这个假日我们打算一起去游乐园游玩。", "Zhège jiàrì wǒmen dǎsuàn yìqǐ qù yóulèyuán yóuwán.", "Hari libur ini kami berencana berekreasi ke taman hiburan bersama."),
+                        Word("w91_20", "作为", "zuòwéi", "Sebagai", "Preposisi", "作为艺术爱好者，她常去参观音乐展。", "Zuòwéi yìshù àihàozhě, tā cháng qù cānguān yīnyuèzhǎn.", "Sebagai pecinta seni, dia sering mengunjungi pameran musik.")
+                    ),
+                    exercises = bab91Stage5Part1Exercises,
+                    exercisesPart1 = bab91Stage5Part1Exercises,
+                    exercisesPart2 = bab91Stage5Part2Exercises
+                )
+            )
         )
     )
 }
