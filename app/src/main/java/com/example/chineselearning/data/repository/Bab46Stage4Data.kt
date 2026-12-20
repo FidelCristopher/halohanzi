@@ -108,7 +108,7 @@ val bab46Stage4Part1Exercises = listOf(
         correctAnswer = "konsisten gigih",
         audioToSpeak = "坚持",
         pictureOptions = listOf(
-            PictureOption("u46_s4_p1_opt7_1", "konsisten gigih", "", R.drawable.ic_sport_fitness, true),
+            PictureOption("u46_s4_p1_opt7_1", "konsisten gigih", "", R.drawable.art_sport_fitness, true),
             PictureOption("u46_s4_p1_opt7_2", "lari", "", R.drawable.art_sport_running, false),
             PictureOption("u46_s4_p1_opt3", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u46_s4_p1_opt4", "anak", "", R.drawable.art_child_girl, false)
@@ -259,7 +259,7 @@ val bab46Stage4Part2Exercises = listOf(
         correctAnswer = "menambah",
         audioToSpeak = "加",
         pictureOptions = listOf(
-            PictureOption("u46_s4_p2_opt7_1", "menambah", "", R.drawable.ic_sport_fitness, true),
+            PictureOption("u46_s4_p2_opt7_1", "menambah", "", R.drawable.art_sport_fitness, true),
             PictureOption("u46_s4_p2_opt7_2", "piala", "", R.drawable.art_trophy_celebration, false),
             PictureOption("u46_s4_p2_opt3", "anak", "", R.drawable.art_child_girl, false),
             PictureOption("u46_s4_p2_opt4", "kakek", "", R.drawable.art_fam_grandfather, false)

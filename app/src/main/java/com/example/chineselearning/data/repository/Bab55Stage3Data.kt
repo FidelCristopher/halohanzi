@@ -101,7 +101,7 @@ val bab55Stage3Part1Exercises = listOf(
         correctAnswer = "hari biasa",
         audioToSpeak = "平时",
         pictureOptions = listOf(
-            PictureOption("u55_s3_p1_opt7_1", "hari biasa", "", R.drawable.ic_cal_today, true),
+            PictureOption("u55_s3_p1_opt7_1", "hari biasa", "", R.drawable.art_cal_today, true),
             PictureOption("u55_s3_p1_opt7_2", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u55_s3_p1_opt7_3", "cerah", "", R.drawable.art_weather_sunny, false),
             PictureOption("u55_s3_p1_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
@@ -242,7 +242,7 @@ val bab55Stage3Part2Exercises = listOf(
         correctAnswer = "sering",
         audioToSpeak = "常",
         pictureOptions = listOf(
-            PictureOption("u55_s3_p2_opt7_1", "sering", "", R.drawable.ic_sport_fitness, true),
+            PictureOption("u55_s3_p2_opt7_1", "sering", "", R.drawable.art_sport_fitness, true),
             PictureOption("u55_s3_p2_opt7_2", "murid", "", R.drawable.art_person_murid, false),
             PictureOption("u55_s3_p2_opt7_3", "anak perempuan", "", R.drawable.art_child_girl, false),
             PictureOption("u55_s3_p2_opt7_4", "salju", "", R.drawable.art_weather_snow, false)

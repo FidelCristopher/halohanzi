@@ -111,7 +111,7 @@ val bab27Stage1Part1Exercises = listOf(
             PictureOption("u27_s1_p1_opt7_1", "hobi", "", R.drawable.art_hobby_painting, true),
             PictureOption("u27_s1_p1_opt7_2", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u27_s1_p1_opt7_3", "musik", "", R.drawable.art_digi_music_sing, false),
-            PictureOption("u27_s1_p1_opt7_4", "foto", "", R.drawable.ic_digi_camera_photo, false)
+            PictureOption("u27_s1_p1_opt7_4", "foto", "", R.drawable.art_digi_camera, false)
         )
     ),
 
@@ -261,7 +261,7 @@ val bab27Stage1Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u27_s1_p2_opt7_1", "lukisan", "", R.drawable.art_hobby_painting, true),
             PictureOption("u27_s1_p2_opt7_2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u27_s1_p2_opt7_3", "foto", "", R.drawable.ic_digi_camera_photo, false),
+            PictureOption("u27_s1_p2_opt7_3", "foto", "", R.drawable.art_digi_camera, false),
             PictureOption("u27_s1_p2_opt7_4", "internet", "", R.drawable.ic_digi_surf_internet, false)
         )
     ),

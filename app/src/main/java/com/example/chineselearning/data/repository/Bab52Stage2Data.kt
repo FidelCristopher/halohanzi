@@ -259,7 +259,7 @@ val bab52Stage2Part2Exercises = listOf(
         correctAnswer = "bangkit",
         audioToSpeak = "起",
         pictureOptions = listOf(
-            PictureOption("u52_s2_p2_opt7_1", "bangkit", "", R.drawable.ic_sun_morning, true),
+            PictureOption("u52_s2_p2_opt7_1", "bangkit", "", R.drawable.art_sun_morning, true),
             PictureOption("u52_s2_p2_opt7_2", "bulan", "", R.drawable.ic_moon_night, false),
             PictureOption("u52_s2_p2_opt3", "nenek", "", R.drawable.art_fam_grandmother, false),
             PictureOption("u52_s2_p2_opt4", "anak", "", R.drawable.art_child_girl, false)

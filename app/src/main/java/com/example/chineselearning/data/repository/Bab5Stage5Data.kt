@@ -18,7 +18,7 @@ val bab5Stage5Part1Exercises = listOf(
         correctAnswer = "pagi",
         audioToSpeak = "早上",
         pictureOptions = listOf(
-            PictureOption("u5_s5_p1_opt1", "pagi", "", R.drawable.ic_sun_morning, true),
+            PictureOption("u5_s5_p1_opt1", "pagi", "", R.drawable.art_sun_morning, true),
             PictureOption("u5_s5_p1_opt2", "malam", "", R.drawable.ic_moon_night, false),
             PictureOption("u5_s5_p1_opt3", "siang", "", R.drawable.ic_sun_noon, false),
             PictureOption("u5_s5_p1_opt4", "sore", "", R.drawable.ic_sun_afternoon, false)

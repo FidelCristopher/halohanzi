@@ -18,7 +18,7 @@ val bab39Stage3Part1Exercises = listOf(
         correctAnswer = "memotret",
         audioToSpeak = "照",
         pictureOptions = listOf(
-            PictureOption("u39_s3_p1_opt1", "memotret", "", R.drawable.ic_digi_camera_photo, true),
+            PictureOption("u39_s3_p1_opt1", "memotret", "", R.drawable.art_digi_camera, true),
             PictureOption("u39_s3_p1_opt2", "kado", "", R.drawable.ic_etq_gift_giving, false),
             PictureOption("u39_s3_p1_opt3", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u39_s3_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
@@ -108,7 +108,7 @@ val bab39Stage3Part1Exercises = listOf(
         correctAnswer = "berfoto",
         audioToSpeak = "照相",
         pictureOptions = listOf(
-            PictureOption("u39_s3_p1_opt7_1", "berfoto", "", R.drawable.ic_digi_camera_photo, true),
+            PictureOption("u39_s3_p1_opt7_1", "berfoto", "", R.drawable.art_digi_camera, true),
             PictureOption("u39_s3_p1_opt7_2", "turis", "", R.drawable.art_tour_travel, false),
             PictureOption("u39_s3_p1_opt7_3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u39_s3_p1_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
@@ -169,7 +169,7 @@ val bab39Stage3Part2Exercises = listOf(
         correctAnswer = "foto",
         audioToSpeak = "照片",
         pictureOptions = listOf(
-            PictureOption("u39_s3_p2_opt1", "foto", "", R.drawable.ic_digi_camera_photo, true),
+            PictureOption("u39_s3_p2_opt1", "foto", "", R.drawable.art_digi_camera, true),
             PictureOption("u39_s3_p2_opt2", "hotel", "", R.drawable.art_tour_hotel, false),
             PictureOption("u39_s3_p2_opt3", "anak perempuan", "", R.drawable.art_child_girl, false),
             PictureOption("u39_s3_p2_opt4", "dokter", "", R.drawable.art_person_dokter, false)
@@ -259,7 +259,7 @@ val bab39Stage3Part2Exercises = listOf(
         correctAnswer = "kamera",
         audioToSpeak = "相机",
         pictureOptions = listOf(
-            PictureOption("u39_s3_p2_opt7_1", "kamera", "", R.drawable.ic_digi_camera_photo, true),
+            PictureOption("u39_s3_p2_opt7_1", "kamera", "", R.drawable.art_digi_camera, true),
             PictureOption("u39_s3_p2_opt7_2", "paspor", "", R.drawable.ic_tour_passport_abroad, false),
             PictureOption("u39_s3_p2_opt7_3", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u39_s3_p2_opt7_4", "rumah", "", R.drawable.art_fam_home, false)

@@ -109,7 +109,7 @@ val bab48Stage3Part1Exercises = listOf(
         audioToSpeak = "河",
         pictureOptions = listOf(
             PictureOption("u48_s3_p1_opt7_1", "sungai", "", R.drawable.art_hobby_painting, true),
-            PictureOption("u48_s3_p1_opt7_2", "matahari", "", R.drawable.ic_sun_morning, false),
+            PictureOption("u48_s3_p1_opt7_2", "matahari", "", R.drawable.art_sun_morning, false),
             PictureOption("u48_s3_p1_opt3", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u48_s3_p1_opt4", "anak", "", R.drawable.art_child_girl, false)
         )
@@ -260,7 +260,7 @@ val bab48Stage3Part2Exercises = listOf(
         audioToSpeak = "地",
         pictureOptions = listOf(
             PictureOption("u48_s3_p2_opt7_1", "tanah", "", R.drawable.art_fam_home, true),
-            PictureOption("u48_s3_p2_opt7_2", "matahari", "", R.drawable.ic_sun_morning, false),
+            PictureOption("u48_s3_p2_opt7_2", "matahari", "", R.drawable.art_sun_morning, false),
             PictureOption("u48_s3_p2_opt3", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u48_s3_p2_opt4", "anak", "", R.drawable.art_child_girl, false)
         )

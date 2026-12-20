@@ -172,7 +172,7 @@ val bab6Stage5Part2Exercises = listOf(
             PictureOption("u6_s5_p2_opt1", "tahun ini", "", R.drawable.art_calendar_clock, true),
             PictureOption("u6_s5_p2_opt2", "kemarin", "", R.drawable.ic_cal_yesterday, false),
             PictureOption("u6_s5_p2_opt3", "tahun depan", "", R.drawable.ic_cal_next_year, false),
-            PictureOption("u6_s5_p2_opt4", "hari ini", "", R.drawable.ic_cal_today, false)
+            PictureOption("u6_s5_p2_opt4", "hari ini", "", R.drawable.art_cal_today, false)
         )
     ),
 

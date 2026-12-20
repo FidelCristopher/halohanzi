@@ -170,7 +170,7 @@ val bab51Stage4Part2Exercises = listOf(
         audioToSpeak = "突然",
         pictureOptions = listOf(
             PictureOption("u51_s4_p2_opt1", "tiba-tiba", "", R.drawable.ic_weather_overcast_cloud, true),
-            PictureOption("u51_s4_p2_opt2", "matahari", "", R.drawable.ic_sun_morning, false),
+            PictureOption("u51_s4_p2_opt2", "matahari", "", R.drawable.art_sun_morning, false),
             PictureOption("u51_s4_p2_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u51_s4_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
