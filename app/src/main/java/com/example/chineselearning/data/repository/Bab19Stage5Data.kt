@@ -169,7 +169,7 @@ val bab19Stage5Part2Exercises = listOf(
         correctAnswer = "restoran / rumah makan",
         audioToSpeak = "饭馆",
         pictureOptions = listOf(
-            PictureOption("u19_s5_p2_opt1", "restoran", "", R.drawable.ic_food_restaurant, true),
+            PictureOption("u19_s5_p2_opt1", "restoran", "", R.drawable.art_food_restaurant, true),
             PictureOption("u19_s5_p2_opt2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u19_s5_p2_opt3", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u19_s5_p2_opt4", "hidangan", "", R.drawable.ic_food_chinese_cuisine, false)

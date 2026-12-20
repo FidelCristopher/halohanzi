@@ -111,7 +111,7 @@ val bab21Stage2Part1Exercises = listOf(
             PictureOption("u21_s2_p1_opt7_1", "keluar", "", R.drawable.ic_dir_exit, true),
             PictureOption("u21_s2_p1_opt7_2", "masuk", "", R.drawable.ic_dir_enter, false),
             PictureOption("u21_s2_p1_opt7_3", "datang", "", R.drawable.ic_trans_come, false),
-            PictureOption("u21_s2_p1_opt7_4", "pergi", "", R.drawable.ic_trans_go, false)
+            PictureOption("u21_s2_p1_opt7_4", "pergi", "", R.drawable.art_trans_go, false)
         )
     ),
 

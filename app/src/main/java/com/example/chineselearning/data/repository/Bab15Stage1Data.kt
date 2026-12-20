@@ -262,7 +262,7 @@ val bab15Stage1Part2Exercises = listOf(
             PictureOption("u15_s1_p2_opt7_1", "berbicara", "", R.drawable.ic_comm_speak, true),
             PictureOption("u15_s1_p2_opt7_2", "tidur", "", R.drawable.art_action_sleep, false),
             PictureOption("u15_s1_p2_opt7_3", "makan", "", R.drawable.art_action_eat, false),
-            PictureOption("u15_s1_p2_opt7_4", "pergi", "", R.drawable.ic_trans_go, false)
+            PictureOption("u15_s1_p2_opt7_4", "pergi", "", R.drawable.art_trans_go, false)
         )
     ),
 

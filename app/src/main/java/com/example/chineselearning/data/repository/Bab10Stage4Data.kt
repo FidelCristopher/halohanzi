@@ -18,7 +18,7 @@ val bab10Stage4Part1Exercises = listOf(
         correctAnswer = "pergi",
         audioToSpeak = "去",
         pictureOptions = listOf(
-            PictureOption("u10_s4_p1_opt1", "pergi", "", R.drawable.ic_trans_go, true),
+            PictureOption("u10_s4_p1_opt1", "pergi", "", R.drawable.art_trans_go, true),
             PictureOption("u10_s4_p1_opt2", "datang", "", R.drawable.ic_trans_come, false),
             PictureOption("u10_s4_p1_opt3", "duduk", "", R.drawable.ic_fam_sit, false),
             PictureOption("u10_s4_p1_opt4", "tidur", "", R.drawable.art_action_sleep, false)
@@ -109,7 +109,7 @@ val bab10Stage4Part1Exercises = listOf(
         audioToSpeak = "来",
         pictureOptions = listOf(
             PictureOption("u10_s4_p1_opt7_1", "datang", "", R.drawable.ic_trans_come, true),
-            PictureOption("u10_s4_p1_opt7_2", "pergi", "", R.drawable.ic_trans_go, false),
+            PictureOption("u10_s4_p1_opt7_2", "pergi", "", R.drawable.art_trans_go, false),
             PictureOption("u10_s4_p1_opt7_3", "makan", "", R.drawable.art_action_eat, false),
             PictureOption("u10_s4_p1_opt7_4", "tidur", "", R.drawable.art_action_sleep, false)
         )
@@ -170,7 +170,7 @@ val bab10Stage4Part2Exercises = listOf(
         audioToSpeak = "回",
         pictureOptions = listOf(
             PictureOption("u10_s4_p2_opt1", "kembali / pulang", "", R.drawable.ic_trans_return_home, true),
-            PictureOption("u10_s4_p2_opt2", "pergi", "", R.drawable.ic_trans_go, false),
+            PictureOption("u10_s4_p2_opt2", "pergi", "", R.drawable.art_trans_go, false),
             PictureOption("u10_s4_p2_opt3", "datang", "", R.drawable.ic_trans_come, false),
             PictureOption("u10_s4_p2_opt4", "duduk", "", R.drawable.ic_fam_sit, false)
         )

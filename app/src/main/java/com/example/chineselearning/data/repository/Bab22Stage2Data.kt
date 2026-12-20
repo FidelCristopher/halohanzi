@@ -110,7 +110,7 @@ val bab22Stage2Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u22_s2_p1_opt7_1", "berjalan", "", R.drawable.ic_action_walk, true),
             PictureOption("u22_s2_p1_opt7_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u22_s2_p1_opt7_3", "taksi", "", R.drawable.ic_trans_taxi, false),
+            PictureOption("u22_s2_p1_opt7_3", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u22_s2_p1_opt7_4", "kereta", "", R.drawable.art_trans_train, false)
         )
     ),
@@ -170,7 +170,7 @@ val bab22Stage2Part2Exercises = listOf(
         audioToSpeak = "走路",
         pictureOptions = listOf(
             PictureOption("u22_s2_p2_opt1", "jalan kaki", "", R.drawable.ic_action_walk, true),
-            PictureOption("u22_s2_p2_opt2", "taksi", "", R.drawable.ic_trans_taxi, false),
+            PictureOption("u22_s2_p2_opt2", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u22_s2_p2_opt3", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u22_s2_p2_opt4", "bus", "", R.drawable.ic_trans_bus, false)
         )
@@ -261,7 +261,7 @@ val bab22Stage2Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u22_s2_p2_opt7_1", "jalan kaki", "", R.drawable.ic_action_walk, true),
             PictureOption("u22_s2_p2_opt7_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u22_s2_p2_opt7_3", "taksi", "", R.drawable.ic_trans_taxi, false),
+            PictureOption("u22_s2_p2_opt7_3", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u22_s2_p2_opt7_4", "kereta", "", R.drawable.art_trans_train, false)
         )
     ),
