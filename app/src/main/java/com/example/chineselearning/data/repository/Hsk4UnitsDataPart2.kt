@@ -2087,6 +2087,105 @@ val hsk4UnitsPart2: List<UnitCourse> by lazy {
                     exercisesPart2 = bab101Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 102: Kuantitas, Satuan Penggolong & Proporsi (数量计量、量词搭配与比例)
+        UnitCourse(
+            id = "unit_102",
+            unitNumber = 102,
+            title = "Kuantitas, Satuan Penggolong & Proporsi",
+            subtitle = "Kata penggolong HSK 4, satuan ukur, pecahan, persentase, estimasi jumlah, dan skala kuantitatif",
+            bannerTitle = "Kuantitas & Satuan",
+            emoji = "📏",
+            level = "Level 102 (HSK 4)",
+            story = stories.getOrElse(101) { stories.first() },
+            nodes = listOf(
+                PathNode("u102_n1", "Kelipatan & Satuan Acara", Color(0xFF7C3AED), NodeIconType.CAP, isCompleted = false, lessonId = "u102_l1"),
+                PathNode("u102_n2", "Salinan, Jarak & Berat", Color(0xFF7C3AED), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u102_l2"),
+                PathNode("u102_n3", "Barisan, Artikel & Bidang", Color(0xFF7C3AED), NodeIconType.CAP, isCompleted = false, lessonId = "u102_l3"),
+                PathNode("u102_n4", "Kilogram, Lagu & Hitungan", Color(0xFF7C3AED), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u102_l4"),
+                PathNode("u102_n5", "Perjalanan, Estimasi & Skala", Color(0xFF7C3AED), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u102_l5"),
+                PathNode("u102_n6", "Kuis Cerita Bab 102", Color(0xFF7C3AED), NodeIconType.BOOK, isCompleted = false, lessonId = "u102_l1"),
+                PathNode("u102_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u102_l1"),
+                PathNode("u102_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u102_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u102_l1",
+                    title = "Fondasi Kosakata Inti Bab 102",
+                    subtitle = "Kosakata 倍, 部, 场, dan 顿",
+                    grammarNote = "Fondasi kelipatan & kata penggolong HSK 4: 倍 (bèi - kali lipat), 部 (bù - satuan film/karya), 场 (chǎng - satuan pertandingan/acara/hujan), 顿 (dùn - satuan makan).",
+                    newWords = listOf(
+                        Word("w102_1", "倍", "bèi", "Kali lipat", "Satuan", "这台新机器的效率是旧款的三倍。", "Zhè tái xīn jīqì de xiàolǜ shì jiùkuǎn de sān bèi.", "Efisiensi mesin baru ini tiga kali lipat lebih tinggi dari model lama."),
+                        Word("w102_2", "部", "bù", "Satuan film / karya", "Satuan", "这部科普纪录片在国际影展上荣获大奖。", "Zhè bù kēpǔ jìlùpiàn zài guójì yǐngzhǎn shàng rónghuò dàjiǎng.", "Film dokumenter sains ini meraih penghargaan besar di festival internasional."),
+                        Word("w102_3", "场", "chǎng", "Satuan acara / laga", "Satuan", "本周末体育场将举行两场精彩的友谊赛。", "Běn zhōumò tǐyùchǎng jiāng jǔxíng liǎng chǎng jīngcǎi de yǒuyìsài.", "Akhir pekan ini stadion akan menggelar dua laga persahabatan seru."),
+                        Word("w102_4", "顿", "dùn", "Satuan makan", "Satuan", "每天按时吃好三顿饭对肠胃非常有益。", "Měitiān ànshí chī hǎo sān dùn fàn duì chángwèi fēicháng yǒuyì.", "Makan tiga kali tepat waktu setiap hari sangat baik bagi pencernaan.")
+                    ),
+                    exercises = bab102Stage1Part1Exercises,
+                    exercisesPart1 = bab102Stage1Part1Exercises,
+                    exercisesPart2 = bab102Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u102_l2",
+                    title = "Ekspansi Konteks & Kolokasi Bab 102",
+                    subtitle = "Kosakata 份, 公里, 够, dan 克",
+                    grammarNote = "Satuan dokumen, jarak, berat & kecukupan: 份 (fèn - satuan salinan/porsi), 公里 (gōnglǐ - kilometer), 够 (gòu - cukup), 克 (kè - gram). Pola: 足够... untuk kecukupan.",
+                    newWords = listOf(
+                        Word("w102_5", "份", "fèn", "Satuan salinan / porsi", "Satuan", "请打印二十份会议资料发给每位代表。", "Qǐng dǎyìn èrshí fèn huìyì zīliào fā gěi měiwèi dàibiǎo.", "Harap cetak dua puluh salinan materi rapat bagi setiap peserta."),
+                        Word("w102_6", "公里", "gōnglǐ", "Kilometer", "Satuan", "从市中心到国际机场距离大约三十公里。", "Cóng shìzhōngxīn dào guójì jīchǎng jùlí dàyuē sānshí gōnglǐ.", "Jarak dari pusat kota ke bandara kira-kira tiga puluh kilometer."),
+                        Word("w102_7", "够", "gòu", "Cukup", "Kerja", "我们带的饮用水和食物已经足够吃三天。", "Wǒmen dài de yǐnyòngshuǐ hé shíwù yǐjīng zúgòu chī sāntiān.", "Air minum dan makanan yang kita bawa sudah cukup untuk tiga hari."),
+                        Word("w102_8", "克", "kè", "Gram", "Satuan", "做这款蛋糕需要两百克面粉和五十克糖。", "Zuò zhè kuǎn dàngāo xūyào liǎngbǎi kè miànfěn hé wǔshí kè táng.", "Membuat kue ini butuh dua ratus gram tepung dan lima puluh gram gula.")
+                    ),
+                    exercises = bab102Stage2Part1Exercises,
+                    exercisesPart1 = bab102Stage2Part1Exercises,
+                    exercisesPart2 = bab102Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u102_l3",
+                    title = "Aplikasi Kalimat & Wacana Bab 102",
+                    subtitle = "Kosakata 列, 排, 篇, dan 片",
+                    grammarNote = "Penggolong susunan, karya tulis & bidang datar: 列 (liè - rangkaian kereta/daftar), 排 (pái - baris sejajar), 篇 (piān - artikel/makalah), 片 (piàn - irisan/hamparan luas).",
+                    newWords = listOf(
+                        Word("w102_9", "列", "liè", "Satuan kereta / daftar", "Satuan", "一列货运列车缓缓驶入了港口车站。", "Yí liè huòyùn lièchē huǎnhuǎn shǐrù le gǎngkǒu chēzhàn.", "Satu rangkaian kereta barang melaju pelan memasuki stasiun pelabuhan."),
+                        Word("w102_10", "排", "pái", "Baris / berbaris", "Satuan", "我们买的音乐会座位在第三排正中央。", "Wǒmen mǎi de yīnyuèhuì zuòwèi zài dìsān pái zhèngzhōngyāng.", "Kursi konser yang kami beli berada di baris ketiga tepat di tengah."),
+                        Word("w102_11", "篇", "piān", "Satuan artikel / makalah", "Satuan", "这篇学术论文引用了几十项统计数据。", "Zhè piān xuéshù lùnwén yǐnyòng le jǐshí xiàng tǒngjì shùjù.", "Makalah ilmiah ini mengutip puluhan data statistik penelitian."),
+                        Word("w102_12", "片", "piàn", "Irisan / hamparan", "Satuan", "翻过山岭后，眼前出现一片辽阔的草原。", "Fānguò shānlǐng hòu, yǎnqián chūxiàn yí piàn liáokuò de cǎoyuán.", "Melewati bukit, terhampar padang rumput luas di depan mata.")
+                    ),
+                    exercises = bab102Stage3Part1Exercises,
+                    exercisesPart1 = bab102Stage3Part1Exercises,
+                    exercisesPart2 = bab102Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u102_l4",
+                    title = "Pendalaman Nuansa & Struktur Bab 102",
+                    subtitle = "Kosakata 千克, 首, 数, dan 算",
+                    grammarNote = "Skala berat, karya musik & perhitungan persentase: 千克 (qiānkè - kilogram), 首 (shǒu - satuan lagu/puisi), 数 (shù - angka/beberapa), 算 (suàn - menghitung/terhitung). Pola: 百分之...",
+                    newWords = listOf(
+                        Word("w102_13", "千克", "qiānkè", "Kilogram", "Satuan", "每位乘客免费托运行李不超过二十千克。", "Měi wèi chéngkè miǎnfèi tuōyùn xíngli bù chāoguò èrshí qiānkè.", "Bagasi gratis setiap penumpang maksimal dua puluh kilogram."),
+                        Word("w102_14", "首", "shǒu", "Satuan lagu / puisi", "Satuan", "歌手在晚会上连续演唱了三首经典歌曲。", "Gēshǒu zài wǎnhuì shàng liánxù yǎnchàng le sān shǒu jīngdiǎn gēqǔ.", "Penyanyi membawakan tiga lagu klasik berturut-turut di malam gala."),
+                        Word("w102_15", "数", "shù", "Angka / beberapa", "Benda", "这项工程耗时数月，终于圆满完工了。", "Zhè xiàng gōngchéng hàoshí shù yuè, zhōngyú yuánmǎn wángōng le.", "Proyek ini memakan waktu beberapa bulan dan rampung sempurna."),
+                        Word("w102_16", "算", "suàn", "Menghitung / terhitung", "Kerja", "请帮忙算一下交通和住宿的总费用。", "Qǐng bāngmáng suàn yíxià jiāotōng hé zhùsù de zǒng fèiyòng.", "Tolong bantu hitung total biaya transportasi dan penginapan.")
+                    ),
+                    exercises = bab102Stage4Part1Exercises,
+                    exercisesPart1 = bab102Stage4Part1Exercises,
+                    exercisesPart2 = bab102Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u102_l5",
+                    title = "Sintesis & Evaluasi Akhir Bab 102",
+                    subtitle = "Kosakata 趟, 约, 整个, dan 座",
+                    grammarNote = "Sintesis estimasi & satuan skala besar: 趟 (tàng - satuan perjalanan), 约 (yuē - kira-kira/sekitar), 整个 (zhěnggè - keseluruhan), 座 (zuò - satuan gedung/jembatan/gunung).",
+                    newWords = listOf(
+                        Word("w102_17", "趟", "tàng", "Satuan perjalanan", "Satuan", "上周他为了核对数据专程去了两趟分公司。", "Shàngzhōu tā wèile héduì shùjù zhuānchéng qù le liǎng tàng fēngōngsī.", "Pekan lalu ia melakukan dua kali perjalanan khusus ke kantor cabang."),
+                        Word("w102_18", "约", "yuē", "Kira-kira / sekitar", "Keterangan", "这座城市公园占地面积约为五十公顷。", "Zhè zuò chéngshì gōngyuán zhàndì miànjī yuē wéi wǔshí gōngqǐng.", "Luas taman kota ini kira-kira lima puluh hektare."),
+                        Word("w102_19", "整个", "zhěnggè", "Keseluruhan / seluruh", "Sifat", "整个团队花了整整一个月完成数据普查。", "Zhěnggè tuánduì huā le zhěngzhěng yígeyuè wánchéng shùjù pǔchá.", "Seluruh tim menghabiskan satu bulan penuh menyelesaikan sensus data."),
+                        Word("w102_20", "座", "zuò", "Satuan gedung / jembatan", "Satuan", "这座新建跨海大桥全长约二十公里。", "Zhè zuò xīnjiàn kuàhǎi dàqiáo quáncháng yuē èrshí gōnglǐ.", "Jembatan lintas laut baru ini panjang totalnya sekitar dua puluh kilometer.")
+                    ),
+                    exercises = bab102Stage5Part1Exercises,
+                    exercisesPart1 = bab102Stage5Part1Exercises,
+                    exercisesPart2 = bab102Stage5Part2Exercises
+                )
+            )
         )
     )
 }
