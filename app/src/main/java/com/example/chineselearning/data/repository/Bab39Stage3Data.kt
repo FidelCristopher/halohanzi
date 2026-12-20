@@ -19,7 +19,7 @@ val bab39Stage3Part1Exercises = listOf(
         audioToSpeak = "照",
         pictureOptions = listOf(
             PictureOption("u39_s3_p1_opt1", "memotret", "", R.drawable.art_digi_camera, true),
-            PictureOption("u39_s3_p1_opt2", "kado", "", R.drawable.ic_etq_gift_giving, false),
+            PictureOption("u39_s3_p1_opt2", "kado", "", R.drawable.art_etq_gift, false),
             PictureOption("u39_s3_p1_opt3", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u39_s3_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )

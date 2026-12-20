@@ -20,7 +20,7 @@ val bab33Stage4Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u33_s4_p1_opt1", "jas hujan", "", R.drawable.art_cloth_umbrella, true),
             PictureOption("u33_s4_p1_opt2", "baju", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u33_s4_p1_opt3", "celana", "", R.drawable.ic_cloth_pants, false),
+            PictureOption("u33_s4_p1_opt3", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u33_s4_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),

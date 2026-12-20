@@ -110,8 +110,8 @@ val bab9Stage1Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u9_s1_p1_opt7_1", "bawah", "", R.drawable.art_pos_down, true),
             PictureOption("u9_s1_p1_opt7_2", "atas", "", R.drawable.art_pos_up, false),
-            PictureOption("u9_s1_p1_opt7_3", "kiri", "", R.drawable.ic_pos_left, false),
-            PictureOption("u9_s1_p1_opt7_4", "kanan", "", R.drawable.ic_pos_right, false)
+            PictureOption("u9_s1_p1_opt7_3", "kiri", "", R.drawable.art_pos_left, false),
+            PictureOption("u9_s1_p1_opt7_4", "kanan", "", R.drawable.art_pos_right, false)
         )
     ),
 

@@ -108,7 +108,7 @@ val bab50Stage1Part1Exercises = listOf(
         correctAnswer = "setelah",
         audioToSpeak = "以后",
         pictureOptions = listOf(
-            PictureOption("u50_s1_p1_opt7_1", "setelah", "", R.drawable.ic_gram_timeline_future, true),
+            PictureOption("u50_s1_p1_opt7_1", "setelah", "", R.drawable.art_gram_future, true),
             PictureOption("u50_s1_p1_opt7_2", "jam", "", R.drawable.art_time_clock, false),
             PictureOption("u50_s1_p1_opt3", "kakek", "", R.drawable.art_fam_grandfather, false),
             PictureOption("u50_s1_p1_opt4", "anak", "", R.drawable.art_child_girl, false)

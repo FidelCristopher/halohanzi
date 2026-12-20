@@ -19,7 +19,7 @@ val bab37Stage4Part1Exercises = listOf(
         audioToSpeak = "中间",
         pictureOptions = listOf(
             PictureOption("u37_s4_p1_opt1", "di tengah", "", R.drawable.art_pos_in, true),
-            PictureOption("u37_s4_p1_opt2", "samping", "", R.drawable.ic_pos_right, false),
+            PictureOption("u37_s4_p1_opt2", "samping", "", R.drawable.art_pos_right, false),
             PictureOption("u37_s4_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u37_s4_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )

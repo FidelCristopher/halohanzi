@@ -21,7 +21,7 @@ val bab28Stage2Part1Exercises = listOf(
             PictureOption("u28_s2_p1_opt1", "derajat", "", R.drawable.art_gram_speedometer, true),
             PictureOption("u28_s2_p1_opt2", "timbangan", "", R.drawable.art_gram_compare_scale, false),
             PictureOption("u28_s2_p1_opt3", "podium", "", R.drawable.ic_gram_superlative_podium, false),
-            PictureOption("u28_s2_p1_opt4", "waktu", "", R.drawable.ic_gram_timeline_future, false)
+            PictureOption("u28_s2_p1_opt4", "waktu", "", R.drawable.art_gram_future, false)
         )
     ),
 

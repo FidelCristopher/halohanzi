@@ -172,7 +172,7 @@ val bab29Stage2Part2Exercises = listOf(
             PictureOption("u29_s2_p2_opt1", "tetapi", "", R.drawable.ic_log_contrast_switch, true),
             PictureOption("u29_s2_p2_opt2", "sebab-akibat", "", R.drawable.ic_log_cause_effect, false),
             PictureOption("u29_s2_p2_opt3", "kenapa", "", R.drawable.art_log_question, false),
-            PictureOption("u29_s2_p2_opt4", "hadiah", "", R.drawable.ic_etq_gift_giving, false)
+            PictureOption("u29_s2_p2_opt4", "hadiah", "", R.drawable.art_etq_gift, false)
         )
     ),
 
@@ -262,7 +262,7 @@ val bab29Stage2Part2Exercises = listOf(
             PictureOption("u29_s2_p2_opt7_1", "kontras tapi", "", R.drawable.ic_log_contrast_switch, true),
             PictureOption("u29_s2_p2_opt7_2", "sebab akibat", "", R.drawable.ic_log_cause_effect, false),
             PictureOption("u29_s2_p2_opt7_3", "tanya kenapa", "", R.drawable.art_log_question, false),
-            PictureOption("u29_s2_p2_opt7_4", "hadiah", "", R.drawable.ic_etq_gift_giving, false)
+            PictureOption("u29_s2_p2_opt7_4", "hadiah", "", R.drawable.art_etq_gift, false)
         )
     ),
 

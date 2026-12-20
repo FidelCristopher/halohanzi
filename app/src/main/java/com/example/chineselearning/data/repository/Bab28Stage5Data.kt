@@ -18,7 +18,7 @@ val bab28Stage5Part1Exercises = listOf(
         correctAnswer = "sudah / telah",
         audioToSpeak = "已经",
         pictureOptions = listOf(
-            PictureOption("u28_s5_p1_opt1", "sudah", "", R.drawable.ic_gram_timeline_future, true),
+            PictureOption("u28_s5_p1_opt1", "sudah", "", R.drawable.art_gram_future, true),
             PictureOption("u28_s5_p1_opt2", "kecepatan", "", R.drawable.art_gram_speedometer, false),
             PictureOption("u28_s5_p1_opt3", "skala", "", R.drawable.art_gram_compare_scale, false),
             PictureOption("u28_s5_p1_opt4", "podium", "", R.drawable.ic_gram_superlative_podium, false)
@@ -108,7 +108,7 @@ val bab28Stage5Part1Exercises = listOf(
         correctAnswer = "sebentar lagi",
         audioToSpeak = "快要",
         pictureOptions = listOf(
-            PictureOption("u28_s5_p1_opt7_1", "sebentar lagi", "", R.drawable.ic_gram_timeline_future, true),
+            PictureOption("u28_s5_p1_opt7_1", "sebentar lagi", "", R.drawable.art_gram_future, true),
             PictureOption("u28_s5_p1_opt7_2", "sering", "", R.drawable.ic_gram_manner_so_much, false),
             PictureOption("u28_s5_p1_opt7_3", "derajat", "", R.drawable.art_gram_speedometer, false),
             PictureOption("u28_s5_p1_opt7_4", "skala", "", R.drawable.art_gram_compare_scale, false)
@@ -169,7 +169,7 @@ val bab28Stage5Part2Exercises = listOf(
         correctAnswer = "sedang / tepat",
         audioToSpeak = "正",
         pictureOptions = listOf(
-            PictureOption("u28_s5_p2_opt1", "sedang berlangsung", "", R.drawable.ic_gram_timeline_future, true),
+            PictureOption("u28_s5_p2_opt1", "sedang berlangsung", "", R.drawable.art_gram_future, true),
             PictureOption("u28_s5_p2_opt2", "kecepatan", "", R.drawable.art_gram_speedometer, false),
             PictureOption("u28_s5_p2_opt3", "timbangan", "", R.drawable.art_gram_compare_scale, false),
             PictureOption("u28_s5_p2_opt4", "podium", "", R.drawable.ic_gram_superlative_podium, false)
@@ -259,7 +259,7 @@ val bab28Stage5Part2Exercises = listOf(
         correctAnswer = "sudah",
         audioToSpeak = "已经",
         pictureOptions = listOf(
-            PictureOption("u28_s5_p2_opt7_1", "sudah", "", R.drawable.ic_gram_timeline_future, true),
+            PictureOption("u28_s5_p2_opt7_1", "sudah", "", R.drawable.art_gram_future, true),
             PictureOption("u28_s5_p2_opt7_2", "kecepatan", "", R.drawable.art_gram_speedometer, false),
             PictureOption("u28_s5_p2_opt7_3", "timbangan", "", R.drawable.art_gram_compare_scale, false),
             PictureOption("u28_s5_p2_opt7_4", "podium", "", R.drawable.ic_gram_superlative_podium, false)

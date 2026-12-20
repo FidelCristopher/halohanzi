@@ -108,7 +108,7 @@ val bab29Stage3Part1Exercises = listOf(
         correctAnswer = "menyuruh / membiarkan",
         audioToSpeak = "让",
         pictureOptions = listOf(
-            PictureOption("u29_s3_p1_opt7_1", "menyuruh", "", R.drawable.ic_etq_gift_giving, true),
+            PictureOption("u29_s3_p1_opt7_1", "menyuruh", "", R.drawable.art_etq_gift, true),
             PictureOption("u29_s3_p1_opt7_2", "pertentangan", "", R.drawable.ic_log_contrast_switch, false),
             PictureOption("u29_s3_p1_opt7_3", "kenapa", "", R.drawable.art_log_question, false),
             PictureOption("u29_s3_p1_opt7_4", "sebab", "", R.drawable.ic_log_cause_effect, false)
