@@ -1199,6 +1199,105 @@ val hsk4UnitsPart1: List<UnitCourse> by lazy {
                     exercisesPart2 = bab67Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 68: Manajemen, Tanggung Jawab & Kepemimpinan (管理统筹、职责担当与领导)
+        UnitCourse(
+            id = "unit_68",
+            unitNumber = 68,
+            title = "Manajemen & Kepemimpinan",
+            subtitle = "Struktur organisasi, pembagian departemen, delegasi, peraturan, panduan, dan akuntabilitas",
+            bannerTitle = "Manajemen & Kepemimpinan",
+            emoji = "🧭",
+            level = "Level 68 (HSK 4)",
+            story = stories.getOrElse(67) { stories.first() },
+            nodes = listOf(
+                PathNode("u68_n1", "Bagian, Divisi & Cari Data", Color(0xFF7E57C2), NodeIconType.CAP, isCompleted = false, lessonId = "u68_l1"),
+                PathNode("u68_n2", "Instansi, Tetapkan & Kapten", Color(0xFF7E57C2), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u68_l2"),
+                PathNode("u68_n3", "Bagi, Tanggung Jawab & Kelola", Color(0xFF7E57C2), NodeIconType.CAP, isCompleted = false, lessonId = "u68_l3"),
+                PathNode("u68_n4", "Aturan, Siaran & Manual", Color(0xFF7E57C2), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u68_l4"),
+                PathNode("u68_n5", "Amanah, Langsung & Tim", Color(0xFF7E57C2), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u68_l5"),
+                PathNode("u68_n6", "Kuis Cerita Bab 68", Color(0xFF7E57C2), NodeIconType.BOOK, isCompleted = false, lessonId = "u68_l1"),
+                PathNode("u68_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u68_l1"),
+                PathNode("u68_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u68_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u68_l1",
+                    title = "Fondasi Kosakata Inti Bab 68",
+                    subtitle = "Kosakata 部分, 部门, 查看, dan 查找",
+                    grammarNote = "Struktur & penelusuran data organisasi: 部分 (bùfen - bagian/porsi), 部门 (bùmén - departemen/divisi), 查看 (chákàn - memeriksa/melihat), 查找 (cházhǎo - mencari data).",
+                    newWords = listOf(
+                        Word("w68_1", "部分", "bùfen", "Bagian / porsi", "Organisasi", "这份项目报告包括三个主要部分。", "Zhèfèn xiàngmù bàogào bāokuò sānge zhǔyào bùfen.", "Laporan proyek ini mencakup tiga bagian utama."),
+                        Word("w68_2", "部门", "bùmén", "Departemen / divisi", "Organisasi", "技术部门和市场部门保持密切合作。", "Jìshù bùmén hé shìchǎng bùmén bǎochí mìqiè hézuò.", "Departemen teknologi dan pemasaran bekerja sama erat."),
+                        Word("w68_3", "查看", "chákàn", "Memeriksa / melihat", "Manajemen", "请打开邮箱查看公司的最新通知。", "Qǐng dǎkāi yóuxiāng chákàn gōngsī de zuìxīn tōngzhī.", "Silakan buka email untuk memeriksa pengumuman terbaru."),
+                        Word("w68_4", "查找", "cházhǎo", "Mencari data", "Manajemen", "她正在电脑里查找去年的档案资料。", "Tā zhèngzài diànnǎo li cházhǎo qùnián de dàng'àn zīliào.", "Dia sedang mencari arsip tahun lalu di komputer.")
+                    ),
+                    exercises = bab68Stage1Part1Exercises,
+                    exercisesPart1 = bab68Stage1Part1Exercises,
+                    exercisesPart2 = bab68Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u68_l2",
+                    title = "Ekspansi Konteks & Kolokasi Bab 68",
+                    subtitle = "Kosakata 从此, 单位, 定, dan 队长",
+                    grammarNote = "Kelembagaan & kepemimpinan tim: 从此 (cóngcǐ - sejak saat itu), 单位 (dānwèi - instansi/satuan), 定 (dìng - menetapkan/memesan), 队长 (duìzhǎng - ketua tim/kapten).",
+                    newWords = listOf(
+                        Word("w68_5", "从此", "cóngcǐ", "Sejak saat itu", "Adverbia", "从此两家公司建立了长期合作关系。", "Cóngcǐ liǎngjiā gōngsī jiànlì le chángqī hézuò guānxi.", "Sejak saat itu kedua perusahaan menjalin kemitraan jangka panjang."),
+                        Word("w68_6", "单位", "dānwèi", "Instansi / satuan", "Organisasi", "请在表格上填写您的工作单位。", "Qǐng zài biǎogé shang tiánxiě nín de gōngzuò dānwèi.", "Harap tulis nama instansi kerja Anda pada formulir."),
+                        Word("w68_7", "定", "dìng", "Menetapkan / memesan", "Manajemen", "开会的时间已经定在明天十点。", "Kāihuì de shíjiān yǐjīng dìng zài míngtiān shídiǎn.", "Waktu rapat sudah ditetapkan besok pukul sepuluh."),
+                        Word("w68_8", "队长", "duìzhǎng", "Ketua tim / kapten", "Kepemimpinan", "队长带领全队成员圆满完成了任务。", "Duìzhǎng dàilǐng quánduì chéngyuán yuánmǎn wánchéng le rènwu.", "Ketua tim memimpin seluruh anggota menuntaskan tugas dengan gemilang.")
+                    ),
+                    exercises = bab68Stage2Part1Exercises,
+                    exercisesPart1 = bab68Stage2Part1Exercises,
+                    exercisesPart2 = bab68Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u68_l3",
+                    title = "Aplikasi Kalimat & Wacana Bab 68",
+                    subtitle = "Kosakata 分为, 负责, 负责人, dan 管理",
+                    grammarNote = "Delegasi wewenang & pengelolaan: 分为 (fēnwéi - dibagi menjadi), 负责 (fùzé - bertanggung jawab: 由...负责), 负责人 (fùzérén - penanggung jawab), 管理 (guǎnlǐ - mengelola).",
+                    newWords = listOf(
+                        Word("w68_9", "分为", "fēnwéi", "Dibagi menjadi", "Struktur", "这次培训课程分为基础和提高两个阶段。", "Zhècì péixùn kèchéng fēnwéi jīchǔ hé tígāo liǎngge jiēduàn.", "Pelatihan ini dibagi menjadi tahap dasar dan lanjutan."),
+                        Word("w68_10", "负责", "fùzé", "Bertanggung jawab", "Kepemimpinan", "这项重要工作由王经理亲自负责。", "Zhèxiàng zhòngyào gōngzuò yóu Wáng jīnglǐ qīnzì fùzé.", "Pekerjaan penting ini ditanggungjawabi langsung oleh Manajer Wang."),
+                        Word("w68_11", "负责人", "fùzérén", "Penanggung jawab", "Kepemimpinan", "如果有问题请直接联系项目负责人。", "Rúguǒ yǒu wèntí qǐng zhíjiē liánxì xiàngmù fùzérén.", "Jika ada masalah silakan hubungi langsung penanggung jawab proyek."),
+                        Word("w68_12", "管理", "guǎnlǐ", "Mengelola / manajemen", "Manajemen", "他拥有十多年丰富的企业管理经验。", "Tā yōngyǒu shí duōnián fēngfù de qǐyè guǎnlǐ jīngyàn.", "Dia memiliki lebih dari sepuluh tahun pengalaman manajemen.")
+                    ),
+                    exercises = bab68Stage3Part1Exercises,
+                    exercisesPart1 = bab68Stage3Part1Exercises,
+                    exercisesPart2 = bab68Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u68_l4",
+                    title = "Pendalaman Nuansa & Struktur Bab 68",
+                    subtitle = "Kosakata 规定, 任何, 收听, dan 说明书",
+                    grammarNote = "Aturan & standar operasional: 规定 (guīdìng - peraturan/ketentuan), 任何 (rènhé - apapun), 收听 (shōutīng - mendengarkan siaran), 说明书 (shuōmíngshū - buku petunjuk/manual).",
+                    newWords = listOf(
+                        Word("w68_13", "规定", "guīdìng", "Peraturan / menetapkan", "Regulasi", "每位员工都必须严格遵守公司规定。", "Měiwèi yuángōng dōu bìxū yángé zūnshǒu gōngsī guīdìng.", "Setiap karyawan wajib mematuhi peraturan perusahaan."),
+                        Word("w68_14", "任何", "rènhé", "Apapun / sebarang", "Kata Ganti", "无论遇到任何困难我们都不能放弃。", "Wúlùn yùdào rènhé kùnnan wǒmen dōu bùnéng fàngqì.", "Menghadapi kesulitan apapun kita tidak boleh menyerah."),
+                        Word("w68_15", "收听", "shōutīng", "Mendengarkan siaran", "Media", "每天上班路上他都收听新闻广播。", "Měitiān shàngbān lùshang tā dōu shōutīng xīnwén guǎngbō.", "Tiap perjalanan ke kantor dia mendengarkan siaran berita."),
+                        Word("w68_16", "说明书", "shuōmíngshū", "Buku petunjuk / manual", "Dokumen", "操作这台机器前请仔细阅读说明书。", "Cāozuò zhètái jīqì qián qǐng zǐxì yuèdú shuōmíngshū.", "Sebelum mengoperasikan mesin harap baca buku petunjuk.")
+                    ),
+                    exercises = bab68Stage4Part1Exercises,
+                    exercisesPart1 = bab68Stage4Part1Exercises,
+                    exercisesPart2 = bab68Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u68_l5",
+                    title = "Sintesis & Evaluasi Akhir Bab 68",
+                    subtitle = "Kosakata 责任, 直接, 指, dan 组",
+                    grammarNote = "Akuntabilitas & koordinasi tim: 责任 (zérèn - tanggung jawab: 承担责任), 直接 (zhíjiē - langsung/lugas), 指 (zhǐ - menunjuk/merujuk), 组 (zǔ - kelompok/tim).",
+                    newWords = listOf(
+                        Word("w68_17", "责任", "zérèn", "Tanggung jawab", "Kepemimpinan", "作为领导他敢于承担重要的责任。", "Zuòwéi lǐngdǎo tā gǎnyú chéngdān zhòngyào de zérèn.", "Sebagai pemimpin dia berani memikul tanggung jawab besar."),
+                        Word("w68_18", "直接", "zhíjiē", "Langsung / lugas", "Komunikasi", "有问题我们最好直接面对面沟通。", "Yǒu wèntí wǒmen zuìhǎo zhíjiē miànduìmiàn gōutōng.", "Ada masalah sebaiknya kita langsung berkomunikasi tatap muka."),
+                        Word("w68_19", "指", "zhǐ", "Menunjuk / merujuk", "Tindakan", "领导指着屏幕上的图表讲解目标。", "Lǐngdǎo zhǐzhe píngmù shang de túbiǎo jiǎngjiě mùbiāo.", "Pimpinan menunjuk grafik di layar menjelaskan target."),
+                        Word("w68_20", "组", "zǔ", "Kelompok / tim", "Organisasi", "我们研究组在考核中表现出色。", "Wǒmen yánjiū zǔ zài kǎohé zhōng biǎoxiàn chūsè.", "Kelompok riset kami tampil cemerlang dalam evaluasi.")
+                    ),
+                    exercises = bab68Stage5Part1Exercises,
+                    exercisesPart1 = bab68Stage5Part1Exercises,
+                    exercisesPart2 = bab68Stage5Part2Exercises
+                )
+            )
         )
     )
 }
