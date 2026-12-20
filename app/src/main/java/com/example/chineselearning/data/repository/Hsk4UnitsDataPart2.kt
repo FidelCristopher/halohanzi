@@ -1097,6 +1097,105 @@ val hsk4UnitsPart2: List<UnitCourse> by lazy {
                     exercisesPart2 = bab91Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 92: Seni Rupa, Sastra & Estetika (艺术创作、文学欣赏与审美)
+        UnitCourse(
+            id = "unit_92",
+            unitNumber = 92,
+            title = "Seni Rupa, Sastra & Estetika",
+            subtitle = "Seni lukis, kaligrafi, patung, sastra, puisi, novel, pameran, dan nilai keindahan",
+            bannerTitle = "Seni Rupa & Sastra",
+            emoji = "🎨",
+            level = "Level 92 (HSK 4)",
+            story = stories.getOrElse(91) { stories.first() },
+            nodes = listOf(
+                PathNode("u92_n1", "Galeri, Lukisan & Karya", Color(0xFF7C3AED), NodeIconType.CAP, isCompleted = false, lessonId = "u92_l1"),
+                PathNode("u92_n2", "Estetika & Perspektif", Color(0xFF7C3AED), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u92_l2"),
+                PathNode("u92_n3", "Museum, Musik & Mural", Color(0xFF7C3AED), NodeIconType.CAP, isCompleted = false, lessonId = "u92_l3"),
+                PathNode("u92_n4", "Novel, Diskusi & Seni", Color(0xFF7C3AED), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u92_l4"),
+                PathNode("u92_n5", "Otodidak & Apresiasi Karya", Color(0xFF7C3AED), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u92_l5"),
+                PathNode("u92_n6", "Kuis Cerita Bab 92", Color(0xFF7C3AED), NodeIconType.BOOK, isCompleted = false, lessonId = "u92_l1"),
+                PathNode("u92_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u92_l1"),
+                PathNode("u92_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u92_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u92_l1",
+                    title = "Fondasi Kosakata Inti Bab 92",
+                    subtitle = "Kosakata 本来, 打工, 幅, dan 干活儿",
+                    grammarNote = "Fondasi seni rupa & kata penggolong karya: 本来 (běnlái - semula/sebenarnya), 打工 (dǎgōng - kerja paruh waktu), 幅 (fú - satuan lukisan/kaligrafi), 干活儿 (gànhuór - bekerja). Gunakan 构图精巧 dan 值得细细品味 untuk apresiasi lukisan.",
+                    newWords = listOf(
+                        Word("w92_1", "本来", "běnlái", "Semula / sebenarnya", "Keterangan", "我本来打算今天去看画展，结果下雨了。", "Wǒ běnlái dǎsuàn jīntiān qù kàn huàzhǎn, jiéguǒ xiàyǔ le.", "Saya semula berencana melihat pameran lukisan hari ini, ternyata hujan."),
+                        Word("w92_2", "打工", "dǎgōng", "Bekerja paruh waktu", "Kerja", "暑假期间他在一家画廊打工积累经验。", "Shǔjià qījiān tā zài yì jiā huàláng dǎgōng jīlěi jīngyàn.", "Selama liburan musim panas ia kerja paruh waktu di galeri seni."),
+                        Word("w92_3", "幅", "fú", "Satuan lukisan / foto", "Satuan", "这幅山水画构图精巧，值得细细品味。", "Zhè fú shānshuǐhuà gòutú jīngqiǎo, zhídé xìxì pǐnwèi.", "Lukisan pemandangan ini komposisinya halus, layak dihayati."),
+                        Word("w92_4", "干活儿", "gànhuór", "Bekerja / berkarya", "Kerja", "木雕师傅每天在工作室认真干活儿。", "Mùdiāo shīfu měitiān zài gōngzuòshì rènzhēn gànhuór.", "Pengrajin patung kayu bekerja tekun setiap hari di studionya.")
+                    ),
+                    exercises = bab92Stage1Part1Exercises,
+                    exercisesPart1 = bab92Stage1Part1Exercises,
+                    exercisesPart2 = bab92Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u92_l2",
+                    title = "Ekspansi Konteks & Kolokasi Bab 92",
+                    subtitle = "Kosakata 国籍, 看法, 拉, dan 其中",
+                    grammarNote = "Apresiasi lintas budaya & sudut pandang: 国籍 (guójí - kewarganegaraan), 看法 (kànfǎ - pandangan/pendapat), 拉 (lā - menarik/menggesek biola), 其中 (qízhōng - di antaranya).",
+                    newWords = listOf(
+                        Word("w92_5", "国籍", "guójí", "Kewarganegaraan", "Benda", "艺术没有国界，不分国籍都能感受到美。", "Yìshù méiyǒu guójiè, bùfēn guójí dōu néng gǎnshòudào měi.", "Seni tanpa batas negara, lintas kewarganegaraan dapat merasakan keindahan."),
+                        Word("w92_6", "看法", "kànfǎ", "Pandangan / pendapat", "Benda", "每个人对现代艺术风格都有不同的看法。", "Měigèrén duì xiàndài yìshù fēnggé dōu yǒu bùtóng de kànfǎ.", "Setiap orang punya pandangan berbeda atas gaya seni modern."),
+                        Word("w92_7", "拉", "lā", "Menarik / menggesek", "Kerja", "妹妹在校园艺术节上精彩地拉小提琴。", "Mèimei zài xiàoyuán yìshùjié shàng jīngcǎi de lā xiǎotíqín.", "Adik menggesek biola dengan memukau di festival seni sekolah."),
+                        Word("w92_8", "其中", "qízhōng", "Di antaranya / di dalam", "Benda", "展览展出五十件作品，其中十件是雕塑。", "Zhǎnlǎn zhǎnchū wǔshí jiàn zuòpǐn, qízhōng shí jiàn shì diāosù.", "Pameran menampilkan 50 karya, di antaranya 10 berupa patung.")
+                    ),
+                    exercises = bab92Stage2Part1Exercises,
+                    exercisesPart1 = bab92Stage2Part1Exercises,
+                    exercisesPart2 = bab92Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u92_l3",
+                    title = "Aplikasi Kalimat & Wacana Bab 92",
+                    subtitle = "Kosakata 食品, 所有, 抬, dan 弹",
+                    grammarNote = "Tata tertib galeri & aktivitas seni: 食品 (shípǐn - makanan/pangan), 所有 (suǒyǒu - semua/seluruh), 抬 (tái - mengangkat bersama), 弹 (tán - memetik gitar/guzheng/piano). Pola: 令人赞叹不已.",
+                    newWords = listOf(
+                        Word("w92_9", "食品", "shípǐn", "Makanan / pangan", "Benda", "美术馆内禁止携带任何食品和饮料。", "Měishùguǎn nèi jìnzhǐ xiédài rènhé shípǐn hé yǐnliào.", "Di dalam museum seni dilarang membawa makanan dan minuman."),
+                        Word("w92_10", "所有", "suǒyǒu", "Semua / seluruh", "Sifat", "他写的所有诗歌都富有艺术魅力。", "Tā xiě de suǒyǒu shīgē dōu fùyǒu yìshù mèilì.", "Semua puisi yang ia tulis penuh dengan pesona seni."),
+                        Word("w92_11", "抬", "tái", "Mengangkat bersama", "Kerja", "两位工作人员小心翼翼地抬起那幅大画框。", "Liǎngwèi gōngzuòrényuán xiǎoxīnyìyì de tái qǐ nà fú dà huàkuàng.", "Dua petugas mengangkat bingkai lukisan besar itu dengan hati-hati."),
+                        Word("w92_12", "弹", "tán", "Memetik / main piano", "Kerja", "画廊角落里，一位乐手正在弹古筝。", "Huàláng jiǎoluò lǐ, yí wèi yuèshǒu zhèngzài tán gǔzhēng.", "Di sudut galeri, seorang musisi sedang memetik guzheng.")
+                    ),
+                    exercises = bab92Stage3Part1Exercises,
+                    exercisesPart1 = bab92Stage3Part1Exercises,
+                    exercisesPart2 = bab92Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u92_l4",
+                    title = "Pendalaman Nuansa & Struktur Bab 92",
+                    subtitle = "Kosakata 小说, 小组, 辛苦, dan 艺术",
+                    grammarNote = "Sastra & perbandingan gaya klasik-modern: 小说 (xiǎoshuō - novel), 小组 (xiǎozǔ - kelompok kecil/tim), 辛苦 (xīnkǔ - kerja keras/lelah), 艺术 (yìshù - seni). Pola: 既有传统韵味，又有现代气息.",
+                    newWords = listOf(
+                        Word("w92_13", "小说", "xiǎoshuō", "Novel / fiksi", "Benda", "这部经典小说描写生动，人物鲜明。", "Zhè bù jīngdiǎn xiǎoshuō miáoxiě shēngdòng, rénwù xiānmíng.", "Novel klasik ini penggambarannya hidup dan tokohnya kuat."),
+                        Word("w92_14", "小组", "xiǎozǔ", "Kelompok kecil / tim", "Benda", "我们的读书小组每周聚会分享书评。", "Wǒmen de dúshū xiǎozǔ měizhōu jùhuì fēnxiǎng shūpíng.", "Kelompok baca kami berkumpul setiap minggu berbagi ulasan buku."),
+                        Word("w92_15", "辛苦", "xīnkǔ", "Kerja keras / lelah", "Sifat", "艺术创作虽然辛苦，但收获满满成就感。", "Yìshù chuàngzuò suīrán xīnkǔ, dàn shōuhuò mǎnmǎn chéngjiùgǎn.", "Penciptaan karya seni melelahkan tetapi memberi kepuasan besar."),
+                        Word("w92_16", "艺术", "yìshù", "Seni", "Benda", "经常参观艺术展览能培养我们的审美能力。", "Jīngcháng cānguān yìshù zhǎnlǎn néng péiyǎng wǒmen de shěnměi nénglì.", "Sering mengunjungi pameran seni menumbuhkan kepekaan estetika.")
+                    ),
+                    exercises = bab92Stage4Part1Exercises,
+                    exercisesPart1 = bab92Stage4Part1Exercises,
+                    exercisesPart2 = bab92Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u92_l5",
+                    title = "Sintesis & Evaluasi Akhir Bab 92",
+                    subtitle = "Kosakata 原来, 之中, 自学, dan 作品",
+                    grammarNote = "Sintesis belajar seni & apresiasi karya: 原来 (yuánlái - ternyata/semula), 之中 (zhīzhōng - di tengah/di antara), 自学 (zìxué - belajar otodidak), 作品 (zuòpǐn - karya seni/sastra).",
+                    newWords = listOf(
+                        Word("w92_17", "原来", "yuánlái", "Ternyata / semula", "Keterangan", "原来这首诗的作者是我们的校友。", "Yuánlái zhè shǒu shī de zuòzhě shì wǒmen de xiàoyǒu.", "Ternyata penulis puisi ini adalah alumni sekolah kami."),
+                        Word("w92_18", "之中", "zhīzhōng", "Di tengah / di antara", "Benda", "在众多参展画作之中，这幅最动人。", "Zài zhòngduō cānzhǎn huàzuò zhīzhōng, zhè fú zuì dòngrén.", "Di antara banyak lukisan pameran, lukisan ini paling menyentuh."),
+                        Word("w92_19", "自学", "zìxué", "Belajar otodidak", "Kerja", "他靠坚持在家自学了书法和水彩画。", "Tā kào jiānchí zàijiā zìxué le shūfǎ hé shuǐcǎihuà.", "Dengan tekun ia belajar kaligrafi dan cat air secara otodidak."),
+                        Word("w92_20", "作品", "zuòpǐn", "Karya seni / sastra", "Benda", "优秀的文学作品总是值得反复细细品味。", "Yōuxiù de wénxué zuòpǐn zǒngshì zhídé fǎnfù xìxì pǐnwèi.", "Karya sastra unggul selalu layak dibaca ulang dan dihayati.")
+                    ),
+                    exercises = bab92Stage5Part1Exercises,
+                    exercisesPart1 = bab92Stage5Part1Exercises,
+                    exercisesPart2 = bab92Stage5Part2Exercises
+                )
+            )
         )
     )
 }
