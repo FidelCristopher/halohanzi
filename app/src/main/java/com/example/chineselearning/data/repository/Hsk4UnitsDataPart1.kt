@@ -2090,6 +2090,105 @@ val hsk4UnitsPart1: List<UnitCourse> by lazy {
                     exercisesPart2 = bab76Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 77: Perangkat Pintar, Komputer & Data (智能设备、电脑软件与数据)
+        UnitCourse(
+            id = "unit_77",
+            unitNumber = 77,
+            title = "Perangkat Pintar & Data",
+            subtitle = "Operasi komputer, instalasi aplikasi, pemecahan gangguan teknis, jeda media, dan kredensial",
+            bannerTitle = "Perangkat Pintar & Data",
+            emoji = "🖥️",
+            level = "Level 77 (HSK 4)",
+            story = stories.getOrElse(76) { stories.first() },
+            nodes = listOf(
+                PathNode("u77_n1", "Melampaui, Naik & Ulang", Color(0xFF5E35B1), NodeIconType.CAP, isCompleted = false, lessonId = "u77_l1"),
+                PathNode("u77_n2", "Ganggu, Alamat & Dorong", Color(0xFF5E35B1), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u77_l2"),
+                PathNode("u77_n3", "Ceria, Canda & Contoh", Color(0xFF5E35B1), NodeIconType.CAP, isCompleted = false, lessonId = "u77_l3"),
+                PathNode("u77_n4", "Mantou, Masa Kecil & Semua", Color(0xFF5E35B1), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u77_l4"),
+                PathNode("u77_n5", "Jeda, Kartu ID & Pasang", Color(0xFF5E35B1), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u77_l5"),
+                PathNode("u77_n6", "Kuis Cerita Bab 77", Color(0xFF5E35B1), NodeIconType.BOOK, isCompleted = false, lessonId = "u77_l1"),
+                PathNode("u77_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u77_l1"),
+                PathNode("u77_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u77_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u77_l1",
+                    title = "Fondasi Kosakata Inti Bab 77",
+                    subtitle = "Kosakata 厕所, 超过, 乘坐, dan 重新",
+                    grammarNote = "Skala sistem & pemulihan teknis: 厕所 (cèsuǒ - toilet), 超过 (chāoguò - melampaui/melebihi), 乘坐 (chéngzuò - naik kendaraan), 重新 (chóngxīn - mengulang dari awal).",
+                    newWords = listOf(
+                        Word("w77_1", "厕所", "cèsuǒ", "Toilet / kamar kecil", "Fasilitas", "这座机场的智能厕所非常干净整洁。", "Zhèzuò jīchǎng de zhìnéng cèsuǒ fēicháng gānjìng zhěngjié.", "Kamar kecil pintar di bandara ini sangat bersih."),
+                        Word("w77_2", "超过", "chāoguò", "Melampaui / melebihi", "Kuantitas", "这款智能软件的用户已经超过一百万。", "Zhèkuǎn zhìnéng ruǎnjiàn de yònghù yǐjīng chāoguò yìbǎiwàn.", "Pengguna aplikasi pintar ini sudah melampaui satu juta."),
+                        Word("w77_3", "乘坐", "chéngzuò", "Naik kendaraan", "Transportasi", "现在乘坐高铁只要手机扫码就可以。", "Xiànzài chéngzuò gāotiě zhǐyào shǒujī sǎomǎ jiù kěyǐ.", "Naik kereta cepat kini cukup memindai kode di ponsel."),
+                        Word("w77_4", "重新", "chóngxīn", "Ulang dari awal", "Teknis", "电脑突然死机了请重新启动系统。", "Diànnǎo tūrán sǐjī le qǐng chóngxīn qǐdòng xìtǒng.", "Komputer mendadak macet, silakan nyalakan ulang sistem.")
+                    ),
+                    exercises = bab77Stage1Part1Exercises,
+                    exercisesPart1 = bab77Stage1Part1Exercises,
+                    exercisesPart2 = bab77Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u77_l2",
+                    title = "Ekspansi Konteks & Kolokasi Bab 77",
+                    subtitle = "Kosakata 打扰, 地址, 动作, dan 鼓励",
+                    grammarNote = "Etika digital & interaksi cerdas: 打扰 (dǎrǎo - mengganggu), 地址 (dìzhǐ - alamat), 动作 (dòngzuò - gerakan/aksi), 鼓励 (gǔlì - mendorong/menyemangati).",
+                    newWords = listOf(
+                        Word("w77_5", "打扰", "dǎrǎo", "Mengganggu", "Etika", "开会时请把手机静音免得打扰大家。", "Kāihuì shí qǐng bǎ shǒujī jìngyīn miǎnde dǎrǎo dàjiā.", "Saat rapat harap senyapkan ponsel agar tidak mengganggu."),
+                        Word("w77_6", "地址", "dìzhǐ", "Alamat", "Data", "网购下单前请仔细核对收货地址。", "Wǎnggòu xiàdān qián qǐng zǐxì héduì shōuhuò dìzhǐ.", "Sebelum memesan online harap periksa alamat pengiriman."),
+                        Word("w77_7", "动作", "dòngzuò", "Gerakan / aksi", "Teknologi", "这台智能机器人能准确模仿人类动作。", "Zhètái zhìnéng jīqìrén néng zhǔnquè mófǎng rénlèi dòngzuò.", "Robot pintar ini mampu meniru gerakan manusia akurat."),
+                        Word("w77_8", "鼓励", "gǔlì", "Mendorong / menyemangati", "Sikap", "公司非常鼓励员工学习新的电脑技术。", "Gōngsī fēicháng gǔlì yuángōng xuéxí xīn de diànnǎo jìshù.", "Perusahaan mendorong karyawan belajar teknologi komputer baru.")
+                    ),
+                    exercises = bab77Stage2Part1Exercises,
+                    exercisesPart1 = bab77Stage2Part1Exercises,
+                    exercisesPart2 = bab77Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u77_l3",
+                    title = "Aplikasi Kalimat & Wacana Bab 77",
+                    subtitle = "Kosakata 活泼, 开玩笑, 例如, dan 例子",
+                    grammarNote = "Ilustrasi konsep & gaya komunikasi: 活泼 (huópō - lincah/ceria), 开玩笑 (kāi wánxiào - bercanda), 例如 (lìrú - misalnya), 例子 (lìzi - contoh/teladan).",
+                    newWords = listOf(
+                        Word("w77_9", "活泼", "huópō", "Lincah / ceria", "Desain", "这款儿童应用的界面风格活泼可爱。", "Zhèkuǎn értóng yìngyòng de jièmiàn fēnggé huópō kě'ài.", "Gaya antarmuka aplikasi anak ini ceria dan menggemaskan."),
+                        Word("w77_10", "开玩笑", "kāi wánxiào", "Bercanda / bergurau", "Komunikasi", "别紧张他只是跟你开玩笑而已。", "Bié jǐnzhāng tā zhǐshì gēn nǐ kāi wánxiào éryǐ.", "Jangan tegang, dia hanya bercanda denganmu saja."),
+                        Word("w77_11", "例如", "lìrú", "Misalnya / contohnya", "Penjelasan", "智能设备很多例如手机和智能手表。", "Zhìnéng shèbèi hěn duō lìrú shǒujī hé zhìnéng shǒubiǎo.", "Perangkat pintar banyak, misalnya ponsel dan jam pintar."),
+                        Word("w77_12", "例子", "lìzi", "Contoh / teladan", "Edukasi", "老师用一个生动的例子解释数据原理。", "Lǎoshī yòng yíge shēngdòng de lìzi jiěshì shùjù yuánlǐ.", "Guru memakai contoh konkret menjelaskan prinsip data.")
+                    ),
+                    exercises = bab77Stage3Part1Exercises,
+                    exercisesPart1 = bab77Stage3Part1Exercises,
+                    exercisesPart2 = bab77Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u77_l4",
+                    title = "Pendalaman Nuansa & Struktur Bab 77",
+                    subtitle = "Kosakata 馒头, 讨厌, 童年, dan 一切",
+                    grammarNote = "Keseharian & pengalaman pengguna: 馒头 (mántou - roti kukus), 讨厌 (tǎoyàn - tidak suka/menyebalkan), 童年 (tóngnián - masa kecil), 一切 (yíqiè - semuanya).",
+                    newWords = listOf(
+                        Word("w77_13", "馒头", "mántou", "Roti kukus / mantou", "Makanan", "在北方许多人喜欢吃热乎的白馒头。", "Zài běifāng xǔduō rén xǐhuan chī rèhu de bái mántou.", "Di utara banyak orang suka makan mantou hangat."),
+                        Word("w77_14", "讨厌", "tǎoyàn", "Tidak suka / menyebalkan", "Emosi", "上网时我最讨厌突然弹出的广告。", "Shàngwǎng shí wǒ zuì tǎoyàn tūrán tánchū de guǎnggào.", "Saat daring saya paling tidak suka iklan pop-up mendadak."),
+                        Word("w77_15", "童年", "tóngnián", "Masa kecil", "Memori", "这个电子相册保存了美好童年回忆。", "Zhège diànzǐ xiàngcè bǎocún le měihǎo tóngnián huíyì.", "Album foto digital ini menyimpan kenangan masa kecil."),
+                        Word("w77_16", "一切", "yíqiè", "Semuanya / segala sesuatu", "Kata Ganti", "系统修复以后电脑的一切恢复正常。", "Xìtǒng xiūfù yǐhòu diànnǎo de yíqiè huīfù zhèngcháng.", "Setelah sistem diperbaiki semuanya kembali normal.")
+                    ),
+                    exercises = bab77Stage4Part1Exercises,
+                    exercisesPart1 = bab77Stage4Part1Exercises,
+                    exercisesPart2 = bab77Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u77_l5",
+                    title = "Sintesis & Evaluasi Akhir Bab 77",
+                    subtitle = "Kosakata 月饼, 暂停, 证件, dan 装",
+                    grammarNote = "Kontrol media, identitas & instalasi: 月饼 (yuèbing - kue bulan), 暂停 (zàntíng - menjeda), 证件 (zhèngjiàn - kartu identitas), 装 (zhuāng - memasang/memuat).",
+                    newWords = listOf(
+                        Word("w77_17", "月饼", "yuèbing", "Kue bulan", "Budaya", "中秋节晚上全家人一起赏月吃月饼。", "Zhōngqiūjié wǎnshang quánjiārén yìqǐ shǎngyuè chī yuèbing.", "Malam Festival Pertengahan Musim Gugur keluarga makan kue bulan."),
+                        Word("w77_18", "暂停", "zàntíng", "Menjeda / henti sementara", "Teknis", "请先暂停视频播放我记一下重点。", "Qǐng xiān zàntíng shìpín bōfàng wǒ jì yíxià zhòngdiǎn.", "Tolong jeda dulu pemutaran video, saya catat poin penting."),
+                        Word("w77_19", "证件", "zhèngjiàn", "Kartu identitas / dokumen", "Administrasi", "坐飞机出行时请保管好证件和机票。", "Zuò fēijī chūxíng shí qǐng bǎoguǎn hǎo zhèngjiàn hé jīpiào.", "Saat naik pesawat harap simpan baik-baik kartu ID dan tiket."),
+                        Word("w77_20", "装", "zhuāng", "Memasang / memuat", "Teknis", "这台新电脑上我装了办公软件。", "Zhètái xīn diànnǎo shang wǒ zhuāng le bàngōng ruǎnjiàn.", "Di komputer baru ini saya sudah memasang perangkat lunak kantor.")
+                    ),
+                    exercises = bab77Stage5Part1Exercises,
+                    exercisesPart1 = bab77Stage5Part1Exercises,
+                    exercisesPart2 = bab77Stage5Part2Exercises
+                )
+            )
         )
     )
 }
