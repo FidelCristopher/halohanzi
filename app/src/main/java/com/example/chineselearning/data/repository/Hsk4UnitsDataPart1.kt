@@ -1298,6 +1298,105 @@ val hsk4UnitsPart1: List<UnitCourse> by lazy {
                     exercisesPart2 = bab68Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 69: Kinerja, Promosi & Profesionalisme (工作绩效、晋升发展与专业)
+        UnitCourse(
+            id = "unit_69",
+            unitNumber = 69,
+            title = "Kinerja & Profesionalisme",
+            subtitle = "Efisiensi kerja, standar mutu, penghargaan, bonus kinerja, kefasihan, dan efektivitas tim",
+            bannerTitle = "Kinerja & Profesionalisme",
+            emoji = "🏆",
+            level = "Level 69 (HSK 4)",
+            story = stories.getOrElse(68) { stories.first() },
+            nodes = listOf(
+                PathNode("u69_n1", "Proses, Standar & Langkah", Color(0xFFFFB300), NodeIconType.CAP, isCompleted = false, lessonId = "u69_l1"),
+                PathNode("u69_n2", "Lewatkan, Segera & Proses", Color(0xFFFFB300), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u69_l2"),
+                PathNode("u69_n3", "Penghargaan, Bonus & Hasil", Color(0xFFFFB300), NodeIconType.CAP, isCompleted = false, lessonId = "u69_l3"),
+                PathNode("u69_n4", "Contoh, Fasih & Lancar", Color(0xFFFFB300), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u69_l4"),
+                PathNode("u69_n5", "Usulkan, Efek & Efektif", Color(0xFFFFB300), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u69_l5"),
+                PathNode("u69_n6", "Kuis Cerita Bab 69", Color(0xFFFFB300), NodeIconType.BOOK, isCompleted = false, lessonId = "u69_l1"),
+                PathNode("u69_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u69_l1"),
+                PathNode("u69_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u69_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u69_l1",
+                    title = "Fondasi Kosakata Inti Bab 69",
+                    subtitle = "Kosakata 办理, 办事, 标准, dan 步",
+                    grammarNote = "Prosedur & standar mutu kerja: 办理 (bànlǐ - mengurus/memproses), 办事 (bànshì - mengurus pekerjaan), 标准 (biāozhǔn - standar/baku), 步 (bù - langkah/tahap).",
+                    newWords = listOf(
+                        Word("w69_1", "办理", "bànlǐ", "Mengurus / memproses", "Administrasi", "新员工今天去人事部办理入职手续。", "Xīn yuángōng jīntiān qù rénshìbù bànlǐ rùzhí shǒuxù.", "Pegawai baru hari ini mengurus administrasi masuk di HRD."),
+                        Word("w69_2", "办事", "bànshì", "Mengurus pekerjaan", "Profesional", "这位同事办事非常细心又有效率。", "Zhèwèi tóngshì bànshì fēicháng xìxīn yòu yǒu xiàolǜ.", "Rekan ini mengurus pekerjaan dengan teliti dan efisien."),
+                        Word("w69_3", "标准", "biāozhǔn", "Standar / baku", "Mutu", "我们的产品质量已经达到国际标准。", "Wǒmen de chǎnpǐn zhìliàng yǐjīng dádào guójì biāozhǔn.", "Kualitas produk kami telah mencapai standar internasional."),
+                        Word("w69_4", "步", "bù", "Langkah / tahap", "Proses", "确定清晰的目标是迈向成功的第一步。", "Quèdìng qīngxī de mùbiāo shì màixiàng chénggōng de dì-yī bù.", "Menetapkan target jelas adalah langkah pertama menuju sukses.")
+                    ),
+                    exercises = bab69Stage1Part1Exercises,
+                    exercisesPart1 = bab69Stage1Part1Exercises,
+                    exercisesPart2 = bab69Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u69_l2",
+                    title = "Ekspansi Konteks & Kolokasi Bab 69",
+                    subtitle = "Kosakata 错过, 赶紧, 果汁, dan 过程",
+                    grammarNote = "Ketepatan waktu & proses kerja: 错过 (cuòguò - melewatkan/ketinggalan), 赶紧 (gǎnjǐn - segera/cepat-cepat), 果汁 (guǒzhī - jus buah), 过程 (guòchéng - proses).",
+                    newWords = listOf(
+                        Word("w69_5", "错过", "cuòguò", "Melewatkan / ketinggalan", "Waktu", "这次难得的培训机会我们千万别错过。", "Zhècì nándé de péixùn jīhuì wǒmen qiānwàn bié cuòguò.", "Kesempatan pelatihan langka ini jangan sampai kita lewatkan."),
+                        Word("w69_6", "赶紧", "gǎnjǐn", "Segera / cepat-cepat", "Adverbia", "会议马上开始我们赶紧进会议室吧。", "Huìyì mǎshàng kāishǐ wǒmen gǎnjǐn jìn huìyìshì ba.", "Rapat segera dimulai, mari cepat-cepat masuk ruang konferensi."),
+                        Word("w69_7", "果汁", "guǒzhī", "Jus buah", "Minuman", "茶歇时公司准备了热茶和新鲜果汁。", "Cháxiē shí gōngsī zhǔnbèi le rèchá hé xīnxiān guǒzhī.", "Saat jeda rapat kantor menyediakan teh hangat dan jus segar."),
+                        Word("w69_8", "过程", "guòchéng", "Proses", "Proyek", "在完成项目的过程中我们收获很多。", "Zài wánchéng xiàngmù de guòchéng zhōng wǒmen shōuhuò hěnduō.", "Dalam proses menyelesaikan proyek kita belajar banyak hal.")
+                    ),
+                    exercises = bab69Stage2Part1Exercises,
+                    exercisesPart1 = bab69Stage2Part1Exercises,
+                    exercisesPart2 = bab69Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u69_l3",
+                    title = "Aplikasi Kalimat & Wacana Bab 69",
+                    subtitle = "Kosakata 获奖, 奖, 奖金, dan 结果",
+                    grammarNote = "Apresiasi & evaluasi capaian: 获奖 (huòjiǎng - meraih penghargaan), 奖 (jiǎng - penghargaan/hadiah), 奖金 (jiǎngjīn - bonus/hadiah uang), 结果 (jiéguǒ - hasil/akibatnya).",
+                    newWords = listOf(
+                        Word("w69_9", "获奖", "huòjiǎng", "Meraih penghargaan", "Prestasi", "我们团队的创新设计作品成功获奖了。", "Wǒmen tuánduì de chuàngxīn shèjì zuòpǐn chénggōng huòjiǎng le.", "Karya desain inovatif tim kami berhasil meraih penghargaan."),
+                        Word("w69_10", "奖", "jiǎng", "Penghargaan / hadiah", "Prestasi", "在公司年会上她获得了优秀员工奖。", "Zài gōngsī niánhuì shang tā huòdé le yōuxiù yuángōng jiǎng.", "Pada rapat tahunan dia meraih penghargaan karyawan terbaik."),
+                        Word("w69_11", "奖金", "jiǎngjīn", "Bonus / hadiah uang", "Kompensasi", "因为今年业绩出色他拿到了丰厚奖金。", "Yīnwèi jīnnián yèjì chūsè tā nádào le fēnghòu jiǎngjīn.", "Karena kinerja tahun ini cemerlang dia menerima bonus besar."),
+                        Word("w69_12", "结果", "jiéguǒ", "Hasil / akibatnya", "Evaluasi", "本季度绩效评估的结果让全队非常满意。", "Běnjìdù jìxiào pínggū de jiéguǒ ràng quánduì fēicháng mǎnyì.", "Hasil evaluasi kinerja kuartal ini membuat tim sangat puas.")
+                    ),
+                    exercises = bab69Stage3Part1Exercises,
+                    exercisesPart1 = bab69Stage3Part1Exercises,
+                    exercisesPart2 = bab69Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u69_l4",
+                    title = "Pendalaman Nuansa & Struktur Bab 69",
+                    subtitle = "Kosakata 举, 流利, 普通话, dan 顺利",
+                    grammarNote = "Kefasihan komunikasi & kelancaran kerja: 举 (jǔ - mengangkat/memberi contoh: 举例子), 流利 (liúlì - fasih/lancar), 普通话 (pǔtōnghuà - Mandarin standar), 顺利 (shùnlì - lancar/sukses).",
+                    newWords = listOf(
+                        Word("w69_13", "举", "jǔ", "Mengangkat / beri contoh", "Komunikasi", "您能举一个具体的例子说明一下吗？", "Nín néng jǔ yíge jùtǐ de lìzi shuōmíng yíxià ma?", "Bisakah Anda memberi sebuah contoh konkret agar lebih jelas?"),
+                        Word("w69_14", "流利", "liúlì", "Fasih / lancar", "Bahasa", "她能说一口非常流利的汉语和英语。", "Tā néng shuō yìkǒu fēicháng liúlì de Hànyǔ hé Yīngyǔ.", "Dia mampu berbicara bahasa Mandarin dan Inggris dengan fasih."),
+                        Word("w69_15", "普通话", "pǔtōnghuà", "Bahasa Mandarin standar", "Bahasa", "这位主持人的普通话发音非常标准。", "Zhèwèi zhǔchírén de pǔtōnghuà fāyīn fēicháng biāozhǔn.", "Pelafalan bahasa Mandarin standar pembawa acara ini sangat baku."),
+                        Word("w69_16", "顺利", "shùnlì", "Lancar / sukses", "Evaluasi", "祝你今后工作顺利事业步步高升。", "Zhù nǐ jīnhòu gōngzuò shùnlì shìyè bùbùgāoshēng.", "Semoga pekerjaanmu ke depan lancar dan kariermu kian menanjak.")
+                    ),
+                    exercises = bab69Stage4Part1Exercises,
+                    exercisesPart1 = bab69Stage4Part1Exercises,
+                    exercisesPart2 = bab69Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u69_l5",
+                    title = "Sintesis & Evaluasi Akhir Bab 69",
+                    subtitle = "Kosakata 抬头, 提出, 效果, dan 有效",
+                    grammarNote = "Inisiatif & efektivitas operasional: 抬头 (táitóu - mengangkat kepala), 提出 (tíchū - mengajukan/mengusulkan), 效果 (xiàoguǒ - efek/hasil), 有效 (yǒuxiào - efektif/berlaku).",
+                    newWords = listOf(
+                        Word("w69_17", "抬头", "táitóu", "Mengangkat kepala", "Tindakan", "听见敲门声他抬头往门口看了一眼。", "Tīngjiàn qiāoménshēng tā táitóu wǎng ménkǒu kàn le yìyǎn.", "Mendengar ketukan pintu dia mengangkat kepala melihat ke pintu."),
+                        Word("w69_18", "提出", "tíchū", "Mengajukan / mengusulkan", "Inisiatif", "今天会上她提出了许多宝贵的建议。", "Jīntiān huìshàng tā tíchū le xǔduō bǎoguì de jiànyì.", "Dalam rapat hari ini dia mengajukan banyak saran berharga."),
+                        Word("w69_19", "效果", "xiàoguǒ", "Efek / hasil", "Evaluasi", "这种实践培训方法的效果非常明显。", "Zhèzhǒng shíjiàn péixùn fāngfǎ de xiàoguǒ fēicháng míngxiǎn.", "Efek metode pelatihan praktis ini sangat nyata."),
+                        Word("w69_20", "有效", "yǒuxiào", "Efektif / berlaku", "Evaluasi", "我们必须采取有效措施降低成本。", "Wǒmen bìxū cǎiqǔ yǒuxiào cuòshī jiàngdī chéngběn.", "Kita harus mengambil langkah efektif untuk menekan biaya.")
+                    ),
+                    exercises = bab69Stage5Part1Exercises,
+                    exercisesPart1 = bab69Stage5Part1Exercises,
+                    exercisesPart2 = bab69Stage5Part2Exercises
+                )
+            )
         )
     )
 }
