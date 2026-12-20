@@ -1496,6 +1496,105 @@ val hsk4UnitsPart1: List<UnitCourse> by lazy {
                     exercisesPart2 = bab70Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 71: Belanja, Harga & Transaksi Konsumen (消费购物、价格折扣与交易)
+        UnitCourse(
+            id = "unit_71",
+            unitNumber = 71,
+            title = "Belanja & Transaksi Konsumen",
+            subtitle = "Diskon, negosiasi harga, biaya, pembayaran tunai/daring, pengiriman ekspres, dan kualitas produk",
+            bannerTitle = "Belanja & Transaksi Konsumen",
+            emoji = "🛍️",
+            level = "Level 71 (HSK 4)",
+            story = stories.getOrElse(70) { stories.first() },
+            nodes = listOf(
+                PathNode("u71_n1", "Diskon, Murah & Biaya", Color(0xFF26C6DA), NodeIconType.CAP, isCompleted = false, lessonId = "u71_l1"),
+                PathNode("u71_n2", "Bayar, Segera & Beli", Color(0xFF26C6DA), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u71_l2"),
+                PathNode("u71_n3", "Belanja, Barang & Kasir", Color(0xFF26C6DA), NodeIconType.CAP, isCompleted = false, lessonId = "u71_l3"),
+                PathNode("u71_n4", "Kurir, Receh, Gratis & Produk", Color(0xFF26C6DA), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u71_l4"),
+                PathNode("u71_n5", "Sedikit, Tarif, Tunai & Nilai", Color(0xFF26C6DA), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u71_l5"),
+                PathNode("u71_n6", "Kuis Cerita Bab 71", Color(0xFF26C6DA), NodeIconType.BOOK, isCompleted = false, lessonId = "u71_l1"),
+                PathNode("u71_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u71_l1"),
+                PathNode("u71_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u71_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u71_l1",
+                    title = "Fondasi Kosakata Inti Bab 71",
+                    subtitle = "Kosakata 打折, 低价, 费, dan 费用",
+                    grammarNote = "Promosi & pengeluaran konsumen: 打折 (dǎzhé - memberi diskon), 低价 (dījià - harga rendah), 费 (fèi - biaya/menghabiskan), 费用 (fèiyong - biaya/pengeluaran).",
+                    newWords = listOf(
+                        Word("w71_1", "打折", "dǎzhé", "Memberi diskon", "Belanja", "这个周末商场里很多衣服都在打折。", "Zhège zhōumò shāngchǎng li hěnduō yīfu dōu zài dǎzhé.", "Akhir pekan ini banyak pakaian di mal sedang diskon."),
+                        Word("w71_2", "低价", "dījià", "Harga murah / rendah", "Harga", "超市搞活动以低价出售新鲜水果。", "Chāoshì gǎo huódòng yǐ dījià chūshòu xīnxiān shuǐguǒ.", "Supermarket mengadakan promo buah segar harga rendah."),
+                        Word("w71_3", "费", "fèi", "Biaya / menghabiskan", "Keuangan", "修理这台旧电脑非常费时间和精力。", "Xiūlǐ zhètái jiù diànnǎo fēicháng fèi shíjiān hé jīnglì.", "Memperbaiki komputer lama sangat menghabiskan waktu dan tenaga."),
+                        Word("w71_4", "费用", "fèiyong", "Biaya / pengeluaran", "Keuangan", "这次出差的交通和住宿费用公司报销。", "Zhècì chūchāi de jiāotōng hé zhùsù fèiyong gōngsī bàoxiāo.", "Biaya transportasi dan hotel dinas ditanggung perusahaan.")
+                    ),
+                    exercises = bab71Stage1Part1Exercises,
+                    exercisesPart1 = bab71Stage1Part1Exercises,
+                    exercisesPart2 = bab71Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u71_l2",
+                    title = "Ekspansi Konteks & Kolokasi Bab 71",
+                    subtitle = "Kosakata 付, 赶快, 高价, dan 购买",
+                    grammarNote = "Pembayaran & pembelian: 付 (fù - membayar), 赶快 (gǎnkuài - cepat-cepat/segera), 高价 (gāojià - harga tinggi), 购买 (gòumǎi - membeli).",
+                    newWords = listOf(
+                        Word("w71_5", "付", "fù", "Membayar", "Transaksi", "我已经用手机付过晚饭的钱了。", "Wǒ yǐjīng yòng shǒujī fù guo wǎnfàn de qián le.", "Saya sudah membayar makan malam lewat ponsel."),
+                        Word("w71_6", "赶快", "gǎnkuài", "Cepat-cepat / segera", "Adverbia", "商场快关门了我们赶快去付钱吧。", "Shāngchǎng kuài guānmén le wǒmen gǎnkuài qù fù qián ba.", "Mal segera tutup, mari cepat-cepat membayar ke kasir."),
+                        Word("w71_7", "高价", "gāojià", "Harga tinggi", "Harga", "收藏家以高价买下了那幅珍贵古画。", "Shōucángjiā yǐ gāojià mǎixià le nàfú zhēnguì gǔhuà.", "Kolektor membeli lukisan kuno langka dengan harga tinggi."),
+                        Word("w71_8", "购买", "gòumǎi", "Membeli", "Belanja", "越来越多的人习惯在网上购买物品。", "Yuèláiyuè duō de rén xíguàn zài wǎngshang gòumǎi wùpǐn.", "Semakin banyak orang terbiasa membeli barang secara daring.")
+                    ),
+                    exercises = bab71Stage2Part1Exercises,
+                    exercisesPart1 = bab71Stage2Part1Exercises,
+                    exercisesPart2 = bab71Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u71_l3",
+                    title = "Aplikasi Kalimat & Wacana Bab 71",
+                    subtitle = "Kosakata 购物, 货, 价格, dan 结账",
+                    grammarNote = "Aktivitas belanja & kasir: 购物 (gòuwù - berbelanja), 货 (huò - barang/komoditas), 价格 (jiàgé - harga), 结账 (jiézhàng - membayar tagihan/kasir).",
+                    newWords = listOf(
+                        Word("w71_9", "购物", "gòuwù", "Berbelanja", "Belanja", "那座新开业的购物中心环境舒适。", "Nàzuò xīn kāiyè de gòuwù zhōngxīn huánjìng shūshì.", "Pusat perbelanjaan baru itu suasananya sangat nyaman."),
+                        Word("w71_10", "货", "huò", "Barang / komoditas", "Niaga", "你在网上订购的货今天中午发出。", "Nǐ zài wǎngshang dìnggòu de huò jīntiān zhōngwǔ fāchū.", "Barang yang kamu pesan online dikirim siang ini."),
+                        Word("w71_11", "价格", "jiàgé", "Harga", "Harga", "这家店的商品价格合理质量有保证。", "Zhèjiā diàn de shāngpǐn jiàgé hélǐ zhìliàng yǒu bǎozhèng.", "Harga produk toko ini terjangkau dan mutunya terjamin."),
+                        Word("w71_12", "结账", "jiézhàng", "Membayar tagihan / kasir", "Transaksi", "服务员我们吃完了请帮忙结账。", "Fúwùyuán wǒmen chī wán le qǐng bāngmáng jiézhàng.", "Pelayan, kami sudah selesai makan, tolong bantu bayar tagihan.")
+                    ),
+                    exercises = bab71Stage3Part1Exercises,
+                    exercisesPart1 = bab71Stage3Part1Exercises,
+                    exercisesPart2 = bab71Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u71_l4",
+                    title = "Pendalaman Nuansa & Struktur Bab 71",
+                    subtitle = "Kosakata 快递, 零钱, 免费, dan 商品",
+                    grammarNote = "Pengiriman & komoditas: 快递 (kuàidì - pengiriman ekspres), 零钱 (língqián - uang receh/kembalian), 免费 (miǎnfèi - gratis), 商品 (shāngpǐn - produk/barang dagangan).",
+                    newWords = listOf(
+                        Word("w71_13", "快递", "kuàidì", "Pengiriman ekspres", "Logistik", "昨天买的书今天早上就收到快递了。", "Zuótiān mǎi de shū jīntiān zǎoshang jiù shōudào kuàidì le.", "Buku yang dibeli kemarin sudah tiba lewat kurir pagi ini."),
+                        Word("w71_14", "零钱", "língqián", "Uang receh / kembalian", "Keuangan", "收银员找给顾客十元零钱。", "Shōuyínyuán zhǎo gěi gùkè shí yuán língqián.", "Kasir mengembalikan uang receh sepuluh yuan kepada pelanggan."),
+                        Word("w71_15", "免费", "miǎnfèi", "Gratis", "Layanan", "城市博物馆周末对公众免费开放。", "Chéngshì bówùguǎn zhōumò duì gōngzhòng miǎnfèi kāifàng.", "Museum kota akhir pekan dibuka gratis untuk umum."),
+                        Word("w71_16", "商品", "shāngpǐn", "Produk / komoditas", "Niaga", "这家超市的商品种类齐全摆放整齐。", "Zhèjiā chāoshì de shāngpǐn zhǒnglèi qíquán bǎifàng zhěngqí.", "Produk supermarket ini lengkap dan tertata rapi.")
+                    ),
+                    exercises = bab71Stage4Part1Exercises,
+                    exercisesPart1 = bab71Stage4Part1Exercises,
+                    exercisesPart2 = bab71Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u71_l5",
+                    title = "Sintesis & Evaluasi Akhir Bab 71",
+                    subtitle = "Kosakata 少量, 收费, 现金, dan 重视",
+                    grammarNote = "Tarif, pembayaran tunai & mutu layanan: 少量 (shǎoliàng - jumlah sedikit), 收费 (shōufèi - memungut biaya), 现金 (xiànjīn - uang tunai), 重视 (zhòngshì - mementingkan/menghargai).",
+                    newWords = listOf(
+                        Word("w71_17", "少量", "shǎoliàng", "Jumlah sedikit", "Kuantitas", "这本纪念版图书店里只剩少量库存。", "Zhèběn jìniànbǎn túshū diànlǐ zhǐ shèng shǎoliàng kùcún.", "Buku edisi terbatas ini tinggal sedikit stok di toko."),
+                        Word("w71_18", "收费", "shōufèi", "Memungut biaya", "Transaksi", "这个商场停车场的收费标准十分透明。", "Zhège shāngchǎng tíngchēchǎng de shōufèi biāozhǔn shífēn tòumíng.", "Standar tarif parkir mal ini sangat transparan."),
+                        Word("w71_19", "现金", "xiànjīn", "Uang tunai", "Keuangan", "外出旅游时最好还是带上少量现金。", "Wàichū lǚyóu shí zuìhǎo háishì dàishàng shǎoliàng xiànjīn.", "Saat bepergian sebaiknya tetap membawa sedikit uang tunai."),
+                        Word("w71_20", "重视", "zhòngshì", "Mementingkan / menghargai", "Sikap", "公司非常重视每位顾客的购物体验。", "Gōngsī fēicháng zhòngshì měiwèi gùkè de gòuwù tǐyàn.", "Perusahaan sangat mementingkan pengalaman belanja pelanggan.")
+                    ),
+                    exercises = bab71Stage5Part1Exercises,
+                    exercisesPart1 = bab71Stage5Part1Exercises,
+                    exercisesPart2 = bab71Stage5Part2Exercises
+                )
+            )
         )
     )
 }
