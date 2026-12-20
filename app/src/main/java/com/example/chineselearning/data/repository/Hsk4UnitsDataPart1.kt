@@ -1397,6 +1397,105 @@ val hsk4UnitsPart1: List<UnitCourse> by lazy {
                     exercisesPart2 = bab69Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 70: Profesi, Industri & Layanan Publik (行业分工、职业群体与服务)
+        UnitCourse(
+            id = "unit_70",
+            unitNumber = 70,
+            title = "Profesi & Layanan Publik",
+            subtitle = "Ragam profesi modern, koki, penyanyi, wartawan, pelatih, pengacara, staf, dan pelayanan publik",
+            bannerTitle = "Profesi & Layanan Publik",
+            emoji = "🧑‍🔧",
+            level = "Level 70 (HSK 4)",
+            story = stories.getOrElse(69) { stories.first() },
+            nodes = listOf(
+                PathNode("u70_n1", "Koki, Bus, Menyentuh & Penyanyi", Color(0xFFEC407A), NodeIconType.CAP, isCompleted = false, lessonId = "u70_l1"),
+                PathNode("u70_n2", "Pekerja, Pelanggan & Pers", Color(0xFFEC407A), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u70_l2"),
+                PathNode("u70_n3", "Pelatih, Guru, Polisi & Kelas", Color(0xFFEC407A), NodeIconType.CAP, isCompleted = false, lessonId = "u70_l3"),
+                PathNode("u70_n4", "Pengacara, Hidup, Staf & Kantin", Color(0xFFEC407A), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u70_l4"),
+                PathNode("u70_n5", "Kedutaan, Aktor & Layak", Color(0xFFEC407A), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u70_l5"),
+                PathNode("u70_n6", "Kuis Cerita Bab 70", Color(0xFFEC407A), NodeIconType.BOOK, isCompleted = false, lessonId = "u70_l1"),
+                PathNode("u70_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u70_l1"),
+                PathNode("u70_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u70_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u70_l1",
+                    title = "Fondasi Kosakata Inti Bab 70",
+                    subtitle = "Kosakata 厨师, 大巴, 感人, dan 歌手",
+                    grammarNote = "Profesi kuliner, transportasi & seni: 厨师 (chúshī - koki), 大巴 (dàbā - bus besar), 感人 (gǎnrén - menyentuh hati), 歌手 (gēshǒu - penyanyi).",
+                    newWords = listOf(
+                        Word("w70_1", "厨师", "chúshī", "Koki / juru masak", "Profesi", "这家餐厅的厨师做的菜非常美味。", "Zhèjiā cāntīng de chúshī zuò de cài fēicháng měiwèi.", "Koki restoran ini memasak hidangan yang sangat lezat."),
+                        Word("w70_2", "大巴", "dàbā", "Bus besar", "Transportasi", "我们一起坐公司大巴去培训基地。", "Wǒmen yìqǐ zuò gōngsī dàbā qù péixùn jīdì.", "Kami bersama naik bus besar kantor menuju lokasi pelatihan."),
+                        Word("w70_3", "感人", "gǎnrén", "Menyentuh hati", "Emosi", "那位乡村老师的故事十分感人。", "Nàwèi xiāngcūn lǎoshī de gùshi shífēn gǎnrén.", "Kisah pengabdian guru desa itu sangat menyentuh hati."),
+                        Word("w70_4", "歌手", "gēshǒu", "Penyanyi", "Profesi", "这位年轻歌手在舞台上演唱新歌。", "Zhèwèi niánqīng gēshǒu zài wǔtái shang yǎnchàng xīngē.", "Penyanyi muda ini membawakan lagu baru di atas panggung.")
+                    ),
+                    exercises = bab70Stage1Part1Exercises,
+                    exercisesPart1 = bab70Stage1Part1Exercises,
+                    exercisesPart2 = bab70Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u70_l2",
+                    title = "Ekspansi Konteks & Kolokasi Bab 70",
+                    subtitle = "Kosakata 工人, 顾客, 会员, dan 记者",
+                    grammarNote = "Sektor industri, pelanggan & media: 工人 (gōngrén - pekerja), 顾客 (gùkè - pelanggan: 满足顾客需求), 会员 (huìyuán - anggota/member), 记者 (jìzhě - wartawan).",
+                    newWords = listOf(
+                        Word("w70_5", "工人", "gōngrén", "Pekerja / buruh", "Profesi", "建筑工人们正在辛勤建设这座新桥。", "Jiànzhù gōngrénmen zhèngzài xīnqín jiànshè zhèzuò xīnqiáo.", "Para pekerja konstruksi giat membangun jembatan baru."),
+                        Word("w70_6", "顾客", "gùkè", "Pelanggan", "Layanan", "这家商店总是热情地为顾客服务。", "Zhèjiā shāngdiàn zǒngshì rèqíng de wèi gùkè fúwù.", "Toko ini selalu ramah melayani setiap pelanggan."),
+                        Word("w70_7", "会员", "huìyuán", "Anggota / member", "Layanan", "成为这家书店的会员可以享受优惠。", "Chéngwéi zhèjiā shūdiàn de huìyuán kěyǐ xiǎngshòu yōuhuì.", "Menjadi anggota toko buku ini menikmati potongan harga."),
+                        Word("w70_8", "记者", "jìzhě", "Wartawan / reporter", "Profesi", "一位电视台记者正在采访获奖选手。", "Yíwèi diànshìtái jìzhě zhèngzài cǎifǎng huòjiǎng xuǎnshǒu.", "Seorang wartawan TV sedang mewawancarai pemenang lomba.")
+                    ),
+                    exercises = bab70Stage2Part1Exercises,
+                    exercisesPart1 = bab70Stage2Part1Exercises,
+                    exercisesPart2 = bab70Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u70_l3",
+                    title = "Aplikasi Kalimat & Wacana Bab 70",
+                    subtitle = "Kosakata 教练, 教师, 警察, dan 课程",
+                    grammarNote = "Pendidikan, olahraga & layanan keamanan: 教练 (jiàoliàn - pelatih), 教师 (jiàoshī - guru/pendidik), 警察 (jǐngchá - polisi), 课程 (kèchéng - kurikulum/mata kuliah).",
+                    newWords = listOf(
+                        Word("w70_9", "教练", "jiàoliàn", "Pelatih", "Profesi", "足球教练每天下午指导队员训练。", "Zúqiú jiàoliàn měitiān xiàwǔ zhǐdǎo duìyuán xùnliàn.", "Pelatih sepak bola tiap sore membimbing pemain berlatih."),
+                        Word("w70_10", "教师", "jiàoshī", "Guru / pendidik", "Profesi", "每年九月十日是中国的教师节。", "Měinián jiǔyuè shírì shì Zhōngguó de Jiàoshījié.", "Setiap 10 September adalah Hari Guru di Tiongkok."),
+                        Word("w70_11", "警察", "jǐngchá", "Polisi", "Profesi", "交通警察在路口指挥车辆有序通行。", "Jiāotōng jǐngchá zài lùkǒu zhǐhuī chēliàng yǒuxù tōngxíng.", "Polisi lalu lintas mengatur kendaraan melintas tertib."),
+                        Word("w70_12", "课程", "kèchéng", "Kurikulum / mata kuliah", "Pendidikan", "这学期大学开设了许多文化课程。", "Zhèxuéqī dàxué kāishè le xǔduō wénhuà kèchéng.", "Semester ini kampus membuka banyak mata kuliah budaya.")
+                    ),
+                    exercises = bab70Stage3Part1Exercises,
+                    exercisesPart1 = bab70Stage3Part1Exercises,
+                    exercisesPart2 = bab70Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u70_l4",
+                    title = "Pendalaman Nuansa & Struktur Bab 70",
+                    subtitle = "Kosakata 律师, 人生, 人员, dan 食堂",
+                    grammarNote = "Hukum, staf & fasilitas kerja: 律师 (lǜshī - pengacara), 人生 (rénshēng - kehidupan manusia), 人员 (rényuán - personel/staf), 食堂 (shítáng - kantin/ruang makan).",
+                    newWords = listOf(
+                        Word("w70_13", "律师", "lǜshī", "Pengacara", "Profesi", "签商业合同前最好先咨询专业律师。", "Qiān shāngyè hétong qián zuìhǎo xiān zīxún zhuānyè lǜshī.", "Sebelum menandatangani kontrak bisnis sebaiknya konsultasi pengacara."),
+                        Word("w70_14", "人生", "rénshēng", "Kehidupan manusia", "Wawasan", "每次挑战都是人生旅途宝贵的财富。", "Měicì tiǎozhàn dōu shì rénshēng lǚtú bǎoguì de cáifù.", "Setiap tantangan adalah harta berharga dalam perjalanan hidup."),
+                        Word("w70_15", "人员", "rényuán", "Personel / staf", "Profesi", "机场工作人员热情帮助旅客办理托运。", "Jīchǎng gōngzuò rényuán rèqíng bāngzhù lǚkè bànlǐ tuōyùn.", "Staf bandara ramah membantu penumpang mengurus bagasi."),
+                        Word("w70_16", "食堂", "shítáng", "Kantin / ruang makan", "Fasilitas", "学校食堂的饭菜既卫生又便宜。", "Xuéxiào shítáng de fàncài jì wèishēng yòu piányi.", "Makanan kantin sekolah bersih sekaligus terjangkau.")
+                    ),
+                    exercises = bab70Stage4Part1Exercises,
+                    exercisesPart1 = bab70Stage4Part1Exercises,
+                    exercisesPart2 = bab70Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u70_l5",
+                    title = "Sintesis & Evaluasi Akhir Bab 70",
+                    subtitle = "Kosakata 使馆, 演员, 用来, dan 值得",
+                    grammarNote = "Diplomasi, panggung seni & nilai guna: 使馆 (shǐguǎn - kedutaan besar), 演员 (yǎnyuán - aktor/pemeran), 用来 (yònglái - digunakan untuk), 值得 (zhídé - layak/pantas).",
+                    newWords = listOf(
+                        Word("w70_17", "使馆", "shǐguǎn", "Kedutaan besar", "Institusi", "明天上午他要去使馆办理留学签证。", "Míngtiān shàngwǔ tā yào qù shǐguǎn bànlǐ liúxué qiānzhèng.", "Besok pagi dia ke kedutaan mengurus visa studi."),
+                        Word("w70_18", "演员", "yǎnyuán", "Aktor / pemeran", "Profesi", "这部话剧的主角演员表演十分精彩。", "Zhèbù huàjù de zhǔjué yǎnyuán biǎoyǎn shífēn jīngcǎi.", "Aktor utama drama panggung ini tampil sangat memukau."),
+                        Word("w70_19", "用来", "yònglái", "Digunakan untuk", "Fungsi", "这个笔记本用来记录每天学的生词。", "Zhège bǐjìběn yònglái jìlù měitiān xué de shēngcí.", "Buku catatan ini digunakan untuk mencatat kosakata harian."),
+                        Word("w70_20", "值得", "zhídé", "Layak / pantas", "Evaluasi", "这些敬业员工的精神非常值得学习。", "Zhèxiē jìngyè yuángōng de jīngshén fēicháng zhídé xuéxí.", "Semangat dedikasi para pekerja ini sangat layak diteladani.")
+                    ),
+                    exercises = bab70Stage5Part1Exercises,
+                    exercisesPart1 = bab70Stage5Part1Exercises,
+                    exercisesPart2 = bab70Stage5Part2Exercises
+                )
+            )
         )
     )
 }
