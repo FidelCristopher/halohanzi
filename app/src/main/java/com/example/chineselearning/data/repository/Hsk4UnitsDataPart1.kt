@@ -1001,6 +1001,105 @@ val hsk4UnitsPart1: List<UnitCourse> by lazy {
                     exercisesPart2 = bab65Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 66: Rekrutmen, Wawancara & Awal Karier (求职招聘、面试入职与职业)
+        UnitCourse(
+            id = "unit_66",
+            unitNumber = 66,
+            title = "Rekrutmen & Awal Karier",
+            subtitle = "Lamaran kerja, CV, wawancara, rekrutmen, syarat pekerjaan, gaji, dan orientasi karier",
+            bannerTitle = "Rekrutmen & Awal Karier",
+            emoji = "💼",
+            level = "Level 66 (HSK 4)",
+            story = stories.getOrElse(65) { stories.first() },
+            nodes = listOf(
+                PathNode("u66_n1", "Signifikan, Tinggal & Kejar", Color(0xFFFF7043), NodeIconType.CAP, isCompleted = false, lessonId = "u66_l1"),
+                PathNode("u66_n2", "Gaji, Manfaat & Kompeten", Color(0xFFFF7043), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u66_l2"),
+                PathNode("u66_n3", "Kirim, Wawancara & Praktis", Color(0xFFFF7043), NodeIconType.CAP, isCompleted = false, lessonId = "u66_l3"),
+                PathNode("u66_n4", "Syarat, Lamar & Rekrutmen", Color(0xFFFF7043), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u66_l4"),
+                PathNode("u66_n5", "Bayar, Profesi & Selamat", Color(0xFFFF7043), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u66_l5"),
+                PathNode("u66_n6", "Kuis Cerita Bab 66", Color(0xFFFF7043), NodeIconType.BOOK, isCompleted = false, lessonId = "u66_l1"),
+                PathNode("u66_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u66_l1"),
+                PathNode("u66_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u66_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u66_l1",
+                    title = "Fondasi Kosakata Inti Bab 66",
+                    subtitle = "Kosakata 大大, 待, 低, dan 赶",
+                    grammarNote = "Dinamika persiapan karier: 大大 (dàdà - secara signifikan), 待 (dāi - tinggal/berada), 低 (dī - rendah), 赶 (gǎn - bergegas/mengejar waktu).",
+                    newWords = listOf(
+                        Word("w66_1", "大大", "dàdà", "Secara signifikan", "Adverbia", "这种新方法大大提高了工作效率。", "Zhèzhǒng xīn fāngfǎ dàdà tígāo le gōngzuò xiàolǜ.", "Metode baru ini secara signifikan meningkatkan efisiensi kerja."),
+                        Word("w66_2", "待", "dāi", "Tinggal / berada", "Aktivitas", "他在北京待了整整三年时间。", "Tā zài Běijīng dāi le zhěngzhěng sānnián shíjiān.", "Dia sudah tinggal di Beijing selama tiga tahun penuh."),
+                        Word("w66_3", "低", "dī", "Rendah", "Sifat", "这里冬天的气温非常低。", "Zhèlǐ dōngtiān de qìwēn fēicháng dī.", "Suhu musim dingin di sini sangat rendah."),
+                        Word("w66_4", "赶", "gǎn", "Bergegas / mengejar", "Aktivitas", "他一大早就去机场赶早班飞机。", "Tā yídàzǎo jiù qù jīchǎng gǎn zǎobān fēijī.", "Pagi-pagi sekali dia ke bandara mengejar pesawat pertama.")
+                    ),
+                    exercises = bab66Stage1Part1Exercises,
+                    exercisesPart1 = bab66Stage1Part1Exercises,
+                    exercisesPart2 = bab66Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u66_l2",
+                    title = "Ekspansi Konteks & Kolokasi Bab 66",
+                    subtitle = "Kosakata 工资, 喊, 好处, dan 合格",
+                    grammarNote = "Kompensasi & standar kompetensi: 工资 (gōngzī - gaji/upah), 喊 (hǎn - berteriak/memanggil), 好处 (hǎochù - manfaat/keuntungan), 合格 (hégé - memenuhi syarat/kompeten).",
+                    newWords = listOf(
+                        Word("w66_5", "工资", "gōngzī", "Gaji / upah", "Karier", "这家公司每个月底都按时发工资。", "Zhèjiā gōngsī měige yuèdǐ dōu ànshí fā gōngzī.", "Perusahaan ini membayarkan gaji tepat waktu tiap akhir bulan."),
+                        Word("w66_6", "喊", "hǎn", "Berteriak / memanggil", "Komunikasi", "门外有人正在大声喊你名字。", "Ménwài yǒurén zhèngzài dàshēng hǎn nǐ míngzi.", "Di luar pintu ada yang sedang memanggil namamu."),
+                        Word("w66_7", "好处", "hǎochù", "Manfaat / keuntungan", "Evaluasi", "掌握外语对职业发展有很大好处。", "Zhǎngwò wàiyǔ duì zhíyè fāzhǎn yǒu hěndà hǎochù.", "Menguasai bahasa asing membawa banyak manfaat bagi karier."),
+                        Word("w66_8", "合格", "hégé", "Memenuhi syarat", "Standar", "经过培训他成为了一名合格员工。", "Jīngguò péixùn tā chéngwéi le yìmíng hégé yuángōng.", "Setelah pelatihan dia menjadi karyawan yang kompeten.")
+                    ),
+                    exercises = bab66Stage2Part1Exercises,
+                    exercisesPart1 = bab66Stage2Part1Exercises,
+                    exercisesPart2 = bab66Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u66_l3",
+                    title = "Aplikasi Kalimat & Wacana Bab 66",
+                    subtitle = "Kosakata 寄, 面试, 实际, dan 使用",
+                    grammarNote = "Proses seleksi & operasional kerja: 寄 (jì - mengirim pos/berkas), 面试 (miànshì - wawancara), 实际 (shíjì - nyata/praktis), 使用 (shǐyòng - menggunakan).",
+                    newWords = listOf(
+                        Word("w66_9", "寄", "jì", "Mengirim (pos/paket)", "Komunikasi", "我去邮局给公司寄了一份简历。", "Wǒ qù yóujú gěi gōngsī jì le yífèn jiǎnlì.", "Saya ke kantor pos mengirim satu berkas CV ke perusahaan."),
+                        Word("w66_10", "面试", "miànshì", "Wawancara", "Rekrutmen", "明天上午我要去科技公司参加面试。", "Míngtiān shàngwǔ wǒ yào qù kējì gōngsī cānjiā miànshì.", "Besok pagi saya mengikuti wawancara di perusahaan teknologi."),
+                        Word("w66_11", "实际", "shíjì", "Nyata / praktis", "Evaluasi", "工作计划必须结合公司的实际情况。", "Gōngzuò jìhuà bìxū jiéhé gōngsī de shíjì qíngkuàng.", "Rencana kerja harus disesuaikan kondisi nyata perusahaan."),
+                        Word("w66_12", "使用", "shǐyòng", "Menggunakan", "Operasional", "她非常熟练地使用各种办公软件。", "Tā fēicháng shúliàn de shǐyòng gèzhǒng bàngōng ruǎnjiàn.", "Dia sangat mahir menggunakan berbagai perangkat lunak kantor.")
+                    ),
+                    exercises = bab66Stage3Part1Exercises,
+                    exercisesPart1 = bab66Stage3Part1Exercises,
+                    exercisesPart2 = bab66Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u66_l4",
+                    title = "Pendalaman Nuansa & Struktur Bab 66",
+                    subtitle = "Kosakata 条件, 应聘, 用于, dan 招聘",
+                    grammarNote = "Rekrutmen & kualifikasi: 条件 (tiáojiàn - syarat/kondisi: 符合条件), 应聘 (yìngpìn - melamar pekerjaan), 用于 (yòngyú - digunakan untuk), 招聘 (zhāopìn - merekrut).",
+                    newWords = listOf(
+                        Word("w66_13", "条件", "tiáojiàn", "Syarat / kondisi", "Rekrutmen", "她的学历和经验完全符合招聘条件。", "Tā de xuélì hé jīngyàn wánquán fúhé zhāopìn tiáojiàn.", "Pendidikan dan pengalamannya memenuhi syarat rekrutmen."),
+                        Word("w66_14", "应聘", "yìngpìn", "Melamar pekerjaan", "Rekrutmen", "许多毕业生来应聘这份翻译职位。", "Xǔduō bìyèshēng lái yìngpìn zhèfèn fānyì zhíwèi.", "Banyak lulusan datang melamar posisi penerjemah ini."),
+                        Word("w66_15", "用于", "yòngyú", "Digunakan untuk", "Operasional", "这笔资金专门用于支持大学生研究。", "Zhèbǐ zījīn zhuānmén yòngyú zhīchí dàxuéshēng yánjiū.", "Dana ini khusus digunakan mendukung penelitian mahasiswa."),
+                        Word("w66_16", "招聘", "zhāopìn", "Merekrut / lowongan", "Rekrutmen", "我们公司正在招聘几位软件工程师。", "Wǒmen gōngsī zhèngzài zhāopìn jǐwèi ruǎnjiàn gōngchéngshī.", "Perusahaan kami sedang merekrut beberapa insinyur perangkat lunak.")
+                    ),
+                    exercises = bab66Stage4Part1Exercises,
+                    exercisesPart1 = bab66Stage4Part1Exercises,
+                    exercisesPart2 = bab66Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u66_l5",
+                    title = "Sintesis & Evaluasi Akhir Bab 66",
+                    subtitle = "Kosakata 着火, 支付, 职业, dan 祝贺",
+                    grammarNote = "Keselamatan, transaksi & apresiasi karier: 着火 (zháohuǒ - terbakar), 支付 (zhīfù - membayar), 职业 (zhíyè - profesi), 祝贺 (zhùhè - mengucapkan selamat).",
+                    newWords = listOf(
+                        Word("w66_17", "着火", "zháohuǒ", "Terbakar / kebakaran", "Keselamatan", "工厂里要注意安全防止发生着火。", "Gōngchǎng li yào zhùyì ānquán fángzhǐ fāshēng zháohuǒ.", "Di pabrik harus jaga keselamatan agar tidak terjadi kebakaran."),
+                        Word("w66_18", "支付", "zhīfù", "Membayar", "Keuangan", "现在顾客可以用手机方便地支付费用。", "Xiànzài gùkè kěyǐ yòng shǒujī fāngbiàn de zhīfù fèiyòng.", "Kini pelanggan dapat membayar biaya dengan praktis memakai ponsel."),
+                        Word("w66_19", "职业", "zhíyè", "Profesi / pekerjaan", "Karier", "教师是一项非常受人尊敬的职业。", "Jiàoshī shì yíxiàng fēicháng shòurén zūnjìng de zhíyè.", "Guru adalah profesi mulia yang sangat dihormati."),
+                        Word("w66_20", "祝贺", "zhùhè", "Mengucapkan selamat", "Apresiasi", "热烈祝贺你被那家理想的公司录取。", "Rèliè zhùhè nǐ bèi nàjiā lǐxiǎng de gōngsī lùqǔ.", "Selamat hangat kepadamu telah diterima di perusahaan impian.")
+                    ),
+                    exercises = bab66Stage5Part1Exercises,
+                    exercisesPart1 = bab66Stage5Part1Exercises,
+                    exercisesPart2 = bab66Stage5Part2Exercises
+                )
+            )
         )
     )
 }
