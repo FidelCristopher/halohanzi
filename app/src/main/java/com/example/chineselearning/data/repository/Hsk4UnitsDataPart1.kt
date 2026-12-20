@@ -1100,6 +1100,105 @@ val hsk4UnitsPart1: List<UnitCourse> by lazy {
                     exercisesPart2 = bab66Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 67: Tugas Kantor, Rapat & Kolaborasi Tim (办公事务、会议汇报与协作)
+        UnitCourse(
+            id = "unit_67",
+            unitNumber = 67,
+            title = "Tugas Kantor & Kolaborasi",
+            subtitle = "Agenda kerja, rapat, formulir, cetak-fotokopi, jadwal, lembur, dan sinergi tim kerja",
+            bannerTitle = "Tugas Kantor & Kolaborasi",
+            emoji = "📋",
+            level = "Level 67 (HSK 4)",
+            story = stories.getOrElse(66) { stories.first() },
+            nodes = listOf(
+                PathNode("u67_n1", "Atur, Arloji, Tabel & Cetak", Color(0xFF42A5F5), NodeIconType.CAP, isCompleted = false, lessonId = "u67_l1"),
+                PathNode("u67_n2", "Printer, Salin & Rencana", Color(0xFF42A5F5), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u67_l2"),
+                PathNode("u67_n3", "Lembur, Perkuat & Antre", Color(0xFF42A5F5), NodeIconType.CAP, isCompleted = false, lessonId = "u67_l3"),
+                PathNode("u67_n4", "Tugas, Jadwal & Info", Color(0xFF42A5F5), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u67_l4"),
+                PathNode("u67_n5", "Berkas, Item & Dukungan", Color(0xFF42A5F5), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u67_l5"),
+                PathNode("u67_n6", "Kuis Cerita Bab 67", Color(0xFF42A5F5), NodeIconType.BOOK, isCompleted = false, lessonId = "u67_l1"),
+                PathNode("u67_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u67_l1"),
+                PathNode("u67_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u67_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u67_l1",
+                    title = "Fondasi Kosakata Inti Bab 67",
+                    subtitle = "Kosakata 安排, 表, 表格, dan 打印",
+                    grammarNote = "Administrasi dasar kantor: 安排 (ānpái - mengatur/menyusun), 表 (biǎo - arloji/formulir), 表格 (biǎogé - formulir/tabel), 打印 (dǎyìn - mencetak).",
+                    newWords = listOf(
+                        Word("w67_1", "安排", "ānpái", "Mengatur / menyusun", "Kantor", "经理已经安排好了本周的会议日程。", "Jīnglǐ yǐjīng ānpái hǎo le běnzhōu de huìyì rìchéng.", "Manajer sudah mengatur agenda rapat minggu ini."),
+                        Word("w67_2", "表", "biǎo", "Arloji / formulir", "Benda", "他手腕上戴的这块表非常准确。", "Tā shǒuwàn shang dài de zhèkuài biǎo fēicháng zhǔnquè.", "Jam tangan yang dia kenakan sangat akurat."),
+                        Word("w67_3", "表格", "biǎogé", "Formulir / tabel", "Dokumen", "请在下午之前提交这份员工表格。", "Qǐng zài xiàwǔ zhīqián tíjiāo zhèfèn yuángōng biǎogé.", "Harap serahkan formulir karyawan ini sebelum sore."),
+                        Word("w67_4", "打印", "dǎyìn", "Mencetak", "Kantor", "麻烦你帮我打印十份会议材料。", "Máfan nǐ bāng wǒ dǎyìn shífèn huìyì cáiliào.", "Tolong bantu saya mencetak sepuluh salinan bahan rapat.")
+                    ),
+                    exercises = bab67Stage1Part1Exercises,
+                    exercisesPart1 = bab67Stage1Part1Exercises,
+                    exercisesPart2 = bab67Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u67_l2",
+                    title = "Ekspansi Konteks & Kolokasi Bab 67",
+                    subtitle = "Kosakata 打印机, 复印, 共同, dan 计划",
+                    grammarNote = "Perangkat kerja & perencanaan tim: 打印机 (dǎyìnjī - printer), 复印 (fùyìn - memfotokopi), 共同 (gòngtóng - bersama), 计划 (jìhuà - rencana/merencanakan).",
+                    newWords = listOf(
+                        Word("w67_5", "打印机", "dǎyìnjī", "Mesin pencetak / printer", "Perangkat", "这台新打印机的速度很快字迹清晰。", "Zhètái xīn dǎyìnjī de sùdù hěnkuài zìjì qīngxī.", "Printer baru ini cepat dan hasil cetaknya jernih."),
+                        Word("w67_6", "复印", "fùyìn", "Memfotokopi", "Kantor", "请帮我把这张身份证复印两份。", "Qǐng bāng wǒ bǎ zhèzhāng shēnfènzhèng fùyìn liǎngfèn.", "Tolong bantu saya fotokopi kartu identitas ini dua lembar."),
+                        Word("w67_7", "共同", "gòngtóng", "Bersama / umum", "Kolaborasi", "项目成功是团队共同努力的结果。", "Xiàngmù chénggōng shì tuánduì gòngtóng nǔlì de jiéguǒ.", "Sukses proyek adalah hasil kerja keras bersama tim."),
+                        Word("w67_8", "计划", "jìhuà", "Rencana / merencanakan", "Manajemen", "我们计划在周五之前完成项目方案。", "Wǒmen jìhuà zài zhōuwǔ zhīqián wánchéng xiàngmù fāng'àn.", "Kami berencana menuntaskan rancangan proyek sebelum Jumat.")
+                    ),
+                    exercises = bab67Stage2Part1Exercises,
+                    exercisesPart1 = bab67Stage2Part1Exercises,
+                    exercisesPart2 = bab67Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u67_l3",
+                    title = "Aplikasi Kalimat & Wacana Bab 67",
+                    subtitle = "Kosakata 加班, 加强, 交, dan 排队",
+                    grammarNote = "Ritme & tata tertib kerja: 加班 (jiābān - bekerja lembur), 加强 (jiāqiáng - memperkuat), 交 (jiāo - menyerahkan/berteman), 排队 (páiduì - mengantre).",
+                    newWords = listOf(
+                        Word("w67_9", "加班", "jiābān", "Bekerja lembur", "Kantor", "月底任务很多今晚我得在公司加班。", "Yuèdǐ rènwu hěn duō jīnwǎn wǒ děi zài gōngsī jiābān.", "Akhir bulan tugas banyak, malam ini saya harus lembur."),
+                        Word("w67_10", "加强", "jiāqiáng", "Memperkuat", "Manajemen", "各部门需要加强沟通让合作更顺利。", "Gè bùmén xūyào jiāqiáng gōutōng ràng hézuò gèng shùnlì.", "Antardivisi perlu memperkuat komunikasi agar sinergi lancar."),
+                        Word("w67_11", "交", "jiāo", "Menyerahkan / berteman", "Tindakan", "请把这周的工作报告交给经理。", "Qǐng bǎ zhèzhōu de gōngzuò bàogào jiāo gěi jīnglǐ.", "Harap serahkan laporan kerja pekan ini kepada manajer."),
+                        Word("w67_12", "排队", "páiduì", "Mengantre / berbaris", "Etika", "中午大家在公司食堂整齐地排队。", "Zhōngwǔ dàjiā zài gōngsī shítáng zhěngqí de páiduì.", "Siang hari semua tertib mengantre di kantin kantor.")
+                    ),
+                    exercises = bab67Stage3Part1Exercises,
+                    exercisesPart1 = bab67Stage3Part1Exercises,
+                    exercisesPart2 = bab67Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u67_l4",
+                    title = "Pendalaman Nuansa & Struktur Bab 67",
+                    subtitle = "Kosakata 任务, 时间表, 通知, dan 外出",
+                    grammarNote = "Penugasan & mobilitas kerja: 任务 (rènwu - tugas/misi), 时间表 (shíjiānbiǎo - jadwal), 通知 (tōngzhī - memberitahu/pengumuman), 外出 (wàichū - pergi keluar/dinas).",
+                    newWords = listOf(
+                        Word("w67_13", "任务", "rènwu", "Tugas / misi", "Kantor", "我们按时完成了领导交给的任务。", "Wǒmen ànshí wánchéng le lǐngdǎo jiāogěi de rènwu.", "Kami menyelesaikan tugas dari pimpinan tepat waktu."),
+                        Word("w67_14", "时间表", "shíjiānbiǎo", "Jadwal", "Manajemen", "请严格按照时间表推进重要项目。", "Qǐng yángé ànzhào shíjiānbiǎo tuījìn zhòngyào xiàngmù.", "Harap jalankan proyek secara disiplin sesuai jadwal."),
+                        Word("w67_15", "通知", "tōngzhī", "Memberitahu / pengumuman", "Komunikasi", "秘书已经通知所有同事开会时间。", "Mìshū yǐjīng tōngzhī suǒyǒu tóngshì kāihuì shíjiān.", "Sekretaris sudah memberitahu seluruh rekan jadwal rapat."),
+                        Word("w67_16", "外出", "wàichū", "Pergi keluar", "Mobilitas", "经理外出拜访客户下午才回公司。", "Jīnglǐ wàichū bàifǎng kèhù xiàwǔ cái huí gōngsī.", "Manajer sedang dinas luar menemui klien, kembali sore.")
+                    ),
+                    exercises = bab67Stage4Part1Exercises,
+                    exercisesPart1 = bab67Stage4Part1Exercises,
+                    exercisesPart2 = bab67Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u67_l5",
+                    title = "Sintesis & Evaluasi Akhir Bab 67",
+                    subtitle = "Kosakata 文件, 项, 约会, dan 支持",
+                    grammarNote = "Sinergi dokumen & dukungan tim: 文件 (wénjiàn - dokumen/berkas), 项 (xiàng - satuan proyek/item), 约会 (yuēhuì - janji temu), 支持 (zhīchí - mendukung).",
+                    newWords = listOf(
+                        Word("w67_17", "文件", "wénjiàn", "Dokumen / berkas", "Dokumen", "这份重要的公司文件必须妥善保存。", "Zhèfèn zhòngyào de gōngsī wénjiàn bìxū tuǒshàn bǎocún.", "Dokumen penting perusahaan ini harus disimpan aman."),
+                        Word("w67_18", "项", "xiàng", "Satuan proyek / item", "Satuan", "我们团队成功研发了一项新技术。", "Wǒmen tuánduì chénggōng yánfā le yíxiàng xīn jìshù.", "Tim kami berhasil mengembangkan sebuah teknologi baru."),
+                        Word("w67_19", "约会", "yuēhuì", "Janji temu / kencan", "Sosial", "今天晚上下班后我有一个重要约会。", "Jīntiān wǎnshang xiàbān hòu wǒ yǒu yíge zhòngyào yuēhuì.", "Malam ini setelah pulang kerja saya ada janji temu penting."),
+                        Word("w67_20", "支持", "zhīchí", "Mendukung", "Kolaborasi", "非常感谢各位同事一直以来的支持。", "Fēicháng gǎnxiè gèwèi tóngshì yìzhí yǐlái de zhīchí.", "Terima kasih atas dukungan rekan-rekan selama ini.")
+                    ),
+                    exercises = bab67Stage5Part1Exercises,
+                    exercisesPart1 = bab67Stage5Part1Exercises,
+                    exercisesPart2 = bab67Stage5Part2Exercises
+                )
+            )
         )
     )
 }
