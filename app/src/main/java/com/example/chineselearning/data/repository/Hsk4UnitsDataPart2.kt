@@ -1691,6 +1691,105 @@ val hsk4UnitsPart2: List<UnitCourse> by lazy {
                     exercisesPart2 = bab97Stage5Part2Exercises
                 )
             )
+        ),
+
+        // BAB 98: Masalah, Risiko & Pemecahan Konflik (问题挑战、风险应对与解决)
+        UnitCourse(
+            id = "unit_98",
+            unitNumber = 98,
+            title = "Masalah, Risiko & Pemecahan Konflik",
+            subtitle = "Identifikasi masalah, krisis, konflik, risiko, penanggulangan, kompromi, dan solusi konstruktif",
+            bannerTitle = "Risiko & Solusi",
+            emoji = "🛡️",
+            level = "Level 98 (HSK 4)",
+            story = stories.getOrElse(97) { stories.first() },
+            nodes = listOf(
+                PathNode("u98_n1", "Krisis, Koreksi & Kompromi", Color(0xFF7C3AED), NodeIconType.CAP, isCompleted = false, lessonId = "u98_l1"),
+                PathNode("u98_n2", "Risiko, Pelajaran & Darurat", Color(0xFF7C3AED), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u98_l2"),
+                PathNode("u98_n3", "Ketangguhan & Mediasi", Color(0xFF7C3AED), NodeIconType.CAP, isCompleted = false, lessonId = "u98_l3"),
+                PathNode("u98_n4", "Analisis & Kewaspadaan", Color(0xFF7C3AED), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u98_l4"),
+                PathNode("u98_n5", "Kepercayaan & Pencegahan", Color(0xFF7C3AED), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u98_l5"),
+                PathNode("u98_n6", "Kuis Cerita Bab 98", Color(0xFF7C3AED), NodeIconType.BOOK, isCompleted = false, lessonId = "u98_l1"),
+                PathNode("u98_n7", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u98_l1"),
+                PathNode("u98_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u98_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u98_l1",
+                    title = "Fondasi Kosakata Inti Bab 98",
+                    subtitle = "Kosakata 此次, 错误, 复杂, dan 互相",
+                    grammarNote = "Fondasi identifikasi krisis & resolusi konflik: 此次 (cǐcì - kali ini), 错误 (cuòwù - kesalahan), 复杂 (fùzá - rumit), 互相 (hùxiāng - saling). Pola: 针对这一问题，应当采取有效措施 dan 即使遇到...也不要...",
+                    newWords = listOf(
+                        Word("w98_1", "此次", "cǐcì", "Kali ini", "Keterangan", "针对此次危机，我们应当采取有效措施。", "Zhēnduì cǐcì wēijī, wǒmen yīngdāng cǎiqǔ yǒuxiào cuòshī.", "Terhadap krisis kali ini, kita harus mengambil langkah efektif."),
+                        Word("w98_2", "错误", "cuòwù", "Kesalahan / salah", "Benda", "及时发现错误并改正，才能避免更大损失。", "Jíshí fāxiàn cuòwù bìng gǎizhèng, cáinéng bìmiǎn gèngdà sǔnshī.", "Menyadari kesalahan tepat waktu mencegah kerugian lebih besar."),
+                        Word("w98_3", "复杂", "fùzá", "Rumit / kompleks", "Sifat", "即使遇到复杂局面，也不要慌张，要冷静分析。", "Jíshǐ yùdào fùzá júmiàn, yě búyào huāngzhāng, yào lěngjìng fēnxī.", "Meski hadapi situasi rumit, jangan panik dan analisis dengan tenang."),
+                        Word("w98_4", "互相", "hùxiāng", "Saling / satu sama lain", "Keterangan", "双方通过互相理解与妥协，终于化解了矛盾。", "Shuāngfāng tōngguò hùxiāng lǐjiě yǔ tuǒxié, zhōngyú huàjiě le máodùn.", "Kedua pihak saling memahami dan berkompromi hingga konflik mereda.")
+                    ),
+                    exercises = bab98Stage1Part1Exercises,
+                    exercisesPart1 = bab98Stage1Part1Exercises,
+                    exercisesPart2 = bab98Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u98_l2",
+                    title = "Ekspansi Konteks & Kolokasi Bab 98",
+                    subtitle = "Kosakata 坏处, 将来, 可惜, dan 困",
+                    grammarNote = "Analisis risiko & mitigasi konsekuensi: 坏处 (huàichù - kerugian), 将来 (jiānglái - masa depan), 可惜 (kěxī - disayangkan), 困 (kùn - terjebak/mengantuk). Gunakan 要不然 / 否则 untuk konsekuensi.",
+                    newWords = listOf(
+                        Word("w98_5", "坏处", "huàichù", "Kerugian / dampak buruk", "Benda", "忽视安全风险只有坏处，没有任何好处。", "Hūshì ānquán fēngxiǎn zhǐyǒu huàichù, méiyǒu rènhé hǎochù.", "Mengabaikan risiko keamanan hanya membawa kerugian tanpa manfaat."),
+                        Word("w98_6", "将来", "jiānglái", "Masa depan", "Benda", "要吸取教训，防止将来再犯同样错误。", "Yào xīqǔ jiàoxun, fángzhǐ jiānglái zài fàn tóngyàng cuòwù.", "Ambil pelajaran agar tidak mengulangi kesalahan serupa di masa depan."),
+                        Word("w98_7", "可惜", "kěxī", "Disayangkan", "Sifat", "真可惜，那个好方案因为沟通不足暂停了。", "Zhēn kěxī, nà ge hǎo fāngàn yīnwèi gōutōng bùzú zàntíng le.", "Sangat disayangkan rencana bagus itu tertunda karena kurang komunikasi."),
+                        Word("w98_8", "困", "kùn", "Terjebak / mengantuk", "Sifat", "开车觉得困时要停车休息，要不然很危险。", "Kāichē juéde kùn shí yào tíngchē xiūxi, yàobùrán hěn wēixiǎn.", "Saat menyetir mengantuk harus berhenti istirahat, kalau tidak berbahaya.")
+                    ),
+                    exercises = bab98Stage2Part1Exercises,
+                    exercisesPart1 = bab98Stage2Part1Exercises,
+                    exercisesPart2 = bab98Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u98_l3",
+                    title = "Aplikasi Kalimat & Wacana Bab 98",
+                    subtitle = "Kosakata 困难, 麻烦, 面对, dan 嗯",
+                    grammarNote = "Ketangguhan menghadapi kendala & mediasi: 困难 (kùnnan - kesulitan), 麻烦 (máfan - merepotkan/masalah), 面对 (miànduì - menghadapi), 嗯 (èn - hmm/ya). Verba krisis: 克服 (mengatasi), 处理 (menangani).",
+                    newWords = listOf(
+                        Word("w98_9", "困难", "kùnnan", "Kesulitan / sulit", "Benda", "只要大家齐心协力，再大的困难也能克服。", "Zhǐyào dàjiā qíxīnxiélì, zài dà de kùnnan yě néng kèfú.", "Selama semua bersatu, kesulitan sebesar apa pun dapat diatasi."),
+                        Word("w98_10", "麻烦", "máfan", "Merepotkan / masalah", "Benda", "小问题不及时处理，以后会带来大麻烦。", "Xiǎo wèntí bù jíshí chǔlǐ, yǐhòu huì dàilái dà máfan.", "Masalah kecil yang tak segera ditangani kelak membawa kerepotan besar."),
+                        Word("w98_11", "面对", "miànduì", "Menghadapi", "Kerja", "面对突发挑战，我们要积极寻找解决办法。", "Miànduì tūfā tiǎozhàn, wǒmen yào jījí xúnzhǎo jiějué bànfǎ.", "Menghadapi tantangan mendadak, kita aktif mencari solusi."),
+                        Word("w98_12", "嗯", "èn", "Hmm / ya", "Seru", "嗯，你提出的调解方案确实非常合理。", "Èn, nǐ tíchū de tiáojiě fāngàn quèshí fēicháng hélǐ.", "Hmm, rencana mediasi yang kamu ajukan memang sangat masuk akal.")
+                    ),
+                    exercises = bab98Stage3Part1Exercises,
+                    exercisesPart1 = bab98Stage3Part1Exercises,
+                    exercisesPart2 = bab98Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u98_l4",
+                    title = "Pendalaman Nuansa & Struktur Bab 98",
+                    subtitle = "Kosakata 弄, 晚餐, 危险, dan 午餐",
+                    grammarNote = "Investigasi penyebab & kewaspadaan bahaya: 弄 (nòng - menangani/membuat), 晚餐 (wǎncān - makan malam), 危险 (wēixiǎn - berbahaya), 午餐 (wǔcān - makan siang). Gunakan 弄清楚 (pastikan jelas).",
+                    newWords = listOf(
+                        Word("w98_13", "弄", "nòng", "Menangani / membuat", "Kerja", "下结论前必须先把事情原因弄清楚。", "Xià jiélùn qián bìxū xiān bǎ shìqing yuányīn nòng qīngchu.", "Sebelum menyimpulkan wajib memastikan penyebabnya dengan jelas."),
+                        Word("w98_14", "晚餐", "wǎncān", "Makan malam", "Benda", "吃晚餐时，我们俩彻底消除了之前的分歧。", "Chī wǎncān shí, wǒmen liǎ chèdǐ xiāochú le zhīqián de fēnqí.", "Saat makan malam, kami berdua meluruskan perbedaan pendapat."),
+                        Word("w98_15", "危险", "wēixiǎn", "Bahaya / berbahaya", "Sifat", "遇到危险情况时，保持冷静比什么都重要。", "Yùdào wēixiǎn qíngkuàng shí, bǎochí lěngjìng bǐ shénme dōu zhòngyào.", "Saat menghadapi situasi berbahaya, tetap tenang adalah yang terpenting."),
+                        Word("w98_16", "午餐", "wǔcān", "Makan siang", "Benda", "同事们利用午餐时间商量解决方案。", "Tóngshì men lìyòng wǔcān shíjiān shāngliang jiějué fāngàn.", "Rekan kerja memanfaatkan waktu makan siang mendiskusikan solusi.")
+                    ),
+                    exercises = bab98Stage4Part1Exercises,
+                    exercisesPart1 = bab98Stage4Part1Exercises,
+                    exercisesPart2 = bab98Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u98_l5",
+                    title = "Sintesis & Evaluasi Akhir Bab 98",
+                    subtitle = "Kosakata 误会, 相互, 严重, dan 早晨",
+                    grammarNote = "Sintesis penyelesaian salah paham & pencegahan insiden: 误会 (wùhuì - salah paham), 相互 (xiānghù - saling), 严重 (yánzhòng - serius/parah), 早晨 (zǎochen - pagi hari).",
+                    newWords = listOf(
+                        Word("w98_17", "误会", "wùhuì", "Salah paham", "Benda", "坦诚沟通是化解误会最有效的方式。", "Tǎnchéng gōutōng shì huàjiě wùhuì zuì yǒuxiào de fāngshì.", "Komunikasi terbuka adalah cara paling efektif meredakan salah paham."),
+                        Word("w98_18", "相互", "xiānghù", "Saling / timbal balik", "Keterangan", "只有相互信任和尊重，合作才能长久稳定。", "Zhǐyǒu xiānghù xìnrèn hé zūnzhòng, hézuò cáinéng chángjiǔ wěndìng.", "Hanya dengan saling percaya dan menghormati kerja sama bisa langgeng."),
+                        Word("w98_19", "严重", "yánzhòng", "Serius / parah", "Sifat", "忽视小漏洞可能会造成十分严重的后果。", "Hūshì xiǎo lòudòng kěnéng huì zàochéng shífēn yánzhòng de hòuguǒ.", "Mengabaikan celah kecil bisa menimbulkan konsekuensi serius."),
+                        Word("w98_20", "早晨", "zǎochen", "Pagi hari", "Benda", "今天早晨技术员及时排查了设备隐患。", "Jīntiān zǎochen jìshùyuán jíshí páichá le shèbèi yǐnhuàn.", "Pagi ini teknisi segera memeriksa potensi gangguan peralatan.")
+                    ),
+                    exercises = bab98Stage5Part1Exercises,
+                    exercisesPart1 = bab98Stage5Part1Exercises,
+                    exercisesPart2 = bab98Stage5Part2Exercises
+                )
+            )
         )
     )
 }
