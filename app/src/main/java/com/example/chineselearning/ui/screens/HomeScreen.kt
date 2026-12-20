@@ -115,7 +115,7 @@ fun HomeScreen(
         BotanicalHillsFooter(
             modifier = Modifier
                 .fillMaxWidth()
-                .height(190.dp)
+                .height(260.dp)
                 .align(Alignment.BottomCenter)
         )
 

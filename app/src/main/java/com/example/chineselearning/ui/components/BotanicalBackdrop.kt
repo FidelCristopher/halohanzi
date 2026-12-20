@@ -144,6 +144,8 @@ private fun DrawScope.drawBotanicalCloud(
 /**
  * Lush rolling botanical green hills with layered bushes and cartoon shade trees
  * anchored at the bottom of the Learning Path screen.
+ * Sized so the floating bottom navigation bar rests cleanly over the green meadow grass,
+ * while the full tree trunks, canopies, and bushes rise clearly above the navbar.
  */
 @Composable
 fun BotanicalHillsFooter(modifier: Modifier = Modifier) {
@@ -151,61 +153,61 @@ fun BotanicalHillsFooter(modifier: Modifier = Modifier) {
         val w = size.width
         val h = size.height
 
-        // 1. Subtle distant horizon bushes along the hill ridge
+        // 1. Layered horizon bushes peeking clearly above the navbar ridge
         val distantBush = Color(0xFF83CE2E)
         val midBush = Color(0xFF63B420)
         val deepBush = Color(0xFF499315)
 
-        // Left small bush cluster
-        drawCircle(color = midBush, radius = 14.dp.toPx(), center = Offset(w * 0.19f, h * 0.65f))
-        drawCircle(color = distantBush, radius = 10.dp.toPx(), center = Offset(w * 0.21f, h * 0.63f))
+        // Left flank bushes
+        drawCircle(color = midBush, radius = 16.dp.toPx(), center = Offset(w * 0.17f, h * 0.56f))
+        drawCircle(color = distantBush, radius = 12.dp.toPx(), center = Offset(w * 0.21f, h * 0.55f))
+        drawCircle(color = deepBush, radius = 11.dp.toPx(), center = Offset(w * 0.02f, h * 0.55f))
 
-        // Mid-right rolling hedge bushes
-        drawCircle(color = midBush, radius = 15.dp.toPx(), center = Offset(w * 0.54f, h * 0.66f))
-        drawCircle(color = distantBush, radius = 17.dp.toPx(), center = Offset(w * 0.60f, h * 0.63f))
-        drawCircle(color = midBush, radius = 14.dp.toPx(), center = Offset(w * 0.65f, h * 0.65f))
-        drawCircle(color = distantBush, radius = 18.dp.toPx(), center = Offset(w * 0.72f, h * 0.61f))
-        drawCircle(color = midBush, radius = 16.dp.toPx(), center = Offset(w * 0.78f, h * 0.63f))
-        drawCircle(color = deepBush, radius = 14.dp.toPx(), center = Offset(w * 0.84f, h * 0.62f))
-        drawCircle(color = distantBush, radius = 17.dp.toPx(), center = Offset(w * 0.92f, h * 0.59f))
+        // Right flank rolling hedge bushes (kept clear of center stage path)
+        drawCircle(color = midBush, radius = 15.dp.toPx(), center = Offset(w * 0.62f, h * 0.58f))
+        drawCircle(color = distantBush, radius = 18.dp.toPx(), center = Offset(w * 0.68f, h * 0.55f))
+        drawCircle(color = midBush, radius = 15.dp.toPx(), center = Offset(w * 0.74f, h * 0.56f))
+        drawCircle(color = distantBush, radius = 19.dp.toPx(), center = Offset(w * 0.80f, h * 0.53f))
+        drawCircle(color = deepBush, radius = 16.dp.toPx(), center = Offset(w * 0.86f, h * 0.54f))
+        drawCircle(color = distantBush, radius = 19.dp.toPx(), center = Offset(w * 0.95f, h * 0.51f))
 
-        // 2. Left small lush cartoon tree
+        // 2. Left cute lush cartoon shade tree (full trunk & canopy above navbar)
         drawLushTree(
-            baseX = w * 0.08f,
-            baseY = h * 0.66f,
-            scale = 0.62f
+            baseX = w * 0.09f,
+            baseY = h * 0.56f,
+            scale = 0.86f
         )
 
-        // 3. Right large lush cartoon shade tree
+        // 3. Right large lush cartoon shade tree (full trunk, branches & canopy above navbar)
         drawLushTree(
             baseX = w * 0.90f,
-            baseY = h * 0.61f,
-            scale = 1.18f
+            baseY = h * 0.53f,
+            scale = 1.36f
         )
 
-        // Tiny cozy wooden stump / bench accent beside the right tree
-        val stumpW = 20.dp.toPx()
-        val stumpH = 11.dp.toPx()
+        // Tiny cozy wooden stump accent beside the right tree trunk
+        val stumpW = 22.dp.toPx()
+        val stumpH = 12.dp.toPx()
         drawRoundRect(
             color = Color(0xFF7B4A26),
-            topLeft = Offset(w * 0.83f, h * 0.59f),
+            topLeft = Offset(w * 0.80f, h * 0.515f),
             size = Size(stumpW, stumpH),
             cornerRadius = CornerRadius(3.dp.toPx(), 3.dp.toPx())
         )
         drawRoundRect(
             color = Color(0xFF9C6235),
-            topLeft = Offset(w * 0.825f, h * 0.575f),
-            size = Size(stumpW * 1.08f, 4.5.dp.toPx()),
+            topLeft = Offset(w * 0.795f, h * 0.50f),
+            size = Size(stumpW * 1.08f, 4.8.dp.toPx()),
             cornerRadius = CornerRadius(2.5.dp.toPx(), 2.5.dp.toPx())
         )
 
-        // 4. Back sunlit rolling hill
+        // 4. Back sunlit rolling meadow hill (dips gently in center for open stage space)
         val backHill = Path().apply {
-            moveTo(0f, h * 0.67f)
+            moveTo(0f, h * 0.56f)
             cubicTo(
-                w * 0.24f, h * 0.58f,
-                w * 0.52f, h * 0.70f,
-                w, h * 0.59f
+                w * 0.24f, h * 0.51f,
+                w * 0.54f, h * 0.62f,
+                w, h * 0.51f
             )
             lineTo(w, h)
             lineTo(0f, h)
@@ -215,18 +217,18 @@ fun BotanicalHillsFooter(modifier: Modifier = Modifier) {
             path = backHill,
             brush = Brush.verticalGradient(
                 colors = listOf(Color(0xFFA8E23D), Color(0xFF7FC71F)),
-                startY = h * 0.58f,
+                startY = h * 0.51f,
                 endY = h
             )
         )
 
-        // 5. Front rich meadow hill
+        // 5. Front rich meadow grass hill (clean lush green canvas behind the floating navbar)
         val frontHill = Path().apply {
-            moveTo(0f, h * 0.65f)
+            moveTo(0f, h * 0.55f)
             cubicTo(
-                w * 0.30f, h * 0.60f,
-                w * 0.64f, h * 0.74f,
-                w, h * 0.66f
+                w * 0.30f, h * 0.53f,
+                w * 0.62f, h * 0.64f,
+                w, h * 0.56f
             )
             lineTo(w, h)
             lineTo(0f, h)
@@ -236,7 +238,7 @@ fun BotanicalHillsFooter(modifier: Modifier = Modifier) {
             path = frontHill,
             brush = Brush.verticalGradient(
                 colors = listOf(Color(0xFF9AD632), Color(0xFF76BD1D)),
-                startY = h * 0.62f,
+                startY = h * 0.54f,
                 endY = h
             )
         )
