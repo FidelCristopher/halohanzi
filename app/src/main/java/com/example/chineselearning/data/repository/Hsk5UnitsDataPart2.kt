@@ -303,6 +303,103 @@ val hsk5UnitsPart2: List<UnitCourse> by lazy {
                     exercisesPart2 = bab148Stage5Part2Exercises
                 )
             )
+        ),
+        // BAB 149: Logika, Analisis, Penalaran & Pembuktian (逻辑推理、分析判断与论证)
+        UnitCourse(
+            id = "unit_149",
+            unitNumber = 149,
+            title = "Logika, Analisis, Penalaran & Pembuktian",
+            subtitle = "Analisis, bukti, kesimpulan, teori, hipotesis, konsep, dan pemikiran logis tingkat HSK 5",
+            bannerTitle = "Logika & Analisis",
+            emoji = "🧠",
+            level = "Level 149 (HSK 5)",
+            story = stories.getOrElse(148) { stories.first() },
+            nodes = listOf(
+                PathNode("u149_n1", "Komponen, Prinsip & Sebaran", Color(0xFF0F766E), NodeIconType.CAP, isCompleted = false, lessonId = "u149_l1"),
+                PathNode("u149_n2", "Analisis, Rangkuman & Konsep", Color(0xFF0F766E), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u149_l2"),
+                PathNode("u149_n3", "Pandangan & Kesimpulan", Color(0xFF0F766E), NodeIconType.CAP, isCompleted = false, lessonId = "u149_l3"),
+                PathNode("u149_n4", "Teori, Logika & Kejelasan", Color(0xFF0F766E), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u149_l4"),
+                PathNode("u149_n5", "Asas & Pembuktian Ilmiah", Color(0xFF0F766E), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u149_l5"),
+                PathNode("u149_n6", "Kuis Cerita Bab 149", Color(0xFF0F766E), NodeIconType.BOOK, isCompleted = false, lessonId = "u149_l1"),
+                PathNode("u149_n7", "Review & Checkpoint Bab 149", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u149_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u149_l1",
+                    title = "Keberlanjutan, Komponen, Prinsip & Distribusi",
+                    subtitle = "Kosakata 长久, 成分, 道理, dan 分布",
+                    grammarNote = "Fondasi berpikir struktural: 长久 (chángjiǔ - tahan lama), 成分 (chéngfèn - komponen/kandungan), 道理 (dàolǐ - prinsip/akal sehat), 分布 (fēnbù - tersebar/distribusi).",
+                    newWords = listOf(
+                        Word("w149_1", "长久", "chángjiǔ", "Tahan lama / langgeng", "Sifat", "建立在信任上的合作才能长久。", "Jiànlì zài xìnrèn shàng de hézuò cáinéng chángjiǔ.", "Kerja sama berbasis kepercayaan barulah tahan lama."),
+                        Word("w149_2", "成分", "chéngfèn", "Komponen / kandungan", "Benda", "句子的基本成分包括主语、谓语和宾语。", "Jùzi de jīběn chéngfèn bāokuò zhǔyǔ, wèiyǔ hé bīnyǔ.", "Komponen dasar kalimat meliputi subjek, predikat, dan objek."),
+                        Word("w149_3", "道理", "dàolǐ", "Prinsip / akal sehat", "Benda", "你刚才分析得很有道理，大家都表示赞同。", "Nǐ gāngcái fēnxī de hěn yǒu dàolǐ, dàjiā dōu biǎoshì zàntóng.", "Analisismu barusan sangat masuk akal, semua setuju."),
+                        Word("w149_4", "分布", "fēnbù", "Tersebar / distribusi", "Kerja", "这张地图显示了热带雨林的分布。", "Zhè zhāng dìtú xiǎnshì le rèdài yǔlín de fēnbù.", "Peta ini menunjukkan sebaran hutan hujan tropis.")
+                    ),
+                    exercises = bab149Stage1Part1Exercises,
+                    exercisesPart1 = bab149Stage1Part1Exercises,
+                    exercisesPart2 = bab149Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u149_l2",
+                    title = "Pemisahan, Analisis, Rangkuman & Konsep",
+                    subtitle = "Kosakata 分离, 分析, 概括, dan 概念",
+                    grammarNote = "Metode penalaran analitis: 分离 (fēnlí - memisahkan), 分析 (fēnxī - menganalisis), 概括 (gàikuò - meringkas/merangkum), 概念 (gàiniàn - konsep).",
+                    newWords = listOf(
+                        Word("w149_5", "分离", "fēnlí", "Memisahkan / terpisah", "Kerja", "理论与实践彼此关联，不能轻易分离。", "Lǐlùn yǔ shíjiàn bǐcǐ guānlián, bù néng qīngyì fēnlí.", "Teori dan praktik saling terkait, tidak bisa dipisahkan."),
+                        Word("w149_6", "分析", "fēnxī", "Menganalisis", "Kerja", "我们应当客观分析问题产生的原因。", "Wǒmen yīngdāng kèguān fēnxī wèntí chǎnshēng de yuányīn.", "Kita hendaknya menganalisis penyebab masalah secara objektif."),
+                        Word("w149_7", "概括", "gàikuò", "Meringkas / merangkum", "Kerja / Sifat", "请用一句话概括全文主旨。", "Qǐng yòng yí jù huà gàikuò quánwén zhǔzhǐ.", "Tolong rangkum gagasan pokok bacaan dalam satu kalimat."),
+                        Word("w149_8", "概念", "gàiniàn", "Konsep / pengertian", "Benda", "掌握基本概念有助于理解复杂问题。", "Zhǎngwò jīběn gàiniàn yǒuzhùyú lǐjiě fùzá wèntí.", "Menguasai konsep dasar membantu memahami masalah kompleks.")
+                    ),
+                    exercises = bab149Stage2Part1Exercises,
+                    exercisesPart1 = bab149Stage2Part1Exercises,
+                    exercisesPart2 = bab149Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u149_l3",
+                    title = "Pandangan, Proporsi, Kenangan & Kesimpulan",
+                    subtitle = "Kosakata 观念, 过分, 纪念, dan 结论",
+                    grammarNote = "Evaluasi kritis & sintesis: 观念 (guānniàn - pandangan/gagasan), 过分 (guòfèn - berlebihan), 纪念 (jìniàn - memperingati/kenangan), 结论 (jiélùn - kesimpulan).",
+                    newWords = listOf(
+                        Word("w149_9", "观念", "guānniàn", "Pandangan / gagasan", "Benda", "随着时代发展，人们的消费观念不断更新。", "Suízhe shídài fāzhǎn, rénmen de xiāofèi guānniàn búduàn gēngxīn.", "Seiring perkembangan zaman, pandangan konsumsi terus diperbarui."),
+                        Word("w149_10", "过分", "guòfèn", "Berlebihan", "Sifat", "不要过分担心考试结果，保持冷静。", "Búyào guòfèn dānxīn kǎoshì jiéguǒ, bǎochí lěngjìng.", "Jangan terlalu cemas soal hasil ujian, tetaplah tenang."),
+                        Word("w149_11", "纪念", "jìniàn", "Memperingati / kenangan", "Kerja / Benda", "我们在校门前合影留作纪念。", "Wǒmen zài xiàomén qián héyǐng liúzuò jìniàn.", "Kami berfoto di depan gerbang kampus sebagai kenangan."),
+                        Word("w149_12", "结论", "jiélùn", "Kesimpulan", "Benda", "证据齐全前，不要急着下结论。", "Zhèngjù qíquán qián, búyào jízhe xià jiélùn.", "Sebelum bukti lengkap, jangan tergesa menarik kesimpulan.")
+                    ),
+                    exercises = bab149Stage3Part1Exercises,
+                    exercisesPart1 = bab149Stage3Part1Exercises,
+                    exercisesPart2 = bab149Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u149_l4",
+                    title = "Teori, Logika, Kejelasan & Keaslian",
+                    subtitle = "Kosakata 理论, 逻辑, 明显, dan 原",
+                    grammarNote = "Kerangka penalaran ilmiah: 理论 (lǐlùn - teori), 逻辑 (luójí - logika), 明显 (míngxiǎn - jelas/mencolok), 原 (yuán - asli/semula).",
+                    newWords = listOf(
+                        Word("w149_13", "理论", "lǐlùn", "Teori", "Benda / Kerja", "学习要把理论与实践结合起来。", "Xuéxí yào bǎ lǐlùn yǔ shíjiàn jiéhé qǐlái.", "Belajar harus memadukan teori dengan praktik."),
+                        Word("w149_14", "逻辑", "luójí", "Logika", "Benda", "他的论证逻辑严密，令人信服。", "Tā de lùnzhèng luójí yánmì, lìngrén xìnfú.", "Logika argumennya ketat dan meyakinkan."),
+                        Word("w149_15", "明显", "míngxiǎn", "Jelas / mencolok", "Sifat", "坚持练习三个月后，进步非常明显。", "Jiānchí liànxí sān ge yuè hòu, jìnbù fēicháng míngxiǎn.", "Setelah tekun berlatih tiga bulan, kemajuannya sangat jelas."),
+                        Word("w149_16", "原", "yuán", "Asli / semula", "Sifat", "我们按原计划在上午九点出发。", "Wǒmen àn yuán jìhuà zài shàngwǔ jiǔ diǎn chūfā.", "Kami berangkat pukul sembilan pagi sesuai rencana semula.")
+                    ),
+                    exercises = bab149Stage4Part1Exercises,
+                    exercisesPart1 = bab149Stage4Part1Exercises,
+                    exercisesPart2 = bab149Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u149_l5",
+                    title = "Keadaan Semula, Prinsip & Pembuktian",
+                    subtitle = "Kosakata 原有, 原则, 糟糕, dan 证据",
+                    grammarNote = "Pembuktian berbasis fakta: 原有 (yuányǒu - sudah ada semula), 原则 (yuánzé - prinsip/asas), 糟糕 (zāogāo - buruk/kacau), 证据 (zhèngjù - bukti).",
+                    newWords = listOf(
+                        Word("w149_17", "原有", "yuányǒu", "Sudah ada semula", "Sifat", "我们在原有系统基础上新增功能。", "Wǒmen zài yuányǒu xìtǒng jīchǔ shàng xīnzēng gōngnéng.", "Kami menambah fitur baru di atas sistem yang sudah ada."),
+                        Word("w149_18", "原则", "yuánzé", "Prinsip / asas", "Benda", "诚实守信是我们做人的基本原则。", "Chéngshí shǒuxìn shì wǒmen zuòrén de jīběn yuánzé.", "Kejujuran adalah prinsip dasar kita dalam hidup."),
+                        Word("w149_19", "糟糕", "zāogāo", "Buruk / kacau", "Sifat", "哪怕遇到最糟糕的情况，也要保持冷静思考。", "Nǎpà yùdào zuì zāogāo de qíngkuàng, yě yào bǎochí lěngjìng sīkǎo.", "Sekalipun menghadapi situasi terburuk, tetaplah berpikir tenang."),
+                        Word("w149_20", "证据", "zhèngjù", "Bukti", "Benda", "科学论点必须有充分的事实证据。", "Kēxué lùndiǎn bìxū yǒu chōngfèn de shìshí zhèngjù.", "Argumen ilmiah wajib didukung bukti fakta yang cukup.")
+                    ),
+                    exercises = bab149Stage5Part1Exercises,
+                    exercisesPart1 = bab149Stage5Part1Exercises,
+                    exercisesPart2 = bab149Stage5Part2Exercises
+                )
+            )
         )
     )
 }
