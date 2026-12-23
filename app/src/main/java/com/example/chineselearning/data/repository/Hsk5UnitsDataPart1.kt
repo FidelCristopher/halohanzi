@@ -402,6 +402,104 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                     exercisesPart2 = bab109Stage5Part2Exercises
                 )
             )
+        ),
+
+        // ==================== BAB 110 (NEW HSK 5 — MODUL MAKRO 1) ====================
+        UnitCourse(
+            id = "unit_110",
+            unitNumber = 110,
+            title = "Persahabatan, Kekerabatan & Solidaritas",
+            subtitle = "Ikatan kerabat, sahabat, rekan sebaya, kebersamaan, dan saling menolong",
+            bannerTitle = "Persahabatan & Solidaritas",
+            emoji = "",
+            level = "Level 110 (HSK 5)",
+            story = LearningRepository.stories.first(),
+            nodes = listOf(
+                PathNode("u110_n1", "Pasangan, Papah & Keberuntungan", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u110_l1"),
+                PathNode("u110_n2", "Gemar, Segera & Mendekat", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u110_l2"),
+                PathNode("u110_n3", "Erat, Menemani & Berkunjung", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u110_l3"),
+                PathNode("u110_n4", "Kerabat, Sahabat & Bagaikan", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u110_l4"),
+                PathNode("u110_n5", "Satu Tujuan, Melingkar & Manfaat", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u110_l5"),
+                PathNode("u110_n6", "Kuis Cerita Bab 110", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u110_l1"),
+                PathNode("u110_n7", "Review & Checkpoint Bab 110", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u110_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u110_l1",
+                    title = "Solidaritas, Menolong & Keberuntungan",
+                    subtitle = "Kosakata 对象, 扶, 刚好, dan 好运",
+                    grammarNote = "Interaksi & kebetulan baik: 对象 (duìxiàng - pasangan/sasaran), 扶 (fú - memapah), 刚好 (gānghǎo - kebetulan/pas), 好运 (hǎoyùn - keberuntungan).",
+                    newWords = listOf(
+                        Word("w110_1", "对象", "duìxiàng", "Pasangan / sasaran", "Kata Benda", "这个项目的服务对象主要是老人。", "Zhège xiàngmù de fúwù duìxiàng zhǔyào shì lǎorén.", "Sasaran layanan proyek ini terutama adalah para lansia.", hskLevel = 5),
+                        Word("w110_2", "扶", "fú", "Memapah / menopang", "Kata Kerja", "善良的小伙子扶着奶奶过马路。", "Shànliáng de xiǎohuǒzi fú zhe nǎinai guò mǎlù.", "Anak yang baik hati itu memapah nenek menyeberang jalan.", hskLevel = 5),
+                        Word("w110_3", "刚好", "gānghǎo", "Kebetulan / pas sekali", "Kata Keterangan", "这双新鞋的尺码我穿刚好。", "Zhè shuāng xīn xié de chǐmǎ wǒ chuān gānghǎo.", "Ukuran sepatu baru ini pas sekali untuk saya pakai.", hskLevel = 5),
+                        Word("w110_4", "好运", "hǎoyùn", "Keberuntungan", "Kata Benda", "祝你明天考试顺利，带来好运！", "Zhù nǐ míngtiān kǎoshì shùnlì, dàilái hǎoyùn!", "Semoga ujian besok lancar dan membawa keberuntungan untukmu!", hskLevel = 5)
+                    ),
+                    exercises = bab110Stage1Part1Exercises,
+                    exercisesPart1 = bab110Stage1Part1Exercises,
+                    exercisesPart2 = bab110Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u110_l2",
+                    title = "Kegemaran, Kecepatan & Kedekatan",
+                    subtitle = "Kosakata 好 (hào), 尽快, 靠, dan 靠近",
+                    grammarNote = "Aksi & kedekatan: 好 (hào - gemar/suka), 尽快 (jǐnkuài - secepat mungkin), 靠 (kào - mengandalkan/bersandar), 靠近 (kàojìn - mendekati).",
+                    newWords = listOf(
+                        Word("w110_5", "好", "hào", "Gemar / suka", "Kata Kerja", "弟弟从小非常好学，喜欢问问题。", "Dìdi cóngxiǎo fēicháng hào xué, xǐhuan wèn wèntí.", "Adik sangat gemar belajar dan rajin bertanya kepada guru.", hskLevel = 5),
+                        Word("w110_6", "尽快", "jǐnkuài", "Secepat mungkin", "Kata Keterangan", "收到这条消息后，请尽快回复我。", "Shōudào zhè tiáo xiāoxi hòu, qǐng jǐnkuài huífù wǒ.", "Setelah menerima pesan ini, tolong balas secepat mungkin.", hskLevel = 5),
+                        Word("w110_7", "靠", "kào", "Bersandar / mengandalkan", "Kata Kerja", "团队的成功靠的是大家的合作。", "Tuánduì de chénggōng kào de shì dàjiā de hézuò.", "Keberhasilan tim ini mengandalkan kerja sama semua anggota.", hskLevel = 5),
+                        Word("w110_8", "靠近", "kàojìn", "Mendekati / dekat dengan", "Kata Kerja", "我们的新家非常靠近城市公园。", "Wǒmen de xīnjiā fēicháng kàojìn chéngshì gōngyuán.", "Rumah baru kami terletak sangat dekat dengan taman kota.", hskLevel = 5)
+                    ),
+                    exercises = bab110Stage2Part1Exercises,
+                    exercisesPart1 = bab110Stage2Part1Exercises,
+                    exercisesPart2 = bab110Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u110_l3",
+                    title = "Hubungan Erat, Kebersamaan & Kunjungan",
+                    subtitle = "Kosakata 良好, 密切, 陪伴, dan 前来",
+                    grammarNote = "Keharmonisan sosial: 良好 (liánghǎo - baik/positif), 密切 (mìqiè - erat/akrab), 陪伴 (péibàn - menemani), 前来 (qiánlái - datang berkunjung).",
+                    newWords = listOf(
+                        Word("w110_9", "良好", "liánghǎo", "Baik / positif", "Kata Sifat", "从小养成良好的生活习惯很重要。", "Cóngxiǎo yǎngchéng liánghǎo de shēnghuó xíguàn hěn zhòngyào.", "Membiasakan pola hidup sehat sejak kecil sangatlah baik.", hskLevel = 5),
+                        Word("w110_10", "密切", "mìqiè", "Erat / akrab", "Kata Sifat", "两所学校保持着密切的合作关系。", "Liǎng suǒ xuéxiào bǎochí zhe mìqiè de hézuò guānxi.", "Kedua sekolah menjaga hubungan kerja sama yang sangat erat.", hskLevel = 5),
+                        Word("w110_11", "陪伴", "péibàn", "Menemani", "Kata Kerja", "周末他总是抽出时间陪伴父母。", "Zhōumò tā zǒngshì chōuchū shíjiān péibàn fùmǔ.", "Di akhir pekan ia selalu menyempatkan waktu menemani orang tua.", hskLevel = 5),
+                        Word("w110_12", "前来", "qiánlái", "Datang berkunjung", "Kata Kerja", "热烈欢迎各位嘉宾今日前来参观。", "Rèliè huānyíng gèwèi jiābīn jīnrì qiánlái cānguān.", "Selamat datang kepada seluruh tamu yang hadir berkunjung hari ini.", hskLevel = 5)
+                    ),
+                    exercises = bab110Stage3Part1Exercises,
+                    exercisesPart1 = bab110Stage3Part1Exercises,
+                    exercisesPart2 = bab110Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u110_l4",
+                    title = "Ikatan Kekerabatan, Sahabat & Perumpamaan",
+                    subtitle = "Kosakata 亲, 亲朋好友, 亲人, dan 如同",
+                    grammarNote = "Rumpun kata kekerabatan (亲): 亲 (qīn - akrab/kerabat), 亲朋好友 (qīnpéng hǎoyǒu - kerabat dan sahabat), 亲人 (qīnrén - sanak keluarga), 如同 (rútóng - bagaikan).",
+                    newWords = listOf(
+                        Word("w110_13", "亲", "qīn", "Akrab / mencium / kerabat", "Kata Sifat", "兄弟俩感情很亲，从来不吵架。", "Xiōngdì liǎ gǎnqíng hěn qīn, cónglái bù chǎojià.", "Dua bersaudara itu sangat akrab dan jarang sekali bertengkar.", hskLevel = 5),
+                        Word("w110_14", "亲朋好友", "qīnpéng hǎoyǒu", "Sanak saudara dan sahabat", "Kosakata", "过节时，亲朋好友欢聚一堂，非常热闹。", "Guòjié shí, qīnpéng hǎoyǒu huānjù yìtáng, fēicháng rènao.", "Saat hari raya, sanak saudara dan sahabat berkumpul merayakan bersama.", hskLevel = 5),
+                        Word("w110_15", "亲人", "qīnrén", "Sanak keluarga", "Kata Benda", "每逢佳节，大家都盼望与亲人团聚。", "Měiféng jiājié, dàjiā dōu pànwàng yǔ qīnrén tuánjù.", "Saat Tahun Baru, semua orang pulang berkumpul bersama keluarga.", hskLevel = 5),
+                        Word("w110_16", "如同", "rútóng", "Bagaikan / seperti", "Kata Kerja", "她的善良如同春天温暖的阳光。", "Tā de shànliáng rútóng chūntiān wēnnuǎn de yángguāng.", "Kebaikan hatinya terasa hangat bagaikan sinar matahari musim semi.", hskLevel = 5)
+                    ),
+                    exercises = bab110Stage4Part1Exercises,
+                    exercisesPart1 = bab110Stage4Part1Exercises,
+                    exercisesPart2 = bab110Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u110_l5",
+                    title = "Kebersamaan, Satu Tujuan & Manfaat Nyata",
+                    subtitle = "Kosakata 删, 同一, 围, dan 有助于",
+                    grammarNote = "Kolaborasi & kontribusi: 删 (shān - menghapus), 同一 (tóngyī - sama/satu), 围 (wéi - mengelilingi/melingkar), 有助于 (yǒuzhùyú - bermanfaat bagi).",
+                    newWords = listOf(
+                        Word("w110_17", "删", "shān", "Menghapus", "Kata Kerja", "我不小心把那张旧照片删了。", "Wǒ bù xiǎoxīn bǎ nà zhāng jiù zhàopiàn shān le.", "Saya tanpa sengaja menghapus foto lama itu dari ponsel.", hskLevel = 5),
+                        Word("w110_18", "同一", "tóngyī", "Sama / tunggal", "Kata Sifat", "我们俩原来毕业于同一所大学。", "Wǒmen liǎ yuánlái bìyè yú tóngyī suǒ dàxué.", "Kami berdua ternyata berasal dari universitas yang sama.", hskLevel = 5),
+                        Word("w110_19", "围", "wéi", "Mengelilingi / melingkar", "Kata Kerja", "全家人围坐在桌旁吃团圆饭。", "Quánjiārén wéi zuò zài zhuō páng chī tuányuánfàn.", "Seluruh keluarga duduk melingkar di meja menikmati makan malam.", hskLevel = 5),
+                        Word("w110_20", "有助于", "yǒuzhùyú", "Bermanfaat bagi / membantu", "Kata Kerja", "多读书有助于开阔我们的视野。", "Duō dúshū yǒuzhùyú kāikuò wǒmen de shìyě.", "Sering membaca buku bermanfaat untuk memperluas wawasan kita.", hskLevel = 5)
+                    ),
+                    exercises = bab110Stage5Part1Exercises,
+                    exercisesPart1 = bab110Stage5Part1Exercises,
+                    exercisesPart2 = bab110Stage5Part2Exercises
+                )
+            )
         )
     )
 }
