@@ -108,6 +108,104 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                     exercisesPart2 = bab106Stage5Part2Exercises
                 )
             )
+        ),
+
+        // ==================== BAB 107 (NEW HSK 5 — MODUL MAKRO 1) ====================
+        UnitCourse(
+            id = "unit_107",
+            unitNumber = 107,
+            title = "Sukacita, Optimisme & Kehangatan Hati",
+            subtitle = "Ekspresi kebahagiaan, optimisme, syukur, rasa bangga, dan antusiasme",
+            bannerTitle = "Sukacita & Kehangatan Hati",
+            emoji = "",
+            level = "Level 107 (HSK 5)",
+            story = LearningRepository.stories.first(),
+            nodes = listOf(
+                PathNode("u107_n1", "Ekspresi, Login & Makmur", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u107_l1"),
+                PathNode("u107_n2", "Dokumenter, Kejutan & Objektif", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u107_l2"),
+                PathNode("u107_n3", "Optimis, Flu & Kepekaan", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u107_l3"),
+                PathNode("u107_n4", "Adegan, Kalori & Antusias", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u107_l4"),
+                PathNode("u107_n5", "Senyum, Hangat & Subjektif", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u107_l5"),
+                PathNode("u107_n6", "Kuis Cerita Bab 107", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u107_l1"),
+                PathNode("u107_n7", "Review & Checkpoint Bab 107", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u107_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u107_l1",
+                    title = "Ekspresi Wajah, Akses Digital & Kemakmuran",
+                    subtitle = "Kosakata 表情, 插, 登录, dan 繁荣",
+                    grammarNote = "Ekspresi & perkembangan modern: 表情 (biǎoqíng - ekspresi wajah), 插 (chā - menyelipkan/mencolokkan), 登录 (dēnglù - masuk akun/login), 繁荣 (fánróng - makmur).",
+                    newWords = listOf(
+                        Word("w107_1", "表情", "biǎoqíng", "Ekspresi wajah", "Kata Benda", "从她的表情看，她今天很开心。", "Cóng tā de biǎoqíng kàn, tā jīntiān hěn kāixīn.", "Dari ekspresinya kita tahu dia sangat gembira hari ini.", hskLevel = 5),
+                        Word("w107_2", "插", "chā", "Menyelipkan / mencolokkan", "Kata Kerja", "妈妈把鲜花插进了玻璃花瓶。", "Māma bǎ xiānhuā chā jìn le bōli huāpíng.", "Ibu menancapkan bunga segar ke dalam vas kaca.", hskLevel = 5),
+                        Word("w107_3", "登录", "dēnglù", "Masuk akun / login", "Kata Kerja", "请输入密码登录学校网站。", "Qǐng shūrù mìmǎ dēnglù xuéxiào wǎngzhàn.", "Silakan masukkan kata sandi untuk masuk ke situs kampus.", hskLevel = 5),
+                        Word("w107_4", "繁荣", "fánróng", "Makmur / berkembang pesat", "Kata Sifat", "最近几年，这座城市越来越繁荣。", "Zuìjìn jǐ nián, zhè zuò chéngshì yuèláiyuè fánróng.", "Dalam beberapa tahun terakhir ekonomi kota ini semakin makmur.", hskLevel = 5)
+                    ),
+                    exercises = bab107Stage1Part1Exercises,
+                    exercisesPart1 = bab107Stage1Part1Exercises,
+                    exercisesPart2 = bab107Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u107_l2",
+                    title = "Dokumenter, Kejutan Bahagia & Sikap Objektif",
+                    subtitle = "Kosakata 纪录片, 加热, 惊喜, dan 客观",
+                    grammarNote = "Media, kehangatan & sudut pandang: 纪录片 (jìlùpiàn - film dokumenter), 加热 (jiārè - memanaskan), 惊喜 (jīngxǐ - kejutan menyenangkan), 客观 (kèguān - objektif).",
+                    newWords = listOf(
+                        Word("w107_5", "纪录片", "jìlùpiàn", "Film dokumenter", "Kata Benda", "这部关于自然的纪录片非常精彩。", "Zhè bù guānyú zìrán de jìlùpiàn fēicháng jīngcǎi.", "Film dokumenter tentang alam ini sangat menarik ditonton.", hskLevel = 5),
+                        Word("w107_6", "加热", "jiārè", "Memanaskan", "Kata Kerja", "这份饭菜凉了，先加热一下吧。", "Zhè fèn fàncài liáng le, xiān jiārè yíxià ba.", "Makanan ini sudah dingin, mari panaskan sebentar dulu.", hskLevel = 5),
+                        Word("w107_7", "惊喜", "jīngxǐ", "Kejutan menyenangkan", "Kata Sifat", "朋友们为她准备了一个生日惊喜。", "Péngyoumen wèi tā zhǔnbèi le yíge shēngrì jīngxǐ.", "Teman-teman menyiapkan kejutan ulang tahun yang hangat untuknya.", hskLevel = 5),
+                        Word("w107_8", "客观", "kèguān", "Objektif", "Kata Sifat", "我们应该客观地分析每一个问题。", "Wǒmen yīnggāi kèguān de fēnxī měi yíge wèntí.", "Kita harus menganalisis setiap persoalan secara objektif.", hskLevel = 5)
+                    ),
+                    exercises = bab107Stage2Part1Exercises,
+                    exercisesPart1 = bab107Stage2Part1Exercises,
+                    exercisesPart2 = bab107Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u107_l3",
+                    title = "Optimisme, Kesehatan & Kejujuran",
+                    subtitle = "Kosakata 乐观, 流感, 敏感, dan 骗",
+                    grammarNote = "Sikap batin & kewaspadaan: 乐观 (lèguān - optimis), 流感 (liúgǎn - flu/influenza), 敏感 (mǐngǎn - peka/sensitif), 骗 (piàn - menipu).",
+                    newWords = listOf(
+                        Word("w107_9", "乐观", "lèguān", "Optimis", "Kata Sifat", "遇到困难时，他总是保持乐观的心态。", "Yùdào kùnnan shí, tā zǒngshì bǎochí lèguān de xīntài.", "Saat menghadapi kesulitan, ia selalu menjaga sikap optimis.", hskLevel = 5),
+                        Word("w107_10", "流感", "liúgǎn", "Flu / influenza", "Kata Benda", "冬天要勤洗手，注意预防流感。", "Dōngtiān yào qín xǐshǒu, zhùyì yùfáng liúgǎn.", "Musim dingin harus rajin cuci tangan untuk mencegah flu.", hskLevel = 5),
+                        Word("w107_11", "敏感", "mǐngǎn", "Peka / sensitif", "Kata Sifat", "她的皮肤对寒冷变化比较敏感。", "Tā de pīfū duì hánlěng biànhuà bǐjiào mǐngǎn.", "Kulitnya cukup sensitif terhadap perubahan suhu dingin.", hskLevel = 5),
+                        Word("w107_12", "骗", "piàn", "Menipu", "Kata Kerja", "诚实的人永远不会骗自己的朋友。", "Chéngshí de rén yǒngyuǎn búhuì piàn zìjǐ de péngyou.", "Orang jujur tidak akan pernah menipu sahabatnya sendiri.", hskLevel = 5)
+                    ),
+                    exercises = bab107Stage3Part1Exercises,
+                    exercisesPart1 = bab107Stage3Part1Exercises,
+                    exercisesPart2 = bab107Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u107_l4",
+                    title = "Adegan Berkesan, Energi & Antusiasme",
+                    subtitle = "Kosakata 情景, 热量, 热烈, dan 热心",
+                    grammarNote = "Rumpun kata kehangatan (热): 情景 (qíngjǐng - adegan/situasi), 热量 (rèliàng - panas/kalori), 热烈 (rèliè - meriah/antusias), 热心 (rèxīn - ramah/suka menolong).",
+                    newWords = listOf(
+                        Word("w107_13", "情景", "qíngjǐng", "Adegan / situasi", "Kata Benda", "我至今记得我们初次见面的情景。", "Wǒ zhìjīn jìde wǒmen chūcì jiànmiàn de qíngjǐng.", "Saya masih ingat jelas adegan pertemuan pertama kami.", hskLevel = 5),
+                        Word("w107_14", "热量", "rèliàng", "Panas / kalori", "Kata Benda", "每天跑步能帮助身体消耗多余的热量。", "Měitiān pǎobù néng bāngzhù shēntǐ xiāohào duōyú de rèliàng.", "Berlari setiap hari membantu tubuh membakar kalori berlebih.", hskLevel = 5),
+                        Word("w107_15", "热烈", "rèliè", "Meriah / antusias", "Kata Sifat", "演出结束后，观众报以热烈的掌声。", "Yǎnchū jiéshù hòu, guānzhòng bàoyǐ rèliè de zhǎngshēng.", "Penonton memberikan tepuk tangan meriah setelah pertunjukan selesai.", hskLevel = 5),
+                        Word("w107_16", "热心", "rèxīn", "Ramah / suka menolong", "Kata Sifat", "我们的新邻居非常热心助人。", "Wǒmen de xīn línjū fēicháng rèxīn zhùrén.", "Tetangga baru kami sangat ramah dan senang membantu.", hskLevel = 5)
+                    ),
+                    exercises = bab107Stage4Part1Exercises,
+                    exercisesPart1 = bab107Stage4Part1Exercises,
+                    exercisesPart2 = bab107Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u107_l5",
+                    title = "Senyuman, Kehangatan & Sudut Pandang",
+                    subtitle = "Kosakata 如下, 微笑, 温暖, dan 主观",
+                    grammarNote = "Ekspresi hangat & evaluasi: 如下 (rúxià - sebagai berikut), 微笑 (wēixiào - tersenyum), 温暖 (wēnnuǎn - hangat/menghangatkan), 主观 (zhǔguān - subjektif).",
+                    newWords = listOf(
+                        Word("w107_17", "如下", "rúxià", "Sebagai berikut", "Kata Kerja", "本周的活动安排具体如下。", "Běn zhōu de huódòng ānpái jùtǐ rúxià.", "Jadwal kegiatan pekan ini diatur sebagai berikut.", hskLevel = 5),
+                        Word("w107_18", "微笑", "wēixiào", "Tersenyum / senyuman", "Kata Kerja", "她总是面带微笑迎接每位客人。", "Tā zǒngshì miàndài wēixiào yíngjiē měi wèi kèrén.", "Ia selalu menyambut setiap tamu dengan senyuman ramah.", hskLevel = 5),
+                        Word("w107_19", "温暖", "wēnnuǎn", "Hangat / menghangatkan", "Kata Sifat", "春天的阳光照在身上非常温暖。", "Chūntiān de yángguāng zhào zài shēnshang fēicháng wēnnuǎn.", "Sinar matahari musim semi terasa sangat hangat dan nyaman.", hskLevel = 5),
+                        Word("w107_20", "主观", "zhǔguān", "Subjektif", "Kata Sifat", "不要只凭主观印象去判断别人。", "Búyào zhǐ píng zhǔguān yìnxiàng qù pànduàn biérén.", "Jangan menilai orang lain hanya berdasarkan kesan subjektif.", hskLevel = 5)
+                    ),
+                    exercises = bab107Stage5Part1Exercises,
+                    exercisesPart1 = bab107Stage5Part1Exercises,
+                    exercisesPart2 = bab107Stage5Part2Exercises
+                )
+            )
         )
     )
 }
