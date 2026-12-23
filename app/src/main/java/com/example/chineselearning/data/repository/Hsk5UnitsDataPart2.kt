@@ -109,6 +109,103 @@ val hsk5UnitsPart2: List<UnitCourse> by lazy {
                     exercisesPart2 = bab146Stage5Part2Exercises
                 )
             )
+        ),
+        // BAB 147: Literasi, Membaca, Menulis & Komposisi Teks (阅读理解、写作表达与文章结构)
+        UnitCourse(
+            id = "unit_147",
+            unitNumber = 147,
+            title = "Literasi, Membaca, Menulis & Komposisi Teks",
+            subtitle = "Paragraf, judul, ringkasan, catatan, gaya tulis, dan struktur esai tingkat HSK 5",
+            bannerTitle = "Literasi & Komposisi",
+            emoji = "✍️",
+            level = "Level 147 (HSK 5)",
+            story = stories.getOrElse(146) { stories.first() },
+            nodes = listOf(
+                PathNode("u147_n1", "Judul & Ekspresi Teks", Color(0xFF0F766E), NodeIconType.CAP, isCompleted = false, lessonId = "u147_l1"),
+                PathNode("u147_n2", "Perwakilan & Tenggat", Color(0xFF0F766E), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u147_l2"),
+                PathNode("u147_n3", "Komposisi & Struktur Esai", Color(0xFF0F766E), NodeIconType.CAP, isCompleted = false, lessonId = "u147_l3"),
+                PathNode("u147_n4", "Membaca Lantang & Menulis", Color(0xFF0F766E), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u147_l4"),
+                PathNode("u147_n5", "Cetak, Kutipan & Tema", Color(0xFF0F766E), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u147_l5"),
+                PathNode("u147_n6", "Kuis Cerita Bab 147", Color(0xFF0F766E), NodeIconType.BOOK, isCompleted = false, lessonId = "u147_l1"),
+                PathNode("u147_n7", "Review & Checkpoint Bab 147", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u147_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u147_l1",
+                    title = "Judul, Ekspresi & Penegasan Gagasan",
+                    subtitle = "Kosakata 必要, 标题, 表达, dan 表明",
+                    grammarNote = "Fondasi komposisi tulisan: 必要 (bìyào - diperlukan), 标题 (biāotí - judul), 表达 (biǎodá - mengekspresikan), 表明 (biǎomíng - menunjukkan).",
+                    newWords = listOf(
+                        Word("w147_1", "必要", "bìyào", "Diperlukan / perlu", "Sifat", "写文章前，先列提纲非常必要。", "Xiě wénzhāng qián, xiān liè tígāng fēicháng bìyào.", "Sebelum menulis esai, sangat perlu menyusun kerangka dulu."),
+                        Word("w147_2", "标题", "biāotí", "Judul", "Benda", "简洁的标题能立刻吸引读者注意。", "Jiǎnjié de biāotí néng lìkè xīyǐn dúzhě zhùyì.", "Judul yang ringkas dapat segera menarik perhatian pembaca."),
+                        Word("w147_3", "表达", "biǎodá", "Mengekspresikan", "Kerja", "她善于用简洁语言表达自己的观点。", "Tā shànyú yòng jiǎnjié yǔyán biǎodá zìjǐ de guāndiǎn.", "Dia pandai mengekspresikan pendapatnya dengan bahasa ringkas."),
+                        Word("w147_4", "表明", "biǎomíng", "Menunjukkan", "Kerja", "研究结果表明每天阅读能提升写作能力。", "Yánjiū jiéguǒ biǎomíng měitiān yuèdú néng tíshēng xiězuò nénglì.", "Hasil penelitian menunjukkan membaca tiap hari meningkatkan kemampuan menulis.")
+                    ),
+                    exercises = bab147Stage1Part1Exercises,
+                    exercisesPart1 = bab147Stage1Part1Exercises,
+                    exercisesPart2 = bab147Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u147_l2",
+                    title = "Perwakilan, Kedatangan & Tenggat Waktu",
+                    subtitle = "Kosakata 不要紧, 代表, 到达, dan 到期",
+                    grammarNote = "Ekspresi situasi literasi & perpustakaan: 不要紧 (búyàojǐn - tidak masalah), 代表 (dàibiǎo - mewakili/perwakilan), 到达 (dàodá - tiba), 到期 (dàoqī - jatuh tempo/kedaluwarsa).",
+                    newWords = listOf(
+                        Word("w147_5", "不要紧", "búyàojǐn", "Tidak masalah", "Sifat", "写错一两个字不要紧，认真修改就好。", "Xiě cuò yì liǎng ge zì búyàojǐn, rènzhēn xiūgǎi jiù hǎo.", "Salah tulis satu dua huruf tidak masalah, perbaiki saja dengan teliti."),
+                        Word("w147_6", "代表", "dàibiǎo", "Mewakili / perwakilan", "Benda / Kerja", "作为学生代表，她在开学典礼上发了言。", "Zuòwéi xuésheng dàibiǎo, tā zài kāixué diǎnlǐ shàng fā le yán.", "Sebagai perwakilan mahasiswa, dia berpidato di upacara pembukaan."),
+                        Word("w147_7", "到达", "dàodá", "Tiba / mencapai", "Kerja", "我们上午九点准时到达市图书馆。", "Wǒmen shàngwǔ jiǔ diǎn zhǔnshí dàodá shì túshūguǎn.", "Kami tiba tepat pukul sembilan pagi di perpustakaan kota."),
+                        Word("w147_8", "到期", "dàoqī", "Jatuh tempo / kedaluwarsa", "Kerja", "我在图书馆借的书明天就到期了。", "Wǒ zài túshūguǎn jiè de shū míngtiān jiù dàoqī le.", "Buku yang kupinjam di perpustakaan besok jatuh tempo.")
+                    ),
+                    exercises = bab147Stage2Part1Exercises,
+                    exercisesPart1 = bab147Stage2Part1Exercises,
+                    exercisesPart2 = bab147Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u147_l3",
+                    title = "Komposisi, Topik, Catatan & Struktur Teks",
+                    subtitle = "Kosakata 构成, 话题, 记录, dan 结构",
+                    grammarNote = "Anatomi wacana tertulis: 构成 (gòuchéng - membentuk/komposisi), 话题 (huàtí - topik bahasan), 记录 (jìlù - mencatat/catatan), 结构 (jiégòu - struktur).",
+                    newWords = listOf(
+                        Word("w147_9", "构成", "gòuchéng", "Membentuk / komposisi", "Kerja / Benda", "完整文章由开头、正文和结尾构成。", "Wánzhěng wénzhāng yóu kāitóu, zhèngwén hé jiéwěi gòuchéng.", "Artikel utuh dibentuk oleh pembuka, isi, dan penutup."),
+                        Word("w147_10", "话题", "huàtí", "Topik bahasan", "Benda", "我们回到主要话题，不要跑题。", "Wǒmen huídào zhǔyào huàtí, búyào pǎotí.", "Mari kembali ke topik utama, jangan melebar."),
+                        Word("w147_11", "记录", "jìlù", "Mencatat / catatan", "Kerja / Benda", "我习惯在本子上记录好句子。", "Wǒ xíguàn zài běnzi shàng jìlù hǎo jùzi.", "Saya terbiasa mencatat kalimat bagus di buku catatan."),
+                        Word("w147_12", "结构", "jiégòu", "Struktur", "Benda", "这篇作文结构清晰，读者一目了然。", "Zhè piān zuòwén jiégòu qīngxī, dúzhě yímùliǎorán.", "Struktur esai ini jelas sehingga pembaca langsung paham.")
+                    ),
+                    exercises = bab147Stage3Part1Exercises,
+                    exercisesPart1 = bab147Stage3Part1Exercises,
+                    exercisesPart2 = bab147Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u147_l4",
+                    title = "Menjaga, Membaca Lantang & Seni Menulis",
+                    subtitle = "Kosakata 看, 念, 特殊, dan 写作",
+                    grammarNote = "Pelafalan khusus & gaya tulis: 看 (kān - menjaga/mengawasi, berbeda nada dengan kàn), 念 (niàn - membaca lantang), 特殊 (tèshū - khusus/istimewa), 写作 (xiězuò - menulis/mengarang).",
+                    newWords = listOf(
+                        Word("w147_13", "看", "kān", "Menjaga / mengawasi", "Kerja", "请帮我看一下书包和笔记本。", "Qǐng bāng wǒ kān yíxià shūbāo hé bǐjìběn.", "Tolong bantu jaga tas dan buku catatanku sebentar."),
+                        Word("w147_14", "念", "niàn", "Membaca lantang", "Kerja", "老师请同学们大声念课文第一段。", "Lǎoshī qǐng tóngxuémen dàshēng niàn kèwén dìyī duàn.", "Guru meminta siswa membaca lantang paragraf pertama teks."),
+                        Word("w147_15", "特殊", "tèshū", "Khusus / istimewa", "Sifat", "这个词在语境中有特殊含义。", "Zhège cí zài yǔjìng zhōng yǒu tèshū hányì.", "Kata ini memiliki makna khusus dalam konteks tersebut."),
+                        Word("w147_16", "写作", "xiězuò", "Menulis / mengarang", "Kerja", "多读好书对提升写作水平很有帮助。", "Duō dú hǎo shū duì tíshēng xiězuò shuǐpíng hěn yǒu bāngzhù.", "Banyak membaca buku bagus sangat membantu kemampuan menulis.")
+                    ),
+                    exercises = bab147Stage4Part1Exercises,
+                    exercisesPart1 = bab147Stage4Part1Exercises,
+                    exercisesPart2 = bab147Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u147_l5",
+                    title = "Percetakan, Manfaat Literasi, Kutipan & Tema",
+                    subtitle = "Kosakata 印刷, 有益, 摘, dan 主题",
+                    grammarNote = "Sintesis literasi tingkat HSK 5: 印刷 (yìnshuā - mencetak), 有益 (yǒuyì - bermanfaat), 摘 (zhāi - memetik/mengutip dalam 摘录), 主题 (zhǔtí - tema utama).",
+                    newWords = listOf(
+                        Word("w147_17", "印刷", "yìnshuā", "Mencetak", "Kerja", "古代印刷术推动了书籍的传播。", "Gǔdài yìnshuā shù tuīdòng le shūjí de chuánbō.", "Teknik cetak kuno mendorong penyebaran buku."),
+                        Word("w147_18", "有益", "yǒuyì", "Bermanfaat", "Sifat", "阅读历史书籍对增长见识十分有益。", "Yuèdú lìshǐ shūjí duì zēngzhǎng jiànshi shífēn yǒuyì.", "Membaca buku sejarah sangat bermanfaat menambah wawasan."),
+                        Word("w147_19", "摘", "zhāi", "Memetik / mengutip", "Kerja", "她从名著里摘录了优美段落。", "Tā cóng míngzhù lǐ zhāilù le yōuměi duànluò.", "Dia mengutip paragraf-paragraf indah dari karya klasik itu."),
+                        Word("w147_20", "主题", "zhǔtí", "Tema utama", "Benda", "整篇作文紧紧围绕友谊这个主题。", "Zhěng piān zuòwén jǐnjǐn wéirào yǒuyì zhège zhǔtí.", "Seluruh esai ini berpusat erat pada tema persahabatan.")
+                    ),
+                    exercises = bab147Stage5Part1Exercises,
+                    exercisesPart1 = bab147Stage5Part1Exercises,
+                    exercisesPart2 = bab147Stage5Part2Exercises
+                )
+            )
         )
     )
 }
