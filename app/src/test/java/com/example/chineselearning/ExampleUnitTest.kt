@@ -226,4 +226,62 @@ class ComprehensiveExerciseAuditTest {
             violations.isEmpty()
         )
     }
+
+    @Test
+    fun auditChapterReviewSpansAllStagesAcrossHsk1To4() {
+        val allUnits = LearningRepository.units
+        assertTrue("Expected at least 105 units (HSK 1-4), got ${allUnits.size}", allUnits.size >= 105)
+
+        val violations = mutableListOf<String>()
+
+        for (unit in allUnits) {
+            val review = LearningRepository.buildChapterReviewLesson(unit)
+            val reviewPart1 = review.getExercisesForPart(1)
+            val reviewPart2 = review.getExercisesForPart(2)
+
+            if (reviewPart1.isEmpty()) {
+                violations.add("[${unit.id}] reviewPart1 is empty")
+                continue
+            }
+
+            // Ensure unique exercise IDs within each review part
+            if (reviewPart1.map { it.id }.distinct().size != reviewPart1.size) {
+                violations.add("[${unit.id}] reviewPart1 contains duplicate exercise IDs")
+            }
+            if (reviewPart2.map { it.id }.distinct().size != reviewPart2.size) {
+                violations.add("[${unit.id}] reviewPart2 contains duplicate exercise IDs")
+            }
+
+            // Collect exercise IDs per stage in this chapter
+            val stageExerciseIdSets = unit.lessons.map { stage ->
+                ((stage.exercisesPart1 + stage.exercisesPart2 + stage.exercisesPart3)
+                    .ifEmpty { stage.exercises })
+                    .map { it.id }
+                    .toSet()
+            }.filter { it.isNotEmpty() }
+
+            if (stageExerciseIdSets.size >= 2) {
+                val part1Ids = reviewPart1.map { it.id }.toSet()
+                val coveredStagesInPart1 = stageExerciseIdSets.count { stageIds ->
+                    part1Ids.any { it in stageIds }
+                }
+                if (coveredStagesInPart1 != stageExerciseIdSets.size) {
+                    violations.add(
+                        "[${unit.id}] reviewPart1 only covers $coveredStagesInPart1/${stageExerciseIdSets.size} stages"
+                    )
+                }
+
+                // Must NOT be a Stage-1-only duplicate
+                val stage1OnlyIds = stageExerciseIdSets.first()
+                if (part1Ids.all { it in stage1OnlyIds }) {
+                    violations.add("[${unit.id}] reviewPart1 only repeats Stage 1 exercises!")
+                }
+            }
+        }
+
+        assertTrue(
+            "Found ${violations.size} Chapter Review violations (Rule 19):\n" + violations.joinToString("\n"),
+            violations.isEmpty()
+        )
+    }
 }

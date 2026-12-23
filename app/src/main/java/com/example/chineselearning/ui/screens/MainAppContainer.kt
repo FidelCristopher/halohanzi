@@ -114,6 +114,11 @@ fun MainAppContainer(
                                         activePartNumber = com.example.chineselearning.data.repository.LearningRepository.getStageProgress(nodeId)
                                         activeLesson = lesson
                                     },
+                                    onSelectChapterReview = { unit, nodeId ->
+                                        activeNodeId = nodeId
+                                        activePartNumber = com.example.chineselearning.data.repository.LearningRepository.getStageProgress(nodeId)
+                                        activeLesson = com.example.chineselearning.data.repository.LearningRepository.buildChapterReviewLesson(unit)
+                                    },
                                     onSelectStory = { story -> activeStory = story }
                                 )
                                 1 -> SavedVocabScreen(ttsManager = ttsManager)

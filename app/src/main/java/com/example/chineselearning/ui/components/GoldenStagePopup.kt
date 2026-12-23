@@ -87,7 +87,7 @@ fun GoldenStagePopup(
                         NodeIconType.DUMBBELL -> Pair(com.example.chineselearning.R.drawable.ic_dumbbell, "Latihan")
                         NodeIconType.SHUFFLE -> Pair(com.example.chineselearning.R.drawable.ic_shuffle, "Latihan Komprehensif")
                         NodeIconType.BOOK -> Pair(com.example.chineselearning.R.drawable.ic_book, "Kuis Cerita")
-                        NodeIconType.CHEST -> Pair(com.example.chineselearning.R.drawable.ic_handshake, "Checkpoint Bab")
+                        NodeIconType.CHEST -> Pair(com.example.chineselearning.R.drawable.ic_handshake, "Review & Checkpoint Bab")
                         NodeIconType.REST_AREA -> Pair(com.example.chineselearning.R.drawable.ic_gas_station, "Rest Area")
                     }
 
