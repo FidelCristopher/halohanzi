@@ -206,6 +206,104 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                     exercisesPart2 = bab107Stage5Part2Exercises
                 )
             )
+        ),
+
+        // ==================== BAB 108 (NEW HSK 5 — MODUL MAKRO 1) ====================
+        UnitCourse(
+            id = "unit_108",
+            unitNumber = 108,
+            title = "Kecemasan, Penyesalan & Duka Mendalam",
+            subtitle = "Rasa cemas, kecewa, menyesal, sedih, ketakutan batin, serta harapan baru",
+            bannerTitle = "Kecemasan, Penyesalan & Duka",
+            emoji = "",
+            level = "Level 108 (HSK 5)",
+            story = LearningRepository.stories.first(),
+            nodes = listOf(
+                PathNode("u108_n1", "Bongkar, Hilang & Beku", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u108_l1"),
+                PathNode("u108_n2", "Menjenguk, Gentar & Tangis", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u108_l2"),
+                PathNode("u108_n3", "Air Mata, Sekalipun & Luas", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u108_l3"),
+                PathNode("u108_n4", "Mendalam, Keliru & Rugi", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u108_l4"),
+                PathNode("u108_n5", "Lenyap, Sesal & Harapan", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u108_l5"),
+                PathNode("u108_n6", "Kuis Cerita Bab 108", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u108_l1"),
+                PathNode("u108_n7", "Review & Checkpoint Bab 108", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u108_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u108_l1",
+                    title = "Bongkar, Melampaui, Kehilangan & Beku",
+                    subtitle = "Kosakata 拆, 超, 丢失, dan 冻",
+                    grammarNote = "Dinamika fisik & kehilangan: 拆 (chāi - membongkar/membuka), 超 (chāo - melampaui), 丢失 (diūshī - hilang), 冻 (dòng - membeku/kedinginan).",
+                    newWords = listOf(
+                        Word("w108_1", "拆", "chāi", "Membongkar / membuka", "Kata Kerja", "妹妹迫不及待地拆开了礼物盒。", "Mèimei pòbùjídài de chāi kāi le lǐwù hé.", "Adik tidak sabar membuka kotak hadiah ulang tahunnya.", hskLevel = 5),
+                        Word("w108_2", "超", "chāo", "Melampaui / melebihi", "Kata Kerja", "今年报名参加比赛的人数超了一千。", "Jīnnián bàomíng cānjiā bǐsài de rénshù chāo le yìqiān.", "Jumlah pendaftar lomba tahun ini melampaui seribu orang.", hskLevel = 5),
+                        Word("w108_3", "丢失", "diūshī", "Hilang / kehilangan", "Kata Kerja", "出门旅游要保管好护照，防止丢失。", "Chūmén lǚyóu yào bǎoguǎn hǎo hùzhào, fángzhǐ diūshī.", "Saat bepergian, jaga baik-baik paspor agar tidak hilang.", hskLevel = 5),
+                        Word("w108_4", "冻", "dòng", "Membeku / kedinginan", "Kata Kerja", "外面风太大，我的手都快冻僵了。", "Wàimiàn fēng tài dà, wǒ de shǒu dōu kuài dòng jiāng le.", "Di luar angin sangat kencang, tanganku hampir membeku.", hskLevel = 5)
+                    ),
+                    exercises = bab108Stage1Part1Exercises,
+                    exercisesPart1 = bab108Stage1Part1Exercises,
+                    exercisesPart2 = bab108Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u108_l2",
+                    title = "Menjenguk, Rasa Gentar & Tetes Air Mata",
+                    subtitle = "Kosakata 剪刀, 看望, 可怕, dan 泪",
+                    grammarNote = "Kepedulian & rasa haru/takut: 剪刀 (jiǎndāo - gunting), 看望 (kànwàng - menjenguk), 可怕 (kěpà - mengerikan), 泪 (lèi - air mata).",
+                    newWords = listOf(
+                        Word("w108_5", "剪刀", "jiǎndāo", "Gunting", "Kata Benda", "请把那把剪刀递给我剪纸。", "Qǐng bǎ nà bǎ jiǎndāo dì gěi wǒ jiǎnzhǐ.", "Tolong berikan gunting itu, saya ingin memotong kertas merah.", hskLevel = 5),
+                        Word("w108_6", "看望", "kànwàng", "Menjenguk / mengunjungi", "Kata Kerja", "周末我们一起去医院看望老师。", "Zhōumò wǒmen yìqǐ qù yīyuàn kànwàng lǎoshī.", "Akhir pekan kami pergi ke rumah sakit menjenguk guru.", hskLevel = 5),
+                        Word("w108_7", "可怕", "kěpà", "Mengerikan / menakutkan", "Kata Sifat", "失败并不可怕，可怕的是失去勇气。", "Shībài bìng bù kěpà, kěpà de shì shīqù yǒngqì.", "Kegagalan tidak mengerikan, yang mengerikan adalah kehilangan keberanian.", hskLevel = 5),
+                        Word("w108_8", "泪", "lèi", "Air mata", "Kata Benda", "听到这个感人的故事，她流下了泪。", "Tīngdào zhège gǎnrén de gùshi, tā liú xià le lèi.", "Mendengar berita mengharukan itu, ia meneteskan air mata.", hskLevel = 5)
+                    ),
+                    exercises = bab108Stage2Part1Exercises,
+                    exercisesPart1 = bab108Stage2Part1Exercises,
+                    exercisesPart2 = bab108Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u108_l3",
+                    title = "Keteguhan Hati, Sebaran Luas & Percikan",
+                    subtitle = "Kosakata 泪水, 哪怕, 普及, dan 洒",
+                    grammarNote = "Konjungsi konsesif & ekspresi: 泪水 (lèishuǐ - linangan air mata), 哪怕...也... (nǎpà...yě... - sekalipun...tetap...), 普及 (pǔjí - menyebarluaskan), 洒 (sǎ - memercikkan/tumpah).",
+                    newWords = listOf(
+                        Word("w108_9", "泪水", "lèishuǐ", "Linangan air mata", "Kata Benda", "夺冠那一刻，激动的泪水湿润了眼眶。", "Duóguàn nà yíkè, jīdòng de lèishuǐ shīrùn le yǎnkuàng.", "Air mata kebahagiaan membasahi pipinya saat juara diumumkan.", hskLevel = 5),
+                        Word("w108_10", "哪怕", "nǎpà", "Meskipun / sekalipun", "Kata Sambung", "哪怕前路很难，我们也要坚持前行。", "Nǎpà qiánlù hěn nán, wǒmen yě yào jiānchí qiánxíng.", "Sekalipun jalannya sulit, kami tetap melangkah maju.", hskLevel = 5),
+                        Word("w108_11", "普及", "pǔjí", "Menyebarluaskan", "Kata Kerja", "智能手机如今已经在各地广泛普及。", "Zhìnéng shǒujī rújīn yǐjīng zài gèdì guǎngfàn pǔjí.", "Ponsel pintar kini sudah tersebar luas ke seluruh pelosok.", hskLevel = 5),
+                        Word("w108_12", "洒", "sǎ", "Memercikkan / tumpah", "Kata Kerja", "端茶杯要小心，别把茶水洒出来。", "Duān chábēi yào xiǎoxīn, bié bǎ cháshuǐ sǎ chūlái.", "Hati-hati memegang cangkir, jangan sampai tehnya tumpah.", hskLevel = 5)
+                    ),
+                    exercises = bab108Stage3Part1Exercises,
+                    exercisesPart1 = bab108Stage3Part1Exercises,
+                    exercisesPart2 = bab108Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u108_l4",
+                    title = "Analisis Mendalam, Kesalahan, Kerugian & Duka",
+                    subtitle = "Kosakata 深入, 失误, 损失, dan 痛苦",
+                    grammarNote = "Evaluasi krisis & empati: 深入 (shēnrù - mendalam), 失误 (shīwù - kesalahan), 损失 (sǔnshī - kerugian), 痛苦 (tòngkǔ - menderita/sakit).",
+                    newWords = listOf(
+                        Word("w108_13", "深入", "shēnrù", "Mendalam / menyeluruh", "Kata Sifat", "团队对这个问题进行了深入研究。", "Tuánduì duì zhège wèntí jìnxíng le shēnrù yánjiū.", "Tim peneliti melakukan riset mendalam terhadap masalah ini.", hskLevel = 5),
+                        Word("w108_14", "失误", "shīwù", "Kesalahan / kelalaian", "Kata Benda", "认真核对数据，避免工作出现失误。", "Rènzhēn héduì shùjù, bìmiǎn gōngzuò chūxiàn shīwù.", "Periksa data dengan teliti agar terhindar dari kesalahan kerja.", hskLevel = 5),
+                        Word("w108_15", "损失", "sǔnshī", "Kerugian", "Kata Benda", "这场洪水给当地造成了严重损失。", "Zhèchǎng hóngshuǐ gěi dāngdì zàochéng le yánzhòng sǔnshī.", "Banjir bandang kemarin menimbulkan kerugian ekonomi yang besar.", hskLevel = 5),
+                        Word("w108_16", "痛苦", "tòngkǔ", "Menderita / menyakitkan", "Kata Sifat", "医生尽力减轻病人身体的痛苦。", "Yīshēng jìnlì jiǎnqīng bìngrén shēntǐ de tòngkǔ.", "Dokter berusaha meringankan rasa sakit pasien dengan telaten.", hskLevel = 5)
+                    ),
+                    exercises = bab108Stage4Part1Exercises,
+                    exercisesPart1 = bab108Stage4Part1Exercises,
+                    exercisesPart2 = bab108Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u108_l5",
+                    title = "Menghilang, Penyesalan & Harapan Masa Depan",
+                    subtitle = "Kosakata 消失, 眼泪, 遗憾, dan 愿望",
+                    grammarNote = "Refleksi emosi & asa: 消失 (xiāoshī - menghilang), 眼泪 (yǎnlèi - air mata), 遗憾 (yíhàn - penyesalan/disayangkan), 愿望 (yuànwàng - harapan/impian).",
+                    newWords = listOf(
+                        Word("w108_17", "消失", "xiāoshī", "Menghilang / lenyap", "Kata Kerja", "太阳升起后，大雾慢慢消失了。", "Tàiyáng shēngqǐ hòu, dàwù mànmàn xiāoshī le.", "Setelah matahari terbit, kabut tebal perlahan menghilang.", hskLevel = 5),
+                        Word("w108_18", "眼泪", "yǎnlèi", "Air mata", "Kata Benda", "别难过了，快把眼泪擦干吧。", "Bié nánguò le, kuài bǎ yǎnlèi cā gān ba.", "Jangan menangis lagi, cepat usap air matamu.", hskLevel = 5),
+                        Word("w108_19", "遗憾", "yíhàn", "Penyesalan / disayangkan", "Kata Sifat", "真遗憾，你没能参加今晚的音乐会。", "Zhēn yíhàn, nǐ méi néng cānjiā jīnwǎn de yīnyuèhuì.", "Sungguh disayangkan kamu tidak sempat menghadiri konser malam ini.", hskLevel = 5),
+                        Word("w108_20", "愿望", "yuànwàng", "Harapan / impian", "Kata Benda", "祝你今年所有美好的愿望都能实现。", "Zhù nǐ jīnnián suǒyǒu měihǎo de yuànwàng dōu néng shíxiàn.", "Semoga semua harapan indahmu tahun ini dapat terwujud.", hskLevel = 5)
+                    ),
+                    exercises = bab108Stage5Part1Exercises,
+                    exercisesPart1 = bab108Stage5Part1Exercises,
+                    exercisesPart2 = bab108Stage5Part2Exercises
+                )
+            )
         )
     )
 }
