@@ -497,6 +497,103 @@ val hsk5UnitsPart2: List<UnitCourse> by lazy {
                     exercisesPart2 = bab150Stage5Part2Exercises
                 )
             )
+        ),
+        // BAB 151: Ingatan, Fokus, Pengamatan & Kesadaran (记忆专注、观察力与认知觉醒)
+        UnitCourse(
+            id = "unit_151",
+            unitNumber = 151,
+            title = "Ingatan, Fokus, Pengamatan & Kesadaran",
+            subtitle = "Daya ingat, konsentrasi, pengamatan teliti, pemahaman mendalam, dan kesadaran diri tingkat HSK 5",
+            bannerTitle = "Fokus & Kesadaran",
+            emoji = "🔍",
+            level = "Level 151 (HSK 5)",
+            story = stories.getOrElse(150) { stories.first() },
+            nodes = listOf(
+                PathNode("u151_n1", "Pengamatan & Konsentrasi", Color(0xFF0F766E), NodeIconType.CAP, isCompleted = false, lessonId = "u151_l1"),
+                PathNode("u151_n2", "Ingatan, Catatan & Pengambilan", Color(0xFF0F766E), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u151_l2"),
+                PathNode("u151_n3", "Keunggulan & Konfirmasi", Color(0xFF0F766E), NodeIconType.CAP, isCompleted = false, lessonId = "u151_l3"),
+                PathNode("u151_n4", "Penghayatan & Kesadaran", Color(0xFF0F766E), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u151_l4"),
+                PathNode("u151_n5", "Ketekunan & Disiplin Diri", Color(0xFF0F766E), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u151_l5"),
+                PathNode("u151_n6", "Kuis Cerita Bab 151", Color(0xFF0F766E), NodeIconType.BOOK, isCompleted = false, lessonId = "u151_l1"),
+                PathNode("u151_n7", "Review & Checkpoint Bab 151", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u151_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u151_l1",
+                    title = "Pendaftaran, Pengamatan, Usaha & Fokus",
+                    subtitle = "Kosakata 登记, 观察, 汗水, dan 集中",
+                    grammarNote = "Fondasi fokus & ketelitian: 登记 (dēngjì - mendaftar/mencatat), 观察 (guānchá - mengamati), 汗水 (hànshuǐ - keringat), 集中 (jízhōng - berkonsentrasi).",
+                    newWords = listOf(
+                        Word("w151_1", "登记", "dēngjì", "Mendaftar / mencatat", "Kerja", "进入实验室前请先在前台登记。", "Jìnrù shíyànshì qián qǐng xiān zài qiántái dēngjì.", "Sebelum masuk laboratorium, harap daftar di meja depan."),
+                        Word("w151_2", "观察", "guānchá", "Mengamati", "Kerja", "学生们仔细观察植物的生长变化。", "Xuéshengmen zǐxì guānchá zhíwù de shēngzhǎng biànhuà.", "Para siswa mengamati pertumbuhan tanaman dengan teliti."),
+                        Word("w151_3", "汗水", "hànshuǐ", "Keringat", "Benda", "每一份成绩背后都凝结着汗水。", "Měi yí fèn chéngjì bèihòu dōu níngjié zhe hànshuǐ.", "Di balik tiap prestasi tersimpan keringat kerja keras."),
+                        Word("w151_4", "集中", "jízhōng", "Berkonsentrasi / terpusat", "Kerja / Sifat", "读书时关掉手机通知才能集中注意力。", "Dúshū shí guāndiào shǒujī tōngzhī cái néng jízhōng zhùyìlì.", "Matikan notifikasi ponsel saat membaca agar bisa fokus.")
+                    ),
+                    exercises = bab151Stage1Part1Exercises,
+                    exercisesPart1 = bab151Stage1Part1Exercises,
+                    exercisesPart2 = bab151Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u151_l2",
+                    title = "Daya Ingat, Catatan Sejarah & Kepemimpinan",
+                    subtitle = "Kosakata 记忆, 记载, 领, dan 领取",
+                    grammarNote = "Memori & dokumentasi: 记忆 (jìyì - ingatan/mengingat), 记载 (jìzǎi - mencatat sejarah), 领 (lǐng - memimpin/kerah), 领取 (lǐngqǔ - mengambil/menerima).",
+                    newWords = listOf(
+                        Word("w151_5", "记忆", "jìyì", "Ingatan / mengingat", "Kerja / Benda", "定期复习能够有效增强记忆力。", "Dìngqī fùxí nénggòu yǒuxiào zēngqiáng jìyìlì.", "Mengulang berkala dapat memperkuat daya ingat."),
+                        Word("w151_6", "记载", "jìzǎi", "Mencatat sejarah", "Kerja", "历史典籍详细记载了丝绸之路的故事。", "Lìshǐ diǎnjí xiángxì jìzǎi le Sīchóuzhīlù de gùshi.", "Kitab sejarah mencatat rinci kisah Jalur Sutra."),
+                        Word("w151_7", "领", "lǐng", "Memimpin / kerah", "Kerja / Benda", "导游领着学生们参观科技馆。", "Dǎoyóu lǐng zhe xuéshengmen cānguān kējìguǎn.", "Pemandu memimpin siswa berkeliling museum sains."),
+                        Word("w151_8", "领取", "lǐngqǔ", "Mengambil / menerima", "Kerja", "新生明天可以去一楼领取教材。", "Xīnshēng míngtiān kěyǐ qù yīlóu lǐngqǔ jiàocái.", "Mahasiswa baru besok bisa mengambil buku ajar di lantai satu.")
+                    ),
+                    exercises = bab151Stage2Part1Exercises,
+                    exercisesPart1 = bab151Stage2Part1Exercises,
+                    exercisesPart2 = bab151Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u151_l3",
+                    title = "Keunggulan, Bidang Ilmu, Konfirmasi & Pengenalan",
+                    subtitle = "Kosakata 领先, 领域, 确认, dan 认",
+                    grammarNote = "Kompetensi & verifikasi: 领先 (lǐngxiān - unggul/memimpin), 领域 (lǐngyù - bidang/ranah), 确认 (quèrèn - mengonfirmasi), 认 (rèn - mengenali).",
+                    newWords = listOf(
+                        Word("w151_9", "领先", "lǐngxiān", "Unggul / memimpin", "Kerja", "这项环保技术处于世界领先水平。", "Zhè xiàng huánbǎo jìshù chǔyú shìjiè lǐngxiān shuǐpíng.", "Teknologi ramah lingkungan ini unggul di tingkat dunia."),
+                        Word("w151_10", "领域", "lǐngyù", "Bidang / ranah", "Benda", "她在认知心理领域研究了十余年。", "Tā zài rènzhī xīnlǐ lǐngyù yánjiū le shí yú nián.", "Dia meneliti bidang psikologi kognitif lebih dari sepuluh tahun."),
+                        Word("w151_11", "确认", "quèrèn", "Mengonfirmasi", "Kerja", "交卷前请再三确认所有答案。", "Jiāojuàn qián qǐng zàisān quèrèn suǒyǒu dá'àn.", "Sebelum kumpulkan ujian, konfirmasi ulang semua jawaban."),
+                        Word("w151_12", "认", "rèn", "Mengenali", "Kerja", "多年没见，我一听就认出她了。", "Duōnián méi jiàn, wǒ yì tīng jiù rèn chū tā le.", "Lama tak bertemu, sekali dengar aku langsung mengenalinya.")
+                    ),
+                    exercises = bab151Stage3Part1Exercises,
+                    exercisesPart1 = bab151Stage3Part1Exercises,
+                    exercisesPart2 = bab151Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u151_l4",
+                    title = "Penghayatan, Kesadaran, Reputasi & Peringatan",
+                    subtitle = "Kosakata 体会, 意识, 知名, dan 周年",
+                    grammarNote = "Kesadaran kognitif: 体会 (tǐhuì - menghayati/memahami mendalam), 意识 (yìshí - kesadaran/menyadari), 知名 (zhīmíng - terkenal), 周年 (zhōunián - peringatan tahunan).",
+                    newWords = listOf(
+                        Word("w151_13", "体会", "tǐhuì", "Menghayati / memahami", "Kerja / Benda", "亲身经历后才能深切体会父母辛劳。", "Qīnshēn jīnglì hòu cái néng shēnqiè tǐhuì fùmǔ xīnláo.", "Setelah mengalami sendiri baru sungguh menghayati kerja keras orang tua."),
+                        Word("w151_14", "意识", "yìshí", "Kesadaran / menyadari", "Kerja / Benda", "提高环保意识从日常小事做起。", "Tígāo huánbǎo yìshí cóng rìcháng xiǎoshì zuòqǐ.", "Meningkatkan kesadaran lingkungan dimulai dari hal kecil harian."),
+                        Word("w151_15", "知名", "zhīmíng", "Terkenal / ternama", "Sifat", "那位教授是国际知名的科学家。", "Nà wèi jiàoshòu shì guójì zhīmíng de kēxuéjiā.", "Profesor itu adalah ilmuwan ternama internasional."),
+                        Word("w151_16", "周年", "zhōunián", "Peringatan tahunan", "Benda", "下个月学校举行建校五十周年庆典。", "Xià ge yuè xuéxiào jǔxíng jiànxiào wǔshí zhōunián qìngdiǎn.", "Bulan depan kampus merayakan peringatan 50 tahun berdirinya.")
+                    ),
+                    exercises = bab151Stage4Part1Exercises,
+                    exercisesPart1 = bab151Stage4Part1Exercises,
+                    exercisesPart2 = bab151Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u151_l5",
+                    title = "Registrasi, Ketekunan, Disiplin Diri & Artikulasi",
+                    subtitle = "Kosakata 注册, 专心, 自觉, dan 嘴巴",
+                    grammarNote = "Kemandirian belajar: 注册 (zhùcè - registrasi), 专心 (zhuānxīn - tekun/fokus), 自觉 (zìjué - sadar diri/berinisiatif), 嘴巴 (zuǐba - mulut).",
+                    newWords = listOf(
+                        Word("w151_17", "注册", "zhùcè", "Mendaftar akun / registrasi", "Kerja", "新生开学前必须完成网上注册。", "Xīnshēng kāixué qián bìxū wánchéng wǎngshàng zhùcè.", "Mahasiswa baru wajib menuntaskan registrasi daring sebelum kuliah."),
+                        Word("w151_18", "专心", "zhuānxīn", "Tekun / penuh perhatian", "Sifat", "专心听讲时，理解效率会大幅提高。", "Zhuānxīn tīngjiǎng shí, lǐjiě xiàolǜ huì dàfú tígāo.", "Saat menyimak dengan tekun, efisiensi pemahaman meningkat drastis."),
+                        Word("w151_19", "自觉", "zìjué", "Sadar diri / berinisiatif", "Kerja / Sifat", "他每天晚上都自觉复习功课。", "Tā měitiān wǎnshang dōu zìjué fùxí gōngkè.", "Dia setiap malam berinisiatif mengulang pelajaran."),
+                        Word("w151_20", "嘴巴", "zuǐba", "Mulut", "Benda", "练习发音时嘴巴要张开才标准。", "Liànxí fāyīn shí zuǐba yào zhāng kāi cái biāozhǔn.", "Saat melatih lafal, mulut harus terbuka jelas agar standar.")
+                    ),
+                    exercises = bab151Stage5Part1Exercises,
+                    exercisesPart1 = bab151Stage5Part1Exercises,
+                    exercisesPart2 = bab151Stage5Part2Exercises
+                )
+            )
         )
     )
 }
