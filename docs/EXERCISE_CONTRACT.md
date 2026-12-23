@@ -212,6 +212,31 @@ Imports: `import com.example.chineselearning.data.model.*` and `import com.examp
 - **Rule 3 (Exact Centered Pinyin-Hanzi Alignment)**: Pada prompt `PICTURE_CHOICE` (misal `āyí` di atas `阿姨`) dan seluruh kartu soal/opsi, kontainer `Column` Pinyin + Hanzi **WAJIB** menggunakan `horizontalAlignment = Alignment.CenterHorizontally` dan `textAlign = TextAlign.Center` sehingga Pinyin selalu presisi tepat di tengah atas karakter Hanzi, tidak pernah rata kiri atau bergeser.
 - **Rule 4 (Automated Regression Test)**: Wajib ada unit test di `ExampleUnitTest.kt` yang memverifikasi kesesuaian pasangan Hanzi-Pinyin pada `wordChips` dan `options` di seluruh bab agar tidak pernah lolos lagi.
 
+---
+
+## 17. MANDAT KONSISTENSI BASELINE UNDERLINE FILL-IN-THE-BLANK (UNIFORM SLOT ALIGNMENT)
+**CRITICAL**: Pada seluruh tampilan soal `FILL_BLANK` / `SENTENCE_BUILDER` (*"Lengkapi terjemahan"*, *"Susun kalimat"*, dsb.) di seluruh bab:
+- **Rule 1 (Identical Underline Baseline)**: Garis bawah (*underline*) pada seluruh slot isian — baik slot yang **sudah terisi chip** maupun slot yang **masih kosong** — **WAJIB sejajar persis pada baseline horizontal Y yang sama** (toleransi 0dp). Dilarang keras ada garis underline yang lebih turun atau lebih naik dibandingkan slot sebelahnya.
+- **Rule 2 (Fixed Uniform Slot Height & Bottom Alignment)**: Seluruh item dalam baris kalimat `FlowRow` (teks statis Hanzi+Pinyin, slot terisi, slot kosong, maupun tanda baca seperti `。`/`？`) wajib menggunakan kontainer dengan tinggi seragam yang identik (misal `height(76.dp)`) dan alignment bawah (`Arrangement.Bottom` / `Alignment.Bottom`) sehingga seluruh garis underline dan teks Hanzi duduk rapi pada satu garis lurus.
+- **Rule 3 (QA Visual & Code Audit)**: Setiap perubahan pada `SentenceBuilderExercise.kt` atau `LessonExerciseScreen.kt` wajib diverifikasi QA untuk menjamin zero pergeseran baseline underline.
+
+---
+
+## 18. MANDAT TRANSISI FEEDBACK JAWABAN BEBAS FLASH MERAH (ZERO FALSE-WRONG FLASH)
+**CRITICAL**: Ketika pengguna menjawab **BENAR** dan menekan tombol **LANJUTKAN** (baik pindah ke soal berikutnya maupun menyelesaikan stage/bab):
+- **Rule 1 (Zero Red/Error Flash on Exit)**: Panel feedback / banner hasil jawaban **DILARANG KERAS** berkedip merah atau menampilkan status "Salah/Kurang tepat" sekilas saat animasi keluar (`AnimatedVisibility` / `AnimatedContent`) berjalan.
+- **Rule 2 (Sticky Display State During Dismissal)**: State warna/teks feedback (`lastFeedbackWasCorrect` / snapshot feedback) tidak boleh di-reset ke `false` sebelum panel feedback selesai ditutup; hanya boleh diperbarui saat `isSubmitted` berubah dari `false -> true`.
+- **Rule 3 (Atomic Question Advance)**: Reset state soal berikutnya harus aman dari race condition recomposition saat animasi transisi berlangsung.
+
+---
+
+## 19. MANDAT NODE AKHIR BAB BEBAS DUPLIKASI (DISTINCT CHAPTER REVIEW — NO DUPLICATE CHECKPOINT/REST AREA)
+**CRITICAL**: Pada Learning Path setiap bab (HSK 1–6):
+- **Rule 1 (Zero Duplicate End-of-Chapter Nodes)**: **DILARANG** menampilkan dua node akhir bab (`Checkpoint Peti` / `CHEST` dan `Rest area` / `REST_AREA`) yang sama-sama membuka materi/stage yang identik (seperti sama-sama membuka Stage 1).
+- **Rule 2 (Comprehensive All-Stage Chapter Review)**: Pilih satu node akhir bab yang jelas (pertahankan **Checkpoint / Review Bab** dan hilangkan duplikat `REST_AREA` yang isinya sama), dan jadikan node **Checkpoint** tersebut sebagai **Review Komprehensif seluruh Stage pada bab itu** (mengambil campuran soal secara merata dari seluruh Stage 1–5 dalam bab tersebut, bukan mengulang Stage 1 saja).
+- **Rule 3 (Unit Test Verification)**: Wajib ada unit test di `ExampleUnitTest.kt` yang memastikan generator Review Bab mengambil soal lintas seluruh stage di bab tersebut.
+
+
 
 
 
