@@ -110,7 +110,7 @@ val bab27Stage4Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u27_s4_p1_opt7_1", "bahagia", "", R.drawable.art_digi_music_sing, true),
             PictureOption("u27_s4_p1_opt7_2", "foto", "", R.drawable.art_digi_camera, false),
-            PictureOption("u27_s4_p1_opt7_3", "internet", "", R.drawable.ic_digi_surf_internet, false),
+            PictureOption("u27_s4_p1_opt7_3", "internet", "", R.drawable.art_digi_internet, false),
             PictureOption("u27_s4_p1_opt7_4", "lukisan", "", R.drawable.art_hobby_painting, false)
         )
     ),
@@ -169,7 +169,7 @@ val bab27Stage4Part2Exercises = listOf(
         correctAnswer = "urusan / perkara",
         audioToSpeak = "事情",
         pictureOptions = listOf(
-            PictureOption("u27_s4_p2_opt1", "urusan", "", R.drawable.ic_digi_surf_internet, true),
+            PictureOption("u27_s4_p2_opt1", "urusan", "", R.drawable.art_digi_internet, true),
             PictureOption("u27_s4_p2_opt2", "foto", "", R.drawable.art_digi_camera, false),
             PictureOption("u27_s4_p2_opt3", "musik", "", R.drawable.art_digi_music_sing, false),
             PictureOption("u27_s4_p2_opt4", "bunga", "", R.drawable.art_nature_flower, false)

@@ -111,7 +111,7 @@ val bab5Stage2Part1Exercises = listOf(
             PictureOption("u5_s2_p1_opt7_1", "tidur", "", R.drawable.art_action_sleep, true),
             PictureOption("u5_s2_p1_opt7_2", "bangun", "", R.drawable.ic_action_wakeup, false),
             PictureOption("u5_s2_p1_opt7_3", "makan", "", R.drawable.art_action_eat, false),
-            PictureOption("u5_s2_p1_opt7_4", "minum", "", R.drawable.ic_action_drink, false)
+            PictureOption("u5_s2_p1_opt7_4", "minum", "", R.drawable.art_action_drink, false)
         )
     ),
 
@@ -262,7 +262,7 @@ val bab5Stage2Part2Exercises = listOf(
             PictureOption("u5_s2_p2_opt7_1", "tidur", "", R.drawable.art_action_sleep, true),
             PictureOption("u5_s2_p2_opt7_2", "bangun", "", R.drawable.ic_action_wakeup, false),
             PictureOption("u5_s2_p2_opt7_3", "makan", "", R.drawable.art_action_eat, false),
-            PictureOption("u5_s2_p2_opt7_4", "minum", "", R.drawable.ic_action_drink, false)
+            PictureOption("u5_s2_p2_opt7_4", "minum", "", R.drawable.art_action_drink, false)
         )
     ),
 

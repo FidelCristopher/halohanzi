@@ -262,7 +262,7 @@ val bab7Stage2Part2Exercises = listOf(
             PictureOption("u7_s2_p2_opt7_1", "memasak", "", R.drawable.ic_food_cooking, true),
             PictureOption("u7_s2_p2_opt7_2", "makan", "", R.drawable.art_action_eat, false),
             PictureOption("u7_s2_p2_opt7_3", "tidur", "", R.drawable.art_action_sleep, false),
-            PictureOption("u7_s2_p2_opt7_4", "minum", "", R.drawable.ic_action_drink, false)
+            PictureOption("u7_s2_p2_opt7_4", "minum", "", R.drawable.art_action_drink, false)
         )
     ),
 

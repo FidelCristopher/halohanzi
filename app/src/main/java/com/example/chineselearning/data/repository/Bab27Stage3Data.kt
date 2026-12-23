@@ -18,7 +18,7 @@ val bab27Stage3Part1Exercises = listOf(
         correctAnswer = "berselancar di internet",
         audioToSpeak = "上网",
         pictureOptions = listOf(
-            PictureOption("u27_s3_p1_opt1", "internet", "", R.drawable.ic_digi_surf_internet, true),
+            PictureOption("u27_s3_p1_opt1", "internet", "", R.drawable.art_digi_internet, true),
             PictureOption("u27_s3_p1_opt2", "kamera", "", R.drawable.art_digi_camera, false),
             PictureOption("u27_s3_p1_opt3", "musik", "", R.drawable.art_digi_music_sing, false),
             PictureOption("u27_s3_p1_opt4", "lukisan", "", R.drawable.art_hobby_painting, false)
@@ -108,7 +108,7 @@ val bab27Stage3Part1Exercises = listOf(
         correctAnswer = "di internet / online",
         audioToSpeak = "网上",
         pictureOptions = listOf(
-            PictureOption("u27_s3_p1_opt7_1", "di internet", "", R.drawable.ic_digi_surf_internet, true),
+            PictureOption("u27_s3_p1_opt7_1", "di internet", "", R.drawable.art_digi_internet, true),
             PictureOption("u27_s3_p1_opt7_2", "foto", "", R.drawable.art_digi_camera, false),
             PictureOption("u27_s3_p1_opt7_3", "musik", "", R.drawable.art_digi_music_sing, false),
             PictureOption("u27_s3_p1_opt7_4", "lukisan", "", R.drawable.art_hobby_painting, false)
@@ -169,7 +169,7 @@ val bab27Stage3Part2Exercises = listOf(
         correctAnswer = "membuka / menyalakan",
         audioToSpeak = "打开",
         pictureOptions = listOf(
-            PictureOption("u27_s3_p2_opt1", "membuka", "", R.drawable.ic_digi_surf_internet, true),
+            PictureOption("u27_s3_p2_opt1", "membuka", "", R.drawable.art_digi_internet, true),
             PictureOption("u27_s3_p2_opt2", "foto", "", R.drawable.art_digi_camera, false),
             PictureOption("u27_s3_p2_opt3", "musik", "", R.drawable.art_digi_music_sing, false),
             PictureOption("u27_s3_p2_opt4", "lukisan", "", R.drawable.art_hobby_painting, false)
@@ -259,7 +259,7 @@ val bab27Stage3Part2Exercises = listOf(
         correctAnswer = "nyalakan komputer",
         audioToSpeak = "打开电脑",
         pictureOptions = listOf(
-            PictureOption("u27_s3_p2_opt7_1", "komputer", "", R.drawable.ic_digi_surf_internet, true),
+            PictureOption("u27_s3_p2_opt7_1", "komputer", "", R.drawable.art_digi_internet, true),
             PictureOption("u27_s3_p2_opt7_2", "kamera", "", R.drawable.art_digi_camera, false),
             PictureOption("u27_s3_p2_opt7_3", "musik", "", R.drawable.art_digi_music_sing, false),
             PictureOption("u27_s3_p2_opt7_4", "lukisan", "", R.drawable.art_hobby_painting, false)
