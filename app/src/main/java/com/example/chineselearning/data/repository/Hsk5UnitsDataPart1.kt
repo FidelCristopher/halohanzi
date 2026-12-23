@@ -304,6 +304,104 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                     exercisesPart2 = bab108Stage5Part2Exercises
                 )
             )
+        ),
+
+        // ==================== BAB 109 (NEW HSK 5 — MODUL MAKRO 1) ====================
+        UnitCourse(
+            id = "unit_109",
+            unitNumber = 109,
+            title = "Watak, Kepribadian & Integritas Moral",
+            subtitle = "Sifat jujur, berani, rendah hati, bijaksana, ramah, serta karakter terpuji",
+            bannerTitle = "Watak & Integritas Moral",
+            emoji = "",
+            level = "Level 109 (HSK 5)",
+            story = LearningRepository.stories.first(),
+            nodes = listOf(
+                PathNode("u109_n1", "Tipis, Berat & Berani", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u109_l1"),
+                PathNode("u109_n2", "Kepribadian, Bijak & Mutu", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u109_l2"),
+                PathNode("u109_n3", "Ramah, Tokoh & Baik Hati", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u109_l3"),
+                PathNode("u109_n4", "Mendalam, Praktis & Rendah Hati", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u109_l4"),
+                PathNode("u109_n5", "Keberanian, Tulus & Nyata", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u109_l5"),
+                PathNode("u109_n6", "Kuis Cerita Bab 109", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u109_l1"),
+                PathNode("u109_n7", "Review & Checkpoint Bab 109", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u109_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u109_l1",
+                    title = "Tekstur, Kecukupan & Keberanian Bertindak",
+                    subtitle = "Kosakata 薄, 沉, 充足, dan 大胆",
+                    grammarNote = "Sifat fisik & keberanian: 薄 (báo - tipis), 沉 (chén - berat/tenggelam), 充足 (chōngzú - cukup/memadai), 大胆 (dàdǎn - berani/tegas).",
+                    newWords = listOf(
+                        Word("w109_1", "薄", "báo", "Tipis", "Kata Sifat", "今天天气凉，穿太薄会着凉。", "Jīntiān tiānqì liáng, chuān tài báo huì zháoliáng.", "Hari ini cuacanya sejuk, pakai baju tipis akan kedinginan.", hskLevel = 5),
+                        Word("w109_2", "沉", "chén", "Berat / tenggelam", "Kata Sifat", "这个装满书的箱子特别沉。", "Zhège zhuāngmǎn shū de xiāngzi tèbié chén.", "Koper berisi buku ini terasa sangat berat diangkat.", hskLevel = 5),
+                        Word("w109_3", "充足", "chōngzú", "Cukup / memadai", "Kata Sifat", "充足的睡眠对学生健康非常重要。", "Chōngzú de shuìmián duì xuésheng jiànkāng fēicháng zhòngyào.", "Tidur yang cukup sangat penting bagi kesehatan pelajar.", hskLevel = 5),
+                        Word("w109_4", "大胆", "dàdǎn", "Berani / tegas", "Kata Sifat", "学外语要大胆开口，别怕说错。", "Xué wàiyǔ yào dàdǎn kāikǒu, bié pà shuō cuò.", "Belajar bahasa asing harus berani berbicara tanpa takut salah.", hskLevel = 5)
+                    ),
+                    exercises = bab109Stage1Part1Exercises,
+                    exercisesPart1 = bab109Stage1Part1Exercises,
+                    exercisesPart2 = bab109Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u109_l2",
+                    title = "Kepribadian Unik, Kebijaksanaan & Kualitas",
+                    subtitle = "Kosakata 敢于, 个性, 谨慎, dan 品",
+                    grammarNote = "Karakter & pertimbangan: 敢于 (gǎnyú - berani untuk), 个性 (gèxìng - kepribadian), 谨慎 (jǐnshèn - hati-hati/bijak), 品 (pǐn - kualitas/menikmati).",
+                    newWords = listOf(
+                        Word("w109_5", "敢于", "gǎnyú", "Berani untuk", "Kata Kerja", "年轻人应该敢于面对各种新挑战。", "Niánqīngrén yīnggāi gǎnyú miànduì gèzhǒng xīn tiǎozhàn.", "Anak muda seharusnya berani menghadapi berbagai tantangan baru.", hskLevel = 5),
+                        Word("w109_6", "个性", "gèxìng", "Kepribadian", "Kata Benda", "每个人都有自己独特的个性。", "Měi gèrén dōu yǒu zìjǐ dútè de gèxìng.", "Setiap orang memiliki kepribadian dan keunggulannya masing-masing.", hskLevel = 5),
+                        Word("w109_7", "谨慎", "jǐnshèn", "Hati-hati / bijaksana", "Kata Sifat", "做重要决定时，我们必须谨慎思考。", "Zuò zhòngyào juédìng shí, wǒmen bìxū jǐnshèn sīkǎo.", "Saat membuat keputusan penting, kita harus berpikir dengan hati-hati.", hskLevel = 5),
+                        Word("w109_8", "品", "pǐn", "Kualitas / menikmati", "Kata Kerja", "周末爷爷喜欢在院子里慢慢品茶。", "Zhōumò yéye xǐhuan zài yuànzi lǐ mànmàn pǐn chá.", "Akhir pekan kakek senang duduk di halaman sambil menikmati teh.", hskLevel = 5)
+                    ),
+                    exercises = bab109Stage2Part1Exercises,
+                    exercisesPart1 = bab109Stage2Part1Exercises,
+                    exercisesPart2 = bab109Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u109_l3",
+                    title = "Keramahan, Sosok Teladan & Kebaikan Hati",
+                    subtitle = "Kosakata 亲切, 人物, 善良, dan 善于",
+                    grammarNote = "Relasi & keahlian: 亲切 (qīnqiè - ramah hangat), 人物 (rénwù - tokoh/sosok), 善良 (shànliáng - baik hati), 善于 (shànyú - pandai/mahir dalam).",
+                    newWords = listOf(
+                        Word("w109_9", "亲切", "qīnqiè", "Ramah / hangat", "Kata Sifat", "新老师亲切的笑容让大家很放松。", "Xīn lǎoshī qīnqiè de xiàoróng ràng dàjiā hěn fàngsōng.", "Senyuman guru baru itu membuat seluruh siswa merasa ramah.", hskLevel = 5),
+                        Word("w109_10", "人物", "rénwù", "Tokoh / sosok", "Kata Benda", "他是现代文学史上的重要人物。", "Tā shì xiàndài wénxué shǐshàng de zhòngyào rénwù.", "Ia adalah tokoh penting dalam sejarah sastra modern.", hskLevel = 5),
+                        Word("w109_11", "善良", "shànliáng", "Baik hati / berbudi", "Kata Sifat", "她是一位善良爱帮助别人的女孩。", "Tā shì yí wèi shànliáng ài bāngzhù biérén de nǚhái.", "Ia adalah gadis yang baik hati dan selalu menolong sesama.", hskLevel = 5),
+                        Word("w109_12", "善于", "shànyú", "Pandai / mahir dalam", "Kata Kerja", "他非常善于与团队成员沟通合作。", "Tā fēicháng shànyú yǔ tuánduì chéngyuán gōutōng hézuò.", "Ia sangat pandai berkomunikasi dan bekerja sama dalam tim.", hskLevel = 5)
+                    ),
+                    exercises = bab109Stage3Part1Exercises,
+                    exercisesPart1 = bab109Stage3Part1Exercises,
+                    exercisesPart2 = bab109Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u109_l4",
+                    title = "Kedalaman, Kepraktisan & Kerendahan Hati",
+                    subtitle = "Kosakata 深厚, 实用, 完善, dan 虚心",
+                    grammarNote = "Pengembangan diri: 深厚 (shēnhòu - mendalam/erat), 实用 (shíyòng - praktis), 完善 (wánshàn - menyempurnakan), 虚心 (xūxīn - rendah hati).",
+                    newWords = listOf(
+                        Word("w109_13", "深厚", "shēnhòu", "Mendalam / erat", "Kata Sifat", "两位老朋友之间有着深厚的友谊。", "Liǎngwèi lǎopéngyou zhījiān yǒu zhe shēnhòu de yǒuyì.", "Kedua sahabat itu menjalin persahabatan yang sangat mendalam.", hskLevel = 5),
+                        Word("w109_14", "实用", "shíyòng", "Praktis / berguna", "Kata Sifat", "这本电子词典小巧又非常实用。", "Zhè běn diànzǐ cídiǎn xiǎoqiǎo yòu fēicháng shíyòng.", "Kamus elektronik ini berukuran kecil namun sangat praktis.", hskLevel = 5),
+                        Word("w109_15", "完善", "wánshàn", "Menyempurnakan / lengkap", "Kata Kerja", "实施之前，我们要不断完善方案。", "Shíshī zhīqián, wǒmen yào búduàn wánshàn fāng'àn.", "Kita perlu terus menyempurnakan rancangan proyek sebelum dijalankan.", hskLevel = 5),
+                        Word("w109_16", "虚心", "xūxīn", "Rendah hati", "Kata Sifat", "只有虚心学习，才能取得更大的进步。", "Zhǐyǒu xūxīn xuéxí, cáinéng qǔdé gèngdà de jìnbù.", "Hanya dengan belajar rendah hati kita bisa terus maju pesat.", hskLevel = 5)
+                    ),
+                    exercises = bab109Stage4Part1Exercises,
+                    exercisesPart1 = bab109Stage4Part1Exercises,
+                    exercisesPart2 = bab109Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u109_l5",
+                    title = "Keberanian, Ketulusan & Kejujuran Sejati",
+                    subtitle = "Kosakata 一次性, 勇气, 真诚, dan 真实",
+                    grammarNote = "Integritas & ketulusan: 一次性 (yícìxìng - sekali pakai/sekaligus), 勇气 (yǒngqì - keberanian), 真诚 (zhēnchéng - tulus), 真实 (zhēnshí - nyata/sejati).",
+                    newWords = listOf(
+                        Word("w109_17", "一次性", "yícìxìng", "Sekali pakai / sekaligus", "Kata Sifat", "为了环保，请少用一次性塑料杯。", "Wèile huánbǎo, qǐng shǎo yòng yícìxìng sùliàobēi.", "Demi lingkungan, kurangi penggunaan gelas plastik sekali pakai.", hskLevel = 5),
+                        Word("w109_18", "勇气", "yǒngqì", "Keberanian", "Kata Benda", "他鼓起勇气走上舞台演讲。", "Tā gǔqǐ yǒngqì zǒu shàng wǔtái yǎnjiǎng.", "Ia mengumpulkan keberanian untuk tampil berpidato di depan panggung.", hskLevel = 5),
+                        Word("w109_19", "真诚", "zhēnchéng", "Tulus / ikhlas", "Kata Sifat", "真诚待人能够赢得大家的信任。", "Zhēnchéng dàirén nénggòu yíngdé dàjiā de xìnrèn.", "Sikap tulus dalam bergaul akan memenangkan kepercayaan banyak orang.", hskLevel = 5),
+                        Word("w109_20", "真实", "zhēnshí", "Nyata / sejati", "Kata Sifat", "这部励志电影改编自一个真实故事。", "Zhèbù lìzhì diànyǐng gǎibiān zì yíge zhēnshí gùshi.", "Film inspiratif ini diadaptasi dari sebuah kisah nyata.", hskLevel = 5)
+                    ),
+                    exercises = bab109Stage5Part1Exercises,
+                    exercisesPart1 = bab109Stage5Part1Exercises,
+                    exercisesPart2 = bab109Stage5Part2Exercises
+                )
+            )
         )
     )
 }
