@@ -4505,7 +4505,7 @@ object LearningRepository {
     }
 
     val units: List<UnitCourse> by lazy {
-        hsk1Units + hsk2Units + hsk3Units + hsk4Units
+        hsk1Units + hsk2Units + hsk3Units + hsk4Units + hsk5Units
     }
 
     /**

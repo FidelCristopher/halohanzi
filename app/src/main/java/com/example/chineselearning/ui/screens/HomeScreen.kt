@@ -220,8 +220,8 @@ fun HomeScreen(
                                 2 to Pair("HSK 2: Dasar", "14 Bab - 200 Kosakata"),
                                 3 to Pair("HSK 3: Menengah", "25 Bab - 500 Kosakata"),
                                 4 to Pair("HSK 4: Menengah Atas", "50 Bab - 1000 Kosakata"),
-                                5 to Pair("HSK 5: Lanjutan", "2500 Kosakata"),
-                                6 to Pair("HSK 6: Mahir", "5000+ Kosakata")
+                                5 to Pair("HSK 5: Lanjutan", "80 Bab - 1600 Kosakata"),
+                                6 to Pair("HSK 6: Mahir", "90 Bab - 1800 Kosakata")
                             ).forEach { (level, info) ->
                                 val isSelected = level == selectedHskLevel
                                 DropdownMenuItem(
