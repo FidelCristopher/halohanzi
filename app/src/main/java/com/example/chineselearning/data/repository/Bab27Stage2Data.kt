@@ -169,7 +169,7 @@ val bab27Stage2Part2Exercises = listOf(
         correctAnswer = "menghabiskan uang",
         audioToSpeak = "花钱",
         pictureOptions = listOf(
-            PictureOption("u27_s2_p2_opt1", "biaya", "", R.drawable.ic_digi_surf_internet, true),
+            PictureOption("u27_s2_p2_opt1", "biaya", "", R.drawable.art_digi_internet, true),
             PictureOption("u27_s2_p2_opt2", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u27_s2_p2_opt3", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u27_s2_p2_opt4", "lukisan", "", R.drawable.art_hobby_painting, false)
@@ -259,7 +259,7 @@ val bab27Stage2Part2Exercises = listOf(
         correctAnswer = "menghabiskan biaya",
         audioToSpeak = "花",
         pictureOptions = listOf(
-            PictureOption("u27_s2_p2_opt7_1", "menghabiskan", "", R.drawable.ic_digi_surf_internet, true),
+            PictureOption("u27_s2_p2_opt7_1", "menghabiskan", "", R.drawable.art_digi_internet, true),
             PictureOption("u27_s2_p2_opt7_2", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u27_s2_p2_opt7_3", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u27_s2_p2_opt7_4", "lukisan", "", R.drawable.art_hobby_painting, false)

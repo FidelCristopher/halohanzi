@@ -21,7 +21,7 @@ val bab5Stage3Part1Exercises = listOf(
             PictureOption("u5_s3_p1_opt1", "sarapan", "", R.drawable.ic_meal_breakfast, true),
             PictureOption("u5_s3_p1_opt2", "makan siang", "", R.drawable.ic_meal_lunch, false),
             PictureOption("u5_s3_p1_opt3", "makan malam", "", R.drawable.ic_meal_dinner, false),
-            PictureOption("u5_s3_p1_opt4", "minum", "", R.drawable.ic_action_drink, false)
+            PictureOption("u5_s3_p1_opt4", "minum", "", R.drawable.art_action_drink, false)
         )
     ),
 
@@ -111,7 +111,7 @@ val bab5Stage3Part1Exercises = listOf(
             PictureOption("u5_s3_p1_opt7_1", "makan siang", "", R.drawable.ic_meal_lunch, true),
             PictureOption("u5_s3_p1_opt7_2", "sarapan", "", R.drawable.ic_meal_breakfast, false),
             PictureOption("u5_s3_p1_opt7_3", "makan malam", "", R.drawable.ic_meal_dinner, false),
-            PictureOption("u5_s3_p1_opt7_4", "minum", "", R.drawable.ic_action_drink, false)
+            PictureOption("u5_s3_p1_opt7_4", "minum", "", R.drawable.art_action_drink, false)
         )
     ),
 
@@ -172,7 +172,7 @@ val bab5Stage3Part2Exercises = listOf(
             PictureOption("u5_s3_p2_opt1", "makan malam", "", R.drawable.ic_meal_dinner, true),
             PictureOption("u5_s3_p2_opt2", "sarapan", "", R.drawable.ic_meal_breakfast, false),
             PictureOption("u5_s3_p2_opt3", "makan siang", "", R.drawable.ic_meal_lunch, false),
-            PictureOption("u5_s3_p2_opt4", "minum", "", R.drawable.ic_action_drink, false)
+            PictureOption("u5_s3_p2_opt4", "minum", "", R.drawable.art_action_drink, false)
         )
     ),
 
@@ -261,7 +261,7 @@ val bab5Stage3Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u5_s3_p2_opt7_1", "makan", "", R.drawable.art_action_eat, true),
             PictureOption("u5_s3_p2_opt7_2", "tidur", "", R.drawable.art_action_sleep, false),
-            PictureOption("u5_s3_p2_opt7_3", "minum", "", R.drawable.ic_action_drink, false),
+            PictureOption("u5_s3_p2_opt7_3", "minum", "", R.drawable.art_action_drink, false),
             PictureOption("u5_s3_p2_opt7_4", "belajar", "", R.drawable.art_edu_book_chinese, false)
         )
     ),

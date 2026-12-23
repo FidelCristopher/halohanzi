@@ -110,7 +110,7 @@ val bab5Stage5Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u5_s5_p1_opt7_1", "tidur", "", R.drawable.art_action_sleep, true),
             PictureOption("u5_s5_p1_opt7_2", "makan", "", R.drawable.art_action_eat, false),
-            PictureOption("u5_s5_p1_opt7_3", "minum", "", R.drawable.ic_action_drink, false),
+            PictureOption("u5_s5_p1_opt7_3", "minum", "", R.drawable.art_action_drink, false),
             PictureOption("u5_s5_p1_opt7_4", "membaca buku", "", R.drawable.ic_action_reading, false)
         )
     ),
