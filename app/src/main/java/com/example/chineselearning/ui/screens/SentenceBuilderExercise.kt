@@ -1513,7 +1513,8 @@ fun FullTranslationSentenceBuilder(
 
     val expectedSlots = if (exercise.correctAnswer.contains(",")) exercise.correctAnswer.split(",").size else 4
 
-    // Dynamic FlowRow drop zone where each chip has its own underline directly beneath it
+    // Dynamic FlowRow drop zone where each chip and empty slot share an identical
+    // fixed outer height (Rule 17) so all green underlines sit on one exact baseline.
     FlowRow(
         modifier = Modifier
             .fillMaxWidth()
@@ -1525,18 +1526,25 @@ fun FullTranslationSentenceBuilder(
         selectedChips.forEachIndexed { idx, chip ->
             val hanzi = chip.substringBefore(":")
             val pinyin = if (chip.contains(":")) chip.substringAfter(":") else ""
-            Column(horizontalAlignment = Alignment.CenterHorizontally) {
+            Column(
+                modifier = Modifier.height(BUILDER_SLOT_ROW_HEIGHT),
+                verticalArrangement = Arrangement.Bottom,
+                horizontalAlignment = Alignment.CenterHorizontally
+            ) {
                 Surface(
                     shape = RoundedCornerShape(12.dp),
                     color = Color.White,
                     shadowElevation = 2.dp,
                     border = androidx.compose.foundation.BorderStroke(1.dp, Color(0xFFE2E8F0)),
-                    modifier = Modifier.bouncyClick {
-                        if (!isSubmitted) onChipRemovedAt(idx)
-                    }
+                    modifier = Modifier
+                        .heightIn(min = BUILDER_CHIP_BOX_HEIGHT)
+                        .bouncyClick {
+                            if (!isSubmitted) onChipRemovedAt(idx)
+                        }
                 ) {
                     Column(
                         horizontalAlignment = Alignment.CenterHorizontally,
+                        verticalArrangement = Arrangement.Center,
                         modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp)
                     ) {
                         if (pinyin.isNotBlank()) {
@@ -1587,8 +1595,12 @@ fun FullTranslationSentenceBuilder(
         // Remaining empty slots
         val remainingSlots = maxOf(0, expectedSlots - selectedChips.size)
         repeat(remainingSlots) {
-            Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                Box(modifier = Modifier.width(52.dp).height(50.dp))
+            Column(
+                modifier = Modifier.height(BUILDER_SLOT_ROW_HEIGHT),
+                verticalArrangement = Arrangement.Bottom,
+                horizontalAlignment = Alignment.CenterHorizontally
+            ) {
+                Box(modifier = Modifier.width(52.dp).height(BUILDER_CHIP_BOX_HEIGHT))
                 Spacer(modifier = Modifier.height(4.dp))
                 Box(
                     modifier = Modifier
@@ -1622,6 +1634,11 @@ fun FullTranslationSentenceBuilder(
     }
 }
 
+// Rule 17: Uniform outer row height for all FlowRow items (filled slots, empty slots,
+// static Hanzi+Pinyin text, and punctuation) so every green underline sits on 1 exact baseline.
+private val BUILDER_SLOT_ROW_HEIGHT = 76.dp
+private val BUILDER_CHIP_BOX_HEIGHT = 66.dp
+
 @Composable
 private fun BuilderSlot(
     index: Int,
@@ -1631,7 +1648,11 @@ private fun BuilderSlot(
     isSubmitted: Boolean,
     onChipRemovedAt: (Int) -> Unit
 ) {
-    Column(horizontalAlignment = Alignment.CenterHorizontally) {
+    Column(
+        modifier = Modifier.height(BUILDER_SLOT_ROW_HEIGHT),
+        verticalArrangement = Arrangement.Bottom,
+        horizontalAlignment = Alignment.CenterHorizontally
+    ) {
         Row(verticalAlignment = Alignment.Bottom) {
             if (selectedChips.size > index) {
                 val chip = selectedChips[index]
@@ -1645,10 +1666,12 @@ private fun BuilderSlot(
                     modifier = Modifier
                         .wrapContentWidth()
                         .widthIn(min = width)
+                        .heightIn(min = BUILDER_CHIP_BOX_HEIGHT)
                         .bouncyClick { if (!isSubmitted) onChipRemovedAt(index) }
                 ) {
                     Column(
                         horizontalAlignment = Alignment.CenterHorizontally,
+                        verticalArrangement = Arrangement.Center,
                         modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp)
                     ) {
                         if (pinyin.isNotBlank()) {
@@ -1687,7 +1710,7 @@ private fun BuilderSlot(
                     }
                 }
             } else {
-                Box(modifier = Modifier.width(width).height(54.dp))
+                Box(modifier = Modifier.width(width).height(BUILDER_CHIP_BOX_HEIGHT))
             }
             if (hasCommaAfter) {
                 Text(text = " ，", fontFamily = KaiTiFontFamily, fontSize = 22.sp, color = DeepNavy, modifier = Modifier.padding(bottom = 6.dp))
@@ -1719,6 +1742,9 @@ private fun BuilderFixedText(
     val cleanPinyin = pinyin.trim().trim(*punctuationChars.toCharArray()).trim()
 
     Row(
+        modifier = Modifier
+            .height(BUILDER_SLOT_ROW_HEIGHT)
+            .padding(bottom = 10.dp),
         verticalAlignment = Alignment.Bottom,
         horizontalArrangement = Arrangement.Start
     ) {
@@ -1729,7 +1755,7 @@ private fun BuilderFixedText(
                 fontSize = fontSize.sp,
                 fontWeight = FontWeight.Normal,
                 color = HanziColor,
-                modifier = Modifier.padding(bottom = 6.dp)
+                modifier = Modifier.padding(bottom = 2.dp)
             )
         }
         if (coreHanzi.isNotBlank()) {
@@ -1754,7 +1780,7 @@ private fun BuilderFixedText(
                 fontSize = fontSize.sp,
                 fontWeight = FontWeight.Normal,
                 color = HanziColor,
-                modifier = Modifier.padding(bottom = 6.dp)
+                modifier = Modifier.padding(bottom = 2.dp)
             )
         }
     }

@@ -57,6 +57,19 @@ import kotlin.math.roundToInt
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 
+// Rule 18: Sticky snapshot for the bottom feedback banner so dismissing a correct
+// answer never recomposes as red/wrong during AnimatedContent exit transition.
+private data class AnswerFeedbackSnapshot(
+    val isCorrect: Boolean = true,
+    val headerTitle: String = "",
+    val exerciseId: String = "",
+    val targetHanzi: String = "",
+    val targetPinyin: String = "",
+    val targetTranslation: String = "",
+    val audioToSpeak: String = "",
+    val pulseCount: Int = 0
+)
+
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun LessonExerciseScreen(
@@ -128,6 +141,7 @@ fun LessonExerciseScreen(
     // Submission and Feedback state
     var isSubmitted by remember { mutableStateOf(false) }
     var isCorrect by remember { mutableStateOf(false) }
+    var displayedFeedback by remember { mutableStateOf(AnswerFeedbackSnapshot()) }
     var comboCount by remember { mutableStateOf(0) }
     var correctPulseCount by remember { mutableIntStateOf(0) }
     var isLessonCompleted by remember { mutableStateOf(false) }
@@ -161,8 +175,7 @@ fun LessonExerciseScreen(
 
     fun submitAnswer() {
         if (!canCheck || isSubmitted || exercise == null) return
-        isSubmitted = true
-        isCorrect = when (exercise.type) {
+        val answerIsCorrect = when (exercise.type) {
             ExerciseType.PICTURE_CHOICE -> {
                 val opt = exercise.pictureOptions.find { it.id == selectedPictureId }
                 opt?.isCorrect == true
@@ -177,7 +190,7 @@ fun LessonExerciseScreen(
             ExerciseType.PINYIN_KEYBOARD -> typedPinyin.trim().lowercase() == exercise.correctAnswer.trim().lowercase()
         }
 
-        if (isCorrect) {
+        if (answerIsCorrect) {
             comboCount++
             correctPulseCount++
             SoundFxManager.playCorrect()
@@ -201,10 +214,30 @@ fun LessonExerciseScreen(
             }
         }
 
+        // Snapshot feedback state BEFORE flipping isSubmitted = true (Rule 18).
+        // Never cleared in resetExerciseState() so exit animation stays visually stable.
+        val feedbackTitle = if (answerIsCorrect) {
+            if (exercise.id == "u1_l5_p1_q2") "Bagus!" else if (comboCount > 2) "Mantap!" else "Luar biasa!"
+        } else {
+            "Belum tepat!"
+        }
+        displayedFeedback = AnswerFeedbackSnapshot(
+            isCorrect = answerIsCorrect,
+            headerTitle = feedbackTitle,
+            exerciseId = exercise.id,
+            targetHanzi = exercise.targetHanzi,
+            targetPinyin = exercise.targetPinyin,
+            targetTranslation = exercise.targetTranslation,
+            audioToSpeak = exercise.audioToSpeak,
+            pulseCount = correctPulseCount
+        )
+        isCorrect = answerIsCorrect
+        isSubmitted = true
+
         // Catat akurasi percobaan pertama (hanya di ronde utama)
         if (!isReviewMode && !answeredExerciseIds.contains(exercise.id)) {
             answeredExerciseIds.add(exercise.id)
-            if (isCorrect) {
+            if (answerIsCorrect) {
                 firstAttemptCorrectCount++
             }
         }
@@ -418,7 +451,8 @@ fun LessonExerciseScreen(
             }
         },
         bottomBar = {
-            // Animated bottom bar / feedback sheet with spring slide-up and error shake
+            // Animated bottom bar / feedback sheet with spring slide-up and error shake.
+            // Uses sticky `displayedFeedback` snapshot (Rule 18) so exit animation never flashes red.
             AnimatedContent(
                 targetState = isSubmitted,
                 transitionSpec = {
@@ -426,14 +460,15 @@ fun LessonExerciseScreen(
                 },
                 label = "answerFeedbackSheetTransition"
             ) { submitted ->
+                val feedbackIsCorrect = displayedFeedback.isCorrect
                 Column(
                     modifier = Modifier
                         .fillMaxWidth()
-                        .shake(submitted && !isCorrect)
+                        .shake(submitted && !feedbackIsCorrect)
                         .background(
                             when {
-                                submitted && isCorrect -> LeafSoftBg
-                                submitted && !isCorrect -> Color(0xFFFFEEEE)
+                                submitted && feedbackIsCorrect -> LeafSoftBg
+                                submitted && !feedbackIsCorrect -> Color(0xFFFFEEEE)
                                 else -> MaterialTheme.colorScheme.surface
                             }
                         )
@@ -449,15 +484,15 @@ fun LessonExerciseScreen(
                         ) {
                             Row(verticalAlignment = Alignment.CenterVertically) {
                                 HaloHanziAnswerBadge(
-                                    isCorrect = isCorrect,
-                                    triggerKey = "${exercise.id}_${submitted}_$correctPulseCount"
+                                    isCorrect = feedbackIsCorrect,
+                                    triggerKey = "${displayedFeedback.exerciseId}_${submitted}_${displayedFeedback.pulseCount}"
                                 )
                                 Spacer(modifier = Modifier.width(6.dp))
                                 Text(
-                                    text = if (isCorrect) (if (exercise.id == "u1_l5_p1_q2") "Bagus!" else if (comboCount > 2) "Mantap!" else "Luar biasa!") else "Belum tepat!",
+                                    text = displayedFeedback.headerTitle,
                                     fontSize = 19.sp,
                                     fontWeight = FontWeight.Bold,
-                                    color = if (isCorrect) ForestBanner else RubyCoral
+                                    color = if (feedbackIsCorrect) ForestBanner else RubyCoral
                                 )
                             }
 
@@ -465,8 +500,8 @@ fun LessonExerciseScreen(
                             IconButton(onClick = {}) {
                                 Icon(imageVector = Icons.Default.Flag, contentDescription = "Lapor", tint = SlateGray)
                             }
-                            if (exercise.audioToSpeak.isNotBlank()) {
-                                IconButton(onClick = { ttsManager?.speak(exercise.audioToSpeak) }) {
+                            if (displayedFeedback.audioToSpeak.isNotBlank()) {
+                                IconButton(onClick = { ttsManager?.speak(displayedFeedback.audioToSpeak) }) {
                                     Icon(imageVector = Icons.AutoMirrored.Filled.VolumeUp, contentDescription = "Dengar", tint = LeafGreen)
                                 }
                             }
@@ -474,7 +509,7 @@ fun LessonExerciseScreen(
                     }
 
                     // Content Breakdown
-                    if (exercise.id == "u1_l5_p1_q2") {
+                    if (displayedFeedback.exerciseId == "u1_l5_p1_q2") {
                         Spacer(modifier = Modifier.height(6.dp))
                         Column(
                             modifier = Modifier
@@ -519,21 +554,21 @@ fun LessonExerciseScreen(
                                 }
                             }
                         }
-                    } else if (exercise.targetHanzi.isNotBlank()) {
+                    } else if (displayedFeedback.targetHanzi.isNotBlank()) {
                         Spacer(modifier = Modifier.height(8.dp))
                         AlignedHanziPinyinText(
-                            targetHanzi = exercise.targetHanzi,
-                            targetPinyin = exercise.targetPinyin,
+                            targetHanzi = displayedFeedback.targetHanzi,
+                            targetPinyin = displayedFeedback.targetPinyin,
                             hanziFontSize = 28.sp,
                             pinyinFontSize = 16.sp,
                             hanziFontWeight = FontWeight.Bold,
                             modifier = Modifier.fillMaxWidth(),
                             horizontalAlignment = Alignment.CenterHorizontally
                         )
-                        if (exercise.targetTranslation.isNotBlank()) {
+                        if (displayedFeedback.targetTranslation.isNotBlank()) {
                             Spacer(modifier = Modifier.height(6.dp))
                             Text(
-                                text = exercise.targetTranslation,
+                                text = displayedFeedback.targetTranslation,
                                 fontSize = 16.sp,
                                 color = SlateGray,
                                 modifier = Modifier.fillMaxWidth(),
@@ -545,8 +580,8 @@ fun LessonExerciseScreen(
                     Spacer(modifier = Modifier.height(14.dp))
 
                     // Bouncy 3D beveled continue button
-                    val continueRim = if (isCorrect) LeafGreenRim else Color(0xFFC81E45)
-                    val continueFace = if (isCorrect) LeafGreen else RubyCoral
+                    val continueRim = if (feedbackIsCorrect) LeafGreenRim else Color(0xFFC81E45)
+                    val continueFace = if (feedbackIsCorrect) LeafGreen else RubyCoral
                     Box(
                         modifier = Modifier
                             .fillMaxWidth()
@@ -920,10 +955,11 @@ fun LessonExerciseScreen(
 
                 Spacer(modifier = Modifier.height(36.dp))
 
-                // Sentence with slot and underline indicator (FlowRow for seamless multi-line word wrapping)
+                // Sentence with slot and underline indicator (Rule 17: uniform outer height for exact baseline)
                 val parts = exercise.sentenceWithBlank.split("________")
                 val prefix = parts.getOrNull(0)?.trim() ?: ""
                 val suffix = parts.getOrNull(1)?.trim() ?: ""
+                val fillBlankRowHeight = 56.dp
 
                 FlowRow(
                     modifier = Modifier.fillMaxWidth(),
@@ -932,22 +968,29 @@ fun LessonExerciseScreen(
                 ) {
                     if (prefix.isNotBlank()) {
                         prefix.split(" ").filter { it.isNotBlank() }.forEach { word ->
-                            Text(
-                                text = word,
-                                fontSize = 20.sp,
-                                fontWeight = FontWeight.Normal,
-                                color = DeepNavy,
-                                modifier = Modifier.align(Alignment.CenterVertically)
-                            )
+                            Box(
+                                modifier = Modifier
+                                    .height(fillBlankRowHeight)
+                                    .padding(bottom = 10.dp),
+                                contentAlignment = Alignment.BottomStart
+                            ) {
+                                Text(
+                                    text = word,
+                                    fontSize = 20.sp,
+                                    fontWeight = FontWeight.Normal,
+                                    color = DeepNavy
+                                )
+                            }
                         }
                     }
 
-                    // Blank slot with underline
+                    // Blank slot with underline (fixed outer height, bottom-aligned)
                     Column(
                         horizontalAlignment = Alignment.CenterHorizontally,
+                        verticalArrangement = Arrangement.Bottom,
                         modifier = Modifier
                             .width(IntrinsicSize.Min)
-                            .align(Alignment.CenterVertically)
+                            .height(fillBlankRowHeight)
                     ) {
                         if (selectedOption != null) {
                             Surface(
@@ -957,19 +1000,22 @@ fun LessonExerciseScreen(
                                 border = androidx.compose.foundation.BorderStroke(1.dp, BorderGray),
                                 modifier = Modifier
                                     .padding(bottom = 6.dp)
+                                    .heightIn(min = 44.dp)
                                     .bouncyClick {
                                         if (!isSubmitted) {
                                             selectedOption = null
                                         }
                                     }
                             ) {
-                                Text(
-                                    text = selectedOption!!,
-                                    fontSize = 19.sp,
-                                    fontWeight = FontWeight.Normal,
-                                    color = DeepNavy,
-                                    modifier = Modifier.padding(horizontal = 16.dp, vertical = 8.dp)
-                                )
+                                Box(contentAlignment = Alignment.Center) {
+                                    Text(
+                                        text = selectedOption!!,
+                                        fontSize = 19.sp,
+                                        fontWeight = FontWeight.Normal,
+                                        color = DeepNavy,
+                                        modifier = Modifier.padding(horizontal = 16.dp, vertical = 8.dp)
+                                    )
+                                }
                             }
                         } else {
                             Box(
@@ -985,20 +1031,26 @@ fun LessonExerciseScreen(
                             modifier = Modifier
                                 .fillMaxWidth()
                                 .defaultMinSize(minWidth = 96.dp)
-                                .height(2.dp)
-                                .background(LeafGreen, shape = RoundedCornerShape(1.dp))
+                                .height(2.5.dp)
+                                .background(LeafGreen, shape = RoundedCornerShape(1.5.dp))
                         )
                     }
 
                     if (suffix.isNotBlank()) {
                         suffix.split(" ").filter { it.isNotBlank() }.forEach { word ->
-                            Text(
-                                text = word,
-                                fontSize = 20.sp,
-                                fontWeight = FontWeight.Normal,
-                                color = DeepNavy,
-                                modifier = Modifier.align(Alignment.CenterVertically)
-                            )
+                            Box(
+                                modifier = Modifier
+                                    .height(fillBlankRowHeight)
+                                    .padding(bottom = 10.dp),
+                                contentAlignment = Alignment.BottomStart
+                            ) {
+                                Text(
+                                    text = word,
+                                    fontSize = 20.sp,
+                                    fontWeight = FontWeight.Normal,
+                                    color = DeepNavy
+                                )
+                            }
                         }
                     }
                 }
