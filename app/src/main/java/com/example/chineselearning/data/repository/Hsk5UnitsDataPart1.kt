@@ -500,6 +500,104 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                     exercisesPart2 = bab110Stage5Part2Exercises
                 )
             )
+        ),
+
+        // ==================== BAB 111 (NEW HSK 5 — MODUL MAKRO 1) ====================
+        UnitCourse(
+            id = "unit_111",
+            unitNumber = 111,
+            title = "Percintaan, Pernikahan & Dinamika Keluarga",
+            subtitle = "Kisah cinta, romansa, pernikahan, pasangan hidup, dan peran keluarga",
+            bannerTitle = "Percintaan & Keluarga",
+            emoji = "",
+            level = "Level 111 (HSK 5)",
+            story = LearningRepository.stories.first(),
+            nodes = listOf(
+                PathNode("u111_n1", "Bibi, Paman & Suami Istri", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u111_l1"),
+                PathNode("u111_n2", "Wanita, Pernikahan & Kakek", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u111_l2"),
+                PathNode("u111_n3", "Romansa, Serasi & Putri", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u111_l3"),
+                PathNode("u111_n4", "Kasih Keluarga & Cinta Mendalam", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u111_l4"),
+                PathNode("u111_n5", "Perangko, Keturunan & Alfabet", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u111_l5"),
+                PathNode("u111_n6", "Kuis Cerita Bab 111", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u111_l1"),
+                PathNode("u111_n7", "Review & Checkpoint Bab 111", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u111_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u111_l1",
+                    title = "Kerabat Lingkungan, Putra-Putri & Pasangan",
+                    subtitle = "Kosakata 大妈, 大爷, 儿女, dan 夫妇",
+                    grammarNote = "Sapaan kekerabatan & keluarga inti: 大妈 (dàmā - bibi/ibu paruh baya), 大爷 (dàye - paman/kakek), 儿女 (érnǚ - putra-putri), 夫妇 (fūfù - suami istri).",
+                    newWords = listOf(
+                        Word("w111_1", "大妈", "dàmā", "Bibi / ibu paruh baya", "Kata Benda", "每天晚上，小区的大妈们在广场跳舞。", "Měitiān wǎnshang, xiǎoqū de dàmā men zài guǎngchǎng tiàowǔ.", "Setiap malam ibu-ibu di perumahan menari senam bersama di lapangan.", hskLevel = 5),
+                        Word("w111_2", "大爷", "dàye", "Paman / kakek", "Kata Benda", "公园大树下，几位大爷正在下棋。", "Gōngyuán dàshù xià, jǐ wèi dàye zhèngzài xiàqí.", "Di bawah pohon taman, beberapa paman tua sedang bermain catur.", hskLevel = 5),
+                        Word("w111_3", "儿女", "érnǚ", "Putra dan putri", "Kata Benda", "父母总是希望儿女健康平安幸福。", "Fùmǔ zǒngshì xīwàng érnǚ jiànkāng píng'ān xìngfú.", "Orang tua selalu mendoakan kesehatan dan kebahagiaan putra-putri mereka.", hskLevel = 5),
+                        Word("w111_4", "夫妇", "fūfù", "Pasangan suami istri", "Kata Benda", "这对年轻夫妇刚刚搬进了新家。", "Zhèduì niánqīng fūfù gānggāng bān jìn le xīnjiā.", "Pasangan suami istri muda itu baru saja pindah ke rumah baru.", hskLevel = 5)
+                    ),
+                    exercises = bab111Stage1Part1Exercises,
+                    exercisesPart1 = bab111Stage1Part1Exercises,
+                    exercisesPart2 = bab111Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u111_l2",
+                    title = "Kaum Wanita, Resepsi Pernikahan & Keluarga",
+                    subtitle = "Kosakata 妇女, 婚礼, 老婆, dan 姥爷",
+                    grammarNote = "Peran keluarga & perayaan: 妇女 (fùnǚ - kaum wanita), 婚礼 (hūnlǐ - upacara pernikahan), 老婆 (lǎopo - istri), 姥爷 (lǎoye - kakek pihak ibu).",
+                    newWords = listOf(
+                        Word("w111_5", "妇女", "fùnǚ", "Kaum wanita", "Kata Benda", "三月八号是国际妇女节。", "Sānyuè bāhào shì Guójì Fùnǚ Jié.", "Tanggal delapan Maret adalah Hari Perempuan Internasional.", hskLevel = 5),
+                        Word("w111_6", "婚礼", "hūnlǐ", "Upacara pernikahan", "Kata Benda", "他们的婚礼将于下周在花园举行。", "Tāmen de hūnlǐ jiāng yú xiàzhōu zài huāyuán jǔxíng.", "Upacara pernikahan mereka akan diadakan di taman minggu depan.", hskLevel = 5),
+                        Word("w111_7", "老婆", "lǎopo", "Istri", "Kata Benda", "他老婆做的家常菜非常美味。", "Tā lǎopo zuò de jiāchángcài fēicháng měiwèi.", "Masakan rumah buatan istrinya sangat lezat dan disukai keluarga.", hskLevel = 5),
+                        Word("w111_8", "姥爷", "lǎoye", "Kakek (pihak ibu)", "Kata Benda", "我姥爷写的毛笔书法特别漂亮。", "Wǒ lǎoye xiě de máobǐ shūfǎ tèbié piàoliang.", "Kakek dari pihak ibu sangat pandai menulis kaligrafi Tiongkok.", hskLevel = 5)
+                    ),
+                    exercises = bab111Stage2Part1Exercises,
+                    exercisesPart1 = bab111Stage2Part1Exercises,
+                    exercisesPart2 = bab111Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u111_l3",
+                    title = "Dinamika Asmara, Keserasian & Prestasi Putri",
+                    subtitle = "Kosakata 离婚, 恋爱, 女子, dan 配",
+                    grammarNote = "Hubungan & kecocokan: 离婚 (líhūn - bercerai), 恋爱 (liàn'ài - berpacaran), 女子 (nǚzǐ - wanita/putri), 配 (pèi - serasi/mencocokkan).",
+                    newWords = listOf(
+                        Word("w111_9", "离婚", "líhūn", "Bercerai", "Kata Kerja", "离婚后，他们依然共同照顾好孩子。", "Líhūn hòu, tāmen yīrán gòngtóng zhàogù hǎo háizi.", "Setelah bercerai mereka tetap sepakat menjaga anak dengan baik.", hskLevel = 5),
+                        Word("w111_10", "恋爱", "liàn'ài", "Jatuh cinta / pacaran", "Kata Kerja", "他们俩从大学时期就开始恋爱了。", "Tāmen liǎ cóng dàxué shíqī jiù kāishǐ liàn'ài le.", "Mereka berdua mulai berpacaran sejak masih kuliah di kampus.", hskLevel = 5),
+                        Word("w111_11", "女子", "nǚzǐ", "Wanita / putri", "Kata Benda", "女子游泳队今天打破了全国纪录。", "Nǚzǐ yóuyǒngduì jīntiān dǎpò le quánguó jìlù.", "Tim renang putri berhasil memecahkan rekor nasional hari ini.", hskLevel = 5),
+                        Word("w111_12", "配", "pèi", "Serasi / mencocokkan", "Kata Kerja", "这件白衬衫配蓝裤子非常好看。", "Zhè jiàn bái chènshān pèi lán kùzi fēicháng hǎokàn.", "Kemeja putih ini sangat serasi dipadukan dengan celana biru.", hskLevel = 5)
+                    ),
+                    exercises = bab111Stage3Part1Exercises,
+                    exercisesPart1 = bab111Stage3Part1Exercises,
+                    exercisesPart2 = bab111Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u111_l4",
+                    title = "Pengiriman, Kasih Keluarga & Cinta Mendalam",
+                    subtitle = "Kosakata 配送, 亲爱, 亲情, dan 热爱",
+                    grammarNote = "Kasih sayang & dedikasi: 配送 (pèisòng - pengiriman), 亲爱 (qīn'ài - tersayang), 亲情 (qīnqíng - kasih keluarga), 热爱 (rè'ài - mencintai sepenuh hati).",
+                    newWords = listOf(
+                        Word("w111_13", "配送", "pèisòng", "Pengiriman / antar", "Kata Kerja", "这家超市提供快速上门配送服务。", "Zhèjiā chāoshì tígōng kuàisù shàngmén pèisòng fúwù.", "Supermarket ini menyediakan layanan pengiriman cepat sampai ke rumah.", hskLevel = 5),
+                        Word("w111_14", "亲爱", "qīn'ài", "Tersayang / terkasih", "Kata Sifat", "亲爱的爸爸妈妈，谢谢你们支持我。", "Qīn'ài de bàba māma, xièxie nǐmen zhīchí wǒ.", "Ayah dan ibu tersayang, terima kasih selalu mendukung impianku.", hskLevel = 5),
+                        Word("w111_15", "亲情", "qīnqíng", "Kasih sayang keluarga", "Kata Benda", "亲情是我们人生中最温暖的港湾。", "Qīnqíng shì wǒmen rénshēng zhōng zuì wēnnuǎn de gǎngwān.", "Kasih sayang keluarga adalah pelabuhan terhangat sepanjang hidup kita.", hskLevel = 5),
+                        Word("w111_16", "热爱", "rè'ài", "Mencintai mendalam", "Kata Kerja", "她非常热爱音乐，每天坚持练钢琴。", "Tā fēicháng rè'ài yīnyuè, měitiān jiānchí liàn gāngqín.", "Ia sangat mencintai musik dan berlatih piano setiap hari.", hskLevel = 5)
+                    ),
+                    exercises = bab111Stage4Part1Exercises,
+                    exercisesPart1 = bab111Stage4Part1Exercises,
+                    exercisesPart2 = bab111Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u111_l5",
+                    title = "Ketabahan Hati, Koleksi Pos & Pendidikan Anak",
+                    subtitle = "Kosakata 失恋, 邮票, 子女, dan 字母",
+                    grammarNote = "Refleksi & literasi: 失恋 (shīliàn - patah hati), 邮票 (yóupiào - perangko), 子女 (zǐnǚ - putra-putri), 字母 (zìmǔ - huruf alfabet).",
+                    newWords = listOf(
+                        Word("w111_17", "失恋", "shīliàn", "Patah hati / putus cinta", "Kata Kerja", "朋友失恋的时候，我们要耐心安慰。", "Péngyou shīliàn de shíhou, wǒmen yào nàixīn ānwèi.", "Saat sahabat sedang patah hati, kita harus sabar menghiburnya.", hskLevel = 5),
+                        Word("w111_18", "邮票", "yóupiào", "Perangko", "Kata Benda", "爷爷喜欢收藏世界各国的纪念邮票。", "Yéye xǐhuan shōucáng shìjiè gèguó de jìniàn yóupiào.", "Kakek suka mengoleksi perangko peringatan dari berbagai negara.", hskLevel = 5),
+                        Word("w111_19", "子女", "zǐnǚ", "Putra-putri / anak", "Kata Benda", "家庭教育对子女的成长非常重要。", "Jiātíng jiàoyù duì zǐnǚ de chéngzhǎng fēicháng zhòngyào.", "Pendidikan yang baik sangat penting bagi pertumbuhan putra-putri kita.", hskLevel = 5),
+                        Word("w111_20", "字母", "zìmǔ", "Huruf alfabet", "Kata Benda", "汉语拼音是用拉丁字母拼写的。", "Hànyǔ pīnyīn shì yòng Lādīng zìmǔ pīnxiě de.", "Pinyin bahasa Mandarin ditulis menggunakan huruf alfabet Latin.", hskLevel = 5)
+                    ),
+                    exercises = bab111Stage5Part1Exercises,
+                    exercisesPart1 = bab111Stage5Part1Exercises,
+                    exercisesPart2 = bab111Stage5Part2Exercises
+                )
+            )
         )
     )
 }
