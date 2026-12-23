@@ -67,6 +67,9 @@ fun HomeScreen(
     selectedHskLevel: Int = 1,
     onHskLevelChange: (Int) -> Unit = {},
     onSelectLesson: (Lesson, String) -> Unit,
+    onSelectChapterReview: (UnitCourse, String) -> Unit = { unit, nodeId ->
+        onSelectLesson(LearningRepository.buildChapterReviewLesson(unit), nodeId)
+    },
     onSelectStory: (Story) -> Unit
 ) {
     val allUnits = LearningRepository.units
@@ -94,7 +97,9 @@ fun HomeScreen(
     )
 
     val completedCount = remember(allUnits, LearningRepository.stageProgress.size) {
-        allUnits.sumOf { unit -> unit.nodes.count { it.isCompleted } }
+        allUnits.sumOf { unit ->
+            unit.nodes.count { it.iconType != NodeIconType.REST_AREA && it.isCompleted }
+        }
     }
     val xpScore = (completedCount * 80) + 120
 
@@ -418,8 +423,10 @@ fun HomeScreen(
                 }
 
                 currentUnits.forEachIndexed { unitIdx, chapterUnit ->
-                    val activeNodeIndex = chapterUnit.nodes.indexOfFirst {
-                        !it.isCompleted && it.iconType != NodeIconType.CHEST && it.iconType != NodeIconType.REST_AREA
+                    // Rule 19: Filter out duplicate REST_AREA node; keep single CHEST ("Review & Checkpoint Bab")
+                    val visibleNodes = chapterUnit.nodes.filter { it.iconType != NodeIconType.REST_AREA }
+                    val activeNodeIndex = visibleNodes.indexOfFirst {
+                        !it.isCompleted && it.iconType != NodeIconType.CHEST
                     }.let { idx -> if (idx >= 0) idx else 0 }
 
                     // CHAPTER DIVIDER FOR SUBSEQUENT CHAPTERS (──── Bab 2 ────)
@@ -547,9 +554,14 @@ fun HomeScreen(
 
                     // CHAPTER NODES (Clean Floating 3D Coins - No Connector Road)
                     itemsIndexed(
-                        items = chapterUnit.nodes,
+                        items = visibleNodes,
                         key = { _, node -> "${chapterUnit.id}_${node.id}" }
                     ) { nodeIdx, node ->
+                        val displayNode = if (node.iconType == NodeIconType.CHEST) {
+                            node.copy(title = "Review & Checkpoint Bab ${chapterUnit.unitNumber}")
+                        } else {
+                            node
+                        }
                         val currXOffset = pathXOffsets.getOrElse(nodeIdx) { 0.dp }
                         val progressCount = LearningRepository.getStageProgress(node.id)
                         val isCurrentActiveNode = (unitIdx == 0 && nodeIdx == activeNodeIndex) ||
@@ -557,11 +569,10 @@ fun HomeScreen(
                         val isUpcomingLockedStyle = !node.isCompleted &&
                             !isCurrentActiveNode &&
                             nodeIdx > activeNodeIndex &&
-                            node.iconType != NodeIconType.CHEST &&
-                            node.iconType != NodeIconType.REST_AREA
+                            node.iconType != NodeIconType.CHEST
 
                         StageNodeRow(
-                            node = node,
+                            node = displayNode,
                             currXOffset = currXOffset,
                             isPopupActive = (activePopupNodeId == node.id),
                             isCurrentActive = isCurrentActiveNode,
@@ -584,9 +595,13 @@ fun HomeScreen(
                                         val targetLesson = chapterUnit.lessons.find { it.id == node.lessonId } ?: chapterUnit.lessons.first()
                                         onSelectLesson(targetLesson, node.id)
                                     }
-                                    NodeIconType.BOOK, NodeIconType.CHEST, NodeIconType.REST_AREA -> {
+                                    NodeIconType.CHEST -> {
+                                        onSelectChapterReview(chapterUnit, node.id)
+                                    }
+                                    NodeIconType.BOOK -> {
                                         onSelectStory(chapterUnit.story)
                                     }
+                                    NodeIconType.REST_AREA -> Unit
                                 }
                             }
                         )

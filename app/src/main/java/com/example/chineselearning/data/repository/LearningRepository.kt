@@ -4507,4 +4507,124 @@ object LearningRepository {
     val units: List<UnitCourse> by lazy {
         hsk1Units + hsk2Units + hsk3Units + hsk4Units
     }
+
+    /**
+     * Builds a comprehensive Chapter Review & Checkpoint lesson (Rule 19) that draws
+     * a balanced, diverse mix of exercises evenly across ALL stages in the given unit
+     * (instead of repeating Stage 1). Automatically supports HSK 1–6 units.
+     */
+    fun buildChapterReviewLesson(unit: UnitCourse): Lesson {
+        val stagePools: List<List<Exercise>> = unit.lessons.map { stage ->
+            val combined = (stage.exercisesPart1 + stage.exercisesPart2 + stage.exercisesPart3)
+                .ifEmpty { stage.exercises }
+                .distinctBy { it.id }
+            prioritizeDiverseExerciseTypes(combined)
+        }.filter { it.isNotEmpty() }
+
+        val stageCount = stagePools.size
+        val targetPerPart = when {
+            stageCount == 0 -> 0
+            stageCount <= 2 -> 10
+            stageCount <= 4 -> 12
+            else -> 15
+        }
+
+        val part1 = mutableListOf<Exercise>()
+        val usedIdsPart1 = mutableSetOf<String>()
+        val stageCursors = IntArray(stageCount) { 0 }
+
+        // Round-robin pass for Part 1 so every stage contributes evenly (2–3 exercises per stage)
+        var madeProgress = true
+        while (part1.size < targetPerPart && madeProgress) {
+            madeProgress = false
+            for (s in 0 until stageCount) {
+                if (part1.size >= targetPerPart) break
+                val pool = stagePools[s]
+                while (stageCursors[s] < pool.size) {
+                    val candidate = pool[stageCursors[s]++]
+                    if (usedIdsPart1.add(candidate.id)) {
+                        part1.add(candidate)
+                        madeProgress = true
+                        break
+                    }
+                }
+            }
+        }
+
+        // Round-robin pass for Part 2 using remaining distinct exercises across every stage
+        val part2 = mutableListOf<Exercise>()
+        val usedIdsPart2 = mutableSetOf<String>()
+        madeProgress = true
+        while (part2.size < targetPerPart && madeProgress) {
+            madeProgress = false
+            for (s in 0 until stageCount) {
+                if (part2.size >= targetPerPart) break
+                val pool = stagePools[s]
+                while (stageCursors[s] < pool.size) {
+                    val candidate = pool[stageCursors[s]++]
+                    if (usedIdsPart2.add(candidate.id)) {
+                        part2.add(candidate)
+                        madeProgress = true
+                        break
+                    }
+                }
+            }
+        }
+
+        // Wrap around if a short chapter had fewer remaining exercises for Part 2
+        if (part2.size < minOf(10, stagePools.sumOf { it.size })) {
+            val wrapCursors = IntArray(stageCount) { 0 }
+            var wrapProgress = true
+            while (part2.size < targetPerPart && wrapProgress) {
+                wrapProgress = false
+                for (s in 0 until stageCount) {
+                    if (part2.size >= targetPerPart) break
+                    val pool = stagePools[s]
+                    while (wrapCursors[s] < pool.size) {
+                        val candidate = pool[wrapCursors[s]++]
+                        if (usedIdsPart2.add(candidate.id)) {
+                            part2.add(candidate)
+                            wrapProgress = true
+                            break
+                        }
+                    }
+                }
+            }
+        }
+
+        val allChapterWords = unit.lessons
+            .flatMap { it.newWords }
+            .distinctBy { it.hanzi }
+
+        return Lesson(
+            id = "${unit.id}_review",
+            title = "Review & Checkpoint Bab ${unit.unitNumber}",
+            subtitle = "Evaluasi komprehensif seluruh ${unit.lessons.size} stage: ${unit.title}",
+            grammarNote = "Review komprehensif seluruh kosakata & pola kalimat dari Stage 1 sampai Stage ${unit.lessons.size} pada Bab ${unit.unitNumber}.",
+            newWords = allChapterWords,
+            exercises = part1,
+            exercisesPart1 = part1,
+            exercisesPart2 = part2.ifEmpty { part1 }
+        )
+    }
+
+    /**
+     * Interleaves exercises by ExerciseType so each stage sample covers varied interaction modes.
+     */
+    private fun prioritizeDiverseExerciseTypes(exercises: List<Exercise>): List<Exercise> {
+        if (exercises.size <= 1) return exercises
+        val buckets = exercises.groupBy { it.type }.values.map { ArrayDeque(it) }
+        val result = ArrayList<Exercise>(exercises.size)
+        var added = true
+        while (added) {
+            added = false
+            for (bucket in buckets) {
+                if (bucket.isNotEmpty()) {
+                    result.add(bucket.removeFirst())
+                    added = true
+                }
+            }
+        }
+        return result
+    }
 }
