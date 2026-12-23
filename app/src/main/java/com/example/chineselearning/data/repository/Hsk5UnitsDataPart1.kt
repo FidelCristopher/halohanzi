@@ -598,6 +598,104 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                     exercisesPart2 = bab111Stage5Part2Exercises
                 )
             )
+        ),
+
+        // ==================== BAB 112 (NEW HSK 5 — MODUL MAKRO 1) ====================
+        UnitCourse(
+            id = "unit_112",
+            unitNumber = 112,
+            title = "Etika Pergaulan, Sopan Santun & Penghormatan",
+            subtitle = "Tata krama, salam hormat, tamu kehormatan, pujian, dan kesantunan",
+            bannerTitle = "Etika & Sopan Santun",
+            emoji = "",
+            level = "Level 112 (HSK 5)",
+            story = LearningRepository.stories.first(),
+            nodes = listOf(
+                PathNode("u112_n1", "Pujian, Perlakuan & Menunggu", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u112_l1"),
+                PathNode("u112_n2", "Salam Hormat & Tamu Utama", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u112_l2"),
+                PathNode("u112_n3", "Harapan, Relasi & Privasi", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u112_l3"),
+                PathNode("u112_n4", "Nyonya, Mundur & Menyambut", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u112_l4"),
+                PathNode("u112_n5", "Tuan Rumah, Mutu & Hormat", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u112_l5"),
+                PathNode("u112_n6", "Kuis Cerita Bab 112", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u112_l1"),
+                PathNode("u112_n7", "Review & Checkpoint Bab 112", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u112_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u112_l1",
+                    title = "Pujian, Pengulangan, Perlakuan & Kesabaran",
+                    subtitle = "Kosakata 称赞, 重复, 待遇, dan 等待",
+                    grammarNote = "Apresiasi & interaksi profesional: 称赞 (chēngzàn - memuji), 重复 (chóngfù - mengulang), 待遇 (dàiyù - perlakuan/gaji), 等待 (děngdài - menunggu).",
+                    newWords = listOf(
+                        Word("w112_1", "称赞", "chēngzàn", "Memuji", "Kata Kerja", "客人们都称赞她热情周到的服务。", "Kèrénmen dōu chēngzàn tā rèqíng zhōudào de fúwù.", "Semua tamu memuji keramahannya dalam menjamu pengunjung.", hskLevel = 5),
+                        Word("w112_2", "重复", "chóngfù", "Mengulang", "Kata Kerja", "不好意思没听清，请您重复一遍。", "Bùhǎoyìsi méi tīngqīng, qǐng nín chóngfù yí biàn.", "Maaf saya kurang jelas mendengar, tolong ulangi sekali lagi.", hskLevel = 5),
+                        Word("w112_3", "待遇", "dàiyù", "Perlakuan / gaji", "Kata Benda", "这家公司提供的工资待遇非常优厚。", "Zhèjiā gōngsī tígōng de gōngzī dàiyù fēicháng yōuhòu.", "Perusahaan ini menawarkan gaji dan fasilitas yang sangat baik.", hskLevel = 5),
+                        Word("w112_4", "等待", "děngdài", "Menunggu", "Kata Kerja", "乘客们在站台上耐心等待列车。", "Chéngkèmen zài zhàntái shang nàixīn děngdài lièchē.", "Para penumpang sedang menunggu kereta dengan tertib di peron.", hskLevel = 5)
+                    ),
+                    exercises = bab112Stage1Part1Exercises,
+                    exercisesPart1 = bab112Stage1Part1Exercises,
+                    exercisesPart2 = bab112Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u112_l2",
+                    title = "Ungkapan Kehormatan & Menjamu Tamu",
+                    subtitle = "Kosakata 光临, 贵姓, 嘉宾, dan 接待",
+                    grammarNote = "Etiket penyambutan resmi: 光临 (guānglín - berkenan hadir), 贵姓 (guìxìng - marga Anda [hormat]), 嘉宾 (jiābīn - tamu kehormatan), 接待 (jiēdài - menjamu tamu).",
+                    newWords = listOf(
+                        Word("w112_5", "光临", "guānglín", "Berkenan hadir / selamat datang", "Kata Kerja", "欢迎光临本餐厅，请往这边请。", "Huānyíng guānglín běn cāntīng, qǐng wǎng zhèbiān qǐng.", "Selamat datang di restoran kami, silakan duduk di sebelah sini.", hskLevel = 5),
+                        Word("w112_6", "贵姓", "guìxìng", "Marga Anda (hormat)", "Kata Benda", "请问这位先生，您贵姓呀？", "Qǐngwèn zhèwèi xiānsheng, nín guìxìng ya?", "Permisi Bapak, bolehkah saya tahu marga Anda?", hskLevel = 5),
+                        Word("w112_7", "嘉宾", "jiābīn", "Tamu kehormatan", "Kata Benda", "今晚节目邀请了许多著名嘉宾出席。", "Jīnwǎn jiémù yāoqǐng le xǔduō zhùmíng jiābīn chūxí.", "Acara malam ini mengundang banyak tamu kehormatan terkenal.", hskLevel = 5),
+                        Word("w112_8", "接待", "jiēdài", "Menjamu / menerima tamu", "Kata Kerja", "主人一家非常热情地接待了我们。", "Zhǔrén yìjiā fēicháng rèqíng de jiēdài le wǒmen.", "Keluarga tuan rumah menyambut dan menjamu kami dengan sangat hangat.", hskLevel = 5)
+                    ),
+                    exercises = bab112Stage2Part1Exercises,
+                    exercisesPart1 = bab112Stage2Part1Exercises,
+                    exercisesPart2 = bab112Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u112_l3",
+                    title = "Penantian, Relasi Antarpribadi & Privasi",
+                    subtitle = "Kosakata 期待, 人际, 诗人, dan 私人",
+                    grammarNote = "Hubungan sosial & batas privasi: 期待 (qīdài - menantikan), 人际 (rénjì - antarpribadi), 诗人 (shīrén - penyair), 私人 (sīrén - pribadi/privat).",
+                    newWords = listOf(
+                        Word("w112_9", "期待", "qīdài", "Menantikan / berharap", "Kata Kerja", "我们都非常期待明年春天再次相聚。", "Wǒmen dōu fēicháng qīdài míngnián chūntiān zàicì xiāngjù.", "Kami semua sangat menantikan pertemuan kembali pada musim semi.", hskLevel = 5),
+                        Word("w112_10", "人际", "rénjì", "Antarpribadi", "Kata Sifat", "和谐的人际关系让工作更加顺利。", "Héxié de rénjì guānxi ràng gōngzuò gèngjiā shùnlì.", "Hubungan antarpribadi yang harmonis membuat pekerjaan lebih lancar.", hskLevel = 5),
+                        Word("w112_11", "诗人", "shīrén", "Penyair", "Kata Benda", "李白是中国唐代著名的伟大诗人。", "Lǐ Bái shì Zhōngguó Tángdài zhùmíng de wěidà shīrén.", "Li Bai adalah penyair termasyhur dari Dinasti Tang di Tiongkok.", hskLevel = 5),
+                        Word("w112_12", "私人", "sīrén", "Pribadi / privat", "Kata Benda", "交往中我们必须尊重别人的私人空间。", "Jiāowǎng zhōng wǒmen bìxū zūnzhòng biérén de sīrén kōngjiān.", "Dalam pergaulan kita wajib menghormati ruang pribadi orang lain.", hskLevel = 5)
+                    ),
+                    exercises = bab112Stage3Part1Exercises,
+                    exercisesPart1 = bab112Stage3Part1Exercises,
+                    exercisesPart2 = bab112Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u112_l4",
+                    title = "Sapaan Hormat & Penyambutan Hangat",
+                    subtitle = "Kosakata 太太, 退, 迎, dan 迎接",
+                    grammarNote = "Tata krama & penyambutan: 太太 (tàitai - nyonya/istri [hormat]), 退 (tuì - mundur/mengembalikan), 迎 (yíng - menyambut), 迎接 (yíngjiē - menyongsong).",
+                    newWords = listOf(
+                        Word("w112_13", "太太", "tàitai", "Nyonya / istri (hormat)", "Kata Benda", "王先生和王太太邀请我们去做客。", "Wáng xiānsheng hé Wáng tàitai yāoqǐng wǒmen qù zuòkè.", "Bapak dan Nyonya Wang mengundang kami makan malam di rumah mereka.", hskLevel = 5),
+                        Word("w112_14", "退", "tuì", "Mundur / mengembalikan", "Kata Kerja", "因为行程改变，我只好把车票退了。", "Yīnwèi xíngchéng gǎibiàn, wǒ zhǐhǎo bǎ chēpiào tuì le.", "Karena jadwal berubah, saya harus mengembalikan tiket kereta itu.", hskLevel = 5),
+                        Word("w112_15", "迎", "yíng", "Menyambut / menghadap", "Kata Kerja", "迎着清晨的阳光，我们快乐地奔跑。", "Yíng zhe qīngchén de yángguāng, wǒmen kuàilè de bēnpǎo.", "Sambil menghadap sinar matahari pagi, kami mulai berlari dengan semangat.", hskLevel = 5),
+                        Word("w112_16", "迎接", "yíngjiē", "Menyambut / menyongsong", "Kata Kerja", "大家挂起红灯笼，迎接新年到来。", "Dàjiā guà qǐ hóng dēnglong, yíngjiē xīnnián dàolái.", "Semua warga menyalakan lampion untuk menyambut datangnya Tahun Baru.", hskLevel = 5)
+                    ),
+                    exercises = bab112Stage4Part1Exercises,
+                    exercisesPart1 = bab112Stage4Part1Exercises,
+                    exercisesPart2 = bab112Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u112_l5",
+                    title = "Makna Besar, Tuan Rumah & Penghormatan",
+                    subtitle = "Kosakata 重大, 主人, 注重, dan 尊敬",
+                    grammarNote = "Nilai penghormatan & kualitas: 重大 (zhòngdà - besar/penting), 主人 (zhǔrén - tuan rumah), 注重 (zhùzhòng - mementingkan), 尊敬 (zūnjìng - menghormati).",
+                    newWords = listOf(
+                        Word("w112_17", "重大", "zhòngdà", "Besar / sangat penting", "Kata Sifat", "这项科学发现具有重大的意义。", "Zhèxiàng kēxué fāxiàn jùyǒu zhòngdà de yìyì.", "Penemuan ilmiah ini memiliki makna yang sangat besar bagi masyarakat.", hskLevel = 5),
+                        Word("w112_18", "主人", "zhǔrén", "Tuan rumah / pemilik", "Kata Benda", "热情的主人为客人们泡了热茶。", "Rèqíng de zhǔrén wèi kèrénmen pào le rèchá.", "Tuan rumah menyeduh teh hijau hangat untuk seluruh tamu.", hskLevel = 5),
+                        Word("w112_19", "注重", "zhùzhòng", "Mementingkan / memperhatikan", "Kata Kerja", "现代人越来越注重饮食营养与健康。", "Xiàndàirén yuèláiyuè zhùzhòng yǐnshí yíngyǎng yǔ jiànkāng.", "Masyarakat modern semakin memperhatikan kesehatan dan keseimbangan gizi.", hskLevel = 5),
+                        Word("w112_20", "尊敬", "zūnjìng", "Menghormati", "Kata Kerja", "尊敬师长、孝敬父母是优良传统。", "Zūnjìng shīzhǎng, xiàojìng fùmǔ shì yōuliáng chuántǒng.", "Menghormati guru dan orang tua adalah tradisi luhur yang indah.", hskLevel = 5)
+                    ),
+                    exercises = bab112Stage5Part1Exercises,
+                    exercisesPart1 = bab112Stage5Part1Exercises,
+                    exercisesPart2 = bab112Stage5Part2Exercises
+                )
+            )
         )
     )
 }
