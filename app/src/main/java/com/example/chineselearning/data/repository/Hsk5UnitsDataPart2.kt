@@ -400,6 +400,103 @@ val hsk5UnitsPart2: List<UnitCourse> by lazy {
                     exercisesPart2 = bab149Stage5Part2Exercises
                 )
             )
+        ),
+        // BAB 150: Kreativitas, Imajinasi, Ide & Pemecahan Masalah (创意思维、灵感构想与解决问题)
+        UnitCourse(
+            id = "unit_150",
+            unitNumber = 150,
+            title = "Kreativitas, Imajinasi, Ide & Pemecahan Masalah",
+            subtitle = "Gagasan segar, inspirasi, inovasi, rancangan, imajinasi, dan solusi kreatif tingkat HSK 5",
+            bannerTitle = "Kreativitas & Solusi",
+            emoji = "💡",
+            level = "Level 150 (HSK 5)",
+            story = stories.getOrElse(149) { stories.first() },
+            nodes = listOf(
+                PathNode("u150_n1", "Kreasi & Publikasi", Color(0xFF0F766E), NodeIconType.CAP, isCompleted = false, lessonId = "u150_l1"),
+                PathNode("u150_n2", "Penemuan, Skema & Tekad", Color(0xFF0F766E), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u150_l2"),
+                PathNode("u150_n3", "Desain & Pola Pikir", Color(0xFF0F766E), NodeIconType.CAP, isCompleted = false, lessonId = "u150_l3"),
+                PathNode("u150_n4", "Gagasan, Bertanya & Survei", Color(0xFF0F766E), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u150_l4"),
+                PathNode("u150_n5", "Imajinasi & Wawasan Luas", Color(0xFF0F766E), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u150_l5"),
+                PathNode("u150_n6", "Kuis Cerita Bab 150", Color(0xFF0F766E), NodeIconType.BOOK, isCompleted = false, lessonId = "u150_l1"),
+                PathNode("u150_n7", "Review & Checkpoint Bab 150", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u150_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u150_l1",
+                    title = "Penciptaan, Karya & Publikasi Inovasi",
+                    subtitle = "Kosakata 创造, 创作, 发表, dan 发布",
+                    grammarNote = "Ekspresi kreasi & rilis karya: 创造 (chuàngzào - menciptakan), 创作 (chuàngzuò - berkarya), 发表 (fābiǎo - menerbitkan/mengemukakan), 发布 (fābù - merilis/mengumumkan).",
+                    newWords = listOf(
+                        Word("w150_1", "创造", "chuàngzào", "Menciptakan", "Kerja", "年轻团队创造了全新的学习方式。", "Niánqīng tuánduì chuàngzào le quánxīn de xuéxí fāngshì.", "Tim muda menciptakan cara belajar yang benar-benar baru."),
+                        Word("w150_2", "创作", "chuàngzuò", "Berkarya / mencipta karya", "Kerja / Benda", "那位作家正在创作一部科幻小说。", "Nà wèi zuòjiā zhèngzài chuàngzuò yí bù kēhuàn xiǎoshuō.", "Penulis itu sedang berkarya menulis novel fiksi ilmiah."),
+                        Word("w150_3", "发表", "fābiǎo", "Menerbitkan / mengemukakan", "Kerja", "讨论会上每位成员都可以发表看法。", "Tǎolùn huì shàng měi wèi chéngyuán dōu kěyǐ fābiǎo kànfǎ.", "Di rapat diskusi, tiap anggota boleh mengemukakan pendapat."),
+                        Word("w150_4", "发布", "fābù", "Merilis / mengumumkan", "Kerja", "科技公司今天正式发布了最新版本。", "Kējì gōngsī jīntiān zhèngshì fābù le zuìxīn bǎnběn.", "Perusahaan teknologi hari ini resmi merilis versi terbaru.")
+                    ),
+                    exercises = bab150Stage1Part1Exercises,
+                    exercisesPart1 = bab150Stage1Part1Exercises,
+                    exercisesPart2 = bab150Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u150_l2",
+                    title = "Penemuan, Skema Solusi, Kunjungan & Tekad",
+                    subtitle = "Kosakata 发明, 方案, 访问, dan 决心",
+                    grammarNote = "Inovasi & keteguhan eksekusi: 发明 (fāmíng - penemuan), 方案 (fāng'àn - rencana/skema), 访问 (fǎngwèn - mengunjungi/wawancara), 决心 (juéxīn - tekad).",
+                    newWords = listOf(
+                        Word("w150_5", "发明", "fāmíng", "Menemukan / penemuan", "Kerja / Benda", "造纸术的发明改变了人类历史。", "Zàozhǐ shù de fāmíng gǎibiàn le rénlèi lìshǐ.", "Penemuan teknik pembuatan kertas mengubah sejarah manusia."),
+                        Word("w150_6", "方案", "fāng'àn", "Rencana / skema", "Benda", "团队制定了一套实用的解决方案。", "Tuánduì zhìdìng le yí tào shíyòng de jiějué fāng'àn.", "Tim menyusun satu set rencana solusi yang praktis."),
+                        Word("w150_7", "访问", "fǎngwèn", "Mengunjungi / wawancara", "Kerja", "请访问官方平台获取最新的学习资料。", "Qǐng fǎngwèn guānfāng píngtái huòqǔ zuìxīn de xuéxí zīliào.", "Silakan kunjungi platform resmi untuk materi belajar terbaru."),
+                        Word("w150_8", "决心", "juéxīn", "Tekad / bertekad", "Benda / Kerja", "只要有坚定决心，困难总能克服。", "Zhǐyào yǒu jiāndìng juéxīn, kùnnan zǒng néng kèfú.", "Asal punya tekad kuat, kesulitan pasti bisa diatasi.")
+                    ),
+                    exercises = bab150Stage2Part1Exercises,
+                    exercisesPart1 = bab150Stage2Part1Exercises,
+                    exercisesPart2 = bab150Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u150_l3",
+                    title = "Ketekunan, Desain & Pola Pikir Kreatif",
+                    subtitle = "Kosakata 轻易, 设计, 思考, dan 思维",
+                    grammarNote = "Proses desain & pemikiran mendalam: 轻易 (qīngyì - dengan mudah), 设计 (shèjì - merancang/desain), 思考 (sīkǎo - berpikir mendalam), 思维 (sīwéi - pola pikir).",
+                    newWords = listOf(
+                        Word("w150_9", "轻易", "qīngyì", "Dengan mudah", "Sifat / Keterangan", "面对实验失败，我们绝不轻易放弃。", "Miànduì shíyàn shībài, wǒmen juébù qīngyì fàngqì.", "Menghadapi kegagalan eksperimen, kita tak mudah menyerah."),
+                        Word("w150_10", "设计", "shèjì", "Merancang / desain", "Kerja / Benda", "这款软件的界面设计非常清新。", "Zhè kuǎn ruǎnjiàn de jièmiàn shèjì fēicháng qīngxīn.", "Desain antarmuka aplikasi ini sangat segar."),
+                        Word("w150_11", "思考", "sīkǎo", "Berpikir mendalam", "Kerja", "遇到难题时，换个角度仔细思考。", "Yùdào nántí shí, huàn ge jiǎodù zǐxì sīkǎo.", "Saat menemui soal sulit, ubah sudut pandang dan pikirkan saksama."),
+                        Word("w150_12", "思维", "sīwéi", "Pola pikir / pemikiran", "Benda / Kerja", "创新思维帮助我们找到全新解决办法。", "Chuàngxīn sīwéi bāngzhù wǒmen zhǎodào quánxīn jiějué bànfǎ.", "Pola pikir inovatif membantu kita menemukan solusi baru.")
+                    ),
+                    exercises = bab150Stage3Part1Exercises,
+                    exercisesPart1 = bab150Stage3Part1Exercises,
+                    exercisesPart2 = bab150Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u150_l4",
+                    title = "Gagasan, Kebebasan, Bertanya & Kuesioner",
+                    subtitle = "Kosakata 思想, 随意, 提问, dan 问卷",
+                    grammarNote = "Eksplorasi ide & riset pengguna: 思想 (sīxiǎng - pikiran/gagasan), 随意 (suíyì - sesuka hati/santai), 提问 (tíwèn - mengajukan pertanyaan), 问卷 (wènjuàn - kuesioner).",
+                    newWords = listOf(
+                        Word("w150_13", "思想", "sīxiǎng", "Pikiran / gagasan", "Benda", "团队成员交流思想产生了许多灵感。", "Tuánduì chéngyuán jiāoliú sīxiǎng chǎnshēng le xǔduō línggǎn.", "Pertukaran gagasan antar anggota tim melahirkan banyak inspirasi."),
+                        Word("w150_14", "随意", "suíyì", "Sesuka hati / santai", "Sifat", "讨论氛围轻松，请大家随意发言。", "Tǎolùn fēnwéi qīngsōng, qǐng dàjiā suíyì fāyán.", "Suasana diskusi santai, silakan berbicara dengan leluasa."),
+                        Word("w150_15", "提问", "tíwèn", "Mengajukan pertanyaan", "Kerja", "老师鼓励学生在课堂上积极提问。", "Lǎoshī gǔlì xuésheng zài kètáng shàng jījí tíwèn.", "Guru mendorong siswa aktif bertanya di dalam kelas."),
+                        Word("w150_16", "问卷", "wènjuàn", "Kuesioner / angket", "Benda", "请花三分钟填写这份调查问卷。", "Qǐng huā sān fēnzhōng tiánxiě zhè fèn diàochá wènjuàn.", "Mohon luangkan tiga menit mengisi kuesioner survei ini.")
+                    ),
+                    exercises = bab150Stage4Part1Exercises,
+                    exercisesPart1 = bab150Stage4Part1Exercises,
+                    exercisesPart2 = bab150Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u150_l5",
+                    title = "Kerinduan, Imajinasi, Bertanya & Perspektif",
+                    subtitle = "Kosakata 想念, 想象, 询问, dan 窄",
+                    grammarNote = "Daya imajinasi & keterbukaan wawasan: 想念 (xiǎngniàn - merindukan), 想象 (xiǎngxiàng - membayangkan), 询问 (xúnwèn - menanyakan), 窄 (zhǎi - sempit).",
+                    newWords = listOf(
+                        Word("w150_17", "想念", "xiǎngniàn", "Merindukan", "Kerja", "在国外留学时，他非常想念家人。", "Zài guówài liúxué shí, tā fēicháng xiǎngniàn jiārén.", "Saat kuliah di luar negeri, dia sangat merindukan keluarga."),
+                        Word("w150_18", "想象", "xiǎngxiàng", "Membayangkan", "Kerja", "孩子们的想象力非常丰富有趣。", "Háizimen de xiǎngxiànglì fēicháng fēngfù yǒuqù.", "Daya imajinasi anak-anak sangat kaya dan menarik."),
+                        Word("w150_19", "询问", "xúnwèn", "Menanyakan", "Kerja", "有疑问请直接向工作人员询问。", "Yǒu yíwèn qǐng zhíjiē xiàng gōngzuòrényuán xúnwèn.", "Jika ada pertanyaan, silakan langsung tanya petugas."),
+                        Word("w150_20", "窄", "zhǎi", "Sempit", "Sifat", "别让眼界变窄限制了创造力。", "Bié ràng yǎnjiè biàn zhǎi xiànzhì le chuàngzàolì.", "Jangan biarkan wawasan sempit membatasi kreativitas.")
+                    ),
+                    exercises = bab150Stage5Part1Exercises,
+                    exercisesPart1 = bab150Stage5Part1Exercises,
+                    exercisesPart2 = bab150Stage5Part2Exercises
+                )
+            )
         )
     )
 }
