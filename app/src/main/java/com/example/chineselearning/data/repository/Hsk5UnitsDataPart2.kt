@@ -206,6 +206,103 @@ val hsk5UnitsPart2: List<UnitCourse> by lazy {
                     exercisesPart2 = bab147Stage5Part2Exercises
                 )
             )
+        ),
+        // BAB 148: Linguistik, Kosakata, Terjemahan & Retorika (语言文字、翻译沟通与修辞)
+        UnitCourse(
+            id = "unit_148",
+            unitNumber = 148,
+            title = "Linguistik, Kosakata, Terjemahan & Retorika",
+            subtitle = "Tata bahasa, aksara, pelafalan, kosakata, terjemahan, kaligrafi, dan kata bantu bilangan HSK 5",
+            bannerTitle = "Linguistik & Retorika",
+            emoji = "🗣️",
+            level = "Level 148 (HSK 5)",
+            story = stories.getOrElse(147) { stories.first() },
+            nodes = listOf(
+                PathNode("u148_n1", "Kosakata & Pelafalan", Color(0xFF0F766E), NodeIconType.CAP, isCompleted = false, lessonId = "u148_l1"),
+                PathNode("u148_n2", "Terjemahan, Lirik & Audio", Color(0xFF0F766E), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u148_l2"),
+                PathNode("u148_n3", "Kaligrafi & Kekhasan Bahasa", Color(0xFF0F766E), NodeIconType.CAP, isCompleted = false, lessonId = "u148_l3"),
+                PathNode("u148_n4", "Makna & Cara Pemakaian", Color(0xFF0F766E), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u148_l4"),
+                PathNode("u148_n5", "Sastra, Fonetik & Nuansa", Color(0xFF0F766E), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u148_l5"),
+                PathNode("u148_n6", "Kuis Cerita Bab 148", Color(0xFF0F766E), NodeIconType.BOOK, isCompleted = false, lessonId = "u148_l1"),
+                PathNode("u148_n7", "Review & Checkpoint Bab 148", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u148_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u148_l1",
+                    title = "Kosakata, Pelafalan & Satuan Berat",
+                    subtitle = "Kosakata 词汇, 读音, 吨, dan 发音",
+                    grammarNote = "Fondasi fonologi & leksikon: 词汇 (cíhuì - kosakata), 读音 (dúyīn - pelafalan bacaan), 吨 (dūn - ton), 发音 (fāyīn - pengucapan).",
+                    newWords = listOf(
+                        Word("w148_1", "词汇", "cíhuì", "Kosakata", "Benda", "掌握丰富词汇让汉语表达更流畅。", "Zhǎngwò fēngfù cíhuì ràng Hànyǔ biǎodá gèng liúchàng.", "Menguasai kosakata kaya membuat ekspresi Mandarin lebih lancar."),
+                        Word("w148_2", "读音", "dúyīn", "Pelafalan bacaan", "Benda", "有些汉字在不同语境中读音不同。", "Yǒuxiē Hànzì zài bùtóng yǔjìng zhōng dúyīn bùtóng.", "Beberapa aksara Mandarin memiliki pelafalan berbeda di konteks berbeda."),
+                        Word("w148_3", "吨", "dūn", "Ton", "Satuan", "这艘货轮一次可以运载五千吨货物。", "Zhè sōu huòlún yí cì kěyǐ yùnzài wǔ qiān dūn huòwù.", "Kapal kargo ini sekali jalan dapat mengangkut 5.000 ton barang."),
+                        Word("w148_4", "发音", "fāyīn", "Pengucapan / melafalkan", "Kerja / Benda", "她的汉语发音非常标准动听。", "Tā de Hànyǔ fāyīn fēicháng biāozhǔn dòngtīng.", "Pengucapan bahasa Mandarinnya sangat standar dan merdu.")
+                    ),
+                    exercises = bab148Stage1Part1Exercises,
+                    exercisesPart1 = bab148Stage1Part1Exercises,
+                    exercisesPart2 = bab148Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u148_l2",
+                    title = "Terjemahan, Lirik, Edisi & Rekaman Audio",
+                    subtitle = "Kosakata 翻, 歌词, 届, dan 录音",
+                    grammarNote = "Media bahasa & audio: 翻 (fān - membalik/menerjemahkan), 歌词 (gēcí - lirik lagu), 届 (jiè - satuan angkatan/edisi), 录音 (lùyīn - merekam/rekaman).",
+                    newWords = listOf(
+                        Word("w148_5", "翻", "fān", "Membalik / menerjemahkan", "Kerja", "她把这首诗歌翻成了流畅的印尼语。", "Tā bǎ zhè shǒu shīgē fān chéng le liúchàng de Yìnníyǔ.", "Dia menerjemahkan puisi ini ke bahasa Indonesia yang mengalir."),
+                        Word("w148_6", "歌词", "gēcí", "Lirik lagu", "Benda", "这首中文歌的歌词非常优美。", "Zhè shǒu Zhōngwén gē de gēcí fēicháng yōuměi.", "Lirik lagu Mandarin ini sangat indah."),
+                        Word("w148_7", "届", "jiè", "Satuan angkatan / edisi", "Satuan", "第十届汉语演讲比赛吸引了许多选手。", "Dìshí jiè Hànyǔ yǎnjiǎng bǐsài xīyǐn le xǔduō xuǎnshǒu.", "Lomba pidato Mandarin edisi ke-10 menarik banyak peserta."),
+                        Word("w148_8", "录音", "lùyīn", "Merekam / rekaman audio", "Kerja / Benda", "我用手机录音来检查自己的声调。", "Wǒ yòng shǒujī lùyīn lái jiǎnchá zìjǐ de shēngdiào.", "Saya merekam dengan ponsel untuk memeriksa nada saya.")
+                    ),
+                    exercises = bab148Stage2Part1Exercises,
+                    exercisesPart1 = bab148Stage2Part1Exercises,
+                    exercisesPart2 = bab148Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u148_l3",
+                    title = "Kata Bantu Bilangan, Kaligrafi & Kekhasan",
+                    subtitle = "Kosakata 匹, 书法, 束, dan 特有",
+                    grammarNote = "Seni aksara & kata bantu bilangan presisi: 匹 (pǐ - kuda/kain), 书法 (shūfǎ - kaligrafi), 束 (shù - ikat bunga/berkas cahaya), 特有 (tèyǒu - khas/unik milik).",
+                    newWords = listOf(
+                        Word("w148_9", "匹", "pǐ", "Satuan kuda / kain", "Satuan", "草原上有一匹白马在奔跑。", "Cǎoyuán shàng yǒu yì pǐ báimǎ zài bēnpǎo.", "Di padang rumput ada seekor kuda putih berlari."),
+                        Word("w148_10", "书法", "shūfǎ", "Kaligrafi", "Benda", "爷爷每天早上在书房练习中国书法。", "Yéye měitiān zǎoshang zài shūfáng liànxí Zhōngguó shūfǎ.", "Kakek tiap pagi berlatih kaligrafi Tiongkok di ruang belajar."),
+                        Word("w148_11", "束", "shù", "Satuan ikat / berkas", "Satuan", "教师节那天，学生送给老师一束鲜花。", "Jiàoshījié nà tiān, xuésheng sòng gěi lǎoshī yí shù xiānhuā.", "Di Hari Guru, siswa memberi guru seikat bunga segar."),
+                        Word("w148_12", "特有", "tèyǒu", "Khas / unik milik", "Sifat", "成语是汉语特有的语言魅力。", "Chéngyǔ shì Hànyǔ tèyǒu de yǔyán mèilì.", "Peribahasa adalah daya tarik khas bahasa Mandarin.")
+                    ),
+                    exercises = bab148Stage3Part1Exercises,
+                    exercisesPart1 = bab148Stage3Part1Exercises,
+                    exercisesPart2 = bab148Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u148_l4",
+                    title = "Skala, Konstruksi, Makna & Pemakaian Kata",
+                    subtitle = "Kosakata 小型, 修建, 意义, dan 用法",
+                    grammarNote = "Presisi semantik & gramatika: 小型 (xiǎoxíng - skala kecil), 修建 (xiūjiàn - membangun), 意义 (yìyì - makna/arti penting), 用法 (yòngfǎ - cara pemakaian).",
+                    newWords = listOf(
+                        Word("w148_13", "小型", "xiǎoxíng", "Skala kecil / kompak", "Sifat", "我们每周五举办小型翻译研讨会。", "Wǒmen měi zhōuwǔ jǔbàn xiǎoxíng fānyì yántǎo huì.", "Kami tiap Jumat mengadakan lokakarya terjemahan skala kecil."),
+                        Word("w148_14", "修建", "xiūjiàn", "Membangun", "Kerja", "学校新修建了一座外语图书馆。", "Xuéxiào xīn xiūjiàn le yí zuò wàiyǔ túshūguǎn.", "Universitas baru membangun sebuah perpustakaan bahasa asing."),
+                        Word("w148_15", "意义", "yìyì", "Makna / arti penting", "Benda", "理解成语的深层意义需要了解历史。", "Lǐjiě chéngyǔ de shēncéng yìyì xūyào liǎojiě lìshǐ.", "Memahami makna mendalam peribahasa perlu mengenal sejarah."),
+                        Word("w148_16", "用法", "yòngfǎ", "Cara pemakaian", "Benda", "这两个近义词的具体用法有区别。", "Zhè liǎng ge jìnyìcí de jùtǐ yòngfǎ yǒu qūbié.", "Cara pemakaian spesifik kedua sinonim ini berbeda.")
+                    ),
+                    exercises = bab148Stage4Part1Exercises,
+                    exercisesPart1 = bab148Stage4Part1Exercises,
+                    exercisesPart2 = bab148Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u148_l5",
+                    title = "Bahasa-Sastra, Fonetik & Ekspresi Spontan",
+                    subtitle = "Kosakata 语文, 语音, 糟, dan 阵",
+                    grammarNote = "Sintesis linguistik HSK 5: 语文 (yǔwén - bahasa & sastra), 语音 (yǔyīn - fonetik/suara), 糟 (zāo - buruk/gawat), 阵 (zhèn - satuan embusan/tepuk tangan/hujan singkat).",
+                    newWords = listOf(
+                        Word("w148_17", "语文", "yǔwén", "Bahasa dan sastra", "Benda", "语文课帮助学生培养良好语感。", "Yǔwén kè bāngzhù xuésheng péiyǎng liánghǎo yǔgǎn.", "Pelajaran bahasa dan sastra membantu menumbuhkan rasa bahasa."),
+                        Word("w148_18", "语音", "yǔyīn", "Fonetik / suara ujaran", "Benda", "打好语音基础对以后的口语交流至关重要。", "Dǎhǎo yǔyīn jīchǔ duì yǐhòu de kǒuyǔ jiāoliú zhìguānzhòngyào.", "Dasar fonetik yang kuat krusial bagi komunikasi lisan."),
+                        Word("w148_19", "糟", "zāo", "Buruk / kacau", "Sifat", "糟了，我忘了保存翻译稿！", "Zāo le, wǒ wàng le bǎocún fānyì gǎo!", "Gawat, saya lupa menyimpan draf terjemahan!"),
+                        Word("w148_20", "阵", "zhèn", "Satuan embusan / periode", "Satuan", "演讲结束后，全场响起一阵掌声。", "Yǎnjiǎng jiéshù hòu, quánchǎng xiǎngqǐ yí zhèn zhǎngshēng.", "Usai pidato, seluruh aula bergemuruh tepuk tangan.")
+                    ),
+                    exercises = bab148Stage5Part1Exercises,
+                    exercisesPart1 = bab148Stage5Part1Exercises,
+                    exercisesPart2 = bab148Stage5Part2Exercises
+                )
+            )
         )
     )
 }
