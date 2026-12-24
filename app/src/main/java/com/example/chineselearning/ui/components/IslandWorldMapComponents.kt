@@ -187,6 +187,23 @@ private data class IslandBody(
         val safeFrac = radiusFrac.coerceIn(0f, 0.68f)
         return boundaryPoint(rad, scaleX = safeFrac, scaleY = safeFrac)
     }
+
+    /**
+     * Checks whether [pt] lies on top of this island's land plateau (accounting for rotation & coastline shape).
+     */
+    fun containsPoint(pt: Offset, marginScale: Float = 1.04f): Boolean {
+        val dx = pt.x - cx
+        val dy = pt.y - cy
+        val cosR = cos(-rotationRad)
+        val sinR = sin(-rotationRad)
+        val lx = dx * cosR - dy * sinR
+        val ly = dx * sinR + dy * cosR
+        val angle = kotlin.math.atan2((ly / ry).toDouble(), (lx / rx).toDouble()).toFloat()
+        val m = radiusMultiplier(angle) * marginScale
+        val nx = lx / (rx * m)
+        val ny = ly / (ry * m)
+        return (nx * nx + ny * ny) <= 1f
+    }
 }
 
 /**
@@ -1133,15 +1150,27 @@ fun ArchipelagoChapterCanvas(
                 style = Stroke(width = 2.6.dp.toPx(), cap = StrokeCap.Round, pathEffect = PathEffect.dashPathEffect(floatArrayOf(9.dp.toPx(), 10.dp.toPx()), 0f))
             )
 
-            // 5. Arched wooden plank bridges & stepping stones positioned dynamically for each layout style!
-            if (hasPreviousChapter) {
-                drawWoodenPlankBridge(theme, Offset(w * 0.50f, 0f), nodePoints.first())
+            // 5. Bridges & stepping stones ONLY when the midpoint genuinely crosses OPEN WATER (never on grass or colliding with "Mulai!"!)
+            val allChapterIslands = buildList {
+                add(upperIsland)
+                add(sideIslet)
+                addAll(extraIslands)
+                midIsland?.let { add(it) }
+                lowerIsland?.let { add(it) }
+            }
+            fun isCrossingOpenWater(a: Offset, b: Offset): Boolean {
+                val mid = Offset((a.x + b.x) / 2f, (a.y + b.y) / 2f)
+                return allChapterIslands.none { it.containsPoint(mid, marginScale = 1.02f) }
             }
             steppingPairs.forEach { (a, b) ->
-                if (b < nodePoints.size) drawSteppingStones(nodePoints[a], nodePoints[b])
+                if (b < nodePoints.size && isCrossingOpenWater(nodePoints[a], nodePoints[b])) {
+                    drawSteppingStones(nodePoints[a], nodePoints[b])
+                }
             }
             bridgePairs.forEach { (a, b) ->
-                if (b < nodePoints.size) drawWoodenPlankBridge(theme, nodePoints[a], nodePoints[b])
+                if (b < nodePoints.size && isCrossingOpenWater(nodePoints[a], nodePoints[b])) {
+                    drawWoodenPlankBridge(theme, nodePoints[a], nodePoints[b])
+                }
             }
 
             // 6. Rich, Multi-Layered 2.5D Chapter-Themed Landmarks anchored STRICTLY inside islands!
@@ -1486,8 +1515,8 @@ private fun DrawScope.drawWoodenPlankBridge(theme: IslandWorldTheme, from: Offse
     val px = -uy
     val py = ux
 
-    val halfBridgeLen = (len * 0.28f).coerceIn(19.dp.toPx(), 34.dp.toPx())
-    val halfWidth = 15.5.dp.toPx()
+    val halfBridgeLen = (len * 0.21f).coerceIn(14.dp.toPx(), 23.dp.toPx())
+    val halfWidth = 14.5.dp.toPx()
 
     val start = Offset(midX - ux * halfBridgeLen, midY - uy * halfBridgeLen)
     val end = Offset(midX + ux * halfBridgeLen, midY + uy * halfBridgeLen)
