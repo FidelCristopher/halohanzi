@@ -110,6 +110,18 @@ data class IslandWorldTheme(
 )
 
 /**
+ * Distinct coastline contour profiles so every island has an organic, non-monotonous silhouette.
+ */
+private enum class IslandCoastShape {
+    CLASSIC_ROUND,
+    CRESCENT_COVE,
+    STAR_PENINSULA,
+    DIAGONAL_RIDGE,
+    FJORD_BAY,
+    TWIN_LOBED
+}
+
+/**
  * Geometric definition of a single sculpted archipelago island so every land prop
  * is mathematically guaranteed to sit INSIDE the island terrain (never floating on water!).
  */
@@ -119,18 +131,61 @@ private data class IslandBody(
     val rx: Float,
     val ry: Float,
     val seed: Float,
-    val cliffDepthDp: Float
+    val cliffDepthDp: Float,
+    val coastShape: IslandCoastShape = IslandCoastShape.CLASSIC_ROUND,
+    val rotationRad: Float = 0f
 ) {
+    /**
+     * Unified coastline radius multiplier shared by BOTH the island contour path and on-land prop placement.
+     */
+    fun radiusMultiplier(angleRad: Float): Float {
+        return when (coastShape) {
+            IslandCoastShape.CLASSIC_ROUND ->
+                1f + 0.08f * sin(angleRad * 3f + seed) + 0.04f * cos(angleRad * 5f - seed * 0.8f)
+
+            IslandCoastShape.CRESCENT_COVE ->
+                // Carves a scenic bay cove on one side while bulging on the opposite arc
+                (1f + 0.14f * cos(angleRad - seed) - 0.12f * cos(angleRad * 2f - seed) + 0.05f * sin(angleRad * 3f + seed))
+                    .coerceIn(0.72f, 1.24f)
+
+            IslandCoastShape.STAR_PENINSULA ->
+                // Dramatic 4-to-5 cape peninsulas jutting into the ocean
+                (1f + 0.16f * sin(angleRad * 4f + seed) + 0.07f * cos(angleRad * 3f - seed))
+                    .coerceIn(0.76f, 1.24f)
+
+            IslandCoastShape.DIAGONAL_RIDGE ->
+                // Elongated diagonal cape with tapered tips
+                (1f + 0.16f * cos(angleRad * 2f + seed) + 0.06f * sin(angleRad * 3f))
+                    .coerceIn(0.76f, 1.22f)
+
+            IslandCoastShape.FJORD_BAY ->
+                // Deep coastal indentations on left & right flanks like a fjord continent
+                (1f - 0.15f * cos(angleRad * 2f) + 0.11f * sin(angleRad * 5f + seed))
+                    .coerceIn(0.72f, 1.22f)
+
+            IslandCoastShape.TWIN_LOBED ->
+                // Peanut / twin-lobe organic archipelago silhouette
+                (1f + 0.14f * sin(angleRad * 2f + seed * 0.5f) + 0.08f * cos(angleRad * 4f - seed))
+                    .coerceIn(0.76f, 1.22f)
+        }
+    }
+
+    fun boundaryPoint(angleRad: Float, scaleX: Float = 1f, scaleY: Float = 1f, offsetY: Float = 0f): Offset {
+        val m = radiusMultiplier(angleRad)
+        val lx = cos(angleRad) * rx * scaleX * m
+        val ly = sin(angleRad) * ry * scaleY * m
+        val cosR = cos(rotationRad)
+        val sinR = sin(rotationRad)
+        return Offset(
+            x = cx + (lx * cosR - ly * sinR),
+            y = cy + offsetY + (lx * sinR + ly * cosR)
+        )
+    }
+
     fun pointInside(angleDeg: Float, radiusFrac: Float): Offset {
         val rad = angleDeg * PI.toFloat() / 180f
-        val safeFrac = radiusFrac.coerceIn(0f, 0.72f)
-        val wobble = 1f +
-            0.08f * sin(rad * 3f + seed) +
-            0.04f * cos(rad * 5f - seed * 0.8f)
-        return Offset(
-            x = cx + cos(rad) * rx * safeFrac * wobble,
-            y = cy + sin(rad) * ry * safeFrac * wobble
-        )
+        val safeFrac = radiusFrac.coerceIn(0f, 0.68f)
+        return boundaryPoint(rad, scaleX = safeFrac, scaleY = safeFrac)
     }
 }
 
@@ -744,66 +799,313 @@ fun ArchipelagoChapterCanvas(
                 )
             }
 
-            // Geometric IslandBody definitions guaranteeing 100% ON-LAND prop placement
-            val upperPts = nodePoints.take(2)
-            val upperIsland = IslandBody(
-                cx = upperPts.map { it.x }.average().toFloat().coerceIn(w * 0.41f, w * 0.55f),
-                cy = upperPts.map { it.y }.average().toFloat(),
-                rx = w * 0.45f,
-                ry = rowHeightPx * 1.13f,
-                seed = theme.unitNumber * 1.1f + 0.3f,
-                cliffDepthDp = 25f
-            )
+            // 6 Distinct Archipelago Layouts & Coastline Silhouettes rotating per Bab!
+            val layoutStyle = theme.unitNumber % 6
+            val extraIslands = mutableListOf<IslandBody>()
+            val bridgePairs = mutableListOf<Pair<Int, Int>>()
+            val steppingPairs = mutableListOf<Pair<Int, Int>>()
 
-            val sideIslet = IslandBody(
-                cx = w * 0.88f,
-                cy = topMarginPx + rowHeightPx * 1.58f,
-                rx = w * 0.20f,
-                ry = rowHeightPx * 0.44f,
-                seed = theme.unitNumber * 1.7f + 2.1f,
-                cliffDepthDp = 21f
-            )
+            val upperIsland: IslandBody
+            val sideIslet: IslandBody
+            val midIsland: IslandBody?
+            val lowerIsland: IslandBody?
 
-            val midIsland = if (safeNodeCount >= 3) {
-                val midPt = nodePoints[2]
-                IslandBody(
-                    cx = midPt.x - w * 0.02f,
-                    cy = midPt.y + 4.dp.toPx(),
-                    rx = w * 0.28f,
-                    ry = rowHeightPx * 0.60f,
-                    seed = theme.unitNumber * 2.3f + 0.9f,
-                    cliffDepthDp = 20f
-                )
-            } else null
+            when (layoutStyle) {
+                1 -> { // STEPPING_CHAIN: 4-island chain hopping across the ocean with multiple bridges!
+                    val upPts = nodePoints.take(2)
+                    upperIsland = IslandBody(
+                        cx = upPts.map { it.x }.average().toFloat().coerceIn(w * 0.42f, w * 0.54f),
+                        cy = upPts.map { it.y }.average().toFloat(),
+                        rx = w * 0.41f,
+                        ry = rowHeightPx * 0.96f,
+                        seed = theme.unitNumber * 1.1f + 0.4f,
+                        cliffDepthDp = 24f,
+                        coastShape = IslandCoastShape.DIAGONAL_RIDGE,
+                        rotationRad = -0.14f
+                    )
+                    sideIslet = IslandBody(
+                        cx = w * 0.12f,
+                        cy = topMarginPx + rowHeightPx * 2.55f,
+                        rx = w * 0.17f,
+                        ry = rowHeightPx * 0.36f,
+                        seed = theme.unitNumber * 1.9f,
+                        cliffDepthDp = 19f,
+                        coastShape = IslandCoastShape.STAR_PENINSULA
+                    )
+                    midIsland = if (safeNodeCount >= 4) {
+                        IslandBody(
+                            cx = (nodePoints[2].x + nodePoints[3].x) / 2f,
+                            cy = (nodePoints[2].y + nodePoints[3].y) / 2f,
+                            rx = w * 0.36f,
+                            ry = rowHeightPx * 0.94f,
+                            seed = theme.unitNumber * 2.3f,
+                            cliffDepthDp = 22f,
+                            coastShape = IslandCoastShape.TWIN_LOBED,
+                            rotationRad = 0.16f
+                        )
+                    } else null
+                    lowerIsland = if (safeNodeCount >= 5) {
+                        val lowPts = nodePoints.drop(4)
+                        IslandBody(
+                            cx = w * 0.48f,
+                            cy = (lowPts.first().y + lowPts.last().y) / 2f,
+                            rx = w * 0.44f,
+                            ry = (lowPts.last().y - lowPts.first().y) / 2f + rowHeightPx * 0.58f,
+                            seed = theme.unitNumber * 3.1f,
+                            cliffDepthDp = 25f,
+                            coastShape = IslandCoastShape.CRESCENT_COVE,
+                            rotationRad = 0.10f
+                        )
+                    } else null
+                    if (safeNodeCount >= 3) bridgePairs.add(1 to 2)
+                    if (safeNodeCount >= 5) steppingPairs.add(3 to 4)
+                }
 
-            val lowerIsland = if (safeNodeCount >= 4) {
-                val lowerPts = nodePoints.drop(3)
-                val lowerMinY = lowerPts.first().y
-                val lowerMaxY = lowerPts.last().y
-                IslandBody(
-                    cx = w * 0.50f,
-                    cy = (lowerMinY + lowerMaxY) / 2f,
-                    rx = w * 0.47f,
-                    ry = (lowerMaxY - lowerMinY) / 2f + rowHeightPx * 0.65f,
-                    seed = theme.unitNumber * 3.1f + 1.4f,
-                    cliffDepthDp = 26f
-                )
-            } else null
+                2 -> { // GRAND_FJORD_CONTINENT: Large fjord-indented upper landmass + bridge to southern peninsula!
+                    val upPts = nodePoints.take(4.coerceAtMost(safeNodeCount))
+                    upperIsland = IslandBody(
+                        cx = w * 0.50f,
+                        cy = (upPts.first().y + upPts.last().y) / 2f,
+                        rx = w * 0.46f,
+                        ry = (upPts.last().y - upPts.first().y) / 2f + rowHeightPx * 0.62f,
+                        seed = theme.unitNumber * 1.3f,
+                        cliffDepthDp = 26f,
+                        coastShape = IslandCoastShape.FJORD_BAY
+                    )
+                    sideIslet = IslandBody(
+                        cx = w * 0.89f,
+                        cy = topMarginPx + rowHeightPx * 1.45f,
+                        rx = w * 0.17f,
+                        ry = rowHeightPx * 0.38f,
+                        seed = theme.unitNumber * 2.1f,
+                        cliffDepthDp = 20f,
+                        coastShape = IslandCoastShape.CLASSIC_ROUND
+                    )
+                    midIsland = null
+                    lowerIsland = if (safeNodeCount >= 5) {
+                        val lowPts = nodePoints.drop(4)
+                        IslandBody(
+                            cx = w * 0.49f,
+                            cy = (lowPts.first().y + lowPts.last().y) / 2f,
+                            rx = w * 0.44f,
+                            ry = (lowPts.last().y - lowPts.first().y) / 2f + rowHeightPx * 0.62f,
+                            seed = theme.unitNumber * 2.9f,
+                            cliffDepthDp = 25f,
+                            coastShape = IslandCoastShape.STAR_PENINSULA
+                        )
+                    } else null
+                    if (safeNodeCount >= 5) bridgePairs.add(3 to 4)
+                }
+
+                3 -> { // TWIN_CRESCENT_ATOLL: Curved crescent upper island + twin coral islets + inverted crescent lower!
+                    val upPts = nodePoints.take(3.coerceAtMost(safeNodeCount))
+                    upperIsland = IslandBody(
+                        cx = w * 0.47f,
+                        cy = (upPts.first().y + upPts.last().y) / 2f,
+                        rx = w * 0.44f,
+                        ry = (upPts.last().y - upPts.first().y) / 2f + rowHeightPx * 0.58f,
+                        seed = theme.unitNumber * 1.5f + 1.0f,
+                        cliffDepthDp = 25f,
+                        coastShape = IslandCoastShape.CRESCENT_COVE,
+                        rotationRad = -0.12f
+                    )
+                    sideIslet = IslandBody(
+                        cx = w * 0.89f,
+                        cy = topMarginPx + rowHeightPx * 2.15f,
+                        rx = w * 0.18f,
+                        ry = rowHeightPx * 0.42f,
+                        seed = theme.unitNumber * 2.4f,
+                        cliffDepthDp = 20f,
+                        coastShape = IslandCoastShape.CRESCENT_COVE
+                    )
+                    extraIslands.add(
+                        IslandBody(
+                            cx = w * 0.11f,
+                            cy = topMarginPx + rowHeightPx * 3.10f,
+                            rx = w * 0.16f,
+                            ry = rowHeightPx * 0.34f,
+                            seed = theme.unitNumber * 3.3f,
+                            cliffDepthDp = 18f,
+                            coastShape = IslandCoastShape.CLASSIC_ROUND
+                        )
+                    )
+                    midIsland = null
+                    lowerIsland = if (safeNodeCount >= 4) {
+                        val lowPts = nodePoints.drop(3)
+                        IslandBody(
+                            cx = w * 0.51f,
+                            cy = (lowPts.first().y + lowPts.last().y) / 2f,
+                            rx = w * 0.45f,
+                            ry = (lowPts.last().y - lowPts.first().y) / 2f + rowHeightPx * 0.62f,
+                            seed = theme.unitNumber * 3.7f,
+                            cliffDepthDp = 26f,
+                            coastShape = IslandCoastShape.CRESCENT_COVE,
+                            rotationRad = 0.14f
+                        )
+                    } else null
+                    if (safeNodeCount >= 4) bridgePairs.add(2 to 3)
+                }
+
+                4 -> { // STAR_PENINSULA_CLUSTER: Star-shaped peninsulas with dramatic capes + tilted center island!
+                    val upPts = nodePoints.take(2)
+                    upperIsland = IslandBody(
+                        cx = upPts.map { it.x }.average().toFloat().coerceIn(w * 0.42f, w * 0.54f),
+                        cy = upPts.map { it.y }.average().toFloat(),
+                        rx = w * 0.43f,
+                        ry = rowHeightPx * 1.06f,
+                        seed = theme.unitNumber * 1.2f,
+                        cliffDepthDp = 25f,
+                        coastShape = IslandCoastShape.STAR_PENINSULA
+                    )
+                    sideIslet = IslandBody(
+                        cx = w * 0.88f,
+                        cy = topMarginPx + rowHeightPx * 1.55f,
+                        rx = w * 0.19f,
+                        ry = rowHeightPx * 0.40f,
+                        seed = theme.unitNumber * 2.0f,
+                        cliffDepthDp = 20f,
+                        coastShape = IslandCoastShape.STAR_PENINSULA
+                    )
+                    midIsland = if (safeNodeCount >= 3) {
+                        IslandBody(
+                            cx = nodePoints[2].x,
+                            cy = nodePoints[2].y + 4.dp.toPx(),
+                            rx = w * 0.30f,
+                            ry = rowHeightPx * 0.58f,
+                            seed = theme.unitNumber * 2.5f,
+                            cliffDepthDp = 20f,
+                            coastShape = IslandCoastShape.DIAGONAL_RIDGE,
+                            rotationRad = -0.18f
+                        )
+                    } else null
+                    lowerIsland = if (safeNodeCount >= 4) {
+                        val lowPts = nodePoints.drop(3)
+                        IslandBody(
+                            cx = w * 0.50f,
+                            cy = (lowPts.first().y + lowPts.last().y) / 2f,
+                            rx = w * 0.45f,
+                            ry = (lowPts.last().y - lowPts.first().y) / 2f + rowHeightPx * 0.62f,
+                            seed = theme.unitNumber * 3.4f,
+                            cliffDepthDp = 26f,
+                            coastShape = IslandCoastShape.STAR_PENINSULA
+                        )
+                    } else null
+                    if (safeNodeCount >= 3) steppingPairs.add(1 to 2)
+                    if (safeNodeCount >= 4) bridgePairs.add(2 to 3)
+                }
+
+                5 -> { // DIAGONAL_ISLAND_HOP: Top cape -> bridge -> wide tilted middle island -> stepping stones -> lower cape!
+                    upperIsland = IslandBody(
+                        cx = nodePoints[0].x - w * 0.04f,
+                        cy = nodePoints[0].y + 6.dp.toPx(),
+                        rx = w * 0.36f,
+                        ry = rowHeightPx * 0.62f,
+                        seed = theme.unitNumber * 1.4f,
+                        cliffDepthDp = 22f,
+                        coastShape = IslandCoastShape.DIAGONAL_RIDGE,
+                        rotationRad = 0.14f
+                    )
+                    sideIslet = IslandBody(
+                        cx = w * 0.12f,
+                        cy = topMarginPx + rowHeightPx * 0.72f,
+                        rx = w * 0.16f,
+                        ry = rowHeightPx * 0.34f,
+                        seed = theme.unitNumber * 2.2f,
+                        cliffDepthDp = 18f,
+                        coastShape = IslandCoastShape.CLASSIC_ROUND
+                    )
+                    midIsland = if (safeNodeCount >= 4) {
+                        val midPts = nodePoints.subList(1, 4)
+                        IslandBody(
+                            cx = w * 0.51f,
+                            cy = (midPts.first().y + midPts.last().y) / 2f,
+                            rx = w * 0.44f,
+                            ry = (midPts.last().y - midPts.first().y) / 2f + rowHeightPx * 0.58f,
+                            seed = theme.unitNumber * 2.7f,
+                            cliffDepthDp = 25f,
+                            coastShape = IslandCoastShape.TWIN_LOBED,
+                            rotationRad = -0.10f
+                        )
+                    } else null
+                    lowerIsland = if (safeNodeCount >= 5) {
+                        val lowPts = nodePoints.drop(4)
+                        IslandBody(
+                            cx = w * 0.48f,
+                            cy = (lowPts.first().y + lowPts.last().y) / 2f,
+                            rx = w * 0.43f,
+                            ry = (lowPts.last().y - lowPts.first().y) / 2f + rowHeightPx * 0.60f,
+                            seed = theme.unitNumber * 3.5f,
+                            cliffDepthDp = 25f,
+                            coastShape = IslandCoastShape.FJORD_BAY
+                        )
+                    } else null
+                    if (safeNodeCount >= 2) bridgePairs.add(0 to 1)
+                    if (safeNodeCount >= 5) steppingPairs.add(3 to 4)
+                }
+
+                else -> { // 0: CLASSIC_ARCHIPELAGO (3 organic islands + side islet)
+                    val upPts = nodePoints.take(2)
+                    upperIsland = IslandBody(
+                        cx = upPts.map { it.x }.average().toFloat().coerceIn(w * 0.41f, w * 0.55f),
+                        cy = upPts.map { it.y }.average().toFloat(),
+                        rx = w * 0.45f,
+                        ry = rowHeightPx * 1.13f,
+                        seed = theme.unitNumber * 1.1f + 0.3f,
+                        cliffDepthDp = 25f,
+                        coastShape = IslandCoastShape.CLASSIC_ROUND
+                    )
+                    sideIslet = IslandBody(
+                        cx = w * 0.88f,
+                        cy = topMarginPx + rowHeightPx * 1.58f,
+                        rx = w * 0.20f,
+                        ry = rowHeightPx * 0.44f,
+                        seed = theme.unitNumber * 1.7f + 2.1f,
+                        cliffDepthDp = 21f,
+                        coastShape = IslandCoastShape.TWIN_LOBED
+                    )
+                    midIsland = if (safeNodeCount >= 3) {
+                        IslandBody(
+                            cx = nodePoints[2].x - w * 0.02f,
+                            cy = nodePoints[2].y + 4.dp.toPx(),
+                            rx = w * 0.28f,
+                            ry = rowHeightPx * 0.60f,
+                            seed = theme.unitNumber * 2.3f + 0.9f,
+                            cliffDepthDp = 20f,
+                            coastShape = IslandCoastShape.CLASSIC_ROUND
+                        )
+                    } else null
+                    lowerIsland = if (safeNodeCount >= 4) {
+                        val lowerPts = nodePoints.drop(3)
+                        IslandBody(
+                            cx = w * 0.50f,
+                            cy = (lowerPts.first().y + lowerPts.last().y) / 2f,
+                            rx = w * 0.47f,
+                            ry = (lowerPts.last().y - lowerPts.first().y) / 2f + rowHeightPx * 0.65f,
+                            seed = theme.unitNumber * 3.1f + 1.4f,
+                            cliffDepthDp = 26f,
+                            coastShape = IslandCoastShape.TWIN_LOBED
+                        )
+                    } else null
+                    if (safeNodeCount >= 3) steppingPairs.add(1 to 2)
+                    if (safeNodeCount >= 4) bridgePairs.add(2 to 3)
+                }
+            }
 
             // 1. Open ocean waves, foam glints, & rocky islets
             drawChapterWaterDetails(theme, w, h, phase)
 
-            // 2. Render all 2.5D layered islands
+            // 2. Render all 2.5D layered islands with their unique coastline profiles
             drawLayeredArchipelagoIsland(theme, upperIsland)
             drawLayeredArchipelagoIsland(theme, sideIslet)
+            extraIslands.forEach { drawLayeredArchipelagoIsland(theme, it) }
             midIsland?.let {
                 drawLayeredArchipelagoIsland(theme, it)
-                drawSeaRockIslet(theme, w * 0.87f, it.cy - 10.dp.toPx(), 16.dp.toPx())
-                drawSeaRockIslet(theme, w * 0.09f, it.cy + 14.dp.toPx(), 13.dp.toPx())
+                drawSeaRockIslet(theme, w * 0.88f, it.cy - 10.dp.toPx(), 15.dp.toPx())
+                drawSeaRockIslet(theme, w * 0.08f, it.cy + 14.dp.toPx(), 13.dp.toPx())
             }
             lowerIsland?.let {
                 drawLayeredArchipelagoIsland(theme, it)
-                drawSeaRockIslet(theme, w * 0.08f, nodePoints[3].y - rowHeightPx * 0.30f, 17.dp.toPx())
+                drawSeaRockIslet(theme, w * 0.08f, it.cy - it.ry * 0.65f, 16.dp.toPx())
                 drawSeaRockIslet(theme, w * 0.92f, nodePoints.last().y + 18.dp.toPx(), 14.dp.toPx())
             }
 
@@ -831,15 +1133,15 @@ fun ArchipelagoChapterCanvas(
                 style = Stroke(width = 2.6.dp.toPx(), cap = StrokeCap.Round, pathEffect = PathEffect.dashPathEffect(floatArrayOf(9.dp.toPx(), 10.dp.toPx()), 0f))
             )
 
-            // 5. Arched wooden plank bridges & stepping stones over water crossings
+            // 5. Arched wooden plank bridges & stepping stones positioned dynamically for each layout style!
             if (hasPreviousChapter) {
                 drawWoodenPlankBridge(theme, Offset(w * 0.50f, 0f), nodePoints.first())
             }
-            if (safeNodeCount >= 3) {
-                drawSteppingStones(nodePoints[1], nodePoints[2])
+            steppingPairs.forEach { (a, b) ->
+                if (b < nodePoints.size) drawSteppingStones(nodePoints[a], nodePoints[b])
             }
-            if (safeNodeCount >= 4) {
-                drawWoodenPlankBridge(theme, nodePoints[2], nodePoints[3])
+            bridgePairs.forEach { (a, b) ->
+                if (b < nodePoints.size) drawWoodenPlankBridge(theme, nodePoints[a], nodePoints[b])
             }
 
             // 6. Rich, Multi-Layered 2.5D Chapter-Themed Landmarks anchored STRICTLY inside islands!
@@ -903,15 +1205,16 @@ private fun DrawScope.drawChapterWaterDetails(theme: IslandWorldTheme, w: Float,
     }
 }
 
-private fun DrawScope.buildOrganicBlobPath(cx: Float, cy: Float, rx: Float, ry: Float, seed: Float): Path {
-    val steps = 28
+private fun buildIslandShapePath(
+    body: IslandBody,
+    scaleX: Float = 1f,
+    scaleY: Float = 1f,
+    offsetY: Float = 0f
+): Path {
+    val steps = 32
     val pts = List(steps) { idx ->
         val a = (idx.toFloat() / steps) * (2f * PI.toFloat())
-        val wobble = 1f +
-            0.09f * sin(a * 3f + seed) +
-            0.05f * cos(a * 5f - seed * 0.8f) +
-            0.03f * sin(a * 2f + seed * 1.4f)
-        Offset(x = cx + cos(a) * rx * wobble, y = cy + sin(a) * ry * wobble)
+        body.boundaryPoint(a, scaleX = scaleX, scaleY = scaleY, offsetY = offsetY)
     }
     return Path().apply {
         moveTo(pts.first().x, pts.first().y)
@@ -930,40 +1233,40 @@ private fun DrawScope.drawLayeredArchipelagoIsland(theme: IslandWorldTheme, body
     val cy = body.cy
     val rx = body.rx
     val ry = body.ry
-    val seed = body.seed
     val cliffPx = body.cliffDepthDp.dp.toPx()
 
-    // 1. Outer lagoon halo + crisp white coastal foam ring
-    drawPath(path = buildOrganicBlobPath(cx, cy + cliffPx * 0.86f, rx * 1.12f, ry * 1.09f, seed), color = theme.shallowHaloColor.copy(alpha = 0.56f))
-    drawPath(path = buildOrganicBlobPath(cx, cy + cliffPx * 0.82f, rx * 1.055f, ry * 1.045f, seed), color = Color.White.copy(alpha = 0.44f), style = Stroke(width = 2.4.dp.toPx()))
+    // 1. Outer lagoon halo + crisp white coastal foam ring matching this island's exact coastline
+    drawPath(path = buildIslandShapePath(body, 1.12f, 1.09f, cliffPx * 0.86f), color = theme.shallowHaloColor.copy(alpha = 0.56f))
+    drawPath(path = buildIslandShapePath(body, 1.055f, 1.045f, cliffPx * 0.82f), color = Color.White.copy(alpha = 0.44f), style = Stroke(width = 2.4.dp.toPx()))
 
     // 2. Deep water shadow under cliff base
-    drawPath(path = buildOrganicBlobPath(cx, cy + cliffPx * 1.12f, rx * 1.01f, ry * 1.01f, seed), color = Color(0x320A324D))
+    drawPath(path = buildIslandShapePath(body, 1.01f, 1.01f, cliffPx * 1.12f), color = Color(0x320A324D))
 
     // 3. 3-tone beveled vertical cliff face
-    drawPath(path = buildOrganicBlobPath(cx, cy + cliffPx, rx, ry, seed), color = theme.cliffShadow)
-    drawPath(path = buildOrganicBlobPath(cx, cy + cliffPx * 0.68f, rx, ry, seed), color = theme.cliffFront)
-    drawPath(path = buildOrganicBlobPath(cx - rx * 0.03f, cy + cliffPx * 0.34f, rx * 0.99f, ry * 0.99f, seed), color = theme.cliffLight.copy(alpha = 0.72f))
+    drawPath(path = buildIslandShapePath(body, 1.0f, 1.0f, cliffPx), color = theme.cliffShadow)
+    drawPath(path = buildIslandShapePath(body, 1.0f, 1.0f, cliffPx * 0.68f), color = theme.cliffFront)
+    drawPath(path = buildIslandShapePath(body, 0.99f, 0.99f, cliffPx * 0.34f), color = theme.cliffLight.copy(alpha = 0.72f))
 
+    // Vertical cliff rock facets following this island's southern shoreline!
     for (k in -4..4) {
-        val sx = cx + k * (rx * 0.19f)
-        val sy = cy + ry * 0.80f
+        val deg = 90f + k * 14f
+        val shorePt = body.boundaryPoint(deg * PI.toFloat() / 180f, scaleX = 0.96f, scaleY = 0.96f)
         val isLight = k % 2 == 0
         drawLine(
             color = if (isLight) theme.cliffLight.copy(alpha = 0.48f) else theme.cliffShadow.copy(alpha = 0.62f),
-            start = Offset(sx, sy),
-            end = Offset(sx + (if (isLight) 1.dp.toPx() else -1.dp.toPx()), sy + cliffPx * 0.78f),
+            start = shorePt,
+            end = Offset(shorePt.x + (if (isLight) 1.dp.toPx() else -1.dp.toPx()), shorePt.y + cliffPx * 0.72f),
             strokeWidth = if (isLight) 3.dp.toPx() else 2.dp.toPx(),
             cap = StrokeCap.Round
         )
     }
 
     // 4. Grass/terrain overhang lip right under plateau edge
-    drawPath(path = buildOrganicBlobPath(cx, cy + 4.dp.toPx(), rx * 1.005f, ry * 1.005f, seed), color = theme.landDark.copy(alpha = 0.85f))
+    drawPath(path = buildIslandShapePath(body, 1.005f, 1.005f, 4.dp.toPx()), color = theme.landDark.copy(alpha = 0.85f))
 
     // 5. Primary sunlit plateau with vertical sun gradient
     drawPath(
-        path = buildOrganicBlobPath(cx, cy, rx, ry, seed),
+        path = buildIslandShapePath(body, 1.0f, 1.0f, 0f),
         brush = Brush.verticalGradient(
             0.0f to theme.landHighlight,
             0.35f to theme.landTop,
@@ -973,10 +1276,10 @@ private fun DrawScope.drawLayeredArchipelagoIsland(theme: IslandWorldTheme, body
         )
     )
 
-    // 6. Sculpted terraced elevation hills inside the plateau
-    drawPath(path = buildOrganicBlobPath(cx - rx * 0.16f, cy - ry * 0.14f, rx * 0.62f, ry * 0.56f, seed + 1.2f), color = theme.landPatch.copy(alpha = 0.42f))
-    drawPath(path = buildOrganicBlobPath(cx - rx * 0.18f, cy - ry * 0.18f, rx * 0.44f, ry * 0.38f, seed + 1.9f), color = theme.landHighlight.copy(alpha = 0.34f))
-    drawPath(path = buildOrganicBlobPath(cx + rx * 0.20f, cy + ry * 0.18f, rx * 0.38f, ry * 0.32f, seed + 2.7f), color = theme.landDark.copy(alpha = 0.22f))
+    // 6. Sculpted terraced elevation hills conforming strictly inside this island's silhouette
+    drawPath(path = buildIslandShapePath(body, 0.66f, 0.62f, (-ry * 0.08f)), color = theme.landPatch.copy(alpha = 0.42f))
+    drawPath(path = buildIslandShapePath(body, 0.46f, 0.42f, (-ry * 0.12f)), color = theme.landHighlight.copy(alpha = 0.34f))
+    drawPath(path = buildIslandShapePath(body, 0.36f, 0.32f, (ry * 0.14f)), color = theme.landDark.copy(alpha = 0.22f))
 }
 
 /**
