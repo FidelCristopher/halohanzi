@@ -722,7 +722,7 @@ fun StageNodeRow(
         ) {
             val coinFaceColor = if (isLockedVisual) Color(0xFFBDBDBD) else nodePrimaryColor
             val coinRimColor = if (isLockedVisual) Color(0xFF9E9E9E) else nodeRimColor
-            val coinRimDepth = if (isLockedVisual) 5.dp else 6.dp
+            val coinRimDepth = if (isLockedVisual) 7.dp else 8.dp
 
             when (node.iconType) {
                 NodeIconType.CAP, NodeIconType.DUMBBELL, NodeIconType.SHUFFLE, NodeIconType.BOOK -> {
@@ -776,24 +776,55 @@ fun StageNodeRow(
                             }
                         }
 
-                        // Soft white halo ring + thin era-tinted outer border ONLY for Active ("Mulai") node
+                        // 2.5D Ground-Perspective Tilted Coin + Halo Ring (nempel datar di atas jalan pulau!)
+                        // Callout "Mulai" above stays 100% upright (rotationX = 0f) for crisp readability.
                         Box(
-                            modifier = if (isCurrentActive) {
-                                Modifier
-                                    .size(82.dp)
-                                    .shadow(
-                                        elevation = 4.dp,
-                                        shape = CircleShape,
-                                        spotColor = nodeRimColor.copy(alpha = 0.22f)
-                                    )
-                                    .clip(CircleShape)
-                                    .background(Color.White.copy(alpha = 0.94f))
-                                    .border(1.2.dp, calloutBorderColor.copy(alpha = 0.45f), CircleShape)
-                            } else {
-                                Modifier
-                            },
                             contentAlignment = Alignment.Center
                         ) {
+                            // Soft elliptical ground contact shadow resting directly on the island road
+                            Box(
+                                modifier = Modifier
+                                    .offset(y = if (isCurrentActive) 12.dp else 10.dp)
+                                    .size(
+                                        width = if (isCurrentActive) 76.dp else 64.dp,
+                                        height = if (isCurrentActive) 24.dp else 20.dp
+                                    )
+                                    .clip(CircleShape)
+                                    .background(
+                                        Brush.radialGradient(
+                                            listOf(
+                                                Color(0x420B2418),
+                                                Color(0x1A0B2418),
+                                                Color.Transparent
+                                            )
+                                        )
+                                    )
+                            )
+
+                            Box(
+                                modifier = Modifier
+                                    .graphicsLayer {
+                                        rotationX = 26f
+                                        cameraDistance = 12f * density
+                                    }
+                                    .then(
+                                        if (isCurrentActive) {
+                                            Modifier
+                                                .size(84.dp)
+                                                .shadow(
+                                                    elevation = 4.dp,
+                                                    shape = CircleShape,
+                                                    spotColor = nodeRimColor.copy(alpha = 0.24f)
+                                                )
+                                                .clip(CircleShape)
+                                                .background(Color.White.copy(alpha = 0.94f))
+                                                .border(1.4.dp, calloutBorderColor.copy(alpha = 0.50f), CircleShape)
+                                        } else {
+                                            Modifier
+                                        }
+                                    ),
+                                contentAlignment = Alignment.Center
+                            ) {
                             // Solid Thick 3D Coin Node:
                             // - Completed: Bright Glossy Gold (#FFF08A -> #FFD84D -> #FFB81C + top specular sheen + #C98200 rim)
                             // - Active: Island Theme Color (nodePrimaryColor / nodeRimColor)
@@ -921,38 +952,86 @@ fun StageNodeRow(
                                     }
                                 }
                             }
+                            }
                         }
                     }
                 }
 
                 NodeIconType.CHEST -> {
-                    // Solid Golden 3D Treasure Coin
-                    Box(
-                        modifier = Modifier
-                            .size(width = 66.dp, height = 72.dp)
-                            .bouncyClick(scaleDown = 0.92f, onClick = onClick),
-                        contentAlignment = Alignment.TopCenter
-                    ) {
+                    // 2.5D Ground-Perspective Tilted Golden Checkpoint Coin
+                    Box(contentAlignment = Alignment.Center) {
+                        // Soft elliptical ground contact shadow
                         Box(
                             modifier = Modifier
-                                .size(66.dp)
-                                .offset(y = 6.dp)
+                                .offset(y = 11.dp)
+                                .size(width = 68.dp, height = 22.dp)
                                 .clip(CircleShape)
-                                .background(GoldChestRim)
+                                .background(
+                                    Brush.radialGradient(
+                                        listOf(
+                                            Color(0x453B2400),
+                                            Color(0x1C3B2400),
+                                            Color.Transparent
+                                        )
+                                    )
+                                )
                         )
+
                         Box(
                             modifier = Modifier
-                                .size(66.dp)
-                                .clip(CircleShape)
-                                .background(GoldChest),
-                            contentAlignment = Alignment.Center
+                                .graphicsLayer {
+                                    rotationX = 26f
+                                    cameraDistance = 12f * density
+                                }
+                                .size(width = 66.dp, height = 74.dp)
+                                .bouncyClick(scaleDown = 0.92f, onClick = onClick),
+                            contentAlignment = Alignment.TopCenter
                         ) {
-                            Icon(
-                                painter = painterResource(R.drawable.ic_handshake),
-                                contentDescription = "Checkpoint",
-                                tint = Color.White,
-                                modifier = Modifier.size(32.dp)
+                            Box(
+                                modifier = Modifier
+                                    .size(66.dp)
+                                    .offset(y = 8.dp)
+                                    .clip(CircleShape)
+                                    .background(
+                                        Brush.horizontalGradient(
+                                            listOf(Color(0xFFB87200), Color(0xFFD99200), Color(0xFFB87200))
+                                        )
+                                    )
                             )
+                            Box(
+                                modifier = Modifier
+                                    .size(66.dp)
+                                    .clip(CircleShape)
+                                    .background(
+                                        Brush.linearGradient(
+                                            listOf(Color(0xFFFFF08A), Color(0xFFFFD84D), Color(0xFFFFB81C))
+                                        )
+                                    )
+                                    .border(1.5.dp, Color.White.copy(alpha = 0.55f), CircleShape),
+                                contentAlignment = Alignment.Center
+                            ) {
+                                Box(
+                                    modifier = Modifier
+                                        .align(Alignment.TopCenter)
+                                        .padding(top = 4.dp)
+                                        .size(width = 46.dp, height = 18.dp)
+                                        .clip(CircleShape)
+                                        .background(
+                                            Brush.verticalGradient(
+                                                listOf(
+                                                    Color.White.copy(alpha = 0.65f),
+                                                    Color.White.copy(alpha = 0.05f)
+                                                )
+                                            )
+                                        )
+                                )
+                                Icon(
+                                    painter = painterResource(R.drawable.ic_handshake),
+                                    contentDescription = "Checkpoint",
+                                    tint = Color.White,
+                                    modifier = Modifier.size(32.dp)
+                                )
+                            }
                         }
                     }
                 }
