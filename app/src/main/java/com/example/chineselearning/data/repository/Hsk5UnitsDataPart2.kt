@@ -594,6 +594,103 @@ val hsk5UnitsPart2: List<UnitCourse> by lazy {
                     exercisesPart2 = bab151Stage5Part2Exercises
                 )
             )
+        ),
+        // BAB 152: Sains, Eksperimen, Pengukuran & Penemuan (科学实验、数据测量与探索发现)
+        UnitCourse(
+            id = "unit_152",
+            unitNumber = 152,
+            title = "Sains, Eksperimen, Pengukuran & Penemuan",
+            subtitle = "Ilmu pengetahuan, percobaan, instrumen, observasi, fakta, dan penemuan ilmiah tingkat HSK 5",
+            bannerTitle = "Sains & Eksperimen",
+            emoji = "🧪",
+            level = "Level 152 (HSK 5)",
+            story = stories.getOrElse(151) { stories.first() },
+            nodes = listOf(
+                PathNode("u152_n1", "Pengukuran, Kadar & Kimia", Color(0xFF0F766E), NodeIconType.CAP, isCompleted = false, lessonId = "u152_l1"),
+                PathNode("u152_n2", "Data, Rekaman & Eksperimen", Color(0xFF0F766E), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u152_l2"),
+                PathNode("u152_n3", "Laboratorium, Fakta & Uji Coba", Color(0xFF0F766E), NodeIconType.CAP, isCompleted = false, lessonId = "u152_l3"),
+                PathNode("u152_n4", "Fisika, Lokasi & Pengumuman", Color(0xFF0F766E), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u152_l4"),
+                PathNode("u152_n5", "Disiplin Ilmu & Pencapaian", Color(0xFF0F766E), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u152_l5"),
+                PathNode("u152_n6", "Kuis Cerita Bab 152", Color(0xFF0F766E), NodeIconType.BOOK, isCompleted = false, lessonId = "u152_l1"),
+                PathNode("u152_n7", "Review & Checkpoint Bab 152", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u152_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u152_l1",
+                    title = "Pengukuran, Kadar Kandungan & Kimia",
+                    subtitle = "Kosakata 饼, 测, 含量, dan 化学",
+                    grammarNote = "Fondasi sains & pengukuran: 饼 (bǐng - kue pipih/biskuit), 测 (cè - mengukur), 含量 (hánliàng - kadar/kandungan), 化学 (huàxué - kimia).",
+                    newWords = listOf(
+                        Word("w152_1", "饼", "bǐng", "Kue pipih / biskuit", "Benda", "食堂每天早上都有刚烤好的饼。", "Shítáng měitiān zǎoshang dōu yǒu gāng kǎo hǎo de bǐng.", "Di kantin tiap pagi ada kue pipih hangat yang baru dipanggang."),
+                        Word("w152_2", "测", "cè", "Mengukur", "Kerja", "请用仪器测一下水温并记录数据。", "Qǐng yòng yíqì cè yíxià shuǐwēn bìng jìlù shùjù.", "Tolong ukur suhu air dengan instrumen lalu catat datanya."),
+                        Word("w152_3", "含量", "hánliàng", "Kadar / kandungan", "Benda", "新鲜橙子的维生素含量非常高。", "Xīnxiān chéngzi de wéishēngsù hánliàng fēicháng gāo.", "Kandungan vitamin jeruk segar sangat tinggi."),
+                        Word("w152_4", "化学", "huàxué", "Kimia", "Benda", "今天的化学实验课研究溶液反应。", "Jīntiān de huàxué shíyàn kè yánjiū róngyè fǎnyìng.", "Kelas praktikum kimia hari ini meneliti reaksi larutan.")
+                    ),
+                    exercises = bab152Stage1Part1Exercises,
+                    exercisesPart1 = bab152Stage1Part1Exercises,
+                    exercisesPart2 = bab152Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u152_l2",
+                    title = "Ketelitian, Rujukan, Rekaman & Eksperimen",
+                    subtitle = "Kosakata 尽量, 据, 录, dan 实验",
+                    grammarNote = "Metodologi percobaan: 尽量 (jǐnliàng - semaksimal mungkin), 据 (jù - menurut/berdasarkan), 录 (lù - merekam/mencatat), 实验 (shíyàn - eksperimen).",
+                    newWords = listOf(
+                        Word("w152_5", "尽量", "jǐnliàng", "Semaksimal mungkin", "Keterangan", "实验过程中要尽量减少测量误差。", "Shíyàn guòchéng zhōng yào jǐnliàng jiǎnshǎo cèliáng wùchā.", "Selama eksperimen usahakan semaksimal mungkin mengurangi galat pengukuran."),
+                        Word("w152_6", "据", "jù", "Menurut / berdasarkan", "Depan", "据最新监测报告，今年空气质量明显改善。", "Jù zuìxīn jiāncè bàogào, jīnnián kōngqì zhìliàng míngxiǎn gǎishàn.", "Menurut laporan pemantauan terbaru, kualitas udara tahun ini membaik."),
+                        Word("w152_7", "录", "lù", "Merekam / mencatat", "Kerja", "我们用相机录下了实验过程。", "Wǒmen yòng xiàngjī lù xià le shíyàn guòchéng.", "Kami merekam seluruh proses percobaan dengan kamera."),
+                        Word("w152_8", "实验", "shíyàn", "Eksperimen / percobaan", "Kerja / Benda", "经过几十次实验，团队终于验证了假设。", "Jīngguò jǐshí cì shíyàn, tuánduì zhōngyú yànzhèng le jiǎshè.", "Setelah puluhan eksperimen, tim akhirnya membuktikan hipotesis.")
+                    ),
+                    exercises = bab152Stage2Part1Exercises,
+                    exercisesPart1 = bab152Stage2Part1Exercises,
+                    exercisesPart2 = bab152Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u152_l3",
+                    title = "Laboratorium, Fakta, Uji Coba & Pencarian",
+                    subtitle = "Kosakata 实验室, 事实, 试验, dan 搜索",
+                    grammarNote = "Perbedaan 实验 (eksperimen ilmiah verifikasi teori) vs 试验 (uji coba performa produk/metode), 实验室 (laboratorium), 事实 (fakta), 搜索 (mencari/menelusuri).",
+                    newWords = listOf(
+                        Word("w152_9", "实验室", "shíyànshì", "Laboratorium", "Benda", "新实验室配备了许多精密仪器。", "Xīn shíyànshì pèibèi le xǔduō jīngmì yíqì.", "Laboratorium baru dilengkapi banyak instrumen presisi."),
+                        Word("w152_10", "事实", "shìshí", "Fakta", "Benda", "科学报告必须尊重客观事实。", "Kēxué bàogào bìxū zūnzhòng kèguān shìshí.", "Laporan ilmiah wajib menghormati fakta objektif."),
+                        Word("w152_11", "试验", "shìyàn", "Uji coba / menguji", "Kerja", "这种新稻种通过了田间试验。", "Zhè zhǒng xīn dàozhǒng tōngguò le tiánjiān shìyàn.", "Varietas padi baru ini telah lulus uji coba lapangan."),
+                        Word("w152_12", "搜索", "sōusuǒ", "Mencari / menelusuri", "Kerja", "输入关键词就能搜索相关学术文献。", "Shūrù guānjiàncí jiù néng sōusuǒ xiāngguān xuéshù wénxiàn.", "Masukkan kata kunci untuk mencari literatur akademik terkait.")
+                    ),
+                    exercises = bab152Stage3Part1Exercises,
+                    exercisesPart1 = bab152Stage3Part1Exercises,
+                    exercisesPart2 = bab152Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u152_l4",
+                    title = "Fisika, Lokasi Langsung, Kondisi & Pengumuman",
+                    subtitle = "Kosakata 物理, 现场, 现状, dan 宣布",
+                    grammarNote = "Observasi & publikasi hasil: 物理 (wùlǐ - fisika), 现场 (xiànchǎng - lokasi langsung), 现状 (xiànzhuàng - kondisi saat ini), 宣布 (xuānbù - mengumumkan).",
+                    newWords = listOf(
+                        Word("w152_13", "物理", "wùlǐ", "Fisika", "Benda", "物理规律解释了许多自然现象。", "Wùlǐ guīlǜ jiěshì le xǔduō zìrán xiànxiàng.", "Hukum fisika menjelaskan banyak fenomena alam."),
+                        Word("w152_14", "现场", "xiànchǎng", "Lokasi kejadian / langsung", "Benda", "实验成功时，现场观众热烈鼓掌。", "Shíyàn chénggōng shí, xiànchǎng guānzhòng rèliè gǔzhǎng.", "Saat percobaan berhasil, penonton di lokasi bertepuk tangan meriah."),
+                        Word("w152_15", "现状", "xiànzhuàng", "Kondisi saat ini", "Benda", "我们不能满足于现状，要不断创新。", "Wǒmen bù néng mǎnzú yú xiànzhuàng, yào búduàn chuàngxīn.", "Kita tidak boleh puas dengan kondisi saat ini, harus terus berinovasi."),
+                        Word("w152_16", "宣布", "xuānbù", "Mengumumkan", "Kerja", "主持人高兴地宣布了获奖名单。", "Zhǔchírén gāoxìng de xuānbù le huòjiǎng míngdān.", "Pembawa acara dengan gembira mengumumkan daftar pemenang.")
+                    ),
+                    exercises = bab152Stage4Part1Exercises,
+                    exercisesPart1 = bab152Stage4Part1Exercises,
+                    exercisesPart2 = bab152Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u152_l5",
+                    title = "Disiplin Ilmu, Pendidikan, Penampilan & Awal Mula",
+                    subtitle = "Kosakata 学科, 学历, 展现, dan 最初",
+                    grammarNote = "Sintesis perjalanan ilmiah: 学科 (xuékē - disiplin ilmu), 学历 (xuélì - latar pendidikan), 展现 (zhǎnxiàn - menampilkan), 最初 (zuìchū - pada awalnya).",
+                    newWords = listOf(
+                        Word("w152_17", "学科", "xuékē", "Disiplin ilmu", "Benda", "现代科学越来越重视跨学科融合。", "Xiàndài kēxué yuèláiyuè zhòngshì kuà xuékē rónghé.", "Sains modern kian menekankan perpaduan lintas disiplin ilmu."),
+                        Word("w152_18", "学历", "xuélì", "Latar pendidikan", "Benda", "公司除了看学历，更看重实际能力。", "Gōngsī chúle kàn xuélì, gèng kànzhòng shíjì nénglì.", "Selain melihat latar pendidikan, perusahaan lebih menghargai kemampuan nyata."),
+                        Word("w152_19", "展现", "zhǎnxiàn", "Menampilkan / menampakkan", "Kerja", "科技展生动展现了未来创新魅力。", "Kējìzhǎn shēngdòng zhǎnxiàn le wèilái chuàngxīn mèilì.", "Pameran teknologi menampilkan pesona inovasi masa depan."),
+                        Word("w152_20", "最初", "zuìchū", "Pada awalnya", "Benda", "永远不要忘记你最初的梦想。", "Yǒngyuǎn búyào wàngjì nǐ zuìchū de mèngxiǎng.", "Jangan pernah melupakan impianmu pada awalnya.")
+                    ),
+                    exercises = bab152Stage5Part1Exercises,
+                    exercisesPart1 = bab152Stage5Part1Exercises,
+                    exercisesPart2 = bab152Stage5Part2Exercises
+                )
+            )
         )
     )
 }
