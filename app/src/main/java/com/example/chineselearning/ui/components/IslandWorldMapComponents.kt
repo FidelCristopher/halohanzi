@@ -1168,10 +1168,12 @@ fun ArchipelagoChapterCanvas(
                 )
             }
 
-            // Entrance segment from top edge to first node (only if on land or smooth chapter entry)
-            val entryPt = Offset(if (hasPreviousChapter) w * 0.50f else w * 0.54f, 0f)
-            if (nodePoints.isNotEmpty() && !isCrossingOpenWater(entryPt, nodePoints.first())) {
-                drawCreamRoadSegment(entryPt, nodePoints.first())
+            // Entrance segment ONLY for subsequent chapters (first chapter of every HSK starts cleanly at Stage 1!)
+            if (hasPreviousChapter && nodePoints.isNotEmpty()) {
+                val entryPt = Offset(w * 0.50f, 0f)
+                if (!isCrossingOpenWater(entryPt, nodePoints.first())) {
+                    drawCreamRoadSegment(entryPt, nodePoints.first())
+                }
             }
 
             // Node-to-node segments: strictly EITHER cream road OR bridge/stepping stones, NEVER both!
