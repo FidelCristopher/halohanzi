@@ -794,6 +794,104 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                     exercisesPart2 = bab113Stage5Part2Exercises
                 )
             )
+        ),
+
+        // ==================== BAB 114 (NEW HSK 5 — MODUL MAKRO 1) ====================
+        UnitCourse(
+            id = "unit_114",
+            unitNumber = 114,
+            title = "Empati, Kepedulian & Dukungan Moral",
+            subtitle = "Menghibur, menyemangati, memahami perasaan, dan memberi perhatian tulus",
+            bannerTitle = "Empati & Dukungan Moral",
+            emoji = "",
+            level = "Level 114 (HSK 5)",
+            story = LearningRepository.stories.first(),
+            nodes = listOf(
+                PathNode("u114_n1", "Merawat, Tenang & Menghibur", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u114_l1"),
+                PathNode("u114_n2", "Semangat, Tutup & Apresiasi", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u114_l2"),
+                PathNode("u114_n3", "Ganti Rugi, Andalkan & Tempel", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u114_l3"),
+                PathNode("u114_n4", "Simpati, Relevan & Percaya", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u114_l4"),
+                PathNode("u114_n5", "Landasan, Hargai & Memandu", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u114_l5"),
+                PathNode("u114_n6", "Kuis Cerita Bab 114", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u114_l1"),
+                PathNode("u114_n7", "Review & Checkpoint Bab 114", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u114_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u114_l1",
+                    title = "Kepedulian, Ketenangan & Menghibur Hati",
+                    subtitle = "Kosakata 爱护, 安, 安慰, dan 宝贝",
+                    grammarNote = "Perhatian & kenyamanan batin: 爱护 (àihù - merawat baik), 安 (ān - damai/tenang/pasang), 安慰 (ānwèi - menghibur), 宝贝 (bǎobèi - buah hati/pusaka).",
+                    newWords = listOf(
+                        Word("w114_1", "爱护", "àihù", "Merawat dengan baik", "Kata Kerja", "每个人都应该爱护自然环境。", "Měige rén dōu yīnggāi àihù zìrán huánjìng.", "Setiap orang hendaknya menjaga dan merawat lingkungan alam kita.", hskLevel = 5),
+                        Word("w114_2", "安", "ān", "Damai / tenang / pasang", "Kata Sifat", "听说你平安到达，我心里终于安了。", "Tīngshuō nǐ píng'ān dàodá, wǒ xīnlǐ zhōngyú ān le.", "Mendengar kamu tiba dengan selamat, hatiku akhirnya terasa tenang.", hskLevel = 5),
+                        Word("w114_3", "安慰", "ānwèi", "Menghibur", "Kata Kerja", "我难过时，朋友温暖的话总是安慰我。", "Wǒ nánguò shí, péngyou wēnnuǎn de huà zǒngshì ānwèi wǒ.", "Saat aku sedih, kata-kata lembut sahabat selalu menghiburku.", hskLevel = 5),
+                        Word("w114_4", "宝贝", "bǎobèi", "Buah hati / pusaka", "Kata Benda", "这个可爱的小孩子是全家的宝贝。", "Zhège kě'ài de xiǎo háizi shì quánjiā de bǎobèi.", "Anak kecil yang lucu ini adalah buah hati seluruh keluarga.", hskLevel = 5)
+                    ),
+                    exercises = bab114Stage1Part1Exercises,
+                    exercisesPart1 = bab114Stage1Part1Exercises,
+                    exercisesPart2 = bab114Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u114_l2",
+                    title = "Semangat, Penutupan & Penghargaan",
+                    subtitle = "Kosakata 鼓, 关闭, 奖励, dan 梨",
+                    grammarNote = "Dorongan & apresiasi: 鼓 (gǔ - genderang/dorong semangat), 关闭 (guānbì - menutup), 奖励 (jiǎnglì - penghargaan), 梨 (lí - buah pir).",
+                    newWords = listOf(
+                        Word("w114_5", "鼓", "gǔ", "Genderang / dorong", "Kata Benda", "广场上响起了热闹欢快的鼓声。", "Guǎngchǎng shang xiǎngqǐ le rènao huānkuài de gǔshēng.", "Suara genderang perayaan bergema meriah di tengah alun-alun kota.", hskLevel = 5),
+                        Word("w114_6", "关闭", "guānbì", "Menutup", "Kata Kerja", "离开办公室前，记得关闭所有电脑。", "Líkāi bàngōngshì qián, jìde guānbì suǒyǒu diànnǎo.", "Sebelum meninggalkan kantor, ingat untuk mematikan dan menutup komputer.", hskLevel = 5),
+                        Word("w114_7", "奖励", "jiǎnglì", "Memberi penghargaan", "Kata Kerja", "学校给成绩优秀的学生颁发奖励。", "Xuéxiào gěi chéngjì yōuxiù de xuésheng bānfā jiǎnglì.", "Sekolah memberikan penghargaan kepada siswa yang rajin dan berprestasi.", hskLevel = 5),
+                        Word("w114_8", "梨", "lí", "Buah pir", "Kata Benda", "秋天刚摘下来的梨又脆又甜。", "Qiūtiān gāng zhāi xiàlái de lí yòu cuì yòu tián.", "Buah pir musim gugur ini sangat segar, renyah, dan manis.", hskLevel = 5)
+                    ),
+                    exercises = bab114Stage2Part1Exercises,
+                    exercisesPart1 = bab114Stage2Part1Exercises,
+                    exercisesPart2 = bab114Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u114_l3",
+                    title = "Tanggung Jawab, Landasan & Kemampuan",
+                    subtitle = "Kosakata 赔, 凭, 凭借, dan 贴",
+                    grammarNote = "Tanggung jawab & bukti: 赔 (péi - mengganti rugi), 凭 (píng - berdasarkan/tunjukkan), 凭借 (píngjiè - mengandalkan), 贴 (tiē - menempelkan).",
+                    newWords = listOf(
+                        Word("w114_9", "赔", "péi", "Mengganti rugi", "Kata Kerja", "不小心弄坏别人东西，应该主动赔。", "Bù xiǎoxīn nònghuài biérén dōngxi, yīnggāi zhǔdòng péi.", "Jika tidak sengaja memecahkan barang orang, kita harus bertanggung jawab menggantinya.", hskLevel = 5),
+                        Word("w114_10", "凭", "píng", "Berdasarkan / tunjukkan", "Kata Depan", "学生凭学生证可以购买半价门票。", "Xuésheng píng xuéshengzhèng kěyǐ gòumǎi bànjià ménpiào.", "Siswa dapat membeli tiket setengah harga dengan menunjukkan kartu pelajar.", hskLevel = 5),
+                        Word("w114_11", "凭借", "píngjiè", "Mengandalkan", "Kata Kerja", "他凭借多年的坚持，终于赢得金牌。", "Tā píngjiè duōnián de jiānchí, zhōngyú yíngdé jīnpái.", "Dengan mengandalkan ketekunan, ia akhirnya meraih medali emas.", hskLevel = 5),
+                        Word("w114_12", "贴", "tiē", "Menempelkan", "Kata Kerja", "春节前，家家户户都在门上贴红春联。", "Chūnjié qián, jiājiāhùhù dōu zài ménshang tiē hóng chūnlián.", "Menjelang Tahun Baru Imlek, semua keluarga menempelkan kuplet merah di pintu.", hskLevel = 5)
+                    ),
+                    exercises = bab114Stage3Part1Exercises,
+                    exercisesPart1 = bab114Stage3Part1Exercises,
+                    exercisesPart2 = bab114Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u114_l4",
+                    title = "Simpati, Keterkaitan & Kepercayaan",
+                    subtitle = "Kosakata 同情, 相关, 信任, dan 信用",
+                    grammarNote = "Empati & integritas: 同情 (tóngqíng - bersimpati), 相关 (xiāngguān - berkaitan), 信任 (xìnrèn - mempercayai), 信用 (xìnyòng - kredibilitas).",
+                    newWords = listOf(
+                        Word("w114_13", "同情", "tóngqíng", "Bersimpati", "Kata Kerja", "听闻他的遭遇，大家都非常同情。", "Tīngwén tā de zāoyù, dàjiā dōu fēicháng tóngqíng.", "Mendengar musibah yang dialaminya, semua orang merasa sangat bersimpati.", hskLevel = 5),
+                        Word("w114_14", "相关", "xiāngguān", "Berkaitan / relevan", "Kata Kerja", "明天面试前，请准备好所有相关资料。", "Míngtiān miànshì qián, qǐng zhǔnbèi hǎo suǒyǒu xiāngguān zīliào.", "Silakan siapkan seluruh dokumen terkait sebelum wawancara besok.", hskLevel = 5),
+                        Word("w114_15", "信任", "xìnrèn", "Mempercayai", "Kata Kerja", "感谢你的信任，我一定认真完成任务。", "Gǎnxiè nǐ de xìnrèn, wǒ yídìng rènzhēn wánchéng rènwu.", "Terima kasih atas kepercayaanmu, saya pasti menuntaskan tugas ini.", hskLevel = 5),
+                        Word("w114_16", "信用", "xìnyòng", "Kredibilitas / kredit", "Kata Benda", "做生意讲信用是最宝贵的财富。", "Zuòshēngyi jiǎng xìnyòng shì zuì bǎoguì de cáifù.", "Dalam berbisnis, menjaga kredibilitas adalah aset paling berharga.", hskLevel = 5)
+                    ),
+                    exercises = bab114Stage4Part1Exercises,
+                    exercisesPart1 = bab114Stage4Part1Exercises,
+                    exercisesPart2 = bab114Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u114_l5",
+                    title = "Landasan, Sandaran, Menghargai & Memandu",
+                    subtitle = "Kosakata 依据, 依靠, 珍惜, dan 主持",
+                    grammarNote = "Kemandirian & kepemimpinan: 依据 (yījù - dasar/berdasarkan), 依靠 (yīkào - sandaran/andalkan), 珍惜 (zhēnxī - menghargai), 主持 (zhǔchí - memandu acara).",
+                    newWords = listOf(
+                        Word("w114_17", "依据", "yījù", "Dasar / berdasarkan", "Kata Benda", "这项决定是依据准确调查结果做出的。", "Zhèxiàng juédìng shì yījù zhǔnquè diàochá jiéguǒ zuòchū de.", "Keputusan ini dibuat berdasarkan hasil survei yang akurat.", hskLevel = 5),
+                        Word("w114_18", "依靠", "yīkào", "Bergantung / sandaran", "Kata Kerja", "年轻人要学会独立，依靠自己努力。", "Niánqīngrén yào xuéhuì dúlì, yīkào zìjǐ nǔlì.", "Pemuda harus belajar mandiri dan mengandalkan usaha sendiri.", hskLevel = 5),
+                        Word("w114_19", "珍惜", "zhēnxī", "Menghargai / menjaga", "Kata Kerja", "我们应该珍惜宝贵的时间与友谊。", "Wǒmen yīnggāi zhēnxī bǎoguì de shíjiān yǔ yǒuyì.", "Kita harus menghargai setiap menit waktu belajar dan persahabatan.", hskLevel = 5),
+                        Word("w114_20", "主持", "zhǔchí", "Memandu acara / memimpin", "Kata Kerja", "今晚由她负责主持学校的周年晚会。", "Jīnwǎn yóu tā fùzé zhǔchí xuéxiào de zhōunián wǎnhuì.", "Malam ini ia dipercaya memandu acara perayaan tahunan kampus.", hskLevel = 5)
+                    ),
+                    exercises = bab114Stage5Part1Exercises,
+                    exercisesPart1 = bab114Stage5Part1Exercises,
+                    exercisesPart2 = bab114Stage5Part2Exercises
+                )
+            )
         )
     )
 }
