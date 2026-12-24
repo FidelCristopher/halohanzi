@@ -1129,28 +1129,9 @@ fun ArchipelagoChapterCanvas(
             // 3. Dense micro-terrain life (bushes, mushrooms, flowers, pebbles, grass tufts, roadside lamps!)
             drawIslandMicroTerrainDetails(theme, upperIsland, sideIslet, midIsland, lowerIsland, nodePoints)
 
-            // 4. Continuous winding cream road with soft drop shadow & dashed center line
-            val fullPathPoints = buildList {
-                add(Offset(if (hasPreviousChapter) w * 0.50f else w * 0.54f, 0f))
-                addAll(nodePoints)
-                if (hasNextChapter) {
-                    add(Offset(w * 0.50f, h))
-                } else {
-                    add(Offset(nodePoints.last().x, (nodePoints.last().y + rowHeightPx * 0.42f).coerceAtMost(h - 12.dp.toPx())))
-                }
-            }
-
-            val roadPath = buildSmoothSplinePath(fullPathPoints)
-            drawPath(path = roadPath, color = Color(0x223B260E), style = Stroke(width = 38.dp.toPx(), cap = StrokeCap.Round, join = StrokeJoin.Round))
-            drawPath(path = roadPath, color = theme.roadBorder, style = Stroke(width = 34.dp.toPx(), cap = StrokeCap.Round, join = StrokeJoin.Round))
-            drawPath(path = roadPath, color = theme.roadFill, style = Stroke(width = 28.dp.toPx(), cap = StrokeCap.Round, join = StrokeJoin.Round))
-            drawPath(
-                path = roadPath,
-                color = theme.roadDash.copy(alpha = 0.72f),
-                style = Stroke(width = 2.6.dp.toPx(), cap = StrokeCap.Round, pathEffect = PathEffect.dashPathEffect(floatArrayOf(9.dp.toPx(), 10.dp.toPx()), 0f))
-            )
-
-            // 5. Bridges & stepping stones ONLY when the midpoint genuinely crosses OPEN WATER (never on grass or colliding with "Mulai!"!)
+            // 4 & 5. Mutually-Exclusive Path Renderer:
+            // - Over land: smooth cream dashed road ONLY (zero bridges!)
+            // - Over open water between islands: wooden bridge OR stepping stones ONLY (zero cream road underneath!)
             val allChapterIslands = buildList {
                 add(upperIsland)
                 add(sideIslet)
@@ -1162,14 +1143,58 @@ fun ArchipelagoChapterCanvas(
                 val mid = Offset((a.x + b.x) / 2f, (a.y + b.y) / 2f)
                 return allChapterIslands.none { it.containsPoint(mid, marginScale = 1.02f) }
             }
-            steppingPairs.forEach { (a, b) ->
-                if (b < nodePoints.size && isCrossingOpenWater(nodePoints[a], nodePoints[b])) {
-                    drawSteppingStones(nodePoints[a], nodePoints[b])
+
+            val activeBridgeNodePairs = bridgePairs.filter { (a, b) ->
+                b < nodePoints.size && isCrossingOpenWater(nodePoints[a], nodePoints[b])
+            }.toSet()
+            val activeSteppingNodePairs = steppingPairs.filter { (a, b) ->
+                b < nodePoints.size && isCrossingOpenWater(nodePoints[a], nodePoints[b])
+            }.toSet()
+
+            // Helper to draw a single smooth cream road segment
+            fun drawCreamRoadSegment(p0: Offset, p1: Offset) {
+                val segPath = Path().apply {
+                    moveTo(p0.x, p0.y)
+                    val midY = (p0.y + p1.y) / 2f
+                    cubicTo(p0.x, midY, p1.x, midY, p1.x, p1.y)
+                }
+                drawPath(path = segPath, color = Color(0x223B260E), style = Stroke(width = 38.dp.toPx(), cap = StrokeCap.Round, join = StrokeJoin.Round))
+                drawPath(path = segPath, color = theme.roadBorder, style = Stroke(width = 34.dp.toPx(), cap = StrokeCap.Round, join = StrokeJoin.Round))
+                drawPath(path = segPath, color = theme.roadFill, style = Stroke(width = 28.dp.toPx(), cap = StrokeCap.Round, join = StrokeJoin.Round))
+                drawPath(
+                    path = segPath,
+                    color = theme.roadDash.copy(alpha = 0.72f),
+                    style = Stroke(width = 2.6.dp.toPx(), cap = StrokeCap.Round, pathEffect = PathEffect.dashPathEffect(floatArrayOf(9.dp.toPx(), 10.dp.toPx()), 0f))
+                )
+            }
+
+            // Entrance segment from top edge to first node (only if on land or smooth chapter entry)
+            val entryPt = Offset(if (hasPreviousChapter) w * 0.50f else w * 0.54f, 0f)
+            if (nodePoints.isNotEmpty() && !isCrossingOpenWater(entryPt, nodePoints.first())) {
+                drawCreamRoadSegment(entryPt, nodePoints.first())
+            }
+
+            // Node-to-node segments: strictly EITHER cream road OR bridge/stepping stones, NEVER both!
+            for (i in 0 until nodePoints.lastIndex) {
+                val pair = i to (i + 1)
+                val p0 = nodePoints[i]
+                val p1 = nodePoints[i + 1]
+                when {
+                    pair in activeBridgeNodePairs -> drawWoodenPlankBridge(theme, p0, p1)
+                    pair in activeSteppingNodePairs -> drawSteppingStones(p0, p1)
+                    else -> drawCreamRoadSegment(p0, p1)
                 }
             }
-            bridgePairs.forEach { (a, b) ->
-                if (b < nodePoints.size && isCrossingOpenWater(nodePoints[a], nodePoints[b])) {
-                    drawWoodenPlankBridge(theme, nodePoints[a], nodePoints[b])
+
+            // Exit segment from last node to bottom edge
+            if (nodePoints.isNotEmpty()) {
+                val exitPt = if (hasNextChapter) {
+                    Offset(w * 0.50f, h)
+                } else {
+                    Offset(nodePoints.last().x, (nodePoints.last().y + rowHeightPx * 0.42f).coerceAtMost(h - 12.dp.toPx()))
+                }
+                if (!isCrossingOpenWater(nodePoints.last(), exitPt)) {
+                    drawCreamRoadSegment(nodePoints.last(), exitPt)
                 }
             }
 
@@ -1487,23 +1512,6 @@ private fun DrawScope.drawSeaRockIslet(theme: IslandWorldTheme, cx: Float, cy: F
     drawOval(color = theme.landHighlight, topLeft = Offset(cx - radius * 0.54f, cy - radius * 0.76f), size = Size(radius * 1.04f, radius * 0.44f))
 }
 
-private fun buildSmoothSplinePath(points: List<Offset>): Path {
-    return Path().apply {
-        if (points.isEmpty()) return@apply
-        moveTo(points.first().x, points.first().y)
-        if (points.size == 2) {
-            lineTo(points[1].x, points[1].y)
-            return@apply
-        }
-        for (i in 0 until points.lastIndex) {
-            val p0 = points[i]
-            val p1 = points[i + 1]
-            val midY = (p0.y + p1.y) / 2f
-            cubicTo(p0.x, midY, p1.x, midY, p1.x, p1.y)
-        }
-    }
-}
-
 private fun DrawScope.drawWoodenPlankBridge(theme: IslandWorldTheme, from: Offset, to: Offset) {
     val midX = (from.x + to.x) / 2f
     val midY = (from.y + to.y) / 2f
@@ -1515,7 +1523,7 @@ private fun DrawScope.drawWoodenPlankBridge(theme: IslandWorldTheme, from: Offse
     val px = -uy
     val py = ux
 
-    val halfBridgeLen = (len * 0.21f).coerceIn(14.dp.toPx(), 23.dp.toPx())
+    val halfBridgeLen = (len * 0.34f).coerceIn(22.dp.toPx(), 38.dp.toPx())
     val halfWidth = 14.5.dp.toPx()
 
     val start = Offset(midX - ux * halfBridgeLen, midY - uy * halfBridgeLen)
