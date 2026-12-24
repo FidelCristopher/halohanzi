@@ -696,6 +696,104 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                     exercisesPart2 = bab112Stage5Part2Exercises
                 )
             )
+        ),
+
+        // ==================== BAB 113 (NEW HSK 5 — MODUL MAKRO 1) ====================
+        UnitCourse(
+            id = "unit_113",
+            unitNumber = 113,
+            title = "Konflik, Kesalahpahaman & Rekonsiliasi",
+            subtitle = "Perselisihan, keluhan, kesalahpahaman, komunikasi jujur, dan berdamai",
+            bannerTitle = "Konflik & Rekonsiliasi",
+            emoji = "",
+            level = "Level 113 (HSK 5)",
+            story = LearningRepository.stories.first(),
+            nodes = listOf(
+                PathNode("u113_n1", "Keluhan, Saling & Bising", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u113_l1"),
+                PathNode("u113_n2", "Sebelumnya, Penting & Keliru", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u113_l2"),
+                PathNode("u113_n3", "Redakan, Tipe & Konflik", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u113_l3"),
+                PathNode("u113_n4", "Milik, Pecah & Kebiasaan", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u113_l4"),
+                PathNode("u113_n5", "Refund, Berjuang & Patuh", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u113_l5"),
+                PathNode("u113_n6", "Kuis Cerita Bab 113", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u113_l1"),
+                PathNode("u113_n7", "Review & Checkpoint Bab 113", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u113_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u113_l1",
+                    title = "Keluhan, Saling Memahami & Arah",
+                    subtitle = "Kosakata 抱怨, 彼此, 朝, dan 吵",
+                    grammarNote = "Dinamika percakapan & perselisihan: 抱怨 (bàoyuàn - mengeluh), 彼此 (bǐcǐ - satu sama lain), 朝 (cháo - menghadap/menuju), 吵 (chǎo - bising/bertengkar).",
+                    newWords = listOf(
+                        Word("w113_1", "抱怨", "bàoyuàn", "Mengeluh", "Kata Kerja", "遇到问题应该想办法，而不是抱怨。", "Yùdào wèntí yīnggāi xiǎng bànfǎ, ér búshì bàoyuàn.", "Menghadapi masalah lebih baik mencari solusi daripada terus mengeluh.", hskLevel = 5),
+                        Word("w113_2", "彼此", "bǐcǐ", "Satu sama lain", "Kata Ganti", "好朋友之间应该彼此理解、互相支持。", "Hǎopéngyou zhījiān yīnggāi bǐcǐ lǐjiě, hùxiāng zhīchí.", "Sahabat sejati hendaknya saling memahami dan mendukung satu sama lain.", hskLevel = 5),
+                        Word("w113_3", "朝", "cháo", "Menghadap / menuju", "Kata Depan", "这间房间的窗户朝南，非常明亮。", "Zhè jiān fángjiān de chuānghu cháo nán, fēicháng míngliàng.", "Jendela kamar ini menghadap ke selatan sehingga sangat terang.", hskLevel = 5),
+                        Word("w113_4", "吵", "chǎo", "Bising / bertengkar", "Kata Sifat", "外面太吵了，我们先关上窗户吧。", "Wàimiàn tài chǎo le, wǒmen xiān guān shang chuānghu ba.", "Di luar terlalu bising, mari kita tutup jendela sebentar.", hskLevel = 5)
+                    ),
+                    exercises = bab113Stage1Part1Exercises,
+                    exercisesPart1 = bab113Stage1Part1Exercises,
+                    exercisesPart2 = bab113Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u113_l2",
+                    title = "Latar Masalah, Hal Penting & Klarifikasi",
+                    subtitle = "Kosakata 此前, 大事, 搞, dan 怪",
+                    grammarNote = "Klarifikasi masalah: 此前 (cǐqián - sebelum ini), 大事 (dàshì - urusan penting), 搞 (gǎo - mengurus/memahami), 怪 (guài - menyalahkan/aneh).",
+                    newWords = listOf(
+                        Word("w113_5", "此前", "cǐqián", "Sebelum ini", "Kata Benda", "此前我从未去过这座海滨城市。", "Cǐqián wǒ cóngwèi qùguo zhè zuò hǎibīn chéngshì.", "Sebelum ini saya belum pernah mengunjungi kota pesisir ini.", hskLevel = 5),
+                        Word("w113_6", "大事", "dàshì", "Hal penting / urusan besar", "Kata Benda", "选择大学专业是人生中的一件大事。", "Xuǎnzé dàxué zhuānyè shì rénshēng zhōng de yí jiàn dàshì.", "Memilih jurusan kuliah adalah hal penting dalam hidup kita.", hskLevel = 5),
+                        Word("w113_7", "搞", "gǎo", "Mengurus / melakukan", "Kata Kerja", "行动之前要先搞清楚问题的原因。", "Xíngdòng zhīqián yào xiān gǎo qīngchu wèntí de yuányīn.", "Kita harus memahami akar masalahnya terlebih dahulu sebelum bertindak.", hskLevel = 5),
+                        Word("w113_8", "怪", "guài", "Menyalahkan / aneh", "Kata Kerja", "这件事都怪我，别怪他了。", "Zhè jiàn shì dōu guài wǒ, bié guài tā le.", "Kejadian ini sepenuhnya salahku, jangan menyalahkan dia.", hskLevel = 5)
+                    ),
+                    exercises = bab113Stage2Part1Exercises,
+                    exercisesPart1 = bab113Stage2Part1Exercises,
+                    exercisesPart2 = bab113Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u113_l3",
+                    title = "Meredakan Ketegangan & Resolusi Konflik",
+                    subtitle = "Kosakata 缓解, 类型, 骂, dan 矛盾",
+                    grammarNote = "Resolusi & komunikasi damai: 缓解 (huǎnjiě - meredakan), 类型 (lèixíng - jenis/tipe), 骂 (mà - memarahi), 矛盾 (máodùn - konflik/kontradiksi).",
+                    newWords = listOf(
+                        Word("w113_9", "缓解", "huǎnjiě", "Meredakan / meringankan", "Kata Kerja", "听轻音乐能够有效缓解工作压力。", "Tīng qīngyīnyuè nénggòu yǒuxiào huǎnjiě gōngzuò yālì.", "Mendengarkan musik lembut dapat meredakan tekanan setelah bekerja.", hskLevel = 5),
+                        Word("w113_10", "类型", "lèixíng", "Jenis / tipe", "Kata Benda", "周末你最喜欢看什么类型的电影？", "Zhōumò nǐ zuì xǐhuan kàn shénme lèixíng de diànyǐng?", "Film jenis apa yang paling sering kamu tonton saat akhir pekan?", hskLevel = 5),
+                        Word("w113_11", "骂", "mà", "Memarahi", "Kata Kerja", "孩子犯错时不要急着骂，要耐心引导。", "Háizi fàncuò shí búyào jízhe mà, yào nàixīn yǐndǎo.", "Ketika anak berbuat salah, jangan langsung memarahi, bimbinglah dengan sabar.", hskLevel = 5),
+                        Word("w113_12", "矛盾", "máodùn", "Konflik / kontradiksi", "Kata Benda", "坦诚沟通是化解矛盾最好的办法。", "Tǎnchéng gōutōng shì huàjiě máodùn zuì hǎo de bànfǎ.", "Komunikasi yang jujur adalah cara terbaik menyelesaikan konflik.", hskLevel = 5)
+                    ),
+                    exercises = bab113Stage3Part1Exercises,
+                    exercisesPart1 = bab113Stage3Part1Exercises,
+                    exercisesPart2 = bab113Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u113_l4",
+                    title = "Kepemilikan, Kehati-hatian & Rutinitas",
+                    subtitle = "Kosakata 扇, 属于, 碎, dan 通常",
+                    grammarNote = "Aksi & kebiasaan: 扇 (shān - mengipasi), 属于 (shǔyú - milik/termasuk), 碎 (suì - pecah berkeping), 通常 (tōngcháng - biasanya).",
+                    newWords = listOf(
+                        Word("w113_13", "扇", "shān", "Mengipasi", "Kata Kerja", "夏夜奶奶坐在院子里轻轻扇风。", "Xiàyè nǎinai zuò zài yuànzi lǐ qīngqīng shān fēng.", "Malam musim panas nenek duduk di halaman sambil mengipasi angin.", hskLevel = 5),
+                        Word("w113_14", "属于", "shǔyú", "Milik / termasuk", "Kata Kerja", "今天的胜利属于团队的每一位成员。", "Jīntiān de shènglì shǔyú tuánduì de měi yí wèi chéngyuán.", "Kemenangan hari ini adalah milik seluruh anggota tim.", hskLevel = 5),
+                        Word("w113_15", "碎", "suì", "Pecah berkeping", "Kata Sifat", "玻璃杯掉在地上摔碎了。", "Bōlibēi diào zài dìshang shuāi suì le.", "Gelas kaca itu jatuh ke lantai dan langsung pecah berkeping.", hskLevel = 5),
+                        Word("w113_16", "通常", "tōngcháng", "Biasanya / umumnya", "Kata Keterangan", "工作日我通常早上六点准时起床。", "Gōngzuòrì wǒ tōngcháng zǎoshang liùdiǎn zhǔnshí qǐchuáng.", "Pada hari kerja saya biasanya bangun pukul enam pagi.", hskLevel = 5)
+                    ),
+                    exercises = bab113Stage4Part1Exercises,
+                    exercisesPart1 = bab113Stage4Part1Exercises,
+                    exercisesPart2 = bab113Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u113_l5",
+                    title = "Pengembalian, Perjuangan & Kepatuhan Aturan",
+                    subtitle = "Kosakata 退还, 运气, 争取, dan 遵守",
+                    grammarNote = "Ketertiban & tekad: 退还 (tuìhuán - mengembalikan uang), 运气 (yùnqi - keberuntungan), 争取 (zhēngqǔ - memperjuangkan), 遵守 (zūnshǒu - mematuhi).",
+                    newWords = listOf(
+                        Word("w113_17", "退还", "tuìhuán", "Mengembalikan uang / refund", "Kata Kerja", "商店已经全额退还了取消的订单费用。", "Shāngdiàn yǐjīng quán'é tuìhuán le qǔxiāo de dìngdān fèiyòng.", "Toko telah mengembalikan seluruh uang pesanan yang dibatalkan.", hskLevel = 5),
+                        Word("w113_18", "运气", "yùnqi", "Keberuntungan", "Kata Benda", "成功不仅靠运气，更要靠努力。", "Chénggōng bùjǐn kào yùnqi, gèng yào kào nǔlì.", "Keberhasilan tidak hanya bergantung pada keberuntungan, melainkan kerja keras.", hskLevel = 5),
+                        Word("w113_19", "争取", "zhēngqǔ", "Berusaha meraih", "Kata Kerja", "我们争取在月底之前完成这项任务。", "Wǒmen zhēngqǔ zài yuèdǐ zhīqián wánchéng zhè xiàng rènwu.", "Kami akan berusaha maksimal menyelesaikan proyek sebelum akhir bulan.", hskLevel = 5),
+                        Word("w113_20", "遵守", "zūnshǒu", "Mematuhi", "Kata Kerja", "每个人都应该自觉遵守交通规则。", "Měige rén dōu yīnggāi zìjué zūnshǒu jiāotōng guīzé.", "Setiap warga wajib mematuhi peraturan lalu lintas demi keselamatan.", hskLevel = 5)
+                    ),
+                    exercises = bab113Stage5Part1Exercises,
+                    exercisesPart1 = bab113Stage5Part1Exercises,
+                    exercisesPart2 = bab113Stage5Part2Exercises
+                )
+            )
         )
     )
 }
