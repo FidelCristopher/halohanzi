@@ -56,6 +56,7 @@ import com.example.chineselearning.ui.theme.DeepNavy
 import com.example.chineselearning.ui.theme.NunitoFontFamily
 import kotlin.math.PI
 import kotlin.math.cos
+import kotlin.math.hypot
 import kotlin.math.sin
 
 /**
@@ -74,7 +75,7 @@ enum class IslandEra(
 }
 
 /**
- * Rich 2.5D archipelago palette & metadata for each chapter island.
+ * Distinct per-chapter biome palette & metadata so EVERY island looks unmistakably unique!
  */
 data class IslandWorldTheme(
     val unitNumber: Int,
@@ -107,6 +108,43 @@ data class IslandWorldTheme(
     val activeHexTint: Color,
     val activeHexIconTint: Color
 )
+
+/**
+ * Geometric definition of a single sculpted archipelago island so every land prop
+ * is mathematically guaranteed to sit INSIDE the island terrain (never floating on water!).
+ */
+private data class IslandBody(
+    val cx: Float,
+    val cy: Float,
+    val rx: Float,
+    val ry: Float,
+    val seed: Float,
+    val cliffDepthDp: Float
+) {
+    /**
+     * Returns a point strictly inside this island's organic boundary at [angleDeg] and [radiusFrac] (0f..0.72f).
+     */
+    fun pointInside(angleDeg: Float, radiusFrac: Float): Offset {
+        val rad = angleDeg * PI.toFloat() / 180f
+        val safeFrac = radiusFrac.coerceIn(0f, 0.72f)
+        val wobble = 1f +
+            0.08f * sin(rad * 3f + seed) +
+            0.04f * cos(rad * 5f - seed * 0.8f)
+        return Offset(
+            x = cx + cos(rad) * rx * safeFrac * wobble,
+            y = cy + sin(rad) * ry * safeFrac * wobble
+        )
+    }
+
+    /**
+     * Checks whether [pt] is safely inside this island's plateau with margin.
+     */
+    fun containsSafely(pt: Offset, marginFrac: Float = 0.78f): Boolean {
+        val dx = (pt.x - cx) / (rx * marginFrac)
+        val dy = (pt.y - cy) / (ry * marginFrac)
+        return (dx * dx + dy * dy) <= 1f
+    }
+}
 
 /**
  * Exact horizontal normalized X positions for stage nodes along the serpentine archipelago road.
@@ -159,18 +197,14 @@ val RoundedHexagonShape = GenericShape { size, _ ->
             curr.x + (next.x - curr.x) * cornerFrac,
             curr.y + (next.y - curr.y) * cornerFrac
         )
-        if (i == 0) {
-            moveTo(pStart.x, pStart.y)
-        } else {
-            lineTo(pStart.x, pStart.y)
-        }
+        if (i == 0) moveTo(pStart.x, pStart.y) else lineTo(pStart.x, pStart.y)
         quadraticTo(curr.x, curr.y, pEnd.x, pEnd.y)
     }
     close()
 }
 
 /**
- * Registry mapping every chapter (Bab 1..275) to its unique Island World identity & biome palette.
+ * Registry mapping every chapter (Bab 1..275) to a DISTINCT biome palette & Island World identity.
  */
 object IslandWorldRegistry {
 
@@ -182,14 +216,14 @@ object IslandWorldRegistry {
         4 to "Pulau Sungai Jernih",
         5 to "Pulau Desa Kayu Perdana",
         6 to "Pulau Teluk Kelapa",
-        7 to "Pulau Kebun Buah Tropis",
+        7 to "Pulau Kebun Buah & Tomat",
         8 to "Pulau Pasar Perahu",
         9 to "Pulau Bukit Kincir Angin",
-        10 to "Pulau Taman Bunga Liar",
+        10 to "Pulau Taman Bunga Sakura",
         11 to "Pulau Danau Teratai",
         12 to "Pulau Pantai Mercusuar",
         13 to "Pulau Dermaga Nelayan",
-        14 to "Pulau Hutan Pinus Muda",
+        14 to "Pulau Hutan Pinus Salju",
         15 to "Pulau Lembah Pelangi",
         16 to "Pulau Gerbang Fajar",
 
@@ -287,219 +321,327 @@ object IslandWorldRegistry {
         else -> IslandEra.ERA_6_MYTHIC_COSMOS
     }
 
+    private data class BiomeSwatch(
+        val bannerStart: Color,
+        val bannerMid: Color,
+        val bannerEnd: Color,
+        val bannerAccent: Color,
+        val landHighlight: Color,
+        val landTop: Color,
+        val landPatch: Color,
+        val landDark: Color,
+        val cliffLight: Color,
+        val cliffFront: Color,
+        val cliffShadow: Color,
+        val propPrimary: Color,
+        val propSecondary: Color,
+        val treeLight: Color,
+        val treeDark: Color
+    )
+
     fun themeForUnit(
         unitNumber: Int,
         fallbackTitle: String = "Pulau Bab $unitNumber"
     ): IslandWorldTheme {
         val era = eraForUnit(unitNumber)
         val name = curatedIslandNames[unitNumber] ?: "Pulau $fallbackTitle"
-        val variant = unitNumber % 3
 
-        return when (era) {
-            IslandEra.ERA_1_NATURAL_DAWN -> {
-                val isCoastalSand = unitNumber == 6 || unitNumber == 12
-                IslandWorldTheme(
-                    unitNumber = unitNumber,
-                    islandName = name,
-                    era = era,
-                    bannerStart = Color(0xFF1F4A14),
-                    bannerMid = Color(0xFF285C1B),
-                    bannerEnd = Color(0xFF347323),
-                    bannerAccent = Color(0xFFA8F060),
-                    bannerSubtitleColor = Color(0xFFD5E9CE),
-                    oceanColor = Color(0xFF29ACE6),
-                    oceanWaveColor = Color(0xFF1D96CF),
-                    shallowHaloColor = Color(0xFF56C9F5),
-                    landHighlight = Color(0xFFBBE665),
-                    landTop = when {
-                        isCoastalSand -> Color(0xFFA7D449)
-                        variant == 1 -> Color(0xFF9ED142)
-                        else -> Color(0xFF99CC3B)
-                    },
-                    landPatch = if (isCoastalSand) Color(0xFFEBD08D) else Color(0xFF86BB2E),
-                    landDark = Color(0xFF6FA320),
-                    cliffLight = Color(0xFFC48646),
-                    cliffFront = Color(0xFFA86E32),
-                    cliffShadow = Color(0xFF7D4D1E),
-                    roadFill = Color(0xFFF7E3C6),
-                    roadBorder = Color(0xFFDFC39D),
-                    roadDash = Color(0xFFB58A5E),
-                    bridgeWood = Color(0xFFB87643),
-                    bridgeRail = Color(0xFF8C5226),
-                    propPrimary = Color(0xFFC86424),
-                    propSecondary = Color(0xFF7D8A99),
-                    treeLight = Color(0xFF73A836),
-                    treeDark = Color(0xFF4F7A22),
-                    activeHexTint = Color(0xFFF3E8FF),
-                    activeHexIconTint = Color(0xFF7C3AED)
+        // Rich, unmistakably different biome swatch per chapter!
+        val swatch = when (era) {
+            IslandEra.ERA_1_NATURAL_DAWN -> when (unitNumber) {
+                1 -> BiomeSwatch( // Embun Pagi — fresh lime meadow
+                    Color(0xFF1F4A14), Color(0xFF285C1B), Color(0xFF347323), Color(0xFFA8F060),
+                    Color(0xFFBBE665), Color(0xFF99CC3B), Color(0xFF84B82E), Color(0xFF6B9E1E),
+                    Color(0xFFC48646), Color(0xFFA86E32), Color(0xFF7D4D1E),
+                    Color(0xFFC86424), Color(0xFF7D8A99), Color(0xFF73A836), Color(0xFF4F7A22)
+                )
+                2 -> BiomeSwatch( // Padang Rumput Hijau — emerald mint pasture
+                    Color(0xFF15523A), Color(0xFF1C6B4B), Color(0xFF24855E), Color(0xFF95F5C2),
+                    Color(0xFF9FE38E), Color(0xFF74C967), Color(0xFF5EB354), Color(0xFF479440),
+                    Color(0xFFC9A173), Color(0xFFA88055), Color(0xFF7D5C38),
+                    Color(0xFFD96E32), Color(0xFF8C6239), Color(0xFF56B35F), Color(0xFF3A8542)
+                )
+                3 -> BiomeSwatch( // Lembah Bambu — deep jade bamboo valley
+                    Color(0xFF164A32), Color(0xFF1F6344), Color(0xFF297D57), Color(0xFFB5F279),
+                    Color(0xFF8AD47D), Color(0xFF5BB35E), Color(0xFF47964B), Color(0xFF367A3A),
+                    Color(0xFF95A39B), Color(0xFF75857C), Color(0xFF536159),
+                    Color(0xFF3A8536), Color(0xFF8C98A6), Color(0xFF49A84C), Color(0xFF2E7831)
+                )
+                4 -> BiomeSwatch( // Sungai Jernih — aqua teal riverlands
+                    Color(0xFF124D5C), Color(0xFF19667A), Color(0xFF228199), Color(0xFF8CF0FF),
+                    Color(0xFF9AE0B5), Color(0xFF6CC998), Color(0xFF53B082), Color(0xFF3E9169),
+                    Color(0xFF8CA4B3), Color(0xFF6E8899), Color(0xFF4F6675),
+                    Color(0xFFB8632C), Color(0xFF56C9F5), Color(0xFF4EB888), Color(0xFF338A64)
+                )
+                5 -> BiomeSwatch( // Desa Kayu Perdana — warm autumn ochre hills
+                    Color(0xFF6B3E16), Color(0xFF874F1E), Color(0xFFA36126), Color(0xFFFFD875),
+                    Color(0xFFE8D574), Color(0xFFD4BA50), Color(0xFFBFA13B), Color(0xFFA38529),
+                    Color(0xFFC4794B), Color(0xFFA65E34), Color(0xFF7D4220),
+                    Color(0xFFB55D28), Color(0xFFFF8C42), Color(0xFFCC7A29), Color(0xFF9E5518)
+                )
+                6 -> BiomeSwatch( // Teluk Kelapa — GOLDEN TROPICAL SAND BEACH!
+                    Color(0xFF7A5314), Color(0xFF996A1C), Color(0xFFB88125), Color(0xFFFFE58F),
+                    Color(0xFFFFEAB0), Color(0xFFF2D488), Color(0xFFE0BD6C), Color(0xFFC7A150),
+                    Color(0xFFD9AE73), Color(0xFFBF9256), Color(0xFF966E3A),
+                    Color(0xFFD9843B), Color(0xFF56CCF2), Color(0xFF5BB53C), Color(0xFF3E8526)
+                )
+                7 -> BiomeSwatch( // Kebun Buah & Tomat — RICH RED-SOIL ORCHARD & TOMATO FARM!
+                    Color(0xFF7D241C), Color(0xFF9E2F24), Color(0xFFBF3B2E), Color(0xFFFFD166),
+                    Color(0xFFAED95B), Color(0xFF8BBF3B), Color(0xFFD97254), Color(0xFF6A9428),
+                    Color(0xFFC76B4B), Color(0xFFA85236), Color(0xFF7D3822),
+                    Color(0xFFE63946), Color(0xFFFF9F1C), Color(0xFF69A832), Color(0xFF46781E)
+                )
+                8 -> BiomeSwatch( // Pasar Perahu — warm terracotta Mediterranean plaza
+                    Color(0xFF7A351E), Color(0xFF994528), Color(0xFFB85633), Color(0xFFFFD685),
+                    Color(0xFFF5D5A6), Color(0xFFE3BA84), Color(0xFFCCA06A), Color(0xFFB08450),
+                    Color(0xFFB39B84), Color(0xFF947D68), Color(0xFF6E5A49),
+                    Color(0xFFE94F37), Color(0xFF3A86FF), Color(0xFF68A347), Color(0xFF48782E)
+                )
+                9 -> BiomeSwatch( // Bukit Kincir Angin — GOLDEN WHEAT & SUNFLOWER HILLS!
+                    Color(0xFF785A10), Color(0xFF967216), Color(0xFFB58C1E), Color(0xFFFFF08A),
+                    Color(0xFFFFEA8A), Color(0xFFEBC954), Color(0xFFD6B13E), Color(0xFFBA962B),
+                    Color(0xFFC98A4E), Color(0xFFAD6F36), Color(0xFF855222),
+                    Color(0xFFC84B31), Color(0xFFFFD166), Color(0xFF78A83B), Color(0xFF547D26)
+                )
+                10 -> BiomeSwatch( // Taman Bunga Sakura — SAKURA PINK & LAVENDER MEADOW!
+                    Color(0xFF6E2B5B), Color(0xFF8C3975), Color(0xFFAB498F), Color(0xFFFFCCE5),
+                    Color(0xFFFAD4E8), Color(0xFFEBB4D2), Color(0xFFD998BE), Color(0xFFC27CA6),
+                    Color(0xFFC9A6B5), Color(0xFFA88595), Color(0xFF826271),
+                    Color(0xFFE06D94), Color(0xFFB388FF), Color(0xFFFF85B3), Color(0xFFD95B8A)
+                )
+                11 -> BiomeSwatch( // Danau Teratai — serene turquoise lotus sanctuary
+                    Color(0xFF14544E), Color(0xFF1B6E66), Color(0xFF248A80), Color(0xFFFFB8D6),
+                    Color(0xFF8AE0C8), Color(0xFF5DC4AA), Color(0xFF47A890), Color(0xFF358A75),
+                    Color(0xFF78A199), Color(0xFF5C827B), Color(0xFF42635D),
+                    Color(0xFFFF85B3), Color(0xFF47C5EC), Color(0xFF46A884), Color(0xFF2E7D60)
+                )
+                12 -> BiomeSwatch( // Pantai Mercusuar — bright ivory sand & coral cliffs
+                    Color(0xFF802B26), Color(0xFFA13832), Color(0xFFC2463E), Color(0xFFFFE599),
+                    Color(0xFFFFF2CC), Color(0xFFF2DDA6), Color(0xFFDFC588), Color(0xFFC7AA6D),
+                    Color(0xFFD9876C), Color(0xFFBA6B52), Color(0xFF8F4C38),
+                    Color(0xFFE0483E), Color(0xFFFFE066), Color(0xFF5EA844), Color(0xFF407D2B)
+                )
+                13 -> BiomeSwatch( // Dermaga Nelayan — Nordic slate coastal cliffs
+                    Color(0xFF1E4363), Color(0xFF275880), Color(0xFF326E9E), Color(0xFFA6E1FF),
+                    Color(0xFFA9D1AE), Color(0xFF86B88E), Color(0xFF6FA178), Color(0xFF588761),
+                    Color(0xFF8C9BA8), Color(0xFF6D7D8C), Color(0xFF505E6B),
+                    Color(0xFF3A7CA5), Color(0xFFFF9F1C), Color(0xFF548A62), Color(0xFF3A6646)
+                )
+                14 -> BiomeSwatch( // Hutan Pinus Salju — FROSTED SNOWY ALPINE ISLAND!
+                    Color(0xFF1D4961), Color(0xFF265F7D), Color(0xFF327699), Color(0xFFD4F5FF),
+                    Color(0xFFF2FAFF), Color(0xFFD8EFF7), Color(0xFFBEDEEB), Color(0xFF9EC7D9),
+                    Color(0xFF8A9BA8), Color(0xFF697B8A), Color(0xFF4C5B69),
+                    Color(0xFF9C5221), Color(0xFFE0F7FA), Color(0xFF4D947E), Color(0xFF326B5A)
+                )
+                15 -> BiomeSwatch( // Lembah Pelangi — vivid pastel spring crystal meadow
+                    Color(0xFF4A2B7A), Color(0xFF613B9C), Color(0xFF794CBD), Color(0xFFFFE66D),
+                    Color(0xFFC2F09C), Color(0xFF99DE73), Color(0xFF82C961), Color(0xFF69B04A),
+                    Color(0xFFA898C4), Color(0xFF8A7AA6), Color(0xFF695A82),
+                    Color(0xFFFF595E), Color(0xFF9B5DE5), Color(0xFF66C76B), Color(0xFF469E4B)
+                )
+                else -> BiomeSwatch( // Bab 16 Gerbang Fajar — sunrise imperial amber-gold
+                    Color(0xFF802A1B), Color(0xFFA33724), Color(0xFFC4462F), Color(0xFFFFE07D),
+                    Color(0xFFFFD89C), Color(0xFFF0BC73), Color(0xFFDBA056), Color(0xFFBF833D),
+                    Color(0xFFC97255), Color(0xFFA8583B), Color(0xFF7D3C25),
+                    Color(0xFFC83E31), Color(0xFFF2C14E), Color(0xFFD97C32), Color(0xFFA6551B)
                 )
             }
 
-            IslandEra.ERA_2_ANCIENT_PREHISTORIC -> IslandWorldTheme(
-                unitNumber = unitNumber,
-                islandName = name,
-                era = era,
-                bannerStart = Color(0xFF5A3114),
-                bannerMid = Color(0xFF73401B),
-                bannerEnd = Color(0xFF8A4F22),
-                bannerAccent = Color(0xFFFFCF6E),
-                bannerSubtitleColor = Color(0xFFF2DEC8),
-                oceanColor = Color(0xFF2BA8D8),
-                oceanWaveColor = Color(0xFF1F92BF),
-                shallowHaloColor = Color(0xFF62C8EB),
-                landHighlight = Color(0xFFC2DC6A),
-                landTop = if (variant == 1) Color(0xFFA9C94A) else Color(0xFF9DC244),
-                landPatch = Color(0xFF88AB34),
-                landDark = Color(0xFF6E8F24),
-                cliffLight = Color(0xFFCE8450),
-                cliffFront = Color(0xFFB36B3B),
-                cliffShadow = Color(0xFF824822),
-                roadFill = Color(0xFFF6E2BE),
-                roadBorder = Color(0xFFDDC091),
-                roadDash = Color(0xFFAE7F4E),
-                bridgeWood = Color(0xFFAD6C3A),
-                bridgeRail = Color(0xFF7D4921),
-                propPrimary = Color(0xFFD4742E),
-                propSecondary = Color(0xFF8E939C),
-                treeLight = Color(0xFF72A336),
-                treeDark = Color(0xFF4D7520),
-                activeHexTint = Color(0xFFFFF1E0),
-                activeHexIconTint = Color(0xFFD97706)
-            )
+            IslandEra.ERA_2_ANCIENT_PREHISTORIC -> when (unitNumber % 5) {
+                0 -> BiomeSwatch( // Warm Savana Orange
+                    Color(0xFF6E3814), Color(0xFF8C491B), Color(0xFFA85B24), Color(0xFFFFD57A),
+                    Color(0xFFF0C975), Color(0xFFDEB057), Color(0xFFC9963E), Color(0xFFAD7C2A),
+                    Color(0xFFC97B47), Color(0xFFA85E30), Color(0xFF7D411D),
+                    Color(0xFFD4742E), Color(0xFFFFD166), Color(0xFF87A836), Color(0xFF628022)
+                )
+                1 -> BiomeSwatch( // Volcanic Basalt & Ember
+                    Color(0xFF4A2522), Color(0xFF63322D), Color(0xFF7D403A), Color(0xFFFF9E5E),
+                    Color(0xFFA89B96), Color(0xFF8C7E79), Color(0xFF736560), Color(0xFF5C4F4B),
+                    Color(0xFF756864), Color(0xFF594D4A), Color(0xFF3E3533),
+                    Color(0xFFFF6D00), Color(0xFFFFD166), Color(0xFF6D8C46), Color(0xFF4E6930)
+                )
+                2 -> BiomeSwatch( // Megalithic Mossy Stone
+                    Color(0xFF3B4D36), Color(0xFF4D6646), Color(0xFF618059), Color(0xFFD4F29E),
+                    Color(0xFFB5CF7E), Color(0xFF95B35D), Color(0xFF7E9C48), Color(0xFF668236),
+                    Color(0xFFA3A8A1), Color(0xFF838A81), Color(0xFF60665E),
+                    Color(0xFF8A95A2), Color(0xFFD4742E), Color(0xFF6A943E), Color(0xFF4B6E29)
+                )
+                3 -> BiomeSwatch( // Prehistoric Canyon Red-Sand
+                    Color(0xFF75301C), Color(0xFF943E25), Color(0xFFB34D2F), Color(0xFFFFCF87),
+                    Color(0xFFF2BE96), Color(0xFFE09F72), Color(0xFFC98457), Color(0xFFAD6B42),
+                    Color(0xFFC4684B), Color(0xFFA34F36), Color(0xFF7A3622),
+                    Color(0xFFA65E2E), Color(0xFF3FA7D6), Color(0xFF7CA344), Color(0xFF587A2C)
+                )
+                else -> BiomeSwatch( // Jungle Fern Swamp
+                    Color(0xFF1F4F38), Color(0xFF29694B), Color(0xFF34825E), Color(0xFFA6F5B8),
+                    Color(0xFF94D685), Color(0xFF6CB865), Color(0xFF559E50), Color(0xFF40823C),
+                    Color(0xFF8C7B65), Color(0xFF6E5E4B), Color(0xFF4F4234),
+                    Color(0xFFD98236), Color(0xFF52D1F2), Color(0xFF48A352), Color(0xFF2E7537)
+                )
+            }
 
-            IslandEra.ERA_3_CLASSICAL_WONDERS -> IslandWorldTheme(
-                unitNumber = unitNumber,
-                islandName = name,
-                era = era,
-                bannerStart = Color(0xFF7A4B12),
-                bannerMid = Color(0xFF996018),
-                bannerEnd = Color(0xFFB57622),
-                bannerAccent = Color(0xFFFFE082),
-                bannerSubtitleColor = Color(0xFFF7E7C8),
-                oceanColor = Color(0xFF28A4DC),
-                oceanWaveColor = Color(0xFF1D8EC4),
-                shallowHaloColor = Color(0xFF5ECAF2),
-                landHighlight = Color(0xFFF7DC99),
-                landTop = if (variant == 1) Color(0xFFEAC878) else Color(0xFFE6C16E),
-                landPatch = Color(0xFFD9B058),
-                landDark = Color(0xFFC2953E),
-                cliffLight = Color(0xFFCF914F),
-                cliffFront = Color(0xFFB5783A),
-                cliffShadow = Color(0xFF875321),
-                roadFill = Color(0xFFFFF2D6),
-                roadBorder = Color(0xFFE3C898),
-                roadDash = Color(0xFFB88C50),
-                bridgeWood = Color(0xFFC28240),
-                bridgeRail = Color(0xFF915C26),
-                propPrimary = Color(0xFFD9A243),
-                propSecondary = Color(0xFFC84B31),
-                treeLight = Color(0xFF6FA84B),
-                treeDark = Color(0xFF4A7F2E),
-                activeHexTint = Color(0xFFFFF6DC),
-                activeHexIconTint = Color(0xFFD97706)
-            )
+            IslandEra.ERA_3_CLASSICAL_WONDERS -> when (unitNumber % 5) {
+                1 -> BiomeSwatch( // Golden Sphinx Desert
+                    Color(0xFF7A4B12), Color(0xFF996018), Color(0xFFB57622), Color(0xFFFFE082),
+                    Color(0xFFFFE49E), Color(0xFFF0C973), Color(0xFFDDB154), Color(0xFFC4963B),
+                    Color(0xFFD49650), Color(0xFFB5783A), Color(0xFF875321),
+                    Color(0xFFE5B552), Color(0xFF52D1F2), Color(0xFF6FA84B), Color(0xFF4A7F2E)
+                )
+                2 -> BiomeSwatch( // Imperial Crimson & Jade Dynasty
+                    Color(0xFF7A1F1F), Color(0xFF9C2929), Color(0xFFBD3535), Color(0xFFFFE082),
+                    Color(0xFFAEE092), Color(0xFF87C46C), Color(0xFF6FA856), Color(0xFF568C40),
+                    Color(0xFFC49B7A), Color(0xFFA37B5C), Color(0xFF7A593F),
+                    Color(0xFFC83E31), Color(0xFFF2C14E), Color(0xFF5EA853), Color(0xFF3D7D35)
+                )
+                3 -> BiomeSwatch( // Misty Mountain Monastery (Cool Silver-Green)
+                    Color(0xFF2B4A54), Color(0xFF39616E), Color(0xFF487A8A), Color(0xFFC4F0FF),
+                    Color(0xFFB8DED0), Color(0xFF92C4B4), Color(0xFF78AB9B), Color(0xFF5E8F80),
+                    Color(0xFF95A3AD), Color(0xFF758591), Color(0xFF54636E),
+                    Color(0xFFC84B31), Color(0xFFF2C14E), Color(0xFF58997B), Color(0xFF3A7057)
+                )
+                4 -> BiomeSwatch( // Terracotta & Silk Bazaar
+                    Color(0xFF7D3A21), Color(0xFF9E4B2C), Color(0xFFBF5D39), Color(0xFFFFD88A),
+                    Color(0xFFF5D2A4), Color(0xFFE3B67D), Color(0xFFCC9B60), Color(0xFFB08048),
+                    Color(0xFFC47F5A), Color(0xFFA36240), Color(0xFF784429),
+                    Color(0xFFD9534F), Color(0xFFF0AD4E), Color(0xFF6CA348), Color(0xFF4A782D)
+                )
+                else -> BiomeSwatch( // Porcelain Palace & Blossom Garden
+                    Color(0xFF28467A), Color(0xFF355C9E), Color(0xFF4372C2), Color(0xFFFFCCE0),
+                    Color(0xFFE8E4F7), Color(0xFFD2CEF0), Color(0xFFB8B3DE), Color(0xFF9D97C7),
+                    Color(0xFFA3A8BD), Color(0xFF8389A1), Color(0xFF61677D),
+                    Color(0xFF3A7CA5), Color(0xFFFF85B3), Color(0xFFFF85B3), Color(0xFFD45B89)
+                )
+            }
 
-            IslandEra.ERA_4_STEAMPUNK_MARITIME -> IslandWorldTheme(
-                unitNumber = unitNumber,
-                islandName = name,
-                era = era,
-                bannerStart = Color(0xFF14423C),
-                bannerMid = Color(0xFF1C5A52),
-                bannerEnd = Color(0xFF247066),
-                bannerAccent = Color(0xFFF5C156),
-                bannerSubtitleColor = Color(0xFFCDE9E4),
-                oceanColor = Color(0xFF2598CC),
-                oceanWaveColor = Color(0xFF1B82B3),
-                shallowHaloColor = Color(0xFF59BFE8),
-                landHighlight = Color(0xFFAAD96A),
-                landTop = if (variant == 1) Color(0xFF8CC44B) else Color(0xFF84BE44),
-                landPatch = Color(0xFF72A836),
-                landDark = Color(0xFF5B8C28),
-                cliffLight = Color(0xFFD18A52),
-                cliffFront = Color(0xFFBA733E),
-                cliffShadow = Color(0xFF874D24),
-                roadFill = Color(0xFFF3E2C5),
-                roadBorder = Color(0xFFD4BC96),
-                roadDash = Color(0xFF9B764F),
-                bridgeWood = Color(0xFF9C6639),
-                bridgeRail = Color(0xFF6E4422),
-                propPrimary = Color(0xFFC85A32),
-                propSecondary = Color(0xFFE0A938),
-                treeLight = Color(0xFF619C42),
-                treeDark = Color(0xFF3E6E28),
-                activeHexTint = Color(0xFFE3F7F4),
-                activeHexIconTint = Color(0xFF0F766E)
-            )
+            IslandEra.ERA_4_STEAMPUNK_MARITIME -> when (unitNumber % 4) {
+                0 -> BiomeSwatch( // Copper Brass Shipyard
+                    Color(0xFF14423C), Color(0xFF1C5A52), Color(0xFF247066), Color(0xFFF5C156),
+                    Color(0xFFAAD96A), Color(0xFF84BE44), Color(0xFF6FA334), Color(0xFF578524),
+                    Color(0xFFD18A52), Color(0xFFBA733E), Color(0xFF874D24),
+                    Color(0xFFC85A32), Color(0xFFE0A938), Color(0xFF619C42), Color(0xFF3E6E28)
+                )
+                1 -> BiomeSwatch( // Iron & Cobblestone Clockwork City
+                    Color(0xFF2A3B4D), Color(0xFF384F66), Color(0xFF476380), Color(0xFFFFD166),
+                    Color(0xFFD6CFC4), Color(0xFFBFB6A8), Color(0xFFA69C8E), Color(0xFF8C8274),
+                    Color(0xFF968577), Color(0xFF78685B), Color(0xFF574A40),
+                    Color(0xFFD99A2B), Color(0xFF3AAFA9), Color(0xFF5E8C61), Color(0xFF3F6642)
+                )
+                2 -> BiomeSwatch( // Golden Steam-Train Canyon
+                    Color(0xFF6B3A19), Color(0xFF8A4C22), Color(0xFFA85E2C), Color(0xFFFFE082),
+                    Color(0xFFF2D08C), Color(0xFFDFB567), Color(0xFFC79B4C), Color(0xFFAD8136),
+                    Color(0xFFC47A4B), Color(0xFFA35D33), Color(0xFF784020),
+                    Color(0xFFB83B28), Color(0xFFE0A938), Color(0xFF749E44), Color(0xFF51752B)
+                )
+                else -> BiomeSwatch( // Emerald Airship Highlands
+                    Color(0xFF174A47), Color(0xFF1F635F), Color(0xFF297D78), Color(0xFFFFD670),
+                    Color(0xFF94DBA8), Color(0xFF69BF84), Color(0xFF52A36C), Color(0xFF3D8554),
+                    Color(0xFFB5865E), Color(0xFF966945), Color(0xFF6E4B2E),
+                    Color(0xFFE05D44), Color(0xFFF5C758), Color(0xFF4EA66B), Color(0xFF32784A)
+                )
+            }
 
-            IslandEra.ERA_5_FUTURISTIC_NEON -> IslandWorldTheme(
-                unitNumber = unitNumber,
-                islandName = name,
-                era = era,
-                bannerStart = Color(0xFF122645),
-                bannerMid = Color(0xFF193763),
-                bannerEnd = Color(0xFF1F4B7E),
-                bannerAccent = Color(0xFF5CE1E6),
-                bannerSubtitleColor = Color(0xFFC5E4F7),
-                oceanColor = Color(0xFF2288C8),
-                oceanWaveColor = Color(0xFF1873AD),
-                shallowHaloColor = Color(0xFF54B6EB),
-                landHighlight = Color(0xFF8EE0B8),
-                landTop = Color(0xFF66C79A),
-                landPatch = Color(0xFF52B286),
-                landDark = Color(0xFF3B946B),
-                cliffLight = Color(0xFF7894B2),
-                cliffFront = Color(0xFF5C7794),
-                cliffShadow = Color(0xFF3C526B),
-                roadFill = Color(0xFFEAF7FA),
-                roadBorder = Color(0xFFBDE0EB),
-                roadDash = Color(0xFF63A8C4),
-                bridgeWood = Color(0xFF6287A8),
-                bridgeRail = Color(0xFF436382),
-                propPrimary = Color(0xFFE2F1F8),
-                propSecondary = Color(0xFF22C3D6),
-                treeLight = Color(0xFF52BF98),
-                treeDark = Color(0xFF338C6D),
-                activeHexTint = Color(0xFFE0F7FA),
-                activeHexIconTint = Color(0xFF0284C7)
-            )
+            IslandEra.ERA_5_FUTURISTIC_NEON -> when (unitNumber % 4) {
+                0 -> BiomeSwatch( // Eco-Cyber Mint Metropolis
+                    Color(0xFF122645), Color(0xFF193763), Color(0xFF1F4B7E), Color(0xFF5CE1E6),
+                    Color(0xFF8EE0B8), Color(0xFF66C79A), Color(0xFF52B286), Color(0xFF3B946B),
+                    Color(0xFF7894B2), Color(0xFF5C7794), Color(0xFF3C526B),
+                    Color(0xFFE2F1F8), Color(0xFF22C3D6), Color(0xFF52BF98), Color(0xFF338C6D)
+                )
+                1 -> BiomeSwatch( // Solar Desert Tech Hub
+                    Color(0xFF1C3559), Color(0xFF264878), Color(0xFF315B96), Color(0xFFFFD166),
+                    Color(0xFFFFE5A6), Color(0xFFEEC975), Color(0xFFD9B159), Color(0xFFBF9640),
+                    Color(0xFF8599B2), Color(0xFF667B94), Color(0xFF485A70),
+                    Color(0xFF1E88E5), Color(0xFF5CE1E6), Color(0xFF54B89B), Color(0xFF368A72)
+                )
+                2 -> BiomeSwatch( // Glacial Quantum Ice Lab
+                    Color(0xFF163A5F), Color(0xFF1E4F80), Color(0xFF2865A1), Color(0xFF99F3FF),
+                    Color(0xFFEBF7FF), Color(0xFFCDE8FA), Color(0xFFAED4F0), Color(0xFF8DBBE0),
+                    Color(0xFF7D9BB8), Color(0xFF5F7D99), Color(0xFF415B75),
+                    Color(0xFFFFFFFF), Color(0xFF00D4FF), Color(0xFF4EB8CC), Color(0xFF318699)
+                )
+                else -> BiomeSwatch( // Neon Violet Spaceport
+                    Color(0xFF251A4D), Color(0xFF34256B), Color(0xFF45328A), Color(0xFF66F7FF),
+                    Color(0xFFC4B8F2), Color(0xFFA294DE), Color(0xFF8878C7), Color(0xFF6E5EAD),
+                    Color(0xFF7D78A6), Color(0xFF5E5A85), Color(0xFF423F63),
+                    Color(0xFFFFFFFF), Color(0xFFFF5E99), Color(0xFF5CE1E6), Color(0xFF38A6B0)
+                )
+            }
 
-            IslandEra.ERA_6_MYTHIC_COSMOS -> IslandWorldTheme(
-                unitNumber = unitNumber,
-                islandName = name,
-                era = era,
-                bannerStart = Color(0xFF2C1B54),
-                bannerMid = Color(0xFF3E2773),
-                bannerEnd = Color(0xFF513494),
-                bannerAccent = Color(0xFFFFD875),
-                bannerSubtitleColor = Color(0xFFE0D4FA),
-                oceanColor = Color(0xFF497AD8),
-                oceanWaveColor = Color(0xFF3A67BF),
-                shallowHaloColor = Color(0xFF7CA7F2),
-                landHighlight = Color(0xFF9EE3C4),
-                landTop = Color(0xFF78CCA6),
-                landPatch = Color(0xFF62B590),
-                landDark = Color(0xFF4A9674),
-                cliffLight = Color(0xFF9E89C9),
-                cliffFront = Color(0xFF846EB0),
-                cliffShadow = Color(0xFF5D4885),
-                roadFill = Color(0xFFF9F1FF),
-                roadBorder = Color(0xFFDBC8F2),
-                roadDash = Color(0xFF9F82C7),
-                bridgeWood = Color(0xFFA388CC),
-                bridgeRail = Color(0xFF7A5FA3),
-                propPrimary = Color(0xFFFFD166),
-                propSecondary = Color(0xFF9B72E0),
-                treeLight = Color(0xFF5FC4A0),
-                treeDark = Color(0xFF3E9475),
-                activeHexTint = Color(0xFFF3EBFF),
-                activeHexIconTint = Color(0xFF7C3AED)
-            )
+            IslandEra.ERA_6_MYTHIC_COSMOS -> when (unitNumber % 4) {
+                0 -> BiomeSwatch( // Jade Celestial Cloud Palace
+                    Color(0xFF2C1B54), Color(0xFF3E2773), Color(0xFF513494), Color(0xFFFFD875),
+                    Color(0xFF9EE3C4), Color(0xFF78CCA6), Color(0xFF62B590), Color(0xFF4A9674),
+                    Color(0xFF9E89C9), Color(0xFF846EB0), Color(0xFF5D4885),
+                    Color(0xFFFFD166), Color(0xFF9B72E0), Color(0xFF5FC4A0), Color(0xFF3E9475)
+                )
+                1 -> BiomeSwatch( // Bioluminescent Amethyst Forest
+                    Color(0xFF3B185F), Color(0xFF512282), Color(0xFF682EA6), Color(0xFF80FFEA),
+                    Color(0xFFD6B3FF), Color(0xFFB58AF2), Color(0xFF9A6CD9), Color(0xFF7F52BD),
+                    Color(0xFF8C73B8), Color(0xFF6D5499), Color(0xFF4E3A73),
+                    Color(0xFF64FFDA), Color(0xFFFFD166), Color(0xFF64DFDF), Color(0xFF42A8B5)
+                )
+                2 -> BiomeSwatch( // Golden Phoenix Sun-Cloud Realm
+                    Color(0xFF6E2236), Color(0xFF8F2E47), Color(0xFFB03B59), Color(0xFFFFE58F),
+                    Color(0xFFFFE8B8), Color(0xFFF5CC84), Color(0xFFE0B163), Color(0xFFC79648),
+                    Color(0xFFC98B7D), Color(0xFFA86C5E), Color(0xFF7D4B40),
+                    Color(0xFFFF6B6B), Color(0xFFFFD166), Color(0xFFFF9F68), Color(0xFFD46A42)
+                )
+                else -> BiomeSwatch( // Starlight Ivory Sanctuary
+                    Color(0xFF1F2B5E), Color(0xFF2B3C80), Color(0xFF384EA3), Color(0xFFFFE599),
+                    Color(0xFFF5F2FF), Color(0xFFDFDAF5), Color(0xFFC7C0E8), Color(0xFFACA4D6),
+                    Color(0xFF9B9AC4), Color(0xFF7B7AA6), Color(0xFF5A5982),
+                    Color(0xFFFFD166), Color(0xFF7C4DFF), Color(0xFF78B7FA), Color(0xFF4E86C7)
+                )
+            }
         }
+
+        val (ocean, wave, halo, hexTint, hexIcon) = when (era) {
+            IslandEra.ERA_1_NATURAL_DAWN -> Quintuple(Color(0xFF29ACE6), Color(0xFF1D96CF), Color(0xFF56C9F5), Color(0xFFF3E8FF), Color(0xFF7C3AED))
+            IslandEra.ERA_2_ANCIENT_PREHISTORIC -> Quintuple(Color(0xFF2BA8D8), Color(0xFF1F92BF), Color(0xFF62C8EB), Color(0xFFFFF1E0), Color(0xFFD97706))
+            IslandEra.ERA_3_CLASSICAL_WONDERS -> Quintuple(Color(0xFF28A4DC), Color(0xFF1D8EC4), Color(0xFF5ECAF2), Color(0xFFFFF6DC), Color(0xFFD97706))
+            IslandEra.ERA_4_STEAMPUNK_MARITIME -> Quintuple(Color(0xFF2598CC), Color(0xFF1B82B3), Color(0xFF59BFE8), Color(0xFFE3F7F4), Color(0xFF0F766E))
+            IslandEra.ERA_5_FUTURISTIC_NEON -> Quintuple(Color(0xFF2288C8), Color(0xFF1873AD), Color(0xFF54B6EB), Color(0xFFE0F7FA), Color(0xFF0284C7))
+            IslandEra.ERA_6_MYTHIC_COSMOS -> Quintuple(Color(0xFF497AD8), Color(0xFF3A67BF), Color(0xFF7CA7F2), Color(0xFFF3EBFF), Color(0xFF7C3AED))
+        }
+
+        return IslandWorldTheme(
+            unitNumber = unitNumber,
+            islandName = name,
+            era = era,
+            bannerStart = swatch.bannerStart,
+            bannerMid = swatch.bannerMid,
+            bannerEnd = swatch.bannerEnd,
+            bannerAccent = swatch.bannerAccent,
+            bannerSubtitleColor = Color(0xFFF2F7F5),
+            oceanColor = ocean,
+            oceanWaveColor = wave,
+            shallowHaloColor = halo,
+            landHighlight = swatch.landHighlight,
+            landTop = swatch.landTop,
+            landPatch = swatch.landPatch,
+            landDark = swatch.landDark,
+            cliffLight = swatch.cliffLight,
+            cliffFront = swatch.cliffFront,
+            cliffShadow = swatch.cliffShadow,
+            roadFill = Color(0xFFF7E5CB),
+            roadBorder = Color(0xFFDFC49E),
+            roadDash = Color(0xFFB58A5E),
+            bridgeWood = Color(0xFFB87643),
+            bridgeRail = Color(0xFF8C5226),
+            propPrimary = swatch.propPrimary,
+            propSecondary = swatch.propSecondary,
+            treeLight = swatch.treeLight,
+            treeDark = swatch.treeDark,
+            activeHexTint = hexTint,
+            activeHexIconTint = hexIcon
+        )
     }
+
+    private data class Quintuple<A, B, C, D, E>(val first: A, val second: B, val third: C, val fourth: D, val fifth: E)
 }
 
 /**
- * Continuous seamless bright azure ocean canvas with gentle animated wave dashes behind the LazyColumn.
+ * Continuous seamless bright azure ocean canvas behind the LazyColumn.
  */
 @Composable
 fun IslandEraSkyOceanBackdrop(
@@ -565,8 +707,8 @@ fun IslandEraSkyOceanBackdrop(
 
 /**
  * Rich 2.5D Flat-Vector Archipelago Canvas for a single Bab (Chapter):
- * Features dimensional beveled cliffs with grass overhang, coastal foam rings, micro-terrain hills,
- * grass tufts, bushes, pebbles, roadside signposts, sea birds, drifting clouds, and animated landmarks!
+ * Every land asset is anchored mathematically inside its [IslandBody] (zero floating houses/bushes on water!)
+ * and every Bab displays its own distinct biome palette & rich themed landmark set!
  */
 @Composable
 fun ArchipelagoChapterCanvas(
@@ -582,7 +724,6 @@ fun ArchipelagoChapterCanvas(
         (ARCHIPELAGO_NODE_ROW_HEIGHT * safeNodeCount) +
         ARCHIPELAGO_CHAPTER_BOTTOM_MARGIN
 
-    // Lightweight 60fps animation phase for windmill blades, Steampunk gears, clouds, and bobbing boats
     val infiniteTransition = rememberInfiniteTransition(label = "islandLife_${theme.unitNumber}")
     val animCycle = infiniteTransition.animateFloat(
         initialValue = 0f,
@@ -616,127 +757,89 @@ fun ArchipelagoChapterCanvas(
                 )
             }
 
-            // 1. Subtle local wave dashes & foam sparkles in the open ocean
-            drawChapterWaterDetails(theme, w, h, phase)
-
-            // 2. Dimensional 2.5D archipelago islands with beveled cliffs, foam rings, & grass overhang
+            // Define exact geometric IslandBody instances so ALL land props sit strictly inside land!
             val upperPts = nodePoints.take(2)
-            drawLayeredArchipelagoIsland(
-                theme = theme,
-                cx = upperPts.map { it.x }.average().toFloat().coerceIn(w * 0.34f, w * 0.60f),
+            val upperIsland = IslandBody(
+                cx = upperPts.map { it.x }.average().toFloat().coerceIn(w * 0.40f, w * 0.56f),
                 cy = upperPts.map { it.y }.average().toFloat(),
-                rx = w * 0.43f,
-                ry = rowHeightPx * 1.10f,
+                rx = w * 0.44f,
+                ry = rowHeightPx * 1.12f,
                 seed = theme.unitNumber * 1.1f + 0.3f,
                 cliffDepthDp = 25f
             )
 
-            // Decorative side mini-islet on the right opposite the upper island
-            drawLayeredArchipelagoIsland(
-                theme = theme,
-                cx = w * 0.89f,
-                cy = topMarginPx + rowHeightPx * 1.55f,
-                rx = w * 0.20f,
-                ry = rowHeightPx * 0.44f,
+            val sideIslet = IslandBody(
+                cx = w * 0.88f,
+                cy = topMarginPx + rowHeightPx * 1.58f,
+                rx = w * 0.19f,
+                ry = rowHeightPx * 0.42f,
                 seed = theme.unitNumber * 1.7f + 2.1f,
                 cliffDepthDp = 21f
             )
 
-            // Center stepping islet (node 2)
-            if (safeNodeCount >= 3) {
+            val midIsland = if (safeNodeCount >= 3) {
                 val midPt = nodePoints[2]
-                drawLayeredArchipelagoIsland(
-                    theme = theme,
-                    cx = midPt.x - w * 0.03f,
+                IslandBody(
+                    cx = midPt.x - w * 0.02f,
                     cy = midPt.y + 4.dp.toPx(),
-                    rx = w * 0.23f,
+                    rx = w * 0.25f,
                     ry = rowHeightPx * 0.58f,
                     seed = theme.unitNumber * 2.3f + 0.9f,
                     cliffDepthDp = 20f
                 )
-                drawSeaRockIslet(
-                    theme = theme,
-                    cx = w * 0.85f,
-                    cy = midPt.y - 6.dp.toPx(),
-                    radius = 17.dp.toPx()
-                )
-            }
+            } else null
 
-            // Lower main archipelago island (nodes 3..end)
-            if (safeNodeCount >= 4) {
+            val lowerIsland = if (safeNodeCount >= 4) {
                 val lowerPts = nodePoints.drop(3)
                 val lowerMinY = lowerPts.first().y
                 val lowerMaxY = lowerPts.last().y
-                val lowerCenterY = (lowerMinY + lowerMaxY) / 2f
-                val lowerHalfH = ((lowerMaxY - lowerMinY) / 2f + rowHeightPx * 0.64f)
-                drawLayeredArchipelagoIsland(
-                    theme = theme,
+                IslandBody(
                     cx = w * 0.50f,
-                    cy = lowerCenterY,
+                    cy = (lowerMinY + lowerMaxY) / 2f,
                     rx = w * 0.46f,
-                    ry = lowerHalfH,
+                    ry = (lowerMaxY - lowerMinY) / 2f + rowHeightPx * 0.64f,
                     seed = theme.unitNumber * 3.1f + 1.4f,
                     cliffDepthDp = 26f
                 )
-                drawSeaRockIslet(
-                    theme = theme,
-                    cx = w * 0.10f,
-                    cy = lowerMinY - rowHeightPx * 0.16f,
-                    radius = 19.dp.toPx()
-                )
+            } else null
+
+            // 1. Open ocean wave dashes & sparkles
+            drawChapterWaterDetails(theme, w, h, phase)
+
+            // 2. Render all 2.5D layered islands
+            drawLayeredArchipelagoIsland(theme, upperIsland)
+            drawLayeredArchipelagoIsland(theme, sideIslet)
+            midIsland?.let {
+                drawLayeredArchipelagoIsland(theme, it)
+                drawSeaRockIslet(theme, w * 0.87f, it.cy - 6.dp.toPx(), 16.dp.toPx())
+            }
+            lowerIsland?.let {
+                drawLayeredArchipelagoIsland(theme, it)
+                drawSeaRockIslet(theme, w * 0.08f, nodePoints[3].y - rowHeightPx * 0.28f, 17.dp.toPx())
             }
 
-            // 3. Rich surface micro-details (grass tufts, layered bushes, pebbles, roadside signposts)
-            drawIslandMicroTerrainDetails(theme, w, topMarginPx, rowHeightPx, safeNodeCount)
+            // 3. Micro-terrain details anchored STRICTLY inside each island's safe interior!
+            drawIslandMicroTerrainDetails(theme, upperIsland, midIsland, lowerIsland, nodePoints)
 
-            // 4. Continuous winding cream road with soft drop shadow & crisp dashed center line
+            // 4. Continuous winding cream road with soft drop shadow & dashed center line
             val fullPathPoints = buildList {
-                if (hasPreviousChapter) {
-                    add(Offset(w * 0.50f, 0f))
-                } else {
-                    add(Offset(w * 0.54f, 0f))
-                }
+                add(Offset(if (hasPreviousChapter) w * 0.50f else w * 0.54f, 0f))
                 addAll(nodePoints)
                 if (hasNextChapter) {
                     add(Offset(w * 0.50f, h))
                 } else {
-                    add(
-                        Offset(
-                            nodePoints.last().x,
-                            (nodePoints.last().y + rowHeightPx * 0.42f).coerceAtMost(h - 12.dp.toPx())
-                        )
-                    )
+                    add(Offset(nodePoints.last().x, (nodePoints.last().y + rowHeightPx * 0.42f).coerceAtMost(h - 12.dp.toPx())))
                 }
             }
 
             val roadPath = buildSmoothSplinePath(fullPathPoints)
-            // Soft ambient road curb shadow
-            drawPath(
-                path = roadPath,
-                color = Color(0x223B260E),
-                style = Stroke(width = 38.dp.toPx(), cap = StrokeCap.Round, join = StrokeJoin.Round)
-            )
-            // Outer warm tan road border
-            drawPath(
-                path = roadPath,
-                color = theme.roadBorder,
-                style = Stroke(width = 34.dp.toPx(), cap = StrokeCap.Round, join = StrokeJoin.Round)
-            )
-            // Sunlit cream road surface
-            drawPath(
-                path = roadPath,
-                color = theme.roadFill,
-                style = Stroke(width = 28.dp.toPx(), cap = StrokeCap.Round, join = StrokeJoin.Round)
-            )
-            // Crisp dashed brown center guide line
+            drawPath(path = roadPath, color = Color(0x223B260E), style = Stroke(width = 38.dp.toPx(), cap = StrokeCap.Round, join = StrokeJoin.Round))
+            drawPath(path = roadPath, color = theme.roadBorder, style = Stroke(width = 34.dp.toPx(), cap = StrokeCap.Round, join = StrokeJoin.Round))
+            drawPath(path = roadPath, color = theme.roadFill, style = Stroke(width = 28.dp.toPx(), cap = StrokeCap.Round, join = StrokeJoin.Round))
             drawPath(
                 path = roadPath,
                 color = theme.roadDash.copy(alpha = 0.72f),
-                style = Stroke(
-                    width = 2.6.dp.toPx(),
-                    cap = StrokeCap.Round,
-                    pathEffect = PathEffect.dashPathEffect(floatArrayOf(9.dp.toPx(), 10.dp.toPx()), 0f)
-                )
+                style = Stroke(width = 2.6.dp.toPx(), cap = StrokeCap.Round, pathEffect = PathEffect.dashPathEffect(floatArrayOf(9.dp.toPx(), 10.dp.toPx()), 0f))
             )
 
             // 5. Arched wooden plank bridges & stepping stones over water crossings
@@ -750,17 +853,19 @@ fun ArchipelagoChapterCanvas(
                 drawWoodenPlankBridge(theme, nodePoints[2], nodePoints[3])
             }
 
-            // 6. Rich, Multi-Layered 2.5D Chapter-Themed Landmarks (with subtle live motion!)
+            // 6. Rich, Multi-Layered 2.5D Chapter-Themed Landmarks anchored STRICTLY inside islands!
             drawChapterThemedLandmarks(
                 theme = theme,
                 w = w,
-                topMarginPx = topMarginPx,
-                rowHeightPx = rowHeightPx,
-                nodeCount = safeNodeCount,
+                upperIsland = upperIsland,
+                sideIslet = sideIslet,
+                midIsland = midIsland,
+                lowerIsland = lowerIsland,
+                nodePoints = nodePoints,
                 animPhase = phase
             )
 
-            // 7. Ambient sky life: tiny soaring seagulls & soft translucent drifting cloud wisps at edges
+            // 7. Ambient sky life: tiny soaring seagulls & soft drifting clouds
             drawAmbientSkyAndSeaLife(w, h, theme.unitNumber, phase)
         }
 
@@ -769,63 +874,55 @@ fun ArchipelagoChapterCanvas(
     }
 }
 
-private fun DrawScope.drawChapterWaterDetails(
-    theme: IslandWorldTheme,
-    w: Float,
-    h: Float,
-    phase: Float
-) {
+/**
+ * Helper to nudge a land prop slightly away from any stage node if needed, while keeping it strictly inside [island].
+ */
+private fun safeIslandPoint(
+    island: IslandBody,
+    angleDeg: Float,
+    radiusFrac: Float,
+    nodePoints: List<Offset>,
+    minNodeDistPx: Float
+): Offset {
+    val candidate = island.pointInside(angleDeg, radiusFrac)
+    val tooClose = nodePoints.any { hypot((it.x - candidate.x).toDouble(), (it.y - candidate.y).toDouble()) < minNodeDistPx }
+    if (!tooClose) return candidate
+    // Try slightly adjusted angle still inside the island
+    val alt1 = island.pointInside(angleDeg + 18f, (radiusFrac + 0.05f).coerceAtMost(0.68f))
+    if (nodePoints.none { hypot((it.x - alt1.x).toDouble(), (it.y - alt1.y).toDouble()) < minNodeDistPx }) return alt1
+    return island.pointInside(angleDeg - 18f, (radiusFrac + 0.05f).coerceAtMost(0.68f))
+}
+
+private fun DrawScope.drawChapterWaterDetails(theme: IslandWorldTheme, w: Float, h: Float, phase: Float) {
     val strokeW = 2.2.dp.toPx()
     val seed = theme.unitNumber
     val sway = sin(phase * 2f * PI.toFloat()) * 4.dp.toPx()
     val positions = listOf(
-        Offset(w * 0.06f, h * 0.16f),
+        Offset(w * 0.05f, h * 0.14f),
         Offset(w * 0.80f, h * 0.08f),
-        Offset(w * 0.10f, h * 0.40f),
+        Offset(w * 0.08f, h * 0.38f),
         Offset(w * 0.78f, h * 0.44f),
-        Offset(w * 0.07f, h * 0.72f),
+        Offset(w * 0.06f, h * 0.72f),
         Offset(w * 0.82f, h * 0.78f),
-        Offset(w * 0.12f, h * 0.92f)
+        Offset(w * 0.10f, h * 0.92f)
     )
     positions.forEachIndexed { idx, p ->
         val len = (18f + ((seed + idx * 7) % 14)).dp.toPx()
         val dx = if (idx % 2 == 0) sway else -sway
-        drawLine(
-            color = theme.oceanWaveColor.copy(alpha = 0.55f),
-            start = Offset(p.x + dx, p.y),
-            end = Offset(p.x + dx + len, p.y),
-            strokeWidth = strokeW,
-            cap = StrokeCap.Round
-        )
-        // Tiny white ocean glint sparkle nearby
-        drawLine(
-            color = Color.White.copy(alpha = 0.45f),
-            start = Offset(p.x + dx + 4.dp.toPx(), p.y - 4.dp.toPx()),
-            end = Offset(p.x + dx + 12.dp.toPx(), p.y - 4.dp.toPx()),
-            strokeWidth = 1.6.dp.toPx(),
-            cap = StrokeCap.Round
-        )
+        drawLine(color = theme.oceanWaveColor.copy(alpha = 0.55f), start = Offset(p.x + dx, p.y), end = Offset(p.x + dx + len, p.y), strokeWidth = strokeW, cap = StrokeCap.Round)
+        drawLine(color = Color.White.copy(alpha = 0.45f), start = Offset(p.x + dx + 4.dp.toPx(), p.y - 4.dp.toPx()), end = Offset(p.x + dx + 12.dp.toPx(), p.y - 4.dp.toPx()), strokeWidth = 1.6.dp.toPx(), cap = StrokeCap.Round)
     }
 }
 
-private fun DrawScope.buildOrganicBlobPath(
-    cx: Float,
-    cy: Float,
-    rx: Float,
-    ry: Float,
-    seed: Float
-): Path {
+private fun DrawScope.buildOrganicBlobPath(cx: Float, cy: Float, rx: Float, ry: Float, seed: Float): Path {
     val steps = 28
     val pts = List(steps) { idx ->
         val a = (idx.toFloat() / steps) * (2f * PI.toFloat())
         val wobble = 1f +
-            0.10f * sin(a * 3f + seed) +
-            0.06f * cos(a * 5f - seed * 0.8f) +
+            0.09f * sin(a * 3f + seed) +
+            0.05f * cos(a * 5f - seed * 0.8f) +
             0.03f * sin(a * 2f + seed * 1.4f)
-        Offset(
-            x = cx + cos(a) * rx * wobble,
-            y = cy + sin(a) * ry * wobble
-        )
+        Offset(x = cx + cos(a) * rx * wobble, y = cy + sin(a) * ry * wobble)
     }
     return Path().apply {
         moveTo(pts.first().x, pts.first().y)
@@ -839,56 +936,26 @@ private fun DrawScope.buildOrganicBlobPath(
     }
 }
 
-/**
- * Dimensional 2.5D island renderer with:
- * - Outer turquoise lagoon + crisp white coastal foam ring
- * - Deep cast water shadow beneath cliff
- * - 3-tone beveled vertical rock cliff with shadow striations & cliff rocks
- * - Sunlit top rim highlight + layered elevation hills on grass plateau
- */
-private fun DrawScope.drawLayeredArchipelagoIsland(
-    theme: IslandWorldTheme,
-    cx: Float,
-    cy: Float,
-    rx: Float,
-    ry: Float,
-    seed: Float,
-    cliffDepthDp: Float = 24f
-) {
-    val cliffPx = cliffDepthDp.dp.toPx()
+private fun DrawScope.drawLayeredArchipelagoIsland(theme: IslandWorldTheme, body: IslandBody) {
+    val cx = body.cx
+    val cy = body.cy
+    val rx = body.rx
+    val ry = body.ry
+    val seed = body.seed
+    val cliffPx = body.cliffDepthDp.dp.toPx()
 
-    // 1. Deep turquoise lagoon ring + crisp white surf foam outline
-    drawPath(
-        path = buildOrganicBlobPath(cx, cy + cliffPx * 0.86f, rx * 1.12f, ry * 1.09f, seed),
-        color = theme.shallowHaloColor.copy(alpha = 0.56f)
-    )
-    drawPath(
-        path = buildOrganicBlobPath(cx, cy + cliffPx * 0.82f, rx * 1.055f, ry * 1.045f, seed),
-        color = Color.White.copy(alpha = 0.42f),
-        style = Stroke(width = 2.4.dp.toPx())
-    )
+    // 1. Outer lagoon halo + crisp white coastal foam ring
+    drawPath(path = buildOrganicBlobPath(cx, cy + cliffPx * 0.86f, rx * 1.12f, ry * 1.09f, seed), color = theme.shallowHaloColor.copy(alpha = 0.56f))
+    drawPath(path = buildOrganicBlobPath(cx, cy + cliffPx * 0.82f, rx * 1.055f, ry * 1.045f, seed), color = Color.White.copy(alpha = 0.44f), style = Stroke(width = 2.4.dp.toPx()))
 
-    // 2. Soft water drop-shadow under the cliff base
-    drawPath(
-        path = buildOrganicBlobPath(cx, cy + cliffPx * 1.12f, rx * 1.01f, ry * 1.01f, seed),
-        color = Color(0x300A324D)
-    )
+    // 2. Deep water shadow under cliff base
+    drawPath(path = buildOrganicBlobPath(cx, cy + cliffPx * 1.12f, rx * 1.01f, ry * 1.01f, seed), color = Color(0x320A324D))
 
-    // 3. Multi-layered 2.5D beveled cliff face (dark base -> mid front -> sunlit upper rock rim)
-    drawPath(
-        path = buildOrganicBlobPath(cx, cy + cliffPx, rx, ry, seed),
-        color = theme.cliffShadow
-    )
-    drawPath(
-        path = buildOrganicBlobPath(cx, cy + cliffPx * 0.68f, rx, ry, seed),
-        color = theme.cliffFront
-    )
-    drawPath(
-        path = buildOrganicBlobPath(cx - rx * 0.03f, cy + cliffPx * 0.34f, rx * 0.99f, ry * 0.99f, seed),
-        color = theme.cliffLight.copy(alpha = 0.72f)
-    )
+    // 3. 3-tone beveled vertical cliff face
+    drawPath(path = buildOrganicBlobPath(cx, cy + cliffPx, rx, ry, seed), color = theme.cliffShadow)
+    drawPath(path = buildOrganicBlobPath(cx, cy + cliffPx * 0.68f, rx, ry, seed), color = theme.cliffFront)
+    drawPath(path = buildOrganicBlobPath(cx - rx * 0.03f, cy + cliffPx * 0.34f, rx * 0.99f, ry * 0.99f, seed), color = theme.cliffLight.copy(alpha = 0.72f))
 
-    // Vertical cliff rock facets & crevices along southern rim
     for (k in -4..4) {
         val sx = cx + k * (rx * 0.19f)
         val sy = cy + ry * 0.80f
@@ -897,16 +964,13 @@ private fun DrawScope.drawLayeredArchipelagoIsland(
             color = if (isLight) theme.cliffLight.copy(alpha = 0.48f) else theme.cliffShadow.copy(alpha = 0.62f),
             start = Offset(sx, sy),
             end = Offset(sx + (if (isLight) 1.dp.toPx() else -1.dp.toPx()), sy + cliffPx * 0.78f),
-            strokeWidth = (if (isLight) 3.dp.toPx() else 2.dp.toPx()),
+            strokeWidth = if (isLight) 3.dp.toPx() else 2.dp.toPx(),
             cap = StrokeCap.Round
         )
     }
 
-    // 4. Grass overhang shadowlip right under the plateau edge (makes top terrain pop in 2.5D!)
-    drawPath(
-        path = buildOrganicBlobPath(cx, cy + 4.dp.toPx(), rx * 1.005f, ry * 1.005f, seed),
-        color = theme.landDark.copy(alpha = 0.85f)
-    )
+    // 4. Grass/terrain overhang lip right under plateau edge
+    drawPath(path = buildOrganicBlobPath(cx, cy + 4.dp.toPx(), rx * 1.005f, ry * 1.005f, seed), color = theme.landDark.copy(alpha = 0.85f))
 
     // 5. Primary sunlit plateau with vertical sun gradient
     drawPath(
@@ -920,76 +984,61 @@ private fun DrawScope.drawLayeredArchipelagoIsland(
         )
     )
 
-    // 6. Sculpted terraced elevation mounds inside the island for depth (no flat slab look!)
-    drawPath(
-        path = buildOrganicBlobPath(cx - rx * 0.16f, cy - ry * 0.14f, rx * 0.62f, ry * 0.56f, seed + 1.2f),
-        color = theme.landPatch.copy(alpha = 0.42f)
-    )
-    drawPath(
-        path = buildOrganicBlobPath(cx - rx * 0.18f, cy - ry * 0.18f, rx * 0.44f, ry * 0.38f, seed + 1.9f),
-        color = theme.landHighlight.copy(alpha = 0.34f)
-    )
-    drawPath(
-        path = buildOrganicBlobPath(cx + rx * 0.20f, cy + ry * 0.18f, rx * 0.38f, ry * 0.32f, seed + 2.7f),
-        color = theme.landDark.copy(alpha = 0.22f)
-    )
+    // 6. Sculpted terraced elevation hills inside the plateau
+    drawPath(path = buildOrganicBlobPath(cx - rx * 0.16f, cy - ry * 0.14f, rx * 0.62f, ry * 0.56f, seed + 1.2f), color = theme.landPatch.copy(alpha = 0.42f))
+    drawPath(path = buildOrganicBlobPath(cx - rx * 0.18f, cy - ry * 0.18f, rx * 0.44f, ry * 0.38f, seed + 1.9f), color = theme.landHighlight.copy(alpha = 0.34f))
+    drawPath(path = buildOrganicBlobPath(cx + rx * 0.20f, cy + ry * 0.18f, rx * 0.38f, ry * 0.32f, seed + 2.7f), color = theme.landDark.copy(alpha = 0.22f))
 }
 
 /**
- * Adds organic life across the island surface: layered bushes, grass tufts, stepping pebbles,
- * and wooden trail signposts (strictly positioned away from road & stage nodes).
+ * Anchors bushes, grass tufts, pebbles, & signposts STRICTLY inside each island's plateau!
  */
 private fun DrawScope.drawIslandMicroTerrainDetails(
     theme: IslandWorldTheme,
-    w: Float,
-    topMarginPx: Float,
-    rowHeightPx: Float,
-    nodeCount: Int
+    upperIsland: IslandBody,
+    midIsland: IslandBody?,
+    lowerIsland: IslandBody?,
+    nodePoints: List<Offset>
 ) {
-    // Layered bushes & grass tufts on upper island
-    drawDetailedBush(theme, Offset(w * 0.28f, topMarginPx + rowHeightPx * 0.36f), 1.0f)
-    drawGrassTuft(theme.treeDark, Offset(w * 0.74f, topMarginPx + rowHeightPx * 0.28f))
-    drawGrassTuft(theme.treeDark, Offset(w * 0.24f, topMarginPx + rowHeightPx * 1.48f))
-    drawPebbleCluster(Offset(w * 0.72f, topMarginPx + rowHeightPx * 1.02f))
-    drawRoadSignpost(Offset(w * 0.42f, topMarginPx + rowHeightPx * 0.74f))
+    val minDist = 44.dp.toPx()
+    // Upper island micro-details (all radiusFrac <= 0.62 -> 100% on land!)
+    drawDetailedBush(theme, safeIslandPoint(upperIsland, 228f, 0.58f, nodePoints, minDist), 0.95f)
+    drawGrassTuft(theme.treeDark, safeIslandPoint(upperIsland, 315f, 0.56f, nodePoints, minDist))
+    drawGrassTuft(theme.treeDark, safeIslandPoint(upperIsland, 138f, 0.56f, nodePoints, minDist))
+    drawPebbleCluster(safeIslandPoint(upperIsland, 28f, 0.58f, nodePoints, minDist))
+    drawRoadSignpost(safeIslandPoint(upperIsland, 260f, 0.44f, nodePoints, minDist))
 
-    if (nodeCount >= 3) {
-        drawDetailedBush(theme, Offset(w * 0.36f, topMarginPx + rowHeightPx * 2.55f), 0.78f)
-        drawGrassTuft(theme.treeDark, Offset(w * 0.64f, topMarginPx + rowHeightPx * 2.72f))
+    midIsland?.let { mid ->
+        drawDetailedBush(theme, safeIslandPoint(mid, 175f, 0.54f, nodePoints, 34.dp.toPx()), 0.78f)
+        drawGrassTuft(theme.treeDark, safeIslandPoint(mid, 35f, 0.52f, nodePoints, 34.dp.toPx()))
     }
-    if (nodeCount >= 4) {
-        drawDetailedBush(theme, Offset(w * 0.26f, topMarginPx + rowHeightPx * 3.32f), 0.95f)
-        drawRoadSignpost(Offset(w * 0.76f, topMarginPx + rowHeightPx * 3.22f))
-        drawPebbleCluster(Offset(w * 0.28f, topMarginPx + rowHeightPx * 4.55f))
-        drawDetailedBush(theme, Offset(w * 0.78f, topMarginPx + rowHeightPx * 4.92f), 0.92f)
-        drawGrassTuft(theme.treeDark, Offset(w * 0.26f, topMarginPx + rowHeightPx * 5.82f))
-        drawDetailedBush(theme, Offset(w * 0.74f, topMarginPx + rowHeightPx * 6.12f), 0.85f)
+
+    lowerIsland?.let { low ->
+        drawDetailedBush(theme, safeIslandPoint(low, 222f, 0.58f, nodePoints, minDist), 0.95f)
+        drawRoadSignpost(safeIslandPoint(low, 312f, 0.50f, nodePoints, minDist))
+        drawPebbleCluster(safeIslandPoint(low, 175f, 0.58f, nodePoints, minDist))
+        drawDetailedBush(theme, safeIslandPoint(low, 12f, 0.58f, nodePoints, minDist), 0.92f)
+        drawGrassTuft(theme.treeDark, safeIslandPoint(low, 142f, 0.56f, nodePoints, minDist))
+        drawDetailedBush(theme, safeIslandPoint(low, 58f, 0.58f, nodePoints, minDist), 0.86f)
     }
 }
 
 private fun DrawScope.drawDetailedBush(theme: IslandWorldTheme, center: Offset, scale: Float) {
     val r = 7.dp.toPx() * scale
-    // Contact shadow
-    drawOval(
-        color = Color(0x2E1D380C),
-        topLeft = Offset(center.x - r * 1.55f, center.y + r * 0.10f),
-        size = Size(r * 3.1f, r * 0.9f)
-    )
-    // Back dark foliage puffs
+    drawOval(color = Color(0x2E1D380C), topLeft = Offset(center.x - r * 1.55f, center.y + r * 0.10f), size = Size(r * 3.1f, r * 0.9f))
     drawCircle(color = theme.treeDark, radius = r * 0.95f, center = Offset(center.x - r * 0.72f, center.y))
     drawCircle(color = theme.treeDark, radius = r * 0.90f, center = Offset(center.x + r * 0.74f, center.y + r * 0.06f))
     drawCircle(color = theme.treeDark, radius = r * 1.10f, center = Offset(center.x, center.y - r * 0.25f))
-    // Sunlit top highlights
     drawCircle(color = theme.treeLight, radius = r * 0.78f, center = Offset(center.x - r * 0.14f, center.y - r * 0.42f))
     drawCircle(color = theme.landHighlight.copy(alpha = 0.65f), radius = r * 0.36f, center = Offset(center.x - r * 0.32f, center.y - r * 0.65f))
 }
 
 private fun DrawScope.drawGrassTuft(color: Color, base: Offset) {
     val s = 5.dp.toPx()
-    val stroke = Stroke(width = 1.8.dp.toPx(), cap = StrokeCap.Round)
-    drawLine(color = color.copy(alpha = 0.65f), start = base, end = Offset(base.x - s * 0.7f, base.y - s), strokeWidth = stroke.width, cap = StrokeCap.Round)
-    drawLine(color = color.copy(alpha = 0.75f), start = base, end = Offset(base.x, base.y - s * 1.25f), strokeWidth = stroke.width, cap = StrokeCap.Round)
-    drawLine(color = color.copy(alpha = 0.65f), start = base, end = Offset(base.x + s * 0.7f, base.y - s), strokeWidth = stroke.width, cap = StrokeCap.Round)
+    val strokeW = 1.8.dp.toPx()
+    drawLine(color = color.copy(alpha = 0.65f), start = base, end = Offset(base.x - s * 0.7f, base.y - s), strokeWidth = strokeW, cap = StrokeCap.Round)
+    drawLine(color = color.copy(alpha = 0.75f), start = base, end = Offset(base.x, base.y - s * 1.25f), strokeWidth = strokeW, cap = StrokeCap.Round)
+    drawLine(color = color.copy(alpha = 0.65f), start = base, end = Offset(base.x + s * 0.7f, base.y - s), strokeWidth = strokeW, cap = StrokeCap.Round)
 }
 
 private fun DrawScope.drawPebbleCluster(center: Offset) {
@@ -1014,17 +1063,15 @@ private fun DrawScope.drawRoadSignpost(base: Offset) {
 }
 
 private fun DrawScope.drawAmbientSkyAndSeaLife(w: Float, h: Float, unitNumber: Int, phase: Float) {
-    // Soft translucent stylized clouds drifting gently along outer margins
     val drift = sin(phase * 2f * PI.toFloat()) * 10.dp.toPx()
     drawMiniCloud(Offset(w * 0.08f + drift, h * 0.22f), 0.9f)
     drawMiniCloud(Offset(w * 0.90f - drift, h * 0.64f), 0.85f)
 
-    // Tiny soaring seagulls ("v" silhouettes) over the ocean
     val flap = sin(phase * 4f * PI.toFloat()) * 1.8.dp.toPx()
     val birds = listOf(
         Offset(w * 0.86f, h * 0.11f),
         Offset(w * 0.91f, h * 0.13f),
-        Offset(w * 0.09f, h * 0.56f + (unitNumber % 3) * 14.dp.toPx())
+        Offset(w * 0.08f, h * 0.54f + (unitNumber % 3) * 14.dp.toPx())
     )
     birds.forEach { b ->
         val p = Path().apply {
@@ -1044,24 +1091,9 @@ private fun DrawScope.drawMiniCloud(center: Offset, scale: Float) {
     drawCircle(color = c, radius = r * 0.72f, center = Offset(center.x + r * 0.82f, center.y + r * 0.25f))
 }
 
-private fun DrawScope.drawSeaRockIslet(
-    theme: IslandWorldTheme,
-    cx: Float,
-    cy: Float,
-    radius: Float
-) {
-    drawOval(
-        color = theme.shallowHaloColor.copy(alpha = 0.62f),
-        topLeft = Offset(cx - radius * 1.48f, cy - radius * 0.52f),
-        size = Size(radius * 2.96f, radius * 1.60f)
-    )
-    drawOval(
-        color = Color.White.copy(alpha = 0.45f),
-        topLeft = Offset(cx - radius * 1.24f, cy - radius * 0.36f),
-        size = Size(radius * 2.48f, radius * 1.28f),
-        style = Stroke(width = 1.8.dp.toPx())
-    )
-    // Two-tone faceted sea rock (sunlit left + shaded right)
+private fun DrawScope.drawSeaRockIslet(theme: IslandWorldTheme, cx: Float, cy: Float, radius: Float) {
+    drawOval(color = theme.shallowHaloColor.copy(alpha = 0.62f), topLeft = Offset(cx - radius * 1.48f, cy - radius * 0.52f), size = Size(radius * 2.96f, radius * 1.60f))
+    drawOval(color = Color.White.copy(alpha = 0.45f), topLeft = Offset(cx - radius * 1.24f, cy - radius * 0.36f), size = Size(radius * 2.48f, radius * 1.28f), style = Stroke(width = 1.8.dp.toPx()))
     val leftRock = Path().apply {
         moveTo(cx - radius, cy + radius * 0.45f)
         lineTo(cx - radius * 0.55f, cy - radius * 0.62f)
@@ -1078,11 +1110,7 @@ private fun DrawScope.drawSeaRockIslet(
     }
     drawPath(path = leftRock, color = theme.cliffLight)
     drawPath(path = rightRock, color = theme.cliffShadow)
-    drawOval(
-        color = theme.landHighlight,
-        topLeft = Offset(cx - radius * 0.54f, cy - radius * 0.76f),
-        size = Size(radius * 1.04f, radius * 0.44f)
-    )
+    drawOval(color = theme.landHighlight, topLeft = Offset(cx - radius * 0.54f, cy - radius * 0.76f), size = Size(radius * 1.04f, radius * 0.44f))
 }
 
 private fun buildSmoothSplinePath(points: List<Offset>): Path {
@@ -1102,16 +1130,12 @@ private fun buildSmoothSplinePath(points: List<Offset>): Path {
     }
 }
 
-private fun DrawScope.drawWoodenPlankBridge(
-    theme: IslandWorldTheme,
-    from: Offset,
-    to: Offset
-) {
+private fun DrawScope.drawWoodenPlankBridge(theme: IslandWorldTheme, from: Offset, to: Offset) {
     val midX = (from.x + to.x) / 2f
     val midY = (from.y + to.y) / 2f
     val dx = to.x - from.x
     val dy = to.y - from.y
-    val len = kotlin.math.hypot(dx.toDouble(), dy.toDouble()).toFloat().coerceAtLeast(1f)
+    val len = hypot(dx.toDouble(), dy.toDouble()).toFloat().coerceAtLeast(1f)
     val ux = dx / len
     val uy = dy / len
     val px = -uy
@@ -1123,30 +1147,16 @@ private fun DrawScope.drawWoodenPlankBridge(
     val start = Offset(midX - ux * halfBridgeLen, midY - uy * halfBridgeLen)
     val end = Offset(midX + ux * halfBridgeLen, midY + uy * halfBridgeLen)
 
-    // Deep water shadow under bridge
-    drawLine(
-        color = Color(0x42082B42),
-        start = Offset(start.x, start.y + 7.dp.toPx()),
-        end = Offset(end.x, end.y + 7.dp.toPx()),
-        strokeWidth = halfWidth * 2.15f,
-        cap = StrokeCap.Butt
-    )
+    drawLine(color = Color(0x42082B42), start = Offset(start.x, start.y + 7.dp.toPx()), end = Offset(end.x, end.y + 7.dp.toPx()), strokeWidth = halfWidth * 2.15f, cap = StrokeCap.Butt)
     drawLine(color = theme.bridgeRail, start = start, end = end, strokeWidth = halfWidth * 2.12f, cap = StrokeCap.Butt)
     drawLine(color = theme.bridgeWood, start = start, end = end, strokeWidth = halfWidth * 1.72f, cap = StrokeCap.Butt)
 
-    // Individual wooden planks + corner posts
     val planks = 6
     for (i in 1 until planks) {
         val t = i.toFloat() / planks
         val cx = start.x + (end.x - start.x) * t
         val cy = start.y + (end.y - start.y) * t
-        drawLine(
-            color = theme.bridgeRail.copy(alpha = 0.72f),
-            start = Offset(cx - px * halfWidth * 0.86f, cy - py * halfWidth * 0.86f),
-            end = Offset(cx + px * halfWidth * 0.86f, cy + py * halfWidth * 0.86f),
-            strokeWidth = 2.dp.toPx(),
-            cap = StrokeCap.Round
-        )
+        drawLine(color = theme.bridgeRail.copy(alpha = 0.72f), start = Offset(cx - px * halfWidth * 0.86f, cy - py * halfWidth * 0.86f), end = Offset(cx + px * halfWidth * 0.86f, cy + py * halfWidth * 0.86f), strokeWidth = 2.dp.toPx(), cap = StrokeCap.Round)
     }
     listOf(start, end).forEach { postEnd ->
         drawCircle(color = theme.bridgeRail, radius = 3.5.dp.toPx(), center = Offset(postEnd.x - px * halfWidth, postEnd.y - py * halfWidth))
@@ -1159,393 +1169,404 @@ private fun DrawScope.drawSteppingStones(from: Offset, to: Offset) {
         val t = 0.34f + i * 0.11f
         val x = from.x + (to.x - from.x) * t
         val y = from.y + (to.y - from.y) * t
-        drawOval(
-            color = Color(0x400A324D),
-            topLeft = Offset(x - 8.dp.toPx(), y - 2.dp.toPx()),
-            size = Size(16.dp.toPx(), 8.dp.toPx())
-        )
-        drawOval(
-            color = Color(0xFF6F808D),
-            topLeft = Offset(x - 7.5.dp.toPx(), y - 3.5.dp.toPx()),
-            size = Size(15.dp.toPx(), 7.5.dp.toPx())
-        )
-        drawOval(
-            color = Color(0xFFB5C4CF),
-            topLeft = Offset(x - 6.dp.toPx(), y - 4.8.dp.toPx()),
-            size = Size(12.dp.toPx(), 5.5.dp.toPx())
-        )
+        drawOval(color = Color(0x400A324D), topLeft = Offset(x - 8.dp.toPx(), y - 2.dp.toPx()), size = Size(16.dp.toPx(), 8.dp.toPx()))
+        drawOval(color = Color(0xFF6F808D), topLeft = Offset(x - 7.5.dp.toPx(), y - 3.5.dp.toPx()), size = Size(15.dp.toPx(), 7.5.dp.toPx()))
+        drawOval(color = Color(0xFFB5C4CF), topLeft = Offset(x - 6.dp.toPx(), y - 4.8.dp.toPx()), size = Size(12.dp.toPx(), 5.5.dp.toPx()))
     }
 }
 
 /**
  * Rich, chapter-tailored 2.5D Flat-Vector Landmark Dispatcher:
- * Every Bab gets a multi-asset diorama matching its unique island name & theme!
+ * EVERY land landmark uses [safeIslandPoint] on its [IslandBody] (radiusFrac <= 0.62)
+ * so ZERO houses, huts, trees, or props can EVER float off the island onto the ocean!
  */
 private fun DrawScope.drawChapterThemedLandmarks(
     theme: IslandWorldTheme,
     w: Float,
-    topMarginPx: Float,
-    rowHeightPx: Float,
-    nodeCount: Int,
+    upperIsland: IslandBody,
+    sideIslet: IslandBody,
+    midIsland: IslandBody?,
+    lowerIsland: IslandBody?,
+    nodePoints: List<Offset>,
     animPhase: Float
 ) {
-    val upperLeft = Offset(w * 0.18f, topMarginPx + rowHeightPx * 0.82f)
-    val upperRight = Offset(w * 0.83f, topMarginPx + rowHeightPx * 0.48f)
-    val sideIslet = Offset(w * 0.87f, topMarginPx + rowHeightPx * 1.48f)
-    val midLeft = Offset(w * 0.17f, topMarginPx + rowHeightPx * 1.65f)
-    val lowerLeft = Offset(w * 0.19f, topMarginPx + rowHeightPx * 3.72f)
-    val lowerRight = Offset(w * 0.82f, topMarginPx + rowHeightPx * 3.85f)
-    val bottomLeft = Offset(w * 0.18f, topMarginPx + rowHeightPx * 5.28f)
-    val bottomRight = Offset(w * 0.81f, topMarginPx + rowHeightPx * 5.65f)
-    val waterRight = Offset(w * 0.84f, topMarginPx + rowHeightPx * 2.58f)
-    val waterLeft = Offset(w * 0.13f, topMarginPx + rowHeightPx * 2.65f)
+    val minDist = 52.dp.toPx()
     val boatBob = sin(animPhase * 2f * PI.toFloat()) * 2.5.dp.toPx()
+
+    // Guaranteed ON-LAND anchors inside upperIsland & sideIslet
+    val upLeft = safeIslandPoint(upperIsland, 200f, 0.58f, nodePoints, minDist)
+    val upLeft2 = safeIslandPoint(upperIsland, 152f, 0.54f, nodePoints, minDist)
+    val upRight = safeIslandPoint(upperIsland, 336f, 0.56f, nodePoints, minDist)
+    val upRight2 = safeIslandPoint(upperIsland, 24f, 0.54f, nodePoints, minDist)
+    val sideCenter = Offset(sideIslet.cx - 4.dp.toPx(), sideIslet.cy)
+
+    // Guaranteed ON-WATER anchors strictly outside the islands
+    val waterRight = Offset(w * 0.85f, (midIsland?.cy ?: (upperIsland.cy + 140.dp.toPx())) + 26.dp.toPx())
+    val waterLeft = Offset(w * 0.11f, (midIsland?.cy ?: (upperIsland.cy + 140.dp.toPx())) - 12.dp.toPx())
+
+    // Guaranteed ON-LAND anchors inside lowerIsland (strictly radiusFrac <= 0.58!)
+    val lowLeftTop = lowerIsland?.let { safeIslandPoint(it, 202f, 0.54f, nodePoints, minDist) }
+    val lowLeftMid = lowerIsland?.let { safeIslandPoint(it, 168f, 0.56f, nodePoints, minDist) }
+    val lowLeftBot = lowerIsland?.let { safeIslandPoint(it, 134f, 0.54f, nodePoints, minDist) }
+    val lowRightTop = lowerIsland?.let { safeIslandPoint(it, 334f, 0.54f, nodePoints, minDist) }
+    val lowRightMid = lowerIsland?.let { safeIslandPoint(it, 16f, 0.56f, nodePoints, minDist) }
+    val lowRightBot = lowerIsland?.let { safeIslandPoint(it, 52f, 0.54f, nodePoints, minDist) }
 
     when (theme.era) {
         IslandEra.ERA_1_NATURAL_DAWN -> {
             when (theme.unitNumber) {
-                1 -> { // Pulau Embun Pagi: Waterfall cliff, cozy village huts, pine grove, wildflowers, sailboat
-                    drawFlatWaterfallCliff(upperLeft.x, upperLeft.y, 1.08f)
-                    drawFlatPineTree(theme, upperRight, 1.08f)
-                    drawFlatPineTree(theme, Offset(upperRight.x - 16.dp.toPx(), upperRight.y + 10.dp.toPx()), 0.82f)
-                    drawFlatStoneArch(sideIslet)
-                    drawFlatHut(theme.propPrimary, midLeft, 1.0f)
-                    drawFlatHut(Color(0xFFD97834), Offset(midLeft.x + 22.dp.toPx(), midLeft.y + 8.dp.toPx()), 0.82f)
-                    drawFlatFlowerCluster(Offset(w * 0.28f, topMarginPx + rowHeightPx * 1.25f))
+                1 -> { // Pulau Embun Pagi
+                    drawFlatWaterfallCliff(upLeft.x, upLeft.y, 1.05f)
+                    drawFlatHut(theme.propPrimary, upLeft2, 0.98f)
+                    drawFlatPineTree(theme, upRight, 1.08f)
+                    drawFlatFlowerCluster(upRight2)
+                    drawFlatStoneArch(sideCenter)
                     drawFlatSailboat(Offset(waterRight.x, waterRight.y + boatBob), Color(0xFFFF7A59))
-                    if (nodeCount >= 4) {
-                        drawFlatCabin(Color(0xFFC86424), lowerLeft, 1.0f, animPhase)
-                        drawFlatHut(theme.propPrimary, Offset(lowerLeft.x + 24.dp.toPx(), lowerLeft.y + 14.dp.toPx()), 0.80f)
-                        drawFlatPineTree(theme, lowerRight, 1.12f)
-                        drawFlatFlowerCluster(Offset(w * 0.78f, topMarginPx + rowHeightPx * 4.45f))
-                        drawFlatRoundTree(theme, bottomLeft, 1.08f)
-                        drawFlatHut(theme.propPrimary, bottomRight, 0.96f)
-                        drawFlatFlowerCluster(Offset(bottomRight.x - 18.dp.toPx(), bottomRight.y + 10.dp.toPx()))
+                    if (lowerIsland != null) {
+                        drawFlatCabin(Color(0xFFC86424), lowLeftTop!!, 1.0f, animPhase)
+                        drawFlatHut(Color(0xFFD97834), lowLeftMid!!, 0.88f)
+                        drawFlatRoundTree(theme, lowLeftBot!!, 1.06f)
+                        drawFlatPineTree(theme, lowRightTop!!, 1.10f)
+                        drawFlatFlowerCluster(lowRightMid!!)
+                        drawFlatHut(theme.propPrimary, lowRightBot!!, 0.94f)
                     }
                 }
-                2 -> { // Pulau Padang Rumput Hijau: Cozy farmhouse, wooden fences, wildflowers, grazing hills
-                    drawFlatCabin(Color(0xFFC86A32), upperLeft, 1.06f, animPhase)
-                    drawFlatWoodenFence(Offset(w * 0.12f, topMarginPx + rowHeightPx * 1.32f))
-                    drawFlatFlowerCluster(upperRight)
-                    drawFlatRoundTree(theme, Offset(upperRight.x - 14.dp.toPx(), upperRight.y + 14.dp.toPx()), 0.92f)
-                    drawFlatRoundTree(theme, sideIslet, 1.02f)
-                    drawFlatFlowerCluster(midLeft)
-                    if (nodeCount >= 4) {
-                        drawFlatWoodenFence(lowerLeft)
-                        drawFlatFlowerCluster(Offset(lowerLeft.x + 8.dp.toPx(), lowerLeft.y + 22.dp.toPx()))
-                        drawFlatCabin(Color(0xFFD97B38), lowerRight, 0.98f, animPhase)
-                        drawFlatPineTree(theme, bottomLeft, 1.08f)
-                        drawFlatRoundTree(theme, Offset(bottomLeft.x + 18.dp.toPx(), bottomLeft.y + 10.dp.toPx()), 0.88f)
-                        drawFlatFlowerCluster(bottomRight)
+                2 -> { // Pulau Padang Rumput Hijau
+                    drawFlatCabin(Color(0xFFC86A32), upLeft, 1.04f, animPhase)
+                    drawFlatWoodenFence(upLeft2)
+                    drawFlatRoundTree(theme, upRight, 1.02f)
+                    drawFlatFlowerCluster(upRight2)
+                    drawFlatRoundTree(theme, sideCenter, 0.95f)
+                    if (lowerIsland != null) {
+                        drawFlatWoodenFence(lowLeftTop!!)
+                        drawFlatFlowerCluster(lowLeftMid!!)
+                        drawFlatPineTree(theme, lowLeftBot!!, 1.06f)
+                        drawFlatCabin(Color(0xFFD97B38), lowRightTop!!, 0.98f, animPhase)
+                        drawFlatRoundTree(theme, lowRightMid!!, 0.98f)
+                        drawFlatFlowerCluster(lowRightBot!!)
                     }
                 }
-                3 -> { // Pulau Lembah Bambu: Dense emerald bamboo groves + stone lanterns + serene pond
-                    drawFlatBambooGrove(upperLeft, 1.12f)
-                    drawFlatBambooGrove(Offset(upperLeft.x + 18.dp.toPx(), upperLeft.y + 12.dp.toPx()), 0.86f)
-                    drawFlatBambooGrove(upperRight, 1.02f)
-                    drawFlatStoneLantern(sideIslet)
-                    drawFlatBambooGrove(midLeft, 1.0f)
-                    drawFlatStoneLantern(Offset(midLeft.x + 18.dp.toPx(), midLeft.y + 8.dp.toPx()))
-                    if (nodeCount >= 4) {
-                        drawFlatLotusPond(lowerLeft, hasPinkLotus = false)
-                        drawFlatBambooGrove(lowerRight, 1.12f)
-                        drawFlatStoneLantern(bottomLeft)
-                        drawFlatBambooGrove(bottomRight, 1.02f)
+                3 -> { // Pulau Lembah Bambu
+                    drawFlatBambooGrove(upLeft, 1.12f)
+                    drawFlatStoneLantern(upLeft2)
+                    drawFlatBambooGrove(upRight, 1.04f)
+                    drawFlatBambooGrove(upRight2, 0.90f)
+                    drawFlatStoneLantern(sideCenter)
+                    if (lowerIsland != null) {
+                        drawFlatLotusPond(lowLeftTop!!, hasPinkLotus = false)
+                        drawFlatBambooGrove(lowLeftMid!!, 1.06f)
+                        drawFlatStoneLantern(lowLeftBot!!)
+                        drawFlatBambooGrove(lowRightTop!!, 1.12f)
+                        drawFlatPagoda(lowRightMid!!, Color(0xFF3E8E3A), Color(0xFFFFD166), 0.85f)
+                        drawFlatBambooGrove(lowRightBot!!, 0.98f)
                     }
                 }
-                4 -> { // Pulau Sungai Jernih: Waterfall cliff, sailboats, wooden piers, lakeside cabin
-                    drawFlatWaterfallCliff(upperLeft.x, upperLeft.y, 1.12f)
+                4 -> { // Pulau Sungai Jernih
+                    drawFlatWaterfallCliff(upLeft.x, upLeft.y, 1.08f)
+                    drawFlatCabin(Color(0xFFB8632C), upLeft2, 0.94f, animPhase)
+                    drawFlatPineTree(theme, upRight, 1.04f)
+                    drawFlatStoneArch(sideCenter)
                     drawFlatSailboat(Offset(waterRight.x, waterRight.y + boatBob), Color(0xFFFF6B57))
-                    drawFlatStoneArch(sideIslet)
-                    drawFlatPineTree(theme, upperRight, 1.02f)
-                    if (nodeCount >= 4) {
-                        drawFlatWoodenPier(waterLeft)
-                        drawFlatCabin(Color(0xFFB8632C), lowerLeft, 1.0f, animPhase)
-                        drawFlatRoundTree(theme, lowerRight, 1.08f)
-                        drawFlatSailboat(Offset(w * 0.85f, topMarginPx + rowHeightPx * 6.05f - boatBob), Color(0xFFFFC145))
-                        drawFlatPineTree(theme, bottomLeft, 1.08f)
+                    drawFlatWoodenPier(waterLeft)
+                    if (lowerIsland != null) {
+                        drawFlatCabin(Color(0xFF3A7CA5), lowLeftTop!!, 1.0f, animPhase)
+                        drawFlatRoundTree(theme, lowLeftMid!!, 1.02f)
+                        drawFlatPineTree(theme, lowLeftBot!!, 1.06f)
+                        drawFlatLotusPond(lowRightTop!!, hasPinkLotus = false)
+                        drawFlatRoundTree(theme, lowRightMid!!, 1.04f)
+                        drawFlatFlowerCluster(lowRightBot!!)
                     }
                 }
-                5 -> { // Pulau Desa Kayu Perdana: Log cabins with smoking chimneys, campfires, pine forest
-                    drawFlatCabin(Color(0xFFB55D28), upperLeft, 1.08f, animPhase)
-                    drawFlatCampfire(Offset(w * 0.25f, topMarginPx + rowHeightPx * 1.28f))
-                    drawFlatPineTree(theme, upperRight, 1.12f)
-                    drawFlatHut(theme.propPrimary, sideIslet, 0.92f)
-                    drawFlatPineTree(theme, midLeft, 0.95f)
-                    if (nodeCount >= 4) {
-                        drawFlatCabin(Color(0xFFC86B32), lowerRight, 1.02f, animPhase)
-                        drawFlatCampfire(lowerLeft)
-                        drawFlatPineTree(theme, bottomLeft, 1.12f)
-                        drawFlatCabin(Color(0xFFA85422), bottomRight, 0.94f, animPhase)
+                5 -> { // Pulau Desa Kayu Perdana (Autumn ochre hills + log cabins + campfires)
+                    drawFlatCabin(Color(0xFFB55D28), upLeft, 1.06f, animPhase)
+                    drawFlatCampfire(upLeft2)
+                    drawFlatPineTree(theme, upRight, 1.10f)
+                    drawFlatHut(theme.propPrimary, upRight2, 0.90f)
+                    drawFlatHut(theme.propPrimary, sideCenter, 0.88f)
+                    if (lowerIsland != null) {
+                        drawFlatCampfire(lowLeftTop!!)
+                        drawFlatCabin(Color(0xFFA85422), lowLeftMid!!, 0.98f, animPhase)
+                        drawFlatPineTree(theme, lowLeftBot!!, 1.08f)
+                        drawFlatCabin(Color(0xFFC86B32), lowRightTop!!, 1.02f, animPhase)
+                        drawFlatWoodenFence(lowRightMid!!)
+                        drawFlatHut(theme.propPrimary, lowRightBot!!, 0.92f)
                     }
                 }
-                6 -> { // Pulau Teluk Kelapa: Swaying coconut palms, sailboats, beach huts
-                    drawFlatPalmTree(upperLeft, 1.14f)
-                    drawFlatPalmTree(Offset(upperLeft.x + 20.dp.toPx(), upperLeft.y + 14.dp.toPx()), 0.90f)
+                6 -> { // Pulau Teluk Kelapa (Golden Sand Beach + Coconut Palms + Sailboats!)
+                    drawFlatPalmTree(upLeft, 1.14f)
+                    drawFlatHut(Color(0xFFD9843B), upLeft2, 0.96f)
+                    drawFlatPalmTree(upRight, 1.06f)
                     drawFlatSailboat(Offset(waterRight.x, waterRight.y + boatBob), Color(0xFFFF8C42))
-                    drawFlatPalmTree(sideIslet, 0.98f)
-                    drawFlatHut(Color(0xFFD9843B), midLeft, 0.96f)
-                    if (nodeCount >= 4) {
-                        drawFlatPalmTree(lowerLeft, 1.08f)
-                        drawFlatPalmTree(lowerRight, 1.04f)
-                        drawFlatSailboat(Offset(waterLeft.x, waterLeft.y - boatBob), Color(0xFF56CCF2))
-                        drawFlatHut(Color(0xFFD9843B), bottomRight, 0.94f)
-                        drawFlatPalmTree(bottomLeft, 1.02f)
+                    drawFlatSailboat(Offset(waterLeft.x, waterLeft.y - boatBob), Color(0xFF56CCF2))
+                    drawFlatPalmTree(sideCenter, 0.96f)
+                    if (lowerIsland != null) {
+                        drawFlatPalmTree(lowLeftTop!!, 1.08f)
+                        drawFlatHut(Color(0xFFD9843B), lowLeftMid!!, 0.92f)
+                        drawFlatPalmTree(lowLeftBot!!, 1.02f)
+                        drawFlatPalmTree(lowRightTop!!, 1.08f)
+                        drawFlatOasisPool(lowRightMid!!)
+                        drawFlatPalmTree(lowRightBot!!, 0.96f)
                     }
                 }
-                7 -> { // Pulau Kebun Buah Tropis: Rich fruit orchard trees + wooden fence + farm cabin
-                    drawFlatFruitTree(theme, upperLeft, Color(0xFFE94F37), 1.12f)
-                    drawFlatFruitTree(theme, Offset(upperLeft.x + 20.dp.toPx(), upperLeft.y + 12.dp.toPx()), Color(0xFFFFA62B), 0.92f)
-                    drawFlatFruitTree(theme, upperRight, Color(0xFFFFA62B), 1.02f)
-                    drawFlatFruitTree(theme, sideIslet, Color(0xFFE94F37), 0.94f)
-                    drawFlatCabin(Color(0xFFC86424), midLeft, 0.96f, animPhase)
-                    if (nodeCount >= 4) {
-                        drawFlatFruitTree(theme, lowerLeft, Color(0xFFFFA62B), 1.10f)
-                        drawFlatFruitTree(theme, lowerRight, Color(0xFFE94F37), 1.06f)
-                        drawFlatWoodenFence(bottomLeft)
-                        drawFlatFruitTree(theme, bottomRight, Color(0xFFFFA62B), 1.02f)
+                7 -> { // Pulau Kebun Buah & Tomat (Red Barn + Tomato Garden Patch + Apple/Orange Orchard!)
+                    drawFlatCabin(Color(0xFFD6382E), upLeft, 1.08f, animPhase) // Red Farm Barn
+                    drawFlatTomatoPatch(upLeft2)
+                    drawFlatFruitTree(theme, upRight, Color(0xFFE63946), 1.10f)
+                    drawFlatFruitTree(theme, upRight2, Color(0xFFFF9F1C), 0.96f)
+                    drawFlatFruitTree(theme, sideCenter, Color(0xFFE63946), 0.94f)
+                    if (lowerIsland != null) {
+                        drawFlatTomatoPatch(lowLeftTop!!)
+                        drawFlatFruitTree(theme, lowLeftMid!!, Color(0xFFFF9F1C), 1.08f)
+                        drawFlatWoodenFence(lowLeftBot!!)
+                        drawFlatFruitTree(theme, lowRightTop!!, Color(0xFFE63946), 1.08f)
+                        drawFlatTomatoPatch(lowRightMid!!)
+                        drawFlatFruitTree(theme, lowRightBot!!, Color(0xFFFF9F1C), 1.02f)
                     }
                 }
-                8 -> { // Pulau Pasar Perahu: Colorful sailboats, striped market stalls, piers
-                    drawFlatMarketStall(upperLeft, Color(0xFFE94F37))
+                8 -> { // Pulau Pasar Perahu (Terracotta Plaza + Striped Market Stalls + Sailboat Fleet!)
+                    drawFlatMarketStall(upLeft, Color(0xFFE94F37))
+                    drawFlatMarketStall(upLeft2, Color(0xFF3A86FF))
+                    drawFlatRoundTree(theme, upRight, 1.0f)
+                    drawFlatMarketStall(sideCenter, Color(0xFFFF9F1C))
                     drawFlatSailboat(Offset(waterRight.x, waterRight.y + boatBob), Color(0xFFFFC145))
                     drawFlatSailboat(Offset(waterLeft.x, waterLeft.y - boatBob), Color(0xFFE94F37))
-                    drawFlatMarketStall(sideIslet, Color(0xFF3A86FF))
-                    drawFlatRoundTree(theme, upperRight, 1.02f)
-                    if (nodeCount >= 4) {
-                        drawFlatWoodenPier(Offset(w * 0.14f, topMarginPx + rowHeightPx * 3.35f))
-                        drawFlatMarketStall(lowerRight, Color(0xFFFF9F1C))
-                        drawFlatMarketStall(lowerLeft, Color(0xFF2EC4B6))
-                        drawFlatPineTree(theme, bottomLeft, 1.02f)
-                        drawFlatSailboat(Offset(w * 0.84f, topMarginPx + rowHeightPx * 5.95f + boatBob), Color(0xFFFF6B57))
+                    if (lowerIsland != null) {
+                        drawFlatMarketStall(lowLeftTop!!, Color(0xFF2EC4B6))
+                        drawFlatCabin(Color(0xFFC85A32), lowLeftMid!!, 0.96f, animPhase)
+                        drawFlatPineTree(theme, lowLeftBot!!, 1.0f)
+                        drawFlatMarketStall(lowRightTop!!, Color(0xFFE94F37))
+                        drawFlatMarketStall(lowRightMid!!, Color(0xFFFF9F1C))
+                        drawFlatRoundTree(theme, lowRightBot!!, 0.98f)
                     }
                 }
-                9 -> { // Pulau Bukit Kincir Angin: Spinning windmills + flowerbeds + fences
-                    drawFlatWindmill(upperLeft, 1.12f, animPhase)
-                    drawFlatFlowerCluster(upperRight)
-                    drawFlatRoundTree(theme, sideIslet, 0.96f)
-                    drawFlatWoodenFence(midLeft)
-                    if (nodeCount >= 4) {
-                        drawFlatWindmill(lowerRight, 1.02f, animPhase + 0.3f)
-                        drawFlatFlowerCluster(lowerLeft)
-                        drawFlatCabin(Color(0xFFC86424), bottomLeft, 0.96f, animPhase)
-                        drawFlatPineTree(theme, bottomRight, 1.04f)
+                9 -> { // Pulau Bukit Kincir Angin (Golden Wheat Hills + Spinning Windmills + Tulip Beds!)
+                    drawFlatWindmill(upLeft, 1.14f, animPhase)
+                    drawFlatWoodenFence(upLeft2)
+                    drawFlatFlowerCluster(upRight)
+                    drawFlatRoundTree(theme, sideCenter, 0.96f)
+                    if (lowerIsland != null) {
+                        drawFlatFlowerCluster(lowLeftTop!!)
+                        drawFlatCabin(Color(0xFFC86424), lowLeftMid!!, 0.98f, animPhase)
+                        drawFlatWoodenFence(lowLeftBot!!)
+                        drawFlatWindmill(lowRightTop!!, 1.06f, animPhase + 0.3f)
+                        drawFlatFlowerCluster(lowRightMid!!)
+                        drawFlatPineTree(theme, lowRightBot!!, 1.04f)
                     }
                 }
-                10 -> { // Pulau Taman Bunga Liar: Lush flowerbeds + pink gazebos + flowering trees
-                    drawFlatFlowerCluster(upperLeft)
-                    drawFlatFlowerCluster(Offset(upperLeft.x + 18.dp.toPx(), upperLeft.y + 18.dp.toPx()))
-                    drawFlatGazebo(sideIslet)
-                    drawFlatRoundTree(theme, upperRight, 1.06f)
-                    drawFlatFlowerCluster(midLeft)
-                    if (nodeCount >= 4) {
-                        drawFlatGazebo(lowerLeft)
-                        drawFlatFlowerCluster(lowerRight)
-                        drawFlatRoundTree(theme, bottomLeft, 1.06f)
-                        drawFlatFlowerCluster(bottomRight)
+                10 -> { // Pulau Taman Bunga Sakura (Sakura Pink Trees + Gazebos + Flowerbeds!)
+                    drawFlatSakuraTree(upLeft, 1.12f)
+                    drawFlatFlowerCluster(upLeft2)
+                    drawFlatSakuraTree(upRight, 1.04f)
+                    drawFlatGazebo(sideCenter)
+                    if (lowerIsland != null) {
+                        drawFlatGazebo(lowLeftTop!!)
+                        drawFlatSakuraTree(lowLeftMid!!, 1.08f)
+                        drawFlatFlowerCluster(lowLeftBot!!)
+                        drawFlatSakuraTree(lowRightTop!!, 1.06f)
+                        drawFlatFlowerCluster(lowRightMid!!)
+                        drawFlatSakuraTree(lowRightBot!!, 0.98f)
                     }
                 }
-                11 -> { // Pulau Danau Teratai: Lotus ponds with pink blossoms + bamboo + stone arch
-                    drawFlatLotusPond(upperLeft, hasPinkLotus = true)
-                    drawFlatStoneArch(sideIslet)
-                    drawFlatBambooGrove(upperRight, 1.0f)
-                    drawFlatStoneLantern(midLeft)
-                    if (nodeCount >= 4) {
-                        drawFlatLotusPond(lowerRight, hasPinkLotus = true)
-                        drawFlatRoundTree(theme, lowerLeft, 1.04f)
-                        drawFlatBambooGrove(bottomLeft, 1.02f)
-                        drawFlatLotusPond(bottomRight, hasPinkLotus = true)
+                11 -> { // Pulau Danau Teratai (Turquoise Lotus Ponds + Bamboo + Stone Lanterns!)
+                    drawFlatLotusPond(upLeft, hasPinkLotus = true)
+                    drawFlatStoneLantern(upLeft2)
+                    drawFlatBambooGrove(upRight, 1.02f)
+                    drawFlatStoneArch(sideCenter)
+                    if (lowerIsland != null) {
+                        drawFlatRoundTree(theme, lowLeftTop!!, 1.04f)
+                        drawFlatLotusPond(lowLeftMid!!, hasPinkLotus = true)
+                        drawFlatBambooGrove(lowLeftBot!!, 1.02f)
+                        drawFlatLotusPond(lowRightTop!!, hasPinkLotus = true)
+                        drawFlatStoneLantern(lowRightMid!!)
+                        drawFlatBambooGrove(lowRightBot!!, 0.96f)
                     }
                 }
-                12 -> { // Pulau Pantai Mercusuar: Striped lighthouses with warm beam + sailboats + palms
-                    drawFlatLighthouse(upperLeft, 1.14f)
+                12 -> { // Pulau Pantai Mercusuar (Ivory Sand + Striped Lighthouses + Sailboats!)
+                    drawFlatLighthouse(upLeft, 1.14f)
+                    drawFlatPalmTree(upLeft2, 1.0f)
+                    drawFlatPalmTree(upRight, 1.02f)
                     drawFlatSailboat(Offset(waterRight.x, waterRight.y + boatBob), Color(0xFFFF6B57))
-                    drawFlatPalmTree(sideIslet, 1.02f)
-                    drawFlatPalmTree(upperRight, 0.98f)
-                    if (nodeCount >= 4) {
-                        drawFlatSailboat(Offset(waterLeft.x, waterLeft.y - boatBob), Color(0xFFFFC145))
-                        drawFlatLighthouse(lowerRight, 0.98f)
-                        drawFlatCabin(Color(0xFFC86424), lowerLeft, 0.96f, animPhase)
-                        drawFlatPalmTree(bottomLeft, 1.02f)
-                        drawFlatPalmTree(bottomRight, 0.96f)
+                    drawFlatSailboat(Offset(waterLeft.x, waterLeft.y - boatBob), Color(0xFFFFC145))
+                    drawFlatPalmTree(sideCenter, 0.95f)
+                    if (lowerIsland != null) {
+                        drawFlatCabin(Color(0xFFC86424), lowLeftTop!!, 0.98f, animPhase)
+                        drawFlatPalmTree(lowLeftMid!!, 1.04f)
+                        drawFlatPalmTree(lowLeftBot!!, 0.98f)
+                        drawFlatLighthouse(lowRightTop!!, 1.0f)
+                        drawFlatPalmTree(lowRightMid!!, 0.96f)
+                        drawFlatHut(Color(0xFFD9843B), lowRightBot!!, 0.92f)
                     }
                 }
-                13 -> { // Pulau Dermaga Nelayan: Wooden fishing piers, sailboats, blue-roof cabins
-                    drawFlatCabin(Color(0xFF3A7CA5), upperLeft, 1.06f, animPhase)
+                13 -> { // Pulau Dermaga Nelayan (Nordic Blue Cabins + Wooden Piers + Sailboats!)
+                    drawFlatCabin(Color(0xFF3A7CA5), upLeft, 1.06f, animPhase)
+                    drawFlatPineTree(theme, upLeft2, 1.02f)
+                    drawFlatPineTree(theme, upRight, 1.04f)
                     drawFlatWoodenPier(waterRight)
-                    drawFlatSailboat(Offset(waterRight.x - 4.dp.toPx(), waterRight.y + 24.dp.toPx() + boatBob), Color(0xFFFF9F1C))
-                    drawFlatHut(theme.propPrimary, sideIslet, 0.90f)
-                    drawFlatPineTree(theme, upperRight, 1.02f)
-                    if (nodeCount >= 4) {
-                        drawFlatWoodenPier(waterLeft)
-                        drawFlatSailboat(Offset(w * 0.14f, topMarginPx + rowHeightPx * 3.15f - boatBob), Color(0xFFE94F37))
-                        drawFlatCabin(Color(0xFF2F6690), lowerRight, 1.0f, animPhase)
-                        drawFlatPineTree(theme, bottomLeft, 1.06f)
-                        drawFlatHut(theme.propPrimary, bottomRight, 0.92f)
+                    drawFlatSailboat(Offset(waterLeft.x, waterLeft.y - boatBob), Color(0xFFE94F37))
+                    drawFlatHut(Color(0xFF3A7CA5), sideCenter, 0.90f)
+                    if (lowerIsland != null) {
+                        drawFlatPineTree(theme, lowLeftTop!!, 1.06f)
+                        drawFlatCabin(Color(0xFF2F6690), lowLeftMid!!, 1.0f, animPhase)
+                        drawFlatWoodenFence(lowLeftBot!!)
+                        drawFlatCabin(Color(0xFF3A7CA5), lowRightTop!!, 0.98f, animPhase)
+                        drawFlatPineTree(theme, lowRightMid!!, 1.02f)
+                        drawFlatHut(Color(0xFF2F6690), lowRightBot!!, 0.90f)
                     }
                 }
-                14 -> { // Pulau Hutan Pinus Muda: Dense multi-tier alpine pine forest + log cabins
-                    drawFlatPineTree(theme, upperLeft, 1.18f)
-                    drawFlatPineTree(theme, Offset(upperLeft.x + 20.dp.toPx(), upperLeft.y + 12.dp.toPx()), 0.96f)
-                    drawFlatPineTree(theme, upperRight, 1.14f)
-                    drawFlatCabin(Color(0xFF9C5221), sideIslet, 0.92f, animPhase)
-                    drawFlatPineTree(theme, midLeft, 1.06f)
-                    if (nodeCount >= 4) {
-                        drawFlatCabin(Color(0xFF9C5221), lowerLeft, 1.04f, animPhase)
-                        drawFlatPineTree(theme, lowerRight, 1.16f)
-                        drawFlatPineTree(theme, Offset(lowerRight.x - 16.dp.toPx(), lowerRight.y + 14.dp.toPx()), 0.94f)
-                        drawFlatPineTree(theme, bottomLeft, 1.10f)
-                        drawFlatPineTree(theme, bottomRight, 1.02f)
+                14 -> { // Pulau Hutan Pinus Salju (Snow-capped Alpine Pines + Warm Log Cabins!)
+                    drawFlatSnowyPineTree(upLeft, 1.18f)
+                    drawFlatSnowyPineTree(upLeft2, 1.02f)
+                    drawFlatSnowyPineTree(upRight, 1.12f)
+                    drawFlatCabin(Color(0xFF9C5221), sideCenter, 0.92f, animPhase)
+                    if (lowerIsland != null) {
+                        drawFlatCabin(Color(0xFF9C5221), lowLeftTop!!, 1.04f, animPhase)
+                        drawFlatSnowyPineTree(lowLeftMid!!, 1.10f)
+                        drawFlatSnowyPineTree(lowLeftBot!!, 1.04f)
+                        drawFlatSnowyPineTree(lowRightTop!!, 1.16f)
+                        drawFlatSnowyPineTree(lowRightMid!!, 1.0f)
+                        drawFlatCabin(Color(0xFF8C461B), lowRightBot!!, 0.94f, animPhase)
                     }
                 }
-                15 -> { // Pulau Lembah Pelangi: Vivid rainbow arcs + waterfall + wildflowers
-                    drawFlatRainbowArc(Offset(upperLeft.x + 10.dp.toPx(), upperLeft.y + 6.dp.toPx()), 34.dp.toPx())
-                    drawFlatWaterfallCliff(upperLeft.x, upperLeft.y + 8.dp.toPx(), 1.0f)
-                    drawFlatFlowerCluster(upperRight)
-                    drawFlatStoneArch(sideIslet)
-                    drawFlatFlowerCluster(midLeft)
-                    if (nodeCount >= 4) {
-                        drawFlatRainbowArc(lowerRight, 28.dp.toPx())
-                        drawFlatRoundTree(theme, lowerLeft, 1.06f)
-                        drawFlatFlowerCluster(bottomLeft)
-                        drawFlatPineTree(theme, bottomRight, 1.02f)
+                15 -> { // Pulau Lembah Pelangi (Vivid Rainbow Arcs + Waterfall + Wildflowers!)
+                    drawFlatRainbowArc(Offset(upLeft.x + 8.dp.toPx(), upLeft.y + 4.dp.toPx()), 32.dp.toPx())
+                    drawFlatWaterfallCliff(upLeft.x, upLeft.y + 8.dp.toPx(), 0.98f)
+                    drawFlatFlowerCluster(upLeft2)
+                    drawFlatFlowerCluster(upRight)
+                    drawFlatStoneArch(sideCenter)
+                    if (lowerIsland != null) {
+                        drawFlatRoundTree(theme, lowLeftTop!!, 1.06f)
+                        drawFlatFlowerCluster(lowLeftMid!!)
+                        drawFlatPineTree(theme, lowLeftBot!!, 1.02f)
+                        drawFlatRainbowArc(lowRightTop!!, 26.dp.toPx())
+                        drawFlatFlowerCluster(lowRightMid!!)
+                        drawFlatGazebo(lowRightBot!!)
                     }
                 }
-                else -> { // Bab 16: Pulau Gerbang Fajar: Red-gold Paifang sunrise gates + lanterns
-                    drawFlatPaifangGate(upperLeft, 1.10f)
-                    drawFlatPineTree(theme, upperRight, 1.06f)
-                    drawFlatStoneLantern(sideIslet)
-                    drawFlatFlowerCluster(midLeft)
-                    if (nodeCount >= 4) {
-                        drawFlatPaifangGate(lowerRight, 1.0f)
-                        drawFlatStoneLantern(lowerLeft)
-                        drawFlatPineTree(theme, bottomLeft, 1.06f)
-                        drawFlatCabin(Color(0xFFC84B31), bottomRight, 0.96f, animPhase)
+                else -> { // Bab 16 Pulau Gerbang Fajar (Imperial Red-Gold Paifang Gate + Lanterns!)
+                    drawFlatPaifangGate(upLeft, 1.10f)
+                    drawFlatStoneLantern(upLeft2)
+                    drawFlatPineTree(theme, upRight, 1.06f)
+                    drawFlatStoneLantern(sideCenter)
+                    if (lowerIsland != null) {
+                        drawFlatStoneLantern(lowLeftTop!!)
+                        drawFlatCabin(Color(0xFFC84B31), lowLeftMid!!, 0.98f, animPhase)
+                        drawFlatPineTree(theme, lowLeftBot!!, 1.06f)
+                        drawFlatPaifangGate(lowRightTop!!, 1.0f)
+                        drawFlatFlowerCluster(lowRightMid!!)
+                        drawFlatStoneLantern(lowRightBot!!)
                     }
                 }
             }
         }
 
         IslandEra.ERA_2_ANCIENT_PREHISTORIC -> {
-            val mode = theme.unitNumber % 4
-            when (mode) {
+            when (theme.unitNumber % 4) {
                 0 -> {
-                    drawFlatCampfire(upperLeft)
-                    drawFlatHut(theme.propPrimary, midLeft, 1.04f)
-                    drawFlatMegalithArch(sideIslet)
-                    drawFlatPineTree(theme, upperRight, 1.02f)
+                    drawFlatCampfire(upLeft); drawFlatHut(theme.propPrimary, upLeft2, 1.04f)
+                    drawFlatPineTree(theme, upRight, 1.02f); drawFlatMegalithArch(sideCenter)
                 }
                 1 -> {
-                    drawFlatVolcanoPeak(upperLeft, 1.12f, animPhase)
-                    drawFlatPineTree(theme, upperRight, 1.02f)
-                    drawFlatHut(theme.propPrimary, sideIslet, 0.92f)
-                    drawFlatCampfire(midLeft)
+                    drawFlatVolcanoPeak(upLeft, 1.10f, animPhase); drawFlatCampfire(upLeft2)
+                    drawFlatPineTree(theme, upRight, 1.02f); drawFlatHut(theme.propPrimary, sideCenter, 0.92f)
                 }
                 2 -> {
-                    drawFlatMegalithArch(upperLeft)
-                    drawFlatTotemPole(sideIslet)
-                    drawFlatRoundTree(theme, upperRight, 1.06f)
-                    drawFlatHut(theme.propPrimary, midLeft, 0.96f)
+                    drawFlatMegalithArch(upLeft); drawFlatHut(theme.propPrimary, upLeft2, 0.96f)
+                    drawFlatRoundTree(theme, upRight, 1.04f); drawFlatTotemPole(sideCenter)
                 }
                 else -> {
-                    drawFlatTotemPole(upperLeft)
-                    drawFlatCampfire(midLeft)
-                    drawFlatMegalithArch(sideIslet)
-                    drawFlatPineTree(theme, upperRight, 1.0f)
+                    drawFlatTotemPole(upLeft); drawFlatCampfire(upLeft2)
+                    drawFlatPineTree(theme, upRight, 1.0f); drawFlatMegalithArch(sideCenter)
                 }
             }
-            if (nodeCount >= 4) {
-                drawFlatMegalithArch(lowerRight)
-                drawFlatHut(theme.propPrimary, lowerLeft, 1.0f)
-                drawFlatCampfire(bottomLeft)
-                drawFlatTotemPole(bottomRight)
+            if (lowerIsland != null) {
+                drawFlatHut(theme.propPrimary, lowLeftTop!!, 1.0f)
+                drawFlatCampfire(lowLeftMid!!)
+                drawFlatTotemPole(lowLeftBot!!)
+                drawFlatMegalithArch(lowRightTop!!)
+                drawFlatRoundTree(theme, lowRightMid!!, 1.0f)
+                drawFlatHut(theme.propPrimary, lowRightBot!!, 0.94f)
             }
         }
 
         IslandEra.ERA_3_CLASSICAL_WONDERS -> {
-            val mode = theme.unitNumber % 4
-            when (mode) {
-                3 -> { // Desert Pyramids + Sphinx + Oasis
-                    drawFlatPyramid(upperLeft, 36.dp.toPx())
-                    drawFlatPyramid(Offset(upperLeft.x + 26.dp.toPx(), upperLeft.y + 10.dp.toPx()), 24.dp.toPx())
-                    drawFlatOasisPool(sideIslet)
-                    drawFlatPalmTree(upperRight, 1.04f)
-                    drawFlatPalmTree(midLeft, 0.96f)
+            when (theme.unitNumber % 4) {
+                3 -> { // Desert Pyramids + Oasis + Palms
+                    drawFlatPyramid(upLeft, 34.dp.toPx())
+                    drawFlatPyramid(upLeft2, 24.dp.toPx())
+                    drawFlatPalmTree(upRight, 1.04f)
+                    drawFlatOasisPool(sideCenter)
                 }
                 0 -> {
-                    drawFlatPaifangGate(upperLeft, 1.10f)
-                    drawFlatLotusPond(sideIslet, hasPinkLotus = true)
-                    drawFlatBambooGrove(upperRight, 1.04f)
-                    drawFlatStoneLantern(midLeft)
+                    drawFlatPaifangGate(upLeft, 1.08f); drawFlatStoneLantern(upLeft2)
+                    drawFlatBambooGrove(upRight, 1.04f); drawFlatLotusPond(sideCenter, hasPinkLotus = true)
                 }
                 1 -> {
-                    drawFlatPagoda(upperLeft, Color(0xFFC84B31), Color(0xFFF2C14E), 1.08f)
-                    drawFlatStoneLantern(sideIslet)
-                    drawFlatPineTree(theme, upperRight, 1.04f)
-                    drawFlatLotusPond(midLeft, hasPinkLotus = true)
+                    drawFlatPagoda(upLeft, Color(0xFFC84B31), Color(0xFFF2C14E), 1.06f)
+                    drawFlatLotusPond(upLeft2, hasPinkLotus = true)
+                    drawFlatPineTree(theme, upRight, 1.04f); drawFlatStoneLantern(sideCenter)
                 }
                 else -> {
-                    drawFlatGreatWallTower(upperLeft)
-                    drawFlatPaifangGate(sideIslet, 0.90f)
-                    drawFlatPalmTree(upperRight, 1.02f)
-                    drawFlatStoneLantern(midLeft)
+                    drawFlatGreatWallTower(upLeft); drawFlatStoneLantern(upLeft2)
+                    drawFlatPalmTree(upRight, 1.02f); drawFlatPaifangGate(sideCenter, 0.88f)
                 }
             }
-            if (nodeCount >= 4) {
-                drawFlatPagoda(lowerRight, Color(0xFFC84B31), Color(0xFFF2C14E), 0.98f)
-                drawFlatOasisPool(lowerLeft)
-                drawFlatPyramid(bottomLeft, 28.dp.toPx())
-                drawFlatStoneLantern(bottomRight)
+            if (lowerIsland != null) {
+                drawFlatOasisPool(lowLeftTop!!)
+                drawFlatPyramid(lowLeftMid!!, 26.dp.toPx())
+                drawFlatPalmTree(lowLeftBot!!, 1.0f)
+                drawFlatPagoda(lowRightTop!!, Color(0xFFC84B31), Color(0xFFF2C14E), 0.98f)
+                drawFlatStoneLantern(lowRightMid!!)
+                drawFlatGreatWallTower(lowRightBot!!)
             }
         }
 
         IslandEra.ERA_4_STEAMPUNK_MARITIME -> {
-            val mode = theme.unitNumber % 3
-            drawFlatSteampunkWorkshop(theme, upperLeft, animPhase)
-            if (mode == 0) {
-                drawFlatZeppelin(Offset(upperRight.x - 10.dp.toPx(), upperRight.y + 4.dp.toPx() + boatBob))
+            drawFlatSteampunkWorkshop(theme, upLeft, animPhase)
+            drawFlatBrassGear(upLeft2, 14.dp.toPx(), animPhase)
+            if (theme.unitNumber % 2 == 0) {
+                drawFlatZeppelin(Offset(upRight.x - 6.dp.toPx(), upRight.y + boatBob))
             } else {
-                drawFlatLighthouse(upperRight, 1.02f)
+                drawFlatLighthouse(upRight, 1.02f)
             }
-            drawFlatBrassGear(sideIslet, 16.dp.toPx(), animPhase)
+            drawFlatBrassGear(sideCenter, 15.dp.toPx(), -animPhase)
             drawFlatSailboat(Offset(waterRight.x, waterRight.y + boatBob), Color(0xFFE0A938))
-            if (nodeCount >= 4) {
-                drawFlatSteampunkWorkshop(theme, lowerRight, animPhase + 0.4f)
-                drawFlatBrassGear(lowerLeft, 18.dp.toPx(), animPhase)
-                drawFlatBrassGear(Offset(lowerLeft.x + 21.dp.toPx(), lowerLeft.y + 14.dp.toPx()), 11.dp.toPx(), -animPhase)
-                drawFlatZeppelin(Offset(bottomLeft.x + 6.dp.toPx(), bottomLeft.y - boatBob))
-                drawFlatPineTree(theme, bottomRight, 1.02f)
+            if (lowerIsland != null) {
+                drawFlatBrassGear(lowLeftTop!!, 17.dp.toPx(), animPhase)
+                drawFlatZeppelin(Offset(lowLeftMid!!.x + 4.dp.toPx(), lowLeftMid.y - boatBob))
+                drawFlatPineTree(theme, lowLeftBot!!, 1.02f)
+                drawFlatSteampunkWorkshop(theme, lowRightTop!!, animPhase + 0.4f)
+                drawFlatBrassGear(lowRightMid!!, 13.dp.toPx(), -animPhase)
+                drawFlatLighthouse(lowRightBot!!, 0.92f)
             }
         }
 
         IslandEra.ERA_5_FUTURISTIC_NEON -> {
-            val mode = theme.unitNumber % 3
-            drawFlatFutureDome(theme, upperLeft, 25.dp.toPx())
-            if (mode == 0) {
-                drawFlatRocketPad(sideIslet)
-            } else {
-                drawFlatNeonTower(theme, sideIslet)
-            }
-            drawFlatRoundTree(theme, upperRight, 1.02f)
-            drawFlatNeonTower(theme, midLeft)
-            if (nodeCount >= 4) {
-                drawFlatNeonTower(theme, lowerRight)
-                drawFlatFutureDome(theme, lowerLeft, 21.dp.toPx())
-                drawFlatRocketPad(bottomLeft)
-                drawFlatFutureDome(theme, bottomRight, 19.dp.toPx())
+            drawFlatFutureDome(theme, upLeft, 24.dp.toPx())
+            drawFlatNeonTower(theme, upLeft2)
+            drawFlatRoundTree(theme, upRight, 1.02f)
+            if (theme.unitNumber % 2 == 0) drawFlatRocketPad(sideCenter) else drawFlatNeonTower(theme, sideCenter)
+            if (lowerIsland != null) {
+                drawFlatFutureDome(theme, lowLeftTop!!, 20.dp.toPx())
+                drawFlatRocketPad(lowLeftMid!!)
+                drawFlatRoundTree(theme, lowLeftBot!!, 0.98f)
+                drawFlatNeonTower(theme, lowRightTop!!)
+                drawFlatFutureDome(theme, lowRightMid!!, 18.dp.toPx())
+                drawFlatNeonTower(theme, lowRightBot!!)
             }
         }
 
         IslandEra.ERA_6_MYTHIC_COSMOS -> {
-            drawFlatPagoda(upperLeft, Color(0xFF3E9C82), Color(0xFFFFD166), 1.08f)
-            drawFlatCrystalSpire(theme, sideIslet)
-            drawFlatRainbowArc(upperRight, 24.dp.toPx())
-            drawFlatCrystalSpire(theme, midLeft)
-            if (nodeCount >= 4) {
-                drawFlatCrystalSpire(theme, lowerRight)
-                drawFlatPagoda(lowerLeft, Color(0xFF5B4B9E), Color(0xFFFFD166), 0.98f)
-                drawFlatCrystalSpire(theme, bottomLeft)
-                drawFlatLotusPond(bottomRight, hasPinkLotus = true)
+            drawFlatPagoda(upLeft, Color(0xFF3E9C82), Color(0xFFFFD166), 1.08f)
+            drawFlatCrystalSpire(theme, upLeft2)
+            drawFlatRainbowArc(upRight, 24.dp.toPx())
+            drawFlatCrystalSpire(theme, sideCenter)
+            if (lowerIsland != null) {
+                drawFlatPagoda(lowLeftTop!!, Color(0xFF5B4B9E), Color(0xFFFFD166), 0.98f)
+                drawFlatCrystalSpire(theme, lowLeftMid!!)
+                drawFlatLotusPond(lowLeftBot!!, hasPinkLotus = true)
+                drawFlatCrystalSpire(theme, lowRightTop!!)
+                drawFlatSakuraTree(lowRightMid!!, 1.04f)
+                drawFlatPagoda(lowRightBot!!, Color(0xFF3E9C82), Color(0xFFFFD166), 0.90f)
             }
         }
     }
@@ -1555,98 +1576,100 @@ private fun DrawScope.drawChapterThemedLandmarks(
 // MULTI-LAYERED 2.5D ILLUSTRATED LANDMARK PRIMITIVES
 // =========================================================================
 
+private fun DrawScope.drawFlatTomatoPatch(center: Offset) {
+    // Rich soil garden bed with neat rows of red tomatoes & leafy vines
+    drawRoundRect(
+        color = Color(0xFF7D4827),
+        topLeft = Offset(center.x - 16.dp.toPx(), center.y - 9.dp.toPx()),
+        size = Size(32.dp.toPx(), 18.dp.toPx()),
+        cornerRadius = CornerRadius(5.dp.toPx(), 5.dp.toPx())
+    )
+    drawRoundRect(
+        color = Color(0xFF9C5D34),
+        topLeft = Offset(center.x - 14.dp.toPx(), center.y - 7.dp.toPx()),
+        size = Size(28.dp.toPx(), 14.dp.toPx()),
+        cornerRadius = CornerRadius(4.dp.toPx(), 4.dp.toPx())
+    )
+    val rows = listOf(-3.5f, 3.5f)
+    val cols = listOf(-9f, 0f, 9f)
+    rows.forEach { dy ->
+        cols.forEach { dx ->
+            val p = Offset(center.x + dx.dp.toPx(), center.y + dy.dp.toPx())
+            drawCircle(color = Color(0xFF4CAF50), radius = 4.2.dp.toPx(), center = p)
+            drawCircle(color = Color(0xFFE63946), radius = 2.6.dp.toPx(), center = Offset(p.x + 1.dp.toPx(), p.y - 0.8.dp.toPx()))
+            drawCircle(color = Color.White.copy(alpha = 0.7f), radius = 0.8.dp.toPx(), center = Offset(p.x + 0.3.dp.toPx(), p.y - 1.5.dp.toPx()))
+        }
+    }
+}
+
+private fun DrawScope.drawFlatSakuraTree(baseCenter: Offset, scale: Float) {
+    val r = 12.5.dp.toPx() * scale
+    drawOval(color = Color(0x28542642), topLeft = Offset(baseCenter.x - r * 0.90f, baseCenter.y - 3.dp.toPx()), size = Size(r * 1.8f, 6.5.dp.toPx() * scale))
+    drawRect(color = Color(0xFF6B3E2E), topLeft = Offset(baseCenter.x - 2.4.dp.toPx() * scale, baseCenter.y - r * 0.95f), size = Size(4.8.dp.toPx() * scale, r * 0.95f))
+    drawCircle(color = Color(0xFFE87EA8), radius = r, center = Offset(baseCenter.x, baseCenter.y - r * 1.32f))
+    drawCircle(color = Color(0xFFE87EA8), radius = r * 0.72f, center = Offset(baseCenter.x + r * 0.56f, baseCenter.y - r * 1.15f))
+    drawCircle(color = Color(0xFFFFA8CC), radius = r * 0.84f, center = Offset(baseCenter.x - r * 0.22f, baseCenter.y - r * 1.48f))
+    drawCircle(color = Color(0xFFFFD6E8), radius = r * 0.40f, center = Offset(baseCenter.x - r * 0.42f, baseCenter.y - r * 1.72f))
+}
+
+private fun DrawScope.drawFlatSnowyPineTree(baseCenter: Offset, scale: Float) {
+    val w = 24.dp.toPx() * scale
+    val h = 34.dp.toPx() * scale
+    drawOval(color = Color(0x28294A5C), topLeft = Offset(baseCenter.x - w * 0.50f, baseCenter.y - 3.dp.toPx()), size = Size(w, 7.5.dp.toPx() * scale))
+    drawRect(color = Color(0xFF6B4226), topLeft = Offset(baseCenter.x - 2.6.dp.toPx() * scale, baseCenter.y - 7.dp.toPx() * scale), size = Size(5.2.dp.toPx() * scale, 7.dp.toPx() * scale))
+    val tiers = listOf(Triple(0.16f, 0.54f, 0.72f), Triple(0.40f, 0.44f, 0.88f), Triple(0.64f, 0.34f, 1.04f))
+    tiers.forEach { (botF, halfWF, topF) ->
+        val pine = Path().apply {
+            moveTo(baseCenter.x, baseCenter.y - h * topF)
+            lineTo(baseCenter.x - w * halfWF, baseCenter.y - h * botF)
+            lineTo(baseCenter.x + w * halfWF, baseCenter.y - h * botF)
+            close()
+        }
+        drawPath(path = pine, color = Color(0xFF3E7D6A))
+        // Crisp white snow cap on top of each pine tier
+        val snow = Path().apply {
+            moveTo(baseCenter.x, baseCenter.y - h * topF)
+            lineTo(baseCenter.x - w * halfWF * 0.52f, baseCenter.y - h * (topF - (topF - botF) * 0.46f))
+            lineTo(baseCenter.x + w * halfWF * 0.52f, baseCenter.y - h * (topF - (topF - botF) * 0.46f))
+            close()
+        }
+        drawPath(path = snow, color = Color(0xFFF5FBFF))
+    }
+}
+
 private fun DrawScope.drawFlatHut(hutColor: Color, baseCenter: Offset, scale: Float) {
     val w = 26.dp.toPx() * scale
     val h = 23.dp.toPx() * scale
-    drawOval(
-        color = Color(0x34213B0E),
-        topLeft = Offset(baseCenter.x - w * 0.62f, baseCenter.y - h * 0.12f),
-        size = Size(w * 1.24f, h * 0.36f)
-    )
-    // Main dome body
+    drawOval(color = Color(0x34213B0E), topLeft = Offset(baseCenter.x - w * 0.62f, baseCenter.y - h * 0.12f), size = Size(w * 1.24f, h * 0.36f))
     val body = Path().apply {
         moveTo(baseCenter.x - w * 0.5f, baseCenter.y)
-        cubicTo(
-            baseCenter.x - w * 0.48f, baseCenter.y - h * 1.08f,
-            baseCenter.x + w * 0.48f, baseCenter.y - h * 1.08f,
-            baseCenter.x + w * 0.5f, baseCenter.y
-        )
+        cubicTo(baseCenter.x - w * 0.48f, baseCenter.y - h * 1.08f, baseCenter.x + w * 0.48f, baseCenter.y - h * 1.08f, baseCenter.x + w * 0.5f, baseCenter.y)
         close()
     }
     drawPath(path = body, color = hutColor)
-    // Right-side 2.5D shadow crescent
     val shade = Path().apply {
         moveTo(baseCenter.x + w * 0.08f, baseCenter.y)
-        cubicTo(
-            baseCenter.x + w * 0.20f, baseCenter.y - h * 0.72f,
-            baseCenter.x + w * 0.44f, baseCenter.y - h * 0.76f,
-            baseCenter.x + w * 0.50f, baseCenter.y
-        )
+        cubicTo(baseCenter.x + w * 0.20f, baseCenter.y - h * 0.72f, baseCenter.x + w * 0.44f, baseCenter.y - h * 0.76f, baseCenter.x + w * 0.50f, baseCenter.y)
         close()
     }
     drawPath(path = shade, color = Color(0x284D1F06))
-    // Thatch roof band line
-    drawLine(
-        color = Color(0x38FFF1D6),
-        start = Offset(baseCenter.x - w * 0.32f, baseCenter.y - h * 0.58f),
-        end = Offset(baseCenter.x + w * 0.28f, baseCenter.y - h * 0.58f),
-        strokeWidth = 1.6.dp.toPx() * scale,
-        cap = StrokeCap.Round
-    )
-    // Arched doorway with warm inner glow
-    drawRoundRect(
-        color = Color(0xFF4D240B),
-        topLeft = Offset(baseCenter.x - w * 0.16f, baseCenter.y - h * 0.44f),
-        size = Size(w * 0.32f, h * 0.44f),
-        cornerRadius = CornerRadius(w * 0.16f, w * 0.16f)
-    )
-    drawCircle(
-        color = Color(0x80FFD166),
-        radius = w * 0.07f,
-        center = Offset(baseCenter.x, baseCenter.y - h * 0.20f)
-    )
+    drawLine(color = Color(0x38FFF1D6), start = Offset(baseCenter.x - w * 0.32f, baseCenter.y - h * 0.58f), end = Offset(baseCenter.x + w * 0.28f, baseCenter.y - h * 0.58f), strokeWidth = 1.6.dp.toPx() * scale, cap = StrokeCap.Round)
+    drawRoundRect(color = Color(0xFF4D240B), topLeft = Offset(baseCenter.x - w * 0.16f, baseCenter.y - h * 0.44f), size = Size(w * 0.32f, h * 0.44f), cornerRadius = CornerRadius(w * 0.16f, w * 0.16f))
+    drawCircle(color = Color(0x80FFD166), radius = w * 0.07f, center = Offset(baseCenter.x, baseCenter.y - h * 0.20f))
 }
 
 private fun DrawScope.drawFlatCabin(roofColor: Color, baseCenter: Offset, scale: Float, animPhase: Float) {
     val w = 30.dp.toPx() * scale
     val h = 19.dp.toPx() * scale
-    drawOval(
-        color = Color(0x30213B0E),
-        topLeft = Offset(baseCenter.x - w * 0.62f, baseCenter.y - 3.dp.toPx()),
-        size = Size(w * 1.24f, 8.dp.toPx() * scale)
-    )
-    // Chimney + gently rising white steam puffs
+    drawOval(color = Color(0x30213B0E), topLeft = Offset(baseCenter.x - w * 0.62f, baseCenter.y - 3.dp.toPx()), size = Size(w * 1.24f, 8.dp.toPx() * scale))
     val chimneyX = baseCenter.x + w * 0.28f
-    drawRect(
-        color = Color(0xFF8C5824),
-        topLeft = Offset(chimneyX - 3.dp.toPx() * scale, baseCenter.y - h * 1.62f),
-        size = Size(6.dp.toPx() * scale, 10.dp.toPx() * scale)
-    )
+    drawRect(color = Color(0xFF8C5824), topLeft = Offset(chimneyX - 3.dp.toPx() * scale, baseCenter.y - h * 1.62f), size = Size(6.dp.toPx() * scale, 10.dp.toPx() * scale))
     val rise = (animPhase * 8f).dp.toPx() * scale
-    drawCircle(
-        color = Color.White.copy(alpha = 0.72f * (1f - animPhase * 0.5f)),
-        radius = 3.2.dp.toPx() * scale,
-        center = Offset(chimneyX + 2.dp.toPx() * scale, baseCenter.y - h * 1.82f - rise * 0.5f)
-    )
-    drawCircle(
-        color = Color.White.copy(alpha = 0.48f * (1f - animPhase * 0.5f)),
-        radius = 4.4.dp.toPx() * scale,
-        center = Offset(chimneyX + 5.dp.toPx() * scale, baseCenter.y - h * 2.15f - rise)
-    )
+    drawCircle(color = Color.White.copy(alpha = 0.72f * (1f - animPhase * 0.5f)), radius = 3.2.dp.toPx() * scale, center = Offset(chimneyX + 2.dp.toPx() * scale, baseCenter.y - h * 1.82f - rise * 0.5f))
+    drawCircle(color = Color.White.copy(alpha = 0.48f * (1f - animPhase * 0.5f)), radius = 4.4.dp.toPx() * scale, center = Offset(chimneyX + 5.dp.toPx() * scale, baseCenter.y - h * 2.15f - rise))
 
-    // Two-tone cabin walls (sunlit front + shaded right corner)
-    drawRoundRect(
-        color = Color(0xFFF6E6CC),
-        topLeft = Offset(baseCenter.x - w * 0.46f, baseCenter.y - h),
-        size = Size(w * 0.92f, h),
-        cornerRadius = CornerRadius(3.dp.toPx(), 3.dp.toPx())
-    )
-    drawRect(
-        color = Color(0xFFE0CAA8),
-        topLeft = Offset(baseCenter.x + w * 0.16f, baseCenter.y - h),
-        size = Size(w * 0.30f, h)
-    )
-    // Pitched 2-tone roof with ridge highlight
+    drawRoundRect(color = Color(0xFFF6E6CC), topLeft = Offset(baseCenter.x - w * 0.46f, baseCenter.y - h), size = Size(w * 0.92f, h), cornerRadius = CornerRadius(3.dp.toPx(), 3.dp.toPx()))
+    drawRect(color = Color(0xFFE0CAA8), topLeft = Offset(baseCenter.x + w * 0.16f, baseCenter.y - h), size = Size(w * 0.30f, h))
     val roofLeft = Path().apply {
         moveTo(baseCenter.x - w * 0.60f, baseCenter.y - h + 2.dp.toPx())
         lineTo(baseCenter.x, baseCenter.y - h * 1.78f)
@@ -1661,41 +1684,16 @@ private fun DrawScope.drawFlatCabin(roofColor: Color, baseCenter: Offset, scale:
     }
     drawPath(path = roofLeft, color = roofColor)
     drawPath(path = roofRight, color = Color(roofColor.red * 0.82f, roofColor.green * 0.82f, roofColor.blue * 0.82f, 1f))
-
-    // Door & glowing paned window
-    drawRoundRect(
-        color = Color(0xFF6B3C1B),
-        topLeft = Offset(baseCenter.x - w * 0.28f, baseCenter.y - h * 0.58f),
-        size = Size(w * 0.24f, h * 0.58f),
-        cornerRadius = CornerRadius(2.dp.toPx(), 2.dp.toPx())
-    )
-    drawRoundRect(
-        color = Color(0xFFFFD166),
-        topLeft = Offset(baseCenter.x + w * 0.08f, baseCenter.y - h * 0.66f),
-        size = Size(w * 0.24f, h * 0.34f),
-        cornerRadius = CornerRadius(2.dp.toPx(), 2.dp.toPx())
-    )
+    drawRoundRect(color = Color(0xFF6B3C1B), topLeft = Offset(baseCenter.x - w * 0.28f, baseCenter.y - h * 0.58f), size = Size(w * 0.24f, h * 0.58f), cornerRadius = CornerRadius(2.dp.toPx(), 2.dp.toPx()))
+    drawRoundRect(color = Color(0xFFFFD166), topLeft = Offset(baseCenter.x + w * 0.08f, baseCenter.y - h * 0.66f), size = Size(w * 0.24f, h * 0.34f), cornerRadius = CornerRadius(2.dp.toPx(), 2.dp.toPx()))
 }
 
 private fun DrawScope.drawFlatPineTree(theme: IslandWorldTheme, baseCenter: Offset, scale: Float) {
     val w = 24.dp.toPx() * scale
     val h = 34.dp.toPx() * scale
-    drawOval(
-        color = Color(0x301E380C),
-        topLeft = Offset(baseCenter.x - w * 0.50f, baseCenter.y - 3.dp.toPx()),
-        size = Size(w, 7.5.dp.toPx() * scale)
-    )
-    drawRect(
-        color = Color(0xFF6E431D),
-        topLeft = Offset(baseCenter.x - 2.6.dp.toPx() * scale, baseCenter.y - 7.dp.toPx() * scale),
-        size = Size(5.2.dp.toPx() * scale, 7.dp.toPx() * scale)
-    )
-    // 3-tier layered evergreen cone with sunlit left + shaded right faces
-    val tiers = listOf(
-        Triple(0.16f, 0.54f, 0.72f),
-        Triple(0.40f, 0.44f, 0.88f),
-        Triple(0.64f, 0.34f, 1.04f)
-    )
+    drawOval(color = Color(0x301E380C), topLeft = Offset(baseCenter.x - w * 0.50f, baseCenter.y - 3.dp.toPx()), size = Size(w, 7.5.dp.toPx() * scale))
+    drawRect(color = Color(0xFF6E431D), topLeft = Offset(baseCenter.x - 2.6.dp.toPx() * scale, baseCenter.y - 7.dp.toPx() * scale), size = Size(5.2.dp.toPx() * scale, 7.dp.toPx() * scale))
+    val tiers = listOf(Triple(0.16f, 0.54f, 0.72f), Triple(0.40f, 0.44f, 0.88f), Triple(0.64f, 0.34f, 1.04f))
     tiers.forEachIndexed { idx, (botF, halfWF, topF) ->
         val leftTri = Path().apply {
             moveTo(baseCenter.x, baseCenter.y - h * topF)
@@ -1716,17 +1714,8 @@ private fun DrawScope.drawFlatPineTree(theme: IslandWorldTheme, baseCenter: Offs
 
 private fun DrawScope.drawFlatRoundTree(theme: IslandWorldTheme, baseCenter: Offset, scale: Float) {
     val r = 12.dp.toPx() * scale
-    drawOval(
-        color = Color(0x301E380C),
-        topLeft = Offset(baseCenter.x - r * 0.90f, baseCenter.y - 3.dp.toPx()),
-        size = Size(r * 1.8f, 6.5.dp.toPx() * scale)
-    )
-    drawRect(
-        color = Color(0xFF6E431D),
-        topLeft = Offset(baseCenter.x - 2.4.dp.toPx() * scale, baseCenter.y - r * 0.95f),
-        size = Size(4.8.dp.toPx() * scale, r * 0.95f)
-    )
-    // Multi-puff dimensional canopy
+    drawOval(color = Color(0x301E380C), topLeft = Offset(baseCenter.x - r * 0.90f, baseCenter.y - 3.dp.toPx()), size = Size(r * 1.8f, 6.5.dp.toPx() * scale))
+    drawRect(color = Color(0xFF6E431D), topLeft = Offset(baseCenter.x - 2.4.dp.toPx() * scale, baseCenter.y - r * 0.95f), size = Size(4.8.dp.toPx() * scale, r * 0.95f))
     drawCircle(color = theme.treeDark, radius = r, center = Offset(baseCenter.x, baseCenter.y - r * 1.32f))
     drawCircle(color = theme.treeDark, radius = r * 0.72f, center = Offset(baseCenter.x + r * 0.56f, baseCenter.y - r * 1.15f))
     drawCircle(color = theme.treeLight, radius = r * 0.82f, center = Offset(baseCenter.x - r * 0.22f, baseCenter.y - r * 1.48f))
@@ -1757,19 +1746,12 @@ private fun DrawScope.drawFlatPalmTree(baseCenter: Offset, scale: Float) {
     }
     drawPath(path = trunk, color = Color(0xFF9C6639), style = Stroke(width = 4.4.dp.toPx() * scale, cap = StrokeCap.Round))
     val crown = Offset(baseCenter.x + 3.dp.toPx() * scale, baseCenter.y - h)
-    // Coconuts under crown
     drawCircle(color = Color(0xFF6B3C1B), radius = 2.4.dp.toPx() * scale, center = Offset(crown.x - 2.dp.toPx() * scale, crown.y + 2.dp.toPx() * scale))
     drawCircle(color = Color(0xFF6B3C1B), radius = 2.4.dp.toPx() * scale, center = Offset(crown.x + 2.5.dp.toPx() * scale, crown.y + 2.5.dp.toPx() * scale))
     listOf(-160f, -118f, -65f, -18f, 32f, 70f).forEachIndexed { idx, deg ->
         val rad = deg * PI / 180.0
         val end = Offset(crown.x + (15.dp.toPx() * scale * cos(rad)).toFloat(), crown.y + (12.dp.toPx() * scale * sin(rad)).toFloat())
-        drawLine(
-            color = if (idx % 2 == 0) Color(0xFF5FB539) else Color(0xFF428228),
-            start = crown,
-            end = end,
-            strokeWidth = 4.2.dp.toPx() * scale,
-            cap = StrokeCap.Round
-        )
+        drawLine(color = if (idx % 2 == 0) Color(0xFF5FB539) else Color(0xFF428228), start = crown, end = end, strokeWidth = 4.2.dp.toPx() * scale, cap = StrokeCap.Round)
     }
 }
 
@@ -1779,7 +1761,6 @@ private fun DrawScope.drawFlatBambooGrove(baseCenter: Offset, scale: Float) {
         val x = baseCenter.x + dxDp.dp.toPx() * scale
         val h = hDp.dp.toPx() * scale
         drawLine(color = Color(0xFF3A8536), start = Offset(x, baseCenter.y), end = Offset(x, baseCenter.y - h), strokeWidth = 3.8.dp.toPx() * scale, cap = StrokeCap.Round)
-        // Bamboo node rings
         drawLine(color = Color(0xFFA8E66E), start = Offset(x - 2.dp.toPx() * scale, baseCenter.y - h * 0.4f), end = Offset(x + 2.dp.toPx() * scale, baseCenter.y - h * 0.4f), strokeWidth = 1.4.dp.toPx())
         drawLine(color = Color(0xFFA8E66E), start = Offset(x - 2.dp.toPx() * scale, baseCenter.y - h * 0.72f), end = Offset(x + 2.dp.toPx() * scale, baseCenter.y - h * 0.72f), strokeWidth = 1.4.dp.toPx())
         drawOval(color = Color(0xFF6CC24A), topLeft = Offset(x + 1.dp.toPx(), baseCenter.y - h * 0.78f), size = Size(9.dp.toPx() * scale, 3.8.dp.toPx() * scale))
@@ -1803,7 +1784,8 @@ private fun DrawScope.drawFlatFlowerCluster(center: Offset) {
     }
 }
 
-private fun DrawScope.drawFlatWoodenFence(leftStart: Offset) {
+private fun DrawScope.drawFlatWoodenFence(center: Offset) {
+    val leftStart = Offset(center.x - 13.dp.toPx(), center.y)
     val postColor = Color(0xFF8C5628)
     for (i in 0..3) {
         val px = leftStart.x + i * 9.dp.toPx()
@@ -1833,15 +1815,7 @@ private fun DrawScope.drawFlatWindmill(baseCenter: Offset, scale: Float, animPha
     drawPath(path = bodyLeft, color = Color(0xFFFFF4E3))
     drawPath(path = bodyRight, color = Color(0xFFE6D2B5))
     drawRoundRect(color = Color(0xFF7D4E24), topLeft = Offset(baseCenter.x - 3.dp.toPx() * scale, baseCenter.y - 9.dp.toPx() * scale), size = Size(6.dp.toPx() * scale, 9.dp.toPx() * scale), cornerRadius = CornerRadius(3.dp.toPx(), 3.dp.toPx()))
-    drawArc(
-        color = Color(0xFFC84B31),
-        startAngle = 180f,
-        sweepAngle = 180f,
-        useCenter = true,
-        topLeft = Offset(baseCenter.x - 7.5.dp.toPx() * scale, baseCenter.y - h - 6.dp.toPx() * scale),
-        size = Size(15.dp.toPx() * scale, 12.dp.toPx() * scale)
-    )
-    // Smoothly rotating 4-blade windmill sails
+    drawArc(color = Color(0xFFC84B31), startAngle = 180f, sweepAngle = 180f, useCenter = true, topLeft = Offset(baseCenter.x - 7.5.dp.toPx() * scale, baseCenter.y - h - 6.dp.toPx() * scale), size = Size(15.dp.toPx() * scale, 12.dp.toPx() * scale))
     val hub = Offset(baseCenter.x, baseCenter.y - h + 2.dp.toPx() * scale)
     val bladeLen = 16.dp.toPx() * scale
     val rotOffset = animPhase * 360f
@@ -1857,7 +1831,6 @@ private fun DrawScope.drawFlatWindmill(baseCenter: Offset, scale: Float, animPha
 private fun DrawScope.drawFlatLighthouse(baseCenter: Offset, scale: Float) {
     val h = 38.dp.toPx() * scale
     drawOval(color = Color(0x301E380C), topLeft = Offset(baseCenter.x - 12.dp.toPx() * scale, baseCenter.y - 3.dp.toPx()), size = Size(24.dp.toPx() * scale, 7.dp.toPx() * scale))
-    // Warm rotating light beam glow
     val beam = Path().apply {
         moveTo(baseCenter.x, baseCenter.y - h - 2.dp.toPx() * scale)
         lineTo(baseCenter.x + 28.dp.toPx() * scale, baseCenter.y - h - 12.dp.toPx() * scale)
@@ -1865,7 +1838,6 @@ private fun DrawScope.drawFlatLighthouse(baseCenter: Offset, scale: Float) {
         close()
     }
     drawPath(path = beam, color = Color(0x45FFE066))
-
     val tower = Path().apply {
         moveTo(baseCenter.x - 9.5.dp.toPx() * scale, baseCenter.y)
         lineTo(baseCenter.x - 5.dp.toPx() * scale, baseCenter.y - h)
@@ -1876,7 +1848,6 @@ private fun DrawScope.drawFlatLighthouse(baseCenter: Offset, scale: Float) {
     drawPath(path = tower, color = Color.White)
     drawRect(color = Color(0xFFE0483E), topLeft = Offset(baseCenter.x - 8.dp.toPx() * scale, baseCenter.y - h * 0.42f), size = Size(16.dp.toPx() * scale, 6.5.dp.toPx() * scale))
     drawRect(color = Color(0xFFE0483E), topLeft = Offset(baseCenter.x - 6.4.dp.toPx() * scale, baseCenter.y - h * 0.80f), size = Size(12.8.dp.toPx() * scale, 5.5.dp.toPx() * scale))
-    // Balcony rim + glowing lantern + pointed cap
     drawLine(color = Color(0xFF2B3A4A), start = Offset(baseCenter.x - 7.dp.toPx() * scale, baseCenter.y - h), end = Offset(baseCenter.x + 7.dp.toPx() * scale, baseCenter.y - h), strokeWidth = 2.6.dp.toPx() * scale, cap = StrokeCap.Round)
     drawCircle(color = Color(0xFFFFE066), radius = 4.8.dp.toPx() * scale, center = Offset(baseCenter.x, baseCenter.y - h - 2.5.dp.toPx() * scale))
     val cap = Path().apply {
@@ -1913,7 +1884,6 @@ private fun DrawScope.drawFlatSailboat(center: Offset, sailColor: Color) {
         close()
     }
     drawPath(path = sailLeft, color = Color.White)
-    // Tiny pennant flag on top of mast
     drawLine(color = Color(0xFFFFD166), start = Offset(center.x, center.y - 19.dp.toPx()), end = Offset(center.x + 5.dp.toPx(), center.y - 17.5.dp.toPx()), strokeWidth = 2.dp.toPx(), cap = StrokeCap.Round)
 }
 
@@ -1988,15 +1958,7 @@ private fun DrawScope.drawFlatRainbowArc(center: Offset, radius: Float) {
     colors.forEachIndexed { idx, c ->
         val r = radius - idx * 3.dp.toPx()
         if (r > 4f) {
-            drawArc(
-                color = c.copy(alpha = 0.88f),
-                startAngle = 180f,
-                sweepAngle = 180f,
-                useCenter = false,
-                topLeft = Offset(center.x - r, center.y - r),
-                size = Size(r * 2f, r * 2f),
-                style = Stroke(width = 3.2.dp.toPx(), cap = StrokeCap.Round)
-            )
+            drawArc(color = c.copy(alpha = 0.88f), startAngle = 180f, sweepAngle = 180f, useCenter = false, topLeft = Offset(center.x - r, center.y - r), size = Size(r * 2f, r * 2f), style = Stroke(width = 3.2.dp.toPx(), cap = StrokeCap.Round))
         }
     }
 }
@@ -2010,7 +1972,6 @@ private fun DrawScope.drawFlatPaifangGate(baseCenter: Offset, scale: Float) {
     drawRect(color = red, topLeft = Offset(baseCenter.x + w * 0.40f - 4.2.dp.toPx() * scale, baseCenter.y - h), size = Size(4.2.dp.toPx() * scale, h))
     drawRoundRect(color = red, topLeft = Offset(baseCenter.x - w * 0.58f, baseCenter.y - h - 5.dp.toPx() * scale), size = Size(w * 1.16f, 6.dp.toPx() * scale), cornerRadius = CornerRadius(3.dp.toPx(), 3.dp.toPx()))
     drawRoundRect(color = Color(0xFFF2C14E), topLeft = Offset(baseCenter.x - w * 0.46f, baseCenter.y - h + 4.dp.toPx() * scale), size = Size(w * 0.92f, 3.2.dp.toPx() * scale), cornerRadius = CornerRadius(2.dp.toPx(), 2.dp.toPx()))
-    // Hanging red lanterns
     drawCircle(color = Color(0xFFFF595E), radius = 2.6.dp.toPx() * scale, center = Offset(baseCenter.x - w * 0.22f, baseCenter.y - h + 10.dp.toPx() * scale))
     drawCircle(color = Color(0xFFFF595E), radius = 2.6.dp.toPx() * scale, center = Offset(baseCenter.x + w * 0.22f, baseCenter.y - h + 10.dp.toPx() * scale))
 }
@@ -2071,10 +2032,8 @@ private fun DrawScope.drawFlatVolcanoPeak(baseCenter: Offset, scale: Float, anim
 
 private fun DrawScope.drawFlatWaterfallCliff(cx: Float, cy: Float, scale: Float) {
     val s = scale
-    // Splash lagoon + concentric white ripple
     drawOval(color = Color(0xFF56C9F5), topLeft = Offset(cx - 26.dp.toPx() * s, cy + 4.dp.toPx() * s), size = Size(52.dp.toPx() * s, 18.dp.toPx() * s))
     drawOval(color = Color.White.copy(alpha = 0.55f), topLeft = Offset(cx - 14.dp.toPx() * s, cy + 8.dp.toPx() * s), size = Size(28.dp.toPx() * s, 9.dp.toPx() * s), style = Stroke(width = 1.6.dp.toPx()))
-    // Left two-tone faceted cliff peak
     val peak1L = Path().apply {
         moveTo(cx - 28.dp.toPx() * s, cy + 12.dp.toPx() * s)
         lineTo(cx - 16.dp.toPx() * s, cy - 24.dp.toPx() * s)
@@ -2089,7 +2048,6 @@ private fun DrawScope.drawFlatWaterfallCliff(cx: Float, cy: Float, scale: Float)
     }
     drawPath(path = peak1L, color = Color(0xFF93A1B0))
     drawPath(path = peak1R, color = Color(0xFF6B7987))
-    // Right two-tone faceted cliff peak
     val peak2L = Path().apply {
         moveTo(cx - 4.dp.toPx() * s, cy + 12.dp.toPx() * s)
         lineTo(cx + 12.dp.toPx() * s, cy - 28.dp.toPx() * s)
@@ -2104,7 +2062,6 @@ private fun DrawScope.drawFlatWaterfallCliff(cx: Float, cy: Float, scale: Float)
     }
     drawPath(path = peak2L, color = Color(0xFF8391A0))
     drawPath(path = peak2R, color = Color(0xFF5D6A78))
-    // Bright blue waterfall + white foam streak
     drawRoundRect(color = Color(0xFF67D8FF), topLeft = Offset(cx - 4.5.dp.toPx() * s, cy - 13.dp.toPx() * s), size = Size(9.dp.toPx() * s, 25.dp.toPx() * s), cornerRadius = CornerRadius(4.dp.toPx(), 4.dp.toPx()))
     drawLine(color = Color.White.copy(alpha = 0.78f), start = Offset(cx - 1.5.dp.toPx() * s, cy - 10.dp.toPx() * s), end = Offset(cx - 1.5.dp.toPx() * s, cy + 9.dp.toPx() * s), strokeWidth = 2.dp.toPx() * s, cap = StrokeCap.Round)
     drawCircle(color = Color.White.copy(alpha = 0.88f), radius = 5.dp.toPx() * s, center = Offset(cx, cy + 11.dp.toPx() * s))
@@ -2112,24 +2069,8 @@ private fun DrawScope.drawFlatWaterfallCliff(cx: Float, cy: Float, scale: Float)
 
 private fun DrawScope.drawFlatStoneArch(center: Offset) {
     drawOval(color = Color(0xFF56C9F5), topLeft = Offset(center.x - 19.dp.toPx(), center.y - 2.dp.toPx()), size = Size(38.dp.toPx(), 15.dp.toPx()))
-    drawArc(
-        color = Color(0xFF7B8999),
-        startAngle = 180f,
-        sweepAngle = 180f,
-        useCenter = false,
-        topLeft = Offset(center.x - 13.5.dp.toPx(), center.y - 15.dp.toPx()),
-        size = Size(27.dp.toPx(), 25.dp.toPx()),
-        style = Stroke(width = 6.5.dp.toPx(), cap = StrokeCap.Butt)
-    )
-    drawArc(
-        color = Color(0xFFA5B2C0),
-        startAngle = 190f,
-        sweepAngle = 80f,
-        useCenter = false,
-        topLeft = Offset(center.x - 13.5.dp.toPx(), center.y - 15.dp.toPx()),
-        size = Size(27.dp.toPx(), 25.dp.toPx()),
-        style = Stroke(width = 2.2.dp.toPx(), cap = StrokeCap.Round)
-    )
+    drawArc(color = Color(0xFF7B8999), startAngle = 180f, sweepAngle = 180f, useCenter = false, topLeft = Offset(center.x - 13.5.dp.toPx(), center.y - 15.dp.toPx()), size = Size(27.dp.toPx(), 25.dp.toPx()), style = Stroke(width = 6.5.dp.toPx(), cap = StrokeCap.Butt))
+    drawArc(color = Color(0xFFA5B2C0), startAngle = 190f, sweepAngle = 80f, useCenter = false, topLeft = Offset(center.x - 13.5.dp.toPx(), center.y - 15.dp.toPx()), size = Size(27.dp.toPx(), 25.dp.toPx()), style = Stroke(width = 2.2.dp.toPx(), cap = StrokeCap.Round))
 }
 
 private fun DrawScope.drawFlatPyramid(baseCenter: Offset, sizePx: Float) {
@@ -2147,7 +2088,6 @@ private fun DrawScope.drawFlatPyramid(baseCenter: Offset, sizePx: Float) {
     }
     drawPath(path = leftFace, color = Color(0xFFEDC15E))
     drawPath(path = rightFace, color = Color(0xFFC48C2E))
-    // Golden capstone highlight
     val cap = Path().apply {
         moveTo(baseCenter.x, baseCenter.y - sizePx)
         lineTo(baseCenter.x - sizePx * 0.18f, baseCenter.y - sizePx * 0.76f)
@@ -2182,11 +2122,9 @@ private fun DrawScope.drawFlatSteampunkWorkshop(theme: IslandWorldTheme, baseCen
 }
 
 private fun DrawScope.drawFlatZeppelin(center: Offset) {
-    // Soft shadow below airship
     drawOval(color = Color(0x240A324D), topLeft = Offset(center.x - 14.dp.toPx(), center.y + 14.dp.toPx()), size = Size(28.dp.toPx(), 6.dp.toPx()))
     drawOval(color = Color(0xFFF6EFE2), topLeft = Offset(center.x - 19.dp.toPx(), center.y - 9.5.dp.toPx()), size = Size(38.dp.toPx(), 18.dp.toPx()))
     drawLine(color = Color(0xFFE05D44), start = Offset(center.x - 15.dp.toPx(), center.y), end = Offset(center.x + 15.dp.toPx(), center.y), strokeWidth = 3.2.dp.toPx(), cap = StrokeCap.Round)
-    // Tail fin + wooden gondola
     val fin = Path().apply {
         moveTo(center.x - 16.dp.toPx(), center.y - 4.dp.toPx())
         lineTo(center.x - 22.dp.toPx(), center.y - 11.dp.toPx())
@@ -2200,7 +2138,6 @@ private fun DrawScope.drawFlatZeppelin(center: Offset) {
 private fun DrawScope.drawFlatBrassGear(center: Offset, radius: Float, animPhase: Float) {
     val teeth = 8
     val rotOffset = animPhase * 360f
-    // Outer gear teeth
     for (i in 0 until teeth) {
         val rad = (i * (360f / teeth) + rotOffset) * PI / 180.0
         val tx = center.x + (radius * 1.05f * cos(rad)).toFloat()
@@ -2214,24 +2151,8 @@ private fun DrawScope.drawFlatBrassGear(center: Offset, radius: Float, animPhase
 
 private fun DrawScope.drawFlatFutureDome(theme: IslandWorldTheme, baseCenter: Offset, radius: Float) {
     drawOval(color = Color(0x280E2C47), topLeft = Offset(baseCenter.x - radius * 1.05f, baseCenter.y - 3.dp.toPx()), size = Size(radius * 2.1f, 7.dp.toPx()))
-    drawArc(
-        color = theme.propPrimary,
-        startAngle = 180f,
-        sweepAngle = 180f,
-        useCenter = true,
-        topLeft = Offset(baseCenter.x - radius, baseCenter.y - radius),
-        size = Size(radius * 2f, radius * 2f)
-    )
-    // Specular glass reflection curve
-    drawArc(
-        color = Color.White.copy(alpha = 0.75f),
-        startAngle = 200f,
-        sweepAngle = 55f,
-        useCenter = false,
-        topLeft = Offset(baseCenter.x - radius * 0.78f, baseCenter.y - radius * 0.78f),
-        size = Size(radius * 1.56f, radius * 1.56f),
-        style = Stroke(width = 2.6.dp.toPx(), cap = StrokeCap.Round)
-    )
+    drawArc(color = theme.propPrimary, startAngle = 180f, sweepAngle = 180f, useCenter = true, topLeft = Offset(baseCenter.x - radius, baseCenter.y - radius), size = Size(radius * 2f, radius * 2f))
+    drawArc(color = Color.White.copy(alpha = 0.75f), startAngle = 200f, sweepAngle = 55f, useCenter = false, topLeft = Offset(baseCenter.x - radius * 0.78f, baseCenter.y - radius * 0.78f), size = Size(radius * 1.56f, radius * 1.56f), style = Stroke(width = 2.6.dp.toPx(), cap = StrokeCap.Round))
     drawLine(color = theme.propSecondary, start = Offset(baseCenter.x - radius * 0.92f, baseCenter.y), end = Offset(baseCenter.x + radius * 0.92f, baseCenter.y), strokeWidth = 3.2.dp.toPx(), cap = StrokeCap.Round)
 }
 
@@ -2273,10 +2194,7 @@ private fun DrawScope.drawFlatCrystalSpire(theme: IslandWorldTheme, baseCenter: 
 }
 
 /**
- * Hexagonal Stage Node sitting directly on the winding archipelago road:
- * - Rounded 6-sided Hexagon with crisp thick white border (or Bright Glossy Gold when Completed!)
- * - Dark charcoal rounded speech bubble "Mulai!" above the active stage
- * - Crisp white pill label underneath with optional checkmark when completed
+ * Hexagonal Stage Node sitting directly on the winding archipelago road.
  */
 @Composable
 fun HexagonStageNode(
@@ -2392,54 +2310,12 @@ fun HexagonStageNode(
                     }
 
                     when {
-                        isLockedVisual -> {
-                            Icon(
-                                imageVector = Icons.Default.Lock,
-                                contentDescription = "Tahap Berikutnya",
-                                tint = iconTint,
-                                modifier = Modifier.size(24.dp)
-                            )
-                        }
-                        node.iconType == NodeIconType.CHEST -> {
-                            Icon(
-                                painter = painterResource(R.drawable.ic_handshake),
-                                contentDescription = "Review & Checkpoint",
-                                tint = iconTint,
-                                modifier = Modifier.size(28.dp)
-                            )
-                        }
-                        node.iconType == NodeIconType.CAP -> {
-                            Icon(
-                                painter = painterResource(R.drawable.ic_cap),
-                                contentDescription = "Belajar",
-                                tint = iconTint,
-                                modifier = Modifier.size(28.dp)
-                            )
-                        }
-                        node.iconType == NodeIconType.DUMBBELL -> {
-                            Icon(
-                                painter = painterResource(R.drawable.ic_dumbbell),
-                                contentDescription = "Latihan",
-                                tint = iconTint,
-                                modifier = Modifier.size(26.dp)
-                            )
-                        }
-                        node.iconType == NodeIconType.SHUFFLE -> {
-                            Icon(
-                                painter = painterResource(R.drawable.ic_shuffle),
-                                contentDescription = "Review",
-                                tint = iconTint,
-                                modifier = Modifier.size(26.dp)
-                            )
-                        }
-                        else -> {
-                            Icon(
-                                painter = painterResource(R.drawable.ic_book),
-                                contentDescription = "Cerita",
-                                tint = iconTint,
-                                modifier = Modifier.size(26.dp)
-                            )
-                        }
+                        isLockedVisual -> Icon(Icons.Default.Lock, "Tahap Berikutnya", tint = iconTint, modifier = Modifier.size(24.dp))
+                        node.iconType == NodeIconType.CHEST -> Icon(painterResource(R.drawable.ic_handshake), "Review & Checkpoint", tint = iconTint, modifier = Modifier.size(28.dp))
+                        node.iconType == NodeIconType.CAP -> Icon(painterResource(R.drawable.ic_cap), "Belajar", tint = iconTint, modifier = Modifier.size(28.dp))
+                        node.iconType == NodeIconType.DUMBBELL -> Icon(painterResource(R.drawable.ic_dumbbell), "Latihan", tint = iconTint, modifier = Modifier.size(26.dp))
+                        node.iconType == NodeIconType.SHUFFLE -> Icon(painterResource(R.drawable.ic_shuffle), "Review", tint = iconTint, modifier = Modifier.size(26.dp))
+                        else -> Icon(painterResource(R.drawable.ic_book), "Cerita", tint = iconTint, modifier = Modifier.size(26.dp))
                     }
                 }
             }
@@ -2457,12 +2333,7 @@ fun HexagonStageNode(
                 horizontalArrangement = Arrangement.spacedBy(3.dp)
             ) {
                 if (isCompletedGold) {
-                    Icon(
-                        imageVector = Icons.Default.Check,
-                        contentDescription = "Selesai",
-                        tint = Color(0xFF7C3AED),
-                        modifier = Modifier.size(13.dp)
-                    )
+                    Icon(Icons.Default.Check, "Selesai", tint = Color(0xFF7C3AED), modifier = Modifier.size(13.dp))
                 }
                 Text(
                     text = shortLabel,
