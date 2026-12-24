@@ -691,6 +691,103 @@ val hsk5UnitsPart2: List<UnitCourse> by lazy {
                     exercisesPart2 = bab152Stage5Part2Exercises
                 )
             )
+        ),
+        // BAB 153: Matematika, Angka, Proporsi & Statistik Dasar (数量比例、统计计算与尺度)
+        UnitCourse(
+            id = "unit_153",
+            unitNumber = 153,
+            title = "Matematika, Angka, Proporsi & Statistik Dasar",
+            subtitle = "Perhitungan, proporsi, rasio, rata-rata, keseimbangan, sistem, dan satuan ukur tingkat HSK 5",
+            bannerTitle = "Matematika & Statistik",
+            emoji = "📊",
+            level = "Level 153 (HSK 5)",
+            story = stories.getOrElse(152) { stories.first() },
+            nodes = listOf(
+                PathNode("u153_n1", "Proporsi, Penggaris & Hitung", Color(0xFF0F766E), NodeIconType.CAP, isCompleted = false, lessonId = "u153_l1"),
+                PathNode("u153_n2", "Komputer & Percepatan", Color(0xFF0F766E), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u153_l2"),
+                PathNode("u153_n3", "Keseimbangan & Rata-rata", Color(0xFF0F766E), NodeIconType.CAP, isCompleted = false, lessonId = "u153_l3"),
+                PathNode("u153_n4", "Kedalaman & Membilang", Color(0xFF0F766E), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u153_l4"),
+                PathNode("u153_n5", "Statistik, Sistem & Ratus Juta", Color(0xFF0F766E), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u153_l5"),
+                PathNode("u153_n6", "Kuis Cerita Bab 153", Color(0xFF0F766E), NodeIconType.BOOK, isCompleted = false, lessonId = "u153_l1"),
+                PathNode("u153_n7", "Review & Checkpoint Bab 153", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u153_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u153_l1",
+                    title = "Proporsi, Penggaris, Malam Imlek & Perhitungan",
+                    subtitle = "Kosakata 比例, 尺子, 除夕, dan 计算",
+                    grammarNote = "Dasar numerasi & pengukuran: 比例 (bǐlì - proporsi/rasio), 尺子 (chǐzi - penggaris), 除夕 (chúxī - malam Tahun Baru Imlek), 计算 (jìsuàn - menghitung).",
+                    newWords = listOf(
+                        Word("w153_1", "比例", "bǐlì", "Proporsi / rasio", "Benda", "请按照准确比例调配这份溶液。", "Qǐng ànzhào zhǔnquè bǐlì tiáopèi zhè fèn róngyè.", "Tolong campur larutan ini sesuai proporsi yang tepat."),
+                        Word("w153_2", "尺子", "chǐzi", "Penggaris", "Benda", "请用这把尺子量一下纸的长度。", "Qǐng yòng zhè bǎ chǐzi liáng yíxià zhǐ de chángdù.", "Tolong gunakan penggaris ini mengukur panjang kertas."),
+                        Word("w153_3", "除夕", "chúxī", "Malam Tahun Baru Imlek", "Benda", "除夕晚上全家人围坐吃年夜饭。", "Chúxī wǎnshang quán jiā rén wéizuò chī niányèfàn.", "Pada malam Tahun Baru Imlek sekeluarga makan malam bersama."),
+                        Word("w153_4", "计算", "jìsuàn", "Menghitung", "Kerja", "请仔细重新计算一遍项目总费用。", "Qǐng zǐxì chóngxīn jìsuàn yí biàn xiàngmù zǒng fèiyòng.", "Tolong hitung ulang total biaya proyek dengan teliti.")
+                    ),
+                    exercises = bab153Stage1Part1Exercises,
+                    exercisesPart1 = bab153Stage1Part1Exercises,
+                    exercisesPart2 = bab153Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u153_l2",
+                    title = "Komputer, Pendalaman, Percepatan & Kebugaran",
+                    subtitle = "Kosakata 计算机, 加深, 加速, dan 减肥",
+                    grammarNote = "Komputasi & perubahan skala: 计算机 (jìsuànjī - komputer), 加深 (jiāshēn - memperdalam), 加速 (jiāsù - mempercepat), 减肥 (jiǎnféi - menurunkan berat badan).",
+                    newWords = listOf(
+                        Word("w153_5", "计算机", "jìsuànjī", "Komputer", "Benda", "现代计算机一秒能处理大量数据。", "Xiàndài jìsuànjī yì miǎo néng chǔlǐ dàliàng shùjù.", "Komputer modern dalam sedetik dapat memproses banyak data."),
+                        Word("w153_6", "加深", "jiāshēn", "Memperdalam", "Kerja", "动手练习能加深对公式的理解。", "Dòngshǒu liànxí néng jiāshēn duì gōngshì de lǐjiě.", "Latihan praktik dapat memperdalam pemahaman rumus."),
+                        Word("w153_7", "加速", "jiāsù", "Mempercepat", "Kerja", "高铁离开站台后开始明显加速。", "Gāotiě líkāi zhàntái hòu kāishǐ míngxiǎn jiāsù.", "Kereta cepat mulai mempercepat laju usai keluar peron."),
+                        Word("w153_8", "减肥", "jiǎnféi", "Menurunkan berat badan", "Kerja", "科学减肥需要运动与均衡饮食结合。", "Kēxué jiǎnféi xūyào yùndòng yǔ jūnhéng yǐnshí jiéhé.", "Menurunkan berat badan sehat butuh olahraga dan gizi seimbang.")
+                    ),
+                    exercises = bab153Stage2Part1Exercises,
+                    exercisesPart1 = bab153Stage2Part1Exercises,
+                    exercisesPart2 = bab153Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u153_l3",
+                    title = "Kelangkaan, Kedataran, Keseimbangan & Rata-rata",
+                    subtitle = "Kosakata 难得, 平, 平衡, dan 平均",
+                    grammarNote = "Konsep keseimbangan & rata-rata: 难得 (nándé - langka), 平 (píng - datar/rata), 平衡 (pínghéng - seimbang), 平均 (píngjūn - rata-rata).",
+                    newWords = listOf(
+                        Word("w153_9", "难得", "nándé", "Langka / sulit didapat", "Sifat", "这次向专家学习的机会非常难得。", "Zhè cì xiàng zhuānjiā xuéxí de jīhuì fēicháng nándé.", "Kesempatan belajar kepada ahli kali ini sangat langka."),
+                        Word("w153_10", "平", "píng", "Datar / rata", "Sifat / Kerja", "实验桌表面很平，仪器放得很稳。", "Shíyànzhuō biǎomiàn hěn píng, yíqì fàng de hěn wěn.", "Permukaan meja percobaan sangat datar, alat berdiri stabil."),
+                        Word("w153_11", "平衡", "pínghéng", "Seimbang / menyeimbangkan", "Sifat / Kerja", "保持学习与休息的平衡非常重要。", "Bǎochí xuéxí yǔ xiūxi de pínghéng fēicháng zhòngyào.", "Menjaga keseimbangan belajar dan istirahat sangat penting."),
+                        Word("w153_12", "平均", "píngjūn", "Rata-rata", "Kerja / Sifat", "这次数学考试全班平均分达到九十。", "Zhècì shùxué kǎoshì quánbān píngjūn fēn dádào jiǔshí.", "Nilai rata-rata kelas pada ujian matematika ini mencapai 90.")
+                    ),
+                    exercises = bab153Stage3Part1Exercises,
+                    exercisesPart1 = bab153Stage3Part1Exercises,
+                    exercisesPart2 = bab153Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u153_l4",
+                    title = "Menghapus, Meregangkan, Kedalaman & Membilang",
+                    subtitle = "Kosakata 删除, 伸, 深度, dan 数",
+                    grammarNote = "Operasi data & dimensi: 删除 (shānchú - menghapus), 伸 (shēn - mengulurkan/meregangkan), 深度 (shēndù - kedalaman), 数 (shǔ - membilang/menghitung).",
+                    newWords = listOf(
+                        Word("w153_13", "删除", "shānchú", "Menghapus", "Kerja", "统计前请删除表格中的重复数据。", "Tǒngjì qián qǐng shānchú biǎogé zhōng de chóngfù shùjù.", "Sebelum statistik, hapus data duplikat di tabel."),
+                        Word("w153_14", "伸", "shēn", "Mengulurkan / meregangkan", "Kerja", "朋友遇困时他总是伸出援手。", "Péngyou yùkùn shí tā zǒngshì shēn chū yuánshǒu.", "Saat teman kesulitan, dia selalu mengulurkan tangan membantu."),
+                        Word("w153_15", "深度", "shēndù", "Kedalaman", "Benda / Sifat", "科考船测出了湖泊的最大深度。", "Kēkǎochuán cè chū le húpō de zuìdà shēndù.", "Kapal riset mengukur kedalaman maksimum danau tersebut."),
+                        Word("w153_16", "数", "shǔ", "Membilang / menghitung", "Kerja", "请数一下今天新到了多少本书。", "Qǐng shǔ yíxià jīntiān xīn dào le duōshao běn shū.", "Tolong hitung berapa buku baru yang datang hari ini.")
+                    ),
+                    exercises = bab153Stage4Part1Exercises,
+                    exercisesPart1 = bab153Stage4Part1Exercises,
+                    exercisesPart2 = bab153Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u153_l5",
+                    title = "Statistik, Tak Terhitung, Sistem & Bilangan Besar",
+                    subtitle = "Kosakata 统计, 无数, 系统, dan 亿",
+                    grammarNote = "Sintesis kuantitatif HSK 5: 统计 (tǒngjì - statistik/menghitung total), 无数 (wúshù - tak terhitung), 系统 (xìtǒng - sistem/sistematis), 亿 (yì - ratus juta / 10^8).",
+                    newWords = listOf(
+                        Word("w153_17", "统计", "tǒngjì", "Statistik / menghitung total", "Kerja", "请统计一下本周报名参赛的人数。", "Qǐng tǒngjì yíxià běnzhōu bàomíng cānsài de rénshù.", "Tolong hitung total peserta yang mendaftar lomba pekan ini."),
+                        Word("w153_18", "无数", "wúshù", "Tak terhitung", "Sifat", "经过无数次试验，科学家终于成功了。", "Jīngguò wúshù cì shìyàn, kēxuéjiā zhōngyú chénggōng le.", "Setelah tak terhitung uji coba, ilmuwan akhirnya berhasil."),
+                        Word("w153_19", "系统", "xìtǒng", "Sistem / sistematis", "Benda / Sifat", "我们要系统地学习汉语语法知识。", "Wǒmen yào xìtǒng de xuéxí Hànyǔ yǔfǎ zhīshi.", "Kita perlu belajar tata bahasa Mandarin secara sistematis."),
+                        Word("w153_20", "亿", "yì", "Ratus juta", "Angka", "一亿等于一百个一百万。", "Yí yì děngyú yìbǎi ge yìbǎiwàn.", "Satu yì sama dengan seratus juta.")
+                    ),
+                    exercises = bab153Stage5Part1Exercises,
+                    exercisesPart1 = bab153Stage5Part1Exercises,
+                    exercisesPart2 = bab153Stage5Part2Exercises
+                )
+            )
         )
     )
 }
