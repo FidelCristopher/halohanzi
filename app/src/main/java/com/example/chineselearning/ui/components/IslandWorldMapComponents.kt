@@ -297,9 +297,9 @@ object IslandWorldRegistry {
                 landSecondary = Color(0xFF4F9B3B),
                 cliffColor = Color(0xFFC97E46),
                 trailColor = Color(0xFFF5E6C6),
-                nodePrimary = Color(0xFF28A860),
-                nodeRim = Color(0xFF16703E),
-                activeCalloutBorder = Color(0xFF42C478),
+                nodePrimary = Color(0xFF1F7A70),
+                nodeRim = Color(0xFF12514A),
+                activeCalloutBorder = Color(0xFF1F7A70),
                 particleColor = Color(0xFFFFE29A),
                 islandBackdropRes = backdropRes
             )

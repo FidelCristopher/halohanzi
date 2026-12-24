@@ -794,7 +794,11 @@ fun StageNodeRow(
                             },
                             contentAlignment = Alignment.Center
                         ) {
-                            // Solid Thick 3D Coin Node (Clean flat top + solid 3D bottom rim, zero plastic gloss)
+                            // Solid Thick 3D Coin Node:
+                            // - Completed: Bright Glossy Gold (#FFF08A -> #FFD84D -> #FFB81C + top specular sheen + #C98200 rim)
+                            // - Active: Island Theme Color (nodePrimaryColor / nodeRimColor)
+                            // - Locked: Soft Gray (#BDBDBD / #9E9E9E)
+                            val isCompletedGold = node.isCompleted && !isLockedVisual
                             Box(
                                 modifier = Modifier
                                     .size(width = 64.dp, height = 64.dp + coinRimDepth)
@@ -807,17 +811,63 @@ fun StageNodeRow(
                                         .size(64.dp)
                                         .offset(y = coinRimDepth)
                                         .clip(CircleShape)
-                                        .background(coinRimColor)
+                                        .background(
+                                            if (isCompletedGold) {
+                                                Brush.horizontalGradient(
+                                                    listOf(Color(0xFFB87200), Color(0xFFD99200), Color(0xFFB87200))
+                                                )
+                                            } else {
+                                                Brush.verticalGradient(listOf(coinRimColor, coinRimColor))
+                                            }
+                                        )
                                 )
 
-                                // Clean flat top circular face
+                                // Top circular coin face
                                 Box(
                                     modifier = Modifier
                                         .size(64.dp)
                                         .clip(CircleShape)
-                                        .background(coinFaceColor),
+                                        .background(
+                                            if (isCompletedGold) {
+                                                Brush.linearGradient(
+                                                    listOf(Color(0xFFFFF08A), Color(0xFFFFD84D), Color(0xFFFFB81C))
+                                                )
+                                            } else {
+                                                Brush.verticalGradient(listOf(coinFaceColor, coinFaceColor))
+                                            }
+                                        )
+                                        .then(
+                                            if (isCompletedGold) {
+                                                Modifier.border(
+                                                    width = 1.5.dp,
+                                                    color = Color.White.copy(alpha = 0.55f),
+                                                    shape = CircleShape
+                                                )
+                                            } else {
+                                                Modifier
+                                            }
+                                        ),
                                     contentAlignment = Alignment.Center
                                 ) {
+                                    // Crisp white specular gloss arc on Completed Bright Glossy Gold coins
+                                    if (isCompletedGold) {
+                                        Box(
+                                            modifier = Modifier
+                                                .align(Alignment.TopCenter)
+                                                .padding(top = 4.dp)
+                                                .size(width = 44.dp, height = 18.dp)
+                                                .clip(CircleShape)
+                                                .background(
+                                                    Brush.verticalGradient(
+                                                        listOf(
+                                                            Color.White.copy(alpha = 0.65f),
+                                                            Color.White.copy(alpha = 0.05f)
+                                                        )
+                                                    )
+                                                )
+                                        )
+                                    }
+
                                     val iconTint = if (isLockedVisual) Color(0xFF8C8C8C) else Color.White
                                     when {
                                         isLockedVisual -> {
