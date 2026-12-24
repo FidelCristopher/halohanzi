@@ -44,10 +44,12 @@ import androidx.compose.ui.window.Popup
 import androidx.compose.ui.window.PopupProperties
 import com.example.chineselearning.data.model.*
 import com.example.chineselearning.data.repository.LearningRepository
-import com.example.chineselearning.ui.components.BotanicalHillsFooter
-import com.example.chineselearning.ui.components.BotanicalSkyBackdrop
 import com.example.chineselearning.ui.components.GoldenStagePopup
+import com.example.chineselearning.ui.components.IslandChapterCanvas
+import com.example.chineselearning.ui.components.IslandEraSkyOceanBackdrop
+import com.example.chineselearning.ui.components.IslandWorldRegistry
 import com.example.chineselearning.ui.components.bouncyClick
+import com.example.chineselearning.ui.components.rememberIslandBackdropRes
 import com.example.chineselearning.ui.theme.*
 
 // Helper function to calculate a rich 3D bottom bevel rim color
@@ -103,25 +105,18 @@ fun HomeScreen(
     }
     val xpScore = (completedCount * 80) + 120
 
+    val selectedEra = remember(selectedHskLevel) {
+        IslandWorldRegistry.eraForHsk(selectedHskLevel)
+    }
+
     Box(
         modifier = Modifier
             .fillMaxSize()
-            .background(Color.White)
     ) {
-        // Upper & Mid Ambient Lime-Mint Sky with Dreamy Pastel Clouds
-        BotanicalSkyBackdrop(
-            modifier = Modifier
-                .fillMaxWidth()
-                .height(540.dp)
-                .align(Alignment.TopCenter)
-        )
-
-        // Bottom Rolling Botanical Hills, Bushes & Lush Cartoon Shade Trees
-        BotanicalHillsFooter(
-            modifier = Modifier
-                .fillMaxWidth()
-                .height(260.dp)
-                .align(Alignment.BottomCenter)
+        // Dynamic Era Sky-to-Ocean Backdrop behind the Hybrid Island Map
+        IslandEraSkyOceanBackdrop(
+            era = selectedEra,
+            modifier = Modifier.fillMaxSize()
         )
 
         LazyColumn(
@@ -341,8 +336,18 @@ fun HomeScreen(
                 }
             }
 
-            // IF USER CHOOSES HSK 5 - 6: Friendly placeholder banner
-            if (selectedHskLevel > 4) {
+            // Filter units for the selected HSK level (HSK 1-6)
+            val currentUnits = when (selectedHskLevel) {
+                1 -> allUnits.filter { it.unitNumber in 1..16 }
+                2 -> allUnits.filter { it.unitNumber in 17..30 }
+                3 -> allUnits.filter { it.unitNumber in 31..55 }
+                4 -> allUnits.filter { it.unitNumber in 56..105 }
+                5 -> allUnits.filter { it.unitNumber in 106..185 }
+                else -> allUnits.filter { it.unitNumber in 186..275 }
+            }
+
+            // Friendly placeholder if the chosen HSK level has no chapters bundled yet
+            if (currentUnits.isEmpty()) {
                 item {
                     Surface(
                         modifier = Modifier
@@ -375,7 +380,7 @@ fun HomeScreen(
                             )
                             Spacer(modifier = Modifier.height(8.dp))
                             Text(
-                                text = "Saat ini kita berfokus menuntaskan seluruh 2000 kosakata dan 105 bab lengkap di HSK 1, HSK 2, HSK 3, dan HSK 4 terlebih dahulu.",
+                                text = "Kepulauan HSK $selectedHskLevel sedang disiapkan! Sambil menunggu, jelajahi pulau-pulau di HSK 1 hingga HSK 5 terlebih dahulu.",
                                 fontFamily = NunitoFontFamily,
                                 fontSize = 13.sp,
                                 color = SlateGray,
@@ -414,14 +419,7 @@ fun HomeScreen(
                     }
                 }
             } else {
-                // RENDER CHAPTERS IN ONE CONTINUOUS BOTANICAL PATH
-                val currentUnits = when (selectedHskLevel) {
-                    1 -> allUnits.filter { it.unitNumber in 1..16 }
-                    2 -> allUnits.filter { it.unitNumber in 17..30 }
-                    3 -> allUnits.filter { it.unitNumber in 31..55 }
-                    else -> allUnits.filter { it.unitNumber in 56..105 }
-                }
-
+                // HYBRID ISLAND MAP: Each Chapter = 1 Unique Island World + Native 3D Compose Stage Coins
                 currentUnits.forEachIndexed { unitIdx, chapterUnit ->
                     // Rule 19: Filter out duplicate REST_AREA node; keep single CHEST ("Review & Checkpoint Bab")
                     val visibleNodes = chapterUnit.nodes.filter { it.iconType != NodeIconType.REST_AREA }
@@ -429,182 +427,221 @@ fun HomeScreen(
                         !it.isCompleted && it.iconType != NodeIconType.CHEST
                     }.let { idx -> if (idx >= 0) idx else 0 }
 
-                    // CHAPTER DIVIDER FOR SUBSEQUENT CHAPTERS (──── Bab 2 ────)
-                    if (unitIdx > 0) {
-                        item(key = "chapter_divider_${chapterUnit.id}") {
-                            Row(
-                                modifier = Modifier
-                                    .fillMaxWidth()
-                                    .padding(horizontal = 24.dp, vertical = 10.dp),
-                                verticalAlignment = Alignment.CenterVertically
-                            ) {
-                                HorizontalDivider(
-                                    modifier = Modifier.weight(1f),
-                                    thickness = 1.dp,
-                                    color = Color(0xFFE4EAE1)
-                                )
-                                Text(
-                                    text = "Bab ${chapterUnit.unitNumber}",
-                                    fontFamily = NunitoFontFamily,
-                                    fontSize = 12.sp,
-                                    fontWeight = FontWeight.SemiBold,
-                                    color = Color(0xFF97A495),
-                                    modifier = Modifier.padding(horizontal = 12.dp)
-                                )
-                                HorizontalDivider(
-                                    modifier = Modifier.weight(1f),
-                                    thickness = 1.dp,
-                                    color = Color(0xFFE4EAE1)
-                                )
-                            }
+                    item(key = "island_chapter_${chapterUnit.id}") {
+                        val backdropRes = rememberIslandBackdropRes(chapterUnit.unitNumber)
+                        val islandTheme = remember(chapterUnit.unitNumber, chapterUnit.bannerTitle, backdropRes) {
+                            IslandWorldRegistry.themeForUnit(
+                                unitNumber = chapterUnit.unitNumber,
+                                fallbackTitle = chapterUnit.bannerTitle,
+                                backdropRes = backdropRes
+                            )
                         }
-                    }
 
-                    // SLEEK DEEP FOREST GREEN CHAPTER BANNER (Directly below Top Bar / Divider)
-                    item(key = "chapter_header_${chapterUnit.id}") {
-                        Box(
-                            modifier = Modifier
-                                .fillMaxWidth()
-                                .padding(horizontal = 16.dp, vertical = 6.dp)
-                                .shadow(
-                                    elevation = 6.dp,
-                                    shape = RoundedCornerShape(20.dp),
-                                    spotColor = Color(0x281A3B12)
-                                )
-                                .clip(RoundedCornerShape(20.dp))
-                                .background(
-                                    Brush.horizontalGradient(
-                                        listOf(ForestDeep, ForestBanner, ForestRich)
-                                    )
-                                )
-                                .bouncyClick {
-                                    activePopupNodeId = chapterUnit.nodes.getOrNull(activeNodeIndex)?.id
-                                        ?: chapterUnit.nodes.firstOrNull()?.id
-                                }
+                        IslandChapterCanvas(
+                            theme = islandTheme,
+                            modifier = Modifier.fillMaxWidth()
                         ) {
-                            Row(
+                            Column(
                                 modifier = Modifier
                                     .fillMaxWidth()
-                                    .height(IntrinsicSize.Min),
-                                verticalAlignment = Alignment.CenterVertically
+                                    .padding(bottom = 14.dp),
+                                horizontalAlignment = Alignment.CenterHorizontally
                             ) {
-                                // Left: Chapter Title & Soft Sage Subtitle
-                                Column(
-                                    modifier = Modifier
-                                        .weight(1f)
-                                        .padding(start = 18.dp, end = 12.dp, top = 14.dp, bottom = 14.dp)
-                                ) {
-                                    Text(
-                                        text = chapterUnit.bannerTitle,
-                                        fontFamily = NunitoFontFamily,
-                                        fontSize = 16.5.sp,
-                                        fontWeight = FontWeight.Bold,
-                                        color = Color.White,
-                                        maxLines = 1,
-                                        overflow = TextOverflow.Ellipsis
-                                    )
-                                    Spacer(modifier = Modifier.height(3.dp))
-                                    Text(
-                                        text = "Bab ${chapterUnit.unitNumber} · ${chapterUnit.subtitle}",
-                                        fontFamily = NunitoFontFamily,
-                                        fontSize = 12.sp,
-                                        fontWeight = FontWeight.Medium,
-                                        color = ForestSageSubtitle,
-                                        maxLines = 1,
-                                        overflow = TextOverflow.Ellipsis
-                                    )
+                                // Subtle Island Divider for Subsequent Chapters
+                                if (unitIdx > 0) {
+                                    Row(
+                                        modifier = Modifier
+                                            .fillMaxWidth()
+                                            .padding(horizontal = 24.dp, vertical = 10.dp),
+                                        verticalAlignment = Alignment.CenterVertically
+                                    ) {
+                                        HorizontalDivider(
+                                            modifier = Modifier.weight(1f),
+                                            thickness = 1.dp,
+                                            color = Color.White.copy(alpha = 0.55f)
+                                        )
+                                        Text(
+                                            text = "Bab ${chapterUnit.unitNumber} · ${islandTheme.islandName}",
+                                            fontFamily = NunitoFontFamily,
+                                            fontSize = 11.5.sp,
+                                            fontWeight = FontWeight.Bold,
+                                            color = islandTheme.bannerMid.copy(alpha = 0.85f),
+                                            maxLines = 1,
+                                            overflow = TextOverflow.Ellipsis,
+                                            modifier = Modifier.padding(horizontal = 12.dp)
+                                        )
+                                        HorizontalDivider(
+                                            modifier = Modifier.weight(1f),
+                                            thickness = 1.dp,
+                                            color = Color.White.copy(alpha = 0.55f)
+                                        )
+                                    }
                                 }
 
-                                // Full-Height Crisp White Dashed Vertical Divider
-                                Canvas(
-                                    modifier = Modifier
-                                        .width(2.dp)
-                                        .fillMaxHeight()
-                                ) {
-                                    drawLine(
-                                        color = Color.White.copy(alpha = 0.72f),
-                                        start = Offset(size.width / 2f, 0f),
-                                        end = Offset(size.width / 2f, size.height),
-                                        strokeWidth = 1.8.dp.toPx(),
-                                        pathEffect = PathEffect.dashPathEffect(
-                                            floatArrayOf(6.dp.toPx(), 5.dp.toPx()),
-                                            0f
-                                        ),
-                                        cap = StrokeCap.Round
-                                    )
-                                }
-
-                                // Right: Clean Solid White Guidebook Icon (no stiff box border)
+                                // ERA-THEMED CHAPTER BANNER (Unique Palette per Island Era)
                                 Box(
                                     modifier = Modifier
-                                        .width(68.dp)
-                                        .fillMaxHeight(),
-                                    contentAlignment = Alignment.Center
+                                        .fillMaxWidth()
+                                        .padding(horizontal = 16.dp, vertical = 6.dp)
+                                        .shadow(
+                                            elevation = 6.dp,
+                                            shape = RoundedCornerShape(20.dp),
+                                            spotColor = islandTheme.bannerStart.copy(alpha = 0.35f)
+                                        )
+                                        .clip(RoundedCornerShape(20.dp))
+                                        .border(
+                                            width = 1.2.dp,
+                                            color = islandTheme.bannerAccent.copy(alpha = 0.45f),
+                                            shape = RoundedCornerShape(20.dp)
+                                        )
+                                        .background(
+                                            Brush.horizontalGradient(
+                                                listOf(
+                                                    islandTheme.bannerStart,
+                                                    islandTheme.bannerMid,
+                                                    islandTheme.bannerEnd
+                                                )
+                                            )
+                                        )
+                                        .bouncyClick {
+                                            activePopupNodeId = visibleNodes.getOrNull(activeNodeIndex)?.id
+                                                ?: visibleNodes.firstOrNull()?.id
+                                        }
                                 ) {
-                                    Icon(
-                                        painter = painterResource(R.drawable.ic_book),
-                                        contentDescription = "Panduan Bab",
-                                        tint = Color.White,
-                                        modifier = Modifier.size(26.dp)
+                                    Row(
+                                        modifier = Modifier
+                                            .fillMaxWidth()
+                                            .height(IntrinsicSize.Min),
+                                        verticalAlignment = Alignment.CenterVertically
+                                    ) {
+                                        Column(
+                                            modifier = Modifier
+                                                .weight(1f)
+                                                .padding(start = 18.dp, end = 12.dp, top = 12.dp, bottom = 12.dp)
+                                        ) {
+                                            Text(
+                                                text = islandTheme.era.eraLabel,
+                                                fontFamily = NunitoFontFamily,
+                                                fontSize = 10.sp,
+                                                fontWeight = FontWeight.ExtraBold,
+                                                letterSpacing = 0.8.sp,
+                                                color = islandTheme.bannerAccent,
+                                                maxLines = 1,
+                                                overflow = TextOverflow.Ellipsis
+                                            )
+                                            Spacer(modifier = Modifier.height(2.dp))
+                                            Text(
+                                                text = "Bab ${chapterUnit.unitNumber} · ${islandTheme.islandName}",
+                                                fontFamily = NunitoFontFamily,
+                                                fontSize = 16.sp,
+                                                fontWeight = FontWeight.Bold,
+                                                color = Color.White,
+                                                maxLines = 1,
+                                                overflow = TextOverflow.Ellipsis
+                                            )
+                                            Spacer(modifier = Modifier.height(2.dp))
+                                            Text(
+                                                text = "${chapterUnit.bannerTitle} · ${chapterUnit.subtitle}",
+                                                fontFamily = NunitoFontFamily,
+                                                fontSize = 11.5.sp,
+                                                fontWeight = FontWeight.Medium,
+                                                color = islandTheme.bannerSubtitleColor,
+                                                maxLines = 1,
+                                                overflow = TextOverflow.Ellipsis
+                                            )
+                                        }
+
+                                        Canvas(
+                                            modifier = Modifier
+                                                .width(2.dp)
+                                                .fillMaxHeight()
+                                        ) {
+                                            drawLine(
+                                                color = Color.White.copy(alpha = 0.72f),
+                                                start = Offset(size.width / 2f, 0f),
+                                                end = Offset(size.width / 2f, size.height),
+                                                strokeWidth = 1.8.dp.toPx(),
+                                                pathEffect = PathEffect.dashPathEffect(
+                                                    floatArrayOf(6.dp.toPx(), 5.dp.toPx()),
+                                                    0f
+                                                ),
+                                                cap = StrokeCap.Round
+                                            )
+                                        }
+
+                                        Box(
+                                            modifier = Modifier
+                                                .width(66.dp)
+                                                .fillMaxHeight(),
+                                            contentAlignment = Alignment.Center
+                                        ) {
+                                            Icon(
+                                                painter = painterResource(R.drawable.ic_book),
+                                                contentDescription = "Panduan Bab",
+                                                tint = Color.White,
+                                                modifier = Modifier.size(25.dp)
+                                            )
+                                        }
+                                    }
+                                }
+
+                                // NATIVE COMPOSE 3D STAGE COIN NODES OVER THE ISLAND PATH
+                                visibleNodes.forEachIndexed { nodeIdx, node ->
+                                    val displayNode = if (node.iconType == NodeIconType.CHEST) {
+                                        node.copy(title = "Review & Checkpoint Bab ${chapterUnit.unitNumber}")
+                                    } else {
+                                        node
+                                    }
+                                    val currXOffset = pathXOffsets.getOrElse(nodeIdx) { 0.dp }
+                                    val progressCount = LearningRepository.getStageProgress(node.id)
+                                    val isCurrentActiveNode = (unitIdx == 0 && nodeIdx == activeNodeIndex) ||
+                                        (unitIdx > 0 && nodeIdx == 0 && !node.isCompleted)
+                                    val isUpcomingLockedStyle = !node.isCompleted &&
+                                        !isCurrentActiveNode &&
+                                        nodeIdx > activeNodeIndex &&
+                                        node.iconType != NodeIconType.CHEST
+
+                                    StageNodeRow(
+                                        node = displayNode,
+                                        currXOffset = currXOffset,
+                                        isPopupActive = (activePopupNodeId == node.id),
+                                        isCurrentActive = isCurrentActiveNode,
+                                        isLockedVisual = isUpcomingLockedStyle,
+                                        progressCount = progressCount,
+                                        nodePrimaryColor = islandTheme.nodePrimary,
+                                        nodeRimColor = islandTheme.nodeRim,
+                                        calloutBorderColor = islandTheme.activeCalloutBorder,
+                                        onClick = {
+                                            activePopupNodeId = if (activePopupNodeId == node.id) null else node.id
+                                        },
+                                        onDismissPopup = {
+                                            activePopupNodeId = null
+                                        },
+                                        onTogglePartClick = {
+                                            val maxParts = if (node.iconType == NodeIconType.DUMBBELL) 3 else 2
+                                            LearningRepository.toggleStageProgress(node.id, maxParts)
+                                        },
+                                        onStartLesson = {
+                                            activePopupNodeId = null
+                                            when (node.iconType) {
+                                                NodeIconType.CAP, NodeIconType.DUMBBELL, NodeIconType.SHUFFLE -> {
+                                                    val targetLesson = chapterUnit.lessons.find { it.id == node.lessonId }
+                                                        ?: chapterUnit.lessons.first()
+                                                    onSelectLesson(targetLesson, node.id)
+                                                }
+                                                NodeIconType.CHEST -> {
+                                                    onSelectChapterReview(chapterUnit, node.id)
+                                                }
+                                                NodeIconType.BOOK -> {
+                                                    onSelectStory(chapterUnit.story)
+                                                }
+                                                NodeIconType.REST_AREA -> Unit
+                                            }
+                                        }
                                     )
                                 }
                             }
                         }
-                    }
-
-                    // CHAPTER NODES (Clean Floating 3D Coins - No Connector Road)
-                    itemsIndexed(
-                        items = visibleNodes,
-                        key = { _, node -> "${chapterUnit.id}_${node.id}" }
-                    ) { nodeIdx, node ->
-                        val displayNode = if (node.iconType == NodeIconType.CHEST) {
-                            node.copy(title = "Review & Checkpoint Bab ${chapterUnit.unitNumber}")
-                        } else {
-                            node
-                        }
-                        val currXOffset = pathXOffsets.getOrElse(nodeIdx) { 0.dp }
-                        val progressCount = LearningRepository.getStageProgress(node.id)
-                        val isCurrentActiveNode = (unitIdx == 0 && nodeIdx == activeNodeIndex) ||
-                            (unitIdx > 0 && nodeIdx == 0 && !node.isCompleted)
-                        val isUpcomingLockedStyle = !node.isCompleted &&
-                            !isCurrentActiveNode &&
-                            nodeIdx > activeNodeIndex &&
-                            node.iconType != NodeIconType.CHEST
-
-                        StageNodeRow(
-                            node = displayNode,
-                            currXOffset = currXOffset,
-                            isPopupActive = (activePopupNodeId == node.id),
-                            isCurrentActive = isCurrentActiveNode,
-                            isLockedVisual = isUpcomingLockedStyle,
-                            progressCount = progressCount,
-                            onClick = {
-                                activePopupNodeId = if (activePopupNodeId == node.id) null else node.id
-                            },
-                            onDismissPopup = {
-                                activePopupNodeId = null
-                            },
-                            onTogglePartClick = {
-                                val maxParts = if (node.iconType == NodeIconType.DUMBBELL) 3 else 2
-                                LearningRepository.toggleStageProgress(node.id, maxParts)
-                            },
-                            onStartLesson = {
-                                activePopupNodeId = null
-                                when (node.iconType) {
-                                    NodeIconType.CAP, NodeIconType.DUMBBELL, NodeIconType.SHUFFLE -> {
-                                        val targetLesson = chapterUnit.lessons.find { it.id == node.lessonId } ?: chapterUnit.lessons.first()
-                                        onSelectLesson(targetLesson, node.id)
-                                    }
-                                    NodeIconType.CHEST -> {
-                                        onSelectChapterReview(chapterUnit, node.id)
-                                    }
-                                    NodeIconType.BOOK -> {
-                                        onSelectStory(chapterUnit.story)
-                                    }
-                                    NodeIconType.REST_AREA -> Unit
-                                }
-                            }
-                        )
                     }
                 }
             }
@@ -661,6 +698,9 @@ fun StageNodeRow(
     isLockedVisual: Boolean = false,
     progressCount: Int = 1,
     rowHeight: Dp = 96.dp,
+    nodePrimaryColor: Color = Color(0xFF4B9F1B),
+    nodeRimColor: Color = Color(0xFF2C6B0D),
+    calloutBorderColor: Color = Color(0xFF6BBF3B),
     onClick: () -> Unit,
     onDismissPopup: () -> Unit = {},
     onTogglePartClick: () -> Unit = {},
@@ -680,9 +720,9 @@ fun StageNodeRow(
                 .graphicsLayer(),
             contentAlignment = Alignment.Center
         ) {
-            val coinFaceColor = if (isLockedVisual) Color(0xFFBDBDBD) else Color(0xFF4B9F1B)
-            val coinRimColor = if (isLockedVisual) Color(0xFF9E9E9E) else Color(0xFF2C6B0D)
-            val coinRimDepth = if (isLockedVisual) 5.dp else 6.dp
+            val coinFaceColor = if (isLockedVisual) Color(0xFFBDBDBD) else nodePrimaryColor
+            val coinRimColor = if (isLockedVisual) Color(0xFF9E9E9E) else nodeRimColor
+            val coinRimDepth = if (isLockedVisual) 7.dp else 8.dp
 
             when (node.iconType) {
                 NodeIconType.CAP, NodeIconType.DUMBBELL, NodeIconType.SHUFFLE, NodeIconType.BOOK -> {
@@ -690,7 +730,7 @@ fun StageNodeRow(
                         horizontalAlignment = Alignment.CenterHorizontally,
                         verticalArrangement = Arrangement.Center
                     ) {
-                        // Floating white callout pill with green border ("Mulai") above current active node
+                        // Floating white callout pill ("Mulai") above current active node
                         if (isCurrentActive && !isPopupActive) {
                             Column(
                                 horizontalAlignment = Alignment.CenterHorizontally,
@@ -699,7 +739,7 @@ fun StageNodeRow(
                                 Surface(
                                     shape = RoundedCornerShape(10.dp),
                                     color = Color.White,
-                                    border = BorderStroke(1.2.dp, Color(0xFF6BBF3B)),
+                                    border = BorderStroke(1.2.dp, calloutBorderColor),
                                     shadowElevation = 2.dp
                                 ) {
                                     Text(
@@ -707,11 +747,11 @@ fun StageNodeRow(
                                         fontFamily = NunitoFontFamily,
                                         fontSize = 12.5.sp,
                                         fontWeight = FontWeight.Bold,
-                                        color = Color(0xFF4B9F1B),
+                                        color = nodePrimaryColor,
                                         modifier = Modifier.padding(horizontal = 16.dp, vertical = 4.dp)
                                     )
                                 }
-                                // Crisp white-filled green-stroked pointer notch
+                                // Crisp white-filled pointer notch
                                 Canvas(modifier = Modifier.size(width = 12.dp, height = 6.dp)) {
                                     val tri = Path().apply {
                                         moveTo(0f, 0f)
@@ -721,13 +761,13 @@ fun StageNodeRow(
                                     }
                                     drawPath(path = tri, color = Color.White)
                                     drawLine(
-                                        color = Color(0xFF6BBF3B),
+                                        color = calloutBorderColor,
                                         start = Offset(0f, 0f),
                                         end = Offset(size.width / 2f, size.height),
                                         strokeWidth = 1.2.dp.toPx()
                                     )
                                     drawLine(
-                                        color = Color(0xFF6BBF3B),
+                                        color = calloutBorderColor,
                                         start = Offset(size.width / 2f, size.height),
                                         end = Offset(size.width, 0f),
                                         strokeWidth = 1.2.dp.toPx()
@@ -736,25 +776,60 @@ fun StageNodeRow(
                             }
                         }
 
-                        // Optional soft white halo ring + thin green-tinted outer border ONLY for Active ("Mulai") node
+                        // 2.5D Ground-Perspective Tilted Coin + Halo Ring (nempel datar di atas jalan pulau!)
+                        // Callout "Mulai" above stays 100% upright (rotationX = 0f) for crisp readability.
                         Box(
-                            modifier = if (isCurrentActive) {
-                                Modifier
-                                    .size(82.dp)
-                                    .shadow(
-                                        elevation = 4.dp,
-                                        shape = CircleShape,
-                                        spotColor = Color(0x182C6B0D)
-                                    )
-                                    .clip(CircleShape)
-                                    .background(Color.White.copy(alpha = 0.94f))
-                                    .border(1.2.dp, Color(0xFFD5E9C9), CircleShape)
-                            } else {
-                                Modifier
-                            },
                             contentAlignment = Alignment.Center
                         ) {
-                            // Solid Thick 3D Coin Node (Clean flat top + solid 3D bottom rim, zero plastic gloss)
+                            // Soft elliptical ground contact shadow resting directly on the island road
+                            Box(
+                                modifier = Modifier
+                                    .offset(y = if (isCurrentActive) 12.dp else 10.dp)
+                                    .size(
+                                        width = if (isCurrentActive) 76.dp else 64.dp,
+                                        height = if (isCurrentActive) 24.dp else 20.dp
+                                    )
+                                    .clip(CircleShape)
+                                    .background(
+                                        Brush.radialGradient(
+                                            listOf(
+                                                Color(0x420B2418),
+                                                Color(0x1A0B2418),
+                                                Color.Transparent
+                                            )
+                                        )
+                                    )
+                            )
+
+                            Box(
+                                modifier = Modifier
+                                    .graphicsLayer {
+                                        rotationX = 26f
+                                        cameraDistance = 12f * density
+                                    }
+                                    .then(
+                                        if (isCurrentActive) {
+                                            Modifier
+                                                .size(84.dp)
+                                                .shadow(
+                                                    elevation = 4.dp,
+                                                    shape = CircleShape,
+                                                    spotColor = nodeRimColor.copy(alpha = 0.24f)
+                                                )
+                                                .clip(CircleShape)
+                                                .background(Color.White.copy(alpha = 0.94f))
+                                                .border(1.4.dp, calloutBorderColor.copy(alpha = 0.50f), CircleShape)
+                                        } else {
+                                            Modifier
+                                        }
+                                    ),
+                                contentAlignment = Alignment.Center
+                            ) {
+                            // Solid Thick 3D Coin Node:
+                            // - Completed: Bright Glossy Gold (#FFF08A -> #FFD84D -> #FFB81C + top specular sheen + #C98200 rim)
+                            // - Active: Island Theme Color (nodePrimaryColor / nodeRimColor)
+                            // - Locked: Soft Gray (#BDBDBD / #9E9E9E)
+                            val isCompletedGold = node.isCompleted && !isLockedVisual
                             Box(
                                 modifier = Modifier
                                     .size(width = 64.dp, height = 64.dp + coinRimDepth)
@@ -767,17 +842,63 @@ fun StageNodeRow(
                                         .size(64.dp)
                                         .offset(y = coinRimDepth)
                                         .clip(CircleShape)
-                                        .background(coinRimColor)
+                                        .background(
+                                            if (isCompletedGold) {
+                                                Brush.horizontalGradient(
+                                                    listOf(Color(0xFFB87200), Color(0xFFD99200), Color(0xFFB87200))
+                                                )
+                                            } else {
+                                                Brush.verticalGradient(listOf(coinRimColor, coinRimColor))
+                                            }
+                                        )
                                 )
 
-                                // Clean flat top circular face
+                                // Top circular coin face
                                 Box(
                                     modifier = Modifier
                                         .size(64.dp)
                                         .clip(CircleShape)
-                                        .background(coinFaceColor),
+                                        .background(
+                                            if (isCompletedGold) {
+                                                Brush.linearGradient(
+                                                    listOf(Color(0xFFFFF08A), Color(0xFFFFD84D), Color(0xFFFFB81C))
+                                                )
+                                            } else {
+                                                Brush.verticalGradient(listOf(coinFaceColor, coinFaceColor))
+                                            }
+                                        )
+                                        .then(
+                                            if (isCompletedGold) {
+                                                Modifier.border(
+                                                    width = 1.5.dp,
+                                                    color = Color.White.copy(alpha = 0.55f),
+                                                    shape = CircleShape
+                                                )
+                                            } else {
+                                                Modifier
+                                            }
+                                        ),
                                     contentAlignment = Alignment.Center
                                 ) {
+                                    // Crisp white specular gloss arc on Completed Bright Glossy Gold coins
+                                    if (isCompletedGold) {
+                                        Box(
+                                            modifier = Modifier
+                                                .align(Alignment.TopCenter)
+                                                .padding(top = 4.dp)
+                                                .size(width = 44.dp, height = 18.dp)
+                                                .clip(CircleShape)
+                                                .background(
+                                                    Brush.verticalGradient(
+                                                        listOf(
+                                                            Color.White.copy(alpha = 0.65f),
+                                                            Color.White.copy(alpha = 0.05f)
+                                                        )
+                                                    )
+                                                )
+                                        )
+                                    }
+
                                     val iconTint = if (isLockedVisual) Color(0xFF8C8C8C) else Color.White
                                     when {
                                         isLockedVisual -> {
@@ -831,38 +952,86 @@ fun StageNodeRow(
                                     }
                                 }
                             }
+                            }
                         }
                     }
                 }
 
                 NodeIconType.CHEST -> {
-                    // Solid Golden 3D Treasure Coin
-                    Box(
-                        modifier = Modifier
-                            .size(width = 66.dp, height = 72.dp)
-                            .bouncyClick(scaleDown = 0.92f, onClick = onClick),
-                        contentAlignment = Alignment.TopCenter
-                    ) {
+                    // 2.5D Ground-Perspective Tilted Golden Checkpoint Coin
+                    Box(contentAlignment = Alignment.Center) {
+                        // Soft elliptical ground contact shadow
                         Box(
                             modifier = Modifier
-                                .size(66.dp)
-                                .offset(y = 6.dp)
+                                .offset(y = 11.dp)
+                                .size(width = 68.dp, height = 22.dp)
                                 .clip(CircleShape)
-                                .background(GoldChestRim)
+                                .background(
+                                    Brush.radialGradient(
+                                        listOf(
+                                            Color(0x453B2400),
+                                            Color(0x1C3B2400),
+                                            Color.Transparent
+                                        )
+                                    )
+                                )
                         )
+
                         Box(
                             modifier = Modifier
-                                .size(66.dp)
-                                .clip(CircleShape)
-                                .background(GoldChest),
-                            contentAlignment = Alignment.Center
+                                .graphicsLayer {
+                                    rotationX = 26f
+                                    cameraDistance = 12f * density
+                                }
+                                .size(width = 66.dp, height = 74.dp)
+                                .bouncyClick(scaleDown = 0.92f, onClick = onClick),
+                            contentAlignment = Alignment.TopCenter
                         ) {
-                            Icon(
-                                painter = painterResource(R.drawable.ic_handshake),
-                                contentDescription = "Checkpoint",
-                                tint = Color.White,
-                                modifier = Modifier.size(32.dp)
+                            Box(
+                                modifier = Modifier
+                                    .size(66.dp)
+                                    .offset(y = 8.dp)
+                                    .clip(CircleShape)
+                                    .background(
+                                        Brush.horizontalGradient(
+                                            listOf(Color(0xFFB87200), Color(0xFFD99200), Color(0xFFB87200))
+                                        )
+                                    )
                             )
+                            Box(
+                                modifier = Modifier
+                                    .size(66.dp)
+                                    .clip(CircleShape)
+                                    .background(
+                                        Brush.linearGradient(
+                                            listOf(Color(0xFFFFF08A), Color(0xFFFFD84D), Color(0xFFFFB81C))
+                                        )
+                                    )
+                                    .border(1.5.dp, Color.White.copy(alpha = 0.55f), CircleShape),
+                                contentAlignment = Alignment.Center
+                            ) {
+                                Box(
+                                    modifier = Modifier
+                                        .align(Alignment.TopCenter)
+                                        .padding(top = 4.dp)
+                                        .size(width = 46.dp, height = 18.dp)
+                                        .clip(CircleShape)
+                                        .background(
+                                            Brush.verticalGradient(
+                                                listOf(
+                                                    Color.White.copy(alpha = 0.65f),
+                                                    Color.White.copy(alpha = 0.05f)
+                                                )
+                                            )
+                                        )
+                                )
+                                Icon(
+                                    painter = painterResource(R.drawable.ic_handshake),
+                                    contentDescription = "Checkpoint",
+                                    tint = Color.White,
+                                    modifier = Modifier.size(32.dp)
+                                )
+                            }
                         }
                     }
                 }
