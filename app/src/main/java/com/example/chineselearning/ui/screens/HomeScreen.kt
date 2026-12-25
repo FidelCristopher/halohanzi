@@ -485,8 +485,8 @@ fun HomeScreen(
                             modifier = Modifier.fillMaxWidth()
                         ) {
                             // 2.5D FLAT-VECTOR ARCHIPELAGO ISLANDS + HEXAGON STAGE NODES
-                            // Starts 74dp down so IslandChapterSignboard's twin posts & turf mounds
-                            // plant directly onto the upper island headland (zero ocean gap!).
+                            // Starts 64dp down so the compact signboard's tall twin posts & turf mounds
+                            // plant solidly onto the upper island headland with generous clearance above "Mulai!".
                             ArchipelagoChapterCanvas(
                                 theme = islandTheme,
                                 nodeCount = visibleNodes.size,
@@ -494,7 +494,7 @@ fun HomeScreen(
                                 hasNextChapter = unitIdx < currentUnits.lastIndex,
                                 modifier = Modifier
                                     .fillMaxWidth()
-                                    .padding(top = 74.dp)
+                                    .padding(top = 64.dp)
                             ) {
                                 BoxWithConstraints(modifier = Modifier.fillMaxSize()) {
                                     val containerWidth = maxWidth
