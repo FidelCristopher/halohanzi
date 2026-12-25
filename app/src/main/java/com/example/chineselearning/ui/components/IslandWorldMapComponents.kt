@@ -223,7 +223,7 @@ val ARCHIPELAGO_X_FRACTIONS = listOf(
 )
 
 val ARCHIPELAGO_NODE_ROW_HEIGHT: Dp = 116.dp
-val ARCHIPELAGO_CHAPTER_TOP_MARGIN: Dp = 28.dp
+val ARCHIPELAGO_CHAPTER_TOP_MARGIN: Dp = 46.dp
 val ARCHIPELAGO_CHAPTER_BOTTOM_MARGIN: Dp = 28.dp
 
 /**
@@ -1218,6 +1218,17 @@ fun ArchipelagoChapterCanvas(
             drawChapterWaterDetails(theme, w, h, phase)
 
             // 2. Render all 2.5D layered islands with their unique coastline profiles
+            // Seamless northern entry headland so IslandChapterSignboard's twin posts plant firmly on land!
+            val signboardPromontory = IslandBody(
+                cx = w * 0.50f,
+                cy = 44.dp.toPx(),
+                rx = w * 0.43f,
+                ry = 38.dp.toPx(),
+                seed = theme.unitNumber * 0.9f + 0.3f,
+                cliffDepthDp = 18f,
+                coastShape = IslandCoastShape.CLASSIC_ROUND
+            )
+            drawLayeredArchipelagoIsland(theme, signboardPromontory)
             drawLayeredArchipelagoIsland(theme, upperIsland)
             drawLayeredArchipelagoIsland(theme, sideIslet)
             extraIslands.forEach { drawLayeredArchipelagoIsland(theme, it) }
@@ -3360,12 +3371,16 @@ fun IslandChapterSignboard(
                 else -> Color.White.copy(alpha = 0.22f)
             }
             listOf(leftPostX, rightPostX).forEach { px ->
-                // Ground shadow under each post
+                val footCenterX = px + postW / 2f
+                val footY = h - 4.dp.toPx()
+
+                // Soft grounded contact shadow resting on the island turf
                 drawOval(
-                    color = Color(0x30102A3A),
-                    topLeft = Offset(px - 7.dp.toPx(), h - 6.dp.toPx()),
-                    size = Size(postW + 14.dp.toPx(), 6.dp.toPx())
+                    color = Color(0x380E2918),
+                    topLeft = Offset(footCenterX - 18.dp.toPx(), footY - 2.dp.toPx()),
+                    size = Size(36.dp.toPx(), 7.dp.toPx())
                 )
+                // Twin support post driven into the soil
                 drawRoundRect(
                     color = postMainColor,
                     topLeft = Offset(px, boardBottom - 4.dp.toPx()),
@@ -3375,9 +3390,30 @@ fun IslandChapterSignboard(
                 drawLine(
                     color = postHighlight,
                     start = Offset(px + 2.5.dp.toPx(), boardBottom - 2.dp.toPx()),
-                    end = Offset(px + 2.5.dp.toPx(), h - 4.dp.toPx()),
+                    end = Offset(px + 2.5.dp.toPx(), h - 5.dp.toPx()),
                     strokeWidth = 1.6.dp.toPx(),
                     cap = StrokeCap.Round
+                )
+                // Sculpted 2.5D island turf mound & pebbles hugging the post base
+                drawOval(
+                    color = theme.landDark,
+                    topLeft = Offset(footCenterX - 15.dp.toPx(), footY - 5.dp.toPx()),
+                    size = Size(30.dp.toPx(), 9.dp.toPx())
+                )
+                drawOval(
+                    color = theme.landTop,
+                    topLeft = Offset(footCenterX - 13.dp.toPx(), footY - 6.5.dp.toPx()),
+                    size = Size(26.dp.toPx(), 7.5.dp.toPx())
+                )
+                drawCircle(
+                    color = theme.treeLight,
+                    radius = 4.2.dp.toPx(),
+                    center = Offset(footCenterX - 9.dp.toPx(), footY - 4.5.dp.toPx())
+                )
+                drawCircle(
+                    color = theme.cliffLight,
+                    radius = 2.6.dp.toPx(),
+                    center = Offset(footCenterX + 10.dp.toPx(), footY - 2.5.dp.toPx())
                 )
             }
 
