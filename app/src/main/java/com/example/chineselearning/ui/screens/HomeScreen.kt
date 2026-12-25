@@ -72,6 +72,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.compose.ui.zIndex
 import androidx.compose.ui.window.Popup
 import androidx.compose.ui.window.PopupProperties
 import com.example.chineselearning.R
@@ -480,29 +481,20 @@ fun HomeScreen(
                             )
                         }
 
-                        Column(
-                            modifier = Modifier.fillMaxWidth(),
-                            horizontalAlignment = Alignment.CenterHorizontally
+                        Box(
+                            modifier = Modifier.fillMaxWidth()
                         ) {
-                            // 2.5D FLAT-VECTOR THEMATIC ISLAND SIGNBOARD (Bespoke per Era I-VI)
-                            IslandChapterSignboard(
-                                unitNumber = chapterUnit.unitNumber,
-                                bannerTitle = chapterUnit.bannerTitle,
-                                subtitle = chapterUnit.subtitle,
-                                theme = islandTheme,
-                                onClick = {
-                                    activePopupNodeId = visibleNodes.getOrNull(activeNodeIndex)?.id
-                                        ?: visibleNodes.firstOrNull()?.id
-                                }
-                            )
-
                             // 2.5D FLAT-VECTOR ARCHIPELAGO ISLANDS + HEXAGON STAGE NODES
+                            // Starts 74dp down so IslandChapterSignboard's twin posts & turf mounds
+                            // plant directly onto the upper island headland (zero ocean gap!).
                             ArchipelagoChapterCanvas(
                                 theme = islandTheme,
                                 nodeCount = visibleNodes.size,
                                 hasPreviousChapter = unitIdx > 0,
                                 hasNextChapter = unitIdx < currentUnits.lastIndex,
-                                modifier = Modifier.fillMaxWidth()
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .padding(top = 74.dp)
                             ) {
                                 BoxWithConstraints(modifier = Modifier.fillMaxSize()) {
                                     val containerWidth = maxWidth
@@ -603,6 +595,21 @@ fun HomeScreen(
                                     }
                                 }
                             }
+
+                            // 2.5D FLAT-VECTOR THEMATIC ISLAND SIGNBOARD planted firmly on the upper island headland
+                            IslandChapterSignboard(
+                                unitNumber = chapterUnit.unitNumber,
+                                bannerTitle = chapterUnit.bannerTitle,
+                                subtitle = chapterUnit.subtitle,
+                                theme = islandTheme,
+                                onClick = {
+                                    activePopupNodeId = visibleNodes.getOrNull(activeNodeIndex)?.id
+                                        ?: visibleNodes.firstOrNull()?.id
+                                },
+                                modifier = Modifier
+                                    .align(Alignment.TopCenter)
+                                    .zIndex(2f)
+                            )
                         }
                     }
                 }
