@@ -483,35 +483,20 @@ fun HomeScreen(
                             modifier = Modifier.fillMaxWidth(),
                             horizontalAlignment = Alignment.CenterHorizontally
                         ) {
-                            // RESTORED HALOHANZI ERA CHAPTER BANNER
-                            Box(
+                            // UNIFIED HALOHANZI WHITE FLOATING ERA CHAPTER CARD
+                            // Consistent with Floating White Top Bar Pills, Hexagon White Frames & Bottom Navbar
+                            Surface(
                                 modifier = Modifier
                                     .fillMaxWidth()
-                                    .padding(horizontal = 16.dp, vertical = 6.dp)
-                                    .shadow(
-                                        elevation = 6.dp,
-                                        shape = RoundedCornerShape(20.dp),
-                                        spotColor = islandTheme.bannerStart.copy(alpha = 0.35f)
-                                    )
-                                    .clip(RoundedCornerShape(20.dp))
-                                    .border(
-                                        width = 1.2.dp,
-                                        color = islandTheme.bannerAccent.copy(alpha = 0.45f),
-                                        shape = RoundedCornerShape(20.dp)
-                                    )
-                                    .background(
-                                        Brush.horizontalGradient(
-                                            listOf(
-                                                islandTheme.bannerStart,
-                                                islandTheme.bannerMid,
-                                                islandTheme.bannerEnd
-                                            )
-                                        )
-                                    )
+                                    .padding(horizontal = 16.dp, vertical = 8.dp)
                                     .bouncyClick {
                                         activePopupNodeId = visibleNodes.getOrNull(activeNodeIndex)?.id
                                             ?: visibleNodes.firstOrNull()?.id
-                                    }
+                                    },
+                                shape = RoundedCornerShape(22.dp),
+                                color = Color.White,
+                                border = BorderStroke(1.2.dp, islandTheme.bannerMid.copy(alpha = 0.22f)),
+                                shadowElevation = 6.dp
                             ) {
                                 Row(
                                     modifier = Modifier
@@ -519,72 +504,84 @@ fun HomeScreen(
                                         .height(IntrinsicSize.Min),
                                     verticalAlignment = Alignment.CenterVertically
                                 ) {
+                                    // Crisp Era Theme Accent Strip on Left Edge
+                                    Box(
+                                        modifier = Modifier
+                                            .width(6.dp)
+                                            .fillMaxHeight()
+                                            .background(
+                                                Brush.verticalGradient(
+                                                    listOf(
+                                                        islandTheme.bannerMid,
+                                                        islandTheme.bannerEnd
+                                                    )
+                                                )
+                                            )
+                                    )
+
                                     Column(
                                         modifier = Modifier
                                             .weight(1f)
-                                            .padding(start = 18.dp, end = 12.dp, top = 12.dp, bottom = 12.dp)
+                                            .padding(start = 14.dp, end = 10.dp, top = 12.dp, bottom = 12.dp)
                                     ) {
+                                        // Soft-tinted Era + Chapter Badge Pill
+                                        Surface(
+                                            shape = RoundedCornerShape(10.dp),
+                                            color = islandTheme.bannerMid.copy(alpha = 0.12f)
+                                        ) {
+                                            Text(
+                                                text = "BAB ${chapterUnit.unitNumber} · ${islandTheme.era.eraLabel}",
+                                                fontFamily = NunitoFontFamily,
+                                                fontSize = 10.sp,
+                                                fontWeight = FontWeight.ExtraBold,
+                                                letterSpacing = 0.6.sp,
+                                                color = islandTheme.bannerStart,
+                                                maxLines = 1,
+                                                overflow = TextOverflow.Ellipsis,
+                                                modifier = Modifier.padding(horizontal = 9.dp, vertical = 3.dp)
+                                            )
+                                        }
+                                        Spacer(modifier = Modifier.height(5.dp))
                                         Text(
-                                            text = islandTheme.era.eraLabel,
+                                            text = islandTheme.islandName,
                                             fontFamily = NunitoFontFamily,
-                                            fontSize = 10.sp,
+                                            fontSize = 16.5.sp,
                                             fontWeight = FontWeight.ExtraBold,
-                                            letterSpacing = 0.8.sp,
-                                            color = islandTheme.bannerAccent,
-                                            maxLines = 1,
-                                            overflow = TextOverflow.Ellipsis
-                                        )
-                                        Spacer(modifier = Modifier.height(2.dp))
-                                        Text(
-                                            text = "Bab ${chapterUnit.unitNumber} · ${islandTheme.islandName}",
-                                            fontFamily = NunitoFontFamily,
-                                            fontSize = 16.sp,
-                                            fontWeight = FontWeight.Bold,
-                                            color = Color.White,
-                                            maxLines = 1,
+                                            color = DeepNavy,
+                                            maxLines = 2,
                                             overflow = TextOverflow.Ellipsis
                                         )
                                         Spacer(modifier = Modifier.height(2.dp))
                                         Text(
                                             text = "${chapterUnit.bannerTitle} · ${chapterUnit.subtitle}",
                                             fontFamily = NunitoFontFamily,
-                                            fontSize = 11.5.sp,
+                                            fontSize = 12.sp,
                                             fontWeight = FontWeight.Medium,
-                                            color = islandTheme.bannerSubtitleColor,
+                                            color = SlateGray,
                                             maxLines = 1,
                                             overflow = TextOverflow.Ellipsis
                                         )
                                     }
 
-                                    Canvas(
-                                        modifier = Modifier
-                                            .width(2.dp)
-                                            .fillMaxHeight()
-                                    ) {
-                                        drawLine(
-                                            color = Color.White.copy(alpha = 0.72f),
-                                            start = Offset(size.width / 2f, 0f),
-                                            end = Offset(size.width / 2f, size.height),
-                                            strokeWidth = 1.8.dp.toPx(),
-                                            pathEffect = PathEffect.dashPathEffect(
-                                                floatArrayOf(6.dp.toPx(), 5.dp.toPx()),
-                                                0f
-                                            ),
-                                            cap = StrokeCap.Round
-                                        )
-                                    }
-
+                                    // Clean Soft-Tinted Guidebook Pill Button (consistent with Top Bar & NavBar pills)
                                     Box(
                                         modifier = Modifier
-                                            .width(66.dp)
-                                            .fillMaxHeight(),
+                                            .padding(end = 14.dp)
+                                            .size(44.dp)
+                                            .clip(RoundedCornerShape(14.dp))
+                                            .background(islandTheme.bannerMid.copy(alpha = 0.12f))
+                                            .border(
+                                                width = 1.dp,
+                                                color = islandTheme.bannerMid.copy(alpha = 0.22f),
+                                                shape = RoundedCornerShape(14.dp)
+                                            ),
                                         contentAlignment = Alignment.Center
                                     ) {
                                         Icon(
                                             painter = painterResource(R.drawable.ic_book),
                                             contentDescription = "Panduan Bab",
-                                            tint = Color.White,
-                                            modifier = Modifier.size(25.dp)
+                                            tint = islandTheme.bannerStart,
+                                            modifier = Modifier.size(22.dp)
                                         )
                                     }
                                 }

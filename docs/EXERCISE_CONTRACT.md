@@ -249,6 +249,15 @@ Imports: `import com.example.chineselearning.data.model.*` and `import com.examp
 - **Tier 7 (`SENTENCE_BUILDER` Translation)**: Produksi aktif penuh (menyusun kalimat Mandarin dari Bahasa Indonesia) di bagian paling akhir Part.
 - **Penegakan Otomatis & Unit Test**: `Lesson.getExercisesForPart(part)` secara otomatis menormalkan urutan melalui `orderedPedagogically()` (stabil per tier) dan diaudit lintas seluruh bab oleh `auditPedagogicalOrderingAcrossAllChapters()` di `ExampleUnitTest.kt`.
 
+---
+
+## 21. MANDAT SLOT KETIK AKTIF & BEBAS SPOILER PADA `PINYIN_KEYBOARD` (VISIBLE TYPED INPUT)
+**CRITICAL**: Pada seluruh soal bertipe `ExerciseType.PINYIN_KEYBOARD` (*"Ketik pinyin yang tepat"*):
+- **Rule 1 (Mandatory Visible Typing Slot)**: Setiap ketukan tombol keyboard Pinyin **WAJIB** langsung tampil secara visual di dalam slot ketik aktif (`typedPinyin` + kursor berkedip + garis bawah/kotak input jelas) di atas Hanzi target. **DILARANG** terjadi kondisi keyboard bisa ditekan tetapi huruf yang diketik tidak terlihat di layar.
+- **Rule 2 (Tone-Insensitive Slot Matching & Guaranteed Fallback)**: Pencocokan token `targetPinyin` terhadap `correctAnswer` **WAJIB** menormalkan tanda nada Pinyin (*strip tone diacritics*, mis. `àiren` → `airen`, `nǐhǎo` → `nihao`, `lǜ` → `lu`/`lv`), bukan perbandingan string mentah `cleanPy == answerClean`! Jika tidak ada token yang cocok persis (misal kosakata tunggal), wajib jatuh ke fallback slot aktif (minimal 1 slot ketik selalu tampil).
+- **Rule 3 (Zero-Spoiler Pinyin Prompt)**: Token Hanzi yang sedang diujikan pada slot ketik **DILARANG** menampilkan jawaban Pinyin aslinya (`àiren`, dll.) sebelum pengguna menekan *Periksa*.
+- **Rule 4 (Unit Test Verification)**: Wajib ada unit test di `ExampleUnitTest.kt` yang memverifikasi resolver slot `PINYIN_KEYBOARD` selalu menghasilkan tepat 1 slot ketik aktif untuk seluruh soal `PINYIN_KEYBOARD` lintas semua bab.
+
 
 
 
