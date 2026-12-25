@@ -885,6 +885,103 @@ val hsk5UnitsPart2: List<UnitCourse> by lazy {
                     exercisesPart2 = bab154Stage5Part2Exercises
                 )
             )
+        ),
+        // BAB 155: Kebijaksanaan, Pengalaman & Refleksi Belajar (经验总结、智慧领悟与终身学习)
+        UnitCourse(
+            id = "unit_155",
+            unitNumber = 155,
+            title = "Kebijaksanaan, Pengalaman & Refleksi Belajar",
+            subtitle = "Pelajaran hidup, pengalaman berharga, wawasan, penguasaan keahlian, dan refleksi diri HSK 5",
+            bannerTitle = "Kebijaksanaan & Refleksi",
+            emoji = "🌟",
+            level = "Level 155 (HSK 5)",
+            story = stories.getOrElse(154) { stories.first() },
+            nodes = listOf(
+                PathNode("u155_n1", "Pusaka, Kemampuan & Pengalaman", Color(0xFF0F766E), NodeIconType.CAP, isCompleted = false, lessonId = "u155_l1"),
+                PathNode("u155_n2", "Wawasan, Refleksi & Klasik", Color(0xFF0F766E), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u155_l2"),
+                PathNode("u155_n3", "Pelatihan, Konsistensi & Pengalaman", Color(0xFF0F766E), NodeIconType.CAP, isCompleted = false, lessonId = "u155_l3"),
+                PathNode("u155_n4", "Penguasaan, Kebijaksanaan & Diri", Color(0xFF0F766E), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u155_l4"),
+                PathNode("u155_n5", "Kantor Pusat, Total & Optimal", Color(0xFF0F766E), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u155_l5"),
+                PathNode("u155_n6", "Kuis Cerita Bab 155", Color(0xFF0F766E), NodeIconType.BOOK, isCompleted = false, lessonId = "u155_l1"),
+                PathNode("u155_n7", "Review & Checkpoint Bab 155", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u155_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u155_l1",
+                    title = "Harta Berharga, Keterampilan, Kaca & Pengalaman Lampau",
+                    subtitle = "Kosakata 宝, 本领, 玻璃, dan 曾经",
+                    grammarNote = "Fondasi refleksi pengalaman: 宝 (bǎo - harta berharga/pusaka), 本领 (běnlǐng - keterampilan/kemampuan), 玻璃 (bōli - kaca), 曾经 (céngjīng - pernah).",
+                    newWords = listOf(
+                        Word("w155_1", "宝", "bǎo", "Harta berharga / pusaka", "Benda", "丰富的实践经验是人生最宝贵的财宝。", "Fēngfù de shíjiàn jīngyàn shì rénshēng zuì bǎoguì de cái bǎo.", "Pengalaman praktik yang kaya adalah harta paling berharga dalam hidup."),
+                        Word("w155_2", "本领", "běnlǐng", "Keterampilan / kemampuan", "Benda", "只有勤奋刻苦，才能练就过硬的本领。", "Zhǐyǒu qínfèn kèkǔ, cái néng liàn jiù guòyìng de běnlǐng.", "Hanya dengan rajin dan tekun, seseorang bisa melatih keterampilan yang tangguh."),
+                        Word("w155_3", "玻璃", "bōli", "Kaca", "Benda", "阳光透过明亮的玻璃窗照进了教室。", "Yángguāng tòuguò míngliàng de bōli chuāng zhào jìn le jiàoshì.", "Cahaya matahari menembus jendela kaca yang bening masuk ke ruang kelas."),
+                        Word("w155_4", "曾经", "céngjīng", "Pernah", "Keterangan", "她曾经在这所大学担任过汉语教授。", "Tā céngjīng zài zhè suǒ dàxué dānrèn guo Hànyǔ jiàoshòu.", "Ia pernah menjabat sebagai profesor bahasa Mandarin di universitas ini.")
+                    ),
+                    exercises = bab155Stage1Part1Exercises,
+                    exercisesPart1 = bab155Stage1Part1Exercises,
+                    exercisesPart2 = bab155Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u155_l2",
+                    title = "Pengetahuan Umum, Refleksi, Apresiasi & Karya Klasik",
+                    subtitle = "Kosakata 常识, 反映, 鼓掌, dan 经典",
+                    grammarNote = "Wawasan & apresiasi: 常识 (chángshí - pengetahuan umum), 反映 (fǎnyìng - mencerminkan/melaporkan), 鼓掌 (gǔzhǎng - bertepuk tangan), 经典 (jīngdiǎn - klasik/mahakarya).",
+                    newWords = listOf(
+                        Word("w155_5", "常识", "chángshí", "Pengetahuan umum", "Benda", "掌握基本的安全常识对每个人都很重要。", "Zhǎngwò jīběn de ānquán chángshí duì měigè rén dōu hěn zhòngyào.", "Menguasai pengetahuan umum keselamatan dasar sangat penting bagi setiap orang."),
+                        Word("w155_6", "反映", "fǎnyìng", "Mencerminkan / melaporkan", "Kerja", "这份调查报告真实反映了大家的意见。", "Zhè fèn diàochá bàogào zhēnshí fǎnyìng le dàjiā de yìjiàn.", "Laporan survei ini secara jujur mencerminkan pendapat semua orang."),
+                        Word("w155_7", "鼓掌", "gǔzhǎng", "Bertepuk tangan", "Kerja", "演讲结束后，全场观众热烈鼓掌致敬。", "Yǎnjiǎng jiéshù hòu, quánchǎng guānzhòng rèliè gǔzhǎng zhìjìng.", "Setelah pidato berakhir, seluruh hadirin bertepuk tangan meriah memberi penghormatan."),
+                        Word("w155_8", "经典", "jīngdiǎn", "Klasik / mahakarya", "Benda / Sifat", "这部经典著作历经百年依然广受欢迎。", "Zhè bù jīngdiǎn zhùzuò lìjīng bǎi nián yīrán guǎngshòu huānyíng.", "Karya klasik ini telah melampaui seratus tahun namun tetap sangat digemari.")
+                    ),
+                    exercises = bab155Stage2Part1Exercises,
+                    exercisesPart1 = bab155Stage2Part1Exercises,
+                    exercisesPart2 = bab155Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u155_l3",
+                    title = "Pelatihan, Konsistensi, Pengalaman Langsung & Genggaman",
+                    subtitle = "Kosakata 培训, 始终, 体验, dan 握",
+                    grammarNote = "Proses pengembangan diri: 培训 (péixùn - pelatihan/melatih), 始终 (shǐzhōng - dari awal hingga akhir/selalu), 体验 (tǐyàn - mengalami), 握 (wò - menggenggam).",
+                    newWords = listOf(
+                        Word("w155_9", "培训", "péixùn", "Pelatihan / melatih", "Kerja", "公司每季度都为新员工安排专业技能培训。", "Gōngsī měi jìdù dōu wèi xīn yuángōng ānpái zhuānyè jìnéng péixùn.", "Perusahaan setiap triwulan menjadwalkan pelatihan keahlian profesional bagi karyawan baru."),
+                        Word("w155_10", "始终", "shǐzhōng", "Dari awal hingga akhir / selalu", "Keterangan", "无论遇到多大困难，她始终保持乐观心态。", "Wúlùn yùdào duō dà kùnnan, tā shǐzhōng bǎochí lèguān xīntài.", "Betapapun besar kesulitan yang dihadapi, ia selalu menjaga sikap optimis."),
+                        Word("w155_11", "体验", "tǐyàn", "Mengalami / pengalaman", "Kerja", "亲自体验当地文化让这次旅行格外难忘。", "Qīnzì tǐyàn dāngdì wénhuà ràng zhè cì lǚxíng géwài nánwàng.", "Mengalami langsung budaya setempat membuat perjalanan ini sangat tak terlupakan."),
+                        Word("w155_12", "握", "wò", "Menggenggam / memegang", "Kerja", "老朋友重逢时，两人紧紧握住了对方的手。", "Lǎo péngyou chóngféng shí, liǎngrén jǐnjǐn wò zhù le duìfāng de shǒu.", "Saat sahabat lama bertemu kembali, keduanya menggenggam erat tangan satu sama lain.")
+                    ),
+                    exercises = bab155Stage3Part1Exercises,
+                    exercisesPart1 = bab155Stage3Part1Exercises,
+                    exercisesPart2 = bab155Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u155_l4",
+                    title = "Tepuk Tangan, Penguasaan, Kebijaksanaan & Diri Sendiri",
+                    subtitle = "Kosakata 掌声, 掌握, 智慧, dan 自身",
+                    grammarNote = "Kematangan intelektual: 掌声 (zhǎngshēng - tepuk tangan), 掌握 (zhǎngwò - menguasai), 智慧 (zhìhuì - kebijaksanaan), 自身 (zìshēn - diri sendiri).",
+                    newWords = listOf(
+                        Word("w155_13", "掌声", "zhǎngshēng", "Tepuk tangan", "Benda", "教授走上讲台时，礼堂里响起了热烈的掌声。", "Jiàoshòu zǒu shàng jiǎngtái shí, lǐtáng lǐ xiǎngqǐ le rèliè de zhǎngshēng.", "Saat profesor naik ke podium, tepuk tangan meriah bergema di aula."),
+                        Word("w155_14", "掌握", "zhǎngwò", "Menguasai", "Kerja", "通过反复练习，她已经熟练掌握了三门外语。", "Tōngguò fǎnfù liànxí, tā yǐjīng shúliàn zhǎngwò le sān mén wàiyǔ.", "Melalui latihan berulang, ia sudah fasih menguasai tiga bahasa asing."),
+                        Word("w155_15", "智慧", "zhìhuì", "Kebijaksanaan", "Benda", "古老的建筑凝聚了劳动人民的无穷智慧。", "Gǔlǎo de jiànzhù níngjù le láodòng rénmín de wúqióng zhìhuì.", "Bangunan kuno ini memadukan kebijaksanaan tak terbatas dari para pekerja."),
+                        Word("w155_16", "自身", "zìshēn", "Diri sendiri", "Benda", "学会反思自身的不足，才能不断成长进步。", "Xuéhuì fǎnsī zìshēn de bùzú, cái néng búduàn chéngzhǎng jìnbù.", "Belajar merefleksikan kekurangan diri sendiri barulah bisa terus tumbuh dan maju.")
+                    ),
+                    exercises = bab155Stage4Part1Exercises,
+                    exercisesPart1 = bab155Stage4Part1Exercises,
+                    exercisesPart2 = bab155Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u155_l5",
+                    title = "Kantor Pusat, Total, Pemimpin & Pilihan Optimal",
+                    subtitle = "Kosakata 总部, 总共, 总统, dan 最佳",
+                    grammarNote = "Sintesis Modul Makro 5: 总部 (zǒngbù - kantor pusat), 总共 (zǒnggòng - seluruhnya/total), 总统 (zǒngtǒng - presiden), 最佳 (zuìjiā - terbaik/optimal).",
+                    newWords = listOf(
+                        Word("w155_17", "总部", "zǒngbù", "Kantor pusat / markas besar", "Benda", "这家跨国科技公司的总部设在上海。", "Zhè jiā kuàguó kējì gōngsī de zǒngbù shè zài Shànghǎi.", "Kantor pusat perusahaan teknologi multinasional ini berlokasi di Shanghai."),
+                        Word("w155_18", "总共", "zǒnggòng", "Seluruhnya / total", "Keterangan", "这套汉语教材总共包含五个学习模块。", "Zhè tào Hànyǔ jiàocái zǒnggòng bāohán wǔ ge xuéxí mókuài.", "Seri buku ajar Mandarin ini seluruhnya mencakup lima modul pembelajaran."),
+                        Word("w155_19", "总统", "zǒngtǒng", "Presiden", "Benda", "总统在国际教育峰会上发表了重要演讲。", "Zǒngtǒng zài guójì jiàoyù fēnghuì shàng fābiǎo le zhòngyào yǎnjiǎng.", "Presiden menyampaikan pidato penting pada konferensi tingkat tinggi pendidikan internasional."),
+                        Word("w155_20", "最佳", "zuìjiā", "Terbaik / optimal", "Sifat", "清晨头脑清醒，是朗读和记忆词汇的最佳时机。", "Qīngchén tóunǎo qīngxǐng, shì lǎngdú hé jìyì cíhuì de zuìjiā shíjī.", "Pagi hari saat pikiran jernih adalah waktu terbaik untuk membaca nyaring dan menghafal kosakata.")
+                    ),
+                    exercises = bab155Stage5Part1Exercises,
+                    exercisesPart1 = bab155Stage5Part1Exercises,
+                    exercisesPart2 = bab155Stage5Part2Exercises
+                )
+            )
         )
     )
 }
