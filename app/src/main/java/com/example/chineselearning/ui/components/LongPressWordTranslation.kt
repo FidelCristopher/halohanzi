@@ -68,7 +68,8 @@ fun WordTranslationMiniCardPopup(
     entry: WordTranslationEntry,
     ttsManager: TtsManager?,
     onDismiss: () -> Unit,
-    hidePinyin: Boolean = false
+    hidePinyin: Boolean = false,
+    hideIndonesianMeaning: Boolean = false
 ) {
     val density = LocalDensity.current
     val yOffsetPx = with(density) { (-78).dp.roundToPx() }
@@ -88,7 +89,7 @@ fun WordTranslationMiniCardPopup(
             color = Color.White,
             shadowElevation = 8.dp,
             border = BorderStroke(1.2.dp, LeafGreen.copy(alpha = 0.45f)),
-            modifier = Modifier.widthIn(min = 128.dp, max = 248.dp)
+            modifier = Modifier.widthIn(min = 112.dp, max = 248.dp)
         ) {
             Row(
                 modifier = Modifier.padding(horizontal = 12.dp, vertical = 9.dp),
@@ -118,15 +119,17 @@ fun WordTranslationMiniCardPopup(
                         maxLines = 1,
                         overflow = TextOverflow.Ellipsis
                     )
-                    Text(
-                        text = entry.translation,
-                        fontSize = 12.5.sp,
-                        fontWeight = FontWeight.Normal,
-                        color = SlateGray,
-                        maxLines = 2,
-                        overflow = TextOverflow.Ellipsis,
-                        lineHeight = 16.sp
-                    )
+                    if (!hideIndonesianMeaning && entry.translation.isNotBlank()) {
+                        Text(
+                            text = entry.translation,
+                            fontSize = 12.5.sp,
+                            fontWeight = FontWeight.Normal,
+                            color = SlateGray,
+                            maxLines = 2,
+                            overflow = TextOverflow.Ellipsis,
+                            lineHeight = 16.sp
+                        )
+                    }
                 }
 
                 Box(
@@ -160,6 +163,7 @@ fun LongPressTranslatableWrapper(
     modifier: Modifier = Modifier,
     showDottedUnderline: Boolean = true,
     hidePinyin: Boolean = false,
+    hideIndonesianMeaning: Boolean = false,
     content: @Composable () -> Unit
 ) {
     var showPopup by remember(entry) { mutableStateOf(false) }
@@ -187,7 +191,8 @@ fun LongPressTranslatableWrapper(
                 entry = entry,
                 ttsManager = ttsManager,
                 onDismiss = { showPopup = false },
-                hidePinyin = hidePinyin
+                hidePinyin = hidePinyin,
+                hideIndonesianMeaning = hideIndonesianMeaning
             )
         }
     }
@@ -240,7 +245,8 @@ fun TranslatableIndonesianWord(
                 entry = entry,
                 ttsManager = ttsManager,
                 showDottedUnderline = entry != null,
-                hidePinyin = hidePinyin
+                hidePinyin = hidePinyin,
+                hideIndonesianMeaning = true
             ) {
                 Text(
                     text = coreWord,
