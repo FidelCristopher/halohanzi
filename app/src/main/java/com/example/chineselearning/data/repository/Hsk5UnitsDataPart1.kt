@@ -988,6 +988,102 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                     exercisesPart2 = bab115Stage5Part2Exercises
                 )
             )
+        ),
+        UnitCourse(
+            id = "unit_116",
+            unitNumber = 116,
+            title = "Arsitektur Rumah, Ruangan & Tata Interior",
+            subtitle = "Bagian rumah, balkon, ruang baca, kamar tidur, hunian, dan dekorasi",
+            bannerTitle = "Arsitektur & Interior",
+            emoji = "",
+            level = "Level 116 (HSK 5)",
+            story = LearningRepository.stories.first(),
+            nodes = listOf(
+                PathNode("u116_n1", "Bangsal, Jendela & Hunian", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u116_l1"),
+                PathNode("u116_n2", "Gudang, Interior & Ruang Baca", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u116_l2"),
+                PathNode("u116_n3", "Kamar Tidur, Jas & Balkon", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u116_l3"),
+                PathNode("u116_n4", "Kantor Pos, Hunian & Inap", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u116_l4"),
+                PathNode("u116_n5", "Alamat, Dekorasi & Sewa", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u116_l5"),
+                PathNode("u116_n6", "Kuis Cerita Bab 116", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u116_l1"),
+                PathNode("u116_n7", "Review & Checkpoint Bab 116", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u116_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u116_l1",
+                    title = "Ruang Rawat, Jendela & Tempat Tinggal",
+                    subtitle = "Kosakata 病房, 窗台, 房屋, dan 居住",
+                    grammarNote = "Ruang & bermukim: 病房 (bìngfáng - ruang rawat), 窗台 (chuāngtái - ambang jendela), 房屋 (fángwū - rumah/bangunan), 居住 (jūzhù - tinggal/bermukim).",
+                    newWords = listOf(
+                        Word("w116_1", "病房", "bìngfáng", "Ruang rawat / bangsal", "Kata Benda", "医院的病房里非常安静整洁。", "Yīyuàn de bìngfáng lǐ fēicháng ānjìng zhěngjié.", "Di dalam ruang rawat rumah sakit sangat tenang dan rapi.", hskLevel = 5),
+                        Word("w116_2", "窗台", "chuāngtái", "Ambang jendela", "Kata Benda", "妈妈在窗台上摆了几盆鲜花。", "Māma zài chuāngtái shang bǎi le jǐ pén xiānhuā.", "Ibu meletakkan beberapa pot bunga segar di atas ambang jendela.", hskLevel = 5),
+                        Word("w116_3", "房屋", "fángwū", "Rumah / bangunan", "Kata Benda", "这片社区的房屋设计既实用又美观。", "Zhè piàn shèqū de fángwū shèjì jì shíyòng yòu měiguān.", "Desain bangunan rumah di kawasan ini fungsional sekaligus indah.", hskLevel = 5),
+                        Word("w116_4", "居住", "jūzhù", "Tinggal / bermukim", "Kata Kerja", "他们一家在这座海滨城市居住了十年。", "Tāmen yìjiā zài zhè zuò hǎibīn chéngshì jūzhù le shí nián.", "Keluarga mereka telah bermukim di kota pesisir ini selama sepuluh tahun.", hskLevel = 5)
+                    ),
+                    exercises = bab116Stage1Part1Exercises,
+                    exercisesPart1 = bab116Stage1Part1Exercises,
+                    exercisesPart2 = bab116Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u116_l2",
+                    title = "Gudang, Bagian Dalam, Dinding & Ruang Baca",
+                    subtitle = "Kosakata 库, 内部, 墙, dan 书房",
+                    grammarNote = "Struktur ruang dalam: 库 (kù - gudang/penyimpanan), 内部 (nèibù - bagian dalam), 墙 (qiáng - dinding), 书房 (shūfáng - ruang baca/kerja).",
+                    newWords = listOf(
+                        Word("w116_5", "库", "kù", "Gudang / penyimpanan", "Kata Benda", "这批新货物已经整齐存入仓库库房。", "Zhè pī xīn huòwù yǐjīng zhěngqí cúnrù cāngkù kùfáng.", "Kiriman barang baru ini sudah disimpan rapi ke dalam gudang.", hskLevel = 5),
+                        Word("w116_6", "内部", "nèibù", "Bagian dalam / internal", "Kata Benda", "这座建筑的内部结构非常宽敞明亮。", "Zhè zuò jiànzhù de nèibù jiégòu fēicháng kuānchǎng míngliàng.", "Struktur bagian dalam bangunan ini sangat luas dan terang.", hskLevel = 5),
+                        Word("w116_7", "墙", "qiáng", "Dinding / tembok", "Kata Benda", "客厅的白墙上挂着一幅风景画。", "Kètīng de bái qiáng shang guàzhe yì fú fēngjǐnghuà.", "Di dinding putih ruang tamu tergantung sebuah lukisan pemandangan.", hskLevel = 5),
+                        Word("w116_8", "书房", "shūfáng", "Ruang baca / kerja", "Kata Benda", "爸爸每天晚上都在书房里阅读和写作。", "Bàba měitiān wǎnshang dōu zài shūfáng lǐ yuèdú hé xiězuò.", "Ayah setiap malam membaca dan menulis di dalam ruang kerja.", hskLevel = 5)
+                    ),
+                    exercises = bab116Stage2Part1Exercises,
+                    exercisesPart1 = bab116Stage2Part1Exercises,
+                    exercisesPart2 = bab116Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u116_l3",
+                    title = "Kamar Tidur, Busana Formal, Balkon & Malam",
+                    subtitle = "Kosakata 卧室, 西装, 阳台, dan 夜间",
+                    grammarNote = "Ruang istirahat & suasana: 卧室 (wòshì - kamar tidur), 西装 (xīzhuāng - setelan jas), 阳台 (yángtái - balkon), 夜间 (yèjiān - malam hari).",
+                    newWords = listOf(
+                        Word("w116_9", "卧室", "wòshì", "Kamar tidur", "Kata Benda", "这间卧室朝南，每天早上都充满阳光。", "Zhè jiān wòshì cháonán, měitiān zǎoshang dōu chōngmǎn yángguāng.", "Kamar tidur ini menghadap selatan, setiap pagi dipenuhi sinar matahari.", hskLevel = 5),
+                        Word("w116_10", "西装", "xīzhuāng", "Setelan jas", "Kata Benda", "出席正式会议时他总是穿着笔挺的西装。", "Chūxí zhèngshì huìyì shí tā zǒngshì chuānzhe bǐtǐng de xīzhuāng.", "Saat menghadiri rapat formal, ia selalu mengenakan setelan jas yang rapi.", hskLevel = 5),
+                        Word("w116_11", "阳台", "yángtái", "Balkon", "Kata Benda", "周末早晨我喜欢在阳台上喝茶看风景。", "Zhōumò zǎochén wǒ xǐhuan zài yángtái shang hēchá kàn fēngjǐng.", "Pagi akhir pekan saya suka minum teh dan melihat pemandangan di balkon.", hskLevel = 5),
+                        Word("w116_12", "夜间", "yèjiān", "Malam hari", "Kata Benda", "夜间行车请注意安全并打开车灯。", "Yèjiān xíngchē qǐng zhùyì ānquán bìng dǎkāi chēdēng.", "Saat berkendara pada malam hari, harap perhatikan keselamatan dan nyalakan lampu mobil.", hskLevel = 5)
+                    ),
+                    exercises = bab116Stage3Part1Exercises,
+                    exercisesPart1 = bab116Stage3Part1Exercises,
+                    exercisesPart2 = bab116Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u116_l4",
+                    title = "Layanan Pos, Cakupan, Hunian & Penginapan",
+                    subtitle = "Kosakata 邮局, 在内, 住房, dan 住宿",
+                    grammarNote = "Fasilitas & akomodasi: 邮局 (yóujú - kantor pos), 在内 (zàinèi - termasuk di dalamnya), 住房 (zhùfáng - hunian), 住宿 (zhùsù - penginapan).",
+                    newWords = listOf(
+                        Word("w116_13", "邮局", "yóujú", "Kantor pos", "Kata Benda", "我下午要去邮局给家乡的父母寄包裹。", "Wǒ xiàwǔ yào qù yóujú gěi jiāxiāng de fùmǔ jì bāoguǒ.", "Sore ini saya mau pergi ke kantor pos untuk mengirim paket ke orang tua di kampung.", hskLevel = 5),
+                        Word("w116_14", "在内", "zàinèi", "Termasuk / di dalam", "Kata Benda", "包括早餐在内，这次旅行的费用很合理。", "Bāokuò zǎocān zàinèi, zhè cì lǚxíng de fèiyòng hěn hélǐ.", "Termasuk sarapan di dalamnya, biaya perjalanan kali ini sangat wajar.", hskLevel = 5),
+                        Word("w116_15", "住房", "zhùfáng", "Hunian / perumahan", "Kata Benda", "近年来城市居民的住房条件得到了明显改善。", "Jìnniánlái chéngshì jūmín de zhùfáng tiáojiàn dédào le míngxiǎn gǎishàn.", "Belakangan ini kondisi hunian warga kota mengalami perbaikan yang nyata.", hskLevel = 5),
+                        Word("w116_16", "住宿", "zhùsù", "Penginapan / menginap", "Kata Kerja", "主办方为远道而来的嘉宾安排了舒适的住宿。", "Zhǔbànfāng wèi yuǎndào'érlái de jiābīn ānpái le shūshì de zhùsù.", "Penyelenggara menyiapkan penginapan yang nyaman bagi tamu dari jauh.", hskLevel = 5)
+                    ),
+                    exercises = bab116Stage4Part1Exercises,
+                    exercisesPart1 = bab116Stage4Part1Exercises,
+                    exercisesPart2 = bab116Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u116_l5",
+                    title = "Alamat, Dekorasi, Renovasi & Uang Sewa",
+                    subtitle = "Kosakata 住址, 装饰, 装修, dan 租金",
+                    grammarNote = "Menata & menyewa rumah: 住址 (zhùzhǐ - alamat tinggal), 装饰 (zhuāngshì - dekorasi), 装修 (zhuāngxiū - renovasi interior), 租金 (zūjīn - uang sewa).",
+                    newWords = listOf(
+                        Word("w116_17", "住址", "zhùzhǐ", "Alamat tinggal", "Kata Benda", "请在表格上清楚填写您的家庭住址。", "Qǐng zài biǎogé shang qīngchu tiánxiě nín de jiātíng zhùzhǐ.", "Silakan tulis dengan jelas alamat tinggal rumah Anda pada formulir.", hskLevel = 5),
+                        Word("w116_18", "装饰", "zhuāngshì", "Dekorasi / menghias", "Kata Kerja", "节日来临前大家用彩灯装饰了整个客厅。", "Jiérì láilín qián dàjiā yòng cǎidēng zhuāngshì le zhěnggè kètīng.", "Menjelang hari raya, semua orang menghias seluruh ruang tamu dengan lampu warna-warni.", hskLevel = 5),
+                        Word("w116_19", "装修", "zhuāngxiū", "Renovasi interior", "Kata Kerja", "新房子装修时我们专门选用了环保材料。", "Xīn fángzi zhuāngxiū shí wǒmen zhuānmén xuǎnyòng le huánbǎo cáiliào.", "Saat merenovasi rumah baru, kami khusus memilih bahan ramah lingkungan.", hskLevel = 5),
+                        Word("w116_20", "租金", "zūjīn", "Uang sewa", "Kata Benda", "这套地铁附近公寓的每月租金很实惠。", "Zhè tào dìtiě fùjìn gōngyù de měiyuè zūjīn hěn shíhuì.", "Uang sewa bulanan apartemen di dekat stasiun kereta bawah tanah ini sangat terjangkau.", hskLevel = 5)
+                    ),
+                    exercises = bab116Stage5Part1Exercises,
+                    exercisesPart1 = bab116Stage5Part1Exercises,
+                    exercisesPart2 = bab116Stage5Part2Exercises
+                )
+            )
         )
     )
 }

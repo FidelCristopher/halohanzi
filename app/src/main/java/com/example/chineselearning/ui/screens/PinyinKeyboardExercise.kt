@@ -23,6 +23,8 @@ import androidx.compose.ui.unit.sp
 import com.example.chineselearning.R
 import com.example.chineselearning.audio.TtsManager
 import com.example.chineselearning.data.model.Exercise
+import com.example.chineselearning.data.model.Word
+import com.example.chineselearning.ui.components.TranslatableIndonesianSentence
 import com.example.chineselearning.ui.components.bouncyClick
 import com.example.chineselearning.ui.theme.*
 import java.text.Normalizer
@@ -41,7 +43,8 @@ fun PinyinKeyboardExercise(
     onKeyTyped: (String) -> Unit,
     onBackspace: () -> Unit,
     isSubmitted: Boolean,
-    ttsManager: TtsManager?
+    ttsManager: TtsManager?,
+    preferredWords: List<Word> = emptyList()
 ) {
     // Blinking cursor animation
     val infiniteTransition = rememberInfiniteTransition(label = "cursor")
@@ -395,14 +398,16 @@ fun PinyinKeyboardExercise(
         } else {
             // GENERIC MODULAR PINYIN KEYBOARD LAYOUT FOR ALL EXERCISES
             if (exercise.targetTranslation.isNotBlank()) {
-                Text(
+                TranslatableIndonesianSentence(
                     text = exercise.targetTranslation,
+                    preferredWords = preferredWords,
+                    ttsManager = ttsManager,
+                    hidePinyin = true,
                     fontSize = 19.sp,
                     color = DeepNavy,
                     modifier = Modifier
                         .fillMaxWidth()
-                        .padding(top = 4.dp, bottom = 20.dp),
-                    textAlign = TextAlign.Start
+                        .padding(top = 4.dp, bottom = 20.dp)
                 )
             }
 

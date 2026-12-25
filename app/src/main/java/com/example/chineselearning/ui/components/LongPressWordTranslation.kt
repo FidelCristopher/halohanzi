@@ -59,14 +59,17 @@ fun Modifier.dottedTranslationUnderline(
 }
 
 /**
- * Floating mini-card rendered directly above a long-pressed word, showing
- * Hanzi, Pinyin, Indonesian meaning, and a compact audio pronunciation button.
+ * Floating mini-card rendered directly above a tapped word, showing
+ * Hanzi, Pinyin (hidden when [hidePinyin] is true for Rule 21 PINYIN_KEYBOARD),
+ * Indonesian meaning, and a compact audio pronunciation button.
  */
 @Composable
 fun WordTranslationMiniCardPopup(
     entry: WordTranslationEntry,
     ttsManager: TtsManager?,
-    onDismiss: () -> Unit
+    onDismiss: () -> Unit,
+    hidePinyin: Boolean = false,
+    hideIndonesianMeaning: Boolean = false
 ) {
     val density = LocalDensity.current
     val yOffsetPx = with(density) { (-78).dp.roundToPx() }
@@ -86,7 +89,7 @@ fun WordTranslationMiniCardPopup(
             color = Color.White,
             shadowElevation = 8.dp,
             border = BorderStroke(1.2.dp, LeafGreen.copy(alpha = 0.45f)),
-            modifier = Modifier.widthIn(min = 128.dp, max = 248.dp)
+            modifier = Modifier.widthIn(min = 112.dp, max = 248.dp)
         ) {
             Row(
                 modifier = Modifier.padding(horizontal = 12.dp, vertical = 9.dp),
@@ -97,7 +100,7 @@ fun WordTranslationMiniCardPopup(
                     modifier = Modifier.weight(1f, fill = false),
                     verticalArrangement = Arrangement.spacedBy(1.dp)
                 ) {
-                    if (entry.pinyin.isNotBlank()) {
+                    if (!hidePinyin && entry.pinyin.isNotBlank()) {
                         Text(
                             text = entry.pinyin,
                             fontSize = 12.sp,
@@ -116,15 +119,17 @@ fun WordTranslationMiniCardPopup(
                         maxLines = 1,
                         overflow = TextOverflow.Ellipsis
                     )
-                    Text(
-                        text = entry.translation,
-                        fontSize = 12.5.sp,
-                        fontWeight = FontWeight.Normal,
-                        color = SlateGray,
-                        maxLines = 2,
-                        overflow = TextOverflow.Ellipsis,
-                        lineHeight = 16.sp
-                    )
+                    if (!hideIndonesianMeaning && entry.translation.isNotBlank()) {
+                        Text(
+                            text = entry.translation,
+                            fontSize = 12.5.sp,
+                            fontWeight = FontWeight.Normal,
+                            color = SlateGray,
+                            maxLines = 2,
+                            overflow = TextOverflow.Ellipsis,
+                            lineHeight = 16.sp
+                        )
+                    }
                 }
 
                 Box(
@@ -148,7 +153,7 @@ fun WordTranslationMiniCardPopup(
 }
 
 /**
- * Wraps any word/token composable with long-press translation support + dotted underline hint
+ * Wraps any word/token composable with tap-to-translate support + dotted underline hint
  * whenever [entry] is non-null.
  */
 @Composable
@@ -157,10 +162,11 @@ fun LongPressTranslatableWrapper(
     ttsManager: TtsManager?,
     modifier: Modifier = Modifier,
     showDottedUnderline: Boolean = true,
+    hidePinyin: Boolean = false,
+    hideIndonesianMeaning: Boolean = false,
     content: @Composable () -> Unit
 ) {
     var showPopup by remember(entry) { mutableStateOf(false) }
-    val haptic = LocalHapticFeedback.current
 
     val interactiveModifier = if (entry != null) {
         modifier
@@ -169,9 +175,8 @@ fun LongPressTranslatableWrapper(
             )
             .pointerInput(entry) {
                 detectTapGestures(
-                    onLongPress = {
-                        haptic.performHapticFeedback(HapticFeedbackType.LongPress)
-                        showPopup = true
+                    onTap = {
+                        showPopup = !showPopup
                     }
                 )
             }
@@ -185,14 +190,16 @@ fun LongPressTranslatableWrapper(
             WordTranslationMiniCardPopup(
                 entry = entry,
                 ttsManager = ttsManager,
-                onDismiss = { showPopup = false }
+                onDismiss = { showPopup = false },
+                hidePinyin = hidePinyin,
+                hideIndonesianMeaning = hideIndonesianMeaning
             )
         }
     }
 }
 
 /**
- * Renders a single Indonesian word token with optional dotted underline and long-press
+ * Renders a single Indonesian word token with optional dotted underline and tap
  * floating translation mini-card. Preserves outer container height for Rule 17 alignment.
  */
 @Composable
@@ -204,7 +211,8 @@ fun TranslatableIndonesianWord(
     fontSize: TextUnit = 20.sp,
     fontWeight: FontWeight = FontWeight.Normal,
     color: Color = DeepNavy,
-    nextRawWord: String? = null
+    nextRawWord: String? = null,
+    hidePinyin: Boolean = false
 ) {
     val leadingPunct = rawWord.takeWhile { !it.isLetterOrDigit() }
     val afterLeading = rawWord.drop(leadingPunct.length)
@@ -236,7 +244,9 @@ fun TranslatableIndonesianWord(
             LongPressTranslatableWrapper(
                 entry = entry,
                 ttsManager = ttsManager,
-                showDottedUnderline = entry != null
+                showDottedUnderline = entry != null,
+                hidePinyin = hidePinyin,
+                hideIndonesianMeaning = true
             ) {
                 Text(
                     text = coreWord,
@@ -260,7 +270,7 @@ fun TranslatableIndonesianWord(
 
 /**
  * Renders an Indonesian prompt sentence where every translatable word shows a subtle dotted
- * underline and reveals a floating translation mini-card on long-press.
+ * underline and reveals a floating translation mini-card on tap.
  */
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
@@ -272,7 +282,8 @@ fun TranslatableIndonesianSentence(
     fontSize: TextUnit = 20.sp,
     fontWeight: FontWeight = FontWeight.Normal,
     color: Color = DeepNavy,
-    horizontalAlignment: Alignment.Horizontal = Alignment.Start
+    horizontalAlignment: Alignment.Horizontal = Alignment.Start,
+    hidePinyin: Boolean = false
 ) {
     val tokens = remember(text) {
         text.trim().split("\\s+".toRegex()).filter { it.isNotBlank() }
@@ -296,7 +307,8 @@ fun TranslatableIndonesianSentence(
                 fontSize = fontSize,
                 fontWeight = fontWeight,
                 color = color,
-                nextRawWord = tokens.getOrNull(idx + 1)
+                nextRawWord = tokens.getOrNull(idx + 1),
+                hidePinyin = hidePinyin
             )
         }
     }
