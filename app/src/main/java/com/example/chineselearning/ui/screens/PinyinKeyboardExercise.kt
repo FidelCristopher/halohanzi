@@ -25,6 +25,14 @@ import com.example.chineselearning.audio.TtsManager
 import com.example.chineselearning.data.model.Exercise
 import com.example.chineselearning.ui.components.bouncyClick
 import com.example.chineselearning.ui.theme.*
+import java.text.Normalizer
+import kotlin.random.Random
+
+private fun stripPinyinTonesForMatch(raw: String): String {
+    val decomposed = Normalizer.normalize(raw.trim().lowercase(), Normalizer.Form.NFD)
+    val noMarks = decomposed.replace(Regex("\\p{InCombiningDiacriticalMarks}+"), "")
+    return noMarks.replace("ü", "u").replace("v", "u").replace(" ", "")
+}
 
 @Composable
 fun PinyinKeyboardExercise(
@@ -424,11 +432,11 @@ fun PinyinKeyboardExercise(
                 }
             }
 
-            // Interactive Sentence with Pinyin Slot (Aligned per word token)
+            // Interactive Sentence with Pinyin Slot (Aligned per word token, Rule 21: never leak target pinyin)
             val punctuationChars = "，。？！,?.!："
             val hzTokens = exercise.targetHanzi.trim().split("\\s+".toRegex()).filter { it.isNotBlank() }
             val pyTokens = exercise.targetPinyin.trim().split("\\s+".toRegex()).filter { it.isNotBlank() }
-            val answerClean = exercise.correctAnswer.trim().lowercase()
+            val answerStripped = stripPinyinTonesForMatch(exercise.correctAnswer)
 
             FlowRow(
                 modifier = Modifier
@@ -439,8 +447,10 @@ fun PinyinKeyboardExercise(
             ) {
                 hzTokens.forEachIndexed { idx, hzToken ->
                     val pyToken = pyTokens.getOrNull(idx) ?: ""
-                    val cleanPy = pyToken.trim().trim(*punctuationChars.toCharArray()).trim().lowercase()
-                    val isSlot = cleanPy == answerClean || pyToken.contains("____")
+                    val cleanPy = pyToken.trim().trim(*punctuationChars.toCharArray()).trim()
+                    val isSlot = hzTokens.size == 1 ||
+                        pyToken.contains("____") ||
+                        (answerStripped.isNotBlank() && stripPinyinTonesForMatch(cleanPy) == answerStripped)
 
                     val leadingPunct = hzToken.takeWhile { it in punctuationChars }
                     val withoutLeading = hzToken.drop(leadingPunct.length)
@@ -532,10 +542,12 @@ fun PinyinKeyboardExercise(
         Spacer(modifier = Modifier.weight(1f, fill = false))
         Spacer(modifier = Modifier.height(60.dp))
 
-        // On-screen Pinyin Keyboard
-        val keys = exercise.keyboardKeys
+        // On-screen Pinyin Keyboard (Rule 21: deterministically shuffled so keys never leak answer order)
+        val keys = remember(exercise.id, exercise.keyboardKeys) {
+            exercise.keyboardKeys.shuffled(Random(exercise.id.hashCode()))
+        }
         val row1Keys = keys.take(6)
-        val row2Keys = keys.drop(6).take(3)
+        val row2Keys = keys.drop(6)
 
         Column(
             modifier = Modifier
@@ -544,7 +556,7 @@ fun PinyinKeyboardExercise(
             verticalArrangement = Arrangement.spacedBy(10.dp),
             horizontalAlignment = Alignment.CenterHorizontally
         ) {
-            // Row 1: 6 Keys
+            // Row 1: up to 6 Keys
             Row(
                 modifier = Modifier.fillMaxWidth(),
                 horizontalArrangement = Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally)
@@ -574,31 +586,36 @@ fun PinyinKeyboardExercise(
                 }
             }
 
-            // Row 2: 3 Keys (centered)
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.spacedBy(10.dp, Alignment.CenterHorizontally)
-            ) {
-                row2Keys.forEach { key ->
-                    Surface(
-                        shape = RoundedCornerShape(12.dp),
-                        color = Color.White,
-                        shadowElevation = 2.dp,
-                        border = BorderStroke(1.dp, Color(0xFFE2E8F0)),
-                        modifier = Modifier
-                            .width(54.dp)
-                            .height(52.dp)
-                            .bouncyClick {
-                                if (!isSubmitted) onKeyTyped(key)
+            // Row 2: remaining Keys (3 centered for 9-key layouts, or up to 6 full-width for 12-key layouts)
+            if (row2Keys.isNotEmpty()) {
+                val useFullRowWeights = row2Keys.size >= 5
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(
+                        if (useFullRowWeights) 8.dp else 10.dp,
+                        Alignment.CenterHorizontally
+                    )
+                ) {
+                    row2Keys.forEach { key ->
+                        Surface(
+                            shape = RoundedCornerShape(12.dp),
+                            color = Color.White,
+                            shadowElevation = 2.dp,
+                            border = BorderStroke(1.dp, Color(0xFFE2E8F0)),
+                            modifier = (if (useFullRowWeights) Modifier.weight(1f) else Modifier.width(54.dp))
+                                .height(52.dp)
+                                .bouncyClick {
+                                    if (!isSubmitted) onKeyTyped(key)
+                                }
+                        ) {
+                            Box(contentAlignment = Alignment.Center) {
+                                Text(
+                                    text = key,
+                                    fontSize = 19.sp,
+                                    fontWeight = FontWeight.Medium,
+                                    color = DeepNavy
+                                )
                             }
-                    ) {
-                        Box(contentAlignment = Alignment.Center) {
-                            Text(
-                                text = key,
-                                fontSize = 19.sp,
-                                fontWeight = FontWeight.Medium,
-                                color = DeepNavy
-                            )
                         }
                     }
                 }

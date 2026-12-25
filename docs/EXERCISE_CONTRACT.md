@@ -249,6 +249,16 @@ Imports: `import com.example.chineselearning.data.model.*` and `import com.examp
 - **Tier 7 (`SENTENCE_BUILDER` Translation)**: Produksi aktif penuh (menyusun kalimat Mandarin dari Bahasa Indonesia) di bagian paling akhir Part.
 - **Penegakan Otomatis & Unit Test**: `Lesson.getExercisesForPart(part)` secara otomatis menormalkan urutan melalui `orderedPedagogically()` (stabil per tier) dan diaudit lintas seluruh bab oleh `auditPedagogicalOrderingAcrossAllChapters()` di `ExampleUnitTest.kt`.
 
+---
+
+## 21. MANDAT ANTI-BOCOR JAWABAN `MATCH_PAIRS` (DERANGEMENT SHUFFLE) & `PINYIN_KEYBOARD`
+**CRITICAL**: Soal latihan tidak boleh membocorkan kunci jawaban secara visual maupun struktural sebelum siswa menekan **PERIKSA**:
+- **Rule 1 (`MATCH_PAIRS` Deterministic Derangement Shuffle)**: Kolom kanan pada seluruh soal `ExerciseType.MATCH_PAIRS` di seluruh bab (HSK 1–6) **WAJIB** diacak melalui `derangeMatchPairs(pairs, exercise.id.hashCode())` sehingga **ZERO item di kolom kanan duduk tepat sejajar dengan pasangannya di kolom kiri** (`right[i].id != left[i].id` untuk semua indeks `i` ketika `pairs.size > 1`). Dilarang memakai `fixedOrder` hard-coded yang hanya mengenali Bab 1.
+- **Rule 2 (`PINYIN_KEYBOARD` Zero Pinyin Leak)**: Pada soal `ExerciseType.PINYIN_KEYBOARD` (*"Ketik pinyin yang tepat"*), teks Pinyin target (termasuk versi bernada seperti `àiren` di atas `爱人`) **DILARANG** tampil sebelum siswa menekan **PERIKSA**. Posisi di atas Hanzi target wajib berupa slot ketikan interaktif (`typedPinyin` + garis bawah + kursor berkedip); kunci Pinyin baru boleh tampil pada panel feedback setelah jawaban diperiksa.
+- **Rule 3 (`PINYIN_KEYBOARD` Shuffled Keyboard Keys & Full Key Coverage)**: Urutan tombol `keyboardKeys` wajib diacak secara deterministik (`keyboardKeys.shuffled(Random(exercise.id.hashCode()))`) agar huruf jawaban tidak tersusun berurutan, dan seluruh huruf pada `keyboardKeys` wajib tampil lengkap tanpa terpotong.
+- **Rule 4 (Automated Regression Test)**: Wajib ada unit test `auditMatchPairsDerangement()` di `ExampleUnitTest.kt` yang mengaudit seluruh soal `MATCH_PAIRS` lintas seluruh bab untuk menjamin 0 pasangan sejajar (`right[i].id != left[i].id`).
+
+
 
 
 
