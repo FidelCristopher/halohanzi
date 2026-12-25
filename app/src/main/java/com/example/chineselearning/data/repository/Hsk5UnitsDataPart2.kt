@@ -982,6 +982,103 @@ val hsk5UnitsPart2: List<UnitCourse> by lazy {
                     exercisesPart2 = bab155Stage5Part2Exercises
                 )
             )
+        ),
+        // BAB 156: Profesi, Rekrutmen & Perjalanan Karier (各行各业、求职招聘与职业规划)
+        UnitCourse(
+            id = "unit_156",
+            unitNumber = 156,
+            title = "Profesi, Rekrutmen & Perjalanan Karier",
+            subtitle = "Beragam profesi, lamaran kerja, CV, wawancara, promosi karier, dan pensiun tingkat HSK 5",
+            bannerTitle = "Profesi & Karier",
+            emoji = "💼",
+            level = "Level 156 (HSK 5)",
+            story = stories.getOrElse(155) { stories.first() },
+            nodes = listOf(
+                PathNode("u156_n1", "Wawancara, Coba & Industri", Color(0xFF0F766E), NodeIconType.CAP, isCompleted = false, lessonId = "u156_l1"),
+                PathNode("u156_n2", "CV, Rekrutmen & Serah Terima", Color(0xFF0F766E), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u156_l2"),
+                PathNode("u156_n3", "Tantangan, Orientasi & Rekrut", Color(0xFF0F766E), NodeIconType.CAP, isCompleted = false, lessonId = "u156_l3"),
+                PathNode("u156_n4", "Pertumbuhan & Promosi Karier", Color(0xFF0F766E), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u156_l4"),
+                PathNode("u156_n5", "Pensiun, Publikasi & Aplikasi", Color(0xFF0F766E), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u156_l5"),
+                PathNode("u156_n6", "Kuis Cerita Bab 156", Color(0xFF0F766E), NodeIconType.BOOK, isCompleted = false, lessonId = "u156_l1"),
+                PathNode("u156_n7", "Review & Checkpoint Bab 156", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u156_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u156_l1",
+                    title = "Wawancara, Mencoba, Mengundurkan Diri & Industri",
+                    subtitle = "Kosakata 采访, 尝试, 辞职, dan 行业",
+                    grammarNote = "Awal eksplorasi karier: 采访 (cǎifǎng - mewawancarai), 尝试 (chángshì - mencoba), 辞职 (cízhí - mengundurkan diri), 行业 (hángyè - industri/sektor).",
+                    newWords = listOf(
+                        Word("w156_1", "采访", "cǎifǎng", "Mewawancarai", "Kerja", "这位记者正在采访一位著名的企业家。", "Zhè wèi jìzhě zhèngzài cǎifǎng yí wèi zhùmíng de qǐyèjiā.", "Wartawan ini sedang mewawancarai seorang pengusaha terkenal."),
+                        Word("w156_2", "尝试", "chángshì", "Mencoba", "Kerja", "毕业后，她决定勇敢尝试全新的职业方向。", "Bìyè hòu, tā juédìng yǒnggǎn chángshì quánxīn de zhíyè fāngxiàng.", "Setelah lulus, ia memutuskan berani mencoba arah karier yang sama sekali baru."),
+                        Word("w156_3", "辞职", "cízhí", "Mengundurkan diri", "Kerja", "为了回家创业，他上个月递交了辞职申请。", "Wèile huíjiā chuàngyè, tā shàng ge yuè dìjiāo le cízhí shēnqǐng.", "Demi pulang kampung merintis usaha, ia bulan lalu mengajukan permohonan pengunduran diri."),
+                        Word("w156_4", "行业", "hángyè", "Industri / sektor", "Benda", "近几年新能源行业发展非常迅速。", "Jìn jǐ nián xīnnéngyuán hángyè fāzhǎn fēicháng xùnsù.", "Beberapa tahun terakhir industri energi baru berkembang sangat pesat.")
+                    ),
+                    exercises = bab156Stage1Part1Exercises,
+                    exercisesPart1 = bab156Stage1Part1Exercises,
+                    exercisesPart2 = bab156Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u156_l2",
+                    title = "Mendayung, Daftar Riwayat Hidup, Kerja & Keluar Kerja",
+                    subtitle = "Kosakata 划, 简历, 就业, dan 离职",
+                    grammarNote = "Lamaran & mobilitas kerja: 划 (huá - mendayung), 简历 (jiǎnlì - daftar riwayat hidup/CV), 就业 (jiùyè - mendapat pekerjaan), 离职 (lízhí - meninggalkan pekerjaan).",
+                    newWords = listOf(
+                        Word("w156_5", "划", "huá", "Mendayung", "Kerja", "周末大家在公园的湖面上一起划船放松。", "Zhōumò dàjiā zài gōngyuán de húmiàn shàng yìqǐ huá chuán fàngsōng.", "Akhir pekan semua orang bersama-sama mendayung perahu di danau taman untuk bersantai."),
+                        Word("w156_6", "简历", "jiǎnlì", "Daftar riwayat hidup / CV", "Benda", "求职之前请认真修改个人简历并突出优势。", "Qiúzhí zhīqián qǐng rènzhēn xiūgǎi gèrén jiǎnlì bìng tūchū yōushì.", "Sebelum melamar kerja, harap perbaiki CV pribadi dengan saksama dan tonjolkan keunggulan."),
+                        Word("w156_7", "就业", "jiùyè", "Mendapat pekerjaan", "Kerja", "大学就业指导中心每年都举办春季招聘会。", "Dàxué jiùyè zhǐdǎo zhōngxīn měinián dōu jǔbàn chūnjì zhāopìnhuì.", "Pusat bimbingan karier universitas setiap tahun menyelenggarakan bursa kerja musim semi."),
+                        Word("w156_8", "离职", "lízhí", "Meninggalkan pekerjaan", "Kerja", "办理离职手续之前，请先完成工作交接。", "Bànlǐ lízhí shǒuxù zhīqián, qǐng xiān wánchéng gōngzuò jiāojiē.", "Sebelum mengurus prosedur pengunduran diri, harap selesaikan serah terima pekerjaan terlebih dahulu.")
+                    ),
+                    exercises = bab156Stage2Part1Exercises,
+                    exercisesPart1 = bab156Stage2Part1Exercises,
+                    exercisesPart2 = bab156Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u156_l3",
+                    title = "Menghadapi, Orientasi, Perekrutan & Permohonan",
+                    subtitle = "Kosakata 面临, 面向, 聘请, dan 请求",
+                    grammarNote = "Strategi rekrutmen & tantangan: 面临 (miànlín - menghadapi), 面向 (miànxiàng - berorientasi pada), 聘请 (pìnqǐng - merekrut/mempekerjakan), 请求 (qǐngqiú - meminta/permohonan).",
+                    newWords = listOf(
+                        Word("w156_9", "面临", "miànlín", "Menghadapi", "Kerja", "初创企业在成长阶段往往面临激烈竞争。", "Chūchuàng qǐyè zài chéngzhǎng jiēduàn wǎngwǎng miànlín jīliè jìngzhēng.", "Perusahaan rintisan pada tahap pertumbuhan kerap menghadapi persaingan sengit."),
+                        Word("w156_10", "面向", "miànxiàng", "Berorientasi pada", "Kerja", "这项奖学金计划面向全球优秀青年开放。", "Zhè xiàng jiǎngxuéjīn jìhuà miànxiàng quánqiú yōuxiù qīngnián kāifàng.", "Program beasiswa ini terbuka dan berorientasi bagi pemuda berprestasi di seluruh dunia."),
+                        Word("w156_11", "聘请", "pìnqǐng", "Merekrut / mempekerjakan", "Kerja", "公司高薪聘请了一位经验丰富的法律顾问。", "Gōngsī gāoxīn pìnqǐng le yí wèi jīngyàn fēngfù de fǎlǜ gùwèn.", "Perusahaan merekrut seorang penasihat hukum berpengalaman dengan gaji tinggi."),
+                        Word("w156_12", "请求", "qǐngqiú", "Meminta / permohonan", "Kerja / Benda", "经理认真考虑后同意了她的调岗请求。", "Jīnglǐ rènzhēn kǎolǜ hòu tóngyì le tā de diàogǎng qǐngqiú.", "Setelah mempertimbangkan dengan saksama, manajer menyetujui permohonan mutasi divisinya.")
+                    ),
+                    exercises = bab156Stage3Part1Exercises,
+                    exercisesPart1 = bab156Stage3Part1Exercises,
+                    exercisesPart2 = bab156Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u156_l4",
+                    title = "Perumpamaan, Kenaikan, Pengangguran & Promosi",
+                    subtitle = "Kosakata 如, 上升, 失业, dan 提升",
+                    grammarNote = "Dinamika pasar kerja: 如 (rú - seperti/jika), 上升 (shàngshēng - naik/meningkat), 失业 (shīyè - menganggur/hilang kerja), 提升 (tíshēng - meningkatkan/promosi).",
+                    newWords = listOf(
+                        Word("w156_13", "如", "rú", "Seperti / jika", "Sambung", "如有任何疑问，欢迎随时联系人事部门。", "Rú yǒu rènhé yíwèn, huānyíng suíshí liánxì rénshì bùmén.", "Jika ada pertanyaan apa pun, silakan hubungi departemen personalia kapan saja."),
+                        Word("w156_14", "上升", "shàngshēng", "Naik / meningkat", "Kerja", "今年以来，这家公司的业绩持续上升。", "Jīnnián yǐlái, zhè jiā gōngsī de yèjì chíxù shàngshēng.", "Sejak awal tahun ini, kinerja perusahaan ini terus meningkat."),
+                        Word("w156_15", "失业", "shīyè", "Menganggur / hilang kerja", "Kerja", "政府推出了多项职业培训措施帮助失业人员。", "Zhèngfǔ tuīchū le duō xiàng zhíyè péixùn cuòshī bāngzhù shīyè rényuán.", "Pemerintah meluncurkan berbagai program pelatihan kerja untuk membantu para pengangguran."),
+                        Word("w156_16", "提升", "tíshēng", "Meningkatkan / promosi", "Kerja", "持续学习新技能能够显著提升职场竞争力。", "Chíxù xuéxí xīn jìnéng nénggòu xiǎnzhù tíshēng zhíchǎng jìngzhēnglì.", "Terus mempelajari keahlian baru mampu meningkatkan daya saing karier secara signifikan.")
+                    ),
+                    exercises = bab156Stage4Part1Exercises,
+                    exercisesPart1 = bab156Stage4Part1Exercises,
+                    exercisesPart2 = bab156Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u156_l5",
+                    title = "Pensiun, Publikasi, Penerapan & Kecukupan",
+                    subtitle = "Kosakata 退休, 宣传, 应用, dan 足够",
+                    grammarNote = "Sintesis perjalanan karier: 退休 (tuìxiū - pensiun), 宣传 (xuānchuán - mempromosikan/publikasi), 应用 (yìngyòng - menerapkan/aplikasi), 足够 (zúgòu - cukup/memadai).",
+                    newWords = listOf(
+                        Word("w156_17", "退休", "tuìxiū", "Pensiun", "Kerja", "老教授退休后依然热爱写作与园艺生活。", "Lǎo jiàoshòu tuìxiū hòu yīrán rè'ài xiězuò yǔ yuányì shēnghuó.", "Setelah pensiun, profesor senior itu tetap menggemari kegiatan menulis dan berkebun."),
+                        Word("w156_18", "宣传", "xuānchuán", "Mempromosikan / publikasi", "Kerja", "市场团队策划了一场创意十足的品牌宣传活动。", "Shìchǎng tuánduì cèhuà le yì chǎng chuàngyì shízú de pǐnpái xuānchuán huódòng.", "Tim pemasaran merancang sebuah kampanye promosi merek yang penuh kreativitas."),
+                        Word("w156_19", "应用", "yìngyòng", "Menerapkan / aplikasi", "Kerja / Sifat", "人工智能技术已经广泛应用于医疗与教育领域。", "Réngōng zhìnéng jìshù yǐjīng guǎngfàn yìngyòng yú yīliáo yǔ jiàoyù lǐngyù.", "Teknologi kecerdasan buatan sudah diterapkan secara luas di bidang medis dan pendidikan."),
+                        Word("w156_20", "足够", "zúgòu", "Cukup / memadai", "Sifat / Kerja", "请确保项目启动前准备了足够的资金和人员。", "Qǐng quèbǎo xiàngmù qǐdòng qián zhǔnbèi le zúgòu de zījīn hé rényuán.", "Harap pastikan dana dan personel yang memadai telah disiapkan sebelum proyek dimulai.")
+                    ),
+                    exercises = bab156Stage5Part1Exercises,
+                    exercisesPart1 = bab156Stage5Part1Exercises,
+                    exercisesPart2 = bab156Stage5Part2Exercises
+                )
+            )
         )
     )
 }
