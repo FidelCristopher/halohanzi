@@ -87,6 +87,7 @@ import com.example.chineselearning.ui.components.ARCHIPELAGO_X_FRACTIONS
 import com.example.chineselearning.ui.components.ArchipelagoChapterCanvas
 import com.example.chineselearning.ui.components.GoldenStagePopup
 import com.example.chineselearning.ui.components.HexagonStageNode
+import com.example.chineselearning.ui.components.IslandChapterSignboard
 import com.example.chineselearning.ui.components.IslandEraSkyOceanBackdrop
 import com.example.chineselearning.ui.components.IslandWorldRegistry
 import com.example.chineselearning.ui.components.bouncyClick
@@ -483,112 +484,17 @@ fun HomeScreen(
                             modifier = Modifier.fillMaxWidth(),
                             horizontalAlignment = Alignment.CenterHorizontally
                         ) {
-                            // RESTORED HALOHANZI ERA CHAPTER BANNER
-                            Box(
-                                modifier = Modifier
-                                    .fillMaxWidth()
-                                    .padding(horizontal = 16.dp, vertical = 6.dp)
-                                    .shadow(
-                                        elevation = 6.dp,
-                                        shape = RoundedCornerShape(20.dp),
-                                        spotColor = islandTheme.bannerStart.copy(alpha = 0.35f)
-                                    )
-                                    .clip(RoundedCornerShape(20.dp))
-                                    .border(
-                                        width = 1.2.dp,
-                                        color = islandTheme.bannerAccent.copy(alpha = 0.45f),
-                                        shape = RoundedCornerShape(20.dp)
-                                    )
-                                    .background(
-                                        Brush.horizontalGradient(
-                                            listOf(
-                                                islandTheme.bannerStart,
-                                                islandTheme.bannerMid,
-                                                islandTheme.bannerEnd
-                                            )
-                                        )
-                                    )
-                                    .bouncyClick {
-                                        activePopupNodeId = visibleNodes.getOrNull(activeNodeIndex)?.id
-                                            ?: visibleNodes.firstOrNull()?.id
-                                    }
-                            ) {
-                                Row(
-                                    modifier = Modifier
-                                        .fillMaxWidth()
-                                        .height(IntrinsicSize.Min),
-                                    verticalAlignment = Alignment.CenterVertically
-                                ) {
-                                    Column(
-                                        modifier = Modifier
-                                            .weight(1f)
-                                            .padding(start = 18.dp, end = 12.dp, top = 12.dp, bottom = 12.dp)
-                                    ) {
-                                        Text(
-                                            text = islandTheme.era.eraLabel,
-                                            fontFamily = NunitoFontFamily,
-                                            fontSize = 10.sp,
-                                            fontWeight = FontWeight.ExtraBold,
-                                            letterSpacing = 0.8.sp,
-                                            color = islandTheme.bannerAccent,
-                                            maxLines = 1,
-                                            overflow = TextOverflow.Ellipsis
-                                        )
-                                        Spacer(modifier = Modifier.height(2.dp))
-                                        Text(
-                                            text = "Bab ${chapterUnit.unitNumber} · ${islandTheme.islandName}",
-                                            fontFamily = NunitoFontFamily,
-                                            fontSize = 16.sp,
-                                            fontWeight = FontWeight.Bold,
-                                            color = Color.White,
-                                            maxLines = 1,
-                                            overflow = TextOverflow.Ellipsis
-                                        )
-                                        Spacer(modifier = Modifier.height(2.dp))
-                                        Text(
-                                            text = "${chapterUnit.bannerTitle} · ${chapterUnit.subtitle}",
-                                            fontFamily = NunitoFontFamily,
-                                            fontSize = 11.5.sp,
-                                            fontWeight = FontWeight.Medium,
-                                            color = islandTheme.bannerSubtitleColor,
-                                            maxLines = 1,
-                                            overflow = TextOverflow.Ellipsis
-                                        )
-                                    }
-
-                                    Canvas(
-                                        modifier = Modifier
-                                            .width(2.dp)
-                                            .fillMaxHeight()
-                                    ) {
-                                        drawLine(
-                                            color = Color.White.copy(alpha = 0.72f),
-                                            start = Offset(size.width / 2f, 0f),
-                                            end = Offset(size.width / 2f, size.height),
-                                            strokeWidth = 1.8.dp.toPx(),
-                                            pathEffect = PathEffect.dashPathEffect(
-                                                floatArrayOf(6.dp.toPx(), 5.dp.toPx()),
-                                                0f
-                                            ),
-                                            cap = StrokeCap.Round
-                                        )
-                                    }
-
-                                    Box(
-                                        modifier = Modifier
-                                            .width(66.dp)
-                                            .fillMaxHeight(),
-                                        contentAlignment = Alignment.Center
-                                    ) {
-                                        Icon(
-                                            painter = painterResource(R.drawable.ic_book),
-                                            contentDescription = "Panduan Bab",
-                                            tint = Color.White,
-                                            modifier = Modifier.size(25.dp)
-                                        )
-                                    }
+                            // 2.5D FLAT-VECTOR THEMATIC ISLAND SIGNBOARD (Bespoke per Era I-VI)
+                            IslandChapterSignboard(
+                                unitNumber = chapterUnit.unitNumber,
+                                bannerTitle = chapterUnit.bannerTitle,
+                                subtitle = chapterUnit.subtitle,
+                                theme = islandTheme,
+                                onClick = {
+                                    activePopupNodeId = visibleNodes.getOrNull(activeNodeIndex)?.id
+                                        ?: visibleNodes.firstOrNull()?.id
                                 }
-                            }
+                            )
 
                             // 2.5D FLAT-VECTOR ARCHIPELAGO ISLANDS + HEXAGON STAGE NODES
                             ArchipelagoChapterCanvas(
@@ -665,6 +571,7 @@ fun HomeScreen(
                                                         node = displayNode,
                                                         xOffset = centerX - (containerWidth / 2),
                                                         progressCount = progressCount,
+                                                        theme = islandTheme,
                                                         onStartClick = {
                                                             activePopupNodeId = null
                                                             when (node.iconType) {
