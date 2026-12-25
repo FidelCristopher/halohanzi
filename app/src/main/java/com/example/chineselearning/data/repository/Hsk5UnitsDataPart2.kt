@@ -1079,6 +1079,103 @@ val hsk5UnitsPart2: List<UnitCourse> by lazy {
                     exercisesPart2 = bab156Stage5Part2Exercises
                 )
             )
+        ),
+        // BAB 157: Lingkungan Kantor, Rapat & Kolaborasi Tim (办公实务、会议沟通与团队协作)
+        UnitCourse(
+            id = "unit_157",
+            unitNumber = 157,
+            title = "Lingkungan Kantor, Rapat & Kolaborasi Tim",
+            subtitle = "Kantor, check-in tugas, laporan, konferensi, magang, koordinasi, dan kolaborasi tim HSK 5",
+            bannerTitle = "Kantor & Kolaborasi",
+            emoji = "🤝",
+            level = "Level 157 (HSK 5)",
+            story = stories.getOrElse(156) { stories.first() },
+            nodes = listOf(
+                PathNode("u157_n1", "Melapor, Berita & Operasi", Color(0xFF0F766E), NodeIconType.CAP, isCompleted = false, lessonId = "u157_l1"),
+                PathNode("u157_n2", "Konferensi & Foto Bersama", Color(0xFF0F766E), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u157_l2"),
+                PathNode("u157_n3", "Kerja Sama, Kumpul & Paduan", Color(0xFF0F766E), NodeIconType.CAP, isCompleted = false, lessonId = "u157_l3"),
+                PathNode("u157_n4", "Koordinasi, Praktik & Magang", Color(0xFF0F766E), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u157_l4"),
+                PathNode("u157_n5", "Tim, Sintesis & Keputusan", Color(0xFF0F766E), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u157_l5"),
+                PathNode("u157_n6", "Kuis Cerita Bab 157", Color(0xFF0F766E), NodeIconType.BOOK, isCompleted = false, lessonId = "u157_l1"),
+                PathNode("u157_n7", "Review & Checkpoint Bab 157", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u157_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u157_l1",
+                    title = "Melapor Tugas, Berita, Laporan & Pengoperasian",
+                    subtitle = "Kosakata 报到, 报道, 报告, dan 操作",
+                    grammarNote = "Aktivitas harian kantor: 报到 (bàodào - melapor tugas/check-in), 报道 (bàodào - melaporkan berita), 报告 (bàogào - laporan), 操作 (cāozuò - mengoperasikan).",
+                    newWords = listOf(
+                        Word("w157_1", "报到", "bàodào", "Melapor tugas / check-in", "Kerja", "新员工请于周一上午九点到人事部报到。", "Xīn yuángōng qǐng yú zhōuyī shàngwǔ jiǔ diǎn dào rénshìbù bàodào.", "Karyawan baru harap melapor tugas ke departemen personalia pada Senin pukul sembilan pagi."),
+                        Word("w157_2", "报道", "bàodào", "Melaporkan berita", "Kerja / Benda", "多家权威媒体报道了这项科技突破。", "Duō jiā quánwēi méitǐ bàodào le zhè xiàng kējì tūpò.", "Banyak media terkemuka memberitakan terobosan teknologi ini."),
+                        Word("w157_3", "报告", "bàogào", "Laporan / melaporkan", "Kerja / Benda", "请在周五下班前提交本季度的工作报告。", "Qǐng zài zhōuwǔ xiàbān qián tíjiāo běn jìdù de gōngzuò bàogào.", "Harap serahkan laporan kerja triwulan ini sebelum jam pulang kerja hari Jumat."),
+                        Word("w157_4", "操作", "cāozuò", "Mengoperasikan", "Kerja", "这套办公软件界面简洁，操作非常方便。", "Zhè tào bàngōng ruǎnjiàn jièmiàn jiǎnjié, cāozuò fēicháng fāngbiàn.", "Perangkat lunak perkantoran ini antarmukanya ringkas dan sangat mudah dioperasikan.")
+                    ),
+                    exercises = bab157Stage1Part1Exercises,
+                    exercisesPart1 = bab157Stage1Part1Exercises,
+                    exercisesPart2 = bab157Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u157_l2",
+                    title = "Konferensi, Menganggap, Menyatukan & Foto Bersama",
+                    subtitle = "Kosakata 大会, 当作, 合, dan 合影",
+                    grammarNote = "Pertemuan & kebersamaan tim: 大会 (dàhuì - konferensi/rapat umum), 当作 (dàngzuò - menganggap sebagai), 合 (hé - menyatu/menutup), 合影 (héyǐng - foto bersama).",
+                    newWords = listOf(
+                        Word("w157_5", "大会", "dàhuì", "Konferensi / rapat umum", "Benda", "年度员工大会将于下周三在总部举行。", "Niándù yuángōng dàhuì jiāng yú xià zhōu sān zài zǒngbù jǔxíng.", "Rapat umum karyawan tahunan akan diselenggarakan Rabu pekan depan di kantor pusat."),
+                        Word("w157_6", "当作", "dàngzuò", "Menganggap sebagai", "Kerja", "她一直把每一次挑战当作成长的机会。", "Tā yìzhí bǎ měi yí cì tiǎozhàn dàngzuò chéngzhǎng de jīhuì.", "Ia selalu menganggap setiap tantangan sebagai kesempatan untuk bertumbuh."),
+                        Word("w157_7", "合", "hé", "Menyatu / menutup", "Kerja", "会议结束后，她轻轻合上了笔记本。", "Huìyì jiéshù hòu, tā qīngqīng hé shàng le bǐjìběn.", "Setelah rapat selesai, ia menutup buku catatannya dengan perlahan."),
+                        Word("w157_8", "合影", "héyǐng", "Foto bersama", "Kerja / Benda", "颁奖典礼结束后，全体成员在舞台上合影留念。", "Bānjiǎng diǎnlǐ jiéshù hòu, quántǐ chéngyuán zài wǔtái shàng héyǐng liúniàn.", "Usai upacara penghargaan, seluruh anggota berfoto bersama di atas panggung sebagai kenang-kenangan.")
+                    ),
+                    exercises = bab157Stage2Part1Exercises,
+                    exercisesPart1 = bab157Stage2Part1Exercises,
+                    exercisesPart2 = bab157Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u157_l3",
+                    title = "Kerja Sama, Berkumpul, Menggabungkan & Memandang",
+                    subtitle = "Kosakata 合作, 集合, 结合, dan 看作",
+                    grammarNote = "Sinergi profesional: 合作 (hézuò - bekerja sama), 集合 (jíhé - berkumpul), 结合 (jiéhé - menggabungkan), 看作 (kànzuò - memandang sebagai).",
+                    newWords = listOf(
+                        Word("w157_9", "合作", "hézuò", "Bekerja sama", "Kerja", "两家企业决定长期合作，共同开发新市场。", "Liǎng jiā qǐyè juédìng chángqī hézuò, gòngtóng kāifā xīn shìchǎng.", "Kedua perusahaan memutuskan bekerja sama jangka panjang untuk bersama membuka pasar baru."),
+                        Word("w157_10", "集合", "jíhé", "Berkumpul", "Kerja", "明天早上八点请全体队员在公司大门集合。", "Míngtiān zǎoshang bā diǎn qǐng quántǐ duìyuán zài gōngsī dàmén jíhé.", "Besok pagi pukul delapan harap seluruh anggota tim berkumpul di gerbang perusahaan."),
+                        Word("w157_11", "结合", "jiéhé", "Menggabungkan", "Kerja", "这份方案巧妙结合了传统工艺与现代设计。", "Zhè fèn fāng'àn qiǎomiào jiéhé le chuántǒng gōngyì yǔ xiàndài shèjì.", "Rancangan ini secara cerdik menggabungkan kerajinan tradisional dan desain modern."),
+                        Word("w157_12", "看作", "kànzuò", "Memandang sebagai", "Kerja", "我们把客户的宝贵反馈看作改进产品的动力。", "Wǒmen bǎ kèhù de bǎoguì fǎnkuì kànzuò gǎijìn chǎnpǐn de dònglì.", "Kami memandang masukan berharga pelanggan sebagai dorongan untuk menyempurnakan produk.")
+                    ),
+                    exercises = bab157Stage3Part1Exercises,
+                    exercisesPart1 = bab157Stage3Part1Exercises,
+                    exercisesPart2 = bab157Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u157_l4",
+                    title = "Koordinasi, Praktik Lapangan, Magang & Lembaga",
+                    subtitle = "Kosakata 配合, 实践, 实习, dan 所",
+                    grammarNote = "Pelaksanaan di tempat kerja: 配合 (pèihé - berkoordinasi), 实践 (shíjiàn - praktik), 实习 (shíxí - magang), 所 (suǒ - satuan lembaga/kantor).",
+                    newWords = listOf(
+                        Word("w157_13", "配合", "pèihé", "Berkoordinasi", "Kerja", "在大家的密切配合下，活动取得了圆满成功。", "Zài dàjiā de mìqiè pèihé xià, huódòng qǔdé le yuánmǎn chénggōng.", "Berkat koordinasi erat semua pihak, acara ini meraih kesuksesan penuh."),
+                        Word("w157_14", "实践", "shíjiàn", "Mempraktikkan / praktik", "Kerja", "纸上谈兵不如亲身实践来得深刻。", "Zhǐshàngtánbīng bùrú qīnshēn shíjiàn lái de shēnkè.", "Hanya berteori di atas kertas tidak sebanding dengan praktik langsung yang mendalam."),
+                        Word("w157_15", "实习", "shíxí", "Magang", "Kerja", "暑假期间她在一家知名互联网公司实习。", "Shǔjià qījiān tā zài yì jiā zhīmíng hùliánwǎng gōngsī shíxí.", "Selama liburan musim panas ia magang di sebuah perusahaan internet ternama."),
+                        Word("w157_16", "所", "suǒ", "Satuan lembaga / kantor", "Benda", "这所研究机构每年培养大量优秀科研人才。", "Zhè suǒ yánjiū jīgòu měinián péiyǎng dàliàng yōuxiù kēyán réncái.", "Lembaga penelitian ini setiap tahun membina banyak talenta riset unggul.")
+                    ),
+                    exercises = bab157Stage4Part1Exercises,
+                    exercisesPart1 = bab157Stage4Part1Exercises,
+                    exercisesPart2 = bab157Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u157_l5",
+                    title = "Tim, Sintesis, Kombinasi & Pengambilan Keputusan",
+                    subtitle = "Kosakata 团队, 综合, 组合, dan 作出",
+                    grammarNote = "Sintesis kolaborasi HSK 5: 团队 (tuánduì - tim), 综合 (zōnghé - menyintesis/komprehensif), 组合 (zǔhé - kombinasi), 作出 (zuòchū - membuat keputusan).",
+                    newWords = listOf(
+                        Word("w157_17", "团队", "tuánduì", "Tim", "Benda", "一个优秀的团队离不开彼此的信任与沟通。", "Yígè yōuxiù de tuánduì líbukāi bǐcǐ de xìnrèn yǔ gōutōng.", "Sebuah tim yang unggul tidak terlepas dari rasa saling percaya dan komunikasi."),
+                        Word("w157_18", "综合", "zōnghé", "Menyintesis / komprehensif", "Kerja", "评委综合考虑了各项指标才公布最终结果。", "Píngwěi zōnghé kǎolǜ le gè xiàng zhǐbiāo cái gōngbù zuìzhōng jiéguǒ.", "Dewan juri mempertimbangkan seluruh indikator secara komprehensif sebelum mengumumkan hasil akhir."),
+                        Word("w157_19", "组合", "zǔhé", "Kombinasi / menggabungkan", "Kerja / Benda", "这种色彩与材质的组合显得既典雅又时尚。", "Zhè zhǒng sècǎi yǔ cáizhì de zǔhé xiǎnde jì diǎnyǎ yòu shíshàng.", "Kombinasi warna dan bahan semacam ini tampak anggun sekaligus modern."),
+                        Word("w157_20", "作出", "zuòchū", "Membuat keputusan", "Kerja", "经过充分讨论后，委员会作出了重要决定。", "Jīngguò chōngfèn tǎolùn hòu, wěiyuánhuì zuòchū le zhòngyào juédìng.", "Setelah diskusi yang memadai, komite mengambil keputusan penting.")
+                    ),
+                    exercises = bab157Stage5Part1Exercises,
+                    exercisesPart1 = bab157Stage5Part1Exercises,
+                    exercisesPart2 = bab157Stage5Part2Exercises
+                )
+            )
         )
     )
 }
