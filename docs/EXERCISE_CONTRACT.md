@@ -258,6 +258,16 @@ Imports: `import com.example.chineselearning.data.model.*` and `import com.examp
 - **Rule 3 (`PINYIN_KEYBOARD` Shuffled Keyboard Keys & Full Key Coverage)**: Urutan tombol `keyboardKeys` wajib diacak secara deterministik (`keyboardKeys.shuffled(Random(exercise.id.hashCode()))`) agar huruf jawaban tidak tersusun berurutan, dan seluruh huruf pada `keyboardKeys` wajib tampil lengkap tanpa terpotong.
 - **Rule 4 (Automated Regression Test)**: Wajib ada unit test `auditMatchPairsDerangement()` di `ExampleUnitTest.kt` yang mengaudit seluruh soal `MATCH_PAIRS` lintas seluruh bab untuk menjamin 0 pasangan sejajar (`right[i].id != left[i].id`).
 
+---
+
+## 22. MANDAT LINTAS-BAHASA ANTI-SPOILER `SENTENCE_CHOICE` (CROSS-LANGUAGE TRANSLATION CHOICE)
+**CRITICAL**: Pada seluruh soal `ExerciseType.SENTENCE_CHOICE` yang meminta terjemahan (*"Pilih terjemahan yang benar"*) di seluruh bab (HSK 1–6), bahasa **soal (prompt)** dan bahasa **pilihan jawaban (`options`)** **DILARANG SAMA**:
+- **Rule 1 (Pilihan Mandarin → Prompt Wajib Bahasa Indonesia)**: Jika `options` berisi kalimat/karakter Mandarin (CJK `U+4E00..U+9FFF`), field `targetTranslation` (Bahasa Indonesia) **WAJIB** terisi dan UI (`LessonExerciseScreen.kt`) **WAJIB** menampilkan prompt Bahasa Indonesia (`TranslatableIndonesianSentence(targetTranslation)`), **BUKAN** menampilkan `targetHanzi`/`targetPinyin` yang membocorkan jawaban Mandarin.
+- **Rule 2 (Pilihan Indonesia → Prompt Wajib Mandarin/Audio/Ilustrasi)**: Jika `options` berbahasa Indonesia (tidak mengandung CJK), soal wajib menampilkan prompt Mandarin (`targetHanzi` + `targetPinyin`), audio listening, atau ilustrasi.
+- **Rule 3 (Deterministic Option Shuffle)**: Daftar pilihan `options` pada `SENTENCE_CHOICE` wajib diacak secara deterministik berdasarkan `exercise.id.hashCode()` saat dirender agar jawaban benar tidak selalu berada di urutan paling atas.
+- **Rule 4 (Automated Regression Test)**: Wajib ada unit test `auditSentenceChoiceCrossLanguageContract()` di `ExampleUnitTest.kt` yang mengaudit seluruh soal `SENTENCE_CHOICE` lintas seluruh bab.
+
+
 
 
 

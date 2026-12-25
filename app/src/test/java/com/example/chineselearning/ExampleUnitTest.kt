@@ -352,4 +352,42 @@ class ComprehensiveExerciseAuditTest {
             violations.isEmpty()
         )
     }
+
+    @Test
+    fun auditSentenceChoiceCrossLanguageContract() {
+        val violations = mutableListOf<String>()
+        var totalTranslationChoice = 0
+
+        for (unit in LearningRepository.units) {
+            for (lesson in unit.lessons) {
+                val allExercises = lesson.exercisesPart1 + lesson.exercisesPart2 + lesson.exercisesPart3
+                for (ex in allExercises) {
+                    if (ex.type != ExerciseType.SENTENCE_CHOICE) continue
+                    val isTranslationPrompt = ex.title.contains("terjemahan", ignoreCase = true)
+                    if (!isTranslationPrompt) continue
+                    totalTranslationChoice++
+
+                    val optionsContainMandarin = ex.options.any { opt ->
+                        opt.any { ch -> ch in '\u4E00'..'\u9FFF' }
+                    }
+                    val isListening = ex.title.startsWith("Dengarkan", ignoreCase = true)
+                    if (optionsContainMandarin) {
+                        if (!isListening && ex.illustrationRes == 0 && ex.targetTranslation.isBlank()) {
+                            violations.add("[${unit.id}/${ex.id}] Mandarin options but missing Indonesian targetTranslation")
+                        }
+                    } else {
+                        if (ex.targetHanzi.isBlank() && ex.audioToSpeak.isBlank() && ex.illustrationRes == 0) {
+                            violations.add("[${unit.id}/${ex.id}] Indonesian options but missing Mandarin prompt/audio/illustration")
+                        }
+                    }
+                }
+            }
+        }
+
+        assertTrue("Expected SENTENCE_CHOICE translation exercises to audit", totalTranslationChoice > 0)
+        assertTrue(
+            "Found ${violations.size} SENTENCE_CHOICE cross-language violations (Rule 22):\n" + violations.take(10).joinToString("\n"),
+            violations.isEmpty()
+        )
+    }
 }
