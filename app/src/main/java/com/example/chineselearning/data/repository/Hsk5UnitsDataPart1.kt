@@ -1180,6 +1180,198 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                     exercisesPart2 = bab117Stage5Part2Exercises
                 )
             )
+        ),
+        UnitCourse(
+            id = "unit_118",
+            unitNumber = 118,
+            title = "Bahan Pangan, Sayur, Buah & Rempah",
+            subtitle = "Beras, tahu, susu kedelai, sayuran, kentang, jagung, dan bahan pangan sehari-hari",
+            bannerTitle = "Bahan Pangan & Sayur",
+            emoji = "",
+            level = "Level 118 (HSK 5)",
+            story = LearningRepository.stories.first(),
+            nodes = listOf(
+                PathNode("u118_n1", "Beras, Tahu, Susu Kedelai", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u118_l1"),
+                PathNode("u118_n2", "Kontribusi, Buah & Bahan Ajar", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u118_l2"),
+                PathNode("u118_n3", "Sibuk, Bensin, Tekankan & Sekitar", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u118_l3"),
+                PathNode("u118_n4", "Rela, Postur, Sayuran & Singgah", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u118_l4"),
+                PathNode("u118_n5", "Kentang, Menandakan, Cakwe & Jagung", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u118_l5"),
+                PathNode("u118_n6", "Kuis Cerita Bab 118", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u118_l1"),
+                PathNode("u118_n7", "Review & Checkpoint Bab 118", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u118_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u118_l1",
+                    title = "Beras, Tahu, Susu Kedelai & Antusiasme",
+                    subtitle = "Kosakata 大米, 豆腐, 豆浆, dan 纷纷",
+                    grammarNote = "Pangan dasar: 大米 (dàmǐ - beras), 豆腐 (dòufu - tahu), 豆浆 (dòujiāng - susu kedelai), 纷纷 (fēnfēn - berduyun-duyun/satu per satu).",
+                    newWords = listOf(
+                        Word("w118_1", "大米", "dàmǐ", "Beras", "Kata Benda", "今年秋天收获的新大米煮出来特别香。", "Jīnnián qiūtiān shōuhuò de xīn dàmǐ zhǔ chūlái tèbié xiāng.", "Beras baru panen musim gugur tahun ini terasa sangat harum saat dimasak.", hskLevel = 5),
+                        Word("w118_2", "豆腐", "dòufu", "Tahu", "Kata Benda", "嫩滑的豆腐既美味又富含植物蛋白。", "Nènhuá de dòufu jì měiwèi yòu fùhán zhíwù dànbái.", "Tahu yang lembut tidak hanya lezat tetapi juga kaya protein nabati.", hskLevel = 5),
+                        Word("w118_3", "豆浆", "dòujiāng", "Susu kedelai", "Kata Benda", "每天早上喝一杯热豆浆既暖胃又健康。", "Měitiān zǎoshang hē yì bēi rè dòujiāng jì nuǎnwèi yòu jiànkāng.", "Setiap pagi minum segelas susu kedelai hangat menyehatkan sekaligus menghangatkan perut.", hskLevel = 5),
+                        Word("w118_4", "纷纷", "fēnfēn", "Berduyun-duyun / satu per satu", "Kata Keterangan", "品尝完这道新菜后大家纷纷竖起大拇指。", "Pǐncháng wán zhè dào xīncài hòu dàjiā fēnfēn shùqǐ dàmǔzhǐ.", "Setelah mencicipi hidangan baru ini, semua orang satu per satu mengacungkan jempol.", hskLevel = 5)
+                    ),
+                    exercises = bab118Stage1Part1Exercises,
+                    exercisesPart1 = bab118Stage1Part1Exercises,
+                    exercisesPart2 = bab118Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u118_l2",
+                    title = "Kontribusi, Hasil Panen, Bahan Ajar & Ukuran",
+                    subtitle = "Kosakata 贡献, 果实, 教材, dan 厘米",
+                    grammarNote = "Hasil & ukuran: 贡献 (gòngxiàn - kontribusi), 果实 (guǒshí - buah/hasil), 教材 (jiàocái - bahan ajar), 厘米 (límǐ - sentimeter).",
+                    newWords = listOf(
+                        Word("w118_5", "贡献", "gòngxiàn", "Kontribusi", "Kata Kerja", "许多科学家为现代农业发展做出了巨大贡献。", "Xǔduō kēxuéjiā wèi xiàndài nóngyè fāzhǎn zuòchū le jùdà gòngxiàn.", "Banyak ilmuwan memberikan kontribusi besar bagi perkembangan pertanian modern.", hskLevel = 5),
+                        Word("w118_6", "果实", "guǒshí", "Buah / hasil panen", "Kata Benda", "秋天到了果园里挂满了沉甸甸的果实。", "Qiūtiān dào le guǒyuán lǐ guàmǎn le chéndiàndiàn de guǒshí.", "Musim gugur tiba, kebun buah dipenuhi buah-buahan yang ranum dan berat.", hskLevel = 5),
+                        Word("w118_7", "教材", "jiàocái", "Bahan ajar", "Kata Benda", "这套汉语教材内容实用且插图丰富。", "Zhè tào Hànyǔ jiàocái nèiróng shíyòng qiě chātú fēngfù.", "Set bahan ajar bahasa Mandarin ini isinya praktis dan ilustrasinya kaya.", hskLevel = 5),
+                        Word("w118_8", "厘米", "límǐ", "Sentimeter", "Kata Satuan", "把土豆切成两厘米见方的小块。", "Bǎ tǔdòu qiē chéng liǎng límǐ jiànfāng de xiǎo kuài.", "Potong kentang menjadi dadu kecil berukuran dua sentimeter.", hskLevel = 5)
+                    ),
+                    exercises = bab118Stage2Part1Exercises,
+                    exercisesPart1 = bab118Stage2Part1Exercises,
+                    exercisesPart2 = bab118Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u118_l3",
+                    title = "Kesibukan, Bahan Bakar, Penekanan & Kisaran",
+                    subtitle = "Kosakata 忙碌, 汽油, 强调, dan 上下",
+                    grammarNote = "Aktivitas harian: 忙碌 (mánglù - sibuk), 汽油 (qìyóu - bensin), 强调 (qiángdiào - menekankan), 上下 (shàngxià - atas bawah/sekitar).",
+                    newWords = listOf(
+                        Word("w118_9", "忙碌", "mánglù", "Sibuk", "Kata Sifat", "工作再忙碌也要记得按时吃饭休息。", "Gōngzuò zài mánglù yě yào jìde ànshí chīfàn xiūxi.", "Sesibuk apa pun pekerjaan, tetap harus ingat makan dan istirahat tepat waktu.", hskLevel = 5),
+                        Word("w118_10", "汽油", "qìyóu", "Bensin", "Kata Benda", "出发自驾游前我们先给汽车加满了汽油。", "Chūfā zìjiàyóu qián wǒmen xiān gěi qìchē jiāmǎn le qìyóu.", "Sebelum berangkat wisata berkendara, kami isi penuh bensin mobil terlebih dahulu.", hskLevel = 5),
+                        Word("w118_11", "强调", "qiángdiào", "Menekankan", "Kata Kerja", "营养师反复强调每天要多吃新鲜蔬菜。", "Yíngyǎngshī fǎnfù qiángdiào měitiān yào duō chī xīnxiān shūcài.", "Ahli gizi berulang kali menekankan agar setiap hari banyak makan sayuran segar.", hskLevel = 5),
+                        Word("w118_12", "上下", "shàngxià", "Atas bawah / sekitar", "Kata Benda", "这位经验丰富的大厨年龄在五十岁上下。", "Zhè wèi jīngyàn fēngfù de dàchú niánlíng zài wǔshí suì shàngxià.", "Usia koki berpengalaman ini sekitar lima puluh tahun.", hskLevel = 5)
+                    ),
+                    exercises = bab118Stage3Part1Exercises,
+                    exercisesPart1 = bab118Stage3Part1Exercises,
+                    exercisesPart2 = bab118Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u118_l4",
+                    title = "Kerelaan, Kebugaran, Sayuran & Persinggahan",
+                    subtitle = "Kosakata 舍得, 身材, 蔬菜, dan 停留",
+                    grammarNote = "Gaya hidup sehat: 舍得 (shěde - rela/tidak segan), 身材 (shēncái - postur tubuh), 蔬菜 (shūcài - sayuran), 停留 (tíngliú - singgah/bertahan).",
+                    newWords = listOf(
+                        Word("w118_13", "舍得", "shěde", "Rela / tidak segan", "Kata Kerja", "为了让家人吃得健康她总是舍得买有机食材。", "Wèile ràng jiārén chī de jiànkāng tā zǒngshì shěde mǎi yǒujī shícái.", "Agar keluarga makan sehat, ia selalu rela membeli bahan pangan organik.", hskLevel = 5),
+                        Word("w118_14", "身材", "shēncái", "Postur tubuh", "Kata Benda", "坚持合理饮食与规律运动让她保持苗条身材。", "Jiānchí hélǐ yǐnshí yǔ guīlǜ yùndòng ràng tā bǎochí miáotiao shēncái.", "Tekun menjaga pola makan seimbang dan olahraga teratur membuatnya menjaga postur tubuh bugar.", hskLevel = 5),
+                        Word("w118_15", "蔬菜", "shūcài", "Sayuran", "Kata Benda", "农贸市场清晨的新鲜蔬菜品种特别齐全。", "Nóngmào shìchǎng qīngchén de xīnxiān shūcài pǐnzhǒng tèbié qíquán.", "Jenis sayuran segar di pasar pagi sangat lengkap sekali.", hskLevel = 5),
+                        Word("w118_16", "停留", "tíngliú", "Singgah / bertahan", "Kata Kerja", "这趟列车只在这个小站停留三分钟。", "Zhè tàng lièchē zhǐ zài zhè gè xiǎozhàn tíngliú sān fēnzhōng.", "Kereta ini hanya berhenti singgah selama tiga menit di stasiun kecil ini.", hskLevel = 5)
+                    ),
+                    exercises = bab118Stage4Part1Exercises,
+                    exercisesPart1 = bab118Stage4Part1Exercises,
+                    exercisesPart2 = bab118Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u118_l5",
+                    title = "Kentang, Makna, Cakwe & Jagung",
+                    subtitle = "Kosakata 土豆, 意味着, 油条, dan 玉米",
+                    grammarNote = "Bahan pangan populer: 土豆 (tǔdòu - kentang), 意味着 (yìwèizhe - berarti/menandakan), 油条 (yóutiáo - cakwe), 玉米 (yùmǐ - jagung).",
+                    newWords = listOf(
+                        Word("w118_17", "土豆", "tǔdòu", "Kentang", "Kata Benda", "酸辣土豆丝是一道深受大家喜爱的家常菜。", "Suānlà tǔdòu sī shì yí dào shēnshòu dàjiā xǐ'ài de jiāchángcài.", "Tumis irisan kentang asam pedas adalah masakan rumahan yang sangat digemari.", hskLevel = 5),
+                        Word("w118_18", "意味着", "yìwèizhe", "Berarti / menandakan", "Kata Kerja", "毕业不仅意味着结束更意味着全新的开始。", "Bìyè bùjǐn yìwèizhe jiéshù gèng yìwèizhe quánxīn de kāishǐ.", "Kelulusan bukan hanya berarti akhir, melainkan menandakan awal yang baru.", hskLevel = 5),
+                        Word("w118_19", "油条", "yóutiáo", "Cakwe", "Kata Benda", "刚出锅的油条金黄酥脆配豆浆绝配。", "Gāng chūguō de yóutiáo jīnhuáng sūcuì pèi dòujiāng juépèi.", "Cakwe yang baru diangkat dari wajan kuning renyah, paduan sempurna dengan susu kedelai.", hskLevel = 5),
+                        Word("w118_20", "玉米", "yùmǐ", "Jagung", "Kata Benda", "农田里成熟的玉米颗粒饱满颜色金黄。", "Nóngtián lǐ chéngshú de yùmǐ kēlì bǎomǎn yánsè jīnhuáng.", "Jagung yang matang di ladang bijinya penuh berisi dan berwarna kuning keemasan.", hskLevel = 5)
+                    ),
+                    exercises = bab118Stage5Part1Exercises,
+                    exercisesPart1 = bab118Stage5Part1Exercises,
+                    exercisesPart2 = bab118Stage5Part2Exercises
+                )
+            )
+        ),
+        UnitCourse(
+            id = "unit_119",
+            unitNumber = 119,
+            title = "Seni Memasak, Jamuan & Cita Rasa Kuliner",
+            subtitle = "Teknik memasak, kuliner, kudapan, cita rasa, hidangan penutup, dan jamuan",
+            bannerTitle = "Seni Memasak & Kuliner",
+            emoji = "",
+            level = "Level 119 (HSK 5)",
+            story = LearningRepository.stories.first(),
+            nodes = listOf(
+                PathNode("u119_n1", "Kuliner, Tumis, Kudapan & Nasi Kotak", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u119_l1"),
+                PathNode("u119_n2", "Perjuangan, Cita Rasa, Pangan & Mawar", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u119_l2"),
+                PathNode("u119_n3", "Lezat, Masak, Barbekyu & Konsumsi", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u119_l3"),
+                PathNode("u119_n4", "Hidangan Manis, Masakan Barat & Diet", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u119_l4"),
+                PathNode("u119_n5", "Goreng, Rebus, Makanan Pokok & Ketua", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u119_l5"),
+                PathNode("u119_n6", "Kuis Cerita Bab 119", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u119_l1"),
+                PathNode("u119_n7", "Review & Checkpoint Bab 119", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u119_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u119_l1",
+                    title = "Industri Kuliner, Menumis, Kudapan & Nasi Kotak",
+                    subtitle = "Kosakata 餐饮, 炒, 点心, dan 盒饭",
+                    grammarNote = "Dunia kuliner: 餐饮 (cānyǐn - kuliner/katering), 炒 (chǎo - menumis), 点心 (diǎnxin - kudapan/dimsum), 盒饭 (héfàn - nasi kotak).",
+                    newWords = listOf(
+                        Word("w119_1", "餐饮", "cānyǐn", "Kuliner / katering", "Kata Benda", "这条商业街的特色餐饮行业非常发达。", "Zhè tiáo shāngyèjiē de tèsè cānyǐn hángyè fēicháng fādá.", "Industri kuliner khas di jalan perbelanjaan ini berkembang sangat pesat.", hskLevel = 5),
+                        Word("w119_2", "炒", "chǎo", "Menumis", "Kata Kerja", "妈妈用蒜蓉炒的青菜清脆爽口。", "Māma yòng suànróng chǎo de qīngcài qīngcuì shuǎngkǒu.", "Sayur hijau yang ditumis ibu dengan bawang putih terasa renyah dan segar.", hskLevel = 5),
+                        Word("w119_3", "点心", "diǎnxin", "Kudapan / dimsum", "Kata Benda", "下午茶时间我们品尝了几款精致的中式点心。", "Xiàwǔchá shíjiān wǒmen pǐncháng le jǐ kuǎn jīngzhì de Zhōngshì diǎnxin.", "Saat waktu teh sore kami mencicipi beberapa jenis kudapan Tionghoa yang cantik.", hskLevel = 5),
+                        Word("w119_4", "盒饭", "héfàn", "Nasi kotak", "Kata Benda", "中午工作太忙时许多上班族会买一份盒饭。", "Zhōngwǔ gōngzuò tài máng shí xǔduō shàngbānzú huì mǎi yí fèn héfàn.", "Saat pekerjaan siang terlalu sibuk, banyak pekerja kantoran membeli seporsi nasi kotak.", hskLevel = 5)
+                    ),
+                    exercises = bab119Stage1Part1Exercises,
+                    exercisesPart1 = bab119Stage1Part1Exercises,
+                    exercisesPart2 = bab119Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u119_l2",
+                    title = "Ketekunan, Cita Rasa, Bahan Pangan & Mawar",
+                    subtitle = "Kosakata 艰苦, 口味, 粮食, dan 玫瑰",
+                    grammarNote = "Selera & pangan: 艰苦 (jiānkǔ - berat/perjuangan), 口味 (kǒuwèi - cita rasa/selera), 粮食 (liángshi - bahan pangan), 玫瑰 (méigui - bunga mawar).",
+                    newWords = listOf(
+                        Word("w119_5", "艰苦", "jiānkǔ", "Berat / penuh perjuangan", "Kata Sifat", "经过多年艰苦奋斗他终于创办了自己的餐厅。", "Jīngguò duōnián jiānkǔ fèndòu tā zhōngyú chuàngbàn le zìjǐ de cāntīng.", "Setelah bertahun-tahun berjuang keras, ia akhirnya mendirikan restorannya sendiri.", hskLevel = 5),
+                        Word("w119_6", "口味", "kǒuwèi", "Cita rasa / selera", "Kata Benda", "不同地区的居民在饮食口味上各有特色。", "Bùtóng dìqū de jūmín zài yǐnshí kǒuwèi shang gè yǒu tèsè.", "Penduduk dari berbagai daerah memiliki ciri khas masing-masing dalam cita rasa makanan.", hskLevel = 5),
+                        Word("w119_7", "粮食", "liángshi", "Bahan pangan", "Kata Benda", "我们从小就应该养成珍惜粮食不浪费的好习惯。", "Wǒmen cóngxiǎo jiù yīnggāi yǎngchéng zhēnxī liángshi bù làngfèi de hǎoxíguàn.", "Sejak kecil kita harus membiasakan diri menghargai bahan pangan dan tidak membuang makanan.", hskLevel = 5),
+                        Word("w119_8", "玫瑰", "méigui", "Bunga mawar", "Kata Benda", "晚宴餐桌中央摆放着一束鲜艳的红玫瑰。", "Wǎnyàn cānzhuō zhōngyāng bǎifàng zhe yí shù xiānyàn de hóng méigui.", "Di tengah meja jamuan makan malam terpasang seikat bunga mawar merah yang segar.", hskLevel = 5)
+                    ),
+                    exercises = bab119Stage2Part1Exercises,
+                    exercisesPart1 = bab119Stage2Part1Exercises,
+                    exercisesPart2 = bab119Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u119_l3",
+                    title = "Kelezatan, Memasak, Barbekyu & Kelayakan Pangan",
+                    subtitle = "Kosakata 美味, 烧, 烧烤, dan 食用",
+                    grammarNote = "Olah masakan: 美味 (měiwèi - lezat), 烧 (shāo - memasak/mendidihkan), 烧烤 (shāokǎo - barbekyu), 食用 (shíyòng - dikonsumsi/pangan).",
+                    newWords = listOf(
+                        Word("w119_9", "美味", "měiwèi", "Lezat / kelezatan", "Kata Sifat", "奶奶亲手做的红烧肉是我记忆中最美味的菜。", "Nǎinai qīnshǒu zuò de hóngshāoròu shì wǒ jìyì zhōng zuì měiwèi de cài.", "Daging semur buatan tangan nenek adalah hidangan paling lezat dalam ingatanku.", hskLevel = 5),
+                        Word("w119_10", "烧", "shāo", "Memasak / mendidihkan", "Kata Kerja", "客人快到了请先烧一壶热水泡茶。", "Kèrén kuài dào le qǐng xiān shāo yì hú rèshuǐ pàochá.", "Tamu sebentar lagi tiba, tolong rebus dulu satu teko air panas untuk menyeduh teh.", hskLevel = 5),
+                        Word("w119_11", "烧烤", "shāokǎo", "Barbekyu / panggang", "Kata Benda", "周末我们和好友在郊外营地举办了烧烤聚会。", "Zhōumò wǒmen hé hǎoyǒu zài jiāowài yíngdì jǔbàn le shāokǎo jùhuì.", "Akhir pekan kami bersama sahabat mengadakan acara kumpul barbekyu di perkemahan pinggiran kota.", hskLevel = 5),
+                        Word("w119_12", "食用", "shíyòng", "Dikonsumsi / layak makan", "Kata Kerja", "请务必确认食品保质期后再放心食用。", "Qǐng wùbì quèrèn shípǐn bǎozhìqī hòu zài fàngxīn shíyòng.", "Harap pastikan memeriksa tanggal kedaluwarsa makanan sebelum dikonsumsi dengan tenang.", hskLevel = 5)
+                    ),
+                    exercises = bab119Stage3Part1Exercises,
+                    exercisesPart1 = bab119Stage3Part1Exercises,
+                    exercisesPart2 = bab119Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u119_l4",
+                    title = "Hidangan Manis, Masakan Barat, Kesan & Pola Makan",
+                    subtitle = "Kosakata 甜品, 西餐, 显得, dan 饮食",
+                    grammarNote = "Gaya kuliner: 甜品 (tiánpǐn - hidangan penutup manis), 西餐 (xīcān - masakan Barat), 显得 (xiǎnde - tampak/terlihat), 饮食 (yǐnshí - pola makan).",
+                    newWords = listOf(
+                        Word("w119_13", "甜品", "tiánpǐn", "Hidangan penutup manis", "Kata Benda", "这家甜品店的芒果布丁甜而不腻。", "Zhè jiā tiánpǐn diàn de mángguǒ bùdīng tián'érbúnì.", "Puding mangga di toko hidangan penutup ini manis tanpa membuat enek.", hskLevel = 5),
+                        Word("w119_14", "西餐", "xīcān", "Masakan Barat", "Kata Benda", "今晚我们决定去尝试一家新开的意式西餐。", "Jīnwǎn wǒmen juédìng qù chángshì yì jiā xīnkāi de Yìshì xīcān.", "Malam ini kami memutuskan mencoba sebuah restoran masakan Barat gaya Italia yang baru buka.", hskLevel = 5),
+                        Word("w119_15", "显得", "xiǎnde", "Tampak / terlihat", "Kata Kerja", "穿上这件浅色外套后她显得格外有精神。", "Chuān shang zhè jiàn qiǎnsè wàitào hòu tā xiǎnde géwài yǒu jīngshen.", "Setelah mengenakan jaket warna cerah ini, ia tampak luar biasa bersemangat.", hskLevel = 5),
+                        Word("w119_16", "饮食", "yǐnshí", "Pola makan / kuliner", "Kata Benda", "保持均衡饮食是预防疾病维护健康的基础。", "Bǎochí jūnhéng yǐnshí shì yùfáng jíbìng wéihù jiànkāng de jīchǔ.", "Menjaga pola makan seimbang adalah dasar mencegah penyakit dan memelihara kesehatan.", hskLevel = 5)
+                    ),
+                    exercises = bab119Stage4Part1Exercises,
+                    exercisesPart1 = bab119Stage4Part1Exercises,
+                    exercisesPart2 = bab119Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u119_l5",
+                    title = "Menggoreng, Merebus, Makanan Pokok & Ketua",
+                    subtitle = "Kosakata 炸, 煮, 主食, dan 主席",
+                    grammarNote = "Teknik dapur & forum: 炸 (zhá - menggoreng rendam), 煮 (zhǔ - merebus), 主食 (zhǔshí - makanan pokok), 主席 (zhǔxí - ketua).",
+                    newWords = listOf(
+                        Word("w119_17", "炸", "zhá", "Menggoreng rendam", "Kata Kerja", "油炸食品虽然香脆可口但平时要少吃。", "Yóuzhá shípǐn suīrán xiāngcuì kěkǒu dàn píngshí yào shǎo chī.", "Makanan yang digoreng rendam memang renyah dan enak, tetapi sehari-hari sebaiknya dikurangi.", hskLevel = 5),
+                        Word("w119_18", "煮", "zhǔ", "Merebus", "Kata Kerja", "水烧开之后再把饺子下进锅里煮。", "Shuǐ shāokāi zhīhòu zài bǎ jiǎozi xià jìn guō lǐ zhǔ.", "Setelah air mendidih, barulah masukkan pangsit ke dalam panci untuk direbus.", hskLevel = 5),
+                        Word("w119_19", "主食", "zhǔshí", "Makanan pokok", "Kata Benda", "南方人多以米饭为主食，北方人则爱吃面食。", "Nánfāngrén duō yǐ mǐfàn wéi zhǔshí, běifāngrén zé ài chī miànshí.", "Penduduk selatan umumnya menjadikan nasi sebagai makanan pokok, sedangkan utara gemar olahan tepung.", hskLevel = 5),
+                        Word("w119_20", "主席", "zhǔxí", "Ketua", "Kata Benda", "会议开始时协会主席发表了热情洋溢的致辞。", "Huìyì kāishǐ shí xiéhuì zhǔxí fābiǎo le rèqíng yángyì de zhìcí.", "Saat rapat dimulai, ketua asosiasi menyampaikan pidato sambutan yang penuh semangat.", hskLevel = 5)
+                    ),
+                    exercises = bab119Stage5Part1Exercises,
+                    exercisesPart1 = bab119Stage5Part1Exercises,
+                    exercisesPart2 = bab119Stage5Part2Exercises
+                )
+            )
         )
     )
 }
