@@ -1084,6 +1084,102 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                     exercisesPart2 = bab116Stage5Part2Exercises
                 )
             )
+        ),
+        UnitCourse(
+            id = "unit_117",
+            unitNumber = 117,
+            title = "Perabotan, Peralatan Rumah & Kerapian",
+            subtitle = "Furnitur, perkakas dapur, elektronik rumah tangga, barang harian, dan penataan rapi",
+            bannerTitle = "Perabotan & Kerapian",
+            emoji = "",
+            level = "Level 117 (HSK 5)",
+            story = LearningRepository.stories.first(),
+            nodes = listOf(
+                PathNode("u117_n1", "Selimut, Seprai & Peralatan Listrik", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u117_l1"),
+                PathNode("u117_n2", "Lemari, Panci, Hotpot & Elektronik", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u117_l2"),
+                PathNode("u117_n3", "Syarat, Memiliki, Saku & Naga", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u117_l3"),
+                PathNode("u117_n4", "Baskom, Lengkap & Kebutuhan Harian", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u117_l4"),
+                PathNode("u117_n5", "Siaran, Lampu Meja, Rapi & Utuh", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u117_l5"),
+                PathNode("u117_n6", "Kuis Cerita Bab 117", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u117_l1"),
+                PathNode("u117_n7", "Review & Checkpoint Bab 117", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u117_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u117_l1",
+                    title = "Perlengkapan Tidur & Peralatan Listrik",
+                    subtitle = "Kosakata 被子, 采用, 床单, dan 电器",
+                    grammarNote = "Kenyamanan rumah: 被子 (bèizi - selimut), 采用 (cǎiyòng - menerapkan/memakai), 床单 (chuángdān - seprai), 电器 (diànqì - peralatan listrik).",
+                    newWords = listOf(
+                        Word("w117_1", "被子", "bèizi", "Selimut", "Kata Benda", "天气变冷了，晚上要盖厚被子。", "Tiānqì biàn lěng le, wǎnshang yào gài hòu bèizi.", "Cuaca mulai dingin, malam hari harus memakai selimut tebal.", hskLevel = 5),
+                        Word("w117_2", "采用", "cǎiyòng", "Menerapkan / memakai", "Kata Kerja", "这款新家具采用了天然环保木材。", "Zhè kuǎn xīn jiājù cǎiyòng le tiānrán huánbǎo mùcái.", "Perabotan baru ini menggunakan kayu alami yang ramah lingkungan.", hskLevel = 5),
+                        Word("w117_3", "床单", "chuángdān", "Seprai", "Kata Benda", "酒店每天都会更换干净的白色床单。", "Jiǔdiàn měitiān dōu huì gēnghuàn gānjìng de báisè chuángdān.", "Hotel setiap hari mengganti seprai putih yang bersih.", hskLevel = 5),
+                        Word("w117_4", "电器", "diànqì", "Peralatan listrik", "Kata Benda", "出门前请务必关闭家里所有的电器。", "Chūmén qián qǐng wùbì guānbì jiālǐ suǒyǒu de diànqì.", "Sebelum keluar rumah, harap pastikan mematikan semua peralatan listrik.", hskLevel = 5)
+                    ),
+                    exercises = bab117Stage1Part1Exercises,
+                    exercisesPart1 = bab117Stage1Part1Exercises,
+                    exercisesPart2 = bab117Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u117_l2",
+                    title = "Lemari, Perkakas Dapur & Elektronik Rumah",
+                    subtitle = "Kosakata 柜子, 锅, 火锅, dan 家电",
+                    grammarNote = "Dapur & penyimpanan: 柜子 (guìzi - lemari), 锅 (guō - panci/wajan), 火锅 (huǒguō - hotpot), 家电 (jiādiàn - elektronik rumah tangga).",
+                    newWords = listOf(
+                        Word("w117_5", "柜子", "guìzi", "Lemari", "Kata Benda", "请把洗干净的碗放回厨房柜子里。", "Qǐng bǎ xǐ gānjìng de wǎn fàng huí chúfáng guìzi lǐ.", "Tolong masukkan kembali mangkuk yang sudah dicuci bersih ke dalam lemari dapur.", hskLevel = 5),
+                        Word("w117_6", "锅", "guō", "Panci / wajan", "Kata Benda", "爸爸用新买的铁锅炒了两道拿手菜。", "Bàba yòng xīn mǎi de tiě guō chǎo le liǎng dào náshǒucài.", "Ayah memakai wajan besi yang baru dibeli untuk menumis dua hidangan andalan.", hskLevel = 5),
+                        Word("w117_7", "火锅", "huǒguō", "Hotpot", "Kata Benda", "冬天和朋友一起吃热气腾腾的火锅最开心。", "Dōngtiān hé péngyou yìqǐ chī rèqìténgténg de huǒguō zuì kāixīn.", "Saat musim dingin makan hotpot yang mengepul hangat bersama teman paling menyenangkan.", hskLevel = 5),
+                        Word("w117_8", "家电", "jiādiàn", "Elektronik rumah tangga", "Kata Benda", "如今越来越多家庭选购智能节能家电。", "Rújīn yuèláiyuè duō jiātíng xuǎngòu zhìnéng jiénéng jiādiàn.", "Kini semakin banyak keluarga memilih elektronik rumah tangga pintar dan hemat energi.", hskLevel = 5)
+                    ),
+                    exercises = bab117Stage2Part1Exercises,
+                    exercisesPart1 = bab117Stage2Part1Exercises,
+                    exercisesPart2 = bab117Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u117_l3",
+                    title = "Kualifikasi, Nilai, Saku & Simbol Naga",
+                    subtitle = "Kosakata 具备, 具有, 口袋, dan 龙",
+                    grammarNote = "Kepemilikan formal & benda harian: 具备 (jùbèi - memiliki syarat/dilengkapi), 具有 (jùyǒu - memiliki/mengandung), 口袋 (kǒudai - saku), 龙 (lóng - naga).",
+                    newWords = listOf(
+                        Word("w117_9", "具备", "jùbèi", "Memiliki syarat / dilengkapi", "Kata Kerja", "优秀的设计师需要具备丰富的审美能力。", "Yōuxiù de shèjìshī xūyào jùbèi fēngfù de shěnměi nénglì.", "Desainer yang unggul perlu memiliki kemampuan estetika yang kaya.", hskLevel = 5),
+                        Word("w117_10", "具有", "jùyǒu", "Memiliki / mengandung", "Kata Kerja", "这座古老的木质建筑具有极高历史价值。", "Zhè zuò gǔlǎo de mùzhì jiànzhù jùyǒu jí gāo lìshǐ jiàzhí.", "Bangunan kayu kuno ini memiliki nilai sejarah yang sangat tinggi.", hskLevel = 5),
+                        Word("w117_11", "口袋", "kǒudai", "Saku / kantong", "Kata Benda", "他从外套口袋里掏出了一把钥匙。", "Tā cóng wàitào kǒudai lǐ tāochū le yì bǎ yàoshi.", "Ia mengeluarkan sebuah kunci dari dalam saku jaketnya.", hskLevel = 5),
+                        Word("w117_12", "龙", "lóng", "Naga", "Kata Benda", "在传统文化中龙象征着吉祥与力量。", "Zài chuántǒng wénhuà zhōng lóng xiàngzhēng zhe jíxiáng yǔ lìliàng.", "Dalam budaya tradisional, naga melambangkan keberuntungan dan kekuatan.", hskLevel = 5)
+                    ),
+                    exercises = bab117Stage3Part1Exercises,
+                    exercisesPart1 = bab117Stage3Part1Exercises,
+                    exercisesPart2 = bab117Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u117_l4",
+                    title = "Wadah, Kelengkapan, Kebutuhan Harian & Kecocokan",
+                    subtitle = "Kosakata 盆, 齐, 日用品, dan 适用",
+                    grammarNote = "Keseharian rumah: 盆 (pén - baskom/pot), 齐 (qí - rapi/lengkap), 日用品 (rìyòngpǐn - kebutuhan harian), 适用 (shìyòng - cocok/berlaku).",
+                    newWords = listOf(
+                        Word("w117_13", "盆", "pén", "Baskom / pot", "Kata Benda", "阳台上种着好几盆翠绿的盆栽植物。", "Yángtái shang zhòngzhe hǎo jǐ pén cuìlǜ de pénzāi zhíwù.", "Di balkon tertanam beberapa pot tanaman hias berwarna hijau zamrud.", hskLevel = 5),
+                        Word("w117_14", "齐", "qí", "Rapi / lengkap", "Kata Sifat", "所有参会人员都已经到齐，会议现在开始。", "Suǒyǒu cānhuì rényuán dōu yǐjīng dào qí, huìyì xiànzài kāishǐ.", "Seluruh peserta rapat sudah hadir lengkap, rapat dimulai sekarang.", hskLevel = 5),
+                        Word("w117_15", "日用品", "rìyòngpǐn", "Kebutuhan harian", "Kata Benda", "楼下的便利店可以买到各种常用日用品。", "Lóuxià de biànlìdiàn kěyǐ mǎidào gèzhǒng chángyòng rìyòngpǐn.", "Minimarket di lantai bawah menjual berbagai barang kebutuhan harian.", hskLevel = 5),
+                        Word("w117_16", "适用", "shìyòng", "Cocok / berlaku", "Kata Sifat", "这条新规定适用于公司全体正式员工。", "Zhè tiáo xīn guīdìng shìyòng yú gōngsī quántǐ zhèngshì yuángōng.", "Peraturan baru ini berlaku bagi seluruh karyawan tetap perusahaan.", hskLevel = 5)
+                    ),
+                    exercises = bab117Stage4Part1Exercises,
+                    exercisesPart1 = bab117Stage4Part1Exercises,
+                    exercisesPart2 = bab117Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u117_l5",
+                    title = "Siaran, Lampu Meja, Kerapian & Durasi Utuh",
+                    subtitle = "Kosakata 收看, 台灯, 整齐, dan 整整",
+                    grammarNote = "Penataan ruang & waktu: 收看 (shōukàn - menonton siaran), 台灯 (táidēng - lampu meja), 整齐 (zhěngqí - rapi/teratur), 整整 (zhěngzhěng - utuh/penuh).",
+                    newWords = listOf(
+                        Word("w117_17", "收看", "shōukàn", "Menonton siaran", "Kata Kerja", "感谢各位观众朋友准时收看今晚的新闻。", "Gǎnxiè gèwèi guānzhòng péngyou zhǔnshí shōukàn jīnwǎn de xīnwén.", "Terima kasih kepada para pemirsa yang tepat waktu menonton siaran berita malam ini.", hskLevel = 5),
+                        Word("w117_18", "台灯", "táidēng", "Lampu meja", "Kata Benda", "晚上看书时记得打开书桌上的护眼台灯。", "Wǎnshang kànshū shí jìde dǎkāi shūzhuō shang de hùyǎn táidēng.", "Saat membaca buku di malam hari, ingat nyalakan lampu meja pelindung mata di meja belajar.", hskLevel = 5),
+                        Word("w117_19", "整齐", "zhěngqí", "Rapi / teratur", "Kata Sifat", "书架上的每一本书都摆放得非常整齐。", "Shūjià shang de měi yì běn shū dōu bǎifàng de fēicháng zhěngqí.", "Setiap buku di atas rak ditata dengan sangat rapi dan teratur.", hskLevel = 5),
+                        Word("w117_20", "整整", "zhěngzhěng", "Utuh / penuh", "Kata Keterangan", "为了整理新家我们连续忙碌了整整两天。", "Wèile zhěnglǐ xīnjiā wǒmen liánxù mánglù le zhěngzhěng liǎng tiān.", "Demi merapikan rumah baru, kami sibuk terus-menerus selama dua hari penuh.", hskLevel = 5)
+                    ),
+                    exercises = bab117Stage5Part1Exercises,
+                    exercisesPart1 = bab117Stage5Part1Exercises,
+                    exercisesPart2 = bab117Stage5Part2Exercises
+                )
+            )
         )
     )
 }
