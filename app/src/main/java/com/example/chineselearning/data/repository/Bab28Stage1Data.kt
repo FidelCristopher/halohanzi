@@ -19,7 +19,7 @@ val bab28Stage1Part1Exercises = listOf(
         audioToSpeak = "比",
         pictureOptions = listOf(
             PictureOption("u28_s1_p1_opt1", "perbandingan", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u28_s1_p1_opt2", "paling", "", R.drawable.ic_gram_superlative_podium, false),
+            PictureOption("u28_s1_p1_opt2", "paling", "", R.drawable.art_gram_podium, false),
             PictureOption("u28_s1_p1_opt3", "derajat", "", R.drawable.art_gram_speedometer, false),
             PictureOption("u28_s1_p1_opt4", "waktu", "", R.drawable.art_gram_future, false)
         )
@@ -108,7 +108,7 @@ val bab28Stage1Part1Exercises = listOf(
         correctAnswer = "paling",
         audioToSpeak = "最",
         pictureOptions = listOf(
-            PictureOption("u28_s1_p1_opt7_1", "paling", "", R.drawable.ic_gram_superlative_podium, true),
+            PictureOption("u28_s1_p1_opt7_1", "paling", "", R.drawable.art_gram_podium, true),
             PictureOption("u28_s1_p1_opt7_2", "skala banding", "", R.drawable.art_gram_compare_scale, false),
             PictureOption("u28_s1_p1_opt7_3", "kecepatan", "", R.drawable.art_gram_speedometer, false),
             PictureOption("u28_s1_p1_opt7_4", "arah", "", R.drawable.ic_gram_manner_running, false)
@@ -170,7 +170,7 @@ val bab28Stage1Part2Exercises = listOf(
         audioToSpeak = "比",
         pictureOptions = listOf(
             PictureOption("u28_s1_p2_opt1", "perbandingan", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u28_s1_p2_opt2", "podium", "", R.drawable.ic_gram_superlative_podium, false),
+            PictureOption("u28_s1_p2_opt2", "podium", "", R.drawable.art_gram_podium, false),
             PictureOption("u28_s1_p2_opt3", "kecepatan", "", R.drawable.art_gram_speedometer, false),
             PictureOption("u28_s1_p2_opt4", "waktu", "", R.drawable.art_gram_future, false)
         )
@@ -259,7 +259,7 @@ val bab28Stage1Part2Exercises = listOf(
         correctAnswer = "paling",
         audioToSpeak = "最",
         pictureOptions = listOf(
-            PictureOption("u28_s1_p2_opt7_1", "paling", "", R.drawable.ic_gram_superlative_podium, true),
+            PictureOption("u28_s1_p2_opt7_1", "paling", "", R.drawable.art_gram_podium, true),
             PictureOption("u28_s1_p2_opt7_2", "skala", "", R.drawable.art_gram_compare_scale, false),
             PictureOption("u28_s1_p2_opt7_3", "derajat", "", R.drawable.art_gram_speedometer, false),
             PictureOption("u28_s1_p2_opt7_4", "berjalan", "", R.drawable.ic_gram_manner_running, false)

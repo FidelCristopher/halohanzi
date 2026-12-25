@@ -169,7 +169,7 @@ val bab43Stage2Part2Exercises = listOf(
         correctAnswer = "email",
         audioToSpeak = "邮件",
         pictureOptions = listOf(
-            PictureOption("u43_s2_p2_opt1", "email", "", R.drawable.ic_work_computer, true),
+            PictureOption("u43_s2_p2_opt1", "email", "", R.drawable.art_work_computer, true),
             PictureOption("u43_s2_p2_opt2", "surat", "", R.drawable.art_edu_notebook, false),
             PictureOption("u43_s2_p2_opt3", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u43_s2_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
@@ -260,7 +260,7 @@ val bab43Stage2Part2Exercises = listOf(
         audioToSpeak = "封",
         pictureOptions = listOf(
             PictureOption("u43_s2_p2_opt7_1", "pucuk surat", "", R.drawable.art_edu_notebook, true),
-            PictureOption("u43_s2_p2_opt7_2", "komputer", "", R.drawable.ic_work_computer, false),
+            PictureOption("u43_s2_p2_opt7_2", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u43_s2_p2_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u43_s2_p2_opt4", "kakek", "", R.drawable.art_fam_grandfather, false)
         )

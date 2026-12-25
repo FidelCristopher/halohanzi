@@ -170,7 +170,7 @@ val bab14Stage5Part2Exercises = listOf(
         audioToSpeak = "电影院",
         pictureOptions = listOf(
             PictureOption("u14_s5_p2_opt1", "bioskop", "", R.drawable.ic_hobby_cinema, true),
-            PictureOption("u14_s5_p2_opt2", "toko", "", R.drawable.ic_shop_store, false),
+            PictureOption("u14_s5_p2_opt2", "toko", "", R.drawable.art_shop_store, false),
             PictureOption("u14_s5_p2_opt3", "sekolah", "", R.drawable.art_edu_school, false),
             PictureOption("u14_s5_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )

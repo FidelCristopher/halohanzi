@@ -108,7 +108,7 @@ val bab7Stage4Part1Exercises = listOf(
         correctAnswer = "masakan Tiongkok",
         audioToSpeak = "中国菜",
         pictureOptions = listOf(
-            PictureOption("u7_s4_p1_opt7_1", "masakan Tiongkok", "", R.drawable.ic_food_chinese_cuisine, true),
+            PictureOption("u7_s4_p1_opt7_1", "masakan Tiongkok", "", R.drawable.art_food_chinese_cuisine, true),
             PictureOption("u7_s4_p1_opt7_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u7_s4_p1_opt7_3", "buah-buahan", "", R.drawable.ic_food_fruits, false),
             PictureOption("u7_s4_p1_opt7_4", "air", "", R.drawable.art_food_water, false)

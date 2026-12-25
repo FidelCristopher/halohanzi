@@ -20,7 +20,7 @@ val bab19Stage5Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u19_s5_p1_opt1", "toilet", "", R.drawable.ic_loc_toilet, true),
             PictureOption("u19_s5_p1_opt2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u19_s5_p1_opt3", "hidangan", "", R.drawable.ic_food_chinese_cuisine, false),
+            PictureOption("u19_s5_p1_opt3", "hidangan", "", R.drawable.art_food_chinese_cuisine, false),
             PictureOption("u19_s5_p1_opt4", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
@@ -172,7 +172,7 @@ val bab19Stage5Part2Exercises = listOf(
             PictureOption("u19_s5_p2_opt1", "restoran", "", R.drawable.art_food_restaurant, true),
             PictureOption("u19_s5_p2_opt2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u19_s5_p2_opt3", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u19_s5_p2_opt4", "hidangan", "", R.drawable.ic_food_chinese_cuisine, false)
+            PictureOption("u19_s5_p2_opt4", "hidangan", "", R.drawable.art_food_chinese_cuisine, false)
         )
     ),
 

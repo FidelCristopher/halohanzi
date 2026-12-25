@@ -21,7 +21,7 @@ val bab28Stage5Part1Exercises = listOf(
             PictureOption("u28_s5_p1_opt1", "sudah", "", R.drawable.art_gram_future, true),
             PictureOption("u28_s5_p1_opt2", "kecepatan", "", R.drawable.art_gram_speedometer, false),
             PictureOption("u28_s5_p1_opt3", "skala", "", R.drawable.art_gram_compare_scale, false),
-            PictureOption("u28_s5_p1_opt4", "podium", "", R.drawable.ic_gram_superlative_podium, false)
+            PictureOption("u28_s5_p1_opt4", "podium", "", R.drawable.art_gram_podium, false)
         )
     ),
 
@@ -172,7 +172,7 @@ val bab28Stage5Part2Exercises = listOf(
             PictureOption("u28_s5_p2_opt1", "sedang berlangsung", "", R.drawable.art_gram_future, true),
             PictureOption("u28_s5_p2_opt2", "kecepatan", "", R.drawable.art_gram_speedometer, false),
             PictureOption("u28_s5_p2_opt3", "timbangan", "", R.drawable.art_gram_compare_scale, false),
-            PictureOption("u28_s5_p2_opt4", "podium", "", R.drawable.ic_gram_superlative_podium, false)
+            PictureOption("u28_s5_p2_opt4", "podium", "", R.drawable.art_gram_podium, false)
         )
     ),
 
@@ -262,7 +262,7 @@ val bab28Stage5Part2Exercises = listOf(
             PictureOption("u28_s5_p2_opt7_1", "sudah", "", R.drawable.art_gram_future, true),
             PictureOption("u28_s5_p2_opt7_2", "kecepatan", "", R.drawable.art_gram_speedometer, false),
             PictureOption("u28_s5_p2_opt7_3", "timbangan", "", R.drawable.art_gram_compare_scale, false),
-            PictureOption("u28_s5_p2_opt7_4", "podium", "", R.drawable.ic_gram_superlative_podium, false)
+            PictureOption("u28_s5_p2_opt7_4", "podium", "", R.drawable.art_gram_podium, false)
         )
     ),
 

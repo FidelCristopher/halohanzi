@@ -21,7 +21,7 @@ val bab28Stage3Part1Exercises = listOf(
             PictureOption("u28_s3_p1_opt1", "sebegini", "", R.drawable.ic_gram_manner_so_much, true),
             PictureOption("u28_s3_p1_opt2", "waktu", "", R.drawable.art_gram_future, false),
             PictureOption("u28_s3_p1_opt3", "skala", "", R.drawable.art_gram_compare_scale, false),
-            PictureOption("u28_s3_p1_opt4", "podium", "", R.drawable.ic_gram_superlative_podium, false)
+            PictureOption("u28_s3_p1_opt4", "podium", "", R.drawable.art_gram_podium, false)
         )
     ),
 
