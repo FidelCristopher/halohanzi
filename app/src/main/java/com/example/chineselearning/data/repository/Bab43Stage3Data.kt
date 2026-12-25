@@ -19,7 +19,7 @@ val bab43Stage3Part1Exercises = listOf(
         audioToSpeak = "邮箱",
         pictureOptions = listOf(
             PictureOption("u43_s3_p1_opt1", "inbox surel", "", R.drawable.art_work_office, true),
-            PictureOption("u43_s3_p1_opt2", "komputer", "", R.drawable.ic_work_computer, false),
+            PictureOption("u43_s3_p1_opt2", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u43_s3_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u43_s3_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
@@ -108,7 +108,7 @@ val bab43Stage3Part1Exercises = listOf(
         correctAnswer = "menyalakan",
         audioToSpeak = "开机",
         pictureOptions = listOf(
-            PictureOption("u43_s3_p1_opt7_1", "menyalakan", "", R.drawable.ic_work_computer, true),
+            PictureOption("u43_s3_p1_opt7_1", "menyalakan", "", R.drawable.art_work_computer, true),
             PictureOption("u43_s3_p1_opt7_2", "telepon", "", R.drawable.ic_comm_phone, false),
             PictureOption("u43_s3_p1_opt3", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u43_s3_p1_opt4", "anak", "", R.drawable.art_child_girl, false)
@@ -170,7 +170,7 @@ val bab43Stage3Part2Exercises = listOf(
         audioToSpeak = "关机",
         pictureOptions = listOf(
             PictureOption("u43_s3_p2_opt1", "mematikan", "", R.drawable.ic_comm_phone, true),
-            PictureOption("u43_s3_p2_opt2", "komputer", "", R.drawable.ic_work_computer, false),
+            PictureOption("u43_s3_p2_opt2", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u43_s3_p2_opt3", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u43_s3_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )

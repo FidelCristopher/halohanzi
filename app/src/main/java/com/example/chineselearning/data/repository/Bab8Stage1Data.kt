@@ -169,7 +169,7 @@ val bab8Stage1Part2Exercises = listOf(
         correctAnswer = "toko",
         audioToSpeak = "商店",
         pictureOptions = listOf(
-            PictureOption("u8_s1_p2_opt1", "toko", "", R.drawable.ic_shop_store, true),
+            PictureOption("u8_s1_p2_opt1", "toko", "", R.drawable.art_shop_store, true),
             PictureOption("u8_s1_p2_opt2", "sekolah", "", R.drawable.art_edu_school, false),
             PictureOption("u8_s1_p2_opt3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u8_s1_p2_opt4", "kamar", "", R.drawable.art_fam_room, false)

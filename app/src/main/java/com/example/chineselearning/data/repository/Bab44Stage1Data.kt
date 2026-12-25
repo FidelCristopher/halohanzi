@@ -260,7 +260,7 @@ val bab44Stage1Part2Exercises = listOf(
         audioToSpeak = "卡",
         pictureOptions = listOf(
             PictureOption("u44_s1_p2_opt7_1", "kartu", "", R.drawable.ic_money_pouch, true),
-            PictureOption("u44_s1_p2_opt7_2", "toko", "", R.drawable.ic_shop_store, false),
+            PictureOption("u44_s1_p2_opt7_2", "toko", "", R.drawable.art_shop_store, false),
             PictureOption("u44_s1_p2_opt3", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u44_s1_p2_opt4", "anak", "", R.drawable.art_child_girl, false)
         )

@@ -170,7 +170,7 @@ val bab43Stage5Part2Exercises = listOf(
         audioToSpeak = "游戏",
         pictureOptions = listOf(
             PictureOption("u43_s5_p2_opt1", "game", "", R.drawable.ic_hobby_fun, true),
-            PictureOption("u43_s5_p2_opt2", "komputer", "", R.drawable.ic_work_computer, false),
+            PictureOption("u43_s5_p2_opt2", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u43_s5_p2_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u43_s5_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )

@@ -17,7 +17,7 @@ val bab55Stage1Part1Exercises = listOf(
         correctAnswer = "utama pokok",
         audioToSpeak = "主要",
         pictureOptions = listOf(
-            PictureOption("u55_s1_p1_opt1_1", "utama pokok", "", R.drawable.ic_gram_superlative_podium, true),
+            PictureOption("u55_s1_p1_opt1_1", "utama pokok", "", R.drawable.art_gram_podium, true),
             PictureOption("u55_s1_p1_opt1_2", "hujan", "", R.drawable.art_weather_rain, false),
             PictureOption("u55_s1_p1_opt1_3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u55_s1_p1_opt1_4", "dokter", "", R.drawable.art_person_dokter, false)

@@ -169,7 +169,7 @@ val bab12Stage2Part2Exercises = listOf(
         correctAnswer = "komputer",
         audioToSpeak = "电脑",
         pictureOptions = listOf(
-            PictureOption("u12_s2_p2_opt1", "komputer", "", R.drawable.ic_work_computer, true),
+            PictureOption("u12_s2_p2_opt1", "komputer", "", R.drawable.art_work_computer, true),
             PictureOption("u12_s2_p2_opt2", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u12_s2_p2_opt3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u12_s2_p2_opt4", "kursi", "", R.drawable.art_fam_chair, false)

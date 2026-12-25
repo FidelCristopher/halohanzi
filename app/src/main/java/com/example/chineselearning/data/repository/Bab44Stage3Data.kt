@@ -169,7 +169,7 @@ val bab44Stage3Part2Exercises = listOf(
         correctAnswer = "makanan pesan-antar",
         audioToSpeak = "外卖",
         pictureOptions = listOf(
-            PictureOption("u44_s3_p2_opt1", "makanan pesan-antar", "", R.drawable.ic_food_chinese_cuisine, true),
+            PictureOption("u44_s3_p2_opt1", "makanan pesan-antar", "", R.drawable.art_food_chinese_cuisine, true),
             PictureOption("u44_s3_p2_opt2", "barang bekas", "", R.drawable.ic_shop_goods, false),
             PictureOption("u44_s3_p2_opt3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u44_s3_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
@@ -260,7 +260,7 @@ val bab44Stage3Part2Exercises = listOf(
         audioToSpeak = "旧",
         pictureOptions = listOf(
             PictureOption("u44_s3_p2_opt7_1", "bekas / usang", "", R.drawable.ic_shop_goods, true),
-            PictureOption("u44_s3_p2_opt7_2", "makanan antar", "", R.drawable.ic_food_chinese_cuisine, false),
+            PictureOption("u44_s3_p2_opt7_2", "makanan antar", "", R.drawable.art_food_chinese_cuisine, false),
             PictureOption("u44_s3_p2_opt3", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u44_s3_p2_opt4", "anak", "", R.drawable.art_child_girl, false)
         )

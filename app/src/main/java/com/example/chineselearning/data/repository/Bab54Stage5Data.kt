@@ -101,7 +101,7 @@ val bab54Stage5Part1Exercises = listOf(
         correctAnswer = "misalnya",
         audioToSpeak = "比如",
         pictureOptions = listOf(
-            PictureOption("u54_s5_p1_opt7_1", "misalnya", "", R.drawable.ic_food_chinese_cuisine, true),
+            PictureOption("u54_s5_p1_opt7_1", "misalnya", "", R.drawable.art_food_chinese_cuisine, true),
             PictureOption("u54_s5_p1_opt7_2", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u54_s5_p1_opt7_3", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u54_s5_p1_opt7_4", "rumah", "", R.drawable.art_fam_home, false)

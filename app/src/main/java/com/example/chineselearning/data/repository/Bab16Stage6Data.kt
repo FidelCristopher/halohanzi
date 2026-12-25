@@ -20,7 +20,7 @@ val bab16Stage6Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u16_s6_p1_opt1", "rumah sakit", "", R.drawable.ic_med_hospital, true),
             PictureOption("u16_s6_p1_opt2", "sekolah", "", R.drawable.art_edu_school, false),
-            PictureOption("u16_s6_p1_opt3", "toko", "", R.drawable.ic_shop_store, false),
+            PictureOption("u16_s6_p1_opt3", "toko", "", R.drawable.art_shop_store, false),
             PictureOption("u16_s6_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),

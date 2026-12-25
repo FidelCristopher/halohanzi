@@ -17,7 +17,7 @@ val bab54Stage3Part1Exercises = listOf(
         correctAnswer = "sebaiknya",
         audioToSpeak = "最好",
         pictureOptions = listOf(
-            PictureOption("u54_s3_p1_opt1_1", "sebaiknya", "", R.drawable.ic_gram_superlative_podium, true),
+            PictureOption("u54_s3_p1_opt1_1", "sebaiknya", "", R.drawable.art_gram_podium, true),
             PictureOption("u54_s3_p1_opt1_2", "hujan", "", R.drawable.art_weather_rain, false),
             PictureOption("u54_s3_p1_opt1_3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u54_s3_p1_opt1_4", "murid", "", R.drawable.art_person_murid, false)

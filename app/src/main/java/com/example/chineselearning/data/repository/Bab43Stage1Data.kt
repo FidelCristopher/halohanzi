@@ -18,7 +18,7 @@ val bab43Stage1Part1Exercises = listOf(
         correctAnswer = "situs web",
         audioToSpeak = "网站",
         pictureOptions = listOf(
-            PictureOption("u43_s1_p1_opt1", "situs web", "", R.drawable.ic_work_computer, true),
+            PictureOption("u43_s1_p1_opt1", "situs web", "", R.drawable.art_work_computer, true),
             PictureOption("u43_s1_p1_opt2", "buku", "", R.drawable.art_edu_notebook, false),
             PictureOption("u43_s1_p1_opt3", "murid", "", R.drawable.art_person_murid, false),
             PictureOption("u43_s1_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
@@ -109,7 +109,7 @@ val bab43Stage1Part1Exercises = listOf(
         audioToSpeak = "电子书",
         pictureOptions = listOf(
             PictureOption("u43_s1_p1_opt7_1", "e-book", "", R.drawable.art_edu_notebook, true),
-            PictureOption("u43_s1_p1_opt7_2", "komputer", "", R.drawable.ic_work_computer, false),
+            PictureOption("u43_s1_p1_opt7_2", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u43_s1_p1_opt7_3", "anak", "", R.drawable.art_child_boy, false),
             PictureOption("u43_s1_p1_opt7_4", "guru", "", R.drawable.art_person_guru, false)
         )
