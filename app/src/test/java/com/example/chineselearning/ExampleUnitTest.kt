@@ -4,6 +4,7 @@ import com.example.chineselearning.data.model.ExerciseType
 import com.example.chineselearning.data.model.exercisePedagogicalTier
 import com.example.chineselearning.data.model.orderedPedagogically
 import com.example.chineselearning.data.repository.LearningRepository
+import com.example.chineselearning.ui.screens.derangeMatchPairs
 import org.junit.Assert.*
 import org.junit.Test
 
@@ -310,6 +311,44 @@ class ComprehensiveExerciseAuditTest {
 
         assertTrue(
             "Found ${violations.size} pedagogical ordering violations (Rule 20):\n" + violations.take(10).joinToString("\n"),
+            violations.isEmpty()
+        )
+    }
+
+    @Test
+    fun auditMatchPairsDerangement() {
+        val violations = mutableListOf<String>()
+        var totalMatchPairsExercises = 0
+
+        for (unit in LearningRepository.units) {
+            for (lesson in unit.lessons) {
+                val allExercises = lesson.exercisesPart1 + lesson.exercisesPart2 + lesson.exercisesPart3
+                for (ex in allExercises) {
+                    if (ex.type == ExerciseType.MATCH_PAIRS && ex.matchPairs.size > 1) {
+                        totalMatchPairsExercises++
+                        val left = ex.matchPairs
+                        val right = derangeMatchPairs(left, ex.id.hashCode())
+                        if (right.size != left.size) {
+                            violations.add("[${unit.id}/${ex.id}] deranged size mismatch: ${right.size} vs ${left.size}")
+                            continue
+                        }
+                        if (right.map { it.id }.toSet() != left.map { it.id }.toSet()) {
+                            violations.add("[${unit.id}/${ex.id}] deranged elements do not match left set")
+                            continue
+                        }
+                        for (i in left.indices) {
+                            if (right[i].id == left[i].id) {
+                                violations.add("[${unit.id}/${ex.id}] fixed point at index $i: ${left[i].id}")
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        assertTrue("Expected MATCH_PAIRS exercises to audit", totalMatchPairsExercises > 0)
+        assertTrue(
+            "Found ${violations.size} MATCH_PAIRS derangement violations (Rule 21):\n" + violations.take(10).joinToString("\n"),
             violations.isEmpty()
         )
     }

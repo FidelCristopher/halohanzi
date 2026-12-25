@@ -63,6 +63,25 @@ import kotlin.math.roundToInt
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 
+// Rule 21: Deterministic derangement shuffle for MATCH_PAIRS so no right-column item
+// ever sits directly beside its own left-column partner (right[i].id != left[i].id).
+fun derangeMatchPairs(pairs: List<MatchPairItem>, seed: Int): List<MatchPairItem> {
+    if (pairs.size <= 1) return pairs
+    val rng = kotlin.random.Random(seed)
+    val result = pairs.toMutableList()
+    // Sattolo's algorithm produces a deterministic cyclic derangement in O(n)
+    for (i in result.lastIndex downTo 1) {
+        val j = rng.nextInt(i) // strictly < i
+        val tmp = result[i]
+        result[i] = result[j]
+        result[j] = tmp
+    }
+    if (result.indices.any { i -> result[i].id == pairs[i].id }) {
+        return pairs.drop(1) + pairs.first()
+    }
+    return result
+}
+
 // Rule 18: Sticky snapshot for the bottom feedback banner so dismissing a correct
 // answer never recomposes as red/wrong during AnimatedContent exit transition.
 private data class AnswerFeedbackSnapshot(
@@ -136,22 +155,9 @@ fun LessonExerciseScreen(
     val hapticFeedback = LocalHapticFeedback.current
     var shuffledRightPairs by remember(exercise?.id) {
         val currEx = exercise
-        val fixedOrder = when (currEx?.id) {
-            "u1_p1_q8", "u1_l2_q7" -> listOf("saya", "halo", "dipanggil")
-            "u1_l2_p2_q3" -> listOf("orang", "(negara) Indonesia", "(negara)\nIndonesia", "guru", "adalah", "murid")
-            "u1_l3_p1_q9" -> listOf("(negara) Tiongkok", "kamu", "(pria) dia")
-            "u1_l3_p2_q10" -> listOf("dokter", "tidak, bukan", "sampai jumpa,\nselamat tinggal", "(perempuan)\ndia")
-            "u1_l4_p1_q6" -> listOf("(pria) dia", "(negara) Tiongkok", "kamu")
-            "u1_l4_p2_q6" -> listOf("(perempuan) dia", "tidak, bukan", "dokter", "sampai jumpa,\nselamat tinggal")
-            "u1_l5_p1_q5" -> listOf("dipanggil", "halo", "orang", "sampai jumpa,\nselamat tinggal")
-            "u1_l5_p2_q3" -> listOf("(pria) dia", "dokter", "tidak, bukan", "guru")
-            "u1_l5_p2_q6" -> listOf("murid", "(perempuan) dia", "adalah")
-            "u2_p1_q8" -> listOf("teman", "teman sekolah", "kata penanda jamak yang digunakan untuk kata ganti atau beberapa kat...")
-            else -> listOf("adalah", "guru", "(negara) Indonesia", "(negara)\nIndonesia", "orang", "murid")
-        }
         val pairs = currEx?.matchPairs ?: emptyList()
-        val sorted = pairs.sortedBy { fixedOrder.indexOf(it.translation).takeIf { idx -> idx >= 0 } ?: 99 }
-        mutableStateOf(sorted)
+        val deranged = derangeMatchPairs(pairs, currEx?.id?.hashCode() ?: 0)
+        mutableStateOf(deranged)
     }
 
     // Submission and Feedback state

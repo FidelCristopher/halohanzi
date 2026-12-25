@@ -251,12 +251,12 @@ Imports: `import com.example.chineselearning.data.model.*` and `import com.examp
 
 ---
 
-## 21. MANDAT SLOT KETIK AKTIF & BEBAS SPOILER PADA `PINYIN_KEYBOARD` (VISIBLE TYPED INPUT)
-**CRITICAL**: Pada seluruh soal bertipe `ExerciseType.PINYIN_KEYBOARD` (*"Ketik pinyin yang tepat"*):
-- **Rule 1 (Mandatory Visible Typing Slot)**: Setiap ketukan tombol keyboard Pinyin **WAJIB** langsung tampil secara visual di dalam slot ketik aktif (`typedPinyin` + kursor berkedip + garis bawah/kotak input jelas) di atas Hanzi target. **DILARANG** terjadi kondisi keyboard bisa ditekan tetapi huruf yang diketik tidak terlihat di layar.
-- **Rule 2 (Tone-Insensitive Slot Matching & Guaranteed Fallback)**: Pencocokan token `targetPinyin` terhadap `correctAnswer` **WAJIB** menormalkan tanda nada Pinyin (*strip tone diacritics*, mis. `àiren` → `airen`, `nǐhǎo` → `nihao`, `lǜ` → `lu`/`lv`), bukan perbandingan string mentah `cleanPy == answerClean`! Jika tidak ada token yang cocok persis (misal kosakata tunggal), wajib jatuh ke fallback slot aktif (minimal 1 slot ketik selalu tampil).
-- **Rule 3 (Zero-Spoiler Pinyin Prompt)**: Token Hanzi yang sedang diujikan pada slot ketik **DILARANG** menampilkan jawaban Pinyin aslinya (`àiren`, dll.) sebelum pengguna menekan *Periksa*.
-- **Rule 4 (Unit Test Verification)**: Wajib ada unit test di `ExampleUnitTest.kt` yang memverifikasi resolver slot `PINYIN_KEYBOARD` selalu menghasilkan tepat 1 slot ketik aktif untuk seluruh soal `PINYIN_KEYBOARD` lintas semua bab.
+## 21. MANDAT ANTI-BOCOR JAWABAN `MATCH_PAIRS` (DERANGEMENT SHUFFLE) & SLOT KETIK AKTIF `PINYIN_KEYBOARD`
+**CRITICAL**: Soal latihan tidak boleh membocorkan kunci jawaban secara visual maupun struktural sebelum siswa menekan **PERIKSA**, dan setiap ketikan keyboard wajib terlihat langsung:
+- **Rule 1 (`MATCH_PAIRS` Deterministic Derangement Shuffle)**: Kolom kanan pada seluruh soal `ExerciseType.MATCH_PAIRS` di seluruh bab (HSK 1–6) **WAJIB** diacak melalui `derangeMatchPairs(pairs, exercise.id.hashCode())` sehingga **ZERO item di kolom kanan duduk tepat sejajar dengan pasangannya di kolom kiri** (`right[i].id != left[i].id` untuk semua indeks `i` ketika `pairs.size > 1`). Dilarang memakai `fixedOrder` hard-coded yang hanya mengenali Bab 1.
+- **Rule 2 (`PINYIN_KEYBOARD` Visible Typing Slot & Zero Pinyin Leak)**: Pada soal `ExerciseType.PINYIN_KEYBOARD` (*"Ketik pinyin yang tepat"*), teks Pinyin target (termasuk versi bernada seperti `àiren` di atas `爱人`) **DILARANG** tampil sebelum siswa menekan **PERIKSA**. Posisi di atas Hanzi target wajib berupa slot ketikan interaktif (`typedPinyin` + garis bawah + kursor berkedip) yang menampilkan huruf yang sedang diketik secara langsung; pencocokan token `targetPinyin` terhadap `correctAnswer` wajib menormalkan tanda nada (*strip tone diacritics*, mis. `àiren` → `airen`) dengan fallback slot aktif yang terjamin.
+- **Rule 3 (`PINYIN_KEYBOARD` Shuffled Keyboard Keys & Full Key Coverage)**: Urutan tombol `keyboardKeys` wajib diacak secara deterministik (`keyboardKeys.shuffled(Random(exercise.id.hashCode()))`) agar huruf jawaban tidak tersusun berurutan, dan seluruh huruf pada `keyboardKeys` wajib tampil lengkap tanpa terpotong.
+- **Rule 4 (Automated Regression Test)**: Wajib ada unit test `auditMatchPairsDerangement()` dan verifikasi slot `PINYIN_KEYBOARD` di `ExampleUnitTest.kt` lintas seluruh bab.
 
 
 
