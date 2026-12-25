@@ -885,6 +885,491 @@ val hsk5UnitsPart2: List<UnitCourse> by lazy {
                     exercisesPart2 = bab154Stage5Part2Exercises
                 )
             )
+        ),
+        // BAB 155: Kebijaksanaan, Pengalaman & Refleksi Belajar (经验总结、智慧领悟与终身学习)
+        UnitCourse(
+            id = "unit_155",
+            unitNumber = 155,
+            title = "Kebijaksanaan, Pengalaman & Refleksi Belajar",
+            subtitle = "Pelajaran hidup, pengalaman berharga, wawasan, penguasaan keahlian, dan refleksi diri HSK 5",
+            bannerTitle = "Kebijaksanaan & Refleksi",
+            emoji = "🌟",
+            level = "Level 155 (HSK 5)",
+            story = stories.getOrElse(154) { stories.first() },
+            nodes = listOf(
+                PathNode("u155_n1", "Pusaka, Kemampuan & Pengalaman", Color(0xFF0F766E), NodeIconType.CAP, isCompleted = false, lessonId = "u155_l1"),
+                PathNode("u155_n2", "Wawasan, Refleksi & Klasik", Color(0xFF0F766E), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u155_l2"),
+                PathNode("u155_n3", "Pelatihan, Konsistensi & Pengalaman", Color(0xFF0F766E), NodeIconType.CAP, isCompleted = false, lessonId = "u155_l3"),
+                PathNode("u155_n4", "Penguasaan, Kebijaksanaan & Diri", Color(0xFF0F766E), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u155_l4"),
+                PathNode("u155_n5", "Kantor Pusat, Total & Optimal", Color(0xFF0F766E), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u155_l5"),
+                PathNode("u155_n6", "Kuis Cerita Bab 155", Color(0xFF0F766E), NodeIconType.BOOK, isCompleted = false, lessonId = "u155_l1"),
+                PathNode("u155_n7", "Review & Checkpoint Bab 155", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u155_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u155_l1",
+                    title = "Harta Berharga, Keterampilan, Kaca & Pengalaman Lampau",
+                    subtitle = "Kosakata 宝, 本领, 玻璃, dan 曾经",
+                    grammarNote = "Fondasi refleksi pengalaman: 宝 (bǎo - harta berharga/pusaka), 本领 (běnlǐng - keterampilan/kemampuan), 玻璃 (bōli - kaca), 曾经 (céngjīng - pernah).",
+                    newWords = listOf(
+                        Word("w155_1", "宝", "bǎo", "Harta berharga / pusaka", "Benda", "丰富的实践经验是人生最宝贵的财宝。", "Fēngfù de shíjiàn jīngyàn shì rénshēng zuì bǎoguì de cái bǎo.", "Pengalaman praktik yang kaya adalah harta paling berharga dalam hidup."),
+                        Word("w155_2", "本领", "běnlǐng", "Keterampilan / kemampuan", "Benda", "只有勤奋刻苦，才能练就过硬的本领。", "Zhǐyǒu qínfèn kèkǔ, cái néng liàn jiù guòyìng de běnlǐng.", "Hanya dengan rajin dan tekun, seseorang bisa melatih keterampilan yang tangguh."),
+                        Word("w155_3", "玻璃", "bōli", "Kaca", "Benda", "阳光透过明亮的玻璃窗照进了教室。", "Yángguāng tòuguò míngliàng de bōli chuāng zhào jìn le jiàoshì.", "Cahaya matahari menembus jendela kaca yang bening masuk ke ruang kelas."),
+                        Word("w155_4", "曾经", "céngjīng", "Pernah", "Keterangan", "她曾经在这所大学担任过汉语教授。", "Tā céngjīng zài zhè suǒ dàxué dānrèn guo Hànyǔ jiàoshòu.", "Ia pernah menjabat sebagai profesor bahasa Mandarin di universitas ini.")
+                    ),
+                    exercises = bab155Stage1Part1Exercises,
+                    exercisesPart1 = bab155Stage1Part1Exercises,
+                    exercisesPart2 = bab155Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u155_l2",
+                    title = "Pengetahuan Umum, Refleksi, Apresiasi & Karya Klasik",
+                    subtitle = "Kosakata 常识, 反映, 鼓掌, dan 经典",
+                    grammarNote = "Wawasan & apresiasi: 常识 (chángshí - pengetahuan umum), 反映 (fǎnyìng - mencerminkan/melaporkan), 鼓掌 (gǔzhǎng - bertepuk tangan), 经典 (jīngdiǎn - klasik/mahakarya).",
+                    newWords = listOf(
+                        Word("w155_5", "常识", "chángshí", "Pengetahuan umum", "Benda", "掌握基本的安全常识对每个人都很重要。", "Zhǎngwò jīběn de ānquán chángshí duì měigè rén dōu hěn zhòngyào.", "Menguasai pengetahuan umum keselamatan dasar sangat penting bagi setiap orang."),
+                        Word("w155_6", "反映", "fǎnyìng", "Mencerminkan / melaporkan", "Kerja", "这份调查报告真实反映了大家的意见。", "Zhè fèn diàochá bàogào zhēnshí fǎnyìng le dàjiā de yìjiàn.", "Laporan survei ini secara jujur mencerminkan pendapat semua orang."),
+                        Word("w155_7", "鼓掌", "gǔzhǎng", "Bertepuk tangan", "Kerja", "演讲结束后，全场观众热烈鼓掌致敬。", "Yǎnjiǎng jiéshù hòu, quánchǎng guānzhòng rèliè gǔzhǎng zhìjìng.", "Setelah pidato berakhir, seluruh hadirin bertepuk tangan meriah memberi penghormatan."),
+                        Word("w155_8", "经典", "jīngdiǎn", "Klasik / mahakarya", "Benda / Sifat", "这部经典著作历经百年依然广受欢迎。", "Zhè bù jīngdiǎn zhùzuò lìjīng bǎi nián yīrán guǎngshòu huānyíng.", "Karya klasik ini telah melampaui seratus tahun namun tetap sangat digemari.")
+                    ),
+                    exercises = bab155Stage2Part1Exercises,
+                    exercisesPart1 = bab155Stage2Part1Exercises,
+                    exercisesPart2 = bab155Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u155_l3",
+                    title = "Pelatihan, Konsistensi, Pengalaman Langsung & Genggaman",
+                    subtitle = "Kosakata 培训, 始终, 体验, dan 握",
+                    grammarNote = "Proses pengembangan diri: 培训 (péixùn - pelatihan/melatih), 始终 (shǐzhōng - dari awal hingga akhir/selalu), 体验 (tǐyàn - mengalami), 握 (wò - menggenggam).",
+                    newWords = listOf(
+                        Word("w155_9", "培训", "péixùn", "Pelatihan / melatih", "Kerja", "公司每季度都为新员工安排专业技能培训。", "Gōngsī měi jìdù dōu wèi xīn yuángōng ānpái zhuānyè jìnéng péixùn.", "Perusahaan setiap triwulan menjadwalkan pelatihan keahlian profesional bagi karyawan baru."),
+                        Word("w155_10", "始终", "shǐzhōng", "Dari awal hingga akhir / selalu", "Keterangan", "无论遇到多大困难，她始终保持乐观心态。", "Wúlùn yùdào duō dà kùnnan, tā shǐzhōng bǎochí lèguān xīntài.", "Betapapun besar kesulitan yang dihadapi, ia selalu menjaga sikap optimis."),
+                        Word("w155_11", "体验", "tǐyàn", "Mengalami / pengalaman", "Kerja", "亲自体验当地文化让这次旅行格外难忘。", "Qīnzì tǐyàn dāngdì wénhuà ràng zhè cì lǚxíng géwài nánwàng.", "Mengalami langsung budaya setempat membuat perjalanan ini sangat tak terlupakan."),
+                        Word("w155_12", "握", "wò", "Menggenggam / memegang", "Kerja", "老朋友重逢时，两人紧紧握住了对方的手。", "Lǎo péngyou chóngféng shí, liǎngrén jǐnjǐn wò zhù le duìfāng de shǒu.", "Saat sahabat lama bertemu kembali, keduanya menggenggam erat tangan satu sama lain.")
+                    ),
+                    exercises = bab155Stage3Part1Exercises,
+                    exercisesPart1 = bab155Stage3Part1Exercises,
+                    exercisesPart2 = bab155Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u155_l4",
+                    title = "Tepuk Tangan, Penguasaan, Kebijaksanaan & Diri Sendiri",
+                    subtitle = "Kosakata 掌声, 掌握, 智慧, dan 自身",
+                    grammarNote = "Kematangan intelektual: 掌声 (zhǎngshēng - tepuk tangan), 掌握 (zhǎngwò - menguasai), 智慧 (zhìhuì - kebijaksanaan), 自身 (zìshēn - diri sendiri).",
+                    newWords = listOf(
+                        Word("w155_13", "掌声", "zhǎngshēng", "Tepuk tangan", "Benda", "教授走上讲台时，礼堂里响起了热烈的掌声。", "Jiàoshòu zǒu shàng jiǎngtái shí, lǐtáng lǐ xiǎngqǐ le rèliè de zhǎngshēng.", "Saat profesor naik ke podium, tepuk tangan meriah bergema di aula."),
+                        Word("w155_14", "掌握", "zhǎngwò", "Menguasai", "Kerja", "通过反复练习，她已经熟练掌握了三门外语。", "Tōngguò fǎnfù liànxí, tā yǐjīng shúliàn zhǎngwò le sān mén wàiyǔ.", "Melalui latihan berulang, ia sudah fasih menguasai tiga bahasa asing."),
+                        Word("w155_15", "智慧", "zhìhuì", "Kebijaksanaan", "Benda", "古老的建筑凝聚了劳动人民的无穷智慧。", "Gǔlǎo de jiànzhù níngjù le láodòng rénmín de wúqióng zhìhuì.", "Bangunan kuno ini memadukan kebijaksanaan tak terbatas dari para pekerja."),
+                        Word("w155_16", "自身", "zìshēn", "Diri sendiri", "Benda", "学会反思自身的不足，才能不断成长进步。", "Xuéhuì fǎnsī zìshēn de bùzú, cái néng búduàn chéngzhǎng jìnbù.", "Belajar merefleksikan kekurangan diri sendiri barulah bisa terus tumbuh dan maju.")
+                    ),
+                    exercises = bab155Stage4Part1Exercises,
+                    exercisesPart1 = bab155Stage4Part1Exercises,
+                    exercisesPart2 = bab155Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u155_l5",
+                    title = "Kantor Pusat, Total, Pemimpin & Pilihan Optimal",
+                    subtitle = "Kosakata 总部, 总共, 总统, dan 最佳",
+                    grammarNote = "Sintesis Modul Makro 5: 总部 (zǒngbù - kantor pusat), 总共 (zǒnggòng - seluruhnya/total), 总统 (zǒngtǒng - presiden), 最佳 (zuìjiā - terbaik/optimal).",
+                    newWords = listOf(
+                        Word("w155_17", "总部", "zǒngbù", "Kantor pusat / markas besar", "Benda", "这家跨国科技公司的总部设在上海。", "Zhè jiā kuàguó kējì gōngsī de zǒngbù shè zài Shànghǎi.", "Kantor pusat perusahaan teknologi multinasional ini berlokasi di Shanghai."),
+                        Word("w155_18", "总共", "zǒnggòng", "Seluruhnya / total", "Keterangan", "这套汉语教材总共包含五个学习模块。", "Zhè tào Hànyǔ jiàocái zǒnggòng bāohán wǔ ge xuéxí mókuài.", "Seri buku ajar Mandarin ini seluruhnya mencakup lima modul pembelajaran."),
+                        Word("w155_19", "总统", "zǒngtǒng", "Presiden", "Benda", "总统在国际教育峰会上发表了重要演讲。", "Zǒngtǒng zài guójì jiàoyù fēnghuì shàng fābiǎo le zhòngyào yǎnjiǎng.", "Presiden menyampaikan pidato penting pada konferensi tingkat tinggi pendidikan internasional."),
+                        Word("w155_20", "最佳", "zuìjiā", "Terbaik / optimal", "Sifat", "清晨头脑清醒，是朗读和记忆词汇的最佳时机。", "Qīngchén tóunǎo qīngxǐng, shì lǎngdú hé jìyì cíhuì de zuìjiā shíjī.", "Pagi hari saat pikiran jernih adalah waktu terbaik untuk membaca nyaring dan menghafal kosakata.")
+                    ),
+                    exercises = bab155Stage5Part1Exercises,
+                    exercisesPart1 = bab155Stage5Part1Exercises,
+                    exercisesPart2 = bab155Stage5Part2Exercises
+                )
+            )
+        ),
+        // BAB 156: Profesi, Rekrutmen & Perjalanan Karier (各行各业、求职招聘与职业规划)
+        UnitCourse(
+            id = "unit_156",
+            unitNumber = 156,
+            title = "Profesi, Rekrutmen & Perjalanan Karier",
+            subtitle = "Beragam profesi, lamaran kerja, CV, wawancara, promosi karier, dan pensiun tingkat HSK 5",
+            bannerTitle = "Profesi & Karier",
+            emoji = "💼",
+            level = "Level 156 (HSK 5)",
+            story = stories.getOrElse(155) { stories.first() },
+            nodes = listOf(
+                PathNode("u156_n1", "Wawancara, Coba & Industri", Color(0xFF0F766E), NodeIconType.CAP, isCompleted = false, lessonId = "u156_l1"),
+                PathNode("u156_n2", "CV, Rekrutmen & Serah Terima", Color(0xFF0F766E), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u156_l2"),
+                PathNode("u156_n3", "Tantangan, Orientasi & Rekrut", Color(0xFF0F766E), NodeIconType.CAP, isCompleted = false, lessonId = "u156_l3"),
+                PathNode("u156_n4", "Pertumbuhan & Promosi Karier", Color(0xFF0F766E), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u156_l4"),
+                PathNode("u156_n5", "Pensiun, Publikasi & Aplikasi", Color(0xFF0F766E), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u156_l5"),
+                PathNode("u156_n6", "Kuis Cerita Bab 156", Color(0xFF0F766E), NodeIconType.BOOK, isCompleted = false, lessonId = "u156_l1"),
+                PathNode("u156_n7", "Review & Checkpoint Bab 156", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u156_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u156_l1",
+                    title = "Wawancara, Mencoba, Mengundurkan Diri & Industri",
+                    subtitle = "Kosakata 采访, 尝试, 辞职, dan 行业",
+                    grammarNote = "Awal eksplorasi karier: 采访 (cǎifǎng - mewawancarai), 尝试 (chángshì - mencoba), 辞职 (cízhí - mengundurkan diri), 行业 (hángyè - industri/sektor).",
+                    newWords = listOf(
+                        Word("w156_1", "采访", "cǎifǎng", "Mewawancarai", "Kerja", "这位记者正在采访一位著名的企业家。", "Zhè wèi jìzhě zhèngzài cǎifǎng yí wèi zhùmíng de qǐyèjiā.", "Wartawan ini sedang mewawancarai seorang pengusaha terkenal."),
+                        Word("w156_2", "尝试", "chángshì", "Mencoba", "Kerja", "毕业后，她决定勇敢尝试全新的职业方向。", "Bìyè hòu, tā juédìng yǒnggǎn chángshì quánxīn de zhíyè fāngxiàng.", "Setelah lulus, ia memutuskan berani mencoba arah karier yang sama sekali baru."),
+                        Word("w156_3", "辞职", "cízhí", "Mengundurkan diri", "Kerja", "为了回家创业，他上个月递交了辞职申请。", "Wèile huíjiā chuàngyè, tā shàng ge yuè dìjiāo le cízhí shēnqǐng.", "Demi pulang kampung merintis usaha, ia bulan lalu mengajukan permohonan pengunduran diri."),
+                        Word("w156_4", "行业", "hángyè", "Industri / sektor", "Benda", "近几年新能源行业发展非常迅速。", "Jìn jǐ nián xīnnéngyuán hángyè fāzhǎn fēicháng xùnsù.", "Beberapa tahun terakhir industri energi baru berkembang sangat pesat.")
+                    ),
+                    exercises = bab156Stage1Part1Exercises,
+                    exercisesPart1 = bab156Stage1Part1Exercises,
+                    exercisesPart2 = bab156Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u156_l2",
+                    title = "Mendayung, Daftar Riwayat Hidup, Kerja & Keluar Kerja",
+                    subtitle = "Kosakata 划, 简历, 就业, dan 离职",
+                    grammarNote = "Lamaran & mobilitas kerja: 划 (huá - mendayung), 简历 (jiǎnlì - daftar riwayat hidup/CV), 就业 (jiùyè - mendapat pekerjaan), 离职 (lízhí - meninggalkan pekerjaan).",
+                    newWords = listOf(
+                        Word("w156_5", "划", "huá", "Mendayung", "Kerja", "周末大家在公园的湖面上一起划船放松。", "Zhōumò dàjiā zài gōngyuán de húmiàn shàng yìqǐ huá chuán fàngsōng.", "Akhir pekan semua orang bersama-sama mendayung perahu di danau taman untuk bersantai."),
+                        Word("w156_6", "简历", "jiǎnlì", "Daftar riwayat hidup / CV", "Benda", "求职之前请认真修改个人简历并突出优势。", "Qiúzhí zhīqián qǐng rènzhēn xiūgǎi gèrén jiǎnlì bìng tūchū yōushì.", "Sebelum melamar kerja, harap perbaiki CV pribadi dengan saksama dan tonjolkan keunggulan."),
+                        Word("w156_7", "就业", "jiùyè", "Mendapat pekerjaan", "Kerja", "大学就业指导中心每年都举办春季招聘会。", "Dàxué jiùyè zhǐdǎo zhōngxīn měinián dōu jǔbàn chūnjì zhāopìnhuì.", "Pusat bimbingan karier universitas setiap tahun menyelenggarakan bursa kerja musim semi."),
+                        Word("w156_8", "离职", "lízhí", "Meninggalkan pekerjaan", "Kerja", "办理离职手续之前，请先完成工作交接。", "Bànlǐ lízhí shǒuxù zhīqián, qǐng xiān wánchéng gōngzuò jiāojiē.", "Sebelum mengurus prosedur pengunduran diri, harap selesaikan serah terima pekerjaan terlebih dahulu.")
+                    ),
+                    exercises = bab156Stage2Part1Exercises,
+                    exercisesPart1 = bab156Stage2Part1Exercises,
+                    exercisesPart2 = bab156Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u156_l3",
+                    title = "Menghadapi, Orientasi, Perekrutan & Permohonan",
+                    subtitle = "Kosakata 面临, 面向, 聘请, dan 请求",
+                    grammarNote = "Strategi rekrutmen & tantangan: 面临 (miànlín - menghadapi), 面向 (miànxiàng - berorientasi pada), 聘请 (pìnqǐng - merekrut/mempekerjakan), 请求 (qǐngqiú - meminta/permohonan).",
+                    newWords = listOf(
+                        Word("w156_9", "面临", "miànlín", "Menghadapi", "Kerja", "初创企业在成长阶段往往面临激烈竞争。", "Chūchuàng qǐyè zài chéngzhǎng jiēduàn wǎngwǎng miànlín jīliè jìngzhēng.", "Perusahaan rintisan pada tahap pertumbuhan kerap menghadapi persaingan sengit."),
+                        Word("w156_10", "面向", "miànxiàng", "Berorientasi pada", "Kerja", "这项奖学金计划面向全球优秀青年开放。", "Zhè xiàng jiǎngxuéjīn jìhuà miànxiàng quánqiú yōuxiù qīngnián kāifàng.", "Program beasiswa ini terbuka dan berorientasi bagi pemuda berprestasi di seluruh dunia."),
+                        Word("w156_11", "聘请", "pìnqǐng", "Merekrut / mempekerjakan", "Kerja", "公司高薪聘请了一位经验丰富的法律顾问。", "Gōngsī gāoxīn pìnqǐng le yí wèi jīngyàn fēngfù de fǎlǜ gùwèn.", "Perusahaan merekrut seorang penasihat hukum berpengalaman dengan gaji tinggi."),
+                        Word("w156_12", "请求", "qǐngqiú", "Meminta / permohonan", "Kerja / Benda", "经理认真考虑后同意了她的调岗请求。", "Jīnglǐ rènzhēn kǎolǜ hòu tóngyì le tā de diàogǎng qǐngqiú.", "Setelah mempertimbangkan dengan saksama, manajer menyetujui permohonan mutasi divisinya.")
+                    ),
+                    exercises = bab156Stage3Part1Exercises,
+                    exercisesPart1 = bab156Stage3Part1Exercises,
+                    exercisesPart2 = bab156Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u156_l4",
+                    title = "Perumpamaan, Kenaikan, Pengangguran & Promosi",
+                    subtitle = "Kosakata 如, 上升, 失业, dan 提升",
+                    grammarNote = "Dinamika pasar kerja: 如 (rú - seperti/jika), 上升 (shàngshēng - naik/meningkat), 失业 (shīyè - menganggur/hilang kerja), 提升 (tíshēng - meningkatkan/promosi).",
+                    newWords = listOf(
+                        Word("w156_13", "如", "rú", "Seperti / jika", "Sambung", "如有任何疑问，欢迎随时联系人事部门。", "Rú yǒu rènhé yíwèn, huānyíng suíshí liánxì rénshì bùmén.", "Jika ada pertanyaan apa pun, silakan hubungi departemen personalia kapan saja."),
+                        Word("w156_14", "上升", "shàngshēng", "Naik / meningkat", "Kerja", "今年以来，这家公司的业绩持续上升。", "Jīnnián yǐlái, zhè jiā gōngsī de yèjì chíxù shàngshēng.", "Sejak awal tahun ini, kinerja perusahaan ini terus meningkat."),
+                        Word("w156_15", "失业", "shīyè", "Menganggur / hilang kerja", "Kerja", "政府推出了多项职业培训措施帮助失业人员。", "Zhèngfǔ tuīchū le duō xiàng zhíyè péixùn cuòshī bāngzhù shīyè rényuán.", "Pemerintah meluncurkan berbagai program pelatihan kerja untuk membantu para pengangguran."),
+                        Word("w156_16", "提升", "tíshēng", "Meningkatkan / promosi", "Kerja", "持续学习新技能能够显著提升职场竞争力。", "Chíxù xuéxí xīn jìnéng nénggòu xiǎnzhù tíshēng zhíchǎng jìngzhēnglì.", "Terus mempelajari keahlian baru mampu meningkatkan daya saing karier secara signifikan.")
+                    ),
+                    exercises = bab156Stage4Part1Exercises,
+                    exercisesPart1 = bab156Stage4Part1Exercises,
+                    exercisesPart2 = bab156Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u156_l5",
+                    title = "Pensiun, Publikasi, Penerapan & Kecukupan",
+                    subtitle = "Kosakata 退休, 宣传, 应用, dan 足够",
+                    grammarNote = "Sintesis perjalanan karier: 退休 (tuìxiū - pensiun), 宣传 (xuānchuán - mempromosikan/publikasi), 应用 (yìngyòng - menerapkan/aplikasi), 足够 (zúgòu - cukup/memadai).",
+                    newWords = listOf(
+                        Word("w156_17", "退休", "tuìxiū", "Pensiun", "Kerja", "老教授退休后依然热爱写作与园艺生活。", "Lǎo jiàoshòu tuìxiū hòu yīrán rè'ài xiězuò yǔ yuányì shēnghuó.", "Setelah pensiun, profesor senior itu tetap menggemari kegiatan menulis dan berkebun."),
+                        Word("w156_18", "宣传", "xuānchuán", "Mempromosikan / publikasi", "Kerja", "市场团队策划了一场创意十足的品牌宣传活动。", "Shìchǎng tuánduì cèhuà le yì chǎng chuàngyì shízú de pǐnpái xuānchuán huódòng.", "Tim pemasaran merancang sebuah kampanye promosi merek yang penuh kreativitas."),
+                        Word("w156_19", "应用", "yìngyòng", "Menerapkan / aplikasi", "Kerja / Sifat", "人工智能技术已经广泛应用于医疗与教育领域。", "Réngōng zhìnéng jìshù yǐjīng guǎngfàn yìngyòng yú yīliáo yǔ jiàoyù lǐngyù.", "Teknologi kecerdasan buatan sudah diterapkan secara luas di bidang medis dan pendidikan."),
+                        Word("w156_20", "足够", "zúgòu", "Cukup / memadai", "Sifat / Kerja", "请确保项目启动前准备了足够的资金和人员。", "Qǐng quèbǎo xiàngmù qǐdòng qián zhǔnbèi le zúgòu de zījīn hé rényuán.", "Harap pastikan dana dan personel yang memadai telah disiapkan sebelum proyek dimulai.")
+                    ),
+                    exercises = bab156Stage5Part1Exercises,
+                    exercisesPart1 = bab156Stage5Part1Exercises,
+                    exercisesPart2 = bab156Stage5Part2Exercises
+                )
+            )
+        ),
+        // BAB 157: Lingkungan Kantor, Rapat & Kolaborasi Tim (办公实务、会议沟通与团队协作)
+        UnitCourse(
+            id = "unit_157",
+            unitNumber = 157,
+            title = "Lingkungan Kantor, Rapat & Kolaborasi Tim",
+            subtitle = "Kantor, check-in tugas, laporan, konferensi, magang, koordinasi, dan kolaborasi tim HSK 5",
+            bannerTitle = "Kantor & Kolaborasi",
+            emoji = "🤝",
+            level = "Level 157 (HSK 5)",
+            story = stories.getOrElse(156) { stories.first() },
+            nodes = listOf(
+                PathNode("u157_n1", "Melapor, Berita & Operasi", Color(0xFF0F766E), NodeIconType.CAP, isCompleted = false, lessonId = "u157_l1"),
+                PathNode("u157_n2", "Konferensi & Foto Bersama", Color(0xFF0F766E), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u157_l2"),
+                PathNode("u157_n3", "Kerja Sama, Kumpul & Paduan", Color(0xFF0F766E), NodeIconType.CAP, isCompleted = false, lessonId = "u157_l3"),
+                PathNode("u157_n4", "Koordinasi, Praktik & Magang", Color(0xFF0F766E), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u157_l4"),
+                PathNode("u157_n5", "Tim, Sintesis & Keputusan", Color(0xFF0F766E), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u157_l5"),
+                PathNode("u157_n6", "Kuis Cerita Bab 157", Color(0xFF0F766E), NodeIconType.BOOK, isCompleted = false, lessonId = "u157_l1"),
+                PathNode("u157_n7", "Review & Checkpoint Bab 157", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u157_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u157_l1",
+                    title = "Melapor Tugas, Berita, Laporan & Pengoperasian",
+                    subtitle = "Kosakata 报到, 报道, 报告, dan 操作",
+                    grammarNote = "Aktivitas harian kantor: 报到 (bàodào - melapor tugas/check-in), 报道 (bàodào - melaporkan berita), 报告 (bàogào - laporan), 操作 (cāozuò - mengoperasikan).",
+                    newWords = listOf(
+                        Word("w157_1", "报到", "bàodào", "Melapor tugas / check-in", "Kerja", "新员工请于周一上午九点到人事部报到。", "Xīn yuángōng qǐng yú zhōuyī shàngwǔ jiǔ diǎn dào rénshìbù bàodào.", "Karyawan baru harap melapor tugas ke departemen personalia pada Senin pukul sembilan pagi."),
+                        Word("w157_2", "报道", "bàodào", "Melaporkan berita", "Kerja / Benda", "多家权威媒体报道了这项科技突破。", "Duō jiā quánwēi méitǐ bàodào le zhè xiàng kējì tūpò.", "Banyak media terkemuka memberitakan terobosan teknologi ini."),
+                        Word("w157_3", "报告", "bàogào", "Laporan / melaporkan", "Kerja / Benda", "请在周五下班前提交本季度的工作报告。", "Qǐng zài zhōuwǔ xiàbān qián tíjiāo běn jìdù de gōngzuò bàogào.", "Harap serahkan laporan kerja triwulan ini sebelum jam pulang kerja hari Jumat."),
+                        Word("w157_4", "操作", "cāozuò", "Mengoperasikan", "Kerja", "这套办公软件界面简洁，操作非常方便。", "Zhè tào bàngōng ruǎnjiàn jièmiàn jiǎnjié, cāozuò fēicháng fāngbiàn.", "Perangkat lunak perkantoran ini antarmukanya ringkas dan sangat mudah dioperasikan.")
+                    ),
+                    exercises = bab157Stage1Part1Exercises,
+                    exercisesPart1 = bab157Stage1Part1Exercises,
+                    exercisesPart2 = bab157Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u157_l2",
+                    title = "Konferensi, Menganggap, Menyatukan & Foto Bersama",
+                    subtitle = "Kosakata 大会, 当作, 合, dan 合影",
+                    grammarNote = "Pertemuan & kebersamaan tim: 大会 (dàhuì - konferensi/rapat umum), 当作 (dàngzuò - menganggap sebagai), 合 (hé - menyatu/menutup), 合影 (héyǐng - foto bersama).",
+                    newWords = listOf(
+                        Word("w157_5", "大会", "dàhuì", "Konferensi / rapat umum", "Benda", "年度员工大会将于下周三在总部举行。", "Niándù yuángōng dàhuì jiāng yú xià zhōu sān zài zǒngbù jǔxíng.", "Rapat umum karyawan tahunan akan diselenggarakan Rabu pekan depan di kantor pusat."),
+                        Word("w157_6", "当作", "dàngzuò", "Menganggap sebagai", "Kerja", "她一直把每一次挑战当作成长的机会。", "Tā yìzhí bǎ měi yí cì tiǎozhàn dàngzuò chéngzhǎng de jīhuì.", "Ia selalu menganggap setiap tantangan sebagai kesempatan untuk bertumbuh."),
+                        Word("w157_7", "合", "hé", "Menyatu / menutup", "Kerja", "会议结束后，她轻轻合上了笔记本。", "Huìyì jiéshù hòu, tā qīngqīng hé shàng le bǐjìběn.", "Setelah rapat selesai, ia menutup buku catatannya dengan perlahan."),
+                        Word("w157_8", "合影", "héyǐng", "Foto bersama", "Kerja / Benda", "颁奖典礼结束后，全体成员在舞台上合影留念。", "Bānjiǎng diǎnlǐ jiéshù hòu, quántǐ chéngyuán zài wǔtái shàng héyǐng liúniàn.", "Usai upacara penghargaan, seluruh anggota berfoto bersama di atas panggung sebagai kenang-kenangan.")
+                    ),
+                    exercises = bab157Stage2Part1Exercises,
+                    exercisesPart1 = bab157Stage2Part1Exercises,
+                    exercisesPart2 = bab157Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u157_l3",
+                    title = "Kerja Sama, Berkumpul, Menggabungkan & Memandang",
+                    subtitle = "Kosakata 合作, 集合, 结合, dan 看作",
+                    grammarNote = "Sinergi profesional: 合作 (hézuò - bekerja sama), 集合 (jíhé - berkumpul), 结合 (jiéhé - menggabungkan), 看作 (kànzuò - memandang sebagai).",
+                    newWords = listOf(
+                        Word("w157_9", "合作", "hézuò", "Bekerja sama", "Kerja", "两家企业决定长期合作，共同开发新市场。", "Liǎng jiā qǐyè juédìng chángqī hézuò, gòngtóng kāifā xīn shìchǎng.", "Kedua perusahaan memutuskan bekerja sama jangka panjang untuk bersama membuka pasar baru."),
+                        Word("w157_10", "集合", "jíhé", "Berkumpul", "Kerja", "明天早上八点请全体队员在公司大门集合。", "Míngtiān zǎoshang bā diǎn qǐng quántǐ duìyuán zài gōngsī dàmén jíhé.", "Besok pagi pukul delapan harap seluruh anggota tim berkumpul di gerbang perusahaan."),
+                        Word("w157_11", "结合", "jiéhé", "Menggabungkan", "Kerja", "这份方案巧妙结合了传统工艺与现代设计。", "Zhè fèn fāng'àn qiǎomiào jiéhé le chuántǒng gōngyì yǔ xiàndài shèjì.", "Rancangan ini secara cerdik menggabungkan kerajinan tradisional dan desain modern."),
+                        Word("w157_12", "看作", "kànzuò", "Memandang sebagai", "Kerja", "我们把客户的宝贵反馈看作改进产品的动力。", "Wǒmen bǎ kèhù de bǎoguì fǎnkuì kànzuò gǎijìn chǎnpǐn de dònglì.", "Kami memandang masukan berharga pelanggan sebagai dorongan untuk menyempurnakan produk.")
+                    ),
+                    exercises = bab157Stage3Part1Exercises,
+                    exercisesPart1 = bab157Stage3Part1Exercises,
+                    exercisesPart2 = bab157Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u157_l4",
+                    title = "Koordinasi, Praktik Lapangan, Magang & Lembaga",
+                    subtitle = "Kosakata 配合, 实践, 实习, dan 所",
+                    grammarNote = "Pelaksanaan di tempat kerja: 配合 (pèihé - berkoordinasi), 实践 (shíjiàn - praktik), 实习 (shíxí - magang), 所 (suǒ - satuan lembaga/kantor).",
+                    newWords = listOf(
+                        Word("w157_13", "配合", "pèihé", "Berkoordinasi", "Kerja", "在大家的密切配合下，活动取得了圆满成功。", "Zài dàjiā de mìqiè pèihé xià, huódòng qǔdé le yuánmǎn chénggōng.", "Berkat koordinasi erat semua pihak, acara ini meraih kesuksesan penuh."),
+                        Word("w157_14", "实践", "shíjiàn", "Mempraktikkan / praktik", "Kerja", "纸上谈兵不如亲身实践来得深刻。", "Zhǐshàngtánbīng bùrú qīnshēn shíjiàn lái de shēnkè.", "Hanya berteori di atas kertas tidak sebanding dengan praktik langsung yang mendalam."),
+                        Word("w157_15", "实习", "shíxí", "Magang", "Kerja", "暑假期间她在一家知名互联网公司实习。", "Shǔjià qījiān tā zài yì jiā zhīmíng hùliánwǎng gōngsī shíxí.", "Selama liburan musim panas ia magang di sebuah perusahaan internet ternama."),
+                        Word("w157_16", "所", "suǒ", "Satuan lembaga / kantor", "Benda", "这所研究机构每年培养大量优秀科研人才。", "Zhè suǒ yánjiū jīgòu měinián péiyǎng dàliàng yōuxiù kēyán réncái.", "Lembaga penelitian ini setiap tahun membina banyak talenta riset unggul.")
+                    ),
+                    exercises = bab157Stage4Part1Exercises,
+                    exercisesPart1 = bab157Stage4Part1Exercises,
+                    exercisesPart2 = bab157Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u157_l5",
+                    title = "Tim, Sintesis, Kombinasi & Pengambilan Keputusan",
+                    subtitle = "Kosakata 团队, 综合, 组合, dan 作出",
+                    grammarNote = "Sintesis kolaborasi HSK 5: 团队 (tuánduì - tim), 综合 (zōnghé - menyintesis/komprehensif), 组合 (zǔhé - kombinasi), 作出 (zuòchū - membuat keputusan).",
+                    newWords = listOf(
+                        Word("w157_17", "团队", "tuánduì", "Tim", "Benda", "一个优秀的团队离不开彼此的信任与沟通。", "Yígè yōuxiù de tuánduì líbukāi bǐcǐ de xìnrèn yǔ gōutōng.", "Sebuah tim yang unggul tidak terlepas dari rasa saling percaya dan komunikasi."),
+                        Word("w157_18", "综合", "zōnghé", "Menyintesis / komprehensif", "Kerja", "评委综合考虑了各项指标才公布最终结果。", "Píngwěi zōnghé kǎolǜ le gè xiàng zhǐbiāo cái gōngbù zuìzhōng jiéguǒ.", "Dewan juri mempertimbangkan seluruh indikator secara komprehensif sebelum mengumumkan hasil akhir."),
+                        Word("w157_19", "组合", "zǔhé", "Kombinasi / menggabungkan", "Kerja / Benda", "这种色彩与材质的组合显得既典雅又时尚。", "Zhè zhǒng sècǎi yǔ cáizhì de zǔhé xiǎnde jì diǎnyǎ yòu shíshàng.", "Kombinasi warna dan bahan semacam ini tampak anggun sekaligus modern."),
+                        Word("w157_20", "作出", "zuòchū", "Membuat keputusan", "Kerja", "经过充分讨论后，委员会作出了重要决定。", "Jīngguò chōngfèn tǎolùn hòu, wěiyuánhuì zuòchū le zhòngyào juédìng.", "Setelah diskusi yang memadai, komite mengambil keputusan penting.")
+                    ),
+                    exercises = bab157Stage5Part1Exercises,
+                    exercisesPart1 = bab157Stage5Part1Exercises,
+                    exercisesPart2 = bab157Stage5Part2Exercises
+                )
+            )
+        ),
+        // BAB 158: Manajemen, Kepemimpinan & Pengambilan Keputusan (组织管理、领导决策与任务分工)
+        UnitCourse(
+            id = "unit_158",
+            unitNumber = 158,
+            title = "Manajemen, Kepemimpinan & Pengambilan Keputusan",
+            subtitle = "Pemimpin, koordinasi, instruksi, pengawasan, pembagian tugas, dan organisasi HSK 5",
+            bannerTitle = "Manajemen & Kepemimpinan",
+            emoji = "🧭",
+            level = "Level 158 (HSK 5)",
+            story = stories.getOrElse(157) { stories.first() },
+            nodes = listOf(
+                PathNode("u158_n1", "Instalasi, Bakat & Kesiapan", Color(0xFF0F766E), NodeIconType.CAP, isCompleted = false, lessonId = "u158_l1"),
+                PathNode("u158_n2", "Klasifikasi & Berbagi Ilmu", Color(0xFF0F766E), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u158_l2"),
+                PathNode("u158_n3", "Kepemimpinan & Arahan", Color(0xFF0F766E), NodeIconType.CAP, isCompleted = false, lessonId = "u158_l3"),
+                PathNode("u158_n4", "Kerahasiaan, Susunan & Properti", Color(0xFF0F766E), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u158_l4"),
+                PathNode("u158_n5", "Karyawan, Bimbingan & Organisasi", Color(0xFF0F766E), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u158_l5"),
+                PathNode("u158_n6", "Kuis Cerita Bab 158", Color(0xFF0F766E), NodeIconType.BOOK, isCompleted = false, lessonId = "u158_l1"),
+                PathNode("u158_n7", "Review & Checkpoint Bab 158", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u158_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u158_l1",
+                    title = "Instalasi, Perpisahan, Bakat & Kesiapan Penuh",
+                    subtitle = "Kosakata 安装, 别, 才, dan 充分",
+                    grammarNote = "Persiapan manajemen: 安装 (ānzhuāng - memasang/instalasi), 别 (bié - berpisah), 才 (cái - bakat/talenta), 充分 (chōngfèn - memadai/penuh).",
+                    newWords = listOf(
+                        Word("w158_1", "安装", "ānzhuāng", "Memasang / instalasi", "Kerja", "技术人员已经为会议室安装了新的投影仪。", "Jìshù rényuán yǐjīng wèi huìyìshì ānzhuāng le xīn de tóuyǐngyí.", "Tim teknis sudah memasang proyektor baru untuk ruang rapat."),
+                        Word("w158_2", "别", "bié", "Berpisah", "Kerja", "临别之际，大家互道珍重并约定再聚。", "Lín bié zhī jì, dàjiā hù dào zhēnzhòng bìng yuēdìng zàijù.", "Menjelang saat berpisah, semua saling mendoakan kesehatan dan berjanji bertemu lagi."),
+                        Word("w158_3", "才", "cái", "Bakat / talenta", "Benda", "企业发展最关键的资源是优秀的人才。", "Qǐyè fāzhǎn zuì guānjiàn de zīyuán shì yōuxiù de rén cái.", "Sumber daya paling kunci bagi perkembangan perusahaan adalah talenta unggul."),
+                        Word("w158_4", "充分", "chōngfèn", "Memadai / penuh", "Sifat", "在作出决策之前，请充分听取团队意见。", "Zài zuòchū juécè zhīqián, qǐng chōngfèn tīngqǔ tuánduì yìjiàn.", "Sebelum mengambil keputusan, harap dengarkan pendapat tim secara penuh.")
+                    ),
+                    exercises = bab158Stage1Part1Exercises,
+                    exercisesPart1 = bab158Stage1Part1Exercises,
+                    exercisesPart2 = bab158Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u158_l2",
+                    title = "Sutradara, Klasifikasi, Perpisahan & Berbagi",
+                    subtitle = "Kosakata 导演, 分类, 分手, dan 分享",
+                    grammarNote = "Pengarahan & berbagi: 导演 (dǎoyǎn - sutradara/mengarahkan), 分类 (fēnlèi - mengelompokkan), 分手 (fēnshǒu - berpisah), 分享 (fēnxiǎng - berbagi).",
+                    newWords = listOf(
+                        Word("w158_5", "导演", "dǎoyǎn", "Sutradara / mengarahkan", "Kerja / Benda", "这位年轻导演的纪录片荣获了国际大奖。", "Zhè wèi niánqīng dǎoyǎn de jìlùpiàn rónghuò le guójì dàjiǎng.", "Film dokumenter sutradara muda ini meraih penghargaan besar internasional."),
+                        Word("w158_6", "分类", "fēnlèi", "Mengelompokkan", "Kerja", "请把办公室的文件按日期分类整理好。", "Qǐng bǎ bàngōngshì de wénjiàn àn rìqī fēnlèi zhěnglǐ hǎo.", "Harap kelompokkan dan rapikan berkas kantor berdasarkan tanggal."),
+                        Word("w158_7", "分手", "fēnshǒu", "Berpisah / putus", "Kerja", "会议结束后大家在车站门口挥手分手告别。", "Huìyì jiéshù hòu dàjiā zài chēzhàn ménkǒu huīshǒu fēnshǒu gàobié.", "Setelah rapat usai, semua melambaikan tangan berpisah di depan pintu stasiun."),
+                        Word("w158_8", "分享", "fēnxiǎng", "Berbagi", "Kerja", "她乐于与团队成员分享自己的项目经验。", "Tā lèyú yǔ tuánduì chéngyuán fēnxiǎng zìjǐ de xiàngmù jīngyàn.", "Ia senang berbagi pengalaman proyeknya dengan anggota tim.")
+                    ),
+                    exercises = bab158Stage2Part1Exercises,
+                    exercisesPart1 = bab158Stage2Part1Exercises,
+                    exercisesPart2 = bab158Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u158_l3",
+                    title = "Pemilik Usaha, Dasi, Kepemimpinan & Perintah",
+                    subtitle = "Kosakata 老板, 领带, 领导, dan 令",
+                    grammarNote = "Kepemimpinan & etika kerja: 老板 (lǎobǎn - bos), 领带 (lǐngdài - dasi), 领导 (lǐngdǎo - memimpin/pemimpin), 令 (lìng - memerintah/membuat).",
+                    newWords = listOf(
+                        Word("w158_9", "老板", "lǎobǎn", "Bos / pemilik usaha", "Benda", "这家书店的老板热情好客，深受读者喜爱。", "Zhè jiā shūdiàn de lǎobǎn rèqíng hàokè, shēnshòu dúzhě xǐ'ài.", "Pemilik toko buku ini sangat ramah dan disukai para pembaca."),
+                        Word("w158_10", "领带", "lǐngdài", "Dasi", "Benda", "参加正式商务谈判时，他挑选了一条深蓝领带。", "Cānjiā zhèngshì shāngwù tánpàn shí, tā tiāoxuǎn le yì tiáo shēnlán lǐngdài.", "Saat menghadiri negosiasi bisnis resmi, ia memilih sehelai dasi biru tua."),
+                        Word("w158_11", "领导", "lǐngdǎo", "Memimpin / pemimpin", "Kerja / Benda", "在她的卓越领导下，这支团队屡创佳绩。", "Zài tā de zhuóyuè lǐngdǎo xià, zhè zhī tuánduì lǚchuàng jiājì.", "Di bawah kepemimpinannya yang cemerlang, tim ini berulang kali mencetak prestasi gemilang."),
+                        Word("w158_12", "令", "lìng", "Memerintah / perintah", "Kerja / Benda", "这项创新成果令所有与会专家感到振奋。", "Zhè xiàng chuàngxīn chéngguǒ lìng suǒyǒu yǔhuì zhuānjiā gǎndào zhènfèn.", "Hasil inovasi ini membuat semua ahli peserta rapat merasa bersemangat.")
+                    ),
+                    exercises = bab158Stage3Part1Exercises,
+                    exercisesPart1 = bab158Stage3Part1Exercises,
+                    exercisesPart2 = bab158Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u158_l4",
+                    title = "Rahasia, Penyusunan, Kadar Air & Properti",
+                    subtitle = "Kosakata 秘密, 排列, 水分, dan 物业",
+                    grammarNote = "Tata kelola & ketelitian: 秘密 (mìmì - rahasia), 排列 (páiliè - menyusun), 水分 (shuǐfèn - kadar air/unsur berlebihan), 物业 (wùyè - manajemen properti).",
+                    newWords = listOf(
+                        Word("w158_13", "秘密", "mìmì", "Rahasia", "Benda / Sifat", "保护商业秘密是每位员工应尽的职业责任。", "Bǎohù shāngyè mìmì shì měi wèi yuángōng yīngjìn de zhíyè zérèn.", "Menjaga rahasia bisnis adalah tanggung jawab profesional setiap karyawan."),
+                        Word("w158_14", "排列", "páiliè", "Menyusun / mengatur", "Kerja", "请把参会人员名单按照字母顺序排列整齐。", "Qǐng bǎ cānhuì rényuán míngdān ànzhào zìmǔ shùnxù páiliè zhěngqí.", "Harap susun daftar peserta rapat dengan rapi sesuai urutan abjad."),
+                        Word("w158_15", "水分", "shuǐfèn", "Kadar air / kelembapan", "Benda", "这份数据报告真实可靠，没有任何虚假水分。", "Zhè fèn shùjù bàogào zhēnshí kěkào, méiyǒu rènhé xūjiǎ shuǐfèn.", "Laporan data ini jujur dan andal, tanpa sedikit pun unsur yang dibesar-besarkan."),
+                        Word("w158_16", "物业", "wùyè", "Manajemen properti", "Benda", "写字楼的物业管理团队服务非常周到及时。", "Xiězìlóu de wùyè guǎnlǐ tuánduì fúwù fēicháng zhōudào jíshí.", "Tim manajemen properti gedung perkantoran ini layanannya sangat teliti dan sigap.")
+                    ),
+                    exercises = bab158Stage4Part1Exercises,
+                    exercisesPart1 = bab158Stage4Part1Exercises,
+                    exercisesPart2 = bab158Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u158_l5",
+                    title = "Karyawan, Bimbingan, Kepala Bagian & Organisasi",
+                    subtitle = "Kosakata 员工, 指导, 主任, dan 组织",
+                    grammarNote = "Sintesis manajemen HSK 5: 员工 (yuángōng - karyawan), 指导 (zhǐdǎo - membimbing), 主任 (zhǔrèn - kepala bagian/direktur), 组织 (zǔzhī - organisasi/mengorganisasi).",
+                    newWords = listOf(
+                        Word("w158_17", "员工", "yuángōng", "Karyawan / staf", "Benda", "公司非常重视员工的身心健康与职业成长。", "Gōngsī fēicháng zhòngshì yuángōng de shēnxīn jiànkāng yǔ zhíyè chéngzhǎng.", "Perusahaan sangat memperhatikan kesehatan jasmani rohani serta pertumbuhan karier karyawan."),
+                        Word("w158_18", "指导", "zhǐdǎo", "Membimbing / mengarahkan", "Kerja", "在导师的耐心指导下，他顺利完成了论文。", "Zài dǎoshī de nàixīn zhǐdǎo xià, tā shùnlì wánchéng le lùnwén.", "Di bawah bimbingan sabar dosen pembimbingnya, ia menyelesaikan skripsinya dengan lancar."),
+                        Word("w158_19", "主任", "zhǔrèn", "Kepala bagian / direktur", "Benda", "王主任正在办公室审阅下季度的工作方案。", "Wáng zhǔrèn zhèngzài bàngōngshì shěnyuè xià jìdù de gōngzuò fāng'àn.", "Kepala Bagian Wang sedang meninjau rancangan kerja triwulan depan di ruang kerjanya."),
+                        Word("w158_20", "组织", "zǔzhī", "Mengorganisasi / organisasi", "Kerja / Benda", "学生会精心组织了一场跨文化交流论坛。", "Xuéshenghuì jīngxīn zǔzhī le yì chǎng kuà wénhuà jiāoliú lùntán.", "Dewan mahasiswa mengorganisasi dengan cermat sebuah forum pertukaran lintas budaya.")
+                    ),
+                    exercises = bab158Stage5Part1Exercises,
+                    exercisesPart1 = bab158Stage5Part1Exercises,
+                    exercisesPart2 = bab158Stage5Part2Exercises
+                )
+            )
+        ),
+        // BAB 159: Perusahaan, Industri, Produksi & Kualitas (企业运营、工业制造与品质把控)
+        UnitCourse(
+            id = "unit_159",
+            unitNumber = 159,
+            title = "Perusahaan, Industri, Produksi & Kualitas",
+            subtitle = "Korporasi, jalur produksi, peralatan, pengendalian mutu, standar sistem, dan manufaktur HSK 5",
+            bannerTitle = "Industri & Kualitas",
+            emoji = "🏭",
+            level = "Level 159 (HSK 5)",
+            story = stories.getOrElse(158) { stories.first() },
+            nodes = listOf(
+                PathNode("u159_n1", "Output, Produk & Sektor Usaha", Color(0xFF0F766E), NodeIconType.CAP, isCompleted = false, lessonId = "u159_l1"),
+                PathNode("u159_n2", "Industri & Pengendalian", Color(0xFF0F766E), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u159_l2"),
+                PathNode("u159_n3", "Mutu, Perusahaan & Produksi", Color(0xFF0F766E), NodeIconType.CAP, isCompleted = false, lessonId = "u159_l3"),
+                PathNode("u159_n4", "Masa Depan, Batasan & Mutu", Color(0xFF0F766E), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u159_l4"),
+                PathNode("u159_n5", "Sistem, Aturan & Manufaktur", Color(0xFF0F766E), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u159_l5"),
+                PathNode("u159_n6", "Kuis Cerita Bab 159", Color(0xFF0F766E), NodeIconType.BOOK, isCompleted = false, lessonId = "u159_l1"),
+                PathNode("u159_n7", "Review & Checkpoint Bab 159", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u159_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u159_l1",
+                    title = "Menghasilkan, Hasil Produksi, Produk & Industri",
+                    subtitle = "Kosakata 产, 产量, 产品, dan 产业",
+                    grammarNote = "Fondasi produksi industri: 产 (chǎn - menghasilkan), 产量 (chǎnliàng - hasil produksi/output), 产品 (chǎnpǐn - produk), 产业 (chǎnyè - industri/sektor usaha).",
+                    newWords = listOf(
+                        Word("w159_1", "产", "chǎn", "Menghasilkan", "Kerja", "这个山区气候湿润，盛产优质绿茶。", "Zhè ge shānqū qìhòu shīrùn, shèng chǎn yōuzhì lǜchá.", "Wilayah pegunungan ini beriklim lembap dan melimpah menghasilkan teh hijau bermutu tinggi."),
+                        Word("w159_2", "产量", "chǎnliàng", "Hasil produksi / output", "Benda", "引进新设备后，工厂的日产量翻了一倍。", "Yǐnjìn xīn shèbèi hòu, gōngchǎng de rì chǎnliàng fān le yí bèi.", "Setelah mendatangkan mesin baru, output harian pabrik meningkat dua kali lipat."),
+                        Word("w159_3", "产品", "chǎnpǐn", "Produk", "Benda", "这款智能家居产品一上市就深受好评。", "Zhè kuǎn zhìnéng jiājū chǎnpǐn yì shàngshì jiù shēnshòu hǎopíng.", "Produk rumah pintar ini begitu diluncurkan langsung mendapat banyak pujian."),
+                        Word("w159_4", "产业", "chǎnyè", "Industri / sektor usaha", "Benda", "文化创意产业正成为推动城市发展的新引擎。", "Wénhuà chuàngyì chǎnyè zhèng chéngwéi tuīdòng chéngshì fāzhǎn de xīn yǐnqíng.", "Industri kreatif budaya kini menjadi motor baru pendorong kemajuan kota.")
+                    ),
+                    exercises = bab159Stage1Part1Exercises,
+                    exercisesPart1 = bab159Stage1Part1Exercises,
+                    exercisesPart2 = bab159Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u159_l2",
+                    title = "Sebutan, Kolam, Industri Manufaktur & Kendali",
+                    subtitle = "Kosakata 称为, 池, 工业, dan 控制",
+                    grammarNote = "Operasional pabrik & kendali: 称为 (chēngwéi - disebut sebagai), 池 (chí - kolam), 工业 (gōngyè - industri manufaktur), 控制 (kòngzhì - mengendalikan).",
+                    newWords = listOf(
+                        Word("w159_5", "称为", "chēngwéi", "Disebut sebagai", "Kerja", "这座历史悠久的城市被人们称为丝绸之乡。", "Zhè zuò lìshǐ yōujiǔ de chéngshì bèi rénmen chēngwéi sīchóu zhī xiāng.", "Kota bersejarah panjang ini dikenal orang sebagai negeri sutra."),
+                        Word("w159_6", "池", "chí", "Kolam", "Benda", "工厂旁边建了一座环保水净化池。", "Gōngchǎng pángbiān jiàn le yí zuò huánbǎo shuǐ jìnghuà chí.", "Di samping pabrik dibangun sebuah kolam penjernihan air ramah lingkungan."),
+                        Word("w159_7", "工业", "gōngyè", "Industri manufaktur", "Benda", "现代智能工业极大提高了生产效率与安全性。", "Xiàndài zhìnéng gōngyè jídà tígāo le shēngchǎn xiàolǜ yǔ ānquán xìng.", "Industri cerdas modern sangat meningkatkan efisiensi produksi serta keamanan."),
+                        Word("w159_8", "控制", "kòngzhì", "Mengendalikan / kontrol", "Kerja", "企业必须严格控制生产成本才能保持竞争优势。", "Qǐyè bìxū yángé kòngzhì shēngchǎn chéngběn cáinéng bǎochí jìngzhēng yōushì.", "Perusahaan wajib mengendalikan biaya produksi secara ketat agar menjaga keunggulan bersaing.")
+                    ),
+                    exercises = bab159Stage2Part1Exercises,
+                    exercisesPart1 = bab159Stage2Part1Exercises,
+                    exercisesPart2 = bab159Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u159_l3",
+                    title = "Kualitas, Korporasi, Peralatan & Produksi",
+                    subtitle = "Kosakata 品质, 企业, 设备, dan 生产",
+                    grammarNote = "Jantung perusahaan & mutu: 品质 (pǐnzhì - kualitas), 企业 (qǐyè - perusahaan), 设备 (shèbèi - peralatan), 生产 (shēngchǎn - memproduksi).",
+                    newWords = listOf(
+                        Word("w159_9", "品质", "pǐnzhì", "Kualitas / mutu", "Benda", "卓越的产品品质是赢得顾客信任的根本。", "Zhuóyuè de chǎnpǐn pǐnzhì shì yíngdé gùkè xìnrèn de gēnběn.", "Kualitas produk yang unggul adalah fondasi untuk meraih kepercayaan pelanggan."),
+                        Word("w159_10", "企业", "qǐyè", "Perusahaan / korporasi", "Benda", "这家绿色制造企业积极履行社会环保责任。", "Zhè jiā lǜsè zhìzào qǐyè jījí lǚxíng shèhuì huánbǎo zérèn.", "Perusahaan manufaktur hijau ini aktif menjalankan tanggung jawab lingkungan sosial."),
+                        Word("w159_11", "设备", "shèbèi", "Peralatan / perangkat", "Benda", "车间里的自动化设备每周都进行定期维护。", "Chējiān lǐ de zìdònghuà shèbèi měi zhōu dōu jìnxíng dìngqī wéihù.", "Peralatan otomatis di bengkel produksi dirawat secara berkala setiap pekan."),
+                        Word("w159_12", "生产", "shēngchǎn", "Memproduksi", "Kerja", "这条绿色生产线极大减少了能源消耗。", "Zhè tiáo lǜsè shēngchǎn xiàn jídà jiǎnshǎo le néngyuán xiāohào.", "Jalur produksi hijau ini sangat mengurangi konsumsi energi.")
+                    ),
+                    exercises = bab159Stage3Part1Exercises,
+                    exercisesPart1 = bab159Stage3Part1Exercises,
+                    exercisesPart2 = bab159Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u159_l4",
+                    title = "Masa Depan, Batasan, Bermutu Tinggi & Membangun",
+                    subtitle = "Kosakata 未来, 限制, 优质, dan 造",
+                    grammarNote = "Visi & standar kualitas: 未来 (wèilái - masa depan), 限制 (xiànzhì - membatasi/batasan), 优质 (yōuzhì - bermutu tinggi), 造 (zào - membuat/membangun).",
+                    newWords = listOf(
+                        Word("w159_13", "未来", "wèilái", "Masa depan", "Benda / Sifat", "大家对这项新技术的未来前景充满信心。", "Dàjiā duì zhè xiàng xīn jìshù de wèilái qiánjǐng chōngmǎn xìnxīn.", "Semua orang penuh keyakinan terhadap prospek masa depan teknologi baru ini."),
+                        Word("w159_14", "限制", "xiànzhì", "Membatasi / batasan", "Kerja / Benda", "在线学习打破了时间和空间的限制。", "Zàixiàn xuéxí dǎpò le shíjiān hé kōngjiān de xiànzhì.", "Belajar daring mendobrak batasan waktu dan ruang."),
+                        Word("w159_15", "优质", "yōuzhì", "Bermutu tinggi", "Sifat", "这家品牌坚持选用优质原料生产每一件商品。", "Zhè jiā pǐnpái jiānchí xuǎnyòng yōuzhì yuánliào shēngchǎn měi yí jiàn shāngpǐn.", "Merek ini teguh memilih bahan baku bermutu tinggi untuk memproduksi setiap barang."),
+                        Word("w159_16", "造", "zào", "Membuat / membangun", "Kerja", "工程师们在河上造了一座现代化大桥。", "Gōngchéngshī men zài hé shàng zào le yí zuò xiàndàihuà dàqiáo.", "Para insinyur membangun sebuah jembatan besar modern di atas sungai.")
+                    ),
+                    exercises = bab159Stage4Part1Exercises,
+                    exercisesPart1 = bab159Stage4Part1Exercises,
+                    exercisesPart2 = bab159Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u159_l5",
+                    title = "Merumuskan, Sistem, Manufaktur & Pembuatan",
+                    subtitle = "Kosakata 制订, 制度, 制造, dan 制作",
+                    grammarNote = "Sintesis tata kelola industri: 制订 (zhìdìng - merumuskan), 制度 (zhìdù - sistem/aturan), 制造 (zhìzào - manufaktur), 制作 (zhìzuò - membuat/memproduksi).",
+                    newWords = listOf(
+                        Word("w159_17", "制订", "zhìdìng", "Merumuskan / menyusun", "Kerja", "团队针对新项目制订了详细的质量检验计划。", "Tuánduì zhēnduì xīn xiàngmù zhìdìng le xiángxì de zhìliàng jiǎnyàn jìhuà.", "Tim merumuskan rencana pemeriksaan mutu terperinci untuk proyek baru."),
+                        Word("w159_18", "制度", "zhìdù", "Sistem / aturan", "Benda", "完善的管理制度能保障企业高效稳健运行。", "Wánshàn de guǎnlǐ zhìdù néng bǎozhàng qǐyè gāoxiào wěnjiàn yùnxíng.", "Sistem manajemen yang matang mampu menjamin operasional perusahaan efisien dan stabil."),
+                        Word("w159_19", "制造", "zhìzào", "Memproduksi / manufaktur", "Kerja", "这家高端制造企业自主研发了精密芯片。", "Zhè jiā gāoduān zhìzào qǐyè zìzhǔ yánfā le jīngmì xīnpiàn.", "Perusahaan manufaktur berteknologi tinggi ini mengembangkan cip presisi secara mandiri."),
+                        Word("w159_20", "制作", "zhìzuò", "Membuat / memproduksi", "Kerja", "这件精巧的手工陶器需要耗时三天制作。", "Zhè jiàn jīngqiǎo de shǒugōng táoqì xūyào hàoshí sān tiān zhìzuò.", "Keramik buatan tangan yang halus ini membutuhkan waktu tiga hari untuk dibuat.")
+                    ),
+                    exercises = bab159Stage5Part1Exercises,
+                    exercisesPart1 = bab159Stage5Part1Exercises,
+                    exercisesPart2 = bab159Stage5Part2Exercises
+                )
+            )
         )
     )
 }

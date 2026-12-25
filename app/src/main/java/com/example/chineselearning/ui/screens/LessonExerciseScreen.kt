@@ -473,12 +473,14 @@ fun LessonExerciseScreen(
             }
         },
         bottomBar = {
-            // Animated bottom bar / feedback sheet with spring slide-up and error shake.
+            // Smooth, non-bouncy bottom bar / feedback sheet transition.
             // Uses sticky `displayedFeedback` snapshot (Rule 18) so exit animation never flashes red.
             AnimatedContent(
                 targetState = isSubmitted,
                 transitionSpec = {
-                    HaloHanziMotionSpecs.feedbackSheetTransition(isEnteringFeedback = targetState)
+                    (fadeIn(animationSpec = tween(durationMillis = 180, easing = FastOutSlowInEasing)) togetherWith
+                        fadeOut(animationSpec = tween(durationMillis = 140, easing = FastOutSlowInEasing)))
+                        .using(SizeTransform(clip = false))
                 },
                 label = "answerFeedbackSheetTransition"
             ) { submitted ->
@@ -686,10 +688,13 @@ fun LessonExerciseScreen(
         val exerciseTransitionKey = "${exercise.id}_${isReviewMode}_$currentReviewIdx"
         AnimatedContent(
             targetState = exerciseTransitionKey,
-            transitionSpec = { HaloHanziMotionSpecs.stageSlideTransition() },
+            transitionSpec = {
+                fadeIn(animationSpec = tween(durationMillis = 200, easing = FastOutSlowInEasing)) togetherWith
+                    fadeOut(animationSpec = tween(durationMillis = 150, easing = FastOutSlowInEasing))
+            },
             modifier = Modifier
                 .fillMaxSize()
-                .padding(innerPadding),
+                .padding(top = innerPadding.calculateTopPadding(), bottom = 104.dp),
             label = "haloHanziStageExerciseTransition"
         ) { _ ->
         Column(
@@ -1818,7 +1823,8 @@ fun LessonExerciseScreen(
                         }
                     },
                     isSubmitted = isSubmitted,
-                    ttsManager = ttsManager
+                    ttsManager = ttsManager,
+                    preferredWords = activeChapterWords
                 )
             }
 
