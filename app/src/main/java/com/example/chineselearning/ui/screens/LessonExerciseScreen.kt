@@ -52,6 +52,7 @@ import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import com.example.chineselearning.audio.SoundFxManager
 import com.example.chineselearning.data.model.Exercise
+import com.example.chineselearning.data.model.orderedPedagogically
 import java.util.Locale
 import kotlin.math.roundToInt
 import kotlinx.coroutines.delay

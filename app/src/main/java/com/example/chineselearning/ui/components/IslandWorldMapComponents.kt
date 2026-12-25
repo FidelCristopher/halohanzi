@@ -344,14 +344,86 @@ object IslandWorldRegistry {
         100 to "Pulau Menara Kronometer",
         105 to "Pulau Cakrawala Uap",
 
-        // HSK 5 — Era V: Metropolis, Eko-Futuristik & Sci-Fi (Bab 106-185)
+        // HSK 5 — Era V: Metropolis, Eko-Futuristik, Cyberpunk & Sci-Fi (Bab 106-185: 80 Pulau Unik)
         106 to "Pulau Kota Neon Hujan",
+        107 to "Pulau Plaza Lentera Kaca",
+        108 to "Pulau Teluk Cahaya Senja",
+        109 to "Pulau Monumen Integritas Baja",
+        110 to "Pulau Jembatan Solidaritas Neon",
+        111 to "Pulau Paviliun Cinta Kaca",
+        112 to "Pulau Balai Etika Futuristik",
         113 to "Pulau Menara Harmoni Kaca",
+        114 to "Pulau Taman Empati Surya",
+        115 to "Pulau Distrik Kafe Hologram",
+        116 to "Pulau Menara Siaran Langit",
+        117 to "Pulau Galeri Media Kristal",
+        118 to "Pulau Pusat Arsip Awan",
+        119 to "Pulau Stasiun Maglev Pesisir",
         120 to "Pulau Taman Vertikal Surya",
+        121 to "Pulau Teras Hidroponik Hijau",
+        122 to "Pulau Menara Turbin Angin",
+        123 to "Pulau Kanal Energi Biru",
+        124 to "Pulau Kota Kaca Tropis",
+        125 to "Pulau Dermaga Kapal Surya",
+        126 to "Pulau Plaza Pasar Drone",
+        127 to "Pulau Menara Bursa Digital",
+        128 to "Pulau Distrik Inovasi Robot",
+        129 to "Pulau Pabrik Otomasi Bersih",
+        130 to "Pulau Hub Logistik Melayang",
+        131 to "Pulau Menara Korporasi Kaca",
+        132 to "Pulau Balai Konferensi Global",
+        133 to "Pulau Jembatan Cahaya Kota",
+        134 to "Pulau Teluk Marina Futuristik",
         135 to "Pulau Kubah Bawah Laut",
+        136 to "Pulau Terumbu Kaca Akuatik",
+        137 to "Pulau Stasiun Riset Samudra",
+        138 to "Pulau Mercusuar Laser Biru",
+        139 to "Pulau Taman Bio-Koral",
+        140 to "Pulau Klinik Nanoteknologi",
+        141 to "Pulau Sanatorium Kubah Udara",
+        142 to "Pulau Arena Olahraga Holo",
+        143 to "Pulau Stadion Kubah Cahaya",
+        144 to "Pulau Kebun Gizi Masa Depan",
+        145 to "Pulau Menara Kuliner Langit",
+        146 to "Pulau Kampus Riset Kaca",
+        147 to "Pulau Perpustakaan Hologram",
+        148 to "Pulau Balai Retorika Cahaya",
+        149 to "Pulau Menara Logika Prismatik",
         150 to "Pulau Pelabuhan Antariksa",
+        151 to "Pulau Taman Zen Futuristik",
         152 to "Pulau Laboratorium Kuantum",
+        153 to "Pulau Kubah Matriks Data",
+        154 to "Pulau Gurun Panel Surya",
+        155 to "Pulau Menara Cermin Termal",
+        156 to "Pulau Cagar Biosfer Kubah",
+        157 to "Pulau Hutan Kaca Ekologi",
+        158 to "Pulau Stasiun Cuaca Satelit",
+        159 to "Pulau Puncak Radar Awan",
+        160 to "Pulau Teater Proyeksi 3D",
+        161 to "Pulau Museum Seni Digital",
+        162 to "Pulau Plaza Musik Sintesis",
+        163 to "Pulau Distrik Mode Neon",
+        164 to "Pulau Menara Desain Kinetik",
+        165 to "Pulau Balai Diplomasi Dunia",
+        166 to "Pulau Istana Hukum Kristal",
+        167 to "Pulau Forum Warga Global",
+        168 to "Pulau Pusat Keamanan Siber",
+        169 to "Pulau Menara Jaringan Serat",
         170 to "Pulau Stasiun Orbit Rendah",
+        171 to "Pulau Landasan Roket Timur",
+        172 to "Pulau Kubah Gravitasi Nol",
+        173 to "Pulau Dek Pengamat Komet",
+        174 to "Pulau Galangan Pesawat Ion",
+        175 to "Pulau Menara Transmisi Bintang",
+        176 to "Pulau Kristal Kuantum",
+        177 to "Pulau Terowongan Cahaya Waktu",
+        178 to "Pulau Jembatan Plasma Biru",
+        179 to "Pulau Benteng Reaktor Fusi",
+        180 to "Pulau Cakrawala Metropolis",
+        181 to "Pulau Menara Cakrawala Awan",
+        182 to "Pulau Koloni Kubah Es",
+        183 to "Pulau Pelabuhan Bintang Utara",
+        184 to "Pulau Gerbang Stratosfer",
         185 to "Pulau Gerbang Galaksi",
 
         // HSK 6 — Era VI: Fantasi Tinggi, Mitologi & Kosmos (Bab 186-275)
@@ -599,30 +671,62 @@ object IslandWorldRegistry {
                 )
             }
 
-            IslandEra.ERA_5_FUTURISTIC_NEON -> when (unitNumber % 4) {
+            IslandEra.ERA_5_FUTURISTIC_NEON -> when (unitNumber % 8) {
                 0 -> BiomeSwatch(
+                    // Eco-Mint Solar Metropolis
                     Color(0xFF122645), Color(0xFF193763), Color(0xFF1F4B7E), Color(0xFF5CE1E6),
                     Color(0xFF8EE0B8), Color(0xFF66C79A), Color(0xFF52B286), Color(0xFF3B946B),
                     Color(0xFF7894B2), Color(0xFF5C7794), Color(0xFF3C526B),
                     Color(0xFFE2F1F8), Color(0xFF22C3D6), Color(0xFF52BF98), Color(0xFF338C6D)
                 )
                 1 -> BiomeSwatch(
+                    // Golden Solar-Desert Array
                     Color(0xFF1C3559), Color(0xFF264878), Color(0xFF315B96), Color(0xFFFFD166),
                     Color(0xFFFFE5A6), Color(0xFFEEC975), Color(0xFFD9B159), Color(0xFFBF9640),
                     Color(0xFF8599B2), Color(0xFF667B94), Color(0xFF485A70),
                     Color(0xFF1E88E5), Color(0xFF5CE1E6), Color(0xFF54B89B), Color(0xFF368A72)
                 )
                 2 -> BiomeSwatch(
+                    // Arctic Cryo-Quantum Lab
                     Color(0xFF163A5F), Color(0xFF1E4F80), Color(0xFF2865A1), Color(0xFF99F3FF),
                     Color(0xFFEBF7FF), Color(0xFFCDE8FA), Color(0xFFAED4F0), Color(0xFF8DBBE0),
                     Color(0xFF7D9BB8), Color(0xFF5F7D99), Color(0xFF415B75),
                     Color(0xFFFFFFFF), Color(0xFF00D4FF), Color(0xFF4EB8CC), Color(0xFF318699)
                 )
-                else -> BiomeSwatch(
+                3 -> BiomeSwatch(
+                    // Cyberpunk Neon-Violet Plaza
                     Color(0xFF251A4D), Color(0xFF34256B), Color(0xFF45328A), Color(0xFF66F7FF),
                     Color(0xFFC4B8F2), Color(0xFFA294DE), Color(0xFF8878C7), Color(0xFF6E5EAD),
                     Color(0xFF7D78A6), Color(0xFF5E5A85), Color(0xFF423F63),
                     Color(0xFFFFFFFF), Color(0xFFFF5E99), Color(0xFF5CE1E6), Color(0xFF38A6B0)
+                )
+                4 -> BiomeSwatch(
+                    // Underwater Coral-Teal Biodome
+                    Color(0xFF0D3B4C), Color(0xFF13546B), Color(0xFF1A6D8A), Color(0xFF7FFFD4),
+                    Color(0xFF9AF0E4), Color(0xFF69D4C8), Color(0xFF4EBAB0), Color(0xFF359990),
+                    Color(0xFF5A8DA6), Color(0xFF417087), Color(0xFF2A5063),
+                    Color(0xFFE6FAFC), Color(0xFF00E5FF), Color(0xFF4CD4B0), Color(0xFF2C9C82)
+                )
+                5 -> BiomeSwatch(
+                    // Emerald Vertical-Garden Eco City
+                    Color(0xFF144536), Color(0xFF1C5E4A), Color(0xFF25785F), Color(0xFF9BF6B0),
+                    Color(0xFFB4F09C), Color(0xFF88D46E), Color(0xFF6EB856), Color(0xFF51993D),
+                    Color(0xFF8DA399), Color(0xFF6E857B), Color(0xFF4E635A),
+                    Color(0xFFF4FAFC), Color(0xFF26D6A8), Color(0xFF57C978), Color(0xFF359454)
+                )
+                6 -> BiomeSwatch(
+                    // Titanium Orbital-Port Slate
+                    Color(0xFF1E293B), Color(0xFF2B3B52), Color(0xFF3A4E6B), Color(0xFF38BDF8),
+                    Color(0xFFDCE6F2), Color(0xFFBACBE0), Color(0xFF9CB2CC), Color(0xFF7E96B5),
+                    Color(0xFF64748B), Color(0xFF475569), Color(0xFF334155),
+                    Color(0xFFF8FAFC), Color(0xFF38BDF8), Color(0xFF4DB6AC), Color(0xFF2D8A82)
+                )
+                else -> BiomeSwatch(
+                    // Twilight Rose-Cyan Hologram District
+                    Color(0xFF311B47), Color(0xFF472766), Color(0xFF5E3585), Color(0xFFFFB3D9),
+                    Color(0xFFF5D0E6), Color(0xFFE3A8CC), Color(0xFFCC8AB3), Color(0xFFB06D97),
+                    Color(0xFF876E9C), Color(0xFF69527D), Color(0xFF4B385C),
+                    Color(0xFFFFFFFF), Color(0xFF5CE1E6), Color(0xFF70D6E0), Color(0xFF42A1B0)
                 )
             }
 
@@ -2052,23 +2156,97 @@ private fun DrawScope.drawChapterThemedLandmarks(
         }
 
         IslandEra.ERA_5_FUTURISTIC_NEON -> {
-            drawFlatFutureDome(theme, upLeft, 25.dp.toPx())
-            drawFlatNeonTower(theme, upLeftMid)
-            drawFlatSolarArray(upLeftBot)
-            drawFlatRoundTree(theme, upRight, 1.04f)
-            drawFlatFutureDome(theme, upRightMid, 18.dp.toPx())
-            if (theme.unitNumber % 2 == 0) drawFlatRocketPad(sideCenter) else drawFlatNeonTower(theme, sideCenter)
-            midLeftSlot?.let { drawFlatSolarArray(it) }
-            midRightSlot?.let { drawFlatNeonTower(theme, it) }
+            // Rotate rich Era V futuristic landmarks per chapter so every HSK 5 island feels distinct!
+            when (theme.unitNumber % 5) {
+                0 -> {
+                    // Hologram Metropolis & Light Arch
+                    drawFlatHologramTower(theme, upLeft, animPhase)
+                    drawFlatNeonTower(theme, upLeftMid)
+                    drawFlatSolarArray(upLeftBot)
+                    drawFlatLightBridgeArch(theme, upRight)
+                    drawFlatVerticalSolarGarden(theme, upRightMid)
+                    drawFlatRocketPad(sideCenter)
+                    midLeftSlot?.let { drawFlatSolarArray(it) }
+                    midRightSlot?.let { drawFlatHologramTower(theme, it, animPhase) }
+                }
+                1 -> {
+                    // Underwater Biodome & Aquatic Research
+                    drawFlatUnderwaterDome(theme, upLeft, 24.dp.toPx())
+                    drawFlatVerticalSolarGarden(theme, upLeftMid)
+                    drawFlatLightBridgeArch(theme, upLeftBot)
+                    drawFlatRoundTree(theme, upRight, 1.04f)
+                    drawFlatHologramTower(theme, upRightMid, animPhase)
+                    drawFlatUnderwaterDome(theme, sideCenter, 19.dp.toPx())
+                    midLeftSlot?.let { drawFlatSolarArray(it) }
+                    midRightSlot?.let { drawFlatNeonTower(theme, it) }
+                }
+                2 -> {
+                    // Quantum Lab & Crystal Core
+                    drawFlatQuantumLab(theme, upLeft, animPhase)
+                    drawFlatHologramTower(theme, upLeftMid, animPhase)
+                    drawFlatSolarArray(upLeftBot)
+                    drawFlatFutureDome(theme, upRight, 20.dp.toPx())
+                    drawFlatLightBridgeArch(theme, upRightMid)
+                    drawFlatQuantumLab(theme, sideCenter, animPhase)
+                    midLeftSlot?.let { drawFlatNeonTower(theme, it) }
+                    midRightSlot?.let { drawFlatVerticalSolarGarden(theme, it) }
+                }
+                3 -> {
+                    // Eco-Vertical Solar Garden & Green Tech
+                    drawFlatVerticalSolarGarden(theme, upLeft)
+                    drawFlatFutureDome(theme, upLeftMid, 22.dp.toPx())
+                    drawFlatSolarArray(upLeftBot)
+                    drawFlatRoundTree(theme, upRight, 1.06f)
+                    drawFlatLightBridgeArch(theme, upRightMid)
+                    drawFlatHologramTower(theme, sideCenter, animPhase)
+                    midLeftSlot?.let { drawFlatVerticalSolarGarden(theme, it) }
+                    midRightSlot?.let { drawFlatSolarArray(it) }
+                }
+                else -> {
+                    // Spaceport & Orbital Launch Hub
+                    drawFlatRocketPad(upLeft)
+                    drawFlatQuantumLab(theme, upLeftMid, animPhase)
+                    drawFlatSolarArray(upLeftBot)
+                    drawFlatHologramTower(theme, upRight, animPhase)
+                    drawFlatUnderwaterDome(theme, upRightMid, 19.dp.toPx())
+                    drawFlatLightBridgeArch(theme, sideCenter)
+                    midLeftSlot?.let { drawFlatFutureDome(theme, it, 18.dp.toPx()) }
+                    midRightSlot?.let { drawFlatRocketPad(it) }
+                }
+            }
             if (lowerIsland != null) {
-                drawFlatFutureDome(theme, lowL1!!, 21.dp.toPx())
-                drawFlatRocketPad(lowL2!!)
-                drawFlatSolarArray(lowL3!!)
-                drawFlatRoundTree(theme, lowL4!!, 1.02f)
-                drawFlatNeonTower(theme, lowR1!!)
-                drawFlatFutureDome(theme, lowR2!!, 19.dp.toPx())
-                drawFlatSolarArray(lowR3!!)
-                drawFlatNeonTower(theme, lowR4!!)
+                when (theme.unitNumber % 3) {
+                    0 -> {
+                        drawFlatUnderwaterDome(theme, lowL1!!, 21.dp.toPx())
+                        drawFlatRocketPad(lowL2!!)
+                        drawFlatSolarArray(lowL3!!)
+                        drawFlatRoundTree(theme, lowL4!!, 1.02f)
+                        drawFlatHologramTower(theme, lowR1!!, animPhase)
+                        drawFlatVerticalSolarGarden(theme, lowR2!!)
+                        drawFlatLightBridgeArch(theme, lowR3!!)
+                        drawFlatQuantumLab(theme, lowR4!!, animPhase)
+                    }
+                    1 -> {
+                        drawFlatQuantumLab(theme, lowL1!!, animPhase)
+                        drawFlatVerticalSolarGarden(theme, lowL2!!)
+                        drawFlatLightBridgeArch(theme, lowL3!!)
+                        drawFlatSolarArray(lowL4!!)
+                        drawFlatFutureDome(theme, lowR1!!, 20.dp.toPx())
+                        drawFlatRocketPad(lowR2!!)
+                        drawFlatRoundTree(theme, lowR3!!, 1.0f)
+                        drawFlatHologramTower(theme, lowR4!!, animPhase)
+                    }
+                    else -> {
+                        drawFlatVerticalSolarGarden(theme, lowL1!!)
+                        drawFlatHologramTower(theme, lowL2!!, animPhase)
+                        drawFlatSolarArray(lowL3!!)
+                        drawFlatUnderwaterDome(theme, lowL4!!, 18.dp.toPx())
+                        drawFlatLightBridgeArch(theme, lowR1!!)
+                        drawFlatQuantumLab(theme, lowR2!!, animPhase)
+                        drawFlatSolarArray(lowR3!!)
+                        drawFlatNeonTower(theme, lowR4!!)
+                    }
+                }
             }
         }
 
@@ -2812,6 +2990,115 @@ private fun DrawScope.drawFlatRocketPad(baseCenter: Offset) {
     drawPath(path = body, color = Color.White)
     drawCircle(color = Color(0xFF22C3D6), radius = 3.2.dp.toPx(), center = Offset(baseCenter.x, baseCenter.y - 17.dp.toPx()))
     drawCircle(color = Color(0xFFFF6D00), radius = 4.5.dp.toPx(), center = Offset(baseCenter.x, baseCenter.y - 1.dp.toPx()))
+}
+
+private fun DrawScope.drawFlatHologramTower(theme: IslandWorldTheme, baseCenter: Offset, animPhase: Float) {
+    val pulse = 0.72f + 0.28f * sin(animPhase * 2f * PI.toFloat())
+    drawOval(color = Color(0x280E2C47), topLeft = Offset(baseCenter.x - 13.dp.toPx(), baseCenter.y - 3.dp.toPx()), size = Size(26.dp.toPx(), 7.dp.toPx()))
+    // Sleek 2-tone titanium base tower
+    drawRoundRect(color = Color(0xFF243B5E), topLeft = Offset(baseCenter.x - 8.dp.toPx(), baseCenter.y - 24.dp.toPx()), size = Size(16.dp.toPx(), 24.dp.toPx()), cornerRadius = CornerRadius(3.dp.toPx(), 3.dp.toPx()))
+    drawRoundRect(color = Color(0xFF395B8A), topLeft = Offset(baseCenter.x - 8.dp.toPx(), baseCenter.y - 24.dp.toPx()), size = Size(8.dp.toPx(), 24.dp.toPx()), cornerRadius = CornerRadius(3.dp.toPx(), 3.dp.toPx()))
+    // Glowing neon emitter ribs
+    for (i in 0 until 3) {
+        val y = baseCenter.y - (6 + i * 6).dp.toPx()
+        drawLine(color = theme.propSecondary, start = Offset(baseCenter.x - 6.dp.toPx(), y), end = Offset(baseCenter.x + 6.dp.toPx(), y), strokeWidth = 1.8.dp.toPx(), cap = StrokeCap.Round)
+    }
+    // Translucent holographic projection cone & pulsing orb
+    val holoY = baseCenter.y - 34.dp.toPx()
+    val beam = Path().apply {
+        moveTo(baseCenter.x - 4.dp.toPx(), baseCenter.y - 24.dp.toPx())
+        lineTo(baseCenter.x - 10.dp.toPx(), holoY)
+        lineTo(baseCenter.x + 10.dp.toPx(), holoY)
+        lineTo(baseCenter.x + 4.dp.toPx(), baseCenter.y - 24.dp.toPx())
+        close()
+    }
+    drawPath(path = beam, color = theme.propSecondary.copy(alpha = 0.24f * pulse))
+    drawCircle(color = theme.propSecondary.copy(alpha = 0.35f * pulse), radius = 8.dp.toPx(), center = Offset(baseCenter.x, holoY))
+    drawCircle(color = Color(0xFFB8F8FF), radius = 4.2.dp.toPx(), center = Offset(baseCenter.x, holoY))
+    drawOval(
+        color = Color.White.copy(alpha = 0.75f * pulse),
+        topLeft = Offset(baseCenter.x - 10.dp.toPx(), holoY - 3.dp.toPx()),
+        size = Size(20.dp.toPx(), 6.dp.toPx()),
+        style = Stroke(width = 1.4.dp.toPx())
+    )
+}
+
+private fun DrawScope.drawFlatUnderwaterDome(theme: IslandWorldTheme, baseCenter: Offset, radius: Float) {
+    drawOval(color = Color(0x2E0A3347), topLeft = Offset(baseCenter.x - radius * 1.1f, baseCenter.y - 3.dp.toPx()), size = Size(radius * 2.2f, 8.dp.toPx()))
+    // Deep aqua interior biodome
+    drawArc(color = Color(0xFF1496B5), startAngle = 180f, sweepAngle = 180f, useCenter = true, topLeft = Offset(baseCenter.x - radius, baseCenter.y - radius), size = Size(radius * 2f, radius * 2f))
+    // Glowing inner coral/reef silhouette inside glass dome
+    drawCircle(color = Color(0xFF4CE8D6), radius = radius * 0.28f, center = Offset(baseCenter.x - radius * 0.25f, baseCenter.y - radius * 0.24f))
+    drawCircle(color = Color(0xFFFF85A1), radius = radius * 0.20f, center = Offset(baseCenter.x + radius * 0.24f, baseCenter.y - radius * 0.18f))
+    // Glass dome ribs & bright specular reflection
+    drawArc(color = Color(0xFFE0FAFF).copy(alpha = 0.85f), startAngle = 180f, sweepAngle = 180f, useCenter = false, topLeft = Offset(baseCenter.x - radius, baseCenter.y - radius), size = Size(radius * 2f, radius * 2f), style = Stroke(width = 2.2.dp.toPx()))
+    drawArc(color = Color.White.copy(alpha = 0.72f), startAngle = 198f, sweepAngle = 48f, useCenter = false, topLeft = Offset(baseCenter.x - radius * 0.76f, baseCenter.y - radius * 0.76f), size = Size(radius * 1.52f, radius * 1.52f), style = Stroke(width = 2.4.dp.toPx(), cap = StrokeCap.Round))
+    // Steel pressure collar base
+    drawRoundRect(color = Color(0xFF335773), topLeft = Offset(baseCenter.x - radius * 1.02f, baseCenter.y - 3.dp.toPx()), size = Size(radius * 2.04f, 5.dp.toPx()), cornerRadius = CornerRadius(2.5.dp.toPx(), 2.5.dp.toPx()))
+    drawLine(color = theme.propSecondary, start = Offset(baseCenter.x - radius * 0.85f, baseCenter.y - 0.5.dp.toPx()), end = Offset(baseCenter.x + radius * 0.85f, baseCenter.y - 0.5.dp.toPx()), strokeWidth = 1.6.dp.toPx(), cap = StrokeCap.Round)
+}
+
+private fun DrawScope.drawFlatVerticalSolarGarden(theme: IslandWorldTheme, baseCenter: Offset) {
+    drawOval(color = Color(0x28103824), topLeft = Offset(baseCenter.x - 14.dp.toPx(), baseCenter.y - 3.dp.toPx()), size = Size(28.dp.toPx(), 7.dp.toPx()))
+    // 3 stepped white eco-terraces with lush green vertical foliage
+    for (tier in 0 until 3) {
+        val w = (22 - tier * 3.5f).dp.toPx()
+        val y = baseCenter.y - (8 + tier * 9).dp.toPx()
+        drawRoundRect(color = Color(0xFFF0F8FA), topLeft = Offset(baseCenter.x - w / 2f, y), size = Size(w, 8.dp.toPx()), cornerRadius = CornerRadius(3.dp.toPx(), 3.dp.toPx()))
+        // Sunlit foliage band spilling over each terrace
+        drawRoundRect(color = theme.treeLight, topLeft = Offset(baseCenter.x - w * 0.44f, y + 4.5.dp.toPx()), size = Size(w * 0.88f, 3.8.dp.toPx()), cornerRadius = CornerRadius(2.dp.toPx(), 2.dp.toPx()))
+    }
+    // Rooftop angled solar panel wing
+    val roofY = baseCenter.y - 31.dp.toPx()
+    drawRoundRect(color = Color(0xFF1B4B82), topLeft = Offset(baseCenter.x - 9.dp.toPx(), roofY), size = Size(18.dp.toPx(), 5.5.dp.toPx()), cornerRadius = CornerRadius(1.5.dp.toPx(), 1.5.dp.toPx()))
+    drawLine(color = Color(0xFF80F5FF), start = Offset(baseCenter.x - 7.dp.toPx(), roofY + 2.7.dp.toPx()), end = Offset(baseCenter.x + 7.dp.toPx(), roofY + 2.7.dp.toPx()), strokeWidth = 1.2.dp.toPx())
+}
+
+private fun DrawScope.drawFlatQuantumLab(theme: IslandWorldTheme, baseCenter: Offset, animPhase: Float) {
+    val pulse = 0.65f + 0.35f * cos(animPhase * 2f * PI.toFloat())
+    drawOval(color = Color(0x2A102542), topLeft = Offset(baseCenter.x - 15.dp.toPx(), baseCenter.y - 3.dp.toPx()), size = Size(30.dp.toPx(), 7.dp.toPx()))
+    // Wide hexagonal sleek lab chassis
+    drawRoundRect(color = Color(0xFFDCEBF5), topLeft = Offset(baseCenter.x - 13.dp.toPx(), baseCenter.y - 14.dp.toPx()), size = Size(26.dp.toPx(), 14.dp.toPx()), cornerRadius = CornerRadius(4.dp.toPx(), 4.dp.toPx()))
+    drawRoundRect(color = Color(0xFF284366), topLeft = Offset(baseCenter.x - 10.dp.toPx(), baseCenter.y - 11.dp.toPx()), size = Size(20.dp.toPx(), 5.dp.toPx()), cornerRadius = CornerRadius(2.dp.toPx(), 2.dp.toPx()))
+    // Floating glowing quantum diamond core above lab
+    val coreY = baseCenter.y - 24.dp.toPx()
+    drawCircle(color = theme.propSecondary.copy(alpha = 0.28f * pulse), radius = 9.dp.toPx(), center = Offset(baseCenter.x, coreY))
+    val diamond = Path().apply {
+        moveTo(baseCenter.x, coreY - 7.dp.toPx())
+        lineTo(baseCenter.x + 5.dp.toPx(), coreY)
+        lineTo(baseCenter.x, coreY + 7.dp.toPx())
+        lineTo(baseCenter.x - 5.dp.toPx(), coreY)
+        close()
+    }
+    drawPath(path = diamond, color = theme.propSecondary)
+    drawCircle(color = Color.White, radius = 2.2.dp.toPx(), center = Offset(baseCenter.x, coreY - 1.dp.toPx()))
+}
+
+private fun DrawScope.drawFlatLightBridgeArch(theme: IslandWorldTheme, baseCenter: Offset) {
+    val w = 24.dp.toPx()
+    val h = 18.dp.toPx()
+    // Left & right futuristic pylons
+    drawRoundRect(color = Color(0xFF334E6E), topLeft = Offset(baseCenter.x - w / 2f - 2.dp.toPx(), baseCenter.y - 12.dp.toPx()), size = Size(4.5.dp.toPx(), 12.dp.toPx()), cornerRadius = CornerRadius(2.dp.toPx(), 2.dp.toPx()))
+    drawRoundRect(color = Color(0xFF334E6E), topLeft = Offset(baseCenter.x + w / 2f - 2.5.dp.toPx(), baseCenter.y - 12.dp.toPx()), size = Size(4.5.dp.toPx(), 12.dp.toPx()), cornerRadius = CornerRadius(2.dp.toPx(), 2.dp.toPx()))
+    // Glowing neon light-arch ribbon
+    drawArc(
+        color = theme.propSecondary.copy(alpha = 0.42f),
+        startAngle = 180f,
+        sweepAngle = 180f,
+        useCenter = false,
+        topLeft = Offset(baseCenter.x - w / 2f, baseCenter.y - h - 4.dp.toPx()),
+        size = Size(w, h * 1.4f),
+        style = Stroke(width = 6.dp.toPx(), cap = StrokeCap.Round)
+    )
+    drawArc(
+        color = Color(0xFFE0FCFF),
+        startAngle = 180f,
+        sweepAngle = 180f,
+        useCenter = false,
+        topLeft = Offset(baseCenter.x - w / 2f, baseCenter.y - h - 4.dp.toPx()),
+        size = Size(w, h * 1.4f),
+        style = Stroke(width = 2.4.dp.toPx(), cap = StrokeCap.Round)
+    )
 }
 
 private fun DrawScope.drawFlatCrystalSpire(theme: IslandWorldTheme, baseCenter: Offset) {
