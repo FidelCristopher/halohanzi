@@ -13,12 +13,14 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxScope
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.GenericShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
@@ -3269,6 +3271,331 @@ fun HexagonStageNode(
                     color = DeepNavy,
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis
+                )
+            }
+        }
+    }
+}
+
+/**
+ * 2.5D Flat-Vector Thematic Island Signboard / Billboard standing at the entrance of each chapter island.
+ * Each of the 6 Eras has a bespoke architectural signboard style with twin posts, 3D rim depth,
+ * and thematic corner ornaments while keeping Bab number, Island name & Chapter theme crystal clear.
+ */
+@Composable
+fun IslandChapterSignboard(
+    unitNumber: Int,
+    bannerTitle: String,
+    subtitle: String,
+    theme: IslandWorldTheme,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier
+) {
+    // Era-specific signboard visual palette (frame, 3D rim, inner board face, text & badge colors)
+    val isDarkFace = theme.era == IslandEra.ERA_4_STEAMPUNK_MARITIME ||
+        theme.era == IslandEra.ERA_5_FUTURISTIC_NEON ||
+        theme.era == IslandEra.ERA_6_MYTHIC_COSMOS
+
+    val frameColor = when (theme.era) {
+        IslandEra.ERA_1_NATURAL_DAWN -> Color(0xFF9C6231)      // Warm oak wood frame
+        IslandEra.ERA_2_ANCIENT_PREHISTORIC -> Color(0xFF8C725B) // Carved megalith stone
+        IslandEra.ERA_3_CLASSICAL_WONDERS -> Color(0xFFB52B27)  // Imperial vermilion-gold
+        IslandEra.ERA_4_STEAMPUNK_MARITIME -> Color(0xFFB86E32) // Riveted copper-brass
+        IslandEra.ERA_5_FUTURISTIC_NEON -> Color(0xFF38D9F5)    // Glowing neon cyan frame
+        IslandEra.ERA_6_MYTHIC_COSMOS -> Color(0xFFE8B948)      // Celestial gold-jade frame
+    }
+    val rimColor = when (theme.era) {
+        IslandEra.ERA_1_NATURAL_DAWN -> Color(0xFF6B3E19)
+        IslandEra.ERA_2_ANCIENT_PREHISTORIC -> Color(0xFF5C4736)
+        IslandEra.ERA_3_CLASSICAL_WONDERS -> Color(0xFF7D1916)
+        IslandEra.ERA_4_STEAMPUNK_MARITIME -> Color(0xFF754016)
+        IslandEra.ERA_5_FUTURISTIC_NEON -> Color(0xFF0E6D8C)
+        IslandEra.ERA_6_MYTHIC_COSMOS -> Color(0xFF9E6E14)
+    }
+    val boardFaceColor = when (theme.era) {
+        IslandEra.ERA_1_NATURAL_DAWN -> Color(0xFFFFF8EC)       // Warm parchment cream
+        IslandEra.ERA_2_ANCIENT_PREHISTORIC -> Color(0xFFF6EFE4) // Light carved limestone
+        IslandEra.ERA_3_CLASSICAL_WONDERS -> Color(0xFFFFFAEE)  // Ivory imperial scroll
+        IslandEra.ERA_4_STEAMPUNK_MARITIME -> Color(0xFF154740) // Deep steampunk teal plate
+        IslandEra.ERA_5_FUTURISTIC_NEON -> Color(0xFF112645)    // Deep cyber-navy holo glass
+        IslandEra.ERA_6_MYTHIC_COSMOS -> Color(0xFF2D1B54)      // Deep cosmic indigo-jade
+    }
+    val titleColor = if (isDarkFace) Color.White else DeepNavy
+    val subtitleColor = if (isDarkFace) Color(0xFFD5EAF0) else Color(0xFF5A6B7B)
+    val badgeBg = if (isDarkFace) theme.bannerAccent.copy(alpha = 0.20f) else theme.bannerMid.copy(alpha = 0.13f)
+    val badgeText = if (isDarkFace) theme.bannerAccent else theme.bannerStart
+
+    Box(
+        modifier = modifier
+            .fillMaxWidth()
+            .padding(horizontal = 16.dp, vertical = 4.dp)
+            .bouncyClick(scaleDown = 0.97f, onClick = onClick)
+    ) {
+        // Architectural Signboard Background: Twin Support Posts + Era Roof/Ornaments + 3D Plaque
+        Canvas(modifier = Modifier.matchParentSize()) {
+            val w = size.width
+            val h = size.height
+            val postHeight = 14.dp.toPx()
+            val topRoofSpace = if (theme.era == IslandEra.ERA_3_CLASSICAL_WONDERS) 10.dp.toPx() else 4.dp.toPx()
+            val boardTop = topRoofSpace
+            val boardBottom = h - postHeight
+            val boardH = (boardBottom - boardTop).coerceAtLeast(40.dp.toPx())
+            val corner = 18.dp.toPx()
+
+            // 1. Twin Support Posts anchoring the signboard into the island
+            val postW = 10.dp.toPx()
+            val leftPostX = w * 0.17f
+            val rightPostX = w * 0.83f - postW
+            val postMainColor = when (theme.era) {
+                IslandEra.ERA_1_NATURAL_DAWN -> Color(0xFF7D4B22)
+                IslandEra.ERA_2_ANCIENT_PREHISTORIC -> Color(0xFF755D49)
+                IslandEra.ERA_3_CLASSICAL_WONDERS -> Color(0xFF9E211E)
+                IslandEra.ERA_4_STEAMPUNK_MARITIME -> Color(0xFF9E5A27)
+                IslandEra.ERA_5_FUTURISTIC_NEON -> Color(0xFF1D4E78)
+                IslandEra.ERA_6_MYTHIC_COSMOS -> Color(0xFF4C3385)
+            }
+            val postHighlight = when (theme.era) {
+                IslandEra.ERA_5_FUTURISTIC_NEON -> Color(0xFF5CE1E6)
+                IslandEra.ERA_6_MYTHIC_COSMOS -> Color(0xFFFFD875)
+                else -> Color.White.copy(alpha = 0.22f)
+            }
+            listOf(leftPostX, rightPostX).forEach { px ->
+                // Ground shadow under each post
+                drawOval(
+                    color = Color(0x30102A3A),
+                    topLeft = Offset(px - 7.dp.toPx(), h - 6.dp.toPx()),
+                    size = Size(postW + 14.dp.toPx(), 6.dp.toPx())
+                )
+                drawRoundRect(
+                    color = postMainColor,
+                    topLeft = Offset(px, boardBottom - 4.dp.toPx()),
+                    size = Size(postW, postHeight + 2.dp.toPx()),
+                    cornerRadius = CornerRadius(3.dp.toPx(), 3.dp.toPx())
+                )
+                drawLine(
+                    color = postHighlight,
+                    start = Offset(px + 2.5.dp.toPx(), boardBottom - 2.dp.toPx()),
+                    end = Offset(px + 2.5.dp.toPx(), h - 4.dp.toPx()),
+                    strokeWidth = 1.6.dp.toPx(),
+                    cap = StrokeCap.Round
+                )
+            }
+
+            // 2. Era III Classical Curved Pagoda Eave Roof above the signboard
+            if (theme.era == IslandEra.ERA_3_CLASSICAL_WONDERS) {
+                val roof = Path().apply {
+                    moveTo(4.dp.toPx(), boardTop + 6.dp.toPx())
+                    quadraticTo(w * 0.12f, 0f, w * 0.22f, 2.dp.toPx())
+                    lineTo(w * 0.78f, 2.dp.toPx())
+                    quadraticTo(w * 0.88f, 0f, w - 4.dp.toPx(), boardTop + 6.dp.toPx())
+                    lineTo(w - 14.dp.toPx(), boardTop + 12.dp.toPx())
+                    lineTo(14.dp.toPx(), boardTop + 12.dp.toPx())
+                    close()
+                }
+                drawPath(path = roof, color = Color(0xFFC9322C))
+                drawLine(
+                    color = Color(0xFFFFD166),
+                    start = Offset(w * 0.20f, 3.dp.toPx()),
+                    end = Offset(w * 0.80f, 3.dp.toPx()),
+                    strokeWidth = 2.4.dp.toPx(),
+                    cap = StrokeCap.Round
+                )
+            }
+
+            // 3. 3D Bottom Rim Shadow Slab of the Signboard
+            drawRoundRect(
+                color = rimColor,
+                topLeft = Offset(0f, boardTop + 5.dp.toPx()),
+                size = Size(w, boardH),
+                cornerRadius = CornerRadius(corner, corner)
+            )
+
+            // 4. Outer Signboard Frame
+            drawRoundRect(
+                color = frameColor,
+                topLeft = Offset(0f, boardTop),
+                size = Size(w, boardH),
+                cornerRadius = CornerRadius(corner, corner)
+            )
+
+            // 5. Inner Clean Board Face (inset by 3.5dp so frame reads crisply)
+            val inset = 3.5.dp.toPx()
+            drawRoundRect(
+                color = boardFaceColor,
+                topLeft = Offset(inset, boardTop + inset),
+                size = Size(w - inset * 2f, boardH - inset * 2f),
+                cornerRadius = CornerRadius(corner - 3.dp.toPx(), corner - 3.dp.toPx())
+            )
+
+            // 6. Era-Specific Corner & Surface Craft Details
+            when (theme.era) {
+                IslandEra.ERA_1_NATURAL_DAWN -> {
+                    // 4 brass corner nail studs + cute fresh green leaf sprout at top-left
+                    val nailColor = Color(0xFFE0A44B)
+                    listOf(
+                        Offset(10.dp.toPx(), boardTop + 10.dp.toPx()),
+                        Offset(w - 10.dp.toPx(), boardTop + 10.dp.toPx()),
+                        Offset(10.dp.toPx(), boardBottom - 10.dp.toPx()),
+                        Offset(w - 10.dp.toPx(), boardBottom - 10.dp.toPx())
+                    ).forEach { pt ->
+                        drawCircle(color = nailColor, radius = 2.4.dp.toPx(), center = pt)
+                    }
+                    // Tiny sprouting twin leaves perched on top-left timber frame
+                    drawOval(
+                        color = Color(0xFF56B838),
+                        topLeft = Offset(16.dp.toPx(), boardTop - 4.dp.toPx()),
+                        size = Size(12.dp.toPx(), 6.dp.toPx())
+                    )
+                    drawOval(
+                        color = Color(0xFF8BE04E),
+                        topLeft = Offset(25.dp.toPx(), boardTop - 3.dp.toPx()),
+                        size = Size(10.dp.toPx(), 5.dp.toPx())
+                    )
+                }
+
+                IslandEra.ERA_2_ANCIENT_PREHISTORIC -> {
+                    // Carved stone chisel notches & warm terracotta diamond totems
+                    val totemColor = Color(0xFFD97724)
+                    listOf(
+                        Offset(10.dp.toPx(), boardTop + 10.dp.toPx()),
+                        Offset(w - 10.dp.toPx(), boardTop + 10.dp.toPx()),
+                        Offset(10.dp.toPx(), boardBottom - 10.dp.toPx()),
+                        Offset(w - 10.dp.toPx(), boardBottom - 10.dp.toPx())
+                    ).forEach { pt ->
+                        val d = 3.dp.toPx()
+                        val diamond = Path().apply {
+                            moveTo(pt.x, pt.y - d)
+                            lineTo(pt.x + d, pt.y)
+                            lineTo(pt.x, pt.y + d)
+                            lineTo(pt.x - d, pt.y)
+                            close()
+                        }
+                        drawPath(path = diamond, color = totemColor)
+                    }
+                }
+
+                IslandEra.ERA_3_CLASSICAL_WONDERS -> {
+                    // Inner imperial gold pinstripe border
+                    val gInset = 6.5.dp.toPx()
+                    drawRoundRect(
+                        color = Color(0xFFE6A82E).copy(alpha = 0.65f),
+                        topLeft = Offset(gInset, boardTop + gInset),
+                        size = Size(w - gInset * 2f, boardH - gInset * 2f),
+                        cornerRadius = CornerRadius(corner - 5.dp.toPx(), corner - 5.dp.toPx()),
+                        style = Stroke(width = 1.3.dp.toPx())
+                    )
+                }
+
+                IslandEra.ERA_4_STEAMPUNK_MARITIME -> {
+                    // 4 gleaming brass rivets + subtle corner brass gear accent
+                    val rivetColor = Color(0xFFF5C156)
+                    listOf(
+                        Offset(10.dp.toPx(), boardTop + 10.dp.toPx()),
+                        Offset(w - 10.dp.toPx(), boardTop + 10.dp.toPx()),
+                        Offset(10.dp.toPx(), boardBottom - 10.dp.toPx()),
+                        Offset(w - 10.dp.toPx(), boardBottom - 10.dp.toPx())
+                    ).forEach { pt ->
+                        drawCircle(color = rivetColor, radius = 2.6.dp.toPx(), center = pt)
+                    }
+                    // Decorative mini brass gear at top-right rim
+                    val gearC = Offset(w - 14.dp.toPx(), boardTop + 2.dp.toPx())
+                    drawCircle(color = Color(0xFFD99A2B), radius = 7.dp.toPx(), center = gearC)
+                    drawCircle(color = Color(0xFF154740), radius = 3.dp.toPx(), center = gearC)
+                }
+
+                IslandEra.ERA_5_FUTURISTIC_NEON -> {
+                    // Sleek circuit-trace corner brackets in glowing neon cyan
+                    val circuit = Color(0xFF5CE1E6).copy(alpha = 0.72f)
+                    val s = Stroke(width = 1.6.dp.toPx(), cap = StrokeCap.Round)
+                    drawLine(circuit, Offset(12.dp.toPx(), boardTop + 7.dp.toPx()), Offset(34.dp.toPx(), boardTop + 7.dp.toPx()), strokeWidth = 1.6.dp.toPx(), cap = StrokeCap.Round)
+                    drawLine(circuit, Offset(w - 34.dp.toPx(), boardBottom - 7.dp.toPx()), Offset(w - 12.dp.toPx(), boardBottom - 7.dp.toPx()), strokeWidth = 1.6.dp.toPx(), cap = StrokeCap.Round)
+                    drawCircle(color = Color(0xFF80F5FF), radius = 2.6.dp.toPx(), center = Offset(37.dp.toPx(), boardTop + 7.dp.toPx()))
+                    drawCircle(color = Color(0xFF80F5FF), radius = 2.6.dp.toPx(), center = Offset(w - 37.dp.toPx(), boardBottom - 7.dp.toPx()))
+                }
+
+                IslandEra.ERA_6_MYTHIC_COSMOS -> {
+                    // 4-point celestial gold stars at corners
+                    val starColor = Color(0xFFFFE082)
+                    listOf(
+                        Offset(11.dp.toPx(), boardTop + 11.dp.toPx()),
+                        Offset(w - 11.dp.toPx(), boardTop + 11.dp.toPx()),
+                        Offset(11.dp.toPx(), boardBottom - 11.dp.toPx()),
+                        Offset(w - 11.dp.toPx(), boardBottom - 11.dp.toPx())
+                    ).forEach { pt ->
+                        val r = 4.dp.toPx()
+                        drawLine(starColor, Offset(pt.x - r, pt.y), Offset(pt.x + r, pt.y), strokeWidth = 1.5.dp.toPx(), cap = StrokeCap.Round)
+                        drawLine(starColor, Offset(pt.x, pt.y - r), Offset(pt.x, pt.y + r), strokeWidth = 1.5.dp.toPx(), cap = StrokeCap.Round)
+                    }
+                }
+            }
+        }
+
+        // Foreground Signboard Content (Crisp Typography & Guidebook Action Badge)
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(
+                    start = 18.dp,
+                    end = 14.dp,
+                    top = if (theme.era == IslandEra.ERA_3_CLASSICAL_WONDERS) 20.dp else 14.dp,
+                    bottom = 24.dp
+                ),
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            Column(modifier = Modifier.weight(1f)) {
+                Surface(
+                    shape = RoundedCornerShape(10.dp),
+                    color = badgeBg
+                ) {
+                    Text(
+                        text = "BAB $unitNumber · ${theme.era.eraLabel}",
+                        fontFamily = NunitoFontFamily,
+                        fontSize = 10.sp,
+                        fontWeight = FontWeight.ExtraBold,
+                        letterSpacing = 0.6.sp,
+                        color = badgeText,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis,
+                        modifier = Modifier.padding(horizontal = 9.dp, vertical = 3.dp)
+                    )
+                }
+                Spacer(modifier = Modifier.height(5.dp))
+                Text(
+                    text = theme.islandName,
+                    fontFamily = NunitoFontFamily,
+                    fontSize = 16.5.sp,
+                    fontWeight = FontWeight.ExtraBold,
+                    color = titleColor,
+                    maxLines = 2,
+                    overflow = TextOverflow.Ellipsis
+                )
+                Spacer(modifier = Modifier.height(2.dp))
+                Text(
+                    text = "$bannerTitle · $subtitle",
+                    fontFamily = NunitoFontFamily,
+                    fontSize = 11.8.sp,
+                    fontWeight = FontWeight.SemiBold,
+                    color = subtitleColor,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis
+                )
+            }
+
+            Spacer(modifier = Modifier.width(10.dp))
+
+            // Tactile Guidebook Badge harmonized with signboard Era
+            Box(
+                modifier = Modifier
+                    .size(44.dp)
+                    .clip(RoundedCornerShape(14.dp))
+                    .background(badgeBg),
+                contentAlignment = Alignment.Center
+            ) {
+                Icon(
+                    painter = painterResource(R.drawable.ic_book),
+                    contentDescription = "Panduan Bab",
+                    tint = badgeText,
+                    modifier = Modifier.size(22.dp)
                 )
             }
         }

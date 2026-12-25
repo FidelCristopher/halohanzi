@@ -87,6 +87,7 @@ import com.example.chineselearning.ui.components.ARCHIPELAGO_X_FRACTIONS
 import com.example.chineselearning.ui.components.ArchipelagoChapterCanvas
 import com.example.chineselearning.ui.components.GoldenStagePopup
 import com.example.chineselearning.ui.components.HexagonStageNode
+import com.example.chineselearning.ui.components.IslandChapterSignboard
 import com.example.chineselearning.ui.components.IslandEraSkyOceanBackdrop
 import com.example.chineselearning.ui.components.IslandWorldRegistry
 import com.example.chineselearning.ui.components.bouncyClick
@@ -483,109 +484,17 @@ fun HomeScreen(
                             modifier = Modifier.fillMaxWidth(),
                             horizontalAlignment = Alignment.CenterHorizontally
                         ) {
-                            // UNIFIED HALOHANZI WHITE FLOATING ERA CHAPTER CARD
-                            // Consistent with Floating White Top Bar Pills, Hexagon White Frames & Bottom Navbar
-                            Surface(
-                                modifier = Modifier
-                                    .fillMaxWidth()
-                                    .padding(horizontal = 16.dp, vertical = 8.dp)
-                                    .bouncyClick {
-                                        activePopupNodeId = visibleNodes.getOrNull(activeNodeIndex)?.id
-                                            ?: visibleNodes.firstOrNull()?.id
-                                    },
-                                shape = RoundedCornerShape(22.dp),
-                                color = Color.White,
-                                border = BorderStroke(1.2.dp, islandTheme.bannerMid.copy(alpha = 0.22f)),
-                                shadowElevation = 6.dp
-                            ) {
-                                Row(
-                                    modifier = Modifier
-                                        .fillMaxWidth()
-                                        .height(IntrinsicSize.Min),
-                                    verticalAlignment = Alignment.CenterVertically
-                                ) {
-                                    // Crisp Era Theme Accent Strip on Left Edge
-                                    Box(
-                                        modifier = Modifier
-                                            .width(6.dp)
-                                            .fillMaxHeight()
-                                            .background(
-                                                Brush.verticalGradient(
-                                                    listOf(
-                                                        islandTheme.bannerMid,
-                                                        islandTheme.bannerEnd
-                                                    )
-                                                )
-                                            )
-                                    )
-
-                                    Column(
-                                        modifier = Modifier
-                                            .weight(1f)
-                                            .padding(start = 14.dp, end = 10.dp, top = 12.dp, bottom = 12.dp)
-                                    ) {
-                                        // Soft-tinted Era + Chapter Badge Pill
-                                        Surface(
-                                            shape = RoundedCornerShape(10.dp),
-                                            color = islandTheme.bannerMid.copy(alpha = 0.12f)
-                                        ) {
-                                            Text(
-                                                text = "BAB ${chapterUnit.unitNumber} · ${islandTheme.era.eraLabel}",
-                                                fontFamily = NunitoFontFamily,
-                                                fontSize = 10.sp,
-                                                fontWeight = FontWeight.ExtraBold,
-                                                letterSpacing = 0.6.sp,
-                                                color = islandTheme.bannerStart,
-                                                maxLines = 1,
-                                                overflow = TextOverflow.Ellipsis,
-                                                modifier = Modifier.padding(horizontal = 9.dp, vertical = 3.dp)
-                                            )
-                                        }
-                                        Spacer(modifier = Modifier.height(5.dp))
-                                        Text(
-                                            text = islandTheme.islandName,
-                                            fontFamily = NunitoFontFamily,
-                                            fontSize = 16.5.sp,
-                                            fontWeight = FontWeight.ExtraBold,
-                                            color = DeepNavy,
-                                            maxLines = 2,
-                                            overflow = TextOverflow.Ellipsis
-                                        )
-                                        Spacer(modifier = Modifier.height(2.dp))
-                                        Text(
-                                            text = "${chapterUnit.bannerTitle} · ${chapterUnit.subtitle}",
-                                            fontFamily = NunitoFontFamily,
-                                            fontSize = 12.sp,
-                                            fontWeight = FontWeight.Medium,
-                                            color = SlateGray,
-                                            maxLines = 1,
-                                            overflow = TextOverflow.Ellipsis
-                                        )
-                                    }
-
-                                    // Clean Soft-Tinted Guidebook Pill Button (consistent with Top Bar & NavBar pills)
-                                    Box(
-                                        modifier = Modifier
-                                            .padding(end = 14.dp)
-                                            .size(44.dp)
-                                            .clip(RoundedCornerShape(14.dp))
-                                            .background(islandTheme.bannerMid.copy(alpha = 0.12f))
-                                            .border(
-                                                width = 1.dp,
-                                                color = islandTheme.bannerMid.copy(alpha = 0.22f),
-                                                shape = RoundedCornerShape(14.dp)
-                                            ),
-                                        contentAlignment = Alignment.Center
-                                    ) {
-                                        Icon(
-                                            painter = painterResource(R.drawable.ic_book),
-                                            contentDescription = "Panduan Bab",
-                                            tint = islandTheme.bannerStart,
-                                            modifier = Modifier.size(22.dp)
-                                        )
-                                    }
+                            // 2.5D FLAT-VECTOR THEMATIC ISLAND SIGNBOARD (Bespoke per Era I-VI)
+                            IslandChapterSignboard(
+                                unitNumber = chapterUnit.unitNumber,
+                                bannerTitle = chapterUnit.bannerTitle,
+                                subtitle = chapterUnit.subtitle,
+                                theme = islandTheme,
+                                onClick = {
+                                    activePopupNodeId = visibleNodes.getOrNull(activeNodeIndex)?.id
+                                        ?: visibleNodes.firstOrNull()?.id
                                 }
-                            }
+                            )
 
                             // 2.5D FLAT-VECTOR ARCHIPELAGO ISLANDS + HEXAGON STAGE NODES
                             ArchipelagoChapterCanvas(
@@ -662,6 +571,7 @@ fun HomeScreen(
                                                         node = displayNode,
                                                         xOffset = centerX - (containerWidth / 2),
                                                         progressCount = progressCount,
+                                                        theme = islandTheme,
                                                         onStartClick = {
                                                             activePopupNodeId = null
                                                             when (node.iconType) {
