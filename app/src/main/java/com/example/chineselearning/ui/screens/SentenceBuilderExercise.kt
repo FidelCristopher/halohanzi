@@ -29,6 +29,8 @@ import androidx.compose.ui.unit.sp
 import com.example.chineselearning.R
 import com.example.chineselearning.audio.TtsManager
 import com.example.chineselearning.data.model.Exercise
+import com.example.chineselearning.data.model.Word
+import com.example.chineselearning.ui.components.TranslatableIndonesianSentence
 import com.example.chineselearning.ui.components.bouncyClick
 import com.example.chineselearning.ui.theme.*
 
@@ -40,7 +42,8 @@ fun SentenceBuilderContent(
     onChipAdded: (String) -> Unit,
     onChipRemovedAt: (Int) -> Unit,
     isSubmitted: Boolean,
-    ttsManager: TtsManager?
+    ttsManager: TtsManager?,
+    preferredWords: List<Word> = emptyList()
 ) {
     if (exercise.isImmersiveSpeaker) {
         ImmersiveSentenceBuilder(
@@ -67,7 +70,8 @@ fun SentenceBuilderContent(
             onChipAdded = onChipAdded,
             onChipRemovedAt = onChipRemovedAt,
             isSubmitted = isSubmitted,
-            ttsManager = ttsManager
+            ttsManager = ttsManager,
+            preferredWords = preferredWords
         )
     } else {
         StandardSentenceBuilder(
@@ -76,7 +80,8 @@ fun SentenceBuilderContent(
             onChipAdded = onChipAdded,
             onChipRemovedAt = onChipRemovedAt,
             isSubmitted = isSubmitted,
-            ttsManager = ttsManager
+            ttsManager = ttsManager,
+            preferredWords = preferredWords
         )
     }
 }
@@ -1487,7 +1492,8 @@ fun FullTranslationSentenceBuilder(
     onChipAdded: (String) -> Unit,
     onChipRemovedAt: (Int) -> Unit,
     isSubmitted: Boolean,
-    ttsManager: TtsManager?
+    ttsManager: TtsManager?,
+    preferredWords: List<Word> = emptyList()
 ) {
     Row(
         modifier = Modifier
@@ -1506,7 +1512,15 @@ fun FullTranslationSentenceBuilder(
             Icon(imageVector = Icons.AutoMirrored.Filled.VolumeUp, contentDescription = "Dengarkan", tint = Color.White, modifier = Modifier.size(28.dp))
         }
         Spacer(modifier = Modifier.width(16.dp))
-        Text(text = exercise.targetTranslation, fontSize = 20.sp, fontWeight = FontWeight.Normal, color = DeepNavy)
+        TranslatableIndonesianSentence(
+            text = exercise.targetTranslation,
+            preferredWords = preferredWords,
+            ttsManager = ttsManager,
+            fontSize = 20.sp,
+            fontWeight = FontWeight.Normal,
+            color = DeepNavy,
+            modifier = Modifier.weight(1f)
+        )
     }
 
     Spacer(modifier = Modifier.height(10.dp))
@@ -2120,15 +2134,17 @@ fun StandardSentenceBuilder(
     onChipAdded: (String) -> Unit,
     onChipRemovedAt: (Int) -> Unit,
     isSubmitted: Boolean,
-    ttsManager: TtsManager?
+    ttsManager: TtsManager?,
+    preferredWords: List<Word> = emptyList()
 ) {
     val expectedSlots = if (exercise.correctAnswer.contains(",")) exercise.correctAnswer.split(",").size else 1
-    Text(
+    TranslatableIndonesianSentence(
         text = exercise.targetTranslation,
+        preferredWords = preferredWords,
+        ttsManager = ttsManager,
         fontSize = 20.sp,
         fontWeight = FontWeight.Normal,
         color = DeepNavy,
-        textAlign = TextAlign.Start,
         modifier = Modifier.fillMaxWidth().padding(top = 6.dp, bottom = 32.dp)
     )
 

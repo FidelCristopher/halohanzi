@@ -52,6 +52,12 @@ import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import com.example.chineselearning.audio.SoundFxManager
 import com.example.chineselearning.data.model.Exercise
+import com.example.chineselearning.data.model.Word
+import com.example.chineselearning.data.model.orderedPedagogically
+import com.example.chineselearning.data.repository.WordTranslationLookup
+import com.example.chineselearning.ui.components.LongPressTranslatableWrapper
+import com.example.chineselearning.ui.components.TranslatableIndonesianSentence
+import com.example.chineselearning.ui.components.TranslatableIndonesianWord
 import java.util.Locale
 import kotlin.math.roundToInt
 import kotlinx.coroutines.delay
@@ -84,6 +90,14 @@ fun LessonExerciseScreen(
 
     val mainExercises = remember(lesson, partNumber) {
         lesson.getExercisesForPart(partNumber).orderedPedagogically()
+    }
+    val activeChapterWords = remember(lesson.id) {
+        val unitWords = LearningRepository.units
+            .firstOrNull { unit -> unit.lessons.any { it.id == lesson.id } }
+            ?.lessons
+            ?.flatMap { it.newWords }
+            .orEmpty()
+        (lesson.newWords + unitWords).distinctBy { it.hanzi.trim() }
     }
     val wrongExercises = remember { mutableStateListOf<Exercise>() }
     var isReviewMode by remember { mutableStateOf(false) }
@@ -565,6 +579,8 @@ fun LessonExerciseScreen(
                             pinyinFontSize = 16.sp,
                             hanziFontWeight = FontWeight.Bold,
                             modifier = Modifier.fillMaxWidth(),
+                            preferredWords = activeChapterWords,
+                            ttsManager = ttsManager,
                             horizontalAlignment = Alignment.CenterHorizontally
                         )
                         if (displayedFeedback.targetTranslation.isNotBlank()) {
@@ -807,7 +823,9 @@ fun LessonExerciseScreen(
                         hanziFontSize = 28.sp,
                         pinyinFontSize = 15.sp,
                         hanziFontWeight = FontWeight.Bold,
-                        horizontalAlignment = Alignment.CenterHorizontally
+                        horizontalAlignment = Alignment.CenterHorizontally,
+                        preferredWords = activeChapterWords,
+                        ttsManager = ttsManager
                     )
                 }
 
@@ -951,7 +969,9 @@ fun LessonExerciseScreen(
                         targetPinyin = exercise.targetPinyin,
                         hanziFontSize = 26.sp,
                         pinyinFontSize = 15.sp,
-                        hanziFontWeight = FontWeight.SemiBold
+                        hanziFontWeight = FontWeight.SemiBold,
+                        preferredWords = activeChapterWords,
+                        ttsManager = ttsManager
                     )
                 }
 
@@ -962,25 +982,30 @@ fun LessonExerciseScreen(
                 val prefix = parts.getOrNull(0)?.trim() ?: ""
                 val suffix = parts.getOrNull(1)?.trim() ?: ""
                 val fillBlankRowHeight = 56.dp
+                val prefixWords = remember(prefix) { prefix.split(" ").filter { it.isNotBlank() } }
+                val suffixWords = remember(suffix) { suffix.split(" ").filter { it.isNotBlank() } }
 
                 FlowRow(
                     modifier = Modifier.fillMaxWidth(),
                     horizontalArrangement = Arrangement.spacedBy(8.dp),
                     verticalArrangement = Arrangement.spacedBy(10.dp)
                 ) {
-                    if (prefix.isNotBlank()) {
-                        prefix.split(" ").filter { it.isNotBlank() }.forEach { word ->
+                    if (prefixWords.isNotEmpty()) {
+                        prefixWords.forEachIndexed { idx, word ->
                             Box(
                                 modifier = Modifier
                                     .height(fillBlankRowHeight)
                                     .padding(bottom = 10.dp),
                                 contentAlignment = Alignment.BottomStart
                             ) {
-                                Text(
-                                    text = word,
+                                TranslatableIndonesianWord(
+                                    rawWord = word,
+                                    preferredWords = activeChapterWords,
+                                    ttsManager = ttsManager,
                                     fontSize = 20.sp,
                                     fontWeight = FontWeight.Normal,
-                                    color = DeepNavy
+                                    color = DeepNavy,
+                                    nextRawWord = prefixWords.getOrNull(idx + 1)
                                 )
                             }
                         }
@@ -1038,19 +1063,22 @@ fun LessonExerciseScreen(
                         )
                     }
 
-                    if (suffix.isNotBlank()) {
-                        suffix.split(" ").filter { it.isNotBlank() }.forEach { word ->
+                    if (suffixWords.isNotEmpty()) {
+                        suffixWords.forEachIndexed { idx, word ->
                             Box(
                                 modifier = Modifier
                                     .height(fillBlankRowHeight)
                                     .padding(bottom = 10.dp),
                                 contentAlignment = Alignment.BottomStart
                             ) {
-                                Text(
-                                    text = word,
+                                TranslatableIndonesianWord(
+                                    rawWord = word,
+                                    preferredWords = activeChapterWords,
+                                    ttsManager = ttsManager,
                                     fontSize = 20.sp,
                                     fontWeight = FontWeight.Normal,
-                                    color = DeepNavy
+                                    color = DeepNavy,
+                                    nextRawWord = suffixWords.getOrNull(idx + 1)
                                 )
                             }
                         }
@@ -1181,7 +1209,9 @@ fun LessonExerciseScreen(
                             targetPinyin = exercise.targetPinyin,
                             hanziFontSize = 26.sp,
                             pinyinFontSize = 15.sp,
-                            hanziFontWeight = FontWeight.SemiBold
+                            hanziFontWeight = FontWeight.SemiBold,
+                            preferredWords = activeChapterWords,
+                            ttsManager = ttsManager
                         )
                     }
 
@@ -1217,8 +1247,10 @@ fun LessonExerciseScreen(
                     }
 
                     if (exercise.targetTranslation.isNotBlank()) {
-                        Text(
+                        TranslatableIndonesianSentence(
                             text = exercise.targetTranslation,
+                            preferredWords = activeChapterWords,
+                            ttsManager = ttsManager,
                             fontSize = 19.sp,
                             color = DeepNavy,
                             modifier = Modifier.fillMaxWidth().padding(bottom = 24.dp)
@@ -1618,12 +1650,13 @@ fun LessonExerciseScreen(
                         }
                     }
                 } else if (exercise.targetTranslation.isNotBlank()) {
-                    Text(
+                    TranslatableIndonesianSentence(
                         text = exercise.targetTranslation,
+                        preferredWords = activeChapterWords,
+                        ttsManager = ttsManager,
                         fontSize = 20.sp,
                         fontWeight = FontWeight.Normal,
                         color = DeepNavy,
-                        textAlign = TextAlign.Start,
                         modifier = Modifier
                             .fillMaxWidth()
                             .padding(top = 6.dp, bottom = 32.dp)
@@ -1682,7 +1715,8 @@ fun LessonExerciseScreen(
                                                     pinyinFontSize = 14.5.sp,
                                                     hanziColor = if (isSelected) LeafGreen else HanziColor,
                                                     pinyinColor = if (isSelected) LeafGreen else SlateGray,
-                                                    horizontalAlignment = Alignment.CenterHorizontally
+                                                    horizontalAlignment = Alignment.CenterHorizontally,
+                                                    enableLongPressTranslation = false
                                                 )
                                             } else {
                                                 Text(
@@ -1733,7 +1767,8 @@ fun LessonExerciseScreen(
                                         hanziFontSize = 27.sp,
                                         pinyinFontSize = 16.sp,
                                         hanziColor = if (isSelected) LeafGreen else DeepNavy,
-                                        pinyinColor = if (isSelected) LeafGreen else SlateGray
+                                        pinyinColor = if (isSelected) LeafGreen else SlateGray,
+                                        enableLongPressTranslation = false
                                     )
                                 } else {
                                     Text(
@@ -1758,7 +1793,8 @@ fun LessonExerciseScreen(
                     onChipAdded = { chip -> selectedChips = selectedChips + chip },
                     onChipRemovedAt = { idx -> selectedChips = selectedChips.toMutableList().also { it.removeAt(idx) } },
                     isSubmitted = isSubmitted,
-                    ttsManager = ttsManager
+                    ttsManager = ttsManager,
+                    preferredWords = activeChapterWords
                 )
             }
 
@@ -2081,7 +2117,10 @@ fun AlignedHanziPinyinText(
     hanziFontWeight: FontWeight = FontWeight.SemiBold,
     hanziColor: Color = HanziColor,
     pinyinColor: Color = SlateGray,
-    horizontalAlignment: Alignment.Horizontal = Alignment.Start
+    horizontalAlignment: Alignment.Horizontal = Alignment.Start,
+    preferredWords: List<Word> = emptyList(),
+    ttsManager: TtsManager? = null,
+    enableLongPressTranslation: Boolean = true
 ) {
     val punctuationChars = "，。？！,?.!："
 
@@ -2116,6 +2155,14 @@ fun AlignedHanziPinyinText(
             val cleanPinyin = pyToken.trim().trim(*punctuationChars.toCharArray()).trim()
             val isMultiWordFallback = coreHanzi.contains(" ")
 
+            val lookupEntry = remember(coreHanzi, preferredWords, enableLongPressTranslation) {
+                if (enableLongPressTranslation && coreHanzi.isNotBlank() && !isMultiWordFallback) {
+                    WordTranslationLookup.lookupByHanzi(coreHanzi, preferredWords)
+                } else {
+                    null
+                }
+            }
+
             Row(verticalAlignment = Alignment.Bottom) {
                 if (leadingPunct.isNotBlank()) {
                     Text(
@@ -2127,28 +2174,37 @@ fun AlignedHanziPinyinText(
                     )
                 }
                 if (coreHanzi.isNotBlank()) {
-                    Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                        if (cleanPinyin.isNotBlank()) {
+                    LongPressTranslatableWrapper(
+                        entry = lookupEntry,
+                        ttsManager = ttsManager,
+                        showDottedUnderline = lookupEntry != null
+                    ) {
+                        Column(
+                            horizontalAlignment = Alignment.CenterHorizontally,
+                            modifier = Modifier.padding(bottom = 2.dp)
+                        ) {
+                            if (cleanPinyin.isNotBlank()) {
+                                Text(
+                                    text = cleanPinyin,
+                                    fontSize = pinyinFontSize,
+                                    color = pinyinColor,
+                                    textAlign = TextAlign.Center,
+                                    maxLines = if (isMultiWordFallback) Int.MAX_VALUE else 1,
+                                    softWrap = isMultiWordFallback
+                                )
+                                Spacer(modifier = Modifier.height(2.dp))
+                            }
                             Text(
-                                text = cleanPinyin,
-                                fontSize = pinyinFontSize,
-                                color = pinyinColor,
+                                text = coreHanzi,
+                                fontFamily = KaiTiFontFamily,
+                                fontSize = hanziFontSize,
+                                fontWeight = hanziFontWeight,
+                                color = hanziColor,
                                 textAlign = TextAlign.Center,
                                 maxLines = if (isMultiWordFallback) Int.MAX_VALUE else 1,
                                 softWrap = isMultiWordFallback
                             )
-                            Spacer(modifier = Modifier.height(2.dp))
                         }
-                        Text(
-                            text = coreHanzi,
-                            fontFamily = KaiTiFontFamily,
-                            fontSize = hanziFontSize,
-                            fontWeight = hanziFontWeight,
-                            color = hanziColor,
-                            textAlign = TextAlign.Center,
-                            maxLines = if (isMultiWordFallback) Int.MAX_VALUE else 1,
-                            softWrap = isMultiWordFallback
-                        )
                     }
                 }
                 if (trailingPunct.isNotBlank()) {

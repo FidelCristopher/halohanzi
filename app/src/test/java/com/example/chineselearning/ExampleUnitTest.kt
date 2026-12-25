@@ -1,6 +1,8 @@
 package com.example.chineselearning
 
 import com.example.chineselearning.data.model.ExerciseType
+import com.example.chineselearning.data.model.exercisePedagogicalTier
+import com.example.chineselearning.data.model.orderedPedagogically
 import com.example.chineselearning.data.repository.LearningRepository
 import org.junit.Assert.*
 import org.junit.Test
