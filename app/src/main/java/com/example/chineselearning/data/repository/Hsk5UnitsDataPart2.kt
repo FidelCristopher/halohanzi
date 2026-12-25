@@ -788,6 +788,103 @@ val hsk5UnitsPart2: List<UnitCourse> by lazy {
                     exercisesPart2 = bab153Stage5Part2Exercises
                 )
             )
+        ),
+        // BAB 154: Ujian, Evaluasi, Prestasi & Standar Mutu (考核测评、成绩标准与追求卓越)
+        UnitCourse(
+            id = "unit_154",
+            unitNumber = 154,
+            title = "Ujian, Evaluasi, Prestasi & Standar Mutu",
+            subtitle = "Penilaian, tes, jenjang kompetensi, kelulusan, sertifikat, rekor prestasi, dan standar keunggulan HSK 5",
+            bannerTitle = "Evaluasi & Prestasi",
+            emoji = "🏆",
+            level = "Level 154 (HSK 5)",
+            story = stories.getOrElse(153) { stories.first() },
+            nodes = listOf(
+                PathNode("u154_n1", "Referensi, Tes & Tingkat Dasar", Color(0xFF0F766E), NodeIconType.CAP, isCompleted = false, lessonId = "u154_l1"),
+                PathNode("u154_n2", "Unggul, Tim & Tingkat Lanjut", Color(0xFF0F766E), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u154_l2"),
+                PathNode("u154_n3", "Kelulusan, Rekor & Upgrade", Color(0xFF0F766E), NodeIconType.CAP, isCompleted = false, lessonId = "u154_l3"),
+                PathNode("u154_n4", "Lembar Ujian, Kebutuhan & Mutu", Color(0xFF0F766E), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u154_l4"),
+                PathNode("u154_n5", "Sertifikat, Menengah & Cita-cita", Color(0xFF0F766E), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u154_l5"),
+                PathNode("u154_n6", "Kuis Cerita Bab 154", Color(0xFF0F766E), NodeIconType.BOOK, isCompleted = false, lessonId = "u154_l1"),
+                PathNode("u154_n7", "Review & Checkpoint Bab 154", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u154_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u154_l1",
+                    title = "Referensi, Pengujian, Super & Tingkat Dasar",
+                    subtitle = "Kosakata 参考, 测试, 超级, dan 初级",
+                    grammarNote = "Fondasi evaluasi akademik: 参考 (cānkǎo - merujuk/referensi), 测试 (cèshì - menguji/tes), 超级 (chāojí - super/sangat), 初级 (chūjí - tingkat dasar).",
+                    newWords = listOf(
+                        Word("w154_1", "参考", "cānkǎo", "Merujuk / referensi", "Kerja", "写论文之前，我参考了很多学术资料。", "Xiě lùnwén zhīqián, wǒ cānkǎo le hěn duō xuéshù zīliào.", "Sebelum menulis makalah, saya merujuk banyak referensi akademik."),
+                        Word("w154_2", "测试", "cèshì", "Menguji / tes", "Kerja", "新软件上线之前必须经过严格测试。", "Xīn ruǎnjiàn shàngxiàn zhīqián bìxū jīngguò yángé cèshì.", "Sebelum diluncurkan, perangkat lunak baru wajib melewati pengujian ketat."),
+                        Word("w154_3", "超级", "chāojí", "Super / sangat", "Sifat", "这台超级计算机的运算速度令人惊叹。", "Zhè tái chāojí jìsuànjī de yùnsuàn sùdù lìngrén jīngtàn.", "Kecepatan komputasi superkomputer ini sungguh menakjubkan."),
+                        Word("w154_4", "初级", "chūjí", "Tingkat dasar", "Sifat", "零基础的学员建议从初级课程开始学起。", "Líng jīchǔ de xuéyuán jiànyì cóng chūjí kèchéng kāishǐ xuéqǐ.", "Peserta tanpa dasar disarankan mulai belajar dari kursus tingkat dasar.")
+                    ),
+                    exercises = bab154Stage1Part1Exercises,
+                    exercisesPart1 = bab154Stage1Part1Exercises,
+                    exercisesPart2 = bab154Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u154_l2",
+                    title = "Keunggulan, Kesetaraan, Tim & Tingkat Lanjut",
+                    subtitle = "Kosakata 出色, 等于, 队伍, dan 高级",
+                    grammarNote = "Kinerja & jenjang kompetensi: 出色 (chūsè - luar biasa/unggul), 等于 (děngyú - sama dengan), 队伍 (duìwu - tim/barisan), 高级 (gāojí - tingkat lanjut).",
+                    newWords = listOf(
+                        Word("w154_5", "出色", "chūsè", "Luar biasa / unggul", "Sifat", "她在国际演讲比赛中表现得非常出色。", "Tā zài guójì yǎnjiǎng bǐsài zhōng biǎoxiàn de fēicháng chūsè.", "Ia tampil sangat luar biasa dalam lomba pidato internasional."),
+                        Word("w154_6", "等于", "děngyú", "Sama dengan", "Kerja", "一公里正好等于一千米。", "Yì gōnglǐ zhènghǎo děngyú yìqiān mǐ.", "Satu kilometer tepat sama dengan seribu meter."),
+                        Word("w154_7", "队伍", "duìwu", "Tim / barisan", "Benda", "这支年轻的科研队伍充满活力和创造力。", "Zhè zhī niánqīng de kēyán duìwu chōngmǎn huólì hé chuàngzàolì.", "Tim riset muda ini penuh dengan semangat dan kreativitas."),
+                        Word("w154_8", "高级", "gāojí", "Tingkat lanjut", "Sifat", "经过两年系统学习，她顺利进入了高级班。", "Jīngguò liǎng nián xìtǒng xuéxí, tā shùnlì jìnrù le gāojí bān.", "Setelah dua tahun belajar sistematis, ia lancar masuk ke kelas tingkat lanjut.")
+                    ),
+                    exercises = bab154Stage2Part1Exercises,
+                    exercisesPart1 = bab154Stage2Part1Exercises,
+                    exercisesPart2 = bab154Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u154_l3",
+                    title = "Tingkatan, Kelulusan, Rekor & Pemutakhiran",
+                    subtitle = "Kosakata 级, 及格, 纪录, dan 升级",
+                    grammarNote = "Pencapaian & kenaikan level: 级 (jí - tingkat/level), 及格 (jígé - lulus ujian), 纪录 (jìlù - rekor prestasi), 升级 (shēngjí - naik tingkat/upgrade).",
+                    newWords = listOf(
+                        Word("w154_9", "级", "jí", "Tingkat / level", "Benda", "她已经通过了汉语水平五级考试。", "Tā yǐjīng tōngguò le Hànyǔ shuǐpíng wǔ jí kǎoshì.", "Ia sudah lulus ujian kemahiran bahasa Mandarin tingkat lima."),
+                        Word("w154_10", "及格", "jígé", "Lulus ujian", "Kerja", "只要认真复习，这次期末考试一定能及格。", "Zhǐyào rènzhēn fùxí, zhè cì qīmò kǎoshì yídìng néng jígé.", "Asalkan giat mengulang pelajaran, ujian akhir kali ini pasti bisa lulus."),
+                        Word("w154_11", "纪录", "jìlù", "Rekor prestasi", "Benda", "这位运动员在决赛中打破了校纪录。", "Zhèwèi yùndòngyuán zài juésài zhōng dǎpò le xiào jìlù.", "Atlet ini memecahkan rekor sekolah pada babak final."),
+                        Word("w154_12", "升级", "shēngjí", "Naik tingkat / upgrade", "Kerja", "为了提高效率，公司决定全面升级办公系统。", "Wèile tígāo xiàolǜ, gōngsī juédìng quánmiàn shēngjí bàngōng xìtǒng.", "Demi meningkatkan efisiensi, perusahaan memutuskan memutakhirkan sistem kantor secara menyeluruh.")
+                    ),
+                    exercises = bab154Stage3Part1Exercises,
+                    exercisesPart1 = bab154Stage3Part1Exercises,
+                    exercisesPart2 = bab154Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u154_l4",
+                    title = "Lembar Ujian, Perangkat, Kebutuhan & Mutu Unggul",
+                    subtitle = "Kosakata 试卷, 鼠标, 需求, dan 优良",
+                    grammarNote = "Sarana asesmen & kualitas: 试卷 (shìjuàn - lembar ujian), 鼠标 (shǔbiāo - tetikus/mouse), 需求 (xūqiú - kebutuhan/permintaan), 优良 (yōuliáng - sangat baik/unggul).",
+                    newWords = listOf(
+                        Word("w154_13", "试卷", "shìjuàn", "Lembar ujian", "Benda", "交试卷之前请仔细检查每一道题目。", "Jiāo shìjuàn zhīqián qǐng zǐxì jiǎnchá měiyī dào tímù.", "Sebelum menyerahkan lembar ujian, harap periksa setiap soal dengan teliti."),
+                        Word("w154_14", "鼠标", "shǔbiāo", "Tetikus / mouse", "Benda", "在电脑上答题时，请用鼠标点击正确选项。", "Zài diànnǎo shàng dátí shí, qǐng yòng shǔbiāo diǎnjī zhèngquè xuǎnxiàng.", "Saat menjawab di komputer, silakan gunakan tetikus untuk mengeklik pilihan yang benar."),
+                        Word("w154_15", "需求", "xūqiú", "Kebutuhan / permintaan", "Benda", "这套课程设计完全符合学习者的实际需求。", "Zhè tào kèchéng shèjì wánquán fúhé xuéxízhě de shíjì xūqiú.", "Rancangan kursus ini sepenuhnya memenuhi kebutuhan nyata para pelajar."),
+                        Word("w154_16", "优良", "yōuliáng", "Sangat baik / unggul", "Sifat", "这批产品质量优良，赢得了客户的信赖。", "Zhè pī chǎnpǐn zhìliàng yōuliáng, yíngdé le kèhù de xìnlài.", "Kumpulan produk ini bermutu sangat baik dan meraih kepercayaan pelanggan.")
+                    ),
+                    exercises = bab154Stage4Part1Exercises,
+                    exercisesPart1 = bab154Stage4Part1Exercises,
+                    exercisesPart2 = bab154Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u154_l5",
+                    title = "Sertifikat, Tingkat Menengah & Mengejar Keunggulan",
+                    subtitle = "Kosakata 证书, 中级, 追, dan 追求",
+                    grammarNote = "Sintesis prestasi HSK 5: 证书 (zhèngshū - sertifikat), 中级 (zhōngjí - tingkat menengah), 追 (zhuī - mengejar), 追求 (zhuīqiú - mengupayakan/mengejar cita-cita).",
+                    newWords = listOf(
+                        Word("w154_17", "证书", "zhèngshū", "Sertifikat", "Benda", "通过考核的学员都会获得官方结业证书。", "Tōngguò kǎohé de xuéyuán dōu huì huòdé guānfāng jiéyè zhèngshū.", "Peserta yang lulus evaluasi semuanya akan memperoleh sertifikat kelulusan resmi."),
+                        Word("w154_18", "中级", "zhōngjí", "Tingkat menengah", "Sifat", "这本中级阅读教材收录了很多实用短文。", "Zhè běn zhōngjí yuèdú jiàocái shōulù le hěn duō shíyòng duǎnwén.", "Buku bacaan tingkat menengah ini memuat banyak bacaan pendek yang praktis."),
+                        Word("w154_19", "追", "zhuī", "Mengejar", "Kerja", "即使暂时落后，他也从不放弃追赶进度。", "Jíshǐ zànshí luòhòu, tā yě cóngbù fàngqì zhuī gǎn jìndù.", "Meskipun sementara tertinggal, ia tidak pernah menyerah mengejar ketertinggalan."),
+                        Word("w154_20", "追求", "zhuīqiú", "Mengupayakan / mengejar", "Kerja", "精益求精的工匠始终追求最高品质标准。", "Jīngyìqiújīng de gōngjiàng shǐzhōng zhuīqiú zuìgāo pǐnzhì biāozhǔn.", "Perajin yang perfeksionis selalu mengejar standar mutu tertinggi.")
+                    ),
+                    exercises = bab154Stage5Part1Exercises,
+                    exercisesPart1 = bab154Stage5Part1Exercises,
+                    exercisesPart2 = bab154Stage5Part2Exercises
+                )
+            )
         )
     )
 }
