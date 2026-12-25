@@ -3289,9 +3289,55 @@ fun HexagonStageNode(
 }
 
 /**
+ * Per-island biome signboard archetypes so EVERY chapter's signboard matches its own unique island
+ * biome & color palette (instead of sharing a single uniform signboard style per HSK level).
+ */
+private enum class SignboardBiomeStyle {
+    MEADOW_WOOD,
+    BAMBOO_JADE,
+    COASTAL_DRIFTWOOD,
+    ORCHARD_GARDEN,
+    SAKURA_BLOSSOM,
+    SNOW_ALPINE,
+    DESERT_SANDSTONE,
+    PREHISTORIC_MEGALITH,
+    IMPERIAL_PAGODA,
+    STEAMPUNK_BRASS,
+    CYBER_HOLO,
+    UNDERWATER_BIODOME,
+    COSMIC_CELESTIAL
+}
+
+private fun resolveSignboardStyle(theme: IslandWorldTheme): SignboardBiomeStyle {
+    val n = theme.islandName.lowercase()
+    return when {
+        n.contains("salju") || n.contains("es") || n.contains("pinus") -> SignboardBiomeStyle.SNOW_ALPINE
+        n.contains("sakura") || n.contains("bunga") || n.contains("kembang") || n.contains("cinta") || n.contains("musim") -> SignboardBiomeStyle.SAKURA_BLOSSOM
+        n.contains("bambu") || n.contains("teratai") || n.contains("panda") || n.contains("bonsai") || n.contains("kaligrafi") -> SignboardBiomeStyle.BAMBOO_JADE
+        n.contains("tomat") || n.contains("buah") || n.contains("kebun") || n.contains("sawah") || n.contains("rempah") || n.contains("kincir") || n.contains("gizi") -> SignboardBiomeStyle.ORCHARD_GARDEN
+        n.contains("bawah laut") || n.contains("akuatik") || n.contains("koral") || n.contains("samudra") || n.contains("terumbu") -> SignboardBiomeStyle.UNDERWATER_BIODOME
+        n.contains("gurun") || n.contains("sphinx") || n.contains("kafilah") || n.contains("savana") || n.contains("matahari") || n.contains("surya") && theme.era.hskLevel <= 3 -> SignboardBiomeStyle.DESERT_SANDSTONE
+        n.contains("teluk") || n.contains("pantai") || n.contains("dermaga") || n.contains("perahu") || n.contains("sungai") || n.contains("nelayan") || n.contains("mercusuar") || n.contains("galleon") || n.contains("kanal") || n.contains("jung") || n.contains("marina") -> SignboardBiomeStyle.COASTAL_DRIFTWOOD
+        n.contains("zeppelin") || n.contains("roda gigi") || n.contains("uap") || n.contains("tembaga") || n.contains("kuningan") || n.contains("kronometer") || n.contains("jam") || n.contains("lokomotif") || n.contains("observatorium") || n.contains("tesla") -> SignboardBiomeStyle.STEAMPUNK_BRASS
+        n.contains("neon") || n.contains("hologram") || n.contains("kuantum") || n.contains("siber") || n.contains("digital") || n.contains("robot") || n.contains("roket") || n.contains("orbit") || n.contains("antariksa") || n.contains("matriks") || n.contains("plasma") || n.contains("fusi") || n.contains("surya") || n.contains("kaca") || n.contains("futuristik") || n.contains("maglev") || n.contains("drone") || n.contains("satelit") -> SignboardBiomeStyle.CYBER_HOLO
+        n.contains("kosmik") || n.contains("nebula") || n.contains("galaksi") || n.contains("bintang") || n.contains("bioluminesensi") || n.contains("dimensi") || n.contains("surgawi") || n.contains("awan melayang") -> SignboardBiomeStyle.COSMIC_CELESTIAL
+        n.contains("kuil") || n.contains("istana") || n.contains("paviliun") || n.contains("gerbang") || n.contains("benteng") || n.contains("dinasti") || n.contains("lonceng") || n.contains("opera") || n.contains("giok") || n.contains("porselen") || n.contains("naga") -> SignboardBiomeStyle.IMPERIAL_PAGODA
+        n.contains("gua") || n.contains("megalit") || n.contains("purba") || n.contains("fosil") || n.contains("totem") || n.contains("api") || n.contains("rawa") || n.contains("kawah") || n.contains("perunggu") || n.contains("akar") -> SignboardBiomeStyle.PREHISTORIC_MEGALITH
+        else -> when (theme.era) {
+            IslandEra.ERA_1_NATURAL_DAWN -> SignboardBiomeStyle.MEADOW_WOOD
+            IslandEra.ERA_2_ANCIENT_PREHISTORIC -> SignboardBiomeStyle.PREHISTORIC_MEGALITH
+            IslandEra.ERA_3_CLASSICAL_WONDERS -> SignboardBiomeStyle.IMPERIAL_PAGODA
+            IslandEra.ERA_4_STEAMPUNK_MARITIME -> SignboardBiomeStyle.STEAMPUNK_BRASS
+            IslandEra.ERA_5_FUTURISTIC_NEON -> SignboardBiomeStyle.CYBER_HOLO
+            IslandEra.ERA_6_MYTHIC_COSMOS -> SignboardBiomeStyle.COSMIC_CELESTIAL
+        }
+    }
+}
+
+/**
  * 2.5D Flat-Vector Thematic Island Signboard / Billboard standing at the entrance of each chapter island.
- * Each of the 6 Eras has a bespoke architectural signboard style with twin posts, 3D rim depth,
- * and thematic corner ornaments while keeping Bab number, Island name & Chapter theme crystal clear.
+ * Dynamically adapts its frame, 3D rim, board face, support posts, roof/corner ornaments, and grounded
+ * soil/turf mounds to EACH individual island's biome & [IslandWorldTheme] palette.
  */
 @Composable
 fun IslandChapterSignboard(
@@ -3302,39 +3348,66 @@ fun IslandChapterSignboard(
     onClick: () -> Unit,
     modifier: Modifier = Modifier
 ) {
-    // Era-specific signboard visual palette (frame, 3D rim, inner board face, text & badge colors)
-    val isDarkFace = theme.era == IslandEra.ERA_4_STEAMPUNK_MARITIME ||
-        theme.era == IslandEra.ERA_5_FUTURISTIC_NEON ||
-        theme.era == IslandEra.ERA_6_MYTHIC_COSMOS
+    val style = remember(theme.unitNumber, theme.islandName) { resolveSignboardStyle(theme) }
 
-    val frameColor = when (theme.era) {
-        IslandEra.ERA_1_NATURAL_DAWN -> Color(0xFF9C6231)      // Warm oak wood frame
-        IslandEra.ERA_2_ANCIENT_PREHISTORIC -> Color(0xFF8C725B) // Carved megalith stone
-        IslandEra.ERA_3_CLASSICAL_WONDERS -> Color(0xFFB52B27)  // Imperial vermilion-gold
-        IslandEra.ERA_4_STEAMPUNK_MARITIME -> Color(0xFFB86E32) // Riveted copper-brass
-        IslandEra.ERA_5_FUTURISTIC_NEON -> Color(0xFF38D9F5)    // Glowing neon cyan frame
-        IslandEra.ERA_6_MYTHIC_COSMOS -> Color(0xFFE8B948)      // Celestial gold-jade frame
+    val isDarkFace = style == SignboardBiomeStyle.STEAMPUNK_BRASS ||
+        style == SignboardBiomeStyle.CYBER_HOLO ||
+        style == SignboardBiomeStyle.UNDERWATER_BIODOME ||
+        style == SignboardBiomeStyle.COSMIC_CELESTIAL
+
+    val frameColor = when (style) {
+        SignboardBiomeStyle.MEADOW_WOOD -> theme.cliffFront
+        SignboardBiomeStyle.BAMBOO_JADE -> theme.treeDark
+        SignboardBiomeStyle.COASTAL_DRIFTWOOD -> theme.cliffLight
+        SignboardBiomeStyle.ORCHARD_GARDEN -> theme.propPrimary
+        SignboardBiomeStyle.SAKURA_BLOSSOM -> Color(0xFF8C3B56)
+        SignboardBiomeStyle.SNOW_ALPINE -> Color(0xFF5D7A96)
+        SignboardBiomeStyle.DESERT_SANDSTONE -> theme.cliffFront
+        SignboardBiomeStyle.PREHISTORIC_MEGALITH -> theme.cliffFront
+        SignboardBiomeStyle.IMPERIAL_PAGODA -> theme.bannerMid
+        SignboardBiomeStyle.STEAMPUNK_BRASS -> theme.cliffFront
+        SignboardBiomeStyle.CYBER_HOLO -> theme.bannerAccent
+        SignboardBiomeStyle.UNDERWATER_BIODOME -> Color(0xFF28B8C7)
+        SignboardBiomeStyle.COSMIC_CELESTIAL -> theme.bannerAccent
     }
-    val rimColor = when (theme.era) {
-        IslandEra.ERA_1_NATURAL_DAWN -> Color(0xFF6B3E19)
-        IslandEra.ERA_2_ANCIENT_PREHISTORIC -> Color(0xFF5C4736)
-        IslandEra.ERA_3_CLASSICAL_WONDERS -> Color(0xFF7D1916)
-        IslandEra.ERA_4_STEAMPUNK_MARITIME -> Color(0xFF754016)
-        IslandEra.ERA_5_FUTURISTIC_NEON -> Color(0xFF0E6D8C)
-        IslandEra.ERA_6_MYTHIC_COSMOS -> Color(0xFF9E6E14)
+    val rimColor = when (style) {
+        SignboardBiomeStyle.CYBER_HOLO -> theme.bannerMid
+        SignboardBiomeStyle.UNDERWATER_BIODOME -> Color(0xFF0E5C6E)
+        SignboardBiomeStyle.SAKURA_BLOSSOM -> Color(0xFF591F33)
+        SignboardBiomeStyle.SNOW_ALPINE -> Color(0xFF394F66)
+        SignboardBiomeStyle.IMPERIAL_PAGODA -> theme.bannerStart
+        else -> theme.cliffShadow
     }
-    val boardFaceColor = when (theme.era) {
-        IslandEra.ERA_1_NATURAL_DAWN -> Color(0xFFFFF8EC)       // Warm parchment cream
-        IslandEra.ERA_2_ANCIENT_PREHISTORIC -> Color(0xFFF6EFE4) // Light carved limestone
-        IslandEra.ERA_3_CLASSICAL_WONDERS -> Color(0xFFFFFAEE)  // Ivory imperial scroll
-        IslandEra.ERA_4_STEAMPUNK_MARITIME -> Color(0xFF154740) // Deep steampunk teal plate
-        IslandEra.ERA_5_FUTURISTIC_NEON -> Color(0xFF112645)    // Deep cyber-navy holo glass
-        IslandEra.ERA_6_MYTHIC_COSMOS -> Color(0xFF2D1B54)      // Deep cosmic indigo-jade
+    val boardFaceColor = when (style) {
+        SignboardBiomeStyle.MEADOW_WOOD -> Color(0xFFFFF9EE)
+        SignboardBiomeStyle.BAMBOO_JADE -> Color(0xFFF3FBF2)
+        SignboardBiomeStyle.COASTAL_DRIFTWOOD -> Color(0xFFF3FCFF)
+        SignboardBiomeStyle.ORCHARD_GARDEN -> Color(0xFFFFF6EE)
+        SignboardBiomeStyle.SAKURA_BLOSSOM -> Color(0xFFFFF4F7)
+        SignboardBiomeStyle.SNOW_ALPINE -> Color(0xFFF4FAFF)
+        SignboardBiomeStyle.DESERT_SANDSTONE -> Color(0xFFFFF7E2)
+        SignboardBiomeStyle.PREHISTORIC_MEGALITH -> Color(0xFFF6EFE4)
+        SignboardBiomeStyle.IMPERIAL_PAGODA -> Color(0xFFFFFAEE)
+        SignboardBiomeStyle.STEAMPUNK_BRASS -> theme.bannerStart
+        SignboardBiomeStyle.CYBER_HOLO -> theme.bannerStart
+        SignboardBiomeStyle.UNDERWATER_BIODOME -> Color(0xFF0E3D52)
+        SignboardBiomeStyle.COSMIC_CELESTIAL -> theme.bannerStart
+    }
+    val postMainColor = when (style) {
+        SignboardBiomeStyle.BAMBOO_JADE -> theme.treeLight
+        SignboardBiomeStyle.SAKURA_BLOSSOM -> Color(0xFF6E2B42)
+        SignboardBiomeStyle.SNOW_ALPINE -> Color(0xFF4F6B85)
+        SignboardBiomeStyle.CYBER_HOLO -> theme.bannerMid
+        SignboardBiomeStyle.UNDERWATER_BIODOME -> Color(0xFF196E82)
+        SignboardBiomeStyle.COSMIC_CELESTIAL -> theme.bannerMid
+        SignboardBiomeStyle.IMPERIAL_PAGODA -> theme.bannerStart
+        else -> theme.cliffShadow
     }
     val titleColor = if (isDarkFace) Color.White else DeepNavy
     val subtitleColor = if (isDarkFace) Color(0xFFD5EAF0) else Color(0xFF5A6B7B)
-    val badgeBg = if (isDarkFace) theme.bannerAccent.copy(alpha = 0.20f) else theme.bannerMid.copy(alpha = 0.13f)
+    val badgeBg = if (isDarkFace) theme.bannerAccent.copy(alpha = 0.22f) else theme.bannerMid.copy(alpha = 0.13f)
     val badgeText = if (isDarkFace) theme.bannerAccent else theme.bannerStart
+    val hasTallRoof = style == SignboardBiomeStyle.IMPERIAL_PAGODA || style == SignboardBiomeStyle.SNOW_ALPINE || style == SignboardBiomeStyle.DESERT_SANDSTONE
 
     Box(
         modifier = modifier
@@ -3342,45 +3415,37 @@ fun IslandChapterSignboard(
             .padding(horizontal = 16.dp, vertical = 4.dp)
             .bouncyClick(scaleDown = 0.97f, onClick = onClick)
     ) {
-        // Architectural Signboard Background: Twin Support Posts + Era Roof/Ornaments + 3D Plaque
+        // Architectural Signboard Background: Twin Planted Posts + Biome Roof/Ornaments + 3D Plaque
         Canvas(modifier = Modifier.matchParentSize()) {
             val w = size.width
             val h = size.height
             val postHeight = 14.dp.toPx()
-            val topRoofSpace = if (theme.era == IslandEra.ERA_3_CLASSICAL_WONDERS) 10.dp.toPx() else 4.dp.toPx()
+            val topRoofSpace = if (hasTallRoof) 10.dp.toPx() else 4.dp.toPx()
             val boardTop = topRoofSpace
             val boardBottom = h - postHeight
             val boardH = (boardBottom - boardTop).coerceAtLeast(40.dp.toPx())
             val corner = 18.dp.toPx()
 
-            // 1. Twin Support Posts anchoring the signboard into the island
+            // 1. Twin Support Posts firmly planted into island turf/sand/snow mounds matching theme
             val postW = 10.dp.toPx()
             val leftPostX = w * 0.17f
             val rightPostX = w * 0.83f - postW
-            val postMainColor = when (theme.era) {
-                IslandEra.ERA_1_NATURAL_DAWN -> Color(0xFF7D4B22)
-                IslandEra.ERA_2_ANCIENT_PREHISTORIC -> Color(0xFF755D49)
-                IslandEra.ERA_3_CLASSICAL_WONDERS -> Color(0xFF9E211E)
-                IslandEra.ERA_4_STEAMPUNK_MARITIME -> Color(0xFF9E5A27)
-                IslandEra.ERA_5_FUTURISTIC_NEON -> Color(0xFF1D4E78)
-                IslandEra.ERA_6_MYTHIC_COSMOS -> Color(0xFF4C3385)
-            }
-            val postHighlight = when (theme.era) {
-                IslandEra.ERA_5_FUTURISTIC_NEON -> Color(0xFF5CE1E6)
-                IslandEra.ERA_6_MYTHIC_COSMOS -> Color(0xFFFFD875)
-                else -> Color.White.copy(alpha = 0.22f)
+            val postHighlight = when (style) {
+                SignboardBiomeStyle.CYBER_HOLO, SignboardBiomeStyle.UNDERWATER_BIODOME -> theme.bannerAccent
+                SignboardBiomeStyle.COSMIC_CELESTIAL -> Color(0xFFFFD875)
+                else -> Color.White.copy(alpha = 0.26f)
             }
             listOf(leftPostX, rightPostX).forEach { px ->
                 val footCenterX = px + postW / 2f
                 val footY = h - 4.dp.toPx()
 
-                // Soft grounded contact shadow resting on the island turf
+                // Soft grounded contact shadow resting on the island terrain
                 drawOval(
                     color = Color(0x380E2918),
                     topLeft = Offset(footCenterX - 18.dp.toPx(), footY - 2.dp.toPx()),
                     size = Size(36.dp.toPx(), 7.dp.toPx())
                 )
-                // Twin support post driven into the soil
+                // Support post driven into the island ground
                 drawRoundRect(
                     color = postMainColor,
                     topLeft = Offset(px, boardBottom - 4.dp.toPx()),
@@ -3394,7 +3459,17 @@ fun IslandChapterSignboard(
                     strokeWidth = 1.6.dp.toPx(),
                     cap = StrokeCap.Round
                 )
-                // Sculpted 2.5D island turf mound & pebbles hugging the post base
+                // Bamboo segment node rings on bamboo posts
+                if (style == SignboardBiomeStyle.BAMBOO_JADE) {
+                    drawLine(
+                        color = theme.treeDark,
+                        start = Offset(px - 1.dp.toPx(), boardBottom + 3.dp.toPx()),
+                        end = Offset(px + postW + 1.dp.toPx(), boardBottom + 3.dp.toPx()),
+                        strokeWidth = 1.8.dp.toPx(),
+                        cap = StrokeCap.Round
+                    )
+                }
+                // Sculpted 2.5D island terrain mound & pebbles/snow/coral hugging post base
                 drawOval(
                     color = theme.landDark,
                     topLeft = Offset(footCenterX - 15.dp.toPx(), footY - 5.dp.toPx()),
@@ -3406,7 +3481,7 @@ fun IslandChapterSignboard(
                     size = Size(26.dp.toPx(), 7.5.dp.toPx())
                 )
                 drawCircle(
-                    color = theme.treeLight,
+                    color = if (style == SignboardBiomeStyle.SNOW_ALPINE) Color.White else theme.treeLight,
                     radius = 4.2.dp.toPx(),
                     center = Offset(footCenterX - 9.dp.toPx(), footY - 4.5.dp.toPx())
                 )
@@ -3417,25 +3492,44 @@ fun IslandChapterSignboard(
                 )
             }
 
-            // 2. Era III Classical Curved Pagoda Eave Roof above the signboard
-            if (theme.era == IslandEra.ERA_3_CLASSICAL_WONDERS) {
-                val roof = Path().apply {
-                    moveTo(4.dp.toPx(), boardTop + 6.dp.toPx())
-                    quadraticTo(w * 0.12f, 0f, w * 0.22f, 2.dp.toPx())
-                    lineTo(w * 0.78f, 2.dp.toPx())
-                    quadraticTo(w * 0.88f, 0f, w - 4.dp.toPx(), boardTop + 6.dp.toPx())
-                    lineTo(w - 14.dp.toPx(), boardTop + 12.dp.toPx())
-                    lineTo(14.dp.toPx(), boardTop + 12.dp.toPx())
-                    close()
+            // 2. Top Roof Crowns for Pagoda / Desert / Snow biomes
+            when (style) {
+                SignboardBiomeStyle.IMPERIAL_PAGODA -> {
+                    val roof = Path().apply {
+                        moveTo(4.dp.toPx(), boardTop + 6.dp.toPx())
+                        quadraticTo(w * 0.12f, 0f, w * 0.22f, 2.dp.toPx())
+                        lineTo(w * 0.78f, 2.dp.toPx())
+                        quadraticTo(w * 0.88f, 0f, w - 4.dp.toPx(), boardTop + 6.dp.toPx())
+                        lineTo(w - 14.dp.toPx(), boardTop + 12.dp.toPx())
+                        lineTo(14.dp.toPx(), boardTop + 12.dp.toPx())
+                        close()
+                    }
+                    drawPath(path = roof, color = theme.bannerMid)
+                    drawLine(
+                        color = theme.bannerAccent,
+                        start = Offset(w * 0.20f, 3.dp.toPx()),
+                        end = Offset(w * 0.80f, 3.dp.toPx()),
+                        strokeWidth = 2.4.dp.toPx(),
+                        cap = StrokeCap.Round
+                    )
                 }
-                drawPath(path = roof, color = Color(0xFFC9322C))
-                drawLine(
-                    color = Color(0xFFFFD166),
-                    start = Offset(w * 0.20f, 3.dp.toPx()),
-                    end = Offset(w * 0.80f, 3.dp.toPx()),
-                    strokeWidth = 2.4.dp.toPx(),
-                    cap = StrokeCap.Round
-                )
+
+                SignboardBiomeStyle.DESERT_SANDSTONE -> {
+                    // Stepped sandstone sun-crest crown at top center
+                    drawRoundRect(
+                        color = theme.cliffLight,
+                        topLeft = Offset(w * 0.34f, 3.dp.toPx()),
+                        size = Size(w * 0.32f, 10.dp.toPx()),
+                        cornerRadius = CornerRadius(4.dp.toPx(), 4.dp.toPx())
+                    )
+                    drawCircle(
+                        color = theme.bannerAccent,
+                        radius = 4.5.dp.toPx(),
+                        center = Offset(w * 0.50f, 6.dp.toPx())
+                    )
+                }
+
+                else -> Unit
             }
 
             // 3. 3D Bottom Rim Shadow Slab of the Signboard
@@ -3454,7 +3548,7 @@ fun IslandChapterSignboard(
                 cornerRadius = CornerRadius(corner, corner)
             )
 
-            // 5. Inner Clean Board Face (inset by 3.5dp so frame reads crisply)
+            // 5. Inner Clean Board Face (inset by 3.5dp so biome frame reads crisply)
             val inset = 3.5.dp.toPx()
             drawRoundRect(
                 color = boardFaceColor,
@@ -3463,94 +3557,154 @@ fun IslandChapterSignboard(
                 cornerRadius = CornerRadius(corner - 3.dp.toPx(), corner - 3.dp.toPx())
             )
 
-            // 6. Era-Specific Corner & Surface Craft Details
-            when (theme.era) {
-                IslandEra.ERA_1_NATURAL_DAWN -> {
-                    // 4 brass corner nail studs + cute fresh green leaf sprout at top-left
+            // 6. Per-Biome Corner & Roof Craft Ornaments
+            when (style) {
+                SignboardBiomeStyle.MEADOW_WOOD -> {
                     val nailColor = Color(0xFFE0A44B)
                     listOf(
                         Offset(10.dp.toPx(), boardTop + 10.dp.toPx()),
                         Offset(w - 10.dp.toPx(), boardTop + 10.dp.toPx()),
                         Offset(10.dp.toPx(), boardBottom - 10.dp.toPx()),
                         Offset(w - 10.dp.toPx(), boardBottom - 10.dp.toPx())
-                    ).forEach { pt ->
-                        drawCircle(color = nailColor, radius = 2.4.dp.toPx(), center = pt)
+                    ).forEach { drawCircle(color = nailColor, radius = 2.4.dp.toPx(), center = it) }
+                    drawOval(color = theme.treeDark, topLeft = Offset(16.dp.toPx(), boardTop - 4.dp.toPx()), size = Size(12.dp.toPx(), 6.dp.toPx()))
+                    drawOval(color = theme.treeLight, topLeft = Offset(25.dp.toPx(), boardTop - 3.dp.toPx()), size = Size(10.dp.toPx(), 5.dp.toPx()))
+                }
+
+                SignboardBiomeStyle.BAMBOO_JADE -> {
+                    // Segmented bamboo nodes along top/bottom frame + twin jade leaves
+                    for (fx in listOf(0.25f, 0.50f, 0.75f)) {
+                        drawLine(theme.treeLight, Offset(w * fx, boardTop), Offset(w * fx, boardTop + 4.dp.toPx()), strokeWidth = 2.dp.toPx(), cap = StrokeCap.Round)
+                        drawLine(theme.treeLight, Offset(w * fx, boardBottom - 4.dp.toPx()), Offset(w * fx, boardBottom), strokeWidth = 2.dp.toPx(), cap = StrokeCap.Round)
                     }
-                    // Tiny sprouting twin leaves perched on top-left timber frame
-                    drawOval(
-                        color = Color(0xFF56B838),
-                        topLeft = Offset(16.dp.toPx(), boardTop - 4.dp.toPx()),
-                        size = Size(12.dp.toPx(), 6.dp.toPx())
-                    )
-                    drawOval(
-                        color = Color(0xFF8BE04E),
-                        topLeft = Offset(25.dp.toPx(), boardTop - 3.dp.toPx()),
-                        size = Size(10.dp.toPx(), 5.dp.toPx())
+                    drawOval(color = theme.treeLight, topLeft = Offset(w - 30.dp.toPx(), boardTop - 4.dp.toPx()), size = Size(13.dp.toPx(), 5.5.dp.toPx()))
+                    drawOval(color = Color(0xFFFF8FAB), topLeft = Offset(18.dp.toPx(), boardTop - 3.5.dp.toPx()), size = Size(9.dp.toPx(), 6.dp.toPx()))
+                }
+
+                SignboardBiomeStyle.COASTAL_DRIFTWOOD -> {
+                    // Nautical rope knots + coral/seashell accent at top-right
+                    val rope = Color(0xFFD9A05B)
+                    listOf(
+                        Offset(10.dp.toPx(), boardTop + 10.dp.toPx()),
+                        Offset(w - 10.dp.toPx(), boardTop + 10.dp.toPx()),
+                        Offset(10.dp.toPx(), boardBottom - 10.dp.toPx()),
+                        Offset(w - 10.dp.toPx(), boardBottom - 10.dp.toPx())
+                    ).forEach { drawCircle(color = rope, radius = 2.8.dp.toPx(), center = it) }
+                    // Cute coral shell fan on top-right rim
+                    drawArc(
+                        color = theme.propPrimary,
+                        startAngle = 180f,
+                        sweepAngle = 180f,
+                        useCenter = true,
+                        topLeft = Offset(w - 34.dp.toPx(), boardTop - 5.dp.toPx()),
+                        size = Size(16.dp.toPx(), 12.dp.toPx())
                     )
                 }
 
-                IslandEra.ERA_2_ANCIENT_PREHISTORIC -> {
-                    // Carved stone chisel notches & warm terracotta diamond totems
-                    val totemColor = Color(0xFFD97724)
+                SignboardBiomeStyle.ORCHARD_GARDEN -> {
+                    // Cute red tomato / orchard fruit cluster + green calyx leaf on top-left
+                    drawCircle(color = theme.propPrimary, radius = 5.dp.toPx(), center = Offset(22.dp.toPx(), boardTop + 1.dp.toPx()))
+                    drawCircle(color = theme.bannerAccent, radius = 4.dp.toPx(), center = Offset(31.dp.toPx(), boardTop + 2.dp.toPx()))
+                    drawOval(color = theme.treeLight, topLeft = Offset(19.dp.toPx(), boardTop - 5.dp.toPx()), size = Size(11.dp.toPx(), 4.5.dp.toPx()))
+                }
+
+                SignboardBiomeStyle.SAKURA_BLOSSOM -> {
+                    // Floating 5-petal pink sakura blossoms at top-left & bottom-right corners
+                    listOf(Offset(20.dp.toPx(), boardTop + 2.dp.toPx()), Offset(w - 20.dp.toPx(), boardBottom - 2.dp.toPx())).forEach { c ->
+                        for (i in 0 until 5) {
+                            val a = (i * 72.0) * PI / 180.0
+                            drawCircle(
+                                color = Color(0xFFFFA8C5),
+                                radius = 3.2.dp.toPx(),
+                                center = Offset(c.x + (cos(a) * 3.8.dp.toPx()).toFloat(), c.y + (sin(a) * 3.8.dp.toPx()).toFloat())
+                            )
+                        }
+                        drawCircle(color = Color(0xFFFFE066), radius = 2.dp.toPx(), center = c)
+                    }
+                }
+
+                SignboardBiomeStyle.SNOW_ALPINE -> {
+                    // Scalloped fresh snow-cap drift resting along the top rim of the signboard
+                    val snowDrift = Path().apply {
+                        moveTo(14.dp.toPx(), boardTop + 3.dp.toPx())
+                        quadraticTo(w * 0.22f, boardTop - 8.dp.toPx(), w * 0.38f, boardTop + 1.dp.toPx())
+                        quadraticTo(w * 0.56f, boardTop - 7.dp.toPx(), w * 0.74f, boardTop + 2.dp.toPx())
+                        quadraticTo(w * 0.86f, boardTop - 5.dp.toPx(), w - 14.dp.toPx(), boardTop + 3.dp.toPx())
+                        quadraticTo(w * 0.82f, boardTop + 8.dp.toPx(), w * 0.68f, boardTop + 4.dp.toPx())
+                        quadraticTo(w * 0.45f, boardTop + 9.dp.toPx(), w * 0.26f, boardTop + 4.dp.toPx())
+                        close()
+                    }
+                    drawPath(path = snowDrift, color = Color.White)
+                    drawCircle(color = Color(0xFFB3E5FC), radius = 2.5.dp.toPx(), center = Offset(w - 11.dp.toPx(), boardBottom - 10.dp.toPx()))
+                }
+
+                SignboardBiomeStyle.DESERT_SANDSTONE -> {
+                    val gemColor = theme.bannerAccent
+                    listOf(
+                        Offset(10.dp.toPx(), boardTop + 10.dp.toPx()),
+                        Offset(w - 10.dp.toPx(), boardTop + 10.dp.toPx()),
+                        Offset(10.dp.toPx(), boardBottom - 10.dp.toPx()),
+                        Offset(w - 10.dp.toPx(), boardBottom - 10.dp.toPx())
+                    ).forEach { drawCircle(color = gemColor, radius = 2.6.dp.toPx(), center = it) }
+                }
+
+                SignboardBiomeStyle.PREHISTORIC_MEGALITH -> {
+                    val totemColor = theme.propPrimary
                     listOf(
                         Offset(10.dp.toPx(), boardTop + 10.dp.toPx()),
                         Offset(w - 10.dp.toPx(), boardTop + 10.dp.toPx()),
                         Offset(10.dp.toPx(), boardBottom - 10.dp.toPx()),
                         Offset(w - 10.dp.toPx(), boardBottom - 10.dp.toPx())
                     ).forEach { pt ->
-                        val d = 3.dp.toPx()
+                        val d = 3.2.dp.toPx()
                         val diamond = Path().apply {
-                            moveTo(pt.x, pt.y - d)
-                            lineTo(pt.x + d, pt.y)
-                            lineTo(pt.x, pt.y + d)
-                            lineTo(pt.x - d, pt.y)
-                            close()
+                            moveTo(pt.x, pt.y - d); lineTo(pt.x + d, pt.y)
+                            lineTo(pt.x, pt.y + d); lineTo(pt.x - d, pt.y); close()
                         }
                         drawPath(path = diamond, color = totemColor)
                     }
                 }
 
-                IslandEra.ERA_3_CLASSICAL_WONDERS -> {
-                    // Inner imperial gold pinstripe border
+                SignboardBiomeStyle.IMPERIAL_PAGODA -> {
                     val gInset = 6.5.dp.toPx()
                     drawRoundRect(
-                        color = Color(0xFFE6A82E).copy(alpha = 0.65f),
+                        color = theme.bannerAccent.copy(alpha = 0.72f),
                         topLeft = Offset(gInset, boardTop + gInset),
                         size = Size(w - gInset * 2f, boardH - gInset * 2f),
                         cornerRadius = CornerRadius(corner - 5.dp.toPx(), corner - 5.dp.toPx()),
-                        style = Stroke(width = 1.3.dp.toPx())
+                        style = Stroke(width = 1.4.dp.toPx())
                     )
                 }
 
-                IslandEra.ERA_4_STEAMPUNK_MARITIME -> {
-                    // 4 gleaming brass rivets + subtle corner brass gear accent
-                    val rivetColor = Color(0xFFF5C156)
+                SignboardBiomeStyle.STEAMPUNK_BRASS -> {
+                    val rivetColor = theme.bannerAccent
                     listOf(
                         Offset(10.dp.toPx(), boardTop + 10.dp.toPx()),
                         Offset(w - 10.dp.toPx(), boardTop + 10.dp.toPx()),
                         Offset(10.dp.toPx(), boardBottom - 10.dp.toPx()),
                         Offset(w - 10.dp.toPx(), boardBottom - 10.dp.toPx())
-                    ).forEach { pt ->
-                        drawCircle(color = rivetColor, radius = 2.6.dp.toPx(), center = pt)
-                    }
-                    // Decorative mini brass gear at top-right rim
-                    val gearC = Offset(w - 14.dp.toPx(), boardTop + 2.dp.toPx())
+                    ).forEach { drawCircle(color = rivetColor, radius = 2.6.dp.toPx(), center = it) }
+                    val gearC = Offset(w - 16.dp.toPx(), boardTop + 2.dp.toPx())
                     drawCircle(color = Color(0xFFD99A2B), radius = 7.dp.toPx(), center = gearC)
-                    drawCircle(color = Color(0xFF154740), radius = 3.dp.toPx(), center = gearC)
+                    drawCircle(color = boardFaceColor, radius = 3.dp.toPx(), center = gearC)
                 }
 
-                IslandEra.ERA_5_FUTURISTIC_NEON -> {
-                    // Sleek circuit-trace corner brackets in glowing neon cyan
-                    val circuit = Color(0xFF5CE1E6).copy(alpha = 0.72f)
-                    val s = Stroke(width = 1.6.dp.toPx(), cap = StrokeCap.Round)
+                SignboardBiomeStyle.CYBER_HOLO -> {
+                    val circuit = theme.bannerAccent.copy(alpha = 0.80f)
                     drawLine(circuit, Offset(12.dp.toPx(), boardTop + 7.dp.toPx()), Offset(34.dp.toPx(), boardTop + 7.dp.toPx()), strokeWidth = 1.6.dp.toPx(), cap = StrokeCap.Round)
                     drawLine(circuit, Offset(w - 34.dp.toPx(), boardBottom - 7.dp.toPx()), Offset(w - 12.dp.toPx(), boardBottom - 7.dp.toPx()), strokeWidth = 1.6.dp.toPx(), cap = StrokeCap.Round)
-                    drawCircle(color = Color(0xFF80F5FF), radius = 2.6.dp.toPx(), center = Offset(37.dp.toPx(), boardTop + 7.dp.toPx()))
-                    drawCircle(color = Color(0xFF80F5FF), radius = 2.6.dp.toPx(), center = Offset(w - 37.dp.toPx(), boardBottom - 7.dp.toPx()))
+                    drawCircle(color = Color.White, radius = 2.5.dp.toPx(), center = Offset(37.dp.toPx(), boardTop + 7.dp.toPx()))
+                    drawCircle(color = Color.White, radius = 2.5.dp.toPx(), center = Offset(w - 37.dp.toPx(), boardBottom - 7.dp.toPx()))
                 }
 
-                IslandEra.ERA_6_MYTHIC_COSMOS -> {
-                    // 4-point celestial gold stars at corners
+                SignboardBiomeStyle.UNDERWATER_BIODOME -> {
+                    // Glowing aqua bubbles & coral sparkle
+                    drawCircle(color = Color(0x887FFFD4), radius = 4.dp.toPx(), center = Offset(18.dp.toPx(), boardTop + 3.dp.toPx()))
+                    drawCircle(color = Color(0xAA7FFFD4), radius = 2.5.dp.toPx(), center = Offset(26.dp.toPx(), boardTop - 2.dp.toPx()))
+                    drawCircle(color = Color(0xFFFF85A1), radius = 3.2.dp.toPx(), center = Offset(w - 18.dp.toPx(), boardBottom - 4.dp.toPx()))
+                }
+
+                SignboardBiomeStyle.COSMIC_CELESTIAL -> {
                     val starColor = Color(0xFFFFE082)
                     listOf(
                         Offset(11.dp.toPx(), boardTop + 11.dp.toPx()),
@@ -3573,7 +3727,7 @@ fun IslandChapterSignboard(
                 .padding(
                     start = 18.dp,
                     end = 14.dp,
-                    top = if (theme.era == IslandEra.ERA_3_CLASSICAL_WONDERS) 20.dp else 14.dp,
+                    top = if (hasTallRoof) 20.dp else 14.dp,
                     bottom = 24.dp
                 ),
             verticalAlignment = Alignment.CenterVertically
@@ -3619,7 +3773,7 @@ fun IslandChapterSignboard(
 
             Spacer(modifier = Modifier.width(10.dp))
 
-            // Tactile Guidebook Badge harmonized with signboard Era
+            // Tactile Guidebook Badge harmonized with this island's biome palette
             Box(
                 modifier = Modifier
                     .size(44.dp)
