@@ -892,6 +892,102 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                     exercisesPart2 = bab114Stage5Part2Exercises
                 )
             )
+        ),
+        UnitCourse(
+            id = "unit_115",
+            unitNumber = 115,
+            title = "Kebiasaan Sosial, Reputasi & Gaya Hidup",
+            subtitle = "Gaya pergaulan, reputasi, citra diri, tren sosial, dan sikap hidup",
+            bannerTitle = "Reputasi & Gaya Hidup",
+            emoji = "",
+            level = "Level 115 (HSK 5)",
+            story = LearningRepository.stories.first(),
+            nodes = listOf(
+                PathNode("u115_n1", "Garpu, Panjang, Jeruk & Gaya", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u115_l1"),
+                PathNode("u115_n2", "Jeruk, Lebar, Bel & Pria", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u115_l2"),
+                PathNode("u115_n3", "Kipas, Tipe, Ajukan & Wakili", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u115_l3"),
+                PathNode("u115_n4", "Kelinci, Pola Pikir & Citra", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u115_l4"),
+                PathNode("u115_n5", "Model, Batas, Bambu & Cegah", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u115_l5"),
+                PathNode("u115_n6", "Kuis Cerita Bab 115", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u115_l1"),
+                PathNode("u115_n7", "Review & Checkpoint Bab 115", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u115_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u115_l1",
+                    title = "Tata Meja, Ukuran & Gaya Khas",
+                    subtitle = "Kosakata 叉子, 长度, 橙子, dan 风格",
+                    grammarNote = "Gaya hidup & ukuran: 叉子 (chāzi - garpu), 长度 (chángdù - ukuran panjang), 橙子 (chéngzi - jeruk manis), 风格 (fēnggé - gaya khas).",
+                    newWords = listOf(
+                        Word("w115_1", "叉子", "chāzi", "Garpu", "Kata Benda", "吃西餐时我们习惯用刀和叉子。", "Chī xīcān shí wǒmen xíguàn yòng dāo hé chāzi.", "Saat makan hidangan Barat kita terbiasa memakai pisau dan garpu.", hskLevel = 5),
+                        Word("w115_2", "长度", "chángdù", "Ukuran panjang", "Kata Benda", "请先量一下这张桌子的长度。", "Qǐng xiān liáng yíxià zhè zhāng zhuōzi de chángdù.", "Tolong ukur dulu panjang meja ini.", hskLevel = 5),
+                        Word("w115_3", "橙子", "chéngzi", "Jeruk manis", "Kata Benda", "这个季节的橙子又甜又多汁。", "Zhège jìjié de chéngzi yòu tián yòu duōzhī.", "Jeruk manis musim ini sangat manis dan berair.", hskLevel = 5),
+                        Word("w115_4", "风格", "fēnggé", "Gaya khas", "Kata Benda", "这家咖啡馆的装修风格非常独特。", "Zhè jiā kāfēiguǎn de zhuāngxiū fēnggé fēicháng dútè.", "Gaya dekorasi kafe ini sangat unik.", hskLevel = 5)
+                    ),
+                    exercises = bab115Stage1Part1Exercises,
+                    exercisesPart1 = bab115Stage1Part1Exercises,
+                    exercisesPart2 = bab115Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u115_l2",
+                    title = "Keseharian, Dimensi & Sosok Sosial",
+                    subtitle = "Kosakata 橘子, 宽度, 铃, dan 男子",
+                    grammarNote = "Observasi keseharian: 橘子 (júzi - jeruk mandarin), 宽度 (kuāndù - ukuran lebar), 铃 (líng - bel/lonceng), 男子 (nánzǐ - pria/laki-laki).",
+                    newWords = listOf(
+                        Word("w115_5", "橘子", "júzi", "Jeruk mandarin", "Kata Benda", "秋天到了，市场上摆满了橘子。", "Qiūtiān dào le, shìchǎng shang bǎimǎn le júzi.", "Musim gugur tiba, pasar dipenuhi jeruk mandarin.", hskLevel = 5),
+                        Word("w115_6", "宽度", "kuāndù", "Ukuran lebar", "Kata Benda", "这条新公路的宽度超过二十米。", "Zhè tiáo xīn gōnglù de kuāndù chāoguò èrshí mǐ.", "Lebar jalan raya baru ini melebihi dua puluh meter.", hskLevel = 5),
+                        Word("w115_7", "铃", "líng", "Bel / lonceng", "Kata Benda", "下课铃刚响，教室里就热闹起来。", "Xiàkè líng gāng xiǎng, jiàoshì lǐ jiù rènao qǐlái.", "Begitu bel pulang berbunyi, ruang kelas langsung menjadi ramai.", hskLevel = 5),
+                        Word("w115_8", "男子", "nánzǐ", "Pria / laki-laki", "Kata Benda", "那位热心的男子主动帮老人提行李。", "Nàwèi rèxīn de nánzǐ zhǔdòng bāng lǎorén tí xíngli.", "Pria berhati hangat itu berinisiatif membantu lansia mengangkat koper.", hskLevel = 5)
+                    ),
+                    exercises = bab115Stage2Part1Exercises,
+                    exercisesPart1 = bab115Stage2Part1Exercises,
+                    exercisesPart2 = bab115Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u115_l3",
+                    title = "Corak Tradisi, Pengajuan & Perwakilan",
+                    subtitle = "Kosakata 扇子, 式, 提交, dan 替",
+                    grammarNote = "Etika & administrasi: 扇子 (shànzi - kipas tangan), 式 (shì - akhiran gaya/tipe seperti 中式), 提交 (tíjiāo - menyerahkan), 替 (tì - menggantikan/mewakili).",
+                    newWords = listOf(
+                        Word("w115_9", "扇子", "shànzi", "Kipas tangan", "Kata Benda", "夏天乘凉时爷爷喜欢拿着一把扇子。", "Xiàtiān chéngliáng shí yéye xǐhuan názhe yì bǎ shànzi.", "Saat mencari sejuk di musim panas, kakek suka memegang kipas tangan.", hskLevel = 5),
+                        Word("w115_10", "式", "shì", "Gaya / tipe", "Akhiran", "这座酒店融合了中式与现代建筑特色。", "Zhè zuò jiǔdiàn rónghé le Zhōngshì yǔ xiàndài jiànzhù tèsè.", "Hotel ini memadukan ciri arsitektur bergaya Tionghoa dan modern.", hskLevel = 5),
+                        Word("w115_11", "提交", "tíjiāo", "Menyerahkan / mengajukan", "Kata Kerja", "请在周五下午之前提交项目报告。", "Qǐng zài zhōuwǔ xiàwǔ zhīqián tíjiāo xiàngmù bàogào.", "Harap menyerahkan laporan proyek sebelum Jumat sore.", hskLevel = 5),
+                        Word("w115_12", "替", "tì", "Menggantikan / mewakili", "Kata Depan", "你今天生病了，我替你去开会吧。", "Nǐ jīntiān shēngbìng le, wǒ tì nǐ qù kāihuì ba.", "Kamu sakit hari ini, biar saya menggantikanmu pergi rapat.", hskLevel = 5)
+                    ),
+                    exercises = bab115Stage3Part1Exercises,
+                    exercisesPart1 = bab115Stage3Part1Exercises,
+                    exercisesPart2 = bab115Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u115_l4",
+                    title = "Pola Pikir, Citra Diri & Fauna Dekat",
+                    subtitle = "Kosakata 兔子, 心态, 形象, dan 鸭子",
+                    grammarNote = "Sikap & reputasi: 兔子 (tùzi - kelinci), 心态 (xīntài - pola pikir), 形象 (xíngxiàng - citra/sosok), 鸭子 (yāzi - bebek).",
+                    newWords = listOf(
+                        Word("w115_13", "兔子", "tùzi", "Kelinci", "Kata Benda", "那只白色的小兔子正在草地上吃萝卜。", "Nà zhī báisè de xiǎo tùzi zhèngzài cǎodì shang chī luóbo.", "Kelinci kecil berwarna putih itu sedang makan wortel di padang rumput.", hskLevel = 5),
+                        Word("w115_14", "心态", "xīntài", "Pola pikir / sikap mental", "Kata Benda", "面对挑战时保持乐观心态非常重要。", "Miànduì tiǎozhàn shí bǎochí lèguān xīntài fēicháng zhòngyào.", "Saat menghadapi tantangan, menjaga pola pikir optimis sangat penting.", hskLevel = 5),
+                        Word("w115_15", "形象", "xíngxiàng", "Citra / sosok", "Kata Benda", "良好的职业形象能赢得客户的信赖。", "Liánghǎo de zhíyè xíngxiàng néng yíngdé kèhù de xìnlài.", "Citra profesional yang baik dapat memenangkan kepercayaan klien.", hskLevel = 5),
+                        Word("w115_16", "鸭子", "yāzi", "Bebek", "Kata Benda", "几只鸭子正在清澈的湖面上自由游泳。", "Jǐ zhī yāzi zhèngzài qīngchè de húmiàn shang zìyóu yóuyǒng.", "Beberapa ekor bebek sedang berenang bebas di permukaan danau yang jernih.", hskLevel = 5)
+                    ),
+                    exercises = bab115Stage4Part1Exercises,
+                    exercisesPart1 = bab115Stage4Part1Exercises,
+                    exercisesPart2 = bab115Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u115_l5",
+                    title = "Model Tren, Batas, Bambu & Pencegahan",
+                    subtitle = "Kosakata 样式, 止, 竹子, dan 阻止",
+                    grammarNote = "Estetika & pengendalian: 样式 (yàngshì - model/corak), 止 (zhǐ - berhenti/batas seperti 为止), 竹子 (zhúzi - bambu), 阻止 (zǔzhǐ - mencegah/menghentikan).",
+                    newWords = listOf(
+                        Word("w115_17", "样式", "yàngshì", "Model / corak", "Kata Benda", "这批新款服装的样式非常新颖时尚。", "Zhè pī xīnkuǎn fúzhuāng de yàngshì fēicháng xīnyǐng shíshàng.", "Model koleksi pakaian terbaru ini sangat segar dan modis.", hskLevel = 5),
+                        Word("w115_18", "止", "zhǐ", "Berhenti / batas", "Kata Kerja", "目前为止所有筹备工作都进展顺利。", "Mùqián wéizhǐ suǒyǒu chóubèi gōngzuò dōu jìnzhǎn shùnlì.", "Hingga saat ini seluruh pekerjaan persiapan berjalan lancar.", hskLevel = 5),
+                        Word("w115_19", "竹子", "zhúzi", "Bambu", "Kata Benda", "山坡上种满了翠绿挺拔的竹子。", "Shānpō shang zhòngmǎn le cuìlǜ tǐngbá de zhúzi.", "Di lereng bukit ditanami penuh bambu yang hijau zamrud dan tegak.", hskLevel = 5),
+                        Word("w115_20", "阻止", "zǔzhǐ", "Mencegah / menghentikan", "Kata Kerja", "保安及时阻止了这起危险事故的发生。", "Bǎoān jíshí zǔzhǐ le zhè qǐ wēixiǎn shìgù de fāshēng.", "Petugas keamanan tepat waktu mencegah terjadinya kecelakaan berbahaya ini.", hskLevel = 5)
+                    ),
+                    exercises = bab115Stage5Part1Exercises,
+                    exercisesPart1 = bab115Stage5Part1Exercises,
+                    exercisesPart2 = bab115Stage5Part2Exercises
+                )
+            )
         )
     )
 }
