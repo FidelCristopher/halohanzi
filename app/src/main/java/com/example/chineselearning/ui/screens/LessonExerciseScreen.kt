@@ -82,7 +82,9 @@ fun LessonExerciseScreen(
     val startTimeMs = remember { SystemClock.elapsedRealtime() }
     var durationSecondsOnComplete by remember { mutableStateOf(0) }
 
-    val mainExercises = remember(lesson, partNumber) { lesson.getExercisesForPart(partNumber) }
+    val mainExercises = remember(lesson, partNumber) {
+        lesson.getExercisesForPart(partNumber).orderedPedagogically()
+    }
     val wrongExercises = remember { mutableStateListOf<Exercise>() }
     var isReviewMode by remember { mutableStateOf(false) }
     var currentExerciseIdx by remember { mutableStateOf(0) }

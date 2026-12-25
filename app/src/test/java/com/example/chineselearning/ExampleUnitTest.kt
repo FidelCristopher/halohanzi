@@ -284,4 +284,31 @@ class ComprehensiveExerciseAuditTest {
             violations.isEmpty()
         )
     }
+
+    @Test
+    fun auditPedagogicalOrderingAcrossAllChapters() {
+        val violations = mutableListOf<String>()
+
+        for (unit in LearningRepository.units) {
+            for (lesson in unit.lessons) {
+                for (part in listOf(1, 2, 3)) {
+                    val ordered = lesson.getExercisesForPart(part).orderedPedagogically()
+                    for (i in 0 until ordered.lastIndex) {
+                        val tCurr = exercisePedagogicalTier(ordered[i])
+                        val tNext = exercisePedagogicalTier(ordered[i + 1])
+                        if (tCurr > tNext) {
+                            violations.add(
+                                "[${unit.id}/${lesson.id}/p$part] ${ordered[i].id}(tier=$tCurr) before ${ordered[i + 1].id}(tier=$tNext)"
+                            )
+                        }
+                    }
+                }
+            }
+        }
+
+        assertTrue(
+            "Found ${violations.size} pedagogical ordering violations (Rule 20):\n" + violations.take(10).joinToString("\n"),
+            violations.isEmpty()
+        )
+    }
 }

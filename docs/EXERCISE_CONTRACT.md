@@ -236,6 +236,20 @@ Imports: `import com.example.chineselearning.data.model.*` and `import com.examp
 - **Rule 2 (Comprehensive All-Stage Chapter Review)**: Pilih satu node akhir bab yang jelas (pertahankan **Checkpoint / Review Bab** dan hilangkan duplikat `REST_AREA` yang isinya sama), dan jadikan node **Checkpoint** tersebut sebagai **Review Komprehensif seluruh Stage pada bab itu** (mengambil campuran soal secara merata dari seluruh Stage 1–5 dalam bab tersebut, bukan mengulang Stage 1 saja).
 - **Rule 3 (Unit Test Verification)**: Wajib ada unit test di `ExampleUnitTest.kt` yang memastikan generator Review Bab mengambil soal lintas seluruh stage di bab tersebut.
 
+---
+
+## 20. MANDAT URUTAN SCAFFOLDING PEDAGOGIS BERTAHAP (PROGRESSIVE DIFFICULTY ORDER)
+**CRITICAL**: Dalam setiap Part pada seluruh Stage (HSK 1–6), urutan penyajian soal **WAJIB** mengikuti kurva pembelajaran bertahap (*Input → Pengenalan → Terbimbing → Produksi Aktif*), bukan langsung melompat dari pengenalan 1 kata ke terjemahan kalimat baku penuh:
+- **Tier 1 (`PICTURE_CHOICE`)**: Pengenalan seluruh kosakata target baru terlebih dahulu.
+- **Tier 2 (`MATCH_PAIRS`)**: Penguncian arti kosakata baru & kata pendukung dalam pasangan.
+- **Tier 3 (`PINYIN_KEYBOARD`)**: Penguncian ejaan & bunyi Pinyin kosakata target.
+- **Tier 4 (`SENTENCE_CHOICE`)**: Pemahaman kalimat reseptif (siswa melihat contoh kalimat Mandarin utuh yang benar).
+- **Tier 5 (`FILL_BLANK`)**: Produksi terbimbing (mengisi 1 kata kosong di dalam kalimat Mandarin yang sudah jadi).
+- **Tier 6 (`SENTENCE_BUILDER` Listening — *"Apa yang Anda dengar?"*)**: Produksi terbimbing berbasis audio Mandarin.
+- **Tier 7 (`SENTENCE_BUILDER` Translation)**: Produksi aktif penuh (menyusun kalimat Mandarin dari Bahasa Indonesia) di bagian paling akhir Part.
+- **Penegakan Otomatis & Unit Test**: `Lesson.getExercisesForPart(part)` secara otomatis menormalkan urutan melalui `orderedPedagogically()` (stabil per tier) dan diaudit lintas seluruh bab oleh `auditPedagogicalOrderingAcrossAllChapters()` di `ExampleUnitTest.kt`.
+
+
 
 
 
