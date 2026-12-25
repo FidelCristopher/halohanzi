@@ -223,7 +223,7 @@ val ARCHIPELAGO_X_FRACTIONS = listOf(
 )
 
 val ARCHIPELAGO_NODE_ROW_HEIGHT: Dp = 116.dp
-val ARCHIPELAGO_CHAPTER_TOP_MARGIN: Dp = 46.dp
+val ARCHIPELAGO_CHAPTER_TOP_MARGIN: Dp = 64.dp
 val ARCHIPELAGO_CHAPTER_BOTTOM_MARGIN: Dp = 28.dp
 
 /**
@@ -3356,96 +3356,107 @@ fun IslandChapterSignboard(
         style == SignboardBiomeStyle.COSMIC_CELESTIAL
 
     val frameColor = when (style) {
-        SignboardBiomeStyle.MEADOW_WOOD -> theme.cliffFront
-        SignboardBiomeStyle.BAMBOO_JADE -> theme.treeDark
-        SignboardBiomeStyle.COASTAL_DRIFTWOOD -> theme.cliffLight
-        SignboardBiomeStyle.ORCHARD_GARDEN -> theme.propPrimary
+        SignboardBiomeStyle.MEADOW_WOOD -> Color(0xFF9C6231)
+        SignboardBiomeStyle.BAMBOO_JADE -> Color(0xFF2E8547)
+        SignboardBiomeStyle.COASTAL_DRIFTWOOD -> Color(0xFFB08354)
+        SignboardBiomeStyle.ORCHARD_GARDEN -> Color(0xFFD14B32)
         SignboardBiomeStyle.SAKURA_BLOSSOM -> Color(0xFF8C3B56)
-        SignboardBiomeStyle.SNOW_ALPINE -> Color(0xFF5D7A96)
-        SignboardBiomeStyle.DESERT_SANDSTONE -> theme.cliffFront
-        SignboardBiomeStyle.PREHISTORIC_MEGALITH -> theme.cliffFront
-        SignboardBiomeStyle.IMPERIAL_PAGODA -> theme.bannerMid
-        SignboardBiomeStyle.STEAMPUNK_BRASS -> theme.cliffFront
+        SignboardBiomeStyle.SNOW_ALPINE -> Color(0xFF4C6E8F)
+        SignboardBiomeStyle.DESERT_SANDSTONE -> Color(0xFFB57226)
+        SignboardBiomeStyle.PREHISTORIC_MEGALITH -> Color(0xFF7A5E46)
+        SignboardBiomeStyle.IMPERIAL_PAGODA -> Color(0xFFB52B27)
+        SignboardBiomeStyle.STEAMPUNK_BRASS -> Color(0xFFB86E32)
         SignboardBiomeStyle.CYBER_HOLO -> theme.bannerAccent
         SignboardBiomeStyle.UNDERWATER_BIODOME -> Color(0xFF28B8C7)
-        SignboardBiomeStyle.COSMIC_CELESTIAL -> theme.bannerAccent
+        SignboardBiomeStyle.COSMIC_CELESTIAL -> Color(0xFFE8B948)
     }
     val rimColor = when (style) {
+        SignboardBiomeStyle.MEADOW_WOOD -> Color(0xFF6B3E19)
+        SignboardBiomeStyle.BAMBOO_JADE -> Color(0xFF1A572B)
+        SignboardBiomeStyle.COASTAL_DRIFTWOOD -> Color(0xFF7A5632)
+        SignboardBiomeStyle.ORCHARD_GARDEN -> Color(0xFF8F2817)
+        SignboardBiomeStyle.SAKURA_BLOSSOM -> Color(0xFF591F33)
+        SignboardBiomeStyle.SNOW_ALPINE -> Color(0xFF2E4761)
+        SignboardBiomeStyle.DESERT_SANDSTONE -> Color(0xFF7A4810)
+        SignboardBiomeStyle.PREHISTORIC_MEGALITH -> Color(0xFF4F3B2B)
+        SignboardBiomeStyle.IMPERIAL_PAGODA -> Color(0xFF7A1714)
+        SignboardBiomeStyle.STEAMPUNK_BRASS -> Color(0xFF754016)
         SignboardBiomeStyle.CYBER_HOLO -> theme.bannerMid
         SignboardBiomeStyle.UNDERWATER_BIODOME -> Color(0xFF0E5C6E)
-        SignboardBiomeStyle.SAKURA_BLOSSOM -> Color(0xFF591F33)
-        SignboardBiomeStyle.SNOW_ALPINE -> Color(0xFF394F66)
-        SignboardBiomeStyle.IMPERIAL_PAGODA -> theme.bannerStart
-        else -> theme.cliffShadow
+        SignboardBiomeStyle.COSMIC_CELESTIAL -> Color(0xFF9E6E14)
     }
     val boardFaceColor = when (style) {
-        SignboardBiomeStyle.MEADOW_WOOD -> Color(0xFFFFF9EE)
-        SignboardBiomeStyle.BAMBOO_JADE -> Color(0xFFF3FBF2)
-        SignboardBiomeStyle.COASTAL_DRIFTWOOD -> Color(0xFFF3FCFF)
-        SignboardBiomeStyle.ORCHARD_GARDEN -> Color(0xFFFFF6EE)
-        SignboardBiomeStyle.SAKURA_BLOSSOM -> Color(0xFFFFF4F7)
-        SignboardBiomeStyle.SNOW_ALPINE -> Color(0xFFF4FAFF)
-        SignboardBiomeStyle.DESERT_SANDSTONE -> Color(0xFFFFF7E2)
-        SignboardBiomeStyle.PREHISTORIC_MEGALITH -> Color(0xFFF6EFE4)
-        SignboardBiomeStyle.IMPERIAL_PAGODA -> Color(0xFFFFFAEE)
-        SignboardBiomeStyle.STEAMPUNK_BRASS -> theme.bannerStart
-        SignboardBiomeStyle.CYBER_HOLO -> theme.bannerStart
-        SignboardBiomeStyle.UNDERWATER_BIODOME -> Color(0xFF0E3D52)
-        SignboardBiomeStyle.COSMIC_CELESTIAL -> theme.bannerStart
+        SignboardBiomeStyle.MEADOW_WOOD -> Color(0xFFF6DFB0)         // Warm honey oak wood
+        SignboardBiomeStyle.BAMBOO_JADE -> Color(0xFFD8F5E3)         // Fresh celadon mint
+        SignboardBiomeStyle.COASTAL_DRIFTWOOD -> Color(0xFFD2F4FA)   // Bright turquoise aqua
+        SignboardBiomeStyle.ORCHARD_GARDEN -> Color(0xFFFFE2D4)      // Warm terracotta peach
+        SignboardBiomeStyle.SAKURA_BLOSSOM -> Color(0xFFFFE0EC)      // Soft sakura pink
+        SignboardBiomeStyle.SNOW_ALPINE -> Color(0xFFD9EEFF)         // Crisp icy blue
+        SignboardBiomeStyle.DESERT_SANDSTONE -> Color(0xFFF7D98C)    // Golden sandstone tablet
+        SignboardBiomeStyle.PREHISTORIC_MEGALITH -> Color(0xFFEBD8C0) // Carved stone ochre
+        SignboardBiomeStyle.IMPERIAL_PAGODA -> Color(0xFFFFF0C2)     // Warm imperial gold-ivory
+        SignboardBiomeStyle.STEAMPUNK_BRASS -> Color(0xFF154740)     // Deep steampunk teal
+        SignboardBiomeStyle.CYBER_HOLO -> Color(0xFF112645)          // Deep cyber-navy holo
+        SignboardBiomeStyle.UNDERWATER_BIODOME -> Color(0xFF0E3D52)  // Deep marine aqua glass
+        SignboardBiomeStyle.COSMIC_CELESTIAL -> Color(0xFF26174A)    // Deep cosmic midnight indigo
     }
     val postMainColor = when (style) {
-        SignboardBiomeStyle.BAMBOO_JADE -> theme.treeLight
+        SignboardBiomeStyle.MEADOW_WOOD -> Color(0xFF7D4B22)
+        SignboardBiomeStyle.BAMBOO_JADE -> Color(0xFF3E9E58)
+        SignboardBiomeStyle.COASTAL_DRIFTWOOD -> Color(0xFF966D42)
+        SignboardBiomeStyle.ORCHARD_GARDEN -> Color(0xFF9E3B26)
         SignboardBiomeStyle.SAKURA_BLOSSOM -> Color(0xFF6E2B42)
         SignboardBiomeStyle.SNOW_ALPINE -> Color(0xFF4F6B85)
+        SignboardBiomeStyle.DESERT_SANDSTONE -> Color(0xFF9C601D)
+        SignboardBiomeStyle.PREHISTORIC_MEGALITH -> Color(0xFF69503C)
+        SignboardBiomeStyle.IMPERIAL_PAGODA -> Color(0xFF9E211E)
+        SignboardBiomeStyle.STEAMPUNK_BRASS -> Color(0xFF9E5A27)
         SignboardBiomeStyle.CYBER_HOLO -> theme.bannerMid
         SignboardBiomeStyle.UNDERWATER_BIODOME -> Color(0xFF196E82)
-        SignboardBiomeStyle.COSMIC_CELESTIAL -> theme.bannerMid
-        SignboardBiomeStyle.IMPERIAL_PAGODA -> theme.bannerStart
-        else -> theme.cliffShadow
+        SignboardBiomeStyle.COSMIC_CELESTIAL -> Color(0xFF4C3385)
     }
     val titleColor = if (isDarkFace) Color.White else DeepNavy
-    val subtitleColor = if (isDarkFace) Color(0xFFD5EAF0) else Color(0xFF5A6B7B)
-    val badgeBg = if (isDarkFace) theme.bannerAccent.copy(alpha = 0.22f) else theme.bannerMid.copy(alpha = 0.13f)
-    val badgeText = if (isDarkFace) theme.bannerAccent else theme.bannerStart
+    val badgeBg = if (isDarkFace) theme.bannerAccent.copy(alpha = 0.24f) else frameColor.copy(alpha = 0.16f)
+    val badgeText = if (isDarkFace) theme.bannerAccent else rimColor
     val hasTallRoof = style == SignboardBiomeStyle.IMPERIAL_PAGODA || style == SignboardBiomeStyle.SNOW_ALPINE || style == SignboardBiomeStyle.DESERT_SANDSTONE
 
     Box(
         modifier = modifier
-            .fillMaxWidth()
-            .padding(horizontal = 16.dp, vertical = 4.dp)
-            .bouncyClick(scaleDown = 0.97f, onClick = onClick)
+            .fillMaxWidth(0.76f)
+            .padding(top = 2.dp)
+            .bouncyClick(scaleDown = 0.96f, onClick = onClick)
     ) {
-        // Architectural Signboard Background: Twin Planted Posts + Biome Roof/Ornaments + 3D Plaque
+        // Architectural Signboard Background: Tall Visible Twin Posts + Biome Roof/Ornaments + 3D Plaque
         Canvas(modifier = Modifier.matchParentSize()) {
             val w = size.width
             val h = size.height
-            val postHeight = 14.dp.toPx()
-            val topRoofSpace = if (hasTallRoof) 10.dp.toPx() else 4.dp.toPx()
+            val postHeight = 32.dp.toPx()
+            val topRoofSpace = if (hasTallRoof) 12.dp.toPx() else 5.dp.toPx()
             val boardTop = topRoofSpace
             val boardBottom = h - postHeight
-            val boardH = (boardBottom - boardTop).coerceAtLeast(40.dp.toPx())
-            val corner = 18.dp.toPx()
+            val boardH = (boardBottom - boardTop).coerceAtLeast(42.dp.toPx())
+            val corner = 15.dp.toPx()
 
-            // 1. Twin Support Posts firmly planted into island turf/sand/snow mounds matching theme
-            val postW = 10.dp.toPx()
-            val leftPostX = w * 0.17f
-            val rightPostX = w * 0.83f - postW
+            // 1. Tall Visible Twin Support Posts (26-30dp clear shaft) firmly planted into island ground!
+            val postW = 11.dp.toPx()
+            val leftPostX = w * 0.18f
+            val rightPostX = w * 0.82f - postW
             val postHighlight = when (style) {
                 SignboardBiomeStyle.CYBER_HOLO, SignboardBiomeStyle.UNDERWATER_BIODOME -> theme.bannerAccent
                 SignboardBiomeStyle.COSMIC_CELESTIAL -> Color(0xFFFFD875)
-                else -> Color.White.copy(alpha = 0.26f)
+                else -> Color.White.copy(alpha = 0.28f)
             }
             listOf(leftPostX, rightPostX).forEach { px ->
                 val footCenterX = px + postW / 2f
                 val footY = h - 4.dp.toPx()
 
-                // Soft grounded contact shadow resting on the island terrain
+                // Soft grounded contact shadow resting directly on the island surface
                 drawOval(
-                    color = Color(0x380E2918),
+                    color = Color(0x3C0E2918),
                     topLeft = Offset(footCenterX - 18.dp.toPx(), footY - 2.dp.toPx()),
                     size = Size(36.dp.toPx(), 7.dp.toPx())
                 )
-                // Support post driven into the island ground
+                // Support post shaft clearly visible between signboard bottom and ground mound
                 drawRoundRect(
                     color = postMainColor,
                     topLeft = Offset(px, boardBottom - 4.dp.toPx()),
@@ -3454,22 +3465,24 @@ fun IslandChapterSignboard(
                 )
                 drawLine(
                     color = postHighlight,
-                    start = Offset(px + 2.5.dp.toPx(), boardBottom - 2.dp.toPx()),
-                    end = Offset(px + 2.5.dp.toPx(), h - 5.dp.toPx()),
-                    strokeWidth = 1.6.dp.toPx(),
+                    start = Offset(px + 2.6.dp.toPx(), boardBottom - 1.dp.toPx()),
+                    end = Offset(px + 2.6.dp.toPx(), h - 6.dp.toPx()),
+                    strokeWidth = 1.8.dp.toPx(),
                     cap = StrokeCap.Round
                 )
                 // Bamboo segment node rings on bamboo posts
                 if (style == SignboardBiomeStyle.BAMBOO_JADE) {
-                    drawLine(
-                        color = theme.treeDark,
-                        start = Offset(px - 1.dp.toPx(), boardBottom + 3.dp.toPx()),
-                        end = Offset(px + postW + 1.dp.toPx(), boardBottom + 3.dp.toPx()),
-                        strokeWidth = 1.8.dp.toPx(),
-                        cap = StrokeCap.Round
-                    )
+                    for (ry in listOf(boardBottom + 8.dp.toPx(), boardBottom + 18.dp.toPx())) {
+                        drawLine(
+                            color = Color(0xFF1A572B),
+                            start = Offset(px - 1.5.dp.toPx(), ry),
+                            end = Offset(px + postW + 1.5.dp.toPx(), ry),
+                            strokeWidth = 2.dp.toPx(),
+                            cap = StrokeCap.Round
+                        )
+                    }
                 }
-                // Sculpted 2.5D island terrain mound & pebbles/snow/coral hugging post base
+                // Sculpted 2.5D island terrain mound & pebbles/snow hugging post base
                 drawOval(
                     color = theme.landDark,
                     topLeft = Offset(footCenterX - 15.dp.toPx(), footY - 5.dp.toPx()),
@@ -3560,15 +3573,19 @@ fun IslandChapterSignboard(
             // 6. Per-Biome Corner & Roof Craft Ornaments
             when (style) {
                 SignboardBiomeStyle.MEADOW_WOOD -> {
+                    // Subtle warm oak wood-grain plank lines across honey board face
+                    val grain = Color(0xFFD9B277).copy(alpha = 0.55f)
+                    drawLine(grain, Offset(12.dp.toPx(), boardTop + boardH * 0.36f), Offset(w - 12.dp.toPx(), boardTop + boardH * 0.36f), strokeWidth = 1.2.dp.toPx())
+                    drawLine(grain, Offset(12.dp.toPx(), boardTop + boardH * 0.70f), Offset(w - 12.dp.toPx(), boardTop + boardH * 0.70f), strokeWidth = 1.2.dp.toPx())
                     val nailColor = Color(0xFFE0A44B)
                     listOf(
-                        Offset(10.dp.toPx(), boardTop + 10.dp.toPx()),
-                        Offset(w - 10.dp.toPx(), boardTop + 10.dp.toPx()),
-                        Offset(10.dp.toPx(), boardBottom - 10.dp.toPx()),
-                        Offset(w - 10.dp.toPx(), boardBottom - 10.dp.toPx())
-                    ).forEach { drawCircle(color = nailColor, radius = 2.4.dp.toPx(), center = it) }
-                    drawOval(color = theme.treeDark, topLeft = Offset(16.dp.toPx(), boardTop - 4.dp.toPx()), size = Size(12.dp.toPx(), 6.dp.toPx()))
-                    drawOval(color = theme.treeLight, topLeft = Offset(25.dp.toPx(), boardTop - 3.dp.toPx()), size = Size(10.dp.toPx(), 5.dp.toPx()))
+                        Offset(9.dp.toPx(), boardTop + 9.dp.toPx()),
+                        Offset(w - 9.dp.toPx(), boardTop + 9.dp.toPx()),
+                        Offset(9.dp.toPx(), boardBottom - 9.dp.toPx()),
+                        Offset(w - 9.dp.toPx(), boardBottom - 9.dp.toPx())
+                    ).forEach { drawCircle(color = nailColor, radius = 2.3.dp.toPx(), center = it) }
+                    drawOval(color = theme.treeDark, topLeft = Offset(14.dp.toPx(), boardTop - 4.dp.toPx()), size = Size(12.dp.toPx(), 6.dp.toPx()))
+                    drawOval(color = theme.treeLight, topLeft = Offset(23.dp.toPx(), boardTop - 3.dp.toPx()), size = Size(10.dp.toPx(), 5.dp.toPx()))
                 }
 
                 SignboardBiomeStyle.BAMBOO_JADE -> {
@@ -3720,64 +3737,53 @@ fun IslandChapterSignboard(
             }
         }
 
-        // Foreground Signboard Content (Crisp Typography & Guidebook Action Badge)
+        // Foreground Signboard Content: Clean 2-line layout (ONLY Bab Number + Short Theme!)
         Row(
             modifier = Modifier
                 .fillMaxWidth()
                 .padding(
-                    start = 18.dp,
-                    end = 14.dp,
-                    top = if (hasTallRoof) 20.dp else 14.dp,
-                    bottom = 24.dp
+                    start = 15.dp,
+                    end = 12.dp,
+                    top = if (hasTallRoof) 20.dp else 13.dp,
+                    bottom = 42.dp // Leaves full 28dp clear space below board so twin posts shine clearly!
                 ),
             verticalAlignment = Alignment.CenterVertically
         ) {
             Column(modifier = Modifier.weight(1f)) {
                 Surface(
-                    shape = RoundedCornerShape(10.dp),
+                    shape = RoundedCornerShape(8.dp),
                     color = badgeBg
                 ) {
                     Text(
-                        text = "BAB $unitNumber · ${theme.era.eraLabel}",
+                        text = "BAB $unitNumber",
                         fontFamily = NunitoFontFamily,
                         fontSize = 10.sp,
                         fontWeight = FontWeight.ExtraBold,
-                        letterSpacing = 0.6.sp,
+                        letterSpacing = 0.8.sp,
                         color = badgeText,
                         maxLines = 1,
-                        overflow = TextOverflow.Ellipsis,
-                        modifier = Modifier.padding(horizontal = 9.dp, vertical = 3.dp)
+                        modifier = Modifier.padding(horizontal = 8.dp, vertical = 2.dp)
                     )
                 }
-                Spacer(modifier = Modifier.height(5.dp))
+                Spacer(modifier = Modifier.height(4.dp))
                 Text(
-                    text = theme.islandName,
+                    text = bannerTitle,
                     fontFamily = NunitoFontFamily,
-                    fontSize = 16.5.sp,
+                    fontSize = 15.sp,
                     fontWeight = FontWeight.ExtraBold,
                     color = titleColor,
-                    maxLines = 2,
-                    overflow = TextOverflow.Ellipsis
-                )
-                Spacer(modifier = Modifier.height(2.dp))
-                Text(
-                    text = "$bannerTitle · $subtitle",
-                    fontFamily = NunitoFontFamily,
-                    fontSize = 11.8.sp,
-                    fontWeight = FontWeight.SemiBold,
-                    color = subtitleColor,
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis
                 )
             }
 
-            Spacer(modifier = Modifier.width(10.dp))
+            Spacer(modifier = Modifier.width(8.dp))
 
-            // Tactile Guidebook Badge harmonized with this island's biome palette
+            // Compact Guidebook Badge harmonized with this island's biome palette
             Box(
                 modifier = Modifier
-                    .size(44.dp)
-                    .clip(RoundedCornerShape(14.dp))
+                    .size(34.dp)
+                    .clip(RoundedCornerShape(10.dp))
                     .background(badgeBg),
                 contentAlignment = Alignment.Center
             ) {
@@ -3785,7 +3791,7 @@ fun IslandChapterSignboard(
                     painter = painterResource(R.drawable.ic_book),
                     contentDescription = "Panduan Bab",
                     tint = badgeText,
-                    modifier = Modifier.size(22.dp)
+                    modifier = Modifier.size(17.dp)
                 )
             }
         }
