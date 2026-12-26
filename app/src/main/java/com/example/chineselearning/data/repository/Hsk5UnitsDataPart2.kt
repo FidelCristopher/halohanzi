@@ -2144,6 +2144,198 @@ val hsk5UnitsPart2: List<UnitCourse> by lazy {
                     exercisesPart2 = bab167Stage5Part2Exercises
                 )
             )
+        ),
+        UnitCourse(
+            id = "unit_168",
+            unitNumber = 168,
+            title = "Hukum, Peraturan, Hak & Keadilan Sosial",
+            subtitle = "Lapor polisi, pengadilan, keadilan, aturan, legalitas, wewenang, dan hak warga HSK 5",
+            bannerTitle = "Hukum & Keadilan",
+            emoji = "⚖️",
+            level = "Level 168 (HSK 5)",
+            story = stories.getOrElse(167) { stories.first() },
+            nodes = listOf(
+                PathNode("u168_n1", "Lapor Polisi, Kru & Mendesak", Color(0xFF0F766E), NodeIconType.CAP, isCompleted = false, lessonId = "u168_l1"),
+                PathNode("u168_n2", "Denda, Pengadilan & Prinsip", Color(0xFF0F766E), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u168_l2"),
+                PathNode("u168_n3", "Keadilan, Pola, Skala & Aturan", Color(0xFF0F766E), NodeIconType.CAP, isCompleted = false, lessonId = "u168_l3"),
+                PathNode("u168_n4", "Legalitas & Kantor Polisi", Color(0xFF0F766E), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u168_l4"),
+                PathNode("u168_n5", "Wewenang, Hak & Anti-Pelanggaran", Color(0xFF0F766E), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u168_l5"),
+                PathNode("u168_n6", "Kuis Cerita Bab 168", Color(0xFF0F766E), NodeIconType.BOOK, isCompleted = false, lessonId = "u168_l1"),
+                PathNode("u168_n7", "Review & Checkpoint Bab 168", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u168_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u168_l1",
+                    title = "Lapor Polisi, Petugas Kru, Dahulu & Mendesak",
+                    subtitle = "Kosakata 报警, 乘务员, 从前, dan 催",
+                    grammarNote = "Ketertiban & pelaporan: 报警 (bàojǐng - melapor ke polisi), 乘务员 (chéngwùyuán - pramugara/kru), 从前 (cóngqián - dahulu), 催 (cuī - mendesak/menagih).",
+                    newWords = listOf(
+                        Word("w168_1", "报警", "bàojǐng", "Melapor ke polisi", "Kerja", "发现钱包被偷后，他立刻拨打电话报警。", "Fāxiàn qiánbāo bèi tōu hòu, tā lìkè bōdǎ diànhuà bàojǐng.", "Setelah menyadari dompetnya dicuri, ia segera menelepon untuk melapor ke polisi."),
+                        Word("w168_2", "乘务员", "chéngwùyuán", "Pramugara / kru", "Benda", "列车上的乘务员耐心地解答了乘客的问题。", "Lièchē shàng de chéngwùyuán nàixīn de jiědá le chéngkè de wèntí.", "Petugas di dalam kereta dengan sabar menjawab pertanyaan penumpang."),
+                        Word("w168_3", "从前", "cóngqián", "Dahulu / sebelumnya", "Waktu", "从前这里是一片荒地，如今变成了公园。", "Cóngqián zhèlǐ shì yí piàn huāngdì, rújīn biànchéng le gōngyuán.", "Dahulu tempat ini adalah tanah kosong, kini telah berubah menjadi taman."),
+                        Word("w168_4", "催", "cuī", "Mendesak / menagih", "Kerja", "别催了，我正在认真核对合同条款。", "Bié cuī le, wǒ zhèngzài rènzhēn héduì hétong tiáokuǎn.", "Jangan mendesak lagi, saya sedang memeriksa pasal kontrak dengan teliti.")
+                    ),
+                    exercises = bab168Stage1Part1Exercises,
+                    exercisesPart1 = bab168Stage1Part1Exercises,
+                    exercisesPart2 = bab168Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u168_l2",
+                    title = "Denda, Pengadilan, Bagaimanapun & Seolah-olah",
+                    subtitle = "Kosakata 罚, 法院, 反正, dan 仿佛",
+                    grammarNote = "Proses hukum & ungkapan: 罚 (fá - menghukum/mendenda), 法院 (fǎyuàn - pengadilan), 反正 (fǎnzhèng - bagaimanapun juga), 仿佛 (fǎngfú - seolah-olah).",
+                    newWords = listOf(
+                        Word("w168_5", "罚", "fá", "Menghukum / mendenda", "Kerja", "因为违规停车，他被交警罚了两百元。", "Yīnwèi wéiguī tíngchē, tā bèi jiāojǐng fá le liǎngbǎi yuán.", "Karena parkir sembarangan, ia didenda dua ratus yuan oleh polisi lalu lintas."),
+                        Word("w168_6", "法院", "fǎyuàn", "Pengadilan", "Benda", "法院根据充分的证据做出了公正判决。", "Fǎyuàn gēnjù chōngfèn de zhèngjù zuòchū le gōngzhèng pànjué.", "Pengadilan menjatuhkan putusan yang adil berdasarkan bukti yang cukup."),
+                        Word("w168_7", "反正", "fǎnzhèng", "Bagaimanapun juga", "Keterangan", "反正明天是周末，我们今天可以多聊一会儿。", "Fǎnzhèng míngtiān shì zhōumò, wǒmen jīntiān kěyǐ duō liáo yíhuìr.", "Bagaimanapun juga besok adalah akhir pekan, hari ini kita bisa mengobrol lebih lama."),
+                        Word("w168_8", "仿佛", "fǎngfú", "Seolah-olah", "Keterangan", "走进这座古城，仿佛回到了几百年前。", "Zǒu jìn zhè zuò gǔchéng, fǎngfú huídào le jǐbǎi nián qián.", "Melangkah masuk ke kota kuno ini terasa seolah-olah kembali ke ratusan tahun silam.")
+                    ),
+                    exercises = bab168Stage2Part1Exercises,
+                    exercisesPart1 = bab168Stage2Part1Exercises,
+                    exercisesPart2 = bab168Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u168_l3",
+                    title = "Adil, Pola Teratur, Skala & Peraturan",
+                    subtitle = "Kosakata 公平, 规律, 规模, dan 规则",
+                    grammarNote = "Keadilan & tata tertib: 公平 (gōngpíng - adil), 规律 (guīlǜ - pola teratur/hukum alam), 规模 (guīmó - skala/ukuran), 规则 (guīzé - aturan/peraturan).",
+                    newWords = listOf(
+                        Word("w168_9", "公平", "gōngpíng", "Adil", "Sifat", "这场比赛的评分标准对每位选手都很公平。", "Zhè chǎng bǐsài de píngfēn biāozhǔn duì měi wèi xuǎnshǒu dōu hěn gōngpíng.", "Standar penilaian kompetisi ini sangat adil bagi setiap peserta."),
+                        Word("w168_10", "规律", "guīlǜ", "Pola teratur / hukum alam", "Benda / Sifat", "保持规律的作息习惯有助于提高工作效率。", "Bǎochí guīlǜ de zuòxī xíguàn yǒuzhùyú tígāo gōngzuò xiàolǜ.", "Menjaga kebiasaan jadwal istirahat yang teratur membantu meningkatkan efisiensi kerja."),
+                        Word("w168_11", "规模", "guīmó", "Skala / ukuran", "Benda", "经过五年发展，这家企业的规模扩大了一倍。", "Jīngguò wǔ nián fāzhǎn, zhè jiā qǐyè de guīmó kuòdà le yí bèi.", "Setelah lima tahun berkembang, skala perusahaan ini bertambah dua kali lipat."),
+                        Word("w168_12", "规则", "guīzé", "Aturan / peraturan", "Benda", "无论是谁，在公共场所都必须遵守规则。", "Wúlùnshì shéi, zài gōnggòng chǎngsuǒ dōu bìxū zūnshǒu guīzé.", "Siapa pun orangnya, di tempat umum wajib mematuhi peraturan.")
+                    ),
+                    exercises = bab168Stage3Part1Exercises,
+                    exercisesPart1 = bab168Stage3Part1Exercises,
+                    exercisesPart2 = bab168Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u168_l4",
+                    title = "Sah, Tidak Ada Cara, Kantor Polisi & Bertemu Kebetulan",
+                    subtitle = "Kosakata 合法, 没法儿, 派出所, dan 碰见",
+                    grammarNote = "Perlindungan hukum: 合法 (héfǎ - sah/legal), 没法儿 (méifǎr - tidak ada cara), 派出所 (pàichūsuǒ - kantor polisi setempat), 碰见 (pèngjiàn - bertemu kebetulan).",
+                    newWords = listOf(
+                        Word("w168_13", "合法", "héfǎ", "Sah / legal", "Sifat", "每个公民的合法权益都受法律保护。", "Měigè gōngmín de héfǎ quányì dōu shòu fǎlǜ bǎohù.", "Hak dan kepentingan sah setiap warga negara dilindungi oleh hukum."),
+                        Word("w168_14", "没法儿", "méifǎr", "Tidak ada cara", "Kerja", "雨下得太大了，我们实在没法儿出门。", "Yǔ xià de tài dà le, wǒmen shízài méifǎr chūmén.", "Hujan turun terlalu deras, kami sungguh tidak ada cara untuk keluar rumah."),
+                        Word("w168_15", "派出所", "pàichūsuǒ", "Kantor polisi setempat", "Benda", "丢失身份证后，必须尽快去派出所补办。", "Diūshī shēnfènzhèng hòu, bìxū jǐnkuài qù pàichūsuǒ bǔbàn.", "Setelah kehilangan kartu identitas, harus segera pergi ke kantor polisi setempat untuk mengurus penggantinya."),
+                        Word("w168_16", "碰见", "pèngjiàn", "Bertemu kebetulan", "Kerja", "真巧，我在书店门口碰见了大学同学。", "Zhēn qiǎo, wǒ zài shūdiàn ménkǒu pèngjiàn le dàxué tóngxué.", "Sungguh kebetulan, saya bertemu teman kuliah di depan pintu toko buku.")
+                    ),
+                    exercises = bab168Stage4Part1Exercises,
+                    exercisesPart1 = bab168Stage4Part1Exercises,
+                    exercisesPart2 = bab168Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u168_l5",
+                    title = "Wewenang, Hak, Melanggar Hukum & Sebagaimana",
+                    subtitle = "Kosakata 权, 权利, 违法, dan 正如",
+                    grammarNote = "Hak & kepatuhan hukum: 权 (quán - wewenang/kekuasaan), 权利 (quánlì - hak), 违法 (wéifǎ - melanggar hukum), 正如 (zhèngrú - sebagaimana/persis seperti).",
+                    newWords = listOf(
+                        Word("w168_17", "权", "quán", "Wewenang / kekuasaan", "Benda", "任何人都无权随意侵犯他人的隐私。", "Rènhé rén dōu wú quán suíyì qīnfàn tārén de yǐnsī.", "Tidak seorang pun berwenang melanggar privasi orang lain sembarangan."),
+                        Word("w168_18", "权利", "quánlì", "Hak", "Benda", "我们在享受权利的同时，也要履行义务。", "Wǒmen zài xiǎngshòu quánlì de tóngshí, yě yào lǚxíng yìwù.", "Di saat menikmati hak, kita juga harus menjalankan kewajiban."),
+                        Word("w168_19", "违法", "wéifǎ", "Melanggar hukum", "Kerja", "任何违法行为都必将受到法律的严惩。", "Rènhé wéifǎ xíngwéi dōu bìjiāng shòudào fǎlǜ de yánchéng.", "Setiap tindakan melanggar hukum pasti akan menerima hukuman tegas dari undang-undang."),
+                        Word("w168_20", "正如", "zhèngrú", "Sebagaimana / persis", "Hubung", "正如大家所料，这项新政策很快见效了。", "Zhèngrú dàjiā suǒ liào, zhè xiàng xīn zhèngcè hěn kuài jiànxiào le.", "Sebagaimana diperkirakan semua orang, kebijakan baru ini segera membuahkan hasil.")
+                    ),
+                    exercises = bab168Stage5Part1Exercises,
+                    exercisesPart1 = bab168Stage5Part1Exercises,
+                    exercisesPart2 = bab168Stage5Part2Exercises
+                )
+            )
+        ),
+        UnitCourse(
+            id = "unit_169",
+            unitNumber = 169,
+            title = "Pemerintahan, Kebijakan & Layanan Publik",
+            subtitle = "Masyarakat umum, reformasi, perbaikan layanan, PNS, berbagi, warga kota, dan pemerintah HSK 5",
+            bannerTitle = "Kebijakan & Publik",
+            emoji = "🏛️",
+            level = "Level 169 (HSK 5)",
+            story = stories.getOrElse(168) { stories.first() },
+            nodes = listOf(
+                PathNode("u169_n1", "Publik, Berkah & Reformasi", Color(0xFF0F766E), NodeIconType.CAP, isCompleted = false, lessonId = "u169_l1"),
+                PathNode("u169_n2", "Perbaikan, Koreksi & Bangun", Color(0xFF0F766E), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u169_l2"),
+                PathNode("u169_n3", "Pengumuman, PNS & Berbagi", Color(0xFF0F766E), NodeIconType.CAP, isCompleted = false, lessonId = "u169_l3"),
+                PathNode("u169_n4", "Segera, Keluarga & Rakyat", Color(0xFF0F766E), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u169_l4"),
+                PathNode("u169_n5", "Warga, Revisi & Pemerintahan", Color(0xFF0F766E), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u169_l5"),
+                PathNode("u169_n6", "Kuis Cerita Bab 169", Color(0xFF0F766E), NodeIconType.BOOK, isCompleted = false, lessonId = "u169_l1"),
+                PathNode("u169_n7", "Review & Checkpoint Bab 169", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u169_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u169_l1",
+                    title = "Masyarakat Umum, Tomat, Berkah & Reformasi",
+                    subtitle = "Kosakata 大众, 番茄, 福, dan 改革",
+                    grammarNote = "Layanan publik & pembaruan: 大众 (dàzhòng - masyarakat umum/publik), 番茄 (fānqié - tomat), 福 (fú - berkah), 改革 (gǎigé - reformasi).",
+                    newWords = listOf(
+                        Word("w169_1", "大众", "dàzhòng", "Masyarakat umum / publik", "Benda", "这项便民服务受到了社会大众的普遍欢迎。", "Zhè xiàng biànmín fúwù shòudào le shèhuì dàzhòng de pǔbiàn huānyíng.", "Layanan publik yang praktis ini mendapat sambutan luas dari masyarakat umum."),
+                        Word("w169_2", "番茄", "fānqié", "Tomat", "Benda", "市场上的新鲜番茄富含维生素，非常营养。", "Shìchǎng shàng de xīnxiān fānqié fùhán wéishēngsù, fēicháng yíngyǎng.", "Tomat segar di pasar kaya akan vitamin dan sangat bergizi."),
+                        Word("w169_3", "福", "fú", "Berkah / keberuntungan", "Benda", "春节时家家户户都会在门上贴福字。", "Chūnjié shí jiājiāhùhù dōu huì zài mén shàng tiē fú zì.", "Saat Tahun Baru Imlek, setiap rumah akan menempelkan aksara berkah di pintu."),
+                        Word("w169_4", "改革", "gǎigé", "Reformasi / pembaruan", "Kerja / Benda", "持续推进制度改革激发了社会的创新活力。", "Chíxù tuījìn zhìdù gǎigé jīfā le shèhuì de chuàngxīn huólì.", "Terus mendorong reformasi sistem telah membangkitkan semangat inovasi masyarakat.")
+                    ),
+                    exercises = bab169Stage1Part1Exercises,
+                    exercisesPart1 = bab169Stage1Part1Exercises,
+                    exercisesPart2 = bab169Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u169_l2",
+                    title = "Menyempurnakan, Memperbaiki Kondisi, Mengoreksi & Membangun",
+                    subtitle = "Kosakata 改进, 改善, 改正, dan 盖",
+                    grammarNote = "Tiga variasi perbaikan (改): 改进 (gǎijìn - menyempurnakan metode), 改善 (gǎishàn - memperbaiki kondisi), 改正 (gǎizhèng - mengoreksi kesalahan), dan 盖 (gài - tutup/cap/membangun).",
+                    newWords = listOf(
+                        Word("w169_5", "改进", "gǎijìn", "Menyempurnakan", "Kerja", "我们根据市民的建议不断改进工作方法。", "Wǒmen gēnjù shìmín de jiànyì búduàn gǎijìn gōngzuò fāngfǎ.", "Kami terus menyempurnakan metode kerja berdasarkan saran para warga."),
+                        Word("w169_6", "改善", "gǎishàn", "Memperbaiki kondisi", "Kerja", "这项工程显著改善了当地的饮水条件。", "Zhè xiàng gōngchéng xiǎnzhù gǎishàn le dāngdì de yǐnshuǐ tiáojiàn.", "Proyek ini secara signifikan memperbaiki kondisi air minum setempat."),
+                        Word("w169_7", "改正", "gǎizhèng", "Mengoreksi / membetulkan", "Kerja", "发现错误并及时改正，才能不断进步。", "Fāxiàn cuòwù bìng jíshí gǎizhèng, cáinéng búduàn jìnbù.", "Menyadari kesalahan dan segera mengoreksinya baru bisa terus berkembang."),
+                        Word("w169_8", "盖", "gài", "Tutup / membangun", "Kerja / Benda", "这份申请表需要盖部门公章才有效。", "Zhè fèn shēnqǐngbiǎo xūyào gài bùmén gōngzhāng cái yǒuxiào.", "Formulir permohonan ini harus dibubuhi cap resmi departemen baru berlaku.")
+                    ),
+                    exercises = bab169Stage2Part1Exercises,
+                    exercisesPart1 = bab169Stage2Part1Exercises,
+                    exercisesPart2 = bab169Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u169_l3",
+                    title = "Mengumumkan Resmi, PNS, Apartemen & Berbagi Bersama",
+                    subtitle = "Kosakata 公布, 公务员, 公寓, dan 共享",
+                    grammarNote = "Keterbukaan publik: 公布 (gōngbù - mengumumkan resmi), 公务员 (gōngwùyuán - pegawai negeri sipil), 公寓 (gōngyù - apartemen), 共享 (gòngxiǎng - berbagi bersama).",
+                    newWords = listOf(
+                        Word("w169_9", "公布", "gōngbù", "Mengumumkan resmi", "Kerja", "官方网站已经公布了今年的考试成绩。", "Guānfāng wǎngzhàn yǐjīng gōngbù le jīnnián de kǎoshì chéngjì.", "Situs web resmi telah mengumumkan hasil ujian tahun ini."),
+                        Word("w169_10", "公务员", "gōngwùyuán", "Pegawai negeri sipil", "Benda", "作为一名公务员，应当诚心诚意为群众服务。", "Zuòwéi yì míng gōngwùyuán, yīngdāng chéngxīnchéngyì wèi qúnzhòng fúwù.", "Sebagai seorang pegawai negeri sipil, seharusnya melayani masyarakat dengan sepenuh hati."),
+                        Word("w169_11", "公寓", "gōngyù", "Apartemen", "Benda", "这栋青年公寓配备了完善的生活设施。", "Zhè dòng qīngnián gōngyù pèibèi le wánshàn de shēnghuó shèshī.", "Gedung apartemen pemuda ini dilengkapi fasilitas hidup yang memadai."),
+                        Word("w169_12", "共享", "gòngxiǎng", "Berbagi bersama", "Kerja", "共享单车方便了市民最后一公里的出行。", "Gòngxiǎng dānchē fāngbiàn le shìmín zuìhòu yì gōnglǐ de chūxíng.", "Sepeda berbagi memudahkan perjalanan satu kilometer terakhir warga kota.")
+                    ),
+                    exercises = bab169Stage3Part1Exercises,
+                    exercisesPart1 = bab169Stage3Part1Exercises,
+                    exercisesPart2 = bab169Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u169_l4",
+                    title = "Akan Segera, Suami, Memotong & Rakyat",
+                    subtitle = "Kosakata 即将, 老公, 切, dan 人民",
+                    grammarNote = "Kehidupan warga & rakyat: 即将 (jíjiāng - akan segera), 老公 (lǎogōng - suami), 切 (qiē - memotong), 人民 (rénmín - rakyat).",
+                    newWords = listOf(
+                        Word("w169_13", "即将", "jíjiāng", "Akan segera", "Keterangan", "新的地铁延长线即将在下个月正式开通。", "Xīn de dìtiě yánchángxiàn jíjiāng zài xiàgèyuè zhèngshì kāitōng.", "Jalur perpanjangan kereta bawah tanah yang baru akan segera resmi dibuka bulan depan."),
+                        Word("w169_14", "老公", "lǎogōng", "Suami", "Benda", "周末我和老公一起去社区参加了志愿活动。", "Zhōumò wǒ hé lǎogōng yìqǐ qù shèqū cānjiā le zhìyuàn huódòng.", "Akhir pekan ini saya bersama suami pergi ke komunitas mengikuti kegiatan sukarela."),
+                        Word("w169_15", "切", "qiē", "Memotong", "Kerja", "请把这些番茄洗干净后切成小块。", "Qǐng bǎ zhèxiē fānqié xǐ gānjìng hòu qiē chéng xiǎokuài.", "Tolong cuci bersih tomat-tomat ini lalu potong menjadi potongan kecil."),
+                        Word("w169_16", "人民", "rénmín", "Rakyat", "Benda", "人民的幸福生活是一切政策的出发点。", "Rénmín de xìngfú shēnghuó shì yíqiè zhèngcè de chūfādiǎn.", "Kehidupan rakyat yang sejahtera adalah titik tolak dari segala kebijakan.")
+                    ),
+                    exercises = bab169Stage4Part1Exercises,
+                    exercisesPart1 = bab169Stage4Part1Exercises,
+                    exercisesPart2 = bab169Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u169_l5",
+                    title = "Warga Kota, Merevisi, Pemerintah & Politik",
+                    subtitle = "Kosakata 市民, 修改, 政府, dan 政治",
+                    grammarNote = "Tata kelola pemerintahan: 市民 (shìmín - warga kota), 修改 (xiūgǎi - mengubah/merevisi), 政府 (zhèngfǔ - pemerintah), 政治 (zhèngzhì - politik).",
+                    newWords = listOf(
+                        Word("w169_17", "市民", "shìmín", "Warga kota", "Benda", "每逢假日，许多市民都会来湖边休闲散步。", "Měiféng jiàrì, xǔduō shìmín dōu huì lái húbiān xiūxián sànbù.", "Setiap hari libur, banyak warga kota datang ke tepi danau untuk bersantai dan berjalan-jalan."),
+                        Word("w169_18", "修改", "xiūgǎi", "Mengubah / merevisi", "Kerja", "经过反复讨论，我们对这份方案做了修改。", "Jīngguò fǎnfù tǎolùn, wǒmen duì zhè fèn fāng'àn zuò le xiūgǎi.", "Setelah diskusi berulang kali, kami melakukan revisi terhadap rencana ini."),
+                        Word("w169_19", "政府", "zhèngfǔ", "Pemerintah", "Benda", "当地政府加大了对公共教育和医疗的投入。", "Dāngdì zhèngfǔ jiādà le duì gōnggòng jiàoyù hé yīliáo de tóurù.", "Pemerintah daerah meningkatkan anggaran untuk pendidikan dan kesehatan publik."),
+                        Word("w169_20", "政治", "zhèngzhì", "Politik", "Benda", "这座城市是该国重要的政治和文化中心。", "Zhè zuò chéngshì shì gāi guó zhòngyào de zhèngzhì hé wénhuà zhōngxīn.", "Kota ini adalah pusat politik dan budaya yang penting di negara tersebut.")
+                    ),
+                    exercises = bab169Stage5Part1Exercises,
+                    exercisesPart1 = bab169Stage5Part1Exercises,
+                    exercisesPart2 = bab169Stage5Part2Exercises
+                )
+            )
         )
     )
 }
