@@ -34,6 +34,7 @@ import androidx.compose.ui.unit.sp
 import androidx.compose.ui.window.Popup
 import androidx.compose.ui.window.PopupProperties
 import com.example.chineselearning.audio.TtsManager
+import com.example.chineselearning.data.model.Exercise
 import com.example.chineselearning.data.model.Word
 import com.example.chineselearning.data.repository.WordTranslationEntry
 import com.example.chineselearning.data.repository.WordTranslationLookup
@@ -212,19 +213,21 @@ fun TranslatableIndonesianWord(
     fontWeight: FontWeight = FontWeight.Normal,
     color: Color = DeepNavy,
     nextRawWord: String? = null,
-    hidePinyin: Boolean = false
+    hidePinyin: Boolean = false,
+    exerciseContext: Exercise? = null
 ) {
     val leadingPunct = rawWord.takeWhile { !it.isLetterOrDigit() }
     val afterLeading = rawWord.drop(leadingPunct.length)
     val trailingPunct = afterLeading.takeLastWhile { !it.isLetterOrDigit() }
     val coreWord = afterLeading.dropLast(trailingPunct.length)
 
-    val entry = remember(coreWord, preferredWords, nextRawWord) {
+    val entry = remember(coreWord, preferredWords, nextRawWord, exerciseContext?.id) {
         if (coreWord.isBlank()) null
         else WordTranslationLookup.lookupByIndonesian(
             rawWord = coreWord,
             preferredWords = preferredWords,
-            nextRawWord = nextRawWord
+            nextRawWord = nextRawWord,
+            exerciseContext = exerciseContext
         )
     }
 
@@ -283,7 +286,8 @@ fun TranslatableIndonesianSentence(
     fontWeight: FontWeight = FontWeight.Normal,
     color: Color = DeepNavy,
     horizontalAlignment: Alignment.Horizontal = Alignment.Start,
-    hidePinyin: Boolean = false
+    hidePinyin: Boolean = false,
+    exerciseContext: Exercise? = null
 ) {
     val tokens = remember(text) {
         text.trim().split("\\s+".toRegex()).filter { it.isNotBlank() }
@@ -308,7 +312,8 @@ fun TranslatableIndonesianSentence(
                 fontWeight = fontWeight,
                 color = color,
                 nextRawWord = tokens.getOrNull(idx + 1),
-                hidePinyin = hidePinyin
+                hidePinyin = hidePinyin,
+                exerciseContext = exerciseContext
             )
         }
     }

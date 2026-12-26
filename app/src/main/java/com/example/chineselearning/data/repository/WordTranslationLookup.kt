@@ -1,6 +1,7 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.data.model.Exercise
+import com.example.chineselearning.data.model.ExerciseType
 import com.example.chineselearning.data.model.Word
 import java.util.Locale
 
@@ -237,21 +238,43 @@ object WordTranslationLookup {
         WordTranslationEntry("难", "nán", "sulit / susah"),
         WordTranslationEntry("漂亮", "piàoliang", "cantik / indah"),
         WordTranslationEntry("正确", "zhèngquè", "benar / tepat"),
-        WordTranslationEntry("安全", "ānquán", "aman")
+        WordTranslationEntry("安全", "ānquán", "aman"),
+        // Context-aware synonym coverage (measure words, adverbs, conjunctions, verbs)
+        WordTranslationEntry("一对", "yí duì", "sepasang"),
+        WordTranslationEntry("对", "duì", "sepasang / pasangan / benar / terhadap"),
+        WordTranslationEntry("特别", "tèbié", "sangat / istimewa / khusus"),
+        WordTranslationEntry("十分", "shífēn", "sangat / amat"),
+        WordTranslationEntry("挺", "tǐng", "sangat / cukup"),
+        WordTranslationEntry("极其", "jíqí", "sangat / amat"),
+        WordTranslationEntry("可是", "kěshì", "tetapi / tapi / namun"),
+        WordTranslationEntry("不过", "búguò", "tetapi / namun / hanya saja"),
+        WordTranslationEntry("然而", "rán'ér", "namun / tetapi"),
+        WordTranslationEntry("由于", "yóuyú", "karena / disebabkan"),
+        WordTranslationEntry("能够", "nénggòu", "bisa / dapat / mampu"),
+        WordTranslationEntry("用", "yòng", "menggunakan / memakai"),
+        WordTranslationEntry("采用", "cǎiyòng", "menggunakan / menerapkan")
     )
 
     private data class GlobalIndices(
         val byHanzi: Map<String, WordTranslationEntry>,
-        val byIndonesianExact: Map<String, WordTranslationEntry>,
-        val byIndonesianWord: Map<String, WordTranslationEntry>
+        val byIndonesianExact: Map<String, List<WordTranslationEntry>>,
+        val byIndonesianWord: Map<String, List<WordTranslationEntry>>
     )
 
     private val indices: GlobalIndices by lazy { buildGlobalIndices() }
 
     private fun buildGlobalIndices(): GlobalIndices {
         val byHanzi = LinkedHashMap<String, WordTranslationEntry>(4096)
-        val byIdExact = LinkedHashMap<String, WordTranslationEntry>(8192)
-        val byIdWord = LinkedHashMap<String, WordTranslationEntry>(8192)
+        val byIdExact = LinkedHashMap<String, MutableList<WordTranslationEntry>>(8192)
+        val byIdWord = LinkedHashMap<String, MutableList<WordTranslationEntry>>(8192)
+
+        fun appendCandidate(map: MutableMap<String, MutableList<WordTranslationEntry>>, key: String, entry: WordTranslationEntry) {
+            val list = map.getOrPut(key) { mutableListOf() }
+            val cleanHz = cleanHanzi(entry.hanzi)
+            if (list.none { cleanHanzi(it.hanzi) == cleanHz }) {
+                list.add(entry)
+            }
+        }
 
         fun registerEntry(entry: WordTranslationEntry, preferExisting: Boolean) {
             val cleanHz = cleanHanzi(entry.hanzi)
@@ -260,21 +283,14 @@ object WordTranslationLookup {
                 byHanzi[cleanHz] = entry
             }
             for (phrase in extractIndonesianPhrases(entry.translation)) {
-                if (!preferExisting || !byIdExact.containsKey(phrase)) {
-                    byIdExact[phrase] = entry
-                }
+                appendCandidate(byIdExact, phrase, entry)
                 val words = phrase.split(" ").filter { it.isNotBlank() }
                 if (words.size == 1) {
-                    val single = words[0]
-                    if (!preferExisting || !byIdWord.containsKey(single)) {
-                        byIdWord[single] = entry
-                    }
+                    appendCandidate(byIdWord, words[0], entry)
                 } else {
                     for (w in words) {
                         if (w.length >= 3 && !isIndonesianStopword(w)) {
-                            if (!byIdWord.containsKey(w)) {
-                                byIdWord[w] = entry
-                            }
+                            appendCandidate(byIdWord, w, entry)
                         }
                     }
                 }
@@ -366,12 +382,16 @@ object WordTranslationLookup {
 
     /**
      * Looks up an Indonesian word (or 2-word phrase) and returns its [WordTranslationEntry].
-     * Prioritizes [preferredWords] (active chapter/lesson vocabulary) before global dictionary.
+     * Prioritizes candidates that actually appear in [exerciseContext] (targetHanzi / wordChips /
+     * options) so synonyms always match the active exercise (e.g., "sepasang" -> 一对/对 instead of 双,
+     * "sangat" -> 非常 instead of 很). For SENTENCE_BUILDER with wordChips, suppresses ghost hints
+     * that do not appear in the exercise's chips or target sentence.
      */
     fun lookupByIndonesian(
         rawWord: String,
         preferredWords: List<Word> = emptyList(),
-        nextRawWord: String? = null
+        nextRawWord: String? = null,
+        exerciseContext: Exercise? = null
     ): WordTranslationEntry? {
         val clean = cleanIndonesianToken(rawWord)
         if (clean.isBlank()) return null
@@ -380,53 +400,96 @@ object WordTranslationLookup {
             ?.takeIf { it.isNotBlank() }
             ?.let { "$clean $it" }
 
-        // 1. Active lesson vocabulary first (2-word phrase then 1-word exact then token match)
+        val candidates = ArrayList<WordTranslationEntry>(16)
+        val seenHanzi = HashSet<String>(16)
+        fun addCandidate(entry: WordTranslationEntry) {
+            val hz = cleanHanzi(entry.hanzi)
+            if (hz.isNotBlank() && seenHanzi.add(hz)) {
+                candidates.add(entry)
+            }
+        }
+        fun addCandidates(list: List<WordTranslationEntry>?) {
+            list?.forEach { addCandidate(it) }
+        }
+
+        // 1. Active lesson vocabulary first (2-word phrase, 1-word exact, stems)
         if (preferredWords.isNotEmpty()) {
             if (twoWordCandidate != null) {
-                matchInWordList(twoWordCandidate, preferredWords)?.let { return it }
+                collectMatchesInWordList(twoWordCandidate, preferredWords).forEach { addCandidate(it) }
             }
-            matchInWordList(clean, preferredWords)?.let { return it }
+            collectMatchesInWordList(clean, preferredWords).forEach { addCandidate(it) }
             for (stem in indonesianMorphStems(clean)) {
-                matchInWordList(stem, preferredWords)?.let { return it }
+                collectMatchesInWordList(stem, preferredWords).forEach { addCandidate(it) }
             }
         }
 
-        // 2. Global dictionary exact phrase match (single word first so long-press on 1 word shows that word)
-        indices.byIndonesianExact[clean]?.let { return it }
-        indices.byIndonesianWord[clean]?.let { return it }
+        // 2. Global dictionary exact phrase & word candidates (all synonyms preserved!)
+        addCandidates(indices.byIndonesianExact[clean])
+        addCandidates(indices.byIndonesianWord[clean])
 
         // 3. Morphological stem fallback (e.g., "bukunya" -> "buku", "temanku" -> "teman")
         for (stem in indonesianMorphStems(clean)) {
-            indices.byIndonesianExact[stem]?.let { return it }
-            indices.byIndonesianWord[stem]?.let { return it }
+            addCandidates(indices.byIndonesianExact[stem])
+            addCandidates(indices.byIndonesianWord[stem])
         }
 
         // 4. Two-word phrase fallback (e.g., "rumah sakit", "hari ini", "bahasa Mandarin")
         if (twoWordCandidate != null) {
-            indices.byIndonesianExact[twoWordCandidate]?.let { return it }
+            addCandidates(indices.byIndonesianExact[twoWordCandidate])
         }
 
-        return null
-    }
+        if (candidates.isEmpty()) return null
 
-    private fun matchInWordList(query: String, words: List<Word>): WordTranslationEntry? {
-        // Exact phrase match first
-        for (w in words) {
-            val phrases = extractIndonesianPhrases(w.translation)
-            if (phrases.any { it == query }) {
-                return WordTranslationEntry(w.hanzi.trim(), w.pinyin.trim(), w.translation.trim())
-            }
-        }
-        // Content-word token match in lesson's active words
-        if (query.length >= 3 && !isIndonesianStopword(query)) {
-            for (w in words) {
-                val phrases = extractIndonesianPhrases(w.translation)
-                if (phrases.any { phrase -> phrase.split(" ").any { it == query } }) {
-                    return WordTranslationEntry(w.hanzi.trim(), w.pinyin.trim(), w.translation.trim())
+        // 5. Context-aware filtering against the active exercise's Mandarin target & chips
+        if (exerciseContext != null) {
+            val targetClean = cleanHanzi(exerciseContext.targetHanzi)
+            val chipHanziSet = exerciseContext.wordChips
+                .map { cleanHanzi(it.substringBefore(":")) }
+                .filter { it.isNotBlank() }
+                .toSet()
+            val optionHanziClean = exerciseContext.options
+                .map { cleanHanzi(it.substringAfter("\n", it)) }
+                .filter { it.isNotBlank() }
+
+            val hasContextMandarin = targetClean.isNotBlank() || chipHanziSet.isNotEmpty() || optionHanziClean.isNotEmpty()
+            if (hasContextMandarin) {
+                fun matchesExercise(entry: WordTranslationEntry): Boolean {
+                    val hz = cleanHanzi(entry.hanzi)
+                    if (hz.isBlank()) return false
+                    if (hz in chipHanziSet) return true
+                    if (targetClean.isNotBlank() && targetClean.contains(hz)) return true
+                    if (optionHanziClean.any { it.contains(hz) }) return true
+                    return false
+                }
+
+                // Prefer exact chip match first, then target/options substring match
+                candidates.firstOrNull { cleanHanzi(it.hanzi) in chipHanziSet }?.let { return it }
+                candidates.firstOrNull { matchesExercise(it) }?.let { return it }
+
+                // For SENTENCE_BUILDER with wordChips: never show a ghost Mandarin word that isn't in the chips/target!
+                if (exerciseContext.type == ExerciseType.SENTENCE_BUILDER && exerciseContext.wordChips.isNotEmpty()) {
+                    return null
                 }
             }
         }
-        return null
+
+        return candidates.first()
+    }
+
+    private fun collectMatchesInWordList(query: String, words: List<Word>): List<WordTranslationEntry> {
+        val exact = mutableListOf<WordTranslationEntry>()
+        val partial = mutableListOf<WordTranslationEntry>()
+        for (w in words) {
+            val phrases = extractIndonesianPhrases(w.translation)
+            if (phrases.any { it == query }) {
+                exact.add(WordTranslationEntry(w.hanzi.trim(), w.pinyin.trim(), w.translation.trim()))
+            } else if (query.length >= 3 && !isIndonesianStopword(query) &&
+                phrases.any { phrase -> phrase.split(" ").any { it == query } }
+            ) {
+                partial.add(WordTranslationEntry(w.hanzi.trim(), w.pinyin.trim(), w.translation.trim()))
+            }
+        }
+        return exact + partial
     }
 
     private fun cleanHanzi(raw: String): String {

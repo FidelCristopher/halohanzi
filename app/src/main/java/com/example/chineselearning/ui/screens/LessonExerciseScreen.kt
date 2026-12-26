@@ -1291,6 +1291,7 @@ fun LessonExerciseScreen(
                             text = exercise.targetTranslation,
                             preferredWords = activeChapterWords,
                             ttsManager = ttsManager,
+                            exerciseContext = exercise,
                             fontSize = 19.sp,
                             color = DeepNavy,
                             modifier = Modifier.fillMaxWidth().padding(bottom = 24.dp)
@@ -1694,6 +1695,7 @@ fun LessonExerciseScreen(
                         text = exercise.targetTranslation,
                         preferredWords = activeChapterWords,
                         ttsManager = ttsManager,
+                        exerciseContext = exercise,
                         fontSize = 20.sp,
                         fontWeight = FontWeight.Normal,
                         color = DeepNavy,
