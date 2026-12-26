@@ -2332,6 +2332,198 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                     exercisesPart2 = bab129Stage5Part2Exercises
                 )
             )
+        ),
+        UnitCourse(
+            id = "unit_130",
+            unitNumber = 130,
+            title = "Nutrisi, Kebugaran & Pola Hidup Sehat",
+            subtitle = "Nutrisi, pernapasan, lintasan lari, ketangguhan, pencernaan, dan kebiasaan hidup sehat",
+            bannerTitle = "Nutrisi & Kebugaran",
+            emoji = "",
+            level = "Level 130 (HSK 5)",
+            story = LearningRepository.stories.first(),
+            nodes = listOf(
+                PathNode("u130_n1", "Kedaluwarsa, Napas & Tangguh", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u130_l1"),
+                PathNode("u130_n2", "Kelola, Pekat, Lintasan & Bina", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u130_l2"),
+                PathNode("u130_n3", "Kuat, Identitas, Hidup & Panen", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u130_l3"),
+                PathNode("u130_n4", "Asrama, Sedotan, Serap & Nikmati", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u130_l4"),
+                PathNode("u130_n5", "Cerna, Nutrisi, Naik & Intinya", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u130_l5"),
+                PathNode("u130_n6", "Kuis Cerita Bab 130", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u130_l1"),
+                PathNode("u130_n7", "Review & Checkpoint Bab 130", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u130_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u130_l1",
+                    title = "Kedaluwarsa, Pernapasan, Keramaian & Ketangguhan",
+                    subtitle = "Kosakata 保质期, 呼吸, 挤, dan 坚强",
+                    grammarNote = "Kebugaran dasar: 保质期 (bǎozhìqī - masa kedaluwarsa), 呼吸 (hūxī - bernapas), 挤 (jǐ - padat/memeras), 坚强 (jiānqiáng - tangguh).",
+                    newWords = listOf(
+                        Word("w130_1", "保质期", "bǎozhìqī", "Masa kedaluwarsa", "Kata Benda", "购买牛奶和酸奶时我总是先看包装上的保质期。", "Gòumǎi niúnǎi hé suānnǎi shí wǒ zǒngshì xiān kàn bāozhuāng shang de bǎozhìqī.", "Saat membeli susu dan yogurt, saya selalu mengecek masa kedaluwarsa di kemasan dulu.", hskLevel = 5),
+                        Word("w130_2", "呼吸", "hūxī", "Bernapas", "Kata Kerja", "清晨去森林公园散步可以呼吸到清新的空气。", "Qīngchén qù sēnlín gōngyuán sànbù kěyǐ hūxī dào qīngxīn de kōngqì.", "Pagi hari berjalan santai di taman hutan dapat menghirup udara yang sangat segar.", hskLevel = 5),
+                        Word("w130_3", "挤", "jǐ", "Padat / memeras", "Kata Kerja", "早高峰的地铁很挤我更喜欢骑自行车通勤。", "Zǎogāofēng de dìtiě hěn jǐ wǒ gèng xǐhuan qí zìxíngchē tōngqín.", "Kereta bawah tanah di jam sibuk pagi sangat padat, saya lebih suka bersepeda ke kantor.", hskLevel = 5),
+                        Word("w130_4", "坚强", "jiānqiáng", "Tangguh / tabah", "Kata Sifat", "面对康复训练的艰辛他始终保持着坚强意志。", "Miànduì kāngfù xùnliàn de jiānxīn tā shǐzhōng bǎochí zhe jiānqiáng yìzhì.", "Menghadapi beratnya latihan pemulihan, ia senantiasa menjaga tekad yang tangguh.", hskLevel = 5)
+                    ),
+                    exercises = bab130Stage1Part1Exercises,
+                    exercisesPart1 = bab130Stage1Part1Exercises,
+                    exercisesPart2 = bab130Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u130_l2",
+                    title = "Usaha Sehat, Kepekatan, Lintasan Lari & Pembinaan",
+                    subtitle = "Kosakata 经营, 浓, 跑道, dan 培养",
+                    grammarNote = "Rutinitas sehat: 经营 (jīngyíng - mengelola usaha), 浓 (nóng - pekat/kental), 跑道 (pǎodào - lintasan lari), 培养 (péiyǎng - membina/menumbuhkan).",
+                    newWords = listOf(
+                        Word("w130_5", "经营", "jīngyíng", "Mengelola usaha", "Kata Kerja", "这对年轻夫妻用心经营着一家有机轻食店。", "Zhè duì niánqīng fūqī yòngxīn jīngyíng zhe yì jiā yǒujī qīngshí diàn.", "Pasangan muda ini dengan sepenuh hati mengelola sebuah kedai makanan sehat organik.", hskLevel = 5),
+                        Word("w130_6", "浓", "nóng", "Pekat / kental", "Kata Sifat", "晚上睡觉前最好不要喝太浓的咖啡或绿茶。", "Wǎnshang shuìjiào qián zuìhǎo búyào hē tài nóng de kāfēi huò lǜchá.", "Sebelum tidur malam sebaiknya jangan minum kopi atau teh hijau yang terlalu pekat.", hskLevel = 5),
+                        Word("w130_7", "跑道", "pǎodào", "Lintasan lari", "Kata Benda", "傍晚时分校园的塑胶跑道上有许多同学在慢跑。", "Bàngwǎn shífēn xiàoyuán de sùjiāo pǎodào shang yǒu xǔduō tóngxué zài mànpǎo.", "Menjelang senja di lintasan lari sintetis kampus ada banyak mahasiswa yang joging.", hskLevel = 5),
+                        Word("w130_8", "培养", "péiyǎng", "Membina / menumbuhkan", "Kata Kerja", "从小培养孩子爱吃蔬菜和爱运动的好习惯。", "Cóngxiǎo péiyǎng háizi ài chī shūcài hé ài yùndòng de hǎoxíguàn.", "Sejak kecil tumbuhkan kebiasaan baik pada anak untuk gemar makan sayur dan berolahraga.", hskLevel = 5)
+                    ),
+                    exercises = bab130Stage2Part1Exercises,
+                    exercisesPart1 = bab130Stage2Part1Exercises,
+                    exercisesPart2 = bab130Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u130_l3",
+                    title = "Imunitas Kuat, Identitas, Kelangsungan Hidup & Hasil",
+                    subtitle = "Kosakata 强大, 身份, 生存, dan 收获",
+                    grammarNote = "Daya tahan & hasil: 强大 (qiángdà - kuat/perkasa), 身份 (shēnfèn - identitas), 生存 (shēngcún - bertahan hidup), 收获 (shōuhuò - panen/meraih hasil).",
+                    newWords = listOf(
+                        Word("w130_9", "强大", "qiángdà", "Kuat / perkasa", "Kata Sifat", "均衡营养与规律作息能打造强大的免疫系统。", "Jūnhéng yíngyǎng yǔ guīlǜ zuòxī néng dǎzào qiángdà de miǎnyì xìtǒng.", "Nutrisi seimbang dan pola istirahat teratur membangun sistem imun yang kuat.", hskLevel = 5),
+                        Word("w130_10", "身份", "shēnfèn", "Identitas / status", "Kata Benda", "办理健身房会员卡时需要先核实本人身份。", "Bànlǐ jiànshēnfáng huìyuánkǎ shí xūyào xiān héshí běnrén shēnfèn.", "Saat mengurus kartu anggota pusat kebugaran perlu memverifikasi identitas diri lebih dulu.", hskLevel = 5),
+                        Word("w130_11", "生存", "shēngcún", "Bertahan hidup", "Kata Kerja", "清澈的水源与洁净的空气是人类生存的基础。", "Qīngchè de shuǐyuán yǔ jiéjìng de kōngqì shì rénlèi shēngcún de jīchǔ.", "Sumber air jernih dan udara bersih adalah dasar bagi manusia untuk bertahan hidup.", hskLevel = 5),
+                        Word("w130_12", "收获", "shōuhuò", "Panen / meraih hasil", "Kata Kerja", "坚持科学健身半年后我收获了健康和自信。", "Jiānchí kēxué jiànshēn bàn nián hòu wǒ shōuhuò le jiànkāng hé zìxìn.", "Setelah tekun berolahraga secara ilmiah setengah tahun, saya meraih kesehatan dan rasa percaya diri.", hskLevel = 5)
+                    ),
+                    exercises = bab130Stage3Part1Exercises,
+                    exercisesPart1 = bab130Stage3Part1Exercises,
+                    exercisesPart2 = bab130Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u130_l4",
+                    title = "Asrama, Sedotan Ramah Lingkungan, Penyerapan & Kenikmatan",
+                    subtitle = "Kosakata 宿舍, 吸管, 吸收, dan 享受",
+                    grammarNote = "Keseharian sehat: 宿舍 (sùshè - asrama), 吸管 (xīguǎn - sedotan), 吸收 (xīshōu - menyerap), 享受 (xiǎngshòu - menikmati).",
+                    newWords = listOf(
+                        Word("w130_13", "宿舍", "sùshè", "Asrama", "Kata Benda", "大学宿舍里大家约定晚上十一点准时熄灯休息。", "Dàxué sùshè lǐ dàjiā yuēdìng wǎnshang shíyīdiǎn zhǔnshí xīdēng xiūxi.", "Di asrama universitas, semua sepakat mematikan lampu dan istirahat tepat pukul sebelas malam.", hskLevel = 5),
+                        Word("w130_14", "吸管", "xīguǎn", "Sedotan", "Kata Benda", "为了减少塑料污染这家饮品店改用了纸质吸管。", "Wèile jiǎnshǎo sùliào wūrǎn zhè jiā yǐnpǐndiàn gǎiyòng le zhǐzhì xīguǎn.", "Demi mengurangi polusi plastik, kedai minuman ini beralih menggunakan sedotan kertas.", hskLevel = 5),
+                        Word("w130_15", "吸收", "xīshōu", "Menyerap", "Kata Kerja", "适当晒太阳能促进人体更好地吸收钙质。", "Shìdàng shài tàiyáng néng cùjìn réntǐ gènghǎode xīshōu gàizhì.", "Berjemur matahari secukupnya membantu tubuh manusia menyerap kalsium lebih baik.", hskLevel = 5),
+                        Word("w130_16", "享受", "xiǎngshòu", "Menikmati", "Kata Kerja", "周末在阳台喝杯花茶静静享受温暖的阳光。", "Zhōumò zài yángtái hē bēi huāchá jìngjìng xiǎngshòu wēnnuǎn de yángguāng.", "Akhir pekan minum secangkir teh bunga di balkon sambil tenang menikmati hangatnya matahari.", hskLevel = 5)
+                    ),
+                    exercises = bab130Stage4Part1Exercises,
+                    exercisesPart1 = bab130Stage4Part1Exercises,
+                    exercisesPart2 = bab130Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u130_l5",
+                    title = "Pencernaan, Nutrisi, Kenaikan & Kesimpulan Sehat",
+                    subtitle = "Kosakata 消化, 营养, 涨, dan 总之",
+                    grammarNote = "Prinsip gizi: 消化 (xiāohuà - mencerna), 营养 (yíngyǎng - nutrisi/gizi), 涨 (zhǎng - naik/meningkat), 总之 (zǒngzhī - singkatnya/intinya).",
+                    newWords = listOf(
+                        Word("w130_17", "消化", "xiāohuà", "Mencerna", "Kata Kerja", "吃饭时细嚼慢咽不仅更有味道还非常利于消化。", "Chīfàn shí xìjiáomànyàn bùjǐn gèngyǒu wèidào hái fēicháng lìyú xiāohuà.", "Mengunyah perlahan saat makan tidak hanya lebih nikmat tetapi juga sangat baik untuk mencerna.", hskLevel = 5),
+                        Word("w130_18", "营养", "yíngyǎng", "Nutrisi / gizi", "Kata Benda", "一份营养均衡的早餐能给我们满满的活力。", "Yí fèn yíngyǎng jūnhéng de zǎocān néng gěi wǒmen mǎnmǎn de huólì.", "Seporsi sarapan bernutrisi seimbang dapat memberi kita energi penuh sepanjang pagi.", hskLevel = 5),
+                        Word("w130_19", "涨", "zhǎng", "Naik / meningkat", "Kata Kerja", "连日大雨之后河水明显涨了许多请远离河岸。", "Liánrì dàyǔ zhīhòu héshuǐ míngxiǎn zhǎng le xǔduō qǐng yuǎnlí hé'àn.", "Setelah hujan deras berhari-hari, air sungai jelas naik tinggi, harap jauhi tepi sungai.", hskLevel = 5),
+                        Word("w130_20", "总之", "zǒngzhī", "Singkatnya / intinya", "Kata Sambung", "总之合理饮食加上规律锻炼就是最好的养生之道。", "Zǒngzhī hélǐ yǐnshí jiāshang guīlǜ duànliàn jiùshì zuìhǎo de yǎngshēng zhīdào.", "Singkatnya, pola makan seimbang ditambah olahraga teratur adalah cara hidup sehat terbaik.", hskLevel = 5)
+                    ),
+                    exercises = bab130Stage5Part1Exercises,
+                    exercisesPart1 = bab130Stage5Part1Exercises,
+                    exercisesPart2 = bab130Stage5Part2Exercises
+                )
+            )
+        ),
+        UnitCourse(
+            id = "unit_131",
+            unitNumber = 131,
+            title = "Psikologi, Stres & Keseimbangan Mental",
+            subtitle = "Semangat, ketenangan batin, pengelolaan emosi, kesehatan psikologis, dan performa diri",
+            bannerTitle = "Psikologi & Ketenangan",
+            emoji = "",
+            level = "Level 131 (HSK 5)",
+            story = LearningRepository.stories.first(),
+            nodes = listOf(
+                PathNode("u131_n1", "Simpan, Sengit, Ketat & Darurat", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u131_l1"),
+                PathNode("u131_n2", "Erat, Semangat, Hening & Terbuka", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u131_l2"),
+                PathNode("u131_n3", "Kekuatan, Tenang, Perasaan & Emosi", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u131_l3"),
+                PathNode("u131_n4", "Kemampuan, Nyaman, Psikologi & Angpao", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u131_l4"),
+                PathNode("u131_n5", "Peduli, Manfaatkan, Kondisi & Performa", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u131_l5"),
+                PathNode("u131_n6", "Kuis Cerita Bab 131", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u131_l1"),
+                PathNode("u131_n7", "Review & Checkpoint Bab 131", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u131_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u131_l1",
+                    title = "Penyimpanan, Intensitas, Jadwal Ketat & Kedaruratan",
+                    subtitle = "Kosakata 存放, 激烈, 紧, dan 紧急",
+                    grammarNote = "Mengelola tekanan: 存放 (cúnfàng - menyimpan), 激烈 (jīliè - sengit/intens), 紧 (jǐn - ketat/erat), 紧急 (jǐnjí - mendesak/darurat).",
+                    newWords = listOf(
+                        Word("w131_1", "存放", "cúnfàng", "Menyimpan", "Kata Kerja", "请把随身背包存放在图书馆门口的储物柜里。", "Qǐng bǎ suíshēn bēibāo cúnfàng zài túshūguǎn ménkǒu de chǔwùguì lǐ.", "Silakan simpan tas ransel bawaan di loker penyimpanan depan pintu perpustakaan.", hskLevel = 5),
+                        Word("w131_2", "激烈", "jīliè", "Sengit / intens", "Kata Sifat", "经过两个小时的激烈讨论团队终于达成一致。", "Jīngguò liǎng gè xiǎoshí de jīliè tǎolùn tuánduì zhōngyú dáchéng yízhì.", "Setelah dua jam diskusi yang intens, tim akhirnya mencapai kesepakatan bersama.", hskLevel = 5),
+                        Word("w131_3", "紧", "jǐn", "Ketat / erat", "Kata Sifat", "最近项目进度很紧大家更要注意劳逸结合。", "Zuìjìn xiàngmù jìndù hěn jǐn dàjiā gèng yào zhùyì láoyì jiéhé.", "Belakangan jadwal proyek sangat ketat, semua makin perlu menjaga keseimbangan kerja dan istirahat.", hskLevel = 5),
+                        Word("w131_4", "紧急", "jǐnjí", "Mendesak / darurat", "Kata Sifat", "遇到紧急状况时保持沉着冷静比慌张更管用。", "Yùdào jǐnjí zhuàngkuàng shí bǎochí chénzhuó lěngjìng bǐ huāngzhāng gèng guǎnyòng.", "Saat menghadapi situasi darurat, tetap tenang jauh lebih berguna daripada panik.", hskLevel = 5)
+                    ),
+                    exercises = bab131Stage1Part1Exercises,
+                    exercisesPart1 = bab131Stage1Part1Exercises,
+                    exercisesPart2 = bab131Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u131_l2",
+                    title = "Hubungan Erat, Semangat, Keheningan & Keterbukaan",
+                    subtitle = "Kosakata 紧密, 精神, 静, dan 开放",
+                    grammarNote = "Keseimbangan batin: 紧密 (jǐnmì - erat/rapat), 精神 (jīngshen - semangat/mental), 静 (jìng - tenang/hening), 开放 (kāifàng - terbuka/membuka).",
+                    newWords = listOf(
+                        Word("w131_5", "紧密", "jǐnmì", "Erat / rapat", "Kata Sifat", "身体健康与心理状态之间有着十分紧密的联系。", "Shēntǐ jiànkāng yǔ xīnlǐ zhuàngtài zhījiān yǒuzhe shífēn jǐnmì de liánxì.", "Kesehatan fisik dan kondisi psikologis memiliki keterkaitan yang sangat erat.", hskLevel = 5),
+                        Word("w131_6", "精神", "jīngshen", "Semangat / mental", "Kata Benda", "睡了一觉之后今天早上我觉得精神饱满。", "Shuì le yí jiào zhīhòu jīntiān zǎoshang wǒ juéde jīngshen bǎomǎn.", "Setelah tidur nyenyak, pagi ini saya merasa penuh semangat dan segar.", hskLevel = 5),
+                        Word("w131_7", "静", "jìng", "Tenang / hening", "Kata Sifat", "心烦的时候不妨找个安静角落静一静。", "Xīn fán de shíhou bùfáng zhǎo gè ānjìng jiǎoluò jìng yí jìng.", "Saat hati gelisah, cobalah mencari sudut tenang untuk menenangkan diri sejenak.", hskLevel = 5),
+                        Word("w131_8", "开放", "kāifàng", "Terbuka / membuka", "Kata Sifat", "保持开放包容的心态能帮我们结交更多朋友。", "Bǎochí kāifàng bāoróng de xīntài néng bāng wǒmen jiéjiāo gèng duō péngyou.", "Menjaga pola pikir terbuka dan lapang membantu kita menjalin lebih banyak persahabatan.", hskLevel = 5)
+                    ),
+                    exercises = bab131Stage2Part1Exercises,
+                    exercisesPart1 = bab131Stage2Part1Exercises,
+                    exercisesPart2 = bab131Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u131_l3",
+                    title = "Kekuatan Batin, Ketenangan, Perasaan & Emosi",
+                    subtitle = "Kosakata 力量, 平静, 情感, dan 情绪",
+                    grammarNote = "Pengelolaan emosi: 力量 (lìliàng - kekuatan), 平静 (píngjìng - tenang/damai), 情感 (qínggǎn - perasaan), 情绪 (qíngxù - suasana hati).",
+                    newWords = listOf(
+                        Word("w131_9", "力量", "lìliàng", "Kekuatan / daya", "Kata Benda", "朋友一句温暖的鼓励给了我前行的力量。", "Péngyou yí jù wēnnuǎn de gǔlì gěi le wǒ qiánxíng de lìliàng.", "Sepatah kata semangat yang hangat dari teman memberiku kekuatan untuk terus melangkah.", hskLevel = 5),
+                        Word("w131_10", "平静", "píngjìng", "Tenang / damai", "Kata Sifat", "听了一会儿轻音乐后我紧张的心情渐渐平静下来。", "Tīng le yíhuìr qīngyīnyuè hòu wǒ jǐnzhāng de xīnqíng jiànjiàn píngjìng xiàlái.", "Setelah mendengarkan musik lembut sebentar, perasaanku yang tegang perlahan menjadi tenang.", hskLevel = 5),
+                        Word("w131_11", "情感", "qínggǎn", "Perasaan / emosi", "Kata Benda", "真诚的沟通能拉近家人之间的情感距离。", "Zhēnchéng de gōutōng néng lājìn jiārén zhījiān de qínggǎn jùlí.", "Komunikasi yang tulus dapat mempererat jarak emosional antar anggota keluarga.", hskLevel = 5),
+                        Word("w131_12", "情绪", "qíngxù", "Suasana hati", "Kata Benda", "学会合理调节负面情绪是保持心理健康的秘诀。", "Xuéhuì hélǐ tiáojié fùmiàn qíngxù shì bǎochí xīnlǐ jiànkāng de mìjué.", "Belajar mengelola suasana hati negatif dengan bijak adalah rahasia menjaga kesehatan mental.", hskLevel = 5)
+                    ),
+                    exercises = bab131Stage3Part1Exercises,
+                    exercisesPart1 = bab131Stage3Part1Exercises,
+                    exercisesPart2 = bab131Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u131_l4",
+                    title = "Kemampuan Nyata, Kenyamanan, Psikologi & Tradisi",
+                    subtitle = "Kosakata 实力, 舒适, 心理, dan 压岁钱",
+                    grammarNote = "Kepercayaan diri: 实力 (shílì - kemampuan nyata), 舒适 (shūshì - nyaman), 心理 (xīnlǐ - psikologi/batin), 压岁钱 (yāsuìqián - angpao Imlek).",
+                    newWords = listOf(
+                        Word("w131_13", "实力", "shílì", "Kemampuan nyata", "Kata Benda", "她凭借扎实的专业实力赢得了评委一致认可。", "Tā píngjiè zhāshí de zhuānyè shílì yíngdé le píngwěi yízhì rènkě.", "Berkat kemampuan profesional yang kokoh, ia meraih pengakuan bulat dari para juri.", hskLevel = 5),
+                        Word("w131_14", "舒适", "shūshì", "Nyaman", "Kata Sifat", "安静整洁的卧室环境能让人睡得格外舒适。", "Ānjìng zhěngjié de wòshì huánjìng néng ràng rén shuì de géwài shūshì.", "Lingkungan kamar tidur yang tenang dan rapi membuat tidur terasa luar biasa nyaman.", hskLevel = 5),
+                        Word("w131_15", "心理", "xīnlǐ", "Psikologi / batin", "Kata Benda", "学校设立了心理咨询室帮助学生缓解考前压力。", "Xuéxiào shèlì le xīnlǐ zīxúnshì bāngzhù xuésheng huǎnjiě kǎoqián yālì.", "Sekolah menyediakan ruang konseling psikologi untuk membantu siswa meredakan stres ujian.", hskLevel = 5),
+                        Word("w131_16", "压岁钱", "yāsuìqián", "Angpao Imlek", "Kata Benda", "春节拜年时长辈给孩子压岁钱寄托着美好祝福。", "Chūnjié bàinián shí zhǎngbèi gěi háizi yāsuìqián jìtuō zhe měihǎo zhùfú.", "Saat bersilaturahmi Imlek, orang tua memberi angpao kepada anak-anak sebagai wujud doa baik.", hskLevel = 5)
+                    ),
+                    exercises = bab131Stage4Part1Exercises,
+                    exercisesPart1 = bab131Stage4Part1Exercises,
+                    exercisesPart2 = bab131Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u131_l5",
+                    title = "Kepedulian, Pemanfaatan Waktu, Kondisi & Performa",
+                    subtitle = "Kosakata 在乎, 抓紧, 状况, dan 状态",
+                    grammarNote = "Kesiapan mental: 在乎 (zàihu - peduli), 抓紧 (zhuājǐn - memegang erat/memanfaatkan), 状况 (zhuàngkuàng - kondisi), 状态 (zhuàngtài - keadaan/performa).",
+                    newWords = listOf(
+                        Word("w131_17", "在乎", "zàihu", "Peduli / memedulikan", "Kata Kerja", "不必过于在乎别人的评价专注做好自己就好。", "Búbì guòyú zàihu biérén de píngjià zhuānzhù zuòhǎo zìjǐ jiù hǎo.", "Tidak perlu terlalu memedulikan penilaian orang lain, cukup fokus melakukan yang terbaik.", hskLevel = 5),
+                        Word("w131_18", "抓紧", "zhuājǐn", "Memegang erat / memanfaatkan", "Kata Kerja", "距离考试只剩两周了我们要抓紧时间复习。", "Jùlí kǎoshì zhǐ shèng liǎng zhōu le wǒmen yào zhuājǐn shíjiān fùxí.", "Menjelang ujian tinggal dua minggu lagi, kita harus memanfaatkan waktu sebaik-baiknya untuk mengulang.", hskLevel = 5),
+                        Word("w131_19", "状况", "zhuàngkuàng", "Kondisi / situasi", "Kata Benda", "医生评估了老人的身体状况认为恢复非常理想。", "Yīshēng pínggū le lǎorén de shēntǐ zhuàngkuàng rènwéi huīfù fēicháng lǐxiǎng.", "Dokter mengevaluasi kondisi fisik lansia itu dan menilai pemulihannya sangat ideal.", hskLevel = 5),
+                        Word("w131_20", "状态", "zhuàngtài", "Keadaan / performa", "Kata Benda", "经过充分休息她以最佳状态迎接今天的面试。", "Jīngguò chōngfèn xiūxi tā yǐ zuìjiā zhuàngtài yíngjiē jīntiān de miànshì.", "Setelah istirahat cukup, ia menyambut wawancara hari ini dalam performa terbaik.", hskLevel = 5)
+                    ),
+                    exercises = bab131Stage5Part1Exercises,
+                    exercisesPart1 = bab131Stage5Part1Exercises,
+                    exercisesPart2 = bab131Stage5Part2Exercises
+                )
+            )
         )
     )
 }
