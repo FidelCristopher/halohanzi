@@ -30,10 +30,13 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.Immutable
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.drawBehind
+import androidx.compose.ui.draw.drawWithCache
 import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
@@ -45,6 +48,7 @@ import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.StrokeJoin
 import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
@@ -79,6 +83,7 @@ enum class IslandEra(
 /**
  * Distinct per-chapter biome palette & metadata so EVERY island looks unmistakably unique!
  */
+@Immutable
 data class IslandWorldTheme(
     val unitNumber: Int,
     val islandName: String,
@@ -127,6 +132,7 @@ private enum class IslandCoastShape {
  * Geometric definition of a single sculpted archipelago island so every land prop
  * is mathematically guaranteed to sit INSIDE the island terrain (never floating on water!).
  */
+@Immutable
 private data class IslandBody(
     val cx: Float,
     val cy: Float,
@@ -455,6 +461,7 @@ object IslandWorldRegistry {
         else -> IslandEra.ERA_6_MYTHIC_COSMOS
     }
 
+    @Immutable
     private data class BiomeSwatch(
         val bannerStart: Color,
         val bannerMid: Color,
@@ -802,11 +809,26 @@ object IslandWorldRegistry {
         )
     }
 
+    @Immutable
     private data class Quintuple<A, B, C, D, E>(val first: A, val second: B, val third: C, val fourth: D, val fifth: E)
 }
 
+private val OCEAN_DASH_POSITIONS = listOf(
+    Triple(0.08f, 0.14f, 26f),
+    Triple(0.84f, 0.18f, 22f),
+    Triple(0.14f, 0.28f, 18f),
+    Triple(0.78f, 0.33f, 28f),
+    Triple(0.06f, 0.46f, 24f),
+    Triple(0.86f, 0.51f, 20f),
+    Triple(0.16f, 0.62f, 28f),
+    Triple(0.80f, 0.69f, 22f),
+    Triple(0.09f, 0.78f, 24f),
+    Triple(0.85f, 0.84f, 26f)
+)
+
 /**
  * Continuous seamless bright azure ocean canvas behind the LazyColumn.
+ * Uses drawBehind so ambient wave drift reads strictly in draw phase (zero recomposition).
  */
 @Composable
 fun IslandEraSkyOceanBackdrop(
@@ -836,38 +858,31 @@ fun IslandEraSkyOceanBackdrop(
         label = "waveDrift"
     )
 
-    Canvas(modifier = modifier.background(theme.oceanColor)) {
-        val w = size.width
-        val h = size.height
-        if (w <= 0f || h <= 0f) return@Canvas
+    Spacer(
+        modifier = modifier
+            .background(theme.oceanColor)
+            .drawBehind {
+                val w = size.width
+                val h = size.height
+                if (w <= 0f || h <= 0f) return@drawBehind
 
-        val driftPx = (waveDrift.value - 0.5f) * 14.dp.toPx()
-        val strokeW = 2.4.dp.toPx()
-        val dashPositions = listOf(
-            Triple(0.08f, 0.14f, 26f),
-            Triple(0.84f, 0.18f, 22f),
-            Triple(0.14f, 0.28f, 18f),
-            Triple(0.78f, 0.33f, 28f),
-            Triple(0.06f, 0.46f, 24f),
-            Triple(0.86f, 0.51f, 20f),
-            Triple(0.16f, 0.62f, 28f),
-            Triple(0.80f, 0.69f, 22f),
-            Triple(0.09f, 0.78f, 24f),
-            Triple(0.85f, 0.84f, 26f)
-        )
-        dashPositions.forEachIndexed { idx, (fx, fy, lenDp) ->
-            val dir = if (idx % 2 == 0) 1f else -1f
-            val x = w * fx + driftPx * dir
-            val y = h * fy
-            drawLine(
-                color = theme.oceanWaveColor.copy(alpha = 0.45f),
-                start = Offset(x, y),
-                end = Offset(x + lenDp.dp.toPx(), y),
-                strokeWidth = strokeW,
-                cap = StrokeCap.Round
-            )
-        }
-    }
+                val driftPx = (waveDrift.value - 0.5f) * 14.dp.toPx()
+                val strokeW = 2.4.dp.toPx()
+                val waveColor = theme.oceanWaveColor.copy(alpha = 0.45f)
+                OCEAN_DASH_POSITIONS.forEachIndexed { idx, (fx, fy, lenDp) ->
+                    val dir = if (idx % 2 == 0) 1f else -1f
+                    val x = w * fx + driftPx * dir
+                    val y = h * fy
+                    drawLine(
+                        color = waveColor,
+                        start = Offset(x, y),
+                        end = Offset(x + lenDp.dp.toPx(), y),
+                        strokeWidth = strokeW,
+                        cap = StrokeCap.Round
+                    )
+                }
+            }
+    )
 }
 
 /**
@@ -905,33 +920,41 @@ fun ArchipelagoChapterCanvas(
             .fillMaxWidth()
             .height(totalHeight)
     ) {
-        Canvas(modifier = Modifier.fillMaxSize()) {
-            val w = size.width
-            val h = size.height
-            if (w <= 0f || h <= 0f) return@Canvas
+        // LAYER 1 (STATIC 60FPS CACHED LAYER):
+        // Pre-computes all island bodies, node points, road Paths, Strokes, and bridge exclusions
+        // ONCE per size/theme via drawWithCache and NEVER reads animCycle, eliminating per-frame redraws!
+        Spacer(
+            modifier = Modifier
+                .fillMaxSize()
+                .graphicsLayer()
+                .drawWithCache {
+                    val w = size.width
+                    val h = size.height
+                    if (w <= 0f || h <= 0f) {
+                        return@drawWithCache onDrawBehind {}
+                    }
 
-            val phase = animCycle.value
-            val topMarginPx = ARCHIPELAGO_CHAPTER_TOP_MARGIN.toPx()
-            val rowHeightPx = ARCHIPELAGO_NODE_ROW_HEIGHT.toPx()
+                    val topMarginPx = ARCHIPELAGO_CHAPTER_TOP_MARGIN.toPx()
+                    val rowHeightPx = ARCHIPELAGO_NODE_ROW_HEIGHT.toPx()
 
-            val nodePoints = List(safeNodeCount) { idx ->
-                val xFrac = ARCHIPELAGO_X_FRACTIONS.getOrElse(idx) { 0.50f }
-                Offset(
-                    x = w * xFrac,
-                    y = topMarginPx + idx * rowHeightPx + rowHeightPx * 0.5f
-                )
-            }
+                    val nodePoints = List(safeNodeCount) { idx ->
+                        val xFrac = ARCHIPELAGO_X_FRACTIONS.getOrElse(idx) { 0.50f }
+                        Offset(
+                            x = w * xFrac,
+                            y = topMarginPx + idx * rowHeightPx + rowHeightPx * 0.5f
+                        )
+                    }
 
-            // 6 Distinct Archipelago Layouts & Coastline Silhouettes rotating per Bab!
-            val layoutStyle = theme.unitNumber % 6
-            val extraIslands = mutableListOf<IslandBody>()
-            val bridgePairs = mutableListOf<Pair<Int, Int>>()
-            val steppingPairs = mutableListOf<Pair<Int, Int>>()
+                    // 6 Distinct Archipelago Layouts & Coastline Silhouettes rotating per Bab!
+                    val layoutStyle = theme.unitNumber % 6
+                    val extraIslands = mutableListOf<IslandBody>()
+                    val bridgePairs = mutableListOf<Pair<Int, Int>>()
+                    val steppingPairs = mutableListOf<Pair<Int, Int>>()
 
-            val upperIsland: IslandBody
-            val sideIslet: IslandBody
-            val midIsland: IslandBody?
-            val lowerIsland: IslandBody?
+                    val upperIsland: IslandBody
+                    val sideIslet: IslandBody
+                    val midIsland: IslandBody?
+                    val lowerIsland: IslandBody?
 
             when (layoutStyle) {
                 1 -> { // STEPPING_CHAIN: 4-island chain hopping across the ocean with multiple bridges!
@@ -1214,10 +1237,6 @@ fun ArchipelagoChapterCanvas(
                 }
             }
 
-            // 1. Open ocean waves, foam glints, & rocky islets
-            drawChapterWaterDetails(theme, w, h, phase)
-
-            // 2. Render all 2.5D layered islands with their unique coastline profiles
             // Seamless northern entry headland so IslandChapterSignboard's twin posts plant firmly on land!
             val signboardPromontory = IslandBody(
                 cx = w * 0.50f,
@@ -1228,27 +1247,8 @@ fun ArchipelagoChapterCanvas(
                 cliffDepthDp = 18f,
                 coastShape = IslandCoastShape.CLASSIC_ROUND
             )
-            drawLayeredArchipelagoIsland(theme, signboardPromontory)
-            drawLayeredArchipelagoIsland(theme, upperIsland)
-            drawLayeredArchipelagoIsland(theme, sideIslet)
-            extraIslands.forEach { drawLayeredArchipelagoIsland(theme, it) }
-            midIsland?.let {
-                drawLayeredArchipelagoIsland(theme, it)
-                drawSeaRockIslet(theme, w * 0.88f, it.cy - 10.dp.toPx(), 15.dp.toPx())
-                drawSeaRockIslet(theme, w * 0.08f, it.cy + 14.dp.toPx(), 13.dp.toPx())
-            }
-            lowerIsland?.let {
-                drawLayeredArchipelagoIsland(theme, it)
-                drawSeaRockIslet(theme, w * 0.08f, it.cy - it.ry * 0.65f, 16.dp.toPx())
-                drawSeaRockIslet(theme, w * 0.92f, nodePoints.last().y + 18.dp.toPx(), 14.dp.toPx())
-            }
 
-            // 3. Dense micro-terrain life (bushes, mushrooms, flowers, pebbles, grass tufts, roadside lamps!)
-            drawIslandMicroTerrainDetails(theme, upperIsland, sideIslet, midIsland, lowerIsland, nodePoints)
-
-            // 4 & 5. Mutually-Exclusive Path Renderer:
-            // - Over land: smooth cream dashed road ONLY (zero bridges!)
-            // - Over open water between islands: wooden bridge OR stepping stones ONLY (zero cream road underneath!)
+            // Pre-compute island membership, bridge/stepping pairs, and cached cream road Paths ONCE!
             val allChapterIslands = buildList {
                 add(upperIsland)
                 add(sideIslet)
@@ -1268,70 +1268,113 @@ fun ArchipelagoChapterCanvas(
                 b < nodePoints.size && isCrossingOpenWater(nodePoints[a], nodePoints[b])
             }.toSet()
 
-            // Helper to draw a single smooth cream road segment
-            fun drawCreamRoadSegment(p0: Offset, p1: Offset) {
-                val segPath = Path().apply {
-                    moveTo(p0.x, p0.y)
-                    val midY = (p0.y + p1.y) / 2f
-                    cubicTo(p0.x, midY, p1.x, midY, p1.x, p1.y)
+            fun buildRoadPath(p0: Offset, p1: Offset): Path = Path().apply {
+                moveTo(p0.x, p0.y)
+                val midY = (p0.y + p1.y) / 2f
+                cubicTo(p0.x, midY, p1.x, midY, p1.x, p1.y)
+            }
+
+            val cachedRoadPaths = buildList {
+                if (hasPreviousChapter && nodePoints.isNotEmpty()) {
+                    val entryPt = Offset(w * 0.50f, 0f)
+                    if (!isCrossingOpenWater(entryPt, nodePoints.first())) {
+                        add(buildRoadPath(entryPt, nodePoints.first()))
+                    }
                 }
-                drawPath(path = segPath, color = Color(0x223B260E), style = Stroke(width = 38.dp.toPx(), cap = StrokeCap.Round, join = StrokeJoin.Round))
-                drawPath(path = segPath, color = theme.roadBorder, style = Stroke(width = 34.dp.toPx(), cap = StrokeCap.Round, join = StrokeJoin.Round))
-                drawPath(path = segPath, color = theme.roadFill, style = Stroke(width = 28.dp.toPx(), cap = StrokeCap.Round, join = StrokeJoin.Round))
-                drawPath(
-                    path = segPath,
-                    color = theme.roadDash.copy(alpha = 0.72f),
-                    style = Stroke(width = 2.6.dp.toPx(), cap = StrokeCap.Round, pathEffect = PathEffect.dashPathEffect(floatArrayOf(9.dp.toPx(), 10.dp.toPx()), 0f))
+                for (i in 0 until nodePoints.lastIndex) {
+                    val pair = i to (i + 1)
+                    if (pair !in activeBridgeNodePairs && pair !in activeSteppingNodePairs) {
+                        add(buildRoadPath(nodePoints[i], nodePoints[i + 1]))
+                    }
+                }
+                if (nodePoints.isNotEmpty()) {
+                    val exitPt = if (hasNextChapter) {
+                        Offset(w * 0.50f, h)
+                    } else {
+                        Offset(nodePoints.last().x, (nodePoints.last().y + rowHeightPx * 0.42f).coerceAtMost(h - 12.dp.toPx()))
+                    }
+                    if (!isCrossingOpenWater(nodePoints.last(), exitPt)) {
+                        add(buildRoadPath(nodePoints.last(), exitPt))
+                    }
+                }
+            }
+
+            val roadShadowStroke = Stroke(width = 38.dp.toPx(), cap = StrokeCap.Round, join = StrokeJoin.Round)
+            val roadBorderStroke = Stroke(width = 34.dp.toPx(), cap = StrokeCap.Round, join = StrokeJoin.Round)
+            val roadFillStroke = Stroke(width = 28.dp.toPx(), cap = StrokeCap.Round, join = StrokeJoin.Round)
+            val roadDashStroke = Stroke(
+                width = 2.6.dp.toPx(),
+                cap = StrokeCap.Round,
+                pathEffect = PathEffect.dashPathEffect(floatArrayOf(9.dp.toPx(), 10.dp.toPx()), 0f)
+            )
+            val roadDashColor = theme.roadDash.copy(alpha = 0.72f)
+
+            onDrawBehind {
+                // 1. Open ocean waves, foam glints, & rocky islets
+                drawChapterWaterDetails(theme, w, h, 0f)
+
+                // 2. Render all 2.5D layered islands with their unique coastline profiles
+                drawLayeredArchipelagoIsland(theme, signboardPromontory)
+                drawLayeredArchipelagoIsland(theme, upperIsland)
+                drawLayeredArchipelagoIsland(theme, sideIslet)
+                extraIslands.forEach { drawLayeredArchipelagoIsland(theme, it) }
+                midIsland?.let {
+                    drawLayeredArchipelagoIsland(theme, it)
+                    drawSeaRockIslet(theme, w * 0.88f, it.cy - 10.dp.toPx(), 15.dp.toPx())
+                    drawSeaRockIslet(theme, w * 0.08f, it.cy + 14.dp.toPx(), 13.dp.toPx())
+                }
+                lowerIsland?.let {
+                    drawLayeredArchipelagoIsland(theme, it)
+                    drawSeaRockIslet(theme, w * 0.08f, it.cy - it.ry * 0.65f, 16.dp.toPx())
+                    drawSeaRockIslet(theme, w * 0.92f, nodePoints.last().y + 18.dp.toPx(), 14.dp.toPx())
+                }
+
+                // 3. Dense micro-terrain life (bushes, mushrooms, flowers, pebbles, grass tufts, roadside lamps!)
+                drawIslandMicroTerrainDetails(theme, upperIsland, sideIslet, midIsland, lowerIsland, nodePoints)
+
+                // 4 & 5. Mutually-Exclusive Path Renderer using pre-cached Paths & Strokes!
+                cachedRoadPaths.forEach { segPath ->
+                    drawPath(path = segPath, color = Color(0x223B260E), style = roadShadowStroke)
+                    drawPath(path = segPath, color = theme.roadBorder, style = roadBorderStroke)
+                    drawPath(path = segPath, color = theme.roadFill, style = roadFillStroke)
+                    drawPath(path = segPath, color = roadDashColor, style = roadDashStroke)
+                }
+                for (i in 0 until nodePoints.lastIndex) {
+                    val pair = i to (i + 1)
+                    val p0 = nodePoints[i]
+                    val p1 = nodePoints[i + 1]
+                    when {
+                        pair in activeBridgeNodePairs -> drawWoodenPlankBridge(theme, p0, p1)
+                        pair in activeSteppingNodePairs -> drawSteppingStones(p0, p1)
+                    }
+                }
+
+                // 6. Rich, Multi-Layered 2.5D Chapter-Themed Landmarks anchored STRICTLY inside islands!
+                drawChapterThemedLandmarks(
+                    theme = theme,
+                    w = w,
+                    upperIsland = upperIsland,
+                    sideIslet = sideIslet,
+                    midIsland = midIsland,
+                    lowerIsland = lowerIsland,
+                    nodePoints = nodePoints,
+                    animPhase = 0f
                 )
             }
-
-            // Entrance segment ONLY for subsequent chapters (first chapter of every HSK starts cleanly at Stage 1!)
-            if (hasPreviousChapter && nodePoints.isNotEmpty()) {
-                val entryPt = Offset(w * 0.50f, 0f)
-                if (!isCrossingOpenWater(entryPt, nodePoints.first())) {
-                    drawCreamRoadSegment(entryPt, nodePoints.first())
-                }
-            }
-
-            // Node-to-node segments: strictly EITHER cream road OR bridge/stepping stones, NEVER both!
-            for (i in 0 until nodePoints.lastIndex) {
-                val pair = i to (i + 1)
-                val p0 = nodePoints[i]
-                val p1 = nodePoints[i + 1]
-                when {
-                    pair in activeBridgeNodePairs -> drawWoodenPlankBridge(theme, p0, p1)
-                    pair in activeSteppingNodePairs -> drawSteppingStones(p0, p1)
-                    else -> drawCreamRoadSegment(p0, p1)
-                }
-            }
-
-            // Exit segment from last node to bottom edge
-            if (nodePoints.isNotEmpty()) {
-                val exitPt = if (hasNextChapter) {
-                    Offset(w * 0.50f, h)
-                } else {
-                    Offset(nodePoints.last().x, (nodePoints.last().y + rowHeightPx * 0.42f).coerceAtMost(h - 12.dp.toPx()))
-                }
-                if (!isCrossingOpenWater(nodePoints.last(), exitPt)) {
-                    drawCreamRoadSegment(nodePoints.last(), exitPt)
-                }
-            }
-
-            // 6. Rich, Multi-Layered 2.5D Chapter-Themed Landmarks anchored STRICTLY inside islands!
-            drawChapterThemedLandmarks(
-                theme = theme,
-                w = w,
-                upperIsland = upperIsland,
-                sideIslet = sideIslet,
-                midIsland = midIsland,
-                lowerIsland = lowerIsland,
-                nodePoints = nodePoints,
-                animPhase = phase
-            )
-
-            // 7. Ambient sky & ocean life: seagulls, drifting clouds, & gentle sparkles
-            drawAmbientSkyAndSeaLife(w, h, theme.unitNumber, phase)
         }
+        )
+
+        // LAYER 2 (LIGHTWEIGHT 60FPS AMBIENT OVERLAY):
+        // Isolated from static island geometry so animCycle only redraws drifting clouds, birds & sparkles!
+        Spacer(
+            modifier = Modifier
+                .fillMaxSize()
+                .drawBehind {
+                    if (size.width > 0f && size.height > 0f) {
+                        drawAmbientSkyAndSeaLife(size.width, size.height, theme.unitNumber, animCycle.value)
+                    }
+                }
+        )
 
         // Foreground native Compose Hexagon stage nodes
         content()
@@ -3426,316 +3469,288 @@ fun IslandChapterSignboard(
             .padding(top = 2.dp)
             .bouncyClick(scaleDown = 0.96f, onClick = onClick)
     ) {
-        // Architectural Signboard Background: Tall Visible Twin Posts + Biome Roof/Ornaments + 3D Plaque
-        Canvas(modifier = Modifier.matchParentSize()) {
-            val w = size.width
-            val h = size.height
-            val postHeight = 32.dp.toPx()
-            val topRoofSpace = if (hasTallRoof) 12.dp.toPx() else 5.dp.toPx()
-            val boardTop = topRoofSpace
-            val boardBottom = h - postHeight
-            val boardH = (boardBottom - boardTop).coerceAtLeast(42.dp.toPx())
-            val corner = 15.dp.toPx()
+        // Architectural Signboard Background: cached via drawWithCache (zero per-frame Path allocations!)
+        Spacer(
+            modifier = Modifier
+                .matchParentSize()
+                .drawWithCache {
+                    val w = size.width
+                    val h = size.height
+                    val postHeight = 32.dp.toPx()
+                    val topRoofSpace = if (hasTallRoof) 12.dp.toPx() else 5.dp.toPx()
+                    val boardTop = topRoofSpace
+                    val boardBottom = h - postHeight
+                    val boardH = (boardBottom - boardTop).coerceAtLeast(42.dp.toPx())
+                    val corner = 15.dp.toPx()
 
-            // 1. Tall Visible Twin Support Posts (26-30dp clear shaft) firmly planted into island ground!
-            val postW = 11.dp.toPx()
-            val leftPostX = w * 0.18f
-            val rightPostX = w * 0.82f - postW
-            val postHighlight = when (style) {
-                SignboardBiomeStyle.CYBER_HOLO, SignboardBiomeStyle.UNDERWATER_BIODOME -> theme.bannerAccent
-                SignboardBiomeStyle.COSMIC_CELESTIAL -> Color(0xFFFFD875)
-                else -> Color.White.copy(alpha = 0.28f)
-            }
-            listOf(leftPostX, rightPostX).forEach { px ->
-                val footCenterX = px + postW / 2f
-                val footY = h - 4.dp.toPx()
+                    // Pre-allocate biome roof / ornament Paths once per size!
+                    val pagodaRoofPath = if (style == SignboardBiomeStyle.IMPERIAL_PAGODA) {
+                        Path().apply {
+                            moveTo(4.dp.toPx(), boardTop + 6.dp.toPx())
+                            quadraticTo(w * 0.12f, 0f, w * 0.22f, 2.dp.toPx())
+                            lineTo(w * 0.78f, 2.dp.toPx())
+                            quadraticTo(w * 0.88f, 0f, w - 4.dp.toPx(), boardTop + 6.dp.toPx())
+                            lineTo(w - 14.dp.toPx(), boardTop + 12.dp.toPx())
+                            lineTo(14.dp.toPx(), boardTop + 12.dp.toPx())
+                            close()
+                        }
+                    } else null
 
-                // Soft grounded contact shadow resting directly on the island surface
-                drawOval(
-                    color = Color(0x3C0E2918),
-                    topLeft = Offset(footCenterX - 18.dp.toPx(), footY - 2.dp.toPx()),
-                    size = Size(36.dp.toPx(), 7.dp.toPx())
-                )
-                // Support post shaft clearly visible between signboard bottom and ground mound
-                drawRoundRect(
-                    color = postMainColor,
-                    topLeft = Offset(px, boardBottom - 4.dp.toPx()),
-                    size = Size(postW, postHeight + 2.dp.toPx()),
-                    cornerRadius = CornerRadius(3.dp.toPx(), 3.dp.toPx())
-                )
-                drawLine(
-                    color = postHighlight,
-                    start = Offset(px + 2.6.dp.toPx(), boardBottom - 1.dp.toPx()),
-                    end = Offset(px + 2.6.dp.toPx(), h - 6.dp.toPx()),
-                    strokeWidth = 1.8.dp.toPx(),
-                    cap = StrokeCap.Round
-                )
-                // Bamboo segment node rings on bamboo posts
-                if (style == SignboardBiomeStyle.BAMBOO_JADE) {
-                    for (ry in listOf(boardBottom + 8.dp.toPx(), boardBottom + 18.dp.toPx())) {
-                        drawLine(
-                            color = Color(0xFF1A572B),
-                            start = Offset(px - 1.5.dp.toPx(), ry),
-                            end = Offset(px + postW + 1.5.dp.toPx(), ry),
-                            strokeWidth = 2.dp.toPx(),
-                            cap = StrokeCap.Round
-                        )
-                    }
-                }
-                // Sculpted 2.5D island terrain mound & pebbles/snow hugging post base
-                drawOval(
-                    color = theme.landDark,
-                    topLeft = Offset(footCenterX - 15.dp.toPx(), footY - 5.dp.toPx()),
-                    size = Size(30.dp.toPx(), 9.dp.toPx())
-                )
-                drawOval(
-                    color = theme.landTop,
-                    topLeft = Offset(footCenterX - 13.dp.toPx(), footY - 6.5.dp.toPx()),
-                    size = Size(26.dp.toPx(), 7.5.dp.toPx())
-                )
-                drawCircle(
-                    color = if (style == SignboardBiomeStyle.SNOW_ALPINE) Color.White else theme.treeLight,
-                    radius = 4.2.dp.toPx(),
-                    center = Offset(footCenterX - 9.dp.toPx(), footY - 4.5.dp.toPx())
-                )
-                drawCircle(
-                    color = theme.cliffLight,
-                    radius = 2.6.dp.toPx(),
-                    center = Offset(footCenterX + 10.dp.toPx(), footY - 2.5.dp.toPx())
-                )
-            }
+                    val snowDriftPath = if (style == SignboardBiomeStyle.SNOW_ALPINE) {
+                        Path().apply {
+                            moveTo(14.dp.toPx(), boardTop + 3.dp.toPx())
+                            quadraticTo(w * 0.22f, boardTop - 8.dp.toPx(), w * 0.38f, boardTop + 1.dp.toPx())
+                            quadraticTo(w * 0.56f, boardTop - 7.dp.toPx(), w * 0.74f, boardTop + 2.dp.toPx())
+                            quadraticTo(w * 0.86f, boardTop - 5.dp.toPx(), w - 14.dp.toPx(), boardTop + 3.dp.toPx())
+                            quadraticTo(w * 0.82f, boardTop + 8.dp.toPx(), w * 0.68f, boardTop + 4.dp.toPx())
+                            quadraticTo(w * 0.45f, boardTop + 9.dp.toPx(), w * 0.26f, boardTop + 4.dp.toPx())
+                            close()
+                        }
+                    } else null
 
-            // 2. Top Roof Crowns for Pagoda / Desert / Snow biomes
-            when (style) {
-                SignboardBiomeStyle.IMPERIAL_PAGODA -> {
-                    val roof = Path().apply {
-                        moveTo(4.dp.toPx(), boardTop + 6.dp.toPx())
-                        quadraticTo(w * 0.12f, 0f, w * 0.22f, 2.dp.toPx())
-                        lineTo(w * 0.78f, 2.dp.toPx())
-                        quadraticTo(w * 0.88f, 0f, w - 4.dp.toPx(), boardTop + 6.dp.toPx())
-                        lineTo(w - 14.dp.toPx(), boardTop + 12.dp.toPx())
-                        lineTo(14.dp.toPx(), boardTop + 12.dp.toPx())
-                        close()
-                    }
-                    drawPath(path = roof, color = theme.bannerMid)
-                    drawLine(
-                        color = theme.bannerAccent,
-                        start = Offset(w * 0.20f, 3.dp.toPx()),
-                        end = Offset(w * 0.80f, 3.dp.toPx()),
-                        strokeWidth = 2.4.dp.toPx(),
-                        cap = StrokeCap.Round
-                    )
-                }
-
-                SignboardBiomeStyle.DESERT_SANDSTONE -> {
-                    // Stepped sandstone sun-crest crown at top center
-                    drawRoundRect(
-                        color = theme.cliffLight,
-                        topLeft = Offset(w * 0.34f, 3.dp.toPx()),
-                        size = Size(w * 0.32f, 10.dp.toPx()),
-                        cornerRadius = CornerRadius(4.dp.toPx(), 4.dp.toPx())
-                    )
-                    drawCircle(
-                        color = theme.bannerAccent,
-                        radius = 4.5.dp.toPx(),
-                        center = Offset(w * 0.50f, 6.dp.toPx())
-                    )
-                }
-
-                else -> Unit
-            }
-
-            // 3. 3D Bottom Rim Shadow Slab of the Signboard
-            drawRoundRect(
-                color = rimColor,
-                topLeft = Offset(0f, boardTop + 5.dp.toPx()),
-                size = Size(w, boardH),
-                cornerRadius = CornerRadius(corner, corner)
-            )
-
-            // 4. Outer Signboard Frame
-            drawRoundRect(
-                color = frameColor,
-                topLeft = Offset(0f, boardTop),
-                size = Size(w, boardH),
-                cornerRadius = CornerRadius(corner, corner)
-            )
-
-            // 5. Inner Clean Board Face (inset by 3.5dp so biome frame reads crisply)
-            val inset = 3.5.dp.toPx()
-            drawRoundRect(
-                color = boardFaceColor,
-                topLeft = Offset(inset, boardTop + inset),
-                size = Size(w - inset * 2f, boardH - inset * 2f),
-                cornerRadius = CornerRadius(corner - 3.dp.toPx(), corner - 3.dp.toPx())
-            )
-
-            // 6. Per-Biome Corner & Roof Craft Ornaments
-            when (style) {
-                SignboardBiomeStyle.MEADOW_WOOD -> {
-                    // Subtle warm oak wood-grain plank lines across honey board face
-                    val grain = Color(0xFFD9B277).copy(alpha = 0.55f)
-                    drawLine(grain, Offset(12.dp.toPx(), boardTop + boardH * 0.36f), Offset(w - 12.dp.toPx(), boardTop + boardH * 0.36f), strokeWidth = 1.2.dp.toPx())
-                    drawLine(grain, Offset(12.dp.toPx(), boardTop + boardH * 0.70f), Offset(w - 12.dp.toPx(), boardTop + boardH * 0.70f), strokeWidth = 1.2.dp.toPx())
-                    val nailColor = Color(0xFFE0A44B)
-                    listOf(
+                    val cornerOffsets = listOf(
                         Offset(9.dp.toPx(), boardTop + 9.dp.toPx()),
                         Offset(w - 9.dp.toPx(), boardTop + 9.dp.toPx()),
                         Offset(9.dp.toPx(), boardBottom - 9.dp.toPx()),
                         Offset(w - 9.dp.toPx(), boardBottom - 9.dp.toPx())
-                    ).forEach { drawCircle(color = nailColor, radius = 2.3.dp.toPx(), center = it) }
-                    drawOval(color = theme.treeDark, topLeft = Offset(14.dp.toPx(), boardTop - 4.dp.toPx()), size = Size(12.dp.toPx(), 6.dp.toPx()))
-                    drawOval(color = theme.treeLight, topLeft = Offset(23.dp.toPx(), boardTop - 3.dp.toPx()), size = Size(10.dp.toPx(), 5.dp.toPx()))
-                }
-
-                SignboardBiomeStyle.BAMBOO_JADE -> {
-                    // Segmented bamboo nodes along top/bottom frame + twin jade leaves
-                    for (fx in listOf(0.25f, 0.50f, 0.75f)) {
-                        drawLine(theme.treeLight, Offset(w * fx, boardTop), Offset(w * fx, boardTop + 4.dp.toPx()), strokeWidth = 2.dp.toPx(), cap = StrokeCap.Round)
-                        drawLine(theme.treeLight, Offset(w * fx, boardBottom - 4.dp.toPx()), Offset(w * fx, boardBottom), strokeWidth = 2.dp.toPx(), cap = StrokeCap.Round)
-                    }
-                    drawOval(color = theme.treeLight, topLeft = Offset(w - 30.dp.toPx(), boardTop - 4.dp.toPx()), size = Size(13.dp.toPx(), 5.5.dp.toPx()))
-                    drawOval(color = Color(0xFFFF8FAB), topLeft = Offset(18.dp.toPx(), boardTop - 3.5.dp.toPx()), size = Size(9.dp.toPx(), 6.dp.toPx()))
-                }
-
-                SignboardBiomeStyle.COASTAL_DRIFTWOOD -> {
-                    // Nautical rope knots + coral/seashell accent at top-right
-                    val rope = Color(0xFFD9A05B)
-                    listOf(
-                        Offset(10.dp.toPx(), boardTop + 10.dp.toPx()),
-                        Offset(w - 10.dp.toPx(), boardTop + 10.dp.toPx()),
-                        Offset(10.dp.toPx(), boardBottom - 10.dp.toPx()),
-                        Offset(w - 10.dp.toPx(), boardBottom - 10.dp.toPx())
-                    ).forEach { drawCircle(color = rope, radius = 2.8.dp.toPx(), center = it) }
-                    // Cute coral shell fan on top-right rim
-                    drawArc(
-                        color = theme.propPrimary,
-                        startAngle = 180f,
-                        sweepAngle = 180f,
-                        useCenter = true,
-                        topLeft = Offset(w - 34.dp.toPx(), boardTop - 5.dp.toPx()),
-                        size = Size(16.dp.toPx(), 12.dp.toPx())
                     )
-                }
 
-                SignboardBiomeStyle.ORCHARD_GARDEN -> {
-                    // Cute red tomato / orchard fruit cluster + green calyx leaf on top-left
-                    drawCircle(color = theme.propPrimary, radius = 5.dp.toPx(), center = Offset(22.dp.toPx(), boardTop + 1.dp.toPx()))
-                    drawCircle(color = theme.bannerAccent, radius = 4.dp.toPx(), center = Offset(31.dp.toPx(), boardTop + 2.dp.toPx()))
-                    drawOval(color = theme.treeLight, topLeft = Offset(19.dp.toPx(), boardTop - 5.dp.toPx()), size = Size(11.dp.toPx(), 4.5.dp.toPx()))
-                }
+                    val megalithDiamonds = if (style == SignboardBiomeStyle.PREHISTORIC_MEGALITH) {
+                        val d = 3.2.dp.toPx()
+                        cornerOffsets.map { pt ->
+                            Path().apply {
+                                moveTo(pt.x, pt.y - d); lineTo(pt.x + d, pt.y)
+                                lineTo(pt.x, pt.y + d); lineTo(pt.x - d, pt.y); close()
+                            }
+                        }
+                    } else emptyList()
 
-                SignboardBiomeStyle.SAKURA_BLOSSOM -> {
-                    // Floating 5-petal pink sakura blossoms at top-left & bottom-right corners
-                    listOf(Offset(20.dp.toPx(), boardTop + 2.dp.toPx()), Offset(w - 20.dp.toPx(), boardBottom - 2.dp.toPx())).forEach { c ->
-                        for (i in 0 until 5) {
-                            val a = (i * 72.0) * PI / 180.0
+                    val pagodaBorderStroke = Stroke(width = 1.4.dp.toPx())
+
+                    onDrawBehind {
+                        // 1. Tall Visible Twin Support Posts (26-30dp clear shaft) firmly planted into island ground!
+                        val postW = 11.dp.toPx()
+                        val leftPostX = w * 0.18f
+                        val rightPostX = w * 0.82f - postW
+                        val postHighlight = when (style) {
+                            SignboardBiomeStyle.CYBER_HOLO, SignboardBiomeStyle.UNDERWATER_BIODOME -> theme.bannerAccent
+                            SignboardBiomeStyle.COSMIC_CELESTIAL -> Color(0xFFFFD875)
+                            else -> Color.White.copy(alpha = 0.28f)
+                        }
+                        listOf(leftPostX, rightPostX).forEach { px ->
+                            val footCenterX = px + postW / 2f
+                            val footY = h - 4.dp.toPx()
+
+                            drawOval(
+                                color = Color(0x3C0E2918),
+                                topLeft = Offset(footCenterX - 18.dp.toPx(), footY - 2.dp.toPx()),
+                                size = Size(36.dp.toPx(), 7.dp.toPx())
+                            )
+                            drawRoundRect(
+                                color = postMainColor,
+                                topLeft = Offset(px, boardBottom - 4.dp.toPx()),
+                                size = Size(postW, postHeight + 2.dp.toPx()),
+                                cornerRadius = CornerRadius(3.dp.toPx(), 3.dp.toPx())
+                            )
+                            drawLine(
+                                color = postHighlight,
+                                start = Offset(px + 2.6.dp.toPx(), boardBottom - 1.dp.toPx()),
+                                end = Offset(px + 2.6.dp.toPx(), h - 6.dp.toPx()),
+                                strokeWidth = 1.8.dp.toPx(),
+                                cap = StrokeCap.Round
+                            )
+                            if (style == SignboardBiomeStyle.BAMBOO_JADE) {
+                                for (ry in listOf(boardBottom + 8.dp.toPx(), boardBottom + 18.dp.toPx())) {
+                                    drawLine(
+                                        color = Color(0xFF1A572B),
+                                        start = Offset(px - 1.5.dp.toPx(), ry),
+                                        end = Offset(px + postW + 1.5.dp.toPx(), ry),
+                                        strokeWidth = 2.dp.toPx(),
+                                        cap = StrokeCap.Round
+                                    )
+                                }
+                            }
+                            drawOval(
+                                color = theme.landDark,
+                                topLeft = Offset(footCenterX - 15.dp.toPx(), footY - 5.dp.toPx()),
+                                size = Size(30.dp.toPx(), 9.dp.toPx())
+                            )
+                            drawOval(
+                                color = theme.landTop,
+                                topLeft = Offset(footCenterX - 13.dp.toPx(), footY - 6.5.dp.toPx()),
+                                size = Size(26.dp.toPx(), 7.5.dp.toPx())
+                            )
                             drawCircle(
-                                color = Color(0xFFFFA8C5),
-                                radius = 3.2.dp.toPx(),
-                                center = Offset(c.x + (cos(a) * 3.8.dp.toPx()).toFloat(), c.y + (sin(a) * 3.8.dp.toPx()).toFloat())
+                                color = if (style == SignboardBiomeStyle.SNOW_ALPINE) Color.White else theme.treeLight,
+                                radius = 4.2.dp.toPx(),
+                                center = Offset(footCenterX - 9.dp.toPx(), footY - 4.5.dp.toPx())
+                            )
+                            drawCircle(
+                                color = theme.cliffLight,
+                                radius = 2.6.dp.toPx(),
+                                center = Offset(footCenterX + 10.dp.toPx(), footY - 2.5.dp.toPx())
                             )
                         }
-                        drawCircle(color = Color(0xFFFFE066), radius = 2.dp.toPx(), center = c)
-                    }
-                }
 
-                SignboardBiomeStyle.SNOW_ALPINE -> {
-                    // Scalloped fresh snow-cap drift resting along the top rim of the signboard
-                    val snowDrift = Path().apply {
-                        moveTo(14.dp.toPx(), boardTop + 3.dp.toPx())
-                        quadraticTo(w * 0.22f, boardTop - 8.dp.toPx(), w * 0.38f, boardTop + 1.dp.toPx())
-                        quadraticTo(w * 0.56f, boardTop - 7.dp.toPx(), w * 0.74f, boardTop + 2.dp.toPx())
-                        quadraticTo(w * 0.86f, boardTop - 5.dp.toPx(), w - 14.dp.toPx(), boardTop + 3.dp.toPx())
-                        quadraticTo(w * 0.82f, boardTop + 8.dp.toPx(), w * 0.68f, boardTop + 4.dp.toPx())
-                        quadraticTo(w * 0.45f, boardTop + 9.dp.toPx(), w * 0.26f, boardTop + 4.dp.toPx())
-                        close()
-                    }
-                    drawPath(path = snowDrift, color = Color.White)
-                    drawCircle(color = Color(0xFFB3E5FC), radius = 2.5.dp.toPx(), center = Offset(w - 11.dp.toPx(), boardBottom - 10.dp.toPx()))
-                }
-
-                SignboardBiomeStyle.DESERT_SANDSTONE -> {
-                    val gemColor = theme.bannerAccent
-                    listOf(
-                        Offset(10.dp.toPx(), boardTop + 10.dp.toPx()),
-                        Offset(w - 10.dp.toPx(), boardTop + 10.dp.toPx()),
-                        Offset(10.dp.toPx(), boardBottom - 10.dp.toPx()),
-                        Offset(w - 10.dp.toPx(), boardBottom - 10.dp.toPx())
-                    ).forEach { drawCircle(color = gemColor, radius = 2.6.dp.toPx(), center = it) }
-                }
-
-                SignboardBiomeStyle.PREHISTORIC_MEGALITH -> {
-                    val totemColor = theme.propPrimary
-                    listOf(
-                        Offset(10.dp.toPx(), boardTop + 10.dp.toPx()),
-                        Offset(w - 10.dp.toPx(), boardTop + 10.dp.toPx()),
-                        Offset(10.dp.toPx(), boardBottom - 10.dp.toPx()),
-                        Offset(w - 10.dp.toPx(), boardBottom - 10.dp.toPx())
-                    ).forEach { pt ->
-                        val d = 3.2.dp.toPx()
-                        val diamond = Path().apply {
-                            moveTo(pt.x, pt.y - d); lineTo(pt.x + d, pt.y)
-                            lineTo(pt.x, pt.y + d); lineTo(pt.x - d, pt.y); close()
+                        // 2. Top Roof Crowns for Pagoda / Desert biomes
+                        if (pagodaRoofPath != null) {
+                            drawPath(path = pagodaRoofPath, color = theme.bannerMid)
+                            drawLine(
+                                color = theme.bannerAccent,
+                                start = Offset(w * 0.20f, 3.dp.toPx()),
+                                end = Offset(w * 0.80f, 3.dp.toPx()),
+                                strokeWidth = 2.4.dp.toPx(),
+                                cap = StrokeCap.Round
+                            )
+                        } else if (style == SignboardBiomeStyle.DESERT_SANDSTONE) {
+                            drawRoundRect(
+                                color = theme.cliffLight,
+                                topLeft = Offset(w * 0.34f, 3.dp.toPx()),
+                                size = Size(w * 0.32f, 10.dp.toPx()),
+                                cornerRadius = CornerRadius(4.dp.toPx(), 4.dp.toPx())
+                            )
+                            drawCircle(
+                                color = theme.bannerAccent,
+                                radius = 4.5.dp.toPx(),
+                                center = Offset(w * 0.50f, 6.dp.toPx())
+                            )
                         }
-                        drawPath(path = diamond, color = totemColor)
+
+                        // 3. 3D Bottom Rim Shadow Slab + Outer Frame + Inner Board Face
+                        drawRoundRect(
+                            color = rimColor,
+                            topLeft = Offset(0f, boardTop + 5.dp.toPx()),
+                            size = Size(w, boardH),
+                            cornerRadius = CornerRadius(corner, corner)
+                        )
+                        drawRoundRect(
+                            color = frameColor,
+                            topLeft = Offset(0f, boardTop),
+                            size = Size(w, boardH),
+                            cornerRadius = CornerRadius(corner, corner)
+                        )
+                        val inset = 3.5.dp.toPx()
+                        drawRoundRect(
+                            color = boardFaceColor,
+                            topLeft = Offset(inset, boardTop + inset),
+                            size = Size(w - inset * 2f, boardH - inset * 2f),
+                            cornerRadius = CornerRadius(corner - 3.dp.toPx(), corner - 3.dp.toPx())
+                        )
+
+                        // 4. Per-Biome Corner & Roof Craft Ornaments
+                        when (style) {
+                            SignboardBiomeStyle.MEADOW_WOOD -> {
+                                val grain = Color(0xFFD9B277).copy(alpha = 0.55f)
+                                drawLine(grain, Offset(12.dp.toPx(), boardTop + boardH * 0.36f), Offset(w - 12.dp.toPx(), boardTop + boardH * 0.36f), strokeWidth = 1.2.dp.toPx())
+                                drawLine(grain, Offset(12.dp.toPx(), boardTop + boardH * 0.70f), Offset(w - 12.dp.toPx(), boardTop + boardH * 0.70f), strokeWidth = 1.2.dp.toPx())
+                                val nailColor = Color(0xFFE0A44B)
+                                cornerOffsets.forEach { drawCircle(color = nailColor, radius = 2.3.dp.toPx(), center = it) }
+                                drawOval(color = theme.treeDark, topLeft = Offset(14.dp.toPx(), boardTop - 4.dp.toPx()), size = Size(12.dp.toPx(), 6.dp.toPx()))
+                                drawOval(color = theme.treeLight, topLeft = Offset(23.dp.toPx(), boardTop - 3.dp.toPx()), size = Size(10.dp.toPx(), 5.dp.toPx()))
+                            }
+
+                            SignboardBiomeStyle.BAMBOO_JADE -> {
+                                for (fx in listOf(0.25f, 0.50f, 0.75f)) {
+                                    drawLine(theme.treeLight, Offset(w * fx, boardTop), Offset(w * fx, boardTop + 4.dp.toPx()), strokeWidth = 2.dp.toPx(), cap = StrokeCap.Round)
+                                    drawLine(theme.treeLight, Offset(w * fx, boardBottom - 4.dp.toPx()), Offset(w * fx, boardBottom), strokeWidth = 2.dp.toPx(), cap = StrokeCap.Round)
+                                }
+                                drawOval(color = theme.treeLight, topLeft = Offset(w - 30.dp.toPx(), boardTop - 4.dp.toPx()), size = Size(13.dp.toPx(), 5.5.dp.toPx()))
+                                drawOval(color = Color(0xFFFF8FAB), topLeft = Offset(18.dp.toPx(), boardTop - 3.5.dp.toPx()), size = Size(9.dp.toPx(), 6.dp.toPx()))
+                            }
+
+                            SignboardBiomeStyle.COASTAL_DRIFTWOOD -> {
+                                val rope = Color(0xFFD9A05B)
+                                cornerOffsets.forEach { drawCircle(color = rope, radius = 2.8.dp.toPx(), center = it) }
+                                drawArc(
+                                    color = theme.propPrimary,
+                                    startAngle = 180f,
+                                    sweepAngle = 180f,
+                                    useCenter = true,
+                                    topLeft = Offset(w - 34.dp.toPx(), boardTop - 5.dp.toPx()),
+                                    size = Size(16.dp.toPx(), 12.dp.toPx())
+                                )
+                            }
+
+                            SignboardBiomeStyle.ORCHARD_GARDEN -> {
+                                drawCircle(color = theme.propPrimary, radius = 5.dp.toPx(), center = Offset(22.dp.toPx(), boardTop + 1.dp.toPx()))
+                                drawCircle(color = theme.bannerAccent, radius = 4.dp.toPx(), center = Offset(31.dp.toPx(), boardTop + 2.dp.toPx()))
+                                drawOval(color = theme.treeLight, topLeft = Offset(19.dp.toPx(), boardTop - 5.dp.toPx()), size = Size(11.dp.toPx(), 4.5.dp.toPx()))
+                            }
+
+                            SignboardBiomeStyle.SAKURA_BLOSSOM -> {
+                                listOf(Offset(20.dp.toPx(), boardTop + 2.dp.toPx()), Offset(w - 20.dp.toPx(), boardBottom - 2.dp.toPx())).forEach { c ->
+                                    for (i in 0 until 5) {
+                                        val a = (i * 72.0) * PI / 180.0
+                                        drawCircle(
+                                            color = Color(0xFFFFA8C5),
+                                            radius = 3.2.dp.toPx(),
+                                            center = Offset(c.x + (cos(a) * 3.8.dp.toPx()).toFloat(), c.y + (sin(a) * 3.8.dp.toPx()).toFloat())
+                                        )
+                                    }
+                                    drawCircle(color = Color(0xFFFFE066), radius = 2.dp.toPx(), center = c)
+                                }
+                            }
+
+                            SignboardBiomeStyle.SNOW_ALPINE -> {
+                                snowDriftPath?.let { drawPath(path = it, color = Color.White) }
+                                drawCircle(color = Color(0xFFB3E5FC), radius = 2.5.dp.toPx(), center = Offset(w - 11.dp.toPx(), boardBottom - 10.dp.toPx()))
+                            }
+
+                            SignboardBiomeStyle.DESERT_SANDSTONE -> {
+                                val gemColor = theme.bannerAccent
+                                cornerOffsets.forEach { drawCircle(color = gemColor, radius = 2.6.dp.toPx(), center = it) }
+                            }
+
+                            SignboardBiomeStyle.PREHISTORIC_MEGALITH -> {
+                                val totemColor = theme.propPrimary
+                                megalithDiamonds.forEach { drawPath(path = it, color = totemColor) }
+                            }
+
+                            SignboardBiomeStyle.IMPERIAL_PAGODA -> {
+                                val gInset = 6.5.dp.toPx()
+                                drawRoundRect(
+                                    color = theme.bannerAccent.copy(alpha = 0.72f),
+                                    topLeft = Offset(gInset, boardTop + gInset),
+                                    size = Size(w - gInset * 2f, boardH - gInset * 2f),
+                                    cornerRadius = CornerRadius(corner - 5.dp.toPx(), corner - 5.dp.toPx()),
+                                    style = pagodaBorderStroke
+                                )
+                            }
+
+                            SignboardBiomeStyle.STEAMPUNK_BRASS -> {
+                                val rivetColor = theme.bannerAccent
+                                cornerOffsets.forEach { drawCircle(color = rivetColor, radius = 2.6.dp.toPx(), center = it) }
+                                val gearC = Offset(w - 16.dp.toPx(), boardTop + 2.dp.toPx())
+                                drawCircle(color = Color(0xFFD99A2B), radius = 7.dp.toPx(), center = gearC)
+                                drawCircle(color = boardFaceColor, radius = 3.dp.toPx(), center = gearC)
+                            }
+
+                            SignboardBiomeStyle.CYBER_HOLO -> {
+                                val circuit = theme.bannerAccent.copy(alpha = 0.80f)
+                                drawLine(circuit, Offset(12.dp.toPx(), boardTop + 7.dp.toPx()), Offset(34.dp.toPx(), boardTop + 7.dp.toPx()), strokeWidth = 1.6.dp.toPx(), cap = StrokeCap.Round)
+                                drawLine(circuit, Offset(w - 34.dp.toPx(), boardBottom - 7.dp.toPx()), Offset(w - 12.dp.toPx(), boardBottom - 7.dp.toPx()), strokeWidth = 1.6.dp.toPx(), cap = StrokeCap.Round)
+                                drawCircle(color = Color.White, radius = 2.5.dp.toPx(), center = Offset(37.dp.toPx(), boardTop + 7.dp.toPx()))
+                                drawCircle(color = Color.White, radius = 2.5.dp.toPx(), center = Offset(w - 37.dp.toPx(), boardBottom - 7.dp.toPx()))
+                            }
+
+                            SignboardBiomeStyle.UNDERWATER_BIODOME -> {
+                                drawCircle(color = Color(0x887FFFD4), radius = 4.dp.toPx(), center = Offset(18.dp.toPx(), boardTop + 3.dp.toPx()))
+                                drawCircle(color = Color(0xAA7FFFD4), radius = 2.5.dp.toPx(), center = Offset(26.dp.toPx(), boardTop - 2.dp.toPx()))
+                                drawCircle(color = Color(0xFFFF85A1), radius = 3.2.dp.toPx(), center = Offset(w - 18.dp.toPx(), boardBottom - 4.dp.toPx()))
+                            }
+
+                            SignboardBiomeStyle.COSMIC_CELESTIAL -> {
+                                val starColor = Color(0xFFFFE082)
+                                val r = 4.dp.toPx()
+                                cornerOffsets.forEach { pt ->
+                                    drawLine(starColor, Offset(pt.x - r, pt.y), Offset(pt.x + r, pt.y), strokeWidth = 1.5.dp.toPx(), cap = StrokeCap.Round)
+                                    drawLine(starColor, Offset(pt.x, pt.y - r), Offset(pt.x, pt.y + r), strokeWidth = 1.5.dp.toPx(), cap = StrokeCap.Round)
+                                }
+                            }
+                        }
                     }
                 }
-
-                SignboardBiomeStyle.IMPERIAL_PAGODA -> {
-                    val gInset = 6.5.dp.toPx()
-                    drawRoundRect(
-                        color = theme.bannerAccent.copy(alpha = 0.72f),
-                        topLeft = Offset(gInset, boardTop + gInset),
-                        size = Size(w - gInset * 2f, boardH - gInset * 2f),
-                        cornerRadius = CornerRadius(corner - 5.dp.toPx(), corner - 5.dp.toPx()),
-                        style = Stroke(width = 1.4.dp.toPx())
-                    )
-                }
-
-                SignboardBiomeStyle.STEAMPUNK_BRASS -> {
-                    val rivetColor = theme.bannerAccent
-                    listOf(
-                        Offset(10.dp.toPx(), boardTop + 10.dp.toPx()),
-                        Offset(w - 10.dp.toPx(), boardTop + 10.dp.toPx()),
-                        Offset(10.dp.toPx(), boardBottom - 10.dp.toPx()),
-                        Offset(w - 10.dp.toPx(), boardBottom - 10.dp.toPx())
-                    ).forEach { drawCircle(color = rivetColor, radius = 2.6.dp.toPx(), center = it) }
-                    val gearC = Offset(w - 16.dp.toPx(), boardTop + 2.dp.toPx())
-                    drawCircle(color = Color(0xFFD99A2B), radius = 7.dp.toPx(), center = gearC)
-                    drawCircle(color = boardFaceColor, radius = 3.dp.toPx(), center = gearC)
-                }
-
-                SignboardBiomeStyle.CYBER_HOLO -> {
-                    val circuit = theme.bannerAccent.copy(alpha = 0.80f)
-                    drawLine(circuit, Offset(12.dp.toPx(), boardTop + 7.dp.toPx()), Offset(34.dp.toPx(), boardTop + 7.dp.toPx()), strokeWidth = 1.6.dp.toPx(), cap = StrokeCap.Round)
-                    drawLine(circuit, Offset(w - 34.dp.toPx(), boardBottom - 7.dp.toPx()), Offset(w - 12.dp.toPx(), boardBottom - 7.dp.toPx()), strokeWidth = 1.6.dp.toPx(), cap = StrokeCap.Round)
-                    drawCircle(color = Color.White, radius = 2.5.dp.toPx(), center = Offset(37.dp.toPx(), boardTop + 7.dp.toPx()))
-                    drawCircle(color = Color.White, radius = 2.5.dp.toPx(), center = Offset(w - 37.dp.toPx(), boardBottom - 7.dp.toPx()))
-                }
-
-                SignboardBiomeStyle.UNDERWATER_BIODOME -> {
-                    // Glowing aqua bubbles & coral sparkle
-                    drawCircle(color = Color(0x887FFFD4), radius = 4.dp.toPx(), center = Offset(18.dp.toPx(), boardTop + 3.dp.toPx()))
-                    drawCircle(color = Color(0xAA7FFFD4), radius = 2.5.dp.toPx(), center = Offset(26.dp.toPx(), boardTop - 2.dp.toPx()))
-                    drawCircle(color = Color(0xFFFF85A1), radius = 3.2.dp.toPx(), center = Offset(w - 18.dp.toPx(), boardBottom - 4.dp.toPx()))
-                }
-
-                SignboardBiomeStyle.COSMIC_CELESTIAL -> {
-                    val starColor = Color(0xFFFFE082)
-                    listOf(
-                        Offset(11.dp.toPx(), boardTop + 11.dp.toPx()),
-                        Offset(w - 11.dp.toPx(), boardTop + 11.dp.toPx()),
-                        Offset(11.dp.toPx(), boardBottom - 11.dp.toPx()),
-                        Offset(w - 11.dp.toPx(), boardBottom - 11.dp.toPx())
-                    ).forEach { pt ->
-                        val r = 4.dp.toPx()
-                        drawLine(starColor, Offset(pt.x - r, pt.y), Offset(pt.x + r, pt.y), strokeWidth = 1.5.dp.toPx(), cap = StrokeCap.Round)
-                        drawLine(starColor, Offset(pt.x, pt.y - r), Offset(pt.x, pt.y + r), strokeWidth = 1.5.dp.toPx(), cap = StrokeCap.Round)
-                    }
-                }
-            }
-        }
+        )
 
         // Foreground Signboard Content: Clean 2-line layout (ONLY Bab Number + Short Theme!)
         Row(
