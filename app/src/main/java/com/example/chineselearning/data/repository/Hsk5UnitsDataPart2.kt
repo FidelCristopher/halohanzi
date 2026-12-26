@@ -1952,6 +1952,198 @@ val hsk5UnitsPart2: List<UnitCourse> by lazy {
                     exercisesPart2 = bab165Stage5Part2Exercises
                 )
             )
+        ),
+        UnitCourse(
+            id = "unit_166",
+            unitNumber = 166,
+            title = "Kota, Desa, Infrastruktur & Tata Ruang Publik",
+            subtitle = "Pembuka Modul Makro 7: tata kota, gedung bertingkat, fasilitas umum, komunitas, dan pedesaan HSK 5",
+            bannerTitle = "Kota & Komunitas",
+            emoji = "🏙️",
+            level = "Level 166 (HSK 5)",
+            story = stories.getOrElse(165) { stories.first() },
+            nodes = listOf(
+                PathNode("u166_n1", "Kota, Langkah & Gedung", Color(0xFF0F766E), NodeIconType.CAP, isCompleted = false, lessonId = "u166_l1"),
+                PathNode("u166_n2", "Cakupan, Kampung & Alun-alun", Color(0xFF0F766E), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u166_l2"),
+                PathNode("u166_n3", "Luas, Mendirikan & Pembangunan", Color(0xFF0F766E), NodeIconType.CAP, isCompleted = false, lessonId = "u166_l3"),
+                PathNode("u166_n4", "Arsitektur, Pejalan & Wilayah", Color(0xFF0F766E), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u166_l4"),
+                PathNode("u166_n5", "Komunitas, Fasilitas & Desa", Color(0xFF0F766E), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u166_l5"),
+                PathNode("u166_n6", "Kuis Cerita Bab 166", Color(0xFF0F766E), NodeIconType.BOOK, isCompleted = false, lessonId = "u166_l1"),
+                PathNode("u166_n7", "Review & Checkpoint Bab 166", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u166_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u166_l1",
+                    title = "Wilayah Kota, Bau, Tindakan & Gedung Bertingkat",
+                    subtitle = "Kosakata 城区, 臭, 措施, dan 大厦",
+                    grammarNote = "Tata ruang perkotaan: 城区 (chéngqū - wilayah perkotaan), 臭 (chòu - berbau tidak sedap), 措施 (cuòshī - langkah/tindakan), 大厦 (dàshà - gedung bertingkat).",
+                    newWords = listOf(
+                        Word("w166_1", "城区", "chéngqū", "Wilayah perkotaan", "Benda", "老城区的历史建筑得到了很好的保护。", "Lǎo chéngqū de lìshǐ jiànzhù dédào le hěn hǎo de bǎohù.", "Bangunan bersejarah di wilayah kota tua mendapatkan perlindungan yang sangat baik."),
+                        Word("w166_2", "臭", "chòu", "Bau / berbau tidak sedap", "Sifat", "垃圾箱必须及时清理，否则夏天会发臭。", "Lājīxiāng bìxū jíshí qīnglǐ, fǒuzé xiàtiān huì fāchòu.", "Tempat sampah harus segera dibersihkan, kalau tidak akan berbau saat musim panas."),
+                        Word("w166_3", "措施", "cuòshī", "Langkah / tindakan", "Benda", "市政府采取了有效措施来缓解交通拥堵。", "Shì zhèngfǔ cǎiqǔ le yǒuxiào cuòshī lái huǎnjiě jiāotōng yōngdǔ.", "Pemerintah kota mengambil langkah efektif untuk mengurai kemacetan lalu lintas."),
+                        Word("w166_4", "大厦", "dàshà", "Gedung bertingkat", "Benda", "市中心新建的商业大厦高达六十层。", "Shìzhōngxīn xīnjiàn de shāngyè dàshà gāodá liùshí céng.", "Gedung komersial bertingkat yang baru dibangun di pusat kota mencapai enam puluh lantai.")
+                    ),
+                    exercises = bab166Stage1Part1Exercises,
+                    exercisesPart1 = bab166Stage1Part1Exercises,
+                    exercisesPart2 = bab166Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u166_l2",
+                    title = "Sendirian, Cakupan, Kampung Halaman & Alun-alun",
+                    subtitle = "Kosakata 单独, 范围, 故乡, dan 广场",
+                    grammarNote = "Ruang & lingkungan: 单独 (dāndú - sendirian/terpisah), 范围 (fànwéi - cakupan/jangkauan), 故乡 (gùxiāng - kampung halaman), 广场 (guǎngchǎng - alun-alun).",
+                    newWords = listOf(
+                        Word("w166_5", "单独", "dāndú", "Sendirian / terpisah", "Keterangan", "这座住宅小区为居民设置了单独的健身区。", "Zhè zuò zhùzhái xiǎoqū wèi jūmín shèzhì le dāndú de jiànshēnqū.", "Kompleks perumahan ini menyediakan area kebugaran terpisah bagi warga."),
+                        Word("w166_6", "范围", "fànwéi", "Cakupan / jangkauan", "Benda", "这趟免费接驳车的服务范围覆盖整个城区。", "Zhè tàng miǎnfèi jiēbóchē de fúwù fànwéi fùgài zhěnggè chéngqū.", "Jangkauan layanan bus antar-jemput gratis ini mencakup seluruh wilayah perkotaan."),
+                        Word("w166_7", "故乡", "gùxiāng", "Kampung halaman", "Benda", "无论走到哪里，我都深深思念着我的故乡。", "Wúlùn zǒu dào nǎlǐ, wǒ dōu shēnshēn sīniàn zhe wǒ de gùxiāng.", "Ke mana pun saya pergi, saya selalu sangat merindukan kampung halaman saya."),
+                        Word("w166_8", "广场", "guǎngchǎng", "Alun-alun / lapangan", "Benda", "每到傍晚，许多市民在文化广场散步锻炼。", "Měi dào bàngwǎn, xǔduō shìmín zài wénhuà guǎngchǎng sànbù duànliàn.", "Setiap menjelang senja, banyak warga berjalan santai dan berolahraga di alun-alun budaya.")
+                    ),
+                    exercises = bab166Stage2Part1Exercises,
+                    exercisesPart1 = bab166Stage2Part1Exercises,
+                    exercisesPart2 = bab166Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u166_l3",
+                    title = "Luas, Membangun, Mendirikan & Pembangunan",
+                    subtitle = "Kosakata 广泛, 建, 建立, dan 建设",
+                    grammarNote = "Pembangunan infrastruktur: 广泛 (guǎngfàn - luas/meluas), 建 (jiàn - membangun), 建立 (jiànlì - mendirikan/membangun), 建设 (jiànshè - pembangunan).",
+                    newWords = listOf(
+                        Word("w166_9", "广泛", "guǎngfàn", "Luas / meluas", "Sifat", "绿色能源在现代城市中得到了广泛的应用。", "Lǜsè néngyuán zài xiàndài chéngshì zhōng dédào le guǎngfàn de yìngyòng.", "Energi hijau telah diterapkan secara luas di kota-kota modern."),
+                        Word("w166_10", "建", "jiàn", "Membangun", "Kerja", "河岸边计划今年新建一座步行桥。", "Hé'àn biān jìhuà jīnnián xīnjiàn yí zuò bùxíngqiáo.", "Di tepi sungai direncanakan membangun sebuah jembatan pejalan kaki baru tahun ini."),
+                        Word("w166_11", "建立", "jiànlì", "Mendirikan / membangun", "Kerja", "社区建立了一套完善的垃圾分类制度。", "Shèqū jiànlì le yí tào wánshàn de lājī fēnlèi zhìdù.", "Komunitas telah membangun sistem pemilahan sampah yang lengkap."),
+                        Word("w166_12", "建设", "jiànshè", "Pembangunan", "Kerja / Benda", "加强基础设施建设能够提升居民的幸福感。", "Jiāqiáng jīchǔ shèshī jiànshè nénggòu tíshēng jūmín de xìngfúgǎn.", "Memperkuat pembangunan infrastruktur dapat meningkatkan rasa bahagia warga.")
+                    ),
+                    exercises = bab166Stage3Part1Exercises,
+                    exercisesPart1 = bab166Stage3Part1Exercises,
+                    exercisesPart2 = bab166Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u166_l4",
+                    title = "Arsitektur, Pejalan Kaki, Tersesat & Wilayah",
+                    subtitle = "Kosakata 建筑, 路人, 迷路, dan 区域",
+                    grammarNote = "Navigasi kota: 建筑 (jiànzhù - arsitektur/bangunan), 路人 (lùrén - pejalan kaki), 迷路 (mílù - tersesat), 区域 (qūyù - wilayah/zona).",
+                    newWords = listOf(
+                        Word("w166_13", "建筑", "jiànzhù", "Arsitektur / bangunan", "Benda", "这座博物馆的建筑风格融合了传统与现代元素。", "Zhè zuò bówùguǎn de jiànzhù fēnggé rónghé le chuántǒng yǔ xiàndài yuánsù.", "Gaya arsitektur museum ini memadukan unsur tradisional dan modern."),
+                        Word("w166_14", "路人", "lùrén", "Pejalan kaki", "Benda", "热心的路人帮我指出了前往地铁站的方向。", "Rèxīn de lùrén bāng wǒ zhǐchū le qiánwǎng dìtiězhàn de fāngxiàng.", "Pejalan kaki yang ramah membantu menunjukkan arah menuju stasiun kereta bawah tanah."),
+                        Word("w166_15", "迷路", "mílù", "Tersesat", "Kerja", "老街的小巷很多，第一次来的游客容易迷路。", "Lǎojiē de xiǎoxiàng hěn duō, dì yī cì lái de yóukè róngyì mílù.", "Gang-gang kecil di jalan tua sangat banyak, wisatawan yang baru datang mudah tersesat."),
+                        Word("w166_16", "区域", "qūyù", "Wilayah / zona", "Benda", "医院周边区域全天禁止车辆鸣笛。", "Yīyuàn zhōubiān qūyù quántiān jìnzhǐ chēliàng míngdí.", "Zona sekitar rumah sakit melarang kendaraan membunyikan klakson sepanjang hari.")
+                    ),
+                    exercises = bab166Stage4Part1Exercises,
+                    exercisesPart1 = bab166Stage4Part1Exercises,
+                    exercisesPart2 = bab166Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u166_l5",
+                    title = "Komunitas, Fasilitas Umum, Desa & Pedesaan",
+                    subtitle = "Kosakata 社区, 设施, 乡, dan 乡村",
+                    grammarNote = "Kehidupan komunitas & desa: 社区 (shèqū - komunitas), 设施 (shèshī - fasilitas), 乡 (xiāng - desa/kampung), 乡村 (xiāngcūn - pedesaan).",
+                    newWords = listOf(
+                        Word("w166_17", "社区", "shèqū", "Komunitas / lingkungan", "Benda", "社区中心经常组织邻里互助和文化讲座。", "Shèqū zhōngxīn jīngcháng zǔzhī línlǐ hùzhù hé wénhuà jiǎngzuò.", "Pusat komunitas sering menyelenggarakan kegiatan saling membantu antar-tetangga dan kuliah budaya."),
+                        Word("w166_18", "设施", "shèshī", "Fasilitas", "Benda", "公园里的公共体育设施免费向市民开放。", "Gōngyuán lǐ de gōnggòng tǐyù shèshī miǎnfèi xiàng shìmín kāifàng.", "Fasilitas olahraga umum di taman dibuka gratis untuk warga."),
+                        Word("w166_19", "乡", "xiāng", "Desa / kampung", "Benda", "春节期间，在外打拼的年轻人纷纷返乡团聚。", "Chūnjié qījiān, zàiwài dǎpīn de niánqīngrén fēnfēn fǎnxiāng tuánjù.", "Selama Tahun Baru Imlek, anak muda yang merantau berbondong-bondong pulang kampung berkumpul."),
+                        Word("w166_20", "乡村", "xiāngcūn", "Pedesaan", "Benda", "随着道路修通，这片美丽乡村的旅游业蓬勃发展。", "Suízhe dàolù xiūtōng, zhè piàn měilì xiāngcūn de lǚyóuyè péngbó fāzhǎn.", "Seiring terhubungnya jalan, pariwisata di kawasan pedesaan indah ini berkembang pesat.")
+                    ),
+                    exercises = bab166Stage5Part1Exercises,
+                    exercisesPart1 = bab166Stage5Part1Exercises,
+                    exercisesPart2 = bab166Stage5Part2Exercises
+                )
+            )
+        ),
+        UnitCourse(
+            id = "unit_167",
+            unitNumber = 167,
+            title = "Transportasi, Lalu Lintas & Perjalanan Jauh",
+            subtitle = "Berjalan kaki, kendaraan, pilot, kereta api, rute, jadwal perjalanan, dan transportasi HSK 5",
+            bannerTitle = "Transportasi & Rute",
+            emoji = "🚄",
+            level = "Level 167 (HSK 5)",
+            story = stories.getOrElse(166) { stories.first() },
+            nodes = listOf(
+                PathNode("u167_n1", "Jalan Kaki, Kendaraan & Terbang", Color(0xFF0F766E), NodeIconType.CAP, isCompleted = false, lessonId = "u167_l1"),
+                PathNode("u167_n2", "Pilot, Mengemudi & Kereta Api", Color(0xFF0F766E), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u167_l2"),
+                PathNode("u167_n3", "Rute, Biro Wisata & Rel Kereta", Color(0xFF0F766E), NodeIconType.CAP, isCompleted = false, lessonId = "u167_l3"),
+                PathNode("u167_n4", "Berjaga-jaga, Jalur & Jadwal", Color(0xFF0F766E), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u167_l4"),
+                PathNode("u167_n5", "Berjalan, Logistik & Daring", Color(0xFF0F766E), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u167_l5"),
+                PathNode("u167_n6", "Kuis Cerita Bab 167", Color(0xFF0F766E), NodeIconType.BOOK, isCompleted = false, lessonId = "u167_l1"),
+                PathNode("u167_n7", "Review & Checkpoint Bab 167", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u167_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u167_l1",
+                    title = "Jalan Kaki, Kendaraan, Pemilik Mobil & Penerbangan",
+                    subtitle = "Kosakata 步行, 车辆, 车主, dan 飞行",
+                    grammarNote = "Mobilitas modern: 步行 (bùxíng - berjalan kaki), 车辆 (chēliàng - kendaraan), 车主 (chēzhǔ - pemilik kendaraan), 飞行 (fēixíng - terbang/penerbangan).",
+                    newWords = listOf(
+                        Word("w167_1", "步行", "bùxíng", "Berjalan kaki", "Kerja", "从这里到地铁站步行只要十分钟。", "Cóng zhèlǐ dào dìtiězhàn bùxíng zhǐyào shí fēnzhōng.", "Dari sini ke stasiun kereta bawah tanah hanya butuh sepuluh menit berjalan kaki."),
+                        Word("w167_2", "车辆", "chēliàng", "Kendaraan", "Benda", "早高峰期间这条路上的车辆非常多。", "Zǎo gāofēng qījiān zhè tiáo lùshang de chēliàng fēicháng duō.", "Selama jam sibuk pagi, kendaraan di jalan ini sangat banyak."),
+                        Word("w167_3", "车主", "chēzhǔ", "Pemilik kendaraan", "Benda", "请那位白色汽车的车主马上移一下车。", "Qǐng nà wèi báisè qìchē de chēzhǔ mǎshàng yí yíxià chē.", "Mohon pemilik mobil putih itu segera memindahkan kendaraannya."),
+                        Word("w167_4", "飞行", "fēixíng", "Terbang / penerbangan", "Kerja", "这架飞机已经平稳飞行了三个小时。", "Zhè jià fēijī yǐjīng píngwěn fēixíng le sān gè xiǎoshí.", "Pesawat ini sudah terbang dengan stabil selama tiga jam.")
+                    ),
+                    exercises = bab167Stage1Part1Exercises,
+                    exercisesPart1 = bab167Stage1Part1Exercises,
+                    exercisesPart2 = bab167Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u167_l2",
+                    title = "Pilot, Mengemudi, Lebih Lanjut & Kereta Api",
+                    subtitle = "Kosakata 飞行员, 驾驶, 进一步, dan 列车",
+                    grammarNote = "Keselamatan transportasi: 飞行员 (fēixíngyuán - pilot), 驾驶 (jiàshǐ - mengemudi), 进一步 (jìnyíbù - lebih lanjut), 列车 (lièchē - kereta api).",
+                    newWords = listOf(
+                        Word("w167_5", "飞行员", "fēixíngyuán", "Pilot", "Benda", "他从小的梦想就是成为一名优秀的飞行员。", "Tā cóngxiǎo de mèngxiǎng jiùshì chéngwéi yì míng yōuxiù de fēixíngyuán.", "Impiannya sejak kecil adalah menjadi seorang pilot yang hebat."),
+                        Word("w167_6", "驾驶", "jiàshǐ", "Mengemudi", "Kerja", "疲劳驾驶是非常危险的行为，必须严禁。", "Píláo jiàshǐ shì fēicháng wēixiǎn de xíngwéi, bìxū yánjìn.", "Mengemudi dalam keadaan lelah adalah perilaku yang sangat berbahaya dan harus dilarang keras."),
+                        Word("w167_7", "进一步", "jìnyíbù", "Lebih lanjut", "Keterangan", "我们需要进一步完善城市的交通网络。", "Wǒmen xūyào jìnyíbù wánshàn chéngshì de jiāotōng wǎngluò.", "Kita perlu menyempurnakan jaringan transportasi kota lebih lanjut."),
+                        Word("w167_8", "列车", "lièchē", "Kereta api", "Benda", "开往上海的高速列车马上就要发车了。", "Kāiwǎng Shànghǎi de gāosù lièchē mǎshàng jiù yào fāchē le.", "Kereta api cepat tujuan Shanghai akan segera berangkat.")
+                    ),
+                    exercises = bab167Stage2Part1Exercises,
+                    exercisesPart1 = bab167Stage2Part1Exercises,
+                    exercisesPart2 = bab167Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u167_l3",
+                    title = "Rute, Biro Perjalanan, Input Data & Rel Kereta",
+                    subtitle = "Kosakata 路线, 旅行社, 输入, dan 铁路",
+                    grammarNote = "Perencanaan perjalanan: 路线 (lùxiàn - rute/jalur), 旅行社 (lǚxíngshè - biro perjalanan), 输入 (shūrù - memasukkan/input), 铁路 (tiělù - rel kereta api).",
+                    newWords = listOf(
+                        Word("w167_9", "路线", "lùxiàn", "Rute / jalur", "Benda", "出发前我们在地图上规划了最佳路线。", "Chūfā qián wǒmen zài dìtú shàng guīhuà le zuìjiā lùxiàn.", "Sebelum berangkat, kami merencanakan rute terbaik di peta."),
+                        Word("w167_10", "旅行社", "lǚxíngshè", "Biro perjalanan", "Benda", "这家旅行社的服务热情周到，口碑很好。", "Zhè jiā lǚxíngshè de fúwù rèqíng zhōudào, kǒubēi hěn hǎo.", "Pelayanan biro perjalanan ini ramah dan teliti, reputasinya sangat baik."),
+                        Word("w167_11", "输入", "shūrù", "Memasukkan / input", "Kerja", "请在导航软件中输入目的地的地址。", "Qǐng zài dǎoháng ruǎnjiàn zhōng shūrù mùdìdì de dìzhǐ.", "Silakan masukkan alamat tujuan di aplikasi navigasi."),
+                        Word("w167_12", "铁路", "tiělù", "Rel kereta api", "Benda", "这条新建的高速铁路缩短了两地的距离。", "Zhè tiáo xīn jiàn de gāosù tiělù suōduǎn le liǎng dì de jùlí.", "Jalur rel kereta cepat yang baru dibangun ini memperpendek jarak kedua daerah.")
+                    ),
+                    exercises = bab167Stage3Part1Exercises,
+                    exercisesPart1 = bab167Stage3Part1Exercises,
+                    exercisesPart2 = bab167Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u167_l4",
+                    title = "Berjaga-jaga, Jalur, Jadwal Perjalanan & Melaju",
+                    subtitle = "Kosakata 万一, 线路, 行程, dan 行驶",
+                    grammarNote = "Antisipasi & jadwal: 万一 (wànyī - kalau-kalau), 线路 (xiànlù - jalur/lintasan), 行程 (xíngchéng - jadwal perjalanan), 行驶 (xíngshǐ - melaju/berkendara).",
+                    newWords = listOf(
+                        Word("w167_13", "万一", "wànyī", "Kalau-kalau / berjaga-jaga", "Hubung", "带上雨伞吧，万一下午突然下雨呢。", "Dài shàng yǔsǎn ba, wànyī xiàwǔ tūrán xiàyǔ ne.", "Bawalah payung, kalau-kalau sore nanti tiba-tiba hujan."),
+                        Word("w167_14", "线路", "xiànlù", "Jalur / lintasan", "Benda", "这条公交线路经过火车站和市中心。", "Zhè tiáo gōngjiāo xiànlù jīngguò huǒchēzhàn hé shìzhōngxīn.", "Jalur bus kota ini melewati stasiun kereta api dan pusat kota."),
+                        Word("w167_15", "行程", "xíngchéng", "Jadwal perjalanan", "Benda", "因为航班延误，我们不得不调整后续行程。", "Yīnwèi hángbān yánwù, wǒmen bùdébù tiáozhěng hòuxù xíngchéng.", "Karena penerbangan tertunda, kami terpaksa menyesuaikan jadwal perjalanan berikutnya."),
+                        Word("w167_16", "行驶", "xíngshǐ", "Melaju / berkendara", "Kerja", "汽车在宽阔的高速公路上平稳行驶。", "Qìchē zài kuānkuò de gāosù gōnglù shàng píngwěn xíngshǐ.", "Mobil melaju dengan stabil di atas jalan tol yang lebar.")
+                    ),
+                    exercises = bab167Stage4Part1Exercises,
+                    exercisesPart1 = bab167Stage4Part1Exercises,
+                    exercisesPart2 = bab167Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u167_l5",
+                    title = "Berjalan, Mengangkut, Transportasi & Daring",
+                    subtitle = "Kosakata 行走, 运, 运输, dan 在线",
+                    grammarNote = "Logistik & layanan daring: 行走 (xíngzǒu - berjalan), 运 (yùn - mengangkut), 运输 (yùnshū - transportasi/pengangkutan), 在线 (zàixiàn - daring/online).",
+                    newWords = listOf(
+                        Word("w167_17", "行走", "xíngzǒu", "Berjalan", "Kerja", "大雪过后路面很滑，行走时要格外小心。", "Dàxuě guòhòu lùmiàn hěn huá, xíngzǒu shí yào géwài xiǎoxīn.", "Setelah salju lebat, permukaan jalan sangat licin; berhati-hatilah saat berjalan."),
+                        Word("w167_18", "运", "yùn", "Mengangkut", "Kerja", "这批救援物资已经连夜运往灾区。", "Zhè pī jiùyuán wùzī yǐjīng liányè yùn wǎng zāiqū.", "Pasokan bantuan ini telah diangkut sepanjang malam menuju daerah bencana."),
+                        Word("w167_19", "运输", "yùnshū", "Transportasi / pengangkutan", "Kerja / Benda", "冷链运输保证了新鲜食材的品质安全。", "Lěngliàn yùnshū bǎozhèng le xīnxiān shícái de pǐnzhì ānquán.", "Pengangkutan rantai dingin menjamin keamanan kualitas bahan makanan segar."),
+                        Word("w167_20", "在线", "zàixiàn", "Daring / online", "Sifat", "现在买火车票非常方便，直接在线选座就行。", "Xiànzài mǎi huǒchēpiào fēicháng fāngbiàn, zhíjiē zàixiàn xuǎnzuò jiùxíng.", "Sekarang membeli tiket kereta sangat praktis, cukup pilih kursi secara daring.")
+                    ),
+                    exercises = bab167Stage5Part1Exercises,
+                    exercisesPart1 = bab167Stage5Part1Exercises,
+                    exercisesPart2 = bab167Stage5Part2Exercises
+                )
+            )
         )
     )
 }
