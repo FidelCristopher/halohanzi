@@ -1948,6 +1948,198 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                     exercisesPart2 = bab125Stage5Part2Exercises
                 )
             )
+        ),
+        UnitCourse(
+            id = "unit_126",
+            unitNumber = 126,
+            title = "Anatomi Tubuh & Pancaindra Manusia",
+            subtitle = "Punggung, otak, otot, tubuh manusia, jari tangan, lambung, gigi, dan pinggang",
+            bannerTitle = "Anatomi & Tubuh Manusia",
+            emoji = "",
+            level = "Level 126 (HSK 5)",
+            story = LearningRepository.stories.first(),
+            nodes = listOf(
+                PathNode("u126_n1", "Punggung, Otak & Menunduk", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u126_l1"),
+                PathNode("u126_n2", "Lembaga, Robot, Otot & Bangun", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u126_l2"),
+                PathNode("u126_n3", "Di Dalam, Menuju & Tubuh Manusia", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u126_l3"),
+                PathNode("u126_n4", "Polos, Batu, Jari & Akhiran", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u126_l4"),
+                PathNode("u126_n5", "Pulang Pergi, Lambung, Gigi & Pinggang", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u126_l5"),
+                PathNode("u126_n6", "Kuis Cerita Bab 126", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u126_l1"),
+                PathNode("u126_n7", "Review & Checkpoint Bab 126", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u126_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u126_l1",
+                    title = "Punggung, Dukungan, Otak & Kebiasaan Postur",
+                    subtitle = "Kosakata 背, 背后, 大脑, dan 低头",
+                    grammarNote = "Anatomi & fokus: 背 (bèi - punggung/menghafal), 背后 (bèihòu - di belakang), 大脑 (dànǎo - otak), 低头 (dītóu - menundukkan kepala).",
+                    newWords = listOf(
+                        Word("w126_1", "背", "bèi", "Punggung / menghafal", "Kata Benda", "长期伏案工作容易引起肩膀和后背酸痛。", "Chángqī fú'àn gōngzuò róngyì yǐnqǐ jiānbǎng hé hòu bèi suāntòng.", "Bekerja membungkuk di meja dalam waktu lama mudah menyebabkan bahu dan punggung pegal.", hskLevel = 5),
+                        Word("w126_2", "背后", "bèihòu", "Di belakang", "Kata Benda", "每一份耀眼成绩的背后都凝聚着辛勤汗水。", "Měi yí fèn yàoyǎn chéngjì de bèihòu dōu níngjù zhe xīnqín hànshuǐ.", "Di belakang setiap prestasi gemilang tersimpan tetesan keringat kerja keras.", hskLevel = 5),
+                        Word("w126_3", "大脑", "dànǎo", "Otak", "Kata Benda", "充足的睡眠能让大脑保持清醒和高效运转。", "Chōngzú de shuìmián néng ràng dànǎo bǎochí qīngxǐng hé gāoxiào yùnzhuǎn.", "Tidur yang cukup dapat menjaga otak tetap jernih dan bekerja efisien.", hskLevel = 5),
+                        Word("w126_4", "低头", "dītóu", "Menundukkan kepala", "Kata Kerja", "长时间低头看手机对视力和颈椎都不好。", "Chángshíjiān dītóu kàn shǒujī duì shìlì hé jǐngzhuī dōu bù hǎo.", "Menundukkan kepala melihat ponsel terlalu lama tidak baik bagi mata dan leher.", hskLevel = 5)
+                    ),
+                    exercises = bab126Stage1Part1Exercises,
+                    exercisesPart1 = bab126Stage1Part1Exercises,
+                    exercisesPart2 = bab126Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u126_l2",
+                    title = "Lembaga Riset, Robot Medis, Otot & Konstruksi",
+                    subtitle = "Kosakata 机构, 机器人, 肌肉, dan 建造",
+                    grammarNote = "Sains & fisik: 机构 (jīgòu - lembaga), 机器人 (jīqìrén - robot), 肌肉 (jīròu - otot), 建造 (jiànzào - membangun).",
+                    newWords = listOf(
+                        Word("w126_5", "机构", "jīgòu", "Lembaga / institusi", "Kata Benda", "这家医学研究机构每年发布多项健康报告。", "Zhè jiā yīxué yánjiū jīgòu měinián fābù duō xiàng jiànkāng bàogào.", "Lembaga riset medis ini setiap tahun menerbitkan berbagai laporan kesehatan.", hskLevel = 5),
+                        Word("w126_6", "机器人", "jīqìrén", "Robot", "Kata Benda", "现代医疗机器人可以协助医生完成精细手术。", "Xiàndài yīliáo jīqìrén kěyǐ xiézhù yīshēng wánchéng jīngxì shǒushù.", "Robot medis modern dapat membantu dokter menyelesaikan operasi presisi tinggi.", hskLevel = 5),
+                        Word("w126_7", "肌肉", "jīròu", "Otot", "Kata Benda", "剧烈运动之后适当拉伸可以缓解肌肉酸痛。", "Jùliè yùndòng zhīhòu shìdàng lāshēn kěyǐ huǎnjiě jīròu suāntòng.", "Setelah olahraga berat, peregangan secukupnya dapat meredakan nyeri otot.", hskLevel = 5),
+                        Word("w126_8", "建造", "jiànzào", "Membangun", "Kata Kerja", "工程师们历时三年在江面上建造了这座大桥。", "Gōngchéngshī men lìshí sān nián zài jiāngmiàn shang jiànzào le zhè zuò dàqiáo.", "Para insinyur memerlukan waktu tiga tahun untuk membangun jembatan besar di atas sungai ini.", hskLevel = 5)
+                    ),
+                    exercises = bab126Stage2Part1Exercises,
+                    exercisesPart1 = bab126Stage2Part1Exercises,
+                    exercisesPart2 = bab126Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u126_l3",
+                    title = "Ruang Dalam, Perjalanan, Umat Manusia & Tubuh",
+                    subtitle = "Kosakata 里头, 前往, 人类, dan 人体",
+                    grammarNote = "Arah & kemanusiaan: 里头 (lǐtou - di dalam), 前往 (qiánwǎng - menuju ke), 人类 (rénlèi - umat manusia), 人体 (réntǐ - tubuh manusia).",
+                    newWords = listOf(
+                        Word("w126_9", "里头", "lǐtou", "Di dalam", "Kata Benda", "书桌抽屉里头整齐放着我的体检报告。", "Shūzhuō chōuti lǐtou zhěngqí fàngzhe wǒ de tǐjiǎn bàogào.", "Di dalam laci meja belajar tersimpan rapi laporan pemeriksaan kesehatan saya.", hskLevel = 5),
+                        Word("w126_10", "前往", "qiánwǎng", "Menuju ke", "Kata Kerja", "专家团队明早将乘高铁前往上海参加峰会。", "Zhuānjiā tuánduì míngzǎo jiāng chéng gāotiě qiánwǎng Shànghǎi cānjiā fēnghuì.", "Tim pakar besok pagi akan naik kereta cepat menuju Shanghai menghadiri konferensi puncak.", hskLevel = 5),
+                        Word("w126_11", "人类", "rénlèi", "Umat manusia", "Kata Benda", "保护地球生态环境是全人类共同的责任。", "Bǎohù dìqiú shēngtài huánjìng shì quán rénlèi gòngtóng de zérèn.", "Melindungi lingkungan ekologis bumi adalah tanggung jawab bersama seluruh umat manusia.", hskLevel = 5),
+                        Word("w126_12", "人体", "réntǐ", "Tubuh manusia", "Kata Benda", "水分约占成年人体体重的百分之六十以上。", "Shuǐfèn yuē zhàn chéngnián réntǐ tǐzhòng de bǎifēnzhīliùshí yǐshàng.", "Air mencakup lebih dari enam puluh persen berat tubuh manusia dewasa.", hskLevel = 5)
+                    ),
+                    exercises = bab126Stage3Part1Exercises,
+                    exercisesPart1 = bab126Stage3Part1Exercises,
+                    exercisesPart2 = bab126Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u126_l4",
+                    title = "Sikap Polos, Batu Alam, Jari Tangan & Akhiran Benda",
+                    subtitle = "Kosakata 傻, 石头, 手指, dan 头",
+                    grammarNote = "Benda & jari: 傻 (shǎ - polos/konyol), 石头 (shítou - batu), 手指 (shǒuzhǐ - jari tangan), 头 (tou - akhiran benda nada ringan).",
+                    newWords = listOf(
+                        Word("w126_13", "傻", "shǎ", "Polos / konyol", "Kata Sifat", "别站在雨里傻等了快进屋喝杯热茶吧。", "Bié zhànzài yǔ lǐ shǎ děng le kuài jìn wū hē bēi rèchá ba.", "Jangan berdiri menunggu konyol di tengah hujan, cepat masuk rumah minum teh hangat!", hskLevel = 5),
+                        Word("w126_14", "石头", "shítou", "Batu", "Kata Benda", "小溪边的石头被流水冲刷得又圆又光滑。", "Xiǎoxī biān de shítou bèi liúshuǐ chōngshuā de yòu yuán yòu guānghuá.", "Batu-batu di tepi sungai kecil terkikis aliran air hingga bulat dan halus.", hskLevel = 5),
+                        Word("w126_15", "手指", "shǒuzhǐ", "Jari tangan", "Kata Benda", "弹钢琴需要十根手指保持高度灵活与协调。", "Tán gāngqín xūyào shí gēn shǒuzhǐ bǎochí gāodù línghuó yǔ xiétiáo.", "Bermain piano membutuhkan sepuluh jari tangan yang sangat lentur dan terkoordinasi.", hskLevel = 5),
+                        Word("w126_16", "头", "tou", "Akhiran benda", "Akhiran", "这张实木餐桌是用坚固耐用的木头做的。", "Zhè zhāng shímù cānzhuō shì yòng jiāngù nàiyòng de mùtou zuò de.", "Meja makan kayu solid ini dibuat dari bahan kayu yang kokoh dan tahan lama.", hskLevel = 5)
+                    ),
+                    exercises = bab126Stage4Part1Exercises,
+                    exercisesPart1 = bab126Stage4Part1Exercises,
+                    exercisesPart2 = bab126Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u126_l5",
+                    title = "Pulang Pergi, Kesehatan Lambung, Gigi & Pinggang",
+                    subtitle = "Kosakata 往返, 胃, 牙齿, dan 腰",
+                    grammarNote = "Perawatan organ: 往返 (wǎngfǎn - pulang pergi), 胃 (wèi - lambung), 牙齿 (yáchǐ - gigi), 腰 (yāo - pinggang).",
+                    newWords = listOf(
+                        Word("w126_17", "往返", "wǎngfǎn", "Pulang pergi", "Kata Kerja", "提前预订往返机票通常比单程划算得多。", "Tíqián yùdìng wǎngfǎn jīpiào tōngcháng bǐ dānchéng huásuàn de duō.", "Memesan tiket pesawat pulang pergi lebih awal biasanya jauh lebih hemat daripada sekali jalan.", hskLevel = 5),
+                        Word("w126_18", "胃", "wèi", "Lambung", "Kata Benda", "按时吃早餐少吃生冷食物能很好地保护胃。", "Ànshí chī zǎocān shǎo chī shēnglěng shíwù néng hěn hǎo de bǎohù wèi.", "Sarapan tepat waktu dan mengurangi makanan dingin sangat baik untuk melindungi lambung.", hskLevel = 5),
+                        Word("w126_19", "牙齿", "yáchǐ", "Gigi", "Kata Benda", "早晚认真刷牙并定期检查才能拥有健康的牙齿。", "Zǎowǎn rènzhēn shuāyá bìng dìngqī jiǎnchá cáinéng yōngyǒu jiànkāng de yáchǐ.", "Rajin menyikat gigi pagi malam dan periksa rutin barulah bisa memiliki gigi yang sehat.", hskLevel = 5),
+                        Word("w126_20", "腰", "yāo", "Pinggang", "Kata Benda", "保持端正坐姿每小时起身活动能保护好腰。", "Bǎochí duānzhèng zuòzī měi xiǎoshí qǐshēn huódòng néng bǎohù hǎo yāo.", "Menjaga posisi duduk tegak dan berdiri bergerak tiap jam dapat melindungi pinggang dengan baik.", hskLevel = 5)
+                    ),
+                    exercises = bab126Stage5Part1Exercises,
+                    exercisesPart1 = bab126Stage5Part1Exercises,
+                    exercisesPart2 = bab126Stage5Part2Exercises
+                )
+            )
+        ),
+        UnitCourse(
+            id = "unit_127",
+            unitNumber = 127,
+            title = "Gerak Fisik, Postur & Aksi Tubuh",
+            subtitle = "Aksi tubuh, atletik lompat tinggi & jauh, postur olahraga, fotografi, dan sikap proaktif",
+            bannerTitle = "Gerak Fisik & Postur",
+            emoji = "",
+            level = "Level 127 (HSK 5)",
+            story = LearningRepository.stories.first(),
+            nodes = listOf(
+                PathNode("u127_n1", "Sisihkan, Dorong, Menyentuh & Lambai", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u127_l1"),
+                PathNode("u127_n2", "Sentuh, Potret, Bertemu & Berebut", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u127_l2"),
+                PathNode("u127_n3", "Komunitas, Jatuh, Anjurkan & Lompat", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u127_l3"),
+                PathNode("u127_n4", "Lompat Jauh, Bungkuk, Geleng & Geser", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u127_l4"),
+                PathNode("u127_n5", "Bergerak, Proaktif, Tangkap & Postur", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u127_l5"),
+                PathNode("u127_n6", "Kuis Cerita Bab 127", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u127_l1"),
+                PathNode("u127_n7", "Review & Checkpoint Bab 127", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u127_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u127_l1",
+                    title = "Menyisihkan Waktu, Dorongan, Haru & Lambaian",
+                    subtitle = "Kosakata 抽, 促使, 动人, dan 挥",
+                    grammarNote = "Dinamika aksi: 抽 (chōu - menarik/menyisihkan), 促使 (cùshǐ - mendorong/memicu), 动人 (dòngrén - menyentuh hati), 挥 (huī - melambaikan).",
+                    newWords = listOf(
+                        Word("w127_1", "抽", "chōu", "Menarik / menyisihkan", "Kata Kerja", "工作再忙我每天也会抽半小时锻炼身体。", "Gōngzuò zài máng wǒ měitiān yě huì chōu bàn xiǎoshí duànliàn shēntǐ.", "Sesibuk apa pun kerja, setiap hari saya tetap menyisihkan setengah jam untuk berolahraga.", hskLevel = 5),
+                        Word("w127_2", "促使", "cùshǐ", "Mendorong / memicu", "Kata Kerja", "良性的团队竞争促使每位队员不断突破自我。", "Liángxìng de tuánduì jìngzhēng cùshǐ měi wèi duìyuán búduàn tūpò zìwǒ.", "Persaingan tim yang sehat mendorong setiap anggota terus melampaui batas diri.", hskLevel = 5),
+                        Word("w127_3", "动人", "dòngrén", "Menyentuh hati", "Kata Sifat", "运动场上队员们互相扶持的画面十分动人。", "Yùndòngchǎng shang duìyuán men hùxiāng fúchí de huàmiàn shífēn dòngrén.", "Pemandangan para anggota tim saling menopang di lapangan olahraga sungguh menyentuh hati.", hskLevel = 5),
+                        Word("w127_4", "挥", "huī", "Melambaikan", "Kata Kerja", "冲过终点线那一刻她激动地向观众挥手致意。", "Chōngguò zhōngdiǎnxiàn nà yí kè tā jīdòng de xiàng guānzhòng huī shǒu zhìyì.", "Saat melintasi garis finis, ia dengan penuh haru melambaikan tangan menyapa penonton.", hskLevel = 5)
+                    ),
+                    exercises = bab127Stage1Part1Exercises,
+                    exercisesPart1 = bab127Stage1Part1Exercises,
+                    exercisesPart2 = bab127Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u127_l2",
+                    title = "Sentuhan, Fotografi, Pertemuan & Perebutan Bola",
+                    subtitle = "Kosakata 摸, 拍摄, 碰, dan 抢",
+                    grammarNote = "Kontak & aksi cepat: 摸 (mō - menyentuh), 拍摄 (pāishè - memotret/merekam), 碰 (pèng - bersenggolan/bertemu), 抢 (qiǎng - berebut).",
+                    newWords = listOf(
+                        Word("w127_5", "摸", "mō", "Menyentuh / meraba", "Kata Kerja", "参观博物馆时请文明观展不要用手摸文物。", "Cānguān bówùguǎn shí qǐng wénmíng guānzhǎn búyào yòng shǒu mō wénwù.", "Saat mengunjungi museum, harap menikmati pameran dengan tertib dan jangan menyentuh artefak.", hskLevel = 5),
+                        Word("w127_6", "拍摄", "pāishè", "Memotret / merekam", "Kata Kerja", "摄影师抓准瞬间拍摄下了运动员腾空的英姿。", "Shèyǐngshī zhuāzhǔn shùnjiān pāishè xià le yùndòngyuán téngkōng de yīngzī.", "Fotografer menangkap momen tepat untuk memotret gaya atlet yang melompat di udara.", hskLevel = 5),
+                        Word("w127_7", "碰", "pèng", "Bersenggolan / bertemu", "Kata Kerja", "水壶刚烧开很烫小心不要碰到壶身。", "Shuǐhú gāng shāokāi hěn tàng xiǎoxīn búyào pèng dào húshēn.", "Teko air baru mendidih sangat panas, hati-hati jangan menyentuh badan teko.", hskLevel = 5),
+                        Word("w127_8", "抢", "qiǎng", "Berebut", "Kata Kerja", "篮球场上双方队员积极拼抢每一个篮板球。", "Lánqiúchǎng shang shuāngfāng duìyuán jījí pīn qiǎng měi yígè lánbǎnqiú.", "Di lapangan basket, pemain kedua tim bersemangat berebut setiap bola pantul.", hskLevel = 5)
+                    ),
+                    exercises = bab127Stage2Part1Exercises,
+                    exercisesPart1 = bab127Stage2Part1Exercises,
+                    exercisesPart2 = bab127Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u127_l3",
+                    title = "Komunitas Olahraga, Keselamatan, Anjuran & Lompat Tinggi",
+                    subtitle = "Kosakata 群体, 摔, 提倡, dan 跳高",
+                    grammarNote = "Atletik & komunitas: 群体 (qúntǐ - kelompok/komunitas), 摔 (shuāi - terjatuh), 提倡 (tíchàng - menganjurkan), 跳高 (tiàogāo - lompat tinggi).",
+                    newWords = listOf(
+                        Word("w127_9", "群体", "qúntǐ", "Kelompok / komunitas", "Kata Benda", "这项全民健身活动吸引了不同年龄群体参与。", "Zhè xiàng quánmín jiànshēn huódòng xīyǐn le bùtóng niánlíng qúntǐ cānyù.", "Kegiatan kebugaran masyarakat ini menarik partisipasi berbagai kelompok usia.", hskLevel = 5),
+                        Word("w127_10", "摔", "shuāi", "Terjatuh", "Kata Kerja", "雨后路面湿滑骑自行车拐弯时小心别摔倒。", "Yǔhòu lùmiàn shīhuá qí zìxíngchē guǎiwān shí xiǎoxīn bié shuāi dǎo.", "Jalanan licin setelah hujan, saat berbelok naik sepeda hati-hati jangan sampai terjatuh.", hskLevel = 5),
+                        Word("w127_11", "提倡", "tíchàng", "Menganjurkan", "Kata Kerja", "社会积极提倡绿色出行和每天坚持体育锻炼。", "Shèhuì jījí tíchàng lǜsè chūxíng hé měitiān jiānchí tǐyù duànliàn.", "Masyarakat aktif menganjurkan perjalanan ramah lingkungan dan rutin berolahraga setiap hari.", hskLevel = 5),
+                        Word("w127_12", "跳高", "tiàogāo", "Lompat tinggi", "Kata Kerja", "在校运会跳高决赛中他轻盈地跃过了新高度。", "Zài xiào yùnhuì tiàogāo juésài zhōng tā qīngyíng de yuèguò le xīn gāodù.", "Pada final lompat tinggi pekan olahraga sekolah, ia melompati ketinggian baru dengan lincah.", hskLevel = 5)
+                    ),
+                    exercises = bab127Stage3Part1Exercises,
+                    exercisesPart1 = bab127Stage3Part1Exercises,
+                    exercisesPart2 = bab127Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u127_l4",
+                    title = "Lompat Jauh, Membungkuk, Menggeleng & Menggeser",
+                    subtitle = "Kosakata 跳远, 弯, 摇, dan 移",
+                    grammarNote = "Gerak & arah: 跳远 (tiàoyuǎn - lompat jauh), 弯 (wān - membungkuk/tikungan), 摇 (yáo - menggeleng/menggoyang), 移 (yí - memindahkan).",
+                    newWords = listOf(
+                        Word("w127_13", "跳远", "tiàoyuǎn", "Lompat jauh", "Kata Kerja", "体育课上老师示范了助跑起跳的跳远技巧。", "Tǐyùkè shang lǎoshī shìfàn le zhùpǎo qǐtiào de tiàoyuǎn jìqiǎo.", "Di kelas olahraga, guru mencontohkan teknik awalan lari dan tolakan lompat jauh.", hskLevel = 5),
+                        Word("w127_14", "弯", "wān", "Membungkuk / tikungan", "Kata Sifat", "前方山路有一个急弯请提前减速鸣笛。", "Qiánfāng shānlù yǒu yí gè jí wān qǐng tíqián jiǎnsù míngdí.", "Di depan jalan gunung ada tikungan tajam, harap kurangi kecepatan lebih awal.", hskLevel = 5),
+                        Word("w127_15", "摇", "yáo", "Menggeleng / menggoyang", "Kata Kerja", "微风吹过湖边的柳枝轻轻摇摆起来。", "Wēifēng chuīguò húbiān de liǔzhī qīngqīng yáo bǎi qǐlái.", "Angin sepoi bertiup, ranting pohon willow di tepi danau bergoyang pelan.", hskLevel = 5),
+                        Word("w127_16", "移", "yí", "Memindahkan", "Kata Kerja", "请帮忙把这张桌子往窗边移一下吧。", "Qǐng bāngmáng bǎ zhè zhāng zhuōzi wǎng chuāngbiān yí yíxià ba.", "Tolong bantu geser meja ini sedikit ke arah dekat jendela.", hskLevel = 5)
+                    ),
+                    exercises = bab127Stage4Part1Exercises,
+                    exercisesPart1 = bab127Stage4Part1Exercises,
+                    exercisesPart2 = bab127Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u127_l5",
+                    title = "Pergerakan, Sikap Proaktif, Pegangan Erat & Postur",
+                    subtitle = "Kosakata 移动, 主动, 抓, dan 姿势",
+                    grammarNote = "Postur & inisiatif: 移动 (yídòng - bergerak/berpindah), 主动 (zhǔdòng - proaktif), 抓 (zhuā - menangkap/pegang erat), 姿势 (zīshì - postur).",
+                    newWords = listOf(
+                        Word("w127_17", "移动", "yídòng", "Bergerak / berpindah", "Kata Kerja", "蓝天上的白云正随着微风缓慢地向东移动。", "Lántiān shang de báiyún zhèng suízhe wēifēng huǎnmàn de xiàng dōng yídòng.", "Awan putih di langit biru sedang bergerak perlahan ke timur mengikuti angin sepoi.", hskLevel = 5),
+                        Word("w127_18", "主动", "zhǔdòng", "Proaktif / berinisiatif", "Kata Sifat", "新同事非常热情总是主动承担团队里的任务。", "Xīn tóngshì fēicháng rèqíng zǒngshì zhǔdòng chéngdān tuánduì lǐ de rènwu.", "Rekan kerja baru sangat antusias, selalu berinisiatif mengambil tugas dalam tim.", hskLevel = 5),
+                        Word("w127_19", "抓", "zhuā", "Menangkap / memegang erat", "Kata Kerja", "坐公交车站立时请一定抓紧头顶的扶手。", "Zuò gōngjiāochē zhànlì shí qǐng yídìng zhuā jǐn tóudǐng de fúshǒu.", "Saat berdiri di dalam bus umum, harap pegang erat pegangan di atas kepala.", hskLevel = 5),
+                        Word("w127_20", "姿势", "zīshì", "Postur / sikap tubuh", "Kata Benda", "正确的跑步姿势既能提升速度又能保护膝盖。", "Zhèngquè de pǎobù zīshì jì néng tíshēng sùdù yòu néng bǎohù xīgài.", "Postur berlari yang benar dapat meningkatkan kecepatan sekaligus melindungi lutut.", hskLevel = 5)
+                    ),
+                    exercises = bab127Stage5Part1Exercises,
+                    exercisesPart1 = bab127Stage5Part1Exercises,
+                    exercisesPart2 = bab127Stage5Part2Exercises
+                )
+            )
         )
     )
 }
