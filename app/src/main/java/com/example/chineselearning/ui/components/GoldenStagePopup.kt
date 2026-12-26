@@ -1,7 +1,6 @@
 package com.example.chineselearning.ui.components
 
 import androidx.compose.foundation.BorderStroke
-import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.*
@@ -11,6 +10,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.drawWithCache
 import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
@@ -83,39 +83,35 @@ fun GoldenStagePopup(
             .padding(horizontal = 16.dp, vertical = 2.dp),
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
-        // Crisp upward pointer notch aligned to the tapped hexagon node
-        Canvas(
+        // Crisp upward pointer notch aligned to the tapped hexagon node (cached via drawWithCache)
+        Spacer(
             modifier = Modifier
                 .fillMaxWidth()
                 .height(10.dp)
-        ) {
-            val centerX = ((size.width / 2f) + xOffset.toPx()).coerceIn(28.dp.toPx(), size.width - 28.dp.toPx())
-            val tipX = centerX
-            val tipY = 0f
-            val baseLeft = centerX - 11.dp.toPx()
-            val baseRight = centerX + 11.dp.toPx()
-            val baseY = size.height
+                .drawWithCache {
+                    val centerX = ((size.width / 2f) + xOffset.toPx()).coerceIn(28.dp.toPx(), size.width - 28.dp.toPx())
+                    val tipX = centerX
+                    val tipY = 0f
+                    val baseLeft = centerX - 11.dp.toPx()
+                    val baseRight = centerX + 11.dp.toPx()
+                    val baseY = size.height
 
-            val trianglePath = Path().apply {
-                moveTo(tipX, tipY)
-                lineTo(baseLeft, baseY)
-                lineTo(baseRight, baseY)
-                close()
-            }
-            drawPath(path = trianglePath, color = Color.White)
-            drawLine(
-                color = accentPrimary.copy(alpha = 0.45f),
-                start = Offset(baseLeft, baseY),
-                end = Offset(tipX, tipY),
-                strokeWidth = 1.6.dp.toPx()
-            )
-            drawLine(
-                color = accentPrimary.copy(alpha = 0.45f),
-                start = Offset(tipX, tipY),
-                end = Offset(baseRight, baseY),
-                strokeWidth = 1.6.dp.toPx()
-            )
-        }
+                    val trianglePath = Path().apply {
+                        moveTo(tipX, tipY)
+                        lineTo(baseLeft, baseY)
+                        lineTo(baseRight, baseY)
+                        close()
+                    }
+                    val borderColor = accentPrimary.copy(alpha = 0.45f)
+                    val strokePx = 1.6.dp.toPx()
+
+                    onDrawBehind {
+                        drawPath(path = trianglePath, color = Color.White)
+                        drawLine(borderColor, Offset(baseLeft, baseY), Offset(tipX, tipY), strokeWidth = strokePx)
+                        drawLine(borderColor, Offset(tipX, tipY), Offset(baseRight, baseY), strokeWidth = strokePx)
+                    }
+                }
+        )
 
         // 2.5D Tactile Card Shell: Era-colored 3D bottom rim + crisp white elevated surface
         Box(
@@ -296,30 +292,24 @@ fun DumbbellShapeIcon(
     tint: Color = Color.White,
     modifier: Modifier = Modifier.size(24.dp)
 ) {
-    Canvas(modifier = modifier) {
-        val w = size.width
-        val h = size.height
-        val barThickness = w * 0.24f
-        val radius = CornerRadius(barThickness / 2f, barThickness / 2f)
+    Spacer(
+        modifier = modifier.drawWithCache {
+            val w = size.width
+            val h = size.height
+            val barThickness = w * 0.24f
+            val radius = CornerRadius(barThickness / 2f, barThickness / 2f)
+            val connectorH = h * 0.24f
+            val connectorRadius = CornerRadius(connectorH / 2f, connectorH / 2f)
+            val leftSize = Size(barThickness, h)
+            val rightTopLeft = Offset(w - barThickness, 0f)
+            val connTopLeft = Offset(barThickness * 0.7f, (h - connectorH) / 2f)
+            val connSize = Size(w - barThickness * 1.4f, connectorH)
 
-        drawRoundRect(
-            color = tint,
-            topLeft = Offset(0f, 0f),
-            size = Size(barThickness, h),
-            cornerRadius = radius
-        )
-        drawRoundRect(
-            color = tint,
-            topLeft = Offset(w - barThickness, 0f),
-            size = Size(barThickness, h),
-            cornerRadius = radius
-        )
-        val connectorH = h * 0.24f
-        drawRoundRect(
-            color = tint,
-            topLeft = Offset(barThickness * 0.7f, (h - connectorH) / 2f),
-            size = Size(w - barThickness * 1.4f, connectorH),
-            cornerRadius = CornerRadius(connectorH / 2f, connectorH / 2f)
-        )
-    }
+            onDrawBehind {
+                drawRoundRect(color = tint, topLeft = Offset.Zero, size = leftSize, cornerRadius = radius)
+                drawRoundRect(color = tint, topLeft = rightTopLeft, size = leftSize, cornerRadius = radius)
+                drawRoundRect(color = tint, topLeft = connTopLeft, size = connSize, cornerRadius = connectorRadius)
+            }
+        }
+    )
 }
