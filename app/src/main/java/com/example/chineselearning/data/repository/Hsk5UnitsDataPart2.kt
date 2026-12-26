@@ -1758,6 +1758,200 @@ val hsk5UnitsPart2: List<UnitCourse> by lazy {
                     exercisesPart2 = bab163Stage5Part2Exercises
                 )
             )
+        ),
+        // BAB 164: Efisiensi Kerja, Target, Proyek & Hasil Nyata (工作效率、目标执行与成果交付)
+        UnitCourse(
+            id = "unit_164",
+            unitNumber = 164,
+            title = "Efisiensi Kerja, Target, Proyek & Hasil Nyata",
+            subtitle = "Produktivitas, target proyek, pelaksanaan, efisiensi kerja, realisasi, dan capaian HSK 5",
+            bannerTitle = "Efisiensi & Proyek",
+            emoji = "🎯",
+            level = "Level 164 (HSK 5)",
+            story = stories.getOrElse(163) { stories.first() },
+            nodes = listOf(
+                PathNode("u164_n1", "Capaian, Pendirian & Sepakat", Color(0xFF0F766E), NodeIconType.CAP, isCompleted = false, lessonId = "u164_l1"),
+                PathNode("u164_n2", "Efisiensi, Proyek & Kemajuan", Color(0xFF0F766E), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u164_l2"),
+                PathNode("u164_n3", "Pelaksanaan & Realisasi", Color(0xFF0F766E), NodeIconType.CAP, isCompleted = false, lessonId = "u164_l3"),
+                PathNode("u164_n4", "Program, Efisiensi & Dukungan", Color(0xFF0F766E), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u164_l4"),
+                PathNode("u164_n5", "Target, Eksekusi & Susunan", Color(0xFF0F766E), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u164_l5"),
+                PathNode("u164_n6", "Kuis Cerita Bab 164", Color(0xFF0F766E), NodeIconType.BOOK, isCompleted = false, lessonId = "u164_l1"),
+                PathNode("u164_n7", "Review & Checkpoint Bab 164", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u164_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u164_l1",
+                    title = "Capaian, Prestasi, Pendirian & Kesepakatan",
+                    subtitle = "Kosakata 成果, 成就, 成立, dan 达成",
+                    grammarNote = "Orientasi hasil kerja: 成果 (chéngguǒ - hasil/capaian), 成就 (chéngjiù - prestasi), 成立 (chénglì - mendirikan), 达成 (dáchéng - mencapai kesepakatan).",
+                    newWords = listOf(
+                        Word("w164_1", "成果", "chéngguǒ", "Hasil / capaian", "Benda", "科研团队历时三年终于取得了突破性成果。", "Kēyán tuánduì lìshí sān nián zhōngyú qǔdé le tūpòxìng chéngguǒ.", "Tim riset selama tiga tahun akhirnya meraih hasil capaian yang penuh terobosan."),
+                        Word("w164_2", "成就", "chéngjiù", "Prestasi / pencapaian", "Benda / Kerja", "每一项伟大成就的背后都是日复一日的坚持。", "Měi yí xiàng wěidà chéngjiù de bèihòu dōu shì rìfùyírì de jiānchí.", "Di balik setiap prestasi besar selalu ada ketekunan hari demi hari."),
+                        Word("w164_3", "成立", "chénglì", "Mendirikan", "Kerja", "这家专注清洁能源的公司成立于十年前。", "Zhè jiā zhuānzhù qīngjié néngyuán de gōngsī chénglì yú shí nián qián.", "Perusahaan yang berfokus pada energi bersih ini didirikan sepuluh tahun lalu."),
+                        Word("w164_4", "达成", "dáchéng", "Mencapai kesepakatan", "Kerja", "经过充分沟通，双方终于就价格达成了一致。", "Jīngguò chōngfèn gōutōng, shuāngfāng zhōngyú jiù jiàgé dáchéng le yízhì.", "Setelah berkomunikasi secara penuh, kedua pihak akhirnya mencapai kesepakatan soal harga.")
+                    ),
+                    exercises = bab164Stage1Part1Exercises,
+                    exercisesPart1 = bab164Stage1Part1Exercises,
+                    exercisesPart2 = bab164Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u164_l2",
+                    title = "Efisiensi Tinggi, Rekayasa, Hasil & Kemajuan",
+                    subtitle = "Kosakata 高效, 工程, 结, dan 进步",
+                    grammarNote = "Produktivitas & kemajuan: 高效 (gāoxiào - efisien), 工程 (gōngchéng - proyek/teknik), 结 (jié - mengikat/berbuah hasil), 进步 (jìnbù - kemajuan).",
+                    newWords = listOf(
+                        Word("w164_5", "高效", "gāoxiào", "Efisien / efisiensi tinggi", "Sifat", "合理安排时间能让每一天的工作更高效。", "Hélǐ ānpái shíjiān néng ràng měi yì tiān de gōngzuò gèng gāoxiào.", "Mengatur waktu secara tepat membuat pekerjaan setiap hari menjadi lebih efisien."),
+                        Word("w164_6", "工程", "gōngchéng", "Proyek / teknik", "Benda", "这项跨海大桥工程历时五年终于顺利完工。", "Zhè xiàng kuàhǎi dàqiáo gōngchéng lìshí wǔ nián zhōngyú shùnlì wángōng.", "Proyek jembatan lintas laut ini memakan waktu lima tahun dan akhirnya selesai dengan lancar."),
+                        Word("w164_7", "结", "jié", "Mengikat / berbuah hasil", "Kerja / Benda", "经过全年辛勤耕耘，这项合作终于结出硕果。", "Jīngguò quánnián xīnqín gēngyún, zhè xiàng hézuò zhōngyú jié chū shuòguǒ.", "Setelah setahun bekerja keras, kerja sama ini akhirnya membuahkan hasil melimpah."),
+                        Word("w164_8", "进步", "jìnbù", "Kemajuan / maju", "Kerja / Sifat", "每天坚持练习听力，你的汉语一定会快速进步。", "Měitiān jiānchí liànxí tīnglì, nǐ de Hànyǔ yídìng huì kuàisù jìnbù.", "Berlatih menyimak secara tekun setiap hari, bahasa Mandarinmu pasti cepat maju.")
+                    ),
+                    exercises = bab164Stage2Part1Exercises,
+                    exercisesPart1 = bab164Stage2Part1Exercises,
+                    exercisesPart2 = bab164Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u164_l3",
+                    title = "Pelaksanaan, Perwujudan, Pemberlakuan & Kenyataan",
+                    subtitle = "Kosakata 实施, 实现, 实行, dan 现实",
+                    grammarNote = "Keluarga kata 实: 实施 (shíshī - melaksanakan), 实现 (shíxiàn - mewujudkan), 实行 (shíxíng - memberlakukan), 现实 (xiànshí - kenyataan/realistis).",
+                    newWords = listOf(
+                        Word("w164_9", "实施", "shíshī", "Melaksanakan / menerapkan", "Kerja", "这项绿色节能方案将从下个月起正式实施。", "Zhè xiàng lǜsè jiénéng fāng'àn jiāng cóng xià ge yuè qǐ zhèngshì shíshī.", "Program hemat energi hijau ini akan resmi dilaksanakan mulai bulan depan."),
+                        Word("w164_10", "实现", "shíxiàn", "Mewujudkan", "Kerja", "只要脚踏实地努力奋斗，梦想终将得以实现。", "Zhǐyào jiǎotàshídì nǔlì fèndòu, mèngxiǎng zhōngjiāng déyǐ shíxiàn.", "Asalkan berjuang gigih dan membumi, impian pada akhirnya akan terwujud."),
+                        Word("w164_11", "实行", "shíxíng", "Memberlakukan", "Kerja", "公司从今年起实行弹性上下班工作制度。", "Gōngsī cóng jīnnián qǐ shíxíng tánxìng shàngxiàbān gōngzuò zhìdù.", "Mulai tahun ini perusahaan memberlakukan sistem jam kerja fleksibel."),
+                        Word("w164_12", "现实", "xiànshí", "Kenyataan / realistis", "Benda / Sifat", "制定目标时既要有理想，也要立足现实。", "Zhìdìng mùbiāo shí jì yào yǒu lǐxiǎng, yě yào lìzú xiànshí.", "Saat menetapkan target selain harus punya cita-cita, juga harus berpijak pada kenyataan.")
+                    ),
+                    exercises = bab164Stage3Part1Exercises,
+                    exercisesPart1 = bab164Stage3Part1Exercises,
+                    exercisesPart2 = bab164Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u164_l4",
+                    title = "Proyek, Efisiensi, Pembentukan & Persetujuan",
+                    subtitle = "Kosakata 项目, 效率, 形成, dan 赞成",
+                    grammarNote = "Pengelolaan proyek: 项目 (xiàngmù - proyek), 效率 (xiàolǜ - efisiensi), 形成 (xíngchéng - membentuk), 赞成 (zànchéng - menyetujui/mendukung).",
+                    newWords = listOf(
+                        Word("w164_13", "项目", "xiàngmù", "Proyek / program", "Benda", "这个国际科研项目由五所大学共同负责。", "Zhè ge guójì kēyán xiàngmù yóu wǔ suǒ dàxué gòngtóng fùzé.", "Proyek riset internasional ini ditangani bersama oleh lima universitas."),
+                        Word("w164_14", "效率", "xiàolǜ", "Efisiensi", "Benda", "明确每天的重点任务可以大大提高工作效率。", "Míngquè měitiān de zhòngdiǎn rènwu kěyǐ dàdà tígāo gōngzuò xiàolǜ.", "Memperjelas tugas utama harian dapat sangat meningkatkan efisiensi kerja."),
+                        Word("w164_15", "形成", "xíngchéng", "Membentuk", "Kerja", "经过多年积累，这座城市形成了独特的创新氛围。", "Jīngguò duōnián jīlěi, zhè zuò chéngshì xíngchéng le dútè de chuàngxīn fēnwéi.", "Setelah akumulasi bertahun-tahun, kota ini membentuk suasana inovasi yang unik."),
+                        Word("w164_16", "赞成", "zànchéng", "Menyetujui / mendukung", "Kerja", "大多数成员都赞成这份切实可行的改进建议。", "Dàduōshù chéngyuán dōu zànchéng zhè fèn qièshí kěxíng de gǎijìn jiànyì.", "Sebagian besar anggota menyetujui usulan perbaikan yang realistis dan dapat dijalankan ini.")
+                    ),
+                    exercises = bab164Stage4Part1Exercises,
+                    exercisesPart1 = bab164Stage4Part1Exercises,
+                    exercisesPart2 = bab164Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u164_l5",
+                    title = "Dampak, Sasaran, Eksekusi & Susunan Tim",
+                    subtitle = "Kosakata 造成, 针对, 执行, dan 组成",
+                    grammarNote = "Sintesis eksekusi HSK 5: 造成 (zàochéng - menyebabkan), 针对 (zhēnduì - terhadap/menargetkan), 执行 (zhíxíng - mengeksekusi), 组成 (zǔchéng - menyusun/terdiri dari).",
+                    newWords = listOf(
+                        Word("w164_17", "造成", "zàochéng", "Menyebabkan", "Kerja", "粗心大意往往会给项目进度造成严重延误。", "Cūxīn dàyì wǎngwǎng huì gěi xiàngmù jìndù zàochéng yánzhòng yánwù.", "Kecerobohan kerap menyebabkan keterlambatan serius pada jadwal proyek."),
+                        Word("w164_18", "针对", "zhēnduì", "Menargetkan / terhadap", "Kerja", "团队针对客户反馈迅速推出了系统优化方案。", "Tuánduì zhēnduì kèhù fǎnkuì xùnsù tuīchū le xìtǒng yōuhuà fāng'àn.", "Tim dengan sigap meluncurkan rancangan optimalisasi sistem terhadap masukan klien."),
+                        Word("w164_19", "执行", "zhíxíng", "Mengeksekusi / menjalankan", "Kerja / Sifat", "方案确定之后，强有力的执行才是成功关键。", "Fāng'àn quèdìng zhīhòu, qiáng yǒulì de zhíxíng cái shì chénggōng guānjiàn.", "Setelah rencana ditetapkan, eksekusi yang kuat barulah menjadi kunci keberhasilan."),
+                        Word("w164_20", "组成", "zǔchéng", "Menyusun / terdiri dari", "Kerja", "这支跨学科研究团队由八位资深学者组成。", "Zhè zhī kuàxuékē yánjiū tuánduì yóu bā wèi zīshēn xuézhě zǔchéng.", "Tim riset lintas disiplin ini terdiri dari delapan akademisi senior.")
+                    ),
+                    exercises = bab164Stage5Part1Exercises,
+                    exercisesPart1 = bab164Stage5Part1Exercises,
+                    exercisesPart2 = bab164Stage5Part2Exercises
+                )
+            )
+        ),
+        // BAB 165: Etos Kerja, Tanggung Jawab & Dedikasi Profesional (职业操守、责任担当与敬业精神)
+        UnitCourse(
+            id = "unit_165",
+            unitNumber = 165,
+            title = "Etos Kerja, Tanggung Jawab & Dedikasi Profesional",
+            subtitle = "Disiplin kerja, amanah, ketekunan, kesungguhan, kewajiban, dan profesionalisme HSK 5",
+            bannerTitle = "Etos & Dedikasi",
+            emoji = "🏅",
+            level = "Level 165 (HSK 5)",
+            story = stories.getOrElse(164) { stories.first() },
+            nodes = listOf(
+                PathNode("u165_n1", "Partisipasi, Amanah & Jujur", Color(0xFF0F766E), NodeIconType.CAP, isCompleted = false, lessonId = "u165_l1"),
+                PathNode("u165_n2", "Dukungan, Jabatan & Kini", Color(0xFF0F766E), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u165_l2"),
+                PathNode("u165_n3", "Perjuangan, Fakta & Beban", Color(0xFF0F766E), NodeIconType.CAP, isCompleted = false, lessonId = "u165_l3"),
+                PathNode("u165_n4", "Ketekunan & Kesungguhan", Color(0xFF0F766E), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u165_l4"),
+                PathNode("u165_n5", "Tugas, Kewajiban & Etika", Color(0xFF0F766E), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u165_l5"),
+                PathNode("u165_n6", "Kuis Cerita Bab 165", Color(0xFF0F766E), NodeIconType.BOOK, isCompleted = false, lessonId = "u165_l1"),
+                PathNode("u165_n7", "Review & Checkpoint Bab 165", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u165_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u165_l1",
+                    title = "Partisipasi, Tanggung Jawab, Pengakuan & Posisi",
+                    subtitle = "Kosakata 参与, 承担, 承认, dan 处于",
+                    grammarNote = "Integritas profesional: 参与 (cānyù - berpartisipasi), 承担 (chéngdān - memikul/menanggung), 承认 (chéngrèn - mengakui), 处于 (chǔyú - berada dalam).",
+                    newWords = listOf(
+                        Word("w165_1", "参与", "cānyù", "Berpartisipasi", "Kerja", "每一位成员都积极参与了社区环保志愿活动。", "Měi yí wèi chéngyuán dōu jījí cānyù le shèqū huánbǎo zhìyuàn huódòng.", "Setiap anggota aktif berpartisipasi dalam kegiatan sukarela lingkungan komunitas."),
+                        Word("w165_2", "承担", "chéngdān", "Memikul / menanggung", "Kerja", "作为项目负责人，她勇于承担各项关键责任。", "Zuòwéi xiàngmù fùzérén, tā yǒngyú chéngdān gè xiàng guānjiàn zérèn.", "Sebagai penanggung jawab proyek, ia berani memikul berbagai tanggung jawab kunci."),
+                        Word("w165_3", "承认", "chéngrèn", "Mengakui", "Kerja", "勇于承认错误并及时改正是成熟专业的表现。", "Yǒngyú chéngrèn cuòwù bìng jíshí gǎizhèng shì chéngshú zhuānyè de biǎoxiàn.", "Berani mengakui kesalahan dan segera memperbaikinya adalah wujud kematangan profesional."),
+                        Word("w165_4", "处于", "chǔyú", "Berada dalam", "Kerja", "目前这项技术在国际行业中处于领先地位。", "Mùqián zhè xiàng jìshù zài guójì hángyè zhōng chǔyú lǐngxiān dìwèi.", "Saat ini teknologi tersebut berada dalam posisi terdepan di industri internasional.")
+                    ),
+                    exercises = bab165Stage1Part1Exercises,
+                    exercisesPart1 = bab165Stage1Part1Exercises,
+                    exercisesPart2 = bab165Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u165_l2",
+                    title = "Dukungan Giat, Jabatan, Situasi Kini & Sikap",
+                    subtitle = "Kosakata 大力, 担任, 当前, dan 当",
+                    grammarNote = "Peran aktif di tempat kerja: 大力 (dàlì - dengan giat), 担任 (dānrèn - menjabat), 当前 (dāngqián - saat ini), 当 (dàng - menganggap sebagai).",
+                    newWords = listOf(
+                        Word("w165_5", "大力", "dàlì", "Dengan giat / kuat", "Keterangan", "政府正在大力支持绿色交通与清洁能源发展。", "Zhèngfǔ zhèngzài dàlì zhīchí lǜsè jiāotōng yǔ qīngjié néngyuán fāzhǎn.", "Pemerintah sedang mendukung dengan giat pengembangan transportasi hijau dan energi bersih."),
+                        Word("w165_6", "担任", "dānrèn", "Menjabat / bertugas", "Kerja", "她凭借专业能力担任了本次国际论坛的主持人。", "Tā píngjiè zhuānyè nénglì dānrèn le běn cì guójì lùntán de zhǔchírén.", "Berkat kemampuan profesionalnya, ia bertugas sebagai pembawa acara forum internasional kali ini."),
+                        Word("w165_7", "当前", "dāngqián", "Saat ini / terkini", "Benda", "当前最紧迫的任务是按时完成质量检测。", "Dāngqián zuì jǐnpò de rènwu shì ànshí wánchéng zhìliàng jiǎncè.", "Tugas paling mendesak saat ini adalah menuntaskan pemeriksaan mutu tepat waktu."),
+                        Word("w165_8", "当", "dàng", "Menganggap sebagai", "Kerja", "请大家不要拘束，把这里当自己家一样。", "Qǐng dàjiā búyào jūshù, bǎ zhèlǐ dàng zìjǐ jiā yíyàng.", "Jangan sungkan, anggap saja tempat ini seperti rumah sendiri.")
+                    ),
+                    exercises = bab165Stage2Part1Exercises,
+                    exercisesPart1 = bab165Stage2Part1Exercises,
+                    exercisesPart2 = bab165Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u165_l3",
+                    title = "Amanah, Perjuangan Gigih, Fakta & Beban",
+                    subtitle = "Kosakata 当成, 奋斗, 否认, dan 负担",
+                    grammarNote = "Mentalitas tangguh: 当成 (dàngchéng - memperlakukan sebagai), 奋斗 (fèndòu - berjuang gigih), 否认 (fǒurèn - menyangkal), 负担 (fùdān - beban/menanggung).",
+                    newWords = listOf(
+                        Word("w165_9", "当成", "dàngchéng", "Memperlakukan sebagai", "Kerja", "她把每一位客户的托付都当成自己的事。", "Tā bǎ měi yí wèi kèhù de tuōfù dōu dàngchéng zìjǐ de shì.", "Ia memperlakukan amanah setiap klien seperti urusannya sendiri."),
+                        Word("w165_10", "奋斗", "fèndòu", "Berjuang gigih", "Kerja", "幸福的生活是靠自己双手踏实奋斗出来的。", "Xìngfú de shēnghuó shì kào zìjǐ shuāngshǒu tāshi fèndòu chūlái de.", "Kehidupan yang bahagia diraih melalui perjuangan gigih dengan kedua tangan sendiri."),
+                        Word("w165_11", "否认", "fǒurèn", "Menyangkal", "Kerja", "不可否认，团队协作极大提升了项目的整体质量。", "Bùkě fǒurèn, tuánduì xiézuò jídà tíshēng le xiàngmù de zhěngtǐ zhìliàng.", "Tidak dapat disangkal, kolaborasi tim sangat meningkatkan mutu keseluruhan proyek."),
+                        Word("w165_12", "负担", "fùdān", "Beban / menanggung", "Kerja / Benda", "这项助学金有效减轻了贫困家庭的经济负担。", "Zhè xiàng zhùxuéjīn yǒuxiào jiǎnqīng le pínkùn jiātíng de jīngjì fùdān.", "Bantuan pendidikan ini secara efektif meringankan beban ekonomi keluarga kurang mampu.")
+                    ),
+                    exercises = bab165Stage3Part1Exercises,
+                    exercisesPart1 = bab165Stage3Part1Exercises,
+                    exercisesPart2 = bab165Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u165_l4",
+                    title = "Usaha Terbaik, Ketekunan, Validitas & Kesungguhan",
+                    subtitle = "Kosakata 尽力, 勤奋, 无效, dan 严肃",
+                    grammarNote = "Disiplin & etos kerja: 尽力 (jìnlì - berusaha sebaik mungkin), 勤奋 (qínfèn - rajin/tekun), 无效 (wúxiào - tidak berlaku), 严肃 (yánsù - serius/tegas).",
+                    newWords = listOf(
+                        Word("w165_13", "尽力", "jìnlì", "Berusaha sebaik mungkin", "Kerja", "只要每个人都尽力而为，我们就无怨无悔。", "Zhǐyào měi ge rén dōu jìnlì ér wéi, wǒmen jiù wúyuànwúhuǐ.", "Asalkan setiap orang berusaha sebaik mungkin, kita tidak akan pernah menyesal."),
+                        Word("w165_14", "勤奋", "qínfèn", "Rajin / tekun", "Sifat", "他学习非常勤奋，每天清晨都在图书馆背诵课文。", "Tā xuéxí fēicháng qínfèn, měitiān qīngchén dōu zài túshūguǎn bèisòng kèwén.", "Ia belajar sangat tekun, setiap pagi selalu menghafal teks pelajaran di perpustakaan."),
+                        Word("w165_15", "无效", "wúxiào", "Tidak berlaku / nihil", "Sifat", "这张优惠券已经过期，目前无法使用且视为无效。", "Zhè zhāng yōuhuìquàn yǐjīng guòqī, mùqián wúfǎ shǐyòng qiě shìwéi wúxiào.", "Kupon diskon ini sudah kedaluwarsa, saat ini tidak bisa dipakai dan dianggap tidak berlaku."),
+                        Word("w165_16", "严肃", "yánsù", "Serius / tegas", "Sifat", "科学研究是一项严肃的工作，容不得半点马虎。", "Kēxué yánjiū shì yí xiàng yánsù de gōngzuò, róngbude bàndiǎn mǎhu.", "Penelitian ilmiah adalah pekerjaan yang serius dan tidak menoleransi sedikit pun kecerobohan.")
+                    ),
+                    exercises = bab165Stage4Part1Exercises,
+                    exercisesPart1 = bab165Stage4Part1Exercises,
+                    exercisesPart2 = bab165Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u165_l5",
+                    title = "Tugas Bisnis, Kewajiban, Etika & Pengerahan Tenaga",
+                    subtitle = "Kosakata 业务, 义务, 应当, dan 用力",
+                    grammarNote = "Penutup Modul Makro 6: 业务 (yèwù - urusan bisnis/tugas), 义务 (yìwù - kewajiban/sukarela), 应当 (yīngdāng - seharusnya), 用力 (yònglì - mengerahkan tenaga).",
+                    newWords = listOf(
+                        Word("w165_17", "业务", "yèwù", "Urusan bisnis / tugas", "Benda", "随着国际业务迅速拓展，部门招聘了更多翻译。", "Suízhe guójì yèwù xùnsù tuòzhǎn, bùmén zhāopìn le gèng duō fānyì.", "Seiring pesatnya perluasan bisnis internasional, departemen merekrut lebih banyak penerjemah."),
+                        Word("w165_18", "义务", "yìwù", "Kewajiban / sukarela", "Benda / Sifat", "保护自然环境是每一位公民共同的义务。", "Bǎohù zìrán huánjìng shì měi yí wèi gōngmín gòngtóng de yìwù.", "Melindungi lingkungan alam adalah kewajiban bersama setiap warga negara."),
+                        Word("w165_19", "应当", "yīngdāng", "Seharusnya", "Kerja", "职场人应当遵守职业道德，诚实守信地完成工作。", "Zhíchǎng rén yīngdāng zūnshǒu zhíyè dàodé, chéngshí shǒuxìn de wánchéng gōngzuò.", "Para profesional seharusnya mematuhi etika kerja dan menyelesaikan tugas dengan jujur dan amanah."),
+                        Word("w165_20", "用力", "yònglì", "Mengerahkan tenaga", "Kerja", "这扇木门有点儿紧，需要稍微用力推一下。", "Zhè shàn mùmén yǒudiǎnr jǐn, xūyào shāowēi yònglì tuī yíxià.", "Pintu kayu ini agak seret, perlu sedikit mengerahkan tenaga untuk mendorongnya.")
+                    ),
+                    exercises = bab165Stage5Part1Exercises,
+                    exercisesPart1 = bab165Stage5Part1Exercises,
+                    exercisesPart2 = bab165Stage5Part2Exercises
+                )
+            )
         )
     )
 }
