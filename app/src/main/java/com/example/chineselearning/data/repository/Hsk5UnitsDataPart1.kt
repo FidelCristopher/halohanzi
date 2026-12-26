@@ -2140,6 +2140,198 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                     exercisesPart2 = bab127Stage5Part2Exercises
                 )
             )
+        ),
+        UnitCourse(
+            id = "unit_128",
+            unitNumber = 128,
+            title = "Gejala Penyakit, Nyeri & Kondisi Fisik",
+            subtitle = "Kondisi penyakit, reaksi fisik, nyeri, kebiasaan buruk, pencegahan, dan pemulihan",
+            bannerTitle = "Gejala & Kondisi Fisik",
+            emoji = "",
+            level = "Level 128 (HSK 5)",
+            story = LearningRepository.stories.first(),
+            nodes = listOf(
+                PathNode("u128_n1", "Kondisi Penyakit, Malang & Tak Sesuai", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u128_l1"),
+                PathNode("u128_n2", "Buruk, Kurang, Tak Pernah & Ringan", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u128_l2"),
+                PathNode("u128_n3", "Sebaliknya, Reaksi & Penyakit", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u128_l3"),
+                PathNode("u128_n4", "Kolektif, Gangguan, Bakar & Lemah", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u128_l4"),
+                PathNode("u128_n5", "Berat Hati, Secukupnya, Nyeri & Langgar", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u128_l5"),
+                PathNode("u128_n6", "Kuis Cerita Bab 128", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u128_l1"),
+                PathNode("u128_n7", "Review & Checkpoint Bab 128", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u128_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u128_l1",
+                    title = "Kondisi Penyakit, Musibah, Ekstrem & Ketidaksesuaian",
+                    subtitle = "Kosakata 病情, 不幸, 不得了, dan 不符",
+                    grammarNote = "Evaluasi gejala: 病情 (bìngqíng - kondisi penyakit), 不幸 (búxìng - malang), 不得了 (bùdéliǎo - parah/luar biasa), 不符 (bùfú - tidak sesuai).",
+                    newWords = listOf(
+                        Word("w128_1", "病情", "bìngqíng", "Kondisi penyakit", "Kata Benda", "经过医生细心调理爷爷的病情已经明显好转。", "Jīngguò yīshēng xìxīn tiáolǐ yéye de bìngqíng yǐjīng míngxiǎn hǎozhuǎn.", "Setelah perawatan teliti dari dokter, kondisi penyakit kakek sudah jelas membaik.", hskLevel = 5),
+                        Word("w128_2", "不幸", "búxìng", "Malang / musibah", "Kata Sifat", "他昨天下雨路滑不幸扭伤了脚踝。", "Tā zuótiān xiàyǔ lùhuá búxìng niǔshāng le jiǎohuái.", "Kemarin saat hujan dan jalan licin, malangnya ia terkilir di pergelangan kaki.", hskLevel = 5),
+                        Word("w128_3", "不得了", "bùdéliǎo", "Parah / luar biasa", "Kata Sifat", "听到体检指标全部正常她高兴得不得了。", "Tīngdào tǐjiǎn zhǐbiāo quánbù zhèngcháng tā gāoxìng de bùdéliǎo.", "Mendengar seluruh hasil pemeriksaan kesehatannya normal, ia senang luar biasa.", hskLevel = 5),
+                        Word("w128_4", "不符", "bùfú", "Tidak sesuai", "Kata Kerja", "这份药品说明书的内容与实际包装不符。", "Zhè fèn yàopǐn shuōmíngshū de nèiróng yǔ shíjì bāozhuāng bùfú.", "Isi petunjuk obat ini tidak sesuai dengan kemasan aslinya.", hskLevel = 5)
+                    ),
+                    exercises = bab128Stage1Part1Exercises,
+                    exercisesPart1 = bab128Stage1Part1Exercises,
+                    exercisesPart2 = bab128Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u128_l2",
+                    title = "Kebiasaan Buruk, Kekurangan, Disiplin & Rasa Ringan",
+                    subtitle = "Kosakata 不良, 不足, 从不, dan 淡",
+                    grammarNote = "Gaya hidup sehat: 不良 (bùliáng - buruk), 不足 (bùzú - kurang), 从不 (cóng bù - tidak pernah), 淡 (dàn - hambar/ringan).",
+                    newWords = listOf(
+                        Word("w128_5", "不良", "bùliáng", "Buruk / tidak baik", "Kata Sifat", "熬夜和久坐等不良习惯会慢慢损害健康。", "Áoyè hé jiǔzuò děng bùliáng xíguàn huì mànmàn sǔnhài jiànkāng.", "Kebiasaan buruk seperti begadang dan duduk terlalu lama perlahan merusak kesehatan.", hskLevel = 5),
+                        Word("w128_6", "不足", "bùzú", "Kurang / kekurangan", "Kata Kerja", "长期睡眠不足会导致白天注意力难以集中。", "Chángqī shuìmián bùzú huì dǎozhì báitiān zhùyìlì nányǐ jízhōng.", "Kurang tidur dalam jangka panjang menyebabkan konsentrasi sulit fokus di siang hari.", hskLevel = 5),
+                        Word("w128_7", "从不", "cóng bù", "Tidak pernah", "Kata Keterangan", "爷爷非常注重养生从不抽烟也从不熬夜。", "Yéye fēicháng zhùzhòng yǎngshēng cóngbù chōuyān yě cóngbù áoyè.", "Kakek sangat menjaga kesehatan, tidak pernah merokok dan tidak pernah begadang.", hskLevel = 5),
+                        Word("w128_8", "淡", "dàn", "Hambar / ringan", "Kata Sifat", "医生建议康复期间饮食尽量做得淡一点。", "Yīshēng jiànyì kāngfù qījiān yǐnshí jǐnliàng zuò de dàn yìdiǎn.", "Dokter menyarankan selama masa pemulihan masakan usahakan dibuat sedikit lebih ringan.", hskLevel = 5)
+                    ),
+                    exercises = bab128Stage2Part1Exercises,
+                    exercisesPart1 = bab128Stage2Part1Exercises,
+                    exercisesPart2 = bab128Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u128_l3",
+                    title = "Kebalikan, Justru Sebaliknya, Reaksi & Penyakit",
+                    subtitle = "Kosakata 反, 反而, 反应, dan 疾病",
+                    grammarNote = "Respons tubuh: 反 (fǎn - berlawanan/terbalik), 反而 (fǎn'ér - justru sebaliknya), 反应 (fǎnyìng - reaksi), 疾病 (jíbìng - penyakit).",
+                    newWords = listOf(
+                        Word("w128_9", "反", "fǎn", "Sebaliknya / berlawanan", "Kata Sifat", "你的运动外套穿反了标签露在外面呢。", "Nǐ de yùndòng wàitào chuān fǎn le biāoqiān lù zài wàimiàn ne.", "Jaket olahragamu terpakai terbalik, labelnya terlihat di bagian luar.", hskLevel = 5),
+                        Word("w128_10", "反而", "fǎn'ér", "Justru sebaliknya", "Kata Keterangan", "生病期间过度焦虑不仅无益反而会影响康复。", "Shēngbìng qījiān guòdù jiāolǜ bùjǐn wúyì fǎn'ér huì yǐngxiǎng kāngfù.", "Cemas berlebihan saat sakit tidak hanya sia-sia, justru sebaliknya menghambat pemulihan.", hskLevel = 5),
+                        Word("w128_11", "反应", "fǎnyìng", "Reaksi / respons", "Kata Benda", "保持规律运动能让大脑思维更敏捷反应更快。", "Bǎochí guīlǜ yùndòng néng ràng dànǎo sīwéi gèng mǐnjié fǎnyìng gèng kuài.", "Menjaga olahraga teratur membuat pikiran lebih tajam dan reaksi tubuh lebih cepat.", hskLevel = 5),
+                        Word("w128_12", "疾病", "jíbìng", "Penyakit", "Kata Benda", "定期体检可以帮助我们尽早发现并预防疾病。", "Dìngqī tǐjiǎn kěyǐ bāngzhù wǒmen jìnzǎo fāxiàn bìng yùfáng jíbìng.", "Pemeriksaan kesehatan rutin membantu kita mendeteksi dini dan mencegah penyakit.", hskLevel = 5)
+                    ),
+                    exercises = bab128Stage3Part1Exercises,
+                    exercisesPart1 = bab128Stage3Part1Exercises,
+                    exercisesPart2 = bab128Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u128_l4",
+                    title = "Pemeriksaan Kolektif, Gangguan, Pembakaran Kalori & Lemah",
+                    subtitle = "Kosakata 集体, 毛病, 燃烧, dan 弱",
+                    grammarNote = "Kondisi fisik: 集体 (jítǐ - kolektif), 毛病 (máobìng - gangguan/kebiasaan buruk), 燃烧 (ránshāo - membakar), 弱 (ruò - lemah).",
+                    newWords = listOf(
+                        Word("w128_13", "集体", "jítǐ", "Kolektif / bersama", "Kata Benda", "公司每年春天都会组织员工进行集体体检。", "Gōngsī měinián chūntiān dōu huì zǔzhī yuángōng jìnxíng jítǐ tǐjiǎn.", "Setiap musim semi perusahaan mengorganisasi seluruh karyawan menjalani pemeriksaan kesehatan bersama.", hskLevel = 5),
+                        Word("w128_14", "毛病", "máobìng", "Gangguan / kebiasaan buruk", "Kata Benda", "他下定决心改掉晚睡晚起的坏毛病。", "Tā xiàdìng juéxīn gǎidiào wǎnshuì wǎnqǐ de huài máobìng.", "Ia bertekad kuat menghilangkan kebiasaan buruk tidur larut dan bangun kesiangan.", hskLevel = 5),
+                        Word("w128_15", "燃烧", "ránshāo", "Terbakar / membakar", "Kata Kerja", "坚持有氧运动可以帮助身体高效燃烧多余脂肪。", "Jiānchí yǒuyǎng yùndòng kěyǐ bāngzhù shēntǐ gāoxiào ránshāo duōyú zhīfáng.", "Tekun berolahraga aerobik membantu tubuh membakar lemak berlebih secara efektif.", hskLevel = 5),
+                        Word("w128_16", "弱", "ruò", "Lemah", "Kata Sifat", "大病初愈后身体还比较弱切忌立刻剧烈运动。", "Dàbìng chūyù hòu shēntǐ hái bǐjiào ruò qièjì lìkè jùliè yùndòng.", "Setelah baru sembuh dari sakit berat tubuh masih agak lemah, hindari langsung olahraga berat.", hskLevel = 5)
+                    ),
+                    exercises = bab128Stage4Part1Exercises,
+                    exercisesPart1 = bab128Stage4Part1Exercises,
+                    exercisesPart2 = bab128Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u128_l5",
+                    title = "Berat Hati, Keseimbangan, Rasa Nyeri & Kepatuhan",
+                    subtitle = "Kosakata 舍不得, 适当, 疼痛, dan 违反",
+                    grammarNote = "Pemulihan & etika: 舍不得 (shěbude - tidak tega/berat hati), 适当 (shìdàng - secukupnya), 疼痛 (téngtòng - rasa nyeri), 违反 (wéifǎn - melanggar).",
+                    newWords = listOf(
+                        Word("w128_17", "舍不得", "shěbude", "Tidak tega / berat hati", "Kata Kerja", "即将离开朝夕相处的老师和同学我真舍不得。", "Jíjiāng líkāi zhāoxīxiāngchǔ de lǎoshī hé tóngxué wǒ zhēn shěbude.", "Sebentar lagi berpisah dengan guru dan teman sekelas yang selalu bersama, saya sungguh berat hati.", hskLevel = 5),
+                        Word("w128_18", "适当", "shìdàng", "Secukupnya / tepat", "Kata Sifat", "学习之余适当休息与放松能让效率更高。", "Xuéxí zhīyú shìdàng xiūxi yǔ fàngsōng néng ràng xiàolǜ gènggāo.", "Di sela belajar, istirahat dan rileks secukupnya membuat efisiensi semakin tinggi.", hskLevel = 5),
+                        Word("w128_19", "疼痛", "téngtòng", "Rasa nyeri / sakit", "Kata Sifat", "如果关节持续疼痛一定要及时去医院检查。", "Rúguǒ guānjié chíxù téngtòng yídìng yào jíshí qù yīyuàn jiǎnchá.", "Jika sendi terasa nyeri terus-menerus, wajib segera pergi ke rumah sakit untuk diperiksa.", hskLevel = 5),
+                        Word("w128_20", "违反", "wéifǎn", "Melanggar", "Kata Kerja", "在医院走廊大声喧哗违反了公共场所规定。", "Zài yīyuàn zǒuláng dàshēng xuānhuá wéifǎn le gōnggòng chǎngsuǒ guīdìng.", "Berbicara keras di koridor rumah sakit melanggar peraturan tempat umum.", hskLevel = 5)
+                    ),
+                    exercises = bab128Stage5Part1Exercises,
+                    exercisesPart1 = bab128Stage5Part1Exercises,
+                    exercisesPart2 = bab128Stage5Part2Exercises
+                )
+            )
+        ),
+        UnitCourse(
+            id = "unit_129",
+            unitNumber = 129,
+            title = "Medis, Rumah Sakit, Obat & Pemulihan",
+            subtitle = "Poliklinik, operasi medis, prosedur rumah sakit, obat-obatan, ilmu kedokteran, diagnosis, dan pengobatan",
+            bannerTitle = "Medis & Pemulihan",
+            emoji = "",
+            level = "Level 129 (HSK 5)",
+            story = LearningRepository.stories.first(),
+            nodes = listOf(
+                PathNode("u129_n1", "Patah, Bekas, Mengandung & Poliklinik", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u129_l1"),
+                PathNode("u129_n2", "Lembap, Metode, Operasi & Sarung Tangan", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u129_l2"),
+                PathNode("u129_n3", "Prosedur, Ancaman, Jabat Tangan & Atlet", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u129_l3"),
+                PathNode("u129_n4", "Farmasi, Obat, Layanan & Kedokteran", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u129_l4"),
+                PathNode("u129_n5", "Pamerkan, Diagnosis & Pengobatan", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u129_l5"),
+                PathNode("u129_n6", "Kuis Cerita Bab 129", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u129_l1"),
+                PathNode("u129_n7", "Review & Checkpoint Bab 129", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u129_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u129_l1",
+                    title = "Cedera, Barang Bekas, Kandungan & Rawat Jalan",
+                    subtitle = "Kosakata 断, 二手, 含有, dan 门诊",
+                    grammarNote = "Layanan klinik: 断 (duàn - patah/terputus), 二手 (èrshǒu - bekas/pasif), 含有 (hányǒu - mengandung), 门诊 (ménzhěn - poliklinik rawat jalan).",
+                    newWords = listOf(
+                        Word("w129_1", "断", "duàn", "Patah / terputus", "Kata Kerja", "这根绳子承重太大突然从中间断了。", "Zhè gēn shéngzi chéngzhòng tài dà tūrán cóng zhōngjiān duàn le.", "Tali ini menahan beban terlalu berat sehingga tiba-tiba putus di bagian tengah.", hskLevel = 5),
+                        Word("w129_2", "二手", "èrshǒu", "Bekas / tangan kedua", "Kata Sifat", "环保理念下越来越多学生愿意购买二手教材。", "Huánbǎo lǐniàn xià yuèláiyuè duō xuésheng yuànyì gòumǎi èrshǒu jiàocái.", "Dengan semangat ramah lingkungan, makin banyak siswa bersedia membeli buku ajar bekas.", hskLevel = 5),
+                        Word("w129_3", "含有", "hányǒu", "Mengandung", "Kata Kerja", "这种天然饮品含有丰富的矿物质与维生素。", "Zhè zhǒng tiānrán yǐnpǐn hányǒu fēngfù de kuàngwùzhì yǔ wéishēngsù.", "Minuman alami ini mengandung mineral dan vitamin yang sangat kaya.", hskLevel = 5),
+                        Word("w129_4", "门诊", "ménzhěn", "Poliklinik rawat jalan", "Kata Benda", "市民现在可以提前在手机上预约医院门诊号。", "Shìmín xiànzài kěyǐ tíqián zài shǒujī shang yùyuē yīyuàn ménzhěn hào.", "Warga kini dapat memesan nomor antrean poliklinik rawat jalan lebih awal lewat ponsel.", hskLevel = 5)
+                    ),
+                    exercises = bab129Stage1Part1Exercises,
+                    exercisesPart1 = bab129Stage1Part1Exercises,
+                    exercisesPart2 = bab129Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u129_l2",
+                    title = "Kelembapan, Metode Medis, Operasi & Sarung Tangan",
+                    subtitle = "Kosakata 湿, 手段, 手术, dan 手套",
+                    grammarNote = "Tindakan klinis: 湿 (shī - lembap/basah), 手段 (shǒuduàn - cara/metode), 手术 (shǒushù - operasi medis), 手套 (shǒutào - sarung tangan).",
+                    newWords = listOf(
+                        Word("w129_5", "湿", "shī", "Lembap / basah", "Kata Sifat", "刚洗完头发要及时吹干湿头发睡觉容易着凉。", "Gāng xǐwán tóufa yào jíshí chuīgān shī tóufa shuìjiào róngyì zháoliáng.", "Usai keramas segera keringkan rambut, tidur dengan rambut basah mudah masuk angin.", hskLevel = 5),
+                        Word("w129_6", "手段", "shǒuduàn", "Cara / metode", "Kata Benda", "现代影像检查已成为临床诊断的重要手段。", "Xiàndài yǐngxiàng jiǎnchá yǐ chéngwéi línchuáng zhěnduàn de zhòngyào shǒuduàn.", "Pemeriksaan pencitraan modern telah menjadi metode penting dalam diagnosis klinis.", hskLevel = 5),
+                        Word("w129_7", "手术", "shǒushù", "Operasi medis", "Kata Benda", "手术非常成功医生说休养两周就能康复。", "Shǒushù fēicháng chénggōng yīshēng shuō xiūyǎng liǎng zhōu jiù néng kāngfù.", "Operasinya sangat berhasil, dokter berkata istirahat dua minggu sudah bisa pulih.", hskLevel = 5),
+                        Word("w129_8", "手套", "shǒutào", "Sarung tangan", "Kata Benda", "医生在做检查前会先戴上干净的医用手套。", "Yīshēng zài zuò jiǎnchá qián huì xiān dài shang gānjìng de yīyòng shǒutào.", "Sebelum memeriksa pasien, dokter mengenakan sarung tangan medis yang bersih terlebih dahulu.", hskLevel = 5)
+                    ),
+                    exercises = bab129Stage2Part1Exercises,
+                    exercisesPart1 = bab129Stage2Part1Exercises,
+                    exercisesPart2 = bab129Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u129_l3",
+                    title = "Prosedur Medis, Risiko, Jabat Tangan & Atlet",
+                    subtitle = "Kosakata 手续, 威胁, 握手, dan 选手",
+                    grammarNote = "Administrasi & sportivitas: 手续 (shǒuxù - prosedur), 威胁 (wēixié - mengancam), 握手 (wòshǒu - berjabat tangan), 选手 (xuǎnshǒu - peserta/atlet).",
+                    newWords = listOf(
+                        Word("w129_9", "手续", "shǒuxù", "Prosedur / administrasi", "Kata Benda", "在护士热情引导下我们很快办好了出院手续。", "Zài hùshi rèqíng yǐndǎo xià wǒmen hěnkuài bàn hǎo le chūyuàn shǒuxù.", "Dengan panduan ramah perawat, kami cepat menyelesaikan prosedur keluar rumah sakit.", hskLevel = 5),
+                        Word("w129_10", "威胁", "wēixié", "Mengancam", "Kata Kerja", "空气污染和缺乏运动正成为威胁健康的隐患。", "Kōngqì wūrǎn hé quēfá yùndòng zhèng chéngwéi wēixié jiànkāng de yǐnhuàn.", "Polusi udara dan kurang bergerak menjadi risiko yang mengancam kesehatan.", hskLevel = 5),
+                        Word("w129_11", "握手", "wòshǒu", "Berjabat tangan", "Kata Kerja", "康复出院时病人感激地与主治医生握手致谢。", "Kāngfù chūyuàn shí bìngrén gǎnjī de yǔ zhǔzhì yīshēng wòshǒu zhìxiè.", "Saat sembuh dan keluar rumah sakit, pasien berjabat tangan penuh syukur dengan dokter.", hskLevel = 5),
+                        Word("w129_12", "选手", "xuǎnshǒu", "Peserta / atlet", "Kata Benda", "医疗保障团队全程守护着每位马拉松选手的安全。", "Yīliáo bǎozhàng tuánduì quánchéng shǒuhù zhe měi wèi mǎlāsōng xuǎnshǒu de ānquán.", "Tim medis siaga penuh menjaga keselamatan setiap peserta lomba maraton sepanjang rute.", hskLevel = 5)
+                    ),
+                    exercises = bab129Stage3Part1Exercises,
+                    exercisesPart1 = bab129Stage3Part1Exercises,
+                    exercisesPart2 = bab129Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u129_l4",
+                    title = "Farmasi, Obat Medis, Layanan Kesehatan & Kedokteran",
+                    subtitle = "Kosakata 药品, 药物, 医疗, dan 医学",
+                    grammarNote = "Dunia kesehatan: 药品 (yàopǐn - obat-obatan), 药物 (yàowù - obat medis), 医疗 (yīliáo - layanan medis), 医学 (yīxué - ilmu kedokteran).",
+                    newWords = listOf(
+                        Word("w129_13", "药品", "yàopǐn", "Obat-obatan / farmasi", "Kata Benda", "家庭药箱里的常用药品应定期检查有效期。", "Jiātíng yàoxiāng lǐ de chángyòng yàopǐn yīng dìngqī jiǎnchá yǒuxiàoqī.", "Obat-obatan harian di kotak P3K rumah hendaknya diperiksa tanggal kedaluwarsanya secara rutin.", hskLevel = 5),
+                        Word("w129_14", "药物", "yàowù", "Obat medis", "Kata Benda", "请严格遵照医嘱按时服用药物切勿自行停药。", "Qǐng yángé zūnzhào yīzhǔ ànshí fúyòng yàowù qièwù zìxíng tíngyào.", "Harap patuhi petunjuk dokter minum obat medis tepat waktu, jangan berhenti sendiri.", hskLevel = 5),
+                        Word("w129_15", "医疗", "yīliáo", "Layanan medis", "Kata Kerja", "随着科技发展偏远地区的医疗条件也越来越好。", "Suízhe kējì fāzhǎn piānyuǎn dìqū de yīliáo tiáojiàn yě yuèláiyuè hǎo.", "Seiring kemajuan teknologi, kondisi layanan medis di daerah terpencil pun makin baik.", hskLevel = 5),
+                        Word("w129_16", "医学", "yīxué", "Ilmu kedokteran", "Kata Benda", "姐姐从小梦想当医生考上了著名的医学院。", "Jiějie cóngxiǎo mèngxiǎng dāng yīshēng kǎo shang le zhùmíng de yīxué yuàn.", "Kakak sejak kecil bercita-cita menjadi dokter dan diterima di fakultas kedokteran ternama.", hskLevel = 5)
+                    ),
+                    exercises = bab129Stage4Part1Exercises,
+                    exercisesPart1 = bab129Stage4Part1Exercises,
+                    exercisesPart2 = bab129Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u129_l5",
+                    title = "Pameran Medis, Diagnosis & Pengobatan Tuntas",
+                    subtitle = "Kosakata 展示, 诊断, 治, dan 治疗",
+                    grammarNote = "Diagnosis & terapi: 展示 (zhǎnshì - menampilkan), 诊断 (zhěnduàn - mendiagnosis), 治 (zhì - mengobati/menyembuhkan), 治疗 (zhìliáo - pengobatan medis).",
+                    newWords = listOf(
+                        Word("w129_17", "展示", "zhǎnshì", "Menampilkan / memamerkan", "Kata Kerja", "博览会集中展示了全球最新的智能医疗成果。", "Bólǎnhuì jízhōng zhǎnshì le quánqiú zuìxīn de zhìnéng yīliáo chéngguǒ.", "Pameran ini secara terpusat menampilkan capaian medis pintar terbaru dunia.", hskLevel = 5),
+                        Word("w129_18", "诊断", "zhěnduàn", "Mendiagnosis", "Kata Kerja", "医生结合化验结果迅速做出了准确的诊断。", "Yīshēng jiéhé huàyàn jiéguǒ xùnsù zuòchū le zhǔnquè de zhěnduàn.", "Dokter menggabungkan hasil laboratorium dan segera membuat diagnosis yang akurat.", hskLevel = 5),
+                        Word("w129_19", "治", "zhì", "Mengobati / menyembuhkan", "Kata Kerja", "这位老中医医术高明治好了许多疑难杂症。", "Zhè wèi lǎo Zhōngyī yīshù gāomíng zhì hǎo le xǔduō yínán zázhèng.", "Tabib senior pengobatan tradisional ini sangat ahli dan menyembuhkan banyak penyakit sulit.", hskLevel = 5),
+                        Word("w129_20", "治疗", "zhìliáo", "Pengobatan medis", "Kata Kerja", "只要积极配合医生的治疗方案很快就会痊愈。", "Zhǐyào jījí pèihé yīshēng de zhìliáo fāng'àn hěnkuài jiù huì quányù.", "Asalkan aktif bekerja sama dengan rencana pengobatan dokter, sebentar lagi pasti sembuh.", hskLevel = 5)
+                    ),
+                    exercises = bab129Stage5Part1Exercises,
+                    exercisesPart1 = bab129Stage5Part1Exercises,
+                    exercisesPart2 = bab129Stage5Part2Exercises
+                )
+            )
         )
     )
 }
