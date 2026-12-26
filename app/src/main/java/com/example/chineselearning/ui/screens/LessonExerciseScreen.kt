@@ -168,6 +168,8 @@ fun LessonExerciseScreen(
     var correctPulseCount by remember { mutableIntStateOf(0) }
     var isLessonCompleted by remember { mutableStateOf(false) }
     var typedPinyin by remember(exercise?.id) { mutableStateOf("") }
+    var lastSubmitTimeMs by remember { mutableLongStateOf(0L) }
+    var lastAdvanceTimeMs by remember { mutableLongStateOf(0L) }
 
     LaunchedEffect(exercise?.id) {
         val ex = exercise
@@ -254,6 +256,7 @@ fun LessonExerciseScreen(
             pulseCount = correctPulseCount
         )
         isCorrect = answerIsCorrect
+        lastSubmitTimeMs = SystemClock.elapsedRealtime()
         isSubmitted = true
 
         // Catat akurasi percobaan pertama (hanya di ronde utama)
@@ -280,7 +283,16 @@ fun LessonExerciseScreen(
         typedPinyin = ""
     }
 
-    fun nextExercise() {
+    fun nextExercise(requireSubmitted: Boolean = true) {
+        val now = SystemClock.elapsedRealtime()
+        // Guard 1: Prevent double-advance when tapping LANJUTKAN during exit animation
+        if (requireSubmitted && !isSubmitted) return
+        // Guard 2: Prevent rapid spam-clicks on PERIKSA from immediately firing LANJUTKAN
+        if (requireSubmitted && (now - lastSubmitTimeMs) < 350L) return
+        // Guard 3: Global debounce across all exercise types (including MATCH_PAIRS)
+        if ((now - lastAdvanceTimeMs) < 350L) return
+        lastAdvanceTimeMs = now
+
         if (!isReviewMode) {
             if (currentExerciseIdx >= mainExercises.size - 1) {
                 // Bab utama selesai: periksa apakah ada soal yang perlu di-review
@@ -655,7 +667,7 @@ fun LessonExerciseScreen(
                                                     firstAttemptCorrectCount++
                                                 }
                                             }
-                                            nextExercise()
+                                            nextExercise(requireSubmitted = false)
                                         } else {
                                             submitAnswer()
                                         }
