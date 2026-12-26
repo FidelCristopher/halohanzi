@@ -1,5 +1,7 @@
 package com.example.chineselearning
 
+import com.example.chineselearning.data.model.Exercise
+import com.example.chineselearning.data.model.ExerciseType
 import com.example.chineselearning.data.model.Word
 import com.example.chineselearning.data.repository.LearningRepository
 import com.example.chineselearning.data.repository.WordTranslationLookup
@@ -68,5 +70,45 @@ class WordTranslationLookupTest {
             val found = WordTranslationLookup.lookupByHanzi(word.hanzi)
             assertNotNull("Missing lookup entry for ${word.hanzi}", found)
         }
+    }
+
+    @Test
+    fun lookupByIndonesianMatchesExerciseContextAndSuppressesGhostHints() {
+        // Case 1: "sepasang" in "他们 是 一 对 年轻 的 夫妻。" must resolve to 对 / 一对 (NEVER 双!)
+        val coupleExercise = Exercise(
+            id = "u31_s1_p1_q5",
+            type = ExerciseType.SENTENCE_BUILDER,
+            title = "Apa yang Anda dengar?",
+            targetTranslation = "Mereka adalah sepasang suami istri muda.",
+            targetHanzi = "他们 是 一 对 年轻 的 夫妻。",
+            targetPinyin = "Tāmen shì yí duì niánqīng de fūqī.",
+            wordChips = listOf("他们:tāmen", "是:shì", "一:yí", "对:duì", "年轻:niánqīng", "的:de", "夫妻。:fūqī.", "爱人:àiren"),
+            correctAnswer = "他们,是,一,对,年轻,的,夫妻。"
+        )
+        val sepasang = WordTranslationLookup.lookupByIndonesian("sepasang", exerciseContext = coupleExercise)
+        assertNotNull("Expected 'sepasang' to resolve from exercise context", sepasang)
+        assertTrue(
+            "Expected 'sepasang' to resolve to 对 or 一对, but got ${sepasang!!.hanzi}",
+            sepasang.hanzi == "对" || sepasang.hanzi == "一对"
+        )
+
+        // Case 2: "sangat" in exercise using 非常 must resolve to 非常 (NEVER 很!)
+        val veryExercise = Exercise(
+            id = "test_very_feichang",
+            type = ExerciseType.SENTENCE_BUILDER,
+            title = "Terjemahkan kalimat ini",
+            targetTranslation = "Pasangan itu sangat bahagia.",
+            targetHanzi = "那 对 夫妻 非常 幸福。",
+            targetPinyin = "Nà duì fūqī fēicháng xìngfú.",
+            wordChips = listOf("那:nà", "对:duì", "夫妻:fūqī", "非常:fēicháng", "幸福。:xìngfú."),
+            correctAnswer = "那,对,夫妻,非常,幸福。"
+        )
+        val sangat = WordTranslationLookup.lookupByIndonesian("sangat", exerciseContext = veryExercise)
+        assertNotNull(sangat)
+        assertEquals("非常", sangat!!.hanzi)
+
+        // Case 3: Ghost hint guard in SENTENCE_BUILDER — word absent from chips/target returns null
+        val ghost = WordTranslationLookup.lookupByIndonesian("sepeda", exerciseContext = coupleExercise)
+        assertNull("Expected absent word in SENTENCE_BUILDER to return null (no ghost hint)", ghost)
     }
 }

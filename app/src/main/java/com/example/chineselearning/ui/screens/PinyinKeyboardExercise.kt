@@ -403,6 +403,7 @@ fun PinyinKeyboardExercise(
                     preferredWords = preferredWords,
                     ttsManager = ttsManager,
                     hidePinyin = false,
+                    exerciseContext = exercise,
                     fontSize = 19.sp,
                     color = DeepNavy,
                     modifier = Modifier
