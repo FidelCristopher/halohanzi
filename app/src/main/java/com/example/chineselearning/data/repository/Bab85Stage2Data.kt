@@ -11,29 +11,34 @@ val bab85Stage2Part1Exercises = listOf(
         id = "u85_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "对面",
-        targetPinyin = "duìmiàn",
-        targetTranslation = "seberang / hadapan",
-        correctAnswer = "seberang / hadapan",
-        audioToSpeak = "对面",
+        targetHanzi = "北部",
+        targetPinyin = "běibù",
+        targetTranslation = "Bagian utara",
+        correctAnswer = "Bagian utara",
+        audioToSpeak = "北部",
         pictureOptions = listOf(
-            PictureOption("u85_s2_p1_opt1_1", "seberang / hadapan", "", R.drawable.art_pos_front, true),
-            PictureOption("u85_s2_p1_opt1_2", "kamar", "", R.drawable.art_fam_room, false),
-            PictureOption("u85_s2_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u85_s2_p1_opt1_4", "kereta", "", R.drawable.art_trans_train, false)
+            PictureOption("u85_s2_p1_opt1_1", "Bagian utara", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u85_s2_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u85_s2_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u85_s2_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
 
     Exercise(
         id = "u85_s2_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Tepat di seberang sekolah kami terdapat sebuah perpustakaan besar.",
-        targetHanzi = "我们 学校 的 对面 有 一 座 大 图书馆 。",
-        targetPinyin = "Wǒmen xuéxiào de duìmiàn yǒu yí zuò dà túshūguǎn .",
-        wordChips = listOf("我们:Wǒmen", "学校:xuéxiào", "的:de", "对面:duìmiàn", "有:yǒu", "一:yí", "座:zuò", "大:dà", "图书馆:túshūguǎn", "。:."),
-        correctAnswer = "我们,学校,的,对面,有,一,座,大,图书馆,。",
-        audioToSpeak = "我们学校的对面有一座大图书馆。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "南部",
+        targetPinyin = "nánbù",
+        targetTranslation = "Bagian selatan",
+        correctAnswer = "Bagian selatan",
+        audioToSpeak = "南部",
+        pictureOptions = listOf(
+            PictureOption("u85_s2_p1_opt2_1", "Bagian selatan", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u85_s2_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u85_s2_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u85_s2_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
     ),
 
     Exercise(
@@ -42,10 +47,8 @@ val bab85Stage2Part1Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u85_s2_p1_m3_1", "对面", "duìmiàn", "seberang / hadapan"),
-            MatchPairItem("u85_s2_p1_m3_2", "方面", "fāngmiàn", "aspek / bidang"),
-            MatchPairItem("u85_s2_p1_m3_3", "周围", "zhōuwéi", "sekeliling"),
-            MatchPairItem("u85_s2_p1_m3_4", "中央", "zhōngyāng", "pusat / tengah")
+            MatchPairItem("u85_s2_p1_m3_1", "北部", "běibù", "Bagian utara"),
+            MatchPairItem("u85_s2_p1_m3_2", "南部", "nánbù", "Bagian selatan")
         )
     ),
 
@@ -53,97 +56,86 @@ val bab85Stage2Part1Exercises = listOf(
         id = "u85_s2_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "seberang / hadapan",
-        sentenceWithBlank = "对面 (________)",
-        targetHanzi = "对面",
-        targetPinyin = "duìmiàn",
-        correctAnswer = "duimian",
-        keyboardKeys = listOf("d", "u", "i", "m", "a", "n", "e", "o", "g", "b", "c", "h"),
-        audioToSpeak = "对面"
+        targetTranslation = "Bagian utara",
+        sentenceWithBlank = "北部 (________)",
+        targetHanzi = "北部",
+        targetPinyin = "běibù",
+        correctAnswer = "beibu",
+        keyboardKeys = listOf("b", "e", "i", "u", "a", "o", "n", "g", "h", "s", "t", "l"),
+        audioToSpeak = "北部"
     ),
 
     Exercise(
         id = "u85_s2_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Kedua kota ini memiliki keunggulan masing-masing dalam aspek iklim dan transportasi.",
-        targetHanzi = "两 座 城市 在 气候 和 交通 方面 各有 特点 。",
-        targetPinyin = "Liǎng zuò chéngshì zài qìhòu hé jiāotōng fāngmiàn gèyǒu tèdiǎn .",
-        wordChips = listOf("两:Liǎng", "座:zuò", "城市:chéngshì", "在:zài", "气候:qìhòu", "和:hé", "交通:jiāotōng", "方面:fāngmiàn", "各有:gèyǒu", "特点:tèdiǎn", "。:."),
-        correctAnswer = "两,座,城市,在,气候,和,交通,方面,各有,特点,。",
-        illustrationRes = 0,
-        audioToSpeak = "两座城市在气候和交通方面各有特点。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Bagian selatan",
+        sentenceWithBlank = "南部 (________)",
+        targetHanzi = "南部",
+        targetPinyin = "nánbù",
+        correctAnswer = "nanbu",
+        keyboardKeys = listOf("n", "a", "b", "u", "e", "i", "o", "g", "h", "s", "t", "l"),
+        audioToSpeak = "南部"
     ),
 
     Exercise(
         id = "u85_s2_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "我 在 地理 方面 很 感兴趣 ， 喜欢 研究 地图 。",
-        targetPinyin = "Wǒ zài dìlǐ fāngmiàn hěn gǎnxìngqù , xǐhuan yánjiū dìtú .",
-        targetTranslation = "Saya sangat tertarik pada bidang geografi dan suka mempelajari peta.",
-        correctAnswer = "Wǒ zài dìlǐ fāngmiàn hěn gǎnxìngqù , xǐhuan yánjiū dìtú .\n我 在 地理 方面 很 感兴趣 ， 喜欢 研究 地图 。",
+        targetHanzi = "北部 冬天 很 冷。",
+        targetPinyin = "Běibù dōngtiān hěn lěng.",
+        targetTranslation = "Musim dingin di bagian utara sangat dingin.",
+        correctAnswer = "Musim dingin di bagian utara sangat dingin.",
+        audioToSpeak = "北部冬天很冷。",
         options = listOf(
-            "Wǒ zài dìlǐ fāngmiàn hěn gǎnxìngqù , xǐhuan yánjiū dìtú .\n我 在 地理 方面 很 感兴趣 ， 喜欢 研究 地图 。",
-            "Zhè jiā cāntīng de miàntiáo wèidao tèbié xiāngtián kěkǒu .\n这 家 餐厅 的 面条 味道 特别 香甜 可口 。",
-            "Wǒ zài túshūguǎn jiè le sān běn lìshǐ gùshi shū .\n我 在 图书馆 借 了 三 本 历史 故事 书 。"
-        ),
-        audioToSpeak = "我在地理方面很感兴趣，喜欢研究地图。"
+            "Musim dingin di bagian utara sangat dingin.",
+            "Rumah teman saya ada di bagian utara kota.",
+            "Cuaca di bagian selatan lebih hangat daripada bagian utara.",
+            "Beijing adalah ibu kota Tiongkok."
+        )
     ),
 
     Exercise(
         id = "u85_s2_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "方面",
-        targetPinyin = "fāngmiàn",
-        targetTranslation = "aspek / sisi",
-        correctAnswer = "aspek / sisi",
-        audioToSpeak = "方面",
-        pictureOptions = listOf(
-            PictureOption("u85_s2_p1_opt7_1", "aspek / sisi", "", R.drawable.art_edu_notebook, true),
-            PictureOption("u85_s2_p1_opt7_2", "berlari", "", R.drawable.art_sport_running, false),
-            PictureOption("u85_s2_p1_opt7_3", "melukis", "", R.drawable.art_hobby_painting, false),
-            PictureOption("u85_s2_p1_opt7_4", "roti", "", R.drawable.art_food_bread, false)
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "南部 经常 下雨。",
+        targetPinyin = "Nánbù jīngcháng xiàyǔ.",
+        targetTranslation = "Di bagian selatan sering turun hujan.",
+        correctAnswer = "Di bagian selatan sering turun hujan.",
+        illustrationRes = 0,
+        audioToSpeak = "南部经常下雨。",
+        options = listOf(
+            "Di bagian selatan sering turun hujan.",
+            "Kamu berasal dari provinsi mana?",
+            "Saya tinggal di distrik timur kota ini.",
+            "Pemandangan provinsi ini sangat mempesona."
         )
     ),
 
     Exercise(
         id = "u85_s2_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "aspek / sisi",
-        sentenceWithBlank = "方面 (________)",
-        targetHanzi = "方面",
-        targetPinyin = "fāngmiàn",
-        correctAnswer = "fangmian",
-        keyboardKeys = listOf("f", "a", "n", "g", "m", "i", "e", "o", "u", "b", "c", "h"),
-        audioToSpeak = "方面"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Musim dingin di bagian utara sangat dingin.",
+        targetHanzi = "北部 冬天 很 冷。",
+        targetPinyin = "Běibù dōngtiān hěn lěng.",
+        wordChips = listOf("北部:Běibù", "冬天:dōngtiān", "很:hěn", "冷。:lěng."),
+        correctAnswer = "北部,冬天,很,冷。",
+        illustrationRes = 0,
+        audioToSpeak = "北部冬天很冷。"
     ),
 
     Exercise(
         id = "u85_s2_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Di seberang jalan itu baru dibuka sebuah taman bunga yang indah.",
-        targetHanzi = "马路 对面 新 建 了 一个 漂亮 的 公园 。",
-        targetPinyin = "Mǎlù duìmiàn xīn jiàn le yígè piàoliang de gōngyuán .",
-        wordChips = listOf("马路:Mǎlù", "对面:duìmiàn", "新:xīn", "建:jiàn", "了:le", "一个:yígè", "漂亮:piàoliang", "的:de", "公园:gōngyuán", "。:."),
-        correctAnswer = "马路,对面,新,建,了,一个,漂亮,的,公园,。",
-        audioToSpeak = "马路对面新建了一个漂亮的公园。"
-    ),
-
-    Exercise(
-        id = "u85_s2_p1_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u85_s2_p1_m10_1", "对面", "duìmiàn", "di seberang"),
-            MatchPairItem("u85_s2_p1_m10_2", "方面", "fāngmiàn", "segi / bidang"),
-            MatchPairItem("u85_s2_p1_m10_3", "气候", "qìhòu", "iklim"),
-            MatchPairItem("u85_s2_p1_m10_4", "研究", "yánjiū", "meneliti")
-        )
+        targetTranslation = "Di bagian selatan sering turun hujan.",
+        targetHanzi = "南部 经常 下雨。",
+        targetPinyin = "Nánbù jīngcháng xiàyǔ.",
+        wordChips = listOf("南部:Nánbù", "经常:jīngcháng", "下雨。:xiàyǔ."),
+        correctAnswer = "南部,经常,下雨。",
+        audioToSpeak = "南部经常下雨。"
     )
 )
 
@@ -152,138 +144,100 @@ val bab85Stage2Part2Exercises = listOf(
         id = "u85_s2_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "海洋",
-        targetPinyin = "hǎiyáng",
-        targetTranslation = "samudra / lautan",
-        correctAnswer = "samudra / lautan",
-        audioToSpeak = "海洋",
+        targetHanzi = "南部",
+        targetPinyin = "nánbù",
+        targetTranslation = "Bagian selatan",
+        correctAnswer = "Bagian selatan",
+        audioToSpeak = "南部",
         pictureOptions = listOf(
-            PictureOption("u85_s2_p2_opt1_1", "samudra / lautan", "", R.drawable.art_food_water, true),
-            PictureOption("u85_s2_p2_opt1_2", "mie", "", R.drawable.art_food_noodles, false),
-            PictureOption("u85_s2_p2_opt1_3", "nenek", "", R.drawable.art_fam_grandmother, false),
-            PictureOption("u85_s2_p2_opt1_4", "piala", "", R.drawable.art_trophy_celebration, false)
+            PictureOption("u85_s2_p2_opt1_1", "Bagian selatan", "", R.drawable.art_edu_school, true),
+            PictureOption("u85_s2_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u85_s2_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u85_s2_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
 
     Exercise(
         id = "u85_s2_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Samudra menutupi sebagian besar luas permukaan bumi kita.",
-        targetHanzi = "海洋 占 了 地球 表面 的 大部分 面积 。",
-        targetPinyin = "Hǎiyáng zhàn le dìqiú biǎomiàn de dàbùfen miànjī .",
-        wordChips = listOf("海洋:Hǎiyáng", "占:zhàn", "了:le", "地球:dìqiú", "表面:biǎomiàn", "的:de", "大部分:dàbùfen", "面积:miànjī", "。:."),
-        correctAnswer = "海洋,占,了,地球,表面,的,大部分,面积,。",
-        audioToSpeak = "海洋占了地球表面的大部分面积。"
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u85_s2_p2_m2_1", "北部", "běibù", "Bagian utara"),
+            MatchPairItem("u85_s2_p2_m2_2", "南部", "nánbù", "Bagian selatan")
+        )
     ),
 
     Exercise(
         id = "u85_s2_p2_q3",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u85_s2_p2_m3_1", "海洋", "hǎiyáng", "samudra / lautan"),
-            MatchPairItem("u85_s2_p2_m3_2", "江", "jiāng", "sungai besar"),
-            MatchPairItem("u85_s2_p2_m3_3", "地球", "dìqiú", "bumi"),
-            MatchPairItem("u85_s2_p2_m3_4", "面积", "miànjī", "luas wilayah")
-        )
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Bagian selatan",
+        sentenceWithBlank = "南部 (________)",
+        targetHanzi = "南部",
+        targetPinyin = "nánbù",
+        correctAnswer = "nanbu",
+        keyboardKeys = listOf("n", "a", "b", "u", "e", "i", "o", "g", "h", "s", "t", "l"),
+        audioToSpeak = "南部"
     ),
 
     Exercise(
         id = "u85_s2_p2_q4",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "samudra / lautan",
-        sentenceWithBlank = "海洋 (________)",
-        targetHanzi = "海洋",
-        targetPinyin = "hǎiyáng",
-        correctAnswer = "haiyang",
-        keyboardKeys = listOf("h", "a", "i", "y", "n", "g", "e", "o", "u", "b", "c", "d"),
-        audioToSpeak = "海洋"
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我 朋友家 在 城市 的 北部。",
+        targetPinyin = "Wǒ péngyoujiā zài chéngshì de běibù.",
+        targetTranslation = "Rumah teman saya ada di bagian utara kota.",
+        correctAnswer = "Rumah teman saya ada di bagian utara kota.",
+        audioToSpeak = "我朋友家在城市的北部。",
+        options = listOf(
+            "Rumah teman saya ada di bagian utara kota.",
+            "Cuaca di bagian selatan lebih hangat daripada bagian utara.",
+            "Beijing adalah ibu kota Tiongkok.",
+            "Kamu berasal dari provinsi mana?"
+        )
     ),
 
     Exercise(
         id = "u85_s2_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
+        type = ExerciseType.SENTENCE_CHOICE,
         title = "Apa yang Anda dengar?",
-        targetTranslation = "Sungai Yangtze adalah sungai terpanjang di Tiongkok.",
-        targetHanzi = "长江 是 中国 最 长 的 一 条 大 江 。",
-        targetPinyin = "Chángjiāng shì Zhōngguó zuì cháng de yì tiáo dà jiāng .",
-        wordChips = listOf("长江:Chángjiāng", "是:shì", "中国:Zhōngguó", "最:zuì", "长:cháng", "的:de", "一:yì", "条:tiáo", "大:dà", "江:jiāng", "。:."),
-        correctAnswer = "长江,是,中国,最,长,的,一,条,大,江,。",
+        targetHanzi = "南部 的 天气 比 北部 暖和。",
+        targetPinyin = "Nánbù de tiānqì bǐ běibù nuǎnhuo.",
+        targetTranslation = "Cuaca di bagian selatan lebih hangat daripada bagian utara.",
+        correctAnswer = "Cuaca di bagian selatan lebih hangat daripada bagian utara.",
         illustrationRes = 0,
-        audioToSpeak = "长江是中国最长的一条大江。"
+        audioToSpeak = "南部的天气比北部暖和。",
+        options = listOf(
+            "Cuaca di bagian selatan lebih hangat daripada bagian utara.",
+            "Saya tinggal di distrik timur kota ini.",
+            "Pemandangan provinsi ini sangat mempesona.",
+            "Samudra sangat luas."
+        )
     ),
 
     Exercise(
         id = "u85_s2_p2_q6",
-        type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "保护 海洋 生态 环境 是 全人类 共同 的 责任 。",
-        targetPinyin = "Bǎohù hǎiyáng shēngtài huánjìng shì quánrénlèi gòngtóng de zérèn .",
-        targetTranslation = "Melindungi lingkungan ekosistem laut adalah tanggung jawab bersama umat manusia.",
-        correctAnswer = "Bǎohù hǎiyáng shēngtài huánjìng shì quánrénlèi gòngtóng de zérèn .\n保护 海洋 生态 环境 是 全人类 共同 的 责任 。",
-        options = listOf(
-            "Bǎohù hǎiyáng shēngtài huánjìng shì quánrénlèi gòngtóng de zérèn .\n保护 海洋 生态 环境 是 全人类 共同 的 责任 。",
-            "Zhè běn xiǎoshuō de gùshi qíngjié fēicháng gǎnrén dòngtīng .\n这 本 小说 的 故事 情节 非常 感人 动听 。",
-            "Míngtiān xiàwǔ wǒmen qù tǐyùguǎn dǎ lánqiú hé pīngpāngqiú .\n明天 下午 我们 去 体育馆 打 篮球 和 乒乓球 。"
-        ),
-        audioToSpeak = "保护海洋生态环境是全人类共同的责任。"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Rumah teman saya ada di bagian utara kota.",
+        targetHanzi = "我 朋友家 在 城市 的 北部。",
+        targetPinyin = "Wǒ péngyoujiā zài chéngshì de běibù.",
+        wordChips = listOf("我:Wǒ", "朋友家:péngyoujiā", "在:zài", "城市:chéngshì", "的:de", "北部。:běibù."),
+        correctAnswer = "我,朋友家,在,城市,的,北部。",
+        illustrationRes = 0,
+        audioToSpeak = "我朋友家在城市的北部。"
     ),
 
     Exercise(
         id = "u85_s2_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "江",
-        targetPinyin = "jiāng",
-        targetTranslation = "sungai besar",
-        correctAnswer = "sungai besar",
-        audioToSpeak = "江",
-        pictureOptions = listOf(
-            PictureOption("u85_s2_p2_opt7_1", "sungai besar", "", R.drawable.art_nature_flower, true),
-            PictureOption("u85_s2_p2_opt7_2", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u85_s2_p2_opt7_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u85_s2_p2_opt7_4", "sekolah", "", R.drawable.art_edu_school, false)
-        )
-    ),
-
-    Exercise(
-        id = "u85_s2_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "sungai besar",
-        sentenceWithBlank = "江 (________)",
-        targetHanzi = "江",
-        targetPinyin = "jiāng",
-        correctAnswer = "jiang",
-        keyboardKeys = listOf("j", "i", "a", "n", "g", "e", "o", "u", "b", "c", "d", "h"),
-        audioToSpeak = "江"
-    ),
-
-    Exercise(
-        id = "u85_s2_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Malam hari berjalan santai di tepi sungai anginnya sejuk sekali.",
-        targetHanzi = "晚上 在 江 边 散步 ， 微风 非常 凉爽 。",
-        targetPinyin = "Wǎnshang zài jiāng biān sànbù , wēifēng fēicháng liángshuǎng .",
-        wordChips = listOf("晚上:Wǎnshang", "在:zài", "江:jiāng", "边:biān", "散步:sànbù", "，:,", "微风:wēifēng", "非常:fēicháng", "凉爽:liángshuǎng", "。:."),
-        correctAnswer = "晚上,在,江,边,散步,，,微风,非常,凉爽,。",
-        audioToSpeak = "晚上在江边散步，微风非常凉爽。"
-    ),
-
-    Exercise(
-        id = "u85_s2_p2_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u85_s2_p2_m10_1", "海洋", "hǎiyáng", "lautan luas"),
-            MatchPairItem("u85_s2_p2_m10_2", "江", "jiāng", "sungai besar"),
-            MatchPairItem("u85_s2_p2_m10_3", "长江", "Chángjiāng", "Sungai Yangtze"),
-            MatchPairItem("u85_s2_p2_m10_4", "生态", "shēngtài", "ekosistem")
-        )
+        targetTranslation = "Cuaca di bagian selatan lebih hangat daripada bagian utara.",
+        targetHanzi = "南部 的 天气 比 北部 暖和。",
+        targetPinyin = "Nánbù de tiānqì bǐ běibù nuǎnhuo.",
+        wordChips = listOf("南部:Nánbù", "的:de", "天气:tiānqì", "比:bǐ", "北部:běibù", "暖和。:nuǎnhuo."),
+        correctAnswer = "南部,的,天气,比,北部,暖和。",
+        audioToSpeak = "南部的天气比北部暖和。"
     )
 )

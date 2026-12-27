@@ -11,29 +11,34 @@ val bab84Stage4Part1Exercises = listOf(
         id = "u84_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "普遍",
-        targetPinyin = "pǔbiàn",
-        targetTranslation = "umum / tersebar luas",
-        correctAnswer = "umum / tersebar luas",
-        audioToSpeak = "普遍",
+        targetHanzi = "入",
+        targetPinyin = "rù",
+        targetTranslation = "Masuk",
+        correctAnswer = "Masuk",
+        audioToSpeak = "入",
         pictureOptions = listOf(
-            PictureOption("u84_s4_p1_opt1_1", "umum / tersebar luas", "", R.drawable.art_two_friends, true),
-            PictureOption("u84_s4_p1_opt1_2", "naik ke atas", "", R.drawable.art_pos_up, false),
-            PictureOption("u84_s4_p1_opt1_3", "paman", "", R.drawable.art_rel_uncle, false),
-            PictureOption("u84_s4_p1_opt1_4", "buku mandarin", "", R.drawable.art_edu_book_chinese, false)
+            PictureOption("u84_s4_p1_opt1_1", "Masuk", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u84_s4_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u84_s4_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u84_s4_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
 
     Exercise(
         id = "u84_s4_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Di kota besar, gedung apartemen bertingkat tinggi sudah sangat umum.",
-        targetHanzi = "大 城市 里 ， 高层 公寓 已经 非常 普遍 。",
-        targetPinyin = "Dà chéngshì lǐ , gāocéng gōngyù yǐjīng fēicháng pǔbiàn .",
-        wordChips = listOf("大:Dà", "城市:chéngshì", "里:lǐ", "，:,", "高层:gāocéng", "公寓:gōngyù", "已经:yǐjīng", "非常:fēicháng", "普遍:pǔbiàn", "。:."),
-        correctAnswer = "大,城市,里,，,高层,公寓,已经,非常,普遍,。",
-        audioToSpeak = "大城市里，高层公寓已经非常普遍。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "入口",
+        targetPinyin = "rùkǒu",
+        targetTranslation = "Pintu masuk",
+        correctAnswer = "Pintu masuk",
+        audioToSpeak = "入口",
+        pictureOptions = listOf(
+            PictureOption("u84_s4_p1_opt2_1", "Pintu masuk", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u84_s4_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u84_s4_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u84_s4_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+        )
     ),
 
     Exercise(
@@ -42,10 +47,9 @@ val bab84Stage4Part1Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u84_s4_p1_m3_1", "普遍", "pǔbiàn", "umum / meluas"),
-            MatchPairItem("u84_s4_p1_m3_2", "入", "rù", "masuk"),
-            MatchPairItem("u84_s4_p1_m3_3", "高层", "gāocéng", "bertingkat tinggi"),
-            MatchPairItem("u84_s4_p1_m3_4", "设施", "shèshī", "fasilitas")
+            MatchPairItem("u84_s4_p1_m3_1", "入", "rù", "Masuk"),
+            MatchPairItem("u84_s4_p1_m3_2", "入口", "rùkǒu", "Pintu masuk"),
+            MatchPairItem("u84_s4_p1_m3_3", "上门", "shàngmén", "Datang ke rumah")
         )
     ),
 
@@ -53,97 +57,86 @@ val bab84Stage4Part1Exercises = listOf(
         id = "u84_s4_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "umum / tersebar luas",
-        sentenceWithBlank = "普遍 (________)",
-        targetHanzi = "普遍",
-        targetPinyin = "pǔbiàn",
-        correctAnswer = "pubian",
-        keyboardKeys = listOf("p", "u", "b", "i", "a", "n", "e", "o", "g", "c", "d", "h"),
-        audioToSpeak = "普遍"
+        targetTranslation = "Masuk",
+        sentenceWithBlank = "入 (________)",
+        targetHanzi = "入",
+        targetPinyin = "rù",
+        correctAnswer = "ru",
+        keyboardKeys = listOf("r", "u", "a", "e", "i", "o", "n", "g", "h", "s", "t", "l"),
+        audioToSpeak = "入"
     ),
 
     Exercise(
         id = "u84_s4_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Tamu yang masuk ke dalam komplek wajib melapor di pos keamanan.",
-        targetHanzi = "外来 访客 入 小区 时 需要 登记 信息 。",
-        targetPinyin = "Wàilái fǎngkè rù xiǎoqū shí xūyào dēngjì xìnxī .",
-        wordChips = listOf("外来:Wàilái", "访客:fǎngkè", "入:rù", "小区:xiǎoqū", "时:shí", "需要:xūyào", "登记:dēngjì", "信息:xìnxī", "。:."),
-        correctAnswer = "外来,访客,入,小区,时,需要,登记,信息,。",
-        illustrationRes = 0,
-        audioToSpeak = "外来访客入小区时需要登记信息。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Pintu masuk",
+        sentenceWithBlank = "入口 (________)",
+        targetHanzi = "入口",
+        targetPinyin = "rùkǒu",
+        correctAnswer = "rukou",
+        keyboardKeys = listOf("r", "u", "k", "o", "a", "e", "i", "n", "g", "h", "s", "t"),
+        audioToSpeak = "入口"
     ),
 
     Exercise(
         id = "u84_s4_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "现在 社区 公共 健身 设施 已经 越来越 普遍 了 。",
-        targetPinyin = "Xiànzài shèqū gōnggòng jiànshēn shèshī yǐjīng yuèláiyuè pǔbiàn le .",
-        targetTranslation = "Sekarang fasilitas kebugaran umum di lingkungan warga semakin meluas.",
-        correctAnswer = "Xiànzài shèqū gōnggòng jiànshēn shèshī yǐjīng yuèláiyuè pǔbiàn le .\n现在 社区 公共 健身 设施 已经 越来越 普遍 了 。",
+        targetHanzi = "公园 入口 在 那里。",
+        targetPinyin = "Gōngyuán rùkǒu zài nàlǐ.",
+        targetTranslation = "Pintu masuk taman ada di sana.",
+        correctAnswer = "Pintu masuk taman ada di sana.",
+        audioToSpeak = "公园入口在那里。",
         options = listOf(
-            "Xiànzài shèqū gōnggòng jiànshēn shèshī yǐjīng yuèláiyuè pǔbiàn le .\n现在 社区 公共 健身 设施 已经 越来越 普遍 了 。",
-            "Tā měi gè zhōumò dōu qù línjū jiā xué zuò miànbāo .\n他 每 个 周末 都 去 邻居 家 学 做 面包 。",
-            "Xuéxiào de túshūguǎn jīntiān wǎnshang bādiǎn zhǔnshí guānmén .\n学校 的 图书馆 今天 晚上 八点 准时 关门 。"
-        ),
-        audioToSpeak = "现在社区公共健身设施已经越来越普遍了。"
+            "Pintu masuk taman ada di sana.",
+            "Pintu keluar kereta bawah tanah ada di depan.",
+            "Di luar hujan, cepat tutup jendela ya.",
+            "Silakan berjalan keluar dari pintu keluar sebelah kiri."
+        )
     ),
 
     Exercise(
         id = "u84_s4_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "入",
-        targetPinyin = "rù",
-        targetTranslation = "masuk",
-        correctAnswer = "masuk",
-        audioToSpeak = "入",
-        pictureOptions = listOf(
-            PictureOption("u84_s4_p1_opt7_1", "masuk", "", R.drawable.art_pos_in, true),
-            PictureOption("u84_s4_p1_opt7_2", "pensil", "", R.drawable.art_edu_pen_pencil, false),
-            PictureOption("u84_s4_p1_opt7_3", "tetangga", "", R.drawable.art_rel_neighbor, false),
-            PictureOption("u84_s4_p1_opt7_4", "pernikahan", "", R.drawable.art_rel_wedding, false)
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "请 从 这里 入 内。",
+        targetPinyin = "Qǐng cóng zhèlǐ rù nèi.",
+        targetTranslation = "Silakan masuk ke dalam dari sini.",
+        correctAnswer = "Silakan masuk ke dalam dari sini.",
+        illustrationRes = 0,
+        audioToSpeak = "请从这里入内。",
+        options = listOf(
+            "Silakan masuk ke dalam dari sini.",
+            "Kita bertemu di bagian pintu masuk bioskop.",
+            "Saya menyewa sebuah rumah.",
+            "Pemilik rumah sangat baik kepada kami."
         )
     ),
 
     Exercise(
         id = "u84_s4_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "masuk",
-        sentenceWithBlank = "入 (________)",
-        targetHanzi = "入",
-        targetPinyin = "rù",
-        correctAnswer = "ru",
-        keyboardKeys = listOf("r", "u", "a", "e", "i", "o", "n", "g", "b", "c", "d", "h"),
-        audioToSpeak = "入"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Pintu masuk taman ada di sana.",
+        targetHanzi = "公园 入口 在 那里。",
+        targetPinyin = "Gōngyuán rùkǒu zài nàlǐ.",
+        wordChips = listOf("公园:Gōngyuán", "入口:rùkǒu", "在:zài", "那里。:nàlǐ."),
+        correctAnswer = "公园,入口,在,那里。",
+        illustrationRes = 0,
+        audioToSpeak = "公园入口在那里。"
     ),
 
     Exercise(
         id = "u84_s4_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Keluarga baru di sebelah akan mulai masuk menempati rumah minggu depan.",
-        targetHanzi = "隔壁 的 新 邻居 下周 搬 入 新居 。",
-        targetPinyin = "Gébì de xīn línjū xiàzhōu bān rù xīnjū .",
-        wordChips = listOf("隔壁:Gébì", "的:de", "新:xīn", "邻居:línjū", "下周:xiàzhōu", "搬:bān", "入:rù", "新居:xīnjū", "。:."),
-        correctAnswer = "隔壁,的,新,邻居,下周,搬,入,新居,。",
-        audioToSpeak = "隔壁的新邻居下周搬入新居。"
-    ),
-
-    Exercise(
-        id = "u84_s4_p1_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u84_s4_p1_m10_1", "普遍", "pǔbiàn", "lazim / umum"),
-            MatchPairItem("u84_s4_p1_m10_2", "入", "rù", "memasuki"),
-            MatchPairItem("u84_s4_p1_m10_3", "社区", "shèqū", "lingkungan warga"),
-            MatchPairItem("u84_s4_p1_m10_4", "登记", "dēngjì", "mendaftar")
-        )
+        targetTranslation = "Silakan masuk ke dalam dari sini.",
+        targetHanzi = "请 从 这里 入 内。",
+        targetPinyin = "Qǐng cóng zhèlǐ rù nèi.",
+        wordChips = listOf("请:Qǐng", "从:cóng", "这里:zhèlǐ", "入:rù", "内。:nèi."),
+        correctAnswer = "请,从,这里,入,内。",
+        audioToSpeak = "请从这里入内。"
     )
 )
 
@@ -154,27 +147,32 @@ val bab84Stage4Part2Exercises = listOf(
         title = "Pilih gambar yang benar",
         targetHanzi = "入口",
         targetPinyin = "rùkǒu",
-        targetTranslation = "pintu masuk",
-        correctAnswer = "pintu masuk",
+        targetTranslation = "Pintu masuk",
+        correctAnswer = "Pintu masuk",
         audioToSpeak = "入口",
         pictureOptions = listOf(
-            PictureOption("u84_s4_p2_opt1_1", "pintu masuk", "", R.drawable.art_pos_in, true),
-            PictureOption("u84_s4_p2_opt1_2", "pasangan", "", R.drawable.art_rel_couple, false),
-            PictureOption("u84_s4_p2_opt1_3", "keluar", "", R.drawable.art_pos_out, false),
-            PictureOption("u84_s4_p2_opt1_4", "tas", "", R.drawable.art_cloth_bag, false)
+            PictureOption("u84_s4_p2_opt1_1", "Pintu masuk", "", R.drawable.art_etq_gift, true),
+            PictureOption("u84_s4_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u84_s4_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u84_s4_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
 
     Exercise(
         id = "u84_s4_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Di pintu masuk taman ada sebuah papan petunjuk peta yang jelas.",
-        targetHanzi = "公园 入口 处 立 着 一 块 地图 牌 。",
-        targetPinyin = "Gōngyuán rùkǒu chù lì zhe yí kuài dìtú pái .",
-        wordChips = listOf("公园:Gōngyuán", "入口:rùkǒu", "处:chù", "立:lì", "着:zhe", "一:yí", "块:kuài", "地图:dìtú", "牌:pái", "。:."),
-        correctAnswer = "公园,入口,处,立,着,一,块,地图,牌,。",
-        audioToSpeak = "公园入口处立着一块地图牌。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "上门",
+        targetPinyin = "shàngmén",
+        targetTranslation = "Datang ke rumah",
+        correctAnswer = "Datang ke rumah",
+        audioToSpeak = "上门",
+        pictureOptions = listOf(
+            PictureOption("u84_s4_p2_opt2_1", "Datang ke rumah", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u84_s4_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u84_s4_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u84_s4_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+        )
     ),
 
     Exercise(
@@ -183,10 +181,9 @@ val bab84Stage4Part2Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u84_s4_p2_m3_1", "入口", "rùkǒu", "pintu masuk"),
-            MatchPairItem("u84_s4_p2_m3_2", "上门", "shàngmén", "datang ke rumah"),
-            MatchPairItem("u84_s4_p2_m3_3", "维修", "wéixiū", "perbaikan / servis"),
-            MatchPairItem("u84_s4_p2_m3_4", "送货", "sònghuò", "antar barang")
+            MatchPairItem("u84_s4_p2_m3_1", "入", "rù", "Masuk"),
+            MatchPairItem("u84_s4_p2_m3_2", "入口", "rùkǒu", "Pintu masuk"),
+            MatchPairItem("u84_s4_p2_m3_3", "上门", "shàngmén", "Datang ke rumah")
         )
     ),
 
@@ -194,96 +191,85 @@ val bab84Stage4Part2Exercises = listOf(
         id = "u84_s4_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "pintu masuk",
+        targetTranslation = "Pintu masuk",
         sentenceWithBlank = "入口 (________)",
         targetHanzi = "入口",
         targetPinyin = "rùkǒu",
         correctAnswer = "rukou",
-        keyboardKeys = listOf("r", "u", "k", "o", "a", "e", "i", "n", "g", "b", "c", "h"),
+        keyboardKeys = listOf("r", "u", "k", "o", "a", "e", "i", "n", "g", "h", "s", "t"),
         audioToSpeak = "入口"
     ),
 
     Exercise(
         id = "u84_s4_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Jika mesin cuci rusak, teknisi dapat datang langsung ke rumah untuk memperbaiki.",
-        targetHanzi = "洗衣机 坏 了 ， 师傅 可以 上门 维修 。",
-        targetPinyin = "Xǐyījī huài le , shīfu kěyǐ shàngmén wéixiū .",
-        wordChips = listOf("洗衣机:Xǐyījī", "坏:huài", "了:le", "，:,", "师傅:shīfu", "可以:kěyǐ", "上门:shàngmén", "维修:wéixiū", "。:."),
-        correctAnswer = "洗衣机,坏,了,，,师傅,可以,上门,维修,。",
-        illustrationRes = 0,
-        audioToSpeak = "洗衣机坏了，师傅可以上门维修。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Datang ke rumah",
+        sentenceWithBlank = "上门 (________)",
+        targetHanzi = "上门",
+        targetPinyin = "shàngmén",
+        correctAnswer = "shangmen",
+        keyboardKeys = listOf("s", "h", "a", "n", "g", "m", "e", "i", "o", "u", "t", "l"),
+        audioToSpeak = "上门"
     ),
 
     Exercise(
         id = "u84_s4_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "现在 很多 超市 都 提供 免费 送货 上门 服务 。",
-        targetPinyin = "Xiànzài hěnduō chāoshì dōu tígōng miǎnfèi sònghuò shàngmén fúwù .",
-        targetTranslation = "Sekarang banyak supermarket menyediakan layanan antar barang gratis ke rumah.",
-        correctAnswer = "Xiànzài hěnduō chāoshì dōu tígōng miǎnfèi sònghuò shàngmén fúwù .\n现在 很多 超市 都 提供 免费 送货 上门 服务 。",
+        targetHanzi = "这家 店 可以 上门 修理 电脑。",
+        targetPinyin = "Zhèjiā diàn kěyǐ shàngmén xiūlǐ diànnǎo.",
+        targetTranslation = "Toko ini bisa datang ke rumah untuk memperbaiki komputer.",
+        correctAnswer = "Toko ini bisa datang ke rumah untuk memperbaiki komputer.",
+        audioToSpeak = "这家店可以上门修理电脑。",
         options = listOf(
-            "Xiànzài hěnduō chāoshì dōu tígōng miǎnfèi sònghuò shàngmén fúwù .\n现在 很多 超市 都 提供 免费 送货 上门 服务 。",
-            "Jīntiān zǎoshang lǎoshī gěi wǒmen jiǎng le xīn yǔfǎ .\n今天 早上 老师 给 我们 讲 了 新 语法 。",
-            "Zhè gè gōngyuán de qiūtiān fēngjǐng tèbié yōuměi mírén .\n这 个 公园 的 秋天 风景 特别 优美 迷人 。"
-        ),
-        audioToSpeak = "现在很多超市都提供免费送货上门服务。"
+            "Toko ini bisa datang ke rumah untuk memperbaiki komputer.",
+            "Di luar hujan, cepat tutup jendela ya.",
+            "Silakan berjalan keluar dari pintu keluar sebelah kiri.",
+            "Pintu masuk taman ada di sana."
+        )
     ),
 
     Exercise(
         id = "u84_s4_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "上门",
-        targetPinyin = "shàngmén",
-        targetTranslation = "datang ke rumah",
-        correctAnswer = "datang ke rumah",
-        audioToSpeak = "上门",
-        pictureOptions = listOf(
-            PictureOption("u84_s4_p2_opt7_1", "datang ke rumah", "", R.drawable.art_rel_neighbor, true),
-            PictureOption("u84_s4_p2_opt7_2", "peduli", "", R.drawable.art_rel_care, false),
-            PictureOption("u84_s4_p2_opt7_3", "anak laki-laki", "", R.drawable.art_child_boy, false),
-            PictureOption("u84_s4_p2_opt7_4", "wajah", "", R.drawable.art_body_face, false)
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "我们 在 电影院 入口 处 见面。",
+        targetPinyin = "Wǒmen zài diànyǐngyuàn rùkǒu chù jiànmiàn.",
+        targetTranslation = "Kita bertemu di bagian pintu masuk bioskop.",
+        correctAnswer = "Kita bertemu di bagian pintu masuk bioskop.",
+        illustrationRes = 0,
+        audioToSpeak = "我们在电影院入口处见面。",
+        options = listOf(
+            "Kita bertemu di bagian pintu masuk bioskop.",
+            "Saya menyewa sebuah rumah.",
+            "Pemilik rumah sangat baik kepada kami.",
+            "Dia punya sebuah kamar rumah yang akan disewakan."
         )
     ),
 
     Exercise(
         id = "u84_s4_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "datang ke rumah",
-        sentenceWithBlank = "上门 (________)",
-        targetHanzi = "上门",
-        targetPinyin = "shàngmén",
-        correctAnswer = "shangmen",
-        keyboardKeys = listOf("s", "h", "a", "n", "g", "m", "e", "i", "o", "u", "b", "d"),
-        audioToSpeak = "上门"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Toko ini bisa datang ke rumah untuk memperbaiki komputer.",
+        targetHanzi = "这家 店 可以 上门 修理 电脑。",
+        targetPinyin = "Zhèjiā diàn kěyǐ shàngmén xiūlǐ diànnǎo.",
+        wordChips = listOf("这家:Zhèjiā", "店:diàn", "可以:kěyǐ", "上门:shàngmén", "修理:xiūlǐ", "电脑。:diànnǎo."),
+        correctAnswer = "这家,店,可以,上门,修理,电脑。",
+        illustrationRes = 0,
+        audioToSpeak = "这家店可以上门修理电脑。"
     ),
 
     Exercise(
         id = "u84_s4_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Tolong tunggu saya di pintu masuk sebelah selatan pusat perbelanjaan.",
-        targetHanzi = "请 在 商场 南 入口 处 等 我 。",
-        targetPinyin = "Qǐng zài shāngchǎng nán rùkǒu chù děng wǒ .",
-        wordChips = listOf("请:Qǐng", "在:zài", "商场:shāngchǎng", "南:nán", "入口:rùkǒu", "处:chù", "等:děng", "我:wǒ", "。:."),
-        correctAnswer = "请,在,商场,南,入口,处,等,我,。",
-        audioToSpeak = "请在商场南入口处等我。"
-    ),
-
-    Exercise(
-        id = "u84_s4_p2_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u84_s4_p2_m10_1", "入口", "rùkǒu", "gerbang masuk"),
-            MatchPairItem("u84_s4_p2_m10_2", "上门", "shàngmén", "layanan ke rumah"),
-            MatchPairItem("u84_s4_p2_m10_3", "服务", "fúwù", "layanan"),
-            MatchPairItem("u84_s4_p2_m10_4", "商场", "shāngchǎng", "pusat belanja")
-        )
+        targetTranslation = "Kita bertemu di bagian pintu masuk bioskop.",
+        targetHanzi = "我们 在 电影院 入口 处 见面。",
+        targetPinyin = "Wǒmen zài diànyǐngyuàn rùkǒu chù jiànmiàn.",
+        wordChips = listOf("我们:Wǒmen", "在:zài", "电影院:diànyǐngyuàn", "入口:rùkǒu", "处:chù", "见面。:jiànmiàn."),
+        correctAnswer = "我们,在,电影院,入口,处,见面。",
+        audioToSpeak = "我们在电影院入口处见面。"
     )
 )

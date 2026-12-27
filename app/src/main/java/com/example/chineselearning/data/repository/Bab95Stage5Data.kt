@@ -11,29 +11,34 @@ val bab95Stage5Part1Exercises = listOf(
         id = "u95_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "叶子",
-        targetPinyin = "yèzi",
-        targetTranslation = "daun",
-        correctAnswer = "daun",
-        audioToSpeak = "叶子",
+        targetHanzi = "卫生",
+        targetPinyin = "wèishēng",
+        targetTranslation = "Kebersihan / sanitasi",
+        correctAnswer = "Kebersihan / sanitasi",
+        audioToSpeak = "卫生",
         pictureOptions = listOf(
-            PictureOption("u95_s5_p1_opt1_1", "daun", "", R.drawable.art_nature_flower, true),
-            PictureOption("u95_s5_p1_opt1_2", "sepak bola", "", R.drawable.art_sport_soccer, false),
-            PictureOption("u95_s5_p1_opt1_3", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u95_s5_p1_opt1_4", "kamar", "", R.drawable.art_fam_room, false)
+            PictureOption("u95_s5_p1_opt1_1", "Kebersihan / sanitasi", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u95_s5_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u95_s5_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u95_s5_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
 
     Exercise(
         id = "u95_s5_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Daun hijau pohon mampu menyerap karbon dioksida dan melepaskan oksigen segar.",
-        targetHanzi = "绿色 的 叶子 能 吸收 二氧化碳 并 释放 氧气 。",
-        targetPinyin = "Lǜsè de yèzi néng xīshōu èryǎnghuàtàn bìng shìfàng yǎngqì .",
-        wordChips = listOf("绿色:Lǜsè", "的:de", "叶子:yèzi", "能:néng", "吸收:xīshōu", "二氧化碳:èryǎnghuàtàn", "并:bìng", "释放:shìfàng", "氧气:yǎngqì", "。:."),
-        correctAnswer = "绿色,的,叶子,能,吸收,二氧化碳,并,释放,氧气,。",
-        audioToSpeak = "绿色的叶子能吸收二氧化碳并释放氧气。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "躺",
+        targetPinyin = "tǎng",
+        targetTranslation = "Berbaring",
+        correctAnswer = "Berbaring",
+        audioToSpeak = "躺",
+        pictureOptions = listOf(
+            PictureOption("u95_s5_p1_opt2_1", "Berbaring", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u95_s5_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u95_s5_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u95_s5_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+        )
     ),
 
     Exercise(
@@ -42,10 +47,9 @@ val bab95Stage5Part1Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u95_s5_p1_m3_1", "叶子", "yèzi", "daun"),
-            MatchPairItem("u95_s5_p1_m3_2", "一生", "yìshēng", "seumur hidup"),
-            MatchPairItem("u95_s5_p1_m3_3", "氧气", "yǎngqì", "oksigen"),
-            MatchPairItem("u95_s5_p1_m3_4", "贡献", "gòngxiàn", "kontribusi")
+            MatchPairItem("u95_s5_p1_m3_1", "卫生", "wèishēng", "Kebersihan / sanitasi"),
+            MatchPairItem("u95_s5_p1_m3_2", "躺", "tǎng", "Berbaring"),
+            MatchPairItem("u95_s5_p1_m3_3", "千万", "qiānwàn", "Jangan sekali-kali")
         )
     ),
 
@@ -53,97 +57,86 @@ val bab95Stage5Part1Exercises = listOf(
         id = "u95_s5_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "daun",
-        sentenceWithBlank = "叶子 (________)",
-        targetHanzi = "叶子",
-        targetPinyin = "yèzi",
-        correctAnswer = "yezi",
-        keyboardKeys = listOf("y", "e", "z", "i", "a", "o", "u", "n", "g", "b", "d", "s"),
-        audioToSpeak = "叶子"
+        targetTranslation = "Kebersihan / sanitasi",
+        sentenceWithBlank = "卫生 (________)",
+        targetHanzi = "卫生",
+        targetPinyin = "wèishēng",
+        correctAnswer = "weisheng",
+        keyboardKeys = listOf("w", "e", "i", "s", "h", "n", "g", "a", "o", "u", "t", "l"),
+        audioToSpeak = "卫生"
     ),
 
     Exercise(
         id = "u95_s5_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Ahli botani senior itu mendedikasikan seumur hidupnya untuk penelitian konservasi hutan.",
-        targetHanzi = "这位 植物学家 把 一生 都 奉献 给 了 环保 事业 。",
-        targetPinyin = "Zhèwèi zhíwùxuéjiā bǎ yìshēng dōu fèngxiàn gěi le huánbǎo shìyè .",
-        wordChips = listOf("这位:Zhèwèi", "植物学家:zhíwùxuéjiā", "把:bǎ", "一生:yìshēng", "都:dōu", "奉献:fèngxiàn", "给:gěi", "了:le", "环保:huánbǎo", "事业:shìyè", "。:."),
-        correctAnswer = "这位,植物学家,把,一生,都,奉献,给,了,环保,事业,。",
-        illustrationRes = 0,
-        audioToSpeak = "这位植物学家把一生都奉献给了环保事业。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Berbaring",
+        sentenceWithBlank = "躺 (________)",
+        targetHanzi = "躺",
+        targetPinyin = "tǎng",
+        correctAnswer = "tang",
+        keyboardKeys = listOf("t", "a", "n", "g", "e", "i", "o", "u", "h", "s", "l", "m"),
+        audioToSpeak = "躺"
     ),
 
     Exercise(
         id = "u95_s5_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "秋天 到 了 ， 银杏树 的 叶子 变成 了 金黄色 。",
-        targetPinyin = "Qiūtiān dào le , yínxìngshù de yèzi biànchéng le jīnhuángsè .",
-        targetTranslation = "Musim gugur tiba, daun pohon ginkgo berubah menjadi warna kuning keemasan.",
-        correctAnswer = "Qiūtiān dào le , yínxìngshù de yèzi biànchéng le jīnhuángsè .\n秋天 到 了 ， 银杏树 的 叶子 变成 了 金黄色 。",
+        targetHanzi = "我们 要 注意 卫生。",
+        targetPinyin = "Wǒmen yào zhùyì wèishēng.",
+        targetTranslation = "Kita harus memperhatikan kebersihan.",
+        correctAnswer = "Kita harus memperhatikan kebersihan.",
+        audioToSpeak = "我们要注意卫生。",
         options = listOf(
-            "Qiūtiān dào le , yínxìngshù de yèzi biànchéng le jīnhuángsè .\n秋天 到 了 ， 银杏树 的 叶子 变成 了 金黄色 。",
-            "Wǒ jīntiān zǎoshang chī le miànbāo hé jīdàn .\n我 今天 早上 吃 了 面包 和 鸡蛋 。",
-            "Tā zhèngzài jiàoshì lǐ fùxí míngtiān de kǎoshì .\n他 正在 教室 里 复习 明天 的 考试 。"
-        ),
-        audioToSpeak = "秋天到了，银杏树的叶子变成了金黄色。"
+            "Kita harus memperhatikan kebersihan.",
+            "Daun teh jenis ini sangat harum.",
+            "Di kebun binatang ada harimau.",
+            "Beruang ini sangat lucu."
+        )
     ),
 
     Exercise(
         id = "u95_s5_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "一生",
-        targetPinyin = "yìshēng",
-        targetTranslation = "seumur hidup",
-        correctAnswer = "seumur hidup",
-        audioToSpeak = "一生",
-        pictureOptions = listOf(
-            PictureOption("u95_s5_p1_opt7_1", "seumur hidup", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u95_s5_p1_opt7_2", "di depan", "", R.drawable.art_pos_front, false),
-            PictureOption("u95_s5_p1_opt7_3", "di luar", "", R.drawable.art_pos_out, false),
-            PictureOption("u95_s5_p1_opt7_4", "di atas", "", R.drawable.art_pos_up, false)
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "弟弟 躺 在 床上。",
+        targetPinyin = "Dìdi tǎng zài chuángshang.",
+        targetTranslation = "Adik laki-laki berbaring di atas tempat tidur.",
+        correctAnswer = "Adik laki-laki berbaring di atas tempat tidur.",
+        illustrationRes = 0,
+        audioToSpeak = "弟弟躺在床上。",
+        options = listOf(
+            "Adik laki-laki berbaring di atas tempat tidur.",
+            "Jangan sekali-kali lupa membawa ponsel!",
+            "Rumah makan ini sangat bersih dan higienis.",
+            "Usia mereka berdua sama."
         )
     ),
 
     Exercise(
         id = "u95_s5_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "seumur hidup",
-        sentenceWithBlank = "一生 (________)",
-        targetHanzi = "一生",
-        targetPinyin = "yìshēng",
-        correctAnswer = "yisheng",
-        keyboardKeys = listOf("y", "i", "s", "h", "e", "n", "g", "a", "o", "u", "b", "d"),
-        audioToSpeak = "一生"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Kita harus memperhatikan kebersihan.",
+        targetHanzi = "我们 要 注意 卫生。",
+        targetPinyin = "Wǒmen yào zhùyì wèishēng.",
+        wordChips = listOf("我们:Wǒmen", "要:yào", "注意:zhùyì", "卫生。:wèishēng."),
+        correctAnswer = "我们,要,注意,卫生。",
+        illustrationRes = 0,
+        audioToSpeak = "我们要注意卫生。"
     ),
 
     Exercise(
         id = "u95_s5_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Sepanjang hidupnya, kakek menanam ribuan batang pohon di lereng gunung gersang.",
-        targetHanzi = "爷爷 一生 在 荒山 上 亲手 栽下 了 上千 棵 树 。",
-        targetPinyin = "Yéye yìshēng zài huāngshān shàng qīnshǒu zāixià le shàngqiān kē shù .",
-        wordChips = listOf("爷爷:Yéye", "一生:yìshēng", "在:zài", "荒山:huāngshān", "上:shàng", "亲手:qīnshǒu", "栽下:zāixià", "了:le", "上千:shàngqiān", "棵:kē", "树:shù", "。:."),
-        correctAnswer = "爷爷,一生,在,荒山,上,亲手,栽下,了,上千,棵,树,。",
-        audioToSpeak = "爷爷一生在荒山上亲手栽下了上千棵树。"
-    ),
-
-    Exercise(
-        id = "u95_s5_p1_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u95_s5_p1_m10_1", "叶子", "yèzi", "helai daun"),
-            MatchPairItem("u95_s5_p1_m10_2", "一生", "yìshēng", "sepanjang hidup"),
-            MatchPairItem("u95_s5_p1_m10_3", "奉献", "fèngxiàn", "mendedikasikan"),
-            MatchPairItem("u95_s5_p1_m10_4", "吸收", "xīshōu", "menyerap")
-        )
+        targetTranslation = "Adik laki-laki berbaring di atas tempat tidur.",
+        targetHanzi = "弟弟 躺 在 床上。",
+        targetPinyin = "Dìdi tǎng zài chuángshang.",
+        wordChips = listOf("弟弟:Dìdi", "躺:tǎng", "在:zài", "床上。:chuángshang."),
+        correctAnswer = "弟弟,躺,在,床上。",
+        audioToSpeak = "弟弟躺在床上。"
     )
 )
 
@@ -152,29 +145,34 @@ val bab95Stage5Part2Exercises = listOf(
         id = "u95_s5_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "植物",
-        targetPinyin = "zhíwù",
-        targetTranslation = "tumbuhan / tanaman",
-        correctAnswer = "tumbuhan / tanaman",
-        audioToSpeak = "植物",
+        targetHanzi = "躺",
+        targetPinyin = "tǎng",
+        targetTranslation = "Berbaring",
+        correctAnswer = "Berbaring",
+        audioToSpeak = "躺",
         pictureOptions = listOf(
-            PictureOption("u95_s5_p2_opt1_1", "tumbuhan / tanaman", "", R.drawable.art_nature_flower, true),
-            PictureOption("u95_s5_p2_opt1_2", "mulut", "", R.drawable.art_body_mouth, false),
-            PictureOption("u95_s5_p2_opt1_3", "mal", "", R.drawable.art_shop_mall, false),
-            PictureOption("u95_s5_p2_opt1_4", "pernikahan", "", R.drawable.art_rel_wedding, false)
+            PictureOption("u95_s5_p2_opt1_1", "Berbaring", "", R.drawable.art_rel_couple, true),
+            PictureOption("u95_s5_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u95_s5_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u95_s5_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
 
     Exercise(
         id = "u95_s5_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Hutan hujan tropis menyimpan ribuan jenis tumbuhan langka yang sangat berharga.",
-        targetHanzi = "热带 雨林 里 生长 着 数千 种 珍贵 植物 。",
-        targetPinyin = "Rèdài yǔlín lǐ shēngzhǎng zhe shùqiān zhǒng zhēnguì zhíwù .",
-        wordChips = listOf("热带:Rèdài", "雨林:yǔlín", "里:lǐ", "生长:shēngzhǎng", "着:zhe", "数千:shùqiān", "种:zhǒng", "珍贵:zhēnguì", "植物:zhíwù", "。:."),
-        correctAnswer = "热带,雨林,里,生长,着,数千,种,珍贵,植物,。",
-        audioToSpeak = "热带雨林里生长着数千种珍贵植物。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "千万",
+        targetPinyin = "qiānwàn",
+        targetTranslation = "Jangan sekali-kali",
+        correctAnswer = "Jangan sekali-kali",
+        audioToSpeak = "千万",
+        pictureOptions = listOf(
+            PictureOption("u95_s5_p2_opt2_1", "Jangan sekali-kali", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u95_s5_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u95_s5_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u95_s5_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+        )
     ),
 
     Exercise(
@@ -183,10 +181,9 @@ val bab95Stage5Part2Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u95_s5_p2_m3_1", "植物", "zhíwù", "tumbuhan / tanaman"),
-            MatchPairItem("u95_s5_p2_m3_2", "种", "zhòng", "menanam"),
-            MatchPairItem("u95_s5_p2_m3_3", "雨林", "yǔlín", "hutan hujan"),
-            MatchPairItem("u95_s5_p2_m3_4", "树苗", "shùmiáo", "bibit pohon")
+            MatchPairItem("u95_s5_p2_m3_1", "卫生", "wèishēng", "Kebersihan / sanitasi"),
+            MatchPairItem("u95_s5_p2_m3_2", "躺", "tǎng", "Berbaring"),
+            MatchPairItem("u95_s5_p2_m3_3", "千万", "qiānwàn", "Jangan sekali-kali")
         )
     ),
 
@@ -194,96 +191,85 @@ val bab95Stage5Part2Exercises = listOf(
         id = "u95_s5_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "tumbuhan / tanaman",
-        sentenceWithBlank = "植物 (________)",
-        targetHanzi = "植物",
-        targetPinyin = "zhíwù",
-        correctAnswer = "zhiwu",
-        keyboardKeys = listOf("z", "h", "i", "w", "u", "a", "e", "o", "n", "g", "b", "d"),
-        audioToSpeak = "植物"
+        targetTranslation = "Berbaring",
+        sentenceWithBlank = "躺 (________)",
+        targetHanzi = "躺",
+        targetPinyin = "tǎng",
+        correctAnswer = "tang",
+        keyboardKeys = listOf("t", "a", "n", "g", "e", "i", "o", "u", "h", "s", "l", "m"),
+        audioToSpeak = "躺"
     ),
 
     Exercise(
         id = "u95_s5_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Pada Hari Menanam Pohon, para murid menanam banyak bibit pohon di bukit.",
-        targetHanzi = "植树节 那天 ， 同学们 在 山坡 上 种 了 许多 树苗 。",
-        targetPinyin = "Zhíshùjié nàtiān , tóngxuémen zài shānpō shàng zhòng le xǔduō shùmiáo .",
-        wordChips = listOf("植树节:Zhíshùjié", "那天:nàtiān", "，:,", "同学们:tóngxuémen", "在:zài", "山坡:shānpō", "上:shàng", "种:zhòng", "了:le", "许多:xǔduō", "树苗:shùmiáo", "。:."),
-        correctAnswer = "植树节,那天,，,同学们,在,山坡,上,种,了,许多,树苗,。",
-        illustrationRes = 0,
-        audioToSpeak = "植树节那天，同学们在山坡上种了许多树苗。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Jangan sekali-kali",
+        sentenceWithBlank = "千万 (________)",
+        targetHanzi = "千万",
+        targetPinyin = "qiānwàn",
+        correctAnswer = "qianwan",
+        keyboardKeys = listOf("q", "i", "a", "n", "w", "e", "o", "u", "g", "h", "s", "t"),
+        audioToSpeak = "千万"
     ),
 
     Exercise(
         id = "u95_s5_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "绿色 植物 不仅 美化 环境 ， 还 能 净化 空气 。",
-        targetPinyin = "Lǜsè zhíwù bùjǐn měihuà huánjìng , hái néng jìnghuà kōngqì .",
-        targetTranslation = "Tumbuhan hijau tidak hanya memperindah lingkungan, tetapi juga menjernihkan udara.",
-        correctAnswer = "Lǜsè zhíwù bùjǐn měihuà huánjìng , hái néng jìnghuà kōngqì .\n绿色 植物 不仅 美化 环境 ， 还 能 净化 空气 。",
+        targetHanzi = "千万 别 忘记 带 手机！",
+        targetPinyin = "Qiānwàn bié wàngjì dài shǒujī!",
+        targetTranslation = "Jangan sekali-kali lupa membawa ponsel!",
+        correctAnswer = "Jangan sekali-kali lupa membawa ponsel!",
+        audioToSpeak = "千万别忘记带手机！",
         options = listOf(
-            "Lǜsè zhíwù bùjǐn měihuà huánjìng , hái néng jìnghuà kōngqì .\n绿色 植物 不仅 美化 环境 ， 还 能 净化 空气 。",
-            "Jīntiān xiàwǔ fēng hěn dà , búyào qù hǎibiān wán .\n今天 下午 风 很 大 ， 不要 去 海边 玩 。",
-            "Wǒmen měi nián chūnjié dōu huí lǎojiā kàn yéye .\n我们 每 年 春节 都 回 老家 看 爷爷 。"
-        ),
-        audioToSpeak = "绿色植物不仅美化环境，还能净化空气。"
+            "Jangan sekali-kali lupa membawa ponsel!",
+            "Di kebun binatang ada harimau.",
+            "Beruang ini sangat lucu.",
+            "Semua hewan membutuhkan makanan yang cukup."
+        )
     ),
 
     Exercise(
         id = "u95_s5_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "种",
-        targetPinyin = "zhòng",
-        targetTranslation = "menanam",
-        correctAnswer = "menanam",
-        audioToSpeak = "种",
-        pictureOptions = listOf(
-            PictureOption("u95_s5_p2_opt7_1", "menanam", "", R.drawable.art_hobby_painting, true),
-            PictureOption("u95_s5_p2_opt7_2", "jam dinding", "", R.drawable.art_time_clock, false),
-            PictureOption("u95_s5_p2_opt7_3", "anak perempuan", "", R.drawable.art_child_girl, false),
-            PictureOption("u95_s5_p2_opt7_4", "berwisata", "", R.drawable.art_tour_travel, false)
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "这 家 饭馆 非常 干净 卫生。",
+        targetPinyin = "Zhè jiā fànguǎn fēicháng gānjìng wèishēng.",
+        targetTranslation = "Rumah makan ini sangat bersih dan higienis.",
+        correctAnswer = "Rumah makan ini sangat bersih dan higienis.",
+        illustrationRes = 0,
+        audioToSpeak = "这家饭馆非常干净卫生。",
+        options = listOf(
+            "Rumah makan ini sangat bersih dan higienis.",
+            "Jangan sekali-kali lupa membawa ponsel!",
+            "Usia mereka berdua sama.",
+            "Kucing kecil itu sudah melahirkan anak."
         )
     ),
 
     Exercise(
         id = "u95_s5_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "menanam",
-        sentenceWithBlank = "种 (________)",
-        targetHanzi = "种",
-        targetPinyin = "zhòng",
-        correctAnswer = "zhong",
-        keyboardKeys = listOf("z", "h", "o", "n", "g", "a", "e", "i", "u", "b", "d", "s"),
-        audioToSpeak = "种"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Jangan sekali-kali lupa membawa ponsel!",
+        targetHanzi = "千万 别 忘记 带 手机！",
+        targetPinyin = "Qiānwàn bié wàngjì dài shǒujī!",
+        wordChips = listOf("千万:Qiānwàn", "别:bié", "忘记:wàngjì", "带:dài", "手机！:shǒujī!"),
+        correctAnswer = "千万,别,忘记,带,手机！",
+        illustrationRes = 0,
+        audioToSpeak = "千万别忘记带手机！"
     ),
 
     Exercise(
         id = "u95_s5_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Menanam lebih banyak pohon dan bunga membuat bumi kita semakin hijau dan lestari.",
-        targetHanzi = "多 种 树 和 花草 ， 让 我们 的 地球 更加 绿色 。",
-        targetPinyin = "Duō zhòng shù hé huācǎo , ràng wǒmen de dìqiú gèngjiā lǜsè .",
-        wordChips = listOf("多:Duō", "种:zhòng", "树:shù", "和:hé", "花草:huācǎo", "，:,", "让:ràng", "我们:wǒmen", "的:de", "地球:dìqiú", "更加:gèngjiā", "绿色:lǜsè", "。:."),
-        correctAnswer = "多,种,树,和,花草,，,让,我们,的,地球,更加,绿色,。",
-        audioToSpeak = "多种树和花草，让我们的地球更加绿色。"
-    ),
-
-    Exercise(
-        id = "u95_s5_p2_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u95_s5_p2_m10_1", "植物", "zhíwù", "flora / tanaman"),
-            MatchPairItem("u95_s5_p2_m10_2", "种树", "zhòngshù", "menanam pohon"),
-            MatchPairItem("u95_s5_p2_m10_3", "净化", "jìnghuà", "menjernihkan"),
-            MatchPairItem("u95_s5_p2_m10_4", "地球", "dìqiú", "bumi")
-        )
+        targetTranslation = "Rumah makan ini sangat bersih dan higienis.",
+        targetHanzi = "这 家 饭馆 非常 干净 卫生。",
+        targetPinyin = "Zhè jiā fànguǎn fēicháng gānjìng wèishēng.",
+        wordChips = listOf("这:Zhè", "家:jiā", "饭馆:fànguǎn", "非常:fēicháng", "干净:gānjìng", "卫生。:wèishēng."),
+        correctAnswer = "这,家,饭馆,非常,干净,卫生。",
+        audioToSpeak = "这家饭馆非常干净卫生。"
     )
 )

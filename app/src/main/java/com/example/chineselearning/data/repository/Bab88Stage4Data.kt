@@ -11,29 +11,34 @@ val bab88Stage4Part1Exercises = listOf(
         id = "u88_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "西红柿",
-        targetPinyin = "xīhóngshì",
-        targetTranslation = "tomat",
-        correctAnswer = "tomat",
-        audioToSpeak = "西红柿",
+        targetHanzi = "味",
+        targetPinyin = "wèi",
+        targetTranslation = "Cita rasa",
+        correctAnswer = "Cita rasa",
+        audioToSpeak = "味",
         pictureOptions = listOf(
-            PictureOption("u88_s4_p1_opt1_1", "tomat", "", R.drawable.art_nature_flower, true),
-            PictureOption("u88_s4_p1_opt1_2", "naik ke atas", "", R.drawable.art_pos_up, false),
-            PictureOption("u88_s4_p1_opt1_3", "paman", "", R.drawable.art_rel_uncle, false),
-            PictureOption("u88_s4_p1_opt1_4", "buku mandarin", "", R.drawable.art_edu_book_chinese, false)
+            PictureOption("u88_s4_p1_opt1_1", "Cita rasa", "", R.drawable.art_edu_school, true),
+            PictureOption("u88_s4_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u88_s4_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u88_s4_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
 
     Exercise(
         id = "u88_s4_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Cuci bersih tomat lalu potong-potong dan tumis bersama telur di wajan.",
-        targetHanzi = "把 西红柿 洗 干净 切块 ， 然后 放进 锅里 炒 。",
-        targetPinyin = "Bǎ xīhóngshì xǐ gānjìng qiēkuài , ránhòu fàngjìn guōlǐ chǎo .",
-        wordChips = listOf("把:Bǎ", "西红柿:xīhóngshì", "洗:xǐ", "干净:gānjìng", "切块:qiēkuài", "，:,", "然后:ránhòu", "放进:fàngjìn", "锅里:guōlǐ", "炒:chǎo", "。:."),
-        correctAnswer = "把,西红柿,洗,干净,切块,，,然后,放进,锅里,炒,。",
-        audioToSpeak = "把西红柿洗干净切块，然后放进锅里炒。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "味道",
+        targetPinyin = "wèidào",
+        targetTranslation = "Rasa / aroma",
+        correctAnswer = "Rasa / aroma",
+        audioToSpeak = "味道",
+        pictureOptions = listOf(
+            PictureOption("u88_s4_p1_opt2_1", "Rasa / aroma", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u88_s4_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u88_s4_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u88_s4_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
     ),
 
     Exercise(
@@ -42,10 +47,9 @@ val bab88Stage4Part1Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u88_s4_p1_m3_1", "西红柿", "xīhóngshì", "tomat"),
-            MatchPairItem("u88_s4_p1_m3_2", "鲜", "xiān", "segar / gurih"),
-            MatchPairItem("u88_s4_p1_m3_3", "鸡蛋", "jīdàn", "telur ayam"),
-            MatchPairItem("u88_s4_p1_m3_4", "海鲜", "hǎixiān", "makanan laut")
+            MatchPairItem("u88_s4_p1_m3_1", "味", "wèi", "Cita rasa"),
+            MatchPairItem("u88_s4_p1_m3_2", "味道", "wèidào", "Rasa / aroma"),
+            MatchPairItem("u88_s4_p1_m3_3", "香", "xiāng", "Harum / wangi")
         )
     ),
 
@@ -53,97 +57,86 @@ val bab88Stage4Part1Exercises = listOf(
         id = "u88_s4_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "tomat",
-        sentenceWithBlank = "西红柿 (________)",
-        targetHanzi = "西红柿",
-        targetPinyin = "xīhóngshì",
-        correctAnswer = "xihongshi",
-        keyboardKeys = listOf("x", "i", "h", "o", "n", "g", "s", "a", "e", "u", "b", "d"),
-        audioToSpeak = "西红柿"
+        targetTranslation = "Cita rasa",
+        sentenceWithBlank = "味 (________)",
+        targetHanzi = "味",
+        targetPinyin = "wèi",
+        correctAnswer = "wei",
+        keyboardKeys = listOf("w", "e", "i", "a", "o", "u", "n", "g", "h", "s", "t", "l"),
+        audioToSpeak = "味"
     ),
 
     Exercise(
         id = "u88_s4_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Sup ikan buatan ayah hari ini rasanya sungguh segar dan gurih.",
-        targetHanzi = "爸爸 今天 炖 的 鱼 汤 味道 真 鲜 。",
-        targetPinyin = "Bàba jīntiān dùn de yú tāng wèidào zhēn xiān .",
-        wordChips = listOf("爸爸:Bàba", "今天:jīntiān", "炖:dùn", "的:de", "鱼:yú", "汤:tāng", "味道:wèidào", "真:zhēn", "鲜:xiān", "。:."),
-        correctAnswer = "爸爸,今天,炖,的,鱼,汤,味道,真,鲜,。",
-        illustrationRes = 0,
-        audioToSpeak = "爸爸今天炖的鱼汤味道真鲜。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Rasa / aroma",
+        sentenceWithBlank = "味道 (________)",
+        targetHanzi = "味道",
+        targetPinyin = "wèidào",
+        correctAnswer = "weidao",
+        keyboardKeys = listOf("w", "e", "i", "d", "a", "o", "u", "n", "g", "h", "s", "t"),
+        audioToSpeak = "味道"
     ),
 
     Exercise(
         id = "u88_s4_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "西红柿 炒 鸡蛋 是 中国 最 经典 的 家常菜 之一 。",
-        targetPinyin = "Xīhóngshì chǎo jīdàn shì Zhōngguó zuì jīngdiǎn de jiāchángcài zhīyī .",
-        targetTranslation = "Tumis tomat telur adalah salah satu masakan rumahan paling klasik di Tiongkok.",
-        correctAnswer = "Xīhóngshì chǎo jīdàn shì Zhōngguó zuì jīngdiǎn de jiāchángcài zhīyī .\n西红柿 炒 鸡蛋 是 中国 最 经典 的 家常菜 之一 。",
+        targetHanzi = "这道 菜 味道 很 好。",
+        targetPinyin = "Zhèdào cài wèidào hěn hǎo.",
+        targetTranslation = "Masakan ini rasanya sangat enak.",
+        correctAnswer = "Masakan ini rasanya sangat enak.",
+        audioToSpeak = "这道菜味道很好。",
         options = listOf(
-            "Xīhóngshì chǎo jīdàn shì Zhōngguó zuì jīngdiǎn de jiāchángcài zhīyī .\n西红柿 炒 鸡蛋 是 中国 最 经典 的 家常菜 之一 。",
-            "Tā měi gè zhōumò dōu qù línjū jiā xué zuò miànbāo .\n他 每 个 周末 都 去 邻居 家 学 做 面包 。",
-            "Xuéxiào de túshūguǎn jīntiān wǎnshang bādiǎn zhǔnshí guānmén .\n学校 的 图书馆 今天 晚上 八点 准时 关门 。"
-        ),
-        audioToSpeak = "西红柿炒鸡蛋是中国最经典的家常菜之一。"
+            "Masakan ini rasanya sangat enak.",
+            "Potongan daging ini masih mentah.",
+            "Ayah suka minum anggur merah.",
+            "Ibu sedang memanggang roti di dapur."
+        )
     ),
 
     Exercise(
         id = "u88_s4_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "鲜",
-        targetPinyin = "xiān",
-        targetTranslation = "segar / gurih",
-        correctAnswer = "segar / gurih",
-        audioToSpeak = "鲜",
-        pictureOptions = listOf(
-            PictureOption("u88_s4_p1_opt7_1", "segar / gurih", "", R.drawable.art_med_healthy, true),
-            PictureOption("u88_s4_p1_opt7_2", "pensil", "", R.drawable.art_edu_pen_pencil, false),
-            PictureOption("u88_s4_p1_opt7_3", "tetangga", "", R.drawable.art_rel_neighbor, false),
-            PictureOption("u88_s4_p1_opt7_4", "pernikahan", "", R.drawable.art_rel_wedding, false)
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "米饭 真 香 啊！",
+        targetPinyin = "Mǐfàn zhēn xiāng a!",
+        targetTranslation = "Nasinya sungguh harum!",
+        correctAnswer = "Nasinya sungguh harum!",
+        illustrationRes = 0,
+        audioToSpeak = "米饭真香啊！",
+        options = listOf(
+            "Nasinya sungguh harum!",
+            "Dari dapur tercium aroma harum.",
+            "Masakan ini terlalu pedas.",
+            "Secangkir kopi ini agak pahit."
         )
     ),
 
     Exercise(
         id = "u88_s4_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "segar / gurih",
-        sentenceWithBlank = "鲜 (________)",
-        targetHanzi = "鲜",
-        targetPinyin = "xiān",
-        correctAnswer = "xian",
-        keyboardKeys = listOf("x", "i", "a", "n", "e", "o", "u", "g", "b", "c", "d", "h"),
-        audioToSpeak = "鲜"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Masakan ini rasanya sangat enak.",
+        targetHanzi = "这道 菜 味道 很 好。",
+        targetPinyin = "Zhèdào cài wèidào hěn hǎo.",
+        wordChips = listOf("这道:Zhèdào", "菜:cài", "味道:wèidào", "很:hěn", "好。:hǎo."),
+        correctAnswer = "这道,菜,味道,很,好。",
+        illustrationRes = 0,
+        audioToSpeak = "这道菜味道很好。"
     ),
 
     Exercise(
         id = "u88_s4_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Di pasar pagi hari ini saya membeli banyak udang dan sayur segar.",
-        targetHanzi = "早市 上 买 的 鲜 虾 味道 非常 甜美 。",
-        targetPinyin = "Zǎoshì shàng mǎi de xiān xiā wèidào fēicháng tiánměi .",
-        wordChips = listOf("早市:Zǎoshì", "上:shàng", "买:mǎi", "的:de", "鲜:xiān", "虾:xiā", "味道:wèidào", "非常:fēicháng", "甜美:tiánměi", "。:."),
-        correctAnswer = "早市,上,买,的,鲜,虾,味道,非常,甜美,。",
-        audioToSpeak = "早市上买的鲜虾味道非常甜美。"
-    ),
-
-    Exercise(
-        id = "u88_s4_p1_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u88_s4_p1_m10_1", "西红柿", "xīhóngshì", "buah tomat"),
-            MatchPairItem("u88_s4_p1_m10_2", "鲜", "xiān", "gurih segar"),
-            MatchPairItem("u88_s4_p1_m10_3", "炖", "dùn", "merebus pelan"),
-            MatchPairItem("u88_s4_p1_m10_4", "经典", "jīngdiǎn", "klasik")
-        )
+        targetTranslation = "Nasinya sungguh harum!",
+        targetHanzi = "米饭 真 香 啊！",
+        targetPinyin = "Mǐfàn zhēn xiāng a!",
+        wordChips = listOf("米饭:Mǐfàn", "真:zhēn", "香:xiāng", "啊！:a!"),
+        correctAnswer = "米饭,真,香,啊！",
+        audioToSpeak = "米饭真香啊！"
     )
 )
 
@@ -152,29 +145,34 @@ val bab88Stage4Part2Exercises = listOf(
         id = "u88_s4_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "咸",
-        targetPinyin = "xián",
-        targetTranslation = "asin",
-        correctAnswer = "asin",
-        audioToSpeak = "咸",
+        targetHanzi = "味道",
+        targetPinyin = "wèidào",
+        targetTranslation = "Rasa / aroma",
+        correctAnswer = "Rasa / aroma",
+        audioToSpeak = "味道",
         pictureOptions = listOf(
-            PictureOption("u88_s4_p2_opt1_1", "asin", "", R.drawable.art_food_rice, true),
-            PictureOption("u88_s4_p2_opt1_2", "pasangan", "", R.drawable.art_rel_couple, false),
-            PictureOption("u88_s4_p2_opt1_3", "keluar", "", R.drawable.art_pos_out, false),
-            PictureOption("u88_s4_p2_opt1_4", "tas", "", R.drawable.art_cloth_bag, false)
+            PictureOption("u88_s4_p2_opt1_1", "Rasa / aroma", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u88_s4_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u88_s4_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u88_s4_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
 
     Exercise(
         id = "u88_s4_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Sup ini sedikit terlalu asin, tambahkan sedikit air hangat agar pas.",
-        targetHanzi = "这 碗 汤 有点 咸 ， 加 点 热水 就 刚好 。",
-        targetPinyin = "Zhè wǎn tāng yǒudiǎn xián , jiā diǎn rèshuǐ jiù gānghǎo .",
-        wordChips = listOf("这:Zhè", "碗:wǎn", "汤:tāng", "有点:yǒudiǎn", "咸:xián", "，:,", "加:jiā", "点:diǎn", "热水:rèshuǐ", "就:jiù", "刚好:gānghǎo", "。:."),
-        correctAnswer = "这,碗,汤,有点,咸,，,加,点,热水,就,刚好,。",
-        audioToSpeak = "这碗汤有点咸，加点热水就刚好。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "香",
+        targetPinyin = "xiāng",
+        targetTranslation = "Harum / wangi",
+        correctAnswer = "Harum / wangi",
+        audioToSpeak = "香",
+        pictureOptions = listOf(
+            PictureOption("u88_s4_p2_opt2_1", "Harum / wangi", "", R.drawable.art_digi_internet, true),
+            PictureOption("u88_s4_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u88_s4_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u88_s4_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+        )
     ),
 
     Exercise(
@@ -183,10 +181,9 @@ val bab88Stage4Part2Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u88_s4_p2_m3_1", "咸", "xián", "asin"),
-            MatchPairItem("u88_s4_p2_m3_2", "香", "xiāng", "harum / wangi"),
-            MatchPairItem("u88_s4_p2_m3_3", "香味", "xiāngwèi", "aroma harum"),
-            MatchPairItem("u88_s4_p2_m3_4", "刚好", "gānghǎo", "pas / tepat")
+            MatchPairItem("u88_s4_p2_m3_1", "味", "wèi", "Cita rasa"),
+            MatchPairItem("u88_s4_p2_m3_2", "味道", "wèidào", "Rasa / aroma"),
+            MatchPairItem("u88_s4_p2_m3_3", "香", "xiāng", "Harum / wangi")
         )
     ),
 
@@ -194,96 +191,85 @@ val bab88Stage4Part2Exercises = listOf(
         id = "u88_s4_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "asin",
-        sentenceWithBlank = "咸 (________)",
-        targetHanzi = "咸",
-        targetPinyin = "xián",
-        correctAnswer = "xian",
-        keyboardKeys = listOf("x", "i", "a", "n", "e", "o", "u", "g", "b", "c", "d", "h"),
-        audioToSpeak = "咸"
+        targetTranslation = "Rasa / aroma",
+        sentenceWithBlank = "味道 (________)",
+        targetHanzi = "味道",
+        targetPinyin = "wèidào",
+        correctAnswer = "weidao",
+        keyboardKeys = listOf("w", "e", "i", "d", "a", "o", "u", "n", "g", "h", "s", "t"),
+        audioToSpeak = "味道"
     ),
 
     Exercise(
         id = "u88_s4_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Nasi goreng yang baru matang di dapur ini aromanya harum sekali.",
-        targetHanzi = "厨房 里 刚 炒 好 的 蛋炒饭 闻 起来 真 香 。",
-        targetPinyin = "Chúfáng lǐ gāng chǎo hǎo de dànchǎofàn wén qǐlái zhēn xiāng .",
-        wordChips = listOf("厨房:Chúfáng", "里:lǐ", "刚:gāng", "炒:chǎo", "好:hǎo", "的:de", "蛋炒饭:dànchǎofàn", "闻:wén", "起来:qǐlái", "真:zhēn", "香:xiāng", "。:."),
-        correctAnswer = "厨房,里,刚,炒,好,的,蛋炒饭,闻,起来,真,香,。",
-        illustrationRes = 0,
-        audioToSpeak = "厨房里刚炒好的蛋炒饭闻起来真香。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Harum / wangi",
+        sentenceWithBlank = "香 (________)",
+        targetHanzi = "香",
+        targetPinyin = "xiāng",
+        correctAnswer = "xiang",
+        keyboardKeys = listOf("x", "i", "a", "n", "g", "e", "o", "u", "h", "s", "t", "l"),
+        audioToSpeak = "香"
     ),
 
     Exercise(
         id = "u88_s4_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "医生 建议 平时 饮食 不要 太 咸 ， 要 保持 清淡 。",
-        targetPinyin = "Yīshēng jiànyì píngshí yǐnshí búyào tài xián , yào bǎochí qīngdàn .",
-        targetTranslation = "Dokter menyarankan pola makan sehari-hari jangan terlalu asin dan tetap ringan.",
-        correctAnswer = "Yīshēng jiànyì píngshí yǐnshí búyào tài xián , yào bǎochí qīngdàn .\n医生 建议 平时 饮食 不要 太 咸 ， 要 保持 清淡 。",
+        targetHanzi = "我 最 喜欢 草莓 味 蛋糕。",
+        targetPinyin = "Wǒ zuì xǐhuan cǎoméi wèi dàngāo.",
+        targetTranslation = "Saya paling suka kue rasa stroberi.",
+        correctAnswer = "Saya paling suka kue rasa stroberi.",
+        audioToSpeak = "我最喜欢草莓味蛋糕。",
         options = listOf(
-            "Yīshēng jiànyì píngshí yǐnshí búyào tài xián , yào bǎochí qīngdàn .\n医生 建议 平时 饮食 不要 太 咸 ， 要 保持 清淡 。",
-            "Jīntiān zǎoshang lǎoshī gěi wǒmen jiǎng le xīn yǔfǎ .\n今天 早上 老师 给 我们 讲 了 新 语法 。",
-            "Zhè gè gōngyuán de qiūtiān fēngjǐng tèbié yōuměi mírén .\n这 个 公园 的 秋天 风景 特别 优美 迷人 。"
-        ),
-        audioToSpeak = "医生建议平时饮食不要太咸，要保持清淡。"
+            "Saya paling suka kue rasa stroberi.",
+            "Ayah suka minum anggur merah.",
+            "Ibu sedang memanggang roti di dapur.",
+            "Masakan ini rasanya sangat enak."
+        )
     ),
 
     Exercise(
         id = "u88_s4_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "香",
-        targetPinyin = "xiāng",
-        targetTranslation = "harum / wangi",
-        correctAnswer = "harum / wangi",
-        audioToSpeak = "香",
-        pictureOptions = listOf(
-            PictureOption("u88_s4_p2_opt7_1", "harum / wangi", "", R.drawable.art_body_nose, true),
-            PictureOption("u88_s4_p2_opt7_2", "peduli", "", R.drawable.art_rel_care, false),
-            PictureOption("u88_s4_p2_opt7_3", "anak laki-laki", "", R.drawable.art_child_boy, false),
-            PictureOption("u88_s4_p2_opt7_4", "wajah", "", R.drawable.art_body_face, false)
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "厨房 里 飘 来 香 味。",
+        targetPinyin = "Chúfáng lǐ piāo lái xiāng wèi.",
+        targetTranslation = "Dari dapur tercium aroma harum.",
+        correctAnswer = "Dari dapur tercium aroma harum.",
+        illustrationRes = 0,
+        audioToSpeak = "厨房里飘来香味。",
+        options = listOf(
+            "Dari dapur tercium aroma harum.",
+            "Masakan ini terlalu pedas.",
+            "Secangkir kopi ini agak pahit.",
+            "Jeruk ini asam sekaligus manis."
         )
     ),
 
     Exercise(
         id = "u88_s4_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "harum / wangi",
-        sentenceWithBlank = "香 (________)",
-        targetHanzi = "香",
-        targetPinyin = "xiāng",
-        correctAnswer = "xiang",
-        keyboardKeys = listOf("x", "i", "a", "n", "g", "e", "o", "u", "b", "c", "d", "h"),
-        audioToSpeak = "香"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Saya paling suka kue rasa stroberi.",
+        targetHanzi = "我 最 喜欢 草莓 味 蛋糕。",
+        targetPinyin = "Wǒ zuì xǐhuan cǎoméi wèi dàngāo.",
+        wordChips = listOf("我:Wǒ", "最:zuì", "喜欢:xǐhuan", "草莓:cǎoméi", "味:wèi", "蛋糕。:dàngāo."),
+        correctAnswer = "我,最,喜欢,草莓,味,蛋糕。",
+        illustrationRes = 0,
+        audioToSpeak = "我最喜欢草莓味蛋糕。"
     ),
 
     Exercise(
         id = "u88_s4_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Teh hijau yang baru diseduh ini aromanya harum menyegarkan.",
-        targetHanzi = "刚 泡 好 的 绿茶 喝 起来 又 香 又 甜 。",
-        targetPinyin = "Gāng pào hǎo de lǜchá hē qǐlái yòu xiāng yòu tián .",
-        wordChips = listOf("刚:Gāng", "泡:pào", "好:hǎo", "的:de", "绿茶:lǜchá", "喝:hē", "起来:qǐlái", "又:yòu", "香:xiāng", "又:yòu", "甜:tián", "。:."),
-        correctAnswer = "刚,泡,好,的,绿茶,喝,起来,又,香,又,甜,。",
-        audioToSpeak = "刚泡好的绿茶喝起来又香又甜。"
-    ),
-
-    Exercise(
-        id = "u88_s4_p2_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u88_s4_p2_m10_1", "咸", "xián", "rasa asin"),
-            MatchPairItem("u88_s4_p2_m10_2", "香", "xiāng", "harum nikmat"),
-            MatchPairItem("u88_s4_p2_m10_3", "蛋炒饭", "dànchǎofàn", "nasi goreng telur"),
-            MatchPairItem("u88_s4_p2_m10_4", "绿茶", "lǜchá", "teh hijau")
-        )
+        targetTranslation = "Dari dapur tercium aroma harum.",
+        targetHanzi = "厨房 里 飘 来 香 味。",
+        targetPinyin = "Chúfáng lǐ piāo lái xiāng wèi.",
+        wordChips = listOf("厨房:Chúfáng", "里:lǐ", "飘:piāo", "来:lái", "香:xiāng", "味。:wèi."),
+        correctAnswer = "厨房,里,飘,来,香,味。",
+        audioToSpeak = "厨房里飘来香味。"
     )
 )

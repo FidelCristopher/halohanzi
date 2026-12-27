@@ -11,29 +11,34 @@ val bab101Stage4Part1Exercises = listOf(
         id = "u101_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "夜",
-        targetPinyin = "yè",
-        targetTranslation = "malam",
-        correctAnswer = "malam",
-        audioToSpeak = "夜",
+        targetHanzi = "仍",
+        targetPinyin = "réng",
+        targetTranslation = "Masih / tetap",
+        correctAnswer = "Masih / tetap",
+        audioToSpeak = "仍",
         pictureOptions = listOf(
-            PictureOption("u101_s4_p1_opt1_1", "malam", "", R.drawable.art_action_sleep, true),
-            PictureOption("u101_s4_p1_opt1_2", "wajah", "", R.drawable.art_body_face, false),
-            PictureOption("u101_s4_p1_opt1_3", "kamar", "", R.drawable.art_fam_room, false),
-            PictureOption("u101_s4_p1_opt1_4", "kue", "", R.drawable.art_food_cake, false)
+            PictureOption("u101_s4_p1_opt1_1", "Masih / tetap", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u101_s4_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u101_s4_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u101_s4_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
 
     Exercise(
         id = "u101_s4_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Hujan deras turun sepanjang malam hingga menjelang subuh barulah mereda perlahan.",
-        targetHanzi = "大雨 下 了 一 整 夜 ， 直到 黎明 才 渐渐 停歇 。",
-        targetPinyin = "Dàyǔ xià le yì zhěng yè , zhídào límíng cái jiànjiàn tíngxiē .",
-        wordChips = listOf("大雨:Dàyǔ", "下:xià", "了:le", "一:yì", "整:zhěng", "夜:yè", "，:,", "直到:zhídào", "黎明:límíng", "才:cái", "渐渐:jiànjiàn", "停歇:tíngxiē", "。:."),
-        correctAnswer = "大雨,下,了,一,整,夜,，,直到,黎明,才,渐渐,停歇,。",
-        audioToSpeak = "大雨下了一整夜，直到黎明才渐渐停歇。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "仍然",
+        targetPinyin = "réngrán",
+        targetTranslation = "Masih tetap",
+        correctAnswer = "Masih tetap",
+        audioToSpeak = "仍然",
+        pictureOptions = listOf(
+            PictureOption("u101_s4_p1_opt2_1", "Masih tetap", "", R.drawable.art_log_question, true),
+            PictureOption("u101_s4_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u101_s4_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u101_s4_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
     ),
 
     Exercise(
@@ -42,10 +47,9 @@ val bab101Stage4Part1Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u101_s4_p1_m3_1", "夜", "yè", "malam"),
-            MatchPairItem("u101_s4_p1_m3_2", "已", "yǐ", "sudah / telah"),
-            MatchPairItem("u101_s4_p1_m3_3", "直到", "zhídào", "sampai / hingga"),
-            MatchPairItem("u101_s4_p1_m3_4", "黎明", "límíng", "fajar / subuh")
+            MatchPairItem("u101_s4_p1_m3_1", "仍", "réng", "Masih / tetap"),
+            MatchPairItem("u101_s4_p1_m3_2", "仍然", "réngrán", "Masih tetap"),
+            MatchPairItem("u101_s4_p1_m3_3", "永远", "yǒngyuǎn", "Selamanya")
         )
     ),
 
@@ -53,97 +57,86 @@ val bab101Stage4Part1Exercises = listOf(
         id = "u101_s4_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "malam",
-        sentenceWithBlank = "夜 (________)",
-        targetHanzi = "夜",
-        targetPinyin = "yè",
-        correctAnswer = "ye",
-        keyboardKeys = listOf("y", "e", "a", "i", "o", "u", "n", "g", "b", "d", "h", "s"),
-        audioToSpeak = "夜"
+        targetTranslation = "Masih / tetap",
+        sentenceWithBlank = "仍 (________)",
+        targetHanzi = "仍",
+        targetPinyin = "réng",
+        correctAnswer = "reng",
+        keyboardKeys = listOf("r", "e", "n", "g", "a", "i", "o", "u", "h", "s", "t", "l"),
+        audioToSpeak = "仍"
     ),
 
     Exercise(
         id = "u101_s4_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Seluruh tahap persiapan pameran telah rampung dan siap dibuka esok pagi.",
-        targetHanzi = "展厅 的 各项 筹备 工作 已 全部 准备 就绪 。",
-        targetPinyin = "Zhǎntīng de gèxiàng chóubèi gōngzuò yǐ quánbù zhǔnbèi jiùxù .",
-        wordChips = listOf("展厅:Zhǎntīng", "的:de", "各项:gèxiàng", "筹备:chóubèi", "工作:gōngzuò", "已:yǐ", "全部:quánbù", "准备:zhǔnbèi", "就绪:jiùxù", "。:."),
-        correctAnswer = "展厅,的,各项,筹备,工作,已,全部,准备,就绪,。",
-        illustrationRes = 0,
-        audioToSpeak = "展厅的各项筹备工作已全部准备就绪。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Masih tetap",
+        sentenceWithBlank = "仍然 (________)",
+        targetHanzi = "仍然",
+        targetPinyin = "réngrán",
+        correctAnswer = "rengran",
+        keyboardKeys = listOf("r", "e", "n", "g", "a", "i", "o", "u", "h", "s", "t", "l"),
+        audioToSpeak = "仍然"
     ),
 
     Exercise(
         id = "u101_s4_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "夜晚 城市 的 霓虹灯 照亮 了 繁华 的 街道 。",
-        targetPinyin = "Yèwǎn chéngshì de níhóngdēng zhàoliàng le fánhuá de jiēdào .",
-        targetTranslation = "Pada malam hari lampu neon kota menerangi jalanan yang ramai.",
-        correctAnswer = "Yèwǎn chéngshì de níhóngdēng zhàoliàng le fánhuá de jiēdào .\n夜晚 城市 的 霓虹灯 照亮 了 繁华 的 街道 。",
+        targetHanzi = "我 永远 记得 你。",
+        targetPinyin = "Wǒ yǒngyuǎn jìde nǐ.",
+        targetTranslation = "Aku akan mengingatmu selamanya.",
+        correctAnswer = "Aku akan mengingatmu selamanya.",
+        audioToSpeak = "我永远记得你。",
         options = listOf(
-            "Yèwǎn chéngshì de níhóngdēng zhàoliàng le fánhuá de jiēdào .\n夜晚 城市 的 霓虹灯 照亮 了 繁华 的 街道 。",
-            "Bàba měitiān qīdiǎn bàn qíchē qù gōngsī shàngbān .\n爸爸 每天 七点 半 骑车 去 公司 上班 。",
-            "Jīntiān wǎnshang de yuèliang yòu yuán yòu míngliàng .\n今天 晚上 的 月亮 又 圆 又 明亮 。"
-        ),
-        audioToSpeak = "夜晚城市的霓虹灯照亮了繁华的街道。"
+            "Aku akan mengingatmu selamanya.",
+            "Malam sudah larut, cepat tidur.",
+            "Untuk sementara aku tinggal di rumah teman.",
+            "Semalam hujan turun semalaman penuh."
+        )
     ),
 
     Exercise(
         id = "u101_s4_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "已",
-        targetPinyin = "yǐ",
-        targetTranslation = "sudah / telah",
-        correctAnswer = "sudah / telah",
-        audioToSpeak = "已",
-        pictureOptions = listOf(
-            PictureOption("u101_s4_p1_opt7_1", "sudah / telah", "", R.drawable.art_eval_trophy, true),
-            PictureOption("u101_s4_p1_opt7_2", "nenek", "", R.drawable.art_fam_grandmother, false),
-            PictureOption("u101_s4_p1_opt7_3", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u101_s4_p1_opt7_4", "sepatu", "", R.drawable.art_cloth_shoes, false)
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "外面 仍然 在 下雨。",
+        targetPinyin = "Wàimiàn réngrán zài xiàyǔ.",
+        targetTranslation = "Di luar masih saja turun hujan.",
+        correctAnswer = "Di luar masih saja turun hujan.",
+        illustrationRes = 0,
+        audioToSpeak = "外面仍然在下雨。",
+        options = listOf(
+            "Di luar masih saja turun hujan.",
+            "Kita selamanya adalah teman baik.",
+            "Tolong kamu tulis ulang sekali lagi.",
+            "Waktu sudah tidak pagi lagi."
         )
     ),
 
     Exercise(
         id = "u101_s4_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "sudah / telah",
-        sentenceWithBlank = "已 (________)",
-        targetHanzi = "已",
-        targetPinyin = "yǐ",
-        correctAnswer = "yi",
-        keyboardKeys = listOf("y", "i", "a", "e", "o", "u", "n", "g", "b", "d", "h", "s"),
-        audioToSpeak = "已"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Aku akan mengingatmu selamanya.",
+        targetHanzi = "我 永远 记得 你。",
+        targetPinyin = "Wǒ yǒngyuǎn jìde nǐ.",
+        wordChips = listOf("我:Wǒ", "永远:yǒngyuǎn", "记得:jìde", "你。:nǐ."),
+        correctAnswer = "我,永远,记得,你。",
+        illustrationRes = 0,
+        audioToSpeak = "我永远记得你。"
     ),
 
     Exercise(
         id = "u101_s4_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Sejak tahun lalu, jalur kereta baru itu telah melayani lebih dari sejuta penumpang.",
-        targetHanzi = "自从 去年 开通 以来 ， 新线 已 服务 百万 旅客 。",
-        targetPinyin = "Zìcóng qùnián kāitōng yǐlái , xīnxiàn yǐ fúwù bǎiwàn lǚkè .",
-        wordChips = listOf("自从:Zìcóng", "去年:qùnián", "开通:kāitōng", "以来:yǐlái", "，:,", "新线:xīnxiàn", "已:yǐ", "服务:fúwù", "百万:bǎiwàn", "旅客:lǚkè", "。:."),
-        correctAnswer = "自从,去年,开通,以来,，,新线,已,服务,百万,旅客,。",
-        audioToSpeak = "自从去年开通以来，新线已服务百万旅客。"
-    ),
-
-    Exercise(
-        id = "u101_s4_p1_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u101_s4_p1_m10_1", "夜", "yè", "malam hari"),
-            MatchPairItem("u101_s4_p1_m10_2", "已", "yǐ", "telah selesai"),
-            MatchPairItem("u101_s4_p1_m10_3", "筹备", "chóubèi", "mempersiapkan"),
-            MatchPairItem("u101_s4_p1_m10_4", "开通", "kāitōng", "resmi dibuka")
-        )
+        targetTranslation = "Di luar masih saja turun hujan.",
+        targetHanzi = "外面 仍然 在 下雨。",
+        targetPinyin = "Wàimiàn réngrán zài xiàyǔ.",
+        wordChips = listOf("外面:Wàimiàn", "仍然:réngrán", "在:zài", "下雨。:xiàyǔ."),
+        correctAnswer = "外面,仍然,在,下雨。",
+        audioToSpeak = "外面仍然在下雨。"
     )
 )
 
@@ -152,29 +145,34 @@ val bab101Stage4Part2Exercises = listOf(
         id = "u101_s4_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "永远",
-        targetPinyin = "yǒngyuǎn",
-        targetTranslation = "selamanya / abadi",
-        correctAnswer = "selamanya / abadi",
-        audioToSpeak = "永远",
+        targetHanzi = "仍然",
+        targetPinyin = "réngrán",
+        targetTranslation = "Masih tetap",
+        correctAnswer = "Masih tetap",
+        audioToSpeak = "仍然",
         pictureOptions = listOf(
-            PictureOption("u101_s4_p2_opt1_1", "selamanya / abadi", "", R.drawable.art_rel_care, true),
-            PictureOption("u101_s4_p2_opt1_2", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u101_s4_p2_opt1_3", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u101_s4_p2_opt1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u101_s4_p2_opt1_1", "Masih tetap", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u101_s4_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u101_s4_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u101_s4_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
 
     Exercise(
         id = "u101_s4_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Waktu terus mengalir maju dan kesempatan yang terlewat tidak akan pernah kembali selamanya.",
-        targetHanzi = "时间 不断 流逝 ， 错过 的 青春 永远 不会 重来 。",
-        targetPinyin = "Shíjiān búduàn liúshì , cuòguò de qīngchūn yǒngyuǎn búhuì chónglái .",
-        wordChips = listOf("时间:Shíjiān", "不断:búduàn", "流逝:liúshì", "，:,", "错过:cuòguò", "的:de", "青春:qīngchūn", "永远:yǒngyuǎn", "不会:búhuì", "重来:chónglái", "。:."),
-        correctAnswer = "时间,不断,流逝,，,错过,的,青春,永远,不会,重来,。",
-        audioToSpeak = "时间不断流逝，错过的青春永远不会重来。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "永远",
+        targetPinyin = "yǒngyuǎn",
+        targetTranslation = "Selamanya",
+        correctAnswer = "Selamanya",
+        audioToSpeak = "永远",
+        pictureOptions = listOf(
+            PictureOption("u101_s4_p2_opt2_1", "Selamanya", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u101_s4_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u101_s4_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u101_s4_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
     ),
 
     Exercise(
@@ -183,10 +181,9 @@ val bab101Stage4Part2Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u101_s4_p2_m3_1", "永远", "yǒngyuǎn", "selamanya"),
-            MatchPairItem("u101_s4_p2_m3_2", "再说", "zàishuō", "lagi pula / bahas nanti"),
-            MatchPairItem("u101_s4_p2_m3_3", "流逝", "liúshì", "berlalu cepat"),
-            MatchPairItem("u101_s4_p2_m3_4", "珍惜", "zhēnxī", "menghargai waktu")
+            MatchPairItem("u101_s4_p2_m3_1", "仍", "réng", "Masih / tetap"),
+            MatchPairItem("u101_s4_p2_m3_2", "仍然", "réngrán", "Masih tetap"),
+            MatchPairItem("u101_s4_p2_m3_3", "永远", "yǒngyuǎn", "Selamanya")
         )
     ),
 
@@ -194,96 +191,85 @@ val bab101Stage4Part2Exercises = listOf(
         id = "u101_s4_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "selamanya / abadi",
-        sentenceWithBlank = "永远 (________)",
-        targetHanzi = "永远",
-        targetPinyin = "yǒngyuǎn",
-        correctAnswer = "yongyuan",
-        keyboardKeys = listOf("y", "o", "n", "g", "u", "a", "e", "i", "b", "d", "h", "s"),
-        audioToSpeak = "永远"
+        targetTranslation = "Masih tetap",
+        sentenceWithBlank = "仍然 (________)",
+        targetHanzi = "仍然",
+        targetPinyin = "réngrán",
+        correctAnswer = "rengran",
+        keyboardKeys = listOf("r", "e", "n", "g", "a", "i", "o", "u", "h", "s", "t", "l"),
+        audioToSpeak = "仍然"
     ),
 
     Exercise(
         id = "u101_s4_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Kita selesaikan dulu pekerjaan inti hari ini, urusan rincian lainnya kita bahas nanti.",
-        targetHanzi = "今天 先 完成 核心 任务 ， 其他 细节 明天 再说 。",
-        targetPinyin = "Jīntiān xiān wánchéng héxīn rènwu , qítā xìjié míngtiān zàishuō .",
-        wordChips = listOf("今天:Jīntiān", "先:xiān", "完成:wánchéng", "核心:héxīn", "任务:rènwu", "，:,", "其他:qítā", "细节:xìjié", "明天:míngtiān", "再说:zàishuō", "。:."),
-        correctAnswer = "今天,先,完成,核心,任务,，,其他,细节,明天,再说,。",
-        illustrationRes = 0,
-        audioToSpeak = "今天先完成核心任务，其他细节明天再说。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Selamanya",
+        sentenceWithBlank = "永远 (________)",
+        targetHanzi = "永远",
+        targetPinyin = "yǒngyuǎn",
+        correctAnswer = "yongyuan",
+        keyboardKeys = listOf("y", "o", "n", "g", "u", "a", "e", "i", "h", "s", "t", "l"),
+        audioToSpeak = "永远"
     ),
 
     Exercise(
         id = "u101_s4_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "那 段 并肩 奋斗 的 珍贵 时光 我 永远 不会 忘记 。",
-        targetPinyin = "Nà duàn bìngjiān fèndòu de zhēnguì shíguāng wǒ yǒngyuǎn búhuì wàngjì .",
-        targetTranslation = "Masa berharga berjuang bahu-membahu itu tidak akan pernah saya lupakan selamanya.",
-        correctAnswer = "Nà duàn bìngjiān fèndòu de zhēnguì shíguāng wǒ yǒngyuǎn búhuì wàngjì .\n那 段 并肩 奋斗 的 珍贵 时光 我 永远 不会 忘记 。",
+        targetHanzi = "十点 了， 他 仍 在 工作。",
+        targetPinyin = "Shídiǎn le, tā réng zài gōngzuò.",
+        targetTranslation = "Sudah pukul sepuluh, dia masih bekerja.",
+        correctAnswer = "Sudah pukul sepuluh, dia masih bekerja.",
+        audioToSpeak = "十点了，他仍在工作。",
         options = listOf(
-            "Nà duàn bìngjiān fèndòu de zhēnguì shíguāng wǒ yǒngyuǎn búhuì wàngjì .\n那 段 并肩 奋斗 的 珍贵 时光 我 永远 不会 忘记 。",
-            "Wǒmen dǎsuàn míngnián chūntiān qù nánfāng lǚyóu .\n我们 打算 明年 春天 去 南方 旅游 。",
-            "Zhè jiā yīyuàn de yīshēng hé hùshi dōu hěn rèqíng .\n这 家 医院 的 医生 和 护士 都 很 热情 。"
-        ),
-        audioToSpeak = "那段并肩奋斗的珍贵时光我永远不会忘记。"
+            "Sudah pukul sepuluh, dia masih bekerja.",
+            "Untuk sementara aku tinggal di rumah teman.",
+            "Semalam hujan turun semalaman penuh.",
+            "Aku akan mengingatmu selamanya."
+        )
     ),
 
     Exercise(
         id = "u101_s4_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "再说",
-        targetPinyin = "zàishuō",
-        targetTranslation = "lagi pula / bahas nanti",
-        correctAnswer = "lagi pula / bahas nanti",
-        audioToSpeak = "再说",
-        pictureOptions = listOf(
-            PictureOption("u101_s4_p2_opt7_1", "lagi pula / bahas nanti", "", R.drawable.art_log_question, true),
-            PictureOption("u101_s4_p2_opt7_2", "mandi", "", R.drawable.art_clean_bath, false),
-            PictureOption("u101_s4_p2_opt7_3", "salju", "", R.drawable.art_weather_snow, false),
-            PictureOption("u101_s4_p2_opt7_4", "sepatu", "", R.drawable.art_cloth_shoes, false)
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "我们 永远 都 是 好 朋友。",
+        targetPinyin = "Wǒmen yǒngyuǎn dōu shì hǎo péngyou.",
+        targetTranslation = "Kita selamanya adalah teman baik.",
+        correctAnswer = "Kita selamanya adalah teman baik.",
+        illustrationRes = 0,
+        audioToSpeak = "我们永远都是好朋友。",
+        options = listOf(
+            "Kita selamanya adalah teman baik.",
+            "Tolong kamu tulis ulang sekali lagi.",
+            "Waktu sudah tidak pagi lagi.",
+            "Mereka berdua mengucapkan jawaban bersamaan."
         )
     ),
 
     Exercise(
         id = "u101_s4_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "lagi pula / bahas nanti",
-        sentenceWithBlank = "再说 (________)",
-        targetHanzi = "再说",
-        targetPinyin = "zàishuō",
-        correctAnswer = "zaishuo",
-        keyboardKeys = listOf("z", "a", "i", "s", "h", "u", "o", "e", "n", "g", "b", "d"),
-        audioToSpeak = "再说"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Sudah pukul sepuluh, dia masih bekerja.",
+        targetHanzi = "十点 了， 他 仍 在 工作。",
+        targetPinyin = "Shídiǎn le, tā réng zài gōngzuò.",
+        wordChips = listOf("十点:Shídiǎn", "了，:le,", "他:tā", "仍:réng", "在:zài", "工作。:gōngzuò."),
+        correctAnswer = "十点,了，,他,仍,在,工作。",
+        illustrationRes = 0,
+        audioToSpeak = "十点了，他仍在工作。"
     ),
 
     Exercise(
         id = "u101_s4_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Hari ini sudah terlalu malam, lagi pula hujan deras, lebih baik berangkat besok pagi.",
-        targetHanzi = "现在 太 晚 了 ， 再说 外面 下 雨 ， 明天 去 吧 。",
-        targetPinyin = "Xiànzài tài wǎn le , zàishuō wàimiàn xià yǔ , míngtiān qù ba .",
-        wordChips = listOf("现在:Xiànzài", "太:tài", "晚:wǎn", "了:le", "，:,", "再说:zàishuō", "外面:wàimiàn", "下:xià", "雨:yǔ", "，:,", "明天:míngtiān", "去:qù", "吧:ba", "。:."),
-        correctAnswer = "现在,太,晚,了,，,再说,外面,下,雨,，,明天,去,吧,。",
-        audioToSpeak = "现在太晚了，再说外面下雨，明天去吧。"
-    ),
-
-    Exercise(
-        id = "u101_s4_p2_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u101_s4_p2_m10_1", "永远", "yǒngyuǎn", "sepanjang masa"),
-            MatchPairItem("u101_s4_p2_m10_2", "再说", "zàishuō", "terlebih lagi"),
-            MatchPairItem("u101_s4_p2_m10_3", "时光", "shíguāng", "waktu / kenangan"),
-            MatchPairItem("u101_s4_p2_m10_4", "奋斗", "fèndòu", "berjuang keras")
-        )
+        targetTranslation = "Kita selamanya adalah teman baik.",
+        targetHanzi = "我们 永远 都 是 好 朋友。",
+        targetPinyin = "Wǒmen yǒngyuǎn dōu shì hǎo péngyou.",
+        wordChips = listOf("我们:Wǒmen", "永远:yǒngyuǎn", "都:dōu", "是:shì", "好:hǎo", "朋友。:péngyou."),
+        correctAnswer = "我们,永远,都,是,好,朋友。",
+        audioToSpeak = "我们永远都是好朋友。"
     )
 )

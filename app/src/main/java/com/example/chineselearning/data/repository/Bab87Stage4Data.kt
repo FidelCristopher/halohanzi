@@ -11,29 +11,34 @@ val bab87Stage4Part1Exercises = listOf(
         id = "u87_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "破",
-        targetPinyin = "pò",
-        targetTranslation = "memecahkan rekor",
-        correctAnswer = "memecahkan rekor",
-        audioToSpeak = "破",
+        targetHanzi = "球迷",
+        targetPinyin = "qiúmí",
+        targetTranslation = "Penggemar bola",
+        correctAnswer = "Penggemar bola",
+        audioToSpeak = "球迷",
         pictureOptions = listOf(
-            PictureOption("u87_s4_p1_opt1_1", "memecahkan rekor", "", R.drawable.art_trophy_celebration, true),
-            PictureOption("u87_s4_p1_opt1_2", "naik ke atas", "", R.drawable.art_pos_up, false),
-            PictureOption("u87_s4_p1_opt1_3", "paman", "", R.drawable.art_rel_uncle, false),
-            PictureOption("u87_s4_p1_opt1_4", "buku mandarin", "", R.drawable.art_edu_book_chinese, false)
+            PictureOption("u87_s4_p1_opt1_1", "Penggemar bola", "", R.drawable.art_med_healthy, true),
+            PictureOption("u87_s4_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u87_s4_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u87_s4_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
 
     Exercise(
         id = "u87_s4_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Atlet muda itu berhasil memecahkan rekor lari seratus meter sekolah.",
-        targetHanzi = "那 位 选手 成功 破 了 学校 百米 纪录 。",
-        targetPinyin = "Nà wèi xuǎnshǒu chénggōng pò le xuéxiào bǎimǐ jìlù .",
-        wordChips = listOf("那:Nà", "位:wèi", "选手:xuǎnshǒu", "成功:chénggōng", "破:pò", "了:le", "学校:xuéxiào", "百米:bǎimǐ", "纪录:jìlù", "。:."),
-        correctAnswer = "那,位,选手,成功,破,了,学校,百米,纪录,。",
-        audioToSpeak = "那位选手成功破了学校百米纪录。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "大赛",
+        targetPinyin = "dàsài",
+        targetTranslation = "Kejuaraan besar",
+        correctAnswer = "Kejuaraan besar",
+        audioToSpeak = "大赛",
+        pictureOptions = listOf(
+            PictureOption("u87_s4_p1_opt2_1", "Kejuaraan besar", "", R.drawable.art_fam_home, true),
+            PictureOption("u87_s4_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u87_s4_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u87_s4_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+        )
     ),
 
     Exercise(
@@ -42,10 +47,9 @@ val bab87Stage4Part1Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u87_s4_p1_m3_1", "破", "pò", "memecahkan / rusak"),
-            MatchPairItem("u87_s4_p1_m3_2", "强", "qiáng", "kuat / tangguh"),
-            MatchPairItem("u87_s4_p1_m3_3", "纪录", "jìlù", "rekor"),
-            MatchPairItem("u87_s4_p1_m3_4", "实力", "shílì", "kekuatan nyata")
+            MatchPairItem("u87_s4_p1_m3_1", "球迷", "qiúmí", "Penggemar bola"),
+            MatchPairItem("u87_s4_p1_m3_2", "大赛", "dàsài", "Kejuaraan besar"),
+            MatchPairItem("u87_s4_p1_m3_3", "参赛", "cānsài", "Ikut bertanding")
         )
     ),
 
@@ -53,97 +57,86 @@ val bab87Stage4Part1Exercises = listOf(
         id = "u87_s4_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "memecahkan / rusak",
-        sentenceWithBlank = "破 (________)",
-        targetHanzi = "破",
-        targetPinyin = "pò",
-        correctAnswer = "po",
-        keyboardKeys = listOf("p", "o", "a", "e", "i", "u", "n", "g", "b", "c", "d", "h"),
-        audioToSpeak = "破"
+        targetTranslation = "Penggemar bola",
+        sentenceWithBlank = "球迷 (________)",
+        targetHanzi = "球迷",
+        targetPinyin = "qiúmí",
+        correctAnswer = "qiumi",
+        keyboardKeys = listOf("q", "i", "u", "m", "a", "e", "o", "n", "g", "h", "s", "t"),
+        audioToSpeak = "球迷"
     ),
 
     Exercise(
         id = "u87_s4_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Lawan kali ini sangat tangguh, kita harus bersiap dengan penuh kesungguhan.",
-        targetHanzi = "这次 对手 实力 很 强 ， 我们 必须 认真 备战 。",
-        targetPinyin = "Zhècì duìshǒu shílì hěn qiáng , wǒmen bìxū rènzhēn bèizhàn .",
-        wordChips = listOf("这次:Zhècì", "对手:duìshǒu", "实力:shílì", "很:hěn", "强:qiáng", "，:,", "我们:wǒmen", "必须:bìxū", "认真:rènzhēn", "备战:bèizhàn", "。:."),
-        correctAnswer = "这次,对手,实力,很,强,，,我们,必须,认真,备战,。",
-        illustrationRes = 0,
-        audioToSpeak = "这次对手实力很强，我们必须认真备战。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Kejuaraan besar",
+        sentenceWithBlank = "大赛 (________)",
+        targetHanzi = "大赛",
+        targetPinyin = "dàsài",
+        correctAnswer = "dasai",
+        keyboardKeys = listOf("d", "a", "s", "i", "e", "o", "u", "n", "g", "h", "t", "l"),
+        audioToSpeak = "大赛"
     ),
 
     Exercise(
         id = "u87_s4_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "这 双 运动鞋 穿 了 三 年 ， 鞋底 已经 破 了 。",
-        targetPinyin = "Zhè shuāng yùndòngxié chuān le sān nián , xiédǐ yǐjīng pò le .",
-        targetTranslation = "Sepatu olahraga ini sudah dipakai tiga tahun, solnya sudah rusak.",
-        correctAnswer = "Zhè shuāng yùndòngxié chuān le sān nián , xiédǐ yǐjīng pò le .\n这 双 运动鞋 穿 了 三 年 ， 鞋底 已经 破 了 。",
+        targetHanzi = "爸爸 是 个 球迷。",
+        targetPinyin = "Bàba shì ge qiúmí.",
+        targetTranslation = "Ayah adalah seorang penggemar bola.",
+        correctAnswer = "Ayah adalah seorang penggemar bola.",
+        audioToSpeak = "爸爸是个球迷。",
         options = listOf(
-            "Zhè shuāng yùndòngxié chuān le sān nián , xiédǐ yǐjīng pò le .\n这 双 运动鞋 穿 了 三 年 ， 鞋底 已经 破 了 。",
-            "Tā měi gè zhōumò dōu qù línjū jiā xué zuò miànbāo .\n他 每 个 周末 都 去 邻居 家 学 做 面包 。",
-            "Xuéxiào de túshūguǎn jīntiān wǎnshang bādiǎn zhǔnshí guānmén .\n学校 的 图书馆 今天 晚上 八点 准时 关门 。"
-        ),
-        audioToSpeak = "这双运动鞋穿了三年，鞋底已经破了。"
+            "Ayah adalah seorang penggemar bola.",
+            "Dia adalah anggota tim sepak bola.",
+            "Tim bola ini sangat terkenal.",
+            "Semua anggota tim sedang berlatih dengan serius."
+        )
     ),
 
     Exercise(
         id = "u87_s4_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "强",
-        targetPinyin = "qiáng",
-        targetTranslation = "kuat / tangguh",
-        correctAnswer = "kuat / tangguh",
-        audioToSpeak = "强",
-        pictureOptions = listOf(
-            PictureOption("u87_s4_p1_opt7_1", "kuat / tangguh", "", R.drawable.art_med_healthy, true),
-            PictureOption("u87_s4_p1_opt7_2", "pensil", "", R.drawable.art_edu_pen_pencil, false),
-            PictureOption("u87_s4_p1_opt7_3", "tetangga", "", R.drawable.art_rel_neighbor, false),
-            PictureOption("u87_s4_p1_opt7_4", "pernikahan", "", R.drawable.art_rel_wedding, false)
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "他 决定 明天 参赛。",
+        targetPinyin = "Tā juédìng míngtiān cānsài.",
+        targetTranslation = "Dia memutuskan ikut bertanding besok.",
+        correctAnswer = "Dia memutuskan ikut bertanding besok.",
+        illustrationRes = 0,
+        audioToSpeak = "他决定明天参赛。",
+        options = listOf(
+            "Dia memutuskan ikut bertanding besok.",
+            "Banyak penggemar bola datang menonton pertandingan ini.",
+            "Tim kami menang!",
+            "Dia mengalahkan lawan."
         )
     ),
 
     Exercise(
         id = "u87_s4_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "kuat / tangguh",
-        sentenceWithBlank = "强 (________)",
-        targetHanzi = "强",
-        targetPinyin = "qiáng",
-        correctAnswer = "qiang",
-        keyboardKeys = listOf("q", "i", "a", "n", "g", "e", "o", "u", "b", "c", "d", "h"),
-        audioToSpeak = "强"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Ayah adalah seorang penggemar bola.",
+        targetHanzi = "爸爸 是 个 球迷。",
+        targetPinyin = "Bàba shì ge qiúmí.",
+        wordChips = listOf("爸爸:Bàba", "是:shì", "个:ge", "球迷。:qiúmí."),
+        correctAnswer = "爸爸,是,个,球迷。",
+        illustrationRes = 0,
+        audioToSpeak = "爸爸是个球迷。"
     ),
 
     Exercise(
         id = "u87_s4_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Kualitas fisik dan tekad mental atlet renang ini sangat kuat.",
-        targetHanzi = "这位 游泳 选手 的 身体 素质 非常 强 。",
-        targetPinyin = "Zhèwèi yóuyǒng xuǎnshǒu de shēntǐ sùzhì fēicháng qiáng .",
-        wordChips = listOf("这位:Zhèwèi", "游泳:yóuyǒng", "选手:xuǎnshǒu", "的:de", "身体:shēntǐ", "素质:sùzhì", "非常:fēicháng", "强:qiáng", "。:."),
-        correctAnswer = "这位,游泳,选手,的,身体,素质,非常,强,。",
-        audioToSpeak = "这位游泳选手的身体素质非常强。"
-    ),
-
-    Exercise(
-        id = "u87_s4_p1_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u87_s4_p1_m10_1", "破", "pò", "pecahkan / robek"),
-            MatchPairItem("u87_s4_p1_m10_2", "强", "qiáng", "perkasa / kuat"),
-            MatchPairItem("u87_s4_p1_m10_3", "备战", "bèizhàn", "persiapan tanding"),
-            MatchPairItem("u87_s4_p1_m10_4", "素质", "sùzhì", "kualitas fisik")
-        )
+        targetTranslation = "Dia memutuskan ikut bertanding besok.",
+        targetHanzi = "他 决定 明天 参赛。",
+        targetPinyin = "Tā juédìng míngtiān cānsài.",
+        wordChips = listOf("他:Tā", "决定:juédìng", "明天:míngtiān", "参赛。:cānsài."),
+        correctAnswer = "他,决定,明天,参赛。",
+        audioToSpeak = "他决定明天参赛。"
     )
 )
 
@@ -152,29 +145,34 @@ val bab87Stage4Part2Exercises = listOf(
         id = "u87_s4_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "球队",
-        targetPinyin = "qiúduì",
-        targetTranslation = "tim bola",
-        correctAnswer = "tim bola",
-        audioToSpeak = "球队",
+        targetHanzi = "大赛",
+        targetPinyin = "dàsài",
+        targetTranslation = "Kejuaraan besar",
+        correctAnswer = "Kejuaraan besar",
+        audioToSpeak = "大赛",
         pictureOptions = listOf(
-            PictureOption("u87_s4_p2_opt1_1", "tim bola", "", R.drawable.art_sport_soccer, true),
-            PictureOption("u87_s4_p2_opt1_2", "pasangan", "", R.drawable.art_rel_couple, false),
-            PictureOption("u87_s4_p2_opt1_3", "keluar", "", R.drawable.art_pos_out, false),
-            PictureOption("u87_s4_p2_opt1_4", "tas", "", R.drawable.art_cloth_bag, false)
+            PictureOption("u87_s4_p2_opt1_1", "Kejuaraan besar", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u87_s4_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u87_s4_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u87_s4_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
 
     Exercise(
         id = "u87_s4_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Tim sepak bola ini sedang giat berlatih menyambut pertandingan final.",
-        targetHanzi = "这 支 足球 球队 正在 积极 准备 决赛 。",
-        targetPinyin = "Zhè zhī zúqiú qiúduì zhèngzài jījí zhǔnbèi juésài .",
-        wordChips = listOf("这:Zhè", "支:zhī", "足球:zúqiú", "球队:qiúduì", "正在:zhèngzài", "积极:jījí", "准备:zhǔnbèi", "决赛:juésài", "。:."),
-        correctAnswer = "这,支,足球,球队,正在,积极,准备,决赛,。",
-        audioToSpeak = "这支足球球队正在积极准备决赛。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "参赛",
+        targetPinyin = "cānsài",
+        targetTranslation = "Ikut bertanding",
+        correctAnswer = "Ikut bertanding",
+        audioToSpeak = "参赛",
+        pictureOptions = listOf(
+            PictureOption("u87_s4_p2_opt2_1", "Ikut bertanding", "", R.drawable.art_edu_study, true),
+            PictureOption("u87_s4_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u87_s4_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u87_s4_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+        )
     ),
 
     Exercise(
@@ -183,10 +181,9 @@ val bab87Stage4Part2Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u87_s4_p2_m3_1", "球队", "qiúduì", "tim bola"),
-            MatchPairItem("u87_s4_p2_m3_2", "球迷", "qiúmí", "penggemar bola"),
-            MatchPairItem("u87_s4_p2_m3_3", "决赛", "juésài", "babak final"),
-            MatchPairItem("u87_s4_p2_m3_4", "欢呼", "huānhū", "bersorak gembira")
+            MatchPairItem("u87_s4_p2_m3_1", "球迷", "qiúmí", "Penggemar bola"),
+            MatchPairItem("u87_s4_p2_m3_2", "大赛", "dàsài", "Kejuaraan besar"),
+            MatchPairItem("u87_s4_p2_m3_3", "参赛", "cānsài", "Ikut bertanding")
         )
     ),
 
@@ -194,96 +191,85 @@ val bab87Stage4Part2Exercises = listOf(
         id = "u87_s4_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "tim bola",
-        sentenceWithBlank = "球队 (________)",
-        targetHanzi = "球队",
-        targetPinyin = "qiúduì",
-        correctAnswer = "qiudui",
-        keyboardKeys = listOf("q", "i", "u", "d", "a", "e", "o", "n", "g", "b", "c", "h"),
-        audioToSpeak = "球队"
+        targetTranslation = "Kejuaraan besar",
+        sentenceWithBlank = "大赛 (________)",
+        targetHanzi = "大赛",
+        targetPinyin = "dàsài",
+        correctAnswer = "dasai",
+        keyboardKeys = listOf("d", "a", "s", "i", "e", "o", "u", "n", "g", "h", "t", "l"),
+        audioToSpeak = "大赛"
     ),
 
     Exercise(
         id = "u87_s4_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Para penggemar bola bersorak gembira saat bola berhasil masuk gawang.",
-        targetHanzi = "进球 那 一 刻 ， 全场 球迷 激动 地 欢呼 起来 。",
-        targetPinyin = "Jìnqiú nà yí kè , quánchǎng qiúmí jīdòng de huānhū qǐlái .",
-        wordChips = listOf("进球:Jìnqiú", "那:nà", "一:yí", "刻:kè", "，:,", "全场:quánchǎng", "球迷:qiúmí", "激动:jīdòng", "地:de", "欢呼:huānhū", "起来:qǐlái", "。:."),
-        correctAnswer = "进球,那,一,刻,，,全场,球迷,激动,地,欢呼,起来,。",
-        illustrationRes = 0,
-        audioToSpeak = "进球那一刻，全场球迷激动地欢呼起来。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Ikut bertanding",
+        sentenceWithBlank = "参赛 (________)",
+        targetHanzi = "参赛",
+        targetPinyin = "cānsài",
+        correctAnswer = "cansai",
+        keyboardKeys = listOf("c", "a", "n", "s", "i", "e", "o", "u", "g", "h", "t", "l"),
+        audioToSpeak = "参赛"
     ),
 
     Exercise(
         id = "u87_s4_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "爸爸 是 个 忠实 球迷 ， 从 不 错过 精彩 球赛 。",
-        targetPinyin = "Bàba shì gè zhōngshí qiúmí , cóng bú cuòguò jīngcǎi qiúsài .",
-        targetTranslation = "Ayah adalah penggemar bola setia, tidak pernah melewatkan pertandingan seru.",
-        correctAnswer = "Bàba shì gè zhōngshí qiúmí , cóng bú cuòguò jīngcǎi qiúsài .\n爸爸 是 个 忠实 球迷 ， 从 不 错过 精彩 球赛 。",
+        targetHanzi = "今年 的 国际 大赛 很 精彩。",
+        targetPinyin = "Jīnnián de guójì dàsài hěn jīngcǎi.",
+        targetTranslation = "Kejuaraan besar internasional tahun ini sangat seru.",
+        correctAnswer = "Kejuaraan besar internasional tahun ini sangat seru.",
+        audioToSpeak = "今年的国际大赛很精彩。",
         options = listOf(
-            "Bàba shì gè zhōngshí qiúmí , cóng bú cuòguò jīngcǎi qiúsài .\n爸爸 是 个 忠实 球迷 ， 从 不 错过 精彩 球赛 。",
-            "Jīntiān zǎoshang lǎoshī gěi wǒmen jiǎng le xīn yǔfǎ .\n今天 早上 老师 给 我们 讲 了 新 语法 。",
-            "Zhè gè gōngyuán de qiūtiān fēngjǐng tèbié yōuměi mírén .\n这 个 公园 的 秋天 风景 特别 优美 迷人 。"
-        ),
-        audioToSpeak = "爸爸是个忠实球迷，从不错过精彩球赛。"
+            "Kejuaraan besar internasional tahun ini sangat seru.",
+            "Tim bola ini sangat terkenal.",
+            "Semua anggota tim sedang berlatih dengan serius.",
+            "Ayah adalah seorang penggemar bola."
+        )
     ),
 
     Exercise(
         id = "u87_s4_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "球迷",
-        targetPinyin = "qiúmí",
-        targetTranslation = "penggemar bola",
-        correctAnswer = "penggemar bola",
-        audioToSpeak = "球迷",
-        pictureOptions = listOf(
-            PictureOption("u87_s4_p2_opt7_1", "penggemar bola", "", R.drawable.art_two_friends, true),
-            PictureOption("u87_s4_p2_opt7_2", "peduli", "", R.drawable.art_rel_care, false),
-            PictureOption("u87_s4_p2_opt7_3", "anak laki-laki", "", R.drawable.art_child_boy, false),
-            PictureOption("u87_s4_p2_opt7_4", "wajah", "", R.drawable.art_body_face, false)
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "很多 球迷 来 看 这场 比赛。",
+        targetPinyin = "Hěnduō qiúmí lái kàn zhèchǎng bǐsài.",
+        targetTranslation = "Banyak penggemar bola datang menonton pertandingan ini.",
+        correctAnswer = "Banyak penggemar bola datang menonton pertandingan ini.",
+        illustrationRes = 0,
+        audioToSpeak = "很多球迷来看这场比赛。",
+        options = listOf(
+            "Banyak penggemar bola datang menonton pertandingan ini.",
+            "Tim kami menang!",
+            "Dia mengalahkan lawan.",
+            "Dia memenangkan pertandingan kali ini."
         )
     ),
 
     Exercise(
         id = "u87_s4_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "penggemar bola",
-        sentenceWithBlank = "球迷 (________)",
-        targetHanzi = "球迷",
-        targetPinyin = "qiúmí",
-        correctAnswer = "qiumi",
-        keyboardKeys = listOf("q", "i", "u", "m", "a", "e", "o", "n", "g", "b", "c", "h"),
-        audioToSpeak = "球迷"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Kejuaraan besar internasional tahun ini sangat seru.",
+        targetHanzi = "今年 的 国际 大赛 很 精彩。",
+        targetPinyin = "Jīnnián de guójì dàsài hěn jīngcǎi.",
+        wordChips = listOf("今年:Jīnnián", "的:de", "国际:guójì", "大赛:dàsài", "很:hěn", "精彩。:jīngcǎi."),
+        correctAnswer = "今年,的,国际,大赛,很,精彩。",
+        illustrationRes = 0,
+        audioToSpeak = "今年的国际大赛很精彩。"
     ),
 
     Exercise(
         id = "u87_s4_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Pelatih baru membawa semangat juang yang tinggi bagi tim bola kami.",
-        targetHanzi = "新 教练 给 球队 带来 了 很 大 的 信心 。",
-        targetPinyin = "Xīn jiàoliàn gěi qiúduì dàilái le hěn dà de xìnxīn .",
-        wordChips = listOf("新:Xīn", "教练:jiàoliàn", "给:gěi", "球队:qiúduì", "带来:dàilái", "了:le", "很:hěn", "大:dà", "的:de", "信心:xìnxīn", "。:."),
-        correctAnswer = "新,教练,给,球队,带来,了,很,大,的,信心,。",
-        audioToSpeak = "新教练给球队带来了很大的信心。"
-    ),
-
-    Exercise(
-        id = "u87_s4_p2_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u87_s4_p2_m10_1", "球队", "qiúduì", "kesebelasan / tim"),
-            MatchPairItem("u87_s4_p2_m10_2", "球迷", "qiúmí", "suporter bola"),
-            MatchPairItem("u87_s4_p2_m10_3", "进球", "jìnqiú", "mencetak gol"),
-            MatchPairItem("u87_s4_p2_m10_4", "精彩", "jīngcǎi", "seru / memukau")
-        )
+        targetTranslation = "Banyak penggemar bola datang menonton pertandingan ini.",
+        targetHanzi = "很多 球迷 来 看 这场 比赛。",
+        targetPinyin = "Hěnduō qiúmí lái kàn zhèchǎng bǐsài.",
+        wordChips = listOf("很多:Hěnduō", "球迷:qiúmí", "来:lái", "看:kàn", "这场:zhèchǎng", "比赛。:bǐsài."),
+        correctAnswer = "很多,球迷,来,看,这场,比赛。",
+        audioToSpeak = "很多球迷来看这场比赛。"
     )
 )

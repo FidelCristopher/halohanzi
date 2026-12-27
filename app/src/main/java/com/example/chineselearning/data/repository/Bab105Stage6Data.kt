@@ -1,0 +1,275 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.Exercise
+import com.example.chineselearning.data.model.ExerciseType
+import com.example.chineselearning.data.model.MatchPairItem
+import com.example.chineselearning.data.model.PictureOption
+
+val bab105Stage6Part1Exercises = listOf(
+    Exercise(
+        id = "u105_s6_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "与",
+        targetPinyin = "yǔ",
+        targetTranslation = "Dengan / dan",
+        correctAnswer = "Dengan / dan",
+        audioToSpeak = "与",
+        pictureOptions = listOf(
+            PictureOption("u105_s6_p1_opt1_1", "Dengan / dan", "", R.drawable.art_med_healthy, true),
+            PictureOption("u105_s6_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u105_s6_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u105_s6_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
+
+    Exercise(
+        id = "u105_s6_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "细",
+        targetPinyin = "xì",
+        targetTranslation = "Halus / tipis / teliti",
+        correctAnswer = "Halus / tipis / teliti",
+        audioToSpeak = "细",
+        pictureOptions = listOf(
+            PictureOption("u105_s6_p1_opt2_1", "Halus / tipis / teliti", "", R.drawable.art_fam_home, true),
+            PictureOption("u105_s6_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u105_s6_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u105_s6_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
+
+    Exercise(
+        id = "u105_s6_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u105_s6_p1_m3_1", "与", "yǔ", "Dengan / dan"),
+            MatchPairItem("u105_s6_p1_m3_2", "细", "xì", "Halus / tipis / teliti"),
+            MatchPairItem("u105_s6_p1_m3_3", "偶尔", "ǒu'ěr", "Sesekali")
+        )
+    ),
+
+    Exercise(
+        id = "u105_s6_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Dengan / dan",
+        sentenceWithBlank = "与 (________)",
+        targetHanzi = "与",
+        targetPinyin = "yǔ",
+        correctAnswer = "yu",
+        keyboardKeys = listOf("y", "u", "a", "e", "i", "o", "n", "g", "h", "s", "t", "l"),
+        audioToSpeak = "与"
+    ),
+
+    Exercise(
+        id = "u105_s6_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Halus / tipis / teliti",
+        sentenceWithBlank = "细 (________)",
+        targetHanzi = "细",
+        targetPinyin = "xì",
+        correctAnswer = "xi",
+        keyboardKeys = listOf("x", "i", "a", "e", "o", "u", "n", "g", "h", "s", "t", "l"),
+        audioToSpeak = "细"
+    ),
+
+    Exercise(
+        id = "u105_s6_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我 偶尔 去 游泳。",
+        targetPinyin = "Wǒ ǒu'ěr qù yóuyǒng.",
+        targetTranslation = "Aku sesekali pergi berenang.",
+        correctAnswer = "Aku sesekali pergi berenang.",
+        audioToSpeak = "我偶尔去游泳。",
+        options = listOf(
+            "Aku sesekali pergi berenang.",
+            "Hujan turun, oleh karena itu kami tidak pergi.",
+            "Dia tidak hanya pintar, tetapi juga sangat giat.",
+            "Dia berolahraga setiap hari, maka tubuhnya sangat sehat."
+        )
+    ),
+
+    Exercise(
+        id = "u105_s6_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "这 根 线 太 细了。",
+        targetPinyin = "Zhè gēn xiàn tài xìle.",
+        targetTranslation = "Benang ini terlalu tipis.",
+        correctAnswer = "Benang ini terlalu tipis.",
+        illustrationRes = 0,
+        audioToSpeak = "这根线太细了。",
+        options = listOf(
+            "Benang ini terlalu tipis.",
+            "Aku sesekali pergi berenang.",
+            "Urusan ini tidak ada hubungannya denganku.",
+            "Biasanya minum teh, sesekali juga minum kopi."
+        )
+    ),
+
+    Exercise(
+        id = "u105_s6_p1_q8",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Aku sesekali pergi berenang.",
+        targetHanzi = "我 偶尔 去 游泳。",
+        targetPinyin = "Wǒ ǒu'ěr qù yóuyǒng.",
+        wordChips = listOf("我:Wǒ", "偶尔:ǒu'ěr", "去:qù", "游泳。:yóuyǒng."),
+        correctAnswer = "我,偶尔,去,游泳。",
+        illustrationRes = 0,
+        audioToSpeak = "我偶尔去游泳。"
+    ),
+
+    Exercise(
+        id = "u105_s6_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Susun kalimat berikut",
+        targetTranslation = "Benang ini terlalu tipis.",
+        targetHanzi = "这 根 线 太 细了。",
+        targetPinyin = "Zhè gēn xiàn tài xìle.",
+        wordChips = listOf("这:Zhè", "根:gēn", "线:xiàn", "太:tài", "细了。:xìle."),
+        correctAnswer = "这,根,线,太,细了。",
+        audioToSpeak = "这根线太细了。"
+    )
+)
+
+val bab105Stage6Part2Exercises = listOf(
+    Exercise(
+        id = "u105_s6_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "细",
+        targetPinyin = "xì",
+        targetTranslation = "Halus / tipis / teliti",
+        correctAnswer = "Halus / tipis / teliti",
+        audioToSpeak = "细",
+        pictureOptions = listOf(
+            PictureOption("u105_s6_p2_opt1_1", "Halus / tipis / teliti", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u105_s6_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u105_s6_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u105_s6_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+        )
+    ),
+
+    Exercise(
+        id = "u105_s6_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "偶尔",
+        targetPinyin = "ǒu'ěr",
+        targetTranslation = "Sesekali",
+        correctAnswer = "Sesekali",
+        audioToSpeak = "偶尔",
+        pictureOptions = listOf(
+            PictureOption("u105_s6_p2_opt2_1", "Sesekali", "", R.drawable.art_edu_study, true),
+            PictureOption("u105_s6_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u105_s6_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u105_s6_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
+    ),
+
+    Exercise(
+        id = "u105_s6_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u105_s6_p2_m3_1", "与", "yǔ", "Dengan / dan"),
+            MatchPairItem("u105_s6_p2_m3_2", "细", "xì", "Halus / tipis / teliti"),
+            MatchPairItem("u105_s6_p2_m3_3", "偶尔", "ǒu'ěr", "Sesekali")
+        )
+    ),
+
+    Exercise(
+        id = "u105_s6_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Halus / tipis / teliti",
+        sentenceWithBlank = "细 (________)",
+        targetHanzi = "细",
+        targetPinyin = "xì",
+        correctAnswer = "xi",
+        keyboardKeys = listOf("x", "i", "a", "e", "o", "u", "n", "g", "h", "s", "t", "l"),
+        audioToSpeak = "细"
+    ),
+
+    Exercise(
+        id = "u105_s6_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Sesekali",
+        sentenceWithBlank = "偶尔 (________)",
+        targetHanzi = "偶尔",
+        targetPinyin = "ǒu'ěr",
+        correctAnswer = "ouer",
+        keyboardKeys = listOf("o", "u", "e", "r", "a", "i", "n", "g", "h", "s", "t", "l"),
+        audioToSpeak = "偶尔"
+    ),
+
+    Exercise(
+        id = "u105_s6_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这 件事 与 我 没有 关系。",
+        targetPinyin = "Zhè jiànshì yǔ wǒ méiyǒu guānxi.",
+        targetTranslation = "Urusan ini tidak ada hubungannya denganku.",
+        correctAnswer = "Urusan ini tidak ada hubungannya denganku.",
+        audioToSpeak = "这件事与我没有关系。",
+        options = listOf(
+            "Urusan ini tidak ada hubungannya denganku.",
+            "Dia tidak hanya pintar, tetapi juga sangat giat.",
+            "Dia berolahraga setiap hari, maka tubuhnya sangat sehat.",
+            "Aku sudah menulis ringkasan kerja."
+        )
+    ),
+
+    Exercise(
+        id = "u105_s6_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "平时 喝茶， 偶尔 也 喝 咖啡。",
+        targetPinyin = "Píngshí hēchá, ǒu'ěr yě hē kāfēi.",
+        targetTranslation = "Biasanya minum teh, sesekali juga minum kopi.",
+        correctAnswer = "Biasanya minum teh, sesekali juga minum kopi.",
+        illustrationRes = 0,
+        audioToSpeak = "平时喝茶，偶尔也喝咖啡。",
+        options = listOf(
+            "Biasanya minum teh, sesekali juga minum kopi.",
+            "Benang ini terlalu tipis.",
+            "Urusan ini tidak ada hubungannya denganku.",
+            "Taman di malam hari sangat tenang."
+        )
+    ),
+
+    Exercise(
+        id = "u105_s6_p2_q8",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Urusan ini tidak ada hubungannya denganku.",
+        targetHanzi = "这 件事 与 我 没有 关系。",
+        targetPinyin = "Zhè jiànshì yǔ wǒ méiyǒu guānxi.",
+        wordChips = listOf("这:Zhè", "件事:jiànshì", "与:yǔ", "我:wǒ", "没有:méiyǒu", "关系。:guānxi."),
+        correctAnswer = "这,件事,与,我,没有,关系。",
+        illustrationRes = 0,
+        audioToSpeak = "这件事与我没有关系。"
+    ),
+
+    Exercise(
+        id = "u105_s6_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Susun kalimat berikut",
+        targetTranslation = "Biasanya minum teh, sesekali juga minum kopi.",
+        targetHanzi = "平时 喝茶， 偶尔 也 喝 咖啡。",
+        targetPinyin = "Píngshí hēchá, ǒu'ěr yě hē kāfēi.",
+        wordChips = listOf("平时:Píngshí", "喝茶，:hēchá,", "偶尔:ǒu'ěr", "也:yě", "喝:hē", "咖啡。:kāfēi."),
+        correctAnswer = "平时,喝茶，,偶尔,也,喝,咖啡。",
+        audioToSpeak = "平时喝茶，偶尔也喝咖啡。"
+    )
+)

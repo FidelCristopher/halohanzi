@@ -11,29 +11,34 @@ val bab103Stage2Part1Exercises = listOf(
         id = "u103_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "不光",
-        targetPinyin = "bùguāng",
-        targetTranslation = "tidak hanya",
-        correctAnswer = "tidak hanya",
-        audioToSpeak = "不光",
+        targetHanzi = "不过",
+        targetPinyin = "búguò",
+        targetTranslation = "Namun / hanya saja",
+        correctAnswer = "Namun / hanya saja",
+        audioToSpeak = "不过",
         pictureOptions = listOf(
-            PictureOption("u103_s2_p1_opt1_1", "tidak hanya", "", R.drawable.art_pos_up, true),
-            PictureOption("u103_s2_p1_opt1_2", "hujan", "", R.drawable.art_weather_rain, false),
-            PictureOption("u103_s2_p1_opt1_3", "tidur", "", R.drawable.art_action_sleep, false),
-            PictureOption("u103_s2_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u103_s2_p1_opt1_1", "Namun / hanya saja", "", R.drawable.art_etq_gift, true),
+            PictureOption("u103_s2_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u103_s2_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u103_s2_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
 
     Exercise(
         id = "u103_s2_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Belajar bahasa tidak hanya membutuhkan hafalan kosakata, tetapi juga latihan komunikasi langsung.",
-        targetHanzi = "学 语言 不光 要 记 单词 ， 而且 要 多 练习 表达 。",
-        targetPinyin = "Xué yǔyán bùguāng yào jì dāncí , érqiě yào duō liànxí biǎodá .",
-        wordChips = listOf("学:Xué", "语言:yǔyán", "不光:bùguāng", "要:yào", "记:jì", "单词:dāncí", "，:,", "而且:érqiě", "要:yào", "多:duō", "练习:liànxí", "表达:biǎodá", "。:."),
-        correctAnswer = "学,语言,不光,要,记,单词,，,而且,要,多,练习,表达,。",
-        audioToSpeak = "学语言不光要记单词，而且要多练习表达。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "却",
+        targetPinyin = "què",
+        targetTranslation = "Namun / padahal",
+        correctAnswer = "Namun / padahal",
+        audioToSpeak = "却",
+        pictureOptions = listOf(
+            PictureOption("u103_s2_p1_opt2_1", "Namun / padahal", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u103_s2_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u103_s2_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u103_s2_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
     ),
 
     Exercise(
@@ -42,10 +47,9 @@ val bab103Stage2Part1Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u103_s2_p1_m3_1", "不光", "bùguāng", "tidak hanya"),
-            MatchPairItem("u103_s2_p1_m3_2", "此外", "cǐwài", "selain itu"),
-            MatchPairItem("u103_s2_p1_m3_3", "表达", "biǎodá", "mengungkapkan"),
-            MatchPairItem("u103_s2_p1_m3_4", "补充", "bǔchōng", "menambahkan")
+            MatchPairItem("u103_s2_p1_m3_1", "不过", "búguò", "Namun / hanya saja"),
+            MatchPairItem("u103_s2_p1_m3_2", "却", "què", "Namun / padahal"),
+            MatchPairItem("u103_s2_p1_m3_3", "然而", "rán'ér", "Namun / akan tetapi")
         )
     ),
 
@@ -53,97 +57,86 @@ val bab103Stage2Part1Exercises = listOf(
         id = "u103_s2_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "tidak hanya",
-        sentenceWithBlank = "不光 (________)",
-        targetHanzi = "不光",
-        targetPinyin = "bùguāng",
-        correctAnswer = "buguang",
-        keyboardKeys = listOf("b", "u", "g", "a", "n", "e", "i", "o", "d", "h", "s", "t"),
-        audioToSpeak = "不光"
+        targetTranslation = "Namun / hanya saja",
+        sentenceWithBlank = "不过 (________)",
+        targetHanzi = "不过",
+        targetPinyin = "búguò",
+        correctAnswer = "buguo",
+        keyboardKeys = listOf("b", "u", "g", "o", "a", "e", "i", "n", "h", "s", "t", "l"),
+        audioToSpeak = "不过"
     ),
 
     Exercise(
         id = "u103_s2_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Selain itu, laporan ini juga melampirkan grafik perbandingan tren lima tahun terakhir.",
-        targetHanzi = "此外 ， 报告 还 附带 了 近 五年 的 趋势 图表 。",
-        targetPinyin = "Cǐwài , bàogào hái fùdài le jìn wǔnián de qūshì túbiǎo .",
-        wordChips = listOf("此外:Cǐwài", "，:,", "报告:bàogào", "还:hái", "附带:fùdài", "了:le", "近:jìn", "五年:wǔnián", "的:de", "趋势:qūshì", "图表:túbiǎo", "。:."),
-        correctAnswer = "此外,，,报告,还,附带,了,近,五年,的,趋势,图表,。",
-        illustrationRes = 0,
-        audioToSpeak = "此外，报告还附带了近五年的趋势图表。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Namun / padahal",
+        sentenceWithBlank = "却 (________)",
+        targetHanzi = "却",
+        targetPinyin = "què",
+        correctAnswer = "que",
+        keyboardKeys = listOf("q", "u", "e", "a", "i", "o", "n", "g", "h", "s", "t", "l"),
+        audioToSpeak = "却"
     ),
 
     Exercise(
         id = "u103_s2_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "他 不光 自己 成绩 优异 ， 还 经常 辅导 同学 。",
-        targetPinyin = "Tā bùguāng zìjǐ chéngjì yōuyì , hái jīngcháng fǔdǎo tóngxué .",
-        targetTranslation = "Dia tidak hanya berprestasi gemilang sendiri, tetapi juga sering membimbing teman sekelas.",
-        correctAnswer = "Tā bùguāng zìjǐ chéngjì yōuyì , hái jīngcháng fǔdǎo tóngxué .\n他 不光 自己 成绩 优异 ， 还 经常 辅导 同学 。",
+        targetHanzi = "东西 好， 不过 有点 贵。",
+        targetPinyin = "Dōngxi hǎo, búguò yǒudiǎn guì.",
+        targetTranslation = "Barangnya bagus, namun agak mahal.",
+        correctAnswer = "Barangnya bagus, namun agak mahal.",
+        audioToSpeak = "东西好，不过有点贵。",
         options = listOf(
-            "Tā bùguāng zìjǐ chéngjì yōuyì , hái jīngcháng fǔdǎo tóngxué .\n他 不光 自己 成绩 优异 ， 还 经常 辅导 同学 。",
-            "Míngtiān zǎoshang wǒmen yào qù jīchǎng jiē péngyou .\n明天 早上 我们 要 去 机场 接 朋友 。",
-            "Zhè jiā fànguǎn de miàntiáo wèidào fēicháng bùcuò .\n这 家 饭馆 的 面条 味道 非常 不错 。"
-        ),
-        audioToSpeak = "他不光自己成绩优异，还经常辅导同学。"
+            "Barangnya bagus, namun agak mahal.",
+            "Aku ingin pergi, akan tetapi tidak punya waktu.",
+            "Dia sudah belajar lama, padahal masih belum bisa.",
+            "Aku membeli satu helai yang lain."
+        )
     ),
 
     Exercise(
         id = "u103_s2_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "此外",
-        targetPinyin = "cǐwài",
-        targetTranslation = "selain itu / tambahan",
-        correctAnswer = "selain itu / tambahan",
-        audioToSpeak = "此外",
-        pictureOptions = listOf(
-            PictureOption("u103_s2_p1_opt7_1", "selain itu / tambahan", "", R.drawable.art_edu_notebook, true),
-            PictureOption("u103_s2_p1_opt7_2", "telinga", "", R.drawable.art_body_ear, false),
-            PictureOption("u103_s2_p1_opt7_3", "bandara", "", R.drawable.art_tour_airport, false),
-            PictureOption("u103_s2_p1_opt7_4", "salju", "", R.drawable.art_weather_snow, false)
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "他很 忙， 却 很 开心。",
+        targetPinyin = "Tāhěn máng, què hěn kāixīn.",
+        targetTranslation = "Dia sangat sibuk, namun sangat gembira.",
+        correctAnswer = "Dia sangat sibuk, namun sangat gembira.",
+        illustrationRes = 0,
+        audioToSpeak = "他很忙，却很开心。",
+        options = listOf(
+            "Dia sangat sibuk, namun sangat gembira.",
+            "Dia pintar dan juga sangat giat.",
+            "Aku suka menyanyi, selain itu juga melukis.",
+            "Selain itu, aku juga sedang belajar bahasa Inggris."
         )
     ),
 
     Exercise(
         id = "u103_s2_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "selain itu / tambahan",
-        sentenceWithBlank = "此外 (________)",
-        targetHanzi = "此外",
-        targetPinyin = "cǐwài",
-        correctAnswer = "ciwai",
-        keyboardKeys = listOf("c", "i", "w", "a", "e", "o", "u", "n", "g", "b", "d", "s"),
-        audioToSpeak = "此外"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Barangnya bagus, namun agak mahal.",
+        targetHanzi = "东西 好， 不过 有点 贵。",
+        targetPinyin = "Dōngxi hǎo, búguò yǒudiǎn guì.",
+        wordChips = listOf("东西:Dōngxi", "好，:hǎo,", "不过:búguò", "有点:yǒudiǎn", "贵。:guì."),
+        correctAnswer = "东西,好，,不过,有点,贵。",
+        illustrationRes = 0,
+        audioToSpeak = "东西好，不过有点贵。"
     ),
 
     Exercise(
         id = "u103_s2_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Selain itu, kita perlu menyiapkan rencana cadangan untuk mengantisipasi perubahan cuaca.",
-        targetHanzi = "此外 ， 我们 还 应该 准备 备用 方案 应对 变化 。",
-        targetPinyin = "Cǐwài , wǒmen hái yīnggāi zhǔnbèi bèiyòng fāngàn yìngduì biànhuà .",
-        wordChips = listOf("此外:Cǐwài", "，:,", "我们:wǒmen", "还:hái", "应该:yīnggāi", "准备:zhǔnbèi", "备用:bèiyòng", "方案:fāngàn", "应对:yìngduì", "变化:biànhuà", "。:."),
-        correctAnswer = "此外,，,我们,还,应该,准备,备用,方案,应对,变化,。",
-        audioToSpeak = "此外，我们还应该准备备用方案应对变化。"
-    ),
-
-    Exercise(
-        id = "u103_s2_p1_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u103_s2_p1_m10_1", "不光", "bùguāng", "bukan sekadar"),
-            MatchPairItem("u103_s2_p1_m10_2", "此外", "cǐwài", "di samping itu"),
-            MatchPairItem("u103_s2_p1_m10_3", "图表", "túbiǎo", "grafik / bagan"),
-            MatchPairItem("u103_s2_p1_m10_4", "备用", "bèiyòng", "cadangan")
-        )
+        targetTranslation = "Dia sangat sibuk, namun sangat gembira.",
+        targetHanzi = "他很 忙， 却 很 开心。",
+        targetPinyin = "Tāhěn máng, què hěn kāixīn.",
+        wordChips = listOf("他很:Tāhěn", "忙，:máng,", "却:què", "很:hěn", "开心。:kāixīn."),
+        correctAnswer = "他很,忙，,却,很,开心。",
+        audioToSpeak = "他很忙，却很开心。"
     )
 )
 
@@ -152,29 +145,34 @@ val bab103Stage2Part2Exercises = listOf(
         id = "u103_s2_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "对于",
-        targetPinyin = "duìyú",
-        targetTranslation = "mengenai / terhadap",
-        correctAnswer = "mengenai / terhadap",
-        audioToSpeak = "对于",
+        targetHanzi = "却",
+        targetPinyin = "què",
+        targetTranslation = "Namun / padahal",
+        correctAnswer = "Namun / padahal",
+        audioToSpeak = "却",
         pictureOptions = listOf(
-            PictureOption("u103_s2_p2_opt1_1", "mengenai / terhadap", "", R.drawable.art_log_question, true),
-            PictureOption("u103_s2_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u103_s2_p2_opt1_3", "hotel", "", R.drawable.art_tour_hotel, false),
-            PictureOption("u103_s2_p2_opt1_4", "rok", "", R.drawable.art_cloth_skirt, false)
+            PictureOption("u103_s2_p2_opt1_1", "Namun / padahal", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u103_s2_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u103_s2_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u103_s2_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
 
     Exercise(
         id = "u103_s2_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Mengenai usulan reformasi tersebut, semua peserta rapat sepakat memberikan dukungan penuh.",
-        targetHanzi = "对于 这 项 改革 提议 ， 大家 一致 表示 赞同 。",
-        targetPinyin = "Duìyú zhè xiàng gǎigé tíyì , dàjiā yízhì biǎoshì zàntóng .",
-        wordChips = listOf("对于:Duìyú", "这:zhè", "项:xiàng", "改革:gǎigé", "提议:tíyì", "，:,", "大家:dàjiā", "一致:yízhì", "表示:biǎoshì", "赞同:zàntóng", "。:."),
-        correctAnswer = "对于,这,项,改革,提议,，,大家,一致,表示,赞同,。",
-        audioToSpeak = "对于这项改革提议，大家一致表示赞同。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "然而",
+        targetPinyin = "rán'ér",
+        targetTranslation = "Namun / akan tetapi",
+        correctAnswer = "Namun / akan tetapi",
+        audioToSpeak = "然而",
+        pictureOptions = listOf(
+            PictureOption("u103_s2_p2_opt2_1", "Namun / akan tetapi", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u103_s2_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u103_s2_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u103_s2_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
     ),
 
     Exercise(
@@ -183,10 +181,9 @@ val bab103Stage2Part2Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u103_s2_p2_m3_1", "对于", "duìyú", "mengenai / terhadap"),
-            MatchPairItem("u103_s2_p2_m3_2", "而", "ér", "sedangkan / namun"),
-            MatchPairItem("u103_s2_p2_m3_3", "提议", "tíyì", "usulan"),
-            MatchPairItem("u103_s2_p2_m3_4", "一致", "yízhì", "sepakat / seragam")
+            MatchPairItem("u103_s2_p2_m3_1", "不过", "búguò", "Namun / hanya saja"),
+            MatchPairItem("u103_s2_p2_m3_2", "却", "què", "Namun / padahal"),
+            MatchPairItem("u103_s2_p2_m3_3", "然而", "rán'ér", "Namun / akan tetapi")
         )
     ),
 
@@ -194,96 +191,85 @@ val bab103Stage2Part2Exercises = listOf(
         id = "u103_s2_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "mengenai / terhadap",
-        sentenceWithBlank = "对于 (________)",
-        targetHanzi = "对于",
-        targetPinyin = "duìyú",
-        correctAnswer = "duiyu",
-        keyboardKeys = listOf("d", "u", "i", "y", "a", "e", "o", "n", "g", "b", "h", "s"),
-        audioToSpeak = "对于"
+        targetTranslation = "Namun / padahal",
+        sentenceWithBlank = "却 (________)",
+        targetHanzi = "却",
+        targetPinyin = "què",
+        correctAnswer = "que",
+        keyboardKeys = listOf("q", "u", "e", "a", "i", "o", "n", "g", "h", "s", "t", "l"),
+        audioToSpeak = "却"
     ),
 
     Exercise(
         id = "u103_s2_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Kakak menyukai penelitian sains, sedangkan adik lebih gemar berkarya di bidang sastra.",
-        targetHanzi = "哥哥 偏爱 科学 研究 ， 而 妹妹 更 喜欢 文学 创作 。",
-        targetPinyin = "Gēge piānài kēxué yánjiū , ér mèimei gèng xǐhuan wénxué chuàngzuò .",
-        wordChips = listOf("哥哥:Gēge", "偏爱:piānài", "科学:kēxué", "研究:yánjiū", "，:,", "而:ér", "妹妹:mèimei", "更:gèng", "喜欢:xǐhuan", "文学:wénxué", "创作:chuàngzuò", "。:."),
-        correctAnswer = "哥哥,偏爱,科学,研究,，,而,妹妹,更,喜欢,文学,创作,。",
-        illustrationRes = 0,
-        audioToSpeak = "哥哥偏爱科学研究，而妹妹更喜欢文学创作。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Namun / akan tetapi",
+        sentenceWithBlank = "然而 (________)",
+        targetHanzi = "然而",
+        targetPinyin = "rán'ér",
+        correctAnswer = "raner",
+        keyboardKeys = listOf("r", "a", "n", "e", "i", "o", "u", "g", "h", "s", "t", "l"),
+        audioToSpeak = "然而"
     ),
 
     Exercise(
         id = "u103_s2_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "对于 初学者 来说 ， 打好 语音 基础 尤为 重要 。",
-        targetPinyin = "Duìyú chūxuézhě láishuō , dǎhǎo yǔyīn jīchǔ yóuwéi zhòngyào .",
-        targetTranslation = "Bagi para pemula, membangun fondasi pelafalan yang kuat amatlah penting.",
-        correctAnswer = "Duìyú chūxuézhě láishuō , dǎhǎo yǔyīn jīchǔ yóuwéi zhòngyào .\n对于 初学者 来说 ， 打好 语音 基础 尤为 重要 。",
+        targetHanzi = "我 想 去， 然而 没有 时间。",
+        targetPinyin = "Wǒ xiǎng qù, rán'ér méiyǒu shíjiān.",
+        targetTranslation = "Aku ingin pergi, akan tetapi tidak punya waktu.",
+        correctAnswer = "Aku ingin pergi, akan tetapi tidak punya waktu.",
+        audioToSpeak = "我想去，然而没有时间。",
         options = listOf(
-            "Duìyú chūxuézhě láishuō , dǎhǎo yǔyīn jīchǔ yóuwéi zhòngyào .\n对于 初学者 来说 ， 打好 语音 基础 尤为 重要 。",
-            "Wǒmen xīngqītiān qù yóuyǒngguǎn liànxí yóuyǒng .\n我们 星期天 去 游泳馆 练习 游泳 。",
-            "Tā zài túshūguǎn jiè le liǎng běn shùxué shū .\n他 在 图书馆 借 了 两 本 数学 书 。"
-        ),
-        audioToSpeak = "对于初学者来说，打好语音基础尤为重要。"
+            "Aku ingin pergi, akan tetapi tidak punya waktu.",
+            "Dia sudah belajar lama, padahal masih belum bisa.",
+            "Aku membeli satu helai yang lain.",
+            "Dia pintar dan juga sangat giat."
+        )
     ),
 
     Exercise(
         id = "u103_s2_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "而",
-        targetPinyin = "ér",
-        targetTranslation = "sedangkan / namun",
-        correctAnswer = "sedangkan / namun",
-        audioToSpeak = "而",
-        pictureOptions = listOf(
-            PictureOption("u103_s2_p2_opt7_1", "sedangkan / namun", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u103_s2_p2_opt7_2", "di atas", "", R.drawable.art_pos_up, false),
-            PictureOption("u103_s2_p2_opt7_3", "di bawah", "", R.drawable.art_pos_down, false),
-            PictureOption("u103_s2_p2_opt7_4", "di luar", "", R.drawable.art_pos_out, false)
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "她 学 很久， 却 还 不会。",
+        targetPinyin = "Tā xué hěnjiǔ, què hái búhuì.",
+        targetTranslation = "Dia sudah belajar lama, padahal masih belum bisa.",
+        correctAnswer = "Dia sudah belajar lama, padahal masih belum bisa.",
+        illustrationRes = 0,
+        audioToSpeak = "她学很久，却还不会。",
+        options = listOf(
+            "Dia sudah belajar lama, padahal masih belum bisa.",
+            "Aku suka menyanyi, selain itu juga melukis.",
+            "Selain itu, aku juga sedang belajar bahasa Inggris.",
+            "Cepat jalan, jika tidak akan terlambat."
         )
     ),
 
     Exercise(
         id = "u103_s2_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "sedangkan / namun",
-        sentenceWithBlank = "而 (________)",
-        targetHanzi = "而",
-        targetPinyin = "ér",
-        correctAnswer = "er",
-        keyboardKeys = listOf("e", "r", "a", "i", "o", "u", "n", "g", "b", "d", "h", "s"),
-        audioToSpeak = "而"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Aku ingin pergi, akan tetapi tidak punya waktu.",
+        targetHanzi = "我 想 去， 然而 没有 时间。",
+        targetPinyin = "Wǒ xiǎng qù, rán'ér méiyǒu shíjiān.",
+        wordChips = listOf("我:Wǒ", "想:xiǎng", "去，:qù,", "然而:rán'ér", "没有:méiyǒu", "时间。:shíjiān."),
+        correctAnswer = "我,想,去，,然而,没有,时间。",
+        illustrationRes = 0,
+        audioToSpeak = "我想去，然而没有时间。"
     ),
 
     Exercise(
         id = "u103_s2_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Hasil penelitian tidak berasal dari keberuntungan, melainkan dari ketekunan jangka panjang.",
-        targetHanzi = "成功 并 非 源于 运气 ， 而 是 源于 长期 坚持 。",
-        targetPinyin = "Chénggōng bìng fēi yuányú yùnqì , ér shì yuányú chángqī jiānchí .",
-        wordChips = listOf("成功:Chénggōng", "并:bìng", "非:fēi", "源于:yuányú", "运气:yùnqì", "，:,", "而:ér", "是:shì", "源于:yuányú", "长期:chángqī", "坚持:jiānchí", "。:."),
-        correctAnswer = "成功,并,非,源于,运气,，,而,是,源于,长期,坚持,。",
-        audioToSpeak = "成功并非源于运气，而是源于长期坚持。"
-    ),
-
-    Exercise(
-        id = "u103_s2_p2_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u103_s2_p2_m10_1", "对于", "duìyú", "terkait dengan"),
-            MatchPairItem("u103_s2_p2_m10_2", "而是", "érshì", "melainkan"),
-            MatchPairItem("u103_s2_p2_m10_3", "基础", "jīchǔ", "dasar / fondasi"),
-            MatchPairItem("u103_s2_p2_m10_4", "赞同", "zàntóng", "menyetujui")
-        )
+        targetTranslation = "Dia sudah belajar lama, padahal masih belum bisa.",
+        targetHanzi = "她 学 很久， 却 还 不会。",
+        targetPinyin = "Tā xué hěnjiǔ, què hái búhuì.",
+        wordChips = listOf("她:Tā", "学:xué", "很久，:hěnjiǔ,", "却:què", "还:hái", "不会。:búhuì."),
+        correctAnswer = "她,学,很久，,却,还,不会。",
+        audioToSpeak = "她学很久，却还不会。"
     )
 )
