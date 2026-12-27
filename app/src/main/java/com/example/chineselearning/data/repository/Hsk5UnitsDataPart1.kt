@@ -3676,6 +3676,198 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                     exercisesPart2 = bab143Stage5Part2Exercises
                 )
             )
+        ),
+        UnitCourse(
+            id = "unit_144",
+            unitNumber = 144,
+            title = "Materi, Unsur Fisik, Tekstur & Bentuk Benda",
+            subtitle = "Tekstur fisik, ketebalan, zat materi, wujud, bentuk geometris, dan berat benda",
+            bannerTitle = "Materi & Bentuk Fisik",
+            emoji = "",
+            level = "Level 144 (HSK 5)",
+            story = LearningRepository.stories.first(),
+            nodes = listOf(
+                PathNode("u144_n1", "Lokal, Setempat, Lantai & Wilayah", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u144_l1"),
+                PathNode("u144_n2", "Bawah Tanah, Tebal, Butir & Platform", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u144_l2"),
+                PathNode("u144_n3", "Balon, Bobot, Segala Hal & Ciri", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u144_l3"),
+                PathNode("u144_n4", "Gumpalan, Wujud, Materi & Format", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u144_l4"),
+                PathNode("u144_n5", "Bentuk, Keras, Bulat & Berat", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u144_l5"),
+                PathNode("u144_n6", "Kuis Cerita Bab 144", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u144_l1"),
+                PathNode("u144_n7", "Review & Checkpoint Bab 144", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u144_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u144_l1",
+                    title = "Lokal, Setempat, Permukaan Tanah & Wilayah",
+                    subtitle = "Kosakata 本地, 当地, 地面, dan 地区",
+                    grammarNote = "Asal & permukaan: 本地 (běndì - lokal), 当地 (dāngdì - daerah setempat), 地面 (dìmiàn - permukaan tanah), 地区 (dìqū - wilayah).",
+                    newWords = listOf(
+                        Word("w144_1", "本地", "běndì", "Lokal / setempat", "Kata Benda", "农贸市场里卖的都是本地农户清晨刚摘的蔬菜。", "Nóngmào shìchǎng lǐ mài de dōushì běndì nónghù qīngchén gāng zhāi de shūcài.", "Yang dijual di pasar tradisional semuanya sayuran segar yang baru dipetik petani lokal pagi ini.", hskLevel = 5),
+                        Word("w144_2", "当地", "dāngdì", "Daerah setempat", "Kata Benda", "每到一个新地方旅游我都喜欢尝尝当地的特色小吃。", "Měi dào yí gè xīn dìfang lǚyóu wǒ dōu xǐhuan chángchang dāngdì de tèsè xiǎochī.", "Setiap kali berwisata ke tempat baru, saya selalu suka mencicipi jajanan khas daerah setempat.", hskLevel = 5),
+                        Word("w144_3", "地面", "dìmiàn", "Permukaan tanah / lantai", "Kata Benda", "清晨的阳光洒在干净的石板地面上格外温暖。", "Qīngchén de yángguāng sǎ zài gānjìng de shíbǎn dìmiàn shàng géwài wēnnuǎn.", "Sinar matahari pagi menyinari permukaan lantai batu yang bersih, terasa luar biasa hangat.", hskLevel = 5),
+                        Word("w144_4", "地区", "dìqū", "Wilayah / kawasan", "Kata Benda", "不同气候地区的土壤成分和植被类型各不相同。", "Bùtóng qìhòu dìqū de tǔrǎng chéngfèn hé zhíbèi lèixíng gèbùxiāngtóng.", "Komposisi tanah dan jenis vegetasi di berbagai wilayah iklim berbeda satu sama lain.", hskLevel = 5)
+                    ),
+                    exercises = bab144Stage1Part1Exercises,
+                    exercisesPart1 = bab144Stage1Part1Exercises,
+                    exercisesPart2 = bab144Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u144_l2",
+                    title = "Bawah Tanah, Ketebalan, Butir & Platform",
+                    subtitle = "Kosakata 地下, 厚度, 颗, dan 平台",
+                    grammarNote = "Dimensi fisik: 地下 (dìxià - bawah tanah), 厚度 (hòudù - ketebalan), 颗 (kē - butir), 平台 (píngtái - platform/anjungan).",
+                    newWords = listOf(
+                        Word("w144_5", "地下", "dìxià", "Bawah tanah", "Kata Benda", "这座现代城市修建了四通八达的地下铁路网络。", "Zhè zuò xiàndài chéngshì xiūjiàn le sìtōngbādá de dìxià tiělù wǎngluò.", "Kota modern ini membangun jaringan kereta bawah tanah yang terhubung ke segala penjuru.", hskLevel = 5),
+                        Word("w144_6", "厚度", "hòudù", "Ketebalan", "Kata Benda", "科考队员正在测量湖面冰层的厚度以确保冰上安全。", "Kēkǎo duìyuán zhèngzài cèliáng húmiàn bīngcéng de hòudù yǐ quèbǎo bīngshàng ānquán.", "Tim peneliti sedang mengukur ketebalan lapisan es permukaan danau untuk memastikan keselamatan.", hskLevel = 5),
+                        Word("w144_7", "颗", "kē", "Butir / buah (benda kecil bulat)", "Kata Satuan", "晴朗的夜空中闪烁着一颗颗明亮的星星。", "Qínglǎng de yèkōng zhōng shǎnshuò zhe yì kē kē míngliàng de xīngxing.", "Di langit malam yang cerah berkelap-kelip butiran bintang yang terang benderang.", hskLevel = 5),
+                        Word("w144_8", "平台", "píngtái", "Platform / anjungan", "Kata Benda", "这个在线学习平台为大家提供了丰富的科普课程。", "Zhè gè zàixiàn xuéxí píngtái wèi dàjiā tígōng le fēngfù de kēpǔ kèchéng.", "Platform belajar daring ini menyediakan beragam kursus sains populer bagi semua orang.", hskLevel = 5)
+                    ),
+                    exercises = bab144Stage2Part1Exercises,
+                    exercisesPart1 = bab144Stage2Part1Exercises,
+                    exercisesPart2 = bab144Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u144_l3",
+                    title = "Balon, Ringan-Berat, Segala Sesuatu & Ciri Khas",
+                    subtitle = "Kosakata 气球, 轻重, 事物, dan 特征",
+                    grammarNote = "Karakteristik benda: 气球 (qìqiú - balon), 轻重 (qīngzhòng - ringan-berat), 事物 (shìwù - segala sesuatu), 特征 (tèzhēng - ciri khas).",
+                    newWords = listOf(
+                        Word("w144_9", "气球", "qìqiú", "Balon", "Kata Benda", "节日的广场上飘着许多五彩缤纷的气球十分热闹。", "Jiérì de guǎngchǎng shàng piāozhe xǔduō wǔcǎibīnfēn de qìqiú shífēn rènao.", "Di alun-alun saat hari raya melayang banyak balon warna-warni, suasananya sangat meriah.", hskLevel = 5),
+                        Word("w144_10", "轻重", "qīngzhòng", "Ringan-berat / bobot", "Kata Benda", "安排工作要分清轻重缓急先把最重要的事做好。", "Ānpái gōngzuò yào fēnqīng qīngzhòng huǎnjí xiān bǎ zuì zhòngyào de shì zuòhǎo.", "Mengatur pekerjaan harus membedakan bobot prioritas, selesaikan hal paling penting lebih dulu.", hskLevel = 5),
+                        Word("w144_11", "事物", "shìwù", "Segala sesuatu / benda & hal", "Kata Benda", "保持好奇心能让我们不断发现新鲜事物的乐趣。", "Bǎochí hàoqíxīn néng ràng wǒmen búduàn fāxiàn xīnxiān shìwù de lèqù.", "Menjaga rasa ingin tahu membuat kita terus menemukan keseruan dari hal-hal baru.", hskLevel = 5),
+                        Word("w144_12", "特征", "tèzhēng", "Ciri khas / karakteristik", "Kata Benda", "每种岩石都有自己独特的纹理颜色和物理特征。", "Měizhǒng yánshí dōu yǒu zìjǐ dútè de wénlǐ yánsè hé wùlǐ tèzhēng.", "Setiap jenis batuan memiliki tekstur, warna, dan ciri fisik yang unik tersendiri.", hskLevel = 5)
+                    ),
+                    exercises = bab144Stage3Part1Exercises,
+                    exercisesPart1 = bab144Stage3Part1Exercises,
+                    exercisesPart2 = bab144Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u144_l4",
+                    title = "Gumpalan, Bentuk Luar, Materi & Format",
+                    subtitle = "Kosakata 团, 外形, 物质, dan 形式",
+                    grammarNote = "Wujud & komposisi: 团 (tuán - gumpalan/rombongan), 外形 (wàixíng - bentuk luar), 物质 (wùzhì - materi/zat), 形式 (xíngshì - format).",
+                    newWords = listOf(
+                        Word("w144_13", "团", "tuán", "Gumpalan / rombongan", "Kata Satuan", "一团团洁白柔软的云朵缓缓飘过蔚蓝的天空。", "Yì tuán tuán jiébái róuruǎn de yúnduǒ huǎnhuǎn piāoguò wèilán de tiānkōng.", "Gumpalan demi gumpalan awan putih lembut melayang perlahan melintasi langit biru.", hskLevel = 5),
+                        Word("w144_14", "外形", "wàixíng", "Bentuk luar / wujud", "Kata Benda", "这款环保水杯不仅外形简约时尚而且保温效果极佳。", "Zhè kuǎn huánbǎo shuǐbēi bùjǐn wàixíng jiǎnyuē shíshàng érqiě bǎowēn xiàoguǒ jíjiā.", "Botol minum ramah lingkungan ini tidak hanya bentuk luarnya simpel modern, daya tahannya juga luar biasa.", hskLevel = 5),
+                        Word("w144_15", "物质", "wùzhì", "Materi / zat", "Kata Benda", "新鲜蔬菜和水果中含有丰富的维生素等营养物质。", "Xīnxiān shūcài hé shuǐguǒ zhōng hányǒu fēngfù de wéishēngsù děng yíngyǎng wùzhì.", "Sayuran dan buah segar mengandung banyak zat gizi seperti vitamin.", hskLevel = 5),
+                        Word("w144_16", "形式", "xíngshì", "Bentuk / format", "Kata Benda", "今年环保宣传活动形式多样有讲座展览和互动游戏。", "Jīnnián huánbǎo xuānchuán huódòng xíngshì duōyàng yǒu jiǎngzuò zhǎnlǎn hé hùdòng yóuxì.", "Format kegiatan kampanye lingkungan tahun ini sangat beragam: ada seminar, pameran, dan permainan interaktif.", hskLevel = 5)
+                    ),
+                    exercises = bab144Stage4Part1Exercises,
+                    exercisesPart1 = bab144Stage4Part1Exercises,
+                    exercisesPart2 = bab144Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u144_l5",
+                    title = "Bentuk Geometris, Keras, Bulat & Berat",
+                    subtitle = "Kosakata 形状, 硬, 圆, dan 重量",
+                    grammarNote = "Sifat fisik: 形状 (xíngzhuàng - bentuk), 硬 (yìng - keras), 圆 (yuán - bulat), 重量 (zhòngliàng - berat/bobot).",
+                    newWords = listOf(
+                        Word("w144_17", "形状", "xíngzhuàng", "Bentuk (geometris)", "Kata Benda", "天上的白云随风变幻着各种各样有趣的形状。", "Tiānshàng de báiyún suí fēng biànhuàn zhe gèzhǒng gèyàng yǒuqù de xíngzhuàng.", "Awan putih di langit berubah-ubah mengikuti angin membentuk aneka rupa yang menarik.", hskLevel = 5),
+                        Word("w144_18", "硬", "yìng", "Keras / padat", "Kata Sifat", "这种天然花岗岩质地非常硬常被用来修建桥梁。", "Zhè zhǒng tiānrán huāgāngyán zhìdì fēicháng yìng cháng bèi yònglái xiūjiàn qiáoliáng.", "Batu granit alami ini teksturnya sangat keras dan sering digunakan untuk membangun jembatan.", hskLevel = 5),
+                        Word("w144_19", "圆", "yuán", "Bulat / bundar", "Kata Sifat", "十五的月亮又大又圆柔和的月光照亮了整个院子。", "Shíwǔ de yuèliang yòu dà yòu yuán róuhé de yuèguāng zhàoliàng le zhěnggè yuànzi.", "Bulan purnama sangat besar dan bulat, cahaya bulannya yang lembut menerangi seluruh halaman.", hskLevel = 5),
+                        Word("w144_20", "重量", "zhòngliàng", "Berat / bobot", "Kata Benda", "托运行李时工作人员会先称量每个箱子的重量。", "Tuōyùn xíngli shí gōngzuòrényuán huì xiān chēngliáng měigè xiāngzi de zhòngliàng.", "Saat menitipkan bagasi, petugas akan menimbang berat setiap koper terlebih dahulu.", hskLevel = 5)
+                    ),
+                    exercises = bab144Stage5Part1Exercises,
+                    exercisesPart1 = bab144Stage5Part1Exercises,
+                    exercisesPart2 = bab144Stage5Part2Exercises
+                )
+            )
+        ),
+        UnitCourse(
+            id = "unit_145",
+            unitNumber = 145,
+            title = "Warna, Cahaya, Suara & Pesona Indrawi Alam",
+            subtitle = "Spektrum warna, cahaya lampu, sinar matahari, bunyi alam, volume, dan keindahan visual",
+            bannerTitle = "Warna, Cahaya & Suara",
+            emoji = "",
+            level = "Level 145 (HSK 5)",
+            story = LearningRepository.stories.first(),
+            nodes = listOf(
+                PathNode("u145_n1", "Redup, Putih, Berwarna & Sembunyi", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u145_l1"),
+                PathNode("u145_n2", "Lampu, Berteduh, Cerah & Cahaya", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u145_l2"),
+                PathNode("u145_n3", "Hitam, Merah, Mentimun & Debu", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u145_l3"),
+                PathNode("u145_n4", "Abu-abu, Rona Wajah, Terpesona & Ramai", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u145_l4"),
+                PathNode("u145_n5", "Nuansa Warna, Bunyi, Volume & Ungu", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u145_l5"),
+                PathNode("u145_n6", "Kuis Cerita Bab 145", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u145_l1"),
+                PathNode("u145_n7", "Review & Checkpoint Bab 145", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u145_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u145_l1",
+                    title = "Redup, Putih, Berwarna-warni & Bersembunyi",
+                    subtitle = "Kosakata 暗, 白, 彩色, dan 藏",
+                    grammarNote = "Kontras warna & visual: 暗 (àn - gelap/redup), 白 (bái - putih), 彩色 (cǎisè - berwarna-warni), 藏 (cáng - bersembunyi/menyimpan).",
+                    newWords = listOf(
+                        Word("w145_1", "暗", "àn", "Gelap / redup", "Kata Sifat", "屋里光线太暗了读书时记得打开台灯保护眼睛。", "Wūlǐ guāngxiàn tài àn le dúshū shí jìde dǎkāi táidēng bǎohù yǎnjing.", "Cahaya di dalam ruangan terlalu redup, ingat nyalakan lampu meja saat membaca demi menjaga mata.", hskLevel = 5),
+                        Word("w145_2", "白", "bái", "Putih", "Kata Sifat", "下了一夜大雪早上推开窗户满眼都是洁白的世界。", "Xià le yí yè dàxuě zǎoshang tuīkāi chuānghu mǎnyǎn dōu shì jiébái de shìjiè.", "Salju lebat turun semalaman, pagi ini saat membuka jendela seluruh pemandangan putih bersih.", hskLevel = 5),
+                        Word("w145_3", "彩色", "cǎisè", "Berwarna-warni", "Kata Sifat", "小画家用彩色画笔在画纸上描绘出美丽的春天。", "Xiǎo huàjiā yòng cǎisè huàbǐ zài huàzhǐ shàng miáohuì chū měilì de chūntiān.", "Pelukis cilik itu menggunakan pensil warna-warni melukis musim semi yang indah di atas kertas.", hskLevel = 5),
+                        Word("w145_4", "藏", "cáng", "Bersembunyi / menyimpan", "Kata Kerja", "茂密的森林深处藏着一处鲜为人知的清澈瀑布。", "Màomì de sēnlín shēnchù cáng zhe yí chù xiǎnwéirénzhī de qīngchè pùbù.", "Di kedalaman hutan lebat tersembunyi sebuah air terjun jernih yang jarang diketahui orang.", hskLevel = 5)
+                    ),
+                    exercises = bab145Stage1Part1Exercises,
+                    exercisesPart1 = bab145Stage1Part1Exercises,
+                    exercisesPart2 = bab145Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u145_l2",
+                    title = "Cahaya Lampu, Berteduh, Cerah & Sinar",
+                    subtitle = "Kosakata 灯光, 躲, 光明, dan 光线",
+                    grammarNote = "Permainan cahaya: 灯光 (dēngguāng - cahaya lampu), 躲 (duǒ - berlindung/menghindar), 光明 (guāngmíng - terang/cerah), 光线 (guāngxiàn - cahaya).",
+                    newWords = listOf(
+                        Word("w145_5", "灯光", "dēngguāng", "Cahaya lampu", "Kata Benda", "夜晚河畔柔和的灯光倒映在水面上格外迷人。", "Yèwǎn hépàn róuhé de dēngguāng dàoyìng zài shuǐmiàn shàng géwài mírén.", "Di malam hari, cahaya lampu tepi sungai yang lembut memantul di permukaan air, sangat mempesona.", hskLevel = 5),
+                        Word("w145_6", "躲", "duǒ", "Berlindung / bersembunyi", "Kata Kerja", "突然下起了阵雨行人们纷纷跑进走廊里躲雨。", "Tūrán xiàqǐ le zhènyǔ xíngrén men fēnfēn pǎo jìn zǒuláng lǐ duǒ yǔ.", "Hujan rintik turun mendadak, para pejalan kaki bergegas berlari ke koridor untuk berteduh.", hskLevel = 5),
+                        Word("w145_7", "光明", "guāngmíng", "Terang benderang / cerah", "Kata Sifat", "绿色环保产业符合时代趋势前景非常光明。", "Lǜsè huánbǎo chǎnyè fúhé shídài qūshì qiánjǐng fēicháng guāngmíng.", "Industri hijau ramah lingkungan sesuai dengan tren zaman dan prospeknya sangat cerah.", hskLevel = 5),
+                        Word("w145_8", "光线", "guāngxiàn", "Cahaya / sinar", "Kata Benda", "清晨柔和的光线透过树叶的缝隙洒在林间小路上。", "Qīngchén róuhé de guāngxiàn tòuguò shùyè de fèngxì sǎ zài línjiān xiǎolù shàng.", "Cahaya pagi yang lembut menembus celah dedaunan dan menyinari jalan setapak di hutan.", hskLevel = 5)
+                    ),
+                    exercises = bab145Stage2Part1Exercises,
+                    exercisesPart1 = bab145Stage2Part1Exercises,
+                    exercisesPart2 = bab145Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u145_l3",
+                    title = "Hitam, Merah, Mentimun & Debu",
+                    subtitle = "Kosakata 黑, 红, 黄瓜, dan 灰",
+                    grammarNote = "Warna & keseharian: 黑 (hēi - hitam/gelap), 红 (hóng - merah), 黄瓜 (huángguā - mentimun), 灰 (huī - abu/debu).",
+                    newWords = listOf(
+                        Word("w145_9", "黑", "hēi", "Hitam / gelap", "Kata Sifat", "冬天天黑得早下午五点半街灯就全亮了。", "Dōngtiān tiān hēi de zǎo xiàwǔ wǔdiǎn bàn jiēdēng jiù quán liàng le.", "Di musim dingin hari cepat gelap, pukul setengah enam sore lampu jalan sudah menyala semua.", hskLevel = 5),
+                        Word("w145_10", "红", "hóng", "Merah", "Kata Sifat", "深秋时节漫山遍野的枫叶红得像燃烧的晚霞。", "Shēnqiū shíjié mànshān biànyě de fēngyè hóng de xiàng ránshāo de wǎnxiá.", "Di penghujung musim gugur, daun maple di seluruh bukit memerah bagaikan cahaya senja.", hskLevel = 5),
+                        Word("w145_11", "黄瓜", "huángguā", "Mentimun", "Kata Benda", "夏天凉拌一盘清脆爽口的拍黄瓜既开胃又解暑。", "Xiàtiān liángbàn yì pán qīngcuì shuǎngkǒu de pāi huángguā jì kāiwèi yòu jiěshǔ.", "Di musim panas, sepiring salad mentimun renyah segar menggugah selera sekaligus menyegarkan.", hskLevel = 5),
+                        Word("w145_12", "灰", "huī", "Abu / debu", "Kata Benda", "这排书架好久没擦了上面落了细细一层灰。", "Zhè pái shūjià hǎojiǔ méi cā le shàngmiàn luò le xìxì yì céng huī.", "Deretan rak buku ini sudah lama tidak dilap, di atasnya tertutupi selapis debu halus.", hskLevel = 5)
+                    ),
+                    exercises = bab145Stage3Part1Exercises,
+                    exercisesPart1 = bab145Stage3Part1Exercises,
+                    exercisesPart2 = bab145Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u145_l4",
+                    title = "Warna Abu-abu, Rona Wajah, Terpesona & Ramai",
+                    subtitle = "Kosakata 灰色, 脸色, 迷, dan 闹",
+                    grammarNote = "Nuansa & suasana: 灰色 (huīsè - abu-abu), 脸色 (liǎnsè - rona wajah), 迷 (mí - terpesona/tersesat), 闹 (nào - ramai/gaduh).",
+                    newWords = listOf(
+                        Word("w145_13", "灰色", "huīsè", "Warna abu-abu", "Kata Benda", "快下雨了原本蔚蓝的天空渐渐变成了灰沉的灰色。", "Kuài xiàyǔ le yuánběn wèilán de tiānkōng jiànjiàn biànchéng le huīchén de huīsè.", "Sebentar lagi turun hujan, langit yang semula biru perlahan berubah menjadi warna abu-abu mendung.", hskLevel = 5),
+                        Word("w145_14", "脸色", "liǎnsè", "Rona wajah / ekspresi muka", "Kata Benda", "看你脸色有点苍白是不是最近太累没休息好。", "Kàn nǐ liǎnsè yǒudiǎn cāngbái shìbushì zuìjìn tài lèi méi xiūxi hǎo.", "Rona wajahmu tampak agak pucat, apakah belakangan ini terlalu lelah dan kurang istirahat?", hskLevel = 5),
+                        Word("w145_15", "迷", "mí", "Terpesona / tersesat", "Kata Kerja", "山谷里雾气很浓徒步时要紧跟队伍别迷路了。", "Shāngǔ lǐ wùqì hěn nóng túbù shí yào jǐngēn duìwu bié mílù le.", "Kabut di lembah sangat tebal, saat mendaki ikuti rombongan erat-erat agar tidak tersesat.", hskLevel = 5),
+                        Word("w145_16", "闹", "nào", "Ramai / gaduh / berisik", "Kata Sifat", "傍晚的夜市人声鼎沸十分热闹充满了生活气息。", "Bàngwǎn de yèshì rénshēng dǐngfèi shífēn rènao chōngmǎn le shēnghuó qìxī.", "Pasar malam menjelang senja sangat ramai penuh hiruk-pikuk dan nuansa kehidupan sehari-hari.", hskLevel = 5)
+                    ),
+                    exercises = bab145Stage4Part1Exercises,
+                    exercisesPart1 = bab145Stage4Part1Exercises,
+                    exercisesPart2 = bab145Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u145_l5",
+                    title = "Nuansa Warna, Bunyi, Volume & Ungu",
+                    subtitle = "Kosakata 色彩, 响声, 音量, dan 紫",
+                    grammarNote = "Indra penglihatan & pendengaran: 色彩 (sècǎi - nuansa warna), 响声 (xiǎngshēng - bunyi), 音量 (yīnliàng - volume), 紫 (zǐ - ungu).",
+                    newWords = listOf(
+                        Word("w145_17", "色彩", "sècǎi", "Warna / nuansa warna", "Kata Benda", "秋天的山林色彩斑斓金黄火红与翠绿交织在一起。", "Qiūtiān de shānlín sècǎi bānlán jīnhuáng huǒhóng yǔ cuìlǜ jiāozhī zàiyìqǐ.", "Hutan pegunungan di musim gugur penuh nuansa warna: kuning emas, merah menyala, dan hijau berpadu.", hskLevel = 5),
+                        Word("w145_18", "响声", "xiǎngshēng", "Suara bunyi / gemuruh", "Kata Benda", "微风吹动屋檐下的风铃发出一阵清脆悦耳的响声。", "Wēifēng chuīdòng wūyán xià de fēnglíng fāchū yí zhèn qīngcuì yuèěr de xiǎngshēng.", "Angin sepoi-sepoi menggerakkan lonceng angin di bawah atap, mengeluarkan bunyi nyaring yang merdu.", hskLevel = 5),
+                        Word("w145_19", "音量", "yīnliàng", "Volume suara", "Kata Benda", "在公共交通工具上听音乐请戴耳机或调低音量。", "Zài gōnggòng jiāotōng gōngjù shàng tīng yīnyuè qǐng dài ěrjī huò tiáodī yīnliàng.", "Saat mendengarkan musik di transportasi umum, harap pakai earphone atau kecilkan volume.", hskLevel = 5),
+                        Word("w145_20", "紫", "zǐ", "Ungu", "Kata Sifat", "山谷里成片的紫色薰衣草盛开时宛如梦幻的花海。", "Shāngǔ lǐ chéngpiàn de zǐsè xūnyīcǎo shèngkāi shí wǎnrú mènghuàn de huāhǎi.", "Hamparan bunga lavender warna ungu di lembah saat mekar bagaikan lautan bunga yang memukau.", hskLevel = 5)
+                    ),
+                    exercises = bab145Stage5Part1Exercises,
+                    exercisesPart1 = bab145Stage5Part1Exercises,
+                    exercisesPart2 = bab145Stage5Part2Exercises
+                )
+            )
         )
     )
 }
