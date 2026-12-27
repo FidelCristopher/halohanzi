@@ -12,141 +12,137 @@ val bab4Stage4Part1Exercises = listOf(
     Exercise(
         id = "u4_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
-        prompt = "Pilih gambar yang tepat untuk arti kata ini",
-        hanziPrompt = "去年",
-        pinyinPrompt = "qùnián",
-        audioText = "去年",
-        options = listOf(
-            ExerciseOption(id = "u4_s4_p1_q1_o1", text = "tahun lalu", imageRes = R.drawable.art_cal_today, isCorrect = true),
-            ExerciseOption(id = "u4_s4_p1_q1_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
-            ExerciseOption(id = "u4_s4_p1_q1_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
-            ExerciseOption(id = "u4_s4_p1_q1_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
-        ),
-        correctAnswer = "tahun lalu"
+        title = "Pilih gambar yang benar",
+        targetHanzi = "去年",
+        targetPinyin = "qùnián",
+        targetTranslation = "tahun lalu",
+        correctAnswer = "tahun lalu",
+        audioToSpeak = "去年",
+        pictureOptions = listOf(
+            PictureOption("u4_s4_p1_p1_1", "tahun lalu", "", R.drawable.art_cal_today, true),
+            PictureOption("u4_s4_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u4_s4_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u4_s4_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
     Exercise(
         id = "u4_s4_p1_q2",
         type = ExerciseType.PICTURE_CHOICE,
-        prompt = "Pilih gambar yang tepat untuk arti kata ini",
-        hanziPrompt = "月",
-        pinyinPrompt = "yuè",
-        audioText = "月",
-        options = listOf(
-            ExerciseOption(id = "u4_s4_p1_q2_o1", text = "bulan", imageRes = R.drawable.art_cal_today, isCorrect = true),
-            ExerciseOption(id = "u4_s4_p1_q2_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
-            ExerciseOption(id = "u4_s4_p1_q2_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
-            ExerciseOption(id = "u4_s4_p1_q2_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
-        ),
-        correctAnswer = "bulan"
+        title = "Pilih gambar yang benar",
+        targetHanzi = "月",
+        targetPinyin = "yuè",
+        targetTranslation = "bulan",
+        correctAnswer = "bulan",
+        audioToSpeak = "月",
+        pictureOptions = listOf(
+            PictureOption("u4_s4_p1_p2_1", "bulan", "", R.drawable.art_cal_today, true),
+            PictureOption("u4_s4_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u4_s4_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u4_s4_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
     Exercise(
         id = "u4_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
-        prompt = "Pasangkan kosakata Mandarin dengan artinya",
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPair(id = "u4_s4_p1_mp1", left = "去年", leftPinyin = "qùnián", right = "tahun lalu"),
-            MatchPair(id = "u4_s4_p1_mp2", left = "月", leftPinyin = "yuè", right = "bulan"),
-            MatchPair(id = "u4_s4_p1_mp3", left = "今天", leftPinyin = "jīntiān", right = "hari ini"),
-            MatchPair(id = "u4_s4_p1_mp4", left = "明天", leftPinyin = "míngtiān", right = "besok")
+            MatchPairItem("u4_s4_p1_q3_1", "去年", "qùnián", "tahun lalu"),
+            MatchPairItem("u4_s4_p1_q3_2", "月", "yuè", "bulan"),
+            MatchPairItem("u4_s4_p1_q3_3", "今天", "jīntiān", "hari ini"),
+            MatchPairItem("u4_s4_p1_q3_4", "明天", "míngtiān", "besok")
         )
     ),
     Exercise(
         id = "u4_s4_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
-        prompt = "Ketik pinyin yang tepat",
-        hanziPrompt = "去年",
-        pinyinPrompt = "qùnián",
-        audioText = "去年",
-        targetWord = "去年",
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "tahun lalu",
+        sentenceWithBlank = "去年 (________)",
+        targetHanzi = "去年",
+        targetPinyin = "qùnián",
         correctAnswer = "qunian",
-        keyboardKeys = listOf("q", "u", "n", "i", "a", "n")
+        keyboardKeys = listOf("q", "u", "n", "i", "a", "e", "o", "b", "d", "g", "h", "j"),
+        audioToSpeak = "去年"
     ),
     Exercise(
         id = "u4_s4_p1_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
-        prompt = "Ketik pinyin yang tepat",
-        hanziPrompt = "月",
-        pinyinPrompt = "yuè",
-        audioText = "月",
-        targetWord = "月",
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "bulan",
+        sentenceWithBlank = "月 (________)",
+        targetHanzi = "月",
+        targetPinyin = "yuè",
         correctAnswer = "yue",
-        keyboardKeys = listOf("y", "u", "e")
+        keyboardKeys = listOf("y", "u", "e", "a", "i", "o", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "月"
     ),
     Exercise(
         id = "u4_s4_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
-        prompt = "Pilih terjemahan yang tepat",
-        hanziPrompt = "去年 我 学 汉语",
-        pinyinPrompt = "Qùnián wǒ xué Hànyǔ",
-        audioText = "去年我学汉语。",
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "去年 我 学 汉语",
+        targetPinyin = "Qùnián wǒ xué Hànyǔ",
+        targetTranslation = "Tahun lalu saya belajar bahasa Mandarin.",
         options = listOf(
-            ExerciseOption(id = "u4_s4_p1_q6_o1", text = "Tahun lalu saya belajar bahasa Mandarin.", isCorrect = true),
-            ExerciseOption(id = "u4_s4_p1_q6_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
-            ExerciseOption(id = "u4_s4_p1_q6_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
-            ExerciseOption(id = "u4_s4_p1_q6_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+            "Tahun lalu saya belajar bahasa Mandarin.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        correctAnswer = "Tahun lalu saya belajar bahasa Mandarin."
+        correctAnswer = "Tahun lalu saya belajar bahasa Mandarin.",
+        audioToSpeak = "去年我学汉语。"
     ),
     Exercise(
         id = "u4_s4_p1_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        prompt = "Pilih terjemahan yang tepat",
-        hanziPrompt = "今天 五 月 八 号",
-        pinyinPrompt = "Jīntiān wǔ yuè bā hào",
-        audioText = "今天五月八号。",
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "今天 五 月 八 号",
+        targetPinyin = "Jīntiān wǔ yuè bā hào",
+        targetTranslation = "Hari ini tanggal delapan Mei.",
         options = listOf(
-            ExerciseOption(id = "u4_s4_p1_q7_o1", text = "Hari ini tanggal delapan Mei.", isCorrect = true),
-            ExerciseOption(id = "u4_s4_p1_q7_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
-            ExerciseOption(id = "u4_s4_p1_q7_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
-            ExerciseOption(id = "u4_s4_p1_q7_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+            "Hari ini tanggal delapan Mei.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        correctAnswer = "Hari ini tanggal delapan Mei."
+        correctAnswer = "Hari ini tanggal delapan Mei.",
+        audioToSpeak = "今天五月八号。"
     ),
     Exercise(
         id = "u4_s4_p1_q8",
         type = ExerciseType.FILL_BLANK,
-        prompt = "Lengkapi terjemahan kalimat: \"Tahun lalu saya belajar bahasa Mandarin.\" (arti 去年 = ________)",
-        hanziPrompt = "去年 我 学 汉语",
-        pinyinPrompt = "Qùnián wǒ xué Hànyǔ",
-        audioText = "去年我学汉语。",
-        options = listOf(
-            ExerciseOption(id = "u4_s4_p1_q8_o1", text = "tahun lalu", isCorrect = true),
-            ExerciseOption(id = "u4_s4_p1_q8_o2", text = "hari ini", isCorrect = false),
-            ExerciseOption(id = "u4_s4_p1_q8_o3", text = "besok", isCorrect = false),
-            ExerciseOption(id = "u4_s4_p1_q8_o4", text = "kemarin", isCorrect = false)
-        ),
-        correctAnswer = "tahun lalu"
+        title = "Lengkapi terjemahan",
+        targetHanzi = "去年 我 学 汉语",
+        targetPinyin = "Qùnián wǒ xué Hànyǔ",
+        targetTranslation = "Tahun lalu saya belajar bahasa Mandarin.",
+        sentenceWithBlank = "Tahun lalu saya belajar bahasa Mandarin. (arti 去年 = ________)",
+        options = listOf("tahun lalu", "hari ini", "besok", "kemarin"),
+        correctAnswer = "tahun lalu",
+        audioToSpeak = "去年我学汉语。"
     ),
     Exercise(
         id = "u4_s4_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        prompt = "Apa yang Anda dengar?",
-        hanziPrompt = "Tahun lalu saya belajar bahasa Mandarin.",
-        audioText = "去年我学汉语。",
-        wordChips = listOf(
-            WordChip(id = "u4_s4_p1_q9_c1", hanzi = "去年", pinyin = "Qùnián"),
-            WordChip(id = "u4_s4_p1_q9_c2", hanzi = "我", pinyin = "wǒ"),
-            WordChip(id = "u4_s4_p1_q9_c3", hanzi = "学", pinyin = "xué"),
-            WordChip(id = "u4_s4_p1_q9_c4", hanzi = "汉语", pinyin = "Hànyǔ")
-        ),
-        correctOrder = listOf("去年", "我", "学", "汉语"),
-        correctAnswer = "去年我学汉语"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Tahun lalu saya belajar bahasa Mandarin.",
+        targetHanzi = "去年 我 学 汉语",
+        targetPinyin = "Qùnián wǒ xué Hànyǔ",
+        wordChips = listOf("去年:Qùnián", "我:wǒ", "学:xué", "汉语:Hànyǔ"),
+        correctAnswer = "去年,我,学,汉语",
+        illustrationRes = 0,
+        audioToSpeak = "去年我学汉语。"
     ),
     Exercise(
         id = "u4_s4_p1_q10",
         type = ExerciseType.SENTENCE_BUILDER,
-        prompt = "Susun kalimat Mandarin yang tepat",
-        hanziPrompt = "Hari ini tanggal delapan Mei.",
-        audioText = "今天五月八号。",
-        wordChips = listOf(
-            WordChip(id = "u4_s4_p1_q10_c1", hanzi = "今天", pinyin = "Jīntiān"),
-            WordChip(id = "u4_s4_p1_q10_c2", hanzi = "五", pinyin = "wǔ"),
-            WordChip(id = "u4_s4_p1_q10_c3", hanzi = "月", pinyin = "yuè"),
-            WordChip(id = "u4_s4_p1_q10_c4", hanzi = "八", pinyin = "bā"),
-            WordChip(id = "u4_s4_p1_q10_c5", hanzi = "号", pinyin = "hào")
-        ),
-        correctOrder = listOf("今天", "五", "月", "八", "号"),
-        correctAnswer = "今天五月八号"
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Hari ini tanggal delapan Mei.",
+        targetHanzi = "今天 五 月 八 号",
+        targetPinyin = "Jīntiān wǔ yuè bā hào",
+        wordChips = listOf("今天:Jīntiān", "五:wǔ", "月:yuè", "八:bā", "号:hào"),
+        correctAnswer = "今天,五,月,八,号",
+        audioToSpeak = "今天五月八号。"
     )
 )
 
@@ -154,143 +150,136 @@ val bab4Stage4Part2Exercises = listOf(
     Exercise(
         id = "u4_s4_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
-        prompt = "Pilih gambar yang tepat untuk arti kata ini",
-        hanziPrompt = "月",
-        pinyinPrompt = "yuè",
-        audioText = "月",
-        options = listOf(
-            ExerciseOption(id = "u4_s4_p2_q1_o1", text = "bulan", imageRes = R.drawable.art_cal_today, isCorrect = true),
-            ExerciseOption(id = "u4_s4_p2_q1_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
-            ExerciseOption(id = "u4_s4_p2_q1_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
-            ExerciseOption(id = "u4_s4_p2_q1_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
-        ),
-        correctAnswer = "bulan"
+        title = "Pilih gambar yang benar",
+        targetHanzi = "月",
+        targetPinyin = "yuè",
+        targetTranslation = "bulan",
+        correctAnswer = "bulan",
+        audioToSpeak = "月",
+        pictureOptions = listOf(
+            PictureOption("u4_s4_p2_p1_1", "bulan", "", R.drawable.art_cal_today, true),
+            PictureOption("u4_s4_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u4_s4_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u4_s4_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
     Exercise(
         id = "u4_s4_p2_q2",
         type = ExerciseType.PICTURE_CHOICE,
-        prompt = "Pilih gambar yang tepat untuk arti kata ini",
-        hanziPrompt = "号",
-        pinyinPrompt = "hào",
-        audioText = "号",
-        options = listOf(
-            ExerciseOption(id = "u4_s4_p2_q2_o1", text = "tanggal", imageRes = R.drawable.art_cal_today, isCorrect = true),
-            ExerciseOption(id = "u4_s4_p2_q2_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
-            ExerciseOption(id = "u4_s4_p2_q2_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
-            ExerciseOption(id = "u4_s4_p2_q2_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
-        ),
-        correctAnswer = "tanggal"
+        title = "Pilih gambar yang benar",
+        targetHanzi = "号",
+        targetPinyin = "hào",
+        targetTranslation = "tanggal",
+        correctAnswer = "tanggal",
+        audioToSpeak = "号",
+        pictureOptions = listOf(
+            PictureOption("u4_s4_p2_p2_1", "tanggal", "", R.drawable.art_cal_today, true),
+            PictureOption("u4_s4_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u4_s4_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u4_s4_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
     Exercise(
         id = "u4_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
-        prompt = "Pasangkan kosakata Mandarin dengan artinya",
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPair(id = "u4_s4_p2_mp1", left = "月", leftPinyin = "yuè", right = "bulan"),
-            MatchPair(id = "u4_s4_p2_mp2", left = "号", leftPinyin = "hào", right = "tanggal"),
-            MatchPair(id = "u4_s4_p2_mp3", left = "今天", leftPinyin = "jīntiān", right = "hari ini"),
-            MatchPair(id = "u4_s4_p2_mp4", left = "明天", leftPinyin = "míngtiān", right = "besok")
+            MatchPairItem("u4_s4_p2_q3_1", "月", "yuè", "bulan"),
+            MatchPairItem("u4_s4_p2_q3_2", "号", "hào", "tanggal"),
+            MatchPairItem("u4_s4_p2_q3_3", "今天", "jīntiān", "hari ini"),
+            MatchPairItem("u4_s4_p2_q3_4", "明天", "míngtiān", "besok")
         )
     ),
     Exercise(
         id = "u4_s4_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
-        prompt = "Ketik pinyin yang tepat",
-        hanziPrompt = "月",
-        pinyinPrompt = "yuè",
-        audioText = "月",
-        targetWord = "月",
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "bulan",
+        sentenceWithBlank = "月 (________)",
+        targetHanzi = "月",
+        targetPinyin = "yuè",
         correctAnswer = "yue",
-        keyboardKeys = listOf("y", "u", "e")
+        keyboardKeys = listOf("y", "u", "e", "a", "i", "o", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "月"
     ),
     Exercise(
         id = "u4_s4_p2_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
-        prompt = "Ketik pinyin yang tepat",
-        hanziPrompt = "号",
-        pinyinPrompt = "hào",
-        audioText = "号",
-        targetWord = "号",
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "tanggal",
+        sentenceWithBlank = "号 (________)",
+        targetHanzi = "号",
+        targetPinyin = "hào",
         correctAnswer = "hao",
-        keyboardKeys = listOf("h", "a", "o")
+        keyboardKeys = listOf("h", "a", "o", "e", "i", "u", "b", "d", "g", "j", "l", "m"),
+        audioToSpeak = "号"
     ),
     Exercise(
         id = "u4_s4_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
-        prompt = "Pilih terjemahan yang tepat",
-        hanziPrompt = "我的 生日 是十 月 三 号",
-        pinyinPrompt = "Wǒde shēngrì shìshí yuè sān hào",
-        audioText = "我的生日是十月三号。",
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我的 生日 是十 月 三 号",
+        targetPinyin = "Wǒde shēngrì shìshí yuè sān hào",
+        targetTranslation = "Ulang tahun saya tanggal tiga Oktober.",
         options = listOf(
-            ExerciseOption(id = "u4_s4_p2_q6_o1", text = "Ulang tahun saya tanggal tiga Oktober.", isCorrect = true),
-            ExerciseOption(id = "u4_s4_p2_q6_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
-            ExerciseOption(id = "u4_s4_p2_q6_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
-            ExerciseOption(id = "u4_s4_p2_q6_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+            "Ulang tahun saya tanggal tiga Oktober.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        correctAnswer = "Ulang tahun saya tanggal tiga Oktober."
+        correctAnswer = "Ulang tahun saya tanggal tiga Oktober.",
+        audioToSpeak = "我的生日是十月三号。"
     ),
     Exercise(
         id = "u4_s4_p2_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        prompt = "Pilih terjemahan yang tepat",
-        hanziPrompt = "去年 八月 我 去 过 上海",
-        pinyinPrompt = "Qùnián bāyuè wǒ qù guò Shànghǎi",
-        audioText = "去年八月我去过上海。",
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "去年 八月 我 去 过 上海",
+        targetPinyin = "Qùnián bāyuè wǒ qù guò Shànghǎi",
+        targetTranslation = "Bulan Agustus tahun lalu saya pernah pergi ke Shanghai.",
         options = listOf(
-            ExerciseOption(id = "u4_s4_p2_q7_o1", text = "Bulan Agustus tahun lalu saya pernah pergi ke Shanghai.", isCorrect = true),
-            ExerciseOption(id = "u4_s4_p2_q7_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
-            ExerciseOption(id = "u4_s4_p2_q7_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
-            ExerciseOption(id = "u4_s4_p2_q7_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+            "Bulan Agustus tahun lalu saya pernah pergi ke Shanghai.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        correctAnswer = "Bulan Agustus tahun lalu saya pernah pergi ke Shanghai."
+        correctAnswer = "Bulan Agustus tahun lalu saya pernah pergi ke Shanghai.",
+        audioToSpeak = "去年八月我去过上海。"
     ),
     Exercise(
         id = "u4_s4_p2_q8",
         type = ExerciseType.FILL_BLANK,
-        prompt = "Lengkapi terjemahan kalimat: \"Ulang tahun saya tanggal tiga Oktober.\" (arti 月 = ________)",
-        hanziPrompt = "我的 生日 是十 月 三 号",
-        pinyinPrompt = "Wǒde shēngrì shìshí yuè sān hào",
-        audioText = "我的生日是十月三号。",
-        options = listOf(
-            ExerciseOption(id = "u4_s4_p2_q8_o1", text = "bulan", isCorrect = true),
-            ExerciseOption(id = "u4_s4_p2_q8_o2", text = "hari ini", isCorrect = false),
-            ExerciseOption(id = "u4_s4_p2_q8_o3", text = "besok", isCorrect = false),
-            ExerciseOption(id = "u4_s4_p2_q8_o4", text = "kemarin", isCorrect = false)
-        ),
-        correctAnswer = "bulan"
+        title = "Lengkapi terjemahan",
+        targetHanzi = "我的 生日 是十 月 三 号",
+        targetPinyin = "Wǒde shēngrì shìshí yuè sān hào",
+        targetTranslation = "Ulang tahun saya tanggal tiga Oktober.",
+        sentenceWithBlank = "Ulang tahun saya tanggal tiga Oktober. (arti 月 = ________)",
+        options = listOf("bulan", "hari ini", "besok", "kemarin"),
+        correctAnswer = "bulan",
+        audioToSpeak = "我的生日是十月三号。"
     ),
     Exercise(
         id = "u4_s4_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        prompt = "Apa yang Anda dengar?",
-        hanziPrompt = "Ulang tahun saya tanggal tiga Oktober.",
-        audioText = "我的生日是十月三号。",
-        wordChips = listOf(
-            WordChip(id = "u4_s4_p2_q9_c1", hanzi = "我的", pinyin = "Wǒde"),
-            WordChip(id = "u4_s4_p2_q9_c2", hanzi = "生日", pinyin = "shēngrì"),
-            WordChip(id = "u4_s4_p2_q9_c3", hanzi = "是十", pinyin = "shìshí"),
-            WordChip(id = "u4_s4_p2_q9_c4", hanzi = "月", pinyin = "yuè"),
-            WordChip(id = "u4_s4_p2_q9_c5", hanzi = "三", pinyin = "sān"),
-            WordChip(id = "u4_s4_p2_q9_c6", hanzi = "号", pinyin = "hào")
-        ),
-        correctOrder = listOf("我的", "生日", "是十", "月", "三", "号"),
-        correctAnswer = "我的生日是十月三号"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Ulang tahun saya tanggal tiga Oktober.",
+        targetHanzi = "我的 生日 是十 月 三 号",
+        targetPinyin = "Wǒde shēngrì shìshí yuè sān hào",
+        wordChips = listOf("我的:Wǒde", "生日:shēngrì", "是十:shìshí", "月:yuè", "三:sān", "号:hào"),
+        correctAnswer = "我的,生日,是十,月,三,号",
+        illustrationRes = 0,
+        audioToSpeak = "我的生日是十月三号。"
     ),
     Exercise(
         id = "u4_s4_p2_q10",
         type = ExerciseType.SENTENCE_BUILDER,
-        prompt = "Susun kalimat Mandarin yang tepat",
-        hanziPrompt = "Bulan Agustus tahun lalu saya pernah pergi ke Shanghai.",
-        audioText = "去年八月我去过上海。",
-        wordChips = listOf(
-            WordChip(id = "u4_s4_p2_q10_c1", hanzi = "去年", pinyin = "Qùnián"),
-            WordChip(id = "u4_s4_p2_q10_c2", hanzi = "八月", pinyin = "bāyuè"),
-            WordChip(id = "u4_s4_p2_q10_c3", hanzi = "我", pinyin = "wǒ"),
-            WordChip(id = "u4_s4_p2_q10_c4", hanzi = "去", pinyin = "qù"),
-            WordChip(id = "u4_s4_p2_q10_c5", hanzi = "过", pinyin = "guò"),
-            WordChip(id = "u4_s4_p2_q10_c6", hanzi = "上海", pinyin = "Shànghǎi")
-        ),
-        correctOrder = listOf("去年", "八月", "我", "去", "过", "上海"),
-        correctAnswer = "去年八月我去过上海"
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Bulan Agustus tahun lalu saya pernah pergi ke Shanghai.",
+        targetHanzi = "去年 八月 我 去 过 上海",
+        targetPinyin = "Qùnián bāyuè wǒ qù guò Shànghǎi",
+        wordChips = listOf("去年:Qùnián", "八月:bāyuè", "我:wǒ", "去:qù", "过:guò", "上海:Shànghǎi"),
+        correctAnswer = "去年,八月,我,去,过,上海",
+        audioToSpeak = "去年八月我去过上海。"
     )
 )

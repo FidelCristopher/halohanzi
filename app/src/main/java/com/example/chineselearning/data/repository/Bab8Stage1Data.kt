@@ -12,142 +12,137 @@ val bab8Stage1Part1Exercises = listOf(
     Exercise(
         id = "u8_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
-        prompt = "Pilih gambar yang tepat untuk arti kata ini",
-        hanziPrompt = "买",
-        pinyinPrompt = "mǎi",
-        audioText = "买",
-        options = listOf(
-            ExerciseOption(id = "u8_s1_p1_q1_o1", text = "membeli", imageRes = R.drawable.art_shop_mall, isCorrect = true),
-            ExerciseOption(id = "u8_s1_p1_q1_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
-            ExerciseOption(id = "u8_s1_p1_q1_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
-            ExerciseOption(id = "u8_s1_p1_q1_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
-        ),
-        correctAnswer = "membeli"
+        title = "Pilih gambar yang benar",
+        targetHanzi = "买",
+        targetPinyin = "mǎi",
+        targetTranslation = "membeli",
+        correctAnswer = "membeli",
+        audioToSpeak = "买",
+        pictureOptions = listOf(
+            PictureOption("u8_s1_p1_p1_1", "membeli", "", R.drawable.art_shop_mall, true),
+            PictureOption("u8_s1_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u8_s1_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u8_s1_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
     Exercise(
         id = "u8_s1_p1_q2",
         type = ExerciseType.PICTURE_CHOICE,
-        prompt = "Pilih gambar yang tepat untuk arti kata ini",
-        hanziPrompt = "卖",
-        pinyinPrompt = "mài",
-        audioText = "卖",
-        options = listOf(
-            ExerciseOption(id = "u8_s1_p1_q2_o1", text = "menjual", imageRes = R.drawable.art_shop_mall, isCorrect = true),
-            ExerciseOption(id = "u8_s1_p1_q2_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
-            ExerciseOption(id = "u8_s1_p1_q2_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
-            ExerciseOption(id = "u8_s1_p1_q2_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
-        ),
-        correctAnswer = "menjual"
+        title = "Pilih gambar yang benar",
+        targetHanzi = "卖",
+        targetPinyin = "mài",
+        targetTranslation = "menjual",
+        correctAnswer = "menjual",
+        audioToSpeak = "卖",
+        pictureOptions = listOf(
+            PictureOption("u8_s1_p1_p2_1", "menjual", "", R.drawable.art_shop_mall, true),
+            PictureOption("u8_s1_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u8_s1_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u8_s1_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
     Exercise(
         id = "u8_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
-        prompt = "Pasangkan kosakata Mandarin dengan artinya",
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPair(id = "u8_s1_p1_mp1", left = "买", leftPinyin = "mǎi", right = "membeli"),
-            MatchPair(id = "u8_s1_p1_mp2", left = "卖", leftPinyin = "mài", right = "menjual"),
-            MatchPair(id = "u8_s1_p1_mp3", left = "东西", leftPinyin = "dōngxi", right = "barang / sesuatu"),
-            MatchPair(id = "u8_s1_p1_mp4", left = "商店", leftPinyin = "shāngdiàn", right = "toko")
+            MatchPairItem("u8_s1_p1_q3_1", "买", "mǎi", "membeli"),
+            MatchPairItem("u8_s1_p1_q3_2", "卖", "mài", "menjual"),
+            MatchPairItem("u8_s1_p1_q3_3", "东西", "dōngxi", "barang / sesuatu"),
+            MatchPairItem("u8_s1_p1_q3_4", "商店", "shāngdiàn", "toko")
         )
     ),
     Exercise(
         id = "u8_s1_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
-        prompt = "Ketik pinyin yang tepat",
-        hanziPrompt = "买",
-        pinyinPrompt = "mǎi",
-        audioText = "买",
-        targetWord = "买",
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "membeli",
+        sentenceWithBlank = "买 (________)",
+        targetHanzi = "买",
+        targetPinyin = "mǎi",
         correctAnswer = "mai",
-        keyboardKeys = listOf("m", "a", "i")
+        keyboardKeys = listOf("m", "a", "i", "e", "o", "u", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "买"
     ),
     Exercise(
         id = "u8_s1_p1_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
-        prompt = "Ketik pinyin yang tepat",
-        hanziPrompt = "卖",
-        pinyinPrompt = "mài",
-        audioText = "卖",
-        targetWord = "卖",
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menjual",
+        sentenceWithBlank = "卖 (________)",
+        targetHanzi = "卖",
+        targetPinyin = "mài",
         correctAnswer = "mai",
-        keyboardKeys = listOf("m", "a", "i")
+        keyboardKeys = listOf("m", "a", "i", "e", "o", "u", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "卖"
     ),
     Exercise(
         id = "u8_s1_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
-        prompt = "Pilih terjemahan yang tepat",
-        hanziPrompt = "我 想 买 些 水果",
-        pinyinPrompt = "Wǒ xiǎng mǎi xiē shuǐguǒ",
-        audioText = "我想买些水果。",
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我 想 买 些 水果",
+        targetPinyin = "Wǒ xiǎng mǎi xiē shuǐguǒ",
+        targetTranslation = "Saya ingin membeli sedikit buah.",
         options = listOf(
-            ExerciseOption(id = "u8_s1_p1_q6_o1", text = "Saya ingin membeli sedikit buah.", isCorrect = true),
-            ExerciseOption(id = "u8_s1_p1_q6_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
-            ExerciseOption(id = "u8_s1_p1_q6_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
-            ExerciseOption(id = "u8_s1_p1_q6_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+            "Saya ingin membeli sedikit buah.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        correctAnswer = "Saya ingin membeli sedikit buah."
+        correctAnswer = "Saya ingin membeli sedikit buah.",
+        audioToSpeak = "我想买些水果。"
     ),
     Exercise(
         id = "u8_s1_p1_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        prompt = "Pilih terjemahan yang tepat",
-        hanziPrompt = "这 家 店 卖 什么",
-        pinyinPrompt = "Zhè jiā diàn mài shénme",
-        audioText = "这家店卖什么。",
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这 家 店 卖 什么",
+        targetPinyin = "Zhè jiā diàn mài shénme",
+        targetTranslation = "Toko ini menjual apa?",
         options = listOf(
-            ExerciseOption(id = "u8_s1_p1_q7_o1", text = "Toko ini menjual apa?", isCorrect = true),
-            ExerciseOption(id = "u8_s1_p1_q7_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
-            ExerciseOption(id = "u8_s1_p1_q7_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
-            ExerciseOption(id = "u8_s1_p1_q7_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+            "Toko ini menjual apa?",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        correctAnswer = "Toko ini menjual apa?"
+        correctAnswer = "Toko ini menjual apa?",
+        audioToSpeak = "这家店卖什么。"
     ),
     Exercise(
         id = "u8_s1_p1_q8",
         type = ExerciseType.FILL_BLANK,
-        prompt = "Lengkapi terjemahan kalimat: \"Saya ingin membeli sedikit buah.\" (arti 买 = ________)",
-        hanziPrompt = "我 想 买 些 水果",
-        pinyinPrompt = "Wǒ xiǎng mǎi xiē shuǐguǒ",
-        audioText = "我想买些水果。",
-        options = listOf(
-            ExerciseOption(id = "u8_s1_p1_q8_o1", text = "membeli", isCorrect = true),
-            ExerciseOption(id = "u8_s1_p1_q8_o2", text = "menjual", isCorrect = false),
-            ExerciseOption(id = "u8_s1_p1_q8_o3", text = "barang", isCorrect = false),
-            ExerciseOption(id = "u8_s1_p1_q8_o4", text = "toko", isCorrect = false)
-        ),
-        correctAnswer = "membeli"
+        title = "Lengkapi terjemahan",
+        targetHanzi = "我 想 买 些 水果",
+        targetPinyin = "Wǒ xiǎng mǎi xiē shuǐguǒ",
+        targetTranslation = "Saya ingin membeli sedikit buah.",
+        sentenceWithBlank = "Saya ingin membeli sedikit buah. (arti 买 = ________)",
+        options = listOf("membeli", "menjual", "barang", "toko"),
+        correctAnswer = "membeli",
+        audioToSpeak = "我想买些水果。"
     ),
     Exercise(
         id = "u8_s1_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        prompt = "Apa yang Anda dengar?",
-        hanziPrompt = "Saya ingin membeli sedikit buah.",
-        audioText = "我想买些水果。",
-        wordChips = listOf(
-            WordChip(id = "u8_s1_p1_q9_c1", hanzi = "我", pinyin = "Wǒ"),
-            WordChip(id = "u8_s1_p1_q9_c2", hanzi = "想", pinyin = "xiǎng"),
-            WordChip(id = "u8_s1_p1_q9_c3", hanzi = "买", pinyin = "mǎi"),
-            WordChip(id = "u8_s1_p1_q9_c4", hanzi = "些", pinyin = "xiē"),
-            WordChip(id = "u8_s1_p1_q9_c5", hanzi = "水果", pinyin = "shuǐguǒ")
-        ),
-        correctOrder = listOf("我", "想", "买", "些", "水果"),
-        correctAnswer = "我想买些水果"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Saya ingin membeli sedikit buah.",
+        targetHanzi = "我 想 买 些 水果",
+        targetPinyin = "Wǒ xiǎng mǎi xiē shuǐguǒ",
+        wordChips = listOf("我:Wǒ", "想:xiǎng", "买:mǎi", "些:xiē", "水果:shuǐguǒ"),
+        correctAnswer = "我,想,买,些,水果",
+        illustrationRes = 0,
+        audioToSpeak = "我想买些水果。"
     ),
     Exercise(
         id = "u8_s1_p1_q10",
         type = ExerciseType.SENTENCE_BUILDER,
-        prompt = "Susun kalimat Mandarin yang tepat",
-        hanziPrompt = "Toko ini menjual apa?",
-        audioText = "这家店卖什么。",
-        wordChips = listOf(
-            WordChip(id = "u8_s1_p1_q10_c1", hanzi = "这", pinyin = "Zhè"),
-            WordChip(id = "u8_s1_p1_q10_c2", hanzi = "家", pinyin = "jiā"),
-            WordChip(id = "u8_s1_p1_q10_c3", hanzi = "店", pinyin = "diàn"),
-            WordChip(id = "u8_s1_p1_q10_c4", hanzi = "卖", pinyin = "mài"),
-            WordChip(id = "u8_s1_p1_q10_c5", hanzi = "什么", pinyin = "shénme")
-        ),
-        correctOrder = listOf("这", "家", "店", "卖", "什么"),
-        correctAnswer = "这家店卖什么"
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Toko ini menjual apa?",
+        targetHanzi = "这 家 店 卖 什么",
+        targetPinyin = "Zhè jiā diàn mài shénme",
+        wordChips = listOf("这:Zhè", "家:jiā", "店:diàn", "卖:mài", "什么:shénme"),
+        correctAnswer = "这,家,店,卖,什么",
+        audioToSpeak = "这家店卖什么。"
     )
 )
 
@@ -155,143 +150,136 @@ val bab8Stage1Part2Exercises = listOf(
     Exercise(
         id = "u8_s1_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
-        prompt = "Pilih gambar yang tepat untuk arti kata ini",
-        hanziPrompt = "卖",
-        pinyinPrompt = "mài",
-        audioText = "卖",
-        options = listOf(
-            ExerciseOption(id = "u8_s1_p2_q1_o1", text = "menjual", imageRes = R.drawable.art_shop_mall, isCorrect = true),
-            ExerciseOption(id = "u8_s1_p2_q1_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
-            ExerciseOption(id = "u8_s1_p2_q1_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
-            ExerciseOption(id = "u8_s1_p2_q1_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
-        ),
-        correctAnswer = "menjual"
+        title = "Pilih gambar yang benar",
+        targetHanzi = "卖",
+        targetPinyin = "mài",
+        targetTranslation = "menjual",
+        correctAnswer = "menjual",
+        audioToSpeak = "卖",
+        pictureOptions = listOf(
+            PictureOption("u8_s1_p2_p1_1", "menjual", "", R.drawable.art_shop_mall, true),
+            PictureOption("u8_s1_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u8_s1_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u8_s1_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
     Exercise(
         id = "u8_s1_p2_q2",
         type = ExerciseType.PICTURE_CHOICE,
-        prompt = "Pilih gambar yang tepat untuk arti kata ini",
-        hanziPrompt = "东西",
-        pinyinPrompt = "dōngxi",
-        audioText = "东西",
-        options = listOf(
-            ExerciseOption(id = "u8_s1_p2_q2_o1", text = "barang / sesuatu", imageRes = R.drawable.art_cal_week_cycle, isCorrect = true),
-            ExerciseOption(id = "u8_s1_p2_q2_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
-            ExerciseOption(id = "u8_s1_p2_q2_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
-            ExerciseOption(id = "u8_s1_p2_q2_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
-        ),
-        correctAnswer = "barang / sesuatu"
+        title = "Pilih gambar yang benar",
+        targetHanzi = "东西",
+        targetPinyin = "dōngxi",
+        targetTranslation = "barang / sesuatu",
+        correctAnswer = "barang / sesuatu",
+        audioToSpeak = "东西",
+        pictureOptions = listOf(
+            PictureOption("u8_s1_p2_p2_1", "barang / sesuatu", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u8_s1_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u8_s1_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u8_s1_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
     Exercise(
         id = "u8_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
-        prompt = "Pasangkan kosakata Mandarin dengan artinya",
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPair(id = "u8_s1_p2_mp1", left = "卖", leftPinyin = "mài", right = "menjual"),
-            MatchPair(id = "u8_s1_p2_mp2", left = "东西", leftPinyin = "dōngxi", right = "barang / sesuatu"),
-            MatchPair(id = "u8_s1_p2_mp3", left = "买", leftPinyin = "mǎi", right = "membeli"),
-            MatchPair(id = "u8_s1_p2_mp4", left = "商店", leftPinyin = "shāngdiàn", right = "toko")
+            MatchPairItem("u8_s1_p2_q3_1", "卖", "mài", "menjual"),
+            MatchPairItem("u8_s1_p2_q3_2", "东西", "dōngxi", "barang / sesuatu"),
+            MatchPairItem("u8_s1_p2_q3_3", "买", "mǎi", "membeli"),
+            MatchPairItem("u8_s1_p2_q3_4", "商店", "shāngdiàn", "toko")
         )
     ),
     Exercise(
         id = "u8_s1_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
-        prompt = "Ketik pinyin yang tepat",
-        hanziPrompt = "卖",
-        pinyinPrompt = "mài",
-        audioText = "卖",
-        targetWord = "卖",
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menjual",
+        sentenceWithBlank = "卖 (________)",
+        targetHanzi = "卖",
+        targetPinyin = "mài",
         correctAnswer = "mai",
-        keyboardKeys = listOf("m", "a", "i")
+        keyboardKeys = listOf("m", "a", "i", "e", "o", "u", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "卖"
     ),
     Exercise(
         id = "u8_s1_p2_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
-        prompt = "Ketik pinyin yang tepat",
-        hanziPrompt = "东西",
-        pinyinPrompt = "dōngxi",
-        audioText = "东西",
-        targetWord = "东西",
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "barang / sesuatu",
+        sentenceWithBlank = "东西 (________)",
+        targetHanzi = "东西",
+        targetPinyin = "dōngxi",
         correctAnswer = "dongxi",
-        keyboardKeys = listOf("d", "o", "n", "g", "x", "i")
+        keyboardKeys = listOf("d", "o", "n", "g", "x", "i", "a", "e", "u", "b", "h", "j"),
+        audioToSpeak = "东西"
     ),
     Exercise(
         id = "u8_s1_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
-        prompt = "Pilih terjemahan yang tepat",
-        hanziPrompt = "周末 我和 朋友去 商场 买 东西",
-        pinyinPrompt = "Zhōumò wǒhé péngyouqù shāngchǎng mǎi dōngxi",
-        audioText = "周末我和朋友去商场买东西。",
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "周末 我和 朋友去 商场 买 东西",
+        targetPinyin = "Zhōumò wǒhé péngyouqù shāngchǎng mǎi dōngxi",
+        targetTranslation = "Akhir pekan saya dan teman pergi belanja ke mal.",
         options = listOf(
-            ExerciseOption(id = "u8_s1_p2_q6_o1", text = "Akhir pekan saya dan teman pergi belanja ke mal.", isCorrect = true),
-            ExerciseOption(id = "u8_s1_p2_q6_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
-            ExerciseOption(id = "u8_s1_p2_q6_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
-            ExerciseOption(id = "u8_s1_p2_q6_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+            "Akhir pekan saya dan teman pergi belanja ke mal.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        correctAnswer = "Akhir pekan saya dan teman pergi belanja ke mal."
+        correctAnswer = "Akhir pekan saya dan teman pergi belanja ke mal.",
+        audioToSpeak = "周末我和朋友去商场买东西。"
     ),
     Exercise(
         id = "u8_s1_p2_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        prompt = "Pilih terjemahan yang tepat",
-        hanziPrompt = "那家 小店 卖的 东西 又好又 便宜",
-        pinyinPrompt = "Nàjiā xiǎodiàn màide dōngxi yòuhǎoyòu piányi",
-        audioText = "那家小店卖的东西又好又便宜。",
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "那家 小店 卖的 东西 又好又 便宜",
+        targetPinyin = "Nàjiā xiǎodiàn màide dōngxi yòuhǎoyòu piányi",
+        targetTranslation = "Barang yang dijual toko kecil itu bagus sekaligus murah.",
         options = listOf(
-            ExerciseOption(id = "u8_s1_p2_q7_o1", text = "Barang yang dijual toko kecil itu bagus sekaligus murah.", isCorrect = true),
-            ExerciseOption(id = "u8_s1_p2_q7_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
-            ExerciseOption(id = "u8_s1_p2_q7_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
-            ExerciseOption(id = "u8_s1_p2_q7_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+            "Barang yang dijual toko kecil itu bagus sekaligus murah.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        correctAnswer = "Barang yang dijual toko kecil itu bagus sekaligus murah."
+        correctAnswer = "Barang yang dijual toko kecil itu bagus sekaligus murah.",
+        audioToSpeak = "那家小店卖的东西又好又便宜。"
     ),
     Exercise(
         id = "u8_s1_p2_q8",
         type = ExerciseType.FILL_BLANK,
-        prompt = "Lengkapi terjemahan kalimat: \"Akhir pekan saya dan teman pergi belanja ke mal.\" (arti 卖 = ________)",
-        hanziPrompt = "周末 我和 朋友去 商场 买 东西",
-        pinyinPrompt = "Zhōumò wǒhé péngyouqù shāngchǎng mǎi dōngxi",
-        audioText = "周末我和朋友去商场买东西。",
-        options = listOf(
-            ExerciseOption(id = "u8_s1_p2_q8_o1", text = "menjual", isCorrect = true),
-            ExerciseOption(id = "u8_s1_p2_q8_o2", text = "membeli", isCorrect = false),
-            ExerciseOption(id = "u8_s1_p2_q8_o3", text = "barang", isCorrect = false),
-            ExerciseOption(id = "u8_s1_p2_q8_o4", text = "toko", isCorrect = false)
-        ),
-        correctAnswer = "menjual"
+        title = "Lengkapi terjemahan",
+        targetHanzi = "周末 我和 朋友去 商场 买 东西",
+        targetPinyin = "Zhōumò wǒhé péngyouqù shāngchǎng mǎi dōngxi",
+        targetTranslation = "Akhir pekan saya dan teman pergi belanja ke mal.",
+        sentenceWithBlank = "Akhir pekan saya dan teman pergi belanja ke mal. (arti 卖 = ________)",
+        options = listOf("menjual", "membeli", "barang", "toko"),
+        correctAnswer = "menjual",
+        audioToSpeak = "周末我和朋友去商场买东西。"
     ),
     Exercise(
         id = "u8_s1_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        prompt = "Apa yang Anda dengar?",
-        hanziPrompt = "Akhir pekan saya dan teman pergi belanja ke mal.",
-        audioText = "周末我和朋友去商场买东西。",
-        wordChips = listOf(
-            WordChip(id = "u8_s1_p2_q9_c1", hanzi = "周末", pinyin = "Zhōumò"),
-            WordChip(id = "u8_s1_p2_q9_c2", hanzi = "我和", pinyin = "wǒhé"),
-            WordChip(id = "u8_s1_p2_q9_c3", hanzi = "朋友去", pinyin = "péngyouqù"),
-            WordChip(id = "u8_s1_p2_q9_c4", hanzi = "商场", pinyin = "shāngchǎng"),
-            WordChip(id = "u8_s1_p2_q9_c5", hanzi = "买", pinyin = "mǎi"),
-            WordChip(id = "u8_s1_p2_q9_c6", hanzi = "东西", pinyin = "dōngxi")
-        ),
-        correctOrder = listOf("周末", "我和", "朋友去", "商场", "买", "东西"),
-        correctAnswer = "周末我和朋友去商场买东西"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Akhir pekan saya dan teman pergi belanja ke mal.",
+        targetHanzi = "周末 我和 朋友去 商场 买 东西",
+        targetPinyin = "Zhōumò wǒhé péngyouqù shāngchǎng mǎi dōngxi",
+        wordChips = listOf("周末:Zhōumò", "我和:wǒhé", "朋友去:péngyouqù", "商场:shāngchǎng", "买:mǎi", "东西:dōngxi"),
+        correctAnswer = "周末,我和,朋友去,商场,买,东西",
+        illustrationRes = 0,
+        audioToSpeak = "周末我和朋友去商场买东西。"
     ),
     Exercise(
         id = "u8_s1_p2_q10",
         type = ExerciseType.SENTENCE_BUILDER,
-        prompt = "Susun kalimat Mandarin yang tepat",
-        hanziPrompt = "Barang yang dijual toko kecil itu bagus sekaligus murah.",
-        audioText = "那家小店卖的东西又好又便宜。",
-        wordChips = listOf(
-            WordChip(id = "u8_s1_p2_q10_c1", hanzi = "那家", pinyin = "Nàjiā"),
-            WordChip(id = "u8_s1_p2_q10_c2", hanzi = "小店", pinyin = "xiǎodiàn"),
-            WordChip(id = "u8_s1_p2_q10_c3", hanzi = "卖的", pinyin = "màide"),
-            WordChip(id = "u8_s1_p2_q10_c4", hanzi = "东西", pinyin = "dōngxi"),
-            WordChip(id = "u8_s1_p2_q10_c5", hanzi = "又好又", pinyin = "yòuhǎoyòu"),
-            WordChip(id = "u8_s1_p2_q10_c6", hanzi = "便宜", pinyin = "piányi")
-        ),
-        correctOrder = listOf("那家", "小店", "卖的", "东西", "又好又", "便宜"),
-        correctAnswer = "那家小店卖的东西又好又便宜"
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Barang yang dijual toko kecil itu bagus sekaligus murah.",
+        targetHanzi = "那家 小店 卖的 东西 又好又 便宜",
+        targetPinyin = "Nàjiā xiǎodiàn màide dōngxi yòuhǎoyòu piányi",
+        wordChips = listOf("那家:Nàjiā", "小店:xiǎodiàn", "卖的:màide", "东西:dōngxi", "又好又:yòuhǎoyòu", "便宜:piányi"),
+        correctAnswer = "那家,小店,卖的,东西,又好又,便宜",
+        audioToSpeak = "那家小店卖的东西又好又便宜。"
     )
 )

@@ -12,141 +12,137 @@ val bab3Stage3Part1Exercises = listOf(
     Exercise(
         id = "u3_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
-        prompt = "Pilih gambar yang tepat untuk arti kata ini",
-        hanziPrompt = "五",
-        pinyinPrompt = "wǔ",
-        audioText = "五",
-        options = listOf(
-            ExerciseOption(id = "u3_s3_p1_q1_o1", text = "lima", imageRes = R.drawable.art_work_clipboard, isCorrect = true),
-            ExerciseOption(id = "u3_s3_p1_q1_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
-            ExerciseOption(id = "u3_s3_p1_q1_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
-            ExerciseOption(id = "u3_s3_p1_q1_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
-        ),
-        correctAnswer = "lima"
+        title = "Pilih gambar yang benar",
+        targetHanzi = "五",
+        targetPinyin = "wǔ",
+        targetTranslation = "lima",
+        correctAnswer = "lima",
+        audioToSpeak = "五",
+        pictureOptions = listOf(
+            PictureOption("u3_s3_p1_p1_1", "lima", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u3_s3_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u3_s3_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u3_s3_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
     Exercise(
         id = "u3_s3_p1_q2",
         type = ExerciseType.PICTURE_CHOICE,
-        prompt = "Pilih gambar yang tepat untuk arti kata ini",
-        hanziPrompt = "个",
-        pinyinPrompt = "gè",
-        audioText = "个",
-        options = listOf(
-            ExerciseOption(id = "u3_s3_p1_q2_o1", text = "buah / orang (kata satuan)", imageRes = R.drawable.art_food_cake, isCorrect = true),
-            ExerciseOption(id = "u3_s3_p1_q2_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
-            ExerciseOption(id = "u3_s3_p1_q2_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
-            ExerciseOption(id = "u3_s3_p1_q2_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
-        ),
-        correctAnswer = "buah / orang (kata satuan)"
+        title = "Pilih gambar yang benar",
+        targetHanzi = "个",
+        targetPinyin = "gè",
+        targetTranslation = "buah / orang (kata satuan)",
+        correctAnswer = "buah / orang (kata satuan)",
+        audioToSpeak = "个",
+        pictureOptions = listOf(
+            PictureOption("u3_s3_p1_p2_1", "buah / orang (kata satuan)", "", R.drawable.art_food_cake, true),
+            PictureOption("u3_s3_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u3_s3_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u3_s3_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
     Exercise(
         id = "u3_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
-        prompt = "Pasangkan kosakata Mandarin dengan artinya",
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPair(id = "u3_s3_p1_mp1", left = "五", leftPinyin = "wǔ", right = "lima"),
-            MatchPair(id = "u3_s3_p1_mp2", left = "个", leftPinyin = "gè", right = "buah / orang (kata satuan)"),
-            MatchPair(id = "u3_s3_p1_mp3", left = "一", leftPinyin = "yī", right = "satu"),
-            MatchPair(id = "u3_s3_p1_mp4", left = "二", leftPinyin = "èr", right = "dua")
+            MatchPairItem("u3_s3_p1_q3_1", "五", "wǔ", "lima"),
+            MatchPairItem("u3_s3_p1_q3_2", "个", "gè", "buah / orang (kata satuan)"),
+            MatchPairItem("u3_s3_p1_q3_3", "一", "yī", "satu"),
+            MatchPairItem("u3_s3_p1_q3_4", "二", "èr", "dua")
         )
     ),
     Exercise(
         id = "u3_s3_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
-        prompt = "Ketik pinyin yang tepat",
-        hanziPrompt = "五",
-        pinyinPrompt = "wǔ",
-        audioText = "五",
-        targetWord = "五",
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "lima",
+        sentenceWithBlank = "五 (________)",
+        targetHanzi = "五",
+        targetPinyin = "wǔ",
         correctAnswer = "wu",
-        keyboardKeys = listOf("w", "u")
+        keyboardKeys = listOf("w", "u", "a", "e", "i", "o", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "五"
     ),
     Exercise(
         id = "u3_s3_p1_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
-        prompt = "Ketik pinyin yang tepat",
-        hanziPrompt = "个",
-        pinyinPrompt = "gè",
-        audioText = "个",
-        targetWord = "个",
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "buah / orang (kata satuan)",
+        sentenceWithBlank = "个 (________)",
+        targetHanzi = "个",
+        targetPinyin = "gè",
         correctAnswer = "ge",
-        keyboardKeys = listOf("g", "e")
+        keyboardKeys = listOf("g", "e", "a", "i", "o", "u", "b", "d", "h", "j", "l", "m"),
+        audioToSpeak = "个"
     ),
     Exercise(
         id = "u3_s3_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
-        prompt = "Pilih terjemahan yang tepat",
-        hanziPrompt = "我 买 五 个",
-        pinyinPrompt = "Wǒ mǎi wǔ gè",
-        audioText = "我买五个。",
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我 买 五 个",
+        targetPinyin = "Wǒ mǎi wǔ gè",
+        targetTranslation = "Saya beli lima buah.",
         options = listOf(
-            ExerciseOption(id = "u3_s3_p1_q6_o1", text = "Saya beli lima buah.", isCorrect = true),
-            ExerciseOption(id = "u3_s3_p1_q6_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
-            ExerciseOption(id = "u3_s3_p1_q6_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
-            ExerciseOption(id = "u3_s3_p1_q6_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+            "Saya beli lima buah.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        correctAnswer = "Saya beli lima buah."
+        correctAnswer = "Saya beli lima buah.",
+        audioToSpeak = "我买五个。"
     ),
     Exercise(
         id = "u3_s3_p1_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        prompt = "Pilih terjemahan yang tepat",
-        hanziPrompt = "他 是 一 个 好人",
-        pinyinPrompt = "Tā shì yí gè hǎorén",
-        audioText = "他是一个好人。",
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "他 是 一 个 好人",
+        targetPinyin = "Tā shì yí gè hǎorén",
+        targetTranslation = "Dia adalah orang yang baik.",
         options = listOf(
-            ExerciseOption(id = "u3_s3_p1_q7_o1", text = "Dia adalah orang yang baik.", isCorrect = true),
-            ExerciseOption(id = "u3_s3_p1_q7_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
-            ExerciseOption(id = "u3_s3_p1_q7_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
-            ExerciseOption(id = "u3_s3_p1_q7_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+            "Dia adalah orang yang baik.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        correctAnswer = "Dia adalah orang yang baik."
+        correctAnswer = "Dia adalah orang yang baik.",
+        audioToSpeak = "他是一个好人。"
     ),
     Exercise(
         id = "u3_s3_p1_q8",
         type = ExerciseType.FILL_BLANK,
-        prompt = "Lengkapi terjemahan kalimat: \"Saya beli lima buah.\" (arti 五 = ________)",
-        hanziPrompt = "我 买 五 个",
-        pinyinPrompt = "Wǒ mǎi wǔ gè",
-        audioText = "我买五个。",
-        options = listOf(
-            ExerciseOption(id = "u3_s3_p1_q8_o1", text = "lima", isCorrect = true),
-            ExerciseOption(id = "u3_s3_p1_q8_o2", text = "satu", isCorrect = false),
-            ExerciseOption(id = "u3_s3_p1_q8_o3", text = "dua", isCorrect = false),
-            ExerciseOption(id = "u3_s3_p1_q8_o4", text = "tiga", isCorrect = false)
-        ),
-        correctAnswer = "lima"
+        title = "Lengkapi terjemahan",
+        targetHanzi = "我 买 五 个",
+        targetPinyin = "Wǒ mǎi wǔ gè",
+        targetTranslation = "Saya beli lima buah.",
+        sentenceWithBlank = "Saya beli lima buah. (arti 五 = ________)",
+        options = listOf("lima", "satu", "dua", "tiga"),
+        correctAnswer = "lima",
+        audioToSpeak = "我买五个。"
     ),
     Exercise(
         id = "u3_s3_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        prompt = "Apa yang Anda dengar?",
-        hanziPrompt = "Saya beli lima buah.",
-        audioText = "我买五个。",
-        wordChips = listOf(
-            WordChip(id = "u3_s3_p1_q9_c1", hanzi = "我", pinyin = "Wǒ"),
-            WordChip(id = "u3_s3_p1_q9_c2", hanzi = "买", pinyin = "mǎi"),
-            WordChip(id = "u3_s3_p1_q9_c3", hanzi = "五", pinyin = "wǔ"),
-            WordChip(id = "u3_s3_p1_q9_c4", hanzi = "个", pinyin = "gè")
-        ),
-        correctOrder = listOf("我", "买", "五", "个"),
-        correctAnswer = "我买五个"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Saya beli lima buah.",
+        targetHanzi = "我 买 五 个",
+        targetPinyin = "Wǒ mǎi wǔ gè",
+        wordChips = listOf("我:Wǒ", "买:mǎi", "五:wǔ", "个:gè"),
+        correctAnswer = "我,买,五,个",
+        illustrationRes = 0,
+        audioToSpeak = "我买五个。"
     ),
     Exercise(
         id = "u3_s3_p1_q10",
         type = ExerciseType.SENTENCE_BUILDER,
-        prompt = "Susun kalimat Mandarin yang tepat",
-        hanziPrompt = "Dia adalah orang yang baik.",
-        audioText = "他是一个好人。",
-        wordChips = listOf(
-            WordChip(id = "u3_s3_p1_q10_c1", hanzi = "他", pinyin = "Tā"),
-            WordChip(id = "u3_s3_p1_q10_c2", hanzi = "是", pinyin = "shì"),
-            WordChip(id = "u3_s3_p1_q10_c3", hanzi = "一", pinyin = "yí"),
-            WordChip(id = "u3_s3_p1_q10_c4", hanzi = "个", pinyin = "gè"),
-            WordChip(id = "u3_s3_p1_q10_c5", hanzi = "好人", pinyin = "hǎorén")
-        ),
-        correctOrder = listOf("他", "是", "一", "个", "好人"),
-        correctAnswer = "他是一个好人"
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Dia adalah orang yang baik.",
+        targetHanzi = "他 是 一 个 好人",
+        targetPinyin = "Tā shì yí gè hǎorén",
+        wordChips = listOf("他:Tā", "是:shì", "一:yí", "个:gè", "好人:hǎorén"),
+        correctAnswer = "他,是,一,个,好人",
+        audioToSpeak = "他是一个好人。"
     )
 )
 
@@ -154,143 +150,136 @@ val bab3Stage3Part2Exercises = listOf(
     Exercise(
         id = "u3_s3_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
-        prompt = "Pilih gambar yang tepat untuk arti kata ini",
-        hanziPrompt = "五",
-        pinyinPrompt = "wǔ",
-        audioText = "五",
-        options = listOf(
-            ExerciseOption(id = "u3_s3_p2_q1_o1", text = "lima", imageRes = R.drawable.art_tour_travel, isCorrect = true),
-            ExerciseOption(id = "u3_s3_p2_q1_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
-            ExerciseOption(id = "u3_s3_p2_q1_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
-            ExerciseOption(id = "u3_s3_p2_q1_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
-        ),
-        correctAnswer = "lima"
+        title = "Pilih gambar yang benar",
+        targetHanzi = "五",
+        targetPinyin = "wǔ",
+        targetTranslation = "lima",
+        correctAnswer = "lima",
+        audioToSpeak = "五",
+        pictureOptions = listOf(
+            PictureOption("u3_s3_p2_p1_1", "lima", "", R.drawable.art_tour_travel, true),
+            PictureOption("u3_s3_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u3_s3_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u3_s3_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
     Exercise(
         id = "u3_s3_p2_q2",
         type = ExerciseType.PICTURE_CHOICE,
-        prompt = "Pilih gambar yang tepat untuk arti kata ini",
-        hanziPrompt = "个",
-        pinyinPrompt = "gè",
-        audioText = "个",
-        options = listOf(
-            ExerciseOption(id = "u3_s3_p2_q2_o1", text = "buah / orang (kata satuan)", imageRes = R.drawable.art_food_cake, isCorrect = true),
-            ExerciseOption(id = "u3_s3_p2_q2_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
-            ExerciseOption(id = "u3_s3_p2_q2_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
-            ExerciseOption(id = "u3_s3_p2_q2_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
-        ),
-        correctAnswer = "buah / orang (kata satuan)"
+        title = "Pilih gambar yang benar",
+        targetHanzi = "个",
+        targetPinyin = "gè",
+        targetTranslation = "buah / orang (kata satuan)",
+        correctAnswer = "buah / orang (kata satuan)",
+        audioToSpeak = "个",
+        pictureOptions = listOf(
+            PictureOption("u3_s3_p2_p2_1", "buah / orang (kata satuan)", "", R.drawable.art_food_cake, true),
+            PictureOption("u3_s3_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u3_s3_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u3_s3_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
     Exercise(
         id = "u3_s3_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
-        prompt = "Pasangkan kosakata Mandarin dengan artinya",
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPair(id = "u3_s3_p2_mp1", left = "五", leftPinyin = "wǔ", right = "lima"),
-            MatchPair(id = "u3_s3_p2_mp2", left = "个", leftPinyin = "gè", right = "buah / orang (kata satuan)"),
-            MatchPair(id = "u3_s3_p2_mp3", left = "一", leftPinyin = "yī", right = "satu"),
-            MatchPair(id = "u3_s3_p2_mp4", left = "二", leftPinyin = "èr", right = "dua")
+            MatchPairItem("u3_s3_p2_q3_1", "五", "wǔ", "lima"),
+            MatchPairItem("u3_s3_p2_q3_2", "个", "gè", "buah / orang (kata satuan)"),
+            MatchPairItem("u3_s3_p2_q3_3", "一", "yī", "satu"),
+            MatchPairItem("u3_s3_p2_q3_4", "二", "èr", "dua")
         )
     ),
     Exercise(
         id = "u3_s3_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
-        prompt = "Ketik pinyin yang tepat",
-        hanziPrompt = "五",
-        pinyinPrompt = "wǔ",
-        audioText = "五",
-        targetWord = "五",
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "lima",
+        sentenceWithBlank = "五 (________)",
+        targetHanzi = "五",
+        targetPinyin = "wǔ",
         correctAnswer = "wu",
-        keyboardKeys = listOf("w", "u")
+        keyboardKeys = listOf("w", "u", "a", "e", "i", "o", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "五"
     ),
     Exercise(
         id = "u3_s3_p2_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
-        prompt = "Ketik pinyin yang tepat",
-        hanziPrompt = "个",
-        pinyinPrompt = "gè",
-        audioText = "个",
-        targetWord = "个",
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "buah / orang (kata satuan)",
+        sentenceWithBlank = "个 (________)",
+        targetHanzi = "个",
+        targetPinyin = "gè",
         correctAnswer = "ge",
-        keyboardKeys = listOf("g", "e")
+        keyboardKeys = listOf("g", "e", "a", "i", "o", "u", "b", "d", "h", "j", "l", "m"),
+        audioToSpeak = "个"
     ),
     Exercise(
         id = "u3_s3_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
-        prompt = "Pilih terjemahan yang tepat",
-        hanziPrompt = "请帮 我 拿 五 个 苹果",
-        pinyinPrompt = "Qǐngbāng wǒ ná wǔ gè píngguǒ",
-        audioText = "请帮我拿五个苹果。",
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "请帮 我 拿 五 个 苹果",
+        targetPinyin = "Qǐngbāng wǒ ná wǔ gè píngguǒ",
+        targetTranslation = "Tolong ambilkan saya lima buah apel.",
         options = listOf(
-            ExerciseOption(id = "u3_s3_p2_q6_o1", text = "Tolong ambilkan saya lima buah apel.", isCorrect = true),
-            ExerciseOption(id = "u3_s3_p2_q6_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
-            ExerciseOption(id = "u3_s3_p2_q6_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
-            ExerciseOption(id = "u3_s3_p2_q6_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+            "Tolong ambilkan saya lima buah apel.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        correctAnswer = "Tolong ambilkan saya lima buah apel."
+        correctAnswer = "Tolong ambilkan saya lima buah apel.",
+        audioToSpeak = "请帮我拿五个苹果。"
     ),
     Exercise(
         id = "u3_s3_p2_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        prompt = "Pilih terjemahan yang tepat",
-        hanziPrompt = "我们 宿舍 一共 住着 五个 人",
-        pinyinPrompt = "Wǒmen sùshè yígòng zhùzhe wǔgè rén",
-        audioText = "我们宿舍一共住着五个人。",
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我们 宿舍 一共 住着 五个 人",
+        targetPinyin = "Wǒmen sùshè yígòng zhùzhe wǔgè rén",
+        targetTranslation = "Di asrama kami total tinggal lima orang.",
         options = listOf(
-            ExerciseOption(id = "u3_s3_p2_q7_o1", text = "Di asrama kami total tinggal lima orang.", isCorrect = true),
-            ExerciseOption(id = "u3_s3_p2_q7_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
-            ExerciseOption(id = "u3_s3_p2_q7_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
-            ExerciseOption(id = "u3_s3_p2_q7_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+            "Di asrama kami total tinggal lima orang.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        correctAnswer = "Di asrama kami total tinggal lima orang."
+        correctAnswer = "Di asrama kami total tinggal lima orang.",
+        audioToSpeak = "我们宿舍一共住着五个人。"
     ),
     Exercise(
         id = "u3_s3_p2_q8",
         type = ExerciseType.FILL_BLANK,
-        prompt = "Lengkapi terjemahan kalimat: \"Tolong ambilkan saya lima buah apel.\" (arti 五 = ________)",
-        hanziPrompt = "请帮 我 拿 五 个 苹果",
-        pinyinPrompt = "Qǐngbāng wǒ ná wǔ gè píngguǒ",
-        audioText = "请帮我拿五个苹果。",
-        options = listOf(
-            ExerciseOption(id = "u3_s3_p2_q8_o1", text = "lima", isCorrect = true),
-            ExerciseOption(id = "u3_s3_p2_q8_o2", text = "satu", isCorrect = false),
-            ExerciseOption(id = "u3_s3_p2_q8_o3", text = "dua", isCorrect = false),
-            ExerciseOption(id = "u3_s3_p2_q8_o4", text = "tiga", isCorrect = false)
-        ),
-        correctAnswer = "lima"
+        title = "Lengkapi terjemahan",
+        targetHanzi = "请帮 我 拿 五 个 苹果",
+        targetPinyin = "Qǐngbāng wǒ ná wǔ gè píngguǒ",
+        targetTranslation = "Tolong ambilkan saya lima buah apel.",
+        sentenceWithBlank = "Tolong ambilkan saya lima buah apel. (arti 五 = ________)",
+        options = listOf("lima", "satu", "dua", "tiga"),
+        correctAnswer = "lima",
+        audioToSpeak = "请帮我拿五个苹果。"
     ),
     Exercise(
         id = "u3_s3_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        prompt = "Apa yang Anda dengar?",
-        hanziPrompt = "Tolong ambilkan saya lima buah apel.",
-        audioText = "请帮我拿五个苹果。",
-        wordChips = listOf(
-            WordChip(id = "u3_s3_p2_q9_c1", hanzi = "请帮", pinyin = "Qǐngbāng"),
-            WordChip(id = "u3_s3_p2_q9_c2", hanzi = "我", pinyin = "wǒ"),
-            WordChip(id = "u3_s3_p2_q9_c3", hanzi = "拿", pinyin = "ná"),
-            WordChip(id = "u3_s3_p2_q9_c4", hanzi = "五", pinyin = "wǔ"),
-            WordChip(id = "u3_s3_p2_q9_c5", hanzi = "个", pinyin = "gè"),
-            WordChip(id = "u3_s3_p2_q9_c6", hanzi = "苹果", pinyin = "píngguǒ")
-        ),
-        correctOrder = listOf("请帮", "我", "拿", "五", "个", "苹果"),
-        correctAnswer = "请帮我拿五个苹果"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Tolong ambilkan saya lima buah apel.",
+        targetHanzi = "请帮 我 拿 五 个 苹果",
+        targetPinyin = "Qǐngbāng wǒ ná wǔ gè píngguǒ",
+        wordChips = listOf("请帮:Qǐngbāng", "我:wǒ", "拿:ná", "五:wǔ", "个:gè", "苹果:píngguǒ"),
+        correctAnswer = "请帮,我,拿,五,个,苹果",
+        illustrationRes = 0,
+        audioToSpeak = "请帮我拿五个苹果。"
     ),
     Exercise(
         id = "u3_s3_p2_q10",
         type = ExerciseType.SENTENCE_BUILDER,
-        prompt = "Susun kalimat Mandarin yang tepat",
-        hanziPrompt = "Di asrama kami total tinggal lima orang.",
-        audioText = "我们宿舍一共住着五个人。",
-        wordChips = listOf(
-            WordChip(id = "u3_s3_p2_q10_c1", hanzi = "我们", pinyin = "Wǒmen"),
-            WordChip(id = "u3_s3_p2_q10_c2", hanzi = "宿舍", pinyin = "sùshè"),
-            WordChip(id = "u3_s3_p2_q10_c3", hanzi = "一共", pinyin = "yígòng"),
-            WordChip(id = "u3_s3_p2_q10_c4", hanzi = "住着", pinyin = "zhùzhe"),
-            WordChip(id = "u3_s3_p2_q10_c5", hanzi = "五个", pinyin = "wǔgè"),
-            WordChip(id = "u3_s3_p2_q10_c6", hanzi = "人", pinyin = "rén")
-        ),
-        correctOrder = listOf("我们", "宿舍", "一共", "住着", "五个", "人"),
-        correctAnswer = "我们宿舍一共住着五个人"
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Di asrama kami total tinggal lima orang.",
+        targetHanzi = "我们 宿舍 一共 住着 五个 人",
+        targetPinyin = "Wǒmen sùshè yígòng zhùzhe wǔgè rén",
+        wordChips = listOf("我们:Wǒmen", "宿舍:sùshè", "一共:yígòng", "住着:zhùzhe", "五个:wǔgè", "人:rén"),
+        correctAnswer = "我们,宿舍,一共,住着,五个,人",
+        audioToSpeak = "我们宿舍一共住着五个人。"
     )
 )

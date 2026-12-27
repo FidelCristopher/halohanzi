@@ -12,140 +12,137 @@ val bab11Stage1Part1Exercises = listOf(
     Exercise(
         id = "u11_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
-        prompt = "Pilih gambar yang tepat untuk arti kata ini",
-        hanziPrompt = "学校",
-        pinyinPrompt = "xuéxiào",
-        audioText = "学校",
-        options = listOf(
-            ExerciseOption(id = "u11_s1_p1_q1_o1", text = "sekolah", imageRes = R.drawable.art_edu_school, isCorrect = true),
-            ExerciseOption(id = "u11_s1_p1_q1_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
-            ExerciseOption(id = "u11_s1_p1_q1_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
-            ExerciseOption(id = "u11_s1_p1_q1_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
-        ),
-        correctAnswer = "sekolah"
+        title = "Pilih gambar yang benar",
+        targetHanzi = "学校",
+        targetPinyin = "xuéxiào",
+        targetTranslation = "sekolah",
+        correctAnswer = "sekolah",
+        audioToSpeak = "学校",
+        pictureOptions = listOf(
+            PictureOption("u11_s1_p1_p1_1", "sekolah", "", R.drawable.art_edu_school, true),
+            PictureOption("u11_s1_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u11_s1_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u11_s1_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
     Exercise(
         id = "u11_s1_p1_q2",
         type = ExerciseType.PICTURE_CHOICE,
-        prompt = "Pilih gambar yang tepat untuk arti kata ini",
-        hanziPrompt = "小学",
-        pinyinPrompt = "xiǎoxué",
-        audioText = "小学",
-        options = listOf(
-            ExerciseOption(id = "u11_s1_p1_q2_o1", text = "sekolah dasar (SD)", imageRes = R.drawable.art_edu_school, isCorrect = true),
-            ExerciseOption(id = "u11_s1_p1_q2_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
-            ExerciseOption(id = "u11_s1_p1_q2_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
-            ExerciseOption(id = "u11_s1_p1_q2_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
-        ),
-        correctAnswer = "sekolah dasar (SD)"
+        title = "Pilih gambar yang benar",
+        targetHanzi = "小学",
+        targetPinyin = "xiǎoxué",
+        targetTranslation = "sekolah dasar (SD)",
+        correctAnswer = "sekolah dasar (SD)",
+        audioToSpeak = "小学",
+        pictureOptions = listOf(
+            PictureOption("u11_s1_p1_p2_1", "sekolah dasar (SD)", "", R.drawable.art_edu_school, true),
+            PictureOption("u11_s1_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u11_s1_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u11_s1_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
     Exercise(
         id = "u11_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
-        prompt = "Pasangkan kosakata Mandarin dengan artinya",
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPair(id = "u11_s1_p1_mp1", left = "学校", leftPinyin = "xuéxiào", right = "sekolah"),
-            MatchPair(id = "u11_s1_p1_mp2", left = "小学", leftPinyin = "xiǎoxué", right = "sekolah dasar (SD)"),
-            MatchPair(id = "u11_s1_p1_mp3", left = "中学", leftPinyin = "zhōngxué", right = "sekolah menengah"),
-            MatchPair(id = "u11_s1_p1_mp4", left = "大学", leftPinyin = "dàxué", right = "universitas")
+            MatchPairItem("u11_s1_p1_q3_1", "学校", "xuéxiào", "sekolah"),
+            MatchPairItem("u11_s1_p1_q3_2", "小学", "xiǎoxué", "sekolah dasar (SD)"),
+            MatchPairItem("u11_s1_p1_q3_3", "中学", "zhōngxué", "sekolah menengah"),
+            MatchPairItem("u11_s1_p1_q3_4", "大学", "dàxué", "universitas")
         )
     ),
     Exercise(
         id = "u11_s1_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
-        prompt = "Ketik pinyin yang tepat",
-        hanziPrompt = "学校",
-        pinyinPrompt = "xuéxiào",
-        audioText = "学校",
-        targetWord = "学校",
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "sekolah",
+        sentenceWithBlank = "学校 (________)",
+        targetHanzi = "学校",
+        targetPinyin = "xuéxiào",
         correctAnswer = "xuexiao",
-        keyboardKeys = listOf("x", "u", "e", "x", "i", "a", "o")
+        keyboardKeys = listOf("x", "u", "e", "i", "a", "o", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "学校"
     ),
     Exercise(
         id = "u11_s1_p1_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
-        prompt = "Ketik pinyin yang tepat",
-        hanziPrompt = "小学",
-        pinyinPrompt = "xiǎoxué",
-        audioText = "小学",
-        targetWord = "小学",
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "sekolah dasar (SD)",
+        sentenceWithBlank = "小学 (________)",
+        targetHanzi = "小学",
+        targetPinyin = "xiǎoxué",
         correctAnswer = "xiaoxue",
-        keyboardKeys = listOf("x", "i", "a", "o", "x", "u", "e")
+        keyboardKeys = listOf("x", "i", "a", "o", "u", "e", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "小学"
     ),
     Exercise(
         id = "u11_s1_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
-        prompt = "Pilih terjemahan yang tepat",
-        hanziPrompt = "我们 学校 很 漂亮",
-        pinyinPrompt = "Wǒmen xuéxiào hěn piàoliang",
-        audioText = "我们学校很漂亮。",
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我们 学校 很 漂亮",
+        targetPinyin = "Wǒmen xuéxiào hěn piàoliang",
+        targetTranslation = "Sekolah kami sangat indah.",
         options = listOf(
-            ExerciseOption(id = "u11_s1_p1_q6_o1", text = "Sekolah kami sangat indah.", isCorrect = true),
-            ExerciseOption(id = "u11_s1_p1_q6_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
-            ExerciseOption(id = "u11_s1_p1_q6_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
-            ExerciseOption(id = "u11_s1_p1_q6_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+            "Sekolah kami sangat indah.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        correctAnswer = "Sekolah kami sangat indah."
+        correctAnswer = "Sekolah kami sangat indah.",
+        audioToSpeak = "我们学校很漂亮。"
     ),
     Exercise(
         id = "u11_s1_p1_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        prompt = "Pilih terjemahan yang tepat",
-        hanziPrompt = "弟弟 正在 上 小学",
-        pinyinPrompt = "Dìdi zhèngzài shàng xiǎoxué",
-        audioText = "弟弟正在上小学。",
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "弟弟 正在 上 小学",
+        targetPinyin = "Dìdi zhèngzài shàng xiǎoxué",
+        targetTranslation = "Adik laki-laki sedang bersekolah di SD.",
         options = listOf(
-            ExerciseOption(id = "u11_s1_p1_q7_o1", text = "Adik laki-laki sedang bersekolah di SD.", isCorrect = true),
-            ExerciseOption(id = "u11_s1_p1_q7_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
-            ExerciseOption(id = "u11_s1_p1_q7_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
-            ExerciseOption(id = "u11_s1_p1_q7_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+            "Adik laki-laki sedang bersekolah di SD.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        correctAnswer = "Adik laki-laki sedang bersekolah di SD."
+        correctAnswer = "Adik laki-laki sedang bersekolah di SD.",
+        audioToSpeak = "弟弟正在上小学。"
     ),
     Exercise(
         id = "u11_s1_p1_q8",
         type = ExerciseType.FILL_BLANK,
-        prompt = "Lengkapi terjemahan kalimat: \"Sekolah kami sangat indah.\" (arti 学校 = ________)",
-        hanziPrompt = "我们 学校 很 漂亮",
-        pinyinPrompt = "Wǒmen xuéxiào hěn piàoliang",
-        audioText = "我们学校很漂亮。",
-        options = listOf(
-            ExerciseOption(id = "u11_s1_p1_q8_o1", text = "sekolah", isCorrect = true),
-            ExerciseOption(id = "u11_s1_p1_q8_o2", text = "sekolah dasar (SD)", isCorrect = false),
-            ExerciseOption(id = "u11_s1_p1_q8_o3", text = "sekolah menengah", isCorrect = false),
-            ExerciseOption(id = "u11_s1_p1_q8_o4", text = "universitas", isCorrect = false)
-        ),
-        correctAnswer = "sekolah"
+        title = "Lengkapi terjemahan",
+        targetHanzi = "我们 学校 很 漂亮",
+        targetPinyin = "Wǒmen xuéxiào hěn piàoliang",
+        targetTranslation = "Sekolah kami sangat indah.",
+        sentenceWithBlank = "Sekolah kami sangat indah. (arti 学校 = ________)",
+        options = listOf("sekolah", "sekolah dasar (SD)", "sekolah menengah", "universitas"),
+        correctAnswer = "sekolah",
+        audioToSpeak = "我们学校很漂亮。"
     ),
     Exercise(
         id = "u11_s1_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        prompt = "Apa yang Anda dengar?",
-        hanziPrompt = "Sekolah kami sangat indah.",
-        audioText = "我们学校很漂亮。",
-        wordChips = listOf(
-            WordChip(id = "u11_s1_p1_q9_c1", hanzi = "我们", pinyin = "Wǒmen"),
-            WordChip(id = "u11_s1_p1_q9_c2", hanzi = "学校", pinyin = "xuéxiào"),
-            WordChip(id = "u11_s1_p1_q9_c3", hanzi = "很", pinyin = "hěn"),
-            WordChip(id = "u11_s1_p1_q9_c4", hanzi = "漂亮", pinyin = "piàoliang")
-        ),
-        correctOrder = listOf("我们", "学校", "很", "漂亮"),
-        correctAnswer = "我们学校很漂亮"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Sekolah kami sangat indah.",
+        targetHanzi = "我们 学校 很 漂亮",
+        targetPinyin = "Wǒmen xuéxiào hěn piàoliang",
+        wordChips = listOf("我们:Wǒmen", "学校:xuéxiào", "很:hěn", "漂亮:piàoliang"),
+        correctAnswer = "我们,学校,很,漂亮",
+        illustrationRes = 0,
+        audioToSpeak = "我们学校很漂亮。"
     ),
     Exercise(
         id = "u11_s1_p1_q10",
         type = ExerciseType.SENTENCE_BUILDER,
-        prompt = "Susun kalimat Mandarin yang tepat",
-        hanziPrompt = "Adik laki-laki sedang bersekolah di SD.",
-        audioText = "弟弟正在上小学。",
-        wordChips = listOf(
-            WordChip(id = "u11_s1_p1_q10_c1", hanzi = "弟弟", pinyin = "Dìdi"),
-            WordChip(id = "u11_s1_p1_q10_c2", hanzi = "正在", pinyin = "zhèngzài"),
-            WordChip(id = "u11_s1_p1_q10_c3", hanzi = "上", pinyin = "shàng"),
-            WordChip(id = "u11_s1_p1_q10_c4", hanzi = "小学", pinyin = "xiǎoxué")
-        ),
-        correctOrder = listOf("弟弟", "正在", "上", "小学"),
-        correctAnswer = "弟弟正在上小学"
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Adik laki-laki sedang bersekolah di SD.",
+        targetHanzi = "弟弟 正在 上 小学",
+        targetPinyin = "Dìdi zhèngzài shàng xiǎoxué",
+        wordChips = listOf("弟弟:Dìdi", "正在:zhèngzài", "上:shàng", "小学:xiǎoxué"),
+        correctAnswer = "弟弟,正在,上,小学",
+        audioToSpeak = "弟弟正在上小学。"
     )
 )
 
@@ -153,143 +150,136 @@ val bab11Stage1Part2Exercises = listOf(
     Exercise(
         id = "u11_s1_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
-        prompt = "Pilih gambar yang tepat untuk arti kata ini",
-        hanziPrompt = "学校",
-        pinyinPrompt = "xuéxiào",
-        audioText = "学校",
-        options = listOf(
-            ExerciseOption(id = "u11_s1_p2_q1_o1", text = "sekolah", imageRes = R.drawable.art_edu_school, isCorrect = true),
-            ExerciseOption(id = "u11_s1_p2_q1_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
-            ExerciseOption(id = "u11_s1_p2_q1_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
-            ExerciseOption(id = "u11_s1_p2_q1_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
-        ),
-        correctAnswer = "sekolah"
+        title = "Pilih gambar yang benar",
+        targetHanzi = "学校",
+        targetPinyin = "xuéxiào",
+        targetTranslation = "sekolah",
+        correctAnswer = "sekolah",
+        audioToSpeak = "学校",
+        pictureOptions = listOf(
+            PictureOption("u11_s1_p2_p1_1", "sekolah", "", R.drawable.art_edu_school, true),
+            PictureOption("u11_s1_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u11_s1_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u11_s1_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
     Exercise(
         id = "u11_s1_p2_q2",
         type = ExerciseType.PICTURE_CHOICE,
-        prompt = "Pilih gambar yang tepat untuk arti kata ini",
-        hanziPrompt = "小学",
-        pinyinPrompt = "xiǎoxué",
-        audioText = "小学",
-        options = listOf(
-            ExerciseOption(id = "u11_s1_p2_q2_o1", text = "sekolah dasar (SD)", imageRes = R.drawable.art_edu_school, isCorrect = true),
-            ExerciseOption(id = "u11_s1_p2_q2_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
-            ExerciseOption(id = "u11_s1_p2_q2_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
-            ExerciseOption(id = "u11_s1_p2_q2_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
-        ),
-        correctAnswer = "sekolah dasar (SD)"
+        title = "Pilih gambar yang benar",
+        targetHanzi = "小学",
+        targetPinyin = "xiǎoxué",
+        targetTranslation = "sekolah dasar (SD)",
+        correctAnswer = "sekolah dasar (SD)",
+        audioToSpeak = "小学",
+        pictureOptions = listOf(
+            PictureOption("u11_s1_p2_p2_1", "sekolah dasar (SD)", "", R.drawable.art_edu_school, true),
+            PictureOption("u11_s1_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u11_s1_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u11_s1_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
     Exercise(
         id = "u11_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
-        prompt = "Pasangkan kosakata Mandarin dengan artinya",
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPair(id = "u11_s1_p2_mp1", left = "学校", leftPinyin = "xuéxiào", right = "sekolah"),
-            MatchPair(id = "u11_s1_p2_mp2", left = "小学", leftPinyin = "xiǎoxué", right = "sekolah dasar (SD)"),
-            MatchPair(id = "u11_s1_p2_mp3", left = "中学", leftPinyin = "zhōngxué", right = "sekolah menengah"),
-            MatchPair(id = "u11_s1_p2_mp4", left = "大学", leftPinyin = "dàxué", right = "universitas")
+            MatchPairItem("u11_s1_p2_q3_1", "学校", "xuéxiào", "sekolah"),
+            MatchPairItem("u11_s1_p2_q3_2", "小学", "xiǎoxué", "sekolah dasar (SD)"),
+            MatchPairItem("u11_s1_p2_q3_3", "中学", "zhōngxué", "sekolah menengah"),
+            MatchPairItem("u11_s1_p2_q3_4", "大学", "dàxué", "universitas")
         )
     ),
     Exercise(
         id = "u11_s1_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
-        prompt = "Ketik pinyin yang tepat",
-        hanziPrompt = "学校",
-        pinyinPrompt = "xuéxiào",
-        audioText = "学校",
-        targetWord = "学校",
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "sekolah",
+        sentenceWithBlank = "学校 (________)",
+        targetHanzi = "学校",
+        targetPinyin = "xuéxiào",
         correctAnswer = "xuexiao",
-        keyboardKeys = listOf("x", "u", "e", "x", "i", "a", "o")
+        keyboardKeys = listOf("x", "u", "e", "i", "a", "o", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "学校"
     ),
     Exercise(
         id = "u11_s1_p2_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
-        prompt = "Ketik pinyin yang tepat",
-        hanziPrompt = "小学",
-        pinyinPrompt = "xiǎoxué",
-        audioText = "小学",
-        targetWord = "小学",
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "sekolah dasar (SD)",
+        sentenceWithBlank = "小学 (________)",
+        targetHanzi = "小学",
+        targetPinyin = "xiǎoxué",
         correctAnswer = "xiaoxue",
-        keyboardKeys = listOf("x", "i", "a", "o", "x", "u", "e")
+        keyboardKeys = listOf("x", "i", "a", "o", "u", "e", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "小学"
     ),
     Exercise(
         id = "u11_s1_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
-        prompt = "Pilih terjemahan yang tepat",
-        hanziPrompt = "学校 操场 上有 很多 学生 跑步",
-        pinyinPrompt = "Xuéxiào cāochǎng shàngyǒu hěnduō xuéshēng pǎobù",
-        audioText = "学校操场上有很多学生跑步。",
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "学校 操场 上有 很多 学生 跑步",
+        targetPinyin = "Xuéxiào cāochǎng shàngyǒu hěnduō xuéshēng pǎobù",
+        targetTranslation = "Di lapangan sekolah ada banyak siswa berlari.",
         options = listOf(
-            ExerciseOption(id = "u11_s1_p2_q6_o1", text = "Di lapangan sekolah ada banyak siswa berlari.", isCorrect = true),
-            ExerciseOption(id = "u11_s1_p2_q6_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
-            ExerciseOption(id = "u11_s1_p2_q6_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
-            ExerciseOption(id = "u11_s1_p2_q6_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+            "Di lapangan sekolah ada banyak siswa berlari.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        correctAnswer = "Di lapangan sekolah ada banyak siswa berlari."
+        correctAnswer = "Di lapangan sekolah ada banyak siswa berlari.",
+        audioToSpeak = "学校操场上有很多学生跑步。"
     ),
     Exercise(
         id = "u11_s1_p2_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        prompt = "Pilih terjemahan yang tepat",
-        hanziPrompt = "这所 小学 离 我家 很 近",
-        pinyinPrompt = "Zhèsuǒ xiǎoxué lí wǒjiā hěn jìn",
-        audioText = "这所小学离我家很近。",
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这所 小学 离 我家 很 近",
+        targetPinyin = "Zhèsuǒ xiǎoxué lí wǒjiā hěn jìn",
+        targetTranslation = "SD ini sangat dekat dari rumah saya.",
         options = listOf(
-            ExerciseOption(id = "u11_s1_p2_q7_o1", text = "SD ini sangat dekat dari rumah saya.", isCorrect = true),
-            ExerciseOption(id = "u11_s1_p2_q7_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
-            ExerciseOption(id = "u11_s1_p2_q7_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
-            ExerciseOption(id = "u11_s1_p2_q7_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+            "SD ini sangat dekat dari rumah saya.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        correctAnswer = "SD ini sangat dekat dari rumah saya."
+        correctAnswer = "SD ini sangat dekat dari rumah saya.",
+        audioToSpeak = "这所小学离我家很近。"
     ),
     Exercise(
         id = "u11_s1_p2_q8",
         type = ExerciseType.FILL_BLANK,
-        prompt = "Lengkapi terjemahan kalimat: \"Di lapangan sekolah ada banyak siswa berlari.\" (arti 学校 = ________)",
-        hanziPrompt = "学校 操场 上有 很多 学生 跑步",
-        pinyinPrompt = "Xuéxiào cāochǎng shàngyǒu hěnduō xuéshēng pǎobù",
-        audioText = "学校操场上有很多学生跑步。",
-        options = listOf(
-            ExerciseOption(id = "u11_s1_p2_q8_o1", text = "sekolah", isCorrect = true),
-            ExerciseOption(id = "u11_s1_p2_q8_o2", text = "sekolah dasar (SD)", isCorrect = false),
-            ExerciseOption(id = "u11_s1_p2_q8_o3", text = "sekolah menengah", isCorrect = false),
-            ExerciseOption(id = "u11_s1_p2_q8_o4", text = "universitas", isCorrect = false)
-        ),
-        correctAnswer = "sekolah"
+        title = "Lengkapi terjemahan",
+        targetHanzi = "学校 操场 上有 很多 学生 跑步",
+        targetPinyin = "Xuéxiào cāochǎng shàngyǒu hěnduō xuéshēng pǎobù",
+        targetTranslation = "Di lapangan sekolah ada banyak siswa berlari.",
+        sentenceWithBlank = "Di lapangan sekolah ada banyak siswa berlari. (arti 学校 = ________)",
+        options = listOf("sekolah", "sekolah dasar (SD)", "sekolah menengah", "universitas"),
+        correctAnswer = "sekolah",
+        audioToSpeak = "学校操场上有很多学生跑步。"
     ),
     Exercise(
         id = "u11_s1_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        prompt = "Apa yang Anda dengar?",
-        hanziPrompt = "Di lapangan sekolah ada banyak siswa berlari.",
-        audioText = "学校操场上有很多学生跑步。",
-        wordChips = listOf(
-            WordChip(id = "u11_s1_p2_q9_c1", hanzi = "学校", pinyin = "Xuéxiào"),
-            WordChip(id = "u11_s1_p2_q9_c2", hanzi = "操场", pinyin = "cāochǎng"),
-            WordChip(id = "u11_s1_p2_q9_c3", hanzi = "上有", pinyin = "shàngyǒu"),
-            WordChip(id = "u11_s1_p2_q9_c4", hanzi = "很多", pinyin = "hěnduō"),
-            WordChip(id = "u11_s1_p2_q9_c5", hanzi = "学生", pinyin = "xuéshēng"),
-            WordChip(id = "u11_s1_p2_q9_c6", hanzi = "跑步", pinyin = "pǎobù")
-        ),
-        correctOrder = listOf("学校", "操场", "上有", "很多", "学生", "跑步"),
-        correctAnswer = "学校操场上有很多学生跑步"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Di lapangan sekolah ada banyak siswa berlari.",
+        targetHanzi = "学校 操场 上有 很多 学生 跑步",
+        targetPinyin = "Xuéxiào cāochǎng shàngyǒu hěnduō xuéshēng pǎobù",
+        wordChips = listOf("学校:Xuéxiào", "操场:cāochǎng", "上有:shàngyǒu", "很多:hěnduō", "学生:xuéshēng", "跑步:pǎobù"),
+        correctAnswer = "学校,操场,上有,很多,学生,跑步",
+        illustrationRes = 0,
+        audioToSpeak = "学校操场上有很多学生跑步。"
     ),
     Exercise(
         id = "u11_s1_p2_q10",
         type = ExerciseType.SENTENCE_BUILDER,
-        prompt = "Susun kalimat Mandarin yang tepat",
-        hanziPrompt = "SD ini sangat dekat dari rumah saya.",
-        audioText = "这所小学离我家很近。",
-        wordChips = listOf(
-            WordChip(id = "u11_s1_p2_q10_c1", hanzi = "这所", pinyin = "Zhèsuǒ"),
-            WordChip(id = "u11_s1_p2_q10_c2", hanzi = "小学", pinyin = "xiǎoxué"),
-            WordChip(id = "u11_s1_p2_q10_c3", hanzi = "离", pinyin = "lí"),
-            WordChip(id = "u11_s1_p2_q10_c4", hanzi = "我家", pinyin = "wǒjiā"),
-            WordChip(id = "u11_s1_p2_q10_c5", hanzi = "很", pinyin = "hěn"),
-            WordChip(id = "u11_s1_p2_q10_c6", hanzi = "近", pinyin = "jìn")
-        ),
-        correctOrder = listOf("这所", "小学", "离", "我家", "很", "近"),
-        correctAnswer = "这所小学离我家很近"
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "SD ini sangat dekat dari rumah saya.",
+        targetHanzi = "这所 小学 离 我家 很 近",
+        targetPinyin = "Zhèsuǒ xiǎoxué lí wǒjiā hěn jìn",
+        wordChips = listOf("这所:Zhèsuǒ", "小学:xiǎoxué", "离:lí", "我家:wǒjiā", "很:hěn", "近:jìn"),
+        correctAnswer = "这所,小学,离,我家,很,近",
+        audioToSpeak = "这所小学离我家很近。"
     )
 )

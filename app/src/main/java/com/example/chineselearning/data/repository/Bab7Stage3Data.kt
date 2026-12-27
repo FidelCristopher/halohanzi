@@ -12,140 +12,137 @@ val bab7Stage3Part1Exercises = listOf(
     Exercise(
         id = "u7_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
-        prompt = "Pilih gambar yang tepat untuk arti kata ini",
-        hanziPrompt = "米饭",
-        pinyinPrompt = "mǐfàn",
-        audioText = "米饭",
-        options = listOf(
-            ExerciseOption(id = "u7_s3_p1_q1_o1", text = "nasi", imageRes = R.drawable.art_food_rice, isCorrect = true),
-            ExerciseOption(id = "u7_s3_p1_q1_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
-            ExerciseOption(id = "u7_s3_p1_q1_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
-            ExerciseOption(id = "u7_s3_p1_q1_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
-        ),
-        correctAnswer = "nasi"
+        title = "Pilih gambar yang benar",
+        targetHanzi = "米饭",
+        targetPinyin = "mǐfàn",
+        targetTranslation = "nasi",
+        correctAnswer = "nasi",
+        audioToSpeak = "米饭",
+        pictureOptions = listOf(
+            PictureOption("u7_s3_p1_p1_1", "nasi", "", R.drawable.art_food_rice, true),
+            PictureOption("u7_s3_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u7_s3_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u7_s3_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
     Exercise(
         id = "u7_s3_p1_q2",
         type = ExerciseType.PICTURE_CHOICE,
-        prompt = "Pilih gambar yang tepat untuk arti kata ini",
-        hanziPrompt = "面条儿",
-        pinyinPrompt = "miàntiáor",
-        audioText = "面条儿",
-        options = listOf(
-            ExerciseOption(id = "u7_s3_p1_q2_o1", text = "mi", imageRes = R.drawable.art_food_noodles, isCorrect = true),
-            ExerciseOption(id = "u7_s3_p1_q2_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
-            ExerciseOption(id = "u7_s3_p1_q2_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
-            ExerciseOption(id = "u7_s3_p1_q2_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
-        ),
-        correctAnswer = "mi"
+        title = "Pilih gambar yang benar",
+        targetHanzi = "面条儿",
+        targetPinyin = "miàntiáor",
+        targetTranslation = "mi",
+        correctAnswer = "mi",
+        audioToSpeak = "面条儿",
+        pictureOptions = listOf(
+            PictureOption("u7_s3_p1_p2_1", "mi", "", R.drawable.art_food_noodles, true),
+            PictureOption("u7_s3_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u7_s3_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u7_s3_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
     Exercise(
         id = "u7_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
-        prompt = "Pasangkan kosakata Mandarin dengan artinya",
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPair(id = "u7_s3_p1_mp1", left = "米饭", leftPinyin = "mǐfàn", right = "nasi"),
-            MatchPair(id = "u7_s3_p1_mp2", left = "面条儿", leftPinyin = "miàntiáor", right = "mi"),
-            MatchPair(id = "u7_s3_p1_mp3", left = "吃", leftPinyin = "chī", right = "makan"),
-            MatchPair(id = "u7_s3_p1_mp4", left = "喝", leftPinyin = "hē", right = "minum")
+            MatchPairItem("u7_s3_p1_q3_1", "米饭", "mǐfàn", "nasi"),
+            MatchPairItem("u7_s3_p1_q3_2", "面条儿", "miàntiáor", "mi"),
+            MatchPairItem("u7_s3_p1_q3_3", "吃", "chī", "makan"),
+            MatchPairItem("u7_s3_p1_q3_4", "喝", "hē", "minum")
         )
     ),
     Exercise(
         id = "u7_s3_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
-        prompt = "Ketik pinyin yang tepat",
-        hanziPrompt = "米饭",
-        pinyinPrompt = "mǐfàn",
-        audioText = "米饭",
-        targetWord = "米饭",
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "nasi",
+        sentenceWithBlank = "米饭 (________)",
+        targetHanzi = "米饭",
+        targetPinyin = "mǐfàn",
         correctAnswer = "mifan",
-        keyboardKeys = listOf("m", "i", "f", "a", "n")
+        keyboardKeys = listOf("m", "i", "f", "a", "n", "e", "o", "u", "b", "d", "g", "h"),
+        audioToSpeak = "米饭"
     ),
     Exercise(
         id = "u7_s3_p1_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
-        prompt = "Ketik pinyin yang tepat",
-        hanziPrompt = "面条儿",
-        pinyinPrompt = "miàntiáor",
-        audioText = "面条儿",
-        targetWord = "面条儿",
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "mi",
+        sentenceWithBlank = "面条儿 (________)",
+        targetHanzi = "面条儿",
+        targetPinyin = "miàntiáor",
         correctAnswer = "miantiaor",
-        keyboardKeys = listOf("m", "i", "a", "n", "t", "i", "a", "o", "r")
+        keyboardKeys = listOf("m", "i", "a", "n", "t", "o", "r", "e", "u", "b", "d", "g"),
+        audioToSpeak = "面条儿"
     ),
     Exercise(
         id = "u7_s3_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
-        prompt = "Pilih terjemahan yang tepat",
-        hanziPrompt = "我 爱 吃 米饭",
-        pinyinPrompt = "Wǒ ài chī mǐfàn",
-        audioText = "我爱吃米饭。",
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我 爱 吃 米饭",
+        targetPinyin = "Wǒ ài chī mǐfàn",
+        targetTranslation = "Saya suka makan nasi.",
         options = listOf(
-            ExerciseOption(id = "u7_s3_p1_q6_o1", text = "Saya suka makan nasi.", isCorrect = true),
-            ExerciseOption(id = "u7_s3_p1_q6_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
-            ExerciseOption(id = "u7_s3_p1_q6_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
-            ExerciseOption(id = "u7_s3_p1_q6_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+            "Saya suka makan nasi.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        correctAnswer = "Saya suka makan nasi."
+        correctAnswer = "Saya suka makan nasi.",
+        audioToSpeak = "我爱吃米饭。"
     ),
     Exercise(
         id = "u7_s3_p1_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        prompt = "Pilih terjemahan yang tepat",
-        hanziPrompt = "早饭 我 吃 面包",
-        pinyinPrompt = "Zǎofàn wǒ chī miànbāo",
-        audioText = "早饭我吃面包。",
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "早饭 我 吃 面包",
+        targetPinyin = "Zǎofàn wǒ chī miànbāo",
+        targetTranslation = "Sarapan saya makan roti.",
         options = listOf(
-            ExerciseOption(id = "u7_s3_p1_q7_o1", text = "Sarapan saya makan roti.", isCorrect = true),
-            ExerciseOption(id = "u7_s3_p1_q7_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
-            ExerciseOption(id = "u7_s3_p1_q7_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
-            ExerciseOption(id = "u7_s3_p1_q7_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+            "Sarapan saya makan roti.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        correctAnswer = "Sarapan saya makan roti."
+        correctAnswer = "Sarapan saya makan roti.",
+        audioToSpeak = "早饭我吃面包。"
     ),
     Exercise(
         id = "u7_s3_p1_q8",
         type = ExerciseType.FILL_BLANK,
-        prompt = "Lengkapi terjemahan kalimat: \"Saya suka makan nasi.\" (arti 米饭 = ________)",
-        hanziPrompt = "我 爱 吃 米饭",
-        pinyinPrompt = "Wǒ ài chī mǐfàn",
-        audioText = "我爱吃米饭。",
-        options = listOf(
-            ExerciseOption(id = "u7_s3_p1_q8_o1", text = "nasi", isCorrect = true),
-            ExerciseOption(id = "u7_s3_p1_q8_o2", text = "makan", isCorrect = false),
-            ExerciseOption(id = "u7_s3_p1_q8_o3", text = "minum", isCorrect = false),
-            ExerciseOption(id = "u7_s3_p1_q8_o4", text = "air", isCorrect = false)
-        ),
-        correctAnswer = "nasi"
+        title = "Lengkapi terjemahan",
+        targetHanzi = "我 爱 吃 米饭",
+        targetPinyin = "Wǒ ài chī mǐfàn",
+        targetTranslation = "Saya suka makan nasi.",
+        sentenceWithBlank = "Saya suka makan nasi. (arti 米饭 = ________)",
+        options = listOf("nasi", "makan", "minum", "air"),
+        correctAnswer = "nasi",
+        audioToSpeak = "我爱吃米饭。"
     ),
     Exercise(
         id = "u7_s3_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        prompt = "Apa yang Anda dengar?",
-        hanziPrompt = "Saya suka makan nasi.",
-        audioText = "我爱吃米饭。",
-        wordChips = listOf(
-            WordChip(id = "u7_s3_p1_q9_c1", hanzi = "我", pinyin = "Wǒ"),
-            WordChip(id = "u7_s3_p1_q9_c2", hanzi = "爱", pinyin = "ài"),
-            WordChip(id = "u7_s3_p1_q9_c3", hanzi = "吃", pinyin = "chī"),
-            WordChip(id = "u7_s3_p1_q9_c4", hanzi = "米饭", pinyin = "mǐfàn")
-        ),
-        correctOrder = listOf("我", "爱", "吃", "米饭"),
-        correctAnswer = "我爱吃米饭"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Saya suka makan nasi.",
+        targetHanzi = "我 爱 吃 米饭",
+        targetPinyin = "Wǒ ài chī mǐfàn",
+        wordChips = listOf("我:Wǒ", "爱:ài", "吃:chī", "米饭:mǐfàn"),
+        correctAnswer = "我,爱,吃,米饭",
+        illustrationRes = 0,
+        audioToSpeak = "我爱吃米饭。"
     ),
     Exercise(
         id = "u7_s3_p1_q10",
         type = ExerciseType.SENTENCE_BUILDER,
-        prompt = "Susun kalimat Mandarin yang tepat",
-        hanziPrompt = "Sarapan saya makan roti.",
-        audioText = "早饭我吃面包。",
-        wordChips = listOf(
-            WordChip(id = "u7_s3_p1_q10_c1", hanzi = "早饭", pinyin = "Zǎofàn"),
-            WordChip(id = "u7_s3_p1_q10_c2", hanzi = "我", pinyin = "wǒ"),
-            WordChip(id = "u7_s3_p1_q10_c3", hanzi = "吃", pinyin = "chī"),
-            WordChip(id = "u7_s3_p1_q10_c4", hanzi = "面包", pinyin = "miànbāo")
-        ),
-        correctOrder = listOf("早饭", "我", "吃", "面包"),
-        correctAnswer = "早饭我吃面包"
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Sarapan saya makan roti.",
+        targetHanzi = "早饭 我 吃 面包",
+        targetPinyin = "Zǎofàn wǒ chī miànbāo",
+        wordChips = listOf("早饭:Zǎofàn", "我:wǒ", "吃:chī", "面包:miànbāo"),
+        correctAnswer = "早饭,我,吃,面包",
+        audioToSpeak = "早饭我吃面包。"
     )
 )
 
@@ -153,143 +150,136 @@ val bab7Stage3Part2Exercises = listOf(
     Exercise(
         id = "u7_s3_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
-        prompt = "Pilih gambar yang tepat untuk arti kata ini",
-        hanziPrompt = "面条儿",
-        pinyinPrompt = "miàntiáor",
-        audioText = "面条儿",
-        options = listOf(
-            ExerciseOption(id = "u7_s3_p2_q1_o1", text = "mi", imageRes = R.drawable.art_food_noodles, isCorrect = true),
-            ExerciseOption(id = "u7_s3_p2_q1_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
-            ExerciseOption(id = "u7_s3_p2_q1_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
-            ExerciseOption(id = "u7_s3_p2_q1_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
-        ),
-        correctAnswer = "mi"
+        title = "Pilih gambar yang benar",
+        targetHanzi = "面条儿",
+        targetPinyin = "miàntiáor",
+        targetTranslation = "mi",
+        correctAnswer = "mi",
+        audioToSpeak = "面条儿",
+        pictureOptions = listOf(
+            PictureOption("u7_s3_p2_p1_1", "mi", "", R.drawable.art_food_noodles, true),
+            PictureOption("u7_s3_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u7_s3_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u7_s3_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
     Exercise(
         id = "u7_s3_p2_q2",
         type = ExerciseType.PICTURE_CHOICE,
-        prompt = "Pilih gambar yang tepat untuk arti kata ini",
-        hanziPrompt = "面包",
-        pinyinPrompt = "miànbāo",
-        audioText = "面包",
-        options = listOf(
-            ExerciseOption(id = "u7_s3_p2_q2_o1", text = "roti", imageRes = R.drawable.art_food_bread, isCorrect = true),
-            ExerciseOption(id = "u7_s3_p2_q2_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
-            ExerciseOption(id = "u7_s3_p2_q2_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
-            ExerciseOption(id = "u7_s3_p2_q2_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
-        ),
-        correctAnswer = "roti"
+        title = "Pilih gambar yang benar",
+        targetHanzi = "面包",
+        targetPinyin = "miànbāo",
+        targetTranslation = "roti",
+        correctAnswer = "roti",
+        audioToSpeak = "面包",
+        pictureOptions = listOf(
+            PictureOption("u7_s3_p2_p2_1", "roti", "", R.drawable.art_food_bread, true),
+            PictureOption("u7_s3_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u7_s3_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u7_s3_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
     Exercise(
         id = "u7_s3_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
-        prompt = "Pasangkan kosakata Mandarin dengan artinya",
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPair(id = "u7_s3_p2_mp1", left = "面条儿", leftPinyin = "miàntiáor", right = "mi"),
-            MatchPair(id = "u7_s3_p2_mp2", left = "面包", leftPinyin = "miànbāo", right = "roti"),
-            MatchPair(id = "u7_s3_p2_mp3", left = "吃", leftPinyin = "chī", right = "makan"),
-            MatchPair(id = "u7_s3_p2_mp4", left = "喝", leftPinyin = "hē", right = "minum")
+            MatchPairItem("u7_s3_p2_q3_1", "面条儿", "miàntiáor", "mi"),
+            MatchPairItem("u7_s3_p2_q3_2", "面包", "miànbāo", "roti"),
+            MatchPairItem("u7_s3_p2_q3_3", "吃", "chī", "makan"),
+            MatchPairItem("u7_s3_p2_q3_4", "喝", "hē", "minum")
         )
     ),
     Exercise(
         id = "u7_s3_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
-        prompt = "Ketik pinyin yang tepat",
-        hanziPrompt = "面条儿",
-        pinyinPrompt = "miàntiáor",
-        audioText = "面条儿",
-        targetWord = "面条儿",
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "mi",
+        sentenceWithBlank = "面条儿 (________)",
+        targetHanzi = "面条儿",
+        targetPinyin = "miàntiáor",
         correctAnswer = "miantiaor",
-        keyboardKeys = listOf("m", "i", "a", "n", "t", "i", "a", "o", "r")
+        keyboardKeys = listOf("m", "i", "a", "n", "t", "o", "r", "e", "u", "b", "d", "g"),
+        audioToSpeak = "面条儿"
     ),
     Exercise(
         id = "u7_s3_p2_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
-        prompt = "Ketik pinyin yang tepat",
-        hanziPrompt = "面包",
-        pinyinPrompt = "miànbāo",
-        audioText = "面包",
-        targetWord = "面包",
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "roti",
+        sentenceWithBlank = "面包 (________)",
+        targetHanzi = "面包",
+        targetPinyin = "miànbāo",
         correctAnswer = "mianbao",
-        keyboardKeys = listOf("m", "i", "a", "n", "b", "a", "o")
+        keyboardKeys = listOf("m", "i", "a", "n", "b", "o", "e", "u", "d", "g", "h", "j"),
+        audioToSpeak = "面包"
     ),
     Exercise(
         id = "u7_s3_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
-        prompt = "Pilih terjemahan yang tepat",
-        hanziPrompt = "老板 请给 我来 一 碗 面条儿",
-        pinyinPrompt = "Lǎobǎn qǐnggěi wǒlái yì wǎn miàntiáor",
-        audioText = "老板请给我来一碗面条儿。",
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "老板 请给 我来 一 碗 面条儿",
+        targetPinyin = "Lǎobǎn qǐnggěi wǒlái yì wǎn miàntiáor",
+        targetTranslation = "Bos, tolong beri saya semangkuk mi.",
         options = listOf(
-            ExerciseOption(id = "u7_s3_p2_q6_o1", text = "Bos, tolong beri saya semangkuk mi.", isCorrect = true),
-            ExerciseOption(id = "u7_s3_p2_q6_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
-            ExerciseOption(id = "u7_s3_p2_q6_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
-            ExerciseOption(id = "u7_s3_p2_q6_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+            "Bos, tolong beri saya semangkuk mi.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        correctAnswer = "Bos, tolong beri saya semangkuk mi."
+        correctAnswer = "Bos, tolong beri saya semangkuk mi.",
+        audioToSpeak = "老板请给我来一碗面条儿。"
     ),
     Exercise(
         id = "u7_s3_p2_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        prompt = "Pilih terjemahan yang tepat",
-        hanziPrompt = "刚烤 好的 面包 又香 又 软",
-        pinyinPrompt = "Gāngkǎo hǎode miànbāo yòuxiāng yòu ruǎn",
-        audioText = "刚烤好的面包又香又软。",
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "刚烤 好的 面包 又香 又 软",
+        targetPinyin = "Gāngkǎo hǎode miànbāo yòuxiāng yòu ruǎn",
+        targetTranslation = "Roti yang baru dipanggang harum dan lembut.",
         options = listOf(
-            ExerciseOption(id = "u7_s3_p2_q7_o1", text = "Roti yang baru dipanggang harum dan lembut.", isCorrect = true),
-            ExerciseOption(id = "u7_s3_p2_q7_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
-            ExerciseOption(id = "u7_s3_p2_q7_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
-            ExerciseOption(id = "u7_s3_p2_q7_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+            "Roti yang baru dipanggang harum dan lembut.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        correctAnswer = "Roti yang baru dipanggang harum dan lembut."
+        correctAnswer = "Roti yang baru dipanggang harum dan lembut.",
+        audioToSpeak = "刚烤好的面包又香又软。"
     ),
     Exercise(
         id = "u7_s3_p2_q8",
         type = ExerciseType.FILL_BLANK,
-        prompt = "Lengkapi terjemahan kalimat: \"Bos, tolong beri saya semangkuk mi.\" (arti 面条儿 = ________)",
-        hanziPrompt = "老板 请给 我来 一 碗 面条儿",
-        pinyinPrompt = "Lǎobǎn qǐnggěi wǒlái yì wǎn miàntiáor",
-        audioText = "老板请给我来一碗面条儿。",
-        options = listOf(
-            ExerciseOption(id = "u7_s3_p2_q8_o1", text = "mi", isCorrect = true),
-            ExerciseOption(id = "u7_s3_p2_q8_o2", text = "makan", isCorrect = false),
-            ExerciseOption(id = "u7_s3_p2_q8_o3", text = "minum", isCorrect = false),
-            ExerciseOption(id = "u7_s3_p2_q8_o4", text = "air", isCorrect = false)
-        ),
-        correctAnswer = "mi"
+        title = "Lengkapi terjemahan",
+        targetHanzi = "老板 请给 我来 一 碗 面条儿",
+        targetPinyin = "Lǎobǎn qǐnggěi wǒlái yì wǎn miàntiáor",
+        targetTranslation = "Bos, tolong beri saya semangkuk mi.",
+        sentenceWithBlank = "Bos, tolong beri saya semangkuk mi. (arti 面条儿 = ________)",
+        options = listOf("mi", "makan", "minum", "air"),
+        correctAnswer = "mi",
+        audioToSpeak = "老板请给我来一碗面条儿。"
     ),
     Exercise(
         id = "u7_s3_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        prompt = "Apa yang Anda dengar?",
-        hanziPrompt = "Bos, tolong beri saya semangkuk mi.",
-        audioText = "老板请给我来一碗面条儿。",
-        wordChips = listOf(
-            WordChip(id = "u7_s3_p2_q9_c1", hanzi = "老板", pinyin = "Lǎobǎn"),
-            WordChip(id = "u7_s3_p2_q9_c2", hanzi = "请给", pinyin = "qǐnggěi"),
-            WordChip(id = "u7_s3_p2_q9_c3", hanzi = "我来", pinyin = "wǒlái"),
-            WordChip(id = "u7_s3_p2_q9_c4", hanzi = "一", pinyin = "yì"),
-            WordChip(id = "u7_s3_p2_q9_c5", hanzi = "碗", pinyin = "wǎn"),
-            WordChip(id = "u7_s3_p2_q9_c6", hanzi = "面条儿", pinyin = "miàntiáor")
-        ),
-        correctOrder = listOf("老板", "请给", "我来", "一", "碗", "面条儿"),
-        correctAnswer = "老板请给我来一碗面条儿"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Bos, tolong beri saya semangkuk mi.",
+        targetHanzi = "老板 请给 我来 一 碗 面条儿",
+        targetPinyin = "Lǎobǎn qǐnggěi wǒlái yì wǎn miàntiáor",
+        wordChips = listOf("老板:Lǎobǎn", "请给:qǐnggěi", "我来:wǒlái", "一:yì", "碗:wǎn", "面条儿:miàntiáor"),
+        correctAnswer = "老板,请给,我来,一,碗,面条儿",
+        illustrationRes = 0,
+        audioToSpeak = "老板请给我来一碗面条儿。"
     ),
     Exercise(
         id = "u7_s3_p2_q10",
         type = ExerciseType.SENTENCE_BUILDER,
-        prompt = "Susun kalimat Mandarin yang tepat",
-        hanziPrompt = "Roti yang baru dipanggang harum dan lembut.",
-        audioText = "刚烤好的面包又香又软。",
-        wordChips = listOf(
-            WordChip(id = "u7_s3_p2_q10_c1", hanzi = "刚烤", pinyin = "Gāngkǎo"),
-            WordChip(id = "u7_s3_p2_q10_c2", hanzi = "好的", pinyin = "hǎode"),
-            WordChip(id = "u7_s3_p2_q10_c3", hanzi = "面包", pinyin = "miànbāo"),
-            WordChip(id = "u7_s3_p2_q10_c4", hanzi = "又香", pinyin = "yòuxiāng"),
-            WordChip(id = "u7_s3_p2_q10_c5", hanzi = "又", pinyin = "yòu"),
-            WordChip(id = "u7_s3_p2_q10_c6", hanzi = "软", pinyin = "ruǎn")
-        ),
-        correctOrder = listOf("刚烤", "好的", "面包", "又香", "又", "软"),
-        correctAnswer = "刚烤好的面包又香又软"
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Roti yang baru dipanggang harum dan lembut.",
+        targetHanzi = "刚烤 好的 面包 又香 又 软",
+        targetPinyin = "Gāngkǎo hǎode miànbāo yòuxiāng yòu ruǎn",
+        wordChips = listOf("刚烤:Gāngkǎo", "好的:hǎode", "面包:miànbāo", "又香:yòuxiāng", "又:yòu", "软:ruǎn"),
+        correctAnswer = "刚烤,好的,面包,又香,又,软",
+        audioToSpeak = "刚烤好的面包又香又软。"
     )
 )

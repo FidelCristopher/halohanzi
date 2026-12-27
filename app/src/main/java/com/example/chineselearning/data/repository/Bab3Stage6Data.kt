@@ -12,141 +12,137 @@ val bab3Stage6Part1Exercises = listOf(
     Exercise(
         id = "u3_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
-        prompt = "Pilih gambar yang tepat untuk arti kata ini",
-        hanziPrompt = "几",
-        pinyinPrompt = "jǐ",
-        audioText = "几",
-        options = listOf(
-            ExerciseOption(id = "u3_s6_p1_q1_o1", text = "berapa (jumlah kecil)", imageRes = R.drawable.art_yuan_currency, isCorrect = true),
-            ExerciseOption(id = "u3_s6_p1_q1_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
-            ExerciseOption(id = "u3_s6_p1_q1_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
-            ExerciseOption(id = "u3_s6_p1_q1_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
-        ),
-        correctAnswer = "berapa (jumlah kecil)"
+        title = "Pilih gambar yang benar",
+        targetHanzi = "几",
+        targetPinyin = "jǐ",
+        targetTranslation = "berapa (jumlah kecil)",
+        correctAnswer = "berapa (jumlah kecil)",
+        audioToSpeak = "几",
+        pictureOptions = listOf(
+            PictureOption("u3_s6_p1_p1_1", "berapa (jumlah kecil)", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u3_s6_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u3_s6_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u3_s6_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
     Exercise(
         id = "u3_s6_p1_q2",
         type = ExerciseType.PICTURE_CHOICE,
-        prompt = "Pilih gambar yang tepat untuk arti kata ini",
-        hanziPrompt = "多少",
-        pinyinPrompt = "duōshao",
-        audioText = "多少",
-        options = listOf(
-            ExerciseOption(id = "u3_s6_p1_q2_o1", text = "berapa banyak / berapa harga", imageRes = R.drawable.art_yuan_currency, isCorrect = true),
-            ExerciseOption(id = "u3_s6_p1_q2_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
-            ExerciseOption(id = "u3_s6_p1_q2_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
-            ExerciseOption(id = "u3_s6_p1_q2_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
-        ),
-        correctAnswer = "berapa banyak / berapa harga"
+        title = "Pilih gambar yang benar",
+        targetHanzi = "多少",
+        targetPinyin = "duōshao",
+        targetTranslation = "berapa banyak / berapa harga",
+        correctAnswer = "berapa banyak / berapa harga",
+        audioToSpeak = "多少",
+        pictureOptions = listOf(
+            PictureOption("u3_s6_p1_p2_1", "berapa banyak / berapa harga", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u3_s6_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u3_s6_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u3_s6_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
     Exercise(
         id = "u3_s6_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
-        prompt = "Pasangkan kosakata Mandarin dengan artinya",
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPair(id = "u3_s6_p1_mp1", left = "几", leftPinyin = "jǐ", right = "berapa (jumlah kecil)"),
-            MatchPair(id = "u3_s6_p1_mp2", left = "多少", leftPinyin = "duōshao", right = "berapa banyak / berapa harga"),
-            MatchPair(id = "u3_s6_p1_mp3", left = "一", leftPinyin = "yī", right = "satu"),
-            MatchPair(id = "u3_s6_p1_mp4", left = "二", leftPinyin = "èr", right = "dua")
+            MatchPairItem("u3_s6_p1_q3_1", "几", "jǐ", "berapa (jumlah kecil)"),
+            MatchPairItem("u3_s6_p1_q3_2", "多少", "duōshao", "berapa banyak / berapa harga"),
+            MatchPairItem("u3_s6_p1_q3_3", "一", "yī", "satu"),
+            MatchPairItem("u3_s6_p1_q3_4", "二", "èr", "dua")
         )
     ),
     Exercise(
         id = "u3_s6_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
-        prompt = "Ketik pinyin yang tepat",
-        hanziPrompt = "几",
-        pinyinPrompt = "jǐ",
-        audioText = "几",
-        targetWord = "几",
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "berapa (jumlah kecil)",
+        sentenceWithBlank = "几 (________)",
+        targetHanzi = "几",
+        targetPinyin = "jǐ",
         correctAnswer = "ji",
-        keyboardKeys = listOf("j", "i")
+        keyboardKeys = listOf("j", "i", "a", "e", "o", "u", "b", "d", "g", "h", "l", "m"),
+        audioToSpeak = "几"
     ),
     Exercise(
         id = "u3_s6_p1_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
-        prompt = "Ketik pinyin yang tepat",
-        hanziPrompt = "多少",
-        pinyinPrompt = "duōshao",
-        audioText = "多少",
-        targetWord = "多少",
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "berapa banyak / berapa harga",
+        sentenceWithBlank = "多少 (________)",
+        targetHanzi = "多少",
+        targetPinyin = "duōshao",
         correctAnswer = "duoshao",
-        keyboardKeys = listOf("d", "u", "o", "s", "h", "a", "o")
+        keyboardKeys = listOf("d", "u", "o", "s", "h", "a", "e", "i", "b", "g", "j", "l"),
+        audioToSpeak = "多少"
     ),
     Exercise(
         id = "u3_s6_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
-        prompt = "Pilih terjemahan yang tepat",
-        hanziPrompt = "你 家 有 几 口人",
-        pinyinPrompt = "Nǐ jiā yǒu jǐ kǒurén",
-        audioText = "你家有几口人。",
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "你 家 有 几 口人",
+        targetPinyin = "Nǐ jiā yǒu jǐ kǒurén",
+        targetTranslation = "Di keluargamu ada berapa orang?",
         options = listOf(
-            ExerciseOption(id = "u3_s6_p1_q6_o1", text = "Di keluargamu ada berapa orang?", isCorrect = true),
-            ExerciseOption(id = "u3_s6_p1_q6_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
-            ExerciseOption(id = "u3_s6_p1_q6_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
-            ExerciseOption(id = "u3_s6_p1_q6_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+            "Di keluargamu ada berapa orang?",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        correctAnswer = "Di keluargamu ada berapa orang?"
+        correctAnswer = "Di keluargamu ada berapa orang?",
+        audioToSpeak = "你家有几口人。"
     ),
     Exercise(
         id = "u3_s6_p1_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        prompt = "Pilih terjemahan yang tepat",
-        hanziPrompt = "这 个 多少 钱",
-        pinyinPrompt = "Zhè gè duōshao qián",
-        audioText = "这个多少钱。",
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这 个 多少 钱",
+        targetPinyin = "Zhè gè duōshao qián",
+        targetTranslation = "Ini harganya berapa?",
         options = listOf(
-            ExerciseOption(id = "u3_s6_p1_q7_o1", text = "Ini harganya berapa?", isCorrect = true),
-            ExerciseOption(id = "u3_s6_p1_q7_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
-            ExerciseOption(id = "u3_s6_p1_q7_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
-            ExerciseOption(id = "u3_s6_p1_q7_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+            "Ini harganya berapa?",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        correctAnswer = "Ini harganya berapa?"
+        correctAnswer = "Ini harganya berapa?",
+        audioToSpeak = "这个多少钱。"
     ),
     Exercise(
         id = "u3_s6_p1_q8",
         type = ExerciseType.FILL_BLANK,
-        prompt = "Lengkapi terjemahan kalimat: \"Di keluargamu ada berapa orang?\" (arti 几 = ________)",
-        hanziPrompt = "你 家 有 几 口人",
-        pinyinPrompt = "Nǐ jiā yǒu jǐ kǒurén",
-        audioText = "你家有几口人。",
-        options = listOf(
-            ExerciseOption(id = "u3_s6_p1_q8_o1", text = "berapa (jumlah kecil)", isCorrect = true),
-            ExerciseOption(id = "u3_s6_p1_q8_o2", text = "satu", isCorrect = false),
-            ExerciseOption(id = "u3_s6_p1_q8_o3", text = "dua", isCorrect = false),
-            ExerciseOption(id = "u3_s6_p1_q8_o4", text = "tiga", isCorrect = false)
-        ),
-        correctAnswer = "berapa (jumlah kecil)"
+        title = "Lengkapi terjemahan",
+        targetHanzi = "你 家 有 几 口人",
+        targetPinyin = "Nǐ jiā yǒu jǐ kǒurén",
+        targetTranslation = "Di keluargamu ada berapa orang?",
+        sentenceWithBlank = "Di keluargamu ada berapa orang? (arti 几 = ________)",
+        options = listOf("berapa (jumlah kecil)", "satu", "dua", "tiga"),
+        correctAnswer = "berapa (jumlah kecil)",
+        audioToSpeak = "你家有几口人。"
     ),
     Exercise(
         id = "u3_s6_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        prompt = "Apa yang Anda dengar?",
-        hanziPrompt = "Di keluargamu ada berapa orang?",
-        audioText = "你家有几口人。",
-        wordChips = listOf(
-            WordChip(id = "u3_s6_p1_q9_c1", hanzi = "你", pinyin = "Nǐ"),
-            WordChip(id = "u3_s6_p1_q9_c2", hanzi = "家", pinyin = "jiā"),
-            WordChip(id = "u3_s6_p1_q9_c3", hanzi = "有", pinyin = "yǒu"),
-            WordChip(id = "u3_s6_p1_q9_c4", hanzi = "几", pinyin = "jǐ"),
-            WordChip(id = "u3_s6_p1_q9_c5", hanzi = "口人", pinyin = "kǒurén")
-        ),
-        correctOrder = listOf("你", "家", "有", "几", "口人"),
-        correctAnswer = "你家有几口人"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Di keluargamu ada berapa orang?",
+        targetHanzi = "你 家 有 几 口人",
+        targetPinyin = "Nǐ jiā yǒu jǐ kǒurén",
+        wordChips = listOf("你:Nǐ", "家:jiā", "有:yǒu", "几:jǐ", "口人:kǒurén"),
+        correctAnswer = "你,家,有,几,口人",
+        illustrationRes = 0,
+        audioToSpeak = "你家有几口人。"
     ),
     Exercise(
         id = "u3_s6_p1_q10",
         type = ExerciseType.SENTENCE_BUILDER,
-        prompt = "Susun kalimat Mandarin yang tepat",
-        hanziPrompt = "Ini harganya berapa?",
-        audioText = "这个多少钱。",
-        wordChips = listOf(
-            WordChip(id = "u3_s6_p1_q10_c1", hanzi = "这", pinyin = "Zhè"),
-            WordChip(id = "u3_s6_p1_q10_c2", hanzi = "个", pinyin = "gè"),
-            WordChip(id = "u3_s6_p1_q10_c3", hanzi = "多少", pinyin = "duōshao"),
-            WordChip(id = "u3_s6_p1_q10_c4", hanzi = "钱", pinyin = "qián")
-        ),
-        correctOrder = listOf("这", "个", "多少", "钱"),
-        correctAnswer = "这个多少钱"
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Ini harganya berapa?",
+        targetHanzi = "这 个 多少 钱",
+        targetPinyin = "Zhè gè duōshao qián",
+        wordChips = listOf("这:Zhè", "个:gè", "多少:duōshao", "钱:qián"),
+        correctAnswer = "这,个,多少,钱",
+        audioToSpeak = "这个多少钱。"
     )
 )
 
@@ -154,143 +150,136 @@ val bab3Stage6Part2Exercises = listOf(
     Exercise(
         id = "u3_s6_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
-        prompt = "Pilih gambar yang tepat untuk arti kata ini",
-        hanziPrompt = "几",
-        pinyinPrompt = "jǐ",
-        audioText = "几",
-        options = listOf(
-            ExerciseOption(id = "u3_s6_p2_q1_o1", text = "berapa (jumlah kecil)", imageRes = R.drawable.art_yuan_currency, isCorrect = true),
-            ExerciseOption(id = "u3_s6_p2_q1_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
-            ExerciseOption(id = "u3_s6_p2_q1_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
-            ExerciseOption(id = "u3_s6_p2_q1_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
-        ),
-        correctAnswer = "berapa (jumlah kecil)"
+        title = "Pilih gambar yang benar",
+        targetHanzi = "几",
+        targetPinyin = "jǐ",
+        targetTranslation = "berapa (jumlah kecil)",
+        correctAnswer = "berapa (jumlah kecil)",
+        audioToSpeak = "几",
+        pictureOptions = listOf(
+            PictureOption("u3_s6_p2_p1_1", "berapa (jumlah kecil)", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u3_s6_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u3_s6_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u3_s6_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
     Exercise(
         id = "u3_s6_p2_q2",
         type = ExerciseType.PICTURE_CHOICE,
-        prompt = "Pilih gambar yang tepat untuk arti kata ini",
-        hanziPrompt = "多少",
-        pinyinPrompt = "duōshao",
-        audioText = "多少",
-        options = listOf(
-            ExerciseOption(id = "u3_s6_p2_q2_o1", text = "berapa banyak / berapa harga", imageRes = R.drawable.art_yuan_currency, isCorrect = true),
-            ExerciseOption(id = "u3_s6_p2_q2_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
-            ExerciseOption(id = "u3_s6_p2_q2_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
-            ExerciseOption(id = "u3_s6_p2_q2_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
-        ),
-        correctAnswer = "berapa banyak / berapa harga"
+        title = "Pilih gambar yang benar",
+        targetHanzi = "多少",
+        targetPinyin = "duōshao",
+        targetTranslation = "berapa banyak / berapa harga",
+        correctAnswer = "berapa banyak / berapa harga",
+        audioToSpeak = "多少",
+        pictureOptions = listOf(
+            PictureOption("u3_s6_p2_p2_1", "berapa banyak / berapa harga", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u3_s6_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u3_s6_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u3_s6_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
     Exercise(
         id = "u3_s6_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
-        prompt = "Pasangkan kosakata Mandarin dengan artinya",
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPair(id = "u3_s6_p2_mp1", left = "几", leftPinyin = "jǐ", right = "berapa (jumlah kecil)"),
-            MatchPair(id = "u3_s6_p2_mp2", left = "多少", leftPinyin = "duōshao", right = "berapa banyak / berapa harga"),
-            MatchPair(id = "u3_s6_p2_mp3", left = "一", leftPinyin = "yī", right = "satu"),
-            MatchPair(id = "u3_s6_p2_mp4", left = "二", leftPinyin = "èr", right = "dua")
+            MatchPairItem("u3_s6_p2_q3_1", "几", "jǐ", "berapa (jumlah kecil)"),
+            MatchPairItem("u3_s6_p2_q3_2", "多少", "duōshao", "berapa banyak / berapa harga"),
+            MatchPairItem("u3_s6_p2_q3_3", "一", "yī", "satu"),
+            MatchPairItem("u3_s6_p2_q3_4", "二", "èr", "dua")
         )
     ),
     Exercise(
         id = "u3_s6_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
-        prompt = "Ketik pinyin yang tepat",
-        hanziPrompt = "几",
-        pinyinPrompt = "jǐ",
-        audioText = "几",
-        targetWord = "几",
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "berapa (jumlah kecil)",
+        sentenceWithBlank = "几 (________)",
+        targetHanzi = "几",
+        targetPinyin = "jǐ",
         correctAnswer = "ji",
-        keyboardKeys = listOf("j", "i")
+        keyboardKeys = listOf("j", "i", "a", "e", "o", "u", "b", "d", "g", "h", "l", "m"),
+        audioToSpeak = "几"
     ),
     Exercise(
         id = "u3_s6_p2_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
-        prompt = "Ketik pinyin yang tepat",
-        hanziPrompt = "多少",
-        pinyinPrompt = "duōshao",
-        audioText = "多少",
-        targetWord = "多少",
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "berapa banyak / berapa harga",
+        sentenceWithBlank = "多少 (________)",
+        targetHanzi = "多少",
+        targetPinyin = "duōshao",
         correctAnswer = "duoshao",
-        keyboardKeys = listOf("d", "u", "o", "s", "h", "a", "o")
+        keyboardKeys = listOf("d", "u", "o", "s", "h", "a", "e", "i", "b", "g", "j", "l"),
+        audioToSpeak = "多少"
     ),
     Exercise(
         id = "u3_s6_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
-        prompt = "Pilih terjemahan yang tepat",
-        hanziPrompt = "请问 这 斤 苹果 多少 钱",
-        pinyinPrompt = "Qǐngwèn zhè jīn píngguǒ duōshao qián",
-        audioText = "请问这斤苹果多少钱。",
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "请问 这 斤 苹果 多少 钱",
+        targetPinyin = "Qǐngwèn zhè jīn píngguǒ duōshao qián",
+        targetTranslation = "Permisi, satu kati apel ini harganya berapa?",
         options = listOf(
-            ExerciseOption(id = "u3_s6_p2_q6_o1", text = "Permisi, satu kati apel ini harganya berapa?", isCorrect = true),
-            ExerciseOption(id = "u3_s6_p2_q6_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
-            ExerciseOption(id = "u3_s6_p2_q6_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
-            ExerciseOption(id = "u3_s6_p2_q6_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+            "Permisi, satu kati apel ini harganya berapa?",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        correctAnswer = "Permisi, satu kati apel ini harganya berapa?"
+        correctAnswer = "Permisi, satu kati apel ini harganya berapa?",
+        audioToSpeak = "请问这斤苹果多少钱。"
     ),
     Exercise(
         id = "u3_s6_p2_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        prompt = "Pilih terjemahan yang tepat",
-        hanziPrompt = "你想 买 几 个 面包 吃",
-        pinyinPrompt = "Nǐxiǎng mǎi jǐ gè miànbāo chī",
-        audioText = "你想买几个面包吃。",
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "你想 买 几 个 面包 吃",
+        targetPinyin = "Nǐxiǎng mǎi jǐ gè miànbāo chī",
+        targetTranslation = "Kamu mau beli berapa buah roti untuk dimakan?",
         options = listOf(
-            ExerciseOption(id = "u3_s6_p2_q7_o1", text = "Kamu mau beli berapa buah roti untuk dimakan?", isCorrect = true),
-            ExerciseOption(id = "u3_s6_p2_q7_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
-            ExerciseOption(id = "u3_s6_p2_q7_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
-            ExerciseOption(id = "u3_s6_p2_q7_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+            "Kamu mau beli berapa buah roti untuk dimakan?",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        correctAnswer = "Kamu mau beli berapa buah roti untuk dimakan?"
+        correctAnswer = "Kamu mau beli berapa buah roti untuk dimakan?",
+        audioToSpeak = "你想买几个面包吃。"
     ),
     Exercise(
         id = "u3_s6_p2_q8",
         type = ExerciseType.FILL_BLANK,
-        prompt = "Lengkapi terjemahan kalimat: \"Permisi, satu kati apel ini harganya berapa?\" (arti 几 = ________)",
-        hanziPrompt = "请问 这 斤 苹果 多少 钱",
-        pinyinPrompt = "Qǐngwèn zhè jīn píngguǒ duōshao qián",
-        audioText = "请问这斤苹果多少钱。",
-        options = listOf(
-            ExerciseOption(id = "u3_s6_p2_q8_o1", text = "berapa (jumlah kecil)", isCorrect = true),
-            ExerciseOption(id = "u3_s6_p2_q8_o2", text = "satu", isCorrect = false),
-            ExerciseOption(id = "u3_s6_p2_q8_o3", text = "dua", isCorrect = false),
-            ExerciseOption(id = "u3_s6_p2_q8_o4", text = "tiga", isCorrect = false)
-        ),
-        correctAnswer = "berapa (jumlah kecil)"
+        title = "Lengkapi terjemahan",
+        targetHanzi = "请问 这 斤 苹果 多少 钱",
+        targetPinyin = "Qǐngwèn zhè jīn píngguǒ duōshao qián",
+        targetTranslation = "Permisi, satu kati apel ini harganya berapa?",
+        sentenceWithBlank = "Permisi, satu kati apel ini harganya berapa? (arti 几 = ________)",
+        options = listOf("berapa (jumlah kecil)", "satu", "dua", "tiga"),
+        correctAnswer = "berapa (jumlah kecil)",
+        audioToSpeak = "请问这斤苹果多少钱。"
     ),
     Exercise(
         id = "u3_s6_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        prompt = "Apa yang Anda dengar?",
-        hanziPrompt = "Permisi, satu kati apel ini harganya berapa?",
-        audioText = "请问这斤苹果多少钱。",
-        wordChips = listOf(
-            WordChip(id = "u3_s6_p2_q9_c1", hanzi = "请问", pinyin = "Qǐngwèn"),
-            WordChip(id = "u3_s6_p2_q9_c2", hanzi = "这", pinyin = "zhè"),
-            WordChip(id = "u3_s6_p2_q9_c3", hanzi = "斤", pinyin = "jīn"),
-            WordChip(id = "u3_s6_p2_q9_c4", hanzi = "苹果", pinyin = "píngguǒ"),
-            WordChip(id = "u3_s6_p2_q9_c5", hanzi = "多少", pinyin = "duōshao"),
-            WordChip(id = "u3_s6_p2_q9_c6", hanzi = "钱", pinyin = "qián")
-        ),
-        correctOrder = listOf("请问", "这", "斤", "苹果", "多少", "钱"),
-        correctAnswer = "请问这斤苹果多少钱"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Permisi, satu kati apel ini harganya berapa?",
+        targetHanzi = "请问 这 斤 苹果 多少 钱",
+        targetPinyin = "Qǐngwèn zhè jīn píngguǒ duōshao qián",
+        wordChips = listOf("请问:Qǐngwèn", "这:zhè", "斤:jīn", "苹果:píngguǒ", "多少:duōshao", "钱:qián"),
+        correctAnswer = "请问,这,斤,苹果,多少,钱",
+        illustrationRes = 0,
+        audioToSpeak = "请问这斤苹果多少钱。"
     ),
     Exercise(
         id = "u3_s6_p2_q10",
         type = ExerciseType.SENTENCE_BUILDER,
-        prompt = "Susun kalimat Mandarin yang tepat",
-        hanziPrompt = "Kamu mau beli berapa buah roti untuk dimakan?",
-        audioText = "你想买几个面包吃。",
-        wordChips = listOf(
-            WordChip(id = "u3_s6_p2_q10_c1", hanzi = "你想", pinyin = "Nǐxiǎng"),
-            WordChip(id = "u3_s6_p2_q10_c2", hanzi = "买", pinyin = "mǎi"),
-            WordChip(id = "u3_s6_p2_q10_c3", hanzi = "几", pinyin = "jǐ"),
-            WordChip(id = "u3_s6_p2_q10_c4", hanzi = "个", pinyin = "gè"),
-            WordChip(id = "u3_s6_p2_q10_c5", hanzi = "面包", pinyin = "miànbāo"),
-            WordChip(id = "u3_s6_p2_q10_c6", hanzi = "吃", pinyin = "chī")
-        ),
-        correctOrder = listOf("你想", "买", "几", "个", "面包", "吃"),
-        correctAnswer = "你想买几个面包吃"
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Kamu mau beli berapa buah roti untuk dimakan?",
+        targetHanzi = "你想 买 几 个 面包 吃",
+        targetPinyin = "Nǐxiǎng mǎi jǐ gè miànbāo chī",
+        wordChips = listOf("你想:Nǐxiǎng", "买:mǎi", "几:jǐ", "个:gè", "面包:miànbāo", "吃:chī"),
+        correctAnswer = "你想,买,几,个,面包,吃",
+        audioToSpeak = "你想买几个面包吃。"
     )
 )

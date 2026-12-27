@@ -12,140 +12,137 @@ val bab2Stage6Part1Exercises = listOf(
     Exercise(
         id = "u2_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
-        prompt = "Pilih gambar yang tepat untuk arti kata ini",
-        hanziPrompt = "邻居",
-        pinyinPrompt = "línjū",
-        audioText = "邻居",
-        options = listOf(
-            ExerciseOption(id = "u2_s6_p1_q1_o1", text = "tetangga", imageRes = R.drawable.art_two_friends, isCorrect = true),
-            ExerciseOption(id = "u2_s6_p1_q1_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
-            ExerciseOption(id = "u2_s6_p1_q1_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
-            ExerciseOption(id = "u2_s6_p1_q1_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
-        ),
-        correctAnswer = "tetangga"
+        title = "Pilih gambar yang benar",
+        targetHanzi = "邻居",
+        targetPinyin = "línjū",
+        targetTranslation = "tetangga",
+        correctAnswer = "tetangga",
+        audioToSpeak = "邻居",
+        pictureOptions = listOf(
+            PictureOption("u2_s6_p1_p1_1", "tetangga", "", R.drawable.art_two_friends, true),
+            PictureOption("u2_s6_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u2_s6_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u2_s6_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
     Exercise(
         id = "u2_s6_p1_q2",
         type = ExerciseType.PICTURE_CHOICE,
-        prompt = "Pilih gambar yang tepat untuk arti kata ini",
-        hanziPrompt = "网友",
-        pinyinPrompt = "wǎngyǒu",
-        audioText = "网友",
-        options = listOf(
-            ExerciseOption(id = "u2_s6_p1_q2_o1", text = "teman internet", imageRes = R.drawable.art_two_friends, isCorrect = true),
-            ExerciseOption(id = "u2_s6_p1_q2_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
-            ExerciseOption(id = "u2_s6_p1_q2_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
-            ExerciseOption(id = "u2_s6_p1_q2_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
-        ),
-        correctAnswer = "teman internet"
+        title = "Pilih gambar yang benar",
+        targetHanzi = "网友",
+        targetPinyin = "wǎngyǒu",
+        targetTranslation = "teman internet",
+        correctAnswer = "teman internet",
+        audioToSpeak = "网友",
+        pictureOptions = listOf(
+            PictureOption("u2_s6_p1_p2_1", "teman internet", "", R.drawable.art_two_friends, true),
+            PictureOption("u2_s6_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u2_s6_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u2_s6_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
     Exercise(
         id = "u2_s6_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
-        prompt = "Pasangkan kosakata Mandarin dengan artinya",
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPair(id = "u2_s6_p1_mp1", left = "邻居", leftPinyin = "línjū", right = "tetangga"),
-            MatchPair(id = "u2_s6_p1_mp2", left = "网友", leftPinyin = "wǎngyǒu", right = "teman internet"),
-            MatchPair(id = "u2_s6_p1_mp3", left = "同学", leftPinyin = "tóngxué", right = "teman sekelas"),
-            MatchPair(id = "u2_s6_p1_mp4", left = "朋友", leftPinyin = "péngyou", right = "teman")
+            MatchPairItem("u2_s6_p1_q3_1", "邻居", "línjū", "tetangga"),
+            MatchPairItem("u2_s6_p1_q3_2", "网友", "wǎngyǒu", "teman internet"),
+            MatchPairItem("u2_s6_p1_q3_3", "同学", "tóngxué", "teman sekelas"),
+            MatchPairItem("u2_s6_p1_q3_4", "朋友", "péngyou", "teman")
         )
     ),
     Exercise(
         id = "u2_s6_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
-        prompt = "Ketik pinyin yang tepat",
-        hanziPrompt = "邻居",
-        pinyinPrompt = "línjū",
-        audioText = "邻居",
-        targetWord = "邻居",
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "tetangga",
+        sentenceWithBlank = "邻居 (________)",
+        targetHanzi = "邻居",
+        targetPinyin = "línjū",
         correctAnswer = "linju",
-        keyboardKeys = listOf("l", "i", "n", "j", "u")
+        keyboardKeys = listOf("l", "i", "n", "j", "u", "a", "e", "o", "b", "d", "g", "h"),
+        audioToSpeak = "邻居"
     ),
     Exercise(
         id = "u2_s6_p1_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
-        prompt = "Ketik pinyin yang tepat",
-        hanziPrompt = "网友",
-        pinyinPrompt = "wǎngyǒu",
-        audioText = "网友",
-        targetWord = "网友",
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "teman internet",
+        sentenceWithBlank = "网友 (________)",
+        targetHanzi = "网友",
+        targetPinyin = "wǎngyǒu",
         correctAnswer = "wangyou",
-        keyboardKeys = listOf("w", "a", "n", "g", "y", "o", "u")
+        keyboardKeys = listOf("w", "a", "n", "g", "y", "o", "u", "e", "i", "b", "d", "h"),
+        audioToSpeak = "网友"
     ),
     Exercise(
         id = "u2_s6_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
-        prompt = "Pilih terjemahan yang tepat",
-        hanziPrompt = "我们 邻居 很 热情",
-        pinyinPrompt = "Wǒmen línjū hěn rèqíng",
-        audioText = "我们邻居很热情。",
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我们 邻居 很 热情",
+        targetPinyin = "Wǒmen línjū hěn rèqíng",
+        targetTranslation = "Tetangga kami sangat ramah.",
         options = listOf(
-            ExerciseOption(id = "u2_s6_p1_q6_o1", text = "Tetangga kami sangat ramah.", isCorrect = true),
-            ExerciseOption(id = "u2_s6_p1_q6_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
-            ExerciseOption(id = "u2_s6_p1_q6_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
-            ExerciseOption(id = "u2_s6_p1_q6_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+            "Tetangga kami sangat ramah.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        correctAnswer = "Tetangga kami sangat ramah."
+        correctAnswer = "Tetangga kami sangat ramah.",
+        audioToSpeak = "我们邻居很热情。"
     ),
     Exercise(
         id = "u2_s6_p1_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        prompt = "Pilih terjemahan yang tepat",
-        hanziPrompt = "我 室友 是 中国人",
-        pinyinPrompt = "Wǒ shìyǒu shì Zhōngguórén",
-        audioText = "我室友是中国人。",
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我 室友 是 中国人",
+        targetPinyin = "Wǒ shìyǒu shì Zhōngguórén",
+        targetTranslation = "Teman sekamar saya orang Tiongkok.",
         options = listOf(
-            ExerciseOption(id = "u2_s6_p1_q7_o1", text = "Teman sekamar saya orang Tiongkok.", isCorrect = true),
-            ExerciseOption(id = "u2_s6_p1_q7_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
-            ExerciseOption(id = "u2_s6_p1_q7_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
-            ExerciseOption(id = "u2_s6_p1_q7_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+            "Teman sekamar saya orang Tiongkok.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        correctAnswer = "Teman sekamar saya orang Tiongkok."
+        correctAnswer = "Teman sekamar saya orang Tiongkok.",
+        audioToSpeak = "我室友是中国人。"
     ),
     Exercise(
         id = "u2_s6_p1_q8",
         type = ExerciseType.FILL_BLANK,
-        prompt = "Lengkapi terjemahan kalimat: \"Tetangga kami sangat ramah.\" (arti 邻居 = ________)",
-        hanziPrompt = "我们 邻居 很 热情",
-        pinyinPrompt = "Wǒmen línjū hěn rèqíng",
-        audioText = "我们邻居很热情。",
-        options = listOf(
-            ExerciseOption(id = "u2_s6_p1_q8_o1", text = "tetangga", isCorrect = true),
-            ExerciseOption(id = "u2_s6_p1_q8_o2", text = "teman sekelas", isCorrect = false),
-            ExerciseOption(id = "u2_s6_p1_q8_o3", text = "teman", isCorrect = false),
-            ExerciseOption(id = "u2_s6_p1_q8_o4", text = "akhiran jamak", isCorrect = false)
-        ),
-        correctAnswer = "tetangga"
+        title = "Lengkapi terjemahan",
+        targetHanzi = "我们 邻居 很 热情",
+        targetPinyin = "Wǒmen línjū hěn rèqíng",
+        targetTranslation = "Tetangga kami sangat ramah.",
+        sentenceWithBlank = "Tetangga kami sangat ramah. (arti 邻居 = ________)",
+        options = listOf("tetangga", "teman sekelas", "teman", "akhiran jamak"),
+        correctAnswer = "tetangga",
+        audioToSpeak = "我们邻居很热情。"
     ),
     Exercise(
         id = "u2_s6_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        prompt = "Apa yang Anda dengar?",
-        hanziPrompt = "Tetangga kami sangat ramah.",
-        audioText = "我们邻居很热情。",
-        wordChips = listOf(
-            WordChip(id = "u2_s6_p1_q9_c1", hanzi = "我们", pinyin = "Wǒmen"),
-            WordChip(id = "u2_s6_p1_q9_c2", hanzi = "邻居", pinyin = "línjū"),
-            WordChip(id = "u2_s6_p1_q9_c3", hanzi = "很", pinyin = "hěn"),
-            WordChip(id = "u2_s6_p1_q9_c4", hanzi = "热情", pinyin = "rèqíng")
-        ),
-        correctOrder = listOf("我们", "邻居", "很", "热情"),
-        correctAnswer = "我们邻居很热情"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Tetangga kami sangat ramah.",
+        targetHanzi = "我们 邻居 很 热情",
+        targetPinyin = "Wǒmen línjū hěn rèqíng",
+        wordChips = listOf("我们:Wǒmen", "邻居:línjū", "很:hěn", "热情:rèqíng"),
+        correctAnswer = "我们,邻居,很,热情",
+        illustrationRes = 0,
+        audioToSpeak = "我们邻居很热情。"
     ),
     Exercise(
         id = "u2_s6_p1_q10",
         type = ExerciseType.SENTENCE_BUILDER,
-        prompt = "Susun kalimat Mandarin yang tepat",
-        hanziPrompt = "Teman sekamar saya orang Tiongkok.",
-        audioText = "我室友是中国人。",
-        wordChips = listOf(
-            WordChip(id = "u2_s6_p1_q10_c1", hanzi = "我", pinyin = "Wǒ"),
-            WordChip(id = "u2_s6_p1_q10_c2", hanzi = "室友", pinyin = "shìyǒu"),
-            WordChip(id = "u2_s6_p1_q10_c3", hanzi = "是", pinyin = "shì"),
-            WordChip(id = "u2_s6_p1_q10_c4", hanzi = "中国人", pinyin = "Zhōngguórén")
-        ),
-        correctOrder = listOf("我", "室友", "是", "中国人"),
-        correctAnswer = "我室友是中国人"
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Teman sekamar saya orang Tiongkok.",
+        targetHanzi = "我 室友 是 中国人",
+        targetPinyin = "Wǒ shìyǒu shì Zhōngguórén",
+        wordChips = listOf("我:Wǒ", "室友:shìyǒu", "是:shì", "中国人:Zhōngguórén"),
+        correctAnswer = "我,室友,是,中国人",
+        audioToSpeak = "我室友是中国人。"
     )
 )
 
@@ -153,143 +150,136 @@ val bab2Stage6Part2Exercises = listOf(
     Exercise(
         id = "u2_s6_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
-        prompt = "Pilih gambar yang tepat untuk arti kata ini",
-        hanziPrompt = "网友",
-        pinyinPrompt = "wǎngyǒu",
-        audioText = "网友",
-        options = listOf(
-            ExerciseOption(id = "u2_s6_p2_q1_o1", text = "teman internet", imageRes = R.drawable.art_two_friends, isCorrect = true),
-            ExerciseOption(id = "u2_s6_p2_q1_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
-            ExerciseOption(id = "u2_s6_p2_q1_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
-            ExerciseOption(id = "u2_s6_p2_q1_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
-        ),
-        correctAnswer = "teman internet"
+        title = "Pilih gambar yang benar",
+        targetHanzi = "网友",
+        targetPinyin = "wǎngyǒu",
+        targetTranslation = "teman internet",
+        correctAnswer = "teman internet",
+        audioToSpeak = "网友",
+        pictureOptions = listOf(
+            PictureOption("u2_s6_p2_p1_1", "teman internet", "", R.drawable.art_two_friends, true),
+            PictureOption("u2_s6_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u2_s6_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u2_s6_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
     Exercise(
         id = "u2_s6_p2_q2",
         type = ExerciseType.PICTURE_CHOICE,
-        prompt = "Pilih gambar yang tepat untuk arti kata ini",
-        hanziPrompt = "室友",
-        pinyinPrompt = "shìyǒu",
-        audioText = "室友",
-        options = listOf(
-            ExerciseOption(id = "u2_s6_p2_q2_o1", text = "teman sekamar", imageRes = R.drawable.art_two_friends, isCorrect = true),
-            ExerciseOption(id = "u2_s6_p2_q2_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
-            ExerciseOption(id = "u2_s6_p2_q2_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
-            ExerciseOption(id = "u2_s6_p2_q2_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
-        ),
-        correctAnswer = "teman sekamar"
+        title = "Pilih gambar yang benar",
+        targetHanzi = "室友",
+        targetPinyin = "shìyǒu",
+        targetTranslation = "teman sekamar",
+        correctAnswer = "teman sekamar",
+        audioToSpeak = "室友",
+        pictureOptions = listOf(
+            PictureOption("u2_s6_p2_p2_1", "teman sekamar", "", R.drawable.art_two_friends, true),
+            PictureOption("u2_s6_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u2_s6_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u2_s6_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
     Exercise(
         id = "u2_s6_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
-        prompt = "Pasangkan kosakata Mandarin dengan artinya",
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPair(id = "u2_s6_p2_mp1", left = "网友", leftPinyin = "wǎngyǒu", right = "teman internet"),
-            MatchPair(id = "u2_s6_p2_mp2", left = "室友", leftPinyin = "shìyǒu", right = "teman sekamar"),
-            MatchPair(id = "u2_s6_p2_mp3", left = "同学", leftPinyin = "tóngxué", right = "teman sekelas"),
-            MatchPair(id = "u2_s6_p2_mp4", left = "朋友", leftPinyin = "péngyou", right = "teman")
+            MatchPairItem("u2_s6_p2_q3_1", "网友", "wǎngyǒu", "teman internet"),
+            MatchPairItem("u2_s6_p2_q3_2", "室友", "shìyǒu", "teman sekamar"),
+            MatchPairItem("u2_s6_p2_q3_3", "同学", "tóngxué", "teman sekelas"),
+            MatchPairItem("u2_s6_p2_q3_4", "朋友", "péngyou", "teman")
         )
     ),
     Exercise(
         id = "u2_s6_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
-        prompt = "Ketik pinyin yang tepat",
-        hanziPrompt = "网友",
-        pinyinPrompt = "wǎngyǒu",
-        audioText = "网友",
-        targetWord = "网友",
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "teman internet",
+        sentenceWithBlank = "网友 (________)",
+        targetHanzi = "网友",
+        targetPinyin = "wǎngyǒu",
         correctAnswer = "wangyou",
-        keyboardKeys = listOf("w", "a", "n", "g", "y", "o", "u")
+        keyboardKeys = listOf("w", "a", "n", "g", "y", "o", "u", "e", "i", "b", "d", "h"),
+        audioToSpeak = "网友"
     ),
     Exercise(
         id = "u2_s6_p2_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
-        prompt = "Ketik pinyin yang tepat",
-        hanziPrompt = "室友",
-        pinyinPrompt = "shìyǒu",
-        audioText = "室友",
-        targetWord = "室友",
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "teman sekamar",
+        sentenceWithBlank = "室友 (________)",
+        targetHanzi = "室友",
+        targetPinyin = "shìyǒu",
         correctAnswer = "shiyou",
-        keyboardKeys = listOf("s", "h", "i", "y", "o", "u")
+        keyboardKeys = listOf("s", "h", "i", "y", "o", "u", "a", "e", "b", "d", "g", "j"),
+        audioToSpeak = "室友"
     ),
     Exercise(
         id = "u2_s6_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
-        prompt = "Pilih terjemahan yang tepat",
-        hanziPrompt = "这位 网友 经常 帮我 练 中文",
-        pinyinPrompt = "Zhèwèi wǎngyǒu jīngcháng bāngwǒ liàn Zhōngwén",
-        audioText = "这位网友经常帮我练中文。",
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这位 网友 经常 帮我 练 中文",
+        targetPinyin = "Zhèwèi wǎngyǒu jīngcháng bāngwǒ liàn Zhōngwén",
+        targetTranslation = "Teman online ini sering membantu saya berlatih Mandarin.",
         options = listOf(
-            ExerciseOption(id = "u2_s6_p2_q6_o1", text = "Teman online ini sering membantu saya berlatih Mandarin.", isCorrect = true),
-            ExerciseOption(id = "u2_s6_p2_q6_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
-            ExerciseOption(id = "u2_s6_p2_q6_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
-            ExerciseOption(id = "u2_s6_p2_q6_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+            "Teman online ini sering membantu saya berlatih Mandarin.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        correctAnswer = "Teman online ini sering membantu saya berlatih Mandarin."
+        correctAnswer = "Teman online ini sering membantu saya berlatih Mandarin.",
+        audioToSpeak = "这位网友经常帮我练中文。"
     ),
     Exercise(
         id = "u2_s6_p2_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        prompt = "Pilih terjemahan yang tepat",
-        hanziPrompt = "我的 室友 和 邻居 都很 友好",
-        pinyinPrompt = "Wǒde shìyǒu hé línjū dōuhěn yǒuhǎo",
-        audioText = "我的室友和邻居都很友好。",
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我的 室友 和 邻居 都很 友好",
+        targetPinyin = "Wǒde shìyǒu hé línjū dōuhěn yǒuhǎo",
+        targetTranslation = "Teman sekamar dan tetangga saya semuanya sangat ramah.",
         options = listOf(
-            ExerciseOption(id = "u2_s6_p2_q7_o1", text = "Teman sekamar dan tetangga saya semuanya sangat ramah.", isCorrect = true),
-            ExerciseOption(id = "u2_s6_p2_q7_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
-            ExerciseOption(id = "u2_s6_p2_q7_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
-            ExerciseOption(id = "u2_s6_p2_q7_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+            "Teman sekamar dan tetangga saya semuanya sangat ramah.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        correctAnswer = "Teman sekamar dan tetangga saya semuanya sangat ramah."
+        correctAnswer = "Teman sekamar dan tetangga saya semuanya sangat ramah.",
+        audioToSpeak = "我的室友和邻居都很友好。"
     ),
     Exercise(
         id = "u2_s6_p2_q8",
         type = ExerciseType.FILL_BLANK,
-        prompt = "Lengkapi terjemahan kalimat: \"Teman online ini sering membantu saya berlatih Mandarin.\" (arti 网友 = ________)",
-        hanziPrompt = "这位 网友 经常 帮我 练 中文",
-        pinyinPrompt = "Zhèwèi wǎngyǒu jīngcháng bāngwǒ liàn Zhōngwén",
-        audioText = "这位网友经常帮我练中文。",
-        options = listOf(
-            ExerciseOption(id = "u2_s6_p2_q8_o1", text = "teman internet", isCorrect = true),
-            ExerciseOption(id = "u2_s6_p2_q8_o2", text = "teman sekelas", isCorrect = false),
-            ExerciseOption(id = "u2_s6_p2_q8_o3", text = "teman", isCorrect = false),
-            ExerciseOption(id = "u2_s6_p2_q8_o4", text = "akhiran jamak", isCorrect = false)
-        ),
-        correctAnswer = "teman internet"
+        title = "Lengkapi terjemahan",
+        targetHanzi = "这位 网友 经常 帮我 练 中文",
+        targetPinyin = "Zhèwèi wǎngyǒu jīngcháng bāngwǒ liàn Zhōngwén",
+        targetTranslation = "Teman online ini sering membantu saya berlatih Mandarin.",
+        sentenceWithBlank = "Teman online ini sering membantu saya berlatih Mandarin. (arti 网友 = ________)",
+        options = listOf("teman internet", "teman sekelas", "teman", "akhiran jamak"),
+        correctAnswer = "teman internet",
+        audioToSpeak = "这位网友经常帮我练中文。"
     ),
     Exercise(
         id = "u2_s6_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        prompt = "Apa yang Anda dengar?",
-        hanziPrompt = "Teman online ini sering membantu saya berlatih Mandarin.",
-        audioText = "这位网友经常帮我练中文。",
-        wordChips = listOf(
-            WordChip(id = "u2_s6_p2_q9_c1", hanzi = "这位", pinyin = "Zhèwèi"),
-            WordChip(id = "u2_s6_p2_q9_c2", hanzi = "网友", pinyin = "wǎngyǒu"),
-            WordChip(id = "u2_s6_p2_q9_c3", hanzi = "经常", pinyin = "jīngcháng"),
-            WordChip(id = "u2_s6_p2_q9_c4", hanzi = "帮我", pinyin = "bāngwǒ"),
-            WordChip(id = "u2_s6_p2_q9_c5", hanzi = "练", pinyin = "liàn"),
-            WordChip(id = "u2_s6_p2_q9_c6", hanzi = "中文", pinyin = "Zhōngwén")
-        ),
-        correctOrder = listOf("这位", "网友", "经常", "帮我", "练", "中文"),
-        correctAnswer = "这位网友经常帮我练中文"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Teman online ini sering membantu saya berlatih Mandarin.",
+        targetHanzi = "这位 网友 经常 帮我 练 中文",
+        targetPinyin = "Zhèwèi wǎngyǒu jīngcháng bāngwǒ liàn Zhōngwén",
+        wordChips = listOf("这位:Zhèwèi", "网友:wǎngyǒu", "经常:jīngcháng", "帮我:bāngwǒ", "练:liàn", "中文:Zhōngwén"),
+        correctAnswer = "这位,网友,经常,帮我,练,中文",
+        illustrationRes = 0,
+        audioToSpeak = "这位网友经常帮我练中文。"
     ),
     Exercise(
         id = "u2_s6_p2_q10",
         type = ExerciseType.SENTENCE_BUILDER,
-        prompt = "Susun kalimat Mandarin yang tepat",
-        hanziPrompt = "Teman sekamar dan tetangga saya semuanya sangat ramah.",
-        audioText = "我的室友和邻居都很友好。",
-        wordChips = listOf(
-            WordChip(id = "u2_s6_p2_q10_c1", hanzi = "我的", pinyin = "Wǒde"),
-            WordChip(id = "u2_s6_p2_q10_c2", hanzi = "室友", pinyin = "shìyǒu"),
-            WordChip(id = "u2_s6_p2_q10_c3", hanzi = "和", pinyin = "hé"),
-            WordChip(id = "u2_s6_p2_q10_c4", hanzi = "邻居", pinyin = "línjū"),
-            WordChip(id = "u2_s6_p2_q10_c5", hanzi = "都很", pinyin = "dōuhěn"),
-            WordChip(id = "u2_s6_p2_q10_c6", hanzi = "友好", pinyin = "yǒuhǎo")
-        ),
-        correctOrder = listOf("我的", "室友", "和", "邻居", "都很", "友好"),
-        correctAnswer = "我的室友和邻居都很友好"
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Teman sekamar dan tetangga saya semuanya sangat ramah.",
+        targetHanzi = "我的 室友 和 邻居 都很 友好",
+        targetPinyin = "Wǒde shìyǒu hé línjū dōuhěn yǒuhǎo",
+        wordChips = listOf("我的:Wǒde", "室友:shìyǒu", "和:hé", "邻居:línjū", "都很:dōuhěn", "友好:yǒuhǎo"),
+        correctAnswer = "我的,室友,和,邻居,都很,友好",
+        audioToSpeak = "我的室友和邻居都很友好。"
     )
 )

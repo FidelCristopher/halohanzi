@@ -12,140 +12,137 @@ val bab10Stage2Part1Exercises = listOf(
     Exercise(
         id = "u10_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
-        prompt = "Pilih gambar yang tepat untuk arti kata ini",
-        hanziPrompt = "出租车",
-        pinyinPrompt = "chūzūchē",
-        audioText = "出租车",
-        options = listOf(
-            ExerciseOption(id = "u10_s2_p1_q1_o1", text = "taksi", imageRes = R.drawable.art_trans_taxi, isCorrect = true),
-            ExerciseOption(id = "u10_s2_p1_q1_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
-            ExerciseOption(id = "u10_s2_p1_q1_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
-            ExerciseOption(id = "u10_s2_p1_q1_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
-        ),
-        correctAnswer = "taksi"
+        title = "Pilih gambar yang benar",
+        targetHanzi = "出租车",
+        targetPinyin = "chūzūchē",
+        targetTranslation = "taksi",
+        correctAnswer = "taksi",
+        audioToSpeak = "出租车",
+        pictureOptions = listOf(
+            PictureOption("u10_s2_p1_p1_1", "taksi", "", R.drawable.art_trans_taxi, true),
+            PictureOption("u10_s2_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u10_s2_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u10_s2_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
     Exercise(
         id = "u10_s2_p1_q2",
         type = ExerciseType.PICTURE_CHOICE,
-        prompt = "Pilih gambar yang tepat untuk arti kata ini",
-        hanziPrompt = "开",
-        pinyinPrompt = "kāi",
-        audioText = "开",
-        options = listOf(
-            ExerciseOption(id = "u10_s2_p1_q2_o1", text = "menyetir / membuka", imageRes = R.drawable.art_trans_car, isCorrect = true),
-            ExerciseOption(id = "u10_s2_p1_q2_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
-            ExerciseOption(id = "u10_s2_p1_q2_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
-            ExerciseOption(id = "u10_s2_p1_q2_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
-        ),
-        correctAnswer = "menyetir / membuka"
+        title = "Pilih gambar yang benar",
+        targetHanzi = "开",
+        targetPinyin = "kāi",
+        targetTranslation = "menyetir / membuka",
+        correctAnswer = "menyetir / membuka",
+        audioToSpeak = "开",
+        pictureOptions = listOf(
+            PictureOption("u10_s2_p1_p2_1", "menyetir / membuka", "", R.drawable.art_trans_car, true),
+            PictureOption("u10_s2_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u10_s2_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u10_s2_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
     Exercise(
         id = "u10_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
-        prompt = "Pasangkan kosakata Mandarin dengan artinya",
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPair(id = "u10_s2_p1_mp1", left = "出租车", leftPinyin = "chūzūchē", right = "taksi"),
-            MatchPair(id = "u10_s2_p1_mp2", left = "开", leftPinyin = "kāi", right = "menyetir / membuka"),
-            MatchPair(id = "u10_s2_p1_mp3", left = "车", leftPinyin = "chē", right = "kendaraan / mobil"),
-            MatchPair(id = "u10_s2_p1_mp4", left = "坐", leftPinyin = "zuò", right = "naik / duduk")
+            MatchPairItem("u10_s2_p1_q3_1", "出租车", "chūzūchē", "taksi"),
+            MatchPairItem("u10_s2_p1_q3_2", "开", "kāi", "menyetir / membuka"),
+            MatchPairItem("u10_s2_p1_q3_3", "车", "chē", "kendaraan / mobil"),
+            MatchPairItem("u10_s2_p1_q3_4", "坐", "zuò", "naik / duduk")
         )
     ),
     Exercise(
         id = "u10_s2_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
-        prompt = "Ketik pinyin yang tepat",
-        hanziPrompt = "出租车",
-        pinyinPrompt = "chūzūchē",
-        audioText = "出租车",
-        targetWord = "出租车",
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "taksi",
+        sentenceWithBlank = "出租车 (________)",
+        targetHanzi = "出租车",
+        targetPinyin = "chūzūchē",
         correctAnswer = "chuzuche",
-        keyboardKeys = listOf("c", "h", "u", "z", "u", "c", "h", "e")
+        keyboardKeys = listOf("c", "h", "u", "z", "e", "a", "i", "o", "b", "d", "g", "j"),
+        audioToSpeak = "出租车"
     ),
     Exercise(
         id = "u10_s2_p1_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
-        prompt = "Ketik pinyin yang tepat",
-        hanziPrompt = "开",
-        pinyinPrompt = "kāi",
-        audioText = "开",
-        targetWord = "开",
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menyetir / membuka",
+        sentenceWithBlank = "开 (________)",
+        targetHanzi = "开",
+        targetPinyin = "kāi",
         correctAnswer = "kai",
-        keyboardKeys = listOf("k", "a", "i")
+        keyboardKeys = listOf("k", "a", "i", "e", "o", "u", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "开"
     ),
     Exercise(
         id = "u10_s2_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
-        prompt = "Pilih terjemahan yang tepat",
-        hanziPrompt = "我们 打 出租车 去",
-        pinyinPrompt = "Wǒmen dǎ chūzūchē qù",
-        audioText = "我们打出租车去。",
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我们 打 出租车 去",
+        targetPinyin = "Wǒmen dǎ chūzūchē qù",
+        targetTranslation = "Kita naik taksi ke sana.",
         options = listOf(
-            ExerciseOption(id = "u10_s2_p1_q6_o1", text = "Kita naik taksi ke sana.", isCorrect = true),
-            ExerciseOption(id = "u10_s2_p1_q6_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
-            ExerciseOption(id = "u10_s2_p1_q6_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
-            ExerciseOption(id = "u10_s2_p1_q6_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+            "Kita naik taksi ke sana.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        correctAnswer = "Kita naik taksi ke sana."
+        correctAnswer = "Kita naik taksi ke sana.",
+        audioToSpeak = "我们打出租车去。"
     ),
     Exercise(
         id = "u10_s2_p1_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        prompt = "Pilih terjemahan yang tepat",
-        hanziPrompt = "爸爸 会 开 汽车",
-        pinyinPrompt = "Bàba huì kāi qìchē",
-        audioText = "爸爸会开汽车。",
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "爸爸 会 开 汽车",
+        targetPinyin = "Bàba huì kāi qìchē",
+        targetTranslation = "Ayah bisa menyetir mobil.",
         options = listOf(
-            ExerciseOption(id = "u10_s2_p1_q7_o1", text = "Ayah bisa menyetir mobil.", isCorrect = true),
-            ExerciseOption(id = "u10_s2_p1_q7_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
-            ExerciseOption(id = "u10_s2_p1_q7_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
-            ExerciseOption(id = "u10_s2_p1_q7_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+            "Ayah bisa menyetir mobil.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        correctAnswer = "Ayah bisa menyetir mobil."
+        correctAnswer = "Ayah bisa menyetir mobil.",
+        audioToSpeak = "爸爸会开汽车。"
     ),
     Exercise(
         id = "u10_s2_p1_q8",
         type = ExerciseType.FILL_BLANK,
-        prompt = "Lengkapi terjemahan kalimat: \"Kita naik taksi ke sana.\" (arti 出租车 = ________)",
-        hanziPrompt = "我们 打 出租车 去",
-        pinyinPrompt = "Wǒmen dǎ chūzūchē qù",
-        audioText = "我们打出租车去。",
-        options = listOf(
-            ExerciseOption(id = "u10_s2_p1_q8_o1", text = "taksi", isCorrect = true),
-            ExerciseOption(id = "u10_s2_p1_q8_o2", text = "kendaraan", isCorrect = false),
-            ExerciseOption(id = "u10_s2_p1_q8_o3", text = "naik", isCorrect = false),
-            ExerciseOption(id = "u10_s2_p1_q8_o4", text = "menyetir", isCorrect = false)
-        ),
-        correctAnswer = "taksi"
+        title = "Lengkapi terjemahan",
+        targetHanzi = "我们 打 出租车 去",
+        targetPinyin = "Wǒmen dǎ chūzūchē qù",
+        targetTranslation = "Kita naik taksi ke sana.",
+        sentenceWithBlank = "Kita naik taksi ke sana. (arti 出租车 = ________)",
+        options = listOf("taksi", "kendaraan", "naik", "menyetir"),
+        correctAnswer = "taksi",
+        audioToSpeak = "我们打出租车去。"
     ),
     Exercise(
         id = "u10_s2_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        prompt = "Apa yang Anda dengar?",
-        hanziPrompt = "Kita naik taksi ke sana.",
-        audioText = "我们打出租车去。",
-        wordChips = listOf(
-            WordChip(id = "u10_s2_p1_q9_c1", hanzi = "我们", pinyin = "Wǒmen"),
-            WordChip(id = "u10_s2_p1_q9_c2", hanzi = "打", pinyin = "dǎ"),
-            WordChip(id = "u10_s2_p1_q9_c3", hanzi = "出租车", pinyin = "chūzūchē"),
-            WordChip(id = "u10_s2_p1_q9_c4", hanzi = "去", pinyin = "qù")
-        ),
-        correctOrder = listOf("我们", "打", "出租车", "去"),
-        correctAnswer = "我们打出租车去"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Kita naik taksi ke sana.",
+        targetHanzi = "我们 打 出租车 去",
+        targetPinyin = "Wǒmen dǎ chūzūchē qù",
+        wordChips = listOf("我们:Wǒmen", "打:dǎ", "出租车:chūzūchē", "去:qù"),
+        correctAnswer = "我们,打,出租车,去",
+        illustrationRes = 0,
+        audioToSpeak = "我们打出租车去。"
     ),
     Exercise(
         id = "u10_s2_p1_q10",
         type = ExerciseType.SENTENCE_BUILDER,
-        prompt = "Susun kalimat Mandarin yang tepat",
-        hanziPrompt = "Ayah bisa menyetir mobil.",
-        audioText = "爸爸会开汽车。",
-        wordChips = listOf(
-            WordChip(id = "u10_s2_p1_q10_c1", hanzi = "爸爸", pinyin = "Bàba"),
-            WordChip(id = "u10_s2_p1_q10_c2", hanzi = "会", pinyin = "huì"),
-            WordChip(id = "u10_s2_p1_q10_c3", hanzi = "开", pinyin = "kāi"),
-            WordChip(id = "u10_s2_p1_q10_c4", hanzi = "汽车", pinyin = "qìchē")
-        ),
-        correctOrder = listOf("爸爸", "会", "开", "汽车"),
-        correctAnswer = "爸爸会开汽车"
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Ayah bisa menyetir mobil.",
+        targetHanzi = "爸爸 会 开 汽车",
+        targetPinyin = "Bàba huì kāi qìchē",
+        wordChips = listOf("爸爸:Bàba", "会:huì", "开:kāi", "汽车:qìchē"),
+        correctAnswer = "爸爸,会,开,汽车",
+        audioToSpeak = "爸爸会开汽车。"
     )
 )
 
@@ -153,143 +150,136 @@ val bab10Stage2Part2Exercises = listOf(
     Exercise(
         id = "u10_s2_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
-        prompt = "Pilih gambar yang tepat untuk arti kata ini",
-        hanziPrompt = "出租车",
-        pinyinPrompt = "chūzūchē",
-        audioText = "出租车",
-        options = listOf(
-            ExerciseOption(id = "u10_s2_p2_q1_o1", text = "taksi", imageRes = R.drawable.art_trans_taxi, isCorrect = true),
-            ExerciseOption(id = "u10_s2_p2_q1_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
-            ExerciseOption(id = "u10_s2_p2_q1_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
-            ExerciseOption(id = "u10_s2_p2_q1_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
-        ),
-        correctAnswer = "taksi"
+        title = "Pilih gambar yang benar",
+        targetHanzi = "出租车",
+        targetPinyin = "chūzūchē",
+        targetTranslation = "taksi",
+        correctAnswer = "taksi",
+        audioToSpeak = "出租车",
+        pictureOptions = listOf(
+            PictureOption("u10_s2_p2_p1_1", "taksi", "", R.drawable.art_trans_taxi, true),
+            PictureOption("u10_s2_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u10_s2_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u10_s2_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
     Exercise(
         id = "u10_s2_p2_q2",
         type = ExerciseType.PICTURE_CHOICE,
-        prompt = "Pilih gambar yang tepat untuk arti kata ini",
-        hanziPrompt = "开",
-        pinyinPrompt = "kāi",
-        audioText = "开",
-        options = listOf(
-            ExerciseOption(id = "u10_s2_p2_q2_o1", text = "menyetir / membuka", imageRes = R.drawable.art_trans_car, isCorrect = true),
-            ExerciseOption(id = "u10_s2_p2_q2_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
-            ExerciseOption(id = "u10_s2_p2_q2_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
-            ExerciseOption(id = "u10_s2_p2_q2_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
-        ),
-        correctAnswer = "menyetir / membuka"
+        title = "Pilih gambar yang benar",
+        targetHanzi = "开",
+        targetPinyin = "kāi",
+        targetTranslation = "menyetir / membuka",
+        correctAnswer = "menyetir / membuka",
+        audioToSpeak = "开",
+        pictureOptions = listOf(
+            PictureOption("u10_s2_p2_p2_1", "menyetir / membuka", "", R.drawable.art_trans_car, true),
+            PictureOption("u10_s2_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u10_s2_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u10_s2_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
     Exercise(
         id = "u10_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
-        prompt = "Pasangkan kosakata Mandarin dengan artinya",
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPair(id = "u10_s2_p2_mp1", left = "出租车", leftPinyin = "chūzūchē", right = "taksi"),
-            MatchPair(id = "u10_s2_p2_mp2", left = "开", leftPinyin = "kāi", right = "menyetir / membuka"),
-            MatchPair(id = "u10_s2_p2_mp3", left = "车", leftPinyin = "chē", right = "kendaraan / mobil"),
-            MatchPair(id = "u10_s2_p2_mp4", left = "坐", leftPinyin = "zuò", right = "naik / duduk")
+            MatchPairItem("u10_s2_p2_q3_1", "出租车", "chūzūchē", "taksi"),
+            MatchPairItem("u10_s2_p2_q3_2", "开", "kāi", "menyetir / membuka"),
+            MatchPairItem("u10_s2_p2_q3_3", "车", "chē", "kendaraan / mobil"),
+            MatchPairItem("u10_s2_p2_q3_4", "坐", "zuò", "naik / duduk")
         )
     ),
     Exercise(
         id = "u10_s2_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
-        prompt = "Ketik pinyin yang tepat",
-        hanziPrompt = "出租车",
-        pinyinPrompt = "chūzūchē",
-        audioText = "出租车",
-        targetWord = "出租车",
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "taksi",
+        sentenceWithBlank = "出租车 (________)",
+        targetHanzi = "出租车",
+        targetPinyin = "chūzūchē",
         correctAnswer = "chuzuche",
-        keyboardKeys = listOf("c", "h", "u", "z", "u", "c", "h", "e")
+        keyboardKeys = listOf("c", "h", "u", "z", "e", "a", "i", "o", "b", "d", "g", "j"),
+        audioToSpeak = "出租车"
     ),
     Exercise(
         id = "u10_s2_p2_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
-        prompt = "Ketik pinyin yang tepat",
-        hanziPrompt = "开",
-        pinyinPrompt = "kāi",
-        audioText = "开",
-        targetWord = "开",
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menyetir / membuka",
+        sentenceWithBlank = "开 (________)",
+        targetHanzi = "开",
+        targetPinyin = "kāi",
         correctAnswer = "kai",
-        keyboardKeys = listOf("k", "a", "i")
+        keyboardKeys = listOf("k", "a", "i", "e", "o", "u", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "开"
     ),
     Exercise(
         id = "u10_s2_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
-        prompt = "Pilih terjemahan yang tepat",
-        hanziPrompt = "外面 下大雨 了咱们 坐 出租车 吧",
-        pinyinPrompt = "Wàimiàn xiàdàyǔ lezánmen zuò chūzūchē ba",
-        audioText = "外面下大雨了咱们坐出租车吧。",
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "外面 下大雨 了咱们 坐 出租车 吧",
+        targetPinyin = "Wàimiàn xiàdàyǔ lezánmen zuò chūzūchē ba",
+        targetTranslation = "Di luar hujan deras, kita naik taksi saja ya.",
         options = listOf(
-            ExerciseOption(id = "u10_s2_p2_q6_o1", text = "Di luar hujan deras, kita naik taksi saja ya.", isCorrect = true),
-            ExerciseOption(id = "u10_s2_p2_q6_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
-            ExerciseOption(id = "u10_s2_p2_q6_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
-            ExerciseOption(id = "u10_s2_p2_q6_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+            "Di luar hujan deras, kita naik taksi saja ya.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        correctAnswer = "Di luar hujan deras, kita naik taksi saja ya."
+        correctAnswer = "Di luar hujan deras, kita naik taksi saja ya.",
+        audioToSpeak = "外面下大雨了咱们坐出租车吧。"
     ),
     Exercise(
         id = "u10_s2_p2_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        prompt = "Pilih terjemahan yang tepat",
-        hanziPrompt = "请帮 我 开 一下 窗户 透气",
-        pinyinPrompt = "Qǐngbāng wǒ kāi yíxià chuānghu tòuqì",
-        audioText = "请帮我开一下窗户透气。",
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "请帮 我 开 一下 窗户 透气",
+        targetPinyin = "Qǐngbāng wǒ kāi yíxià chuānghu tòuqì",
+        targetTranslation = "Tolong bukakan jendela sebentar agar udara masuk.",
         options = listOf(
-            ExerciseOption(id = "u10_s2_p2_q7_o1", text = "Tolong bukakan jendela sebentar agar udara masuk.", isCorrect = true),
-            ExerciseOption(id = "u10_s2_p2_q7_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
-            ExerciseOption(id = "u10_s2_p2_q7_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
-            ExerciseOption(id = "u10_s2_p2_q7_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+            "Tolong bukakan jendela sebentar agar udara masuk.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        correctAnswer = "Tolong bukakan jendela sebentar agar udara masuk."
+        correctAnswer = "Tolong bukakan jendela sebentar agar udara masuk.",
+        audioToSpeak = "请帮我开一下窗户透气。"
     ),
     Exercise(
         id = "u10_s2_p2_q8",
         type = ExerciseType.FILL_BLANK,
-        prompt = "Lengkapi terjemahan kalimat: \"Di luar hujan deras, kita naik taksi saja ya.\" (arti 出租车 = ________)",
-        hanziPrompt = "外面 下大雨 了咱们 坐 出租车 吧",
-        pinyinPrompt = "Wàimiàn xiàdàyǔ lezánmen zuò chūzūchē ba",
-        audioText = "外面下大雨了咱们坐出租车吧。",
-        options = listOf(
-            ExerciseOption(id = "u10_s2_p2_q8_o1", text = "taksi", isCorrect = true),
-            ExerciseOption(id = "u10_s2_p2_q8_o2", text = "kendaraan", isCorrect = false),
-            ExerciseOption(id = "u10_s2_p2_q8_o3", text = "naik", isCorrect = false),
-            ExerciseOption(id = "u10_s2_p2_q8_o4", text = "menyetir", isCorrect = false)
-        ),
-        correctAnswer = "taksi"
+        title = "Lengkapi terjemahan",
+        targetHanzi = "外面 下大雨 了咱们 坐 出租车 吧",
+        targetPinyin = "Wàimiàn xiàdàyǔ lezánmen zuò chūzūchē ba",
+        targetTranslation = "Di luar hujan deras, kita naik taksi saja ya.",
+        sentenceWithBlank = "Di luar hujan deras, kita naik taksi saja ya. (arti 出租车 = ________)",
+        options = listOf("taksi", "kendaraan", "naik", "menyetir"),
+        correctAnswer = "taksi",
+        audioToSpeak = "外面下大雨了咱们坐出租车吧。"
     ),
     Exercise(
         id = "u10_s2_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        prompt = "Apa yang Anda dengar?",
-        hanziPrompt = "Di luar hujan deras, kita naik taksi saja ya.",
-        audioText = "外面下大雨了咱们坐出租车吧。",
-        wordChips = listOf(
-            WordChip(id = "u10_s2_p2_q9_c1", hanzi = "外面", pinyin = "Wàimiàn"),
-            WordChip(id = "u10_s2_p2_q9_c2", hanzi = "下大雨", pinyin = "xiàdàyǔ"),
-            WordChip(id = "u10_s2_p2_q9_c3", hanzi = "了咱们", pinyin = "lezánmen"),
-            WordChip(id = "u10_s2_p2_q9_c4", hanzi = "坐", pinyin = "zuò"),
-            WordChip(id = "u10_s2_p2_q9_c5", hanzi = "出租车", pinyin = "chūzūchē"),
-            WordChip(id = "u10_s2_p2_q9_c6", hanzi = "吧", pinyin = "ba")
-        ),
-        correctOrder = listOf("外面", "下大雨", "了咱们", "坐", "出租车", "吧"),
-        correctAnswer = "外面下大雨了咱们坐出租车吧"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Di luar hujan deras, kita naik taksi saja ya.",
+        targetHanzi = "外面 下大雨 了咱们 坐 出租车 吧",
+        targetPinyin = "Wàimiàn xiàdàyǔ lezánmen zuò chūzūchē ba",
+        wordChips = listOf("外面:Wàimiàn", "下大雨:xiàdàyǔ", "了咱们:lezánmen", "坐:zuò", "出租车:chūzūchē", "吧:ba"),
+        correctAnswer = "外面,下大雨,了咱们,坐,出租车,吧",
+        illustrationRes = 0,
+        audioToSpeak = "外面下大雨了咱们坐出租车吧。"
     ),
     Exercise(
         id = "u10_s2_p2_q10",
         type = ExerciseType.SENTENCE_BUILDER,
-        prompt = "Susun kalimat Mandarin yang tepat",
-        hanziPrompt = "Tolong bukakan jendela sebentar agar udara masuk.",
-        audioText = "请帮我开一下窗户透气。",
-        wordChips = listOf(
-            WordChip(id = "u10_s2_p2_q10_c1", hanzi = "请帮", pinyin = "Qǐngbāng"),
-            WordChip(id = "u10_s2_p2_q10_c2", hanzi = "我", pinyin = "wǒ"),
-            WordChip(id = "u10_s2_p2_q10_c3", hanzi = "开", pinyin = "kāi"),
-            WordChip(id = "u10_s2_p2_q10_c4", hanzi = "一下", pinyin = "yíxià"),
-            WordChip(id = "u10_s2_p2_q10_c5", hanzi = "窗户", pinyin = "chuānghu"),
-            WordChip(id = "u10_s2_p2_q10_c6", hanzi = "透气", pinyin = "tòuqì")
-        ),
-        correctOrder = listOf("请帮", "我", "开", "一下", "窗户", "透气"),
-        correctAnswer = "请帮我开一下窗户透气"
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Tolong bukakan jendela sebentar agar udara masuk.",
+        targetHanzi = "请帮 我 开 一下 窗户 透气",
+        targetPinyin = "Qǐngbāng wǒ kāi yíxià chuānghu tòuqì",
+        wordChips = listOf("请帮:Qǐngbāng", "我:wǒ", "开:kāi", "一下:yíxià", "窗户:chuānghu", "透气:tòuqì"),
+        correctAnswer = "请帮,我,开,一下,窗户,透气",
+        audioToSpeak = "请帮我开一下窗户透气。"
     )
 )

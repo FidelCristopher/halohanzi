@@ -12,140 +12,137 @@ val bab16Stage1Part1Exercises = listOf(
     Exercise(
         id = "u16_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
-        prompt = "Pilih gambar yang tepat untuk arti kata ini",
-        hanziPrompt = "生病",
-        pinyinPrompt = "shēngbìng",
-        audioText = "生病",
-        options = listOf(
-            ExerciseOption(id = "u16_s1_p1_q1_o1", text = "sakit", imageRes = R.drawable.art_person_dokter, isCorrect = true),
-            ExerciseOption(id = "u16_s1_p1_q1_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
-            ExerciseOption(id = "u16_s1_p1_q1_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
-            ExerciseOption(id = "u16_s1_p1_q1_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
-        ),
-        correctAnswer = "sakit"
+        title = "Pilih gambar yang benar",
+        targetHanzi = "生病",
+        targetPinyin = "shēngbìng",
+        targetTranslation = "sakit",
+        correctAnswer = "sakit",
+        audioToSpeak = "生病",
+        pictureOptions = listOf(
+            PictureOption("u16_s1_p1_p1_1", "sakit", "", R.drawable.art_person_dokter, true),
+            PictureOption("u16_s1_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u16_s1_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u16_s1_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
     Exercise(
         id = "u16_s1_p1_q2",
         type = ExerciseType.PICTURE_CHOICE,
-        prompt = "Pilih gambar yang tepat untuk arti kata ini",
-        hanziPrompt = "看病",
-        pinyinPrompt = "kànbìng",
-        audioText = "看病",
-        options = listOf(
-            ExerciseOption(id = "u16_s1_p1_q2_o1", text = "berobat / periksa dokter", imageRes = R.drawable.art_person_dokter, isCorrect = true),
-            ExerciseOption(id = "u16_s1_p1_q2_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
-            ExerciseOption(id = "u16_s1_p1_q2_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
-            ExerciseOption(id = "u16_s1_p1_q2_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
-        ),
-        correctAnswer = "berobat / periksa dokter"
+        title = "Pilih gambar yang benar",
+        targetHanzi = "看病",
+        targetPinyin = "kànbìng",
+        targetTranslation = "berobat / periksa dokter",
+        correctAnswer = "berobat / periksa dokter",
+        audioToSpeak = "看病",
+        pictureOptions = listOf(
+            PictureOption("u16_s1_p1_p2_1", "berobat / periksa dokter", "", R.drawable.art_person_dokter, true),
+            PictureOption("u16_s1_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u16_s1_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u16_s1_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
     Exercise(
         id = "u16_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
-        prompt = "Pasangkan kosakata Mandarin dengan artinya",
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPair(id = "u16_s1_p1_mp1", left = "生病", leftPinyin = "shēngbìng", right = "sakit"),
-            MatchPair(id = "u16_s1_p1_mp2", left = "看病", leftPinyin = "kànbìng", right = "berobat / periksa dokter"),
-            MatchPair(id = "u16_s1_p1_mp3", left = "医院", leftPinyin = "yīyuàn", right = "rumah sakit"),
-            MatchPair(id = "u16_s1_p1_mp4", left = "病", leftPinyin = "bìng", right = "penyakit / sakit")
+            MatchPairItem("u16_s1_p1_q3_1", "生病", "shēngbìng", "sakit"),
+            MatchPairItem("u16_s1_p1_q3_2", "看病", "kànbìng", "berobat / periksa dokter"),
+            MatchPairItem("u16_s1_p1_q3_3", "医院", "yīyuàn", "rumah sakit"),
+            MatchPairItem("u16_s1_p1_q3_4", "病", "bìng", "penyakit / sakit")
         )
     ),
     Exercise(
         id = "u16_s1_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
-        prompt = "Ketik pinyin yang tepat",
-        hanziPrompt = "生病",
-        pinyinPrompt = "shēngbìng",
-        audioText = "生病",
-        targetWord = "生病",
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "sakit",
+        sentenceWithBlank = "生病 (________)",
+        targetHanzi = "生病",
+        targetPinyin = "shēngbìng",
         correctAnswer = "shengbing",
-        keyboardKeys = listOf("s", "h", "e", "n", "g", "b", "i", "n", "g")
+        keyboardKeys = listOf("s", "h", "e", "n", "g", "b", "i", "a", "o", "u", "d", "j"),
+        audioToSpeak = "生病"
     ),
     Exercise(
         id = "u16_s1_p1_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
-        prompt = "Ketik pinyin yang tepat",
-        hanziPrompt = "看病",
-        pinyinPrompt = "kànbìng",
-        audioText = "看病",
-        targetWord = "看病",
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "berobat / periksa dokter",
+        sentenceWithBlank = "看病 (________)",
+        targetHanzi = "看病",
+        targetPinyin = "kànbìng",
         correctAnswer = "kanbing",
-        keyboardKeys = listOf("k", "a", "n", "b", "i", "n", "g")
+        keyboardKeys = listOf("k", "a", "n", "b", "i", "g", "e", "o", "u", "d", "h", "j"),
+        audioToSpeak = "看病"
     ),
     Exercise(
         id = "u16_s1_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
-        prompt = "Pilih terjemahan yang tepat",
-        hanziPrompt = "他 今天 生病 了",
-        pinyinPrompt = "Tā jīntiān shēngbìng le",
-        audioText = "他今天生病了。",
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "他 今天 生病 了",
+        targetPinyin = "Tā jīntiān shēngbìng le",
+        targetTranslation = "Hari ini dia sedang sakit.",
         options = listOf(
-            ExerciseOption(id = "u16_s1_p1_q6_o1", text = "Hari ini dia sedang sakit.", isCorrect = true),
-            ExerciseOption(id = "u16_s1_p1_q6_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
-            ExerciseOption(id = "u16_s1_p1_q6_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
-            ExerciseOption(id = "u16_s1_p1_q6_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+            "Hari ini dia sedang sakit.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        correctAnswer = "Hari ini dia sedang sakit."
+        correctAnswer = "Hari ini dia sedang sakit.",
+        audioToSpeak = "他今天生病了。"
     ),
     Exercise(
         id = "u16_s1_p1_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        prompt = "Pilih terjemahan yang tepat",
-        hanziPrompt = "妈妈 带 我 看病",
-        pinyinPrompt = "Māma dài wǒ kànbìng",
-        audioText = "妈妈带我看病。",
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "妈妈 带 我 看病",
+        targetPinyin = "Māma dài wǒ kànbìng",
+        targetTranslation = "Ibu membawa saya periksa ke dokter.",
         options = listOf(
-            ExerciseOption(id = "u16_s1_p1_q7_o1", text = "Ibu membawa saya periksa ke dokter.", isCorrect = true),
-            ExerciseOption(id = "u16_s1_p1_q7_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
-            ExerciseOption(id = "u16_s1_p1_q7_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
-            ExerciseOption(id = "u16_s1_p1_q7_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+            "Ibu membawa saya periksa ke dokter.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        correctAnswer = "Ibu membawa saya periksa ke dokter."
+        correctAnswer = "Ibu membawa saya periksa ke dokter.",
+        audioToSpeak = "妈妈带我看病。"
     ),
     Exercise(
         id = "u16_s1_p1_q8",
         type = ExerciseType.FILL_BLANK,
-        prompt = "Lengkapi terjemahan kalimat: \"Hari ini dia sedang sakit.\" (arti 生病 = ________)",
-        hanziPrompt = "他 今天 生病 了",
-        pinyinPrompt = "Tā jīntiān shēngbìng le",
-        audioText = "他今天生病了。",
-        options = listOf(
-            ExerciseOption(id = "u16_s1_p1_q8_o1", text = "sakit", isCorrect = true),
-            ExerciseOption(id = "u16_s1_p1_q8_o2", text = "berobat", isCorrect = false),
-            ExerciseOption(id = "u16_s1_p1_q8_o3", text = "rumah sakit", isCorrect = false),
-            ExerciseOption(id = "u16_s1_p1_q8_o4", text = "penyakit", isCorrect = false)
-        ),
-        correctAnswer = "sakit"
+        title = "Lengkapi terjemahan",
+        targetHanzi = "他 今天 生病 了",
+        targetPinyin = "Tā jīntiān shēngbìng le",
+        targetTranslation = "Hari ini dia sedang sakit.",
+        sentenceWithBlank = "Hari ini dia sedang sakit. (arti 生病 = ________)",
+        options = listOf("sakit", "berobat", "rumah sakit", "penyakit"),
+        correctAnswer = "sakit",
+        audioToSpeak = "他今天生病了。"
     ),
     Exercise(
         id = "u16_s1_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        prompt = "Apa yang Anda dengar?",
-        hanziPrompt = "Hari ini dia sedang sakit.",
-        audioText = "他今天生病了。",
-        wordChips = listOf(
-            WordChip(id = "u16_s1_p1_q9_c1", hanzi = "他", pinyin = "Tā"),
-            WordChip(id = "u16_s1_p1_q9_c2", hanzi = "今天", pinyin = "jīntiān"),
-            WordChip(id = "u16_s1_p1_q9_c3", hanzi = "生病", pinyin = "shēngbìng"),
-            WordChip(id = "u16_s1_p1_q9_c4", hanzi = "了", pinyin = "le")
-        ),
-        correctOrder = listOf("他", "今天", "生病", "了"),
-        correctAnswer = "他今天生病了"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Hari ini dia sedang sakit.",
+        targetHanzi = "他 今天 生病 了",
+        targetPinyin = "Tā jīntiān shēngbìng le",
+        wordChips = listOf("他:Tā", "今天:jīntiān", "生病:shēngbìng", "了:le"),
+        correctAnswer = "他,今天,生病,了",
+        illustrationRes = 0,
+        audioToSpeak = "他今天生病了。"
     ),
     Exercise(
         id = "u16_s1_p1_q10",
         type = ExerciseType.SENTENCE_BUILDER,
-        prompt = "Susun kalimat Mandarin yang tepat",
-        hanziPrompt = "Ibu membawa saya periksa ke dokter.",
-        audioText = "妈妈带我看病。",
-        wordChips = listOf(
-            WordChip(id = "u16_s1_p1_q10_c1", hanzi = "妈妈", pinyin = "Māma"),
-            WordChip(id = "u16_s1_p1_q10_c2", hanzi = "带", pinyin = "dài"),
-            WordChip(id = "u16_s1_p1_q10_c3", hanzi = "我", pinyin = "wǒ"),
-            WordChip(id = "u16_s1_p1_q10_c4", hanzi = "看病", pinyin = "kànbìng")
-        ),
-        correctOrder = listOf("妈妈", "带", "我", "看病"),
-        correctAnswer = "妈妈带我看病"
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Ibu membawa saya periksa ke dokter.",
+        targetHanzi = "妈妈 带 我 看病",
+        targetPinyin = "Māma dài wǒ kànbìng",
+        wordChips = listOf("妈妈:Māma", "带:dài", "我:wǒ", "看病:kànbìng"),
+        correctAnswer = "妈妈,带,我,看病",
+        audioToSpeak = "妈妈带我看病。"
     )
 )
 
@@ -153,143 +150,136 @@ val bab16Stage1Part2Exercises = listOf(
     Exercise(
         id = "u16_s1_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
-        prompt = "Pilih gambar yang tepat untuk arti kata ini",
-        hanziPrompt = "生病",
-        pinyinPrompt = "shēngbìng",
-        audioText = "生病",
-        options = listOf(
-            ExerciseOption(id = "u16_s1_p2_q1_o1", text = "sakit", imageRes = R.drawable.art_person_dokter, isCorrect = true),
-            ExerciseOption(id = "u16_s1_p2_q1_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
-            ExerciseOption(id = "u16_s1_p2_q1_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
-            ExerciseOption(id = "u16_s1_p2_q1_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
-        ),
-        correctAnswer = "sakit"
+        title = "Pilih gambar yang benar",
+        targetHanzi = "生病",
+        targetPinyin = "shēngbìng",
+        targetTranslation = "sakit",
+        correctAnswer = "sakit",
+        audioToSpeak = "生病",
+        pictureOptions = listOf(
+            PictureOption("u16_s1_p2_p1_1", "sakit", "", R.drawable.art_person_dokter, true),
+            PictureOption("u16_s1_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u16_s1_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u16_s1_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
     Exercise(
         id = "u16_s1_p2_q2",
         type = ExerciseType.PICTURE_CHOICE,
-        prompt = "Pilih gambar yang tepat untuk arti kata ini",
-        hanziPrompt = "看病",
-        pinyinPrompt = "kànbìng",
-        audioText = "看病",
-        options = listOf(
-            ExerciseOption(id = "u16_s1_p2_q2_o1", text = "berobat / periksa dokter", imageRes = R.drawable.art_person_dokter, isCorrect = true),
-            ExerciseOption(id = "u16_s1_p2_q2_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
-            ExerciseOption(id = "u16_s1_p2_q2_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
-            ExerciseOption(id = "u16_s1_p2_q2_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
-        ),
-        correctAnswer = "berobat / periksa dokter"
+        title = "Pilih gambar yang benar",
+        targetHanzi = "看病",
+        targetPinyin = "kànbìng",
+        targetTranslation = "berobat / periksa dokter",
+        correctAnswer = "berobat / periksa dokter",
+        audioToSpeak = "看病",
+        pictureOptions = listOf(
+            PictureOption("u16_s1_p2_p2_1", "berobat / periksa dokter", "", R.drawable.art_person_dokter, true),
+            PictureOption("u16_s1_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u16_s1_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u16_s1_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
     Exercise(
         id = "u16_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
-        prompt = "Pasangkan kosakata Mandarin dengan artinya",
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPair(id = "u16_s1_p2_mp1", left = "生病", leftPinyin = "shēngbìng", right = "sakit"),
-            MatchPair(id = "u16_s1_p2_mp2", left = "看病", leftPinyin = "kànbìng", right = "berobat / periksa dokter"),
-            MatchPair(id = "u16_s1_p2_mp3", left = "医院", leftPinyin = "yīyuàn", right = "rumah sakit"),
-            MatchPair(id = "u16_s1_p2_mp4", left = "病", leftPinyin = "bìng", right = "penyakit / sakit")
+            MatchPairItem("u16_s1_p2_q3_1", "生病", "shēngbìng", "sakit"),
+            MatchPairItem("u16_s1_p2_q3_2", "看病", "kànbìng", "berobat / periksa dokter"),
+            MatchPairItem("u16_s1_p2_q3_3", "医院", "yīyuàn", "rumah sakit"),
+            MatchPairItem("u16_s1_p2_q3_4", "病", "bìng", "penyakit / sakit")
         )
     ),
     Exercise(
         id = "u16_s1_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
-        prompt = "Ketik pinyin yang tepat",
-        hanziPrompt = "生病",
-        pinyinPrompt = "shēngbìng",
-        audioText = "生病",
-        targetWord = "生病",
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "sakit",
+        sentenceWithBlank = "生病 (________)",
+        targetHanzi = "生病",
+        targetPinyin = "shēngbìng",
         correctAnswer = "shengbing",
-        keyboardKeys = listOf("s", "h", "e", "n", "g", "b", "i", "n", "g")
+        keyboardKeys = listOf("s", "h", "e", "n", "g", "b", "i", "a", "o", "u", "d", "j"),
+        audioToSpeak = "生病"
     ),
     Exercise(
         id = "u16_s1_p2_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
-        prompt = "Ketik pinyin yang tepat",
-        hanziPrompt = "看病",
-        pinyinPrompt = "kànbìng",
-        audioText = "看病",
-        targetWord = "看病",
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "berobat / periksa dokter",
+        sentenceWithBlank = "看病 (________)",
+        targetHanzi = "看病",
+        targetPinyin = "kànbìng",
         correctAnswer = "kanbing",
-        keyboardKeys = listOf("k", "a", "n", "b", "i", "n", "g")
+        keyboardKeys = listOf("k", "a", "n", "b", "i", "g", "e", "o", "u", "d", "h", "j"),
+        audioToSpeak = "看病"
     ),
     Exercise(
         id = "u16_s1_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
-        prompt = "Pilih terjemahan yang tepat",
-        hanziPrompt = "天气 变化大 注意 保暖 别 生病",
-        pinyinPrompt = "Tiānqì biànhuàdà zhùyì bǎonuǎn bié shēngbìng",
-        audioText = "天气变化大注意保暖别生病。",
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "天气 变化大 注意 保暖 别 生病",
+        targetPinyin = "Tiānqì biànhuàdà zhùyì bǎonuǎn bié shēngbìng",
+        targetTranslation = "Cuaca berubah drastis, jaga kehangatan agar tidak sakit.",
         options = listOf(
-            ExerciseOption(id = "u16_s1_p2_q6_o1", text = "Cuaca berubah drastis, jaga kehangatan agar tidak sakit.", isCorrect = true),
-            ExerciseOption(id = "u16_s1_p2_q6_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
-            ExerciseOption(id = "u16_s1_p2_q6_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
-            ExerciseOption(id = "u16_s1_p2_q6_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+            "Cuaca berubah drastis, jaga kehangatan agar tidak sakit.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        correctAnswer = "Cuaca berubah drastis, jaga kehangatan agar tidak sakit."
+        correctAnswer = "Cuaca berubah drastis, jaga kehangatan agar tidak sakit.",
+        audioToSpeak = "天气变化大注意保暖别生病。"
     ),
     Exercise(
         id = "u16_s1_p2_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        prompt = "Pilih terjemahan yang tepat",
-        hanziPrompt = "发烧 了就 赶紧去 医院 看病 吧",
-        pinyinPrompt = "Fāshāo lejiù gǎnjǐnqù yīyuàn kànbìng ba",
-        audioText = "发烧了就赶紧去医院看病吧。",
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "发烧 了就 赶紧去 医院 看病 吧",
+        targetPinyin = "Fāshāo lejiù gǎnjǐnqù yīyuàn kànbìng ba",
+        targetTranslation = "Kalau demam segeralah pergi berobat ke rumah sakit.",
         options = listOf(
-            ExerciseOption(id = "u16_s1_p2_q7_o1", text = "Kalau demam segeralah pergi berobat ke rumah sakit.", isCorrect = true),
-            ExerciseOption(id = "u16_s1_p2_q7_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
-            ExerciseOption(id = "u16_s1_p2_q7_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
-            ExerciseOption(id = "u16_s1_p2_q7_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+            "Kalau demam segeralah pergi berobat ke rumah sakit.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        correctAnswer = "Kalau demam segeralah pergi berobat ke rumah sakit."
+        correctAnswer = "Kalau demam segeralah pergi berobat ke rumah sakit.",
+        audioToSpeak = "发烧了就赶紧去医院看病吧。"
     ),
     Exercise(
         id = "u16_s1_p2_q8",
         type = ExerciseType.FILL_BLANK,
-        prompt = "Lengkapi terjemahan kalimat: \"Cuaca berubah drastis, jaga kehangatan agar tidak sakit.\" (arti 生病 = ________)",
-        hanziPrompt = "天气 变化大 注意 保暖 别 生病",
-        pinyinPrompt = "Tiānqì biànhuàdà zhùyì bǎonuǎn bié shēngbìng",
-        audioText = "天气变化大注意保暖别生病。",
-        options = listOf(
-            ExerciseOption(id = "u16_s1_p2_q8_o1", text = "sakit", isCorrect = true),
-            ExerciseOption(id = "u16_s1_p2_q8_o2", text = "berobat", isCorrect = false),
-            ExerciseOption(id = "u16_s1_p2_q8_o3", text = "rumah sakit", isCorrect = false),
-            ExerciseOption(id = "u16_s1_p2_q8_o4", text = "penyakit", isCorrect = false)
-        ),
-        correctAnswer = "sakit"
+        title = "Lengkapi terjemahan",
+        targetHanzi = "天气 变化大 注意 保暖 别 生病",
+        targetPinyin = "Tiānqì biànhuàdà zhùyì bǎonuǎn bié shēngbìng",
+        targetTranslation = "Cuaca berubah drastis, jaga kehangatan agar tidak sakit.",
+        sentenceWithBlank = "Cuaca berubah drastis, jaga kehangatan agar tidak sakit. (arti 生病 = ________)",
+        options = listOf("sakit", "berobat", "rumah sakit", "penyakit"),
+        correctAnswer = "sakit",
+        audioToSpeak = "天气变化大注意保暖别生病。"
     ),
     Exercise(
         id = "u16_s1_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        prompt = "Apa yang Anda dengar?",
-        hanziPrompt = "Cuaca berubah drastis, jaga kehangatan agar tidak sakit.",
-        audioText = "天气变化大注意保暖别生病。",
-        wordChips = listOf(
-            WordChip(id = "u16_s1_p2_q9_c1", hanzi = "天气", pinyin = "Tiānqì"),
-            WordChip(id = "u16_s1_p2_q9_c2", hanzi = "变化大", pinyin = "biànhuàdà"),
-            WordChip(id = "u16_s1_p2_q9_c3", hanzi = "注意", pinyin = "zhùyì"),
-            WordChip(id = "u16_s1_p2_q9_c4", hanzi = "保暖", pinyin = "bǎonuǎn"),
-            WordChip(id = "u16_s1_p2_q9_c5", hanzi = "别", pinyin = "bié"),
-            WordChip(id = "u16_s1_p2_q9_c6", hanzi = "生病", pinyin = "shēngbìng")
-        ),
-        correctOrder = listOf("天气", "变化大", "注意", "保暖", "别", "生病"),
-        correctAnswer = "天气变化大注意保暖别生病"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Cuaca berubah drastis, jaga kehangatan agar tidak sakit.",
+        targetHanzi = "天气 变化大 注意 保暖 别 生病",
+        targetPinyin = "Tiānqì biànhuàdà zhùyì bǎonuǎn bié shēngbìng",
+        wordChips = listOf("天气:Tiānqì", "变化大:biànhuàdà", "注意:zhùyì", "保暖:bǎonuǎn", "别:bié", "生病:shēngbìng"),
+        correctAnswer = "天气,变化大,注意,保暖,别,生病",
+        illustrationRes = 0,
+        audioToSpeak = "天气变化大注意保暖别生病。"
     ),
     Exercise(
         id = "u16_s1_p2_q10",
         type = ExerciseType.SENTENCE_BUILDER,
-        prompt = "Susun kalimat Mandarin yang tepat",
-        hanziPrompt = "Kalau demam segeralah pergi berobat ke rumah sakit.",
-        audioText = "发烧了就赶紧去医院看病吧。",
-        wordChips = listOf(
-            WordChip(id = "u16_s1_p2_q10_c1", hanzi = "发烧", pinyin = "Fāshāo"),
-            WordChip(id = "u16_s1_p2_q10_c2", hanzi = "了就", pinyin = "lejiù"),
-            WordChip(id = "u16_s1_p2_q10_c3", hanzi = "赶紧去", pinyin = "gǎnjǐnqù"),
-            WordChip(id = "u16_s1_p2_q10_c4", hanzi = "医院", pinyin = "yīyuàn"),
-            WordChip(id = "u16_s1_p2_q10_c5", hanzi = "看病", pinyin = "kànbìng"),
-            WordChip(id = "u16_s1_p2_q10_c6", hanzi = "吧", pinyin = "ba")
-        ),
-        correctOrder = listOf("发烧", "了就", "赶紧去", "医院", "看病", "吧"),
-        correctAnswer = "发烧了就赶紧去医院看病吧"
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Kalau demam segeralah pergi berobat ke rumah sakit.",
+        targetHanzi = "发烧 了就 赶紧去 医院 看病 吧",
+        targetPinyin = "Fāshāo lejiù gǎnjǐnqù yīyuàn kànbìng ba",
+        wordChips = listOf("发烧:Fāshāo", "了就:lejiù", "赶紧去:gǎnjǐnqù", "医院:yīyuàn", "看病:kànbìng", "吧:ba"),
+        correctAnswer = "发烧,了就,赶紧去,医院,看病,吧",
+        audioToSpeak = "发烧了就赶紧去医院看病吧。"
     )
 )

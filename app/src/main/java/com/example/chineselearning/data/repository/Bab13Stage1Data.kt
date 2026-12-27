@@ -12,140 +12,137 @@ val bab13Stage1Part1Exercises = listOf(
     Exercise(
         id = "u13_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
-        prompt = "Pilih gambar yang tepat untuk arti kata ini",
-        hanziPrompt = "天气",
-        pinyinPrompt = "tiānqì",
-        audioText = "天气",
-        options = listOf(
-            ExerciseOption(id = "u13_s1_p1_q1_o1", text = "cuaca", imageRes = R.drawable.art_weather_sunny, isCorrect = true),
-            ExerciseOption(id = "u13_s1_p1_q1_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
-            ExerciseOption(id = "u13_s1_p1_q1_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
-            ExerciseOption(id = "u13_s1_p1_q1_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
-        ),
-        correctAnswer = "cuaca"
+        title = "Pilih gambar yang benar",
+        targetHanzi = "天气",
+        targetPinyin = "tiānqì",
+        targetTranslation = "cuaca",
+        correctAnswer = "cuaca",
+        audioToSpeak = "天气",
+        pictureOptions = listOf(
+            PictureOption("u13_s1_p1_p1_1", "cuaca", "", R.drawable.art_weather_sunny, true),
+            PictureOption("u13_s1_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u13_s1_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u13_s1_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
     Exercise(
         id = "u13_s1_p1_q2",
         type = ExerciseType.PICTURE_CHOICE,
-        prompt = "Pilih gambar yang tepat untuk arti kata ini",
-        hanziPrompt = "天",
-        pinyinPrompt = "tiān",
-        audioText = "天",
-        options = listOf(
-            ExerciseOption(id = "u13_s1_p1_q2_o1", text = "hari / langit", imageRes = R.drawable.art_cal_today, isCorrect = true),
-            ExerciseOption(id = "u13_s1_p1_q2_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
-            ExerciseOption(id = "u13_s1_p1_q2_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
-            ExerciseOption(id = "u13_s1_p1_q2_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
-        ),
-        correctAnswer = "hari / langit"
+        title = "Pilih gambar yang benar",
+        targetHanzi = "天",
+        targetPinyin = "tiān",
+        targetTranslation = "hari / langit",
+        correctAnswer = "hari / langit",
+        audioToSpeak = "天",
+        pictureOptions = listOf(
+            PictureOption("u13_s1_p1_p2_1", "hari / langit", "", R.drawable.art_cal_today, true),
+            PictureOption("u13_s1_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u13_s1_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u13_s1_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
     Exercise(
         id = "u13_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
-        prompt = "Pasangkan kosakata Mandarin dengan artinya",
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPair(id = "u13_s1_p1_mp1", left = "天气", leftPinyin = "tiānqì", right = "cuaca"),
-            MatchPair(id = "u13_s1_p1_mp2", left = "天", leftPinyin = "tiān", right = "hari / langit"),
-            MatchPair(id = "u13_s1_p1_mp3", left = "怎么样", leftPinyin = "zěnmeyàng", right = "bagaimana"),
-            MatchPair(id = "u13_s1_p1_mp4", left = "热", leftPinyin = "rè", right = "panas")
+            MatchPairItem("u13_s1_p1_q3_1", "天气", "tiānqì", "cuaca"),
+            MatchPairItem("u13_s1_p1_q3_2", "天", "tiān", "hari / langit"),
+            MatchPairItem("u13_s1_p1_q3_3", "怎么样", "zěnmeyàng", "bagaimana"),
+            MatchPairItem("u13_s1_p1_q3_4", "热", "rè", "panas")
         )
     ),
     Exercise(
         id = "u13_s1_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
-        prompt = "Ketik pinyin yang tepat",
-        hanziPrompt = "天气",
-        pinyinPrompt = "tiānqì",
-        audioText = "天气",
-        targetWord = "天气",
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "cuaca",
+        sentenceWithBlank = "天气 (________)",
+        targetHanzi = "天气",
+        targetPinyin = "tiānqì",
         correctAnswer = "tianqi",
-        keyboardKeys = listOf("t", "i", "a", "n", "q", "i")
+        keyboardKeys = listOf("t", "i", "a", "n", "q", "e", "o", "u", "b", "d", "g", "h"),
+        audioToSpeak = "天气"
     ),
     Exercise(
         id = "u13_s1_p1_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
-        prompt = "Ketik pinyin yang tepat",
-        hanziPrompt = "天",
-        pinyinPrompt = "tiān",
-        audioText = "天",
-        targetWord = "天",
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "hari / langit",
+        sentenceWithBlank = "天 (________)",
+        targetHanzi = "天",
+        targetPinyin = "tiān",
         correctAnswer = "tian",
-        keyboardKeys = listOf("t", "i", "a", "n")
+        keyboardKeys = listOf("t", "i", "a", "n", "e", "o", "u", "b", "d", "g", "h", "j"),
+        audioToSpeak = "天"
     ),
     Exercise(
         id = "u13_s1_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
-        prompt = "Pilih terjemahan yang tepat",
-        hanziPrompt = "今天 天气 很 舒服",
-        pinyinPrompt = "Jīntiān tiānqì hěn shūfu",
-        audioText = "今天天气很舒服。",
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "今天 天气 很 舒服",
+        targetPinyin = "Jīntiān tiānqì hěn shūfu",
+        targetTranslation = "Cuaca hari ini sangat nyaman.",
         options = listOf(
-            ExerciseOption(id = "u13_s1_p1_q6_o1", text = "Cuaca hari ini sangat nyaman.", isCorrect = true),
-            ExerciseOption(id = "u13_s1_p1_q6_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
-            ExerciseOption(id = "u13_s1_p1_q6_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
-            ExerciseOption(id = "u13_s1_p1_q6_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+            "Cuaca hari ini sangat nyaman.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        correctAnswer = "Cuaca hari ini sangat nyaman."
+        correctAnswer = "Cuaca hari ini sangat nyaman.",
+        audioToSpeak = "今天天气很舒服。"
     ),
     Exercise(
         id = "u13_s1_p1_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        prompt = "Pilih terjemahan yang tepat",
-        hanziPrompt = "今天 天 很 蓝",
-        pinyinPrompt = "Jīntiān tiān hěn lán",
-        audioText = "今天天很蓝。",
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "今天 天 很 蓝",
+        targetPinyin = "Jīntiān tiān hěn lán",
+        targetTranslation = "Langit hari ini sangat biru.",
         options = listOf(
-            ExerciseOption(id = "u13_s1_p1_q7_o1", text = "Langit hari ini sangat biru.", isCorrect = true),
-            ExerciseOption(id = "u13_s1_p1_q7_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
-            ExerciseOption(id = "u13_s1_p1_q7_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
-            ExerciseOption(id = "u13_s1_p1_q7_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+            "Langit hari ini sangat biru.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        correctAnswer = "Langit hari ini sangat biru."
+        correctAnswer = "Langit hari ini sangat biru.",
+        audioToSpeak = "今天天很蓝。"
     ),
     Exercise(
         id = "u13_s1_p1_q8",
         type = ExerciseType.FILL_BLANK,
-        prompt = "Lengkapi terjemahan kalimat: \"Cuaca hari ini sangat nyaman.\" (arti 天气 = ________)",
-        hanziPrompt = "今天 天气 很 舒服",
-        pinyinPrompt = "Jīntiān tiānqì hěn shūfu",
-        audioText = "今天天气很舒服。",
-        options = listOf(
-            ExerciseOption(id = "u13_s1_p1_q8_o1", text = "cuaca", isCorrect = true),
-            ExerciseOption(id = "u13_s1_p1_q8_o2", text = "hari", isCorrect = false),
-            ExerciseOption(id = "u13_s1_p1_q8_o3", text = "bagaimana", isCorrect = false),
-            ExerciseOption(id = "u13_s1_p1_q8_o4", text = "panas", isCorrect = false)
-        ),
-        correctAnswer = "cuaca"
+        title = "Lengkapi terjemahan",
+        targetHanzi = "今天 天气 很 舒服",
+        targetPinyin = "Jīntiān tiānqì hěn shūfu",
+        targetTranslation = "Cuaca hari ini sangat nyaman.",
+        sentenceWithBlank = "Cuaca hari ini sangat nyaman. (arti 天气 = ________)",
+        options = listOf("cuaca", "hari", "bagaimana", "panas"),
+        correctAnswer = "cuaca",
+        audioToSpeak = "今天天气很舒服。"
     ),
     Exercise(
         id = "u13_s1_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        prompt = "Apa yang Anda dengar?",
-        hanziPrompt = "Cuaca hari ini sangat nyaman.",
-        audioText = "今天天气很舒服。",
-        wordChips = listOf(
-            WordChip(id = "u13_s1_p1_q9_c1", hanzi = "今天", pinyin = "Jīntiān"),
-            WordChip(id = "u13_s1_p1_q9_c2", hanzi = "天气", pinyin = "tiānqì"),
-            WordChip(id = "u13_s1_p1_q9_c3", hanzi = "很", pinyin = "hěn"),
-            WordChip(id = "u13_s1_p1_q9_c4", hanzi = "舒服", pinyin = "shūfu")
-        ),
-        correctOrder = listOf("今天", "天气", "很", "舒服"),
-        correctAnswer = "今天天气很舒服"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Cuaca hari ini sangat nyaman.",
+        targetHanzi = "今天 天气 很 舒服",
+        targetPinyin = "Jīntiān tiānqì hěn shūfu",
+        wordChips = listOf("今天:Jīntiān", "天气:tiānqì", "很:hěn", "舒服:shūfu"),
+        correctAnswer = "今天,天气,很,舒服",
+        illustrationRes = 0,
+        audioToSpeak = "今天天气很舒服。"
     ),
     Exercise(
         id = "u13_s1_p1_q10",
         type = ExerciseType.SENTENCE_BUILDER,
-        prompt = "Susun kalimat Mandarin yang tepat",
-        hanziPrompt = "Langit hari ini sangat biru.",
-        audioText = "今天天很蓝。",
-        wordChips = listOf(
-            WordChip(id = "u13_s1_p1_q10_c1", hanzi = "今天", pinyin = "Jīntiān"),
-            WordChip(id = "u13_s1_p1_q10_c2", hanzi = "天", pinyin = "tiān"),
-            WordChip(id = "u13_s1_p1_q10_c3", hanzi = "很", pinyin = "hěn"),
-            WordChip(id = "u13_s1_p1_q10_c4", hanzi = "蓝", pinyin = "lán")
-        ),
-        correctOrder = listOf("今天", "天", "很", "蓝"),
-        correctAnswer = "今天天很蓝"
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Langit hari ini sangat biru.",
+        targetHanzi = "今天 天 很 蓝",
+        targetPinyin = "Jīntiān tiān hěn lán",
+        wordChips = listOf("今天:Jīntiān", "天:tiān", "很:hěn", "蓝:lán"),
+        correctAnswer = "今天,天,很,蓝",
+        audioToSpeak = "今天天很蓝。"
     )
 )
 
@@ -153,143 +150,136 @@ val bab13Stage1Part2Exercises = listOf(
     Exercise(
         id = "u13_s1_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
-        prompt = "Pilih gambar yang tepat untuk arti kata ini",
-        hanziPrompt = "天气",
-        pinyinPrompt = "tiānqì",
-        audioText = "天气",
-        options = listOf(
-            ExerciseOption(id = "u13_s1_p2_q1_o1", text = "cuaca", imageRes = R.drawable.art_weather_sunny, isCorrect = true),
-            ExerciseOption(id = "u13_s1_p2_q1_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
-            ExerciseOption(id = "u13_s1_p2_q1_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
-            ExerciseOption(id = "u13_s1_p2_q1_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
-        ),
-        correctAnswer = "cuaca"
+        title = "Pilih gambar yang benar",
+        targetHanzi = "天气",
+        targetPinyin = "tiānqì",
+        targetTranslation = "cuaca",
+        correctAnswer = "cuaca",
+        audioToSpeak = "天气",
+        pictureOptions = listOf(
+            PictureOption("u13_s1_p2_p1_1", "cuaca", "", R.drawable.art_weather_sunny, true),
+            PictureOption("u13_s1_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u13_s1_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u13_s1_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
     Exercise(
         id = "u13_s1_p2_q2",
         type = ExerciseType.PICTURE_CHOICE,
-        prompt = "Pilih gambar yang tepat untuk arti kata ini",
-        hanziPrompt = "天",
-        pinyinPrompt = "tiān",
-        audioText = "天",
-        options = listOf(
-            ExerciseOption(id = "u13_s1_p2_q2_o1", text = "hari / langit", imageRes = R.drawable.art_cal_today, isCorrect = true),
-            ExerciseOption(id = "u13_s1_p2_q2_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
-            ExerciseOption(id = "u13_s1_p2_q2_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
-            ExerciseOption(id = "u13_s1_p2_q2_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
-        ),
-        correctAnswer = "hari / langit"
+        title = "Pilih gambar yang benar",
+        targetHanzi = "天",
+        targetPinyin = "tiān",
+        targetTranslation = "hari / langit",
+        correctAnswer = "hari / langit",
+        audioToSpeak = "天",
+        pictureOptions = listOf(
+            PictureOption("u13_s1_p2_p2_1", "hari / langit", "", R.drawable.art_cal_today, true),
+            PictureOption("u13_s1_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u13_s1_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u13_s1_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
     Exercise(
         id = "u13_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
-        prompt = "Pasangkan kosakata Mandarin dengan artinya",
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPair(id = "u13_s1_p2_mp1", left = "天气", leftPinyin = "tiānqì", right = "cuaca"),
-            MatchPair(id = "u13_s1_p2_mp2", left = "天", leftPinyin = "tiān", right = "hari / langit"),
-            MatchPair(id = "u13_s1_p2_mp3", left = "怎么样", leftPinyin = "zěnmeyàng", right = "bagaimana"),
-            MatchPair(id = "u13_s1_p2_mp4", left = "热", leftPinyin = "rè", right = "panas")
+            MatchPairItem("u13_s1_p2_q3_1", "天气", "tiānqì", "cuaca"),
+            MatchPairItem("u13_s1_p2_q3_2", "天", "tiān", "hari / langit"),
+            MatchPairItem("u13_s1_p2_q3_3", "怎么样", "zěnmeyàng", "bagaimana"),
+            MatchPairItem("u13_s1_p2_q3_4", "热", "rè", "panas")
         )
     ),
     Exercise(
         id = "u13_s1_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
-        prompt = "Ketik pinyin yang tepat",
-        hanziPrompt = "天气",
-        pinyinPrompt = "tiānqì",
-        audioText = "天气",
-        targetWord = "天气",
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "cuaca",
+        sentenceWithBlank = "天气 (________)",
+        targetHanzi = "天气",
+        targetPinyin = "tiānqì",
         correctAnswer = "tianqi",
-        keyboardKeys = listOf("t", "i", "a", "n", "q", "i")
+        keyboardKeys = listOf("t", "i", "a", "n", "q", "e", "o", "u", "b", "d", "g", "h"),
+        audioToSpeak = "天气"
     ),
     Exercise(
         id = "u13_s1_p2_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
-        prompt = "Ketik pinyin yang tepat",
-        hanziPrompt = "天",
-        pinyinPrompt = "tiān",
-        audioText = "天",
-        targetWord = "天",
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "hari / langit",
+        sentenceWithBlank = "天 (________)",
+        targetHanzi = "天",
+        targetPinyin = "tiān",
         correctAnswer = "tian",
-        keyboardKeys = listOf("t", "i", "a", "n")
+        keyboardKeys = listOf("t", "i", "a", "n", "e", "o", "u", "b", "d", "g", "h", "j"),
+        audioToSpeak = "天"
     ),
     Exercise(
         id = "u13_s1_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
-        prompt = "Pilih terjemahan yang tepat",
-        hanziPrompt = "秋天 的 天气 不冷 也不 热",
-        pinyinPrompt = "Qiūtiān de tiānqì bùlěng yěbú rè",
-        audioText = "秋天的天气不冷也不热。",
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "秋天 的 天气 不冷 也不 热",
+        targetPinyin = "Qiūtiān de tiānqì bùlěng yěbú rè",
+        targetTranslation = "Cuaca musim gugur tidak dingin dan tidak panas.",
         options = listOf(
-            ExerciseOption(id = "u13_s1_p2_q6_o1", text = "Cuaca musim gugur tidak dingin dan tidak panas.", isCorrect = true),
-            ExerciseOption(id = "u13_s1_p2_q6_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
-            ExerciseOption(id = "u13_s1_p2_q6_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
-            ExerciseOption(id = "u13_s1_p2_q6_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+            "Cuaca musim gugur tidak dingin dan tidak panas.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        correctAnswer = "Cuaca musim gugur tidak dingin dan tidak panas."
+        correctAnswer = "Cuaca musim gugur tidak dingin dan tidak panas.",
+        audioToSpeak = "秋天的天气不冷也不热。"
     ),
     Exercise(
         id = "u13_s1_p2_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        prompt = "Pilih terjemahan yang tepat",
-        hanziPrompt = "这几天 一直 是 晴天 适合 出游",
-        pinyinPrompt = "Zhèjǐtiān yìzhí shì qíngtiān shìhé chūyóu",
-        audioText = "这几天一直是晴天适合出游。",
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这几天 一直 是 晴天 适合 出游",
+        targetPinyin = "Zhèjǐtiān yìzhí shì qíngtiān shìhé chūyóu",
+        targetTranslation = "Beberapa hari ini selalu cerah, cocok untuk jalan-jalan.",
         options = listOf(
-            ExerciseOption(id = "u13_s1_p2_q7_o1", text = "Beberapa hari ini selalu cerah, cocok untuk jalan-jalan.", isCorrect = true),
-            ExerciseOption(id = "u13_s1_p2_q7_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
-            ExerciseOption(id = "u13_s1_p2_q7_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
-            ExerciseOption(id = "u13_s1_p2_q7_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+            "Beberapa hari ini selalu cerah, cocok untuk jalan-jalan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        correctAnswer = "Beberapa hari ini selalu cerah, cocok untuk jalan-jalan."
+        correctAnswer = "Beberapa hari ini selalu cerah, cocok untuk jalan-jalan.",
+        audioToSpeak = "这几天一直是晴天适合出游。"
     ),
     Exercise(
         id = "u13_s1_p2_q8",
         type = ExerciseType.FILL_BLANK,
-        prompt = "Lengkapi terjemahan kalimat: \"Cuaca musim gugur tidak dingin dan tidak panas.\" (arti 天气 = ________)",
-        hanziPrompt = "秋天 的 天气 不冷 也不 热",
-        pinyinPrompt = "Qiūtiān de tiānqì bùlěng yěbú rè",
-        audioText = "秋天的天气不冷也不热。",
-        options = listOf(
-            ExerciseOption(id = "u13_s1_p2_q8_o1", text = "cuaca", isCorrect = true),
-            ExerciseOption(id = "u13_s1_p2_q8_o2", text = "hari", isCorrect = false),
-            ExerciseOption(id = "u13_s1_p2_q8_o3", text = "bagaimana", isCorrect = false),
-            ExerciseOption(id = "u13_s1_p2_q8_o4", text = "panas", isCorrect = false)
-        ),
-        correctAnswer = "cuaca"
+        title = "Lengkapi terjemahan",
+        targetHanzi = "秋天 的 天气 不冷 也不 热",
+        targetPinyin = "Qiūtiān de tiānqì bùlěng yěbú rè",
+        targetTranslation = "Cuaca musim gugur tidak dingin dan tidak panas.",
+        sentenceWithBlank = "Cuaca musim gugur tidak dingin dan tidak panas. (arti 天气 = ________)",
+        options = listOf("cuaca", "hari", "bagaimana", "panas"),
+        correctAnswer = "cuaca",
+        audioToSpeak = "秋天的天气不冷也不热。"
     ),
     Exercise(
         id = "u13_s1_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        prompt = "Apa yang Anda dengar?",
-        hanziPrompt = "Cuaca musim gugur tidak dingin dan tidak panas.",
-        audioText = "秋天的天气不冷也不热。",
-        wordChips = listOf(
-            WordChip(id = "u13_s1_p2_q9_c1", hanzi = "秋天", pinyin = "Qiūtiān"),
-            WordChip(id = "u13_s1_p2_q9_c2", hanzi = "的", pinyin = "de"),
-            WordChip(id = "u13_s1_p2_q9_c3", hanzi = "天气", pinyin = "tiānqì"),
-            WordChip(id = "u13_s1_p2_q9_c4", hanzi = "不冷", pinyin = "bùlěng"),
-            WordChip(id = "u13_s1_p2_q9_c5", hanzi = "也不", pinyin = "yěbú"),
-            WordChip(id = "u13_s1_p2_q9_c6", hanzi = "热", pinyin = "rè")
-        ),
-        correctOrder = listOf("秋天", "的", "天气", "不冷", "也不", "热"),
-        correctAnswer = "秋天的天气不冷也不热"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Cuaca musim gugur tidak dingin dan tidak panas.",
+        targetHanzi = "秋天 的 天气 不冷 也不 热",
+        targetPinyin = "Qiūtiān de tiānqì bùlěng yěbú rè",
+        wordChips = listOf("秋天:Qiūtiān", "的:de", "天气:tiānqì", "不冷:bùlěng", "也不:yěbú", "热:rè"),
+        correctAnswer = "秋天,的,天气,不冷,也不,热",
+        illustrationRes = 0,
+        audioToSpeak = "秋天的天气不冷也不热。"
     ),
     Exercise(
         id = "u13_s1_p2_q10",
         type = ExerciseType.SENTENCE_BUILDER,
-        prompt = "Susun kalimat Mandarin yang tepat",
-        hanziPrompt = "Beberapa hari ini selalu cerah, cocok untuk jalan-jalan.",
-        audioText = "这几天一直是晴天适合出游。",
-        wordChips = listOf(
-            WordChip(id = "u13_s1_p2_q10_c1", hanzi = "这几天", pinyin = "Zhèjǐtiān"),
-            WordChip(id = "u13_s1_p2_q10_c2", hanzi = "一直", pinyin = "yìzhí"),
-            WordChip(id = "u13_s1_p2_q10_c3", hanzi = "是", pinyin = "shì"),
-            WordChip(id = "u13_s1_p2_q10_c4", hanzi = "晴天", pinyin = "qíngtiān"),
-            WordChip(id = "u13_s1_p2_q10_c5", hanzi = "适合", pinyin = "shìhé"),
-            WordChip(id = "u13_s1_p2_q10_c6", hanzi = "出游", pinyin = "chūyóu")
-        ),
-        correctOrder = listOf("这几天", "一直", "是", "晴天", "适合", "出游"),
-        correctAnswer = "这几天一直是晴天适合出游"
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Beberapa hari ini selalu cerah, cocok untuk jalan-jalan.",
+        targetHanzi = "这几天 一直 是 晴天 适合 出游",
+        targetPinyin = "Zhèjǐtiān yìzhí shì qíngtiān shìhé chūyóu",
+        wordChips = listOf("这几天:Zhèjǐtiān", "一直:yìzhí", "是:shì", "晴天:qíngtiān", "适合:shìhé", "出游:chūyóu"),
+        correctAnswer = "这几天,一直,是,晴天,适合,出游",
+        audioToSpeak = "这几天一直是晴天适合出游。"
     )
 )

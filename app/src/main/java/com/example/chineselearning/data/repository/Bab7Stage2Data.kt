@@ -12,142 +12,137 @@ val bab7Stage2Part1Exercises = listOf(
     Exercise(
         id = "u7_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
-        prompt = "Pilih gambar yang tepat untuk arti kata ini",
-        hanziPrompt = "茶",
-        pinyinPrompt = "chá",
-        audioText = "茶",
-        options = listOf(
-            ExerciseOption(id = "u7_s2_p1_q1_o1", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = true),
-            ExerciseOption(id = "u7_s2_p1_q1_o2", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
-            ExerciseOption(id = "u7_s2_p1_q1_o3", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false),
-            ExerciseOption(id = "u7_s2_p1_q1_o4", text = "bunga", imageRes = R.drawable.art_nature_flower, isCorrect = false)
-        ),
-        correctAnswer = "teh"
+        title = "Pilih gambar yang benar",
+        targetHanzi = "茶",
+        targetPinyin = "chá",
+        targetTranslation = "teh",
+        correctAnswer = "teh",
+        audioToSpeak = "茶",
+        pictureOptions = listOf(
+            PictureOption("u7_s2_p1_p1_1", "teh", "", R.drawable.art_food_tea, true),
+            PictureOption("u7_s2_p1_p1_2", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u7_s2_p1_p1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u7_s2_p1_p1_4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
     ),
     Exercise(
         id = "u7_s2_p1_q2",
         type = ExerciseType.PICTURE_CHOICE,
-        prompt = "Pilih gambar yang tepat untuk arti kata ini",
-        hanziPrompt = "牛奶",
-        pinyinPrompt = "niúnǎi",
-        audioText = "牛奶",
-        options = listOf(
-            ExerciseOption(id = "u7_s2_p1_q2_o1", text = "susu", imageRes = R.drawable.art_food_cup, isCorrect = true),
-            ExerciseOption(id = "u7_s2_p1_q2_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
-            ExerciseOption(id = "u7_s2_p1_q2_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
-            ExerciseOption(id = "u7_s2_p1_q2_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
-        ),
-        correctAnswer = "susu"
+        title = "Pilih gambar yang benar",
+        targetHanzi = "牛奶",
+        targetPinyin = "niúnǎi",
+        targetTranslation = "susu",
+        correctAnswer = "susu",
+        audioToSpeak = "牛奶",
+        pictureOptions = listOf(
+            PictureOption("u7_s2_p1_p2_1", "susu", "", R.drawable.art_food_cup, true),
+            PictureOption("u7_s2_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u7_s2_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u7_s2_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
     Exercise(
         id = "u7_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
-        prompt = "Pasangkan kosakata Mandarin dengan artinya",
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPair(id = "u7_s2_p1_mp1", left = "茶", leftPinyin = "chá", right = "teh"),
-            MatchPair(id = "u7_s2_p1_mp2", left = "牛奶", leftPinyin = "niúnǎi", right = "susu"),
-            MatchPair(id = "u7_s2_p1_mp3", left = "吃", leftPinyin = "chī", right = "makan"),
-            MatchPair(id = "u7_s2_p1_mp4", left = "喝", leftPinyin = "hē", right = "minum")
+            MatchPairItem("u7_s2_p1_q3_1", "茶", "chá", "teh"),
+            MatchPairItem("u7_s2_p1_q3_2", "牛奶", "niúnǎi", "susu"),
+            MatchPairItem("u7_s2_p1_q3_3", "吃", "chī", "makan"),
+            MatchPairItem("u7_s2_p1_q3_4", "喝", "hē", "minum")
         )
     ),
     Exercise(
         id = "u7_s2_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
-        prompt = "Ketik pinyin yang tepat",
-        hanziPrompt = "茶",
-        pinyinPrompt = "chá",
-        audioText = "茶",
-        targetWord = "茶",
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "teh",
+        sentenceWithBlank = "茶 (________)",
+        targetHanzi = "茶",
+        targetPinyin = "chá",
         correctAnswer = "cha",
-        keyboardKeys = listOf("c", "h", "a")
+        keyboardKeys = listOf("c", "h", "a", "e", "i", "o", "u", "b", "d", "g", "j", "l"),
+        audioToSpeak = "茶"
     ),
     Exercise(
         id = "u7_s2_p1_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
-        prompt = "Ketik pinyin yang tepat",
-        hanziPrompt = "牛奶",
-        pinyinPrompt = "niúnǎi",
-        audioText = "牛奶",
-        targetWord = "牛奶",
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "susu",
+        sentenceWithBlank = "牛奶 (________)",
+        targetHanzi = "牛奶",
+        targetPinyin = "niúnǎi",
         correctAnswer = "niunai",
-        keyboardKeys = listOf("n", "i", "u", "n", "a", "i")
+        keyboardKeys = listOf("n", "i", "u", "a", "e", "o", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "牛奶"
     ),
     Exercise(
         id = "u7_s2_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
-        prompt = "Pilih terjemahan yang tepat",
-        hanziPrompt = "请 喝 一 杯 茶",
-        pinyinPrompt = "Qǐng hē yì bēi chá",
-        audioText = "请喝一杯茶。",
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "请 喝 一 杯 茶",
+        targetPinyin = "Qǐng hē yì bēi chá",
+        targetTranslation = "Silakan minum secangkir teh.",
         options = listOf(
-            ExerciseOption(id = "u7_s2_p1_q6_o1", text = "Silakan minum secangkir teh.", isCorrect = true),
-            ExerciseOption(id = "u7_s2_p1_q6_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
-            ExerciseOption(id = "u7_s2_p1_q6_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
-            ExerciseOption(id = "u7_s2_p1_q6_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+            "Silakan minum secangkir teh.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        correctAnswer = "Silakan minum secangkir teh."
+        correctAnswer = "Silakan minum secangkir teh.",
+        audioToSpeak = "请喝一杯茶。"
     ),
     Exercise(
         id = "u7_s2_p1_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        prompt = "Pilih terjemahan yang tepat",
-        hanziPrompt = "这 个 杯子 很 漂亮",
-        pinyinPrompt = "Zhè gè bēizi hěn piàoliang",
-        audioText = "这个杯子很漂亮。",
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这 个 杯子 很 漂亮",
+        targetPinyin = "Zhè gè bēizi hěn piàoliang",
+        targetTranslation = "Gelas ini sangat cantik.",
         options = listOf(
-            ExerciseOption(id = "u7_s2_p1_q7_o1", text = "Gelas ini sangat cantik.", isCorrect = true),
-            ExerciseOption(id = "u7_s2_p1_q7_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
-            ExerciseOption(id = "u7_s2_p1_q7_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
-            ExerciseOption(id = "u7_s2_p1_q7_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+            "Gelas ini sangat cantik.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        correctAnswer = "Gelas ini sangat cantik."
+        correctAnswer = "Gelas ini sangat cantik.",
+        audioToSpeak = "这个杯子很漂亮。"
     ),
     Exercise(
         id = "u7_s2_p1_q8",
         type = ExerciseType.FILL_BLANK,
-        prompt = "Lengkapi terjemahan kalimat: \"Silakan minum secangkir teh.\" (arti 茶 = ________)",
-        hanziPrompt = "请 喝 一 杯 茶",
-        pinyinPrompt = "Qǐng hē yì bēi chá",
-        audioText = "请喝一杯茶。",
-        options = listOf(
-            ExerciseOption(id = "u7_s2_p1_q8_o1", text = "teh", isCorrect = true),
-            ExerciseOption(id = "u7_s2_p1_q8_o2", text = "makan", isCorrect = false),
-            ExerciseOption(id = "u7_s2_p1_q8_o3", text = "minum", isCorrect = false),
-            ExerciseOption(id = "u7_s2_p1_q8_o4", text = "air", isCorrect = false)
-        ),
-        correctAnswer = "teh"
+        title = "Lengkapi terjemahan",
+        targetHanzi = "请 喝 一 杯 茶",
+        targetPinyin = "Qǐng hē yì bēi chá",
+        targetTranslation = "Silakan minum secangkir teh.",
+        sentenceWithBlank = "Silakan minum secangkir teh. (arti 茶 = ________)",
+        options = listOf("teh", "makan", "minum", "air"),
+        correctAnswer = "teh",
+        audioToSpeak = "请喝一杯茶。"
     ),
     Exercise(
         id = "u7_s2_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        prompt = "Apa yang Anda dengar?",
-        hanziPrompt = "Silakan minum secangkir teh.",
-        audioText = "请喝一杯茶。",
-        wordChips = listOf(
-            WordChip(id = "u7_s2_p1_q9_c1", hanzi = "请", pinyin = "Qǐng"),
-            WordChip(id = "u7_s2_p1_q9_c2", hanzi = "喝", pinyin = "hē"),
-            WordChip(id = "u7_s2_p1_q9_c3", hanzi = "一", pinyin = "yì"),
-            WordChip(id = "u7_s2_p1_q9_c4", hanzi = "杯", pinyin = "bēi"),
-            WordChip(id = "u7_s2_p1_q9_c5", hanzi = "茶", pinyin = "chá")
-        ),
-        correctOrder = listOf("请", "喝", "一", "杯", "茶"),
-        correctAnswer = "请喝一杯茶"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Silakan minum secangkir teh.",
+        targetHanzi = "请 喝 一 杯 茶",
+        targetPinyin = "Qǐng hē yì bēi chá",
+        wordChips = listOf("请:Qǐng", "喝:hē", "一:yì", "杯:bēi", "茶:chá"),
+        correctAnswer = "请,喝,一,杯,茶",
+        illustrationRes = 0,
+        audioToSpeak = "请喝一杯茶。"
     ),
     Exercise(
         id = "u7_s2_p1_q10",
         type = ExerciseType.SENTENCE_BUILDER,
-        prompt = "Susun kalimat Mandarin yang tepat",
-        hanziPrompt = "Gelas ini sangat cantik.",
-        audioText = "这个杯子很漂亮。",
-        wordChips = listOf(
-            WordChip(id = "u7_s2_p1_q10_c1", hanzi = "这", pinyin = "Zhè"),
-            WordChip(id = "u7_s2_p1_q10_c2", hanzi = "个", pinyin = "gè"),
-            WordChip(id = "u7_s2_p1_q10_c3", hanzi = "杯子", pinyin = "bēizi"),
-            WordChip(id = "u7_s2_p1_q10_c4", hanzi = "很", pinyin = "hěn"),
-            WordChip(id = "u7_s2_p1_q10_c5", hanzi = "漂亮", pinyin = "piàoliang")
-        ),
-        correctOrder = listOf("这", "个", "杯子", "很", "漂亮"),
-        correctAnswer = "这个杯子很漂亮"
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Gelas ini sangat cantik.",
+        targetHanzi = "这 个 杯子 很 漂亮",
+        targetPinyin = "Zhè gè bēizi hěn piàoliang",
+        wordChips = listOf("这:Zhè", "个:gè", "杯子:bēizi", "很:hěn", "漂亮:piàoliang"),
+        correctAnswer = "这,个,杯子,很,漂亮",
+        audioToSpeak = "这个杯子很漂亮。"
     )
 )
 
@@ -155,143 +150,136 @@ val bab7Stage2Part2Exercises = listOf(
     Exercise(
         id = "u7_s2_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
-        prompt = "Pilih gambar yang tepat untuk arti kata ini",
-        hanziPrompt = "牛奶",
-        pinyinPrompt = "niúnǎi",
-        audioText = "牛奶",
-        options = listOf(
-            ExerciseOption(id = "u7_s2_p2_q1_o1", text = "susu", imageRes = R.drawable.art_food_cup, isCorrect = true),
-            ExerciseOption(id = "u7_s2_p2_q1_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
-            ExerciseOption(id = "u7_s2_p2_q1_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
-            ExerciseOption(id = "u7_s2_p2_q1_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
-        ),
-        correctAnswer = "susu"
+        title = "Pilih gambar yang benar",
+        targetHanzi = "牛奶",
+        targetPinyin = "niúnǎi",
+        targetTranslation = "susu",
+        correctAnswer = "susu",
+        audioToSpeak = "牛奶",
+        pictureOptions = listOf(
+            PictureOption("u7_s2_p2_p1_1", "susu", "", R.drawable.art_food_cup, true),
+            PictureOption("u7_s2_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u7_s2_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u7_s2_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
     Exercise(
         id = "u7_s2_p2_q2",
         type = ExerciseType.PICTURE_CHOICE,
-        prompt = "Pilih gambar yang tepat untuk arti kata ini",
-        hanziPrompt = "杯子",
-        pinyinPrompt = "bēizi",
-        audioText = "杯子",
-        options = listOf(
-            ExerciseOption(id = "u7_s2_p2_q2_o1", text = "gelas / cangkir", imageRes = R.drawable.art_food_cup, isCorrect = true),
-            ExerciseOption(id = "u7_s2_p2_q2_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
-            ExerciseOption(id = "u7_s2_p2_q2_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
-            ExerciseOption(id = "u7_s2_p2_q2_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
-        ),
-        correctAnswer = "gelas / cangkir"
+        title = "Pilih gambar yang benar",
+        targetHanzi = "杯子",
+        targetPinyin = "bēizi",
+        targetTranslation = "gelas / cangkir",
+        correctAnswer = "gelas / cangkir",
+        audioToSpeak = "杯子",
+        pictureOptions = listOf(
+            PictureOption("u7_s2_p2_p2_1", "gelas / cangkir", "", R.drawable.art_food_cup, true),
+            PictureOption("u7_s2_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u7_s2_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u7_s2_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
     Exercise(
         id = "u7_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
-        prompt = "Pasangkan kosakata Mandarin dengan artinya",
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPair(id = "u7_s2_p2_mp1", left = "牛奶", leftPinyin = "niúnǎi", right = "susu"),
-            MatchPair(id = "u7_s2_p2_mp2", left = "杯子", leftPinyin = "bēizi", right = "gelas / cangkir"),
-            MatchPair(id = "u7_s2_p2_mp3", left = "吃", leftPinyin = "chī", right = "makan"),
-            MatchPair(id = "u7_s2_p2_mp4", left = "喝", leftPinyin = "hē", right = "minum")
+            MatchPairItem("u7_s2_p2_q3_1", "牛奶", "niúnǎi", "susu"),
+            MatchPairItem("u7_s2_p2_q3_2", "杯子", "bēizi", "gelas / cangkir"),
+            MatchPairItem("u7_s2_p2_q3_3", "吃", "chī", "makan"),
+            MatchPairItem("u7_s2_p2_q3_4", "喝", "hē", "minum")
         )
     ),
     Exercise(
         id = "u7_s2_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
-        prompt = "Ketik pinyin yang tepat",
-        hanziPrompt = "牛奶",
-        pinyinPrompt = "niúnǎi",
-        audioText = "牛奶",
-        targetWord = "牛奶",
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "susu",
+        sentenceWithBlank = "牛奶 (________)",
+        targetHanzi = "牛奶",
+        targetPinyin = "niúnǎi",
         correctAnswer = "niunai",
-        keyboardKeys = listOf("n", "i", "u", "n", "a", "i")
+        keyboardKeys = listOf("n", "i", "u", "a", "e", "o", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "牛奶"
     ),
     Exercise(
         id = "u7_s2_p2_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
-        prompt = "Ketik pinyin yang tepat",
-        hanziPrompt = "杯子",
-        pinyinPrompt = "bēizi",
-        audioText = "杯子",
-        targetWord = "杯子",
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "gelas / cangkir",
+        sentenceWithBlank = "杯子 (________)",
+        targetHanzi = "杯子",
+        targetPinyin = "bēizi",
         correctAnswer = "beizi",
-        keyboardKeys = listOf("b", "e", "i", "z", "i")
+        keyboardKeys = listOf("b", "e", "i", "z", "a", "o", "u", "d", "g", "h", "j", "l"),
+        audioToSpeak = "杯子"
     ),
     Exercise(
         id = "u7_s2_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
-        prompt = "Pilih terjemahan yang tepat",
-        hanziPrompt = "我每天 早上 都喝 一杯 热 牛奶",
-        pinyinPrompt = "Wǒměitiān zǎoshang dōuhē yìbēi rè niúnǎi",
-        audioText = "我每天早上都喝一杯热牛奶。",
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我每天 早上 都喝 一杯 热 牛奶",
+        targetPinyin = "Wǒměitiān zǎoshang dōuhē yìbēi rè niúnǎi",
+        targetTranslation = "Saya setiap pagi selalu minum segelas susu hangat.",
         options = listOf(
-            ExerciseOption(id = "u7_s2_p2_q6_o1", text = "Saya setiap pagi selalu minum segelas susu hangat.", isCorrect = true),
-            ExerciseOption(id = "u7_s2_p2_q6_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
-            ExerciseOption(id = "u7_s2_p2_q6_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
-            ExerciseOption(id = "u7_s2_p2_q6_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+            "Saya setiap pagi selalu minum segelas susu hangat.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        correctAnswer = "Saya setiap pagi selalu minum segelas susu hangat."
+        correctAnswer = "Saya setiap pagi selalu minum segelas susu hangat.",
+        audioToSpeak = "我每天早上都喝一杯热牛奶。"
     ),
     Exercise(
         id = "u7_s2_p2_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        prompt = "Pilih terjemahan yang tepat",
-        hanziPrompt = "桌子上 那个 白色 杯子 是我 的",
-        pinyinPrompt = "Zhuōzishàng nàge báisè bēizi shìwǒ de",
-        audioText = "桌子上那个白色杯子是我的。",
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "桌子上 那个 白色 杯子 是我 的",
+        targetPinyin = "Zhuōzishàng nàge báisè bēizi shìwǒ de",
+        targetTranslation = "Cangkir putih di atas meja itu milik saya.",
         options = listOf(
-            ExerciseOption(id = "u7_s2_p2_q7_o1", text = "Cangkir putih di atas meja itu milik saya.", isCorrect = true),
-            ExerciseOption(id = "u7_s2_p2_q7_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
-            ExerciseOption(id = "u7_s2_p2_q7_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
-            ExerciseOption(id = "u7_s2_p2_q7_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+            "Cangkir putih di atas meja itu milik saya.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        correctAnswer = "Cangkir putih di atas meja itu milik saya."
+        correctAnswer = "Cangkir putih di atas meja itu milik saya.",
+        audioToSpeak = "桌子上那个白色杯子是我的。"
     ),
     Exercise(
         id = "u7_s2_p2_q8",
         type = ExerciseType.FILL_BLANK,
-        prompt = "Lengkapi terjemahan kalimat: \"Saya setiap pagi selalu minum segelas susu hangat.\" (arti 牛奶 = ________)",
-        hanziPrompt = "我每天 早上 都喝 一杯 热 牛奶",
-        pinyinPrompt = "Wǒměitiān zǎoshang dōuhē yìbēi rè niúnǎi",
-        audioText = "我每天早上都喝一杯热牛奶。",
-        options = listOf(
-            ExerciseOption(id = "u7_s2_p2_q8_o1", text = "susu", isCorrect = true),
-            ExerciseOption(id = "u7_s2_p2_q8_o2", text = "makan", isCorrect = false),
-            ExerciseOption(id = "u7_s2_p2_q8_o3", text = "minum", isCorrect = false),
-            ExerciseOption(id = "u7_s2_p2_q8_o4", text = "air", isCorrect = false)
-        ),
-        correctAnswer = "susu"
+        title = "Lengkapi terjemahan",
+        targetHanzi = "我每天 早上 都喝 一杯 热 牛奶",
+        targetPinyin = "Wǒměitiān zǎoshang dōuhē yìbēi rè niúnǎi",
+        targetTranslation = "Saya setiap pagi selalu minum segelas susu hangat.",
+        sentenceWithBlank = "Saya setiap pagi selalu minum segelas susu hangat. (arti 牛奶 = ________)",
+        options = listOf("susu", "makan", "minum", "air"),
+        correctAnswer = "susu",
+        audioToSpeak = "我每天早上都喝一杯热牛奶。"
     ),
     Exercise(
         id = "u7_s2_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        prompt = "Apa yang Anda dengar?",
-        hanziPrompt = "Saya setiap pagi selalu minum segelas susu hangat.",
-        audioText = "我每天早上都喝一杯热牛奶。",
-        wordChips = listOf(
-            WordChip(id = "u7_s2_p2_q9_c1", hanzi = "我每天", pinyin = "Wǒměitiān"),
-            WordChip(id = "u7_s2_p2_q9_c2", hanzi = "早上", pinyin = "zǎoshang"),
-            WordChip(id = "u7_s2_p2_q9_c3", hanzi = "都喝", pinyin = "dōuhē"),
-            WordChip(id = "u7_s2_p2_q9_c4", hanzi = "一杯", pinyin = "yìbēi"),
-            WordChip(id = "u7_s2_p2_q9_c5", hanzi = "热", pinyin = "rè"),
-            WordChip(id = "u7_s2_p2_q9_c6", hanzi = "牛奶", pinyin = "niúnǎi")
-        ),
-        correctOrder = listOf("我每天", "早上", "都喝", "一杯", "热", "牛奶"),
-        correctAnswer = "我每天早上都喝一杯热牛奶"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Saya setiap pagi selalu minum segelas susu hangat.",
+        targetHanzi = "我每天 早上 都喝 一杯 热 牛奶",
+        targetPinyin = "Wǒměitiān zǎoshang dōuhē yìbēi rè niúnǎi",
+        wordChips = listOf("我每天:Wǒměitiān", "早上:zǎoshang", "都喝:dōuhē", "一杯:yìbēi", "热:rè", "牛奶:niúnǎi"),
+        correctAnswer = "我每天,早上,都喝,一杯,热,牛奶",
+        illustrationRes = 0,
+        audioToSpeak = "我每天早上都喝一杯热牛奶。"
     ),
     Exercise(
         id = "u7_s2_p2_q10",
         type = ExerciseType.SENTENCE_BUILDER,
-        prompt = "Susun kalimat Mandarin yang tepat",
-        hanziPrompt = "Cangkir putih di atas meja itu milik saya.",
-        audioText = "桌子上那个白色杯子是我的。",
-        wordChips = listOf(
-            WordChip(id = "u7_s2_p2_q10_c1", hanzi = "桌子上", pinyin = "Zhuōzishàng"),
-            WordChip(id = "u7_s2_p2_q10_c2", hanzi = "那个", pinyin = "nàge"),
-            WordChip(id = "u7_s2_p2_q10_c3", hanzi = "白色", pinyin = "báisè"),
-            WordChip(id = "u7_s2_p2_q10_c4", hanzi = "杯子", pinyin = "bēizi"),
-            WordChip(id = "u7_s2_p2_q10_c5", hanzi = "是我", pinyin = "shìwǒ"),
-            WordChip(id = "u7_s2_p2_q10_c6", hanzi = "的", pinyin = "de")
-        ),
-        correctOrder = listOf("桌子上", "那个", "白色", "杯子", "是我", "的"),
-        correctAnswer = "桌子上那个白色杯子是我的"
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Cangkir putih di atas meja itu milik saya.",
+        targetHanzi = "桌子上 那个 白色 杯子 是我 的",
+        targetPinyin = "Zhuōzishàng nàge báisè bēizi shìwǒ de",
+        wordChips = listOf("桌子上:Zhuōzishàng", "那个:nàge", "白色:báisè", "杯子:bēizi", "是我:shìwǒ", "的:de"),
+        correctAnswer = "桌子上,那个,白色,杯子,是我,的",
+        audioToSpeak = "桌子上那个白色杯子是我的。"
     )
 )

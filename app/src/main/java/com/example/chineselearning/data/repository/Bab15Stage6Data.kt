@@ -12,142 +12,137 @@ val bab15Stage6Part1Exercises = listOf(
     Exercise(
         id = "u15_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
-        prompt = "Pilih gambar yang tepat untuk arti kata ini",
-        hanziPrompt = "对不起",
-        pinyinPrompt = "duìbuqǐ",
-        audioText = "对不起",
-        options = listOf(
-            ExerciseOption(id = "u15_s6_p1_q1_o1", text = "maaf", imageRes = R.drawable.art_work_clipboard, isCorrect = true),
-            ExerciseOption(id = "u15_s6_p1_q1_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
-            ExerciseOption(id = "u15_s6_p1_q1_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
-            ExerciseOption(id = "u15_s6_p1_q1_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
-        ),
-        correctAnswer = "maaf"
+        title = "Pilih gambar yang benar",
+        targetHanzi = "对不起",
+        targetPinyin = "duìbuqǐ",
+        targetTranslation = "maaf",
+        correctAnswer = "maaf",
+        audioToSpeak = "对不起",
+        pictureOptions = listOf(
+            PictureOption("u15_s6_p1_p1_1", "maaf", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u15_s6_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u15_s6_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u15_s6_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
     Exercise(
         id = "u15_s6_p1_q2",
         type = ExerciseType.PICTURE_CHOICE,
-        prompt = "Pilih gambar yang tepat untuk arti kata ini",
-        hanziPrompt = "没关系",
-        pinyinPrompt = "méi guānxi",
-        audioText = "没关系",
-        options = listOf(
-            ExerciseOption(id = "u15_s6_p1_q2_o1", text = "tidak apa-apa", imageRes = R.drawable.art_edu_study, isCorrect = true),
-            ExerciseOption(id = "u15_s6_p1_q2_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
-            ExerciseOption(id = "u15_s6_p1_q2_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
-            ExerciseOption(id = "u15_s6_p1_q2_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
-        ),
-        correctAnswer = "tidak apa-apa"
+        title = "Pilih gambar yang benar",
+        targetHanzi = "没关系",
+        targetPinyin = "méi guānxi",
+        targetTranslation = "tidak apa-apa",
+        correctAnswer = "tidak apa-apa",
+        audioToSpeak = "没关系",
+        pictureOptions = listOf(
+            PictureOption("u15_s6_p1_p2_1", "tidak apa-apa", "", R.drawable.art_edu_study, true),
+            PictureOption("u15_s6_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u15_s6_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u15_s6_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
     Exercise(
         id = "u15_s6_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
-        prompt = "Pasangkan kosakata Mandarin dengan artinya",
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPair(id = "u15_s6_p1_mp1", left = "对不起", leftPinyin = "duìbuqǐ", right = "maaf"),
-            MatchPair(id = "u15_s6_p1_mp2", left = "没关系", leftPinyin = "méi guānxi", right = "tidak apa-apa"),
-            MatchPair(id = "u15_s6_p1_mp3", left = "电话", leftPinyin = "diànhuà", right = "telepon"),
-            MatchPair(id = "u15_s6_p1_mp4", left = "手机", leftPinyin = "shǒujī", right = "ponsel / HP")
+            MatchPairItem("u15_s6_p1_q3_1", "对不起", "duìbuqǐ", "maaf"),
+            MatchPairItem("u15_s6_p1_q3_2", "没关系", "méi guānxi", "tidak apa-apa"),
+            MatchPairItem("u15_s6_p1_q3_3", "电话", "diànhuà", "telepon"),
+            MatchPairItem("u15_s6_p1_q3_4", "手机", "shǒujī", "ponsel / HP")
         )
     ),
     Exercise(
         id = "u15_s6_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
-        prompt = "Ketik pinyin yang tepat",
-        hanziPrompt = "对不起",
-        pinyinPrompt = "duìbuqǐ",
-        audioText = "对不起",
-        targetWord = "对不起",
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "maaf",
+        sentenceWithBlank = "对不起 (________)",
+        targetHanzi = "对不起",
+        targetPinyin = "duìbuqǐ",
         correctAnswer = "duibuqi",
-        keyboardKeys = listOf("d", "u", "i", "b", "u", "q", "i")
+        keyboardKeys = listOf("d", "u", "i", "b", "q", "a", "e", "o", "g", "h", "j", "l"),
+        audioToSpeak = "对不起"
     ),
     Exercise(
         id = "u15_s6_p1_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
-        prompt = "Ketik pinyin yang tepat",
-        hanziPrompt = "没关系",
-        pinyinPrompt = "méi guānxi",
-        audioText = "没关系",
-        targetWord = "没关系",
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "tidak apa-apa",
+        sentenceWithBlank = "没关系 (________)",
+        targetHanzi = "没关系",
+        targetPinyin = "méi guānxi",
         correctAnswer = "meiguanxi",
-        keyboardKeys = listOf("m", "e", "i", "g", "u", "a", "n", "x", "i")
+        keyboardKeys = listOf("m", "e", "i", "g", "u", "a", "n", "x", "o", "b", "d", "h"),
+        audioToSpeak = "没关系"
     ),
     Exercise(
         id = "u15_s6_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
-        prompt = "Pilih terjemahan yang tepat",
-        hanziPrompt = "对不起 我 来 晚 了",
-        pinyinPrompt = "Duìbuqǐ wǒ lái wǎn le",
-        audioText = "对不起我来晚了。",
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "对不起 我 来 晚 了",
+        targetPinyin = "Duìbuqǐ wǒ lái wǎn le",
+        targetTranslation = "Maaf saya datang terlambat.",
         options = listOf(
-            ExerciseOption(id = "u15_s6_p1_q6_o1", text = "Maaf saya datang terlambat.", isCorrect = true),
-            ExerciseOption(id = "u15_s6_p1_q6_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
-            ExerciseOption(id = "u15_s6_p1_q6_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
-            ExerciseOption(id = "u15_s6_p1_q6_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+            "Maaf saya datang terlambat.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        correctAnswer = "Maaf saya datang terlambat."
+        correctAnswer = "Maaf saya datang terlambat.",
+        audioToSpeak = "对不起我来晚了。"
     ),
     Exercise(
         id = "u15_s6_p1_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        prompt = "Pilih terjemahan yang tepat",
-        hanziPrompt = "没关系 我 也 刚 到",
-        pinyinPrompt = "Méiguānxi wǒ yě gāng dào",
-        audioText = "没关系我也刚到。",
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "没关系 我 也 刚 到",
+        targetPinyin = "Méiguānxi wǒ yě gāng dào",
+        targetTranslation = "Tidak apa-apa, saya juga baru tiba.",
         options = listOf(
-            ExerciseOption(id = "u15_s6_p1_q7_o1", text = "Tidak apa-apa, saya juga baru tiba.", isCorrect = true),
-            ExerciseOption(id = "u15_s6_p1_q7_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
-            ExerciseOption(id = "u15_s6_p1_q7_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
-            ExerciseOption(id = "u15_s6_p1_q7_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+            "Tidak apa-apa, saya juga baru tiba.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        correctAnswer = "Tidak apa-apa, saya juga baru tiba."
+        correctAnswer = "Tidak apa-apa, saya juga baru tiba.",
+        audioToSpeak = "没关系我也刚到。"
     ),
     Exercise(
         id = "u15_s6_p1_q8",
         type = ExerciseType.FILL_BLANK,
-        prompt = "Lengkapi terjemahan kalimat: \"Maaf saya datang terlambat.\" (arti 对不起 = ________)",
-        hanziPrompt = "对不起 我 来 晚 了",
-        pinyinPrompt = "Duìbuqǐ wǒ lái wǎn le",
-        audioText = "对不起我来晚了。",
-        options = listOf(
-            ExerciseOption(id = "u15_s6_p1_q8_o1", text = "maaf", isCorrect = true),
-            ExerciseOption(id = "u15_s6_p1_q8_o2", text = "telepon", isCorrect = false),
-            ExerciseOption(id = "u15_s6_p1_q8_o3", text = "ponsel", isCorrect = false),
-            ExerciseOption(id = "u15_s6_p1_q8_o4", text = "halo (saat menelepon)", isCorrect = false)
-        ),
-        correctAnswer = "maaf"
+        title = "Lengkapi terjemahan",
+        targetHanzi = "对不起 我 来 晚 了",
+        targetPinyin = "Duìbuqǐ wǒ lái wǎn le",
+        targetTranslation = "Maaf saya datang terlambat.",
+        sentenceWithBlank = "Maaf saya datang terlambat. (arti 对不起 = ________)",
+        options = listOf("maaf", "telepon", "ponsel", "halo (saat menelepon)"),
+        correctAnswer = "maaf",
+        audioToSpeak = "对不起我来晚了。"
     ),
     Exercise(
         id = "u15_s6_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        prompt = "Apa yang Anda dengar?",
-        hanziPrompt = "Maaf saya datang terlambat.",
-        audioText = "对不起我来晚了。",
-        wordChips = listOf(
-            WordChip(id = "u15_s6_p1_q9_c1", hanzi = "对不起", pinyin = "Duìbuqǐ"),
-            WordChip(id = "u15_s6_p1_q9_c2", hanzi = "我", pinyin = "wǒ"),
-            WordChip(id = "u15_s6_p1_q9_c3", hanzi = "来", pinyin = "lái"),
-            WordChip(id = "u15_s6_p1_q9_c4", hanzi = "晚", pinyin = "wǎn"),
-            WordChip(id = "u15_s6_p1_q9_c5", hanzi = "了", pinyin = "le")
-        ),
-        correctOrder = listOf("对不起", "我", "来", "晚", "了"),
-        correctAnswer = "对不起我来晚了"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Maaf saya datang terlambat.",
+        targetHanzi = "对不起 我 来 晚 了",
+        targetPinyin = "Duìbuqǐ wǒ lái wǎn le",
+        wordChips = listOf("对不起:Duìbuqǐ", "我:wǒ", "来:lái", "晚:wǎn", "了:le"),
+        correctAnswer = "对不起,我,来,晚,了",
+        illustrationRes = 0,
+        audioToSpeak = "对不起我来晚了。"
     ),
     Exercise(
         id = "u15_s6_p1_q10",
         type = ExerciseType.SENTENCE_BUILDER,
-        prompt = "Susun kalimat Mandarin yang tepat",
-        hanziPrompt = "Tidak apa-apa, saya juga baru tiba.",
-        audioText = "没关系我也刚到。",
-        wordChips = listOf(
-            WordChip(id = "u15_s6_p1_q10_c1", hanzi = "没关系", pinyin = "Méiguānxi"),
-            WordChip(id = "u15_s6_p1_q10_c2", hanzi = "我", pinyin = "wǒ"),
-            WordChip(id = "u15_s6_p1_q10_c3", hanzi = "也", pinyin = "yě"),
-            WordChip(id = "u15_s6_p1_q10_c4", hanzi = "刚", pinyin = "gāng"),
-            WordChip(id = "u15_s6_p1_q10_c5", hanzi = "到", pinyin = "dào")
-        ),
-        correctOrder = listOf("没关系", "我", "也", "刚", "到"),
-        correctAnswer = "没关系我也刚到"
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Tidak apa-apa, saya juga baru tiba.",
+        targetHanzi = "没关系 我 也 刚 到",
+        targetPinyin = "Méiguānxi wǒ yě gāng dào",
+        wordChips = listOf("没关系:Méiguānxi", "我:wǒ", "也:yě", "刚:gāng", "到:dào"),
+        correctAnswer = "没关系,我,也,刚,到",
+        audioToSpeak = "没关系我也刚到。"
     )
 )
 
@@ -155,143 +150,136 @@ val bab15Stage6Part2Exercises = listOf(
     Exercise(
         id = "u15_s6_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
-        prompt = "Pilih gambar yang tepat untuk arti kata ini",
-        hanziPrompt = "对不起",
-        pinyinPrompt = "duìbuqǐ",
-        audioText = "对不起",
-        options = listOf(
-            ExerciseOption(id = "u15_s6_p2_q1_o1", text = "maaf", imageRes = R.drawable.art_tour_travel, isCorrect = true),
-            ExerciseOption(id = "u15_s6_p2_q1_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
-            ExerciseOption(id = "u15_s6_p2_q1_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
-            ExerciseOption(id = "u15_s6_p2_q1_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
-        ),
-        correctAnswer = "maaf"
+        title = "Pilih gambar yang benar",
+        targetHanzi = "对不起",
+        targetPinyin = "duìbuqǐ",
+        targetTranslation = "maaf",
+        correctAnswer = "maaf",
+        audioToSpeak = "对不起",
+        pictureOptions = listOf(
+            PictureOption("u15_s6_p2_p1_1", "maaf", "", R.drawable.art_tour_travel, true),
+            PictureOption("u15_s6_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u15_s6_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u15_s6_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
     Exercise(
         id = "u15_s6_p2_q2",
         type = ExerciseType.PICTURE_CHOICE,
-        prompt = "Pilih gambar yang tepat untuk arti kata ini",
-        hanziPrompt = "没关系",
-        pinyinPrompt = "méi guānxi",
-        audioText = "没关系",
-        options = listOf(
-            ExerciseOption(id = "u15_s6_p2_q2_o1", text = "tidak apa-apa", imageRes = R.drawable.art_two_friends, isCorrect = true),
-            ExerciseOption(id = "u15_s6_p2_q2_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
-            ExerciseOption(id = "u15_s6_p2_q2_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
-            ExerciseOption(id = "u15_s6_p2_q2_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
-        ),
-        correctAnswer = "tidak apa-apa"
+        title = "Pilih gambar yang benar",
+        targetHanzi = "没关系",
+        targetPinyin = "méi guānxi",
+        targetTranslation = "tidak apa-apa",
+        correctAnswer = "tidak apa-apa",
+        audioToSpeak = "没关系",
+        pictureOptions = listOf(
+            PictureOption("u15_s6_p2_p2_1", "tidak apa-apa", "", R.drawable.art_two_friends, true),
+            PictureOption("u15_s6_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u15_s6_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u15_s6_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
     Exercise(
         id = "u15_s6_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
-        prompt = "Pasangkan kosakata Mandarin dengan artinya",
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPair(id = "u15_s6_p2_mp1", left = "对不起", leftPinyin = "duìbuqǐ", right = "maaf"),
-            MatchPair(id = "u15_s6_p2_mp2", left = "没关系", leftPinyin = "méi guānxi", right = "tidak apa-apa"),
-            MatchPair(id = "u15_s6_p2_mp3", left = "电话", leftPinyin = "diànhuà", right = "telepon"),
-            MatchPair(id = "u15_s6_p2_mp4", left = "手机", leftPinyin = "shǒujī", right = "ponsel / HP")
+            MatchPairItem("u15_s6_p2_q3_1", "对不起", "duìbuqǐ", "maaf"),
+            MatchPairItem("u15_s6_p2_q3_2", "没关系", "méi guānxi", "tidak apa-apa"),
+            MatchPairItem("u15_s6_p2_q3_3", "电话", "diànhuà", "telepon"),
+            MatchPairItem("u15_s6_p2_q3_4", "手机", "shǒujī", "ponsel / HP")
         )
     ),
     Exercise(
         id = "u15_s6_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
-        prompt = "Ketik pinyin yang tepat",
-        hanziPrompt = "对不起",
-        pinyinPrompt = "duìbuqǐ",
-        audioText = "对不起",
-        targetWord = "对不起",
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "maaf",
+        sentenceWithBlank = "对不起 (________)",
+        targetHanzi = "对不起",
+        targetPinyin = "duìbuqǐ",
         correctAnswer = "duibuqi",
-        keyboardKeys = listOf("d", "u", "i", "b", "u", "q", "i")
+        keyboardKeys = listOf("d", "u", "i", "b", "q", "a", "e", "o", "g", "h", "j", "l"),
+        audioToSpeak = "对不起"
     ),
     Exercise(
         id = "u15_s6_p2_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
-        prompt = "Ketik pinyin yang tepat",
-        hanziPrompt = "没关系",
-        pinyinPrompt = "méi guānxi",
-        audioText = "没关系",
-        targetWord = "没关系",
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "tidak apa-apa",
+        sentenceWithBlank = "没关系 (________)",
+        targetHanzi = "没关系",
+        targetPinyin = "méi guānxi",
         correctAnswer = "meiguanxi",
-        keyboardKeys = listOf("m", "e", "i", "g", "u", "a", "n", "x", "i")
+        keyboardKeys = listOf("m", "e", "i", "g", "u", "a", "n", "x", "o", "b", "d", "h"),
+        audioToSpeak = "没关系"
     ),
     Exercise(
         id = "u15_s6_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
-        prompt = "Pilih terjemahan yang tepat",
-        hanziPrompt = "对不起 刚才没 听清 请再 说 一遍",
-        pinyinPrompt = "Duìbuqǐ gāngcáiméi tīngqīng qǐngzài shuō yíbiàn",
-        audioText = "对不起刚才没听清请再说一遍。",
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "对不起 刚才没 听清 请再 说 一遍",
+        targetPinyin = "Duìbuqǐ gāngcáiméi tīngqīng qǐngzài shuō yíbiàn",
+        targetTranslation = "Maaf barusan kurang jelas, tolong ulangi sekali lagi.",
         options = listOf(
-            ExerciseOption(id = "u15_s6_p2_q6_o1", text = "Maaf barusan kurang jelas, tolong ulangi sekali lagi.", isCorrect = true),
-            ExerciseOption(id = "u15_s6_p2_q6_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
-            ExerciseOption(id = "u15_s6_p2_q6_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
-            ExerciseOption(id = "u15_s6_p2_q6_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+            "Maaf barusan kurang jelas, tolong ulangi sekali lagi.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        correctAnswer = "Maaf barusan kurang jelas, tolong ulangi sekali lagi."
+        correctAnswer = "Maaf barusan kurang jelas, tolong ulangi sekali lagi.",
+        audioToSpeak = "对不起刚才没听清请再说一遍。"
     ),
     Exercise(
         id = "u15_s6_p2_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        prompt = "Pilih terjemahan yang tepat",
-        hanziPrompt = "没关系 小事 一件 别放 在 心上",
-        pinyinPrompt = "Méiguānxi xiǎoshì yíjiàn biéfàng zài xīnshàng",
-        audioText = "没关系小事一件别放在心上。",
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "没关系 小事 一件 别放 在 心上",
+        targetPinyin = "Méiguānxi xiǎoshì yíjiàn biéfàng zài xīnshàng",
+        targetTranslation = "Tidak apa-apa, hal kecil saja, jangan dipikirkan.",
         options = listOf(
-            ExerciseOption(id = "u15_s6_p2_q7_o1", text = "Tidak apa-apa, hal kecil saja, jangan dipikirkan.", isCorrect = true),
-            ExerciseOption(id = "u15_s6_p2_q7_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
-            ExerciseOption(id = "u15_s6_p2_q7_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
-            ExerciseOption(id = "u15_s6_p2_q7_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+            "Tidak apa-apa, hal kecil saja, jangan dipikirkan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        correctAnswer = "Tidak apa-apa, hal kecil saja, jangan dipikirkan."
+        correctAnswer = "Tidak apa-apa, hal kecil saja, jangan dipikirkan.",
+        audioToSpeak = "没关系小事一件别放在心上。"
     ),
     Exercise(
         id = "u15_s6_p2_q8",
         type = ExerciseType.FILL_BLANK,
-        prompt = "Lengkapi terjemahan kalimat: \"Maaf barusan kurang jelas, tolong ulangi sekali lagi.\" (arti 对不起 = ________)",
-        hanziPrompt = "对不起 刚才没 听清 请再 说 一遍",
-        pinyinPrompt = "Duìbuqǐ gāngcáiméi tīngqīng qǐngzài shuō yíbiàn",
-        audioText = "对不起刚才没听清请再说一遍。",
-        options = listOf(
-            ExerciseOption(id = "u15_s6_p2_q8_o1", text = "maaf", isCorrect = true),
-            ExerciseOption(id = "u15_s6_p2_q8_o2", text = "telepon", isCorrect = false),
-            ExerciseOption(id = "u15_s6_p2_q8_o3", text = "ponsel", isCorrect = false),
-            ExerciseOption(id = "u15_s6_p2_q8_o4", text = "halo (saat menelepon)", isCorrect = false)
-        ),
-        correctAnswer = "maaf"
+        title = "Lengkapi terjemahan",
+        targetHanzi = "对不起 刚才没 听清 请再 说 一遍",
+        targetPinyin = "Duìbuqǐ gāngcáiméi tīngqīng qǐngzài shuō yíbiàn",
+        targetTranslation = "Maaf barusan kurang jelas, tolong ulangi sekali lagi.",
+        sentenceWithBlank = "Maaf barusan kurang jelas, tolong ulangi sekali lagi. (arti 对不起 = ________)",
+        options = listOf("maaf", "telepon", "ponsel", "halo (saat menelepon)"),
+        correctAnswer = "maaf",
+        audioToSpeak = "对不起刚才没听清请再说一遍。"
     ),
     Exercise(
         id = "u15_s6_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        prompt = "Apa yang Anda dengar?",
-        hanziPrompt = "Maaf barusan kurang jelas, tolong ulangi sekali lagi.",
-        audioText = "对不起刚才没听清请再说一遍。",
-        wordChips = listOf(
-            WordChip(id = "u15_s6_p2_q9_c1", hanzi = "对不起", pinyin = "Duìbuqǐ"),
-            WordChip(id = "u15_s6_p2_q9_c2", hanzi = "刚才没", pinyin = "gāngcáiméi"),
-            WordChip(id = "u15_s6_p2_q9_c3", hanzi = "听清", pinyin = "tīngqīng"),
-            WordChip(id = "u15_s6_p2_q9_c4", hanzi = "请再", pinyin = "qǐngzài"),
-            WordChip(id = "u15_s6_p2_q9_c5", hanzi = "说", pinyin = "shuō"),
-            WordChip(id = "u15_s6_p2_q9_c6", hanzi = "一遍", pinyin = "yíbiàn")
-        ),
-        correctOrder = listOf("对不起", "刚才没", "听清", "请再", "说", "一遍"),
-        correctAnswer = "对不起刚才没听清请再说一遍"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Maaf barusan kurang jelas, tolong ulangi sekali lagi.",
+        targetHanzi = "对不起 刚才没 听清 请再 说 一遍",
+        targetPinyin = "Duìbuqǐ gāngcáiméi tīngqīng qǐngzài shuō yíbiàn",
+        wordChips = listOf("对不起:Duìbuqǐ", "刚才没:gāngcáiméi", "听清:tīngqīng", "请再:qǐngzài", "说:shuō", "一遍:yíbiàn"),
+        correctAnswer = "对不起,刚才没,听清,请再,说,一遍",
+        illustrationRes = 0,
+        audioToSpeak = "对不起刚才没听清请再说一遍。"
     ),
     Exercise(
         id = "u15_s6_p2_q10",
         type = ExerciseType.SENTENCE_BUILDER,
-        prompt = "Susun kalimat Mandarin yang tepat",
-        hanziPrompt = "Tidak apa-apa, hal kecil saja, jangan dipikirkan.",
-        audioText = "没关系小事一件别放在心上。",
-        wordChips = listOf(
-            WordChip(id = "u15_s6_p2_q10_c1", hanzi = "没关系", pinyin = "Méiguānxi"),
-            WordChip(id = "u15_s6_p2_q10_c2", hanzi = "小事", pinyin = "xiǎoshì"),
-            WordChip(id = "u15_s6_p2_q10_c3", hanzi = "一件", pinyin = "yíjiàn"),
-            WordChip(id = "u15_s6_p2_q10_c4", hanzi = "别放", pinyin = "biéfàng"),
-            WordChip(id = "u15_s6_p2_q10_c5", hanzi = "在", pinyin = "zài"),
-            WordChip(id = "u15_s6_p2_q10_c6", hanzi = "心上", pinyin = "xīnshàng")
-        ),
-        correctOrder = listOf("没关系", "小事", "一件", "别放", "在", "心上"),
-        correctAnswer = "没关系小事一件别放在心上"
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Tidak apa-apa, hal kecil saja, jangan dipikirkan.",
+        targetHanzi = "没关系 小事 一件 别放 在 心上",
+        targetPinyin = "Méiguānxi xiǎoshì yíjiàn biéfàng zài xīnshàng",
+        wordChips = listOf("没关系:Méiguānxi", "小事:xiǎoshì", "一件:yíjiàn", "别放:biéfàng", "在:zài", "心上:xīnshàng"),
+        correctAnswer = "没关系,小事,一件,别放,在,心上",
+        audioToSpeak = "没关系小事一件别放在心上。"
     )
 )

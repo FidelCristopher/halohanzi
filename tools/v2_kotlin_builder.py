@@ -116,10 +116,19 @@ def esc(text):
     return text.replace("\\", "\\\\").replace('"', '\\"')
 
 
+from hsk5_builder_lib import (
+    make_picture_choice,
+    make_match_pairs,
+    make_pinyin_keyboard,
+    make_sentence_choice,
+    make_fill_blank,
+    make_sentence_builder,
+)
+
+
 def build_part_exercises(bab_num, stage_num, part_num, words_in_stage, sentences_2, all_stage_words):
-    """Build 10 pedagogically ordered exercises (Tiers 1-7) for one Part."""
+    """Build 10 pedagogically ordered exercises (Tiers 1-7) using hsk5_builder_lib (100% Models.kt compliant)."""
     uid = f"u{bab_num}_s{stage_num}_p{part_num}"
-    # Pick 2 target words for this part (if stage has 2 words, Part 1 & Part 2 both cover them; if 3 words, Part 1 covers [0,1], Part 2 covers [1,2])
     if len(words_in_stage) == 2:
         w1, w2 = words_in_stage[0], words_in_stage[1]
     else:
@@ -129,9 +138,8 @@ def build_part_exercises(bab_num, stage_num, part_num, words_in_stage, sentences
             w1, w2 = words_in_stage[1], words_in_stage[2]
 
     s1, s2 = sentences_2[0], sentences_2[1]
-    ex_blocks = []
 
-    def make_pic(q_idx, wd, seed):
+    def build_pic_opts(wd, seed):
         correct_art = pick_art(wd["indo"], seed)
         opts = [(wd["indo"], correct_art, True)]
         used_arts = {correct_art}
@@ -143,29 +151,13 @@ def build_part_exercises(bab_num, stage_num, part_num, words_in_stage, sentences
                 opts.append((lbl, art, False))
                 used_arts.add(art)
                 used_lbls.add(lbl.lower())
-        opt_lines = []
-        for oi, (olbl, oart, is_c) in enumerate(opts, 1):
-            opt_lines.append(
-                f'            ExerciseOption(id = "{uid}_q{q_idx}_o{oi}", text = "{esc(olbl)}", imageRes = R.drawable.{oart}, isCorrect = {"true" if is_c else "false"})'
-            )
-        return f'''    Exercise(
-        id = "{uid}_q{q_idx}",
-        type = ExerciseType.PICTURE_CHOICE,
-        prompt = "Pilih gambar yang tepat untuk arti kata ini",
-        hanziPrompt = "{esc(wd["hanzi"])}",
-        pinyinPrompt = "{esc(wd["pinyin"])}",
-        audioText = "{esc(wd["hanzi"])}",
-        options = listOf(
-{",\n".join(opt_lines)}
-        ),
-        correctAnswer = "{esc(wd["indo"])}"
-    )'''
+        return opts
 
     # Tier 1: PICTURE_CHOICE (q1, q2)
-    ex_blocks.append(make_pic(1, w1, bab_num + stage_num + part_num))
-    ex_blocks.append(make_pic(2, w2, bab_num + stage_num + part_num + 3))
+    q1 = make_picture_choice(f"{uid}_q1", w1["hanzi"], w1["pinyin"], w1["indo"], f"{uid}_p1", build_pic_opts(w1, bab_num + stage_num + part_num))
+    q2 = make_picture_choice(f"{uid}_q2", w2["hanzi"], w2["pinyin"], w2["indo"], f"{uid}_p2", build_pic_opts(w2, bab_num + stage_num + part_num + 3))
 
-    # Tier 2: MATCH_PAIRS (q3) - 4 concise pairs
+    # Tier 2: MATCH_PAIRS (q3)
     mp_words = [w1, w2]
     for cand in all_stage_words:
         if len(mp_words) >= 4:
@@ -183,36 +175,13 @@ def build_part_exercises(bab_num, stage_num, part_num, words_in_stage, sentences
             break
         if fb["hanzi"] not in [x["hanzi"] for x in mp_words]:
             mp_words.append(fb)
-    mp_lines = []
-    for mi, mw in enumerate(mp_words[:4], 1):
-        mp_lines.append(
-            f'            MatchPair(id = "{uid}_mp{mi}", left = "{esc(mw["hanzi"])}", leftPinyin = "{esc(mw["pinyin"])}", right = "{esc(mw["indo"])}")'
-        )
-    ex_blocks.append(f'''    Exercise(
-        id = "{uid}_q3",
-        type = ExerciseType.MATCH_PAIRS,
-        prompt = "Pasangkan kosakata Mandarin dengan artinya",
-        matchPairs = listOf(
-{",\n".join(mp_lines)}
-        )
-    )''')
+    q3 = make_match_pairs(f"{uid}_q3", [(m["hanzi"], m["pinyin"], m["indo"]) for m in mp_words[:4]])
 
     # Tier 3: PINYIN_KEYBOARD (q4, q5)
-    for qi, wd in [(4, w1), (5, w2)]:
-        plain_py = strip_tones(wd["pinyin"])
-        ex_blocks.append(f'''    Exercise(
-        id = "{uid}_q{qi}",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        prompt = "Ketik pinyin yang tepat",
-        hanziPrompt = "{esc(wd["hanzi"])}",
-        pinyinPrompt = "{esc(wd["pinyin"])}",
-        audioText = "{esc(wd["hanzi"])}",
-        targetWord = "{esc(wd["hanzi"])}",
-        correctAnswer = "{plain_py}",
-        keyboardKeys = listOf({", ".join(f'"{c}"' for c in plain_py)})
-    )''')
+    q4 = make_pinyin_keyboard(f"{uid}_q4", w1["hanzi"], w1["pinyin"], w1["indo"], strip_tones(w1["pinyin"]))
+    q5 = make_pinyin_keyboard(f"{uid}_q5", w2["hanzi"], w2["pinyin"], w2["indo"], strip_tones(w2["pinyin"]))
 
-    # Tier 4: SENTENCE_CHOICE (q6, q7) - Cross-language Mandarin -> Indonesian (Rule 22)
+    # Tier 4: SENTENCE_CHOICE (q6, q7)
     sc_distractors = [
         "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
         "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
@@ -221,104 +190,37 @@ def build_part_exercises(bab_num, stage_num, part_num, words_in_stage, sentences
         "Akhir pekan ini kami berencana minum teh hangat di kedai dekat rumah.",
         "Adik sedang belajar menulis aksara Hanzi dengan rapi di kamarnya.",
     ]
-    for qi, sent in [(6, s1), (7, s2)]:
-        correct_id = sent["indo"]
-        d_opts = [correct_id]
+    def make_sc_opts(correct_id):
+        opts = [correct_id]
         for d in sc_distractors:
-            if len(d_opts) >= 4:
+            if len(opts) >= 4:
                 break
             if d != correct_id:
-                d_opts.append(d)
-        opt_lines = []
-        for oi, ot in enumerate(d_opts, 1):
-            opt_lines.append(
-                f'            ExerciseOption(id = "{uid}_q{qi}_o{oi}", text = "{esc(ot)}", isCorrect = {"true" if oi == 1 else "false"})'
-            )
-        audio_clean = sent["hanzi"].replace(" ", "") + "。"
-        ex_blocks.append(f'''    Exercise(
-        id = "{uid}_q{qi}",
-        type = ExerciseType.SENTENCE_CHOICE,
-        prompt = "Pilih terjemahan yang tepat",
-        hanziPrompt = "{esc(sent["hanzi"])}",
-        pinyinPrompt = "{esc(sent["pinyin"])}",
-        audioText = "{esc(audio_clean)}",
-        options = listOf(
-{",\n".join(opt_lines)}
-        ),
-        correctAnswer = "{esc(correct_id)}"
-    )''')
+                opts.append(d)
+        return opts
+
+    q6 = make_sentence_choice(f"{uid}_q6", s1["hanzi"], s1["pinyin"], s1["indo"], make_sc_opts(s1["indo"]), s1["hanzi"].replace(" ", "") + "。")
+    q7 = make_sentence_choice(f"{uid}_q7", s2["hanzi"], s2["pinyin"], s2["indo"], make_sc_opts(s2["indo"]), s2["hanzi"].replace(" ", "") + "。")
 
     # Tier 5: FILL_BLANK (q8)
-    fb_sent = s1
     fb_word = w1["indo"].split("/")[0].strip()
-    fb_prompt = f'Lengkapi terjemahan kalimat: "{fb_sent["indo"]}" (arti {w1["hanzi"]} = ________)'
-    fb_distractors = [fb_word]
+    fb_blank = f'{s1["indo"]} (arti {w1["hanzi"]} = ________)'
+    fb_opts = [fb_word]
     for cand in all_stage_words + fallback_mp:
-        if len(fb_distractors) >= 4:
+        if len(fb_opts) >= 4:
             break
         c_lbl = cand["indo"].split("/")[0].strip()
-        if c_lbl.lower() not in [x.lower() for x in fb_distractors]:
-            fb_distractors.append(c_lbl)
-    fb_opt_lines = [
-        f'            ExerciseOption(id = "{uid}_q8_o{oi}", text = "{esc(ot)}", isCorrect = {"true" if oi == 1 else "false"})'
-        for oi, ot in enumerate(fb_distractors, 1)
-    ]
-    ex_blocks.append(f'''    Exercise(
-        id = "{uid}_q8",
-        type = ExerciseType.FILL_BLANK,
-        prompt = "{esc(fb_prompt)}",
-        hanziPrompt = "{esc(fb_sent["hanzi"])}",
-        pinyinPrompt = "{esc(fb_sent["pinyin"])}",
-        audioText = "{esc(fb_sent["hanzi"].replace(" ", "") + "。")}",
-        options = listOf(
-{",\n".join(fb_opt_lines)}
-        ),
-        correctAnswer = "{esc(fb_word)}"
-    )''')
+        if c_lbl.lower() not in [x.lower() for x in fb_opts]:
+            fb_opts.append(c_lbl)
+    q8 = make_fill_blank(f"{uid}_q8", s1["hanzi"], s1["pinyin"], s1["indo"], fb_blank, fb_opts, fb_word, s1["hanzi"].replace(" ", "") + "。")
 
     # Tier 6: SENTENCE_BUILDER Listening (q9)
-    l_sent = s1
-    l_hz = l_sent["hanzi"].split()
-    l_py = l_sent["pinyin"].split()
-    l_chips = [
-        f'            WordChip(id = "{uid}_q9_c{ci}", hanzi = "{esc(h)}", pinyin = "{esc(p)}")'
-        for ci, (h, p) in enumerate(zip(l_hz, l_py), 1)
-    ]
-    ex_blocks.append(f'''    Exercise(
-        id = "{uid}_q9",
-        type = ExerciseType.SENTENCE_BUILDER,
-        prompt = "Apa yang Anda dengar?",
-        hanziPrompt = "{esc(l_sent["indo"])}",
-        audioText = "{esc(l_sent["hanzi"].replace(" ", "") + "。")}",
-        wordChips = listOf(
-{",\n".join(l_chips)}
-        ),
-        correctOrder = listOf({", ".join(f'"{esc(h)}"' for h in l_hz)}),
-        correctAnswer = "{esc(l_sent["hanzi"].replace(" ", ""))}"
-    )''')
+    q9 = make_sentence_builder(f"{uid}_q9", "Apa yang Anda dengar?", s1["indo"], s1["hanzi"], s1["pinyin"], s1["hanzi"].replace(" ", "") + "。", is_listening=True)
 
     # Tier 7: SENTENCE_BUILDER Translation (q10)
-    t_sent = s2
-    t_hz = t_sent["hanzi"].split()
-    t_py = t_sent["pinyin"].split()
-    t_chips = [
-        f'            WordChip(id = "{uid}_q10_c{ci}", hanzi = "{esc(h)}", pinyin = "{esc(p)}")'
-        for ci, (h, p) in enumerate(zip(t_hz, t_py), 1)
-    ]
-    ex_blocks.append(f'''    Exercise(
-        id = "{uid}_q10",
-        type = ExerciseType.SENTENCE_BUILDER,
-        prompt = "Susun kalimat Mandarin yang tepat",
-        hanziPrompt = "{esc(t_sent["indo"])}",
-        audioText = "{esc(t_sent["hanzi"].replace(" ", "") + "。")}",
-        wordChips = listOf(
-{",\n".join(t_chips)}
-        ),
-        correctOrder = listOf({", ".join(f'"{esc(h)}"' for h in t_hz)}),
-        correctAnswer = "{esc(t_sent["hanzi"].replace(" ", ""))}"
-    )''')
+    q10 = make_sentence_builder(f"{uid}_q10", "Terjemahkan kalimat ini", s2["indo"], s2["hanzi"], s2["pinyin"], s2["hanzi"].replace(" ", "") + "。", is_listening=False)
 
-    return ",\n".join(ex_blocks)
+    return ",\n".join([q1, q2, q3, q4, q5, q6, q7, q8, q9, q10])
 
 
 def write_v2_chapter_files(chapter_dict):
