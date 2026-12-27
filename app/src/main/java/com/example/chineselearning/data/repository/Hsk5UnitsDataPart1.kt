@@ -3100,6 +3100,198 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                     exercisesPart2 = bab137Stage5Part2Exercises
                 )
             )
+        ),
+        UnitCourse(
+            id = "unit_138",
+            unitNumber = 138,
+            title = "Flora, Hutan, Pertanian & Dunia Tumbuhan",
+            subtitle = "Pepohonan, benih, pertanian, varietas tanaman, makhluk hidup, dan bercocok tanam",
+            bannerTitle = "Flora & Pertanian",
+            emoji = "",
+            level = "Level 138 (HSK 5)",
+            story = LearningRepository.stories.first(),
+            nodes = listOf(
+                PathNode("u138_n1", "Begadang, Seru, Mendasar & Donasi", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u138_l1"),
+                PathNode("u138_n2", "Puas, Asing, Kayu & Petani", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u138_l2"),
+                PathNode("u138_n3", "Pertanian, Varietas, Begitu & Biologi", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u138_l3"),
+                PathNode("u138_n4", "Shio, Pepohonan, Segera & Kabupaten", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u138_l4"),
+                PathNode("u138_n5", "Peluk, Jenis, Benih & Menanam", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u138_l5"),
+                PathNode("u138_n6", "Kuis Cerita Bab 138", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u138_l1"),
+                PathNode("u138_n7", "Review & Checkpoint Bab 138", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u138_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u138_l1",
+                    title = "Begadang, Mendebarkan, Mendasar & Menyumbang",
+                    subtitle = "Kosakata 熬夜, 刺激, 根本, dan 捐",
+                    grammarNote = "Kebiasaan & kepedulian: 熬夜 (áoyè - begadang), 刺激 (cìjī - mendebarkan), 根本 (gēnběn - mendasar/sama sekali), 捐 (juān - menyumbang).",
+                    newWords = listOf(
+                        Word("w138_1", "熬夜", "áoyè", "Begadang", "Kata Kerja", "明天还要早起去果园采摘今晚千万别熬夜了。", "Míngtiān háiyào zǎoqǐ qù guǒyuán cǎizhāi jīnwǎn qiānwàn bié áoyè le.", "Besok masih harus bangun pagi pergi memetik buah di kebun, malam ini jangan sampai begadang.", hskLevel = 5),
+                        Word("w138_2", "刺激", "cìjī", "Merangsang / mendebarkan", "Kata Sifat", "坐过山车虽然很刺激但心脏不好的人不宜尝试。", "Zuò guòshānchē suīrán hěn cìjī dàn xīnzàng bùhǎo de rén bùyí chángshì.", "Naik roller coaster memang sangat mendebarkan, tetapi orang yang lemah jantung sebaiknya tidak mencoba.", hskLevel = 5),
+                        Word("w138_3", "根本", "gēnběn", "Mendasar / sama sekali", "Kata Keterangan", "保护森林植被是改善当地生态的根本办法。", "Bǎohù sēnlín zhíbèi shì gǎishàn dāngdì shēngtài de gēnběn bànfǎ.", "Melindungi vegetasi hutan adalah cara mendasar untuk memperbaiki ekologi setempat.", hskLevel = 5),
+                        Word("w138_4", "捐", "juān", "Menyumbang / mendonasikan", "Kata Kerja", "很多爱心人士为偏远山区捐了几千棵树苗。", "Hěnduō àixīn rénshì wèi piānyuǎn shānqū juān le jǐ qiān kē shùmiáo.", "Banyak dermawan menyumbangkan beberapa ribu bibit pohon untuk daerah pegunungan terpencil.", hskLevel = 5)
+                    ),
+                    exercises = bab138Stage1Part1Exercises,
+                    exercisesPart1 = bab138Stage1Part1Exercises,
+                    exercisesPart2 = bab138Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u138_l2",
+                    title = "Kepuasan, Asing, Kayu & Petani",
+                    subtitle = "Kosakata 满足, 陌生, 木头, dan 农民",
+                    grammarNote = "Kehidupan agraris: 满足 (mǎnzú - puas/memenuhi), 陌生 (mòshēng - asing), 木头 (mùtou - kayu), 农民 (nóngmín - petani).",
+                    newWords = listOf(
+                        Word("w138_5", "满足", "mǎnzú", "Puas / memenuhi", "Kata Kerja", "这片农场生产的有机蔬菜能满足全县的需求。", "Zhè piàn nóngchǎng shēngchǎn de yǒujī shūcài néng mǎnzú quán xiàn de xūqiú.", "Sayuran organik yang dihasilkan kebun ini mampu memenuhi kebutuhan seluruh kabupaten.", hskLevel = 5),
+                        Word("w138_6", "陌生", "mòshēng", "Asing / tidak dikenal", "Kata Sifat", "刚来到一座陌生的城市时难免会感到有些孤单。", "Gāng láidào yí zuò mòshēng de chéngshì shí nánmiǎn huì gǎndào yǒuxiē gūdān.", "Saat baru tiba di kota yang asing, wajar jika terkadang merasa sedikit kesepian.", hskLevel = 5),
+                        Word("w138_7", "木头", "mùtou", "Kayu", "Kata Benda", "这张结实的餐桌是爷爷用天然木头亲手做的。", "Zhè zhāng jiēshi de cānzhuō shì yéye yòng tiānrán mùtou qīnshǒu zuò de.", "Meja makan yang kokoh ini dibuat sendiri oleh kakek dari kayu alami.", hskLevel = 5),
+                        Word("w138_8", "农民", "nóngmín", "Petani", "Kata Benda", "秋天稻谷金黄农民们脸上洋溢着丰收的喜悦。", "Qiūtiān dàogǔ jīnhuáng nóngmín men liǎn shàng yángyì zhe fēngshōu de xǐyuè.", "Di musim gugur padi menguning keemasan, wajah para petani memancarkan sukacita panen raya.", hskLevel = 5)
+                    ),
+                    exercises = bab138Stage2Part1Exercises,
+                    exercisesPart1 = bab138Stage2Part1Exercises,
+                    exercisesPart2 = bab138Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u138_l3",
+                    title = "Pertanian, Varietas, Demikian & Makhluk Hidup",
+                    subtitle = "Kosakata 农业, 品种, 如此, dan 生物",
+                    grammarNote = "Ekosistem & agronomi: 农业 (nóngyè - pertanian), 品种 (pǐnzhǒng - varietas), 如此 (rúcǐ - demikian), 生物 (shēngwù - makhluk hidup).",
+                    newWords = listOf(
+                        Word("w138_9", "农业", "nóngyè", "Pertanian", "Kata Benda", "现代农业科技大大提高了粮食的产量与品质。", "Xiàndài nóngyè kējì dàdà tígāo le liángshi de chǎnliàng yǔ pǐnzhì.", "Teknologi pertanian modern sangat meningkatkan hasil panen dan kualitas pangan.", hskLevel = 5),
+                        Word("w138_10", "品种", "pǐnzhǒng", "Varietas / jenis unggulan", "Kata Benda", "农业专家培育出一种既耐旱又高产的水稻新品种。", "Nóngyè zhuānjiā péiyù chū yì zhǒng jì nàihàn yòu gāochǎn de shuǐdào xīn pǐnzhǒng.", "Para ahli pertanian mengembangkan varietas padi baru yang tahan kering sekaligus berproduksi tinggi.", hskLevel = 5),
+                        Word("w138_11", "如此", "rúcǐ", "Demikian / sebegitu", "Kata Ganti", "我从未见过如此壮观的原始森林景色。", "Wǒ cóngwèi jiànguò rúcǐ zhuàngguān de yuánshǐ sēnlín jǐngsè.", "Saya belum pernah melihat pemandangan hutan purba yang sedemikian megah.", hskLevel = 5),
+                        Word("w138_12", "生物", "shēngwù", "Makhluk hidup / biologi", "Kata Benda", "热带雨林为无数珍稀生物提供了温暖的家园。", "Rèdài yǔlín wèi wúshù zhēnxī shēngwù tígōng le wēnnuǎn de jiāyuán.", "Hutan hujan tropis menyediakan rumah yang hangat bagi tak terhitung makhluk hidup langka.", hskLevel = 5)
+                    ),
+                    exercises = bab138Stage3Part1Exercises,
+                    exercisesPart1 = bab138Stage3Part1Exercises,
+                    exercisesPart2 = bab138Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u138_l4",
+                    title = "Shio, Pepohonan, Kemudian & Kabupaten",
+                    subtitle = "Kosakata 生肖, 树木, 随后, dan 县",
+                    grammarNote = "Alam & wilayah: 生肖 (shēngxiào - shio), 树木 (shùmù - pepohonan), 随后 (suíhòu - segera setelahnya), 县 (xiàn - kabupaten).",
+                    newWords = listOf(
+                        Word("w138_13", "生肖", "shēngxiào", "Shio / zodiak Tionghoa", "Kata Benda", "中国传统文化中有十二生肖你知道自己属什么吗。", "Zhōngguó chuántǒng wénhuà zhōng yǒu shíèr shēngxiào nǐ zhīdào zìjǐ shǔ shénme ma.", "Dalam budaya tradisional Tiongkok ada dua belas shio, tahukah kamu apa shiomu?", hskLevel = 5),
+                        Word("w138_14", "树木", "shùmù", "Pepohonan", "Kata Benda", "道路两旁高大茂盛的树木为行人挡住了烈日。", "Dàolù liǎngpáng gāodà màoshèng de shùmù wèi xíngrén dǎngzhù le lièrì.", "Pepohonan tinggi dan rimbun di kedua sisi jalan meneduhkan pejalan kaki dari terik matahari.", hskLevel = 5),
+                        Word("w138_15", "随后", "suíhòu", "Kemudian / segera setelahnya", "Kata Keterangan", "向导先介绍了森林路线随后带领大家沿着小路出发。", "Xiàngdǎo xiān jièshào le sēnlín lùxiàn suíhòu dàilǐng dàjiā yánzhe xiǎolù chūfā.", "Pemandu menjelaskan rute hutan terlebih dahulu, kemudian memimpin rombongan berangkat menyusuri jalan setapak.", hskLevel = 5),
+                        Word("w138_16", "县", "xiàn", "Kabupaten", "Kata Benda", "我们县盛产优质茶叶每年春天都吸引很多客商。", "Wǒmen xiàn shèngchǎn yōuzhì cháyè měinián chūntiān dōu xīyǐn hěnduō kèshāng.", "Kabupaten kami kaya akan daun teh berkualitas tinggi dan setiap musim semi menarik banyak pedagang.", hskLevel = 5)
+                    ),
+                    exercises = bab138Stage4Part1Exercises,
+                    exercisesPart1 = bab138Stage4Part1Exercises,
+                    exercisesPart2 = bab138Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u138_l5",
+                    title = "Memeluk Alam, Jenis, Benih & Bercocok Tanam",
+                    subtitle = "Kosakata 拥抱, 种类, 种子, dan 种植",
+                    grammarNote = "Menanam & flora: 拥抱 (yōngbào - memeluk), 种类 (zhǒnglèi - jenis), 种子 (zhǒngzi - benih), 种植 (zhòngzhí - menanam).",
+                    newWords = listOf(
+                        Word("w138_17", "拥抱", "yōngbào", "Memeluk", "Kata Kerja", "周末走出城市去郊外拥抱大自然真是太放松了。", "Zhōumò zǒuchū chéngshì qù jiāowài yōngbào dàzìrán zhēnshì tài fàngsōng le.", "Akhir pekan keluar dari kota menuju pinggiran untuk memeluk alam sungguh sangat menenangkan.", hskLevel = 5),
+                        Word("w138_18", "种类", "zhǒnglèi", "Jenis / macam", "Kata Benda", "这座植物园里收集了上千种不同种类的花草。", "Zhè zuò zhíwùyuán lǐ shōují le shàng qiān zhǒng bùtóng zhǒnglèi de huācǎo.", "Kebun raya ini mengoleksi ribuan jenis tanaman hias dan bunga yang berbeda.", hskLevel = 5),
+                        Word("w138_19", "种子", "zhǒngzi", "Benih / biji", "Kata Benda", "春天播下一颗小小的种子秋天就会收获希望。", "Chūntiān bō xià yì kē xiǎoxiǎo de zhǒngzi qiūtiān jiù huì shōuhuò xīwàng.", "Menabur sebutir benih kecil di musim semi, pada musim gugur akan menuai harapan.", hskLevel = 5),
+                        Word("w138_20", "种植", "zhòngzhí", "Menanam / bercocok tanam", "Kata Kerja", "这片山坡气候温和非常适合种植高山绿茶。", "Zhè piàn shānpō qìhòu wēnhé fēicháng shìhé zhòngzhí gāoshān lǜchá.", "Lereng bukit ini beriklim sejuk dan sangat cocok untuk menanam teh hijau pegunungan.", hskLevel = 5)
+                    ),
+                    exercises = bab138Stage5Part1Exercises,
+                    exercisesPart1 = bab138Stage5Part1Exercises,
+                    exercisesPart2 = bab138Stage5Part2Exercises
+                )
+            )
+        ),
+        UnitCourse(
+            id = "unit_139",
+            unitNumber = 139,
+            title = "Fauna, Satwa Liar & Hewan Peliharaan",
+            subtitle = "Serangga, hewan peliharaan, gajah, monyet, kupu-kupu, ular, dan fenomena alam",
+            bannerTitle = "Fauna & Satwa",
+            emoji = "",
+            level = "Level 139 (HSK 5)",
+            story = LearningRepository.stories.first(),
+            nodes = listOf(
+                PathNode("u139_n1", "Hindari, Ulat, Peliharaan & Eksis", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u139_l1"),
+                PathNode("u139_n2", "Gajah, Monyet, Kupu-kupu & Lebar", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u139_l2"),
+                PathNode("u139_n3", "Serangga, Lincah, Jins & Wafat", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u139_l3"),
+                PathNode("u139_n4", "Tahan, Ular, Hidup & Fenomena", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u139_l4"),
+                PathNode("u139_n5", "Album, Semoga, Lama & Babi", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u139_l5"),
+                PathNode("u139_n6", "Kuis Cerita Bab 139", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u139_l1"),
+                PathNode("u139_n7", "Review & Checkpoint Bab 139", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u139_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u139_l1",
+                    title = "Menghindari, Serangga, Hewan Peliharaan & Eksistensi",
+                    subtitle = "Kosakata 避免, 虫子, 宠物, dan 存在",
+                    grammarNote = "Interaksi dengan satwa: 避免 (bìmiǎn - menghindari), 虫子 (chóngzi - serangga/ulat), 宠物 (chǒngwù - hewan peliharaan), 存在 (cúnzài - ada/eksis).",
+                    newWords = listOf(
+                        Word("w139_1", "避免", "bìmiǎn", "Menghindari", "Kata Kerja", "在野生动物保护区游览时要尽量避免惊扰动物。", "Zài yěshēng dòngwù bǎohùqū yóulǎn shí yào jǐnliàng bìmiǎn jīngrǎo dòngwù.", "Saat berkunjung ke kawasan suaka margasatwa, usahakan menghindari mengganggu satwa.", hskLevel = 5),
+                        Word("w139_2", "虫子", "chóngzi", "Serangga / ulat", "Kata Benda", "雨后的树林里经常能看到各种小虫子在树叶上爬。", "Yǔhòu de shùlín lǐ jīngcháng néng kàndào gèzhǒng xiǎo chóngzi zài shùyè shàng pá.", "Di hutan setelah hujan sering terlihat berbagai serangga kecil merayap di atas dedaunan.", hskLevel = 5),
+                        Word("w139_3", "宠物", "chǒngwù", "Hewan peliharaan", "Kata Benda", "养宠物不仅能带来陪伴也需要主人细心负责地照顾。", "Yǎng chǒngwù bùjǐn néng dàilái péibàn yě xūyào zhǔrén xìxīn fùzé de zhàogù.", "Memelihara hewan peliharaan tidak hanya membawa teman, tetapi juga butuh perawatan penuh tanggung jawab.", hskLevel = 5),
+                        Word("w139_4", "存在", "cúnzài", "Ada / eksis", "Kata Kerja", "自然界中存在着许多人类尚未发现的奇妙物种。", "Zìránjiè zhōng cúnzài zhe xǔduō rénlèi shàngwèi fāxiàn de qímiào wùzhǒng.", "Di alam semesta terdapat banyak spesies menakjubkan yang belum ditemukan manusia.", hskLevel = 5)
+                    ),
+                    exercises = bab139Stage1Part1Exercises,
+                    exercisesPart1 = bab139Stage1Part1Exercises,
+                    exercisesPart2 = bab139Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u139_l2",
+                    title = "Gajah, Monyet, Kupu-kupu & Lebar",
+                    subtitle = "Kosakata 大象, 猴子, 蝴蝶, dan 宽",
+                    grammarNote = "Dunia fauna: 大象 (dàxiàng - gajah), 猴子 (hóuzi - monyet), 蝴蝶 (húdié - kupu-kupu), 宽 (kuān - lebar).",
+                    newWords = listOf(
+                        Word("w139_5", "大象", "dàxiàng", "Gajah", "Kata Benda", "大象不仅体型庞大记忆力也非常惊人还很温和。", "Dàxiàng bùjǐn tǐxíng pángdà jìyìlì yě fēicháng jīngrén hái hěn wēnhé.", "Gajah tidak hanya bertubuh besar, daya ingatnya juga luar biasa dan sifatnya lembut.", hskLevel = 5),
+                        Word("w139_6", "猴子", "hóuzi", "Monyet", "Kata Benda", "几只活泼的猴子在树枝间灵活地跳来跳去。", "Jǐ zhī huópō de hóuzi zài shùzhī jiān línghuó de tiào lái tiào qù.", "Beberapa ekor monyet yang lincah melompat-lompat dengan gesit di antara dahan pohon.", hskLevel = 5),
+                        Word("w139_7", "蝴蝶", "húdié", "Kupu-kupu", "Kata Benda", "五颜六色的蝴蝶在盛开的花丛中翩翩起舞。", "Wǔyánliùsè de húdié zài shèngkāi de huācóng zhōng piānpiān qǐwǔ.", "Kupu-kupu berwarna-warni menari-nari dengan indah di antara rumpun bunga yang mekar.", hskLevel = 5),
+                        Word("w139_8", "宽", "kuān", "Lebar / luas", "Kata Sifat", "拓宽之后的这条滨河步道又宽又整洁特别适合慢跑。", "Tuòkuān zhīhòu de zhè tiáo bīnhé bùdào yòu kuān yòu zhěngjié tèbié shìhé mànpǎo.", "Setelah diperlebar, jalur pejalan kaki tepi sungai ini lebar dan rapi, sangat cocok untuk joging.", hskLevel = 5)
+                    ),
+                    exercises = bab139Stage2Part1Exercises,
+                    exercisesPart1 = bab139Stage2Part1Exercises,
+                    exercisesPart2 = bab139Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u139_l3",
+                    title = "Serangga, Lincah, Celana Jins & Wafat",
+                    subtitle = "Kosakata 昆虫, 灵活, 牛仔裤, dan 去世",
+                    grammarNote = "Sifat & keseharian: 昆虫 (kūnchóng - serangga), 灵活 (línghuó - lincah/fleksibel), 牛仔裤 (niúzǎikù - celana jins), 去世 (qùshì - wafat).",
+                    newWords = listOf(
+                        Word("w139_9", "昆虫", "kūnchóng", "Serangga (ilmiah)", "Kata Benda", "蜜蜂和蝴蝶都是帮助植物传粉的益虫属于昆虫类。", "Mìfēng hé húdié dōu shì bāngzhù zhíwù chuánfěn de yìchóng shǔyú kūnchóng lèi.", "Lebah dan kupu-kupu adalah serangga bermanfaat yang membantu penyerbukan tanaman.", hskLevel = 5),
+                        Word("w139_10", "灵活", "línghuó", "Lincah / fleksibel", "Kata Sifat", "小松鼠的动作十分灵活一眨眼就爬到了树顶。", "Xiǎo sōngshǔ de dòngzuò shífēn línghuó yìzhǎyǎn jiù pá dào le shùdǐng.", "Gerakan tupai kecil itu sangat lincah, dalam sekejap sudah memanjat hingga puncak pohon.", hskLevel = 5),
+                        Word("w139_11", "牛仔裤", "niúzǎikù", "Celana jins", "Kata Benda", "去郊外参观农场穿一条耐磨的牛仔裤最方便了。", "Qù jiāowài cānguān nóngchǎng chuān yì tiáo nàimó de niúzǎikù zuì fāngbiàn le.", "Pergi mengunjungi peternakan di pinggiran kota paling praktis memakai celana jins yang awet.", hskLevel = 5),
+                        Word("w139_12", "去世", "qùshì", "Meninggal dunia / wafat", "Kata Kerja", "那位毕生致力于动物保护的老教授去年去世了。", "Nà wèi bìshēng zhìlì yú dòngwù bǎohù de lǎo jiàoshòu qùnián qùshì le.", "Profesor tua yang sepanjang hidupnya mengabdi pada pelestarian satwa itu wafat tahun lalu.", hskLevel = 5)
+                    ),
+                    exercises = bab139Stage3Part1Exercises,
+                    exercisesPart1 = bab139Stage3Part1Exercises,
+                    exercisesPart2 = bab139Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u139_l4",
+                    title = "Menahan, Ular, Ekspresif & Fenomena Alam",
+                    subtitle = "Kosakata 忍, 蛇, 生动, dan 现象",
+                    grammarNote = "Pengamatan alam: 忍 (rěn - menahan), 蛇 (shé - ular), 生动 (shēngdòng - hidup/menarik), 现象 (xiànxiàng - fenomena).",
+                    newWords = listOf(
+                        Word("w139_13", "忍", "rěn", "Menahan / bersabar", "Kata Kerja", "看到小猫追着自己尾巴转圈大家都忍不住笑了起来。", "Kàndào xiǎomāo zhuī zhe zìjǐ wěiba zhuànquān dàjiā dōu rěn búzhù xiào le qǐlái.", "Melihat anak kucing mengejar ekornya sendiri berputar-putar, semua orang tak tahan lalu tertawa.", hskLevel = 5),
+                        Word("w139_14", "蛇", "shé", "Ular", "Kata Benda", "在野外茂密的草丛中行走要留神脚下小心遇到蛇。", "Zài yěwài màomì de cǎocóng zhōng xíngzǒu yào liúshén jiǎoxià xiǎoxīn yùdào shé.", "Saat berjalan di semak rumput lebat di alam liar, perhatikan langkah dan waspada jika bertemu ular.", hskLevel = 5),
+                        Word("w139_15", "生动", "shēngdòng", "Hidup / ekspresif", "Kata Sifat", "自然老师用许多生动的例子讲解了动物迁徙的秘密。", "Zìrán lǎoshī yòng xǔduō shēngdòng de lìzi jiǎngjiě le dòngwù qiānxǐ de mìmì.", "Guru IPA menggunakan banyak contoh yang hidup untuk menjelaskan rahasia migrasi satwa.", hskLevel = 5),
+                        Word("w139_16", "现象", "xiànxiàng", "Fenomena / gejala", "Kata Benda", "候鸟每年随季节南北迁徙是非常神奇的自然现象。", "Hòuniǎo měinián suí jìjié nánběi qiānxǐ shì fēicháng shénqí de zìrán xiànxiàng.", "Burung migran yang berpindah utara-selatan setiap musim adalah fenomena alam yang sangat menakjubkan.", hskLevel = 5)
+                    ),
+                    exercises = bab139Stage4Part1Exercises,
+                    exercisesPart1 = bab139Stage4Part1Exercises,
+                    exercisesPart2 = bab139Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u139_l5",
+                    title = "Album Foto, Harapan, Sejak Lama & Peternakan",
+                    subtitle = "Kosakata 相册, 愿, 早已, dan 猪",
+                    grammarNote = "Kenangan & harmoni: 相册 (xiàngcè - album foto), 愿 (yuàn - berharap), 早已 (zǎoyǐ - sudah sejak lama), 猪 (zhū - babi).",
+                    newWords = listOf(
+                        Word("w139_17", "相册", "xiàngcè", "Album foto", "Kata Benda", "手机相册里存满了我与宠物小狗一起散步的照片。", "Shǒujī xiàngcè lǐ cúnmǎn le wǒ yǔ chǒngwù xiǎogǒu yìqǐ sànbù de zhàopiàn.", "Album foto di ponselku penuh dengan foto saat aku dan anjing peliharaanku berjalan santai bersama.", hskLevel = 5),
+                        Word("w139_18", "愿", "yuàn", "Berharap / bersedia", "Kata Kerja", "愿人类与所有野生动物都能在地球上和谐共处。", "Yuàn rénlèi yǔ suǒyǒu yěshēng dòngwù dōu néng zài dìqiú shàng héxié gòngchǔ.", "Semoga manusia dan seluruh satwa liar dapat hidup berdampingan secara harmonis di bumi.", hskLevel = 5),
+                        Word("w139_19", "早已", "zǎoyǐ", "Sudah sejak lama", "Kata Keterangan", "那只聪明的小狗早已把这个温暖的家当成了乐园。", "Nà zhī cōngming de xiǎogǒu zǎoyǐ bǎ zhè gè wēnnuǎn de jiā dàngchéng le lèyuán.", "Anak anjing yang pintar itu sudah sejak lama menganggap rumah hangat ini sebagai taman bermainnya.", hskLevel = 5),
+                        Word("w139_20", "猪", "zhū", "Babi", "Kata Benda", "乡下生态农场里养了许多健壮的黑猪和山羊。", "Xiāngxià shēngtài nóngchǎng lǐ yǎng le xǔduō jiànzhuàng de hēi zhū hé shānyáng.", "Di peternakan ekologi pedesaan dipelihara banyak babi hitam dan kambing yang sehat.", hskLevel = 5)
+                    ),
+                    exercises = bab139Stage5Part1Exercises,
+                    exercisesPart1 = bab139Stage5Part1Exercises,
+                    exercisesPart2 = bab139Stage5Part2Exercises
+                )
+            )
         )
     )
 }
