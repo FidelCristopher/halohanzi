@@ -2720,6 +2720,198 @@ val hsk5UnitsPart2: List<UnitCourse> by lazy {
                     exercisesPart2 = bab173Stage5Part2Exercises
                 )
             )
+        ),
+        LearningUnit(
+            id = "unit_174",
+            unitNumber = 174,
+            title = "Sejarah, Tradisi, Warisan & Peradaban Tiongkok",
+            subtitle = "Legenda, tradisi, adat istiadat, sejarah kuno, produk khas, bangsa Tionghoa, dan pengobatan tradisional HSK 5",
+            bannerTitle = "Sejarah & Tradisi",
+            emoji = "🏮",
+            level = "Level 174 (HSK 5)",
+            story = stories.getOrElse(173) { stories.first() },
+            nodes = listOf(
+                PathNode("u174_n1", "Legenda, Tradisi & Adat", Color(0xFFB45309), NodeIconType.CAP, isCompleted = false, lessonId = "u174_l1"),
+                PathNode("u174_n2", "Tinggi, Terpisah & Kuno", Color(0xFFB45309), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u174_l2"),
+                PathNode("u174_n3", "Kuno, RMB & Produk Khas", Color(0xFFB45309), NodeIconType.CAP, isCompleted = false, lessonId = "u174_l3"),
+                PathNode("u174_n4", "Bersatu, Tionghoa & Agen", Color(0xFFB45309), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u174_l4"),
+                PathNode("u174_n5", "Obat Herbal, TCM & Suku", Color(0xFFB45309), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u174_l5"),
+                PathNode("u174_n6", "Kuis Cerita Bab 174", Color(0xFFB45309), NodeIconType.BOOK, isCompleted = false, lessonId = "u174_l1"),
+                PathNode("u174_n7", "Review & Checkpoint Bab 174", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u174_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u174_l1",
+                    title = "Menanggung, Legenda, Tradisi & Adat Istiadat",
+                    subtitle = "Kosakata 承受, 传说, 传统, dan 风俗",
+                    grammarNote = "Warisan budaya: 承受 (chéngshòu - menanggung/menahan), 传说 (chuánshuō - legenda), 传统 (chuántǒng - tradisi), 风俗 (fēngsú - adat istiadat).",
+                    newWords = listOf(
+                        Word("w174_1", "承受", "chéngshòu", "Menanggung / menahan", "Kerja", "这座古桥已经承受了几百年的风雨。", "Zhèzuò gǔqiáo yǐjīng chéngshòu le jǐbǎi nián de fēngyǔ.", "Jembatan tua ini telah menahan terpaan angin dan hujan selama ratusan tahun."),
+                        Word("w174_2", "传说", "chuánshuō", "Legenda", "Benda / Kerja", "关于这个传统节日，民间流传着美丽的传说。", "Guānyú zhège chuántǒng jiérì, mínjiān liúchuán zhe měilì de chuánshuō.", "Tentang hari raya tradisional ini, di masyarakat beredar legenda yang indah."),
+                        Word("w174_3", "传统", "chuántǒng", "Tradisi / tradisional", "Benda / Sifat", "我们应该保护和传承优秀的传统文化。", "Wǒmen yīnggāi bǎohù hé chuánchéng yōuxiù de chuántǒng wénhuà.", "Kita seharusnya melindungi dan mewariskan budaya tradisional yang luhur."),
+                        Word("w174_4", "风俗", "fēngsú", "Adat istiadat", "Benda", "不同民族在过年时有各自独特的风俗。", "Bùtóng mínzú zài guònián shí yǒu gèzì dútè de fēngsú.", "Berbagai suku bangsa saat tahun baru memiliki adat istiadat unik masing-masing.")
+                    ),
+                    exercises = bab174Stage1Part1Exercises,
+                    exercisesPart1 = bab174Stage1Part1Exercises,
+                    exercisesPart2 = bab174Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u174_l2",
+                    title = "Tinggi Besar, Terpisah, Kuno & Zaman Kuno",
+                    subtitle = "Kosakata 高大, 隔, 古, dan 古代",
+                    grammarNote = "Sejarah & ruang: 高大 (gāodà - tinggi besar), 隔 (gé - terpisah/berselang), 古 (gǔ - kuno/purba), 古代 (gǔdài - zaman kuno).",
+                    newWords = listOf(
+                        Word("w174_5", "高大", "gāodà", "Tinggi besar", "Sifat", "宫殿门口站着两棵非常高大的松树。", "Gōngdiàn ménkǒu zhàn zhe liǎng kē fēicháng gāodà de sōngshù.", "Di depan pintu istana berdiri dua pohon pinus yang sangat tinggi besar."),
+                        Word("w174_6", "隔", "gé", "Terpisah / berselang", "Kerja", "我们两家只隔了一条小巷子。", "Wǒmen liǎng jiā zhǐ gé le yì tiáo xiǎo xiàngzi.", "Rumah kami berdua hanya terpisah oleh satu gang kecil."),
+                        Word("w174_7", "古", "gǔ", "Kuno / purba", "Sifat", "周末我们去游览了郊区的一座古镇。", "Zhōumò wǒmen qù yóulǎn le jiāoqū de yí zuò gǔ zhèn.", "Akhir pekan kami pergi berwisata ke sebuah kota kuno di pinggiran kota."),
+                        Word("w174_8", "古代", "gǔdài", "Zaman kuno", "Benda", "中国古代的四大发明影响了全世界。", "Zhōngguó gǔdài de sì dà fāmíng yǐngxiǎng le quán shìjiè.", "Empat penemuan besar zaman kuno Tiongkok memengaruhi seluruh dunia.")
+                    ),
+                    exercises = bab174Stage2Part1Exercises,
+                    exercisesPart1 = bab174Stage2Part1Exercises,
+                    exercisesPart2 = bab174Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u174_l3",
+                    title = "Kuno Sekali, Diam-diam, RMB & Produk Khas",
+                    subtitle = "Kosakata 古老, 悄悄, 人民币, dan 特产",
+                    grammarNote = "Peninggalan & oleh-oleh: 古老 (gǔlǎo - tua/kuno sekali), 悄悄 (qiāoqiāo - diam-diam/pelan-pelan), 人民币 (rénmínbì - mata uang RMB), 特产 (tèchǎn - produk khas daerah).",
+                    newWords = listOf(
+                        Word("w174_9", "古老", "gǔlǎo", "Tua / kuno sekali", "Sifat", "这座古老的寺庙已经有一千多年历史了。", "Zhè zuò gǔlǎo de sìmiào yǐjīng yǒu yìqiān duō nián lìshǐ le.", "Kuil kuno ini sudah memiliki sejarah lebih dari seribu tahun."),
+                        Word("w174_10", "悄悄", "qiāoqiāo", "Diam-diam / pelan-pelan", "Keterangan", "孩子睡着了，妈妈悄悄地关上了门。", "Háizi shuìzháo le, māma qiāoqiāo de guān shàng le mén.", "Anaknya sudah tertidur, ibu pelan-pelan menutup pintu."),
+                        Word("w174_11", "人民币", "rénmínbì", "Mata uang RMB / Yuan", "Benda", "这件纪念品卖八十元人民币。", "Zhè jiàn jìniànpǐn mài bāshí yuán rénmínbì.", "Suvenir ini dijual seharga delapan puluh yuan RMB."),
+                        Word("w174_12", "特产", "tèchǎn", "Produk khas daerah", "Benda", "去旅游时，我喜欢品尝当地的特产。", "Qù lǚyóu shí, wǒ xǐhuan pǐncháng dāngdì de tèchǎn.", "Saat berwisata, saya suka mencicipi produk khas setempat.")
+                    ),
+                    exercises = bab174Stage3Part1Exercises,
+                    exercisesPart1 = bab174Stage3Part1Exercises,
+                    exercisesPart2 = bab174Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u174_l4",
+                    title = "Bersatu, Tionghoa, Bangsa Tionghoa & Agen Perantara",
+                    subtitle = "Kosakata 统一, 中华, 中华民族, dan 中介",
+                    grammarNote = "Identitas & layanan: 统一 (tǒngyī - bersatu/seragam), 中华 (Zhōnghuá - Tionghoa/Tiongkok), 中华民族 (Zhōnghuá mínzú - bangsa Tionghoa), 中介 (zhōngjiè - agen perantara).",
+                    newWords = listOf(
+                        Word("w174_13", "统一", "tǒngyī", "Bersatu / seragam", "Kerja / Sifat", "活动当天，所有志愿者都穿统一的服装。", "Huódòng dàngtiān, suǒyǒu zhìyuànzhě dōu chuān tǒngyī de fúzhuāng.", "Pada hari acara, seluruh sukarelawan memakai pakaian yang seragam."),
+                        Word("w174_14", "中华", "Zhōnghuá", "Tionghoa / Tiongkok", "Benda", "中华美食在世界各地都很受欢迎。", "Zhōnghuá měishí zài shìjiè gèdì dōu hěn shòu huānyíng.", "Kuliner Tionghoa sangat digemari di berbagai penjuru dunia."),
+                        Word("w174_15", "中华民族", "Zhōnghuá mínzú", "Bangsa Tionghoa", "Benda", "勤劳勇敢是中华民族的优良传统。", "Qínláo yǒnggǎn shì Zhōnghuá mínzú de yōuliáng chuántǒng.", "Rajin dan berani adalah tradisi luhur bangsa Tionghoa."),
+                        Word("w174_16", "中介", "zhōngjiè", "Agen perantara", "Benda", "通过正规中介租房会更省心。", "Tōngguò zhèngguī zhōngjiè zūfáng huì gèng shěngxīn.", "Menyewa rumah melalui agen perantara resmi akan lebih tenang.")
+                    ),
+                    exercises = bab174Stage4Part1Exercises,
+                    exercisesPart1 = bab174Stage4Part1Exercises,
+                    exercisesPart2 = bab174Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u174_l5",
+                    title = "Pertengahan, Obat Herbal, TCM & Suku Bangsa",
+                    subtitle = "Kosakata 中期, 中药, 中医, dan 族",
+                    grammarNote = "Kearifan pengobatan & keberagaman: 中期 (zhōngqī - pertengahan periode), 中药 (zhōngyào - obat tradisional Tiongkok), 中医 (zhōngyī - pengobatan tradisional Tiongkok), 族 (zú - suku/golongan).",
+                    newWords = listOf(
+                        Word("w174_17", "中期", "zhōngqī", "Pertengahan periode", "Benda", "这座古塔建于明朝中期。", "Zhè zuò gǔtǎ jiàn yú Míngcháo zhōngqī.", "Pagoda kuno ini dibangun pada pertengahan Dinasti Ming."),
+                        Word("w174_18", "中药", "zhōngyào", "Obat tradisional Tiongkok", "Benda", "医生给他开了几副调理身体的中药。", "Yīshēng gěi tā kāi le jǐ fù tiáolǐ shēntǐ de zhōngyào.", "Dokter meresepkan beberapa paket obat tradisional Tiongkok untuk memulihkan tubuhnya."),
+                        Word("w174_19", "中医", "zhōngyī", "Pengobatan tradisional Tiongkok", "Benda", "中医讲究预防为主和整体调理。", "Zhōngyī jiǎngjiu yùfáng wéizhǔ hé zhěngtǐ tiáolǐ.", "Pengobatan tradisional Tiongkok menekankan pencegahan dan perawatan menyeluruh."),
+                        Word("w174_20", "族", "zú", "Suku / golongan", "Benda", "云南居住着很多少数民族。", "Yúnnán jūzhù zhe hěnduō shǎoshù mínzú.", "Di Yunnan tinggal banyak suku minoritas.")
+                    ),
+                    exercises = bab174Stage5Part1Exercises,
+                    exercisesPart1 = bab174Stage5Part1Exercises,
+                    exercisesPart2 = bab174Stage5Part2Exercises
+                )
+            )
+        ),
+        LearningUnit(
+            id = "unit_175",
+            unitNumber = 175,
+            title = "Pariwisata, Lintas Budaya & Wawasan Global",
+            subtitle = "Latar belakang budaya, luar negeri, wisata alam, kurs mata uang, kartu nama, dan pertukaran global HSK 5",
+            bannerTitle = "Wisata & Global",
+            emoji = "🌍",
+            level = "Level 175 (HSK 5)",
+            story = stories.getOrElse(174) { stories.first() },
+            nodes = listOf(
+                PathNode("u175_n1", "Latar Belakang, Mewah & Luar Negeri", Color(0xFF047857), NodeIconType.CAP, isCompleted = false, lessonId = "u175_l1"),
+                PathNode("u175_n2", "Alam Terbuka, Kurs & Bertukar", Color(0xFF047857), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u175_l2"),
+                PathNode("u175_n3", "Bergaul, Diterima & Kartu Nama", Color(0xFF047857), NodeIconType.CAP, isCompleted = false, lessonId = "u175_l3"),
+                PathNode("u175_n4", "Anggapan, Eksternal & Kakek", Color(0xFF047857), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u175_l4"),
+                PathNode("u175_n5", "Tampilan, Nenek & Berwisata", Color(0xFF047857), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u175_l5"),
+                PathNode("u175_n6", "Kuis Cerita Bab 175", Color(0xFF047857), NodeIconType.BOOK, isCompleted = false, lessonId = "u175_l1"),
+                PathNode("u175_n7", "Review & Checkpoint Bab 175", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u175_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u175_l1",
+                    title = "Latar Belakang, Mewah, Luar Biasa & Luar Negeri",
+                    subtitle = "Kosakata 背景, 高档, 格外, dan 海外",
+                    grammarNote = "Wawasan lintas negara: 背景 (bèijǐng - latar belakang), 高档 (gāodàng - mewah/kelas atas), 格外 (géwài - sangat/luar biasa), 海外 (hǎiwài - luar negeri).",
+                    newWords = listOf(
+                        Word("w175_1", "背景", "bèijǐng", "Latar belakang", "Benda", "了解历史背景能帮你更好地理解这座城。", "Liǎojiě lìshǐ bèijǐng néng bāng nǐ gèng hǎo de lǐjiě zhè zuò chéng.", "Memahami latar belakang sejarah bisa membantumu lebih mengenal kota ini."),
+                        Word("w175_2", "高档", "gāodàng", "Mewah / kelas atas", "Sifat", "这条商业街上有不少高档酒店和餐厅。", "Zhè tiáo shāngyèjiē shàng yǒu bùshǎo gāodàng jiǔdiàn hé cāntīng.", "Di jalan komersial ini terdapat cukup banyak hotel dan restoran kelas atas."),
+                        Word("w175_3", "格外", "géwài", "Sangat / luar biasa", "Keterangan", "雨后的空气显得格外清新。", "Yǔhòu de kōngqì xiǎnde géwài qīngxīn.", "Udara setelah hujan terasa luar biasa segar."),
+                        Word("w175_4", "海外", "hǎiwài", "Luar negeri / seberang laut", "Benda", "她毕业后决定去海外工作两年。", "Tā bìyè hòu juédìng qù hǎiwài gōngzuò liǎng nián.", "Setelah lulus ia memutuskan pergi bekerja di luar negeri selama dua tahun.")
+                    ),
+                    exercises = bab175Stage1Part1Exercises,
+                    exercisesPart1 = bab175Stage1Part1Exercises,
+                    exercisesPart2 = bab175Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u175_l2",
+                    title = "Mengabaikan, Luar Ruangan, Kurs & Bertukar",
+                    subtitle = "Kosakata 忽视, 户外, 汇率, dan 交换",
+                    grammarNote = "Perjalanan & transaksi global: 忽视 (hūshì - mengabaikan), 户外 (hùwài - luar ruangan), 汇率 (huìlǜ - nilai tukar/kurs), 交换 (jiāohuàn - bertukar).",
+                    newWords = listOf(
+                        Word("w175_5", "忽视", "hūshì", "Mengabaikan", "Kerja", "出门旅游时，千万不要忽视安全问题。", "Chūmén lǚyóu shí, qiānwàn búyào hūshì ānquán wèntí.", "Saat bepergian berwisata, jangan sekali-kali mengabaikan masalah keamanan."),
+                        Word("w175_6", "户外", "hùwài", "Luar ruangan / alam terbuka", "Benda", "周末天气很好，非常适合进行户外活动。", "Zhōumò tiānqì hěnhǎo, fēicháng shìhé jìnxíng hùwài huódòng.", "Cuaca akhir pekan sangat bagus, sangat cocok untuk kegiatan luar ruangan."),
+                        Word("w175_7", "汇率", "huìlǜ", "Nilai tukar / kurs", "Benda", "最近汇率波动比较大，换钱前先查一下。", "Zuìjìn huìlǜ bōdòng bǐjiào dà, huànqián qián xiān chá yíxià.", "Akhir-akhir ini kurs berfluktuasi cukup besar, cek dulu sebelum menukar uang."),
+                        Word("w175_8", "交换", "jiāohuàn", "Bertukar", "Kerja", "会议结束后，大家互相交换了联系方式。", "Huìyì jiéshù hòu, dàjiā hùxiāng jiāohuàn le liánxì fāngshì.", "Setelah rapat selesai, semua orang saling bertukar informasi kontak.")
+                    ),
+                    exercises = bab175Stage2Part1Exercises,
+                    exercisesPart1 = bab175Stage2Part1Exercises,
+                    exercisesPart2 = bab175Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u175_l3",
+                    title = "Bergaul, Diterima, Nama & Kartu Nama",
+                    subtitle = "Kosakata 交往, 录取, 名称, dan 名片",
+                    grammarNote = "Jejaring internasional: 交往 (jiāowǎng - bergaul), 录取 (lùqǔ - diterima), 名称 (míngchēng - nama/sebutan), 名片 (míngpiàn - kartu nama).",
+                    newWords = listOf(
+                        Word("w175_9", "交往", "jiāowǎng", "Bergaul / menjalin hubungan", "Kerja", "在国外留学时，我和很多外国同学交往。", "Zài guówài liúxué shí, wǒ hé hěnduō wàiguó tóngxué jiāowǎng.", "Saat kuliah di luar negeri, saya bergaul dengan banyak teman dari luar negeri."),
+                        Word("w175_10", "录取", "lùqǔ", "Diterima (kuliah/kerja)", "Kerja", "恭喜你被这所著名大学录取了！", "Gōngxǐ nǐ bèi zhè suǒ zhùmíng dàxué lùqǔ le!", "Selamat kamu diterima di universitas ternama ini!"),
+                        Word("w175_11", "名称", "míngchēng", "Nama / sebutan", "Benda", "请问这道特色菜的中文名称是什么？", "Qǐngwèn zhè dào tèsè cài de Zhōngwén míngchēng shì shénme?", "Permisi, apa nama bahasa Mandarin hidangan khas ini?"),
+                        Word("w175_12", "名片", "míngpiàn", "Kartu nama", "Benda", "初次见面时，双方通常会互换名片。", "Chūcì jiànmiàn shí, shuāngfāng tōngcháng huì hùhuàn míngpiàn.", "Saat pertama kali bertemu, kedua pihak biasanya saling bertukar kartu nama.")
+                    ),
+                    exercises = bab175Stage3Part1Exercises,
+                    exercisesPart1 = bab175Stage3Part1Exercises,
+                    exercisesPart2 = bab175Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u175_l4",
+                    title = "Menganggap Sebagai, Sepertinya, Eksternal & Kakek",
+                    subtitle = "Kosakata 视为, 似乎, 外部, dan 外公",
+                    grammarNote = "Perspektif & keluarga: 视为 (shìwéi - menganggap sebagai), 似乎 (sìhū - sepertinya), 外部 (wàibù - bagian luar/eksternal), 外公 (wàigōng - kakek dari ibu).",
+                    newWords = listOf(
+                        Word("w175_13", "视为", "shìwéi", "Menganggap sebagai", "Kerja", "当地人把这座雪山视为神圣的象征。", "Dāngdì rén bǎ zhè zuò xuěshān shìwéi shénshèng de xiàngzhēng.", "Penduduk setempat menganggap gunung bersalju ini sebagai simbol suci."),
+                        Word("w175_14", "似乎", "sìhū", "Sepertinya / tampaknya", "Keterangan", "他今天似乎有点累，说话声音很小。", "Tā jīntiān sìhū yǒudiǎn lèi, shuōhuà shēngyīn hěn xiǎo.", "Hari ini ia sepertinya agak lelah, suara bicaranya pelan sekali."),
+                        Word("w175_15", "外部", "wàibù", "Bagian luar / eksternal", "Benda", "这座博物馆的外部结构非常有现代感。", "Zhè zuò bówùguǎn de wàibù jiégòu fēicháng yǒu xiàndàigǎn.", "Struktur bagian luar museum ini sangat terasa modern."),
+                        Word("w175_16", "外公", "wàigōng", "Kakek (dari ibu)", "Benda", "暑假时我和妈妈回去看望了外公。", "Shǔjià shí wǒ hé māma huí qù kànwàng le wàigōng.", "Saat liburan musim panas saya dan ibu pulang menjenguk kakek.")
+                    ),
+                    exercises = bab175Stage4Part1Exercises,
+                    exercisesPart1 = bab175Stage4Part1Exercises,
+                    exercisesPart2 = bab175Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u175_l5",
+                    title = "Tampilan Luar, Nenek, Berwisata & Tiongkok-Luar Negeri",
+                    subtitle = "Kosakata 外观, 外婆, 游览, dan 中外",
+                    grammarNote = "Eksplorasi & dialog global: 外观 (wàiguān - tampilan luar), 外婆 (wàipó - nenek dari ibu), 游览 (yóulǎn - berwisata), 中外 (zhōngwài - Tiongkok dan luar negeri).",
+                    newWords = listOf(
+                        Word("w175_17", "外观", "wàiguān", "Tampilan luar", "Benda", "这款新相机的外观设计既复古又时尚。", "Zhè kuǎn xīn xiàngjī de wàiguān shèjì jì fùgǔ yòu shíshàng.", "Desain tampilan luar kamera baru ini klasik sekaligus modis."),
+                        Word("w175_18", "外婆", "wàipó", "Nenek (dari ibu)", "Benda", "外婆做的家常菜是我最喜欢的味道。", "Wàipó zuò de jiāchángcài shì wǒ zuì xǐhuan de wèidào.", "Masakan rumahan buatan nenek adalah rasa yang paling saya sukai."),
+                        Word("w175_19", "游览", "yóulǎn", "Berwisata / berkeliling melihat", "Kerja", "我们花了一整天时间游览这座古城。", "Wǒmen huā le yì zhěngtiān shíjiān yóulǎn zhè zuò gǔchéng.", "Kami menghabiskan waktu seharian penuh berkeliling melihat kota tua ini."),
+                        Word("w175_20", "中外", "zhōngwài", "Tiongkok dan luar negeri", "Benda", "这次文化节促进了中外青年的交流。", "Zhè cì wénhuàjié cùjìn le zhōngwài qīngnián de jiāoliú.", "Festival budaya ini mendorong pertukaran pemuda Tiongkok dan luar negeri.")
+                    ),
+                    exercises = bab175Stage5Part1Exercises,
+                    exercisesPart1 = bab175Stage5Part1Exercises,
+                    exercisesPart2 = bab175Stage5Part2Exercises
+                )
+            )
         )
     )
 }
