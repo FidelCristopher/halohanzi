@@ -2337,7 +2337,7 @@ val hsk5UnitsPart2: List<UnitCourse> by lazy {
                 )
             )
         ),
-        LearningUnit(
+        UnitCourse(
             id = "unit_170",
             unitNumber = 170,
             title = "Berita, Jurnalisme, Opini Publik & Penerbitan",
@@ -2433,7 +2433,7 @@ val hsk5UnitsPart2: List<UnitCourse> by lazy {
                 )
             )
         ),
-        LearningUnit(
+        UnitCourse(
             id = "unit_171",
             unitNumber = 171,
             title = "Internet, Komputer, Perangkat Lunak & Era Digital",
@@ -2529,7 +2529,7 @@ val hsk5UnitsPart2: List<UnitCourse> by lazy {
                 )
             )
         ),
-        LearningUnit(
+        UnitCourse(
             id = "unit_172",
             unitNumber = 172,
             title = "Telekomunikasi, Pesan, Jaringan & Konektivitas",
@@ -2625,7 +2625,7 @@ val hsk5UnitsPart2: List<UnitCourse> by lazy {
                 )
             )
         ),
-        LearningUnit(
+        UnitCourse(
             id = "unit_173",
             unitNumber = 173,
             title = "Seni, Sastra, Musik, Film & Pertunjukan",
@@ -2721,7 +2721,7 @@ val hsk5UnitsPart2: List<UnitCourse> by lazy {
                 )
             )
         ),
-        LearningUnit(
+        UnitCourse(
             id = "unit_174",
             unitNumber = 174,
             title = "Sejarah, Tradisi, Warisan & Peradaban Tiongkok",
@@ -2817,7 +2817,7 @@ val hsk5UnitsPart2: List<UnitCourse> by lazy {
                 )
             )
         ),
-        LearningUnit(
+        UnitCourse(
             id = "unit_175",
             unitNumber = 175,
             title = "Pariwisata, Lintas Budaya & Wawasan Global",
