@@ -2908,6 +2908,198 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                     exercisesPart2 = bab135Stage5Part2Exercises
                 )
             )
+        ),
+        UnitCourse(
+            id = "unit_136",
+            unitNumber = 136,
+            title = "Bentang Alam, Gunung, Sungai & Samudra",
+            subtitle = "Pegunungan, gua, sungai, danau, daratan, gurun pasir, dan keajaiban alam",
+            bannerTitle = "Bentang Alam & Geografi",
+            emoji = "",
+            level = "Level 136 (HSK 5)",
+            story = LearningRepository.stories.first(),
+            nodes = listOf(
+                PathNode("u136_n1", "Penuh, Gua, Bea Cukai & Seafood", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u136_l1"),
+                PathNode("u136_n2", "Penasaran, Sungai, Danau & Gunting", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u136_l2"),
+                PathNode("u136_n3", "Turun-temurun, Daratan, Bertahap & Ajaib", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u136_l3"),
+                PathNode("u136_n4", "Gurun, Pasir, Pegunungan & Tanah", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u136_l4"),
+                PathNode("u136_n5", "Menjadi, Agung, Gigit & Konsultasi", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u136_l5"),
+                PathNode("u136_n6", "Kuis Cerita Bab 136", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u136_l1"),
+                PathNode("u136_n7", "Review & Checkpoint Bab 136", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u136_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u136_l1",
+                    title = "Lembah, Gua, Bea Cukai & Hidangan Laut",
+                    subtitle = "Kosakata 充满, 洞, 海关, dan 海鲜",
+                    grammarNote = "Eksplorasi & pesisir: 充满 (chōngmǎn - penuh dengan), 洞 (dòng - gua/lubang), 海关 (hǎiguān - bea cukai), 海鲜 (hǎixiān - makanan laut).",
+                    newWords = listOf(
+                        Word("w136_1", "充满", "chōngmǎn", "Penuh dengan", "Kata Kerja", "清晨的山谷里充满了新鲜的草木清香。", "Qīngchén de shāngǔ lǐ chōngmǎn le xīnxiān de cǎomù qīngxiāng.", "Lembah pegunungan di pagi buta dipenuhi aroma segar pepohonan dan rumput.", hskLevel = 5),
+                        Word("w136_2", "洞", "dòng", "Gua / lubang", "Kata Benda", "山脚下有一个天然石洞里面夏天非常凉快。", "Shānjiǎo xià yǒu yí gè tiānrán shí dòng lǐmiàn xiàtiān fēicháng liángkuai.", "Di kaki gunung ada sebuah gua batu alami, di dalamnya sangat sejuk saat musim panas.", hskLevel = 5),
+                        Word("w136_3", "海关", "hǎiguān", "Bea cukai", "Kata Benda", "入境通过海关时请提前准备好护照和申报单。", "Rùjìng tōngguò hǎiguān shí qǐng tíqián zhǔnbèi hǎo hùzhào hé shēnbàodān.", "Saat melewati bea cukai kedatangan, harap siapkan paspor dan formulir deklarasi terlebih dahulu.", hskLevel = 5),
+                        Word("w136_4", "海鲜", "hǎixiān", "Makanan laut / seafood", "Kata Benda", "这座海滨城市的夜市海鲜既新鲜又实惠。", "Zhè zuò hǎibīn chéngshì de yèshì hǎixiān jì xīnxiān yòu shíhuì.", "Makanan laut di pasar malam kota pesisir ini segar sekaligus terjangkau harganya.", hskLevel = 5)
+                    ),
+                    exercises = bab136Stage1Part1Exercises,
+                    exercisesPart1 = bab136Stage1Part1Exercises,
+                    exercisesPart2 = bab136Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u136_l2",
+                    title = "Rasa Ingin Tahu, Sungai, Danau & Menggunting",
+                    subtitle = "Kosakata 好奇, 河流, 湖, dan 剪",
+                    grammarNote = "Perairan darat: 好奇 (hàoqí - penasaran), 河流 (héliú - sungai), 湖 (hú - danau), 剪 (jiǎn - menggunting).",
+                    newWords = listOf(
+                        Word("w136_5", "好奇", "hàoqí", "Penasaran / ingin tahu", "Kata Sifat", "孩子们对大自然的一切现象都充满了好奇。", "Háizi men duì dàzìrán de yíqiè xiànxiàng dōu chōngmǎn le hàoqí.", "Anak-anak selalu penuh rasa ingin tahu terhadap segala fenomena alam.", hskLevel = 5),
+                        Word("w136_6", "河流", "héliú", "Sungai / aliran sungai", "Kata Benda", "这条绵长的河流滋养了两岸肥沃的农田。", "Zhè tiáo miáncháng de héliú zīyǎng le liǎngàn féiwò de nóngtián.", "Aliran sungai yang panjang ini mengairi lahan pertanian subur di kedua sisinya.", hskLevel = 5),
+                        Word("w136_7", "湖", "hú", "Danau", "Kata Benda", "微风吹过平静的湖面泛起一层层细小的波纹。", "Wēifēng chuī guò píngjìng de hú miàn fànqǐ yì céng céng xìxiǎo de bōwén.", "Angin sepoi-sepoi bertiup melintasi permukaan danau yang tenang dan menimbulkan riak kecil.", hskLevel = 5),
+                        Word("w136_8", "剪", "jiǎn", "Menggunting / memotong", "Kata Kerja", "周末我打算去附近理发店剪一个清爽的短发。", "Zhōumò wǒ dǎsuàn qù fùjìn lǐfàdiàn jiǎn yí gè qīngshuǎng de duǎnfà.", "Akhir pekan ini saya berencana pergi ke salon dekat rumah untuk memotong rambut pendek yang rapi.", hskLevel = 5)
+                    ),
+                    exercises = bab136Stage2Part1Exercises,
+                    exercisesPart1 = bab136Stage2Part1Exercises,
+                    exercisesPart2 = bab136Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u136_l3",
+                    title = "Kisah Turun-temurun, Daratan, Bertahap & Keajaiban",
+                    subtitle = "Kosakata 流传, 陆地, 陆续, dan 奇迹",
+                    grammarNote = "Fenomena alam & sejarah: 流传 (liúchuán - turun-temurun), 陆地 (lùdì - daratan), 陆续 (lùxù - satu per satu), 奇迹 (qíjì - keajaiban).",
+                    newWords = listOf(
+                        Word("w136_9", "流传", "liúchuán", "Tersebar turun-temurun", "Kata Kerja", "这个动人的民间传说在当地流传了几百年。", "Zhè gè dòngrén de mínjiān chuánshuō zài dāngdì liúchuán le jǐ bǎi nián.", "Legenda rakyat yang menyentuh ini telah tersebar turun-temurun di daerah setempat selama ratusan tahun.", hskLevel = 5),
+                        Word("w136_10", "陆地", "lùdì", "Daratan", "Kata Benda", "地球表面海洋面积远大于陆地面积。", "Dìqiú biǎomiàn hǎiyáng miànjī yuǎn dàyú lùdì miànjī.", "Luas lautan di permukaan bumi jauh lebih besar daripada luas daratan.", hskLevel = 5),
+                        Word("w136_11", "陆续", "lùxù", "Satu per satu / bertahap", "Kata Keterangan", "八点半左右参加会议的代表们陆续走进会场。", "Bādiǎn bàn zuǒyòu cānjiā huìyì de dàibiǎo men lùxù zǒujìn huìchǎng.", "Sekitar pukul setengah sembilan, para delegasi rapat masuk ke aula satu per satu.", hskLevel = 5),
+                        Word("w136_12", "奇迹", "qíjì", "Keajaiban", "Kata Benda", "在干旱的沙漠里种出成片绿洲真是了不起的奇迹。", "Zài gānhàn de shāmò lǐ zhòng chū chéngpiàn lǜzhōu zhēnshì liǎobuqǐ de qíjì.", "Menanam hamparan oasis hijau di tengah gurun kering sungguh sebuah keajaiban luar biasa.", hskLevel = 5)
+                    ),
+                    exercises = bab136Stage3Part1Exercises,
+                    exercisesPart1 = bab136Stage3Part1Exercises,
+                    exercisesPart2 = bab136Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u136_l4",
+                    title = "Gurun, Pasir, Daerah Pegunungan & Tanah",
+                    subtitle = "Kosakata 沙漠, 沙子, 山区, dan 土地",
+                    grammarNote = "Bentang darat: 沙漠 (shāmò - gurun pasir), 沙子 (shāzi - pasir), 山区 (shānqū - daerah pegunungan), 土地 (tǔdì - tanah/lahan).",
+                    newWords = listOf(
+                        Word("w136_13", "沙漠", "shāmò", "Gurun pasir", "Kata Benda", "沙漠地区白天非常炎热夜晚气温却降得很低。", "Shāmò dìqū báitiān fēicháng yánrè yèwǎn qìwēn què jiàngde hěn dī.", "Di wilayah gurun pasir, siang hari sangat terik, tetapi malam hari suhunya turun sangat rendah.", hskLevel = 5),
+                        Word("w136_14", "沙子", "shāzi", "Pasir", "Kata Benda", "孩子们在海滩上用细软的沙子堆出一座小城堡。", "Háizi men zài hǎitān shàng yòng xìruǎn de shāzi duī chū yí zuò xiǎo chéngbǎo.", "Anak-anak di pantai menggunakan pasir halus untuk membangun sebuah istana kecil.", hskLevel = 5),
+                        Word("w136_15", "山区", "shānqū", "Daerah pegunungan", "Kata Benda", "新修的公路让偏远山区的农产品顺利运进了城市。", "Xīn xiū de gōnglù ràng piānyuǎn shānqū de nóngchǎnpǐn shùnlì yùn jìn le chéngshì.", "Jalan raya yang baru dibangun membuat hasil bumi daerah pegunungan terpencil lancar dikirim ke kota.", hskLevel = 5),
+                        Word("w136_16", "土地", "tǔdì", "Tanah / lahan", "Kata Benda", "农民伯伯辛勤耕种着这片肥沃的土地。", "Nóngmín bóbo xīnqín gēngzhòng zhe zhè piàn féiwò de tǔdì.", "Paman petani dengan tekun menggarap lahan tanah yang subur ini.", hskLevel = 5)
+                    ),
+                    exercises = bab136Stage4Part1Exercises,
+                    exercisesPart1 = bab136Stage4Part1Exercises,
+                    exercisesPart2 = bab136Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u136_l5",
+                    title = "Menjadi, Keagungan, Menggigit & Konsultasi",
+                    subtitle = "Kosakata 为, 伟大, 咬, dan 咨询",
+                    grammarNote = "Ekspresi & interaksi: 为 (wéi - menjadi/sebagai), 伟大 (wěidà - agung/mulia), 咬 (yǎo - menggigit), 咨询 (zīxún - berkonsultasi).",
+                    newWords = listOf(
+                        Word("w136_17", "为", "wéi", "Menjadi / sebagai", "Kata Kerja", "这座国家公园被评为全国最美自然景区之一。", "Zhè zuò guójiā gōngyuán bèi píng wéi quánguó zuì měi zìrán jǐngqū zhīyī.", "Taman nasional ini dinobatkan sebagai salah satu kawasan wisata alam terindah di seluruh negeri.", hskLevel = 5),
+                        Word("w136_18", "伟大", "wěidà", "Agung / hebat / mulia", "Kata Sifat", "大自然的鬼斧神工创造了许多伟大的地理奇观。", "Dàzìrán de guǐfǔshéngōng chuàngzào le xǔduō wěidà de dìlǐ qíguān.", "Keajaiban karya alam telah menciptakan banyak keajaiban geografis yang agung.", hskLevel = 5),
+                        Word("w136_19", "咬", "yǎo", "Menggigit", "Kata Kerja", "夏天晚上去湖边纳凉要喷防蚊液免得被蚊子咬。", "Xiàtiān wǎnshang qù hú biān nàliáng yào pēn fángwényè miǎnde bèi wénzi yǎo.", "Malam musim panas saat bersantai di tepi danau, semprotkan losion antinyamuk agar tidak digigit nyamuk.", hskLevel = 5),
+                        Word("w136_20", "咨询", "zīxún", "Berkonsultasi", "Kata Kerja", "关于登山路线和天气情况您可以随时打电话咨询。", "Guānyú dēngshān lùxiàn hé tiānqì qíngkuàng nín kěyǐ suíshí dǎ diànhuà zīxún.", "Mengenai rute pendakian dan kondisi cuaca, Anda dapat menelepon kapan saja untuk berkonsultasi.", hskLevel = 5)
+                    ),
+                    exercises = bab136Stage5Part1Exercises,
+                    exercisesPart1 = bab136Stage5Part1Exercises,
+                    exercisesPart2 = bab136Stage5Part2Exercises
+                )
+            )
+        ),
+        UnitCourse(
+            id = "unit_137",
+            unitNumber = 137,
+            title = "Cuaca, Iklim, Musim & Fenomena Langit",
+            subtitle = "Hujan badai, suhu menghangat, langit, kabut, air hujan, dan menjaga kehangatan",
+            bannerTitle = "Cuaca & Langit",
+            emoji = "",
+            level = "Level 137 (HSK 5)",
+            story = LearningRepository.stories.first(),
+            nodes = listOf(
+                PathNode("u137_n1", "Badai, Tunggu, Baterai & Digital", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u137_l1"),
+                PathNode("u137_n2", "Kuartal, Cerita, Bintang & Bagaimana", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u137_l2"),
+                PathNode("u137_n3", "Menghangat, Penjuru, Sekitar & Langit", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u137_l3"),
+                PathNode("u137_n4", "Angkasa, Tak Terbatas, Kabut & Simbol", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u137_l4"),
+                PathNode("u137_n5", "Es Krim, Dengan, Hujan & Masuk Angin", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u137_l5"),
+                PathNode("u137_n6", "Kuis Cerita Bab 137", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u137_l1"),
+                PathNode("u137_n7", "Review & Checkpoint Bab 137", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u137_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u137_l1",
+                    title = "Hujan Badai, Menunggu, Baterai & Versi Digital",
+                    subtitle = "Kosakata 暴雨, 等候, 电池, dan 电子版",
+                    grammarNote = "Cuaca & perlengkapan: 暴雨 (bàoyǔ - hujan badai), 等候 (děnghòu - menunggu), 电池 (diànchí - baterai), 电子版 (diànzǐbǎn - versi digital).",
+                    newWords = listOf(
+                        Word("w137_1", "暴雨", "bàoyǔ", "Hujan badai / deras", "Kata Benda", "气象台发布暴雨预警提醒市民尽量减少外出。", "Qìxiàngtái fābù bàoyǔ yùjǐng tíxǐng shìmín jǐnliàng jiǎnshǎo wàichū.", "Badan meteorologi merilis peringatan hujan badai dan mengingatkan warga agar mengurangi aktivitas di luar.", hskLevel = 5),
+                        Word("w137_2", "等候", "děnghòu", "Menunggu", "Kata Kerja", "请在大厅休息区稍作等候工作人员马上来叫您。", "Qǐng zài dàtīng xiūxiqū shāozuò děnghòu gōngzuòrényuán mǎshàng lái jiào nín.", "Silakan menunggu sebentar di area istirahat lobi, petugas akan segera memanggil Anda.", hskLevel = 5),
+                        Word("w137_3", "电池", "diànchí", "Baterai", "Kata Benda", "手机电池电量快用完了赶快找插座充会儿电。", "Shǒujī diànchí diànliàng kuài yòngwán le gǎnkuài zhǎo chāzuò chōng huìr diàn.", "Daya baterai ponsel hampir habis, cepat cari stopkontak untuk mengisi daya sebentar.", hskLevel = 5),
+                        Word("w137_4", "电子版", "diànzǐbǎn", "Versi elektronik / digital", "Kata Benda", "为了节约纸张这次会议材料全都提供电子版。", "Wèile jiéyuē zhǐzhāng zhè cì huìyì cáiliào quándōu tígōng diànzǐbǎn.", "Demi menghemat kertas, seluruh materi rapat kali ini disediakan dalam versi digital.", hskLevel = 5)
+                    ),
+                    exercises = bab137Stage1Part1Exercises,
+                    exercisesPart1 = bab137Stage1Part1Exercises,
+                    exercisesPart2 = bab137Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u137_l2",
+                    title = "Kuartal, Menuturkan, Selebritas & Bagaimana",
+                    subtitle = "Kosakata 季度, 讲述, 明星, dan 如何",
+                    grammarNote = "Waktu & narasi: 季度 (jìdù - kuartal), 讲述 (jiǎngshù - menceritakan), 明星 (míngxīng - selebritas), 如何 (rúhé - bagaimana).",
+                    newWords = listOf(
+                        Word("w137_5", "季度", "jìdù", "Kuartal / triwulan", "Kata Benda", "这个季度的销售业绩比去年同期增长了不少。", "Zhè gè jìdù de xiāoshòu yèjì bǐ qùnián tóngqī zēngzhǎng le bùshǎo.", "Kinerja penjualan kuartal ini meningkat cukup banyak dibanding periode sama tahun lalu.", hskLevel = 5),
+                        Word("w137_6", "讲述", "jiǎngshù", "Menceritakan / menuturkan", "Kata Kerja", "这本书生动讲述了一位气象学者的科研故事。", "Zhè běn shū shēngdòng jiǎngshù le yí wèi qìxiàng xuézhě de kēyán gùshi.", "Buku ini menuturkan dengan hidup kisah penelitian seorang ilmuwan meteorologi.", hskLevel = 5),
+                        Word("w137_7", "明星", "míngxīng", "Bintang / selebritas", "Kata Benda", "那位公益明星经常号召粉丝一起参与植树活动。", "Nà wèi gōngyì míngxīng jīngcháng hàozhào fěnsī yìqǐ cānyù zhíshù huódòng.", "Selebritas peduli sosial itu sering mengajak penggemarnya ikut kegiatan menanam pohon.", hskLevel = 5),
+                        Word("w137_8", "如何", "rúhé", "Bagaimana", "Kata Ganti", "无论明天天气如何我们都按原定计划出发。", "Wúlùn míngtiān tiānqì rúhé wǒmen dōu àn yuándìng jìhuà chūfā.", "Bagaimanapun cuaca besok, kita tetap berangkat sesuai rencana semula.", hskLevel = 5)
+                    ),
+                    exercises = bab137Stage2Part1Exercises,
+                    exercisesPart1 = bab137Stage2Part1Exercises,
+                    exercisesPart2 = bab137Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u137_l3",
+                    title = "Suhu Menghangat, Segala Penjuru, Sekeliling & Langit",
+                    subtitle = "Kosakata 升温, 四处, 四周, dan 天空",
+                    grammarNote = "Perubahan cuaca & ruang: 升温 (shēngwēn - suhu naik), 四处 (sìchù - ke mana-mana), 四周 (sìzhōu - sekeliling), 天空 (tiānkōng - langit).",
+                    newWords = listOf(
+                        Word("w137_9", "升温", "shēngwēn", "Suhu naik / menghangat", "Kata Kerja", "天气预报说下周开始明显升温大家可以换春装了。", "Tiānqì yùbào shuō xiàzhōu kāishǐ míngxiǎn shēngwēn dàjiā kěyǐ huàn chūnzhuāng le.", "Prakiraan cuaca mengatakan minggu depan suhu naik cukup terasa, semua orang bisa ganti baju musim semi.", hskLevel = 5),
+                        Word("w137_10", "四处", "sìchù", "Ke mana-mana / segala penjuru", "Kata Keterangan", "春天来了公园里四处都是鸟语花香的景象。", "Chūntiān lái le gōngyuán lǐ sìchù dōu shì niǎoyǔhuāxiāng de jǐngxiàng.", "Musim semi telah tiba, di segala penjuru taman dipenuhi kicau burung dan harum bunga.", hskLevel = 5),
+                        Word("w137_11", "四周", "sìzhōu", "Sekeliling / sekitar", "Kata Benda", "这座安静的小村庄四周环绕着郁郁葱葱的青山。", "Zhè zuò ānjìng de xiǎo cūnzhuāng sìzhōu huánrào zhe yùyùcōngcōng de qīngshān.", "Desa kecil yang tenang ini dikelilingi pegunungan hijau yang rimbun di sekelilingnya.", hskLevel = 5),
+                        Word("w137_12", "天空", "tiānkōng", "Langit", "Kata Benda", "暴雨过后天空格外蔚蓝东边还挂着一道彩虹。", "Bàoyǔ guòhòu tiānkōng géwài wèilán dōngbiān hái guàzhe yí dào cǎihóng.", "Setelah hujan badai, langit tampak luar biasa biru dan di timur terbentang sebuah pelangi.", hskLevel = 5)
+                    ),
+                    exercises = bab137Stage3Part1Exercises,
+                    exercisesPart1 = bab137Stage3Part1Exercises,
+                    exercisesPart2 = bab137Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u137_l4",
+                    title = "Di Langit, Tak Terbatas, Kabut & Simbol",
+                    subtitle = "Kosakata 天上, 无限, 雾, dan 象征",
+                    grammarNote = "Fenomena langit: 天上 (tiānshàng - di langit), 无限 (wúxiàn - tak terbatas), 雾 (wù - kabut), 象征 (xiàngzhēng - melambangkan).",
+                    newWords = listOf(
+                        Word("w137_13", "天上", "tiānshàng", "Di langit / di angkasa", "Kata Benda", "中秋节晚上天上的月亮又圆又亮像银盘一样。", "Zhōngqiūjié wǎnshang tiānshàng de yuèliang yòu yuán yòu liàng xiàng yínpán yíyàng.", "Malam Festival Pertengahan Musim Gugur, bulan di langit bulat dan terang seperti piring perak.", hskLevel = 5),
+                        Word("w137_14", "无限", "wúxiàn", "Tak terbatas", "Kata Sifat", "广阔的宇宙和未知的自然蕴藏着无限的奥秘。", "Guǎngkuò de yǔzhòu hé wèizhī de zìrán yùncáng zhe wúxiàn de àomì.", "Alam semesta yang luas dan alam yang belum terjelajahi menyimpan misteri tak terbatas.", hskLevel = 5),
+                        Word("w137_15", "雾", "wù", "Kabut", "Kata Benda", "今天早晨起了大雾路上开车一定要开雾灯慢行。", "Jīntiān zǎochen qǐ le dà wù lùshàng kāichē yídìng yào kāi wùdēng mànxíng.", "Pagi ini turun kabut tebal, saat menyetir di jalan wajib menyalakan lampu kabut dan melaju pelan.", hskLevel = 5),
+                        Word("w137_16", "象征", "xiàngzhēng", "Melambangkan / simbol", "Kata Kerja", "洁白的鸽子和橄榄枝往往象征着世界和平与友谊。", "Jiébái de gēzi hé gǎnlǎnzhī wǎngwǎng xiàngzhēng zhe shìjiè hépíng yǔ yǒuyì.", "Merpati putih dan ranting zaitun sering melambangkan perdamaian dan persahabatan dunia.", hskLevel = 5)
+                    ),
+                    exercises = bab137Stage4Part1Exercises,
+                    exercisesPart1 = bab137Stage4Part1Exercises,
+                    exercisesPart2 = bab137Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u137_l5",
+                    title = "Es Krim, Dengan, Air Hujan & Masuk Angin",
+                    subtitle = "Kosakata 雪糕, 以, 雨水, dan 着凉",
+                    grammarNote = "Musim & kesehatan: 雪糕 (xuěgāo - es krim batang), 以 (yǐ - dengan/agar), 雨水 (yǔshuǐ - air hujan), 着凉 (zháoliáng - masuk angin).",
+                    newWords = listOf(
+                        Word("w137_17", "雪糕", "xuěgāo", "Es krim batang", "Kata Benda", "盛夏午后吃一根冰凉的绿豆雪糕真是太解暑了。", "Shèngxià wǔhòu chī yì gēn bīngliáng de lǜdòu xuěgāo zhēnshì tài jiěshǔ le.", "Siang terik musim panas makan sebatang es krim kacang hijau dingin sungguh menyegarkan.", hskLevel = 5),
+                        Word("w137_18", "以", "yǐ", "Dengan / menggunakan / agar", "Kata Depan", "这座生态公园以保护原生湿地和候鸟栖息地为主。", "Zhè zuò shēngtài gōngyuán yǐ bǎohù yuánshēng shīdì hé hòuniǎo qīxīdì wéizhǔ.", "Taman ekologi ini berfokus pada pelestarian lahan basah alami dan habitat burung migran.", hskLevel = 5),
+                        Word("w137_19", "雨水", "yǔshuǐ", "Air hujan", "Kata Benda", "今年春天雨水充沛田里的庄稼长得格外茁壮。", "Jīnnián chūntiān yǔshuǐ chōngpèi tián lǐ de zhuāngjia zhǎng de géwài zhuózhuàng.", "Musim semi tahun ini air hujan melimpah sehingga tanaman di ladang tumbuh sangat subur.", hskLevel = 5),
+                        Word("w137_20", "着凉", "zháoliáng", "Masuk angin / kedinginan", "Kata Kerja", "晚上睡觉记得盖好被子别踢被子免得着凉感冒。", "Wǎnshang shuìjiào jìde gài hǎo bèizi bié tī bèizi miǎnde zháoliáng gǎnmào.", "Saat tidur malam ingat pakai selimut dengan baik, jangan ditendang agar tidak masuk angin dan flu.", hskLevel = 5)
+                    ),
+                    exercises = bab137Stage5Part1Exercises,
+                    exercisesPart1 = bab137Stage5Part1Exercises,
+                    exercisesPart2 = bab137Stage5Part2Exercises
+                )
+            )
         )
     )
 }
