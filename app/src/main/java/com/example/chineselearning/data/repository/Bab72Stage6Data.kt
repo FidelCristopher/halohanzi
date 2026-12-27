@@ -1,0 +1,275 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.Exercise
+import com.example.chineselearning.data.model.ExerciseType
+import com.example.chineselearning.data.model.MatchPairItem
+import com.example.chineselearning.data.model.PictureOption
+
+val bab72Stage6Part1Exercises = listOf(
+    Exercise(
+        id = "u72_s6_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "散步",
+        targetPinyin = "sànbù",
+        targetTranslation = "Berjalan-jalan santai",
+        correctAnswer = "Berjalan-jalan santai",
+        audioToSpeak = "散步",
+        pictureOptions = listOf(
+            PictureOption("u72_s6_p1_opt1_1", "Berjalan-jalan santai", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u72_s6_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u72_s6_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u72_s6_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+        )
+    ),
+
+    Exercise(
+        id = "u72_s6_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "换乘",
+        targetPinyin = "huànchéng",
+        targetTranslation = "Transit / pindah kendaraan",
+        correctAnswer = "Transit / pindah kendaraan",
+        audioToSpeak = "换乘",
+        pictureOptions = listOf(
+            PictureOption("u72_s6_p1_opt2_1", "Transit / pindah kendaraan", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u72_s6_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u72_s6_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u72_s6_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
+    ),
+
+    Exercise(
+        id = "u72_s6_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u72_s6_p1_m3_1", "散步", "sànbù", "Berjalan-jalan santai"),
+            MatchPairItem("u72_s6_p1_m3_2", "换乘", "huànchéng", "Transit / pindah kendaraan"),
+            MatchPairItem("u72_s6_p1_m3_3", "生命", "shēngmìng", "Kehidupan / nyawa")
+        )
+    ),
+
+    Exercise(
+        id = "u72_s6_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Berjalan-jalan santai",
+        sentenceWithBlank = "散步 (________)",
+        targetHanzi = "散步",
+        targetPinyin = "sànbù",
+        correctAnswer = "sanbu",
+        keyboardKeys = listOf("s", "a", "n", "b", "u", "e", "i", "o", "g", "h", "t", "l"),
+        audioToSpeak = "散步"
+    ),
+
+    Exercise(
+        id = "u72_s6_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Transit / pindah kendaraan",
+        sentenceWithBlank = "换乘 (________)",
+        targetHanzi = "换乘",
+        targetPinyin = "huànchéng",
+        correctAnswer = "huancheng",
+        keyboardKeys = listOf("h", "u", "a", "n", "c", "e", "g", "i", "o", "s", "t", "l"),
+        audioToSpeak = "换乘"
+    ),
+
+    Exercise(
+        id = "u72_s6_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "晚饭 后 去 散步。",
+        targetPinyin = "Wǎnfàn hòu qù sànbù.",
+        targetTranslation = "Setelah makan malam pergi jalan santai.",
+        correctAnswer = "Setelah makan malam pergi jalan santai.",
+        audioToSpeak = "晚饭后去散步。",
+        options = listOf(
+            "Setelah makan malam pergi jalan santai.",
+            "Pertandingan sedang berlangsung.",
+            "Wisatawan dari berbagai tempat datang ke sini.",
+            "Kita sudah memasuki tahap yang baru."
+        )
+    ),
+
+    Exercise(
+        id = "u72_s6_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "在 下一站 换乘。",
+        targetPinyin = "Zài xiàyīzhàn huànchéng.",
+        targetTranslation = "Transit di stasiun berikutnya.",
+        correctAnswer = "Transit di stasiun berikutnya.",
+        illustrationRes = 0,
+        audioToSpeak = "在下一站换乘。",
+        options = listOf(
+            "Transit di stasiun berikutnya.",
+            "Setelah makan malam pergi jalan santai.",
+            "Kita harus menghargai kehidupan kita sendiri.",
+            "Kakek setiap pagi berjalan santai di taman."
+        )
+    ),
+
+    Exercise(
+        id = "u72_s6_p1_q8",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Setelah makan malam pergi jalan santai.",
+        targetHanzi = "晚饭 后 去 散步。",
+        targetPinyin = "Wǎnfàn hòu qù sànbù.",
+        wordChips = listOf("晚饭:Wǎnfàn", "后:hòu", "去:qù", "散步。:sànbù."),
+        correctAnswer = "晚饭,后,去,散步。",
+        illustrationRes = 0,
+        audioToSpeak = "晚饭后去散步。"
+    ),
+
+    Exercise(
+        id = "u72_s6_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Susun kalimat berikut",
+        targetTranslation = "Transit di stasiun berikutnya.",
+        targetHanzi = "在 下一站 换乘。",
+        targetPinyin = "Zài xiàyīzhàn huànchéng.",
+        wordChips = listOf("在:Zài", "下一站:xiàyīzhàn", "换乘。:huànchéng."),
+        correctAnswer = "在,下一站,换乘。",
+        audioToSpeak = "在下一站换乘。"
+    )
+)
+
+val bab72Stage6Part2Exercises = listOf(
+    Exercise(
+        id = "u72_s6_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "换乘",
+        targetPinyin = "huànchéng",
+        targetTranslation = "Transit / pindah kendaraan",
+        correctAnswer = "Transit / pindah kendaraan",
+        audioToSpeak = "换乘",
+        pictureOptions = listOf(
+            PictureOption("u72_s6_p2_opt1_1", "Transit / pindah kendaraan", "", R.drawable.art_cal_today, true),
+            PictureOption("u72_s6_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u72_s6_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u72_s6_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
+
+    Exercise(
+        id = "u72_s6_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "生命",
+        targetPinyin = "shēngmìng",
+        targetTranslation = "Kehidupan / nyawa",
+        correctAnswer = "Kehidupan / nyawa",
+        audioToSpeak = "生命",
+        pictureOptions = listOf(
+            PictureOption("u72_s6_p2_opt2_1", "Kehidupan / nyawa", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u72_s6_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u72_s6_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u72_s6_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
+
+    Exercise(
+        id = "u72_s6_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u72_s6_p2_m3_1", "散步", "sànbù", "Berjalan-jalan santai"),
+            MatchPairItem("u72_s6_p2_m3_2", "换乘", "huànchéng", "Transit / pindah kendaraan"),
+            MatchPairItem("u72_s6_p2_m3_3", "生命", "shēngmìng", "Kehidupan / nyawa")
+        )
+    ),
+
+    Exercise(
+        id = "u72_s6_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Transit / pindah kendaraan",
+        sentenceWithBlank = "换乘 (________)",
+        targetHanzi = "换乘",
+        targetPinyin = "huànchéng",
+        correctAnswer = "huancheng",
+        keyboardKeys = listOf("h", "u", "a", "n", "c", "e", "g", "i", "o", "s", "t", "l"),
+        audioToSpeak = "换乘"
+    ),
+
+    Exercise(
+        id = "u72_s6_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Kehidupan / nyawa",
+        sentenceWithBlank = "生命 (________)",
+        targetHanzi = "生命",
+        targetPinyin = "shēngmìng",
+        correctAnswer = "shengming",
+        keyboardKeys = listOf("s", "h", "e", "n", "g", "m", "i", "a", "o", "u", "t", "l"),
+        audioToSpeak = "生命"
+    ),
+
+    Exercise(
+        id = "u72_s6_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我们 要 珍惜 自己的 生命。",
+        targetPinyin = "Wǒmen yào zhēnxī zìjǐde shēngmìng.",
+        targetTranslation = "Kita harus menghargai kehidupan kita sendiri.",
+        correctAnswer = "Kita harus menghargai kehidupan kita sendiri.",
+        audioToSpeak = "我们要珍惜自己的生命。",
+        options = listOf(
+            "Kita harus menghargai kehidupan kita sendiri.",
+            "Wisatawan dari berbagai tempat datang ke sini.",
+            "Kita sudah memasuki tahap yang baru.",
+            "Cerita ini sangat menarik."
+        )
+    ),
+
+    Exercise(
+        id = "u72_s6_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "爷爷 每天 早上 在 公园 散步。",
+        targetPinyin = "Yéye měitiān zǎoshang zài gōngyuán sànbù.",
+        targetTranslation = "Kakek setiap pagi berjalan santai di taman.",
+        correctAnswer = "Kakek setiap pagi berjalan santai di taman.",
+        illustrationRes = 0,
+        audioToSpeak = "爷爷每天早上在公园散步。",
+        options = listOf(
+            "Kakek setiap pagi berjalan santai di taman.",
+            "Transit di stasiun berikutnya.",
+            "Kita harus menghargai kehidupan kita sendiri.",
+            "Tolong jelaskan dengan memberi contoh."
+        )
+    ),
+
+    Exercise(
+        id = "u72_s6_p2_q8",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Kita harus menghargai kehidupan kita sendiri.",
+        targetHanzi = "我们 要 珍惜 自己的 生命。",
+        targetPinyin = "Wǒmen yào zhēnxī zìjǐde shēngmìng.",
+        wordChips = listOf("我们:Wǒmen", "要:yào", "珍惜:zhēnxī", "自己的:zìjǐde", "生命。:shēngmìng."),
+        correctAnswer = "我们,要,珍惜,自己的,生命。",
+        illustrationRes = 0,
+        audioToSpeak = "我们要珍惜自己的生命。"
+    ),
+
+    Exercise(
+        id = "u72_s6_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Susun kalimat berikut",
+        targetTranslation = "Kakek setiap pagi berjalan santai di taman.",
+        targetHanzi = "爷爷 每天 早上 在 公园 散步。",
+        targetPinyin = "Yéye měitiān zǎoshang zài gōngyuán sànbù.",
+        wordChips = listOf("爷爷:Yéye", "每天:měitiān", "早上:zǎoshang", "在:zài", "公园:gōngyuán", "散步。:sànbù."),
+        correctAnswer = "爷爷,每天,早上,在,公园,散步。",
+        audioToSpeak = "爷爷每天早上在公园散步。"
+    )
+)

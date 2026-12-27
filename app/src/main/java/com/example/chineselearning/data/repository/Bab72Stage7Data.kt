@@ -1,0 +1,243 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.Exercise
+import com.example.chineselearning.data.model.ExerciseType
+import com.example.chineselearning.data.model.MatchPairItem
+import com.example.chineselearning.data.model.PictureOption
+
+val bab72Stage7Part1Exercises = listOf(
+    Exercise(
+        id = "u72_s7_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "举例",
+        targetPinyin = "jǔlì",
+        targetTranslation = "Memberi contoh",
+        correctAnswer = "Memberi contoh",
+        audioToSpeak = "举例",
+        pictureOptions = listOf(
+            PictureOption("u72_s7_p1_opt1_1", "Memberi contoh", "", R.drawable.art_rel_couple, true),
+            PictureOption("u72_s7_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u72_s7_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u72_s7_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
+    ),
+
+    Exercise(
+        id = "u72_s7_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "故意",
+        targetPinyin = "gùyì",
+        targetTranslation = "Sengaja",
+        correctAnswer = "Sengaja",
+        audioToSpeak = "故意",
+        pictureOptions = listOf(
+            PictureOption("u72_s7_p1_opt2_1", "Sengaja", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u72_s7_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u72_s7_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u72_s7_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+        )
+    ),
+
+    Exercise(
+        id = "u72_s7_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u72_s7_p1_m3_1", "举例", "jǔlì", "Memberi contoh"),
+            MatchPairItem("u72_s7_p1_m3_2", "故意", "gùyì", "Sengaja")
+        )
+    ),
+
+    Exercise(
+        id = "u72_s7_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Memberi contoh",
+        sentenceWithBlank = "举例 (________)",
+        targetHanzi = "举例",
+        targetPinyin = "jǔlì",
+        correctAnswer = "juli",
+        keyboardKeys = listOf("j", "u", "l", "i", "a", "e", "o", "n", "g", "h", "s", "t"),
+        audioToSpeak = "举例"
+    ),
+
+    Exercise(
+        id = "u72_s7_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Sengaja",
+        sentenceWithBlank = "故意 (________)",
+        targetHanzi = "故意",
+        targetPinyin = "gùyì",
+        correctAnswer = "guyi",
+        keyboardKeys = listOf("g", "u", "y", "i", "a", "e", "o", "n", "h", "s", "t", "l"),
+        audioToSpeak = "故意"
+    ),
+
+    Exercise(
+        id = "u72_s7_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "请 举例 说明。",
+        targetPinyin = "Qǐng jǔlì shuōmíng.",
+        targetTranslation = "Tolong jelaskan dengan memberi contoh.",
+        correctAnswer = "Tolong jelaskan dengan memberi contoh.",
+        audioToSpeak = "请举例说明。",
+        options = listOf(
+            "Tolong jelaskan dengan memberi contoh.",
+            "Kita sudah memasuki tahap yang baru.",
+            "Cerita ini sangat menarik.",
+            "Malam ini sangat romantis."
+        )
+    ),
+
+    Exercise(
+        id = "u72_s7_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "我 不是 故意 的。",
+        targetPinyin = "Wǒ bùshì gùyì de.",
+        targetTranslation = "Saya tidak sengaja.",
+        correctAnswer = "Saya tidak sengaja.",
+        illustrationRes = 0,
+        audioToSpeak = "我不是故意的。",
+        options = listOf(
+            "Saya tidak sengaja.",
+            "Kakek setiap pagi berjalan santai di taman.",
+            "Tolong jelaskan dengan memberi contoh.",
+            "Guru suka mengajar dengan memberi contoh."
+        )
+    ),
+
+    Exercise(
+        id = "u72_s7_p1_q8",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Tolong jelaskan dengan memberi contoh.",
+        targetHanzi = "请 举例 说明。",
+        targetPinyin = "Qǐng jǔlì shuōmíng.",
+        wordChips = listOf("请:Qǐng", "举例:jǔlì", "说明。:shuōmíng."),
+        correctAnswer = "请,举例,说明。",
+        illustrationRes = 0,
+        audioToSpeak = "请举例说明。"
+    ),
+
+    Exercise(
+        id = "u72_s7_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Susun kalimat berikut",
+        targetTranslation = "Saya tidak sengaja.",
+        targetHanzi = "我 不是 故意 的。",
+        targetPinyin = "Wǒ bùshì gùyì de.",
+        wordChips = listOf("我:Wǒ", "不是:bùshì", "故意:gùyì", "的。:de."),
+        correctAnswer = "我,不是,故意,的。",
+        audioToSpeak = "我不是故意的。"
+    )
+)
+
+val bab72Stage7Part2Exercises = listOf(
+    Exercise(
+        id = "u72_s7_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "故意",
+        targetPinyin = "gùyì",
+        targetTranslation = "Sengaja",
+        correctAnswer = "Sengaja",
+        audioToSpeak = "故意",
+        pictureOptions = listOf(
+            PictureOption("u72_s7_p2_opt1_1", "Sengaja", "", R.drawable.art_fam_home, true),
+            PictureOption("u72_s7_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u72_s7_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u72_s7_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
+
+    Exercise(
+        id = "u72_s7_p2_q2",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u72_s7_p2_m2_1", "举例", "jǔlì", "Memberi contoh"),
+            MatchPairItem("u72_s7_p2_m2_2", "故意", "gùyì", "Sengaja")
+        )
+    ),
+
+    Exercise(
+        id = "u72_s7_p2_q3",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Sengaja",
+        sentenceWithBlank = "故意 (________)",
+        targetHanzi = "故意",
+        targetPinyin = "gùyì",
+        correctAnswer = "guyi",
+        keyboardKeys = listOf("g", "u", "y", "i", "a", "e", "o", "n", "h", "s", "t", "l"),
+        audioToSpeak = "故意"
+    ),
+
+    Exercise(
+        id = "u72_s7_p2_q4",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "老师 喜欢 用 举例 来 讲课。",
+        targetPinyin = "Lǎoshī xǐhuan yòng jǔlì lái jiǎngkè.",
+        targetTranslation = "Guru suka mengajar dengan memberi contoh.",
+        correctAnswer = "Guru suka mengajar dengan memberi contoh.",
+        audioToSpeak = "老师喜欢用举例来讲课。",
+        options = listOf(
+            "Guru suka mengajar dengan memberi contoh.",
+            "Cerita ini sangat menarik.",
+            "Malam ini sangat romantis.",
+            "Pertandingan sepak bola semalam sangat memukau."
+        )
+    ),
+
+    Exercise(
+        id = "u72_s7_p2_q5",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "对不起， 我 不是 故意 迟到 的。",
+        targetPinyin = "Duìbuqǐ, wǒ bùshì gùyì chídào de.",
+        targetTranslation = "Maaf, saya tidak sengaja terlambat.",
+        correctAnswer = "Maaf, saya tidak sengaja terlambat.",
+        illustrationRes = 0,
+        audioToSpeak = "对不起，我不是故意迟到的。",
+        options = listOf(
+            "Maaf, saya tidak sengaja terlambat.",
+            "Tolong jelaskan dengan memberi contoh.",
+            "Saya tidak sengaja.",
+            "Guru suka mengajar dengan memberi contoh."
+        )
+    ),
+
+    Exercise(
+        id = "u72_s7_p2_q6",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Guru suka mengajar dengan memberi contoh.",
+        targetHanzi = "老师 喜欢 用 举例 来 讲课。",
+        targetPinyin = "Lǎoshī xǐhuan yòng jǔlì lái jiǎngkè.",
+        wordChips = listOf("老师:Lǎoshī", "喜欢:xǐhuan", "用:yòng", "举例:jǔlì", "来:lái", "讲课。:jiǎngkè."),
+        correctAnswer = "老师,喜欢,用,举例,来,讲课。",
+        illustrationRes = 0,
+        audioToSpeak = "老师喜欢用举例来讲课。"
+    ),
+
+    Exercise(
+        id = "u72_s7_p2_q7",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Susun kalimat berikut",
+        targetTranslation = "Maaf, saya tidak sengaja terlambat.",
+        targetHanzi = "对不起， 我 不是 故意 迟到 的。",
+        targetPinyin = "Duìbuqǐ, wǒ bùshì gùyì chídào de.",
+        wordChips = listOf("对不起，:Duìbuqǐ,", "我:wǒ", "不是:bùshì", "故意:gùyì", "迟到:chídào", "的。:de."),
+        correctAnswer = "对不起，,我,不是,故意,迟到,的。",
+        audioToSpeak = "对不起，我不是故意迟到的。"
+    )
+)

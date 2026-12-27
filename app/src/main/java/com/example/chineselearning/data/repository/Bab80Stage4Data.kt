@@ -6,38 +6,39 @@ import com.example.chineselearning.data.model.ExerciseType
 import com.example.chineselearning.data.model.MatchPairItem
 import com.example.chineselearning.data.model.PictureOption
 
-// =========================================================================
-// BAB 80: Energi, Mesin & Infrastruktur Modern - STAGE 4
-// =========================================================================
-
 val bab80Stage4Part1Exercises = listOf(
     Exercise(
         id = "u80_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "气",
-        targetPinyin = "qì",
-        targetTranslation = "udara / gas / napas",
-        correctAnswer = "udara / gas / napas",
-        audioToSpeak = "气",
+        targetHanzi = "空气",
+        targetPinyin = "kōngqì",
+        targetTranslation = "Udara / atmosfer",
+        correctAnswer = "Udara / atmosfer",
+        audioToSpeak = "空气",
         pictureOptions = listOf(
-            PictureOption("u80_s4_p1_opt1_1", "udara / gas / napas", "", R.drawable.art_weather_cold, true),
-            PictureOption("u80_s4_p1_opt1_2", "hidung", "", R.drawable.art_body_nose, false),
-            PictureOption("u80_s4_p1_opt1_3", "pernikahan", "", R.drawable.art_rel_wedding, false),
-            PictureOption("u80_s4_p1_opt1_4", "kue", "", R.drawable.art_food_cake, false)
+            PictureOption("u80_s4_p1_opt1_1", "Udara / atmosfer", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u80_s4_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u80_s4_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u80_s4_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
 
     Exercise(
         id = "u80_s4_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Ban sepeda kurang angin, mari kita pompa dulu di bengkel depan.",
-        targetHanzi = "自行车 轮胎 没 气 了 我们 去 前面 打气",
-        targetPinyin = "Zìxíngchē lúntāi méi qì le wǒmen qù qiánmiàn dǎqì",
-        wordChips = listOf("自行车:Zìxíngchē", "轮胎:lúntāi", "没:méi", "气:qì", "了:le", "我们:wǒmen", "去:qù", "前面:qiánmiàn", "打气:dǎqì"),
-        correctAnswer = "自行车,轮胎,没,气,了,我们,去,前面,打气",
-        audioToSpeak = "自行车轮胎没气了，我们去前面打气。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "气",
+        targetPinyin = "qì",
+        targetTranslation = "Udara / gas / marah",
+        correctAnswer = "Udara / gas / marah",
+        audioToSpeak = "气",
+        pictureOptions = listOf(
+            PictureOption("u80_s4_p1_opt2_1", "Udara / gas / marah", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u80_s4_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u80_s4_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u80_s4_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
     ),
 
     Exercise(
@@ -46,10 +47,9 @@ val bab80Stage4Part1Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u80_s4_p1_m3_1", "气", "qì", "udara / gas / napas"),
-            MatchPairItem("u80_s4_p1_m3_2", "桥", "qiáo", "jembatan"),
-            MatchPairItem("u80_s4_p1_m3_3", "轮胎", "lúntāi", "ban kendaraan"),
-            MatchPairItem("u80_s4_p1_m3_4", "连接", "liánjiē", "menghubungkan")
+            MatchPairItem("u80_s4_p1_m3_1", "空气", "kōngqì", "Udara / atmosfer"),
+            MatchPairItem("u80_s4_p1_m3_2", "气", "qì", "Udara / gas / marah"),
+            MatchPairItem("u80_s4_p1_m3_3", "污染", "wūrǎn", "Polusi / mencemari")
         )
     ),
 
@@ -57,97 +57,86 @@ val bab80Stage4Part1Exercises = listOf(
         id = "u80_s4_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "udara / gas / napas",
-        sentenceWithBlank = "气 (________)",
-        targetHanzi = "气",
-        targetPinyin = "qì",
-        correctAnswer = "qi",
-        keyboardKeys = listOf("q", "i", "a", "e", "o", "u", "b", "d", "g", "h", "j", "l"),
-        audioToSpeak = "气"
+        targetTranslation = "Udara / atmosfer",
+        sentenceWithBlank = "空气 (________)",
+        targetHanzi = "空气",
+        targetPinyin = "kōngqì",
+        correctAnswer = "kongqi",
+        keyboardKeys = listOf("k", "o", "n", "g", "q", "i", "a", "e", "u", "h", "s", "t"),
+        audioToSpeak = "空气"
     ),
 
     Exercise(
         id = "u80_s4_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Jembatan modern ini menghubungkan kedua sisi sungai dengan sangat kokoh.",
-        targetHanzi = "这座 现代 大 桥 牢固 地 连接 了 河岸 两边",
-        targetPinyin = "Zhèzuò xiàndài dà qiáo láogù de liánjiē le hé'àn liǎngbiān",
-        wordChips = listOf("这座:Zhèzuò", "现代:xiàndài", "大:dà", "桥:qiáo", "牢固:láogù", "地:de", "连接:liánjiē", "了:le", "河岸:hé'àn", "两边:liǎngbiān"),
-        correctAnswer = "这座,现代,大,桥,牢固,地,连接,了,河岸,两边",
-        illustrationRes = 0,
-        audioToSpeak = "这座现代大桥牢固地连接了河岸两边。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Udara / gas / marah",
+        sentenceWithBlank = "气 (________)",
+        targetHanzi = "气",
+        targetPinyin = "qì",
+        correctAnswer = "qi",
+        keyboardKeys = listOf("q", "i", "a", "e", "o", "u", "n", "g", "h", "s", "t", "l"),
+        audioToSpeak = "气"
     ),
 
     Exercise(
         id = "u80_s4_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "站在 这座 古石 桥 上 可以 欣赏 美丽 江景 。",
-        targetPinyin = "Zhànzài zhèzuò gǔshí qiáo shang kěyǐ xīnshǎng měilì jiāngjǐng .",
-        targetTranslation = "Di atas jembatan batu kuno ini kita bisa menikmati pemandangan sungai.",
-        correctAnswer = "Zhànzài zhèzuò gǔshí qiáo shang kěyǐ xīnshǎng měilì jiāngjǐng .\n站在 这座 古石 桥 上 可以 欣赏 美丽 江景 。",
+        targetHanzi = "山上 的 空气 很 好。",
+        targetPinyin = "Shānshàng de kōngqì hěn hǎo.",
+        targetTranslation = "Udara di atas gunung sangat segar.",
+        correctAnswer = "Udara di atas gunung sangat segar.",
+        audioToSpeak = "山上的空气很好。",
         options = listOf(
-            "Zhànzài zhèzuò gǔshí qiáo shang kěyǐ xīnshǎng měilì jiāngjǐng .\n站在 这座 古石 桥 上 可以 欣赏 美丽 江景 。",
-            "Zuòzài nàjiān kāfēi diàn li kěyǐ tīngzhe qīngróu yīnyuè .\n坐在 那间 咖啡 店 里 可以 听着 轻柔 音乐 。",
-            "Zǒuzài zhètiáo shāngyè jiē shang kěyǐ tiāoxuǎn gèzhǒng tèchǎn .\n走在 这条 商业 街 上 可以 挑选 各种 特产 。"
-        ),
-        audioToSpeak = "站在这座古石桥上可以欣赏美丽江景。"
+            "Udara di atas gunung sangat segar.",
+            "Dia bisa memperbaiki komputer.",
+            "Permisi, apakah besok mobil ini bisa selesai diperbaiki?",
+            "Di depan sedang dibangun sebuah jalan baru."
+        )
     ),
 
     Exercise(
         id = "u80_s4_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "桥",
-        targetPinyin = "qiáo",
-        targetTranslation = "jembatan",
-        correctAnswer = "jembatan",
-        audioToSpeak = "桥",
-        pictureOptions = listOf(
-            PictureOption("u80_s4_p1_opt7_1", "jembatan", "", R.drawable.art_tour_travel, true),
-            PictureOption("u80_s4_p1_opt7_2", "bernyanyi", "", R.drawable.art_digi_music_sing, false),
-            PictureOption("u80_s4_p1_opt7_3", "paman", "", R.drawable.art_rel_uncle, false),
-            PictureOption("u80_s4_p1_opt7_4", "kalender", "", R.drawable.art_calendar_clock, false)
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "这里 的 污染 很 严重。",
+        targetPinyin = "Zhèlǐ de wūrǎn hěn yánzhòng.",
+        targetTranslation = "Polusi di sini sangat parah.",
+        correctAnswer = "Polusi di sini sangat parah.",
+        illustrationRes = 0,
+        audioToSpeak = "这里的污染很严重。",
+        options = listOf(
+            "Polusi di sini sangat parah.",
+            "Kita harus mengurangi polusi udara.",
+            "Kucing ada di bawah meja.",
+            "Antara teman harus saling membantu."
         )
     ),
 
     Exercise(
         id = "u80_s4_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "jembatan",
-        sentenceWithBlank = "桥 (________)",
-        targetHanzi = "桥",
-        targetPinyin = "qiáo",
-        correctAnswer = "qiao",
-        keyboardKeys = listOf("q", "i", "a", "o", "e", "u", "b", "d", "g", "h", "j", "l"),
-        audioToSpeak = "桥"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Udara di atas gunung sangat segar.",
+        targetHanzi = "山上 的 空气 很 好。",
+        targetPinyin = "Shānshàng de kōngqì hěn hǎo.",
+        wordChips = listOf("山上:Shānshàng", "的:de", "空气:kōngqì", "很:hěn", "好。:hǎo."),
+        correctAnswer = "山上,的,空气,很,好。",
+        illustrationRes = 0,
+        audioToSpeak = "山上的空气很好。"
     ),
 
     Exercise(
         id = "u80_s4_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Setelah selesai menaiki tangga tinggi dia berhenti sejenak mengatur napas.",
-        targetHanzi = "爬上 楼梯 后 他 停下来 歇 了 一口 气",
-        targetPinyin = "Páshàng lóutī hòu tā tíngxiàlái xiē le yìkǒu qì",
-        wordChips = listOf("爬上:Páshàng", "楼梯:lóutī", "后:hòu", "他:tā", "停下来:tíngxiàlái", "歇:xiē", "了:le", "一口:yìkǒu", "气:qì"),
-        correctAnswer = "爬上,楼梯,后,他,停下来,歇,了,一口,气",
-        audioToSpeak = "爬上楼梯后他停下来歇了一口气。"
-    ),
-
-    Exercise(
-        id = "u80_s4_p1_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u80_s4_p1_m10_1", "气", "qì", "udara / gas / napas"),
-            MatchPairItem("u80_s4_p1_m10_2", "桥", "qiáo", "jembatan"),
-            MatchPairItem("u80_s4_p1_m10_3", "牢固", "láogù", "kokoh / kuat"),
-            MatchPairItem("u80_s4_p1_m10_4", "江景", "jiāngjǐng", "pemandangan sungai")
-        )
+        targetTranslation = "Polusi di sini sangat parah.",
+        targetHanzi = "这里 的 污染 很 严重。",
+        targetPinyin = "Zhèlǐ de wūrǎn hěn yánzhòng.",
+        wordChips = listOf("这里:Zhèlǐ", "的:de", "污染:wūrǎn", "很:hěn", "严重。:yánzhòng."),
+        correctAnswer = "这里,的,污染,很,严重。",
+        audioToSpeak = "这里的污染很严重。"
     )
 )
 
@@ -156,29 +145,34 @@ val bab80Stage4Part2Exercises = listOf(
         id = "u80_s4_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "受不了",
-        targetPinyin = "shòubuliǎo",
-        targetTranslation = "tak tahan",
-        correctAnswer = "tak tahan",
-        audioToSpeak = "受不了",
+        targetHanzi = "气",
+        targetPinyin = "qì",
+        targetTranslation = "Udara / gas / marah",
+        correctAnswer = "Udara / gas / marah",
+        audioToSpeak = "气",
         pictureOptions = listOf(
-            PictureOption("u80_s4_p2_opt1_1", "tak tahan", "", R.drawable.art_weather_hot, true),
-            PictureOption("u80_s4_p2_opt1_2", "anak perempuan", "", R.drawable.art_child_girl, false),
-            PictureOption("u80_s4_p2_opt1_3", "bibi", "", R.drawable.art_rel_aunt, false),
+            PictureOption("u80_s4_p2_opt1_1", "Udara / gas / marah", "", R.drawable.art_cal_today, true),
+            PictureOption("u80_s4_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u80_s4_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u80_s4_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
 
     Exercise(
         id = "u80_s4_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Suara bising konstruksi di luar membuat orang tidak tahan bekerja tenang.",
-        targetHanzi = "外面 噪音 太大 实在 让 人 有点 受不了",
-        targetPinyin = "Wàimiàn zàoyīn tàidà shízài ràng rén yǒudiǎn shòubuliǎo",
-        wordChips = listOf("外面:Wàimiàn", "噪音:zàoyīn", "太大:tàidà", "实在:shízài", "让:ràng", "人:rén", "有点:yǒudiǎn", "受不了:shòubuliǎo"),
-        correctAnswer = "外面,噪音,太大,实在,让,人,有点,受不了",
-        audioToSpeak = "外面噪音太大，实在让人有点受不了。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "污染",
+        targetPinyin = "wūrǎn",
+        targetTranslation = "Polusi / mencemari",
+        correctAnswer = "Polusi / mencemari",
+        audioToSpeak = "污染",
+        pictureOptions = listOf(
+            PictureOption("u80_s4_p2_opt2_1", "Polusi / mencemari", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u80_s4_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u80_s4_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u80_s4_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
     ),
 
     Exercise(
@@ -187,10 +181,9 @@ val bab80Stage4Part2Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u80_s4_p2_m3_1", "受不了", "shòubuliǎo", "tak tahan"),
-            MatchPairItem("u80_s4_p2_m3_2", "污染", "wūrǎn", "polusi / mencemari"),
-            MatchPairItem("u80_s4_p2_m3_3", "噪音", "zàoyīn", "kebisingan"),
-            MatchPairItem("u80_s4_p2_m3_4", "治理", "zhìlǐ", "menanggulangi")
+            MatchPairItem("u80_s4_p2_m3_1", "空气", "kōngqì", "Udara / atmosfer"),
+            MatchPairItem("u80_s4_p2_m3_2", "气", "qì", "Udara / gas / marah"),
+            MatchPairItem("u80_s4_p2_m3_3", "污染", "wūrǎn", "Polusi / mencemari")
         )
     ),
 
@@ -198,96 +191,85 @@ val bab80Stage4Part2Exercises = listOf(
         id = "u80_s4_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "tak tahan",
-        sentenceWithBlank = "受不了 (________)",
-        targetHanzi = "受不了",
-        targetPinyin = "shòubuliǎo",
-        correctAnswer = "shoubuliao",
-        keyboardKeys = listOf("s", "h", "o", "u", "b", "l", "i", "a", "e", "d", "g", "j"),
-        audioToSpeak = "受不了"
+        targetTranslation = "Udara / gas / marah",
+        sentenceWithBlank = "气 (________)",
+        targetHanzi = "气",
+        targetPinyin = "qì",
+        correctAnswer = "qi",
+        keyboardKeys = listOf("q", "i", "a", "e", "o", "u", "n", "g", "h", "s", "t", "l"),
+        audioToSpeak = "气"
     ),
 
     Exercise(
         id = "u80_s4_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Pabrik baru ini dilengkapi teknologi canggih untuk mencegah polusi lingkungan.",
-        targetHanzi = "新 工厂 安装 环保 设备 防止 环境 污染",
-        targetPinyin = "Xīn gōngchǎng ānzhuāng huánbǎo shèbèi fángzhǐ huánjìng wūrǎn",
-        wordChips = listOf("新:Xīn", "工厂:gōngchǎng", "安装:ānzhuāng", "环保:huánbǎo", "设备:shèbèi", "防止:fángzhǐ", "环境:huánjìng", "污染:wūrǎn"),
-        correctAnswer = "新,工厂,安装,环保,设备,防止,环境,污染",
-        illustrationRes = 0,
-        audioToSpeak = "新工厂安装环保设备，防止环境污染。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Polusi / mencemari",
+        sentenceWithBlank = "污染 (________)",
+        targetHanzi = "污染",
+        targetPinyin = "wūrǎn",
+        correctAnswer = "wuran",
+        keyboardKeys = listOf("w", "u", "r", "a", "n", "e", "i", "o", "g", "h", "s", "t"),
+        audioToSpeak = "污染"
     ),
 
     Exercise(
         id = "u80_s4_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "减少 使用 塑料袋 能 有效 避免 海洋 污染 。",
-        targetPinyin = "Jiǎnshǎo shǐyòng sùliàodài néng yǒuxiào bìmiǎn hǎiyáng wūrǎn .",
-        targetTranslation = "Mengurangi penggunaan plastik sekali pakai membantu mencegah polusi laut.",
-        correctAnswer = "Jiǎnshǎo shǐyòng sùliàodài néng yǒuxiào bìmiǎn hǎiyáng wūrǎn .\n减少 使用 塑料袋 能 有效 避免 海洋 污染 。",
+        targetHanzi = "请 别 生 他 的 气。",
+        targetPinyin = "Qǐng bié shēng tā de qì.",
+        targetTranslation = "Tolong jangan marah padanya.",
+        correctAnswer = "Tolong jangan marah padanya.",
+        audioToSpeak = "请别生他的气。",
         options = listOf(
-            "Jiǎnshǎo shǐyòng sùliàodài néng yǒuxiào bìmiǎn hǎiyáng wūrǎn .\n减少 使用 塑料袋 能 有效 避免 海洋 污染 。",
-            "Jiānchí měitiān zǎochen pǎobù néng míngxiǎn zēngqiáng shēntǐ sùzhì .\n坚持 每天 早晨 跑步 能 明显 增强 身体 素质 。",
-            "Tíqián yùdìng jiǔdiàn fángjiān néng xiǎngshòu gèng dī yōuhuì jiàgé .\n提前 预订 酒店 房间 能 享受 更 低 优惠 价格 。"
-        ),
-        audioToSpeak = "减少使用塑料袋能有效避免海洋污染。"
+            "Tolong jangan marah padanya.",
+            "Permisi, apakah besok mobil ini bisa selesai diperbaiki?",
+            "Di depan sedang dibangun sebuah jalan baru.",
+            "Udara di atas gunung sangat segar."
+        )
     ),
 
     Exercise(
         id = "u80_s4_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "污染",
-        targetPinyin = "wūrǎn",
-        targetTranslation = "polusi / mencemari",
-        correctAnswer = "polusi / mencemari",
-        audioToSpeak = "污染",
-        pictureOptions = listOf(
-            PictureOption("u80_s4_p2_opt7_1", "polusi / mencemari", "", R.drawable.art_weather_rain, true),
-            PictureOption("u80_s4_p2_opt7_2", "nenek", "", R.drawable.art_fam_grandmother, false),
-            PictureOption("u80_s4_p2_opt7_3", "sepak bola", "", R.drawable.art_sport_soccer, false),
-            PictureOption("u80_s4_p2_opt7_4", "kantor", "", R.drawable.art_work_office, false)
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "我们 要 减少 空气 污染。",
+        targetPinyin = "Wǒmen yào jiǎnshǎo kōngqì wūrǎn.",
+        targetTranslation = "Kita harus mengurangi polusi udara.",
+        correctAnswer = "Kita harus mengurangi polusi udara.",
+        illustrationRes = 0,
+        audioToSpeak = "我们要减少空气污染。",
+        options = listOf(
+            "Kita harus mengurangi polusi udara.",
+            "Kucing ada di bawah meja.",
+            "Antara teman harus saling membantu.",
+            "Suhu tahun ini lebih tinggi daripada tahun lalu."
         )
     ),
 
     Exercise(
         id = "u80_s4_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "polusi / mencemari",
-        sentenceWithBlank = "污染 (________)",
-        targetHanzi = "污染",
-        targetPinyin = "wūrǎn",
-        correctAnswer = "wuran",
-        keyboardKeys = listOf("w", "u", "r", "a", "n", "e", "i", "o", "b", "d", "g", "h"),
-        audioToSpeak = "污染"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Tolong jangan marah padanya.",
+        targetHanzi = "请 别 生 他 的 气。",
+        targetPinyin = "Qǐng bié shēng tā de qì.",
+        wordChips = listOf("请:Qǐng", "别:bié", "生:shēng", "他:tā", "的:de", "气。:qì."),
+        correctAnswer = "请,别,生,他,的,气。",
+        illustrationRes = 0,
+        audioToSpeak = "请别生他的气。"
     ),
 
     Exercise(
         id = "u80_s4_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Cuaca siang hari terlalu panas, rasanya hampir tidak tahan keluar rumah.",
-        targetHanzi = "今天 中午 天气 太 热 我 简直 受不了 了",
-        targetPinyin = "Jīntiān zhōngwǔ tiānqì tài rè wǒ jiǎnzhí shòubuliǎo le",
-        wordChips = listOf("今天:Jīntiān", "中午:zhōngwǔ", "天气:tiānqì", "太:tài", "热:rè", "我:wǒ", "简直:jiǎnzhí", "受不了:shòubuliǎo", "了:le"),
-        correctAnswer = "今天,中午,天气,太,热,我,简直,受不了,了",
-        audioToSpeak = "今天中午天气太热，我简直受不了了。"
-    ),
-
-    Exercise(
-        id = "u80_s4_p2_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u80_s4_p2_m10_1", "气", "qì", "udara / gas"),
-            MatchPairItem("u80_s4_p2_m10_2", "桥", "qiáo", "jembatan"),
-            MatchPairItem("u80_s4_p2_m10_3", "受不了", "shòubuliǎo", "tak tahan"),
-            MatchPairItem("u80_s4_p2_m10_4", "污染", "wūrǎn", "polusi / mencemari")
-        )
+        targetTranslation = "Kita harus mengurangi polusi udara.",
+        targetHanzi = "我们 要 减少 空气 污染。",
+        targetPinyin = "Wǒmen yào jiǎnshǎo kōngqì wūrǎn.",
+        wordChips = listOf("我们:Wǒmen", "要:yào", "减少:jiǎnshǎo", "空气:kōngqì", "污染。:wūrǎn."),
+        correctAnswer = "我们,要,减少,空气,污染。",
+        audioToSpeak = "我们要减少空气污染。"
     )
 )

@@ -6,38 +6,39 @@ import com.example.chineselearning.data.model.ExerciseType
 import com.example.chineselearning.data.model.MatchPairItem
 import com.example.chineselearning.data.model.PictureOption
 
-// =========================================================================
-// BAB 74: Kualitas Produk, Merek & Produksi - STAGE 4
-// =========================================================================
-
 val bab74Stage4Part1Exercises = listOf(
     Exercise(
         id = "u74_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "皮鞋",
-        targetPinyin = "píxié",
-        targetTranslation = "sepatu kulit",
-        correctAnswer = "sepatu kulit",
-        audioToSpeak = "皮鞋",
+        targetHanzi = "各种",
+        targetPinyin = "gèzhǒng",
+        targetTranslation = "Bermacam-macam",
+        correctAnswer = "Bermacam-macam",
+        audioToSpeak = "各种",
         pictureOptions = listOf(
-            PictureOption("u74_s4_p1_opt1_1", "sepatu kulit", "", R.drawable.art_cloth_shoes, true),
-            PictureOption("u74_s4_p1_opt1_2", "hidung", "", R.drawable.art_body_nose, false),
-            PictureOption("u74_s4_p1_opt1_3", "pernikahan", "", R.drawable.art_rel_wedding, false),
-            PictureOption("u74_s4_p1_opt1_4", "kue", "", R.drawable.art_food_cake, false)
+            PictureOption("u74_s4_p1_opt1_1", "Bermacam-macam", "", R.drawable.art_etq_bow, true),
+            PictureOption("u74_s4_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u74_s4_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u74_s4_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
 
     Exercise(
         id = "u74_s4_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Sepatu kulit hitam ini dijahit rapi dan nyaman dipakai bekerja.",
-        targetHanzi = "这双 黑色 皮鞋 做工 精致 穿着 很 舒服",
-        targetPinyin = "Zhèshuāng hēisè píxié zuògōng jīngzhì chuānzhe hěn shūfu",
-        wordChips = listOf("这双:Zhèshuāng", "黑色:hēisè", "皮鞋:píxié", "做工:zuògōng", "精致:jīngzhì", "穿着:chuānzhe", "很:hěn", "舒服:shūfu"),
-        correctAnswer = "这双,黑色,皮鞋,做工,精致,穿着,很,舒服",
-        audioToSpeak = "这双黑色皮鞋做工精致，穿着很舒服。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "量",
+        targetPinyin = "liáng",
+        targetTranslation = "Mengukur",
+        correctAnswer = "Mengukur",
+        audioToSpeak = "量",
+        pictureOptions = listOf(
+            PictureOption("u74_s4_p1_opt2_1", "Mengukur", "", R.drawable.art_etq_gift, true),
+            PictureOption("u74_s4_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u74_s4_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u74_s4_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
     ),
 
     Exercise(
@@ -46,10 +47,9 @@ val bab74Stage4Part1Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u74_s4_p1_m3_1", "皮鞋", "píxié", "sepatu kulit"),
-            MatchPairItem("u74_s4_p1_m3_2", "汽水", "qìshuǐ", "minuman soda"),
-            MatchPairItem("u74_s4_p1_m3_3", "做工", "zuògōng", "pengerjaan / jahitan"),
-            MatchPairItem("u74_s4_p1_m3_4", "冰镇", "bīngzhèn", "dingin / didinginkan")
+            MatchPairItem("u74_s4_p1_m3_1", "各种", "gèzhǒng", "Bermacam-macam"),
+            MatchPairItem("u74_s4_p1_m3_2", "量", "liáng", "Mengukur"),
+            MatchPairItem("u74_s4_p1_m3_3", "厚", "hòu", "Tebal")
         )
     ),
 
@@ -57,97 +57,86 @@ val bab74Stage4Part1Exercises = listOf(
         id = "u74_s4_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "sepatu kulit",
-        sentenceWithBlank = "皮鞋 (________)",
-        targetHanzi = "皮鞋",
-        targetPinyin = "píxié",
-        correctAnswer = "pixie",
-        keyboardKeys = listOf("p", "i", "x", "e", "a", "o", "u", "b", "d", "g", "h", "j"),
-        audioToSpeak = "皮鞋"
+        targetTranslation = "Bermacam-macam",
+        sentenceWithBlank = "各种 (________)",
+        targetHanzi = "各种",
+        targetPinyin = "gèzhǒng",
+        correctAnswer = "gezhong",
+        keyboardKeys = listOf("g", "e", "z", "h", "o", "n", "a", "i", "u", "s", "t", "l"),
+        audioToSpeak = "各种"
     ),
 
     Exercise(
         id = "u74_s4_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Di musim panas minum segelas soda lemon dingin terasa menyegarkan.",
-        targetHanzi = "夏天 喝 一杯 冰镇 柠檬 汽水 十分 清爽",
-        targetPinyin = "Xiàtiān hē yìbēi bīngzhèn níngméng qìshuǐ shífēn qīngshuǎng",
-        wordChips = listOf("夏天:Xiàtiān", "喝:hē", "一杯:yìbēi", "冰镇:bīngzhèn", "柠檬:níngméng", "汽水:qìshuǐ", "十分:shífēn", "清爽:qīngshuǎng"),
-        correctAnswer = "夏天,喝,一杯,冰镇,柠檬,汽水,十分,清爽",
-        illustrationRes = 0,
-        audioToSpeak = "夏天喝一杯冰镇柠檬汽水十分清爽。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Mengukur",
+        sentenceWithBlank = "量 (________)",
+        targetHanzi = "量",
+        targetPinyin = "liáng",
+        correctAnswer = "liang",
+        keyboardKeys = listOf("l", "i", "a", "n", "g", "e", "o", "u", "h", "s", "t", "m"),
+        audioToSpeak = "量"
     ),
 
     Exercise(
         id = "u74_s4_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "爸爸 穿着 西装 和 皮鞋 参加 正式 典礼 。",
-        targetPinyin = "Bàba chuānzhe xīzhuāng hé píxié cānjiā zhèngshì diǎnlǐ .",
-        targetTranslation = "Ayah mengenakan setelan jas dan sepatu kulit menghadiri upacara resmi.",
-        correctAnswer = "Bàba chuānzhe xīzhuāng hé píxié cānjiā zhèngshì diǎnlǐ .\n爸爸 穿着 西装 和 皮鞋 参加 正式 典礼 。",
+        targetHanzi = "这本 书 很 厚。",
+        targetPinyin = "Zhèběn shū hěn hòu.",
+        targetTranslation = "Buku ini sangat tebal.",
+        correctAnswer = "Buku ini sangat tebal.",
+        audioToSpeak = "这本书很厚。",
         options = listOf(
-            "Bàba chuānzhe xīzhuāng hé píxié cānjiā zhèngshì diǎnlǐ .\n爸爸 穿着 西装 和 皮鞋 参加 正式 典礼 。",
-            "Mèimei dàizhe shūbāo hé cídiǎn qiánwǎng xuéxiào jiàoshì .\n妹妹 带着 书包 和 词典 前往 学校 教室 。",
-            "Yéye názhe bàozhǐ hé chábēi zuòzài yángtái xiūxi .\n爷爷 拿着 报纸 和 茶杯 坐在 阳台 休息 。"
-        ),
-        audioToSpeak = "爸爸穿着西装和皮鞋参加正式典礼。"
+            "Buku ini sangat tebal.",
+            "Bahannya sudah siap.",
+            "Hal ini menimbulkan pengaruh yang sangat besar.",
+            "Meja ini dibuat menggunakan bahan ramah lingkungan."
+        )
     ),
 
     Exercise(
         id = "u74_s4_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "汽水",
-        targetPinyin = "qìshuǐ",
-        targetTranslation = "minuman soda",
-        correctAnswer = "minuman soda",
-        audioToSpeak = "汽水",
-        pictureOptions = listOf(
-            PictureOption("u74_s4_p1_opt7_1", "minuman soda", "", R.drawable.art_food_cup, true),
-            PictureOption("u74_s4_p1_opt7_2", "bernyanyi", "", R.drawable.art_digi_music_sing, false),
-            PictureOption("u74_s4_p1_opt7_3", "paman", "", R.drawable.art_rel_uncle, false),
-            PictureOption("u74_s4_p1_opt7_4", "kalender", "", R.drawable.art_calendar_clock, false)
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "先 量 一下 体温。",
+        targetPinyin = "Xiān liáng yīxià tǐwēn.",
+        targetTranslation = "Ukur suhu tubuh dulu ya.",
+        correctAnswer = "Ukur suhu tubuh dulu ya.",
+        illustrationRes = 0,
+        audioToSpeak = "先量一下体温。",
+        options = listOf(
+            "Ukur suhu tubuh dulu ya.",
+            "Musim dingin sudah tiba, harus memakai baju tebal.",
+            "Koper ini sangat ringan.",
+            "Perut saya agak tidak nyaman."
         )
     ),
 
     Exercise(
         id = "u74_s4_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "minuman soda",
-        sentenceWithBlank = "汽水 (________)",
-        targetHanzi = "汽水",
-        targetPinyin = "qìshuǐ",
-        correctAnswer = "qishui",
-        keyboardKeys = listOf("q", "i", "s", "h", "u", "a", "e", "o", "b", "d", "g", "j"),
-        audioToSpeak = "汽水"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Buku ini sangat tebal.",
+        targetHanzi = "这本 书 很 厚。",
+        targetPinyin = "Zhèběn shū hěn hòu.",
+        wordChips = listOf("这本:Zhèběn", "书:shū", "很:hěn", "厚。:hòu."),
+        correctAnswer = "这本,书,很,厚。",
+        illustrationRes = 0,
+        audioToSpeak = "这本书很厚。"
     ),
 
     Exercise(
         id = "u74_s4_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Minuman soda dingin memang enak namun jangan diminum terlalu banyak.",
-        targetHanzi = "汽水 虽然 好喝 但是 平时 不要 喝 太多",
-        targetPinyin = "Qìshuǐ suīrán hǎohē dànshì píngshí búyào hē tàiduō",
-        wordChips = listOf("汽水:Qìshuǐ", "虽然:suīrán", "好喝:hǎohē", "但是:dànshì", "平时:píngshí", "不要:búyào", "喝:hē", "太多:tàiduō"),
-        correctAnswer = "汽水,虽然,好喝,但是,平时,不要,喝,太多",
-        audioToSpeak = "汽水虽然好喝，但是平时不要喝太多。"
-    ),
-
-    Exercise(
-        id = "u74_s4_p1_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u74_s4_p1_m10_1", "皮鞋", "píxié", "sepatu kulit"),
-            MatchPairItem("u74_s4_p1_m10_2", "汽水", "qìshuǐ", "minuman soda"),
-            MatchPairItem("u74_s4_p1_m10_3", "正式", "zhèngshì", "resmi / formal"),
-            MatchPairItem("u74_s4_p1_m10_4", "清爽", "qīngshuǎng", "segar")
-        )
+        targetTranslation = "Ukur suhu tubuh dulu ya.",
+        targetHanzi = "先 量 一下 体温。",
+        targetPinyin = "Xiān liáng yīxià tǐwēn.",
+        wordChips = listOf("先:Xiān", "量:liáng", "一下:yīxià", "体温。:tǐwēn."),
+        correctAnswer = "先,量,一下,体温。",
+        audioToSpeak = "先量一下体温。"
     )
 )
 
@@ -156,29 +145,34 @@ val bab74Stage4Part2Exercises = listOf(
         id = "u74_s4_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "轻",
-        targetPinyin = "qīng",
-        targetTranslation = "ringan",
-        correctAnswer = "ringan",
-        audioToSpeak = "轻",
+        targetHanzi = "量",
+        targetPinyin = "liáng",
+        targetTranslation = "Mengukur",
+        correctAnswer = "Mengukur",
+        audioToSpeak = "量",
         pictureOptions = listOf(
-            PictureOption("u74_s4_p2_opt1_1", "ringan", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u74_s4_p2_opt1_2", "anak perempuan", "", R.drawable.art_child_girl, false),
-            PictureOption("u74_s4_p2_opt1_3", "bibi", "", R.drawable.art_rel_aunt, false),
+            PictureOption("u74_s4_p2_opt1_1", "Mengukur", "", R.drawable.art_gram_future, true),
+            PictureOption("u74_s4_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u74_s4_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u74_s4_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
 
     Exercise(
         id = "u74_s4_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Komputer jinjing generasi baru ini sangat ringan dan mudah dibawa.",
-        targetHanzi = "这款 新款 笔记本 电脑 非常 轻 方便 携带",
-        targetPinyin = "Zhèkuǎn xīnkuǎn bǐjìběn diànnǎo fēicháng qīng fāngbiàn xiédài",
-        wordChips = listOf("这款:Zhèkuǎn", "新款:xīnkuǎn", "笔记本:bǐjìběn", "电脑:diànnǎo", "非常:fēicháng", "轻:qīng", "方便:fāngbiàn", "携带:xiédài"),
-        correctAnswer = "这款,新款,笔记本,电脑,非常,轻,方便,携带",
-        audioToSpeak = "这款新款笔记本电脑非常轻，方便携带。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "厚",
+        targetPinyin = "hòu",
+        targetTranslation = "Tebal",
+        correctAnswer = "Tebal",
+        audioToSpeak = "厚",
+        pictureOptions = listOf(
+            PictureOption("u74_s4_p2_opt2_1", "Tebal", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u74_s4_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u74_s4_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u74_s4_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
     ),
 
     Exercise(
@@ -187,10 +181,9 @@ val bab74Stage4Part2Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u74_s4_p2_m3_1", "轻", "qīng", "ringan"),
-            MatchPairItem("u74_s4_p2_m3_2", "轻松", "qīngsōng", "santai / ringan / mudah"),
-            MatchPairItem("u74_s4_p2_m3_3", "携带", "xiédài", "membawa serta"),
-            MatchPairItem("u74_s4_p2_m3_4", "氛围", "fēnwéi", "suasana")
+            MatchPairItem("u74_s4_p2_m3_1", "各种", "gèzhǒng", "Bermacam-macam"),
+            MatchPairItem("u74_s4_p2_m3_2", "量", "liáng", "Mengukur"),
+            MatchPairItem("u74_s4_p2_m3_3", "厚", "hòu", "Tebal")
         )
     ),
 
@@ -198,96 +191,85 @@ val bab74Stage4Part2Exercises = listOf(
         id = "u74_s4_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "ringan / lembut",
-        sentenceWithBlank = "轻 (________)",
-        targetHanzi = "轻",
-        targetPinyin = "qīng",
-        correctAnswer = "qing",
-        keyboardKeys = listOf("q", "i", "n", "g", "a", "e", "o", "u", "b", "d", "h", "j"),
-        audioToSpeak = "轻"
+        targetTranslation = "Mengukur",
+        sentenceWithBlank = "量 (________)",
+        targetHanzi = "量",
+        targetPinyin = "liáng",
+        correctAnswer = "liang",
+        keyboardKeys = listOf("l", "i", "a", "n", "g", "e", "o", "u", "h", "s", "t", "m"),
+        audioToSpeak = "量"
     ),
 
     Exercise(
         id = "u74_s4_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Setelah menyelesaikan seluruh ujian akhir hatinya terasa sangat lega santai.",
-        targetHanzi = "考完 所有 期末 考试 后 她 感到 非常 轻松",
-        targetPinyin = "Kǎowán suǒyǒu qīmò kǎoshì hòu tā gǎndào fēicháng qīngsōng",
-        wordChips = listOf("考完:Kǎowán", "所有:suǒyǒu", "期末:qīmò", "考试:kǎoshì", "后:hòu", "她:tā", "感到:gǎndào", "非常:fēicháng", "轻松:qīngsōng"),
-        correctAnswer = "考完,所有,期末,考试,后,她,感到,非常,轻松",
-        illustrationRes = 0,
-        audioToSpeak = "考完所有期末考试后，她感到非常轻松。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Tebal",
+        sentenceWithBlank = "厚 (________)",
+        targetHanzi = "厚",
+        targetPinyin = "hòu",
+        correctAnswer = "hou",
+        keyboardKeys = listOf("h", "o", "u", "a", "e", "i", "n", "g", "s", "t", "l", "m"),
+        audioToSpeak = "厚"
     ),
 
     Exercise(
         id = "u74_s4_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "有了 智能 工具 后 办公 变得 轻松 多 了 。",
-        targetPinyin = "Yǒule zhìnéng gōngjù hòu bàngōng biànde qīngsōng duō le .",
-        targetTranslation = "Dengan bantuan alat otomatis, pekerjaan kantor menjadi jauh lebih ringan.",
-        correctAnswer = "Yǒule zhìnéng gōngjù hòu bàngōng biànde qīngsōng duō le .\n有了 智能 工具 后 办公 变得 轻松 多 了 。",
+        targetHanzi = "超市 里 有 各种 新鲜 水果。",
+        targetPinyin = "Chāoshì lǐ yǒu gèzhǒng xīnxiān shuǐguǒ.",
+        targetTranslation = "Di supermarket ada bermacam-macam buah segar.",
+        correctAnswer = "Di supermarket ada bermacam-macam buah segar.",
+        audioToSpeak = "超市里有各种新鲜水果。",
         options = listOf(
-            "Yǒule zhìnéng gōngjù hòu bàngōng biànde qīngsōng duō le .\n有了 智能 工具 后 办公 变得 轻松 多 了 。",
-            "Dàole dōngtiān jìjié hòu shìwài biànde hánlěng duō le .\n到了 冬天 季节 后 室外 变得 寒冷 多 了 。",
-            "Huànle quánxīn dēngpào hòu kètīng biànde míngliàng duō le .\n换了 全新 灯泡 后 客厅 变得 明亮 多 了 。"
-        ),
-        audioToSpeak = "有了智能工具后办公变得轻松多了。"
+            "Di supermarket ada bermacam-macam buah segar.",
+            "Hal ini menimbulkan pengaruh yang sangat besar.",
+            "Meja ini dibuat menggunakan bahan ramah lingkungan.",
+            "Buku ini sangat tebal."
+        )
     ),
 
     Exercise(
         id = "u74_s4_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "轻松",
-        targetPinyin = "qīngsōng",
-        targetTranslation = "santai / ringan",
-        correctAnswer = "santai / ringan",
-        audioToSpeak = "轻松",
-        pictureOptions = listOf(
-            PictureOption("u74_s4_p2_opt7_1", "santai / ringan", "", R.drawable.art_med_healthy, true),
-            PictureOption("u74_s4_p2_opt7_2", "nenek", "", R.drawable.art_fam_grandmother, false),
-            PictureOption("u74_s4_p2_opt7_3", "sepak bola", "", R.drawable.art_sport_soccer, false),
-            PictureOption("u74_s4_p2_opt7_4", "kantor", "", R.drawable.art_work_office, false)
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "冬天 冷了， 要 穿 厚 衣服。",
+        targetPinyin = "Dōngtiān lěngle, yào chuān hòu yīfu.",
+        targetTranslation = "Musim dingin sudah tiba, harus memakai baju tebal.",
+        correctAnswer = "Musim dingin sudah tiba, harus memakai baju tebal.",
+        illustrationRes = 0,
+        audioToSpeak = "冬天冷了，要穿厚衣服。",
+        options = listOf(
+            "Musim dingin sudah tiba, harus memakai baju tebal.",
+            "Koper ini sangat ringan.",
+            "Perut saya agak tidak nyaman.",
+            "Setelah selesai ujian saya merasa sangat lega."
         )
     ),
 
     Exercise(
         id = "u74_s4_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "santai / ringan / mudah",
-        sentenceWithBlank = "轻松 (________)",
-        targetHanzi = "轻松",
-        targetPinyin = "qīngsōng",
-        correctAnswer = "qingsong",
-        keyboardKeys = listOf("q", "i", "n", "g", "s", "o", "a", "e", "u", "b", "d", "h"),
-        audioToSpeak = "轻松"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Di supermarket ada bermacam-macam buah segar.",
+        targetHanzi = "超市 里 有 各种 新鲜 水果。",
+        targetPinyin = "Chāoshì lǐ yǒu gèzhǒng xīnxiān shuǐguǒ.",
+        wordChips = listOf("超市:Chāoshì", "里:lǐ", "有:yǒu", "各种:gèzhǒng", "新鲜:xīnxiān", "水果。:shuǐguǒ."),
+        correctAnswer = "超市,里,有,各种,新鲜,水果。",
+        illustrationRes = 0,
+        audioToSpeak = "超市里有各种新鲜水果。"
     ),
 
     Exercise(
         id = "u74_s4_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Koper dari bahan baru ini jauh lebih ringan daripada koper lama.",
-        targetHanzi = "这个 新 材料 行李箱 比 旧 箱子 轻 得多",
-        targetPinyin = "Zhège xīn cáiliào xínglixiāng bǐ jiù xiāngzi qīng deduo",
-        wordChips = listOf("这个:Zhège", "新:xīn", "材料:cáiliào", "行李箱:xínglixiāng", "比:bǐ", "旧:jiù", "箱子:xiāngzi", "轻:qīng", "得多:deduo"),
-        correctAnswer = "这个,新,材料,行李箱,比,旧,箱子,轻,得多",
-        audioToSpeak = "这个新材料行李箱比旧箱子轻得多。"
-    ),
-
-    Exercise(
-        id = "u74_s4_p2_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u74_s4_p2_m10_1", "皮鞋", "píxié", "sepatu kulit"),
-            MatchPairItem("u74_s4_p2_m10_2", "汽水", "qìshuǐ", "minuman soda"),
-            MatchPairItem("u74_s4_p2_m10_3", "轻", "qīng", "ringan"),
-            MatchPairItem("u74_s4_p2_m10_4", "轻松", "qīngsōng", "santai / ringan")
-        )
+        targetTranslation = "Musim dingin sudah tiba, harus memakai baju tebal.",
+        targetHanzi = "冬天 冷了， 要 穿 厚 衣服。",
+        targetPinyin = "Dōngtiān lěngle, yào chuān hòu yīfu.",
+        wordChips = listOf("冬天:Dōngtiān", "冷了，:lěngle,", "要:yào", "穿:chuān", "厚:hòu", "衣服。:yīfu."),
+        correctAnswer = "冬天,冷了，,要,穿,厚,衣服。",
+        audioToSpeak = "冬天冷了，要穿厚衣服。"
     )
 )

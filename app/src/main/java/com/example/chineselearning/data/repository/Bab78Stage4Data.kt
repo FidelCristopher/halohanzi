@@ -6,38 +6,39 @@ import com.example.chineselearning.data.model.ExerciseType
 import com.example.chineselearning.data.model.MatchPairItem
 import com.example.chineselearning.data.model.PictureOption
 
-// =========================================================================
-// BAB 78: Media Massa, Berita & Iklan - STAGE 4
-// =========================================================================
-
 val bab78Stage4Part1Exercises = listOf(
     Exercise(
         id = "u78_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "难道",
-        targetPinyin = "nándào",
-        targetTranslation = "mungkinkah / masakan",
-        correctAnswer = "mungkinkah / masakan",
-        audioToSpeak = "难道",
+        targetHanzi = "指出",
+        targetPinyin = "zhǐchū",
+        targetTranslation = "Menunjukkan / menyoroti",
+        correctAnswer = "Menunjukkan / menyoroti",
+        audioToSpeak = "指出",
         pictureOptions = listOf(
-            PictureOption("u78_s4_p1_opt1_1", "mungkinkah / masakan", "", R.drawable.art_log_question, true),
-            PictureOption("u78_s4_p1_opt1_2", "hidung", "", R.drawable.art_body_nose, false),
-            PictureOption("u78_s4_p1_opt1_3", "pernikahan", "", R.drawable.art_rel_wedding, false),
-            PictureOption("u78_s4_p1_opt1_4", "kue", "", R.drawable.art_food_cake, false)
+            PictureOption("u78_s4_p1_opt1_1", "Menunjukkan / menyoroti", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u78_s4_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u78_s4_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u78_s4_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
 
     Exercise(
         id = "u78_s4_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Mungkinkah kamu belum melihat berita besar di koran pagi ini?",
-        targetHanzi = "难道 你 还 没 看到 今天 的 头条 新闻 吗",
-        targetPinyin = "Nándào nǐ hái méi kàndào jīntiān de tóutiáo xīnwén ma",
-        wordChips = listOf("难道:Nándào", "你:nǐ", "还:hái", "没:méi", "看到:kàndào", "今天:jīntiān", "的:de", "头条:tóutiáo", "新闻:xīnwén", "吗:ma"),
-        correctAnswer = "难道,你,还,没,看到,今天,的,头条,新闻,吗",
-        audioToSpeak = "难道你还没看到今天的头条新闻吗？"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "不满",
+        targetPinyin = "bùmǎn",
+        targetTranslation = "Tidak puas",
+        correctAnswer = "Tidak puas",
+        audioToSpeak = "不满",
+        pictureOptions = listOf(
+            PictureOption("u78_s4_p1_opt2_1", "Tidak puas", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u78_s4_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u78_s4_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u78_s4_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+        )
     ),
 
     Exercise(
@@ -46,10 +47,9 @@ val bab78Stage4Part1Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u78_s4_p1_m3_1", "难道", "nándào", "mungkinkah / masakan"),
-            MatchPairItem("u78_s4_p1_m3_2", "男士", "nánshì", "pria / tuan"),
-            MatchPairItem("u78_s4_p1_m3_3", "头条", "tóutiáo", "berita utama"),
-            MatchPairItem("u78_s4_p1_m3_4", "女士", "nǚshì", "wanita / nyonya")
+            MatchPairItem("u78_s4_p1_m3_1", "指出", "zhǐchū", "Menunjukkan / menyoroti"),
+            MatchPairItem("u78_s4_p1_m3_2", "不满", "bùmǎn", "Tidak puas"),
+            MatchPairItem("u78_s4_p1_m3_3", "道歉", "dàoqiàn", "Meminta maaf")
         )
     ),
 
@@ -57,97 +57,86 @@ val bab78Stage4Part1Exercises = listOf(
         id = "u78_s4_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "mungkinkah / masakan",
-        sentenceWithBlank = "难道 (________)",
-        targetHanzi = "难道",
-        targetPinyin = "nándào",
-        correctAnswer = "nandao",
-        keyboardKeys = listOf("n", "a", "d", "o", "e", "i", "u", "b", "g", "h", "j", "l"),
-        audioToSpeak = "难道"
+        targetTranslation = "Menunjukkan / menyoroti",
+        sentenceWithBlank = "指出 (________)",
+        targetHanzi = "指出",
+        targetPinyin = "zhǐchū",
+        correctAnswer = "zhichu",
+        keyboardKeys = listOf("z", "h", "i", "c", "u", "a", "e", "o", "n", "g", "s", "t"),
+        audioToSpeak = "指出"
     ),
 
     Exercise(
         id = "u78_s4_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Selamat malam hadirin sekalian, selamat datang di acara siaran langsung.",
-        targetHanzi = "各位 女士 各位 男士 晚上好 欢迎 收看 直播",
-        targetPinyin = "Gèwèi nǚshì gèwèi nánshì wǎnshanghǎo huānyíng shōukàn zhíbō",
-        wordChips = listOf("各位:Gèwèi", "女士:nǚshì", "各位:gèwèi", "男士:nánshì", "晚上好:wǎnshanghǎo", "欢迎:huānyíng", "收看:shōukàn", "直播:zhíbō"),
-        correctAnswer = "各位,女士,各位,男士,晚上好,欢迎,收看,直播",
-        illustrationRes = 0,
-        audioToSpeak = "各位女士，各位男士，晚上好，欢迎收看直播。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Tidak puas",
+        sentenceWithBlank = "不满 (________)",
+        targetHanzi = "不满",
+        targetPinyin = "bùmǎn",
+        correctAnswer = "buman",
+        keyboardKeys = listOf("b", "u", "m", "a", "n", "e", "i", "o", "g", "h", "s", "t"),
+        audioToSpeak = "不满"
     ),
 
     Exercise(
         id = "u78_s4_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "那位 穿 蓝色 西装 的 男士 是 新闻 主播 。",
-        targetPinyin = "Nàwèi chuān lánsè xīzhuāng de nánshì shì xīnwén zhǔbō .",
-        targetTranslation = "Tuan yang mengenakan jas biru itu adalah pembawa acara berita malam.",
-        correctAnswer = "Nàwèi chuān lánsè xīzhuāng de nánshì shì xīnwén zhǔbō .\n那位 穿 蓝色 西装 的 男士 是 新闻 主播 。",
+        targetHanzi = "他 向 我 道歉 了。",
+        targetPinyin = "Tā xiàng wǒ dàoqiàn le.",
+        targetTranslation = "Dia sudah meminta maaf kepada saya.",
+        correctAnswer = "Dia sudah meminta maaf kepada saya.",
+        audioToSpeak = "他向我道歉了。",
         options = listOf(
-            "Nàwèi chuān lánsè xīzhuāng de nánshì shì xīnwén zhǔbō .\n那位 穿 蓝色 西装 的 男士 是 新闻 主播 。",
-            "Nàwèi chuān báisè zhìfú de yīshēng shì nèikē zhuānjiā .\n那位 穿 白色 制服 的 医生 是 内科 专家 。",
-            "Nàwèi ná hóngsè huàbǐ de tóngxué shì měishù wěiyuán .\n那位 拿 红色 画笔 的 同学 是 美术 委员 。"
-        ),
-        audioToSpeak = "那位穿蓝色西装的男士是新闻主播。"
+            "Dia sudah meminta maaf kepada saya.",
+            "Hari ini jalanan sangat ramai.",
+            "Dari luar terdengar suara yang sangat keras.",
+            "Tahun ini baju dengan warna seperti ini sangat populer."
+        )
     ),
 
     Exercise(
         id = "u78_s4_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "男士",
-        targetPinyin = "nánshì",
-        targetTranslation = "pria / tuan",
-        correctAnswer = "pria / tuan",
-        audioToSpeak = "男士",
-        pictureOptions = listOf(
-            PictureOption("u78_s4_p1_opt7_1", "pria / tuan", "", R.drawable.art_work_gentleman, true),
-            PictureOption("u78_s4_p1_opt7_2", "bernyanyi", "", R.drawable.art_digi_music_sing, false),
-            PictureOption("u78_s4_p1_opt7_3", "paman", "", R.drawable.art_rel_uncle, false),
-            PictureOption("u78_s4_p1_opt7_4", "kalender", "", R.drawable.art_calendar_clock, false)
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "老师 指出 了 我的 错误。",
+        targetPinyin = "Lǎoshī zhǐchū le wǒde cuòwù.",
+        targetTranslation = "Guru menunjukkan kesalahan saya.",
+        correctAnswer = "Guru menunjukkan kesalahan saya.",
+        illustrationRes = 0,
+        audioToSpeak = "老师指出了我的错误。",
+        options = listOf(
+            "Guru menunjukkan kesalahan saya.",
+            "Kamu berbuat salah, seharusnya segera meminta maaf.",
+            "Kami sudah tiba di tujuan.",
+            "Soal ini sangat mudah."
         )
     ),
 
     Exercise(
         id = "u78_s4_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "pria / tuan",
-        sentenceWithBlank = "男士 (________)",
-        targetHanzi = "男士",
-        targetPinyin = "nánshì",
-        correctAnswer = "nanshi",
-        keyboardKeys = listOf("n", "a", "s", "h", "i", "e", "o", "u", "b", "d", "g", "j"),
-        audioToSpeak = "男士"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Dia sudah meminta maaf kepada saya.",
+        targetHanzi = "他 向 我 道歉 了。",
+        targetPinyin = "Tā xiàng wǒ dàoqiàn le.",
+        wordChips = listOf("他:Tā", "向:xiàng", "我:wǒ", "道歉:dàoqiàn", "了。:le."),
+        correctAnswer = "他,向,我,道歉,了。",
+        illustrationRes = 0,
+        audioToSpeak = "他向我道歉了。"
     ),
 
     Exercise(
         id = "u78_s4_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Masakan kamu lupa jadwal wawancara televisi sore ini?",
-        targetHanzi = "难道 你 忘记 今天 下午 的 采访 安排 了 吗",
-        targetPinyin = "Nándào nǐ wàngjì jīntiān xiàwǔ de cǎifǎng ānpái le ma",
-        wordChips = listOf("难道:Nándào", "你:nǐ", "忘记:wàngjì", "今天:jīntiān", "下午:xiàwǔ", "的:de", "采访:cǎifǎng", "安排:ānpái", "了:le", "吗:ma"),
-        correctAnswer = "难道,你,忘记,今天,下午,的,采访,安排,了,吗",
-        audioToSpeak = "难道你忘记今天下午的采访安排了吗？"
-    ),
-
-    Exercise(
-        id = "u78_s4_p1_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u78_s4_p1_m10_1", "难道", "nándào", "mungkinkah"),
-            MatchPairItem("u78_s4_p1_m10_2", "男士", "nánshì", "pria / tuan"),
-            MatchPairItem("u78_s4_p1_m10_3", "直播", "zhíbō", "siaran langsung"),
-            MatchPairItem("u78_s4_p1_m10_4", "主播", "zhǔbō", "pembawa acara")
-        )
+        targetTranslation = "Guru menunjukkan kesalahan saya.",
+        targetHanzi = "老师 指出 了 我的 错误。",
+        targetPinyin = "Lǎoshī zhǐchū le wǒde cuòwù.",
+        wordChips = listOf("老师:Lǎoshī", "指出:zhǐchū", "了:le", "我的:wǒde", "错误。:cuòwù."),
+        correctAnswer = "老师,指出,了,我的,错误。",
+        audioToSpeak = "老师指出了我的错误。"
     )
 )
 
@@ -156,29 +145,34 @@ val bab78Stage4Part2Exercises = listOf(
         id = "u78_s4_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "热闹",
-        targetPinyin = "rènao",
-        targetTranslation = "ramai / meriah",
-        correctAnswer = "ramai / meriah",
-        audioToSpeak = "热闹",
+        targetHanzi = "不满",
+        targetPinyin = "bùmǎn",
+        targetTranslation = "Tidak puas",
+        correctAnswer = "Tidak puas",
+        audioToSpeak = "不满",
         pictureOptions = listOf(
-            PictureOption("u78_s4_p2_opt1_1", "ramai / meriah", "", R.drawable.art_trophy_celebration, true),
-            PictureOption("u78_s4_p2_opt1_2", "anak perempuan", "", R.drawable.art_child_girl, false),
-            PictureOption("u78_s4_p2_opt1_3", "bibi", "", R.drawable.art_rel_aunt, false),
-            PictureOption("u78_s4_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u78_s4_p2_opt1_1", "Tidak puas", "", R.drawable.art_digi_camera, true),
+            PictureOption("u78_s4_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u78_s4_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u78_s4_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
 
     Exercise(
         id = "u78_s4_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Suasana festival budaya di jalan utama malam ini sangat meriah.",
-        targetHanzi = "今晚 文化节 的 商业街 显得 格外 热闹",
-        targetPinyin = "Jīnwǎn wénhuàjié de shāngyèjiē xiǎnde géwài rènao",
-        wordChips = listOf("今晚:Jīnwǎn", "文化节:wénhuàjié", "的:de", "商业街:shāngyèjiē", "显得:xiǎnde", "格外:géwài", "热闹:rènao"),
-        correctAnswer = "今晚,文化节,的,商业街,显得,格外,热闹",
-        audioToSpeak = "今晚文化节的商业街显得格外热闹。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "道歉",
+        targetPinyin = "dàoqiàn",
+        targetTranslation = "Meminta maaf",
+        correctAnswer = "Meminta maaf",
+        audioToSpeak = "道歉",
+        pictureOptions = listOf(
+            PictureOption("u78_s4_p2_opt2_1", "Meminta maaf", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u78_s4_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u78_s4_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u78_s4_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+        )
     ),
 
     Exercise(
@@ -187,10 +181,9 @@ val bab78Stage4Part2Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u78_s4_p2_m3_1", "热闹", "rènao", "ramai / meriah"),
-            MatchPairItem("u78_s4_p2_m3_2", "听众", "tīngzhòng", "pendengar"),
-            MatchPairItem("u78_s4_p2_m3_3", "互动", "hùdòng", "interaksi"),
-            MatchPairItem("u78_s4_p2_m3_4", "音乐", "yīnyuè", "musik")
+            MatchPairItem("u78_s4_p2_m3_1", "指出", "zhǐchū", "Menunjukkan / menyoroti"),
+            MatchPairItem("u78_s4_p2_m3_2", "不满", "bùmǎn", "Tidak puas"),
+            MatchPairItem("u78_s4_p2_m3_3", "道歉", "dàoqiàn", "Meminta maaf")
         )
     ),
 
@@ -198,96 +191,85 @@ val bab78Stage4Part2Exercises = listOf(
         id = "u78_s4_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "ramai / meriah",
-        sentenceWithBlank = "热闹 (________)",
-        targetHanzi = "热闹",
-        targetPinyin = "rènao",
-        correctAnswer = "renao",
-        keyboardKeys = listOf("r", "e", "n", "a", "o", "i", "u", "b", "d", "g", "h", "j"),
-        audioToSpeak = "热闹"
+        targetTranslation = "Tidak puas",
+        sentenceWithBlank = "不满 (________)",
+        targetHanzi = "不满",
+        targetPinyin = "bùmǎn",
+        correctAnswer = "buman",
+        keyboardKeys = listOf("b", "u", "m", "a", "n", "e", "i", "o", "g", "h", "s", "t"),
+        audioToSpeak = "不满"
     ),
 
     Exercise(
         id = "u78_s4_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Penyiar radio menyambut panggilan telepon interaksi dari para pendengar.",
-        targetHanzi = "电台 主持人 热情 接听 听众 的 互动 电话",
-        targetPinyin = "Diàntái zhǔchírén rèqíng jiētīng tīngzhòng de hùdòng diànhuà",
-        wordChips = listOf("电台:Diàntái", "主持人:zhǔchírén", "热情:rèqíng", "接听:jiētīng", "听众:tīngzhòng", "的:de", "互动:hùdòng", "电话:diànhuà"),
-        correctAnswer = "电台,主持人,热情,接听,听众,的,互动,电话",
-        illustrationRes = 0,
-        audioToSpeak = "电台主持人热情接听听众的互动电话。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Meminta maaf",
+        sentenceWithBlank = "道歉 (________)",
+        targetHanzi = "道歉",
+        targetPinyin = "dàoqiàn",
+        correctAnswer = "daoqian",
+        keyboardKeys = listOf("d", "a", "o", "q", "i", "n", "e", "u", "g", "h", "s", "t"),
+        audioToSpeak = "道歉"
     ),
 
     Exercise(
         id = "u78_s4_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "这档 夜间 音乐 广播 深受 广大 听众 喜爱 。",
-        targetPinyin = "Zhèdàng yèjiān yīnyuè guǎngbō shēnshòu guǎngdà tīngzhòng xǐ'ài .",
-        targetTranslation = "Program musik malam ini sangat dicintai oleh banyak pendengar setia.",
-        correctAnswer = "Zhèdàng yèjiān yīnyuè guǎngbō shēnshòu guǎngdà tīngzhòng xǐ'ài .\n这档 夜间 音乐 广播 深受 广大 听众 喜爱 。",
+        targetHanzi = "客人 对 这个 结果 很 不满。",
+        targetPinyin = "Kèrén duì zhège jiéguǒ hěn bùmǎn.",
+        targetTranslation = "Tamu sangat tidak puas dengan hasil ini.",
+        correctAnswer = "Tamu sangat tidak puas dengan hasil ini.",
+        audioToSpeak = "客人对这个结果很不满。",
         options = listOf(
-            "Zhèdàng yèjiān yīnyuè guǎngbō shēnshòu guǎngdà tīngzhòng xǐ'ài .\n这档 夜间 音乐 广播 深受 广大 听众 喜爱 。",
-            "Zhèjiā shèqū shūdiàn ménkǒu bǎizhe liǎngpái lǜsè pénzāi .\n这家 社区 书店 门口 摆着 两排 绿色 盆栽 。",
-            "Zhèliàng xīnxíng gōngjiāo qìchē chēxiāng kuānchǎng shífēn shūshì .\n这辆 新型 公交 汽车 车厢 宽敞 十分 舒适 。"
-        ),
-        audioToSpeak = "这档夜间音乐广播深受广大听众喜爱。"
+            "Tamu sangat tidak puas dengan hasil ini.",
+            "Dari luar terdengar suara yang sangat keras.",
+            "Tahun ini baju dengan warna seperti ini sangat populer.",
+            "Dia sudah meminta maaf kepada saya."
+        )
     ),
 
     Exercise(
         id = "u78_s4_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "听众",
-        targetPinyin = "tīngzhòng",
-        targetTranslation = "pendengar",
-        correctAnswer = "pendengar",
-        audioToSpeak = "听众",
-        pictureOptions = listOf(
-            PictureOption("u78_s4_p2_opt7_1", "pendengar", "", R.drawable.art_body_ear, true),
-            PictureOption("u78_s4_p2_opt7_2", "nenek", "", R.drawable.art_fam_grandmother, false),
-            PictureOption("u78_s4_p2_opt7_3", "sepak bola", "", R.drawable.art_sport_soccer, false),
-            PictureOption("u78_s4_p2_opt7_4", "kantor", "", R.drawable.art_work_office, false)
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "你 做错了 事 应该 马上 道歉。",
+        targetPinyin = "Nǐ zuòcuòle shì yīnggāi mǎshàng dàoqiàn.",
+        targetTranslation = "Kamu berbuat salah, seharusnya segera meminta maaf.",
+        correctAnswer = "Kamu berbuat salah, seharusnya segera meminta maaf.",
+        illustrationRes = 0,
+        audioToSpeak = "你做错了事应该马上道歉。",
+        options = listOf(
+            "Kamu berbuat salah, seharusnya segera meminta maaf.",
+            "Kami sudah tiba di tujuan.",
+            "Soal ini sangat mudah.",
+            "Sekarang bepergian naik kereta bawah tanah sangat praktis."
         )
     ),
 
     Exercise(
         id = "u78_s4_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "pendengar",
-        sentenceWithBlank = "听众 (________)",
-        targetHanzi = "听众",
-        targetPinyin = "tīngzhòng",
-        correctAnswer = "tingzhong",
-        keyboardKeys = listOf("t", "i", "n", "g", "z", "h", "o", "a", "e", "u", "b", "d"),
-        audioToSpeak = "听众"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Tamu sangat tidak puas dengan hasil ini.",
+        targetHanzi = "客人 对 这个 结果 很 不满。",
+        targetPinyin = "Kèrén duì zhège jiéguǒ hěn bùmǎn.",
+        wordChips = listOf("客人:Kèrén", "对:duì", "这个:zhège", "结果:jiéguǒ", "很:hěn", "不满。:bùmǎn."),
+        correctAnswer = "客人,对,这个,结果,很,不满。",
+        illustrationRes = 0,
+        audioToSpeak = "客人对这个结果很不满。"
     ),
 
     Exercise(
         id = "u78_s4_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Pameran buku tahunan di gedung pameran penuh pengunjung dan sangat ramai.",
-        targetHanzi = "国际 书展 现场 人来人往 气氛 十分 热闹",
-        targetPinyin = "Guójì shūzhǎn xiànchǎng rénláirénwǎng qìfēn shífēn rènao",
-        wordChips = listOf("国际:Guójì", "书展:shūzhǎn", "现场:xiànchǎng", "人来人往:rénláirénwǎng", "气氛:qìfēn", "十分:shífēn", "热闹:rènao"),
-        correctAnswer = "国际,书展,现场,人来人往,气氛,十分,热闹",
-        audioToSpeak = "国际书展现场人来人往，气氛十分热闹。"
-    ),
-
-    Exercise(
-        id = "u78_s4_p2_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u78_s4_p2_m10_1", "难道", "nándào", "mungkinkah"),
-            MatchPairItem("u78_s4_p2_m10_2", "男士", "nánshì", "pria / tuan"),
-            MatchPairItem("u78_s4_p2_m10_3", "热闹", "rènao", "ramai / meriah"),
-            MatchPairItem("u78_s4_p2_m10_4", "听众", "tīngzhòng", "pendengar")
-        )
+        targetTranslation = "Kamu berbuat salah, seharusnya segera meminta maaf.",
+        targetHanzi = "你 做错了 事 应该 马上 道歉。",
+        targetPinyin = "Nǐ zuòcuòle shì yīnggāi mǎshàng dàoqiàn.",
+        wordChips = listOf("你:Nǐ", "做错了:zuòcuòle", "事:shì", "应该:yīnggāi", "马上:mǎshàng", "道歉。:dàoqiàn."),
+        correctAnswer = "你,做错了,事,应该,马上,道歉。",
+        audioToSpeak = "你做错了事应该马上道歉。"
     )
 )

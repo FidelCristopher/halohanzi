@@ -6,38 +6,39 @@ import com.example.chineselearning.data.model.ExerciseType
 import com.example.chineselearning.data.model.MatchPairItem
 import com.example.chineselearning.data.model.PictureOption
 
-// =========================================================================
-// BAB 73: Perusahaan, Pasar & Pemasaran - STAGE 3
-// =========================================================================
-
 val bab73Stage3Part1Exercises = listOf(
     Exercise(
         id = "u73_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "竞争",
-        targetPinyin = "jìngzhēng",
-        targetTranslation = "bersaing / kompetisi",
-        correctAnswer = "bersaing / kompetisi",
-        audioToSpeak = "竞争",
+        targetHanzi = "提供",
+        targetPinyin = "tígōng",
+        targetTranslation = "Menyediakan / menawarkan",
+        correctAnswer = "Menyediakan / menawarkan",
+        audioToSpeak = "提供",
         pictureOptions = listOf(
-            PictureOption("u73_s3_p1_opt1_1", "bersaing / kompetisi", "", R.drawable.art_sport_running, true),
-            PictureOption("u73_s3_p1_opt1_2", "mandi", "", R.drawable.art_clean_bath, false),
-            PictureOption("u73_s3_p1_opt1_3", "mantel", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u73_s3_p1_opt1_1", "Menyediakan / menawarkan", "", R.drawable.art_fam_home, true),
+            PictureOption("u73_s3_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u73_s3_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u73_s3_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
 
     Exercise(
         id = "u73_s3_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Persaingan sehat mendorong perusahaan terus meningkatkan mutu layanan.",
-        targetHanzi = "良性 竞争 促使 企业 不断 提升 服务 质量",
-        targetPinyin = "Liángxìng jìngzhēng cùshǐ qǐyè búduàn tíshēng fúwù zhìliàng",
-        wordChips = listOf("良性:Liángxìng", "竞争:jìngzhēng", "促使:cùshǐ", "企业:qǐyè", "不断:búduàn", "提升:tíshēng", "服务:fúwù", "质量:zhìliàng"),
-        correctAnswer = "良性,竞争,促使,企业,不断,提升,服务,质量",
-        audioToSpeak = "良性竞争促使企业不断提升服务质量。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "获得",
+        targetPinyin = "huòdé",
+        targetTranslation = "Memperoleh / meraih",
+        correctAnswer = "Memperoleh / meraih",
+        audioToSpeak = "获得",
+        pictureOptions = listOf(
+            PictureOption("u73_s3_p1_opt2_1", "Memperoleh / meraih", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u73_s3_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u73_s3_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u73_s3_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+        )
     ),
 
     Exercise(
@@ -46,10 +47,9 @@ val bab73Stage3Part1Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u73_s3_p1_m3_1", "竞争", "jìngzhēng", "bersaing / kompetisi"),
-            MatchPairItem("u73_s3_p1_m3_2", "生意", "shēngyi", "bisnis / dagang"),
-            MatchPairItem("u73_s3_p1_m3_3", "企业", "qǐyè", "perusahaan"),
-            MatchPairItem("u73_s3_p1_m3_4", "红火", "hónghuo", "ramai / maju pesat")
+            MatchPairItem("u73_s3_p1_m3_1", "提供", "tígōng", "Menyediakan / menawarkan"),
+            MatchPairItem("u73_s3_p1_m3_2", "获得", "huòdé", "Memperoleh / meraih"),
+            MatchPairItem("u73_s3_p1_m3_3", "多样", "duōyàng", "Beragam / bervariasi")
         )
     ),
 
@@ -57,97 +57,86 @@ val bab73Stage3Part1Exercises = listOf(
         id = "u73_s3_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "bersaing / kompetisi",
-        sentenceWithBlank = "竞争 (________)",
-        targetHanzi = "竞争",
-        targetPinyin = "jìngzhēng",
-        correctAnswer = "jingzheng",
-        keyboardKeys = listOf("j", "i", "n", "g", "z", "h", "e", "a", "o", "u", "b", "d"),
-        audioToSpeak = "竞争"
+        targetTranslation = "Menyediakan / menawarkan",
+        sentenceWithBlank = "提供 (________)",
+        targetHanzi = "提供",
+        targetPinyin = "tígōng",
+        correctAnswer = "tigong",
+        keyboardKeys = listOf("t", "i", "g", "o", "n", "a", "e", "u", "h", "s", "l", "m"),
+        audioToSpeak = "提供"
     ),
 
     Exercise(
         id = "u73_s3_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Bisnis kedai teh miliknya semakin hari semakin ramai dan laris.",
-        targetHanzi = "他 经营 的 茶馆 生意 越 做 越 红火",
-        targetPinyin = "Tā jīngyíng de cháguǎn shēngyi yuè zuò yuè hónghuo",
-        wordChips = listOf("他:Tā", "经营:jīngyíng", "的:de", "茶馆:cháguǎn", "生意:shēngyi", "越:yuè", "做:zuò", "越:yuè", "红火:hónghuo"),
-        correctAnswer = "他,经营,的,茶馆,生意,越,做,越,红火",
-        illustrationRes = 0,
-        audioToSpeak = "他经营的茶馆生意越做越红火。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Memperoleh / meraih",
+        sentenceWithBlank = "获得 (________)",
+        targetHanzi = "获得",
+        targetPinyin = "huòdé",
+        correctAnswer = "huode",
+        keyboardKeys = listOf("h", "u", "o", "d", "e", "a", "i", "n", "g", "s", "t", "l"),
+        audioToSpeak = "获得"
     ),
 
     Exercise(
         id = "u73_s3_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "做 生意 最 重要 的 就是 讲究 诚实 守信 。",
-        targetPinyin = "Zuò shēngyi zuì zhòngyào de jiùshì jiǎngjiu chéngshí shǒuxìn .",
-        targetTranslation = "Dalam berbisnis kejujuran adalah modal utama untuk berkembang panjang.",
-        correctAnswer = "Zuò shēngyi zuì zhòngyào de jiùshì jiǎngjiu chéngshí shǒuxìn .\n做 生意 最 重要 的 就是 讲究 诚实 守信 。",
+        targetHanzi = "酒店 提供 免费 早餐。",
+        targetPinyin = "Jiǔdiàn tígōng miǎnfèi zǎocān.",
+        targetTranslation = "Hotel menyediakan sarapan gratis.",
+        correctAnswer = "Hotel menyediakan sarapan gratis.",
+        audioToSpeak = "酒店提供免费早餐。",
         options = listOf(
-            "Zuò shēngyi zuì zhòngyào de jiùshì jiǎngjiu chéngshí shǒuxìn .\n做 生意 最 重要 的 就是 讲究 诚实 守信 。",
-            "Qù lǚyóu zuì kāixīn de jiùshì pǐncháng dāngdì měishí .\n去 旅游 最 开心 的 就是 品尝 当地 美食 。",
-            "Xué Hànyǔ zuì yǒuxiào de jiùshì měitiān dàshēng lǎngdú .\n学 汉语 最 有效 的 就是 每天 大声 朗读 。"
-        ),
-        audioToSpeak = "做生意最重要的就是讲究诚实守信。"
+            "Hotel menyediakan sarapan gratis.",
+            "Perusahaan memasang iklan di televisi.",
+            "Makanan di sini sangat beragam.",
+            "Dia berusaha keras memperoleh pengakuan semua orang."
+        )
     ),
 
     Exercise(
         id = "u73_s3_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "生意",
-        targetPinyin = "shēngyi",
-        targetTranslation = "bisnis / dagang",
-        correctAnswer = "bisnis / dagang",
-        audioToSpeak = "生意",
-        pictureOptions = listOf(
-            PictureOption("u73_s3_p1_opt7_1", "bisnis / dagang", "", R.drawable.art_work_office, true),
-            PictureOption("u73_s3_p1_opt7_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u73_s3_p1_opt7_3", "pagi", "", R.drawable.art_sun_morning, false),
-            PictureOption("u73_s3_p1_opt7_4", "gelas", "", R.drawable.art_food_cup, false)
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "这里 的 菜 很 多样。",
+        targetPinyin = "Zhèlǐ de cài hěn duōyàng.",
+        targetTranslation = "Makanan di sini sangat beragam.",
+        correctAnswer = "Makanan di sini sangat beragam.",
+        illustrationRes = 0,
+        audioToSpeak = "这里的菜很多样。",
+        options = listOf(
+            "Makanan di sini sangat beragam.",
+            "Jangan pernah menyerah!",
+            "Akhirnya kita berhasil.",
+            "Suhu udara hari ini lebih rendah dari nol derajat."
         )
     ),
 
     Exercise(
         id = "u73_s3_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "bisnis / dagang",
-        sentenceWithBlank = "生意 (________)",
-        targetHanzi = "生意",
-        targetPinyin = "shēngyi",
-        correctAnswer = "shengyi",
-        keyboardKeys = listOf("s", "h", "e", "n", "g", "y", "i", "a", "o", "u", "b", "d"),
-        audioToSpeak = "生意"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Hotel menyediakan sarapan gratis.",
+        targetHanzi = "酒店 提供 免费 早餐。",
+        targetPinyin = "Jiǔdiàn tígōng miǎnfèi zǎocān.",
+        wordChips = listOf("酒店:Jiǔdiàn", "提供:tígōng", "免费:miǎnfèi", "早餐。:zǎocān."),
+        correctAnswer = "酒店,提供,免费,早餐。",
+        illustrationRes = 0,
+        audioToSpeak = "酒店提供免费早餐。"
     ),
 
     Exercise(
         id = "u73_s3_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Kita harus meningkatkan daya saing inti produk di pasar global.",
-        targetHanzi = "企业 要 提高 产品 在 国际 上 的 竞争 力",
-        targetPinyin = "Qǐyè yào tígāo chǎnpǐn zài guójì shang de jìngzhēng lì",
-        wordChips = listOf("企业:Qǐyè", "要:yào", "提高:tígāo", "产品:chǎnpǐn", "在:zài", "国际:guójì", "上:shang", "的:de", "竞争:jìngzhēng", "力:lì"),
-        correctAnswer = "企业,要,提高,产品,在,国际,上,的,竞争,力",
-        audioToSpeak = "企业要提高产品在国际上的竞争力。"
-    ),
-
-    Exercise(
-        id = "u73_s3_p1_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u73_s3_p1_m10_1", "竞争", "jìngzhēng", "bersaing"),
-            MatchPairItem("u73_s3_p1_m10_2", "生意", "shēngyi", "bisnis / dagang"),
-            MatchPairItem("u73_s3_p1_m10_3", "经营", "jīngyíng", "mengelola usaha"),
-            MatchPairItem("u73_s3_p1_m10_4", "诚信", "chéngxìn", "kejujuran / integritas")
-        )
+        targetTranslation = "Makanan di sini sangat beragam.",
+        targetHanzi = "这里 的 菜 很 多样。",
+        targetPinyin = "Zhèlǐ de cài hěn duōyàng.",
+        wordChips = listOf("这里:Zhèlǐ", "的:de", "菜:cài", "很:hěn", "多样。:duōyàng."),
+        correctAnswer = "这里,的,菜,很,多样。",
+        audioToSpeak = "这里的菜很多样。"
     )
 )
 
@@ -156,29 +145,34 @@ val bab73Stage3Part2Exercises = listOf(
         id = "u73_s3_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "市场",
-        targetPinyin = "shìchǎng",
-        targetTranslation = "pasar",
-        correctAnswer = "pasar",
-        audioToSpeak = "市场",
+        targetHanzi = "获得",
+        targetPinyin = "huòdé",
+        targetTranslation = "Memperoleh / meraih",
+        correctAnswer = "Memperoleh / meraih",
+        audioToSpeak = "获得",
         pictureOptions = listOf(
-            PictureOption("u73_s3_p2_opt1_1", "pasar", "", R.drawable.art_shop_mall, true),
-            PictureOption("u73_s3_p2_opt1_2", "kakek", "", R.drawable.art_fam_grandfather, false),
-            PictureOption("u73_s3_p2_opt1_3", "mie", "", R.drawable.art_food_noodles, false),
-            PictureOption("u73_s3_p2_opt1_4", "rambut", "", R.drawable.art_body_hair, false)
+            PictureOption("u73_s3_p2_opt1_1", "Memperoleh / meraih", "", R.drawable.art_edu_study, true),
+            PictureOption("u73_s3_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u73_s3_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u73_s3_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
 
     Exercise(
         id = "u73_s3_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Seiring perkembangan ekonomi, permintaan pasar terus meningkat pesat.",
-        targetHanzi = "随着 经济 发展 消费 市场 需求 不断 扩大",
-        targetPinyin = "Suízhe jīngjì fāzhǎn xiāofèi shìchǎng xūqiú búduàn kuòdà",
-        wordChips = listOf("随着:Suízhe", "经济:jīngjì", "发展:fāzhǎn", "消费:xiāofèi", "市场:shìchǎng", "需求:xūqiú", "不断:búduàn", "扩大:kuòdà"),
-        correctAnswer = "随着,经济,发展,消费,市场,需求,不断,扩大",
-        audioToSpeak = "随着经济发展，消费市场需求不断扩大。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "多样",
+        targetPinyin = "duōyàng",
+        targetTranslation = "Beragam / bervariasi",
+        correctAnswer = "Beragam / bervariasi",
+        audioToSpeak = "多样",
+        pictureOptions = listOf(
+            PictureOption("u73_s3_p2_opt2_1", "Beragam / bervariasi", "", R.drawable.art_edu_school, true),
+            PictureOption("u73_s3_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u73_s3_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u73_s3_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+        )
     ),
 
     Exercise(
@@ -187,10 +181,9 @@ val bab73Stage3Part2Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u73_s3_p2_m3_1", "市场", "shìchǎng", "pasar"),
-            MatchPairItem("u73_s3_p2_m3_2", "酸奶", "suānnǎi", "yogurt"),
-            MatchPairItem("u73_s3_p2_m3_3", "扩大", "kuòdà", "memperluas"),
-            MatchPairItem("u73_s3_p2_m3_4", "健康", "jiànkāng", "sehat")
+            MatchPairItem("u73_s3_p2_m3_1", "提供", "tígōng", "Menyediakan / menawarkan"),
+            MatchPairItem("u73_s3_p2_m3_2", "获得", "huòdé", "Memperoleh / meraih"),
+            MatchPairItem("u73_s3_p2_m3_3", "多样", "duōyàng", "Beragam / bervariasi")
         )
     ),
 
@@ -198,96 +191,85 @@ val bab73Stage3Part2Exercises = listOf(
         id = "u73_s3_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "pasar",
-        sentenceWithBlank = "市场 (________)",
-        targetHanzi = "市场",
-        targetPinyin = "shìchǎng",
-        correctAnswer = "shichang",
-        keyboardKeys = listOf("s", "h", "i", "c", "a", "n", "g", "e", "o", "u", "b", "d"),
-        audioToSpeak = "市场"
+        targetTranslation = "Memperoleh / meraih",
+        sentenceWithBlank = "获得 (________)",
+        targetHanzi = "获得",
+        targetPinyin = "huòdé",
+        correctAnswer = "huode",
+        keyboardKeys = listOf("h", "u", "o", "d", "e", "a", "i", "n", "g", "s", "t", "l"),
+        audioToSpeak = "获得"
     ),
 
     Exercise(
         id = "u73_s3_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Minuman yogurt rasa buah alami ini sangat digemari pembeli.",
-        targetHanzi = "这款 天然 果味 酸奶 在 超市 销量 非常 高",
-        targetPinyin = "Zhèkuǎn tiānrán guǒwèi suānnǎi zài chāoshì xiāoliàng fēicháng gāo",
-        wordChips = listOf("这款:Zhèkuǎn", "天然:tiānrán", "果味:guǒwèi", "酸奶:suānnǎi", "在:zài", "超市:chāoshì", "销量:xiāoliàng", "非常:fēicháng", "高:gāo"),
-        correctAnswer = "这款,天然,果味,酸奶,在,超市,销量,非常,高",
-        illustrationRes = 0,
-        audioToSpeak = "这款天然果味酸奶在超市销量非常高。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Beragam / bervariasi",
+        sentenceWithBlank = "多样 (________)",
+        targetHanzi = "多样",
+        targetPinyin = "duōyàng",
+        correctAnswer = "duoyang",
+        keyboardKeys = listOf("d", "u", "o", "y", "a", "n", "g", "e", "i", "h", "s", "t"),
+        audioToSpeak = "多样"
     ),
 
     Exercise(
         id = "u73_s3_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "今天 早上 我 喝 了 一杯 新鲜 酸奶 配 面包 。",
-        targetPinyin = "Jīntiān zǎoshang wǒ hē le yìbēi xīnxiān suānnǎi pèi miànbāo .",
-        targetTranslation = "Pagi ini saya minum segelas yogurt segar sambil makan roti.",
-        correctAnswer = "Jīntiān zǎoshang wǒ hē le yìbēi xīnxiān suānnǎi pèi miànbāo .\n今天 早上 我 喝 了 一杯 新鲜 酸奶 配 面包 。",
+        targetHanzi = "他 努力 获得 了 大家的 认可。",
+        targetPinyin = "Tā nǔlì huòdé le dàjiāde rènkě.",
+        targetTranslation = "Dia berusaha keras memperoleh pengakuan semua orang.",
+        correctAnswer = "Dia berusaha keras memperoleh pengakuan semua orang.",
+        audioToSpeak = "他努力获得了大家的认可。",
         options = listOf(
-            "Jīntiān zǎoshang wǒ hē le yìbēi xīnxiān suānnǎi pèi miànbāo .\n今天 早上 我 喝 了 一杯 新鲜 酸奶 配 面包 。",
-            "Jīntiān zhōngwǔ wǒ qù le yítàng yóujú jìsòng kuàidì .\n今天 中午 我 去 了 一趟 邮局 寄送 快递 。",
-            "Jīntiān wǎnshang wǒ xiě le yìpiān Zhōngwén dúshū rìjì .\n今天 晚上 我 写 了 一篇 中文 读书 日记 。"
-        ),
-        audioToSpeak = "今天早上我喝了一杯新鲜酸奶配面包。"
+            "Dia berusaha keras memperoleh pengakuan semua orang.",
+            "Hotel menyediakan sarapan gratis.",
+            "Makanan di sini sangat beragam.",
+            "Perusahaan menyediakan banyak kesempatan bagi karyawan."
+        )
     ),
 
     Exercise(
         id = "u73_s3_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "酸奶",
-        targetPinyin = "suānnǎi",
-        targetTranslation = "yogurt",
-        correctAnswer = "yogurt",
-        audioToSpeak = "酸奶",
-        pictureOptions = listOf(
-            PictureOption("u73_s3_p2_opt7_1", "yogurt", "", R.drawable.art_food_cup, true),
-            PictureOption("u73_s3_p2_opt7_2", "telinga", "", R.drawable.art_body_ear, false),
-            PictureOption("u73_s3_p2_opt7_3", "hotel", "", R.drawable.art_tour_hotel, false),
-            PictureOption("u73_s3_p2_opt7_4", "istirahat sakit", "", R.drawable.art_med_bed_rest, false)
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "公司 为 员工 提供 很多 机会。",
+        targetPinyin = "Gōngsī wèi yuángōng tígōng hěnduō jīhuì.",
+        targetTranslation = "Perusahaan menyediakan banyak kesempatan bagi karyawan.",
+        correctAnswer = "Perusahaan menyediakan banyak kesempatan bagi karyawan.",
+        illustrationRes = 0,
+        audioToSpeak = "公司为员工提供很多机会。",
+        options = listOf(
+            "Perusahaan menyediakan banyak kesempatan bagi karyawan.",
+            "Akhirnya kita berhasil.",
+            "Suhu udara hari ini lebih rendah dari nol derajat.",
+            "Jika tidak menyerah, akhirnya pasti berhasil."
         )
     ),
 
     Exercise(
         id = "u73_s3_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "yogurt",
-        sentenceWithBlank = "酸奶 (________)",
-        targetHanzi = "酸奶",
-        targetPinyin = "suānnǎi",
-        correctAnswer = "suannai",
-        keyboardKeys = listOf("s", "u", "a", "n", "i", "e", "o", "b", "d", "g", "h", "j"),
-        audioToSpeak = "酸奶"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Dia berusaha keras memperoleh pengakuan semua orang.",
+        targetHanzi = "他 努力 获得 了 大家的 认可。",
+        targetPinyin = "Tā nǔlì huòdé le dàjiāde rènkě.",
+        wordChips = listOf("他:Tā", "努力:nǔlì", "获得:huòdé", "了:le", "大家的:dàjiāde", "认可。:rènkě."),
+        correctAnswer = "他,努力,获得,了,大家的,认可。",
+        illustrationRes = 0,
+        audioToSpeak = "他努力获得了大家的认可。"
     ),
 
     Exercise(
         id = "u73_s3_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Tim pemasaran sedang meneliti tren konsumen di pasar anak muda.",
-        targetHanzi = "营销 团队 正在 调研 年轻人 的 消费 市场",
-        targetPinyin = "Yíngxiāo tuánduì zhèngzài diàoyán niánqīngrén de xiāofèi shìchǎng",
-        wordChips = listOf("营销:Yíngxiāo", "团队:tuánduì", "正在:zhèngzài", "调研:diàoyán", "年轻人:niánqīngrén", "的:de", "消费:xiāofèi", "市场:shìchǎng"),
-        correctAnswer = "营销,团队,正在,调研,年轻人,的,消费,市场",
-        audioToSpeak = "营销团队正在调研年轻人的消费市场。"
-    ),
-
-    Exercise(
-        id = "u73_s3_p2_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u73_s3_p2_m10_1", "竞争", "jìngzhēng", "bersaing"),
-            MatchPairItem("u73_s3_p2_m10_2", "生意", "shēngyi", "bisnis"),
-            MatchPairItem("u73_s3_p2_m10_3", "市场", "shìchǎng", "pasar"),
-            MatchPairItem("u73_s3_p2_m10_4", "酸奶", "suānnǎi", "yogurt")
-        )
+        targetTranslation = "Perusahaan menyediakan banyak kesempatan bagi karyawan.",
+        targetHanzi = "公司 为 员工 提供 很多 机会。",
+        targetPinyin = "Gōngsī wèi yuángōng tígōng hěnduō jīhuì.",
+        wordChips = listOf("公司:Gōngsī", "为:wèi", "员工:yuángōng", "提供:tígōng", "很多:hěnduō", "机会。:jīhuì."),
+        correctAnswer = "公司,为,员工,提供,很多,机会。",
+        audioToSpeak = "公司为员工提供很多机会。"
     )
 )

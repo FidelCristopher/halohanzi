@@ -6,38 +6,39 @@ import com.example.chineselearning.data.model.ExerciseType
 import com.example.chineselearning.data.model.MatchPairItem
 import com.example.chineselearning.data.model.PictureOption
 
-// =========================================================================
-// BAB 76: Internet, Aplikasi & Komunikasi Digital - STAGE 2
-// =========================================================================
-
 val bab76Stage2Part1Exercises = listOf(
     Exercise(
         id = "u76_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "连",
-        targetPinyin = "lián",
-        targetTranslation = "bahkan / menghubungkan",
-        correctAnswer = "bahkan / menghubungkan",
-        audioToSpeak = "连",
+        targetHanzi = "线上",
+        targetPinyin = "xiànshàng",
+        targetTranslation = "Daring / online",
+        correctAnswer = "Daring / online",
+        audioToSpeak = "线上",
         pictureOptions = listOf(
-            PictureOption("u76_s2_p1_opt1_1", "bahkan / menghubungkan", "", R.drawable.art_two_friends, true),
-            PictureOption("u76_s2_p1_opt1_2", "berenang", "", R.drawable.art_sport_swim, false),
-            PictureOption("u76_s2_p1_opt1_3", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u76_s2_p1_opt1_4", "nasi", "", R.drawable.art_food_rice, false)
+            PictureOption("u76_s2_p1_opt1_1", "Daring / online", "", R.drawable.art_digi_internet, true),
+            PictureOption("u76_s2_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u76_s2_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u76_s2_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
 
     Exercise(
         id = "u76_s2_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Aplikasi ini sangat mudah digunakan bahkan kakek pun cepat paham.",
-        targetHanzi = "这个 软件 很 好用 连 爷爷 都 很快 学会 了",
-        targetPinyin = "Zhège ruǎnjiàn hěn hǎoyòng lián yéye dōu hěnkuài xuéhuì le",
-        wordChips = listOf("这个:Zhège", "软件:ruǎnjiàn", "很:hěn", "好用:hǎoyòng", "连:lián", "爷爷:yéye", "都:dōu", "很快:hěnkuài", "学会:xuéhuì", "了:le"),
-        correctAnswer = "这个,软件,很,好用,连,爷爷,都,很快,学会,了",
-        audioToSpeak = "这个软件很好用，连爷爷都很快学会了。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "线下",
+        targetPinyin = "xiànxià",
+        targetTranslation = "Luring / offline",
+        correctAnswer = "Luring / offline",
+        audioToSpeak = "线下",
+        pictureOptions = listOf(
+            PictureOption("u76_s2_p1_opt2_1", "Luring / offline", "", R.drawable.art_digi_camera, true),
+            PictureOption("u76_s2_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u76_s2_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u76_s2_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
     ),
 
     Exercise(
@@ -46,10 +47,9 @@ val bab76Stage2Part1Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u76_s2_p1_m3_1", "连", "lián", "bahkan / menghubungkan"),
-            MatchPairItem("u76_s2_p1_m3_2", "密码", "mìmǎ", "kata sandi / password"),
-            MatchPairItem("u76_s2_p1_m3_3", "账号", "zhànghào", "akun"),
-            MatchPairItem("u76_s2_p1_m3_4", "安全", "ānquán", "keamanan")
+            MatchPairItem("u76_s2_p1_m3_1", "线上", "xiànshàng", "Daring / online"),
+            MatchPairItem("u76_s2_p1_m3_2", "线下", "xiànxià", "Luring / offline"),
+            MatchPairItem("u76_s2_p1_m3_3", "网购", "wǎnggòu", "Belanja daring")
         )
     ),
 
@@ -57,97 +57,86 @@ val bab76Stage2Part1Exercises = listOf(
         id = "u76_s2_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "bahkan / menghubungkan",
-        sentenceWithBlank = "连 (________)",
-        targetHanzi = "连",
-        targetPinyin = "lián",
-        correctAnswer = "lian",
-        keyboardKeys = listOf("l", "i", "a", "n", "e", "o", "u", "b", "d", "g", "h", "j"),
-        audioToSpeak = "连"
+        targetTranslation = "Daring / online",
+        sentenceWithBlank = "线上 (________)",
+        targetHanzi = "线上",
+        targetPinyin = "xiànshàng",
+        correctAnswer = "xianshang",
+        keyboardKeys = listOf("x", "i", "a", "n", "s", "h", "g", "e", "o", "u", "t", "l"),
+        audioToSpeak = "线上"
     ),
 
     Exercise(
         id = "u76_s2_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Demi keamanan akun jangan pernah memberitahukan kata sandi kepada orang lain.",
-        targetHanzi = "为了 账号 安全 千万 不要 告诉 别人 密码",
-        targetPinyin = "Wèile zhànghào ānquán qiānwàn búyào gàosu biérén mìmǎ",
-        wordChips = listOf("为了:Wèile", "账号:zhànghào", "安全:ānquán", "千万:qiānwàn", "不要:búyào", "告诉:gàosu", "别人:biérén", "密码:mìmǎ"),
-        correctAnswer = "为了,账号,安全,千万,不要,告诉,别人,密码",
-        illustrationRes = 0,
-        audioToSpeak = "为了账号安全，千万不要告诉别人密码。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Luring / offline",
+        sentenceWithBlank = "线下 (________)",
+        targetHanzi = "线下",
+        targetPinyin = "xiànxià",
+        correctAnswer = "xianxia",
+        keyboardKeys = listOf("x", "i", "a", "n", "e", "o", "u", "g", "h", "s", "t", "l"),
+        audioToSpeak = "线下"
     ),
 
     Exercise(
         id = "u76_s2_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "请 输入 您 的 账号 密码 再 点击 登录 。",
-        targetPinyin = "Qǐng shūrù nín de zhànghào mìmǎ zài diǎnjī dēnglù .",
-        targetTranslation = "Harap masukkan kata sandi akun Anda lalu klik tombol masuk.",
-        correctAnswer = "Qǐng shūrù nín de zhànghào mìmǎ zài diǎnjī dēnglù .\n请 输入 您 的 账号 密码 再 点击 登录 。",
+        targetHanzi = "妈妈 喜欢 网购。",
+        targetPinyin = "Māma xǐhuan wǎnggòu.",
+        targetTranslation = "Ibu suka belanja daring.",
+        correctAnswer = "Ibu suka belanja daring.",
+        audioToSpeak = "妈妈喜欢网购。",
         options = listOf(
-            "Qǐng shūrù nín de zhànghào mìmǎ zài diǎnjī dēnglù .\n请 输入 您 的 账号 密码 再 点击 登录 。",
-            "Qǐng shōushi hǎo nín de suíshēn xíngli zhǔnbèi xiàchē .\n请 收拾 好 您 的 随身 行李 准备 下车 。",
-            "Qǐng dǎkāi kètīng chuānghu ràng shìnèi bǎochí tōngfēng .\n请 打开 客厅 窗户 让 室内 保持 通风 。"
-        ),
-        audioToSpeak = "请输入您的账号密码再点击登录。"
+            "Ibu suka belanja daring.",
+            "Toko ini memiliki kegiatan luring.",
+            "Banyak anak muda suka belanja secara daring.",
+            "Saya menerima sebuah pesan singkat."
+        )
     ),
 
     Exercise(
         id = "u76_s2_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "密码",
-        targetPinyin = "mìmǎ",
-        targetTranslation = "kata sandi",
-        correctAnswer = "kata sandi",
-        audioToSpeak = "密码",
-        pictureOptions = listOf(
-            PictureOption("u76_s2_p1_opt7_1", "kata sandi", "", R.drawable.art_edu_exam_test, true),
-            PictureOption("u76_s2_p1_opt7_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u76_s2_p1_opt7_3", "dingin", "", R.drawable.art_weather_cold, false),
-            PictureOption("u76_s2_p1_opt7_4", "kereta", "", R.drawable.art_trans_train, false)
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "我们 今天 线上 上课。",
+        targetPinyin = "Wǒmen jīntiān xiànshàng shàngkè.",
+        targetTranslation = "Hari ini kita belajar secara daring.",
+        correctAnswer = "Hari ini kita belajar secara daring.",
+        illustrationRes = 0,
+        audioToSpeak = "我们今天线上上课。",
+        options = listOf(
+            "Hari ini kita belajar secara daring.",
+            "Ini berita bagus!",
+            "Silakan tulis informasi pribadimu.",
+            "Dia mengirim pesan singkat kepada saya."
         )
     ),
 
     Exercise(
         id = "u76_s2_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "kata sandi / password",
-        sentenceWithBlank = "密码 (________)",
-        targetHanzi = "密码",
-        targetPinyin = "mìmǎ",
-        correctAnswer = "mima",
-        keyboardKeys = listOf("m", "i", "a", "e", "o", "u", "b", "d", "g", "h", "j", "l"),
-        audioToSpeak = "密码"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Ibu suka belanja daring.",
+        targetHanzi = "妈妈 喜欢 网购。",
+        targetPinyin = "Māma xǐhuan wǎnggòu.",
+        wordChips = listOf("妈妈:Māma", "喜欢:xǐhuan", "网购。:wǎnggòu."),
+        correctAnswer = "妈妈,喜欢,网购。",
+        illustrationRes = 0,
+        audioToSpeak = "妈妈喜欢网购。"
     ),
 
     Exercise(
         id = "u76_s2_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Saya sudah menghubungkan komputer ke jaringan nirkabel kantor.",
-        targetHanzi = "我 已经 把 电脑 连 上 公司 网络 了",
-        targetPinyin = "Wǒ yǐjīng bǎ diànnǎo lián shàng gōngsī wǎngluò le",
-        wordChips = listOf("我:Wǒ", "已经:yǐjīng", "把:bǎ", "电脑:diànnǎo", "连:lián", "上:shàng", "公司:gōngsī", "网络:wǎngluò", "了:le"),
-        correctAnswer = "我,已经,把,电脑,连,上,公司,网络,了",
-        audioToSpeak = "我已经把电脑连上公司网络了。"
-    ),
-
-    Exercise(
-        id = "u76_s2_p1_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u76_s2_p1_m10_1", "连", "lián", "bahkan / menghubungkan"),
-            MatchPairItem("u76_s2_p1_m10_2", "密码", "mìmǎ", "kata sandi"),
-            MatchPairItem("u76_s2_p1_m10_3", "输入", "shūrù", "memasukkan / mengetik"),
-            MatchPairItem("u76_s2_p1_m10_4", "登录", "dēnglù", "masuk / login")
-        )
+        targetTranslation = "Hari ini kita belajar secara daring.",
+        targetHanzi = "我们 今天 线上 上课。",
+        targetPinyin = "Wǒmen jīntiān xiànshàng shàngkè.",
+        wordChips = listOf("我们:Wǒmen", "今天:jīntiān", "线上:xiànshàng", "上课。:shàngkè."),
+        correctAnswer = "我们,今天,线上,上课。",
+        audioToSpeak = "我们今天线上上课。"
     )
 )
 
@@ -156,29 +145,34 @@ val bab76Stage2Part2Exercises = listOf(
         id = "u76_s2_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "视频",
-        targetPinyin = "shìpín",
-        targetTranslation = "video / klip video",
-        correctAnswer = "video / klip video",
-        audioToSpeak = "视频",
+        targetHanzi = "线下",
+        targetPinyin = "xiànxià",
+        targetTranslation = "Luring / offline",
+        correctAnswer = "Luring / offline",
+        audioToSpeak = "线下",
         pictureOptions = listOf(
-            PictureOption("u76_s2_p2_opt1_1", "video / klip video", "", R.drawable.art_digi_camera, true),
-            PictureOption("u76_s2_p2_opt1_2", "makan", "", R.drawable.art_action_eat, false),
-            PictureOption("u76_s2_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u76_s2_p2_opt1_4", "stasiun", "", R.drawable.art_trans_train_station, false)
+            PictureOption("u76_s2_p2_opt1_1", "Luring / offline", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u76_s2_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u76_s2_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u76_s2_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
 
     Exercise(
         id = "u76_s2_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Video pembelajaran bahasa Mandarin ini penjelasannya jelas dan menarik.",
-        targetHanzi = "这段 汉语 教学 视频 讲解 得 清楚 又 有趣",
-        targetPinyin = "Zhèduàn Hànyǔ jiàoxué shìpín jiǎngjiě de qīngchu yòu yǒuqù",
-        wordChips = listOf("这段:Zhèduàn", "汉语:Hànyǔ", "教学:jiàoxué", "视频:shìpín", "讲解:jiǎngjiě", "得:de", "清楚:qīngchu", "又:yòu", "有趣:yǒuqù"),
-        correctAnswer = "这段,汉语,教学,视频,讲解,得,清楚,又,有趣",
-        audioToSpeak = "这段汉语教学视频讲解得清楚又有趣。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "网购",
+        targetPinyin = "wǎnggòu",
+        targetTranslation = "Belanja daring",
+        correctAnswer = "Belanja daring",
+        audioToSpeak = "网购",
+        pictureOptions = listOf(
+            PictureOption("u76_s2_p2_opt2_1", "Belanja daring", "", R.drawable.art_etq_bow, true),
+            PictureOption("u76_s2_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u76_s2_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u76_s2_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
     ),
 
     Exercise(
@@ -187,10 +181,9 @@ val bab76Stage2Part2Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u76_s2_p2_m3_1", "视频", "shìpín", "video / klip video"),
-            MatchPairItem("u76_s2_p2_m3_2", "数字", "shùzì", "angka / digital"),
-            MatchPairItem("u76_s2_p2_m3_3", "通话", "tōnghuà", "panggilan"),
-            MatchPairItem("u76_s2_p2_m3_4", "时代", "shídài", "zaman / era")
+            MatchPairItem("u76_s2_p2_m3_1", "线上", "xiànshàng", "Daring / online"),
+            MatchPairItem("u76_s2_p2_m3_2", "线下", "xiànxià", "Luring / offline"),
+            MatchPairItem("u76_s2_p2_m3_3", "网购", "wǎnggòu", "Belanja daring")
         )
     ),
 
@@ -198,96 +191,85 @@ val bab76Stage2Part2Exercises = listOf(
         id = "u76_s2_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "video / klip video",
-        sentenceWithBlank = "视频 (________)",
-        targetHanzi = "视频",
-        targetPinyin = "shìpín",
-        correctAnswer = "shipin",
-        keyboardKeys = listOf("s", "h", "i", "p", "n", "a", "e", "o", "u", "b", "d", "g"),
-        audioToSpeak = "视频"
+        targetTranslation = "Luring / offline",
+        sentenceWithBlank = "线下 (________)",
+        targetHanzi = "线下",
+        targetPinyin = "xiànxià",
+        correctAnswer = "xianxia",
+        keyboardKeys = listOf("x", "i", "a", "n", "e", "o", "u", "g", "h", "s", "t", "l"),
+        audioToSpeak = "线下"
     ),
 
     Exercise(
         id = "u76_s2_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Di era digital, teknologi komputer hadir di setiap bidang kehidupan.",
-        targetHanzi = "在 数字 时代 电脑 技术 深入 生活 各个 领域",
-        targetPinyin = "Zài shùzì shídài diànnǎo jìshù shēnrù shēnghuó gègè lǐngyù",
-        wordChips = listOf("在:Zài", "数字:shùzì", "时代:shídài", "电脑:diànnǎo", "技术:jìshù", "深入:shēnrù", "生活:shēnghuó", "各个:gègè", "领域:lǐngyù"),
-        correctAnswer = "在,数字,时代,电脑,技术,深入,生活,各个,领域",
-        illustrationRes = 0,
-        audioToSpeak = "在数字时代，电脑技术深入生活各个领域。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Belanja daring",
+        sentenceWithBlank = "网购 (________)",
+        targetHanzi = "网购",
+        targetPinyin = "wǎnggòu",
+        correctAnswer = "wanggou",
+        keyboardKeys = listOf("w", "a", "n", "g", "o", "u", "e", "i", "h", "s", "t", "l"),
+        audioToSpeak = "网购"
     ),
 
     Exercise(
         id = "u76_s2_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "每到 周末 我 都 会 跟 父母 视频 通话 。",
-        targetPinyin = "Měidào zhōumò wǒ dōu huì gēn fùmǔ shìpín tōnghuà .",
-        targetTranslation = "Setiap akhir pekan saya melakukan panggilan video dengan orang tua.",
-        correctAnswer = "Měidào zhōumò wǒ dōu huì gēn fùmǔ shìpín tōnghuà .\n每到 周末 我 都 会 跟 父母 视频 通话 。",
+        targetHanzi = "这个 店 有 线下 活动。",
+        targetPinyin = "Zhège diàn yǒu xiànxià huódòng.",
+        targetTranslation = "Toko ini memiliki kegiatan luring.",
+        correctAnswer = "Toko ini memiliki kegiatan luring.",
+        audioToSpeak = "这个店有线下活动。",
         options = listOf(
-            "Měidào zhōumò wǒ dōu huì gēn fùmǔ shìpín tōnghuà .\n每到 周末 我 都 会 跟 父母 视频 通话 。",
-            "Měidào xiàtiān wǒ dōu huì qù hǎibiān yóuyǒng fàngsōng .\n每到 夏天 我 都 会 去 海边 游泳 放松 。",
-            "Měidào zǎochen wǒ dōu huì hēbēi niúnǎi chī miànbāo .\n每到 早晨 我 都 会 喝杯 牛奶 吃 面包 。"
-        ),
-        audioToSpeak = "每到周末我都会跟父母视频通话。"
+            "Toko ini memiliki kegiatan luring.",
+            "Banyak anak muda suka belanja secara daring.",
+            "Saya menerima sebuah pesan singkat.",
+            "Ini berita bagus!"
+        )
     ),
 
     Exercise(
         id = "u76_s2_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "数字",
-        targetPinyin = "shùzì",
-        targetTranslation = "angka / digital",
-        correctAnswer = "angka / digital",
-        audioToSpeak = "数字",
-        pictureOptions = listOf(
-            PictureOption("u76_s2_p2_opt7_1", "angka / digital", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u76_s2_p2_opt7_2", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u76_s2_p2_opt7_3", "panas", "", R.drawable.art_weather_hot, false),
-            PictureOption("u76_s2_p2_opt7_4", "jam tangan", "", R.drawable.art_acc_wristwatch, false)
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "很多 年轻人 喜欢 线上 网购。",
+        targetPinyin = "Hěnduō niánqīngrén xǐhuan xiànshàng wǎnggòu.",
+        targetTranslation = "Banyak anak muda suka belanja secara daring.",
+        correctAnswer = "Banyak anak muda suka belanja secara daring.",
+        illustrationRes = 0,
+        audioToSpeak = "很多年轻人喜欢线上网购。",
+        options = listOf(
+            "Banyak anak muda suka belanja secara daring.",
+            "Silakan tulis informasi pribadimu.",
+            "Dia mengirim pesan singkat kepada saya.",
+            "Di sini tidak ada sinyal."
         )
     ),
 
     Exercise(
         id = "u76_s2_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "angka / digital",
-        sentenceWithBlank = "数字 (________)",
-        targetHanzi = "数字",
-        targetPinyin = "shùzì",
-        correctAnswer = "shuzi",
-        keyboardKeys = listOf("s", "h", "u", "z", "i", "a", "e", "o", "b", "d", "g", "j"),
-        audioToSpeak = "数字"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Toko ini memiliki kegiatan luring.",
+        targetHanzi = "这个 店 有 线下 活动。",
+        targetPinyin = "Zhège diàn yǒu xiànxià huódòng.",
+        wordChips = listOf("这个:Zhège", "店:diàn", "有:yǒu", "线下:xiànxià", "活动。:huódòng."),
+        correctAnswer = "这个,店,有,线下,活动。",
+        illustrationRes = 0,
+        audioToSpeak = "这个店有线下活动。"
     ),
 
     Exercise(
         id = "u76_s2_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Kata sandi yang kuat sebaiknya menggabungkan huruf dan angka.",
-        targetHanzi = "安全 的 密码 最好 由 字母 和 数字 组成",
-        targetPinyin = "Ānquán de mìmǎ zuìhǎo yóu zìmǔ hé shùzì zǔchéng",
-        wordChips = listOf("安全:Ānquán", "的:de", "密码:mìmǎ", "最好:zuìhǎo", "由:yóu", "字母:zìmǔ", "和:hé", "数字:shùzì", "组成:zǔchéng"),
-        correctAnswer = "安全,的,密码,最好,由,字母,和,数字,组成",
-        audioToSpeak = "安全的密码最好由字母和数字组成。"
-    ),
-
-    Exercise(
-        id = "u76_s2_p2_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u76_s2_p2_m10_1", "连", "lián", "bahkan / hubungkan"),
-            MatchPairItem("u76_s2_p2_m10_2", "密码", "mìmǎ", "kata sandi"),
-            MatchPairItem("u76_s2_p2_m10_3", "视频", "shìpín", "video"),
-            MatchPairItem("u76_s2_p2_m10_4", "数字", "shùzì", "angka / digital")
-        )
+        targetTranslation = "Banyak anak muda suka belanja secara daring.",
+        targetHanzi = "很多 年轻人 喜欢 线上 网购。",
+        targetPinyin = "Hěnduō niánqīngrén xǐhuan xiànshàng wǎnggòu.",
+        wordChips = listOf("很多:Hěnduō", "年轻人:niánqīngrén", "喜欢:xǐhuan", "线上:xiànshàng", "网购。:wǎnggòu."),
+        correctAnswer = "很多,年轻人,喜欢,线上,网购。",
+        audioToSpeak = "很多年轻人喜欢线上网购。"
     )
 )
