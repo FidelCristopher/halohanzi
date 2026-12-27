@@ -3488,6 +3488,198 @@ val hsk5UnitsPart2: List<UnitCourse> by lazy {
                     exercisesPart2 = bab181Stage5Part2Exercises
                 )
             )
+        ),
+        UnitCourse(
+            id = "unit_182",
+            unitNumber = 182,
+            title = "Kata Penghubung, Transisi & Kohesi Paragraf",
+            subtitle = "Konjungsi lanjutan, kalau tidak, sehingga, berulang kali, menghubungkan, bagaimana kalau, serta, dan oleh karena itu HSK 5",
+            bannerTitle = "Kohesi & Transisi",
+            emoji = "🔀",
+            level = "Level 182 (HSK 5)",
+            story = stories.getOrElse(181) { stories.first() },
+            nodes = listOf(
+                PathNode("u182_n1", "Simpan, Kalau Tidak & Sehingga", Color(0xFF0E7490), NodeIconType.CAP, isCompleted = false, lessonId = "u182_l1"),
+                PathNode("u182_n2", "Berulang, Salin & Ataupun", Color(0xFF0E7490), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u182_l2"),
+                PathNode("u182_n3", "Serta, Kategori & Hubungkan", Color(0xFF0E7490), NodeIconType.CAP, isCompleted = false, lessonId = "u182_l3"),
+                PathNode("u182_n4", "Utus, Sama & Sekilas", Color(0xFF0E7490), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u182_l4"),
+                PathNode("u182_n5", "Bagaimana Kalau & Oleh Karena Itu", Color(0xFF0E7490), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u182_l5"),
+                PathNode("u182_n6", "Kuis Cerita Bab 182", Color(0xFF0E7490), NodeIconType.BOOK, isCompleted = false, lessonId = "u182_l1"),
+                PathNode("u182_n7", "Review & Checkpoint Bab 182", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u182_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u182_l1",
+                    title = "Mempertahankan, Kalau Tidak, Sehingga & Mendorong",
+                    subtitle = "Kosakata 保留, 不然, 从而, dan 带动",
+                    grammarNote = "Kohesi sebab-akibat: 保留 (bǎoliú - mempertahankan/menyimpan), 不然 (bùrán - kalau tidak), 从而 (cóng'ér - sehingga), 带动 (dàidòng - mendorong/menggerakkan).",
+                    newWords = listOf(
+                        Word("w182_1", "保留", "bǎoliú", "Mempertahankan / menyimpan", "Kerja", "请保留好购物小票，方便以后退换。", "Qǐng bǎoliú hǎo gòuwù xiǎopiào, fāngbiàn yǐhòu tuìhuàn.", "Tolong simpan baik-baik struk belanja agar mudah jika nanti ingin menukar."),
+                        Word("w182_2", "不然", "bùrán", "Kalau tidak", "Hubung", "我们得抓紧出发了，不然路上会很堵。", "Wǒmen děi zhuājǐn chūfā le, bùrán lùshàng huì hěn dǔ.", "Kita harus segera berangkat, kalau tidak di jalan akan sangat macet."),
+                        Word("w182_3", "从而", "cóng'ér", "Sehingga / dengan demikian", "Hubung", "他改进了工作流程，从而大大节省了时间。", "Tā gǎijìn le gōngzuò liúchéng, cóng'ér dàdà jiéshěng le shíjiān.", "Ia menyempurnakan alur kerja sehingga menghemat banyak waktu."),
+                        Word("w182_4", "带动", "dàidòng", "Mendorong / menggerakkan", "Kerja", "旅游业的发展带动了当地餐饮和住宿。", "Lǚyóuyè de fāzhǎn dàidòng le dāngdì cānyǐn hé zhùsù.", "Perkembangan pariwisata mendorong sektor kuliner dan penginapan setempat.")
+                    ),
+                    exercises = bab182Stage1Part1Exercises,
+                    exercisesPart1 = bab182Stage1Part1Exercises,
+                    exercisesPart2 = bab182Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u182_l2",
+                    title = "Memindahkan, Berulang Kali, Menyalin & Ataupun",
+                    subtitle = "Kosakata 调(diào), 反复, 复制, dan 或是",
+                    grammarNote = "Variasi & pengulangan: 调 (diào - memindahkan/nada), 反复 (fǎnfù - berulang kali), 复制 (fùzhì - menyalin), 或是 (huòshì - ataupun).",
+                    newWords = listOf(
+                        Word("w182_5", "调", "diào", "Memindahkan / nada", "Kerja / Benda", "下个月他将被调到上海分公司工作。", "Xiàgèyuè tā jiāng bèi diào dào Shànghǎi fēngōngsī gōngzuò.", "Bulan depan ia akan dipindahkan bekerja ke cabang Shanghai."),
+                        Word("w182_6", "反复", "fǎnfù", "Berulang kali", "Keterangan", "这篇演讲稿我已经反复修改了好几遍。", "Zhè piān yǎnjiǎnggǎo wǒ yǐjīng fǎnfù xiūgǎi le hǎo jǐ biàn.", "Naskah pidato ini sudah saya revisi berulang kali beberapa kali."),
+                        Word("w182_7", "复制", "fùzhì", "Menyalin", "Kerja", "你可以直接复制这段链接发给朋友。", "Nǐ kěyǐ zhíjiē fùzhì zhè duàn liànjiē fā gěi péngyou.", "Kamu bisa langsung menyalin tautan ini dan mengirimkannya ke teman."),
+                        Word("w182_8", "或是", "huòshì", "Ataupun / atau", "Hubung", "周末我通常在家看书，或是去公园散步。", "Zhōumò wǒ tōngcháng zàijiā kànshū, huòshì qù gōngyuán sànbù.", "Akhir pekan saya biasanya membaca di rumah, ataupun jalan-jalan ke taman.")
+                    ),
+                    exercises = bab182Stage2Part1Exercises,
+                    exercisesPart1 = bab182Stage2Part1Exercises,
+                    exercisesPart2 = bab182Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u182_l3",
+                    title = "Serta, Mendekati, Kategori & Menghubungkan",
+                    subtitle = "Kosakata 及, 接近, 类, dan 连接",
+                    grammarNote = "Koneksi & klasifikasi: 及 (jí - serta/dan), 接近 (jiējìn - mendekati/hampir), 类 (lèi - jenis/kategori), 连接 (liánjiē - menghubungkan).",
+                    newWords = listOf(
+                        Word("w182_9", "及", "jí", "Serta / dan / mencapai", "Hubung", "请携带身份证及相关证明材料来办理。", "Qǐng xiédài shēnfènzhèng jí xiāngguān zhèngmíng cáiliào lái bànlǐ.", "Harap bawa KTP serta dokumen pendukung terkait untuk mengurusnya."),
+                        Word("w182_10", "接近", "jiējìn", "Mendekati / hampir", "Kerja", "现在已经接近中午了，我们先去吃午饭吧。", "Xiànzài yǐjīng jiējìn zhōngwǔ le, wǒmen xiān qù chī wǔfàn ba.", "Sekarang sudah mendekati tengah hari, ayo kita makan siang dulu."),
+                        Word("w182_11", "类", "lèi", "Jenis / kategori", "Benda / Satuan", "书店把图书分成了文学、科技等几大类。", "Shūdiàn bǎ túshū fēnchéng le wénxué, kējì děng jǐ dà lèi.", "Toko buku membagi buku menjadi beberapa kategori besar seperti sastra dan teknologi."),
+                        Word("w182_12", "连接", "liánjiē", "Menghubungkan", "Kerja", "这座大桥把河的两岸紧密地连接起来。", "Zhè zuò dàqiáo bǎ hé de liǎng'àn jǐnmì de liánjiē qǐlái.", "Jembatan besar ini menghubungkan kedua tepi sungai dengan erat.")
+                    ),
+                    exercises = bab182Stage3Part1Exercises,
+                    exercisesPart1 = bab182Stage3Part1Exercises,
+                    exercisesPart2 = bab182Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u182_l4",
+                    title = "Mengutus, Sama, Pasrah & Sekilas",
+                    subtitle = "Kosakata 派, 同, 无奈, dan 眼",
+                    grammarNote = "Relasi & ekspresi wacana: 派 (pài - mengutus/aliran), 同 (tóng - sama/bersama), 无奈 (wúnài - tak berdaya/pasrah), 眼 (yǎn - mata/sekilas).",
+                    newWords = listOf(
+                        Word("w182_13", "派", "pài", "Mengutus / aliran", "Kerja / Benda", "公司决定派小张去参加这次行业交流会。", "Gōngsī juédìng pài Xiǎozhāng qù cānjiā zhè cì hángyè jiāoliúhuì.", "Perusahaan memutuskan mengutus Xiao Zhang menghadiri forum industri ini."),
+                        Word("w182_14", "同", "tóng", "Sama / bersama", "Sifat / Depan", "虽然观点不同，但我们仍是好朋友。", "Suīrán guāndiǎn bùtóng, dàn wǒmen réng shì hǎo péngyou.", "Meskipun sudut pandang tidak sama, kami tetap teman baik."),
+                        Word("w182_15", "无奈", "wúnài", "Tak berdaya / pasrah", "Sifat", "车票卖完了，他只好无奈地改坐明天的车。", "Chēpiào mài wán le, tā zhǐhǎo wúnài de gǎi zuò míngtiān de chē.", "Tiket kereta habis terjual, ia terpaksa pasrah mengganti naik kereta besok."),
+                        Word("w182_16", "眼", "yǎn", "Mata / sekilas", "Benda / Satuan", "麻烦你帮我看一眼这份表格对不对。", "Máfan nǐ bāng wǒ kàn yì yǎn zhè fèn biǎogé duìbuduì.", "Boleh minta tolong lihat sekilas apakah formulir ini sudah benar?")
+                    ),
+                    exercises = bab182Stage4Part1Exercises,
+                    exercisesPart1 = bab182Stage4Part1Exercises,
+                    exercisesPart2 = bab182Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u182_l5",
+                    title = "Bagaimana Kalau, Kalau Bukan Karena, Serta & Oleh Karena Itu",
+                    subtitle = "Kosakata 要不, 要不是, 以及, dan 因而",
+                    grammarNote = "Konjungsi percakapan & formal: 要不 (yàobù - bagaimana kalau), 要不是 (yàobúshì - kalau bukan karena), 以及 (yǐjí - serta), 因而 (yīn'ér - oleh karena itu).",
+                    newWords = listOf(
+                        Word("w182_17", "要不", "yàobù", "Bagaimana kalau / atau", "Hubung", "外面下雨了，要不我们改天再去爬山吧。", "Wàimiàn xiàyǔ le, yàobù wǒmen gǎitiān zài qù páshān ba.", "Di luar turun hujan, bagaimana kalau kita lain hari saja mendaki gunungnya."),
+                        Word("w182_18", "要不是", "yàobúshì", "Kalau bukan karena", "Hubung", "要不是你及时提醒，我差点忘带护照了。", "Yàobúshì nǐ jíshí tíxǐng, wǒ chàdiǎn wàng dài hùzhào le.", "Kalau bukan karena kamu mengingatkan tepat waktu, saya hampir lupa bawa paspor."),
+                        Word("w182_19", "以及", "yǐjí", "Serta / dan juga", "Hubung", "这里适合散步、跑步以及周末家庭野餐。", "Zhèlǐ shìhé sànbù, pǎobù yǐjí zhōumò jiātíng yěcān.", "Di sini cocok untuk jalan santai, lari, serta piknik keluarga akhir pekan."),
+                        Word("w182_20", "因而", "yīn'ér", "Oleh karena itu / sehingga", "Hubung", "这家店菜品新鲜又实惠，因而回头客特别多。", "Zhè jiā diàn càipǐn xīnxiān yòu shíhuì, yīn'ér huítóukè tèbié duō.", "Kedai ini makanannya segar dan terjangkau, oleh karena itu pelanggannya sangat banyak.")
+                    ),
+                    exercises = bab182Stage5Part1Exercises,
+                    exercisesPart1 = bab182Stage5Part1Exercises,
+                    exercisesPart2 = bab182Stage5Part2Exercises
+                )
+            )
+        ),
+        UnitCourse(
+            id = "unit_183",
+            unitNumber = 183,
+            title = "Tindakan Kompleks, Interaksi & Penyelesaian",
+            subtitle = "Menjaga, menangani, turun tangan, membagikan, interaksi, menyesuaikan, memajukan, dan menyikapi HSK 5",
+            bannerTitle = "Aksi & Penyelesaian",
+            emoji = "🛠️",
+            level = "Level 183 (HSK 5)",
+            story = stories.getOrElse(182) { stories.first() },
+            nodes = listOf(
+                PathNode("u183_n1", "Menjaga, Berlanjut & Tangani", Color(0xFFB45309), NodeIconType.CAP, isCompleted = false, lessonId = "u183_l1"),
+                PathNode("u183_n2", "Kerjakan, Sikapi & Wajar", Color(0xFFB45309), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u183_l2"),
+                PathNode("u183_n3", "Interaksi, Ikat & Setel", Color(0xFFB45309), NodeIconType.CAP, isCompleted = false, lessonId = "u183_l3"),
+                PathNode("u183_n4", "Sesuaikan, Dorong & Utuh", Color(0xFFB45309), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u183_l4"),
+                PathNode("u183_n5", "Bergaul, Bertindak & Hadapi", Color(0xFFB45309), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u183_l5"),
+                PathNode("u183_n6", "Kuis Cerita Bab 183", Color(0xFFB45309), NodeIconType.BOOK, isCompleted = false, lessonId = "u183_l1"),
+                PathNode("u183_n7", "Review & Checkpoint Bab 183", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u183_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u183_l1",
+                    title = "Menjaga, Berlangsung Terus, Berada & Menangani",
+                    subtitle = "Kosakata 保持, 持续, 处(chǔ), dan 处理",
+                    grammarNote = "Konsistensi & solusi: 保持 (bǎochí - menjaga), 持续 (chíxù - berlangsung terus), 处 (chǔ - berada/bergaul), 处理 (chǔlǐ - menangani/menyelesaikan).",
+                    newWords = listOf(
+                        Word("w183_1", "保持", "bǎochí", "Menjaga / mempertahankan", "Kerja", "在图书馆看书时，请大家保持安静。", "Zài túshūguǎn kànshū shí, qǐng dàjiā bǎochí ānjìng.", "Saat membaca di perpustakaan, mohon semuanya menjaga ketenangan."),
+                        Word("w183_2", "持续", "chíxù", "Berlangsung terus", "Kerja", "这场精彩的音乐会持续了将近三个小时。", "Zhè chǎng jīngcǎi de yīnyuèhuì chíxù le jiāngjìn sān ge xiǎoshí.", "Konser musik yang memukau ini berlangsung hampir tiga jam."),
+                        Word("w183_3", "处", "chǔ", "Berada / bergaul", "Kerja", "即使处在困难时期，我们也不能轻言放弃。", "Jíshǐ chǔ zài kùnnan shíqī, wǒmen yě bùnéng qīngyán fàngqì.", "Meskipun berada di masa sulit, kita tidak boleh mudah menyerah."),
+                        Word("w183_4", "处理", "chǔlǐ", "Menangani / menyelesaikan", "Kerja", "他非常擅长处理各种突发情况。", "Tā fēicháng shàncháng chǔlǐ gèzhǒng tūfā qíngkuàng.", "Ia sangat mahir menangani berbagai situasi mendadak.")
+                    ),
+                    exercises = bab183Stage1Part1Exercises,
+                    exercisesPart1 = bab183Stage1Part1Exercises,
+                    exercisesPart2 = bab183Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u183_l2",
+                    title = "Mulai Mengerjakan, Memperlakukan, Membagikan & Wajar",
+                    subtitle = "Kosakata 动手, 对待, 分配, dan 合理",
+                    grammarNote = "Inisiatif & keadilan: 动手 (dòngshǒu - mulai mengerjakan sendiri), 对待 (duìdài - memperlakukan), 分配 (fēnpèi - membagikan), 合理 (hélǐ - wajar/masuk akal).",
+                    newWords = listOf(
+                        Word("w183_5", "动手", "dòngshǒu", "Mulai mengerjakan sendiri", "Kerja", "周末我喜欢自己动手做几道家常菜。", "Zhōumò wǒ xǐhuan zìjǐ dòngshǒu zuò jǐ dào jiāchángcài.", "Akhir pekan saya suka turun tangan sendiri memasak beberapa masakan rumahan."),
+                        Word("w183_6", "对待", "duìdài", "Memperlakukan / menyikapi", "Kerja", "她对待工作一直非常认真和细致。", "Tā duìdài gōngzuò yìzhí fēicháng rènzhēn hé xìzhì.", "Ia selalu menyikapi pekerjaan dengan sangat serius dan teliti."),
+                        Word("w183_7", "分配", "fēnpèi", "Membagikan / mengalokasikan", "Kerja", "组长合理地分配了每位成员的任务。", "Zǔzhǎng hélǐ de fēnpèi le měi wèi chéngyuán de rènwu.", "Ketua kelompok membagikan tugas setiap anggota secara wajar."),
+                        Word("w183_8", "合理", "hélǐ", "Wajar / masuk akal", "Sifat", "你提的这个建议非常合理，我完全赞成。", "Nǐ tí de zhège jiànyì fēicháng hélǐ, wǒ wánquán zànchéng.", "Saran yang kamu ajukan ini sangat masuk akal, saya sepenuhnya setuju.")
+                    ),
+                    exercises = bab183Stage2Part1Exercises,
+                    exercisesPart1 = bab183Stage2Part1Exercises,
+                    exercisesPart2 = bab183Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u183_l3",
+                    title = "Interaksi, Mengikat, Berturut-turut & Menyetel",
+                    subtitle = "Kosakata 互动, 系(jì), 连续, dan 调(tiáo)",
+                    grammarNote = "Aksi harian & keteraturan: 互动 (hùdòng - interaksi), 系 (jì - mengikat/memasang sabuk), 连续 (liánxù - berturut-turut), 调 (tiáo - menyetel/mengatur).",
+                    newWords = listOf(
+                        Word("w183_9", "互动", "hùdòng", "Interaksi / berinteraksi", "Kerja / Benda", "课堂上老师经常设计有趣的互动游戏。", "Kètáng shàng lǎoshī jīngcháng shèjì yǒuqù de hùdòng yóuxì.", "Di kelas guru sering merancang permainan interaktif yang menarik."),
+                        Word("w183_10", "系", "jì", "Mengikat / memasang (sabuk)", "Kerja", "上车后请大家系好安全带。", "Shàngchē hòu qǐng dàjiā jì hǎo ānquándài.", "Setelah naik mobil mohon semuanya memasang sabuk pengaman dengan baik."),
+                        Word("w183_11", "连续", "liánxù", "Berturut-turut", "Kerja / Keterangan", "他已经连续三年获得优秀员工称号了。", "Tā yǐjīng liánxù sān nián huòdé yōuxiù yuángōng chēnghào le.", "Ia sudah tiga tahun berturut-turut meraih gelar karyawan teladan."),
+                        Word("w183_12", "调", "tiáo", "Menyetel / mengatur", "Kerja", "请把手机屏幕的亮度调暗一点。", "Qǐng bǎ shǒujī píngmù de liàngdù tiáo àn yìdiǎn.", "Tolong atur kecerahan layar ponsel sedikit lebih redup.")
+                    ),
+                    exercises = bab183Stage3Part1Exercises,
+                    exercisesPart1 = bab183Stage3Part1Exercises,
+                    exercisesPart2 = bab183Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u183_l4",
+                    title = "Menyesuaikan, Mendorong, Memajukan & Utuh",
+                    subtitle = "Kosakata 调整, 推动, 推进, dan 完整",
+                    grammarNote = "Eksekusi proyek: 调整 (tiáozhěng - menyesuaikan), 推动 (tuīdòng - mendorong), 推进 (tuījìn - memajukan/menjalankan), 完整 (wánzhěng - utuh/lengkap).",
+                    newWords = listOf(
+                        Word("w183_13", "调整", "tiáozhěng", "Menyesuaikan", "Kerja", "根据最新反馈，我们及时调整了活动方案。", "Gēnjù zuìxīn fǎnkuì, wǒmen jíshí tiáozhěng le huódòng fāng'àn.", "Berdasarkan masukan terbaru, kami segera menyesuaikan rencana acara."),
+                        Word("w183_14", "推动", "tuīdòng", "Mendorong / memajukan", "Kerja", "科技创新正在不断推动社会向前发展。", "Kējì chuàngxīn zhèngzài búduàn tuīdòng shèhuì xiàngqián fāzhǎn.", "Inovasi teknologi terus mendorong masyarakat berkembang maju."),
+                        Word("w183_15", "推进", "tuījìn", "Memajukan / menjalankan", "Kerja", "各项准备工作正按照计划稳步推进。", "Gèxiàng zhǔnbèi gōngzuò zhèng ànzhào jìhuà wěnbù tuījìn.", "Berbagai pekerjaan persiapan sedang berjalan maju dengan mantap sesuai rencana."),
+                        Word("w183_16", "完整", "wánzhěng", "Utuh / lengkap", "Sifat", "请填写完整的个人信息后再点击提交。", "Qǐng tiánxiě wánzhěng de gèrén xìnxī hòu zài diǎnjī tíjiāo.", "Silakan isi data pribadi secara lengkap lalu klik kirim.")
+                    ),
+                    exercises = bab183Stage4Part1Exercises,
+                    exercisesPart1 = bab183Stage4Part1Exercises,
+                    exercisesPart2 = bab183Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u183_l5",
+                    title = "Mempertahankan, Bergaul, Bertindak & Menghadapi",
+                    subtitle = "Kosakata 维持, 相处, 行动, dan 应对",
+                    grammarNote = "Ketangguhan & relasi: 维持 (wéichí - mempertahankan), 相处 (xiāngchǔ - bergaul), 行动 (xíngdòng - bertindak), 应对 (yìngduì - menghadapi/menyikapi).",
+                    newWords = listOf(
+                        Word("w183_17", "维持", "wéichí", "Mempertahankan / menjaga", "Kerja", "志愿者们在现场耐心地维持着排队秩序。", "Zhìyuànzhě men zài xiànchǎng nàixīn de wéichí zhe páiduì zhìxù.", "Para sukarelawan dengan sabar menjaga ketertiban antrean di lokasi."),
+                        Word("w183_18", "相处", "xiāngchǔ", "Bergaul / hidup berdampingan", "Kerja", "同事之间互相尊重，才能融洽相处。", "Tóngshì zhījiān hùxiāng zūnzhòng, cái néng róngqià xiāngchǔ.", "Antar rekan kerja saling menghormati baru bisa bergaul dengan harmonis."),
+                        Word("w183_19", "行动", "xíngdòng", "Bertindak / tindakan", "Kerja / Benda", "想到好主意就立刻付诸行动吧！", "Xiǎngdào hǎo zhǔyi jiù lìkè fùzhū xíngdòng ba!", "Begitu terpikir ide bagus, langsung wujudkan dalam tindakan!"),
+                        Word("w183_20", "应对", "yìngduì", "Menghadapi / menyikapi", "Kerja", "面对突发的变化，团队沉着冷静地应对。", "Miànduì tūfā de biànhuà, tuánduì chénzhuó lěngjìng de yìngduì.", "Menghadapi perubahan mendadak, tim menyikapinya dengan tenang dan mantap.")
+                    ),
+                    exercises = bab183Stage5Part1Exercises,
+                    exercisesPart1 = bab183Stage5Part1Exercises,
+                    exercisesPart2 = bab183Stage5Part2Exercises
+                )
+            )
         )
     )
 }
