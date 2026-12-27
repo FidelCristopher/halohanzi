@@ -1,0 +1,243 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.Exercise
+import com.example.chineselearning.data.model.ExerciseType
+import com.example.chineselearning.data.model.MatchPairItem
+import com.example.chineselearning.data.model.PictureOption
+
+val bab176Stage7Part1Exercises = listOf(
+    Exercise(
+        id = "u176_s7_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "先进",
+        targetPinyin = "xiānjìn",
+        targetTranslation = "maju, canggih",
+        correctAnswer = "maju, canggih",
+        audioToSpeak = "先进",
+        pictureOptions = listOf(
+            PictureOption("u176_s7_p1_opt1_1", "maju, canggih", "", R.drawable.art_rel_couple, true),
+            PictureOption("u176_s7_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u176_s7_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u176_s7_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
+
+    Exercise(
+        id = "u176_s7_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "把握",
+        targetPinyin = "bǎwò",
+        targetTranslation = "memegang",
+        correctAnswer = "memegang",
+        audioToSpeak = "把握",
+        pictureOptions = listOf(
+            PictureOption("u176_s7_p1_opt2_1", "memegang", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u176_s7_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u176_s7_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u176_s7_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
+
+    Exercise(
+        id = "u176_s7_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u176_s7_p1_m3_1", "先进", "xiānjìn", "maju, canggih"),
+            MatchPairItem("u176_s7_p1_m3_2", "把握", "bǎwò", "memegang")
+        )
+    ),
+
+    Exercise(
+        id = "u176_s7_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "maju, canggih",
+        sentenceWithBlank = "先进 (________)",
+        targetHanzi = "先进",
+        targetPinyin = "xiānjìn",
+        correctAnswer = "xianjin",
+        keyboardKeys = listOf("x", "i", "a", "n", "j", "e", "o", "u", "g", "h", "s", "t"),
+        audioToSpeak = "先进"
+    ),
+
+    Exercise(
+        id = "u176_s7_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "memegang",
+        sentenceWithBlank = "把握 (________)",
+        targetHanzi = "把握",
+        targetPinyin = "bǎwò",
+        correctAnswer = "bawo",
+        keyboardKeys = listOf("b", "a", "w", "o", "e", "i", "u", "n", "g", "h", "s", "t"),
+        audioToSpeak = "把握"
+    ),
+
+    Exercise(
+        id = "u176_s7_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这 种 手机 很 先进。",
+        targetPinyin = "Zhè zhǒng shǒujī hěn xiānjìn.",
+        targetTranslation = "Ponsel jenis ini sangat canggih.",
+        correctAnswer = "Ponsel jenis ini sangat canggih.",
+        audioToSpeak = "这种手机很先进。",
+        options = listOf(
+            "Ponsel jenis ini sangat canggih.",
+            "Cepat atau lambat kamu akan mengerti hal ini.",
+            "Saya mendadak ada urusan.",
+            "Kamu boleh datang kapan saja."
+        )
+    ),
+
+    Exercise(
+        id = "u176_s7_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "我 很 有 把握。",
+        targetPinyin = "Wǒ hěn yǒu bǎwò.",
+        targetTranslation = "Saya sangat yakin.",
+        correctAnswer = "Saya sangat yakin.",
+        illustrationRes = 0,
+        audioToSpeak = "我很有把握。",
+        options = listOf(
+            "Saya sangat yakin.",
+            "Ia berturut-turut pernah pergi ke tiga kota.",
+            "Ponsel jenis ini sangat canggih.",
+            "Kita harus memegang kesempatan ini dengan baik."
+        )
+    ),
+
+    Exercise(
+        id = "u176_s7_p1_q8",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Ponsel jenis ini sangat canggih.",
+        targetHanzi = "这 种 手机 很 先进。",
+        targetPinyin = "Zhè zhǒng shǒujī hěn xiānjìn.",
+        wordChips = listOf("这:Zhè", "种:zhǒng", "手机:shǒujī", "很:hěn", "先进。:xiānjìn."),
+        correctAnswer = "这,种,手机,很,先进。",
+        illustrationRes = 0,
+        audioToSpeak = "这种手机很先进。"
+    ),
+
+    Exercise(
+        id = "u176_s7_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Susun kalimat berikut",
+        targetTranslation = "Saya sangat yakin.",
+        targetHanzi = "我 很 有 把握。",
+        targetPinyin = "Wǒ hěn yǒu bǎwò.",
+        wordChips = listOf("我:Wǒ", "很:hěn", "有:yǒu", "把握。:bǎwò."),
+        correctAnswer = "我,很,有,把握。",
+        audioToSpeak = "我很有把握。"
+    )
+)
+
+val bab176Stage7Part2Exercises = listOf(
+    Exercise(
+        id = "u176_s7_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "把握",
+        targetPinyin = "bǎwò",
+        targetTranslation = "memegang",
+        correctAnswer = "memegang",
+        audioToSpeak = "把握",
+        pictureOptions = listOf(
+            PictureOption("u176_s7_p2_opt1_1", "memegang", "", R.drawable.art_fam_home, true),
+            PictureOption("u176_s7_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u176_s7_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u176_s7_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+        )
+    ),
+
+    Exercise(
+        id = "u176_s7_p2_q2",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u176_s7_p2_m2_1", "先进", "xiānjìn", "maju, canggih"),
+            MatchPairItem("u176_s7_p2_m2_2", "把握", "bǎwò", "memegang")
+        )
+    ),
+
+    Exercise(
+        id = "u176_s7_p2_q3",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "memegang",
+        sentenceWithBlank = "把握 (________)",
+        targetHanzi = "把握",
+        targetPinyin = "bǎwò",
+        correctAnswer = "bawo",
+        keyboardKeys = listOf("b", "a", "w", "o", "e", "i", "u", "n", "g", "h", "s", "t"),
+        audioToSpeak = "把握"
+    ),
+
+    Exercise(
+        id = "u176_s7_p2_q4",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我们 要 把握 好 这次 机会。",
+        targetPinyin = "Wǒmen yào bǎwò hǎo zhècì jīhuì.",
+        targetTranslation = "Kita harus memegang kesempatan ini dengan baik.",
+        correctAnswer = "Kita harus memegang kesempatan ini dengan baik.",
+        audioToSpeak = "我们要把握好这次机会。",
+        options = listOf(
+            "Kita harus memegang kesempatan ini dengan baik.",
+            "Saya mendadak ada urusan.",
+            "Kamu boleh datang kapan saja.",
+            "Sebelum datang, tolong beri tahu saya sebelumnya."
+        )
+    ),
+
+    Exercise(
+        id = "u176_s7_p2_q5",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "那家 医院 的 设备 很 先进。",
+        targetPinyin = "Nàjiā yīyuàn de shèbèi hěn xiānjìn.",
+        targetTranslation = "Peralatan rumah sakit itu sangat canggih.",
+        correctAnswer = "Peralatan rumah sakit itu sangat canggih.",
+        illustrationRes = 0,
+        audioToSpeak = "那家医院的设备很先进。",
+        options = listOf(
+            "Peralatan rumah sakit itu sangat canggih.",
+            "Ponsel jenis ini sangat canggih.",
+            "Saya sangat yakin.",
+            "Kita harus memegang kesempatan ini dengan baik."
+        )
+    ),
+
+    Exercise(
+        id = "u176_s7_p2_q6",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Kita harus memegang kesempatan ini dengan baik.",
+        targetHanzi = "我们 要 把握 好 这次 机会。",
+        targetPinyin = "Wǒmen yào bǎwò hǎo zhècì jīhuì.",
+        wordChips = listOf("我们:Wǒmen", "要:yào", "把握:bǎwò", "好:hǎo", "这次:zhècì", "机会。:jīhuì."),
+        correctAnswer = "我们,要,把握,好,这次,机会。",
+        illustrationRes = 0,
+        audioToSpeak = "我们要把握好这次机会。"
+    ),
+
+    Exercise(
+        id = "u176_s7_p2_q7",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Susun kalimat berikut",
+        targetTranslation = "Peralatan rumah sakit itu sangat canggih.",
+        targetHanzi = "那家 医院 的 设备 很 先进。",
+        targetPinyin = "Nàjiā yīyuàn de shèbèi hěn xiānjìn.",
+        wordChips = listOf("那家:Nàjiā", "医院:yīyuàn", "的:de", "设备:shèbèi", "很:hěn", "先进。:xiānjìn."),
+        correctAnswer = "那家,医院,的,设备,很,先进。",
+        audioToSpeak = "那家医院的设备很先进。"
+    )
+)

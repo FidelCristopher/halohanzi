@@ -11,16 +11,16 @@ val bab166Stage5Part1Exercises = listOf(
         id = "u166_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "社区",
-        targetPinyin = "shèqū",
-        targetTranslation = "komunitas / permukiman",
-        correctAnswer = "komunitas / permukiman",
-        audioToSpeak = "社区",
+        targetHanzi = "设施",
+        targetPinyin = "shèshī",
+        targetTranslation = "Fasilitas",
+        correctAnswer = "Fasilitas",
+        audioToSpeak = "设施",
         pictureOptions = listOf(
-            PictureOption("u166_s5_p1_opt1_1", "komunitas / permukiman", "", R.drawable.art_rel_neighbor, true),
-            PictureOption("u166_s5_p1_opt1_2", "jam dinding", "", R.drawable.art_time_clock, false),
-            PictureOption("u166_s5_p1_opt1_3", "musik", "", R.drawable.art_digi_music_sing, false),
-            PictureOption("u166_s5_p1_opt1_4", "wisata", "", R.drawable.art_tour_travel, false)
+            PictureOption("u166_s5_p1_opt1_1", "Fasilitas", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u166_s5_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u166_s5_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u166_s5_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
 
@@ -28,16 +28,16 @@ val bab166Stage5Part1Exercises = listOf(
         id = "u166_s5_p1_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "设施",
-        targetPinyin = "shèshī",
-        targetTranslation = "fasilitas",
-        correctAnswer = "fasilitas",
-        audioToSpeak = "设施",
+        targetHanzi = "措施",
+        targetPinyin = "cuòshī",
+        targetTranslation = "Langkah / tindakan",
+        correctAnswer = "Langkah / tindakan",
+        audioToSpeak = "措施",
         pictureOptions = listOf(
-            PictureOption("u166_s5_p1_opt2_1", "fasilitas", "", R.drawable.art_edu_school, true),
-            PictureOption("u166_s5_p1_opt2_2", "makan", "", R.drawable.art_action_eat, false),
-            PictureOption("u166_s5_p1_opt2_3", "mata uang yuan", "", R.drawable.art_yuan_currency, false),
-            PictureOption("u166_s5_p1_opt2_4", "cuaca panas", "", R.drawable.art_weather_hot, false)
+            PictureOption("u166_s5_p1_opt2_1", "Langkah / tindakan", "", R.drawable.art_etq_bow, true),
+            PictureOption("u166_s5_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u166_s5_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u166_s5_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
 
@@ -47,10 +47,9 @@ val bab166Stage5Part1Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u166_s5_p1_m3_1", "社区", "shèqū", "komunitas / permukiman"),
-            MatchPairItem("u166_s5_p1_m3_2", "设施", "shèshī", "fasilitas"),
-            MatchPairItem("u166_s5_p1_m3_3", "乡", "xiāng", "desa / kampung"),
-            MatchPairItem("u166_s5_p1_m3_4", "乡村", "xiāngcūn", "pedesaan")
+            MatchPairItem("u166_s5_p1_m3_1", "设施", "shèshī", "Fasilitas"),
+            MatchPairItem("u166_s5_p1_m3_2", "措施", "cuòshī", "Langkah / tindakan"),
+            MatchPairItem("u166_s5_p1_m3_3", "臭", "chòu", "Bau / berbau tidak sedap")
         )
     ),
 
@@ -58,96 +57,86 @@ val bab166Stage5Part1Exercises = listOf(
         id = "u166_s5_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "komunitas / permukiman",
-        sentenceWithBlank = "社区 (________)",
-        targetHanzi = "社区",
-        targetPinyin = "shèqū",
-        correctAnswer = "shequ",
-        keyboardKeys = listOf("s", "h", "e", "q", "u", "i", "x", "a", "n", "g", "c", "o"),
-        audioToSpeak = "社区"
+        targetTranslation = "Fasilitas",
+        sentenceWithBlank = "设施 (________)",
+        targetHanzi = "设施",
+        targetPinyin = "shèshī",
+        correctAnswer = "sheshi",
+        keyboardKeys = listOf("s", "h", "e", "i", "a", "o", "u", "n", "g", "t", "l", "m"),
+        audioToSpeak = "设施"
     ),
 
     Exercise(
         id = "u166_s5_p1_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "fasilitas",
-        sentenceWithBlank = "设施 (________)",
-        targetHanzi = "设施",
-        targetPinyin = "shèshī",
-        correctAnswer = "sheshi",
-        keyboardKeys = listOf("s", "h", "e", "i", "q", "u", "x", "a", "n", "g", "c", "o"),
-        audioToSpeak = "设施"
+        targetTranslation = "Langkah / tindakan",
+        sentenceWithBlank = "措施 (________)",
+        targetHanzi = "措施",
+        targetPinyin = "cuòshī",
+        correctAnswer = "cuoshi",
+        keyboardKeys = listOf("c", "u", "o", "s", "h", "i", "a", "e", "n", "g", "t", "l"),
+        audioToSpeak = "措施"
     ),
 
     Exercise(
         id = "u166_s5_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "我们 社区 邻里 和睦 ， 每 月 都 举办 环保 公益 活动 。",
-        targetPinyin = "Wǒmen shèqū línlǐ hémù , měi yuè dōu jǔbàn huánbǎo gōngyì huódòng .",
-        targetTranslation = "Komunitas kami bertetangga rukun dan setiap bulan mengadakan kegiatan sosial lingkungan.",
-        correctAnswer = "Wǒmen shèqū línlǐ hémù , měi yuè dōu jǔbàn huánbǎo gōngyì huódòng .\n我们 社区 邻里 和睦 ， 每 月 都 举办 环保 公益 活动 。",
+        targetHanzi = "这里 的 设施 很好。",
+        targetPinyin = "Zhèlǐ de shèshī hěnhǎo.",
+        targetTranslation = "Fasilitas di sini sangat bagus.",
+        correctAnswer = "Fasilitas di sini sangat bagus.",
+        audioToSpeak = "这里的设施很好。",
         options = listOf(
-            "Wǒmen shèqū línlǐ hémù , měi yuè dōu jǔbàn huánbǎo gōngyì huódòng .\n我们 社区 邻里 和睦 ， 每 月 都 举办 环保 公益 活动 。",
-            "Wǒmen měitiān wǎnshang bā diǎn kàn xīnwén .\n我们 每天 晚上 八 点 看 新闻 。",
-            "Tā bǎ xīn mǎi de huā fàng zài le kètīng lǐ .\n她 把 新 买 的 花 放 在 了 客厅 里 。"
-        ),
-        audioToSpeak = "我们社区邻里和睦，每月都举办环保公益活动。"
+            "Fasilitas di sini sangat bagus.",
+            "Di sini tahun depan akan dibangun taman baru.",
+            "Gedung bertingkat ini sangat tinggi.",
+            "Kita pergi jalan-jalan ke alun-alun."
+        )
     ),
 
     Exercise(
         id = "u166_s5_p1_q7",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Apa yang Anda dengar?",
-        targetHanzi = "这 座 新 公园 的 健身 与 儿童 游乐 设施 十分 齐全 。",
-        targetPinyin = "Zhè zuò xīn gōngyuán de jiànshēn yǔ értóng yóulè shèshī shífēn qíquán .",
-        targetTranslation = "Fasilitas kebugaran dan arena bermain anak di taman baru ini sangat lengkap.",
-        correctAnswer = "Zhè zuò xīn gōngyuán de jiànshēn yǔ értóng yóulè shèshī shífēn qíquán .\n这 座 新 公园 的 健身 与 儿童 游乐 设施 十分 齐全 。",
-        options = listOf(
-            "Zhè zuò xīn gōngyuán de jiànshēn yǔ értóng yóulè shèshī shífēn qíquán .\n这 座 新 公园 的 健身 与 儿童 游乐 设施 十分 齐全 。",
-            "Zhōumò wǒ dǎsuàn hé jiārén qù jiāowài yěcān .\n周末 我 打算 和 家人 去 郊外 野餐 。",
-            "Lǎoshī shuō míngtiān de kè gǎi zài xiàwǔ shàng .\n老师 说 明天 的 课 改 在 下午 上 。"
-        ),
+        targetHanzi = "这 东西 很 臭。",
+        targetPinyin = "Zhè dōngxi hěn chòu.",
+        targetTranslation = "Benda ini sangat bau.",
+        correctAnswer = "Benda ini sangat bau.",
         illustrationRes = 0,
-        audioToSpeak = "这座新公园的健身与儿童游乐设施十分齐全。"
+        audioToSpeak = "这东西很臭。",
+        options = listOf(
+            "Benda ini sangat bau.",
+            "Kita harus memikirkan sebuah langkah yang baik.",
+            "Fasilitas di dalam taman semuanya sangat baru.",
+            "Cakupan ini sangat besar."
+        )
     ),
 
     Exercise(
         id = "u166_s5_p1_q8",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Apa yang Anda dengar?",
-        targetTranslation = "Kita semua wajib bersama-sama menjaga fasilitas umum di taman kota.",
-        targetHanzi = "大家 都 要 爱护 公园 的 公共 设施 。",
-        targetPinyin = "Dàjiā dōu yào àihù gōngyuán de gōnggòng shèshī .",
-        wordChips = listOf("大家:Dàjiā", "都:dōu", "要:yào", "爱护:àihù", "公园:gōngyuán", "的:de", "公共:gōnggòng", "设施:shèshī", "。:."),
-        correctAnswer = "大家,都,要,爱护,公园,的,公共,设施,。",
+        targetTranslation = "Fasilitas di sini sangat bagus.",
+        targetHanzi = "这里 的 设施 很好。",
+        targetPinyin = "Zhèlǐ de shèshī hěnhǎo.",
+        wordChips = listOf("这里:Zhèlǐ", "的:de", "设施:shèshī", "很好。:hěnhǎo."),
+        correctAnswer = "这里,的,设施,很好。",
         illustrationRes = 0,
-        audioToSpeak = "大家都要爱护公园的公共设施。"
+        audioToSpeak = "这里的设施很好。"
     ),
 
     Exercise(
         id = "u166_s5_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Di komunitas ini baru saja dibuka sebuah pusat layanan kesehatan warga.",
-        targetHanzi = "社区 里 新 开 了 一 家 健康 中心 。",
-        targetPinyin = "Shèqū lǐ xīn kāi le yì jiā jiànkāng zhōngxīn .",
-        wordChips = listOf("社区:Shèqū", "里:lǐ", "新:xīn", "开:kāi", "了:le", "一:yì", "家:jiā", "健康:jiànkāng", "中心:zhōngxīn", "。:."),
-        correctAnswer = "社区,里,新,开,了,一,家,健康,中心,。",
-        audioToSpeak = "社区里新开了一家健康中心。"
-    ),
-
-    Exercise(
-        id = "u166_s5_p1_q10",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Fasilitas ramah disabilitas di stasiun ini dirancang sangat rapi dan nyaman.",
-        targetHanzi = "车站 的 无障碍 设施 设计 得 很 贴心 。",
-        targetPinyin = "Chēzhàn de wúzhàng'ài shèshī shèjì de hěn tiēxīn .",
-        wordChips = listOf("车站:Chēzhàn", "的:de", "无障碍:wúzhàng'ài", "设施:shèshī", "设计:shèjì", "得:de", "很:hěn", "贴心:tiēxīn", "。:."),
-        correctAnswer = "车站,的,无障碍,设施,设计,得,很,贴心,。",
-        audioToSpeak = "车站的无障碍设施设计得很贴心。"
+        targetTranslation = "Benda ini sangat bau.",
+        targetHanzi = "这 东西 很 臭。",
+        targetPinyin = "Zhè dōngxi hěn chòu.",
+        wordChips = listOf("这:Zhè", "东西:dōngxi", "很:hěn", "臭。:chòu."),
+        correctAnswer = "这,东西,很,臭。",
+        audioToSpeak = "这东西很臭。"
     )
 )
 
@@ -156,16 +145,16 @@ val bab166Stage5Part2Exercises = listOf(
         id = "u166_s5_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "乡",
-        targetPinyin = "xiāng",
-        targetTranslation = "desa / kampung",
-        correctAnswer = "desa / kampung",
-        audioToSpeak = "乡",
+        targetHanzi = "措施",
+        targetPinyin = "cuòshī",
+        targetTranslation = "Langkah / tindakan",
+        correctAnswer = "Langkah / tindakan",
+        audioToSpeak = "措施",
         pictureOptions = listOf(
-            PictureOption("u166_s5_p2_opt1_1", "desa / kampung", "", R.drawable.art_fam_home, true),
-            PictureOption("u166_s5_p2_opt1_2", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u166_s5_p2_opt1_3", "minum", "", R.drawable.art_action_drink, false),
-            PictureOption("u166_s5_p2_opt1_4", "kalender", "", R.drawable.art_cal_today, false)
+            PictureOption("u166_s5_p2_opt1_1", "Langkah / tindakan", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u166_s5_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u166_s5_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u166_s5_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
 
@@ -173,16 +162,16 @@ val bab166Stage5Part2Exercises = listOf(
         id = "u166_s5_p2_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "乡村",
-        targetPinyin = "xiāngcūn",
-        targetTranslation = "pedesaan",
-        correctAnswer = "pedesaan",
-        audioToSpeak = "乡村",
+        targetHanzi = "臭",
+        targetPinyin = "chòu",
+        targetTranslation = "Bau / berbau tidak sedap",
+        correctAnswer = "Bau / berbau tidak sedap",
+        audioToSpeak = "臭",
         pictureOptions = listOf(
-            PictureOption("u166_s5_p2_opt2_1", "pedesaan", "", R.drawable.art_nature_flower, true),
-            PictureOption("u166_s5_p2_opt2_2", "kakek", "", R.drawable.art_fam_grandfather, false),
-            PictureOption("u166_s5_p2_opt2_3", "mandi", "", R.drawable.art_clean_bath, false),
-            PictureOption("u166_s5_p2_opt2_4", "sekolah", "", R.drawable.art_edu_school, false)
+            PictureOption("u166_s5_p2_opt2_1", "Bau / berbau tidak sedap", "", R.drawable.art_gram_future, true),
+            PictureOption("u166_s5_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u166_s5_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u166_s5_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
 
@@ -192,10 +181,9 @@ val bab166Stage5Part2Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u166_s5_p2_m3_1", "乡", "xiāng", "desa / kampung"),
-            MatchPairItem("u166_s5_p2_m3_2", "乡村", "xiāngcūn", "pedesaan"),
-            MatchPairItem("u166_s5_p2_m3_3", "社区", "shèqū", "komunitas / permukiman"),
-            MatchPairItem("u166_s5_p2_m3_4", "设施", "shèshī", "fasilitas")
+            MatchPairItem("u166_s5_p2_m3_1", "设施", "shèshī", "Fasilitas"),
+            MatchPairItem("u166_s5_p2_m3_2", "措施", "cuòshī", "Langkah / tindakan"),
+            MatchPairItem("u166_s5_p2_m3_3", "臭", "chòu", "Bau / berbau tidak sedap")
         )
     ),
 
@@ -203,95 +191,85 @@ val bab166Stage5Part2Exercises = listOf(
         id = "u166_s5_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "desa / kampung",
-        sentenceWithBlank = "乡 (________)",
-        targetHanzi = "乡",
-        targetPinyin = "xiāng",
-        correctAnswer = "xiang",
-        keyboardKeys = listOf("x", "i", "a", "n", "g", "c", "u", "s", "h", "e", "q", "o"),
-        audioToSpeak = "乡"
+        targetTranslation = "Langkah / tindakan",
+        sentenceWithBlank = "措施 (________)",
+        targetHanzi = "措施",
+        targetPinyin = "cuòshī",
+        correctAnswer = "cuoshi",
+        keyboardKeys = listOf("c", "u", "o", "s", "h", "i", "a", "e", "n", "g", "t", "l"),
+        audioToSpeak = "措施"
     ),
 
     Exercise(
         id = "u166_s5_p2_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "pedesaan",
-        sentenceWithBlank = "乡村 (________)",
-        targetHanzi = "乡村",
-        targetPinyin = "xiāngcūn",
-        correctAnswer = "xiangcun",
-        keyboardKeys = listOf("x", "i", "a", "n", "g", "c", "u", "s", "h", "e", "q", "o"),
-        audioToSpeak = "乡村"
+        targetTranslation = "Bau / berbau tidak sedap",
+        sentenceWithBlank = "臭 (________)",
+        targetHanzi = "臭",
+        targetPinyin = "chòu",
+        correctAnswer = "chou",
+        keyboardKeys = listOf("c", "h", "o", "u", "a", "e", "i", "n", "g", "s", "t", "l"),
+        audioToSpeak = "臭"
     ),
 
     Exercise(
         id = "u166_s5_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "这 座 江南 水 乡 以 石桥 与 流水 闻名 遐迩 。",
-        targetPinyin = "Zhè zuò Jiāngnán shuǐ xiāng yǐ shíqiáo yǔ liúshuǐ wénmíng xiá'ěr .",
-        targetTranslation = "Kota air tradisional Jiangnan ini tersohor jauh dan dekat karena jembatan batu dan sungainya.",
-        correctAnswer = "Zhè zuò Jiāngnán shuǐ xiāng yǐ shíqiáo yǔ liúshuǐ wénmíng xiá'ěr .\n这 座 江南 水 乡 以 石桥 与 流水 闻名 遐迩 。",
+        targetHanzi = "我们 要 想 一个 好 措施。",
+        targetPinyin = "Wǒmen yào xiǎng yígè hǎo cuòshī.",
+        targetTranslation = "Kita harus memikirkan sebuah langkah yang baik.",
+        correctAnswer = "Kita harus memikirkan sebuah langkah yang baik.",
+        audioToSpeak = "我们要想一个好措施。",
         options = listOf(
-            "Zhè zuò Jiāngnán shuǐ xiāng yǐ shíqiáo yǔ liúshuǐ wénmíng xiá'ěr .\n这 座 江南 水 乡 以 石桥 与 流水 闻名 遐迩 。",
-            "Wǒ jīntiān zǎoshang qí zìxíngchē qù gōngsī .\n我 今天 早上 骑 自行车 去 公司 。",
-            "Nǎinai zài huāyuán lǐ zhòng le hěn duō méiguī .\n奶奶 在 花园 里 种 了 很 多 玫瑰 。"
-        ),
-        audioToSpeak = "这座江南水乡以石桥与流水闻名遐迩。"
+            "Kita harus memikirkan sebuah langkah yang baik.",
+            "Gedung bertingkat ini sangat tinggi.",
+            "Kita pergi jalan-jalan ke alun-alun.",
+            "Saya sangat menyukai bangunan di sini."
+        )
     ),
 
     Exercise(
         id = "u166_s5_p2_q7",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Apa yang Anda dengar?",
-        targetHanzi = "周末 去 宁静 的 乡村 呼吸 新鲜 空气 令人 心旷神怡 。",
-        targetPinyin = "Zhōumò qù níngjìng de xiāngcūn hūxī xīnxiān kōngqì lìngrén xīnkuàngshényí .",
-        targetTranslation = "Pergi ke pedesaan yang tenang saat akhir pekan menghirup udara segar sungguh menyegarkan jiwa.",
-        correctAnswer = "Zhōumò qù níngjìng de xiāngcūn hūxī xīnxiān kōngqì lìngrén xīnkuàngshényí .\n周末 去 宁静 的 乡村 呼吸 新鲜 空气 令人 心旷神怡 。",
-        options = listOf(
-            "Zhōumò qù níngjìng de xiāngcūn hūxī xīnxiān kōngqì lìngrén xīnkuàngshényí .\n周末 去 宁静 的 乡村 呼吸 新鲜 空气 令人 心旷神怡 。",
-            "Wǒmen xīngqīwǔ wǎnshang qù kàn yì chǎng yīnyuèhuì .\n我们 星期五 晚上 去 看 一 场 音乐会 。",
-            "Zhè bēi níngméngchá fàng diǎnr bīngkuài gèng hǎohē .\n这 杯 柠檬茶 放 点儿 冰块 更 好喝 。"
-        ),
+        targetHanzi = "公园 里 的 设施 都 很新。",
+        targetPinyin = "Gōngyuán lǐ de shèshī dōu hěnxīn.",
+        targetTranslation = "Fasilitas di dalam taman semuanya sangat baru.",
+        correctAnswer = "Fasilitas di dalam taman semuanya sangat baru.",
         illustrationRes = 0,
-        audioToSpeak = "周末去宁静的乡村呼吸新鲜空气令人心旷神怡。"
+        audioToSpeak = "公园里的设施都很新。",
+        options = listOf(
+            "Fasilitas di dalam taman semuanya sangat baru.",
+            "Kita harus memikirkan sebuah langkah yang baik.",
+            "Cakupan ini sangat besar.",
+            "Minatnya sangat luas."
+        )
     ),
 
     Exercise(
         id = "u166_s5_p2_q8",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Apa yang Anda dengar?",
-        targetTranslation = "Pemandangan alam pedesaan pada musim semi tampak seperti lukisan.",
-        targetHanzi = "春天 的 乡村 风景 美 得 像 油画 一样 。",
-        targetPinyin = "Chūntiān de xiāngcūn fēngjǐng měi de xiàng yóuhuà yíyàng .",
-        wordChips = listOf("春天:Chūntiān", "的:de", "乡村:xiāngcūn", "风景:fēngjǐng", "美:měi", "得:de", "像:xiàng", "油画:yóuhuà", "一样:yíyàng", "。:."),
-        correctAnswer = "春天,的,乡村,风景,美,得,像,油画,一样,。",
+        targetTranslation = "Kita harus memikirkan sebuah langkah yang baik.",
+        targetHanzi = "我们 要 想 一个 好 措施。",
+        targetPinyin = "Wǒmen yào xiǎng yígè hǎo cuòshī.",
+        wordChips = listOf("我们:Wǒmen", "要:yào", "想:xiǎng", "一个:yígè", "好:hǎo", "措施。:cuòshī."),
+        correctAnswer = "我们,要,想,一个,好,措施。",
         illustrationRes = 0,
-        audioToSpeak = "春天的乡村风景美得像油画一样。"
+        audioToSpeak = "我们要想一个好措施。"
     ),
 
     Exercise(
         id = "u166_s5_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Jalan aspal baru kini menghubungkan desa pegunungan ini dengan pusat kota.",
-        targetHanzi = "新 公路 连接 了 这 个 山 乡 与 市区 。",
-        targetPinyin = "Xīn gōnglù liánjiē le zhè ge shān xiāng yǔ shìqū .",
-        wordChips = listOf("新:Xīn", "公路:gōnglù", "连接:liánjiē", "了:le", "这:zhè", "个:ge", "山:shān", "乡:xiāng", "与:yǔ", "市区:shìqū", "。:."),
-        correctAnswer = "新,公路,连接,了,这,个,山,乡,与,市区,。",
-        audioToSpeak = "新公路连接了这个山乡与市区。"
-    ),
-
-    Exercise(
-        id = "u166_s5_p2_q10",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Semakin banyak anak muda pulang membangun pariwisata ekologi pedesaan.",
-        targetHanzi = "越来越 多 青年 返乡 建设 生态 乡村 。",
-        targetPinyin = "Yuèláiyuè duō qīngnián fǎnxiāng jiànshè shēngtài xiāngcūn .",
-        wordChips = listOf("越来越:Yuèláiyuè", "多:duō", "青年:qīngnián", "返乡:fǎnxiāng", "建设:jiànshè", "生态:shēngtài", "乡村:xiāngcūn", "。:."),
-        correctAnswer = "越来越,多,青年,返乡,建设,生态,乡村,。",
-        audioToSpeak = "越来越多青年返乡建设生态乡村。"
+        targetTranslation = "Fasilitas di dalam taman semuanya sangat baru.",
+        targetHanzi = "公园 里 的 设施 都 很新。",
+        targetPinyin = "Gōngyuán lǐ de shèshī dōu hěnxīn.",
+        wordChips = listOf("公园:Gōngyuán", "里:lǐ", "的:de", "设施:shèshī", "都:dōu", "很新。:hěnxīn."),
+        correctAnswer = "公园,里,的,设施,都,很新。",
+        audioToSpeak = "公园里的设施都很新。"
     )
 )

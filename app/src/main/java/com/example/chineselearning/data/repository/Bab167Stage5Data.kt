@@ -11,16 +11,16 @@ val bab167Stage5Part1Exercises = listOf(
         id = "u167_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "行走",
-        targetPinyin = "xíngzǒu",
-        targetTranslation = "berjalan",
-        correctAnswer = "berjalan",
-        audioToSpeak = "行走",
+        targetHanzi = "路线",
+        targetPinyin = "lùxiàn",
+        targetTranslation = "Rute / jalur",
+        correctAnswer = "Rute / jalur",
+        audioToSpeak = "路线",
         pictureOptions = listOf(
-            PictureOption("u167_s5_p1_opt1_1", "berjalan", "", R.drawable.art_sport_running, true),
-            PictureOption("u167_s5_p1_opt1_2", "sepak bola", "", R.drawable.art_sport_soccer, false),
-            PictureOption("u167_s5_p1_opt1_3", "kebugaran", "", R.drawable.art_sport_fitness, false),
-            PictureOption("u167_s5_p1_opt1_4", "tidur", "", R.drawable.art_action_sleep, false)
+            PictureOption("u167_s5_p1_opt1_1", "Rute / jalur", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u167_s5_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u167_s5_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u167_s5_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
 
@@ -28,16 +28,16 @@ val bab167Stage5Part1Exercises = listOf(
         id = "u167_s5_p1_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "运",
-        targetPinyin = "yùn",
-        targetTranslation = "mengangkut",
-        correctAnswer = "mengangkut",
-        audioToSpeak = "运",
+        targetHanzi = "线路",
+        targetPinyin = "xiànlù",
+        targetTranslation = "Jalur / lintasan",
+        correctAnswer = "Jalur / lintasan",
+        audioToSpeak = "线路",
         pictureOptions = listOf(
-            PictureOption("u167_s5_p1_opt2_1", "mengangkut", "", R.drawable.art_trans_train, true),
-            PictureOption("u167_s5_p1_opt2_2", "buku catatan", "", R.drawable.art_edu_notebook, false),
-            PictureOption("u167_s5_p1_opt2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
-            PictureOption("u167_s5_p1_opt2_4", "mandi", "", R.drawable.art_clean_bath, false)
+            PictureOption("u167_s5_p1_opt2_1", "Jalur / lintasan", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u167_s5_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u167_s5_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u167_s5_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
 
@@ -47,10 +47,9 @@ val bab167Stage5Part1Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u167_s5_p1_m3_1", "行走", "xíngzǒu", "berjalan"),
-            MatchPairItem("u167_s5_p1_m3_2", "运", "yùn", "mengangkut"),
-            MatchPairItem("u167_s5_p1_m3_3", "运输", "yùnshū", "transportasi / pengangkutan"),
-            MatchPairItem("u167_s5_p1_m3_4", "在线", "zàixiàn", "daring / online")
+            MatchPairItem("u167_s5_p1_m3_1", "路线", "lùxiàn", "Rute / jalur"),
+            MatchPairItem("u167_s5_p1_m3_2", "线路", "xiànlù", "Jalur / lintasan"),
+            MatchPairItem("u167_s5_p1_m3_3", "行程", "xíngchéng", "Jadwal perjalanan")
         )
     ),
 
@@ -58,42 +57,42 @@ val bab167Stage5Part1Exercises = listOf(
         id = "u167_s5_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "berjalan",
-        sentenceWithBlank = "行走 (________)",
-        targetHanzi = "行走",
-        targetPinyin = "xíngzǒu",
-        correctAnswer = "xingzou",
-        keyboardKeys = listOf("x", "i", "n", "g", "z", "o", "u", "y", "s", "h", "a", "e"),
-        audioToSpeak = "行走"
+        targetTranslation = "Rute / jalur",
+        sentenceWithBlank = "路线 (________)",
+        targetHanzi = "路线",
+        targetPinyin = "lùxiàn",
+        correctAnswer = "luxian",
+        keyboardKeys = listOf("l", "u", "x", "i", "a", "n", "e", "o", "g", "h", "s", "t"),
+        audioToSpeak = "路线"
     ),
 
     Exercise(
         id = "u167_s5_p1_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "mengangkut",
-        sentenceWithBlank = "运 (________)",
-        targetHanzi = "运",
-        targetPinyin = "yùn",
-        correctAnswer = "yun",
-        keyboardKeys = listOf("y", "u", "n", "x", "i", "g", "z", "o", "s", "h", "a", "e"),
-        audioToSpeak = "运"
+        targetTranslation = "Jalur / lintasan",
+        sentenceWithBlank = "线路 (________)",
+        targetHanzi = "线路",
+        targetPinyin = "xiànlù",
+        correctAnswer = "xianlu",
+        keyboardKeys = listOf("x", "i", "a", "n", "l", "u", "e", "o", "g", "h", "s", "t"),
+        audioToSpeak = "线路"
     ),
 
     Exercise(
         id = "u167_s5_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "大雪 过后 路面 很 滑 ， 行走 时 要 格外 小心 。",
-        targetPinyin = "Dàxuě guòhòu lùmiàn hěn huá , xíngzǒu shí yào géwài xiǎoxīn .",
-        targetTranslation = "Setelah salju lebat, permukaan jalan sangat licin; berhati-hatilah saat berjalan.",
-        correctAnswer = "Setelah salju lebat, permukaan jalan sangat licin; berhati-hatilah saat berjalan.",
-        audioToSpeak = "大雪过后路面很滑，行走时要格外小心。",
+        targetHanzi = "这条 路线 很 近。",
+        targetPinyin = "Zhètiáo lùxiàn hěn jìn.",
+        targetTranslation = "Rute ini sangat dekat.",
+        correctAnswer = "Rute ini sangat dekat.",
+        audioToSpeak = "这条路线很近。",
         options = listOf(
-            "Setelah salju lebat, permukaan jalan sangat licin; berhati-hatilah saat berjalan.",
-            "Truk logistik itu mengangkut buah segar menuju pasar induk.",
-            "Layanan pelanggan daring tersedia sepanjang hari untuk membantu penumpang.",
-            "Sistem pengangkutan barang modern menggunakan pelacakan digital."
+            "Rute ini sangat dekat.",
+            "Kereta api ini melaju sangat cepat.",
+            "Kakak laki-laki adalah seorang pilot.",
+            "Pesawat sudah mulai terbang."
         )
     ),
 
@@ -101,17 +100,17 @@ val bab167Stage5Part1Exercises = listOf(
         id = "u167_s5_p1_q7",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Apa yang Anda dengar?",
-        targetHanzi = "这 批 救援 物资 已经 连夜 运 往 灾区 。",
-        targetPinyin = "Zhè pī jiùyuán wùzī yǐjīng liányè yùn wǎng zāiqū .",
-        targetTranslation = "Pasokan bantuan ini telah diangkut sepanjang malam menuju daerah bencana.",
-        correctAnswer = "Pasokan bantuan ini telah diangkut sepanjang malam menuju daerah bencana.",
+        targetHanzi = "明天 的 行程 很满。",
+        targetPinyin = "Míngtiān de xíngchéng hěnmǎn.",
+        targetTranslation = "Jadwal perjalanan besok sangat padat.",
+        correctAnswer = "Jadwal perjalanan besok sangat padat.",
         illustrationRes = 0,
-        audioToSpeak = "这批救援物资已经连夜运往灾区。",
+        audioToSpeak = "明天的行程很满。",
         options = listOf(
-            "Pasokan bantuan ini telah diangkut sepanjang malam menuju daerah bencana.",
-            "Pejalan kaki diminta selalu berjalan di trotoar sebelah kanan.",
-            "Anda dapat memilih kursi pesawat secara daring sebelum keberangkatan.",
-            "Biaya transportasi laut lebih hemat untuk barang berukuran besar."
+            "Jadwal perjalanan besok sangat padat.",
+            "Mari kita ganti ke jalur kereta bawah tanah lain.",
+            "Apakah kamu sudah mengecek rute wisata?",
+            "Dia bekerja di biro perjalanan."
         )
     ),
 
@@ -119,37 +118,25 @@ val bab167Stage5Part1Exercises = listOf(
         id = "u167_s5_p1_q8",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Apa yang Anda dengar?",
-        targetTranslation = "Berjalan di jalan setapak pegunungan membuat hati terasa sangat tenang.",
-        targetHanzi = "行走 在 山间 小路 上 ， 心情 格外 舒畅 。",
-        targetPinyin = "Xíngzǒu zài shānjiān xiǎolù shàng , xīnqíng géwài shūchàng .",
-        wordChips = listOf("行走:Xíngzǒu", "在:zài", "山间:shānjiān", "小路:xiǎolù", "上:shàng", "，:,", "心情:xīnqíng", "格外:géwài", "舒畅:shūchàng", "。:."),
-        correctAnswer = "行走,在,山间,小路,上,，,心情,格外,舒畅,。",
+        targetTranslation = "Rute ini sangat dekat.",
+        targetHanzi = "这条 路线 很 近。",
+        targetPinyin = "Zhètiáo lùxiàn hěn jìn.",
+        wordChips = listOf("这条:Zhètiáo", "路线:lùxiàn", "很:hěn", "近。:jìn."),
+        correctAnswer = "这条,路线,很,近。",
         illustrationRes = 0,
-        audioToSpeak = "行走在山间小路上，心情格外舒畅。"
+        audioToSpeak = "这条路线很近。"
     ),
 
     Exercise(
         id = "u167_s5_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Para pekerja sedang mengangkut kotak barang tersebut ke dalam gudang.",
-        targetHanzi = "工人们 正在 把 这 批 货物 运 进 仓库 。",
-        targetPinyin = "Gōngrénmen zhèngzài bǎ zhè pī huòwù yùn jìn cāngkù .",
-        wordChips = listOf("工人们:Gōngrénmen", "正在:zhèngzài", "把:bǎ", "这:zhè", "批:pī", "货物:huòwù", "运:yùn", "进:jìn", "仓库:cāngkù", "。:."),
-        correctAnswer = "工人们,正在,把,这,批,货物,运,进,仓库,。",
-        audioToSpeak = "工人们正在把这批货物运进仓库。"
-    ),
-
-    Exercise(
-        id = "u167_s5_p1_q10",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Setelah kaki pulih, ia akhirnya bisa berjalan sendiri tanpa tongkat.",
-        targetHanzi = "腿伤 恢复 后 ， 他 终于 可以 独立 行走 了 。",
-        targetPinyin = "Tuǐshāng huīfù hòu , tā zhōngyú kěyǐ dúlì xíngzǒu le .",
-        wordChips = listOf("腿伤:Tuǐshāng", "恢复:huīfù", "后:hòu", "，:,", "他:tā", "终于:zhōngyú", "可以:kěyǐ", "独立:dúlì", "行走:xíngzǒu", "了:le", "。:."),
-        correctAnswer = "腿伤,恢复,后,，,他,终于,可以,独立,行走,了,。",
-        audioToSpeak = "腿伤恢复后，他终于可以独立行走了。"
+        targetTranslation = "Jadwal perjalanan besok sangat padat.",
+        targetHanzi = "明天 的 行程 很满。",
+        targetPinyin = "Míngtiān de xíngchéng hěnmǎn.",
+        wordChips = listOf("明天:Míngtiān", "的:de", "行程:xíngchéng", "很满。:hěnmǎn."),
+        correctAnswer = "明天,的,行程,很满。",
+        audioToSpeak = "明天的行程很满。"
     )
 )
 
@@ -158,16 +145,16 @@ val bab167Stage5Part2Exercises = listOf(
         id = "u167_s5_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "运输",
-        targetPinyin = "yùnshū",
-        targetTranslation = "transportasi / pengangkutan",
-        correctAnswer = "transportasi / pengangkutan",
-        audioToSpeak = "运输",
+        targetHanzi = "线路",
+        targetPinyin = "xiànlù",
+        targetTranslation = "Jalur / lintasan",
+        correctAnswer = "Jalur / lintasan",
+        audioToSpeak = "线路",
         pictureOptions = listOf(
-            PictureOption("u167_s5_p2_opt1_1", "transportasi / pengangkutan", "", R.drawable.art_trans_car, true),
-            PictureOption("u167_s5_p2_opt1_2", "paspor", "", R.drawable.art_tour_passport, false),
-            PictureOption("u167_s5_p2_opt1_3", "ruang kelas", "", R.drawable.art_edu_classroom, false),
-            PictureOption("u167_s5_p2_opt1_4", "rok", "", R.drawable.art_cloth_skirt, false)
+            PictureOption("u167_s5_p2_opt1_1", "Jalur / lintasan", "", R.drawable.art_cal_today, true),
+            PictureOption("u167_s5_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u167_s5_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u167_s5_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
 
@@ -175,16 +162,16 @@ val bab167Stage5Part2Exercises = listOf(
         id = "u167_s5_p2_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "在线",
-        targetPinyin = "zàixiàn",
-        targetTranslation = "daring / online",
-        correctAnswer = "daring / online",
-        audioToSpeak = "在线",
+        targetHanzi = "行程",
+        targetPinyin = "xíngchéng",
+        targetTranslation = "Jadwal perjalanan",
+        correctAnswer = "Jadwal perjalanan",
+        audioToSpeak = "行程",
         pictureOptions = listOf(
-            PictureOption("u167_s5_p2_opt2_1", "daring / online", "", R.drawable.art_digi_internet, true),
-            PictureOption("u167_s5_p2_opt2_2", "jam dinding", "", R.drawable.art_time_clock, false),
-            PictureOption("u167_s5_p2_opt2_3", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u167_s5_p2_opt2_4", "mantel", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u167_s5_p2_opt2_1", "Jadwal perjalanan", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u167_s5_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u167_s5_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u167_s5_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
 
@@ -194,10 +181,9 @@ val bab167Stage5Part2Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u167_s5_p2_m3_1", "运输", "yùnshū", "transportasi / pengangkutan"),
-            MatchPairItem("u167_s5_p2_m3_2", "在线", "zàixiàn", "daring / online"),
-            MatchPairItem("u167_s5_p2_m3_3", "行走", "xíngzǒu", "berjalan"),
-            MatchPairItem("u167_s5_p2_m3_4", "运", "yùn", "mengangkut")
+            MatchPairItem("u167_s5_p2_m3_1", "路线", "lùxiàn", "Rute / jalur"),
+            MatchPairItem("u167_s5_p2_m3_2", "线路", "xiànlù", "Jalur / lintasan"),
+            MatchPairItem("u167_s5_p2_m3_3", "行程", "xíngchéng", "Jadwal perjalanan")
         )
     ),
 
@@ -205,42 +191,42 @@ val bab167Stage5Part2Exercises = listOf(
         id = "u167_s5_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "transportasi / pengangkutan",
-        sentenceWithBlank = "运输 (________)",
-        targetHanzi = "运输",
-        targetPinyin = "yùnshū",
-        correctAnswer = "yunshu",
-        keyboardKeys = listOf("y", "u", "n", "s", "h", "z", "a", "i", "x", "e", "g", "o"),
-        audioToSpeak = "运输"
+        targetTranslation = "Jalur / lintasan",
+        sentenceWithBlank = "线路 (________)",
+        targetHanzi = "线路",
+        targetPinyin = "xiànlù",
+        correctAnswer = "xianlu",
+        keyboardKeys = listOf("x", "i", "a", "n", "l", "u", "e", "o", "g", "h", "s", "t"),
+        audioToSpeak = "线路"
     ),
 
     Exercise(
         id = "u167_s5_p2_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "daring / online",
-        sentenceWithBlank = "在线 (________)",
-        targetHanzi = "在线",
-        targetPinyin = "zàixiàn",
-        correctAnswer = "zaixian",
-        keyboardKeys = listOf("z", "a", "i", "x", "n", "y", "u", "s", "h", "e", "g", "o"),
-        audioToSpeak = "在线"
+        targetTranslation = "Jadwal perjalanan",
+        sentenceWithBlank = "行程 (________)",
+        targetHanzi = "行程",
+        targetPinyin = "xíngchéng",
+        correctAnswer = "xingcheng",
+        keyboardKeys = listOf("x", "i", "n", "g", "c", "h", "e", "a", "o", "u", "s", "t"),
+        audioToSpeak = "行程"
     ),
 
     Exercise(
         id = "u167_s5_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "冷链 运输 保证 了 新鲜 食材 的 品质 安全 。",
-        targetPinyin = "Lěngliàn yùnshū bǎozhèng le xīnxiān shícái de pǐnzhì ānquán .",
-        targetTranslation = "Pengangkutan rantai dingin menjamin keamanan kualitas bahan makanan segar.",
-        correctAnswer = "Pengangkutan rantai dingin menjamin keamanan kualitas bahan makanan segar.",
-        audioToSpeak = "冷链运输保证了新鲜食材的品质安全。",
+        targetHanzi = "我们 换 一条 地铁 线路 吧。",
+        targetPinyin = "Wǒmen huàn yìtiáo dìtiě xiànlù ba.",
+        targetTranslation = "Mari kita ganti ke jalur kereta bawah tanah lain.",
+        correctAnswer = "Mari kita ganti ke jalur kereta bawah tanah lain.",
+        audioToSpeak = "我们换一条地铁线路吧。",
         options = listOf(
-            "Pengangkutan rantai dingin menjamin keamanan kualitas bahan makanan segar.",
-            "Penumpang dapat mengubah jadwal tiket secara daring melalui aplikasi.",
-            "Para pendaki berjalan perlahan menuruni lereng sebelum hari gelap.",
-            "Perusahaan logistik mengangkut ribuan paket setiap hari."
+            "Mari kita ganti ke jalur kereta bawah tanah lain.",
+            "Kakak laki-laki adalah seorang pilot.",
+            "Pesawat sudah mulai terbang.",
+            "Penerbangan kali ini membutuhkan tiga jam."
         )
     ),
 
@@ -248,17 +234,17 @@ val bab167Stage5Part2Exercises = listOf(
         id = "u167_s5_p2_q7",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Apa yang Anda dengar?",
-        targetHanzi = "现在 买 火车票 非常 方便 ， 直接 在线 选座 就行 。",
-        targetPinyin = "Xiànzài mǎi huǒchēpiào fēicháng fāngbiàn , zhíjiē zàixiàn xuǎnzuò jiùxíng .",
-        targetTranslation = "Sekarang membeli tiket kereta sangat praktis, cukup pilih kursi secara daring.",
-        correctAnswer = "Sekarang membeli tiket kereta sangat praktis, cukup pilih kursi secara daring.",
+        targetHanzi = "你 查 好 旅游 路线 了吗？",
+        targetPinyin = "Nǐ chá hǎo lǚyóu lùxiàn lema?",
+        targetTranslation = "Apakah kamu sudah mengecek rute wisata?",
+        correctAnswer = "Apakah kamu sudah mengecek rute wisata?",
         illustrationRes = 0,
-        audioToSpeak = "现在买火车票非常方便，直接在线选座就行。",
+        audioToSpeak = "你查好旅游路线了吗？",
         options = listOf(
-            "Sekarang membeli tiket kereta sangat praktis, cukup pilih kursi secara daring.",
-            "Sistem transportasi kereta api berperan penting dalam pengiriman barang.",
-            "Setelah hujan reda, kami berjalan santai menuju pelabuhan.",
-            "Kapal kontainer itu mengangkut berbagai produk industri ke luar negeri."
+            "Apakah kamu sudah mengecek rute wisata?",
+            "Mari kita ganti ke jalur kereta bawah tanah lain.",
+            "Dia bekerja di biro perjalanan.",
+            "Apakah guru sedang online sekarang?"
         )
     ),
 
@@ -266,36 +252,24 @@ val bab167Stage5Part2Exercises = listOf(
         id = "u167_s5_p2_q8",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Apa yang Anda dengar?",
-        targetTranslation = "Perusahaan ini bergerak di bidang transportasi udara dan logistik internasional.",
-        targetHanzi = "这 家 公司 专门 负责 国际 航空 运输 。",
-        targetPinyin = "Zhè jiā gōngsī zhuānmén fùzé guójì hángkōng yùnshū .",
-        wordChips = listOf("这:Zhè", "家:jiā", "公司:gōngsī", "专门:zhuānmén", "负责:fùzé", "国际:guójì", "航空:hángkōng", "运输:yùnshū", "。:."),
-        correctAnswer = "这,家,公司,专门,负责,国际,航空,运输,。",
+        targetTranslation = "Mari kita ganti ke jalur kereta bawah tanah lain.",
+        targetHanzi = "我们 换 一条 地铁 线路 吧。",
+        targetPinyin = "Wǒmen huàn yìtiáo dìtiě xiànlù ba.",
+        wordChips = listOf("我们:Wǒmen", "换:huàn", "一条:yìtiáo", "地铁:dìtiě", "线路:xiànlù", "吧。:ba."),
+        correctAnswer = "我们,换,一条,地铁,线路,吧。",
         illustrationRes = 0,
-        audioToSpeak = "这家公司专门负责国际航空运输。"
+        audioToSpeak = "我们换一条地铁线路吧。"
     ),
 
     Exercise(
         id = "u167_s5_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Jika ada pertanyaan tentang perjalanan, silakan hubungi layanan pelanggan daring kami.",
-        targetHanzi = "如果 有 任何 疑问 ， 请 随时 咨询 在线 客服 。",
-        targetPinyin = "Rúguǒ yǒu rènhé yíwèn , qǐng suíshí zīxún zàixiàn kèfú .",
-        wordChips = listOf("如果:Rúguǒ", "有:yǒu", "任何:rènhé", "疑问:yíwèn", "，:,", "请:qǐng", "随时:suíshí", "咨询:zīxún", "在线:zàixiàn", "客服:kèfú", "。:."),
-        correctAnswer = "如果,有,任何,疑问,，,请,随时,咨询,在线,客服,。",
-        audioToSpeak = "如果有任何疑问，请随时咨询在线客服。"
-    ),
-
-    Exercise(
-        id = "u167_s5_p2_q10",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Berkat transportasi modern dan layanan daring, perjalanan jauh kini semakin mudah.",
-        targetHanzi = "有了 现代 运输 和 在线 服务 ， 长途 出行 更 轻松 。",
-        targetPinyin = "Yǒule xiàndài yùnshū hé zàixiàn fúwù , chángtú chūxíng gèng qīngsōng .",
-        wordChips = listOf("有了:Yǒule", "现代:xiàndài", "运输:yùnshū", "和:hé", "在线:zàixiàn", "服务:fúwù", "，:,", "长途:chángtú", "出行:chūxíng", "更:gèng", "轻松:qīngsōng", "。:."),
-        correctAnswer = "有了,现代,运输,和,在线,服务,，,长途,出行,更,轻松,。",
-        audioToSpeak = "有了现代运输和在线服务，长途出行更轻松。"
+        targetTranslation = "Apakah kamu sudah mengecek rute wisata?",
+        targetHanzi = "你 查 好 旅游 路线 了吗？",
+        targetPinyin = "Nǐ chá hǎo lǚyóu lùxiàn lema?",
+        wordChips = listOf("你:Nǐ", "查:chá", "好:hǎo", "旅游:lǚyóu", "路线:lùxiàn", "了吗？:lema?"),
+        correctAnswer = "你,查,好,旅游,路线,了吗？",
+        audioToSpeak = "你查好旅游路线了吗？"
     )
 )

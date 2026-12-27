@@ -11,16 +11,16 @@ val bab179Stage2Part1Exercises = listOf(
         id = "u179_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "对比",
-        targetPinyin = "duìbǐ",
-        targetTranslation = "membandingkan / kontras",
-        correctAnswer = "membandingkan / kontras",
-        audioToSpeak = "对比",
+        targetHanzi = "相似",
+        targetPinyin = "xiāngsì",
+        targetTranslation = "mirip, serupa",
+        correctAnswer = "mirip, serupa",
+        audioToSpeak = "相似",
         pictureOptions = listOf(
-            PictureOption("u179_s2_p1_opt1_1", "membandingkan / kontras", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u179_s2_p1_opt1_2", "mie", "", R.drawable.art_food_noodles, false),
-            PictureOption("u179_s2_p1_opt1_3", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u179_s2_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u179_s2_p1_opt1_1", "mirip, serupa", "", R.drawable.art_edu_study, true),
+            PictureOption("u179_s2_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u179_s2_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u179_s2_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
 
@@ -28,16 +28,16 @@ val bab179Stage2Part1Exercises = listOf(
         id = "u179_s2_p1_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "分别",
-        targetPinyin = "fēnbié",
-        targetTranslation = "masing-masing / berpisah",
-        correctAnswer = "masing-masing / berpisah",
-        audioToSpeak = "分别",
+        targetHanzi = "类似",
+        targetPinyin = "lèisì",
+        targetTranslation = "mirip, serupa",
+        correctAnswer = "mirip, serupa",
+        audioToSpeak = "类似",
         pictureOptions = listOf(
-            PictureOption("u179_s2_p1_opt2_1", "masing-masing / berpisah", "", R.drawable.art_pos_left, true),
-            PictureOption("u179_s2_p1_opt2_2", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u179_s2_p1_opt2_3", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u179_s2_p1_opt2_4", "kamar", "", R.drawable.art_fam_room, false)
+            PictureOption("u179_s2_p1_opt2_1", "mirip, serupa", "", R.drawable.art_edu_school, true),
+            PictureOption("u179_s2_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u179_s2_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u179_s2_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
 
@@ -47,10 +47,9 @@ val bab179Stage2Part1Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u179_s2_p1_m3_1", "对比", "duìbǐ", "membandingkan / kontras"),
-            MatchPairItem("u179_s2_p1_m3_2", "分别", "fēnbié", "masing-masing / berpisah"),
-            MatchPairItem("u179_s2_p1_m3_3", "过度", "guòdù", "berlebihan"),
-            MatchPairItem("u179_s2_p1_m3_4", "极其", "jíqí", "sangat / amat")
+            MatchPairItem("u179_s2_p1_m3_1", "相似", "xiāngsì", "mirip, serupa"),
+            MatchPairItem("u179_s2_p1_m3_2", "类似", "lèisì", "mirip, serupa"),
+            MatchPairItem("u179_s2_p1_m3_3", "比喻", "bǐyù", "perumpamaan")
         )
     ),
 
@@ -58,42 +57,42 @@ val bab179Stage2Part1Exercises = listOf(
         id = "u179_s2_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "membandingkan / kontras",
-        sentenceWithBlank = "对比 (________)",
-        targetHanzi = "对比",
-        targetPinyin = "duìbǐ",
-        correctAnswer = "duibi",
-        keyboardKeys = listOf("d", "u", "i", "b", "a", "e", "o", "n", "g", "h", "s", "t"),
-        audioToSpeak = "对比"
+        targetTranslation = "mirip, serupa",
+        sentenceWithBlank = "相似 (________)",
+        targetHanzi = "相似",
+        targetPinyin = "xiāngsì",
+        correctAnswer = "xiangsi",
+        keyboardKeys = listOf("x", "i", "a", "n", "g", "s", "e", "o", "u", "h", "t", "l"),
+        audioToSpeak = "相似"
     ),
 
     Exercise(
         id = "u179_s2_p1_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "masing-masing / berpisah",
-        sentenceWithBlank = "分别 (________)",
-        targetHanzi = "分别",
-        targetPinyin = "fēnbié",
-        correctAnswer = "fenbie",
-        keyboardKeys = listOf("f", "e", "n", "b", "i", "a", "o", "u", "g", "h", "s", "t"),
-        audioToSpeak = "分别"
+        targetTranslation = "mirip, serupa",
+        sentenceWithBlank = "类似 (________)",
+        targetHanzi = "类似",
+        targetPinyin = "lèisì",
+        correctAnswer = "leisi",
+        keyboardKeys = listOf("l", "e", "i", "s", "a", "o", "u", "n", "g", "h", "t", "m"),
+        audioToSpeak = "类似"
     ),
 
     Exercise(
         id = "u179_s2_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "通过 仔细 对比 ， 我 最终 选 了 性价比 更 高 的 那 款 。",
-        targetPinyin = "Tōngguò zǐxì duìbǐ , wǒ zuìzhōng xuǎn le xìngjiàbǐ gèng gāo de nà kuǎn .",
-        targetTranslation = "Setelah membandingkan dengan teliti, saya akhirnya memilih yang lebih sepadan harganya.",
-        correctAnswer = "Setelah membandingkan dengan teliti, saya akhirnya memilih yang lebih sepadan harganya.",
-        audioToSpeak = "通过仔细对比，我最终选了性价比更高的那款。",
+        targetHanzi = "他们 性格 很 相似。",
+        targetPinyin = "Tāmen xìnggé hěn xiāngsì.",
+        targetTranslation = "Sifat mereka sangat mirip.",
+        correctAnswer = "Sifat mereka sangat mirip.",
+        audioToSpeak = "他们性格很相似。",
         options = listOf(
-            "Setelah membandingkan dengan teliti, saya akhirnya memilih yang lebih sepadan harganya.",
-            "Mereka masing-masing memesan kopi dan teh hangat.",
-            "Olahraga berlebihan justru bisa melukai lutut.",
-            "Pemandangan matahari terbit di puncak gunung amat indah."
+            "Sifat mereka sangat mirip.",
+            "Sebelumnya saya juga pernah menemui masalah serupa.",
+            "Kakak perempuan dan adik perempuan wajahnya sangat mirip.",
+            "Suhu udara hari ini dua puluh derajat."
         )
     ),
 
@@ -101,17 +100,17 @@ val bab179Stage2Part1Exercises = listOf(
         id = "u179_s2_p1_q7",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Apa yang Anda dengar?",
-        targetHanzi = "他们 两 人 分别 负责 市场 推广 和 客户 服务 。",
-        targetPinyin = "Tāmen liǎng rén fēnbié fùzé shìchǎng tuīguǎng hé kèhù fúwù .",
-        targetTranslation = "Mereka berdua masing-masing bertanggung jawab atas pemasaran dan layanan pelanggan.",
-        correctAnswer = "Mereka berdua masing-masing bertanggung jawab atas pemasaran dan layanan pelanggan.",
+        targetHanzi = "这 个 比喻 很 好。",
+        targetPinyin = "Zhè gè bǐyù hěn hǎo.",
+        targetTranslation = "Perumpamaan ini sangat bagus.",
+        correctAnswer = "Perumpamaan ini sangat bagus.",
         illustrationRes = 0,
-        audioToSpeak = "他们两人分别负责市场推广和客户服务。",
+        audioToSpeak = "这个比喻很好。",
         options = listOf(
-            "Mereka berdua masing-masing bertanggung jawab atas pemasaran dan layanan pelanggan.",
-            "Kontras warna lukisan ini sangat kuat dan mencolok.",
-            "Jangan bekerja berlebihan sampai lupa makan siang.",
-            "Kesempatan kerja sama ini amat berharga bagi kami."
+            "Perumpamaan ini sangat bagus.",
+            "Tingkat kesulitan ujian kali ini tinggi.",
+            "Tingkat bahasa Mandarinnya sangat tinggi.",
+            "Tingkat kesulitan membaca buku ini tidak tinggi."
         )
     ),
 
@@ -119,37 +118,25 @@ val bab179Stage2Part1Exercises = listOf(
         id = "u179_s2_p1_q8",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Apa yang Anda dengar?",
-        targetTranslation = "Taruh kedua foto berdampingan untuk dibandingkan, perubahannya besar sekali.",
-        targetHanzi = "把 两 张 照片 放 在 一起 对比 ， 变化 太 大 了 。",
-        targetPinyin = "Bǎ liǎng zhāng zhàopiàn fàng zài yìqǐ duìbǐ , biànhuà tài dà le .",
-        wordChips = listOf("把:Bǎ", "两:liǎng", "张:zhāng", "照片:zhàopiàn", "放:fàng", "在:zài", "一起:yìqǐ", "对比:duìbǐ", "，:,", "变化:biànhuà", "太:tài", "大:dà", "了:le", "。:."),
-        correctAnswer = "把,两,张,照片,放,在,一起,对比,，,变化,太,大,了,。",
+        targetTranslation = "Sifat mereka sangat mirip.",
+        targetHanzi = "他们 性格 很 相似。",
+        targetPinyin = "Tāmen xìnggé hěn xiāngsì.",
+        wordChips = listOf("他们:Tāmen", "性格:xìnggé", "很:hěn", "相似。:xiāngsì."),
+        correctAnswer = "他们,性格,很,相似。",
         illustrationRes = 0,
-        audioToSpeak = "把两张照片放在一起对比，变化太大了。"
+        audioToSpeak = "他们性格很相似。"
     ),
 
     Exercise(
         id = "u179_s2_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Ketiga guru ini masing-masing berasal dari Beijing, Shanghai, dan Chengdu.",
-        targetHanzi = "这 三 位 老师 分别 来自 北京 、 上海 和 成都 。",
-        targetPinyin = "Zhè sān wèi lǎoshī fēnbié láizì Běijīng , Shànghǎi hé Chéngdū .",
-        wordChips = listOf("这:Zhè", "三:sān", "位:wèi", "老师:lǎoshī", "分别:fēnbié", "来自:láizì", "北京:Běijīng", "、:,", "上海:Shànghǎi", "和:hé", "成都:Chéngdū", "。:."),
-        correctAnswer = "这,三,位,老师,分别,来自,北京,、,上海,和,成都,。",
-        audioToSpeak = "这三位老师分别来自北京、上海和成都。"
-    ),
-
-    Exercise(
-        id = "u179_s2_p1_q10",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Sebelum membeli barang, membandingkan dulu tidak pernah salah.",
-        targetHanzi = "买 东西 前 货比三家 对比 一下 总 没 错 。",
-        targetPinyin = "Mǎi dōngxi qián huòbǐsānjiā duìbǐ yíxià zǒng méi cuò .",
-        wordChips = listOf("买:Mǎi", "东西:dōngxi", "前:qián", "货比三家:huòbǐsānjiā", "对比:duìbǐ", "一下:yíxià", "总:zǒng", "没:méi", "错:cuò", "。:."),
-        correctAnswer = "买,东西,前,货比三家,对比,一下,总,没,错,。",
-        audioToSpeak = "买东西前货比三家对比一下总没错。"
+        targetTranslation = "Perumpamaan ini sangat bagus.",
+        targetHanzi = "这 个 比喻 很 好。",
+        targetPinyin = "Zhè gè bǐyù hěn hǎo.",
+        wordChips = listOf("这:Zhè", "个:gè", "比喻:bǐyù", "很:hěn", "好。:hǎo."),
+        correctAnswer = "这,个,比喻,很,好。",
+        audioToSpeak = "这个比喻很好。"
     )
 )
 
@@ -158,16 +145,16 @@ val bab179Stage2Part2Exercises = listOf(
         id = "u179_s2_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "过度",
-        targetPinyin = "guòdù",
-        targetTranslation = "berlebihan",
-        correctAnswer = "berlebihan",
-        audioToSpeak = "过度",
+        targetHanzi = "类似",
+        targetPinyin = "lèisì",
+        targetTranslation = "mirip, serupa",
+        correctAnswer = "mirip, serupa",
+        audioToSpeak = "类似",
         pictureOptions = listOf(
-            PictureOption("u179_s2_p2_opt1_1", "berlebihan", "", R.drawable.art_med_headache, true),
-            PictureOption("u179_s2_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u179_s2_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u179_s2_p2_opt1_4", "jam tangan", "", R.drawable.art_acc_wristwatch, false)
+            PictureOption("u179_s2_p2_opt1_1", "mirip, serupa", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u179_s2_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u179_s2_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u179_s2_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
 
@@ -175,15 +162,15 @@ val bab179Stage2Part2Exercises = listOf(
         id = "u179_s2_p2_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "极其",
-        targetPinyin = "jíqí",
-        targetTranslation = "sangat / amat",
-        correctAnswer = "sangat / amat",
-        audioToSpeak = "极其",
+        targetHanzi = "比喻",
+        targetPinyin = "bǐyù",
+        targetTranslation = "perumpamaan",
+        correctAnswer = "perumpamaan",
+        audioToSpeak = "比喻",
         pictureOptions = listOf(
-            PictureOption("u179_s2_p2_opt2_1", "sangat / amat", "", R.drawable.art_eval_trophy, true),
-            PictureOption("u179_s2_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u179_s2_p2_opt2_3", "jaket", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u179_s2_p2_opt2_1", "perumpamaan", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u179_s2_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u179_s2_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u179_s2_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
@@ -194,10 +181,9 @@ val bab179Stage2Part2Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u179_s2_p2_m3_1", "对比", "duìbǐ", "membandingkan / kontras"),
-            MatchPairItem("u179_s2_p2_m3_2", "分别", "fēnbié", "masing-masing / berpisah"),
-            MatchPairItem("u179_s2_p2_m3_3", "过度", "guòdù", "berlebihan"),
-            MatchPairItem("u179_s2_p2_m3_4", "极其", "jíqí", "sangat / amat")
+            MatchPairItem("u179_s2_p2_m3_1", "相似", "xiāngsì", "mirip, serupa"),
+            MatchPairItem("u179_s2_p2_m3_2", "类似", "lèisì", "mirip, serupa"),
+            MatchPairItem("u179_s2_p2_m3_3", "比喻", "bǐyù", "perumpamaan")
         )
     ),
 
@@ -205,42 +191,42 @@ val bab179Stage2Part2Exercises = listOf(
         id = "u179_s2_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "berlebihan",
-        sentenceWithBlank = "过度 (________)",
-        targetHanzi = "过度",
-        targetPinyin = "guòdù",
-        correctAnswer = "guodu",
-        keyboardKeys = listOf("g", "u", "o", "d", "a", "e", "i", "n", "h", "s", "t", "l"),
-        audioToSpeak = "过度"
+        targetTranslation = "mirip, serupa",
+        sentenceWithBlank = "类似 (________)",
+        targetHanzi = "类似",
+        targetPinyin = "lèisì",
+        correctAnswer = "leisi",
+        keyboardKeys = listOf("l", "e", "i", "s", "a", "o", "u", "n", "g", "h", "t", "m"),
+        audioToSpeak = "类似"
     ),
 
     Exercise(
         id = "u179_s2_p2_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "sangat / amat",
-        sentenceWithBlank = "极其 (________)",
-        targetHanzi = "极其",
-        targetPinyin = "jíqí",
-        correctAnswer = "jiqi",
-        keyboardKeys = listOf("j", "i", "q", "a", "e", "o", "u", "n", "g", "h", "s", "t"),
-        audioToSpeak = "极其"
+        targetTranslation = "perumpamaan",
+        sentenceWithBlank = "比喻 (________)",
+        targetHanzi = "比喻",
+        targetPinyin = "bǐyù",
+        correctAnswer = "biyu",
+        keyboardKeys = listOf("b", "i", "y", "u", "a", "e", "o", "n", "g", "h", "s", "t"),
+        audioToSpeak = "比喻"
     ),
 
     Exercise(
         id = "u179_s2_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "过度 劳累 会 降低 人体 的 免疫力 。",
-        targetPinyin = "Guòdù láolèi huì jiàngdī réntǐ de miǎnyìlì .",
-        targetTranslation = "Kelelahan berlebihan dapat menurunkan daya tahan tubuh.",
-        correctAnswer = "Kelelahan berlebihan dapat menurunkan daya tahan tubuh.",
-        audioToSpeak = "过度劳累会降低人体的免疫力。",
+        targetHanzi = "我 以前 也 遇到 类似 问题。",
+        targetPinyin = "Wǒ yǐqián yě yùdào lèisì wèntí.",
+        targetTranslation = "Sebelumnya saya juga pernah menemui masalah serupa.",
+        correctAnswer = "Sebelumnya saya juga pernah menemui masalah serupa.",
+        audioToSpeak = "我以前也遇到类似问题。",
         options = listOf(
-            "Kelelahan berlebihan dapat menurunkan daya tahan tubuh.",
-            "Ia mengerjakan setiap detail tugasnya dengan amat teliti.",
-            "Mari kita bandingkan data penjualan tahun ini dan tahun lalu.",
-            "Setelah lulus, teman-teman pun berpisah ke kota masing-masing."
+            "Sebelumnya saya juga pernah menemui masalah serupa.",
+            "Kakak perempuan dan adik perempuan wajahnya sangat mirip.",
+            "Suhu udara hari ini dua puluh derajat.",
+            "Tingkat kesulitan ujian kali ini tinggi."
         )
     ),
 
@@ -248,17 +234,17 @@ val bab179Stage2Part2Exercises = listOf(
         id = "u179_s2_p2_q7",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Apa yang Anda dengar?",
-        targetHanzi = "这 位 教授 对 学生 的 论文 要求 极其 严格 。",
-        targetPinyin = "Zhè wèi jiàoshòu duì xuésheng de lùnwén yāoqiú jíqí yángé .",
-        targetTranslation = "Profesor ini amat ketat terhadap skripsi mahasiswanya.",
-        correctAnswer = "Profesor ini amat ketat terhadap skripsi mahasiswanya.",
+        targetHanzi = "姐姐 和 妹妹 长得 很 相似。",
+        targetPinyin = "Jiějie hé mèimei zhǎngde hěn xiāngsì.",
+        targetTranslation = "Kakak perempuan dan adik perempuan wajahnya sangat mirip.",
+        correctAnswer = "Kakak perempuan dan adik perempuan wajahnya sangat mirip.",
         illustrationRes = 0,
-        audioToSpeak = "这位教授对学生的论文要求极其严格。",
+        audioToSpeak = "姐姐和妹妹长得很相似。",
         options = listOf(
-            "Profesor ini amat ketat terhadap skripsi mahasiswanya.",
-            "Penggunaan ponsel berlebihan membuat mata cepat lelah.",
-            "Perbandingan kedua metode ini sangat jelas.",
-            "Kedua tim masing-masing mendapat medali emas dan perak."
+            "Kakak perempuan dan adik perempuan wajahnya sangat mirip.",
+            "Tingkat bahasa Mandarinnya sangat tinggi.",
+            "Tingkat kesulitan membaca buku ini tidak tinggi.",
+            "Sinar matahari di luar sangat terik."
         )
     ),
 
@@ -266,36 +252,24 @@ val bab179Stage2Part2Exercises = listOf(
         id = "u179_s2_p2_q8",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Apa yang Anda dengar?",
-        targetTranslation = "Tolong jangan mengemas barang secara berlebihan, usahakan lebih ramah lingkungan.",
-        targetHanzi = "请 不要 过度 包装 商品 ， 尽量 环保 一些 。",
-        targetPinyin = "Qǐng búyào guòdù bāozhuāng shāngpǐn , jǐnliàng huánbǎo yìxiē .",
-        wordChips = listOf("请:Qǐng", "不要:búyào", "过度:guòdù", "包装:bāozhuāng", "商品:shāngpǐn", "，:,", "尽量:jǐnliàng", "环保:huánbǎo", "一些:yìxiē", "。:."),
-        correctAnswer = "请,不要,过度,包装,商品,，,尽量,环保,一些,。",
+        targetTranslation = "Sebelumnya saya juga pernah menemui masalah serupa.",
+        targetHanzi = "我 以前 也 遇到 类似 问题。",
+        targetPinyin = "Wǒ yǐqián yě yùdào lèisì wèntí.",
+        wordChips = listOf("我:Wǒ", "以前:yǐqián", "也:yě", "遇到:yùdào", "类似:lèisì", "问题。:wèntí."),
+        correctAnswer = "我,以前,也,遇到,类似,问题。",
         illustrationRes = 0,
-        audioToSpeak = "请不要过度包装商品，尽量环保一些。"
+        audioToSpeak = "我以前也遇到类似问题。"
     ),
 
     Exercise(
         id = "u179_s2_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Pengalaman kali ini amat berharga bagi saya.",
-        targetHanzi = "这 次 经历 对 我 来说 极其 宝贵 。",
-        targetPinyin = "Zhè cì jīnglì duì wǒ láishuō jíqí bǎoguì .",
-        wordChips = listOf("这:Zhè", "次:cì", "经历:jīnglì", "对:duì", "我:wǒ", "来说:láishuō", "极其:jíqí", "宝贵:bǎoguì", "。:."),
-        correctAnswer = "这,次,经历,对,我,来说,极其,宝贵,。",
-        audioToSpeak = "这次经历对我来说极其宝贵。"
-    ),
-
-    Exercise(
-        id = "u179_s2_p2_q10",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Ia tampak amat tenang saat menjawab pertanyaan.",
-        targetHanzi = "他 回答 问题 时 表现 得 极其 冷静 。",
-        targetPinyin = "Tā huídá wèntí shí biǎoxiàn de jíqí lěngjìng .",
-        wordChips = listOf("他:Tā", "回答:huídá", "问题:wèntí", "时:shí", "表现:biǎoxiàn", "得:de", "极其:jíqí", "冷静:lěngjìng", "。:."),
-        correctAnswer = "他,回答,问题,时,表现,得,极其,冷静,。",
-        audioToSpeak = "他回答问题时表现得极其冷静。"
+        targetTranslation = "Kakak perempuan dan adik perempuan wajahnya sangat mirip.",
+        targetHanzi = "姐姐 和 妹妹 长得 很 相似。",
+        targetPinyin = "Jiějie hé mèimei zhǎngde hěn xiāngsì.",
+        wordChips = listOf("姐姐:Jiějie", "和:hé", "妹妹:mèimei", "长得:zhǎngde", "很:hěn", "相似。:xiāngsì."),
+        correctAnswer = "姐姐,和,妹妹,长得,很,相似。",
+        audioToSpeak = "姐姐和妹妹长得很相似。"
     )
 )
