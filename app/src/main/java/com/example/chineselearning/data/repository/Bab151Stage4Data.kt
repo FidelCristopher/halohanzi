@@ -11,29 +11,34 @@ val bab151Stage4Part1Exercises = listOf(
         id = "u151_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "体会",
-        targetPinyin = "tǐhuì",
-        targetTranslation = "menghayati / memahami mendalam",
-        correctAnswer = "menghayati / memahami mendalam",
-        audioToSpeak = "体会",
+        targetHanzi = "登记",
+        targetPinyin = "dēngjì",
+        targetTranslation = "Mendaftar / mencatat",
+        correctAnswer = "Mendaftar / mencatat",
+        audioToSpeak = "登记",
         pictureOptions = listOf(
-            PictureOption("u151_s4_p1_opt1_1", "menghayati / memahami mendalam", "", R.drawable.art_edu_study, true),
-            PictureOption("u151_s4_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u151_s4_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u151_s4_p1_opt1_4", "dokter", "", R.drawable.art_person_dokter, false)
+            PictureOption("u151_s4_p1_opt1_1", "Mendaftar / mencatat", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u151_s4_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u151_s4_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u151_s4_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
 
     Exercise(
         id = "u151_s4_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Hanya dengan mengalami sendiri barulah kita benar-benar menghayati kerja keras orang tua.",
-        targetHanzi = "亲身 经历 后 才 能 深切 体会 父母 辛劳 。",
-        targetPinyin = "Qīnshēn jīnglì hòu cái néng shēnqiè tǐhuì fùmǔ xīnláo .",
-        wordChips = listOf("亲身:Qīnshēn", "经历:jīnglì", "后:hòu", "才:cái", "能:néng", "深切:shēnqiè", "体会:tǐhuì", "父母:fùmǔ", "辛劳:xīnláo", "。:."),
-        correctAnswer = "亲身,经历,后,才,能,深切,体会,父母,辛劳,。",
-        audioToSpeak = "亲身经历后才能深切体会父母辛劳。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "注册",
+        targetPinyin = "zhùcè",
+        targetTranslation = "Mendaftar akun / registrasi",
+        correctAnswer = "Mendaftar akun / registrasi",
+        audioToSpeak = "注册",
+        pictureOptions = listOf(
+            PictureOption("u151_s4_p1_opt2_1", "Mendaftar akun / registrasi", "", R.drawable.art_digi_internet, true),
+            PictureOption("u151_s4_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u151_s4_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u151_s4_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+        )
     ),
 
     Exercise(
@@ -42,10 +47,9 @@ val bab151Stage4Part1Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u151_s4_p1_m3_1", "体会", "tǐhuì", "menghayati / memahami"),
-            MatchPairItem("u151_s4_p1_m3_2", "意识", "yìshí", "kesadaran / menyadari"),
-            MatchPairItem("u151_s4_p1_m3_3", "知名", "zhīmíng", "terkenal / ternama"),
-            MatchPairItem("u151_s4_p1_m3_4", "周年", "zhōunián", "peringatan tahunan")
+            MatchPairItem("u151_s4_p1_m3_1", "登记", "dēngjì", "Mendaftar / mencatat"),
+            MatchPairItem("u151_s4_p1_m3_2", "注册", "zhùcè", "Mendaftar akun / registrasi"),
+            MatchPairItem("u151_s4_p1_m3_3", "记载", "jìzǎi", "Mencatat sejarah")
         )
     ),
 
@@ -53,101 +57,86 @@ val bab151Stage4Part1Exercises = listOf(
         id = "u151_s4_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "menghayati / memahami mendalam",
-        sentenceWithBlank = "体会 (________)",
-        targetHanzi = "体会",
-        targetPinyin = "tǐhuì",
-        correctAnswer = "tihui",
-        keyboardKeys = listOf("t", "i", "h", "u", "y", "s", "z", "m", "n", "g", "o", "a"),
-        audioToSpeak = "体会"
+        targetTranslation = "Mendaftar / mencatat",
+        sentenceWithBlank = "登记 (________)",
+        targetHanzi = "登记",
+        targetPinyin = "dēngjì",
+        correctAnswer = "dengji",
+        keyboardKeys = listOf("d", "e", "n", "g", "j", "i", "a", "o", "u", "h", "s", "t"),
+        audioToSpeak = "登记"
     ),
 
     Exercise(
         id = "u151_s4_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Semakin banyak orang menyadari pentingnya menjaga keseimbangan kesehatan mental.",
-        targetHanzi = "越来越 多 的 人 意识 到 心理 健康 的 重要 。",
-        targetPinyin = "Yuèláiyuè duō de rén yìshí dào xīnlǐ jiànkāng de zhòngyào .",
-        wordChips = listOf("越来越:Yuèláiyuè", "多:duō", "的:de", "人:rén", "意识:yìshí", "到:dào", "心理:xīnlǐ", "健康:jiànkāng", "的:de", "重要:zhòngyào", "。:."),
-        correctAnswer = "越来越,多,的,人,意识,到,心理,健康,的,重要,。",
-        illustrationRes = 0,
-        audioToSpeak = "越来越多的人意识到心理健康的重要。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Mendaftar akun / registrasi",
+        sentenceWithBlank = "注册 (________)",
+        targetHanzi = "注册",
+        targetPinyin = "zhùcè",
+        correctAnswer = "zhuce",
+        keyboardKeys = listOf("z", "h", "u", "c", "e", "a", "i", "o", "n", "g", "s", "t"),
+        audioToSpeak = "注册"
     ),
 
     Exercise(
         id = "u151_s4_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "仔细 朗读 这 首 诗 ， 你 会 体会 到 别样 的 意境 。",
-        targetPinyin = "Zǐxì lǎngdú zhè shǒu shī , nǐ huì tǐhuì dào biéyàng de yìjìng .",
-        targetTranslation = "Bacalah puisi ini dengan saksama, kamu akan menghayati suasana batin yang istimewa.",
-        correctAnswer = "Zǐxì lǎngdú zhè shǒu shī , nǐ huì tǐhuì dào biéyàng de yìjìng .\n仔细 朗读 这 首 诗 ， 你 会 体会 到 别样 的 意境 。",
+        targetHanzi = "请 先 登记 信息。",
+        targetPinyin = "Qǐng xiān dēngjì xìnxī.",
+        targetTranslation = "Tolong daftarkan informasi dulu.",
+        correctAnswer = "Tolong daftarkan informasi dulu.",
+        audioToSpeak = "请先登记信息。",
         options = listOf(
-            "Zǐxì lǎngdú zhè shǒu shī , nǐ huì tǐhuì dào biéyàng de yìjìng .\n仔细 朗读 这 首 诗 ， 你 会 体会 到 别样 的 意境 。",
-            "Tā měitiān zǎoshang qù gōngyuán pǎobù duànliàn .\n他 每天 早上 去 公园 跑步 锻炼 。",
-            "Wǒmen wǎnshang yìqǐ qù chāoshì mǎi shuǐguǒ .\n我们 晚上 一起 去 超市 买 水果 。"
-        ),
-        audioToSpeak = "仔细朗读这首诗，你会体会到别样的意境。"
+            "Tolong daftarkan informasi dulu.",
+            "Tolong konfirmasi waktunya sebentar.",
+            "Saya hampir tidak mengenalinya.",
+            "Kita harus sadar diri mematuhi aturan lalu lintas."
+        )
     ),
 
     Exercise(
         id = "u151_s4_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "意识",
-        targetPinyin = "yìshí",
-        targetTranslation = "kesadaran / menyadari",
-        correctAnswer = "kesadaran / menyadari",
-        audioToSpeak = "意识",
-        pictureOptions = listOf(
-            PictureOption("u151_s4_p1_opt7_1", "kesadaran / menyadari", "", R.drawable.art_log_question, true),
-            PictureOption("u151_s4_p1_opt7_2", "berenang", "", R.drawable.art_sport_swim, false),
-            PictureOption("u151_s4_p1_opt7_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u151_s4_p1_opt7_4", "bunga", "", R.drawable.art_nature_flower, false)
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "我 注册 了 新 账号。",
+        targetPinyin = "Wǒ zhùcè le xīn zhànghào.",
+        targetTranslation = "Saya sudah mendaftar akun baru.",
+        correctAnswer = "Saya sudah mendaftar akun baru.",
+        illustrationRes = 0,
+        audioToSpeak = "我注册了新账号。",
+        options = listOf(
+            "Saya sudah mendaftar akun baru.",
+            "Masuk gedung perlu mendaftar di resepsionis.",
+            "Dia memimpin kami berkeliling.",
+            "Tim kami sementara unggul."
         )
     ),
 
     Exercise(
         id = "u151_s4_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "kesadaran / menyadari",
-        sentenceWithBlank = "意识 (________)",
-        targetHanzi = "意识",
-        targetPinyin = "yìshí",
-        correctAnswer = "yishi",
-        keyboardKeys = listOf("y", "i", "s", "h", "t", "u", "z", "m", "n", "g", "o", "a"),
-        audioToSpeak = "意识"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Tolong daftarkan informasi dulu.",
+        targetHanzi = "请 先 登记 信息。",
+        targetPinyin = "Qǐng xiān dēngjì xìnxī.",
+        wordChips = listOf("请:Qǐng", "先:xiān", "登记:dēngjì", "信息。:xìnxī."),
+        correctAnswer = "请,先,登记,信息。",
+        illustrationRes = 0,
+        audioToSpeak = "请先登记信息。"
     ),
 
     Exercise(
         id = "u151_s4_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Meningkatkan kesadaran pelestarian lingkungan dimulai dari kebiasaan kecil sehari-hari.",
-        targetHanzi = "提高 环保 意识 从 日常 小事 做起 。",
-        targetPinyin = "Tígāo huánbǎo yìshí cóng rìcháng xiǎoshì zuòqǐ .",
-        wordChips = listOf("提高:Tígāo", "环保:huánbǎo", "意识:yìshí", "从:cóng", "日常:rìcháng", "小事:xiǎoshì", "做起:zuòqǐ", "。:."),
-        correctAnswer = "提高,环保,意识,从,日常,小事,做起,。",
-        audioToSpeak = "提高环保意识从日常小事做起。"
-    ),
-
-    Exercise(
-        id = "u151_s4_p1_q10",
-        type = ExerciseType.SENTENCE_CHOICE,
-        title = "Apa yang Anda dengar?",
-        targetHanzi = "他 很 快 意识 到 自己 的 疏忽 并 及时 改正 了 。",
-        targetPinyin = "Tā hěn kuài yìshí dào zìjǐ de shūhu bìng jíshí gǎizhèng le .",
-        targetTranslation = "Dia segera menyadari kelalaiannya sendiri dan memperbaikinya tepat waktu.",
-        correctAnswer = "Tā hěn kuài yìshí dào zìjǐ de shūhu bìng jíshí gǎizhèng le .\n他 很 快 意识 到 自己 的 疏忽 并 及时 改正 了 。",
-        options = listOf(
-            "Tā hěn kuài yìshí dào zìjǐ de shūhu bìng jíshí gǎizhèng le .\n他 很 快 意识 到 自己 的 疏忽 并 及时 改正 了 。",
-            "Jīntiān tiānqì hěn hǎo ， wǒmen qù páshān ba .\n今天 天气 很 好 ， 我们 去 爬山 吧 。",
-            "Zhè jiā cāntīng de miàntiáo fēicháng hǎochī .\n这 家 餐厅 的 面条 非常 好吃 。"
-        ),
-        illustrationRes = 0,
-        audioToSpeak = "他很快意识到自己的疏忽并及时改正了。"
+        targetTranslation = "Saya sudah mendaftar akun baru.",
+        targetHanzi = "我 注册 了 新 账号。",
+        targetPinyin = "Wǒ zhùcè le xīn zhànghào.",
+        wordChips = listOf("我:Wǒ", "注册:zhùcè", "了:le", "新:xīn", "账号。:zhànghào."),
+        correctAnswer = "我,注册,了,新,账号。",
+        audioToSpeak = "我注册了新账号。"
     )
 )
 
@@ -156,29 +145,34 @@ val bab151Stage4Part2Exercises = listOf(
         id = "u151_s4_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "知名",
-        targetPinyin = "zhīmíng",
-        targetTranslation = "terkenal / ternama",
-        correctAnswer = "terkenal / ternama",
-        audioToSpeak = "知名",
+        targetHanzi = "注册",
+        targetPinyin = "zhùcè",
+        targetTranslation = "Mendaftar akun / registrasi",
+        correctAnswer = "Mendaftar akun / registrasi",
+        audioToSpeak = "注册",
         pictureOptions = listOf(
-            PictureOption("u151_s4_p2_opt1_1", "terkenal / ternama", "", R.drawable.art_trophy_celebration, true),
-            PictureOption("u151_s4_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u151_s4_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u151_s4_p2_opt1_4", "mobil", "", R.drawable.art_trans_car, false)
+            PictureOption("u151_s4_p2_opt1_1", "Mendaftar akun / registrasi", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u151_s4_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u151_s4_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u151_s4_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
 
     Exercise(
         id = "u151_s4_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Profesor itu adalah ilmuwan kognitif ternama yang telah menulis banyak buku.",
-        targetHanzi = "那 位 教授 是 国际 知名 的 科学家 。",
-        targetPinyin = "Nà wèi jiàoshòu shì guójì zhīmíng de kēxuéjiā .",
-        wordChips = listOf("那:Nà", "位:wèi", "教授:jiàoshòu", "是:shì", "国际:guójì", "知名:zhīmíng", "的:de", "科学家:kēxuéjiā", "。:."),
-        correctAnswer = "那,位,教授,是,国际,知名,的,科学家,。",
-        audioToSpeak = "那位教授是国际知名的科学家。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "记载",
+        targetPinyin = "jìzǎi",
+        targetTranslation = "Mencatat sejarah",
+        correctAnswer = "Mencatat sejarah",
+        audioToSpeak = "记载",
+        pictureOptions = listOf(
+            PictureOption("u151_s4_p2_opt2_1", "Mencatat sejarah", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u151_s4_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u151_s4_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u151_s4_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
     ),
 
     Exercise(
@@ -187,10 +181,9 @@ val bab151Stage4Part2Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u151_s4_p2_m3_1", "知名", "zhīmíng", "terkenal / ternama"),
-            MatchPairItem("u151_s4_p2_m3_2", "周年", "zhōunián", "peringatan tahunan"),
-            MatchPairItem("u151_s4_p2_m3_3", "体会", "tǐhuì", "menghayati"),
-            MatchPairItem("u151_s4_p2_m3_4", "意识", "yìshí", "kesadaran")
+            MatchPairItem("u151_s4_p2_m3_1", "登记", "dēngjì", "Mendaftar / mencatat"),
+            MatchPairItem("u151_s4_p2_m3_2", "注册", "zhùcè", "Mendaftar akun / registrasi"),
+            MatchPairItem("u151_s4_p2_m3_3", "记载", "jìzǎi", "Mencatat sejarah")
         )
     ),
 
@@ -198,100 +191,85 @@ val bab151Stage4Part2Exercises = listOf(
         id = "u151_s4_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "terkenal / ternama",
-        sentenceWithBlank = "知名 (________)",
-        targetHanzi = "知名",
-        targetPinyin = "zhīmíng",
-        correctAnswer = "zhiming",
-        keyboardKeys = listOf("z", "h", "i", "m", "n", "g", "o", "u", "a", "t", "y", "s"),
-        audioToSpeak = "知名"
+        targetTranslation = "Mendaftar akun / registrasi",
+        sentenceWithBlank = "注册 (________)",
+        targetHanzi = "注册",
+        targetPinyin = "zhùcè",
+        correctAnswer = "zhuce",
+        keyboardKeys = listOf("z", "h", "u", "c", "e", "a", "i", "o", "n", "g", "s", "t"),
+        audioToSpeak = "注册"
     ),
 
     Exercise(
         id = "u151_s4_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Bulan depan universitas kami akan menggelar acara peringatan ulang tahun kelima puluh.",
-        targetHanzi = "下 个 月 学校 举行 建校 五十 周年 庆典 。",
-        targetPinyin = "Xià ge yuè xuéxiào jǔxíng jiànxiào wǔshí zhōunián qìngdiǎn .",
-        wordChips = listOf("下:Xià", "个:ge", "月:yuè", "学校:xuéxiào", "举行:jǔxíng", "建校:jiànxiào", "五十:wǔshí", "周年:zhōunián", "庆典:qìngdiǎn", "。:."),
-        correctAnswer = "下,个,月,学校,举行,建校,五十,周年,庆典,。",
-        illustrationRes = 0,
-        audioToSpeak = "下个月学校举行建校五十周年庆典。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Mencatat sejarah",
+        sentenceWithBlank = "记载 (________)",
+        targetHanzi = "记载",
+        targetPinyin = "jìzǎi",
+        correctAnswer = "jizai",
+        keyboardKeys = listOf("j", "i", "z", "a", "e", "o", "u", "n", "g", "h", "s", "t"),
+        audioToSpeak = "记载"
     ),
 
     Exercise(
         id = "u151_s4_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "这 所 大学 培养 出 了 许多 知名 学者 与 工程师 。",
-        targetPinyin = "Zhè suǒ dàxué péiyǎng chū le xǔduō zhīmíng xuézhě yǔ gōngchéngshī .",
-        targetTranslation = "Universitas ini telah melahirkan banyak sarjana dan insinyur ternama.",
-        correctAnswer = "Zhè suǒ dàxué péiyǎng chū le xǔduō zhīmíng xuézhě yǔ gōngchéngshī .\n这 所 大学 培养 出 了 许多 知名 学者 与 工程师 。",
+        targetHanzi = "历史 书 上 记载 了 这件事。",
+        targetPinyin = "Lìshǐ shū shàng jìzǎi le zhèjiànshì.",
+        targetTranslation = "Buku sejarah mencatat peristiwa ini.",
+        correctAnswer = "Buku sejarah mencatat peristiwa ini.",
+        audioToSpeak = "历史书上记载了这件事。",
         options = listOf(
-            "Zhè suǒ dàxué péiyǎng chū le xǔduō zhīmíng xuézhě yǔ gōngchéngshī .\n这 所 大学 培养 出 了 许多 知名 学者 与 工程师 。",
-            "Wǒ zǎoshang chī le miànbāo hé jīdàn .\n我 早上 吃 了 面包 和 鸡蛋 。",
-            "Tā zhèngzài túshūguǎn kàn yì běn xīn shū .\n他 正在 图书馆 看 一 本 新 书 。"
-        ),
-        audioToSpeak = "这所大学培养出了许多知名学者与工程师。"
+            "Buku sejarah mencatat peristiwa ini.",
+            "Saya hampir tidak mengenalinya.",
+            "Kita harus sadar diri mematuhi aturan lalu lintas.",
+            "Tolong daftarkan informasi dulu."
+        )
     ),
 
     Exercise(
         id = "u151_s4_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "周年",
-        targetPinyin = "zhōunián",
-        targetTranslation = "peringatan tahunan",
-        correctAnswer = "peringatan tahunan",
-        audioToSpeak = "周年",
-        pictureOptions = listOf(
-            PictureOption("u151_s4_p2_opt7_1", "peringatan tahunan", "", R.drawable.art_calendar_clock, true),
-            PictureOption("u151_s4_p2_opt7_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u151_s4_p2_opt7_3", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u151_s4_p2_opt7_4", "teh", "", R.drawable.art_food_tea, false)
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "进 大楼 需要 在 前台 登记。",
+        targetPinyin = "Jìn dàlóu xūyào zài qiántái dēngjì.",
+        targetTranslation = "Masuk gedung perlu mendaftar di resepsionis.",
+        correctAnswer = "Masuk gedung perlu mendaftar di resepsionis.",
+        illustrationRes = 0,
+        audioToSpeak = "进大楼需要在前台登记。",
+        options = listOf(
+            "Masuk gedung perlu mendaftar di resepsionis.",
+            "Dia memimpin kami berkeliling.",
+            "Tim kami sementara unggul.",
+            "Silakan ambil paket Anda di lantai satu."
         )
     ),
 
     Exercise(
         id = "u151_s4_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "peringatan tahunan",
-        sentenceWithBlank = "周年 (________)",
-        targetHanzi = "周年",
-        targetPinyin = "zhōunián",
-        correctAnswer = "zhounian",
-        keyboardKeys = listOf("z", "h", "o", "u", "n", "i", "a", "m", "g", "t", "y", "s"),
-        audioToSpeak = "周年"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Buku sejarah mencatat peristiwa ini.",
+        targetHanzi = "历史 书 上 记载 了 这件事。",
+        targetPinyin = "Lìshǐ shū shàng jìzǎi le zhèjiànshì.",
+        wordChips = listOf("历史:Lìshǐ", "书:shū", "上:shàng", "记载:jìzǎi", "了:le", "这件事。:zhèjiànshì."),
+        correctAnswer = "历史,书,上,记载,了,这件事。",
+        illustrationRes = 0,
+        audioToSpeak = "历史书上记载了这件事。"
     ),
 
     Exercise(
         id = "u151_s4_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Museum ini merayakan peringatan sepuluh tahun pembukaannya dengan pameran khusus.",
-        targetHanzi = "博物馆 举办 展览 庆祝 开馆 十 周年 。",
-        targetPinyin = "Bówùguǎn jǔbàn zhǎnlǎn qìngzhù kāiguǎn shí zhōunián .",
-        wordChips = listOf("博物馆:Bówùguǎn", "举办:jǔbàn", "展览:zhǎnlǎn", "庆祝:qìngzhù", "开馆:kāiguǎn", "十:shí", "周年:zhōunián", "。:."),
-        correctAnswer = "博物馆,举办,展览,庆祝,开馆,十,周年,。",
-        audioToSpeak = "博物馆举办展览庆祝开馆十周年。"
-    ),
-
-    Exercise(
-        id = "u151_s4_p2_q10",
-        type = ExerciseType.SENTENCE_CHOICE,
-        title = "Apa yang Anda dengar?",
-        targetHanzi = "在 建校 周年 活动 中 ， 校友 们 分享 了 珍贵 体会 。",
-        targetPinyin = "Zài jiànxiào zhōunián huódòng zhōng , xiàoyǒu men fēnxiǎng le zhēnguì tǐhuì .",
-        targetTranslation = "Dalam acara peringatan hari jadi kampus, para alumni berbagi penghayatan berharga.",
-        correctAnswer = "Zài jiànxiào zhōunián huódòng zhōng , xiàoyǒu men fēnxiǎng le zhēnguì tǐhuì .\n在 建校 周年 活动 中 ， 校友 们 分享 了 珍贵 体会 。",
-        options = listOf(
-            "Zài jiànxiào zhōunián huódòng zhōng , xiàoyǒu men fēnxiǎng le zhēnguì tǐhuì .\n在 建校 周年 活动 中 ， 校友 们 分享 了 珍贵 体会 。",
-            "Wǒmen xīngqītiān qù bó wù guǎn cānguān .\n我们 星期天 去 博物馆 参观 。",
-            "Zhè běn cídiǎn bāngzhù le hěn duō xuésheng .\n这 本 词典 帮助 了 很 多 学生 。"
-        ),
-        illustrationRes = 0,
-        audioToSpeak = "在建校周年活动中，校友们分享了珍贵体会。"
+        targetTranslation = "Masuk gedung perlu mendaftar di resepsionis.",
+        targetHanzi = "进 大楼 需要 在 前台 登记。",
+        targetPinyin = "Jìn dàlóu xūyào zài qiántái dēngjì.",
+        wordChips = listOf("进:Jìn", "大楼:dàlóu", "需要:xūyào", "在:zài", "前台:qiántái", "登记。:dēngjì."),
+        correctAnswer = "进,大楼,需要,在,前台,登记。",
+        audioToSpeak = "进大楼需要在前台登记。"
     )
 )

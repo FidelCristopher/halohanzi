@@ -11,16 +11,16 @@ val bab162Stage4Part1Exercises = listOf(
         id = "u162_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "签",
-        targetPinyin = "qiān",
-        targetTranslation = "menandatangani",
-        correctAnswer = "menandatangani",
-        audioToSpeak = "签",
+        targetHanzi = "商务",
+        targetPinyin = "shāngwù",
+        targetTranslation = "Urusan bisnis",
+        correctAnswer = "Urusan bisnis",
+        audioToSpeak = "商务",
         pictureOptions = listOf(
-            PictureOption("u162_s4_p1_opt1_1", "menandatangani", "", R.drawable.art_edu_pen_pencil, true),
-            PictureOption("u162_s4_p1_opt1_2", "kebugaran", "", R.drawable.art_sport_fitness, false),
-            PictureOption("u162_s4_p1_opt1_3", "hadiah", "", R.drawable.art_etq_gift, false),
-            PictureOption("u162_s4_p1_opt1_4", "stasiun kereta", "", R.drawable.art_trans_train_station, false)
+            PictureOption("u162_s4_p1_opt1_1", "Urusan bisnis", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u162_s4_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u162_s4_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u162_s4_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
 
@@ -28,16 +28,16 @@ val bab162Stage4Part1Exercises = listOf(
         id = "u162_s4_p1_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "签订",
-        targetPinyin = "qiāndìng",
-        targetTranslation = "meneken kontrak",
-        correctAnswer = "meneken kontrak",
-        audioToSpeak = "签订",
+        targetHanzi = "交易",
+        targetPinyin = "jiāoyì",
+        targetTranslation = "Transaksi / berdagang",
+        correctAnswer = "Transaksi / berdagang",
+        audioToSpeak = "交易",
         pictureOptions = listOf(
-            PictureOption("u162_s4_p1_opt2_1", "meneken kontrak", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u162_s4_p1_opt2_2", "melukis", "", R.drawable.art_hobby_painting, false),
-            PictureOption("u162_s4_p1_opt2_3", "mal", "", R.drawable.art_shop_mall, false),
-            PictureOption("u162_s4_p1_opt2_4", "cuaca cerah", "", R.drawable.art_weather_sunny, false)
+            PictureOption("u162_s4_p1_opt2_1", "Transaksi / berdagang", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u162_s4_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u162_s4_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u162_s4_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
 
@@ -47,10 +47,9 @@ val bab162Stage4Part1Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u162_s4_p1_m3_1", "签", "qiān", "menandatangani"),
-            MatchPairItem("u162_s4_p1_m3_2", "签订", "qiāndìng", "meneken kontrak"),
-            MatchPairItem("u162_s4_p1_m3_3", "签名", "qiānmíng", "tanda tangan nama"),
-            MatchPairItem("u162_s4_p1_m3_4", "签字", "qiānzì", "membubuhkan tanda tangan")
+            MatchPairItem("u162_s4_p1_m3_1", "商务", "shāngwù", "Urusan bisnis"),
+            MatchPairItem("u162_s4_p1_m3_2", "交易", "jiāoyì", "Transaksi / berdagang"),
+            MatchPairItem("u162_s4_p1_m3_3", "成本", "chéngběn", "Biaya")
         )
     ),
 
@@ -58,96 +57,86 @@ val bab162Stage4Part1Exercises = listOf(
         id = "u162_s4_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "menandatangani",
-        sentenceWithBlank = "签 (________)",
-        targetHanzi = "签",
-        targetPinyin = "qiān",
-        correctAnswer = "qian",
-        keyboardKeys = listOf("q", "i", "a", "n", "d", "g", "m", "z", "e", "o", "u", "s"),
-        audioToSpeak = "签"
+        targetTranslation = "Urusan bisnis",
+        sentenceWithBlank = "商务 (________)",
+        targetHanzi = "商务",
+        targetPinyin = "shāngwù",
+        correctAnswer = "shangwu",
+        keyboardKeys = listOf("s", "h", "a", "n", "g", "w", "u", "e", "i", "o", "t", "l"),
+        audioToSpeak = "商务"
     ),
 
     Exercise(
         id = "u162_s4_p1_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "meneken kontrak",
-        sentenceWithBlank = "签订 (________)",
-        targetHanzi = "签订",
-        targetPinyin = "qiāndìng",
-        correctAnswer = "qianding",
-        keyboardKeys = listOf("q", "i", "a", "n", "d", "g", "m", "z", "e", "o", "u", "s"),
-        audioToSpeak = "签订"
+        targetTranslation = "Transaksi / berdagang",
+        sentenceWithBlank = "交易 (________)",
+        targetHanzi = "交易",
+        targetPinyin = "jiāoyì",
+        correctAnswer = "jiaoyi",
+        keyboardKeys = listOf("j", "i", "a", "o", "y", "e", "u", "n", "g", "h", "s", "t"),
+        audioToSpeak = "交易"
     ),
 
     Exercise(
         id = "u162_s4_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "收到 快递 包裹 时 请 确认 无误 后 再 签 收 。",
-        targetPinyin = "Shōudào kuàidì bāoguǒ shí qǐng quèrèn wúwù hòu zài qiān shōu .",
-        targetTranslation = "Saat menerima paket kiriman, harap pastikan tidak ada kesalahan sebelum menandatangani penerimaan.",
-        correctAnswer = "Shōudào kuàidì bāoguǒ shí qǐng quèrèn wúwù hòu zài qiān shōu .\n收到 快递 包裹 时 请 确认 无误 后 再 签 收 。",
+        targetHanzi = "爸爸 去 参加 商务 会议。",
+        targetPinyin = "Bàba qù cānjiā shāngwù huìyì.",
+        targetTranslation = "Ayah pergi menghadiri rapat bisnis.",
+        correctAnswer = "Ayah pergi menghadiri rapat bisnis.",
+        audioToSpeak = "爸爸去参加商务会议。",
         options = listOf(
-            "Shōudào kuàidì bāoguǒ shí qǐng quèrèn wúwù hòu zài qiān shōu .\n收到 快递 包裹 时 请 确认 无误 后 再 签 收 。",
-            "Wǒ hé péngyou zhōumò qù hǎibiān wán le .\n我 和 朋友 周末 去 海边 玩 了 。",
-            "Zhè jiā diàn de kāfēi hé dàngāo dōu hěn xiāng .\n这 家 店 的 咖啡 和 蛋糕 都 很 香 。"
-        ),
-        audioToSpeak = "收到快递包裹时请确认无误后再签收。"
+            "Ayah pergi menghadiri rapat bisnis.",
+            "Dia adalah rekan baik saya.",
+            "Tolong beri saya tanda tangan!",
+            "Pergi ke museum itu perlu reservasi terlebih dahulu."
+        )
     ),
 
     Exercise(
         id = "u162_s4_p1_q7",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Apa yang Anda dengar?",
-        targetHanzi = "经过 三 天 友好 谈判 ， 双方 顺利 签订 了 战略 协议 。",
-        targetPinyin = "Jīngguò sān tiān yǒuhǎo tánpàn , shuāngfāng shùnlì qiāndìng le zhànlüè xiéyì .",
-        targetTranslation = "Setelah tiga hari negosiasi bersahabat, kedua pihak lancar meneken perjanjian strategis.",
-        correctAnswer = "Jīngguò sān tiān yǒuhǎo tánpàn , shuāngfāng shùnlì qiāndìng le zhànlüè xiéyì .\n经过 三 天 友好 谈判 ， 双方 顺利 签订 了 战略 协议 。",
-        options = listOf(
-            "Jīngguò sān tiān yǒuhǎo tánpàn , shuāngfāng shùnlì qiāndìng le zhànlüè xiéyì .\n经过 三 天 友好 谈判 ， 双方 顺利 签订 了 战略 协议 。",
-            "Tā měitiān xiàwǔ zài cāochǎng dǎ lánqiú .\n他 每天 下午 在 操场 打 篮球 。",
-            "Jīntiān wǎnshang de yuèliang yòu dà yòu yuán .\n今天 晚上 的 月亮 又 大 又 圆 。"
-        ),
+        targetHanzi = "这个 产品 成本 很 低。",
+        targetPinyin = "Zhège chǎnpǐn chéngběn hěn dī.",
+        targetTranslation = "Biaya produk ini sangat rendah.",
+        correctAnswer = "Biaya produk ini sangat rendah.",
         illustrationRes = 0,
-        audioToSpeak = "经过三天友好谈判，双方顺利签订了战略协议。"
+        audioToSpeak = "这个产品成本很低。",
+        options = listOf(
+            "Biaya produk ini sangat rendah.",
+            "Perusahaan ingin menurunkan biaya produksi.",
+            "Ini adalah rencana jangka pendek.",
+            "Dia menekuni bidang pendidikan."
+        )
     ),
 
     Exercise(
         id = "u162_s4_p1_q8",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Apa yang Anda dengar?",
-        targetTranslation = "Ia baru saja menandatangani kontrak kerja tiga tahun dengan perusahaan itu.",
-        targetHanzi = "她 与 这 家 公司 签 了 三 年 合同 。",
-        targetPinyin = "Tā yǔ zhè jiā gōngsī qiān le sān nián hétóng .",
-        wordChips = listOf("她:Tā", "与:yǔ", "这:zhè", "家:jiā", "公司:gōngsī", "签:qiān", "了:le", "三:sān", "年:nián", "合同:hétóng", "。:."),
-        correctAnswer = "她,与,这,家,公司,签,了,三,年,合同,。",
+        targetTranslation = "Ayah pergi menghadiri rapat bisnis.",
+        targetHanzi = "爸爸 去 参加 商务 会议。",
+        targetPinyin = "Bàba qù cānjiā shāngwù huìyì.",
+        wordChips = listOf("爸爸:Bàba", "去:qù", "参加:cānjiā", "商务:shāngwù", "会议。:huìyì."),
+        correctAnswer = "爸爸,去,参加,商务,会议。",
         illustrationRes = 0,
-        audioToSpeak = "她与这家公司签了三年合同。"
+        audioToSpeak = "爸爸去参加商务会议。"
     ),
 
     Exercise(
         id = "u162_s4_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Sebelum meneken kontrak sewa, harap periksa syarat pengembalian jaminan.",
-        targetHanzi = "签订 租房 合同 前 请 核实 押金 条款 。",
-        targetPinyin = "Qiāndìng zūfáng hétóng qián qǐng héshí yājīn tiáokuǎn .",
-        wordChips = listOf("签订:Qiāndìng", "租房:zūfáng", "合同:hétóng", "前:qián", "请:qǐng", "核实:héshí", "押金:yājīn", "条款:tiáokuǎn", "。:."),
-        correctAnswer = "签订,租房,合同,前,请,核实,押金,条款,。",
-        audioToSpeak = "签订租房合同前请核实押金条款。"
-    ),
-
-    Exercise(
-        id = "u162_s4_p1_q10",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Kedua universitas meneken perjanjian pertukaran mahasiswa internasional.",
-        targetHanzi = "两 所 大学 签订 了 学生 交流 协议 。",
-        targetPinyin = "Liǎng suǒ dàxué qiāndìng le xuésheng jiāoliú xiéyì .",
-        wordChips = listOf("两:Liǎng", "所:suǒ", "大学:dàxué", "签订:qiāndìng", "了:le", "学生:xuésheng", "交流:jiāoliú", "协议:xiéyì", "。:."),
-        correctAnswer = "两,所,大学,签订,了,学生,交流,协议,。",
-        audioToSpeak = "两所大学签订了学生交流协议。"
+        targetTranslation = "Biaya produk ini sangat rendah.",
+        targetHanzi = "这个 产品 成本 很 低。",
+        targetPinyin = "Zhège chǎnpǐn chéngběn hěn dī.",
+        wordChips = listOf("这个:Zhège", "产品:chǎnpǐn", "成本:chéngběn", "很:hěn", "低。:dī."),
+        correctAnswer = "这个,产品,成本,很,低。",
+        audioToSpeak = "这个产品成本很低。"
     )
 )
 
@@ -156,16 +145,16 @@ val bab162Stage4Part2Exercises = listOf(
         id = "u162_s4_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "签名",
-        targetPinyin = "qiānmíng",
-        targetTranslation = "tanda tangan nama",
-        correctAnswer = "tanda tangan nama",
-        audioToSpeak = "签名",
+        targetHanzi = "交易",
+        targetPinyin = "jiāoyì",
+        targetTranslation = "Transaksi / berdagang",
+        correctAnswer = "Transaksi / berdagang",
+        audioToSpeak = "交易",
         pictureOptions = listOf(
-            PictureOption("u162_s4_p2_opt1_1", "tanda tangan nama", "", R.drawable.art_edu_notebook, true),
-            PictureOption("u162_s4_p2_opt1_2", "berlari", "", R.drawable.art_sport_running, false),
-            PictureOption("u162_s4_p2_opt1_3", "tiket pesawat", "", R.drawable.art_tour_flight_ticket, false),
-            PictureOption("u162_s4_p2_opt1_4", "sehat", "", R.drawable.art_med_healthy, false)
+            PictureOption("u162_s4_p2_opt1_1", "Transaksi / berdagang", "", R.drawable.art_etq_gift, true),
+            PictureOption("u162_s4_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u162_s4_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u162_s4_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
 
@@ -173,16 +162,16 @@ val bab162Stage4Part2Exercises = listOf(
         id = "u162_s4_p2_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "签字",
-        targetPinyin = "qiānzì",
-        targetTranslation = "membubuhkan tanda tangan",
-        correctAnswer = "membubuhkan tanda tangan",
-        audioToSpeak = "签字",
+        targetHanzi = "成本",
+        targetPinyin = "chéngběn",
+        targetTranslation = "Biaya",
+        correctAnswer = "Biaya",
+        audioToSpeak = "成本",
         pictureOptions = listOf(
-            PictureOption("u162_s4_p2_opt2_1", "membubuhkan tanda tangan", "", R.drawable.art_edu_pen_pencil, true),
-            PictureOption("u162_s4_p2_opt2_2", "dingin", "", R.drawable.art_weather_cold, false),
-            PictureOption("u162_s4_p2_opt2_3", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u162_s4_p2_opt2_4", "tidur", "", R.drawable.art_action_sleep, false)
+            PictureOption("u162_s4_p2_opt2_1", "Biaya", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u162_s4_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u162_s4_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u162_s4_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
 
@@ -192,10 +181,9 @@ val bab162Stage4Part2Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u162_s4_p2_m3_1", "签名", "qiānmíng", "tanda tangan nama"),
-            MatchPairItem("u162_s4_p2_m3_2", "签字", "qiānzì", "membubuhkan tanda tangan"),
-            MatchPairItem("u162_s4_p2_m3_3", "签", "qiān", "menandatangani"),
-            MatchPairItem("u162_s4_p2_m3_4", "签订", "qiāndìng", "meneken kontrak")
+            MatchPairItem("u162_s4_p2_m3_1", "商务", "shāngwù", "Urusan bisnis"),
+            MatchPairItem("u162_s4_p2_m3_2", "交易", "jiāoyì", "Transaksi / berdagang"),
+            MatchPairItem("u162_s4_p2_m3_3", "成本", "chéngběn", "Biaya")
         )
     ),
 
@@ -203,95 +191,85 @@ val bab162Stage4Part2Exercises = listOf(
         id = "u162_s4_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "tanda tangan nama",
-        sentenceWithBlank = "签名 (________)",
-        targetHanzi = "签名",
-        targetPinyin = "qiānmíng",
-        correctAnswer = "qianming",
-        keyboardKeys = listOf("q", "i", "a", "n", "m", "g", "z", "d", "e", "o", "u", "s"),
-        audioToSpeak = "签名"
+        targetTranslation = "Transaksi / berdagang",
+        sentenceWithBlank = "交易 (________)",
+        targetHanzi = "交易",
+        targetPinyin = "jiāoyì",
+        correctAnswer = "jiaoyi",
+        keyboardKeys = listOf("j", "i", "a", "o", "y", "e", "u", "n", "g", "h", "s", "t"),
+        audioToSpeak = "交易"
     ),
 
     Exercise(
         id = "u162_s4_p2_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "membubuhkan tanda tangan",
-        sentenceWithBlank = "签字 (________)",
-        targetHanzi = "签字",
-        targetPinyin = "qiānzì",
-        correctAnswer = "qianzi",
-        keyboardKeys = listOf("q", "i", "a", "n", "z", "m", "g", "d", "e", "o", "u", "s"),
-        audioToSpeak = "签字"
+        targetTranslation = "Biaya",
+        sentenceWithBlank = "成本 (________)",
+        targetHanzi = "成本",
+        targetPinyin = "chéngběn",
+        correctAnswer = "chengben",
+        keyboardKeys = listOf("c", "h", "e", "n", "g", "b", "a", "i", "o", "u", "s", "t"),
+        audioToSpeak = "成本"
     ),
 
     Exercise(
         id = "u162_s4_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "新书 发布 会 上 ， 作者 热情 地 为 读者 签名 留念 。",
-        targetPinyin = "Xīnshū fābù huì shàng , zuòzhě rèqíng de wèi dúzhě qiānmíng liúniàn .",
-        targetTranslation = "Pada peluncuran buku baru, penulis dengan ramah menandatangani buku bagi para pembaca.",
-        correctAnswer = "Xīnshū fābù huì shàng , zuòzhě rèqíng de wèi dúzhě qiānmíng liúniàn .\n新书 发布 会 上 ， 作者 热情 地 为 读者 签名 留念 。",
+        targetHanzi = "这 笔 交易 非常 成功。",
+        targetPinyin = "Zhè bǐ jiāoyì fēicháng chénggōng.",
+        targetTranslation = "Transaksi ini sangat berhasil.",
+        correctAnswer = "Transaksi ini sangat berhasil.",
+        audioToSpeak = "这笔交易非常成功。",
         options = listOf(
-            "Xīnshū fābù huì shàng , zuòzhě rèqíng de wèi dúzhě qiānmíng liúniàn .\n新书 发布 会 上 ， 作者 热情 地 为 读者 签名 留念 。",
-            "Tā zuótiān zài túshūguǎn jiè le sān běn xiǎoshuō .\n他 昨天 在 图书馆 借 了 三 本 小说 。",
-            "Wǒmen jīntiān zhōngwǔ yìqǐ qù chī huǒguō ba .\n我们 今天 中午 一起 去 吃 火锅 吧 。"
-        ),
-        audioToSpeak = "新书发布会上，作者热情地为读者签名留念。"
+            "Transaksi ini sangat berhasil.",
+            "Tolong beri saya tanda tangan!",
+            "Pergi ke museum itu perlu reservasi terlebih dahulu.",
+            "Ayah pergi menghadiri rapat bisnis."
+        )
     ),
 
     Exercise(
         id = "u162_s4_p2_q7",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Apa yang Anda dengar?",
-        targetHanzi = "这 份 报销 单 需要 部门 负责人 签字 批准 才能 生效 。",
-        targetPinyin = "Zhè fèn bàoxiāo dān xūyào bùmén fùzérén qiānzì pīzhǔn cáinéng shēngxiào .",
-        targetTranslation = "Formulir penggantian biaya ini memerlukan tanda tangan persetujuan kepala bagian agar berlaku.",
-        correctAnswer = "Zhè fèn bàoxiāo dān xūyào bùmén fùzérén qiānzì pīzhǔn cáinéng shēngxiào .\n这 份 报销 单 需要 部门 负责人 签字 批准 才能 生效 。",
-        options = listOf(
-            "Zhè fèn bàoxiāo dān xūyào bùmén fùzérén qiānzì pīzhǔn cáinéng shēngxiào .\n这 份 报销 单 需要 部门 负责人 签字 批准 才能 生效 。",
-            "Xiàtiān de bàngwǎn qù hébiān sànbù hěn liángkuai .\n夏天 的 傍晚 去 河边 散步 很 凉快 。",
-            "Tā mǎi le yì zhāng míngtiān qù Shànghǎi de huǒchēpiào .\n他 买 了 一 张 明天 去 上海 的 火车票 。"
-        ),
+        targetHanzi = "公司 想 降低 生产 成本。",
+        targetPinyin = "Gōngsī xiǎng jiàngdī shēngchǎn chéngběn.",
+        targetTranslation = "Perusahaan ingin menurunkan biaya produksi.",
+        correctAnswer = "Perusahaan ingin menurunkan biaya produksi.",
         illustrationRes = 0,
-        audioToSpeak = "这份报销单需要部门负责人签字批准才能生效。"
+        audioToSpeak = "公司想降低生产成本。",
+        options = listOf(
+            "Perusahaan ingin menurunkan biaya produksi.",
+            "Ini adalah rencana jangka pendek.",
+            "Dia menekuni bidang pendidikan.",
+            "Melakukan sesuatu harus punya rencana jangka panjang."
+        )
     ),
 
     Exercise(
         id = "u162_s4_p2_q8",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Apa yang Anda dengar?",
-        targetTranslation = "Harap bubuhkan tanda tangan dan tanggal hari ini di bagian bawah halaman terakhir.",
-        targetHanzi = "请 在 最后 一 页 下方 签字 并 写 日期 。",
-        targetPinyin = "Qǐng zài zuìhòu yí yè xiàfāng qiānzì bìng xiě rìqī .",
-        wordChips = listOf("请:Qǐng", "在:zài", "最后:zuìhòu", "一:yí", "页:yè", "下方:xiàfāng", "签字:qiānzì", "并:bìng", "写:xiě", "日期:rìqī", "。:."),
-        correctAnswer = "请,在,最后,一,页,下方,签字,并,写,日期,。",
+        targetTranslation = "Transaksi ini sangat berhasil.",
+        targetHanzi = "这 笔 交易 非常 成功。",
+        targetPinyin = "Zhè bǐ jiāoyì fēicháng chénggōng.",
+        wordChips = listOf("这:Zhè", "笔:bǐ", "交易:jiāoyì", "非常:fēicháng", "成功。:chénggōng."),
+        correctAnswer = "这,笔,交易,非常,成功。",
         illustrationRes = 0,
-        audioToSpeak = "请在最后一页下方签字并写日期。"
+        audioToSpeak = "这笔交易非常成功。"
     ),
 
     Exercise(
         id = "u162_s4_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Harap tulis tanda tangan nama Anda pada daftar hadir di pintu masuk.",
-        targetHanzi = "请 在 门口 的 签到 表 上 签名 。",
-        targetPinyin = "Qǐng zài ménkǒu de qiāndào biǎo shàng qiānmíng .",
-        wordChips = listOf("请:Qǐng", "在:zài", "门口:ménkǒu", "的:de", "签到:qiāndào", "表:biǎo", "上:shàng", "签名:qiānmíng", "。:."),
-        correctAnswer = "请,在,门口,的,签到,表,上,签名,。",
-        audioToSpeak = "请在门口的签到表上签名。"
-    ),
-
-    Exercise(
-        id = "u162_s4_p2_q10",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Setelah kedua wakil membubuhkan tanda tangan, kontrak resmi mulai berlaku.",
-        targetHanzi = "双方 代表 签字 后 合同 立即 生效 。",
-        targetPinyin = "Shuāngfāng dàibiǎo qiānzì hòu hétóng lìjí shēngxiào .",
-        wordChips = listOf("双方:Shuāngfāng", "代表:dàibiǎo", "签字:qiānzì", "后:hòu", "合同:hétóng", "立即:lìjí", "生效:shēngxiào", "。:."),
-        correctAnswer = "双方,代表,签字,后,合同,立即,生效,。",
-        audioToSpeak = "双方代表签字后合同立即生效。"
+        targetTranslation = "Perusahaan ingin menurunkan biaya produksi.",
+        targetHanzi = "公司 想 降低 生产 成本。",
+        targetPinyin = "Gōngsī xiǎng jiàngdī shēngchǎn chéngběn.",
+        wordChips = listOf("公司:Gōngsī", "想:xiǎng", "降低:jiàngdī", "生产:shēngchǎn", "成本。:chéngběn."),
+        correctAnswer = "公司,想,降低,生产,成本。",
+        audioToSpeak = "公司想降低生产成本。"
     )
 )
