@@ -6,22 +6,21 @@ import com.example.chineselearning.data.model.ExerciseType
 import com.example.chineselearning.data.model.MatchPairItem
 import com.example.chineselearning.data.model.PictureOption
 
-// BAB 116 (New HSK 5) — Stage 2: 库, 内部, 墙, 书房
 val bab116Stage2Part1Exercises = listOf(
     Exercise(
         id = "u116_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "库",
-        targetPinyin = "kù",
-        targetTranslation = "gudang / penyimpanan",
-        correctAnswer = "gudang / penyimpanan",
-        audioToSpeak = "库",
+        targetHanzi = "住宿",
+        targetPinyin = "zhùsù",
+        targetTranslation = "Menginap / penginapan",
+        correctAnswer = "Menginap / penginapan",
+        audioToSpeak = "住宿",
         pictureOptions = listOf(
-            PictureOption("u116_s2_p1_q1_o_1", "gudang / penyimpanan", "", R.drawable.art_work_office, true),
-            PictureOption("u116_s2_p1_q1_o_2", "hotel", "", R.drawable.art_tour_hotel, false),
-            PictureOption("u116_s2_p1_q1_o_3", "apotek", "", R.drawable.art_med_pharmacy, false),
-            PictureOption("u116_s2_p1_q1_o_4", "bandara", "", R.drawable.art_tour_airport, false)
+            PictureOption("u116_s2_p1_opt1_1", "Menginap / penginapan", "", R.drawable.art_fam_home, true),
+            PictureOption("u116_s2_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u116_s2_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u116_s2_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
 
@@ -29,16 +28,16 @@ val bab116Stage2Part1Exercises = listOf(
         id = "u116_s2_p1_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "内部",
-        targetPinyin = "nèibù",
-        targetTranslation = "bagian dalam",
-        correctAnswer = "bagian dalam",
-        audioToSpeak = "内部",
+        targetHanzi = "住址",
+        targetPinyin = "zhùzhǐ",
+        targetTranslation = "Alamat tempat tinggal",
+        correctAnswer = "Alamat tempat tinggal",
+        audioToSpeak = "住址",
         pictureOptions = listOf(
-            PictureOption("u116_s2_p1_q2_o_1", "bagian dalam", "", R.drawable.art_pos_in, true),
-            PictureOption("u116_s2_p1_q2_o_2", "bagian luar", "", R.drawable.art_pos_out, false),
-            PictureOption("u116_s2_p1_q2_o_3", "sebelah kiri", "", R.drawable.art_pos_left, false),
-            PictureOption("u116_s2_p1_q2_o_4", "sebelah kanan", "", R.drawable.art_pos_right, false)
+            PictureOption("u116_s2_p1_opt2_1", "Alamat tempat tinggal", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u116_s2_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u116_s2_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u116_s2_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
 
@@ -48,10 +47,9 @@ val bab116Stage2Part1Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u116_s2_p1_q3_1", "库", "kù", "gudang / penyimpanan"),
-            MatchPairItem("u116_s2_p1_q3_2", "内部", "nèibù", "bagian dalam"),
-            MatchPairItem("u116_s2_p1_q3_3", "数据", "shùjù", "data"),
-            MatchPairItem("u116_s2_p1_q3_4", "结构", "jiégòu", "struktur")
+            MatchPairItem("u116_s2_p1_m3_1", "住宿", "zhùsù", "Menginap / penginapan"),
+            MatchPairItem("u116_s2_p1_m3_2", "住址", "zhùzhǐ", "Alamat tempat tinggal"),
+            MatchPairItem("u116_s2_p1_m3_3", "租金", "zūjīn", "Uang sewa")
         )
     ),
 
@@ -59,98 +57,86 @@ val bab116Stage2Part1Exercises = listOf(
         id = "u116_s2_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "gudang / penyimpanan",
-        sentenceWithBlank = "库 (________)",
-        targetHanzi = "库",
-        targetPinyin = "kù",
-        correctAnswer = "ku",
-        keyboardKeys = listOf("k", "u", "a", "e", "i", "o", "b", "d", "g", "h", "j", "l"),
-        audioToSpeak = "库"
+        targetTranslation = "Menginap / penginapan",
+        sentenceWithBlank = "住宿 (________)",
+        targetHanzi = "住宿",
+        targetPinyin = "zhùsù",
+        correctAnswer = "zhusu",
+        keyboardKeys = listOf("z", "h", "u", "s", "a", "e", "i", "o", "n", "g", "t", "l"),
+        audioToSpeak = "住宿"
     ),
 
     Exercise(
         id = "u116_s2_p1_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "bagian dalam",
-        sentenceWithBlank = "内部 (________)",
-        targetHanzi = "内部",
-        targetPinyin = "nèibù",
-        correctAnswer = "neibu",
-        keyboardKeys = listOf("n", "e", "i", "b", "u", "a", "o", "d", "g", "h", "j", "l"),
-        audioToSpeak = "内部"
+        targetTranslation = "Alamat tempat tinggal",
+        sentenceWithBlank = "住址 (________)",
+        targetHanzi = "住址",
+        targetPinyin = "zhùzhǐ",
+        correctAnswer = "zhuzhi",
+        keyboardKeys = listOf("z", "h", "u", "i", "a", "e", "o", "n", "g", "s", "t", "l"),
+        audioToSpeak = "住址"
     ),
 
     Exercise(
         id = "u116_s2_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "这 批 新 货物 已经 整齐 存入 仓库 库房",
-        targetPinyin = "Zhè pī xīn huòwù yǐjīng zhěngqí cúnrù cāngkù kùfáng",
-        targetTranslation = "Kiriman barang baru ini sudah disimpan rapi ke dalam gudang.",
+        targetHanzi = "请 写 你的 住址。",
+        targetPinyin = "Qǐng xiě nǐde zhùzhǐ.",
+        targetTranslation = "Tolong tulis alamat tempat tinggalmu.",
+        correctAnswer = "Tolong tulis alamat tempat tinggalmu.",
+        audioToSpeak = "请写你的住址。",
         options = listOf(
-            "Kiriman barang baru ini sudah disimpan rapi ke dalam gudang.",
-            "Seluruh dokumen rapat pagi ini sudah dikirim lewat surat elektronik.",
-            "Pesanan makanan pelanggan sudah diantar menuju lantai tiga.",
-            "Buku pelajaran semester baru sudah dibagikan kepada para siswa."
-        ),
-        correctAnswer = "Kiriman barang baru ini sudah disimpan rapi ke dalam gudang.",
-        audioToSpeak = "这批新货物已经整齐存入仓库库房。"
+            "Tolong tulis alamat tempat tinggalmu.",
+            "Besok kami menginap di hotel ini.",
+            "Uang sewa setiap bulan adalah dua ribu yuan.",
+            "Kamar tidur saya sangat bersih."
+        )
     ),
 
     Exercise(
         id = "u116_s2_p1_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "这 座 建筑 的 内部 结构 非常 宽敞 明亮",
-        targetPinyin = "Zhè zuò jiànzhù de nèibù jiégòu fēicháng kuānchǎng míngliàng",
-        targetTranslation = "Struktur bagian dalam bangunan ini sangat luas dan terang.",
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "这里 租金 不 贵。",
+        targetPinyin = "Zhèlǐ zūjīn bù guì.",
+        targetTranslation = "Uang sewa di sini tidak mahal.",
+        correctAnswer = "Uang sewa di sini tidak mahal.",
+        illustrationRes = 0,
+        audioToSpeak = "这里租金不贵。",
         options = listOf(
-            "Struktur bagian dalam bangunan ini sangat luas dan terang.",
-            "Halaman depan gedung ini dipenuhi pepohonan hijau rindang.",
-            "Jalan akses menuju gedung ini baru saja diaspal ulang.",
-            "Papan nama di atas gerbang utama terlihat jelas dari kejauhan."
-        ),
-        correctAnswer = "Struktur bagian dalam bangunan ini sangat luas dan terang.",
-        audioToSpeak = "这座建筑的内部结构非常宽敞明亮。"
+            "Uang sewa di sini tidak mahal.",
+            "Ayah membaca buku di ruang baca.",
+            "Ibu suka minum teh di balkon.",
+            "Rumah ini memiliki dua kamar tidur."
+        )
     ),
 
     Exercise(
         id = "u116_s2_p1_q8",
-        type = ExerciseType.FILL_BLANK,
-        title = "Lengkapi terjemahan",
-        targetHanzi = "系统 已经 自动 更新 了 内部 资料 库",
-        targetPinyin = "Xìtǒng yǐjīng zìdòng gēngxīn le nèibù zīliào kù",
-        targetTranslation = "Sistem sudah memperbarui basis data internal secara otomatis.",
-        sentenceWithBlank = "Sistem sudah memperbarui basis data ________ secara otomatis.",
-        options = listOf("internal", "harian", "cuaca", "musik"),
-        correctAnswer = "internal",
-        audioToSpeak = "系统已经自动更新了内部资料库。"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Tolong tulis alamat tempat tinggalmu.",
+        targetHanzi = "请 写 你的 住址。",
+        targetPinyin = "Qǐng xiě nǐde zhùzhǐ.",
+        wordChips = listOf("请:Qǐng", "写:xiě", "你的:nǐde", "住址。:zhùzhǐ."),
+        correctAnswer = "请,写,你的,住址。",
+        illustrationRes = 0,
+        audioToSpeak = "请写你的住址。"
     ),
 
     Exercise(
         id = "u116_s2_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Bagian dalam rumah ini tertata sangat rapi dan bersih.",
-        targetHanzi = "房子 的 内部 布置 很 整洁",
-        targetPinyin = "Fángzi de nèibù bùzhì hěn zhěngjié",
-        wordChips = listOf("房子:Fángzi", "的:de", "内部:nèibù", "布置:bùzhì", "很:hěn", "整洁:zhěngjié"),
-        correctAnswer = "房子,的,内部,布置,很,整洁",
-        illustrationRes = 0,
-        audioToSpeak = "房子的内部布置很整洁。"
-    ),
-
-    Exercise(
-        id = "u116_s2_p1_q10",
-        type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Mobil diparkir dengan aman di garasi bawah tanah gedung.",
-        targetHanzi = "汽车 停 在 地下 车 库 里",
-        targetPinyin = "Qìchē tíng zài dìxià chē kù lǐ",
-        wordChips = listOf("汽车:Qìchē", "停:tíng", "在:zài", "地下:dìxià", "车:chē", "库:kù", "里:lǐ"),
-        correctAnswer = "汽车,停,在,地下,车,库,里",
-        audioToSpeak = "汽车停在地下车库里。"
+        targetTranslation = "Uang sewa di sini tidak mahal.",
+        targetHanzi = "这里 租金 不 贵。",
+        targetPinyin = "Zhèlǐ zūjīn bù guì.",
+        wordChips = listOf("这里:Zhèlǐ", "租金:zūjīn", "不:bù", "贵。:guì."),
+        correctAnswer = "这里,租金,不,贵。",
+        audioToSpeak = "这里租金不贵。"
     )
 )
 
@@ -159,16 +145,16 @@ val bab116Stage2Part2Exercises = listOf(
         id = "u116_s2_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "墙",
-        targetPinyin = "qiáng",
-        targetTranslation = "dinding / tembok",
-        correctAnswer = "dinding / tembok",
-        audioToSpeak = "墙",
+        targetHanzi = "住址",
+        targetPinyin = "zhùzhǐ",
+        targetTranslation = "Alamat tempat tinggal",
+        correctAnswer = "Alamat tempat tinggal",
+        audioToSpeak = "住址",
         pictureOptions = listOf(
-            PictureOption("u116_s2_p2_q1_o_1", "dinding / tembok", "", R.drawable.art_hobby_painting, true),
-            PictureOption("u116_s2_p2_q1_o_2", "jam dinding", "", R.drawable.art_time_clock, false),
-            PictureOption("u116_s2_p2_q1_o_3", "tas punggung", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u116_s2_p2_q1_o_4", "koper wisata", "", R.drawable.art_tour_travel, false)
+            PictureOption("u116_s2_p2_opt1_1", "Alamat tempat tinggal", "", R.drawable.art_edu_study, true),
+            PictureOption("u116_s2_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u116_s2_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u116_s2_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
 
@@ -176,16 +162,16 @@ val bab116Stage2Part2Exercises = listOf(
         id = "u116_s2_p2_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "书房",
-        targetPinyin = "shūfáng",
-        targetTranslation = "ruang baca / kerja",
-        correctAnswer = "ruang baca / kerja",
-        audioToSpeak = "书房",
+        targetHanzi = "租金",
+        targetPinyin = "zūjīn",
+        targetTranslation = "Uang sewa",
+        correctAnswer = "Uang sewa",
+        audioToSpeak = "租金",
         pictureOptions = listOf(
-            PictureOption("u116_s2_p2_q2_o_1", "ruang baca / kerja", "", R.drawable.art_edu_book_chinese, true),
-            PictureOption("u116_s2_p2_q2_o_2", "kamar mandi", "", R.drawable.art_clean_bath, false),
-            PictureOption("u116_s2_p2_q2_o_3", "lapangan bola", "", R.drawable.art_sport_soccer, false),
-            PictureOption("u116_s2_p2_q2_o_4", "mobil taksi", "", R.drawable.art_trans_taxi, false)
+            PictureOption("u116_s2_p2_opt2_1", "Uang sewa", "", R.drawable.art_edu_school, true),
+            PictureOption("u116_s2_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u116_s2_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u116_s2_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
 
@@ -195,10 +181,9 @@ val bab116Stage2Part2Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u116_s2_p2_q3_1", "墙", "qiáng", "dinding / tembok"),
-            MatchPairItem("u116_s2_p2_q3_2", "书房", "shūfáng", "ruang baca / kerja"),
-            MatchPairItem("u116_s2_p2_q3_3", "书架", "shūjià", "rak buku"),
-            MatchPairItem("u116_s2_p2_q3_4", "挂画", "guàhuà", "menggantung lukisan")
+            MatchPairItem("u116_s2_p2_m3_1", "住宿", "zhùsù", "Menginap / penginapan"),
+            MatchPairItem("u116_s2_p2_m3_2", "住址", "zhùzhǐ", "Alamat tempat tinggal"),
+            MatchPairItem("u116_s2_p2_m3_3", "租金", "zūjīn", "Uang sewa")
         )
     ),
 
@@ -206,97 +191,85 @@ val bab116Stage2Part2Exercises = listOf(
         id = "u116_s2_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "dinding / tembok",
-        sentenceWithBlank = "墙 (________)",
-        targetHanzi = "墙",
-        targetPinyin = "qiáng",
-        correctAnswer = "qiang",
-        keyboardKeys = listOf("q", "i", "a", "n", "g", "e", "o", "u", "b", "d", "h", "j"),
-        audioToSpeak = "墙"
+        targetTranslation = "Alamat tempat tinggal",
+        sentenceWithBlank = "住址 (________)",
+        targetHanzi = "住址",
+        targetPinyin = "zhùzhǐ",
+        correctAnswer = "zhuzhi",
+        keyboardKeys = listOf("z", "h", "u", "i", "a", "e", "o", "n", "g", "s", "t", "l"),
+        audioToSpeak = "住址"
     ),
 
     Exercise(
         id = "u116_s2_p2_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "ruang baca / kerja",
-        sentenceWithBlank = "书房 (________)",
-        targetHanzi = "书房",
-        targetPinyin = "shūfáng",
-        correctAnswer = "shufang",
-        keyboardKeys = listOf("s", "h", "u", "f", "a", "n", "g", "e", "i", "o", "b", "d"),
-        audioToSpeak = "书房"
+        targetTranslation = "Uang sewa",
+        sentenceWithBlank = "租金 (________)",
+        targetHanzi = "租金",
+        targetPinyin = "zūjīn",
+        correctAnswer = "zujin",
+        keyboardKeys = listOf("z", "u", "j", "i", "n", "a", "e", "o", "g", "h", "s", "t"),
+        audioToSpeak = "租金"
     ),
 
     Exercise(
         id = "u116_s2_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "客厅 的 白 墙 上 挂着 一 幅 风景画",
-        targetPinyin = "Kètīng de bái qiáng shang guàzhe yì fú fēngjǐnghuà",
-        targetTranslation = "Di dinding putih ruang tamu tergantung sebuah lukisan pemandangan.",
+        targetHanzi = "我们 明天 在 这家 酒店 住宿。",
+        targetPinyin = "Wǒmen míngtiān zài zhèjiā jiǔdiàn zhùsù.",
+        targetTranslation = "Besok kami menginap di hotel ini.",
+        correctAnswer = "Besok kami menginap di hotel ini.",
+        audioToSpeak = "我们明天在这家酒店住宿。",
         options = listOf(
-            "Di dinding putih ruang tamu tergantung sebuah lukisan pemandangan.",
-            "Di atas meja makan tersaji semangkuk sup ayam hangat.",
-            "Di sudut halaman rumah tumbuh sebatang pohon bambu hijau.",
-            "Di dekat pintu masuk tertata rapi beberapa pasang sepatu."
-        ),
-        correctAnswer = "Di dinding putih ruang tamu tergantung sebuah lukisan pemandangan.",
-        audioToSpeak = "客厅的白墙上挂着一幅风景画。"
+            "Besok kami menginap di hotel ini.",
+            "Uang sewa setiap bulan adalah dua ribu yuan.",
+            "Kamar tidur saya sangat bersih.",
+            "Ayah membaca buku di ruang baca."
+        )
     ),
 
     Exercise(
         id = "u116_s2_p2_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "爸爸 每天 晚上 都 在 书房 里 阅读 和 写作",
-        targetPinyin = "Bàba měitiān wǎnshang dōu zài shūfáng lǐ yuèdú hé xiězuò",
-        targetTranslation = "Ayah setiap malam membaca dan menulis di dalam ruang kerja.",
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "每个月 的 租金 是 两千 块。",
+        targetPinyin = "Měigèyuè de zūjīn shì liǎngqiān kuài.",
+        targetTranslation = "Uang sewa setiap bulan adalah dua ribu yuan.",
+        correctAnswer = "Uang sewa setiap bulan adalah dua ribu yuan.",
+        illustrationRes = 0,
+        audioToSpeak = "每个月的租金是两千块。",
         options = listOf(
-            "Ayah setiap malam membaca dan menulis di dalam ruang kerja.",
-            "Ibu setiap pagi berolahraga ringan bersama tetangga di taman.",
-            "Kakak setiap akhir pekan memasak hidangan spesial di dapur.",
-            "Adik setiap sore bermain musik bersama teman di ruang tamu."
-        ),
-        correctAnswer = "Ayah setiap malam membaca dan menulis di dalam ruang kerja.",
-        audioToSpeak = "爸爸每天晚上都在书房里阅读和写作。"
+            "Uang sewa setiap bulan adalah dua ribu yuan.",
+            "Ibu suka minum teh di balkon.",
+            "Rumah ini memiliki dua kamar tidur.",
+            "Dinding ini sangat putih."
+        )
     ),
 
     Exercise(
         id = "u116_s2_p2_q8",
-        type = ExerciseType.FILL_BLANK,
-        title = "Lengkapi terjemahan",
-        targetHanzi = "新 家 的 书房 采光 特别 好 很 适合 学习",
-        targetPinyin = "Xīn jiā de shūfáng cǎiguāng tèbié hǎo hěn shìhé xuéxí",
-        targetTranslation = "Pencahayaan ruang baca rumah baru sangat bagus, cocok untuk belajar.",
-        sentenceWithBlank = "Pencahayaan ________ rumah baru sangat bagus, cocok untuk belajar.",
-        options = listOf("ruang baca", "gudang", "bandara", "apotek"),
-        correctAnswer = "ruang baca",
-        audioToSpeak = "新家的书房采光特别好很适合学习。"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Besok kami menginap di hotel ini.",
+        targetHanzi = "我们 明天 在 这家 酒店 住宿。",
+        targetPinyin = "Wǒmen míngtiān zài zhèjiā jiǔdiàn zhùsù.",
+        wordChips = listOf("我们:Wǒmen", "明天:míngtiān", "在:zài", "这家:zhèjiā", "酒店:jiǔdiàn", "住宿。:zhùsù."),
+        correctAnswer = "我们,明天,在,这家,酒店,住宿。",
+        illustrationRes = 0,
+        audioToSpeak = "我们明天在这家酒店住宿。"
     ),
 
     Exercise(
         id = "u116_s2_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Dinding ruang belajar ini baru saja dicat warna hijau lembut.",
-        targetHanzi = "这 面 墙 刚 刷 了 新 漆",
-        targetPinyin = "Zhè miàn qiáng gāng shuā le xīn qī",
-        wordChips = listOf("这:Zhè", "面:miàn", "墙:qiáng", "刚:gāng", "刷:shuā", "了:le", "新:xīn", "漆:qī"),
-        correctAnswer = "这,面,墙,刚,刷,了,新,漆",
-        illustrationRes = 0,
-        audioToSpeak = "这面墙刚刷了新漆。"
-    ),
-
-    Exercise(
-        id = "u116_s2_p2_q10",
-        type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Di dalam ruang baca terdapat rak buku kayu yang penuh.",
-        targetHanzi = "书房 里 放满 了 各种 书籍",
-        targetPinyin = "Shūfáng lǐ fàngmǎn le gèzhǒng shūjí",
-        wordChips = listOf("书房:Shūfáng", "里:lǐ", "放满:fàngmǎn", "了:le", "各种:gèzhǒng", "书籍:shūjí"),
-        correctAnswer = "书房,里,放满,了,各种,书籍",
-        audioToSpeak = "书房里放满了各种书籍。"
+        targetTranslation = "Uang sewa setiap bulan adalah dua ribu yuan.",
+        targetHanzi = "每个月 的 租金 是 两千 块。",
+        targetPinyin = "Měigèyuè de zūjīn shì liǎngqiān kuài.",
+        wordChips = listOf("每个月:Měigèyuè", "的:de", "租金:zūjīn", "是:shì", "两千:liǎngqiān", "块。:kuài."),
+        correctAnswer = "每个月,的,租金,是,两千,块。",
+        audioToSpeak = "每个月的租金是两千块。"
     )
 )

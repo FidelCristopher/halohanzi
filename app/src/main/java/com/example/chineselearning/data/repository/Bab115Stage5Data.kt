@@ -6,22 +6,21 @@ import com.example.chineselearning.data.model.ExerciseType
 import com.example.chineselearning.data.model.MatchPairItem
 import com.example.chineselearning.data.model.PictureOption
 
-// BAB 115 (New HSK 5) — Stage 5: 样式, 止, 竹子, 阻止
 val bab115Stage5Part1Exercises = listOf(
     Exercise(
         id = "u115_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "样式",
-        targetPinyin = "yàngshì",
-        targetTranslation = "model / corak",
-        correctAnswer = "model / corak",
-        audioToSpeak = "样式",
+        targetHanzi = "提交",
+        targetPinyin = "tíjiāo",
+        targetTranslation = "Menyerahkan / mengajukan",
+        correctAnswer = "Menyerahkan / mengajukan",
+        audioToSpeak = "提交",
         pictureOptions = listOf(
-            PictureOption("u115_s5_p1_q1_o_1", "model / corak", "", R.drawable.art_cloth_skirt, true),
-            PictureOption("u115_s5_p1_q1_o_2", "kalender pekan", "", R.drawable.art_cal_week_cycle, false),
-            PictureOption("u115_s5_p1_q1_o_3", "sekolah", "", R.drawable.art_edu_school, false),
-            PictureOption("u115_s5_p1_q1_o_4", "istirahat di ranjang", "", R.drawable.art_med_bed_rest, false)
+            PictureOption("u115_s5_p1_opt1_1", "Menyerahkan / mengajukan", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u115_s5_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u115_s5_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u115_s5_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
 
@@ -29,16 +28,16 @@ val bab115Stage5Part1Exercises = listOf(
         id = "u115_s5_p1_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "止",
-        targetPinyin = "zhǐ",
-        targetTranslation = "berhenti / batas",
-        correctAnswer = "berhenti / batas",
-        audioToSpeak = "止",
+        targetHanzi = "替",
+        targetPinyin = "tì",
+        targetTranslation = "Menggantikan / mewakili",
+        correctAnswer = "Menggantikan / mewakili",
+        audioToSpeak = "替",
         pictureOptions = listOf(
-            PictureOption("u115_s5_p1_q2_o_1", "berhenti / batas", "", R.drawable.art_mod_wrong, true),
-            PictureOption("u115_s5_p1_q2_o_2", "perayaan piala", "", R.drawable.art_trophy_celebration, false),
-            PictureOption("u115_s5_p1_q2_o_3", "olahraga lari", "", R.drawable.art_sport_running, false),
-            PictureOption("u115_s5_p1_q2_o_4", "bernyanyi", "", R.drawable.art_digi_music_sing, false)
+            PictureOption("u115_s5_p1_opt2_1", "Menggantikan / mewakili", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u115_s5_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u115_s5_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u115_s5_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
 
@@ -48,10 +47,8 @@ val bab115Stage5Part1Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u115_s5_p1_q3_1", "样式", "yàngshì", "model / corak"),
-            MatchPairItem("u115_s5_p1_q3_2", "止", "zhǐ", "berhenti / batas"),
-            MatchPairItem("u115_s5_p1_q3_3", "新颖", "xīnyǐng", "baru & segar"),
-            MatchPairItem("u115_s5_p1_q3_4", "为止", "wéizhǐ", "hingga batas")
+            MatchPairItem("u115_s5_p1_m3_1", "提交", "tíjiāo", "Menyerahkan / mengajukan"),
+            MatchPairItem("u115_s5_p1_m3_2", "替", "tì", "Menggantikan / mewakili")
         )
     ),
 
@@ -59,98 +56,86 @@ val bab115Stage5Part1Exercises = listOf(
         id = "u115_s5_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "model / corak",
-        sentenceWithBlank = "样式 (________)",
-        targetHanzi = "样式",
-        targetPinyin = "yàngshì",
-        correctAnswer = "yangshi",
-        keyboardKeys = listOf("y", "a", "n", "g", "s", "h", "i", "e", "o", "u", "b", "d"),
-        audioToSpeak = "样式"
+        targetTranslation = "Menyerahkan / mengajukan",
+        sentenceWithBlank = "提交 (________)",
+        targetHanzi = "提交",
+        targetPinyin = "tíjiāo",
+        correctAnswer = "tijiao",
+        keyboardKeys = listOf("t", "i", "j", "a", "o", "e", "u", "n", "g", "h", "s", "l"),
+        audioToSpeak = "提交"
     ),
 
     Exercise(
         id = "u115_s5_p1_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "berhenti / batas",
-        sentenceWithBlank = "止 (________)",
-        targetHanzi = "止",
-        targetPinyin = "zhǐ",
-        correctAnswer = "zhi",
-        keyboardKeys = listOf("z", "h", "i", "a", "e", "o", "u", "b", "d", "g", "j", "l"),
-        audioToSpeak = "止"
+        targetTranslation = "Menggantikan / mewakili",
+        sentenceWithBlank = "替 (________)",
+        targetHanzi = "替",
+        targetPinyin = "tì",
+        correctAnswer = "ti",
+        keyboardKeys = listOf("t", "i", "a", "e", "o", "u", "n", "g", "h", "s", "l", "m"),
+        audioToSpeak = "替"
     ),
 
     Exercise(
         id = "u115_s5_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "这 批 新款 服装 的 样式 非常 新颖 时尚",
-        targetPinyin = "Zhè pī xīnkuǎn fúzhuāng de yàngshì fēicháng xīnyǐng shíshàng",
-        targetTranslation = "Model koleksi pakaian terbaru ini sangat segar dan modis.",
+        targetHanzi = "请 明天 提交 作业。",
+        targetPinyin = "Qǐng míngtiān tíjiāo zuòyè.",
+        targetTranslation = "Harap serahkan tugas besok.",
+        correctAnswer = "Harap serahkan tugas besok.",
+        audioToSpeak = "请明天提交作业。",
         options = listOf(
-            "Model koleksi pakaian terbaru ini sangat segar dan modis.",
-            "Bahan kain sutra alami ini terasa sangat halus dan sejuk.",
-            "Ukuran sepatu olahraga ini tersedia lengkap di semua cabang.",
-            "Warna tas kulit asli ini sangat serasi dengan jas formal."
-        ),
-        correctAnswer = "Model koleksi pakaian terbaru ini sangat segar dan modis.",
-        audioToSpeak = "这批新款服装的样式非常新颖时尚。"
+            "Harap serahkan tugas besok.",
+            "Saat membeli celana harus melihat panjangnya.",
+            "Cepat hentikan dia!",
+            "Pendarahannya sudah berhenti."
+        )
     ),
 
     Exercise(
         id = "u115_s5_p1_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "目前 为 止 所有 筹备 工作 都 进展 顺利",
-        targetPinyin = "Mùqián wéi zhǐ suǒyǒu chóubèi gōngzuò dōu jìnzhǎn shùnlì",
-        targetTranslation = "Hingga saat ini seluruh pekerjaan persiapan berjalan lancar.",
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "我 替 你 去 买。",
+        targetPinyin = "Wǒ tì nǐ qù mǎi.",
+        targetTranslation = "Aku membelinya menggantikanmu.",
+        correctAnswer = "Aku membelinya menggantikanmu.",
+        illustrationRes = 0,
+        audioToSpeak = "我替你去买。",
         options = listOf(
-            "Hingga saat ini seluruh pekerjaan persiapan berjalan lancar.",
-            "Sejak bulan lalu jumlah peserta pelatihan terus meningkat.",
-            "Setelah acara usai panitia langsung mengevaluasi hasil kegiatan.",
-            "Sebelum rapat dimulai semua dokumen telah dibagikan kepada peserta."
-        ),
-        correctAnswer = "Hingga saat ini seluruh pekerjaan persiapan berjalan lancar.",
-        audioToSpeak = "目前为止所有筹备工作都进展顺利。"
+            "Aku membelinya menggantikanmu.",
+            "Tolong sampaikan salamku kepada orang tua.",
+            "Aku sudah mengajukan permohonan secara daring.",
+            "Jeruk manisnya sangat manis."
+        )
     ),
 
     Exercise(
         id = "u115_s5_p1_q8",
-        type = ExerciseType.FILL_BLANK,
-        title = "Lengkapi terjemahan",
-        targetHanzi = "店 里 展示 着 各种 不同 样式 的 茶具",
-        targetPinyin = "Diàn lǐ zhǎnshì zhe gèzhǒng bùtóng yàngshì de chájù",
-        targetTranslation = "Di dalam toko dipajang berbagai model perangkat teh yang berbeda.",
-        sentenceWithBlank = "Di dalam toko dipajang berbagai ________ perangkat teh yang berbeda.",
-        options = listOf("model", "rasa", "berat", "suhu"),
-        correctAnswer = "model",
-        audioToSpeak = "店里展示着各种不同样式的茶具。"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Harap serahkan tugas besok.",
+        targetHanzi = "请 明天 提交 作业。",
+        targetPinyin = "Qǐng míngtiān tíjiāo zuòyè.",
+        wordChips = listOf("请:Qǐng", "明天:míngtiān", "提交:tíjiāo", "作业。:zuòyè."),
+        correctAnswer = "请,明天,提交,作业。",
+        illustrationRes = 0,
+        audioToSpeak = "请明天提交作业。"
     ),
 
     Exercise(
         id = "u115_s5_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Hingga hari ini hujan masih belum berhenti turun.",
-        targetHanzi = "到 今天 为 止 雨 还 没 停",
-        targetPinyin = "Dào jīntiān wéi zhǐ yǔ hái méi tíng",
-        wordChips = listOf("到:Dào", "今天:jīntiān", "为:wéi", "止:zhǐ", "雨:yǔ", "还:hái", "没:méi", "停:tíng"),
-        correctAnswer = "到,今天,为,止,雨,还,没,停",
-        illustrationRes = 0,
-        audioToSpeak = "到今天为止雨还没停。"
-    ),
-
-    Exercise(
-        id = "u115_s5_p1_q10",
-        type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Model meja kayu ini sangat sederhana dan elegan.",
-        targetHanzi = "这 张 桌子 的 样式 很 简洁",
-        targetPinyin = "Zhè zhāng zhuōzi de yàngshì hěn jiǎnjié",
-        wordChips = listOf("这:Zhè", "张:zhāng", "桌子:zhuōzi", "的:de", "样式:yàngshì", "很:hěn", "简洁:jiǎnjié"),
-        correctAnswer = "这,张,桌子,的,样式,很,简洁",
-        audioToSpeak = "这张桌子的样式很简洁。"
+        targetTranslation = "Aku membelinya menggantikanmu.",
+        targetHanzi = "我 替 你 去 买。",
+        targetPinyin = "Wǒ tì nǐ qù mǎi.",
+        wordChips = listOf("我:Wǒ", "替:tì", "你:nǐ", "去:qù", "买。:mǎi."),
+        correctAnswer = "我,替,你,去,买。",
+        audioToSpeak = "我替你去买。"
     )
 )
 
@@ -159,144 +144,100 @@ val bab115Stage5Part2Exercises = listOf(
         id = "u115_s5_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "竹子",
-        targetPinyin = "zhúzi",
-        targetTranslation = "bambu",
-        correctAnswer = "bambu",
-        audioToSpeak = "竹子",
+        targetHanzi = "替",
+        targetPinyin = "tì",
+        targetTranslation = "Menggantikan / mewakili",
+        correctAnswer = "Menggantikan / mewakili",
+        audioToSpeak = "替",
         pictureOptions = listOf(
-            PictureOption("u115_s5_p2_q1_o_1", "bambu", "", R.drawable.art_rel_care, true),
-            PictureOption("u115_s5_p2_q1_o_2", "internet", "", R.drawable.art_digi_internet, false),
-            PictureOption("u115_s5_p2_q1_o_3", "guru kelas", "", R.drawable.art_person_guru, false),
-            PictureOption("u115_s5_p2_q1_o_4", "olahraga kebugaran", "", R.drawable.art_sport_fitness, false)
+            PictureOption("u115_s5_p2_opt1_1", "Menggantikan / mewakili", "", R.drawable.art_cal_today, true),
+            PictureOption("u115_s5_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u115_s5_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u115_s5_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
 
     Exercise(
         id = "u115_s5_p2_q2",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "阻止",
-        targetPinyin = "zǔzhǐ",
-        targetTranslation = "mencegah / menghentikan",
-        correctAnswer = "mencegah / menghentikan",
-        audioToSpeak = "阻止",
-        pictureOptions = listOf(
-            PictureOption("u115_s5_p2_q2_o_1", "mencegah / menghentikan", "", R.drawable.art_log_question, true),
-            PictureOption("u115_s5_p2_q2_o_2", "belajar bersama", "", R.drawable.art_edu_study, false),
-            PictureOption("u115_s5_p2_q2_o_3", "pernikahan", "", R.drawable.art_rel_wedding, false),
-            PictureOption("u115_s5_p2_q2_o_4", "cuaca dingin", "", R.drawable.art_weather_cold, false)
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u115_s5_p2_m2_1", "提交", "tíjiāo", "Menyerahkan / mengajukan"),
+            MatchPairItem("u115_s5_p2_m2_2", "替", "tì", "Menggantikan / mewakili")
         )
     ),
 
     Exercise(
         id = "u115_s5_p2_q3",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u115_s5_p2_q3_1", "竹子", "zhúzi", "bambu"),
-            MatchPairItem("u115_s5_p2_q3_2", "阻止", "zǔzhǐ", "mencegah"),
-            MatchPairItem("u115_s5_p2_q3_3", "翠绿", "cuìlǜ", "hijau zamrud"),
-            MatchPairItem("u115_s5_p2_q3_4", "及时", "jíshí", "tepat waktu")
-        )
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Menggantikan / mewakili",
+        sentenceWithBlank = "替 (________)",
+        targetHanzi = "替",
+        targetPinyin = "tì",
+        correctAnswer = "ti",
+        keyboardKeys = listOf("t", "i", "a", "e", "o", "u", "n", "g", "h", "s", "l", "m"),
+        audioToSpeak = "替"
     ),
 
     Exercise(
         id = "u115_s5_p2_q4",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "bambu",
-        sentenceWithBlank = "竹子 (________)",
-        targetHanzi = "竹子",
-        targetPinyin = "zhúzi",
-        correctAnswer = "zhuzi",
-        keyboardKeys = listOf("z", "h", "u", "i", "a", "e", "o", "b", "d", "g", "j", "l"),
-        audioToSpeak = "竹子"
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "请 替 我 向 父母 问好。",
+        targetPinyin = "Qǐng tì wǒ xiàng fùmǔ wènhǎo.",
+        targetTranslation = "Tolong sampaikan salamku kepada orang tua.",
+        correctAnswer = "Tolong sampaikan salamku kepada orang tua.",
+        audioToSpeak = "请替我向父母问好。",
+        options = listOf(
+            "Tolong sampaikan salamku kepada orang tua.",
+            "Cepat hentikan dia!",
+            "Pendarahannya sudah berhenti.",
+            "Siapa pun tidak bisa menghalangiku belajar."
+        )
     ),
 
     Exercise(
         id = "u115_s5_p2_q5",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "mencegah / menghentikan",
-        sentenceWithBlank = "阻止 (________)",
-        targetHanzi = "阻止",
-        targetPinyin = "zǔzhǐ",
-        correctAnswer = "zuzhi",
-        keyboardKeys = listOf("z", "u", "h", "i", "a", "e", "o", "b", "d", "g", "j", "l"),
-        audioToSpeak = "阻止"
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "我 已经 在 网上 提交 申请。",
+        targetPinyin = "Wǒ yǐjīng zài wǎngshàng tíjiāo shēnqǐng.",
+        targetTranslation = "Aku sudah mengajukan permohonan secara daring.",
+        correctAnswer = "Aku sudah mengajukan permohonan secara daring.",
+        illustrationRes = 0,
+        audioToSpeak = "我已经在网上提交申请。",
+        options = listOf(
+            "Aku sudah mengajukan permohonan secara daring.",
+            "Tolong sampaikan salamku kepada orang tua.",
+            "Jeruk manisnya sangat manis.",
+            "Panda suka makan bambu."
+        )
     ),
 
     Exercise(
         id = "u115_s5_p2_q6",
-        type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "山坡 上 种满 了 翠绿 挺拔 的 竹子",
-        targetPinyin = "Shānpō shang zhòngmǎn le cuìlǜ tǐngbá de zhúzi",
-        targetTranslation = "Di lereng bukit ditanami penuh bambu yang hijau zamrud dan tegak.",
-        options = listOf(
-            "Di lereng bukit ditanami penuh bambu yang hijau zamrud dan tegak.",
-            "Di tepi pantai berjajar rapi pohon kelapa yang rindang.",
-            "Di halaman rumah tumbuh subur berbagai tanaman obat tradisional.",
-            "Di tengah hutan mengalir sungai kecil yang sangat jernih."
-        ),
-        correctAnswer = "Di lereng bukit ditanami penuh bambu yang hijau zamrud dan tegak.",
-        audioToSpeak = "山坡上种满了翠绿挺拔的竹子。"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Tolong sampaikan salamku kepada orang tua.",
+        targetHanzi = "请 替 我 向 父母 问好。",
+        targetPinyin = "Qǐng tì wǒ xiàng fùmǔ wènhǎo.",
+        wordChips = listOf("请:Qǐng", "替:tì", "我:wǒ", "向:xiàng", "父母:fùmǔ", "问好。:wènhǎo."),
+        correctAnswer = "请,替,我,向,父母,问好。",
+        illustrationRes = 0,
+        audioToSpeak = "请替我向父母问好。"
     ),
 
     Exercise(
         id = "u115_s5_p2_q7",
-        type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "保安 及时 阻止 了 这 起 危险 事故 的 发生",
-        targetPinyin = "Bǎoān jíshí zǔzhǐ le zhè qǐ wēixiǎn shìgù de fāshēng",
-        targetTranslation = "Petugas keamanan tepat waktu mencegah terjadinya kecelakaan berbahaya ini.",
-        options = listOf(
-            "Petugas keamanan tepat waktu mencegah terjadinya kecelakaan berbahaya ini.",
-            "Dokter jaga segera memeriksa kondisi pasien di ruang darurat.",
-            "Guru pembimbing membantu siswa menyelesaikan tugas penelitian ilmiah.",
-            "Relawan lingkungan membersihkan sampah plastik di sepanjang sungai."
-        ),
-        correctAnswer = "Petugas keamanan tepat waktu mencegah terjadinya kecelakaan berbahaya ini.",
-        audioToSpeak = "保安及时阻止了这起危险事故的发生。"
-    ),
-
-    Exercise(
-        id = "u115_s5_p2_q8",
-        type = ExerciseType.FILL_BLANK,
-        title = "Lengkapi terjemahan",
-        targetHanzi = "任何 困难 都 无法 阻止 我们 前进 的 脚步",
-        targetPinyin = "Rènhé kùnnan dōu wúfǎ zǔzhǐ wǒmen qiánjìn de jiǎobù",
-        targetTranslation = "Kesulitan apa pun tidak dapat menghentikan langkah kita untuk maju.",
-        sentenceWithBlank = "Kesulitan apa pun tidak dapat ________ langkah kita untuk maju.",
-        options = listOf("menghentikan", "mempercepat", "mengukur", "menyerahkan"),
-        correctAnswer = "menghentikan",
-        audioToSpeak = "任何困难都无法阻止我们前进的脚步。"
-    ),
-
-    Exercise(
-        id = "u115_s5_p2_q9",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Kita harus segera mencegah perilaku yang merusak lingkungan.",
-        targetHanzi = "我们 必须 及时 阻止 破坏 环境",
-        targetPinyin = "Wǒmen bìxū jíshí zǔzhǐ pòhuài huánjìng",
-        wordChips = listOf("我们:Wǒmen", "必须:bìxū", "及时:jíshí", "阻止:zǔzhǐ", "破坏:pòhuài", "环境:huánjìng"),
-        correctAnswer = "我们,必须,及时,阻止,破坏,环境",
-        illustrationRes = 0,
-        audioToSpeak = "我们必须及时阻止破坏环境。"
-    ),
-
-    Exercise(
-        id = "u115_s5_p2_q10",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Dalam budaya Tionghoa, bambu melambangkan keteguhan dan kerendahan hati.",
-        targetHanzi = "竹子 象征 着 坚韧 与 谦虚",
-        targetPinyin = "Zhúzi xiàngzhēng zhe jiānrèn yǔ qiānxū",
-        wordChips = listOf("竹子:Zhúzi", "象征:xiàngzhēng", "着:zhe", "坚韧:jiānrèn", "与:yǔ", "谦虚:qiānxū"),
-        correctAnswer = "竹子,象征,着,坚韧,与,谦虚",
-        audioToSpeak = "竹子象征着坚韧与谦虚。"
+        targetTranslation = "Aku sudah mengajukan permohonan secara daring.",
+        targetHanzi = "我 已经 在 网上 提交 申请。",
+        targetPinyin = "Wǒ yǐjīng zài wǎngshàng tíjiāo shēnqǐng.",
+        wordChips = listOf("我:Wǒ", "已经:yǐjīng", "在:zài", "网上:wǎngshàng", "提交:tíjiāo", "申请。:shēnqǐng."),
+        correctAnswer = "我,已经,在,网上,提交,申请。",
+        audioToSpeak = "我已经在网上提交申请。"
     )
 )

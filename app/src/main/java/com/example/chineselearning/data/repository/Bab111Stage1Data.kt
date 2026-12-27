@@ -6,38 +6,39 @@ import com.example.chineselearning.data.model.ExerciseType
 import com.example.chineselearning.data.model.MatchPairItem
 import com.example.chineselearning.data.model.PictureOption
 
-// =========================================================================
-// BAB 111 (NEW HSK 5) - STAGE 1: Percintaan, Pernikahan & Dinamika Keluarga
-// =========================================================================
-
 val bab111Stage1Part1Exercises = listOf(
     Exercise(
         id = "u111_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "大妈",
-        targetPinyin = "dàmā",
-        targetTranslation = "bibi / ibu paruh baya",
-        correctAnswer = "bibi / ibu paruh baya",
-        audioToSpeak = "大妈",
+        targetHanzi = "恋爱",
+        targetPinyin = "liàn’ài",
+        targetTranslation = "Jatuh cinta / pacaran",
+        correctAnswer = "Jatuh cinta / pacaran",
+        audioToSpeak = "恋爱",
         pictureOptions = listOf(
-            PictureOption("u111_s1_p1_o1_1", "bibi / ibu paruh baya", "", R.drawable.art_rel_aunt, true),
-            PictureOption("u111_s1_p1_o1_2", "kereta cepat", "", R.drawable.art_trans_train, false),
-            PictureOption("u111_s1_p1_o1_3", "hujan deras", "", R.drawable.art_weather_rain, false),
-            PictureOption("u111_s1_p1_o1_4", "sepatu", "", R.drawable.art_cloth_shoes, false)
+            PictureOption("u111_s1_p1_opt1_1", "Jatuh cinta / pacaran", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u111_s1_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u111_s1_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u111_s1_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
 
     Exercise(
         id = "u111_s1_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Setiap malam ibu-ibu di perumahan menari senam bersama di lapangan.",
-        targetHanzi = "每天 晚上 小区 的 大妈 们 在 广场 跳舞",
-        targetPinyin = "Měitiān wǎnshang xiǎoqū de dàmā men zài guǎngchǎng tiàowǔ",
-        wordChips = listOf("每天:Měitiān", "晚上:wǎnshang", "小区:xiǎoqū", "的:de", "大妈:dàmā", "们:men", "在:zài", "广场:guǎngchǎng", "跳舞:tiàowǔ"),
-        correctAnswer = "每天,晚上,小区,的,大妈,们,在,广场,跳舞",
-        audioToSpeak = "每天晚上，小区的大妈们在广场跳舞。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "失恋",
+        targetPinyin = "shīliàn",
+        targetTranslation = "Patah hati / putus cinta",
+        correctAnswer = "Patah hati / putus cinta",
+        audioToSpeak = "失恋",
+        pictureOptions = listOf(
+            PictureOption("u111_s1_p1_opt2_1", "Patah hati / putus cinta", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u111_s1_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u111_s1_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u111_s1_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+        )
     ),
 
     Exercise(
@@ -46,10 +47,9 @@ val bab111Stage1Part1Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u111_s1_p1_m1_1", "大妈", "dàmā", "bibi / ibu paruh baya"),
-            MatchPairItem("u111_s1_p1_m1_2", "大爷", "dàye", "paman / kakek"),
-            MatchPairItem("u111_s1_p1_m1_3", "广场", "guǎngchǎng", "lapangan / alun-alun"),
-            MatchPairItem("u111_s1_p1_m1_4", "下棋", "xiàqí", "bermain catur")
+            MatchPairItem("u111_s1_p1_m3_1", "恋爱", "liàn’ài", "Jatuh cinta / pacaran"),
+            MatchPairItem("u111_s1_p1_m3_2", "失恋", "shīliàn", "Patah hati / putus cinta"),
+            MatchPairItem("u111_s1_p1_m3_3", "热爱", "rè’ài", "Mencintai mendalam")
         )
     ),
 
@@ -57,97 +57,86 @@ val bab111Stage1Part1Exercises = listOf(
         id = "u111_s1_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "bibi / ibu paruh baya",
-        sentenceWithBlank = "大妈 (________)",
-        targetHanzi = "大妈",
-        targetPinyin = "dàmā",
-        correctAnswer = "dama",
-        keyboardKeys = listOf("d", "a", "m", "e", "i", "o", "u", "b", "g", "h", "j", "l"),
-        audioToSpeak = "大妈"
+        targetTranslation = "Jatuh cinta / pacaran",
+        sentenceWithBlank = "恋爱 (________)",
+        targetHanzi = "恋爱",
+        targetPinyin = "liàn’ài",
+        correctAnswer = "lianai",
+        keyboardKeys = listOf("l", "i", "a", "n", "e", "o", "u", "g", "h", "s", "t", "m"),
+        audioToSpeak = "恋爱"
     ),
 
     Exercise(
         id = "u111_s1_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Di bawah pohon taman, beberapa paman tua sedang bermain catur.",
-        targetHanzi = "公园 大树 下 几 位 大爷 正在 下棋",
-        targetPinyin = "Gōngyuán dàshù xià jǐ wèi dàye zhèngzài xiàqí",
-        wordChips = listOf("公园:Gōngyuán", "大树:dàshù", "下:xià", "几:jǐ", "位:wèi", "大爷:dàye", "正在:zhèngzài", "下棋:xiàqí"),
-        correctAnswer = "公园,大树,下,几,位,大爷,正在,下棋",
-        illustrationRes = 0,
-        audioToSpeak = "公园大树下，几位大爷正在下棋。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Patah hati / putus cinta",
+        sentenceWithBlank = "失恋 (________)",
+        targetHanzi = "失恋",
+        targetPinyin = "shīliàn",
+        correctAnswer = "shilian",
+        keyboardKeys = listOf("s", "h", "i", "l", "a", "n", "e", "o", "u", "g", "t", "m"),
+        audioToSpeak = "失恋"
     ),
 
     Exercise(
         id = "u111_s1_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "请问 大爷 去 火车站 应该 怎么 走",
-        targetPinyin = "Qǐngwèn dàye qù huǒchēzhàn yīnggāi zěnme zǒu",
-        targetTranslation = "Permisi paman, boleh tanya arah menuju stasiun kereta?",
-        correctAnswer = "Qǐngwèn dàye qù huǒchēzhàn yīnggāi zěnme zǒu\n请问 大爷 去 火车站 应该 怎么 走",
+        targetHanzi = "我 热爱 音乐。",
+        targetPinyin = "Wǒ rè’ài yīnyuè.",
+        targetTranslation = "Aku sangat mencintai musik.",
+        correctAnswer = "Aku sangat mencintai musik.",
+        audioToSpeak = "我热爱音乐。",
         options = listOf(
-            "Qǐngwèn dàye qù huǒchēzhàn yīnggāi zěnme zǒu\n请问 大爷 去 火车站 应该 怎么 走",
-            "Xiǎo péngyou zuótiān xiàwǔ qù gōngyuán fàng fēngzheng\n小 朋友 昨天 下午 去 公园 放 风筝",
-            "Jīntiān zǎoshang māma zuò le yì guō rè miàntiáo\n今天 早上 妈妈 做 了 一 锅 热 面条"
-        ),
-        audioToSpeak = "请问大爷，去火车站应该怎么走？"
+            "Aku sangat mencintai musik.",
+            "Upacara pernikahannya sangat meriah.",
+            "Mereka adalah sepasang suami istri.",
+            "Besok kami pergi menghadiri pernikahan kakak."
+        )
     ),
 
     Exercise(
         id = "u111_s1_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "大爷",
-        targetPinyin = "dàye",
-        targetTranslation = "paman / kakek",
-        correctAnswer = "paman / kakek",
-        audioToSpeak = "大爷",
-        pictureOptions = listOf(
-            PictureOption("u111_s1_p1_o7_1", "paman / kakek", "", R.drawable.art_rel_uncle, true),
-            PictureOption("u111_s1_p1_o7_2", "paspor", "", R.drawable.art_tour_passport, false),
-            PictureOption("u111_s1_p1_o7_3", "teh hangat", "", R.drawable.art_food_tea, false),
-            PictureOption("u111_s1_p1_o7_4", "kantor", "", R.drawable.art_work_office, false)
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "他们 正在 谈 恋爱。",
+        targetPinyin = "Tāmen zhèngzài tán liàn’ài.",
+        targetTranslation = "Mereka sedang berpacaran.",
+        correctAnswer = "Mereka sedang berpacaran.",
+        illustrationRes = 0,
+        audioToSpeak = "他们正在谈恋爱。",
+        options = listOf(
+            "Mereka sedang berpacaran.",
+            "Besok kami pergi menghadiri pernikahan kakak.",
+            "Pasangan suami istri itu memutuskan bercerai tahun lalu.",
+            "Dia sangat mencintai istrinya."
         )
     ),
 
     Exercise(
         id = "u111_s1_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "paman / kakek",
-        sentenceWithBlank = "大爷 (________)",
-        targetHanzi = "大爷",
-        targetPinyin = "dàye",
-        correctAnswer = "daye",
-        keyboardKeys = listOf("d", "a", "y", "e", "i", "o", "u", "b", "g", "h", "j", "l"),
-        audioToSpeak = "大爷"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Aku sangat mencintai musik.",
+        targetHanzi = "我 热爱 音乐。",
+        targetPinyin = "Wǒ rè’ài yīnyuè.",
+        wordChips = listOf("我:Wǒ", "热爱:rè’ài", "音乐。:yīnyuè."),
+        correctAnswer = "我,热爱,音乐。",
+        illustrationRes = 0,
+        audioToSpeak = "我热爱音乐。"
     ),
 
     Exercise(
         id = "u111_s1_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Bibi tetangga sangat ramah dan sering berbagi kue buatan rumah.",
-        targetHanzi = "邻居 大妈 很 热心 常 送 自制 点心",
-        targetPinyin = "Línjū dàmā hěn rèxīn cháng sòng zìzhì diǎnxin",
-        wordChips = listOf("邻居:Línjū", "大妈:dàmā", "很:hěn", "热心:rèxīn", "常:cháng", "送:sòng", "自制:zìzhì", "点心:diǎnxin"),
-        correctAnswer = "邻居,大妈,很,热心,常,送,自制,点心",
-        audioToSpeak = "邻居大妈很热心，常送自制点心。"
-    ),
-
-    Exercise(
-        id = "u111_s1_p1_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u111_s1_p1_m2_1", "大妈", "dàmā", "ibu / bibi"),
-            MatchPairItem("u111_s1_p1_m2_2", "大爷", "dàye", "paman / kakek"),
-            MatchPairItem("u111_s1_p1_m2_3", "邻居", "línjū", "tetangga"),
-            MatchPairItem("u111_s1_p1_m2_4", "点心", "diǎnxin", "kue / camilan")
-        )
+        targetTranslation = "Mereka sedang berpacaran.",
+        targetHanzi = "他们 正在 谈 恋爱。",
+        targetPinyin = "Tāmen zhèngzài tán liàn’ài.",
+        wordChips = listOf("他们:Tāmen", "正在:zhèngzài", "谈:tán", "恋爱。:liàn’ài."),
+        correctAnswer = "他们,正在,谈,恋爱。",
+        audioToSpeak = "他们正在谈恋爱。"
     )
 )
 
@@ -156,29 +145,34 @@ val bab111Stage1Part2Exercises = listOf(
         id = "u111_s1_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "儿女",
-        targetPinyin = "érnǚ",
-        targetTranslation = "putra dan putri",
-        correctAnswer = "putra dan putri",
-        audioToSpeak = "儿女",
+        targetHanzi = "失恋",
+        targetPinyin = "shīliàn",
+        targetTranslation = "Patah hati / putus cinta",
+        correctAnswer = "Patah hati / putus cinta",
+        audioToSpeak = "失恋",
         pictureOptions = listOf(
-            PictureOption("u111_s1_p2_o1_1", "putra dan putri", "", R.drawable.art_child_girl, true),
-            PictureOption("u111_s1_p2_o1_2", "kue manis", "", R.drawable.art_food_cake, false),
-            PictureOption("u111_s1_p2_o1_3", "berenang", "", R.drawable.art_sport_swim, false),
-            PictureOption("u111_s1_p2_o1_4", "hotel", "", R.drawable.art_tour_hotel, false)
+            PictureOption("u111_s1_p2_opt1_1", "Patah hati / putus cinta", "", R.drawable.art_rel_couple, true),
+            PictureOption("u111_s1_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u111_s1_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u111_s1_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
 
     Exercise(
         id = "u111_s1_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Orang tua selalu mendoakan kesehatan dan kebahagiaan putra-putri mereka.",
-        targetHanzi = "父母 总是 希望 儿女 健康 平安 幸福",
-        targetPinyin = "Fùmǔ zǒngshì xīwàng érnǚ jiànkāng píng'ān xìngfú",
-        wordChips = listOf("父母:Fùmǔ", "总是:zǒngshì", "希望:xīwàng", "儿女:érnǚ", "健康:jiànkāng", "平安:píng'ān", "幸福:xìngfú"),
-        correctAnswer = "父母,总是,希望,儿女,健康,平安,幸福",
-        audioToSpeak = "父母总是希望儿女健康平安幸福。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "热爱",
+        targetPinyin = "rè’ài",
+        targetTranslation = "Mencintai mendalam",
+        correctAnswer = "Mencintai mendalam",
+        audioToSpeak = "热爱",
+        pictureOptions = listOf(
+            PictureOption("u111_s1_p2_opt2_1", "Mencintai mendalam", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u111_s1_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u111_s1_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u111_s1_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+        )
     ),
 
     Exercise(
@@ -187,10 +181,9 @@ val bab111Stage1Part2Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u111_s1_p2_m1_1", "儿女", "érnǚ", "putra dan putri"),
-            MatchPairItem("u111_s1_p2_m1_2", "夫妇", "fūfù", "pasangan suami istri"),
-            MatchPairItem("u111_s1_p2_m1_3", "幸福", "xìngfú", "bahagia"),
-            MatchPairItem("u111_s1_p2_m1_4", "恩爱", "ēn'ài", "harmonis saling cinta")
+            MatchPairItem("u111_s1_p2_m3_1", "恋爱", "liàn’ài", "Jatuh cinta / pacaran"),
+            MatchPairItem("u111_s1_p2_m3_2", "失恋", "shīliàn", "Patah hati / putus cinta"),
+            MatchPairItem("u111_s1_p2_m3_3", "热爱", "rè’ài", "Mencintai mendalam")
         )
     ),
 
@@ -198,96 +191,85 @@ val bab111Stage1Part2Exercises = listOf(
         id = "u111_s1_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "putra dan putri",
-        sentenceWithBlank = "儿女 (________)",
-        targetHanzi = "儿女",
-        targetPinyin = "érnǚ",
-        correctAnswer = "ernu",
-        keyboardKeys = listOf("e", "r", "n", "u", "a", "i", "o", "b", "d", "g", "h", "j"),
-        audioToSpeak = "儿女"
+        targetTranslation = "Patah hati / putus cinta",
+        sentenceWithBlank = "失恋 (________)",
+        targetHanzi = "失恋",
+        targetPinyin = "shīliàn",
+        correctAnswer = "shilian",
+        keyboardKeys = listOf("s", "h", "i", "l", "a", "n", "e", "o", "u", "g", "t", "m"),
+        audioToSpeak = "失恋"
     ),
 
     Exercise(
         id = "u111_s1_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Pasangan suami istri muda itu baru saja pindah ke rumah baru.",
-        targetHanzi = "这对 年轻 夫妇 刚刚 搬 进 了 新家",
-        targetPinyin = "Zhèduì niánqīng fūfù gānggāng bān jìn le xīnjiā",
-        wordChips = listOf("这对:Zhèduì", "年轻:niánqīng", "夫妇:fūfù", "刚刚:gānggāng", "搬:bān", "进:jìn", "了:le", "新家:xīnjiā"),
-        correctAnswer = "这对,年轻,夫妇,刚刚,搬,进,了,新家",
-        illustrationRes = 0,
-        audioToSpeak = "这对年轻夫妇刚刚搬进了新家。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Mencintai mendalam",
+        sentenceWithBlank = "热爱 (________)",
+        targetHanzi = "热爱",
+        targetPinyin = "rè’ài",
+        correctAnswer = "reai",
+        keyboardKeys = listOf("r", "e", "a", "i", "o", "u", "n", "g", "h", "s", "t", "l"),
+        audioToSpeak = "热爱"
     ),
 
     Exercise(
         id = "u111_s1_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "那 对 老 夫妇 经常 一起 在 公园 散步",
-        targetPinyin = "Nà duì lǎo fūfù jīngcháng yìqǐ zài gōngyuán sànbù",
-        targetTranslation = "Pasangan suami istri lansia itu sering berjalan bersama di taman.",
-        correctAnswer = "Nà duì lǎo fūfù jīngcháng yìqǐ zài gōngyuán sànbù\n那 对 老 夫妇 经常 一起 在 公园 散步",
+        targetHanzi = "他 失恋 了， 心情 很 不好。",
+        targetPinyin = "Tā shīliàn le, xīnqíng hěn bùhǎo.",
+        targetTranslation = "Dia patah hati, suasana hatinya sangat buruk.",
+        correctAnswer = "Dia patah hati, suasana hatinya sangat buruk.",
+        audioToSpeak = "他失恋了，心情很不好。",
         options = listOf(
-            "Nà duì lǎo fūfù jīngcháng yìqǐ zài gōngyuán sànbù\n那 对 老 夫妇 经常 一起 在 公园 散步",
-            "Míngtiān xiàwǔ dàjiā yìqǐ qù chāoshì mǎi shuǐguǒ\n明天 下午 大家 一起 去 超市 买 水果",
-            "Zuótiān wǎnshang tiānqì hánlěng wàimiàn xià le xuě\n昨天 晚上 天气 寒冷 外面 下 了 雪"
-        ),
-        audioToSpeak = "那对老夫妇经常一起在公园散步。"
+            "Dia patah hati, suasana hatinya sangat buruk.",
+            "Mereka adalah sepasang suami istri.",
+            "Besok kami pergi menghadiri pernikahan kakak.",
+            "Pasangan suami istri itu memutuskan bercerai tahun lalu."
+        )
     ),
 
     Exercise(
         id = "u111_s1_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "夫妇",
-        targetPinyin = "fūfù",
-        targetTranslation = "suami dan istri",
-        correctAnswer = "suami dan istri",
-        audioToSpeak = "夫妇",
-        pictureOptions = listOf(
-            PictureOption("u111_s1_p2_o7_1", "suami dan istri", "", R.drawable.art_rel_couple, true),
-            PictureOption("u111_s1_p2_o7_2", "tidur malam", "", R.drawable.art_action_sleep, false),
-            PictureOption("u111_s1_p2_o7_3", "roti pagi", "", R.drawable.art_food_bread, false),
-            PictureOption("u111_s1_p2_o7_4", "apotek", "", R.drawable.art_med_pharmacy, false)
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "老师 非常 热爱 自己的 工作。",
+        targetPinyin = "Lǎoshī fēicháng rè’ài zìjǐde gōngzuò.",
+        targetTranslation = "Guru sangat mencintai pekerjaannya.",
+        correctAnswer = "Guru sangat mencintai pekerjaannya.",
+        illustrationRes = 0,
+        audioToSpeak = "老师非常热爱自己的工作。",
+        options = listOf(
+            "Guru sangat mencintai pekerjaannya.",
+            "Pasangan suami istri itu memutuskan bercerai tahun lalu.",
+            "Dia sangat mencintai istrinya.",
+            "Ibu tersayang, terima kasih!"
         )
     ),
 
     Exercise(
         id = "u111_s1_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "suami dan istri",
-        sentenceWithBlank = "夫妇 (________)",
-        targetHanzi = "夫妇",
-        targetPinyin = "fūfù",
-        correctAnswer = "fufu",
-        keyboardKeys = listOf("f", "u", "a", "e", "i", "o", "b", "d", "g", "h", "j", "l"),
-        audioToSpeak = "夫妇"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Dia patah hati, suasana hatinya sangat buruk.",
+        targetHanzi = "他 失恋 了， 心情 很 不好。",
+        targetPinyin = "Tā shīliàn le, xīnqíng hěn bùhǎo.",
+        wordChips = listOf("他:Tā", "失恋:shīliàn", "了，:le,", "心情:xīnqíng", "很:hěn", "不好。:bùhǎo."),
+        correctAnswer = "他,失恋,了，,心情,很,不好。",
+        illustrationRes = 0,
+        audioToSpeak = "他失恋了，心情很不好。"
     ),
 
     Exercise(
         id = "u111_s1_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Sebagai anak, kita patut berbakti dan merawat kedua orang tua.",
-        targetHanzi = "作为 儿女 我们 应该 孝顺 照顾 父母",
-        targetPinyin = "Zuòwéi érnǚ wǒmen yīnggāi xiàoshùn zhàogù fùmǔ",
-        wordChips = listOf("作为:Zuòwéi", "儿女:érnǚ", "我们:wǒmen", "应该:yīnggāi", "孝顺:xiàoshùn", "照顾:zhàogù", "父母:fùmǔ"),
-        correctAnswer = "作为,儿女,我们,应该,孝顺,照顾,父母",
-        audioToSpeak = "作为儿女，我们应该孝顺照顾父母。"
-    ),
-
-    Exercise(
-        id = "u111_s1_p2_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u111_s1_p2_m2_1", "大妈", "dàmā", "bibi / ibu"),
-            MatchPairItem("u111_s1_p2_m2_2", "大爷", "dàye", "paman / kakek"),
-            MatchPairItem("u111_s1_p2_m2_3", "儿女", "érnǚ", "putra-putri"),
-            MatchPairItem("u111_s1_p2_m2_4", "夫妇", "fūfù", "suami istri")
-        )
+        targetTranslation = "Guru sangat mencintai pekerjaannya.",
+        targetHanzi = "老师 非常 热爱 自己的 工作。",
+        targetPinyin = "Lǎoshī fēicháng rè’ài zìjǐde gōngzuò.",
+        wordChips = listOf("老师:Lǎoshī", "非常:fēicháng", "热爱:rè’ài", "自己的:zìjǐde", "工作。:gōngzuò."),
+        correctAnswer = "老师,非常,热爱,自己的,工作。",
+        audioToSpeak = "老师非常热爱自己的工作。"
     )
 )

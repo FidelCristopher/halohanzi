@@ -23,25 +23,27 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
             level = "Level 106 (HSK 5)",
             story = LearningRepository.stories.first(),
             nodes = listOf(
-                PathNode("u106_n1", "Seruan Spontan & Langkah", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u106_l1"),
-                PathNode("u106_n2", "Mendaki, Tawa & Peringatan", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u106_l2"),
-                PathNode("u106_n3", "Hari Ini, Kedai & Sulit", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u106_l3"),
-                PathNode("u106_n4", "Memutar, Kalender & Rutin", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u106_l4"),
-                PathNode("u106_n5", "Obrolan, Telepon & Nada", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u106_l5"),
-                PathNode("u106_n6", "Kuis Cerita Bab 106", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u106_l1"),
-                PathNode("u106_n7", "Review & Checkpoint Bab 106", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u106_l1")
+                PathNode("u106_n1", "Seruan Kaget & Keluhan", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u106_l1"),
+                PathNode("u106_n2", "Ekspresi Paham & Tawa", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u106_l2"),
+                PathNode("u106_n3", "Percakapan & Nada Bicara", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u106_l3"),
+                PathNode("u106_n4", "Waktu & Kalender", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u106_l4"),
+                PathNode("u106_n5", "Perayaan & Tempat Santai", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u106_l5"),
+                PathNode("u106_n6", "Kebiasaan & Kesulitan", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u106_l6"),
+                PathNode("u106_n7", "Gerakan Mendaki & Melambat", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u106_l7"),
+                PathNode("u106_n8", "Tindakan & Memberi Makan", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u106_l8"),
+                PathNode("u106_n9", "Kuis Cerita Bab 106", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u106_l1"),
+                PathNode("u106_n10", "Review & Checkpoint Bab 106", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u106_l1")
             ),
             lessons = listOf(
                 Lesson(
                     id = "u106_l1",
-                    title = "Seruan Spontan & Mengambil Langkah",
-                    subtitle = "Kosakata 哎, 哎呀, 唉, dan 采取",
-                    grammarNote = "Interjeksi percakapan & tindakan nyata: 哎 (āi - hei/oh memanggil), 哎呀 (āiyā - ya ampun/kaget), 唉 (ài - aduh/keluhan), 采取 (cǎiqǔ - mengambil langkah/metode).",
+                    title = "Seruan Kaget & Keluhan",
+                    subtitle = "Kosakata 哎, 哎呀, 唉",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 哎, 哎呀, 唉.",
                     newWords = listOf(
-                        Word("w106_1", "哎", "āi", "Hei / oh", "Kata Seru", "哎，你带汉语书了吗？", "Āi, nǐ dài Hànyǔ shū le ma?", "Hei, apakah kamu membawa buku Mandarin?", hskLevel = 5),
-                        Word("w106_2", "哎呀", "āiyā", "Ya ampun / ah", "Kata Seru", "哎呀，我今天忘带雨伞了！", "Āiyā, wǒ jīntiān wàng dài yǔsǎn le!", "Ya ampun, saya lupa membawa payung hari ini!", hskLevel = 5),
-                        Word("w106_3", "唉", "ài", "Aduh / sayangnya", "Kata Seru", "唉，今天的比赛因为下雨推迟了。", "Ài, jīntiān de bǐsài yīnwèi xiàyǔ tuīchí le.", "Sayangnya, pertandingan hari ini ditunda karena hujan.", hskLevel = 5),
-                        Word("w106_4", "采取", "cǎiqǔ", "Mengambil langkah / menerapkan", "Kata Kerja", "公司必须尽快采取有效的措施。", "Gōngsī bìxū jǐnkuài cǎiqǔ yǒuxiào de cuòshī.", "Perusahaan harus segera mengambil langkah yang efektif.", hskLevel = 5)
+                        Word("w106_1", "哎", "āi", "Hei / oh", "Kosakata", "哎，你看！", "Āi, nǐ kàn!", "Hei, coba lihat!"),
+                        Word("w106_2", "哎呀", "āiyā", "Ya ampun / ah", "Kosakata", "唉，今天真累啊！", "Ài, jīntiān zhēn lèi a!", "Aduh, hari ini benar-benar lelah!"),
+                        Word("w106_3", "唉", "ài", "Aduh / sayangnya", "Kosakata", "唉，今天真累啊！", "Ài, jīntiān zhēn lèi a!", "Aduh, hari ini benar-benar lelah!")
                     ),
                     exercises = bab106Stage1Part1Exercises,
                     exercisesPart1 = bab106Stage1Part1Exercises,
@@ -49,14 +51,13 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                 ),
                 Lesson(
                     id = "u106_l2",
-                    title = "Mendaki, Tawa Riang & Hari Peringatan",
-                    subtitle = "Kosakata 登, 哈, 缓慢, dan 纪念日",
-                    grammarNote = "Aksi, ritme & momen berkesan: 登 (dēng - mendaki/naik pesawat), 哈 (hā - ha tawa), 缓慢 (huǎnmàn - lambat/perlahan), 纪念日 (jìniànrì - hari peringatan).",
+                    title = "Ekspresi Paham & Tawa",
+                    subtitle = "Kosakata 哦, 呀, 哈",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 哦, 呀, 哈.",
                     newWords = listOf(
-                        Word("w106_5", "登", "dēng", "Mendaki / menaiki", "Kata Kerja", "周末我们打算登上那座山顶。", "Zhōumò wǒmen dǎsuàn dēng shàng nà zuò shāndǐng.", "Akhir pekan kami berencana mendaki puncak gunung itu.", hskLevel = 5),
-                        Word("w106_6", "哈", "hā", "Ha (suara tawa)", "Kata Seru", "哈，这个笑话让大家都笑了！", "Hā, zhège xiàohua ràng dàjiā dōu xiào le!", "Ha, cerita lucu ini membuat semua orang tertawa!", hskLevel = 5),
-                        Word("w106_7", "缓慢", "huǎnmàn", "Lambat / perlahan", "Kata Sifat", "下大雨时，路上的汽车行驶缓慢。", "Xià dàyǔ shí, lùshang de qìchē xíngshǐ huǎnmàn.", "Saat hujan lebat, mobil di jalan bergerak lambat.", hskLevel = 5),
-                        Word("w106_8", "纪念日", "jìniànrì", "Hari peringatan", "Kata Benda", "明天是爸爸妈妈的结婚纪念日。", "Míngtiān shì bàba māma de jiéhūn jìniànrì.", "Besok adalah hari peringatan pernikahan ayah dan ibu.", hskLevel = 5)
+                        Word("w106_4", "哦", "ò", "Oh (paham)", "Kosakata", "哦，我明白了。", "Ò, wǒ míngbai le.", "Oh, aku mengerti."),
+                        Word("w106_5", "呀", "yā", "Wah / ah", "Kosakata", "哈，你说得真好笑！", "Hā, nǐ shuō de zhēn hǎoxiào!", "Ha, yang kamu katakan sungguh lucu!"),
+                        Word("w106_6", "哈", "hā", "Ha (suara tawa)", "Kosakata", "哈，你说得真好笑！", "Hā, nǐ shuō de zhēn hǎoxiào!", "Ha, yang kamu katakan sungguh lucu!")
                     ),
                     exercises = bab106Stage2Part1Exercises,
                     exercisesPart1 = bab106Stage2Part1Exercises,
@@ -64,14 +65,12 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                 ),
                 Lesson(
                     id = "u106_l3",
-                    title = "Waktu Formal, Kedai Musik & Tantangan",
-                    subtitle = "Kosakata 今日, 近日, 酒吧, dan 难以",
-                    grammarNote = "Gaya formal & ekspresi tingkat kesulitan: 今日 (jīnrì - hari ini), 近日 (jìnrì - baru-baru ini), 酒吧 (jiǔbā - bar/kedai minuman), 难以 (nányǐ - sulit untuk + kata kerja).",
+                    title = "Percakapan & Nada Bicara",
+                    subtitle = "Kosakata 谈话, 语气",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 谈话, 语气.",
                     newWords = listOf(
-                        Word("w106_9", "今日", "jīnrì", "Hari ini (formal)", "Kata Benda", "今日新闻报道全市天气晴朗。", "Jīnrì xīnwén bàodào quán shì tiānqì qínglǎng.", "Berita hari ini melaporkan cuaca cerah di seluruh kota.", hskLevel = 5),
-                        Word("w106_10", "近日", "jìnrì", "Baru-baru ini", "Kata Benda", "近日早晚的气温变化非常大。", "Jìnrì zǎowǎn de qìwēn biànhuà fēicháng dà.", "Baru-baru ini suhu udara pagi dan malam berubah besar.", hskLevel = 5),
-                        Word("w106_11", "酒吧", "jiǔbā", "Bar / kedai minuman", "Kata Benda", "晚上这家音乐酒吧总是很热闹。", "Wǎnshang zhè jiā yīnyuè jiǔbā zǒngshì hěn rènao.", "Malam hari kedai musik itu selalu ramai dikunjungi.", hskLevel = 5),
-                        Word("w106_12", "难以", "nányǐ", "Sulit untuk", "Kata Kerja", "这里美丽的风景实在难以忘记。", "Zhèlǐ měilì de fēngjǐng shízài nányǐ wàngjì.", "Pemandangan indah ini sungguh sulit untuk dilupakan.", hskLevel = 5)
+                        Word("w106_7", "谈话", "tánhuà", "Berbincang / percakapan", "Kosakata", "我们正在谈话。", "Wǒmen zhèngzài tánhuà.", "Kami sedang berbincang."),
+                        Word("w106_8", "语气", "yǔqì", "Nada bicara", "Kosakata", "老师和学生正在谈话。", "Lǎoshī hé xuésheng zhèngzài tánhuà.", "Guru dan murid sedang berbincang.")
                     ),
                     exercises = bab106Stage3Part1Exercises,
                     exercisesPart1 = bab106Stage3Part1Exercises,
@@ -79,14 +78,13 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                 ),
                 Lesson(
                     id = "u106_l4",
-                    title = "Respons Paham, Rute Memutar & Rutinitas",
-                    subtitle = "Kosakata 哦, 绕, 日历, dan 时常",
-                    grammarNote = "Respons pemahaman & kebiasaan harian: 哦 (ò - oh mengerti), 绕 (rào - memutar/mengelilingi), 日历 (rìlì - kalender), 时常 (shícháng - sering kali).",
+                    title = "Waktu & Kalender",
+                    subtitle = "Kosakata 今日, 近日, 日历",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 今日, 近日, 日历.",
                     newWords = listOf(
-                        Word("w106_13", "哦", "ò", "Oh (paham)", "Kata Seru", "哦，我明白老师刚才讲的意思了。", "Ò, wǒ míngbai lǎoshī gāngcái jiǎng de yìsi le.", "Oh, saya mengerti maksud penjelasan guru barusan.", hskLevel = 5),
-                        Word("w106_14", "绕", "rào", "Memutar / mengelilingi", "Kata Kerja", "爷爷每天早上绕着湖边散步。", "Yéye měitiān zǎoshang rào zhe húbiān sànbù.", "Setiap pagi kakek berjalan santai mengelilingi danau.", hskLevel = 5),
-                        Word("w106_15", "日历", "rìlì", "Kalender", "Kata Benda", "我在日历上标出了重要考试日期。", "Wǒ zài rìlì shang biāochū le zhòngyào kǎoshì rìqī.", "Saya menandai tanggal ujian penting di atas kalender.", hskLevel = 5),
-                        Word("w106_16", "时常", "shícháng", "Sering kali", "Kata Keterangan", "妈妈时常提醒我要注意身体健康。", "Māma shícháng tíxǐng wǒ yào zhùyì shēntǐ jiànkāng.", "Ibu sering mengingatkan saya agar menjaga kesehatan tubuh.", hskLevel = 5)
+                        Word("w106_9", "今日", "jīnrì", "Hari ini (formal)", "Kosakata", "今日天气很好。", "Jīnrì tiānqì hěn hǎo.", "Cuaca hari ini sangat bagus."),
+                        Word("w106_10", "近日", "jìnrì", "Baru-baru ini", "Kosakata", "近日我很忙，没时间。", "Jìnrì wǒ hěn máng, méi shíjiān.", "Baru-baru ini aku sangat sibuk, tidak ada waktu."),
+                        Word("w106_11", "日历", "rìlì", "Kalender", "Kosakata", "近日我很忙，没时间。", "Jìnrì wǒ hěn máng, méi shíjiān.", "Baru-baru ini aku sangat sibuk, tidak ada waktu.")
                     ),
                     exercises = bab106Stage4Part1Exercises,
                     exercisesPart1 = bab106Stage4Part1Exercises,
@@ -94,18 +92,56 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                 ),
                 Lesson(
                     id = "u106_l5",
-                    title = "Percakapan, Sapaan Telepon & Nada Bicara",
-                    subtitle = "Kosakata 谈话, 喂, 呀, dan 语气",
-                    grammarNote = "Komunikasi lisan & intonasi: 谈话 (tánhuà - berbincang), 喂 (wèi - halo di telepon), 呀 (yā - wah/ah seruan kagum), 语气 (yǔqì - nada bicara).",
+                    title = "Perayaan & Tempat Santai",
+                    subtitle = "Kosakata 纪念日, 酒吧",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 纪念日, 酒吧.",
                     newWords = listOf(
-                        Word("w106_17", "谈话", "tánhuà", "Berbincang / percakapan", "Kata Kerja", "今天下午的谈话让我们更了解彼此。", "Jīntiān xiàwǔ de tánhuà ràng wǒmen gèng liǎojiě bǐcǐ.", "Percakapan sore ini membuat kami saling memahami lebih dalam.", hskLevel = 5),
-                        Word("w106_18", "喂", "wèi", "Halo (telepon)", "Kata Seru", "喂，请问这里是王老师办公室吗？", "Wèi, qǐngwèn zhèlǐ shì Wáng lǎoshī bàngōngshì ma?", "Halo, apakah ini kantor guru Wang?", hskLevel = 5),
-                        Word("w106_19", "呀", "yā", "Wah / ah", "Kata Seru", "呀，今天早上的日出风景真美！", "Yā, jīntiān zǎoshang de rìchū fēngjǐng zhēn měi!", "Wah, pemandangan matahari terbit pagi ini indah sekali!", hskLevel = 5),
-                        Word("w106_20", "语气", "yǔqì", "Nada bicara", "Kata Benda", "她说话的语气非常温和礼貌。", "Tā shuōhuà de yǔqì fēicháng wēnhé lǐmào.", "Nada bicaranya sangat lembut dan sopan.", hskLevel = 5)
+                        Word("w106_12", "纪念日", "jìniànrì", "Hari peringatan", "Kosakata", "今天是纪念日。", "Jīntiān shì jìniànrì.", "Hari ini adalah hari peringatan."),
+                        Word("w106_13", "酒吧", "jiǔbā", "Bar / kedai minuman", "Kosakata", "明天是爸爸妈妈的纪念日。", "Míngtiān shì bàba māma de jìniànrì.", "Besok adalah hari peringatan ayah dan ibu.")
                     ),
                     exercises = bab106Stage5Part1Exercises,
                     exercisesPart1 = bab106Stage5Part1Exercises,
                     exercisesPart2 = bab106Stage5Part2Exercises
+                ),
+                Lesson(
+                    id = "u106_l6",
+                    title = "Kebiasaan & Kesulitan",
+                    subtitle = "Kosakata 时常, 难以",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 时常, 难以.",
+                    newWords = listOf(
+                        Word("w106_14", "时常", "shícháng", "Sering kali", "Kosakata", "我时常去公园。", "Wǒ shícháng qù gōngyuán.", "Aku sering kali pergi ke taman."),
+                        Word("w106_15", "难以", "nányǐ", "Sulit untuk", "Kosakata", "他时常在家看书。", "Tā shícháng zài jiā kàn shū.", "Dia sering membaca buku di rumah.")
+                    ),
+                    exercises = bab106Stage6Part1Exercises,
+                    exercisesPart1 = bab106Stage6Part1Exercises,
+                    exercisesPart2 = bab106Stage6Part2Exercises
+                ),
+                Lesson(
+                    id = "u106_l7",
+                    title = "Gerakan Mendaki & Melambat",
+                    subtitle = "Kosakata 登, 绕, 缓慢",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 登, 绕, 缓慢.",
+                    newWords = listOf(
+                        Word("w106_16", "登", "dēng", "Mendaki / menaiki", "Kosakata", "我们一起登山。", "Wǒmen yīqǐ dēng shān.", "Kami mendaki gunung bersama."),
+                        Word("w106_17", "绕", "rào", "Memutar / mengelilingi", "Kosakata", "大家绕着公园慢慢走。", "Dàjiā rào zhe gōngyuán mànmàn zǒu.", "Semua orang berjalan pelan mengelilingi taman."),
+                        Word("w106_18", "缓慢", "huǎnmàn", "Lambat / perlahan", "Kosakata", "大家绕着公园慢慢走。", "Dàjiā rào zhe gōngyuán mànmàn zǒu.", "Semua orang berjalan pelan mengelilingi taman.")
+                    ),
+                    exercises = bab106Stage7Part1Exercises,
+                    exercisesPart1 = bab106Stage7Part1Exercises,
+                    exercisesPart2 = bab106Stage7Part2Exercises
+                ),
+                Lesson(
+                    id = "u106_l8",
+                    title = "Tindakan & Memberi Makan",
+                    subtitle = "Kosakata 采取, 喂",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 采取, 喂.",
+                    newWords = listOf(
+                        Word("w106_19", "采取", "cǎiqǔ", "Mengambil langkah / menerapkan", "Kosakata", "我每天喂小狗。", "Wǒ měitiān wèi xiǎogǒu.", "Aku memberi makan anak anjing setiap hari."),
+                        Word("w106_20", "喂", "wèi", "Memberi makan", "Kosakata", "妹妹喜欢在公园喂小鸟。", "Mèimei xǐhuan zài gōngyuán wèi xiǎoniǎo.", "Adik perempuan suka memberi makan burung di taman.")
+                    ),
+                    exercises = bab106Stage8Part1Exercises,
+                    exercisesPart1 = bab106Stage8Part1Exercises,
+                    exercisesPart2 = bab106Stage8Part2Exercises
                 )
             )
         ),
@@ -121,25 +157,27 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
             level = "Level 107 (HSK 5)",
             story = LearningRepository.stories.first(),
             nodes = listOf(
-                PathNode("u107_n1", "Ekspresi, Login & Makmur", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u107_l1"),
-                PathNode("u107_n2", "Dokumenter, Kejutan & Objektif", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u107_l2"),
-                PathNode("u107_n3", "Optimis, Flu & Kepekaan", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u107_l3"),
-                PathNode("u107_n4", "Adegan, Kalori & Antusias", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u107_l4"),
-                PathNode("u107_n5", "Senyum, Hangat & Subjektif", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u107_l5"),
-                PathNode("u107_n6", "Kuis Cerita Bab 107", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u107_l1"),
-                PathNode("u107_n7", "Review & Checkpoint Bab 107", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u107_l1")
+                PathNode("u107_n1", "Senyuman & Ekspresi Bahagia", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u107_l1"),
+                PathNode("u107_n2", "Kehangatan & Antusiasme", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u107_l2"),
+                PathNode("u107_n3", "Sikap Optimis & Sudut Pandang", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u107_l3"),
+                PathNode("u107_n4", "Kepekaan & Kejujuran", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u107_l4"),
+                PathNode("u107_n5", "Panas & Energi Kalori", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u107_l5"),
+                PathNode("u107_n6", "Kisah, Film & Kemakmuran", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u107_l6"),
+                PathNode("u107_n7", "Aksi Teknis & Login", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u107_l7"),
+                PathNode("u107_n8", "Kesehatan & Penjelasan", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u107_l8"),
+                PathNode("u107_n9", "Kuis Cerita Bab 107", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u107_l1"),
+                PathNode("u107_n10", "Review & Checkpoint Bab 107", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u107_l1")
             ),
             lessons = listOf(
                 Lesson(
                     id = "u107_l1",
-                    title = "Ekspresi Wajah, Akses Digital & Kemakmuran",
-                    subtitle = "Kosakata 表情, 插, 登录, dan 繁荣",
-                    grammarNote = "Ekspresi & perkembangan modern: 表情 (biǎoqíng - ekspresi wajah), 插 (chā - menyelipkan/mencolokkan), 登录 (dēnglù - masuk akun/login), 繁荣 (fánróng - makmur).",
+                    title = "Senyuman & Ekspresi Bahagia",
+                    subtitle = "Kosakata 微笑, 表情, 惊喜",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 微笑, 表情, 惊喜.",
                     newWords = listOf(
-                        Word("w107_1", "表情", "biǎoqíng", "Ekspresi wajah", "Kata Benda", "从她的表情看，她今天很开心。", "Cóng tā de biǎoqíng kàn, tā jīntiān hěn kāixīn.", "Dari ekspresinya kita tahu dia sangat gembira hari ini.", hskLevel = 5),
-                        Word("w107_2", "插", "chā", "Menyelipkan / mencolokkan", "Kata Kerja", "妈妈把鲜花插进了玻璃花瓶。", "Māma bǎ xiānhuā chā jìn le bōli huāpíng.", "Ibu menancapkan bunga segar ke dalam vas kaca.", hskLevel = 5),
-                        Word("w107_3", "登录", "dēnglù", "Masuk akun / login", "Kata Kerja", "请输入密码登录学校网站。", "Qǐng shūrù mìmǎ dēnglù xuéxiào wǎngzhàn.", "Silakan masukkan kata sandi untuk masuk ke situs kampus.", hskLevel = 5),
-                        Word("w107_4", "繁荣", "fánróng", "Makmur / berkembang pesat", "Kata Sifat", "最近几年，这座城市越来越繁荣。", "Zuìjìn jǐ nián, zhè zuò chéngshì yuèláiyuè fánróng.", "Dalam beberapa tahun terakhir ekonomi kota ini semakin makmur.", hskLevel = 5)
+                        Word("w107_1", "微笑", "wēixiào", "Tersenyum / senyuman", "Kosakata", "她对我微笑。", "Tā duì wǒ wēixiào.", "Dia tersenyum kepadaku."),
+                        Word("w107_2", "表情", "biǎoqíng", "Ekspresi wajah", "Kosakata", "这份礼物真是大惊喜！", "Zhèfèn lǐwù zhēn shì dà jīngxǐ!", "Hadiah ini sungguh kejutan besar yang menyenangkan!"),
+                        Word("w107_3", "惊喜", "jīngxǐ", "Kejutan menyenangkan", "Kosakata", "这份礼物真是大惊喜！", "Zhèfèn lǐwù zhēn shì dà jīngxǐ!", "Hadiah ini sungguh kejutan besar yang menyenangkan!")
                     ),
                     exercises = bab107Stage1Part1Exercises,
                     exercisesPart1 = bab107Stage1Part1Exercises,
@@ -147,14 +185,13 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                 ),
                 Lesson(
                     id = "u107_l2",
-                    title = "Dokumenter, Kejutan Bahagia & Sikap Objektif",
-                    subtitle = "Kosakata 纪录片, 加热, 惊喜, dan 客观",
-                    grammarNote = "Media, kehangatan & sudut pandang: 纪录片 (jìlùpiàn - film dokumenter), 加热 (jiārè - memanaskan), 惊喜 (jīngxǐ - kejutan menyenangkan), 客观 (kèguān - objektif).",
+                    title = "Kehangatan & Antusiasme",
+                    subtitle = "Kosakata 温暖, 热烈, 热心",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 温暖, 热烈, 热心.",
                     newWords = listOf(
-                        Word("w107_5", "纪录片", "jìlùpiàn", "Film dokumenter", "Kata Benda", "这部关于自然的纪录片非常精彩。", "Zhè bù guānyú zìrán de jìlùpiàn fēicháng jīngcǎi.", "Film dokumenter tentang alam ini sangat menarik ditonton.", hskLevel = 5),
-                        Word("w107_6", "加热", "jiārè", "Memanaskan", "Kata Kerja", "这份饭菜凉了，先加热一下吧。", "Zhè fèn fàncài liáng le, xiān jiārè yíxià ba.", "Makanan ini sudah dingin, mari panaskan sebentar dulu.", hskLevel = 5),
-                        Word("w107_7", "惊喜", "jīngxǐ", "Kejutan menyenangkan", "Kata Sifat", "朋友们为她准备了一个生日惊喜。", "Péngyoumen wèi tā zhǔnbèi le yíge shēngrì jīngxǐ.", "Teman-teman menyiapkan kejutan ulang tahun yang hangat untuknya.", hskLevel = 5),
-                        Word("w107_8", "客观", "kèguān", "Objektif", "Kata Sifat", "我们应该客观地分析每一个问题。", "Wǒmen yīnggāi kèguān de fēnxī měi yíge wèntí.", "Kita harus menganalisis setiap persoalan secara objektif.", hskLevel = 5)
+                        Word("w107_4", "温暖", "wēnnuǎn", "Hangat / menghangatkan", "Kosakata", "春天很温暖。", "Chūntiān hěn wēnnuǎn.", "Musim semi sangat hangat."),
+                        Word("w107_5", "热烈", "rèliè", "Meriah / antusias", "Kosakata", "大家热烈欢迎新同学。", "Dàjiā rèliè huānyíng xīn tóngxué.", "Semua orang menyambut teman sekelas baru dengan meriah."),
+                        Word("w107_6", "热心", "rèxīn", "Ramah / suka menolong", "Kosakata", "大家热烈欢迎新同学。", "Dàjiā rèliè huānyíng xīn tóngxué.", "Semua orang menyambut teman sekelas baru dengan meriah.")
                     ),
                     exercises = bab107Stage2Part1Exercises,
                     exercisesPart1 = bab107Stage2Part1Exercises,
@@ -162,14 +199,13 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                 ),
                 Lesson(
                     id = "u107_l3",
-                    title = "Optimisme, Kesehatan & Kejujuran",
-                    subtitle = "Kosakata 乐观, 流感, 敏感, dan 骗",
-                    grammarNote = "Sikap batin & kewaspadaan: 乐观 (lèguān - optimis), 流感 (liúgǎn - flu/influenza), 敏感 (mǐngǎn - peka/sensitif), 骗 (piàn - menipu).",
+                    title = "Sikap Optimis & Sudut Pandang",
+                    subtitle = "Kosakata 乐观, 客观, 主观",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 乐观, 客观, 主观.",
                     newWords = listOf(
-                        Word("w107_9", "乐观", "lèguān", "Optimis", "Kata Sifat", "遇到困难时，他总是保持乐观的心态。", "Yùdào kùnnan shí, tā zǒngshì bǎochí lèguān de xīntài.", "Saat menghadapi kesulitan, ia selalu menjaga sikap optimis.", hskLevel = 5),
-                        Word("w107_10", "流感", "liúgǎn", "Flu / influenza", "Kata Benda", "冬天要勤洗手，注意预防流感。", "Dōngtiān yào qín xǐshǒu, zhùyì yùfáng liúgǎn.", "Musim dingin harus rajin cuci tangan untuk mencegah flu.", hskLevel = 5),
-                        Word("w107_11", "敏感", "mǐngǎn", "Peka / sensitif", "Kata Sifat", "她的皮肤对寒冷变化比较敏感。", "Tā de pīfū duì hánlěng biànhuà bǐjiào mǐngǎn.", "Kulitnya cukup sensitif terhadap perubahan suhu dingin.", hskLevel = 5),
-                        Word("w107_12", "骗", "piàn", "Menipu", "Kata Kerja", "诚实的人永远不会骗自己的朋友。", "Chéngshí de rén yǒngyuǎn búhuì piàn zìjǐ de péngyou.", "Orang jujur tidak akan pernah menipu sahabatnya sendiri.", hskLevel = 5)
+                        Word("w107_7", "乐观", "lèguān", "Optimis", "Kosakata", "她非常乐观。", "Tā fēicháng lèguān.", "Dia sangat optimis."),
+                        Word("w107_8", "客观", "kèguān", "Objektif", "Kosakata", "这个想法有点儿太主观了。", "Zhège xiǎngfǎ yǒudiǎnr tài zhǔguān le.", "Pemikiran ini agak terlalu subjektif."),
+                        Word("w107_9", "主观", "zhǔguān", "Subjektif", "Kosakata", "这个想法有点儿太主观了。", "Zhège xiǎngfǎ yǒudiǎnr tài zhǔguān le.", "Pemikiran ini agak terlalu subjektif.")
                     ),
                     exercises = bab107Stage3Part1Exercises,
                     exercisesPart1 = bab107Stage3Part1Exercises,
@@ -177,14 +213,12 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                 ),
                 Lesson(
                     id = "u107_l4",
-                    title = "Adegan Berkesan, Energi & Antusiasme",
-                    subtitle = "Kosakata 情景, 热量, 热烈, dan 热心",
-                    grammarNote = "Rumpun kata kehangatan (热): 情景 (qíngjǐng - adegan/situasi), 热量 (rèliàng - panas/kalori), 热烈 (rèliè - meriah/antusias), 热心 (rèxīn - ramah/suka menolong).",
+                    title = "Kepekaan & Kejujuran",
+                    subtitle = "Kosakata 敏感, 骗",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 敏感, 骗.",
                     newWords = listOf(
-                        Word("w107_13", "情景", "qíngjǐng", "Adegan / situasi", "Kata Benda", "我至今记得我们初次见面的情景。", "Wǒ zhìjīn jìde wǒmen chūcì jiànmiàn de qíngjǐng.", "Saya masih ingat jelas adegan pertemuan pertama kami.", hskLevel = 5),
-                        Word("w107_14", "热量", "rèliàng", "Panas / kalori", "Kata Benda", "每天跑步能帮助身体消耗多余的热量。", "Měitiān pǎobù néng bāngzhù shēntǐ xiāohào duōyú de rèliàng.", "Berlari setiap hari membantu tubuh membakar kalori berlebih.", hskLevel = 5),
-                        Word("w107_15", "热烈", "rèliè", "Meriah / antusias", "Kata Sifat", "演出结束后，观众报以热烈的掌声。", "Yǎnchū jiéshù hòu, guānzhòng bàoyǐ rèliè de zhǎngshēng.", "Penonton memberikan tepuk tangan meriah setelah pertunjukan selesai.", hskLevel = 5),
-                        Word("w107_16", "热心", "rèxīn", "Ramah / suka menolong", "Kata Sifat", "我们的新邻居非常热心助人。", "Wǒmen de xīn línjū fēicháng rèxīn zhùrén.", "Tetangga baru kami sangat ramah dan senang membantu.", hskLevel = 5)
+                        Word("w107_10", "敏感", "mǐngǎn", "Peka / sensitif", "Kosakata", "她很敏感。", "Tā hěn mǐngǎn.", "Dia sangat peka."),
+                        Word("w107_11", "骗", "piàn", "Menipu", "Kosakata", "好朋友之间不应该骗人。", "Hǎopéngyou zhījiān bù yīnggāi piàn rén.", "Sesama teman baik tidak seharusnya saling menipu.")
                     ),
                     exercises = bab107Stage4Part1Exercises,
                     exercisesPart1 = bab107Stage4Part1Exercises,
@@ -192,18 +226,56 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                 ),
                 Lesson(
                     id = "u107_l5",
-                    title = "Senyuman, Kehangatan & Sudut Pandang",
-                    subtitle = "Kosakata 如下, 微笑, 温暖, dan 主观",
-                    grammarNote = "Ekspresi hangat & evaluasi: 如下 (rúxià - sebagai berikut), 微笑 (wēixiào - tersenyum), 温暖 (wēnnuǎn - hangat/menghangatkan), 主观 (zhǔguān - subjektif).",
+                    title = "Panas & Energi Kalori",
+                    subtitle = "Kosakata 加热, 热量",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 加热, 热量.",
                     newWords = listOf(
-                        Word("w107_17", "如下", "rúxià", "Sebagai berikut", "Kata Kerja", "本周的活动安排具体如下。", "Běn zhōu de huódòng ānpái jùtǐ rúxià.", "Jadwal kegiatan pekan ini diatur sebagai berikut.", hskLevel = 5),
-                        Word("w107_18", "微笑", "wēixiào", "Tersenyum / senyuman", "Kata Kerja", "她总是面带微笑迎接每位客人。", "Tā zǒngshì miàndài wēixiào yíngjiē měi wèi kèrén.", "Ia selalu menyambut setiap tamu dengan senyuman ramah.", hskLevel = 5),
-                        Word("w107_19", "温暖", "wēnnuǎn", "Hangat / menghangatkan", "Kata Sifat", "春天的阳光照在身上非常温暖。", "Chūntiān de yángguāng zhào zài shēnshang fēicháng wēnnuǎn.", "Sinar matahari musim semi terasa sangat hangat dan nyaman.", hskLevel = 5),
-                        Word("w107_20", "主观", "zhǔguān", "Subjektif", "Kata Sifat", "不要只凭主观印象去判断别人。", "Búyào zhǐ píng zhǔguān yìnxiàng qù pànduàn biérén.", "Jangan menilai orang lain hanya berdasarkan kesan subjektif.", hskLevel = 5)
+                        Word("w107_12", "加热", "jiārè", "Memanaskan", "Kosakata", "请加热牛奶。", "Qǐng jiārè niúnǎi.", "Tolong panaskan susu."),
+                        Word("w107_13", "热量", "rèliàng", "Panas / kalori", "Kosakata", "饭凉了，去加热一下。", "Fàn liáng le, qù jiārè yīxià.", "Nasinya sudah dingin, tolong panaskan sebentar.")
                     ),
                     exercises = bab107Stage5Part1Exercises,
                     exercisesPart1 = bab107Stage5Part1Exercises,
                     exercisesPart2 = bab107Stage5Part2Exercises
+                ),
+                Lesson(
+                    id = "u107_l6",
+                    title = "Kisah, Film & Kemakmuran",
+                    subtitle = "Kosakata 情景, 纪录片, 繁荣",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 情景, 纪录片, 繁荣.",
+                    newWords = listOf(
+                        Word("w107_14", "情景", "qíngjǐng", "Adegan / situasi", "Kosakata", "我喜欢看纪录片。", "Wǒ xǐhuan kàn jìlùpiàn.", "Aku suka menonton film dokumenter."),
+                        Word("w107_15", "纪录片", "jìlùpiàn", "Film dokumenter", "Kosakata", "我还记得那天的情景。", "Wǒ hái jìde nàtiān de qíngjǐng.", "Aku masih ingat situasi hari itu."),
+                        Word("w107_16", "繁荣", "fánróng", "Makmur / berkembang pesat", "Kosakata", "我还记得那天的情景。", "Wǒ hái jìde nàtiān de qíngjǐng.", "Aku masih ingat situasi hari itu.")
+                    ),
+                    exercises = bab107Stage6Part1Exercises,
+                    exercisesPart1 = bab107Stage6Part1Exercises,
+                    exercisesPart2 = bab107Stage6Part2Exercises
+                ),
+                Lesson(
+                    id = "u107_l7",
+                    title = "Aksi Teknis & Login",
+                    subtitle = "Kosakata 插, 登录",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 插, 登录.",
+                    newWords = listOf(
+                        Word("w107_17", "插", "chā", "Menyelipkan / mencolokkan", "Kosakata", "请插上电。", "Qǐng chā shàng diàn.", "Tolong colokkan listriknya."),
+                        Word("w107_18", "登录", "dēnglù", "Masuk akun / login", "Kosakata", "妈妈把花插在瓶子里。", "Māma bǎ huā chā zài píngzilǐ.", "Ibu menaruh bunga di dalam vas.")
+                    ),
+                    exercises = bab107Stage7Part1Exercises,
+                    exercisesPart1 = bab107Stage7Part1Exercises,
+                    exercisesPart2 = bab107Stage7Part2Exercises
+                ),
+                Lesson(
+                    id = "u107_l8",
+                    title = "Kesehatan & Penjelasan",
+                    subtitle = "Kosakata 流感, 如下",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 流感, 如下.",
+                    newWords = listOf(
+                        Word("w107_19", "流感", "liúgǎn", "Flu / influenza", "Kosakata", "冬天容易得流感。", "Dōngtiān róngyì dé liúgǎn.", "Musim dingin mudah terkena flu."),
+                        Word("w107_20", "如下", "rúxià", "Sebagai berikut", "Kosakata", "最近流感很多，要多喝水。", "Zuìjìn liúgǎn hěnduō, yào duō hēshuǐ.", "Akhir-akhir ini banyak flu, harus banyak minum air.")
+                    ),
+                    exercises = bab107Stage8Part1Exercises,
+                    exercisesPart1 = bab107Stage8Part1Exercises,
+                    exercisesPart2 = bab107Stage8Part2Exercises
                 )
             )
         ),
@@ -219,25 +291,27 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
             level = "Level 108 (HSK 5)",
             story = LearningRepository.stories.first(),
             nodes = listOf(
-                PathNode("u108_n1", "Bongkar, Hilang & Beku", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u108_l1"),
-                PathNode("u108_n2", "Menjenguk, Gentar & Tangis", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u108_l2"),
-                PathNode("u108_n3", "Air Mata, Sekalipun & Luas", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u108_l3"),
-                PathNode("u108_n4", "Mendalam, Keliru & Rugi", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u108_l4"),
-                PathNode("u108_n5", "Lenyap, Sesal & Harapan", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u108_l5"),
-                PathNode("u108_n6", "Kuis Cerita Bab 108", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u108_l1"),
-                PathNode("u108_n7", "Review & Checkpoint Bab 108", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u108_l1")
+                PathNode("u108_n1", "Air Mata & Kesedihan", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u108_l1"),
+                PathNode("u108_n2", "Rasa Sakit & Penyesalan", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u108_l2"),
+                PathNode("u108_n3", "Kehilangan & Kerugian", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u108_l3"),
+                PathNode("u108_n4", "Kesalahan & Keteguhan", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u108_l4"),
+                PathNode("u108_n5", "Harapan & Kunjungan", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u108_l5"),
+                PathNode("u108_n6", "Aktivitas Tangan & Benda", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u108_l6"),
+                PathNode("u108_n7", "Dingin & Batas Maksimal", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u108_l7"),
+                PathNode("u108_n8", "Pendalaman & Penyebaran", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u108_l8"),
+                PathNode("u108_n9", "Kuis Cerita Bab 108", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u108_l1"),
+                PathNode("u108_n10", "Review & Checkpoint Bab 108", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u108_l1")
             ),
             lessons = listOf(
                 Lesson(
                     id = "u108_l1",
-                    title = "Bongkar, Melampaui, Kehilangan & Beku",
-                    subtitle = "Kosakata 拆, 超, 丢失, dan 冻",
-                    grammarNote = "Dinamika fisik & kehilangan: 拆 (chāi - membongkar/membuka), 超 (chāo - melampaui), 丢失 (diūshī - hilang), 冻 (dòng - membeku/kedinginan).",
+                    title = "Air Mata & Kesedihan",
+                    subtitle = "Kosakata 泪, 泪水, 眼泪",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 泪, 泪水, 眼泪.",
                     newWords = listOf(
-                        Word("w108_1", "拆", "chāi", "Membongkar / membuka", "Kata Kerja", "妹妹迫不及待地拆开了礼物盒。", "Mèimei pòbùjídài de chāi kāi le lǐwù hé.", "Adik tidak sabar membuka kotak hadiah ulang tahunnya.", hskLevel = 5),
-                        Word("w108_2", "超", "chāo", "Melampaui / melebihi", "Kata Kerja", "今年报名参加比赛的人数超了一千。", "Jīnnián bàomíng cānjiā bǐsài de rénshù chāo le yìqiān.", "Jumlah pendaftar lomba tahun ini melampaui seribu orang.", hskLevel = 5),
-                        Word("w108_3", "丢失", "diūshī", "Hilang / kehilangan", "Kata Kerja", "出门旅游要保管好护照，防止丢失。", "Chūmén lǚyóu yào bǎoguǎn hǎo hùzhào, fángzhǐ diūshī.", "Saat bepergian, jaga baik-baik paspor agar tidak hilang.", hskLevel = 5),
-                        Word("w108_4", "冻", "dòng", "Membeku / kedinginan", "Kata Kerja", "外面风太大，我的手都快冻僵了。", "Wàimiàn fēng tài dà, wǒ de shǒu dōu kuài dòng jiāng le.", "Di luar angin sangat kencang, tanganku hampir membeku.", hskLevel = 5)
+                        Word("w108_1", "泪", "lèi", "Air mata", "Kosakata", "她流泪了。", "Tā liú lèi le.", "Dia meneteskan air mata."),
+                        Word("w108_2", "泪水", "lèishuǐ", "Linangan air mata", "Kosakata", "妹妹感动得流出了泪水。", "Mèimei gǎndòng de liúchū le lèishuǐ.", "Adik perempuan terharu hingga meneteskan air mata."),
+                        Word("w108_3", "眼泪", "yǎnlèi", "Air mata", "Kosakata", "妹妹感动得流出了泪水。", "Mèimei gǎndòng de liúchū le lèishuǐ.", "Adik perempuan terharu hingga meneteskan air mata.")
                     ),
                     exercises = bab108Stage1Part1Exercises,
                     exercisesPart1 = bab108Stage1Part1Exercises,
@@ -245,14 +319,13 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                 ),
                 Lesson(
                     id = "u108_l2",
-                    title = "Menjenguk, Rasa Gentar & Tetes Air Mata",
-                    subtitle = "Kosakata 剪刀, 看望, 可怕, dan 泪",
-                    grammarNote = "Kepedulian & rasa haru/takut: 剪刀 (jiǎndāo - gunting), 看望 (kànwàng - menjenguk), 可怕 (kěpà - mengerikan), 泪 (lèi - air mata).",
+                    title = "Rasa Sakit & Penyesalan",
+                    subtitle = "Kosakata 痛苦, 可怕, 遗憾",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 痛苦, 可怕, 遗憾.",
                     newWords = listOf(
-                        Word("w108_5", "剪刀", "jiǎndāo", "Gunting", "Kata Benda", "请把那把剪刀递给我剪纸。", "Qǐng bǎ nà bǎ jiǎndāo dì gěi wǒ jiǎnzhǐ.", "Tolong berikan gunting itu, saya ingin memotong kertas merah.", hskLevel = 5),
-                        Word("w108_6", "看望", "kànwàng", "Menjenguk / mengunjungi", "Kata Kerja", "周末我们一起去医院看望老师。", "Zhōumò wǒmen yìqǐ qù yīyuàn kànwàng lǎoshī.", "Akhir pekan kami pergi ke rumah sakit menjenguk guru.", hskLevel = 5),
-                        Word("w108_7", "可怕", "kěpà", "Mengerikan / menakutkan", "Kata Sifat", "失败并不可怕，可怕的是失去勇气。", "Shībài bìng bù kěpà, kěpà de shì shīqù yǒngqì.", "Kegagalan tidak mengerikan, yang mengerikan adalah kehilangan keberanian.", hskLevel = 5),
-                        Word("w108_8", "泪", "lèi", "Air mata", "Kata Benda", "听到这个感人的故事，她流下了泪。", "Tīngdào zhège gǎnrén de gùshi, tā liú xià le lèi.", "Mendengar berita mengharukan itu, ia meneteskan air mata.", hskLevel = 5)
+                        Word("w108_4", "痛苦", "tòngkǔ", "Menderita / menyakitkan", "Kosakata", "那个梦很可怕。", "Nà ge mèng hěn kěpà.", "Mimpi itu sangat menakutkan."),
+                        Word("w108_5", "可怕", "kěpà", "Mengerikan / menakutkan", "Kosakata", "生病的时候身体很痛苦。", "Shēngbìng de shíhou shēntǐ hěn tòngkǔ.", "Saat sakit, tubuh terasa sangat menderita."),
+                        Word("w108_6", "遗憾", "yíhàn", "Penyesalan / disayangkan", "Kosakata", "生病的时候身体很痛苦。", "Shēngbìng de shíhou shēntǐ hěn tòngkǔ.", "Saat sakit, tubuh terasa sangat menderita.")
                     ),
                     exercises = bab108Stage2Part1Exercises,
                     exercisesPart1 = bab108Stage2Part1Exercises,
@@ -260,14 +333,13 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                 ),
                 Lesson(
                     id = "u108_l3",
-                    title = "Keteguhan Hati, Sebaran Luas & Percikan",
-                    subtitle = "Kosakata 泪水, 哪怕, 普及, dan 洒",
-                    grammarNote = "Konjungsi konsesif & ekspresi: 泪水 (lèishuǐ - linangan air mata), 哪怕...也... (nǎpà...yě... - sekalipun...tetap...), 普及 (pǔjí - menyebarluaskan), 洒 (sǎ - memercikkan/tumpah).",
+                    title = "Kehilangan & Kerugian",
+                    subtitle = "Kosakata 丢失, 消失, 损失",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 丢失, 消失, 损失.",
                     newWords = listOf(
-                        Word("w108_9", "泪水", "lèishuǐ", "Linangan air mata", "Kata Benda", "夺冠那一刻，激动的泪水湿润了眼眶。", "Duóguàn nà yíkè, jīdòng de lèishuǐ shīrùn le yǎnkuàng.", "Air mata kebahagiaan membasahi pipinya saat juara diumumkan.", hskLevel = 5),
-                        Word("w108_10", "哪怕", "nǎpà", "Meskipun / sekalipun", "Kata Sambung", "哪怕前路很难，我们也要坚持前行。", "Nǎpà qiánlù hěn nán, wǒmen yě yào jiānchí qiánxíng.", "Sekalipun jalannya sulit, kami tetap melangkah maju.", hskLevel = 5),
-                        Word("w108_11", "普及", "pǔjí", "Menyebarluaskan", "Kata Kerja", "智能手机如今已经在各地广泛普及。", "Zhìnéng shǒujī rújīn yǐjīng zài gèdì guǎngfàn pǔjí.", "Ponsel pintar kini sudah tersebar luas ke seluruh pelosok.", hskLevel = 5),
-                        Word("w108_12", "洒", "sǎ", "Memercikkan / tumpah", "Kata Kerja", "端茶杯要小心，别把茶水洒出来。", "Duān chábēi yào xiǎoxīn, bié bǎ cháshuǐ sǎ chūlái.", "Hati-hati memegang cangkir, jangan sampai tehnya tumpah.", hskLevel = 5)
+                        Word("w108_7", "丢失", "diūshī", "Hilang / kehilangan", "Kosakata", "我的手机丢失了。", "Wǒde shǒujī diūshī le.", "Ponselku hilang."),
+                        Word("w108_8", "消失", "xiāoshī", "Menghilang / lenyap", "Kosakata", "这次大雨造成了很多损失。", "Zhècì dàyǔ zàochéng le hěnduō sǔnshī.", "Hujan deras kali ini menyebabkan banyak kerugian."),
+                        Word("w108_9", "损失", "sǔnshī", "Kerugian / kehilangan", "Kosakata", "这次大雨造成了很多损失。", "Zhècì dàyǔ zàochéng le hěnduō sǔnshī.", "Hujan deras kali ini menyebabkan banyak kerugian.")
                     ),
                     exercises = bab108Stage3Part1Exercises,
                     exercisesPart1 = bab108Stage3Part1Exercises,
@@ -275,14 +347,12 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                 ),
                 Lesson(
                     id = "u108_l4",
-                    title = "Analisis Mendalam, Kesalahan, Kerugian & Duka",
-                    subtitle = "Kosakata 深入, 失误, 损失, dan 痛苦",
-                    grammarNote = "Evaluasi krisis & empati: 深入 (shēnrù - mendalam), 失误 (shīwù - kesalahan), 损失 (sǔnshī - kerugian), 痛苦 (tòngkǔ - menderita/sakit).",
+                    title = "Kesalahan & Keteguhan",
+                    subtitle = "Kosakata 失误, 哪怕",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 失误, 哪怕.",
                     newWords = listOf(
-                        Word("w108_13", "深入", "shēnrù", "Mendalam / menyeluruh", "Kata Sifat", "团队对这个问题进行了深入研究。", "Tuánduì duì zhège wèntí jìnxíng le shēnrù yánjiū.", "Tim peneliti melakukan riset mendalam terhadap masalah ini.", hskLevel = 5),
-                        Word("w108_14", "失误", "shīwù", "Kesalahan / kelalaian", "Kata Benda", "认真核对数据，避免工作出现失误。", "Rènzhēn héduì shùjù, bìmiǎn gōngzuò chūxiàn shīwù.", "Periksa data dengan teliti agar terhindar dari kesalahan kerja.", hskLevel = 5),
-                        Word("w108_15", "损失", "sǔnshī", "Kerugian", "Kata Benda", "这场洪水给当地造成了严重损失。", "Zhèchǎng hóngshuǐ gěi dāngdì zàochéng le yánzhòng sǔnshī.", "Banjir bandang kemarin menimbulkan kerugian ekonomi yang besar.", hskLevel = 5),
-                        Word("w108_16", "痛苦", "tòngkǔ", "Menderita / menyakitkan", "Kata Sifat", "医生尽力减轻病人身体的痛苦。", "Yīshēng jìnlì jiǎnqīng bìngrén shēntǐ de tòngkǔ.", "Dokter berusaha meringankan rasa sakit pasien dengan telaten.", hskLevel = 5)
+                        Word("w108_10", "失误", "shīwù", "Kesalahan / kelalaian", "Kosakata", "这是我的失误。", "Zhè shì wǒde shīwù.", "Ini adalah kesalahanku."),
+                        Word("w108_11", "哪怕", "nǎpà", "Meskipun / sekalipun", "Kosakata", "工作中要尽量避免失误。", "Gōngzuò zhōng yào jǐnliàng bìmiǎn shīwù.", "Dalam bekerja harus berusaha menghindari kesalahan.")
                     ),
                     exercises = bab108Stage4Part1Exercises,
                     exercisesPart1 = bab108Stage4Part1Exercises,
@@ -290,18 +360,56 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                 ),
                 Lesson(
                     id = "u108_l5",
-                    title = "Menghilang, Penyesalan & Harapan Masa Depan",
-                    subtitle = "Kosakata 消失, 眼泪, 遗憾, dan 愿望",
-                    grammarNote = "Refleksi emosi & asa: 消失 (xiāoshī - menghilang), 眼泪 (yǎnlèi - air mata), 遗憾 (yíhàn - penyesalan/disayangkan), 愿望 (yuànwàng - harapan/impian).",
+                    title = "Harapan & Kunjungan",
+                    subtitle = "Kosakata 愿望, 看望",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 愿望, 看望.",
                     newWords = listOf(
-                        Word("w108_17", "消失", "xiāoshī", "Menghilang / lenyap", "Kata Kerja", "太阳升起后，大雾慢慢消失了。", "Tàiyáng shēngqǐ hòu, dàwù mànmàn xiāoshī le.", "Setelah matahari terbit, kabut tebal perlahan menghilang.", hskLevel = 5),
-                        Word("w108_18", "眼泪", "yǎnlèi", "Air mata", "Kata Benda", "别难过了，快把眼泪擦干吧。", "Bié nánguò le, kuài bǎ yǎnlèi cā gān ba.", "Jangan menangis lagi, cepat usap air matamu.", hskLevel = 5),
-                        Word("w108_19", "遗憾", "yíhàn", "Penyesalan / disayangkan", "Kata Sifat", "真遗憾，你没能参加今晚的音乐会。", "Zhēn yíhàn, nǐ méi néng cānjiā jīnwǎn de yīnyuèhuì.", "Sungguh disayangkan kamu tidak sempat menghadiri konser malam ini.", hskLevel = 5),
-                        Word("w108_20", "愿望", "yuànwàng", "Harapan / impian", "Kata Benda", "祝你今年所有美好的愿望都能实现。", "Zhù nǐ jīnnián suǒyǒu měihǎo de yuànwàng dōu néng shíxiàn.", "Semoga semua harapan indahmu tahun ini dapat terwujud.", hskLevel = 5)
+                        Word("w108_12", "愿望", "yuànwàng", "Harapan / impian", "Kosakata", "我有一个愿望。", "Wǒ yǒu yīgè yuànwàng.", "Aku punya sebuah impian."),
+                        Word("w108_13", "看望", "kànwàng", "Menjenguk / mengunjungi", "Kosakata", "周末我打算去看望老师。", "Zhōumò wǒ dǎsuàn qù kànwàng lǎoshī.", "Akhir pekan aku berencana mengunjungi guru.")
                     ),
                     exercises = bab108Stage5Part1Exercises,
                     exercisesPart1 = bab108Stage5Part1Exercises,
                     exercisesPart2 = bab108Stage5Part2Exercises
+                ),
+                Lesson(
+                    id = "u108_l6",
+                    title = "Aktivitas Tangan & Benda",
+                    subtitle = "Kosakata 拆, 剪刀, 洒",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 拆, 剪刀, 洒.",
+                    newWords = listOf(
+                        Word("w108_14", "拆", "chāi", "Membongkar / membuka", "Kosakata", "请帮我拿剪刀。", "Qǐng bāng wǒ ná jiǎndāo.", "Tolong ambilkan aku gunting."),
+                        Word("w108_15", "剪刀", "jiǎndāo", "Gunting", "Kosakata", "哥哥用剪刀拆开了盒子。", "Gēge yòng jiǎndāo chāikāi le hézi.", "Kakak membuka kotak menggunakan gunting."),
+                        Word("w108_16", "洒", "sǎ", "Memercikkan / tumpah", "Kosakata", "哥哥用剪刀拆开了盒子。", "Gēge yòng jiǎndāo chāikāi le hézi.", "Kakak membuka kotak menggunakan gunting.")
+                    ),
+                    exercises = bab108Stage6Part1Exercises,
+                    exercisesPart1 = bab108Stage6Part1Exercises,
+                    exercisesPart2 = bab108Stage6Part2Exercises
+                ),
+                Lesson(
+                    id = "u108_l7",
+                    title = "Dingin & Batas Maksimal",
+                    subtitle = "Kosakata 冻, 超",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 冻, 超.",
+                    newWords = listOf(
+                        Word("w108_17", "冻", "dòng", "Membeku / kedinginan", "Kosakata", "外面好冷，我冻坏了。", "Wàimiàn hǎolěng, wǒ dònghuài le.", "Di luar dingin sekali, aku kedinginan."),
+                        Word("w108_18", "超", "chāo", "Melampaui / melebihi", "Kosakata", "冬天河水都冻成冰了。", "Dōngtiān héshuǐ dōu dòngchéng bīng le.", "Di musim dingin air sungai membeku menjadi es.")
+                    ),
+                    exercises = bab108Stage7Part1Exercises,
+                    exercisesPart1 = bab108Stage7Part1Exercises,
+                    exercisesPart2 = bab108Stage7Part2Exercises
+                ),
+                Lesson(
+                    id = "u108_l8",
+                    title = "Pendalaman & Penyebaran",
+                    subtitle = "Kosakata 深入, 普及",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 深入, 普及.",
+                    newWords = listOf(
+                        Word("w108_19", "深入", "shēnrù", "Mendalam / menyeluruh", "Kosakata", "我们要深入了解。", "Wǒmen yào shēnrù liǎojiě.", "Kita harus memahami secara mendalam."),
+                        Word("w108_20", "普及", "pǔjí", "Menyebarluaskan / meluas", "Kosakata", "老师深入地讲这篇课文。", "Lǎoshī shēnrù de jiǎng zhèpiān kèwén.", "Guru menjelaskan teks pelajaran ini secara mendalam.")
+                    ),
+                    exercises = bab108Stage8Part1Exercises,
+                    exercisesPart1 = bab108Stage8Part1Exercises,
+                    exercisesPart2 = bab108Stage8Part2Exercises
                 )
             )
         ),
@@ -317,25 +425,27 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
             level = "Level 109 (HSK 5)",
             story = LearningRepository.stories.first(),
             nodes = listOf(
-                PathNode("u109_n1", "Tipis, Berat & Berani", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u109_l1"),
-                PathNode("u109_n2", "Kepribadian, Bijak & Mutu", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u109_l2"),
-                PathNode("u109_n3", "Ramah, Tokoh & Baik Hati", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u109_l3"),
-                PathNode("u109_n4", "Mendalam, Praktis & Rendah Hati", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u109_l4"),
-                PathNode("u109_n5", "Keberanian, Tulus & Nyata", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u109_l5"),
-                PathNode("u109_n6", "Kuis Cerita Bab 109", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u109_l1"),
-                PathNode("u109_n7", "Review & Checkpoint Bab 109", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u109_l1")
+                PathNode("u109_n1", "Keberanian & Tekad", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u109_l1"),
+                PathNode("u109_n2", "Kebaikan & Ketulusan Hati", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u109_l2"),
+                PathNode("u109_n3", "Rendah Hati & Kehati-hatian", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u109_l3"),
+                PathNode("u109_n4", "Kepribadian & Tokoh", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u109_l4"),
+                PathNode("u109_n5", "Kejujuran & Kemahiran", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u109_l5"),
+                PathNode("u109_n6", "Kesempurnaan & Kegunaan", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u109_l6"),
+                PathNode("u109_n7", "Sifat Benda Tipis & Berat", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u109_l7"),
+                PathNode("u109_n8", "Kualitas & Barang Sekali Pakai", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u109_l8"),
+                PathNode("u109_n9", "Kuis Cerita Bab 109", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u109_l1"),
+                PathNode("u109_n10", "Review & Checkpoint Bab 109", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u109_l1")
             ),
             lessons = listOf(
                 Lesson(
                     id = "u109_l1",
-                    title = "Tekstur, Kecukupan & Keberanian Bertindak",
-                    subtitle = "Kosakata 薄, 沉, 充足, dan 大胆",
-                    grammarNote = "Sifat fisik & keberanian: 薄 (báo - tipis), 沉 (chén - berat/tenggelam), 充足 (chōngzú - cukup/memadai), 大胆 (dàdǎn - berani/tegas).",
+                    title = "Keberanian & Tekad",
+                    subtitle = "Kosakata 大胆, 敢于, 勇气",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 大胆, 敢于, 勇气.",
                     newWords = listOf(
-                        Word("w109_1", "薄", "báo", "Tipis", "Kata Sifat", "今天天气凉，穿太薄会着凉。", "Jīntiān tiānqì liáng, chuān tài báo huì zháoliáng.", "Hari ini cuacanya sejuk, pakai baju tipis akan kedinginan.", hskLevel = 5),
-                        Word("w109_2", "沉", "chén", "Berat / tenggelam", "Kata Sifat", "这个装满书的箱子特别沉。", "Zhège zhuāngmǎn shū de xiāngzi tèbié chén.", "Koper berisi buku ini terasa sangat berat diangkat.", hskLevel = 5),
-                        Word("w109_3", "充足", "chōngzú", "Cukup / memadai", "Kata Sifat", "充足的睡眠对学生健康非常重要。", "Chōngzú de shuìmián duì xuésheng jiànkāng fēicháng zhòngyào.", "Tidur yang cukup sangat penting bagi kesehatan pelajar.", hskLevel = 5),
-                        Word("w109_4", "大胆", "dàdǎn", "Berani / tegas", "Kata Sifat", "学外语要大胆开口，别怕说错。", "Xué wàiyǔ yào dàdǎn kāikǒu, bié pà shuō cuò.", "Belajar bahasa asing harus berani berbicara tanpa takut salah.", hskLevel = 5)
+                        Word("w109_1", "大胆", "dàdǎn", "Berani / tegas", "Kosakata", "请大胆地说。", "Qǐng dàdǎn de shuō.", "Silakan bicara dengan berani."),
+                        Word("w109_2", "敢于", "gǎnyú", "Berani untuk", "Kosakata", "我们要敢于面对各种困难。", "Wǒmen yào gǎnyú miànduì gèzhǒng kùnnan.", "Kita harus berani menghadapi berbagai kesulitan."),
+                        Word("w109_3", "勇气", "yǒngqì", "Keberanian", "Kosakata", "我们要敢于面对各种困难。", "Wǒmen yào gǎnyú miànduì gèzhǒng kùnnan.", "Kita harus berani menghadapi berbagai kesulitan.")
                     ),
                     exercises = bab109Stage1Part1Exercises,
                     exercisesPart1 = bab109Stage1Part1Exercises,
@@ -343,14 +453,13 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                 ),
                 Lesson(
                     id = "u109_l2",
-                    title = "Kepribadian Unik, Kebijaksanaan & Kualitas",
-                    subtitle = "Kosakata 敢于, 个性, 谨慎, dan 品",
-                    grammarNote = "Karakter & pertimbangan: 敢于 (gǎnyú - berani untuk), 个性 (gèxìng - kepribadian), 谨慎 (jǐnshèn - hati-hati/bijak), 品 (pǐn - kualitas/menikmati).",
+                    title = "Kebaikan & Ketulusan Hati",
+                    subtitle = "Kosakata 善良, 真诚, 亲切",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 善良, 真诚, 亲切.",
                     newWords = listOf(
-                        Word("w109_5", "敢于", "gǎnyú", "Berani untuk", "Kata Kerja", "年轻人应该敢于面对各种新挑战。", "Niánqīngrén yīnggāi gǎnyú miànduì gèzhǒng xīn tiǎozhàn.", "Anak muda seharusnya berani menghadapi berbagai tantangan baru.", hskLevel = 5),
-                        Word("w109_6", "个性", "gèxìng", "Kepribadian", "Kata Benda", "每个人都有自己独特的个性。", "Měi gèrén dōu yǒu zìjǐ dútè de gèxìng.", "Setiap orang memiliki kepribadian dan keunggulannya masing-masing.", hskLevel = 5),
-                        Word("w109_7", "谨慎", "jǐnshèn", "Hati-hati / bijaksana", "Kata Sifat", "做重要决定时，我们必须谨慎思考。", "Zuò zhòngyào juédìng shí, wǒmen bìxū jǐnshèn sīkǎo.", "Saat membuat keputusan penting, kita harus berpikir dengan hati-hati.", hskLevel = 5),
-                        Word("w109_8", "品", "pǐn", "Kualitas / menikmati", "Kata Kerja", "周末爷爷喜欢在院子里慢慢品茶。", "Zhōumò yéye xǐhuan zài yuànzi lǐ mànmàn pǐn chá.", "Akhir pekan kakek senang duduk di halaman sambil menikmati teh.", hskLevel = 5)
+                        Word("w109_4", "善良", "shànliáng", "Baik hati / berbudi", "Kosakata", "奶奶非常善良。", "Nǎinai fēicháng shànliáng.", "Nenek sangat baik hati."),
+                        Word("w109_5", "真诚", "zhēnchéng", "Tulus / ikhlas", "Kosakata", "她是善良真诚的人。", "Tā shì shànliáng zhēnchéng de rén.", "Dia adalah orang yang baik hati dan tulus."),
+                        Word("w109_6", "亲切", "qīnqiè", "Ramah / hangat", "Kosakata", "她是善良真诚的人。", "Tā shì shànliáng zhēnchéng de rén.", "Dia adalah orang yang baik hati dan tulus.")
                     ),
                     exercises = bab109Stage2Part1Exercises,
                     exercisesPart1 = bab109Stage2Part1Exercises,
@@ -358,14 +467,12 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                 ),
                 Lesson(
                     id = "u109_l3",
-                    title = "Keramahan, Sosok Teladan & Kebaikan Hati",
-                    subtitle = "Kosakata 亲切, 人物, 善良, dan 善于",
-                    grammarNote = "Relasi & keahlian: 亲切 (qīnqiè - ramah hangat), 人物 (rénwù - tokoh/sosok), 善良 (shànliáng - baik hati), 善于 (shànyú - pandai/mahir dalam).",
+                    title = "Rendah Hati & Kehati-hatian",
+                    subtitle = "Kosakata 虚心, 谨慎",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 虚心, 谨慎.",
                     newWords = listOf(
-                        Word("w109_9", "亲切", "qīnqiè", "Ramah / hangat", "Kata Sifat", "新老师亲切的笑容让大家很放松。", "Xīn lǎoshī qīnqiè de xiàoróng ràng dàjiā hěn fàngsōng.", "Senyuman guru baru itu membuat seluruh siswa merasa ramah.", hskLevel = 5),
-                        Word("w109_10", "人物", "rénwù", "Tokoh / sosok", "Kata Benda", "他是现代文学史上的重要人物。", "Tā shì xiàndài wénxué shǐshàng de zhòngyào rénwù.", "Ia adalah tokoh penting dalam sejarah sastra modern.", hskLevel = 5),
-                        Word("w109_11", "善良", "shànliáng", "Baik hati / berbudi", "Kata Sifat", "她是一位善良爱帮助别人的女孩。", "Tā shì yí wèi shànliáng ài bāngzhù biérén de nǚhái.", "Ia adalah gadis yang baik hati dan selalu menolong sesama.", hskLevel = 5),
-                        Word("w109_12", "善于", "shànyú", "Pandai / mahir dalam", "Kata Kerja", "他非常善于与团队成员沟通合作。", "Tā fēicháng shànyú yǔ tuánduì chéngyuán gōutōng hézuò.", "Ia sangat pandai berkomunikasi dan bekerja sama dalam tim.", hskLevel = 5)
+                        Word("w109_7", "虚心", "xūxīn", "Rendah hati", "Kosakata", "他很虚心学习。", "Tā hěn xūxīn xuéxí.", "Dia belajar dengan sangat rendah hati."),
+                        Word("w109_8", "谨慎", "jǐnshèn", "Hati-hati / bijaksana", "Kosakata", "我们应该虚心听别人意见。", "Wǒmen yīnggāi xūxīn tīng biérén yìjiàn.", "Kita harus mendengarkan pendapat orang lain dengan rendah hati.")
                     ),
                     exercises = bab109Stage3Part1Exercises,
                     exercisesPart1 = bab109Stage3Part1Exercises,
@@ -373,14 +480,12 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                 ),
                 Lesson(
                     id = "u109_l4",
-                    title = "Kedalaman, Kepraktisan & Kerendahan Hati",
-                    subtitle = "Kosakata 深厚, 实用, 完善, dan 虚心",
-                    grammarNote = "Pengembangan diri: 深厚 (shēnhòu - mendalam/erat), 实用 (shíyòng - praktis), 完善 (wánshàn - menyempurnakan), 虚心 (xūxīn - rendah hati).",
+                    title = "Kepribadian & Tokoh",
+                    subtitle = "Kosakata 个性, 人物",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 个性, 人物.",
                     newWords = listOf(
-                        Word("w109_13", "深厚", "shēnhòu", "Mendalam / erat", "Kata Sifat", "两位老朋友之间有着深厚的友谊。", "Liǎngwèi lǎopéngyou zhījiān yǒu zhe shēnhòu de yǒuyì.", "Kedua sahabat itu menjalin persahabatan yang sangat mendalam.", hskLevel = 5),
-                        Word("w109_14", "实用", "shíyòng", "Praktis / berguna", "Kata Sifat", "这本电子词典小巧又非常实用。", "Zhè běn diànzǐ cídiǎn xiǎoqiǎo yòu fēicháng shíyòng.", "Kamus elektronik ini berukuran kecil namun sangat praktis.", hskLevel = 5),
-                        Word("w109_15", "完善", "wánshàn", "Menyempurnakan / lengkap", "Kata Kerja", "实施之前，我们要不断完善方案。", "Shíshī zhīqián, wǒmen yào búduàn wánshàn fāng'àn.", "Kita perlu terus menyempurnakan rancangan proyek sebelum dijalankan.", hskLevel = 5),
-                        Word("w109_16", "虚心", "xūxīn", "Rendah hati", "Kata Sifat", "只有虚心学习，才能取得更大的进步。", "Zhǐyǒu xūxīn xuéxí, cáinéng qǔdé gèngdà de jìnbù.", "Hanya dengan belajar rendah hati kita bisa terus maju pesat.", hskLevel = 5)
+                        Word("w109_9", "个性", "gèxìng", "Kepribadian", "Kosakata", "她很有个性。", "Tā hěn yǒu gèxìng.", "Dia sangat berkepribadian."),
+                        Word("w109_10", "人物", "rénwù", "Tokoh / sosok", "Kosakata", "每个人都有自己的个性。", "Měigèrén dōu yǒu zìjǐde gèxìng.", "Setiap orang memiliki kepribadiannya masing-masing.")
                     ),
                     exercises = bab109Stage4Part1Exercises,
                     exercisesPart1 = bab109Stage4Part1Exercises,
@@ -388,18 +493,57 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                 ),
                 Lesson(
                     id = "u109_l5",
-                    title = "Keberanian, Ketulusan & Kejujuran Sejati",
-                    subtitle = "Kosakata 一次性, 勇气, 真诚, dan 真实",
-                    grammarNote = "Integritas & ketulusan: 一次性 (yícìxìng - sekali pakai/sekaligus), 勇气 (yǒngqì - keberanian), 真诚 (zhēnchéng - tulus), 真实 (zhēnshí - nyata/sejati).",
+                    title = "Kejujuran & Kemahiran",
+                    subtitle = "Kosakata 真实, 深厚, 善于",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 真实, 深厚, 善于.",
                     newWords = listOf(
-                        Word("w109_17", "一次性", "yícìxìng", "Sekali pakai / sekaligus", "Kata Sifat", "为了环保，请少用一次性塑料杯。", "Wèile huánbǎo, qǐng shǎo yòng yícìxìng sùliàobēi.", "Demi lingkungan, kurangi penggunaan gelas plastik sekali pakai.", hskLevel = 5),
-                        Word("w109_18", "勇气", "yǒngqì", "Keberanian", "Kata Benda", "他鼓起勇气走上舞台演讲。", "Tā gǔqǐ yǒngqì zǒu shàng wǔtái yǎnjiǎng.", "Ia mengumpulkan keberanian untuk tampil berpidato di depan panggung.", hskLevel = 5),
-                        Word("w109_19", "真诚", "zhēnchéng", "Tulus / ikhlas", "Kata Sifat", "真诚待人能够赢得大家的信任。", "Zhēnchéng dàirén nénggòu yíngdé dàjiā de xìnrèn.", "Sikap tulus dalam bergaul akan memenangkan kepercayaan banyak orang.", hskLevel = 5),
-                        Word("w109_20", "真实", "zhēnshí", "Nyata / sejati", "Kata Sifat", "这部励志电影改编自一个真实故事。", "Zhèbù lìzhì diànyǐng gǎibiān zì yíge zhēnshí gùshi.", "Film inspiratif ini diadaptasi dari sebuah kisah nyata.", hskLevel = 5)
+                        Word("w109_11", "真实", "zhēnshí", "Nyata / sejati", "Kosakata", "这是真实故事。", "Zhè shì zhēnshí gùshi.", "Ini adalah kisah nyata."),
+                        Word("w109_12", "深厚", "shēnhòu", "Mendalam / erat", "Kosakata", "我们之间有深厚的友谊。", "Wǒmen zhījiān yǒu shēnhòu de yǒuyì.", "Di antara kami terjalin persahabatan yang erat."),
+                        Word("w109_13", "善于", "shànyú", "Pandai / mahir dalam", "Kosakata", "我们之间有深厚的友谊。", "Wǒmen zhījiān yǒu shēnhòu de yǒuyì.", "Di antara kami terjalin persahabatan yang erat.")
                     ),
                     exercises = bab109Stage5Part1Exercises,
                     exercisesPart1 = bab109Stage5Part1Exercises,
                     exercisesPart2 = bab109Stage5Part2Exercises
+                ),
+                Lesson(
+                    id = "u109_l6",
+                    title = "Kesempurnaan & Kegunaan",
+                    subtitle = "Kosakata 完善, 充足, 实用",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 完善, 充足, 实用.",
+                    newWords = listOf(
+                        Word("w109_14", "完善", "wánshàn", "Menyempurnakan / lengkap", "Kosakata", "这里阳光很充足。", "Zhèlǐ yángguāng hěn chōngzú.", "Sinar matahari di sini sangat cukup."),
+                        Word("w109_15", "充足", "chōngzú", "Cukup / memadai", "Kosakata", "我们需要不断完善这个计划。", "Wǒmen xūyào bùduàn wánshàn zhège jìhuà.", "Kita perlu terus menyempurnakan rencana ini."),
+                        Word("w109_16", "实用", "shíyòng", "Praktis / berguna", "Kosakata", "我们需要不断完善这个计划。", "Wǒmen xūyào bùduàn wánshàn zhège jìhuà.", "Kita perlu terus menyempurnakan rencana ini.")
+                    ),
+                    exercises = bab109Stage6Part1Exercises,
+                    exercisesPart1 = bab109Stage6Part1Exercises,
+                    exercisesPart2 = bab109Stage6Part2Exercises
+                ),
+                Lesson(
+                    id = "u109_l7",
+                    title = "Sifat Benda Tipis & Berat",
+                    subtitle = "Kosakata 薄, 沉",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 薄, 沉.",
+                    newWords = listOf(
+                        Word("w109_17", "薄", "báo", "Tipis", "Kosakata", "这件衣服很薄。", "Zhè jiàn yīfu hěn báo.", "Baju ini sangat tipis."),
+                        Word("w109_18", "沉", "chén", "Berat / tenggelam", "Kosakata", "今天很冷，别穿太薄。", "Jīntiān hěnlěng, bié chuān tài báo.", "Hari ini sangat dingin, jangan pakai baju terlalu tipis.")
+                    ),
+                    exercises = bab109Stage7Part1Exercises,
+                    exercisesPart1 = bab109Stage7Part1Exercises,
+                    exercisesPart2 = bab109Stage7Part2Exercises
+                ),
+                Lesson(
+                    id = "u109_l8",
+                    title = "Kualitas & Barang Sekali Pakai",
+                    subtitle = "Kosakata 品, 一次性",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 品, 一次性.",
+                    newWords = listOf(
+                        Word("w109_19", "品", "pǐn", "Kualitas / menikmati / produk", "Kosakata", "爷爷喜欢品茶。", "Yéye xǐhuan pǐn chá.", "Kakek suka menikmati teh."),
+                        Word("w109_20", "一次性", "yícìxìng", "Sekali pakai / sekaligus", "Kosakata", "我们要少用一次性筷子。", "Wǒmen yào shǎo yòng yícìxìng kuàizi.", "Kita harus mengurangi penggunaan sumpit sekali pakai.")
+                    ),
+                    exercises = bab109Stage8Part1Exercises,
+                    exercisesPart1 = bab109Stage8Part1Exercises,
+                    exercisesPart2 = bab109Stage8Part2Exercises
                 )
             )
         ),
@@ -415,25 +559,27 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
             level = "Level 110 (HSK 5)",
             story = LearningRepository.stories.first(),
             nodes = listOf(
-                PathNode("u110_n1", "Pasangan, Papah & Keberuntungan", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u110_l1"),
-                PathNode("u110_n2", "Gemar, Segera & Mendekat", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u110_l2"),
-                PathNode("u110_n3", "Erat, Menemani & Berkunjung", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u110_l3"),
-                PathNode("u110_n4", "Kerabat, Sahabat & Bagaikan", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u110_l4"),
-                PathNode("u110_n5", "Satu Tujuan, Melingkar & Manfaat", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u110_l5"),
-                PathNode("u110_n6", "Kuis Cerita Bab 110", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u110_l1"),
-                PathNode("u110_n7", "Review & Checkpoint Bab 110", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u110_l1")
+                PathNode("u110_n1", "Keluarga & Sahabat Dekat", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u110_l1"),
+                PathNode("u110_n2", "Kebersamaan & Pasangan", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u110_l2"),
+                PathNode("u110_n3", "Saling Dekat & Menopang", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u110_l3"),
+                PathNode("u110_n4", "Berkunjung & Berkumpul", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u110_l4"),
+                PathNode("u110_n5", "Hal Positif & Keberuntungan", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u110_l5"),
+                PathNode("u110_n6", "Kesamaan & Perumpamaan", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u110_l6"),
+                PathNode("u110_n7", "Waktu Tepat & Segera", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u110_l7"),
+                PathNode("u110_n8", "Kegemaran & Menghapus", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u110_l8"),
+                PathNode("u110_n9", "Kuis Cerita Bab 110", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u110_l1"),
+                PathNode("u110_n10", "Review & Checkpoint Bab 110", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u110_l1")
             ),
             lessons = listOf(
                 Lesson(
                     id = "u110_l1",
-                    title = "Solidaritas, Menolong & Keberuntungan",
-                    subtitle = "Kosakata 对象, 扶, 刚好, dan 好运",
-                    grammarNote = "Interaksi & kebetulan baik: 对象 (duìxiàng - pasangan/sasaran), 扶 (fú - memapah), 刚好 (gānghǎo - kebetulan/pas), 好运 (hǎoyùn - keberuntungan).",
+                    title = "Keluarga & Sahabat Dekat",
+                    subtitle = "Kosakata 亲, 亲人, 亲朋好友",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 亲, 亲人, 亲朋好友.",
                     newWords = listOf(
-                        Word("w110_1", "对象", "duìxiàng", "Pasangan / sasaran", "Kata Benda", "这个项目的服务对象主要是老人。", "Zhège xiàngmù de fúwù duìxiàng zhǔyào shì lǎorén.", "Sasaran layanan proyek ini terutama adalah para lansia.", hskLevel = 5),
-                        Word("w110_2", "扶", "fú", "Memapah / menopang", "Kata Kerja", "善良的小伙子扶着奶奶过马路。", "Shànliáng de xiǎohuǒzi fú zhe nǎinai guò mǎlù.", "Anak yang baik hati itu memapah nenek menyeberang jalan.", hskLevel = 5),
-                        Word("w110_3", "刚好", "gānghǎo", "Kebetulan / pas sekali", "Kata Keterangan", "这双新鞋的尺码我穿刚好。", "Zhè shuāng xīn xié de chǐmǎ wǒ chuān gānghǎo.", "Ukuran sepatu baru ini pas sekali untuk saya pakai.", hskLevel = 5),
-                        Word("w110_4", "好运", "hǎoyùn", "Keberuntungan", "Kata Benda", "祝你明天考试顺利，带来好运！", "Zhù nǐ míngtiān kǎoshì shùnlì, dàilái hǎoyùn!", "Semoga ujian besok lancar dan membawa keberuntungan untukmu!", hskLevel = 5)
+                        Word("w110_1", "亲", "qīn", "Akrab / mencium / kerabat", "Kosakata", "我很想念亲人。", "Wǒ hěn xiǎngniàn qīnrén.", "Aku sangat merindukan keluarga."),
+                        Word("w110_2", "亲人", "qīnrén", "Sanak keluarga", "Kosakata", "过年时亲朋好友都来了。", "Guònián shí qīnpénghǎoyǒu dōu lái le.", "Saat Tahun Baru sanak saudara dan sahabat semua datang."),
+                        Word("w110_3", "亲朋好友", "qīnpéng hǎoyǒu", "Sanak saudara dan sahabat", "Kosakata", "过年时亲朋好友都来了。", "Guònián shí qīnpénghǎoyǒu dōu lái le.", "Saat Tahun Baru sanak saudara dan sahabat semua datang.")
                     ),
                     exercises = bab110Stage1Part1Exercises,
                     exercisesPart1 = bab110Stage1Part1Exercises,
@@ -441,14 +587,13 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                 ),
                 Lesson(
                     id = "u110_l2",
-                    title = "Kegemaran, Kecepatan & Kedekatan",
-                    subtitle = "Kosakata 好 (hào), 尽快, 靠, dan 靠近",
-                    grammarNote = "Aksi & kedekatan: 好 (hào - gemar/suka), 尽快 (jǐnkuài - secepat mungkin), 靠 (kào - mengandalkan/bersandar), 靠近 (kàojìn - mendekati).",
+                    title = "Kebersamaan & Pasangan",
+                    subtitle = "Kosakata 陪伴, 密切, 对象",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 陪伴, 密切, 对象.",
                     newWords = listOf(
-                        Word("w110_5", "好", "hào", "Gemar / suka", "Kata Kerja", "弟弟从小非常好学，喜欢问问题。", "Dìdi cóngxiǎo fēicháng hào xué, xǐhuan wèn wèntí.", "Adik sangat gemar belajar dan rajin bertanya kepada guru.", hskLevel = 5),
-                        Word("w110_6", "尽快", "jǐnkuài", "Secepat mungkin", "Kata Keterangan", "收到这条消息后，请尽快回复我。", "Shōudào zhè tiáo xiāoxi hòu, qǐng jǐnkuài huífù wǒ.", "Setelah menerima pesan ini, tolong balas secepat mungkin.", hskLevel = 5),
-                        Word("w110_7", "靠", "kào", "Bersandar / mengandalkan", "Kata Kerja", "团队的成功靠的是大家的合作。", "Tuánduì de chénggōng kào de shì dàjiā de hézuò.", "Keberhasilan tim ini mengandalkan kerja sama semua anggota.", hskLevel = 5),
-                        Word("w110_8", "靠近", "kàojìn", "Mendekati / dekat dengan", "Kata Kerja", "我们的新家非常靠近城市公园。", "Wǒmen de xīnjiā fēicháng kàojìn chéngshì gōngyuán.", "Rumah baru kami terletak sangat dekat dengan taman kota.", hskLevel = 5)
+                        Word("w110_4", "陪伴", "péibàn", "Menemani", "Kosakata", "谢谢你陪伴我。", "Xièxie nǐ péibàn wǒ.", "Terima kasih sudah menemaniku."),
+                        Word("w110_5", "密切", "mìqiè", "Erat / akrab", "Kosakata", "哥哥最近找到了新对象。", "Gēge zuìjìn zhǎodào le xīn duìxiàng.", "Kakak baru-baru ini menemukan pasangan baru."),
+                        Word("w110_6", "对象", "duìxiàng", "Pasangan / sasaran", "Kosakata", "哥哥最近找到了新对象。", "Gēge zuìjìn zhǎodào le xīn duìxiàng.", "Kakak baru-baru ini menemukan pasangan baru.")
                     ),
                     exercises = bab110Stage2Part1Exercises,
                     exercisesPart1 = bab110Stage2Part1Exercises,
@@ -456,14 +601,13 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                 ),
                 Lesson(
                     id = "u110_l3",
-                    title = "Hubungan Erat, Kebersamaan & Kunjungan",
-                    subtitle = "Kosakata 良好, 密切, 陪伴, dan 前来",
-                    grammarNote = "Keharmonisan sosial: 良好 (liánghǎo - baik/positif), 密切 (mìqiè - erat/akrab), 陪伴 (péibàn - menemani), 前来 (qiánlái - datang berkunjung).",
+                    title = "Saling Dekat & Menopang",
+                    subtitle = "Kosakata 靠, 靠近, 扶",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 靠, 靠近, 扶.",
                     newWords = listOf(
-                        Word("w110_9", "良好", "liánghǎo", "Baik / positif", "Kata Sifat", "从小养成良好的生活习惯很重要。", "Cóngxiǎo yǎngchéng liánghǎo de shēnghuó xíguàn hěn zhòngyào.", "Membiasakan pola hidup sehat sejak kecil sangatlah baik.", hskLevel = 5),
-                        Word("w110_10", "密切", "mìqiè", "Erat / akrab", "Kata Sifat", "两所学校保持着密切的合作关系。", "Liǎng suǒ xuéxiào bǎochí zhe mìqiè de hézuò guānxi.", "Kedua sekolah menjaga hubungan kerja sama yang sangat erat.", hskLevel = 5),
-                        Word("w110_11", "陪伴", "péibàn", "Menemani", "Kata Kerja", "周末他总是抽出时间陪伴父母。", "Zhōumò tā zǒngshì chōuchū shíjiān péibàn fùmǔ.", "Di akhir pekan ia selalu menyempatkan waktu menemani orang tua.", hskLevel = 5),
-                        Word("w110_12", "前来", "qiánlái", "Datang berkunjung", "Kata Kerja", "热烈欢迎各位嘉宾今日前来参观。", "Rèliè huānyíng gèwèi jiābīn jīnrì qiánlái cānguān.", "Selamat datang kepada seluruh tamu yang hadir berkunjung hari ini.", hskLevel = 5)
+                        Word("w110_7", "靠", "kào", "Bersandar / mengandalkan", "Kosakata", "我们靠自己努力。", "Wǒmen kào zìjǐ nǔlì.", "Kita mengandalkan usaha sendiri."),
+                        Word("w110_8", "靠近", "kàojìn", "Mendekati / dekat dengan", "Kosakata", "我家靠近学校，很方便。", "Wǒ jiā kàojìn xuéxiào, hěn fāngbiàn.", "Rumahku dekat dengan sekolah, sangat praktis."),
+                        Word("w110_9", "扶", "fú", "Memapah / menopang", "Kosakata", "我家靠近学校，很方便。", "Wǒ jiā kàojìn xuéxiào, hěn fāngbiàn.", "Rumahku dekat dengan sekolah, sangat praktis.")
                     ),
                     exercises = bab110Stage3Part1Exercises,
                     exercisesPart1 = bab110Stage3Part1Exercises,
@@ -471,14 +615,12 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                 ),
                 Lesson(
                     id = "u110_l4",
-                    title = "Ikatan Kekerabatan, Sahabat & Perumpamaan",
-                    subtitle = "Kosakata 亲, 亲朋好友, 亲人, dan 如同",
-                    grammarNote = "Rumpun kata kekerabatan (亲): 亲 (qīn - akrab/kerabat), 亲朋好友 (qīnpéng hǎoyǒu - kerabat dan sahabat), 亲人 (qīnrén - sanak keluarga), 如同 (rútóng - bagaikan).",
+                    title = "Berkunjung & Berkumpul",
+                    subtitle = "Kosakata 前来, 围",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 前来, 围.",
                     newWords = listOf(
-                        Word("w110_13", "亲", "qīn", "Akrab / mencium / kerabat", "Kata Sifat", "兄弟俩感情很亲，从来不吵架。", "Xiōngdì liǎ gǎnqíng hěn qīn, cónglái bù chǎojià.", "Dua bersaudara itu sangat akrab dan jarang sekali bertengkar.", hskLevel = 5),
-                        Word("w110_14", "亲朋好友", "qīnpéng hǎoyǒu", "Sanak saudara dan sahabat", "Kosakata", "过节时，亲朋好友欢聚一堂，非常热闹。", "Guòjié shí, qīnpéng hǎoyǒu huānjù yìtáng, fēicháng rènao.", "Saat hari raya, sanak saudara dan sahabat berkumpul merayakan bersama.", hskLevel = 5),
-                        Word("w110_15", "亲人", "qīnrén", "Sanak keluarga", "Kata Benda", "每逢佳节，大家都盼望与亲人团聚。", "Měiféng jiājié, dàjiā dōu pànwàng yǔ qīnrén tuánjù.", "Saat Tahun Baru, semua orang pulang berkumpul bersama keluarga.", hskLevel = 5),
-                        Word("w110_16", "如同", "rútóng", "Bagaikan / seperti", "Kata Kerja", "她的善良如同春天温暖的阳光。", "Tā de shànliáng rútóng chūntiān wēnnuǎn de yángguāng.", "Kebaikan hatinya terasa hangat bagaikan sinar matahari musim semi.", hskLevel = 5)
+                        Word("w110_10", "前来", "qiánlái", "Datang berkunjung", "Kosakata", "欢迎大家前来参观。", "Huānyíng dàjiā qiánlái cānguān.", "Selamat datang semuanya untuk berkunjung."),
+                        Word("w110_11", "围", "wéi", "Mengelilingi / melingkar", "Kosakata", "很多朋友前来祝贺他的生日。", "Hěnduō péngyou qiánlái zhùhè tāde shēngrì.", "Banyak teman datang memberi selamat ulang tahun kepadanya.")
                     ),
                     exercises = bab110Stage4Part1Exercises,
                     exercisesPart1 = bab110Stage4Part1Exercises,
@@ -486,18 +628,56 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                 ),
                 Lesson(
                     id = "u110_l5",
-                    title = "Kebersamaan, Satu Tujuan & Manfaat Nyata",
-                    subtitle = "Kosakata 删, 同一, 围, dan 有助于",
-                    grammarNote = "Kolaborasi & kontribusi: 删 (shān - menghapus), 同一 (tóngyī - sama/satu), 围 (wéi - mengelilingi/melingkar), 有助于 (yǒuzhùyú - bermanfaat bagi).",
+                    title = "Hal Positif & Keberuntungan",
+                    subtitle = "Kosakata 良好, 好运, 有助于",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 良好, 好运, 有助于.",
                     newWords = listOf(
-                        Word("w110_17", "删", "shān", "Menghapus", "Kata Kerja", "我不小心把那张旧照片删了。", "Wǒ bù xiǎoxīn bǎ nà zhāng jiù zhàopiàn shān le.", "Saya tanpa sengaja menghapus foto lama itu dari ponsel.", hskLevel = 5),
-                        Word("w110_18", "同一", "tóngyī", "Sama / tunggal", "Kata Sifat", "我们俩原来毕业于同一所大学。", "Wǒmen liǎ yuánlái bìyè yú tóngyī suǒ dàxué.", "Kami berdua ternyata berasal dari universitas yang sama.", hskLevel = 5),
-                        Word("w110_19", "围", "wéi", "Mengelilingi / melingkar", "Kata Kerja", "全家人围坐在桌旁吃团圆饭。", "Quánjiārén wéi zuò zài zhuō páng chī tuányuánfàn.", "Seluruh keluarga duduk melingkar di meja menikmati makan malam.", hskLevel = 5),
-                        Word("w110_20", "有助于", "yǒuzhùyú", "Bermanfaat bagi / membantu", "Kata Kerja", "多读书有助于开阔我们的视野。", "Duō dúshū yǒuzhùyú kāikuò wǒmen de shìyě.", "Sering membaca buku bermanfaat untuk memperluas wawasan kita.", hskLevel = 5)
+                        Word("w110_12", "良好", "liánghǎo", "Baik / positif", "Kosakata", "祝你好运！", "Zhù nǐ hǎoyùn!", "Semoga kamu beruntung!"),
+                        Word("w110_13", "好运", "hǎoyùn", "Keberuntungan", "Kosakata", "每天跑步有助于身体健康。", "Měitiān pǎobù yǒuzhùyú shēntǐ jiànkāng.", "Berlari setiap hari bermanfaat bagi kesehatan tubuh."),
+                        Word("w110_14", "有助于", "yǒuzhùyú", "Bermanfaat bagi / membantu", "Kosakata", "每天跑步有助于身体健康。", "Měitiān pǎobù yǒuzhùyú shēntǐ jiànkāng.", "Berlari setiap hari bermanfaat bagi kesehatan tubuh.")
                     ),
                     exercises = bab110Stage5Part1Exercises,
                     exercisesPart1 = bab110Stage5Part1Exercises,
                     exercisesPart2 = bab110Stage5Part2Exercises
+                ),
+                Lesson(
+                    id = "u110_l6",
+                    title = "Kesamaan & Perumpamaan",
+                    subtitle = "Kosakata 如同, 同一",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 如同, 同一.",
+                    newWords = listOf(
+                        Word("w110_15", "如同", "rútóng", "Bagaikan / seperti", "Kosakata", "我们在同一学校。", "Wǒmen zài tóngyī xuéxiào.", "Kami berada di sekolah yang sama."),
+                        Word("w110_16", "同一", "tóngyī", "Sama / tunggal", "Kosakata", "这两个词有同一意思。", "Zhèliǎngge cí yǒu tóngyī yìsi.", "Kedua kata ini memiliki arti yang sama.")
+                    ),
+                    exercises = bab110Stage6Part1Exercises,
+                    exercisesPart1 = bab110Stage6Part1Exercises,
+                    exercisesPart2 = bab110Stage6Part2Exercises
+                ),
+                Lesson(
+                    id = "u110_l7",
+                    title = "Waktu Tepat & Segera",
+                    subtitle = "Kosakata 刚好, 尽快",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 刚好, 尽快.",
+                    newWords = listOf(
+                        Word("w110_17", "刚好", "gānghǎo", "Kebetulan / pas sekali", "Kosakata", "这件衣服刚好。", "Zhè jiàn yīfu gānghǎo.", "Baju ini ukurannya pas sekali."),
+                        Word("w110_18", "尽快", "jǐnkuài", "Secepat mungkin", "Kosakata", "我刚好想去买水果。", "Wǒ gānghǎo xiǎng qù mǎi shuǐguǒ.", "Kebetulan aku ingin pergi membeli buah.")
+                    ),
+                    exercises = bab110Stage7Part1Exercises,
+                    exercisesPart1 = bab110Stage7Part1Exercises,
+                    exercisesPart2 = bab110Stage7Part2Exercises
+                ),
+                Lesson(
+                    id = "u110_l8",
+                    title = "Kegemaran & Menghapus",
+                    subtitle = "Kosakata 好, 删",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 好, 删.",
+                    newWords = listOf(
+                        Word("w110_19", "好", "hào", "Gemar / suka", "Kosakata", "他很好学。", "Tā hěn hào xué.", "Dia sangat gemar belajar."),
+                        Word("w110_20", "删", "shān", "Menghapus", "Kosakata", "弟弟非常好动，坐不住。", "Dìdi fēicháng hàodòng, zuò bù zhù.", "Adik sangat aktif bergerak, tidak bisa duduk diam.")
+                    ),
+                    exercises = bab110Stage8Part1Exercises,
+                    exercisesPart1 = bab110Stage8Part1Exercises,
+                    exercisesPart2 = bab110Stage8Part2Exercises
                 )
             )
         ),
@@ -513,25 +693,27 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
             level = "Level 111 (HSK 5)",
             story = LearningRepository.stories.first(),
             nodes = listOf(
-                PathNode("u111_n1", "Bibi, Paman & Suami Istri", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u111_l1"),
-                PathNode("u111_n2", "Wanita, Pernikahan & Kakek", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u111_l2"),
-                PathNode("u111_n3", "Romansa, Serasi & Putri", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u111_l3"),
-                PathNode("u111_n4", "Kasih Keluarga & Cinta Mendalam", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u111_l4"),
-                PathNode("u111_n5", "Perangko, Keturunan & Alfabet", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u111_l5"),
-                PathNode("u111_n6", "Kuis Cerita Bab 111", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u111_l1"),
-                PathNode("u111_n7", "Review & Checkpoint Bab 111", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u111_l1")
+                PathNode("u111_n1", "Cinta & Patah Hati", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u111_l1"),
+                PathNode("u111_n2", "Pernikahan & Rumah Tangga", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u111_l2"),
+                PathNode("u111_n3", "Pasangan & Kasih Keluarga", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u111_l3"),
+                PathNode("u111_n4", "Putra-Putri dalam Keluarga", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u111_l4"),
+                PathNode("u111_n5", "Kerabat & Orang Tua", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u111_l5"),
+                PathNode("u111_n6", "Sosok Perempuan", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u111_l6"),
+                PathNode("u111_n7", "Kecocokan & Pengiriman", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u111_l7"),
+                PathNode("u111_n8", "Surat, Perangko & Huruf", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u111_l8"),
+                PathNode("u111_n9", "Kuis Cerita Bab 111", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u111_l1"),
+                PathNode("u111_n10", "Review & Checkpoint Bab 111", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u111_l1")
             ),
             lessons = listOf(
                 Lesson(
                     id = "u111_l1",
-                    title = "Kerabat Lingkungan, Putra-Putri & Pasangan",
-                    subtitle = "Kosakata 大妈, 大爷, 儿女, dan 夫妇",
-                    grammarNote = "Sapaan kekerabatan & keluarga inti: 大妈 (dàmā - bibi/ibu paruh baya), 大爷 (dàye - paman/kakek), 儿女 (érnǚ - putra-putri), 夫妇 (fūfù - suami istri).",
+                    title = "Cinta & Patah Hati",
+                    subtitle = "Kosakata 恋爱, 失恋, 热爱",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 恋爱, 失恋, 热爱.",
                     newWords = listOf(
-                        Word("w111_1", "大妈", "dàmā", "Bibi / ibu paruh baya", "Kata Benda", "每天晚上，小区的大妈们在广场跳舞。", "Měitiān wǎnshang, xiǎoqū de dàmā men zài guǎngchǎng tiàowǔ.", "Setiap malam ibu-ibu di perumahan menari senam bersama di lapangan.", hskLevel = 5),
-                        Word("w111_2", "大爷", "dàye", "Paman / kakek", "Kata Benda", "公园大树下，几位大爷正在下棋。", "Gōngyuán dàshù xià, jǐ wèi dàye zhèngzài xiàqí.", "Di bawah pohon taman, beberapa paman tua sedang bermain catur.", hskLevel = 5),
-                        Word("w111_3", "儿女", "érnǚ", "Putra dan putri", "Kata Benda", "父母总是希望儿女健康平安幸福。", "Fùmǔ zǒngshì xīwàng érnǚ jiànkāng píng'ān xìngfú.", "Orang tua selalu mendoakan kesehatan dan kebahagiaan putra-putri mereka.", hskLevel = 5),
-                        Word("w111_4", "夫妇", "fūfù", "Pasangan suami istri", "Kata Benda", "这对年轻夫妇刚刚搬进了新家。", "Zhèduì niánqīng fūfù gānggāng bān jìn le xīnjiā.", "Pasangan suami istri muda itu baru saja pindah ke rumah baru.", hskLevel = 5)
+                        Word("w111_1", "恋爱", "liàn’ài", "Jatuh cinta / pacaran", "Kosakata", "我热爱音乐。", "Wǒ rè’ài yīnyuè.", "Aku sangat mencintai musik."),
+                        Word("w111_2", "失恋", "shīliàn", "Patah hati / putus cinta", "Kosakata", "他失恋了，心情很不好。", "Tā shīliàn le, xīnqíng hěn bùhǎo.", "Dia patah hati, suasana hatinya sangat buruk."),
+                        Word("w111_3", "热爱", "rè’ài", "Mencintai mendalam", "Kosakata", "他失恋了，心情很不好。", "Tā shīliàn le, xīnqíng hěn bùhǎo.", "Dia patah hati, suasana hatinya sangat buruk.")
                     ),
                     exercises = bab111Stage1Part1Exercises,
                     exercisesPart1 = bab111Stage1Part1Exercises,
@@ -539,14 +721,13 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                 ),
                 Lesson(
                     id = "u111_l2",
-                    title = "Kaum Wanita, Resepsi Pernikahan & Keluarga",
-                    subtitle = "Kosakata 妇女, 婚礼, 老婆, dan 姥爷",
-                    grammarNote = "Peran keluarga & perayaan: 妇女 (fùnǚ - kaum wanita), 婚礼 (hūnlǐ - upacara pernikahan), 老婆 (lǎopo - istri), 姥爷 (lǎoye - kakek pihak ibu).",
+                    title = "Pernikahan & Rumah Tangga",
+                    subtitle = "Kosakata 婚礼, 夫妇, 离婚",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 婚礼, 夫妇, 离婚.",
                     newWords = listOf(
-                        Word("w111_5", "妇女", "fùnǚ", "Kaum wanita", "Kata Benda", "三月八号是国际妇女节。", "Sānyuè bāhào shì Guójì Fùnǚ Jié.", "Tanggal delapan Maret adalah Hari Perempuan Internasional.", hskLevel = 5),
-                        Word("w111_6", "婚礼", "hūnlǐ", "Upacara pernikahan", "Kata Benda", "他们的婚礼将于下周在花园举行。", "Tāmen de hūnlǐ jiāng yú xiàzhōu zài huāyuán jǔxíng.", "Upacara pernikahan mereka akan diadakan di taman minggu depan.", hskLevel = 5),
-                        Word("w111_7", "老婆", "lǎopo", "Istri", "Kata Benda", "他老婆做的家常菜非常美味。", "Tā lǎopo zuò de jiāchángcài fēicháng měiwèi.", "Masakan rumah buatan istrinya sangat lezat dan disukai keluarga.", hskLevel = 5),
-                        Word("w111_8", "姥爷", "lǎoye", "Kakek (pihak ibu)", "Kata Benda", "我姥爷写的毛笔书法特别漂亮。", "Wǒ lǎoye xiě de máobǐ shūfǎ tèbié piàoliang.", "Kakek dari pihak ibu sangat pandai menulis kaligrafi Tiongkok.", hskLevel = 5)
+                        Word("w111_4", "婚礼", "hūnlǐ", "Upacara pernikahan", "Kosakata", "婚礼非常热闹。", "Hūnlǐ fēicháng rènao.", "Upacara pernikahannya sangat meriah."),
+                        Word("w111_5", "夫妇", "fūfù", "Pasangan suami istri", "Kosakata", "明天我们去参加哥哥婚礼。", "Míngtiān wǒmen qù cānjiā gēge hūnlǐ.", "Besok kami pergi menghadiri pernikahan kakak."),
+                        Word("w111_6", "离婚", "líhūn", "Bercerai", "Kosakata", "明天我们去参加哥哥婚礼。", "Míngtiān wǒmen qù cānjiā gēge hūnlǐ.", "Besok kami pergi menghadiri pernikahan kakak.")
                     ),
                     exercises = bab111Stage2Part1Exercises,
                     exercisesPart1 = bab111Stage2Part1Exercises,
@@ -554,14 +735,13 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                 ),
                 Lesson(
                     id = "u111_l3",
-                    title = "Dinamika Asmara, Keserasian & Prestasi Putri",
-                    subtitle = "Kosakata 离婚, 恋爱, 女子, dan 配",
-                    grammarNote = "Hubungan & kecocokan: 离婚 (líhūn - bercerai), 恋爱 (liàn'ài - berpacaran), 女子 (nǚzǐ - wanita/putri), 配 (pèi - serasi/mencocokkan).",
+                    title = "Pasangan & Kasih Keluarga",
+                    subtitle = "Kosakata 老婆, 亲爱, 亲情",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 老婆, 亲爱, 亲情.",
                     newWords = listOf(
-                        Word("w111_9", "离婚", "líhūn", "Bercerai", "Kata Kerja", "离婚后，他们依然共同照顾好孩子。", "Líhūn hòu, tāmen yīrán gòngtóng zhàogù hǎo háizi.", "Setelah bercerai mereka tetap sepakat menjaga anak dengan baik.", hskLevel = 5),
-                        Word("w111_10", "恋爱", "liàn'ài", "Jatuh cinta / pacaran", "Kata Kerja", "他们俩从大学时期就开始恋爱了。", "Tāmen liǎ cóng dàxué shíqī jiù kāishǐ liàn'ài le.", "Mereka berdua mulai berpacaran sejak masih kuliah di kampus.", hskLevel = 5),
-                        Word("w111_11", "女子", "nǚzǐ", "Wanita / putri", "Kata Benda", "女子游泳队今天打破了全国纪录。", "Nǚzǐ yóuyǒngduì jīntiān dǎpò le quánguó jìlù.", "Tim renang putri berhasil memecahkan rekor nasional hari ini.", hskLevel = 5),
-                        Word("w111_12", "配", "pèi", "Serasi / mencocokkan", "Kata Kerja", "这件白衬衫配蓝裤子非常好看。", "Zhè jiàn bái chènshān pèi lán kùzi fēicháng hǎokàn.", "Kemeja putih ini sangat serasi dipadukan dengan celana biru.", hskLevel = 5)
+                        Word("w111_7", "老婆", "lǎopo", "Istri", "Kosakata", "他很爱老婆。", "Tā hěn ài lǎopo.", "Dia sangat mencintai istrinya."),
+                        Word("w111_8", "亲爱", "qīn’ài", "Tersayang / terkasih", "Kosakata", "亲情是世界上最温暖的。", "Qīnqíng shì shìjièshàng zuì wēnnuǎn de.", "Kasih sayang keluarga adalah yang paling hangat di dunia."),
+                        Word("w111_9", "亲情", "qīnqíng", "Kasih sayang keluarga", "Kosakata", "亲情是世界上最温暖的。", "Qīnqíng shì shìjièshàng zuì wēnnuǎn de.", "Kasih sayang keluarga adalah yang paling hangat di dunia.")
                     ),
                     exercises = bab111Stage3Part1Exercises,
                     exercisesPart1 = bab111Stage3Part1Exercises,
@@ -569,14 +749,12 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                 ),
                 Lesson(
                     id = "u111_l4",
-                    title = "Pengiriman, Kasih Keluarga & Cinta Mendalam",
-                    subtitle = "Kosakata 配送, 亲爱, 亲情, dan 热爱",
-                    grammarNote = "Kasih sayang & dedikasi: 配送 (pèisòng - pengiriman), 亲爱 (qīn'ài - tersayang), 亲情 (qīnqíng - kasih keluarga), 热爱 (rè'ài - mencintai sepenuh hati).",
+                    title = "Putra-Putri dalam Keluarga",
+                    subtitle = "Kosakata 儿女, 子女",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 儿女, 子女.",
                     newWords = listOf(
-                        Word("w111_13", "配送", "pèisòng", "Pengiriman / antar", "Kata Kerja", "这家超市提供快速上门配送服务。", "Zhèjiā chāoshì tígōng kuàisù shàngmén pèisòng fúwù.", "Supermarket ini menyediakan layanan pengiriman cepat sampai ke rumah.", hskLevel = 5),
-                        Word("w111_14", "亲爱", "qīn'ài", "Tersayang / terkasih", "Kata Sifat", "亲爱的爸爸妈妈，谢谢你们支持我。", "Qīn'ài de bàba māma, xièxie nǐmen zhīchí wǒ.", "Ayah dan ibu tersayang, terima kasih selalu mendukung impianku.", hskLevel = 5),
-                        Word("w111_15", "亲情", "qīnqíng", "Kasih sayang keluarga", "Kata Benda", "亲情是我们人生中最温暖的港湾。", "Qīnqíng shì wǒmen rénshēng zhōng zuì wēnnuǎn de gǎngwān.", "Kasih sayang keluarga adalah pelabuhan terhangat sepanjang hidup kita.", hskLevel = 5),
-                        Word("w111_16", "热爱", "rè'ài", "Mencintai mendalam", "Kata Kerja", "她非常热爱音乐，每天坚持练钢琴。", "Tā fēicháng rè'ài yīnyuè, měitiān jiānchí liàn gāngqín.", "Ia sangat mencintai musik dan berlatih piano setiap hari.", hskLevel = 5)
+                        Word("w111_10", "儿女", "érnǚ", "Putra dan putri", "Kosakata", "父母很爱儿女。", "Fùmǔ hěn ài érnǚ.", "Orang tua sangat menyayangi putra-putrinya."),
+                        Word("w111_11", "子女", "zǐnǚ", "Putra-putri / anak", "Kosakata", "奶奶的儿女在大城市工作。", "Nǎinai de érnǚ zài dàchéngshì gōngzuò.", "Putra-putri nenek bekerja di kota besar.")
                     ),
                     exercises = bab111Stage4Part1Exercises,
                     exercisesPart1 = bab111Stage4Part1Exercises,
@@ -584,18 +762,56 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                 ),
                 Lesson(
                     id = "u111_l5",
-                    title = "Ketabahan Hati, Koleksi Pos & Pendidikan Anak",
-                    subtitle = "Kosakata 失恋, 邮票, 子女, dan 字母",
-                    grammarNote = "Refleksi & literasi: 失恋 (shīliàn - patah hati), 邮票 (yóupiào - perangko), 子女 (zǐnǚ - putra-putri), 字母 (zìmǔ - huruf alfabet).",
+                    title = "Kerabat & Orang Tua",
+                    subtitle = "Kosakata 大妈, 大爷, 姥爷",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 大妈, 大爷, 姥爷.",
                     newWords = listOf(
-                        Word("w111_17", "失恋", "shīliàn", "Patah hati / putus cinta", "Kata Kerja", "朋友失恋的时候，我们要耐心安慰。", "Péngyou shīliàn de shíhou, wǒmen yào nàixīn ānwèi.", "Saat sahabat sedang patah hati, kita harus sabar menghiburnya.", hskLevel = 5),
-                        Word("w111_18", "邮票", "yóupiào", "Perangko", "Kata Benda", "爷爷喜欢收藏世界各国的纪念邮票。", "Yéye xǐhuan shōucáng shìjiè gèguó de jìniàn yóupiào.", "Kakek suka mengoleksi perangko peringatan dari berbagai negara.", hskLevel = 5),
-                        Word("w111_19", "子女", "zǐnǚ", "Putra-putri / anak", "Kata Benda", "家庭教育对子女的成长非常重要。", "Jiātíng jiàoyù duì zǐnǚ de chéngzhǎng fēicháng zhòngyào.", "Pendidikan yang baik sangat penting bagi pertumbuhan putra-putri kita.", hskLevel = 5),
-                        Word("w111_20", "字母", "zìmǔ", "Huruf alfabet", "Kata Benda", "汉语拼音是用拉丁字母拼写的。", "Hànyǔ pīnyīn shì yòng Lādīng zìmǔ pīnxiě de.", "Pinyin bahasa Mandarin ditulis menggunakan huruf alfabet Latin.", hskLevel = 5)
+                        Word("w111_12", "大妈", "dàmā", "Bibi / ibu paruh baya", "Kosakata", "大妈，您好！", "Dàmā, nín hǎo!", "Halo, Bibi!"),
+                        Word("w111_13", "大爷", "dàye", "Paman / kakek", "Kosakata", "大爷每天早上在公园散步。", "Dàye měitiān zǎoshang zài gōngyuán sànbù.", "Paman berjalan santai di taman setiap pagi."),
+                        Word("w111_14", "姥爷", "lǎoye", "Kakek (pihak ibu)", "Kosakata", "大爷每天早上在公园散步。", "Dàye měitiān zǎoshang zài gōngyuán sànbù.", "Paman berjalan santai di taman setiap pagi.")
                     ),
                     exercises = bab111Stage5Part1Exercises,
                     exercisesPart1 = bab111Stage5Part1Exercises,
                     exercisesPart2 = bab111Stage5Part2Exercises
+                ),
+                Lesson(
+                    id = "u111_l6",
+                    title = "Sosok Perempuan",
+                    subtitle = "Kosakata 妇女, 女子",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 妇女, 女子.",
+                    newWords = listOf(
+                        Word("w111_15", "妇女", "fùnǚ", "Kaum wanita", "Kosakata", "今天是妇女节。", "Jīntiān shì fùnǚ jié.", "Hari ini adalah Hari Perempuan."),
+                        Word("w111_16", "女子", "nǚzǐ", "Wanita / putri", "Kosakata", "这位女子汉语说得很好。", "Zhèwèi nǚzǐ Hànyǔ shuō de hěnhǎo.", "Wanita ini berbicara bahasa Mandarin dengan sangat baik.")
+                    ),
+                    exercises = bab111Stage6Part1Exercises,
+                    exercisesPart1 = bab111Stage6Part1Exercises,
+                    exercisesPart2 = bab111Stage6Part2Exercises
+                ),
+                Lesson(
+                    id = "u111_l7",
+                    title = "Kecocokan & Pengiriman",
+                    subtitle = "Kosakata 配, 配送",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 配, 配送.",
+                    newWords = listOf(
+                        Word("w111_17", "配", "pèi", "Serasi / mencocokkan", "Kosakata", "这颜色很配你。", "Zhè yánsè hěn pèi nǐ.", "Warna ini sangat cocok denganmu."),
+                        Word("w111_18", "配送", "pèisòng", "Pengiriman / antar", "Kosakata", "白衬衫配黑裤子很好看。", "Bái chènshān pèi hēi kùzi hěnhǎokàn.", "Kemeja putih dipadukan celana hitam sangat bagus.")
+                    ),
+                    exercises = bab111Stage7Part1Exercises,
+                    exercisesPart1 = bab111Stage7Part1Exercises,
+                    exercisesPart2 = bab111Stage7Part2Exercises
+                ),
+                Lesson(
+                    id = "u111_l8",
+                    title = "Surat, Perangko & Huruf",
+                    subtitle = "Kosakata 邮票, 字母",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 邮票, 字母.",
+                    newWords = listOf(
+                        Word("w111_19", "邮票", "yóupiào", "Perangko", "Kosakata", "我喜欢集邮票。", "Wǒ xǐhuan jí yóupiào.", "Aku suka mengoleksi perangko."),
+                        Word("w111_20", "字母", "zìmǔ", "Huruf alfabet", "Kosakata", "爷爷收集了很多漂亮邮票。", "Yéye shōují le hěnduō piàoliang yóupiào.", "Kakek mengoleksi banyak perangko yang indah.")
+                    ),
+                    exercises = bab111Stage8Part1Exercises,
+                    exercisesPart1 = bab111Stage8Part1Exercises,
+                    exercisesPart2 = bab111Stage8Part2Exercises
                 )
             )
         ),
@@ -611,25 +827,27 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
             level = "Level 112 (HSK 5)",
             story = LearningRepository.stories.first(),
             nodes = listOf(
-                PathNode("u112_n1", "Pujian, Perlakuan & Menunggu", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u112_l1"),
-                PathNode("u112_n2", "Salam Hormat & Tamu Utama", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u112_l2"),
-                PathNode("u112_n3", "Harapan, Relasi & Privasi", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u112_l3"),
-                PathNode("u112_n4", "Nyonya, Mundur & Menyambut", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u112_l4"),
-                PathNode("u112_n5", "Tuan Rumah, Mutu & Hormat", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u112_l5"),
-                PathNode("u112_n6", "Kuis Cerita Bab 112", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u112_l1"),
-                PathNode("u112_n7", "Review & Checkpoint Bab 112", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u112_l1")
+                PathNode("u112_n1", "Tamu & Tuan Rumah", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u112_l1"),
+                PathNode("u112_n2", "Menyambut & Menjamu Tamu", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u112_l2"),
+                PathNode("u112_n3", "Sapaan & Rasa Hormat", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u112_l3"),
+                PathNode("u112_n4", "Pujian & Hubungan Sosial", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u112_l4"),
+                PathNode("u112_n5", "Menunggu & Menantikan", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u112_l5"),
+                PathNode("u112_n6", "Perhatian & Perlakuan Penting", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u112_l6"),
+                PathNode("u112_n7", "Ranah Pribadi & Penyair", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u112_l7"),
+                PathNode("u112_n8", "Mengulang & Mundur", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u112_l8"),
+                PathNode("u112_n9", "Kuis Cerita Bab 112", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u112_l1"),
+                PathNode("u112_n10", "Review & Checkpoint Bab 112", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u112_l1")
             ),
             lessons = listOf(
                 Lesson(
                     id = "u112_l1",
-                    title = "Pujian, Pengulangan, Perlakuan & Kesabaran",
-                    subtitle = "Kosakata 称赞, 重复, 待遇, dan 等待",
-                    grammarNote = "Apresiasi & interaksi profesional: 称赞 (chēngzàn - memuji), 重复 (chóngfù - mengulang), 待遇 (dàiyù - perlakuan/gaji), 等待 (děngdài - menunggu).",
+                    title = "Tamu & Tuan Rumah",
+                    subtitle = "Kosakata 光临, 嘉宾, 主人",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 光临, 嘉宾, 主人.",
                     newWords = listOf(
-                        Word("w112_1", "称赞", "chēngzàn", "Memuji", "Kata Kerja", "客人们都称赞她热情周到的服务。", "Kèrénmen dōu chēngzàn tā rèqíng zhōudào de fúwù.", "Semua tamu memuji keramahannya dalam menjamu pengunjung.", hskLevel = 5),
-                        Word("w112_2", "重复", "chóngfù", "Mengulang", "Kata Kerja", "不好意思没听清，请您重复一遍。", "Bùhǎoyìsi méi tīngqīng, qǐng nín chóngfù yí biàn.", "Maaf saya kurang jelas mendengar, tolong ulangi sekali lagi.", hskLevel = 5),
-                        Word("w112_3", "待遇", "dàiyù", "Perlakuan / gaji", "Kata Benda", "这家公司提供的工资待遇非常优厚。", "Zhèjiā gōngsī tígōng de gōngzī dàiyù fēicháng yōuhòu.", "Perusahaan ini menawarkan gaji dan fasilitas yang sangat baik.", hskLevel = 5),
-                        Word("w112_4", "等待", "děngdài", "Menunggu", "Kata Kerja", "乘客们在站台上耐心等待列车。", "Chéngkèmen zài zhàntái shang nàixīn děngdài lièchē.", "Para penumpang sedang menunggu kereta dengan tertib di peron.", hskLevel = 5)
+                        Word("w112_1", "光临", "guānglín", "Berkenan hadir / selamat datang", "Kosakata", "欢迎光临我们店！", "Huānyíng guānglín wǒmen diàn!", "Selamat datang di toko kami!"),
+                        Word("w112_2", "嘉宾", "jiābīn", "Tamu kehormatan", "Kosakata", "今天来了很多重要嘉宾。", "Jīntiān lái le hěnduō zhòngyào jiābīn.", "Hari ini datang banyak tamu kehormatan penting."),
+                        Word("w112_3", "主人", "zhǔrén", "Tuan rumah / pemilik", "Kosakata", "今天来了很多重要嘉宾。", "Jīntiān lái le hěnduō zhòngyào jiābīn.", "Hari ini datang banyak tamu kehormatan penting.")
                     ),
                     exercises = bab112Stage1Part1Exercises,
                     exercisesPart1 = bab112Stage1Part1Exercises,
@@ -637,14 +855,13 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                 ),
                 Lesson(
                     id = "u112_l2",
-                    title = "Ungkapan Kehormatan & Menjamu Tamu",
-                    subtitle = "Kosakata 光临, 贵姓, 嘉宾, dan 接待",
-                    grammarNote = "Etiket penyambutan resmi: 光临 (guānglín - berkenan hadir), 贵姓 (guìxìng - marga Anda [hormat]), 嘉宾 (jiābīn - tamu kehormatan), 接待 (jiēdài - menjamu tamu).",
+                    title = "Menyambut & Menjamu Tamu",
+                    subtitle = "Kosakata 迎, 迎接, 接待",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 迎, 迎接, 接待.",
                     newWords = listOf(
-                        Word("w112_5", "光临", "guānglín", "Berkenan hadir / selamat datang", "Kata Kerja", "欢迎光临本餐厅，请往这边请。", "Huānyíng guānglín běn cāntīng, qǐng wǎng zhèbiān qǐng.", "Selamat datang di restoran kami, silakan duduk di sebelah sini.", hskLevel = 5),
-                        Word("w112_6", "贵姓", "guìxìng", "Marga Anda (hormat)", "Kata Benda", "请问这位先生，您贵姓呀？", "Qǐngwèn zhèwèi xiānsheng, nín guìxìng ya?", "Permisi Bapak, bolehkah saya tahu marga Anda?", hskLevel = 5),
-                        Word("w112_7", "嘉宾", "jiābīn", "Tamu kehormatan", "Kata Benda", "今晚节目邀请了许多著名嘉宾出席。", "Jīnwǎn jiémù yāoqǐng le xǔduō zhùmíng jiābīn chūxí.", "Acara malam ini mengundang banyak tamu kehormatan terkenal.", hskLevel = 5),
-                        Word("w112_8", "接待", "jiēdài", "Menjamu / menerima tamu", "Kata Kerja", "主人一家非常热情地接待了我们。", "Zhǔrén yìjiā fēicháng rèqíng de jiēdài le wǒmen.", "Keluarga tuan rumah menyambut dan menjamu kami dengan sangat hangat.", hskLevel = 5)
+                        Word("w112_4", "迎", "yíng", "Menyambut / menghadap", "Kosakata", "我们去迎接客人。", "Wǒmen qù yíngjiē kèrén.", "Kami pergi menyambut tamu."),
+                        Word("w112_5", "迎接", "yíngjiē", "Menyambut / menyongsong", "Kosakata", "大家一起迎接新一年。", "Dàjiā yīqǐ yíngjiē xīn yī nián.", "Semua orang bersama-sama menyambut tahun baru."),
+                        Word("w112_6", "接待", "jiēdài", "Menjamu / menerima tamu", "Kosakata", "大家一起迎接新一年。", "Dàjiā yīqǐ yíngjiē xīn yī nián.", "Semua orang bersama-sama menyambut tahun baru.")
                     ),
                     exercises = bab112Stage2Part1Exercises,
                     exercisesPart1 = bab112Stage2Part1Exercises,
@@ -652,14 +869,13 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                 ),
                 Lesson(
                     id = "u112_l3",
-                    title = "Penantian, Relasi Antarpribadi & Privasi",
-                    subtitle = "Kosakata 期待, 人际, 诗人, dan 私人",
-                    grammarNote = "Hubungan sosial & batas privasi: 期待 (qīdài - menantikan), 人际 (rénjì - antarpribadi), 诗人 (shīrén - penyair), 私人 (sīrén - pribadi/privat).",
+                    title = "Sapaan & Rasa Hormat",
+                    subtitle = "Kosakata 贵姓, 太太, 尊敬",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 贵姓, 太太, 尊敬.",
                     newWords = listOf(
-                        Word("w112_9", "期待", "qīdài", "Menantikan / berharap", "Kata Kerja", "我们都非常期待明年春天再次相聚。", "Wǒmen dōu fēicháng qīdài míngnián chūntiān zàicì xiāngjù.", "Kami semua sangat menantikan pertemuan kembali pada musim semi.", hskLevel = 5),
-                        Word("w112_10", "人际", "rénjì", "Antarpribadi", "Kata Sifat", "和谐的人际关系让工作更加顺利。", "Héxié de rénjì guānxi ràng gōngzuò gèngjiā shùnlì.", "Hubungan antarpribadi yang harmonis membuat pekerjaan lebih lancar.", hskLevel = 5),
-                        Word("w112_11", "诗人", "shīrén", "Penyair", "Kata Benda", "李白是中国唐代著名的伟大诗人。", "Lǐ Bái shì Zhōngguó Tángdài zhùmíng de wěidà shīrén.", "Li Bai adalah penyair termasyhur dari Dinasti Tang di Tiongkok.", hskLevel = 5),
-                        Word("w112_12", "私人", "sīrén", "Pribadi / privat", "Kata Benda", "交往中我们必须尊重别人的私人空间。", "Jiāowǎng zhōng wǒmen bìxū zūnzhòng biérén de sīrén kōngjiān.", "Dalam pergaulan kita wajib menghormati ruang pribadi orang lain.", hskLevel = 5)
+                        Word("w112_7", "贵姓", "guìxìng", "Marga Anda (hormat)", "Kosakata", "请问，您贵姓？", "Qǐngwèn, nín guìxìng?", "Permisi, siapa marga Anda?"),
+                        Word("w112_8", "太太", "tàitai", "Nyonya / istri (hormat)", "Kosakata", "这位是王先生的太太。", "Zhèwèi shì Wángxiānsheng de tàitai.", "Ini adalah istri Tuan Wang."),
+                        Word("w112_9", "尊敬", "zūnjìng", "Menghormati", "Kosakata", "这位是王先生的太太。", "Zhèwèi shì Wángxiānsheng de tàitai.", "Ini adalah istri Tuan Wang.")
                     ),
                     exercises = bab112Stage3Part1Exercises,
                     exercisesPart1 = bab112Stage3Part1Exercises,
@@ -667,14 +883,12 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                 ),
                 Lesson(
                     id = "u112_l4",
-                    title = "Sapaan Hormat & Penyambutan Hangat",
-                    subtitle = "Kosakata 太太, 退, 迎, dan 迎接",
-                    grammarNote = "Tata krama & penyambutan: 太太 (tàitai - nyonya/istri [hormat]), 退 (tuì - mundur/mengembalikan), 迎 (yíng - menyambut), 迎接 (yíngjiē - menyongsong).",
+                    title = "Pujian & Hubungan Sosial",
+                    subtitle = "Kosakata 称赞, 人际",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 称赞, 人际.",
                     newWords = listOf(
-                        Word("w112_13", "太太", "tàitai", "Nyonya / istri (hormat)", "Kata Benda", "王先生和王太太邀请我们去做客。", "Wáng xiānsheng hé Wáng tàitai yāoqǐng wǒmen qù zuòkè.", "Bapak dan Nyonya Wang mengundang kami makan malam di rumah mereka.", hskLevel = 5),
-                        Word("w112_14", "退", "tuì", "Mundur / mengembalikan", "Kata Kerja", "因为行程改变，我只好把车票退了。", "Yīnwèi xíngchéng gǎibiàn, wǒ zhǐhǎo bǎ chēpiào tuì le.", "Karena jadwal berubah, saya harus mengembalikan tiket kereta itu.", hskLevel = 5),
-                        Word("w112_15", "迎", "yíng", "Menyambut / menghadap", "Kata Kerja", "迎着清晨的阳光，我们快乐地奔跑。", "Yíng zhe qīngchén de yángguāng, wǒmen kuàilè de bēnpǎo.", "Sambil menghadap sinar matahari pagi, kami mulai berlari dengan semangat.", hskLevel = 5),
-                        Word("w112_16", "迎接", "yíngjiē", "Menyambut / menyongsong", "Kata Kerja", "大家挂起红灯笼，迎接新年到来。", "Dàjiā guà qǐ hóng dēnglong, yíngjiē xīnnián dàolái.", "Semua warga menyalakan lampion untuk menyambut datangnya Tahun Baru.", hskLevel = 5)
+                        Word("w112_10", "称赞", "chēngzàn", "Memuji", "Kosakata", "大家都称赞他。", "Dàjiā dōu chēngzàn tā.", "Semua orang memujinya."),
+                        Word("w112_11", "人际", "rénjì", "Antarpribadi", "Kosakata", "老师称赞了妹妹的画。", "Lǎoshī chēngzàn le mèimei de huà.", "Guru memuji lukisan adik perempuan.")
                     ),
                     exercises = bab112Stage4Part1Exercises,
                     exercisesPart1 = bab112Stage4Part1Exercises,
@@ -682,18 +896,56 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                 ),
                 Lesson(
                     id = "u112_l5",
-                    title = "Makna Besar, Tuan Rumah & Penghormatan",
-                    subtitle = "Kosakata 重大, 主人, 注重, dan 尊敬",
-                    grammarNote = "Nilai penghormatan & kualitas: 重大 (zhòngdà - besar/penting), 主人 (zhǔrén - tuan rumah), 注重 (zhùzhòng - mementingkan), 尊敬 (zūnjìng - menghormati).",
+                    title = "Menunggu & Menantikan",
+                    subtitle = "Kosakata 等待, 期待",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 等待, 期待.",
                     newWords = listOf(
-                        Word("w112_17", "重大", "zhòngdà", "Besar / sangat penting", "Kata Sifat", "这项科学发现具有重大的意义。", "Zhèxiàng kēxué fāxiàn jùyǒu zhòngdà de yìyì.", "Penemuan ilmiah ini memiliki makna yang sangat besar bagi masyarakat.", hskLevel = 5),
-                        Word("w112_18", "主人", "zhǔrén", "Tuan rumah / pemilik", "Kata Benda", "热情的主人为客人们泡了热茶。", "Rèqíng de zhǔrén wèi kèrénmen pào le rèchá.", "Tuan rumah menyeduh teh hijau hangat untuk seluruh tamu.", hskLevel = 5),
-                        Word("w112_19", "注重", "zhùzhòng", "Mementingkan / memperhatikan", "Kata Kerja", "现代人越来越注重饮食营养与健康。", "Xiàndàirén yuèláiyuè zhùzhòng yǐnshí yíngyǎng yǔ jiànkāng.", "Masyarakat modern semakin memperhatikan kesehatan dan keseimbangan gizi.", hskLevel = 5),
-                        Word("w112_20", "尊敬", "zūnjìng", "Menghormati", "Kata Kerja", "尊敬师长、孝敬父母是优良传统。", "Zūnjìng shīzhǎng, xiàojìng fùmǔ shì yōuliáng chuántǒng.", "Menghormati guru dan orang tua adalah tradisi luhur yang indah.", hskLevel = 5)
+                        Word("w112_12", "等待", "děngdài", "Menunggu", "Kosakata", "请耐心等待。", "Qǐng nàixīn děngdài.", "Harap menunggu dengan sabar."),
+                        Word("w112_13", "期待", "qīdài", "Menantikan / berharap", "Kosakata", "大家在门口等待火车进站。", "Dàjiā zài ménkǒu děngdài huǒchē jìnzhàn.", "Semua orang menunggu kereta masuk di pintu.")
                     ),
                     exercises = bab112Stage5Part1Exercises,
                     exercisesPart1 = bab112Stage5Part1Exercises,
                     exercisesPart2 = bab112Stage5Part2Exercises
+                ),
+                Lesson(
+                    id = "u112_l6",
+                    title = "Perhatian & Perlakuan Penting",
+                    subtitle = "Kosakata 注重, 重大, 待遇",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 注重, 重大, 待遇.",
+                    newWords = listOf(
+                        Word("w112_14", "注重", "zhùzhòng", "Mementingkan / memperhatikan", "Kosakata", "她很注重健康。", "Tā hěn zhùzhòng jiànkāng.", "Dia sangat mementingkan kesehatan."),
+                        Word("w112_15", "重大", "zhòngdà", "Besar / sangat penting", "Kosakata", "这是一件重大的事情。", "Zhèshì yījiàn zhòngdà de shìqing.", "Ini adalah hal yang sangat penting."),
+                        Word("w112_16", "待遇", "dàiyù", "Perlakuan / gaji", "Kosakata", "这是一件重大的事情。", "Zhèshì yījiàn zhòngdà de shìqing.", "Ini adalah hal yang sangat penting.")
+                    ),
+                    exercises = bab112Stage6Part1Exercises,
+                    exercisesPart1 = bab112Stage6Part1Exercises,
+                    exercisesPart2 = bab112Stage6Part2Exercises
+                ),
+                Lesson(
+                    id = "u112_l7",
+                    title = "Ranah Pribadi & Penyair",
+                    subtitle = "Kosakata 私人, 诗人",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 私人, 诗人.",
+                    newWords = listOf(
+                        Word("w112_17", "私人", "sīrén", "Pribadi / privat", "Kosakata", "这是私人事情。", "Zhè shì sīrén shìqing.", "Ini adalah urusan pribadi."),
+                        Word("w112_18", "诗人", "shīrén", "Penyair", "Kosakata", "不要随便问别人私人问题。", "Bùyào suíbiàn wèn biérén sīrén wèntí.", "Jangan sembarangan menanyakan masalah pribadi orang lain.")
+                    ),
+                    exercises = bab112Stage7Part1Exercises,
+                    exercisesPart1 = bab112Stage7Part1Exercises,
+                    exercisesPart2 = bab112Stage7Part2Exercises
+                ),
+                Lesson(
+                    id = "u112_l8",
+                    title = "Mengulang & Mundur",
+                    subtitle = "Kosakata 重复, 退",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 重复, 退.",
+                    newWords = listOf(
+                        Word("w112_19", "重复", "chóngfù", "Mengulang", "Kosakata", "请重复一遍。", "Qǐng chóngfù yī biàn.", "Tolong ulangi satu kali."),
+                        Word("w112_20", "退", "tuì", "Mundur / mengembalikan", "Kosakata", "这句话你已经重复三次了。", "Zhèjùhuà nǐ yǐjīng chóngfù sāncì le.", "Kalimat ini sudah kamu ulang tiga kali.")
+                    ),
+                    exercises = bab112Stage8Part1Exercises,
+                    exercisesPart1 = bab112Stage8Part1Exercises,
+                    exercisesPart2 = bab112Stage8Part2Exercises
                 )
             )
         ),
@@ -709,25 +961,27 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
             level = "Level 113 (HSK 5)",
             story = LearningRepository.stories.first(),
             nodes = listOf(
-                PathNode("u113_n1", "Keluhan, Saling & Bising", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u113_l1"),
-                PathNode("u113_n2", "Sebelumnya, Penting & Keliru", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u113_l2"),
-                PathNode("u113_n3", "Redakan, Tipe & Konflik", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u113_l3"),
-                PathNode("u113_n4", "Milik, Pecah & Kebiasaan", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u113_l4"),
-                PathNode("u113_n5", "Refund, Berjuang & Patuh", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u113_l5"),
-                PathNode("u113_n6", "Kuis Cerita Bab 113", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u113_l1"),
-                PathNode("u113_n7", "Review & Checkpoint Bab 113", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u113_l1")
+                PathNode("u113_n1", "Pertengkaran & Keluhan", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u113_l1"),
+                PathNode("u113_n2", "Konflik & Meredakan Masalah", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u113_l2"),
+                PathNode("u113_n3", "Saling Menghargai & Patuh", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u113_l3"),
+                PathNode("u113_n4", "Urusan Penting & Usaha", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u113_l4"),
+                PathNode("u113_n5", "Waktu & Kebiasaan Umum", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u113_l5"),
+                PathNode("u113_n6", "Kategori & Kepemilikan", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u113_l6"),
+                PathNode("u113_n7", "Kerusakan, Pengembalian & Nasib", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u113_l7"),
+                PathNode("u113_n8", "Arah & Mengipasi", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u113_l8"),
+                PathNode("u113_n9", "Kuis Cerita Bab 113", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u113_l1"),
+                PathNode("u113_n10", "Review & Checkpoint Bab 113", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u113_l1")
             ),
             lessons = listOf(
                 Lesson(
                     id = "u113_l1",
-                    title = "Keluhan, Saling Memahami & Arah",
-                    subtitle = "Kosakata 抱怨, 彼此, 朝, dan 吵",
-                    grammarNote = "Dinamika percakapan & perselisihan: 抱怨 (bàoyuàn - mengeluh), 彼此 (bǐcǐ - satu sama lain), 朝 (cháo - menghadap/menuju), 吵 (chǎo - bising/bertengkar).",
+                    title = "Pertengkaran & Keluhan",
+                    subtitle = "Kosakata 吵, 骂, 抱怨",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 吵, 骂, 抱怨.",
                     newWords = listOf(
-                        Word("w113_1", "抱怨", "bàoyuàn", "Mengeluh", "Kata Kerja", "遇到问题应该想办法，而不是抱怨。", "Yùdào wèntí yīnggāi xiǎng bànfǎ, ér búshì bàoyuàn.", "Menghadapi masalah lebih baik mencari solusi daripada terus mengeluh.", hskLevel = 5),
-                        Word("w113_2", "彼此", "bǐcǐ", "Satu sama lain", "Kata Ganti", "好朋友之间应该彼此理解、互相支持。", "Hǎopéngyou zhījiān yīnggāi bǐcǐ lǐjiě, hùxiāng zhīchí.", "Sahabat sejati hendaknya saling memahami dan mendukung satu sama lain.", hskLevel = 5),
-                        Word("w113_3", "朝", "cháo", "Menghadap / menuju", "Kata Depan", "这间房间的窗户朝南，非常明亮。", "Zhè jiān fángjiān de chuānghu cháo nán, fēicháng míngliàng.", "Jendela kamar ini menghadap ke selatan sehingga sangat terang.", hskLevel = 5),
-                        Word("w113_4", "吵", "chǎo", "Bising / bertengkar", "Kata Sifat", "外面太吵了，我们先关上窗户吧。", "Wàimiàn tài chǎo le, wǒmen xiān guān shang chuānghu ba.", "Di luar terlalu bising, mari kita tutup jendela sebentar.", hskLevel = 5)
+                        Word("w113_1", "吵", "chǎo", "Bising / bertengkar", "Kosakata", "外面太吵了。", "Wàimiàn tài chǎo le.", "Di luar terlalu bising."),
+                        Word("w113_2", "骂", "mà", "Memarahi", "Kosakata", "他们昨天为小事吵起来。", "Tāmen zuótiān wèi xiǎoshì chǎo qǐlái.", "Kemarin mereka bertengkar karena hal kecil."),
+                        Word("w113_3", "抱怨", "bàoyuàn", "Mengeluh", "Kosakata", "他们昨天为小事吵起来。", "Tāmen zuótiān wèi xiǎoshì chǎo qǐlái.", "Kemarin mereka bertengkar karena hal kecil.")
                     ),
                     exercises = bab113Stage1Part1Exercises,
                     exercisesPart1 = bab113Stage1Part1Exercises,
@@ -735,14 +989,13 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                 ),
                 Lesson(
                     id = "u113_l2",
-                    title = "Latar Masalah, Hal Penting & Klarifikasi",
-                    subtitle = "Kosakata 此前, 大事, 搞, dan 怪",
-                    grammarNote = "Klarifikasi masalah: 此前 (cǐqián - sebelum ini), 大事 (dàshì - urusan penting), 搞 (gǎo - mengurus/memahami), 怪 (guài - menyalahkan/aneh).",
+                    title = "Konflik & Meredakan Masalah",
+                    subtitle = "Kosakata 矛盾, 怪, 缓解",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 矛盾, 怪, 缓解.",
                     newWords = listOf(
-                        Word("w113_5", "此前", "cǐqián", "Sebelum ini", "Kata Benda", "此前我从未去过这座海滨城市。", "Cǐqián wǒ cóngwèi qùguo zhè zuò hǎibīn chéngshì.", "Sebelum ini saya belum pernah mengunjungi kota pesisir ini.", hskLevel = 5),
-                        Word("w113_6", "大事", "dàshì", "Hal penting / urusan besar", "Kata Benda", "选择大学专业是人生中的一件大事。", "Xuǎnzé dàxué zhuānyè shì rénshēng zhōng de yí jiàn dàshì.", "Memilih jurusan kuliah adalah hal penting dalam hidup kita.", hskLevel = 5),
-                        Word("w113_7", "搞", "gǎo", "Mengurus / melakukan", "Kata Kerja", "行动之前要先搞清楚问题的原因。", "Xíngdòng zhīqián yào xiān gǎo qīngchu wèntí de yuányīn.", "Kita harus memahami akar masalahnya terlebih dahulu sebelum bertindak.", hskLevel = 5),
-                        Word("w113_8", "怪", "guài", "Menyalahkan / aneh", "Kata Kerja", "这件事都怪我，别怪他了。", "Zhè jiàn shì dōu guài wǒ, bié guài tā le.", "Kejadian ini sepenuhnya salahku, jangan menyalahkan dia.", hskLevel = 5)
+                        Word("w113_4", "矛盾", "máodùn", "Konflik / kontradiksi", "Kosakata", "别怪我！", "Bié guài wǒ!", "Jangan salahkan aku!"),
+                        Word("w113_5", "怪", "guài", "Menyalahkan / aneh", "Kosakata", "听音乐可以缓解工作压力。", "Tīng yīnyuè kěyǐ huǎnjiě gōngzuò yālì.", "Mendengarkan musik dapat meredakan tekanan kerja."),
+                        Word("w113_6", "缓解", "huǎnjiě", "Meredakan / meringankan", "Kosakata", "听音乐可以缓解工作压力。", "Tīng yīnyuè kěyǐ huǎnjiě gōngzuò yālì.", "Mendengarkan musik dapat meredakan tekanan kerja.")
                     ),
                     exercises = bab113Stage2Part1Exercises,
                     exercisesPart1 = bab113Stage2Part1Exercises,
@@ -750,14 +1003,12 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                 ),
                 Lesson(
                     id = "u113_l3",
-                    title = "Meredakan Ketegangan & Resolusi Konflik",
-                    subtitle = "Kosakata 缓解, 类型, 骂, dan 矛盾",
-                    grammarNote = "Resolusi & komunikasi damai: 缓解 (huǎnjiě - meredakan), 类型 (lèixíng - jenis/tipe), 骂 (mà - memarahi), 矛盾 (máodùn - konflik/kontradiksi).",
+                    title = "Saling Menghargai & Patuh",
+                    subtitle = "Kosakata 彼此, 遵守",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 彼此, 遵守.",
                     newWords = listOf(
-                        Word("w113_9", "缓解", "huǎnjiě", "Meredakan / meringankan", "Kata Kerja", "听轻音乐能够有效缓解工作压力。", "Tīng qīngyīnyuè nénggòu yǒuxiào huǎnjiě gōngzuò yālì.", "Mendengarkan musik lembut dapat meredakan tekanan setelah bekerja.", hskLevel = 5),
-                        Word("w113_10", "类型", "lèixíng", "Jenis / tipe", "Kata Benda", "周末你最喜欢看什么类型的电影？", "Zhōumò nǐ zuì xǐhuan kàn shénme lèixíng de diànyǐng?", "Film jenis apa yang paling sering kamu tonton saat akhir pekan?", hskLevel = 5),
-                        Word("w113_11", "骂", "mà", "Memarahi", "Kata Kerja", "孩子犯错时不要急着骂，要耐心引导。", "Háizi fàncuò shí búyào jízhe mà, yào nàixīn yǐndǎo.", "Ketika anak berbuat salah, jangan langsung memarahi, bimbinglah dengan sabar.", hskLevel = 5),
-                        Word("w113_12", "矛盾", "máodùn", "Konflik / kontradiksi", "Kata Benda", "坦诚沟通是化解矛盾最好的办法。", "Tǎnchéng gōutōng shì huàjiě máodùn zuì hǎo de bànfǎ.", "Komunikasi yang jujur adalah cara terbaik menyelesaikan konflik.", hskLevel = 5)
+                        Word("w113_7", "彼此", "bǐcǐ", "Satu sama lain", "Kosakata", "我们信任彼此。", "Wǒmen xìnrèn bǐcǐ.", "Kami saling mempercayai satu sama lain."),
+                        Word("w113_8", "遵守", "zūnshǒu", "Mematuhi", "Kosakata", "好朋友应该互相理解彼此。", "Hǎo péngyou yīnggāi hùxiāng lǐjiě bǐcǐ.", "Teman baik seharusnya saling memahami satu sama lain.")
                     ),
                     exercises = bab113Stage3Part1Exercises,
                     exercisesPart1 = bab113Stage3Part1Exercises,
@@ -765,14 +1016,13 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                 ),
                 Lesson(
                     id = "u113_l4",
-                    title = "Kepemilikan, Kehati-hatian & Rutinitas",
-                    subtitle = "Kosakata 扇, 属于, 碎, dan 通常",
-                    grammarNote = "Aksi & kebiasaan: 扇 (shān - mengipasi), 属于 (shǔyú - milik/termasuk), 碎 (suì - pecah berkeping), 通常 (tōngcháng - biasanya).",
+                    title = "Urusan Penting & Usaha",
+                    subtitle = "Kosakata 大事, 争取, 搞",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 大事, 争取, 搞.",
                     newWords = listOf(
-                        Word("w113_13", "扇", "shān", "Mengipasi", "Kata Kerja", "夏夜奶奶坐在院子里轻轻扇风。", "Xiàyè nǎinai zuò zài yuànzi lǐ qīngqīng shān fēng.", "Malam musim panas nenek duduk di halaman sambil mengipasi angin.", hskLevel = 5),
-                        Word("w113_14", "属于", "shǔyú", "Milik / termasuk", "Kata Kerja", "今天的胜利属于团队的每一位成员。", "Jīntiān de shènglì shǔyú tuánduì de měi yí wèi chéngyuán.", "Kemenangan hari ini adalah milik seluruh anggota tim.", hskLevel = 5),
-                        Word("w113_15", "碎", "suì", "Pecah berkeping", "Kata Sifat", "玻璃杯掉在地上摔碎了。", "Bōlibēi diào zài dìshang shuāi suì le.", "Gelas kaca itu jatuh ke lantai dan langsung pecah berkeping.", hskLevel = 5),
-                        Word("w113_16", "通常", "tōngcháng", "Biasanya / umumnya", "Kata Keterangan", "工作日我通常早上六点准时起床。", "Gōngzuòrì wǒ tōngcháng zǎoshang liùdiǎn zhǔnshí qǐchuáng.", "Pada hari kerja saya biasanya bangun pukul enam pagi.", hskLevel = 5)
+                        Word("w113_9", "大事", "dàshì", "Hal penting / urusan besar", "Kosakata", "这是一件大事。", "Zhè shì yī jiàn dàshì.", "Ini adalah urusan besar."),
+                        Word("w113_10", "争取", "zhēngqǔ", "Berusaha meraih", "Kosakata", "我们争取下次考得更好。", "Wǒmen zhēngqǔ xiàcì kǎo de gènghǎo.", "Kami berusaha meraih nilai lebih baik lain kali."),
+                        Word("w113_11", "搞", "gǎo", "Mengurus / melakukan", "Kosakata", "我们争取下次考得更好。", "Wǒmen zhēngqǔ xiàcì kǎo de gènghǎo.", "Kami berusaha meraih nilai lebih baik lain kali.")
                     ),
                     exercises = bab113Stage4Part1Exercises,
                     exercisesPart1 = bab113Stage4Part1Exercises,
@@ -780,18 +1030,56 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                 ),
                 Lesson(
                     id = "u113_l5",
-                    title = "Pengembalian, Perjuangan & Kepatuhan Aturan",
-                    subtitle = "Kosakata 退还, 运气, 争取, dan 遵守",
-                    grammarNote = "Ketertiban & tekad: 退还 (tuìhuán - mengembalikan uang), 运气 (yùnqi - keberuntungan), 争取 (zhēngqǔ - memperjuangkan), 遵守 (zūnshǒu - mematuhi).",
+                    title = "Waktu & Kebiasaan Umum",
+                    subtitle = "Kosakata 此前, 通常",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 此前, 通常.",
                     newWords = listOf(
-                        Word("w113_17", "退还", "tuìhuán", "Mengembalikan uang / refund", "Kata Kerja", "商店已经全额退还了取消的订单费用。", "Shāngdiàn yǐjīng quán'é tuìhuán le qǔxiāo de dìngdān fèiyòng.", "Toko telah mengembalikan seluruh uang pesanan yang dibatalkan.", hskLevel = 5),
-                        Word("w113_18", "运气", "yùnqi", "Keberuntungan", "Kata Benda", "成功不仅靠运气，更要靠努力。", "Chénggōng bùjǐn kào yùnqi, gèng yào kào nǔlì.", "Keberhasilan tidak hanya bergantung pada keberuntungan, melainkan kerja keras.", hskLevel = 5),
-                        Word("w113_19", "争取", "zhēngqǔ", "Berusaha meraih", "Kata Kerja", "我们争取在月底之前完成这项任务。", "Wǒmen zhēngqǔ zài yuèdǐ zhīqián wánchéng zhè xiàng rènwu.", "Kami akan berusaha maksimal menyelesaikan proyek sebelum akhir bulan.", hskLevel = 5),
-                        Word("w113_20", "遵守", "zūnshǒu", "Mematuhi", "Kata Kerja", "每个人都应该自觉遵守交通规则。", "Měige rén dōu yīnggāi zìjué zūnshǒu jiāotōng guīzé.", "Setiap warga wajib mematuhi peraturan lalu lintas demi keselamatan.", hskLevel = 5)
+                        Word("w113_12", "此前", "cǐqián", "Sebelum ini", "Kosakata", "我此前没来过。", "Wǒ cǐqián méi lái guo.", "Aku belum pernah datang sebelum ini."),
+                        Word("w113_13", "通常", "tōngcháng", "Biasanya / umumnya", "Kosakata", "此前我们已经讨论过这事。", "Cǐqián wǒmen yǐjīng tǎolùn guo zhèshì.", "Sebelum ini kami sudah mendiskusikan hal ini.")
                     ),
                     exercises = bab113Stage5Part1Exercises,
                     exercisesPart1 = bab113Stage5Part1Exercises,
                     exercisesPart2 = bab113Stage5Part2Exercises
+                ),
+                Lesson(
+                    id = "u113_l6",
+                    title = "Kategori & Kepemilikan",
+                    subtitle = "Kosakata 类型, 属于",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 类型, 属于.",
+                    newWords = listOf(
+                        Word("w113_14", "类型", "lèixíng", "Jenis / tipe", "Kosakata", "你喜欢什么类型？", "Nǐ xǐhuan shénme lèixíng?", "Kamu suka jenis yang mana?"),
+                        Word("w113_15", "属于", "shǔyú", "Milik / termasuk", "Kosakata", "我最喜欢这种类型电影。", "Wǒ zuì xǐhuan zhèzhǒng lèixíng diànyǐng.", "Aku paling suka film jenis ini.")
+                    ),
+                    exercises = bab113Stage6Part1Exercises,
+                    exercisesPart1 = bab113Stage6Part1Exercises,
+                    exercisesPart2 = bab113Stage6Part2Exercises
+                ),
+                Lesson(
+                    id = "u113_l7",
+                    title = "Kerusakan, Pengembalian & Nasib",
+                    subtitle = "Kosakata 碎, 退还, 运气",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 碎, 退还, 运气.",
+                    newWords = listOf(
+                        Word("w113_16", "碎", "suì", "Pecah berkeping", "Kosakata", "杯子掉地上碎了。", "Bēizi diào dìshàng suì le.", "Gelas jatuh ke lantai dan pecah."),
+                        Word("w113_17", "退还", "tuìhuán", "Mengembalikan uang / refund", "Kosakata", "商店已经把钱退还了。", "Shāngdiàn yǐjīng bǎ qián tuìhuán le.", "Toko sudah mengembalikan uangnya."),
+                        Word("w113_18", "运气", "yùnqi", "Keberuntungan", "Kosakata", "商店已经把钱退还了。", "Shāngdiàn yǐjīng bǎ qián tuìhuán le.", "Toko sudah mengembalikan uangnya.")
+                    ),
+                    exercises = bab113Stage7Part1Exercises,
+                    exercisesPart1 = bab113Stage7Part1Exercises,
+                    exercisesPart2 = bab113Stage7Part2Exercises
+                ),
+                Lesson(
+                    id = "u113_l8",
+                    title = "Arah & Mengipasi",
+                    subtitle = "Kosakata 朝, 扇",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 朝, 扇.",
+                    newWords = listOf(
+                        Word("w113_19", "朝", "cháo", "Menghadap / menuju", "Kosakata", "这间房朝南。", "Zhè jiān fáng cháo nán.", "Kamar ini menghadap selatan."),
+                        Word("w113_20", "扇", "shān", "Mengipasi", "Kosakata", "他朝我笑着挥挥手。", "Tā cháo wǒ xiàozhe huī huīshǒu.", "Dia melambaikan tangan ke arahku sambil tersenyum.")
+                    ),
+                    exercises = bab113Stage8Part1Exercises,
+                    exercisesPart1 = bab113Stage8Part1Exercises,
+                    exercisesPart2 = bab113Stage8Part2Exercises
                 )
             )
         ),
@@ -807,25 +1095,27 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
             level = "Level 114 (HSK 5)",
             story = LearningRepository.stories.first(),
             nodes = listOf(
-                PathNode("u114_n1", "Merawat, Tenang & Menghibur", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u114_l1"),
-                PathNode("u114_n2", "Semangat, Tutup & Apresiasi", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u114_l2"),
-                PathNode("u114_n3", "Ganti Rugi, Andalkan & Tempel", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u114_l3"),
-                PathNode("u114_n4", "Simpati, Relevan & Percaya", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u114_l4"),
-                PathNode("u114_n5", "Landasan, Hargai & Memandu", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u114_l5"),
-                PathNode("u114_n6", "Kuis Cerita Bab 114", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u114_l1"),
-                PathNode("u114_n7", "Review & Checkpoint Bab 114", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u114_l1")
+                PathNode("u114_n1", "Ketenangan, Penghiburan & Empati", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u114_l1"),
+                PathNode("u114_n2", "Menjaga & Menghargai", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u114_l2"),
+                PathNode("u114_n3", "Kepercayaan & Kredibilitas", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u114_l3"),
+                PathNode("u114_n4", "Sandaran & Mengandalkan", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u114_l4"),
+                PathNode("u114_n5", "Dasar & Keterkaitan", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u114_l5"),
+                PathNode("u114_n6", "Apresiasi, Acara & Semangat", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u114_l6"),
+                PathNode("u114_n7", "Ganti Rugi & Penutupan", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u114_l7"),
+                PathNode("u114_n8", "Buah Pir & Menempelkan", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u114_l8"),
+                PathNode("u114_n9", "Kuis Cerita Bab 114", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u114_l1"),
+                PathNode("u114_n10", "Review & Checkpoint Bab 114", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u114_l1")
             ),
             lessons = listOf(
                 Lesson(
                     id = "u114_l1",
-                    title = "Kepedulian, Ketenangan & Menghibur Hati",
-                    subtitle = "Kosakata 爱护, 安, 安慰, dan 宝贝",
-                    grammarNote = "Perhatian & kenyamanan batin: 爱护 (àihù - merawat baik), 安 (ān - damai/tenang/pasang), 安慰 (ānwèi - menghibur), 宝贝 (bǎobèi - buah hati/pusaka).",
+                    title = "Ketenangan, Penghiburan & Empati",
+                    subtitle = "Kosakata 安, 安慰, 同情",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 安, 安慰, 同情.",
                     newWords = listOf(
-                        Word("w114_1", "爱护", "àihù", "Merawat dengan baik", "Kata Kerja", "每个人都应该爱护自然环境。", "Měige rén dōu yīnggāi àihù zìrán huánjìng.", "Setiap orang hendaknya menjaga dan merawat lingkungan alam kita.", hskLevel = 5),
-                        Word("w114_2", "安", "ān", "Damai / tenang / pasang", "Kata Sifat", "听说你平安到达，我心里终于安了。", "Tīngshuō nǐ píng'ān dàodá, wǒ xīnlǐ zhōngyú ān le.", "Mendengar kamu tiba dengan selamat, hatiku akhirnya terasa tenang.", hskLevel = 5),
-                        Word("w114_3", "安慰", "ānwèi", "Menghibur", "Kata Kerja", "我难过时，朋友温暖的话总是安慰我。", "Wǒ nánguò shí, péngyou wēnnuǎn de huà zǒngshì ānwèi wǒ.", "Saat aku sedih, kata-kata lembut sahabat selalu menghiburku.", hskLevel = 5),
-                        Word("w114_4", "宝贝", "bǎobèi", "Buah hati / pusaka", "Kata Benda", "这个可爱的小孩子是全家的宝贝。", "Zhège kě'ài de xiǎo háizi shì quánjiā de bǎobèi.", "Anak kecil yang lucu ini adalah buah hati seluruh keluarga.", hskLevel = 5)
+                        Word("w114_1", "安", "ān", "Damai / tenang / menenangkan", "Kosakata", "我心里很安。", "Wǒ xīnlǐ hěn ān.", "Hatiku sangat tenang."),
+                        Word("w114_2", "安慰", "ānwèi", "Menghibur", "Kosakata", "朋友一直温柔地安慰我。", "Péngyou yīzhí wēnróu de ānwèi wǒ.", "Teman terus menghiburku dengan lembut."),
+                        Word("w114_3", "同情", "tóngqíng", "Bersimpati", "Kosakata", "朋友一直温柔地安慰我。", "Péngyou yīzhí wēnróu de ānwèi wǒ.", "Teman terus menghiburku dengan lembut.")
                     ),
                     exercises = bab114Stage1Part1Exercises,
                     exercisesPart1 = bab114Stage1Part1Exercises,
@@ -833,14 +1123,13 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                 ),
                 Lesson(
                     id = "u114_l2",
-                    title = "Semangat, Penutupan & Penghargaan",
-                    subtitle = "Kosakata 鼓, 关闭, 奖励, dan 梨",
-                    grammarNote = "Dorongan & apresiasi: 鼓 (gǔ - genderang/dorong semangat), 关闭 (guānbì - menutup), 奖励 (jiǎnglì - penghargaan), 梨 (lí - buah pir).",
+                    title = "Menjaga & Menghargai",
+                    subtitle = "Kosakata 爱护, 珍惜, 宝贝",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 爱护, 珍惜, 宝贝.",
                     newWords = listOf(
-                        Word("w114_5", "鼓", "gǔ", "Genderang / dorong", "Kata Benda", "广场上响起了热闹欢快的鼓声。", "Guǎngchǎng shang xiǎngqǐ le rènao huānkuài de gǔshēng.", "Suara genderang perayaan bergema meriah di tengah alun-alun kota.", hskLevel = 5),
-                        Word("w114_6", "关闭", "guānbì", "Menutup", "Kata Kerja", "离开办公室前，记得关闭所有电脑。", "Líkāi bàngōngshì qián, jìde guānbì suǒyǒu diànnǎo.", "Sebelum meninggalkan kantor, ingat untuk mematikan dan menutup komputer.", hskLevel = 5),
-                        Word("w114_7", "奖励", "jiǎnglì", "Memberi penghargaan", "Kata Kerja", "学校给成绩优秀的学生颁发奖励。", "Xuéxiào gěi chéngjì yōuxiù de xuésheng bānfā jiǎnglì.", "Sekolah memberikan penghargaan kepada siswa yang rajin dan berprestasi.", hskLevel = 5),
-                        Word("w114_8", "梨", "lí", "Buah pir", "Kata Benda", "秋天刚摘下来的梨又脆又甜。", "Qiūtiān gāng zhāi xiàlái de lí yòu cuì yòu tián.", "Buah pir musim gugur ini sangat segar, renyah, dan manis.", hskLevel = 5)
+                        Word("w114_4", "爱护", "àihù", "Merawat dengan baik", "Kosakata", "请爱护公园花草。", "Qǐng àihù gōngyuán huācǎo.", "Tolong rawat tanaman di taman."),
+                        Word("w114_5", "珍惜", "zhēnxī", "Menghargai / menjaga", "Kosakata", "小宝宝是爸爸妈妈的宝贝。", "Xiǎobǎobao shì bàba māma de bǎobèi.", "Bayi kecil adalah buah hati ayah dan ibu."),
+                        Word("w114_6", "宝贝", "bǎobèi", "Buah hati / pusaka", "Kosakata", "小宝宝是爸爸妈妈的宝贝。", "Xiǎobǎobao shì bàba māma de bǎobèi.", "Bayi kecil adalah buah hati ayah dan ibu.")
                     ),
                     exercises = bab114Stage2Part1Exercises,
                     exercisesPart1 = bab114Stage2Part1Exercises,
@@ -848,14 +1137,12 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                 ),
                 Lesson(
                     id = "u114_l3",
-                    title = "Tanggung Jawab, Landasan & Kemampuan",
-                    subtitle = "Kosakata 赔, 凭, 凭借, dan 贴",
-                    grammarNote = "Tanggung jawab & bukti: 赔 (péi - mengganti rugi), 凭 (píng - berdasarkan/tunjukkan), 凭借 (píngjiè - mengandalkan), 贴 (tiē - menempelkan).",
+                    title = "Kepercayaan & Kredibilitas",
+                    subtitle = "Kosakata 信任, 信用",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 信任, 信用.",
                     newWords = listOf(
-                        Word("w114_9", "赔", "péi", "Mengganti rugi", "Kata Kerja", "不小心弄坏别人东西，应该主动赔。", "Bù xiǎoxīn nònghuài biérén dōngxi, yīnggāi zhǔdòng péi.", "Jika tidak sengaja memecahkan barang orang, kita harus bertanggung jawab menggantinya.", hskLevel = 5),
-                        Word("w114_10", "凭", "píng", "Berdasarkan / tunjukkan", "Kata Depan", "学生凭学生证可以购买半价门票。", "Xuésheng píng xuéshengzhèng kěyǐ gòumǎi bànjià ménpiào.", "Siswa dapat membeli tiket setengah harga dengan menunjukkan kartu pelajar.", hskLevel = 5),
-                        Word("w114_11", "凭借", "píngjiè", "Mengandalkan", "Kata Kerja", "他凭借多年的坚持，终于赢得金牌。", "Tā píngjiè duōnián de jiānchí, zhōngyú yíngdé jīnpái.", "Dengan mengandalkan ketekunan, ia akhirnya meraih medali emas.", hskLevel = 5),
-                        Word("w114_12", "贴", "tiē", "Menempelkan", "Kata Kerja", "春节前，家家户户都在门上贴红春联。", "Chūnjié qián, jiājiāhùhù dōu zài ménshang tiē hóng chūnlián.", "Menjelang Tahun Baru Imlek, semua keluarga menempelkan kuplet merah di pintu.", hskLevel = 5)
+                        Word("w114_7", "信任", "xìnrèn", "Mempercayai", "Kosakata", "我非常信任你。", "Wǒ fēicháng xìnrèn nǐ.", "Aku sangat mempercayaimu."),
+                        Word("w114_8", "信用", "xìnyòng", "Kredibilitas / kredit", "Kosakata", "谢谢大家对我的信任。", "Xièxie dàjiā duì wǒde xìnrèn.", "Terima kasih atas kepercayaan semuanya kepadaku.")
                     ),
                     exercises = bab114Stage3Part1Exercises,
                     exercisesPart1 = bab114Stage3Part1Exercises,
@@ -863,14 +1150,13 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                 ),
                 Lesson(
                     id = "u114_l4",
-                    title = "Simpati, Keterkaitan & Kepercayaan",
-                    subtitle = "Kosakata 同情, 相关, 信任, dan 信用",
-                    grammarNote = "Empati & integritas: 同情 (tóngqíng - bersimpati), 相关 (xiāngguān - berkaitan), 信任 (xìnrèn - mempercayai), 信用 (xìnyòng - kredibilitas).",
+                    title = "Sandaran & Mengandalkan",
+                    subtitle = "Kosakata 依靠, 凭, 凭借",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 依靠, 凭, 凭借.",
                     newWords = listOf(
-                        Word("w114_13", "同情", "tóngqíng", "Bersimpati", "Kata Kerja", "听闻他的遭遇，大家都非常同情。", "Tīngwén tā de zāoyù, dàjiā dōu fēicháng tóngqíng.", "Mendengar musibah yang dialaminya, semua orang merasa sangat bersimpati.", hskLevel = 5),
-                        Word("w114_14", "相关", "xiāngguān", "Berkaitan / relevan", "Kata Kerja", "明天面试前，请准备好所有相关资料。", "Míngtiān miànshì qián, qǐng zhǔnbèi hǎo suǒyǒu xiāngguān zīliào.", "Silakan siapkan seluruh dokumen terkait sebelum wawancara besok.", hskLevel = 5),
-                        Word("w114_15", "信任", "xìnrèn", "Mempercayai", "Kata Kerja", "感谢你的信任，我一定认真完成任务。", "Gǎnxiè nǐ de xìnrèn, wǒ yídìng rènzhēn wánchéng rènwu.", "Terima kasih atas kepercayaanmu, saya pasti menuntaskan tugas ini.", hskLevel = 5),
-                        Word("w114_16", "信用", "xìnyòng", "Kredibilitas / kredit", "Kata Benda", "做生意讲信用是最宝贵的财富。", "Zuòshēngyi jiǎng xìnyòng shì zuì bǎoguì de cáifù.", "Dalam berbisnis, menjaga kredibilitas adalah aset paling berharga.", hskLevel = 5)
+                        Word("w114_9", "依靠", "yīkào", "Bergantung / sandaran", "Kosakata", "请凭票入场。", "Qǐng píng piào rùchǎng.", "Silakan masuk dengan menunjukkan tiket."),
+                        Word("w114_10", "凭", "píng", "Berdasarkan / mengandalkan", "Kosakata", "她凭借努力考上了大学。", "Tā píngjiè nǔlì kǎoshàng le dàxué.", "Dia masuk universitas dengan mengandalkan kerja keras."),
+                        Word("w114_11", "凭借", "píngjiè", "Mengandalkan", "Kosakata", "她凭借努力考上了大学。", "Tā píngjiè nǔlì kǎoshàng le dàxué.", "Dia masuk universitas dengan mengandalkan kerja keras.")
                     ),
                     exercises = bab114Stage4Part1Exercises,
                     exercisesPart1 = bab114Stage4Part1Exercises,
@@ -878,18 +1164,56 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                 ),
                 Lesson(
                     id = "u114_l5",
-                    title = "Landasan, Sandaran, Menghargai & Memandu",
-                    subtitle = "Kosakata 依据, 依靠, 珍惜, dan 主持",
-                    grammarNote = "Kemandirian & kepemimpinan: 依据 (yījù - dasar/berdasarkan), 依靠 (yīkào - sandaran/andalkan), 珍惜 (zhēnxī - menghargai), 主持 (zhǔchí - memandu acara).",
+                    title = "Dasar & Keterkaitan",
+                    subtitle = "Kosakata 依据, 相关",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 依据, 相关.",
                     newWords = listOf(
-                        Word("w114_17", "依据", "yījù", "Dasar / berdasarkan", "Kata Benda", "这项决定是依据准确调查结果做出的。", "Zhèxiàng juédìng shì yījù zhǔnquè diàochá jiéguǒ zuòchū de.", "Keputusan ini dibuat berdasarkan hasil survei yang akurat.", hskLevel = 5),
-                        Word("w114_18", "依靠", "yīkào", "Bergantung / sandaran", "Kata Kerja", "年轻人要学会独立，依靠自己努力。", "Niánqīngrén yào xuéhuì dúlì, yīkào zìjǐ nǔlì.", "Pemuda harus belajar mandiri dan mengandalkan usaha sendiri.", hskLevel = 5),
-                        Word("w114_19", "珍惜", "zhēnxī", "Menghargai / menjaga", "Kata Kerja", "我们应该珍惜宝贵的时间与友谊。", "Wǒmen yīnggāi zhēnxī bǎoguì de shíjiān yǔ yǒuyì.", "Kita harus menghargai setiap menit waktu belajar dan persahabatan.", hskLevel = 5),
-                        Word("w114_20", "主持", "zhǔchí", "Memandu acara / memimpin", "Kata Kerja", "今晚由她负责主持学校的周年晚会。", "Jīnwǎn yóu tā fùzé zhǔchí xuéxiào de zhōunián wǎnhuì.", "Malam ini ia dipercaya memandu acara perayaan tahunan kampus.", hskLevel = 5)
+                        Word("w114_12", "依据", "yījù", "Dasar / berdasarkan", "Kosakata", "这话有依据吗？", "Zhè huà yǒu yījù ma?", "Apakah perkataan ini ada dasarnya?"),
+                        Word("w114_13", "相关", "xiāngguān", "Berkaitan / relevan", "Kosakata", "请准备好所有相关的材料。", "Qǐng zhǔnbèihǎo suǒyǒu xiāngguān de cáiliào.", "Tolong siapkan semua dokumen yang berkaitan.")
                     ),
                     exercises = bab114Stage5Part1Exercises,
                     exercisesPart1 = bab114Stage5Part1Exercises,
                     exercisesPart2 = bab114Stage5Part2Exercises
+                ),
+                Lesson(
+                    id = "u114_l6",
+                    title = "Apresiasi, Acara & Semangat",
+                    subtitle = "Kosakata 奖励, 主持, 鼓",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 奖励, 主持, 鼓.",
+                    newWords = listOf(
+                        Word("w114_14", "奖励", "jiǎnglì", "Memberi penghargaan", "Kosakata", "老师奖励了我。", "Lǎoshī jiǎnglì le wǒ.", "Guru memberiku penghargaan."),
+                        Word("w114_15", "主持", "zhǔchí", "Memandu acara / memimpin", "Kosakata", "今天晚会由姐姐来主持。", "Jīntiān wǎnhuì yóu jiějie lái zhǔchí.", "Acara malam hari ini dipandu oleh kakak perempuan."),
+                        Word("w114_16", "鼓", "gǔ", "Genderang / mendorong", "Kosakata", "今天晚会由姐姐来主持。", "Jīntiān wǎnhuì yóu jiějie lái zhǔchí.", "Acara malam hari ini dipandu oleh kakak perempuan.")
+                    ),
+                    exercises = bab114Stage6Part1Exercises,
+                    exercisesPart1 = bab114Stage6Part1Exercises,
+                    exercisesPart2 = bab114Stage6Part2Exercises
+                ),
+                Lesson(
+                    id = "u114_l7",
+                    title = "Ganti Rugi & Penutupan",
+                    subtitle = "Kosakata 赔, 关闭",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 赔, 关闭.",
+                    newWords = listOf(
+                        Word("w114_17", "赔", "péi", "Mengganti rugi", "Kosakata", "商店已经关闭了。", "Shāngdiàn yǐjīng guānbì le.", "Toko sudah tutup."),
+                        Word("w114_18", "关闭", "guānbì", "Menutup", "Kosakata", "离开房间前请关闭电脑。", "Líkāi fángjiān qián qǐng guānbì diànnǎo.", "Sebelum meninggalkan ruangan harap matikan komputer.")
+                    ),
+                    exercises = bab114Stage7Part1Exercises,
+                    exercisesPart1 = bab114Stage7Part1Exercises,
+                    exercisesPart2 = bab114Stage7Part2Exercises
+                ),
+                Lesson(
+                    id = "u114_l8",
+                    title = "Buah Pir & Menempelkan",
+                    subtitle = "Kosakata 梨, 贴",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 梨, 贴.",
+                    newWords = listOf(
+                        Word("w114_19", "梨", "lí", "Buah pir", "Kosakata", "这个梨很甜。", "Zhè ge lí hěn tián.", "Buah pir ini sangat manis."),
+                        Word("w114_20", "贴", "tiē", "Menempelkan", "Kosakata", "妈妈买了很多新鲜梨。", "Māma mǎi le hěnduō xīnxiān lí.", "Ibu membeli banyak buah pir segar.")
+                    ),
+                    exercises = bab114Stage8Part1Exercises,
+                    exercisesPart1 = bab114Stage8Part1Exercises,
+                    exercisesPart2 = bab114Stage8Part2Exercises
                 )
             )
         ),
@@ -903,25 +1227,27 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
             level = "Level 115 (HSK 5)",
             story = LearningRepository.stories.first(),
             nodes = listOf(
-                PathNode("u115_n1", "Garpu, Panjang, Jeruk & Gaya", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u115_l1"),
-                PathNode("u115_n2", "Jeruk, Lebar, Bel & Pria", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u115_l2"),
-                PathNode("u115_n3", "Kipas, Tipe, Ajukan & Wakili", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u115_l3"),
-                PathNode("u115_n4", "Kelinci, Pola Pikir & Citra", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u115_l4"),
-                PathNode("u115_n5", "Model, Batas, Bambu & Cegah", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u115_l5"),
-                PathNode("u115_n6", "Kuis Cerita Bab 115", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u115_l1"),
-                PathNode("u115_n7", "Review & Checkpoint Bab 115", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u115_l1")
+                PathNode("u115_n1", "Gaya & Model Khas", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u115_l1"),
+                PathNode("u115_n2", "Sikap Mental & Citra Diri", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u115_l2"),
+                PathNode("u115_n3", "Ukuran Panjang & Lebar", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u115_l3"),
+                PathNode("u115_n4", "Berhenti & Mencegah", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u115_l4"),
+                PathNode("u115_n5", "Menyerahkan & Mewakili", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u115_l5"),
+                PathNode("u115_n6", "Buah Jeruk & Bambu", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u115_l6"),
+                PathNode("u115_n7", "Hewan Kelinci & Bebek", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u115_l7"),
+                PathNode("u115_n8", "Benda Sehari-hari", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u115_l8"),
+                PathNode("u115_n9", "Kuis Cerita Bab 115", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u115_l1"),
+                PathNode("u115_n10", "Review & Checkpoint Bab 115", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u115_l1")
             ),
             lessons = listOf(
                 Lesson(
                     id = "u115_l1",
-                    title = "Tata Meja, Ukuran & Gaya Khas",
-                    subtitle = "Kosakata 叉子, 长度, 橙子, dan 风格",
-                    grammarNote = "Gaya hidup & ukuran: 叉子 (chāzi - garpu), 长度 (chángdù - ukuran panjang), 橙子 (chéngzi - jeruk manis), 风格 (fēnggé - gaya khas).",
+                    title = "Gaya & Model Khas",
+                    subtitle = "Kosakata 风格, 样式, 式",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 风格, 样式, 式.",
                     newWords = listOf(
-                        Word("w115_1", "叉子", "chāzi", "Garpu", "Kata Benda", "吃西餐时我们习惯用刀和叉子。", "Chī xīcān shí wǒmen xíguàn yòng dāo hé chāzi.", "Saat makan hidangan Barat kita terbiasa memakai pisau dan garpu.", hskLevel = 5),
-                        Word("w115_2", "长度", "chángdù", "Ukuran panjang", "Kata Benda", "请先量一下这张桌子的长度。", "Qǐng xiān liáng yíxià zhè zhāng zhuōzi de chángdù.", "Tolong ukur dulu panjang meja ini.", hskLevel = 5),
-                        Word("w115_3", "橙子", "chéngzi", "Jeruk manis", "Kata Benda", "这个季节的橙子又甜又多汁。", "Zhège jìjié de chéngzi yòu tián yòu duōzhī.", "Jeruk manis musim ini sangat manis dan berair.", hskLevel = 5),
-                        Word("w115_4", "风格", "fēnggé", "Gaya khas", "Kata Benda", "这家咖啡馆的装修风格非常独特。", "Zhè jiā kāfēiguǎn de zhuāngxiū fēnggé fēicháng dútè.", "Gaya dekorasi kafe ini sangat unik.", hskLevel = 5)
+                        Word("w115_1", "风格", "fēnggé", "Gaya khas", "Kosakata", "我喜欢这种风格。", "Wǒ xǐhuan zhèzhǒng fēnggé.", "Aku suka gaya seperti ini."),
+                        Word("w115_2", "样式", "yàngshì", "Model / corak", "Kosakata", "我们很喜欢吃中式早饭。", "Wǒmen hěn xǐhuan chī Zhōngshì zǎofàn.", "Kami sangat suka makan sarapan bergaya Tiongkok."),
+                        Word("w115_3", "式", "shì", "Gaya / tipe", "Kosakata", "我们很喜欢吃中式早饭。", "Wǒmen hěn xǐhuan chī Zhōngshì zǎofàn.", "Kami sangat suka makan sarapan bergaya Tiongkok.")
                     ),
                     exercises = bab115Stage1Part1Exercises,
                     exercisesPart1 = bab115Stage1Part1Exercises,
@@ -929,14 +1255,13 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                 ),
                 Lesson(
                     id = "u115_l2",
-                    title = "Keseharian, Dimensi & Sosok Sosial",
-                    subtitle = "Kosakata 橘子, 宽度, 铃, dan 男子",
-                    grammarNote = "Observasi keseharian: 橘子 (júzi - jeruk mandarin), 宽度 (kuāndù - ukuran lebar), 铃 (líng - bel/lonceng), 男子 (nánzǐ - pria/laki-laki).",
+                    title = "Sikap Mental & Citra Diri",
+                    subtitle = "Kosakata 心态, 形象, 男子",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 心态, 形象, 男子.",
                     newWords = listOf(
-                        Word("w115_5", "橘子", "júzi", "Jeruk mandarin", "Kata Benda", "秋天到了，市场上摆满了橘子。", "Qiūtiān dào le, shìchǎng shang bǎimǎn le júzi.", "Musim gugur tiba, pasar dipenuhi jeruk mandarin.", hskLevel = 5),
-                        Word("w115_6", "宽度", "kuāndù", "Ukuran lebar", "Kata Benda", "这条新公路的宽度超过二十米。", "Zhè tiáo xīn gōnglù de kuāndù chāoguò èrshí mǐ.", "Lebar jalan raya baru ini melebihi dua puluh meter.", hskLevel = 5),
-                        Word("w115_7", "铃", "líng", "Bel / lonceng", "Kata Benda", "下课铃刚响，教室里就热闹起来。", "Xiàkè líng gāng xiǎng, jiàoshì lǐ jiù rènao qǐlái.", "Begitu bel pulang berbunyi, ruang kelas langsung menjadi ramai.", hskLevel = 5),
-                        Word("w115_8", "男子", "nánzǐ", "Pria / laki-laki", "Kata Benda", "那位热心的男子主动帮老人提行李。", "Nàwèi rèxīn de nánzǐ zhǔdòng bāng lǎorén tí xíngli.", "Pria berhati hangat itu berinisiatif membantu lansia mengangkat koper.", hskLevel = 5)
+                        Word("w115_4", "心态", "xīntài", "Pola pikir / sikap mental", "Kosakata", "要保持好心态。", "Yào bǎochí hǎo xīntài.", "Harus menjaga pola pikir yang baik."),
+                        Word("w115_5", "形象", "xíngxiàng", "Citra / sosok", "Kosakata", "那位男子是我们新邻居。", "Nàwèi nánzǐ shì wǒmen xīn línjū.", "Pria itu adalah tetangga baru kami."),
+                        Word("w115_6", "男子", "nánzǐ", "Pria / laki-laki", "Kosakata", "那位男子是我们新邻居。", "Nàwèi nánzǐ shì wǒmen xīn línjū.", "Pria itu adalah tetangga baru kami.")
                     ),
                     exercises = bab115Stage2Part1Exercises,
                     exercisesPart1 = bab115Stage2Part1Exercises,
@@ -944,14 +1269,12 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                 ),
                 Lesson(
                     id = "u115_l3",
-                    title = "Corak Tradisi, Pengajuan & Perwakilan",
-                    subtitle = "Kosakata 扇子, 式, 提交, dan 替",
-                    grammarNote = "Etika & administrasi: 扇子 (shànzi - kipas tangan), 式 (shì - akhiran gaya/tipe seperti 中式), 提交 (tíjiāo - menyerahkan), 替 (tì - menggantikan/mewakili).",
+                    title = "Ukuran Panjang & Lebar",
+                    subtitle = "Kosakata 长度, 宽度",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 长度, 宽度.",
                     newWords = listOf(
-                        Word("w115_9", "扇子", "shànzi", "Kipas tangan", "Kata Benda", "夏天乘凉时爷爷喜欢拿着一把扇子。", "Xiàtiān chéngliáng shí yéye xǐhuan názhe yì bǎ shànzi.", "Saat mencari sejuk di musim panas, kakek suka memegang kipas tangan.", hskLevel = 5),
-                        Word("w115_10", "式", "shì", "Gaya / tipe", "Akhiran", "这座酒店融合了中式与现代建筑特色。", "Zhè zuò jiǔdiàn rónghé le Zhōngshì yǔ xiàndài jiànzhù tèsè.", "Hotel ini memadukan ciri arsitektur bergaya Tionghoa dan modern.", hskLevel = 5),
-                        Word("w115_11", "提交", "tíjiāo", "Menyerahkan / mengajukan", "Kata Kerja", "请在周五下午之前提交项目报告。", "Qǐng zài zhōuwǔ xiàwǔ zhīqián tíjiāo xiàngmù bàogào.", "Harap menyerahkan laporan proyek sebelum Jumat sore.", hskLevel = 5),
-                        Word("w115_12", "替", "tì", "Menggantikan / mewakili", "Kata Depan", "你今天生病了，我替你去开会吧。", "Nǐ jīntiān shēngbìng le, wǒ tì nǐ qù kāihuì ba.", "Kamu sakit hari ini, biar saya menggantikanmu pergi rapat.", hskLevel = 5)
+                        Word("w115_7", "长度", "chángdù", "Ukuran panjang", "Kosakata", "这桌子长度两米。", "Zhè zhuōzi chángdù liǎng mǐ.", "Panjang meja ini dua meter."),
+                        Word("w115_8", "宽度", "kuāndù", "Ukuran lebar", "Kosakata", "这条路的宽度够两辆车。", "Zhètiáolù de kuāndù gòu liǎngliàng chē.", "Lebar jalan ini cukup untuk dua mobil.")
                     ),
                     exercises = bab115Stage3Part1Exercises,
                     exercisesPart1 = bab115Stage3Part1Exercises,
@@ -959,14 +1282,12 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                 ),
                 Lesson(
                     id = "u115_l4",
-                    title = "Pola Pikir, Citra Diri & Fauna Dekat",
-                    subtitle = "Kosakata 兔子, 心态, 形象, dan 鸭子",
-                    grammarNote = "Sikap & reputasi: 兔子 (tùzi - kelinci), 心态 (xīntài - pola pikir), 形象 (xíngxiàng - citra/sosok), 鸭子 (yāzi - bebek).",
+                    title = "Berhenti & Mencegah",
+                    subtitle = "Kosakata 止, 阻止",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 止, 阻止.",
                     newWords = listOf(
-                        Word("w115_13", "兔子", "tùzi", "Kelinci", "Kata Benda", "那只白色的小兔子正在草地上吃萝卜。", "Nà zhī báisè de xiǎo tùzi zhèngzài cǎodì shang chī luóbo.", "Kelinci kecil berwarna putih itu sedang makan wortel di padang rumput.", hskLevel = 5),
-                        Word("w115_14", "心态", "xīntài", "Pola pikir / sikap mental", "Kata Benda", "面对挑战时保持乐观心态非常重要。", "Miànduì tiǎozhàn shí bǎochí lèguān xīntài fēicháng zhòngyào.", "Saat menghadapi tantangan, menjaga pola pikir optimis sangat penting.", hskLevel = 5),
-                        Word("w115_15", "形象", "xíngxiàng", "Citra / sosok", "Kata Benda", "良好的职业形象能赢得客户的信赖。", "Liánghǎo de zhíyè xíngxiàng néng yíngdé kèhù de xìnlài.", "Citra profesional yang baik dapat memenangkan kepercayaan klien.", hskLevel = 5),
-                        Word("w115_16", "鸭子", "yāzi", "Bebek", "Kata Benda", "几只鸭子正在清澈的湖面上自由游泳。", "Jǐ zhī yāzi zhèngzài qīngchè de húmiàn shang zìyóu yóuyǒng.", "Beberapa ekor bebek sedang berenang bebas di permukaan danau yang jernih.", hskLevel = 5)
+                        Word("w115_9", "止", "zhǐ", "Berhenti / batas", "Kosakata", "快阻止他！", "Kuài zǔzhǐ tā!", "Cepat hentikan dia!"),
+                        Word("w115_10", "阻止", "zǔzhǐ", "Mencegah / menghentikan", "Kosakata", "谁都不能阻止我学习。", "Shéi dōu bùnéng zǔzhǐ wǒ xuéxí.", "Siapa pun tidak bisa menghalangiku belajar.")
                     ),
                     exercises = bab115Stage4Part1Exercises,
                     exercisesPart1 = bab115Stage4Part1Exercises,
@@ -974,18 +1295,57 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                 ),
                 Lesson(
                     id = "u115_l5",
-                    title = "Model Tren, Batas, Bambu & Pencegahan",
-                    subtitle = "Kosakata 样式, 止, 竹子, dan 阻止",
-                    grammarNote = "Estetika & pengendalian: 样式 (yàngshì - model/corak), 止 (zhǐ - berhenti/batas seperti 为止), 竹子 (zhúzi - bambu), 阻止 (zǔzhǐ - mencegah/menghentikan).",
+                    title = "Menyerahkan & Mewakili",
+                    subtitle = "Kosakata 提交, 替",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 提交, 替.",
                     newWords = listOf(
-                        Word("w115_17", "样式", "yàngshì", "Model / corak", "Kata Benda", "这批新款服装的样式非常新颖时尚。", "Zhè pī xīnkuǎn fúzhuāng de yàngshì fēicháng xīnyǐng shíshàng.", "Model koleksi pakaian terbaru ini sangat segar dan modis.", hskLevel = 5),
-                        Word("w115_18", "止", "zhǐ", "Berhenti / batas", "Kata Kerja", "目前为止所有筹备工作都进展顺利。", "Mùqián wéizhǐ suǒyǒu chóubèi gōngzuò dōu jìnzhǎn shùnlì.", "Hingga saat ini seluruh pekerjaan persiapan berjalan lancar.", hskLevel = 5),
-                        Word("w115_19", "竹子", "zhúzi", "Bambu", "Kata Benda", "山坡上种满了翠绿挺拔的竹子。", "Shānpō shang zhòngmǎn le cuìlǜ tǐngbá de zhúzi.", "Di lereng bukit ditanami penuh bambu yang hijau zamrud dan tegak.", hskLevel = 5),
-                        Word("w115_20", "阻止", "zǔzhǐ", "Mencegah / menghentikan", "Kata Kerja", "保安及时阻止了这起危险事故的发生。", "Bǎoān jíshí zǔzhǐ le zhè qǐ wēixiǎn shìgù de fāshēng.", "Petugas keamanan tepat waktu mencegah terjadinya kecelakaan berbahaya ini.", hskLevel = 5)
+                        Word("w115_11", "提交", "tíjiāo", "Menyerahkan / mengajukan", "Kosakata", "请明天提交作业。", "Qǐng míngtiān tíjiāo zuòyè.", "Harap serahkan tugas besok."),
+                        Word("w115_12", "替", "tì", "Menggantikan / mewakili", "Kosakata", "请替我向父母问好。", "Qǐng tì wǒ xiàng fùmǔ wènhǎo.", "Tolong sampaikan salamku kepada orang tua.")
                     ),
                     exercises = bab115Stage5Part1Exercises,
                     exercisesPart1 = bab115Stage5Part1Exercises,
                     exercisesPart2 = bab115Stage5Part2Exercises
+                ),
+                Lesson(
+                    id = "u115_l6",
+                    title = "Buah Jeruk & Bambu",
+                    subtitle = "Kosakata 橙子, 橘子, 竹子",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 橙子, 橘子, 竹子.",
+                    newWords = listOf(
+                        Word("w115_13", "橙子", "chéngzi", "Jeruk manis", "Kosakata", "橙子非常甜。", "Chéngzi fēicháng tián.", "Jeruk manisnya sangat manis."),
+                        Word("w115_14", "橘子", "júzi", "Jeruk mandarin", "Kosakata", "秋天的橘子又甜又好吃。", "Qiūtiān de júzi yòutián yòu hǎochī.", "Jeruk mandarin musim gugur manis dan lezat."),
+                        Word("w115_15", "竹子", "zhúzi", "Bambu", "Kosakata", "秋天的橘子又甜又好吃。", "Qiūtiān de júzi yòutián yòu hǎochī.", "Jeruk mandarin musim gugur manis dan lezat.")
+                    ),
+                    exercises = bab115Stage6Part1Exercises,
+                    exercisesPart1 = bab115Stage6Part1Exercises,
+                    exercisesPart2 = bab115Stage6Part2Exercises
+                ),
+                Lesson(
+                    id = "u115_l7",
+                    title = "Hewan Kelinci & Bebek",
+                    subtitle = "Kosakata 兔子, 鸭子",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 兔子, 鸭子.",
+                    newWords = listOf(
+                        Word("w115_16", "兔子", "tùzi", "Kelinci", "Kosakata", "小白兔子很可爱。", "Xiǎobái tùzi hěn kě'ài.", "Kelinci putih kecil sangat lucu."),
+                        Word("w115_17", "鸭子", "yāzi", "Bebek", "Kosakata", "几只鸭子在河里快乐游泳。", "Jǐzhī yāzi zài hélǐ kuàilè yóuyǒng.", "Beberapa ekor bebek berenang riang di sungai.")
+                    ),
+                    exercises = bab115Stage7Part1Exercises,
+                    exercisesPart1 = bab115Stage7Part1Exercises,
+                    exercisesPart2 = bab115Stage7Part2Exercises
+                ),
+                Lesson(
+                    id = "u115_l8",
+                    title = "Benda Sehari-hari",
+                    subtitle = "Kosakata 叉子, 扇子, 铃",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 叉子, 扇子, 铃.",
+                    newWords = listOf(
+                        Word("w115_18", "叉子", "chāzi", "Garpu", "Kosakata", "我用叉子吃面。", "Wǒ yòng chāzi chī miàn.", "Aku makan mi pakai garpu."),
+                        Word("w115_19", "扇子", "shànzi", "Kipas tangan", "Kosakata", "夏天奶奶喜欢拿着扇子。", "Xiàtiān nǎinai xǐhuan ná zhe shànzi.", "Di musim panas nenek suka memegang kipas tangan."),
+                        Word("w115_20", "铃", "líng", "Bel / lonceng", "Kosakata", "夏天奶奶喜欢拿着扇子。", "Xiàtiān nǎinai xǐhuan ná zhe shànzi.", "Di musim panas nenek suka memegang kipas tangan.")
+                    ),
+                    exercises = bab115Stage8Part1Exercises,
+                    exercisesPart1 = bab115Stage8Part1Exercises,
+                    exercisesPart2 = bab115Stage8Part2Exercises
                 )
             )
         ),
@@ -999,25 +1359,27 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
             level = "Level 116 (HSK 5)",
             story = LearningRepository.stories.first(),
             nodes = listOf(
-                PathNode("u116_n1", "Bangsal, Jendela & Hunian", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u116_l1"),
-                PathNode("u116_n2", "Gudang, Interior & Ruang Baca", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u116_l2"),
-                PathNode("u116_n3", "Kamar Tidur, Jas & Balkon", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u116_l3"),
-                PathNode("u116_n4", "Kantor Pos, Hunian & Inap", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u116_l4"),
-                PathNode("u116_n5", "Alamat, Dekorasi & Sewa", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u116_l5"),
-                PathNode("u116_n6", "Kuis Cerita Bab 116", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u116_l1"),
-                PathNode("u116_n7", "Review & Checkpoint Bab 116", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u116_l1")
+                PathNode("u116_n1", "Rumah dan Hunian", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u116_l1"),
+                PathNode("u116_n2", "Penginapan dan Alamat", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u116_l2"),
+                PathNode("u116_n3", "Ruangan dalam Rumah", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u116_l3"),
+                PathNode("u116_n4", "Bagian dan Isi Bangunan", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u116_l4"),
+                PathNode("u116_n5", "Dekorasi dan Renovasi", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u116_l5"),
+                PathNode("u116_n6", "Fasilitas dan Gudang", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u116_l6"),
+                PathNode("u116_n7", "Kantor Pos dan Cakupan", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u116_l7"),
+                PathNode("u116_n8", "Jas dan Waktu Malam", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u116_l8"),
+                PathNode("u116_n9", "Kuis Cerita Bab 116", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u116_l1"),
+                PathNode("u116_n10", "Review & Checkpoint Bab 116", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u116_l1")
             ),
             lessons = listOf(
                 Lesson(
                     id = "u116_l1",
-                    title = "Ruang Rawat, Jendela & Tempat Tinggal",
-                    subtitle = "Kosakata 病房, 窗台, 房屋, dan 居住",
-                    grammarNote = "Ruang & bermukim: 病房 (bìngfáng - ruang rawat), 窗台 (chuāngtái - ambang jendela), 房屋 (fángwū - rumah/bangunan), 居住 (jūzhù - tinggal/bermukim).",
+                    title = "Rumah dan Hunian",
+                    subtitle = "Kosakata 房屋, 住房, 居住",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 房屋, 住房, 居住.",
                     newWords = listOf(
-                        Word("w116_1", "病房", "bìngfáng", "Ruang rawat / bangsal", "Kata Benda", "医院的病房里非常安静整洁。", "Yīyuàn de bìngfáng lǐ fēicháng ānjìng zhěngjié.", "Di dalam ruang rawat rumah sakit sangat tenang dan rapi.", hskLevel = 5),
-                        Word("w116_2", "窗台", "chuāngtái", "Ambang jendela", "Kata Benda", "妈妈在窗台上摆了几盆鲜花。", "Māma zài chuāngtái shang bǎi le jǐ pén xiānhuā.", "Ibu meletakkan beberapa pot bunga segar di atas ambang jendela.", hskLevel = 5),
-                        Word("w116_3", "房屋", "fángwū", "Rumah / bangunan", "Kata Benda", "这片社区的房屋设计既实用又美观。", "Zhè piàn shèqū de fángwū shèjì jì shíyòng yòu měiguān.", "Desain bangunan rumah di kawasan ini fungsional sekaligus indah.", hskLevel = 5),
-                        Word("w116_4", "居住", "jūzhù", "Tinggal / bermukim", "Kata Kerja", "他们一家在这座海滨城市居住了十年。", "Tāmen yìjiā zài zhè zuò hǎibīn chéngshì jūzhù le shí nián.", "Keluarga mereka telah bermukim di kota pesisir ini selama sepuluh tahun.", hskLevel = 5)
+                        Word("w116_1", "房屋", "fángwū", "Rumah / bangunan", "Kosakata", "这里房屋很新。", "Zhèlǐ fángwū hěn xīn.", "Rumah-rumah di sini sangat baru."),
+                        Word("w116_2", "住房", "zhùfáng", "Hunian / perumahan", "Kosakata", "这套住房很大很舒服。", "Zhè tào zhùfáng hěndà hěn shūfu.", "Hunian ini sangat besar dan nyaman."),
+                        Word("w116_3", "居住", "jūzhù", "Tinggal / bermukim", "Kosakata", "这套住房很大很舒服。", "Zhè tào zhùfáng hěndà hěn shūfu.", "Hunian ini sangat besar dan nyaman.")
                     ),
                     exercises = bab116Stage1Part1Exercises,
                     exercisesPart1 = bab116Stage1Part1Exercises,
@@ -1025,14 +1387,13 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                 ),
                 Lesson(
                     id = "u116_l2",
-                    title = "Gudang, Bagian Dalam, Dinding & Ruang Baca",
-                    subtitle = "Kosakata 库, 内部, 墙, dan 书房",
-                    grammarNote = "Struktur ruang dalam: 库 (kù - gudang/penyimpanan), 内部 (nèibù - bagian dalam), 墙 (qiáng - dinding), 书房 (shūfáng - ruang baca/kerja).",
+                    title = "Penginapan dan Alamat",
+                    subtitle = "Kosakata 住宿, 住址, 租金",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 住宿, 住址, 租金.",
                     newWords = listOf(
-                        Word("w116_5", "库", "kù", "Gudang / penyimpanan", "Kata Benda", "这批新货物已经整齐存入仓库库房。", "Zhè pī xīn huòwù yǐjīng zhěngqí cúnrù cāngkù kùfáng.", "Kiriman barang baru ini sudah disimpan rapi ke dalam gudang.", hskLevel = 5),
-                        Word("w116_6", "内部", "nèibù", "Bagian dalam / internal", "Kata Benda", "这座建筑的内部结构非常宽敞明亮。", "Zhè zuò jiànzhù de nèibù jiégòu fēicháng kuānchǎng míngliàng.", "Struktur bagian dalam bangunan ini sangat luas dan terang.", hskLevel = 5),
-                        Word("w116_7", "墙", "qiáng", "Dinding / tembok", "Kata Benda", "客厅的白墙上挂着一幅风景画。", "Kètīng de bái qiáng shang guàzhe yì fú fēngjǐnghuà.", "Di dinding putih ruang tamu tergantung sebuah lukisan pemandangan.", hskLevel = 5),
-                        Word("w116_8", "书房", "shūfáng", "Ruang baca / kerja", "Kata Benda", "爸爸每天晚上都在书房里阅读和写作。", "Bàba měitiān wǎnshang dōu zài shūfáng lǐ yuèdú hé xiězuò.", "Ayah setiap malam membaca dan menulis di dalam ruang kerja.", hskLevel = 5)
+                        Word("w116_4", "住宿", "zhùsù", "Menginap / penginapan", "Kosakata", "请写你的住址。", "Qǐng xiě nǐde zhùzhǐ.", "Tolong tulis alamat tempat tinggalmu."),
+                        Word("w116_5", "住址", "zhùzhǐ", "Alamat tempat tinggal", "Kosakata", "我们明天在这家酒店住宿。", "Wǒmen míngtiān zài zhèjiā jiǔdiàn zhùsù.", "Besok kami menginap di hotel ini."),
+                        Word("w116_6", "租金", "zūjīn", "Uang sewa", "Kosakata", "我们明天在这家酒店住宿。", "Wǒmen míngtiān zài zhèjiā jiǔdiàn zhùsù.", "Besok kami menginap di hotel ini.")
                     ),
                     exercises = bab116Stage2Part1Exercises,
                     exercisesPart1 = bab116Stage2Part1Exercises,
@@ -1040,14 +1401,13 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                 ),
                 Lesson(
                     id = "u116_l3",
-                    title = "Kamar Tidur, Busana Formal, Balkon & Malam",
-                    subtitle = "Kosakata 卧室, 西装, 阳台, dan 夜间",
-                    grammarNote = "Ruang istirahat & suasana: 卧室 (wòshì - kamar tidur), 西装 (xīzhuāng - setelan jas), 阳台 (yángtái - balkon), 夜间 (yèjiān - malam hari).",
+                    title = "Ruangan dalam Rumah",
+                    subtitle = "Kosakata 卧室, 书房, 阳台",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 卧室, 书房, 阳台.",
                     newWords = listOf(
-                        Word("w116_9", "卧室", "wòshì", "Kamar tidur", "Kata Benda", "这间卧室朝南，每天早上都充满阳光。", "Zhè jiān wòshì cháonán, měitiān zǎoshang dōu chōngmǎn yángguāng.", "Kamar tidur ini menghadap selatan, setiap pagi dipenuhi sinar matahari.", hskLevel = 5),
-                        Word("w116_10", "西装", "xīzhuāng", "Setelan jas", "Kata Benda", "出席正式会议时他总是穿着笔挺的西装。", "Chūxí zhèngshì huìyì shí tā zǒngshì chuānzhe bǐtǐng de xīzhuāng.", "Saat menghadiri rapat formal, ia selalu mengenakan setelan jas yang rapi.", hskLevel = 5),
-                        Word("w116_11", "阳台", "yángtái", "Balkon", "Kata Benda", "周末早晨我喜欢在阳台上喝茶看风景。", "Zhōumò zǎochén wǒ xǐhuan zài yángtái shang hēchá kàn fēngjǐng.", "Pagi akhir pekan saya suka minum teh dan melihat pemandangan di balkon.", hskLevel = 5),
-                        Word("w116_12", "夜间", "yèjiān", "Malam hari", "Kata Benda", "夜间行车请注意安全并打开车灯。", "Yèjiān xíngchē qǐng zhùyì ānquán bìng dǎkāi chēdēng.", "Saat berkendara pada malam hari, harap perhatikan keselamatan dan nyalakan lampu mobil.", hskLevel = 5)
+                        Word("w116_7", "卧室", "wòshì", "Kamar tidur", "Kosakata", "我的卧室很干净。", "Wǒde wòshì hěn gānjìng.", "Kamar tidur saya sangat bersih."),
+                        Word("w116_8", "书房", "shūfáng", "Ruang baca / kerja", "Kosakata", "妈妈喜欢在阳台喝茶。", "Māma xǐhuan zài yángtái hē chá.", "Ibu suka minum teh di balkon."),
+                        Word("w116_9", "阳台", "yángtái", "Balkon", "Kosakata", "妈妈喜欢在阳台喝茶。", "Māma xǐhuan zài yángtái hē chá.", "Ibu suka minum teh di balkon.")
                     ),
                     exercises = bab116Stage3Part1Exercises,
                     exercisesPart1 = bab116Stage3Part1Exercises,
@@ -1055,14 +1415,13 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                 ),
                 Lesson(
                     id = "u116_l4",
-                    title = "Layanan Pos, Cakupan, Hunian & Penginapan",
-                    subtitle = "Kosakata 邮局, 在内, 住房, dan 住宿",
-                    grammarNote = "Fasilitas & akomodasi: 邮局 (yóujú - kantor pos), 在内 (zàinèi - termasuk di dalamnya), 住房 (zhùfáng - hunian), 住宿 (zhùsù - penginapan).",
+                    title = "Bagian dan Isi Bangunan",
+                    subtitle = "Kosakata 墙, 窗台, 内部",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 墙, 窗台, 内部.",
                     newWords = listOf(
-                        Word("w116_13", "邮局", "yóujú", "Kantor pos", "Kata Benda", "我下午要去邮局给家乡的父母寄包裹。", "Wǒ xiàwǔ yào qù yóujú gěi jiāxiāng de fùmǔ jì bāoguǒ.", "Sore ini saya mau pergi ke kantor pos untuk mengirim paket ke orang tua di kampung.", hskLevel = 5),
-                        Word("w116_14", "在内", "zàinèi", "Termasuk / di dalam", "Kata Benda", "包括早餐在内，这次旅行的费用很合理。", "Bāokuò zǎocān zàinèi, zhè cì lǚxíng de fèiyòng hěn hélǐ.", "Termasuk sarapan di dalamnya, biaya perjalanan kali ini sangat wajar.", hskLevel = 5),
-                        Word("w116_15", "住房", "zhùfáng", "Hunian / perumahan", "Kata Benda", "近年来城市居民的住房条件得到了明显改善。", "Jìnniánlái chéngshì jūmín de zhùfáng tiáojiàn dédào le míngxiǎn gǎishàn.", "Belakangan ini kondisi hunian warga kota mengalami perbaikan yang nyata.", hskLevel = 5),
-                        Word("w116_16", "住宿", "zhùsù", "Penginapan / menginap", "Kata Kerja", "主办方为远道而来的嘉宾安排了舒适的住宿。", "Zhǔbànfāng wèi yuǎndào'érlái de jiābīn ānpái le shūshì de zhùsù.", "Penyelenggara menyiapkan penginapan yang nyaman bagi tamu dari jauh.", hskLevel = 5)
+                        Word("w116_10", "墙", "qiáng", "Dinding / tembok", "Kosakata", "这面墙很白。", "Zhè miàn qiáng hěn bái.", "Dinding ini sangat putih."),
+                        Word("w116_11", "窗台", "chuāngtái", "Ambang jendela", "Kosakata", "这座房子的内部很漂亮。", "Zhèzuò fángzi de nèibù hěn piàoliang.", "Bagian dalam rumah ini sangat indah."),
+                        Word("w116_12", "内部", "nèibù", "Bagian dalam / internal", "Kosakata", "这座房子的内部很漂亮。", "Zhèzuò fángzi de nèibù hěn piàoliang.", "Bagian dalam rumah ini sangat indah.")
                     ),
                     exercises = bab116Stage4Part1Exercises,
                     exercisesPart1 = bab116Stage4Part1Exercises,
@@ -1070,18 +1429,55 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                 ),
                 Lesson(
                     id = "u116_l5",
-                    title = "Alamat, Dekorasi, Renovasi & Uang Sewa",
-                    subtitle = "Kosakata 住址, 装饰, 装修, dan 租金",
-                    grammarNote = "Menata & menyewa rumah: 住址 (zhùzhǐ - alamat tinggal), 装饰 (zhuāngshì - dekorasi), 装修 (zhuāngxiū - renovasi interior), 租金 (zūjīn - uang sewa).",
+                    title = "Dekorasi dan Renovasi",
+                    subtitle = "Kosakata 装饰, 装修",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 装饰, 装修.",
                     newWords = listOf(
-                        Word("w116_17", "住址", "zhùzhǐ", "Alamat tinggal", "Kata Benda", "请在表格上清楚填写您的家庭住址。", "Qǐng zài biǎogé shang qīngchu tiánxiě nín de jiātíng zhùzhǐ.", "Silakan tulis dengan jelas alamat tinggal rumah Anda pada formulir.", hskLevel = 5),
-                        Word("w116_18", "装饰", "zhuāngshì", "Dekorasi / menghias", "Kata Kerja", "节日来临前大家用彩灯装饰了整个客厅。", "Jiérì láilín qián dàjiā yòng cǎidēng zhuāngshì le zhěnggè kètīng.", "Menjelang hari raya, semua orang menghias seluruh ruang tamu dengan lampu warna-warni.", hskLevel = 5),
-                        Word("w116_19", "装修", "zhuāngxiū", "Renovasi interior", "Kata Kerja", "新房子装修时我们专门选用了环保材料。", "Xīn fángzi zhuāngxiū shí wǒmen zhuānmén xuǎnyòng le huánbǎo cáiliào.", "Saat merenovasi rumah baru, kami khusus memilih bahan ramah lingkungan.", hskLevel = 5),
-                        Word("w116_20", "租金", "zūjīn", "Uang sewa", "Kata Benda", "这套地铁附近公寓的每月租金很实惠。", "Zhè tào dìtiě fùjìn gōngyù de měiyuè zūjīn hěn shíhuì.", "Uang sewa bulanan apartemen di dekat stasiun kereta bawah tanah ini sangat terjangkau.", hskLevel = 5)
+                        Word("w116_13", "装饰", "zhuāngshì", "Dekorasi / menghias", "Kosakata", "我们正在装修房子。", "Wǒmen zhèngzài zhuāngxiū fángzi.", "Kami sedang merenovasi rumah."),
+                        Word("w116_14", "装修", "zhuāngxiū", "Renovasi interior", "Kosakata", "她用鲜花装饰自己的房间。", "Tā yòng xiānhuā zhuāngshì zìjǐde fángjiān.", "Dia menghias kamarnya dengan bunga segar.")
                     ),
                     exercises = bab116Stage5Part1Exercises,
                     exercisesPart1 = bab116Stage5Part1Exercises,
                     exercisesPart2 = bab116Stage5Part2Exercises
+                ),
+                Lesson(
+                    id = "u116_l6",
+                    title = "Fasilitas dan Gudang",
+                    subtitle = "Kosakata 病房, 库",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 病房, 库.",
+                    newWords = listOf(
+                        Word("w116_15", "病房", "bìngfáng", "Ruang rawat / bangsal", "Kosakata", "这间病房很安静。", "Zhè jiān bìngfáng hěn ānjìng.", "Ruang rawat ini sangat tenang."),
+                        Word("w116_16", "库", "kù", "Gudang / penyimpanan", "Kosakata", "我们去病房看望生病的朋友。", "Wǒmen qù bìngfáng kànwàng shēngbìngde péngyou.", "Kami pergi ke ruang rawat menjenguk teman yang sakit.")
+                    ),
+                    exercises = bab116Stage6Part1Exercises,
+                    exercisesPart1 = bab116Stage6Part1Exercises,
+                    exercisesPart2 = bab116Stage6Part2Exercises
+                ),
+                Lesson(
+                    id = "u116_l7",
+                    title = "Kantor Pos dan Cakupan",
+                    subtitle = "Kosakata 邮局, 在内",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 邮局, 在内.",
+                    newWords = listOf(
+                        Word("w116_17", "邮局", "yóujú", "Kantor pos", "Kosakata", "邮局在学校前面。", "Yóujú zài xuéxiào qiánmiàn.", "Kantor pos ada di depan sekolah."),
+                        Word("w116_18", "在内", "zàinèi", "Termasuk / di dalam", "Kosakata", "早饭也包含在房费在内。", "Zǎofàn yě bāohán zài fángfèi zàinèi.", "Sarapan juga termasuk di dalam biaya kamar.")
+                    ),
+                    exercises = bab116Stage7Part1Exercises,
+                    exercisesPart1 = bab116Stage7Part1Exercises,
+                    exercisesPart2 = bab116Stage7Part2Exercises
+                ),
+                Lesson(
+                    id = "u116_l8",
+                    title = "Jas dan Waktu Malam",
+                    subtitle = "Kosakata 西装, 夜间",
+                    grammarNote = "Latihan percakapan sehari-hari untuk 西装, 夜间.",
+                    newWords = listOf(
+                        Word("w116_19", "西装", "xīzhuāng", "Setelan jas", "Kosakata", "他穿着黑色西装。", "Tā chuān zhe hēisè xīzhuāng.", "Dia mengenakan setelan jas hitam."),
+                        Word("w116_20", "夜间", "yèjiān", "Malam hari", "Kosakata", "爸爸明天要穿新西装上班。", "Bàba míngtiān yào chuān xīnxīzhuāng shàngbān.", "Besok ayah akan memakai jas baru ke kantor.")
+                    ),
+                    exercises = bab116Stage8Part1Exercises,
+                    exercisesPart1 = bab116Stage8Part1Exercises,
+                    exercisesPart2 = bab116Stage8Part2Exercises
                 )
             )
         )

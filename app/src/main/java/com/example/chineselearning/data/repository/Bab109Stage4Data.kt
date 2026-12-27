@@ -6,38 +6,39 @@ import com.example.chineselearning.data.model.ExerciseType
 import com.example.chineselearning.data.model.MatchPairItem
 import com.example.chineselearning.data.model.PictureOption
 
-// =========================================================================
-// BAB 109 (NEW HSK 5) - STAGE 4: Watak, Kepribadian & Integritas Moral
-// =========================================================================
-
 val bab109Stage4Part1Exercises = listOf(
     Exercise(
         id = "u109_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "深厚",
-        targetPinyin = "shēnhòu",
-        targetTranslation = "mendalam / erat",
-        correctAnswer = "mendalam / erat",
-        audioToSpeak = "深厚",
+        targetHanzi = "个性",
+        targetPinyin = "gèxìng",
+        targetTranslation = "Kepribadian",
+        correctAnswer = "Kepribadian",
+        audioToSpeak = "个性",
         pictureOptions = listOf(
-            PictureOption("u109_s4_p1_o1_1", "mendalam / erat", "", R.drawable.art_two_friends, true),
-            PictureOption("u109_s4_p1_o1_2", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u109_s4_p1_o1_3", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u109_s4_p1_o1_4", "dokter", "", R.drawable.art_person_dokter, false)
+            PictureOption("u109_s4_p1_opt1_1", "Kepribadian", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u109_s4_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u109_s4_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u109_s4_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
 
     Exercise(
         id = "u109_s4_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Kedua sahabat itu menjalin persahabatan yang sangat mendalam.",
-        targetHanzi = "两位 老朋友 之间 有 着 深厚 的 友谊",
-        targetPinyin = "Liǎngwèi lǎopéngyou zhījiān yǒu zhe shēnhòu de yǒuyì",
-        wordChips = listOf("两位:Liǎngwèi", "老朋友:lǎopéngyou", "之间:zhījiān", "有:yǒu", "着:zhe", "深厚:shēnhòu", "的:de", "友谊:yǒuyì"),
-        correctAnswer = "两位,老朋友,之间,有,着,深厚,的,友谊",
-        audioToSpeak = "两位老朋友之间有着深厚的友谊。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "人物",
+        targetPinyin = "rénwù",
+        targetTranslation = "Tokoh / sosok",
+        correctAnswer = "Tokoh / sosok",
+        audioToSpeak = "人物",
+        pictureOptions = listOf(
+            PictureOption("u109_s4_p1_opt2_1", "Tokoh / sosok", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u109_s4_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u109_s4_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u109_s4_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+        )
     ),
 
     Exercise(
@@ -46,10 +47,8 @@ val bab109Stage4Part1Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u109_s4_p1_m1_1", "深厚", "shēnhòu", "mendalam / erat"),
-            MatchPairItem("u109_s4_p1_m1_2", "实用", "shíyòng", "praktis / berguna"),
-            MatchPairItem("u109_s4_p1_m1_3", "友谊", "yǒuyì", "persahabatan"),
-            MatchPairItem("u109_s4_p1_m1_4", "词典", "cídiǎn", "kamus")
+            MatchPairItem("u109_s4_p1_m3_1", "个性", "gèxìng", "Kepribadian"),
+            MatchPairItem("u109_s4_p1_m3_2", "人物", "rénwù", "Tokoh / sosok")
         )
     ),
 
@@ -57,97 +56,86 @@ val bab109Stage4Part1Exercises = listOf(
         id = "u109_s4_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "mendalam / erat",
-        sentenceWithBlank = "深厚 (________)",
-        targetHanzi = "深厚",
-        targetPinyin = "shēnhòu",
-        correctAnswer = "shenhou",
-        keyboardKeys = listOf("s", "h", "e", "n", "o", "u", "a", "i", "b", "d", "g", "j"),
-        audioToSpeak = "深厚"
+        targetTranslation = "Kepribadian",
+        sentenceWithBlank = "个性 (________)",
+        targetHanzi = "个性",
+        targetPinyin = "gèxìng",
+        correctAnswer = "gexing",
+        keyboardKeys = listOf("g", "e", "x", "i", "n", "a", "o", "u", "h", "s", "t", "l"),
+        audioToSpeak = "个性"
     ),
 
     Exercise(
         id = "u109_s4_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Kamus elektronik ini berukuran kecil namun sangat praktis.",
-        targetHanzi = "这 本 电子 词典 小巧 又 非常 实用",
-        targetPinyin = "Zhè běn diànzǐ cídiǎn xiǎoqiǎo yòu fēicháng shíyòng",
-        wordChips = listOf("这:Zhè", "本:běn", "电子:diànzǐ", "词典:cídiǎn", "小巧:xiǎoqiǎo", "又:yòu", "非常:fēicháng", "实用:shíyòng"),
-        correctAnswer = "这,本,电子,词典,小巧,又,非常,实用",
-        illustrationRes = 0,
-        audioToSpeak = "这本电子词典小巧又非常实用。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Tokoh / sosok",
+        sentenceWithBlank = "人物 (________)",
+        targetHanzi = "人物",
+        targetPinyin = "rénwù",
+        correctAnswer = "renwu",
+        keyboardKeys = listOf("r", "e", "n", "w", "u", "a", "i", "o", "g", "h", "s", "t"),
+        audioToSpeak = "人物"
     ),
 
     Exercise(
         id = "u109_s4_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "老师 分享 的 学习 建议 非常 实用",
-        targetPinyin = "Lǎoshī fēnxiǎng de xuéxí jiànyì fēicháng shíyòng",
-        targetTranslation = "Saran belajar dari guru ini sangat praktis dan mudah diterapkan.",
-        correctAnswer = "Lǎoshī fēnxiǎng de xuéxí jiànyì fēicháng shíyòng\n老师 分享 的 学习 建议 非常 实用",
+        targetHanzi = "她 很 有 个性。",
+        targetPinyin = "Tā hěn yǒu gèxìng.",
+        targetTranslation = "Dia sangat berkepribadian.",
+        correctAnswer = "Dia sangat berkepribadian.",
+        audioToSpeak = "她很有个性。",
         options = listOf(
-            "Lǎoshī fēnxiǎng de xuéxí jiànyì fēicháng shíyòng\n老师 分享 的 学习 建议 非常 实用",
-            "Yīnwèi tiānqì fēicháng qínglǎng dàjiā juédìng qù páshān\n因为 天气 非常 晴朗 大家 决定 去 爬山",
-            "Měitiān zǎoshang yéye dōu zài gōngyuán lǐ liàn tàijí\n每天 早上 爷爷 都 在 公园 里 练 太极"
-        ),
-        audioToSpeak = "老师分享的学习建议非常实用。"
+            "Dia sangat berkepribadian.",
+            "Ayah sangat berhati-hati dalam bekerja.",
+            "Kita harus mendengarkan pendapat orang lain dengan rendah hati.",
+            "Saat membuat keputusan penting harus berhati-hati."
+        )
     ),
 
     Exercise(
         id = "u109_s4_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "实用",
-        targetPinyin = "shíyòng",
-        targetTranslation = "praktis / berguna",
-        correctAnswer = "praktis / berguna",
-        audioToSpeak = "实用",
-        pictureOptions = listOf(
-            PictureOption("u109_s4_p1_o7_1", "praktis / berguna", "", R.drawable.art_edu_book_chinese, true),
-            PictureOption("u109_s4_p1_o7_2", "melukis", "", R.drawable.art_hobby_painting, false),
-            PictureOption("u109_s4_p1_o7_3", "kakek", "", R.drawable.art_fam_grandfather, false),
-            PictureOption("u109_s4_p1_o7_4", "cuaca panas", "", R.drawable.art_weather_hot, false)
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "他 是 历史 人物。",
+        targetPinyin = "Tā shì lìshǐ rénwù.",
+        targetTranslation = "Dia adalah tokoh sejarah.",
+        correctAnswer = "Dia adalah tokoh sejarah.",
+        illustrationRes = 0,
+        audioToSpeak = "他是历史人物。",
+        options = listOf(
+            "Dia adalah tokoh sejarah.",
+            "Tokoh-tokoh dalam buku ini sangat menarik.",
+            "Ini adalah kisah nyata.",
+            "Dia pandai melukis."
         )
     ),
 
     Exercise(
         id = "u109_s4_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "praktis / berguna",
-        sentenceWithBlank = "实用 (________)",
-        targetHanzi = "实用",
-        targetPinyin = "shíyòng",
-        correctAnswer = "shiyong",
-        keyboardKeys = listOf("s", "h", "i", "y", "o", "n", "g", "a", "e", "u", "b", "d"),
-        audioToSpeak = "实用"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Dia sangat berkepribadian.",
+        targetHanzi = "她 很 有 个性。",
+        targetPinyin = "Tā hěn yǒu gèxìng.",
+        wordChips = listOf("她:Tā", "很:hěn", "有:yǒu", "个性。:gèxìng."),
+        correctAnswer = "她,很,有,个性。",
+        illustrationRes = 0,
+        audioToSpeak = "她很有个性。"
     ),
 
     Exercise(
         id = "u109_s4_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Kota kuno ini memiliki warisan budaya yang sangat mendalam.",
-        targetHanzi = "这座 古城 拥有 深厚 的 历史 文化 底蕴",
-        targetPinyin = "Zhèzuò gǔchéng yōngyǒu shēnhòu de lìshǐ wénhuà dǐyùn",
-        wordChips = listOf("这座:Zhèzuò", "古城:gǔchéng", "拥有:yōngyǒu", "深厚:shēnhòu", "的:de", "历史:lìshǐ", "文化:wénhuà", "底蕴:dǐyùn"),
-        correctAnswer = "这座,古城,拥有,深厚,的,历史,文化,底蕴",
-        audioToSpeak = "这座古城拥有深厚的历史文化底蕴。"
-    ),
-
-    Exercise(
-        id = "u109_s4_p1_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u109_s4_p1_m2_1", "深厚", "shēnhòu", "mendalam"),
-            MatchPairItem("u109_s4_p1_m2_2", "实用", "shíyòng", "fungsional praktis"),
-            MatchPairItem("u109_s4_p1_m2_3", "建议", "jiànyì", "saran"),
-            MatchPairItem("u109_s4_p1_m2_4", "文化", "wénhuà", "budaya")
-        )
+        targetTranslation = "Dia adalah tokoh sejarah.",
+        targetHanzi = "他 是 历史 人物。",
+        targetPinyin = "Tā shì lìshǐ rénwù.",
+        wordChips = listOf("他:Tā", "是:shì", "历史:lìshǐ", "人物。:rénwù."),
+        correctAnswer = "他,是,历史,人物。",
+        audioToSpeak = "他是历史人物。"
     )
 )
 
@@ -156,138 +144,100 @@ val bab109Stage4Part2Exercises = listOf(
         id = "u109_s4_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "完善",
-        targetPinyin = "wánshàn",
-        targetTranslation = "menyempurnakan",
-        correctAnswer = "menyempurnakan",
-        audioToSpeak = "完善",
+        targetHanzi = "人物",
+        targetPinyin = "rénwù",
+        targetTranslation = "Tokoh / sosok",
+        correctAnswer = "Tokoh / sosok",
+        audioToSpeak = "人物",
         pictureOptions = listOf(
-            PictureOption("u109_s4_p2_o1_1", "menyempurnakan", "", R.drawable.art_eval_trophy, true),
-            PictureOption("u109_s4_p2_o1_2", "tas jinjing", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u109_s4_p2_o1_3", "kalender", "", R.drawable.art_calendar_clock, false),
-            PictureOption("u109_s4_p2_o1_4", "hujan deras", "", R.drawable.art_weather_rain, false)
+            PictureOption("u109_s4_p2_opt1_1", "Tokoh / sosok", "", R.drawable.art_digi_internet, true),
+            PictureOption("u109_s4_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u109_s4_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u109_s4_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
 
     Exercise(
         id = "u109_s4_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Kita perlu terus menyempurnakan rancangan proyek sebelum dijalankan.",
-        targetHanzi = "实施 之前 我们 要 不断 完善 方案",
-        targetPinyin = "Shíshī zhīqián wǒmen yào búduàn wánshàn fāng'àn",
-        wordChips = listOf("实施:Shíshī", "之前:zhīqián", "我们:wǒmen", "要:yào", "不断:búduàn", "完善:wánshàn", "方案:fāng'àn"),
-        correctAnswer = "实施,之前,我们,要,不断,完善,方案",
-        audioToSpeak = "实施之前，我们要不断完善方案。"
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u109_s4_p2_m2_1", "个性", "gèxìng", "Kepribadian"),
+            MatchPairItem("u109_s4_p2_m2_2", "人物", "rénwù", "Tokoh / sosok")
+        )
     ),
 
     Exercise(
         id = "u109_s4_p2_q3",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u109_s4_p2_m1_1", "完善", "wánshàn", "menyempurnakan"),
-            MatchPairItem("u109_s4_p2_m1_2", "虚心", "xūxīn", "rendah hati"),
-            MatchPairItem("u109_s4_p2_m1_3", "方案", "fāng'àn", "rencana / proposal"),
-            MatchPairItem("u109_s4_p2_m1_4", "请教", "qǐngjiào", "meminta nasihat")
-        )
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Tokoh / sosok",
+        sentenceWithBlank = "人物 (________)",
+        targetHanzi = "人物",
+        targetPinyin = "rénwù",
+        correctAnswer = "renwu",
+        keyboardKeys = listOf("r", "e", "n", "w", "u", "a", "i", "o", "g", "h", "s", "t"),
+        audioToSpeak = "人物"
     ),
 
     Exercise(
         id = "u109_s4_p2_q4",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "menyempurnakan",
-        sentenceWithBlank = "完善 (________)",
-        targetHanzi = "完善",
-        targetPinyin = "wánshàn",
-        correctAnswer = "wanshan",
-        keyboardKeys = listOf("w", "a", "n", "s", "h", "e", "i", "o", "u", "b", "d", "g"),
-        audioToSpeak = "完善"
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "每个人 都 有 自己的 个性。",
+        targetPinyin = "Měigèrén dōu yǒu zìjǐde gèxìng.",
+        targetTranslation = "Setiap orang memiliki kepribadiannya masing-masing.",
+        correctAnswer = "Setiap orang memiliki kepribadiannya masing-masing.",
+        audioToSpeak = "每个人都有自己的个性。",
+        options = listOf(
+            "Setiap orang memiliki kepribadiannya masing-masing.",
+            "Kita harus mendengarkan pendapat orang lain dengan rendah hati.",
+            "Saat membuat keputusan penting harus berhati-hati.",
+            "Dia sangat berkepribadian."
+        )
     ),
 
     Exercise(
         id = "u109_s4_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
+        type = ExerciseType.SENTENCE_CHOICE,
         title = "Apa yang Anda dengar?",
-        targetTranslation = "Orang yang rendah hati selalu bersedia menerima masukan orang lain.",
-        targetHanzi = "虚心 的 人 总是 愿意 接受 别人 的 建议",
-        targetPinyin = "Xūxīn de rén zǒngshì yuànyì jiēshòu biérén de jiànyì",
-        wordChips = listOf("虚心:Xūxīn", "的:de", "人:rén", "总是:zǒngshì", "愿意:yuànyì", "接受:jiēshòu", "别人:biérén", "的:de", "建议:jiànyì"),
-        correctAnswer = "虚心,的,人,总是,愿意,接受,别人,的,建议",
+        targetHanzi = "这本书 里 的 人物 很 有趣。",
+        targetPinyin = "Zhèběnshū lǐ de rénwù hěn yǒuqù.",
+        targetTranslation = "Tokoh-tokoh dalam buku ini sangat menarik.",
+        correctAnswer = "Tokoh-tokoh dalam buku ini sangat menarik.",
         illustrationRes = 0,
-        audioToSpeak = "虚心的人总是愿意接受别人的建议。"
+        audioToSpeak = "这本书里的人物很有趣。",
+        options = listOf(
+            "Tokoh-tokoh dalam buku ini sangat menarik.",
+            "Ini adalah kisah nyata.",
+            "Dia pandai melukis.",
+            "Di antara kami terjalin persahabatan yang erat."
+        )
     ),
 
     Exercise(
         id = "u109_s4_p2_q6",
-        type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "只有 虚心 学习 才能 取得 更大 的 进步",
-        targetPinyin = "Zhǐyǒu xūxīn xuéxí cáinéng qǔdé gèngdà de jìnbù",
-        targetTranslation = "Hanya dengan belajar rendah hati kita bisa terus maju pesat.",
-        correctAnswer = "Zhǐyǒu xūxīn xuéxí cáinéng qǔdé gèngdà de jìnbù\n只有 虚心 学习 才能 取得 更大 的 进步",
-        options = listOf(
-            "Zhǐyǒu xūxīn xuéxí cáinéng qǔdé gèngdà de jìnbù\n只有 虚心 学习 才能 取得 更大 的 进步",
-            "Jīntiān xiàwǔ tóngxuémen zài cāochǎng dǎ lánqiú\n今天 下午 同学们 在 操场 打 篮球",
-            "Zhège zhōumò quánjiā rén dǎsuàn qù hǎibiān dùjià\n这个 周末 全家 人 打算 去 海边 度假"
-        ),
-        audioToSpeak = "只有虚心学习，才能取得更大的进步。"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Setiap orang memiliki kepribadiannya masing-masing.",
+        targetHanzi = "每个人 都 有 自己的 个性。",
+        targetPinyin = "Měigèrén dōu yǒu zìjǐde gèxìng.",
+        wordChips = listOf("每个人:Měigèrén", "都:dōu", "有:yǒu", "自己的:zìjǐde", "个性。:gèxìng."),
+        correctAnswer = "每个人,都,有,自己的,个性。",
+        illustrationRes = 0,
+        audioToSpeak = "每个人都有自己的个性。"
     ),
 
     Exercise(
         id = "u109_s4_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "虚心",
-        targetPinyin = "xūxīn",
-        targetTranslation = "rendah hati",
-        correctAnswer = "rendah hati",
-        audioToSpeak = "虚心",
-        pictureOptions = listOf(
-            PictureOption("u109_s4_p2_o7_1", "rendah hati", "", R.drawable.art_etq_bow, true),
-            PictureOption("u109_s4_p2_o7_2", "ujian sekolah", "", R.drawable.art_edu_exam_test, false),
-            PictureOption("u109_s4_p2_o7_3", "sekolah", "", R.drawable.art_edu_school, false),
-            PictureOption("u109_s4_p2_o7_4", "rumah", "", R.drawable.art_fam_home, false)
-        )
-    ),
-
-    Exercise(
-        id = "u109_s4_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "rendah hati",
-        sentenceWithBlank = "虚心 (________)",
-        targetHanzi = "虚心",
-        targetPinyin = "xūxīn",
-        correctAnswer = "xuxin",
-        keyboardKeys = listOf("x", "u", "i", "n", "a", "e", "o", "b", "d", "g", "h", "j"),
-        audioToSpeak = "虚心"
-    ),
-
-    Exercise(
-        id = "u109_s4_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Fasilitas olahraga di kampus ini sudah sangat lengkap dan sempurna.",
-        targetHanzi = "学校 里 的 体育 设施 非常 完善",
-        targetPinyin = "Xuéxiào lǐ de tǐyù shèshī fēicháng wánshàn",
-        wordChips = listOf("学校:Xuéxiào", "里:lǐ", "的:de", "体育:tǐyù", "设施:shèshī", "非常:fēicháng", "完善:wánshàn"),
-        correctAnswer = "学校,里,的,体育,设施,非常,完善",
-        audioToSpeak = "学校里的体育设施非常完善。"
-    ),
-
-    Exercise(
-        id = "u109_s4_p2_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u109_s4_p2_m2_1", "深厚", "shēnhòu", "mendalam"),
-            MatchPairItem("u109_s4_p2_m2_2", "实用", "shíyòng", "praktis"),
-            MatchPairItem("u109_s4_p2_m2_3", "完善", "wánshàn", "sempurna / lengkap"),
-            MatchPairItem("u109_s4_p2_m2_4", "虚心", "xūxīn", "rendah hati")
-        )
+        targetTranslation = "Tokoh-tokoh dalam buku ini sangat menarik.",
+        targetHanzi = "这本书 里 的 人物 很 有趣。",
+        targetPinyin = "Zhèběnshū lǐ de rénwù hěn yǒuqù.",
+        wordChips = listOf("这本书:Zhèběnshū", "里:lǐ", "的:de", "人物:rénwù", "很:hěn", "有趣。:yǒuqù."),
+        correctAnswer = "这本书,里,的,人物,很,有趣。",
+        audioToSpeak = "这本书里的人物很有趣。"
     )
 )
