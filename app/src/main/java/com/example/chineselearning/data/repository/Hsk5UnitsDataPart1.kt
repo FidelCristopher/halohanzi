@@ -2716,6 +2716,198 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                     exercisesPart2 = bab133Stage5Part2Exercises
                 )
             )
+        ),
+        UnitData(
+            id = "unit_134",
+            unitNumber = 134,
+            title = "Siklus Hidup, Usia & Tahapan Kehidupan",
+            subtitle = "Beranjak dewasa, kematangan sikap, tahap hidup, generasi, usia, dan sejarah panjang",
+            bannerTitle = "Siklus Hidup & Usia",
+            emoji = "",
+            level = "Level 134 (HSK 5)",
+            story = LearningRepository.stories.first(),
+            nodes = listOf(
+                PathNode("u134_n1", "Dewasa, Matang & Anggota", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u134_l1"),
+                PathNode("u134_n2", "Tumbuh, Seduh, Generasi & Siram", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u134_l2"),
+                PathNode("u134_n3", "Tahap, Terkini, Rakyat & Nyawa", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u134_l3"),
+                PathNode("u134_n4", "Nasib, Era, Usia & Keahlian", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u134_l4"),
+                PathNode("u134_n5", "Tumbuh, Perpanjang, Generasi & Kuno", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u134_l5"),
+                PathNode("u134_n6", "Kuis Cerita Bab 134", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u134_l1"),
+                PathNode("u134_n7", "Review & Checkpoint Bab 134", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u134_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u134_l1",
+                    title = "Kedewasaan, Kematangan & Anggota Keluarga",
+                    subtitle = "Kosakata 成年, 成人, 成熟, dan 成员",
+                    grammarNote = "Kedewasaan & peran: 成年 (chéngnián - beranjak dewasa), 成人 (chéngrén - orang dewasa), 成熟 (chéngshú - matang), 成员 (chéngyuán - anggota).",
+                    newWords = listOf(
+                        Word("w134_1", "成年", "chéngnián", "Beranjak dewasa", "Kata Kerja", "成年以后我们要学会为自己的选择负责。", "Chéngnián yǐhòu wǒmen yào xuéhuì wèi zìjǐ de xuǎnzé fùzé.", "Setelah beranjak dewasa, kita harus belajar bertanggung jawab atas pilihan sendiri.", hskLevel = 5),
+                        Word("w134_2", "成人", "chéngrén", "Orang dewasa", "Kata Benda", "这家游泳馆同时开设了儿童班和成人班。", "Zhè jiā yóuyǒngguǎn tóngshí kāishè le értóng bān hé chéngrén bān.", "Kolam renang ini membuka kelas anak-anak sekaligus kelas orang dewasa.", hskLevel = 5),
+                        Word("w134_3", "成熟", "chéngshú", "Matang / dewasa sikap", "Kata Sifat", "经历过这些事情之后他的想法变得成熟多了。", "Jīnglì guò zhèxiē shìqing zhīhòu tā de xiǎngfǎ biànde chéngshú duō le.", "Setelah mengalami semua kejadian ini, cara berpikirnya menjadi jauh lebih matang.", hskLevel = 5),
+                        Word("w134_4", "成员", "chéngyuán", "Anggota", "Kata Benda", "每位家庭成员都应该互相关心彼此支持。", "Měi wèi jiātíng chéngyuán dōu yīnggāi hùxiāng guānxīn bǐcǐ zhīchí.", "Setiap anggota keluarga seharusnya saling peduli dan saling mendukung.", hskLevel = 5)
+                    ),
+                    exercises = bab134Stage1Part1Exercises,
+                    exercisesPart1 = bab134Stage1Part1Exercises,
+                    exercisesPart2 = bab134Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u134_l2",
+                    title = "Pertumbuhan, Menyeduh, Generasi & Menyiram",
+                    subtitle = "Kosakata 成长, 冲, 代, dan 浇",
+                    grammarNote = "Proses sehari-hari: 成长 (chéngzhǎng - tumbuh dewasa), 冲 (chōng - menyeduh/membilas), 代 (dài - generasi/mewakili), 浇 (jiāo - menyiram).",
+                    newWords = listOf(
+                        Word("w134_5", "成长", "chéngzhǎng", "Tumbuh dewasa / berkembang", "Kata Kerja", "孩子在充满爱的环境里能够健康快乐地成长。", "Háizi zài chōngmǎn ài de huánjìng lǐ nénggòu jiànkāng kuàilè de chéngzhǎng.", "Anak-anak dapat tumbuh sehat dan bahagia di lingkungan yang penuh kasih sayang.", hskLevel = 5),
+                        Word("w134_6", "冲", "chōng", "Menyeduh / membilas", "Kata Kerja", "早上起床后我习惯先冲一杯热咖啡提神。", "Zǎoshang qǐchuáng hòu wǒ xíguàn xiān chōng yì bēi rè kāfēi tíshén.", "Setelah bangun pagi, saya terbiasa menyeduh secangkir kopi panas dulu agar segar.", hskLevel = 5),
+                        Word("w134_7", "代", "dài", "Generasi / menggantikan", "Kata Benda", "请代我向你父母转达诚挚的节日问候。", "Qǐng dài wǒ xiàng nǐ fùmǔ zhuǎndá chéngzhì de jiérì wènhòu.", "Tolong sampaikan salam hari raya yang tulus dariku kepada kedua orang tuamu.", hskLevel = 5),
+                        Word("w134_8", "浇", "jiāo", "Menyiram", "Kata Kerja", "奶奶每天清晨都会给阳台上的盆栽浇水。", "Nǎinai měitiān qīngchén dōu huì gěi yángtái shàng de pénzāi jiāo shuǐ.", "Nenek setiap pagi buta selalu menyiram tanaman pot di balkon.", hskLevel = 5)
+                    ),
+                    exercises = bab134Stage2Part1Exercises,
+                    exercisesPart1 = bab134Stage2Part1Exercises,
+                    exercisesPart2 = bab134Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u134_l3",
+                    title = "Tahap Hidup, Tahun Terakhir, Rakyat & Nyawa",
+                    subtitle = "Kosakata 阶段, 近年来, 老百姓, dan 命",
+                    grammarNote = "Perjalanan waktu: 阶段 (jiēduàn - tahap), 近年来 (jìnniánlái - beberapa tahun terakhir), 老百姓 (lǎobǎixìng - rakyat biasa), 命 (mìng - nyawa/nasib).",
+                    newWords = listOf(
+                        Word("w134_9", "阶段", "jiēduàn", "Tahap / fase", "Kata Benda", "人生的每个阶段都有值得珍惜的风景。", "Rénshēng de měi gè jiēduàn dōu yǒu zhíde zhēnxī de fēngjǐng.", "Setiap tahap kehidupan memiliki keindahan tersendiri yang patut disyukuri.", hskLevel = 5),
+                        Word("w134_10", "近年来", "jìnniánlái", "Dalam beberapa tahun terakhir", "Kata Keterangan", "近年来越来越多年轻人开始重视健康饮食和锻炼。", "Jìnniánlái yuèláiyuè duō niánqīngrén kāishǐ zhòngshì jiànkāng yǐnshí hé duànliàn.", "Dalam beberapa tahun terakhir, makin banyak anak muda mulai mementingkan pola makan sehat dan olahraga.", hskLevel = 5),
+                        Word("w134_11", "老百姓", "lǎobǎixìng", "Rakyat biasa / masyarakat umum", "Kata Benda", "这项惠民政策让普通老百姓的日子过得更舒心。", "Zhè xiàng huìmín zhèngcè ràng pǔtōng lǎobǎixìng de rìzi guòde gèng shūxīn.", "Kebijakan pro-rakyat ini membuat kehidupan masyarakat biasa terasa jauh lebih nyaman.", hskLevel = 5),
+                        Word("w134_12", "命", "mìng", "Nyawa / nasib", "Kata Benda", "医生精湛的医术从死神手里救回了他一条命。", "Yīshēng jīngzhàn de yīshù cóng sǐshén shǒulǐ jiù huí le tā yì tiáo mìng.", "Keahlian medis dokter yang luar biasa berhasil menyelamatkan nyawanya.", hskLevel = 5)
+                    ),
+                    exercises = bab134Stage3Part1Exercises,
+                    exercisesPart1 = bab134Stage3Part1Exercises,
+                    exercisesPart2 = bab134Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u134_l4",
+                    title = "Nasib, Era, Usia & Bidang Keahlian",
+                    subtitle = "Kosakata 命运, 年代, 年纪, dan 擅长",
+                    grammarNote = "Jejak usia & bakat: 命运 (mìngyùn - nasib), 年代 (niándài - era/dekade), 年纪 (niánjì - usia), 擅长 (shàncháng - mahir dalam).",
+                    newWords = listOf(
+                        Word("w134_13", "命运", "mìngyùn", "Nasib / takdir", "Kata Benda", "我始终相信命运掌握在自己勤劳的双手里。", "Wǒ shǐzhōng xiāngxìn mìngyùn zhǎngwò zài zìjǐ qínláo de shuāngshǒu lǐ.", "Saya selalu percaya bahwa nasib berada di genggaman tangan kita sendiri yang tekun.", hskLevel = 5),
+                        Word("w134_14", "年代", "niándài", "Era / dekade", "Kata Benda", "这首经典老歌是上世纪八十年代非常流行的。", "Zhè shǒu jīngdiǎn lǎogē shì shàng shìjì bāshí niándài fēicháng liúxíng de.", "Lagu lama klasik ini sangat populer pada era tahun delapan puluhan abad lalu.", hskLevel = 5),
+                        Word("w134_15", "年纪", "niánjì", "Usia / umur", "Kata Benda", "爷爷虽然上了年纪但每天依然坚持打太极拳。", "Yéye suīrán shàng le niánjì dàn měitiān yīrán jiānchí dǎ tàijíquán.", "Meskipun kakek sudah lanjut usia, beliau tetap rutin berlatih taichi setiap hari.", hskLevel = 5),
+                        Word("w134_16", "擅长", "shàncháng", "Mahir / pandai dalam", "Kata Kerja", "她特别擅长烹饪各种家常菜朋友们都爱去她家吃饭。", "Tā tèbié shàncháng pēngrèn gèzhǒng jiāchángcài péngyou men dōu ài qù tā jiā chīfàn.", "Ia sangat mahir memasak aneka masakan rumahan, teman-teman suka makan di rumahnya.", hskLevel = 5)
+                    ),
+                    exercises = bab134Stage4Part1Exercises,
+                    exercisesPart1 = bab134Stage4Part1Exercises,
+                    exercisesPart2 = bab134Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u134_l5",
+                    title = "Pertumbuhan Alami, Perpanjangan, Generasi & Sejarah",
+                    subtitle = "Kosakata 生长, 延长, 一代, dan 悠久",
+                    grammarNote = "Keberlanjutan: 生长 (shēngzhǎng - tumbuh), 延长 (yáncháng - memperpanjang), 一代 (yídài - satu generasi), 悠久 (yōujiǔ - bersejarah panjang).",
+                    newWords = listOf(
+                        Word("w134_17", "生长", "shēngzhǎng", "Tumbuh (tanaman/makhluk)", "Kata Kerja", "这种植物喜欢温暖湿润的气候生长得特别茂盛。", "Zhè zhǒng zhíwù xǐhuan wēnnuǎn shīrùn de qìhòu shēngzhǎng de tèbié màoshèng.", "Tanaman jenis ini menyukai iklim hangat dan lembap sehingga tumbuh sangat subur.", hskLevel = 5),
+                        Word("w134_18", "延长", "yáncháng", "Memperpanjang", "Kata Kerja", "为了方便上班族博物馆决定周末延长开放两小时。", "Wèile fāngbiàn shàngbānzú bówùguǎn juédìng zhōumò yáncháng kāifàng liǎng xiǎoshí.", "Demi memudahkan pekerja kantoran, museum memutuskan memperpanjang jam buka dua jam saat akhir pekan.", hskLevel = 5),
+                        Word("w134_19", "一代", "yídài", "Satu generasi", "Kata Benda", "年轻一代思维活跃善于运用新科技解决问题。", "Niánqīng yídài sīwéi huóyuè shànyú yùnyòng xīn kējì jiějué wèntí.", "Generasi muda berpikiran dinamis dan pandai memanfaatkan teknologi baru untuk memecahkan masalah.", hskLevel = 5),
+                        Word("w134_20", "悠久", "yōujiǔ", "Bersejarah panjang / kuno", "Kata Sifat", "这座古城拥有悠久的历史和丰富的传统文化。", "Zhè zuò gǔchéng yōngyǒu yōujiǔ de lìshǐ hé fēngfù de chuántǒng wénhuà.", "Kota tua ini memiliki sejarah yang panjang dan budaya tradisional yang kaya.", hskLevel = 5)
+                    ),
+                    exercises = bab134Stage5Part1Exercises,
+                    exercisesPart1 = bab134Stage5Part1Exercises,
+                    exercisesPart2 = bab134Stage5Part2Exercises
+                )
+            )
+        ),
+        UnitData(
+            id = "unit_135",
+            unitNumber = 135,
+            title = "Tidur, Istirahat, Energi & Pemulihan Tenaga",
+            subtitle = "Pemulihan stamina, kualitas tidur, insomnia, energi, dan keseimbangan istirahat",
+            bannerTitle = "Tidur & Pemulihan",
+            emoji = "",
+            level = "Level 135 (HSK 5)",
+            story = LearningRepository.stories.first(),
+            nodes = listOf(
+                PathNode("u135_n1", "Timbang, Afrika, Pulih & Pungut", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u135_l1"),
+                PathNode("u135_n2", "Energi, Rinci, Daya & Segera", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u135_l2"),
+                PathNode("u135_n3", "Sepenuh Tenaga, SDM, Mitos & Misteri", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u135_l3"),
+                PathNode("u135_n4", "Insomnia, Tidur, Stamina & Ekor", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u135_l4"),
+                PathNode("u135_n5", "Cari, Kuat, Terletak Pada & Hingga", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u135_l5"),
+                PathNode("u135_n6", "Kuis Cerita Bab 135", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u135_l1"),
+                PathNode("u135_n7", "Review & Checkpoint Bab 135", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u135_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u135_l1",
+                    title = "Menimbang, Afrika, Pemulihan & Memungut",
+                    subtitle = "Kosakata 称, 非洲, 恢复, dan 捡",
+                    grammarNote = "Aktivitas & pemulihan: 称 (chēng - menimbang/menyebut), 非洲 (Fēizhōu - Afrika), 恢复 (huīfù - pulih), 捡 (jiǎn - memungut).",
+                    newWords = listOf(
+                        Word("w135_1", "称", "chēng", "Menimbang / menyebut", "Kata Kerja", "请帮我称两斤新鲜的苹果和一斤香蕉。", "Qǐng bāng wǒ chēng liǎng jīn xīnxiān de píngguǒ hé yì jīn xiāngjiāo.", "Tolong timbangkan saya dua kati apel segar dan satu kati pisang.", hskLevel = 5),
+                        Word("w135_2", "非洲", "Fēizhōu", "Afrika", "Kata Benda", "这部纪录片拍摄了非洲大草原上壮观的动物迁徙。", "Zhè bù jìlùpiàn pāishè le Fēizhōu dàcǎoyuán shàng zhuàngguān de dòngwù qiānxǐ.", "Film dokumenter ini merekam migrasi satwa yang megah di padang rumput Afrika.", hskLevel = 5),
+                        Word("w135_3", "恢复", "huīfù", "Pulih / memulihkan", "Kata Kerja", "好好睡了一觉之后我的体力终于恢复过来了。", "Hǎohāo shuì le yí jiào zhīhòu wǒ de tǐlì zhōngyú huīfù guòlái le.", "Setelah tidur nyenyak semalam, tenagaku akhirnya pulih kembali.", hskLevel = 5),
+                        Word("w135_4", "捡", "jiǎn", "Memungut", "Kata Kerja", "他在公园门口捡到一个钱包立刻交给了保安。", "Tā zài gōngyuán ménkǒu jiǎn dào yí gè qiánbāo lìkè jiāogěi le bǎoān.", "Ia memungut sebuah dompet di depan gerbang taman dan langsung menyerahkannya ke satpam.", hskLevel = 5)
+                    ),
+                    exercises = bab135Stage1Part1Exercises,
+                    exercisesPart1 = bab135Stage1Part1Exercises,
+                    exercisesPart2 = bab135Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u135_l2",
+                    title = "Energi, Spesifik, Daya & Cepat-cepat",
+                    subtitle = "Kosakata 精力, 具体, 力, dan 连忙",
+                    grammarNote = "Vitalitas & respons: 精力 (jīnglì - energi), 具体 (jùtǐ - spesifik), 力 (lì - tenaga/daya), 连忙 (liánmáng - cepat-cepat).",
+                    newWords = listOf(
+                        Word("w135_5", "精力", "jīnglì", "Energi / semangat kerja", "Kata Benda", "保证充足睡眠才能让我们白天保持充沛的精力。", "Bǎozhèng chōngzú shuìmián cáinéng ràng wǒmen báitiān bǎochí chōngpèi de jīnglì.", "Menjamin tidur yang cukup barulah membuat kita tetap berenergi penuh di siang hari.", hskLevel = 5),
+                        Word("w135_6", "具体", "jùtǐ", "Spesifik / konkret", "Kata Sifat", "关于周末郊游的具体时间和集合地点请看群通知。", "Guānyú zhōumò jiāoyóu de jùtǐ shíjiān hé jíhé dìdiǎn qǐng kàn qún tōngzhī.", "Mengenai waktu spesifik dan titik kumpul piknik akhir pekan, silakan lihat pengumuman grup.", hskLevel = 5),
+                        Word("w135_7", "力", "lì", "Tenaga / daya", "Kata Benda", "他用尽全身力气终于把那个重箱子搬上了楼。", "Tā yòng jìn quánshēn lìqì zhōngyú bǎ nà gè zhòng xiāngzi bān shàng le lóu.", "Ia mengerahkan seluruh tenaganya dan akhirnya berhasil mengangkat koper berat itu ke lantai atas.", hskLevel = 5),
+                        Word("w135_8", "连忙", "liánmáng", "Segera / cepat-cepat", "Kata Keterangan", "发现自己拿错了雨伞她连忙向同事道歉并归还。", "Fāxiàn zìjǐ ná cuò le yǔsǎn tā liánmáng xiàng tóngshì dàoqiàn bìng guīhuán.", "Menyadari salah mengambil payung, ia cepat-cepat meminta maaf kepada rekan kerja dan mengembalikannya.", hskLevel = 5)
+                    ),
+                    exercises = bab135Stage2Part1Exercises,
+                    exercisesPart1 = bab135Stage2Part1Exercises,
+                    exercisesPart2 = bab135Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u135_l3",
+                    title = "Sepenuh Tenaga, Sumber Daya Manusia, Mitos & Misteri",
+                    subtitle = "Kosakata 全力, 人力, 神话, dan 神秘",
+                    grammarNote = "Upaya & imajinasi: 全力 (quánlì - sepenuh tenaga), 人力 (rénlì - tenaga kerja), 神话 (shénhuà - mitologi), 神秘 (shénmì - misterius).",
+                    newWords = listOf(
+                        Word("w135_9", "全力", "quánlì", "Sepenuh tenaga", "Kata Benda", "面对这次重要比赛全队上下都会全力以赴。", "Miànduì zhè cì zhòngyào bǐsài quánduì shàngxià dōu huì quánlì yǐfù.", "Menghadapi pertandingan penting kali ini, seluruh tim akan mengerahkan sepenuh tenaga.", hskLevel = 5),
+                        Word("w135_10", "人力", "rénlì", "Tenaga kerja / SDM", "Kata Benda", "引入自动化设备后工厂大大节省了人力和时间成本。", "Yǐnrù zìdònghuà shèbèi hòu gōngchǎng dàdà jiéshěng le rénlì hé shíjiān chéngběn.", "Setelah menerapkan peralatan otomatis, pabrik sangat menghemat biaya tenaga kerja dan waktu.", hskLevel = 5),
+                        Word("w135_11", "神话", "shénhuà", "Mitologi / kisah dongeng", "Kata Benda", "睡前听妈妈讲古代神话故事是我童年最甜的回忆。", "Shuìqián tīng māma jiǎng gǔdài shénhuà gùshi shì wǒ tóngnián zuì tián de huíyì.", "Mendengar ibu bercerita kisah mitologi kuno sebelum tidur adalah kenangan masa kecil termanisku.", hskLevel = 5),
+                        Word("w135_12", "神秘", "shénmì", "Misterius / penuh rahasia", "Kata Sifat", "这座深山里的古老洞穴充满了神秘色彩。", "Zhè zuò shēnshān lǐ de gǔlǎo dòngxué chōngmǎn le shénmì sècǎi.", "Gua kuno di tengah pegunungan dalam ini dipenuhi nuansa misterius.", hskLevel = 5)
+                    ),
+                    exercises = bab135Stage3Part1Exercises,
+                    exercisesPart1 = bab135Stage3Part1Exercises,
+                    exercisesPart2 = bab135Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u135_l4",
+                    title = "Insomnia, Kualitas Tidur, Stamina & Ekor",
+                    subtitle = "Kosakata 失眠, 睡眠, 体力, dan 尾巴",
+                    grammarNote = "Istirahat & kebugaran: 失眠 (shīmián - insomnia), 睡眠 (shuìmián - tidur), 体力 (tǐlì - stamina), 尾巴 (wěiba - ekor).",
+                    newWords = listOf(
+                        Word("w135_13", "失眠", "shīmián", "Insomnia / susah tidur", "Kata Kerja", "最近工作压力太大他已经连续好几晚失眠了。", "Zuìjìn gōngzuò yālì tài dà tā yǐjīng liánxù hǎo jǐ wǎn shīmián le.", "Belakangan ini tekanan kerja terlalu besar, ia sudah beberapa malam berturut-turut mengalami insomnia.", hskLevel = 5),
+                        Word("w135_14", "睡眠", "shuìmián", "Tidur / kualitas tidur", "Kata Benda", "睡前少看手机听些轻音乐有助于提高睡眠质量。", "Shuìqián shǎo kàn shǒujī tīng xiē qīngyīnyuè yǒuzhùyú tígāo shuìmián zhìliàng.", "Mengurangi melihat ponsel dan mendengarkan musik lembut sebelum tidur membantu meningkatkan kualitas tidur.", hskLevel = 5),
+                        Word("w135_15", "体力", "tǐlì", "Stamina / tenaga fisik", "Kata Benda", "爬山是一项非常消耗体力的户外运动要带足饮用水。", "Páshān shì yí xiàng fēicháng xiāohào tǐlì de hùwài yùndòng yào dài zú yǐnyòngshuǐ.", "Mendaki gunung adalah olahraga luar ruang yang sangat menguras stamina, harus membawa cukup air minum.", hskLevel = 5),
+                        Word("w135_16", "尾巴", "wěiba", "Ekor", "Kata Benda", "小狗见到主人回家高兴得不停地摇着尾巴。", "Xiǎogǒu jiàndào zhǔrén huíjiā gāoxìng de bùtíng de yáo zhe wěiba.", "Anak anjing itu melihat pemiliknya pulang dan dengan gembira terus mengibaskan ekornya.", hskLevel = 5)
+                    ),
+                    exercises = bab135Stage4Part1Exercises,
+                    exercisesPart1 = bab135Stage4Part1Exercises,
+                    exercisesPart2 = bab135Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u135_l5",
+                    title = "Mencari, Kuat, Terletak Pada & Hingga",
+                    subtitle = "Kosakata 寻找, 有力, 在于, dan 至",
+                    grammarNote = "Prinsip & rentang: 寻找 (xúnzhǎo - mencari), 有力 (yǒulì - kuat/bertenaga), 在于 (zàiyú - terletak pada), 至 (zhì - hingga).",
+                    newWords = listOf(
+                        Word("w135_17", "寻找", "xúnzhǎo", "Mencari", "Kata Kerja", "遇到失眠问题时要耐心寻找适合自己的放松方法。", "Yùdào shīmián wèntí shí yào nàixīn xúnzhǎo shìhé zìjǐ de fàngsōng fāngfǎ.", "Saat mengalami masalah insomnia, carilah dengan sabar cara relaksasi yang cocok untuk diri sendiri.", hskLevel = 5),
+                        Word("w135_18", "有力", "yǒulì", "Kuat / bertenaga", "Kata Sifat", "这些详实的实验数据为我们的结论提供了有力支撑。", "Zhèxiē xiángshí de shíyàn shùjù wèi wǒmen de jiélùn tígōng le yǒulì zhīchēng.", "Data eksperimen yang rinci ini memberikan dukungan kuat bagi kesimpulan kami.", hskLevel = 5),
+                        Word("w135_19", "在于", "zàiyú", "Terletak pada", "Kata Kerja", "生命在于运动保持规律锻炼才能拥有好身体。", "Shēngmìng zàiyú yùndòng bǎochí guīlǜ duànliàn cái néng yōngyǒu hǎo shēntǐ.", "Kehidupan terletak pada gerak; menjaga olahraga teratur barulah bisa memiliki tubuh yang sehat.", hskLevel = 5),
+                        Word("w135_20", "至", "zhì", "Hingga / sampai", "Kata Depan", "本健身房周一至周日早六点到晚十点正常营业。", "Běn jiànshēnfáng zhōuyī zhì zhōurì zǎo liù diǎn dào wǎn shí diǎn zhèngcháng yíngyè.", "Pusat kebugaran ini buka normal hari Senin hingga Minggu pukul enam pagi sampai sepuluh malam.", hskLevel = 5)
+                    ),
+                    exercises = bab135Stage5Part1Exercises,
+                    exercisesPart1 = bab135Stage5Part1Exercises,
+                    exercisesPart2 = bab135Stage5Part2Exercises
+                )
+            )
         )
     )
 }
