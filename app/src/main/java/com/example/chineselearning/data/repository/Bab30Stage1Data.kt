@@ -1,63 +1,63 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 30 - Stage 1: Sepuluh Ribu & Mal
+ * Kosakata: 万 (wàn), 商场 (shāngchǎng)
+ */
 
 val bab30Stage1Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (万 -> sepuluh ribu / 10.000)
     Exercise(
         id = "u30_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
         targetHanzi = "万",
         targetPinyin = "wàn",
-        targetTranslation = "sepuluh ribu (10.000)",
-        correctAnswer = "sepuluh ribu (10.000)",
+        targetTranslation = "sepuluh ribu",
+        correctAnswer = "sepuluh ribu",
         audioToSpeak = "万",
         pictureOptions = listOf(
-            PictureOption("u30_s1_p1_opt1", "sepuluh ribu", "", R.drawable.ic_fin_ten_thousand, true),
-            PictureOption("u30_s1_p1_opt2", "pusat belanja", "", R.drawable.art_shop_mall, false),
-            PictureOption("u30_s1_p1_opt3", "pekan", "", R.drawable.art_cal_week_cycle, false),
-            PictureOption("u30_s1_p1_opt4", "trofi", "", R.drawable.art_eval_trophy, false)
+            PictureOption("u30_s1_p1_p1_1", "sepuluh ribu", "", R.drawable.art_fam_grandmother, true),
+            PictureOption("u30_s1_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u30_s1_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u30_s1_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Sepeda motor baru ini seharga sepuluh ribu yuan.)
     Exercise(
         id = "u30_s1_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Motor baru ini sepuluh ribu yuan.",
-        targetHanzi = "这辆 新车 要 一万 块 钱。",
-        targetPinyin = "Zhè liàng xīnchē yào yíwàn kuài qián.",
-        wordChips = listOf("这辆:zhè liàng", "新车:xīnchē", "要:yào", "一万:yíwàn", "块:kuài", "钱。:qián.", "千:qiān"),
-        correctAnswer = "这辆,新车,要,一万,块,钱。",
-        audioToSpeak = "这辆新车要一万块钱。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "商场",
+        targetPinyin = "shāngchǎng",
+        targetTranslation = "mal / pusat perbelanjaan",
+        correctAnswer = "mal / pusat perbelanjaan",
+        audioToSpeak = "商场",
+        pictureOptions = listOf(
+            PictureOption("u30_s1_p1_p2_1", "mal / pusat perbelanjaan", "", R.drawable.art_shop_mall, true),
+            PictureOption("u30_s1_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u30_s1_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u30_s1_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Puluhan Ribu & Mall)
     Exercise(
         id = "u30_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u30_s1_p1_m1", "万", "wàn", "sepuluh ribu (10.000)"),
-            MatchPairItem("u30_s1_p1_m2", "商场", "shāngchǎng", "mall / pusat belanja"),
-            MatchPairItem("u30_s1_p1_m3", "一万块", "yíwàn kuài", "sepuluh ribu yuan"),
-            MatchPairItem("u30_s1_p1_m4", "大商场", "dà shāngchǎng", "mall besar")
+            MatchPairItem("u30_s1_p1_q3_1", "万", "wàn", "sepuluh ribu"),
+            MatchPairItem("u30_s1_p1_q3_2", "商场", "shāngchǎng", "mal / pusat perbelanjaan"),
+            MatchPairItem("u30_s1_p1_q3_3", "周", "zhōu", "pekan / minggu"),
+            MatchPairItem("u30_s1_p1_q3_4", "晴", "qíng", "cerah")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (sepuluh ribu -> wàn)
     Exercise(
         id = "u30_s1_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "sepuluh ribu (10.000)",
+        targetTranslation = "sepuluh ribu",
         sentenceWithBlank = "万 (________)",
         targetHanzi = "万",
         targetPinyin = "wàn",
@@ -65,62 +65,11 @@ val bab30Stage1Part1Exercises = listOf(
         keyboardKeys = listOf("w", "a", "n", "e", "i", "o", "u", "b", "d", "g", "h", "j"),
         audioToSpeak = "万"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u30_s1_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Akhir pekan banyak orang pergi ke mall besar berbelanja.",
-        targetHanzi = "周末 很多 人 去 大 商场 购物。",
-        targetPinyin = "Zhōumò hěn duō rén qù dà shāngchǎng gòuwù.",
-        wordChips = listOf("周末:zhōumò", "很多:hěn duō", "人:rén", "去:qù", "大:dà", "商场:shāngchǎng", "购物。:gòuwù.", "学校:xuéxiào"),
-        correctAnswer = "周末,很多,人,去,大,商场,购物。",
-        illustrationRes = 0,
-        audioToSpeak = "周末很多人去大商场购物。"
-    ),
-
-    // 6. Soal 6: Pilihan Kalimat
-    Exercise(
-        id = "u30_s1_p1_q6",
-        type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "这个 城市 有 两万 个 学生。",
-        targetPinyin = "Zhège chéngshì yǒu liǎngwàn gè xuéshēng.",
-        targetTranslation = "Kota ini memiliki dua puluh ribu orang siswa.",
-        correctAnswer = "Zhège chéngshì yǒu liǎngwàn gè xuéshēng.\n这个 城市 有 两万 个 学生。",
-        options = listOf(
-            "Zhège chéngshì yǒu liǎngwàn gè xuéshēng.\n这个 城市 有 两万 个 学生。",
-            "Zhège chéngshì yǒu yíwàn gè xuéshēng.\n这个 城市 有 一万 个 学生。",
-            "Zhè suǒ xuéxiào yǒu liǎngwàn gè xuéshēng.\n这 所 学校 有 两万 个 学生。"
-        ),
-        audioToSpeak = "这个城市有两万个学生。"
-    ),
-
-    // 7. Soal 7: Pilihan Gambar (商场 -> mall pusat belanja)
-    Exercise(
-        id = "u30_s1_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "商场",
-        targetPinyin = "shāngchǎng",
-        targetTranslation = "pusat perbelanjaan / mall",
-        correctAnswer = "pusat perbelanjaan / mall",
-        audioToSpeak = "商场",
-        pictureOptions = listOf(
-            PictureOption("u30_s1_p1_opt7_1", "mall", "", R.drawable.art_shop_mall, true),
-            PictureOption("u30_s1_p1_opt7_2", "sepuluh ribu", "", R.drawable.ic_fin_ten_thousand, false),
-            PictureOption("u30_s1_p1_opt7_3", "pekan", "", R.drawable.art_cal_week_cycle, false),
-            PictureOption("u30_s1_p1_opt7_4", "cerah", "", R.drawable.art_weather_sunny, false)
-        )
-    ),
-
-    // 8. Soal 8: Ketik Pinyin (mall -> shāngchǎng)
-    Exercise(
-        id = "u30_s1_p1_q8",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "pusat perbelanjaan / mall",
+        targetTranslation = "mal / pusat perbelanjaan",
         sentenceWithBlank = "商场 (________)",
         targetHanzi = "商场",
         targetPinyin = "shāngchǎng",
@@ -128,182 +77,209 @@ val bab30Stage1Part1Exercises = listOf(
         keyboardKeys = listOf("s", "h", "a", "n", "g", "c", "e", "i", "o", "u", "b", "d"),
         audioToSpeak = "商场"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Hari ini saya berjalan dua puluh ribu langkah.)
+    Exercise(
+        id = "u30_s1_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这辆 车 十 万 块",
+        targetPinyin = "Zhèliàng chē shí wàn kuài",
+        targetTranslation = "Mobil ini seratus ribu yuan.",
+        options = listOf(
+            "Mobil ini seratus ribu yuan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Mobil ini seratus ribu yuan.",
+        audioToSpeak = "这辆车十万块。"
+    ),
+    Exercise(
+        id = "u30_s1_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "周末 商场 里 很 热闹",
+        targetPinyin = "Zhōumò shāngchǎng lǐ hěn rènao",
+        targetTranslation = "Akhir pekan di mal sangat ramai.",
+        options = listOf(
+            "Akhir pekan di mal sangat ramai.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Akhir pekan di mal sangat ramai.",
+        audioToSpeak = "周末商场里很热闹。"
+    ),
+    Exercise(
+        id = "u30_s1_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "这辆 车 十 万 块",
+        targetPinyin = "Zhèliàng chē shí wàn kuài",
+        targetTranslation = "Mobil ini seratus ribu yuan.",
+        sentenceWithBlank = "Mobil ini seratus ribu yuan. (arti 万 = ________)",
+        options = listOf("sepuluh ribu", "mal", "pekan", "cerah"),
+        correctAnswer = "sepuluh ribu",
+        audioToSpeak = "这辆车十万块。"
+    ),
     Exercise(
         id = "u30_s1_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Hari ini saya jalan 20.000 langkah.",
-        targetHanzi = "今天 我 走 了 两万 步。",
-        targetPinyin = "Jīntiān wǒ zǒu le liǎngwàn bù.",
-        wordChips = listOf("今天:jīntiān", "我:wǒ", "走:zǒu", "了:le", "两万:liǎngwàn", "步。:bù.", "一万:yíwàn"),
-        correctAnswer = "今天,我,走,了,两万,步。",
-        audioToSpeak = "今天我走了两万步。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Mobil ini seratus ribu yuan.",
+        targetHanzi = "这辆 车 十 万 块",
+        targetPinyin = "Zhèliàng chē shí wàn kuài",
+        wordChips = listOf("这辆:Zhèliàng", "车:chē", "十:shí", "万:wàn", "块:kuài"),
+        correctAnswer = "这辆,车,十,万,块",
+        illustrationRes = 0,
+        audioToSpeak = "这辆车十万块。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Hitungan Sepuluh Ribu)
     Exercise(
-        id = "u30_s1_p1_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u30_s1_p1_m10_1", "万", "wàn", "sepuluh ribu"),
-            MatchPairItem("u30_s1_p1_m10_2", "两万", "liǎngwàn", "dua puluh ribu"),
-            MatchPairItem("u30_s1_p1_m10_3", "大商场", "dà shāngchǎng", "mall megah"),
-            MatchPairItem("u30_s1_p1_m10_4", "买东西", "mǎi dōngxi", "belanja barang")
-        )
+        id = "u30_s1_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Akhir pekan di mal sangat ramai.",
+        targetHanzi = "周末 商场 里 很 热闹",
+        targetPinyin = "Zhōumò shāngchǎng lǐ hěn rènao",
+        wordChips = listOf("周末:Zhōumò", "商场:shāngchǎng", "里:lǐ", "很:hěn", "热闹:rènao"),
+        correctAnswer = "周末,商场,里,很,热闹",
+        audioToSpeak = "周末商场里很热闹。"
     )
 )
 
 val bab30Stage1Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (商场 -> mall belanja)
     Exercise(
         id = "u30_s1_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "商场",
-        targetPinyin = "shāngchǎng",
-        targetTranslation = "mall",
-        correctAnswer = "mall",
-        audioToSpeak = "商场",
+        targetHanzi = "万",
+        targetPinyin = "wàn",
+        targetTranslation = "sepuluh ribu",
+        correctAnswer = "sepuluh ribu",
+        audioToSpeak = "万",
         pictureOptions = listOf(
-            PictureOption("u30_s1_p2_opt1", "mall", "", R.drawable.art_shop_mall, true),
-            PictureOption("u30_s1_p2_opt2", "uang 10.000", "", R.drawable.ic_fin_ten_thousand, false),
-            PictureOption("u30_s1_p2_opt3", "pekan", "", R.drawable.art_cal_week_cycle, false),
-            PictureOption("u30_s1_p2_opt4", "piala", "", R.drawable.art_eval_trophy, false)
+            PictureOption("u30_s1_p2_p1_1", "sepuluh ribu", "", R.drawable.art_fam_grandmother, true),
+            PictureOption("u30_s1_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u30_s1_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u30_s1_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Di dalam mall ada banyak restoran.)
     Exercise(
         id = "u30_s1_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Di dalam mall ada banyak restoran.",
-        targetHanzi = "商场 里 有 很多 饭馆。",
-        targetPinyin = "Shāngchǎng lǐ yǒu hěn duō fànguǎn.",
-        wordChips = listOf("商场:shāngchǎng", "里:lǐ", "有:yǒu", "很多:hěn duō", "饭馆。:fànguǎn.", "学校:xuéxiào"),
-        correctAnswer = "商场,里,有,很多,饭馆。",
-        audioToSpeak = "商场里有很多饭馆。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "商场",
+        targetPinyin = "shāngchǎng",
+        targetTranslation = "mal / pusat perbelanjaan",
+        correctAnswer = "mal / pusat perbelanjaan",
+        audioToSpeak = "商场",
+        pictureOptions = listOf(
+            PictureOption("u30_s1_p2_p2_1", "mal / pusat perbelanjaan", "", R.drawable.art_shop_mall, true),
+            PictureOption("u30_s1_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u30_s1_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u30_s1_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Angka Besar & Toko)
     Exercise(
-        id = "u30_s1_p2_m3",
+        id = "u30_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u30_s1_p2_m1", "一万", "yíwàn", "10.000"),
-            MatchPairItem("u30_s1_p2_m2", "商场里", "shāngchǎng lǐ", "di dalam mall"),
-            MatchPairItem("u30_s1_p2_m3", "两万块", "liǎngwàn kuài", "20.000 yuan"),
-            MatchPairItem("u30_s1_p2_m4", "很多饭馆", "hěn duō fànguǎn", "banyak restoran")
+            MatchPairItem("u30_s1_p2_q3_1", "万", "wàn", "sepuluh ribu"),
+            MatchPairItem("u30_s1_p2_q3_2", "商场", "shāngchǎng", "mal / pusat perbelanjaan"),
+            MatchPairItem("u30_s1_p2_q3_3", "周", "zhōu", "pekan / minggu"),
+            MatchPairItem("u30_s1_p2_q3_4", "晴", "qíng", "cerah")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (sepuluh ribu -> yíwàn)
     Exercise(
         id = "u30_s1_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
         targetTranslation = "sepuluh ribu",
-        sentenceWithBlank = "一万 (________)",
-        targetHanzi = "一万",
-        targetPinyin = "yíwàn",
-        correctAnswer = "yiwan",
-        keyboardKeys = listOf("y", "i", "w", "a", "n", "e", "o", "u", "b", "d", "g", "h"),
-        audioToSpeak = "一万"
+        sentenceWithBlank = "万 (________)",
+        targetHanzi = "万",
+        targetPinyin = "wàn",
+        correctAnswer = "wan",
+        keyboardKeys = listOf("w", "a", "n", "e", "i", "o", "u", "b", "d", "g", "h", "j"),
+        audioToSpeak = "万"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u30_s1_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Saya ingin pergi ke mall membeli baju.",
-        targetHanzi = "我 想 去 商场 买 衣服。",
-        targetPinyin = "Wǒ xiǎng qù shāngchǎng mǎi yīfu.",
-        wordChips = listOf("我:wǒ", "想:xiǎng", "去:qù", "商场:shāngchǎng", "买:mǎi", "衣服。:yīfu.", "卖:mài"),
-        correctAnswer = "我,想,去,商场,买,衣服。",
-        illustrationRes = 0,
-        audioToSpeak = "我想去商场买衣服。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "mal / pusat perbelanjaan",
+        sentenceWithBlank = "商场 (________)",
+        targetHanzi = "商场",
+        targetPinyin = "shāngchǎng",
+        correctAnswer = "shangchang",
+        keyboardKeys = listOf("s", "h", "a", "n", "g", "c", "e", "i", "o", "u", "b", "d"),
+        audioToSpeak = "商场"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u30_s1_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "那 部 手机 要 一万 块 钱。",
-        targetPinyin = "Nà bù shǒujī yào yíwàn kuài qián.",
-        targetTranslation = "Ponsel itu harganya sepuluh ribu yuan.",
-        correctAnswer = "Nà bù shǒujī yào yíwàn kuài qián.\n那 部 手机 要 一万 块 钱。",
+        targetHanzi = "这座 体育馆 能容纳 三万 名 观众",
+        targetPinyin = "Zhèzuò tǐyùguǎn néngróngnà sānwàn míng guānzhòng",
+        targetTranslation = "Stadion ini mampu menampung tiga puluh ribu penonton.",
         options = listOf(
-            "Nà bù shǒujī yào yíwàn kuài qián.\n那 部 手机 要 一万 块 钱。",
-            "Nà bù shǒujī yào liǎngwàn kuài qián.\n那 部 手机 要 两万 块 钱。",
-            "Zhè bù shǒujī yào yíwàn kuài qián.\n这 部 手机 要 一万 块 钱。"
+            "Stadion ini mampu menampung tiga puluh ribu penonton.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "那部手机要一万块钱。"
+        correctAnswer = "Stadion ini mampu menampung tiga puluh ribu penonton.",
+        audioToSpeak = "这座体育馆能容纳三万名观众。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (万 -> 10.000)
     Exercise(
         id = "u30_s1_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "万",
-        targetPinyin = "wàn",
-        targetTranslation = "10.000",
-        correctAnswer = "10.000",
-        audioToSpeak = "万",
-        pictureOptions = listOf(
-            PictureOption("u30_s1_p2_opt7_1", "10.000", "", R.drawable.ic_fin_ten_thousand, true),
-            PictureOption("u30_s1_p2_opt7_2", "mall", "", R.drawable.art_shop_mall, false),
-            PictureOption("u30_s1_p2_opt7_3", "pekan", "", R.drawable.art_cal_week_cycle, false),
-            PictureOption("u30_s1_p2_opt7_4", "cerah", "", R.drawable.art_weather_sunny, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "新开的 商场 里有 餐厅 和 电影院",
+        targetPinyin = "Xīnkāide shāngchǎng lǐyǒu cāntīng hé diànyǐngyuàn",
+        targetTranslation = "Di mal yang baru buka ada restoran dan bioskop.",
+        options = listOf(
+            "Di mal yang baru buka ada restoran dan bioskop.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Di mal yang baru buka ada restoran dan bioskop.",
+        audioToSpeak = "新开的商场里有餐厅和电影院。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (dua puluh ribu -> liǎngwàn)
     Exercise(
         id = "u30_s1_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "dua puluh ribu",
-        sentenceWithBlank = "两万 (________)",
-        targetHanzi = "两万",
-        targetPinyin = "liǎngwàn",
-        correctAnswer = "liangwan",
-        keyboardKeys = listOf("l", "i", "a", "n", "g", "w", "e", "o", "u", "b", "d", "h"),
-        audioToSpeak = "两万"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "这座 体育馆 能容纳 三万 名 观众",
+        targetPinyin = "Zhèzuò tǐyùguǎn néngróngnà sānwàn míng guānzhòng",
+        targetTranslation = "Stadion ini mampu menampung tiga puluh ribu penonton.",
+        sentenceWithBlank = "Stadion ini mampu menampung tiga puluh ribu penonton. (arti 万 = ________)",
+        options = listOf("sepuluh ribu", "mal", "pekan", "cerah"),
+        correctAnswer = "sepuluh ribu",
+        audioToSpeak = "这座体育馆能容纳三万名观众。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Mall ini buka pada pukul sembilan pagi.)
     Exercise(
         id = "u30_s1_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Mall buka jam sembilan pagi.",
-        targetHanzi = "商场 早上 九点 开门。",
-        targetPinyin = "Shāngchǎng zǎoshang jiǔdiǎn kāimén.",
-        wordChips = listOf("商场:shāngchǎng", "早上:zǎoshang", "九点:jiǔdiǎn", "开门。:kāimén.", "关门:guānmén"),
-        correctAnswer = "商场,早上,九点,开门。",
-        audioToSpeak = "商场早上九点开门。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Stadion ini mampu menampung tiga puluh ribu penonton.",
+        targetHanzi = "这座 体育馆 能容纳 三万 名 观众",
+        targetPinyin = "Zhèzuò tǐyùguǎn néngróngnà sānwàn míng guānzhòng",
+        wordChips = listOf("这座:Zhèzuò", "体育馆:tǐyùguǎn", "能容纳:néngróngnà", "三万:sānwàn", "名:míng", "观众:guānzhòng"),
+        correctAnswer = "这座,体育馆,能容纳,三万,名,观众",
+        illustrationRes = 0,
+        audioToSpeak = "这座体育馆能容纳三万名观众。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Mall & Finansial)
     Exercise(
-        id = "u30_s1_p2_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u30_s1_p2_m10_1", "商场开门", "shāngchǎng kāimén", "mall buka"),
-            MatchPairItem("u30_s1_p2_m10_2", "一万块", "yíwàn kuài", "10 ribu yuan"),
-            MatchPairItem("u30_s1_p2_m10_3", "买新衣服", "mǎi xīn yīfu", "beli baju baru"),
-            MatchPairItem("u30_s1_p2_m10_4", "太贵了", "tài guì le", "kemahalan")
-        )
+        id = "u30_s1_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Di mal yang baru buka ada restoran dan bioskop.",
+        targetHanzi = "新开的 商场 里有 餐厅 和 电影院",
+        targetPinyin = "Xīnkāide shāngchǎng lǐyǒu cāntīng hé diànyǐngyuàn",
+        wordChips = listOf("新开的:Xīnkāide", "商场:shāngchǎng", "里有:lǐyǒu", "餐厅:cāntīng", "和:hé", "电影院:diànyǐngyuàn"),
+        correctAnswer = "新开的,商场,里有,餐厅,和,电影院",
+        audioToSpeak = "新开的商场里有餐厅和电影院。"
     )
 )

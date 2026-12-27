@@ -1,105 +1,16 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 20 - Stage 1: Kiri & Sebelah Kiri
+ * Kosakata: 左 (zuǒ), 左边 (zuǒbian)
+ */
 
 val bab20Stage1Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (左边 -> sebelah kiri)
     Exercise(
         id = "u20_s1_p1_q1",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "左边",
-        targetPinyin = "zuǒbian",
-        targetTranslation = "sebelah kiri",
-        correctAnswer = "sebelah kiri",
-        audioToSpeak = "左边",
-        pictureOptions = listOf(
-            PictureOption("u20_s1_p1_opt1", "sebelah kiri", "", R.drawable.art_pos_left, true),
-            PictureOption("u20_s1_p1_opt2", "sebelah kanan", "", R.drawable.art_pos_right, false),
-            PictureOption("u20_s1_p1_opt3", "di depan", "", R.drawable.art_pos_front, false),
-            PictureOption("u20_s1_p1_opt4", "di belakang", "", R.drawable.ic_pos_back, false)
-        )
-    ),
-
-    // 2. Soal 2: Susun Kalimat (Sekolah berada di sebelah kiri rumah sakit.)
-    Exercise(
-        id = "u20_s1_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Sekolah di sebelah kiri rumah sakit.",
-        targetHanzi = "学校 在 医院 的 左边。",
-        targetPinyin = "Xuéxiào zài yīyuàn de zuǒbian.",
-        wordChips = listOf("学校:xuéxiào", "在:zài", "医院:yīyuàn", "的:de", "左边。:zuǒbian.", "右边:yòubian"),
-        correctAnswer = "学校,在,医院,的,左边。",
-        audioToSpeak = "学校在医院的左边。"
-    ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Kiri & Kanan)
-    Exercise(
-        id = "u20_s1_p1_q3",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u20_s1_p1_m1", "左", "zuǒ", "kiri"),
-            MatchPairItem("u20_s1_p1_m2", "左边", "zuǒbian", "sebelah kiri"),
-            MatchPairItem("u20_s1_p1_m3", "往左走", "wǎng zuǒ zǒu", "jalan ke kiri"),
-            MatchPairItem("u20_s1_p1_m4", "书店", "shūdiàn", "toko buku")
-        )
-    ),
-
-    // 4. Soal 4: Ketik Pinyin (sebelah kiri -> zuǒbian)
-    Exercise(
-        id = "u20_s1_p1_q4",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "sebelah kiri",
-        sentenceWithBlank = "左边 (________)",
-        targetHanzi = "左边",
-        targetPinyin = "zuǒbian",
-        correctAnswer = "zuobian",
-        keyboardKeys = listOf("z", "u", "o", "b", "i", "a", "n", "e", "d", "g", "h", "j"),
-        audioToSpeak = "左边"
-    ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
-    Exercise(
-        id = "u20_s1_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Lihat ke kiri ada sebuah toko buku.",
-        targetHanzi = "往 左 看 有 一 家 书店。",
-        targetPinyin = "Wǎng zuǒ kàn yǒu yì jiā shūdiàn.",
-        wordChips = listOf("往:wǎng", "左:zuǒ", "看:kàn", "有:yǒu", "一:yì", "家:jiā", "书店。:shūdiàn.", "右:yòu"),
-        correctAnswer = "往,左,看,有,一,家,书店。",
-        illustrationRes = 0,
-        audioToSpeak = "往左看有一家书店。"
-    ),
-
-    // 6. Soal 6: Pilihan Kalimat
-    Exercise(
-        id = "u20_s1_p1_q6",
-        type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "我 坐 在 他 的 左边。",
-        targetPinyin = "Wǒ zuò zài tā de zuǒbian.",
-        targetTranslation = "Saya duduk di sebelah kirinya.",
-        correctAnswer = "Wǒ zuò zài tā de zuǒbian.\n我 坐 在 他 的 左边。",
-        options = listOf(
-            "Wǒ zuò zài tā de zuǒbian.\n我 坐 在 他 的 左边。",
-            "Wǒ zuò zài tā de yòubian.\n我 坐 在 他 的 右边。",
-            "Tā zuò zài wǒ de zuǒbian.\n他 坐 在 我 的 左边。"
-        ),
-        audioToSpeak = "我坐在他的左边。"
-    ),
-
-    // 7. Soal 7: Pilihan Gambar (左 -> kiri)
-    Exercise(
-        id = "u20_s1_p1_q7",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
         targetHanzi = "左",
@@ -108,16 +19,42 @@ val bab20Stage1Part1Exercises = listOf(
         correctAnswer = "kiri",
         audioToSpeak = "左",
         pictureOptions = listOf(
-            PictureOption("u20_s1_p1_opt7_1", "kiri", "", R.drawable.art_pos_left, true),
-            PictureOption("u20_s1_p1_opt7_2", "kanan", "", R.drawable.art_pos_right, false),
-            PictureOption("u20_s1_p1_opt7_3", "atas", "", R.drawable.art_pos_up, false),
-            PictureOption("u20_s1_p1_opt7_4", "bawah", "", R.drawable.art_pos_down, false)
+            PictureOption("u20_s1_p1_p1_1", "kiri", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u20_s1_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u20_s1_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u20_s1_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 8. Soal 8: Ketik Pinyin (kiri -> zuǒ)
     Exercise(
-        id = "u20_s1_p1_q8",
+        id = "u20_s1_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "左边",
+        targetPinyin = "zuǒbian",
+        targetTranslation = "sebelah kiri",
+        correctAnswer = "sebelah kiri",
+        audioToSpeak = "左边",
+        pictureOptions = listOf(
+            PictureOption("u20_s1_p1_p2_1", "sebelah kiri", "", R.drawable.art_edu_study, true),
+            PictureOption("u20_s1_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u20_s1_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u20_s1_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u20_s1_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u20_s1_p1_q3_1", "左", "zuǒ", "kiri"),
+            MatchPairItem("u20_s1_p1_q3_2", "左边", "zuǒbian", "sebelah kiri"),
+            MatchPairItem("u20_s1_p1_q3_3", "右", "yòu", "kanan"),
+            MatchPairItem("u20_s1_p1_q3_4", "右边", "yòubian", "sebelah kanan")
+        )
+    ),
+    Exercise(
+        id = "u20_s1_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
         targetTranslation = "kiri",
@@ -128,182 +65,221 @@ val bab20Stage1Part1Exercises = listOf(
         keyboardKeys = listOf("z", "u", "o", "a", "e", "i", "b", "d", "g", "h", "j", "l"),
         audioToSpeak = "左"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Di sebelah kiri ada dua orang anak kecil.)
+    Exercise(
+        id = "u20_s1_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "sebelah kiri",
+        sentenceWithBlank = "左边 (________)",
+        targetHanzi = "左边",
+        targetPinyin = "zuǒbian",
+        correctAnswer = "zuobian",
+        keyboardKeys = listOf("z", "u", "o", "b", "i", "a", "n", "e", "d", "g", "h", "j"),
+        audioToSpeak = "左边"
+    ),
+    Exercise(
+        id = "u20_s1_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "前面 路口 往 左 拐",
+        targetPinyin = "Qiánmiàn lùkǒu wǎng zuǒ guǎi",
+        targetTranslation = "Di persimpangan depan belok kiri.",
+        options = listOf(
+            "Di persimpangan depan belok kiri.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Di persimpangan depan belok kiri.",
+        audioToSpeak = "前面路口往左拐。"
+    ),
+    Exercise(
+        id = "u20_s1_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "书店 在 银行 左边",
+        targetPinyin = "Shūdiàn zài yínháng zuǒbian",
+        targetTranslation = "Toko buku ada di sebelah kiri bank.",
+        options = listOf(
+            "Toko buku ada di sebelah kiri bank.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Toko buku ada di sebelah kiri bank.",
+        audioToSpeak = "书店在银行左边。"
+    ),
+    Exercise(
+        id = "u20_s1_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "前面 路口 往 左 拐",
+        targetPinyin = "Qiánmiàn lùkǒu wǎng zuǒ guǎi",
+        targetTranslation = "Di persimpangan depan belok kiri.",
+        sentenceWithBlank = "Di persimpangan depan belok kiri. (arti 左 = ________)",
+        options = listOf("kiri", "sebelah kiri", "kanan", "sebelah kanan"),
+        correctAnswer = "kiri",
+        audioToSpeak = "前面路口往左拐。"
+    ),
     Exercise(
         id = "u20_s1_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Di sebelah kiri ada dua anak.",
-        targetHanzi = "左边 有 两 个 小孩儿。",
-        targetPinyin = "Zuǒbian yǒu liǎng gè xiǎoháiér.",
-        wordChips = listOf("左边:zuǒbian", "有:yǒu", "两:liǎng", "个:gè", "小孩儿。:xiǎoháiér.", "右边:yòubian"),
-        correctAnswer = "左边,有,两,个,小孩儿。",
-        audioToSpeak = "左边有两个小孩儿。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Di persimpangan depan belok kiri.",
+        targetHanzi = "前面 路口 往 左 拐",
+        targetPinyin = "Qiánmiàn lùkǒu wǎng zuǒ guǎi",
+        wordChips = listOf("前面:Qiánmiàn", "路口:lùkǒu", "往:wǎng", "左:zuǒ", "拐:guǎi"),
+        correctAnswer = "前面,路口,往,左,拐",
+        illustrationRes = 0,
+        audioToSpeak = "前面路口往左拐。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Sisi Kiri)
     Exercise(
-        id = "u20_s1_p1_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u20_s1_p1_m10_1", "左", "zuǒ", "kiri"),
-            MatchPairItem("u20_s1_p1_m10_2", "左边", "zuǒbian", "sebelah kiri"),
-            MatchPairItem("u20_s1_p1_m10_3", "坐在左边", "zuò zài zuǒbian", "duduk di kiri"),
-            MatchPairItem("u20_s1_p1_m10_4", "往左", "wǎng zuǒ", "ke kiri")
-        )
+        id = "u20_s1_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Toko buku ada di sebelah kiri bank.",
+        targetHanzi = "书店 在 银行 左边",
+        targetPinyin = "Shūdiàn zài yínháng zuǒbian",
+        wordChips = listOf("书店:Shūdiàn", "在:zài", "银行:yínháng", "左边:zuǒbian"),
+        correctAnswer = "书店,在,银行,左边",
+        audioToSpeak = "书店在银行左边。"
     )
 )
 
 val bab20Stage1Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (右边 -> sebelah kanan)
     Exercise(
         id = "u20_s1_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "右边",
-        targetPinyin = "yòubian",
-        targetTranslation = "sebelah kanan",
-        correctAnswer = "sebelah kanan",
-        audioToSpeak = "右边",
+        targetHanzi = "左",
+        targetPinyin = "zuǒ",
+        targetTranslation = "kiri",
+        correctAnswer = "kiri",
+        audioToSpeak = "左",
         pictureOptions = listOf(
-            PictureOption("u20_s1_p2_opt1", "sebelah kanan", "", R.drawable.art_pos_right, true),
-            PictureOption("u20_s1_p2_opt2", "sebelah kiri", "", R.drawable.art_pos_left, false),
-            PictureOption("u20_s1_p2_opt3", "di depan", "", R.drawable.art_pos_front, false),
-            PictureOption("u20_s1_p2_opt4", "di belakang", "", R.drawable.ic_pos_back, false)
+            PictureOption("u20_s1_p2_p1_1", "kiri", "", R.drawable.art_tour_travel, true),
+            PictureOption("u20_s1_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u20_s1_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u20_s1_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Toilet berada di sebelah kanan tangga.)
     Exercise(
         id = "u20_s1_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Toilet di sebelah kanan tangga.",
-        targetHanzi = "洗手间 在 楼梯 的 右边。",
-        targetPinyin = "Xǐshǒujiān zài lóutī de yòubian.",
-        wordChips = listOf("洗手间:xǐshǒujiān", "在:zài", "楼梯:lóutī", "的:de", "右边。:yòubian.", "左边:zuǒbian"),
-        correctAnswer = "洗手间,在,楼梯,的,右边。",
-        audioToSpeak = "洗手间在楼梯的右边。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "左边",
+        targetPinyin = "zuǒbian",
+        targetTranslation = "sebelah kiri",
+        correctAnswer = "sebelah kiri",
+        audioToSpeak = "左边",
+        pictureOptions = listOf(
+            PictureOption("u20_s1_p2_p2_1", "sebelah kiri", "", R.drawable.art_two_friends, true),
+            PictureOption("u20_s1_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u20_s1_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u20_s1_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Sisi Kanan)
     Exercise(
-        id = "u20_s1_p2_m3",
+        id = "u20_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u20_s1_p2_m1", "右", "yòu", "kanan"),
-            MatchPairItem("u20_s1_p2_m2", "右边", "yòubian", "sebelah kanan"),
-            MatchPairItem("u20_s1_p2_m3", "往右走", "wǎng yòu zǒu", "jalan ke kanan"),
-            MatchPairItem("u20_s1_p2_m4", "洗手间", "xǐshǒujiān", "toilet")
+            MatchPairItem("u20_s1_p2_q3_1", "左", "zuǒ", "kiri"),
+            MatchPairItem("u20_s1_p2_q3_2", "左边", "zuǒbian", "sebelah kiri"),
+            MatchPairItem("u20_s1_p2_q3_3", "右", "yòu", "kanan"),
+            MatchPairItem("u20_s1_p2_q3_4", "右边", "yòubian", "sebelah kanan")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (sebelah kanan -> yòubian)
     Exercise(
         id = "u20_s1_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "sebelah kanan",
-        sentenceWithBlank = "右边 (________)",
-        targetHanzi = "右边",
-        targetPinyin = "yòubian",
-        correctAnswer = "youbian",
-        keyboardKeys = listOf("y", "o", "u", "b", "i", "a", "n", "e", "d", "g", "h", "j"),
-        audioToSpeak = "右边"
+        targetTranslation = "kiri",
+        sentenceWithBlank = "左 (________)",
+        targetHanzi = "左",
+        targetPinyin = "zuǒ",
+        correctAnswer = "zuo",
+        keyboardKeys = listOf("z", "u", "o", "a", "e", "i", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "左"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u20_s1_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Sampai di perempatan jalan silakan jalan ke kanan.",
-        targetHanzi = "到 了 路口 请 往 右 走。",
-        targetPinyin = "Dào le lùkǒu qǐng wǎng yòu zǒu.",
-        wordChips = listOf("到:dào", "了:le", "路口:lùkǒu", "请:qǐng", "往:wǎng", "右:yòu", "走。:zǒu.", "左:zuǒ"),
-        correctAnswer = "到,了,路口,请,往,右,走。",
-        illustrationRes = 0,
-        audioToSpeak = "到了路口请往右走。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "sebelah kiri",
+        sentenceWithBlank = "左边 (________)",
+        targetHanzi = "左边",
+        targetPinyin = "zuǒbian",
+        correctAnswer = "zuobian",
+        keyboardKeys = listOf("z", "u", "o", "b", "i", "a", "n", "e", "d", "g", "h", "j"),
+        audioToSpeak = "左边"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u20_s1_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "桌子 的 右边 放 着 一 台 电脑。",
-        targetPinyin = "Zhuōzi de yòubian fàng zhe yì tái diànnǎo.",
-        targetTranslation = "Di sebelah kanan meja diletakkan sebuah komputer.",
-        correctAnswer = "Zhuōzi de yòubian fàng zhe yì tái diànnǎo.\n桌子 的 右边 放 着 一 台 电脑。",
+        targetHanzi = "走路 时请 靠右 别走 左 边",
+        targetPinyin = "Zǒulù shíqǐng kàoyòu biézǒu zuǒ biān",
+        targetTranslation = "Saat berjalan harap ambil kanan, jangan sisi kiri.",
         options = listOf(
-            "Zhuōzi de yòubian fàng zhe yì tái diànnǎo.\n桌子 的 右边 放 着 一 台 电脑。",
-            "Zhuōzi de zuǒbian fàng zhe yì tái diànnǎo.\n桌子 的 左边 放 着 一 台 电脑。",
-            "Zhuōzi de shàngmiàn fàng zhe yì tái diànnǎo.\n桌子 的 上面 放 着 一 台 电脑。"
+            "Saat berjalan harap ambil kanan, jangan sisi kiri.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "桌子的右边放着一台电脑。"
+        correctAnswer = "Saat berjalan harap ambil kanan, jangan sisi kiri.",
+        audioToSpeak = "走路时请靠右别走左边。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (右 -> kanan)
     Exercise(
         id = "u20_s1_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "右",
-        targetPinyin = "yòu",
-        targetTranslation = "kanan",
-        correctAnswer = "kanan",
-        audioToSpeak = "右",
-        pictureOptions = listOf(
-            PictureOption("u20_s1_p2_opt7_1", "kanan", "", R.drawable.art_pos_right, true),
-            PictureOption("u20_s1_p2_opt7_2", "kiri", "", R.drawable.art_pos_left, false),
-            PictureOption("u20_s1_p2_opt7_3", "depan", "", R.drawable.art_pos_front, false),
-            PictureOption("u20_s1_p2_opt7_4", "belakang", "", R.drawable.ic_pos_back, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我座位 左边 坐着 一位 印尼 同学",
+        targetPinyin = "Wǒzuòwèi zuǒbian zuòzhe yíwèi Yìnní tóngxué",
+        targetTranslation = "Di sebelah kiri kursi saya duduk teman dari Indonesia.",
+        options = listOf(
+            "Di sebelah kiri kursi saya duduk teman dari Indonesia.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Di sebelah kiri kursi saya duduk teman dari Indonesia.",
+        audioToSpeak = "我座位左边坐着一位印尼同学。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (kanan -> yòu)
     Exercise(
         id = "u20_s1_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "kanan",
-        sentenceWithBlank = "右 (________)",
-        targetHanzi = "右",
-        targetPinyin = "yòu",
-        correctAnswer = "you",
-        keyboardKeys = listOf("y", "o", "u", "a", "e", "i", "b", "d", "g", "h", "j", "l"),
-        audioToSpeak = "右"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "走路 时请 靠右 别走 左 边",
+        targetPinyin = "Zǒulù shíqǐng kàoyòu biézǒu zuǒ biān",
+        targetTranslation = "Saat berjalan harap ambil kanan, jangan sisi kiri.",
+        sentenceWithBlank = "Saat berjalan harap ambil kanan, jangan sisi kiri. (arti 左 = ________)",
+        options = listOf("kiri", "sebelah kiri", "kanan", "sebelah kanan"),
+        correctAnswer = "kiri",
+        audioToSpeak = "走路时请靠右别走左边。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Tangan kanan saya memegang sebuah pena.)
     Exercise(
         id = "u20_s1_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Tangan kanan saya memegang pena.",
-        targetHanzi = "我 的 右 手 拿 着 笔。",
-        targetPinyin = "Wǒ de yòu shǒu ná zhe bǐ.",
-        wordChips = listOf("我:wǒ", "的:de", "右:yòu", "手:shǒu", "拿:ná", "着:zhe", "笔。:bǐ.", "左:zuǒ"),
-        correctAnswer = "我,的,右,手,拿,着,笔。",
-        audioToSpeak = "我的右手拿着笔。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Saat berjalan harap ambil kanan, jangan sisi kiri.",
+        targetHanzi = "走路 时请 靠右 别走 左 边",
+        targetPinyin = "Zǒulù shíqǐng kàoyòu biézǒu zuǒ biān",
+        wordChips = listOf("走路:Zǒulù", "时请:shíqǐng", "靠右:kàoyòu", "别走:biézǒu", "左:zuǒ", "边:biān"),
+        correctAnswer = "走路,时请,靠右,别走,左,边",
+        illustrationRes = 0,
+        audioToSpeak = "走路时请靠右别走左边。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Kiri & Kanan)
     Exercise(
-        id = "u20_s1_p2_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u20_s1_p2_m10_1", "左手", "zuǒshǒu", "tangan kiri"),
-            MatchPairItem("u20_s1_p2_m10_2", "右手", "yòushǒu", "tangan kanan"),
-            MatchPairItem("u20_s1_p2_m10_3", "左右", "zuǒyòu", "kiri kanan"),
-            MatchPairItem("u20_s1_p2_m10_4", "往右", "wǎng yòu", "ke kanan")
-        )
+        id = "u20_s1_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Di sebelah kiri kursi saya duduk teman dari Indonesia.",
+        targetHanzi = "我座位 左边 坐着 一位 印尼 同学",
+        targetPinyin = "Wǒzuòwèi zuǒbian zuòzhe yíwèi Yìnní tóngxué",
+        wordChips = listOf("我座位:Wǒzuòwèi", "左边:zuǒbian", "坐着:zuòzhe", "一位:yíwèi", "印尼:Yìnní", "同学:tóngxué"),
+        correctAnswer = "我座位,左边,坐着,一位,印尼,同学",
+        audioToSpeak = "我座位左边坐着一位印尼同学。"
     )
 )

@@ -1,63 +1,63 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 28 - Stage 1: Dibandingkan & Paling
+ * Kosakata: 比 (bǐ), 最 (zuì)
+ */
 
 val bab28Stage1Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (比 -> membandingkan / daripada)
     Exercise(
         id = "u28_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
         targetHanzi = "比",
         targetPinyin = "bǐ",
-        targetTranslation = "daripada / dibandingkan",
-        correctAnswer = "daripada / dibandingkan",
+        targetTranslation = "dibandingkan dengan",
+        correctAnswer = "dibandingkan dengan",
         audioToSpeak = "比",
         pictureOptions = listOf(
-            PictureOption("u28_s1_p1_opt1", "perbandingan", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u28_s1_p1_opt2", "paling", "", R.drawable.art_gram_podium, false),
-            PictureOption("u28_s1_p1_opt3", "derajat", "", R.drawable.art_gram_speedometer, false),
-            PictureOption("u28_s1_p1_opt4", "waktu", "", R.drawable.art_gram_future, false)
+            PictureOption("u28_s1_p1_p1_1", "dibandingkan dengan", "", R.drawable.art_edu_study, true),
+            PictureOption("u28_s1_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u28_s1_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u28_s1_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Cuaca hari ini jauh lebih baik dibanding kemarin.)
     Exercise(
         id = "u28_s1_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Hari ini cuaca lebih baik dari kemarin.",
-        targetHanzi = "今天 天气 比 昨天 好。",
-        targetPinyin = "Jīntiān tiānqì bǐ zuótiān hǎo.",
-        wordChips = listOf("今天:jīntiān", "天气:tiānqì", "比:bǐ", "昨天:zuótiān", "好。:hǎo.", "最:zuì"),
-        correctAnswer = "今天,天气,比,昨天,好。",
-        audioToSpeak = "今天天气比昨天好。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "最",
+        targetPinyin = "zuì",
+        targetTranslation = "paling",
+        correctAnswer = "paling",
+        audioToSpeak = "最",
+        pictureOptions = listOf(
+            PictureOption("u28_s1_p1_p2_1", "paling", "", R.drawable.art_tour_travel, true),
+            PictureOption("u28_s1_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u28_s1_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u28_s1_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Komparasi & Superlatif)
     Exercise(
         id = "u28_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u28_s1_p1_m1", "比", "bǐ", "dibandingkan / daripada"),
-            MatchPairItem("u28_s1_p1_m2", "最", "zuì", "paling / ter-"),
-            MatchPairItem("u28_s1_p1_m3", "最好", "zuì hǎo", "paling baik"),
-            MatchPairItem("u28_s1_p1_m4", "比较", "bǐjiào", "relatif / membandingkan")
+            MatchPairItem("u28_s1_p1_q3_1", "比", "bǐ", "dibandingkan dengan"),
+            MatchPairItem("u28_s1_p1_q3_2", "最", "zuì", "paling"),
+            MatchPairItem("u28_s1_p1_q3_3", "得", "de", "partikel derajat/komplemen"),
+            MatchPairItem("u28_s1_p1_q3_4", "地", "de", "partikel keterangan (-ly)")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (dibandingkan -> bǐ)
     Exercise(
         id = "u28_s1_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "dibandingkan dengan / daripada",
+        targetTranslation = "dibandingkan dengan",
         sentenceWithBlank = "比 (________)",
         targetHanzi = "比",
         targetPinyin = "bǐ",
@@ -65,62 +65,11 @@ val bab28Stage1Part1Exercises = listOf(
         keyboardKeys = listOf("b", "i", "a", "e", "o", "u", "d", "g", "h", "j", "l", "m"),
         audioToSpeak = "比"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u28_s1_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Di dalam kelas dia berbicara bahasa Mandarin paling bagus.",
-        targetHanzi = "他 汉语 说 得 最 好。",
-        targetPinyin = "Tā Hànyǔ shuō de zuì hǎo.",
-        wordChips = listOf("他:tā", "汉语:Hànyǔ", "说:shuō", "得:de", "最:zuì", "好。:hǎo.", "比:bǐ"),
-        correctAnswer = "他,汉语,说,得,最,好。",
-        illustrationRes = 0,
-        audioToSpeak = "他汉语说得最好。"
-    ),
-
-    // 6. Soal 6: Pilihan Kalimat
-    Exercise(
-        id = "u28_s1_p1_q6",
-        type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "哥哥 比 弟弟 高 五 厘米。",
-        targetPinyin = "Gēge bǐ dìdi gāo wǔ límǐ.",
-        targetTranslation = "Kakak laki-laki lebih tinggi lima sentimeter dibanding adik.",
-        correctAnswer = "Gēge bǐ dìdi gāo wǔ límǐ.\n哥哥 比 弟弟 高 五 厘米。",
-        options = listOf(
-            "Gēge bǐ dìdi gāo wǔ límǐ.\n哥哥 比 弟弟 高 五 厘米。",
-            "Dìdi bǐ gēge gāo wǔ límǐ.\n弟弟 比 哥哥 高 五 厘米。",
-            "Gēge hé dìdi yíyàng gāo.\n哥哥 和 弟弟 一样 高。"
-        ),
-        audioToSpeak = "哥哥比弟弟高五厘米。"
-    ),
-
-    // 7. Soal 7: Pilihan Gambar (最 -> paling / superlatif)
-    Exercise(
-        id = "u28_s1_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "最",
-        targetPinyin = "zuì",
-        targetTranslation = "paling",
-        correctAnswer = "paling",
-        audioToSpeak = "最",
-        pictureOptions = listOf(
-            PictureOption("u28_s1_p1_opt7_1", "paling", "", R.drawable.art_gram_podium, true),
-            PictureOption("u28_s1_p1_opt7_2", "skala banding", "", R.drawable.art_gram_compare_scale, false),
-            PictureOption("u28_s1_p1_opt7_3", "kecepatan", "", R.drawable.art_gram_speedometer, false),
-            PictureOption("u28_s1_p1_opt7_4", "arah", "", R.drawable.ic_gram_manner_running, false)
-        )
-    ),
-
-    // 8. Soal 8: Ketik Pinyin (paling/ter- -> zuì)
-    Exercise(
-        id = "u28_s1_p1_q8",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "paling / ter-",
+        targetTranslation = "paling",
         sentenceWithBlank = "最 (________)",
         targetHanzi = "最",
         targetPinyin = "zuì",
@@ -128,129 +77,94 @@ val bab28Stage1Part1Exercises = listOf(
         keyboardKeys = listOf("z", "u", "i", "a", "e", "o", "b", "d", "g", "h", "j", "l"),
         audioToSpeak = "最"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Saya paling suka makan semangka.)
+    Exercise(
+        id = "u28_s1_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "今天 比 昨天 凉快",
+        targetPinyin = "Jīntiān bǐ zuótiān liángkuai",
+        targetTranslation = "Hari ini lebih sejuk daripada kemarin.",
+        options = listOf(
+            "Hari ini lebih sejuk daripada kemarin.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Hari ini lebih sejuk daripada kemarin.",
+        audioToSpeak = "今天比昨天凉快。"
+    ),
+    Exercise(
+        id = "u28_s1_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我 最 喜欢 吃 芒果",
+        targetPinyin = "Wǒ zuì xǐhuan chī mángguǒ",
+        targetTranslation = "Saya paling suka makan mangga.",
+        options = listOf(
+            "Saya paling suka makan mangga.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saya paling suka makan mangga.",
+        audioToSpeak = "我最喜欢吃芒果。"
+    ),
+    Exercise(
+        id = "u28_s1_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "今天 比 昨天 凉快",
+        targetPinyin = "Jīntiān bǐ zuótiān liángkuai",
+        targetTranslation = "Hari ini lebih sejuk daripada kemarin.",
+        sentenceWithBlank = "Hari ini lebih sejuk daripada kemarin. (arti 比 = ________)",
+        options = listOf("dibandingkan dengan", "paling", "partikel derajat", "partikel keterangan (-ly)"),
+        correctAnswer = "dibandingkan dengan",
+        audioToSpeak = "今天比昨天凉快。"
+    ),
     Exercise(
         id = "u28_s1_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Saya paling suka makan semangka.",
-        targetHanzi = "我 最 喜欢 吃 西瓜。",
-        targetPinyin = "Wǒ zuì xǐhuan chī xīguā.",
-        wordChips = listOf("我:wǒ", "最:zuì", "喜欢:xǐhuan", "吃:chī", "西瓜。:xīguā.", "比:bǐ"),
-        correctAnswer = "我,最,喜欢,吃,西瓜。",
-        audioToSpeak = "我最喜欢吃西瓜。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Hari ini lebih sejuk daripada kemarin.",
+        targetHanzi = "今天 比 昨天 凉快",
+        targetPinyin = "Jīntiān bǐ zuótiān liángkuai",
+        wordChips = listOf("今天:Jīntiān", "比:bǐ", "昨天:zuótiān", "凉快:liángkuai"),
+        correctAnswer = "今天,比,昨天,凉快",
+        illustrationRes = 0,
+        audioToSpeak = "今天比昨天凉快。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Komparasi)
     Exercise(
-        id = "u28_s1_p1_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u28_s1_p1_m10_1", "比", "bǐ", "daripada"),
-            MatchPairItem("u28_s1_p1_m2", "最", "zuì", "ter- / paling"),
-            MatchPairItem("u28_s1_p1_m3", "比我高", "bǐ wǒ gāo", "lebih tinggi dariku"),
-            MatchPairItem("u28_s1_p1_m4", "最喜欢", "zuì xǐhuan", "paling disukai")
-        )
+        id = "u28_s1_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Saya paling suka makan mangga.",
+        targetHanzi = "我 最 喜欢 吃 芒果",
+        targetPinyin = "Wǒ zuì xǐhuan chī mángguǒ",
+        wordChips = listOf("我:Wǒ", "最:zuì", "喜欢:xǐhuan", "吃:chī", "芒果:mángguǒ"),
+        correctAnswer = "我,最,喜欢,吃,芒果",
+        audioToSpeak = "我最喜欢吃芒果。"
     )
 )
 
 val bab28Stage1Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (比 -> perbandingan timbangan)
     Exercise(
         id = "u28_s1_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
         targetHanzi = "比",
         targetPinyin = "bǐ",
-        targetTranslation = "perbandingan",
-        correctAnswer = "perbandingan",
+        targetTranslation = "dibandingkan dengan",
+        correctAnswer = "dibandingkan dengan",
         audioToSpeak = "比",
         pictureOptions = listOf(
-            PictureOption("u28_s1_p2_opt1", "perbandingan", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u28_s1_p2_opt2", "podium", "", R.drawable.art_gram_podium, false),
-            PictureOption("u28_s1_p2_opt3", "kecepatan", "", R.drawable.art_gram_speedometer, false),
-            PictureOption("u28_s1_p2_opt4", "waktu", "", R.drawable.art_gram_future, false)
+            PictureOption("u28_s1_p2_p1_1", "dibandingkan dengan", "", R.drawable.art_two_friends, true),
+            PictureOption("u28_s1_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u28_s1_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u28_s1_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Apel ini lebih manis dibanding yang itu.)
     Exercise(
         id = "u28_s1_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Apel ini lebih manis dari yang itu.",
-        targetHanzi = "这个 苹果 比 那个 甜。",
-        targetPinyin = "Zhège píngguǒ bǐ nàge tián.",
-        wordChips = listOf("这个:zhège", "苹果:píngguǒ", "比:bǐ", "那个:nàge", "甜。:tián.", "最:zuì"),
-        correctAnswer = "这个,苹果,比,那个,甜。",
-        audioToSpeak = "这个苹果比那个甜。"
-    ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Pola Komparatif)
-    Exercise(
-        id = "u28_s1_p2_m3",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u28_s1_p2_m1", "比他大", "bǐ tā dà", "lebih tua darinya"),
-            MatchPairItem("u28_s1_p2_m2", "比我快", "bǐ wǒ kuài", "lebih cepat dariku"),
-            MatchPairItem("u28_s1_p2_m3", "最大", "zuì dà", "paling besar"),
-            MatchPairItem("u28_s1_p2_m4", "最小", "zuì xiǎo", "paling kecil")
-        )
-    ),
-
-    // 4. Soal 4: Ketik Pinyin (dibandingkan adik -> bǐdì)
-    Exercise(
-        id = "u28_s1_p2_q4",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "dibanding adik",
-        sentenceWithBlank = "比弟 (________)",
-        targetHanzi = "比弟",
-        targetPinyin = "bǐdì",
-        correctAnswer = "bidi",
-        keyboardKeys = listOf("b", "i", "d", "a", "e", "o", "u", "g", "h", "j", "l", "m"),
-        audioToSpeak = "比弟"
-    ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
-    Exercise(
-        id = "u28_s1_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Pesawat terbang paling cepat.",
-        targetHanzi = "飞机 跑 得 最 快。",
-        targetPinyin = "Fēijī pǎo de zuì kuài.",
-        wordChips = listOf("飞机:fēijī", "跑:pǎo", "得:de", "最:zuì", "快。:kuài.", "慢:màn"),
-        correctAnswer = "飞机,跑,得,最,快。",
-        illustrationRes = 0,
-        audioToSpeak = "飞机跑得最快。"
-    ),
-
-    // 6. Soal 6: Pilihan Kalimat
-    Exercise(
-        id = "u28_s1_p2_q6",
-        type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "今天 是 我 最 开心 的 一 天。",
-        targetPinyin = "Jīntiān shì wǒ zuì kāixīn de yì tiān.",
-        targetTranslation = "Hari ini adalah hari yang paling membuat saya gembira.",
-        correctAnswer = "Jīntiān shì wǒ zuì kāixīn de yì tiān.\n今天 是 我 最 开心 的 一 天。",
-        options = listOf(
-            "Jīntiān shì wǒ zuì kāixīn de yì tiān.\n今天 是 我 最 开心 的 一 天。",
-            "Zuótiān shì wǒ zuì kāixīn de yì tiān.\n昨天 是 我 最 开心 的 一 天。",
-            "Jīntiān shì wǒ zuì lèi de yì tiān.\n今天 是 我 最 累 的 一 天。"
-        ),
-        audioToSpeak = "今天是我最开心的一天。"
-    ),
-
-    // 7. Soal 7: Pilihan Gambar (最 -> superlatif tertinggi)
-    Exercise(
-        id = "u28_s1_p2_q7",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
         targetHanzi = "最",
@@ -259,51 +173,113 @@ val bab28Stage1Part2Exercises = listOf(
         correctAnswer = "paling",
         audioToSpeak = "最",
         pictureOptions = listOf(
-            PictureOption("u28_s1_p2_opt7_1", "paling", "", R.drawable.art_gram_podium, true),
-            PictureOption("u28_s1_p2_opt7_2", "skala", "", R.drawable.art_gram_compare_scale, false),
-            PictureOption("u28_s1_p2_opt7_3", "derajat", "", R.drawable.art_gram_speedometer, false),
-            PictureOption("u28_s1_p2_opt7_4", "berjalan", "", R.drawable.ic_gram_manner_running, false)
+            PictureOption("u28_s1_p2_p2_1", "paling", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u28_s1_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u28_s1_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u28_s1_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 8. Soal 8: Ketik Pinyin (paling tinggi -> zuìgāo)
     Exercise(
-        id = "u28_s1_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "paling tinggi",
-        sentenceWithBlank = "最高 (________)",
-        targetHanzi = "最高",
-        targetPinyin = "zuìgāo",
-        correctAnswer = "zuigao",
-        keyboardKeys = listOf("z", "u", "i", "g", "a", "o", "e", "b", "d", "h", "j", "l"),
-        audioToSpeak = "最高"
-    ),
-
-    // 9. Soal 9: Susun Kalimat (Hari ini adalah hari paling dingin.)
-    Exercise(
-        id = "u28_s1_p2_q9",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Hari ini adalah hari paling dingin.",
-        targetHanzi = "今天 是 最 冷 的 一 天。",
-        targetPinyin = "Jīntiān shì zuì lěng de yì tiān.",
-        wordChips = listOf("今天:jīntiān", "是:shì", "最:zuì", "冷:lěng", "的:de", "一:yì", "天。:tiān.", "热:rè"),
-        correctAnswer = "今天,是,最,冷,的,一,天。",
-        audioToSpeak = "今天是最冷的一天。"
-    ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Ekstrem Superlatif)
-    Exercise(
-        id = "u28_s1_p2_m10",
+        id = "u28_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u28_s1_p2_m10_1", "最高", "zuì gāo", "tertinggi"),
-            MatchPairItem("u28_s1_p2_m10_2", "最冷", "zuì lěng", "terdingin"),
-            MatchPairItem("u28_s1_p2_m10_3", "最热", "zuì rè", "terpanas"),
-            MatchPairItem("u28_s1_p2_m10_4", "最贵", "zuì guì", "termahal")
+            MatchPairItem("u28_s1_p2_q3_1", "比", "bǐ", "dibandingkan dengan"),
+            MatchPairItem("u28_s1_p2_q3_2", "最", "zuì", "paling"),
+            MatchPairItem("u28_s1_p2_q3_3", "得", "de", "partikel derajat/komplemen"),
+            MatchPairItem("u28_s1_p2_q3_4", "地", "de", "partikel keterangan (-ly)")
         )
+    ),
+    Exercise(
+        id = "u28_s1_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "dibandingkan dengan",
+        sentenceWithBlank = "比 (________)",
+        targetHanzi = "比",
+        targetPinyin = "bǐ",
+        correctAnswer = "bi",
+        keyboardKeys = listOf("b", "i", "a", "e", "o", "u", "d", "g", "h", "j", "l", "m"),
+        audioToSpeak = "比"
+    ),
+    Exercise(
+        id = "u28_s1_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "paling",
+        sentenceWithBlank = "最 (________)",
+        targetHanzi = "最",
+        targetPinyin = "zuì",
+        correctAnswer = "zui",
+        keyboardKeys = listOf("z", "u", "i", "a", "e", "o", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "最"
+    ),
+    Exercise(
+        id = "u28_s1_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "坐高铁 比坐 汽车 快了 整整两 小时",
+        targetPinyin = "Zuògāotiě bǐzuò qìchē kuàile zhěngzhěngliǎng xiǎoshí",
+        targetTranslation = "Naik kereta cepat lebih cepat dua jam penuh daripada naik mobil.",
+        options = listOf(
+            "Naik kereta cepat lebih cepat dua jam penuh daripada naik mobil.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Naik kereta cepat lebih cepat dua jam penuh daripada naik mobil.",
+        audioToSpeak = "坐高铁比坐汽车快了整整两小时。"
+    ),
+    Exercise(
+        id = "u28_s1_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "巴厘岛 是我 去过 最美的 海岛 之一",
+        targetPinyin = "Bālídǎo shìwǒ qùguò zuìměide hǎidǎo zhīyī",
+        targetTranslation = "Bali adalah salah satu pulau terindah yang pernah saya kunjungi.",
+        options = listOf(
+            "Bali adalah salah satu pulau terindah yang pernah saya kunjungi.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Bali adalah salah satu pulau terindah yang pernah saya kunjungi.",
+        audioToSpeak = "巴厘岛是我去过最美的海岛之一。"
+    ),
+    Exercise(
+        id = "u28_s1_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "坐高铁 比坐 汽车 快了 整整两 小时",
+        targetPinyin = "Zuògāotiě bǐzuò qìchē kuàile zhěngzhěngliǎng xiǎoshí",
+        targetTranslation = "Naik kereta cepat lebih cepat dua jam penuh daripada naik mobil.",
+        sentenceWithBlank = "Naik kereta cepat lebih cepat dua jam penuh daripada naik mobil. (arti 比 = ________)",
+        options = listOf("dibandingkan dengan", "paling", "partikel derajat", "partikel keterangan (-ly)"),
+        correctAnswer = "dibandingkan dengan",
+        audioToSpeak = "坐高铁比坐汽车快了整整两小时。"
+    ),
+    Exercise(
+        id = "u28_s1_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Naik kereta cepat lebih cepat dua jam penuh daripada naik mobil.",
+        targetHanzi = "坐高铁 比坐 汽车 快了 整整两 小时",
+        targetPinyin = "Zuògāotiě bǐzuò qìchē kuàile zhěngzhěngliǎng xiǎoshí",
+        wordChips = listOf("坐高铁:Zuògāotiě", "比坐:bǐzuò", "汽车:qìchē", "快了:kuàile", "整整两:zhěngzhěngliǎng", "小时:xiǎoshí"),
+        correctAnswer = "坐高铁,比坐,汽车,快了,整整两,小时",
+        illustrationRes = 0,
+        audioToSpeak = "坐高铁比坐汽车快了整整两小时。"
+    ),
+    Exercise(
+        id = "u28_s1_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Bali adalah salah satu pulau terindah yang pernah saya kunjungi.",
+        targetHanzi = "巴厘岛 是我 去过 最美的 海岛 之一",
+        targetPinyin = "Bālídǎo shìwǒ qùguò zuìměide hǎidǎo zhīyī",
+        wordChips = listOf("巴厘岛:Bālídǎo", "是我:shìwǒ", "去过:qùguò", "最美的:zuìměide", "海岛:hǎidǎo", "之一:zhīyī"),
+        correctAnswer = "巴厘岛,是我,去过,最美的,海岛,之一",
+        audioToSpeak = "巴厘岛是我去过最美的海岛之一。"
     )
 )

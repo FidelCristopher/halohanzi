@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 17 - Stage 7: Nama & Diri Sendiri
+ * Kosakata: 名 (míng), 自己 (zìjǐ)
+ */
+
+val bab17Stage7Part1Exercises = listOf(
+    Exercise(
+        id = "u17_s7_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "名",
+        targetPinyin = "míng",
+        targetTranslation = "nama / orang (satuan)",
+        correctAnswer = "nama / orang (satuan)",
+        audioToSpeak = "名",
+        pictureOptions = listOf(
+            PictureOption("u17_s7_p1_p1_1", "nama / orang (satuan)", "", R.drawable.art_edu_study, true),
+            PictureOption("u17_s7_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u17_s7_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u17_s7_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u17_s7_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "自己",
+        targetPinyin = "zìjǐ",
+        targetTranslation = "diri sendiri",
+        correctAnswer = "diri sendiri",
+        audioToSpeak = "自己",
+        pictureOptions = listOf(
+            PictureOption("u17_s7_p1_p2_1", "diri sendiri", "", R.drawable.art_tour_travel, true),
+            PictureOption("u17_s7_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u17_s7_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u17_s7_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u17_s7_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u17_s7_p1_q3_1", "名", "míng", "nama / orang (satuan)"),
+            MatchPairItem("u17_s7_p1_q3_2", "自己", "zìjǐ", "diri sendiri"),
+            MatchPairItem("u17_s7_p1_q3_3", "爷爷", "yéye", "kakek"),
+            MatchPairItem("u17_s7_p1_q3_4", "奶奶", "nǎinai", "nenek")
+        )
+    ),
+    Exercise(
+        id = "u17_s7_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "nama / orang (satuan)",
+        sentenceWithBlank = "名 (________)",
+        targetHanzi = "名",
+        targetPinyin = "míng",
+        correctAnswer = "ming",
+        keyboardKeys = listOf("m", "i", "n", "g", "a", "e", "o", "u", "b", "d", "h", "j"),
+        audioToSpeak = "名"
+    ),
+    Exercise(
+        id = "u17_s7_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "diri sendiri",
+        sentenceWithBlank = "自己 (________)",
+        targetHanzi = "自己",
+        targetPinyin = "zìjǐ",
+        correctAnswer = "ziji",
+        keyboardKeys = listOf("z", "i", "j", "a", "e", "o", "u", "b", "d", "g", "h", "l"),
+        audioToSpeak = "自己"
+    ),
+    Exercise(
+        id = "u17_s7_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我 是 一 名 学生",
+        targetPinyin = "Wǒ shì yì míng xuéshēng",
+        targetTranslation = "Saya adalah seorang pelajar.",
+        options = listOf(
+            "Saya adalah seorang pelajar.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saya adalah seorang pelajar.",
+        audioToSpeak = "我是一名学生。"
+    ),
+    Exercise(
+        id = "u17_s7_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这是 我 自己 做 的",
+        targetPinyin = "Zhèshì wǒ zìjǐ zuò de",
+        targetTranslation = "Ini saya buat sendiri.",
+        options = listOf(
+            "Ini saya buat sendiri.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Ini saya buat sendiri.",
+        audioToSpeak = "这是我自己做的。"
+    ),
+    Exercise(
+        id = "u17_s7_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "我 是 一 名 学生",
+        targetPinyin = "Wǒ shì yì míng xuéshēng",
+        targetTranslation = "Saya adalah seorang pelajar.",
+        sentenceWithBlank = "Saya adalah seorang pelajar. (arti 名 = ________)",
+        options = listOf("nama", "kakek", "nenek", "suami"),
+        correctAnswer = "nama",
+        audioToSpeak = "我是一名学生。"
+    ),
+    Exercise(
+        id = "u17_s7_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Saya adalah seorang pelajar.",
+        targetHanzi = "我 是 一 名 学生",
+        targetPinyin = "Wǒ shì yì míng xuéshēng",
+        wordChips = listOf("我:Wǒ", "是:shì", "一:yì", "名:míng", "学生:xuéshēng"),
+        correctAnswer = "我,是,一,名,学生",
+        illustrationRes = 0,
+        audioToSpeak = "我是一名学生。"
+    ),
+    Exercise(
+        id = "u17_s7_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Ini saya buat sendiri.",
+        targetHanzi = "这是 我 自己 做 的",
+        targetPinyin = "Zhèshì wǒ zìjǐ zuò de",
+        wordChips = listOf("这是:Zhèshì", "我:wǒ", "自己:zìjǐ", "做:zuò", "的:de"),
+        correctAnswer = "这是,我,自己,做,的",
+        audioToSpeak = "这是我自己做的。"
+    )
+)
+
+val bab17Stage7Part2Exercises = listOf(
+    Exercise(
+        id = "u17_s7_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "名",
+        targetPinyin = "míng",
+        targetTranslation = "nama / orang (satuan)",
+        correctAnswer = "nama / orang (satuan)",
+        audioToSpeak = "名",
+        pictureOptions = listOf(
+            PictureOption("u17_s7_p2_p1_1", "nama / orang (satuan)", "", R.drawable.art_two_friends, true),
+            PictureOption("u17_s7_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u17_s7_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u17_s7_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u17_s7_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "自己",
+        targetPinyin = "zìjǐ",
+        targetTranslation = "diri sendiri",
+        correctAnswer = "diri sendiri",
+        audioToSpeak = "自己",
+        pictureOptions = listOf(
+            PictureOption("u17_s7_p2_p2_1", "diri sendiri", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u17_s7_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u17_s7_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u17_s7_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u17_s7_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u17_s7_p2_q3_1", "名", "míng", "nama / orang (satuan)"),
+            MatchPairItem("u17_s7_p2_q3_2", "自己", "zìjǐ", "diri sendiri"),
+            MatchPairItem("u17_s7_p2_q3_3", "爷爷", "yéye", "kakek"),
+            MatchPairItem("u17_s7_p2_q3_4", "奶奶", "nǎinai", "nenek")
+        )
+    ),
+    Exercise(
+        id = "u17_s7_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "nama / orang (satuan)",
+        sentenceWithBlank = "名 (________)",
+        targetHanzi = "名",
+        targetPinyin = "míng",
+        correctAnswer = "ming",
+        keyboardKeys = listOf("m", "i", "n", "g", "a", "e", "o", "u", "b", "d", "h", "j"),
+        audioToSpeak = "名"
+    ),
+    Exercise(
+        id = "u17_s7_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "diri sendiri",
+        sentenceWithBlank = "自己 (________)",
+        targetHanzi = "自己",
+        targetPinyin = "zìjǐ",
+        correctAnswer = "ziji",
+        keyboardKeys = listOf("z", "i", "j", "a", "e", "o", "u", "b", "d", "g", "h", "l"),
+        audioToSpeak = "自己"
+    ),
+    Exercise(
+        id = "u17_s7_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我们 班有 二十名 热爱 中文的 学生",
+        targetPinyin = "Wǒmen bānyǒu èrshímíng rèài Zhōngwénde xuéshēng",
+        targetTranslation = "Kelas kami punya dua puluh siswa pecinta Mandarin.",
+        options = listOf(
+            "Kelas kami punya dua puluh siswa pecinta Mandarin.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Kelas kami punya dua puluh siswa pecinta Mandarin.",
+        audioToSpeak = "我们班有二十名热爱中文的学生。"
+    ),
+    Exercise(
+        id = "u17_s7_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "周末我 经常 自己在 厨房 做 晚饭",
+        targetPinyin = "Zhōumòwǒ jīngcháng zìjǐzài chúfáng zuò wǎnfàn",
+        targetTranslation = "Akhir pekan saya sering memasak makan malam sendiri di dapur.",
+        options = listOf(
+            "Akhir pekan saya sering memasak makan malam sendiri di dapur.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Akhir pekan saya sering memasak makan malam sendiri di dapur.",
+        audioToSpeak = "周末我经常自己在厨房做晚饭。"
+    ),
+    Exercise(
+        id = "u17_s7_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "我们 班有 二十名 热爱 中文的 学生",
+        targetPinyin = "Wǒmen bānyǒu èrshímíng rèài Zhōngwénde xuéshēng",
+        targetTranslation = "Kelas kami punya dua puluh siswa pecinta Mandarin.",
+        sentenceWithBlank = "Kelas kami punya dua puluh siswa pecinta Mandarin. (arti 名 = ________)",
+        options = listOf("nama", "kakek", "nenek", "suami"),
+        correctAnswer = "nama",
+        audioToSpeak = "我们班有二十名热爱中文的学生。"
+    ),
+    Exercise(
+        id = "u17_s7_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Kelas kami punya dua puluh siswa pecinta Mandarin.",
+        targetHanzi = "我们 班有 二十名 热爱 中文的 学生",
+        targetPinyin = "Wǒmen bānyǒu èrshímíng rèài Zhōngwénde xuéshēng",
+        wordChips = listOf("我们:Wǒmen", "班有:bānyǒu", "二十名:èrshímíng", "热爱:rèài", "中文的:Zhōngwénde", "学生:xuéshēng"),
+        correctAnswer = "我们,班有,二十名,热爱,中文的,学生",
+        illustrationRes = 0,
+        audioToSpeak = "我们班有二十名热爱中文的学生。"
+    ),
+    Exercise(
+        id = "u17_s7_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Akhir pekan saya sering memasak makan malam sendiri di dapur.",
+        targetHanzi = "周末我 经常 自己在 厨房 做 晚饭",
+        targetPinyin = "Zhōumòwǒ jīngcháng zìjǐzài chúfáng zuò wǎnfàn",
+        wordChips = listOf("周末我:Zhōumòwǒ", "经常:jīngcháng", "自己在:zìjǐzài", "厨房:chúfáng", "做:zuò", "晚饭:wǎnfàn"),
+        correctAnswer = "周末我,经常,自己在,厨房,做,晚饭",
+        audioToSpeak = "周末我经常自己在厨房做晚饭。"
+    )
+)

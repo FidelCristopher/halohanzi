@@ -1,13 +1,14 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 30 - Stage 3: Kali & Orang (Sopan)
+ * Kosakata: 次 (cì), 位 (wèi)
+ */
 
 val bab30Stage3Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (次 -> kali frekuensi)
     Exercise(
         id = "u30_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
@@ -18,46 +19,45 @@ val bab30Stage3Part1Exercises = listOf(
         correctAnswer = "kali (frekuensi)",
         audioToSpeak = "次",
         pictureOptions = listOf(
-            PictureOption("u30_s3_p1_opt1", "frekuensi kali", "", R.drawable.art_eval_trophy, true),
-            PictureOption("u30_s3_p1_opt2", "pekan", "", R.drawable.art_cal_week_cycle, false),
-            PictureOption("u30_s3_p1_opt3", "cerah", "", R.drawable.art_weather_sunny, false),
-            PictureOption("u30_s3_p1_opt4", "10.000", "", R.drawable.ic_fin_ten_thousand, false)
+            PictureOption("u30_s3_p1_p1_1", "kali (frekuensi)", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u30_s3_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u30_s3_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u30_s3_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Buku ini sudah saya baca dengan sungguh-sungguh sebanyak tiga kali.)
     Exercise(
         id = "u30_s3_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Buku ini sudah saya baca tiga kali.",
-        targetHanzi = "这 本 书 我 读 了 三 次。",
-        targetPinyin = "Zhè běn shū wǒ dú le sān cì.",
-        wordChips = listOf("这:zhè", "本:běn", "书:shū", "我:wǒ", "读:dú", "了:le", "三:sān", "次。:cì.", "看:kàn"),
-        correctAnswer = "这,本,书,我,读,了,三,次。",
-        audioToSpeak = "这本书我读了三次。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "位",
+        targetPinyin = "wèi",
+        targetTranslation = "orang (kata satuan sopan)",
+        correctAnswer = "orang (kata satuan sopan)",
+        audioToSpeak = "位",
+        pictureOptions = listOf(
+            PictureOption("u30_s3_p1_p2_1", "orang (kata satuan sopan)", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u30_s3_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u30_s3_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u30_s3_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Kali & Panggilan Sopan)
     Exercise(
         id = "u30_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u30_s3_p1_m1", "次", "cì", "kali (frekuensi)"),
-            MatchPairItem("u30_s3_p1_m2", "位", "wèi", "orang (sopan)"),
-            MatchPairItem("u30_s3_p1_m3", "这位老师", "zhè wèi lǎoshī", "guru ini (hormat)"),
-            MatchPairItem("u30_s3_p1_m4", "第一次", "dì-yī cì", "pertama kali")
+            MatchPairItem("u30_s3_p1_q3_1", "次", "cì", "kali (frekuensi)"),
+            MatchPairItem("u30_s3_p1_q3_2", "位", "wèi", "orang (kata satuan sopan)"),
+            MatchPairItem("u30_s3_p1_q3_3", "万", "wàn", "sepuluh ribu"),
+            MatchPairItem("u30_s3_p1_q3_4", "商场", "shāngchǎng", "mal / pusat perbelanjaan")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (kali -> cì)
     Exercise(
         id = "u30_s3_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "kali (frekuensi kejadian)",
+        targetTranslation = "kali (frekuensi)",
         sentenceWithBlank = "次 (________)",
         targetHanzi = "次",
         targetPinyin = "cì",
@@ -65,62 +65,11 @@ val bab30Stage3Part1Exercises = listOf(
         keyboardKeys = listOf("c", "i", "a", "e", "o", "u", "b", "d", "g", "h", "j", "l"),
         audioToSpeak = "次"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u30_s3_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Di depan pintu telah datang dua orang kawan lama.",
-        targetHanzi = "门口 来 了 两 位 朋友。",
-        targetPinyin = "Ménkǒu lái le liǎng wèi péngyou.",
-        wordChips = listOf("门口:ménkǒu", "来:lái", "了:le", "两:liǎng", "位:wèi", "朋友。:péngyou.", "个:gè"),
-        correctAnswer = "门口,来,了,两,位,朋友。",
-        illustrationRes = 0,
-        audioToSpeak = "门口来了两位朋友。"
-    ),
-
-    // 6. Soal 6: Pilihan Kalimat
-    Exercise(
-        id = "u30_s3_p1_q6",
-        type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "这 是 我 第一 次 来 中国。",
-        targetPinyin = "Zhè shì wǒ dì-yī cì lái Zhōngguó.",
-        targetTranslation = "Ini adalah pertama kalinya saya datang ke Tiongkok.",
-        correctAnswer = "Zhè shì wǒ dì-yī cì lái Zhōngguó.\n这 是 我 第一 次 来 中国。",
-        options = listOf(
-            "Zhè shì wǒ dì-yī cì lái Zhōngguó.\n这 是 我 第一 次 来 中国。",
-            "Zhè shì wǒ dì-èr cì lái Zhōngguó.\n这 是 我 第二 次 来 中国。",
-            "Tā shì dì-yī cì lái Zhōngguó.\n他 是 第一 次 来 中国。"
-        ),
-        audioToSpeak = "这是我第一次来中国。"
-    ),
-
-    // 7. Soal 7: Pilihan Gambar (位 -> orang terhormat)
-    Exercise(
-        id = "u30_s3_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "位",
-        targetPinyin = "wèi",
-        targetTranslation = "orang (sopan)",
-        correctAnswer = "orang (sopan)",
-        audioToSpeak = "位",
-        pictureOptions = listOf(
-            PictureOption("u30_s3_p1_opt7_1", "panggilan sopan", "", R.drawable.art_eval_trophy, true),
-            PictureOption("u30_s3_p1_opt7_2", "mall", "", R.drawable.art_shop_mall, false),
-            PictureOption("u30_s3_p1_opt7_3", "pekan", "", R.drawable.art_cal_week_cycle, false),
-            PictureOption("u30_s3_p1_opt7_4", "cerah", "", R.drawable.art_weather_sunny, false)
-        )
-    ),
-
-    // 8. Soal 8: Ketik Pinyin (orang terhormat -> wèi)
-    Exercise(
-        id = "u30_s3_p1_q8",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "orang (penghormatan sopan)",
+        targetTranslation = "orang (kata satuan sopan)",
         sentenceWithBlank = "位 (________)",
         targetHanzi = "位",
         targetPinyin = "wèi",
@@ -128,182 +77,209 @@ val bab30Stage3Part1Exercises = listOf(
         keyboardKeys = listOf("w", "e", "i", "a", "o", "u", "b", "d", "g", "h", "j", "l"),
         audioToSpeak = "位"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Guru yang terhormat ini sangat ramah.)
+    Exercise(
+        id = "u30_s3_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我 去过 上海 两 次",
+        targetPinyin = "Wǒ qùguò Shànghǎi liǎng cì",
+        targetTranslation = "Saya pernah ke Shanghai dua kali.",
+        options = listOf(
+            "Saya pernah ke Shanghai dua kali.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saya pernah ke Shanghai dua kali.",
+        audioToSpeak = "我去过上海两次。"
+    ),
+    Exercise(
+        id = "u30_s3_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "请问 您 几 位 用餐",
+        targetPinyin = "Qǐngwèn nín jǐ wèi yòngcān",
+        targetTranslation = "Permisi, untuk berapa orang?",
+        options = listOf(
+            "Permisi, untuk berapa orang?",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Permisi, untuk berapa orang?",
+        audioToSpeak = "请问您几位用餐。"
+    ),
+    Exercise(
+        id = "u30_s3_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "我 去过 上海 两 次",
+        targetPinyin = "Wǒ qùguò Shànghǎi liǎng cì",
+        targetTranslation = "Saya pernah ke Shanghai dua kali.",
+        sentenceWithBlank = "Saya pernah ke Shanghai dua kali. (arti 次 = ________)",
+        options = listOf("kali (frekuensi)", "sepuluh ribu", "mal", "pekan"),
+        correctAnswer = "kali (frekuensi)",
+        audioToSpeak = "我去过上海两次。"
+    ),
     Exercise(
         id = "u30_s3_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Guru terhormat ini sangat baik.",
-        targetHanzi = "这 位 老师 很 好。",
-        targetPinyin = "Zhè wèi lǎoshī hěn hǎo.",
-        wordChips = listOf("这:zhè", "位:wèi", "老师:lǎoshī", "很:hěn", "好。:hǎo.", "个:gè"),
-        correctAnswer = "这,位,老师,很,好。",
-        audioToSpeak = "这位老师很好。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Saya pernah ke Shanghai dua kali.",
+        targetHanzi = "我 去过 上海 两 次",
+        targetPinyin = "Wǒ qùguò Shànghǎi liǎng cì",
+        wordChips = listOf("我:Wǒ", "去过:qùguò", "上海:Shànghǎi", "两:liǎng", "次:cì"),
+        correctAnswer = "我,去过,上海,两,次",
+        illustrationRes = 0,
+        audioToSpeak = "我去过上海两次。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Frekuensi & Hormat)
     Exercise(
-        id = "u30_s3_p1_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u30_s3_p1_m10_1", "次", "cì", "kali kejadian"),
-            MatchPairItem("u30_s3_p1_m10_2", "位", "wèi", "tuan / nyonya"),
-            MatchPairItem("u30_s3_p1_m10_3", "两位客人", "liǎng wèi kèrén", "dua orang tamu"),
-            MatchPairItem("u30_s3_p1_m10_4", "再去一次", "zài qù yí cì", "pergi sekali lagi")
-        )
+        id = "u30_s3_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Permisi, untuk berapa orang?",
+        targetHanzi = "请问 您 几 位 用餐",
+        targetPinyin = "Qǐngwèn nín jǐ wèi yòngcān",
+        wordChips = listOf("请问:Qǐngwèn", "您:nín", "几:jǐ", "位:wèi", "用餐:yòngcān"),
+        correctAnswer = "请问,您,几,位,用餐",
+        audioToSpeak = "请问您几位用餐。"
     )
 )
 
 val bab30Stage3Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (两次 -> dua kali)
     Exercise(
         id = "u30_s3_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "两次",
-        targetPinyin = "liǎngcì",
-        targetTranslation = "dua kali",
-        correctAnswer = "dua kali",
-        audioToSpeak = "两次",
+        targetHanzi = "次",
+        targetPinyin = "cì",
+        targetTranslation = "kali (frekuensi)",
+        correctAnswer = "kali (frekuensi)",
+        audioToSpeak = "次",
         pictureOptions = listOf(
-            PictureOption("u30_s3_p2_opt1", "dua kali", "", R.drawable.art_eval_trophy, true),
-            PictureOption("u30_s3_p2_opt2", "mall", "", R.drawable.art_shop_mall, false),
-            PictureOption("u30_s3_p2_opt3", "pekan", "", R.drawable.art_cal_week_cycle, false),
-            PictureOption("u30_s3_p2_opt4", "10.000", "", R.drawable.ic_fin_ten_thousand, false)
+            PictureOption("u30_s3_p2_p1_1", "kali (frekuensi)", "", R.drawable.art_edu_study, true),
+            PictureOption("u30_s3_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u30_s3_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u30_s3_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Saya sudah pergi ke Tiongkok dua kali.)
     Exercise(
         id = "u30_s3_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Saya sudah pergi ke Tiongkok 2 kali.",
-        targetHanzi = "我 去 过 两 次 中国。",
-        targetPinyin = "Wǒ qù guo liǎng cì Zhōngguó.",
-        wordChips = listOf("我:wǒ", "去:qù", "过:guo", "两:liǎng", "次:cì", "中国。:Zhōngguó.", "三:sān"),
-        correctAnswer = "我,去,过,两,次,中国。",
-        audioToSpeak = "我去过两次中国。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "位",
+        targetPinyin = "wèi",
+        targetTranslation = "orang (kata satuan sopan)",
+        correctAnswer = "orang (kata satuan sopan)",
+        audioToSpeak = "位",
+        pictureOptions = listOf(
+            PictureOption("u30_s3_p2_p2_1", "orang (kata satuan sopan)", "", R.drawable.art_tour_travel, true),
+            PictureOption("u30_s3_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u30_s3_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u30_s3_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Panggilan Terhormat)
     Exercise(
-        id = "u30_s3_p2_m3",
+        id = "u30_s3_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u30_s3_p2_m1", "三位", "sān wèi", "tiga orang (sopan)"),
-            MatchPairItem("u30_s3_p2_m2", "两次", "liǎng cì", "dua kali"),
-            MatchPairItem("u30_s3_p2_m3", "这位朋友", "zhè wèi péngyou", "sahabat ini"),
-            MatchPairItem("u30_s3_p2_m4", "来过一次", "lái guo yí cì", "pernah datang 1x")
+            MatchPairItem("u30_s3_p2_q3_1", "次", "cì", "kali (frekuensi)"),
+            MatchPairItem("u30_s3_p2_q3_2", "位", "wèi", "orang (kata satuan sopan)"),
+            MatchPairItem("u30_s3_p2_q3_3", "万", "wàn", "sepuluh ribu"),
+            MatchPairItem("u30_s3_p2_q3_4", "商场", "shāngchǎng", "mal / pusat perbelanjaan")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (dua kali -> liǎngcì)
     Exercise(
         id = "u30_s3_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "dua kali",
-        sentenceWithBlank = "两次 (________)",
-        targetHanzi = "两次",
-        targetPinyin = "liǎngcì",
-        correctAnswer = "liangci",
-        keyboardKeys = listOf("l", "i", "a", "n", "g", "c", "e", "o", "u", "b", "d", "h"),
-        audioToSpeak = "两次"
+        targetTranslation = "kali (frekuensi)",
+        sentenceWithBlank = "次 (________)",
+        targetHanzi = "次",
+        targetPinyin = "cì",
+        correctAnswer = "ci",
+        keyboardKeys = listOf("c", "i", "a", "e", "o", "u", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "次"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u30_s3_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Tiga orang dokter memeriksa pasien.",
-        targetHanzi = "三 位 医生 给 他 看病。",
-        targetPinyin = "Sān wèi yīshēng gěi tā kànbìng.",
-        wordChips = listOf("三:sān", "位:wèi", "医生:yīshēng", "给:gěi", "他:tā", "看病。:kànbìng.", "个:gè"),
-        correctAnswer = "三,位,医生,给,他,看病。",
-        illustrationRes = 0,
-        audioToSpeak = "三位医生给他看病。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "orang (kata satuan sopan)",
+        sentenceWithBlank = "位 (________)",
+        targetHanzi = "位",
+        targetPinyin = "wèi",
+        correctAnswer = "wei",
+        keyboardKeys = listOf("w", "e", "i", "a", "o", "u", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "位"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u30_s3_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "请问 您 是 哪 一 位？",
-        targetPinyin = "Qǐngwèn nín shì nǎ yí wèi?",
-        targetTranslation = "Bolehkah saya bertanya Anda dengan siapa (panggilan hormat telepon)?",
-        correctAnswer = "Qǐngwèn nín shì nǎ yí wèi?\n请问 您 是 哪 一 位？",
+        targetHanzi = "这是我 第一次 自己 做 印尼 炒饭",
+        targetPinyin = "Zhèshìwǒ dìyīcì zìjǐ zuò Yìnní chǎofàn",
+        targetTranslation = "Ini pertama kalinya saya memasak nasi goreng Indonesia sendiri.",
         options = listOf(
-            "Qǐngwèn nín shì nǎ yí wèi?\n请问 您 是 哪 一 位？",
-            "Qǐngwèn nǐ shì shéi?\n请问 你 是 谁？",
-            "Nín zài nǎlǐ?\n您 在 哪里？"
+            "Ini pertama kalinya saya memasak nasi goreng Indonesia sendiri.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "请问您是哪一位？"
+        correctAnswer = "Ini pertama kalinya saya memasak nasi goreng Indonesia sendiri.",
+        audioToSpeak = "这是我第一次自己做印尼炒饭。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (两位 -> dua orang terhormat)
     Exercise(
         id = "u30_s3_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "两位",
-        targetPinyin = "liǎngwèi",
-        targetTranslation = "dua orang sopan",
-        correctAnswer = "dua orang sopan",
-        audioToSpeak = "两位",
-        pictureOptions = listOf(
-            PictureOption("u30_s3_p2_opt7_1", "dua orang sopan", "", R.drawable.art_eval_trophy, true),
-            PictureOption("u30_s3_p2_opt7_2", "mall", "", R.drawable.art_shop_mall, false),
-            PictureOption("u30_s3_p2_opt7_3", "10.000", "", R.drawable.ic_fin_ten_thousand, false),
-            PictureOption("u30_s3_p2_opt7_4", "cerah", "", R.drawable.art_weather_sunny, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这位老师 讲课 生动 大家 都很 喜欢",
+        targetPinyin = "Zhèwèilǎoshī jiǎngkè shēngdòng dàjiā dōuhěn xǐhuan",
+        targetTranslation = "Guru ini mengajarnya hidup, semua siswa sangat menyukainya.",
+        options = listOf(
+            "Guru ini mengajarnya hidup, semua siswa sangat menyukainya.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Guru ini mengajarnya hidup, semua siswa sangat menyukainya.",
+        audioToSpeak = "这位老师讲课生动大家都很喜欢。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (dua orang sopan -> liǎngwèi)
     Exercise(
         id = "u30_s3_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "dua orang (sopan)",
-        sentenceWithBlank = "两位 (________)",
-        targetHanzi = "两位",
-        targetPinyin = "liǎngwèi",
-        correctAnswer = "liangwei",
-        keyboardKeys = listOf("l", "i", "a", "n", "g", "w", "e", "o", "u", "b", "d", "h"),
-        audioToSpeak = "两位"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "这是我 第一次 自己 做 印尼 炒饭",
+        targetPinyin = "Zhèshìwǒ dìyīcì zìjǐ zuò Yìnní chǎofàn",
+        targetTranslation = "Ini pertama kalinya saya memasak nasi goreng Indonesia sendiri.",
+        sentenceWithBlank = "Ini pertama kalinya saya memasak nasi goreng Indonesia sendiri. (arti 次 = ________)",
+        options = listOf("kali (frekuensi)", "sepuluh ribu", "mal", "pekan"),
+        correctAnswer = "kali (frekuensi)",
+        audioToSpeak = "这是我第一次自己做印尼炒饭。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Silakan kedua orang guru duduk di sini.)
     Exercise(
         id = "u30_s3_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Silakan kedua guru duduk.",
-        targetHanzi = "两位 老师 请 坐。",
-        targetPinyin = "Liǎng wèi lǎoshī qǐng zuò.",
-        wordChips = listOf("两位:liǎng wèi", "老师:lǎoshī", "请:qǐng", "坐。:zuò.", "走:zǒu"),
-        correctAnswer = "两位,老师,请,坐。",
-        audioToSpeak = "两位老师请坐。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Ini pertama kalinya saya memasak nasi goreng Indonesia sendiri.",
+        targetHanzi = "这是我 第一次 自己 做 印尼 炒饭",
+        targetPinyin = "Zhèshìwǒ dìyīcì zìjǐ zuò Yìnní chǎofàn",
+        wordChips = listOf("这是我:Zhèshìwǒ", "第一次:dìyīcì", "自己:zìjǐ", "做:zuò", "印尼:Yìnní", "炒饭:chǎofàn"),
+        correctAnswer = "这是我,第一次,自己,做,印尼,炒饭",
+        illustrationRes = 0,
+        audioToSpeak = "这是我第一次自己做印尼炒饭。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Panggilan Hormat)
     Exercise(
-        id = "u30_s3_p2_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u30_s3_p2_m10_1", "两位老师", "liǎng wèi lǎoshī", "dua orang guru"),
-            MatchPairItem("u30_s3_p2_m10_2", "去了两次", "qù le liǎng cì", "sudah pergi 2x"),
-            MatchPairItem("u30_s3_p2_m3", "请坐下", "qǐng zuò xià", "silakan duduk"),
-            MatchPairItem("u30_s3_p2_m4", "哪一位", "nǎ yí wèi", "dengan siapa")
-        )
+        id = "u30_s3_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Guru ini mengajarnya hidup, semua siswa sangat menyukainya.",
+        targetHanzi = "这位老师 讲课 生动 大家 都很 喜欢",
+        targetPinyin = "Zhèwèilǎoshī jiǎngkè shēngdòng dàjiā dōuhěn xǐhuan",
+        wordChips = listOf("这位老师:Zhèwèilǎoshī", "讲课:jiǎngkè", "生动:shēngdòng", "大家:dàjiā", "都很:dōuhěn", "喜欢:xǐhuan"),
+        correctAnswer = "这位老师,讲课,生动,大家,都很,喜欢",
+        audioToSpeak = "这位老师讲课生动大家都很喜欢。"
     )
 )
