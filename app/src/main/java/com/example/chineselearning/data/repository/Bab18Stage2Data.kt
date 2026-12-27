@@ -1,309 +1,285 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 18 - Stage 2: Putih & Hitam
+ * Kosakata: 白色 (báisè), 黑色 (hēisè)
+ */
 
 val bab18Stage2Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (裤子 -> celana)
     Exercise(
         id = "u18_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "裤子",
-        targetPinyin = "kùzi",
-        targetTranslation = "celana",
-        correctAnswer = "celana",
-        audioToSpeak = "裤子",
+        targetHanzi = "白色",
+        targetPinyin = "báisè",
+        targetTranslation = "warna putih",
+        correctAnswer = "warna putih",
+        audioToSpeak = "白色",
         pictureOptions = listOf(
-            PictureOption("u18_s2_p1_opt1", "celana", "", R.drawable.art_cloth_pants, true),
-            PictureOption("u18_s2_p1_opt2", "baju", "", R.drawable.ic_shop_clothes, false),
-            PictureOption("u18_s2_p1_opt3", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u18_s2_p1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+            PictureOption("u18_s2_p1_p1_1", "warna putih", "", R.drawable.art_two_friends, true),
+            PictureOption("u18_s2_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u18_s2_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u18_s2_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Saya ingin membeli sehelai celana baru.)
     Exercise(
         id = "u18_s2_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Saya mau beli celana baru.",
-        targetHanzi = "我 想 买 一 条 新 裤子。",
-        targetPinyin = "Wǒ xiǎng mǎi yì tiáo xīn kùzi.",
-        wordChips = listOf("我:wǒ", "想:xiǎng", "买:mǎi", "一:yì", "条:tiáo", "新:xīn", "裤子。:kùzi.", "件:jiàn"),
-        correctAnswer = "我,想,买,一,条,新,裤子。",
-        audioToSpeak = "我想买一条新裤子。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "黑色",
+        targetPinyin = "hēisè",
+        targetTranslation = "warna hitam",
+        correctAnswer = "warna hitam",
+        audioToSpeak = "黑色",
+        pictureOptions = listOf(
+            PictureOption("u18_s2_p1_p2_1", "warna hitam", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u18_s2_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u18_s2_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u18_s2_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Celana & Kata Penggolong 条)
     Exercise(
         id = "u18_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u18_s2_p1_m1", "裤子", "kùzi", "celana"),
-            MatchPairItem("u18_s2_p1_m2", "条", "tiáo", "helai / lembar (panjang)"),
-            MatchPairItem("u18_s2_p1_m3", "新", "xīn", "baru"),
-            MatchPairItem("u18_s2_p1_m4", "想买", "xiǎng mǎi", "ingin beli")
+            MatchPairItem("u18_s2_p1_q3_1", "白色", "báisè", "warna putih"),
+            MatchPairItem("u18_s2_p1_q3_2", "黑色", "hēisè", "warna hitam"),
+            MatchPairItem("u18_s2_p1_q3_3", "颜色", "yánsè", "warna"),
+            MatchPairItem("u18_s2_p1_q3_4", "红色", "hóngsè", "warna merah")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (celana -> kùzi)
     Exercise(
         id = "u18_s2_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "celana",
-        sentenceWithBlank = "裤子 (________)",
-        targetHanzi = "裤子",
-        targetPinyin = "kùzi",
-        correctAnswer = "kuzi",
-        keyboardKeys = listOf("k", "u", "z", "i", "a", "e", "o", "b", "d", "g", "h", "j"),
-        audioToSpeak = "裤子"
+        targetTranslation = "warna putih",
+        sentenceWithBlank = "白色 (________)",
+        targetHanzi = "白色",
+        targetPinyin = "báisè",
+        correctAnswer = "baise",
+        keyboardKeys = listOf("b", "a", "i", "s", "e", "o", "u", "d", "g", "h", "j", "l"),
+        audioToSpeak = "白色"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u18_s2_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Celana ini terlalu panjang.",
-        targetHanzi = "这 条 裤子 太 长 了。",
-        targetPinyin = "Zhè tiáo kùzi tài cháng le.",
-        wordChips = listOf("这:zhè", "条:tiáo", "裤子:kùzi", "太:tài", "长:cháng", "了。:le.", "短:duǎn"),
-        correctAnswer = "这,条,裤子,太,长,了。",
-        illustrationRes = 0,
-        audioToSpeak = "这条裤子太长了。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "warna hitam",
+        sentenceWithBlank = "黑色 (________)",
+        targetHanzi = "黑色",
+        targetPinyin = "hēisè",
+        correctAnswer = "heise",
+        keyboardKeys = listOf("h", "e", "i", "s", "a", "o", "u", "b", "d", "g", "j", "l"),
+        audioToSpeak = "黑色"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u18_s2_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "他 穿 着 一 条 黑色 裤子。",
-        targetPinyin = "Tā chuān zhe yì tiáo hēisè kùzi.",
-        targetTranslation = "Dia sedang memakai sehelai celana hitam.",
-        correctAnswer = "Tā chuān zhe yì tiáo hēisè kùzi.\n他 穿 着 一 条 黑色 裤子。",
+        targetHanzi = "白色 衬衫 很 干净",
+        targetPinyin = "Báisè chènshān hěn gānjìng",
+        targetTranslation = "Kemeja putih sangat rapi.",
         options = listOf(
-            "Tā chuān zhe yì tiáo hēisè kùzi.\n他 穿 着 一 条 黑色 裤子。",
-            "Tā chuān zhe yì tiáo báisè kùzi.\n他 穿 着 一 条 白色 裤子。",
-            "Wǒ chuān zhe yì tiáo hēisè kùzi.\n我 穿 着 一 条 黑色 裤子。"
+            "Kemeja putih sangat rapi.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "他穿着一条黑色裤子。"
+        correctAnswer = "Kemeja putih sangat rapi.",
+        audioToSpeak = "白色衬衫很干净。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (条 -> penggolong celana/panjang)
     Exercise(
         id = "u18_s2_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "条",
-        targetPinyin = "tiáo",
-        targetTranslation = "helai (benda panjang)",
-        correctAnswer = "helai (benda panjang)",
-        audioToSpeak = "条",
-        pictureOptions = listOf(
-            PictureOption("u18_s2_p1_opt7_1", "helai celana", "", R.drawable.art_cloth_pants, true),
-            PictureOption("u18_s2_p1_opt7_2", "baju", "", R.drawable.ic_shop_clothes, false),
-            PictureOption("u18_s2_p1_opt7_3", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u18_s2_p1_opt7_4", "tas", "", R.drawable.art_cloth_bag, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "黑色 背包 很 百搭",
+        targetPinyin = "Hēisè bēibāo hěn bǎidā",
+        targetTranslation = "Tas ransel hitam mudah dipadukan.",
+        options = listOf(
+            "Tas ransel hitam mudah dipadukan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Tas ransel hitam mudah dipadukan.",
+        audioToSpeak = "黑色背包很百搭。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (penggolong helai -> tiáo)
     Exercise(
         id = "u18_s2_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "helai / lembar (panjang)",
-        sentenceWithBlank = "条 (________)",
-        targetHanzi = "条",
-        targetPinyin = "tiáo",
-        correctAnswer = "tiao",
-        keyboardKeys = listOf("t", "i", "a", "o", "e", "u", "b", "d", "g", "h", "j", "l"),
-        audioToSpeak = "条"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "白色 衬衫 很 干净",
+        targetPinyin = "Báisè chènshān hěn gānjìng",
+        targetTranslation = "Kemeja putih sangat rapi.",
+        sentenceWithBlank = "Kemeja putih sangat rapi. (arti 白色 = ________)",
+        options = listOf("warna putih", "warna", "warna merah", "warna hitam"),
+        correctAnswer = "warna putih",
+        audioToSpeak = "白色衬衫很干净。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Dua helai celana ini sangat pas.)
     Exercise(
         id = "u18_s2_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Dua celana ini sangat bagus.",
-        targetHanzi = "这两 条 裤子 都 很 好。",
-        targetPinyin = "Zhè liǎng tiáo kùzi dōu hěn hǎo.",
-        wordChips = listOf("这两:zhè liǎng", "条:tiáo", "裤子:kùzi", "都:dōu", "很:hěn", "好。:hǎo.", "衣服:yīfu"),
-        correctAnswer = "这两,条,裤子,都,很,好。",
-        audioToSpeak = "这两条裤子都很好。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Kemeja putih sangat rapi.",
+        targetHanzi = "白色 衬衫 很 干净",
+        targetPinyin = "Báisè chènshān hěn gānjìng",
+        wordChips = listOf("白色:Báisè", "衬衫:chènshān", "很:hěn", "干净:gānjìng"),
+        correctAnswer = "白色,衬衫,很,干净",
+        illustrationRes = 0,
+        audioToSpeak = "白色衬衫很干净。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Celana & Ukuran)
     Exercise(
-        id = "u18_s2_p1_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u18_s2_p1_m10_1", "裤子", "kùzi", "celana"),
-            MatchPairItem("u18_s2_p1_m10_2", "两条", "liǎng tiáo", "dua helai"),
-            MatchPairItem("u18_s2_p1_m10_3", "太长", "tài cháng", "terlalu panjang"),
-            MatchPairItem("u18_s2_p1_m10_4", "穿着", "chuān zhe", "sedang memakai")
-        )
+        id = "u18_s2_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Tas ransel hitam mudah dipadukan.",
+        targetHanzi = "黑色 背包 很 百搭",
+        targetPinyin = "Hēisè bēibāo hěn bǎidā",
+        wordChips = listOf("黑色:Hēisè", "背包:bēibāo", "很:hěn", "百搭:bǎidā"),
+        correctAnswer = "黑色,背包,很,百搭",
+        audioToSpeak = "黑色背包很百搭。"
     )
 )
 
 val bab18Stage2Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (包 -> tas)
     Exercise(
         id = "u18_s2_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "包",
-        targetPinyin = "bāo",
-        targetTranslation = "tas",
-        correctAnswer = "tas",
-        audioToSpeak = "包",
+        targetHanzi = "白色",
+        targetPinyin = "báisè",
+        targetTranslation = "warna putih",
+        correctAnswer = "warna putih",
+        audioToSpeak = "白色",
         pictureOptions = listOf(
-            PictureOption("u18_s2_p2_opt1", "tas", "", R.drawable.art_cloth_bag, true),
-            PictureOption("u18_s2_p2_opt2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u18_s2_p2_opt3", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u18_s2_p2_opt4", "baju", "", R.drawable.ic_shop_clothes, false)
+            PictureOption("u18_s2_p2_p1_1", "warna putih", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u18_s2_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u18_s2_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u18_s2_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Tas warna merah ini milik siapa?)
     Exercise(
         id = "u18_s2_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Tas merah ini milik siapa?",
-        targetHanzi = "这个 红色 的 包 是 谁 的？",
-        targetPinyin = "Zhège hóngsè de bāo shì shéi de?",
-        wordChips = listOf("这个:zhège", "红色:hóngsè", "的:de", "包:bāo", "是:shì", "谁:shéi", "的？:de?", "黑色:hēisè"),
-        correctAnswer = "这个,红色,的,包,是,谁,的？",
-        audioToSpeak = "这个红色的包是谁的？"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "黑色",
+        targetPinyin = "hēisè",
+        targetTranslation = "warna hitam",
+        correctAnswer = "warna hitam",
+        audioToSpeak = "黑色",
+        pictureOptions = listOf(
+            PictureOption("u18_s2_p2_p2_1", "warna hitam", "", R.drawable.art_edu_study, true),
+            PictureOption("u18_s2_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u18_s2_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u18_s2_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Tas & Jam Tangan)
     Exercise(
-        id = "u18_s2_p2_m3",
+        id = "u18_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u18_s2_p2_m1", "包", "bāo", "tas / ransel"),
-            MatchPairItem("u18_s2_p2_m2", "手表", "shǒubiǎo", "jam tangan"),
-            MatchPairItem("u18_s2_p2_m3", "太贵", "tài guì", "terlalu mahal"),
-            MatchPairItem("u18_s2_p2_m4", "好看", "hǎokàn", "bagus dilihat")
+            MatchPairItem("u18_s2_p2_q3_1", "白色", "báisè", "warna putih"),
+            MatchPairItem("u18_s2_p2_q3_2", "黑色", "hēisè", "warna hitam"),
+            MatchPairItem("u18_s2_p2_q3_3", "颜色", "yánsè", "warna"),
+            MatchPairItem("u18_s2_p2_q3_4", "红色", "hóngsè", "warna merah")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (tas -> bāo)
     Exercise(
         id = "u18_s2_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "tas",
-        sentenceWithBlank = "包 (________)",
-        targetHanzi = "包",
-        targetPinyin = "bāo",
-        correctAnswer = "bao",
-        keyboardKeys = listOf("b", "a", "o", "e", "i", "u", "d", "g", "h", "j", "l", "m"),
-        audioToSpeak = "包"
+        targetTranslation = "warna putih",
+        sentenceWithBlank = "白色 (________)",
+        targetHanzi = "白色",
+        targetPinyin = "báisè",
+        correctAnswer = "baise",
+        keyboardKeys = listOf("b", "a", "i", "s", "e", "o", "u", "d", "g", "h", "j", "l"),
+        audioToSpeak = "白色"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u18_s2_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Jam tangan ini terlalu mahal.",
-        targetHanzi = "这 块 手表 太 贵 了。",
-        targetPinyin = "Zhè kuài shǒubiǎo tài guì le.",
-        wordChips = listOf("这:zhè", "块:kuài", "手表:shǒubiǎo", "太:tài", "贵:guì", "了。:le.", "便宜:piányi"),
-        correctAnswer = "这,块,手表,太,贵,了。",
-        illustrationRes = 0,
-        audioToSpeak = "这块手表太贵了。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "warna hitam",
+        sentenceWithBlank = "黑色 (________)",
+        targetHanzi = "黑色",
+        targetPinyin = "hēisè",
+        correctAnswer = "heise",
+        keyboardKeys = listOf("h", "e", "i", "s", "a", "o", "u", "b", "d", "g", "j", "l"),
+        audioToSpeak = "黑色"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u18_s2_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "我 想 买 一 个 新 书包。",
-        targetPinyin = "Wǒ xiǎng mǎi yí gè xīn shūbāo.",
-        targetTranslation = "Saya ingin membeli sebuah tas sekolah baru.",
-        correctAnswer = "Wǒ xiǎng mǎi yí gè xīn shūbāo.\n我 想 买 一 个 新 书包。",
+        targetHanzi = "桌子 上 放着 一只 白色 咖啡杯",
+        targetPinyin = "Zhuōzi shàng fàngzhe yìzhī báisè kāfēibēi",
+        targetTranslation = "Di atas meja ada sebuah cangkir kopi putih.",
         options = listOf(
-            "Wǒ xiǎng mǎi yí gè xīn shūbāo.\n我 想 买 一 个 新 书包。",
-            "Wǒ xiǎng mǎi yí kuài xīn shǒubiǎo.\n我 想 买 一 块 新 手表。",
-            "Tā xiǎng mǎi yí gè xīn shūbāo.\n他 想 买 一 个 新 书包。"
+            "Di atas meja ada sebuah cangkir kopi putih.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "我想买一个新的书包。"
+        correctAnswer = "Di atas meja ada sebuah cangkir kopi putih.",
+        audioToSpeak = "桌子上放着一只白色咖啡杯。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (手表 -> jam tangan)
     Exercise(
         id = "u18_s2_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "手表",
-        targetPinyin = "shǒubiǎo",
-        targetTranslation = "jam tangan",
-        correctAnswer = "jam tangan",
-        audioToSpeak = "手表",
-        pictureOptions = listOf(
-            PictureOption("u18_s2_p2_opt7_1", "jam tangan", "", R.drawable.art_acc_wristwatch, true),
-            PictureOption("u18_s2_p2_opt7_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u18_s2_p2_opt7_3", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u18_s2_p2_opt7_4", "baju", "", R.drawable.ic_shop_clothes, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "爸爸 买了 一 双 黑色 皮鞋",
+        targetPinyin = "Bàba mǎile yì shuāng hēisè píxié",
+        targetTranslation = "Ayah membeli sepasang sepatu kulit warna hitam.",
+        options = listOf(
+            "Ayah membeli sepasang sepatu kulit warna hitam.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Ayah membeli sepasang sepatu kulit warna hitam.",
+        audioToSpeak = "爸爸买了一双黑色皮鞋。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (jam tangan -> shǒubiǎo)
     Exercise(
         id = "u18_s2_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "jam tangan",
-        sentenceWithBlank = "手表 (________)",
-        targetHanzi = "手表",
-        targetPinyin = "shǒubiǎo",
-        correctAnswer = "shoubiao",
-        keyboardKeys = listOf("s", "h", "o", "u", "b", "i", "a", "e", "d", "g", "j", "l"),
-        audioToSpeak = "手表"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "桌子 上 放着 一只 白色 咖啡杯",
+        targetPinyin = "Zhuōzi shàng fàngzhe yìzhī báisè kāfēibēi",
+        targetTranslation = "Di atas meja ada sebuah cangkir kopi putih.",
+        sentenceWithBlank = "Di atas meja ada sebuah cangkir kopi putih. (arti 白色 = ________)",
+        options = listOf("warna putih", "warna", "warna merah", "warna hitam"),
+        correctAnswer = "warna putih",
+        audioToSpeak = "桌子上放着一只白色咖啡杯。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Ibu memberi saya sebuah jam tangan baru.)
     Exercise(
         id = "u18_s2_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Ibu menghadiahkan saya sebuah jam tangan.",
-        targetHanzi = "妈妈 送 我 一 块 手表。",
-        targetPinyin = "Māma sòng wǒ yí kuài shǒubiǎo.",
-        wordChips = listOf("妈妈:māma", "送:sòng", "我:wǒ", "一:yí", "块:kuài", "手表。:shǒubiǎo.", "包:bāo"),
-        correctAnswer = "妈妈,送,我,一,块,手表。",
-        audioToSpeak = "妈妈送我一块手表。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Di atas meja ada sebuah cangkir kopi putih.",
+        targetHanzi = "桌子 上 放着 一只 白色 咖啡杯",
+        targetPinyin = "Zhuōzi shàng fàngzhe yìzhī báisè kāfēibēi",
+        wordChips = listOf("桌子:Zhuōzi", "上:shàng", "放着:fàngzhe", "一只:yìzhī", "白色:báisè", "咖啡杯:kāfēibēi"),
+        correctAnswer = "桌子,上,放着,一只,白色,咖啡杯",
+        illustrationRes = 0,
+        audioToSpeak = "桌子上放着一只白色咖啡杯。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Aksesoris Lengkap)
     Exercise(
-        id = "u18_s2_p2_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u18_s2_p2_m10_1", "包", "bāo", "tas"),
-            MatchPairItem("u18_s2_p2_m10_2", "手表", "shǒubiǎo", "jam tangan"),
-            MatchPairItem("u18_s2_p2_m10_3", "一块", "yí kuài", "sebuah (arloji)"),
-            MatchPairItem("u18_s2_p2_m10_4", "送给", "sòng gěi", "dihadiahkan")
-        )
+        id = "u18_s2_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Ayah membeli sepasang sepatu kulit warna hitam.",
+        targetHanzi = "爸爸 买了 一 双 黑色 皮鞋",
+        targetPinyin = "Bàba mǎile yì shuāng hēisè píxié",
+        wordChips = listOf("爸爸:Bàba", "买了:mǎile", "一:yì", "双:shuāng", "黑色:hēisè", "皮鞋:píxié"),
+        correctAnswer = "爸爸,买了,一,双,黑色,皮鞋",
+        audioToSpeak = "爸爸买了一双黑色皮鞋。"
     )
 )

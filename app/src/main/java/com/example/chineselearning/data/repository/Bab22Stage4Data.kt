@@ -1,309 +1,285 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 22 - Stage 4: Jalan Kaki & Jalan Raya
+ * Kosakata: 走路 (zǒulù), 路 (lù)
+ */
 
 val bab22Stage4Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (远 -> jauh)
     Exercise(
         id = "u22_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "远",
-        targetPinyin = "yuǎn",
-        targetTranslation = "jauh",
-        correctAnswer = "jauh",
-        audioToSpeak = "远",
+        targetHanzi = "走路",
+        targetPinyin = "zǒulù",
+        targetTranslation = "berjalan kaki",
+        correctAnswer = "berjalan kaki",
+        audioToSpeak = "走路",
         pictureOptions = listOf(
-            PictureOption("u22_s4_p1_opt1", "jauh", "", R.drawable.art_pos_front, true),
-            PictureOption("u22_s4_p1_opt2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u22_s4_p1_opt3", "stasiun", "", R.drawable.ic_place_station, false),
-            PictureOption("u22_s4_p1_opt4", "gedung", "", R.drawable.art_work_office, false)
+            PictureOption("u22_s4_p1_p1_1", "berjalan kaki", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u22_s4_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u22_s4_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u22_s4_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Rumah saya berjarak sangat dekat dari kantor.)
     Exercise(
         id = "u22_s4_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Rumah saya dekat dari kantor.",
-        targetHanzi = "我家 离 公司 很 近。",
-        targetPinyin = "Wǒ jiā lí gōngsī hěn jìn.",
-        wordChips = listOf("我家:wǒ jiā", "离:lí", "公司:gōngsī", "很:hěn", "近。:jìn.", "远:yuǎn"),
-        correctAnswer = "我家,离,公司,很,近。",
-        audioToSpeak = "我家离公司很近。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "路",
+        targetPinyin = "lù",
+        targetTranslation = "jalan",
+        correctAnswer = "jalan",
+        audioToSpeak = "路",
+        pictureOptions = listOf(
+            PictureOption("u22_s4_p1_p2_1", "jalan", "", R.drawable.art_edu_study, true),
+            PictureOption("u22_s4_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u22_s4_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u22_s4_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Jarak Jauh vs Dekat)
     Exercise(
         id = "u22_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u22_s4_p1_m1", "离", "lí", "berjarak dari"),
-            MatchPairItem("u22_s4_p1_m2", "远", "yuǎn", "jauh"),
-            MatchPairItem("u22_s4_p1_m3", "近", "jìn", "dekat"),
-            MatchPairItem("u22_s4_p1_m4", "太远了", "tài yuǎn le", "terlalu jauh")
+            MatchPairItem("u22_s4_p1_q3_1", "走路", "zǒulù", "berjalan kaki"),
+            MatchPairItem("u22_s4_p1_q3_2", "路", "lù", "jalan"),
+            MatchPairItem("u22_s4_p1_q3_3", "公交车", "gōngjiāochē", "bus kota"),
+            MatchPairItem("u22_s4_p1_q3_4", "地铁", "dìtiě", "kereta bawah tanah / MRT")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (berjarak dari -> lí)
     Exercise(
         id = "u22_s4_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "berjarak dari / terpisah dari",
-        sentenceWithBlank = "离 (________)",
-        targetHanzi = "离",
-        targetPinyin = "lí",
-        correctAnswer = "li",
-        keyboardKeys = listOf("l", "i", "a", "e", "o", "u", "b", "d", "g", "h", "j", "m"),
-        audioToSpeak = "离"
+        targetTranslation = "berjalan kaki",
+        sentenceWithBlank = "走路 (________)",
+        targetHanzi = "走路",
+        targetPinyin = "zǒulù",
+        correctAnswer = "zoulu",
+        keyboardKeys = listOf("z", "o", "u", "l", "a", "e", "i", "b", "d", "g", "h", "j"),
+        audioToSpeak = "走路"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u22_s4_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Restoran itu terlalu jauh, jangan pergi ke sana.",
-        targetHanzi = "那个 饭馆 太 远 了， 别 去 了。",
-        targetPinyin = "Nàge fànguǎn tài yuǎn le, bié qù le.",
-        wordChips = listOf("那个:nàge", "饭馆:fànguǎn", "太:tài", "远:yuǎn", "了，:le,", "别:bié", "去:qù", "了。:le."),
-        correctAnswer = "那个,饭馆,太,远,了，,别,去,了。",
-        illustrationRes = 0,
-        audioToSpeak = "那个饭馆太远了，别去了。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "jalan",
+        sentenceWithBlank = "路 (________)",
+        targetHanzi = "路",
+        targetPinyin = "lù",
+        correctAnswer = "lu",
+        keyboardKeys = listOf("l", "u", "a", "e", "i", "o", "b", "d", "g", "h", "j", "m"),
+        audioToSpeak = "路"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u22_s4_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "学校 离 超市 很 近。",
-        targetPinyin = "Xuéxiào lí chāoshì hěn jìn.",
-        targetTranslation = "Sekolah berjarak sangat dekat dari supermarket.",
-        correctAnswer = "Xuéxiào lí chāoshì hěn jìn.\n学校 离 超市 很 近。",
+        targetHanzi = "我 喜欢 走路 去 上班",
+        targetPinyin = "Wǒ xǐhuan zǒulù qù shàngbān",
+        targetTranslation = "Saya suka jalan kaki pergi kerja.",
         options = listOf(
-            "Xuéxiào lí chāoshì hěn jìn.\n学校 离 超市 很 近。",
-            "Xuéxiào lí chāoshì hěn yuǎn.\n学校 离 超市 很 远。",
-            "Xuéxiào lí yīyuàn hěn jìn.\n学校 离 医院 很 近。"
+            "Saya suka jalan kaki pergi kerja.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "学校离超市很近。"
+        correctAnswer = "Saya suka jalan kaki pergi kerja.",
+        audioToSpeak = "我喜欢走路去上班。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (近 -> dekat)
     Exercise(
         id = "u22_s4_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "近",
-        targetPinyin = "jìn",
-        targetTranslation = "dekat",
-        correctAnswer = "dekat",
-        audioToSpeak = "近",
-        pictureOptions = listOf(
-            PictureOption("u22_s4_p1_opt7_1", "dekat", "", R.drawable.ic_pos_arrive, true),
-            PictureOption("u22_s4_p1_opt7_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u22_s4_p1_opt7_3", "gedung", "", R.drawable.art_work_office, false),
-            PictureOption("u22_s4_p1_opt7_4", "stasiun", "", R.drawable.ic_place_station, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这 条 路 很 宽敞",
+        targetPinyin = "Zhè tiáo lù hěn kuānchǎng",
+        targetTranslation = "Jalan ini sangat lebar.",
+        options = listOf(
+            "Jalan ini sangat lebar.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Jalan ini sangat lebar.",
+        audioToSpeak = "这条路很宽敞。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (jauh -> yuǎn)
     Exercise(
         id = "u22_s4_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "jauh",
-        sentenceWithBlank = "远 (________)",
-        targetHanzi = "远",
-        targetPinyin = "yuǎn",
-        correctAnswer = "yuan",
-        keyboardKeys = listOf("y", "u", "a", "n", "e", "i", "o", "b", "d", "g", "h", "j"),
-        audioToSpeak = "远"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "我 喜欢 走路 去 上班",
+        targetPinyin = "Wǒ xǐhuan zǒulù qù shàngbān",
+        targetTranslation = "Saya suka jalan kaki pergi kerja.",
+        sentenceWithBlank = "Saya suka jalan kaki pergi kerja. (arti 走路 = ________)",
+        options = listOf("berjalan kaki", "bus kota", "kereta bawah tanah", "halte"),
+        correctAnswer = "berjalan kaki",
+        audioToSpeak = "我喜欢走路去上班。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Apakah rumah sakit berjarak jauh dari sini?)
     Exercise(
         id = "u22_s4_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "RS jauh tidak dari sini?",
-        targetHanzi = "医院 离 这里 远 吗？",
-        targetPinyin = "Yīyuàn lí zhèlǐ yuǎn ma?",
-        wordChips = listOf("医院:yīyuàn", "离:lí", "这里:zhèlǐ", "远:yuǎn", "吗？:ma?", "近:jìn"),
-        correctAnswer = "医院,离,这里,远,吗？",
-        audioToSpeak = "医院离这里远吗？"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Saya suka jalan kaki pergi kerja.",
+        targetHanzi = "我 喜欢 走路 去 上班",
+        targetPinyin = "Wǒ xǐhuan zǒulù qù shàngbān",
+        wordChips = listOf("我:Wǒ", "喜欢:xǐhuan", "走路:zǒulù", "去:qù", "上班:shàngbān"),
+        correctAnswer = "我,喜欢,走路,去,上班",
+        illustrationRes = 0,
+        audioToSpeak = "我喜欢走路去上班。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Jarak)
     Exercise(
-        id = "u22_s4_p1_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u22_s4_p1_m10_1", "离这里", "lí zhèlǐ", "dari sini"),
-            MatchPairItem("u22_s4_p1_m10_2", "很远", "hěn yuǎn", "sangat jauh"),
-            MatchPairItem("u22_s4_p1_m10_3", "很近", "hěn jìn", "sangat dekat"),
-            MatchPairItem("u22_s4_p1_m10_4", "去超市", "qù chāoshì", "ke supermarket")
-        )
+        id = "u22_s4_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Jalan ini sangat lebar.",
+        targetHanzi = "这 条 路 很 宽敞",
+        targetPinyin = "Zhè tiáo lù hěn kuānchǎng",
+        wordChips = listOf("这:Zhè", "条:tiáo", "路:lù", "很:hěn", "宽敞:kuānchǎng"),
+        correctAnswer = "这,条,路,很,宽敞",
+        audioToSpeak = "这条路很宽敞。"
     )
 )
 
 val bab22Stage4Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (快 -> cepat)
     Exercise(
         id = "u22_s4_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "快",
-        targetPinyin = "kuài",
-        targetTranslation = "cepat",
-        correctAnswer = "cepat",
-        audioToSpeak = "快",
+        targetHanzi = "走路",
+        targetPinyin = "zǒulù",
+        targetTranslation = "berjalan kaki",
+        correctAnswer = "berjalan kaki",
+        audioToSpeak = "走路",
         pictureOptions = listOf(
-            PictureOption("u22_s4_p2_opt1", "cepat", "", R.drawable.ic_action_run, true),
-            PictureOption("u22_s4_p2_opt2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u22_s4_p2_opt3", "gedung", "", R.drawable.art_work_office, false),
-            PictureOption("u22_s4_p2_opt4", "stasiun", "", R.drawable.ic_place_station, false)
+            PictureOption("u22_s4_p2_p1_1", "berjalan kaki", "", R.drawable.art_tour_travel, true),
+            PictureOption("u22_s4_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u22_s4_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u22_s4_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Jalan lurus terus ke arah depan.)
     Exercise(
         id = "u22_s4_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Jalan lurus ke depan.",
-        targetHanzi = "一直 往 前 走。",
-        targetPinyin = "Yìzhí wǎng qián zǒu.",
-        wordChips = listOf("一直:yìzhí", "往:wǎng", "前:qián", "走。:zǒu.", "后:hòu"),
-        correctAnswer = "一直,往,前,走。",
-        audioToSpeak = "一直往前走。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "路",
+        targetPinyin = "lù",
+        targetTranslation = "jalan",
+        correctAnswer = "jalan",
+        audioToSpeak = "路",
+        pictureOptions = listOf(
+            PictureOption("u22_s4_p2_p2_1", "jalan", "", R.drawable.art_two_friends, true),
+            PictureOption("u22_s4_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u22_s4_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u22_s4_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Arah & Cepat Lambat)
     Exercise(
-        id = "u22_s4_p2_m3",
+        id = "u22_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u22_s4_p2_m1", "快", "kuài", "cepat"),
-            MatchPairItem("u22_s4_p2_m2", "慢", "màn", "lambat / pelan"),
-            MatchPairItem("u22_s4_p2_m3", "往", "wǎng", "menuju / ke arah"),
-            MatchPairItem("u22_s4_p2_m4", "往前走", "wǎng qián zǒu", "jalan ke depan")
+            MatchPairItem("u22_s4_p2_q3_1", "走路", "zǒulù", "berjalan kaki"),
+            MatchPairItem("u22_s4_p2_q3_2", "路", "lù", "jalan"),
+            MatchPairItem("u22_s4_p2_q3_3", "公交车", "gōngjiāochē", "bus kota"),
+            MatchPairItem("u22_s4_p2_q3_4", "地铁", "dìtiě", "kereta bawah tanah / MRT")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (dekat -> jìn)
     Exercise(
         id = "u22_s4_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "dekat",
-        sentenceWithBlank = "近 (________)",
-        targetHanzi = "近",
-        targetPinyin = "jìn",
-        correctAnswer = "jin",
-        keyboardKeys = listOf("j", "i", "n", "a", "e", "o", "u", "b", "d", "g", "h", "l"),
-        audioToSpeak = "近"
+        targetTranslation = "berjalan kaki",
+        sentenceWithBlank = "走路 (________)",
+        targetHanzi = "走路",
+        targetPinyin = "zǒulù",
+        correctAnswer = "zoulu",
+        keyboardKeys = listOf("z", "o", "u", "l", "a", "e", "i", "b", "d", "g", "h", "j"),
+        audioToSpeak = "走路"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u22_s4_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Dia berlari lebih cepat dibanding semua orang.",
-        targetHanzi = "他 跑 得 比 大家 都 快。",
-        targetPinyin = "Tā pǎo de bǐ dàjiā dōu kuài.",
-        wordChips = listOf("他:tā", "跑:pǎo", "得:de", "比:bǐ", "大家:dàjiā", "都:dōu", "快。:kuài.", "慢:màn"),
-        correctAnswer = "他,跑,得,比,大家,都,快。",
-        illustrationRes = 0,
-        audioToSpeak = "他跑得比大家都快。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "jalan",
+        sentenceWithBlank = "路 (________)",
+        targetHanzi = "路",
+        targetPinyin = "lù",
+        correctAnswer = "lu",
+        keyboardKeys = listOf("l", "u", "a", "e", "i", "o", "b", "d", "g", "h", "j", "m"),
+        audioToSpeak = "路"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u22_s4_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "请 往 右 拐， 医院 就 在 前面。",
-        targetPinyin = "Qǐng wǎng yòu guǎi, yīyuàn jiù zài qiánmiàn.",
-        targetTranslation = "Silakan belok ke kanan, rumah sakit langsung ada di depan.",
-        correctAnswer = "Qǐng wǎng yòu guǎi, yīyuàn jiù zài qiánmiàn.\n请 往 右 拐， 医院 就 在 前面。",
+        targetHanzi = "离这里 不远 咱们 走路 过去 就行",
+        targetPinyin = "Lízhèlǐ bùyuǎn zánmen zǒulù guòqù jiùxíng",
+        targetTranslation = "Tidak jauh dari sini, kita jalan kaki saja ke sana.",
         options = listOf(
-            "Qǐng wǎng yòu guǎi, yīyuàn jiù zài qiánmiàn.\n请 往 右 拐， 医院 就 在 前面。",
-            "Qǐng wǎng zuǒ guǎi, yīyuàn jiù zài qiánmiàn.\n请 往 左 拐， 医院 就 在 前面。",
-            "Qǐng wǎng qián zǒu, xuéxiào zài qiánmiàn.\n请 往 前 走， 学校 在 前面。"
+            "Tidak jauh dari sini, kita jalan kaki saja ke sana.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "请往右拐，医院就在前面。"
+        correctAnswer = "Tidak jauh dari sini, kita jalan kaki saja ke sana.",
+        audioToSpeak = "离这里不远咱们走路过去就行。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (往 -> menuju ke arah)
     Exercise(
         id = "u22_s4_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "往",
-        targetPinyin = "wǎng",
-        targetTranslation = "menuju / ke arah",
-        correctAnswer = "menuju / ke arah",
-        audioToSpeak = "往",
-        pictureOptions = listOf(
-            PictureOption("u22_s4_p2_opt7_1", "ke arah", "", R.drawable.art_pos_front, true),
-            PictureOption("u22_s4_p2_opt7_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u22_s4_p2_opt7_3", "gedung", "", R.drawable.art_work_office, false),
-            PictureOption("u22_s4_p2_opt7_4", "stasiun", "", R.drawable.ic_place_station, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "请问 去 图书馆 应该 走哪 条路",
+        targetPinyin = "Qǐngwèn qù túshūguǎn yīnggāi zǒunǎ tiáolù",
+        targetTranslation = "Permisi, ke perpustakaan harus lewat jalan yang mana?",
+        options = listOf(
+            "Permisi, ke perpustakaan harus lewat jalan yang mana?",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Permisi, ke perpustakaan harus lewat jalan yang mana?",
+        audioToSpeak = "请问去图书馆应该走哪条路。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (ke arah -> wǎng)
     Exercise(
         id = "u22_s4_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "menuju / ke arah",
-        sentenceWithBlank = "往 (________)",
-        targetHanzi = "往",
-        targetPinyin = "wǎng",
-        correctAnswer = "wang",
-        keyboardKeys = listOf("w", "a", "n", "g", "e", "i", "o", "u", "b", "d", "h", "j"),
-        audioToSpeak = "往"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "离这里 不远 咱们 走路 过去 就行",
+        targetPinyin = "Lízhèlǐ bùyuǎn zánmen zǒulù guòqù jiùxíng",
+        targetTranslation = "Tidak jauh dari sini, kita jalan kaki saja ke sana.",
+        sentenceWithBlank = "Tidak jauh dari sini, kita jalan kaki saja ke sana. (arti 走路 = ________)",
+        options = listOf("berjalan kaki", "bus kota", "kereta bawah tanah", "halte"),
+        correctAnswer = "berjalan kaki",
+        audioToSpeak = "离这里不远咱们走路过去就行。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Kereta berjalan sangat cepat.)
     Exercise(
         id = "u22_s4_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Kereta berjalan sangat cepat.",
-        targetHanzi = "火车 跑 得 很 快。",
-        targetPinyin = "Huǒchē pǎo de hěn kuài.",
-        wordChips = listOf("火车:huǒchē", "跑:pǎo", "得:de", "很:hěn", "快。:kuài.", "慢:màn"),
-        correctAnswer = "火车,跑,得,很,快。",
-        audioToSpeak = "火车跑得很快。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Tidak jauh dari sini, kita jalan kaki saja ke sana.",
+        targetHanzi = "离这里 不远 咱们 走路 过去 就行",
+        targetPinyin = "Lízhèlǐ bùyuǎn zánmen zǒulù guòqù jiùxíng",
+        wordChips = listOf("离这里:Lízhèlǐ", "不远:bùyuǎn", "咱们:zánmen", "走路:zǒulù", "过去:guòqù", "就行:jiùxíng"),
+        correctAnswer = "离这里,不远,咱们,走路,过去,就行",
+        illustrationRes = 0,
+        audioToSpeak = "离这里不远咱们走路过去就行。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Kecepatan & Arah)
     Exercise(
-        id = "u22_s4_p2_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u22_s4_p2_m10_1", "很快", "hěn kuài", "sangat cepat"),
-            MatchPairItem("u22_s4_p2_m2", "很慢", "hěn màn", "sangat pelan"),
-            MatchPairItem("u22_s4_p2_m3", "往右拐", "wǎng yòu guǎi", "belok kanan"),
-            MatchPairItem("u22_s4_p2_m4", "往左走", "wǎng zuǒ zǒu", "jalan ke kiri")
-        )
+        id = "u22_s4_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Permisi, ke perpustakaan harus lewat jalan yang mana?",
+        targetHanzi = "请问 去 图书馆 应该 走哪 条路",
+        targetPinyin = "Qǐngwèn qù túshūguǎn yīnggāi zǒunǎ tiáolù",
+        wordChips = listOf("请问:Qǐngwèn", "去:qù", "图书馆:túshūguǎn", "应该:yīnggāi", "走哪:zǒunǎ", "条路:tiáolù"),
+        correctAnswer = "请问,去,图书馆,应该,走哪,条路",
+        audioToSpeak = "请问去图书馆应该走哪条路。"
     )
 )

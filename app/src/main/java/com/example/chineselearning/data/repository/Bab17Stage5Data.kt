@@ -1,256 +1,32 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 17 - Stage 5: Sejak Kecil & Ulang Tahun
+ * Kosakata: 从小 (cóngxiǎo), 生日 (shēngrì)
+ */
 
 val bab17Stage5Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (爷爷 -> kakek)
     Exercise(
         id = "u17_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "爷爷",
-        targetPinyin = "yéye",
-        targetTranslation = "kakek",
-        correctAnswer = "kakek",
-        audioToSpeak = "爷爷",
+        targetHanzi = "从小",
+        targetPinyin = "cóngxiǎo",
+        targetTranslation = "sejak kecil",
+        correctAnswer = "sejak kecil",
+        audioToSpeak = "从小",
         pictureOptions = listOf(
-            PictureOption("u17_s5_p1_opt1", "kakek", "", R.drawable.art_fam_grandfather, true),
-            PictureOption("u17_s5_p1_opt2", "nenek", "", R.drawable.art_fam_grandmother, false),
-            PictureOption("u17_s5_p1_opt3", "anak", "", R.drawable.art_child_boy, false),
-            PictureOption("u17_s5_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
+            PictureOption("u17_s5_p1_p1_1", "sejak kecil", "", R.drawable.art_tour_travel, true),
+            PictureOption("u17_s5_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u17_s5_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u17_s5_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Kakek dan nenek merawat saya sejak kecil.)
     Exercise(
         id = "u17_s5_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Kakek nenek merawat saya sejak kecil.",
-        targetHanzi = "爷爷 奶奶 从小 照顾 我。",
-        targetPinyin = "Yéye nǎinai cóngxiǎo zhàogù wǒ.",
-        wordChips = listOf("爷爷:yéye", "奶奶:nǎinai", "从小:cóngxiǎo", "照顾:zhàogù", "我。:wǒ.", "他们:tāmen"),
-        correctAnswer = "爷爷,奶奶,从小,照顾,我。",
-        audioToSpeak = "爷爷奶奶从小照顾我。"
-    ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Sintesis Evaluasi Bagian 1)
-    Exercise(
-        id = "u17_s5_p1_m3",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u17_s5_p1_m1", "爷爷", "yéye", "kakek"),
-            MatchPairItem("u17_s5_p1_m2", "奶奶", "nǎinai", "nenek"),
-            MatchPairItem("u17_s5_p1_m3", "丈夫", "zhàngfu", "suami"),
-            MatchPairItem("u17_s5_p1_m4", "妻子", "qīzi", "istri")
-        )
-    ),
-
-    // 4. Soal 4: Ketik Pinyin (kakek -> yéye)
-    Exercise(
-        id = "u17_s5_p1_q4",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "kakek",
-        sentenceWithBlank = "爷爷 (________)",
-        targetHanzi = "爷爷",
-        targetPinyin = "yéye",
-        correctAnswer = "yeye",
-        keyboardKeys = listOf("y", "e", "a", "i", "o", "u", "b", "d", "g", "h", "j", "l"),
-        audioToSpeak = "爷爷"
-    ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
-    Exercise(
-        id = "u17_s5_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Suami dan istri pergi bersama ke rumah sakit.",
-        targetHanzi = "丈夫 和 妻子 一起 去 医院。",
-        targetPinyin = "Zhàngfu hé qīzi yìqǐ qù yīyuàn.",
-        wordChips = listOf("丈夫:zhàngfu", "和:hé", "妻子:qīzi", "一起:yìqǐ", "去:qù", "医院。:yīyuàn."),
-        correctAnswer = "丈夫,和,妻子,一起,去,医院。",
-        illustrationRes = 0,
-        audioToSpeak = "丈夫和妻子一起去医院。"
-    ),
-
-    // 6. Soal 6: Pilihan Kalimat
-    Exercise(
-        id = "u17_s5_p1_q6",
-        type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "那个 男孩儿 是 我 的 弟弟。",
-        targetPinyin = "Nàge nánháiér shì wǒ de dìdi.",
-        targetTranslation = "Anak laki-laki itu adalah adik laki-laki saya.",
-        correctAnswer = "Nàge nánháiér shì wǒ de dìdi.\n那个 男孩儿 是 我 的 弟弟。",
-        options = listOf(
-            "Nàge nánháiér shì wǒ de dìdi.\n那个 男孩儿 是 我 的 弟弟。",
-            "Nàge nǚháiér shì wǒ de mèimei.\n那个 女孩儿 是 我 的 妹妹。",
-            "Nàge nánháiér shì wǒ de gēge.\n那个 男孩儿 是 我 的 哥哥。"
-        ),
-        audioToSpeak = "那个男孩儿是我的弟弟。"
-    ),
-
-    // 7. Soal 7: Pilihan Gambar (丈夫 -> suami)
-    Exercise(
-        id = "u17_s5_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "丈夫",
-        targetPinyin = "zhàngfu",
-        targetTranslation = "suami",
-        correctAnswer = "suami",
-        audioToSpeak = "丈夫",
-        pictureOptions = listOf(
-            PictureOption("u17_s5_p1_opt7_1", "suami", "", R.drawable.art_work_gentleman, true),
-            PictureOption("u17_s5_p1_opt7_2", "istri", "", R.drawable.ic_work_lady, false),
-            PictureOption("u17_s5_p1_opt7_3", "anak", "", R.drawable.art_child_boy, false),
-            PictureOption("u17_s5_p1_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
-        )
-    ),
-
-    // 8. Soal 8: Ketik Pinyin (suami -> zhàngfu)
-    Exercise(
-        id = "u17_s5_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "suami",
-        sentenceWithBlank = "丈夫 (________)",
-        targetHanzi = "丈夫",
-        targetPinyin = "zhàngfu",
-        correctAnswer = "zhangfu",
-        keyboardKeys = listOf("z", "h", "a", "n", "g", "f", "u", "e", "i", "o", "b", "d"),
-        audioToSpeak = "丈夫"
-    ),
-
-    // 9. Soal 9: Susun Kalimat (Gadis cilik itu bernyanyi sangat bagus.)
-    Exercise(
-        id = "u17_s5_p1_q9",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Gadis cilik itu menyanyi merdu.",
-        targetHanzi = "小 女孩儿 唱歌 很 好听。",
-        targetPinyin = "Xiǎo nǚháiér chànggē hěn hǎotīng.",
-        wordChips = listOf("小:xiǎo", "女孩儿:nǚháiér", "唱歌:chànggē", "很:hěn", "好听。:hǎotīng.", "男孩儿:nánháiér"),
-        correctAnswer = "小,女孩儿,唱歌,很,好听。",
-        audioToSpeak = "小女孩儿唱歌很好听。"
-    ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Sintesis 1)
-    Exercise(
-        id = "u17_s5_p1_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u17_s5_p1_m10_1", "男孩儿", "nánháiér", "anak laki-laki"),
-            MatchPairItem("u17_s5_p1_m10_2", "女孩儿", "nǚháiér", "anak perempuan"),
-            MatchPairItem("u17_s5_p1_m10_3", "唱歌", "chànggē", "menyanyi"),
-            MatchPairItem("u17_s5_p1_m10_4", "好听", "hǎotīng", "merdu")
-        )
-    )
-)
-
-val bab17Stage5Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (自己 -> diri sendiri)
-    Exercise(
-        id = "u17_s5_p2_q1",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "自己",
-        targetPinyin = "zìjǐ",
-        targetTranslation = "diri sendiri",
-        correctAnswer = "diri sendiri",
-        audioToSpeak = "自己",
-        pictureOptions = listOf(
-            PictureOption("u17_s5_p2_opt1", "diri sendiri", "", R.drawable.ic_person_saya, true),
-            PictureOption("u17_s5_p2_opt2", "banyak orang", "", R.drawable.ic_people_group, false),
-            PictureOption("u17_s5_p2_opt3", "teman", "", R.drawable.art_two_friends, false),
-            PictureOption("u17_s5_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
-        )
-    ),
-
-    // 2. Soal 2: Susun Kalimat (Hari ini ulang tahun kakek, kami sangat senang.)
-    Exercise(
-        id = "u17_s5_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Hari ini ulang tahun kakek.",
-        targetHanzi = "今天 是 爷爷 的 生日。",
-        targetPinyin = "Jīntiān shì yéye de shēngrì.",
-        wordChips = listOf("今天:jīntiān", "是:shì", "爷爷:yéye", "的:de", "生日。:shēngrì.", "奶奶:nǎinai"),
-        correctAnswer = "今天,是,爷爷,的,生日。",
-        audioToSpeak = "今天是爷爷的生日。"
-    ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Grand Sintesis Bab 17)
-    Exercise(
-        id = "u17_s5_p2_m3",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u17_s5_p2_m1", "从小", "cóngxiǎo", "sejak kecil"),
-            MatchPairItem("u17_s5_p2_m2", "小时候", "xiǎoshíhou", "waktu kecil"),
-            MatchPairItem("u17_s5_p2_m3", "姓名", "xìngmíng", "nama lengkap"),
-            MatchPairItem("u17_s5_p2_m4", "自己", "zìjǐ", "diri sendiri")
-        )
-    ),
-
-    // 4. Soal 4: Ketik Pinyin (diri sendiri -> zìjǐ)
-    Exercise(
-        id = "u17_s5_p2_q4",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "diri sendiri",
-        sentenceWithBlank = "自己 (________)",
-        targetHanzi = "自己",
-        targetPinyin = "zìjǐ",
-        correctAnswer = "ziji",
-        keyboardKeys = listOf("z", "i", "j", "a", "e", "o", "u", "b", "d", "g", "h", "l"),
-        audioToSpeak = "自己"
-    ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
-    Exercise(
-        id = "u17_s5_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Selamat ulang tahun untukmu!",
-        targetHanzi = "祝 你 生日 快乐！",
-        targetPinyin = "Zhù nǐ shēngrì kuàilè!",
-        wordChips = listOf("祝:zhù", "你:nǐ", "生日:shēngrì", "快乐！:kuàilè!", "高兴:gāoxìng"),
-        correctAnswer = "祝,你,生日,快乐！",
-        illustrationRes = 0,
-        audioToSpeak = "祝你生日快乐！"
-    ),
-
-    // 6. Soal 6: Pilihan Kalimat
-    Exercise(
-        id = "u17_s5_p2_q6",
-        type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "我 认识 一 名 好 医生。",
-        targetPinyin = "Wǒ rènshi yì míng hǎo yīshēng.",
-        targetTranslation = "Saya mengenal seorang dokter yang baik.",
-        correctAnswer = "Wǒ rènshi yì míng hǎo yīshēng.\n我 认识 一 名 好 医生。",
-        options = listOf(
-            "Wǒ rènshi yì míng hǎo yīshēng.\n我 认识 一 名 好 医生。",
-            "Tā rènshi yì míng hǎo lǎoshī.\n他 认识 一 名 好 老师。",
-            "Wǒ bú rènshi zhè wèi yīshēng.\n我 不 认识 这 位 医生。"
-        ),
-        audioToSpeak = "我认识一名好医生。"
-    ),
-
-    // 7. Soal 7: Pilihan Gambar (生日 -> ulang tahun)
-    Exercise(
-        id = "u17_s5_p2_q7",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
         targetHanzi = "生日",
@@ -259,19 +35,41 @@ val bab17Stage5Part2Exercises = listOf(
         correctAnswer = "ulang tahun",
         audioToSpeak = "生日",
         pictureOptions = listOf(
-            PictureOption("u17_s5_p2_opt7_1", "ulang tahun", "", R.drawable.ic_birthday_cake, true),
-            PictureOption("u17_s5_p2_opt7_2", "orang", "", R.drawable.ic_person_saya, false),
-            PictureOption("u17_s5_p2_opt7_3", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u17_s5_p2_opt7_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u17_s5_p1_p2_1", "ulang tahun", "", R.drawable.art_cal_today, true),
+            PictureOption("u17_s5_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u17_s5_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u17_s5_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 8. Soal 8: Ketik Pinyin (ulang tahun -> shēngrì)
     Exercise(
-        id = "u17_s5_p2_q8",
+        id = "u17_s5_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u17_s5_p1_q3_1", "从小", "cóngxiǎo", "sejak kecil"),
+            MatchPairItem("u17_s5_p1_q3_2", "生日", "shēngrì", "ulang tahun"),
+            MatchPairItem("u17_s5_p1_q3_3", "爷爷", "yéye", "kakek"),
+            MatchPairItem("u17_s5_p1_q3_4", "奶奶", "nǎinai", "nenek")
+        )
+    ),
+    Exercise(
+        id = "u17_s5_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "hari ulang tahun",
+        targetTranslation = "sejak kecil",
+        sentenceWithBlank = "从小 (________)",
+        targetHanzi = "从小",
+        targetPinyin = "cóngxiǎo",
+        correctAnswer = "congxiao",
+        keyboardKeys = listOf("c", "o", "n", "g", "x", "i", "a", "e", "u", "b", "d", "h"),
+        audioToSpeak = "从小"
+    ),
+    Exercise(
+        id = "u17_s5_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "ulang tahun",
         sentenceWithBlank = "生日 (________)",
         targetHanzi = "生日",
         targetPinyin = "shēngrì",
@@ -279,31 +77,209 @@ val bab17Stage5Part2Exercises = listOf(
         keyboardKeys = listOf("s", "h", "e", "n", "g", "r", "i", "a", "o", "u", "b", "d"),
         audioToSpeak = "生日"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Kita semua harus menyayangi keluarga sendiri.)
     Exercise(
-        id = "u17_s5_p2_q9",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Kita harus sayang keluarga sendiri.",
-        targetHanzi = "我们 要 爱 自己 的 家人。",
-        targetPinyin = "Wǒmen yào ài zìjǐ de jiārén.",
-        wordChips = listOf("我们:wǒmen", "要:yào", "爱:ài", "自己:zìjǐ", "的:de", "家人。:jiārén.", "朋友:péngyou"),
-        correctAnswer = "我们,要,爱,自己,的,家人。",
-        audioToSpeak = "我们要爱自己的家人。"
+        id = "u17_s5_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "她 从小 喜欢 唱歌",
+        targetPinyin = "Tā cóngxiǎo xǐhuan chànggē",
+        targetTranslation = "Sejak kecil dia suka menyanyi.",
+        options = listOf(
+            "Sejak kecil dia suka menyanyi.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Sejak kecil dia suka menyanyi.",
+        audioToSpeak = "她从小喜欢唱歌。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Grand Review Bab 17)
     Exercise(
-        id = "u17_s5_p2_m10",
+        id = "u17_s5_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "祝 你 生日 快乐",
+        targetPinyin = "Zhù nǐ shēngrì kuàilè",
+        targetTranslation = "Selamat ulang tahun untukmu.",
+        options = listOf(
+            "Selamat ulang tahun untukmu.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Selamat ulang tahun untukmu.",
+        audioToSpeak = "祝你生日快乐。"
+    ),
+    Exercise(
+        id = "u17_s5_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "她 从小 喜欢 唱歌",
+        targetPinyin = "Tā cóngxiǎo xǐhuan chànggē",
+        targetTranslation = "Sejak kecil dia suka menyanyi.",
+        sentenceWithBlank = "Sejak kecil dia suka menyanyi. (arti 从小 = ________)",
+        options = listOf("sejak kecil", "kakek", "nenek", "suami"),
+        correctAnswer = "sejak kecil",
+        audioToSpeak = "她从小喜欢唱歌。"
+    ),
+    Exercise(
+        id = "u17_s5_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Sejak kecil dia suka menyanyi.",
+        targetHanzi = "她 从小 喜欢 唱歌",
+        targetPinyin = "Tā cóngxiǎo xǐhuan chànggē",
+        wordChips = listOf("她:Tā", "从小:cóngxiǎo", "喜欢:xǐhuan", "唱歌:chànggē"),
+        correctAnswer = "她,从小,喜欢,唱歌",
+        illustrationRes = 0,
+        audioToSpeak = "她从小喜欢唱歌。"
+    ),
+    Exercise(
+        id = "u17_s5_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Selamat ulang tahun untukmu.",
+        targetHanzi = "祝 你 生日 快乐",
+        targetPinyin = "Zhù nǐ shēngrì kuàilè",
+        wordChips = listOf("祝:Zhù", "你:nǐ", "生日:shēngrì", "快乐:kuàilè"),
+        correctAnswer = "祝,你,生日,快乐",
+        audioToSpeak = "祝你生日快乐。"
+    )
+)
+
+val bab17Stage5Part2Exercises = listOf(
+    Exercise(
+        id = "u17_s5_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "从小",
+        targetPinyin = "cóngxiǎo",
+        targetTranslation = "sejak kecil",
+        correctAnswer = "sejak kecil",
+        audioToSpeak = "从小",
+        pictureOptions = listOf(
+            PictureOption("u17_s5_p2_p1_1", "sejak kecil", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u17_s5_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u17_s5_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u17_s5_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u17_s5_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "生日",
+        targetPinyin = "shēngrì",
+        targetTranslation = "ulang tahun",
+        correctAnswer = "ulang tahun",
+        audioToSpeak = "生日",
+        pictureOptions = listOf(
+            PictureOption("u17_s5_p2_p2_1", "ulang tahun", "", R.drawable.art_cal_today, true),
+            PictureOption("u17_s5_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u17_s5_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u17_s5_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u17_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u17_s5_p2_m10_1", "爱家人", "ài jiārén", "sayang keluarga"),
-            MatchPairItem("u17_s5_p2_m10_2", "两名医生", "liǎng míng yīshēng", "dua orang dokter"),
-            MatchPairItem("u17_s5_p2_m10_3", "生日快乐", "shēngrì kuàilè", "selamat ultah"),
-            MatchPairItem("u17_s5_p2_m10_4", "做饭好吃", "zuòfàn hǎochī", "masakan enak")
+            MatchPairItem("u17_s5_p2_q3_1", "从小", "cóngxiǎo", "sejak kecil"),
+            MatchPairItem("u17_s5_p2_q3_2", "生日", "shēngrì", "ulang tahun"),
+            MatchPairItem("u17_s5_p2_q3_3", "爷爷", "yéye", "kakek"),
+            MatchPairItem("u17_s5_p2_q3_4", "奶奶", "nǎinai", "nenek")
         )
+    ),
+    Exercise(
+        id = "u17_s5_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "sejak kecil",
+        sentenceWithBlank = "从小 (________)",
+        targetHanzi = "从小",
+        targetPinyin = "cóngxiǎo",
+        correctAnswer = "congxiao",
+        keyboardKeys = listOf("c", "o", "n", "g", "x", "i", "a", "e", "u", "b", "d", "h"),
+        audioToSpeak = "从小"
+    ),
+    Exercise(
+        id = "u17_s5_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "ulang tahun",
+        sentenceWithBlank = "生日 (________)",
+        targetHanzi = "生日",
+        targetPinyin = "shēngrì",
+        correctAnswer = "shengri",
+        keyboardKeys = listOf("s", "h", "e", "n", "g", "r", "i", "a", "o", "u", "b", "d"),
+        audioToSpeak = "生日"
+    ),
+    Exercise(
+        id = "u17_s5_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我从小 就和 哥哥 一起 学 游泳",
+        targetPinyin = "Wǒcóngxiǎo jiùhé gēge yìqǐ xué yóuyǒng",
+        targetTranslation = "Sejak kecil saya belajar berenang bersama kakak.",
+        options = listOf(
+            "Sejak kecil saya belajar berenang bersama kakak.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Sejak kecil saya belajar berenang bersama kakak.",
+        audioToSpeak = "我从小就和哥哥一起学游泳。"
+    ),
+    Exercise(
+        id = "u17_s5_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "明天是 妈妈的 生日 我 买了 蛋糕",
+        targetPinyin = "Míngtiānshì māmade shēngrì wǒ mǎile dàngāo",
+        targetTranslation = "Besok ulang tahun ibu, saya sudah membeli kue.",
+        options = listOf(
+            "Besok ulang tahun ibu, saya sudah membeli kue.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Besok ulang tahun ibu, saya sudah membeli kue.",
+        audioToSpeak = "明天是妈妈的生日我买了蛋糕。"
+    ),
+    Exercise(
+        id = "u17_s5_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "我从小 就和 哥哥 一起 学 游泳",
+        targetPinyin = "Wǒcóngxiǎo jiùhé gēge yìqǐ xué yóuyǒng",
+        targetTranslation = "Sejak kecil saya belajar berenang bersama kakak.",
+        sentenceWithBlank = "Sejak kecil saya belajar berenang bersama kakak. (arti 从小 = ________)",
+        options = listOf("sejak kecil", "kakek", "nenek", "suami"),
+        correctAnswer = "sejak kecil",
+        audioToSpeak = "我从小就和哥哥一起学游泳。"
+    ),
+    Exercise(
+        id = "u17_s5_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Sejak kecil saya belajar berenang bersama kakak.",
+        targetHanzi = "我从小 就和 哥哥 一起 学 游泳",
+        targetPinyin = "Wǒcóngxiǎo jiùhé gēge yìqǐ xué yóuyǒng",
+        wordChips = listOf("我从小:Wǒcóngxiǎo", "就和:jiùhé", "哥哥:gēge", "一起:yìqǐ", "学:xué", "游泳:yóuyǒng"),
+        correctAnswer = "我从小,就和,哥哥,一起,学,游泳",
+        illustrationRes = 0,
+        audioToSpeak = "我从小就和哥哥一起学游泳。"
+    ),
+    Exercise(
+        id = "u17_s5_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Besok ulang tahun ibu, saya sudah membeli kue.",
+        targetHanzi = "明天是 妈妈的 生日 我 买了 蛋糕",
+        targetPinyin = "Míngtiānshì māmade shēngrì wǒ mǎile dàngāo",
+        wordChips = listOf("明天是:Míngtiānshì", "妈妈的:māmade", "生日:shēngrì", "我:wǒ", "买了:mǎile", "蛋糕:dàngāo"),
+        correctAnswer = "明天是,妈妈的,生日,我,买了,蛋糕",
+        audioToSpeak = "明天是妈妈的生日我买了蛋糕。"
     )
 )
