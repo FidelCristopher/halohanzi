@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 1 - Stage 1: Sapaan & Asal Negara
+ * Kosakata: 你好 (nǐ hǎo), 印度尼西亚 (Yìndùníxīyà)
+ */
+
+val bab1Stage1Part1Exercises = listOf(
+    Exercise(
+        id = "u1_s1_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "你好",
+        targetPinyin = "nǐ hǎo",
+        targetTranslation = "halo",
+        correctAnswer = "halo",
+        audioToSpeak = "你好",
+        pictureOptions = listOf(
+            PictureOption("u1_s1_p1_p1_1", "halo", "", R.drawable.art_tour_travel, true),
+            PictureOption("u1_s1_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u1_s1_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u1_s1_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u1_s1_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "印度尼西亚",
+        targetPinyin = "Yìndùníxīyà",
+        targetTranslation = "Indonesia",
+        correctAnswer = "Indonesia",
+        audioToSpeak = "印度尼西亚",
+        pictureOptions = listOf(
+            PictureOption("u1_s1_p1_p2_1", "Indonesia", "", R.drawable.art_two_friends, true),
+            PictureOption("u1_s1_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u1_s1_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u1_s1_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u1_s1_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u1_s1_p1_q3_1", "你好", "nǐ hǎo", "halo"),
+            MatchPairItem("u1_s1_p1_q3_2", "印度尼西亚", "Yìndùníxīyà", "Indonesia"),
+            MatchPairItem("u1_s1_p1_q3_3", "学生", "xuéshēng", "pelajar / siswa"),
+            MatchPairItem("u1_s1_p1_q3_4", "老师", "lǎoshī", "guru")
+        )
+    ),
+    Exercise(
+        id = "u1_s1_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "halo",
+        sentenceWithBlank = "你好 (________)",
+        targetHanzi = "你好",
+        targetPinyin = "nǐ hǎo",
+        correctAnswer = "nihao",
+        keyboardKeys = listOf("n", "i", "h", "a", "o", "e", "u", "b", "d", "g", "j", "l"),
+        audioToSpeak = "你好"
+    ),
+    Exercise(
+        id = "u1_s1_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Indonesia",
+        sentenceWithBlank = "印度尼西亚 (________)",
+        targetHanzi = "印度尼西亚",
+        targetPinyin = "Yìndùníxīyà",
+        correctAnswer = "yindunixiya",
+        keyboardKeys = listOf("y", "i", "n", "d", "u", "x", "a", "e", "o", "b", "g", "h"),
+        audioToSpeak = "印度尼西亚"
+    ),
+    Exercise(
+        id = "u1_s1_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "你好 我 是 琳达",
+        targetPinyin = "Nǐhǎo wǒ shì Líndá",
+        targetTranslation = "Halo, saya Linda.",
+        options = listOf(
+            "Halo, saya Linda.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Halo, saya Linda.",
+        audioToSpeak = "你好我是琳达。"
+    ),
+    Exercise(
+        id = "u1_s1_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我 来自 印度尼西亚",
+        targetPinyin = "Wǒ láizì Yìndùníxīyà",
+        targetTranslation = "Saya berasal dari Indonesia.",
+        options = listOf(
+            "Saya berasal dari Indonesia.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saya berasal dari Indonesia.",
+        audioToSpeak = "我来自印度尼西亚。"
+    ),
+    Exercise(
+        id = "u1_s1_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "你好 我 是 琳达",
+        targetPinyin = "Nǐhǎo wǒ shì Líndá",
+        targetTranslation = "Halo, saya Linda.",
+        sentenceWithBlank = "Halo, saya Linda. (arti 你好 = ________)",
+        options = listOf("halo", "Indonesia", "pelajar", "guru"),
+        correctAnswer = "halo",
+        audioToSpeak = "你好我是琳达。"
+    ),
+    Exercise(
+        id = "u1_s1_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Halo, saya Linda.",
+        targetHanzi = "你好 我 是 琳达",
+        targetPinyin = "Nǐhǎo wǒ shì Líndá",
+        wordChips = listOf("你好:Nǐhǎo", "我:wǒ", "是:shì", "琳达:Líndá"),
+        correctAnswer = "你好,我,是,琳达",
+        illustrationRes = 0,
+        audioToSpeak = "你好我是琳达。"
+    ),
+    Exercise(
+        id = "u1_s1_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Saya berasal dari Indonesia.",
+        targetHanzi = "我 来自 印度尼西亚",
+        targetPinyin = "Wǒ láizì Yìndùníxīyà",
+        wordChips = listOf("我:Wǒ", "来自:láizì", "印度尼西亚:Yìndùníxīyà"),
+        correctAnswer = "我,来自,印度尼西亚",
+        audioToSpeak = "我来自印度尼西亚。"
+    )
+)
+
+val bab1Stage1Part2Exercises = listOf(
+    Exercise(
+        id = "u1_s1_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "你好",
+        targetPinyin = "nǐ hǎo",
+        targetTranslation = "halo",
+        correctAnswer = "halo",
+        audioToSpeak = "你好",
+        pictureOptions = listOf(
+            PictureOption("u1_s1_p2_p1_1", "halo", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u1_s1_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u1_s1_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u1_s1_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u1_s1_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "印度尼西亚",
+        targetPinyin = "Yìndùníxīyà",
+        targetTranslation = "Indonesia",
+        correctAnswer = "Indonesia",
+        audioToSpeak = "印度尼西亚",
+        pictureOptions = listOf(
+            PictureOption("u1_s1_p2_p2_1", "Indonesia", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u1_s1_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u1_s1_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u1_s1_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u1_s1_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u1_s1_p2_q3_1", "你好", "nǐ hǎo", "halo"),
+            MatchPairItem("u1_s1_p2_q3_2", "印度尼西亚", "Yìndùníxīyà", "Indonesia"),
+            MatchPairItem("u1_s1_p2_q3_3", "学生", "xuéshēng", "pelajar / siswa"),
+            MatchPairItem("u1_s1_p2_q3_4", "老师", "lǎoshī", "guru")
+        )
+    ),
+    Exercise(
+        id = "u1_s1_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "halo",
+        sentenceWithBlank = "你好 (________)",
+        targetHanzi = "你好",
+        targetPinyin = "nǐ hǎo",
+        correctAnswer = "nihao",
+        keyboardKeys = listOf("n", "i", "h", "a", "o", "e", "u", "b", "d", "g", "j", "l"),
+        audioToSpeak = "你好"
+    ),
+    Exercise(
+        id = "u1_s1_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Indonesia",
+        sentenceWithBlank = "印度尼西亚 (________)",
+        targetHanzi = "印度尼西亚",
+        targetPinyin = "Yìndùníxīyà",
+        correctAnswer = "yindunixiya",
+        keyboardKeys = listOf("y", "i", "n", "d", "u", "x", "a", "e", "o", "b", "g", "h"),
+        audioToSpeak = "印度尼西亚"
+    ),
+    Exercise(
+        id = "u1_s1_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "你好 我 是 印度尼西亚 人",
+        targetPinyin = "Nǐhǎo wǒ shì Yìndùníxīyà rén",
+        targetTranslation = "Halo, saya orang Indonesia.",
+        options = listOf(
+            "Halo, saya orang Indonesia.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Halo, saya orang Indonesia.",
+        audioToSpeak = "你好我是印度尼西亚人。"
+    ),
+    Exercise(
+        id = "u1_s1_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "你好 欢迎 你 来 印度尼西亚",
+        targetPinyin = "Nǐhǎo huānyíng nǐ lái Yìndùníxīyà",
+        targetTranslation = "Halo, selamat datang di Indonesia.",
+        options = listOf(
+            "Halo, selamat datang di Indonesia.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Halo, selamat datang di Indonesia.",
+        audioToSpeak = "你好欢迎你来印度尼西亚。"
+    ),
+    Exercise(
+        id = "u1_s1_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "你好 我 是 印度尼西亚 人",
+        targetPinyin = "Nǐhǎo wǒ shì Yìndùníxīyà rén",
+        targetTranslation = "Halo, saya orang Indonesia.",
+        sentenceWithBlank = "Halo, saya orang Indonesia. (arti 你好 = ________)",
+        options = listOf("halo", "Indonesia", "pelajar", "guru"),
+        correctAnswer = "halo",
+        audioToSpeak = "你好我是印度尼西亚人。"
+    ),
+    Exercise(
+        id = "u1_s1_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Halo, saya orang Indonesia.",
+        targetHanzi = "你好 我 是 印度尼西亚 人",
+        targetPinyin = "Nǐhǎo wǒ shì Yìndùníxīyà rén",
+        wordChips = listOf("你好:Nǐhǎo", "我:wǒ", "是:shì", "印度尼西亚:Yìndùníxīyà", "人:rén"),
+        correctAnswer = "你好,我,是,印度尼西亚,人",
+        illustrationRes = 0,
+        audioToSpeak = "你好我是印度尼西亚人。"
+    ),
+    Exercise(
+        id = "u1_s1_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Halo, selamat datang di Indonesia.",
+        targetHanzi = "你好 欢迎 你 来 印度尼西亚",
+        targetPinyin = "Nǐhǎo huānyíng nǐ lái Yìndùníxīyà",
+        wordChips = listOf("你好:Nǐhǎo", "欢迎:huānyíng", "你:nǐ", "来:lái", "印度尼西亚:Yìndùníxīyà"),
+        correctAnswer = "你好,欢迎,你,来,印度尼西亚",
+        audioToSpeak = "你好欢迎你来印度尼西亚。"
+    )
+)

@@ -1,15 +1,32 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 10 - Stage 4: Pesawat & Pergi
+ * Kosakata: 飞机 (fēijī), 去 (qù)
+ */
 
 val bab10Stage4Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (去 -> pergi)
     Exercise(
         id = "u10_s4_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "飞机",
+        targetPinyin = "fēijī",
+        targetTranslation = "pesawat terbang",
+        correctAnswer = "pesawat terbang",
+        audioToSpeak = "飞机",
+        pictureOptions = listOf(
+            PictureOption("u10_s4_p1_p1_1", "pesawat terbang", "", R.drawable.art_tour_flight_ticket, true),
+            PictureOption("u10_s4_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u10_s4_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u10_s4_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u10_s4_p1_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
         targetHanzi = "去",
@@ -18,43 +35,38 @@ val bab10Stage4Part1Exercises = listOf(
         correctAnswer = "pergi",
         audioToSpeak = "去",
         pictureOptions = listOf(
-            PictureOption("u10_s4_p1_opt1", "pergi", "", R.drawable.art_trans_go, true),
-            PictureOption("u10_s4_p1_opt2", "datang", "", R.drawable.ic_trans_come, false),
-            PictureOption("u10_s4_p1_opt3", "duduk", "", R.drawable.ic_fam_sit, false),
-            PictureOption("u10_s4_p1_opt4", "tidur", "", R.drawable.art_action_sleep, false)
+            PictureOption("u10_s4_p1_p2_1", "pergi", "", R.drawable.art_tour_travel, true),
+            PictureOption("u10_s4_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u10_s4_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u10_s4_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Kamu pergi ke mana?)
-    Exercise(
-        id = "u10_s4_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Kamu pergi ke mana?",
-        targetHanzi = "你 去 哪儿？",
-        targetPinyin = "Nǐ qù nǎr?",
-        wordChips = listOf("你:nǐ", "去:qù", "哪儿:nǎr", "来:lái", "在:zài"),
-        correctAnswer = "你,去,哪儿",
-        audioToSpeak = "你去哪儿？"
-    ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Pergi & Datang)
     Exercise(
         id = "u10_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u10_s4_p1_m1", "去", "qù", "pergi"),
-            MatchPairItem("u10_s4_p1_m2", "来", "lái", "datang"),
-            MatchPairItem("u10_s4_p1_m3", "去学校", "qù xuéxiào", "pergi ke sekolah"),
-            MatchPairItem("u10_s4_p1_m4", "来北京", "lái Běijīng", "datang ke Beijing")
+            MatchPairItem("u10_s4_p1_q3_1", "飞机", "fēijī", "pesawat terbang"),
+            MatchPairItem("u10_s4_p1_q3_2", "去", "qù", "pergi"),
+            MatchPairItem("u10_s4_p1_q3_3", "车", "chē", "kendaraan / mobil"),
+            MatchPairItem("u10_s4_p1_q3_4", "坐", "zuò", "naik / duduk")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (pergi -> qù)
     Exercise(
         id = "u10_s4_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "pesawat terbang",
+        sentenceWithBlank = "飞机 (________)",
+        targetHanzi = "飞机",
+        targetPinyin = "fēijī",
+        correctAnswer = "feiji",
+        keyboardKeys = listOf("f", "e", "i", "j", "a", "o", "u", "b", "d", "g", "h", "l"),
+        audioToSpeak = "飞机"
+    ),
+    Exercise(
+        id = "u10_s4_p1_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
         targetTranslation = "pergi",
@@ -62,248 +74,212 @@ val bab10Stage4Part1Exercises = listOf(
         targetHanzi = "去",
         targetPinyin = "qù",
         correctAnswer = "qu",
-        keyboardKeys = listOf("q", "u", "a", "e", "i", "o", "b", "d", "g", "h", "j"),
+        keyboardKeys = listOf("q", "u", "a", "e", "i", "o", "b", "d", "g", "h", "j", "l"),
         audioToSpeak = "去"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
-    Exercise(
-        id = "u10_s4_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Kapan dia datang?",
-        targetHanzi = "他 什么时候 来？",
-        targetPinyin = "Tā shénme shíhou lái?",
-        wordChips = listOf("他:tā", "什么时候:shénme shíhou", "来:lái", "去:qù", "回:huí"),
-        correctAnswer = "他,什么时候,来",
-        illustrationRes = 0,
-        audioToSpeak = "他什么时候来？"
-    ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u10_s4_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "明天 我 去 他 家。",
-        targetPinyin = "Míngtiān wǒ qù tā jiā.",
-        targetTranslation = "Besok saya pergi ke rumahnya.",
-        correctAnswer = "Míngtiān wǒ qù tā jiā.\n明天 我 去 他 家。",
+        targetHanzi = "我 坐 飞机 回国",
+        targetPinyin = "Wǒ zuò fēijī huíguó",
+        targetTranslation = "Saya pulang ke tanah air naik pesawat.",
         options = listOf(
-            "Míngtiān wǒ qù tā jiā.\n明天 我 去 他 家。",
-            "Jīntiān wǒ qù tā jiā.\n今天 我 去 他 家。",
-            "Míngtiān tā lái wǒ jiā.\n明天 他 来 我 家。"
+            "Saya pulang ke tanah air naik pesawat.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "明天我去他家。"
+        correctAnswer = "Saya pulang ke tanah air naik pesawat.",
+        audioToSpeak = "我坐飞机回国。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (来 -> datang)
     Exercise(
         id = "u10_s4_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "来",
-        targetPinyin = "lái",
-        targetTranslation = "datang",
-        correctAnswer = "datang",
-        audioToSpeak = "来",
-        pictureOptions = listOf(
-            PictureOption("u10_s4_p1_opt7_1", "datang", "", R.drawable.ic_trans_come, true),
-            PictureOption("u10_s4_p1_opt7_2", "pergi", "", R.drawable.art_trans_go, false),
-            PictureOption("u10_s4_p1_opt7_3", "makan", "", R.drawable.art_action_eat, false),
-            PictureOption("u10_s4_p1_opt7_4", "tidur", "", R.drawable.art_action_sleep, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "周末 你 去 哪儿",
+        targetPinyin = "Zhōumò nǐ qù nǎr",
+        targetTranslation = "Akhir pekan kamu pergi ke mana?",
+        options = listOf(
+            "Akhir pekan kamu pergi ke mana?",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Akhir pekan kamu pergi ke mana?",
+        audioToSpeak = "周末你去哪儿。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (datang -> lái)
     Exercise(
         id = "u10_s4_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "datang",
-        sentenceWithBlank = "来 (________)",
-        targetHanzi = "来",
-        targetPinyin = "lái",
-        correctAnswer = "lai",
-        keyboardKeys = listOf("l", "a", "i", "e", "o", "u", "b", "d", "g", "h", "j"),
-        audioToSpeak = "来"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "我 坐 飞机 回国",
+        targetPinyin = "Wǒ zuò fēijī huíguó",
+        targetTranslation = "Saya pulang ke tanah air naik pesawat.",
+        sentenceWithBlank = "Saya pulang ke tanah air naik pesawat. (arti 飞机 = ________)",
+        options = listOf("pesawat terbang", "kendaraan", "naik", "taksi"),
+        correctAnswer = "pesawat terbang",
+        audioToSpeak = "我坐飞机回国。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Selamat datang di Tiongkok!)
     Exercise(
         id = "u10_s4_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Selamat datang di Tiongkok!",
-        targetHanzi = "欢迎 来 中国！",
-        targetPinyin = "Huānyíng lái Zhōngguó!",
-        wordChips = listOf("欢迎:huānyíng", "来:lái", "中国:Zhōngguó", "北京:Běijīng", "去:qù"),
-        correctAnswer = "欢迎,来,中国",
-        audioToSpeak = "欢迎来中国！"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Saya pulang ke tanah air naik pesawat.",
+        targetHanzi = "我 坐 飞机 回国",
+        targetPinyin = "Wǒ zuò fēijī huíguó",
+        wordChips = listOf("我:Wǒ", "坐:zuò", "飞机:fēijī", "回国:huíguó"),
+        correctAnswer = "我,坐,飞机,回国",
+        illustrationRes = 0,
+        audioToSpeak = "我坐飞机回国。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Pergi & Datang)
     Exercise(
-        id = "u10_s4_p1_m10_1",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u10_s4_p1_m10_1", "去", "qù", "pergi"),
-            MatchPairItem("u10_s4_p1_m10_2", "来", "lái", "datang"),
-            MatchPairItem("u10_s4_p1_m10_3", "去哪儿", "qù nǎr", "pergi ke mana"),
-            MatchPairItem("u10_s4_p1_m10_4", "来这里", "lái zhèlǐ", "datang ke sini")
-        )
+        id = "u10_s4_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Akhir pekan kamu pergi ke mana?",
+        targetHanzi = "周末 你 去 哪儿",
+        targetPinyin = "Zhōumò nǐ qù nǎr",
+        wordChips = listOf("周末:Zhōumò", "你:nǐ", "去:qù", "哪儿:nǎr"),
+        correctAnswer = "周末,你,去,哪儿",
+        audioToSpeak = "周末你去哪儿。"
     )
 )
 
 val bab10Stage4Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (回 -> kembali / pulang)
     Exercise(
         id = "u10_s4_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "回",
-        targetPinyin = "huí",
-        targetTranslation = "kembali / pulang",
-        correctAnswer = "kembali / pulang",
-        audioToSpeak = "回",
+        targetHanzi = "飞机",
+        targetPinyin = "fēijī",
+        targetTranslation = "pesawat terbang",
+        correctAnswer = "pesawat terbang",
+        audioToSpeak = "飞机",
         pictureOptions = listOf(
-            PictureOption("u10_s4_p2_opt1", "kembali / pulang", "", R.drawable.ic_trans_return_home, true),
-            PictureOption("u10_s4_p2_opt2", "pergi", "", R.drawable.art_trans_go, false),
-            PictureOption("u10_s4_p2_opt3", "datang", "", R.drawable.ic_trans_come, false),
-            PictureOption("u10_s4_p2_opt4", "duduk", "", R.drawable.ic_fam_sit, false)
+            PictureOption("u10_s4_p2_p1_1", "pesawat terbang", "", R.drawable.art_tour_flight_ticket, true),
+            PictureOption("u10_s4_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u10_s4_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u10_s4_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Saya jam lima pulang ke rumah.)
     Exercise(
         id = "u10_s4_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Saya jam lima pulang ke rumah.",
-        targetHanzi = "我 五 点 回家。",
-        targetPinyin = "Wǒ wǔ diǎn huíjiā.",
-        wordChips = listOf("我:wǒ", "五:wǔ", "点:diǎn", "回家:huíjiā", "六:liù", "去:qù"),
-        correctAnswer = "我,五,点,回家",
-        audioToSpeak = "我五点回家。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "去",
+        targetPinyin = "qù",
+        targetTranslation = "pergi",
+        correctAnswer = "pergi",
+        audioToSpeak = "去",
+        pictureOptions = listOf(
+            PictureOption("u10_s4_p2_p2_1", "pergi", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u10_s4_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u10_s4_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u10_s4_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Pulang & Kembali)
     Exercise(
         id = "u10_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u10_s4_p2_m1", "回", "huí", "kembali / pulang"),
-            MatchPairItem("u10_s4_p2_m2", "回家", "huíjiā", "pulang ke rumah"),
-            MatchPairItem("u10_s4_p2_m3", "回学校", "huí xuéxiào", "kembali ke sekolah"),
-            MatchPairItem("u10_s4_p2_m4", "回国", "huíguó", "pulang ke negara asal")
+            MatchPairItem("u10_s4_p2_q3_1", "飞机", "fēijī", "pesawat terbang"),
+            MatchPairItem("u10_s4_p2_q3_2", "去", "qù", "pergi"),
+            MatchPairItem("u10_s4_p2_q3_3", "车", "chē", "kendaraan / mobil"),
+            MatchPairItem("u10_s4_p2_q3_4", "坐", "zuò", "naik / duduk")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (kembali -> huí)
     Exercise(
         id = "u10_s4_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "kembali / pulang",
-        sentenceWithBlank = "回 (________)",
-        targetHanzi = "回",
-        targetPinyin = "huí",
-        correctAnswer = "hui",
-        keyboardKeys = listOf("h", "u", "i", "a", "e", "o", "b", "d", "g", "j", "l"),
-        audioToSpeak = "回"
+        targetTranslation = "pesawat terbang",
+        sentenceWithBlank = "飞机 (________)",
+        targetHanzi = "飞机",
+        targetPinyin = "fēijī",
+        correctAnswer = "feiji",
+        keyboardKeys = listOf("f", "e", "i", "j", "a", "o", "u", "b", "d", "g", "h", "l"),
+        audioToSpeak = "飞机"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u10_s4_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Kapan kamu pulang ke rumah?",
-        targetHanzi = "你 什么时候 回家？",
-        targetPinyin = "Nǐ shénme shíhou huíjiā?",
-        wordChips = listOf("你:nǐ", "什么时候:shénme shíhou", "回家:huíjiā", "去:qù", "他:tā"),
-        correctAnswer = "你,什么时候,回家",
-        illustrationRes = 0,
-        audioToSpeak = "你什么时候回家？"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "pergi",
+        sentenceWithBlank = "去 (________)",
+        targetHanzi = "去",
+        targetPinyin = "qù",
+        correctAnswer = "qu",
+        keyboardKeys = listOf("q", "u", "a", "e", "i", "o", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "去"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u10_s4_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "他 已经 回家 了。",
-        targetPinyin = "Tā yǐjīng huíjiā le.",
-        targetTranslation = "Dia sudah pulang ke rumah.",
-        correctAnswer = "Tā yǐjīng huíjiā le.\n他 已经 回家 了。",
+        targetHanzi = "这趟 飞机 上午 九 点 起飞",
+        targetPinyin = "Zhètàng fēijī shàngwǔ jiǔ diǎn qǐfēi",
+        targetTranslation = "Pesawat ini lepas landas pukul sembilan pagi.",
         options = listOf(
-            "Tā yǐjīng huíjiā le.\n他 已经 回家 了。",
-            "Wǒ yǐjīng huíjiā le.\n我 已经 回家 了。",
-            "Tā yǐjīng qù xuéxiào le.\n他 已经 去 学校 了。"
+            "Pesawat ini lepas landas pukul sembilan pagi.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "他已经回家了。"
+        correctAnswer = "Pesawat ini lepas landas pukul sembilan pagi.",
+        audioToSpeak = "这趟飞机上午九点起飞。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (回家 -> pulang ke rumah)
     Exercise(
         id = "u10_s4_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "回家",
-        targetPinyin = "huíjiā",
-        targetTranslation = "pulang ke rumah",
-        correctAnswer = "pulang ke rumah",
-        audioToSpeak = "回家",
-        pictureOptions = listOf(
-            PictureOption("u10_s4_p2_opt7_1", "pulang ke rumah", "", R.drawable.ic_trans_return_home, true),
-            PictureOption("u10_s4_p2_opt7_2", "ke sekolah", "", R.drawable.art_edu_school, false),
-            PictureOption("u10_s4_p2_opt7_3", "ke toko", "", R.drawable.art_shop_store, false),
-            PictureOption("u10_s4_p2_opt7_4", "ke stasiun", "", R.drawable.art_trans_train_station, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "明天 下午 我去 机场 接 朋友",
+        targetPinyin = "Míngtiān xiàwǔ wǒqù jīchǎng jiē péngyou",
+        targetTranslation = "Besok sore saya pergi ke bandara menjemput teman.",
+        options = listOf(
+            "Besok sore saya pergi ke bandara menjemput teman.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Besok sore saya pergi ke bandara menjemput teman.",
+        audioToSpeak = "明天下午我去机场接朋友。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (pulang ke rumah -> huíjiā)
     Exercise(
         id = "u10_s4_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "pulang ke rumah",
-        sentenceWithBlank = "回家 (________)",
-        targetHanzi = "回家",
-        targetPinyin = "huíjiā",
-        correctAnswer = "huijia",
-        keyboardKeys = listOf("h", "u", "i", "j", "a", "e", "o", "b", "d", "g", "l"),
-        audioToSpeak = "回家"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "这趟 飞机 上午 九 点 起飞",
+        targetPinyin = "Zhètàng fēijī shàngwǔ jiǔ diǎn qǐfēi",
+        targetTranslation = "Pesawat ini lepas landas pukul sembilan pagi.",
+        sentenceWithBlank = "Pesawat ini lepas landas pukul sembilan pagi. (arti 飞机 = ________)",
+        options = listOf("pesawat terbang", "kendaraan", "naik", "taksi"),
+        correctAnswer = "pesawat terbang",
+        audioToSpeak = "这趟飞机上午九点起飞。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Ibu saya kembali ke rumah.)
     Exercise(
         id = "u10_s4_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Ibu kembali ke rumah.",
-        targetHanzi = "妈妈 回到 家 了。",
-        targetPinyin = "Māma huídào jiā le.",
-        wordChips = listOf("妈妈:māma", "回到:huídào", "家:jiā", "了:le", "学校:xuéxiào", "去:qù"),
-        correctAnswer = "妈妈,回到,家,了",
-        audioToSpeak = "妈妈回到家了。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Pesawat ini lepas landas pukul sembilan pagi.",
+        targetHanzi = "这趟 飞机 上午 九 点 起飞",
+        targetPinyin = "Zhètàng fēijī shàngwǔ jiǔ diǎn qǐfēi",
+        wordChips = listOf("这趟:Zhètàng", "飞机:fēijī", "上午:shàngwǔ", "九:jiǔ", "点:diǎn", "起飞:qǐfēi"),
+        correctAnswer = "这趟,飞机,上午,九,点,起飞",
+        illustrationRes = 0,
+        audioToSpeak = "这趟飞机上午九点起飞。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Pulang)
     Exercise(
-        id = "u10_s4_p2_m10_1",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u10_s4_p2_m10_1", "回", "huí", "pulang / kembali"),
-            MatchPairItem("u10_s4_p2_m10_2", "回家", "huíjiā", "pulang ke rumah"),
-            MatchPairItem("u10_s4_p2_m10_3", "回到家", "huí dào jiā", "sampai di rumah"),
-            MatchPairItem("u10_s4_p2_m10_4", "回学校", "huí xuéxiào", "kembali ke sekolah")
-        )
+        id = "u10_s4_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Besok sore saya pergi ke bandara menjemput teman.",
+        targetHanzi = "明天 下午 我去 机场 接 朋友",
+        targetPinyin = "Míngtiān xiàwǔ wǒqù jīchǎng jiē péngyou",
+        wordChips = listOf("明天:Míngtiān", "下午:xiàwǔ", "我去:wǒqù", "机场:jīchǎng", "接:jiē", "朋友:péngyou"),
+        correctAnswer = "明天,下午,我去,机场,接,朋友",
+        audioToSpeak = "明天下午我去机场接朋友。"
     )
 )

@@ -1,309 +1,285 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 8 - Stage 3: Uang & Satuan Harga
+ * Kosakata: 钱 (qián), 块 (kuài), 元 (yuán)
+ */
 
 val bab8Stage3Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (贵 -> mahal)
     Exercise(
         id = "u8_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "贵",
-        targetPinyin = "guì",
-        targetTranslation = "mahal",
-        correctAnswer = "mahal",
-        audioToSpeak = "贵",
+        targetHanzi = "钱",
+        targetPinyin = "qián",
+        targetTranslation = "uang",
+        correctAnswer = "uang",
+        audioToSpeak = "钱",
         pictureOptions = listOf(
-            PictureOption("u8_s3_p1_opt1", "mahal", "", R.drawable.ic_shop_expensive, true),
-            PictureOption("u8_s3_p1_opt2", "murah", "", R.drawable.ic_shop_cheap, false),
-            PictureOption("u8_s3_p1_opt3", "baru", "", R.drawable.ic_shop_new, false),
-            PictureOption("u8_s3_p1_opt4", "buku", "", R.drawable.art_edu_book_chinese, false)
+            PictureOption("u8_s3_p1_p1_1", "uang", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u8_s3_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u8_s3_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u8_s3_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Baju ini terlalu mahal!)
     Exercise(
         id = "u8_s3_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Pakaian ini terlalu mahal!",
-        targetHanzi = "这 件 衣服 太 贵 了！",
-        targetPinyin = "Zhè jiàn yīfu tài guì le!",
-        wordChips = listOf("这:zhè", "件:jiàn", "衣服:yīfu", "太:tài", "贵:guì", "了！:le!", "便宜:piányi"),
-        correctAnswer = "这,件,衣服,太,贵,了！",
-        audioToSpeak = "这件衣服太贵了！"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "块",
+        targetPinyin = "kuài",
+        targetTranslation = "yuan (lisan)",
+        correctAnswer = "yuan (lisan)",
+        audioToSpeak = "块",
+        pictureOptions = listOf(
+            PictureOption("u8_s3_p1_p2_1", "yuan (lisan)", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u8_s3_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u8_s3_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u8_s3_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Mahal & Eksklamasio)
     Exercise(
         id = "u8_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u8_s3_p1_m1", "贵", "guì", "mahal"),
-            MatchPairItem("u8_s3_p1_m2", "太贵了", "tài guì le", "terlalu mahal!"),
-            MatchPairItem("u8_s3_p1_m3", "太大了", "tài dà le", "terlalu besar!"),
-            MatchPairItem("u8_s3_p1_m4", "太小了", "tài xiǎo le", "terlalu kecil!")
+            MatchPairItem("u8_s3_p1_q3_1", "钱", "qián", "uang"),
+            MatchPairItem("u8_s3_p1_q3_2", "块", "kuài", "yuan (lisan)"),
+            MatchPairItem("u8_s3_p1_q3_3", "买", "mǎi", "membeli"),
+            MatchPairItem("u8_s3_p1_q3_4", "卖", "mài", "menjual")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (mahal -> guì)
     Exercise(
         id = "u8_s3_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "mahal",
-        sentenceWithBlank = "贵 (________)",
-        targetHanzi = "贵",
-        targetPinyin = "guì",
-        correctAnswer = "gui",
-        keyboardKeys = listOf("g", "u", "i", "a", "e", "o", "b", "d", "h", "j", "l"),
-        audioToSpeak = "贵"
+        targetTranslation = "uang",
+        sentenceWithBlank = "钱 (________)",
+        targetHanzi = "钱",
+        targetPinyin = "qián",
+        correctAnswer = "qian",
+        keyboardKeys = listOf("q", "i", "a", "n", "e", "o", "u", "b", "d", "g", "h", "j"),
+        audioToSpeak = "钱"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u8_s3_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Buku ini tidak mahal.",
-        targetHanzi = "这 本 书 不 贵。",
-        targetPinyin = "Zhè běn shū bú guì.",
-        wordChips = listOf("这:zhè", "本:běn", "书:shū", "不:bú", "贵:guì", "那:nà"),
-        correctAnswer = "这,本,书,不,贵",
-        illustrationRes = 0,
-        audioToSpeak = "这本书不贵。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "yuan (lisan)",
+        sentenceWithBlank = "块 (________)",
+        targetHanzi = "块",
+        targetPinyin = "kuài",
+        correctAnswer = "kuai",
+        keyboardKeys = listOf("k", "u", "a", "i", "e", "o", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "块"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u8_s3_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "苹果 太 贵 了， 我 不 买。",
-        targetPinyin = "Píngguǒ tài guì le, wǒ bù mǎi.",
-        targetTranslation = "Apel terlalu mahal, saya tidak beli.",
-        correctAnswer = "Píngguǒ tài guì le, wǒ bù mǎi.\n苹果 太 贵 了， 我 不 买。",
+        targetHanzi = "这 个 多少 钱",
+        targetPinyin = "Zhè gè duōshao qián",
+        targetTranslation = "Ini harganya berapa?",
         options = listOf(
-            "Píngguǒ tài guì le, wǒ bù mǎi.\n苹果 太 贵 了， 我 不 买。",
-            "Píngguǒ tài piányi le, wǒ mǎi.\n苹果 太 便宜 了， 我 买。",
-            "Píngguǒ bù guì, wǒ mǎi.\n苹果 不 贵， 我 买。"
+            "Ini harganya berapa?",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "苹果太贵了，我不买。"
+        correctAnswer = "Ini harganya berapa?",
+        audioToSpeak = "这个多少钱。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (太...了 -> terlalu)
     Exercise(
         id = "u8_s3_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "太",
-        targetPinyin = "tài",
-        targetTranslation = "terlalu / amat",
-        correctAnswer = "terlalu / amat",
-        audioToSpeak = "太",
-        pictureOptions = listOf(
-            PictureOption("u8_s3_p1_opt7_1", "terlalu", "", R.drawable.ic_shop_too_expensive, true),
-            PictureOption("u8_s3_p1_opt7_2", "sedikit", "", R.drawable.ic_shop_little_bit, false),
-            PictureOption("u8_s3_p1_opt7_3", "banyak", "", R.drawable.ic_shop_some_items, false),
-            PictureOption("u8_s3_p1_opt7_4", "tidak", "", R.drawable.art_mod_wrong, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "一 瓶 水 三 块",
+        targetPinyin = "Yì píng shuǐ sān kuài",
+        targetTranslation = "Sebotol air tiga yuan.",
+        options = listOf(
+            "Sebotol air tiga yuan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Sebotol air tiga yuan.",
+        audioToSpeak = "一瓶水三块。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (terlalu -> tài)
     Exercise(
         id = "u8_s3_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "terlalu / amat",
-        sentenceWithBlank = "太 (________)",
-        targetHanzi = "太",
-        targetPinyin = "tài",
-        correctAnswer = "tai",
-        keyboardKeys = listOf("t", "a", "i", "l", "e", "o", "u", "b", "d", "g", "h"),
-        audioToSpeak = "太"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "这 个 多少 钱",
+        targetPinyin = "Zhè gè duōshao qián",
+        targetTranslation = "Ini harganya berapa?",
+        sentenceWithBlank = "Ini harganya berapa? (arti 钱 = ________)",
+        options = listOf("uang", "membeli", "menjual", "barang"),
+        correctAnswer = "uang",
+        audioToSpeak = "这个多少钱。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Barang ini sangat mahal.)
     Exercise(
         id = "u8_s3_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Barang ini sangat mahal.",
-        targetHanzi = "这个 东西 很 贵。",
-        targetPinyin = "Zhège dōngxi hěn guì.",
-        wordChips = listOf("这个:zhège", "东西:dōngxi", "很:hěn", "贵:guì", "便宜:piányi"),
-        correctAnswer = "这个,东西,很,贵",
-        audioToSpeak = "这个东西很贵。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Ini harganya berapa?",
+        targetHanzi = "这 个 多少 钱",
+        targetPinyin = "Zhè gè duōshao qián",
+        wordChips = listOf("这:Zhè", "个:gè", "多少:duōshao", "钱:qián"),
+        correctAnswer = "这,个,多少,钱",
+        illustrationRes = 0,
+        audioToSpeak = "这个多少钱。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Sifat Harga)
     Exercise(
-        id = "u8_s3_p1_m10_1",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u8_s3_p1_m10_1", "贵", "guì", "mahal"),
-            MatchPairItem("u8_s3_p1_m10_2", "太贵了", "tài guì le", "terlalu mahal"),
-            MatchPairItem("u8_s3_p1_m10_3", "很贵", "hěn guì", "sangat mahal"),
-            MatchPairItem("u8_s3_p1_m10_4", "不贵", "bú guì", "tidak mahal")
-        )
+        id = "u8_s3_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Sebotol air tiga yuan.",
+        targetHanzi = "一 瓶 水 三 块",
+        targetPinyin = "Yì píng shuǐ sān kuài",
+        wordChips = listOf("一:Yì", "瓶:píng", "水:shuǐ", "三:sān", "块:kuài"),
+        correctAnswer = "一,瓶,水,三,块",
+        audioToSpeak = "一瓶水三块。"
     )
 )
 
 val bab8Stage3Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (便宜 -> murah)
     Exercise(
         id = "u8_s3_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "便宜",
-        targetPinyin = "piányi",
-        targetTranslation = "murah",
-        correctAnswer = "murah",
-        audioToSpeak = "便宜",
+        targetHanzi = "块",
+        targetPinyin = "kuài",
+        targetTranslation = "yuan (lisan)",
+        correctAnswer = "yuan (lisan)",
+        audioToSpeak = "块",
         pictureOptions = listOf(
-            PictureOption("u8_s3_p2_opt1", "murah", "", R.drawable.ic_shop_cheap, true),
-            PictureOption("u8_s3_p2_opt2", "mahal", "", R.drawable.ic_shop_expensive, false),
-            PictureOption("u8_s3_p2_opt3", "baru", "", R.drawable.ic_shop_new, false),
-            PictureOption("u8_s3_p2_opt4", "buku", "", R.drawable.art_edu_book_chinese, false)
+            PictureOption("u8_s3_p2_p1_1", "yuan (lisan)", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u8_s3_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u8_s3_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u8_s3_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Barang di supermarket ini sangat murah.)
     Exercise(
         id = "u8_s3_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Barang supermarket ini murah.",
-        targetHanzi = "这个 超市 的 东西 很 便宜。",
-        targetPinyin = "Zhège chāoshì de dōngxi hěn piányi.",
-        wordChips = listOf("这个:zhège", "超市:chāoshì", "的:de", "东西:dōngxi", "很:hěn", "便宜:piányi", "贵:guì"),
-        correctAnswer = "这个,超市,的,东西,很,便宜",
-        audioToSpeak = "这个超市的东西很便宜。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "元",
+        targetPinyin = "yuán",
+        targetTranslation = "yuan (resmi)",
+        correctAnswer = "yuan (resmi)",
+        audioToSpeak = "元",
+        pictureOptions = listOf(
+            PictureOption("u8_s3_p2_p2_1", "yuan (resmi)", "", R.drawable.art_food_noodles, true),
+            PictureOption("u8_s3_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u8_s3_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u8_s3_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Murah vs Mahal)
     Exercise(
         id = "u8_s3_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u8_s3_p2_m1", "便宜", "piányi", "murah"),
-            MatchPairItem("u8_s3_p2_m2", "很便宜", "hěn piányi", "sangat murah"),
-            MatchPairItem("u8_s3_p2_m3", "太贵了", "tài guì le", "terlalu mahal"),
-            MatchPairItem("u8_s3_p2_m4", "不便宜", "bù piányi", "tidak murah")
+            MatchPairItem("u8_s3_p2_q3_1", "块", "kuài", "yuan (lisan)"),
+            MatchPairItem("u8_s3_p2_q3_2", "元", "yuán", "yuan (resmi)"),
+            MatchPairItem("u8_s3_p2_q3_3", "买", "mǎi", "membeli"),
+            MatchPairItem("u8_s3_p2_q3_4", "卖", "mài", "menjual")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (murah -> piányi)
     Exercise(
         id = "u8_s3_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "murah",
-        sentenceWithBlank = "便宜 (________)",
-        targetHanzi = "便宜",
-        targetPinyin = "piányi",
-        correctAnswer = "pianyi",
-        keyboardKeys = listOf("p", "i", "a", "n", "y", "e", "o", "u", "b", "d", "g"),
-        audioToSpeak = "便宜"
+        targetTranslation = "yuan (lisan)",
+        sentenceWithBlank = "块 (________)",
+        targetHanzi = "块",
+        targetPinyin = "kuài",
+        correctAnswer = "kuai",
+        keyboardKeys = listOf("k", "u", "a", "i", "e", "o", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "块"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u8_s3_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Dua puluh yuan sangat murah.",
-        targetHanzi = "二十 块 钱 很 便宜。",
-        targetPinyin = "Èrshí kuài qián hěn piányi.",
-        wordChips = listOf("二十:èrshí", "块:kuài", "钱:qián", "很:hěn", "便宜:piányi", "贵:guì"),
-        correctAnswer = "二十,块,钱,很,便宜",
-        illustrationRes = 0,
-        audioToSpeak = "二十块钱很便宜。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "yuan (resmi)",
+        sentenceWithBlank = "元 (________)",
+        targetHanzi = "元",
+        targetPinyin = "yuán",
+        correctAnswer = "yuan",
+        keyboardKeys = listOf("y", "u", "a", "n", "e", "i", "o", "b", "d", "g", "h", "j"),
+        audioToSpeak = "元"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u8_s3_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "能 便宜 一点儿 吗？",
-        targetPinyin = "Néng piányi yìdiǎnr ma?",
-        targetTranslation = "Bisakah lebih murah sedikit?",
-        correctAnswer = "Néng piányi yìdiǎnr ma?\n能 便宜 一点儿 吗？",
+        targetHanzi = "我忘 带钱了 可以 手机 支付 吗",
+        targetPinyin = "Wǒwàng dàiqiánle kěyǐ shǒujī zhīfù ma",
+        targetTranslation = "Saya lupa bawa uang tunai, boleh bayar pakai ponsel?",
         options = listOf(
-            "Néng piányi yìdiǎnr ma?\n能 便宜 一点儿 吗？",
-            "Néng guì yìdiǎnr ma?\n能 贵 一点儿 吗？",
-            "Néng mǎi yìdiǎnr ma?\n能 买 一点儿 吗？"
+            "Saya lupa bawa uang tunai, boleh bayar pakai ponsel?",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "能便宜一点儿吗？"
+        correctAnswer = "Saya lupa bawa uang tunai, boleh bayar pakai ponsel?",
+        audioToSpeak = "我忘带钱了可以手机支付吗。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (太贵了 -> terlalu mahal)
     Exercise(
         id = "u8_s3_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "太贵了",
-        targetPinyin = "tài guì le",
-        targetTranslation = "terlalu mahal!",
-        correctAnswer = "terlalu mahal!",
-        audioToSpeak = "太贵了",
-        pictureOptions = listOf(
-            PictureOption("u8_s3_p2_opt7_1", "terlalu mahal!", "", R.drawable.ic_shop_too_expensive, true),
-            PictureOption("u8_s3_p2_opt7_2", "sangat murah", "", R.drawable.ic_shop_cheap, false),
-            PictureOption("u8_s3_p2_opt7_3", "enak", "", R.drawable.ic_food_delicious, false),
-            PictureOption("u8_s3_p2_opt7_4", "baru", "", R.drawable.ic_shop_new, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这 本 词典 标价 四十五 元",
+        targetPinyin = "Zhè běn cídiǎn biāojià sìshíwǔ yuán",
+        targetTranslation = "Kamus ini tertera harga empat puluh lima yuan.",
+        options = listOf(
+            "Kamus ini tertera harga empat puluh lima yuan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Kamus ini tertera harga empat puluh lima yuan.",
+        audioToSpeak = "这本词典标价四十五元。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (terlalu mahal -> tài guì le)
     Exercise(
         id = "u8_s3_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "terlalu mahal",
-        sentenceWithBlank = "太贵了 (________)",
-        targetHanzi = "太贵了",
-        targetPinyin = "tàiguìle",
-        correctAnswer = "taiguile",
-        keyboardKeys = listOf("t", "a", "i", "g", "u", "l", "e", "o", "b", "d", "h"),
-        audioToSpeak = "太贵了"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "我忘 带钱了 可以 手机 支付 吗",
+        targetPinyin = "Wǒwàng dàiqiánle kěyǐ shǒujī zhīfù ma",
+        targetTranslation = "Saya lupa bawa uang tunai, boleh bayar pakai ponsel?",
+        sentenceWithBlank = "Saya lupa bawa uang tunai, boleh bayar pakai ponsel? (arti 块 = ________)",
+        options = listOf("yuan (lisan)", "membeli", "menjual", "barang"),
+        correctAnswer = "yuan (lisan)",
+        audioToSpeak = "我忘带钱了可以手机支付吗。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Bisakah lebih murah?)
     Exercise(
         id = "u8_s3_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Bisa murah sedikit tidak?",
-        targetHanzi = "可以 便宜 一点儿 吗？",
-        targetPinyin = "Kěyǐ piányi yìdiǎnr ma?",
-        wordChips = listOf("可以:kěyǐ", "便宜:piányi", "一点儿:yìdiǎnr", "吗？:ma?", "太:tài"),
-        correctAnswer = "可以,便宜,一点儿,吗？",
-        audioToSpeak = "可以便宜一点儿吗？"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Saya lupa bawa uang tunai, boleh bayar pakai ponsel?",
+        targetHanzi = "我忘 带钱了 可以 手机 支付 吗",
+        targetPinyin = "Wǒwàng dàiqiánle kěyǐ shǒujī zhīfù ma",
+        wordChips = listOf("我忘:Wǒwàng", "带钱了:dàiqiánle", "可以:kěyǐ", "手机:shǒujī", "支付:zhīfù", "吗:ma"),
+        correctAnswer = "我忘,带钱了,可以,手机,支付,吗",
+        illustrationRes = 0,
+        audioToSpeak = "我忘带钱了可以手机支付吗。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Tawar Menawar)
     Exercise(
-        id = "u8_s3_p2_m10_1",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u8_s3_p2_m10_1", "便宜", "piányi", "murah"),
-            MatchPairItem("u8_s3_p2_m10_2", "便宜一点儿", "piányi yìdiǎnr", "sedikit lebih murah"),
-            MatchPairItem("u8_s3_p2_m10_3", "太贵了", "tài guì le", "terlalu mahal"),
-            MatchPairItem("u8_s3_p2_m10_4", "买不买", "mǎi bu mǎi", "beli atau tidak")
-        )
+        id = "u8_s3_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Kamus ini tertera harga empat puluh lima yuan.",
+        targetHanzi = "这 本 词典 标价 四十五 元",
+        targetPinyin = "Zhè běn cídiǎn biāojià sìshíwǔ yuán",
+        wordChips = listOf("这:Zhè", "本:běn", "词典:cídiǎn", "标价:biāojià", "四十五:sìshíwǔ", "元:yuán"),
+        correctAnswer = "这,本,词典,标价,四十五,元",
+        audioToSpeak = "这本词典标价四十五元。"
     )
 )

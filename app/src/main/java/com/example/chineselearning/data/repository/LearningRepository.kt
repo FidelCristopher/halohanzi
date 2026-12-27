@@ -250,2810 +250,234 @@ object LearningRepository {
         UnitCourse(
             id = "unit_1",
             unitNumber = 1,
-            title = "Membuat teman baru",
-            subtitle = "Sapaan dasar, perkenalan diri, dan kesopanan",
-            bannerTitle = "Membuat teman baru",
-            emoji = "👋",
-            level = "Level 1",
-            story = stories[0],
+            title = "Sapaan & Perkenalan Diri",
+            subtitle = "Sapaan & Asal Negara, Pelajar & Guru, Kamu & Tiongkok, Dia & Kata Tanya",
+            bannerTitle = "Sapaan & Perkenalan Diri",
+            emoji = "",
+            level = "Level 1 (HSK 1)",
+            story = stories.first(),
             nodes = listOf(
-                PathNode("u1_n1", "Sapaan 1", Color(0xFFE91E63), NodeIconType.CAP, isCompleted = true, lessonId = "u1_l1"),
-                PathNode("u1_n2", "Halo!", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = true, lessonId = "u1_l1"),
-                PathNode("u1_n3", "Halo!", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = true, lessonId = "u1_l2"),
-                PathNode("u1_n4", "Apakah kamu orang Tiongkok?", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u1_l3"),
-                PathNode("u1_n5", "Apakah kamu orang Tiongkok?", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u1_l4"),
-                PathNode("u1_n6", "Latihan Komprehensif", Color(0xFFFFC107), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u1_l5"),
-                PathNode("u1_n7", "Kuis Cerita", Color(0xFFFFC107), NodeIconType.BOOK, isCompleted = false, lessonId = "u1_l1"),
-                PathNode("u1_n8", "Checkpoint Peti", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u1_l1"),
-                PathNode("u1_n9", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u1_l1")
+                PathNode("u1_n1", "Sapaan & Asal Negara", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u1_l1"),
+                PathNode("u1_n2", "Pelajar & Guru", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u1_l2"),
+                PathNode("u1_n3", "Kamu & Tiongkok", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u1_l3"),
+                PathNode("u1_n4", "Dia & Kata Tanya", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u1_l4"),
+                PathNode("u1_n5", "Dia (Perempuan) & Tidak", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u1_l5"),
+                PathNode("u1_n6", "Dokter & Perpisahan", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u1_l6"),
+                PathNode("u1_n7", "Kuis Cerita Bab 1", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u1_l1"),
+                PathNode("u1_n8", "Review & Checkpoint Bab 1", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u1_l1")
             ),
             lessons = listOf(
                 Lesson(
                     id = "u1_l1",
-                    title = "Halo!",
-                    subtitle = "Sapaan dasar & Identitas",
-                    grammarNote = "Pola kalimat 'A 是 B' (A adalah B). Negasi menggunakan '不是'. Contoh: 我是印尼人 (Saya orang Indonesia).",
+                    title = "Sapaan & Asal Negara",
+                    subtitle = "Kosakata 你好, 印度尼西亚",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 你好, 印度尼西亚.",
                     newWords = listOf(
-                        Word("w1", "你好", "nǐ hǎo", "Halo", "Sapaan", "你好！", "Nǐ hǎo!", "Halo!"),
-                        Word("w2", "印度尼西亚", "Yìndùníxīyà", "(negara) Indonesia", "Nama negara", "我是印度尼西亚人。", "Wǒ shì Yìndùníxīyà rén.", "Saya orang Indonesia."),
-                        Word("w3", "学生", "xuéshēng", "Murid / Siswa", "Kata benda", "布迪是学生。", "Bùdí shì xuéshēng.", "Budi adalah seorang murid."),
-                        Word("w4", "老师", "lǎoshī", "(Bapak atau Ibu) Guru", "Kata benda", "老师好！", "Lǎoshī hǎo!", "Halo Guru!")
+                        Word("w1_1", "你好", "nǐ hǎo", "halo", "Kosakata HSK 1", "你好我是琳达。", "Nǐhǎo wǒ shì Líndá", "Halo, saya Linda.", hskLevel = 1),
+                        Word("w1_2", "印度尼西亚", "Yìndùníxīyà", "Indonesia", "Kosakata HSK 1", "你好我是琳达。", "Nǐhǎo wǒ shì Líndá", "Halo, saya Linda.", hskLevel = 1)
                     ),
-                    exercisesPart1 = listOf(
-                        // 1. Soal 1: Pilihan Gambar Sapaan Dasar (你好)
-                        Exercise(
-                            id = "u1_p1_q1",
-                            type = ExerciseType.PICTURE_CHOICE,
-                            title = "Pilih gambar yang benar",
-                            targetHanzi = "你好",
-                            targetPinyin = "nǐhǎo",
-                            targetTranslation = "halo",
-                            correctAnswer = "halo",
-                            audioToSpeak = "你好",
-                            pictureOptions = listOf(
-                                PictureOption("pic_saya", "saya", "🙋‍♂️", iconRes = com.example.chineselearning.R.drawable.ill_cartoon_saya, isCorrect = false),
-                                PictureOption("pic_indo", "(negara)\nIndonesia", "🇮🇩", iconRes = com.example.chineselearning.R.drawable.ill_cartoon_indonesia, isCorrect = false),
-                                PictureOption("pic_halo", "halo", "👋", iconRes = com.example.chineselearning.R.drawable.ill_cartoon_halo, isCorrect = true),
-                                PictureOption("pic_guru", "guru", "👩‍🏫", iconRes = com.example.chineselearning.R.drawable.ill_cartoon_guru, isCorrect = false)
-                            )
-                        ),
-                        // 2. Soal 2: Pilihan Gambar Kata Ganti (我)
-                        Exercise(
-                            id = "u1_p1_q2",
-                            type = ExerciseType.PICTURE_CHOICE,
-                            title = "Pilih gambar yang benar",
-                            targetHanzi = "我",
-                            targetPinyin = "wǒ",
-                            targetTranslation = "saya",
-                            correctAnswer = "saya",
-                            audioToSpeak = "我",
-                            pictureOptions = listOf(
-                                PictureOption("pic2_halo", "halo", "👋", iconRes = com.example.chineselearning.R.drawable.ill_cartoon_halo, isCorrect = false),
-                                PictureOption("pic2_saya", "saya", "🙋‍♂️", iconRes = com.example.chineselearning.R.drawable.ill_cartoon_saya, isCorrect = true)
-                            )
-                        ),
-                        // 3. Soal 3: Pilihan Terjemahan Kalimat (你好，我叫布迪。)
-                        Exercise(
-                            id = "u1_p1_q3",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Pilih terjemahan yang benar",
-                            targetHanzi = "你好， 我 叫 布迪。",
-                            targetPinyin = "Nǐhǎo wǒ jiào Bùdí",
-                            targetTranslation = "Halo, nama saya Budi.",
-                            options = listOf(
-                                "Halo, Budi.",
-                                "Halo, nama saya Budi.",
-                                "Halo, nama saya Wang Fei.",
-                                "Halo Budi, nama saya Wang Fei."
-                            ),
-                            correctAnswer = "Halo, nama saya Budi.",
-                            audioToSpeak = "你好，我叫布迪。"
-                        ),
-                        // 4. Soal 4: Lengkapi Terjemahan Slot Kata (我叫王飞。)
-                        Exercise(
-                            id = "u1_p1_q4",
-                            type = ExerciseType.FILL_BLANK,
-                            title = "Lengkapi terjemahan",
-                            targetHanzi = "我 叫 王飞。",
-                            targetPinyin = "Wǒ jiào WángFēi",
-                            targetTranslation = "Nama saya Wang Fei.",
-                            sentenceWithBlank = "________ saya Wang Fei.",
-                            options = listOf("Nama", "Marga", "Identitas"),
-                            correctAnswer = "Nama",
-                            audioToSpeak = "我叫王飞。"
-                        ),
-                        // 5. Soal 5: Pilihan Terjemahan Kata Grid (叫)
-                        Exercise(
-                            id = "u1_p1_q5",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Pilih terjemahan yang benar",
-                            targetHanzi = "叫",
-                            targetPinyin = "jiào",
-                            targetTranslation = "dipanggil",
-                            options = listOf(
-                                "saya",
-                                "(nama) Budi",
-                                "halo",
-                                "dipanggil"
-                            ),
-                            correctAnswer = "dipanggil",
-                            audioToSpeak = "叫"
-                        ),
-                        // 6. Soal 6: Pilihan Terjemahan Kalimat Terbalik (Nama saya Budi.)
-                        Exercise(
-                            id = "u1_p1_q6",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Pilih terjemahan yang benar",
-                            targetHanzi = "",
-                            targetPinyin = "",
-                            targetTranslation = "Nama saya Budi.",
-                            options = listOf(
-                                "Nǐhǎo Bùdí\n你好， 布迪。",
-                                "WángFēi nǐhǎo\n王飞， 你好。",
-                                "Wǒ jiào Bùdí\n我 叫 布迪。"
-                            ),
-                            correctAnswer = "Wǒ jiào Bùdí\n我 叫 布迪。",
-                            audioToSpeak = "我叫布迪。"
-                        ),
-                        // 7. Soal 7: Susun Kalimat Audio Imersif (你好，我叫王飞。)
-                        Exercise(
-                            id = "u1_p1_q7",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Apa yang Anda dengar?",
-                            targetHanzi = "你好， 我 叫 王飞。",
-                            targetPinyin = "Nǐhǎo, wǒ jiào WángFēi.",
-                            targetTranslation = "Halo, nama saya Wang Fei.",
-                            wordChips = listOf("你好:nǐhǎo", "布迪:Bùdí", "我:wǒ", "叫:jiào"),
-                            correctAnswer = "你好,我,叫",
-                            audioToSpeak = "你好，我叫王飞。",
-                            staticTrailingText = "王飞 。",
-                            staticTrailingPinyin = "WángFēi",
-                            hasCommaAfterSlot1 = true,
-                            isImmersiveSpeaker = true
-                        ),
-                        // 8. Soal 8: Ketuk Pasangan Kata (叫, 我, 你好)
-                        Exercise(
-                            id = "u1_p1_q8",
-                            type = ExerciseType.MATCH_PAIRS,
-                            title = "Ketuk pasangan yang sesuai",
-                            correctAnswer = "ALL_MATCHED",
-                            matchPairs = listOf(
-                                MatchPairItem("m1", "叫", "jiào", "dipanggil"),
-                                MatchPairItem("m2", "我", "wǒ", "saya"),
-                                MatchPairItem("m3", "你好", "nǐhǎo", "halo")
-                            )
-                        ),
-                        // 9. Soal 9: Lengkapi Terjemahan Dua Slot (你好，王飞，我叫布迪。)
-                        Exercise(
-                            id = "u1_p1_q9",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Lengkapi terjemahan",
-                            targetTranslation = "Halo Wang Fei, nama saya Budi.",
-                            targetHanzi = "你好， 王飞， 我 叫 布迪。",
-                            targetPinyin = "Nǐhǎo, WángFēi, wǒ jiào Bùdí.",
-                            wordChips = listOf("你:nǐ", "我:wǒ", "叫:jiào", "印尼:Yìnní"),
-                            correctAnswer = "我,叫",
-                            audioToSpeak = "你好，王飞，我叫布迪。"
-                        )
-                    ),
-                    exercisesPart2 = listOf(
-                        // 1. Soal 1: Pilihan Gambar Negara Indonesia (印度尼西亚)
-                        Exercise(
-                            id = "u1_p2_q1",
-                            type = ExerciseType.PICTURE_CHOICE,
-                            title = "Pilih gambar yang benar",
-                            targetHanzi = "印度尼西亚",
-                            targetPinyin = "Yìndùníxīyà",
-                            targetTranslation = "(negara)\nIndonesia",
-                            correctAnswer = "(negara)\nIndonesia",
-                            audioToSpeak = "印度尼西亚",
-                            pictureOptions = listOf(
-                                PictureOption("p2_q1_indo", "(negara)\nIndonesia", "🇮🇩", iconRes = com.example.chineselearning.R.drawable.ill_cartoon_indonesia, isCorrect = true),
-                                PictureOption("p2_q1_murid", "murid", "🧑‍🎓", iconRes = com.example.chineselearning.R.drawable.ill_cartoon_murid, isCorrect = false),
-                                PictureOption("p2_q1_saya", "saya", "🙋‍♂️", iconRes = com.example.chineselearning.R.drawable.ill_cartoon_saya, isCorrect = false),
-                                PictureOption("p2_q1_guru", "guru", "👩‍🏫", iconRes = com.example.chineselearning.R.drawable.ill_cartoon_guru, isCorrect = false)
-                            )
-                        ),
-                        // 2. Soal 2: Pilihan Gambar Kata Orang (人)
-                        Exercise(
-                            id = "u1_p2_q2",
-                            type = ExerciseType.PICTURE_CHOICE,
-                            title = "Pilih gambar yang benar",
-                            targetHanzi = "人",
-                            targetPinyin = "rén",
-                            targetTranslation = "orang",
-                            correctAnswer = "orang",
-                            audioToSpeak = "人",
-                            pictureOptions = listOf(
-                                PictureOption("p2_q2_guru", "guru", "👩‍🏫", iconRes = com.example.chineselearning.R.drawable.ill_cartoon_guru, isCorrect = false),
-                                PictureOption("p2_q2_saya", "saya", "🙋‍♂️", iconRes = com.example.chineselearning.R.drawable.ill_cartoon_saya, isCorrect = false),
-                                PictureOption("p2_q2_orang", "orang", "👥", iconRes = com.example.chineselearning.R.drawable.ill_cartoon_orang, isCorrect = true),
-                                PictureOption("p2_q2_murid", "murid", "🧑‍🎓", iconRes = com.example.chineselearning.R.drawable.ill_cartoon_murid, isCorrect = false)
-                            )
-                        ),
-                        // 3. Soal 3: Lengkapi Terjemahan Kata Adalah (我是印度尼西亚人。)
-                        Exercise(
-                            id = "u1_p2_q3",
-                            type = ExerciseType.FILL_BLANK,
-                            title = "Lengkapi terjemahan",
-                            targetHanzi = "我 是 印度尼西亚 人。",
-                            targetPinyin = "Wǒ shì Yìndùníxīyà rén",
-                            targetTranslation = "Saya adalah orang Indonesia.",
-                            sentenceWithBlank = "Saya ________ orang Indonesia.",
-                            options = listOf("bukan", "adalah", "kenal"),
-                            correctAnswer = "adalah",
-                            audioToSpeak = "我是印度尼西亚人。"
-                        ),
-                        // 4. Soal 4: Pilihan Gambar Singkatan Indonesia (印尼)
-                        Exercise(
-                            id = "u1_p2_q4",
-                            type = ExerciseType.PICTURE_CHOICE,
-                            title = "Pilih gambar yang benar",
-                            targetHanzi = "印尼",
-                            targetPinyin = "Yìnní",
-                            targetTranslation = "(negara)\nIndonesia",
-                            correctAnswer = "(negara)\nIndonesia",
-                            audioToSpeak = "印尼",
-                            pictureOptions = listOf(
-                                PictureOption("p2_q4_saya", "saya", "🙋‍♂️", iconRes = com.example.chineselearning.R.drawable.ill_cartoon_saya, isCorrect = false),
-                                PictureOption("p2_q4_murid", "murid", "🧑‍🎓", iconRes = com.example.chineselearning.R.drawable.ill_cartoon_murid, isCorrect = false),
-                                PictureOption("p2_q4_guru", "guru", "👩‍🏫", iconRes = com.example.chineselearning.R.drawable.ill_cartoon_guru, isCorrect = false),
-                                PictureOption("p2_q4_indo", "(negara)\nIndonesia", "🇮🇩", iconRes = com.example.chineselearning.R.drawable.ill_cartoon_indonesia, isCorrect = true)
-                            )
-                        ),
-                        // 5. Soal 5: Pilihan Gambar Guru (老师)
-                        Exercise(
-                            id = "u1_p2_q5",
-                            type = ExerciseType.PICTURE_CHOICE,
-                            title = "Pilih gambar yang benar",
-                            targetHanzi = "老师",
-                            targetPinyin = "lǎoshī",
-                            targetTranslation = "guru",
-                            correctAnswer = "guru",
-                            audioToSpeak = "老师",
-                            pictureOptions = listOf(
-                                PictureOption("p2_q5_guru", "guru", "👩‍🏫", iconRes = com.example.chineselearning.R.drawable.ill_cartoon_guru, isCorrect = true),
-                                PictureOption("p2_q5_murid", "murid", "🧑‍🎓", iconRes = com.example.chineselearning.R.drawable.ill_cartoon_murid, isCorrect = false),
-                                PictureOption("p2_q5_indo", "(negara)\nIndonesia", "🇮🇩", iconRes = com.example.chineselearning.R.drawable.ill_cartoon_indonesia, isCorrect = false),
-                                PictureOption("p2_q5_orang", "orang", "👥", iconRes = com.example.chineselearning.R.drawable.ill_cartoon_orang, isCorrect = false)
-                            )
-                        ),
-                        // 6. Soal 6: Pilihan Terjemahan Kalimat Panjang (老师，你好，我是印尼人。)
-                        Exercise(
-                            id = "u1_p2_q6",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Pilih terjemahan yang benar",
-                            targetHanzi = "老师， 你好， 我是 印尼人。",
-                            targetPinyin = "Lǎoshī nǐhǎo wǒshì Yìnnírén",
-                            targetTranslation = "Halo (Bapak atau Ibu) Guru, saya adalah orang Indonesia.",
-                            options = listOf(
-                                "Saya adalah orang Indonesia.",
-                                "Halo (Bapak atau Ibu) Guru, saya adalah orang Indonesia.",
-                                "Halo, saya adalah seorang guru.",
-                                "Halo, (Bapak atau Ibu) Guru."
-                            ),
-                            correctAnswer = "Halo (Bapak atau Ibu) Guru, saya adalah orang Indonesia.",
-                            audioToSpeak = "老师，你好，我是印尼人。"
-                        ),
-                        // 7. Soal 7: Pilihan Gambar Murid (学生 - 1x2 Row)
-                        Exercise(
-                            id = "u1_p2_q7",
-                            type = ExerciseType.PICTURE_CHOICE,
-                            title = "Pilih gambar yang benar",
-                            targetHanzi = "学生",
-                            targetPinyin = "xuéshēng",
-                            targetTranslation = "murid",
-                            correctAnswer = "murid",
-                            audioToSpeak = "学生",
-                            pictureOptions = listOf(
-                                PictureOption("p2_q7_murid", "murid", "🧑‍🎓", iconRes = com.example.chineselearning.R.drawable.ill_cartoon_murid, isCorrect = true),
-                                PictureOption("p2_q7_orang", "orang", "👥", iconRes = com.example.chineselearning.R.drawable.ill_cartoon_orang, isCorrect = false)
-                            )
-                        ),
-                        // 8. Soal 8: Susun Kalimat Audio Imersif (布迪是印尼人。)
-                        Exercise(
-                            id = "u1_p2_q8",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Apa yang Anda dengar?",
-                            targetHanzi = "布迪 是 印尼 人。",
-                            targetPinyin = "Bùdí shì Yìnní rén.",
-                            targetTranslation = "Budi adalah orang Indonesia.",
-                            staticLeadingText = "布迪",
-                            staticLeadingPinyin = "Bùdí",
-                            staticTrailingText = "。",
-                            wordChips = listOf("是:shì", "学生:xuéshēng", "你好:nǐhǎo", "老师:lǎoshī", "人:rén", "印尼:Yìnní"),
-                            correctAnswer = "是,印尼,人",
-                            audioToSpeak = "布迪是印尼人。",
-                            isImmersiveSpeaker = true
-                        ),
-                        // 9. Soal 9: Pilihan Terjemahan Kalimat (Budi adalah seorang murid.)
-                        Exercise(
-                            id = "u1_p2_q9",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Pilih terjemahan yang benar",
-                            targetHanzi = "",
-                            targetPinyin = "",
-                            targetTranslation = "Budi adalah seorang murid.",
-                            options = listOf(
-                                "Bùdí shì xuéshēng\n布迪 是 学生。",
-                                "Bùdí shì lǎoshī\n布迪 是 老师。",
-                                "WángFēi shì xuéshēng\n王飞 是 学生。",
-                                "Wǒ shì xuéshēng\n我 是 学生。"
-                            ),
-                            correctAnswer = "Bùdí shì xuéshēng\n布迪 是 学生。",
-                            audioToSpeak = "布迪是学生。"
-                        ),
-                        // 10. Soal 10: Ketuk Pasangan yang Sesuai (5 Pasang Kartu)
-                        Exercise(
-                            id = "u1_p2_q10",
-                            type = ExerciseType.MATCH_PAIRS,
-                            title = "Ketuk pasangan yang sesuai",
-                            correctAnswer = "ALL_MATCHED",
-                            matchPairs = listOf(
-                                MatchPairItem("m1", "印度尼西亚", "Yìndùníxīyà", "(negara) Indonesia"),
-                                MatchPairItem("m2", "老师", "lǎoshī", "guru"),
-                                MatchPairItem("m3", "人", "rén", "orang"),
-                                MatchPairItem("m4", "学生", "xuéshēng", "murid"),
-                                MatchPairItem("m5", "是", "shì", "adalah")
-                            )
-                        ),
-                        // 11. Soal 11: Lengkapi Terjemahan Dua Slot (Wang Fei adalah seorang guru.)
-                        Exercise(
-                            id = "u1_p2_q11",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Lengkapi terjemahan",
-                            targetTranslation = "Wang Fei adalah seorang guru.",
-                            targetHanzi = "王飞 是 老师。",
-                            targetPinyin = "WángFēi shì lǎoshī.",
-                            staticLeadingText = "王飞",
-                            staticLeadingPinyin = "WángFēi",
-                            staticTrailingText = "。",
-                            wordChips = listOf("学生:xuéshēng", "人:rén", "我:wǒ", "你好:nǐhǎo", "是:shì", "老师:lǎoshī"),
-                            correctAnswer = "是,老师",
-                            audioToSpeak = "王飞是老师。"
-                        )
-                    )
+                    exercises = bab1Stage1Part1Exercises,
+                    exercisesPart1 = bab1Stage1Part1Exercises,
+                    exercisesPart2 = bab1Stage1Part2Exercises
                 ),
                 Lesson(
                     id = "u1_l2",
-                    title = "Halo!",
-                    subtitle = "Latihan kosakata & pola kalimat Halo!",
-                    grammarNote = "Latihan penguatan kosakata sapaan dan identitas.",
+                    title = "Pelajar & Guru",
+                    subtitle = "Kosakata 学生, 老师",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 学生, 老师.",
                     newWords = listOf(
-                        Word("w1", "你好", "nǐ hǎo", "Halo", "Sapaan", "你好！", "Nǐ hǎo!", "Halo!"),
-                        Word("w4", "老师", "lǎoshī", "Guru", "Kata benda", "老师好！", "Lǎoshī hǎo!", "Halo Guru!")
+                        Word("w1_3", "学生", "xuéshēng", "pelajar / siswa", "Kosakata HSK 1", "我是大学学生。", "Wǒ shì dàxué xuéshēng", "Saya adalah mahasiswa.", hskLevel = 1),
+                        Word("w1_4", "老师", "lǎoshī", "guru", "Kosakata HSK 1", "我是大学学生。", "Wǒ shì dàxué xuéshēng", "Saya adalah mahasiswa.", hskLevel = 1)
                     ),
-                    exercisesPart1 = listOf(
-                        // 1. Soal 1: Susun Audio Imersif (你好。)
-                        Exercise(
-                            id = "u1_l2_q1",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Apa yang Anda dengar?",
-                            targetHanzi = "你好。",
-                            targetPinyin = "Nǐhǎo.",
-                            targetTranslation = "Halo.",
-                            wordChips = listOf("你好:nǐhǎo", "布迪:Bùdí", "王飞:WángFēi", "我:wǒ", "叫:jiào"),
-                            correctAnswer = "你好",
-                            audioToSpeak = "你好。",
-                            isImmersiveSpeaker = true
-                        ),
-                        // 2. Soal 2: Lengkapi Terjemahan Dua Slot dengan Koma (Halo, nama saya Budi.)
-                        Exercise(
-                            id = "u1_l2_q2",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Lengkapi terjemahan",
-                            targetTranslation = "Halo, nama saya Budi.",
-                            targetHanzi = "你好， 我 叫 布迪。",
-                            targetPinyin = "Nǐhǎo, wǒ jiào Bùdí.",
-                            staticTrailingText = "叫 布迪 。",
-                            staticTrailingPinyin = "jiào Bùdí",
-                            hasCommaAfterSlot1 = true,
-                            wordChips = listOf("我:wǒ", "印度尼西亚:Yìndùníxīyà", "印尼:Yìnní", "老师:lǎoshī", "你好:nǐhǎo", "你:nǐ"),
-                            correctAnswer = "你好,我",
-                            audioToSpeak = "你好，我叫布迪。"
-                        ),
-                        // 3. Soal 3: Dengarkan Kalimat dan Pilih Terjemahan yang Benar (我叫王飞。)
-                        Exercise(
-                            id = "u1_l2_q3",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Dengarkan kalimat dan pilih terjemahan yang benar",
-                            options = listOf(
-                                "Nama saya Budi.",
-                                "Halo, Wang Fei.",
-                                "Nama saya Wang Fei.",
-                                "Halo, nama saya Budi."
-                            ),
-                            correctAnswer = "Nama saya Wang Fei.",
-                            audioToSpeak = "我叫王飞。"
-                        ),
-                        // 4. Soal 4: Lengkapi Terjemahan Tiga Slot Multiline (Halo Wang Fei, nama saya Budi.)
-                        Exercise(
-                            id = "u1_l2_q4",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Lengkapi terjemahan",
-                            targetTranslation = "Halo Wang Fei, nama saya Budi.",
-                            targetHanzi = "王飞， 你好， 我 叫 布迪。",
-                            targetPinyin = "WángFēi, nǐhǎo, wǒ jiào Bùdí.",
-                            staticLeadingText = "王飞 ，",
-                            staticLeadingPinyin = "WángFēi",
-                            hasCommaAfterSlot1 = true,
-                            hasTrailingLine2 = true,
-                            trailingLine2Text = "布迪 。",
-                            trailingLine2Pinyin = "Bùdí",
-                            wordChips = listOf("印度尼西亚:Yìndùníxīyà", "老师:lǎoshī", "印尼:Yìnní", "你:nǐ", "我:wǒ", "叫:jiào", "你好:nǐhǎo"),
-                            correctAnswer = "你好,我,叫",
-                            audioToSpeak = "王飞，你好，我叫布迪。"
-                        ),
-                        // 5. Soal 5: Percakapan / Respon Dialog (你好，我叫王飞。)
-                        Exercise(
-                            id = "u1_l2_q5",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Pilih kalimat yang tepat untuk menyelesaikan percakapan",
-                            dialogueSpeakerText = "你好，我叫王飞。",
-                            dialogueSpeakerPinyin = "Nǐhǎo, wǒ jiào WángFēi",
-                            dialogueSpeakerTranslation = "Halo, nama saya Wang Fei.",
-                            options = listOf(
-                                "Nǐhǎo wǒ jiào Bùdí\n你好， 我 叫 布迪。",
-                                "Nǐhǎo Bùdí\n你好， 布迪。",
-                                "Wǒ jiào WángFēi\n我 叫 王飞。"
-                            ),
-                            correctAnswer = "Nǐhǎo wǒ jiào Bùdí\n你好， 我 叫 布迪。",
-                            audioToSpeak = "你好，我叫王飞。"
-                        ),
-                        // 6. Soal 6: Tata Bahasa Susunan Kata (我叫布迪。)
-                        Exercise(
-                            id = "u1_l2_q6",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Pilih kalimat yang benar secara tata bahasa",
-                            options = listOf(
-                                "Wǒ jiào Bùdí\n我 叫 布迪。",
-                                "Wǒ Bùdí jiào\n我 布迪 叫。"
-                            ),
-                            correctAnswer = "Wǒ jiào Bùdí\n我 叫 布迪。"
-                        ),
-                        // 7. Soal 7: Pasangan Kartu dengan Audio Slot (你好, 叫, Audio [我])
-                        Exercise(
-                            id = "u1_l2_q7",
-                            type = ExerciseType.MATCH_PAIRS,
-                            title = "Ketuk pasangan yang sesuai",
-                            correctAnswer = "ALL_MATCHED",
-                            matchPairs = listOf(
-                                MatchPairItem("l2_m1", "你好", "nǐhǎo", "halo"),
-                                MatchPairItem("l2_m2", "叫", "jiào", "dipanggil"),
-                                MatchPairItem("l2_m3", "", "", "saya", isAudioOnly = true, audioToSpeak = "我")
-                            )
-                        ),
-                        // 8. Soal 8: Terjemahkan Kalimat Ini (Halo, nama saya Wang Fei.)
-                        Exercise(
-                            id = "u1_l2_q8",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Terjemahkan kalimat ini",
-                            targetTranslation = "Halo, nama saya Wang Fei.",
-                            targetHanzi = "你好， 我 叫 王飞。",
-                            targetPinyin = "Nǐhǎo, wǒ jiào WángFēi.",
-                            wordChips = listOf("叫:jiào", "王飞:WángFēi", "布迪:Bùdí", "你好:nǐhǎo", "我:wǒ"),
-                            correctAnswer = "你好,我,叫,王飞",
-                            audioToSpeak = "你好，我叫王飞。"
-                        )
-                    ),
-                    exercisesPart2 = listOf(
-                        // 1. Soal 1: Susun Audio Imersif (我是老师。)
-                        Exercise(
-                            id = "u1_l2_p2_q1",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Apa yang Anda dengar?",
-                            targetHanzi = "我 是 老师。",
-                            targetPinyin = "Wǒ shì lǎoshī.",
-                            targetTranslation = "Saya adalah seorang guru.",
-                            staticTrailingText = "。",
-                            wordChips = listOf("我:wǒ", "是:shì", "老师:lǎoshī", "学生:xuéshēng", "你好:nǐhǎo"),
-                            correctAnswer = "我,是,老师",
-                            audioToSpeak = "我是老师。",
-                            isImmersiveSpeaker = true
-                        ),
-                        // 2. Soal 2: Lengkapi Terjemahan 3 Slot (Budi adalah seorang murid.)
-                        Exercise(
-                            id = "u1_l2_p2_q2",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Lengkapi terjemahan",
-                            targetTranslation = "Budi adalah seorang murid.",
-                            targetHanzi = "布迪 是 学生。",
-                            targetPinyin = "Bùdí shì xuéshēng.",
-                            staticTrailingText = "。",
-                            wordChips = listOf("人:rén", "学生:xuéshēng", "你好:nǐhǎo", "是:shì", "布迪:Bùdí", "老师:lǎoshī", "我:wǒ"),
-                            correctAnswer = "布迪,是,学生",
-                            audioToSpeak = "布迪是学生。"
-                        ),
-                        // 3. Soal 3: Pasangan Kartu dengan Audio Penuh (Ketuk pasangan yang sesuai)
-                        Exercise(
-                            id = "u1_l2_p2_q3",
-                            type = ExerciseType.MATCH_PAIRS,
-                            title = "Ketuk pasangan yang sesuai",
-                            correctAnswer = "ALL_MATCHED",
-                            matchPairs = listOf(
-                                MatchPairItem("l2_p2_m1", "是", "shì", "adalah", isAudioOnly = true, audioToSpeak = "是"),
-                                MatchPairItem("l2_p2_m2", "老师", "lǎoshī", "guru", isAudioOnly = true, audioToSpeak = "老师"),
-                                MatchPairItem("l2_p2_m3", "学生", "xuéshēng", "murid", isAudioOnly = true, audioToSpeak = "学生"),
-                                MatchPairItem("l2_p2_m4", "印度尼西亚", "Yìndùníxīyà", "(negara) Indonesia", isAudioOnly = true, audioToSpeak = "印度尼西亚"),
-                                MatchPairItem("l2_p2_m5", "人", "rén", "orang", isAudioOnly = true, audioToSpeak = "人")
-                            )
-                        ),
-                        // 4. Soal 4: Lengkapi Terjemahan (Halo (Bapak atau Ibu) Guru, saya adalah orang Indonesia.)
-                        Exercise(
-                            id = "u1_l2_p2_q4",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Lengkapi terjemahan",
-                            targetTranslation = "Halo (Bapak atau Ibu) Guru, saya adalah orang Indonesia.",
-                            targetHanzi = "老师， 你好， 我 是 印尼 人。",
-                            targetPinyin = "Lǎoshī, nǐhǎo, wǒ shì Yìnní rén.",
-                            wordChips = listOf("人:rén", "是:shì", "印尼:Yìnní", "老师:lǎoshī", "学生:xuéshēng", "王飞:WángFēi", "叫:jiào"),
-                            correctAnswer = "老师,是,印尼,人",
-                            audioToSpeak = "老师，你好，我是印尼人。"
-                        ),
-                        // 5. Soal 5: Tata Bahasa Susunan Kata (你好，我是老师。)
-                        Exercise(
-                            id = "u1_l2_p2_q5",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Pilih kalimat yang benar secara tata bahasa",
-                            options = listOf(
-                                "Nǐhǎo lǎoshī shì wǒ\n你好， 老师 是 我。",
-                                "Nǐhǎo wǒ shì lǎoshī\n你好， 我 是 老师。"
-                            ),
-                            correctAnswer = "Nǐhǎo wǒ shì lǎoshī\n你好， 我 是 老师。"
-                        ),
-                        // 6. Soal 6: Dengarkan Kalimat Audio (我是学生。)
-                        Exercise(
-                            id = "u1_l2_p2_q6",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Dengarkan kalimat dan pilih terjemahan yang benar",
-                            options = listOf(
-                                "Saya adalah seorang guru.",
-                                "Saya adalah seorang murid."
-                            ),
-                            correctAnswer = "Saya adalah seorang murid.",
-                            audioToSpeak = "我是学生。"
-                        ),
-                        // 7. Soal 7: Terjemahkan Kalimat Ini (Saya adalah orang Indonesia.)
-                        Exercise(
-                            id = "u1_l2_p2_q7",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Terjemahkan kalimat ini",
-                            targetTranslation = "Saya adalah orang Indonesia.",
-                            targetHanzi = "我 是 印度尼西亚 人。",
-                            targetPinyin = "Wǒ shì Yìndùníxīyà rén.",
-                            wordChips = listOf("我:wǒ", "是:shì", "印度尼西亚:Yìndùníxīyà", "人:rén", "老师:lǎoshī", "学生:xuéshēng", "你好:nǐhǎo"),
-                            correctAnswer = "我,是,印度尼西亚,人",
-                            audioToSpeak = "我是印度尼西亚人。"
-                        )
-                    ),
-                    exercisesPart3 = listOf(
-                        // 1. Soal 1: Apa yang Anda dengar? (布迪是老师。)
-                        Exercise(
-                            id = "u1_l2_p3_q1",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Apa yang Anda dengar?",
-                            targetHanzi = "布迪 是 老师。",
-                            targetPinyin = "Bùdí shì lǎoshī.",
-                            targetTranslation = "Budi adalah seorang guru.",
-                            illustrationRes = 0,
-                            staticTrailingText = "。",
-                            wordChips = listOf("布迪:Bùdí", "是:shì", "老师:lǎoshī", "我:wǒ", "学生:xuéshēng"),
-                            correctAnswer = "布迪,是,老师",
-                            audioToSpeak = "布迪是老师。"
-                        ),
-                        // 2. Soal 2: Lengkapi kalimat (我叫王飞。)
-                        Exercise(
-                            id = "u1_l2_p3_q2",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Lengkapi kalimat",
-                            targetHanzi = "我 叫 王飞。",
-                            targetPinyin = "Wǒ jiào WángFēi.",
-                            targetTranslation = "Nama saya Wang Fei.",
-                            illustrationRes = R.drawable.img_wang_fei_girl,
-                            staticTrailingText = "。",
-                            wordChips = listOf("叫:jiào", "王飞:WángFēi", "我:wǒ"),
-                            correctAnswer = "我,叫,王飞",
-                            audioToSpeak = "我叫王飞。"
-                        ),
-                        // 3. Soal 3: Apa yang Anda dengar? (我是学生。)
-                        Exercise(
-                            id = "u1_l2_p3_q3",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Apa yang Anda dengar?",
-                            targetHanzi = "我 是 学生。",
-                            targetPinyin = "Wǒ shì xuéshēng.",
-                            targetTranslation = "Saya adalah seorang murid.",
-                            illustrationRes = 0,
-                            staticTrailingText = "。",
-                            wordChips = listOf("我:wǒ", "是:shì", "学生:xuéshēng", "老师:lǎoshī", "你好:nǐhǎo"),
-                            correctAnswer = "我,是,学生",
-                            audioToSpeak = "我是学生。"
-                        ),
-                        // 4. Soal 4: Lengkapi kalimat (你好，我叫布迪。)
-                        Exercise(
-                            id = "u1_l2_p3_q4",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Lengkapi kalimat",
-                            targetHanzi = "你好， 我 叫 布迪。",
-                            targetPinyin = "Nǐhǎo, wǒ jiào Bùdí.",
-                            targetTranslation = "Halo, nama saya Budi.",
-                            illustrationRes = R.drawable.img_budi_waving,
-                            hasCommaAfterSlot1 = true,
-                            staticTrailingText = "布迪 。",
-                            staticTrailingPinyin = "Bùdí",
-                            wordChips = listOf("我:wǒ", "叫:jiào", "你好:nǐhǎo"),
-                            correctAnswer = "你好,我,叫",
-                            audioToSpeak = "你好，我叫布迪。"
-                        ),
-                        // 5. Soal 5: Buat kalimat berdasarkan gambar (我是印度尼西亚人。)
-                        Exercise(
-                            id = "u1_l2_p3_q5",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Buat kalimat menggunakan semua kata berdasarkan gambar",
-                            targetHanzi = "我 是 印度尼西亚 人。",
-                            targetPinyin = "Wǒ shì Yìndùníxīyà rén.",
-                            targetTranslation = "Saya adalah orang Indonesia.",
-                            illustrationRes = R.drawable.img_indonesia_man,
-                            wordChips = listOf("人:rén", "是:shì", "我:wǒ", "印度尼西亚:Yìndùníxīyà"),
-                            correctAnswer = "我,是,印度尼西亚,人",
-                            audioToSpeak = "我是印度尼西亚人。"
-                        ),
-                        // 6. Soal 6: Buat kalimat berdasarkan gambar (我是老师。)
-                        Exercise(
-                            id = "u1_l2_p3_q6",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Buat kalimat menggunakan semua kata berdasarkan gambar",
-                            targetHanzi = "我 是 老师。",
-                            targetPinyin = "Wǒ shì lǎoshī.",
-                            targetTranslation = "Saya adalah seorang guru.",
-                            illustrationRes = R.drawable.img_teacher_glasses,
-                            wordChips = listOf("是:shì", "我:wǒ", "老师:lǎoshī"),
-                            correctAnswer = "我,是,老师",
-                            audioToSpeak = "我是老师。"
-                        )
-                    )
+                    exercises = bab1Stage2Part1Exercises,
+                    exercisesPart1 = bab1Stage2Part1Exercises,
+                    exercisesPart2 = bab1Stage2Part2Exercises
                 ),
                 Lesson(
                     id = "u1_l3",
-                    title = "Apakah kamu orang Tiongkok?",
-                    subtitle = "Kewarganegaraan & Partikel Tanya 吗",
-                    grammarNote = "Partikel tanya '吗' (ma) diletakkan di akhir kalimat deklaratif untuk mengubahnya menjadi kalimat tanya ya/tidak.",
+                    title = "Kamu & Tiongkok",
+                    subtitle = "Kosakata 你, 中国",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 你, 中国.",
                     newWords = listOf(
-                        Word("w4_1", "你", "nǐ", "Kamu / Anda", "Kata ganti orang kedua", "你是老师吗？", "Nǐ shì lǎoshī ma?", "Apakah kamu seorang guru?"),
-                        Word("w4_2", "中国", "Zhōngguó", "(negara) Tiongkok", "Nama negara", "我是中国人。", "Wǒ shì Zhōngguó rén.", "Saya orang Tiongkok."),
-                        Word("w4_3", "他", "tā", "(pria) dia", "Kata ganti orang ketiga pria", "他是学生吗？", "Tā shì xuéshēng ma?", "Apakah dia seorang murid?"),
-                        Word("w4_4", "吗", "ma", "Apakah (partikel tanya)", "Partikel tanya kalimat", "你是印尼人吗？", "Nǐ shì Yìnní rén ma?", "Apakah kamu orang Indonesia?"),
-                        Word("w4_5", "她", "tā", "(perempuan) dia", "Kata ganti orang ketiga perempuan", "她不是老师。", "Tā bú shì lǎoshī.", "Dia bukan seorang guru."),
-                        Word("w4_6", "不", "bù", "Tidak / bukan", "Kata ingkar kalimat", "我不是医生。", "Wǒ bú shì yīshēng.", "Saya bukan seorang dokter."),
-                        Word("w4_7", "医生", "yīshēng", "Dokter", "Kata benda profesi", "她是医生。", "Tā shì yīshēng.", "Dia seorang dokter."),
-                        Word("w4_8", "再见", "zàijiàn", "Sampai jumpa", "Ucapan perpisahan", "再见！", "Zàijiàn!", "Sampai jumpa!")
+                        Word("w1_5", "你", "nǐ", "kamu", "Kosakata HSK 1", "你是哪国人。", "Nǐ shì nǎguó rén", "Kamu orang negara mana?", hskLevel = 1),
+                        Word("w1_6", "中国", "Zhōngguó", "Tiongkok", "Kosakata HSK 1", "你是哪国人。", "Nǐ shì nǎguó rén", "Kamu orang negara mana?", hskLevel = 1)
                     ),
-                    exercises = listOf(
-                        // 1. Soal 1: Pilihan Gambar 2x2 (你 -> kamu)
-                        Exercise(
-                            id = "u1_l3_p1_q1",
-                            type = ExerciseType.PICTURE_CHOICE,
-                            title = "Pilih gambar yang benar",
-                            targetHanzi = "你",
-                            targetPinyin = "nǐ",
-                            targetTranslation = "kamu",
-                            correctAnswer = "kamu",
-                            audioToSpeak = "你",
-                            pictureOptions = listOf(
-                                PictureOption("opt_saya", "saya", "我", R.drawable.ill_cartoon_saya, false),
-                                PictureOption("opt_kamu", "kamu", "你", R.drawable.ill_cartoon_kamu, true),
-                                PictureOption("opt_murid", "murid", "学生", R.drawable.ill_cartoon_murid, false),
-                                PictureOption("opt_dia", "(pria) dia", "他", R.drawable.ill_cartoon_dia_pria, false)
-                            )
-                        ),
-                        // 2. Soal 2: Pilihan Gambar 1x2 (中国 -> (negara)\nTiongkok)
-                        Exercise(
-                            id = "u1_l3_p1_q2",
-                            type = ExerciseType.PICTURE_CHOICE,
-                            title = "Pilih gambar yang benar",
-                            targetHanzi = "中国",
-                            targetPinyin = "Zhōngguó",
-                            targetTranslation = "(negara)\nTiongkok",
-                            correctAnswer = "(negara)\nTiongkok",
-                            audioToSpeak = "中国",
-                            pictureOptions = listOf(
-                                PictureOption("opt_murid", "murid", "学生", R.drawable.ill_cartoon_murid, false),
-                                PictureOption("opt_china", "(negara)\nTiongkok", "中国", R.drawable.ill_cartoon_tiongkok, true)
-                            )
-                        ),
-                        // 3. Soal 3: Lengkapi Terjemahan Bahasa Indonesia (你是中国 人吗？ -> [Apakah] kamu orang Tiongkok?)
-                        Exercise(
-                            id = "u1_l3_p1_q3",
-                            type = ExerciseType.FILL_BLANK,
-                            title = "Lengkapi terjemahan",
-                            targetHanzi = "你 是 中国 人 吗？",
-                            targetPinyin = "Nǐ shì Zhōngguó rén ma",
-                            sentenceWithBlank = "________ kamu orang Tiongkok?",
-                            options = listOf("Jika", "Jadi", "Apakah"),
-                            correctAnswer = "Apakah",
-                            audioToSpeak = "你是中国人吗？"
-                        ),
-                        // 4. Soal 4: Pilih Terjemahan (你是老师吗？ -> Apakah kamu seorang guru?)
-                        Exercise(
-                            id = "u1_l3_p1_q4",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Pilih terjemahan yang benar",
-                            targetHanzi = "你 是 老师 吗？",
-                            targetPinyin = "Nǐ shì lǎoshī ma",
-                            options = listOf(
-                                "Apakah kamu seorang guru?",
-                                "Apakah kamu seorang murid?",
-                                "Apakah dia(L) seorang guru?"
-                            ),
-                            correctAnswer = "Apakah kamu seorang guru?",
-                            audioToSpeak = "你是老师吗？"
-                        ),
-                        // 5. Soal 5: Pilih Terjemahan Mandarin (Apakah Budi orang Tiongkok? -> 布迪是 中国 人吗？)
-                        Exercise(
-                            id = "u1_l3_p1_q5",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Pilih terjemahan yang benar",
-                            targetTranslation = "Apakah Budi orang Tiongkok?",
-                            options = listOf(
-                                "Bùdí shì Yìnní rén ma\n布迪 是 印尼 人 吗？",
-                                "Bùdí shì Zhōngguó rén ma\n布迪 是 中国 人 吗？",
-                                "Tā shì Zhōngguó rén ma\n他 是 中国 人 吗？",
-                                "Nǐ shì Zhōngguó rén ma\n你 是 中国 人 吗？"
-                            ),
-                            correctAnswer = "Bùdí shì Zhōngguó rén ma\n布迪 是 中国 人 吗？",
-                            audioToSpeak = "布迪是中国人吗？"
-                        ),
-                        // 6. Soal 6: Pilihan Gambar 2x2 (他 -> (pria) dia)
-                        Exercise(
-                            id = "u1_l3_p1_q6",
-                            type = ExerciseType.PICTURE_CHOICE,
-                            title = "Pilih gambar yang benar",
-                            targetHanzi = "他",
-                            targetPinyin = "tā",
-                            targetTranslation = "(pria) dia",
-                            correctAnswer = "(pria) dia",
-                            audioToSpeak = "他",
-                            pictureOptions = listOf(
-                                PictureOption("opt_saya", "saya", "我", R.drawable.ill_cartoon_saya, false),
-                                PictureOption("opt_murid", "murid", "学生", R.drawable.ill_cartoon_murid, false),
-                                PictureOption("opt_dia", "(pria) dia", "他", R.drawable.ill_cartoon_dia_pria, true),
-                                PictureOption("opt_kamu", "kamu", "你", R.drawable.ill_cartoon_kamu, false)
-                            )
-                        ),
-                        // 7. Soal 7: Pilih Terjemahan (他是 学生 吗？ -> Apakah dia(L) seorang murid?)
-                        Exercise(
-                            id = "u1_l3_p1_q7",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Pilih terjemahan yang benar",
-                            targetHanzi = "他 是 学生 吗？",
-                            targetPinyin = "Tā shì xuéshēng ma",
-                            options = listOf(
-                                "Apakah dia(L) seorang guru?",
-                                "Apakah dia(L) seorang murid?",
-                                "Apakah kamu seorang murid?"
-                            ),
-                            correctAnswer = "Apakah dia(L) seorang murid?",
-                            audioToSpeak = "他是学生吗？"
-                        ),
-                        // 8. Soal 8: Susun Kalimat Audio Imersif (你是中国人吗？)
-                        Exercise(
-                            id = "u1_l3_p1_q8",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Apa yang Anda dengar?",
-                            targetHanzi = "你 是 中国 人 吗？",
-                            targetPinyin = "Nǐ shì Zhōngguó rén ma?",
-                            targetTranslation = "Apakah kamu orang Tiongkok?",
-                            audioToSpeak = "你是中国人吗？",
-                            wordChips = listOf("你:nǐ", "印尼:Yìnní", "他:tā", "中国:Zhōngguó", "吗:ma", "我:wǒ", "叫:jiào"),
-                            correctAnswer = "你,中国,吗",
-                            isImmersiveSpeaker = true
-                        ),
-                        // 9. Soal 9: Pasangan Kartu (中国, 他, 你)
-                        Exercise(
-                            id = "u1_l3_p1_q9",
-                            type = ExerciseType.MATCH_PAIRS,
-                            title = "Ketuk pasangan yang sesuai",
-                            correctAnswer = "ALL_MATCHED",
-                            matchPairs = listOf(
-                                MatchPairItem("l3_p1_m1", "中国", "Zhōngguó", "(negara) Tiongkok"),
-                                MatchPairItem("l3_p1_m2", "他", "tā", "(pria) dia"),
-                                MatchPairItem("l3_p1_m3", "你", "nǐ", "kamu")
-                            )
-                        ),
-                        // 10. Soal 10: Lengkapi Terjemahan (Apakah kamu seorang murid? -> [你] 是 学生 [吗] ？)
-                        Exercise(
-                            id = "u1_l3_p1_q10",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Lengkapi terjemahan",
-                            targetTranslation = "Apakah kamu seorang murid?",
-                            targetHanzi = "你 是 学生 吗？",
-                            targetPinyin = "Nǐ shì xuéshēng ma?",
-                            audioToSpeak = "你是学生吗？",
-                            wordChips = listOf("叫:jiào", "人:rén", "你:nǐ", "他:tā", "吗:ma", "我:wǒ"),
-                            correctAnswer = "你,吗"
-                        )
-                    ),
-                    exercisesPart1 = listOf(
-                        // 1. Soal 1: Pilihan Gambar 2x2 (你 -> kamu)
-                        Exercise(
-                            id = "u1_l3_p1_q1",
-                            type = ExerciseType.PICTURE_CHOICE,
-                            title = "Pilih gambar yang benar",
-                            targetHanzi = "你",
-                            targetPinyin = "nǐ",
-                            targetTranslation = "kamu",
-                            correctAnswer = "kamu",
-                            audioToSpeak = "你",
-                            pictureOptions = listOf(
-                                PictureOption("opt_saya", "saya", "我", R.drawable.ill_cartoon_saya, false),
-                                PictureOption("opt_kamu", "kamu", "你", R.drawable.ill_cartoon_kamu, true),
-                                PictureOption("opt_murid", "murid", "学生", R.drawable.ill_cartoon_murid, false),
-                                PictureOption("opt_dia", "(pria) dia", "他", R.drawable.ill_cartoon_dia_pria, false)
-                            )
-                        ),
-                        // 2. Soal 2: Pilihan Gambar 1x2 (中国 -> (negara)\nTiongkok)
-                        Exercise(
-                            id = "u1_l3_p1_q2",
-                            type = ExerciseType.PICTURE_CHOICE,
-                            title = "Pilih gambar yang benar",
-                            targetHanzi = "中国",
-                            targetPinyin = "Zhōngguó",
-                            targetTranslation = "(negara)\nTiongkok",
-                            correctAnswer = "(negara)\nTiongkok",
-                            audioToSpeak = "中国",
-                            pictureOptions = listOf(
-                                PictureOption("opt_murid", "murid", "学生", R.drawable.ill_cartoon_murid, false),
-                                PictureOption("opt_china", "(negara)\nTiongkok", "中国", R.drawable.ill_cartoon_tiongkok, true)
-                            )
-                        ),
-                        // 3. Soal 3: Lengkapi Terjemahan Bahasa Indonesia (你是中国 人吗？ -> [Apakah] kamu orang Tiongkok?)
-                        Exercise(
-                            id = "u1_l3_p1_q3",
-                            type = ExerciseType.FILL_BLANK,
-                            title = "Lengkapi terjemahan",
-                            targetHanzi = "你 是 中国 人 吗？",
-                            targetPinyin = "Nǐ shì Zhōngguó rén ma",
-                            sentenceWithBlank = "________ kamu orang Tiongkok?",
-                            options = listOf("Jika", "Jadi", "Apakah"),
-                            correctAnswer = "Apakah",
-                            audioToSpeak = "你是中国人吗？"
-                        ),
-                        // 4. Soal 4: Pilih Terjemahan (你是老师吗？ -> Apakah kamu seorang guru?)
-                        Exercise(
-                            id = "u1_l3_p1_q4",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Pilih terjemahan yang benar",
-                            targetHanzi = "你 是 老师 吗？",
-                            targetPinyin = "Nǐ shì lǎoshī ma",
-                            options = listOf(
-                                "Apakah dia(L) seorang murid?",
-                                "Apakah kamu seorang guru?",
-                                "Apakah kamu seorang murid?",
-                                "Apakah Budi seorang guru?"
-                            ),
-                            correctAnswer = "Apakah kamu seorang guru?",
-                            audioToSpeak = "你是老师吗？"
-                        ),
-                        // 5. Soal 5: Pilih Terjemahan Mandarin (Apakah Budi orang Tiongkok? -> 布迪是 中国 人吗？)
-                        Exercise(
-                            id = "u1_l3_p1_q5",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Pilih terjemahan yang benar",
-                            targetTranslation = "Apakah Budi orang Tiongkok?",
-                            options = listOf(
-                                "Bùdí shì Yìnní rén ma\n布迪 是 印尼 人 吗？",
-                                "Bùdí shì Zhōngguó rén ma\n布迪 是 中国 人 吗？",
-                                "Wǒ shì Zhōngguó rén ma\n我 是 中国 人 吗？",
-                                "Bùdí shì lǎoshī ma\n布迪 是 老师 吗？"
-                            ),
-                            correctAnswer = "Bùdí shì Zhōngguó rén ma\n布迪 是 中国 人 吗？",
-                            audioToSpeak = "布迪中国人吗？"
-                        ),
-                        // 6. Soal 6: Pilihan Gambar 2x2 (他 -> (pria) dia)
-                        Exercise(
-                            id = "u1_l3_p1_q6",
-                            type = ExerciseType.PICTURE_CHOICE,
-                            title = "Pilih gambar yang benar",
-                            targetHanzi = "他",
-                            targetPinyin = "tā",
-                            targetTranslation = "(pria) dia",
-                            correctAnswer = "(pria) dia",
-                            audioToSpeak = "他",
-                            pictureOptions = listOf(
-                                PictureOption("opt_dia_pria", "(pria) dia", "他", R.drawable.ill_cartoon_dia_pria, true),
-                                PictureOption("opt_guru", "guru", "老师", R.drawable.ill_cartoon_guru, false),
-                                PictureOption("opt_murid", "murid", "学生", R.drawable.ill_cartoon_murid, false),
-                                PictureOption("opt_kamu", "kamu", "你", R.drawable.ill_cartoon_kamu, false)
-                            )
-                        ),
-                        // 7. Soal 7: Pilih Terjemahan (他是 学生 吗？ -> Apakah dia(L) seorang murid?)
-                        Exercise(
-                            id = "u1_l3_p1_q7",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Pilih terjemahan yang benar",
-                            targetHanzi = "他 是 学生 吗？",
-                            targetPinyin = "Tā shì xuéshēng ma",
-                            options = listOf(
-                                "Apakah dia(L) seorang guru?",
-                                "Apakah kamu seorang murid?",
-                                "Apakah dia(L) seorang murid?",
-                                "Apakah dia(L) orang Tiongkok?"
-                            ),
-                            correctAnswer = "Apakah dia(L) seorang murid?",
-                            audioToSpeak = "他是学生吗？"
-                        ),
-                        // 8. Soal 8: Susun Kalimat Audio Imersif (你是中国人吗？)
-                        Exercise(
-                            id = "u1_l3_p1_q8",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Apa yang Anda dengar?",
-                            targetHanzi = "你 是 中国 人 吗？",
-                            targetPinyin = "Nǐ shì Zhōngguó rén ma?",
-                            targetTranslation = "Apakah kamu orang Tiongkok?",
-                            audioToSpeak = "你是中国人吗？",
-                            wordChips = listOf("你:nǐ", "中国:Zhōngguó", "叫:jiào", "他:tā", "吗:ma", "我:wǒ", "印尼:Yìnní"),
-                            correctAnswer = "你,中国,吗",
-                            isImmersiveSpeaker = true
-                        ),
-                        // 9. Soal 9: Pasangan Kartu (中国, 他, 你)
-                        Exercise(
-                            id = "u1_l3_p1_q9",
-                            type = ExerciseType.MATCH_PAIRS,
-                            title = "Ketuk pasangan yang sesuai",
-                            correctAnswer = "ALL_MATCHED",
-                            matchPairs = listOf(
-                                MatchPairItem("l3_p1_m1", "中国", "Zhōngguó", "(negara) Tiongkok"),
-                                MatchPairItem("l3_p1_m2", "他", "tā", "(pria) dia"),
-                                MatchPairItem("l3_p1_m3", "你", "nǐ", "kamu")
-                            )
-                        ),
-                        // 10. Soal 10: Lengkapi Terjemahan (Apakah kamu seorang murid? -> [你] 是 学生 [吗] ？)
-                        Exercise(
-                            id = "u1_l3_p1_q10",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Lengkapi terjemahan",
-                            targetTranslation = "Apakah kamu seorang murid?",
-                            targetHanzi = "你 是 学生 吗？",
-                            targetPinyin = "Nǐ shì xuéshēng ma?",
-                            audioToSpeak = "你是学生吗？",
-                            wordChips = listOf("叫:jiào", "人:rén", "你:nǐ", "他:tā", "吗:ma", "我:wǒ"),
-                            correctAnswer = "你,吗"
-                        )
-                    ),
-                    exercisesPart2 = listOf(
-                        // 1. Soal 1: Lengkapi terjemahan (Wǒ bú shì xuéshēng / 我不是 学生 。 -> Saya [bukan] seorang murid.)
-                        Exercise(
-                            id = "u1_l3_p2_q1",
-                            type = ExerciseType.FILL_BLANK,
-                            title = "Lengkapi terjemahan",
-                            targetHanzi = "我 不 是 学生。",
-                            targetPinyin = "Wǒ bú shì xuéshēng",
-                            sentenceWithBlank = "Saya ________ seorang murid.",
-                            options = listOf("adalah", "bukan", "dulu"),
-                            correctAnswer = "bukan",
-                            audioToSpeak = "我不是学生。"
-                        ),
-                        // 2. Soal 2: Pilihan Gambar 2x2 (她 -> (perempuan) dia)
-                        Exercise(
-                            id = "u1_l3_p2_q2",
-                            type = ExerciseType.PICTURE_CHOICE,
-                            title = "Pilih gambar yang benar",
-                            targetHanzi = "她",
-                            targetPinyin = "tā",
-                            targetTranslation = "(perempuan)\ndia",
-                            correctAnswer = "(perempuan)\ndia",
-                            audioToSpeak = "她",
-                            pictureOptions = listOf(
-                                PictureOption("p2_q2_opt1", "saya", "我", R.drawable.ill_cartoon_saya, false),
-                                PictureOption("p2_q2_opt2", "(perempuan)\ndia", "她", R.drawable.ill_cartoon_dia_perempuan, true),
-                                PictureOption("p2_q2_opt3", "orang", "人", R.drawable.ill_cartoon_orang, false),
-                                PictureOption("p2_q2_opt4", "kamu", "你", R.drawable.ill_cartoon_kamu, false)
-                            )
-                        ),
-                        // 3. Soal 3: Pilih terjemahan (她不叫 王飞 。 -> Nama dia(P) bukan Wang Fei.)
-                        Exercise(
-                            id = "u1_l3_p2_q3",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Pilih terjemahan yang benar",
-                            targetHanzi = "她 不 叫 王飞。",
-                            targetPinyin = "Tā bú jiào WángFēi",
-                            options = listOf(
-                                "Dia(P) bukan seorang guru.",
-                                "Nama dia(L) bukan Budi.",
-                                "Dia(P) bukan seorang murid.",
-                                "Nama dia(P) bukan Wang Fei."
-                            ),
-                            correctAnswer = "Nama dia(P) bukan Wang Fei.",
-                            audioToSpeak = "她不叫王飞。"
-                        ),
-                        // 4. Soal 4: Pilihan Gambar 2x2 (医生 -> dokter)
-                        Exercise(
-                            id = "u1_l3_p2_q4",
-                            type = ExerciseType.PICTURE_CHOICE,
-                            title = "Pilih gambar yang benar",
-                            targetHanzi = "医生",
-                            targetPinyin = "yīshēng",
-                            targetTranslation = "dokter",
-                            correctAnswer = "dokter",
-                            audioToSpeak = "医生",
-                            pictureOptions = listOf(
-                                PictureOption("p2_q4_opt1", "kamu", "你", R.drawable.ill_cartoon_kamu, false),
-                                PictureOption("p2_q4_opt2", "dokter", "医生", R.drawable.ill_cartoon_dokter, true),
-                                PictureOption("p2_q4_opt3", "murid", "学生", R.drawable.ill_cartoon_murid, false),
-                                PictureOption("p2_q4_opt4", "guru", "老师", R.drawable.ill_cartoon_guru, false)
-                            )
-                        ),
-                        // 5. Soal 5: Apa yang Anda dengar? (我 [不] 是 [医生] 。)
-                        Exercise(
-                            id = "u1_l3_p2_q5",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Apa yang Anda dengar?",
-                            targetHanzi = "我 不 是 医生。",
-                            targetPinyin = "Wǒ bú shì yīshēng.",
-                            targetTranslation = "Saya bukan seorang dokter.",
-                            wordChips = listOf("叫:jiào", "不:bù", "学生:xuéshēng", "老师:lǎoshī", "人:rén", "医生:yīshēng"),
-                            correctAnswer = "不,医生",
-                            audioToSpeak = "我不是医生。",
-                            isImmersiveSpeaker = true,
-                            illustrationRes = 0
-                        ),
-                        // 6. Soal 6: Pilihan Gambar 2x2 (再见 -> sampai jumpa, selamat tinggal)
-                        Exercise(
-                            id = "u1_l3_p2_q6",
-                            type = ExerciseType.PICTURE_CHOICE,
-                            title = "Pilih gambar yang benar",
-                            targetHanzi = "再见",
-                            targetPinyin = "zàijiàn",
-                            targetTranslation = "sampai jumpa,\nselamat tinggal",
-                            correctAnswer = "sampai jumpa,\nselamat tinggal",
-                            audioToSpeak = "再见",
-                            pictureOptions = listOf(
-                                PictureOption("p2_q6_opt1", "halo", "你好", R.drawable.ill_cartoon_halo, false),
-                                PictureOption("p2_q6_opt2", "kamu", "你", R.drawable.ill_cartoon_kamu, false),
-                                PictureOption("p2_q6_opt3", "(negara)\nTiongkok", "中国", R.drawable.ill_cartoon_tiongkok, false),
-                                PictureOption("p2_q6_opt4", "sampai jumpa,\nselamat tinggal", "再见", R.drawable.ill_cartoon_sampai_jumpa, true)
-                            )
-                        ),
-                        // 7. Soal 7: Pilih Terjemahan (Dia(P) bukan seorang guru. -> 她不是 老师 。)
-                        Exercise(
-                            id = "u1_l3_p2_q7",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Pilih terjemahan yang benar",
-                            targetTranslation = "Dia(P) bukan seorang guru.",
-                            options = listOf(
-                                "Wǒ bú shì yīshēng\n我 不 是 医生。",
-                                "Tā bú jiào WángFēi\n她 不 叫 王飞。",
-                                "Tā bú shì lǎoshī\n她 不 是 老师。",
-                                "Wǒ bú shì xuéshēng\n我 不 是 学生。"
-                            ),
-                            correctAnswer = "Tā bú shì lǎoshī\n她 不 是 老师。",
-                            audioToSpeak = "她不是老师。"
-                        ),
-                        // 8. Soal 8: Pilih kata yang sesuai dengan gambar (Gambar Dokter -> yīshēng / 医生)
-                        Exercise(
-                            id = "u1_l3_p2_q8",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Pilih kata yang sesuai dengan gambar",
-                            illustrationRes = R.drawable.ill_cartoon_dokter,
-                            options = listOf(
-                                "bù\n不",
-                                "zàijiàn\n再见",
-                                "yīshēng\n医生",
-                                "Zhōngguó\n中国"
-                            ),
-                            correctAnswer = "yīshēng\n医生",
-                            audioToSpeak = "医生"
-                        ),
-                        // 9. Soal 9: Lengkapi Terjemahan (Dia(P) bukan orang Indonesia. -> [她] [不] 是 印度尼西亚 人 。)
-                        Exercise(
-                            id = "u1_l3_p2_q9",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Lengkapi terjemahan",
-                            targetTranslation = "Dia(P) bukan orang Indonesia.",
-                            targetHanzi = "她 不 是 印度尼西亚 人。",
-                            targetPinyin = "Tā bú shì Yìndùníxīyà rén.",
-                            audioToSpeak = "她不是印度尼西亚人。",
-                            wordChips = listOf("叫:jiào", "你:nǐ", "她:tā", "不:bù", "中国:Zhōngguó", "我:wǒ"),
-                            correctAnswer = "她,不"
-                        ),
-                        // 10. Soal 10: Pasangan Kartu (她, 不, 医生, 再见)
-                        Exercise(
-                            id = "u1_l3_p2_q10",
-                            type = ExerciseType.MATCH_PAIRS,
-                            title = "Ketuk pasangan yang sesuai",
-                            correctAnswer = "ALL_MATCHED",
-                            matchPairs = listOf(
-                                MatchPairItem("l3_p2_m1", "她", "tā", "(perempuan)\ndia"),
-                                MatchPairItem("l3_p2_m2", "不", "bù", "tidak, bukan"),
-                                MatchPairItem("l3_p2_m3", "医生", "yīshēng", "dokter"),
-                                MatchPairItem("l3_p2_m4", "再见", "zàijiàn", "sampai jumpa,\nselamat tinggal")
-                            )
-                        ),
-                        // 11. Soal 11: Pilih kata yang sesuai dengan gambar (Gambar Sampai Jumpa -> zàijiàn / 再见)
-                        Exercise(
-                            id = "u1_l3_p2_q11",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Pilih kata yang sesuai dengan gambar",
-                            illustrationRes = R.drawable.ill_cartoon_sampai_jumpa,
-                            options = listOf(
-                                "rén\n人",
-                                "zàijiàn\n再见",
-                                "Zhōngguó\n中国",
-                                "ma\n吗"
-                            ),
-                            correctAnswer = "zàijiàn\n再见",
-                            audioToSpeak = "再见"
-                        ),
-                        // 12. Soal 12: Pilih Terjemahan (她不叫 王飞 。 -> Nama dia(P) bukan Wang Fei.)
-                        Exercise(
-                            id = "u1_l3_p2_q12",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Pilih terjemahan yang benar",
-                            targetHanzi = "她 不 叫 王飞。",
-                            targetPinyin = "Tā bú jiào WángFēi",
-                            options = listOf(
-                                "Dia(P) bukan seorang murid.",
-                                "Dia(P) bukan seorang guru.",
-                                "Nama dia(P) bukan Wang Fei.",
-                                "Nama dia(L) bukan Budi."
-                            ),
-                            correctAnswer = "Nama dia(P) bukan Wang Fei.",
-                            audioToSpeak = "她不叫王飞。"
-                        )
-                    )
+                    exercises = bab1Stage3Part1Exercises,
+                    exercisesPart1 = bab1Stage3Part1Exercises,
+                    exercisesPart2 = bab1Stage3Part2Exercises
                 ),
                 Lesson(
                     id = "u1_l4",
-                    title = "Apakah kamu orang Tiongkok?",
-                    subtitle = "Latihan penguatan materi kewarganegaraan",
-                    grammarNote = "Latihan komprehensif kosakata dan pola kalimat tanya 吗.",
+                    title = "Dia & Kata Tanya",
+                    subtitle = "Kosakata 他, 吗",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 他, 吗.",
                     newWords = listOf(
-                        Word("w5_1", "中国", "Zhōngguó", "Tiongkok", "Nama negara", "你是中国人吗？", "Nǐ shì Zhōngguó rén ma?", "Apakah kamu orang Tiongkok?"),
-                        Word("w5_2", "学生", "xuéshēng", "Murid", "Profesi", "他是学生吗？", "Tā shì xuéshēng ma?", "Apakah dia seorang murid?")
+                        Word("w1_7", "他", "tā", "dia (laki-laki)", "Kosakata HSK 1", "他是我哥哥。", "Tā shì wǒ gēge", "Dia adalah kakak laki-laki saya.", hskLevel = 1),
+                        Word("w1_8", "吗", "ma", "apakah (partikel tanya)", "Kosakata HSK 1", "他是我哥哥。", "Tā shì wǒ gēge", "Dia adalah kakak laki-laki saya.", hskLevel = 1)
                     ),
-                    exercises = listOf(
-                        // 1. Soal 1: Lengkapi terjemahan (Apakah kamu seorang guru? -> [你] [是] 老师 [吗] ？)
-                        Exercise(
-                            id = "u1_l4_p1_q1",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Lengkapi terjemahan",
-                            targetTranslation = "Apakah kamu seorang guru?",
-                            targetHanzi = "你 是 老师 吗？",
-                            targetPinyin = "Nǐ shì lǎoshī ma?",
-                            audioToSpeak = "你是老师吗？",
-                            wordChips = listOf("你:nǐ", "他:tā", "叫:jiào", "我:wǒ", "是:shì", "吗:ma", "人:rén"),
-                            correctAnswer = "你,是,吗"
-                        ),
-                        // 2. Soal 2: Pilih terjemahan yang benar ((negara) Tiongkok -> Zhōngguó / 中国)
-                        Exercise(
-                            id = "u1_l4_p1_q2",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Pilih terjemahan yang benar",
-                            targetTranslation = "(negara) Tiongkok",
-                            options = listOf(
-                                "lǎoshī\n老师",
-                                "xuéshēng\n学生",
-                                "Yìnní\n印尼",
-                                "Zhōngguó\n中国"
-                            ),
-                            correctAnswer = "Zhōngguó\n中国",
-                            audioToSpeak = "中国"
-                        ),
-                        // 3. Soal 3: Apa yang Anda dengar? ([他] [是] 学生 [吗] ？)
-                        Exercise(
-                            id = "u1_l4_p1_q3",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Apa yang Anda dengar?",
-                            targetHanzi = "他 是 学生 吗？",
-                            targetPinyin = "Tā shì xuéshēng ma?",
-                            targetTranslation = "Apakah dia seorang murid?",
-                            wordChips = listOf("人:rén", "叫:jiào", "你:nǐ", "他:tā", "是:shì", "吗:ma"),
-                            correctAnswer = "他,是,吗",
-                            audioToSpeak = "他是学生吗？",
-                            isImmersiveSpeaker = true,
-                            illustrationRes = 0
-                        ),
-                        // 4. Soal 4: Selesaikan percakapan ([?] -> 他是印尼人。)
-                        Exercise(
-                            id = "u1_l4_p1_q4",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Selesaikan percakapan",
-                            dialogueBlankIsFirst = true,
-                            dialogueSpeakerText = "他是印尼人。",
-                            dialogueSpeakerPinyin = "Tā shì Yìnní rén",
-                            audioToSpeak = "他是印尼人。",
-                            options = listOf(
-                                "Bùdí shì Yìnní rén ma\n布迪 是 印尼 人 吗？",
-                                "Nǐ jiào Bùdí ma\n你 叫 布迪 吗？",
-                                "Bùdí shì lǎoshī ma\n布迪 是 老师 吗？"
-                            ),
-                            correctAnswer = "Bùdí shì Yìnní rén ma\n布迪 是 印尼 人 吗？"
-                        ),
-                        // 5. Soal 5: Pilih kalimat yang benar secara tata bahasa
-                        Exercise(
-                            id = "u1_l4_p1_q5",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Pilih kalimat yang benar secara tata bahasa",
-                            options = listOf(
-                                "Shì nǐ Zhōngguó rén ma\n是 你 中国 人 吗？",
-                                "Nǐ shì Zhōngguó rén ma\n你 是 中国 人 吗？"
-                            ),
-                            correctAnswer = "Nǐ shì Zhōngguó rén ma\n你 是 中国 人 吗？",
-                            audioToSpeak = "你是中国人吗？"
-                        ),
-                        // 6. Soal 6: Ketuk pasangan yang sesuai (中国, 你, audio-only 他)
-                        Exercise(
-                            id = "u1_l4_p1_q6",
-                            type = ExerciseType.MATCH_PAIRS,
-                            title = "Ketuk pasangan yang sesuai",
-                            correctAnswer = "ALL_MATCHED",
-                            matchPairs = listOf(
-                                MatchPairItem("l4_p1_m1", "中国", "Zhōngguó", "(negara) Tiongkok"),
-                                MatchPairItem("l4_p1_m2", "你", "nǐ", "kamu"),
-                                MatchPairItem("l4_p1_m3", "他", "tā", "(pria) dia", isAudioOnly = true, audioToSpeak = "他")
-                            )
-                        ),
-                        // 7. Soal 7: Selesaikan percakapan (A: 你是中国人吗？ -> B: 我是中国人。)
-                        Exercise(
-                            id = "u1_l4_p1_q7",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Selesaikan percakapan",
-                            dialogueBlankIsFirst = false,
-                            dialogueThumbnailRes = R.drawable.img_girl_in_car,
-                            dialogueSpeakerText = "你是中国人吗？",
-                            dialogueSpeakerPinyin = "Nǐ shì Zhōngguó rén ma",
-                            audioToSpeak = "你是中国人吗？",
-                            options = listOf(
-                                "Wǒ shì Zhōngguó rén\n我 是 中国 人。",
-                                "Wǒ shì lǎoshī\n我 是 老师。",
-                                "Tā jiào Wáng Fēi\n他 叫 王 飞。"
-                            ),
-                            correctAnswer = "Wǒ shì Zhōngguó rén\n我 是 中国 人。"
-                        ),
-                        // 8. Soal 8: Terjemahkan kalimat ini (Apakah kamu seorang murid? -> 你是学生吗？)
-                        Exercise(
-                            id = "u1_l4_p1_q8",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Terjemahkan kalimat ini",
-                            targetTranslation = "Apakah kamu seorang murid?",
-                            targetHanzi = "你 是 学生 吗？",
-                            targetPinyin = "Nǐ shì xuéshēng ma?",
-                            audioToSpeak = "你是学生吗？",
-                            wordChips = listOf("是:shì", "我:wǒ", "吗:ma", "学生:xuéshēng", "你:nǐ", "人:rén", "叫:jiào"),
-                            correctAnswer = "你,是,学生,吗"
-                        )
-                    ),
-                    exercisesPart1 = listOf(
-                        // 1. Soal 1: Lengkapi terjemahan (Apakah kamu seorang guru? -> [你] [是] 老师 [吗] ？)
-                        Exercise(
-                            id = "u1_l4_p1_q1",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Lengkapi terjemahan",
-                            targetTranslation = "Apakah kamu seorang guru?",
-                            targetHanzi = "你 是 老师 吗？",
-                            targetPinyin = "Nǐ shì lǎoshī ma?",
-                            audioToSpeak = "你是老师吗？",
-                            wordChips = listOf("你:nǐ", "他:tā", "叫:jiào", "我:wǒ", "是:shì", "吗:ma", "人:rén"),
-                            correctAnswer = "你,是,吗"
-                        ),
-                        // 2. Soal 2: Pilih terjemahan yang benar ((negara) Tiongkok -> Zhōngguó / 中国)
-                        Exercise(
-                            id = "u1_l4_p1_q2",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Pilih terjemahan yang benar",
-                            targetTranslation = "(negara) Tiongkok",
-                            options = listOf(
-                                "lǎoshī\n老师",
-                                "xuéshēng\n学生",
-                                "Yìnní\n印尼",
-                                "Zhōngguó\n中国"
-                            ),
-                            correctAnswer = "Zhōngguó\n中国",
-                            audioToSpeak = "中国"
-                        ),
-                        // 3. Soal 3: Apa yang Anda dengar? ([他] [是] 学生 [吗] ？)
-                        Exercise(
-                            id = "u1_l4_p1_q3",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Apa yang Anda dengar?",
-                            targetHanzi = "他 是 学生 吗？",
-                            targetPinyin = "Tā shì xuéshēng ma?",
-                            targetTranslation = "Apakah dia seorang murid?",
-                            wordChips = listOf("人:rén", "叫:jiào", "你:nǐ", "他:tā", "是:shì", "吗:ma"),
-                            correctAnswer = "他,是,吗",
-                            audioToSpeak = "他是学生吗？",
-                            isImmersiveSpeaker = true,
-                            illustrationRes = 0
-                        ),
-                        // 4. Soal 4: Selesaikan percakapan ([?] -> 他是印尼人。)
-                        Exercise(
-                            id = "u1_l4_p1_q4",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Selesaikan percakapan",
-                            dialogueBlankIsFirst = true,
-                            dialogueSpeakerText = "他是印尼人。",
-                            dialogueSpeakerPinyin = "Tā shì Yìnní rén",
-                            audioToSpeak = "他是印尼人。",
-                            options = listOf(
-                                "Bùdí shì Yìnní rén ma\n布迪 是 印尼 人 吗？",
-                                "Nǐ jiào Bùdí ma\n你 叫 布迪 吗？",
-                                "Bùdí shì lǎoshī ma\n布迪 是 老师 吗？"
-                            ),
-                            correctAnswer = "Bùdí shì Yìnní rén ma\n布迪 是 印尼 人 吗？"
-                        ),
-                        // 5. Soal 5: Pilih kalimat yang benar secara tata bahasa
-                        Exercise(
-                            id = "u1_l4_p1_q5",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Pilih kalimat yang benar secara tata bahasa",
-                            options = listOf(
-                                "Shì nǐ Zhōngguó rén ma\n是 你 中国 人 吗？",
-                                "Nǐ shì Zhōngguó rén ma\n你 是 中国 人 吗？"
-                            ),
-                            correctAnswer = "Nǐ shì Zhōngguó rén ma\n你 是 中国 人 吗？",
-                            audioToSpeak = "你是中国人吗？"
-                        ),
-                        // 6. Soal 6: Ketuk pasangan yang sesuai (中国, 你, audio-only 他)
-                        Exercise(
-                            id = "u1_l4_p1_q6",
-                            type = ExerciseType.MATCH_PAIRS,
-                            title = "Ketuk pasangan yang sesuai",
-                            correctAnswer = "ALL_MATCHED",
-                            matchPairs = listOf(
-                                MatchPairItem("l4_p1_m1", "中国", "Zhōngguó", "(negara) Tiongkok"),
-                                MatchPairItem("l4_p1_m2", "你", "nǐ", "kamu"),
-                                MatchPairItem("l4_p1_m3", "他", "tā", "(pria) dia", isAudioOnly = true, audioToSpeak = "他")
-                            )
-                        ),
-                        // 7. Soal 7: Selesaikan percakapan (A: 你是中国人吗？ -> B: 我是中国人。)
-                        Exercise(
-                            id = "u1_l4_p1_q7",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Selesaikan percakapan",
-                            dialogueBlankIsFirst = false,
-                            dialogueThumbnailRes = R.drawable.img_girl_in_car,
-                            dialogueSpeakerText = "你是中国人吗？",
-                            dialogueSpeakerPinyin = "Nǐ shì Zhōngguó rén ma",
-                            audioToSpeak = "你是中国人吗？",
-                            options = listOf(
-                                "Wǒ shì Zhōngguó rén\n我 是 中国 人。",
-                                "Wǒ shì lǎoshī\n我 是 老师。",
-                                "Tā jiào Wáng Fēi\n他 叫 王 飞。"
-                            ),
-                            correctAnswer = "Wǒ shì Zhōngguó rén\n我 是 中国 人。"
-                        ),
-                        // 8. Soal 8: Terjemahkan kalimat ini (Apakah kamu seorang murid? -> 你是学生吗？)
-                        Exercise(
-                            id = "u1_l4_p1_q8",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Terjemahkan kalimat ini",
-                            targetTranslation = "Apakah kamu seorang murid?",
-                            targetHanzi = "你 是 学生 吗？",
-                            targetPinyin = "Nǐ shì xuéshēng ma?",
-                            audioToSpeak = "你是学生吗？",
-                            wordChips = listOf("是:shì", "我:wǒ", "吗:ma", "学生:xuéshēng", "你:nǐ", "人:rén", "叫:jiào"),
-                            correctAnswer = "你,是,学生,吗"
-                        )
-                    ),
-                    exercisesPart2 = listOf(
-                        // 1. Soal 1: Selesaikan percakapan (Tā jiào WángFēi ma / 她叫 王飞 吗？ -> 她不叫王飞。)
-                        Exercise(
-                            id = "u1_l4_p2_q1",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Selesaikan percakapan",
-                            dialogueBlankIsFirst = false,
-                            dialogueSpeakerText = "她叫 王飞 吗？",
-                            dialogueSpeakerPinyin = "Tā jiào WángFēi ma",
-                            audioToSpeak = "她叫王飞吗？",
-                            options = listOf(
-                                "Tā bú shì yīshēng\n她 不 是 医生。",
-                                "Tā bú jiào WángFēi\n她 不 叫 王飞。",
-                                "WángFēi bú shì Zhōngguó rén\n王飞 不 是 中国 人。"
-                            ),
-                            correctAnswer = "Tā bú jiào WángFēi\n她 不 叫 王飞。"
-                        ),
-                        // 2. Soal 2: Lengkapi terjemahan (Sampai jumpa, Wang Fei. -> 王飞，[再见] 。)
-                        Exercise(
-                            id = "u1_l4_p2_q2",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Lengkapi terjemahan",
-                            targetTranslation = "Sampai jumpa, Wang Fei.",
-                            targetHanzi = "王飞， 再见。",
-                            targetPinyin = "WángFēi, zàijiàn.",
-                            audioToSpeak = "王飞，再见。",
-                            wordChips = listOf("再见:zàijiàn", "你好:nǐhǎo", "你:nǐ", "中国:Zhōngguó"),
-                            correctAnswer = "再见"
-                        ),
-                        // 3. Soal 3: Apa yang Anda dengar? (couple background -> [她] [不] [是] [中国] [人] 。)
-                        Exercise(
-                            id = "u1_l4_p2_q3",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Apa yang Anda dengar?",
-                            isImmersiveSpeaker = true,
-                            illustrationRes = 0,
-                            targetHanzi = "她 不 是 中国 人。",
-                            targetPinyin = "Tā bú shì Zhōngguó rén.",
-                            targetTranslation = "Dia bukan orang Tiongkok.",
-                            wordChips = listOf("叫:jiào", "我:wǒ", "你:nǐ", "她:tā", "不:bú", "是:shì", "中国:Zhōngguó", "人:rén"),
-                            correctAnswer = "她,不,是,中国,人",
-                            audioToSpeak = "她不是中国人。"
-                        ),
-                        // 4. Soal 4: Lengkapi terjemahan (Dia(P) bukan seorang murid. -> [她] [不] [是] 学生 。)
-                        Exercise(
-                            id = "u1_l4_p2_q4",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Lengkapi terjemahan",
-                            targetTranslation = "Dia(P) bukan seorang murid.",
-                            targetHanzi = "她 不 是 学生。",
-                            targetPinyin = "Tā bú shì xuéshēng.",
-                            audioToSpeak = "她不是学生。",
-                            wordChips = listOf("我:wǒ", "你:nǐ", "她:tā", "是:shì", "不:bú", "人:rén", "叫:jiào"),
-                            correctAnswer = "她,不,是"
-                        ),
-                        // 5. Soal 5: Pilih kalimat yang benar secara tata bahasa
-                        Exercise(
-                            id = "u1_l4_p2_q5",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Pilih kalimat yang benar secara tata bahasa",
-                            options = listOf(
-                                "Tā bú jiào WángFēi\n她 不 叫 王飞。",
-                                "Tā jiào bù WángFēi\n她 叫 不 王飞。",
-                                "Tā bù WángFēi\n她 不 王飞。"
-                            ),
-                            correctAnswer = "Tā bú jiào WángFēi\n她 不 叫 王飞。",
-                            audioToSpeak = "她不叫王飞。"
-                        ),
-                        // 6. Soal 6: Ketuk pasangan yang sesuai (不, 医生, 再见, audio-only 她)
-                        Exercise(
-                            id = "u1_l4_p2_q6",
-                            type = ExerciseType.MATCH_PAIRS,
-                            title = "Ketuk pasangan yang sesuai",
-                            correctAnswer = "ALL_MATCHED",
-                            matchPairs = listOf(
-                                MatchPairItem("l4_p2_m1", "不", "bù", "tidak, bukan"),
-                                MatchPairItem("l4_p2_m2", "医生", "yīshēng", "dokter"),
-                                MatchPairItem("l4_p2_m3", "再见", "zàijiàn", "sampai jumpa,\nselamat tinggal"),
-                                MatchPairItem("l4_p2_m4", "她", "tā", "(perempuan) dia", isAudioOnly = true, audioToSpeak = "她")
-                            )
-                        ),
-                        // 7. Soal 7: Dengarkan kalimat dan pilih terjemahan yang benar (Video woman teacher laptop -> Saya bukan seorang guru.)
-                        Exercise(
-                            id = "u1_l4_p2_q7",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Dengarkan kalimat dan pilih terjemahan yang benar",
-                            illustrationRes = R.drawable.img_girl_laptop_teacher,
-                            options = listOf(
-                                "Saya bukan seorang murid.",
-                                "Saya bukan seorang guru."
-                            ),
-                            correctAnswer = "Saya bukan seorang guru.",
-                            audioToSpeak = "我不是老师。"
-                        ),
-                        // 8. Soal 8: Terjemahkan kalimat ini (Saya bukan seorang dokter. -> 我不是医生。)
-                        Exercise(
-                            id = "u1_l4_p2_q8",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Terjemahkan kalimat ini",
-                            targetTranslation = "Saya bukan seorang dokter.",
-                            targetHanzi = "我 不 是 医生。",
-                            targetPinyin = "Wǒ bú shì yīshēng.",
-                            audioToSpeak = "我不是医生。",
-                            wordChips = listOf("医生:yīshēng", "不:bú", "人:rén", "叫:jiào", "老师:lǎoshī", "是:shì", "我:wǒ"),
-                            correctAnswer = "我,不,是,医生"
-                        )
-                    ),
-                    exercisesPart3 = listOf(
-                        // 1. Soal 1: Apa yang Anda dengar? (布迪是老师。)
-                        Exercise(
-                            id = "u1_l2_p3_q1",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Apa yang Anda dengar?",
-                            targetHanzi = "布迪 是 老师。",
-                            targetPinyin = "Bùdí shì lǎoshī.",
-                            targetTranslation = "Budi adalah seorang guru.",
-                            illustrationRes = 0,
-                            staticTrailingText = "。",
-                            wordChips = listOf("布迪:Bùdí", "是:shì", "老师:lǎoshī", "我:wǒ", "学生:xuéshēng"),
-                            correctAnswer = "布迪,是,老师",
-                            audioToSpeak = "布迪是老师。"
-                        ),
-                        // 2. Soal 2: Lengkapi kalimat (我叫王飞。)
-                        Exercise(
-                            id = "u1_l2_p3_q2",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Lengkapi kalimat",
-                            targetHanzi = "我 叫 王飞。",
-                            targetPinyin = "Wǒ jiào WángFēi.",
-                            targetTranslation = "Nama saya Wang Fei.",
-                            illustrationRes = R.drawable.img_wang_fei_girl,
-                            staticTrailingText = "。",
-                            wordChips = listOf("叫:jiào", "王飞:WángFēi", "我:wǒ"),
-                            correctAnswer = "我,叫,王飞",
-                            audioToSpeak = "我叫王飞。"
-                        ),
-                        // 3. Soal 3: Apa yang Anda dengar? (我是学生。)
-                        Exercise(
-                            id = "u1_l2_p3_q3",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Apa yang Anda dengar?",
-                            targetHanzi = "我 是 学生。",
-                            targetPinyin = "Wǒ shì xuéshēng.",
-                            targetTranslation = "Saya adalah seorang murid.",
-                            illustrationRes = 0,
-                            staticTrailingText = "。",
-                            wordChips = listOf("我:wǒ", "是:shì", "学生:xuéshēng", "老师:lǎoshī", "你好:nǐhǎo"),
-                            correctAnswer = "我,是,学生",
-                            audioToSpeak = "我是学生。"
-                        ),
-                        // 4. Soal 4: Lengkapi kalimat (你好，我叫布迪。)
-                        Exercise(
-                            id = "u1_l2_p3_q4",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Lengkapi kalimat",
-                            targetHanzi = "你好， 我 叫 布迪。",
-                            targetPinyin = "Nǐhǎo, wǒ jiào Bùdí.",
-                            targetTranslation = "Halo, nama saya Budi.",
-                            illustrationRes = R.drawable.img_budi_waving,
-                            hasCommaAfterSlot1 = true,
-                            staticTrailingText = "布迪 。",
-                            staticTrailingPinyin = "Bùdí",
-                            wordChips = listOf("我:wǒ", "叫:jiào", "你好:nǐhǎo"),
-                            correctAnswer = "你好,我,叫",
-                            audioToSpeak = "你好，我叫布迪。"
-                        ),
-                        // 5. Soal 5: Buat kalimat berdasarkan gambar (我是印度尼西亚人。)
-                        Exercise(
-                            id = "u1_l2_p3_q5",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Buat kalimat menggunakan semua kata berdasarkan gambar",
-                            targetHanzi = "我 是 印度尼西亚 人。",
-                            targetPinyin = "Wǒ shì Yìndùníxīyà rén.",
-                            targetTranslation = "Saya adalah orang Indonesia.",
-                            illustrationRes = R.drawable.img_indonesia_man,
-                            wordChips = listOf("人:rén", "是:shì", "我:wǒ", "印度尼西亚:Yìndùníxīyà"),
-                            correctAnswer = "我,是,印度尼西亚,人",
-                            audioToSpeak = "我是印度尼西亚人。"
-                        ),
-                        // 6. Soal 6: Buat kalimat berdasarkan gambar (我是老师。)
-                        Exercise(
-                            id = "u1_l2_p3_q6",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Buat kalimat menggunakan semua kata berdasarkan gambar",
-                            targetHanzi = "我 是 老师。",
-                            targetPinyin = "Wǒ shì lǎoshī.",
-                            targetTranslation = "Saya adalah seorang guru.",
-                            illustrationRes = R.drawable.img_teacher_glasses,
-                            wordChips = listOf("是:shì", "我:wǒ", "老师:lǎoshī"),
-                            correctAnswer = "我,是,老师",
-                            audioToSpeak = "我是老师。"
-                        )
-                    )
-                ),
-                Lesson(
-                    id = "u1_l3",
-                    title = "Apakah kamu orang Tiongkok?",
-                    subtitle = "Kewarganegaraan & Partikel Tanya 吗",
-                    grammarNote = "Partikel tanya '吗' (ma) diletakkan di akhir kalimat deklaratif untuk mengubahnya menjadi kalimat tanya ya/tidak.",
-                    newWords = listOf(
-                        Word("w4_1", "你", "nǐ", "Kamu / Anda", "Kata ganti orang kedua", "你是老师吗？", "Nǐ shì lǎoshī ma?", "Apakah kamu seorang guru?"),
-                        Word("w4_2", "中国", "Zhōngguó", "(negara) Tiongkok", "Nama negara", "我是中国人。", "Wǒ shì Zhōngguó rén.", "Saya orang Tiongkok."),
-                        Word("w4_3", "他", "tā", "(pria) dia", "Kata ganti orang ketiga pria", "他是学生吗？", "Tā shì xuéshēng ma?", "Apakah dia seorang murid?"),
-                        Word("w4_4", "吗", "ma", "Apakah (partikel tanya)", "Partikel tanya kalimat", "你是印尼人吗？", "Nǐ shì Yìnní rén ma?", "Apakah kamu orang Indonesia?"),
-                        Word("w4_5", "她", "tā", "(perempuan) dia", "Kata ganti orang ketiga perempuan", "她不是老师。", "Tā bú shì lǎoshī.", "Dia bukan seorang guru."),
-                        Word("w4_6", "不", "bù", "Tidak / bukan", "Kata ingkar kalimat", "我不是医生。", "Wǒ bú shì yīshēng.", "Saya bukan seorang dokter."),
-                        Word("w4_7", "医生", "yīshēng", "Dokter", "Kata benda profesi", "她是医生。", "Tā shì yīshēng.", "Dia seorang dokter."),
-                        Word("w4_8", "再见", "zàijiàn", "Sampai jumpa", "Ucapan perpisahan", "再见！", "Zàijiàn!", "Sampai jumpa!")
-                    ),
-                    exercises = listOf(
-                        // 1. Soal 1: Pilihan Gambar 2x2 (你 -> kamu)
-                        Exercise(
-                            id = "u1_l3_p1_q1",
-                            type = ExerciseType.PICTURE_CHOICE,
-                            title = "Pilih gambar yang benar",
-                            targetHanzi = "你",
-                            targetPinyin = "nǐ",
-                            targetTranslation = "kamu",
-                            correctAnswer = "kamu",
-                            audioToSpeak = "你",
-                            pictureOptions = listOf(
-                                PictureOption("opt_saya", "saya", "我", R.drawable.ill_cartoon_saya, false),
-                                PictureOption("opt_kamu", "kamu", "你", R.drawable.ill_cartoon_kamu, true),
-                                PictureOption("opt_murid", "murid", "学生", R.drawable.ill_cartoon_murid, false),
-                                PictureOption("opt_dia", "(pria) dia", "他", R.drawable.ill_cartoon_dia_pria, false)
-                            )
-                        ),
-                        // 2. Soal 2: Pilihan Gambar 1x2 (中国 -> (negara)\nTiongkok)
-                        Exercise(
-                            id = "u1_l3_p1_q2",
-                            type = ExerciseType.PICTURE_CHOICE,
-                            title = "Pilih gambar yang benar",
-                            targetHanzi = "中国",
-                            targetPinyin = "Zhōngguó",
-                            targetTranslation = "(negara)\nTiongkok",
-                            correctAnswer = "(negara)\nTiongkok",
-                            audioToSpeak = "中国",
-                            pictureOptions = listOf(
-                                PictureOption("opt_murid", "murid", "学生", R.drawable.ill_cartoon_murid, false),
-                                PictureOption("opt_china", "(negara)\nTiongkok", "中国", R.drawable.ill_cartoon_tiongkok, true)
-                            )
-                        ),
-                        // 3. Soal 3: Lengkapi Terjemahan Bahasa Indonesia (你是中国 人吗？ -> [Apakah] kamu orang Tiongkok?)
-                        Exercise(
-                            id = "u1_l3_p1_q3",
-                            type = ExerciseType.FILL_BLANK,
-                            title = "Lengkapi terjemahan",
-                            targetHanzi = "你 是 中国 人 吗？",
-                            targetPinyin = "Nǐ shì Zhōngguó rén ma",
-                            sentenceWithBlank = "________ kamu orang Tiongkok?",
-                            options = listOf("Jika", "Jadi", "Apakah"),
-                            correctAnswer = "Apakah",
-                            audioToSpeak = "你是中国人吗？"
-                        ),
-                        // 4. Soal 4: Pilih Terjemahan (你是老师吗？ -> Apakah kamu seorang guru?)
-                        Exercise(
-                            id = "u1_l3_p1_q4",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Pilih terjemahan yang benar",
-                            targetHanzi = "你 是 老师 吗？",
-                            targetPinyin = "Nǐ shì lǎoshī ma",
-                            options = listOf(
-                                "Apakah kamu seorang guru?",
-                                "Apakah kamu seorang murid?",
-                                "Apakah dia(L) seorang guru?"
-                            ),
-                            correctAnswer = "Apakah kamu seorang guru?",
-                            audioToSpeak = "你是老师吗？"
-                        ),
-                        // 5. Soal 5: Pilih Terjemahan Mandarin (Apakah Budi orang Tiongkok? -> 布迪是 中国 人吗？)
-                        Exercise(
-                            id = "u1_l3_p1_q5",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Pilih terjemahan yang benar",
-                            targetTranslation = "Apakah Budi orang Tiongkok?",
-                            options = listOf(
-                                "Bùdí shì Yìnní rén ma\n布迪 是 印尼 人 吗？",
-                                "Bùdí shì Zhōngguó rén ma\n布迪 是 中国 人 吗？",
-                                "Tā shì Zhōngguó rén ma\n他 是 中国 人 吗？",
-                                "Nǐ shì Zhōngguó rén ma\n你 是 中国 人 吗？"
-                            ),
-                            correctAnswer = "Bùdí shì Zhōngguó rén ma\n布迪 是 中国 人 吗？",
-                            audioToSpeak = "布迪是中国人吗？"
-                        ),
-                        // 6. Soal 6: Pilihan Gambar 2x2 (他 -> (pria) dia)
-                        Exercise(
-                            id = "u1_l3_p1_q6",
-                            type = ExerciseType.PICTURE_CHOICE,
-                            title = "Pilih gambar yang benar",
-                            targetHanzi = "他",
-                            targetPinyin = "tā",
-                            targetTranslation = "(pria) dia",
-                            correctAnswer = "(pria) dia",
-                            audioToSpeak = "他",
-                            pictureOptions = listOf(
-                                PictureOption("opt_saya", "saya", "我", R.drawable.ill_cartoon_saya, false),
-                                PictureOption("opt_murid", "murid", "学生", R.drawable.ill_cartoon_murid, false),
-                                PictureOption("opt_dia", "(pria) dia", "他", R.drawable.ill_cartoon_dia_pria, true),
-                                PictureOption("opt_kamu", "kamu", "你", R.drawable.ill_cartoon_kamu, false)
-                            )
-                        ),
-                        // 7. Soal 7: Pilih Terjemahan (他是 学生 吗？ -> Apakah dia(L) seorang murid?)
-                        Exercise(
-                            id = "u1_l3_p1_q7",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Pilih terjemahan yang benar",
-                            targetHanzi = "他 是 学生 吗？",
-                            targetPinyin = "Tā shì xuéshēng ma",
-                            options = listOf(
-                                "Apakah dia(L) seorang guru?",
-                                "Apakah dia(L) seorang murid?",
-                                "Apakah kamu seorang murid?"
-                            ),
-                            correctAnswer = "Apakah dia(L) seorang murid?",
-                            audioToSpeak = "他是学生吗？"
-                        ),
-                        // 8. Soal 8: Susun Kalimat Audio Imersif (你是中国人吗？)
-                        Exercise(
-                            id = "u1_l3_p1_q8",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Apa yang Anda dengar?",
-                            targetHanzi = "你 是 中国 人 吗？",
-                            targetPinyin = "Nǐ shì Zhōngguó rén ma?",
-                            targetTranslation = "Apakah kamu orang Tiongkok?",
-                            audioToSpeak = "你是中国人吗？",
-                            wordChips = listOf("你:nǐ", "印尼:Yìnní", "他:tā", "中国:Zhōngguó", "吗:ma", "我:wǒ", "叫:jiào"),
-                            correctAnswer = "你,中国,吗",
-                            isImmersiveSpeaker = true
-                        ),
-                        // 9. Soal 9: Pasangan Kartu (中国, 他, 你)
-                        Exercise(
-                            id = "u1_l3_p1_q9",
-                            type = ExerciseType.MATCH_PAIRS,
-                            title = "Ketuk pasangan yang sesuai",
-                            correctAnswer = "ALL_MATCHED",
-                            matchPairs = listOf(
-                                MatchPairItem("l3_p1_m1", "中国", "Zhōngguó", "(negara) Tiongkok"),
-                                MatchPairItem("l3_p1_m2", "他", "tā", "(pria) dia"),
-                                MatchPairItem("l3_p1_m3", "你", "nǐ", "kamu")
-                            )
-                        ),
-                        // 10. Soal 10: Lengkapi Terjemahan (Apakah kamu seorang murid? -> [你] 是 学生 [吗] ？)
-                        Exercise(
-                            id = "u1_l3_p1_q10",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Lengkapi terjemahan",
-                            targetTranslation = "Apakah kamu seorang murid?",
-                            targetHanzi = "你 是 学生 吗？",
-                            targetPinyin = "Nǐ shì xuéshēng ma?",
-                            audioToSpeak = "你是学生吗？",
-                            wordChips = listOf("叫:jiào", "人:rén", "你:nǐ", "他:tā", "吗:ma", "我:wǒ"),
-                            correctAnswer = "你,吗"
-                        )
-                    ),
-                    exercisesPart1 = listOf(
-                        // 1. Soal 1: Pilihan Gambar 2x2 (你 -> kamu)
-                        Exercise(
-                            id = "u1_l3_p1_q1",
-                            type = ExerciseType.PICTURE_CHOICE,
-                            title = "Pilih gambar yang benar",
-                            targetHanzi = "你",
-                            targetPinyin = "nǐ",
-                            targetTranslation = "kamu",
-                            correctAnswer = "kamu",
-                            audioToSpeak = "你",
-                            pictureOptions = listOf(
-                                PictureOption("opt_saya", "saya", "我", R.drawable.ill_cartoon_saya, false),
-                                PictureOption("opt_kamu", "kamu", "你", R.drawable.ill_cartoon_kamu, true),
-                                PictureOption("opt_murid", "murid", "学生", R.drawable.ill_cartoon_murid, false),
-                                PictureOption("opt_dia", "(pria) dia", "他", R.drawable.ill_cartoon_dia_pria, false)
-                            )
-                        ),
-                        // 2. Soal 2: Pilihan Gambar 1x2 (中国 -> (negara)\nTiongkok)
-                        Exercise(
-                            id = "u1_l3_p1_q2",
-                            type = ExerciseType.PICTURE_CHOICE,
-                            title = "Pilih gambar yang benar",
-                            targetHanzi = "中国",
-                            targetPinyin = "Zhōngguó",
-                            targetTranslation = "(negara)\nTiongkok",
-                            correctAnswer = "(negara)\nTiongkok",
-                            audioToSpeak = "中国",
-                            pictureOptions = listOf(
-                                PictureOption("opt_murid", "murid", "学生", R.drawable.ill_cartoon_murid, false),
-                                PictureOption("opt_china", "(negara)\nTiongkok", "中国", R.drawable.ill_cartoon_tiongkok, true)
-                            )
-                        ),
-                        // 3. Soal 3: Lengkapi Terjemahan Bahasa Indonesia (你是中国 人吗？ -> [Apakah] kamu orang Tiongkok?)
-                        Exercise(
-                            id = "u1_l3_p1_q3",
-                            type = ExerciseType.FILL_BLANK,
-                            title = "Lengkapi terjemahan",
-                            targetHanzi = "你 是 中国 人 吗？",
-                            targetPinyin = "Nǐ shì Zhōngguó rén ma",
-                            sentenceWithBlank = "________ kamu orang Tiongkok?",
-                            options = listOf("Jika", "Jadi", "Apakah"),
-                            correctAnswer = "Apakah",
-                            audioToSpeak = "你是中国人吗？"
-                        ),
-                        // 4. Soal 4: Pilih Terjemahan (你是老师吗？ -> Apakah kamu seorang guru?)
-                        Exercise(
-                            id = "u1_l3_p1_q4",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Pilih terjemahan yang benar",
-                            targetHanzi = "你 是 老师 吗？",
-                            targetPinyin = "Nǐ shì lǎoshī ma",
-                            options = listOf(
-                                "Apakah dia(L) seorang murid?",
-                                "Apakah kamu seorang guru?",
-                                "Apakah kamu seorang murid?",
-                                "Apakah Budi seorang guru?"
-                            ),
-                            correctAnswer = "Apakah kamu seorang guru?",
-                            audioToSpeak = "你是老师吗？"
-                        ),
-                        // 5. Soal 5: Pilih Terjemahan Mandarin (Apakah Budi orang Tiongkok? -> 布迪是 中国 人吗？)
-                        Exercise(
-                            id = "u1_l3_p1_q5",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Pilih terjemahan yang benar",
-                            targetTranslation = "Apakah Budi orang Tiongkok?",
-                            options = listOf(
-                                "Bùdí shì Yìnní rén ma\n布迪 是 印尼 人 吗？",
-                                "Bùdí shì Zhōngguó rén ma\n布迪 是 中国 人 吗？",
-                                "Wǒ shì Zhōngguó rén ma\n我 是 中国 人 吗？",
-                                "Bùdí shì lǎoshī ma\n布迪 是 老师 吗？"
-                            ),
-                            correctAnswer = "Bùdí shì Zhōngguó rén ma\n布迪 是 中国 人 吗？",
-                            audioToSpeak = "布迪中国人吗？"
-                        ),
-                        // 6. Soal 6: Pilihan Gambar 2x2 (他 -> (pria) dia)
-                        Exercise(
-                            id = "u1_l3_p1_q6",
-                            type = ExerciseType.PICTURE_CHOICE,
-                            title = "Pilih gambar yang benar",
-                            targetHanzi = "他",
-                            targetPinyin = "tā",
-                            targetTranslation = "(pria) dia",
-                            correctAnswer = "(pria) dia",
-                            audioToSpeak = "他",
-                            pictureOptions = listOf(
-                                PictureOption("opt_dia_pria", "(pria) dia", "他", R.drawable.ill_cartoon_dia_pria, true),
-                                PictureOption("opt_guru", "guru", "老师", R.drawable.ill_cartoon_guru, false),
-                                PictureOption("opt_murid", "murid", "学生", R.drawable.ill_cartoon_murid, false),
-                                PictureOption("opt_kamu", "kamu", "你", R.drawable.ill_cartoon_kamu, false)
-                            )
-                        ),
-                        // 7. Soal 7: Pilih Terjemahan (他是 学生 吗？ -> Apakah dia(L) seorang murid?)
-                        Exercise(
-                            id = "u1_l3_p1_q7",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Pilih terjemahan yang benar",
-                            targetHanzi = "他 是 学生 吗？",
-                            targetPinyin = "Tā shì xuéshēng ma",
-                            options = listOf(
-                                "Apakah dia(L) seorang guru?",
-                                "Apakah kamu seorang murid?",
-                                "Apakah dia(L) seorang murid?",
-                                "Apakah dia(L) orang Tiongkok?"
-                            ),
-                            correctAnswer = "Apakah dia(L) seorang murid?",
-                            audioToSpeak = "他是学生吗？"
-                        ),
-                        // 8. Soal 8: Susun Kalimat Audio Imersif (你是中国人吗？)
-                        Exercise(
-                            id = "u1_l3_p1_q8",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Apa yang Anda dengar?",
-                            targetHanzi = "你 是 中国 人 吗？",
-                            targetPinyin = "Nǐ shì Zhōngguó rén ma?",
-                            targetTranslation = "Apakah kamu orang Tiongkok?",
-                            audioToSpeak = "你是中国人吗？",
-                            wordChips = listOf("你:nǐ", "中国:Zhōngguó", "叫:jiào", "他:tā", "吗:ma", "我:wǒ", "印尼:Yìnní"),
-                            correctAnswer = "你,中国,吗",
-                            isImmersiveSpeaker = true
-                        ),
-                        // 9. Soal 9: Pasangan Kartu (中国, 他, 你)
-                        Exercise(
-                            id = "u1_l3_p1_q9",
-                            type = ExerciseType.MATCH_PAIRS,
-                            title = "Ketuk pasangan yang sesuai",
-                            correctAnswer = "ALL_MATCHED",
-                            matchPairs = listOf(
-                                MatchPairItem("l3_p1_m1", "中国", "Zhōngguó", "(negara) Tiongkok"),
-                                MatchPairItem("l3_p1_m2", "他", "tā", "(pria) dia"),
-                                MatchPairItem("l3_p1_m3", "你", "nǐ", "kamu")
-                            )
-                        ),
-                        // 10. Soal 10: Lengkapi Terjemahan (Apakah kamu seorang murid? -> [你] 是 学生 [吗] ？)
-                        Exercise(
-                            id = "u1_l3_p1_q10",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Lengkapi terjemahan",
-                            targetTranslation = "Apakah kamu seorang murid?",
-                            targetHanzi = "你 是 学生 吗？",
-                            targetPinyin = "Nǐ shì xuéshēng ma?",
-                            audioToSpeak = "你是学生吗？",
-                            wordChips = listOf("叫:jiào", "人:rén", "你:nǐ", "他:tā", "吗:ma", "我:wǒ"),
-                            correctAnswer = "你,吗"
-                        )
-                    ),
-                    exercisesPart2 = listOf(
-                        // 1. Soal 1: Lengkapi terjemahan (Wǒ bú shì xuéshēng / 我不是 学生 。 -> Saya [bukan] seorang murid.)
-                        Exercise(
-                            id = "u1_l3_p2_q1",
-                            type = ExerciseType.FILL_BLANK,
-                            title = "Lengkapi terjemahan",
-                            targetHanzi = "我 不 是 学生。",
-                            targetPinyin = "Wǒ bú shì xuéshēng",
-                            sentenceWithBlank = "Saya ________ seorang murid.",
-                            options = listOf("adalah", "bukan", "dulu"),
-                            correctAnswer = "bukan",
-                            audioToSpeak = "我不是学生。"
-                        ),
-                        // 2. Soal 2: Pilihan Gambar 2x2 (她 -> (perempuan) dia)
-                        Exercise(
-                            id = "u1_l3_p2_q2",
-                            type = ExerciseType.PICTURE_CHOICE,
-                            title = "Pilih gambar yang benar",
-                            targetHanzi = "她",
-                            targetPinyin = "tā",
-                            targetTranslation = "(perempuan)\ndia",
-                            correctAnswer = "(perempuan)\ndia",
-                            audioToSpeak = "她",
-                            pictureOptions = listOf(
-                                PictureOption("p2_q2_opt1", "saya", "我", R.drawable.ill_cartoon_saya, false),
-                                PictureOption("p2_q2_opt2", "(perempuan)\ndia", "她", R.drawable.ill_cartoon_dia_perempuan, true),
-                                PictureOption("p2_q2_opt3", "orang", "人", R.drawable.ill_cartoon_orang, false),
-                                PictureOption("p2_q2_opt4", "kamu", "你", R.drawable.ill_cartoon_kamu, false)
-                            )
-                        ),
-                        // 3. Soal 3: Pilih terjemahan (她不叫 王飞 。 -> Nama dia(P) bukan Wang Fei.)
-                        Exercise(
-                            id = "u1_l3_p2_q3",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Pilih terjemahan yang benar",
-                            targetHanzi = "她 不 叫 王飞。",
-                            targetPinyin = "Tā bú jiào WángFēi",
-                            options = listOf(
-                                "Dia(P) bukan seorang guru.",
-                                "Nama dia(L) bukan Budi.",
-                                "Dia(P) bukan seorang murid.",
-                                "Nama dia(P) bukan Wang Fei."
-                            ),
-                            correctAnswer = "Nama dia(P) bukan Wang Fei.",
-                            audioToSpeak = "她不叫王飞。"
-                        ),
-                        // 4. Soal 4: Pilihan Gambar 2x2 (医生 -> dokter)
-                        Exercise(
-                            id = "u1_l3_p2_q4",
-                            type = ExerciseType.PICTURE_CHOICE,
-                            title = "Pilih gambar yang benar",
-                            targetHanzi = "医生",
-                            targetPinyin = "yīshēng",
-                            targetTranslation = "dokter",
-                            correctAnswer = "dokter",
-                            audioToSpeak = "医生",
-                            pictureOptions = listOf(
-                                PictureOption("p2_q4_opt1", "kamu", "你", R.drawable.ill_cartoon_kamu, false),
-                                PictureOption("p2_q4_opt2", "dokter", "医生", R.drawable.ill_cartoon_dokter, true),
-                                PictureOption("p2_q4_opt3", "murid", "学生", R.drawable.ill_cartoon_murid, false),
-                                PictureOption("p2_q4_opt4", "guru", "老师", R.drawable.ill_cartoon_guru, false)
-                            )
-                        ),
-                        // 5. Soal 5: Apa yang Anda dengar? (我 [不] 是 [医生] 。)
-                        Exercise(
-                            id = "u1_l3_p2_q5",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Apa yang Anda dengar?",
-                            targetHanzi = "我 不 是 医生。",
-                            targetPinyin = "Wǒ bú shì yīshēng.",
-                            targetTranslation = "Saya bukan seorang dokter.",
-                            wordChips = listOf("叫:jiào", "不:bù", "学生:xuéshēng", "老师:lǎoshī", "人:rén", "医生:yīshēng"),
-                            correctAnswer = "不,医生",
-                            audioToSpeak = "我不是医生。",
-                            isImmersiveSpeaker = true,
-                            illustrationRes = 0
-                        ),
-                        // 6. Soal 6: Pilihan Gambar 2x2 (再见 -> sampai jumpa, selamat tinggal)
-                        Exercise(
-                            id = "u1_l3_p2_q6",
-                            type = ExerciseType.PICTURE_CHOICE,
-                            title = "Pilih gambar yang benar",
-                            targetHanzi = "再见",
-                            targetPinyin = "zàijiàn",
-                            targetTranslation = "sampai jumpa,\nselamat tinggal",
-                            correctAnswer = "sampai jumpa,\nselamat tinggal",
-                            audioToSpeak = "再见",
-                            pictureOptions = listOf(
-                                PictureOption("p2_q6_opt1", "halo", "你好", R.drawable.ill_cartoon_halo, false),
-                                PictureOption("p2_q6_opt2", "kamu", "你", R.drawable.ill_cartoon_kamu, false),
-                                PictureOption("p2_q6_opt3", "(negara)\nTiongkok", "中国", R.drawable.ill_cartoon_tiongkok, false),
-                                PictureOption("p2_q6_opt4", "sampai jumpa,\nselamat tinggal", "再见", R.drawable.ill_cartoon_sampai_jumpa, true)
-                            )
-                        ),
-                        // 7. Soal 7: Pilih Terjemahan (Dia(P) bukan seorang guru. -> 她不是 老师 。)
-                        Exercise(
-                            id = "u1_l3_p2_q7",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Pilih terjemahan yang benar",
-                            targetTranslation = "Dia(P) bukan seorang guru.",
-                            options = listOf(
-                                "Wǒ bú shì yīshēng\n我 不 是 医生。",
-                                "Tā bú jiào WángFēi\n她 不 叫 王飞。",
-                                "Tā bú shì lǎoshī\n她 不 是 老师。",
-                                "Wǒ bú shì xuéshēng\n我 不 是 学生。"
-                            ),
-                            correctAnswer = "Tā bú shì lǎoshī\n她 不 是 老师。",
-                            audioToSpeak = "她不是老师。"
-                        ),
-                        // 8. Soal 8: Pilih kata yang sesuai dengan gambar (Gambar Dokter -> yīshēng / 医生)
-                        Exercise(
-                            id = "u1_l3_p2_q8",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Pilih kata yang sesuai dengan gambar",
-                            illustrationRes = R.drawable.ill_cartoon_dokter,
-                            options = listOf(
-                                "bù\n不",
-                                "zàijiàn\n再见",
-                                "yīshēng\n医生",
-                                "Zhōngguó\n中国"
-                            ),
-                            correctAnswer = "yīshēng\n医生",
-                            audioToSpeak = "医生"
-                        ),
-                        // 9. Soal 9: Lengkapi Terjemahan (Dia(P) bukan orang Indonesia. -> [她] [不] 是 印度尼西亚 人 。)
-                        Exercise(
-                            id = "u1_l3_p2_q9",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Lengkapi terjemahan",
-                            targetTranslation = "Dia(P) bukan orang Indonesia.",
-                            targetHanzi = "她 不 是 印度尼西亚 人。",
-                            targetPinyin = "Tā bú shì Yìndùníxīyà rén.",
-                            audioToSpeak = "她不是印度尼西亚人。",
-                            wordChips = listOf("叫:jiào", "你:nǐ", "她:tā", "不:bù", "中国:Zhōngguó", "我:wǒ"),
-                            correctAnswer = "她,不"
-                        ),
-                        // 10. Soal 10: Pasangan Kartu (她, 不, 医生, 再见)
-                        Exercise(
-                            id = "u1_l3_p2_q10",
-                            type = ExerciseType.MATCH_PAIRS,
-                            title = "Ketuk pasangan yang sesuai",
-                            correctAnswer = "ALL_MATCHED",
-                            matchPairs = listOf(
-                                MatchPairItem("l3_p2_m1", "她", "tā", "(perempuan)\ndia"),
-                                MatchPairItem("l3_p2_m2", "不", "bù", "tidak, bukan"),
-                                MatchPairItem("l3_p2_m3", "医生", "yīshēng", "dokter"),
-                                MatchPairItem("l3_p2_m4", "再见", "zàijiàn", "sampai jumpa,\nselamat tinggal")
-                            )
-                        ),
-                        // 11. Soal 11: Pilih kata yang sesuai dengan gambar (Gambar Sampai Jumpa -> zàijiàn / 再见)
-                        Exercise(
-                            id = "u1_l3_p2_q11",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Pilih kata yang sesuai dengan gambar",
-                            illustrationRes = R.drawable.ill_cartoon_sampai_jumpa,
-                            options = listOf(
-                                "rén\n人",
-                                "zàijiàn\n再见",
-                                "Zhōngguó\n中国",
-                                "ma\n吗"
-                            ),
-                            correctAnswer = "zàijiàn\n再见",
-                            audioToSpeak = "再见"
-                        ),
-                        // 12. Soal 12: Pilih Terjemahan (她不叫 王飞 。 -> Nama dia(P) bukan Wang Fei.)
-                        Exercise(
-                            id = "u1_l3_p2_q12",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Pilih terjemahan yang benar",
-                            targetHanzi = "她 不 叫 王飞。",
-                            targetPinyin = "Tā bú jiào WángFēi",
-                            options = listOf(
-                                "Dia(P) bukan seorang murid.",
-                                "Dia(P) bukan seorang guru.",
-                                "Nama dia(P) bukan Wang Fei.",
-                                "Nama dia(L) bukan Budi."
-                            ),
-                            correctAnswer = "Nama dia(P) bukan Wang Fei.",
-                            audioToSpeak = "她不叫王飞。"
-                        )
-                    )
-                ),
-                Lesson(
-                    id = "u1_l4",
-                    title = "Apakah kamu orang Tiongkok?",
-                    subtitle = "Latihan penguatan materi kewarganegaraan",
-                    grammarNote = "Latihan komprehensif kosakata dan pola kalimat tanya 吗.",
-                    newWords = listOf(
-                        Word("w5_1", "中国", "Zhōngguó", "Tiongkok", "Nama negara", "你是中国人吗？", "Nǐ shì Zhōngguó rén ma?", "Apakah kamu orang Tiongkok?"),
-                        Word("w5_2", "学生", "xuéshēng", "Murid", "Profesi", "他是学生吗？", "Tā shì xuéshēng ma?", "Apakah dia seorang murid?")
-                    ),
-                    exercises = listOf(
-                        // 1. Soal 1: Lengkapi terjemahan (Apakah kamu seorang guru? -> [你] [是] 老师 [吗] ？)
-                        Exercise(
-                            id = "u1_l4_p1_q1",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Lengkapi terjemahan",
-                            targetTranslation = "Apakah kamu seorang guru?",
-                            targetHanzi = "你 是 老师 吗？",
-                            targetPinyin = "Nǐ shì lǎoshī ma?",
-                            audioToSpeak = "你是老师吗？",
-                            wordChips = listOf("你:nǐ", "他:tā", "叫:jiào", "我:wǒ", "是:shì", "吗:ma", "人:rén"),
-                            correctAnswer = "你,是,吗"
-                        ),
-                        // 2. Soal 2: Pilih terjemahan yang benar ((negara) Tiongkok -> Zhōngguó / 中国)
-                        Exercise(
-                            id = "u1_l4_p1_q2",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Pilih terjemahan yang benar",
-                            targetTranslation = "(negara) Tiongkok",
-                            options = listOf(
-                                "lǎoshī\n老师",
-                                "xuéshēng\n学生",
-                                "Yìnní\n印尼",
-                                "Zhōngguó\n中国"
-                            ),
-                            correctAnswer = "Zhōngguó\n中国",
-                            audioToSpeak = "中国"
-                        ),
-                        // 3. Soal 3: Apa yang Anda dengar? ([他] [是] 学生 [吗] ？)
-                        Exercise(
-                            id = "u1_l4_p1_q3",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Apa yang Anda dengar?",
-                            targetHanzi = "他 是 学生 吗？",
-                            targetPinyin = "Tā shì xuéshēng ma?",
-                            targetTranslation = "Apakah dia seorang murid?",
-                            wordChips = listOf("人:rén", "叫:jiào", "你:nǐ", "他:tā", "是:shì", "吗:ma"),
-                            correctAnswer = "他,是,吗",
-                            audioToSpeak = "他是学生吗？",
-                            isImmersiveSpeaker = true,
-                            illustrationRes = 0
-                        ),
-                        // 4. Soal 4: Selesaikan percakapan ([?] -> 他是印尼人。)
-                        Exercise(
-                            id = "u1_l4_p1_q4",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Selesaikan percakapan",
-                            dialogueBlankIsFirst = true,
-                            dialogueSpeakerText = "他是印尼人。",
-                            dialogueSpeakerPinyin = "Tā shì Yìnní rén",
-                            audioToSpeak = "他是印尼人。",
-                            options = listOf(
-                                "Bùdí shì Yìnní rén ma\n布迪 是 印尼 人 吗？",
-                                "Nǐ jiào Bùdí ma\n你 叫 布迪 吗？",
-                                "Bùdí shì lǎoshī ma\n布迪 是 老师 吗？"
-                            ),
-                            correctAnswer = "Bùdí shì Yìnní rén ma\n布迪 是 印尼 人 吗？"
-                        ),
-                        // 5. Soal 5: Pilih kalimat yang benar secara tata bahasa
-                        Exercise(
-                            id = "u1_l4_p1_q5",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Pilih kalimat yang benar secara tata bahasa",
-                            options = listOf(
-                                "Shì nǐ Zhōngguó rén ma\n是 你 中国 人 吗？",
-                                "Nǐ shì Zhōngguó rén ma\n你 是 中国 人 吗？"
-                            ),
-                            correctAnswer = "Nǐ shì Zhōngguó rén ma\n你 是 中国 人 吗？",
-                            audioToSpeak = "你是中国人吗？"
-                        ),
-                        // 6. Soal 6: Ketuk pasangan yang sesuai (中国, 你, audio-only 他)
-                        Exercise(
-                            id = "u1_l4_p1_q6",
-                            type = ExerciseType.MATCH_PAIRS,
-                            title = "Ketuk pasangan yang sesuai",
-                            correctAnswer = "ALL_MATCHED",
-                            matchPairs = listOf(
-                                MatchPairItem("l4_p1_m1", "中国", "Zhōngguó", "(negara) Tiongkok"),
-                                MatchPairItem("l4_p1_m2", "你", "nǐ", "kamu"),
-                                MatchPairItem("l4_p1_m3", "他", "tā", "(pria) dia", isAudioOnly = true, audioToSpeak = "他")
-                            )
-                        ),
-                        // 7. Soal 7: Selesaikan percakapan (A: 你是中国人吗？ -> B: 我是中国人。)
-                        Exercise(
-                            id = "u1_l4_p1_q7",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Selesaikan percakapan",
-                            dialogueBlankIsFirst = false,
-                            dialogueThumbnailRes = R.drawable.img_girl_in_car,
-                            dialogueSpeakerText = "你是中国人吗？",
-                            dialogueSpeakerPinyin = "Nǐ shì Zhōngguó rén ma",
-                            audioToSpeak = "你是中国人吗？",
-                            options = listOf(
-                                "Wǒ shì Zhōngguó rén\n我 是 中国 人。",
-                                "Wǒ shì lǎoshī\n我 是 老师。",
-                                "Tā jiào Wáng Fēi\n他 叫 王 飞。"
-                            ),
-                            correctAnswer = "Wǒ shì Zhōngguó rén\n我 是 中国 人。"
-                        ),
-                        // 8. Soal 8: Terjemahkan kalimat ini (Apakah kamu seorang murid? -> 你是学生吗？)
-                        Exercise(
-                            id = "u1_l4_p1_q8",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Terjemahkan kalimat ini",
-                            targetTranslation = "Apakah kamu seorang murid?",
-                            targetHanzi = "你 是 学生 吗？",
-                            targetPinyin = "Nǐ shì xuéshēng ma?",
-                            audioToSpeak = "你是学生吗？",
-                            wordChips = listOf("是:shì", "我:wǒ", "吗:ma", "学生:xuéshēng", "你:nǐ", "人:rén", "叫:jiào"),
-                            correctAnswer = "你,是,学生,吗"
-                        )
-                    ),
-                    exercisesPart1 = listOf(
-                        // 1. Soal 1: Lengkapi terjemahan (Apakah kamu seorang guru? -> [你] [是] 老师 [吗] ？)
-                        Exercise(
-                            id = "u1_l4_p1_q1",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Lengkapi terjemahan",
-                            targetTranslation = "Apakah kamu seorang guru?",
-                            targetHanzi = "你 是 老师 吗？",
-                            targetPinyin = "Nǐ shì lǎoshī ma?",
-                            audioToSpeak = "你是老师吗？",
-                            wordChips = listOf("你:nǐ", "他:tā", "叫:jiào", "我:wǒ", "是:shì", "吗:ma", "人:rén"),
-                            correctAnswer = "你,是,吗"
-                        ),
-                        // 2. Soal 2: Pilih terjemahan yang benar ((negara) Tiongkok -> Zhōngguó / 中国)
-                        Exercise(
-                            id = "u1_l4_p1_q2",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Pilih terjemahan yang benar",
-                            targetTranslation = "(negara) Tiongkok",
-                            options = listOf(
-                                "lǎoshī\n老师",
-                                "xuéshēng\n学生",
-                                "Yìnní\n印尼",
-                                "Zhōngguó\n中国"
-                            ),
-                            correctAnswer = "Zhōngguó\n中国",
-                            audioToSpeak = "中国"
-                        ),
-                        // 3. Soal 3: Apa yang Anda dengar? ([他] [是] 学生 [吗] ？)
-                        Exercise(
-                            id = "u1_l4_p1_q3",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Apa yang Anda dengar?",
-                            targetHanzi = "他 是 学生 吗？",
-                            targetPinyin = "Tā shì xuéshēng ma?",
-                            targetTranslation = "Apakah dia seorang murid?",
-                            wordChips = listOf("人:rén", "叫:jiào", "你:nǐ", "他:tā", "是:shì", "吗:ma"),
-                            correctAnswer = "他,是,吗",
-                            audioToSpeak = "他是学生吗？",
-                            isImmersiveSpeaker = true,
-                            illustrationRes = 0
-                        ),
-                        // 4. Soal 4: Selesaikan percakapan ([?] -> 他是印尼人。)
-                        Exercise(
-                            id = "u1_l4_p1_q4",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Selesaikan percakapan",
-                            dialogueBlankIsFirst = true,
-                            dialogueSpeakerText = "他是印尼人。",
-                            dialogueSpeakerPinyin = "Tā shì Yìnní rén",
-                            audioToSpeak = "他是印尼人。",
-                            options = listOf(
-                                "Bùdí shì Yìnní rén ma\n布迪 是 印尼 人 吗？",
-                                "Nǐ jiào Bùdí ma\n你 叫 布迪 吗？",
-                                "Bùdí shì lǎoshī ma\n布迪 是 老师 吗？"
-                            ),
-                            correctAnswer = "Bùdí shì Yìnní rén ma\n布迪 是 印尼 人 吗？"
-                        ),
-                        // 5. Soal 5: Pilih kalimat yang benar secara tata bahasa
-                        Exercise(
-                            id = "u1_l4_p1_q5",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Pilih kalimat yang benar secara tata bahasa",
-                            options = listOf(
-                                "Shì nǐ Zhōngguó rén ma\n是 你 中国 人 吗？",
-                                "Nǐ shì Zhōngguó rén ma\n你 是 中国 人 吗？"
-                            ),
-                            correctAnswer = "Nǐ shì Zhōngguó rén ma\n你 是 中国 人 吗？",
-                            audioToSpeak = "你是中国人吗？"
-                        ),
-                        // 6. Soal 6: Ketuk pasangan yang sesuai (中国, 你, audio-only 他)
-                        Exercise(
-                            id = "u1_l4_p1_q6",
-                            type = ExerciseType.MATCH_PAIRS,
-                            title = "Ketuk pasangan yang sesuai",
-                            correctAnswer = "ALL_MATCHED",
-                            matchPairs = listOf(
-                                MatchPairItem("l4_p1_m1", "中国", "Zhōngguó", "(negara) Tiongkok"),
-                                MatchPairItem("l4_p1_m2", "你", "nǐ", "kamu"),
-                                MatchPairItem("l4_p1_m3", "他", "tā", "(pria) dia", isAudioOnly = true, audioToSpeak = "他")
-                            )
-                        ),
-                        // 7. Soal 7: Selesaikan percakapan (A: 你是中国人吗？ -> B: 我是中国人。)
-                        Exercise(
-                            id = "u1_l4_p1_q7",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Selesaikan percakapan",
-                            dialogueBlankIsFirst = false,
-                            dialogueThumbnailRes = R.drawable.img_girl_in_car,
-                            dialogueSpeakerText = "你是中国人吗？",
-                            dialogueSpeakerPinyin = "Nǐ shì Zhōngguó rén ma",
-                            audioToSpeak = "你是中国人吗？",
-                            options = listOf(
-                                "Wǒ shì Zhōngguó rén\n我 是 中国 人。",
-                                "Wǒ shì lǎoshī\n我 是 老师。",
-                                "Tā jiào Wáng Fēi\n他 叫 王 飞。"
-                            ),
-                            correctAnswer = "Wǒ shì Zhōngguó rén\n我 是 中国 人。"
-                        ),
-                        // 8. Soal 8: Terjemahkan kalimat ini (Apakah kamu seorang murid? -> 你是学生吗？)
-                        Exercise(
-                            id = "u1_l4_p1_q8",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Terjemahkan kalimat ini",
-                            targetTranslation = "Apakah kamu seorang murid?",
-                            targetHanzi = "你 是 学生 吗？",
-                            targetPinyin = "Nǐ shì xuéshēng ma?",
-                            audioToSpeak = "你是学生吗？",
-                            wordChips = listOf("是:shì", "我:wǒ", "吗:ma", "学生:xuéshēng", "你:nǐ", "人:rén", "叫:jiào"),
-                            correctAnswer = "你,是,学生,吗"
-                        )
-                    ),
-                    exercisesPart2 = listOf(
-                        // 1. Soal 1: Selesaikan percakapan (Tā jiào WángFēi ma / 她叫 王飞 吗？ -> 她不叫王飞。)
-                        Exercise(
-                            id = "u1_l4_p2_q1",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Selesaikan percakapan",
-                            dialogueBlankIsFirst = false,
-                            dialogueSpeakerText = "她叫 王飞 吗？",
-                            dialogueSpeakerPinyin = "Tā jiào WángFēi ma",
-                            audioToSpeak = "她叫王飞吗？",
-                            options = listOf(
-                                "Tā bú shì yīshēng\n她 不 是 医生。",
-                                "Tā bú jiào WángFēi\n她 不 叫 王飞。",
-                                "WángFēi bú shì Zhōngguó rén\n王飞 不 是 中国 人。"
-                            ),
-                            correctAnswer = "Tā bú jiào WángFēi\n她 不 叫 王飞。"
-                        ),
-                        // 2. Soal 2: Lengkapi terjemahan (Sampai jumpa, Wang Fei. -> 王飞，[再见] 。)
-                        Exercise(
-                            id = "u1_l4_p2_q2",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Lengkapi terjemahan",
-                            targetTranslation = "Sampai jumpa, Wang Fei.",
-                            targetHanzi = "王飞， 再见。",
-                            targetPinyin = "WángFēi, zàijiàn.",
-                            audioToSpeak = "王飞，再见。",
-                            wordChips = listOf("再见:zàijiàn", "你好:nǐhǎo", "你:nǐ", "中国:Zhōngguó"),
-                            correctAnswer = "再见"
-                        ),
-                        // 3. Soal 3: Apa yang Anda dengar? (couple background -> [她] [不] [是] [中国] [人] 。)
-                        Exercise(
-                            id = "u1_l4_p2_q3",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Apa yang Anda dengar?",
-                            isImmersiveSpeaker = true,
-                            illustrationRes = 0,
-                            targetHanzi = "她 不 是 中国 人。",
-                            targetPinyin = "Tā bú shì Zhōngguó rén.",
-                            targetTranslation = "Dia bukan orang Tiongkok.",
-                            wordChips = listOf("叫:jiào", "我:wǒ", "你:nǐ", "她:tā", "不:bú", "是:shì", "中国:Zhōngguó", "人:rén"),
-                            correctAnswer = "她,不,是,中国,人",
-                            audioToSpeak = "她不是中国人。"
-                        ),
-                        // 4. Soal 4: Lengkapi terjemahan (Dia(P) bukan seorang murid. -> [她] [不] [是] 学生 。)
-                        Exercise(
-                            id = "u1_l4_p2_q4",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Lengkapi terjemahan",
-                            targetTranslation = "Dia(P) bukan seorang murid.",
-                            targetHanzi = "她 不 是 学生。",
-                            targetPinyin = "Tā bú shì xuéshēng.",
-                            audioToSpeak = "她不是学生。",
-                            wordChips = listOf("我:wǒ", "你:nǐ", "她:tā", "是:shì", "不:bú", "人:rén", "叫:jiào"),
-                            correctAnswer = "她,不,是"
-                        ),
-                        // 5. Soal 5: Pilih kalimat yang benar secara tata bahasa
-                        Exercise(
-                            id = "u1_l4_p2_q5",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Pilih kalimat yang benar secara tata bahasa",
-                            options = listOf(
-                                "Tā bú jiào WángFēi\n她 不 叫 王飞。",
-                                "Tā jiào bù WángFēi\n她 叫 不 王飞。",
-                                "Tā bù WángFēi\n她 不 王飞。"
-                            ),
-                            correctAnswer = "Tā bú jiào WángFēi\n她 不 叫 王飞。",
-                            audioToSpeak = "她不叫王飞。"
-                        ),
-                        // 6. Soal 6: Ketuk pasangan yang sesuai (不, 医生, 再见, audio-only 她)
-                        Exercise(
-                            id = "u1_l4_p2_q6",
-                            type = ExerciseType.MATCH_PAIRS,
-                            title = "Ketuk pasangan yang sesuai",
-                            correctAnswer = "ALL_MATCHED",
-                            matchPairs = listOf(
-                                MatchPairItem("l4_p2_m1", "不", "bù", "tidak, bukan"),
-                                MatchPairItem("l4_p2_m2", "医生", "yīshēng", "dokter"),
-                                MatchPairItem("l4_p2_m3", "再见", "zàijiàn", "sampai jumpa,\nselamat tinggal"),
-                                MatchPairItem("l4_p2_m4", "她", "tā", "(perempuan) dia", isAudioOnly = true, audioToSpeak = "她")
-                            )
-                        ),
-                        // 7. Soal 7: Dengarkan kalimat dan pilih terjemahan yang benar (Video woman teacher laptop -> Saya bukan seorang guru.)
-                        Exercise(
-                            id = "u1_l4_p2_q7",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Dengarkan kalimat dan pilih terjemahan yang benar",
-                            illustrationRes = R.drawable.img_girl_laptop_teacher,
-                            options = listOf(
-                                "Saya bukan seorang murid.",
-                                "Saya bukan seorang guru."
-                            ),
-                            correctAnswer = "Saya bukan seorang guru.",
-                            audioToSpeak = "我不是老师。"
-                        ),
-                        // 8. Soal 8: Terjemahkan kalimat ini (Saya bukan seorang dokter. -> 我不是医生。)
-                        Exercise(
-                            id = "u1_l4_p2_q8",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Terjemahkan kalimat ini",
-                            targetTranslation = "Saya bukan seorang dokter.",
-                            targetHanzi = "我 不 是 医生。",
-                            targetPinyin = "Wǒ bú shì yīshēng.",
-                            audioToSpeak = "我不是医生。",
-                            wordChips = listOf("医生:yīshēng", "不:bú", "人:rén", "叫:jiào", "老师:lǎoshī", "是:shì", "我:wǒ"),
-                            correctAnswer = "我,不,是,医生"
-                        )
-                    ),
-                    exercisesPart3 = listOf(
-                        // 1. Soal 1: Lengkapi kalimat (China flag pointing to ? connected to girl in red -> [她] 是 [中国] 人 [吗] ?)
-                        Exercise(
-                            id = "u1_l4_p3_q1",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Lengkapi kalimat",
-                            illustrationRes = R.drawable.img_woman_chinese_flag,
-                            targetHanzi = "她 是 中国 人 吗？",
-                            targetPinyin = "Tā shì Zhōngguó rén ma?",
-                            audioToSpeak = "她是中国人吗？",
-                            wordChips = listOf("吗:ma", "她:tā", "中国:Zhōngguó"),
-                            correctAnswer = "她,中国,吗"
-                        ),
-                        // 2. Soal 2: Apa yang Anda dengar? (Buddy the Elf school -> 我不是学生。)
-                        Exercise(
-                            id = "u1_l4_p3_q2",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Apa yang Anda dengar?",
-                            illustrationRes = 0,
-                            targetHanzi = "我 不 是 学生。",
-                            targetPinyin = "Wǒ bú shì xuéshēng.",
-                            audioToSpeak = "我不是学生。",
-                            wordChips = listOf("中国:Zhōngguó", "我:wǒ", "叫:jiào", "学生:xuéshēng", "人:rén", "不:bú", "是:shì"),
-                            correctAnswer = "我,不,是,学生"
-                        ),
-                        // 3. Soal 3: Lengkapi kalimat (Mr. Bean surgeon -> [他] [不] 是 [医生] 。)
-                        Exercise(
-                            id = "u1_l4_p3_q3",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Lengkapi kalimat",
-                            illustrationRes = R.drawable.img_mr_bean_doctor,
-                            targetHanzi = "他 不 是 医生。",
-                            targetPinyin = "Tā bú shì yīshēng.",
-                            audioToSpeak = "他不是医生。",
-                            wordChips = listOf("他:tā", "医生:yīshēng", "不:bú"),
-                            correctAnswer = "他,不,医生"
-                        ),
-                        // 4. Soal 4: Buat kalimat menggunakan semua kata berdasarkan gambar (Jerry Great Wall -> 中国再见。)
-                        Exercise(
-                            id = "u1_l4_p3_q4",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Buat kalimat menggunakan semua kata berdasarkan gambar",
-                            illustrationRes = R.drawable.img_jerry_great_wall,
-                            targetHanzi = "中国 再见。",
-                            targetPinyin = "Zhōngguó zàijiàn.",
-                            audioToSpeak = "中国再见。",
-                            wordChips = listOf("中国:Zhōngguó", "再见:zàijiàn"),
-                            correctAnswer = "中国,再见"
-                        ),
-                        // 5. Soal 5: Apa yang Anda dengar? (Master Shifu & Po -> 他是老师吗？)
-                        Exercise(
-                            id = "u1_l4_p3_q5",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Apa yang Anda dengar?",
-                            illustrationRes = 0,
-                            targetHanzi = "他 是 老师 吗？",
-                            targetPinyin = "Tā shì lǎoshī ma?",
-                            audioToSpeak = "他是老师吗？",
-                            wordChips = listOf("他:tā", "是:shì", "吗:ma", "人:rén", "叫:jiào", "老师:lǎoshī", "我:wǒ"),
-                            correctAnswer = "他,是,老师,吗"
-                        ),
-                        // 6. Soal 6: Buat kalimat menggunakan semua kata berdasarkan gambar (Female doctor pink syringe -> 她是医生吗？)
-                        Exercise(
-                            id = "u1_l4_p3_q6",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Buat kalimat menggunakan semua kata berdasarkan gambar",
-                            illustrationRes = R.drawable.img_female_doctor_syringe,
-                            targetHanzi = "她 是 医生 吗？",
-                            targetPinyin = "Tā shì yīshēng ma?",
-                            audioToSpeak = "她是医生吗？",
-                            wordChips = listOf("医生:yīshēng", "是:shì", "吗:ma", "她:tā"),
-                            correctAnswer = "她,是,医生,吗"
-                        )
-                    )
+                    exercises = bab1Stage4Part1Exercises,
+                    exercisesPart1 = bab1Stage4Part1Exercises,
+                    exercisesPart2 = bab1Stage4Part2Exercises
                 ),
                 Lesson(
                     id = "u1_l5",
-                    title = "Latihan Komprehensif",
-                    subtitle = "Latihan pemantapan seluruh kosakata & pola kalimat Bab 1",
-                    grammarNote = "Review menyeluruh pola kalimat 'A 是 B', negasi '不是 / 不叫', serta kalimat tanya '吗'.",
-                    newWords = emptyList(),
-                    exercisesPart1 = listOf(
-                        // 1. Soal 1: Lengkapi terjemahan (Apakah Budi seorang murid? -> 布迪 [是] [学生] [吗] ？)
-                        Exercise(
-                            id = "u1_l5_p1_q1",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Lengkapi terjemahan",
-                            targetTranslation = "Apakah Budi seorang murid?",
-                            targetHanzi = "布迪 是 学生 吗？",
-                            targetPinyin = "Bùdí shì xuéshēng ma?",
-                            audioToSpeak = "布迪是学生吗？",
-                            wordChips = listOf("老师:lǎoshī", "你好:nǐhǎo", "学生:xuéshēng", "吗:ma", "人:rén", "叫:jiào", "是:shì"),
-                            correctAnswer = "是,学生,吗"
-                        ),
-                        // 2. Soal 2: Pilih kalimat yang benar untuk melengkapi dialog (Waveform audio prompt -> 我是印尼人。)
-                        Exercise(
-                            id = "u1_l5_p1_q2",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Pilih kalimat yang benar untuk melengkapi dialog",
-                            audioToSpeak = "你好，布迪，你是印尼人吗？",
-                            options = listOf(
-                                "Wǒ bú shì lǎoshī\n我 不 是 老师。",
-                                "Wǒ bú shì Zhōngguó rén\n我 不 是 中国 人。",
-                                "Wǒ shì Yìnní rén\n我 是 印尼 人。"
-                            ),
-                            correctAnswer = "Wǒ shì Yìnní rén\n我 是 印尼 人。"
-                        ),
-                        // 3. Soal 3: Masukkan kata yang hilang (nǐhǎo -> 你好，我叫布迪，我是医生。)
-                        Exercise(
-                            id = "u1_l5_p1_q3",
-                            type = ExerciseType.PINYIN_KEYBOARD,
-                            title = "Masukkan kata yang hilang",
-                            targetTranslation = "Halo, nama saya Budi, saya adalah seorang dokter.",
-                            targetHanzi = "你好， 我 叫 布迪， 我 是 医生。",
-                            targetPinyin = "Nǐhǎo, wǒ jiào Bùdí, wǒ shì yīshēng.",
-                            sentenceWithBlank = "________ wǒ jiào Bùdí, wǒ shì yīshēng\n你好， 我 叫 布迪， 我 是 医生。",
-                            audioToSpeak = "你好，我叫布迪，我是医生。",
-                            keyboardKeys = listOf("ǎ", "d", "h", "ǐ", "n", "o", "ǚ", "w", "y"),
-                            correctAnswer = "nǐhǎo"
-                        ),
-                        // 4. Soal 4: Scenario sentence choice (Bos sering salah memanggil nama -> 我不叫王飞。)
-                        Exercise(
-                            id = "u1_l5_p1_q4",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Kamu sudah bekerja selama setengah tahun, tetapi bosmu masih sering salah memanggil namamu. Hari ini, ketika makan siang, kamu tidak ingin menahannya lagi. Maka, kamu dengan sungkan memberi tahu bosmu bahwa...",
-                            options = listOf(
-                                "Wǒ bú shì Zhōngguó rén\n我 不 是 中国 人。",
-                                "Wǒ bú jiào WángFēi\n我 不 叫 王飞。",
-                                "Wǒ bú shì lǎoshī\n我 不 是 老师。"
-                            ),
-                            correctAnswer = "Wǒ bú jiào WángFēi\n我 不 叫 王飞。",
-                            audioToSpeak = "我不叫王飞。"
-                        ),
-                        // 5. Soal 5: Ketuk pasangan yang sesuai (人, 再见, 叫, audio-only 你好)
-                        Exercise(
-                            id = "u1_l5_p1_q5",
-                            type = ExerciseType.MATCH_PAIRS,
-                            title = "Ketuk pasangan yang sesuai",
-                            correctAnswer = "ALL_MATCHED",
-                            matchPairs = listOf(
-                                MatchPairItem("l5_p1_m1", "人", "rén", "orang"),
-                                MatchPairItem("l5_p1_m2", "再见", "zàijiàn", "sampai jumpa,\nselamat tinggal"),
-                                MatchPairItem("l5_p1_m3", "叫", "jiào", "dipanggil"),
-                                MatchPairItem("l5_p1_m4", "你好", "nǐhǎo", "halo", isAudioOnly = true, audioToSpeak = "你好")
-                            )
-                        ),
-                        // 6. Soal 6: Terjemahkan kalimat ini (Budi bukan orang Tiongkok. -> 布迪不是中国人。)
-                        Exercise(
-                            id = "u1_l5_p1_q6",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Terjemahkan kalimat ini",
-                            targetTranslation = "Budi bukan orang Tiongkok.",
-                            targetHanzi = "布迪 不 是 中国 人。",
-                            targetPinyin = "Bùdí bú shì Zhōngguó rén.",
-                            audioToSpeak = "布迪不是中国人。",
-                            wordChips = listOf("布迪:Bùdí", "老师:lǎoshī", "中国:Zhōngguó", "叫:jiào", "人:rén", "你好:nǐhǎo", "是:shì", "不:bú"),
-                            correctAnswer = "布迪,不,是,中国,人"
-                        ),
-                        // 7. Soal 7: Lengkapi terjemahan (Nama dia(L) bukan Budi. -> 他 [bú / 不] 叫 布迪 。)
-                        Exercise(
-                            id = "u1_l5_p1_q7",
-                            type = ExerciseType.PINYIN_KEYBOARD,
-                            title = "Lengkapi terjemahan",
-                            targetTranslation = "Nama dia(L) bukan Budi.",
-                            targetHanzi = "他 不 叫 布迪。",
-                            targetPinyin = "Tā bú jiào Bùdí.",
-                            sentenceWithBlank = "Tā ________ jiào Bùdí\n他 不 叫 布迪。",
-                            audioToSpeak = "他不叫布迪。",
-                            keyboardKeys = listOf("b", "c", "é", "k", "o", "t", "ú", "w", "y"),
-                            correctAnswer = "bú"
-                        )
+                    title = "Dia (Perempuan) & Tidak",
+                    subtitle = "Kosakata 她, 不",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 她, 不.",
+                    newWords = listOf(
+                        Word("w1_9", "她", "tā", "dia (perempuan)", "Kosakata HSK 1", "她是我姐姐。", "Tā shì wǒ jiějie", "Dia adalah kakak perempuan saya.", hskLevel = 1),
+                        Word("w1_10", "不", "bù", "tidak / bukan", "Kosakata HSK 1", "她是我姐姐。", "Tā shì wǒ jiějie", "Dia adalah kakak perempuan saya.", hskLevel = 1)
                     ),
-                    exercisesPart2 = listOf(
-                        // 1. Soal 1: Lengkapi terjemahan (Apakah namamu Wang Fei? -> [你] [叫] 王飞 [吗] ？)
-                        Exercise(
-                            id = "u1_l5_p2_q1",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Lengkapi terjemahan",
-                            targetTranslation = "Apakah namamu Wang Fei?",
-                            targetHanzi = "你 叫 王飞 吗？",
-                            targetPinyin = "Nǐ jiào WángFēi ma?",
-                            audioToSpeak = "你叫王飞吗？",
-                            wordChips = listOf("他:tā", "我:wǒ", "人:rén", "吗:ma", "你好:nǐhǎo", "叫:jiào", "你:nǐ"),
-                            correctAnswer = "你,叫,吗"
-                        ),
-                        // 2. Soal 2: Lengkapi percakapan dengan semua kata (Speaker A: [你] [是] [医生] [吗], Speaker B: 我不是医生。)
-                        Exercise(
-                            id = "u1_l5_p2_q2",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Lengkapi percakapan dengan semua kata",
-                            targetHanzi = "你 是 医生 吗？",
-                            targetPinyin = "Nǐ shì yīshēng ma?",
-                            audioToSpeak = "你是医生吗？",
-                            wordChips = listOf("吗:ma", "是:shì", "你:nǐ", "医生:yīshēng"),
-                            correctAnswer = "你,是,医生,吗"
-                        ),
-                        // 3. Soal 3: Ketuk pasangan yang sesuai (老师, 不, 他, audio-only 医生)
-                        Exercise(
-                            id = "u1_l5_p2_q3",
-                            type = ExerciseType.MATCH_PAIRS,
-                            title = "Ketuk pasangan yang sesuai",
-                            correctAnswer = "ALL_MATCHED",
-                            matchPairs = listOf(
-                                MatchPairItem("l5_p2_m1", "老师", "lǎoshī", "guru"),
-                                MatchPairItem("l5_p2_m2", "不", "bù", "tidak, bukan"),
-                                MatchPairItem("l5_p2_m3", "他", "tā", "(pria) dia"),
-                                MatchPairItem("l5_p2_m4", "医生", "yīshēng", "dokter", isAudioOnly = true, audioToSpeak = "医生")
-                            )
-                        ),
-                        // 4. Soal 4: Lengkapi terjemahan (Wang Fei bukan orang Tiongkok. -> 王飞 [不] [是] [中国] [人] 。)
-                        Exercise(
-                            id = "u1_l5_p2_q4",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Lengkapi terjemahan",
-                            targetTranslation = "Wang Fei bukan orang Tiongkok.",
-                            targetHanzi = "王飞 不 是 中国 人。",
-                            targetPinyin = "WángFēi bú shì Zhōngguó rén.",
-                            audioToSpeak = "王飞不是中国人。",
-                            wordChips = listOf("印尼:Yìnní", "人:rén", "叫:jiào", "你好:nǐhǎo", "是:shì", "不:bú", "学生:xuéshēng", "中国:Zhōngguó"),
-                            correctAnswer = "不,是,中国,人"
-                        ),
-                        // 5. Soal 5: Dengarkan rekaman dan jawab pertanyaan (Orang ini ingin tahu tentang: -> Kewarganegaraan.)
-                        Exercise(
-                            id = "u1_l5_p2_q5",
-                            type = ExerciseType.SENTENCE_CHOICE,
-                            title = "Dengarkan rekaman dan jawab pertanyaan",
-                            targetTranslation = "Orang ini ingin tahu tentang:",
-                            audioToSpeak = "你是中国人吗？",
-                            options = listOf(
-                                "Pekerjaan.",
-                                "Kewarganegaraan.",
-                                "Nama."
-                            ),
-                            correctAnswer = "Kewarganegaraan."
-                        ),
-                        // 6. Soal 6: Ketuk pasangan yang sesuai (她, 学生, audio-only 是)
-                        Exercise(
-                            id = "u1_l5_p2_q6",
-                            type = ExerciseType.MATCH_PAIRS,
-                            title = "Ketuk pasangan yang sesuai",
-                            correctAnswer = "ALL_MATCHED",
-                            matchPairs = listOf(
-                                MatchPairItem("l5_p2_m5", "她", "tā", "(perempuan) dia"),
-                                MatchPairItem("l5_p2_m6", "学生", "xuéshēng", "murid"),
-                                MatchPairItem("l5_p2_m7", "是", "shì", "adalah", isAudioOnly = true, audioToSpeak = "是")
-                            )
-                        ),
-                        // 7. Soal 7: Lengkapi terjemahan (Dia(P) orang Tiongkok. -> 她 [shì / 是] 中国人。)
-                        Exercise(
-                            id = "u1_l5_p2_q7",
-                            type = ExerciseType.PINYIN_KEYBOARD,
-                            title = "Lengkapi terjemahan",
-                            targetTranslation = "Dia(P) orang Tiongkok.",
-                            targetHanzi = "她 是 中国 人。",
-                            targetPinyin = "Tā shì Zhōngguó rén.",
-                            sentenceWithBlank = "Tā ________ Zhōngguó rén\n她 是 中国 人。",
-                            audioToSpeak = "她是中国人。",
-                            keyboardKeys = listOf("ā", "b", "é", "h", "ì", "ǒ", "q", "s", "u"),
-                            correctAnswer = "shì"
-                        ),
-                        // 8. Soal 8: Terjemahkan kalimat ini (Nama dia(L) bukan Wang Fei. -> 他不叫王飞。)
-                        Exercise(
-                            id = "u1_l5_p2_q8",
-                            type = ExerciseType.SENTENCE_BUILDER,
-                            title = "Terjemahkan kalimat ini",
-                            targetTranslation = "Nama dia(L) bukan Wang Fei.",
-                            targetHanzi = "他 不 叫 王飞。",
-                            targetPinyin = "Tā bú jiào WángFēi.",
-                            audioToSpeak = "他不叫王飞。",
-                            wordChips = listOf("王飞:WángFēi", "不:bú", "我:wǒ", "你:nǐ", "你好:nǐhǎo", "叫:jiào", "他:tā"),
-                            correctAnswer = "他,不,叫,王飞"
-                        )
-                    )
+                    exercises = bab1Stage5Part1Exercises,
+                    exercisesPart1 = bab1Stage5Part1Exercises,
+                    exercisesPart2 = bab1Stage5Part2Exercises
+                ),
+                Lesson(
+                    id = "u1_l6",
+                    title = "Dokter & Perpisahan",
+                    subtitle = "Kosakata 医生, 再见",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 医生, 再见.",
+                    newWords = listOf(
+                        Word("w1_11", "医生", "yīshēng", "dokter", "Kosakata HSK 1", "他是一名医生。", "Tā shì yìmíng yīshēng", "Dia adalah seorang dokter.", hskLevel = 1),
+                        Word("w1_12", "再见", "zàijiàn", "sampai jumpa", "Kosakata HSK 1", "他是一名医生。", "Tā shì yìmíng yīshēng", "Dia adalah seorang dokter.", hskLevel = 1)
+                    ),
+                    exercises = bab1Stage6Part1Exercises,
+                    exercisesPart1 = bab1Stage6Part1Exercises,
+                    exercisesPart2 = bab1Stage6Part2Exercises
                 )
             )
         ),
-
-        // BAB 2: Angka, Umur & Waktu
         UnitCourse(
             id = "unit_2",
             unitNumber = 2,
-            title = "Angka & Waktu",
-            subtitle = "Menyebutkan tanggal, umur, jam, dan menit",
-            bannerTitle = "Jam & Jadwal Harian",
-            emoji = "⏰",
-            level = "Level 2",
-            story = stories[1],
+            title = "Teman, Relasi & Lingkungan Sosial",
+            subtitle = "Teman Sekelas & Sahabat, Jamak & Pasangan, Pacar Perempuan & Rekan Kerja, Bos & Ini",
+            bannerTitle = "Teman, Relasi & Lingkungan Sosial",
+            emoji = "",
+            level = "Level 2 (HSK 1)",
+            story = stories.first(),
             nodes = listOf(
-                PathNode("u2_n1", "Mereka adalah teman-temanku", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u2_l1"),
-                PathNode("u2_n2", "Mereka adalah teman-temanku", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u2_l2"),
-                PathNode("u2_n3", "Siapa ini?", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u2_l3"),
-                PathNode("u2_n4", "Siapa ini?", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u2_l4"),
-                PathNode("u2_n5", "Latihan Komprehensif", Color(0xFFFFC107), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u2_l5"),
-                PathNode("u2_n6", "Kuis Cerita", Color(0xFFFFC107), NodeIconType.BOOK, isCompleted = false, lessonId = "u2_l1"),
-                PathNode("u2_n7", "Checkpoint Bab", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u2_l1"),
-                PathNode("u2_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u2_l1")
+                PathNode("u2_n1", "Teman Sekelas & Sahabat", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u2_l1"),
+                PathNode("u2_n2", "Jamak & Pasangan", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u2_l2"),
+                PathNode("u2_n3", "Pacar Perempuan & Rekan Kerja", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u2_l3"),
+                PathNode("u2_n4", "Bos & Ini", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u2_l4"),
+                PathNode("u2_n5", "Itu & Siapa", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u2_l5"),
+                PathNode("u2_n6", "Tetangga, Teman Online & Sekamar", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u2_l6"),
+                PathNode("u2_n7", "Kuis Cerita Bab 2", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u2_l1"),
+                PathNode("u2_n8", "Review & Checkpoint Bab 2", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u2_l1")
             ),
             lessons = listOf(
                 Lesson(
                     id = "u2_l1",
-                    title = "Mereka adalah teman-temanku",
-                    subtitle = "Kata ganti jamak 们 & Kosakata Teman",
-                    grammarNote = "Akhiran 们 (men) digunakan setelah kata ganti orang (我 -> 我们, 你 -> 你们, 他 -> 他们, 她 -> 她们) atau kata benda manusia untuk menunjukkan bentuk jamak.",
+                    title = "Teman Sekelas & Sahabat",
+                    subtitle = "Kosakata 同学, 朋友",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 同学, 朋友.",
                     newWords = listOf(
-                        Word("w2_1", "同学", "tóngxué", "Teman sekolah", "Kata benda", "我们是同学。", "Wǒmen shì tóngxué.", "Kami adalah teman sekolah."),
-                        Word("w2_2", "朋友", "péngyou", "Teman", "Kata benda", "我们是朋友。", "Wǒmen shì péngyou.", "Kami adalah teman."),
-                        Word("w2_3", "们", "men", "Penanda jamak", "Akhiran", "他们不是朋友。", "Tāmen bú shì péngyou.", "Mereka bukan teman."),
-                        Word("w2_4", "男朋友", "nánpéngyou", "Pacar (laki-laki)", "Kata benda", "我的男朋友是医生。", "Wǒ de nánpéngyou shì yīshēng.", "Pacar(L) saya adalah dokter."),
-                        Word("w2_5", "女朋友", "nǚpéngyou", "Pacar (perempuan)", "Kata benda", "我的女朋友是老师。", "Wǒ de nǚpéngyou shì lǎoshī.", "Pacar(P) saya adalah guru.")
+                        Word("w2_1", "同学", "tóngxué", "teman sekelas", "Kosakata HSK 1", "他是我同学。", "Tā shì wǒ tóngxué", "Dia adalah teman sekelas saya.", hskLevel = 1),
+                        Word("w2_2", "朋友", "péngyou", "teman", "Kosakata HSK 1", "他是我同学。", "Tā shì wǒ tóngxué", "Dia adalah teman sekelas saya.", hskLevel = 1)
                     ),
-                    exercises = stage1Part1Exercises,
-                    exercisesPart1 = stage1Part1Exercises,
-                    exercisesPart2 = stage1Part2Exercises
+                    exercises = bab2Stage1Part1Exercises,
+                    exercisesPart1 = bab2Stage1Part1Exercises,
+                    exercisesPart2 = bab2Stage1Part2Exercises
                 ),
                 Lesson(
                     id = "u2_l2",
-                    title = "Mereka adalah teman-temanku",
-                    subtitle = "Latihan Kosakata Teman & Jamak",
-                    grammarNote = "Latihan penguatan kata ganti jamak 们 (men), teman sekolah (同学), dan teman (朋友) dalam dialog sehari-hari.",
+                    title = "Jamak & Pasangan",
+                    subtitle = "Kosakata 们, 男朋友",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 们, 男朋友.",
                     newWords = listOf(
-                        Word("w2_1", "同学", "tóngxué", "Teman sekolah", "Kata benda", "我们是同学。", "Wǒmen shì tóngxué.", "Kami adalah teman sekolah."),
-                        Word("w2_2", "朋友", "péngyou", "Teman", "Kata benda", "我们是朋友。", "Wǒmen shì péngyou.", "Kami adalah teman."),
-                        Word("w2_3", "们", "men", "Penanda jamak", "Akhiran", "他们不是朋友。", "Tāmen bú shì péngyou.", "Mereka bukan teman.")
+                        Word("w2_3", "们", "men", "akhiran jamak", "Kosakata HSK 1", "同学们早上好。", "Tóngxué men zǎoshang hǎo", "Selamat pagi teman-teman sekelas.", hskLevel = 1),
+                        Word("w2_4", "男朋友", "nánpéngyou", "pacar laki-laki", "Kosakata HSK 1", "同学们早上好。", "Tóngxué men zǎoshang hǎo", "Selamat pagi teman-teman sekelas.", hskLevel = 1)
                     ),
-                    exercises = stage2Part1Exercises,
-                    exercisesPart1 = stage2Part1Exercises,
-                    exercisesPart2 = stage2Part2Exercises,
-                    exercisesPart3 = stage2Part3Exercises
+                    exercises = bab2Stage2Part1Exercises,
+                    exercisesPart1 = bab2Stage2Part1Exercises,
+                    exercisesPart2 = bab2Stage2Part2Exercises
                 ),
                 Lesson(
                     id = "u2_l3",
-                    title = "Siapa ini?",
-                    subtitle = "Kata tanya 谁 & Kosakata Kolega / Tetangga",
-                    grammarNote = "Kata tanya 谁 (shéi) digunakan untuk menanyakan identitas seseorang. Kata tunjuk 这 (zhè) berarti 'ini' dan 那 (nà) berarti 'itu'.",
+                    title = "Pacar Perempuan & Rekan Kerja",
+                    subtitle = "Kosakata 女朋友, 同事",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 女朋友, 同事.",
                     newWords = listOf(
-                        Word("w2_6", "同事", "tóngshì", "Rekan kerja / kolega", "Kata benda", "那是我们的同事。", "Nà shì wǒmen de tóngshì.", "Itu adalah rekan kerja kita."),
-                        Word("w2_7", "老板", "lǎobǎn", "Bos / majikan", "Kata benda", "这是老板的朋友。", "Zhè shì lǎobǎn de péngyou.", "Ini adalah teman bos."),
-                        Word("w2_8", "这", "zhè", "Ini", "Kata tunjuk", "这是我的朋友。", "Zhè shì wǒ de péngyou.", "Ini adalah teman saya."),
-                        Word("w2_9", "那", "nà", "Itu", "Kata tunjuk", "那是谁？", "Nà shì shéi?", "Itu siapa?"),
-                        Word("w2_10", "谁", "shéi", "Siapa", "Kata tanya", "王飞是谁？", "WángFēi shì shéi?", "Siapa Wang Fei?"),
-                        Word("w2_11", "邻居", "línjū", "Tetangga", "Kata benda", "你的邻居是谁？", "Nǐ de línjū shì shéi?", "Siapa tetanggamu?"),
-                        Word("w2_12", "网友", "wǎngyǒu", "Teman online", "Kata benda", "这是我的网友。", "Zhè shì wǒ de wǎngyǒu.", "Ini adalah teman online saya."),
-                        Word("w2_13", "室友", "shìyǒu", "Teman sekamar", "Kata benda", "我的室友是中国人。", "Wǒ de shìyǒu shì Zhōngguó rén.", "Teman sekamar saya adalah orang Tiongkok.")
+                        Word("w2_5", "女朋友", "nǚpéngyou", "pacar perempuan", "Kosakata HSK 1", "她是我女朋友。", "Tā shì wǒ nǚpéngyou", "Dia adalah pacar perempuan saya.", hskLevel = 1),
+                        Word("w2_6", "同事", "tóngshì", "rekan kerja", "Kosakata HSK 1", "她是我女朋友。", "Tā shì wǒ nǚpéngyou", "Dia adalah pacar perempuan saya.", hskLevel = 1)
                     ),
-                    exercises = stage3Part1Exercises,
-                    exercisesPart1 = stage3Part1Exercises,
-                    exercisesPart2 = stage3Part2Exercises
+                    exercises = bab2Stage3Part1Exercises,
+                    exercisesPart1 = bab2Stage3Part1Exercises,
+                    exercisesPart2 = bab2Stage3Part2Exercises
                 ),
                 Lesson(
                     id = "u2_l4",
-                    title = "Siapa ini?",
-                    subtitle = "Latihan Kosakata Identitas & Hubungan",
-                    grammarNote = "Latihan komprehensif struktur kalimat kepemilikan 的, kata tunjuk 这 / 那, dan kata tanya 谁.",
+                    title = "Bos & Ini",
+                    subtitle = "Kosakata 老板, 这",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 老板, 这.",
                     newWords = listOf(
-                        Word("w2_6", "同事", "tóngshì", "Rekan kerja / kolega", "Kata benda", "那是我们的同事。", "Nà shì wǒmen de tóngshì.", "Itu adalah rekan kerja kita."),
-                        Word("w2_7", "老板", "lǎobǎn", "Bos / majikan", "Kata benda", "这是老板的朋友。", "Zhè shì lǎobǎn de péngyou.", "Ini adalah teman bos."),
-                        Word("w2_11", "邻居", "línjū", "Tetangga", "Kata benda", "你的邻居是谁？", "Nǐ de línjū shì shéi?", "Siapa tetanggamu?"),
-                        Word("w2_13", "室友", "shìyǒu", "Teman sekamar", "Kata benda", "我的室友是中国人。", "Wǒ de shìyǒu shì Zhōngguó rén.", "Teman sekamar saya adalah orang Tiongkok.")
+                        Word("w2_7", "老板", "lǎobǎn", "bos / pemilik usaha", "Kosakata HSK 1", "老板买单谢谢您。", "Lǎobǎn mǎidān xièxie nín", "Bos, minta bonnya, terima kasih.", hskLevel = 1),
+                        Word("w2_8", "这", "zhè", "ini", "Kosakata HSK 1", "老板买单谢谢您。", "Lǎobǎn mǎidān xièxie nín", "Bos, minta bonnya, terima kasih.", hskLevel = 1)
                     ),
-                    exercises = stage4Part1Exercises,
-                    exercisesPart1 = stage4Part1Exercises,
-                    exercisesPart2 = stage4Part2Exercises,
-                    exercisesPart3 = stage4Part3Exercises
+                    exercises = bab2Stage4Part1Exercises,
+                    exercisesPart1 = bab2Stage4Part1Exercises,
+                    exercisesPart2 = bab2Stage4Part2Exercises
                 ),
                 Lesson(
                     id = "u2_l5",
-                    title = "Latihan Komprehensif",
-                    subtitle = "Review Seluruh Kosakata & Dialog Bab 2",
-                    grammarNote = "Uji pemahaman gabungan bentuk jamak 们, kata ganti kepemilikan 的, kata tunjuk 这/那, kata tanya 谁/吗, dan seluruh kosakata hubungan.",
+                    title = "Itu & Siapa",
+                    subtitle = "Kosakata 那, 谁",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 那, 谁.",
                     newWords = listOf(
-                        Word("w2_1", "同学", "tóngxué", "Teman sekolah", "Kata benda", "我们是同学。", "Wǒmen shì tóngxué.", "Kami adalah teman sekolah."),
-                        Word("w2_2", "朋友", "péngyou", "Teman", "Kata benda", "我们是朋友。", "Wǒmen shì péngyou.", "Kami adalah teman."),
-                        Word("w2_6", "同事", "tóngshì", "Rekan kerja", "Kata benda", "她们是我的同事。", "Tāmen shì wǒ de tóngshì.", "Mereka adalah rekan kerja saya."),
-                        Word("w2_11", "邻居", "línjū", "Tetangga", "Kata benda", "我们是邻居。", "Wǒmen shì línjū.", "Kami adalah tetangga."),
-                        Word("w2_13", "室友", "shìyǒu", "Teman sekamar", "Kata benda", "这是我的室友。", "Zhè shì wǒ de shìyǒu.", "Ini adalah teman sekamarku.")
+                        Word("w2_9", "那", "nà", "itu", "Kosakata HSK 1", "那是我老师。", "Nà shì wǒ lǎoshī", "Itu adalah guru saya.", hskLevel = 1),
+                        Word("w2_10", "谁", "shéi", "siapa", "Kosakata HSK 1", "那是我老师。", "Nà shì wǒ lǎoshī", "Itu adalah guru saya.", hskLevel = 1)
                     ),
-                    exercises = stage5Part1Exercises,
-                    exercisesPart1 = stage5Part1Exercises,
-                    exercisesPart2 = stage5Part2Exercises
+                    exercises = bab2Stage5Part1Exercises,
+                    exercisesPart1 = bab2Stage5Part1Exercises,
+                    exercisesPart2 = bab2Stage5Part2Exercises
+                ),
+                Lesson(
+                    id = "u2_l6",
+                    title = "Tetangga, Teman Online & Sekamar",
+                    subtitle = "Kosakata 邻居, 网友, 室友",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 邻居, 网友, 室友.",
+                    newWords = listOf(
+                        Word("w2_11", "邻居", "línjū", "tetangga", "Kosakata HSK 1", "我们邻居很热情。", "Wǒmen línjū hěn rèqíng", "Tetangga kami sangat ramah.", hskLevel = 1),
+                        Word("w2_12", "网友", "wǎngyǒu", "teman internet", "Kosakata HSK 1", "我们邻居很热情。", "Wǒmen línjū hěn rèqíng", "Tetangga kami sangat ramah.", hskLevel = 1),
+                        Word("w2_13", "室友", "shìyǒu", "teman sekamar", "Kosakata HSK 1", "我们邻居很热情。", "Wǒmen línjū hěn rèqíng", "Tetangga kami sangat ramah.", hskLevel = 1)
+                    ),
+                    exercises = bab2Stage6Part1Exercises,
+                    exercisesPart1 = bab2Stage6Part1Exercises,
+                    exercisesPart2 = bab2Stage6Part2Exercises
                 )
             )
         ),
-
-        // BAB 3: Angka, Kuantitas & Berhitung Dasar (数字、数量与基数)
         UnitCourse(
             id = "unit_3",
             unitNumber = 3,
-            title = "Angka & Kuantitas",
-            subtitle = "Sistem bilangan 0 - 9999, satuan 个, kuantitas, uang, dan umur",
-            bannerTitle = "Angka & Berhitung",
-            emoji = "🔢",
-            level = "Level 3",
-            story = stories[2],
+            title = "Angka, Jumlah & Usia",
+            subtitle = "Angka 1 & 2, Angka 3 & 4, Angka 5 & Kata Satuan, Dua (Kuantitas) & Nol",
+            bannerTitle = "Angka, Jumlah & Usia",
+            emoji = "",
+            level = "Level 3 (HSK 1)",
+            story = stories.first(),
             nodes = listOf(
-                PathNode("u3_n1", "Angka 1 - 10", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u3_l1"),
-                PathNode("u3_n2", "Puluhan & Ratusan", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u3_l2"),
-                PathNode("u3_n3", "Berapa & Uang", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u3_l3"),
-                PathNode("u3_n4", "Berapa Umurmu?", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u3_l4"),
-                PathNode("u3_n5", "Latihan Komprehensif", Color(0xFFFFC107), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u3_l5"),
-                PathNode("u3_n6", "Kuis Cerita", Color(0xFFFFC107), NodeIconType.BOOK, isCompleted = false, lessonId = "u3_l1"),
-                PathNode("u3_n7", "Checkpoint Bab", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u3_l1"),
-                PathNode("u3_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u3_l1")
+                PathNode("u3_n1", "Angka 1 & 2", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u3_l1"),
+                PathNode("u3_n2", "Angka 3 & 4", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u3_l2"),
+                PathNode("u3_n3", "Angka 5 & Kata Satuan", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u3_l3"),
+                PathNode("u3_n4", "Dua (Kuantitas) & Nol", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u3_l4"),
+                PathNode("u3_n5", "Ratusan & Ribuan", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u3_l5"),
+                PathNode("u3_n6", "Berapa (Kecil & Besar)", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u3_l6"),
+                PathNode("u3_n7", "Satuan Mata Uang", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u3_l7"),
+                PathNode("u3_n8", "Usia & Tahun Ini", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u3_l8"),
+                PathNode("u3_n9", "Kuis Cerita Bab 3", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u3_l1"),
+                PathNode("u3_n10", "Review & Checkpoint Bab 3", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u3_l1")
             ),
             lessons = listOf(
                 Lesson(
                     id = "u3_l1",
-                    title = "Angka 1 - 10",
-                    subtitle = "Angka dasar & Satuan 个",
-                    grammarNote = "Satuan penggolong 个 (gè) digunakan setelah angka dan sebelum kata benda orang/benda umum. Rumus: Angka + 个 + Kata Benda (一个人 = satu orang, 三个学生 = tiga murid).",
+                    title = "Angka 1 & 2",
+                    subtitle = "Kosakata 一, 二",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 一, 二.",
                     newWords = listOf(
-                        Word("w3_1", "一", "yī", "Satu", "Angka", "一个人。", "Yí gè rén.", "Satu orang."),
-                        Word("w3_2", "二", "èr", "Dua", "Angka", "二、三、四。", "Èr, sān, sì.", "Dua, tiga, empat."),
-                        Word("w3_3", "三", "sān", "Tiga", "Angka", "三个朋友。", "Sān gè péngyou.", "Tiga orang teman."),
-                        Word("w3_4", "四", "sì", "Empat", "Angka", "四个老师。", "Sì gè lǎoshī.", "Empat orang guru."),
-                        Word("w3_5", "五", "wǔ", "Lima", "Angka", "五个人。", "Wǔ gè rén.", "Lima orang."),
-                        Word("w3_6", "个", "gè", "Buah / Orang (satuan)", "Satuan", "一个学生。", "Yí gè xuéshēng.", "Seorang murid.")
+                        Word("w3_1", "一", "yī", "satu", "Kosakata HSK 1", "我有一本书。", "Wǒ yǒu yì běnshū", "Saya punya satu buku.", hskLevel = 1),
+                        Word("w3_2", "二", "èr", "dua", "Kosakata HSK 1", "我有一本书。", "Wǒ yǒu yì běnshū", "Saya punya satu buku.", hskLevel = 1)
                     ),
                     exercises = bab3Stage1Part1Exercises,
                     exercisesPart1 = bab3Stage1Part1Exercises,
@@ -3061,14 +485,12 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u3_l2",
-                    title = "Puluhan, Ratusan & Ribuan",
-                    subtitle = "Sistem puluhan & Perbedaan 两 vs 二",
-                    grammarNote = "二 (èr) digunakan untuk menghitung nomor urut dan matematika. 两 (liǎng) wajib digunakan di depan kata penggolong kuantitas (两个, 两百, 两千).",
+                    title = "Angka 3 & 4",
+                    subtitle = "Kosakata 三, 四",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 三, 四.",
                     newWords = listOf(
-                        Word("w3_7", "两", "liǎng", "Dua (kuantitas)", "Angka", "两个人。", "Liǎng gè rén.", "Dua orang."),
-                        Word("w3_8", "零", "líng", "Nol", "Angka", "一百零五。", "Yìbǎi líng wǔ.", "Seratus lima."),
-                        Word("w3_9", "百", "bǎi", "Ratus", "Angka", "一百个学生。", "Yìbǎi gè xuéshēng.", "Seratus orang murid."),
-                        Word("w3_10", "千", "qiān", "Ribu", "Angka", "一千个人。", "Yìqiān gè rén.", "Seribu orang.")
+                        Word("w3_3", "三", "sān", "tiga", "Kosakata HSK 1", "下午三点见。", "Xiàwǔ sān diǎn jiàn", "Sampai jumpa pukul tiga sore.", hskLevel = 1),
+                        Word("w3_4", "四", "sì", "empat", "Kosakata HSK 1", "下午三点见。", "Xiàwǔ sān diǎn jiàn", "Sampai jumpa pukul tiga sore.", hskLevel = 1)
                     ),
                     exercises = bab3Stage2Part1Exercises,
                     exercisesPart1 = bab3Stage2Part1Exercises,
@@ -3076,14 +498,12 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u3_l3",
-                    title = "Kata Tanya Kuantitas & Uang",
-                    subtitle = "Kata tanya 几 vs 多少 & Mata uang 块/元",
-                    grammarNote = "几 (jǐ) untuk menanyakan kuantitas kecil (<10) dan diikuti satuan (几个). 多少 (duōshao) untuk kuantitas umum/besar (多少钱？). 块 (kuài) adalah yuan lisan, 元 (yuán) adalah yuan tulisan.",
+                    title = "Angka 5 & Kata Satuan",
+                    subtitle = "Kosakata 五, 个",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 五, 个.",
                     newWords = listOf(
-                        Word("w3_11", "几", "jǐ", "Berapa (< 10)", "Kata tanya", "你有几个朋友？", "Nǐ yǒu jǐ gè péngyou?", "Kamu punya berapa teman?"),
-                        Word("w3_12", "多少", "duōshao", "Berapa banyak", "Kata tanya", "这个多少钱？", "Zhège duōshao qián?", "Ini berapa harganya?"),
-                        Word("w3_13", "块", "kuài", "Yuan (uang lisan)", "Satuan", "五块钱。", "Wǔ kuài qián.", "Lima yuan."),
-                        Word("w3_14", "元", "yuán", "Yuan (uang resmi)", "Satuan", "二十元。", "Èrshí yuán.", "Dua puluh yuan.")
+                        Word("w3_5", "五", "wǔ", "lima", "Kosakata HSK 1", "我买五个。", "Wǒ mǎi wǔ gè", "Saya beli lima buah.", hskLevel = 1),
+                        Word("w3_6", "个", "gè", "buah / orang (kata satuan)", "Kosakata HSK 1", "我买五个。", "Wǒ mǎi wǔ gè", "Saya beli lima buah.", hskLevel = 1)
                     ),
                     exercises = bab3Stage3Part1Exercises,
                     exercisesPart1 = bab3Stage3Part1Exercises,
@@ -3091,12 +511,12 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u3_l4",
-                    title = "Menanyakan Umur & Usia",
-                    subtitle = "Pola usia: 几岁 / 多大 / 岁",
-                    grammarNote = "Menanyakan anak kecil (<10 tahun): 你几岁？. Menanyakan orang dewasa: 你多大？ / 你今年多大？. Menyatakan usia: Subjek + Angka + 岁 (我二十岁).",
+                    title = "Dua (Kuantitas) & Nol",
+                    subtitle = "Kosakata 两, 零",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 两, 零.",
                     newWords = listOf(
-                        Word("w3_15", "岁", "suì", "Tahun (umur)", "Satuan", "我二十岁。", "Wǒ èrshí suì.", "Saya berumur dua puluh tahun."),
-                        Word("w3_16", "今年", "jīnnián", "Tahun ini", "Waktu", "他今年多大？", "Tā jīnnián duō dà?", "Berapa usianya tahun ini?")
+                        Word("w3_7", "两", "liǎng", "dua (kuantitas)", "Kosakata HSK 1", "我有两个哥哥。", "Wǒ yǒu liǎng gè gēge", "Saya punya dua kakak laki-laki.", hskLevel = 1),
+                        Word("w3_8", "零", "líng", "nol", "Kosakata HSK 1", "我有两个哥哥。", "Wǒ yǒu liǎng gè gēge", "Saya punya dua kakak laki-laki.", hskLevel = 1)
                     ),
                     exercises = bab3Stage4Part1Exercises,
                     exercisesPart1 = bab3Stage4Part1Exercises,
@@ -3104,55 +524,89 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u3_l5",
-                    title = "Latihan Komprehensif Bab 3",
-                    subtitle = "Review seluruh 20 kosakata angka & kuantitas",
-                    grammarNote = "Uji pemahaman komprehensif angka 1-9999, satuan 个, kuantitas 几/多少, harga 块/元, dan usia 岁.",
+                    title = "Ratusan & Ribuan",
+                    subtitle = "Kosakata 百, 千",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 百, 千.",
                     newWords = listOf(
-                        Word("w3_1", "一", "yī", "Satu", "Angka", "一个人。", "Yí gè rén.", "Satu orang."),
-                        Word("w3_7", "两", "liǎng", "Dua (kuantitas)", "Angka", "两块钱。", "Liǎng kuài qián.", "Dua yuan uang."),
-                        Word("w3_12", "多少", "duōshao", "Berapa banyak", "Kata tanya", "这个多少钱？", "Zhège duōshao qián?", "Ini berapa harganya?"),
-                        Word("w3_15", "岁", "suì", "Tahun (umur)", "Satuan", "王飞二十岁。", "WángFēi èrshí suì.", "Wang Fei berumur dua puluh tahun.")
+                        Word("w3_9", "百", "bǎi", "ratus", "Kosakata HSK 1", "这件一百块。", "Zhè jiàn yì bǎi kuài", "Baju ini seratus yuan.", hskLevel = 1),
+                        Word("w3_10", "千", "qiān", "ribu", "Kosakata HSK 1", "这件一百块。", "Zhè jiàn yì bǎi kuài", "Baju ini seratus yuan.", hskLevel = 1)
                     ),
                     exercises = bab3Stage5Part1Exercises,
                     exercisesPart1 = bab3Stage5Part1Exercises,
                     exercisesPart2 = bab3Stage5Part2Exercises
+                ),
+                Lesson(
+                    id = "u3_l6",
+                    title = "Berapa (Kecil & Besar)",
+                    subtitle = "Kosakata 几, 多少",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 几, 多少.",
+                    newWords = listOf(
+                        Word("w3_11", "几", "jǐ", "berapa (jumlah kecil)", "Kosakata HSK 1", "你家有几口人。", "Nǐ jiā yǒu jǐ kǒurén", "Di keluargamu ada berapa orang?", hskLevel = 1),
+                        Word("w3_12", "多少", "duōshao", "berapa banyak / berapa harga", "Kosakata HSK 1", "你家有几口人。", "Nǐ jiā yǒu jǐ kǒurén", "Di keluargamu ada berapa orang?", hskLevel = 1)
+                    ),
+                    exercises = bab3Stage6Part1Exercises,
+                    exercisesPart1 = bab3Stage6Part1Exercises,
+                    exercisesPart2 = bab3Stage6Part2Exercises
+                ),
+                Lesson(
+                    id = "u3_l7",
+                    title = "Satuan Mata Uang",
+                    subtitle = "Kosakata 块, 元",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 块, 元.",
+                    newWords = listOf(
+                        Word("w3_13", "块", "kuài", "yuan (lisan)", "Kosakata HSK 1", "这杯茶十块。", "Zhè bēi chá shí kuài", "Secangkir teh ini sepuluh yuan.", hskLevel = 1),
+                        Word("w3_14", "元", "yuán", "yuan (resmi)", "Kosakata HSK 1", "这杯茶十块。", "Zhè bēi chá shí kuài", "Secangkir teh ini sepuluh yuan.", hskLevel = 1)
+                    ),
+                    exercises = bab3Stage7Part1Exercises,
+                    exercisesPart1 = bab3Stage7Part1Exercises,
+                    exercisesPart2 = bab3Stage7Part2Exercises
+                ),
+                Lesson(
+                    id = "u3_l8",
+                    title = "Usia & Tahun Ini",
+                    subtitle = "Kosakata 岁, 今年",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 岁, 今年.",
+                    newWords = listOf(
+                        Word("w3_15", "岁", "suì", "tahun (usia)", "Kosakata HSK 1", "妹妹今年八岁。", "Mèimei jīnnián bā suì", "Adik perempuan tahun ini delapan tahun.", hskLevel = 1),
+                        Word("w3_16", "今年", "jīnnián", "tahun ini", "Kosakata HSK 1", "妹妹今年八岁。", "Mèimei jīnnián bā suì", "Adik perempuan tahun ini delapan tahun.", hskLevel = 1)
+                    ),
+                    exercises = bab3Stage8Part1Exercises,
+                    exercisesPart1 = bab3Stage8Part1Exercises,
+                    exercisesPart2 = bab3Stage8Part2Exercises
                 )
             )
         ),
-
-        // BAB 4: Waktu, Tanggal & Kalender (时间、日期与日历)
         UnitCourse(
             id = "unit_4",
             unitNumber = 4,
-            title = "Waktu & Kalender",
-            subtitle = "Membaca kalender, jam analog, janji temu, dan durasi",
+            title = "Waktu, Tanggal & Kalender",
+            subtitle = "Hari Ini, Besok & Kemarin, Minggu & Hari Minggu, Tahun & Pergantian Tahun, Tahun Lalu, Bulan & Tanggal",
             bannerTitle = "Waktu, Tanggal & Kalender",
-            emoji = "📅",
-            level = "Level 4",
-            story = stories[3],
+            emoji = "",
+            level = "Level 4 (HSK 1)",
+            story = stories.first(),
             nodes = listOf(
-                PathNode("u4_n1", "Hari & Pekan", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u4_l1"),
-                PathNode("u4_n2", "Tanggal & Bulan", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u4_l2"),
-                PathNode("u4_n3", "Jam & Menit", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u4_l3"),
-                PathNode("u4_n4", "Durasi & Waktu", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u4_l4"),
-                PathNode("u4_n5", "Janji Temu", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u4_l5"),
-                PathNode("u4_n6", "Evaluasi Kalender", Color(0xFFFFC107), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u4_l6"),
-                PathNode("u4_n7", "Kuis Cerita", Color(0xFFFFC107), NodeIconType.BOOK, isCompleted = false, lessonId = "u4_l1"),
-                PathNode("u4_n8", "Checkpoint Bab", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u4_l1"),
-                PathNode("u4_n9", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u4_l1")
+                PathNode("u4_n1", "Hari Ini, Besok & Kemarin", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u4_l1"),
+                PathNode("u4_n2", "Minggu & Hari Minggu", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u4_l2"),
+                PathNode("u4_n3", "Tahun & Pergantian Tahun", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u4_l3"),
+                PathNode("u4_n4", "Tahun Lalu, Bulan & Tanggal", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u4_l4"),
+                PathNode("u4_n5", "Sekarang, Jam & Menit", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u4_l5"),
+                PathNode("u4_n6", "Setengah & Durasi Jam", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u4_l6"),
+                PathNode("u4_n7", "Waktu, Saat & Menit", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u4_l7"),
+                PathNode("u4_n8", "Bertemu & Sampai Jumpa", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u4_l8"),
+                PathNode("u4_n9", "Kuis Cerita Bab 4", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u4_l1"),
+                PathNode("u4_n10", "Review & Checkpoint Bab 4", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u4_l1")
             ),
             lessons = listOf(
                 Lesson(
                     id = "u4_l1",
-                    title = "Hari & Pekan",
-                    subtitle = "Hari ini, besok, kemarin, dan 星期",
-                    grammarNote = "Nama hari dibentuk dari 星期 + Angka 1-6 (星期一 = Senin ... 星期六 = Sabtu). Khusus hari Minggu adalah 星期天 atau 星期日.",
+                    title = "Hari Ini, Besok & Kemarin",
+                    subtitle = "Kosakata 今天, 明天, 昨天",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 今天, 明天, 昨天.",
                     newWords = listOf(
-                        Word("w4_1", "今天", "jīntiān", "Hari ini", "Waktu", "今天是星期一。", "Jīntiān shì xīngqīyī.", "Hari ini adalah hari Senin."),
-                        Word("w4_2", "明天", "míngtiān", "Besok", "Waktu", "明天是星期二。", "Míngtiān shì xīngqī'èr.", "Besok adalah hari Selasa."),
-                        Word("w4_3", "昨天", "zuótiān", "Kemarin", "Waktu", "昨天是星期天。", "Zuótiān shì xīngqītiān.", "Kemarin adalah hari Minggu."),
-                        Word("w4_4", "星期", "xīngqī", "Minggu / pekan", "Waktu", "今天星期几？", "Jīntiān xīngqī jǐ?", "Hari ini hari apa?"),
-                        Word("w4_5", "星期天", "xīngqītiān", "Hari Minggu", "Waktu", "星期天见。", "Xīngqītiān jiàn.", "Sampai jumpa hari Minggu.")
+                        Word("w4_1", "今天", "jīntiān", "hari ini", "Kosakata HSK 1", "今天天气真好。", "Jīntiān tiānqì zhēn hǎo", "Cuaca hari ini benar-benar cerah.", hskLevel = 1),
+                        Word("w4_2", "明天", "míngtiān", "besok", "Kosakata HSK 1", "今天天气真好。", "Jīntiān tiānqì zhēn hǎo", "Cuaca hari ini benar-benar cerah.", hskLevel = 1),
+                        Word("w4_3", "昨天", "zuótiān", "kemarin", "Kosakata HSK 1", "今天天气真好。", "Jīntiān tiānqì zhēn hǎo", "Cuaca hari ini benar-benar cerah.", hskLevel = 1)
                     ),
                     exercises = bab4Stage1Part1Exercises,
                     exercisesPart1 = bab4Stage1Part1Exercises,
@@ -3160,16 +614,12 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u4_l2",
-                    title = "Tanggal & Bulan",
-                    subtitle = "Format tanggal makro ke mikro: 年 - 月 - 日/号",
-                    grammarNote = "Format kalender Mandarin selalu dari unit terbesar ke terkecil: Tahun (年) -> Bulan (月) -> Tanggal (号/日). Contoh: 2024年10月5号.",
+                    title = "Minggu & Hari Minggu",
+                    subtitle = "Kosakata 星期, 星期天",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 星期, 星期天.",
                     newWords = listOf(
-                        Word("w4_6", "年", "nián", "Tahun", "Waktu", "今年是二零二四年。", "Jīnnián shì èrlíng'èrsìnián.", "Tahun ini adalah tahun 2024."),
-                        Word("w4_7", "今年", "jīnnián", "Tahun ini", "Waktu", "今年很好。", "Jīnnián hěn hǎo.", "Tahun ini sangat baik."),
-                        Word("w4_8", "明年", "míngnián", "Tahun depan", "Waktu", "明年我去中国。", "Míngnián wǒ qù Zhōngguó.", "Tahun depan saya pergi ke Tiongkok."),
-                        Word("w4_9", "去年", "qùnián", "Tahun lalu", "Waktu", "去年他是学生。", "Qùnián tā shì xuéshēng.", "Tahun lalu dia adalah murid."),
-                        Word("w4_10", "月", "yuè", "Bulan", "Waktu", "今天几月几号？", "Jīntiān jǐ yuè jǐ hào?", "Hari ini tanggal berapa?"),
-                        Word("w4_11", "号", "hào", "Nomor / tanggal", "Waktu", "十月五号。", "Shíyuè wǔhào.", "Tanggal 5 Oktober.")
+                        Word("w4_4", "星期", "xīngqī", "pekan / hari", "Kosakata HSK 1", "今天星期几呀。", "Jīntiān xīngqī jǐ ya", "Hari ini hari apa ya?", hskLevel = 1),
+                        Word("w4_5", "星期天", "xīngqītiān", "hari Minggu", "Kosakata HSK 1", "今天星期几呀。", "Jīntiān xīngqī jǐ ya", "Hari ini hari apa ya?", hskLevel = 1)
                     ),
                     exercises = bab4Stage2Part1Exercises,
                     exercisesPart1 = bab4Stage2Part1Exercises,
@@ -3177,14 +627,13 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u4_l3",
-                    title = "Jam Analog & Menit",
-                    subtitle = "Menanyakan waktu: 现在几点？ dan penggunaan 半",
-                    grammarNote = "Pukul jam: Angka + 点 (diǎn). Menit: Angka + 分 (fēn). Setengah jam (30 menit): 半 (bàn). Contoh: 两点半 (02:30), 九点十分 (09:10).",
+                    title = "Tahun & Pergantian Tahun",
+                    subtitle = "Kosakata 年, 今年, 明年",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 年, 今年, 明年.",
                     newWords = listOf(
-                        Word("w4_12", "现在", "xiànzài", "Sekarang", "Waktu", "现在几点？", "Xiànzài jǐ diǎn?", "Sekarang jam berapa?"),
-                        Word("w4_13", "点", "diǎn", "Jam (pukul)", "Waktu", "现在八点。", "Xiànzài bā diǎn.", "Sekarang jam delapan."),
-                        Word("w4_14", "分", "fēn", "Menit", "Waktu", "九点十分。", "Jiǔ diǎn shí fēn.", "Jam 09:10."),
-                        Word("w4_15", "半", "bàn", "Setengah / separuh", "Waktu", "十点半。", "Shí diǎn bàn.", "Jam 10:30.")
+                        Word("w4_6", "年", "nián", "tahun", "Kosakata HSK 1", "我来中国两年。", "Wǒ lái Zhōngguó liǎng nián", "Saya sudah di Tiongkok dua tahun.", hskLevel = 1),
+                        Word("w4_7", "今年", "jīnnián", "tahun ini", "Kosakata HSK 1", "我来中国两年。", "Wǒ lái Zhōngguó liǎng nián", "Saya sudah di Tiongkok dua tahun.", hskLevel = 1),
+                        Word("w4_8", "明年", "míngnián", "tahun depan", "Kosakata HSK 1", "我来中国两年。", "Wǒ lái Zhōngguó liǎng nián", "Saya sudah di Tiongkok dua tahun.", hskLevel = 1)
                     ),
                     exercises = bab4Stage3Part1Exercises,
                     exercisesPart1 = bab4Stage3Part1Exercises,
@@ -3192,14 +641,13 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u4_l4",
-                    title = "Durasi & Konsep Waktu",
-                    subtitle = "Durasi jam 小时, waktu 时间, dan 什么时候",
-                    grammarNote = "Durasi: Angka + 个 + 小时 (一个小时 = 1 jam). Menanyakan kapan: 什么时候 (shénme shíhou). Contoh: 你什么时候去？ (Kapan kamu pergi?).",
+                    title = "Tahun Lalu, Bulan & Tanggal",
+                    subtitle = "Kosakata 去年, 月, 号",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 去年, 月, 号.",
                     newWords = listOf(
-                        Word("w4_16", "小时", "xiǎoshí", "Jam (durasi)", "Waktu", "一个小时。", "Yí gè xiǎoshí.", "Satu jam."),
-                        Word("w4_17", "时间", "shíjiān", "Waktu", "Waktu", "我有时间。", "Wǒ yǒu shíjiān.", "Saya punya waktu."),
-                        Word("w4_18", "时候", "shíhou", "Saat / waktu", "Waktu", "什么时候？", "Shénme shíhou?", "Kapan?"),
-                        Word("w4_19", "分钟", "fēnzhōng", "Menit (durasi)", "Waktu", "五分钟。", "Wǔ fēnzhōng.", "Lima menit.")
+                        Word("w4_9", "去年", "qùnián", "tahun lalu", "Kosakata HSK 1", "去年我学汉语。", "Qùnián wǒ xué Hànyǔ", "Tahun lalu saya belajar bahasa Mandarin.", hskLevel = 1),
+                        Word("w4_10", "月", "yuè", "bulan", "Kosakata HSK 1", "去年我学汉语。", "Qùnián wǒ xué Hànyǔ", "Tahun lalu saya belajar bahasa Mandarin.", hskLevel = 1),
+                        Word("w4_11", "号", "hào", "tanggal", "Kosakata HSK 1", "去年我学汉语。", "Qùnián wǒ xué Hànyǔ", "Tahun lalu saya belajar bahasa Mandarin.", hskLevel = 1)
                     ),
                     exercises = bab4Stage4Part1Exercises,
                     exercisesPart1 = bab4Stage4Part1Exercises,
@@ -3207,12 +655,13 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u4_l5",
-                    title = "Janji Temu & Jadwal",
-                    subtitle = "Pola Waktu + 见 (Sampai jumpa...)",
-                    grammarNote = "Pola membuat janji temu: Waktu + 见 (jiàn). Contoh: 明天见 (sampai jumpa besok), 三点见 (jumpa jam 3), 星期天见 (jumpa hari Minggu).",
+                    title = "Sekarang, Jam & Menit",
+                    subtitle = "Kosakata 现在, 点, 分",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 现在, 点, 分.",
                     newWords = listOf(
-                        Word("w4_20", "见", "jiàn", "Bertemu / melihat", "Kata kerja", "明天见。", "Míngtiān jiàn.", "Sampai jumpa besok."),
-                        Word("w4_21", "再见", "zàijiàn", "Selamat tinggal", "Ungkapan", "老师再见。", "Lǎoshī zàijiàn.", "Selamat tinggal guru.")
+                        Word("w4_12", "现在", "xiànzài", "sekarang", "Kosakata HSK 1", "现在几点了。", "Xiànzài jǐ diǎn le", "Sekarang pukul berapa?", hskLevel = 1),
+                        Word("w4_13", "点", "diǎn", "jam / pukul", "Kosakata HSK 1", "现在几点了。", "Xiànzài jǐ diǎn le", "Sekarang pukul berapa?", hskLevel = 1),
+                        Word("w4_14", "分", "fēn", "menit", "Kosakata HSK 1", "现在几点了。", "Xiànzài jǐ diǎn le", "Sekarang pukul berapa?", hskLevel = 1)
                     ),
                     exercises = bab4Stage5Part1Exercises,
                     exercisesPart1 = bab4Stage5Part1Exercises,
@@ -3220,56 +669,75 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u4_l6",
-                    title = "Evaluasi Komprehensif Kalender",
-                    subtitle = "Review 21 kosakata waktu, tanggal & kalender",
-                    grammarNote = "Uji pemahaman komprehensif seluruh 21 kosakata Bab 4: hari dalam sepekan, tanggal & bulan kalender, pembacaan jam, durasi, dan janji temu.",
+                    title = "Setengah & Durasi Jam",
+                    subtitle = "Kosakata 半, 小时",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 半, 小时.",
                     newWords = listOf(
-                        Word("w4_1", "今天", "jīntiān", "Hari ini", "Waktu", "今天星期几？", "Jīntiān xīngqī jǐ?", "Hari ini hari apa?"),
-                        Word("w4_12", "现在", "xiànzài", "Sekarang", "Waktu", "现在几点？", "Xiànzài jǐ diǎn?", "Sekarang jam berapa?"),
-                        Word("w4_18", "时候", "shíhou", "Saat / waktu", "Waktu", "什么时候见？", "Shénme shíhou jiàn?", "Kapan kita bertemu?"),
-                        Word("w4_20", "见", "jiàn", "Bertemu", "Kata kerja", "明天见。", "Míngtiān jiàn.", "Sampai jumpa besok.")
+                        Word("w4_15", "半", "bàn", "setengah", "Kosakata HSK 1", "七点半起床。", "Qī diǎn bàn qǐchuáng", "Bangun tidur pukul setengah delapan.", hskLevel = 1),
+                        Word("w4_16", "小时", "xiǎoshí", "jam (durasi)", "Kosakata HSK 1", "七点半起床。", "Qī diǎn bàn qǐchuáng", "Bangun tidur pukul setengah delapan.", hskLevel = 1)
                     ),
                     exercises = bab4Stage6Part1Exercises,
                     exercisesPart1 = bab4Stage6Part1Exercises,
                     exercisesPart2 = bab4Stage6Part2Exercises
+                ),
+                Lesson(
+                    id = "u4_l7",
+                    title = "Waktu, Saat & Menit",
+                    subtitle = "Kosakata 时间, 时候, 分钟",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 时间, 时候, 分钟.",
+                    newWords = listOf(
+                        Word("w4_17", "时间", "shíjiān", "waktu", "Kosakata HSK 1", "你周末有时间吗。", "Nǐ zhōumò yǒu shíjiān ma", "Apakah kamu ada waktu akhir pekan ini?", hskLevel = 1),
+                        Word("w4_18", "时候", "shíhou", "ketika / saat", "Kosakata HSK 1", "你周末有时间吗。", "Nǐ zhōumò yǒu shíjiān ma", "Apakah kamu ada waktu akhir pekan ini?", hskLevel = 1),
+                        Word("w4_19", "分钟", "fēnzhōng", "menit (durasi)", "Kosakata HSK 1", "你周末有时间吗。", "Nǐ zhōumò yǒu shíjiān ma", "Apakah kamu ada waktu akhir pekan ini?", hskLevel = 1)
+                    ),
+                    exercises = bab4Stage7Part1Exercises,
+                    exercisesPart1 = bab4Stage7Part1Exercises,
+                    exercisesPart2 = bab4Stage7Part2Exercises
+                ),
+                Lesson(
+                    id = "u4_l8",
+                    title = "Bertemu & Sampai Jumpa",
+                    subtitle = "Kosakata 见, 再见",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 见, 再见.",
+                    newWords = listOf(
+                        Word("w4_20", "见", "jiàn", "bertemu", "Kosakata HSK 1", "下午三点见。", "Xiàwǔ sān diǎn jiàn", "Sampai jumpa pukul tiga sore.", hskLevel = 1),
+                        Word("w4_21", "再见", "zàijiàn", "sampai jumpa", "Kosakata HSK 1", "下午三点见。", "Xiàwǔ sān diǎn jiàn", "Sampai jumpa pukul tiga sore.", hskLevel = 1)
+                    ),
+                    exercises = bab4Stage8Part1Exercises,
+                    exercisesPart1 = bab4Stage8Part1Exercises,
+                    exercisesPart2 = bab4Stage8Part2Exercises
                 )
             )
         ),
-
-        // BAB 5: Aktivitas Harian: Pagi Hingga Malam (从早到晚的日常作息)
         UnitCourse(
             id = "unit_5",
             unitNumber = 5,
-            title = "Aktivitas Harian",
-            subtitle = "Rutinitas bangun, sarapan, bekerja, hingga tidur malam",
-            bannerTitle = "Aktivitas Pagi Hingga Malam",
-            emoji = "🌅",
-            level = "Level 5",
-            story = stories[4],
+            title = "Aktivitas Harian & Rutinitas",
+            subtitle = "Pagi Hari & Pagi Sekali, Menjelang Siang & Tengah Hari, Sore & Malam Hari, Siang Hari & Bangun Tidur",
+            bannerTitle = "Aktivitas Harian & Rutinitas",
+            emoji = "",
+            level = "Level 5 (HSK 1)",
+            story = stories.first(),
             nodes = listOf(
-                PathNode("u5_n1", "Pagi & Malam", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u5_l1"),
-                PathNode("u5_n2", "Bangun & Tidur", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u5_l2"),
-                PathNode("u5_n3", "3 Waktu Makan", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u5_l3"),
-                PathNode("u5_n4", "Sedang Berlangsung", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u5_l4"),
-                PathNode("u5_n5", "Evaluasi Harian", Color(0xFFFFC107), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u5_l5"),
-                PathNode("u5_n6", "Kuis Cerita", Color(0xFFFFC107), NodeIconType.BOOK, isCompleted = false, lessonId = "u5_l1"),
-                PathNode("u5_n7", "Checkpoint Bab", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u5_l1"),
-                PathNode("u5_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u5_l1")
+                PathNode("u5_n1", "Pagi Hari & Pagi Sekali", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u5_l1"),
+                PathNode("u5_n2", "Menjelang Siang & Tengah Hari", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u5_l2"),
+                PathNode("u5_n3", "Sore & Malam Hari", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u5_l3"),
+                PathNode("u5_n4", "Siang Hari & Bangun Tidur", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u5_l4"),
+                PathNode("u5_n5", "Tidur & Beristirahat", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u5_l5"),
+                PathNode("u5_n6", "Sarapan, Makan Siang & Malam", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u5_l6"),
+                PathNode("u5_n7", "Sedang Berlangsung & Sebentar", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u5_l7"),
+                PathNode("u5_n8", "Kuis Cerita Bab 5", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u5_l1"),
+                PathNode("u5_n9", "Review & Checkpoint Bab 5", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u5_l1")
             ),
             lessons = listOf(
                 Lesson(
                     id = "u5_l1",
-                    title = "Pagi, Siang & Malam",
-                    subtitle = "Pembagian waktu dalam sehari dan salam sapaan",
-                    grammarNote = "Keterangan segmen hari diletakkan sebelum jam: 早上 (pagi), 上午 (pagi menjelang siang), 中午 (siang), 下午 (sore), 晚上 (malam). Contoh: 早上八点 (jam 8 pagi).",
+                    title = "Pagi Hari & Pagi Sekali",
+                    subtitle = "Kosakata 早上, 早",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 早上, 早.",
                     newWords = listOf(
-                        Word("w5_1", "早上", "zǎoshang", "Pagi", "Waktu", "老师早上好！", "Lǎoshī zǎoshang hǎo!", "Selamat pagi guru!"),
-                        Word("w5_2", "早", "zǎo", "Pagi / awal", "Kata sifat", "你来得很早。", "Nǐ lái de hěn zǎo.", "Kamu datang sangat awal."),
-                        Word("w5_3", "上午", "shàngwǔ", "Pagi menjelang siang", "Waktu", "上午九点。", "Shàngwǔ jiǔ diǎn.", "Jam 9 pagi."),
-                        Word("w5_4", "中午", "zhōngwǔ", "Tengah hari", "Waktu", "中午十二点。", "Zhōngwǔ shí'èr diǎn.", "Jam 12 siang."),
-                        Word("w5_5", "下午", "xiàwǔ", "Sore", "Waktu", "下午三点。", "Xiàwǔ sān diǎn.", "Jam 3 sore."),
-                        Word("w5_6", "晚上", "wǎnshang", "Malam", "Waktu", "晚上八点。", "Wǎnshang bā diǎn.", "Jam 8 malam."),
-                        Word("w5_7", "白天", "báitiān", "Siang hari", "Waktu", "白天他在学校。", "Báitiān tā zài xuéxiào.", "Siang hari dia di sekolah.")
+                        Word("w5_1", "早上", "zǎoshang", "pagi hari", "Kosakata HSK 1", "早上好精神真好。", "Zǎoshang hǎo jīngshen zhēn hǎo", "Selamat pagi, kelihatan segar sekali.", hskLevel = 1),
+                        Word("w5_2", "早", "zǎo", "pagi / awal", "Kosakata HSK 1", "早上好精神真好。", "Zǎoshang hǎo jīngshen zhēn hǎo", "Selamat pagi, kelihatan segar sekali.", hskLevel = 1)
                     ),
                     exercises = bab5Stage1Part1Exercises,
                     exercisesPart1 = bab5Stage1Part1Exercises,
@@ -3277,14 +745,12 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u5_l2",
-                    title = "Bangun & Tidur",
-                    subtitle = "Kosakata 起床, 睡觉, 睡, dan 休息",
-                    grammarNote = "Rumus aktivitas: Subjek + Waktu + Aktivitas. Contoh: 我七点起床 (Saya bangun jam 7), 他十点睡觉 (Dia tidur jam 10). Durasi tidur: 睡 + Angka + 个小时.",
+                    title = "Menjelang Siang & Tengah Hari",
+                    subtitle = "Kosakata 上午, 中午",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 上午, 中午.",
                     newWords = listOf(
-                        Word("w5_8", "起床", "qǐchuáng", "Bangun tidur", "Kata kerja", "我七点起床。", "Wǒ qī diǎn qǐchuáng.", "Saya bangun jam 7."),
-                        Word("w5_9", "睡觉", "shuìjiào", "Tidur", "Kata kerja", "他十点睡觉。", "Tā shí diǎn shuìjiào.", "Dia tidur jam 10."),
-                        Word("w5_10", "睡", "shuì", "Tidur", "Kata kerja", "我睡八个小时。", "Wǒ shuì bā gè xiǎoshí.", "Saya tidur 8 jam."),
-                        Word("w5_11", "休息", "xiūxi", "Beristirahat", "Kata kerja", "我想休息。", "Wǒ xiǎng xiūxi.", "Saya ingin istirahat.")
+                        Word("w5_3", "上午", "shàngwǔ", "pagi menjelang siang", "Kosakata HSK 1", "上午我有汉语课。", "Shàngwǔ wǒ yǒu Hànyǔkè", "Pagi menjelang siang saya ada kelas Mandarin.", hskLevel = 1),
+                        Word("w5_4", "中午", "zhōngwǔ", "tengah hari / siang", "Kosakata HSK 1", "上午我有汉语课。", "Shàngwǔ wǒ yǒu Hànyǔkè", "Pagi menjelang siang saya ada kelas Mandarin.", hskLevel = 1)
                     ),
                     exercises = bab5Stage2Part1Exercises,
                     exercisesPart1 = bab5Stage2Part1Exercises,
@@ -3292,13 +758,12 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u5_l3",
-                    title = "3 Waktu Makan",
-                    subtitle = "Sarapan 早饭, Makan Siang 午饭 & Makan Malam 晚饭",
-                    grammarNote = "Kata 吃 (chī) berpadu dengan 饭 (fàn): 早饭 (sarapan), 午饭 (makan siang), 晚饭 (makan malam). Pola: 吃 + Makanan. Contoh: 你吃早饭了吗？ (Sudah sarapankah?).",
+                    title = "Sore & Malam Hari",
+                    subtitle = "Kosakata 下午, 晚上",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 下午, 晚上.",
                     newWords = listOf(
-                        Word("w5_12", "早饭", "zǎofàn", "Sarapan", "Makanan", "我吃早饭。", "Wǒ chī zǎofàn.", "Saya makan sarapan."),
-                        Word("w5_13", "午饭", "wǔfàn", "Makan siang", "Makanan", "十二点吃午饭。", "Shí'èr diǎn chī wǔfàn.", "Jam 12 makan siang."),
-                        Word("w5_14", "晚饭", "wǎnfàn", "Makan malam", "Makanan", "晚上七点吃晚饭。", "Wǎnshang qī diǎn chī wǎnfàn.", "Jam 7 malam makan malam.")
+                        Word("w5_5", "下午", "xiàwǔ", "sore hari", "Kosakata HSK 1", "下午我去图书馆。", "Xiàwǔ wǒ qù túshūguǎn", "Sore ini saya pergi ke perpustakaan.", hskLevel = 1),
+                        Word("w5_6", "晚上", "wǎnshang", "malam hari", "Kosakata HSK 1", "下午我去图书馆。", "Xiàwǔ wǒ qù túshūguǎn", "Sore ini saya pergi ke perpustakaan.", hskLevel = 1)
                     ),
                     exercises = bab5Stage3Part1Exercises,
                     exercisesPart1 = bab5Stage3Part1Exercises,
@@ -3306,13 +771,12 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u5_l4",
-                    title = "Sedang Berlangsung",
-                    subtitle = "Aspek progresif 正在 / 在 dan durasi sejenak 一下",
-                    grammarNote = "Aspek aksi sedang berlangsung: Subjek + 正在 / 在 + Kata Kerja. Contoh: 我正在吃饭 (Saya sedang makan). Bentuk tindakan sejenak: Kata Kerja + 一下 (休息一下 = istirahat sebentar, 看一下 = lihat sebentar).",
+                    title = "Siang Hari & Bangun Tidur",
+                    subtitle = "Kosakata 白天, 起床",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 白天, 起床.",
                     newWords = listOf(
-                        Word("w5_15", "正在", "zhèngzài", "Sedang dalam proses", "Keterangan", "我正在看书。", "Wǒ zhèngzài kànshū.", "Saya sedang membaca buku."),
-                        Word("w5_16", "在", "zài", "Di / sedang", "Keterangan", "你在做什么？", "Nǐ zài zuò shénme?", "Kamu sedang apa?"),
-                        Word("w5_17", "一下", "yíxià", "Sebentar / sejenak", "Keterangan", "休息一下吧。", "Xiūxi yíxià ba.", "Istirahatlah sebentar.")
+                        Word("w5_7", "白天", "báitiān", "siang hari", "Kosakata HSK 1", "白天我在公司上班。", "Báitiān wǒ zài gōngsī shàngbān", "Siang hari saya bekerja di kantor.", hskLevel = 1),
+                        Word("w5_8", "起床", "qǐchuáng", "bangun tidur", "Kosakata HSK 1", "白天我在公司上班。", "Báitiān wǒ zài gōngsī shàngbān", "Siang hari saya bekerja di kantor.", hskLevel = 1)
                     ),
                     exercises = bab5Stage4Part1Exercises,
                     exercisesPart1 = bab5Stage4Part1Exercises,
@@ -3320,57 +784,78 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u5_l5",
-                    title = "Evaluasi Rutinitas Harian",
-                    subtitle = "Review 18 kosakata rutinitas dari pagi hingga malam",
-                    grammarNote = "Evaluasi terpadu: menyusun narasi rutinitas harian dari bangun pagi, sarapan, belajar/bekerja, makan siang, hingga istirahat dan tidur malam.",
+                    title = "Tidur & Beristirahat",
+                    subtitle = "Kosakata 睡觉, 睡, 休息",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 睡觉, 睡, 休息.",
                     newWords = listOf(
-                        Word("w5_1", "早上", "zǎoshang", "Pagi", "Waktu", "早上好！", "Zǎoshang hǎo!", "Selamat pagi!"),
-                        Word("w5_8", "起床", "qǐchuáng", "Bangun", "Kata kerja", "七点起床。", "Qī diǎn qǐchuáng.", "Bangun jam 7."),
-                        Word("w5_12", "早饭", "zǎofàn", "Sarapan", "Makanan", "吃早饭。", "Chī zǎofàn.", "Makan sarapan."),
-                        Word("w5_15", "正在", "zhèngzài", "Sedang", "Keterangan", "正在做什么？", "Zhèngzài zuò shénme?", "Sedang melakukan apa?"),
-                        Word("w5_9", "睡觉", "shuìjiào", "Tidur", "Kata kerja", "十点睡觉。", "Shí diǎn shuìjiào.", "Tidur jam 10.")
+                        Word("w5_9", "睡觉", "shuìjiào", "tidur", "Kosakata HSK 1", "太晚了快睡觉。", "Tài wǎn le kuài shuìjiào", "Sudah malam sekali, cepat tidur.", hskLevel = 1),
+                        Word("w5_10", "睡", "shuì", "tidur (singkat)", "Kosakata HSK 1", "太晚了快睡觉。", "Tài wǎn le kuài shuìjiào", "Sudah malam sekali, cepat tidur.", hskLevel = 1),
+                        Word("w5_11", "休息", "xiūxi", "istirahat", "Kosakata HSK 1", "太晚了快睡觉。", "Tài wǎn le kuài shuìjiào", "Sudah malam sekali, cepat tidur.", hskLevel = 1)
                     ),
                     exercises = bab5Stage5Part1Exercises,
                     exercisesPart1 = bab5Stage5Part1Exercises,
                     exercisesPart2 = bab5Stage5Part2Exercises
+                ),
+                Lesson(
+                    id = "u5_l6",
+                    title = "Sarapan, Makan Siang & Malam",
+                    subtitle = "Kosakata 早饭, 午饭, 晚饭",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 早饭, 午饭, 晚饭.",
+                    newWords = listOf(
+                        Word("w5_12", "早饭", "zǎofàn", "sarapan", "Kosakata HSK 1", "你吃早饭了吗。", "Nǐ chī zǎofàn le ma", "Kamu sudah sarapan?", hskLevel = 1),
+                        Word("w5_13", "午饭", "wǔfàn", "makan siang", "Kosakata HSK 1", "你吃早饭了吗。", "Nǐ chī zǎofàn le ma", "Kamu sudah sarapan?", hskLevel = 1),
+                        Word("w5_14", "晚饭", "wǎnfàn", "makan malam", "Kosakata HSK 1", "你吃早饭了吗。", "Nǐ chī zǎofàn le ma", "Kamu sudah sarapan?", hskLevel = 1)
+                    ),
+                    exercises = bab5Stage6Part1Exercises,
+                    exercisesPart1 = bab5Stage6Part1Exercises,
+                    exercisesPart2 = bab5Stage6Part2Exercises
+                ),
+                Lesson(
+                    id = "u5_l7",
+                    title = "Sedang Berlangsung & Sebentar",
+                    subtitle = "Kosakata 正在, 在, 一下",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 正在, 在, 一下.",
+                    newWords = listOf(
+                        Word("w5_15", "正在", "zhèngzài", "sedang", "Kosakata HSK 1", "他正在看书呢。", "Tā zhèngzài kàn shū ne", "Dia sedang membaca buku.", hskLevel = 1),
+                        Word("w5_16", "在", "zài", "sedang / di", "Kosakata HSK 1", "他正在看书呢。", "Tā zhèngzài kàn shū ne", "Dia sedang membaca buku.", hskLevel = 1),
+                        Word("w5_17", "一下", "yíxià", "sebentar / sekali", "Kosakata HSK 1", "他正在看书呢。", "Tā zhèngzài kàn shū ne", "Dia sedang membaca buku.", hskLevel = 1)
+                    ),
+                    exercises = bab5Stage7Part1Exercises,
+                    exercisesPart1 = bab5Stage7Part1Exercises,
+                    exercisesPart2 = bab5Stage7Part2Exercises
                 )
             )
         ),
-
-        // BAB 6: Keluarga & Kehangatan Rumah (家庭成员与温馨居所)
         UnitCourse(
             id = "unit_6",
             unitNumber = 6,
-            title = "Keluarga & Rumah",
-            subtitle = "Orang tua, saudara, anak, tempat tinggal, dan perabot kamar",
-            bannerTitle = "Keluarga & Kehangatan Rumah",
-            emoji = "🏡",
-            level = "Level 6",
-            story = stories[5],
+            title = "Keluarga & Suasana Rumah",
+            subtitle = "Ayah & Ibu, Kakak Laki-laki & Perempuan, Adik Laki-laki & Perempuan, Putra & Putri",
+            bannerTitle = "Keluarga & Suasana Rumah",
+            emoji = "",
+            level = "Level 6 (HSK 1)",
+            story = stories.first(),
             nodes = listOf(
-                PathNode("u6_n1", "Orang Tua & Saudara", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u6_l1"),
-                PathNode("u6_n2", "Anak & Satuan 口", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u6_l2"),
-                PathNode("u6_n3", "Tempat Tinggal 住", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u6_l3"),
-                PathNode("u6_n4", "Kamar & Perabot", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u6_l4"),
-                PathNode("u6_n5", "Usia & Relasi", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u6_l5"),
-                PathNode("u6_n6", "Evaluasi Rumah", Color(0xFFFFC107), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u6_l6"),
-                PathNode("u6_n7", "Kuis Cerita", Color(0xFFFFC107), NodeIconType.BOOK, isCompleted = false, lessonId = "u6_l1"),
-                PathNode("u6_n8", "Checkpoint Bab", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u6_l1"),
-                PathNode("u6_n9", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u6_l1")
+                PathNode("u6_n1", "Ayah & Ibu", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u6_l1"),
+                PathNode("u6_n2", "Kakak Laki-laki & Perempuan", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u6_l2"),
+                PathNode("u6_n3", "Adik Laki-laki & Perempuan", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u6_l3"),
+                PathNode("u6_n4", "Putra & Putri", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u6_l4"),
+                PathNode("u6_n5", "Anak-anak & Anggota Keluarga", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u6_l5"),
+                PathNode("u6_n6", "Rumah, Keluarga & Tinggal", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u6_l6"),
+                PathNode("u6_n7", "Kamar & Meja", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u6_l7"),
+                PathNode("u6_n8", "Kursi & Usia", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u6_l8"),
+                PathNode("u6_n9", "Kuis Cerita Bab 6", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u6_l1"),
+                PathNode("u6_n10", "Review & Checkpoint Bab 6", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u6_l1")
             ),
             lessons = listOf(
                 Lesson(
                     id = "u6_l1",
-                    title = "Orang Tua & Saudara Kandung",
-                    subtitle = "Ayah, ibu, kakak, dan adik",
-                    grammarNote = "Menyatakan kepemilikan keluarga: '我 + Anggota Keluarga' (de bisa dihilangkan untuk keluarga dekat: 我爸爸, 我妈妈). Pola kepunyaan: 有 (punya) vs 没有 (tidak punya).",
+                    title = "Ayah & Ibu",
+                    subtitle = "Kosakata 爸爸, 妈妈",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 爸爸, 妈妈.",
                     newWords = listOf(
-                        Word("w6_1", "爸爸", "bàba", "Ayah", "Keluarga", "这是我爸爸。", "Zhè shì wǒ bàba.", "Ini adalah ayah saya."),
-                        Word("w6_2", "妈妈", "māma", "Ibu", "Keluarga", "我爱爸爸妈妈。", "Wǒ ài bàba māma.", "Saya menyayangi ayah dan ibu."),
-                        Word("w6_3", "哥哥", "gēge", "Kakak laki-laki", "Keluarga", "他是我哥哥。", "Tā shì wǒ gēge.", "Dia adalah kakak laki-laki saya."),
-                        Word("w6_4", "姐姐", "jiějie", "Kakak perempuan", "Keluarga", "那是我姐姐。", "Nà shì wǒ jiějie.", "Itu adalah kakak perempuan saya."),
-                        Word("w6_5", "弟弟", "dìdi", "Adik laki-laki", "Keluarga", "他有两个弟弟。", "Tā yǒu liǎng gè dìdi.", "Dia punya dua adik laki-laki."),
-                        Word("w6_6", "妹妹", "mèimei", "Adik perempuan", "Keluarga", "我有一个妹妹。", "Wǒ yǒu yí gè mèimei.", "Saya punya seorang adik perempuan.")
+                        Word("w6_1", "爸爸", "bàba", "ayah", "Kosakata HSK 1", "我爸爸是医生。", "Wǒ bàba shì yīshēng", "Ayah saya adalah dokter.", hskLevel = 1),
+                        Word("w6_2", "妈妈", "māma", "ibu", "Kosakata HSK 1", "我爸爸是医生。", "Wǒ bàba shì yīshēng", "Ayah saya adalah dokter.", hskLevel = 1)
                     ),
                     exercises = bab6Stage1Part1Exercises,
                     exercisesPart1 = bab6Stage1Part1Exercises,
@@ -3378,15 +863,12 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u6_l2",
-                    title = "Anak & Kuantitas Anggota Keluarga",
-                    subtitle = "Anak laki-laki, anak perempuan, dan kata bantu 口",
-                    grammarNote = "Satuan penggolong anggota keluarga: 口 (kǒu). Rumus: Subjek + 家 + 有 + Angka + 口 + 人 (我家有四口人). Menanyakan jumlah anggota: 你家有几口人？.",
+                    title = "Kakak Laki-laki & Perempuan",
+                    subtitle = "Kosakata 哥哥, 姐姐",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 哥哥, 姐姐.",
                     newWords = listOf(
-                        Word("w6_7", "儿子", "érzi", "Anak laki-laki", "Keluarga", "他是我儿子。", "Tā shì wǒ érzi.", "Dia adalah anak laki-laki saya."),
-                        Word("w6_8", "女儿", "nǚ'ér", "Anak perempuan", "Keluarga", "她是我女儿。", "Tā shì wǒ nǚ'ér.", "Dia adalah anak perempuan saya."),
-                        Word("w6_9", "孩子", "háizi", "Anak", "Keluarga", "你有几个孩子？", "Nǐ yǒu jǐ gè háizi?", "Kamu punya berapa anak?"),
-                        Word("w6_10", "小朋友", "xiǎopéngyǒu", "Anak kecil / teman kecil", "Keluarga", "小朋友们好！", "Xiǎopéngyǒumen hǎo!", "Halo anak-anak!"),
-                        Word("w6_11", "口", "kǒu", "Satuan anggota keluarga", "Satuan", "我家有四口人。", "Wǒjiā yǒu sì kǒu rén.", "Keluarga saya ada 4 orang.")
+                        Word("w6_3", "哥哥", "gēge", "kakak laki-laki", "Kosakata HSK 1", "哥哥在北京工作。", "Gēge zài Běijīng gōngzuò", "Kakak laki-laki bekerja di Beijing.", hskLevel = 1),
+                        Word("w6_4", "姐姐", "jiějie", "kakak perempuan", "Kosakata HSK 1", "哥哥在北京工作。", "Gēge zài Běijīng gōngzuò", "Kakak laki-laki bekerja di Beijing.", hskLevel = 1)
                     ),
                     exercises = bab6Stage2Part1Exercises,
                     exercisesPart1 = bab6Stage2Part1Exercises,
@@ -3394,13 +876,12 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u6_l3",
-                    title = "Rumah & Tempat Tinggal",
-                    subtitle = "Kata kerja 住 (tinggal) dan makna 家 (rumah/keluarga)",
-                    grammarNote = "Menyatakan domisili tempat tinggal: 'Subjek + 住在 + Tempat' (我住在北京). Menanyakan domisili: '你住在哪儿？' (Kamu tinggal di mana?).",
+                    title = "Adik Laki-laki & Perempuan",
+                    subtitle = "Kosakata 弟弟, 妹妹",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 弟弟, 妹妹.",
                     newWords = listOf(
-                        Word("w6_12", "家", "jiā", "Rumah / keluarga", "Tempat", "我家很大。", "Wǒjiā hěn dà.", "Rumah saya sangat besar."),
-                        Word("w6_13", "家人", "jiārén", "Anggota keluarga", "Keluarga", "我爱我的家人。", "Wǒ ài wǒ de jiārén.", "Saya menyayangi keluarga saya."),
-                        Word("w6_14", "住", "zhù", "Tinggal / menetap", "Kata kerja", "你住在哪儿？", "Nǐ zhù zài nǎr?", "Kamu tinggal di mana?")
+                        Word("w6_5", "弟弟", "dìdi", "adik laki-laki", "Kosakata HSK 1", "弟弟正在上小学。", "Dìdi zhèngzài shàng xiǎoxué", "Adik laki-laki sedang bersekolah di SD.", hskLevel = 1),
+                        Word("w6_6", "妹妹", "mèimei", "adik perempuan", "Kosakata HSK 1", "弟弟正在上小学。", "Dìdi zhèngzài shàng xiǎoxué", "Adik laki-laki sedang bersekolah di SD.", hskLevel = 1)
                     ),
                     exercises = bab6Stage3Part1Exercises,
                     exercisesPart1 = bab6Stage3Part1Exercises,
@@ -3408,13 +889,12 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u6_l4",
-                    title = "Kamar & Perabot Rumah",
-                    subtitle = "Ruangan 房间, meja 桌子, dan kursi 椅子",
-                    grammarNote = "Struktur keberadaan di dalam ruang: 'Tempat/Ruang + 里 + 有 + Benda' (房间里有桌子和椅子). Letak di atas permukaan: 'Benda + 上' (桌子上).",
+                    title = "Putra & Putri",
+                    subtitle = "Kosakata 儿子, 女儿",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 儿子, 女儿.",
                     newWords = listOf(
-                        Word("w6_15", "房间", "fángjiān", "Kamar / ruangan", "Benda", "这是我的房间。", "Zhè shì wǒ de fángjiān.", "Ini adalah kamar saya."),
-                        Word("w6_16", "桌子", "zhuōzi", "Meja", "Benda", "书在桌子上。", "Shū zài zhuōzi shang.", "Buku ada di atas meja."),
-                        Word("w6_17", "椅子", "yǐzi", "Kursi", "Benda", "他坐在椅子上。", "Tā zuò zài yǐzi shang.", "Dia duduk di kursi.")
+                        Word("w6_7", "儿子", "érzi", "anak laki-laki / putra", "Kosakata HSK 1", "她儿子很聪明。", "Tā érzi hěn cōngming", "Putranya sangat pintar.", hskLevel = 1),
+                        Word("w6_8", "女儿", "nǚ'ér", "anak perempuan / putri", "Kosakata HSK 1", "她儿子很聪明。", "Tā érzi hěn cōngming", "Putranya sangat pintar.", hskLevel = 1)
                     ),
                     exercises = bab6Stage4Part1Exercises,
                     exercisesPart1 = bab6Stage4Part1Exercises,
@@ -3422,12 +902,13 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u6_l5",
-                    title = "Usia & Relasi Keluarga",
-                    subtitle = "Menyatakan usia anggota keluarga dengan 岁",
-                    grammarNote = "Pola usia anggota keluarga: 'Subjek + 今年 + Angka + 岁' (我哥哥今年二十岁). Pertanyaan usia anak: 几岁 (jǐ suì). Pertanyaan usia dewasa: 多大 (duō dà).",
+                    title = "Anak-anak & Anggota Keluarga",
+                    subtitle = "Kosakata 孩子, 小朋友, 口",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 孩子, 小朋友, 口.",
                     newWords = listOf(
-                        Word("w6_18", "岁", "suì", "Tahun (umur)", "Satuan", "我妹妹八岁。", "Wǒ mèimei bā suì.", "Adik perempuan saya 8 tahun."),
-                        Word("w6_1", "爸爸", "bàba", "Ayah", "Keluarga", "你爸爸今年多大？", "Nǐ bàba jīnnián duō dà?", "Berapa usia ayahmu tahun ini?")
+                        Word("w6_9", "孩子", "háizi", "anak", "Kosakata HSK 1", "你家有几口人。", "Nǐ jiā yǒu jǐ kǒurén", "Keluargamu ada berapa orang?", hskLevel = 1),
+                        Word("w6_10", "小朋友", "xiǎopéngyǒu", "anak kecil / adik kecil", "Kosakata HSK 1", "你家有几口人。", "Nǐ jiā yǒu jǐ kǒurén", "Keluargamu ada berapa orang?", hskLevel = 1),
+                        Word("w6_11", "口", "kǒu", "orang (anggota keluarga)", "Kosakata HSK 1", "你家有几口人。", "Nǐ jiā yǒu jǐ kǒurén", "Keluargamu ada berapa orang?", hskLevel = 1)
                     ),
                     exercises = bab6Stage5Part1Exercises,
                     exercisesPart1 = bab6Stage5Part1Exercises,
@@ -3435,56 +916,76 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u6_l6",
-                    title = "Evaluasi Komprehensif Rumah",
-                    subtitle = "Review seluruh 18 kosakata keluarga & tempat tinggal",
-                    grammarNote = "Evaluasi komprehensif seluruh materi Bab 6: silsilah keluarga, jumlah anggota keluarga dengan 口, domisili 住, perabot kamar, dan deskripsi usia.",
+                    title = "Rumah, Keluarga & Tinggal",
+                    subtitle = "Kosakata 家, 家人, 住",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 家, 家人, 住.",
                     newWords = listOf(
-                        Word("w6_12", "家", "jiā", "Rumah", "Tempat", "我家有五口人。", "Wǒjiā yǒu wǔ kǒu rén.", "Keluarga saya ada 5 orang."),
-                        Word("w6_13", "家人", "jiārén", "Anggota keluarga", "Keluarga", "我家人住在北京。", "Wǒ jiārén zhù zài Běijīng.", "Keluarga saya tinggal di Beijing."),
-                        Word("w6_15", "房间", "fángjiān", "Kamar", "Benda", "房间里有桌子。", "Fángjiān lǐ yǒu zhuōzi.", "Di dalam kamar ada meja."),
-                        Word("w6_18", "岁", "suì", "Umur", "Satuan", "哥哥二十岁。", "Gēge èrshí suì.", "Kakak berumur 20 tahun.")
+                        Word("w6_12", "家", "jiā", "rumah / keluarga", "Kosakata HSK 1", "下班后我马上回家。", "Xiàbān hòu wǒ mǎshàng huíjiā", "Sepulang kerja saya langsung pulang ke rumah.", hskLevel = 1),
+                        Word("w6_13", "家人", "jiārén", "anggota keluarga", "Kosakata HSK 1", "下班后我马上回家。", "Xiàbān hòu wǒ mǎshàng huíjiā", "Sepulang kerja saya langsung pulang ke rumah.", hskLevel = 1),
+                        Word("w6_14", "住", "zhù", "tinggal", "Kosakata HSK 1", "下班后我马上回家。", "Xiàbān hòu wǒ mǎshàng huíjiā", "Sepulang kerja saya langsung pulang ke rumah.", hskLevel = 1)
                     ),
                     exercises = bab6Stage6Part1Exercises,
                     exercisesPart1 = bab6Stage6Part1Exercises,
                     exercisesPart2 = bab6Stage6Part2Exercises
+                ),
+                Lesson(
+                    id = "u6_l7",
+                    title = "Kamar & Meja",
+                    subtitle = "Kosakata 房间, 桌子",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 房间, 桌子.",
+                    newWords = listOf(
+                        Word("w6_15", "房间", "fángjiān", "kamar", "Kosakata HSK 1", "我房间很干净。", "Wǒ fángjiān hěn gānjìng", "Kamar saya sangat bersih.", hskLevel = 1),
+                        Word("w6_16", "桌子", "zhuōzi", "meja", "Kosakata HSK 1", "我房间很干净。", "Wǒ fángjiān hěn gānjìng", "Kamar saya sangat bersih.", hskLevel = 1)
+                    ),
+                    exercises = bab6Stage7Part1Exercises,
+                    exercisesPart1 = bab6Stage7Part1Exercises,
+                    exercisesPart2 = bab6Stage7Part2Exercises
+                ),
+                Lesson(
+                    id = "u6_l8",
+                    title = "Kursi & Usia",
+                    subtitle = "Kosakata 椅子, 岁",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 椅子, 岁.",
+                    newWords = listOf(
+                        Word("w6_17", "椅子", "yǐzi", "kursi", "Kosakata HSK 1", "请坐这把椅子。", "Qǐng zuò zhè bǎ yǐzi", "Silakan duduk di kursi ini.", hskLevel = 1),
+                        Word("w6_18", "岁", "suì", "tahun (usia)", "Kosakata HSK 1", "请坐这把椅子。", "Qǐng zuò zhè bǎ yǐzi", "Silakan duduk di kursi ini.", hskLevel = 1)
+                    ),
+                    exercises = bab6Stage8Part1Exercises,
+                    exercisesPart1 = bab6Stage8Part1Exercises,
+                    exercisesPart2 = bab6Stage8Part2Exercises
                 )
             )
         ),
-
-        // BAB 7: Restoran, Makanan & Kuliner Khas (餐厅、美味与中国美食)
         UnitCourse(
             id = "unit_7",
             unitNumber = 7,
-            title = "Makanan & Kuliner",
-            subtitle = "Memesan makanan di restoran, kuliner khas Tiongkok, dan rasa",
-            bannerTitle = "Restoran & Kuliner Khas",
-            emoji = "🍜",
-            level = "Level 7",
-            story = stories[6],
+            title = "Makanan, Minuman & Kuliner",
+            subtitle = "Makan, Minum & Air, Teh, Susu & Gelas, Nasi, Mi & Roti, Memasak, Bakpao & Pangsit",
+            bannerTitle = "Makanan, Minuman & Kuliner",
+            emoji = "",
+            level = "Level 7 (HSK 1)",
+            story = stories.first(),
             nodes = listOf(
-                PathNode("u7_n1", "Makan & Minum", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u7_l1"),
-                PathNode("u7_n2", "Nasi, Mie & Roti", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u7_l2"),
-                PathNode("u7_n3", "Bakpao & Pangsit", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u7_l3"),
-                PathNode("u7_n4", "Sayur & Buah", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u7_l4"),
-                PathNode("u7_n5", "Pesan di Restoran", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u7_l5"),
-                PathNode("u7_n6", "Evaluasi Kuliner", Color(0xFFFFC107), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u7_l6"),
-                PathNode("u7_n7", "Kuis Cerita", Color(0xFFFFC107), NodeIconType.BOOK, isCompleted = false, lessonId = "u7_l1"),
-                PathNode("u7_n8", "Checkpoint Bab", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u7_l1"),
-                PathNode("u7_n9", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u7_l1")
+                PathNode("u7_n1", "Makan, Minum & Air", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u7_l1"),
+                PathNode("u7_n2", "Teh, Susu & Gelas", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u7_l2"),
+                PathNode("u7_n3", "Nasi, Mi & Roti", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u7_l3"),
+                PathNode("u7_n4", "Memasak, Bakpao & Pangsit", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u7_l4"),
+                PathNode("u7_n5", "Telur & Masakan", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u7_l5"),
+                PathNode("u7_n6", "Buah & Apel", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u7_l6"),
+                PathNode("u7_n7", "Enak, Restoran & Makan", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u7_l7"),
+                PathNode("u7_n8", "Kuis Cerita Bab 7", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u7_l1"),
+                PathNode("u7_n9", "Review & Checkpoint Bab 7", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u7_l1")
             ),
             lessons = listOf(
                 Lesson(
                     id = "u7_l1",
-                    title = "Makan & Minum",
-                    subtitle = "Kata kerja 吃 dan 喝 serta minuman dasar",
-                    grammarNote = "Kata kerja konsumsi: 吃 (makan) dan 喝 (minum). Kata bantu wadah: 杯子 (gelas/cangkir) -> 一杯水 (segelas air), 一杯茶 (secangkir teh).",
+                    title = "Makan, Minum & Air",
+                    subtitle = "Kosakata 吃, 喝, 水",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 吃, 喝, 水.",
                     newWords = listOf(
-                        Word("w7_1", "吃", "chī", "Makan", "Kata kerja", "我想吃米饭。", "Wǒ xiǎng chī mǐfàn.", "Saya ingin makan nasi."),
-                        Word("w7_2", "喝", "hē", "Minum", "Kata kerja", "我想喝茶。", "Wǒ xiǎng hē chá.", "Saya ingin minum teh."),
-                        Word("w7_3", "水", "shuǐ", "Air", "Minuman", "给我一杯水。", "Gěi wǒ yì bēi shuǐ.", "Beri saya segelas air."),
-                        Word("w7_4", "茶", "chá", "Teh", "Minuman", "中国茶很好喝。", "Zhōngguó chá hěn hǎohē.", "Teh Tiongkok sangat enak diminum."),
-                        Word("w7_5", "牛奶", "niúnǎi", "Susu", "Minuman", "喝一杯牛奶。", "Hē yì bēi niúnǎi.", "Minum segelas susu."),
-                        Word("w7_6", "杯子", "bēizi", "Cangkir / gelas", "Benda", "桌子上有杯子。", "Zhuōzi shang yǒu bēizi.", "Di atas meja ada cangkir.")
+                        Word("w7_1", "吃", "chī", "makan", "Kosakata HSK 1", "你想吃什么。", "Nǐ xiǎng chī shénme", "Kamu mau makan apa?", hskLevel = 1),
+                        Word("w7_2", "喝", "hē", "minum", "Kosakata HSK 1", "你想吃什么。", "Nǐ xiǎng chī shénme", "Kamu mau makan apa?", hskLevel = 1),
+                        Word("w7_3", "水", "shuǐ", "air", "Kosakata HSK 1", "你想吃什么。", "Nǐ xiǎng chī shénme", "Kamu mau makan apa?", hskLevel = 1)
                     ),
                     exercises = bab7Stage1Part1Exercises,
                     exercisesPart1 = bab7Stage1Part1Exercises,
@@ -3492,14 +993,13 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u7_l2",
-                    title = "Nasi, Mie & Roti",
-                    subtitle = "Makanan pokok: 米饭, 面条儿, 面包, dan 做饭",
-                    grammarNote = "Makanan pokok Mandarin: 米饭 (nasi putih), 面条儿 (mie), 面包 (roti). Aktivitas memasak: 做饭 (zuò fàn) atau 做菜 (zuò cài).",
+                    title = "Teh, Susu & Gelas",
+                    subtitle = "Kosakata 茶, 牛奶, 杯子",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 茶, 牛奶, 杯子.",
                     newWords = listOf(
-                        Word("w7_7", "米饭", "mǐfàn", "Nasi putih", "Makanan", "我吃米饭。", "Wǒ chī mǐfàn.", "Saya makan nasi putih."),
-                        Word("w7_8", "面条儿", "miàntiáor", "Mie", "Makanan", "吃一碗面条儿。", "Chī yì wǎn miàntiáor.", "Makan semangkuk mie."),
-                        Word("w7_9", "面包", "miànbāo", "Roti", "Makanan", "早饭吃面包。", "Zǎofàn chī miànbāo.", "Sarapan makan roti."),
-                        Word("w7_10", "做饭", "zuò fàn", "Memasak", "Kata kerja", "妈妈在做饭。", "Māma zài zuò fàn.", "Ibu sedang memasak.")
+                        Word("w7_4", "茶", "chá", "teh", "Kosakata HSK 1", "请喝一杯茶。", "Qǐng hē yì bēi chá", "Silakan minum secangkir teh.", hskLevel = 1),
+                        Word("w7_5", "牛奶", "niúnǎi", "susu", "Kosakata HSK 1", "请喝一杯茶。", "Qǐng hē yì bēi chá", "Silakan minum secangkir teh.", hskLevel = 1),
+                        Word("w7_6", "杯子", "bēizi", "gelas / cangkir", "Kosakata HSK 1", "请喝一杯茶。", "Qǐng hē yì bēi chá", "Silakan minum secangkir teh.", hskLevel = 1)
                     ),
                     exercises = bab7Stage2Part1Exercises,
                     exercisesPart1 = bab7Stage2Part1Exercises,
@@ -3507,13 +1007,13 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u7_l3",
-                    title = "Bakpao & Pangsit Tradisional",
-                    subtitle = "Kuliner khas Tiongkok: 包子, 饺子, dan 鸡蛋",
-                    grammarNote = "Kuliner tradisional: 包子 (bakpao kukus), 饺子 (pangsit jiaozi). Menghitung jumlah: 两个包子 (dua bakpao), 一个鸡蛋 (sebutir telur).",
+                    title = "Nasi, Mi & Roti",
+                    subtitle = "Kosakata 米饭, 面条儿, 面包",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 米饭, 面条儿, 面包.",
                     newWords = listOf(
-                        Word("w7_11", "包子", "bāozi", "Bakpao", "Makanan", "我吃两个包子。", "Wǒ chī liǎng gè bāozi.", "Saya makan dua bakpao."),
-                        Word("w7_12", "饺子", "jiǎozi", "Pangsit", "Makanan", "中国饺子很好吃。", "Zhōngguó jiǎozi hěn hǎochī.", "Pangsit Tiongkok sangat lezat."),
-                        Word("w7_13", "鸡蛋", "jīdàn", "Telur", "Makanan", "吃一个鸡蛋。", "Chī yí gè jīdàn.", "Makan sebutir telur.")
+                        Word("w7_7", "米饭", "mǐfàn", "nasi", "Kosakata HSK 1", "我爱吃米饭。", "Wǒ ài chī mǐfàn", "Saya suka makan nasi.", hskLevel = 1),
+                        Word("w7_8", "面条儿", "miàntiáor", "mi", "Kosakata HSK 1", "我爱吃米饭。", "Wǒ ài chī mǐfàn", "Saya suka makan nasi.", hskLevel = 1),
+                        Word("w7_9", "面包", "miànbāo", "roti", "Kosakata HSK 1", "我爱吃米饭。", "Wǒ ài chī mǐfàn", "Saya suka makan nasi.", hskLevel = 1)
                     ),
                     exercises = bab7Stage3Part1Exercises,
                     exercisesPart1 = bab7Stage3Part1Exercises,
@@ -3521,14 +1021,13 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u7_l4",
-                    title = "Sayur & Buah-buahan",
-                    subtitle = "Kosakata 菜, 水果, 苹果, dan rasa 好吃",
-                    grammarNote = "Apresiasi kelezatan rasa makanan: 好吃 (hǎochī = enak dimakan). Apresiasi minuman: 好喝 (hǎohē = enak diminum).",
+                    title = "Memasak, Bakpao & Pangsit",
+                    subtitle = "Kosakata 做饭, 包子, 饺子",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 做饭, 包子, 饺子.",
                     newWords = listOf(
-                        Word("w7_14", "菜", "cài", "Sayur / hidangan", "Makanan", "中国菜很好吃。", "Zhōngguó cài hěn hǎochī.", "Masakan Tiongkok sangat enak."),
-                        Word("w7_15", "水果", "shuǐguǒ", "Buah-buahan", "Makanan", "我想吃水果。", "Wǒ xiǎng chī shuǐguǒ.", "Saya ingin makan buah."),
-                        Word("w7_16", "苹果", "píngguǒ", "Apel", "Makanan", "吃两个苹果。", "Chī liǎng gè píngguǒ.", "Makan dua buah apel."),
-                        Word("w7_17", "好吃", "hǎochī", "Enak / lezat", "Kata sifat", "这个菜很好吃。", "Zhège cài hěn hǎochī.", "Masakan ini sangat lezat.")
+                        Word("w7_10", "做饭", "zuò fàn", "memasak", "Kosakata HSK 1", "爸爸很会做饭。", "Bàba hěn huì zuòfàn", "Ayah sangat pandai memasak.", hskLevel = 1),
+                        Word("w7_11", "包子", "bāozi", "bakpao", "Kosakata HSK 1", "爸爸很会做饭。", "Bàba hěn huì zuòfàn", "Ayah sangat pandai memasak.", hskLevel = 1),
+                        Word("w7_12", "饺子", "jiǎozi", "pangsit / jiaozi", "Kosakata HSK 1", "爸爸很会做饭。", "Bàba hěn huì zuòfàn", "Ayah sangat pandai memasak.", hskLevel = 1)
                     ),
                     exercises = bab7Stage4Part1Exercises,
                     exercisesPart1 = bab7Stage4Part1Exercises,
@@ -3536,12 +1035,12 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u7_l5",
-                    title = "Memesan di Restoran",
-                    subtitle = "Makan di 饭店 dan menyapa 服务员",
-                    grammarNote = "Dialog restoran: 服务员 (pelayan), 你想吃什么？ (Kamu ingin makan apa?), 我想吃... (Saya ingin makan...), 这个多少钱？ (Ini berapa harganya?).",
+                    title = "Telur & Masakan",
+                    subtitle = "Kosakata 鸡蛋, 菜",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 鸡蛋, 菜.",
                     newWords = listOf(
-                        Word("w7_18", "饭店", "fàndiàn", "Restoran", "Tempat", "去饭店吃饭。", "Qù fàndiàn chīfàn.", "Pergi ke restoran untuk makan."),
-                        Word("w7_19", "饭", "fàn", "Nasi / makanan", "Makanan", "吃饭了。", "Chīfàn le.", "Sudah makan.")
+                        Word("w7_13", "鸡蛋", "jīdàn", "telur ayam", "Kosakata HSK 1", "我每天吃个鸡蛋。", "Wǒ měitiān chī gè jīdàn", "Saya setiap hari makan sebutir telur.", hskLevel = 1),
+                        Word("w7_14", "菜", "cài", "masakan / sayur", "Kosakata HSK 1", "我每天吃个鸡蛋。", "Wǒ měitiān chī gè jīdàn", "Saya setiap hari makan sebutir telur.", hskLevel = 1)
                     ),
                     exercises = bab7Stage5Part1Exercises,
                     exercisesPart1 = bab7Stage5Part1Exercises,
@@ -3549,55 +1048,64 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u7_l6",
-                    title = "Evaluasi Komprehensif Kuliner",
-                    subtitle = "Review seluruh 19 kosakata kuliner khas Tiongkok",
-                    grammarNote = "Evaluasi komprehensif Bab 7: memesan makanan di restoran, menyebutkan menu pokok dan kuliner tradisional, menanyakan harga dan rasa.",
+                    title = "Buah & Apel",
+                    subtitle = "Kosakata 水果, 苹果",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 水果, 苹果.",
                     newWords = listOf(
-                        Word("w7_18", "饭店", "fàndiàn", "Restoran", "Tempat", "在饭店见。", "Zài fàndiàn jiàn.", "Bertemu di restoran."),
-                        Word("w7_12", "饺子", "jiǎozi", "Pangsit", "Makanan", "吃饺子。", "Chī jiǎozi.", "Makan pangsit."),
-                        Word("w7_14", "菜", "cài", "Masakan", "Makanan", "中国菜很好吃。", "Zhōngguó cài hěn hǎochī.", "Masakan Tiongkok sangat lezat."),
-                        Word("w7_4", "茶", "chá", "Teh", "Minuman", "喝茶。", "Hē chá.", "Minum teh.")
+                        Word("w7_15", "水果", "shuǐguǒ", "buah-buahan", "Kosakata HSK 1", "多吃新鲜水果。", "Duō chī xīnxiān shuǐguǒ", "Banyak makan buah segar.", hskLevel = 1),
+                        Word("w7_16", "苹果", "píngguǒ", "apel", "Kosakata HSK 1", "多吃新鲜水果。", "Duō chī xīnxiān shuǐguǒ", "Banyak makan buah segar.", hskLevel = 1)
                     ),
                     exercises = bab7Stage6Part1Exercises,
                     exercisesPart1 = bab7Stage6Part1Exercises,
                     exercisesPart2 = bab7Stage6Part2Exercises
+                ),
+                Lesson(
+                    id = "u7_l7",
+                    title = "Enak, Restoran & Makan",
+                    subtitle = "Kosakata 好吃, 饭店, 饭",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 好吃, 饭店, 饭.",
+                    newWords = listOf(
+                        Word("w7_17", "好吃", "hǎochī", "enak / lezat", "Kosakata HSK 1", "这道菜真好吃。", "Zhè dào cài zhēn hǎochī", "Hidangan ini benar-benar enak.", hskLevel = 1),
+                        Word("w7_18", "饭店", "fàndiàn", "restoran", "Kosakata HSK 1", "这道菜真好吃。", "Zhè dào cài zhēn hǎochī", "Hidangan ini benar-benar enak.", hskLevel = 1),
+                        Word("w7_19", "饭", "fàn", "makanan / nasi", "Kosakata HSK 1", "这道菜真好吃。", "Zhè dào cài zhēn hǎochī", "Hidangan ini benar-benar enak.", hskLevel = 1)
+                    ),
+                    exercises = bab7Stage7Part1Exercises,
+                    exercisesPart1 = bab7Stage7Part1Exercises,
+                    exercisesPart2 = bab7Stage7Part2Exercises
                 )
             )
         ),
-
-        // BAB 8: Belanja, Toko & Nilai Mata Uang (商场购物与价钱结算)
         UnitCourse(
             id = "unit_8",
             unitNumber = 8,
-            title = "Belanja & Uang",
-            subtitle = "Membeli barang, pakaian baru, menawar harga, dan satuan uang",
-            bannerTitle = "Belanja di Toko & Supermarket",
-            emoji = "🛍️",
-            level = "Level 8",
-            story = stories[7],
+            title = "Belanja, Harga & Pakaian",
+            subtitle = "Membeli, Menjual & Barang, Toko & Supermarket, Uang & Satuan Harga, Total, Mahal & Murah",
+            bannerTitle = "Belanja, Harga & Pakaian",
+            emoji = "",
+            level = "Level 8 (HSK 1)",
+            story = stories.first(),
             nodes = listOf(
-                PathNode("u8_n1", "Jual & Beli", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u8_l1"),
-                PathNode("u8_n2", "Mata Uang & Harga", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u8_l2"),
-                PathNode("u8_n3", "Mahal vs Murah", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u8_l3"),
-                PathNode("u8_n4", "Pakaian Baru", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u8_l4"),
-                PathNode("u8_n5", "Derajat Kuantitas", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u8_l5"),
-                PathNode("u8_n6", "Evaluasi Belanja", Color(0xFFFFC107), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u8_l6"),
-                PathNode("u8_n7", "Kuis Cerita", Color(0xFFFFC107), NodeIconType.BOOK, isCompleted = false, lessonId = "u8_l1"),
-                PathNode("u8_n8", "Checkpoint Bab", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u8_l1"),
-                PathNode("u8_n9", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u8_l1")
+                PathNode("u8_n1", "Membeli, Menjual & Barang", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u8_l1"),
+                PathNode("u8_n2", "Toko & Supermarket", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u8_l2"),
+                PathNode("u8_n3", "Uang & Satuan Harga", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u8_l3"),
+                PathNode("u8_n4", "Total, Mahal & Murah", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u8_l4"),
+                PathNode("u8_n5", "Terlalu, Pakaian & Memakai", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u8_l5"),
+                PathNode("u8_n6", "Potong (Baju) & Baru", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u8_l6"),
+                PathNode("u8_n7", "Sedikit & Agak", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u8_l7"),
+                PathNode("u8_n8", "Beberapa & Setengah", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u8_l8"),
+                PathNode("u8_n9", "Kuis Cerita Bab 8", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u8_l1"),
+                PathNode("u8_n10", "Review & Checkpoint Bab 8", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u8_l1")
             ),
             lessons = listOf(
                 Lesson(
                     id = "u8_l1",
-                    title = "Jual & Beli di Toko",
-                    subtitle = "Kosakata 买, 卖, 商店, 超市, dan 东西",
-                    grammarNote = "Pasangan kata transaksi: 买 (mǎi = beli) vs 卖 (mài = jual). Tempat belanja: 商店 (toko) dan 超市 (supermarket). Pola: 去 + Tempat + 买东西.",
+                    title = "Membeli, Menjual & Barang",
+                    subtitle = "Kosakata 买, 卖, 东西",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 买, 卖, 东西.",
                     newWords = listOf(
-                        Word("w8_1", "买", "mǎi", "Membeli", "Kata kerja", "我想买东西。", "Wǒ xiǎng mǎi dōngxi.", "Saya ingin membeli barang."),
-                        Word("w8_2", "卖", "mài", "Menjual", "Kata kerja", "这个店不卖苹果。", "Zhège diàn bù mài píngguǒ.", "Toko ini tidak menjual apel."),
-                        Word("w8_3", "东西", "dōngxi", "Barang / benda", "Benda", "买很多东西。", "Mǎi hěnduō dōngxi.", "Membeli banyak barang."),
-                        Word("w8_4", "商店", "shāngdiàn", "Toko", "Tempat", "去商店买东西。", "Qù shāngdiàn mǎi dōngxi.", "Pergi ke toko membeli barang."),
-                        Word("w8_5", "超市", "chāoshì", "Supermarket", "Tempat", "超市很大。", "Chāoshì hěn dà.", "Supermarket sangat besar.")
+                        Word("w8_1", "买", "mǎi", "membeli", "Kosakata HSK 1", "我想买些水果。", "Wǒ xiǎng mǎi xiē shuǐguǒ", "Saya ingin membeli sedikit buah.", hskLevel = 1),
+                        Word("w8_2", "卖", "mài", "menjual", "Kosakata HSK 1", "我想买些水果。", "Wǒ xiǎng mǎi xiē shuǐguǒ", "Saya ingin membeli sedikit buah.", hskLevel = 1),
+                        Word("w8_3", "东西", "dōngxi", "barang / sesuatu", "Kosakata HSK 1", "我想买些水果。", "Wǒ xiǎng mǎi xiē shuǐguǒ", "Saya ingin membeli sedikit buah.", hskLevel = 1)
                     ),
                     exercises = bab8Stage1Part1Exercises,
                     exercisesPart1 = bab8Stage1Part1Exercises,
@@ -3605,14 +1113,12 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u8_l2",
-                    title = "Mata Uang & Harga",
-                    subtitle = "Kosakata 钱, 块, 元, dan 多少钱",
-                    grammarNote = "Menanyakan harga: 'Subjek + 多少钱？' (这个多少钱？). Satuan uang lisan: 块 (kuài), tulisan resmi: 元 (yuán). Contoh: 五块钱 (5 yuan).",
+                    title = "Toko & Supermarket",
+                    subtitle = "Kosakata 商店, 超市",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 商店, 超市.",
                     newWords = listOf(
-                        Word("w8_6", "钱", "qián", "Uang", "Benda", "这本书多少钱？", "Zhè běn shū duōshao qián?", "Buku ini berapa harganya?"),
-                        Word("w8_7", "块", "kuài", "Yuan (lisan)", "Satuan", "五块钱。", "Wǔ kuài qián.", "Lima yuan."),
-                        Word("w8_8", "元", "yuán", "Yuan (resmi)", "Satuan", "五十元。", "Wǔshí yuán.", "Lima puluh yuan."),
-                        Word("w8_9", "一共", "yígòng", "Total / semuanya", "Keterangan", "一共二十块。", "Yígòng èrshí kuài.", "Totalnya dua puluh yuan.")
+                        Word("w8_4", "商店", "shāngdiàn", "toko", "Kosakata HSK 1", "前面有家商店。", "Qiánmiàn yǒu jiā shāngdiàn", "Di depan ada sebuah toko.", hskLevel = 1),
+                        Word("w8_5", "超市", "chāoshì", "supermarket", "Kosakata HSK 1", "前面有家商店。", "Qiánmiàn yǒu jiā shāngdiàn", "Di depan ada sebuah toko.", hskLevel = 1)
                     ),
                     exercises = bab8Stage2Part1Exercises,
                     exercisesPart1 = bab8Stage2Part1Exercises,
@@ -3620,13 +1126,13 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u8_l3",
-                    title = "Mahal vs Murah",
-                    subtitle = "Kosakata 贵, 便宜, dan pola eksklamasio 太...了",
-                    grammarNote = "Penilaian harga: 贵 (mahal) vs 便宜 (murah). Pola eksklamasio intensitas: 太 + Kata Sifat + 了 (太贵了！= Terlalu mahal!). Tawar menawar: 便宜一点儿 (murah sedikit).",
+                    title = "Uang & Satuan Harga",
+                    subtitle = "Kosakata 钱, 块, 元",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 钱, 块, 元.",
                     newWords = listOf(
-                        Word("w8_10", "贵", "guì", "Mahal", "Kata sifat", "这件衣服太贵了！", "Zhè jiàn yīfu tài guì le!", "Pakaian ini terlalu mahal!"),
-                        Word("w8_11", "便宜", "piányi", "Murah", "Kata sifat", "这个很便宜。", "Zhège hěn piányi.", "Ini sangat murah."),
-                        Word("w8_12", "太", "tài", "Terlalu / amat", "Keterangan", "太贵了，我不买。", "Tài guì le, wǒ bù mǎi.", "Terlalu mahal, saya tidak beli.")
+                        Word("w8_6", "钱", "qián", "uang", "Kosakata HSK 1", "这个多少钱。", "Zhè gè duōshao qián", "Ini harganya berapa?", hskLevel = 1),
+                        Word("w8_7", "块", "kuài", "yuan (lisan)", "Kosakata HSK 1", "这个多少钱。", "Zhè gè duōshao qián", "Ini harganya berapa?", hskLevel = 1),
+                        Word("w8_8", "元", "yuán", "yuan (resmi)", "Kosakata HSK 1", "这个多少钱。", "Zhè gè duōshao qián", "Ini harganya berapa?", hskLevel = 1)
                     ),
                     exercises = bab8Stage3Part1Exercises,
                     exercisesPart1 = bab8Stage3Part1Exercises,
@@ -3634,14 +1140,13 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u8_l4",
-                    title = "Pakaian Baru & Kata Penggolong",
-                    subtitle = "Kosakata 衣服, 穿, 件, dan 新",
-                    grammarNote = "Satuan penggolong pakaian: 件 (jiàn). Pola: 'Angka + 件 + 衣服' (一件衣服 = sehelai baju). Kata kerja mengenakan: 穿 (chuān). Sifat baru: 新 (xīn) -> 新衣服.",
+                    title = "Total, Mahal & Murah",
+                    subtitle = "Kosakata 一共, 贵, 便宜",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 一共, 贵, 便宜.",
                     newWords = listOf(
-                        Word("w8_13", "衣服", "yīfu", "Pakaian / baju", "Benda", "我想买衣服。", "Wǒ xiǎng mǎi yīfu.", "Saya ingin membeli pakaian."),
-                        Word("w8_14", "穿", "chuān", "Memakai / mengenakan", "Kata kerja", "穿新衣服。", "Chuān xīn yīfu.", "Memakai baju baru."),
-                        Word("w8_15", "件", "jiàn", "Helai (pakaian)", "Satuan", "一件新衣服。", "Yí jiàn xīn yīfu.", "Sehelai pakaian baru."),
-                        Word("w8_16", "新", "xīn", "Baru", "Kata sifat", "这是新衣服。", "Zhè shì xīn yīfu.", "Ini adalah pakaian baru.")
+                        Word("w8_9", "一共", "yígòng", "total / semuanya", "Kosakata HSK 1", "一共多少钱呀。", "Yígòng duōshao qián ya", "Semuanya total berapa ya?", hskLevel = 1),
+                        Word("w8_10", "贵", "guì", "mahal", "Kosakata HSK 1", "一共多少钱呀。", "Yígòng duōshao qián ya", "Semuanya total berapa ya?", hskLevel = 1),
+                        Word("w8_11", "便宜", "piányi", "murah", "Kosakata HSK 1", "一共多少钱呀。", "Yígòng duōshao qián ya", "Semuanya total berapa ya?", hskLevel = 1)
                     ),
                     exercises = bab8Stage4Part1Exercises,
                     exercisesPart1 = bab8Stage4Part1Exercises,
@@ -3649,14 +1154,13 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u8_l5",
-                    title = "Derajat Kuantitas Parsial",
-                    subtitle = "Perbedaan 一点儿, 有点儿, 一些, dan 一半",
-                    grammarNote = "一点儿 diletakkan SETELAH kata kerja/sifat (吃一点儿 = makan sedikit, 便宜一点儿 = lebih murah sedikit). 有点儿 diletakkan SEBELUM kata sifat bernuansa negatif (有点儿贵 = agak mahal, 有点儿大 = agak kebesaran).",
+                    title = "Terlalu, Pakaian & Memakai",
+                    subtitle = "Kosakata 太, 衣服, 穿",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 太, 衣服, 穿.",
                     newWords = listOf(
-                        Word("w8_17", "一点儿", "yìdiǎnr", "Sedikit", "Kuantitas", "吃一点儿水果。", "Chī yìdiǎnr shuǐguǒ.", "Makan sedikit buah."),
-                        Word("w8_18", "有点儿", "yǒudiǎnr", "Agak / sedikit", "Keterangan", "这件衣服有点儿贵。", "Zhè jiàn yīfu yǒudiǎnr guì.", "Baju ini agak mahal."),
-                        Word("w8_19", "一些", "yìxiē", "Beberapa", "Kuantitas", "买一些东西。", "Mǎi yìxiē dōngxi.", "Membeli beberapa barang."),
-                        Word("w8_20", "一半", "yíbàn", "Setengah / separuh", "Angka", "吃了一半。", "Chī le yíbàn.", "Makan setengahnya.")
+                        Word("w8_12", "太", "tài", "terlalu / sangat", "Kosakata HSK 1", "这个太贵了。", "Zhè gè tài guì le", "Ini terlalu mahal.", hskLevel = 1),
+                        Word("w8_13", "衣服", "yīfu", "pakaian / baju", "Kosakata HSK 1", "这个太贵了。", "Zhè gè tài guì le", "Ini terlalu mahal.", hskLevel = 1),
+                        Word("w8_14", "穿", "chuān", "memakai (baju)", "Kosakata HSK 1", "这个太贵了。", "Zhè gè tài guì le", "Ini terlalu mahal.", hskLevel = 1)
                     ),
                     exercises = bab8Stage5Part1Exercises,
                     exercisesPart1 = bab8Stage5Part1Exercises,
@@ -3664,54 +1168,75 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u8_l6",
-                    title = "Evaluasi Komprehensif Belanja",
-                    subtitle = "Review seluruh 21 kosakata belanja, toko & nilai mata uang",
-                    grammarNote = "Evaluasi menyeluruh Bab 8: transaksi jual beli di toko/supermarket, menanyakan harga dan satuan uang, menilai mahal/murah, membeli pakaian baru, dan penggunaan kuantitas parsial.",
+                    title = "Potong (Baju) & Baru",
+                    subtitle = "Kosakata 件, 新",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 件, 新.",
                     newWords = listOf(
-                        Word("w8_1", "买", "mǎi", "Membeli", "Kata kerja", "去超市买衣服。", "Qù chāoshì mǎi yīfu.", "Pergi ke supermarket membeli pakaian."),
-                        Word("w8_6", "钱", "qián", "Uang", "Benda", "多少钱？", "Duōshao qián?", "Berapa harganya?"),
-                        Word("w8_10", "贵", "guì", "Mahal", "Kata sifat", "太贵了！", "Tài guì le!", "Terlalu mahal!"),
-                        Word("w8_11", "便宜", "piányi", "Murah", "Kata sifat", "很便宜。", "Hěn piányi.", "Sangat murah."),
-                        Word("w8_15", "件", "jiàn", "Helai", "Satuan", "一件新衣服。", "Yí jiàn xīn yīfu.", "Sehelai baju baru.")
+                        Word("w8_15", "件", "jiàn", "helai / potong (baju)", "Kosakata HSK 1", "我买两件衣服。", "Wǒ mǎi liǎng jiàn yīfu", "Saya beli dua potong baju.", hskLevel = 1),
+                        Word("w8_16", "新", "xīn", "baru", "Kosakata HSK 1", "我买两件衣服。", "Wǒ mǎi liǎng jiàn yīfu", "Saya beli dua potong baju.", hskLevel = 1)
                     ),
                     exercises = bab8Stage6Part1Exercises,
                     exercisesPart1 = bab8Stage6Part1Exercises,
                     exercisesPart2 = bab8Stage6Part2Exercises
+                ),
+                Lesson(
+                    id = "u8_l7",
+                    title = "Sedikit & Agak",
+                    subtitle = "Kosakata 一点儿, 有点儿",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 一点儿, 有点儿.",
+                    newWords = listOf(
+                        Word("w8_17", "一点儿", "yìdiǎnr", "sedikit", "Kosakata HSK 1", "请便宜一点儿吧。", "Qǐng piányi yìdiǎnr ba", "Tolong murahkan sedikit ya.", hskLevel = 1),
+                        Word("w8_18", "有点儿", "yǒudiǎnr", "agak", "Kosakata HSK 1", "请便宜一点儿吧。", "Qǐng piányi yìdiǎnr ba", "Tolong murahkan sedikit ya.", hskLevel = 1)
+                    ),
+                    exercises = bab8Stage7Part1Exercises,
+                    exercisesPart1 = bab8Stage7Part1Exercises,
+                    exercisesPart2 = bab8Stage7Part2Exercises
+                ),
+                Lesson(
+                    id = "u8_l8",
+                    title = "Beberapa & Setengah",
+                    subtitle = "Kosakata 一些, 一半",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 一些, 一半.",
+                    newWords = listOf(
+                        Word("w8_19", "一些", "yìxiē", "beberapa / sejumlah", "Kosakata HSK 1", "我买了一些菜。", "Wǒ mǎi le yìxiē cài", "Saya membeli beberapa sayuran.", hskLevel = 1),
+                        Word("w8_20", "一半", "yíbàn", "setengah / separuh", "Kosakata HSK 1", "我买了一些菜。", "Wǒ mǎi le yìxiē cài", "Saya membeli beberapa sayuran.", hskLevel = 1)
+                    ),
+                    exercises = bab8Stage8Part1Exercises,
+                    exercisesPart1 = bab8Stage8Part1Exercises,
+                    exercisesPart2 = bab8Stage8Part2Exercises
                 )
             )
         ),
-
-        // BAB 9: Posisi, Arah & Menemukan Tempat (空间方位与位置指引)
         UnitCourse(
             id = "unit_9",
             unitNumber = 9,
-            title = "Posisi & Lokasi",
-            subtitle = "Petunjuk arah, lokasi barang, depan belakang, dan di mana",
-            bannerTitle = "Posisi, Arah & Menemukan Tempat",
-            emoji = "📍",
-            level = "Level 9",
-            story = stories[8],
+            title = "Posisi, Arah & Lokasi",
+            subtitle = "Atas & Bawah, Dalam & Luar, Depan & Di Depan, Belakang & Di Belakang",
+            bannerTitle = "Posisi, Arah & Lokasi",
+            emoji = "",
+            level = "Level 9 (HSK 1)",
+            story = stories.first(),
             nodes = listOf(
-                PathNode("u9_n1", "Atas, Bawah, Dalam", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u9_l1"),
-                PathNode("u9_n2", "Depan & Belakang", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u9_l2"),
-                PathNode("u9_n3", "Di Sini & Di Sana", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u9_l3"),
-                PathNode("u9_n4", "Pilihan & Sampai", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u9_l4"),
-                PathNode("u9_n5", "Evaluasi Posisi", Color(0xFFFFC107), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u9_l5"),
-                PathNode("u9_n6", "Kuis Cerita", Color(0xFFFFC107), NodeIconType.BOOK, isCompleted = false, lessonId = "u9_l1"),
-                PathNode("u9_n7", "Checkpoint Bab", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u9_l1"),
-                PathNode("u9_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u9_l1")
+                PathNode("u9_n1", "Atas & Bawah", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u9_l1"),
+                PathNode("u9_n2", "Dalam & Luar", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u9_l2"),
+                PathNode("u9_n3", "Depan & Di Depan", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u9_l3"),
+                PathNode("u9_n4", "Belakang & Di Belakang", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u9_l4"),
+                PathNode("u9_n5", "Di Sini", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u9_l5"),
+                PathNode("u9_n6", "Di Sana & Di Mana", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u9_l6"),
+                PathNode("u9_n7", "Ini & Itu (Spesifik)", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u9_l7"),
+                PathNode("u9_n8", "Yang Mana & Tiba", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u9_l8"),
+                PathNode("u9_n9", "Kuis Cerita Bab 9", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u9_l1"),
+                PathNode("u9_n10", "Review & Checkpoint Bab 9", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u9_l1")
             ),
             lessons = listOf(
                 Lesson(
                     id = "u9_l1",
-                    title = "Atas, Bawah, Dalam & Luar",
-                    subtitle = "Kata posisi 上, 下, 里, dan 外边",
-                    grammarNote = "Struktur letak keberadaan: 'Benda A + 在 + Benda B + Posisi'. Contoh: 书在桌子上 (Buku di atas meja), 猫在椅子下 (Kucing di bawah kursi), 他在外边 (Dia di luar).",
+                    title = "Atas & Bawah",
+                    subtitle = "Kosakata 上, 下",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 上, 下.",
                     newWords = listOf(
-                        Word("w9_1", "上", "shàng", "Atas", "Arah", "书在桌子上。", "Shū zài zhuōzi shang.", "Buku ada di atas meja."),
-                        Word("w9_2", "下", "xià", "Bawah", "Arah", "猫在椅子下。", "Māo zài yǐzi xia.", "Kucing ada di bawah kursi."),
-                        Word("w9_3", "里", "lǐ", "Dalam", "Arah", "他在房间里。", "Tā zài fángjiān lǐ.", "Dia ada di dalam kamar."),
-                        Word("w9_4", "外边", "wàibian", "Luar", "Arah", "孩子在外边。", "Háizi zài wàibian.", "Anak ada di luar.")
+                        Word("w9_1", "上", "shàng", "atas", "Kosakata HSK 1", "书在桌子上。", "Shū zài zhuōzi shàng", "Buku ada di atas meja.", hskLevel = 1),
+                        Word("w9_2", "下", "xià", "bawah", "Kosakata HSK 1", "书在桌子上。", "Shū zài zhuōzi shàng", "Buku ada di atas meja.", hskLevel = 1)
                     ),
                     exercises = bab9Stage1Part1Exercises,
                     exercisesPart1 = bab9Stage1Part1Exercises,
@@ -3719,14 +1244,12 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u9_l2",
-                    title = "Depan & Belakang",
-                    subtitle = "Arah 前面 dan 后面",
-                    grammarNote = "Posisi relatif: 前面 (depan) dan 后面 (belakang). Rumus: 'Subjek + 在 + Objek + 前面/后面'. Contoh: 他在我前面 (Dia di depan saya), 学校在商店后面 (Sekolah di belakang toko).",
+                    title = "Dalam & Luar",
+                    subtitle = "Kosakata 里, 外边",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 里, 外边.",
                     newWords = listOf(
-                        Word("w9_5", "前", "qián", "Depan", "Arah", "向前看。", "Xiàng qián kàn.", "Melihat ke depan."),
-                        Word("w9_6", "前面", "qiánmiàn", "Di depan", "Arah", "火车站就在前面。", "Huǒchēzhàn jiù zài qiánmiàn.", "Stasiun kereta tepat di depan."),
-                        Word("w9_7", "后", "hòu", "Belakang", "Arah", "向后走。", "Xiàng hòu zǒu.", "Berjalan ke belakang."),
-                        Word("w9_8", "后面", "hòumiàn", "Di belakang", "Arah", "车在后面。", "Chē zài hòumiàn.", "Mobil ada di belakang.")
+                        Word("w9_3", "里", "lǐ", "dalam", "Kosakata HSK 1", "水在杯子里。", "Shuǐ zài bēizi lǐ", "Air ada di dalam gelas.", hskLevel = 1),
+                        Word("w9_4", "外边", "wàibian", "luar", "Kosakata HSK 1", "水在杯子里。", "Shuǐ zài bēizi lǐ", "Air ada di dalam gelas.", hskLevel = 1)
                     ),
                     exercises = bab9Stage2Part1Exercises,
                     exercisesPart1 = bab9Stage2Part1Exercises,
@@ -3734,14 +1257,12 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u9_l3",
-                    title = "Di Sini, Di Sana & Di Mana",
-                    subtitle = "Triad penunjuk tempat 这儿, 那儿, dan 哪儿",
-                    grammarNote = "Triad demonstratif tempat: 这儿 / 这里 (di sini - dekat pembicara), 那儿 / 那里 (di sana - jauh dari pembicara), 哪儿 / 哪里 (di mana? - kata tanya lokasi).",
+                    title = "Depan & Di Depan",
+                    subtitle = "Kosakata 前, 前面",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 前, 前面.",
                     newWords = listOf(
-                        Word("w9_9", "这儿", "zhèr", "Di sini", "Lokasi", "我在这儿。", "Wǒ zài zhèr.", "Saya ada di sini."),
-                        Word("w9_10", "这里", "zhèlǐ", "Di sini", "Lokasi", "请坐在这里。", "Qǐng zuò zài zhèlǐ.", "Silakan duduk di sini."),
-                        Word("w9_11", "那儿", "nàr", "Di sana", "Lokasi", "他在那儿。", "Tā zài nàr.", "Dia ada di sana."),
-                        Word("w9_12", "哪儿", "nǎr", "Di mana", "Kata tanya", "你在哪儿？", "Nǐ zài nǎr?", "Kamu ada di mana?")
+                        Word("w9_5", "前", "qián", "depan / sebelum", "Kosakata HSK 1", "前边是公园。", "Qián biān shì gōngyuán", "Di depan adalah taman.", hskLevel = 1),
+                        Word("w9_6", "前面", "qiánmiàn", "di depan", "Kosakata HSK 1", "前边是公园。", "Qián biān shì gōngyuán", "Di depan adalah taman.", hskLevel = 1)
                     ),
                     exercises = bab9Stage3Part1Exercises,
                     exercisesPart1 = bab9Stage3Part1Exercises,
@@ -3749,14 +1270,12 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u9_l4",
-                    title = "Pilihan Benda & Sampai",
-                    subtitle = "Kosakata 这个, 那个, 哪个, dan 到 (tiba)",
-                    grammarNote = "Menentukan pilihan: 这个 (yang ini), 那个 (yang itu), 哪个 (yang mana?). Kata kerja pergerakan: 到 + Lokasi + 了 (到了 = sudah sampai, 到家 = sampai rumah).",
+                    title = "Belakang & Di Belakang",
+                    subtitle = "Kosakata 后, 后面",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 后, 后面.",
                     newWords = listOf(
-                        Word("w9_13", "这个", "zhège", "Yang ini", "Pilihan", "我要这个。", "Wǒ yào zhège.", "Saya ingin yang ini."),
-                        Word("w9_14", "那个", "nàge", "Yang itu", "Pilihan", "那个杯子是我的。", "Nàge bēizi shì wǒ de.", "Gelas yang itu milik saya."),
-                        Word("w9_15", "哪个", "nǎge", "Yang mana", "Kata tanya", "你要哪个？", "Nǐ yào nǎge?", "Kamu ingin yang mana?"),
-                        Word("w9_16", "到", "dào", "Tiba / sampai", "Kata kerja", "我到家了。", "Wǒ dào jiā le.", "Saya sudah sampai rumah.")
+                        Word("w9_7", "后", "hòu", "belakang / sesudah", "Kosakata HSK 1", "饭后去散步。", "Fàn hòu qù sànbù", "Setelah makan pergi jalan santai.", hskLevel = 1),
+                        Word("w9_8", "后面", "hòumiàn", "di belakang", "Kosakata HSK 1", "饭后去散步。", "Fàn hòu qù sànbù", "Setelah makan pergi jalan santai.", hskLevel = 1)
                     ),
                     exercises = bab9Stage4Part1Exercises,
                     exercisesPart1 = bab9Stage4Part1Exercises,
@@ -3764,52 +1283,85 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u9_l5",
-                    title = "Evaluasi Komprehensif Posisi",
-                    subtitle = "Review 21 kosakata posisi, arah & lokasi",
-                    grammarNote = "Evaluasi terpadu Bab 9: mendeskripsikan posisi benda (atas/bawah/dalam/luar/depan/belakang), menanyakan dan menunjuk lokasi (di sini/di sana/di mana), dan menentukan pilihan benda.",
+                    title = "Di Sini",
+                    subtitle = "Kosakata 这儿, 这里",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 这儿, 这里.",
                     newWords = listOf(
-                        Word("w9_1", "上", "shàng", "Atas", "Arah", "在桌子上。", "Zài zhuōzi shang.", "Di atas meja."),
-                        Word("w9_6", "前面", "qiánmiàn", "Depan", "Arah", "在前面。", "Zài qiánmiàn.", "Di depan."),
-                        Word("w9_12", "哪儿", "nǎr", "Di mana", "Kata tanya", "你在哪儿？", "Nǐ zài nǎr?", "Kamu di mana?"),
-                        Word("w9_16", "到", "dào", "Tiba", "Kata kerja", "我们到了。", "Wǒmen dào le.", "Kita sudah sampai.")
+                        Word("w9_9", "这儿", "zhèr", "di sini (lisan)", "Kosakata HSK 1", "请坐在这儿。", "Qǐng zuò zài zhèr", "Silakan duduk di sini.", hskLevel = 1),
+                        Word("w9_10", "这里", "zhèlǐ", "di sini", "Kosakata HSK 1", "请坐在这儿。", "Qǐng zuò zài zhèr", "Silakan duduk di sini.", hskLevel = 1)
                     ),
                     exercises = bab9Stage5Part1Exercises,
                     exercisesPart1 = bab9Stage5Part1Exercises,
                     exercisesPart2 = bab9Stage5Part2Exercises
+                ),
+                Lesson(
+                    id = "u9_l6",
+                    title = "Di Sana & Di Mana",
+                    subtitle = "Kosakata 那儿, 哪儿",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 那儿, 哪儿.",
+                    newWords = listOf(
+                        Word("w9_11", "那儿", "nàr", "di sana", "Kosakata HSK 1", "车站就在那儿。", "Chēzhàn jiù zài nàr", "Haltenya tepat di sana.", hskLevel = 1),
+                        Word("w9_12", "哪儿", "nǎr", "di mana", "Kosakata HSK 1", "车站就在那儿。", "Chēzhàn jiù zài nàr", "Haltenya tepat di sana.", hskLevel = 1)
+                    ),
+                    exercises = bab9Stage6Part1Exercises,
+                    exercisesPart1 = bab9Stage6Part1Exercises,
+                    exercisesPart2 = bab9Stage6Part2Exercises
+                ),
+                Lesson(
+                    id = "u9_l7",
+                    title = "Ini & Itu (Spesifik)",
+                    subtitle = "Kosakata 这个, 那个",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 这个, 那个.",
+                    newWords = listOf(
+                        Word("w9_13", "这个", "zhège", "yang ini", "Kosakata HSK 1", "我要买这个。", "Wǒ yào mǎi zhège", "Saya mau membeli yang ini.", hskLevel = 1),
+                        Word("w9_14", "那个", "nàge", "yang itu", "Kosakata HSK 1", "我要买这个。", "Wǒ yào mǎi zhège", "Saya mau membeli yang ini.", hskLevel = 1)
+                    ),
+                    exercises = bab9Stage7Part1Exercises,
+                    exercisesPart1 = bab9Stage7Part1Exercises,
+                    exercisesPart2 = bab9Stage7Part2Exercises
+                ),
+                Lesson(
+                    id = "u9_l8",
+                    title = "Yang Mana & Tiba",
+                    subtitle = "Kosakata 哪个, 到",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 哪个, 到.",
+                    newWords = listOf(
+                        Word("w9_15", "哪个", "nǎge", "yang mana", "Kosakata HSK 1", "你喜欢哪个颜色。", "Nǐ xǐhuan nǎge yánsè", "Kamu suka warna yang mana?", hskLevel = 1),
+                        Word("w9_16", "到", "dào", "tiba / sampai", "Kosakata HSK 1", "你喜欢哪个颜色。", "Nǐ xǐhuan nǎge yánsè", "Kamu suka warna yang mana?", hskLevel = 1)
+                    ),
+                    exercises = bab9Stage8Part1Exercises,
+                    exercisesPart1 = bab9Stage8Part1Exercises,
+                    exercisesPart2 = bab9Stage8Part2Exercises
                 )
             )
         ),
-
-        // BAB 10: Transportasi & Perjalanan Kota (交通工具与城市出行)
         UnitCourse(
             id = "unit_10",
             unitNumber = 10,
-            title = "Transportasi & Jalan",
-            subtitle = "Naik taksi, kereta api, pesawat, menyetir, dan bepergian",
-            bannerTitle = "Transportasi & Perjalanan Kota",
-            emoji = "🚕",
-            level = "Level 10",
-            story = stories[9],
+            title = "Transportasi & Perjalanan",
+            subtitle = "Kendaraan & Naik, Taksi & Menyetir, Menyetir Mobil & Kereta Api, Pesawat & Pergi",
+            bannerTitle = "Transportasi & Perjalanan",
+            emoji = "",
+            level = "Level 10 (HSK 1)",
+            story = stories.first(),
             nodes = listOf(
-                PathNode("u10_n1", "Mobil & Taksi", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u10_l1"),
-                PathNode("u10_n2", "Menyetir Mobil", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u10_l2"),
-                PathNode("u10_n3", "Kereta & Pesawat", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u10_l3"),
-                PathNode("u10_n4", "Pergi & Pulang", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u10_l4"),
-                PathNode("u10_n5", "Evaluasi Transportasi", Color(0xFFFFC107), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u10_l5"),
-                PathNode("u10_n6", "Kuis Cerita", Color(0xFFFFC107), NodeIconType.BOOK, isCompleted = false, lessonId = "u10_l1"),
-                PathNode("u10_n7", "Checkpoint Bab", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u10_l1"),
-                PathNode("u10_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u10_l1")
+                PathNode("u10_n1", "Kendaraan & Naik", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u10_l1"),
+                PathNode("u10_n2", "Taksi & Menyetir", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u10_l2"),
+                PathNode("u10_n3", "Menyetir Mobil & Kereta Api", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u10_l3"),
+                PathNode("u10_n4", "Pesawat & Pergi", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u10_l4"),
+                PathNode("u10_n5", "Datang & Pulang", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u10_l5"),
+                PathNode("u10_n6", "Kuis Cerita Bab 10", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u10_l1"),
+                PathNode("u10_n7", "Review & Checkpoint Bab 10", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u10_l1")
             ),
             lessons = listOf(
                 Lesson(
                     id = "u10_l1",
-                    title = "Mobil & Taksi",
-                    subtitle = "Kosakata 车, 坐, dan 出租车",
-                    grammarNote = "Konstruksi instrumental kendaraan umum: '坐 (zuò) + Moda Transportasi'. Contoh: 坐车 (naik mobil), 坐出租车 (naik taksi).",
+                    title = "Kendaraan & Naik",
+                    subtitle = "Kosakata 车, 坐",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 车, 坐.",
                     newWords = listOf(
-                        Word("w10_1", "车", "chē", "Mobil / kendaraan", "Transportasi", "我们坐车去。", "Wǒmen zuò chē qù.", "Kami naik mobil pergi."),
-                        Word("w10_2", "坐", "zuò", "Naik (kendaraan) / duduk", "Kata kerja", "坐出租车回家。", "Zuò chūzūchē huíjiā.", "Naik taksi pulang."),
-                        Word("w10_3", "出租车", "chūzūchē", "Taksi", "Transportasi", "坐出租车去学校。", "Zuò chūzūchē qù xuéxiào.", "Naik taksi ke sekolah.")
+                        Word("w10_1", "车", "chē", "kendaraan / mobil", "Kosakata HSK 1", "路上车很多。", "Lùshàng chē hěn duō", "Di jalan kendaraan sangat banyak.", hskLevel = 1),
+                        Word("w10_2", "坐", "zuò", "naik / duduk", "Kosakata HSK 1", "路上车很多。", "Lùshàng chē hěn duō", "Di jalan kendaraan sangat banyak.", hskLevel = 1)
                     ),
                     exercises = bab10Stage1Part1Exercises,
                     exercisesPart1 = bab10Stage1Part1Exercises,
@@ -3817,12 +1369,12 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u10_l2",
-                    title = "Menyetir Mobil",
-                    subtitle = "Kata kerja kemudi 开 dan 开车",
-                    grammarNote = "Verba kemudi aktif: 开车 (kāichē = menyetir mobil). Pola kemampuan: '会 (huì) + 开车' (bisa menyetir).",
+                    title = "Taksi & Menyetir",
+                    subtitle = "Kosakata 出租车, 开",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 出租车, 开.",
                     newWords = listOf(
-                        Word("w10_4", "开", "kāi", "Menyetir / membuka", "Kata kerja", "他会开车。", "Tā huì kāichē.", "Dia bisa menyetir mobil."),
-                        Word("w10_5", "开车", "kāichē", "Menyetir mobil", "Kata kerja", "爸爸在开车。", "Bàba zài kāichē.", "Ayah sedang menyetir mobil.")
+                        Word("w10_3", "出租车", "chūzūchē", "taksi", "Kosakata HSK 1", "我们打出租车去。", "Wǒmen dǎ chūzūchē qù", "Kita naik taksi ke sana.", hskLevel = 1),
+                        Word("w10_4", "开", "kāi", "menyetir / membuka", "Kosakata HSK 1", "我们打出租车去。", "Wǒmen dǎ chūzūchē qù", "Kita naik taksi ke sana.", hskLevel = 1)
                     ),
                     exercises = bab10Stage2Part1Exercises,
                     exercisesPart1 = bab10Stage2Part1Exercises,
@@ -3830,12 +1382,12 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u10_l3",
-                    title = "Kereta & Pesawat",
-                    subtitle = "Transportasi jarak jauh 火车 dan 飞机",
-                    grammarNote = "Perjalanan jarak jauh: 坐火车 (naik kereta api) dan 坐飞机 (naik pesawat terbang). Destinasi: 火车站 (stasiun kereta).",
+                    title = "Menyetir Mobil & Kereta Api",
+                    subtitle = "Kosakata 开车, 火车",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 开车, 火车.",
                     newWords = listOf(
-                        Word("w10_6", "火车", "huǒchē", "Kereta api", "Transportasi", "我坐火车去北京。", "Wǒ zuò huǒchē qù Běijīng.", "Saya naik kereta api ke Beijing."),
-                        Word("w10_7", "飞机", "fēijī", "Pesawat terbang", "Transportasi", "坐飞机去中国。", "Zuò fēijī qù Zhōngguó.", "Naik pesawat ke Tiongkok.")
+                        Word("w10_5", "开车", "kāichē", "menyetir mobil", "Kosakata HSK 1", "开车请注意安全。", "Kāichē qǐng zhùyì ānquán", "Saat menyetir harap perhatikan keselamatan.", hskLevel = 1),
+                        Word("w10_6", "火车", "huǒchē", "kereta api", "Kosakata HSK 1", "开车请注意安全。", "Kāichē qǐng zhùyì ānquán", "Saat menyetir harap perhatikan keselamatan.", hskLevel = 1)
                     ),
                     exercises = bab10Stage3Part1Exercises,
                     exercisesPart1 = bab10Stage3Part1Exercises,
@@ -3843,13 +1395,12 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u10_l4",
-                    title = "Pergi, Datang & Pulang",
-                    subtitle = "Verba pergerakan 去, 来, 回, dan 回家",
-                    grammarNote = "Triad verba arah gerak: 去 (pergi menjauh), 来 (datang mendekat), 回 (kembali pulang). Serial verb: 'Moda + 去/回 + Tempat' (坐车回家).",
+                    title = "Pesawat & Pergi",
+                    subtitle = "Kosakata 飞机, 去",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 飞机, 去.",
                     newWords = listOf(
-                        Word("w10_8", "去", "qù", "Pergi", "Kata kerja", "你去哪儿？", "Nǐ qù nǎr?", "Kamu pergi ke mana?"),
-                        Word("w10_9", "来", "lái", "Datang", "Kata kerja", "欢迎来中国！", "Huānyíng lái Zhōngguó!", "Selamat datang di Tiongkok!"),
-                        Word("w10_10", "回", "huí", "Kembali / pulang", "Kata kerja", "我五点回家。", "Wǒ wǔ diǎn huíjiā.", "Saya pulang jam 5.")
+                        Word("w10_7", "飞机", "fēijī", "pesawat terbang", "Kosakata HSK 1", "我坐飞机回国。", "Wǒ zuò fēijī huíguó", "Saya pulang ke tanah air naik pesawat.", hskLevel = 1),
+                        Word("w10_8", "去", "qù", "pergi", "Kosakata HSK 1", "我坐飞机回国。", "Wǒ zuò fēijī huíguó", "Saya pulang ke tanah air naik pesawat.", hskLevel = 1)
                     ),
                     exercises = bab10Stage4Part1Exercises,
                     exercisesPart1 = bab10Stage4Part1Exercises,
@@ -3857,14 +1408,12 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u10_l5",
-                    title = "Evaluasi Komprehensif Perjalanan",
-                    subtitle = "Review seluruh 10 kosakata transportasi dan perjalanan",
-                    grammarNote = "Evaluasi menyeluruh Bab 10: menyusun kalimat bepergian di kota dan antarkota, memilih moda transportasi yang tepat, serta menyatakan waktu dan arah gerak.",
+                    title = "Datang & Pulang",
+                    subtitle = "Kosakata 来, 回",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 来, 回.",
                     newWords = listOf(
-                        Word("w10_3", "出租车", "chūzūchē", "Taksi", "Transportasi", "坐出租车去火车站。", "Zuò chūzūchē qù huǒchēzhàn.", "Naik taksi ke stasiun."),
-                        Word("w10_5", "开车", "kāichē", "Menyetir", "Kata kerja", "他会开车。", "Tā huì kāichē.", "Dia bisa menyetir."),
-                        Word("w10_6", "火车", "huǒchē", "Kereta", "Transportasi", "坐火车。", "Zuò huǒchē.", "Naik kereta."),
-                        Word("w10_7", "飞机", "fēijī", "Pesawat", "Transportasi", "坐飞机去中国。", "Zuò fēijī qù Zhōngguó.", "Naik pesawat ke Tiongkok.")
+                        Word("w10_9", "来", "lái", "datang", "Kosakata HSK 1", "欢迎你来我家。", "Huānyíng nǐ lái wǒjiā", "Selamat datang di rumah saya.", hskLevel = 1),
+                        Word("w10_10", "回", "huí", "pulang / kembali", "Kosakata HSK 1", "欢迎你来我家。", "Huānyíng nǐ lái wǒjiā", "Selamat datang di rumah saya.", hskLevel = 1)
                     ),
                     exercises = bab10Stage5Part1Exercises,
                     exercisesPart1 = bab10Stage5Part1Exercises,
@@ -3872,39 +1421,36 @@ object LearningRepository {
                 )
             )
         ),
-
-        // BAB 11: Sekolah, Kampus & Belajar Bahasa (学校教育与汉语言研习)
         UnitCourse(
             id = "unit_11",
             unitNumber = 11,
-            title = "Pendidikan & Kampus",
-            subtitle = "Sekolah, universitas, membaca buku, menulis karakter Hanzi, dan kelas",
-            bannerTitle = "Sekolah, Kampus & Belajar Bahasa",
-            emoji = "🎓",
-            level = "Level 11",
-            story = stories[10],
+            title = "Pendidikan, Sekolah & Belajar",
+            subtitle = "Sekolah & SD, SMP/SMA & Universitas, Belajar & Pelajaran, Masuk Kelas & Pulang Kelas",
+            bannerTitle = "Pendidikan, Sekolah & Belajar",
+            emoji = "",
+            level = "Level 11 (HSK 1)",
+            story = stories.first(),
             nodes = listOf(
-                PathNode("u11_n1", "Jenjang Pendidikan", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u11_l1"),
-                PathNode("u11_n2", "Belajar & Masuk Kelas", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u11_l2"),
-                PathNode("u11_n3", "Buku & Toko Buku", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u11_l3"),
-                PathNode("u11_n4", "Literasi Membaca", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u11_l4"),
-                PathNode("u11_n5", "Menulis Aksara Hanzi", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u11_l5"),
-                PathNode("u11_n6", "Evaluasi Pendidikan", Color(0xFFFFC107), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u11_l6"),
-                PathNode("u11_n7", "Kuis Cerita", Color(0xFFFFC107), NodeIconType.BOOK, isCompleted = false, lessonId = "u11_l1"),
-                PathNode("u11_n8", "Checkpoint Bab", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u11_l1"),
-                PathNode("u11_n9", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u11_l1")
+                PathNode("u11_n1", "Sekolah & SD", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u11_l1"),
+                PathNode("u11_n2", "SMP/SMA & Universitas", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u11_l2"),
+                PathNode("u11_n3", "Belajar & Pelajaran", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u11_l3"),
+                PathNode("u11_n4", "Masuk Kelas & Pulang Kelas", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u11_l4"),
+                PathNode("u11_n5", "Buku, Jilid & Toko Buku", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u11_l5"),
+                PathNode("u11_n6", "Membaca & Belajar Membaca", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u11_l6"),
+                PathNode("u11_n7", "Menulis & Aksara Hanzi", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u11_l7"),
+                PathNode("u11_n8", "Bahasa Mandarin", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u11_l8"),
+                PathNode("u11_n9", "Kuis Cerita Bab 11", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u11_l1"),
+                PathNode("u11_n10", "Review & Checkpoint Bab 11", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u11_l1")
             ),
             lessons = listOf(
                 Lesson(
                     id = "u11_l1",
-                    title = "Jenjang Pendidikan & Siswa",
-                    subtitle = "Kosakata 学校, 小学, 中学, dan 大学",
-                    grammarNote = "Tingkatan institusi pendidikan: 小学 (SD), 中学 (SMP/SMA), 大学 (Universitas). Siswanya: 小学生 (murid SD), 中学生 (siswa SMP/SMA), 大学生 (mahasiswa).",
+                    title = "Sekolah & SD",
+                    subtitle = "Kosakata 学校, 小学",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 学校, 小学.",
                     newWords = listOf(
-                        Word("w11_1", "学校", "xuéxiào", "Sekolah", "Tempat", "我去学校。", "Wǒ qù xuéxiào.", "Saya pergi ke sekolah."),
-                        Word("w11_2", "小学", "xiǎoxué", "Sekolah dasar", "Tempat", "他是小学生。", "Tā shì xiǎoxuéshēng.", "Dia adalah murid SD."),
-                        Word("w11_3", "中学", "zhōngxué", "Sekolah menengah", "Tempat", "我姐姐是中学生。", "Wǒ jiějie shì zhōngxuéshēng.", "Kakak saya siswi SMP."),
-                        Word("w11_4", "大学", "dàxué", "Universitas", "Tempat", "他在大学学习。", "Tā zài dàxué xuéxí.", "Dia belajar di universitas.")
+                        Word("w11_1", "学校", "xuéxiào", "sekolah", "Kosakata HSK 1", "我们学校很漂亮。", "Wǒmen xuéxiào hěn piàoliang", "Sekolah kami sangat indah.", hskLevel = 1),
+                        Word("w11_2", "小学", "xiǎoxué", "sekolah dasar (SD)", "Kosakata HSK 1", "我们学校很漂亮。", "Wǒmen xuéxiào hěn piàoliang", "Sekolah kami sangat indah.", hskLevel = 1)
                     ),
                     exercises = bab11Stage1Part1Exercises,
                     exercisesPart1 = bab11Stage1Part1Exercises,
@@ -3912,14 +1458,12 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u11_l2",
-                    title = "Aktivitas Belajar & Kelas",
-                    subtitle = "Kosakata 学习, 学, 课, 上课, dan 下课",
-                    grammarNote = "Siklus perkuliahan: 上课 (memulai kelas) vs 下课 (selesai kelas). Pola: 'Jam + 上课/下课' (八点上课 = jam 8 mulai kelas).",
+                    title = "SMP/SMA & Universitas",
+                    subtitle = "Kosakata 中学, 大学",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 中学, 大学.",
                     newWords = listOf(
-                        Word("w11_5", "学习", "xuéxí", "Belajar", "Kata kerja", "我在学习汉语。", "Wǒ zài xuéxí Hànyǔ.", "Saya sedang belajar bahasa Mandarin."),
-                        Word("w11_6", "课", "kè", "Kelas / pelajaran", "Benda", "今天没有课。", "Jīntiān méiyǒu kè.", "Hari ini tidak ada kelas."),
-                        Word("w11_7", "上课", "shàngkè", "Masuk kelas", "Kata kerja", "我们八点上课。", "Wǒmen bā diǎn shàngkè.", "Kami jam 8 masuk kelas."),
-                        Word("w11_8", "下课", "xiàkè", "Selesai kelas", "Kata kerja", "十二点下课。", "Shí'èr diǎn xiàkè.", "Jam 12 selesai kelas.")
+                        Word("w11_3", "中学", "zhōngxué", "sekolah menengah", "Kosakata HSK 1", "妹妹今年上中学。", "Mèimei jīnnián shàng zhōngxué", "Adik perempuan tahun ini masuk SMP.", hskLevel = 1),
+                        Word("w11_4", "大学", "dàxué", "universitas", "Kosakata HSK 1", "妹妹今年上中学。", "Mèimei jīnnián shàng zhōngxué", "Adik perempuan tahun ini masuk SMP.", hskLevel = 1)
                     ),
                     exercises = bab11Stage2Part1Exercises,
                     exercisesPart1 = bab11Stage2Part1Exercises,
@@ -3927,13 +1471,12 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u11_l3",
-                    title = "Buku & Toko Buku",
-                    subtitle = "Kosakata 书, 书店, dan satuan 本",
-                    grammarNote = "Kata penggolong jilid/buku: 本 (běn). Rumus: 'Angka + 本 + 书' (一本书 = sebuah buku, 两本中文书 = dua buku Mandarin). Tempat: 书店 (toko buku).",
+                    title = "Belajar & Pelajaran",
+                    subtitle = "Kosakata 学习, 课",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 学习, 课.",
                     newWords = listOf(
-                        Word("w11_9", "书", "shū", "Buku", "Benda", "这是我的书。", "Zhè shì wǒ de shū.", "Ini adalah buku saya."),
-                        Word("w11_10", "本", "běn", "Jilid (buku)", "Satuan", "一本书。", "Yì běn shū.", "Sebuah buku."),
-                        Word("w11_11", "书店", "shūdiàn", "Toko buku", "Tempat", "去书店买书。", "Qù shūdiàn mǎi shū.", "Pergi ke toko buku membeli buku.")
+                        Word("w11_5", "学习", "xuéxí", "belajar", "Kosakata HSK 1", "我每天学习中文。", "Wǒ měitiān xuéxí Zhōngwén", "Saya setiap hari belajar bahasa Mandarin.", hskLevel = 1),
+                        Word("w11_6", "课", "kè", "pelajaran / kelas", "Kosakata HSK 1", "我每天学习中文。", "Wǒ měitiān xuéxí Zhōngwén", "Saya setiap hari belajar bahasa Mandarin.", hskLevel = 1)
                     ),
                     exercises = bab11Stage3Part1Exercises,
                     exercisesPart1 = bab11Stage3Part1Exercises,
@@ -3941,12 +1484,12 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u11_l4",
-                    title = "Literasi Membaca",
-                    subtitle = "Kata kerja 读 dan 读书",
-                    grammarNote = "Verba membaca: 读 (membaca lantang: 跟老师读 = membaca mengikuti guru). 读书 bermakna ganda: membaca buku atau menempuh studi / kuliah (在北京读书 = kuliah di Beijing).",
+                    title = "Masuk Kelas & Pulang Kelas",
+                    subtitle = "Kosakata 上课, 下课",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 上课, 下课.",
                     newWords = listOf(
-                        Word("w11_12", "读", "dú", "Membaca", "Kata kerja", "跟老师读。", "Gēn lǎoshī dú.", "Ikuti guru membaca."),
-                        Word("w11_13", "读书", "dúshū", "Membaca buku / kuliah", "Kata kerja", "他在北京读书。", "Tā zài Běijīng dúshū.", "Dia kuliah di Beijing.")
+                        Word("w11_7", "上课", "shàngkè", "masuk kelas / mengajar", "Kosakata HSK 1", "八点准时上课。", "Bā diǎn zhǔnshí shàngkè", "Masuk kelas tepat pukul delapan.", hskLevel = 1),
+                        Word("w11_8", "下课", "xiàkè", "selesai kelas", "Kosakata HSK 1", "八点准时上课。", "Bā diǎn zhǔnshí shàngkè", "Masuk kelas tepat pukul delapan.", hskLevel = 1)
                     ),
                     exercises = bab11Stage4Part1Exercises,
                     exercisesPart1 = bab11Stage4Part1Exercises,
@@ -3954,14 +1497,13 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u11_l5",
-                    title = "Menulis Karakter Hanzi",
-                    subtitle = "Kosakata 写, 汉字, 字, 汉语, dan 中文",
-                    grammarNote = "Literasi tulisan: 写 (menulis). Objek karakter: 汉字 (karakter Hanzi suku Han). Bahasa Mandarin: 汉语 (lisan/komunikasi), 中文 (bahasa tulisan Tionghoa).",
+                    title = "Buku, Jilid & Toko Buku",
+                    subtitle = "Kosakata 书, 本, 书店",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 书, 本, 书店.",
                     newWords = listOf(
-                        Word("w11_14", "写", "xiě", "Menulis", "Kata kerja", "我会写汉字。", "Wǒ huì xiě Hànzì.", "Saya bisa menulis aksara Hanzi."),
-                        Word("w11_15", "汉字", "Hànzì", "Karakter Hanzi", "Benda", "写汉字。", "Xiě Hànzì.", "Menulis aksara Hanzi."),
-                        Word("w11_16", "汉语", "Hànyǔ", "Bahasa Mandarin", "Bahasa", "说汉语。", "Shuō Hànyǔ.", "Berbicara bahasa Mandarin."),
-                        Word("w11_17", "中文", "Zhōngwén", "Bahasa Mandarin", "Bahasa", "看中文书。", "Kàn Zhōngwén shū.", "Membaca buku bahasa Mandarin.")
+                        Word("w11_9", "书", "shū", "buku", "Kosakata HSK 1", "这本书很好看。", "Zhè běn shū hěn hǎokàn", "Buku ini sangat menarik.", hskLevel = 1),
+                        Word("w11_10", "本", "běn", "jilid / buah (buku)", "Kosakata HSK 1", "这本书很好看。", "Zhè běn shū hěn hǎokàn", "Buku ini sangat menarik.", hskLevel = 1),
+                        Word("w11_11", "书店", "shūdiàn", "toko buku", "Kosakata HSK 1", "这本书很好看。", "Zhè běn shū hěn hǎokàn", "Buku ini sangat menarik.", hskLevel = 1)
                     ),
                     exercises = bab11Stage5Part1Exercises,
                     exercisesPart1 = bab11Stage5Part1Exercises,
@@ -3969,53 +1511,74 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u11_l6",
-                    title = "Evaluasi Komprehensif Pendidikan",
-                    subtitle = "Review seluruh 23 kosakata sekolah, kampus & bahasa Mandarin",
-                    grammarNote = "Evaluasi menyeluruh Bab 11: menguasai kosakata jenjang sekolah, aktivitas belajar dan siklus perkuliahan, toko buku, literasi membaca serta menulis karakter Hanzi.",
+                    title = "Membaca & Belajar Membaca",
+                    subtitle = "Kosakata 读, 读书",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 读, 读书.",
                     newWords = listOf(
-                        Word("w11_4", "大学", "dàxué", "Universitas", "Tempat", "在大学学习。", "Zài dàxué xuéxí.", "Belajar di universitas."),
-                        Word("w11_7", "上课", "shàngkè", "Masuk kelas", "Kata kerja", "早上八点上课。", "Zǎoshang bā diǎn shàngkè.", "Jam 8 pagi masuk kelas."),
-                        Word("w11_15", "汉字", "Hànzì", "Hanzi", "Benda", "写汉字。", "Xiě Hànzì.", "Menulis Hanzi."),
-                        Word("w11_16", "汉语", "Hànyǔ", "Mandarin", "Bahasa", "学习汉语。", "Xuéxí Hànyǔ.", "Belajar bahasa Mandarin.")
+                        Word("w11_12", "读", "dú", "membaca nyaring", "Kosakata HSK 1", "请跟我一起读。", "Qǐng gēn wǒ yìqǐ dú", "Silakan baca bersama saya.", hskLevel = 1),
+                        Word("w11_13", "读书", "dúshū", "membaca buku / bersekolah", "Kosakata HSK 1", "请跟我一起读。", "Qǐng gēn wǒ yìqǐ dú", "Silakan baca bersama saya.", hskLevel = 1)
                     ),
                     exercises = bab11Stage6Part1Exercises,
                     exercisesPart1 = bab11Stage6Part1Exercises,
                     exercisesPart2 = bab11Stage6Part2Exercises
+                ),
+                Lesson(
+                    id = "u11_l7",
+                    title = "Menulis & Aksara Hanzi",
+                    subtitle = "Kosakata 写, 汉字",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 写, 汉字.",
+                    newWords = listOf(
+                        Word("w11_14", "写", "xiě", "menulis", "Kosakata HSK 1", "请写你的名字。", "Qǐng xiě nǐ de míngzi", "Silakan tulis namamu.", hskLevel = 1),
+                        Word("w11_15", "汉字", "Hànzì", "aksara Hanzi", "Kosakata HSK 1", "请写你的名字。", "Qǐng xiě nǐ de míngzi", "Silakan tulis namamu.", hskLevel = 1)
+                    ),
+                    exercises = bab11Stage7Part1Exercises,
+                    exercisesPart1 = bab11Stage7Part1Exercises,
+                    exercisesPart2 = bab11Stage7Part2Exercises
+                ),
+                Lesson(
+                    id = "u11_l8",
+                    title = "Bahasa Mandarin",
+                    subtitle = "Kosakata 汉语, 中文",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 汉语, 中文.",
+                    newWords = listOf(
+                        Word("w11_16", "汉语", "Hànyǔ", "bahasa Mandarin (lisan)", "Kosakata HSK 1", "我正在学汉语。", "Wǒ zhèngzài xué Hànyǔ", "Saya sedang belajar bahasa Mandarin.", hskLevel = 1),
+                        Word("w11_17", "中文", "Zhōngwén", "bahasa Mandarin (umum)", "Kosakata HSK 1", "我正在学汉语。", "Wǒ zhèngzài xué Hànyǔ", "Saya sedang belajar bahasa Mandarin.", hskLevel = 1)
+                    ),
+                    exercises = bab11Stage8Part1Exercises,
+                    exercisesPart1 = bab11Stage8Part1Exercises,
+                    exercisesPart2 = bab11Stage8Part2Exercises
                 )
             )
         ),
-
-        // BAB 12: Kantor, Dunia Kerja & Etiket Bisnis (公司职场与商务礼节)
         UnitCourse(
             id = "unit_12",
             unitNumber = 12,
             title = "Kantor & Dunia Kerja",
-            subtitle = "Perusahaan, jam kerja, etiket bisnis, mencari orang, dan kesopanan",
-            bannerTitle = "Kantor, Dunia Kerja & Etiket Bisnis",
-            emoji = "💼",
-            level = "Level 12",
-            story = stories[11],
+            subtitle = "Bekerja & Perusahaan, Berangkat & Pulang Kerja, Sibuk & Urusan, Komputer & Tuan",
+            bannerTitle = "Kantor & Dunia Kerja",
+            emoji = "",
+            level = "Level 12 (HSK 1)",
+            story = stories.first(),
             nodes = listOf(
-                PathNode("u12_n1", "Perusahaan & Jam Kerja", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u12_l1"),
-                PathNode("u12_n2", "Kesibukan & Komputer", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u12_l2"),
-                PathNode("u12_n3", "Panggilan Hormat & Mencari", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u12_l3"),
-                PathNode("u12_n4", "Etiket Santun & Bantuan", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u12_l4"),
-                PathNode("u12_n5", "Evaluasi Dunia Kerja", Color(0xFFFFC107), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u12_l5"),
-                PathNode("u12_n6", "Kuis Cerita", Color(0xFFFFC107), NodeIconType.BOOK, isCompleted = false, lessonId = "u12_l1"),
-                PathNode("u12_n7", "Checkpoint Bab", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u12_l1"),
-                PathNode("u12_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u12_l1")
+                PathNode("u12_n1", "Bekerja & Perusahaan", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u12_l1"),
+                PathNode("u12_n2", "Berangkat & Pulang Kerja", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u12_l2"),
+                PathNode("u12_n3", "Sibuk & Urusan", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u12_l3"),
+                PathNode("u12_n4", "Komputer & Tuan", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u12_l4"),
+                PathNode("u12_n5", "Nyonya & Mencari", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u12_l5"),
+                PathNode("u12_n6", "Mengerjakan & Memberi", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u12_l6"),
+                PathNode("u12_n7", "Tidak Apa-apa", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u12_l7"),
+                PathNode("u12_n8", "Kuis Cerita Bab 12", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u12_l1"),
+                PathNode("u12_n9", "Review & Checkpoint Bab 12", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u12_l1")
             ),
             lessons = listOf(
                 Lesson(
                     id = "u12_l1",
-                    title = "Perusahaan & Jam Kerja",
-                    subtitle = "Kosakata 工作, 公司, 上班, dan 下班",
-                    grammarNote = "Siklus jam kantor: 上班 (mulai jam kerja) vs 下班 (usai kerja). Tempat bekerja: 在 + 公司 + 工作 (bekerja di perusahaan).",
+                    title = "Bekerja & Perusahaan",
+                    subtitle = "Kosakata 工作, 公司",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 工作, 公司.",
                     newWords = listOf(
-                        Word("w12_1", "工作", "gōngzuò", "Bekerja / pekerjaan", "Profesi", "我在公司工作。", "Wǒ zài gōngsī gōngzuò.", "Saya bekerja di perusahaan."),
-                        Word("w12_2", "公司", "gōngsī", "Perusahaan", "Tempat", "公司很大。", "Gōngsī hěn dà.", "Perusahaan sangat besar."),
-                        Word("w12_3", "上班", "shàngbān", "Masuk kerja", "Kata kerja", "我九点上班。", "Wǒ jiǔ diǎn shàngbān.", "Saya masuk kerja jam 9."),
-                        Word("w12_4", "下班", "xiàbān", "Pulang kerja", "Kata kerja", "下午五点下班。", "Xiàwǔ wǔ diǎn xiàbān.", "Jam 5 sore pulang kerja.")
+                        Word("w12_1", "工作", "gōngzuò", "bekerja / pekerjaan", "Kosakata HSK 1", "我很喜欢这份工作。", "Wǒ hěn xǐhuan zhèfèn gōngzuò", "Saya sangat menyukai pekerjaan ini.", hskLevel = 1),
+                        Word("w12_2", "公司", "gōngsī", "perusahaan / kantor", "Kosakata HSK 1", "我很喜欢这份工作。", "Wǒ hěn xǐhuan zhèfèn gōngzuò", "Saya sangat menyukai pekerjaan ini.", hskLevel = 1)
                     ),
                     exercises = bab12Stage1Part1Exercises,
                     exercisesPart1 = bab12Stage1Part1Exercises,
@@ -4023,13 +1586,12 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u12_l2",
-                    title = "Kesibukan & Urusan Kantor",
-                    subtitle = "Kosakata 忙, 事, dan 电脑",
-                    grammarNote = "Kondisi kerja: 忙 (máng = sibuk). Urusan: 事 (shì = urusan / masalah / hal). Perangkat kantor: 电脑 (diànnǎo = komputer).",
+                    title = "Berangkat & Pulang Kerja",
+                    subtitle = "Kosakata 上班, 下班",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 上班, 下班.",
                     newWords = listOf(
-                        Word("w12_5", "忙", "máng", "Sibuk", "Kata sifat", "今天工作很忙。", "Jīntiān gōngzuò hěn máng.", "Hari ini pekerjaan sangat sibuk."),
-                        Word("w12_6", "事", "shì", "Urusan / masalah", "Benda", "你有什么事？", "Nǐ yǒu shénme shì?", "Kamu ada urusan apa?"),
-                        Word("w12_7", "电脑", "diànnǎo", "Komputer", "Benda", "电脑在桌子上。", "Diànnǎo zài zhuōzi shang.", "Komputer di atas meja.")
+                        Word("w12_3", "上班", "shàngbān", "berangkat kerja", "Kosakata HSK 1", "我九点上班。", "Wǒ jiǔ diǎn shàngbān", "Saya masuk kerja pukul sembilan.", hskLevel = 1),
+                        Word("w12_4", "下班", "xiàbān", "pulang kerja", "Kosakata HSK 1", "我九点上班。", "Wǒ jiǔ diǎn shàngbān", "Saya masuk kerja pukul sembilan.", hskLevel = 1)
                     ),
                     exercises = bab12Stage2Part1Exercises,
                     exercisesPart1 = bab12Stage2Part1Exercises,
@@ -4037,14 +1599,12 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u12_l3",
-                    title = "Panggilan Hormat & Mencari Orang",
-                    subtitle = "Kosakata 先生, 女士, 找, dan 做",
-                    grammarNote = "Gelar kehormatan profesional: Marga + 先生 (Bapak/Tuan) atau 女士 (Ibu/Nyonya). Menanyakan tujuan: 你找谁？ (Kamu mencari siapa?).",
+                    title = "Sibuk & Urusan",
+                    subtitle = "Kosakata 忙, 事",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 忙, 事.",
                     newWords = listOf(
-                        Word("w12_8", "先生", "xiānsheng", "Tuan / bapak", "Sapaan", "王先生你好！", "Wáng xiānsheng nǐhǎo!", "Halo Tuan Wang!"),
-                        Word("w12_9", "女士", "nǚshì", "Nyonya / nona", "Sapaan", "李女士在公司。", "Lǐ nǚshì zài gōngsī.", "Nyonya Li ada di kantor."),
-                        Word("w12_10", "找", "zhǎo", "Mencari", "Kata kerja", "你找谁？", "Nǐ zhǎo shéi?", "Kamu mencari siapa?"),
-                        Word("w12_11", "做", "zuò", "Membuat / melakukan", "Kata kerja", "做什么工作？", "Zuò shénme gōngzuò?", "Melakukan pekerjaan apa?")
+                        Word("w12_5", "忙", "máng", "sibuk", "Kosakata HSK 1", "最近工作很忙。", "Zuìjìn gōngzuò hěn máng", "Belakangan ini pekerjaan sangat sibuk.", hskLevel = 1),
+                        Word("w12_6", "事", "shì", "urusan / hal", "Kosakata HSK 1", "最近工作很忙。", "Zuìjìn gōngzuò hěn máng", "Belakangan ini pekerjaan sangat sibuk.", hskLevel = 1)
                     ),
                     exercises = bab12Stage3Part1Exercises,
                     exercisesPart1 = bab12Stage3Part1Exercises,
@@ -4052,13 +1612,12 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u12_l4",
-                    title = "Etiket Santun & Memberikan Bantuan",
-                    subtitle = "Kosakata 给, 没关系, dan 没事",
-                    grammarNote = "Preposisi penerima manfaat: '给 (gěi) + Orang + Kata Kerja' (给我打电话 = menelepon saya). Respons santun terhadap permintaan maaf: 没关系 (tidak apa-apa) atau 没事 (tidak masalah).",
+                    title = "Komputer & Tuan",
+                    subtitle = "Kosakata 电脑, 先生",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 电脑, 先生.",
                     newWords = listOf(
-                        Word("w12_12", "给", "gěi", "Memberi / kepada", "Kata kerja", "请给我一杯水。", "Qǐng gěi wǒ yì bēi shuǐ.", "Beri saya segelas air."),
-                        Word("w12_13", "没关系", "méi guānxi", "Tidak apa-apa", "Ungkapan", "对不起！没关系。", "Duìbuqǐ! Méi guānxi.", "Maaf! Tidak apa-apa."),
-                        Word("w12_14", "没事", "méishì", "Tidak ada masalah", "Ungkapan", "没事，谢谢。", "Méishì, xièxie.", "Tidak ada masalah, terima kasih.")
+                        Word("w12_7", "电脑", "diànnǎo", "komputer / laptop", "Kosakata HSK 1", "我用电脑办公。", "Wǒ yòng diànnǎo bàngōng", "Saya bekerja menggunakan komputer.", hskLevel = 1),
+                        Word("w12_8", "先生", "xiānsheng", "Tuan / Bapak", "Kosakata HSK 1", "我用电脑办公。", "Wǒ yòng diànnǎo bàngōng", "Saya bekerja menggunakan komputer.", hskLevel = 1)
                     ),
                     exercises = bab12Stage4Part1Exercises,
                     exercisesPart1 = bab12Stage4Part1Exercises,
@@ -4066,52 +1625,72 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u12_l5",
-                    title = "Evaluasi Komprehensif Dunia Kerja",
-                    subtitle = "Review seluruh 14 kosakata kantor, etiket & jam kerja",
-                    grammarNote = "Evaluasi menyeluruh Bab 12: situasi komunikasi kantor, jam kerja masuk dan pulang, menggunakan komputer, menyapa kolega dengan hormat, dan respons kesantunan.",
+                    title = "Nyonya & Mencari",
+                    subtitle = "Kosakata 女士, 找",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 女士, 找.",
                     newWords = listOf(
-                        Word("w12_1", "工作", "gōngzuò", "Bekerja", "Profesi", "在公司工作。", "Zài gōngsī gōngzuò.", "Bekerja di kantor."),
-                        Word("w12_3", "上班", "shàngbān", "Masuk kerja", "Kata kerja", "九点上班。", "Jiǔ diǎn shàngbān.", "Jam 9 masuk kerja."),
-                        Word("w12_8", "先生", "xiānsheng", "Tuan", "Sapaan", "王先生。", "Wáng xiānsheng.", "Tuan Wang."),
-                        Word("w12_13", "没关系", "méi guānxi", "Tidak apa-apa", "Ungkapan", "没关系。", "Méi guānxi.", "Tidak apa-apa.")
+                        Word("w12_9", "女士", "nǚshì", "Nyonya / Ibu", "Kosakata HSK 1", "陈女士请进。", "Chén nǚshì qǐng jìn", "Ibu Chen, silakan masuk.", hskLevel = 1),
+                        Word("w12_10", "找", "zhǎo", "mencari", "Kosakata HSK 1", "陈女士请进。", "Chén nǚshì qǐng jìn", "Ibu Chen, silakan masuk.", hskLevel = 1)
                     ),
                     exercises = bab12Stage5Part1Exercises,
                     exercisesPart1 = bab12Stage5Part1Exercises,
                     exercisesPart2 = bab12Stage5Part2Exercises
+                ),
+                Lesson(
+                    id = "u12_l6",
+                    title = "Mengerjakan & Memberi",
+                    subtitle = "Kosakata 做, 给",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 做, 给.",
+                    newWords = listOf(
+                        Word("w12_11", "做", "zuò", "melakukan / membuat", "Kosakata HSK 1", "你在做什么。", "Nǐ zài zuò shénme", "Kamu sedang mengerjakan apa?", hskLevel = 1),
+                        Word("w12_12", "给", "gěi", "memberi / untuk", "Kosakata HSK 1", "你在做什么。", "Nǐ zài zuò shénme", "Kamu sedang mengerjakan apa?", hskLevel = 1)
+                    ),
+                    exercises = bab12Stage6Part1Exercises,
+                    exercisesPart1 = bab12Stage6Part1Exercises,
+                    exercisesPart2 = bab12Stage6Part2Exercises
+                ),
+                Lesson(
+                    id = "u12_l7",
+                    title = "Tidak Apa-apa",
+                    subtitle = "Kosakata 没关系, 没事",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 没关系, 没事.",
+                    newWords = listOf(
+                        Word("w12_13", "没关系", "méi guānxi", "tidak apa-apa", "Kosakata HSK 1", "没关系下次注意就好。", "Méiguānxi xiàcì zhùyì jiù hǎo", "Tidak apa-apa, lain kali hati-hati saja.", hskLevel = 1),
+                        Word("w12_14", "没事", "méishì", "tidak masalah / santai saja", "Kosakata HSK 1", "没关系下次注意就好。", "Méiguānxi xiàcì zhùyì jiù hǎo", "Tidak apa-apa, lain kali hati-hati saja.", hskLevel = 1)
+                    ),
+                    exercises = bab12Stage7Part1Exercises,
+                    exercisesPart1 = bab12Stage7Part1Exercises,
+                    exercisesPart2 = bab12Stage7Part2Exercises
                 )
             )
         ),
-
-        // BAB 13: Cuaca, Iklim & Alam Sekitar (天气变化与自然四季)
         UnitCourse(
             id = "unit_13",
             unitNumber = 13,
-            title = "Cuaca & Iklim",
-            subtitle = "Kondisi cuaca hari ini, suhu panas dingin, dan fenomena hujan salju",
-            bannerTitle = "Cuaca, Iklim & Alam Sekitar",
-            emoji = "⛅",
-            level = "Level 13",
-            story = stories[12],
+            title = "Cuaca & Musim Sehari-hari",
+            subtitle = "Cuaca & Hari, Bagaimana & Panas, Dingin & Hujan, Turun Hujan & Salju",
+            bannerTitle = "Cuaca & Musim Sehari-hari",
+            emoji = "",
+            level = "Level 13 (HSK 1)",
+            story = stories.first(),
             nodes = listOf(
-                PathNode("u13_n1", "Tanya Cuaca", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u13_l1"),
-                PathNode("u13_n2", "Panas & Dingin", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u13_l2"),
-                PathNode("u13_n3", "Hujan & Salju", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u13_l3"),
-                PathNode("u13_n4", "Derajat Intensitas", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u13_l4"),
-                PathNode("u13_n5", "Evaluasi Cuaca", Color(0xFFFFC107), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u13_l5"),
-                PathNode("u13_n6", "Kuis Cerita", Color(0xFFFFC107), NodeIconType.BOOK, isCompleted = false, lessonId = "u13_l1"),
-                PathNode("u13_n7", "Checkpoint Bab", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u13_l1"),
-                PathNode("u13_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u13_l1")
+                PathNode("u13_n1", "Cuaca & Hari", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u13_l1"),
+                PathNode("u13_n2", "Bagaimana & Panas", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u13_l2"),
+                PathNode("u13_n3", "Dingin & Hujan", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u13_l3"),
+                PathNode("u13_n4", "Turun Hujan & Salju", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u13_l4"),
+                PathNode("u13_n5", "Turun Salju, Sangat & Sungguh", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u13_l5"),
+                PathNode("u13_n6", "Kuis Cerita Bab 13", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u13_l1"),
+                PathNode("u13_n7", "Review & Checkpoint Bab 13", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u13_l1")
             ),
             lessons = listOf(
                 Lesson(
                     id = "u13_l1",
-                    title = "Menanyakan Cuaca",
-                    subtitle = "Kosakata 天气, 天, dan 怎么样",
-                    grammarNote = "Menanyakan kondisi cuaca: 'Waktu/Tempat + 天气怎么样？' (今天天气怎么样？ = Bagaimana cuaca hari ini?). Jawaban: 天气很好 (cuaca sangat bagus).",
+                    title = "Cuaca & Hari",
+                    subtitle = "Kosakata 天气, 天",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 天气, 天.",
                     newWords = listOf(
-                        Word("w13_1", "天气", "tiānqì", "Cuaca", "Alam", "今天天气很好。", "Jīntiān tiānqì hěn hǎo.", "Hari ini cuaca sangat bagus."),
-                        Word("w13_2", "天", "tiān", "Hari / langit", "Alam", "住三天。", "Zhù sān tiān.", "Tinggal tiga hari."),
-                        Word("w13_3", "怎么样", "zěnmeyàng", "Bagaimana", "Kata tanya", "明天天气怎么样？", "Míngtiān tiānqì zěnmeyàng?", "Bagaimana cuaca besok?")
+                        Word("w13_1", "天气", "tiānqì", "cuaca", "Kosakata HSK 1", "今天天气很舒服。", "Jīntiān tiānqì hěn shūfu", "Cuaca hari ini sangat nyaman.", hskLevel = 1),
+                        Word("w13_2", "天", "tiān", "hari / langit", "Kosakata HSK 1", "今天天气很舒服。", "Jīntiān tiānqì hěn shūfu", "Cuaca hari ini sangat nyaman.", hskLevel = 1)
                     ),
                     exercises = bab13Stage1Part1Exercises,
                     exercisesPart1 = bab13Stage1Part1Exercises,
@@ -4119,12 +1698,12 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u13_l2",
-                    title = "Panas vs Dingin",
-                    subtitle = "Suhu lingkungan 热 dan 冷",
-                    grammarNote = "Pasangan suhu: 热 (rè = panas) vs 冷 (lěng = dingin). Pertanyaan alternatif: 冷不冷？ (dingin tidak?). Eksklamasio: 太冷了！ (terlalu dingin!).",
+                    title = "Bagaimana & Panas",
+                    subtitle = "Kosakata 怎么样, 热",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 怎么样, 热.",
                     newWords = listOf(
-                        Word("w13_4", "热", "rè", "Panas", "Kata sifat", "今天很热。", "Jīntiān hěn rè.", "Hari ini sangat panas."),
-                        Word("w13_5", "冷", "lěng", "Dingin", "Kata sifat", "外边很冷。", "Wàibian hěn lěng.", "Di luar sangat dingin.")
+                        Word("w13_3", "怎么样", "zěnmeyàng", "bagaimana", "Kosakata HSK 1", "明天天气怎么样。", "Míngtiān tiānqì zěnmeyàng", "Besok cuacanya bagaimana?", hskLevel = 1),
+                        Word("w13_4", "热", "rè", "panas", "Kosakata HSK 1", "明天天气怎么样。", "Míngtiān tiānqì zěnmeyàng", "Besok cuacanya bagaimana?", hskLevel = 1)
                     ),
                     exercises = bab13Stage2Part1Exercises,
                     exercisesPart1 = bab13Stage2Part1Exercises,
@@ -4132,14 +1711,12 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u13_l3",
-                    title = "Hujan & Salju",
-                    subtitle = "Fenomena alam 雨, 下雨, 雪, dan 下雪",
-                    grammarNote = "Verba-Objek meteorologi: 下雨 (turun hujan) dan 下雪 (turun salju). Penambahan 了 menyatakan perubahan keadaan: 下雨了 (sudah turun hujan).",
+                    title = "Dingin & Hujan",
+                    subtitle = "Kosakata 冷, 雨",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 冷, 雨.",
                     newWords = listOf(
-                        Word("w13_6", "雨", "yǔ", "Hujan", "Alam", "下大雨。", "Xià dà yǔ.", "Turun hujan lebat."),
-                        Word("w13_7", "下雨", "xià yǔ", "Turun hujan", "Alam", "今天下雨了。", "Jīntiān xiàyǔ le.", "Hari ini turun hujan."),
-                        Word("w13_8", "雪", "xuě", "Salju", "Alam", "白雪。", "Bái xuě.", "Salju putih."),
-                        Word("w13_9", "下雪", "xià xuě", "Turun salju", "Alam", "北京下雪了。", "Běijīng xiàxuě le.", "Beijing turun salju.")
+                        Word("w13_5", "冷", "lěng", "dingin", "Kosakata HSK 1", "今天早上很冷。", "Jīntiān zǎoshang hěn lěng", "Pagi hari ini sangat dingin.", hskLevel = 1),
+                        Word("w13_6", "雨", "yǔ", "hujan", "Kosakata HSK 1", "今天早上很冷。", "Jīntiān zǎoshang hěn lěng", "Pagi hari ini sangat dingin.", hskLevel = 1)
                     ),
                     exercises = bab13Stage3Part1Exercises,
                     exercisesPart1 = bab13Stage3Part1Exercises,
@@ -4147,12 +1724,12 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u13_l4",
-                    title = "Gradasi Intensitas & Kesan",
-                    subtitle = "Kata keterangan 非常, 很, dan 真",
-                    grammarNote = "Tingkatan intensitas: 很 (sangat) -> 非常 (amat sangat) -> 真 (sungguh-sungguh: 真好！, 真冷啊！).",
+                    title = "Turun Hujan & Salju",
+                    subtitle = "Kosakata 下雨, 雪",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 下雨, 雪.",
                     newWords = listOf(
-                        Word("w13_10", "非常", "fēicháng", "Amat sangat", "Keterangan", "天气非常好。", "Tiānqì fēicháng hǎo.", "Cuaca amat sangat baik."),
-                        Word("w13_11", "真", "zhēn", "Sungguh / benar", "Keterangan", "今天天气真好！", "Jīntiān tiānqì zhēn hǎo!", "Hari ini cuaca sungguh bagus!")
+                        Word("w13_7", "下雨", "xià yǔ", "turun hujan", "Kosakata HSK 1", "外面开始下雨了。", "Wàimiàn kāishǐ xiàyǔ le", "Di luar mulai turun hujan.", hskLevel = 1),
+                        Word("w13_8", "雪", "xuě", "salju", "Kosakata HSK 1", "外面开始下雨了。", "Wàimiàn kāishǐ xiàyǔ le", "Di luar mulai turun hujan.", hskLevel = 1)
                     ),
                     exercises = bab13Stage4Part1Exercises,
                     exercisesPart1 = bab13Stage4Part1Exercises,
@@ -4160,14 +1737,13 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u13_l5",
-                    title = "Evaluasi Komprehensif Cuaca",
-                    subtitle = "Review seluruh 11 kosakata cuaca, iklim & alam",
-                    grammarNote = "Evaluasi menyeluruh Bab 13: menanyakan dan menjawab kondisi cuaca, mendeskripsikan suhu panas dan dingin, fenomena hujan salju, dan ungkapan kesan intensitas.",
+                    title = "Turun Salju, Sangat & Sungguh",
+                    subtitle = "Kosakata 下雪, 非常, 真",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 下雪, 非常, 真.",
                     newWords = listOf(
-                        Word("w13_1", "天气", "tiānqì", "Cuaca", "Alam", "今天天气很好。", "Jīntiān tiānqì hěn hǎo.", "Hari ini cuaca sangat bagus."),
-                        Word("w13_4", "热", "rè", "Panas", "Kata sifat", "不冷不热。", "Bù lěng bú rè.", "Tidak dingin tidak panas."),
-                        Word("w13_7", "下雨", "xià yǔ", "Hujan", "Alam", "下雨了。", "Xiàyǔ le.", "Turun hujan."),
-                        Word("w13_11", "真", "zhēn", "Sungguh", "Keterangan", "真好！", "Zhēn hǎo!", "Sungguh bagus!")
+                        Word("w13_9", "下雪", "xià xuě", "turun salju", "Kosakata HSK 1", "北京冬天会下雪。", "Běijīng dōngtiān huì xiàxuě", "Di Beijing musim dingin turun salju.", hskLevel = 1),
+                        Word("w13_10", "非常", "fēicháng", "sangat", "Kosakata HSK 1", "北京冬天会下雪。", "Běijīng dōngtiān huì xiàxuě", "Di Beijing musim dingin turun salju.", hskLevel = 1),
+                        Word("w13_11", "真", "zhēn", "sungguh / benar-benar", "Kosakata HSK 1", "北京冬天会下雪。", "Běijīng dōngtiān huì xiàxuě", "Di Beijing musim dingin turun salju.", hskLevel = 1)
                     ),
                     exercises = bab13Stage5Part1Exercises,
                     exercisesPart1 = bab13Stage5Part1Exercises,
@@ -4175,39 +1751,36 @@ object LearningRepository {
                 )
             )
         ),
-
-        // BAB 14: Hobi, Hiburan, Seni & Musik (休闲娱乐、艺术与宠物)
         UnitCourse(
             id = "unit_14",
             unitNumber = 14,
-            title = "Hobi & Hiburan",
-            subtitle = "Menonton film, mendengar lagu, bernyanyi, dan hewan peliharaan kucing anjing",
-            bannerTitle = "Hobi, Hiburan, Seni & Musik",
-            emoji = "🎵",
-            level = "Level 14",
-            story = stories[13],
+            title = "Hobi, Hiburan & Hewan Peliharaan",
+            subtitle = "Suka & Cinta, Bermain & Seru, Mendengar & Lagu, Menyanyi & Merdu",
+            bannerTitle = "Hobi, Hiburan & Hewan Peliharaan",
+            emoji = "",
+            level = "Level 14 (HSK 1)",
+            story = stories.first(),
             nodes = listOf(
-                PathNode("u14_n1", "Minat & Bermain", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u14_l1"),
-                PathNode("u14_n2", "Lagu & Bernyanyi", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u14_l2"),
-                PathNode("u14_n3", "Televisi & Film", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u14_l3"),
-                PathNode("u14_n4", "Kucing & Anjing", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u14_l4"),
-                PathNode("u14_n5", "Waktu Luang Bersama", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u14_l5"),
-                PathNode("u14_n6", "Evaluasi Seni & Hewan", Color(0xFFFFC107), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u14_l6"),
-                PathNode("u14_n7", "Kuis Cerita", Color(0xFFFFC107), NodeIconType.BOOK, isCompleted = false, lessonId = "u14_l1"),
-                PathNode("u14_n8", "Checkpoint Bab", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u14_l1"),
-                PathNode("u14_n9", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u14_l1")
+                PathNode("u14_n1", "Suka & Cinta", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u14_l1"),
+                PathNode("u14_n2", "Bermain & Seru", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u14_l2"),
+                PathNode("u14_n3", "Mendengar & Lagu", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u14_l3"),
+                PathNode("u14_n4", "Menyanyi & Merdu", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u14_l4"),
+                PathNode("u14_n5", "Televisi & Film", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u14_l5"),
+                PathNode("u14_n6", "Bioskop & Bagus Ditonton", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u14_l6"),
+                PathNode("u14_n7", "Anjing & Kucing", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u14_l7"),
+                PathNode("u14_n8", "Ekor (Satuan) & Cantik", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u14_l8"),
+                PathNode("u14_n9", "Kuis Cerita Bab 14", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u14_l1"),
+                PathNode("u14_n10", "Review & Checkpoint Bab 14", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u14_l1")
             ),
             lessons = listOf(
                 Lesson(
                     id = "u14_l1",
-                    title = "Minat & Bermain",
-                    subtitle = "Kosakata 喜欢, 爱, 想, 玩, dan 好玩儿",
-                    grammarNote = "Verba afektif minat: 喜欢 (suka) dan 爱 (cinta/gemar sekali). Sifat perseptual: 好玩儿 (asyik / menyenangkan).",
+                    title = "Suka & Cinta",
+                    subtitle = "Kosakata 喜欢, 爱",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 喜欢, 爱.",
                     newWords = listOf(
-                        Word("w14_1", "喜欢", "xǐhuan", "Suka / gemar", "Kata kerja", "我喜欢学习汉语。", "Wǒ xǐhuan xuéxí Hànyǔ.", "Saya suka belajar bahasa Mandarin."),
-                        Word("w14_2", "爱", "ài", "Cinta / menyayangi", "Kata kerja", "他很爱猫。", "Tā hěn ài māo.", "Dia sangat menyayangi kucing."),
-                        Word("w14_3", "玩", "wán", "Bermain", "Kata kerja", "我们去玩。", "Wǒmen qù wán.", "Kami pergi bermain."),
-                        Word("w14_4", "好玩儿", "hǎowánr", "Menyenangkan / asyik", "Kata sifat", "北京很好玩儿。", "Běijīng hěn hǎowánr.", "Beijing sangat asyik.")
+                        Word("w14_1", "喜欢", "xǐhuan", "suka", "Kosakata HSK 1", "我喜欢喝咖啡。", "Wǒ xǐhuan hē kāfēi", "Saya suka minum kopi.", hskLevel = 1),
+                        Word("w14_2", "爱", "ài", "cinta / gemar", "Kosakata HSK 1", "我喜欢喝咖啡。", "Wǒ xǐhuan hē kāfēi", "Saya suka minum kopi.", hskLevel = 1)
                     ),
                     exercises = bab14Stage1Part1Exercises,
                     exercisesPart1 = bab14Stage1Part1Exercises,
@@ -4215,14 +1788,12 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u14_l2",
-                    title = "Lagu & Bernyanyi",
-                    subtitle = "Kosakata 听, 听见, 歌, 唱, dan 好听",
-                    grammarNote = "Aktivitas musik: 听歌 (mendengarkan lagu) dan 唱歌 (bernyanyi). Sifat suara: 好听 (hǎotīng = enak didengar / merdu). Komplemen hasil: 听见 (mendengar dan terdengar).",
+                    title = "Bermain & Seru",
+                    subtitle = "Kosakata 玩, 好玩儿",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 玩, 好玩儿.",
                     newWords = listOf(
-                        Word("w14_5", "听", "tīng", "Mendengar", "Kata kerja", "我喜欢听歌。", "Wǒ xǐhuan tīng gē.", "Saya suka mendengarkan lagu."),
-                        Word("w14_6", "歌", "gē", "Lagu", "Benda", "这首歌很好听。", "Zhè shǒu gē hěn hǎotīng.", "Lagu ini sangat merdu."),
-                        Word("w14_7", "唱", "chàng", "Menyanyi", "Kata kerja", "她会唱歌。", "Tā huì chànggē.", "Dia bisa bernyanyi."),
-                        Word("w14_8", "好听", "hǎotīng", "Merdu", "Kata sifat", "中国歌很好听。", "Zhōngguó gē hěn hǎotīng.", "Lagu Tiongkok sangat merdu.")
+                        Word("w14_3", "玩", "wán", "bermain / jalan-jalan", "Kosakata HSK 1", "周末去公园玩。", "Zhōumò qù gōngyuán wán", "Akhir pekan pergi main ke taman.", hskLevel = 1),
+                        Word("w14_4", "好玩儿", "hǎowánr", "seru / menyenangkan", "Kosakata HSK 1", "周末去公园玩。", "Zhōumò qù gōngyuán wán", "Akhir pekan pergi main ke taman.", hskLevel = 1)
                     ),
                     exercises = bab14Stage2Part1Exercises,
                     exercisesPart1 = bab14Stage2Part1Exercises,
@@ -4230,14 +1801,12 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u14_l3",
-                    title = "Televisi & Bioskop",
-                    subtitle = "Kosakata 看, 看见, 电视, 电影, dan 电影院",
-                    grammarNote = "Media visual: 看电视 (nonton TV) dan 看电影 (nonton film di bioskop 电影院). Sifat visual: 好看 (hǎokàn = bagus ditonton). Komplemen hasil: 看见 (melihat & tampak).",
+                    title = "Mendengar & Lagu",
+                    subtitle = "Kosakata 听, 歌",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 听, 歌.",
                     newWords = listOf(
-                        Word("w14_9", "电视", "diànshì", "Televisi", "Benda", "我在家看电视。", "Wǒ zàijiā kàn diànshì.", "Saya nonton TV di rumah."),
-                        Word("w14_10", "电影", "diànyǐng", "Film", "Benda", "这个电影很好看。", "Zhège diànyǐng hěn hǎokàn.", "Film ini sangat bagus."),
-                        Word("w14_11", "电影院", "diànyǐngyuàn", "Bioskop", "Tempat", "去电影院看电影。", "Qù diànyǐngyuàn kàn diànyǐng.", "Pergi ke bioskop nonton film."),
-                        Word("w14_12", "好看", "hǎokàn", "Bagus ditonton", "Kata sifat", "电影真好看。", "Diànyǐng zhēn hǎokàn.", "Film sungguh bagus.")
+                        Word("w14_5", "听", "tīng", "mendengarkan", "Kosakata HSK 1", "我喜欢听中文歌。", "Wǒ xǐhuan tīng Zhōngwén gē", "Saya suka mendengarkan lagu Mandarin.", hskLevel = 1),
+                        Word("w14_6", "歌", "gē", "lagu", "Kosakata HSK 1", "我喜欢听中文歌。", "Wǒ xǐhuan tīng Zhōngwén gē", "Saya suka mendengarkan lagu Mandarin.", hskLevel = 1)
                     ),
                     exercises = bab14Stage3Part1Exercises,
                     exercisesPart1 = bab14Stage3Part1Exercises,
@@ -4245,14 +1814,12 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u14_l4",
-                    title = "Kucing & Anjing Peliharaan",
-                    subtitle = "Kosakata 狗, 猫, satuan 只, dan 漂亮",
-                    grammarNote = "Kata penggolong fauna: 只 (zhī). Rumus: 'Angka + 只 + 猫/狗' (一只小狗, 两只猫). Sifat keindahan: 漂亮 (piàoliang = cantik / indah).",
+                    title = "Menyanyi & Merdu",
+                    subtitle = "Kosakata 唱, 好听",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 唱, 好听.",
                     newWords = listOf(
-                        Word("w14_13", "狗", "gǒu", "Anjing", "Hewan", "我有一只小狗。", "Wǒ yǒu yì zhī xiǎogǒu.", "Saya punya seekor anjing kecil."),
-                        Word("w14_14", "猫", "māo", "Kucing", "Hewan", "我家有两只猫。", "Wǒjiā yǒu liǎng zhī māo.", "Keluarga saya ada dua kucing."),
-                        Word("w14_15", "只", "zhī", "Ekor", "Satuan", "一只猫。", "Yì zhī māo.", "Seekor kucing."),
-                        Word("w14_16", "漂亮", "piàoliang", "Cantik", "Kata sifat", "这只猫很漂亮。", "Zhè zhī māo hěn piàoliang.", "Kucing ini sangat cantik.")
+                        Word("w14_7", "唱", "chàng", "menyanyi", "Kosakata HSK 1", "她唱得真好。", "Tā chàng de zhēn hǎo", "Dia menyanyi dengan sangat bagus.", hskLevel = 1),
+                        Word("w14_8", "好听", "hǎotīng", "enak didengar / merdu", "Kosakata HSK 1", "她唱得真好。", "Tā chàng de zhēn hǎo", "Dia menyanyi dengan sangat bagus.", hskLevel = 1)
                     ),
                     exercises = bab14Stage4Part1Exercises,
                     exercisesPart1 = bab14Stage4Part1Exercises,
@@ -4260,12 +1827,12 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u14_l5",
-                    title = "Waktu Luang Bersama",
-                    subtitle = "Mengajak teman: 一起 (bersama-sama)",
-                    grammarNote = "Pola ajakan aktivitas: '一起 + Kata Kerja + 吧' (我们一起去看电影吧 = Mari kita nonton film bersama).",
+                    title = "Televisi & Film",
+                    subtitle = "Kosakata 电视, 电影",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 电视, 电影.",
                     newWords = listOf(
-                        Word("w14_10", "电影", "diànyǐng", "Film", "Benda", "去电影院。", "Qù diànyǐngyuàn.", "Pergi ke bioskop."),
-                        Word("w14_7", "唱", "chàng", "Menyanyi", "Kata kerja", "我们一起唱歌。", "Wǒmen yìqǐ chànggē.", "Kami bernyanyi bersama.")
+                        Word("w14_9", "电视", "diànshì", "televisi", "Kosakata HSK 1", "晚饭后看一会儿电视。", "Wǎnfàn hòu kàn yíhuìr diànshì", "Setelah makan malam menonton TV sebentar.", hskLevel = 1),
+                        Word("w14_10", "电影", "diànyǐng", "film", "Kosakata HSK 1", "晚饭后看一会儿电视。", "Wǎnfàn hòu kàn yíhuìr diànshì", "Setelah makan malam menonton TV sebentar.", hskLevel = 1)
                     ),
                     exercises = bab14Stage5Part1Exercises,
                     exercisesPart1 = bab14Stage5Part1Exercises,
@@ -4273,53 +1840,75 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u14_l6",
-                    title = "Evaluasi Komprehensif Hiburan",
-                    subtitle = "Review seluruh 20 kosakata musik, film, rekreasi & hewan",
-                    grammarNote = "Evaluasi menyeluruh Bab 14: mengungkapkan kesukaan dan afeksi, mengajak teman nonton film atau bernyanyi, serta mengenali hewan peliharaan kucing dan anjing.",
+                    title = "Bioskop & Bagus Ditonton",
+                    subtitle = "Kosakata 电影院, 好看",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 电影院, 好看.",
                     newWords = listOf(
-                        Word("w14_1", "喜欢", "xǐhuan", "Suka", "Kata kerja", "喜欢听音乐。", "Xǐhuan tīng yīnyuè.", "Suka mendengarkan musik."),
-                        Word("w14_10", "电影", "diànyǐng", "Film", "Benda", "电影很好看。", "Diànyǐng hěn hǎokàn.", "Filmnya sangat bagus."),
-                        Word("w14_14", "猫", "māo", "Kucing", "Hewan", "一只漂亮的小猫。", "Yì zhī piàoliang de xiǎomāo.", "Seekor kucing kecil yang cantik."),
-                        Word("w14_8", "好听", "hǎotīng", "Merdu", "Kata sifat", "歌很好听。", "Gē hěn hǎotīng.", "Lagunya sangat merdu.")
+                        Word("w14_11", "电影院", "diànyǐngyuàn", "bioskop", "Kosakata HSK 1", "商场楼上有电影院。", "Shāngchǎng lóushàng yǒu diànyǐngyuàn", "Di lantai atas mal ada bioskop.", hskLevel = 1),
+                        Word("w14_12", "好看", "hǎokàn", "bagus / menarik (dilihat)", "Kosakata HSK 1", "商场楼上有电影院。", "Shāngchǎng lóushàng yǒu diànyǐngyuàn", "Di lantai atas mal ada bioskop.", hskLevel = 1)
                     ),
                     exercises = bab14Stage6Part1Exercises,
                     exercisesPart1 = bab14Stage6Part1Exercises,
                     exercisesPart2 = bab14Stage6Part2Exercises
+                ),
+                Lesson(
+                    id = "u14_l7",
+                    title = "Anjing & Kucing",
+                    subtitle = "Kosakata 狗, 猫",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 狗, 猫.",
+                    newWords = listOf(
+                        Word("w14_13", "狗", "gǒu", "anjing", "Kosakata HSK 1", "我家养了小狗。", "Wǒjiā yǎng le xiǎo gǒu", "Rumah saya memelihara anak anjing.", hskLevel = 1),
+                        Word("w14_14", "猫", "māo", "kucing", "Kosakata HSK 1", "我家养了小狗。", "Wǒjiā yǎng le xiǎo gǒu", "Rumah saya memelihara anak anjing.", hskLevel = 1)
+                    ),
+                    exercises = bab14Stage7Part1Exercises,
+                    exercisesPart1 = bab14Stage7Part1Exercises,
+                    exercisesPart2 = bab14Stage7Part2Exercises
+                ),
+                Lesson(
+                    id = "u14_l8",
+                    title = "Ekor (Satuan) & Cantik",
+                    subtitle = "Kosakata 只, 漂亮",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 只, 漂亮.",
+                    newWords = listOf(
+                        Word("w14_15", "只", "zhī", "ekor (kata satuan hewan)", "Kosakata HSK 1", "树上有两只小鸟。", "Shùshàng yǒu liǎng zhī xiǎoniǎo", "Di atas pohon ada dua ekor burung kecil.", hskLevel = 1),
+                        Word("w14_16", "漂亮", "piàoliang", "cantik / indah", "Kosakata HSK 1", "树上有两只小鸟。", "Shùshàng yǒu liǎng zhī xiǎoniǎo", "Di atas pohon ada dua ekor burung kecil.", hskLevel = 1)
+                    ),
+                    exercises = bab14Stage8Part1Exercises,
+                    exercisesPart1 = bab14Stage8Part1Exercises,
+                    exercisesPart2 = bab14Stage8Part2Exercises
                 )
             )
         ),
-
-        // BAB 15: Komunikasi, Telepon & Bertanya Santun (远程通讯与礼貌交际)
         UnitCourse(
             id = "unit_15",
             unitNumber = 15,
-            title = "Komunikasi & Etiket",
-            subtitle = "Panggilan telepon, bertanya santun, perkenalan, dan etiket kesopanan",
-            bannerTitle = "Komunikasi, Telepon & Bertanya Santun",
-            emoji = "📞",
-            level = "Level 15",
-            story = stories[14],
+            title = "Komunikasi, Sopan Santun & Perasaan",
+            subtitle = "Telepon & Ponsel, Halo (Telepon) & Berbicara, Silakan & Permisi Tanya, Bertanya, Pertanyaan & Anda",
+            bannerTitle = "Komunikasi, Sopan Santun & Perasaan",
+            emoji = "",
+            level = "Level 15 (HSK 1)",
+            story = stories.first(),
             nodes = listOf(
-                PathNode("u15_n1", "Telepon & Halo", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u15_l1"),
-                PathNode("u15_n2", "Bertanya Santun", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u15_l2"),
-                PathNode("u15_n3", "Terima Kasih & Maaf", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u15_l3"),
-                PathNode("u15_n4", "Kenal & Berpendapat", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u15_l4"),
-                PathNode("u15_n5", "Evaluasi Komunikasi", Color(0xFFFFC107), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u15_l5"),
-                PathNode("u15_n6", "Kuis Cerita", Color(0xFFFFC107), NodeIconType.BOOK, isCompleted = false, lessonId = "u15_l1"),
-                PathNode("u15_n7", "Checkpoint Bab", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u15_l1"),
-                PathNode("u15_n8", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u15_l1")
+                PathNode("u15_n1", "Telepon & Ponsel", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u15_l1"),
+                PathNode("u15_n2", "Halo (Telepon) & Berbicara", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u15_l2"),
+                PathNode("u15_n3", "Silakan & Permisi Tanya", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u15_l3"),
+                PathNode("u15_n4", "Bertanya, Pertanyaan & Anda", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u15_l4"),
+                PathNode("u15_n5", "Terima Kasih & Sama-sama", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u15_l5"),
+                PathNode("u15_n6", "Maaf & Tidak Apa-apa", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u15_l6"),
+                PathNode("u15_n7", "Mengenal & Senang", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u15_l7"),
+                PathNode("u15_n8", "Tahu & Merasa", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u15_l8"),
+                PathNode("u15_n9", "Kuis Cerita Bab 15", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u15_l1"),
+                PathNode("u15_n10", "Review & Checkpoint Bab 15", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u15_l1")
             ),
             lessons = listOf(
                 Lesson(
                     id = "u15_l1",
-                    title = "Telepon & Percakapan Jarak Jauh",
-                    subtitle = "Kosakata 电话, 打电话, 手机, 喂, dan 说话",
-                    grammarNote = "Interjeksi telepon standar: 喂 (wèi = halo di telepon). Pola: 给 + Orang + 打电话 (menelepon seseorang). Bicara: 说话 (shuōhuà).",
+                    title = "Telepon & Ponsel",
+                    subtitle = "Kosakata 电话, 手机",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 电话, 手机.",
                     newWords = listOf(
-                        Word("w15_1", "电话", "diànhuà", "Telepon", "Komunikasi", "他在打电话。", "Tā zài dǎ diànhuà.", "Dia sedang menelepon."),
-                        Word("w15_2", "手机", "shǒujī", "Ponsel", "Komunikasi", "我的新手机。", "Wǒ de xīn shǒujī.", "Ponsel baru saya."),
-                        Word("w15_3", "喂", "wèi", "Halo (telepon)", "Interjeksi", "喂，你好！", "Wèi, nǐhǎo!", "Halo!"),
-                        Word("w15_4", "说话", "shuōhuà", "Berbicara", "Kata kerja", "请不要说话。", "Qǐng búyào shuōhuà.", "Tolong jangan berbicara.")
+                        Word("w15_1", "电话", "diànhuà", "telepon", "Kosakata HSK 1", "我给妈妈打电话。", "Wǒ gěi māma dǎ diànhuà", "Saya menelepon ibu.", hskLevel = 1),
+                        Word("w15_2", "手机", "shǒujī", "ponsel / HP", "Kosakata HSK 1", "我给妈妈打电话。", "Wǒ gěi māma dǎ diànhuà", "Saya menelepon ibu.", hskLevel = 1)
                     ),
                     exercises = bab15Stage1Part1Exercises,
                     exercisesPart1 = bab15Stage1Part1Exercises,
@@ -4327,15 +1916,12 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u15_l2",
-                    title = "Bertanya Santun & Sopan",
-                    subtitle = "Kosakata 请, 请问, 问, 问题, dan Anda (您)",
-                    grammarNote = "Permohonan santun: 请 (silakan / tolong) dan 请问 (permisi bertanya). Panggilan kehormatan: 您 (nín = Anda). Masalah/pertanyaan: 问题 (wèntí).",
+                    title = "Halo (Telepon) & Berbicara",
+                    subtitle = "Kosakata 喂, 说话",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 喂, 说话.",
                     newWords = listOf(
-                        Word("w15_5", "请", "qǐng", "Silakan / tolong", "Kata kerja", "请进，请坐。", "Qǐng jìn, qǐng zuò.", "Silakan masuk, silakan duduk."),
-                        Word("w15_6", "请问", "qǐngwèn", "Permisi bertanya", "Kata kerja", "请问您是谁？", "Qǐngwèn nín shì shéi?", "Permisi Anda siapa?"),
-                        Word("w15_7", "问", "wèn", "Bertanya", "Kata kerja", "问老师。", "Wèn lǎoshī.", "Bertanya kepada guru."),
-                        Word("w15_8", "问题", "wèntí", "Pertanyaan / masalah", "Benda", "我有一个问题。", "Wǒ yǒu yí gè wèntí.", "Saya ada satu pertanyaan."),
-                        Word("w15_9", "您", "nín", "Anda (sopan)", "Pronomina", "您好！", "Nín hǎo!", "Halo Anda!")
+                        Word("w15_3", "喂", "wèi", "halo (saat menelepon)", "Kosakata HSK 1", "喂请问您是哪位。", "Wèi qǐngwèn nín shì nǎwèi", "Halo, permisi ini dengan siapa?", hskLevel = 1),
+                        Word("w15_4", "说话", "shuōhuà", "berbicara", "Kosakata HSK 1", "喂请问您是哪位。", "Wèi qǐngwèn nín shì nǎwèi", "Halo, permisi ini dengan siapa?", hskLevel = 1)
                     ),
                     exercises = bab15Stage2Part1Exercises,
                     exercisesPart1 = bab15Stage2Part1Exercises,
@@ -4343,14 +1929,12 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u15_l3",
-                    title = "Terima Kasih & Maaf",
-                    subtitle = "Pasangan etiket 谢谢/不客气 dan 对不起/没关系",
-                    grammarNote = "Pasangan apresiasi: 谢谢 (terima kasih) -> 不客气 (sama-sama). Pasangan permintaan maaf: 对不起 (maaf) -> 没关系 (tidak apa-apa) / 没事 (tidak masalah).",
+                    title = "Silakan & Permisi Tanya",
+                    subtitle = "Kosakata 请, 请问",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 请, 请问.",
                     newWords = listOf(
-                        Word("w15_10", "谢谢", "xièxie", "Terima kasih", "Ungkapan", "谢谢老师！", "Xièxie lǎoshī!", "Terima kasih guru!"),
-                        Word("w15_11", "不客气", "bú kèqi", "Sama-sama", "Ungkapan", "不客气。", "Bú kèqi.", "Sama-sama."),
-                        Word("w15_12", "对不起", "duìbuqǐ", "Maaf", "Ungkapan", "对不起，我来晚了。", "Duìbuqǐ, wǒ lái wǎn le.", "Maaf, saya datang terlambat."),
-                        Word("w15_13", "没关系", "méi guānxi", "Tidak apa-apa", "Ungkapan", "没关系。", "Méi guānxi.", "Tidak apa-apa.")
+                        Word("w15_5", "请", "qǐng", "silakan / tolong", "Kosakata HSK 1", "请进请坐喝茶。", "Qǐng jìn qǐng zuò hēchá", "Silakan masuk, silakan duduk minum teh.", hskLevel = 1),
+                        Word("w15_6", "请问", "qǐngwèn", "permisi tanya", "Kosakata HSK 1", "请进请坐喝茶。", "Qǐng jìn qǐng zuò hēchá", "Silakan masuk, silakan duduk minum teh.", hskLevel = 1)
                     ),
                     exercises = bab15Stage3Part1Exercises,
                     exercisesPart1 = bab15Stage3Part1Exercises,
@@ -4358,14 +1942,13 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u15_l4",
-                    title = "Kenal & Berpendapat",
-                    subtitle = "Kosakata 认识, 高兴, 知道, dan 觉得",
-                    grammarNote = "Perkenalan ramah: 认识你很高兴 (senang berkenalan denganmu). Mengetahui fakta: 知道 (tahu). Menyatakan opini: 觉得 (berpendapat / merasa: 我觉得很好).",
+                    title = "Bertanya, Pertanyaan & Anda",
+                    subtitle = "Kosakata 问, 问题, 您",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 问, 问题, 您.",
                     newWords = listOf(
-                        Word("w15_14", "认识", "rènshi", "Mengenal / kenal", "Kata kerja", "认识您很高兴。", "Rènshi nín hěn gāoxìng.", "Senang berkenalan dengan Anda."),
-                        Word("w15_15", "高兴", "gāoxìng", "Senang / bahagia", "Kata sifat", "我觉得很高兴。", "Wǒ juéde hěn gāoxìng.", "Saya merasa sangat senang."),
-                        Word("w15_16", "知道", "zhīdào", "Tahu / mengetahui", "Kata kerja", "我知道这件事。", "Wǒ zhīdào zhè jiàn shì.", "Saya tahu hal ini."),
-                        Word("w15_17", "觉得", "juéde", "Merasa / berpendapat", "Kata kerja", "你觉得怎么样？", "Nǐ juéde zěnmeyàng?", "Bagaimana menurutmu?")
+                        Word("w15_7", "问", "wèn", "bertanya", "Kosakata HSK 1", "有不懂的就问。", "Yǒu bùdǒng de jiù wèn", "Kalau ada yang tidak paham langsung tanya.", hskLevel = 1),
+                        Word("w15_8", "问题", "wèntí", "pertanyaan / masalah", "Kosakata HSK 1", "有不懂的就问。", "Yǒu bùdǒng de jiù wèn", "Kalau ada yang tidak paham langsung tanya.", hskLevel = 1),
+                        Word("w15_9", "您", "nín", "Anda (sopan)", "Kosakata HSK 1", "有不懂的就问。", "Yǒu bùdǒng de jiù wèn", "Kalau ada yang tidak paham langsung tanya.", hskLevel = 1)
                     ),
                     exercises = bab15Stage4Part1Exercises,
                     exercisesPart1 = bab15Stage4Part1Exercises,
@@ -4373,54 +1956,88 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u15_l5",
-                    title = "Evaluasi Komprehensif Komunikasi",
-                    subtitle = "Review seluruh 19 kosakata komunikasi, telepon & etiket santun",
-                    grammarNote = "Evaluasi menyeluruh Bab 15: komunikasi telepon, bertanya informasi dengan 请问 dan 您, etiket terima kasih dan maaf, serta perkenalan hangat.",
+                    title = "Terima Kasih & Sama-sama",
+                    subtitle = "Kosakata 谢谢, 不客气",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 谢谢, 不客气.",
                     newWords = listOf(
-                        Word("w15_1", "电话", "diànhuà", "Telepon", "Komunikasi", "打电话。", "Dǎ diànhuà.", "Menelepon."),
-                        Word("w15_6", "请问", "qǐngwèn", "Permisi tanya", "Kata kerja", "请问洗手间在哪儿？", "Qǐngwèn xǐshǒujiān zài nǎr?", "Permisi toilet di mana?"),
-                        Word("w15_10", "谢谢", "xièxie", "Terima kasih", "Ungkapan", "谢谢！", "Xièxie!", "Terima kasih!"),
-                        Word("w15_14", "认识", "rènshi", "Kenal", "Kata kerja", "认识你很高兴。", "Rènshi nǐ hěn gāoxìng.", "Senang kenal denganmu.")
+                        Word("w15_10", "谢谢", "xièxie", "terima kasih", "Kosakata HSK 1", "谢谢你帮我忙。", "Xièxie nǐ bāng wǒ máng", "Terima kasih sudah membantu saya.", hskLevel = 1),
+                        Word("w15_11", "不客气", "bú kèqi", "sama-sama", "Kosakata HSK 1", "谢谢你帮我忙。", "Xièxie nǐ bāng wǒ máng", "Terima kasih sudah membantu saya.", hskLevel = 1)
                     ),
                     exercises = bab15Stage5Part1Exercises,
                     exercisesPart1 = bab15Stage5Part1Exercises,
                     exercisesPart2 = bab15Stage5Part2Exercises
+                ),
+                Lesson(
+                    id = "u15_l6",
+                    title = "Maaf & Tidak Apa-apa",
+                    subtitle = "Kosakata 对不起, 没关系",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 对不起, 没关系.",
+                    newWords = listOf(
+                        Word("w15_12", "对不起", "duìbuqǐ", "maaf", "Kosakata HSK 1", "对不起我来晚了。", "Duìbuqǐ wǒ lái wǎn le", "Maaf saya datang terlambat.", hskLevel = 1),
+                        Word("w15_13", "没关系", "méi guānxi", "tidak apa-apa", "Kosakata HSK 1", "对不起我来晚了。", "Duìbuqǐ wǒ lái wǎn le", "Maaf saya datang terlambat.", hskLevel = 1)
+                    ),
+                    exercises = bab15Stage6Part1Exercises,
+                    exercisesPart1 = bab15Stage6Part1Exercises,
+                    exercisesPart2 = bab15Stage6Part2Exercises
+                ),
+                Lesson(
+                    id = "u15_l7",
+                    title = "Mengenal & Senang",
+                    subtitle = "Kosakata 认识, 高兴",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 认识, 高兴.",
+                    newWords = listOf(
+                        Word("w15_14", "认识", "rènshi", "mengenal", "Kosakata HSK 1", "很高兴认识你。", "Hěn gāoxìng rènshi nǐ", "Senang sekali berkenalan denganmu.", hskLevel = 1),
+                        Word("w15_15", "高兴", "gāoxìng", "senang / gembira", "Kosakata HSK 1", "很高兴认识你。", "Hěn gāoxìng rènshi nǐ", "Senang sekali berkenalan denganmu.", hskLevel = 1)
+                    ),
+                    exercises = bab15Stage7Part1Exercises,
+                    exercisesPart1 = bab15Stage7Part1Exercises,
+                    exercisesPart2 = bab15Stage7Part2Exercises
+                ),
+                Lesson(
+                    id = "u15_l8",
+                    title = "Tahu & Merasa",
+                    subtitle = "Kosakata 知道, 觉得",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 知道, 觉得.",
+                    newWords = listOf(
+                        Word("w15_16", "知道", "zhīdào", "tahu / mengetahui", "Kosakata HSK 1", "我知道那个地方。", "Wǒ zhīdào nàge dìfang", "Saya tahu tempat itu.", hskLevel = 1),
+                        Word("w15_17", "觉得", "juéde", "merasa / berpendapat", "Kosakata HSK 1", "我知道那个地方。", "Wǒ zhīdào nàge dìfang", "Saya tahu tempat itu.", hskLevel = 1)
+                    ),
+                    exercises = bab15Stage8Part1Exercises,
+                    exercisesPart1 = bab15Stage8Part1Exercises,
+                    exercisesPart2 = bab15Stage8Part2Exercises
                 )
             )
         ),
-
-        // BAB 16: Kesehatan, Kebugaran & Sintesis Kehidupan (健康状况与综合应用)
         UnitCourse(
             id = "unit_16",
             unitNumber = 16,
-            title = "Kesehatan & Sintesis",
-            subtitle = "Kondisi tubuh, berobat ke dokter, modalitas, dan sintesis akhir New HSK 1",
-            bannerTitle = "Kesehatan & Sintesis Akhir",
-            emoji = "🩺",
-            level = "Level 16",
-            story = stories[15],
+            title = "Kesehatan, Kemampuan & Sintesis HSK 1",
+            subtitle = "Sakit & Berobat, Rumah Sakit & Penyakit, Mampu & Boleh, Bisa (Keahlian) & Ingin",
+            bannerTitle = "Kesehatan, Kemampuan & Sintesis HSK 1",
+            emoji = "",
+            level = "Level 16 (HSK 1)",
+            story = stories.first(),
             nodes = listOf(
-                PathNode("u16_n1", "Sakit & Rumah Sakit", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u16_l1"),
-                PathNode("u16_n2", "Kemampuan & Izin", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u16_l2"),
-                PathNode("u16_n3", "Keharusan & Larangan", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u16_l3"),
-                PathNode("u16_n4", "Kuantitas Jamak", Color(0xFFFFC107), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u16_l4"),
-                PathNode("u16_n5", "Sintesis Wacana", Color(0xFFFFC107), NodeIconType.CAP, isCompleted = false, lessonId = "u16_l5"),
-                PathNode("u16_n6", "Grand Evaluasi Final", Color(0xFFFFC107), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u16_l6"),
-                PathNode("u16_n7", "Kuis Cerita Final", Color(0xFFFFC107), NodeIconType.BOOK, isCompleted = false, lessonId = "u16_l1"),
-                PathNode("u16_n8", "Checkpoint Tamat", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u16_l1"),
-                PathNode("u16_n9", "Rest area", Color(0xFF03A9F4), NodeIconType.REST_AREA, isCompleted = false, lessonId = "u16_l1")
+                PathNode("u16_n1", "Sakit & Berobat", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u16_l1"),
+                PathNode("u16_n2", "Rumah Sakit & Penyakit", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u16_l2"),
+                PathNode("u16_n3", "Mampu & Boleh", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u16_l3"),
+                PathNode("u16_n4", "Bisa (Keahlian) & Ingin", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u16_l4"),
+                PathNode("u16_n5", "Jangan & Benar", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u16_l5"),
+                PathNode("u16_n6", "Ini Semua & Itu Semua", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u16_l6"),
+                PathNode("u16_n7", "Semua Orang, Sebagian & Semuanya", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u16_l7"),
+                PathNode("u16_n8", "Juga, Bagaimana & Sampai Jumpa", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u16_l8"),
+                PathNode("u16_n9", "Kuis Cerita Bab 16", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u16_l1"),
+                PathNode("u16_n10", "Review & Checkpoint Bab 16", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u16_l1")
             ),
             lessons = listOf(
                 Lesson(
                     id = "u16_l1",
-                    title = "Sakit & Rumah Sakit",
-                    subtitle = "Kosakata 生病, 看病, dan 医院",
-                    grammarNote = "Kondisi tubuh: 生病 (jatuh sakit). Berobat ke dokter: 看病 (kànbìng). Fasilitas medis: 医院 (rumah sakit). Pola: 去 + 医院 + 看病.",
+                    title = "Sakit & Berobat",
+                    subtitle = "Kosakata 生病, 看病",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 生病, 看病.",
                     newWords = listOf(
-                        Word("w16_1", "生病", "shēngbìng", "Jatuh sakit", "Kesehatan", "他生病了。", "Tā shēngbìng le.", "Dia jatuh sakit."),
-                        Word("w16_2", "看病", "kànbìng", "Berobat", "Kesehatan", "我去医院看病。", "Wǒ qù yīyuàn kànbìng.", "Saya pergi ke rumah sakit berobat."),
-                        Word("w16_3", "医院", "yīyuàn", "Rumah sakit", "Tempat", "医院在前面。", "Yīyuàn zài qiánmiàn.", "Rumah sakit ada di depan."),
-                        Word("w16_4", "病", "bìng", "Penyakit / sakit", "Kesehatan", "病好了。", "Bìng hǎo le.", "Penyakitnya sudah sembuh.")
+                        Word("w16_1", "生病", "shēngbìng", "sakit", "Kosakata HSK 1", "他今天生病了。", "Tā jīntiān shēngbìng le", "Hari ini dia sedang sakit.", hskLevel = 1),
+                        Word("w16_2", "看病", "kànbìng", "berobat / periksa dokter", "Kosakata HSK 1", "他今天生病了。", "Tā jīntiān shēngbìng le", "Hari ini dia sedang sakit.", hskLevel = 1)
                     ),
                     exercises = bab16Stage1Part1Exercises,
                     exercisesPart1 = bab16Stage1Part1Exercises,
@@ -4428,13 +2045,12 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u16_l2",
-                    title = "Modalitas: Kemampuan & Izin",
-                    subtitle = "Perbedaan 会, 能, dan 可以",
-                    grammarNote = "Tri-modalitas Mandarin: 会 (kemampuan hasil belajar: 会说汉语), 能 (kapasitas fisik/situasional: 今天我能来), 可以 (izin kebolehan: 我可以坐在这里吗？).",
+                    title = "Rumah Sakit & Penyakit",
+                    subtitle = "Kosakata 医院, 病",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 医院, 病.",
                     newWords = listOf(
-                        Word("w16_5", "能", "néng", "Bisa / sanggup", "Kata kerja", "今天我能来。", "Jīntiān wǒ néng lái.", "Hari ini saya bisa datang."),
-                        Word("w16_6", "可以", "kěyǐ", "Boleh / bisa", "Kata kerja", "我可以坐在这儿吗？", "Wǒ kěyǐ zuò zài zhèr ma?", "Bolehkah saya duduk di sini?"),
-                        Word("w16_7", "会", "huì", "Bisa (keterampilan)", "Kata kerja", "他会开车。", "Tā huì kāichē.", "Dia bisa menyetir mobil.")
+                        Word("w16_3", "医院", "yīyuàn", "rumah sakit", "Kosakata HSK 1", "这家医院很大。", "Zhè jiā yīyuàn hěn dà", "Rumah sakit ini sangat besar.", hskLevel = 1),
+                        Word("w16_4", "病", "bìng", "penyakit / sakit", "Kosakata HSK 1", "这家医院很大。", "Zhè jiā yīyuàn hěn dà", "Rumah sakit ini sangat besar.", hskLevel = 1)
                     ),
                     exercises = bab16Stage2Part1Exercises,
                     exercisesPart1 = bab16Stage2Part1Exercises,
@@ -4442,13 +2058,12 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u16_l3",
-                    title = "Keharusan & Larangan",
-                    subtitle = "Kosakata 要, 不要, dan penilaian 对",
-                    grammarNote = "Keharusan/kebutuhan: 要 (yào). Prohibisi larangan: 不要 (búyào = jangan: 不要说话 = jangan bicara). Evaluasi kebenaran: 对 (duì = benar) vs 不对 (bú duì = salah).",
+                    title = "Mampu & Boleh",
+                    subtitle = "Kosakata 能, 可以",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 能, 可以.",
                     newWords = listOf(
-                        Word("w16_8", "要", "yào", "Harus / mau", "Kata kerja", "我要去上班了。", "Wǒ yào qù shàngbān le.", "Saya harus pergi kerja."),
-                        Word("w16_9", "不要", "búyào", "Jangan / tidak mau", "Keterangan", "不要在房间里说话。", "Búyào zài fángjiān lǐ shuōhuà.", "Jangan bicara di dalam kamar."),
-                        Word("w16_10", "对", "duì", "Benar / tepat", "Kata sifat", "你说得对。", "Nǐ shuō de duì.", "Anda mengatakannya dengan benar.")
+                        Word("w16_5", "能", "néng", "bisa / mampu", "Kosakata HSK 1", "我能帮你忙。", "Wǒ néng bāng nǐ máng", "Saya bisa membantumu.", hskLevel = 1),
+                        Word("w16_6", "可以", "kěyǐ", "boleh / dapat", "Kosakata HSK 1", "我能帮你忙。", "Wǒ néng bāng nǐ máng", "Saya bisa membantumu.", hskLevel = 1)
                     ),
                     exercises = bab16Stage3Part1Exercises,
                     exercisesPart1 = bab16Stage3Part1Exercises,
@@ -4456,14 +2071,12 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u16_l4",
-                    title = "Kuantitas Jamak & Kolektif",
-                    subtitle = "Kosakata 这些, 那些, 哪些, 有的, dan 大家",
-                    grammarNote = "Demonstratif jamak: 这些 (ini semua), 那些 (itu semua), 哪些 (yang mana saja). Kolektif hadirin: 大家 (semua orang: 大家好！). Partisi: 有的 (beberapa di antaranya).",
+                    title = "Bisa (Keahlian) & Ingin",
+                    subtitle = "Kosakata 会, 要",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 会, 要.",
                     newWords = listOf(
-                        Word("w16_11", "这些", "zhèxiē", "Ini semua", "Kuantitas", "这些东西很便宜。", "Zhèxiē dōngxi hěn piányi.", "Barang-barang ini sangat murah."),
-                        Word("w16_12", "那些", "nàxiē", "Itu semua", "Kuantitas", "那些人都是我朋友。", "Nàxiē rén dōu shì wǒ péngyou.", "Orang-orang itu semua teman saya."),
-                        Word("w16_13", "大家", "dàjiā", "Semua orang", "Pronomina", "大家好！", "Dàjiā hǎo!", "Halo semuanya!"),
-                        Word("w16_14", "有的", "yǒude", "Beberapa", "Pronomina", "有的人喜欢喝茶。", "Yǒude rén xǐhuan hē chá.", "Beberapa orang suka minum teh.")
+                        Word("w16_7", "会", "huì", "bisa (keahlian) / akan", "Kosakata HSK 1", "我会说汉语。", "Wǒ huì shuō Hànyǔ", "Saya bisa berbicara bahasa Mandarin.", hskLevel = 1),
+                        Word("w16_8", "要", "yào", "ingin / harus", "Kosakata HSK 1", "我会说汉语。", "Wǒ huì shuō Hànyǔ", "Saya bisa berbicara bahasa Mandarin.", hskLevel = 1)
                     ),
                     exercises = bab16Stage4Part1Exercises,
                     exercisesPart1 = bab16Stage4Part1Exercises,
@@ -4471,14 +2084,12 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u16_l5",
-                    title = "Sintesis Wacana & Partikel",
-                    subtitle = "Kosakata 都, 也, 还, 吧, 呢, 怎么, dan 再见",
-                    grammarNote = "Konjungsi sintesis wacana: 都 (semua), 也 (juga), 还 (masih/juga). Partikel kalimat: 吧 (ajakan/saran santun), 呢 (tanya balik), 怎么 (kenapa/bagaimana).",
+                    title = "Jangan & Benar",
+                    subtitle = "Kosakata 不要, 对",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 不要, 对.",
                     newWords = listOf(
-                        Word("w16_15", "都", "dōu", "Semua", "Keterangan", "我们都是大学生。", "Wǒmen dōu shì dàxuéshēng.", "Kami semua adalah mahasiswa."),
-                        Word("w16_16", "也", "yě", "Juga", "Keterangan", "他也喜欢汉语。", "Tā yě xǐhuan Hànyǔ.", "Dia juga suka bahasa Mandarin."),
-                        Word("w16_17", "怎么", "zěnme", "Bagaimana / kenapa", "Kata tanya", "你怎么了？", "Nǐ zěnme le?", "Kamu kenapa?"),
-                        Word("w16_18", "再见", "zàijiàn", "Sampai jumpa", "Ungkapan", "大家再见！", "Dàjiā zàijiàn!", "Sampai jumpa semuanya!")
+                        Word("w16_9", "不要", "búyào", "jangan", "Kosakata HSK 1", "太晚了不要熬夜。", "Tài wǎn le búyào áoyè", "Sudah larut, jangan begadang.", hskLevel = 1),
+                        Word("w16_10", "对", "duì", "benar / terhadap", "Kosakata HSK 1", "太晚了不要熬夜。", "Tài wǎn le búyào áoyè", "Sudah larut, jangan begadang.", hskLevel = 1)
                     ),
                     exercises = bab16Stage5Part1Exercises,
                     exercisesPart1 = bab16Stage5Part1Exercises,
@@ -4486,18 +2097,44 @@ object LearningRepository {
                 ),
                 Lesson(
                     id = "u16_l6",
-                    title = "Grand Evaluasi Final New HSK 1",
-                    subtitle = "Sintesis menyeluruh 300 kosakata New HSK 1 dari Bab 1 hingga Bab 16",
-                    grammarNote = "Ujian evaluasi puncak New HSK 1: memadukan seluruh struktur gramatika perkenalan diri, waktu, angka, makanan, transportasi, keluarga, belanja, sekolah, kantor, cuaca, hobi, dan kesehatan.",
+                    title = "Ini Semua & Itu Semua",
+                    subtitle = "Kosakata 这些, 那些",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 这些, 那些.",
                     newWords = listOf(
-                        Word("w16_1", "生病", "shēngbìng", "Sakit", "Kesehatan", "生病去医院。", "Shēngbìng qù yīyuàn.", "Sakit pergi ke rumah sakit."),
-                        Word("w16_6", "可以", "kěyǐ", "Boleh", "Kata kerja", "可以坐在这儿吗？", "Kěyǐ zuò zài zhèr ma?", "Bolehkah duduk di sini?"),
-                        Word("w16_13", "大家", "dàjiā", "Semua", "Pronomina", "大家学习汉语很高兴。", "Dàjiā xuéxí Hànyǔ hěn gāoxìng.", "Semua belajar Mandarin dengan gembira."),
-                        Word("w16_18", "再见", "zàijiàn", "Sampai jumpa", "Ungkapan", "大家再见！", "Dàjiā zàijiàn!", "Sampai jumpa semuanya!")
+                        Word("w16_11", "这些", "zhèxiē", "ini semua", "Kosakata HSK 1", "这些水果很新鲜。", "Zhèxiē shuǐguǒ hěn xīnxiān", "Buah-buahan ini semua sangat segar.", hskLevel = 1),
+                        Word("w16_12", "那些", "nàxiē", "itu semua", "Kosakata HSK 1", "这些水果很新鲜。", "Zhèxiē shuǐguǒ hěn xīnxiān", "Buah-buahan ini semua sangat segar.", hskLevel = 1)
                     ),
                     exercises = bab16Stage6Part1Exercises,
                     exercisesPart1 = bab16Stage6Part1Exercises,
                     exercisesPart2 = bab16Stage6Part2Exercises
+                ),
+                Lesson(
+                    id = "u16_l7",
+                    title = "Semua Orang, Sebagian & Semuanya",
+                    subtitle = "Kosakata 大家, 有的, 都",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 大家, 有的, 都.",
+                    newWords = listOf(
+                        Word("w16_13", "大家", "dàjiā", "semua orang", "Kosakata HSK 1", "大家晚上好呀。", "Dàjiā wǎnshang hǎo ya", "Selamat malam semuanya.", hskLevel = 1),
+                        Word("w16_14", "有的", "yǒude", "sebagian / ada yang", "Kosakata HSK 1", "大家晚上好呀。", "Dàjiā wǎnshang hǎo ya", "Selamat malam semuanya.", hskLevel = 1),
+                        Word("w16_15", "都", "dōu", "semuanya", "Kosakata HSK 1", "大家晚上好呀。", "Dàjiā wǎnshang hǎo ya", "Selamat malam semuanya.", hskLevel = 1)
+                    ),
+                    exercises = bab16Stage7Part1Exercises,
+                    exercisesPart1 = bab16Stage7Part1Exercises,
+                    exercisesPart2 = bab16Stage7Part2Exercises
+                ),
+                Lesson(
+                    id = "u16_l8",
+                    title = "Juga, Bagaimana & Sampai Jumpa",
+                    subtitle = "Kosakata 也, 怎么, 再见",
+                    grammarNote = "Latihan percakapan sehari-hari untuk kosakata: 也, 怎么, 再见.",
+                    newWords = listOf(
+                        Word("w16_16", "也", "yě", "juga", "Kosakata HSK 1", "我也想去看。", "Wǒ yě xiǎng qù kàn", "Saya juga ingin pergi melihat.", hskLevel = 1),
+                        Word("w16_17", "怎么", "zěnme", "bagaimana", "Kosakata HSK 1", "我也想去看。", "Wǒ yě xiǎng qù kàn", "Saya juga ingin pergi melihat.", hskLevel = 1),
+                        Word("w16_18", "再见", "zàijiàn", "sampai jumpa", "Kosakata HSK 1", "我也想去看。", "Wǒ yě xiǎng qù kàn", "Saya juga ingin pergi melihat.", hskLevel = 1)
+                    ),
+                    exercises = bab16Stage8Part1Exercises,
+                    exercisesPart1 = bab16Stage8Part1Exercises,
+                    exercisesPart2 = bab16Stage8Part2Exercises
                 )
             )
         )

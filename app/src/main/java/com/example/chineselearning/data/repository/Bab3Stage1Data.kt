@@ -4,59 +4,69 @@ import com.example.chineselearning.R
 import com.example.chineselearning.data.model.*
 
 /**
- * Bab 3 - Stage 1 (Angka 1 - 10 & Penggunaan Satuan 个)
- * Kosakata: 一 (yī), 二 (èr), 三 (sān), 四 (sì), 五 (wǔ), 六 (liù), 七 (qī), 八 (bā), 九 (jiǔ), 十 (shí), 个 (gè).
+ * Bab 3 - Stage 1: Angka 1 & 2
+ * Kosakata: 一 (yī), 二 (èr)
  */
 
 val bab3Stage1Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (三 -> tiga)
     Exercise(
         id = "u3_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "三",
-        targetPinyin = "sān",
-        targetTranslation = "tiga",
-        correctAnswer = "tiga",
-        audioToSpeak = "三",
+        targetHanzi = "一",
+        targetPinyin = "yī",
+        targetTranslation = "satu",
+        correctAnswer = "satu",
+        audioToSpeak = "一",
         pictureOptions = listOf(
-            PictureOption("u3_s1_p1_opt1", "satu", "1", R.drawable.ic_num_1, false),
-            PictureOption("u3_s1_p1_opt2", "tiga", "3", R.drawable.ic_num_3, true),
-            PictureOption("u3_s1_p1_opt3", "dua", "2", R.drawable.ic_num_2, false),
-            PictureOption("u3_s1_p1_opt4", "lima", "5", R.drawable.ic_num_5, false)
+            PictureOption("u3_s1_p1_p1_1", "satu", "", R.drawable.art_edu_study, true),
+            PictureOption("u3_s1_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u3_s1_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u3_s1_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (一个人。 -> Satu orang.)
     Exercise(
         id = "u3_s1_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Satu orang.",
-        targetHanzi = "一 个 人。",
-        targetPinyin = "Yí gè rén.",
-        wordChips = listOf("一:yí", "个:gè", "人:rén", "三:sān", "朋友:péngyou"),
-        correctAnswer = "一,个,人",
-        audioToSpeak = "一个人。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "二",
+        targetPinyin = "èr",
+        targetTranslation = "dua",
+        correctAnswer = "dua",
+        audioToSpeak = "二",
+        pictureOptions = listOf(
+            PictureOption("u3_s1_p1_p2_1", "dua", "", R.drawable.art_tour_travel, true),
+            PictureOption("u3_s1_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u3_s1_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u3_s1_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Angka 1 - 5)
     Exercise(
         id = "u3_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u3_s1_p1_m1", "一", "yī", "satu"),
-            MatchPairItem("u3_s1_p1_m2", "二", "èr", "dua"),
-            MatchPairItem("u3_s1_p1_m3", "三", "sān", "tiga"),
-            MatchPairItem("u3_s1_p1_m4", "四", "sì", "empat")
+            MatchPairItem("u3_s1_p1_q3_1", "一", "yī", "satu"),
+            MatchPairItem("u3_s1_p1_q3_2", "二", "èr", "dua"),
+            MatchPairItem("u3_s1_p1_q3_3", "三", "sān", "tiga"),
+            MatchPairItem("u3_s1_p1_q3_4", "四", "sì", "empat")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (dua -> èr)
     Exercise(
         id = "u3_s1_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "satu",
+        sentenceWithBlank = "一 (________)",
+        targetHanzi = "一",
+        targetPinyin = "yī",
+        correctAnswer = "yi",
+        keyboardKeys = listOf("y", "i", "a", "e", "o", "u", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "一"
+    ),
+    Exercise(
+        id = "u3_s1_p1_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
         targetTranslation = "dua",
@@ -64,244 +74,212 @@ val bab3Stage1Part1Exercises = listOf(
         targetHanzi = "二",
         targetPinyin = "èr",
         correctAnswer = "er",
-        keyboardKeys = listOf("e", "r", "s", "a", "n", "y", "i", "w", "u"),
+        keyboardKeys = listOf("e", "r", "a", "i", "o", "u", "b", "d", "g", "h", "j", "l"),
         audioToSpeak = "二"
     ),
-
-    // 5. Soal 5: Pilihan Terjemahan (Tiga orang murid)
-    Exercise(
-        id = "u3_s1_p1_q5",
-        type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetTranslation = "Tiga orang murid",
-        options = listOf(
-            "Sān gè xuéshēng\n三 个 学生",
-            "Yí gè xuéshēng\n一 个 学生",
-            "Sì gè lǎoshī\n四 个 老师",
-            "Liǎng gè rén\n两 个 人"
-        ),
-        correctAnswer = "Sān gè xuéshēng\n三 个 学生",
-        audioToSpeak = "三个学生"
-    ),
-
-    // 6. Soal 6: Apa yang Anda dengar? (五个人。 -> Lima orang.)
     Exercise(
         id = "u3_s1_p1_q6",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        isImmersiveSpeaker = true,
-        illustrationRes = 0,
-        targetHanzi = "五 个 人。",
-        targetPinyin = "Wǔ gè rén.",
-        targetTranslation = "Lima orang.",
-        wordChips = listOf("五:wǔ", "个:gè", "人:rén", "四:sì", "三:sān", "学生:xuéshēng"),
-        correctAnswer = "五,个,人",
-        audioToSpeak = "五个人。"
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我 有 一 本书",
+        targetPinyin = "Wǒ yǒu yì běnshū",
+        targetTranslation = "Saya punya satu buku.",
+        options = listOf(
+            "Saya punya satu buku.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saya punya satu buku.",
+        audioToSpeak = "我有一本书。"
     ),
-
-    // 7. Soal 7: Pilihan Terjemahan (Empat orang teman)
     Exercise(
         id = "u3_s1_p1_q7",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetTranslation = "Empat orang teman",
+        targetHanzi = "现在 是 二 月",
+        targetPinyin = "Xiànzài shì èr yuè",
+        targetTranslation = "Sekarang adalah bulan Februari.",
         options = listOf(
-            "Sì gè péngyou\n四 个 朋友",
-            "Wǔ gè péngyou\n五 个 朋友",
-            "Sān gè tóngxué\n三 个 同学",
-            "Yí gè lǎoshī\n一 个 老师"
+            "Sekarang adalah bulan Februari.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        correctAnswer = "Sì gè péngyou\n四 个 朋友",
-        audioToSpeak = "四个朋友"
+        correctAnswer = "Sekarang adalah bulan Februari.",
+        audioToSpeak = "现在是二月。"
     ),
-
-    // 8. Soal 8: Susun Kalimat (两个老师。 -> Dua orang guru.)
     Exercise(
         id = "u3_s1_p1_q8",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Dua orang guru.",
-        targetHanzi = "两 个 老师。",
-        targetPinyin = "Liǎng gè lǎoshī.",
-        wordChips = listOf("两:liǎng", "个:gè", "老师:lǎoshī", "一:yī", "学生:xuéshēng"),
-        correctAnswer = "两,个,老师",
-        audioToSpeak = "两个老师。"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "我 有 一 本书",
+        targetPinyin = "Wǒ yǒu yì běnshū",
+        targetTranslation = "Saya punya satu buku.",
+        sentenceWithBlank = "Saya punya satu buku. (arti 一 = ________)",
+        options = listOf("satu", "dua", "tiga", "empat"),
+        correctAnswer = "satu",
+        audioToSpeak = "我有一本书。"
     ),
-
-    // 9. Soal 9: Apa yang Anda dengar? (一个老师。 -> Satu orang guru.)
     Exercise(
         id = "u3_s1_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Apa yang Anda dengar?",
-        isImmersiveSpeaker = true,
+        targetTranslation = "Saya punya satu buku.",
+        targetHanzi = "我 有 一 本书",
+        targetPinyin = "Wǒ yǒu yì běnshū",
+        wordChips = listOf("我:Wǒ", "有:yǒu", "一:yì", "本书:běnshū"),
+        correctAnswer = "我,有,一,本书",
         illustrationRes = 0,
-        targetHanzi = "一 个 老师。",
-        targetPinyin = "Yí gè lǎoshī.",
-        targetTranslation = "Satu orang guru.",
-        wordChips = listOf("一:yí", "个:gè", "老师:lǎoshī", "两:liǎng", "人:rén", "朋友:péngyou"),
-        correctAnswer = "一,个,老师",
-        audioToSpeak = "一个老师。"
+        audioToSpeak = "我有一本书。"
     ),
-
-    // 10. Soal 10: Susun Kalimat (三个朋友。 -> Tiga orang teman.)
     Exercise(
         id = "u3_s1_p1_q10",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Tiga orang teman.",
-        targetHanzi = "三 个 朋友。",
-        targetPinyin = "Sān gè péngyou.",
-        wordChips = listOf("三:sān", "个:gè", "朋友:péngyou", "五:wǔ", "人:rén"),
-        correctAnswer = "三,个,朋友",
-        audioToSpeak = "三个朋友。"
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Sekarang adalah bulan Februari.",
+        targetHanzi = "现在 是 二 月",
+        targetPinyin = "Xiànzài shì èr yuè",
+        wordChips = listOf("现在:Xiànzài", "是:shì", "二:èr", "月:yuè"),
+        correctAnswer = "现在,是,二,月",
+        audioToSpeak = "现在是二月。"
     )
 )
 
 val bab3Stage1Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (八 -> delapan)
     Exercise(
         id = "u3_s1_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "八",
-        targetPinyin = "bā",
-        targetTranslation = "delapan",
-        correctAnswer = "delapan",
-        audioToSpeak = "八",
+        targetHanzi = "一",
+        targetPinyin = "yī",
+        targetTranslation = "satu",
+        correctAnswer = "satu",
+        audioToSpeak = "一",
         pictureOptions = listOf(
-            PictureOption("u3_s1_p2_opt1", "enam", "6", R.drawable.ic_num_6, false),
-            PictureOption("u3_s1_p2_opt2", "delapan", "8", R.drawable.ic_num_8, true),
-            PictureOption("u3_s1_p2_opt3", "tujuh", "7", R.drawable.ic_num_7, false),
-            PictureOption("u3_s1_p2_opt4", "sepuluh", "10", R.drawable.ic_num_10, false)
+            PictureOption("u3_s1_p2_p1_1", "satu", "", R.drawable.art_two_friends, true),
+            PictureOption("u3_s1_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u3_s1_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u3_s1_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (六个学生。 -> Enam orang murid.)
     Exercise(
         id = "u3_s1_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Enam orang murid.",
-        targetHanzi = "六 个 学生。",
-        targetPinyin = "Liù gè xuéshēng.",
-        wordChips = listOf("六:liù", "个:gè", "学生:xuéshēng", "七:qī", "老师:lǎoshī"),
-        correctAnswer = "六,个,学生",
-        audioToSpeak = "六个学生。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "二",
+        targetPinyin = "èr",
+        targetTranslation = "dua",
+        correctAnswer = "dua",
+        audioToSpeak = "二",
+        pictureOptions = listOf(
+            PictureOption("u3_s1_p2_p2_1", "dua", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u3_s1_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u3_s1_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u3_s1_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Angka 6 - 10)
     Exercise(
         id = "u3_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u3_s1_p2_m1", "六", "liù", "enam"),
-            MatchPairItem("u3_s1_p2_m2", "七", "qī", "tujuh"),
-            MatchPairItem("u3_s1_p2_m3", "八", "bā", "delapan"),
-            MatchPairItem("u3_s1_p2_m4", "十", "shí", "sepuluh")
+            MatchPairItem("u3_s1_p2_q3_1", "一", "yī", "satu"),
+            MatchPairItem("u3_s1_p2_q3_2", "二", "èr", "dua"),
+            MatchPairItem("u3_s1_p2_q3_3", "三", "sān", "tiga"),
+            MatchPairItem("u3_s1_p2_q3_4", "四", "sì", "empat")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (sepuluh -> shí)
     Exercise(
         id = "u3_s1_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "sepuluh",
-        sentenceWithBlank = "十 (________)",
-        targetHanzi = "十",
-        targetPinyin = "shí",
-        correctAnswer = "shi",
-        keyboardKeys = listOf("s", "h", "i", "u", "b", "a", "j", "q"),
-        audioToSpeak = "十"
+        targetTranslation = "satu",
+        sentenceWithBlank = "一 (________)",
+        targetHanzi = "一",
+        targetPinyin = "yī",
+        correctAnswer = "yi",
+        keyboardKeys = listOf("y", "i", "a", "e", "o", "u", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "一"
     ),
-
-    // 5. Soal 5: Pilihan Terjemahan (Tujuh orang teman)
     Exercise(
         id = "u3_s1_p2_q5",
-        type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetTranslation = "Tujuh orang teman",
-        options = listOf(
-            "Qī gè péngyou\n七 个 朋友",
-            "Liù gè péngyou\n六 个 朋友",
-            "Bā gè tóngxué\n八 个 同学",
-            "Shí gè rén\n十 个 人"
-        ),
-        correctAnswer = "Qī gè péngyou\n七 个 朋友",
-        audioToSpeak = "七个朋友"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "dua",
+        sentenceWithBlank = "二 (________)",
+        targetHanzi = "二",
+        targetPinyin = "èr",
+        correctAnswer = "er",
+        keyboardKeys = listOf("e", "r", "a", "i", "o", "u", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "二"
     ),
-
-    // 6. Soal 6: Apa yang Anda dengar? (八个人。 -> Delapan orang.)
     Exercise(
         id = "u3_s1_p2_q6",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        isImmersiveSpeaker = true,
-        illustrationRes = 0,
-        targetHanzi = "八 个 人。",
-        targetPinyin = "Bā gè rén.",
-        targetTranslation = "Delapan orang.",
-        wordChips = listOf("八:bā", "个:gè", "人:rén", "九:jiǔ", "七:qī", "朋友:péngyou"),
-        correctAnswer = "八,个,人",
-        audioToSpeak = "八个人。"
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "请给 我 来 一 杯 热茶",
+        targetPinyin = "Qǐnggěi wǒ lái yì bēi rèchá",
+        targetTranslation = "Tolong beri saya secangkir teh hangat.",
+        options = listOf(
+            "Tolong beri saya secangkir teh hangat.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Tolong beri saya secangkir teh hangat.",
+        audioToSpeak = "请给我来一杯热茶。"
     ),
-
-    // 7. Soal 7: Pilihan Terjemahan (Sepuluh orang murid)
     Exercise(
         id = "u3_s1_p2_q7",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetTranslation = "Sepuluh orang murid",
+        targetHanzi = "我们 教室 在 二 楼 左边",
+        targetPinyin = "Wǒmen jiàoshì zài èr lóu zuǒbiān",
+        targetTranslation = "Ruang kelas kami ada di lantai dua sebelah kiri.",
         options = listOf(
-            "Shí gè xuéshēng\n十 个 学生",
-            "Jiǔ gè xuéshēng\n九 个 学生",
-            "Bā gè lǎoshī\n八 个 老师",
-            "Qī gè rén\n七 个 人"
+            "Ruang kelas kami ada di lantai dua sebelah kiri.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        correctAnswer = "Shí gè xuéshēng\n十 个 学生",
-        audioToSpeak = "十个学生"
+        correctAnswer = "Ruang kelas kami ada di lantai dua sebelah kiri.",
+        audioToSpeak = "我们教室在二楼左边。"
     ),
-
-    // 8. Soal 8: Susun Kalimat (九个朋友。 -> Sembilan orang teman.)
     Exercise(
         id = "u3_s1_p2_q8",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Sembilan orang teman.",
-        targetHanzi = "九 个 朋友。",
-        targetPinyin = "Jiǔ gè péngyou.",
-        wordChips = listOf("九:jiǔ", "个:gè", "朋友:péngyou", "十:shí", "人:rén"),
-        correctAnswer = "九,个,朋友",
-        audioToSpeak = "九个朋友。"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "请给 我 来 一 杯 热茶",
+        targetPinyin = "Qǐnggěi wǒ lái yì bēi rèchá",
+        targetTranslation = "Tolong beri saya secangkir teh hangat.",
+        sentenceWithBlank = "Tolong beri saya secangkir teh hangat. (arti 一 = ________)",
+        options = listOf("satu", "dua", "tiga", "empat"),
+        correctAnswer = "satu",
+        audioToSpeak = "请给我来一杯热茶。"
     ),
-
-    // 9. Soal 9: Apa yang Anda dengar? (七个老师。 -> Tujuh orang guru.)
     Exercise(
         id = "u3_s1_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Apa yang Anda dengar?",
-        isImmersiveSpeaker = true,
+        targetTranslation = "Tolong beri saya secangkir teh hangat.",
+        targetHanzi = "请给 我 来 一 杯 热茶",
+        targetPinyin = "Qǐnggěi wǒ lái yì bēi rèchá",
+        wordChips = listOf("请给:Qǐnggěi", "我:wǒ", "来:lái", "一:yì", "杯:bēi", "热茶:rèchá"),
+        correctAnswer = "请给,我,来,一,杯,热茶",
         illustrationRes = 0,
-        targetHanzi = "七 个 老师。",
-        targetPinyin = "Qī gè lǎoshī.",
-        targetTranslation = "Tujuh orang guru.",
-        wordChips = listOf("七:qī", "个:gè", "老师:lǎoshī", "六:liù", "人:rén", "学生:xuéshēng"),
-        correctAnswer = "七,个,老师",
-        audioToSpeak = "七个老师。"
+        audioToSpeak = "请给我来一杯热茶。"
     ),
-
-    // 10. Soal 10: Susun Kalimat (十个人。 -> Sepuluh orang.)
     Exercise(
         id = "u3_s1_p2_q10",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Sepuluh orang.",
-        targetHanzi = "十 个 人。",
-        targetPinyin = "Shí gè rén.",
-        wordChips = listOf("十:shí", "个:gè", "人:rén", "八:bā", "朋友:péngyou"),
-        correctAnswer = "十,个,人",
-        audioToSpeak = "十个人。"
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Ruang kelas kami ada di lantai dua sebelah kiri.",
+        targetHanzi = "我们 教室 在 二 楼 左边",
+        targetPinyin = "Wǒmen jiàoshì zài èr lóu zuǒbiān",
+        wordChips = listOf("我们:Wǒmen", "教室:jiàoshì", "在:zài", "二:èr", "楼:lóu", "左边:zuǒbiān"),
+        correctAnswer = "我们,教室,在,二,楼,左边",
+        audioToSpeak = "我们教室在二楼左边。"
     )
 )

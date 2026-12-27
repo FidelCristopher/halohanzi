@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 6 - Stage 8: Kursi & Usia
+ * Kosakata: 椅子 (yǐzi), 岁 (suì)
+ */
+
+val bab6Stage8Part1Exercises = listOf(
+    Exercise(
+        id = "u6_s8_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "椅子",
+        targetPinyin = "yǐzi",
+        targetTranslation = "kursi",
+        correctAnswer = "kursi",
+        audioToSpeak = "椅子",
+        pictureOptions = listOf(
+            PictureOption("u6_s8_p1_p1_1", "kursi", "", R.drawable.art_fam_chair, true),
+            PictureOption("u6_s8_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u6_s8_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u6_s8_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u6_s8_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "岁",
+        targetPinyin = "suì",
+        targetTranslation = "tahun (usia)",
+        correctAnswer = "tahun (usia)",
+        audioToSpeak = "岁",
+        pictureOptions = listOf(
+            PictureOption("u6_s8_p1_p2_1", "tahun (usia)", "", R.drawable.art_cal_today, true),
+            PictureOption("u6_s8_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u6_s8_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u6_s8_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u6_s8_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u6_s8_p1_q3_1", "椅子", "yǐzi", "kursi"),
+            MatchPairItem("u6_s8_p1_q3_2", "岁", "suì", "tahun (usia)"),
+            MatchPairItem("u6_s8_p1_q3_3", "爸爸", "bàba", "ayah"),
+            MatchPairItem("u6_s8_p1_q3_4", "妈妈", "māma", "ibu")
+        )
+    ),
+    Exercise(
+        id = "u6_s8_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "kursi",
+        sentenceWithBlank = "椅子 (________)",
+        targetHanzi = "椅子",
+        targetPinyin = "yǐzi",
+        correctAnswer = "yizi",
+        keyboardKeys = listOf("y", "i", "z", "a", "e", "o", "u", "b", "d", "g", "h", "j"),
+        audioToSpeak = "椅子"
+    ),
+    Exercise(
+        id = "u6_s8_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "tahun (usia)",
+        sentenceWithBlank = "岁 (________)",
+        targetHanzi = "岁",
+        targetPinyin = "suì",
+        correctAnswer = "sui",
+        keyboardKeys = listOf("s", "u", "i", "a", "e", "o", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "岁"
+    ),
+    Exercise(
+        id = "u6_s8_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "请 坐 这 把 椅子",
+        targetPinyin = "Qǐng zuò zhè bǎ yǐzi",
+        targetTranslation = "Silakan duduk di kursi ini.",
+        options = listOf(
+            "Silakan duduk di kursi ini.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Silakan duduk di kursi ini.",
+        audioToSpeak = "请坐这把椅子。"
+    ),
+    Exercise(
+        id = "u6_s8_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "弟弟 今年 五 岁",
+        targetPinyin = "Dìdi jīnnián wǔ suì",
+        targetTranslation = "Adik tahun ini lima tahun.",
+        options = listOf(
+            "Adik tahun ini lima tahun.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Adik tahun ini lima tahun.",
+        audioToSpeak = "弟弟今年五岁。"
+    ),
+    Exercise(
+        id = "u6_s8_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "请 坐 这 把 椅子",
+        targetPinyin = "Qǐng zuò zhè bǎ yǐzi",
+        targetTranslation = "Silakan duduk di kursi ini.",
+        sentenceWithBlank = "Silakan duduk di kursi ini. (arti 椅子 = ________)",
+        options = listOf("kursi", "ayah", "ibu", "kakak laki-laki"),
+        correctAnswer = "kursi",
+        audioToSpeak = "请坐这把椅子。"
+    ),
+    Exercise(
+        id = "u6_s8_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Silakan duduk di kursi ini.",
+        targetHanzi = "请 坐 这 把 椅子",
+        targetPinyin = "Qǐng zuò zhè bǎ yǐzi",
+        wordChips = listOf("请:Qǐng", "坐:zuò", "这:zhè", "把:bǎ", "椅子:yǐzi"),
+        correctAnswer = "请,坐,这,把,椅子",
+        illustrationRes = 0,
+        audioToSpeak = "请坐这把椅子。"
+    ),
+    Exercise(
+        id = "u6_s8_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Adik tahun ini lima tahun.",
+        targetHanzi = "弟弟 今年 五 岁",
+        targetPinyin = "Dìdi jīnnián wǔ suì",
+        wordChips = listOf("弟弟:Dìdi", "今年:jīnnián", "五:wǔ", "岁:suì"),
+        correctAnswer = "弟弟,今年,五,岁",
+        audioToSpeak = "弟弟今年五岁。"
+    )
+)
+
+val bab6Stage8Part2Exercises = listOf(
+    Exercise(
+        id = "u6_s8_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "椅子",
+        targetPinyin = "yǐzi",
+        targetTranslation = "kursi",
+        correctAnswer = "kursi",
+        audioToSpeak = "椅子",
+        pictureOptions = listOf(
+            PictureOption("u6_s8_p2_p1_1", "kursi", "", R.drawable.art_fam_chair, true),
+            PictureOption("u6_s8_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u6_s8_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u6_s8_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u6_s8_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "岁",
+        targetPinyin = "suì",
+        targetTranslation = "tahun (usia)",
+        correctAnswer = "tahun (usia)",
+        audioToSpeak = "岁",
+        pictureOptions = listOf(
+            PictureOption("u6_s8_p2_p2_1", "tahun (usia)", "", R.drawable.art_cal_today, true),
+            PictureOption("u6_s8_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u6_s8_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u6_s8_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u6_s8_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u6_s8_p2_q3_1", "椅子", "yǐzi", "kursi"),
+            MatchPairItem("u6_s8_p2_q3_2", "岁", "suì", "tahun (usia)"),
+            MatchPairItem("u6_s8_p2_q3_3", "爸爸", "bàba", "ayah"),
+            MatchPairItem("u6_s8_p2_q3_4", "妈妈", "māma", "ibu")
+        )
+    ),
+    Exercise(
+        id = "u6_s8_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "kursi",
+        sentenceWithBlank = "椅子 (________)",
+        targetHanzi = "椅子",
+        targetPinyin = "yǐzi",
+        correctAnswer = "yizi",
+        keyboardKeys = listOf("y", "i", "z", "a", "e", "o", "u", "b", "d", "g", "h", "j"),
+        audioToSpeak = "椅子"
+    ),
+    Exercise(
+        id = "u6_s8_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "tahun (usia)",
+        sentenceWithBlank = "岁 (________)",
+        targetHanzi = "岁",
+        targetPinyin = "suì",
+        correctAnswer = "sui",
+        keyboardKeys = listOf("s", "u", "i", "a", "e", "o", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "岁"
+    ),
+    Exercise(
+        id = "u6_s8_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "桌子 旁边 放着 两把 木 椅子",
+        targetPinyin = "Zhuōzi pángbiān fàngzhe liǎngbǎ mù yǐzi",
+        targetTranslation = "Di samping meja ada dua kursi kayu.",
+        options = listOf(
+            "Di samping meja ada dua kursi kayu.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Di samping meja ada dua kursi kayu.",
+        audioToSpeak = "桌子旁边放着两把木椅子。"
+    ),
+    Exercise(
+        id = "u6_s8_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "小 弟弟 今年 刚满 五 岁",
+        targetPinyin = "Xiǎo dìdi jīnnián gāngmǎn wǔ suì",
+        targetTranslation = "Adik laki-laki tahun ini baru genap lima tahun.",
+        options = listOf(
+            "Adik laki-laki tahun ini baru genap lima tahun.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Adik laki-laki tahun ini baru genap lima tahun.",
+        audioToSpeak = "小弟弟今年刚满五岁。"
+    ),
+    Exercise(
+        id = "u6_s8_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "桌子 旁边 放着 两把 木 椅子",
+        targetPinyin = "Zhuōzi pángbiān fàngzhe liǎngbǎ mù yǐzi",
+        targetTranslation = "Di samping meja ada dua kursi kayu.",
+        sentenceWithBlank = "Di samping meja ada dua kursi kayu. (arti 椅子 = ________)",
+        options = listOf("kursi", "ayah", "ibu", "kakak laki-laki"),
+        correctAnswer = "kursi",
+        audioToSpeak = "桌子旁边放着两把木椅子。"
+    ),
+    Exercise(
+        id = "u6_s8_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Di samping meja ada dua kursi kayu.",
+        targetHanzi = "桌子 旁边 放着 两把 木 椅子",
+        targetPinyin = "Zhuōzi pángbiān fàngzhe liǎngbǎ mù yǐzi",
+        wordChips = listOf("桌子:Zhuōzi", "旁边:pángbiān", "放着:fàngzhe", "两把:liǎngbǎ", "木:mù", "椅子:yǐzi"),
+        correctAnswer = "桌子,旁边,放着,两把,木,椅子",
+        illustrationRes = 0,
+        audioToSpeak = "桌子旁边放着两把木椅子。"
+    ),
+    Exercise(
+        id = "u6_s8_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Adik laki-laki tahun ini baru genap lima tahun.",
+        targetHanzi = "小 弟弟 今年 刚满 五 岁",
+        targetPinyin = "Xiǎo dìdi jīnnián gāngmǎn wǔ suì",
+        wordChips = listOf("小:Xiǎo", "弟弟:dìdi", "今年:jīnnián", "刚满:gāngmǎn", "五:wǔ", "岁:suì"),
+        correctAnswer = "小,弟弟,今年,刚满,五,岁",
+        audioToSpeak = "小弟弟今年刚满五岁。"
+    )
+)

@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 16 - Stage 7: Semua Orang, Sebagian & Semuanya
+ * Kosakata: 大家 (dàjiā), 有的 (yǒude), 都 (dōu)
+ */
+
+val bab16Stage7Part1Exercises = listOf(
+    Exercise(
+        id = "u16_s7_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "大家",
+        targetPinyin = "dàjiā",
+        targetTranslation = "semua orang",
+        correctAnswer = "semua orang",
+        audioToSpeak = "大家",
+        pictureOptions = listOf(
+            PictureOption("u16_s7_p1_p1_1", "semua orang", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u16_s7_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u16_s7_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u16_s7_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u16_s7_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "有的",
+        targetPinyin = "yǒude",
+        targetTranslation = "sebagian / ada yang",
+        correctAnswer = "sebagian / ada yang",
+        audioToSpeak = "有的",
+        pictureOptions = listOf(
+            PictureOption("u16_s7_p1_p2_1", "sebagian / ada yang", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u16_s7_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u16_s7_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u16_s7_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u16_s7_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u16_s7_p1_q3_1", "大家", "dàjiā", "semua orang"),
+            MatchPairItem("u16_s7_p1_q3_2", "有的", "yǒude", "sebagian / ada yang"),
+            MatchPairItem("u16_s7_p1_q3_3", "生病", "shēngbìng", "sakit"),
+            MatchPairItem("u16_s7_p1_q3_4", "看病", "kànbìng", "berobat / periksa dokter")
+        )
+    ),
+    Exercise(
+        id = "u16_s7_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "semua orang",
+        sentenceWithBlank = "大家 (________)",
+        targetHanzi = "大家",
+        targetPinyin = "dàjiā",
+        correctAnswer = "dajia",
+        keyboardKeys = listOf("d", "a", "j", "i", "e", "o", "u", "b", "g", "h", "l", "m"),
+        audioToSpeak = "大家"
+    ),
+    Exercise(
+        id = "u16_s7_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "sebagian / ada yang",
+        sentenceWithBlank = "有的 (________)",
+        targetHanzi = "有的",
+        targetPinyin = "yǒude",
+        correctAnswer = "youde",
+        keyboardKeys = listOf("y", "o", "u", "d", "e", "a", "i", "b", "g", "h", "j", "l"),
+        audioToSpeak = "有的"
+    ),
+    Exercise(
+        id = "u16_s7_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "大家 晚上 好 呀",
+        targetPinyin = "Dàjiā wǎnshang hǎo ya",
+        targetTranslation = "Selamat malam semuanya.",
+        options = listOf(
+            "Selamat malam semuanya.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Selamat malam semuanya.",
+        audioToSpeak = "大家晚上好呀。"
+    ),
+    Exercise(
+        id = "u16_s7_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我们 都 喜欢 中文",
+        targetPinyin = "Wǒmen dōu xǐhuan Zhōngwén",
+        targetTranslation = "Kami semua suka bahasa Mandarin.",
+        options = listOf(
+            "Kami semua suka bahasa Mandarin.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Kami semua suka bahasa Mandarin.",
+        audioToSpeak = "我们都喜欢中文。"
+    ),
+    Exercise(
+        id = "u16_s7_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "大家 晚上 好 呀",
+        targetPinyin = "Dàjiā wǎnshang hǎo ya",
+        targetTranslation = "Selamat malam semuanya.",
+        sentenceWithBlank = "Selamat malam semuanya. (arti 大家 = ________)",
+        options = listOf("semua orang", "sakit", "berobat", "rumah sakit"),
+        correctAnswer = "semua orang",
+        audioToSpeak = "大家晚上好呀。"
+    ),
+    Exercise(
+        id = "u16_s7_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Selamat malam semuanya.",
+        targetHanzi = "大家 晚上 好 呀",
+        targetPinyin = "Dàjiā wǎnshang hǎo ya",
+        wordChips = listOf("大家:Dàjiā", "晚上:wǎnshang", "好:hǎo", "呀:ya"),
+        correctAnswer = "大家,晚上,好,呀",
+        illustrationRes = 0,
+        audioToSpeak = "大家晚上好呀。"
+    ),
+    Exercise(
+        id = "u16_s7_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Kami semua suka bahasa Mandarin.",
+        targetHanzi = "我们 都 喜欢 中文",
+        targetPinyin = "Wǒmen dōu xǐhuan Zhōngwén",
+        wordChips = listOf("我们:Wǒmen", "都:dōu", "喜欢:xǐhuan", "中文:Zhōngwén"),
+        correctAnswer = "我们,都,喜欢,中文",
+        audioToSpeak = "我们都喜欢中文。"
+    )
+)
+
+val bab16Stage7Part2Exercises = listOf(
+    Exercise(
+        id = "u16_s7_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "有的",
+        targetPinyin = "yǒude",
+        targetTranslation = "sebagian / ada yang",
+        correctAnswer = "sebagian / ada yang",
+        audioToSpeak = "有的",
+        pictureOptions = listOf(
+            PictureOption("u16_s7_p2_p1_1", "sebagian / ada yang", "", R.drawable.art_edu_study, true),
+            PictureOption("u16_s7_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u16_s7_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u16_s7_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u16_s7_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "都",
+        targetPinyin = "dōu",
+        targetTranslation = "semuanya",
+        correctAnswer = "semuanya",
+        audioToSpeak = "都",
+        pictureOptions = listOf(
+            PictureOption("u16_s7_p2_p2_1", "semuanya", "", R.drawable.art_tour_travel, true),
+            PictureOption("u16_s7_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u16_s7_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u16_s7_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u16_s7_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u16_s7_p2_q3_1", "有的", "yǒude", "sebagian / ada yang"),
+            MatchPairItem("u16_s7_p2_q3_2", "都", "dōu", "semuanya"),
+            MatchPairItem("u16_s7_p2_q3_3", "生病", "shēngbìng", "sakit"),
+            MatchPairItem("u16_s7_p2_q3_4", "看病", "kànbìng", "berobat / periksa dokter")
+        )
+    ),
+    Exercise(
+        id = "u16_s7_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "sebagian / ada yang",
+        sentenceWithBlank = "有的 (________)",
+        targetHanzi = "有的",
+        targetPinyin = "yǒude",
+        correctAnswer = "youde",
+        keyboardKeys = listOf("y", "o", "u", "d", "e", "a", "i", "b", "g", "h", "j", "l"),
+        audioToSpeak = "有的"
+    ),
+    Exercise(
+        id = "u16_s7_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "semuanya",
+        sentenceWithBlank = "都 (________)",
+        targetHanzi = "都",
+        targetPinyin = "dōu",
+        correctAnswer = "dou",
+        keyboardKeys = listOf("d", "o", "u", "a", "e", "i", "b", "g", "h", "j", "l", "m"),
+        audioToSpeak = "都"
+    ),
+    Exercise(
+        id = "u16_s7_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "下课后 有的 同学 聊天 有的 看书",
+        targetPinyin = "Xiàkèhòu yǒude tóngxué liáotiān yǒude kànshū",
+        targetTranslation = "Setelah kelas, sebagian siswa mengobrol dan sebagian membaca.",
+        options = listOf(
+            "Setelah kelas, sebagian siswa mengobrol dan sebagian membaca.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Setelah kelas, sebagian siswa mengobrol dan sebagian membaca.",
+        audioToSpeak = "下课后有的同学聊天有的看书。"
+    ),
+    Exercise(
+        id = "u16_s7_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "大家都 到齐 了 咱们 开始 吧",
+        targetPinyin = "Dàjiādōu dàoqí le zánmen kāishǐ ba",
+        targetTranslation = "Semua orang sudah lengkap, yuk kita mulai.",
+        options = listOf(
+            "Semua orang sudah lengkap, yuk kita mulai.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Semua orang sudah lengkap, yuk kita mulai.",
+        audioToSpeak = "大家都到齐了咱们开始吧。"
+    ),
+    Exercise(
+        id = "u16_s7_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "下课后 有的 同学 聊天 有的 看书",
+        targetPinyin = "Xiàkèhòu yǒude tóngxué liáotiān yǒude kànshū",
+        targetTranslation = "Setelah kelas, sebagian siswa mengobrol dan sebagian membaca.",
+        sentenceWithBlank = "Setelah kelas, sebagian siswa mengobrol dan sebagian membaca. (arti 有的 = ________)",
+        options = listOf("sebagian", "sakit", "berobat", "rumah sakit"),
+        correctAnswer = "sebagian",
+        audioToSpeak = "下课后有的同学聊天有的看书。"
+    ),
+    Exercise(
+        id = "u16_s7_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Setelah kelas, sebagian siswa mengobrol dan sebagian membaca.",
+        targetHanzi = "下课后 有的 同学 聊天 有的 看书",
+        targetPinyin = "Xiàkèhòu yǒude tóngxué liáotiān yǒude kànshū",
+        wordChips = listOf("下课后:Xiàkèhòu", "有的:yǒude", "同学:tóngxué", "聊天:liáotiān", "有的:yǒude", "看书:kànshū"),
+        correctAnswer = "下课后,有的,同学,聊天,有的,看书",
+        illustrationRes = 0,
+        audioToSpeak = "下课后有的同学聊天有的看书。"
+    ),
+    Exercise(
+        id = "u16_s7_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Semua orang sudah lengkap, yuk kita mulai.",
+        targetHanzi = "大家都 到齐 了 咱们 开始 吧",
+        targetPinyin = "Dàjiādōu dàoqí le zánmen kāishǐ ba",
+        wordChips = listOf("大家都:Dàjiādōu", "到齐:dàoqí", "了:le", "咱们:zánmen", "开始:kāishǐ", "吧:ba"),
+        correctAnswer = "大家都,到齐,了,咱们,开始,吧",
+        audioToSpeak = "大家都到齐了咱们开始吧。"
+    )
+)

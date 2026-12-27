@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 14 - Stage 7: Anjing & Kucing
+ * Kosakata: 狗 (gǒu), 猫 (māo)
+ */
+
+val bab14Stage7Part1Exercises = listOf(
+    Exercise(
+        id = "u14_s7_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "狗",
+        targetPinyin = "gǒu",
+        targetTranslation = "anjing",
+        correctAnswer = "anjing",
+        audioToSpeak = "狗",
+        pictureOptions = listOf(
+            PictureOption("u14_s7_p1_p1_1", "anjing", "", R.drawable.art_nature_bird, true),
+            PictureOption("u14_s7_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u14_s7_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u14_s7_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u14_s7_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "猫",
+        targetPinyin = "māo",
+        targetTranslation = "kucing",
+        correctAnswer = "kucing",
+        audioToSpeak = "猫",
+        pictureOptions = listOf(
+            PictureOption("u14_s7_p1_p2_1", "kucing", "", R.drawable.art_nature_bird, true),
+            PictureOption("u14_s7_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u14_s7_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u14_s7_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u14_s7_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u14_s7_p1_q3_1", "狗", "gǒu", "anjing"),
+            MatchPairItem("u14_s7_p1_q3_2", "猫", "māo", "kucing"),
+            MatchPairItem("u14_s7_p1_q3_3", "喜欢", "xǐhuan", "suka"),
+            MatchPairItem("u14_s7_p1_q3_4", "爱", "ài", "cinta / gemar")
+        )
+    ),
+    Exercise(
+        id = "u14_s7_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "anjing",
+        sentenceWithBlank = "狗 (________)",
+        targetHanzi = "狗",
+        targetPinyin = "gǒu",
+        correctAnswer = "gou",
+        keyboardKeys = listOf("g", "o", "u", "a", "e", "i", "b", "d", "h", "j", "l", "m"),
+        audioToSpeak = "狗"
+    ),
+    Exercise(
+        id = "u14_s7_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "kucing",
+        sentenceWithBlank = "猫 (________)",
+        targetHanzi = "猫",
+        targetPinyin = "māo",
+        correctAnswer = "mao",
+        keyboardKeys = listOf("m", "a", "o", "e", "i", "u", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "猫"
+    ),
+    Exercise(
+        id = "u14_s7_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我家 养 了 小 狗",
+        targetPinyin = "Wǒjiā yǎng le xiǎo gǒu",
+        targetTranslation = "Rumah saya memelihara anak anjing.",
+        options = listOf(
+            "Rumah saya memelihara anak anjing.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Rumah saya memelihara anak anjing.",
+        audioToSpeak = "我家养了小狗。"
+    ),
+    Exercise(
+        id = "u14_s7_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这只 小 猫 很 可爱",
+        targetPinyin = "Zhèzhī xiǎo māo hěn kěài",
+        targetTranslation = "Anak kucing ini sangat lucu.",
+        options = listOf(
+            "Anak kucing ini sangat lucu.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Anak kucing ini sangat lucu.",
+        audioToSpeak = "这只小猫很可爱。"
+    ),
+    Exercise(
+        id = "u14_s7_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "我家 养 了 小 狗",
+        targetPinyin = "Wǒjiā yǎng le xiǎo gǒu",
+        targetTranslation = "Rumah saya memelihara anak anjing.",
+        sentenceWithBlank = "Rumah saya memelihara anak anjing. (arti 狗 = ________)",
+        options = listOf("anjing", "suka", "cinta", "bermain"),
+        correctAnswer = "anjing",
+        audioToSpeak = "我家养了小狗。"
+    ),
+    Exercise(
+        id = "u14_s7_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Rumah saya memelihara anak anjing.",
+        targetHanzi = "我家 养 了 小 狗",
+        targetPinyin = "Wǒjiā yǎng le xiǎo gǒu",
+        wordChips = listOf("我家:Wǒjiā", "养:yǎng", "了:le", "小:xiǎo", "狗:gǒu"),
+        correctAnswer = "我家,养,了,小,狗",
+        illustrationRes = 0,
+        audioToSpeak = "我家养了小狗。"
+    ),
+    Exercise(
+        id = "u14_s7_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Anak kucing ini sangat lucu.",
+        targetHanzi = "这只 小 猫 很 可爱",
+        targetPinyin = "Zhèzhī xiǎo māo hěn kěài",
+        wordChips = listOf("这只:Zhèzhī", "小:xiǎo", "猫:māo", "很:hěn", "可爱:kěài"),
+        correctAnswer = "这只,小,猫,很,可爱",
+        audioToSpeak = "这只小猫很可爱。"
+    )
+)
+
+val bab14Stage7Part2Exercises = listOf(
+    Exercise(
+        id = "u14_s7_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "狗",
+        targetPinyin = "gǒu",
+        targetTranslation = "anjing",
+        correctAnswer = "anjing",
+        audioToSpeak = "狗",
+        pictureOptions = listOf(
+            PictureOption("u14_s7_p2_p1_1", "anjing", "", R.drawable.art_nature_bird, true),
+            PictureOption("u14_s7_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u14_s7_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u14_s7_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u14_s7_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "猫",
+        targetPinyin = "māo",
+        targetTranslation = "kucing",
+        correctAnswer = "kucing",
+        audioToSpeak = "猫",
+        pictureOptions = listOf(
+            PictureOption("u14_s7_p2_p2_1", "kucing", "", R.drawable.art_nature_bird, true),
+            PictureOption("u14_s7_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u14_s7_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u14_s7_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u14_s7_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u14_s7_p2_q3_1", "狗", "gǒu", "anjing"),
+            MatchPairItem("u14_s7_p2_q3_2", "猫", "māo", "kucing"),
+            MatchPairItem("u14_s7_p2_q3_3", "喜欢", "xǐhuan", "suka"),
+            MatchPairItem("u14_s7_p2_q3_4", "爱", "ài", "cinta / gemar")
+        )
+    ),
+    Exercise(
+        id = "u14_s7_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "anjing",
+        sentenceWithBlank = "狗 (________)",
+        targetHanzi = "狗",
+        targetPinyin = "gǒu",
+        correctAnswer = "gou",
+        keyboardKeys = listOf("g", "o", "u", "a", "e", "i", "b", "d", "h", "j", "l", "m"),
+        audioToSpeak = "狗"
+    ),
+    Exercise(
+        id = "u14_s7_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "kucing",
+        sentenceWithBlank = "猫 (________)",
+        targetHanzi = "猫",
+        targetPinyin = "māo",
+        correctAnswer = "mao",
+        keyboardKeys = listOf("m", "a", "o", "e", "i", "u", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "猫"
+    ),
+    Exercise(
+        id = "u14_s7_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "傍晚奶奶 经常 带小 狗去 公园 散步",
+        targetPinyin = "Bàngwǎnnǎinai jīngcháng dàixiǎo gǒuqù gōngyuán sànbù",
+        targetTranslation = "Menjelang sore nenek sering mengajak anjing kecil jalan di taman.",
+        options = listOf(
+            "Menjelang sore nenek sering mengajak anjing kecil jalan di taman.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Menjelang sore nenek sering mengajak anjing kecil jalan di taman.",
+        audioToSpeak = "傍晚奶奶经常带小狗去公园散步。"
+    ),
+    Exercise(
+        id = "u14_s7_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "那只 白猫 喜欢在 阳台 上晒 太阳",
+        targetPinyin = "Nàzhī báimāo xǐhuanzài yángtái shàngshài tàiyáng",
+        targetTranslation = "Kucing putih itu suka berjemur di balkon.",
+        options = listOf(
+            "Kucing putih itu suka berjemur di balkon.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Kucing putih itu suka berjemur di balkon.",
+        audioToSpeak = "那只白猫喜欢在阳台上晒太阳。"
+    ),
+    Exercise(
+        id = "u14_s7_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "傍晚奶奶 经常 带小 狗去 公园 散步",
+        targetPinyin = "Bàngwǎnnǎinai jīngcháng dàixiǎo gǒuqù gōngyuán sànbù",
+        targetTranslation = "Menjelang sore nenek sering mengajak anjing kecil jalan di taman.",
+        sentenceWithBlank = "Menjelang sore nenek sering mengajak anjing kecil jalan di taman. (arti 狗 = ________)",
+        options = listOf("anjing", "suka", "cinta", "bermain"),
+        correctAnswer = "anjing",
+        audioToSpeak = "傍晚奶奶经常带小狗去公园散步。"
+    ),
+    Exercise(
+        id = "u14_s7_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Menjelang sore nenek sering mengajak anjing kecil jalan di taman.",
+        targetHanzi = "傍晚奶奶 经常 带小 狗去 公园 散步",
+        targetPinyin = "Bàngwǎnnǎinai jīngcháng dàixiǎo gǒuqù gōngyuán sànbù",
+        wordChips = listOf("傍晚奶奶:Bàngwǎnnǎinai", "经常:jīngcháng", "带小:dàixiǎo", "狗去:gǒuqù", "公园:gōngyuán", "散步:sànbù"),
+        correctAnswer = "傍晚奶奶,经常,带小,狗去,公园,散步",
+        illustrationRes = 0,
+        audioToSpeak = "傍晚奶奶经常带小狗去公园散步。"
+    ),
+    Exercise(
+        id = "u14_s7_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Kucing putih itu suka berjemur di balkon.",
+        targetHanzi = "那只 白猫 喜欢在 阳台 上晒 太阳",
+        targetPinyin = "Nàzhī báimāo xǐhuanzài yángtái shàngshài tàiyáng",
+        wordChips = listOf("那只:Nàzhī", "白猫:báimāo", "喜欢在:xǐhuanzài", "阳台:yángtái", "上晒:shàngshài", "太阳:tàiyáng"),
+        correctAnswer = "那只,白猫,喜欢在,阳台,上晒,太阳",
+        audioToSpeak = "那只白猫喜欢在阳台上晒太阳。"
+    )
+)

@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 15 - Stage 7: Mengenal & Senang
+ * Kosakata: 认识 (rènshi), 高兴 (gāoxìng)
+ */
+
+val bab15Stage7Part1Exercises = listOf(
+    Exercise(
+        id = "u15_s7_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "认识",
+        targetPinyin = "rènshi",
+        targetTranslation = "mengenal",
+        correctAnswer = "mengenal",
+        audioToSpeak = "认识",
+        pictureOptions = listOf(
+            PictureOption("u15_s7_p1_p1_1", "mengenal", "", R.drawable.art_tour_travel, true),
+            PictureOption("u15_s7_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u15_s7_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u15_s7_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u15_s7_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "高兴",
+        targetPinyin = "gāoxìng",
+        targetTranslation = "senang / gembira",
+        correctAnswer = "senang / gembira",
+        audioToSpeak = "高兴",
+        pictureOptions = listOf(
+            PictureOption("u15_s7_p1_p2_1", "senang / gembira", "", R.drawable.art_two_friends, true),
+            PictureOption("u15_s7_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u15_s7_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u15_s7_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u15_s7_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u15_s7_p1_q3_1", "认识", "rènshi", "mengenal"),
+            MatchPairItem("u15_s7_p1_q3_2", "高兴", "gāoxìng", "senang / gembira"),
+            MatchPairItem("u15_s7_p1_q3_3", "电话", "diànhuà", "telepon"),
+            MatchPairItem("u15_s7_p1_q3_4", "手机", "shǒujī", "ponsel / HP")
+        )
+    ),
+    Exercise(
+        id = "u15_s7_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "mengenal",
+        sentenceWithBlank = "认识 (________)",
+        targetHanzi = "认识",
+        targetPinyin = "rènshi",
+        correctAnswer = "renshi",
+        keyboardKeys = listOf("r", "e", "n", "s", "h", "i", "a", "o", "u", "b", "d", "g"),
+        audioToSpeak = "认识"
+    ),
+    Exercise(
+        id = "u15_s7_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "senang / gembira",
+        sentenceWithBlank = "高兴 (________)",
+        targetHanzi = "高兴",
+        targetPinyin = "gāoxìng",
+        correctAnswer = "gaoxing",
+        keyboardKeys = listOf("g", "a", "o", "x", "i", "n", "e", "u", "b", "d", "h", "j"),
+        audioToSpeak = "高兴"
+    ),
+    Exercise(
+        id = "u15_s7_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "很 高兴 认识 你",
+        targetPinyin = "Hěn gāoxìng rènshi nǐ",
+        targetTranslation = "Senang sekali berkenalan denganmu.",
+        options = listOf(
+            "Senang sekali berkenalan denganmu.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Senang sekali berkenalan denganmu.",
+        audioToSpeak = "很高兴认识你。"
+    ),
+    Exercise(
+        id = "u15_s7_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "今天 我 非常 高兴",
+        targetPinyin = "Jīntiān wǒ fēicháng gāoxìng",
+        targetTranslation = "Hari ini saya sangat senang.",
+        options = listOf(
+            "Hari ini saya sangat senang.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Hari ini saya sangat senang.",
+        audioToSpeak = "今天我非常高兴。"
+    ),
+    Exercise(
+        id = "u15_s7_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "很 高兴 认识 你",
+        targetPinyin = "Hěn gāoxìng rènshi nǐ",
+        targetTranslation = "Senang sekali berkenalan denganmu.",
+        sentenceWithBlank = "Senang sekali berkenalan denganmu. (arti 认识 = ________)",
+        options = listOf("mengenal", "telepon", "ponsel", "halo (saat menelepon)"),
+        correctAnswer = "mengenal",
+        audioToSpeak = "很高兴认识你。"
+    ),
+    Exercise(
+        id = "u15_s7_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Senang sekali berkenalan denganmu.",
+        targetHanzi = "很 高兴 认识 你",
+        targetPinyin = "Hěn gāoxìng rènshi nǐ",
+        wordChips = listOf("很:Hěn", "高兴:gāoxìng", "认识:rènshi", "你:nǐ"),
+        correctAnswer = "很,高兴,认识,你",
+        illustrationRes = 0,
+        audioToSpeak = "很高兴认识你。"
+    ),
+    Exercise(
+        id = "u15_s7_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Hari ini saya sangat senang.",
+        targetHanzi = "今天 我 非常 高兴",
+        targetPinyin = "Jīntiān wǒ fēicháng gāoxìng",
+        wordChips = listOf("今天:Jīntiān", "我:wǒ", "非常:fēicháng", "高兴:gāoxìng"),
+        correctAnswer = "今天,我,非常,高兴",
+        audioToSpeak = "今天我非常高兴。"
+    )
+)
+
+val bab15Stage7Part2Exercises = listOf(
+    Exercise(
+        id = "u15_s7_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "认识",
+        targetPinyin = "rènshi",
+        targetTranslation = "mengenal",
+        correctAnswer = "mengenal",
+        audioToSpeak = "认识",
+        pictureOptions = listOf(
+            PictureOption("u15_s7_p2_p1_1", "mengenal", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u15_s7_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u15_s7_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u15_s7_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u15_s7_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "高兴",
+        targetPinyin = "gāoxìng",
+        targetTranslation = "senang / gembira",
+        correctAnswer = "senang / gembira",
+        audioToSpeak = "高兴",
+        pictureOptions = listOf(
+            PictureOption("u15_s7_p2_p2_1", "senang / gembira", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u15_s7_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u15_s7_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u15_s7_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u15_s7_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u15_s7_p2_q3_1", "认识", "rènshi", "mengenal"),
+            MatchPairItem("u15_s7_p2_q3_2", "高兴", "gāoxìng", "senang / gembira"),
+            MatchPairItem("u15_s7_p2_q3_3", "电话", "diànhuà", "telepon"),
+            MatchPairItem("u15_s7_p2_q3_4", "手机", "shǒujī", "ponsel / HP")
+        )
+    ),
+    Exercise(
+        id = "u15_s7_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "mengenal",
+        sentenceWithBlank = "认识 (________)",
+        targetHanzi = "认识",
+        targetPinyin = "rènshi",
+        correctAnswer = "renshi",
+        keyboardKeys = listOf("r", "e", "n", "s", "h", "i", "a", "o", "u", "b", "d", "g"),
+        audioToSpeak = "认识"
+    ),
+    Exercise(
+        id = "u15_s7_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "senang / gembira",
+        sentenceWithBlank = "高兴 (________)",
+        targetHanzi = "高兴",
+        targetPinyin = "gāoxìng",
+        correctAnswer = "gaoxing",
+        keyboardKeys = listOf("g", "a", "o", "x", "i", "n", "e", "u", "b", "d", "h", "j"),
+        audioToSpeak = "高兴"
+    ),
+    Exercise(
+        id = "u15_s7_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我认识 这位 友善 的 中国 朋友",
+        targetPinyin = "Wǒrènshi zhèwèi yǒushàn de Zhōngguó péngyou",
+        targetTranslation = "Saya mengenal teman Tiongkok yang ramah ini.",
+        options = listOf(
+            "Saya mengenal teman Tiongkok yang ramah ini.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saya mengenal teman Tiongkok yang ramah ini.",
+        audioToSpeak = "我认识这位友善的中国朋友。"
+    ),
+    Exercise(
+        id = "u15_s7_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "收到 朋友 的 礼物 她 高兴极了",
+        targetPinyin = "Shōudào péngyou de lǐwù tā gāoxìngjíle",
+        targetTranslation = "Menerima hadiah dari teman, ia senang sekali.",
+        options = listOf(
+            "Menerima hadiah dari teman, ia senang sekali.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Menerima hadiah dari teman, ia senang sekali.",
+        audioToSpeak = "收到朋友的礼物她高兴极了。"
+    ),
+    Exercise(
+        id = "u15_s7_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "我认识 这位 友善 的 中国 朋友",
+        targetPinyin = "Wǒrènshi zhèwèi yǒushàn de Zhōngguó péngyou",
+        targetTranslation = "Saya mengenal teman Tiongkok yang ramah ini.",
+        sentenceWithBlank = "Saya mengenal teman Tiongkok yang ramah ini. (arti 认识 = ________)",
+        options = listOf("mengenal", "telepon", "ponsel", "halo (saat menelepon)"),
+        correctAnswer = "mengenal",
+        audioToSpeak = "我认识这位友善的中国朋友。"
+    ),
+    Exercise(
+        id = "u15_s7_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Saya mengenal teman Tiongkok yang ramah ini.",
+        targetHanzi = "我认识 这位 友善 的 中国 朋友",
+        targetPinyin = "Wǒrènshi zhèwèi yǒushàn de Zhōngguó péngyou",
+        wordChips = listOf("我认识:Wǒrènshi", "这位:zhèwèi", "友善:yǒushàn", "的:de", "中国:Zhōngguó", "朋友:péngyou"),
+        correctAnswer = "我认识,这位,友善,的,中国,朋友",
+        illustrationRes = 0,
+        audioToSpeak = "我认识这位友善的中国朋友。"
+    ),
+    Exercise(
+        id = "u15_s7_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Menerima hadiah dari teman, ia senang sekali.",
+        targetHanzi = "收到 朋友 的 礼物 她 高兴极了",
+        targetPinyin = "Shōudào péngyou de lǐwù tā gāoxìngjíle",
+        wordChips = listOf("收到:Shōudào", "朋友:péngyou", "的:de", "礼物:lǐwù", "她:tā", "高兴极了:gāoxìngjíle"),
+        correctAnswer = "收到,朋友,的,礼物,她,高兴极了",
+        audioToSpeak = "收到朋友的礼物她高兴极了。"
+    )
+)

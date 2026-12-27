@@ -1,309 +1,285 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 9 - Stage 2: Dalam & Luar
+ * Kosakata: 里 (lǐ), 外边 (wàibian)
+ */
 
 val bab9Stage2Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (前 -> depan)
     Exercise(
         id = "u9_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "前",
-        targetPinyin = "qián",
-        targetTranslation = "depan",
-        correctAnswer = "depan",
-        audioToSpeak = "前",
+        targetHanzi = "里",
+        targetPinyin = "lǐ",
+        targetTranslation = "dalam",
+        correctAnswer = "dalam",
+        audioToSpeak = "里",
         pictureOptions = listOf(
-            PictureOption("u9_s2_p1_opt1", "depan", "", R.drawable.art_pos_front, true),
-            PictureOption("u9_s2_p1_opt2", "belakang", "", R.drawable.ic_pos_back, false),
-            PictureOption("u9_s2_p1_opt3", "atas", "", R.drawable.art_pos_up, false),
-            PictureOption("u9_s2_p1_opt4", "bawah", "", R.drawable.art_pos_down, false)
+            PictureOption("u9_s2_p1_p1_1", "dalam", "", R.drawable.art_pos_in, true),
+            PictureOption("u9_s2_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u9_s2_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u9_s2_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Dia ada di depan saya.)
     Exercise(
         id = "u9_s2_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Dia ada di depan saya.",
-        targetHanzi = "他 在 我 前面。",
-        targetPinyin = "Tā zài wǒ qiánmiàn.",
-        wordChips = listOf("他:tā", "在:zài", "我:wǒ", "前面:qiánmiàn", "后面:hòumiàn", "你:nǐ"),
-        correctAnswer = "他,在,我,前面",
-        audioToSpeak = "他在我前面。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "外边",
+        targetPinyin = "wàibian",
+        targetTranslation = "luar",
+        correctAnswer = "luar",
+        audioToSpeak = "外边",
+        pictureOptions = listOf(
+            PictureOption("u9_s2_p1_p2_1", "luar", "", R.drawable.art_pos_out, true),
+            PictureOption("u9_s2_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u9_s2_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u9_s2_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Arah Depan)
     Exercise(
         id = "u9_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u9_s2_p1_m1", "前", "qián", "depan"),
-            MatchPairItem("u9_s2_p1_m2", "前面", "qiánmiàn", "di depan"),
-            MatchPairItem("u9_s2_p1_m3", "在我前面", "zài wǒ qiánmiàn", "di depanku"),
-            MatchPairItem("u9_s2_p1_m4", "向前", "xiàng qián", "ke depan")
+            MatchPairItem("u9_s2_p1_q3_1", "里", "lǐ", "dalam"),
+            MatchPairItem("u9_s2_p1_q3_2", "外边", "wàibian", "luar"),
+            MatchPairItem("u9_s2_p1_q3_3", "上", "shàng", "atas"),
+            MatchPairItem("u9_s2_p1_q3_4", "下", "xià", "bawah")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (depan -> qián)
     Exercise(
         id = "u9_s2_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "depan",
-        sentenceWithBlank = "前 (________)",
-        targetHanzi = "前",
-        targetPinyin = "qián",
-        correctAnswer = "qian",
-        keyboardKeys = listOf("q", "i", "a", "n", "e", "o", "u", "b", "d", "g", "h"),
-        audioToSpeak = "前"
+        targetTranslation = "dalam",
+        sentenceWithBlank = "里 (________)",
+        targetHanzi = "里",
+        targetPinyin = "lǐ",
+        correctAnswer = "li",
+        keyboardKeys = listOf("l", "i", "a", "e", "o", "u", "b", "d", "g", "h", "j", "m"),
+        audioToSpeak = "里"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u9_s2_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Stasiun kereta tepat di depan.",
-        targetHanzi = "火车站 在 前面。",
-        targetPinyin = "Huǒchēzhàn zài qiánmiàn.",
-        wordChips = listOf("火车站:huǒchēzhàn", "在:zài", "前面:qiánmiàn", "后面:hòumiàn", "学校:xuéxiào"),
-        correctAnswer = "火车站,在,前面",
-        illustrationRes = 0,
-        audioToSpeak = "火车站 heritage di 前面。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "luar",
+        sentenceWithBlank = "外边 (________)",
+        targetHanzi = "外边",
+        targetPinyin = "wàibian",
+        correctAnswer = "waibian",
+        keyboardKeys = listOf("w", "a", "i", "b", "n", "e", "o", "u", "d", "g", "h", "j"),
+        audioToSpeak = "外边"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u9_s2_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "商店 就 在 前面。",
-        targetPinyin = "Shāngdiàn jiù zài qiánmiàn.",
-        targetTranslation = "Toko tepat ada di depan.",
-        correctAnswer = "Shāngdiàn jiù zài qiánmiàn.\n商店 就 在 前面。",
+        targetHanzi = "水 在 杯子 里",
+        targetPinyin = "Shuǐ zài bēizi lǐ",
+        targetTranslation = "Air ada di dalam gelas.",
         options = listOf(
-            "Shāngdiàn jiù zài qiánmiàn.\n商店 就 在 前面。",
-            "Shāngdiàn jiù zài hòumiàn.\n商店 就 在 后面。",
-            "Fàndiàn jiù zài qiánmiàn.\n饭店 就 在 前面。"
+            "Air ada di dalam gelas.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "商店就在前面。"
+        correctAnswer = "Air ada di dalam gelas.",
+        audioToSpeak = "水在杯子里。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (前面 -> di depan)
     Exercise(
         id = "u9_s2_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "前面",
-        targetPinyin = "qiánmiàn",
-        targetTranslation = "di depan",
-        correctAnswer = "di depan",
-        audioToSpeak = "前面",
-        pictureOptions = listOf(
-            PictureOption("u9_s2_p1_opt7_1", "di depan", "", R.drawable.art_pos_front, true),
-            PictureOption("u9_s2_p1_opt7_2", "di belakang", "", R.drawable.ic_pos_back, false),
-            PictureOption("u9_s2_p1_opt7_3", "di dalam", "", R.drawable.art_pos_in, false),
-            PictureOption("u9_s2_p1_opt7_4", "di luar", "", R.drawable.art_pos_out, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "外边 正在 下雨 呢",
+        targetPinyin = "Wàibian zhèngzài xiàyǔ ne",
+        targetTranslation = "Di luar sedang turun hujan.",
+        options = listOf(
+            "Di luar sedang turun hujan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Di luar sedang turun hujan.",
+        audioToSpeak = "外边正在下雨呢。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (di depan -> qiánmiàn)
     Exercise(
         id = "u9_s2_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "di depan",
-        sentenceWithBlank = "前面 (________)",
-        targetHanzi = "前面",
-        targetPinyin = "qiánmiàn",
-        correctAnswer = "qianmian",
-        keyboardKeys = listOf("q", "i", "a", "n", "m", "e", "o", "u", "b", "d", "g"),
-        audioToSpeak = "前面"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "水 在 杯子 里",
+        targetPinyin = "Shuǐ zài bēizi lǐ",
+        targetTranslation = "Air ada di dalam gelas.",
+        sentenceWithBlank = "Air ada di dalam gelas. (arti 里 = ________)",
+        options = listOf("dalam", "atas", "bawah", "luar"),
+        correctAnswer = "dalam",
+        audioToSpeak = "水在杯子里。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Guru ada di depan kelas.)
     Exercise(
         id = "u9_s2_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Guru ada di depan.",
-        targetHanzi = "老师 在 前面。",
-        targetPinyin = "Lǎoshī zài qiánmiàn.",
-        wordChips = listOf("老师:lǎoshī", "在:zài", "前面:qiánmiàn", "后面:hòumiàn", "学生:xuéshēng"),
-        correctAnswer = "老师,在,前面",
-        audioToSpeak = "老师在前面。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Air ada di dalam gelas.",
+        targetHanzi = "水 在 杯子 里",
+        targetPinyin = "Shuǐ zài bēizi lǐ",
+        wordChips = listOf("水:Shuǐ", "在:zài", "杯子:bēizi", "里:lǐ"),
+        correctAnswer = "水,在,杯子,里",
+        illustrationRes = 0,
+        audioToSpeak = "水在杯子里。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Depan)
     Exercise(
-        id = "u9_s2_p1_m10_1",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u9_s2_p1_m10_1", "前", "qián", "depan"),
-            MatchPairItem("u9_s2_p1_m10_2", "前面", "qiánmiàn", "di depan"),
-            MatchPairItem("u9_s2_p1_m10_3", "在前面", "zài qiánmiàn", "ada di depan"),
-            MatchPairItem("u9_s2_p1_m10_4", "前面的人", "qiánmiàn de rén", "orang di depan")
-        )
+        id = "u9_s2_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Di luar sedang turun hujan.",
+        targetHanzi = "外边 正在 下雨 呢",
+        targetPinyin = "Wàibian zhèngzài xiàyǔ ne",
+        wordChips = listOf("外边:Wàibian", "正在:zhèngzài", "下雨:xiàyǔ", "呢:ne"),
+        correctAnswer = "外边,正在,下雨,呢",
+        audioToSpeak = "外边正在下雨呢。"
     )
 )
 
 val bab9Stage2Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (后 -> belakang)
     Exercise(
         id = "u9_s2_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "后",
-        targetPinyin = "hòu",
-        targetTranslation = "belakang",
-        correctAnswer = "belakang",
-        audioToSpeak = "后",
+        targetHanzi = "里",
+        targetPinyin = "lǐ",
+        targetTranslation = "dalam",
+        correctAnswer = "dalam",
+        audioToSpeak = "里",
         pictureOptions = listOf(
-            PictureOption("u9_s2_p2_opt1", "belakang", "", R.drawable.ic_pos_back, true),
-            PictureOption("u9_s2_p2_opt2", "depan", "", R.drawable.art_pos_front, false),
-            PictureOption("u9_s2_p2_opt3", "atas", "", R.drawable.art_pos_up, false),
-            PictureOption("u9_s2_p2_opt4", "bawah", "", R.drawable.art_pos_down, false)
+            PictureOption("u9_s2_p2_p1_1", "dalam", "", R.drawable.art_pos_in, true),
+            PictureOption("u9_s2_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u9_s2_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u9_s2_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Dia ada di belakang saya.)
     Exercise(
         id = "u9_s2_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Dia ada di belakang saya.",
-        targetHanzi = "他 在 我 后面。",
-        targetPinyin = "Tā zài wǒ hòumiàn.",
-        wordChips = listOf("他:tā", "在:zài", "我:wǒ", "后面:hòumiàn", "前面:qiánmiàn", "你:nǐ"),
-        correctAnswer = "他,在,我,后面",
-        audioToSpeak = "他在我后面。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "外边",
+        targetPinyin = "wàibian",
+        targetTranslation = "luar",
+        correctAnswer = "luar",
+        audioToSpeak = "外边",
+        pictureOptions = listOf(
+            PictureOption("u9_s2_p2_p2_1", "luar", "", R.drawable.art_pos_out, true),
+            PictureOption("u9_s2_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u9_s2_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u9_s2_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Arah Belakang)
     Exercise(
         id = "u9_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u9_s2_p2_m1", "后", "hòu", "belakang"),
-            MatchPairItem("u9_s2_p2_m2", "后面", "hòumiàn", "di belakang"),
-            MatchPairItem("u9_s2_p2_m3", "在我后面", "zài wǒ hòumiàn", "di belakangku"),
-            MatchPairItem("u9_s2_p2_m4", "向后", "xiàng hòu", "ke belakang")
+            MatchPairItem("u9_s2_p2_q3_1", "里", "lǐ", "dalam"),
+            MatchPairItem("u9_s2_p2_q3_2", "外边", "wàibian", "luar"),
+            MatchPairItem("u9_s2_p2_q3_3", "上", "shàng", "atas"),
+            MatchPairItem("u9_s2_p2_q3_4", "下", "xià", "bawah")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (belakang -> hòu)
     Exercise(
         id = "u9_s2_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "belakang",
-        sentenceWithBlank = "后 (________)",
-        targetHanzi = "后",
-        targetPinyin = "hòu",
-        correctAnswer = "hou",
-        keyboardKeys = listOf("h", "o", "u", "a", "e", "i", "b", "d", "g", "j", "l"),
-        audioToSpeak = "后"
+        targetTranslation = "dalam",
+        sentenceWithBlank = "里 (________)",
+        targetHanzi = "里",
+        targetPinyin = "lǐ",
+        correctAnswer = "li",
+        keyboardKeys = listOf("l", "i", "a", "e", "o", "u", "b", "d", "g", "h", "j", "m"),
+        audioToSpeak = "里"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u9_s2_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Sekolah ada di belakang toko.",
-        targetHanzi = "学校 在 商店 后面。",
-        targetPinyin = "Xuéxiào zài shāngdiàn hòumiàn.",
-        wordChips = listOf("学校:xuéxiào", "在:zài", "商店:shāngdiàn", "后面:hòumiàn", "前面:qiánmiàn"),
-        correctAnswer = "学校,在,商店,后面",
-        illustrationRes = 0,
-        audioToSpeak = "学校在商店后面。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "luar",
+        sentenceWithBlank = "外边 (________)",
+        targetHanzi = "外边",
+        targetPinyin = "wàibian",
+        correctAnswer = "waibian",
+        keyboardKeys = listOf("w", "a", "i", "b", "n", "e", "o", "u", "d", "g", "h", "j"),
+        audioToSpeak = "外边"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u9_s2_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "他 在 学校 后面。",
-        targetPinyin = "Tā zài xuéxiào hòumiàn.",
-        targetTranslation = "Dia ada di belakang sekolah.",
-        correctAnswer = "Tā zài xuéxiào hòumiàn.\n他 在 学校 后面。",
+        targetHanzi = "书包 里有 两 本 汉语 书",
+        targetPinyin = "Shūbāo lǐyǒu liǎng běn Hànyǔ shū",
+        targetTranslation = "Di dalam tas ada dua buku bahasa Mandarin.",
         options = listOf(
-            "Tā zài xuéxiào hòumiàn.\n他 在 学校 后面。",
-            "Tā zài xuéxiào qiánmiàn.\n他 在 学校 前面。",
-            "Wǒ zài xuéxiào hòumiàn.\n我 在 学校 后面。"
+            "Di dalam tas ada dua buku bahasa Mandarin.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "他在学校后面。"
+        correctAnswer = "Di dalam tas ada dua buku bahasa Mandarin.",
+        audioToSpeak = "书包里有两本汉语书。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (后面 -> di belakang)
     Exercise(
         id = "u9_s2_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "后面",
-        targetPinyin = "hòumiàn",
-        targetTranslation = "di belakang",
-        correctAnswer = "di belakang",
-        audioToSpeak = "后面",
-        pictureOptions = listOf(
-            PictureOption("u9_s2_p2_opt7_1", "di belakang", "", R.drawable.ic_pos_back, true),
-            PictureOption("u9_s2_p2_opt7_2", "di depan", "", R.drawable.art_pos_front, false),
-            PictureOption("u9_s2_p2_opt7_3", "di samping", "", R.drawable.art_pos_left, false),
-            PictureOption("u9_s2_p2_opt7_4", "di atas", "", R.drawable.art_pos_up, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "外边 风大 快进 屋 里 吧",
+        targetPinyin = "Wàibian fēngdà kuàijìn wū lǐ ba",
+        targetTranslation = "Di luar angin kencang, cepat masuk ke dalam rumah ya.",
+        options = listOf(
+            "Di luar angin kencang, cepat masuk ke dalam rumah ya.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Di luar angin kencang, cepat masuk ke dalam rumah ya.",
+        audioToSpeak = "外边风大快进屋里吧。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (di belakang -> hòumiàn)
     Exercise(
         id = "u9_s2_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "di belakang",
-        sentenceWithBlank = "后面 (________)",
-        targetHanzi = "后面",
-        targetPinyin = "hòumiàn",
-        correctAnswer = "houmian",
-        keyboardKeys = listOf("h", "o", "u", "m", "i", "a", "n", "e", "b", "d", "g"),
-        audioToSpeak = "后面"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "书包 里有 两 本 汉语 书",
+        targetPinyin = "Shūbāo lǐyǒu liǎng běn Hànyǔ shū",
+        targetTranslation = "Di dalam tas ada dua buku bahasa Mandarin.",
+        sentenceWithBlank = "Di dalam tas ada dua buku bahasa Mandarin. (arti 里 = ________)",
+        options = listOf("dalam", "atas", "bawah", "luar"),
+        correctAnswer = "dalam",
+        audioToSpeak = "书包里有两本汉语书。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Mobil ada di belakang rumah.)
     Exercise(
         id = "u9_s2_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Mobil ada di belakang rumah.",
-        targetHanzi = "车 在 家 后面。",
-        targetPinyin = "Chē zài jiā hòumiàn.",
-        wordChips = listOf("车:chē", "在:zài", "家:jiā", "后面:hòumiàn", "前面:qiánmiàn", "学校:xuéxiào"),
-        correctAnswer = "车,在,家,后面",
-        audioToSpeak = "车在家后面。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Di dalam tas ada dua buku bahasa Mandarin.",
+        targetHanzi = "书包 里有 两 本 汉语 书",
+        targetPinyin = "Shūbāo lǐyǒu liǎng běn Hànyǔ shū",
+        wordChips = listOf("书包:Shūbāo", "里有:lǐyǒu", "两:liǎng", "本:běn", "汉语:Hànyǔ", "书:shū"),
+        correctAnswer = "书包,里有,两,本,汉语,书",
+        illustrationRes = 0,
+        audioToSpeak = "书包里有两本汉语书。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Depan & Belakang)
     Exercise(
-        id = "u9_s2_p2_m10_1",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u9_s2_p2_m10_1", "前", "qián", "depan"),
-            MatchPairItem("u9_s2_p2_m10_2", "后", "hòu", "belakang"),
-            MatchPairItem("u9_s2_p2_m10_3", "前面", "qiánmiàn", "di depan"),
-            MatchPairItem("u9_s2_p2_m10_4", "后面", "hòumiàn", "di belakang")
-        )
+        id = "u9_s2_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Di luar angin kencang, cepat masuk ke dalam rumah ya.",
+        targetHanzi = "外边 风大 快进 屋 里 吧",
+        targetPinyin = "Wàibian fēngdà kuàijìn wū lǐ ba",
+        wordChips = listOf("外边:Wàibian", "风大:fēngdà", "快进:kuàijìn", "屋:wū", "里:lǐ", "吧:ba"),
+        correctAnswer = "外边,风大,快进,屋,里,吧",
+        audioToSpeak = "外边风大快进屋里吧。"
     )
 )

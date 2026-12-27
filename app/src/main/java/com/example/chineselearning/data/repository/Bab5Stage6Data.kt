@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 5 - Stage 6: Sarapan, Makan Siang & Malam
+ * Kosakata: 早饭 (zǎofàn), 午饭 (wǔfàn), 晚饭 (wǎnfàn)
+ */
+
+val bab5Stage6Part1Exercises = listOf(
+    Exercise(
+        id = "u5_s6_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "早饭",
+        targetPinyin = "zǎofàn",
+        targetTranslation = "sarapan",
+        correctAnswer = "sarapan",
+        audioToSpeak = "早饭",
+        pictureOptions = listOf(
+            PictureOption("u5_s6_p1_p1_1", "sarapan", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u5_s6_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u5_s6_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u5_s6_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u5_s6_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "午饭",
+        targetPinyin = "wǔfàn",
+        targetTranslation = "makan siang",
+        correctAnswer = "makan siang",
+        audioToSpeak = "午饭",
+        pictureOptions = listOf(
+            PictureOption("u5_s6_p1_p2_1", "makan siang", "", R.drawable.art_action_eat, true),
+            PictureOption("u5_s6_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u5_s6_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u5_s6_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u5_s6_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u5_s6_p1_q3_1", "早饭", "zǎofàn", "sarapan"),
+            MatchPairItem("u5_s6_p1_q3_2", "午饭", "wǔfàn", "makan siang"),
+            MatchPairItem("u5_s6_p1_q3_3", "早上", "zǎoshang", "pagi hari"),
+            MatchPairItem("u5_s6_p1_q3_4", "早", "zǎo", "pagi / awal")
+        )
+    ),
+    Exercise(
+        id = "u5_s6_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "sarapan",
+        sentenceWithBlank = "早饭 (________)",
+        targetHanzi = "早饭",
+        targetPinyin = "zǎofàn",
+        correctAnswer = "zaofan",
+        keyboardKeys = listOf("z", "a", "o", "f", "n", "e", "i", "u", "b", "d", "g", "h"),
+        audioToSpeak = "早饭"
+    ),
+    Exercise(
+        id = "u5_s6_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "makan siang",
+        sentenceWithBlank = "午饭 (________)",
+        targetHanzi = "午饭",
+        targetPinyin = "wǔfàn",
+        correctAnswer = "wufan",
+        keyboardKeys = listOf("w", "u", "f", "a", "n", "e", "i", "o", "b", "d", "g", "h"),
+        audioToSpeak = "午饭"
+    ),
+    Exercise(
+        id = "u5_s6_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "你 吃 早饭 了 吗",
+        targetPinyin = "Nǐ chī zǎofàn le ma",
+        targetTranslation = "Kamu sudah sarapan?",
+        options = listOf(
+            "Kamu sudah sarapan?",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Kamu sudah sarapan?",
+        audioToSpeak = "你吃早饭了吗。"
+    ),
+    Exercise(
+        id = "u5_s6_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "晚饭 我 在 家 吃",
+        targetPinyin = "Wǎnfàn wǒ zài jiā chī",
+        targetTranslation = "Makan malam saya makan di rumah.",
+        options = listOf(
+            "Makan malam saya makan di rumah.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Makan malam saya makan di rumah.",
+        audioToSpeak = "晚饭我在家吃。"
+    ),
+    Exercise(
+        id = "u5_s6_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "你 吃 早饭 了 吗",
+        targetPinyin = "Nǐ chī zǎofàn le ma",
+        targetTranslation = "Kamu sudah sarapan?",
+        sentenceWithBlank = "Kamu sudah sarapan? (arti 早饭 = ________)",
+        options = listOf("sarapan", "pagi hari", "pagi", "pagi menjelang siang"),
+        correctAnswer = "sarapan",
+        audioToSpeak = "你吃早饭了吗。"
+    ),
+    Exercise(
+        id = "u5_s6_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Kamu sudah sarapan?",
+        targetHanzi = "你 吃 早饭 了 吗",
+        targetPinyin = "Nǐ chī zǎofàn le ma",
+        wordChips = listOf("你:Nǐ", "吃:chī", "早饭:zǎofàn", "了:le", "吗:ma"),
+        correctAnswer = "你,吃,早饭,了,吗",
+        illustrationRes = 0,
+        audioToSpeak = "你吃早饭了吗。"
+    ),
+    Exercise(
+        id = "u5_s6_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Makan malam saya makan di rumah.",
+        targetHanzi = "晚饭 我 在 家 吃",
+        targetPinyin = "Wǎnfàn wǒ zài jiā chī",
+        wordChips = listOf("晚饭:Wǎnfàn", "我:wǒ", "在:zài", "家:jiā", "吃:chī"),
+        correctAnswer = "晚饭,我,在,家,吃",
+        audioToSpeak = "晚饭我在家吃。"
+    )
+)
+
+val bab5Stage6Part2Exercises = listOf(
+    Exercise(
+        id = "u5_s6_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "午饭",
+        targetPinyin = "wǔfàn",
+        targetTranslation = "makan siang",
+        correctAnswer = "makan siang",
+        audioToSpeak = "午饭",
+        pictureOptions = listOf(
+            PictureOption("u5_s6_p2_p1_1", "makan siang", "", R.drawable.art_action_eat, true),
+            PictureOption("u5_s6_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u5_s6_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u5_s6_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u5_s6_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "晚饭",
+        targetPinyin = "wǎnfàn",
+        targetTranslation = "makan malam",
+        correctAnswer = "makan malam",
+        audioToSpeak = "晚饭",
+        pictureOptions = listOf(
+            PictureOption("u5_s6_p2_p2_1", "makan malam", "", R.drawable.art_action_eat, true),
+            PictureOption("u5_s6_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u5_s6_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u5_s6_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u5_s6_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u5_s6_p2_q3_1", "午饭", "wǔfàn", "makan siang"),
+            MatchPairItem("u5_s6_p2_q3_2", "晚饭", "wǎnfàn", "makan malam"),
+            MatchPairItem("u5_s6_p2_q3_3", "早上", "zǎoshang", "pagi hari"),
+            MatchPairItem("u5_s6_p2_q3_4", "早", "zǎo", "pagi / awal")
+        )
+    ),
+    Exercise(
+        id = "u5_s6_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "makan siang",
+        sentenceWithBlank = "午饭 (________)",
+        targetHanzi = "午饭",
+        targetPinyin = "wǔfàn",
+        correctAnswer = "wufan",
+        keyboardKeys = listOf("w", "u", "f", "a", "n", "e", "i", "o", "b", "d", "g", "h"),
+        audioToSpeak = "午饭"
+    ),
+    Exercise(
+        id = "u5_s6_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "makan malam",
+        sentenceWithBlank = "晚饭 (________)",
+        targetHanzi = "晚饭",
+        targetPinyin = "wǎnfàn",
+        correctAnswer = "wanfan",
+        keyboardKeys = listOf("w", "a", "n", "f", "e", "i", "o", "u", "b", "d", "g", "h"),
+        audioToSpeak = "晚饭"
+    ),
+    Exercise(
+        id = "u5_s6_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "中午 我和 同学 一起 吃 午饭",
+        targetPinyin = "Zhōngwǔ wǒhé tóngxué yìqǐ chī wǔfàn",
+        targetTranslation = "Siang ini saya makan siang bersama teman sekelas.",
+        options = listOf(
+            "Siang ini saya makan siang bersama teman sekelas.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Siang ini saya makan siang bersama teman sekelas.",
+        audioToSpeak = "中午我和同学一起吃午饭。"
+    ),
+    Exercise(
+        id = "u5_s6_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "早饭吃 面包 喝 牛奶 很 方便",
+        targetPinyin = "Zǎofànchī miànbāo hē niúnǎi hěn fāngbiàn",
+        targetTranslation = "Sarapan makan roti dan minum susu sangat praktis.",
+        options = listOf(
+            "Sarapan makan roti dan minum susu sangat praktis.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Sarapan makan roti dan minum susu sangat praktis.",
+        audioToSpeak = "早饭吃面包喝牛奶很方便。"
+    ),
+    Exercise(
+        id = "u5_s6_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "中午 我和 同学 一起 吃 午饭",
+        targetPinyin = "Zhōngwǔ wǒhé tóngxué yìqǐ chī wǔfàn",
+        targetTranslation = "Siang ini saya makan siang bersama teman sekelas.",
+        sentenceWithBlank = "Siang ini saya makan siang bersama teman sekelas. (arti 午饭 = ________)",
+        options = listOf("makan siang", "pagi hari", "pagi", "pagi menjelang siang"),
+        correctAnswer = "makan siang",
+        audioToSpeak = "中午我和同学一起吃午饭。"
+    ),
+    Exercise(
+        id = "u5_s6_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Siang ini saya makan siang bersama teman sekelas.",
+        targetHanzi = "中午 我和 同学 一起 吃 午饭",
+        targetPinyin = "Zhōngwǔ wǒhé tóngxué yìqǐ chī wǔfàn",
+        wordChips = listOf("中午:Zhōngwǔ", "我和:wǒhé", "同学:tóngxué", "一起:yìqǐ", "吃:chī", "午饭:wǔfàn"),
+        correctAnswer = "中午,我和,同学,一起,吃,午饭",
+        illustrationRes = 0,
+        audioToSpeak = "中午我和同学一起吃午饭。"
+    ),
+    Exercise(
+        id = "u5_s6_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Sarapan makan roti dan minum susu sangat praktis.",
+        targetHanzi = "早饭吃 面包 喝 牛奶 很 方便",
+        targetPinyin = "Zǎofànchī miànbāo hē niúnǎi hěn fāngbiàn",
+        wordChips = listOf("早饭吃:Zǎofànchī", "面包:miànbāo", "喝:hē", "牛奶:niúnǎi", "很:hěn", "方便:fāngbiàn"),
+        correctAnswer = "早饭吃,面包,喝,牛奶,很,方便",
+        audioToSpeak = "早饭吃面包喝牛奶很方便。"
+    )
+)

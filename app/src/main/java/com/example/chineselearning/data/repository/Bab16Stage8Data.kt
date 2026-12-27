@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 16 - Stage 8: Juga, Bagaimana & Sampai Jumpa
+ * Kosakata: 也 (yě), 怎么 (zěnme), 再见 (zàijiàn)
+ */
+
+val bab16Stage8Part1Exercises = listOf(
+    Exercise(
+        id = "u16_s8_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "也",
+        targetPinyin = "yě",
+        targetTranslation = "juga",
+        correctAnswer = "juga",
+        audioToSpeak = "也",
+        pictureOptions = listOf(
+            PictureOption("u16_s8_p1_p1_1", "juga", "", R.drawable.art_edu_study, true),
+            PictureOption("u16_s8_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u16_s8_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u16_s8_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u16_s8_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "怎么",
+        targetPinyin = "zěnme",
+        targetTranslation = "bagaimana",
+        correctAnswer = "bagaimana",
+        audioToSpeak = "怎么",
+        pictureOptions = listOf(
+            PictureOption("u16_s8_p1_p2_1", "bagaimana", "", R.drawable.art_tour_travel, true),
+            PictureOption("u16_s8_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u16_s8_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u16_s8_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u16_s8_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u16_s8_p1_q3_1", "也", "yě", "juga"),
+            MatchPairItem("u16_s8_p1_q3_2", "怎么", "zěnme", "bagaimana"),
+            MatchPairItem("u16_s8_p1_q3_3", "生病", "shēngbìng", "sakit"),
+            MatchPairItem("u16_s8_p1_q3_4", "看病", "kànbìng", "berobat / periksa dokter")
+        )
+    ),
+    Exercise(
+        id = "u16_s8_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "juga",
+        sentenceWithBlank = "也 (________)",
+        targetHanzi = "也",
+        targetPinyin = "yě",
+        correctAnswer = "ye",
+        keyboardKeys = listOf("y", "e", "a", "i", "o", "u", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "也"
+    ),
+    Exercise(
+        id = "u16_s8_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "bagaimana",
+        sentenceWithBlank = "怎么 (________)",
+        targetHanzi = "怎么",
+        targetPinyin = "zěnme",
+        correctAnswer = "zenme",
+        keyboardKeys = listOf("z", "e", "n", "m", "a", "i", "o", "u", "b", "d", "g", "h"),
+        audioToSpeak = "怎么"
+    ),
+    Exercise(
+        id = "u16_s8_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我 也 想 去 看",
+        targetPinyin = "Wǒ yě xiǎng qù kàn",
+        targetTranslation = "Saya juga ingin pergi melihat.",
+        options = listOf(
+            "Saya juga ingin pergi melihat.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saya juga ingin pergi melihat.",
+        audioToSpeak = "我也想去看。"
+    ),
+    Exercise(
+        id = "u16_s8_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这个 汉字 怎么 写",
+        targetPinyin = "Zhège Hànzì zěnme xiě",
+        targetTranslation = "Aksara Hanzi ini bagaimana cara menulisnya?",
+        options = listOf(
+            "Aksara Hanzi ini bagaimana cara menulisnya?",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Aksara Hanzi ini bagaimana cara menulisnya?",
+        audioToSpeak = "这个汉字怎么写。"
+    ),
+    Exercise(
+        id = "u16_s8_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "我 也 想 去 看",
+        targetPinyin = "Wǒ yě xiǎng qù kàn",
+        targetTranslation = "Saya juga ingin pergi melihat.",
+        sentenceWithBlank = "Saya juga ingin pergi melihat. (arti 也 = ________)",
+        options = listOf("juga", "sakit", "berobat", "rumah sakit"),
+        correctAnswer = "juga",
+        audioToSpeak = "我也想去看。"
+    ),
+    Exercise(
+        id = "u16_s8_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Saya juga ingin pergi melihat.",
+        targetHanzi = "我 也 想 去 看",
+        targetPinyin = "Wǒ yě xiǎng qù kàn",
+        wordChips = listOf("我:Wǒ", "也:yě", "想:xiǎng", "去:qù", "看:kàn"),
+        correctAnswer = "我,也,想,去,看",
+        illustrationRes = 0,
+        audioToSpeak = "我也想去看。"
+    ),
+    Exercise(
+        id = "u16_s8_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Aksara Hanzi ini bagaimana cara menulisnya?",
+        targetHanzi = "这个 汉字 怎么 写",
+        targetPinyin = "Zhège Hànzì zěnme xiě",
+        wordChips = listOf("这个:Zhège", "汉字:Hànzì", "怎么:zěnme", "写:xiě"),
+        correctAnswer = "这个,汉字,怎么,写",
+        audioToSpeak = "这个汉字怎么写。"
+    )
+)
+
+val bab16Stage8Part2Exercises = listOf(
+    Exercise(
+        id = "u16_s8_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "怎么",
+        targetPinyin = "zěnme",
+        targetTranslation = "bagaimana",
+        correctAnswer = "bagaimana",
+        audioToSpeak = "怎么",
+        pictureOptions = listOf(
+            PictureOption("u16_s8_p2_p1_1", "bagaimana", "", R.drawable.art_two_friends, true),
+            PictureOption("u16_s8_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u16_s8_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u16_s8_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u16_s8_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "再见",
+        targetPinyin = "zàijiàn",
+        targetTranslation = "sampai jumpa",
+        correctAnswer = "sampai jumpa",
+        audioToSpeak = "再见",
+        pictureOptions = listOf(
+            PictureOption("u16_s8_p2_p2_1", "sampai jumpa", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u16_s8_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u16_s8_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u16_s8_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u16_s8_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u16_s8_p2_q3_1", "怎么", "zěnme", "bagaimana"),
+            MatchPairItem("u16_s8_p2_q3_2", "再见", "zàijiàn", "sampai jumpa"),
+            MatchPairItem("u16_s8_p2_q3_3", "生病", "shēngbìng", "sakit"),
+            MatchPairItem("u16_s8_p2_q3_4", "看病", "kànbìng", "berobat / periksa dokter")
+        )
+    ),
+    Exercise(
+        id = "u16_s8_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "bagaimana",
+        sentenceWithBlank = "怎么 (________)",
+        targetHanzi = "怎么",
+        targetPinyin = "zěnme",
+        correctAnswer = "zenme",
+        keyboardKeys = listOf("z", "e", "n", "m", "a", "i", "o", "u", "b", "d", "g", "h"),
+        audioToSpeak = "怎么"
+    ),
+    Exercise(
+        id = "u16_s8_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "sampai jumpa",
+        sentenceWithBlank = "再见 (________)",
+        targetHanzi = "再见",
+        targetPinyin = "zàijiàn",
+        correctAnswer = "zaijian",
+        keyboardKeys = listOf("z", "a", "i", "j", "n", "e", "o", "u", "b", "d", "g", "h"),
+        audioToSpeak = "再见"
+    ),
+    Exercise(
+        id = "u16_s8_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "你怎么 了 脸色 看起来 有点儿 累",
+        targetPinyin = "Nǐzěnme le liǎnsè kànqǐlái yǒudiǎnr lèi",
+        targetTranslation = "Kamu kenapa, wajahmu kelihatan agak lelah?",
+        options = listOf(
+            "Kamu kenapa, wajahmu kelihatan agak lelah?",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Kamu kenapa, wajahmu kelihatan agak lelah?",
+        audioToSpeak = "你怎么了脸色看起来有点儿累。"
+    ),
+    Exercise(
+        id = "u16_s8_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "恭喜 完成 第一级 我们 下级 再见",
+        targetPinyin = "Gōngxǐ wánchéng dìyījí wǒmen xiàjí zàijiàn",
+        targetTranslation = "Selamat menuntaskan HSK 1, sampai jumpa di level berikutnya!",
+        options = listOf(
+            "Selamat menuntaskan HSK 1, sampai jumpa di level berikutnya!",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Selamat menuntaskan HSK 1, sampai jumpa di level berikutnya!",
+        audioToSpeak = "恭喜完成第一级我们下级再见。"
+    ),
+    Exercise(
+        id = "u16_s8_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "你怎么 了 脸色 看起来 有点儿 累",
+        targetPinyin = "Nǐzěnme le liǎnsè kànqǐlái yǒudiǎnr lèi",
+        targetTranslation = "Kamu kenapa, wajahmu kelihatan agak lelah?",
+        sentenceWithBlank = "Kamu kenapa, wajahmu kelihatan agak lelah? (arti 怎么 = ________)",
+        options = listOf("bagaimana", "sakit", "berobat", "rumah sakit"),
+        correctAnswer = "bagaimana",
+        audioToSpeak = "你怎么了脸色看起来有点儿累。"
+    ),
+    Exercise(
+        id = "u16_s8_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Kamu kenapa, wajahmu kelihatan agak lelah?",
+        targetHanzi = "你怎么 了 脸色 看起来 有点儿 累",
+        targetPinyin = "Nǐzěnme le liǎnsè kànqǐlái yǒudiǎnr lèi",
+        wordChips = listOf("你怎么:Nǐzěnme", "了:le", "脸色:liǎnsè", "看起来:kànqǐlái", "有点儿:yǒudiǎnr", "累:lèi"),
+        correctAnswer = "你怎么,了,脸色,看起来,有点儿,累",
+        illustrationRes = 0,
+        audioToSpeak = "你怎么了脸色看起来有点儿累。"
+    ),
+    Exercise(
+        id = "u16_s8_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Selamat menuntaskan HSK 1, sampai jumpa di level berikutnya!",
+        targetHanzi = "恭喜 完成 第一级 我们 下级 再见",
+        targetPinyin = "Gōngxǐ wánchéng dìyījí wǒmen xiàjí zàijiàn",
+        wordChips = listOf("恭喜:Gōngxǐ", "完成:wánchéng", "第一级:dìyījí", "我们:wǒmen", "下级:xiàjí", "再见:zàijiàn"),
+        correctAnswer = "恭喜,完成,第一级,我们,下级,再见",
+        audioToSpeak = "恭喜完成第一级我们下级再见。"
+    )
+)

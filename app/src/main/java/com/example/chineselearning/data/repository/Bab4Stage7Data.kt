@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 4 - Stage 7: Waktu, Saat & Menit
+ * Kosakata: 时间 (shíjiān), 时候 (shíhou), 分钟 (fēnzhōng)
+ */
+
+val bab4Stage7Part1Exercises = listOf(
+    Exercise(
+        id = "u4_s7_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "时间",
+        targetPinyin = "shíjiān",
+        targetTranslation = "waktu",
+        correctAnswer = "waktu",
+        audioToSpeak = "时间",
+        pictureOptions = listOf(
+            PictureOption("u4_s7_p1_p1_1", "waktu", "", R.drawable.art_time_clock, true),
+            PictureOption("u4_s7_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u4_s7_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u4_s7_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u4_s7_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "时候",
+        targetPinyin = "shíhou",
+        targetTranslation = "ketika / saat",
+        correctAnswer = "ketika / saat",
+        audioToSpeak = "时候",
+        pictureOptions = listOf(
+            PictureOption("u4_s7_p1_p2_1", "ketika / saat", "", R.drawable.art_edu_study, true),
+            PictureOption("u4_s7_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u4_s7_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u4_s7_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u4_s7_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u4_s7_p1_q3_1", "时间", "shíjiān", "waktu"),
+            MatchPairItem("u4_s7_p1_q3_2", "时候", "shíhou", "ketika / saat"),
+            MatchPairItem("u4_s7_p1_q3_3", "今天", "jīntiān", "hari ini"),
+            MatchPairItem("u4_s7_p1_q3_4", "明天", "míngtiān", "besok")
+        )
+    ),
+    Exercise(
+        id = "u4_s7_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "waktu",
+        sentenceWithBlank = "时间 (________)",
+        targetHanzi = "时间",
+        targetPinyin = "shíjiān",
+        correctAnswer = "shijian",
+        keyboardKeys = listOf("s", "h", "i", "j", "a", "n", "e", "o", "u", "b", "d", "g"),
+        audioToSpeak = "时间"
+    ),
+    Exercise(
+        id = "u4_s7_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "ketika / saat",
+        sentenceWithBlank = "时候 (________)",
+        targetHanzi = "时候",
+        targetPinyin = "shíhou",
+        correctAnswer = "shihou",
+        keyboardKeys = listOf("s", "h", "i", "o", "u", "a", "e", "b", "d", "g", "j", "l"),
+        audioToSpeak = "时候"
+    ),
+    Exercise(
+        id = "u4_s7_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "你 周末 有 时间 吗",
+        targetPinyin = "Nǐ zhōumò yǒu shíjiān ma",
+        targetTranslation = "Apakah kamu ada waktu akhir pekan ini?",
+        options = listOf(
+            "Apakah kamu ada waktu akhir pekan ini?",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Apakah kamu ada waktu akhir pekan ini?",
+        audioToSpeak = "你周末有时间吗。"
+    ),
+    Exercise(
+        id = "u4_s7_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "请 等 我 五 分钟",
+        targetPinyin = "Qǐng děng wǒ wǔ fēnzhōng",
+        targetTranslation = "Tolong tunggu saya lima menit.",
+        options = listOf(
+            "Tolong tunggu saya lima menit.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Tolong tunggu saya lima menit.",
+        audioToSpeak = "请等我五分钟。"
+    ),
+    Exercise(
+        id = "u4_s7_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "你 周末 有 时间 吗",
+        targetPinyin = "Nǐ zhōumò yǒu shíjiān ma",
+        targetTranslation = "Apakah kamu ada waktu akhir pekan ini?",
+        sentenceWithBlank = "Apakah kamu ada waktu akhir pekan ini? (arti 时间 = ________)",
+        options = listOf("waktu", "hari ini", "besok", "kemarin"),
+        correctAnswer = "waktu",
+        audioToSpeak = "你周末有时间吗。"
+    ),
+    Exercise(
+        id = "u4_s7_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Apakah kamu ada waktu akhir pekan ini?",
+        targetHanzi = "你 周末 有 时间 吗",
+        targetPinyin = "Nǐ zhōumò yǒu shíjiān ma",
+        wordChips = listOf("你:Nǐ", "周末:zhōumò", "有:yǒu", "时间:shíjiān", "吗:ma"),
+        correctAnswer = "你,周末,有,时间,吗",
+        illustrationRes = 0,
+        audioToSpeak = "你周末有时间吗。"
+    ),
+    Exercise(
+        id = "u4_s7_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Tolong tunggu saya lima menit.",
+        targetHanzi = "请 等 我 五 分钟",
+        targetPinyin = "Qǐng děng wǒ wǔ fēnzhōng",
+        wordChips = listOf("请:Qǐng", "等:děng", "我:wǒ", "五:wǔ", "分钟:fēnzhōng"),
+        correctAnswer = "请,等,我,五,分钟",
+        audioToSpeak = "请等我五分钟。"
+    )
+)
+
+val bab4Stage7Part2Exercises = listOf(
+    Exercise(
+        id = "u4_s7_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "时候",
+        targetPinyin = "shíhou",
+        targetTranslation = "ketika / saat",
+        correctAnswer = "ketika / saat",
+        audioToSpeak = "时候",
+        pictureOptions = listOf(
+            PictureOption("u4_s7_p2_p1_1", "ketika / saat", "", R.drawable.art_tour_travel, true),
+            PictureOption("u4_s7_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u4_s7_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u4_s7_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u4_s7_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "分钟",
+        targetPinyin = "fēnzhōng",
+        targetTranslation = "menit (durasi)",
+        correctAnswer = "menit (durasi)",
+        audioToSpeak = "分钟",
+        pictureOptions = listOf(
+            PictureOption("u4_s7_p2_p2_1", "menit (durasi)", "", R.drawable.art_time_clock, true),
+            PictureOption("u4_s7_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u4_s7_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u4_s7_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u4_s7_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u4_s7_p2_q3_1", "时候", "shíhou", "ketika / saat"),
+            MatchPairItem("u4_s7_p2_q3_2", "分钟", "fēnzhōng", "menit (durasi)"),
+            MatchPairItem("u4_s7_p2_q3_3", "今天", "jīntiān", "hari ini"),
+            MatchPairItem("u4_s7_p2_q3_4", "明天", "míngtiān", "besok")
+        )
+    ),
+    Exercise(
+        id = "u4_s7_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "ketika / saat",
+        sentenceWithBlank = "时候 (________)",
+        targetHanzi = "时候",
+        targetPinyin = "shíhou",
+        correctAnswer = "shihou",
+        keyboardKeys = listOf("s", "h", "i", "o", "u", "a", "e", "b", "d", "g", "j", "l"),
+        audioToSpeak = "时候"
+    ),
+    Exercise(
+        id = "u4_s7_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menit (durasi)",
+        sentenceWithBlank = "分钟 (________)",
+        targetHanzi = "分钟",
+        targetPinyin = "fēnzhōng",
+        correctAnswer = "fenzhong",
+        keyboardKeys = listOf("f", "e", "n", "z", "h", "o", "g", "a", "i", "u", "b", "d"),
+        audioToSpeak = "分钟"
+    ),
+    Exercise(
+        id = "u4_s7_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "你 什么 时候 有空 一起 吃饭",
+        targetPinyin = "Nǐ shénme shíhou yǒukòng yìqǐ chīfàn",
+        targetTranslation = "Kapan kamu ada waktu luang makan bersama?",
+        options = listOf(
+            "Kapan kamu ada waktu luang makan bersama?",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Kapan kamu ada waktu luang makan bersama?",
+        audioToSpeak = "你什么时候有空一起吃饭。"
+    ),
+    Exercise(
+        id = "u4_s7_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "走路 去 地铁站 只要 十 分钟",
+        targetPinyin = "Zǒulù qù dìtiězhàn zhǐyào shí fēnzhōng",
+        targetTranslation = "Jalan kaki ke stasiun MRT hanya butuh sepuluh menit.",
+        options = listOf(
+            "Jalan kaki ke stasiun MRT hanya butuh sepuluh menit.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Jalan kaki ke stasiun MRT hanya butuh sepuluh menit.",
+        audioToSpeak = "走路去地铁站只要十分钟。"
+    ),
+    Exercise(
+        id = "u4_s7_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "你 什么 时候 有空 一起 吃饭",
+        targetPinyin = "Nǐ shénme shíhou yǒukòng yìqǐ chīfàn",
+        targetTranslation = "Kapan kamu ada waktu luang makan bersama?",
+        sentenceWithBlank = "Kapan kamu ada waktu luang makan bersama? (arti 时候 = ________)",
+        options = listOf("ketika", "hari ini", "besok", "kemarin"),
+        correctAnswer = "ketika",
+        audioToSpeak = "你什么时候有空一起吃饭。"
+    ),
+    Exercise(
+        id = "u4_s7_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Kapan kamu ada waktu luang makan bersama?",
+        targetHanzi = "你 什么 时候 有空 一起 吃饭",
+        targetPinyin = "Nǐ shénme shíhou yǒukòng yìqǐ chīfàn",
+        wordChips = listOf("你:Nǐ", "什么:shénme", "时候:shíhou", "有空:yǒukòng", "一起:yìqǐ", "吃饭:chīfàn"),
+        correctAnswer = "你,什么,时候,有空,一起,吃饭",
+        illustrationRes = 0,
+        audioToSpeak = "你什么时候有空一起吃饭。"
+    ),
+    Exercise(
+        id = "u4_s7_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Jalan kaki ke stasiun MRT hanya butuh sepuluh menit.",
+        targetHanzi = "走路 去 地铁站 只要 十 分钟",
+        targetPinyin = "Zǒulù qù dìtiězhàn zhǐyào shí fēnzhōng",
+        wordChips = listOf("走路:Zǒulù", "去:qù", "地铁站:dìtiězhàn", "只要:zhǐyào", "十:shí", "分钟:fēnzhōng"),
+        correctAnswer = "走路,去,地铁站,只要,十,分钟",
+        audioToSpeak = "走路去地铁站只要十分钟。"
+    )
+)
