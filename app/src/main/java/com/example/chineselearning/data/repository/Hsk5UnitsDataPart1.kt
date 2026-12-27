@@ -3484,6 +3484,198 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                     exercisesPart2 = bab141Stage5Part2Exercises
                 )
             )
+        ),
+        UnitCourse(
+            id = "unit_142",
+            unitNumber = 142,
+            title = "Ekologi, Pelestarian Alam & Gaya Hidup Hijau",
+            subtitle = "Pelestarian alam, daur ulang, hemat energi, air hujan, dan gaya hidup ramah lingkungan",
+            bannerTitle = "Ekologi & Gaya Hijau",
+            emoji = "",
+            level = "Level 142 (HSK 5)",
+            story = LearningRepository.stories.first(),
+            nodes = listOf(
+                PathNode("u142_n1", "Jaga, Simpan, Hakikat & Berasal", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u142_l1"),
+                PathNode("u142_n2", "Unik, Kembali, Masing-masing & Fungsi", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u142_l2"),
+                PathNode("u142_n3", "Tahap, Daur Ulang, Hemat & Cakap", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u142_l3"),
+                PathNode("u142_n4", "Hijau, Pastikan, Kumpulkan & Sifat", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u142_l4"),
+                PathNode("u142_n5", "Ragu, Tabrak, Sejak & Bebas", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u142_l5"),
+                PathNode("u142_n6", "Kuis Cerita Bab 142", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u142_l1"),
+                PathNode("u142_n7", "Review & Checkpoint Bab 142", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u142_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u142_l1",
+                    title = "Menjaga, Melestarikan, Hakikat & Asal Karya",
+                    subtitle = "Kosakata 保, 保存, 本质, dan 出自",
+                    grammarNote = "Konservasi: 保 (bǎo - menjaga), 保存 (bǎocún - menyimpan/melestarikan), 本质 (běnzhì - hakikat), 出自 (chūzì - berasal dari).",
+                    newWords = listOf(
+                        Word("w142_1", "保", "bǎo", "Menjaga / mempertahankan", "Kata Kerja", "多种树能保住水土防止暴雨冲走肥沃土壤。", "Duō zhòng shù néng bǎo zhù shuǐtǔ fángzhǐ bàoyǔ chōngzǒu féiwò tǔrǎng.", "Banyak menanam pohon dapat menjaga tanah dan air agar tidak terkikis hujan badai.", hskLevel = 5),
+                        Word("w142_2", "保存", "bǎocún", "Menyimpan / melestarikan", "Kata Kerja", "这片原始湿地至今依然保存着最自然的生态面貌。", "Zhè piàn yuánshǐ shīdì zhìjīn yīrán bǎocún zhe zuì zìrán de shēngtài miànmào.", "Lahan basah alami ini hingga kini masih melestarikan kondisi ekologi yang paling alami.", hskLevel = 5),
+                        Word("w142_3", "本质", "běnzhì", "Hakikat / esensi", "Kata Benda", "绿色生活的本质是珍惜资源与大自然和谐相处。", "Lǜsè shēnghuó de běnzhì shì zhēnxī zīyuán yǔ dàzìrán héxié xiāngchǔ.", "Hakikat gaya hidup hijau adalah menghargai sumber daya dan hidup selaras dengan alam.", hskLevel = 5),
+                        Word("w142_4", "出自", "chūzì", "Berasal dari / karya dari", "Kata Kerja", "这幅环保主题的创意海报出自一位高中生之手。", "Zhè fú huánbǎo zhǔtí de chuàngyì hǎibào chūzì yí wèi gāozhōngshēng zhī shǒu.", "Poster kreatif bertema lingkungan hidup ini merupakan karya seorang siswa SMA.", hskLevel = 5)
+                    ),
+                    exercises = bab142Stage1Part1Exercises,
+                    exercisesPart1 = bab142Stage1Part1Exercises,
+                    exercisesPart2 = bab142Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u142_l2",
+                    title = "Unik, Kembali, Masing-masing & Fungsi Ekologi",
+                    subtitle = "Kosakata 独特, 返回, 各自, dan 功能",
+                    grammarNote = "Keunikan & peran: 独特 (dútè - unik), 返回 (fǎnhuí - kembali), 各自 (gèzì - masing-masing), 功能 (gōngnéng - fungsi).",
+                    newWords = listOf(
+                        Word("w142_5", "独特", "dútè", "Unik / khas", "Kata Sifat", "这座生态小镇拥有独特的木质建筑风格和自然风光。", "Zhè zuò shēngtài xiǎozhèn yōngyǒu dútè de mùzhì jiànzhù fēnggé hé zìrán fēngguāng.", "Kota kecil ekologi ini memiliki gaya arsitektur kayu yang unik dan pemandangan alam.", hskLevel = 5),
+                        Word("w142_6", "返回", "fǎnhuí", "Kembali / pulang", "Kata Kerja", "天快黑了登山队伍决定原路返回山脚营地。", "Tiānkuài hēi le dēngshān duìwu juédìng yuánlù fǎnhuí shānjiǎo yíngdì.", "Hari hampir gelap, rombongan pendaki memutuskan kembali lewat jalur semula ke perkemahan kaki gunung.", hskLevel = 5),
+                        Word("w142_7", "各自", "gèzì", "Masing-masing", "Kata Ganti", "大家各自带上环保购物袋去菜市场买菜非常方便。", "Dàjiā gèzì dài shàng huánbǎo gòuwùdài qù càishìchǎng mǎicài fēicháng fāngbiàn.", "Semua orang masing-masing membawa tas belanja ramah lingkungan ke pasar sayur, sangat praktis.", hskLevel = 5),
+                        Word("w142_8", "功能", "gōngnéng", "Fungsi / fitur", "Kata Benda", "这款环保垃圾桶具备自动分类和除味两项实用功能。", "Zhè kuǎn huánbǎo lājītǒng jùbèi zìdòng fēnlèi hé chúwèi liǎng xiàng shíyòng gōngnéng.", "Tempat sampah ramah lingkungan ini memiliki dua fungsi praktis: pemilahan otomatis dan penghilang bau.", hskLevel = 5)
+                    ),
+                    exercises = bab142Stage2Part1Exercises,
+                    exercisesPart1 = bab142Stage2Part1Exercises,
+                    exercisesPart2 = bab142Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u142_l3",
+                    title = "Tahap Kunci, Daur Ulang, Hemat & Cakap",
+                    subtitle = "Kosakata 环节, 回收, 节省, dan 能干",
+                    grammarNote = "Aksi hijau: 环节 (huánjié - tahap/mata rantai), 回收 (huíshōu - daur ulang), 节省 (jiéshěng - menghemat), 能干 (nénggàn - cakap).",
+                    newWords = listOf(
+                        Word("w142_9", "环节", "huánjié", "Tahap / mata rantai", "Kata Benda", "垃圾分类是实现资源循环利用的第一个关键环节。", "Lājī fēnlèi shì shíxiàn zīyuán xúnhuán lìyòng de dìyī gè guānjiàn huánjié.", "Pemilahan sampah adalah tahap kunci pertama untuk mewujudkan pemanfaatan daur ulang sumber daya.", hskLevel = 5),
+                        Word("w142_10", "回收", "huíshōu", "Mendaur ulang", "Kata Kerja", "请把干净的塑料瓶和旧报纸放进可回收垃圾桶。", "Qǐng bǎ gānjìng de sùliàopíng hé jiù bàozhǐ fàng jìn kě huíshōu lājītǒng.", "Tolong masukkan botol plastik bersih dan koran bekas ke dalam tempat sampah daur ulang.", hskLevel = 5),
+                        Word("w142_11", "节省", "jiéshěng", "Menghemat", "Kata Kerja", "随手关灯和拧紧水龙头能为家里节省不少水电费。", "Suíshǒu guāndēng hé nǐngjǐn shuǐlóngtóu néng wèi jiālǐ jiéshěng bùshǎo shuǐdiànfèi.", "Mematikan lampu dan menutup keran air rapat-rapat dapat menghemat banyak biaya listrik dan air rumah.", hskLevel = 5),
+                        Word("w142_12", "能干", "nénggàn", "Cakap / terampil / cekatan", "Kata Sifat", "这位年轻的环保队长非常能干很快就组织好了活动。", "Zhè wèi niánqīng de huánbǎo duìzhǎng fēicháng nénggàn hěnkuài jiù zǔzhī hǎo le huódòng.", "Ketua tim lingkungan hidup yang muda ini sangat cakap, dengan cepat ia mengorganisasi acara dengan baik.", hskLevel = 5)
+                    ),
+                    exercises = bab142Stage3Part1Exercises,
+                    exercisesPart1 = bab142Stage3Part1Exercises,
+                    exercisesPart2 = bab142Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u142_l4",
+                    title = "Hijau Segar, Memastikan, Mengumpulkan & Sifat",
+                    subtitle = "Kosakata 青, 确保, 收集, dan 性质",
+                    grammarNote = "Pengawasan & riset: 青 (qīng - hijau/muda), 确保 (quèbǎo - memastikan), 收集 (shōují - mengumpulkan), 性质 (xìngzhì - sifat).",
+                    newWords = listOf(
+                        Word("w142_13", "青", "qīng", "Hijau / biru kehijauan", "Kata Sifat", "春雨过后山坡上的青草长得格外鲜嫩茂密。", "Chūnyǔ guòhòu shānpō shàng de qīngcǎo zhǎngde géwài xiānnèn màomì.", "Setelah hujan musim semi, rumput hijau di lereng bukit tumbuh sangat segar dan lebat.", hskLevel = 5),
+                        Word("w142_14", "确保", "quèbǎo", "Memastikan / menjamin", "Kata Kerja", "环保部门定期检测水质以确保居民饮水安全。", "Huánbǎo bùmén dìngqī jiǎncè shuǐzhì yǐ quèbǎo jūmín yǐnshuǐ ānquán.", "Dinas lingkungan secara rutin menguji kualitas air untuk memastikan keamanan air minum warga.", hskLevel = 5),
+                        Word("w142_15", "收集", "shōují", "Mengumpulkan", "Kata Kerja", "这座环保学校专门收集屋顶雨水用来浇灌校园花草。", "Zhè zuò huánbǎo xuéxiào zhuānmén shōují wūdǐng yǔshuǐ yònglái jiāoguàn xiàoyuán huācǎo.", "Sekolah ramah lingkungan ini khusus mengumpulkan air hujan atap untuk menyiram tanaman sekolah.", hskLevel = 5),
+                        Word("w142_16", "性质", "xìngzhì", "Sifat / karakter", "Kata Benda", "虽然这两项环保活动形式不同但它们的公益性质相同。", "Suīrán zhè liǎng xiàng huánbǎo huódòng xíngshì bùtóng dàn tāmen de gōngyì xìngzhì xiāngtóng.", "Meskipun bentuk kedua kegiatan lingkungan ini berbeda, sifat sosialnya tetap sama.", hskLevel = 5)
+                    ),
+                    exercises = bab142Stage4Part1Exercises,
+                    exercisesPart1 = bab142Stage4Part1Exercises,
+                    exercisesPart2 = bab142Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u142_l5",
+                    title = "Ragu-ragu, Terbentur, Sejak & Kebebasan Alam",
+                    subtitle = "Kosakata 犹豫, 撞, 自从, dan 自由",
+                    grammarNote = "Perubahan kebiasaan: 犹豫 (yóuyù - ragu-ragu), 撞 (zhuàng - menabrak), 自从 (zìcóng - sejak), 自由 (zìyóu - bebas).",
+                    newWords = listOf(
+                        Word("w142_17", "犹豫", "yóuyù", "Ragu-ragu / bimbang", "Kata Kerja", "听说社区招募环保志愿者她毫不犹豫地报了名。", "Tīngshuō shèqū zhāomù huánbǎo zhìyuànzhě tā háobù yóuyù de bào le míng.", "Mendengar komunitas merekrut relawan lingkungan, ia mendaftar tanpa ragu-ragu sedikit pun.", hskLevel = 5),
+                        Word("w142_18", "撞", "zhuàng", "Menabrak / terbentur", "Kata Kerja", "走路别低头看手机小心撞到前面的路灯柱子。", "Zǒulù bié dītóu kàn shǒujī xiǎoxīn zhuàng dào qiánmiàn de lùdēng zhùzi.", "Jangan menunduk melihat ponsel saat berjalan, hati-hati menabrak tiang lampu di depan.", hskLevel = 5),
+                        Word("w142_19", "自从", "zìcóng", "Sejak / semenjak", "Kata Depan", "自从改骑自行车上班后我的身体素质提高了许多。", "Zìcóng gǎi qí zìxíngchē shàngbān hòu wǒ de shēntǐ sùzhì tígāo le xǔduō.", "Sejak beralih bersepeda ke kantor, kebugaran tubuh saya meningkat sangat pesat.", hskLevel = 5),
+                        Word("w142_20", "自由", "zìyóu", "Bebas / kebebasan", "Kata Sifat", "成群的水鸟在洁净的湿地上空自由自在地飞翔。", "Chéngqún de shuǐniǎo zài jiéjìng de shīdì shàngkōng zìyóu zìzài de fēixiáng.", "Kawanan burung air terbang melayang dengan bebas di atas lahan basah yang bersih.", hskLevel = 5)
+                    ),
+                    exercises = bab142Stage5Part1Exercises,
+                    exercisesPart1 = bab142Stage5Part1Exercises,
+                    exercisesPart2 = bab142Stage5Part2Exercises
+                )
+            )
+        ),
+        UnitCourse(
+            id = "unit_143",
+            unitNumber = 143,
+            title = "Ruang, Arah, Posisi & Dimensi Geografis",
+            subtitle = "Permukaan bumi, jarak jauh, geografi, ruang, posisi, arah, dan pusat kota",
+            bannerTitle = "Ruang & Geografi",
+            emoji = "",
+            level = "Level 143 (HSK 5)",
+            story = LearningRepository.stories.first(),
+            nodes = listOf(
+                PathNode("u143_n1", "Permukaan, Selisih, Jarak Jauh & Ngebut", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u143_l1"),
+                PathNode("u143_n2", "Tuntas, Tempat, Di Tengah & Geografi", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u143_l2"),
+                PathNode("u143_n3", "Status, Persegi, Kuno & Berjarak", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u143_l3"),
+                PathNode("u143_n4", "Ruang, Udara, Sisi & Mendalam", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u143_l4"),
+                PathNode("u143_n5", "Terletak, Posisi, Menyusuri & Pusat", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u143_l5"),
+                PathNode("u143_n6", "Kuis Cerita Bab 143", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u143_l1"),
+                PathNode("u143_n7", "Review & Checkpoint Bab 143", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u143_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u143_l1",
+                    title = "Permukaan, Selisih, Jarak Jauh & Kecepatan",
+                    subtitle = "Kosakata 表面, 差距, 长途, dan 超速",
+                    grammarNote = "Jarak & perjalanan: 表面 (biǎomiàn - permukaan), 差距 (chājù - selisih), 长途 (chángtú - jarak jauh), 超速 (chāosù - melampaui kecepatan).",
+                    newWords = listOf(
+                        Word("w143_1", "表面", "biǎomiàn", "Permukaan", "Kata Benda", "地球表面大约有百分之七十的面积被海洋覆盖。", "Dìqiú biǎomiàn dàyuē yǒu bǎifēnzhīqīshí de miànjī bèi hǎiyáng fùgài.", "Sekitar tujuh puluh persen permukaan bumi ditutupi oleh lautan.", hskLevel = 5),
+                        Word("w143_2", "差距", "chājù", "Kesenjangan / selisih", "Kata Benda", "南北地区冬天的气温差距非常大穿衣截然不同。", "Nánběi dìqū dōngtiān de qìwēn chājù fēicháng dà chuānyī jiérán bùtóng.", "Selisih suhu musim dingin antara wilayah utara dan selatan sangat besar, pakaiannya pun jauh berbeda.", hskLevel = 5),
+                        Word("w143_3", "长途", "chángtú", "Jarak jauh", "Kata Sifat", "跑长途自驾游之前务必仔细检查轮胎和刹车系统。", "Pǎo chángtú zìjiàyóu zhīqián wùbì zǐxì jiǎnchá lúntāi hé shāchē xìtǒng.", "Sebelum melakukan perjalanan darat jarak jauh, wajib periksa ban dan sistem rem dengan teliti.", hskLevel = 5),
+                        Word("w143_4", "超速", "chāosù", "Melampaui batas kecepatan", "Kata Kerja", "高速公路上严禁超速行驶安全永远是第一位的。", "Gāosù gōnglù shàng yánjìn chāosù xíngshǐ ānquán yǒngyuǎn shì dìyīwèi de.", "Di jalan tol dilarang keras melaju melebihi batas kecepatan, keselamatan selalu nomor satu.", hskLevel = 5)
+                    ),
+                    exercises = bab143Stage1Part1Exercises,
+                    exercisesPart1 = bab143Stage1Part1Exercises,
+                    exercisesPart2 = bab143Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u143_l2",
+                    title = "Menyeluruh, Lokasi, Di Tengah & Geografi",
+                    subtitle = "Kosakata 彻底, 处, 当中, dan 地理",
+                    grammarNote = "Koordinat & wilayah: 彻底 (chèdǐ - tuntas), 处 (chù - tempat/bagian), 当中 (dāngzhōng - di tengah), 地理 (dìlǐ - geografi).",
+                    newWords = listOf(
+                        Word("w143_5", "彻底", "chèdǐ", "Tuntas / menyeluruh", "Kata Sifat", "周末我们把房间的每个角落都彻底打扫了一遍。", "Zhōumò wǒmen bǎ fángjiān de měigè jiǎoluò dōu chèdǐ dǎsǎo le yíbiàn.", "Akhir pekan kami membersihkan setiap sudut kamar secara menyeluruh.", hskLevel = 5),
+                        Word("w143_6", "处", "chù", "Tempat / lokasi / bagian", "Kata Benda", "站在山顶观景台上可以将远处的城市风光尽收眼底。", "Zhàn zài shāndǐng guānjǐngtái shàng kěyǐ jiāng yuǎnchù de chéngshì fēngguāng jìnshōuyǎndǐ.", "Berdiri di gardu pandang puncak gunung, kita bisa melihat pemandangan kota di kejauhan secara utuh.", hskLevel = 5),
+                        Word("w143_7", "当中", "dāngzhōng", "Di tengah / di antara", "Kata Benda", "在我们参观过的众多古镇当中这座水乡最令人难忘。", "Zài wǒmen cānguān guò de zhòngduō gǔzhèn dāngzhōng zhè zuò shuǐxiāng zuì lìng rén nánwàng.", "Di antara banyak kota tua yang pernah kami kunjungi, desa air ini yang paling berkesan.", hskLevel = 5),
+                        Word("w143_8", "地理", "dìlǐ", "Geografi", "Kata Benda", "这座港口城市地理位置优越自古就是贸易枢纽。", "Zhè zuò gǎngkǒu chéngshì dìlǐ wèizhì yōuyuè zìgǔ jiùshì màoyì shūniǔ.", "Kota pelabuhan ini memiliki letak geografis yang strategis dan sejak dulu menjadi pusat perdagangan.", hskLevel = 5)
+                    ),
+                    exercises = bab143Stage2Part1Exercises,
+                    exercisesPart1 = bab143Stage2Part1Exercises,
+                    exercisesPart2 = bab143Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u143_l3",
+                    title = "Kedudukan, Persegi, Lampau & Jarak",
+                    subtitle = "Kosakata 地位, 方, 久远, dan 距",
+                    grammarNote = "Dimensi ruang & waktu: 地位 (dìwèi - kedudukan), 方 (fāng - persegi/arah), 久远 (jiǔyuǎn - kuno/lampau), 距 (jù - berjarak).",
+                    newWords = listOf(
+                        Word("w143_9", "地位", "dìwèi", "Kedudukan / status", "Kata Benda", "这座历史名城在东西方文化交流中占有重要地位。", "Zhè zuò lìshǐ míngchéng zài dōngxīfāng wénhuà jiāoliú zhōng zhàn yǒu zhòngyào dìwèi.", "Kota bersejarah ini menempati kedudukan penting dalam pertukaran budaya timur dan barat.", hskLevel = 5),
+                        Word("w143_10", "方", "fāng", "Persegi / arah / pihak", "Kata Sifat", "客厅正中间摆着一张宽敞的方桌方便全家聚餐。", "Kètīng zhèng zhōngjiān bǎi zhe yì zhāng kuānchǎng de fāngzhuō fāngbiàn quánjiā jùcān.", "Di tengah ruang tamu diletakkan sebuah meja persegi yang luas agar keluarga nyaman makan bersama.", hskLevel = 5),
+                        Word("w143_11", "久远", "jiǔyuǎn", "Sangat lama / kuno", "Kata Sifat", "这座古桥建于久远的年代至今依然结实耐用。", "Zhè zuò gǔqiáo jiàn yú jiǔyuǎn de niándài zhìjīn yīrán jiēshi nàiyòng.", "Jembatan tua ini dibangun pada zaman yang sangat lampau, hingga kini masih kokoh dipakai.", hskLevel = 5),
+                        Word("w143_12", "距", "jù", "Berjarak (dari)", "Kata Kerja", "我们住的酒店距火车站仅步行十分钟非常便利。", "Wǒmen zhù de jiǔdiàn jù huǒchēzhàn jǐn bùxíng shí fēnzhōng fēicháng biànlì.", "Hotel tempat kami menginap berjarak hanya sepuluh menit jalan kaki dari stasiun kereta, sangat praktis.", hskLevel = 5)
+                    ),
+                    exercises = bab143Stage3Part1Exercises,
+                    exercisesPart1 = bab143Stage3Part1Exercises,
+                    exercisesPart2 = bab143Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u143_l4",
+                    title = "Ruang, Di Udara, Sisi & Pengaruh Mendalam",
+                    subtitle = "Kosakata 空间, 空中, 面, dan 深远",
+                    grammarNote = "Ruang tiga dimensi: 空间 (kōngjiān - ruang), 空中 (kōngzhōng - di udara), 面 (miàn - sisi/permukaan), 深远 (shēnyuǎn - mendalam).",
+                    newWords = listOf(
+                        Word("w143_13", "空间", "kōngjiān", "Ruang / angkasa", "Kata Benda", "合理整理家具后这间小卧室的活动空间变大了许多。", "Hélǐ zhěnglǐ jiājù hòu zhè jiān xiǎo wòshì de huódòng kōngjiān biàn dà le xǔduō.", "Setelah menata perabotan dengan rapi, ruang gerak di kamar tidur kecil ini menjadi jauh lebih luas.", hskLevel = 5),
+                        Word("w143_14", "空中", "kōngzhōng", "Di udara / angkasa", "Kata Benda", "晴朗的周末许多色彩鲜艳的风筝在空中自由飞舞。", "Qínglǎng de zhōumò xǔduō sècǎi xiānyàn de fēngzheng zài kōngzhōng zìyóu fēiwǔ.", "Pada akhir pekan yang cerah, banyak layang-layang berwarna cerah menari bebas di udara.", hskLevel = 5),
+                        Word("w143_15", "面", "miàn", "Sisi / permukaan", "Kata Benda", "这栋房子三面环山一面临水风景极佳。", "Zhè dòng fángzi sān miàn huán shān yí miàn lín shuǐ fēngjǐng jíjiā.", "Rumah ini tiga sisinya dikelilingi gunung dan satu sisinya menghadap air, pemandangannya luar biasa.", hskLevel = 5),
+                        Word("w143_16", "深远", "shēnyuǎn", "Mendalam dan jauh", "Kata Sifat", "今天种下的每一棵树都将对后代产生深远影响。", "Jīntiān zhòng xià de měi yì kē shù dōu jiāng duì hòudài chǎnshēng shēnyuǎn yǐngxiǎng.", "Setiap pohon yang ditanam hari ini akan membawa pengaruh mendalam bagi generasi mendatang.", hskLevel = 5)
+                    ),
+                    exercises = bab143Stage4Part1Exercises,
+                    exercisesPart1 = bab143Stage4Part1Exercises,
+                    exercisesPart2 = bab143Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u143_l5",
+                    title = "Terletak Di, Posisi, Menyusuri & Pusat Kota",
+                    subtitle = "Kosakata 位于, 位置, 沿, dan 中心",
+                    grammarNote = "Orientasi lokasi: 位于 (wèiyú - terletak di), 位置 (wèizhì - posisi/lokasi), 沿 (yán - menyusuri), 中心 (zhōngxīn - pusat).",
+                    newWords = listOf(
+                        Word("w143_17", "位于", "wèiyú", "Terletak di", "Kata Kerja", "这座著名的国家森林公园位于城市的西北部。", "Zhè zuò zhùmíng de guójiā sēnlín gōngyuán wèiyú chéngshì de xīběibù.", "Taman hutan nasional yang terkenal ini terletak di bagian barat laut kota.", hskLevel = 5),
+                        Word("w143_18", "位置", "wèizhì", "Posisi / lokasi", "Kata Benda", "请把你现在的位置发给我我马上开车去接你。", "Qǐng bǎ nǐ xiànzài de wèizhì fā gěi wǒ wǒ mǎshàng kāichē qù jiē nǐ.", "Tolong kirimkan lokasimu sekarang kepadaku, aku segera menyetir menjemputmu.", hskLevel = 5),
+                        Word("w143_19", "沿", "yán", "Menyusuri / sepanjang", "Kata Depan", "傍晚时分我们喜欢沿着河岸绿道慢慢散步聊天。", "Bàngwǎn shífēn wǒmen xǐhuan yán zhe héàn lǜdào mànmàn sànbù liáotiān.", "Menjelang senja, kami suka berjalan santai dan mengobrol menyusuri jalur hijau tepi sungai.", hskLevel = 5),
+                        Word("w143_20", "中心", "zhōngxīn", "Pusat / tengah", "Kata Benda", "这家体育中心设施齐全离地铁站只有五分钟路程。", "Zhè jiā tǐyù zhōngxīn shèshī qíquán lí dìtiězhàn zhǐyǒu wǔ fēnzhōng lùchéng.", "Pusat olahraga ini fasilitasnya lengkap dan jaraknya hanya lima menit dari stasiun MRT.", hskLevel = 5)
+                    ),
+                    exercises = bab143Stage5Part1Exercises,
+                    exercisesPart1 = bab143Stage5Part1Exercises,
+                    exercisesPart2 = bab143Stage5Part2Exercises
+                )
+            )
         )
     )
 }
