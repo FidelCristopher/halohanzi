@@ -1,105 +1,32 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 36 - Stage 1: Sekitar, Kompleks & Tangga
+ * Kosakata: 附近 (fùjìn), 小区 (xiǎoqū), 楼梯 (lóutī)
+ */
 
 val bab36Stage1Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (附近 -> sekitar / dekat)
     Exercise(
         id = "u36_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
         targetHanzi = "附近",
         targetPinyin = "fùjìn",
-        targetTranslation = "sekitar / dekat",
-        correctAnswer = "sekitar / dekat",
+        targetTranslation = "di sekitar / dekat",
+        correctAnswer = "di sekitar / dekat",
         audioToSpeak = "附近",
         pictureOptions = listOf(
-            PictureOption("u36_s1_p1_opt1", "sekitar / dekat", "", R.drawable.art_fam_home, true),
-            PictureOption("u36_s1_p1_opt2", "sekolah", "", R.drawable.art_edu_school, false),
-            PictureOption("u36_s1_p1_opt3", "kakek", "", R.drawable.art_fam_grandfather, false),
-            PictureOption("u36_s1_p1_opt4", "anak", "", R.drawable.art_child_boy, false)
+            PictureOption("u36_s1_p1_p1_1", "di sekitar / dekat", "", R.drawable.art_tour_travel, true),
+            PictureOption("u36_s1_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u36_s1_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u36_s1_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Di dekat rumah ada supermarket.)
     Exercise(
         id = "u36_s1_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Di dekat rumah saya ada supermarket dan apotek.",
-        targetHanzi = "我 家 附近 有 超市 和 药店 。",
-        targetPinyin = "Wǒ jiā fùjìn yǒu chāoshì hé yàodiàn .",
-        wordChips = listOf("我:wǒ", "家:jiā", "附近:fùjìn", "有:yǒu", "超市:chāoshì", "和:hé", "药店:yàodiàn", "。:."),
-        correctAnswer = "我,家,附近,有,超市,和,药店,。",
-        audioToSpeak = "我家附近有一家大型超市和药店。"
-    ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Dekat & Kompleks)
-    Exercise(
-        id = "u36_s1_p1_q3",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u36_s1_p1_m1", "附近", "fùjìn", "dekat / sekitar"),
-            MatchPairItem("u36_s1_p1_m2", "小区", "xiǎoqū", "kompleks perumahan"),
-            MatchPairItem("u36_s1_p1_m3", "超市", "chāoshì", "supermarket"),
-            MatchPairItem("u36_s1_p1_m4", "环境", "huánjìng", "lingkungan")
-        )
-    ),
-
-    // 4. Soal 4: Ketik Pinyin (dekat -> fùjìn)
-    Exercise(
-        id = "u36_s1_p1_q4",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "dekat / sekitar",
-        sentenceWithBlank = "附近 (________)",
-        targetHanzi = "附近",
-        targetPinyin = "fùjìn",
-        correctAnswer = "fujin",
-        keyboardKeys = listOf("f", "u", "j", "i", "n", "a", "e", "o", "b", "d", "g", "h"),
-        audioToSpeak = "附近"
-    ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
-    Exercise(
-        id = "u36_s1_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Lingkungan kompleks perumahan ini sangat baik.",
-        targetHanzi = "这个 小区 的 环境 非常 好 。",
-        targetPinyin = "Zhège xiǎoqū de huánjìng fēicháng hǎo .",
-        wordChips = listOf("这个:zhège", "小区:xiǎoqū", "的:de", "环境:huánjìng", "非常:fēicháng", "好:hǎo", "。:."),
-        correctAnswer = "这个,小区,的,环境,非常,好,。",
-        illustrationRes = 0,
-        audioToSpeak = "这个小区的绿化和治安都非常好。"
-    ),
-
-    // 6. Soal 6: Pilihan Kalimat
-    Exercise(
-        id = "u36_s1_p1_q6",
-        type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "学校 附近 有 一 个 美丽 的 公园 。",
-        targetPinyin = "Xuéxiào fùjìn yǒu yí gè měilì de gōngyuán .",
-        targetTranslation = "Di dekat sekolah ada sebuah taman yang indah.",
-        correctAnswer = "Xuéxiào fùjìn yǒu yí gè měilì de gōngyuán .\n学校 附近 有 一 个 美丽 的 公园 。",
-        options = listOf(
-            "Xuéxiào fùjìn yǒu yí gè měilì de gōngyuán .\n学校 附近 有 一 个 美丽 的 公园 。",
-            "Yīyuàn fùjìn yǒu yí gè gānjìng de yàodiàn .\n医院 附近 有 一 个 干净 的 药店 。",
-            "Chēzhàn fùjìn yǒu yí gè fánhuá de shāngchǎng .\n车站 附近 有 一 个 繁华 的 商场 。"
-        ),
-        audioToSpeak = "学校附近有一个美丽的花园公园。"
-    ),
-
-    // 7. Soal 7: Pilihan Gambar (小区 -> kompleks perumahan)
-    Exercise(
-        id = "u36_s1_p1_q7",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
         targetHanzi = "小区",
@@ -108,16 +35,38 @@ val bab36Stage1Part1Exercises = listOf(
         correctAnswer = "kompleks perumahan",
         audioToSpeak = "小区",
         pictureOptions = listOf(
-            PictureOption("u36_s1_p1_opt7_1", "kompleks perumahan", "", R.drawable.art_fam_home, true),
-            PictureOption("u36_s1_p1_opt7_2", "kantor", "", R.drawable.art_work_office, false),
-            PictureOption("u36_s1_p1_opt7_3", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u36_s1_p1_opt7_4", "anak", "", R.drawable.art_child_girl, false)
+            PictureOption("u36_s1_p1_p2_1", "kompleks perumahan", "", R.drawable.art_fam_home, true),
+            PictureOption("u36_s1_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u36_s1_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u36_s1_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 8. Soal 8: Ketik Pinyin (kompleks perumahan -> xiǎoqū)
     Exercise(
-        id = "u36_s1_p1_q8",
+        id = "u36_s1_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u36_s1_p1_q3_1", "附近", "fùjìn", "di sekitar / dekat"),
+            MatchPairItem("u36_s1_p1_q3_2", "小区", "xiǎoqū", "kompleks perumahan"),
+            MatchPairItem("u36_s1_p1_q3_3", "楼梯", "lóutī", "tangga"),
+            MatchPairItem("u36_s1_p1_q3_4", "电梯", "diàntī", "lift / elevator")
+        )
+    ),
+    Exercise(
+        id = "u36_s1_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "di sekitar / dekat",
+        sentenceWithBlank = "附近 (________)",
+        targetHanzi = "附近",
+        targetPinyin = "fùjìn",
+        correctAnswer = "fujin",
+        keyboardKeys = listOf("f", "u", "j", "i", "n", "a", "e", "o", "b", "d", "g", "h"),
+        audioToSpeak = "附近"
+    ),
+    Exercise(
+        id = "u36_s1_p1_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
         targetTranslation = "kompleks perumahan",
@@ -128,39 +77,94 @@ val bab36Stage1Part1Exercises = listOf(
         keyboardKeys = listOf("x", "i", "a", "o", "q", "u", "e", "b", "d", "g", "h", "j"),
         audioToSpeak = "小区"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Dia tinggal di kompleks baru.)
+    Exercise(
+        id = "u36_s1_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "附近 有家 好吃 的 面馆",
+        targetPinyin = "Fùjìn yǒujiā hǎochī de miànguǎn",
+        targetTranslation = "Di sekitar sini ada kedai mi yang enak.",
+        options = listOf(
+            "Di sekitar sini ada kedai mi yang enak.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Di sekitar sini ada kedai mi yang enak.",
+        audioToSpeak = "附近有家好吃的面馆。"
+    ),
+    Exercise(
+        id = "u36_s1_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我们 小区 绿化 很 好",
+        targetPinyin = "Wǒmen xiǎoqū lǜhuà hěn hǎo",
+        targetTranslation = "Kompleks perumahan kami penghijauannya sangat bagus.",
+        options = listOf(
+            "Kompleks perumahan kami penghijauannya sangat bagus.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Kompleks perumahan kami penghijauannya sangat bagus.",
+        audioToSpeak = "我们小区绿化很好。"
+    ),
+    Exercise(
+        id = "u36_s1_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "附近 有家 好吃 的 面馆",
+        targetPinyin = "Fùjìn yǒujiā hǎochī de miànguǎn",
+        targetTranslation = "Di sekitar sini ada kedai mi yang enak.",
+        sentenceWithBlank = "Di sekitar sini ada kedai mi yang enak. (arti 附近 = ________)",
+        options = listOf("di sekitar", "kompleks perumahan", "tangga", "lift"),
+        correctAnswer = "di sekitar",
+        audioToSpeak = "附近有家好吃的面馆。"
+    ),
     Exercise(
         id = "u36_s1_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Dia tinggal di dalam sebuah kompleks baru.",
-        targetHanzi = "他 住 在 一 个 新 小区 里 。",
-        targetPinyin = "Tā zhù zài yí gè xīn xiǎoqū lǐ .",
-        wordChips = listOf("他:tā", "住:zhù", "在:zài", "一:yí", "个:gè", "新:xīn", "小区:xiǎoqū", "里:lǐ", "。:."),
-        correctAnswer = "他,住,在,一,个,新,小区,里,。",
-        audioToSpeak = "他住在一个新小区里。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Di sekitar sini ada kedai mi yang enak.",
+        targetHanzi = "附近 有家 好吃 的 面馆",
+        targetPinyin = "Fùjìn yǒujiā hǎochī de miànguǎn",
+        wordChips = listOf("附近:Fùjìn", "有家:yǒujiā", "好吃:hǎochī", "的:de", "面馆:miànguǎn"),
+        correctAnswer = "附近,有家,好吃,的,面馆",
+        illustrationRes = 0,
+        audioToSpeak = "附近有家好吃的面馆。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Dekat & Kompleks)
     Exercise(
-        id = "u36_s1_p1_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u36_s1_p1_m10_1", "附近", "fùjìn", "dekat / sekitar"),
-            MatchPairItem("u36_s1_p1_m2", "小区", "xiǎoqū", "kompleks perumahan"),
-            MatchPairItem("u36_s1_p1_m3", "学校", "xuéxiào", "sekolah"),
-            MatchPairItem("u36_s1_p1_m4", "美丽", "měilì", "indah / asri")
-        )
+        id = "u36_s1_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Kompleks perumahan kami penghijauannya sangat bagus.",
+        targetHanzi = "我们 小区 绿化 很 好",
+        targetPinyin = "Wǒmen xiǎoqū lǜhuà hěn hǎo",
+        wordChips = listOf("我们:Wǒmen", "小区:xiǎoqū", "绿化:lǜhuà", "很:hěn", "好:hǎo"),
+        correctAnswer = "我们,小区,绿化,很,好",
+        audioToSpeak = "我们小区绿化很好。"
     )
 )
 
 val bab36Stage1Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (楼梯 -> tangga)
     Exercise(
         id = "u36_s1_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "小区",
+        targetPinyin = "xiǎoqū",
+        targetTranslation = "kompleks perumahan",
+        correctAnswer = "kompleks perumahan",
+        audioToSpeak = "小区",
+        pictureOptions = listOf(
+            PictureOption("u36_s1_p2_p1_1", "kompleks perumahan", "", R.drawable.art_fam_home, true),
+            PictureOption("u36_s1_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u36_s1_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u36_s1_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u36_s1_p2_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
         targetHanzi = "楼梯",
@@ -169,43 +173,38 @@ val bab36Stage1Part2Exercises = listOf(
         correctAnswer = "tangga",
         audioToSpeak = "楼梯",
         pictureOptions = listOf(
-            PictureOption("u36_s1_p2_opt1", "tangga", "", R.drawable.art_work_office, true),
-            PictureOption("u36_s1_p2_opt2", "sekolah", "", R.drawable.art_edu_school, false),
-            PictureOption("u36_s1_p2_opt3", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u36_s1_p2_opt4", "anak", "", R.drawable.art_child_boy, false)
+            PictureOption("u36_s1_p2_p2_1", "tangga", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u36_s1_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u36_s1_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u36_s1_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Untuk olahraga dia naik tangga.)
-    Exercise(
-        id = "u36_s1_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Demi berolahraga badan, dia berjalan lewat tangga.",
-        targetHanzi = "为了 锻炼 身体 ， 他 走 楼梯 。",
-        targetPinyin = "Wèile duànliàn shēntǐ , tā zǒu lóutī .",
-        wordChips = listOf("为了:wèile", "锻炼:duànliàn", "身体:shēntǐ", "，:,", "他:tā", "走:zǒu", "楼梯:lóutī", "。:."),
-        correctAnswer = "为了,锻炼,身体,，,他,走,楼梯,。",
-        audioToSpeak = "为了锻炼身体，他走楼梯。"
-    ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Tangga & Lift)
     Exercise(
         id = "u36_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u36_s1_p2_m1", "楼梯", "lóutī", "tangga"),
-            MatchPairItem("u36_s1_p2_m2", "电梯", "diàntī", "lift / elevator"),
-            MatchPairItem("u36_s1_p2_m3", "身体", "shēntǐ", "badan / tubuh"),
-            MatchPairItem("u36_s1_p2_m4", "等候", "děnghòu", "menunggu")
+            MatchPairItem("u36_s1_p2_q3_1", "小区", "xiǎoqū", "kompleks perumahan"),
+            MatchPairItem("u36_s1_p2_q3_2", "楼梯", "lóutī", "tangga"),
+            MatchPairItem("u36_s1_p2_q3_3", "附近", "fùjìn", "di sekitar / dekat"),
+            MatchPairItem("u36_s1_p2_q3_4", "电梯", "diàntī", "lift / elevator")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (tangga -> lóutī)
     Exercise(
         id = "u36_s1_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "kompleks perumahan",
+        sentenceWithBlank = "小区 (________)",
+        targetHanzi = "小区",
+        targetPinyin = "xiǎoqū",
+        correctAnswer = "xiaoqu",
+        keyboardKeys = listOf("x", "i", "a", "o", "q", "u", "e", "b", "d", "g", "h", "j"),
+        audioToSpeak = "小区"
+    ),
+    Exercise(
+        id = "u36_s1_p2_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
         targetTranslation = "tangga",
@@ -216,94 +215,71 @@ val bab36Stage1Part2Exercises = listOf(
         keyboardKeys = listOf("l", "o", "u", "t", "i", "a", "e", "b", "d", "g", "h", "j"),
         audioToSpeak = "楼梯"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
-    Exercise(
-        id = "u36_s1_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Tolong semua orang berdiri di samping lift menunggu.",
-        targetHanzi = "请 大家 站在 电梯 旁边 等候 。",
-        targetPinyin = "Qǐng dàjiā zhànzài diàntī pángbiān děnghòu .",
-        wordChips = listOf("请:qǐng", "大家:dàjiā", "站在:zhànzài", "电梯:diàntī", "旁边:pángbiān", "等候:děnghòu", "。:."),
-        correctAnswer = "请,大家,站在,电梯,旁边,等候,。",
-        illustrationRes = 0,
-        audioToSpeak = "请大家站在电梯门旁边耐心等候。"
-    ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u36_s1_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "电梯 坏 了 ， 我们 走 楼梯 吧 。",
-        targetPinyin = "Diàntī huài le , wǒmen zǒu lóutī ba .",
-        targetTranslation = "Lift rusak, ayo kita jalan lewat tangga saja.",
-        correctAnswer = "Diàntī huài le , wǒmen zǒu lóutī ba .\n电梯 坏 了 ， 我们 走 楼梯 吧 。",
+        targetHanzi = "住在二楼 平时走 楼梯既 方便又 锻炼 身体",
+        targetPinyin = "Zhùzàièrlóu píngshízǒu lóutījì fāngbiànyòu duànliàn shēntǐ",
+        targetTranslation = "Tinggal di lantai dua, naik tangga praktis sekaligus olahraga.",
         options = listOf(
-            "Diàntī huài le , wǒmen zǒu lóutī ba .\n电梯 坏 了 ， 我们 走 楼梯 吧 。",
-            "Qìchē huài le , wǒmen zuò dìtiě ba .\n汽车 坏 了 ， 我们 坐 地铁 吧 。",
-            "Ménsuǒ huài le , wǒmen jiào shīfu ba .\n门锁 坏 了 ， 我们 叫 师傅 吧 。"
+            "Tinggal di lantai dua, naik tangga praktis sekaligus olahraga.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "电梯坏了，我们走楼梯吧。"
+        correctAnswer = "Tinggal di lantai dua, naik tangga praktis sekaligus olahraga.",
+        audioToSpeak = "住在二楼平时走楼梯既方便又锻炼身体。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (电梯 -> lift / elevator)
     Exercise(
         id = "u36_s1_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "电梯",
-        targetPinyin = "diàntī",
-        targetTranslation = "lift / elevator",
-        correctAnswer = "lift / elevator",
-        audioToSpeak = "电梯",
-        pictureOptions = listOf(
-            PictureOption("u36_s1_p2_opt7_1", "lift / elevator", "", R.drawable.art_work_office, true),
-            PictureOption("u36_s1_p2_opt7_2", "sekolah", "", R.drawable.art_edu_school, false),
-            PictureOption("u36_s1_p2_opt7_3", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u36_s1_p2_opt7_4", "anak", "", R.drawable.art_child_girl, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这个 小区 附近有 超市 公园和 地铁站",
+        targetPinyin = "Zhège xiǎoqū fùjìnyǒu chāoshì gōngyuánhé dìtiězhàn",
+        targetTranslation = "Di dekat kompleks ini ada supermarket, taman, dan stasiun MRT.",
+        options = listOf(
+            "Di dekat kompleks ini ada supermarket, taman, dan stasiun MRT.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Di dekat kompleks ini ada supermarket, taman, dan stasiun MRT.",
+        audioToSpeak = "这个小区附近有超市公园和地铁站。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (lift -> diàntī)
     Exercise(
         id = "u36_s1_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "lift / elevator",
-        sentenceWithBlank = "电梯 (________)",
-        targetHanzi = "电梯",
-        targetPinyin = "diàntī",
-        correctAnswer = "dianti",
-        keyboardKeys = listOf("d", "i", "a", "n", "t", "e", "o", "u", "b", "g", "h", "j"),
-        audioToSpeak = "电梯"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "住在二楼 平时走 楼梯既 方便又 锻炼 身体",
+        targetPinyin = "Zhùzàièrlóu píngshízǒu lóutījì fāngbiànyòu duànliàn shēntǐ",
+        targetTranslation = "Tinggal di lantai dua, naik tangga praktis sekaligus olahraga.",
+        sentenceWithBlank = "Tinggal di lantai dua, naik tangga praktis sekaligus olahraga. (arti 小区 = ________)",
+        options = listOf("kompleks perumahan", "di sekitar", "tangga", "lift"),
+        correctAnswer = "kompleks perumahan",
+        audioToSpeak = "住在二楼平时走楼梯既方便又锻炼身体。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Lift gedung ini sangat cepat.)
     Exercise(
         id = "u36_s1_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Lift gedung ini bergerak sangat cepat.",
-        targetHanzi = "这 座 楼 的 电梯 非常 快 。",
-        targetPinyin = "Zhè zuò lóu de diàntī fēicháng kuài .",
-        wordChips = listOf("这:zhè", "座:zuò", "楼:lóu", "的:de", "电梯:diàntī", "非常:fēicháng", "快:kuài", "。:."),
-        correctAnswer = "这,座,楼,的,电梯,非常,快,。",
-        audioToSpeak = "这座楼的电梯非常快。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Tinggal di lantai dua, naik tangga praktis sekaligus olahraga.",
+        targetHanzi = "住在二楼 平时走 楼梯既 方便又 锻炼 身体",
+        targetPinyin = "Zhùzàièrlóu píngshízǒu lóutījì fāngbiànyòu duànliàn shēntǐ",
+        wordChips = listOf("住在二楼:Zhùzàièrlóu", "平时走:píngshízǒu", "楼梯既:lóutījì", "方便又:fāngbiànyòu", "锻炼:duànliàn", "身体:shēntǐ"),
+        correctAnswer = "住在二楼,平时走,楼梯既,方便又,锻炼,身体",
+        illustrationRes = 0,
+        audioToSpeak = "住在二楼平时走楼梯既方便又锻炼身体。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Tangga & Lift)
     Exercise(
-        id = "u36_s1_p2_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u36_s1_p2_m10_1", "楼梯", "lóutī", "tangga"),
-            MatchPairItem("u36_s1_p2_m10_2", "电梯", "diàntī", "lift"),
-            MatchPairItem("u36_s1_p2_m3", "大楼", "dàlóu", "gedung besar"),
-            MatchPairItem("u36_s1_p2_m4", "非常快", "fēicháng kuài", "sangat cepat")
-        )
+        id = "u36_s1_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Di dekat kompleks ini ada supermarket, taman, dan stasiun MRT.",
+        targetHanzi = "这个 小区 附近有 超市 公园和 地铁站",
+        targetPinyin = "Zhège xiǎoqū fùjìnyǒu chāoshì gōngyuánhé dìtiězhàn",
+        wordChips = listOf("这个:Zhège", "小区:xiǎoqū", "附近有:fùjìnyǒu", "超市:chāoshì", "公园和:gōngyuánhé", "地铁站:dìtiězhàn"),
+        correctAnswer = "这个,小区,附近有,超市,公园和,地铁站",
+        audioToSpeak = "这个小区附近有超市公园和地铁站。"
     )
 )

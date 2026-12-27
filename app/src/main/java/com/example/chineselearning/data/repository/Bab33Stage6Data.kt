@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 33 - Stage 6: Biru, Koper & Bagasi
+ * Kosakata: 蓝 (lán), 箱子 (xiāngzi), 行李 (xíngli)
+ */
+
+val bab33Stage6Part1Exercises = listOf(
+    Exercise(
+        id = "u33_s6_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "蓝",
+        targetPinyin = "lán",
+        targetTranslation = "biru",
+        correctAnswer = "biru",
+        audioToSpeak = "蓝",
+        pictureOptions = listOf(
+            PictureOption("u33_s6_p1_p1_1", "biru", "", R.drawable.art_edu_study, true),
+            PictureOption("u33_s6_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u33_s6_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u33_s6_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u33_s6_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "箱子",
+        targetPinyin = "xiāngzi",
+        targetTranslation = "koper / kotak",
+        correctAnswer = "koper / kotak",
+        audioToSpeak = "箱子",
+        pictureOptions = listOf(
+            PictureOption("u33_s6_p1_p2_1", "koper / kotak", "", R.drawable.art_tour_travel, true),
+            PictureOption("u33_s6_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u33_s6_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u33_s6_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u33_s6_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u33_s6_p1_q3_1", "蓝", "lán", "biru"),
+            MatchPairItem("u33_s6_p1_q3_2", "箱子", "xiāngzi", "koper / kotak"),
+            MatchPairItem("u33_s6_p1_q3_3", "衬衫", "chènshān", "kemeja"),
+            MatchPairItem("u33_s6_p1_q3_4", "大衣", "dàyī", "mantel panjang")
+        )
+    ),
+    Exercise(
+        id = "u33_s6_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "biru",
+        sentenceWithBlank = "蓝 (________)",
+        targetHanzi = "蓝",
+        targetPinyin = "lán",
+        correctAnswer = "lan",
+        keyboardKeys = listOf("l", "a", "n", "e", "i", "o", "u", "b", "d", "g", "h", "j"),
+        audioToSpeak = "蓝"
+    ),
+    Exercise(
+        id = "u33_s6_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "koper / kotak",
+        sentenceWithBlank = "箱子 (________)",
+        targetHanzi = "箱子",
+        targetPinyin = "xiāngzi",
+        correctAnswer = "xiangzi",
+        keyboardKeys = listOf("x", "i", "a", "n", "g", "z", "e", "o", "u", "b", "d", "h"),
+        audioToSpeak = "箱子"
+    ),
+    Exercise(
+        id = "u33_s6_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "今天 天空 非常 蓝",
+        targetPinyin = "Jīntiān tiānkōng fēicháng lán",
+        targetTranslation = "Langit hari ini sangat biru.",
+        options = listOf(
+            "Langit hari ini sangat biru.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Langit hari ini sangat biru.",
+        audioToSpeak = "今天天空非常蓝。"
+    ),
+    Exercise(
+        id = "u33_s6_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我已经 收拾 好 行李 了",
+        targetPinyin = "Wǒyǐjīng shōushi hǎo xíngli le",
+        targetTranslation = "Saya sudah selesai mengemas barang bawaan.",
+        options = listOf(
+            "Saya sudah selesai mengemas barang bawaan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saya sudah selesai mengemas barang bawaan.",
+        audioToSpeak = "我已经收拾好行李了。"
+    ),
+    Exercise(
+        id = "u33_s6_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "今天 天空 非常 蓝",
+        targetPinyin = "Jīntiān tiānkōng fēicháng lán",
+        targetTranslation = "Langit hari ini sangat biru.",
+        sentenceWithBlank = "Langit hari ini sangat biru. (arti 蓝 = ________)",
+        options = listOf("biru", "kemeja", "mantel panjang", "baju atasan"),
+        correctAnswer = "biru",
+        audioToSpeak = "今天天空非常蓝。"
+    ),
+    Exercise(
+        id = "u33_s6_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Langit hari ini sangat biru.",
+        targetHanzi = "今天 天空 非常 蓝",
+        targetPinyin = "Jīntiān tiānkōng fēicháng lán",
+        wordChips = listOf("今天:Jīntiān", "天空:tiānkōng", "非常:fēicháng", "蓝:lán"),
+        correctAnswer = "今天,天空,非常,蓝",
+        illustrationRes = 0,
+        audioToSpeak = "今天天空非常蓝。"
+    ),
+    Exercise(
+        id = "u33_s6_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Saya sudah selesai mengemas barang bawaan.",
+        targetHanzi = "我已经 收拾 好 行李 了",
+        targetPinyin = "Wǒyǐjīng shōushi hǎo xíngli le",
+        wordChips = listOf("我已经:Wǒyǐjīng", "收拾:shōushi", "好:hǎo", "行李:xíngli", "了:le"),
+        correctAnswer = "我已经,收拾,好,行李,了",
+        audioToSpeak = "我已经收拾好行李了。"
+    )
+)
+
+val bab33Stage6Part2Exercises = listOf(
+    Exercise(
+        id = "u33_s6_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "箱子",
+        targetPinyin = "xiāngzi",
+        targetTranslation = "koper / kotak",
+        correctAnswer = "koper / kotak",
+        audioToSpeak = "箱子",
+        pictureOptions = listOf(
+            PictureOption("u33_s6_p2_p1_1", "koper / kotak", "", R.drawable.art_two_friends, true),
+            PictureOption("u33_s6_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u33_s6_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u33_s6_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u33_s6_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "行李",
+        targetPinyin = "xíngli",
+        targetTranslation = "barang bawaan / bagasi",
+        correctAnswer = "barang bawaan / bagasi",
+        audioToSpeak = "行李",
+        pictureOptions = listOf(
+            PictureOption("u33_s6_p2_p2_1", "barang bawaan / bagasi", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u33_s6_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u33_s6_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u33_s6_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u33_s6_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u33_s6_p2_q3_1", "箱子", "xiāngzi", "koper / kotak"),
+            MatchPairItem("u33_s6_p2_q3_2", "行李", "xíngli", "barang bawaan / bagasi"),
+            MatchPairItem("u33_s6_p2_q3_3", "衬衫", "chènshān", "kemeja"),
+            MatchPairItem("u33_s6_p2_q3_4", "大衣", "dàyī", "mantel panjang")
+        )
+    ),
+    Exercise(
+        id = "u33_s6_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "koper / kotak",
+        sentenceWithBlank = "箱子 (________)",
+        targetHanzi = "箱子",
+        targetPinyin = "xiāngzi",
+        correctAnswer = "xiangzi",
+        keyboardKeys = listOf("x", "i", "a", "n", "g", "z", "e", "o", "u", "b", "d", "h"),
+        audioToSpeak = "箱子"
+    ),
+    Exercise(
+        id = "u33_s6_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "barang bawaan / bagasi",
+        sentenceWithBlank = "行李 (________)",
+        targetHanzi = "行李",
+        targetPinyin = "xíngli",
+        correctAnswer = "xingli",
+        keyboardKeys = listOf("x", "i", "n", "g", "l", "a", "e", "o", "u", "b", "d", "h"),
+        audioToSpeak = "行李"
+    ),
+    Exercise(
+        id = "u33_s6_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这个 蓝色的 拉杆 箱子 质量很 结实",
+        targetPinyin = "Zhège lánsède lāgǎn xiāngzi zhìliànghěn jiēshi",
+        targetTranslation = "Koper dorong warna biru ini kualitasnya sangat kokoh.",
+        options = listOf(
+            "Koper dorong warna biru ini kualitasnya sangat kokoh.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Koper dorong warna biru ini kualitasnya sangat kokoh.",
+        audioToSpeak = "这个蓝色的拉杆箱子质量很结实。"
+    ),
+    Exercise(
+        id = "u33_s6_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "请各位 旅客 看管好 自己的 随身 行李",
+        targetPinyin = "Qǐnggèwèi lǚkè kānguǎnhǎo zìjǐde suíshēn xíngli",
+        targetTranslation = "Harap seluruh penumpang menjaga baik-baik barang bawaannya.",
+        options = listOf(
+            "Harap seluruh penumpang menjaga baik-baik barang bawaannya.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Harap seluruh penumpang menjaga baik-baik barang bawaannya.",
+        audioToSpeak = "请各位旅客看管好自己的随身行李。"
+    ),
+    Exercise(
+        id = "u33_s6_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "这个 蓝色的 拉杆 箱子 质量很 结实",
+        targetPinyin = "Zhège lánsède lāgǎn xiāngzi zhìliànghěn jiēshi",
+        targetTranslation = "Koper dorong warna biru ini kualitasnya sangat kokoh.",
+        sentenceWithBlank = "Koper dorong warna biru ini kualitasnya sangat kokoh. (arti 箱子 = ________)",
+        options = listOf("koper", "kemeja", "mantel panjang", "baju atasan"),
+        correctAnswer = "koper",
+        audioToSpeak = "这个蓝色的拉杆箱子质量很结实。"
+    ),
+    Exercise(
+        id = "u33_s6_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Koper dorong warna biru ini kualitasnya sangat kokoh.",
+        targetHanzi = "这个 蓝色的 拉杆 箱子 质量很 结实",
+        targetPinyin = "Zhège lánsède lāgǎn xiāngzi zhìliànghěn jiēshi",
+        wordChips = listOf("这个:Zhège", "蓝色的:lánsède", "拉杆:lāgǎn", "箱子:xiāngzi", "质量很:zhìliànghěn", "结实:jiēshi"),
+        correctAnswer = "这个,蓝色的,拉杆,箱子,质量很,结实",
+        illustrationRes = 0,
+        audioToSpeak = "这个蓝色的拉杆箱子质量很结实。"
+    ),
+    Exercise(
+        id = "u33_s6_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Harap seluruh penumpang menjaga baik-baik barang bawaannya.",
+        targetHanzi = "请各位 旅客 看管好 自己的 随身 行李",
+        targetPinyin = "Qǐnggèwèi lǚkè kānguǎnhǎo zìjǐde suíshēn xíngli",
+        wordChips = listOf("请各位:Qǐnggèwèi", "旅客:lǚkè", "看管好:kānguǎnhǎo", "自己的:zìjǐde", "随身:suíshēn", "行李:xíngli"),
+        correctAnswer = "请各位,旅客,看管好,自己的,随身,行李",
+        audioToSpeak = "请各位旅客看管好自己的随身行李。"
+    )
+)
