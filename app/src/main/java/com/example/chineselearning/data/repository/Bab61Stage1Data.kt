@@ -13,27 +13,32 @@ val bab61Stage1Part1Exercises = listOf(
         title = "Pilih gambar yang benar",
         targetHanzi = "报名",
         targetPinyin = "bàomíng",
-        targetTranslation = "mendaftar",
-        correctAnswer = "mendaftar",
+        targetTranslation = "Mendaftar",
+        correctAnswer = "Mendaftar",
         audioToSpeak = "报名",
         pictureOptions = listOf(
-            PictureOption("u61_s1_p1_opt1_1", "mendaftar", "", R.drawable.art_edu_notebook, true),
-            PictureOption("u61_s1_p1_opt1_2", "hujan", "", R.drawable.art_weather_rain, false),
-            PictureOption("u61_s1_p1_opt1_3", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u61_s1_p1_opt1_4", "nasi", "", R.drawable.art_food_rice, false)
+            PictureOption("u61_s1_p1_opt1_1", "Mendaftar", "", R.drawable.art_edu_school, true),
+            PictureOption("u61_s1_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u61_s1_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u61_s1_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
 
     Exercise(
         id = "u61_s1_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Saya sudah mendaftar mengikuti ujian bahasa Mandarin bulan depan.",
-        targetHanzi = "我 已经 报名 参加 下个月 的 汉语 考试",
-        targetPinyin = "Wǒ yǐjīng bàomíng cānjiā xiàgèyuè de Hànyǔ kǎoshì",
-        wordChips = listOf("我:Wǒ", "已经:yǐjīng", "报名:bàomíng", "参加:cānjiā", "下个月:xiàgèyuè", "的:de", "汉语:Hànyǔ", "考试:kǎoshì"),
-        correctAnswer = "我,已经,报名,参加,下个月,的,汉语,考试",
-        audioToSpeak = "我已经报名参加下个月的汉语考试。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "入学",
+        targetPinyin = "rùxué",
+        targetTranslation = "Masuk sekolah / kuliah",
+        correctAnswer = "Masuk sekolah / kuliah",
+        audioToSpeak = "入学",
+        pictureOptions = listOf(
+            PictureOption("u61_s1_p1_opt2_1", "Masuk sekolah / kuliah", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u61_s1_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u61_s1_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u61_s1_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
     ),
 
     Exercise(
@@ -42,10 +47,9 @@ val bab61Stage1Part1Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u61_s1_p1_m3_1", "报名", "bàomíng", "mendaftar"),
-            MatchPairItem("u61_s1_p1_m3_2", "毕业", "bìyè", "lulus kuliah"),
-            MatchPairItem("u61_s1_p1_m3_3", "大学", "dàxué", "universitas"),
-            MatchPairItem("u61_s1_p1_m3_4", "计划", "jìhuà", "rencana")
+            MatchPairItem("u61_s1_p1_m3_1", "报名", "bàomíng", "Mendaftar"),
+            MatchPairItem("u61_s1_p1_m3_2", "入学", "rùxué", "Masuk sekolah / kuliah"),
+            MatchPairItem("u61_s1_p1_m3_3", "身份证", "shēnfènzhèng", "Kartu identitas")
         )
     ),
 
@@ -53,97 +57,86 @@ val bab61Stage1Part1Exercises = listOf(
         id = "u61_s1_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "mendaftar",
+        targetTranslation = "Mendaftar",
         sentenceWithBlank = "报名 (________)",
         targetHanzi = "报名",
         targetPinyin = "bàomíng",
         correctAnswer = "baoming",
-        keyboardKeys = listOf("b", "a", "o", "m", "i", "n", "g", "e", "u", "d", "h", "j"),
+        keyboardKeys = listOf("b", "a", "o", "m", "i", "n", "g", "e", "u", "h", "s", "t"),
         audioToSpeak = "报名"
     ),
 
     Exercise(
         id = "u61_s1_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Musim panas tahun depan dia akan lulus dari Universitas Beijing.",
-        targetHanzi = "明年 夏天 她 将 从 北京 大学 毕业",
-        targetPinyin = "Míngnián xiàtiān tā jiāng cóng Běijīng dàxué bìyè",
-        wordChips = listOf("明年:Míngnián", "夏天:xiàtiān", "她:tā", "将:jiāng", "从:cóng", "北京:Běijīng", "大学:dàxué", "毕业:bìyè"),
-        correctAnswer = "明年,夏天,她,将,从,北京,大学,毕业",
-        illustrationRes = 0,
-        audioToSpeak = "明年夏天她将从北京大学毕业。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Masuk sekolah / kuliah",
+        sentenceWithBlank = "入学 (________)",
+        targetHanzi = "入学",
+        targetPinyin = "rùxué",
+        correctAnswer = "ruxue",
+        keyboardKeys = listOf("r", "u", "x", "e", "a", "i", "o", "n", "g", "h", "s", "t"),
+        audioToSpeak = "入学"
     ),
 
     Exercise(
         id = "u61_s1_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "大学 毕业 以后 他 打算 去 科技 公司 工作",
-        targetPinyin = "Dàxué bìyè yǐhòu tā dǎsuàn qù kējì gōngsī gōngzuò",
-        targetTranslation = "Setelah lulus kuliah dia berencana bekerja di perusahaan teknologi.",
-        correctAnswer = "Dàxué bìyè yǐhòu tā dǎsuàn qù kējì gōngsī gōngzuò\n大学 毕业 以后 他 打算 去 科技 公司 工作",
+        targetHanzi = "我 今天 去 报名。",
+        targetPinyin = "Wǒ jīntiān qù bàomíng.",
+        targetTranslation = "Hari ini saya pergi mendaftar.",
+        correctAnswer = "Hari ini saya pergi mendaftar.",
+        audioToSpeak = "我今天去报名。",
         options = listOf(
-            "Dàxué bìyè yǐhòu tā dǎsuàn qù kējì gōngsī gōngzuò\n大学 毕业 以后 他 打算 去 科技 公司 工作",
-            "Zhōumò fàngjià yǐhòu tā zhǔnbèi qù gōngyuán pāi zhàopiàn\n周末 放假 以后 她 准备 去 公园 拍 照片",
-            "Jīntiān xiàwǔ wǒmen yìqǐ qù túshūguǎn jiè cídiǎn\n今天 下午 我们 一起 去 图书馆 借 词典"
-        ),
-        audioToSpeak = "大学毕业以后，他打算去科技公司工作。"
+            "Hari ini saya pergi mendaftar.",
+            "Kamu belajar jurusan apa?",
+            "Dia adalah dekan kami.",
+            "Saya belajar bahasa Mandarin di fakultas bahasa."
+        )
     ),
 
     Exercise(
         id = "u61_s1_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "毕业",
-        targetPinyin = "bìyè",
-        targetTranslation = "lulus kuliah",
-        correctAnswer = "lulus kuliah",
-        audioToSpeak = "毕业",
-        pictureOptions = listOf(
-            PictureOption("u61_s1_p1_opt7_1", "lulus kuliah", "", R.drawable.art_trophy_celebration, true),
-            PictureOption("u61_s1_p1_opt7_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u61_s1_p1_opt7_3", "hotel", "", R.drawable.art_tour_hotel, false),
-            PictureOption("u61_s1_p1_opt7_4", "kue", "", R.drawable.art_food_cake, false)
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "请 带 身份证。",
+        targetPinyin = "Qǐng dài shēnfènzhèng.",
+        targetTranslation = "Tolong bawa kartu identitas.",
+        correctAnswer = "Tolong bawa kartu identitas.",
+        illustrationRes = 0,
+        audioToSpeak = "请带身份证。",
+        options = listOf(
+            "Tolong bawa kartu identitas.",
+            "Saya belajar bahasa Mandarin di fakultas bahasa.",
+            "Dia sangat menyukai jurusannya sendiri.",
+            "Profesor Li sangat terkenal."
         )
     ),
 
     Exercise(
         id = "u61_s1_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "lulus",
-        sentenceWithBlank = "毕业 (________)",
-        targetHanzi = "毕业",
-        targetPinyin = "bìyè",
-        correctAnswer = "biye",
-        keyboardKeys = listOf("b", "i", "y", "e", "a", "o", "u", "d", "g", "h", "j", "l"),
-        audioToSpeak = "毕业"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Hari ini saya pergi mendaftar.",
+        targetHanzi = "我 今天 去 报名。",
+        targetPinyin = "Wǒ jīntiān qù bàomíng.",
+        wordChips = listOf("我:Wǒ", "今天:jīntiān", "去:qù", "报名。:bàomíng."),
+        correctAnswer = "我,今天,去,报名。",
+        illustrationRes = 0,
+        audioToSpeak = "我今天去报名。"
     ),
 
     Exercise(
         id = "u61_s1_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Banyak siswa aktif mendaftar mengikuti lomba pidato kampus.",
-        targetHanzi = "很多 同学 积极 报名 参加 演讲 比赛",
-        targetPinyin = "Hěnduō tóngxué jījí bàomíng cānjiā yǎnjiǎng bǐsài",
-        wordChips = listOf("很多:Hěnduō", "同学:tóngxué", "积极:jījí", "报名:bàomíng", "参加:cānjiā", "演讲:yǎnjiǎng", "比赛:bǐsài"),
-        correctAnswer = "很多,同学,积极,报名,参加,演讲,比赛",
-        audioToSpeak = "很多同学积极报名参加演讲比赛。"
-    ),
-
-    Exercise(
-        id = "u61_s1_p1_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u61_s1_p1_m10_1", "报名", "bàomíng", "mendaftar"),
-            MatchPairItem("u61_s1_p1_m10_2", "毕业", "bìyè", "lulus"),
-            MatchPairItem("u61_s1_p1_m10_3", "演讲", "yǎnjiǎng", "pidato"),
-            MatchPairItem("u61_s1_p1_m10_4", "科技", "kējì", "teknologi")
-        )
+        targetTranslation = "Tolong bawa kartu identitas.",
+        targetHanzi = "请 带 身份证。",
+        targetPinyin = "Qǐng dài shēnfènzhèng.",
+        wordChips = listOf("请:Qǐng", "带:dài", "身份证。:shēnfènzhèng."),
+        correctAnswer = "请,带,身份证。",
+        audioToSpeak = "请带身份证。"
     )
 )
 
@@ -152,29 +145,34 @@ val bab61Stage1Part2Exercises = listOf(
         id = "u61_s1_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "毕业生",
-        targetPinyin = "bìyèshēng",
-        targetTranslation = "wisudawan lulusan",
-        correctAnswer = "wisudawan lulusan",
-        audioToSpeak = "毕业生",
+        targetHanzi = "入学",
+        targetPinyin = "rùxué",
+        targetTranslation = "Masuk sekolah / kuliah",
+        correctAnswer = "Masuk sekolah / kuliah",
+        audioToSpeak = "入学",
         pictureOptions = listOf(
-            PictureOption("u61_s1_p2_opt1_1", "wisudawan lulusan", "", R.drawable.art_person_murid, true),
-            PictureOption("u61_s1_p2_opt1_2", "jam", "", R.drawable.art_time_clock, false),
-            PictureOption("u61_s1_p2_opt1_3", "dingin", "", R.drawable.art_weather_cold, false),
-            PictureOption("u61_s1_p2_opt1_4", "teh", "", R.drawable.art_food_tea, false)
+            PictureOption("u61_s1_p2_opt1_1", "Masuk sekolah / kuliah", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u61_s1_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u61_s1_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u61_s1_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
 
     Exercise(
         id = "u61_s1_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Kampus mengadakan bursa kerja khusus bagi para lulusan tahun ini.",
-        targetHanzi = "学校 为 今年 的 毕业生 举办 招聘会",
-        targetPinyin = "Xuéxiào wèi jīnnián de bìyèshēng jǔbàn zhāopìnhuì",
-        wordChips = listOf("学校:Xuéxiào", "为:wèi", "今年:jīnnián", "的:de", "毕业生:bìyèshēng", "举办:jǔbàn", "招聘会:zhāopìnhuì"),
-        correctAnswer = "学校,为,今年,的,毕业生,举办,招聘会",
-        audioToSpeak = "学校为今年的毕业生举办招聘会。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "身份证",
+        targetPinyin = "shēnfènzhèng",
+        targetTranslation = "Kartu identitas",
+        correctAnswer = "Kartu identitas",
+        audioToSpeak = "身份证",
+        pictureOptions = listOf(
+            PictureOption("u61_s1_p2_opt2_1", "Kartu identitas", "", R.drawable.art_digi_internet, true),
+            PictureOption("u61_s1_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u61_s1_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u61_s1_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+        )
     ),
 
     Exercise(
@@ -183,10 +181,9 @@ val bab61Stage1Part2Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u61_s1_p2_m3_1", "毕业生", "bìyèshēng", "lulusan / wisudawan"),
-            MatchPairItem("u61_s1_p2_m3_2", "博士", "bóshì", "doktor (S3 / PhD)"),
-            MatchPairItem("u61_s1_p2_m3_3", "学位", "xuéwèi", "gelar akademik"),
-            MatchPairItem("u61_s1_p2_m3_4", "招聘会", "zhāopìnhuì", "bursa kerja")
+            MatchPairItem("u61_s1_p2_m3_1", "报名", "bàomíng", "Mendaftar"),
+            MatchPairItem("u61_s1_p2_m3_2", "入学", "rùxué", "Masuk sekolah / kuliah"),
+            MatchPairItem("u61_s1_p2_m3_3", "身份证", "shēnfènzhèng", "Kartu identitas")
         )
     ),
 
@@ -194,96 +191,85 @@ val bab61Stage1Part2Exercises = listOf(
         id = "u61_s1_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "lulusan / wisudawan",
-        sentenceWithBlank = "毕业生 (________)",
-        targetHanzi = "毕业生",
-        targetPinyin = "bìyèshēng",
-        correctAnswer = "biyesheng",
-        keyboardKeys = listOf("b", "i", "y", "e", "s", "h", "n", "g", "a", "o", "u", "d"),
-        audioToSpeak = "毕业生"
+        targetTranslation = "Masuk sekolah / kuliah",
+        sentenceWithBlank = "入学 (________)",
+        targetHanzi = "入学",
+        targetPinyin = "rùxué",
+        correctAnswer = "ruxue",
+        keyboardKeys = listOf("r", "u", "x", "e", "a", "i", "o", "n", "g", "h", "s", "t"),
+        audioToSpeak = "入学"
     ),
 
     Exercise(
         id = "u61_s1_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Kakak laki-laki saya sedang menempuh gelar doktor di bidang fisika.",
-        targetHanzi = "我 哥哥 正在 攻读 物理 博士 学位",
-        targetPinyin = "Wǒ gēge zhèngzài gōngdú wùlǐ bóshì xuéwèi",
-        wordChips = listOf("我:Wǒ", "哥哥:gēge", "正在:zhèngzài", "攻读:gōngdú", "物理:wùlǐ", "博士:bóshì", "学位:xuéwèi"),
-        correctAnswer = "我,哥哥,正在,攻读,物理,博士,学位",
-        illustrationRes = 0,
-        audioToSpeak = "我哥哥正在攻读物理博士学位。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Kartu identitas",
+        sentenceWithBlank = "身份证 (________)",
+        targetHanzi = "身份证",
+        targetPinyin = "shēnfènzhèng",
+        correctAnswer = "shenfenzheng",
+        keyboardKeys = listOf("s", "h", "e", "n", "f", "z", "g", "a", "i", "o", "u", "t"),
+        audioToSpeak = "身份证"
     ),
 
     Exercise(
         id = "u61_s1_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "今年 许多 优秀 毕业生 找到 了 理想 工作",
-        targetPinyin = "Jīnnián xǔduō yōuxiù bìyèshēng zhǎodào le lǐxiǎng gōngzuò",
-        targetTranslation = "Lulusan berprestasi tahun ini telah menemukan pekerjaan impian mereka.",
-        correctAnswer = "Jīnnián xǔduō yōuxiù bìyèshēng zhǎodào le lǐxiǎng gōngzuò\n今年 许多 优秀 毕业生 找到 了 理想 工作",
+        targetHanzi = "弟弟 九月 就 要 入学 了。",
+        targetPinyin = "Dìdi jiǔyuè jiù yào rùxué le.",
+        targetTranslation = "Adik laki-laki akan masuk sekolah bulan September.",
+        correctAnswer = "Adik laki-laki akan masuk sekolah bulan September.",
+        audioToSpeak = "弟弟九月就要入学了。",
         options = listOf(
-            "Jīnnián xǔduō yōuxiù bìyèshēng zhǎodào le lǐxiǎng gōngzuò\n今年 许多 优秀 毕业生 找到 了 理想 工作",
-            "Jīntiān xǔduō wàiguó yóukè cānguān le gǔlǎo gōngdiàn\n今天 许多 外国 游客 参观 了 古老 宫殿",
-            "Zuótiān xiàwǔ shèqū jūmín yìqǐ qīnglǐ le huāyuán\n昨天 下午 社区 居民 一起 清理 了 花园"
-        ),
-        audioToSpeak = "今年许多优秀毕业生找到了理想工作。"
+            "Adik laki-laki akan masuk sekolah bulan September.",
+            "Dia adalah dekan kami.",
+            "Saya belajar bahasa Mandarin di fakultas bahasa.",
+            "Dia sangat menyukai jurusannya sendiri."
+        )
     ),
 
     Exercise(
         id = "u61_s1_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "博士",
-        targetPinyin = "bóshì",
-        targetTranslation = "doktor S3",
-        correctAnswer = "doktor S3",
-        audioToSpeak = "博士",
-        pictureOptions = listOf(
-            PictureOption("u61_s1_p2_opt7_1", "doktor S3", "", R.drawable.art_person_guru, true),
-            PictureOption("u61_s1_p2_opt7_2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u61_s1_p2_opt7_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u61_s1_p2_opt7_4", "kantor", "", R.drawable.art_work_office, false)
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "报名 的 时候 需要 用 身份证。",
+        targetPinyin = "Bàomíng de shíhou xūyào yòng shēnfènzhèng.",
+        targetTranslation = "Saat mendaftar perlu menggunakan kartu identitas.",
+        correctAnswer = "Saat mendaftar perlu menggunakan kartu identitas.",
+        illustrationRes = 0,
+        audioToSpeak = "报名的时候需要用身份证。",
+        options = listOf(
+            "Saat mendaftar perlu menggunakan kartu identitas.",
+            "Dia sangat menyukai jurusannya sendiri.",
+            "Profesor Li sangat terkenal.",
+            "Di dalam ruang kelas sangat tenang."
         )
     ),
 
     Exercise(
         id = "u61_s1_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "doktor (gelar S3)",
-        sentenceWithBlank = "博士 (________)",
-        targetHanzi = "博士",
-        targetPinyin = "bóshì",
-        correctAnswer = "boshi",
-        keyboardKeys = listOf("b", "o", "s", "h", "i", "a", "e", "u", "d", "g", "j", "l"),
-        audioToSpeak = "博士"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Adik laki-laki akan masuk sekolah bulan September.",
+        targetHanzi = "弟弟 九月 就 要 入学 了。",
+        targetPinyin = "Dìdi jiǔyuè jiù yào rùxué le.",
+        wordChips = listOf("弟弟:Dìdi", "九月:jiǔyuè", "就:jiù", "要:yào", "入学:rùxué", "了。:le."),
+        correctAnswer = "弟弟,九月,就,要,入学,了。",
+        illustrationRes = 0,
+        audioToSpeak = "弟弟九月就要入学了。"
     ),
 
     Exercise(
         id = "u61_s1_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Doktor Wang adalah pakar terkenal di bidang kecerdasan buatan.",
-        targetHanzi = "王 博士 是 人工智能 领域 的 专家",
-        targetPinyin = "Wáng bóshì shì réngōngzhìnéng lǐngyù de zhuānjiā",
-        wordChips = listOf("王:Wáng", "博士:bóshì", "是:shì", "人工智能:réngōngzhìnéng", "领域:lǐngyù", "的:de", "专家:zhuānjiā"),
-        correctAnswer = "王,博士,是,人工智能,领域,的,专家",
-        audioToSpeak = "王博士是人工智能领域的专家。"
-    ),
-
-    Exercise(
-        id = "u61_s1_p2_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u61_s1_p2_m10_1", "报名", "bàomíng", "mendaftar"),
-            MatchPairItem("u61_s1_p2_m10_2", "毕业", "bìyè", "lulus"),
-            MatchPairItem("u61_s1_p2_m10_3", "毕业生", "bìyèshēng", "wisudawan"),
-            MatchPairItem("u61_s1_p2_m10_4", "博士", "bóshì", "doktor S3")
-        )
+        targetTranslation = "Saat mendaftar perlu menggunakan kartu identitas.",
+        targetHanzi = "报名 的 时候 需要 用 身份证。",
+        targetPinyin = "Bàomíng de shíhou xūyào yòng shēnfènzhèng.",
+        wordChips = listOf("报名:Bàomíng", "的:de", "时候:shíhou", "需要:xūyào", "用:yòng", "身份证。:shēnfènzhèng."),
+        correctAnswer = "报名,的,时候,需要,用,身份证。",
+        audioToSpeak = "报名的时候需要用身份证。"
     )
 )
