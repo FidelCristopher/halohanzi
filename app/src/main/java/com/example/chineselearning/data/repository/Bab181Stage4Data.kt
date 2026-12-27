@@ -11,16 +11,16 @@ val bab181Stage4Part1Exercises = listOf(
         id = "u181_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "明确",
-        targetPinyin = "míngquè",
-        targetTranslation = "jelas / tegas",
-        correctAnswer = "jelas / tegas",
-        audioToSpeak = "明确",
+        targetHanzi = "预测",
+        targetPinyin = "yùcè",
+        targetTranslation = "memprediksi, meramalkan",
+        correctAnswer = "memprediksi, meramalkan",
+        audioToSpeak = "预测",
         pictureOptions = listOf(
-            PictureOption("u181_s4_p1_opt1_1", "jelas / tegas", "", R.drawable.art_edu_exam_test, true),
-            PictureOption("u181_s4_p1_opt1_2", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u181_s4_p1_opt1_3", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u181_s4_p1_opt1_4", "kamar", "", R.drawable.art_fam_room, false)
+            PictureOption("u181_s4_p1_opt1_1", "memprediksi, meramalkan", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u181_s4_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u181_s4_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u181_s4_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
 
@@ -28,16 +28,16 @@ val bab181Stage4Part1Exercises = listOf(
         id = "u181_s4_p1_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "确定",
-        targetPinyin = "quèdìng",
-        targetTranslation = "memastikan / pasti",
-        correctAnswer = "memastikan / pasti",
-        audioToSpeak = "确定",
+        targetHanzi = "预计",
+        targetPinyin = "yùjì",
+        targetTranslation = "memperkirakan, mengestimasi",
+        correctAnswer = "memperkirakan, mengestimasi",
+        audioToSpeak = "预计",
         pictureOptions = listOf(
-            PictureOption("u181_s4_p1_opt2_1", "memastikan / pasti", "", R.drawable.art_cal_today, true),
-            PictureOption("u181_s4_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u181_s4_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u181_s4_p1_opt2_4", "jam tangan", "", R.drawable.art_acc_wristwatch, false)
+            PictureOption("u181_s4_p1_opt2_1", "memperkirakan, mengestimasi", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u181_s4_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u181_s4_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u181_s4_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
 
@@ -47,10 +47,9 @@ val bab181Stage4Part1Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u181_s4_p1_m3_1", "明确", "míngquè", "jelas / tegas"),
-            MatchPairItem("u181_s4_p1_m3_2", "确定", "quèdìng", "memastikan / pasti"),
-            MatchPairItem("u181_s4_p1_m3_3", "说不定", "shuōbudìng", "siapa tahu / barangkali"),
-            MatchPairItem("u181_s4_p1_m3_4", "稳定", "wěndìng", "stabil / mantap")
+            MatchPairItem("u181_s4_p1_m3_1", "预测", "yùcè", "memprediksi, meramalkan"),
+            MatchPairItem("u181_s4_p1_m3_2", "预计", "yùjì", "memperkirakan, mengestimasi"),
+            MatchPairItem("u181_s4_p1_m3_3", "可见", "kějiàn", "terlihat jelas, tampak bahwa")
         )
     ),
 
@@ -58,42 +57,42 @@ val bab181Stage4Part1Exercises = listOf(
         id = "u181_s4_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "jelas / tegas",
-        sentenceWithBlank = "明确 (________)",
-        targetHanzi = "明确",
-        targetPinyin = "míngquè",
-        correctAnswer = "mingque",
-        keyboardKeys = listOf("m", "i", "n", "g", "q", "u", "e", "a", "o", "h", "s", "t"),
-        audioToSpeak = "明确"
+        targetTranslation = "memprediksi, meramalkan",
+        sentenceWithBlank = "预测 (________)",
+        targetHanzi = "预测",
+        targetPinyin = "yùcè",
+        correctAnswer = "yuce",
+        keyboardKeys = listOf("y", "u", "c", "e", "a", "i", "o", "n", "g", "h", "s", "t"),
+        audioToSpeak = "预测"
     ),
 
     Exercise(
         id = "u181_s4_p1_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "memastikan / pasti",
-        sentenceWithBlank = "确定 (________)",
-        targetHanzi = "确定",
-        targetPinyin = "quèdìng",
-        correctAnswer = "queding",
-        keyboardKeys = listOf("q", "u", "e", "d", "i", "n", "g", "a", "o", "h", "s", "t"),
-        audioToSpeak = "确定"
+        targetTranslation = "memperkirakan, mengestimasi",
+        sentenceWithBlank = "预计 (________)",
+        targetHanzi = "预计",
+        targetPinyin = "yùjì",
+        correctAnswer = "yuji",
+        keyboardKeys = listOf("y", "u", "j", "i", "a", "e", "o", "n", "g", "h", "s", "t"),
+        audioToSpeak = "预计"
     ),
 
     Exercise(
         id = "u181_s4_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "我们 首先 要 明确 这 次 活动 的 主要 目标 。",
-        targetPinyin = "Wǒmen shǒuxiān yào míngquè zhè cì huódòng de zhǔyào mùbiāo .",
-        targetTranslation = "Pertama-tama kita harus memperjelas tujuan utama acara ini.",
-        correctAnswer = "Pertama-tama kita harus memperjelas tujuan utama acara ini.",
-        audioToSpeak = "我们首先要明确这次活动的主要目标。",
+        targetHanzi = "天气 很 难 预测。",
+        targetPinyin = "Tiānqì hěn nán yùcè.",
+        targetTranslation = "Cuaca sangat sulit diprediksi.",
+        correctAnswer = "Cuaca sangat sulit diprediksi.",
+        audioToSpeak = "天气很难预测。",
         options = listOf(
-            "Pertama-tama kita harus memperjelas tujuan utama acara ini.",
-            "Tolong pastikan lagi jam keberangkatan kereta besok.",
-            "Coba saja dulu, siapa tahu kamu bisa menang!",
-            "Koneksi internet di kantor hari ini sangat stabil."
+            "Cuaca sangat sulit diprediksi.",
+            "Kamu punya pertanyaan apa?",
+            "Siapa tahu ia sudah pulang ke rumah.",
+            "Saya masih memiliki keraguan tentang hal ini."
         )
     ),
 
@@ -101,17 +100,17 @@ val bab181Stage4Part1Exercises = listOf(
         id = "u181_s4_p1_q7",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Apa yang Anda dengar?",
-        targetHanzi = "你 确定 明天 下午 有空 一起 喝 咖啡 吗 ？",
-        targetPinyin = "Nǐ quèdìng míngtiān xiàwǔ yǒukòng yìqǐ hē kāfēi ma ?",
-        targetTranslation = "Kamu yakin besok sore ada waktu kosong untuk ngopi bareng?",
-        correctAnswer = "Kamu yakin besok sore ada waktu kosong untuk ngopi bareng?",
+        targetHanzi = "我们 预计 五点 到。",
+        targetPinyin = "Wǒmen yùjì wǔdiǎn dào.",
+        targetTranslation = "Kami diperkirakan tiba pukul lima.",
+        correctAnswer = "Kami diperkirakan tiba pukul lima.",
         illustrationRes = 0,
-        audioToSpeak = "你确定明天下午有空一起喝咖啡吗？",
+        audioToSpeak = "我们预计五点到。",
         options = listOf(
-            "Kamu yakin besok sore ada waktu kosong untuk ngopi bareng?",
-            "Aturan lomba sudah tertulis sangat jelas di situs web.",
-            "Siapa tahu sore nanti matahari akan keluar lagi.",
-            "Ia sekarang memiliki pekerjaan dan penghasilan yang stabil."
+            "Kami diperkirakan tiba pukul lima.",
+            "Rapat ini diperkirakan berlangsung dua jam.",
+            "Ia adalah orang yang dapat diandalkan.",
+            "Tujuannya sangat jelas."
         )
     ),
 
@@ -119,37 +118,25 @@ val bab181Stage4Part1Exercises = listOf(
         id = "u181_s4_p1_q8",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Apa yang Anda dengar?",
-        targetTranslation = "Manajer membagikan tugas yang sangat jelas kepada semua orang.",
-        targetHanzi = "经理 给 大家 分配 了 非常 明确 的 任务 。",
-        targetPinyin = "Jīnglǐ gěi dàjiā fēnpèi le fēicháng míngquè de rènwu .",
-        wordChips = listOf("经理:Jīnglǐ", "给:gěi", "大家:dàjiā", "分配:fēnpèi", "了:le", "非常:fēicháng", "明确:míngquè", "的:de", "任务:rènwu", "。:."),
-        correctAnswer = "经理,给,大家,分配,了,非常,明确,的,任务,。",
+        targetTranslation = "Cuaca sangat sulit diprediksi.",
+        targetHanzi = "天气 很 难 预测。",
+        targetPinyin = "Tiānqì hěn nán yùcè.",
+        wordChips = listOf("天气:Tiānqì", "很:hěn", "难:nán", "预测。:yùcè."),
+        correctAnswer = "天气,很,难,预测。",
         illustrationRes = 0,
-        audioToSpeak = "经理给大家分配了非常明确的任务。"
+        audioToSpeak = "天气很难预测。"
     ),
 
     Exercise(
         id = "u181_s4_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Sebelum berangkat pastikan sekali lagi pintu dan jendela sudah tertutup rapat.",
-        targetHanzi = "出发 前 再 确定 一下 门窗 都 关 好 了 。",
-        targetPinyin = "Chūfā qián zài quèdìng yíxià ménchuāng dōu guān hǎo le .",
-        wordChips = listOf("出发:Chūfā", "前:qián", "再:zài", "确定:quèdìng", "一下:yíxià", "门窗:ménchuāng", "都:dōu", "关:guān", "好:hǎo", "了:le", "。:."),
-        correctAnswer = "出发,前,再,确定,一下,门窗,都,关,好,了,。",
-        audioToSpeak = "出发前再确定一下门窗都关好了。"
-    ),
-
-    Exercise(
-        id = "u181_s4_p1_q10",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Lokasi pasti rapat sudah ditetapkan.",
-        targetHanzi = "会议 的 具体 地点 已经 确定 下来 了 。",
-        targetPinyin = "Huìyì de jùtǐ dìdiǎn yǐjīng quèdìng xiàlái le .",
-        wordChips = listOf("会议:Huìyì", "的:de", "具体:jùtǐ", "地点:dìdiǎn", "已经:yǐjīng", "确定:quèdìng", "下来:xiàlái", "了:le", "。:."),
-        correctAnswer = "会议,的,具体,地点,已经,确定,下来,了,。",
-        audioToSpeak = "会议的具体地点已经确定下来了。"
+        targetTranslation = "Kami diperkirakan tiba pukul lima.",
+        targetHanzi = "我们 预计 五点 到。",
+        targetPinyin = "Wǒmen yùjì wǔdiǎn dào.",
+        wordChips = listOf("我们:Wǒmen", "预计:yùjì", "五点:wǔdiǎn", "到。:dào."),
+        correctAnswer = "我们,预计,五点,到。",
+        audioToSpeak = "我们预计五点到。"
     )
 )
 
@@ -158,16 +145,16 @@ val bab181Stage4Part2Exercises = listOf(
         id = "u181_s4_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "说不定",
-        targetPinyin = "shuōbudìng",
-        targetTranslation = "siapa tahu / barangkali",
-        correctAnswer = "siapa tahu / barangkali",
-        audioToSpeak = "说不定",
+        targetHanzi = "预计",
+        targetPinyin = "yùjì",
+        targetTranslation = "memperkirakan, mengestimasi",
+        correctAnswer = "memperkirakan, mengestimasi",
+        audioToSpeak = "预计",
         pictureOptions = listOf(
-            PictureOption("u181_s4_p2_opt1_1", "siapa tahu / barangkali", "", R.drawable.art_log_question, true),
-            PictureOption("u181_s4_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u181_s4_p2_opt1_3", "jaket", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u181_s4_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u181_s4_p2_opt1_1", "memperkirakan, mengestimasi", "", R.drawable.art_edu_school, true),
+            PictureOption("u181_s4_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u181_s4_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u181_s4_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
 
@@ -175,14 +162,14 @@ val bab181Stage4Part2Exercises = listOf(
         id = "u181_s4_p2_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "稳定",
-        targetPinyin = "wěndìng",
-        targetTranslation = "stabil / mantap",
-        correctAnswer = "stabil / mantap",
-        audioToSpeak = "稳定",
+        targetHanzi = "可见",
+        targetPinyin = "kějiàn",
+        targetTranslation = "terlihat jelas, tampak bahwa",
+        correctAnswer = "terlihat jelas, tampak bahwa",
+        audioToSpeak = "可见",
         pictureOptions = listOf(
-            PictureOption("u181_s4_p2_opt2_1", "stabil / mantap", "", R.drawable.art_med_healthy, true),
-            PictureOption("u181_s4_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u181_s4_p2_opt2_1", "terlihat jelas, tampak bahwa", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u181_s4_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u181_s4_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u181_s4_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
@@ -194,10 +181,9 @@ val bab181Stage4Part2Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u181_s4_p2_m3_1", "明确", "míngquè", "jelas / tegas"),
-            MatchPairItem("u181_s4_p2_m3_2", "确定", "quèdìng", "memastikan / pasti"),
-            MatchPairItem("u181_s4_p2_m3_3", "说不定", "shuōbudìng", "siapa tahu / barangkali"),
-            MatchPairItem("u181_s4_p2_m3_4", "稳定", "wěndìng", "stabil / mantap")
+            MatchPairItem("u181_s4_p2_m3_1", "预测", "yùcè", "memprediksi, meramalkan"),
+            MatchPairItem("u181_s4_p2_m3_2", "预计", "yùjì", "memperkirakan, mengestimasi"),
+            MatchPairItem("u181_s4_p2_m3_3", "可见", "kějiàn", "terlihat jelas, tampak bahwa")
         )
     ),
 
@@ -205,42 +191,42 @@ val bab181Stage4Part2Exercises = listOf(
         id = "u181_s4_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "siapa tahu / barangkali",
-        sentenceWithBlank = "说不定 (________)",
-        targetHanzi = "说不定",
-        targetPinyin = "shuōbudìng",
-        correctAnswer = "shuobuding",
-        keyboardKeys = listOf("s", "h", "u", "o", "b", "d", "i", "n", "g", "a", "e", "t"),
-        audioToSpeak = "说不定"
+        targetTranslation = "memperkirakan, mengestimasi",
+        sentenceWithBlank = "预计 (________)",
+        targetHanzi = "预计",
+        targetPinyin = "yùjì",
+        correctAnswer = "yuji",
+        keyboardKeys = listOf("y", "u", "j", "i", "a", "e", "o", "n", "g", "h", "s", "t"),
+        audioToSpeak = "预计"
     ),
 
     Exercise(
         id = "u181_s4_p2_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "stabil / mantap",
-        sentenceWithBlank = "稳定 (________)",
-        targetHanzi = "稳定",
-        targetPinyin = "wěndìng",
-        correctAnswer = "wending",
-        keyboardKeys = listOf("w", "e", "n", "d", "i", "g", "a", "o", "u", "h", "s", "t"),
-        audioToSpeak = "稳定"
+        targetTranslation = "terlihat jelas, tampak bahwa",
+        sentenceWithBlank = "可见 (________)",
+        targetHanzi = "可见",
+        targetPinyin = "kějiàn",
+        correctAnswer = "kejian",
+        keyboardKeys = listOf("k", "e", "j", "i", "a", "n", "o", "u", "g", "h", "s", "t"),
+        audioToSpeak = "可见"
     ),
 
     Exercise(
         id = "u181_s4_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "带上 雨伞 吧 ， 下午 说不定 会 突然 下雨 。",
-        targetPinyin = "Dàishàng yǔsǎn ba , xiàwǔ shuōbudìng huì tūrán xiàyǔ .",
-        targetTranslation = "Bawa payung saja ya, sore nanti siapa tahu tiba-tiba turun hujan.",
-        correctAnswer = "Bawa payung saja ya, sore nanti siapa tahu tiba-tiba turun hujan.",
-        audioToSpeak = "带上雨伞吧，下午说不定会突然下雨。",
+        targetHanzi = "由此 可见 他 非常 努力。",
+        targetPinyin = "Yóucǐ kějiàn tā fēicháng nǔlì.",
+        targetTranslation = "Dari sini terlihat jelas bahwa ia sangat giat.",
+        correctAnswer = "Dari sini terlihat jelas bahwa ia sangat giat.",
+        audioToSpeak = "由此可见他非常努力。",
         options = listOf(
-            "Bawa payung saja ya, sore nanti siapa tahu tiba-tiba turun hujan.",
-            "Harga kebutuhan pokok di pasar tetap stabil bulan ini.",
-            "Kami membutuhkan jawaban yang jelas sebelum Jumat.",
-            "Saya sudah memastikan jadwal penerbangan dengan maskapai."
+            "Dari sini terlihat jelas bahwa ia sangat giat.",
+            "Siapa tahu ia sudah pulang ke rumah.",
+            "Saya masih memiliki keraguan tentang hal ini.",
+            "Cuaca sangat sulit diprediksi."
         )
     ),
 
@@ -248,17 +234,17 @@ val bab181Stage4Part2Exercises = listOf(
         id = "u181_s4_p2_q7",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Apa yang Anda dengar?",
-        targetHanzi = "这 台 新 路由器 的 无线 信号 非常 稳定 。",
-        targetPinyin = "Zhè tái xīn lùyóuqì de wúxiàn xìnhào fēicháng wěndìng .",
-        targetTranslation = "Sinyal Wi-Fi dari router baru ini sangat stabil.",
-        correctAnswer = "Sinyal Wi-Fi dari router baru ini sangat stabil.",
+        targetHanzi = "这 场 会议 预计 两 小时。",
+        targetPinyin = "Zhè chǎng huìyì yùjì liǎng xiǎoshí.",
+        targetTranslation = "Rapat ini diperkirakan berlangsung dua jam.",
+        correctAnswer = "Rapat ini diperkirakan berlangsung dua jam.",
         illustrationRes = 0,
-        audioToSpeak = "这台新路由器的无线信号非常稳定。",
+        audioToSpeak = "这场会议预计两小时。",
         options = listOf(
-            "Sinyal Wi-Fi dari router baru ini sangat stabil.",
-            "Siapa tahu kita bisa bertemu teman lama di pameran nanti.",
-            "Pembagian tugas harus tegas sejak awal proyek.",
-            "Apakah kamu sudah memastikan alamat pengirimannya?"
+            "Rapat ini diperkirakan berlangsung dua jam.",
+            "Ia adalah orang yang dapat diandalkan.",
+            "Tujuannya sangat jelas.",
+            "Semua orang menolak gagasan ini."
         )
     ),
 
@@ -266,36 +252,24 @@ val bab181Stage4Part2Exercises = listOf(
         id = "u181_s4_p2_q8",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Apa yang Anda dengar?",
-        targetTranslation = "Cobalah cara baru, siapa tahu hasilnya akan lebih baik.",
-        targetHanzi = "多 试试 新 方法 ， 说不定 效果 会 更 好 。",
-        targetPinyin = "Duō shìshi xīn fāngfǎ , shuōbudìng xiàoguǒ huì gèng hǎo .",
-        wordChips = listOf("多:Duō", "试试:shìshi", "新:xīn", "方法:fāngfǎ", "，:,", "说不定:shuōbudìng", "效果:xiàoguǒ", "会:huì", "更:gèng", "好:hǎo", "。:."),
-        correctAnswer = "多,试试,新,方法,，,说不定,效果,会,更,好,。",
+        targetTranslation = "Dari sini terlihat jelas bahwa ia sangat giat.",
+        targetHanzi = "由此 可见 他 非常 努力。",
+        targetPinyin = "Yóucǐ kějiàn tā fēicháng nǔlì.",
+        wordChips = listOf("由此:Yóucǐ", "可见:kějiàn", "他:tā", "非常:fēicháng", "努力。:nǔlì."),
+        correctAnswer = "由此,可见,他,非常,努力。",
         illustrationRes = 0,
-        audioToSpeak = "多试试新方法，说不定效果会更好。"
+        audioToSpeak = "由此可见他非常努力。"
     ),
 
     Exercise(
         id = "u181_s4_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Ia tampil sangat stabil dalam pertandingan ini.",
-        targetHanzi = "他 在 这 场 比赛 中 发挥 得 十分 稳定 。",
-        targetPinyin = "Tā zài zhè chǎng bǐsài zhōng fāhuī de shífēn wěndìng .",
-        wordChips = listOf("他:Tā", "在:zài", "这:zhè", "场:chǎng", "比赛:bǐsài", "中:zhōng", "发挥:fāhuī", "得:de", "十分:shífēn", "稳定:wěndìng", "。:."),
-        correctAnswer = "他,在,这,场,比赛,中,发挥,得,十分,稳定,。",
-        audioToSpeak = "他在这场比赛中发挥得十分稳定。"
-    ),
-
-    Exercise(
-        id = "u181_s4_p2_q10",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Menjaga emosi tetap stabil sangat membantu menyelesaikan masalah.",
-        targetHanzi = "保持 情绪 稳定 对 解决 问题 很 有 帮助 。",
-        targetPinyin = "Bǎochí qíngxù wěndìng duì jiějué wèntí hěn yǒu bāngzhù .",
-        wordChips = listOf("保持:Bǎochí", "情绪:qíngxù", "稳定:wěndìng", "对:duì", "解决:jiějué", "问题:wèntí", "很:hěn", "有:yǒu", "帮助:bāngzhù", "。:."),
-        correctAnswer = "保持,情绪,稳定,对,解决,问题,很,有,帮助,。",
-        audioToSpeak = "保持情绪稳定对解决问题很有帮助。"
+        targetTranslation = "Rapat ini diperkirakan berlangsung dua jam.",
+        targetHanzi = "这 场 会议 预计 两 小时。",
+        targetPinyin = "Zhè chǎng huìyì yùjì liǎng xiǎoshí.",
+        wordChips = listOf("这:Zhè", "场:chǎng", "会议:huìyì", "预计:yùjì", "两:liǎng", "小时。:xiǎoshí."),
+        correctAnswer = "这,场,会议,预计,两,小时。",
+        audioToSpeak = "这场会议预计两小时。"
     )
 )

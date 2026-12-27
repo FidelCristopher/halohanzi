@@ -11,16 +11,16 @@ val bab185Stage1Part1Exercises = listOf(
         id = "u185_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "单一",
-        targetPinyin = "dānyī",
-        targetTranslation = "tunggal / monoton",
-        correctAnswer = "tunggal / monoton",
-        audioToSpeak = "单一",
+        targetHanzi = "丰富多彩",
+        targetPinyin = "fēngfù duōcǎi",
+        targetTranslation = "kaya ragam dan berwarna-war.",
+        correctAnswer = "kaya ragam dan berwarna-war.",
+        audioToSpeak = "丰富多彩",
         pictureOptions = listOf(
-            PictureOption("u185_s1_p1_opt1_1", "tunggal / monoton", "", R.drawable.art_person_single, true),
-            PictureOption("u185_s1_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u185_s1_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u185_s1_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u185_s1_p1_opt1_1", "kaya ragam dan berwarna-war.", "", R.drawable.art_fam_home, true),
+            PictureOption("u185_s1_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u185_s1_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u185_s1_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
 
@@ -28,16 +28,16 @@ val bab185Stage1Part1Exercises = listOf(
         id = "u185_s1_p1_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "丰富多彩",
-        targetPinyin = "fēngfùduōcǎi",
-        targetTranslation = "kaya dan penuh warna",
-        correctAnswer = "kaya dan penuh warna",
-        audioToSpeak = "丰富多彩",
+        targetHanzi = "五颜六色",
+        targetPinyin = "wǔyán liùsè",
+        targetTranslation = "berwarna-warni, aneka warna",
+        correctAnswer = "berwarna-warni, aneka warna",
+        audioToSpeak = "五颜六色",
         pictureOptions = listOf(
-            PictureOption("u185_s1_p1_opt2_1", "kaya dan penuh warna", "", R.drawable.art_hobby_painting, true),
-            PictureOption("u185_s1_p1_opt2_2", "tidur", "", R.drawable.art_action_sleep, false),
-            PictureOption("u185_s1_p1_opt2_3", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u185_s1_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u185_s1_p1_opt2_1", "berwarna-warni, aneka warna", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u185_s1_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u185_s1_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u185_s1_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
 
@@ -47,10 +47,9 @@ val bab185Stage1Part1Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u185_s1_p1_m3_1", "单一", "dānyī", "tunggal / monoton"),
-            MatchPairItem("u185_s1_p1_m3_2", "丰富多彩", "fēngfùduōcǎi", "kaya dan penuh warna"),
-            MatchPairItem("u185_s1_p1_m3_3", "富", "fù", "kaya / makmur"),
-            MatchPairItem("u185_s1_p1_m3_4", "富有", "fùyǒu", "kaya akan / penuh dengan")
+            MatchPairItem("u185_s1_p1_m3_1", "丰富多彩", "fēngfù duōcǎi", "kaya ragam dan berwarna-war."),
+            MatchPairItem("u185_s1_p1_m3_2", "五颜六色", "wǔyán liùsè", "berwarna-warni, aneka warna"),
+            MatchPairItem("u185_s1_p1_m3_3", "酸甜苦辣", "suāntián kǔlà", "asam manis pahit pedas")
         )
     ),
 
@@ -58,42 +57,42 @@ val bab185Stage1Part1Exercises = listOf(
         id = "u185_s1_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "tunggal / monoton",
-        sentenceWithBlank = "单一 (________)",
-        targetHanzi = "单一",
-        targetPinyin = "dānyī",
-        correctAnswer = "danyi",
-        keyboardKeys = listOf("d", "a", "n", "y", "i", "e", "o", "u", "g", "h", "s", "t"),
-        audioToSpeak = "单一"
-    ),
-
-    Exercise(
-        id = "u185_s1_p1_q5",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "kaya dan penuh warna",
+        targetTranslation = "kaya ragam dan berwarna-war.",
         sentenceWithBlank = "丰富多彩 (________)",
         targetHanzi = "丰富多彩",
-        targetPinyin = "fēngfùduōcǎi",
+        targetPinyin = "fēngfù duōcǎi",
         correctAnswer = "fengfuduocai",
         keyboardKeys = listOf("f", "e", "n", "g", "u", "d", "o", "c", "a", "i", "h", "s"),
         audioToSpeak = "丰富多彩"
     ),
 
     Exercise(
+        id = "u185_s1_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "berwarna-warni, aneka warna",
+        sentenceWithBlank = "五颜六色 (________)",
+        targetHanzi = "五颜六色",
+        targetPinyin = "wǔyán liùsè",
+        correctAnswer = "wuyanliuse",
+        keyboardKeys = listOf("w", "u", "y", "a", "n", "l", "i", "s", "e", "o", "g", "h"),
+        audioToSpeak = "五颜六色"
+    ),
+
+    Exercise(
         id = "u185_s1_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "饮食 不要 太 单一 ， 营养 均衡 才 健康 。",
-        targetPinyin = "Yǐnshí búyào tài dānyī , yíngyǎng jūnhéng cái jiànkāng .",
-        targetTranslation = "Pola makan jangan terlalu monoton, gizi seimbang baru sehat.",
-        correctAnswer = "Pola makan jangan terlalu monoton, gizi seimbang baru sehat.",
-        audioToSpeak = "饮食不要太单一，营养均衡才健康。",
+        targetHanzi = "大学 生活 丰富多彩。",
+        targetPinyin = "Dàxué shēnghuó fēngfùduōcǎi.",
+        targetTranslation = "Kehidupan kuliah kaya ragam dan berwarna.",
+        correctAnswer = "Kehidupan kuliah kaya ragam dan berwarna.",
+        audioToSpeak = "大学生活丰富多彩。",
         options = listOf(
-            "Pola makan jangan terlalu monoton, gizi seimbang baru sehat.",
-            "Kegiatan kampus mahasiswa sangat kaya dan penuh warna.",
-            "Penduduk desa ini hidup makmur berkat pertanian modern.",
-            "Pidatonya penuh dengan semangat dan inspirasi."
+            "Kehidupan kuliah kaya ragam dan berwarna.",
+            "Semoga kamu selamat di perjalanan!",
+            "Di depan dilarang melintas.",
+            "Kami mengobrol sepanjang jalan dengan sangat gembira."
         )
     ),
 
@@ -101,17 +100,17 @@ val bab185Stage1Part1Exercises = listOf(
         id = "u185_s1_p1_q7",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Apa yang Anda dengar?",
-        targetHanzi = "大学 里 的 社团 活动 非常 丰富多彩 。",
-        targetPinyin = "Dàxué lǐ de shètuán huódòng fēicháng fēngfùduōcǎi .",
-        targetTranslation = "Kegiatan klub di universitas sangat kaya dan penuh warna.",
-        correctAnswer = "Kegiatan klub di universitas sangat kaya dan penuh warna.",
+        targetHanzi = "花园 里 五颜六色。",
+        targetPinyin = "Huāyuán lǐ wǔyánliùsè.",
+        targetTranslation = "Di dalam taman bunga berwarna-warni.",
+        correctAnswer = "Di dalam taman bunga berwarna-warni.",
         illustrationRes = 0,
-        audioToSpeak = "大学里的社团活动非常丰富多彩。",
+        audioToSpeak = "花园里五颜六色。",
         options = listOf(
-            "Kegiatan klub di universitas sangat kaya dan penuh warna.",
-            "Metode belajar yang monoton mudah membuat bosan.",
-            "Ia selalu rendah hati meskipun keluarganya kaya.",
-            "Kota ini kaya akan warisan seni dan arsitektur."
+            "Di dalam taman bunga berwarna-warni.",
+            "Kami mengobrol sepanjang jalan dengan sangat gembira.",
+            "Jalan ini sekarang boleh dilalui.",
+            "Ini adalah permulaan yang benar-benar baru."
         )
     ),
 
@@ -119,37 +118,25 @@ val bab185Stage1Part1Exercises = listOf(
         id = "u185_s1_p1_q8",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Apa yang Anda dengar?",
-        targetTranslation = "Wahana permainan di taman ini agak monoton.",
-        targetHanzi = "这个 公园 的 游乐 项目 比较 单一 。",
-        targetPinyin = "Zhège gōngyuán de yóulè xiàngmù bǐjiào dānyī .",
-        wordChips = listOf("这个:Zhège", "公园:gōngyuán", "的:de", "游乐:yóulè", "项目:xiàngmù", "比较:bǐjiào", "单一:dānyī", "。:."),
-        correctAnswer = "这个,公园,的,游乐,项目,比较,单一,。",
+        targetTranslation = "Kehidupan kuliah kaya ragam dan berwarna.",
+        targetHanzi = "大学 生活 丰富多彩。",
+        targetPinyin = "Dàxué shēnghuó fēngfùduōcǎi.",
+        wordChips = listOf("大学:Dàxué", "生活:shēnghuó", "丰富多彩。:fēngfùduōcǎi."),
+        correctAnswer = "大学,生活,丰富多彩。",
         illustrationRes = 0,
-        audioToSpeak = "这个公园的游乐项目比较单一。"
+        audioToSpeak = "大学生活丰富多彩。"
     ),
 
     Exercise(
         id = "u185_s1_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Semoga masa pensiunmu dijalani dengan kaya dan penuh warna.",
-        targetHanzi = "希望 你 的 退休 生活 过 得 丰富多彩 。",
-        targetPinyin = "Xīwàng nǐ de tuìxiū shēnghuó guò de fēngfùduōcǎi .",
-        wordChips = listOf("希望:Xīwàng", "你:nǐ", "的:de", "退休:tuìxiū", "生活:shēnghuó", "过:guò", "得:de", "丰富多彩:fēngfùduōcǎi", "。:."),
-        correctAnswer = "希望,你,的,退休,生活,过,得,丰富多彩,。",
-        audioToSpeak = "希望你的退休生活过得丰富多彩。"
-    ),
-
-    Exercise(
-        id = "u185_s1_p1_q10",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Kita tidak boleh bergantung pada satu saluran tunggal untuk mendapat informasi.",
-        targetHanzi = "我们 不能 依靠 单一 的 渠道 获取 信息 。",
-        targetPinyin = "Wǒmen bùnéng yīkào dānyī de qúdào huòqǔ xìnxī .",
-        wordChips = listOf("我们:Wǒmen", "不能:bùnéng", "依靠:yīkào", "单一:dānyī", "的:de", "渠道:qúdào", "获取:huòqǔ", "信息:xìnxī", "。:."),
-        correctAnswer = "我们,不能,依靠,单一,的,渠道,获取,信息,。",
-        audioToSpeak = "我们不能依靠单一的渠道获取信息。"
+        targetTranslation = "Di dalam taman bunga berwarna-warni.",
+        targetHanzi = "花园 里 五颜六色。",
+        targetPinyin = "Huāyuán lǐ wǔyánliùsè.",
+        wordChips = listOf("花园:Huāyuán", "里:lǐ", "五颜六色。:wǔyánliùsè."),
+        correctAnswer = "花园,里,五颜六色。",
+        audioToSpeak = "花园里五颜六色。"
     )
 )
 
@@ -158,16 +145,16 @@ val bab185Stage1Part2Exercises = listOf(
         id = "u185_s1_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "富",
-        targetPinyin = "fù",
-        targetTranslation = "kaya / makmur",
-        correctAnswer = "kaya / makmur",
-        audioToSpeak = "富",
+        targetHanzi = "五颜六色",
+        targetPinyin = "wǔyán liùsè",
+        targetTranslation = "berwarna-warni, aneka warna",
+        correctAnswer = "berwarna-warni, aneka warna",
+        audioToSpeak = "五颜六色",
         pictureOptions = listOf(
-            PictureOption("u185_s1_p2_opt1_1", "kaya / makmur", "", R.drawable.art_etq_gift, true),
-            PictureOption("u185_s1_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u185_s1_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u185_s1_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u185_s1_p2_opt1_1", "berwarna-warni, aneka warna", "", R.drawable.art_edu_study, true),
+            PictureOption("u185_s1_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u185_s1_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u185_s1_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
 
@@ -175,16 +162,16 @@ val bab185Stage1Part2Exercises = listOf(
         id = "u185_s1_p2_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "富有",
-        targetPinyin = "fùyǒu",
-        targetTranslation = "kaya akan / penuh dengan",
-        correctAnswer = "kaya akan / penuh dengan",
-        audioToSpeak = "富有",
+        targetHanzi = "酸甜苦辣",
+        targetPinyin = "suāntián kǔlà",
+        targetTranslation = "asam manis pahit pedas",
+        correctAnswer = "asam manis pahit pedas",
+        audioToSpeak = "酸甜苦辣",
         pictureOptions = listOf(
-            PictureOption("u185_s1_p2_opt2_1", "kaya akan / penuh dengan", "", R.drawable.art_eval_trophy, true),
-            PictureOption("u185_s1_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u185_s1_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u185_s1_p2_opt2_4", "meja", "", R.drawable.art_fam_table, false)
+            PictureOption("u185_s1_p2_opt2_1", "asam manis pahit pedas", "", R.drawable.art_edu_school, true),
+            PictureOption("u185_s1_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u185_s1_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u185_s1_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
 
@@ -194,10 +181,9 @@ val bab185Stage1Part2Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u185_s1_p2_m3_1", "单一", "dānyī", "tunggal / monoton"),
-            MatchPairItem("u185_s1_p2_m3_2", "丰富多彩", "fēngfùduōcǎi", "kaya dan penuh warna"),
-            MatchPairItem("u185_s1_p2_m3_3", "富", "fù", "kaya / makmur"),
-            MatchPairItem("u185_s1_p2_m3_4", "富有", "fùyǒu", "kaya akan / penuh dengan")
+            MatchPairItem("u185_s1_p2_m3_1", "丰富多彩", "fēngfù duōcǎi", "kaya ragam dan berwarna-war."),
+            MatchPairItem("u185_s1_p2_m3_2", "五颜六色", "wǔyán liùsè", "berwarna-warni, aneka warna"),
+            MatchPairItem("u185_s1_p2_m3_3", "酸甜苦辣", "suāntián kǔlà", "asam manis pahit pedas")
         )
     ),
 
@@ -205,42 +191,42 @@ val bab185Stage1Part2Exercises = listOf(
         id = "u185_s1_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "kaya / makmur",
-        sentenceWithBlank = "富 (________)",
-        targetHanzi = "富",
-        targetPinyin = "fù",
-        correctAnswer = "fu",
-        keyboardKeys = listOf("f", "u", "a", "e", "i", "o", "n", "g", "h", "s", "t", "l"),
-        audioToSpeak = "富"
+        targetTranslation = "berwarna-warni, aneka warna",
+        sentenceWithBlank = "五颜六色 (________)",
+        targetHanzi = "五颜六色",
+        targetPinyin = "wǔyán liùsè",
+        correctAnswer = "wuyanliuse",
+        keyboardKeys = listOf("w", "u", "y", "a", "n", "l", "i", "s", "e", "o", "g", "h"),
+        audioToSpeak = "五颜六色"
     ),
 
     Exercise(
         id = "u185_s1_p2_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "kaya akan / penuh dengan",
-        sentenceWithBlank = "富有 (________)",
-        targetHanzi = "富有",
-        targetPinyin = "fùyǒu",
-        correctAnswer = "fuyou",
-        keyboardKeys = listOf("f", "u", "y", "o", "a", "e", "i", "n", "g", "h", "s", "t"),
-        audioToSpeak = "富有"
+        targetTranslation = "asam manis pahit pedas",
+        sentenceWithBlank = "酸甜苦辣 (________)",
+        targetHanzi = "酸甜苦辣",
+        targetPinyin = "suāntián kǔlà",
+        correctAnswer = "suantiankula",
+        keyboardKeys = listOf("s", "u", "a", "n", "t", "i", "k", "l", "e", "o", "g", "h"),
+        audioToSpeak = "酸甜苦辣"
     ),
 
     Exercise(
         id = "u185_s1_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "勤劳 致 富 是 这 里 人们 一直 相信 的 道理 。",
-        targetPinyin = "Qínláo zhì fù shì zhè lǐ rénmen yìzhí xiāngxìn de dàolǐ .",
-        targetTranslation = "Kerja keras membawa kemakmuran adalah prinsip yang selalu diyakini warga di sini.",
-        correctAnswer = "Kerja keras membawa kemakmuran adalah prinsip yang selalu diyakini warga di sini.",
-        audioToSpeak = "勤劳致富是这里人们一直相信的道理。",
+        targetHanzi = "生活 中 有 各种 酸甜苦辣。",
+        targetPinyin = "Shēnghuó zhōng yǒu gèzhǒng suāntiánkǔlà.",
+        targetTranslation = "Dalam hidup ada berbagai suka dan duka.",
+        correctAnswer = "Dalam hidup ada berbagai suka dan duka.",
+        audioToSpeak = "生活中有各种酸甜苦辣。",
         options = listOf(
-            "Kerja keras membawa kemakmuran adalah prinsip yang selalu diyakini warga di sini.",
-            "Novel ini penuh dengan imajinasi yang memikat.",
-            "Menu sarapan di hotel ini tidak monoton sama sekali.",
-            "Kehidupan budaya di kota ini sangat berwarna."
+            "Dalam hidup ada berbagai suka dan duka.",
+            "Di depan dilarang melintas.",
+            "Kami mengobrol sepanjang jalan dengan sangat gembira.",
+            "Jalan ini sekarang boleh dilalui."
         )
     ),
 
@@ -248,17 +234,17 @@ val bab185Stage1Part2Exercises = listOf(
         id = "u185_s1_p2_q7",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Apa yang Anda dengar?",
-        targetHanzi = "这 位 老师 讲课 非常 富有 感染力 。",
-        targetPinyin = "Zhè wèi lǎoshī jiǎngkè fēicháng fùyǒu gǎnrǎnlì .",
-        targetTranslation = "Guru ini mengajar dengan penuh daya tarik yang menginspirasi.",
-        correctAnswer = "Guru ini mengajar dengan penuh daya tarik yang menginspirasi.",
+        targetHanzi = "公园 里 开满 五颜六色 的 花。",
+        targetPinyin = "Gōngyuán lǐ kāimǎn wǔyánliùsè de huā.",
+        targetTranslation = "Di taman bermekaran bunga berwarna-warni.",
+        correctAnswer = "Di taman bermekaran bunga berwarna-warni.",
         illustrationRes = 0,
-        audioToSpeak = "这位老师讲课非常富有感染力。",
+        audioToSpeak = "公园里开满五颜六色的花。",
         options = listOf(
-            "Guru ini mengajar dengan penuh daya tarik yang menginspirasi.",
-            "Daerah pesisir ini terkenal makmur sejak dulu.",
-            "Jangan memakai gaya bahasa yang terlalu monoton.",
-            "Festival rakyat berlangsung sangat meriah dan penuh warna."
+            "Di taman bermekaran bunga berwarna-warni.",
+            "Jalan ini sekarang boleh dilalui.",
+            "Ini adalah permulaan yang benar-benar baru.",
+            "Ia adalah karyawan baru di perusahaan."
         )
     ),
 
@@ -266,36 +252,24 @@ val bab185Stage1Part2Exercises = listOf(
         id = "u185_s1_p2_q8",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Apa yang Anda dengar?",
-        targetTranslation = "Kaya secara batin lebih membuat orang bahagia daripada kaya materi.",
-        targetHanzi = "精神 富有 比 物质 富有 更 让 人 快乐 。",
-        targetPinyin = "Jīngshén fùyǒu bǐ wùzhì fùyǒu gèng ràng rén kuàilè .",
-        wordChips = listOf("精神:Jīngshén", "富有:fùyǒu", "比:bǐ", "物质:wùzhì", "富有:fùyǒu", "更:gèng", "让:ràng", "人:rén", "快乐:kuàilè", "。:."),
-        correctAnswer = "精神,富有,比,物质,富有,更,让,人,快乐,。",
+        targetTranslation = "Dalam hidup ada berbagai suka dan duka.",
+        targetHanzi = "生活 中 有 各种 酸甜苦辣。",
+        targetPinyin = "Shēnghuó zhōng yǒu gèzhǒng suāntiánkǔlà.",
+        wordChips = listOf("生活:Shēnghuó", "中:zhōng", "有:yǒu", "各种:gèzhǒng", "酸甜苦辣。:suāntiánkǔlà."),
+        correctAnswer = "生活,中,有,各种,酸甜苦辣。",
         illustrationRes = 0,
-        audioToSpeak = "精神富有比物质富有更让人快乐。"
+        audioToSpeak = "生活中有各种酸甜苦辣。"
     ),
 
     Exercise(
         id = "u185_s1_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Ia adalah seorang desainer yang sangat kaya akan kreativitas.",
-        targetHanzi = "她 是 一 位 非常 富有 创造力 的 设计师 。",
-        targetPinyin = "Tā shì yí wèi fēicháng fùyǒu chuàngzàolì de shèjìshī .",
-        wordChips = listOf("她:Tā", "是:shì", "一:yí", "位:wèi", "非常:fēicháng", "富有:fùyǒu", "创造力:chuàngzàolì", "的:de", "设计师:shèjìshī", "。:."),
-        correctAnswer = "她,是,一,位,非常,富有,创造力,的,设计师,。",
-        audioToSpeak = "她是一位非常富有创造力的设计师。"
-    ),
-
-    Exercise(
-        id = "u185_s1_p2_q10",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Semua bekerja keras bersama, kehidupan makin lama makin makmur.",
-        targetHanzi = "大家 一起 努力 ， 日子 越 过 越 富 了 。",
-        targetPinyin = "Dàjiā yìqǐ nǔlì , rìzi yuè guò yuè fù le .",
-        wordChips = listOf("大家:Dàjiā", "一起:yìqǐ", "努力:nǔlì", "，:,", "日子:rìzi", "越:yuè", "过:guò", "越:yuè", "富:fù", "了:le", "。:."),
-        correctAnswer = "大家,一起,努力,，,日子,越,过,越,富,了,。",
-        audioToSpeak = "大家一起努力，日子越过越富了。"
+        targetTranslation = "Di taman bermekaran bunga berwarna-warni.",
+        targetHanzi = "公园 里 开满 五颜六色 的 花。",
+        targetPinyin = "Gōngyuán lǐ kāimǎn wǔyánliùsè de huā.",
+        wordChips = listOf("公园:Gōngyuán", "里:lǐ", "开满:kāimǎn", "五颜六色:wǔyánliùsè", "的:de", "花。:huā."),
+        correctAnswer = "公园,里,开满,五颜六色,的,花。",
+        audioToSpeak = "公园里开满五颜六色的花。"
     )
 )

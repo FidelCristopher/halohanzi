@@ -11,16 +11,16 @@ val bab168Stage3Part1Exercises = listOf(
         id = "u168_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "公平",
-        targetPinyin = "gōngpíng",
-        targetTranslation = "adil",
-        correctAnswer = "adil",
-        audioToSpeak = "公平",
+        targetHanzi = "权利",
+        targetPinyin = "quánlì",
+        targetTranslation = "Hak",
+        correctAnswer = "Hak",
+        audioToSpeak = "权利",
         pictureOptions = listOf(
-            PictureOption("u168_s3_p1_opt1_1", "adil", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u168_s3_p1_opt1_2", "kamar", "", R.drawable.art_fam_room, false),
-            PictureOption("u168_s3_p1_opt1_3", "hujan", "", R.drawable.art_weather_rain, false),
-            PictureOption("u168_s3_p1_opt1_4", "baju", "", R.drawable.art_cloth_shirt, false)
+            PictureOption("u168_s3_p1_opt1_1", "Hak", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u168_s3_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u168_s3_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u168_s3_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
 
@@ -28,16 +28,16 @@ val bab168Stage3Part1Exercises = listOf(
         id = "u168_s3_p1_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "规律",
-        targetPinyin = "guīlǜ",
-        targetTranslation = "pola teratur / hukum alam",
-        correctAnswer = "pola teratur / hukum alam",
-        audioToSpeak = "规律",
+        targetHanzi = "权",
+        targetPinyin = "quán",
+        targetTranslation = "Wewenang / hak",
+        correctAnswer = "Wewenang / hak",
+        audioToSpeak = "权",
         pictureOptions = listOf(
-            PictureOption("u168_s3_p1_opt2_1", "pola teratur / hukum alam", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u168_s3_p1_opt2_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u168_s3_p1_opt2_3", "musik", "", R.drawable.art_digi_music_sing, false),
-            PictureOption("u168_s3_p1_opt2_4", "paspor", "", R.drawable.art_tour_passport, false)
+            PictureOption("u168_s3_p1_opt2_1", "Wewenang / hak", "", R.drawable.art_digi_internet, true),
+            PictureOption("u168_s3_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u168_s3_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u168_s3_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
 
@@ -47,10 +47,9 @@ val bab168Stage3Part1Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u168_s3_p1_m3_1", "公平", "gōngpíng", "adil"),
-            MatchPairItem("u168_s3_p1_m3_2", "规律", "guīlǜ", "pola teratur / hukum alam"),
-            MatchPairItem("u168_s3_p1_m3_3", "规模", "guīmó", "skala / ukuran"),
-            MatchPairItem("u168_s3_p1_m3_4", "规则", "guīzé", "aturan / peraturan")
+            MatchPairItem("u168_s3_p1_m3_1", "权利", "quánlì", "Hak"),
+            MatchPairItem("u168_s3_p1_m3_2", "权", "quán", "Wewenang / hak"),
+            MatchPairItem("u168_s3_p1_m3_3", "公平", "gōngpíng", "Adil")
         )
     ),
 
@@ -58,42 +57,42 @@ val bab168Stage3Part1Exercises = listOf(
         id = "u168_s3_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "adil",
-        sentenceWithBlank = "公平 (________)",
-        targetHanzi = "公平",
-        targetPinyin = "gōngpíng",
-        correctAnswer = "gongping",
-        keyboardKeys = listOf("g", "o", "n", "p", "i", "u", "l", "m", "z", "e", "a", "s"),
-        audioToSpeak = "公平"
+        targetTranslation = "Hak",
+        sentenceWithBlank = "权利 (________)",
+        targetHanzi = "权利",
+        targetPinyin = "quánlì",
+        correctAnswer = "quanli",
+        keyboardKeys = listOf("q", "u", "a", "n", "l", "i", "e", "o", "g", "h", "s", "t"),
+        audioToSpeak = "权利"
     ),
 
     Exercise(
         id = "u168_s3_p1_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "pola teratur / hukum alam",
-        sentenceWithBlank = "规律 (________)",
-        targetHanzi = "规律",
-        targetPinyin = "guīlǜ",
-        correctAnswer = "guilu",
-        keyboardKeys = listOf("g", "u", "i", "l", "o", "n", "p", "m", "z", "e", "a", "s"),
-        audioToSpeak = "规律"
+        targetTranslation = "Wewenang / hak",
+        sentenceWithBlank = "权 (________)",
+        targetHanzi = "权",
+        targetPinyin = "quán",
+        correctAnswer = "quan",
+        keyboardKeys = listOf("q", "u", "a", "n", "e", "i", "o", "g", "h", "s", "t", "l"),
+        audioToSpeak = "权"
     ),
 
     Exercise(
         id = "u168_s3_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "这 场 比赛 的 评分 标准 对 每 位 选手 都 很 公平 。",
-        targetPinyin = "Zhè chǎng bǐsài de píngfēn biāozhǔn duì měi wèi xuǎnshǒu dōu hěn gōngpíng .",
-        targetTranslation = "Standar penilaian kompetisi ini sangat adil bagi setiap peserta.",
-        correctAnswer = "Standar penilaian kompetisi ini sangat adil bagi setiap peserta.",
-        audioToSpeak = "这场比赛的评分标准对每位选手都很公平。",
+        targetHanzi = "这 非常 公平。",
+        targetPinyin = "Zhè fēicháng gōngpíng.",
+        targetTranslation = "Ini sangat adil.",
+        correctAnswer = "Ini sangat adil.",
+        audioToSpeak = "这非常公平。",
         options = listOf(
-            "Standar penilaian kompetisi ini sangat adil bagi setiap peserta.",
-            "Pola hidup yang teratur sangat bermanfaat bagi kesehatan tubuh.",
-            "Skala pameran buku internasional tahun ini jauh lebih besar.",
-            "Semua peserta wajib membaca aturan lomba sebelum memulai."
+            "Ini sangat adil.",
+            "Jika ponsel hilang bisa melapor ke polisi.",
+            "Setiap orang memiliki hak.",
+            "Saya tidak memiliki wewenang memutuskan hal ini."
         )
     ),
 
@@ -101,17 +100,17 @@ val bab168Stage3Part1Exercises = listOf(
         id = "u168_s3_p1_q7",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Apa yang Anda dengar?",
-        targetHanzi = "保持 规律 的 作息 习惯 有助于 提高 工作 效率 。",
-        targetPinyin = "Bǎochí guīlǜ de zuòxī xíguàn yǒuzhùyú tígāo gōngzuò xiàolǜ .",
-        targetTranslation = "Menjaga kebiasaan jadwal istirahat yang teratur membantu meningkatkan efisiensi kerja.",
-        correctAnswer = "Menjaga kebiasaan jadwal istirahat yang teratur membantu meningkatkan efisiensi kerja.",
+        targetHanzi = "每个人 都 有 权利。",
+        targetPinyin = "Měigèrén dōu yǒu quánlì.",
+        targetTranslation = "Setiap orang memiliki hak.",
+        correctAnswer = "Setiap orang memiliki hak.",
         illustrationRes = 0,
-        audioToSpeak = "保持规律的作息习惯有助于提高工作效率。",
+        audioToSpeak = "每个人都有权利。",
         options = listOf(
-            "Menjaga kebiasaan jadwal istirahat yang teratur membantu meningkatkan efisiensi kerja.",
-            "Persaingan yang adil mendorong inovasi di berbagai bidang.",
-            "Perusahaan itu terus memperluas skala produksinya tahun ini.",
-            "Aturan baru ini mulai diberlakukan sejak awal bulan depan."
+            "Setiap orang memiliki hak.",
+            "Hidupnya sangat teratur.",
+            "Skala perusahaan ini sangat besar.",
+            "Bermain gim harus mengikuti aturan permainan."
         )
     ),
 
@@ -119,37 +118,25 @@ val bab168Stage3Part1Exercises = listOf(
         id = "u168_s3_p1_q8",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Apa yang Anda dengar?",
-        targetTranslation = "Setiap orang berhak mendapatkan kesempatan pendidikan yang adil.",
-        targetHanzi = "每个 人 都 应该 享有 公平 的 教育 机会 。",
-        targetPinyin = "Měigè rén dōu yīnggāi xiǎngyǒu gōngpíng de jiàoyù jīhuì .",
-        wordChips = listOf("每个:Měigè", "人:rén", "都:dōu", "应该:yīnggāi", "享有:xiǎngyǒu", "公平:gōngpíng", "的:de", "教育:jiàoyù", "机会:jīhuì", "。:."),
-        correctAnswer = "每个,人,都,应该,享有,公平,的,教育,机会,。",
+        targetTranslation = "Ini sangat adil.",
+        targetHanzi = "这 非常 公平。",
+        targetPinyin = "Zhè fēicháng gōngpíng.",
+        wordChips = listOf("这:Zhè", "非常:fēicháng", "公平。:gōngpíng."),
+        correctAnswer = "这,非常,公平。",
         illustrationRes = 0,
-        audioToSpeak = "每个人都应该享有公平的教育机会。"
+        audioToSpeak = "这非常公平。"
     ),
 
     Exercise(
         id = "u168_s3_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Para ilmuwan berusaha menemukan hukum alam yang mengatur perubahan iklim.",
-        targetHanzi = "科学家们 努力 寻找 气候 变化 的 自然 规律 。",
-        targetPinyin = "Kēxuéjiāmen nǔlì xúnzhǎo qìhòu biànhuà de zìrán guīlǜ .",
-        wordChips = listOf("科学家们:Kēxuéjiāmen", "努力:nǔlì", "寻找:xúnzhǎo", "气候:qìhòu", "变化:biànhuà", "的:de", "自然:zìrán", "规律:guīlǜ", "。:."),
-        correctAnswer = "科学家们,努力,寻找,气候,变化,的,自然,规律,。",
-        audioToSpeak = "科学家们努力寻找气候变化的自然规律。"
-    ),
-
-    Exercise(
-        id = "u168_s3_p1_q10",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Hukum yang adil melindungi kepentingan bersama seluruh lapisan masyarakat.",
-        targetHanzi = "公平 的 法律 保护 着 社会 各界 的 利益 。",
-        targetPinyin = "Gōngpíng de fǎlǜ bǎohù zhe shèhuì gèjiè de lìyì .",
-        wordChips = listOf("公平:Gōngpíng", "的:de", "法律:fǎlǜ", "保护:bǎohù", "着:zhe", "社会:shèhuì", "各界:gèjiè", "的:de", "利益:lìyì", "。:."),
-        correctAnswer = "公平,的,法律,保护,着,社会,各界,的,利益,。",
-        audioToSpeak = "公平的法律保护着社会各界的利益。"
+        targetTranslation = "Setiap orang memiliki hak.",
+        targetHanzi = "每个人 都 有 权利。",
+        targetPinyin = "Měigèrén dōu yǒu quánlì.",
+        wordChips = listOf("每个人:Měigèrén", "都:dōu", "有:yǒu", "权利。:quánlì."),
+        correctAnswer = "每个人,都,有,权利。",
+        audioToSpeak = "每个人都有权利。"
     )
 )
 
@@ -158,16 +145,16 @@ val bab168Stage3Part2Exercises = listOf(
         id = "u168_s3_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "规模",
-        targetPinyin = "guīmó",
-        targetTranslation = "skala / ukuran",
-        correctAnswer = "skala / ukuran",
-        audioToSpeak = "规模",
+        targetHanzi = "权",
+        targetPinyin = "quán",
+        targetTranslation = "Wewenang / hak",
+        correctAnswer = "Wewenang / hak",
+        audioToSpeak = "权",
         pictureOptions = listOf(
-            PictureOption("u168_s3_p2_opt1_1", "skala / ukuran", "", R.drawable.art_shop_mall, true),
-            PictureOption("u168_s3_p2_opt1_2", "pensil", "", R.drawable.art_edu_pen_pencil, false),
-            PictureOption("u168_s3_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u168_s3_p2_opt1_4", "air", "", R.drawable.art_food_water, false)
+            PictureOption("u168_s3_p2_opt1_1", "Wewenang / hak", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u168_s3_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u168_s3_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u168_s3_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
 
@@ -175,16 +162,16 @@ val bab168Stage3Part2Exercises = listOf(
         id = "u168_s3_p2_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "规则",
-        targetPinyin = "guīzé",
-        targetTranslation = "aturan / peraturan",
-        correctAnswer = "aturan / peraturan",
-        audioToSpeak = "规则",
+        targetHanzi = "公平",
+        targetPinyin = "gōngpíng",
+        targetTranslation = "Adil",
+        correctAnswer = "Adil",
+        audioToSpeak = "公平",
         pictureOptions = listOf(
-            PictureOption("u168_s3_p2_opt2_1", "aturan / peraturan", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u168_s3_p2_opt2_2", "sepak bola", "", R.drawable.art_sport_soccer, false),
-            PictureOption("u168_s3_p2_opt2_3", "berenang", "", R.drawable.art_sport_swim, false),
-            PictureOption("u168_s3_p2_opt2_4", "rumah", "", R.drawable.art_fam_home, false)
+            PictureOption("u168_s3_p2_opt2_1", "Adil", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u168_s3_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u168_s3_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u168_s3_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
 
@@ -194,10 +181,9 @@ val bab168Stage3Part2Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u168_s3_p2_m3_1", "规模", "guīmó", "skala / ukuran"),
-            MatchPairItem("u168_s3_p2_m3_2", "规则", "guīzé", "aturan / peraturan"),
-            MatchPairItem("u168_s3_p2_m3_3", "公平", "gōngpíng", "adil"),
-            MatchPairItem("u168_s3_p2_m3_4", "规律", "guīlǜ", "pola teratur / hukum alam")
+            MatchPairItem("u168_s3_p2_m3_1", "权利", "quánlì", "Hak"),
+            MatchPairItem("u168_s3_p2_m3_2", "权", "quán", "Wewenang / hak"),
+            MatchPairItem("u168_s3_p2_m3_3", "公平", "gōngpíng", "Adil")
         )
     ),
 
@@ -205,42 +191,42 @@ val bab168Stage3Part2Exercises = listOf(
         id = "u168_s3_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "skala / ukuran",
-        sentenceWithBlank = "规模 (________)",
-        targetHanzi = "规模",
-        targetPinyin = "guīmó",
-        correctAnswer = "guimo",
-        keyboardKeys = listOf("g", "u", "i", "m", "o", "z", "e", "l", "n", "p", "a", "s"),
-        audioToSpeak = "规模"
+        targetTranslation = "Wewenang / hak",
+        sentenceWithBlank = "权 (________)",
+        targetHanzi = "权",
+        targetPinyin = "quán",
+        correctAnswer = "quan",
+        keyboardKeys = listOf("q", "u", "a", "n", "e", "i", "o", "g", "h", "s", "t", "l"),
+        audioToSpeak = "权"
     ),
 
     Exercise(
         id = "u168_s3_p2_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "aturan / peraturan",
-        sentenceWithBlank = "规则 (________)",
-        targetHanzi = "规则",
-        targetPinyin = "guīzé",
-        correctAnswer = "guize",
-        keyboardKeys = listOf("g", "u", "i", "z", "e", "m", "o", "l", "n", "p", "a", "s"),
-        audioToSpeak = "规则"
+        targetTranslation = "Adil",
+        sentenceWithBlank = "公平 (________)",
+        targetHanzi = "公平",
+        targetPinyin = "gōngpíng",
+        correctAnswer = "gongping",
+        keyboardKeys = listOf("g", "o", "n", "p", "i", "a", "e", "u", "h", "s", "t", "l"),
+        audioToSpeak = "公平"
     ),
 
     Exercise(
         id = "u168_s3_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "经过 五 年 发展 ， 这 家 企业 的 规模 扩大 了 一 倍 。",
-        targetPinyin = "Jīngguò wǔ nián fāzhǎn , zhè jiā qǐyè de guīmó kuòdà le yí bèi .",
-        targetTranslation = "Setelah lima tahun berkembang, skala perusahaan ini bertambah dua kali lipat.",
-        correctAnswer = "Setelah lima tahun berkembang, skala perusahaan ini bertambah dua kali lipat.",
-        audioToSpeak = "经过五年发展，这家企业的规模扩大了一倍。",
+        targetHanzi = "我 没有 权 决定 这件 事。",
+        targetPinyin = "Wǒ méiyǒu quán juédìng zhèjiàn shì.",
+        targetTranslation = "Saya tidak memiliki wewenang memutuskan hal ini.",
+        correctAnswer = "Saya tidak memiliki wewenang memutuskan hal ini.",
+        audioToSpeak = "我没有权决定这件事。",
         options = listOf(
-            "Setelah lima tahun berkembang, skala perusahaan ini bertambah dua kali lipat.",
-            "Mematuhi aturan permainan adalah sikap dasar setiap atlet.",
-            "Setiap warga wajib memperlakukan sesama secara adil.",
-            "Kita harus memahami pola belajar bahasa agar cepat mahir."
+            "Saya tidak memiliki wewenang memutuskan hal ini.",
+            "Ini sangat adil.",
+            "Setiap orang memiliki hak.",
+            "Guru sangat adil terhadap setiap siswa."
         )
     ),
 
@@ -248,17 +234,17 @@ val bab168Stage3Part2Exercises = listOf(
         id = "u168_s3_p2_q7",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Apa yang Anda dengar?",
-        targetHanzi = "无论是 谁 ， 在 公共 场所 都 必须 遵守 规则 。",
-        targetPinyin = "Wúlùnshì shéi , zài gōnggòng chǎngsuǒ dōu bìxū zūnshǒu guīzé .",
-        targetTranslation = "Siapa pun orangnya, di tempat umum wajib mematuhi peraturan.",
-        correctAnswer = "Siapa pun orangnya, di tempat umum wajib mematuhi peraturan.",
+        targetHanzi = "老师 对 每个 学生 都 很公平。",
+        targetPinyin = "Lǎoshī duì měigè xuésheng dōu hěngōngpíng.",
+        targetTranslation = "Guru sangat adil terhadap setiap siswa.",
+        correctAnswer = "Guru sangat adil terhadap setiap siswa.",
         illustrationRes = 0,
-        audioToSpeak = "无论是谁，在公共场所都必须遵守规则。",
+        audioToSpeak = "老师对每个学生都很公平。",
         options = listOf(
-            "Siapa pun orangnya, di tempat umum wajib mematuhi peraturan.",
-            "Skala festival budaya tahun ini mencapai rekor tertinggi.",
-            "Pembagian tugas tim harus dilakukan secara adil dan terbuka.",
-            "Cuaca di daerah tropis memiliki pola musim yang jelas."
+            "Guru sangat adil terhadap setiap siswa.",
+            "Skala perusahaan ini sangat besar.",
+            "Bermain gim harus mengikuti aturan permainan.",
+            "Skala kegiatan ini sungguh tidak kecil."
         )
     ),
 
@@ -266,36 +252,24 @@ val bab168Stage3Part2Exercises = listOf(
         id = "u168_s3_p2_q8",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Apa yang Anda dengar?",
-        targetTranslation = "Skala perpustakaan universitas ini termasuk yang terbesar di seluruh provinsi.",
-        targetHanzi = "这 所 大学 图书馆 的 规模 在 全省 数一数二 。",
-        targetPinyin = "Zhè suǒ dàxué túshūguǎn de guīmó zài quánshěng shǔyīshǔ'èr .",
-        wordChips = listOf("这:Zhè", "所:suǒ", "大学:dàxué", "图书馆:túshūguǎn", "的:de", "规模:guīmó", "在:zài", "全省:quánshěng", "数一数二:shǔyīshǔ'èr", "。:."),
-        correctAnswer = "这,所,大学,图书馆,的,规模,在,全省,数一数二,。",
+        targetTranslation = "Saya tidak memiliki wewenang memutuskan hal ini.",
+        targetHanzi = "我 没有 权 决定 这件 事。",
+        targetPinyin = "Wǒ méiyǒu quán juédìng zhèjiàn shì.",
+        wordChips = listOf("我:Wǒ", "没有:méiyǒu", "权:quán", "决定:juédìng", "这件:zhèjiàn", "事。:shì."),
+        correctAnswer = "我,没有,权,决定,这件,事。",
         illustrationRes = 0,
-        audioToSpeak = "这所大学图书馆的规模在全省数一数二。"
+        audioToSpeak = "我没有权决定这件事。"
     ),
 
     Exercise(
         id = "u168_s3_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Sebelum pertandingan dimulai, wasit menjelaskan aturan utama dengan jelas.",
-        targetHanzi = "比赛 开始 前 ， 裁判 清楚 地 说明 了 规则 。",
-        targetPinyin = "Bǐsài kāishǐ qián , cáipàn qīngchu de shuōmíng le guīzé .",
-        wordChips = listOf("比赛:Bǐsài", "开始:kāishǐ", "前:qián", "，:,", "裁判:cáipàn", "清楚:qīngchu", "地:de", "说明:shuōmíng", "了:le", "规则:guīzé", "。:."),
-        correctAnswer = "比赛,开始,前,，,裁判,清楚,地,说明,了,规则,。",
-        audioToSpeak = "比赛开始前，裁判清楚地说明了规则。"
-    ),
-
-    Exercise(
-        id = "u168_s3_p2_q10",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Hanya dengan menaati peraturan lalu lintas kita dapat menjaga keselamatan bersama.",
-        targetHanzi = "只有 遵守 交通 规则 ， 才能 保障 大家 的 安全 。",
-        targetPinyin = "Zhǐyǒu zūnshǒu jiāotōng guīzé , cáinéng bǎozhàng dàjiā de ānquán .",
-        wordChips = listOf("只有:Zhǐyǒu", "遵守:zūnshǒu", "交通:jiāotōng", "规则:guīzé", "，:,", "才能:cáinéng", "保障:bǎozhàng", "大家:dàjiā", "的:de", "安全:ānquán", "。:."),
-        correctAnswer = "只有,遵守,交通,规则,，,才能,保障,大家,的,安全,。",
-        audioToSpeak = "只有遵守交通规则，才能保障大家的安全。"
+        targetTranslation = "Guru sangat adil terhadap setiap siswa.",
+        targetHanzi = "老师 对 每个 学生 都 很公平。",
+        targetPinyin = "Lǎoshī duì měigè xuésheng dōu hěngōngpíng.",
+        wordChips = listOf("老师:Lǎoshī", "对:duì", "每个:měigè", "学生:xuésheng", "都:dōu", "很公平。:hěngōngpíng."),
+        correctAnswer = "老师,对,每个,学生,都,很公平。",
+        audioToSpeak = "老师对每个学生都很公平。"
     )
 )

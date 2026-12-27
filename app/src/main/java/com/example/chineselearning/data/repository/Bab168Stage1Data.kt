@@ -11,16 +11,16 @@ val bab168Stage1Part1Exercises = listOf(
         id = "u168_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "报警",
-        targetPinyin = "bàojǐng",
-        targetTranslation = "melapor ke polisi",
-        correctAnswer = "melapor ke polisi",
-        audioToSpeak = "报警",
+        targetHanzi = "合法",
+        targetPinyin = "héfǎ",
+        targetTranslation = "Sah / legal",
+        correctAnswer = "Sah / legal",
+        audioToSpeak = "合法",
         pictureOptions = listOf(
-            PictureOption("u168_s1_p1_opt1_1", "melapor ke polisi", "", R.drawable.art_log_question, true),
-            PictureOption("u168_s1_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u168_s1_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u168_s1_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u168_s1_p1_opt1_1", "Sah / legal", "", R.drawable.art_cal_today, true),
+            PictureOption("u168_s1_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u168_s1_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u168_s1_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
 
@@ -28,16 +28,16 @@ val bab168Stage1Part1Exercises = listOf(
         id = "u168_s1_p1_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "乘务员",
-        targetPinyin = "chéngwùyuán",
-        targetTranslation = "pramugara / kru",
-        correctAnswer = "pramugara / kru",
-        audioToSpeak = "乘务员",
+        targetHanzi = "违法",
+        targetPinyin = "wéifǎ",
+        targetTranslation = "Melanggar hukum",
+        correctAnswer = "Melanggar hukum",
+        audioToSpeak = "违法",
         pictureOptions = listOf(
-            PictureOption("u168_s1_p1_opt2_1", "pramugara / kru", "", R.drawable.art_tour_flight_ticket, true),
-            PictureOption("u168_s1_p1_opt2_2", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u168_s1_p1_opt2_3", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u168_s1_p1_opt2_4", "kakek", "", R.drawable.art_fam_grandfather, false)
+            PictureOption("u168_s1_p1_opt2_1", "Melanggar hukum", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u168_s1_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u168_s1_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u168_s1_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
 
@@ -47,10 +47,9 @@ val bab168Stage1Part1Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u168_s1_p1_m3_1", "报警", "bàojǐng", "melapor ke polisi"),
-            MatchPairItem("u168_s1_p1_m3_2", "乘务员", "chéngwùyuán", "pramugara / kru"),
-            MatchPairItem("u168_s1_p1_m3_3", "从前", "cóngqián", "dahulu / sebelumnya"),
-            MatchPairItem("u168_s1_p1_m3_4", "催", "cuī", "mendesak / menagih")
+            MatchPairItem("u168_s1_p1_m3_1", "合法", "héfǎ", "Sah / legal"),
+            MatchPairItem("u168_s1_p1_m3_2", "违法", "wéifǎ", "Melanggar hukum"),
+            MatchPairItem("u168_s1_p1_m3_3", "罚", "fá", "Menghukum / mendenda")
         )
     ),
 
@@ -58,42 +57,42 @@ val bab168Stage1Part1Exercises = listOf(
         id = "u168_s1_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "melapor ke polisi",
-        sentenceWithBlank = "报警 (________)",
-        targetHanzi = "报警",
-        targetPinyin = "bàojǐng",
-        correctAnswer = "baojing",
-        keyboardKeys = listOf("b", "a", "o", "j", "i", "n", "g", "c", "h", "e", "w", "u"),
-        audioToSpeak = "报警"
+        targetTranslation = "Sah / legal",
+        sentenceWithBlank = "合法 (________)",
+        targetHanzi = "合法",
+        targetPinyin = "héfǎ",
+        correctAnswer = "hefa",
+        keyboardKeys = listOf("h", "e", "f", "a", "i", "o", "u", "n", "g", "s", "t", "l"),
+        audioToSpeak = "合法"
     ),
 
     Exercise(
         id = "u168_s1_p1_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "pramugara / kru",
-        sentenceWithBlank = "乘务员 (________)",
-        targetHanzi = "乘务员",
-        targetPinyin = "chéngwùyuán",
-        correctAnswer = "chengwuyuan",
-        keyboardKeys = listOf("c", "h", "e", "n", "g", "w", "u", "y", "a", "b", "o", "j"),
-        audioToSpeak = "乘务员"
+        targetTranslation = "Melanggar hukum",
+        sentenceWithBlank = "违法 (________)",
+        targetHanzi = "违法",
+        targetPinyin = "wéifǎ",
+        correctAnswer = "weifa",
+        keyboardKeys = listOf("w", "e", "i", "f", "a", "o", "u", "n", "g", "h", "s", "t"),
+        audioToSpeak = "违法"
     ),
 
     Exercise(
         id = "u168_s1_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "发现 钱包 被 偷 后 ， 他 立刻 拨打 电话 报警 。",
-        targetPinyin = "Fāxiàn qiánbāo bèi tōu hòu , tā lìkè bōdǎ diànhuà bàojǐng .",
-        targetTranslation = "Setelah menyadari dompetnya dicuri, ia segera menelepon untuk melapor ke polisi.",
-        correctAnswer = "Setelah menyadari dompetnya dicuri, ia segera menelepon untuk melapor ke polisi.",
-        audioToSpeak = "发现钱包被偷后，他立刻拨打电话报警。",
+        targetHanzi = "这样 做 是 合法的。",
+        targetPinyin = "Zhèyàng zuò shì héfǎde.",
+        targetTranslation = "Melakukan hal ini adalah sah.",
+        correctAnswer = "Melakukan hal ini adalah sah.",
+        audioToSpeak = "这样做是合法的。",
         options = listOf(
-            "Setelah menyadari dompetnya dicuri, ia segera menelepon untuk melapor ke polisi.",
-            "Petugas kereta membantu penumpang menyimpan koper di rak atas.",
-            "Dahulu peraturan lalu lintas di kota ini belum seketat sekarang.",
-            "Pihak kantor sudah dua kali mendesak kami mengumpulkan laporan."
+            "Melakukan hal ini adalah sah.",
+            "Cepat telepon untuk melapor ke polisi!",
+            "Di depan ada sebuah kantor polisi.",
+            "Ayah bekerja di pengadilan ini."
         )
     ),
 
@@ -101,17 +100,17 @@ val bab168Stage1Part1Exercises = listOf(
         id = "u168_s1_p1_q7",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Apa yang Anda dengar?",
-        targetHanzi = "列车 上 的 乘务员 耐心 地 解答 了 乘客 的 问题 。",
-        targetPinyin = "Lièchē shàng de chéngwùyuán nàixīn de jiědá le chéngkè de wèntí .",
-        targetTranslation = "Petugas di dalam kereta dengan sabar menjawab pertanyaan penumpang.",
-        correctAnswer = "Petugas di dalam kereta dengan sabar menjawab pertanyaan penumpang.",
+        targetHanzi = "那样 做 会 违法。",
+        targetPinyin = "Nàyàng zuò huì wéifǎ.",
+        targetTranslation = "Melakukan hal itu akan melanggar hukum.",
+        correctAnswer = "Melakukan hal itu akan melanggar hukum.",
         illustrationRes = 0,
-        audioToSpeak = "列车上的乘务员耐心地解答了乘客的问题。",
+        audioToSpeak = "那样做会违法。",
         options = listOf(
-            "Petugas di dalam kereta dengan sabar menjawab pertanyaan penumpang.",
-            "Jika mengalami keadaan darurat di jalan, segera lapor ke polisi.",
-            "Dahulu bangunan tua ini digunakan sebagai balai pertemuan warga.",
-            "Jangan terus mendesaknya agar ia bisa menyelesaikan tugas dengan teliti."
+            "Melakukan hal itu akan melanggar hukum.",
+            "Ayah bekerja di pengadilan ini.",
+            "Jika ponsel hilang bisa melapor ke polisi.",
+            "Ini sangat adil."
         )
     ),
 
@@ -119,37 +118,25 @@ val bab168Stage1Part1Exercises = listOf(
         id = "u168_s1_p1_q8",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Apa yang Anda dengar?",
-        targetTranslation = "Jika terjadi kecelakaan lalu lintas, harap tetap tenang dan segera lapor polisi.",
-        targetHanzi = "遇到 交通 事故 时 ， 请 保持 冷静 并 及时 报警 。",
-        targetPinyin = "Yùdào jiāotōng shìgù shí , qǐng bǎochí lěngjìng bìng jíshí bàojǐng .",
-        wordChips = listOf("遇到:Yùdào", "交通:jiāotōng", "事故:shìgù", "时:shí", "，:,", "请:qǐng", "保持:bǎochí", "冷静:lěngjìng", "并:bìng", "及时:jíshí", "报警:bàojǐng", "。:."),
-        correctAnswer = "遇到,交通,事故,时,，,请,保持,冷静,并,及时,报警,。",
+        targetTranslation = "Melakukan hal ini adalah sah.",
+        targetHanzi = "这样 做 是 合法的。",
+        targetPinyin = "Zhèyàng zuò shì héfǎde.",
+        wordChips = listOf("这样:Zhèyàng", "做:zuò", "是:shì", "合法的。:héfǎde."),
+        correctAnswer = "这样,做,是,合法的。",
         illustrationRes = 0,
-        audioToSpeak = "遇到交通事故时，请保持冷静并及时报警。"
+        audioToSpeak = "这样做是合法的。"
     ),
 
     Exercise(
         id = "u168_s1_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Pramugari mengingatkan semua penumpang agar memasang sabuk pengaman dengan baik.",
-        targetHanzi = "乘务员 提醒 所有 乘客 系 好 安全带 。",
-        targetPinyin = "Chéngwùyuán tíxǐng suǒyǒu chéngkè jì hǎo ānquándài .",
-        wordChips = listOf("乘务员:Chéngwùyuán", "提醒:tíxǐng", "所有:suǒyǒu", "乘客:chéngkè", "系:jì", "好:hǎo", "安全带:ānquándài", "。:."),
-        correctAnswer = "乘务员,提醒,所有,乘客,系,好,安全带,。",
-        audioToSpeak = "乘务员提醒所有乘客系好安全带。"
-    ),
-
-    Exercise(
-        id = "u168_s1_p1_q10",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Begitu melihat barang mencurigakan, penjaga keamanan langsung melapor ke polisi.",
-        targetHanzi = "保安 发现 可疑 物品 后 第一 时间 报警 了 。",
-        targetPinyin = "Bǎo'ān fāxiàn kěyí wùpǐn hòu dìyī shíjiān bàojǐng le .",
-        wordChips = listOf("保安:Bǎo'ān", "发现:fāxiàn", "可疑:kěyí", "物品:wùpǐn", "后:hòu", "第一:dìyī", "时间:shíjiān", "报警:bàojǐng", "了:le", "。:."),
-        correctAnswer = "保安,发现,可疑,物品,后,第一,时间,报警,了,。",
-        audioToSpeak = "保安发现可疑物品后第一时间报警了。"
+        targetTranslation = "Melakukan hal itu akan melanggar hukum.",
+        targetHanzi = "那样 做 会 违法。",
+        targetPinyin = "Nàyàng zuò huì wéifǎ.",
+        wordChips = listOf("那样:Nàyàng", "做:zuò", "会:huì", "违法。:wéifǎ."),
+        correctAnswer = "那样,做,会,违法。",
+        audioToSpeak = "那样做会违法。"
     )
 )
 
@@ -158,16 +145,16 @@ val bab168Stage1Part2Exercises = listOf(
         id = "u168_s1_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "从前",
-        targetPinyin = "cóngqián",
-        targetTranslation = "dahulu / sebelumnya",
-        correctAnswer = "dahulu / sebelumnya",
-        audioToSpeak = "从前",
+        targetHanzi = "违法",
+        targetPinyin = "wéifǎ",
+        targetTranslation = "Melanggar hukum",
+        correctAnswer = "Melanggar hukum",
+        audioToSpeak = "违法",
         pictureOptions = listOf(
-            PictureOption("u168_s1_p2_opt1_1", "dahulu / sebelumnya", "", R.drawable.art_calendar_clock, true),
-            PictureOption("u168_s1_p2_opt1_2", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u168_s1_p2_opt1_1", "Melanggar hukum", "", R.drawable.art_rel_care, true),
+            PictureOption("u168_s1_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u168_s1_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u168_s1_p2_opt1_4", "teh", "", R.drawable.art_food_tea, false)
+            PictureOption("u168_s1_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
 
@@ -175,16 +162,16 @@ val bab168Stage1Part2Exercises = listOf(
         id = "u168_s1_p2_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "催",
-        targetPinyin = "cuī",
-        targetTranslation = "mendesak / menagih",
-        correctAnswer = "mendesak / menagih",
-        audioToSpeak = "催",
+        targetHanzi = "罚",
+        targetPinyin = "fá",
+        targetTranslation = "Menghukum / mendenda",
+        correctAnswer = "Menghukum / mendenda",
+        audioToSpeak = "罚",
         pictureOptions = listOf(
-            PictureOption("u168_s1_p2_opt2_1", "mendesak / menagih", "", R.drawable.art_time_clock, true),
-            PictureOption("u168_s1_p2_opt2_2", "tidur", "", R.drawable.art_action_sleep, false),
-            PictureOption("u168_s1_p2_opt2_3", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u168_s1_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u168_s1_p2_opt2_1", "Menghukum / mendenda", "", R.drawable.art_rel_couple, true),
+            PictureOption("u168_s1_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u168_s1_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u168_s1_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
 
@@ -194,10 +181,9 @@ val bab168Stage1Part2Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u168_s1_p2_m3_1", "从前", "cóngqián", "dahulu / sebelumnya"),
-            MatchPairItem("u168_s1_p2_m3_2", "催", "cuī", "mendesak / menagih"),
-            MatchPairItem("u168_s1_p2_m3_3", "报警", "bàojǐng", "melapor ke polisi"),
-            MatchPairItem("u168_s1_p2_m3_4", "乘务员", "chéngwùyuán", "pramugara / kru")
+            MatchPairItem("u168_s1_p2_m3_1", "合法", "héfǎ", "Sah / legal"),
+            MatchPairItem("u168_s1_p2_m3_2", "违法", "wéifǎ", "Melanggar hukum"),
+            MatchPairItem("u168_s1_p2_m3_3", "罚", "fá", "Menghukum / mendenda")
         )
     ),
 
@@ -205,42 +191,42 @@ val bab168Stage1Part2Exercises = listOf(
         id = "u168_s1_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "dahulu / sebelumnya",
-        sentenceWithBlank = "从前 (________)",
-        targetHanzi = "从前",
-        targetPinyin = "cóngqián",
-        correctAnswer = "congqian",
-        keyboardKeys = listOf("c", "o", "n", "g", "q", "i", "a", "u", "b", "j", "h", "e"),
-        audioToSpeak = "从前"
+        targetTranslation = "Melanggar hukum",
+        sentenceWithBlank = "违法 (________)",
+        targetHanzi = "违法",
+        targetPinyin = "wéifǎ",
+        correctAnswer = "weifa",
+        keyboardKeys = listOf("w", "e", "i", "f", "a", "o", "u", "n", "g", "h", "s", "t"),
+        audioToSpeak = "违法"
     ),
 
     Exercise(
         id = "u168_s1_p2_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "mendesak / menagih",
-        sentenceWithBlank = "催 (________)",
-        targetHanzi = "催",
-        targetPinyin = "cuī",
-        correctAnswer = "cui",
-        keyboardKeys = listOf("c", "u", "i", "o", "n", "g", "q", "a", "b", "j", "h", "e"),
-        audioToSpeak = "催"
+        targetTranslation = "Menghukum / mendenda",
+        sentenceWithBlank = "罚 (________)",
+        targetHanzi = "罚",
+        targetPinyin = "fá",
+        correctAnswer = "fa",
+        keyboardKeys = listOf("f", "a", "e", "i", "o", "u", "n", "g", "h", "s", "t", "l"),
+        audioToSpeak = "罚"
     ),
 
     Exercise(
         id = "u168_s1_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "从前 这里 是 一 片 荒地 ， 如今 变成 了 公园 。",
-        targetPinyin = "Cóngqián zhèlǐ shì yí piàn huāngdì , rújīn biànchéng le gōngyuán .",
-        targetTranslation = "Dahulu tempat ini adalah tanah kosong, kini telah berubah menjadi taman.",
-        correctAnswer = "Dahulu tempat ini adalah tanah kosong, kini telah berubah menjadi taman.",
-        audioToSpeak = "从前这里是一片荒地，如今变成了公园。",
+        targetHanzi = "他 乱 停车 被 罚 了钱。",
+        targetPinyin = "Tā luàn tíngchē bèi fá leqián.",
+        targetTranslation = "Dia didenda uang karena parkir sembarangan.",
+        correctAnswer = "Dia didenda uang karena parkir sembarangan.",
+        audioToSpeak = "他乱停车被罚了钱。",
         options = listOf(
-            "Dahulu tempat ini adalah tanah kosong, kini telah berubah menjadi taman.",
-            "Taman kota ini baru saja diresmikan pada awal musim semi.",
-            "Jangan terus mendesak sopir agar ia tetap mengemudi dengan aman.",
-            "Kru kereta membagikan air minum kepada para penumpang."
+            "Dia didenda uang karena parkir sembarangan.",
+            "Di depan ada sebuah kantor polisi.",
+            "Ayah bekerja di pengadilan ini.",
+            "Jika ponsel hilang bisa melapor ke polisi."
         )
     ),
 
@@ -248,17 +234,17 @@ val bab168Stage1Part2Exercises = listOf(
         id = "u168_s1_p2_q7",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Apa yang Anda dengar?",
-        targetHanzi = "别 催 了 ， 我 正在 认真 核对 合同 条款 。",
-        targetPinyin = "Bié cuī le , wǒ zhèngzài rènzhēn héduì hétong tiáokuǎn .",
-        targetTranslation = "Jangan mendesak lagi, saya sedang memeriksa pasal kontrak dengan teliti.",
-        correctAnswer = "Jangan mendesak lagi, saya sedang memeriksa pasal kontrak dengan teliti.",
+        targetHanzi = "我们 都 不能 做 违法 的事。",
+        targetPinyin = "Wǒmen dōu bùnéng zuò wéifǎ deshì.",
+        targetTranslation = "Kita semua tidak boleh melakukan hal yang melanggar hukum.",
+        correctAnswer = "Kita semua tidak boleh melakukan hal yang melanggar hukum.",
         illustrationRes = 0,
-        audioToSpeak = "别催了，我正在认真核对合同条款。",
+        audioToSpeak = "我们都不能做违法的事。",
         options = listOf(
-            "Jangan mendesak lagi, saya sedang memeriksa pasal kontrak dengan teliti.",
-            "Dahulu saya sering mendengar kakek bercerita tentang masa mudanya.",
-            "Petugas segera membantu penumpang lansia turun dari kereta.",
-            "Warga melapor ke polisi setelah mendengar suara mencurigakan."
+            "Kita semua tidak boleh melakukan hal yang melanggar hukum.",
+            "Jika ponsel hilang bisa melapor ke polisi.",
+            "Ini sangat adil.",
+            "Setiap orang memiliki hak."
         )
     ),
 
@@ -266,36 +252,24 @@ val bab168Stage1Part2Exercises = listOf(
         id = "u168_s1_p2_q8",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Apa yang Anda dengar?",
-        targetTranslation = "Dibandingkan dengan dahulu, kesadaran hukum masyarakat sekarang jauh lebih tinggi.",
-        targetHanzi = "和 从前 相比 ， 人们 的 法律 意识 提高 了 很多 。",
-        targetPinyin = "Hé cóngqián xiāngbǐ , rénmen de fǎlǜ yìshí tígāo le hěnduō .",
-        wordChips = listOf("和:Hé", "从前:cóngqián", "相比:xiāngbǐ", "，:,", "人们:rénmen", "的:de", "法律:fǎlǜ", "意识:yìshí", "提高:tígāo", "了:le", "很多:hěnduō", "。:."),
-        correctAnswer = "和,从前,相比,，,人们,的,法律,意识,提高,了,很多,。",
+        targetTranslation = "Dia didenda uang karena parkir sembarangan.",
+        targetHanzi = "他 乱 停车 被 罚 了钱。",
+        targetPinyin = "Tā luàn tíngchē bèi fá leqián.",
+        wordChips = listOf("他:Tā", "乱:luàn", "停车:tíngchē", "被:bèi", "罚:fá", "了钱。:leqián."),
+        correctAnswer = "他,乱,停车,被,罚,了钱。",
         illustrationRes = 0,
-        audioToSpeak = "和从前相比，人们的法律意识提高了很多。"
+        audioToSpeak = "他乱停车被罚了钱。"
     ),
 
     Exercise(
         id = "u168_s1_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Klien sudah menelepon beberapa kali untuk mendesak pengiriman dokumen.",
-        targetHanzi = "客户 已经 打 了 好 几 次 电话 催 文件 了 。",
-        targetPinyin = "Kèhù yǐjīng dǎ le hǎo jǐ cì diànhuà cuī wénjiàn le .",
-        wordChips = listOf("客户:Kèhù", "已经:yǐjīng", "打:dǎ", "了:le", "好:hǎo", "几:jǐ", "次:cì", "电话:diànhuà", "催:cuī", "文件:wénjiàn", "了:le", "。:."),
-        correctAnswer = "客户,已经,打,了,好,几,次,电话,催,文件,了,。",
-        audioToSpeak = "客户已经打了好几次电话催文件了。"
-    ),
-
-    Exercise(
-        id = "u168_s1_p2_q10",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Waktunya hampir habis, cepat ingatkan dan desak mereka agar segera berangkat.",
-        targetHanzi = "时间 快 到 了 ， 快 去 催 他们 出发 吧 。",
-        targetPinyin = "Shíjiān kuài dào le , kuài qù cuī tāmen chūfā ba .",
-        wordChips = listOf("时间:Shíjiān", "快:kuài", "到:dào", "了:le", "，:,", "快:kuài", "去:qù", "催:cuī", "他们:tāmen", "出发:chūfā", "吧:ba", "。:."),
-        correctAnswer = "时间,快,到,了,，,快,去,催,他们,出发,吧,。",
-        audioToSpeak = "时间快到了，快去催他们出发吧。"
+        targetTranslation = "Kita semua tidak boleh melakukan hal yang melanggar hukum.",
+        targetHanzi = "我们 都 不能 做 违法 的事。",
+        targetPinyin = "Wǒmen dōu bùnéng zuò wéifǎ deshì.",
+        wordChips = listOf("我们:Wǒmen", "都:dōu", "不能:bùnéng", "做:zuò", "违法:wéifǎ", "的事。:deshì."),
+        correctAnswer = "我们,都,不能,做,违法,的事。",
+        audioToSpeak = "我们都不能做违法的事。"
     )
 )

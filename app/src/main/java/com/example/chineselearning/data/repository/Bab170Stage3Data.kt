@@ -11,15 +11,15 @@ val bab170Stage3Part1Exercises = listOf(
         id = "u170_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "广大",
-        targetPinyin = "guǎngdà",
-        targetTranslation = "luas / khalayak ramai",
-        correctAnswer = "luas / khalayak ramai",
-        audioToSpeak = "广大",
+        targetHanzi = "传",
+        targetPinyin = "chuán",
+        targetTranslation = "Meneruskan / menyebarkan",
+        correctAnswer = "Meneruskan / menyebarkan",
+        audioToSpeak = "传",
         pictureOptions = listOf(
-            PictureOption("u170_s3_p1_opt1_1", "luas / khalayak ramai", "", R.drawable.art_edu_school, true),
-            PictureOption("u170_s3_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u170_s3_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u170_s3_p1_opt1_1", "Meneruskan / menyebarkan", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u170_s3_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u170_s3_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u170_s3_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
@@ -28,16 +28,16 @@ val bab170Stage3Part1Exercises = listOf(
         id = "u170_s3_p1_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "立即",
-        targetPinyin = "lìjí",
-        targetTranslation = "segera / langsung",
-        correctAnswer = "segera / langsung",
-        audioToSpeak = "立即",
+        targetHanzi = "传播",
+        targetPinyin = "chuánbō",
+        targetTranslation = "Menyebarkan / menyiarkan",
+        correctAnswer = "Menyebarkan / menyiarkan",
+        audioToSpeak = "传播",
         pictureOptions = listOf(
-            PictureOption("u170_s3_p1_opt2_1", "segera / langsung", "", R.drawable.art_cal_today, true),
+            PictureOption("u170_s3_p1_opt2_1", "Menyebarkan / menyiarkan", "", R.drawable.art_log_question, true),
             PictureOption("u170_s3_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u170_s3_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u170_s3_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u170_s3_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u170_s3_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
 
@@ -47,10 +47,9 @@ val bab170Stage3Part1Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u170_s3_p1_m3_1", "广大", "guǎngdà", "luas / khalayak ramai"),
-            MatchPairItem("u170_s3_p1_m3_2", "立即", "lìjí", "segera / langsung"),
-            MatchPairItem("u170_s3_p1_m3_3", "媒体", "méitǐ", "media massa"),
-            MatchPairItem("u170_s3_p1_m3_4", "上传", "shàngchuán", "mengunggah")
+            MatchPairItem("u170_s3_p1_m3_1", "传", "chuán", "Meneruskan / menyebarkan"),
+            MatchPairItem("u170_s3_p1_m3_2", "传播", "chuánbō", "Menyebarkan / menyiarkan"),
+            MatchPairItem("u170_s3_p1_m3_3", "上传", "shàngchuán", "Mengunggah")
         )
     ),
 
@@ -58,42 +57,42 @@ val bab170Stage3Part1Exercises = listOf(
         id = "u170_s3_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "luas / khalayak ramai",
-        sentenceWithBlank = "广大 (________)",
-        targetHanzi = "广大",
-        targetPinyin = "guǎngdà",
-        correctAnswer = "guangda",
-        keyboardKeys = listOf("g", "u", "a", "n", "d", "e", "i", "o", "h", "s", "t", "l"),
-        audioToSpeak = "广大"
+        targetTranslation = "Meneruskan / menyebarkan",
+        sentenceWithBlank = "传 (________)",
+        targetHanzi = "传",
+        targetPinyin = "chuán",
+        correctAnswer = "chuan",
+        keyboardKeys = listOf("c", "h", "u", "a", "n", "e", "i", "o", "g", "s", "t", "l"),
+        audioToSpeak = "传"
     ),
 
     Exercise(
         id = "u170_s3_p1_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "segera / langsung",
-        sentenceWithBlank = "立即 (________)",
-        targetHanzi = "立即",
-        targetPinyin = "lìjí",
-        correctAnswer = "liji",
-        keyboardKeys = listOf("l", "i", "j", "a", "e", "o", "u", "n", "g", "h", "s", "t"),
-        audioToSpeak = "立即"
+        targetTranslation = "Menyebarkan / menyiarkan",
+        sentenceWithBlank = "传播 (________)",
+        targetHanzi = "传播",
+        targetPinyin = "chuánbō",
+        correctAnswer = "chuanbo",
+        keyboardKeys = listOf("c", "h", "u", "a", "n", "b", "o", "e", "i", "g", "s", "t"),
+        audioToSpeak = "传播"
     ),
 
     Exercise(
         id = "u170_s3_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "这 档 节目 深受 广大 观众 的 喜爱 。",
-        targetPinyin = "Zhè dàng jiémù shēnshòu guǎngdà guānzhòng de xǐ'ài .",
-        targetTranslation = "Acara ini sangat disukai oleh khalayak penonton luas.",
-        correctAnswer = "Acara ini sangat disukai oleh khalayak penonton luas.",
-        audioToSpeak = "这档节目深受广大观众的喜爱。",
+        targetHanzi = "我 上传 了 照片。",
+        targetPinyin = "Wǒ shàngchuán le zhàopiàn.",
+        targetTranslation = "Saya sudah mengunggah foto.",
+        correctAnswer = "Saya sudah mengunggah foto.",
+        audioToSpeak = "我上传了照片。",
         options = listOf(
-            "Acara ini sangat disukai oleh khalayak penonton luas.",
-            "Begitu mendengar kabar itu, ia segera berangkat ke lokasi.",
-            "Banyak media meliput festival budaya tahun ini.",
-            "Saya sudah mengunggah video wawancara ke situs web."
+            "Saya sudah mengunggah foto.",
+            "Malam pukul delapan kami ada siaran langsung bahasa Mandarin.",
+            "Kabar menyebar dengan sangat cepat.",
+            "Kami ingin menyebarkan budaya yang indah."
         )
     ),
 
@@ -101,17 +100,17 @@ val bab170Stage3Part1Exercises = listOf(
         id = "u170_s3_p1_q7",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Apa yang Anda dengar?",
-        targetHanzi = "收到 通知 后 ， 请 立即 回复 邮件 。",
-        targetPinyin = "Shōudào tōngzhī hòu , qǐng lìjí huífù yóujiàn .",
-        targetTranslation = "Setelah menerima pemberitahuan, harap segera membalas email.",
-        correctAnswer = "Setelah menerima pemberitahuan, harap segera membalas email.",
+        targetHanzi = "消息 传 得 很快。",
+        targetPinyin = "Xiāoxi chuán de hěnkuài.",
+        targetTranslation = "Kabar menyebar dengan sangat cepat.",
+        correctAnswer = "Kabar menyebar dengan sangat cepat.",
         illustrationRes = 0,
-        audioToSpeak = "收到通知后，请立即回复邮件。",
+        audioToSpeak = "消息传得很快。",
         options = listOf(
-            "Setelah menerima pemberitahuan, harap segera membalas email.",
-            "Kebijakan baru ini mendapat dukungan masyarakat luas.",
-            "Media sosial mengubah cara orang membaca berita.",
-            "File laporan ini gagal diunggah karena sinyal lemah."
+            "Kabar menyebar dengan sangat cepat.",
+            "Prestasinya sangat menonjol.",
+            "Orang yang dia kenal sangat luas.",
+            "Acara ini disukai oleh penonton yang luas."
         )
     ),
 
@@ -119,37 +118,25 @@ val bab170Stage3Part1Exercises = listOf(
         id = "u170_s3_p1_q8",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Apa yang Anda dengar?",
-        targetTranslation = "Kami berharap dapat mendengar masukan berharga dari para pembaca luas.",
-        targetHanzi = "我们 希望 听取 广大 读者 的 宝贵 意见 。",
-        targetPinyin = "Wǒmen xīwàng tīngqǔ guǎngdà dúzhě de bǎoguì yìjiàn .",
-        wordChips = listOf("我们:Wǒmen", "希望:xīwàng", "听取:tīngqǔ", "广大:guǎngdà", "读者:dúzhě", "的:de", "宝贵:bǎoguì", "意见:yìjiàn", "。:."),
-        correctAnswer = "我们,希望,听取,广大,读者,的,宝贵,意见,。",
+        targetTranslation = "Saya sudah mengunggah foto.",
+        targetHanzi = "我 上传 了 照片。",
+        targetPinyin = "Wǒ shàngchuán le zhàopiàn.",
+        wordChips = listOf("我:Wǒ", "上传:shàngchuán", "了:le", "照片。:zhàopiàn."),
+        correctAnswer = "我,上传,了,照片。",
         illustrationRes = 0,
-        audioToSpeak = "我们希望听取广大读者的宝贵意见。"
+        audioToSpeak = "我上传了照片。"
     ),
 
     Exercise(
         id = "u170_s3_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Setelah menemukan kesalahan, editor segera melakukan perbaikan.",
-        targetHanzi = "发现 错误 后 ， 编辑 立即 做 了 修改 。",
-        targetPinyin = "Fāxiàn cuòwù hòu , biānjí lìjí zuò le xiūgǎi .",
-        wordChips = listOf("发现:Fāxiàn", "错误:cuòwù", "后:hòu", "，:,", "编辑:biānjí", "立即:lìjí", "做:zuò", "了:le", "修改:xiūgǎi", "。:."),
-        correctAnswer = "发现,错误,后,，,编辑,立即,做,了,修改,。",
-        audioToSpeak = "发现错误后，编辑立即做了修改。"
-    ),
-
-    Exercise(
-        id = "u170_s3_p1_q10",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Tolong kamu segera hubungi wartawan di lokasi.",
-        targetHanzi = "请 你 立即 联系 现场 的 记者 。",
-        targetPinyin = "Qǐng nǐ lìjí liánxì xiànchǎng de jìzhě .",
-        wordChips = listOf("请:Qǐng", "你:nǐ", "立即:lìjí", "联系:liánxì", "现场:xiànchǎng", "的:de", "记者:jìzhě", "。:."),
-        correctAnswer = "请,你,立即,联系,现场,的,记者,。",
-        audioToSpeak = "请你立即联系现场的记者。"
+        targetTranslation = "Kabar menyebar dengan sangat cepat.",
+        targetHanzi = "消息 传 得 很快。",
+        targetPinyin = "Xiāoxi chuán de hěnkuài.",
+        wordChips = listOf("消息:Xiāoxi", "传:chuán", "得:de", "很快。:hěnkuài."),
+        correctAnswer = "消息,传,得,很快。",
+        audioToSpeak = "消息传得很快。"
     )
 )
 
@@ -158,16 +145,16 @@ val bab170Stage3Part2Exercises = listOf(
         id = "u170_s3_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "媒体",
-        targetPinyin = "méitǐ",
-        targetTranslation = "media massa",
-        correctAnswer = "media massa",
-        audioToSpeak = "媒体",
+        targetHanzi = "传播",
+        targetPinyin = "chuánbō",
+        targetTranslation = "Menyebarkan / menyiarkan",
+        correctAnswer = "Menyebarkan / menyiarkan",
+        audioToSpeak = "传播",
         pictureOptions = listOf(
-            PictureOption("u170_s3_p2_opt1_1", "media massa", "", R.drawable.art_digi_camera, true),
-            PictureOption("u170_s3_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u170_s3_p2_opt1_3", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u170_s3_p2_opt1_4", "teh", "", R.drawable.art_food_tea, false)
+            PictureOption("u170_s3_p2_opt1_1", "Menyebarkan / menyiarkan", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u170_s3_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u170_s3_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u170_s3_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
 
@@ -177,14 +164,14 @@ val bab170Stage3Part2Exercises = listOf(
         title = "Pilih gambar yang benar",
         targetHanzi = "上传",
         targetPinyin = "shàngchuán",
-        targetTranslation = "mengunggah",
-        correctAnswer = "mengunggah",
+        targetTranslation = "Mengunggah",
+        correctAnswer = "Mengunggah",
         audioToSpeak = "上传",
         pictureOptions = listOf(
-            PictureOption("u170_s3_p2_opt2_1", "mengunggah", "", R.drawable.art_pos_up, true),
-            PictureOption("u170_s3_p2_opt2_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u170_s3_p2_opt2_3", "tidur", "", R.drawable.art_action_sleep, false),
-            PictureOption("u170_s3_p2_opt2_4", "meja", "", R.drawable.art_fam_table, false)
+            PictureOption("u170_s3_p2_opt2_1", "Mengunggah", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u170_s3_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u170_s3_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u170_s3_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
 
@@ -194,10 +181,9 @@ val bab170Stage3Part2Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u170_s3_p2_m3_1", "广大", "guǎngdà", "luas / khalayak ramai"),
-            MatchPairItem("u170_s3_p2_m3_2", "立即", "lìjí", "segera / langsung"),
-            MatchPairItem("u170_s3_p2_m3_3", "媒体", "méitǐ", "media massa"),
-            MatchPairItem("u170_s3_p2_m3_4", "上传", "shàngchuán", "mengunggah")
+            MatchPairItem("u170_s3_p2_m3_1", "传", "chuán", "Meneruskan / menyebarkan"),
+            MatchPairItem("u170_s3_p2_m3_2", "传播", "chuánbō", "Menyebarkan / menyiarkan"),
+            MatchPairItem("u170_s3_p2_m3_3", "上传", "shàngchuán", "Mengunggah")
         )
     ),
 
@@ -205,20 +191,20 @@ val bab170Stage3Part2Exercises = listOf(
         id = "u170_s3_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "media massa",
-        sentenceWithBlank = "媒体 (________)",
-        targetHanzi = "媒体",
-        targetPinyin = "méitǐ",
-        correctAnswer = "meiti",
-        keyboardKeys = listOf("m", "e", "i", "t", "a", "o", "u", "n", "g", "h", "s", "l"),
-        audioToSpeak = "媒体"
+        targetTranslation = "Menyebarkan / menyiarkan",
+        sentenceWithBlank = "传播 (________)",
+        targetHanzi = "传播",
+        targetPinyin = "chuánbō",
+        correctAnswer = "chuanbo",
+        keyboardKeys = listOf("c", "h", "u", "a", "n", "b", "o", "e", "i", "g", "s", "t"),
+        audioToSpeak = "传播"
     ),
 
     Exercise(
         id = "u170_s3_p2_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "mengunggah",
+        targetTranslation = "Mengunggah",
         sentenceWithBlank = "上传 (________)",
         targetHanzi = "上传",
         targetPinyin = "shàngchuán",
@@ -231,16 +217,16 @@ val bab170Stage3Part2Exercises = listOf(
         id = "u170_s3_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "多家 媒体 对 这 次 公益 活动 进行 了 报道 。",
-        targetPinyin = "Duōjiā méitǐ duì zhè cì gōngyì huódòng jìnxíng le bàodào .",
-        targetTranslation = "Banyak media meliput kegiatan sosial ini.",
-        correctAnswer = "Banyak media meliput kegiatan sosial ini.",
-        audioToSpeak = "多家媒体对这次公益活动进行了报道。",
+        targetHanzi = "我们 想 传播 美好 的 文化。",
+        targetPinyin = "Wǒmen xiǎng chuánbō měihǎo de wénhuà.",
+        targetTranslation = "Kami ingin menyebarkan budaya yang indah.",
+        correctAnswer = "Kami ingin menyebarkan budaya yang indah.",
+        audioToSpeak = "我们想传播美好的文化。",
         options = listOf(
-            "Banyak media meliput kegiatan sosial ini.",
-            "Saya baru saja mengunggah foto kegiatan ke grup.",
-            "Layanan ini terbuka bagi seluruh masyarakat luas.",
-            "Harap segera konfirmasi kehadiran Anda hari ini."
+            "Kami ingin menyebarkan budaya yang indah.",
+            "Saya sudah mengunggah foto.",
+            "Kabar menyebar dengan sangat cepat.",
+            "Silakan unggah pekerjaan rumah ke internet."
         )
     ),
 
@@ -248,17 +234,17 @@ val bab170Stage3Part2Exercises = listOf(
         id = "u170_s3_p2_q7",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Apa yang Anda dengar?",
-        targetHanzi = "我 已经 把 演讲 视频 上传 到 网上 了 。",
-        targetPinyin = "Wǒ yǐjīng bǎ yǎnjiǎng shìpín shàngchuán dào wǎngshàng le .",
-        targetTranslation = "Saya sudah mengunggah video pidato ke internet.",
-        correctAnswer = "Saya sudah mengunggah video pidato ke internet.",
+        targetHanzi = "请 把 作业 上传 到 网上。",
+        targetPinyin = "Qǐng bǎ zuòyè shàngchuán dào wǎngshàng.",
+        targetTranslation = "Silakan unggah pekerjaan rumah ke internet.",
+        correctAnswer = "Silakan unggah pekerjaan rumah ke internet.",
         illustrationRes = 0,
-        audioToSpeak = "我已经把演讲视频上传到网上了。",
+        audioToSpeak = "请把作业上传到网上。",
         options = listOf(
-            "Saya sudah mengunggah video pidato ke internet.",
-            "Media cetak sekarang bersaing ketat dengan media digital.",
-            "Program ini ditujukan bagi para pelajar luas.",
-            "Mereka langsung menuju kantor berita setelah rapat selesai."
+            "Silakan unggah pekerjaan rumah ke internet.",
+            "Orang yang dia kenal sangat luas.",
+            "Acara ini disukai oleh penonton yang luas.",
+            "Penampilannya di kelas sangat menonjol."
         )
     ),
 
@@ -266,36 +252,24 @@ val bab170Stage3Part2Exercises = listOf(
         id = "u170_s3_p2_q8",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Apa yang Anda dengar?",
-        targetTranslation = "Sekarang banyak anak muda membaca berita melalui media sosial.",
-        targetHanzi = "现在 很 多 年轻人 通过 社交 媒体 看 新闻 。",
-        targetPinyin = "Xiànzài hěn duō niánqīngrén tōngguò shèjiāo méitǐ kàn xīnwén .",
-        wordChips = listOf("现在:Xiànzài", "很:hěn", "多:duō", "年轻人:niánqīngrén", "通过:tōngguò", "社交:shèjiāo", "媒体:méitǐ", "看:kàn", "新闻:xīnwén", "。:."),
-        correctAnswer = "现在,很,多,年轻人,通过,社交,媒体,看,新闻,。",
+        targetTranslation = "Kami ingin menyebarkan budaya yang indah.",
+        targetHanzi = "我们 想 传播 美好 的 文化。",
+        targetPinyin = "Wǒmen xiǎng chuánbō měihǎo de wénhuà.",
+        wordChips = listOf("我们:Wǒmen", "想:xiǎng", "传播:chuánbō", "美好:měihǎo", "的:de", "文化。:wénhuà."),
+        correctAnswer = "我们,想,传播,美好,的,文化。",
         illustrationRes = 0,
-        audioToSpeak = "现在很多年轻人通过社交媒体看新闻。"
+        audioToSpeak = "我们想传播美好的文化。"
     ),
 
     Exercise(
         id = "u170_s3_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Tolong unggah karyamu sebelum malam ini.",
-        targetHanzi = "请 在 今晚 之前 上传 你 的 作品 。",
-        targetPinyin = "Qǐng zài jīnwǎn zhīqián shàngchuán nǐ de zuòpǐn .",
-        wordChips = listOf("请:Qǐng", "在:zài", "今晚:jīnwǎn", "之前:zhīqián", "上传:shàngchuán", "你:nǐ", "的:de", "作品:zuòpǐn", "。:."),
-        correctAnswer = "请,在,今晚,之前,上传,你,的,作品,。",
-        audioToSpeak = "请在今晚之前上传你的作品。"
-    ),
-
-    Exercise(
-        id = "u170_s3_p2_q10",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Internetnya terlalu lambat, gambar ini diunggah lama sekali.",
-        targetHanzi = "网速 太 慢 了 ， 这 张 图片 上传 了 半天 。",
-        targetPinyin = "Wǎngsù tài màn le , zhè zhāng túpiàn shàngchuán le bàntiān .",
-        wordChips = listOf("网速:Wǎngsù", "太:tài", "慢:màn", "了:le", "，:,", "这:zhè", "张:zhāng", "图片:túpiàn", "上传:shàngchuán", "了:le", "半天:bàntiān", "。:."),
-        correctAnswer = "网速,太,慢,了,，,这,张,图片,上传,了,半天,。",
-        audioToSpeak = "网速太慢了，这张图片上传了半天。"
+        targetTranslation = "Silakan unggah pekerjaan rumah ke internet.",
+        targetHanzi = "请 把 作业 上传 到 网上。",
+        targetPinyin = "Qǐng bǎ zuòyè shàngchuán dào wǎngshàng.",
+        wordChips = listOf("请:Qǐng", "把:bǎ", "作业:zuòyè", "上传:shàngchuán", "到:dào", "网上。:wǎngshàng."),
+        correctAnswer = "请,把,作业,上传,到,网上。",
+        audioToSpeak = "请把作业上传到网上。"
     )
 )

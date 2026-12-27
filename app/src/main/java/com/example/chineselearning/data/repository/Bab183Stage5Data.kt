@@ -11,16 +11,16 @@ val bab183Stage5Part1Exercises = listOf(
         id = "u183_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "维持",
-        targetPinyin = "wéichí",
-        targetTranslation = "mempertahankan / menjaga",
-        correctAnswer = "mempertahankan / menjaga",
-        audioToSpeak = "维持",
+        targetHanzi = "调",
+        targetPinyin = "tiáo",
+        targetTranslation = "menyesuaikan, menyetel",
+        correctAnswer = "menyesuaikan, menyetel",
+        audioToSpeak = "调",
         pictureOptions = listOf(
-            PictureOption("u183_s5_p1_opt1_1", "mempertahankan / menjaga", "", R.drawable.art_med_healthy, true),
-            PictureOption("u183_s5_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u183_s5_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u183_s5_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u183_s5_p1_opt1_1", "menyesuaikan, menyetel", "", R.drawable.art_log_question, true),
+            PictureOption("u183_s5_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u183_s5_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u183_s5_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
 
@@ -28,16 +28,16 @@ val bab183Stage5Part1Exercises = listOf(
         id = "u183_s5_p1_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "相处",
-        targetPinyin = "xiāngchǔ",
-        targetTranslation = "bergaul / hidup berdampingan",
-        correctAnswer = "bergaul / hidup berdampingan",
-        audioToSpeak = "相处",
+        targetHanzi = "调整",
+        targetPinyin = "tiáozhěng",
+        targetTranslation = "menyesuaikan, mengatur ulang",
+        correctAnswer = "menyesuaikan, mengatur ulang",
+        audioToSpeak = "调整",
         pictureOptions = listOf(
-            PictureOption("u183_s5_p1_opt2_1", "bergaul / hidup berdampingan", "", R.drawable.art_rel_couple, true),
-            PictureOption("u183_s5_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u183_s5_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u183_s5_p1_opt2_4", "meja", "", R.drawable.art_fam_table, false)
+            PictureOption("u183_s5_p1_opt2_1", "menyesuaikan, mengatur ulang", "", R.drawable.art_cal_today, true),
+            PictureOption("u183_s5_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u183_s5_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u183_s5_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
 
@@ -47,10 +47,9 @@ val bab183Stage5Part1Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u183_s5_p1_m3_1", "维持", "wéichí", "mempertahankan / menjaga"),
-            MatchPairItem("u183_s5_p1_m3_2", "相处", "xiāngchǔ", "bergaul / hidup berdampingan"),
-            MatchPairItem("u183_s5_p1_m3_3", "行动", "xíngdòng", "bertindak / tindakan"),
-            MatchPairItem("u183_s5_p1_m3_4", "应对", "yìngduì", "menghadapi / menyikapi")
+            MatchPairItem("u183_s5_p1_m3_1", "调", "tiáo", "menyesuaikan, menyetel"),
+            MatchPairItem("u183_s5_p1_m3_2", "调整", "tiáozhěng", "menyesuaikan, mengatur ulang"),
+            MatchPairItem("u183_s5_p1_m3_3", "系", "jì", "mengikat, memasang")
         )
     ),
 
@@ -58,42 +57,42 @@ val bab183Stage5Part1Exercises = listOf(
         id = "u183_s5_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "mempertahankan / menjaga",
-        sentenceWithBlank = "维持 (________)",
-        targetHanzi = "维持",
-        targetPinyin = "wéichí",
-        correctAnswer = "weichi",
-        keyboardKeys = listOf("w", "e", "i", "c", "h", "a", "o", "u", "n", "g", "s", "t"),
-        audioToSpeak = "维持"
+        targetTranslation = "menyesuaikan, menyetel",
+        sentenceWithBlank = "调 (________)",
+        targetHanzi = "调",
+        targetPinyin = "tiáo",
+        correctAnswer = "tiao",
+        keyboardKeys = listOf("t", "i", "a", "o", "e", "u", "n", "g", "h", "s", "l", "m"),
+        audioToSpeak = "调"
     ),
 
     Exercise(
         id = "u183_s5_p1_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "bergaul / hidup berdampingan",
-        sentenceWithBlank = "相处 (________)",
-        targetHanzi = "相处",
-        targetPinyin = "xiāngchǔ",
-        correctAnswer = "xiangchu",
-        keyboardKeys = listOf("x", "i", "a", "n", "g", "c", "h", "u", "e", "o", "s", "t"),
-        audioToSpeak = "相处"
+        targetTranslation = "menyesuaikan, mengatur ulang",
+        sentenceWithBlank = "调整 (________)",
+        targetHanzi = "调整",
+        targetPinyin = "tiáozhěng",
+        correctAnswer = "tiaozheng",
+        keyboardKeys = listOf("t", "i", "a", "o", "z", "h", "e", "n", "g", "u", "s", "l"),
+        audioToSpeak = "调整"
     ),
 
     Exercise(
         id = "u183_s5_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "志愿者 们 在 现场 耐心 地 维持 着 排队 秩序 。",
-        targetPinyin = "Zhìyuànzhě men zài xiànchǎng nàixīn de wéichí zhe páiduì zhìxù .",
-        targetTranslation = "Para sukarelawan dengan sabar menjaga ketertiban antrean di lokasi.",
-        correctAnswer = "Para sukarelawan dengan sabar menjaga ketertiban antrean di lokasi.",
-        audioToSpeak = "志愿者们在现场耐心地维持着排队秩序。",
+        targetHanzi = "请 系 好 安全带。",
+        targetPinyin = "Qǐng jì hǎo ānquándài.",
+        targetTranslation = "Silakan pasang sabuk pengaman dengan baik.",
+        correctAnswer = "Silakan pasang sabuk pengaman dengan baik.",
+        audioToSpeak = "请系好安全带。",
         options = listOf(
-            "Para sukarelawan dengan sabar menjaga ketertiban antrean di lokasi.",
-            "Kami sekelas selalu bergaul dengan rukun dan akrab.",
-            "Daripada hanya berencana, lebih baik segera bertindak.",
-            "Dengan persiapan matang, ia tenang menghadapi wawancara."
+            "Silakan pasang sabuk pengaman dengan baik.",
+            "Beberapa hari ini hujan berturut-turut sangat dingin.",
+            "Guru membagi tugas.",
+            "Rencana sedang berjalan maju dengan lancar."
         )
     ),
 
@@ -101,17 +100,17 @@ val bab183Stage5Part1Exercises = listOf(
         id = "u183_s5_p1_q7",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Apa yang Anda dengar?",
-        targetHanzi = "同事 之间 互相 尊重 ， 才 能 融洽 相处 。",
-        targetPinyin = "Tóngshì zhījiān hùxiāng zūnzhòng , cái néng róngqià xiāngchǔ .",
-        targetTranslation = "Antar rekan kerja saling menghormati baru bisa bergaul dengan harmonis.",
-        correctAnswer = "Antar rekan kerja saling menghormati baru bisa bergaul dengan harmonis.",
+        targetHanzi = "时间 需要 调整 一下。",
+        targetPinyin = "Shíjiān xūyào tiáozhěng yíxià.",
+        targetTranslation = "Waktunya perlu disesuaikan sebentar.",
+        correctAnswer = "Waktunya perlu disesuaikan sebentar.",
         illustrationRes = 0,
-        audioToSpeak = "同事之间互相尊重，才能融洽相处。",
+        audioToSpeak = "时间需要调整一下。",
         options = listOf(
-            "Antar rekan kerja saling menghormati baru bisa bergaul dengan harmonis.",
-            "Suhu ruangan ini dipertahankan tetap sejuk sepanjang hari.",
-            "Tindakan nyata jauh lebih bermakna daripada janji.",
-            "Tim kami siap menyikapi perubahan pasar yang cepat."
+            "Waktunya perlu disesuaikan sebentar.",
+            "Tolong kecilkan suaranya sedikit.",
+            "Adik laki-laki sudah bisa mengikat tali sepatu sendiri.",
+            "Kami bergaul dengan sangat baik."
         )
     ),
 
@@ -119,37 +118,25 @@ val bab183Stage5Part1Exercises = listOf(
         id = "u183_s5_p1_q8",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Apa yang Anda dengar?",
-        targetTranslation = "Demi menjaga bentuk tubuh, ia setiap hari konsisten makan teratur.",
-        targetHanzi = "为了 维持 身材 ， 她 每天 坚持 合理 饮食 。",
-        targetPinyin = "Wèile wéichí shēncái , tā měitiān jiānchí hélǐ yǐnshí .",
-        wordChips = listOf("为了:Wèile", "维持:wéichí", "身材:shēncái", "，:,", "她:tā", "每天:měitiān", "坚持:jiānchí", "合理:hélǐ", "饮食:yǐnshí", "。:."),
-        correctAnswer = "为了,维持,身材,，,她,每天,坚持,合理,饮食,。",
+        targetTranslation = "Silakan pasang sabuk pengaman dengan baik.",
+        targetHanzi = "请 系 好 安全带。",
+        targetPinyin = "Qǐng jì hǎo ānquándài.",
+        wordChips = listOf("请:Qǐng", "系:jì", "好:hǎo", "安全带。:ānquándài."),
+        correctAnswer = "请,系,好,安全带。",
         illustrationRes = 0,
-        audioToSpeak = "为了维持身材，她每天坚持合理饮食。"
+        audioToSpeak = "请系好安全带。"
     ),
 
     Exercise(
         id = "u183_s5_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Saya dan teman sekamar baru bergaul dengan sangat menyenangkan.",
-        targetHanzi = "我 和 新 室友 相处 得 非常 愉快 。",
-        targetPinyin = "Wǒ hé xīn shìyǒu xiāngchǔ de fēicháng yúkuài .",
-        wordChips = listOf("我:Wǒ", "和:hé", "新:xīn", "室友:shìyǒu", "相处:xiāngchǔ", "得:de", "非常:fēicháng", "愉快:yúkuài", "。:."),
-        correctAnswer = "我,和,新,室友,相处,得,非常,愉快,。",
-        audioToSpeak = "我和新室友相处得非常愉快。"
-    ),
-
-    Exercise(
-        id = "u183_s5_p1_q10",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Manusia dan alam seharusnya hidup berdampingan secara harmonis.",
-        targetHanzi = "人与自然 应该 和谐 相处 。",
-        targetPinyin = "Rényǔzìrán yīnggāi héxié xiāngchǔ .",
-        wordChips = listOf("人与自然:Rényǔzìrán", "应该:yīnggāi", "和谐:héxié", "相处:xiāngchǔ", "。:."),
-        correctAnswer = "人与自然,应该,和谐,相处,。",
-        audioToSpeak = "人与自然应该和谐相处。"
+        targetTranslation = "Waktunya perlu disesuaikan sebentar.",
+        targetHanzi = "时间 需要 调整 一下。",
+        targetPinyin = "Shíjiān xūyào tiáozhěng yíxià.",
+        wordChips = listOf("时间:Shíjiān", "需要:xūyào", "调整:tiáozhěng", "一下。:yíxià."),
+        correctAnswer = "时间,需要,调整,一下。",
+        audioToSpeak = "时间需要调整一下。"
     )
 )
 
@@ -158,16 +145,16 @@ val bab183Stage5Part2Exercises = listOf(
         id = "u183_s5_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "行动",
-        targetPinyin = "xíngdòng",
-        targetTranslation = "bertindak / tindakan",
-        correctAnswer = "bertindak / tindakan",
-        audioToSpeak = "行动",
+        targetHanzi = "调整",
+        targetPinyin = "tiáozhěng",
+        targetTranslation = "menyesuaikan, mengatur ulang",
+        correctAnswer = "menyesuaikan, mengatur ulang",
+        audioToSpeak = "调整",
         pictureOptions = listOf(
-            PictureOption("u183_s5_p2_opt1_1", "bertindak / tindakan", "", R.drawable.art_gram_speedometer, true),
-            PictureOption("u183_s5_p2_opt1_2", "mie", "", R.drawable.art_food_noodles, false),
-            PictureOption("u183_s5_p2_opt1_3", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u183_s5_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u183_s5_p2_opt1_1", "menyesuaikan, mengatur ulang", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u183_s5_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u183_s5_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u183_s5_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
 
@@ -175,16 +162,16 @@ val bab183Stage5Part2Exercises = listOf(
         id = "u183_s5_p2_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "应对",
-        targetPinyin = "yìngduì",
-        targetTranslation = "menghadapi / menyikapi",
-        correctAnswer = "menghadapi / menyikapi",
-        audioToSpeak = "应对",
+        targetHanzi = "系",
+        targetPinyin = "jì",
+        targetTranslation = "mengikat, memasang",
+        correctAnswer = "mengikat, memasang",
+        audioToSpeak = "系",
         pictureOptions = listOf(
-            PictureOption("u183_s5_p2_opt2_1", "menghadapi / menyikapi", "", R.drawable.art_edu_exam_test, true),
-            PictureOption("u183_s5_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u183_s5_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u183_s5_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u183_s5_p2_opt2_1", "mengikat, memasang", "", R.drawable.art_rel_care, true),
+            PictureOption("u183_s5_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u183_s5_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u183_s5_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
 
@@ -194,10 +181,9 @@ val bab183Stage5Part2Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u183_s5_p2_m3_1", "维持", "wéichí", "mempertahankan / menjaga"),
-            MatchPairItem("u183_s5_p2_m3_2", "相处", "xiāngchǔ", "bergaul / hidup berdampingan"),
-            MatchPairItem("u183_s5_p2_m3_3", "行动", "xíngdòng", "bertindak / tindakan"),
-            MatchPairItem("u183_s5_p2_m3_4", "应对", "yìngduì", "menghadapi / menyikapi")
+            MatchPairItem("u183_s5_p2_m3_1", "调", "tiáo", "menyesuaikan, menyetel"),
+            MatchPairItem("u183_s5_p2_m3_2", "调整", "tiáozhěng", "menyesuaikan, mengatur ulang"),
+            MatchPairItem("u183_s5_p2_m3_3", "系", "jì", "mengikat, memasang")
         )
     ),
 
@@ -205,42 +191,42 @@ val bab183Stage5Part2Exercises = listOf(
         id = "u183_s5_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "bertindak / tindakan",
-        sentenceWithBlank = "行动 (________)",
-        targetHanzi = "行动",
-        targetPinyin = "xíngdòng",
-        correctAnswer = "xingdong",
-        keyboardKeys = listOf("x", "i", "n", "g", "d", "o", "a", "e", "u", "h", "s", "t"),
-        audioToSpeak = "行动"
+        targetTranslation = "menyesuaikan, mengatur ulang",
+        sentenceWithBlank = "调整 (________)",
+        targetHanzi = "调整",
+        targetPinyin = "tiáozhěng",
+        correctAnswer = "tiaozheng",
+        keyboardKeys = listOf("t", "i", "a", "o", "z", "h", "e", "n", "g", "u", "s", "l"),
+        audioToSpeak = "调整"
     ),
 
     Exercise(
         id = "u183_s5_p2_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "menghadapi / menyikapi",
-        sentenceWithBlank = "应对 (________)",
-        targetHanzi = "应对",
-        targetPinyin = "yìngduì",
-        correctAnswer = "yingdui",
-        keyboardKeys = listOf("y", "i", "n", "g", "d", "u", "a", "e", "o", "h", "s", "t"),
-        audioToSpeak = "应对"
+        targetTranslation = "mengikat, memasang",
+        sentenceWithBlank = "系 (________)",
+        targetHanzi = "系",
+        targetPinyin = "jì",
+        correctAnswer = "ji",
+        keyboardKeys = listOf("j", "i", "a", "e", "o", "u", "n", "g", "h", "s", "t", "l"),
+        audioToSpeak = "系"
     ),
 
     Exercise(
         id = "u183_s5_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "想到 好 主意 就 立刻 付诸 行动 吧 ！",
-        targetPinyin = "Xiǎngdào hǎo zhǔyi jiù lìkè fùzhū xíngdòng ba !",
-        targetTranslation = "Begitu terpikir ide bagus, langsung wujudkan dalam tindakan!",
-        correctAnswer = "Begitu terpikir ide bagus, langsung wujudkan dalam tindakan!",
-        audioToSpeak = "想到好主意就立刻付诸行动吧！",
+        targetHanzi = "请 把 声音 调 小 一点儿。",
+        targetPinyin = "Qǐng bǎ shēngyīn tiáo xiǎo yìdiǎnr.",
+        targetTranslation = "Tolong kecilkan suaranya sedikit.",
+        correctAnswer = "Tolong kecilkan suaranya sedikit.",
+        audioToSpeak = "请把声音调小一点儿。",
         options = listOf(
-            "Begitu terpikir ide bagus, langsung wujudkan dalam tindakan!",
-            "Kita perlu menyiapkan rencana cadangan untuk menghadapi hujan.",
-            "Petugas keamanan menjaga ketertiban di pintu masuk.",
-            "Ia sangat mudah bergaul dengan orang dari berbagai usia."
+            "Tolong kecilkan suaranya sedikit.",
+            "Guru membagi tugas.",
+            "Rencana sedang berjalan maju dengan lancar.",
+            "Semua orang bersama-sama mendorong proyek ini."
         )
     ),
 
@@ -248,17 +234,17 @@ val bab183Stage5Part2Exercises = listOf(
         id = "u183_s5_p2_q7",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Apa yang Anda dengar?",
-        targetHanzi = "面对 突发 的 变化 ， 团队 沉着 冷静 地 应对 。",
-        targetPinyin = "Miànduì tūfā de biànhuà , tuánduì chénzhuó lěngjìng de yìngduì .",
-        targetTranslation = "Menghadapi perubahan mendadak, tim menyikapinya dengan tenang dan mantap.",
-        correctAnswer = "Menghadapi perubahan mendadak, tim menyikapinya dengan tenang dan mantap.",
+        targetHanzi = "弟弟 已经 会 自己 系 鞋带。",
+        targetPinyin = "Dìdi yǐjīng huì zìjǐ jì xiédài.",
+        targetTranslation = "Adik laki-laki sudah bisa mengikat tali sepatu sendiri.",
+        correctAnswer = "Adik laki-laki sudah bisa mengikat tali sepatu sendiri.",
         illustrationRes = 0,
-        audioToSpeak = "面对突发的变化，团队沉着冷静地应对。",
+        audioToSpeak = "弟弟已经会自己系鞋带。",
         options = listOf(
-            "Menghadapi perubahan mendadak, tim menyikapinya dengan tenang dan mantap.",
-            "Tindakan kecil seperti menghemat air sangat berarti bagi bumi.",
-            "Hubungan baik perlu dipertahankan dengan komunikasi rutin.",
-            "Mereka sudah bergaul bersama selama lebih dari sepuluh tahun."
+            "Adik laki-laki sudah bisa mengikat tali sepatu sendiri.",
+            "Tolong kecilkan suaranya sedikit.",
+            "Kami bergaul dengan sangat baik.",
+            "Interaksi di kelas sangat menarik."
         )
     ),
 
@@ -266,36 +252,24 @@ val bab183Stage5Part2Exercises = listOf(
         id = "u183_s5_p2_q8",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Apa yang Anda dengar?",
-        targetTranslation = "Ia membuktikan kemampuannya dengan tindakan nyata.",
-        targetHanzi = "他 用 实际 行动 证明 了 自己 的 能力 。",
-        targetPinyin = "Tā yòng shíjì xíngdòng zhèngmíng le zìjǐ de nénglì .",
-        wordChips = listOf("他:Tā", "用:yòng", "实际:shíjì", "行动:xíngdòng", "证明:zhèngmíng", "了:le", "自己:zìjǐ", "的:de", "能力:nénglì", "。:."),
-        correctAnswer = "他,用,实际,行动,证明,了,自己,的,能力,。",
+        targetTranslation = "Tolong kecilkan suaranya sedikit.",
+        targetHanzi = "请 把 声音 调 小 一点儿。",
+        targetPinyin = "Qǐng bǎ shēngyīn tiáo xiǎo yìdiǎnr.",
+        wordChips = listOf("请:Qǐng", "把:bǎ", "声音:shēngyīn", "调:tiáo", "小:xiǎo", "一点儿。:yìdiǎnr."),
+        correctAnswer = "请,把,声音,调,小,一点儿。",
         illustrationRes = 0,
-        audioToSpeak = "他用实际行动证明了自己的能力。"
+        audioToSpeak = "请把声音调小一点儿。"
     ),
 
     Exercise(
         id = "u183_s5_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Asal persiapannya matang, kamu pasti bisa menghadapi ujian dengan santai.",
-        targetHanzi = "只要 准备 充分 ， 你 一定 能 轻松 应对 考试 。",
-        targetPinyin = "Zhǐyào zhǔnbèi chōngfèn , nǐ yídìng néng qīngsōng yìngduì kǎoshì .",
-        wordChips = listOf("只要:Zhǐyào", "准备:zhǔnbèi", "充分:chōngfèn", "，:,", "你:nǐ", "一定:yídìng", "能:néng", "轻松:qīngsōng", "应对:yìngduì", "考试:kǎoshì", "。:."),
-        correctAnswer = "只要,准备,充分,，,你,一定,能,轻松,应对,考试,。",
-        audioToSpeak = "只要准备充分，你一定能轻松应对考试。"
-    ),
-
-    Exercise(
-        id = "u183_s5_p2_q10",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Menjaga lingkungan membutuhkan kita semua segera bertindak.",
-        targetHanzi = "保护 环境 需要 我们 每个人 立即 行动 起来 。",
-        targetPinyin = "Bǎohù huánjìng xūyào wǒmen měigèrén lìjí xíngdòng qǐlái .",
-        wordChips = listOf("保护:Bǎohù", "环境:huánjìng", "需要:xūyào", "我们:wǒmen", "每个人:měigèrén", "立即:lìjí", "行动:xíngdòng", "起来:qǐlái", "。:."),
-        correctAnswer = "保护,环境,需要,我们,每个人,立即,行动,起来,。",
-        audioToSpeak = "保护环境需要我们每个人立即行动起来。"
+        targetTranslation = "Adik laki-laki sudah bisa mengikat tali sepatu sendiri.",
+        targetHanzi = "弟弟 已经 会 自己 系 鞋带。",
+        targetPinyin = "Dìdi yǐjīng huì zìjǐ jì xiédài.",
+        wordChips = listOf("弟弟:Dìdi", "已经:yǐjīng", "会:huì", "自己:zìjǐ", "系:jì", "鞋带。:xiédài."),
+        correctAnswer = "弟弟,已经,会,自己,系,鞋带。",
+        audioToSpeak = "弟弟已经会自己系鞋带。"
     )
 )
