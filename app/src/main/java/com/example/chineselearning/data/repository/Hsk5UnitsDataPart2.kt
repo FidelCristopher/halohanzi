@@ -2912,6 +2912,198 @@ val hsk5UnitsPart2: List<UnitCourse> by lazy {
                     exercisesPart2 = bab175Stage5Part2Exercises
                 )
             )
+        ),
+        UnitCourse(
+            id = "unit_176",
+            unitNumber = 176,
+            title = "Waktu, Kronologi, Urutan & Momentum Kejadian",
+            subtitle = "Jangka panjang, tahap awal, perbedaan waktu, era, kapan saja, urutan, dan momentum HSK 5",
+            bannerTitle = "Waktu & Kronologi",
+            emoji = "⏳",
+            level = "Level 176 (HSK 5)",
+            story = stories.getOrElse(175) { stories.first() },
+            nodes = listOf(
+                PathNode("u176_n1", "Peluang, Jangka Panjang & Awal", Color(0xFF4338CA), NodeIconType.CAP, isCompleted = false, lessonId = "u176_l1"),
+                PathNode("u176_n2", "Saat Ini, Dekat & Mendadak", Color(0xFF4338CA), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u176_l2"),
+                PathNode("u176_n3", "Periode, Jet Lag & Era", Color(0xFF4338CA), NodeIconType.CAP, isCompleted = false, lessonId = "u176_l3"),
+                PathNode("u176_n4", "Sebelumnya, Lancar & Urutan", Color(0xFF4338CA), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u176_l4"),
+                PathNode("u176_n5", "Canggih, Pihak B & Cepat Lambat", Color(0xFF4338CA), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u176_l5"),
+                PathNode("u176_n6", "Kuis Cerita Bab 176", Color(0xFF4338CA), NodeIconType.BOOK, isCompleted = false, lessonId = "u176_l1"),
+                PathNode("u176_n7", "Review & Checkpoint Bab 176", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u176_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u176_l1",
+                    title = "Memanfaatkan, Jangka Panjang, Awal & Tahap Awal",
+                    subtitle = "Kosakata 把握, 长期, 初, dan 初期",
+                    grammarNote = "Momentum & perencanaan: 把握 (bǎwò - memanfaatkan/yakin), 长期 (chángqī - jangka panjang), 初 (chū - awal), 初期 (chūqī - tahap awal).",
+                    newWords = listOf(
+                        Word("w176_1", "把握", "bǎwò", "Memanfaatkan / yakin", "Kerja / Benda", "机会难得，我们一定要好好把握。", "Jīhuì nándé, wǒmen yídìng yào hǎohāo bǎwò.", "Kesempatan ini langka, kita pasti harus memanfaatkannya dengan baik."),
+                        Word("w176_2", "长期", "chángqī", "Jangka panjang", "Benda", "长期熬夜对身体健康非常不利。", "Chángqī áoyè duì shēntǐ jiànkāng fēicháng búlì.", "Begadang dalam jangka panjang sangat buruk bagi kesehatan tubuh."),
+                        Word("w176_3", "初", "chū", "Awal", "Benda", "今年年初，我开始每天早起跑步。", "Jīnnián nián chū, wǒ kāishǐ měitiān zǎoqǐ pǎobù.", "Awal tahun ini, saya mulai bangun pagi dan lari setiap hari."),
+                        Word("w176_4", "初期", "chūqī", "Tahap awal", "Benda", "在项目初期，大家遇到了不少困难。", "Zài xiàngmù chūqī, dàjiā yùdào le bùshǎo kùnnan.", "Pada tahap awal proyek, semua orang menghadapi cukup banyak kesulitan.")
+                    ),
+                    exercises = bab176Stage1Part1Exercises,
+                    exercisesPart1 = bab176Stage1Part1Exercises,
+                    exercisesPart2 = bab176Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u176_l2",
+                    title = "Setelah Itu, Saat Ini, Waktu Dekat & Mendadak",
+                    subtitle = "Kosakata 此后, 此时, 近期, dan 临时",
+                    grammarNote = "Penanda waktu wacana: 此后 (cǐhòu - setelah itu), 此时 (cǐshí - saat ini), 近期 (jìnqī - baru-baru ini/waktu dekat), 临时 (línshí - sementara/mendadak).",
+                    newWords = listOf(
+                        Word("w176_5", "此后", "cǐhòu", "Setelah itu", "Benda", "大学毕业后他去了上海，此后一直在那里工作。", "Dàxué bìyè hòu tā qù le Shànghǎi, cǐhòu yìzhí zài nàlǐ gōngzuò.", "Setelah lulus kuliah ia pergi ke Shanghai, setelah itu terus bekerja di sana."),
+                        Word("w176_6", "此时", "cǐshí", "Saat ini / ketika itu", "Benda", "此时正值春节，街上到处都是喜庆的气氛。", "Cǐshí zhèngzhí Chūnjié, jiēshàng dàochù dōu shì xǐqìng de qìfēn.", "Saat ini bertepatan dengan Imlek, di jalanan penuh suasana meriah."),
+                        Word("w176_7", "近期", "jìnqī", "Baru-baru ini / waktu dekat", "Benda", "近期天气变化很大，出门记得多带件衣服。", "Jìnqī tiānqì biànhuà hěn dà, chūmén jìde duō dài jiàn yīfu.", "Akhir-akhir ini cuaca banyak berubah, ingat bawa baju tambahan saat keluar."),
+                        Word("w176_8", "临时", "línshí", "Sementara / mendadak", "Sifat / Keterangan", "不好意思，我临时有点急事需要处理。", "Bùhǎoyìsi, wǒ línshí yǒudiǎn jíshì xūyào chǔlǐ.", "Maaf, saya mendadak ada urusan penting yang harus diselesaikan.")
+                    ),
+                    exercises = bab176Stage2Part1Exercises,
+                    exercisesPart1 = bab176Stage2Part1Exercises,
+                    exercisesPart2 = bab176Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u176_l3",
+                    title = "Selama, Perbedaan Waktu, Era & Masa",
+                    subtitle = "Kosakata 期间, 时差, 时代, dan 时期",
+                    grammarNote = "Rentang waktu & zaman: 期间 (qījiān - selama/periode), 时差 (shíchā - perbedaan waktu/jet lag), 时代 (shídài - era/zaman), 时期 (shíqī - masa/periode).",
+                    newWords = listOf(
+                        Word("w176_9", "期间", "qījiān", "Selama / periode", "Benda", "春节期间，火车站和机场都特别热闹。", "Chūnjié qījiān, huǒchēzhàn hé jīchǎng dōu tèbié rènao.", "Selama liburan Imlek, stasiun kereta dan bandara sangat ramai."),
+                        Word("w176_10", "时差", "shíchā", "Perbedaan waktu / jet lag", "Benda", "刚飞到伦敦时，我花了两天倒时差。", "Gāng fēi dào Lúndūn shí, wǒ huā le liǎng tiān dǎo shíchā.", "Saat baru terbang ke London, saya butuh dua hari menyesuaikan jet lag."),
+                        Word("w176_11", "时代", "shídài", "Era / zaman", "Benda", "互联网时代让获取知识变得前所未有地容易。", "Hùliánwǎng shídài ràng huòqǔ zhīshi biànde qiánsuǒwèiyǒu de róngyì.", "Era internet membuat akses pengetahuan menjadi jauh lebih mudah dari sebelumnya."),
+                        Word("w176_12", "时期", "shíqī", "Masa / periode", "Benda", "这件瓷器是宋代时期的珍贵文物。", "Zhè jiàn cíqì shì Sòngdài shíqī de zhēnguì wénwù.", "Porselen ini adalah benda bersejarah berharga dari masa Dinasti Song.")
+                    ),
+                    exercises = bab176Stage3Part1Exercises,
+                    exercisesPart1 = bab176Stage3Part1Exercises,
+                    exercisesPart2 = bab176Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u176_l4",
+                    title = "Sebelumnya, Searah, Kapan Saja & Berurutan",
+                    subtitle = "Kosakata 事先, 顺, 随时, dan 先后",
+                    grammarNote = "Urutan & kesiapan: 事先 (shìxiān - sebelumnya), 顺 (shùn - searah/lancar), 随时 (suíshí - kapan saja), 先后 (xiānhòu - berurutan/bergantian).",
+                    newWords = listOf(
+                        Word("w176_13", "事先", "shìxiān", "Sebelumnya / terlebih dahulu", "Benda", "如果不能来参加，请事先通知我一声。", "Rúguǒ bùnéng lái cānjiā, qǐng shìxiān tōngzhī wǒ yìshēng.", "Kalau tidak bisa datang ikut serta, tolong beri tahu saya sebelumnya."),
+                        Word("w176_14", "顺", "shùn", "Searah / lancar", "Depan / Sifat", "顺着这条河往前走，就能看到公园大门。", "Shùn zhe zhè tiáo hé wǎngqián zǒu, jiù néng kàndào gōngyuán dàmén.", "Berjalan lurus mengikuti sungai ini, nanti akan terlihat gerbang taman."),
+                        Word("w176_15", "随时", "suíshí", "Kapan saja", "Keterangan", "有任何需要帮忙的地方，请随时联系我。", "Yǒu rènhé xūyào bāngmáng de dìfang, qǐng suíshí liánxì wǒ.", "Jika ada hal apa pun yang butuh bantuan, silakan hubungi saya kapan saja."),
+                        Word("w176_16", "先后", "xiānhòu", "Berurutan / bergantian", "Benda / Keterangan", "大家按照报名的先后顺序依次入场。", "Dàjiā ànzhào bàomíng de xiānhòu shùnxù yīcì rùchǎng.", "Semua orang masuk ruangan secara bergantian sesuai urutan pendaftaran.")
+                    ),
+                    exercises = bab176Stage4Part1Exercises,
+                    exercisesPart1 = bab176Stage4Part1Exercises,
+                    exercisesPart2 = bab176Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u176_l5",
+                    title = "Canggih, Pihak Kedua, Periode Awal & Cepat atau Lambat",
+                    subtitle = "Kosakata 先进, 乙, 早期, dan 早晚",
+                    grammarNote = "Kemajuan & kronologi: 先进 (xiānjìn - maju/canggih), 乙 (yǐ - pihak kedua/B), 早期 (zǎoqī - periode awal), 早晚 (zǎowǎn - cepat atau lambat/pagi-malam).",
+                    newWords = listOf(
+                        Word("w176_17", "先进", "xiānjìn", "Maju / canggih", "Sifat", "这家医院引进了世界最先进的检查设备。", "Zhè jiā yīyuàn yǐnjìn le shìjiè zuì xiānjìn de jiǎnchá shèbèi.", "Rumah sakit ini mendatangkan alat pemeriksaan paling canggih di dunia."),
+                        Word("w176_18", "乙", "yǐ", "Pihak kedua / B", "Benda", "合同中明确写明了甲方和乙方的责任。", "Hétong zhōng míngquè xiěmíng le jiǎ fāng hé yǐ fāng de zérèn.", "Di dalam kontrak tertulis jelas tanggung jawab Pihak A dan Pihak B."),
+                        Word("w176_19", "早期", "zǎoqī", "Periode awal", "Benda", "博物馆展出了电影早期发展阶段的放映机。", "Bówùguǎn zhǎnchū le diànyǐng zǎoqī fāzhǎn jiēduàn de fàngyìngjī.", "Museum memamerkan proyektor dari periode awal perkembangan film."),
+                        Word("w176_20", "早晚", "zǎowǎn", "Cepat atau lambat / pagi-malam", "Benda / Keterangan", "只要坚持练习，你早晚会说一口流利的中文。", "Zhǐyào jiānchí liànxí, nǐ zǎowǎn huì shuō yì kǒu liúlì de Zhōngwén.", "Asal konsisten berlatih, cepat atau lambat kamu pasti lancar berbahasa Mandarin.")
+                    ),
+                    exercises = bab176Stage5Part1Exercises,
+                    exercisesPart1 = bab176Stage5Part1Exercises,
+                    exercisesPart2 = bab176Stage5Part2Exercises
+                )
+            )
+        ),
+        UnitCourse(
+            id = "unit_177",
+            unitNumber = 177,
+            title = "Perubahan, Tren, Proses & Transformasi",
+            subtitle = "Perubahan, kelebihan, kemajuan, alergi, kedaluwarsa, tren, kenaikan harga, riset, dan transformasi HSK 5",
+            bannerTitle = "Tren & Transformasi",
+            emoji = "📈",
+            level = "Level 177 (HSK 5)",
+            story = stories.getOrElse(176) { stories.first() },
+            nodes = listOf(
+                PathNode("u177_n1", "Perubahan, Kelebihan & Maju", Color(0xFF0F766E), NodeIconType.CAP, isCompleted = false, lessonId = "u177_l1"),
+                PathNode("u177_n2", "Alergi, Kedaluwarsa & Membaik", Color(0xFF0F766E), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u177_l2"),
+                PathNode("u177_n3", "Mencair, Pengolahan & Curah Hujan", Color(0xFF0F766E), NodeIconType.CAP, isCompleted = false, lessonId = "u177_l3"),
+                PathNode("u177_n4", "Tren, Kenaikan & Situasi", Color(0xFF0F766E), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u177_l4"),
+                PathNode("u177_n5", "Riset, Pameran & Transformasi", Color(0xFF0F766E), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u177_l5"),
+                PathNode("u177_n6", "Kuis Cerita Bab 177", Color(0xFF0F766E), NodeIconType.BOOK, isCompleted = false, lessonId = "u177_l1"),
+                PathNode("u177_n7", "Review & Checkpoint Bab 177", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u177_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u177_l1",
+                    title = "Perubahan, Kelebihan, Maju & Mengganti",
+                    subtitle = "Kosakata 变动, 长处, 发达, dan 更换",
+                    grammarNote = "Dinamika & pembaruan: 变动 (biàndòng - perubahan), 长处 (chángchù - kelebihan), 发达 (fādá - maju/berkembang pesat), 更换 (gēnghuàn - mengganti).",
+                    newWords = listOf(
+                        Word("w177_1", "变动", "biàndòng", "Perubahan / pergeseran", "Kerja / Benda", "如果会议时间有变动，我会马上通知大家。", "Rúguǒ huìyì shíjiān yǒu biàndòng, wǒ huì mǎshàng tōngzhī dàjiā.", "Kalau jadwal rapat ada perubahan, saya akan segera memberi tahu semuanya."),
+                        Word("w177_2", "长处", "chángchù", "Kelebihan / keunggulan", "Benda", "每个人都有自己的长处，要学会欣赏别人。", "Měigèrén dōu yǒu zìjǐ de chángchù, yào xuéhuì xīnshǎng biérén.", "Setiap orang punya kelebihannya sendiri, kita harus belajar menghargai orang lain."),
+                        Word("w177_3", "发达", "fādá", "Maju / berkembang pesat", "Sifat", "这里的地铁网络非常发达，去哪儿都方便。", "Zhèlǐ de dìtiě wǎngluò fēicháng fādá, qù nǎr dōu fāngbiàn.", "Jaringan kereta bawah tanah di sini sangat maju, pergi ke mana pun praktis."),
+                        Word("w177_4", "更换", "gēnghuàn", "Mengganti (baru)", "Kerja", "这台手机电池老化了，该更换一块新的了。", "Zhè tái shǒujī diànchí lǎohuà le, gāi gēnghuàn yí kuài xīn de le.", "Baterai ponsel ini sudah menua, saatnya diganti dengan yang baru.")
+                    ),
+                    exercises = bab177Stage1Part1Exercises,
+                    exercisesPart1 = bab177Stage1Part1Exercises,
+                    exercisesPart2 = bab177Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u177_l2",
+                    title = "Alergi, Kedaluwarsa, Terlalu & Membaik",
+                    subtitle = "Kosakata 过敏, 过期, 过于, dan 好转",
+                    grammarNote = "Kondisi & pemulihan: 过敏 (guòmǐn - alergi), 过期 (guòqī - kedaluwarsa), 过于 (guòyú - terlalu), 好转 (hǎozhuǎn - membaik).",
+                    newWords = listOf(
+                        Word("w177_5", "过敏", "guòmǐn", "Alergi", "Kerja", "他对海鲜过敏，点菜时记得避开。", "Tā duì hǎixiān guòmǐn, diǎncài shí jìde bìkāi.", "Ia alergi makanan laut, ingat hindari saat memesan makanan."),
+                        Word("w177_6", "过期", "guòqī", "Kedaluwarsa", "Kerja", "买食品时一定要看清楚有没有过期。", "Mǎi shípǐn shí yídìng yào kàn qīngchu yǒuméiyǒu guòqī.", "Saat membeli makanan pasti harus lihat dengan jelas apakah sudah kedaluwarsa."),
+                        Word("w177_7", "过于", "guòyú", "Terlalu", "Keterangan", "别对自己要求过于严格，适当放松一下吧。", "Bié duì zìjǐ yāoqiú guòyú yángé, shìdàng fàngsōng yíxià ba.", "Jangan menuntut dirimu terlalu ketat, santai sejenak sewajarnya ya."),
+                        Word("w177_8", "好转", "hǎozhuǎn", "Membaik", "Kerja", "经过一周的休息，他的感冒明显好转了。", "Jīngguò yì zhōu de xiūxi, tā de gǎnmào míngxiǎn hǎozhuǎn le.", "Setelah istirahat seminggu, flunya jelas membaik.")
+                    ),
+                    exercises = bab177Stage2Part1Exercises,
+                    exercisesPart1 = bab177Stage2Part1Exercises,
+                    exercisesPart2 = bab177Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u177_l3",
+                    title = "Mencair, Mengolah, Curah Hujan & Melaksanakan",
+                    subtitle = "Kosakata 化, 加工, 降水, dan 开展",
+                    grammarNote = "Proses alam & kerja: 化 (huà - mencair/mengubah), 加工 (jiāgōng - mengolah), 降水 (jiàngshuǐ - curah hujan), 开展 (kāizhǎn - melaksanakan/menggelar).",
+                    newWords = listOf(
+                        Word("w177_9", "化", "huà", "Mencair / mengubah", "Kerja", "太阳出来了，路边的积雪很快就化了。", "Tàiyáng chūlái le, lùbiān de jīxuě hěnkuài jiù huà le.", "Matahari sudah keluar, tumpukan salju di pinggir jalan cepat mencair."),
+                        Word("w177_10", "加工", "jiāgōng", "Mengolah / memproses", "Kerja", "这家工厂主要负责农产品的深加工。", "Zhè jiā gōngchǎng zhǔyào fùzé nóngchǎnpǐn de shēn jiāgōng.", "Pabrik ini terutama bertugas mengolah produk pertanian secara mendalam."),
+                        Word("w177_11", "降水", "jiàngshuǐ", "Curah hujan", "Benda / Kerja", "气象台预测明后两天将有明显降水。", "Qìxiàngtái yùcè mínghòu liǎng tiān jiāng yǒu míngxiǎn jiàngshuǐ.", "Badan meteorologi memprediksi dua hari ke depan akan ada curah hujan yang nyata."),
+                        Word("w177_12", "开展", "kāizhǎn", "Melaksanakan / menggelar", "Kerja", "学校积极开展环保主题的宣传活动。", "Xuéxiào jījí kāizhǎn huánbǎo zhǔtí de xuānchuán huódòng.", "Sekolah aktif menggelar kegiatan kampanye bertema lingkungan hidup.")
+                    ),
+                    exercises = bab177Stage3Part1Exercises,
+                    exercisesPart1 = bab177Stage3Part1Exercises,
+                    exercisesPart2 = bab177Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u177_l4",
+                    title = "Tren, Naik Harga, Terbit & Situasi",
+                    subtitle = "Kosakata 趋势, 上涨, 升, dan 形势",
+                    grammarNote = "Arah perkembangan: 趋势 (qūshì - tren), 上涨 (shàngzhǎng - naik/melonjak), 升 (shēng - naik/terbit/liter), 形势 (xíngshì - situasi/kondisi).",
+                    newWords = listOf(
+                        Word("w177_13", "趋势", "qūshì", "Tren / kecenderungan", "Benda", "绿色出行已经成为现代城市的新趋势。", "Lǜsè chūxíng yǐjīng chéngwéi xiàndài chéngshì de xīn qūshì.", "Perjalanan ramah lingkungan telah menjadi tren baru kota modern."),
+                        Word("w177_14", "上涨", "shàngzhǎng", "Naik / melonjak (harga)", "Kerja", "最近原材料价格上涨，成本也跟着提高了。", "Zuìjìn yuáncáiliào jiàgé shàngzhǎng, chéngběn yě gēnzhe tígāo le.", "Akhir-akhir ini harga bahan baku naik, biaya produksi pun ikut meningkat."),
+                        Word("w177_15", "升", "shēng", "Naik / terbit / liter", "Kerja / Satuan", "清晨，太阳慢慢地从海面升了起来。", "Qīngchén, tàiyáng mànmàn de cóng hǎimiàn shēng le qǐlái.", "Pagi-pagi sekali, matahari perlahan terbit dari permukaan laut."),
+                        Word("w177_16", "形势", "xíngshì", "Situasi / kondisi", "Benda", "面对复杂的经济形势，企业要灵活应对。", "Miànduì fùzá de jīngjì xíngshì, qǐyè yào línghuó yìngduì.", "Menghadapi situasi ekonomi yang rumit, perusahaan harus menyikapinya secara fleksibel.")
+                    ),
+                    exercises = bab177Stage4Part1Exercises,
+                    exercisesPart1 = bab177Stage4Part1Exercises,
+                    exercisesPart2 = bab177Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u177_l5",
+                    title = "Riset & Pengembangan, Bertambah, Pameran & Transformasi",
+                    subtitle = "Kosakata 研发, 增, 展览, dan 转变",
+                    grammarNote = "Inovasi & perubahan sikap: 研发 (yánfā - riset & pengembangan), 增 (zēng - bertambah), 展览 (zhǎnlǎn - pameran), 转变 (zhuǎnbiàn - berubah/bertransformasi).",
+                    newWords = listOf(
+                        Word("w177_17", "研发", "yánfā", "Riset & pengembangan", "Kerja", "公司每年都投入大量资金用于新产品研发。", "Gōngsī měinián dōu tóurù dàliàng zījīn yòngyú xīn chǎnpǐn yánfā.", "Perusahaan setiap tahun menginvestasikan dana besar untuk riset dan pengembangan produk baru."),
+                        Word("w177_18", "增", "zēng", "Bertambah / meningkat", "Kerja", "今年报名学习中文的学生人数只增不减。", "Jīnnián bàomíng xuéxí Zhōngwén de xuésheng rénshù zhǐ zēng bù jiǎn.", "Tahun ini jumlah siswa yang mendaftar belajar Mandarin terus bertambah tanpa berkurang."),
+                        Word("w177_19", "展览", "zhǎnlǎn", "Pameran", "Benda / Kerja", "明天下午我们一起去艺术馆看摄影展览吧。", "Míngtiān xiàwǔ wǒmen yìqǐ qù yìshùguǎn kàn shèyǐng zhǎnlǎn ba.", "Besok sore ayo kita pergi ke galeri seni melihat pameran fotografi."),
+                        Word("w177_20", "转变", "zhuǎnbiàn", "Berubah / bertransformasi", "Kerja", "随着年龄增长，他对生活的态度发生了转变。", "Suízhe niánlíng zēngzhǎng, tā duì shēnghuó de tàidù fāshēng le zhuǎnbiàn.", "Seiring bertambahnya usia, sikapnya terhadap hidup mengalami perubahan.")
+                    ),
+                    exercises = bab177Stage5Part1Exercises,
+                    exercisesPart1 = bab177Stage5Part1Exercises,
+                    exercisesPart2 = bab177Stage5Part2Exercises
+                )
+            )
         )
     )
 }
