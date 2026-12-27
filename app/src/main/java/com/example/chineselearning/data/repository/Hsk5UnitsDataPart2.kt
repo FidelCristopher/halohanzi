@@ -3296,6 +3296,198 @@ val hsk5UnitsPart2: List<UnitCourse> by lazy {
                     exercisesPart2 = bab179Stage5Part2Exercises
                 )
             )
+        ),
+        UnitCourse(
+            id = "unit_180",
+            unitNumber = 180,
+            title = "Kuantitas, Satuan, Pengelompokan & Kelengkapan",
+            subtitle = "Kata bantu bilangan, tumpukan, kelompok, kloter, seluruh, satu set, dan jumlah total HSK 5",
+            bannerTitle = "Satuan & Kelompok",
+            emoji = "📦",
+            level = "Level 180 (HSK 5)",
+            story = stories.getOrElse(179) { stories.first() },
+            nodes = listOf(
+                PathNode("u180_n1", "Jilid, Daftar & Tumpukan", Color(0xFF0369A1), NodeIconType.CAP, isCompleted = false, lessonId = "u180_l1"),
+                PathNode("u180_n2", "Kuntum, Pasang & Baris", Color(0xFF0369A1), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u180_l2"),
+                PathNode("u180_n3", "Episode, Unit & Volume", Color(0xFF0369A1), NodeIconType.CAP, isCompleted = false, lessonId = "u180_l3"),
+                PathNode("u180_n4", "Batch, Seluruh & Satu Set", Color(0xFF0369A1), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u180_l4"),
+                PathNode("u180_n5", "Keseluruhan & Jumlah Total", Color(0xFF0369A1), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u180_l5"),
+                PathNode("u180_n6", "Kuis Cerita Bab 180", Color(0xFF0369A1), NodeIconType.BOOK, isCompleted = false, lessonId = "u180_l1"),
+                PathNode("u180_n7", "Review & Checkpoint Bab 180", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u180_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u180_l1",
+                    title = "Jilid, Daftar, Macet & Tumpukan",
+                    subtitle = "Kosakata 册, 单, 堵, dan 堆",
+                    grammarNote = "Satuan buku & tumpukan: 册 (cè - jilid), 单 (dān - tunggal/daftar), 堵 (dǔ - macet/tersumbat), 堆 (duī - tumpukan).",
+                    newWords = listOf(
+                        Word("w180_1", "册", "cè", "Jilid / buku", "Satuan", "这套历史丛书一共有五册。", "Zhè tào lìshǐ cóngshū yígòng yǒu wǔ cè.", "Seri buku sejarah ini seluruhnya terdiri dari lima jilid."),
+                        Word("w180_2", "单", "dān", "Tunggal / daftar", "Benda / Sifat", "去超市前我先列了一张购物单。", "Qù chāoshì qián wǒ xiān liè le yì zhāng gòuwù dān.", "Sebelum ke supermarket saya membuat satu daftar belanja dulu."),
+                        Word("w180_3", "堵", "dǔ", "Macet / tersumbat", "Kerja / Satuan", "早高峰路上太堵了，坐地铁更快。", "Zǎo gāofēng lùshàng tài dǔ le, zuò dìtiě gèng kuài.", "Jam sibuk pagi jalanan terlalu macet, naik kereta bawah tanah lebih cepat."),
+                        Word("w180_4", "堆", "duī", "Tumpukan", "Satuan / Kerja", "书桌上摆着一大堆等待整理的文件。", "Shūzhuō shàng bǎi zhe yí dà duī děngdài zhěnglǐ de wénjiàn.", "Di atas meja kerja terdapat setumpuk besar dokumen yang menunggu dirapikan.")
+                    ),
+                    exercises = bab180Stage1Part1Exercises,
+                    exercisesPart1 = bab180Stage1Part1Exercises,
+                    exercisesPart2 = bab180Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u180_l2",
+                    title = "Kuntum, Pasang, Batang & Baris",
+                    subtitle = "Kosakata 朵, 副, 根, dan 行",
+                    grammarNote = "Satuan visual presisi: 朵 (duǒ - kuntum/gumpal), 副 (fù - pasang/wakil), 根 (gēn - batang/helai/akar), 行 (háng - baris/bidang profesi).",
+                    newWords = listOf(
+                        Word("w180_5", "朵", "duǒ", "Kuntum / gumpal", "Satuan", "蓝天上飘着几朵雪白的云彩。", "Lántiān shàng piāo zhe jǐ duǒ xuěbái de yúncai.", "Di langit biru melayang beberapa gumpal awan putih bersih."),
+                        Word("w180_6", "副", "fù", "Pasang / wakil", "Satuan / Sifat", "我刚配了一副新眼镜，看东西清楚多了。", "Wǒ gāng pèi le yí fù xīn yǎnjìng, kàn dōngxi qīngchu duō le.", "Saya baru saja membuat sepasang kacamata baru, melihat benda jauh lebih jelas."),
+                        Word("w180_7", "根", "gēn", "Batang / helai / akar", "Satuan / Benda", "这棵老树的树根扎得非常深。", "Zhè kē lǎoshù de shù gēn zhā de fēicháng shēn.", "Akar pohon tua ini tertanam sangat dalam."),
+                        Word("w180_8", "行", "háng", "Baris / bidang profesi", "Satuan / Benda", "请大家看屏幕上第三行的例子。", "Qǐng dàjiā kàn píngmù shàng dìsān háng de lìzi.", "Silakan semuanya lihat contoh pada baris ketiga di layar.")
+                    ),
+                    exercises = bab180Stage2Part1Exercises,
+                    exercisesPart1 = bab180Stage2Part1Exercises,
+                    exercisesPart2 = bab180Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u180_l3",
+                    title = "Kelompok, Episode, Unit & Jumlah",
+                    subtitle = "Kosakata 伙, 集, 架, dan 量",
+                    grammarNote = "Pengelompokan & volume: 伙 (huǒ - kelompok), 集 (jí - episode/kumpulan), 架 (jià - unit pesawat/piano/rak), 量 (liàng - jumlah/volume).",
+                    newWords = listOf(
+                        Word("w180_9", "伙", "huǒ", "Kelompok / gerombolan", "Satuan", "操场上有一伙孩子正在踢足球。", "Cāochǎng shàng yǒu yì huǒ háizi zhèng zài tī zúqiú.", "Di lapangan ada sekelompok anak sedang bermain sepak bola."),
+                        Word("w180_10", "集", "jí", "Episode / kumpulan", "Satuan / Benda", "这部电视剧昨晚更新了最新两集。", "Zhè bù diànshìjù zuówǎn gēngxīn le zuìxīn liǎng jí.", "Serial TV ini semalam merilis dua episode terbaru."),
+                        Word("w180_11", "架", "jià", "Unit (pesawat/piano) / rak", "Satuan / Benda", "一架客机刚刚从跑道顺利起飞。", "Yí jià kèjī gānggāng cóng pǎodào shùnlì qǐfēi.", "Sebuah pesawat penumpang baru saja lepas landas dengan mulus dari landasan."),
+                        Word("w180_12", "量", "liàng", "Jumlah / volume", "Benda", "近期的订单量比上个月多了一倍。", "Jìnqī de dìngdān liàng bǐ shànggèyuè duō le yí bèi.", "Jumlah pesanan baru-baru ini dua kali lipat lebih banyak dari bulan lalu.")
+                    ),
+                    exercises = bab180Stage3Part1Exercises,
+                    exercisesPart1 = bab180Stage3Part1Exercises,
+                    exercisesPart2 = bab180Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u180_l4",
+                    title = "Kloter, Seluruh, Kawanan & Satu Set",
+                    subtitle = "Kosakata 批, 全体, 群, dan 套",
+                    grammarNote = "Kolektivitas: 批 (pī - gelombang/kloter/batch), 全体 (quántǐ - seluruh/segenap), 群 (qún - kawanan/grup), 套 (tào - set/stel/unit rumah).",
+                    newWords = listOf(
+                        Word("w180_13", "批", "pī", "Gelombang / kloter / batch", "Satuan", "新到的这批水果非常新鲜甜美。", "Xīn dào de zhè pī shuǐguǒ fēicháng xīnxiān tiánměi.", "Kloter buah yang baru datang ini sangat segar dan manis."),
+                        Word("w180_14", "全体", "quántǐ", "Seluruh / segenap", "Benda", "请全体成员明天上午九点准时集合。", "Qǐng quántǐ chéngyuán míngtiān shàngwǔ jiǔdiǎn zhǔnshí jíhé.", "Mohon seluruh anggota berkumpul tepat waktu besok pukul sembilan pagi."),
+                        Word("w180_15", "群", "qún", "Kawanan / grup / gerombolan", "Satuan / Benda", "公园湖面游来了一群可爱的小鸭子。", "Gōngyuán húmiàn yóu lái le yì qún kě'ài de xiǎoyāzi.", "Di permukaan danau taman berenang sekawanan bebek kecil yang lucu."),
+                        Word("w180_16", "套", "tào", "Set / stel / unit rumah", "Satuan", "我打算给家里买一套新的餐具。", "Wǒ dǎsuàn gěi jiālǐ mǎi yí tào xīn de cānjù.", "Saya berencana membeli satu set peralatan makan baru untuk rumah.")
+                    ),
+                    exercises = bab180Stage4Part1Exercises,
+                    exercisesPart1 = bab180Stage4Part1Exercises,
+                    exercisesPart2 = bab180Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u180_l5",
+                    title = "Keseluruhan, Batang, Jumlah Total & Secara Umum",
+                    subtitle = "Kosakata 整体, 支, 总数, dan 总体",
+                    grammarNote = "Perspektif menyeluruh: 整体 (zhěngtǐ - keseluruhan), 支 (zhī - batang/regu), 总数 (zǒngshù - jumlah total), 总体 (zǒngtǐ - secara umum).",
+                    newWords = listOf(
+                        Word("w180_17", "整体", "zhěngtǐ", "Keseluruhan", "Benda", "从整体上看，这份设计方案非常协调。", "Cóng zhěngtǐ shàng kàn, zhè fèn shèjì fāng'àn fēicháng xiétiáo.", "Dilihat secara keseluruhan, rancangan desain ini sangat serasi."),
+                        Word("w180_18", "支", "zhī", "Batang (pena) / regu", "Satuan", "请问可以借我一支签字笔用一下吗？", "Qǐngwèn kěyǐ jiè wǒ yì zhī qiānzìbǐ yòng yíxià ma?", "Permisi, boleh saya pinjam sebatang pulpen sebentar?"),
+                        Word("w180_19", "总数", "zǒngshù", "Jumlah total", "Benda", "请统计一下今天签到人员的总数。", "Qǐng tǒngjì yíxià jīntiān qiāndào rényuán de zǒngshù.", "Tolong hitung jumlah total peserta yang sudah absen hari ini."),
+                        Word("w180_20", "总体", "zǒngtǐ", "Secara umum / keseluruhan", "Benda", "总体来说，这次合作给双方都带来了收获。", "Zǒngtǐ láishuō, zhè cì hézuò gěi shuāngfāng dōu dàilái le shōuhuò.", "Secara umum, kerja sama kali ini membawa hasil bagi kedua belah pihak.")
+                    ),
+                    exercises = bab180Stage5Part1Exercises,
+                    exercisesPart1 = bab180Stage5Part1Exercises,
+                    exercisesPart2 = bab180Stage5Part2Exercises
+                )
+            )
+        ),
+        UnitCourse(
+            id = "unit_181",
+            unitNumber = 181,
+            title = "Kemungkinan, Kepastian, Keraguan & Prediksi",
+            subtitle = "Kepastian mutlak, rutin, tetap, barangkali, dapat diandalkan, stabil, prediksi, dan perumusan HSK 5",
+            bannerTitle = "Kepastian & Prediksi",
+            emoji = "🎯",
+            level = "Level 181 (HSK 5)",
+            story = stories.getOrElse(180) { stories.first() },
+            nodes = listOf(
+                PathNode("u181_n1", "Pasti, Esensial & Memang", Color(0xFF7C3AED), NodeIconType.CAP, isCompleted = false, lessonId = "u181_l1"),
+                PathNode("u181_n2", "Rutin, Tolak & Barangkali", Color(0xFF7C3AED), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u181_l2"),
+                PathNode("u181_n3", "Mutlak, Jelas & Andal", Color(0xFF7C3AED), NodeIconType.CAP, isCompleted = false, lessonId = "u181_l3"),
+                PathNode("u181_n4", "Tegas, Siapa Tahu & Stabil", Color(0xFF7C3AED), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u181_l4"),
+                PathNode("u181_n5", "Keraguan, Prediksi & Susun", Color(0xFF7C3AED), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u181_l5"),
+                PathNode("u181_n6", "Kuis Cerita Bab 181", Color(0xFF7C3AED), NodeIconType.BOOK, isCompleted = false, lessonId = "u181_l1"),
+                PathNode("u181_n7", "Review & Checkpoint Bab 181", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u181_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u181_l1",
+                    title = "Pasti, Tak Terelakkan, Esensial & Memang",
+                    subtitle = "Kosakata 必, 必然, 必需, dan 的确",
+                    grammarNote = "Modalitas kepastian: 必 (bì - pasti/harus), 必然 (bìrán - tak terelakkan), 必需 (bìxū - sangat dibutuhkan/esensial), 的确 (díquè - memang/sungguh).",
+                    newWords = listOf(
+                        Word("w181_1", "必", "bì", "Pasti / harus", "Keterangan", "只要付出努力，将来必有收获。", "Zhǐyào fùchū nǔlì, jiānglái bì yǒu shōuhuò.", "Asal mencurahkan usaha, kelak pasti akan ada hasilnya."),
+                        Word("w181_2", "必然", "bìrán", "Pasti / tak terelakkan", "Sifat / Keterangan", "长期坚持锻炼，身体必然会越来越好。", "Chángqī jiānchí duànliàn, shēntǐ bìrán huì yuèláiyuè hǎo.", "Rutin berolahraga jangka panjang, tubuh pasti akan semakin sehat."),
+                        Word("w181_3", "必需", "bìxū", "Sangat dibutuhkan / esensial", "Kerja", "阳光、空气和水是生命必需的条件。", "Yángguāng, kōngqì hé shuǐ shì shēngmìng bìxū de tiáojiàn.", "Sinar matahari, udara, dan air adalah syarat yang sangat dibutuhkan kehidupan."),
+                        Word("w181_4", "的确", "díquè", "Memang / sungguh", "Keterangan", "你说得对，这个办法的确更省时间。", "Nǐ shuō de duì, zhège bànfǎ díquè gèng shěng shíjiān.", "Kamu benar, cara ini memang lebih hemat waktu.")
+                    ),
+                    exercises = bab181Stage1Part1Exercises,
+                    exercisesPart1 = bab181Stage1Part1Exercises,
+                    exercisesPart2 = bab181Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u181_l2",
+                    title = "Berkala, Menolak, Tetap & Barangkali",
+                    subtitle = "Kosakata 定期, 否定, 固定, dan 或许",
+                    grammarNote = "Keteraturan & kemungkinan: 定期 (dìngqī - berkala/rutin), 否定 (fǒudìng - menolak/menyangkal), 固定 (gùdìng - tetap), 或许 (huòxǔ - mungkin/barangkali).",
+                    newWords = listOf(
+                        Word("w181_5", "定期", "dìngqī", "Berkala / rutin", "Kerja / Sifat", "为了健康，成年人最好每年定期体检。", "Wèile jiànkāng, chéngniánrén zuìhǎo měinián dìngqī tǐjiǎn.", "Demi kesehatan, orang dewasa sebaiknya cek kesehatan rutin setiap tahun."),
+                        Word("w181_6", "否定", "fǒudìng", "Menolak / menyangkal", "Kerja", "不要因为一次失败就否定自己的能力。", "Búyào yīnwèi yí cì shībài jiù fǒudìng zìjǐ de nénglì.", "Jangan karena sekali gagal lalu menyangkal kemampuan dirimu sendiri."),
+                        Word("w181_7", "固定", "gùdìng", "Tetap / terpaku", "Sifat / Kerja", "这家咖啡馆每天都有固定的营业时间。", "Zhèjiā kāfēiguǎn měitiān dōu yǒu gùdìng de yíngyè shíjiān.", "Kafe ini setiap hari memiliki jam buka yang tetap."),
+                        Word("w181_8", "或许", "huòxǔ", "Mungkin / barangkali", "Keterangan", "换一个角度思考，或许会有新的发现。", "Huàn yí ge jiǎodù sīkǎo, huòxǔ huì yǒu xīn de fāxiàn.", "Berpikir dari sudut pandang lain, barangkali akan ada temuan baru.")
+                    ),
+                    exercises = bab181Stage2Part1Exercises,
+                    exercisesPart1 = bab181Stage2Part1Exercises,
+                    exercisesPart2 = bab181Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u181_l3",
+                    title = "Sungguh, Mutlak, Terlihat Jelas & Dapat Diandalkan",
+                    subtitle = "Kosakata 简直, 绝对, 可见, dan 可靠",
+                    grammarNote = "Penekanan & keandalan: 简直 (jiǎnzhí - sungguh/benar-benar), 绝对 (juéduì - mutlak/sama sekali), 可见 (kějiàn - terlihat jelas bahwa), 可靠 (kěkào - dapat diandalkan).",
+                    newWords = listOf(
+                        Word("w181_9", "简直", "jiǎnzhí", "Sungguh / benar-benar", "Keterangan", "这里的风景美得简直像画一样。", "Zhèlǐ de fēngjǐng měi de jiǎnzhí xiàng huà yíyàng.", "Pemandangan di sini indahnya sungguh seperti lukisan."),
+                        Word("w181_10", "绝对", "juéduì", "Mutlak / sama sekali", "Keterangan / Sifat", "请放心，这个秘密我绝对不会告诉别人。", "Qǐng fàngxīn, zhège mìmì wǒ juéduì búhuì gàosu biérén.", "Tenang saja, rahasia ini sama sekali tidak akan saya beri tahu orang lain."),
+                        Word("w181_11", "可见", "kějiàn", "Terlihat jelas bahwa", "Hubung", "店门口排了长队，可见这里的菜很好吃。", "Diàn ménkǒu pái le chángduì, kějiàn zhèlǐ de cài hěn hǎochī.", "Di depan kedai antre panjang, terlihat jelas masakan di sini sangat enak."),
+                        Word("w181_12", "可靠", "kěkào", "Dapat diandalkan", "Sifat", "他做事认真负责，是个非常可靠的伙伴。", "Tā zuòshì rènzhēn fùzé, shì ge fēicháng kěkào de huǒbàn.", "Ia bekerja serius dan bertanggung jawab, adalah rekan yang sangat dapat diandalkan.")
+                    ),
+                    exercises = bab181Stage3Part1Exercises,
+                    exercisesPart1 = bab181Stage3Part1Exercises,
+                    exercisesPart2 = bab181Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u181_l4",
+                    title = "Jelas, Memastikan, Siapa Tahu & Stabil",
+                    subtitle = "Kosakata 明确, 确定, 说不定, dan 稳定",
+                    grammarNote = "Kepastian vs ketidakpastian: 明确 (míngquè - jelas/tegas), 确定 (quèdìng - memastikan/pasti), 说不定 (shuōbudìng - siapa tahu), 稳定 (wěndìng - stabil).",
+                    newWords = listOf(
+                        Word("w181_13", "明确", "míngquè", "Jelas / tegas", "Sifat / Kerja", "我们首先要明确这次活动的主要目标。", "Wǒmen shǒuxiān yào míngquè zhè cì huódòng de zhǔyào mùbiāo.", "Pertama-tama kita harus memperjelas tujuan utama acara ini."),
+                        Word("w181_14", "确定", "quèdìng", "Memastikan / pasti", "Kerja", "你确定明天下午有空一起喝咖啡吗？", "Nǐ quèdìng míngtiān xiàwǔ yǒukòng yìqǐ hē kāfēi ma?", "Kamu yakin besok sore ada waktu kosong untuk ngopi bareng?"),
+                        Word("w181_15", "说不定", "shuōbudìng", "Siapa tahu / barangkali", "Keterangan", "带上雨伞吧，下午说不定会突然下雨。", "Dàishàng yǔsǎn ba, xiàwǔ shuōbudìng huì tūrán xiàyǔ.", "Bawa payung saja ya, sore nanti siapa tahu tiba-tiba turun hujan."),
+                        Word("w181_16", "稳定", "wěndìng", "Stabil / mantap", "Sifat / Kerja", "这台新路由器的无线信号非常稳定。", "Zhè tái xīn lùyóuqì de wúxiàn xìnhào fēicháng wěndìng.", "Sinyal Wi-Fi dari router baru ini sangat stabil.")
+                    ),
+                    exercises = bab181Stage4Part1Exercises,
+                    exercisesPart1 = bab181Stage4Part1Exercises,
+                    exercisesPart2 = bab181Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u181_l5",
+                    title = "Keraguan, Memprediksi, Memperkirakan & Merumuskan",
+                    subtitle = "Kosakata 疑问, 预测, 预计, dan 制定",
+                    grammarNote = "Perencanaan berbasis prediksi: 疑问 (yíwèn - keraguan/pertanyaan), 预测 (yùcè - memprediksi), 预计 (yùjì - memperkirakan), 制定 (zhìdìng - merumuskan/menyusun).",
+                    newWords = listOf(
+                        Word("w181_17", "疑问", "yíwèn", "Keraguan / pertanyaan", "Benda", "如果对合同条款有任何疑问，请随时提问。", "Rúguǒ duì hétong tiáokuǎn yǒu rènhé yíwèn, qǐng suíshí tíwèn.", "Jika ada keraguan apa pun tentang isi kontrak, silakan bertanya kapan saja."),
+                        Word("w181_18", "预测", "yùcè", "Memprediksi / meramalkan", "Kerja / Benda", "专家预测今年旅游市场将迎来新一轮增长。", "Zhuānjiā yùcè jīnnián lǚyóu shìchǎng jiāng yínglái xīn yì lún zēngzhǎng.", "Para ahli memprediksi pasar pariwisata tahun ini akan mengalami gelombang pertumbuhan baru."),
+                        Word("w181_19", "预计", "yùjì", "Memperkirakan", "Kerja", "这次航班预计在晚上九点抵达机场。", "Zhè cì hángbān yùjì zài wǎnshang jiǔdiǎn dǐdá jīchǎng.", "Penerbangan ini diperkirakan tiba di bandara pukul sembilan malam."),
+                        Word("w181_20", "制定", "zhìdìng", "Merumuskan / menyusun", "Kerja", "新学期开始了，我为自己制定了学习计划。", "Xīn xuéqī kāishǐ le, wǒ wèi zìjǐ zhìdìng le xuéxí jìhuà.", "Semester baru sudah mulai, saya menyusun rencana belajar untuk diri sendiri.")
+                    ),
+                    exercises = bab181Stage5Part1Exercises,
+                    exercisesPart1 = bab181Stage5Part1Exercises,
+                    exercisesPart2 = bab181Stage5Part2Exercises
+                )
+            )
         )
     )
 }
