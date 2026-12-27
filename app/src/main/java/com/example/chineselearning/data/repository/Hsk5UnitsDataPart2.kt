@@ -3104,6 +3104,198 @@ val hsk5UnitsPart2: List<UnitCourse> by lazy {
                     exercisesPart2 = bab177Stage5Part2Exercises
                 )
             )
+        ),
+        UnitCourse(
+            id = "unit_178",
+            unitNumber = 178,
+            title = "Sebab-Akibat, Syarat, Tujuan & Konsekuensi",
+            subtitle = "Penyebab, konsekuensi, alasan, pengandaian, pengaruh, faktor, kegunaan, dan kesepakatan HSK 5",
+            bannerTitle = "Logika & Akibat",
+            emoji = "🔗",
+            level = "Level 178 (HSK 5)",
+            story = stories.getOrElse(177) { stories.first() },
+            nodes = listOf(
+                PathNode("u178_n1", "Penyebab, Lagu & Akibat", Color(0xFFBE185D), NodeIconType.CAP, isCompleted = false, lessonId = "u178_l1"),
+                PathNode("u178_n2", "Alasan, Kabur & Nasihat", Color(0xFFBE185D), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u178_l2"),
+                PathNode("u178_n3", "Mendirikan, Foto & Atur", Color(0xFFBE185D), NodeIconType.CAP, isCompleted = false, lessonId = "u178_l3"),
+                PathNode("u178_n4", "Peristiwa, Soal & Sepakat", Color(0xFFBE185D), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u178_l4"),
+                PathNode("u178_n5", "Faktor, Fungsi & Hingga Kini", Color(0xFFBE185D), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u178_l5"),
+                PathNode("u178_n6", "Kuis Cerita Bab 178", Color(0xFFBE185D), NodeIconType.BOOK, isCompleted = false, lessonId = "u178_l1"),
+                PathNode("u178_n7", "Review & Checkpoint Bab 178", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u178_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u178_l1",
+                    title = "Menyebabkan, Lagu, Konsekuensi & Seandainya",
+                    subtitle = "Kosakata 导致, 歌曲, 后果, dan 假如",
+                    grammarNote = "Hubungan kausalitas & hipotesis: 导致 (dǎozhì - menyebabkan), 歌曲 (gēqǔ - lagu), 后果 (hòuguǒ - konsekuensi/akibat), 假如 (jiǎrú - seandainya/jika).",
+                    newWords = listOf(
+                        Word("w178_1", "导致", "dǎozhì", "Menyebabkan", "Kerja", "大雾天气导致许多航班延误了。", "Dàwù tiānqì dǎozhì xǔduō hángbān yánwù le.", "Cuaca berkabut tebal menyebabkan banyak penerbangan tertunda."),
+                        Word("w178_2", "歌曲", "gēqǔ", "Lagu", "Benda", "这首中文歌曲的旋律非常优美。", "Zhè shǒu Zhōngwén gēqǔ de xuánlǜ fēicháng yōuměi.", "Melodi lagu berbahasa Mandarin ini sangat merdu."),
+                        Word("w178_3", "后果", "hòuguǒ", "Konsekuensi / akibat", "Benda", "做任何决定前都要考虑清楚后果。", "Zuò rènhé juédìng qián dōu yào kǎolǜ qīngchu hòuguǒ.", "Sebelum mengambil keputusan apa pun harus memikirkan konsekuensinya dengan jelas."),
+                        Word("w178_4", "假如", "jiǎrú", "Seandainya / jika", "Hubung", "假如明天不下雨，我们就去郊外骑车。", "Jiǎrú míngtiān bú xiàyǔ, wǒmen jiù qù jiāowài qíchē.", "Seandainya besok tidak hujan, kita pergi bersepeda ke pinggiran kota.")
+                    ),
+                    exercises = bab178Stage1Part1Exercises,
+                    exercisesPart1 = bab178Stage1Part1Exercises,
+                    exercisesPart2 = bab178Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u178_l2",
+                    title = "Alasan, Kabur, Tatapan & Menasihati",
+                    subtitle = "Kosakata 理由, 模糊, 目光, dan 劝",
+                    grammarNote = "Argumen & persuasi: 理由 (lǐyóu - alasan), 模糊 (móhu - kabur/tidak jelas), 目光 (mùguāng - tatapan/pandangan), 劝 (quàn - menasihati/membujuk).",
+                    newWords = listOf(
+                        Word("w178_5", "理由", "lǐyóu", "Alasan", "Benda", "她给出的理由非常充分，大家都同意了。", "Tā gěi chū de lǐyóu fēicháng chōngfèn, dàjiā dōu tóngyì le.", "Alasan yang ia berikan sangat kuat, semua orang pun setuju."),
+                        Word("w178_6", "模糊", "móhu", "Kabur / tidak jelas", "Sifat", "时间过得太久了，我对那件事印象很模糊。", "Shíjiān guò de tài jiǔ le, wǒ duì nà jiàn shì yìnxiàng hěn móhu.", "Waktu sudah berlalu terlalu lama, ingatan saya tentang hal itu sangat kabur."),
+                        Word("w178_7", "目光", "mùguāng", "Tatapan / pandangan", "Benda", "演讲者坚定的目光让台下观众印象深刻。", "Yǎnjiǎngzhě jiāndìng de mùguāng ràng táixià guānzhòng yìnxiàng shēnkè.", "Tatapan tegas pembicara itu meninggalkan kesan mendalam bagi penonton."),
+                        Word("w178_8", "劝", "quàn", "Menasihati / membujuk", "Kerja", "医生劝他戒烟并每天坚持散步。", "Yīshēng quàn tā jièyān bìng měitiān jiānchí sànbù.", "Dokter menasihatinya untuk berhenti merokok dan rutin berjalan kaki setiap hari.")
+                    ),
+                    exercises = bab178Stage2Part1Exercises,
+                    exercisesPart1 = bab178Stage2Part1Exercises,
+                    exercisesPart2 = bab178Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u178_l3",
+                    title = "Mendirikan, Fotografi, Mengatur & Membuat",
+                    subtitle = "Kosakata 设立, 摄影, 设置, dan 使得",
+                    grammarNote = "Tindakan & dampak: 设立 (shèlì - mendirikan/menetapkan), 摄影 (shèyǐng - fotografi), 设置 (shèzhì - mengatur/memasang), 使得 (shǐde - membuat/mengakibatkan).",
+                    newWords = listOf(
+                        Word("w178_9", "设立", "shèlì", "Mendirikan / menetapkan", "Kerja", "学校为成绩优秀的学生设立了奖学金。", "Xuéxiào wèi chéngjì yōuxiù de xuésheng shèlì le jiǎngxuéjīn.", "Sekolah menyediakan beasiswa bagi siswa yang berprestasi."),
+                        Word("w178_10", "摄影", "shèyǐng", "Fotografi", "Kerja / Benda", "周末他常背着相机去公园练习摄影。", "Zhōumò tā cháng bēi zhe xiàngjī qù gōngyuán liànxí shèyǐng.", "Akhir pekan ia sering membawa kamera ke taman berlatih fotografi."),
+                        Word("w178_11", "设置", "shèzhì", "Mengatur / memasang", "Kerja", "为了方便乘客，车站设置了清晰的指示牌。", "Wèile fāngbiàn chéngkè, chēzhàn shèzhì le qīngxī de zhǐshìpái.", "Demi memudahkan penumpang, stasiun memasang papan petunjuk yang jelas."),
+                        Word("w178_12", "使得", "shǐde", "Membuat / mengakibatkan", "Kerja", "这场大雪使得原本忙碌的城市安静了下来。", "Zhè chǎng dàxuě shǐde yuánběn mánglù de chéngshì ānjìng le xiàlái.", "Salju lebat ini membuat kota yang tadinya sibuk menjadi tenang.")
+                    ),
+                    exercises = bab178Stage3Part1Exercises,
+                    exercisesPart1 = bab178Stage3Part1Exercises,
+                    exercisesPart2 = bab178Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u178_l4",
+                    title = "Seperti, Peristiwa, Soal & Sependapat",
+                    subtitle = "Kosakata 似的, 事件, 题目, dan 一致",
+                    grammarNote = "Perbandingan & kesepakatan: 似的 (shìde - seperti/bagaikan), 事件 (shìjiàn - peristiwa), 题目 (tímù - judul/soal), 一致 (yízhì - serempak/sependapat).",
+                    newWords = listOf(
+                        Word("w178_13", "似的", "shìde", "Seperti / bagaikan", "Partikel", "他跑得像风似的，一转眼就不见了。", "Tā pǎo de xiàng fēng shìde, yìzhuǎnyǎn jiù bújiàn le.", "Ia berlari bagaikan angin, sekejap mata sudah tidak terlihat."),
+                        Word("w178_14", "事件", "shìjiàn", "Peristiwa / kejadian", "Benda", "这起突发事件引起了大家的广泛关注。", "Zhè qǐ tūfā shìjiàn yǐnqǐ le dàjiā de guǎngfàn guānzhù.", "Peristiwa mendadak ini menarik perhatian luas dari masyarakat."),
+                        Word("w178_15", "题目", "tímù", "Judul / soal", "Benda", "这道思考题目很有趣，我琢磨了半天。", "Zhè dào sīkǎo tímù hěnyǒuqù, wǒ zuómo le bàntiān.", "Soal berpikir ini sangat menarik, saya memikirkannya lama sekali."),
+                        Word("w178_16", "一致", "yízhì", "Serempak / sependapat", "Sifat", "经过讨论，大家的意见终于达成一致了。", "Jīngguò tǎolùn, dàjiā de yìjiàn zhōngyú dáchéng yízhì le.", "Setelah berdiskusi, pendapat semua orang akhirnya mencapai kesepakatan.")
+                    ),
+                    exercises = bab178Stage4Part1Exercises,
+                    exercisesPart1 = bab178Stage4Part1Exercises,
+                    exercisesPart2 = bab178Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u178_l5",
+                    title = "Faktor, Kegunaan, Oleh Karena Itu & Hingga Kini",
+                    subtitle = "Kosakata 因素, 用途, 由此, dan 至今",
+                    grammarNote = "Kesimpulan wacana: 因素 (yīnsù - faktor), 用途 (yòngtú - kegunaan/fungsi), 由此 (yóucǐ - dari sini/oleh karena itu), 至今 (zhìjīn - hingga kini).",
+                    newWords = listOf(
+                        Word("w178_17", "因素", "yīnsù", "Faktor", "Benda", "决定成败的因素有很多，心态非常关键。", "Juédìng chéngbài de yīnsù yǒu hěnduō, xīntài fēicháng guānjiàn.", "Faktor yang menentukan keberhasilan ada banyak, mentalitas sangatlah kunci."),
+                        Word("w178_18", "用途", "yòngtú", "Kegunaan / fungsi", "Benda", "这种天然材料的用途非常广泛。", "Zhè zhǒng tiānrán cáiliào de yòngtú fēicháng guǎngfàn.", "Kegunaan bahan alami jenis ini sangat luas."),
+                        Word("w178_19", "由此", "yóucǐ", "Dari sini / oleh karena itu", "Hubung", "由此可见，提前做好准备多么重要。", "Yóucǐ kějiàn, tíqián zuòhǎo zhǔnbèi duōme zhòngyào.", "Dari sini terlihat betapa pentingnya mempersiapkan diri lebih awal."),
+                        Word("w178_20", "至今", "zhìjīn", "Hingga kini", "Keterangan", "那次温暖的帮助，我至今记忆犹新。", "Nà cì wēnnuǎn de bāngzhù, wǒ zhìjīn jìyì yóuxīn.", "Bantuan yang hangat waktu itu hingga kini masih segar dalam ingatan saya.")
+                    ),
+                    exercises = bab178Stage5Part1Exercises,
+                    exercisesPart1 = bab178Stage5Part1Exercises,
+                    exercisesPart2 = bab178Stage5Part2Exercises
+                )
+            )
+        ),
+        UnitCourse(
+            id = "unit_179",
+            unitNumber = 179,
+            title = "Perbandingan, Kontras, Derajat & Skala Intensitas",
+            subtitle = "Perumpamaan, perbedaan, tingkat, kontras, berlebihan, kemiripan, intensitas, dan penguatan HSK 5",
+            bannerTitle = "Kontras & Derajat",
+            emoji = "⚖️",
+            level = "Level 179 (HSK 5)",
+            story = stories.getOrElse(178) { stories.first() },
+            nodes = listOf(
+                PathNode("u179_n1", "Perumpamaan, Beda & Tingkat", Color(0xFF1D4ED8), NodeIconType.CAP, isCompleted = false, lessonId = "u179_l1"),
+                PathNode("u179_n2", "Banding, Berlebihan & Amat", Color(0xFF1D4ED8), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u179_l2"),
+                PathNode("u179_n3", "SIM, Serupa & Kesulitan", Color(0xFF1D4ED8), NodeIconType.CAP, isCompleted = false, lessonId = "u179_l3"),
+                PathNode("u179_n4", "Sisanya, Intensitas & Kuat", Color(0xFF1D4ED8), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u179_l4"),
+                PathNode("u179_n5", "Cukup, Relatif & Memperkuat", Color(0xFF1D4ED8), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u179_l5"),
+                PathNode("u179_n6", "Kuis Cerita Bab 179", Color(0xFF1D4ED8), NodeIconType.BOOK, isCompleted = false, lessonId = "u179_l1"),
+                PathNode("u179_n7", "Review & Checkpoint Bab 179", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u179_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u179_l1",
+                    title = "Perumpamaan, Perbedaan, Tingkat & Derajat",
+                    subtitle = "Kosakata 比喻, 差别, 程度, dan 度",
+                    grammarNote = "Skala & nuansa: 比喻 (bǐyù - perumpamaan), 差别 (chābié - perbedaan), 程度 (chéngdù - tingkat/taraf), 度 (dù - derajat/melewati).",
+                    newWords = listOf(
+                        Word("w179_1", "比喻", "bǐyù", "Perumpamaan / metafora", "Benda / Kerja", "老师用一个生动的比喻解释了这个道理。", "Lǎoshī yòng yí ge shēngdòng de bǐyù jiěshì le zhè ge dàolǐ.", "Guru memakai sebuah perumpamaan yang hidup untuk menjelaskan prinsip ini."),
+                        Word("w179_2", "差别", "chābié", "Perbedaan", "Benda", "这两款咖啡的口味差别非常明显。", "Zhèliǎng kuǎn kāfēi de kǒuwèi chābié fēicháng míngxiǎn.", "Perbedaan rasa kedua jenis kopi ini sangat jelas."),
+                        Word("w179_3", "程度", "chéngdù", "Tingkat / taraf", "Benda", "她的汉语已经达到可以自由交流的程度。", "Tā de Hànyǔ yǐjīng dádào kěyǐ zìyóu jiāoliú de chéngdù.", "Bahasa Mandarinnya sudah mencapai tingkat bisa berkomunikasi dengan bebas."),
+                        Word("w179_4", "度", "dù", "Derajat / melewati", "Satuan / Kerja", "今天室外温度只有零下五度，非常冷。", "Jīntiān shìwài wēndù zhǐyǒu língxià wǔ dù, fēicháng lěng.", "Hari ini suhu di luar ruangan hanya minus lima derajat, sangat dingin.")
+                    ),
+                    exercises = bab179Stage1Part1Exercises,
+                    exercisesPart1 = bab179Stage1Part1Exercises,
+                    exercisesPart2 = bab179Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u179_l2",
+                    title = "Membandingkan, Masing-masing, Berlebihan & Amat",
+                    subtitle = "Kosakata 对比, 分别, 过度, dan 极其",
+                    grammarNote = "Kontras & intensitas tinggi: 对比 (duìbǐ - membandingkan), 分别 (fēnbié - masing-masing/berpisah), 过度 (guòdù - berlebihan), 极其 (jíqí - sangat/amat).",
+                    newWords = listOf(
+                        Word("w179_5", "对比", "duìbǐ", "Membandingkan / kontras", "Kerja / Benda", "通过仔细对比，我最终选了性价比更高的那款。", "Tōngguò zǐxì duìbǐ, wǒ zuìzhōng xuǎn le xìngjiàbǐ gèng gāo de nà kuǎn.", "Setelah membandingkan dengan teliti, saya akhirnya memilih yang lebih sepadan harganya."),
+                        Word("w179_6", "分别", "fēnbié", "Masing-masing / berpisah", "Keterangan / Kerja", "他们两人分别负责市场推广和客户服务。", "Tāmen liǎng rén fēnbié fùzé shìchǎng tuīguǎng hé kèhù fúwù.", "Mereka berdua masing-masing bertanggung jawab atas pemasaran dan layanan pelanggan."),
+                        Word("w179_7", "过度", "guòdù", "Berlebihan", "Sifat / Keterangan", "过度劳累会降低人体的免疫力。", "Guòdù láolèi huì jiàngdī réntǐ de miǎnyìlì.", "Kelelahan berlebihan dapat menurunkan daya tahan tubuh."),
+                        Word("w179_8", "极其", "jíqí", "Sangat / amat", "Keterangan", "这位教授对学生的论文要求极其严格。", "Zhè wèi jiàoshòu duì xuésheng de lùnwén yāoqiú jíqí yángé.", "Profesor ini amat ketat terhadap skripsi mahasiswanya.")
+                    ),
+                    exercises = bab179Stage2Part1Exercises,
+                    exercisesPart1 = bab179Stage2Part1Exercises,
+                    exercisesPart2 = bab179Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u179_l3",
+                    title = "SIM, Relatif, Serupa & Tingkat Kesulitan",
+                    subtitle = "Kosakata 驾照, 较, 类似, dan 难度",
+                    grammarNote = "Kemiripan & ukuran: 驾照 (jiàzhào - SIM), 较 (jiào - agak/relatif), 类似 (lèisì - serupa/mirip), 难度 (nándù - tingkat kesulitan).",
+                    newWords = listOf(
+                        Word("w179_9", "驾照", "jiàzhào", "SIM (surat izin mengemudi)", "Benda", "今年暑假我打算报驾校考驾照。", "Jīnnián shǔjià wǒ dǎsuàn bào jiàxiào kǎo jiàzhào.", "Liburan musim panas tahun ini saya berencana daftar sekolah mengemudi untuk ujian SIM."),
+                        Word("w179_10", "较", "jiào", "Agak / relatif", "Keterangan", "今天的气温较昨天下降了三度。", "Jīntiān de qìwēn jiào zuótiān xiàjiàng le sān dù.", "Suhu udara hari ini turun tiga derajat dibanding kemarin."),
+                        Word("w179_11", "类似", "lèisì", "Serupa / mirip", "Sifat", "我以前也遇到过类似的问题。", "Wǒ yǐqián yě yùdào guo lèisì de wèntí.", "Saya sebelumnya juga pernah menghadapi masalah serupa."),
+                        Word("w179_12", "难度", "nándù", "Tingkat kesulitan", "Benda", "随着级别提高，听力题的难度也增加了。", "Suízhe jíbié tígāo, tīnglì tí de nándù yě zēngjiā le.", "Seiring naiknya level, tingkat kesulitan soal mendengar juga bertambah.")
+                    ),
+                    exercises = bab179Stage3Part1Exercises,
+                    exercisesPart1 = bab179Stage3Part1Exercises,
+                    exercisesPart2 = bab179Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u179_l4",
+                    title = "Itu, Sisanya, Intensitas & Kuat",
+                    subtitle = "Kosakata 其, 其余, 强度, dan 强烈",
+                    grammarNote = "Rujukan & daya: 其 (qí - itu/-nya formal), 其余 (qíyú - sisanya/yang lain), 强度 (qiángdù - intensitas/kekuatan), 强烈 (qiángliè - kuat/hebat/tajam).",
+                    newWords = listOf(
+                        Word("w179_13", "其", "qí", "Itu / -nya (formal)", "Ganti", "这座园林景色优美，其设计十分巧妙。", "Zhè zuò yuánlín jǐngsè yōuměi, qí shèjì shífēn qiǎomiào.", "Taman ini pemandangannya indah, desainnya amat cerdik."),
+                        Word("w179_14", "其余", "qíyú", "Sisanya / yang lain", "Ganti", "除了我和小李，其余的同学都去看电影了。", "Chúle wǒ hé Xiǎolǐ, qíyú de tóngxué dōu qù kàn diànyǐng le.", "Selain saya dan Xiao Li, teman-teman lainnya semua pergi menonton film."),
+                        Word("w179_15", "强度", "qiángdù", "Intensitas / kekuatan", "Benda", "刚开始健身时，不要把运动强度调得太高。", "Gāngkāishǐ jiànshēn shí, búyào bǎ yùndòng qiángdù tiáo de tài gāo.", "Saat baru mulai fitnes, jangan atur intensitas olahraga terlalu tinggi."),
+                        Word("w179_16", "强烈", "qiángliè", "Kuat / hebat / tajam", "Sifat", "中午阳光很强烈，出门最好戴太阳镜。", "Zhōngwǔ yángguāng hěn qiángliè, chūmén zuìhǎo dài tàiyángjìng.", "Siang hari sinar matahari sangat terik, sebaiknya pakai kacamata hitam saat keluar.")
+                    ),
+                    exercises = bab179Stage4Part1Exercises,
+                    exercisesPart1 = bab179Stage4Part1Exercises,
+                    exercisesPart2 = bab179Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u179_l5",
+                    title = "Cukup, Relatif, Mirip & Memperkuat",
+                    subtitle = "Kosakata 相当, 相对, 相似, dan 增强",
+                    grammarNote = "Nuansa perbandingan: 相当 (xiāngdāng - cukup/lumayan), 相对 (xiāngduì - relatif), 相似 (xiāngsì - mirip/serupa), 增强 (zēngqiáng - memperkuat/meningkatkan).",
+                    newWords = listOf(
+                        Word("w179_17", "相当", "xiāngdāng", "Cukup / lumayan / setara", "Keterangan / Kerja", "这家新开的面馆味道相当不错。", "Zhè jiā xīn kāi de miànguǎn wèidào xiāngdāng búcuò.", "Rasa kedai mi yang baru buka ini cukup enak."),
+                        Word("w179_18", "相对", "xiāngduì", "Relatif / berhadapan", "Keterangan / Kerja", "与市中心相比，郊区的生活节奏相对慢一些。", "Yǔ shìzhōngxīn xiāngbǐ, jiāoqū de shēnghuó jiézòu xiāngduì màn yìxiē.", "Dibanding pusat kota, ritme hidup di pinggiran kota relatif lebih santai."),
+                        Word("w179_19", "相似", "xiāngsì", "Mirip / serupa", "Sifat", "这两座城市的气候和风景非常相似。", "Zhè liǎng zuò chéngshì de qìhòu hé fēngjǐng fēicháng xiāngsì.", "Iklim dan pemandangan kedua kota ini sangat mirip."),
+                        Word("w179_20", "增强", "zēngqiáng", "Memperkuat / meningkatkan", "Kerja", "坚持每天锻炼可以有效增强体质。", "Jiānchí měitiān duànliàn kěyǐ yǒuxiào zēngqiáng tǐzhì.", "Rutin berolahraga setiap hari dapat meningkatkan kebugaran tubuh secara efektif.")
+                    ),
+                    exercises = bab179Stage5Part1Exercises,
+                    exercisesPart1 = bab179Stage5Part1Exercises,
+                    exercisesPart2 = bab179Stage5Part2Exercises
+                )
+            )
         )
     )
 }
