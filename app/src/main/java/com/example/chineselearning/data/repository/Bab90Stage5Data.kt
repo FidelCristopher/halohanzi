@@ -11,29 +11,34 @@ val bab90Stage5Part1Exercises = listOf(
         id = "u90_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "外套",
-        targetPinyin = "wàitào",
-        targetTranslation = "jaket / mantel",
-        correctAnswer = "jaket / mantel",
-        audioToSpeak = "外套",
+        targetHanzi = "适合",
+        targetPinyin = "shìhé",
+        targetTranslation = "Cocok / sesuai",
+        correctAnswer = "Cocok / sesuai",
+        audioToSpeak = "适合",
         pictureOptions = listOf(
-            PictureOption("u90_s5_p1_opt1_1", "jaket / mantel", "", R.drawable.art_cloth_coat, true),
-            PictureOption("u90_s5_p1_opt1_2", "rambut", "", R.drawable.art_body_hair, false),
-            PictureOption("u90_s5_p1_opt1_3", "telinga", "", R.drawable.art_body_ear, false),
-            PictureOption("u90_s5_p1_opt1_4", "hidung", "", R.drawable.art_body_nose, false)
+            PictureOption("u90_s5_p1_opt1_1", "Cocok / sesuai", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u90_s5_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u90_s5_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u90_s5_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
 
     Exercise(
         id = "u90_s5_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Malam hari suhu agak dingin, ingat membawa satu jaket tipis saat keluar.",
-        targetHanzi = "晚上 有点 凉 ， 出门 记得 带 一 件 薄 外套 。",
-        targetPinyin = "Wǎnshang yǒudiǎn liáng , chūmén jìde dài yí jiàn báo wàitào .",
-        wordChips = listOf("晚上:Wǎnshang", "有点:yǒudiǎn", "凉:liáng", "，:,", "出门:chūmén", "记得:jìde", "带:dài", "一:yí", "件:jiàn", "薄:báo", "外套:wàitào", "。:."),
-        correctAnswer = "晚上,有点,凉,，,出门,记得,带,一,件,薄,外套,。",
-        audioToSpeak = "晚上有点凉，出门记得带一件薄外套。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "符合",
+        targetPinyin = "fúhé",
+        targetTranslation = "Sesuai / cocok",
+        correctAnswer = "Sesuai / cocok",
+        audioToSpeak = "符合",
+        pictureOptions = listOf(
+            PictureOption("u90_s5_p1_opt2_1", "Sesuai / cocok", "", R.drawable.art_rel_care, true),
+            PictureOption("u90_s5_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u90_s5_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u90_s5_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+        )
     ),
 
     Exercise(
@@ -42,10 +47,9 @@ val bab90Stage5Part1Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u90_s5_p1_m3_1", "外套", "wàitào", "jaket / mantel"),
-            MatchPairItem("u90_s5_p1_m3_2", "眼镜", "yǎnjìng", "kacamata"),
-            MatchPairItem("u90_s5_p1_m3_3", "副", "fù", "satuan kacamata"),
-            MatchPairItem("u90_s5_p1_m3_4", "墨镜", "mòjìng", "kacamata hitam")
+            MatchPairItem("u90_s5_p1_m3_1", "适合", "shìhé", "Cocok / sesuai"),
+            MatchPairItem("u90_s5_p1_m3_2", "符合", "fúhé", "Sesuai / cocok"),
+            MatchPairItem("u90_s5_p1_m3_3", "适应", "shìyìng", "Beradaptasi")
         )
     ),
 
@@ -53,97 +57,86 @@ val bab90Stage5Part1Exercises = listOf(
         id = "u90_s5_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "jaket / mantel",
-        sentenceWithBlank = "外套 (________)",
-        targetHanzi = "外套",
-        targetPinyin = "wàitào",
-        correctAnswer = "waitao",
-        keyboardKeys = listOf("w", "a", "i", "t", "o", "e", "u", "n", "g", "b", "c", "h"),
-        audioToSpeak = "外套"
+        targetTranslation = "Cocok / sesuai",
+        sentenceWithBlank = "适合 (________)",
+        targetHanzi = "适合",
+        targetPinyin = "shìhé",
+        correctAnswer = "shihe",
+        keyboardKeys = listOf("s", "h", "i", "e", "a", "o", "u", "n", "g", "t", "l", "m"),
+        audioToSpeak = "适合"
     ),
 
     Exercise(
         id = "u90_s5_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Setelah memakai kacamata berbingkai tipis ini, dia terlihat sangat tenang dan cerdas.",
-        targetHanzi = "戴 上 这 副 眼镜 后 ， 他 显得 非常 斯文 。",
-        targetPinyin = "Dài shàng zhè fù yǎnjìng hòu , tā xiǎnde fēicháng sīwén .",
-        wordChips = listOf("戴:Dài", "上:shàng", "这:zhè", "副:fù", "眼镜:yǎnjìng", "后:hòu", "，:,", "他:tā", "显得:xiǎnde", "非常:fēicháng", "斯文:sīwén", "。:."),
-        correctAnswer = "戴,上,这,副,眼镜,后,，,他,显得,非常,斯文,。",
-        illustrationRes = 0,
-        audioToSpeak = "戴上这副眼镜后，他显得非常斯文。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Sesuai / cocok",
+        sentenceWithBlank = "符合 (________)",
+        targetHanzi = "符合",
+        targetPinyin = "fúhé",
+        correctAnswer = "fuhe",
+        keyboardKeys = listOf("f", "u", "h", "e", "a", "i", "o", "n", "g", "s", "t", "l"),
+        audioToSpeak = "符合"
     ),
 
     Exercise(
         id = "u90_s5_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "这 件 棕色 外套 大小 正好 ， 颜色 也 很 百搭 。",
-        targetPinyin = "Zhè jiàn zōngsè wàitào dàxiǎo zhènghǎo , yánsè yě hěn bǎidā .",
-        targetTranslation = "Jaket cokelat ini ukurannya pas sekali dan warnanya mudah dipadukan.",
-        correctAnswer = "Zhè jiàn zōngsè wàitào dàxiǎo zhènghǎo , yánsè yě hěn bǎidā .\n这 件 棕色 外套 大小 正好 ， 颜色 也 很 百搭 。",
+        targetHanzi = "这种 颜色 很 适合 你。",
+        targetPinyin = "Zhèzhǒng yánsè hěn shìhé nǐ.",
+        targetTranslation = "Warna ini sangat cocok untukmu.",
+        correctAnswer = "Warna ini sangat cocok untukmu.",
+        audioToSpeak = "这种颜色很适合你。",
         options = listOf(
-            "Zhè jiàn zōngsè wàitào dàxiǎo zhènghǎo , yánsè yě hěn bǎidā .\n这 件 棕色 外套 大小 正好 ， 颜色 也 很 百搭 。",
-            "Wǒmen měitiān wǎnshang dōu zài jiā liànxí tán gāngqín .\n我们 每天 晚上 都 在 家 练习 弹 钢琴 。",
-            "Zhè jiā cāntīng de dàn’gāo hé kāfēi dōu hěn xiāng .\n这 家 餐厅 的 蛋糕 和 咖啡 都 很 香 。"
-        ),
-        audioToSpeak = "这件棕色外套大小正好，颜色也很百搭。"
+            "Warna ini sangat cocok untukmu.",
+            "Langit senja hari ini sangat cantik.",
+            "Kamu hari ini sungguh tampan!",
+            "Saya akhir pekan pergi potong rambut."
+        )
     ),
 
     Exercise(
         id = "u90_s5_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "眼镜",
-        targetPinyin = "yǎnjìng",
-        targetTranslation = "kacamata",
-        correctAnswer = "kacamata",
-        audioToSpeak = "眼镜",
-        pictureOptions = listOf(
-            PictureOption("u90_s5_p1_opt7_1", "kacamata", "", R.drawable.art_body_face, true),
-            PictureOption("u90_s5_p1_opt7_2", "mulut", "", R.drawable.art_body_mouth, false),
-            PictureOption("u90_s5_p1_opt7_3", "tinggi badan", "", R.drawable.art_body_height, false),
-            PictureOption("u90_s5_p1_opt7_4", "mal", "", R.drawable.art_shop_mall, false)
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "他 已经 适应 新 生活。",
+        targetPinyin = "Tā yǐjīng shìyìng xīn shēnghuó.",
+        targetTranslation = "Dia sudah beradaptasi dengan kehidupan baru.",
+        correctAnswer = "Dia sudah beradaptasi dengan kehidupan baru.",
+        illustrationRes = 0,
+        audioToSpeak = "他已经适应新生活。",
+        options = listOf(
+            "Dia sudah beradaptasi dengan kehidupan baru.",
+            "Rencana ini sesuai dengan persyaratan kami.",
+            "Sepasang sepatu ini sangat cocok untuk berlari.",
+            "Restoran ini sangat terkenal."
         )
     ),
 
     Exercise(
         id = "u90_s5_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "kacamata",
-        sentenceWithBlank = "眼镜 (________)",
-        targetHanzi = "眼镜",
-        targetPinyin = "yǎnjìng",
-        correctAnswer = "yanjing",
-        keyboardKeys = listOf("y", "a", "n", "j", "i", "g", "e", "o", "u", "b", "c", "h"),
-        audioToSpeak = "眼镜"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Warna ini sangat cocok untukmu.",
+        targetHanzi = "这种 颜色 很 适合 你。",
+        targetPinyin = "Zhèzhǒng yánsè hěn shìhé nǐ.",
+        wordChips = listOf("这种:Zhèzhǒng", "颜色:yánsè", "很:hěn", "适合:shìhé", "你。:nǐ."),
+        correctAnswer = "这种,颜色,很,适合,你。",
+        illustrationRes = 0,
+        audioToSpeak = "这种颜色很适合你。"
     ),
 
     Exercise(
         id = "u90_s5_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Tolong lap lensa kacamata hingga bersih agar pandangan lebih jelas.",
-        targetHanzi = "请 用 软布 把 眼镜 擦 干净 再 戴 。",
-        targetPinyin = "Qǐng yòng ruǎnbù bǎ yǎnjìng cā gānjìng zài dài .",
-        wordChips = listOf("请:Qǐng", "用:yòng", "软布:ruǎnbù", "把:bǎ", "眼镜:yǎnjìng", "擦:cā", "干净:gānjìng", "再:zài", "戴:dài", "。:."),
-        correctAnswer = "请,用,软布,把,眼镜,擦,干净,再,戴,。",
-        audioToSpeak = "请用软布把眼镜擦干净再戴。"
-    ),
-
-    Exercise(
-        id = "u90_s5_p1_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u90_s5_p1_m10_1", "外套", "wàitào", "luaran / jaket"),
-            MatchPairItem("u90_s5_p1_m10_2", "眼镜", "yǎnjìng", "kacamata"),
-            MatchPairItem("u90_s5_p1_m10_3", "百搭", "bǎidā", "mudah dipadukan"),
-            MatchPairItem("u90_s5_p1_m10_4", "斯文", "sīwén", "santun / rapi")
-        )
+        targetTranslation = "Dia sudah beradaptasi dengan kehidupan baru.",
+        targetHanzi = "他 已经 适应 新 生活。",
+        targetPinyin = "Tā yǐjīng shìyìng xīn shēnghuó.",
+        wordChips = listOf("他:Tā", "已经:yǐjīng", "适应:shìyìng", "新:xīn", "生活。:shēnghuó."),
+        correctAnswer = "他,已经,适应,新,生活。",
+        audioToSpeak = "他已经适应新生活。"
     )
 )
 
@@ -152,29 +145,34 @@ val bab90Stage5Part2Exercises = listOf(
         id = "u90_s5_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "眼前",
-        targetPinyin = "yǎnqián",
-        targetTranslation = "di depan mata",
-        correctAnswer = "di depan mata",
-        audioToSpeak = "眼前",
+        targetHanzi = "符合",
+        targetPinyin = "fúhé",
+        targetTranslation = "Sesuai / cocok",
+        correctAnswer = "Sesuai / cocok",
+        audioToSpeak = "符合",
         pictureOptions = listOf(
-            PictureOption("u90_s5_p2_opt1_1", "di depan mata", "", R.drawable.art_pos_front, true),
-            PictureOption("u90_s5_p2_opt1_2", "hujan", "", R.drawable.art_weather_rain, false),
-            PictureOption("u90_s5_p2_opt1_3", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u90_s5_p2_opt1_4", "dokter", "", R.drawable.art_person_dokter, false)
+            PictureOption("u90_s5_p2_opt1_1", "Sesuai / cocok", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u90_s5_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u90_s5_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u90_s5_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
 
     Exercise(
         id = "u90_s5_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Kita harus menghargai kebahagiaan dan kesempatan yang ada di depan mata.",
-        targetHanzi = "我们 应该 珍惜 眼前 的 幸福 和 机会 。",
-        targetPinyin = "Wǒmen yīnggāi zhēnxī yǎnqián de xìngfú hé jīhuì .",
-        wordChips = listOf("我们:Wǒmen", "应该:yīnggāi", "珍惜:zhēnxī", "眼前:yǎnqián", "的:de", "幸福:xìngfú", "和:hé", "机会:jīhuì", "。:."),
-        correctAnswer = "我们,应该,珍惜,眼前,的,幸福,和,机会,。",
-        audioToSpeak = "我们应该珍惜眼前的幸福和机会。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "适应",
+        targetPinyin = "shìyìng",
+        targetTranslation = "Beradaptasi",
+        correctAnswer = "Beradaptasi",
+        audioToSpeak = "适应",
+        pictureOptions = listOf(
+            PictureOption("u90_s5_p2_opt2_1", "Beradaptasi", "", R.drawable.art_med_healthy, true),
+            PictureOption("u90_s5_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u90_s5_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u90_s5_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
     ),
 
     Exercise(
@@ -183,10 +181,9 @@ val bab90Stage5Part2Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u90_s5_p2_m3_1", "眼前", "yǎnqián", "di depan mata"),
-            MatchPairItem("u90_s5_p2_m3_2", "样子", "yàngzi", "penampilan / rupa"),
-            MatchPairItem("u90_s5_p2_m3_3", "珍惜", "zhēnxī", "menghargai"),
-            MatchPairItem("u90_s5_p2_m3_4", "形象", "xíngxiàng", "citra diri")
+            MatchPairItem("u90_s5_p2_m3_1", "适合", "shìhé", "Cocok / sesuai"),
+            MatchPairItem("u90_s5_p2_m3_2", "符合", "fúhé", "Sesuai / cocok"),
+            MatchPairItem("u90_s5_p2_m3_3", "适应", "shìyìng", "Beradaptasi")
         )
     ),
 
@@ -194,96 +191,85 @@ val bab90Stage5Part2Exercises = listOf(
         id = "u90_s5_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "di depan mata",
-        sentenceWithBlank = "眼前 (________)",
-        targetHanzi = "眼前",
-        targetPinyin = "yǎnqián",
-        correctAnswer = "yanqian",
-        keyboardKeys = listOf("y", "a", "n", "q", "i", "e", "o", "u", "g", "b", "c", "h"),
-        audioToSpeak = "眼前"
+        targetTranslation = "Sesuai / cocok",
+        sentenceWithBlank = "符合 (________)",
+        targetHanzi = "符合",
+        targetPinyin = "fúhé",
+        correctAnswer = "fuhe",
+        keyboardKeys = listOf("f", "u", "h", "e", "a", "i", "o", "n", "g", "s", "t", "l"),
+        audioToSpeak = "符合"
     ),
 
     Exercise(
         id = "u90_s5_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Melihat penampilannya yang rajin dan ceria, semua orang merasa sangat senang.",
-        targetHanzi = "看到 她 认真 快乐 的 样子 ， 大家 都 很 开心 。",
-        targetPinyin = "Kàndào tā rènzhēn kuàilè de yàngzi , dàjiā dōu hěn kāixīn .",
-        wordChips = listOf("看到:Kàndào", "她:tā", "认真:rènzhēn", "快乐:kuàilè", "的:de", "样子:yàngzi", "，:,", "大家:dàjiā", "都:dōu", "很:hěn", "开心:kāixīn", "。:."),
-        correctAnswer = "看到,她,认真,快乐,的,样子,，,大家,都,很,开心,。",
-        illustrationRes = 0,
-        audioToSpeak = "看到她认真快乐的样子，大家都很开心。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Beradaptasi",
+        sentenceWithBlank = "适应 (________)",
+        targetHanzi = "适应",
+        targetPinyin = "shìyìng",
+        correctAnswer = "shiying",
+        keyboardKeys = listOf("s", "h", "i", "y", "n", "g", "a", "e", "o", "u", "t", "l"),
+        audioToSpeak = "适应"
     ),
 
     Exercise(
         id = "u90_s5_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "这 双 新 鞋子 样子 时尚 ， 穿 起来 也 非常 舒服 。",
-        targetPinyin = "Zhè shuāng xīn xiézi yàngzi shíshàng , chuān qǐlái yě fēicháng shūfu .",
-        targetTranslation = "Sepatu baru ini modelnya trendi dan saat dipakai juga sangat nyaman.",
-        correctAnswer = "Zhè shuāng xīn xiézi yàngzi shíshàng , chuān qǐlái yě fēicháng shūfu .\n这 双 新 鞋子 样子 时尚 ， 穿 起来 也 非常 舒服 。",
+        targetHanzi = "这个 计划 符合 我们 的 要求。",
+        targetPinyin = "Zhège jìhuà fúhé wǒmen de yāoqiú.",
+        targetTranslation = "Rencana ini sesuai dengan persyaratan kami.",
+        correctAnswer = "Rencana ini sesuai dengan persyaratan kami.",
+        audioToSpeak = "这个计划符合我们的要求。",
         options = listOf(
-            "Zhè shuāng xīn xiézi yàngzi shíshàng , chuān qǐlái yě fēicháng shūfu .\n这 双 新 鞋子 样子 时尚 ， 穿 起来 也 非常 舒服 。",
-            "Jīntiān tiānqì fēicháng nuǎnhuo , shìhé qù jiāowài yěcān .\n今天 天气 非常 暖和 ， 适合 去 郊外 野餐 。",
-            "Dìdi měitiān fàngxué hòu dōu zài cāochǎng tī zúqiú .\n弟弟 每天 放学 后 都 在 操场 踢 足球 。"
-        ),
-        audioToSpeak = "这双新鞋子样子时尚，穿起来也非常舒服。"
+            "Rencana ini sesuai dengan persyaratan kami.",
+            "Kamu hari ini sungguh tampan!",
+            "Saya akhir pekan pergi potong rambut.",
+            "Saya suka model baju ini."
+        )
     ),
 
     Exercise(
         id = "u90_s5_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "样子",
-        targetPinyin = "yàngzi",
-        targetTranslation = "penampilan / model",
-        correctAnswer = "penampilan / model",
-        audioToSpeak = "样子",
-        pictureOptions = listOf(
-            PictureOption("u90_s5_p2_opt7_1", "penampilan / model", "", R.drawable.art_person_single, true),
-            PictureOption("u90_s5_p2_opt7_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u90_s5_p2_opt7_3", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u90_s5_p2_opt7_4", "bunga", "", R.drawable.art_nature_flower, false)
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "这 双 鞋子 很 适合 跑步。",
+        targetPinyin = "Zhè shuāng xiézi hěn shìhé pǎobù.",
+        targetTranslation = "Sepasang sepatu ini sangat cocok untuk berlari.",
+        correctAnswer = "Sepasang sepatu ini sangat cocok untuk berlari.",
+        illustrationRes = 0,
+        audioToSpeak = "这双鞋子很适合跑步。",
+        options = listOf(
+            "Sepasang sepatu ini sangat cocok untuk berlari.",
+            "Rencana ini sesuai dengan persyaratan kami.",
+            "Restoran ini sangat terkenal.",
+            "Lampu di dalam kamar sangat terang."
         )
     ),
 
     Exercise(
         id = "u90_s5_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "penampilan / rupa",
-        sentenceWithBlank = "样子 (________)",
-        targetHanzi = "样子",
-        targetPinyin = "yàngzi",
-        correctAnswer = "yangzi",
-        keyboardKeys = listOf("y", "a", "n", "g", "z", "i", "e", "o", "u", "b", "c", "h"),
-        audioToSpeak = "样子"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Rencana ini sesuai dengan persyaratan kami.",
+        targetHanzi = "这个 计划 符合 我们 的 要求。",
+        targetPinyin = "Zhège jìhuà fúhé wǒmen de yāoqiú.",
+        wordChips = listOf("这个:Zhège", "计划:jìhuà", "符合:fúhé", "我们:wǒmen", "的:de", "要求。:yāoqiú."),
+        correctAnswer = "这个,计划,符合,我们,的,要求。",
+        illustrationRes = 0,
+        audioToSpeak = "这个计划符合我们的要求。"
     ),
 
     Exercise(
         id = "u90_s5_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Membuka tirai pagi hari, sinar matahari cerah langsung terpampang di depan mata.",
-        targetHanzi = "拉开 窗帘 ， 明亮 的 阳光 立刻 出现 在 眼前 。",
-        targetPinyin = "Lākāi chuānglián , míngliàng de yángguāng lìkè chūxiàn zài yǎnqián .",
-        wordChips = listOf("拉开:Lākāi", "窗帘:chuānglián", "，:,", "明亮:míngliàng", "的:de", "阳光:yángguāng", "立刻:lìkè", "出现:chūxiàn", "在:zài", "眼前:yǎnqián", "。:."),
-        correctAnswer = "拉开,窗帘,，,明亮,的,阳光,立刻,出现,在,眼前,。",
-        audioToSpeak = "拉开窗帘，明亮的阳光立刻出现在眼前。"
-    ),
-
-    Exercise(
-        id = "u90_s5_p2_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u90_s5_p2_m10_1", "眼前", "yǎnqián", "saat ini / di depan"),
-            MatchPairItem("u90_s5_p2_m10_2", "样子", "yàngzi", "bentuk / gaya"),
-            MatchPairItem("u90_s5_p2_m10_3", "时尚", "shíshàng", "trendi / modis"),
-            MatchPairItem("u90_s5_p2_m10_4", "窗帘", "chuānglián", "tirai jendela")
-        )
+        targetTranslation = "Sepasang sepatu ini sangat cocok untuk berlari.",
+        targetHanzi = "这 双 鞋子 很 适合 跑步。",
+        targetPinyin = "Zhè shuāng xiézi hěn shìhé pǎobù.",
+        wordChips = listOf("这:Zhè", "双:shuāng", "鞋子:xiézi", "很:hěn", "适合:shìhé", "跑步。:pǎobù."),
+        correctAnswer = "这,双,鞋子,很,适合,跑步。",
+        audioToSpeak = "这双鞋子很适合跑步。"
     )
 )

@@ -13,27 +13,32 @@ val bab86Stage4Part1Exercises = listOf(
         title = "Pilih gambar yang benar",
         targetHanzi = "受伤",
         targetPinyin = "shòushāng",
-        targetTranslation = "terluka",
-        correctAnswer = "terluka",
+        targetTranslation = "Terluka / cedera",
+        correctAnswer = "Terluka / cedera",
         audioToSpeak = "受伤",
         pictureOptions = listOf(
-            PictureOption("u86_s4_p1_opt1_1", "terluka", "", R.drawable.art_person_dokter, true),
-            PictureOption("u86_s4_p1_opt1_2", "naik ke atas", "", R.drawable.art_pos_up, false),
-            PictureOption("u86_s4_p1_opt1_3", "paman", "", R.drawable.art_rel_uncle, false),
-            PictureOption("u86_s4_p1_opt1_4", "buku mandarin", "", R.drawable.art_edu_book_chinese, false)
+            PictureOption("u86_s4_p1_opt1_1", "Terluka / cedera", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u86_s4_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u86_s4_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u86_s4_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
 
     Exercise(
         id = "u86_s4_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Sebelum berolahraga lakukan pemanasan agar tidak mudah terluka.",
-        targetHanzi = "运动 前 做 好 热身 ， 才 不 容易 受伤 。",
-        targetPinyin = "Yùndòng qián zuò hǎo rèshēn , cái bù róngyì shòushāng .",
-        wordChips = listOf("运动:Yùndòng", "前:qián", "做:zuò", "好:hǎo", "热身:rèshēn", "，:,", "才:cái", "不:bù", "容易:róngyì", "受伤:shòushāng", "。:."),
-        correctAnswer = "运动,前,做,好,热身,，,才,不,容易,受伤,。",
-        audioToSpeak = "运动前做好热身，才不容易受伤。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "血",
+        targetPinyin = "xiě",
+        targetTranslation = "Darah",
+        correctAnswer = "Darah",
+        audioToSpeak = "血",
+        pictureOptions = listOf(
+            PictureOption("u86_s4_p1_opt2_1", "Darah", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u86_s4_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u86_s4_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u86_s4_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
     ),
 
     Exercise(
@@ -42,10 +47,9 @@ val bab86Stage4Part1Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u86_s4_p1_m3_1", "受伤", "shòushāng", "terluka / cedera"),
-            MatchPairItem("u86_s4_p1_m3_2", "体检", "tǐjiǎn", "pemeriksaan medis"),
-            MatchPairItem("u86_s4_p1_m3_3", "热身", "rèshēn", "pemanasan"),
-            MatchPairItem("u86_s4_p1_m3_4", "定期", "dìngqī", "secara berkala")
+            MatchPairItem("u86_s4_p1_m3_1", "受伤", "shòushāng", "Terluka / cedera"),
+            MatchPairItem("u86_s4_p1_m3_2", "血", "xiě", "Darah"),
+            MatchPairItem("u86_s4_p1_m3_3", "痛", "tòng", "Sakit / perih")
         )
     ),
 
@@ -53,97 +57,86 @@ val bab86Stage4Part1Exercises = listOf(
         id = "u86_s4_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "terluka",
+        targetTranslation = "Terluka / cedera",
         sentenceWithBlank = "受伤 (________)",
         targetHanzi = "受伤",
         targetPinyin = "shòushāng",
         correctAnswer = "shoushang",
-        keyboardKeys = listOf("s", "h", "o", "u", "a", "n", "g", "e", "i", "b", "c", "d"),
+        keyboardKeys = listOf("s", "h", "o", "u", "a", "n", "g", "e", "i", "t", "l", "m"),
         audioToSpeak = "受伤"
     ),
 
     Exercise(
         id = "u86_s4_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Perusahaan kami mengatur pemeriksaan kesehatan rutin bagi karyawan setiap tahun.",
-        targetHanzi = "我们 公司 每年 都 安排 员工 定期 体检 。",
-        targetPinyin = "Wǒmen gōngsī měinián dōu ānpái yuángōng dìngqī tǐjiǎn .",
-        wordChips = listOf("我们:Wǒmen", "公司:gōngsī", "每年:měinián", "都:dōu", "安排:ānpái", "员工:yuángōng", "定期:dìngqī", "体检:tǐjiǎn", "。:."),
-        correctAnswer = "我们,公司,每年,都,安排,员工,定期,体检,。",
-        illustrationRes = 0,
-        audioToSpeak = "我们公司每年都安排员工定期体检。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Darah",
+        sentenceWithBlank = "血 (________)",
+        targetHanzi = "血",
+        targetPinyin = "xiě",
+        correctAnswer = "xie",
+        keyboardKeys = listOf("x", "i", "e", "a", "o", "u", "n", "g", "h", "s", "t", "l"),
+        audioToSpeak = "血"
     ),
 
     Exercise(
         id = "u86_s4_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "定期 去 医院 体检 有助于 预防 各种 疾病 。",
-        targetPinyin = "Dìngqī qù yīyuàn tǐjiǎn yǒuzhùyú yùfáng gèzhǒng jíbìng .",
-        targetTranslation = "Rutin menjalani pemeriksaan medis di rumah sakit membantu mencegah berbagai penyakit.",
-        correctAnswer = "Dìngqī qù yīyuàn tǐjiǎn yǒuzhùyú yùfáng gèzhǒng jíbìng .\n定期 去 医院 体检 有助于 预防 各种 疾病 。",
+        targetHanzi = "他 的 脚 受伤 了。",
+        targetPinyin = "Tā de jiǎo shòushāng le.",
+        targetTranslation = "Kakinya terluka.",
+        correctAnswer = "Kakinya terluka.",
+        audioToSpeak = "他的脚受伤了。",
         options = listOf(
-            "Dìngqī qù yīyuàn tǐjiǎn yǒuzhùyú yùfáng gèzhǒng jíbìng .\n定期 去 医院 体检 有助于 预防 各种 疾病 。",
-            "Tā měi gè zhōumò dōu qù línjū jiā xué zuò miànbāo .\n他 每 个 周末 都 去 邻居 家 学 做 面包 。",
-            "Xuéxiào de túshūguǎn jīntiān wǎnshang bādiǎn zhǔnshí guānmén .\n学校 的 图书馆 今天 晚上 八点 准时 关门 。"
-        ),
-        audioToSpeak = "定期去医院体检有助于预防各种疾病。"
+            "Kakinya terluka.",
+            "Tarik napas dalam-dalam.",
+            "Kakak masuk angin, batuknya sangat parah.",
+            "Kamu batuk, cepat minum air hangat."
+        )
     ),
 
     Exercise(
         id = "u86_s4_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "体检",
-        targetPinyin = "tǐjiǎn",
-        targetTranslation = "pemeriksaan medis",
-        correctAnswer = "pemeriksaan medis",
-        audioToSpeak = "体检",
-        pictureOptions = listOf(
-            PictureOption("u86_s4_p1_opt7_1", "pemeriksaan medis", "", R.drawable.art_med_healthy, true),
-            PictureOption("u86_s4_p1_opt7_2", "pensil", "", R.drawable.art_edu_pen_pencil, false),
-            PictureOption("u86_s4_p1_opt7_3", "tetangga", "", R.drawable.art_rel_neighbor, false),
-            PictureOption("u86_s4_p1_opt7_4", "pernikahan", "", R.drawable.art_rel_wedding, false)
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "我 的 头 很 痛。",
+        targetPinyin = "Wǒ de tóu hěn tòng.",
+        targetTranslation = "Kepala saya sangat sakit.",
+        correctAnswer = "Kepala saya sangat sakit.",
+        illustrationRes = 0,
+        audioToSpeak = "我的头很痛。",
+        options = listOf(
+            "Kepala saya sangat sakit.",
+            "Saat bermain bola hati-hati jangan sampai cedera.",
+            "Hatinya sangat baik.",
+            "Di dalam hatinya dia sangat senang."
         )
     ),
 
     Exercise(
         id = "u86_s4_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "pemeriksaan medis",
-        sentenceWithBlank = "体检 (________)",
-        targetHanzi = "体检",
-        targetPinyin = "tǐjiǎn",
-        correctAnswer = "tijian",
-        keyboardKeys = listOf("t", "i", "j", "a", "n", "e", "o", "u", "g", "b", "c", "h"),
-        audioToSpeak = "体检"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Kakinya terluka.",
+        targetHanzi = "他 的 脚 受伤 了。",
+        targetPinyin = "Tā de jiǎo shòushāng le.",
+        wordChips = listOf("他:Tā", "的:de", "脚:jiǎo", "受伤:shòushāng", "了。:le."),
+        correctAnswer = "他,的,脚,受伤,了。",
+        illustrationRes = 0,
+        audioToSpeak = "他的脚受伤了。"
     ),
 
     Exercise(
         id = "u86_s4_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Saat kaki terluka, jangan sekali-kali memaksakan diri untuk berlari.",
-        targetHanzi = "脚 受伤 时 ， 千万别 勉强 自己 去 跑步 。",
-        targetPinyin = "Jiǎo shòushāng shí , qiānwànbié miǎnqiǎng zìjǐ qù pǎobù .",
-        wordChips = listOf("脚:Jiǎo", "受伤:shòushāng", "时:shí", "，:,", "千万别:qiānwànbié", "勉强:miǎnqiǎng", "自己:zìjǐ", "去:qù", "跑步:pǎobù", "。:."),
-        correctAnswer = "脚,受伤,时,，,千万别,勉强,自己,去,跑步,。",
-        audioToSpeak = "脚受伤时，千万别勉强自己去跑步。"
-    ),
-
-    Exercise(
-        id = "u86_s4_p1_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u86_s4_p1_m10_1", "受伤", "shòushāng", "cedera"),
-            MatchPairItem("u86_s4_p1_m10_2", "体检", "tǐjiǎn", "cek kesehatan"),
-            MatchPairItem("u86_s4_p1_m10_3", "疾病", "jíbìng", "penyakit"),
-            MatchPairItem("u86_s4_p1_m10_4", "报告", "bàogào", "laporan hasil")
-        )
+        targetTranslation = "Kepala saya sangat sakit.",
+        targetHanzi = "我 的 头 很 痛。",
+        targetPinyin = "Wǒ de tóu hěn tòng.",
+        wordChips = listOf("我:Wǒ", "的:de", "头:tóu", "很:hěn", "痛。:tòng."),
+        correctAnswer = "我,的,头,很,痛。",
+        audioToSpeak = "我的头很痛。"
     )
 )
 
@@ -152,29 +145,34 @@ val bab86Stage4Part2Exercises = listOf(
         id = "u86_s4_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "体温",
-        targetPinyin = "tǐwēn",
-        targetTranslation = "suhu tubuh",
-        correctAnswer = "suhu tubuh",
-        audioToSpeak = "体温",
+        targetHanzi = "血",
+        targetPinyin = "xiě",
+        targetTranslation = "Darah",
+        correctAnswer = "Darah",
+        audioToSpeak = "血",
         pictureOptions = listOf(
-            PictureOption("u86_s4_p2_opt1_1", "suhu tubuh", "", R.drawable.art_weather_hot, true),
-            PictureOption("u86_s4_p2_opt1_2", "pasangan", "", R.drawable.art_rel_couple, false),
-            PictureOption("u86_s4_p2_opt1_3", "keluar", "", R.drawable.art_pos_out, false),
-            PictureOption("u86_s4_p2_opt1_4", "tas", "", R.drawable.art_cloth_bag, false)
+            PictureOption("u86_s4_p2_opt1_1", "Darah", "", R.drawable.art_rel_couple, true),
+            PictureOption("u86_s4_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u86_s4_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u86_s4_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
 
     Exercise(
         id = "u86_s4_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Perawat baru saja mengukur suhu tubuh saya, hasilnya sepenuhnya normal.",
-        targetHanzi = "护士 刚 帮 我 量 了 体温 ， 一切 正常 。",
-        targetPinyin = "Hùshi gāng bāng wǒ liáng le tǐwēn , yíqiè zhèngcháng .",
-        wordChips = listOf("护士:Hùshi", "刚:gāng", "帮:bāng", "我:wǒ", "量:liáng", "了:le", "体温:tǐwēn", "，:,", "一切:yíqiè", "正常:zhèngcháng", "。:."),
-        correctAnswer = "护士,刚,帮,我,量,了,体温,，,一切,正常,。",
-        audioToSpeak = "护士刚帮我量了体温，一切正常。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "痛",
+        targetPinyin = "tòng",
+        targetTranslation = "Sakit / perih",
+        correctAnswer = "Sakit / perih",
+        audioToSpeak = "痛",
+        pictureOptions = listOf(
+            PictureOption("u86_s4_p2_opt2_1", "Sakit / perih", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u86_s4_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u86_s4_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u86_s4_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
     ),
 
     Exercise(
@@ -183,10 +181,9 @@ val bab86Stage4Part2Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u86_s4_p2_m3_1", "体温", "tǐwēn", "suhu tubuh"),
-            MatchPairItem("u86_s4_p2_m3_2", "体重", "tǐzhòng", "berat badan"),
-            MatchPairItem("u86_s4_p2_m3_3", "量", "liáng", "mengukur"),
-            MatchPairItem("u86_s4_p2_m3_4", "饮食", "yǐnshí", "pola makan")
+            MatchPairItem("u86_s4_p2_m3_1", "受伤", "shòushāng", "Terluka / cedera"),
+            MatchPairItem("u86_s4_p2_m3_2", "血", "xiě", "Darah"),
+            MatchPairItem("u86_s4_p2_m3_3", "痛", "tòng", "Sakit / perih")
         )
     ),
 
@@ -194,96 +191,85 @@ val bab86Stage4Part2Exercises = listOf(
         id = "u86_s4_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "suhu tubuh",
-        sentenceWithBlank = "体温 (________)",
-        targetHanzi = "体温",
-        targetPinyin = "tǐwēn",
-        correctAnswer = "tiwen",
-        keyboardKeys = listOf("t", "i", "w", "e", "n", "a", "o", "u", "g", "b", "c", "h"),
-        audioToSpeak = "体温"
+        targetTranslation = "Darah",
+        sentenceWithBlank = "血 (________)",
+        targetHanzi = "血",
+        targetPinyin = "xiě",
+        correctAnswer = "xie",
+        keyboardKeys = listOf("x", "i", "e", "a", "o", "u", "n", "g", "h", "s", "t", "l"),
+        audioToSpeak = "血"
     ),
 
     Exercise(
         id = "u86_s4_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Mengatur pola makan seimbang dan berolahraga membantu menjaga berat badan ideal.",
-        targetHanzi = "合理 饮食 和 运动 有助于 保持 健康 体重 。",
-        targetPinyin = "Hélǐ yǐnshí hé yùndòng yǒuzhùyú bǎochí jiànkāng tǐzhòng .",
-        wordChips = listOf("合理:Hélǐ", "饮食:yǐnshí", "和:hé", "运动:yùndòng", "有助于:yǒuzhùyú", "保持:bǎochí", "健康:jiànkāng", "体重:tǐzhòng", "。:."),
-        correctAnswer = "合理,饮食,和,运动,有助于,保持,健康,体重,。",
-        illustrationRes = 0,
-        audioToSpeak = "合理饮食和运动有助于保持健康体重。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Sakit / perih",
+        sentenceWithBlank = "痛 (________)",
+        targetHanzi = "痛",
+        targetPinyin = "tòng",
+        correctAnswer = "tong",
+        keyboardKeys = listOf("t", "o", "n", "g", "a", "e", "i", "u", "h", "s", "l", "m"),
+        audioToSpeak = "痛"
     ),
 
     Exercise(
         id = "u86_s4_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "如果 体温 持续 升高 ， 必须 马上 去 看 医生 。",
-        targetPinyin = "Rúguǒ tǐwēn chíxù shēnggāo , bìxū mǎshàng qù kàn yīshēng .",
-        targetTranslation = "Jika suhu tubuh terus meningkat, harus segera pergi menemui dokter.",
-        correctAnswer = "Rúguǒ tǐwēn chíxù shēnggāo , bìxū mǎshàng qù kàn yīshēng .\n如果 体温 持续 升高 ， 必须 马上 去 看 医生 。",
+        targetHanzi = "你 的 手 流 血 了！",
+        targetPinyin = "Nǐ de shǒu liú xiě le!",
+        targetTranslation = "Tanganmu berdarah!",
+        correctAnswer = "Tanganmu berdarah!",
+        audioToSpeak = "你的手流血了！",
         options = listOf(
-            "Rúguǒ tǐwēn chíxù shēnggāo , bìxū mǎshàng qù kàn yīshēng .\n如果 体温 持续 升高 ， 必须 马上 去 看 医生 。",
-            "Jīntiān zǎoshang lǎoshī gěi wǒmen jiǎng le xīn yǔfǎ .\n今天 早上 老师 给 我们 讲 了 新 语法 。",
-            "Zhè gè gōngyuán de qiūtiān fēngjǐng tèbié yōuměi mírén .\n这 个 公园 的 秋天 风景 特别 优美 迷人 。"
-        ),
-        audioToSpeak = "如果体温持续升高，必须马上去看医生。"
+            "Tanganmu berdarah!",
+            "Kakak masuk angin, batuknya sangat parah.",
+            "Kamu batuk, cepat minum air hangat.",
+            "Kakinya terluka."
+        )
     ),
 
     Exercise(
         id = "u86_s4_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "体重",
-        targetPinyin = "tǐzhòng",
-        targetTranslation = "berat badan",
-        correctAnswer = "berat badan",
-        audioToSpeak = "体重",
-        pictureOptions = listOf(
-            PictureOption("u86_s4_p2_opt7_1", "berat badan", "", R.drawable.art_body_height, true),
-            PictureOption("u86_s4_p2_opt7_2", "peduli", "", R.drawable.art_rel_care, false),
-            PictureOption("u86_s4_p2_opt7_3", "anak laki-laki", "", R.drawable.art_child_boy, false),
-            PictureOption("u86_s4_p2_opt7_4", "wajah", "", R.drawable.art_body_face, false)
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "打球 的 时候 小心 别 受伤。",
+        targetPinyin = "Dǎqiú de shíhou xiǎoxīn bié shòushāng.",
+        targetTranslation = "Saat bermain bola hati-hati jangan sampai cedera.",
+        correctAnswer = "Saat bermain bola hati-hati jangan sampai cedera.",
+        illustrationRes = 0,
+        audioToSpeak = "打球的时候小心别受伤。",
+        options = listOf(
+            "Saat bermain bola hati-hati jangan sampai cedera.",
+            "Hatinya sangat baik.",
+            "Di dalam hatinya dia sangat senang.",
+            "Tempat ini memberi saya rasa aman."
         )
     ),
 
     Exercise(
         id = "u86_s4_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "berat badan",
-        sentenceWithBlank = "体重 (________)",
-        targetHanzi = "体重",
-        targetPinyin = "tǐzhòng",
-        correctAnswer = "tizhong",
-        keyboardKeys = listOf("t", "i", "z", "h", "o", "n", "g", "a", "e", "u", "b", "d"),
-        audioToSpeak = "体重"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Tanganmu berdarah!",
+        targetHanzi = "你 的 手 流 血 了！",
+        targetPinyin = "Nǐ de shǒu liú xiě le!",
+        wordChips = listOf("你:Nǐ", "的:de", "手:shǒu", "流:liú", "血:xiě", "了！:le!"),
+        correctAnswer = "你,的,手,流,血,了！",
+        illustrationRes = 0,
+        audioToSpeak = "你的手流血了！"
     ),
 
     Exercise(
         id = "u86_s4_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Setelah rutin berlari tiga bulan, berat badan saya turun tiga kilogram.",
-        targetHanzi = "坚持 跑步 三 个 月 后 ， 我 体重 轻 了 三 公斤 。",
-        targetPinyin = "Jiānchí pǎobù sān gè yuè hòu , wǒ tǐzhòng qīng le sān gōngjīn .",
-        wordChips = listOf("坚持:Jiānchí", "跑步:pǎobù", "三:sān", "个:gè", "月:yuè", "后:hòu", "，:,", "我:wǒ", "体重:tǐzhòng", "轻:qīng", "了:le", "三:sān", "公斤:gōngjīn", "。:."),
-        correctAnswer = "坚持,跑步,三,个,月,后,，,我,体重,轻,了,三,公斤,。",
-        audioToSpeak = "坚持跑步三个月后，我体重轻了三公斤。"
-    ),
-
-    Exercise(
-        id = "u86_s4_p2_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u86_s4_p2_m10_1", "体温", "tǐwēn", "temperatur badan"),
-            MatchPairItem("u86_s4_p2_m10_2", "体重", "tǐzhòng", "bobot tubuh"),
-            MatchPairItem("u86_s4_p2_m10_3", "持续", "chíxù", "terus berlanjut"),
-            MatchPairItem("u86_s4_p2_m10_4", "公斤", "gōngjīn", "kilogram")
-        )
+        targetTranslation = "Saat bermain bola hati-hati jangan sampai cedera.",
+        targetHanzi = "打球 的 时候 小心 别 受伤。",
+        targetPinyin = "Dǎqiú de shíhou xiǎoxīn bié shòushāng.",
+        wordChips = listOf("打球:Dǎqiú", "的:de", "时候:shíhou", "小心:xiǎoxīn", "别:bié", "受伤。:shòushāng."),
+        correctAnswer = "打球,的,时候,小心,别,受伤。",
+        audioToSpeak = "打球的时候小心别受伤。"
     )
 )

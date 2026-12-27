@@ -11,29 +11,34 @@ val bab99Stage1Part1Exercises = listOf(
         id = "u99_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "不够",
-        targetPinyin = "búgòu",
-        targetTranslation = "tidak cukup",
-        correctAnswer = "tidak cukup",
-        audioToSpeak = "不够",
+        targetHanzi = "改",
+        targetPinyin = "gǎi",
+        targetTranslation = "Mengubah / merevisi",
+        correctAnswer = "Mengubah / merevisi",
+        audioToSpeak = "改",
         pictureOptions = listOf(
-            PictureOption("u99_s1_p1_opt1_1", "tidak cukup", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u99_s1_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u99_s1_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u99_s1_p1_opt1_4", "dokter", "", R.drawable.art_person_dokter, false)
+            PictureOption("u99_s1_p1_opt1_1", "Mengubah / merevisi", "", R.drawable.art_etq_bow, true),
+            PictureOption("u99_s1_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u99_s1_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u99_s1_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
 
     Exercise(
         id = "u99_s1_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Di era yang berubah cepat, hanya mengandalkan pengalaman lama jelas tidak cukup.",
-        targetHanzi = "在 快速 变化 的 时代 ， 只 靠 旧 经验 远远 不够 。",
-        targetPinyin = "Zài kuàisù biànhuà de shídài , zhǐ kào jiù jīngyàn yuǎnyuǎn búgòu .",
-        wordChips = listOf("在:Zài", "快速:kuàisù", "变化:biànhuà", "的:de", "时代:shídài", "，:,", "只:zhǐ", "靠:kào", "旧:jiù", "经验:jīngyàn", "远远:yuǎnyuǎn", "不够:búgòu", "。:."),
-        correctAnswer = "在,快速,变化,的,时代,，,只,靠,旧,经验,远远,不够,。",
-        audioToSpeak = "在快速变化的时代，只靠旧经验远远不够。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "改变",
+        targetPinyin = "gǎibiàn",
+        targetTranslation = "Berubah / mengubah",
+        correctAnswer = "Berubah / mengubah",
+        audioToSpeak = "改变",
+        pictureOptions = listOf(
+            PictureOption("u99_s1_p1_opt2_1", "Berubah / mengubah", "", R.drawable.art_etq_gift, true),
+            PictureOption("u99_s1_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u99_s1_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u99_s1_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+        )
     ),
 
     Exercise(
@@ -42,10 +47,9 @@ val bab99Stage1Part1Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u99_s1_p1_m3_1", "不够", "búgòu", "tidak cukup"),
-            MatchPairItem("u99_s1_p1_m3_2", "出现", "chūxiàn", "muncul"),
-            MatchPairItem("u99_s1_p1_m3_3", "时代", "shídài", "zaman / era"),
-            MatchPairItem("u99_s1_p1_m3_4", "趋势", "qūshì", "tren perkembangan")
+            MatchPairItem("u99_s1_p1_m3_1", "改", "gǎi", "Mengubah / merevisi"),
+            MatchPairItem("u99_s1_p1_m3_2", "改变", "gǎibiàn", "Berubah / mengubah"),
+            MatchPairItem("u99_s1_p1_m3_3", "转", "zhuǎn", "Berbelok / beralih")
         )
     ),
 
@@ -53,97 +57,86 @@ val bab99Stage1Part1Exercises = listOf(
         id = "u99_s1_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "tidak cukup",
-        sentenceWithBlank = "不够 (________)",
-        targetHanzi = "不够",
-        targetPinyin = "búgòu",
-        correctAnswer = "bugou",
-        keyboardKeys = listOf("b", "u", "g", "o", "a", "e", "i", "n", "d", "h", "s", "t"),
-        audioToSpeak = "不够"
+        targetTranslation = "Mengubah / merevisi",
+        sentenceWithBlank = "改 (________)",
+        targetHanzi = "改",
+        targetPinyin = "gǎi",
+        correctAnswer = "gai",
+        keyboardKeys = listOf("g", "a", "i", "e", "o", "u", "n", "h", "s", "t", "l", "m"),
+        audioToSpeak = "改"
     ),
 
     Exercise(
         id = "u99_s1_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Seiring perkembangan zaman, banyak profesi baru dan model kerja fleksibel bermunculan.",
-        targetHanzi = "随着 时代 的 变迁 ， 许多 新 职业 不断 出现 。",
-        targetPinyin = "Suízhe shídài de biànqiān , xǔduō xīn zhíyè búduàn chūxiàn .",
-        wordChips = listOf("随着:Suízhe", "时代:shídài", "的:de", "变迁:biànqiān", "，:,", "许多:xǔduō", "新:xīn", "职业:zhíyè", "不断:búduàn", "出现:chūxiàn", "。:."),
-        correctAnswer = "随着,时代,的,变迁,，,许多,新,职业,不断,出现,。",
-        illustrationRes = 0,
-        audioToSpeak = "随着时代的变迁，许多新职业不断出现。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Berubah / mengubah",
+        sentenceWithBlank = "改变 (________)",
+        targetHanzi = "改变",
+        targetPinyin = "gǎibiàn",
+        correctAnswer = "gaibian",
+        keyboardKeys = listOf("g", "a", "i", "b", "n", "e", "o", "u", "h", "s", "t", "l"),
+        audioToSpeak = "改变"
     ),
 
     Exercise(
         id = "u99_s1_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "过去 的 传统 流程 效率 不够 高 ， 急需 改革 。",
-        targetPinyin = "Guòqù de chuántǒng liúchéng xiàolǜ búgòu gāo , jíxū gǎigé .",
-        targetTranslation = "Alur kerja tradisional di masa lalu kurang efisien sehingga sangat perlu direformasi.",
-        correctAnswer = "Guòqù de chuántǒng liúchéng xiàolǜ búgòu gāo , jíxū gǎigé .\n过去 的 传统 流程 效率 不够 高 ， 急需 改革 。",
+        targetHanzi = "请 改 一下 时间。",
+        targetPinyin = "Qǐng gǎi yíxià shíjiān.",
+        targetTranslation = "Tolong ubah waktunya sebentar.",
+        correctAnswer = "Tolong ubah waktunya sebentar.",
+        audioToSpeak = "请改一下时间。",
         options = listOf(
-            "Guòqù de chuántǒng liúchéng xiàolǜ búgòu gāo , jíxū gǎigé .\n过去 的 传统 流程 效率 不够 高 ， 急需 改革 。",
-            "Tā měitiān zǎoshang qù gōngyuán pǎobù duànliàn .\n他 每天 早上 去 公园 跑步 锻炼 。",
-            "Wǒmen wǎnshang yìqǐ qù chāoshì mǎi shuǐguǒ .\n我们 晚上 一起 去 超市 买 水果 。"
-        ),
-        audioToSpeak = "过去的传统流程效率不够高，急需改革。"
+            "Tolong ubah waktunya sebentar.",
+            "Di depan muncul sebuah masalah.",
+            "Silakan lanjutkan bicaranya.",
+            "Terima kasih semuanya telah datang lagi ke acara ini."
+        )
     ),
 
     Exercise(
         id = "u99_s1_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "出现",
-        targetPinyin = "chūxiàn",
-        targetTranslation = "muncul",
-        correctAnswer = "muncul",
-        audioToSpeak = "出现",
-        pictureOptions = listOf(
-            PictureOption("u99_s1_p1_opt7_1", "muncul", "", R.drawable.art_sun_morning, true),
-            PictureOption("u99_s1_p1_opt7_2", "berenang", "", R.drawable.art_sport_swim, false),
-            PictureOption("u99_s1_p1_opt7_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u99_s1_p1_opt7_4", "bunga", "", R.drawable.art_nature_flower, false)
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "前面 向 左 转。",
+        targetPinyin = "Qiánmiàn xiàng zuǒ zhuǎn.",
+        targetTranslation = "Di depan belok ke kiri.",
+        correctAnswer = "Di depan belok ke kiri.",
+        illustrationRes = 0,
+        audioToSpeak = "前面向左转。",
+        options = listOf(
+            "Di depan belok ke kiri.",
+            "Terima kasih semuanya telah datang lagi ke acara ini.",
+            "Istirahat lima menit, lalu kita lanjut belajar.",
+            "Dia ingin menjadi guru."
         )
     ),
 
     Exercise(
         id = "u99_s1_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "muncul",
-        sentenceWithBlank = "出现 (________)",
-        targetHanzi = "出现",
-        targetPinyin = "chūxiàn",
-        correctAnswer = "chuxian",
-        keyboardKeys = listOf("c", "h", "u", "x", "i", "a", "n", "e", "o", "g", "b", "d"),
-        audioToSpeak = "出现"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Tolong ubah waktunya sebentar.",
+        targetHanzi = "请 改 一下 时间。",
+        targetPinyin = "Qǐng gǎi yíxià shíjiān.",
+        wordChips = listOf("请:Qǐng", "改:gǎi", "一下:yíxià", "时间。:shíjiān."),
+        correctAnswer = "请,改,一下,时间。",
+        illustrationRes = 0,
+        audioToSpeak = "请改一下时间。"
     ),
 
     Exercise(
         id = "u99_s1_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Di pasar muncul tren konsumsi hijau yang semakin diminati generasi muda.",
-        targetHanzi = "市场 上 出现 了 绿色 消费 的 全新 发展 趋势 。",
-        targetPinyin = "Shìchǎng shàng chūxiàn le lǜsè xiāofèi de quánxīn fāzhǎn qūshì .",
-        wordChips = listOf("市场:Shìchǎng", "上:shàng", "出现:chūxiàn", "了:le", "绿色:lǜsè", "消费:xiāofèi", "的:de", "全新:quánxīn", "发展:fāzhǎn", "趋势:qūshì", "。:."),
-        correctAnswer = "市场,上,出现,了,绿色,消费,的,全新,发展,趋势,。",
-        audioToSpeak = "市场上出现了绿色消费的全新发展趋势。"
-    ),
-
-    Exercise(
-        id = "u99_s1_p1_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u99_s1_p1_m10_1", "不够", "búgòu", "kurang memadai"),
-            MatchPairItem("u99_s1_p1_m10_2", "出现", "chūxiàn", "timbul / bermunculan"),
-            MatchPairItem("u99_s1_p1_m10_3", "变迁", "biànqiān", "perubahan zaman"),
-            MatchPairItem("u99_s1_p1_m10_4", "改革", "gǎigé", "reformasi")
-        )
+        targetTranslation = "Di depan belok ke kiri.",
+        targetHanzi = "前面 向 左 转。",
+        targetPinyin = "Qiánmiàn xiàng zuǒ zhuǎn.",
+        wordChips = listOf("前面:Qiánmiàn", "向:xiàng", "左:zuǒ", "转。:zhuǎn."),
+        correctAnswer = "前面,向,左,转。",
+        audioToSpeak = "前面向左转。"
     )
 )
 
@@ -152,29 +145,34 @@ val bab99Stage1Part2Exercises = listOf(
         id = "u99_s1_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "此",
-        targetPinyin = "cǐ",
-        targetTranslation = "ini",
-        correctAnswer = "ini",
-        audioToSpeak = "此",
+        targetHanzi = "改变",
+        targetPinyin = "gǎibiàn",
+        targetTranslation = "Berubah / mengubah",
+        correctAnswer = "Berubah / mengubah",
+        audioToSpeak = "改变",
         pictureOptions = listOf(
-            PictureOption("u99_s1_p2_opt1_1", "ini", "", R.drawable.art_pos_front, true),
-            PictureOption("u99_s1_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u99_s1_p2_opt1_3", "kereta api", "", R.drawable.art_trans_train, false),
-            PictureOption("u99_s1_p2_opt1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u99_s1_p2_opt1_1", "Berubah / mengubah", "", R.drawable.art_gram_future, true),
+            PictureOption("u99_s1_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u99_s1_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u99_s1_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
 
     Exercise(
         id = "u99_s1_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Oleh karena itu, kita harus terus belajar agar mampu beradaptasi dengan perubahan zaman.",
-        targetHanzi = "因 此 ， 我们 必须 持续 学习 适应 时代 变化 。",
-        targetPinyin = "Yīn cǐ , wǒmen bìxū chíxù xuéxí shìyìng shídài biànhuà .",
-        wordChips = listOf("因:Yīn", "此:cǐ", "，:,", "我们:wǒmen", "必须:bìxū", "持续:chíxù", "学习:xuéxí", "适应:shìyìng", "时代:shídài", "变化:biànhuà", "。:."),
-        correctAnswer = "因,此,，,我们,必须,持续,学习,适应,时代,变化,。",
-        audioToSpeak = "因此，我们必须持续学习适应时代变化。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "转",
+        targetPinyin = "zhuǎn",
+        targetTranslation = "Berbelok / beralih",
+        correctAnswer = "Berbelok / beralih",
+        audioToSpeak = "转",
+        pictureOptions = listOf(
+            PictureOption("u99_s1_p2_opt2_1", "Berbelok / beralih", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u99_s1_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u99_s1_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u99_s1_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+        )
     ),
 
     Exercise(
@@ -183,10 +181,9 @@ val bab99Stage1Part2Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u99_s1_p2_m3_1", "此", "cǐ", "ini"),
-            MatchPairItem("u99_s1_p2_m3_2", "从来", "cónglái", "sejak dulu / selalu"),
-            MatchPairItem("u99_s1_p2_m3_3", "创新", "chuàngxīn", "inovasi"),
-            MatchPairItem("u99_s1_p2_m3_4", "代替", "dàitì", "menggantikan")
+            MatchPairItem("u99_s1_p2_m3_1", "改", "gǎi", "Mengubah / merevisi"),
+            MatchPairItem("u99_s1_p2_m3_2", "改变", "gǎibiàn", "Berubah / mengubah"),
+            MatchPairItem("u99_s1_p2_m3_3", "转", "zhuǎn", "Berbelok / beralih")
         )
     ),
 
@@ -194,96 +191,85 @@ val bab99Stage1Part2Exercises = listOf(
         id = "u99_s1_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "ini",
-        sentenceWithBlank = "此 (________)",
-        targetHanzi = "此",
-        targetPinyin = "cǐ",
-        correctAnswer = "ci",
-        keyboardKeys = listOf("c", "i", "a", "e", "o", "u", "n", "g", "b", "d", "h", "s"),
-        audioToSpeak = "此"
+        targetTranslation = "Berubah / mengubah",
+        sentenceWithBlank = "改变 (________)",
+        targetHanzi = "改变",
+        targetPinyin = "gǎibiàn",
+        correctAnswer = "gaibian",
+        keyboardKeys = listOf("g", "a", "i", "b", "n", "e", "o", "u", "h", "s", "t", "l"),
+        audioToSpeak = "改变"
     ),
 
     Exercise(
         id = "u99_s1_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Kemajuan teknologi sejak dulu tidak pernah berhenti membawa kemudahan baru bagi manusia.",
-        targetHanzi = "科技 创新 的 脚步 从来 没有 停止 过 。",
-        targetPinyin = "Kējì chuàngxīn de jiǎobù cónglái méiyǒu tíngzhǐ guò .",
-        wordChips = listOf("科技:Kējì", "创新:chuàngxīn", "的:de", "脚步:jiǎobù", "从来:cónglái", "没有:méiyǒu", "停止:tíngzhǐ", "过:guò", "。:."),
-        correctAnswer = "科技,创新,的,脚步,从来,没有,停止,过,。",
-        illustrationRes = 0,
-        audioToSpeak = "科技创新的脚步从来没有停止过。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Berbelok / beralih",
+        sentenceWithBlank = "转 (________)",
+        targetHanzi = "转",
+        targetPinyin = "zhuǎn",
+        correctAnswer = "zhuan",
+        keyboardKeys = listOf("z", "h", "u", "a", "n", "e", "i", "o", "g", "s", "t", "l"),
+        audioToSpeak = "转"
     ),
 
     Exercise(
         id = "u99_s1_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "自 此 以后 ， 移动 支付 逐步 代替 了 传统 现金 。",
-        targetPinyin = "Zì cǐ yǐhòu , yídòng zhīfù zhúbù dàitì le chuántǒng xiànjīn .",
-        targetTranslation = "Sejak saat ini dan seterusnya, pembayaran seluler bertahap menggantikan uang tunai tradisional.",
-        correctAnswer = "Zì cǐ yǐhòu , yídòng zhīfù zhúbù dàitì le chuántǒng xiànjīn .\n自 此 以后 ， 移动 支付 逐步 代替 了 传统 现金 。",
+        targetHanzi = "这个 城市 改变 了 很多。",
+        targetPinyin = "Zhège chéngshì gǎibiàn le hěnduō.",
+        targetTranslation = "Kota ini telah berubah sangat banyak.",
+        correctAnswer = "Kota ini telah berubah sangat banyak.",
+        audioToSpeak = "这个城市改变了很多。",
         options = listOf(
-            "Zì cǐ yǐhòu , yídòng zhīfù zhúbù dàitì le chuántǒng xiànjīn .\n自 此 以后 ， 移动 支付 逐步 代替 了 传统 现金 。",
-            "Jīntiān tiānqì hěn lěng , qǐng duō chuān yì jiàn wàitào .\n今天 天气 很 冷 ， 请 多 穿 一 件 外套 。",
-            "Tā zhèngzài chúfáng lǐ gěi jiārén zuò wǎnfàn .\n他 正在 厨房 里 给 家人 做 晚饭 。"
-        ),
-        audioToSpeak = "自此以后，移动支付逐步代替了传统现金。"
+            "Kota ini telah berubah sangat banyak.",
+            "Silakan lanjutkan bicaranya.",
+            "Terima kasih semuanya telah datang lagi ke acara ini.",
+            "Istirahat lima menit, lalu kita lanjut belajar."
+        )
     ),
 
     Exercise(
         id = "u99_s1_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "从来",
-        targetPinyin = "cónglái",
-        targetTranslation = "sejak dulu / selalu",
-        correctAnswer = "sejak dulu / selalu",
-        audioToSpeak = "从来",
-        pictureOptions = listOf(
-            PictureOption("u99_s1_p2_opt7_1", "sejak dulu / selalu", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u99_s1_p2_opt7_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u99_s1_p2_opt7_3", "panas", "", R.drawable.art_weather_hot, false),
-            PictureOption("u99_s1_p2_opt7_4", "mobil", "", R.drawable.art_trans_car, false)
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "他 决定 改 掉 坏 习惯。",
+        targetPinyin = "Tā juédìng gǎi diào huài xíguàn.",
+        targetTranslation = "Dia memutuskan untuk mengubah kebiasaan buruknya.",
+        correctAnswer = "Dia memutuskan untuk mengubah kebiasaan buruknya.",
+        illustrationRes = 0,
+        audioToSpeak = "他决定改掉坏习惯。",
+        options = listOf(
+            "Dia memutuskan untuk mengubah kebiasaan buruknya.",
+            "Istirahat lima menit, lalu kita lanjut belajar.",
+            "Dia ingin menjadi guru.",
+            "Pada saat itu aku tidak di rumah."
         )
     ),
 
     Exercise(
         id = "u99_s1_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "sejak dulu / selalu",
-        sentenceWithBlank = "从来 (________)",
-        targetHanzi = "从来",
-        targetPinyin = "cónglái",
-        correctAnswer = "conglai",
-        keyboardKeys = listOf("c", "o", "n", "g", "l", "a", "i", "e", "u", "b", "d", "s"),
-        audioToSpeak = "从来"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Kota ini telah berubah sangat banyak.",
+        targetHanzi = "这个 城市 改变 了 很多。",
+        targetPinyin = "Zhège chéngshì gǎibiàn le hěnduō.",
+        wordChips = listOf("这个:Zhège", "城市:chéngshì", "改变:gǎibiàn", "了:le", "很多。:hěnduō."),
+        correctAnswer = "这个,城市,改变,了,很多。",
+        illustrationRes = 0,
+        audioToSpeak = "这个城市改变了很多。"
     ),
 
     Exercise(
         id = "u99_s1_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Kakek berkata ia tidak pernah membayangkan kota ini akan berubah semodern sekarang.",
-        targetHanzi = "爷爷 说 他 从来 没 想 过 家乡 会 如此 现代 。",
-        targetPinyin = "Yéye shuō tā cónglái méi xiǎng guò jiāxiāng huì rúcǐ xiàndài .",
-        wordChips = listOf("爷爷:Yéye", "说:shuō", "他:tā", "从来:cónglái", "没:méi", "想:xiǎng", "过:guò", "家乡:jiāxiāng", "会:huì", "如此:rúcǐ", "现代:xiàndài", "。:."),
-        correctAnswer = "爷爷,说,他,从来,没,想,过,家乡,会,如此,现代,。",
-        audioToSpeak = "爷爷说他从来没想过家乡会如此现代。"
-    ),
-
-    Exercise(
-        id = "u99_s1_p2_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u99_s1_p2_m10_1", "因此", "yīncǐ", "oleh sebab itu"),
-            MatchPairItem("u99_s1_p2_m10_2", "从来", "cónglái", "dari dulu"),
-            MatchPairItem("u99_s1_p2_m10_3", "逐步", "zhúbù", "secara bertahap"),
-            MatchPairItem("u99_s1_p2_m10_4", "支付", "zhīfù", "pembayaran")
-        )
+        targetTranslation = "Dia memutuskan untuk mengubah kebiasaan buruknya.",
+        targetHanzi = "他 决定 改 掉 坏 习惯。",
+        targetPinyin = "Tā juédìng gǎi diào huài xíguàn.",
+        wordChips = listOf("他:Tā", "决定:juédìng", "改:gǎi", "掉:diào", "坏:huài", "习惯。:xíguàn."),
+        correctAnswer = "他,决定,改,掉,坏,习惯。",
+        audioToSpeak = "他决定改掉坏习惯。"
     )
 )

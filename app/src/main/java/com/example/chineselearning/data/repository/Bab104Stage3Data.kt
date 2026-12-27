@@ -11,29 +11,34 @@ val bab104Stage3Part1Exercises = listOf(
         id = "u104_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "肯定",
-        targetPinyin = "kěndìng",
-        targetTranslation = "pasti / menegaskan",
-        correctAnswer = "pasti / menegaskan",
-        audioToSpeak = "肯定",
+        targetHanzi = "仅",
+        targetPinyin = "jǐn",
+        targetTranslation = "Hanya / semata-mata",
+        correctAnswer = "Hanya / semata-mata",
+        audioToSpeak = "仅",
         pictureOptions = listOf(
-            PictureOption("u104_s3_p1_opt1_1", "pasti / menegaskan", "", R.drawable.art_eval_trophy, true),
-            PictureOption("u104_s3_p1_opt1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u104_s3_p1_opt1_3", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u104_s3_p1_opt1_4", "piala", "", R.drawable.art_trophy_celebration, false)
+            PictureOption("u104_s3_p1_opt1_1", "Hanya / semata-mata", "", R.drawable.art_med_healthy, true),
+            PictureOption("u104_s3_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u104_s3_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u104_s3_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
 
     Exercise(
         id = "u104_s3_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Dengan persiapan matang seperti ini, kamu pasti akan lulus ujian HSK 4 dengan nilai bagus.",
-        targetHanzi = "准备 得 这么 充分 ， 你 肯定 能 顺利 通过 考试 。",
-        targetPinyin = "Zhǔnbèi de zhème chōngfèn , nǐ kěndìng néng shùnlì tōngguò kǎoshì .",
-        wordChips = listOf("准备:Zhǔnbèi", "得:de", "这么:zhème", "充分:chōngfèn", "，:,", "你:nǐ", "肯定:kěndìng", "能:néng", "顺利:shùnlì", "通过:tōngguò", "考试:kǎoshì", "。:."),
-        correctAnswer = "准备,得,这么,充分,，,你,肯定,能,顺利,通过,考试,。",
-        audioToSpeak = "准备得这么充分，你肯定能顺利通过考试。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "仅仅",
+        targetPinyin = "jǐnjǐn",
+        targetTranslation = "Semata-mata / hanya",
+        correctAnswer = "Semata-mata / hanya",
+        audioToSpeak = "仅仅",
+        pictureOptions = listOf(
+            PictureOption("u104_s3_p1_opt2_1", "Semata-mata / hanya", "", R.drawable.art_fam_home, true),
+            PictureOption("u104_s3_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u104_s3_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u104_s3_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+        )
     ),
 
     Exercise(
@@ -42,10 +47,9 @@ val bab104Stage3Part1Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u104_s3_p1_m3_1", "肯定", "kěndìng", "pasti / yakin"),
-            MatchPairItem("u104_s3_p1_m3_2", "恐怕", "kǒngpà", "khawatirnya / mungkin"),
-            MatchPairItem("u104_s3_p1_m3_3", "未必", "wèibì", "belum tentu"),
-            MatchPairItem("u104_s3_p1_m3_4", "大概", "dàgài", "barangkali / kira-kira")
+            MatchPairItem("u104_s3_p1_m3_1", "仅", "jǐn", "Hanya / semata-mata"),
+            MatchPairItem("u104_s3_p1_m3_2", "仅仅", "jǐnjǐn", "Semata-mata / hanya"),
+            MatchPairItem("u104_s3_p1_m3_3", "光", "guāng", "Hanya / cahaya")
         )
     ),
 
@@ -53,97 +57,86 @@ val bab104Stage3Part1Exercises = listOf(
         id = "u104_s3_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "pasti / menegaskan",
-        sentenceWithBlank = "肯定 (________)",
-        targetHanzi = "肯定",
-        targetPinyin = "kěndìng",
-        correctAnswer = "kending",
-        keyboardKeys = listOf("k", "e", "n", "d", "i", "g", "a", "o", "u", "b", "h", "s"),
-        audioToSpeak = "肯定"
+        targetTranslation = "Hanya / semata-mata",
+        sentenceWithBlank = "仅 (________)",
+        targetHanzi = "仅",
+        targetPinyin = "jǐn",
+        correctAnswer = "jin",
+        keyboardKeys = listOf("j", "i", "n", "a", "e", "o", "u", "g", "h", "s", "t", "l"),
+        audioToSpeak = "仅"
     ),
 
     Exercise(
         id = "u104_s3_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Melihat awan gelap di langit, khawatirnya sore ini akan turun hujan deras.",
-        targetHanzi = "天边 乌云 密布 ， 下午 恐怕 要 下 一 场 大雨 。",
-        targetPinyin = "Tiānbiān wūyún mìbù , xiàwǔ kǒngpà yào xià yì chǎng dàyǔ .",
-        wordChips = listOf("天边:Tiānbiān", "乌云:wūyún", "密布:mìbù", "，:,", "下午:xiàwǔ", "恐怕:kǒngpà", "要:yào", "下:xià", "一:yì", "场:chǎng", "大雨:dàyǔ", "。:."),
-        correctAnswer = "天边,乌云,密布,，,下午,恐怕,要,下,一,场,大雨,。",
-        illustrationRes = 0,
-        audioToSpeak = "天边乌云密布，下午恐怕要下一场大雨。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Semata-mata / hanya",
+        sentenceWithBlank = "仅仅 (________)",
+        targetHanzi = "仅仅",
+        targetPinyin = "jǐnjǐn",
+        correctAnswer = "jinjin",
+        keyboardKeys = listOf("j", "i", "n", "a", "e", "o", "u", "g", "h", "s", "t", "l"),
+        audioToSpeak = "仅仅"
     ),
 
     Exercise(
         id = "u104_s3_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "专家 充分 肯定 了 团队 在 科研 中 的 辛勤 努力 。",
-        targetPinyin = "Zhuānjiā chōngfèn kěndìng le tuánduì zài kēyán zhōng de xīnqín nǔlì .",
-        targetTranslation = "Para ahli memberikan pengakuan penuh atas kerja keras tim dalam riset ilmiah.",
-        correctAnswer = "Zhuānjiā chōngfèn kěndìng le tuánduì zài kēyán zhōng de xīnqín nǔlì .\n专家 充分 肯定 了 团队 在 科研 中 的 辛勤 努力 。",
+        targetHanzi = "仅 剩 五 分钟 了。",
+        targetPinyin = "Jǐn shèng wǔ fēnzhōng le.",
+        targetTranslation = "Hanya tersisa lima menit lagi.",
+        correctAnswer = "Hanya tersisa lima menit lagi.",
+        audioToSpeak = "仅剩五分钟了。",
         options = listOf(
-            "Zhuānjiā chōngfèn kěndìng le tuánduì zài kēyán zhōng de xīnqín nǔlì .\n专家 充分 肯定 了 团队 在 科研 中 的 辛勤 努力 。",
-            "Gēge měitiān xiàwǔ dōu zài cāochǎng tī zúqiú .\n哥哥 每天 下午 都 在 操场 踢 足球 。",
-            "Wǒmen zuò huǒchē qù le yí ge hǎibiān chéngshì .\n我们 坐 火车 去 了 一 个 海边 城市 。"
-        ),
-        audioToSpeak = "专家充分肯定了团队在科研中的辛勤努力。"
+            "Hanya tersisa lima menit lagi.",
+            "Jalan sangat licin, aku hampir saja terjatuh.",
+            "Jangan hanya bicara, harus dikerjakan.",
+            "Aku baru belajar selama dua bulan saja."
+        )
     ),
 
     Exercise(
         id = "u104_s3_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "恐怕",
-        targetPinyin = "kǒngpà",
-        targetTranslation = "khawatirnya / barangkali",
-        correctAnswer = "khawatirnya / barangkali",
-        audioToSpeak = "恐怕",
-        pictureOptions = listOf(
-            PictureOption("u104_s3_p1_opt7_1", "khawatirnya / barangkali", "", R.drawable.art_log_question, true),
-            PictureOption("u104_s3_p1_opt7_2", "hidung", "", R.drawable.art_body_nose, false),
-            PictureOption("u104_s3_p1_opt7_3", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u104_s3_p1_opt7_4", "stasiun", "", R.drawable.art_trans_train_station, false)
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "别 光 说， 要 做。",
+        targetPinyin = "Bié guāng shuō, yào zuò.",
+        targetTranslation = "Jangan hanya bicara, harus dikerjakan.",
+        correctAnswer = "Jangan hanya bicara, harus dikerjakan.",
+        illustrationRes = 0,
+        audioToSpeak = "别光说，要做。",
+        options = listOf(
+            "Jangan hanya bicara, harus dikerjakan.",
+            "Aku sangat berterima kasih padamu.",
+            "Aku sepenuhnya setuju dengan pendapatmu.",
+            "Seluruh teman sekelas menyukainya."
         )
     ),
 
     Exercise(
         id = "u104_s3_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "khawatirnya / barangkali",
-        sentenceWithBlank = "恐怕 (________)",
-        targetHanzi = "恐怕",
-        targetPinyin = "kǒngpà",
-        correctAnswer = "kongpa",
-        keyboardKeys = listOf("k", "o", "n", "g", "p", "a", "e", "i", "u", "b", "d", "s"),
-        audioToSpeak = "恐怕"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Hanya tersisa lima menit lagi.",
+        targetHanzi = "仅 剩 五 分钟 了。",
+        targetPinyin = "Jǐn shèng wǔ fēnzhōng le.",
+        wordChips = listOf("仅:Jǐn", "剩:shèng", "五:wǔ", "分钟:fēnzhōng", "了。:le."),
+        correctAnswer = "仅,剩,五,分钟,了。",
+        illustrationRes = 0,
+        audioToSpeak = "仅剩五分钟了。"
     ),
 
     Exercise(
         id = "u104_s3_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Waktu tinggal sepuluh menit, khawatirnya kita tidak sempat mampir ke toko buku.",
-        targetHanzi = "时间 只 剩 十分钟 ， 恐怕 来不及 去 书店 了 。",
-        targetPinyin = "Shíjiān zhǐ shèng shífēnzhōng , kǒngpà láibují qù shūdiàn le .",
-        wordChips = listOf("时间:Shíjiān", "只:zhǐ", "剩:shèng", "十分钟:shífēnzhōng", "，:,", "恐怕:kǒngpà", "来不及:láibují", "去:qù", "书店:shūdiàn", "了:le", "。:."),
-        correctAnswer = "时间,只,剩,十分钟,，,恐怕,来不及,去,书店,了,。",
-        audioToSpeak = "时间只剩十分钟，恐怕来不及去书店了。"
-    ),
-
-    Exercise(
-        id = "u104_s3_p1_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u104_s3_p1_m10_1", "肯定", "kěndìng", "mengapresiasi / pasti"),
-            MatchPairItem("u104_s3_p1_m10_2", "恐怕", "kǒngpà", "jangan-jangan"),
-            MatchPairItem("u104_s3_p1_m10_3", "辛勤", "xīnqín", "tekun bekerja keras"),
-            MatchPairItem("u104_s3_p1_m10_4", "顺利", "shùnlì", "berjalan mulus")
-        )
+        targetTranslation = "Jangan hanya bicara, harus dikerjakan.",
+        targetHanzi = "别 光 说， 要 做。",
+        targetPinyin = "Bié guāng shuō, yào zuò.",
+        wordChips = listOf("别:Bié", "光:guāng", "说，:shuō,", "要:yào", "做。:zuò."),
+        correctAnswer = "别,光,说，,要,做。",
+        audioToSpeak = "别光说，要做。"
     )
 )
 
@@ -152,29 +145,34 @@ val bab104Stage3Part2Exercises = listOf(
         id = "u104_s3_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "全",
-        targetPinyin = "quán",
-        targetTranslation = "seluruhnya / lengkap",
-        correctAnswer = "seluruhnya / lengkap",
-        audioToSpeak = "全",
+        targetHanzi = "仅仅",
+        targetPinyin = "jǐnjǐn",
+        targetTranslation = "Semata-mata / hanya",
+        correctAnswer = "Semata-mata / hanya",
+        audioToSpeak = "仅仅",
         pictureOptions = listOf(
-            PictureOption("u104_s3_p2_opt1_1", "seluruhnya / lengkap", "", R.drawable.art_edu_classroom, true),
-            PictureOption("u104_s3_p2_opt1_2", "rambut", "", R.drawable.art_body_hair, false),
-            PictureOption("u104_s3_p2_opt1_3", "mantel", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u104_s3_p2_opt1_4", "kamar", "", R.drawable.art_fam_room, false)
+            PictureOption("u104_s3_p2_opt1_1", "Semata-mata / hanya", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u104_s3_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u104_s3_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u104_s3_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
 
     Exercise(
         id = "u104_s3_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Keberhasilan konser amal ini sepenuhnya berkat dukungan tulus seluruh sukarelawan.",
-        targetHanzi = "音乐会 的 成功 全 靠 全体 志愿者 的 默默 付出 。",
-        targetPinyin = "Yīnyuèhuì de chénggōng quán kào quántǐ zhìyuànzhě de mòmò fùchū .",
-        wordChips = listOf("音乐会:Yīnyuèhuì", "的:de", "成功:chénggōng", "全:quán", "靠:kào", "全体:quántǐ", "志愿者:zhìyuànzhě", "的:de", "默默:mòmò", "付出:fùchū", "。:."),
-        correctAnswer = "音乐会,的,成功,全,靠,全体,志愿者,的,默默,付出,。",
-        audioToSpeak = "音乐会的成功全靠全体志愿者的默默付出。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "光",
+        targetPinyin = "guāng",
+        targetTranslation = "Hanya / cahaya",
+        correctAnswer = "Hanya / cahaya",
+        audioToSpeak = "光",
+        pictureOptions = listOf(
+            PictureOption("u104_s3_p2_opt2_1", "Hanya / cahaya", "", R.drawable.art_edu_study, true),
+            PictureOption("u104_s3_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u104_s3_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u104_s3_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
     ),
 
     Exercise(
@@ -183,10 +181,9 @@ val bab104Stage3Part2Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u104_s3_p2_m3_1", "全", "quán", "seluruhnya / total"),
-            MatchPairItem("u104_s3_p2_m3_2", "确实", "quèshí", "memang / sungguh"),
-            MatchPairItem("u104_s3_p2_m3_3", "果然", "guǒrán", "sesuai dugaan"),
-            MatchPairItem("u104_s3_p2_m3_4", "总之", "zǒngzhī", "singkatnya")
+            MatchPairItem("u104_s3_p2_m3_1", "仅", "jǐn", "Hanya / semata-mata"),
+            MatchPairItem("u104_s3_p2_m3_2", "仅仅", "jǐnjǐn", "Semata-mata / hanya"),
+            MatchPairItem("u104_s3_p2_m3_3", "光", "guāng", "Hanya / cahaya")
         )
     ),
 
@@ -194,96 +191,85 @@ val bab104Stage3Part2Exercises = listOf(
         id = "u104_s3_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "seluruhnya / lengkap",
-        sentenceWithBlank = "全 (________)",
-        targetHanzi = "全",
-        targetPinyin = "quán",
-        correctAnswer = "quan",
-        keyboardKeys = listOf("q", "u", "a", "n", "e", "i", "o", "g", "b", "d", "h", "s"),
-        audioToSpeak = "全"
+        targetTranslation = "Semata-mata / hanya",
+        sentenceWithBlank = "仅仅 (________)",
+        targetHanzi = "仅仅",
+        targetPinyin = "jǐnjǐn",
+        correctAnswer = "jinjin",
+        keyboardKeys = listOf("j", "i", "n", "a", "e", "o", "u", "g", "h", "s", "t", "l"),
+        audioToSpeak = "仅仅"
     ),
 
     Exercise(
         id = "u104_s3_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Metode belajar baru yang diperkenalkan guru itu memang sangat membantu meningkatkan hafalan.",
-        targetHanzi = "老师 推荐 的 学习 方法 确实 非常 实用 有效 。",
-        targetPinyin = "Lǎoshī tuījiàn de xuéxí fāngfǎ quèshí fēicháng shíyòng yǒuxiào .",
-        wordChips = listOf("老师:Lǎoshī", "推荐:tuījiàn", "的:de", "学习:xuéxí", "方法:fāngfǎ", "确实:quèshí", "非常:fēicháng", "实用:shíyòng", "有效:yǒuxiào", "。:."),
-        correctAnswer = "老师,推荐,的,学习,方法,确实,非常,实用,有效,。",
-        illustrationRes = 0,
-        audioToSpeak = "老师推荐的学习方法确实非常实用有效。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Hanya / cahaya",
+        sentenceWithBlank = "光 (________)",
+        targetHanzi = "光",
+        targetPinyin = "guāng",
+        correctAnswer = "guang",
+        keyboardKeys = listOf("g", "u", "a", "n", "e", "i", "o", "h", "s", "t", "l", "m"),
+        audioToSpeak = "光"
     ),
 
     Exercise(
         id = "u104_s3_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "这 本 词典 收录 的 例句 非常 全 ， 查 起来 很 方便 。",
-        targetPinyin = "Zhè běn cídiǎn shōulù de lìjù fēicháng quán , chá qǐlái hěn fāngbiàn .",
-        targetTranslation = "Contoh kalimat dalam kamus ini sangat lengkap sehingga praktis sekali untuk dicari.",
-        correctAnswer = "Zhè běn cídiǎn shōulù de lìjù fēicháng quán , chá qǐlái hěn fāngbiàn .\n这 本 词典 收录 的 例句 非常 全 ， 查 起来 很 方便 。",
+        targetHanzi = "我 仅仅 学 了 两 个月。",
+        targetPinyin = "Wǒ jǐnjǐn xué le liǎng gèyuè.",
+        targetTranslation = "Aku baru belajar selama dua bulan saja.",
+        correctAnswer = "Aku baru belajar selama dua bulan saja.",
+        audioToSpeak = "我仅仅学了两个月。",
         options = listOf(
-            "Zhè běn cídiǎn shōulù de lìjù fēicháng quán , chá qǐlái hěn fāngbiàn .\n这 本 词典 收录 的 例句 非常 全 ， 查 起来 很 方便 。",
-            "Māma gāngcái qù cài shìchǎng mǎi le xīnxiān shūcài .\n妈妈 刚才 去 菜 市场 买 了 新鲜 蔬菜 。",
-            "Tā jīntiān yīnwèi gǎnmào zài jiā xiūxi le yì tiān .\n他 今天 因为 感冒 在 家 休息 了 一 天 。"
-        ),
-        audioToSpeak = "这本词典收录的例句非常全，查起来很方便。"
+            "Aku baru belajar selama dua bulan saja.",
+            "Hanya tersisa lima menit lagi.",
+            "Jangan hanya bicara, harus dikerjakan.",
+            "Jangan hanya bermain, harus belajar juga."
+        )
     ),
 
     Exercise(
         id = "u104_s3_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "确实",
-        targetPinyin = "quèshí",
-        targetTranslation = "memang / sungguh",
-        correctAnswer = "memang / sungguh",
-        audioToSpeak = "确实",
-        pictureOptions = listOf(
-            PictureOption("u104_s3_p2_opt7_1", "memang / sungguh", "", R.drawable.art_trophy_celebration, true),
-            PictureOption("u104_s3_p2_opt7_2", "kakek", "", R.drawable.art_fam_grandfather, false),
-            PictureOption("u104_s3_p2_opt7_3", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u104_s3_p2_opt7_4", "uang", "", R.drawable.art_yuan_currency, false)
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "别 光 玩， 还 要 学习。",
+        targetPinyin = "Bié guāng wán, hái yào xuéxí.",
+        targetTranslation = "Jangan hanya bermain, harus belajar juga.",
+        correctAnswer = "Jangan hanya bermain, harus belajar juga.",
+        illustrationRes = 0,
+        audioToSpeak = "别光玩，还要学习。",
+        options = listOf(
+            "Jangan hanya bermain, harus belajar juga.",
+            "Aku sepenuhnya setuju dengan pendapatmu.",
+            "Seluruh teman sekelas menyukainya.",
+            "Masakan hari ini sudah kuhabiskan seluruhnya."
         )
     ),
 
     Exercise(
         id = "u104_s3_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "memang / sungguh",
-        sentenceWithBlank = "确实 (________)",
-        targetHanzi = "确实",
-        targetPinyin = "quèshí",
-        correctAnswer = "queshi",
-        keyboardKeys = listOf("q", "u", "e", "s", "h", "i", "a", "o", "n", "g", "b", "d"),
-        audioToSpeak = "确实"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Aku baru belajar selama dua bulan saja.",
+        targetHanzi = "我 仅仅 学 了 两 个月。",
+        targetPinyin = "Wǒ jǐnjǐn xué le liǎng gèyuè.",
+        wordChips = listOf("我:Wǒ", "仅仅:jǐnjǐn", "学:xué", "了:le", "两:liǎng", "个月。:gèyuè."),
+        correctAnswer = "我,仅仅,学,了,两,个月。",
+        illustrationRes = 0,
+        audioToSpeak = "我仅仅学了两个月。"
     ),
 
     Exercise(
         id = "u104_s3_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Setelah mencobanya sendiri, restoran masakan tradisional ini memang luar biasa lezat.",
-        targetHanzi = "亲自 品尝 过后 ， 这家 老字号 的 菜品 确实 名不虚传 。",
-        targetPinyin = "Qīnzì pǐncháng guòhòu , zhèjiā lǎozìhào de càipǐn quèshí míngbùxūchuán .",
-        wordChips = listOf("亲自:Qīnzì", "品尝:pǐncháng", "过后:guòhòu", "，:,", "这家:zhèjiā", "老字号:lǎozìhào", "的:de", "菜品:càipǐn", "确实:quèshí", "名不虚传:míngbùxūchuán", "。:."),
-        correctAnswer = "亲自,品尝,过后,，,这家,老字号,的,菜品,确实,名不虚传,。",
-        audioToSpeak = "亲自品尝过后，这家老字号的菜品确实名不虚传。"
-    ),
-
-    Exercise(
-        id = "u104_s3_p2_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u104_s3_p2_m10_1", "全", "quán", "sepenuhnya / komplit"),
-            MatchPairItem("u104_s3_p2_m10_2", "确实", "quèshí", "benar-benar"),
-            MatchPairItem("u104_s3_p2_m10_3", "例句", "lìjù", "contoh kalimat"),
-            MatchPairItem("u104_s3_p2_m10_4", "推荐", "tuījiàn", "merekomendasikan")
-        )
+        targetTranslation = "Jangan hanya bermain, harus belajar juga.",
+        targetHanzi = "别 光 玩， 还 要 学习。",
+        targetPinyin = "Bié guāng wán, hái yào xuéxí.",
+        wordChips = listOf("别:Bié", "光:guāng", "玩，:wán,", "还:hái", "要:yào", "学习。:xuéxí."),
+        correctAnswer = "别,光,玩，,还,要,学习。",
+        audioToSpeak = "别光玩，还要学习。"
     )
 )

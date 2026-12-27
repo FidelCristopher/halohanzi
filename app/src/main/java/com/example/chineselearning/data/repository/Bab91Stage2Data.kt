@@ -11,29 +11,34 @@ val bab91Stage2Part1Exercises = listOf(
         id = "u91_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "钢琴",
-        targetPinyin = "gāngqín",
-        targetTranslation = "piano",
-        correctAnswer = "piano",
-        audioToSpeak = "钢琴",
+        targetHanzi = "演",
+        targetPinyin = "yǎn",
+        targetTranslation = "Berakting / memerankan",
+        correctAnswer = "Berakting / memerankan",
+        audioToSpeak = "演",
         pictureOptions = listOf(
-            PictureOption("u91_s2_p1_opt1_1", "piano", "", R.drawable.art_digi_music_sing, true),
-            PictureOption("u91_s2_p1_opt1_2", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u91_s2_p1_opt1_3", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u91_s2_p1_opt1_4", "renang", "", R.drawable.art_sport_swim, false)
+            PictureOption("u91_s2_p1_opt1_1", "Berakting / memerankan", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u91_s2_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u91_s2_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u91_s2_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
 
     Exercise(
         id = "u91_s2_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Adik perempuan sangat menyukai musik dan berlatih piano setiap hari.",
-        targetHanzi = "妹妹 对 音乐 充满 兴趣 ， 每天 练习 弹 钢琴 。",
-        targetPinyin = "Mèimei duì yīnyuè chōngmǎn xìngqù , měitiān liànxí tán gāngqín .",
-        wordChips = listOf("妹妹:Mèimei", "对:duì", "音乐:yīnyuè", "充满:chōngmǎn", "兴趣:xìngqù", "，:,", "每天:měitiān", "练习:liànxí", "弹:tán", "钢琴:gāngqín", "。:."),
-        correctAnswer = "妹妹,对,音乐,充满,兴趣,，,每天,练习,弹,钢琴,。",
-        audioToSpeak = "妹妹对音乐充满兴趣，每天练习弹钢琴。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "演出",
+        targetPinyin = "yǎnchū",
+        targetTranslation = "Pertunjukan / pementasan",
+        correctAnswer = "Pertunjukan / pementasan",
+        audioToSpeak = "演出",
+        pictureOptions = listOf(
+            PictureOption("u91_s2_p1_opt2_1", "Pertunjukan / pementasan", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u91_s2_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u91_s2_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u91_s2_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
     ),
 
     Exercise(
@@ -42,10 +47,9 @@ val bab91Stage2Part1Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u91_s2_p1_m3_1", "钢琴", "gāngqín", "piano"),
-            MatchPairItem("u91_s2_p1_m3_2", "歌声", "gēshēng", "suara nyanyian"),
-            MatchPairItem("u91_s2_p1_m3_3", "演奏", "yǎnzòu", "memainkan musik"),
-            MatchPairItem("u91_s2_p1_m3_4", "首", "shǒu", "satuan lagu")
+            MatchPairItem("u91_s2_p1_m3_1", "演", "yǎn", "Berakting / memerankan"),
+            MatchPairItem("u91_s2_p1_m3_2", "演出", "yǎnchū", "Pertunjukan / pementasan"),
+            MatchPairItem("u91_s2_p1_m3_3", "演唱", "yǎnchàng", "Tampil menyanyi")
         )
     ),
 
@@ -53,97 +57,86 @@ val bab91Stage2Part1Exercises = listOf(
         id = "u91_s2_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "piano",
-        sentenceWithBlank = "钢琴 (________)",
-        targetHanzi = "钢琴",
-        targetPinyin = "gāngqín",
-        correctAnswer = "gangqin",
-        keyboardKeys = listOf("g", "a", "n", "q", "i", "e", "o", "u", "b", "c", "d", "h"),
-        audioToSpeak = "钢琴"
+        targetTranslation = "Berakting / memerankan",
+        sentenceWithBlank = "演 (________)",
+        targetHanzi = "演",
+        targetPinyin = "yǎn",
+        correctAnswer = "yan",
+        keyboardKeys = listOf("y", "a", "n", "e", "i", "o", "u", "g", "h", "s", "t", "l"),
+        audioToSpeak = "演"
     ),
 
     Exercise(
         id = "u91_s2_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Suara nyanyiannya merdu dan jernih, sangat disukai oleh para pendengar.",
-        targetHanzi = "她 的 歌声 优美 动听 ， 深受 听众 喜爱 。",
-        targetPinyin = "Tā de gēshēng yōuměi dòngtīng , shēnshòu tīngzhòng xǐ’ài .",
-        wordChips = listOf("她:Tā", "的:de", "歌声:gēshēng", "优美:yōuměi", "动听:dòngtīng", "，:,", "深受:shēnshòu", "听众:tīngzhòng", "喜爱:xǐ’ài", "。:."),
-        correctAnswer = "她,的,歌声,优美,动听,，,深受,听众,喜爱,。",
-        illustrationRes = 0,
-        audioToSpeak = "她的歌声优美动听，深受听众喜爱。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Pertunjukan / pementasan",
+        sentenceWithBlank = "演出 (________)",
+        targetHanzi = "演出",
+        targetPinyin = "yǎnchū",
+        correctAnswer = "yanchu",
+        keyboardKeys = listOf("y", "a", "n", "c", "h", "u", "e", "i", "o", "g", "s", "t"),
+        audioToSpeak = "演出"
     ),
 
     Exercise(
         id = "u91_s2_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "舞台 上 传来 悠扬 的 钢琴 声 和 美妙 的 歌声 。",
-        targetPinyin = "Wǔtái shàng chuánlái yōuyáng de gāngqín shēng hé měimiào de gēshēng .",
-        targetTranslation = "Dari atas panggung terdengar alunan piano yang merdu dan suara nyanyian indah.",
-        correctAnswer = "Wǔtái shàng chuánlái yōuyáng de gāngqín shēng hé měimiào de gēshēng .\n舞台 上 传来 悠扬 的 钢琴 声 和 美妙 的 歌声 。",
+        targetHanzi = "她 演 得 很 好。",
+        targetPinyin = "Tā yǎn de hěn hǎo.",
+        targetTranslation = "Dia berakting dengan sangat baik.",
+        correctAnswer = "Dia berakting dengan sangat baik.",
+        audioToSpeak = "她演得很好。",
         options = listOf(
-            "Wǔtái shàng chuánlái yōuyáng de gāngqín shēng hé měimiào de gēshēng .\n舞台 上 传来 悠扬 的 钢琴 声 和 美妙 的 歌声 。",
-            "Zhè běn lìshǐ shū jièshào le gǔdài de jiànzhù yìshù .\n这 本 历史 书 介绍 了 古代 的 建筑 艺术 。",
-            "Wǒ zài túshūguǎn jiè le sān běn hànyǔ yuèdú kèběn .\n我 在 图书馆 借 了 三 本 汉语 阅读 课本 。"
-        ),
-        audioToSpeak = "舞台上传来悠扬的钢琴声和美妙的歌声。"
+            "Dia berakting dengan sangat baik.",
+            "Kakak laki-laki tampil menyanyi lagu baru di sana.",
+            "Pertunjukan hari ini sungguh luar biasa!",
+            "Adik perempuan sedang belajar piano."
+        )
     ),
 
     Exercise(
         id = "u91_s2_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "歌声",
-        targetPinyin = "gēshēng",
-        targetTranslation = "suara nyanyian",
-        correctAnswer = "suara nyanyian",
-        audioToSpeak = "歌声",
-        pictureOptions = listOf(
-            PictureOption("u91_s2_p1_opt7_1", "suara nyanyian", "", R.drawable.art_body_ear, true),
-            PictureOption("u91_s2_p1_opt7_2", "berlari", "", R.drawable.art_sport_running, false),
-            PictureOption("u91_s2_p1_opt7_3", "melukis", "", R.drawable.art_hobby_painting, false),
-            PictureOption("u91_s2_p1_opt7_4", "tidur", "", R.drawable.art_action_sleep, false)
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "晚上 有 演出。",
+        targetPinyin = "Wǎnshang yǒu yǎnchū.",
+        targetTranslation = "Malam ini ada pertunjukan.",
+        correctAnswer = "Malam ini ada pertunjukan.",
+        illustrationRes = 0,
+        audioToSpeak = "晚上有演出。",
+        options = listOf(
+            "Malam ini ada pertunjukan.",
+            "Suara nyanyiannya sangat merdu.",
+            "Di dalam kamar ada sebuah alat musik petik.",
+            "Semua orang menyukai suara nyanyiannya."
         )
     ),
 
     Exercise(
         id = "u91_s2_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "suara nyanyian",
-        sentenceWithBlank = "歌声 (________)",
-        targetHanzi = "歌声",
-        targetPinyin = "gēshēng",
-        correctAnswer = "gesheng",
-        keyboardKeys = listOf("g", "e", "s", "h", "n", "a", "i", "o", "u", "b", "c", "d"),
-        audioToSpeak = "歌声"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Dia berakting dengan sangat baik.",
+        targetHanzi = "她 演 得 很 好。",
+        targetPinyin = "Tā yǎn de hěn hǎo.",
+        wordChips = listOf("她:Tā", "演:yǎn", "得:de", "很:hěn", "好。:hǎo."),
+        correctAnswer = "她,演,得,很,好。",
+        illustrationRes = 0,
+        audioToSpeak = "她演得很好。"
     ),
 
     Exercise(
         id = "u91_s2_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Di ruang tamu rumah kami diletakkan sebuah piano hitam.",
-        targetHanzi = "我们 家 客厅 里 摆 着 一 架 黑色 钢琴 。",
-        targetPinyin = "Wǒmen jiā kètīng lǐ bǎi zhe yí jià hēisè gāngqín .",
-        wordChips = listOf("我们:Wǒmen", "家:jiā", "客厅:kètīng", "里:lǐ", "摆:bǎi", "着:zhe", "一:yí", "架:jià", "黑色:hēisè", "钢琴:gāngqín", "。:."),
-        correctAnswer = "我们,家,客厅,里,摆,着,一,架,黑色,钢琴,。",
-        audioToSpeak = "我们家客厅里摆着一架黑色钢琴。"
-    ),
-
-    Exercise(
-        id = "u91_s2_p1_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u91_s2_p1_m10_1", "钢琴", "gāngqín", "alat musik piano"),
-            MatchPairItem("u91_s2_p1_m10_2", "歌声", "gēshēng", "alunan vokal"),
-            MatchPairItem("u91_s2_p1_m10_3", "动听", "dòngtīng", "merdu didengar"),
-            MatchPairItem("u91_s2_p1_m10_4", "舞台", "wǔtái", "panggung pentas")
-        )
+        targetTranslation = "Malam ini ada pertunjukan.",
+        targetHanzi = "晚上 有 演出。",
+        targetPinyin = "Wǎnshang yǒu yǎnchū.",
+        wordChips = listOf("晚上:Wǎnshang", "有:yǒu", "演出。:yǎnchū."),
+        correctAnswer = "晚上,有,演出。",
+        audioToSpeak = "晚上有演出。"
     )
 )
 
@@ -152,29 +145,34 @@ val bab91Stage2Part2Exercises = listOf(
         id = "u91_s2_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "话剧",
-        targetPinyin = "huàjù",
-        targetTranslation = "drama panggung",
-        correctAnswer = "drama panggung",
-        audioToSpeak = "话剧",
+        targetHanzi = "演出",
+        targetPinyin = "yǎnchū",
+        targetTranslation = "Pertunjukan / pementasan",
+        correctAnswer = "Pertunjukan / pementasan",
+        audioToSpeak = "演出",
         pictureOptions = listOf(
-            PictureOption("u91_s2_p2_opt1_1", "drama panggung", "", R.drawable.art_two_friends, true),
-            PictureOption("u91_s2_p2_opt1_2", "mie", "", R.drawable.art_food_noodles, false),
-            PictureOption("u91_s2_p2_opt1_3", "nenek", "", R.drawable.art_fam_grandmother, false),
-            PictureOption("u91_s2_p2_opt1_4", "sepatu", "", R.drawable.art_cloth_shoes, false)
+            PictureOption("u91_s2_p2_opt1_1", "Pertunjukan / pementasan", "", R.drawable.art_digi_internet, true),
+            PictureOption("u91_s2_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u91_s2_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u91_s2_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
 
     Exercise(
         id = "u91_s2_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Akhir pekan ini saya dan teman pergi menonton pertunjukan drama panggung klasik.",
-        targetHanzi = "周末 我 和 朋友 去 看 了 一 场 经典 话剧 。",
-        targetPinyin = "Zhōumò wǒ hé péngyou qù kàn le yì chǎng jīngdiǎn huàjù .",
-        wordChips = listOf("周末:Zhōumò", "我:wǒ", "和:hé", "朋友:péngyou", "去:qù", "看:kàn", "了:le", "一:yì", "场:chǎng", "经典:jīngdiǎn", "话剧:huàjù", "。:."),
-        correctAnswer = "周末,我,和,朋友,去,看,了,一,场,经典,话剧,。",
-        audioToSpeak = "周末我和朋友去看了一场经典话剧。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "演唱",
+        targetPinyin = "yǎnchàng",
+        targetTranslation = "Tampil menyanyi",
+        correctAnswer = "Tampil menyanyi",
+        audioToSpeak = "演唱",
+        pictureOptions = listOf(
+            PictureOption("u91_s2_p2_opt2_1", "Tampil menyanyi", "", R.drawable.art_digi_camera, true),
+            PictureOption("u91_s2_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u91_s2_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u91_s2_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
     ),
 
     Exercise(
@@ -183,10 +181,9 @@ val bab91Stage2Part2Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u91_s2_p2_m3_1", "话剧", "huàjù", "drama panggung"),
-            MatchPairItem("u91_s2_p2_m3_2", "京剧", "jīngjù", "opera Peking"),
-            MatchPairItem("u91_s2_p2_m3_3", "场", "chǎng", "satuan pertunjukan"),
-            MatchPairItem("u91_s2_p2_m3_4", "国粹", "guócuì", "warisan budaya")
+            MatchPairItem("u91_s2_p2_m3_1", "演", "yǎn", "Berakting / memerankan"),
+            MatchPairItem("u91_s2_p2_m3_2", "演出", "yǎnchū", "Pertunjukan / pementasan"),
+            MatchPairItem("u91_s2_p2_m3_3", "演唱", "yǎnchàng", "Tampil menyanyi")
         )
     ),
 
@@ -194,96 +191,85 @@ val bab91Stage2Part2Exercises = listOf(
         id = "u91_s2_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "drama panggung",
-        sentenceWithBlank = "话剧 (________)",
-        targetHanzi = "话剧",
-        targetPinyin = "huàjù",
-        correctAnswer = "huaju",
-        keyboardKeys = listOf("h", "u", "a", "j", "e", "i", "o", "n", "g", "b", "c", "d"),
-        audioToSpeak = "话剧"
+        targetTranslation = "Pertunjukan / pementasan",
+        sentenceWithBlank = "演出 (________)",
+        targetHanzi = "演出",
+        targetPinyin = "yǎnchū",
+        correctAnswer = "yanchu",
+        keyboardKeys = listOf("y", "a", "n", "c", "h", "u", "e", "i", "o", "g", "s", "t"),
+        audioToSpeak = "演出"
     ),
 
     Exercise(
         id = "u91_s2_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Opera Peking adalah seni pertunjukan tradisional Tiongkok yang penuh pesona.",
-        targetHanzi = "京剧 是 中国 传统 艺术 ， 具有 独特 魅力 。",
-        targetPinyin = "Jīngjù shì Zhōngguó chuántǒng yìshù , jùyǒu dútè mèilì .",
-        wordChips = listOf("京剧:Jīngjù", "是:shì", "中国:Zhōngguó", "传统:chuántǒng", "艺术:yìshù", "，:,", "具有:jùyǒu", "独特:dútè", "魅力:mèilì", "。:."),
-        correctAnswer = "京剧,是,中国,传统,艺术,，,具有,独特,魅力,。",
-        illustrationRes = 0,
-        audioToSpeak = "京剧是中国传统艺术，具有独特魅力。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Tampil menyanyi",
+        sentenceWithBlank = "演唱 (________)",
+        targetHanzi = "演唱",
+        targetPinyin = "yǎnchàng",
+        correctAnswer = "yanchang",
+        keyboardKeys = listOf("y", "a", "n", "c", "h", "g", "e", "i", "o", "u", "s", "t"),
+        audioToSpeak = "演唱"
     ),
 
     Exercise(
         id = "u91_s2_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "爷爷 非常 喜欢 听 京剧 ， 常常 跟着 哼唱 几 段 。",
-        targetPinyin = "Yéye fēicháng xǐhuan tīng jīngjù , chángcháng gēnzhe hēngchàng jǐ duàn .",
-        targetTranslation = "Kakek sangat suka mendengarkan opera Peking dan sering ikut bersenandung beberapa bagian.",
-        correctAnswer = "Yéye fēicháng xǐhuan tīng jīngjù , chángcháng gēnzhe hēngchàng jǐ duàn .\n爷爷 非常 喜欢 听 京剧 ， 常常 跟着 哼唱 几 段 。",
+        targetHanzi = "哥哥 在 那里 演唱 新 歌。",
+        targetPinyin = "Gēge zài nàli yǎnchàng xīn gē.",
+        targetTranslation = "Kakak laki-laki tampil menyanyi lagu baru di sana.",
+        correctAnswer = "Kakak laki-laki tampil menyanyi lagu baru di sana.",
+        audioToSpeak = "哥哥在那里演唱新歌。",
         options = listOf(
-            "Yéye fēicháng xǐhuan tīng jīngjù , chángcháng gēnzhe hēngchàng jǐ duàn .\n爷爷 非常 喜欢 听 京剧 ， 常常 跟着 哼唱 几 段 。",
-            "Zhè běn xiǎoshuō de gùshi qíngjié fēicháng gǎnrén dòngtīng .\n这 本 小说 的 故事 情节 非常 感人 动听 。",
-            "Míngtiān xiàwǔ wǒmen qù shāngchǎng mǎi xīn zhuōzi hé yǐzi .\n明天 下午 我们 去 商场 买 新 桌子 和 椅子 。"
-        ),
-        audioToSpeak = "爷爷非常喜欢听京剧，常常跟着哼唱几段。"
+            "Kakak laki-laki tampil menyanyi lagu baru di sana.",
+            "Pertunjukan hari ini sungguh luar biasa!",
+            "Adik perempuan sedang belajar piano.",
+            "Suara nyanyiannya sangat merdu."
+        )
     ),
 
     Exercise(
         id = "u91_s2_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "京剧",
-        targetPinyin = "jīngjù",
-        targetTranslation = "opera Peking",
-        correctAnswer = "opera Peking",
-        audioToSpeak = "京剧",
-        pictureOptions = listOf(
-            PictureOption("u91_s2_p2_opt7_1", "opera Peking", "", R.drawable.art_body_face, true),
-            PictureOption("u91_s2_p2_opt7_2", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u91_s2_p2_opt7_3", "tidur", "", R.drawable.art_action_sleep, false),
-            PictureOption("u91_s2_p2_opt7_4", "sekolah", "", R.drawable.art_edu_school, false)
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "今天 的 演出 真 精彩！",
+        targetPinyin = "Jīntiān de yǎnchū zhēn jīngcǎi!",
+        targetTranslation = "Pertunjukan hari ini sungguh luar biasa!",
+        correctAnswer = "Pertunjukan hari ini sungguh luar biasa!",
+        illustrationRes = 0,
+        audioToSpeak = "今天的演出真精彩！",
+        options = listOf(
+            "Pertunjukan hari ini sungguh luar biasa!",
+            "Di dalam kamar ada sebuah alat musik petik.",
+            "Semua orang menyukai suara nyanyiannya.",
+            "Gedung teater ini sangat besar."
         )
     ),
 
     Exercise(
         id = "u91_s2_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "opera Peking",
-        sentenceWithBlank = "京剧 (________)",
-        targetHanzi = "京剧",
-        targetPinyin = "jīngjù",
-        correctAnswer = "jingju",
-        keyboardKeys = listOf("j", "i", "n", "g", "u", "a", "e", "o", "b", "c", "d", "h"),
-        audioToSpeak = "京剧"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Kakak laki-laki tampil menyanyi lagu baru di sana.",
+        targetHanzi = "哥哥 在 那里 演唱 新 歌。",
+        targetPinyin = "Gēge zài nàli yǎnchàng xīn gē.",
+        wordChips = listOf("哥哥:Gēge", "在:zài", "那里:nàli", "演唱:yǎnchàng", "新:xīn", "歌。:gē."),
+        correctAnswer = "哥哥,在,那里,演唱,新,歌。",
+        illustrationRes = 0,
+        audioToSpeak = "哥哥在那里演唱新歌。"
     ),
 
     Exercise(
         id = "u91_s2_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Dialog para aktor dalam drama panggung ini sangat alami dan menyentuh.",
-        targetHanzi = "这 出 话剧 的 演员 台词 非常 自然 生动 。",
-        targetPinyin = "Zhè chū huàjù de yǎnyuán táicí fēicháng zìrán shēngdòng .",
-        wordChips = listOf("这:Zhè", "出:chū", "话剧:huàjù", "的:de", "演员:yǎnyuán", "台词:táicí", "非常:fēicháng", "自然:zìrán", "生动:shēngdòng", "。:."),
-        correctAnswer = "这,出,话剧,的,演员,台词,非常,自然,生动,。",
-        audioToSpeak = "这出话剧的演员台词非常自然生动。"
-    ),
-
-    Exercise(
-        id = "u91_s2_p2_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u91_s2_p2_m10_1", "话剧", "huàjù", "teater drama"),
-            MatchPairItem("u91_s2_p2_m10_2", "京剧", "jīngjù", "opera tradisional"),
-            MatchPairItem("u91_s2_p2_m10_3", "魅力", "mèilì", "pesona / daya tarik"),
-            MatchPairItem("u91_s2_p2_m10_4", "出", "chū", "satuan lakon")
-        )
+        targetTranslation = "Pertunjukan hari ini sungguh luar biasa!",
+        targetHanzi = "今天 的 演出 真 精彩！",
+        targetPinyin = "Jīntiān de yǎnchū zhēn jīngcǎi!",
+        wordChips = listOf("今天:Jīntiān", "的:de", "演出:yǎnchū", "真:zhēn", "精彩！:jīngcǎi!"),
+        correctAnswer = "今天,的,演出,真,精彩！",
+        audioToSpeak = "今天的演出真精彩！"
     )
 )

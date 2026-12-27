@@ -11,29 +11,34 @@ val bab102Stage1Part1Exercises = listOf(
         id = "u102_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "倍",
-        targetPinyin = "bèi",
-        targetTranslation = "kali lipat",
-        correctAnswer = "kali lipat",
-        audioToSpeak = "倍",
+        targetHanzi = "克",
+        targetPinyin = "kè",
+        targetTranslation = "Gram",
+        correctAnswer = "Gram",
+        audioToSpeak = "克",
         pictureOptions = listOf(
-            PictureOption("u102_s1_p1_opt1_1", "kali lipat", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u102_s1_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u102_s1_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u102_s1_p1_opt1_4", "dokter", "", R.drawable.art_person_dokter, false)
+            PictureOption("u102_s1_p1_opt1_1", "Gram", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u102_s1_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u102_s1_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u102_s1_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
 
     Exercise(
         id = "u102_s1_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Efisiensi mesin baru ini tiga kali lipat lebih tinggi dibandingkan model lama.",
-        targetHanzi = "这 台 新 机器 的 效率 是 旧款 的 三 倍 。",
-        targetPinyin = "Zhè tái xīn jīqì de xiàolǜ shì jiùkuǎn de sān bèi .",
-        wordChips = listOf("这:Zhè", "台:tái", "新:xīn", "机器:jīqì", "的:de", "效率:xiàolǜ", "是:shì", "旧款:jiùkuǎn", "的:de", "三:sān", "倍:bèi", "。:."),
-        correctAnswer = "这,台,新,机器,的,效率,是,旧款,的,三,倍,。",
-        audioToSpeak = "这台新机器的效率是旧款的三倍。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "千克",
+        targetPinyin = "qiānkè",
+        targetTranslation = "Kilogram",
+        correctAnswer = "Kilogram",
+        audioToSpeak = "千克",
+        pictureOptions = listOf(
+            PictureOption("u102_s1_p1_opt2_1", "Kilogram", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u102_s1_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u102_s1_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u102_s1_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+        )
     ),
 
     Exercise(
@@ -42,10 +47,9 @@ val bab102Stage1Part1Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u102_s1_p1_m3_1", "倍", "bèi", "kali lipat"),
-            MatchPairItem("u102_s1_p1_m3_2", "部", "bù", "satuan film/karya"),
-            MatchPairItem("u102_s1_p1_m3_3", "比例", "bǐlì", "proporsi / rasio"),
-            MatchPairItem("u102_s1_p1_m3_4", "百分之", "bǎifēnzhī", "persen (%)")
+            MatchPairItem("u102_s1_p1_m3_1", "克", "kè", "Gram"),
+            MatchPairItem("u102_s1_p1_m3_2", "千克", "qiānkè", "Kilogram"),
+            MatchPairItem("u102_s1_p1_m3_3", "公里", "gōnglǐ", "Kilometer")
         )
     ),
 
@@ -53,97 +57,86 @@ val bab102Stage1Part1Exercises = listOf(
         id = "u102_s1_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "kali lipat",
-        sentenceWithBlank = "倍 (________)",
-        targetHanzi = "倍",
-        targetPinyin = "bèi",
-        correctAnswer = "bei",
-        keyboardKeys = listOf("b", "e", "i", "a", "o", "u", "n", "g", "d", "h", "s", "t"),
-        audioToSpeak = "倍"
+        targetTranslation = "Gram",
+        sentenceWithBlank = "克 (________)",
+        targetHanzi = "克",
+        targetPinyin = "kè",
+        correctAnswer = "ke",
+        keyboardKeys = listOf("k", "e", "a", "i", "o", "u", "n", "g", "h", "s", "t", "l"),
+        audioToSpeak = "克"
     ),
 
     Exercise(
         id = "u102_s1_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Film dokumenter sains ini memenangkan penghargaan di tiga festival internasional.",
-        targetHanzi = "这 部 科普 纪录片 在 国际 影展 上 荣获 大奖 。",
-        targetPinyin = "Zhè bù kēpǔ jìlùpiàn zài guójì yǐngzhǎn shàng rónghuò dàjiǎng .",
-        wordChips = listOf("这:Zhè", "部:bù", "科普:kēpǔ", "纪录片:jìlùpiàn", "在:zài", "国际:guójì", "影展:yǐngzhǎn", "上:shàng", "荣获:rónghuò", "大奖:dàjiǎng", "。:."),
-        correctAnswer = "这,部,科普,纪录片,在,国际,影展,上,荣获,大奖,。",
-        illustrationRes = 0,
-        audioToSpeak = "这部科普纪录片在国际影展上荣获大奖。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Kilogram",
+        sentenceWithBlank = "千克 (________)",
+        targetHanzi = "千克",
+        targetPinyin = "qiānkè",
+        correctAnswer = "qianke",
+        keyboardKeys = listOf("q", "i", "a", "n", "k", "e", "o", "u", "g", "h", "s", "t"),
+        audioToSpeak = "千克"
     ),
 
     Exercise(
         id = "u102_s1_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "今年 销量 增长 了 一 倍 ， 超出 了 原定 目标 。",
-        targetPinyin = "Jīnnián xiāoliàng zēngzhǎng le yí bèi , chāochū le yuándìng mùbiāo .",
-        targetTranslation = "Volume penjualan tahun ini meningkat dua kali lipat, melampaui target awal.",
-        correctAnswer = "Jīnnián xiāoliàng zēngzhǎng le yí bèi , chāochū le yuándìng mùbiāo .\n今年 销量 增长 了 一 倍 ， 超出 了 原定 目标 。",
+        targetHanzi = "我 跑 了 三 公里。",
+        targetPinyin = "Wǒ pǎo le sān gōnglǐ.",
+        targetTranslation = "Aku berlari tiga kilometer.",
+        correctAnswer = "Aku berlari tiga kilometer.",
+        audioToSpeak = "我跑了三公里。",
         options = listOf(
-            "Jīnnián xiāoliàng zēngzhǎng le yí bèi , chāochū le yuándìng mùbiāo .\n今年 销量 增长 了 一 倍 ， 超出 了 原定 目标 。",
-            "Tā měitiān zǎoshang qù gōngyuán pǎobù duànliàn .\n他 每天 早上 去 公园 跑步 锻炼 。",
-            "Wǒmen wǎnshang yìqǐ qù chāoshì mǎi shuǐguǒ .\n我们 晚上 一起 去 超市 买 水果 。"
-        ),
-        audioToSpeak = "今年销量增长了一倍，超出了原定目标。"
+            "Aku berlari tiga kilometer.",
+            "Film ini sangat bagus ditonton.",
+            "Lagu ini sangat enak didengar.",
+            "Aku menulis sebuah karangan pendek."
+        )
     ),
 
     Exercise(
         id = "u102_s1_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "部",
-        targetPinyin = "bù",
-        targetTranslation = "satuan film / karya",
-        correctAnswer = "satuan film / karya",
-        audioToSpeak = "部",
-        pictureOptions = listOf(
-            PictureOption("u102_s1_p1_opt7_1", "satuan film / karya", "", R.drawable.art_edu_book_chinese, true),
-            PictureOption("u102_s1_p1_opt7_2", "berenang", "", R.drawable.art_sport_swim, false),
-            PictureOption("u102_s1_p1_opt7_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u102_s1_p1_opt7_4", "bunga", "", R.drawable.art_nature_flower, false)
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "这 袋 米 五 千克。",
+        targetPinyin = "Zhè dài mǐ wǔ qiānkè.",
+        targetTranslation = "Sekarung beras ini lima kilogram.",
+        correctAnswer = "Sekarung beras ini lima kilogram.",
+        illustrationRes = 0,
+        audioToSpeak = "这袋米五千克。",
+        options = listOf(
+            "Sekarung beras ini lima kilogram.",
+            "Aku menulis sebuah karangan pendek.",
+            "Kakak perempuan bisa menyanyikan dua lagu Mandarin.",
+            "Besok ada satu pertandingan."
         )
     ),
 
     Exercise(
         id = "u102_s1_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "satuan film / karya",
-        sentenceWithBlank = "部 (________)",
-        targetHanzi = "部",
-        targetPinyin = "bù",
-        correctAnswer = "bu",
-        keyboardKeys = listOf("b", "u", "a", "e", "i", "o", "n", "g", "d", "h", "s", "t"),
-        audioToSpeak = "部"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Aku berlari tiga kilometer.",
+        targetHanzi = "我 跑 了 三 公里。",
+        targetPinyin = "Wǒ pǎo le sān gōnglǐ.",
+        wordChips = listOf("我:Wǒ", "跑:pǎo", "了:le", "三:sān", "公里。:gōnglǐ."),
+        correctAnswer = "我,跑,了,三,公里。",
+        illustrationRes = 0,
+        audioToSpeak = "我跑了三公里。"
     ),
 
     Exercise(
         id = "u102_s1_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Di perpustakaan universitas ini tersimpan lebih dari dua puluh jilid kamus ensiklopedia.",
-        targetHanzi = "大学 图书馆 收藏 了 二十 多 部 专业 词典 。",
-        targetPinyin = "Dàxué túshūguǎn shōucáng le èrshí duō bù zhuānyè cídiǎn .",
-        wordChips = listOf("大学:Dàxué", "图书馆:túshūguǎn", "收藏:shōucáng", "了:le", "二十:èrshí", "多:duō", "部:bù", "专业:zhuānyè", "词典:cídiǎn", "。:."),
-        correctAnswer = "大学,图书馆,收藏,了,二十,多,部,专业,词典,。",
-        audioToSpeak = "大学图书馆收藏了二十多部专业词典。"
-    ),
-
-    Exercise(
-        id = "u102_s1_p1_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u102_s1_p1_m10_1", "倍", "bèi", "kelipatan"),
-            MatchPairItem("u102_s1_p1_m10_2", "部", "bù", "satuan novel/film"),
-            MatchPairItem("u102_s1_p1_m10_3", "销量", "xiāoliàng", "jumlah penjualan"),
-            MatchPairItem("u102_s1_p1_m10_4", "词典", "cídiǎn", "kamus")
-        )
+        targetTranslation = "Sekarung beras ini lima kilogram.",
+        targetHanzi = "这 袋 米 五 千克。",
+        targetPinyin = "Zhè dài mǐ wǔ qiānkè.",
+        wordChips = listOf("这:Zhè", "袋:dài", "米:mǐ", "五:wǔ", "千克。:qiānkè."),
+        correctAnswer = "这,袋,米,五,千克。",
+        audioToSpeak = "这袋米五千克。"
     )
 )
 
@@ -152,29 +145,34 @@ val bab102Stage1Part2Exercises = listOf(
         id = "u102_s1_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "场",
-        targetPinyin = "chǎng",
-        targetTranslation = "satuan acara / laga",
-        correctAnswer = "satuan acara / laga",
-        audioToSpeak = "场",
+        targetHanzi = "千克",
+        targetPinyin = "qiānkè",
+        targetTranslation = "Kilogram",
+        correctAnswer = "Kilogram",
+        audioToSpeak = "千克",
         pictureOptions = listOf(
-            PictureOption("u102_s1_p2_opt1_1", "satuan acara / laga", "", R.drawable.art_sport_soccer, true),
-            PictureOption("u102_s1_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u102_s1_p2_opt1_3", "kereta api", "", R.drawable.art_trans_train, false),
-            PictureOption("u102_s1_p2_opt1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u102_s1_p2_opt1_1", "Kilogram", "", R.drawable.art_edu_school, true),
+            PictureOption("u102_s1_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u102_s1_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u102_s1_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
 
     Exercise(
         id = "u102_s1_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Akhir pekan ini stadion kota akan menggelar dua pertandingan persahabatan yang seru.",
-        targetHanzi = "本 周末 体育场 将 举行 两 场 精彩 的 友谊赛 。",
-        targetPinyin = "Běn zhōumò tǐyùchǎng jiāng jǔxíng liǎng chǎng jīngcǎi de yǒuyìsài .",
-        wordChips = listOf("本:Běn", "周末:zhōumò", "体育场:tǐyùchǎng", "将:jiāng", "举行:jǔxíng", "两:liǎng", "场:chǎng", "精彩:jīngcǎi", "的:de", "友谊赛:yǒuyìsài", "。:."),
-        correctAnswer = "本,周末,体育场,将,举行,两,场,精彩,的,友谊赛,。",
-        audioToSpeak = "本周末体育场将举行两场精彩的友谊赛。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "公里",
+        targetPinyin = "gōnglǐ",
+        targetTranslation = "Kilometer",
+        correctAnswer = "Kilometer",
+        audioToSpeak = "公里",
+        pictureOptions = listOf(
+            PictureOption("u102_s1_p2_opt2_1", "Kilometer", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u102_s1_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u102_s1_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u102_s1_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+        )
     ),
 
     Exercise(
@@ -183,10 +181,9 @@ val bab102Stage1Part2Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u102_s1_p2_m3_1", "场", "chǎng", "satuan acara/hujan"),
-            MatchPairItem("u102_s1_p2_m3_2", "顿", "dùn", "satuan makan"),
-            MatchPairItem("u102_s1_p2_m3_3", "讲座", "jiǎngzuò", "seminar / kuliah umum"),
-            MatchPairItem("u102_s1_p2_m3_4", "丰盛", "fēngshèng", "melimpah / mewah")
+            MatchPairItem("u102_s1_p2_m3_1", "克", "kè", "Gram"),
+            MatchPairItem("u102_s1_p2_m3_2", "千克", "qiānkè", "Kilogram"),
+            MatchPairItem("u102_s1_p2_m3_3", "公里", "gōnglǐ", "Kilometer")
         )
     ),
 
@@ -194,96 +191,85 @@ val bab102Stage1Part2Exercises = listOf(
         id = "u102_s1_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "satuan acara / laga",
-        sentenceWithBlank = "场 (________)",
-        targetHanzi = "场",
-        targetPinyin = "chǎng",
-        correctAnswer = "chang",
-        keyboardKeys = listOf("c", "h", "a", "n", "g", "e", "i", "o", "u", "b", "d", "s"),
-        audioToSpeak = "场"
+        targetTranslation = "Kilogram",
+        sentenceWithBlank = "千克 (________)",
+        targetHanzi = "千克",
+        targetPinyin = "qiānkè",
+        correctAnswer = "qianke",
+        keyboardKeys = listOf("q", "i", "a", "n", "k", "e", "o", "u", "g", "h", "s", "t"),
+        audioToSpeak = "千克"
     ),
 
     Exercise(
         id = "u102_s1_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Demi merayakan keberhasilan proyek, ketua tim mentraktir semua orang satu jamuan makan lezat.",
-        targetHanzi = "为了 庆祝 成功 ， 队长 请 大家 吃 了 一 顿 大餐 。",
-        targetPinyin = "Wèile qìngzhù chénggōng , duìzhǎng qǐng dàjiā chī le yí dùn dàcān .",
-        wordChips = listOf("为了:Wèile", "庆祝:qìngzhù", "成功:chénggōng", "，:,", "队长:duìzhǎng", "请:qǐng", "大家:dàjiā", "吃:chī", "了:le", "一:yí", "顿:dùn", "大餐:dàcān", "。:."),
-        correctAnswer = "为了,庆祝,成功,，,队长,请,大家,吃,了,一,顿,大餐,。",
-        illustrationRes = 0,
-        audioToSpeak = "为了庆祝成功，队长请大家吃了一顿大餐。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Kilometer",
+        sentenceWithBlank = "公里 (________)",
+        targetHanzi = "公里",
+        targetPinyin = "gōnglǐ",
+        correctAnswer = "gongli",
+        keyboardKeys = listOf("g", "o", "n", "l", "i", "a", "e", "u", "h", "s", "t", "m"),
+        audioToSpeak = "公里"
     ),
 
     Exercise(
         id = "u102_s1_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "昨晚 下 了 一 场 春雨 ， 空气 变得 格外 清新 。",
-        targetPinyin = "Zuówǎn xià le yì chǎng chūnyǔ , kōngqì biànde géwài qīngxīn .",
-        targetTranslation = "Tadi malam turun hujan musim semi, udara menjadi sangat segar.",
-        correctAnswer = "Zuówǎn xià le yì chǎng chūnyǔ , kōngqì biànde géwài qīngxīn .\n昨晚 下 了 一 场 春雨 ， 空气 变得 格外 清新 。",
+        targetHanzi = "请 买 两百 克 绿 茶。",
+        targetPinyin = "Qǐng mǎi liǎngbǎi kè lǜ chá.",
+        targetTranslation = "Tolong beli dua ratus gram teh hijau.",
+        correctAnswer = "Tolong beli dua ratus gram teh hijau.",
+        audioToSpeak = "请买两百克绿茶。",
         options = listOf(
-            "Zuówǎn xià le yì chǎng chūnyǔ , kōngqì biànde géwài qīngxīn .\n昨晚 下 了 一 场 春雨 ， 空气 变得 格外 清新 。",
-            "Jīntiān tiānqì hěn lěng , qǐng duō chuān yì jiàn wàitào .\n今天 天气 很 冷 ， 请 多 穿 一 件 外套 。",
-            "Tā zhèngzài chúfáng lǐ gěi jiārén zuò wǎnfàn .\n他 正在 厨房 里 给 家人 做 晚饭 。"
-        ),
-        audioToSpeak = "昨晚下了一场春雨，空气变得格外清新。"
+            "Tolong beli dua ratus gram teh hijau.",
+            "Lagu ini sangat enak didengar.",
+            "Aku menulis sebuah karangan pendek.",
+            "Kakak perempuan bisa menyanyikan dua lagu Mandarin."
+        )
     ),
 
     Exercise(
         id = "u102_s1_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "顿",
-        targetPinyin = "dùn",
-        targetTranslation = "satuan makan",
-        correctAnswer = "satuan makan",
-        audioToSpeak = "顿",
-        pictureOptions = listOf(
-            PictureOption("u102_s1_p2_opt7_1", "satuan makan", "", R.drawable.art_action_eat, true),
-            PictureOption("u102_s1_p2_opt7_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u102_s1_p2_opt7_3", "panas", "", R.drawable.art_weather_hot, false),
-            PictureOption("u102_s1_p2_opt7_4", "mobil", "", R.drawable.art_trans_car, false)
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "从 家 到 公司 十 公里。",
+        targetPinyin = "Cóng jiā dào gōngsī shí gōnglǐ.",
+        targetTranslation = "Dari rumah ke kantor sepuluh kilometer.",
+        correctAnswer = "Dari rumah ke kantor sepuluh kilometer.",
+        illustrationRes = 0,
+        audioToSpeak = "从家到公司十公里。",
+        options = listOf(
+            "Dari rumah ke kantor sepuluh kilometer.",
+            "Kakak perempuan bisa menyanyikan dua lagu Mandarin.",
+            "Besok ada satu pertandingan.",
+            "Aku pergi ke bank sekali."
         )
     ),
 
     Exercise(
         id = "u102_s1_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "satuan makan",
-        sentenceWithBlank = "顿 (________)",
-        targetHanzi = "顿",
-        targetPinyin = "dùn",
-        correctAnswer = "dun",
-        keyboardKeys = listOf("d", "u", "n", "a", "e", "i", "o", "g", "b", "h", "s", "t"),
-        audioToSpeak = "顿"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Tolong beli dua ratus gram teh hijau.",
+        targetHanzi = "请 买 两百 克 绿 茶。",
+        targetPinyin = "Qǐng mǎi liǎngbǎi kè lǜ chá.",
+        wordChips = listOf("请:Qǐng", "买:mǎi", "两百:liǎngbǎi", "克:kè", "绿:lǜ", "茶。:chá."),
+        correctAnswer = "请,买,两百,克,绿,茶。",
+        illustrationRes = 0,
+        audioToSpeak = "请买两百克绿茶。"
     ),
 
     Exercise(
         id = "u102_s1_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Setiap hari makan tiga kali secara teratur sangat baik bagi kesehatan lambung.",
-        targetHanzi = "每天 按时 吃 好 三 顿 饭 对 肠胃 非常 有益 。",
-        targetPinyin = "Měitiān ànshí chī hǎo sān dùn fàn duì chángwèi fēicháng yǒuyì .",
-        wordChips = listOf("每天:Měitiān", "按时:ànshí", "吃:chī", "好:hǎo", "三:sān", "顿:dùn", "饭:fàn", "对:duì", "肠胃:chángwèi", "非常:fēicháng", "有益:yǒuyì", "。:."),
-        correctAnswer = "每天,按时,吃,好,三,顿,饭,对,肠胃,非常,有益,。",
-        audioToSpeak = "每天按时吃好三顿饭对肠胃非常有益。"
-    ),
-
-    Exercise(
-        id = "u102_s1_p2_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u102_s1_p2_m10_1", "场", "chǎng", "satuan pertandingan"),
-            MatchPairItem("u102_s1_p2_m10_2", "顿", "dùn", "kali makan"),
-            MatchPairItem("u102_s1_p2_m10_3", "大餐", "dàcān", "jamuan makan besar"),
-            MatchPairItem("u102_s1_p2_m10_4", "春雨", "chūnyǔ", "hujan musim semi")
-        )
+        targetTranslation = "Dari rumah ke kantor sepuluh kilometer.",
+        targetHanzi = "从 家 到 公司 十 公里。",
+        targetPinyin = "Cóng jiā dào gōngsī shí gōnglǐ.",
+        wordChips = listOf("从:Cóng", "家:jiā", "到:dào", "公司:gōngsī", "十:shí", "公里。:gōnglǐ."),
+        correctAnswer = "从,家,到,公司,十,公里。",
+        audioToSpeak = "从家到公司十公里。"
     )
 )

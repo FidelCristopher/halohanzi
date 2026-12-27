@@ -11,29 +11,34 @@ val bab100Stage2Part1Exercises = listOf(
         id = "u100_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "棵",
-        targetPinyin = "kē",
-        targetTranslation = "satuan pohon / tanaman",
-        correctAnswer = "satuan pohon / tanaman",
-        audioToSpeak = "棵",
+        targetHanzi = "区别",
+        targetPinyin = "qūbié",
+        targetTranslation = "Perbedaan / membedakan",
+        correctAnswer = "Perbedaan / membedakan",
+        audioToSpeak = "区别",
         pictureOptions = listOf(
-            PictureOption("u100_s2_p1_opt1_1", "satuan pohon / tanaman", "", R.drawable.art_nature_flower, true),
-            PictureOption("u100_s2_p1_opt1_2", "hujan", "", R.drawable.art_weather_rain, false),
-            PictureOption("u100_s2_p1_opt1_3", "tidur", "", R.drawable.art_action_sleep, false),
-            PictureOption("u100_s2_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u100_s2_p1_opt1_1", "Perbedaan / membedakan", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u100_s2_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u100_s2_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u100_s2_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
 
     Exercise(
         id = "u100_s2_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Dibandingkan pohon muda di sana, pohon tua ini jauh lebih tinggi dan rimbun.",
-        targetHanzi = "与 那 棵 小树 相比 ， 这 棵 古树 更加 茂盛 。",
-        targetPinyin = "Yǔ nà kē xiǎoshù xiāngbǐ , zhè kē gǔshù gèngjiā màoshèng .",
-        wordChips = listOf("与:Yǔ", "那:nà", "棵:kē", "小树:xiǎoshù", "相比:xiāngbǐ", "，:,", "这:zhè", "棵:kē", "古树:gǔshù", "更加:gèngjiā", "茂盛:màoshèng", "。:."),
-        correctAnswer = "与,那,棵,小树,相比,，,这,棵,古树,更加,茂盛,。",
-        audioToSpeak = "与那棵小树相比，这棵古树更加茂盛。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "特点",
+        targetPinyin = "tèdiǎn",
+        targetTranslation = "Ciri khas / karakteristik",
+        correctAnswer = "Ciri khas / karakteristik",
+        audioToSpeak = "特点",
+        pictureOptions = listOf(
+            PictureOption("u100_s2_p1_opt2_1", "Ciri khas / karakteristik", "", R.drawable.art_med_healthy, true),
+            PictureOption("u100_s2_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u100_s2_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u100_s2_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
     ),
 
     Exercise(
@@ -42,10 +47,9 @@ val bab100Stage2Part1Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u100_s2_p1_m3_1", "棵", "kē", "satuan pohon"),
-            MatchPairItem("u100_s2_p1_m3_2", "另", "lìng", "yang lain / terpisah"),
-            MatchPairItem("u100_s2_p1_m3_3", "突出", "tūchū", "menonjol"),
-            MatchPairItem("u100_s2_p1_m3_4", "明显", "míngxiǎn", "nyata / jelas")
+            MatchPairItem("u100_s2_p1_m3_1", "区别", "qūbié", "Perbedaan / membedakan"),
+            MatchPairItem("u100_s2_p1_m3_2", "特点", "tèdiǎn", "Ciri khas / karakteristik"),
+            MatchPairItem("u100_s2_p1_m3_3", "普通", "pǔtōng", "Biasa / umum")
         )
     ),
 
@@ -53,97 +57,86 @@ val bab100Stage2Part1Exercises = listOf(
         id = "u100_s2_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "satuan pohon / tanaman",
-        sentenceWithBlank = "棵 (________)",
-        targetHanzi = "棵",
-        targetPinyin = "kē",
-        correctAnswer = "ke",
-        keyboardKeys = listOf("k", "e", "a", "i", "o", "u", "n", "g", "b", "d", "h", "s"),
-        audioToSpeak = "棵"
+        targetTranslation = "Perbedaan / membedakan",
+        sentenceWithBlank = "区别 (________)",
+        targetHanzi = "区别",
+        targetPinyin = "qūbié",
+        correctAnswer = "qubie",
+        keyboardKeys = listOf("q", "u", "b", "i", "e", "a", "o", "n", "g", "h", "s", "t"),
+        audioToSpeak = "区别"
     ),
 
     Exercise(
         id = "u100_s2_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Dari sudut pandang lain, desain sederhana ini justru memiliki keunggulan biaya yang nyata.",
-        targetHanzi = "从 另 一 个 角度 看 ， 这个 设计 优势 很 明显 。",
-        targetPinyin = "Cóng lìng yí ge jiǎodù kàn , zhège shèjì yōushì hěn míngxiǎn .",
-        wordChips = listOf("从:Cóng", "另:lìng", "一:yí", "个:ge", "角度:jiǎodù", "看:kàn", "，:,", "这个:zhège", "设计:shèjì", "优势:yōushì", "很:hěn", "明显:míngxiǎn", "。:."),
-        correctAnswer = "从,另,一,个,角度,看,，,这个,设计,优势,很,明显,。",
-        illustrationRes = 0,
-        audioToSpeak = "从另一个角度看，这个设计优势很明显。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Ciri khas / karakteristik",
+        sentenceWithBlank = "特点 (________)",
+        targetHanzi = "特点",
+        targetPinyin = "tèdiǎn",
+        correctAnswer = "tedian",
+        keyboardKeys = listOf("t", "e", "d", "i", "a", "n", "o", "u", "g", "h", "s", "l"),
+        audioToSpeak = "特点"
     ),
 
     Exercise(
         id = "u100_s2_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "两 棵 同 品种 的 果树 结出 的 果实 甜度 差不多 。",
-        targetPinyin = "Liǎng kē tóng pǐnzhǒng de guǒshù jiēchū de guǒshí tiándù chàbuduō .",
-        targetTranslation = "Buah dari dua pohon buah varietas yang sama memiliki tingkat kemanisan hampir sama.",
-        correctAnswer = "Liǎng kē tóng pǐnzhǒng de guǒshù jiēchū de guǒshí tiándù chàbuduō .\n两 棵 同 品种 的 果树 结出 的 果实 甜度 差不多 。",
+        targetHanzi = "这 是 普通 朋友。",
+        targetPinyin = "Zhè shì pǔtōng péngyou.",
+        targetTranslation = "Ini hanya teman biasa.",
+        correctAnswer = "Ini hanya teman biasa.",
+        audioToSpeak = "这是普通朋友。",
         options = listOf(
-            "Liǎng kē tóng pǐnzhǒng de guǒshù jiēchū de guǒshí tiándù chàbuduō .\n两 棵 同 品种 的 果树 结出 的 果实 甜度 差不多 。",
-            "Míngtiān zǎoshang wǒmen yào qù jīchǎng jiē péngyou .\n明天 早上 我们 要 去 机场 接 朋友 。",
-            "Zhè jiā fànguǎn de miàntiáo wèidào fēicháng bùcuò .\n这 家 饭馆 的 面条 味道 非常 不错 。"
-        ),
-        audioToSpeak = "两棵同品种的果树结出的果实甜度差不多。"
+            "Ini hanya teman biasa.",
+            "Apa perbedaan antara kedua kata ini?",
+            "Meskipun biasa saja, tetapi sangat enak dipakai.",
+            "Dia adalah siswa yang unggul."
+        )
     ),
 
     Exercise(
         id = "u100_s2_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "另",
-        targetPinyin = "lìng",
-        targetTranslation = "yang lain / terpisah",
-        correctAnswer = "yang lain / terpisah",
-        audioToSpeak = "另",
-        pictureOptions = listOf(
-            PictureOption("u100_s2_p1_opt7_1", "yang lain / terpisah", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u100_s2_p1_opt7_2", "telinga", "", R.drawable.art_body_ear, false),
-            PictureOption("u100_s2_p1_opt7_3", "bandara", "", R.drawable.art_tour_airport, false),
-            PictureOption("u100_s2_p1_opt7_4", "salju", "", R.drawable.art_weather_snow, false)
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "这里 有 什么 特点？",
+        targetPinyin = "Zhèlǐ yǒu shénme tèdiǎn?",
+        targetTranslation = "Apa ciri khas tempat ini?",
+        correctAnswer = "Apa ciri khas tempat ini?",
+        illustrationRes = 0,
+        audioToSpeak = "这里有什么特点？",
+        options = listOf(
+            "Apa ciri khas tempat ini?",
+            "Tas ini sungguh sepadan harganya!",
+            "Setiap orang memiliki kelebihannya masing-masing.",
+            "Buku ini sangat bagus, sepadan dengan harganya."
         )
     ),
 
     Exercise(
         id = "u100_s2_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "yang lain / terpisah",
-        sentenceWithBlank = "另 (________)",
-        targetHanzi = "另",
-        targetPinyin = "lìng",
-        correctAnswer = "ling",
-        keyboardKeys = listOf("l", "i", "n", "g", "a", "e", "o", "u", "b", "d", "h", "s"),
-        audioToSpeak = "另"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Ini hanya teman biasa.",
+        targetHanzi = "这 是 普通 朋友。",
+        targetPinyin = "Zhè shì pǔtōng péngyou.",
+        wordChips = listOf("这:Zhè", "是:shì", "普通:pǔtōng", "朋友。:péngyou."),
+        correctAnswer = "这,是,普通,朋友。",
+        illustrationRes = 0,
+        audioToSpeak = "这是普通朋友。"
     ),
 
     Exercise(
         id = "u100_s2_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Rencana pertama lebih hemat biaya, sedangkan rencana lain unggul dalam kecepatan.",
-        targetHanzi = "第一 方案 成本 低 ， 另 一 方案 则 速度 更 快 。",
-        targetPinyin = "Dìyī fāngàn chéngběn dī , lìng yī fāngàn zé sùdù gèng kuài .",
-        wordChips = listOf("第一:Dìyī", "方案:fāngàn", "成本:chéngběn", "低:dī", "，:,", "另:lìng", "一:yī", "方案:fāngàn", "则:zé", "速度:sùdù", "更:gèng", "快:kuài", "。:."),
-        correctAnswer = "第一,方案,成本,低,，,另,一,方案,则,速度,更,快,。",
-        audioToSpeak = "第一方案成本低，另一方案则速度更快。"
-    ),
-
-    Exercise(
-        id = "u100_s2_p1_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u100_s2_p1_m10_1", "棵", "kē", "batang (pohon)"),
-            MatchPairItem("u100_s2_p1_m10_2", "另", "lìng", "lainnya"),
-            MatchPairItem("u100_s2_p1_m10_3", "角度", "jiǎodù", "sudut pandang"),
-            MatchPairItem("u100_s2_p1_m10_4", "优势", "yōushì", "keunggulan")
-        )
+        targetTranslation = "Apa ciri khas tempat ini?",
+        targetHanzi = "这里 有 什么 特点？",
+        targetPinyin = "Zhèlǐ yǒu shénme tèdiǎn?",
+        wordChips = listOf("这里:Zhèlǐ", "有:yǒu", "什么:shénme", "特点？:tèdiǎn?"),
+        correctAnswer = "这里,有,什么,特点？",
+        audioToSpeak = "这里有什么特点？"
     )
 )
 
@@ -152,29 +145,34 @@ val bab100Stage2Part2Exercises = listOf(
         id = "u100_s2_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "普通",
-        targetPinyin = "pǔtōng",
-        targetTranslation = "biasa / umum",
-        correctAnswer = "biasa / umum",
-        audioToSpeak = "普通",
+        targetHanzi = "特点",
+        targetPinyin = "tèdiǎn",
+        targetTranslation = "Ciri khas / karakteristik",
+        correctAnswer = "Ciri khas / karakteristik",
+        audioToSpeak = "特点",
         pictureOptions = listOf(
-            PictureOption("u100_s2_p2_opt1_1", "biasa / umum", "", R.drawable.art_cloth_shirt, true),
-            PictureOption("u100_s2_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u100_s2_p2_opt1_3", "hotel", "", R.drawable.art_tour_hotel, false),
-            PictureOption("u100_s2_p2_opt1_4", "piala", "", R.drawable.art_eval_trophy, false)
+            PictureOption("u100_s2_p2_opt1_1", "Ciri khas / karakteristik", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u100_s2_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u100_s2_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u100_s2_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
 
     Exercise(
         id = "u100_s2_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Dibandingkan bahan biasa, bahan baru ini jauh lebih ringan sekaligus tahan lama.",
-        targetHanzi = "比起 普通 材料 来 ， 这种 新 材料 更 轻 更 耐用 。",
-        targetPinyin = "Bǐqǐ pǔtōng cáiliào lái , zhèzhǒng xīn cáiliào gèng qīng gèng nàiyòng .",
-        wordChips = listOf("比起:Bǐqǐ", "普通:pǔtōng", "材料:cáiliào", "来:lái", "，:,", "这种:zhèzhǒng", "新:xīn", "材料:cáiliào", "更:gèng", "轻:qīng", "更:gèng", "耐用:nàiyòng", "。:."),
-        correctAnswer = "比起,普通,材料,来,，,这种,新,材料,更,轻,更,耐用,。",
-        audioToSpeak = "比起普通材料来，这种新材料更轻更耐用。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "普通",
+        targetPinyin = "pǔtōng",
+        targetTranslation = "Biasa / umum",
+        correctAnswer = "Biasa / umum",
+        audioToSpeak = "普通",
+        pictureOptions = listOf(
+            PictureOption("u100_s2_p2_opt2_1", "Biasa / umum", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u100_s2_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u100_s2_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u100_s2_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
     ),
 
     Exercise(
@@ -183,10 +181,9 @@ val bab100Stage2Part2Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u100_s2_p2_m3_1", "普通", "pǔtōng", "biasa / umum"),
-            MatchPairItem("u100_s2_p2_m3_2", "其次", "qícì", "kedua / berikutnya"),
-            MatchPairItem("u100_s2_p2_m3_3", "耐用", "nàiyòng", "awet / tahan lama"),
-            MatchPairItem("u100_s2_p2_m3_4", "关键", "guānjiàn", "krusial / kunci")
+            MatchPairItem("u100_s2_p2_m3_1", "区别", "qūbié", "Perbedaan / membedakan"),
+            MatchPairItem("u100_s2_p2_m3_2", "特点", "tèdiǎn", "Ciri khas / karakteristik"),
+            MatchPairItem("u100_s2_p2_m3_3", "普通", "pǔtōng", "Biasa / umum")
         )
     ),
 
@@ -194,96 +191,85 @@ val bab100Stage2Part2Exercises = listOf(
         id = "u100_s2_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "biasa / umum",
-        sentenceWithBlank = "普通 (________)",
-        targetHanzi = "普通",
-        targetPinyin = "pǔtōng",
-        correctAnswer = "putong",
-        keyboardKeys = listOf("p", "u", "t", "o", "n", "g", "a", "e", "i", "b", "d", "s"),
-        audioToSpeak = "普通"
+        targetTranslation = "Ciri khas / karakteristik",
+        sentenceWithBlank = "特点 (________)",
+        targetHanzi = "特点",
+        targetPinyin = "tèdiǎn",
+        correctAnswer = "tedian",
+        keyboardKeys = listOf("t", "e", "d", "i", "a", "n", "o", "u", "g", "h", "s", "l"),
+        audioToSpeak = "特点"
     ),
 
     Exercise(
         id = "u100_s2_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Memilih produk pertama-tama lihat keamanannya, kedua barulah mempertimbangkan harga dan tampilan.",
-        targetHanzi = "选 产品 首先 看 安全 ， 其次 才 考虑 价格 外观 。",
-        targetPinyin = "Xuǎn chǎnpǐn shǒuxiān kàn ānquán , qícì cái kǎolǜ jiàgé wàiguān .",
-        wordChips = listOf("选:Xuǎn", "产品:chǎnpǐn", "首先:shǒuxiān", "看:kàn", "安全:ānquán", "，:,", "其次:qícì", "才:cái", "考虑:kǎolǜ", "价格:jiàgé", "外观:wàiguān", "。:."),
-        correctAnswer = "选,产品,首先,看,安全,，,其次,才,考虑,价格,外观,。",
-        illustrationRes = 0,
-        audioToSpeak = "选产品首先看安全，其次才考虑价格外观。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Biasa / umum",
+        sentenceWithBlank = "普通 (________)",
+        targetHanzi = "普通",
+        targetPinyin = "pǔtōng",
+        correctAnswer = "putong",
+        keyboardKeys = listOf("p", "u", "t", "o", "n", "g", "a", "e", "i", "h", "s", "l"),
+        audioToSpeak = "普通"
     ),
 
     Exercise(
         id = "u100_s2_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "这款 相机 对 普通 消费者 来说 性价比 非常 高 。",
-        targetPinyin = "Zhèkuǎn xiàngjī duì pǔtōng xiāofèizhě láishuō xìngjiàbǐ fēicháng gāo .",
-        targetTranslation = "Kamera ini bagi konsumen umum memiliki rasio harga terhadap kualitas sangat tinggi.",
-        correctAnswer = "Zhèkuǎn xiàngjī duì pǔtōng xiāofèizhě láishuō xìngjiàbǐ fēicháng gāo .\n这款 相机 对 普通 消费者 来说 性价比 非常 高 。",
+        targetHanzi = "这两个 词 有 什么 区别？",
+        targetPinyin = "Zhèliǎnggè cí yǒu shénme qūbié?",
+        targetTranslation = "Apa perbedaan antara kedua kata ini?",
+        correctAnswer = "Apa perbedaan antara kedua kata ini?",
+        audioToSpeak = "这两个词有什么区别？",
         options = listOf(
-            "Zhèkuǎn xiàngjī duì pǔtōng xiāofèizhě láishuō xìngjiàbǐ fēicháng gāo .\n这款 相机 对 普通 消费者 来说 性价比 非常 高 。",
-            "Wǒmen xīngqītiān qù yóuyǒngguǎn liànxí yóuyǒng .\n我们 星期天 去 游泳馆 练习 游泳 。",
-            "Tā zài túshūguǎn jiè le liǎng běn shùxué shū .\n他 在 图书馆 借 了 两 本 数学 书 。"
-        ),
-        audioToSpeak = "这款相机对普通消费者来说性价比非常高。"
+            "Apa perbedaan antara kedua kata ini?",
+            "Meskipun biasa saja, tetapi sangat enak dipakai.",
+            "Dia adalah siswa yang unggul.",
+            "Tas ini sungguh sepadan harganya!"
+        )
     ),
 
     Exercise(
         id = "u100_s2_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "其次",
-        targetPinyin = "qícì",
-        targetTranslation = "kedua / berikutnya",
-        correctAnswer = "kedua / berikutnya",
-        audioToSpeak = "其次",
-        pictureOptions = listOf(
-            PictureOption("u100_s2_p2_opt7_1", "kedua / berikutnya", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u100_s2_p2_opt7_2", "di atas", "", R.drawable.art_pos_up, false),
-            PictureOption("u100_s2_p2_opt7_3", "di bawah", "", R.drawable.art_pos_down, false),
-            PictureOption("u100_s2_p2_opt7_4", "di luar", "", R.drawable.art_pos_out, false)
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "虽然 很 普通， 但是 很 好用。",
+        targetPinyin = "Suīrán hěn pǔtōng, dànshì hěn hǎoyòng.",
+        targetTranslation = "Meskipun biasa saja, tetapi sangat enak dipakai.",
+        correctAnswer = "Meskipun biasa saja, tetapi sangat enak dipakai.",
+        illustrationRes = 0,
+        audioToSpeak = "虽然很普通，但是很好用。",
+        options = listOf(
+            "Meskipun biasa saja, tetapi sangat enak dipakai.",
+            "Setiap orang memiliki kelebihannya masing-masing.",
+            "Buku ini sangat bagus, sepadan dengan harganya.",
+            "Koper ini sangat berat."
         )
     ),
 
     Exercise(
         id = "u100_s2_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "kedua / berikutnya",
-        sentenceWithBlank = "其次 (________)",
-        targetHanzi = "其次",
-        targetPinyin = "qícì",
-        correctAnswer = "qici",
-        keyboardKeys = listOf("q", "i", "c", "a", "e", "o", "u", "n", "g", "b", "d", "s"),
-        audioToSpeak = "其次"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Apa perbedaan antara kedua kata ini?",
+        targetHanzi = "这两个 词 有 什么 区别？",
+        targetPinyin = "Zhèliǎnggè cí yǒu shénme qūbié?",
+        wordChips = listOf("这两个:Zhèliǎnggè", "词:cí", "有:yǒu", "什么:shénme", "区别？:qūbié?"),
+        correctAnswer = "这两个,词,有,什么,区别？",
+        illustrationRes = 0,
+        audioToSpeak = "这两个词有什么区别？"
     ),
 
     Exercise(
         id = "u100_s2_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Menilai kursus pertama lihat kualitas pengajar, kedua lihat kelengkapan materi latihan.",
-        targetHanzi = "衡量 课程 首先 看 师资 ， 其次 看 练习 体系 。",
-        targetPinyin = "Héngliáng kèchéng shǒuxiān kàn shīzī , qícì kàn liànxí tǐxì .",
-        wordChips = listOf("衡量:Héngliáng", "课程:kèchéng", "首先:shǒuxiān", "看:kàn", "师资:shīzī", "，:,", "其次:qícì", "看:kàn", "练习:liànxí", "体系:tǐxì", "。:."),
-        correctAnswer = "衡量,课程,首先,看,师资,，,其次,看,练习,体系,。",
-        audioToSpeak = "衡量课程首先看师资，其次看练习体系。"
-    ),
-
-    Exercise(
-        id = "u100_s2_p2_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u100_s2_p2_m10_1", "普通", "pǔtōng", "standar / biasa"),
-            MatchPairItem("u100_s2_p2_m10_2", "其次", "qícì", "selanjutnya"),
-            MatchPairItem("u100_s2_p2_m10_3", "性价比", "xìngjiàbǐ", "nilai ekonomis"),
-            MatchPairItem("u100_s2_p2_m10_4", "衡量", "héngliáng", "mengukur / menimbang")
-        )
+        targetTranslation = "Meskipun biasa saja, tetapi sangat enak dipakai.",
+        targetHanzi = "虽然 很 普通， 但是 很 好用。",
+        targetPinyin = "Suīrán hěn pǔtōng, dànshì hěn hǎoyòng.",
+        wordChips = listOf("虽然:Suīrán", "很:hěn", "普通，:pǔtōng,", "但是:dànshì", "很:hěn", "好用。:hǎoyòng."),
+        correctAnswer = "虽然,很,普通，,但是,很,好用。",
+        audioToSpeak = "虽然很普通，但是很好用。"
     )
 )
