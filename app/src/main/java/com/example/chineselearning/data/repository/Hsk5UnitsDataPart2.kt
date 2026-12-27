@@ -2529,7 +2529,7 @@ val hsk5UnitsPart2: List<UnitCourse> by lazy {
                 )
             )
         ),
-        LearningUnit(
+        UnitCourse(
             id = "unit_172",
             unitNumber = 172,
             title = "Telekomunikasi, Pesan, Jaringan & Konektivitas",
@@ -2625,7 +2625,7 @@ val hsk5UnitsPart2: List<UnitCourse> by lazy {
                 )
             )
         ),
-        LearningUnit(
+        UnitCourse(
             id = "unit_173",
             unitNumber = 173,
             title = "Seni, Sastra, Musik, Film & Pertunjukan",
