@@ -1,309 +1,295 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 16 - Stage 1: Sakit & Berobat
+ * Kosakata: 生病 (shēngbìng), 看病 (kànbìng)
+ */
 
 val bab16Stage1Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (医院 -> rumah sakit)
     Exercise(
         id = "u16_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "医院",
-        targetPinyin = "yīyuàn",
-        targetTranslation = "rumah sakit",
-        correctAnswer = "rumah sakit",
-        audioToSpeak = "医院",
-        pictureOptions = listOf(
-            PictureOption("u16_s1_p1_opt1", "rumah sakit", "", R.drawable.ic_med_hospital, true),
-            PictureOption("u16_s1_p1_opt2", "sekolah", "", R.drawable.art_edu_school, false),
-            PictureOption("u16_s1_p1_opt3", "toko", "", R.drawable.ic_shop_store, false),
-            PictureOption("u16_s1_p1_opt4", "rumah", "", R.drawable.art_fam_home, false)
-        )
+        prompt = "Pilih gambar yang tepat untuk arti kata ini",
+        hanziPrompt = "生病",
+        pinyinPrompt = "shēngbìng",
+        audioText = "生病",
+        options = listOf(
+            ExerciseOption(id = "u16_s1_p1_q1_o1", text = "sakit", imageRes = R.drawable.art_person_dokter, isCorrect = true),
+            ExerciseOption(id = "u16_s1_p1_q1_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
+            ExerciseOption(id = "u16_s1_p1_q1_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
+            ExerciseOption(id = "u16_s1_p1_q1_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
+        ),
+        correctAnswer = "sakit"
     ),
-
-    // 2. Soal 2: Susun Kalimat (Dia jatuh sakit.)
     Exercise(
         id = "u16_s1_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Dia jatuh sakit.",
-        targetHanzi = "他 生病 了。",
-        targetPinyin = "Tā shēngbìng le.",
-        wordChips = listOf("他:tā", "生病:shēngbìng", "了:le", "好:hǎo", "去:qù"),
-        correctAnswer = "他,生病,了",
-        audioToSpeak = "他生病了。"
+        type = ExerciseType.PICTURE_CHOICE,
+        prompt = "Pilih gambar yang tepat untuk arti kata ini",
+        hanziPrompt = "看病",
+        pinyinPrompt = "kànbìng",
+        audioText = "看病",
+        options = listOf(
+            ExerciseOption(id = "u16_s1_p1_q2_o1", text = "berobat / periksa dokter", imageRes = R.drawable.art_person_dokter, isCorrect = true),
+            ExerciseOption(id = "u16_s1_p1_q2_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
+            ExerciseOption(id = "u16_s1_p1_q2_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
+            ExerciseOption(id = "u16_s1_p1_q2_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
+        ),
+        correctAnswer = "berobat / periksa dokter"
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Sakit & Rumah Sakit)
     Exercise(
         id = "u16_s1_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
+        prompt = "Pasangkan kosakata Mandarin dengan artinya",
         matchPairs = listOf(
-            MatchPairItem("u16_s1_p1_m1", "生病", "shēngbìng", "jatuh sakit"),
-            MatchPairItem("u16_s1_p1_m2", "医院", "yīyuàn", "rumah sakit"),
-            MatchPairItem("u16_s1_p1_m3", "去医院", "qù yīyuàn", "pergi ke rumah sakit"),
-            MatchPairItem("u16_s1_p1_m4", "看病", "kànbìng", "berobat ke dokter")
+            MatchPair(id = "u16_s1_p1_mp1", left = "生病", leftPinyin = "shēngbìng", right = "sakit"),
+            MatchPair(id = "u16_s1_p1_mp2", left = "看病", leftPinyin = "kànbìng", right = "berobat / periksa dokter"),
+            MatchPair(id = "u16_s1_p1_mp3", left = "医院", leftPinyin = "yīyuàn", right = "rumah sakit"),
+            MatchPair(id = "u16_s1_p1_mp4", left = "病", leftPinyin = "bìng", right = "penyakit / sakit")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (jatuh sakit -> shēngbìng)
     Exercise(
         id = "u16_s1_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "jatuh sakit",
-        sentenceWithBlank = "生病 (________)",
-        targetHanzi = "生病",
-        targetPinyin = "shēngbìng",
+        prompt = "Ketik pinyin yang tepat",
+        hanziPrompt = "生病",
+        pinyinPrompt = "shēngbìng",
+        audioText = "生病",
+        targetWord = "生病",
         correctAnswer = "shengbing",
-        keyboardKeys = listOf("s", "h", "e", "n", "g", "b", "i", "a", "o", "u", "d"),
-        audioToSpeak = "生病"
+        keyboardKeys = listOf("s", "h", "e", "n", "g", "b", "i", "n", "g")
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u16_s1_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Dia pergi ke rumah sakit.",
-        targetHanzi = "他 去 医院 了。",
-        targetPinyin = "Tā qù yīyuàn le.",
-        wordChips = listOf("他:tā", "去:qù", "医院:yīyuàn", "了:le", "学校:xuéxiào"),
-        correctAnswer = "他,去,医院,了",
-        illustrationRes = 0,
-        audioToSpeak = "他去医院了。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        prompt = "Ketik pinyin yang tepat",
+        hanziPrompt = "看病",
+        pinyinPrompt = "kànbìng",
+        audioText = "看病",
+        targetWord = "看病",
+        correctAnswer = "kanbing",
+        keyboardKeys = listOf("k", "a", "n", "b", "i", "n", "g")
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u16_s1_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "今天 他 生病 了， 不 来 学校。",
-        targetPinyin = "Jīntiān tā shēngbìng le, bù lái xuéxiào.",
-        targetTranslation = "Hari ini dia sakit, tidak datang ke sekolah.",
-        correctAnswer = "Jīntiān tā shēngbìng le, bù lái xuéxiào.\n今天 他 生病 了， 不 来 学校。",
+        prompt = "Pilih terjemahan yang tepat",
+        hanziPrompt = "他 今天 生病 了",
+        pinyinPrompt = "Tā jīntiān shēngbìng le",
+        audioText = "他今天生病了。",
         options = listOf(
-            "Jīntiān tā shēngbìng le, bù lái xuéxiào.\n今天 他 生病 了， 不 来 学校。",
-            "Míngtiān tā shēngbìng le, bù lái xuéxiào.\n明天 他 生病 了， 不 来 学校。",
-            "Jīntiān tā méiyǒu shēngbìng, lái xuéxiào.\n今天 他 没有 生病， 来 学校。"
+            ExerciseOption(id = "u16_s1_p1_q6_o1", text = "Hari ini dia sedang sakit.", isCorrect = true),
+            ExerciseOption(id = "u16_s1_p1_q6_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
+            ExerciseOption(id = "u16_s1_p1_q6_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
+            ExerciseOption(id = "u16_s1_p1_q6_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
         ),
-        audioToSpeak = "今天他生病了，不来学校。"
+        correctAnswer = "Hari ini dia sedang sakit."
     ),
-
-    // 7. Soal 7: Pilihan Gambar (生病 -> sakit)
     Exercise(
         id = "u16_s1_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "生病",
-        targetPinyin = "shēngbìng",
-        targetTranslation = "jatuh sakit",
-        correctAnswer = "jatuh sakit",
-        audioToSpeak = "生病",
-        pictureOptions = listOf(
-            PictureOption("u16_s1_p1_opt7_1", "jatuh sakit", "", R.drawable.ic_med_sick, true),
-            PictureOption("u16_s1_p1_opt7_2", "sehat", "", R.drawable.ic_mod_can, false),
-            PictureOption("u16_s1_p1_opt7_3", "makan", "", R.drawable.art_action_eat, false),
-            PictureOption("u16_s1_p1_opt7_4", "tidur", "", R.drawable.art_action_sleep, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        prompt = "Pilih terjemahan yang tepat",
+        hanziPrompt = "妈妈 带 我 看病",
+        pinyinPrompt = "Māma dài wǒ kànbìng",
+        audioText = "妈妈带我看病。",
+        options = listOf(
+            ExerciseOption(id = "u16_s1_p1_q7_o1", text = "Ibu membawa saya periksa ke dokter.", isCorrect = true),
+            ExerciseOption(id = "u16_s1_p1_q7_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
+            ExerciseOption(id = "u16_s1_p1_q7_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
+            ExerciseOption(id = "u16_s1_p1_q7_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+        ),
+        correctAnswer = "Ibu membawa saya periksa ke dokter."
     ),
-
-    // 8. Soal 8: Ketik Pinyin (rumah sakit -> yīyuàn)
     Exercise(
         id = "u16_s1_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "rumah sakit",
-        sentenceWithBlank = "医院 (________)",
-        targetHanzi = "医院",
-        targetPinyin = "yīyuàn",
-        correctAnswer = "yiyuan",
-        keyboardKeys = listOf("y", "i", "u", "a", "n", "e", "o", "b", "d", "g", "h"),
-        audioToSpeak = "医院"
+        type = ExerciseType.FILL_BLANK,
+        prompt = "Lengkapi terjemahan kalimat: \"Hari ini dia sedang sakit.\" (arti 生病 = ________)",
+        hanziPrompt = "他 今天 生病 了",
+        pinyinPrompt = "Tā jīntiān shēngbìng le",
+        audioText = "他今天生病了。",
+        options = listOf(
+            ExerciseOption(id = "u16_s1_p1_q8_o1", text = "sakit", isCorrect = true),
+            ExerciseOption(id = "u16_s1_p1_q8_o2", text = "berobat", isCorrect = false),
+            ExerciseOption(id = "u16_s1_p1_q8_o3", text = "rumah sakit", isCorrect = false),
+            ExerciseOption(id = "u16_s1_p1_q8_o4", text = "penyakit", isCorrect = false)
+        ),
+        correctAnswer = "sakit"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Ibu saya ada di rumah sakit.)
     Exercise(
         id = "u16_s1_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Ibu ada di rumah sakit.",
-        targetHanzi = "妈妈 在 医院。",
-        targetPinyin = "Māma zài yīyuàn.",
-        wordChips = listOf("妈妈:māma", "在:zài", "医院:yīyuàn", "家里:jiālǐ", "爸爸:bàba"),
-        correctAnswer = "妈妈,在,医院",
-        audioToSpeak = "妈妈在医院。"
+        prompt = "Apa yang Anda dengar?",
+        hanziPrompt = "Hari ini dia sedang sakit.",
+        audioText = "他今天生病了。",
+        wordChips = listOf(
+            WordChip(id = "u16_s1_p1_q9_c1", hanzi = "他", pinyin = "Tā"),
+            WordChip(id = "u16_s1_p1_q9_c2", hanzi = "今天", pinyin = "jīntiān"),
+            WordChip(id = "u16_s1_p1_q9_c3", hanzi = "生病", pinyin = "shēngbìng"),
+            WordChip(id = "u16_s1_p1_q9_c4", hanzi = "了", pinyin = "le")
+        ),
+        correctOrder = listOf("他", "今天", "生病", "了"),
+        correctAnswer = "他今天生病了"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Sakit)
     Exercise(
-        id = "u16_s1_p1_m10_1",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u16_s1_p1_m10_1", "生病", "shēngbìng", "jatuh sakit"),
-            MatchPairItem("u16_s1_p1_m10_2", "医院", "yīyuàn", "rumah sakit"),
-            MatchPairItem("u16_s1_p1_m10_3", "去医院", "qù yīyuàn", "ke rumah sakit"),
-            MatchPairItem("u16_s1_p1_m10_4", "医生", "yīshēng", "dokter")
-        )
+        id = "u16_s1_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        prompt = "Susun kalimat Mandarin yang tepat",
+        hanziPrompt = "Ibu membawa saya periksa ke dokter.",
+        audioText = "妈妈带我看病。",
+        wordChips = listOf(
+            WordChip(id = "u16_s1_p1_q10_c1", hanzi = "妈妈", pinyin = "Māma"),
+            WordChip(id = "u16_s1_p1_q10_c2", hanzi = "带", pinyin = "dài"),
+            WordChip(id = "u16_s1_p1_q10_c3", hanzi = "我", pinyin = "wǒ"),
+            WordChip(id = "u16_s1_p1_q10_c4", hanzi = "看病", pinyin = "kànbìng")
+        ),
+        correctOrder = listOf("妈妈", "带", "我", "看病"),
+        correctAnswer = "妈妈带我看病"
     )
 )
 
 val bab16Stage1Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (看病 -> berobat)
     Exercise(
         id = "u16_s1_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "看病",
-        targetPinyin = "kànbìng",
-        targetTranslation = "berobat ke dokter",
-        correctAnswer = "berobat ke dokter",
-        audioToSpeak = "看病",
-        pictureOptions = listOf(
-            PictureOption("u16_s1_p2_opt1", "berobat", "", R.drawable.ic_med_doctor, true),
-            PictureOption("u16_s1_p2_opt2", "baca buku", "", R.drawable.ic_action_reading, false),
-            PictureOption("u16_s1_p2_opt3", "makan", "", R.drawable.art_action_eat, false),
-            PictureOption("u16_s1_p2_opt4", "tidur", "", R.drawable.art_action_sleep, false)
-        )
+        prompt = "Pilih gambar yang tepat untuk arti kata ini",
+        hanziPrompt = "生病",
+        pinyinPrompt = "shēngbìng",
+        audioText = "生病",
+        options = listOf(
+            ExerciseOption(id = "u16_s1_p2_q1_o1", text = "sakit", imageRes = R.drawable.art_person_dokter, isCorrect = true),
+            ExerciseOption(id = "u16_s1_p2_q1_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
+            ExerciseOption(id = "u16_s1_p2_q1_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
+            ExerciseOption(id = "u16_s1_p2_q1_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
+        ),
+        correctAnswer = "sakit"
     ),
-
-    // 2. Soal 2: Susun Kalimat (Saya pergi ke rumah sakit berobat.)
     Exercise(
         id = "u16_s1_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Saya ke rumah sakit berobat.",
-        targetHanzi = "我 去 医院 看病。",
-        targetPinyin = "Wǒ qù yīyuàn kànbìng.",
-        wordChips = listOf("我:wǒ", "去:qù", "医院:yīyuàn", "看病:kànbìng", "学校:xuéxiào"),
-        correctAnswer = "我,去,医院,看病",
-        audioToSpeak = "我去医院看病。"
+        type = ExerciseType.PICTURE_CHOICE,
+        prompt = "Pilih gambar yang tepat untuk arti kata ini",
+        hanziPrompt = "看病",
+        pinyinPrompt = "kànbìng",
+        audioText = "看病",
+        options = listOf(
+            ExerciseOption(id = "u16_s1_p2_q2_o1", text = "berobat / periksa dokter", imageRes = R.drawable.art_person_dokter, isCorrect = true),
+            ExerciseOption(id = "u16_s1_p2_q2_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
+            ExerciseOption(id = "u16_s1_p2_q2_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
+            ExerciseOption(id = "u16_s1_p2_q2_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
+        ),
+        correctAnswer = "berobat / periksa dokter"
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Berobat & Penyakit)
     Exercise(
-        id = "u16_s1_p2_m3",
+        id = "u16_s1_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
+        prompt = "Pasangkan kosakata Mandarin dengan artinya",
         matchPairs = listOf(
-            MatchPairItem("u16_s1_p2_m1", "病", "bìng", "penyakit / sakit"),
-            MatchPairItem("u16_s1_p2_m2", "看病", "kànbìng", "berobat ke dokter"),
-            MatchPairItem("u16_s1_p2_m3", "没有病", "méiyǒu bìng", "tidak sakit"),
-            MatchPairItem("u16_s1_p2_m4", "大病", "dà bìng", "sakit parah")
+            MatchPair(id = "u16_s1_p2_mp1", left = "生病", leftPinyin = "shēngbìng", right = "sakit"),
+            MatchPair(id = "u16_s1_p2_mp2", left = "看病", leftPinyin = "kànbìng", right = "berobat / periksa dokter"),
+            MatchPair(id = "u16_s1_p2_mp3", left = "医院", leftPinyin = "yīyuàn", right = "rumah sakit"),
+            MatchPair(id = "u16_s1_p2_mp4", left = "病", leftPinyin = "bìng", right = "penyakit / sakit")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (berobat -> kànbìng)
     Exercise(
         id = "u16_s1_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "berobat ke dokter",
-        sentenceWithBlank = "看病 (________)",
-        targetHanzi = "看病",
-        targetPinyin = "kànbìng",
-        correctAnswer = "kanbing",
-        keyboardKeys = listOf("k", "a", "n", "b", "i", "g", "e", "o", "u", "d", "h"),
-        audioToSpeak = "看病"
+        prompt = "Ketik pinyin yang tepat",
+        hanziPrompt = "生病",
+        pinyinPrompt = "shēngbìng",
+        audioText = "生病",
+        targetWord = "生病",
+        correctAnswer = "shengbing",
+        keyboardKeys = listOf("s", "h", "e", "n", "g", "b", "i", "n", "g")
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u16_s1_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Dokter memeriksa dia berobat.",
-        targetHanzi = "医生 给 他 看病。",
-        targetPinyin = "Yīshēng gěi tā kànbìng.",
-        wordChips = listOf("医生:yīshēng", "给:gěi", "他:tā", "看病:kànbìng", "我:wǒ"),
-        correctAnswer = "医生,给,他,看病",
-        illustrationRes = 0,
-        audioToSpeak = "医生给他看病。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        prompt = "Ketik pinyin yang tepat",
+        hanziPrompt = "看病",
+        pinyinPrompt = "kànbìng",
+        audioText = "看病",
+        targetWord = "看病",
+        correctAnswer = "kanbing",
+        keyboardKeys = listOf("k", "a", "n", "b", "i", "n", "g")
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u16_s1_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "他 的 病 好 了。",
-        targetPinyin = "Tā de bìng hǎo le.",
-        targetTranslation = "Penyakitnya sudah sembuh.",
-        correctAnswer = "Tā de bìng hǎo le.\n他 的 病 好 了。",
+        prompt = "Pilih terjemahan yang tepat",
+        hanziPrompt = "天气 变化大 注意 保暖 别 生病",
+        pinyinPrompt = "Tiānqì biànhuàdà zhùyì bǎonuǎn bié shēngbìng",
+        audioText = "天气变化大注意保暖别生病。",
         options = listOf(
-            "Tā de bìng hǎo le.\n他 的 病 好 了。",
-            "Wǒ de bìng hǎo le.\n我 的 病 好 了。",
-            "Tā shēngbìng le.\n他 生病 了。"
+            ExerciseOption(id = "u16_s1_p2_q6_o1", text = "Cuaca berubah drastis, jaga kehangatan agar tidak sakit.", isCorrect = true),
+            ExerciseOption(id = "u16_s1_p2_q6_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
+            ExerciseOption(id = "u16_s1_p2_q6_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
+            ExerciseOption(id = "u16_s1_p2_q6_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
         ),
-        audioToSpeak = "他的病好了。"
+        correctAnswer = "Cuaca berubah drastis, jaga kehangatan agar tidak sakit."
     ),
-
-    // 7. Soal 7: Pilihan Gambar (病 -> sakit / penyakit)
     Exercise(
         id = "u16_s1_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "病",
-        targetPinyin = "bìng",
-        targetTranslation = "penyakit / sakit",
-        correctAnswer = "penyakit / sakit",
-        audioToSpeak = "病",
-        pictureOptions = listOf(
-            PictureOption("u16_s1_p2_opt7_1", "penyakit", "", R.drawable.ic_med_disease, true),
-            PictureOption("u16_s1_p2_opt7_2", "makanan", "", R.drawable.ic_food_chinese_cuisine, false),
-            PictureOption("u16_s1_p2_opt7_3", "uang", "", R.drawable.art_yuan_currency, false),
-            PictureOption("u16_s1_p2_opt7_4", "buku", "", R.drawable.art_edu_book_chinese, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        prompt = "Pilih terjemahan yang tepat",
+        hanziPrompt = "发烧 了就 赶紧去 医院 看病 吧",
+        pinyinPrompt = "Fāshāo lejiù gǎnjǐnqù yīyuàn kànbìng ba",
+        audioText = "发烧了就赶紧去医院看病吧。",
+        options = listOf(
+            ExerciseOption(id = "u16_s1_p2_q7_o1", text = "Kalau demam segeralah pergi berobat ke rumah sakit.", isCorrect = true),
+            ExerciseOption(id = "u16_s1_p2_q7_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
+            ExerciseOption(id = "u16_s1_p2_q7_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
+            ExerciseOption(id = "u16_s1_p2_q7_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+        ),
+        correctAnswer = "Kalau demam segeralah pergi berobat ke rumah sakit."
     ),
-
-    // 8. Soal 8: Ketik Pinyin (penyakit -> bìng)
     Exercise(
         id = "u16_s1_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "sakit / penyakit",
-        sentenceWithBlank = "病 (________)",
-        targetHanzi = "病",
-        targetPinyin = "bìng",
-        correctAnswer = "bing",
-        keyboardKeys = listOf("b", "i", "n", "g", "a", "e", "o", "u", "d", "h", "j"),
-        audioToSpeak = "病"
+        type = ExerciseType.FILL_BLANK,
+        prompt = "Lengkapi terjemahan kalimat: \"Cuaca berubah drastis, jaga kehangatan agar tidak sakit.\" (arti 生病 = ________)",
+        hanziPrompt = "天气 变化大 注意 保暖 别 生病",
+        pinyinPrompt = "Tiānqì biànhuàdà zhùyì bǎonuǎn bié shēngbìng",
+        audioText = "天气变化大注意保暖别生病。",
+        options = listOf(
+            ExerciseOption(id = "u16_s1_p2_q8_o1", text = "sakit", isCorrect = true),
+            ExerciseOption(id = "u16_s1_p2_q8_o2", text = "berobat", isCorrect = false),
+            ExerciseOption(id = "u16_s1_p2_q8_o3", text = "rumah sakit", isCorrect = false),
+            ExerciseOption(id = "u16_s1_p2_q8_o4", text = "penyakit", isCorrect = false)
+        ),
+        correctAnswer = "sakit"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Hari ini saya pergi berobat.)
     Exercise(
         id = "u16_s1_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Hari ini saya pergi berobat.",
-        targetHanzi = "今天 我 去 看病。",
-        targetPinyin = "Jīntiān wǒ qù kànbìng.",
-        wordChips = listOf("今天:jīntiān", "我:wǒ", "去:qù", "看病:kànbìng", "明天:míngtiān"),
-        correctAnswer = "今天,我,去,看病",
-        audioToSpeak = "今天我去看病。"
+        prompt = "Apa yang Anda dengar?",
+        hanziPrompt = "Cuaca berubah drastis, jaga kehangatan agar tidak sakit.",
+        audioText = "天气变化大注意保暖别生病。",
+        wordChips = listOf(
+            WordChip(id = "u16_s1_p2_q9_c1", hanzi = "天气", pinyin = "Tiānqì"),
+            WordChip(id = "u16_s1_p2_q9_c2", hanzi = "变化大", pinyin = "biànhuàdà"),
+            WordChip(id = "u16_s1_p2_q9_c3", hanzi = "注意", pinyin = "zhùyì"),
+            WordChip(id = "u16_s1_p2_q9_c4", hanzi = "保暖", pinyin = "bǎonuǎn"),
+            WordChip(id = "u16_s1_p2_q9_c5", hanzi = "别", pinyin = "bié"),
+            WordChip(id = "u16_s1_p2_q9_c6", hanzi = "生病", pinyin = "shēngbìng")
+        ),
+        correctOrder = listOf("天气", "变化大", "注意", "保暖", "别", "生病"),
+        correctAnswer = "天气变化大注意保暖别生病"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Berobat)
     Exercise(
-        id = "u16_s1_p2_m10_1",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u16_s1_p2_m10_1", "病", "bìng", "penyakit"),
-            MatchPairItem("u16_s1_p2_m10_2", "看病", "kànbìng", "berobat"),
-            MatchPairItem("u16_s1_p2_m10_3", "病好了", "bìng hǎo le", "sudah sembuh"),
-            MatchPairItem("u16_s1_p2_m10_4", "去医院", "qù yīyuàn", "ke RS")
-        )
+        id = "u16_s1_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        prompt = "Susun kalimat Mandarin yang tepat",
+        hanziPrompt = "Kalau demam segeralah pergi berobat ke rumah sakit.",
+        audioText = "发烧了就赶紧去医院看病吧。",
+        wordChips = listOf(
+            WordChip(id = "u16_s1_p2_q10_c1", hanzi = "发烧", pinyin = "Fāshāo"),
+            WordChip(id = "u16_s1_p2_q10_c2", hanzi = "了就", pinyin = "lejiù"),
+            WordChip(id = "u16_s1_p2_q10_c3", hanzi = "赶紧去", pinyin = "gǎnjǐnqù"),
+            WordChip(id = "u16_s1_p2_q10_c4", hanzi = "医院", pinyin = "yīyuàn"),
+            WordChip(id = "u16_s1_p2_q10_c5", hanzi = "看病", pinyin = "kànbìng"),
+            WordChip(id = "u16_s1_p2_q10_c6", hanzi = "吧", pinyin = "ba")
+        ),
+        correctOrder = listOf("发烧", "了就", "赶紧去", "医院", "看病", "吧"),
+        correctAnswer = "发烧了就赶紧去医院看病吧"
     )
 )

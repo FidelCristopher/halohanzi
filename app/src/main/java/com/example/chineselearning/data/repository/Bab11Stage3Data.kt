@@ -1,309 +1,296 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 11 - Stage 3: Belajar & Pelajaran
+ * Kosakata: 学习 (xuéxí), 课 (kè)
+ */
 
 val bab11Stage3Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (书 -> buku)
     Exercise(
         id = "u11_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "书",
-        targetPinyin = "shū",
-        targetTranslation = "buku",
-        correctAnswer = "buku",
-        audioToSpeak = "书",
-        pictureOptions = listOf(
-            PictureOption("u11_s3_p1_opt1", "buku", "", R.drawable.art_edu_book_chinese, true),
-            PictureOption("u11_s3_p1_opt2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u11_s3_p1_opt3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u11_s3_p1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
-        )
+        prompt = "Pilih gambar yang tepat untuk arti kata ini",
+        hanziPrompt = "学习",
+        pinyinPrompt = "xuéxí",
+        audioText = "学习",
+        options = listOf(
+            ExerciseOption(id = "u11_s3_p1_q1_o1", text = "belajar", imageRes = R.drawable.art_person_guru, isCorrect = true),
+            ExerciseOption(id = "u11_s3_p1_q1_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
+            ExerciseOption(id = "u11_s3_p1_q1_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
+            ExerciseOption(id = "u11_s3_p1_q1_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
+        ),
+        correctAnswer = "belajar"
     ),
-
-    // 2. Soal 2: Susun Kalimat (Ini adalah buku saya.)
     Exercise(
         id = "u11_s3_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Ini adalah buku saya.",
-        targetHanzi = "这 是 我 的 书。",
-        targetPinyin = "Zhè shì wǒ de shū.",
-        wordChips = listOf("这:zhè", "是:shì", "我:wǒ", "的:de", "书:shū", "那:nà"),
-        correctAnswer = "这,是,我,的,书",
-        audioToSpeak = "这是我的书。"
+        type = ExerciseType.PICTURE_CHOICE,
+        prompt = "Pilih gambar yang tepat untuk arti kata ini",
+        hanziPrompt = "课",
+        pinyinPrompt = "kè",
+        audioText = "课",
+        options = listOf(
+            ExerciseOption(id = "u11_s3_p1_q2_o1", text = "pelajaran / kelas", imageRes = R.drawable.art_person_guru, isCorrect = true),
+            ExerciseOption(id = "u11_s3_p1_q2_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
+            ExerciseOption(id = "u11_s3_p1_q2_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
+            ExerciseOption(id = "u11_s3_p1_q2_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
+        ),
+        correctAnswer = "pelajaran / kelas"
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Buku & Satuan)
     Exercise(
         id = "u11_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
+        prompt = "Pasangkan kosakata Mandarin dengan artinya",
         matchPairs = listOf(
-            MatchPairItem("u11_s3_p1_m1", "书", "shū", "buku"),
-            MatchPairItem("u11_s3_p1_m2", "本", "běn", "jilid / buah (buku)"),
-            MatchPairItem("u11_s3_p1_m3", "一本书", "yì běn shū", "sebuah buku"),
-            MatchPairItem("u11_s3_p1_m4", "中文书", "Zhōngwén shū", "buku bahasa Mandarin")
+            MatchPair(id = "u11_s3_p1_mp1", left = "学习", leftPinyin = "xuéxí", right = "belajar"),
+            MatchPair(id = "u11_s3_p1_mp2", left = "课", leftPinyin = "kè", right = "pelajaran / kelas"),
+            MatchPair(id = "u11_s3_p1_mp3", left = "学校", leftPinyin = "xuéxiào", right = "sekolah"),
+            MatchPair(id = "u11_s3_p1_mp4", left = "小学", leftPinyin = "xiǎoxué", right = "sekolah dasar (SD)")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (buku -> shū)
     Exercise(
         id = "u11_s3_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "buku",
-        sentenceWithBlank = "书 (________)",
-        targetHanzi = "书",
-        targetPinyin = "shū",
-        correctAnswer = "shu",
-        keyboardKeys = listOf("s", "h", "u", "a", "e", "i", "o", "b", "d", "g", "j"),
-        audioToSpeak = "书"
+        prompt = "Ketik pinyin yang tepat",
+        hanziPrompt = "学习",
+        pinyinPrompt = "xuéxí",
+        audioText = "学习",
+        targetWord = "学习",
+        correctAnswer = "xuexi",
+        keyboardKeys = listOf("x", "u", "e", "x", "i")
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u11_s3_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Di atas meja ada tiga buku.",
-        targetHanzi = "桌子 上 有 三 本 书。",
-        targetPinyin = "Zhuōzi shang yǒu sān běn shū.",
-        wordChips = listOf("桌子:zhuōzi", "上:shang", "有:yǒu", "三:sān", "本:běn", "书:shū"),
-        correctAnswer = "桌子,上,有,三,本,书",
-        illustrationRes = 0,
-        audioToSpeak = "桌子上有三本书。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        prompt = "Ketik pinyin yang tepat",
+        hanziPrompt = "课",
+        pinyinPrompt = "kè",
+        audioText = "课",
+        targetWord = "课",
+        correctAnswer = "ke",
+        keyboardKeys = listOf("k", "e")
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u11_s3_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "我 买 了 两 本 书。",
-        targetPinyin = "Wǒ mǎi le liǎng běn shū.",
-        targetTranslation = "Saya membeli dua buah buku.",
-        correctAnswer = "Wǒ mǎi le liǎng běn shū.\n我 买 了 两 本 书。",
+        prompt = "Pilih terjemahan yang tepat",
+        hanziPrompt = "我 每天 学习 中文",
+        pinyinPrompt = "Wǒ měitiān xuéxí Zhōngwén",
+        audioText = "我每天学习中文。",
         options = listOf(
-            "Wǒ mǎi le liǎng běn shū.\n我 买 了 两 本 书。",
-            "Tā mǎi le liǎng běn shū.\n他 买 了 两 本 书。",
-            "Wǒ mǎi le sān běn shū.\n我 买 了 三 本 书。"
+            ExerciseOption(id = "u11_s3_p1_q6_o1", text = "Saya setiap hari belajar bahasa Mandarin.", isCorrect = true),
+            ExerciseOption(id = "u11_s3_p1_q6_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
+            ExerciseOption(id = "u11_s3_p1_q6_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
+            ExerciseOption(id = "u11_s3_p1_q6_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
         ),
-        audioToSpeak = "我买了两本书。"
+        correctAnswer = "Saya setiap hari belajar bahasa Mandarin."
     ),
-
-    // 7. Soal 7: Pilihan Gambar (本 -> satuan jilid buku)
     Exercise(
         id = "u11_s3_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "本",
-        targetPinyin = "běn",
-        targetTranslation = "jilid (buku)",
-        correctAnswer = "jilid (buku)",
-        audioToSpeak = "本",
-        pictureOptions = listOf(
-            PictureOption("u11_s3_p1_opt7_1", "jilid (buku)", "", R.drawable.ic_edu_book_volume, true),
-            PictureOption("u11_s3_p1_opt7_2", "barang", "", R.drawable.ic_shop_goods, false),
-            PictureOption("u11_s3_p1_opt7_3", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u11_s3_p1_opt7_4", "helai baju", "", R.drawable.ic_shop_piece_clothes, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        prompt = "Pilih terjemahan yang tepat",
+        hanziPrompt = "上午 有 两 节 课",
+        pinyinPrompt = "Shàngwǔ yǒu liǎng jié kè",
+        audioText = "上午有两节课。",
+        options = listOf(
+            ExerciseOption(id = "u11_s3_p1_q7_o1", text = "Pagi ini ada dua jam pelajaran.", isCorrect = true),
+            ExerciseOption(id = "u11_s3_p1_q7_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
+            ExerciseOption(id = "u11_s3_p1_q7_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
+            ExerciseOption(id = "u11_s3_p1_q7_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+        ),
+        correctAnswer = "Pagi ini ada dua jam pelajaran."
     ),
-
-    // 8. Soal 8: Ketik Pinyin (jilid buku -> běn)
     Exercise(
         id = "u11_s3_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "jilid (kata bantu buku)",
-        sentenceWithBlank = "本 (________)",
-        targetHanzi = "本",
-        targetPinyin = "běn",
-        correctAnswer = "ben",
-        keyboardKeys = listOf("b", "e", "n", "a", "i", "o", "u", "d", "g", "h", "j"),
-        audioToSpeak = "本"
+        type = ExerciseType.FILL_BLANK,
+        prompt = "Lengkapi terjemahan kalimat: \"Saya setiap hari belajar bahasa Mandarin.\" (arti 学习 = ________)",
+        hanziPrompt = "我 每天 学习 中文",
+        pinyinPrompt = "Wǒ měitiān xuéxí Zhōngwén",
+        audioText = "我每天学习中文。",
+        options = listOf(
+            ExerciseOption(id = "u11_s3_p1_q8_o1", text = "belajar", isCorrect = true),
+            ExerciseOption(id = "u11_s3_p1_q8_o2", text = "sekolah", isCorrect = false),
+            ExerciseOption(id = "u11_s3_p1_q8_o3", text = "sekolah dasar (SD)", isCorrect = false),
+            ExerciseOption(id = "u11_s3_p1_q8_o4", text = "sekolah menengah", isCorrect = false)
+        ),
+        correctAnswer = "belajar"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Buku ini berapa harganya?)
     Exercise(
         id = "u11_s3_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Buku ini berapa harganya?",
-        targetHanzi = "这 本 书 多少 钱？",
-        targetPinyin = "Zhè běn shū duōshao qián?",
-        wordChips = listOf("这:zhè", "本:běn", "书:shū", "多少:duōshao", "钱？:qián?", "那:nà"),
-        correctAnswer = "这,本,书,多少,钱？",
-        audioToSpeak = "这本书多少钱？"
+        prompt = "Apa yang Anda dengar?",
+        hanziPrompt = "Saya setiap hari belajar bahasa Mandarin.",
+        audioText = "我每天学习中文。",
+        wordChips = listOf(
+            WordChip(id = "u11_s3_p1_q9_c1", hanzi = "我", pinyin = "Wǒ"),
+            WordChip(id = "u11_s3_p1_q9_c2", hanzi = "每天", pinyin = "měitiān"),
+            WordChip(id = "u11_s3_p1_q9_c3", hanzi = "学习", pinyin = "xuéxí"),
+            WordChip(id = "u11_s3_p1_q9_c4", hanzi = "中文", pinyin = "Zhōngwén")
+        ),
+        correctOrder = listOf("我", "每天", "学习", "中文"),
+        correctAnswer = "我每天学习中文"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Buku)
     Exercise(
-        id = "u11_s3_p1_m10_1",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u11_s3_p1_m10_1", "书", "shū", "buku"),
-            MatchPairItem("u11_s3_p1_m10_2", "本", "běn", "jilid"),
-            MatchPairItem("u11_s3_p1_m10_3", "一本书", "yì běn shū", "sebuah buku"),
-            MatchPairItem("u11_s3_p1_m10_4", "买书", "mǎi shū", "beli buku")
-        )
+        id = "u11_s3_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        prompt = "Susun kalimat Mandarin yang tepat",
+        hanziPrompt = "Pagi ini ada dua jam pelajaran.",
+        audioText = "上午有两节课。",
+        wordChips = listOf(
+            WordChip(id = "u11_s3_p1_q10_c1", hanzi = "上午", pinyin = "Shàngwǔ"),
+            WordChip(id = "u11_s3_p1_q10_c2", hanzi = "有", pinyin = "yǒu"),
+            WordChip(id = "u11_s3_p1_q10_c3", hanzi = "两", pinyin = "liǎng"),
+            WordChip(id = "u11_s3_p1_q10_c4", hanzi = "节", pinyin = "jié"),
+            WordChip(id = "u11_s3_p1_q10_c5", hanzi = "课", pinyin = "kè")
+        ),
+        correctOrder = listOf("上午", "有", "两", "节", "课"),
+        correctAnswer = "上午有两节课"
     )
 )
 
 val bab11Stage3Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (书店 -> toko buku)
     Exercise(
         id = "u11_s3_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "书店",
-        targetPinyin = "shūdiàn",
-        targetTranslation = "toko buku",
-        correctAnswer = "toko buku",
-        audioToSpeak = "书店",
-        pictureOptions = listOf(
-            PictureOption("u11_s3_p2_opt1", "toko buku", "", R.drawable.ic_edu_bookstore, true),
-            PictureOption("u11_s3_p2_opt2", "restoran", "", R.drawable.art_food_restaurant, false),
-            PictureOption("u11_s3_p2_opt3", "sekolah", "", R.drawable.art_edu_school, false),
-            PictureOption("u11_s3_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
-        )
+        prompt = "Pilih gambar yang tepat untuk arti kata ini",
+        hanziPrompt = "学习",
+        pinyinPrompt = "xuéxí",
+        audioText = "学习",
+        options = listOf(
+            ExerciseOption(id = "u11_s3_p2_q1_o1", text = "belajar", imageRes = R.drawable.art_person_guru, isCorrect = true),
+            ExerciseOption(id = "u11_s3_p2_q1_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
+            ExerciseOption(id = "u11_s3_p2_q1_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
+            ExerciseOption(id = "u11_s3_p2_q1_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
+        ),
+        correctAnswer = "belajar"
     ),
-
-    // 2. Soal 2: Susun Kalimat (Saya pergi ke toko buku membeli buku.)
     Exercise(
         id = "u11_s3_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Saya ke toko buku beli buku.",
-        targetHanzi = "我 去 书店 买 书。",
-        targetPinyin = "Wǒ qù shūdiàn mǎi shū.",
-        wordChips = listOf("我:wǒ", "去:qù", "书店:shūdiàn", "买:mǎi", "书:shū", "来:lái", "卖:mài"),
-        correctAnswer = "我,去,书店,买,书",
-        audioToSpeak = "我去书店买书。"
+        type = ExerciseType.PICTURE_CHOICE,
+        prompt = "Pilih gambar yang tepat untuk arti kata ini",
+        hanziPrompt = "课",
+        pinyinPrompt = "kè",
+        audioText = "课",
+        options = listOf(
+            ExerciseOption(id = "u11_s3_p2_q2_o1", text = "pelajaran / kelas", imageRes = R.drawable.art_person_guru, isCorrect = true),
+            ExerciseOption(id = "u11_s3_p2_q2_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
+            ExerciseOption(id = "u11_s3_p2_q2_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
+            ExerciseOption(id = "u11_s3_p2_q2_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
+        ),
+        correctAnswer = "pelajaran / kelas"
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Toko Buku & Buku)
     Exercise(
         id = "u11_s3_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
+        prompt = "Pasangkan kosakata Mandarin dengan artinya",
         matchPairs = listOf(
-            MatchPairItem("u11_s3_p2_m1", "书店", "shūdiàn", "toko buku"),
-            MatchPairItem("u11_s3_p2_m2", "去书店", "qù shūdiàn", "pergi ke toko buku"),
-            MatchPairItem("u11_s3_p2_m3", "买书", "mǎi shū", "beli buku"),
-            MatchPairItem("u11_s3_p2_m4", "很多书", "hěnduō shū", "banyak buku")
+            MatchPair(id = "u11_s3_p2_mp1", left = "学习", leftPinyin = "xuéxí", right = "belajar"),
+            MatchPair(id = "u11_s3_p2_mp2", left = "课", leftPinyin = "kè", right = "pelajaran / kelas"),
+            MatchPair(id = "u11_s3_p2_mp3", left = "学校", leftPinyin = "xuéxiào", right = "sekolah"),
+            MatchPair(id = "u11_s3_p2_mp4", left = "小学", leftPinyin = "xiǎoxué", right = "sekolah dasar (SD)")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (toko buku -> shūdiàn)
     Exercise(
         id = "u11_s3_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "toko buku",
-        sentenceWithBlank = "书店 (________)",
-        targetHanzi = "书店",
-        targetPinyin = "shūdiàn",
-        correctAnswer = "shudian",
-        keyboardKeys = listOf("s", "h", "u", "d", "i", "a", "n", "e", "o", "b", "g"),
-        audioToSpeak = "书店"
+        prompt = "Ketik pinyin yang tepat",
+        hanziPrompt = "学习",
+        pinyinPrompt = "xuéxí",
+        audioText = "学习",
+        targetWord = "学习",
+        correctAnswer = "xuexi",
+        keyboardKeys = listOf("x", "u", "e", "x", "i")
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u11_s3_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Toko buku ada di depan sekolah.",
-        targetHanzi = "书店 在 学校 前面。",
-        targetPinyin = "Shūdiàn zài xuéxiào qiánmiàn.",
-        wordChips = listOf("书店:shūdiàn", "在:zài", "学校:xuéxiào", "前面:qiánmiàn", "后面:hòumiàn"),
-        correctAnswer = "书店,在,学校,前面",
-        illustrationRes = 0,
-        audioToSpeak = "书店在学校前面。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        prompt = "Ketik pinyin yang tepat",
+        hanziPrompt = "课",
+        pinyinPrompt = "kè",
+        audioText = "课",
+        targetWord = "课",
+        correctAnswer = "ke",
+        keyboardKeys = listOf("k", "e")
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u11_s3_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "书店 里 有 很多 书。",
-        targetPinyin = "Shūdiàn lǐ yǒu hěnduō shū.",
-        targetTranslation = "Di dalam toko buku ada banyak buku.",
-        correctAnswer = "Shūdiàn lǐ yǒu hěnduō shū.\n书店 里 有 很多 书。",
+        prompt = "Pilih terjemahan yang tepat",
+        hanziPrompt = "大家 一起 学习 进步 会更 快",
+        pinyinPrompt = "Dàjiā yìqǐ xuéxí jìnbù huìgèng kuài",
+        audioText = "大家一起学习进步会更快。",
         options = listOf(
-            "Shūdiàn lǐ yǒu hěnduō shū.\n书店 里 有 很多 书。",
-            "Shāngdiàn lǐ yǒu hěnduō shū.\n商店 里 有 很多 书。",
-            "Fàndiàn lǐ yǒu hěnduō shū.\n饭店 里 有 很多 书。"
+            ExerciseOption(id = "u11_s3_p2_q6_o1", text = "Belajar bersama-sama kemajuannya akan lebih cepat.", isCorrect = true),
+            ExerciseOption(id = "u11_s3_p2_q6_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
+            ExerciseOption(id = "u11_s3_p2_q6_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
+            ExerciseOption(id = "u11_s3_p2_q6_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
         ),
-        audioToSpeak = "书店里有很多书。"
+        correctAnswer = "Belajar bersama-sama kemajuannya akan lebih cepat."
     ),
-
-    // 7. Soal 7: Pilihan Gambar (去书店 -> ke toko buku)
     Exercise(
         id = "u11_s3_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "书店",
-        targetPinyin = "shūdiàn",
-        targetTranslation = "toko buku",
-        correctAnswer = "toko buku",
-        audioToSpeak = "书店",
-        pictureOptions = listOf(
-            PictureOption("u11_s3_p2_opt7_1", "toko buku", "", R.drawable.ic_edu_bookstore, true),
-            PictureOption("u11_s3_p2_opt7_2", "restoran", "", R.drawable.art_food_restaurant, false),
-            PictureOption("u11_s3_p2_opt7_3", "sekolah", "", R.drawable.art_edu_school, false),
-            PictureOption("u11_s3_p2_opt7_4", "stasiun", "", R.drawable.art_trans_train_station, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        prompt = "Pilih terjemahan yang tepat",
+        hanziPrompt = "这 节 汉语 课 非常 有意思",
+        pinyinPrompt = "Zhè jié Hànyǔ kè fēicháng yǒuyìsi",
+        audioText = "这节汉语课非常有意思。",
+        options = listOf(
+            ExerciseOption(id = "u11_s3_p2_q7_o1", text = "Kelas bahasa Mandarin ini sangat menarik.", isCorrect = true),
+            ExerciseOption(id = "u11_s3_p2_q7_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
+            ExerciseOption(id = "u11_s3_p2_q7_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
+            ExerciseOption(id = "u11_s3_p2_q7_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+        ),
+        correctAnswer = "Kelas bahasa Mandarin ini sangat menarik."
     ),
-
-    // 8. Soal 8: Ketik Pinyin (sebuah buku -> yì běn shū)
     Exercise(
         id = "u11_s3_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "sebuah buku",
-        sentenceWithBlank = "一本书 (________)",
-        targetHanzi = "一本书",
-        targetPinyin = "yìběnshū",
-        correctAnswer = "yibenshu",
-        keyboardKeys = listOf("y", "i", "b", "e", "n", "s", "h", "u", "a", "o", "d"),
-        audioToSpeak = "一本书"
+        type = ExerciseType.FILL_BLANK,
+        prompt = "Lengkapi terjemahan kalimat: \"Belajar bersama-sama kemajuannya akan lebih cepat.\" (arti 学习 = ________)",
+        hanziPrompt = "大家 一起 学习 进步 会更 快",
+        pinyinPrompt = "Dàjiā yìqǐ xuéxí jìnbù huìgèng kuài",
+        audioText = "大家一起学习进步会更快。",
+        options = listOf(
+            ExerciseOption(id = "u11_s3_p2_q8_o1", text = "belajar", isCorrect = true),
+            ExerciseOption(id = "u11_s3_p2_q8_o2", text = "sekolah", isCorrect = false),
+            ExerciseOption(id = "u11_s3_p2_q8_o3", text = "sekolah dasar (SD)", isCorrect = false),
+            ExerciseOption(id = "u11_s3_p2_q8_o4", text = "sekolah menengah", isCorrect = false)
+        ),
+        correctAnswer = "belajar"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Dia membeli sebuah buku baru.)
     Exercise(
         id = "u11_s3_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Dia beli sebuah buku baru.",
-        targetHanzi = "他 买 了 一 本 新 书。",
-        targetPinyin = "Tā mǎi le yì běn xīn shū.",
-        wordChips = listOf("他:tā", "买:mǎi", "了:le", "一:yì", "本:běn", "新:xīn", "书:shū"),
-        correctAnswer = "他,买,了,一,本,新,书",
-        audioToSpeak = "他买了一本新书。"
+        prompt = "Apa yang Anda dengar?",
+        hanziPrompt = "Belajar bersama-sama kemajuannya akan lebih cepat.",
+        audioText = "大家一起学习进步会更快。",
+        wordChips = listOf(
+            WordChip(id = "u11_s3_p2_q9_c1", hanzi = "大家", pinyin = "Dàjiā"),
+            WordChip(id = "u11_s3_p2_q9_c2", hanzi = "一起", pinyin = "yìqǐ"),
+            WordChip(id = "u11_s3_p2_q9_c3", hanzi = "学习", pinyin = "xuéxí"),
+            WordChip(id = "u11_s3_p2_q9_c4", hanzi = "进步", pinyin = "jìnbù"),
+            WordChip(id = "u11_s3_p2_q9_c5", hanzi = "会更", pinyin = "huìgèng"),
+            WordChip(id = "u11_s3_p2_q9_c6", hanzi = "快", pinyin = "kuài")
+        ),
+        correctOrder = listOf("大家", "一起", "学习", "进步", "会更", "快"),
+        correctAnswer = "大家一起学习进步会更快"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Toko Buku)
     Exercise(
-        id = "u11_s3_p2_m10_1",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u11_s3_p2_m10_1", "书店", "shūdiàn", "toko buku"),
-            MatchPairItem("u11_s3_p2_m10_2", "一本书", "yì běn shū", "sebuah buku"),
-            MatchPairItem("u11_s3_p2_m10_3", "新书", "xīn shū", "buku baru"),
-            MatchPairItem("u11_s3_p2_m10_4", "买书", "mǎi shū", "beli buku")
-        )
+        id = "u11_s3_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        prompt = "Susun kalimat Mandarin yang tepat",
+        hanziPrompt = "Kelas bahasa Mandarin ini sangat menarik.",
+        audioText = "这节汉语课非常有意思。",
+        wordChips = listOf(
+            WordChip(id = "u11_s3_p2_q10_c1", hanzi = "这", pinyin = "Zhè"),
+            WordChip(id = "u11_s3_p2_q10_c2", hanzi = "节", pinyin = "jié"),
+            WordChip(id = "u11_s3_p2_q10_c3", hanzi = "汉语", pinyin = "Hànyǔ"),
+            WordChip(id = "u11_s3_p2_q10_c4", hanzi = "课", pinyin = "kè"),
+            WordChip(id = "u11_s3_p2_q10_c5", hanzi = "非常", pinyin = "fēicháng"),
+            WordChip(id = "u11_s3_p2_q10_c6", hanzi = "有意思", pinyin = "yǒuyìsi")
+        ),
+        correctOrder = listOf("这", "节", "汉语", "课", "非常", "有意思"),
+        correctAnswer = "这节汉语课非常有意思"
     )
 )

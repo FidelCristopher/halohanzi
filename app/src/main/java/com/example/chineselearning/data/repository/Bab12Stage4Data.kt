@@ -1,309 +1,295 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 12 - Stage 4: Komputer & Tuan
+ * Kosakata: 电脑 (diànnǎo), 先生 (xiānsheng)
+ */
 
 val bab12Stage4Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (给 -> memberi / kepada)
     Exercise(
         id = "u12_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "给",
-        targetPinyin = "gěi",
-        targetTranslation = "memberi / kepada",
-        correctAnswer = "memberi / kepada",
-        audioToSpeak = "给",
-        pictureOptions = listOf(
-            PictureOption("u12_s4_p1_opt1", "memberi / kepada", "", R.drawable.ic_work_give, true),
-            PictureOption("u12_s4_p1_opt2", "mencari", "", R.drawable.ic_work_search, false),
-            PictureOption("u12_s4_p1_opt3", "membeli", "", R.drawable.ic_shop_buy, false),
-            PictureOption("u12_s4_p1_opt4", "bekerja", "", R.drawable.ic_work_job, false)
-        )
+        prompt = "Pilih gambar yang tepat untuk arti kata ini",
+        hanziPrompt = "电脑",
+        pinyinPrompt = "diànnǎo",
+        audioText = "电脑",
+        options = listOf(
+            ExerciseOption(id = "u12_s4_p1_q1_o1", text = "komputer / laptop", imageRes = R.drawable.art_digi_internet, isCorrect = true),
+            ExerciseOption(id = "u12_s4_p1_q1_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
+            ExerciseOption(id = "u12_s4_p1_q1_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
+            ExerciseOption(id = "u12_s4_p1_q1_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
+        ),
+        correctAnswer = "komputer / laptop"
     ),
-
-    // 2. Soal 2: Susun Kalimat (Tolong beri saya sebuah cangkir.)
     Exercise(
         id = "u12_s4_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Beri saya sebuah cangkir.",
-        targetHanzi = "请 给 我 一个 杯子。",
-        targetPinyin = "Qǐng gěi wǒ yí gè bēizi.",
-        wordChips = listOf("请:qǐng", "给:gěi", "我:wǒ", "一个:yí gè", "杯子:bēizi", "书:shū"),
-        correctAnswer = "请,给,我,一个,杯子",
-        audioToSpeak = "请给我一个杯子。"
+        type = ExerciseType.PICTURE_CHOICE,
+        prompt = "Pilih gambar yang tepat untuk arti kata ini",
+        hanziPrompt = "先生",
+        pinyinPrompt = "xiānsheng",
+        audioText = "先生",
+        options = listOf(
+            ExerciseOption(id = "u12_s4_p1_q2_o1", text = "Tuan / Bapak", imageRes = R.drawable.art_edu_study, isCorrect = true),
+            ExerciseOption(id = "u12_s4_p1_q2_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
+            ExerciseOption(id = "u12_s4_p1_q2_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
+            ExerciseOption(id = "u12_s4_p1_q2_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
+        ),
+        correctAnswer = "Tuan / Bapak"
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Memberi & Kepada)
     Exercise(
         id = "u12_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
+        prompt = "Pasangkan kosakata Mandarin dengan artinya",
         matchPairs = listOf(
-            MatchPairItem("u12_s4_p1_m1", "给", "gěi", "memberi / untuk"),
-            MatchPairItem("u12_s4_p1_m2", "给我", "gěi wǒ", "beri saya"),
-            MatchPairItem("u12_s4_p1_m3", "打电话", "dǎ diànhuà", "menelepon"),
-            MatchPairItem("u12_s4_p1_m4", "给他", "gěi tā", "beri dia")
+            MatchPair(id = "u12_s4_p1_mp1", left = "电脑", leftPinyin = "diànnǎo", right = "komputer / laptop"),
+            MatchPair(id = "u12_s4_p1_mp2", left = "先生", leftPinyin = "xiānsheng", right = "Tuan / Bapak"),
+            MatchPair(id = "u12_s4_p1_mp3", left = "工作", leftPinyin = "gōngzuò", right = "bekerja / pekerjaan"),
+            MatchPair(id = "u12_s4_p1_mp4", left = "公司", leftPinyin = "gōngsī", right = "perusahaan / kantor")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (memberi/kepada -> gěi)
     Exercise(
         id = "u12_s4_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "memberi / kepada",
-        sentenceWithBlank = "给 (________)",
-        targetHanzi = "给",
-        targetPinyin = "gěi",
-        correctAnswer = "gei",
-        keyboardKeys = listOf("g", "e", "i", "a", "o", "u", "b", "d", "h", "j", "l"),
-        audioToSpeak = "给"
+        prompt = "Ketik pinyin yang tepat",
+        hanziPrompt = "电脑",
+        pinyinPrompt = "diànnǎo",
+        audioText = "电脑",
+        targetWord = "电脑",
+        correctAnswer = "diannao",
+        keyboardKeys = listOf("d", "i", "a", "n", "n", "a", "o")
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u12_s4_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Saya menelepon Tuan Wang.",
-        targetHanzi = "我 给 王 先生 打 电话。",
-        targetPinyin = "Wǒ gěi Wáng xiānsheng dǎ diànhuà.",
-        wordChips = listOf("我:wǒ", "给:gěi", "王:Wáng", "先生:xiānsheng", "打:dǎ", "电话:diànhuà"),
-        correctAnswer = "我,给,王,先生,打,电话",
-        illustrationRes = 0,
-        audioToSpeak = "我给王先生打电话。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        prompt = "Ketik pinyin yang tepat",
+        hanziPrompt = "先生",
+        pinyinPrompt = "xiānsheng",
+        audioText = "先生",
+        targetWord = "先生",
+        correctAnswer = "xiansheng",
+        keyboardKeys = listOf("x", "i", "a", "n", "s", "h", "e", "n", "g")
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u12_s4_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "他 给 了 我 一 本 书。",
-        targetPinyin = "Tā gěi le wǒ yì běn shū.",
-        targetTranslation = "Dia memberi saya sebuah buku.",
-        correctAnswer = "Tā gěi le wǒ yì běn shū.\n他 给 了 我 一 本 书。",
+        prompt = "Pilih terjemahan yang tepat",
+        hanziPrompt = "我 用 电脑 办公",
+        pinyinPrompt = "Wǒ yòng diànnǎo bàngōng",
+        audioText = "我用电脑办公。",
         options = listOf(
-            "Tā gěi le wǒ yì běn shū.\n他 给 了 我 一 本 书。",
-            "Wǒ gěi le tā yì běn shū.\n我 给 了 他 一 本 书。",
-            "Tā mǎi le wǒ yì běn shū.\n他 买 了 我 一 本 书。"
+            ExerciseOption(id = "u12_s4_p1_q6_o1", text = "Saya bekerja menggunakan komputer.", isCorrect = true),
+            ExerciseOption(id = "u12_s4_p1_q6_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
+            ExerciseOption(id = "u12_s4_p1_q6_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
+            ExerciseOption(id = "u12_s4_p1_q6_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
         ),
-        audioToSpeak = "他给了我一本书。"
+        correctAnswer = "Saya bekerja menggunakan komputer."
     ),
-
-    // 7. Soal 7: Pilihan Gambar (给你 -> memberikan untukmu)
     Exercise(
         id = "u12_s4_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "给",
-        targetPinyin = "gěi",
-        targetTranslation = "memberi",
-        correctAnswer = "memberi",
-        audioToSpeak = "给",
-        pictureOptions = listOf(
-            PictureOption("u12_s4_p1_opt7_1", "memberi", "", R.drawable.ic_work_give, true),
-            PictureOption("u12_s4_p1_opt7_2", "mencari", "", R.drawable.ic_work_search, false),
-            PictureOption("u12_s4_p1_opt7_3", "menulis", "", R.drawable.ic_edu_write, false),
-            PictureOption("u12_s4_p1_opt7_4", "tidur", "", R.drawable.art_action_sleep, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        prompt = "Pilih terjemahan yang tepat",
+        hanziPrompt = "王 先生 您 好",
+        pinyinPrompt = "Wáng xiānsheng nín hǎo",
+        audioText = "王先生您好。",
+        options = listOf(
+            ExerciseOption(id = "u12_s4_p1_q7_o1", text = "Halo, Bapak Wang.", isCorrect = true),
+            ExerciseOption(id = "u12_s4_p1_q7_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
+            ExerciseOption(id = "u12_s4_p1_q7_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
+            ExerciseOption(id = "u12_s4_p1_q7_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+        ),
+        correctAnswer = "Halo, Bapak Wang."
     ),
-
-    // 8. Soal 8: Ketik Pinyin (untukmu -> gěinǐ)
     Exercise(
         id = "u12_s4_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "untukmu / memberi kamu",
-        sentenceWithBlank = "给你 (________)",
-        targetHanzi = "给你",
-        targetPinyin = "gěinǐ",
-        correctAnswer = "geini",
-        keyboardKeys = listOf("g", "e", "i", "n", "a", "o", "u", "b", "d", "h", "j"),
-        audioToSpeak = "给你"
+        type = ExerciseType.FILL_BLANK,
+        prompt = "Lengkapi terjemahan kalimat: \"Saya bekerja menggunakan komputer.\" (arti 电脑 = ________)",
+        hanziPrompt = "我 用 电脑 办公",
+        pinyinPrompt = "Wǒ yòng diànnǎo bàngōng",
+        audioText = "我用电脑办公。",
+        options = listOf(
+            ExerciseOption(id = "u12_s4_p1_q8_o1", text = "komputer", isCorrect = true),
+            ExerciseOption(id = "u12_s4_p1_q8_o2", text = "bekerja", isCorrect = false),
+            ExerciseOption(id = "u12_s4_p1_q8_o3", text = "perusahaan", isCorrect = false),
+            ExerciseOption(id = "u12_s4_p1_q8_o4", text = "berangkat kerja", isCorrect = false)
+        ),
+        correctAnswer = "komputer"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Ini kuberikan untukmu.)
     Exercise(
         id = "u12_s4_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Ini saya berikan untukmu.",
-        targetHanzi = "这个 给 你。",
-        targetPinyin = "Zhège gěi nǐ.",
-        wordChips = listOf("这个:zhège", "给:gěi", "你:nǐ", "我:wǒ", "那个:nàge"),
-        correctAnswer = "这个,给,你",
-        audioToSpeak = "这个给你。"
+        prompt = "Apa yang Anda dengar?",
+        hanziPrompt = "Saya bekerja menggunakan komputer.",
+        audioText = "我用电脑办公。",
+        wordChips = listOf(
+            WordChip(id = "u12_s4_p1_q9_c1", hanzi = "我", pinyin = "Wǒ"),
+            WordChip(id = "u12_s4_p1_q9_c2", hanzi = "用", pinyin = "yòng"),
+            WordChip(id = "u12_s4_p1_q9_c3", hanzi = "电脑", pinyin = "diànnǎo"),
+            WordChip(id = "u12_s4_p1_q9_c4", hanzi = "办公", pinyin = "bàngōng")
+        ),
+        correctOrder = listOf("我", "用", "电脑", "办公"),
+        correctAnswer = "我用电脑办公"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Memberi)
     Exercise(
-        id = "u12_s4_p1_m10_1",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u12_s4_p1_m10_1", "给你", "gěi nǐ", "untukmu"),
-            MatchPairItem("u12_s4_p1_m10_2", "给我", "gěi wǒ", "beri saya"),
-            MatchPairItem("u12_s4_p1_m10_3", "给老师", "gěi lǎoshī", "kepada guru"),
-            MatchPairItem("u12_s4_p1_m10_4", "打电话", "dǎ diànhuà", "menelepon")
-        )
+        id = "u12_s4_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        prompt = "Susun kalimat Mandarin yang tepat",
+        hanziPrompt = "Halo, Bapak Wang.",
+        audioText = "王先生您好。",
+        wordChips = listOf(
+            WordChip(id = "u12_s4_p1_q10_c1", hanzi = "王", pinyin = "Wáng"),
+            WordChip(id = "u12_s4_p1_q10_c2", hanzi = "先生", pinyin = "xiānsheng"),
+            WordChip(id = "u12_s4_p1_q10_c3", hanzi = "您", pinyin = "nín"),
+            WordChip(id = "u12_s4_p1_q10_c4", hanzi = "好", pinyin = "hǎo")
+        ),
+        correctOrder = listOf("王", "先生", "您", "好"),
+        correctAnswer = "王先生您好"
     )
 )
 
 val bab12Stage4Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (没关系 -> tidak apa-apa)
     Exercise(
         id = "u12_s4_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "没关系",
-        targetPinyin = "méi guānxi",
-        targetTranslation = "tidak apa-apa",
-        correctAnswer = "tidak apa-apa",
-        audioToSpeak = "没关系",
-        pictureOptions = listOf(
-            PictureOption("u12_s4_p2_opt1", "tidak apa-apa", "", R.drawable.ic_work_no_problem, true),
-            PictureOption("u12_s4_p2_opt2", "terima kasih", "", R.drawable.ic_handshake, false),
-            PictureOption("u12_s4_p2_opt3", "bekerja", "", R.drawable.ic_work_job, false),
-            PictureOption("u12_s4_p2_opt4", "sampai jumpa", "", R.drawable.ic_hand_wave, false)
-        )
+        prompt = "Pilih gambar yang tepat untuk arti kata ini",
+        hanziPrompt = "电脑",
+        pinyinPrompt = "diànnǎo",
+        audioText = "电脑",
+        options = listOf(
+            ExerciseOption(id = "u12_s4_p2_q1_o1", text = "komputer / laptop", imageRes = R.drawable.art_digi_internet, isCorrect = true),
+            ExerciseOption(id = "u12_s4_p2_q1_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
+            ExerciseOption(id = "u12_s4_p2_q1_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
+            ExerciseOption(id = "u12_s4_p2_q1_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
+        ),
+        correctAnswer = "komputer / laptop"
     ),
-
-    // 2. Soal 2: Susun Kalimat (Maaf! - Tidak apa-apa.)
     Exercise(
         id = "u12_s4_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Tidak apa-apa.",
-        targetHanzi = "没关系。",
-        targetPinyin = "Méi guānxi.",
-        wordChips = listOf("没关系:méi guānxi", "对不起:duìbuqǐ", "谢谢:xièxie", "不客气:bú kèqi"),
-        correctAnswer = "没关系",
-        audioToSpeak = "没关系。"
+        type = ExerciseType.PICTURE_CHOICE,
+        prompt = "Pilih gambar yang tepat untuk arti kata ini",
+        hanziPrompt = "先生",
+        pinyinPrompt = "xiānsheng",
+        audioText = "先生",
+        options = listOf(
+            ExerciseOption(id = "u12_s4_p2_q2_o1", text = "Tuan / Bapak", imageRes = R.drawable.art_two_friends, isCorrect = true),
+            ExerciseOption(id = "u12_s4_p2_q2_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
+            ExerciseOption(id = "u12_s4_p2_q2_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
+            ExerciseOption(id = "u12_s4_p2_q2_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
+        ),
+        correctAnswer = "Tuan / Bapak"
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Etiket Sopan Santun)
     Exercise(
-        id = "u12_s4_p2_m3",
+        id = "u12_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
+        prompt = "Pasangkan kosakata Mandarin dengan artinya",
         matchPairs = listOf(
-            MatchPairItem("u12_s4_p2_m1", "对不起", "duìbuqǐ", "maaf"),
-            MatchPairItem("u12_s4_p2_m2", "没关系", "méi guānxi", "tidak apa-apa"),
-            MatchPairItem("u12_s4_p2_m3", "谢谢", "xièxie", "terima kasih"),
-            MatchPairItem("u12_s4_p2_m4", "没事", "méishì", "tidak masalah")
+            MatchPair(id = "u12_s4_p2_mp1", left = "电脑", leftPinyin = "diànnǎo", right = "komputer / laptop"),
+            MatchPair(id = "u12_s4_p2_mp2", left = "先生", leftPinyin = "xiānsheng", right = "Tuan / Bapak"),
+            MatchPair(id = "u12_s4_p2_mp3", left = "工作", leftPinyin = "gōngzuò", right = "bekerja / pekerjaan"),
+            MatchPair(id = "u12_s4_p2_mp4", left = "公司", leftPinyin = "gōngsī", right = "perusahaan / kantor")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (tidak apa-apa -> méiguānxi)
     Exercise(
         id = "u12_s4_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "tidak apa-apa",
-        sentenceWithBlank = "没关系 (________)",
-        targetHanzi = "没关系",
-        targetPinyin = "méiguānxi",
-        correctAnswer = "meiguanxi",
-        keyboardKeys = listOf("m", "e", "i", "g", "u", "a", "n", "x", "o", "b", "d"),
-        audioToSpeak = "没关系"
+        prompt = "Ketik pinyin yang tepat",
+        hanziPrompt = "电脑",
+        pinyinPrompt = "diànnǎo",
+        audioText = "电脑",
+        targetWord = "电脑",
+        correctAnswer = "diannao",
+        keyboardKeys = listOf("d", "i", "a", "n", "n", "a", "o")
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u12_s4_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Tidak ada masalah, terima kasih.",
-        targetHanzi = "没事， 谢谢 你。",
-        targetPinyin = "Méishì, xièxie nǐ.",
-        wordChips = listOf("没事，:méishì,", "谢谢:xièxie", "你。:nǐ.", "对不起:duìbuqǐ", "没关系:méi guānxi"),
-        correctAnswer = "没事，,谢谢,你。",
-        illustrationRes = 0,
-        audioToSpeak = "没事，谢谢你。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        prompt = "Ketik pinyin yang tepat",
+        hanziPrompt = "先生",
+        pinyinPrompt = "xiānsheng",
+        audioText = "先生",
+        targetWord = "先生",
+        correctAnswer = "xiansheng",
+        keyboardKeys = listOf("x", "i", "a", "n", "s", "h", "e", "n", "g")
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u12_s4_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "对不起！ 没关系。",
-        targetPinyin = "Duìbuqǐ! Méi guānxi.",
-        targetTranslation = "Maaf! Tidak apa-apa.",
-        correctAnswer = "Duìbuqǐ! Méi guānxi.\n对不起！ 没关系。",
+        prompt = "Pilih terjemahan yang tepat",
+        hanziPrompt = "这台新 电脑 运行 得 非常 快",
+        pinyinPrompt = "Zhètáixīn diànnǎo yùnxíng de fēicháng kuài",
+        audioText = "这台新电脑运行得非常快。",
         options = listOf(
-            "Duìbuqǐ! Méi guānxi.\n对不起！ 没关系。",
-            "Xièxie! Bú kèqi.\n谢谢！ 不 客气。",
-            "Nǐhǎo! Zàijiàn.\n你好！ 再见。"
+            ExerciseOption(id = "u12_s4_p2_q6_o1", text = "Komputer baru ini berjalan sangat cepat.", isCorrect = true),
+            ExerciseOption(id = "u12_s4_p2_q6_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
+            ExerciseOption(id = "u12_s4_p2_q6_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
+            ExerciseOption(id = "u12_s4_p2_q6_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
         ),
-        audioToSpeak = "对不起！没关系。"
+        correctAnswer = "Komputer baru ini berjalan sangat cepat."
     ),
-
-    // 7. Soal 7: Pilihan Gambar (没事 -> tidak masalah)
     Exercise(
         id = "u12_s4_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "没事",
-        targetPinyin = "méishì",
-        targetTranslation = "tidak masalah",
-        correctAnswer = "tidak masalah",
-        audioToSpeak = "没事",
-        pictureOptions = listOf(
-            PictureOption("u12_s4_p2_opt7_1", "tidak masalah", "", R.drawable.ic_work_no_problem, true),
-            PictureOption("u12_s4_p2_opt7_2", "ada urusan", "", R.drawable.art_work_clipboard, false),
-            PictureOption("u12_s4_p2_opt7_3", "bekerja", "", R.drawable.ic_work_job, false),
-            PictureOption("u12_s4_p2_opt7_4", "terima kasih", "", R.drawable.ic_handshake, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        prompt = "Pilih terjemahan yang tepat",
+        hanziPrompt = "请问李 先生 现在 在 办公室 吗",
+        pinyinPrompt = "QǐngwènLǐ xiānsheng xiànzài zài bàngōngshì ma",
+        audioText = "请问李先生现在在办公室吗。",
+        options = listOf(
+            ExerciseOption(id = "u12_s4_p2_q7_o1", text = "Permisi, apakah Bapak Li sekarang ada di ruang kantor?", isCorrect = true),
+            ExerciseOption(id = "u12_s4_p2_q7_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
+            ExerciseOption(id = "u12_s4_p2_q7_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
+            ExerciseOption(id = "u12_s4_p2_q7_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+        ),
+        correctAnswer = "Permisi, apakah Bapak Li sekarang ada di ruang kantor?"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (tidak masalah -> méishì)
     Exercise(
         id = "u12_s4_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "tidak masalah",
-        sentenceWithBlank = "没事 (________)",
-        targetHanzi = "没事",
-        targetPinyin = "méishì",
-        correctAnswer = "meishi",
-        keyboardKeys = listOf("m", "e", "i", "s", "h", "a", "o", "u", "b", "d", "g"),
-        audioToSpeak = "没事"
+        type = ExerciseType.FILL_BLANK,
+        prompt = "Lengkapi terjemahan kalimat: \"Komputer baru ini berjalan sangat cepat.\" (arti 电脑 = ________)",
+        hanziPrompt = "这台新 电脑 运行 得 非常 快",
+        pinyinPrompt = "Zhètáixīn diànnǎo yùnxíng de fēicháng kuài",
+        audioText = "这台新电脑运行得非常快。",
+        options = listOf(
+            ExerciseOption(id = "u12_s4_p2_q8_o1", text = "komputer", isCorrect = true),
+            ExerciseOption(id = "u12_s4_p2_q8_o2", text = "bekerja", isCorrect = false),
+            ExerciseOption(id = "u12_s4_p2_q8_o3", text = "perusahaan", isCorrect = false),
+            ExerciseOption(id = "u12_s4_p2_q8_o4", text = "berangkat kerja", isCorrect = false)
+        ),
+        correctAnswer = "komputer"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Tidak masalah, jangan khawatir.)
     Exercise(
         id = "u12_s4_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Tidak apa-apa, terima kasih.",
-        targetHanzi = "没关系， 谢谢。",
-        targetPinyin = "Méi guānxi, xièxie.",
-        wordChips = listOf("没关系，:méi guānxi,", "谢谢。:xièxie.", "对不起:duìbuqǐ", "再见:zàijiàn"),
-        correctAnswer = "没关系，,谢谢。",
-        audioToSpeak = "没关系，谢谢。"
+        prompt = "Apa yang Anda dengar?",
+        hanziPrompt = "Komputer baru ini berjalan sangat cepat.",
+        audioText = "这台新电脑运行得非常快。",
+        wordChips = listOf(
+            WordChip(id = "u12_s4_p2_q9_c1", hanzi = "这台新", pinyin = "Zhètáixīn"),
+            WordChip(id = "u12_s4_p2_q9_c2", hanzi = "电脑", pinyin = "diànnǎo"),
+            WordChip(id = "u12_s4_p2_q9_c3", hanzi = "运行", pinyin = "yùnxíng"),
+            WordChip(id = "u12_s4_p2_q9_c4", hanzi = "得", pinyin = "de"),
+            WordChip(id = "u12_s4_p2_q9_c5", hanzi = "非常", pinyin = "fēicháng"),
+            WordChip(id = "u12_s4_p2_q9_c6", hanzi = "快", pinyin = "kuài")
+        ),
+        correctOrder = listOf("这台新", "电脑", "运行", "得", "非常", "快"),
+        correctAnswer = "这台新电脑运行得非常快"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Etiket Sopan)
     Exercise(
-        id = "u12_s4_p2_m10_1",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u12_s4_p2_m10_1", "对不起", "duìbuqǐ", "maaf"),
-            MatchPairItem("u12_s4_p2_m10_2", "没关系", "méi guānxi", "tidak apa-apa"),
-            MatchPairItem("u12_s4_p2_m10_3", "没事", "méishì", "tidak masalah"),
-            MatchPairItem("u12_s4_p2_m10_4", "不客气", "bú kèqi", "sama-sama")
-        )
+        id = "u12_s4_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        prompt = "Susun kalimat Mandarin yang tepat",
+        hanziPrompt = "Permisi, apakah Bapak Li sekarang ada di ruang kantor?",
+        audioText = "请问李先生现在在办公室吗。",
+        wordChips = listOf(
+            WordChip(id = "u12_s4_p2_q10_c1", hanzi = "请问李", pinyin = "QǐngwènLǐ"),
+            WordChip(id = "u12_s4_p2_q10_c2", hanzi = "先生", pinyin = "xiānsheng"),
+            WordChip(id = "u12_s4_p2_q10_c3", hanzi = "现在", pinyin = "xiànzài"),
+            WordChip(id = "u12_s4_p2_q10_c4", hanzi = "在", pinyin = "zài"),
+            WordChip(id = "u12_s4_p2_q10_c5", hanzi = "办公室", pinyin = "bàngōngshì"),
+            WordChip(id = "u12_s4_p2_q10_c6", hanzi = "吗", pinyin = "ma")
+        ),
+        correctOrder = listOf("请问李", "先生", "现在", "在", "办公室", "吗"),
+        correctAnswer = "请问李先生现在在办公室吗"
     )
 )

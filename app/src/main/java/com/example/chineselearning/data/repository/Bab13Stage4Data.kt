@@ -1,309 +1,296 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 13 - Stage 4: Turun Hujan & Salju
+ * Kosakata: 下雨 (xià yǔ), 雪 (xuě)
+ */
 
 val bab13Stage4Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (非常 -> amat sangat)
     Exercise(
         id = "u13_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "非常",
-        targetPinyin = "fēicháng",
-        targetTranslation = "amat sangat",
-        correctAnswer = "amat sangat",
-        audioToSpeak = "非常",
-        pictureOptions = listOf(
-            PictureOption("u13_s4_p1_opt1", "amat sangat", "", R.drawable.ic_weather_really_good, true),
-            PictureOption("u13_s4_p1_opt2", "sedikit", "", R.drawable.ic_shop_little_bit, false),
-            PictureOption("u13_s4_p1_opt3", "dingin", "", R.drawable.art_weather_cold, false),
-            PictureOption("u13_s4_p1_opt4", "panas", "", R.drawable.art_weather_hot, false)
-        )
+        prompt = "Pilih gambar yang tepat untuk arti kata ini",
+        hanziPrompt = "下雨",
+        pinyinPrompt = "xià yǔ",
+        audioText = "下雨",
+        options = listOf(
+            ExerciseOption(id = "u13_s4_p1_q1_o1", text = "turun hujan", imageRes = R.drawable.art_weather_rain, isCorrect = true),
+            ExerciseOption(id = "u13_s4_p1_q1_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
+            ExerciseOption(id = "u13_s4_p1_q1_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
+            ExerciseOption(id = "u13_s4_p1_q1_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
+        ),
+        correctAnswer = "turun hujan"
     ),
-
-    // 2. Soal 2: Susun Kalimat (Hari ini cuaca sangat amat baik.)
     Exercise(
         id = "u13_s4_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Hari ini cuaca amat sangat bagus.",
-        targetHanzi = "今天 天气 非常 好。",
-        targetPinyin = "Jīntiān tiānqì fēicháng hǎo.",
-        wordChips = listOf("今天:jīntiān", "天气:tiānqì", "非常:fēicháng", "好:hǎo", "冷:lěng", "热:rè"),
-        correctAnswer = "今天,天气,非常,好",
-        audioToSpeak = "今天天气非常好。"
+        type = ExerciseType.PICTURE_CHOICE,
+        prompt = "Pilih gambar yang tepat untuk arti kata ini",
+        hanziPrompt = "雪",
+        pinyinPrompt = "xuě",
+        audioText = "雪",
+        options = listOf(
+            ExerciseOption(id = "u13_s4_p1_q2_o1", text = "salju", imageRes = R.drawable.art_weather_snow, isCorrect = true),
+            ExerciseOption(id = "u13_s4_p1_q2_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
+            ExerciseOption(id = "u13_s4_p1_q2_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
+            ExerciseOption(id = "u13_s4_p1_q2_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
+        ),
+        correctAnswer = "salju"
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Intensitas Sangat)
     Exercise(
         id = "u13_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
+        prompt = "Pasangkan kosakata Mandarin dengan artinya",
         matchPairs = listOf(
-            MatchPairItem("u13_s4_p1_m1", "非常", "fēicháng", "amat sangat"),
-            MatchPairItem("u13_s4_p1_m2", "非常好", "fēicháng hǎo", "sangat baik sekali"),
-            MatchPairItem("u13_s4_p1_m3", "非常冷", "fēicháng lěng", "amat dingin"),
-            MatchPairItem("u13_s4_p1_m4", "非常热", "fēicháng rè", "amat panas")
+            MatchPair(id = "u13_s4_p1_mp1", left = "下雨", leftPinyin = "xià yǔ", right = "turun hujan"),
+            MatchPair(id = "u13_s4_p1_mp2", left = "雪", leftPinyin = "xuě", right = "salju"),
+            MatchPair(id = "u13_s4_p1_mp3", left = "天气", leftPinyin = "tiānqì", right = "cuaca"),
+            MatchPair(id = "u13_s4_p1_mp4", left = "天", leftPinyin = "tiān", right = "hari / langit")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (amat sangat -> fēicháng)
     Exercise(
         id = "u13_s4_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "amat sangat",
-        sentenceWithBlank = "非常 (________)",
-        targetHanzi = "非常",
-        targetPinyin = "fēicháng",
-        correctAnswer = "feichang",
-        keyboardKeys = listOf("f", "e", "i", "c", "h", "a", "n", "g", "o", "u", "b"),
-        audioToSpeak = "非常"
+        prompt = "Ketik pinyin yang tepat",
+        hanziPrompt = "下雨",
+        pinyinPrompt = "xià yǔ",
+        audioText = "下雨",
+        targetWord = "下雨",
+        correctAnswer = "xiayu",
+        keyboardKeys = listOf("x", "i", "a", "y", "u")
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u13_s4_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Beijing musim dingin amat dingin.",
-        targetHanzi = "北京 的 冬天 非常 冷。",
-        targetPinyin = "Běijīng de dōngtiān fēicháng lěng.",
-        wordChips = listOf("北京:Běijīng", "的:de", "冬天:dōngtiān", "非常:fēicháng", "冷:lěng", "热:rè"),
-        correctAnswer = "北京,的,冬天,非常,冷",
-        illustrationRes = 0,
-        audioToSpeak = "北京的冬天非常冷。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        prompt = "Ketik pinyin yang tepat",
+        hanziPrompt = "雪",
+        pinyinPrompt = "xuě",
+        audioText = "雪",
+        targetWord = "雪",
+        correctAnswer = "xue",
+        keyboardKeys = listOf("x", "u", "e")
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u13_s4_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "这个 菜 非常 好吃。",
-        targetPinyin = "Zhège cài fēicháng hǎochī.",
-        targetTranslation = "Masakan ini amat sangat enak.",
-        correctAnswer = "Zhège cài fēicháng hǎochī.\n这个 菜 非常 好吃。",
+        prompt = "Pilih terjemahan yang tepat",
+        hanziPrompt = "外面 开始 下雨 了",
+        pinyinPrompt = "Wàimiàn kāishǐ xiàyǔ le",
+        audioText = "外面开始下雨了。",
         options = listOf(
-            "Zhège cài fēicháng hǎochī.\n这个 菜 非常 好吃。",
-            "Zhège cài hěn hǎochī.\n这个 菜 很 好吃。",
-            "Zhège cài bù hǎochī.\n这个 菜 不 好吃。"
+            ExerciseOption(id = "u13_s4_p1_q6_o1", text = "Di luar mulai turun hujan.", isCorrect = true),
+            ExerciseOption(id = "u13_s4_p1_q6_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
+            ExerciseOption(id = "u13_s4_p1_q6_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
+            ExerciseOption(id = "u13_s4_p1_q6_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
         ),
-        audioToSpeak = "这个菜非常好吃。"
+        correctAnswer = "Di luar mulai turun hujan."
     ),
-
-    // 7. Soal 7: Pilihan Gambar (非常好 -> sangat bagus)
     Exercise(
         id = "u13_s4_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "好",
-        targetPinyin = "hǎo",
-        targetTranslation = "bagus / baik",
-        correctAnswer = "bagus / baik",
-        audioToSpeak = "好",
-        pictureOptions = listOf(
-            PictureOption("u13_s4_p1_opt7_1", "bagus", "", R.drawable.ic_weather_good, true),
-            PictureOption("u13_s4_p1_opt7_2", "salju", "", R.drawable.art_weather_snow, false),
-            PictureOption("u13_s4_p1_opt7_3", "sedikit", "", R.drawable.ic_shop_little_bit, false),
-            PictureOption("u13_s4_p1_opt7_4", "dingin", "", R.drawable.art_weather_cold, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        prompt = "Pilih terjemahan yang tepat",
+        hanziPrompt = "山上 的 雪 很 白",
+        pinyinPrompt = "Shānshàng de xuě hěn bái",
+        audioText = "山上的雪很白。",
+        options = listOf(
+            ExerciseOption(id = "u13_s4_p1_q7_o1", text = "Salju di gunung sangat putih.", isCorrect = true),
+            ExerciseOption(id = "u13_s4_p1_q7_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
+            ExerciseOption(id = "u13_s4_p1_q7_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
+            ExerciseOption(id = "u13_s4_p1_q7_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+        ),
+        correctAnswer = "Salju di gunung sangat putih."
     ),
-
-    // 8. Soal 8: Ketik Pinyin (sangat baik -> fēichánghǎo)
     Exercise(
         id = "u13_s4_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "sangat baik sekali",
-        sentenceWithBlank = "非常好 (________)",
-        targetHanzi = "非常好",
-        targetPinyin = "fēichánghǎo",
-        correctAnswer = "feichanghao",
-        keyboardKeys = listOf("f", "e", "i", "c", "h", "a", "n", "g", "o", "u", "b"),
-        audioToSpeak = "非常好"
+        type = ExerciseType.FILL_BLANK,
+        prompt = "Lengkapi terjemahan kalimat: \"Di luar mulai turun hujan.\" (arti 下雨 = ________)",
+        hanziPrompt = "外面 开始 下雨 了",
+        pinyinPrompt = "Wàimiàn kāishǐ xiàyǔ le",
+        audioText = "外面开始下雨了。",
+        options = listOf(
+            ExerciseOption(id = "u13_s4_p1_q8_o1", text = "turun hujan", isCorrect = true),
+            ExerciseOption(id = "u13_s4_p1_q8_o2", text = "cuaca", isCorrect = false),
+            ExerciseOption(id = "u13_s4_p1_q8_o3", text = "hari", isCorrect = false),
+            ExerciseOption(id = "u13_s4_p1_q8_o4", text = "bagaimana", isCorrect = false)
+        ),
+        correctAnswer = "turun hujan"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Hari ini amat sangat panas.)
     Exercise(
         id = "u13_s4_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Hari ini amat sangat panas.",
-        targetHanzi = "今天 非常 热。",
-        targetPinyin = "Jīntiān fēicháng rè.",
-        wordChips = listOf("今天:jīntiān", "非常:fēicháng", "热:rè", "冷:lěng", "昨天:zuótiān"),
-        correctAnswer = "今天,非常,热",
-        audioToSpeak = "今天非常热。"
+        prompt = "Apa yang Anda dengar?",
+        hanziPrompt = "Di luar mulai turun hujan.",
+        audioText = "外面开始下雨了。",
+        wordChips = listOf(
+            WordChip(id = "u13_s4_p1_q9_c1", hanzi = "外面", pinyin = "Wàimiàn"),
+            WordChip(id = "u13_s4_p1_q9_c2", hanzi = "开始", pinyin = "kāishǐ"),
+            WordChip(id = "u13_s4_p1_q9_c3", hanzi = "下雨", pinyin = "xiàyǔ"),
+            WordChip(id = "u13_s4_p1_q9_c4", hanzi = "了", pinyin = "le")
+        ),
+        correctOrder = listOf("外面", "开始", "下雨", "了"),
+        correctAnswer = "外面开始下雨了"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Intensitas)
     Exercise(
-        id = "u13_s4_p1_m10_1",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u13_s4_p1_m10_1", "非常", "fēicháng", "amat sangat"),
-            MatchPairItem("u13_s4_p1_m10_2", "非常好", "fēicháng hǎo", "sangat baik"),
-            MatchPairItem("u13_s4_p1_m10_3", "很热", "hěn rè", "sangat panas"),
-            MatchPairItem("u13_s4_p1_m10_4", "太冷了", "tài lěng le", "terlalu dingin")
-        )
+        id = "u13_s4_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        prompt = "Susun kalimat Mandarin yang tepat",
+        hanziPrompt = "Salju di gunung sangat putih.",
+        audioText = "山上的雪很白。",
+        wordChips = listOf(
+            WordChip(id = "u13_s4_p1_q10_c1", hanzi = "山上", pinyin = "Shānshàng"),
+            WordChip(id = "u13_s4_p1_q10_c2", hanzi = "的", pinyin = "de"),
+            WordChip(id = "u13_s4_p1_q10_c3", hanzi = "雪", pinyin = "xuě"),
+            WordChip(id = "u13_s4_p1_q10_c4", hanzi = "很", pinyin = "hěn"),
+            WordChip(id = "u13_s4_p1_q10_c5", hanzi = "白", pinyin = "bái")
+        ),
+        correctOrder = listOf("山上", "的", "雪", "很", "白"),
+        correctAnswer = "山上的雪很白"
     )
 )
 
 val bab13Stage4Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (真 -> sungguh / benar-benar)
     Exercise(
         id = "u13_s4_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "真",
-        targetPinyin = "zhēn",
-        targetTranslation = "sungguh / benar-benar",
-        correctAnswer = "sungguh / benar-benar",
-        audioToSpeak = "真",
-        pictureOptions = listOf(
-            PictureOption("u13_s4_p2_opt1", "sungguh / benar", "", R.drawable.ic_weather_really_good, true),
-            PictureOption("u13_s4_p2_opt2", "sedikit", "", R.drawable.ic_shop_little_bit, false),
-            PictureOption("u13_s4_p2_opt3", "dingin", "", R.drawable.art_weather_cold, false),
-            PictureOption("u13_s4_p2_opt4", "hujan", "", R.drawable.art_weather_rain, false)
-        )
+        prompt = "Pilih gambar yang tepat untuk arti kata ini",
+        hanziPrompt = "下雨",
+        pinyinPrompt = "xià yǔ",
+        audioText = "下雨",
+        options = listOf(
+            ExerciseOption(id = "u13_s4_p2_q1_o1", text = "turun hujan", imageRes = R.drawable.art_weather_rain, isCorrect = true),
+            ExerciseOption(id = "u13_s4_p2_q1_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
+            ExerciseOption(id = "u13_s4_p2_q1_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
+            ExerciseOption(id = "u13_s4_p2_q1_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
+        ),
+        correctAnswer = "turun hujan"
     ),
-
-    // 2. Soal 2: Susun Kalimat (Hari ini cuaca sungguh bagus!)
     Exercise(
         id = "u13_s4_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Hari ini cuaca sungguh bagus!",
-        targetHanzi = "今天 天气 真 好！",
-        targetPinyin = "Jīntiān tiānqì zhēn hǎo!",
-        wordChips = listOf("今天:jīntiān", "天气:tiānqì", "真:zhēn", "好！:hǎo!", "冷:lěng", "热:rè"),
-        correctAnswer = "今天,天气,真,好！",
-        audioToSpeak = "今天天气真好！"
+        type = ExerciseType.PICTURE_CHOICE,
+        prompt = "Pilih gambar yang tepat untuk arti kata ini",
+        hanziPrompt = "雪",
+        pinyinPrompt = "xuě",
+        audioText = "雪",
+        options = listOf(
+            ExerciseOption(id = "u13_s4_p2_q2_o1", text = "salju", imageRes = R.drawable.art_weather_snow, isCorrect = true),
+            ExerciseOption(id = "u13_s4_p2_q2_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
+            ExerciseOption(id = "u13_s4_p2_q2_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
+            ExerciseOption(id = "u13_s4_p2_q2_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
+        ),
+        correctAnswer = "salju"
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Kekaguman Sungguh)
     Exercise(
-        id = "u13_s4_p2_m3",
+        id = "u13_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
+        prompt = "Pasangkan kosakata Mandarin dengan artinya",
         matchPairs = listOf(
-            MatchPairItem("u13_s4_p2_m1", "真", "zhēn", "sungguh / benar"),
-            MatchPairItem("u13_s4_p2_m2", "真好", "zhēn hǎo", "sungguh bagus"),
-            MatchPairItem("u13_s4_p2_m3", "真漂亮", "zhēn piàoliang", "sungguh cantik"),
-            MatchPairItem("u13_s4_p2_m4", "真冷", "zhēn lěng", "sungguh dingin")
+            MatchPair(id = "u13_s4_p2_mp1", left = "下雨", leftPinyin = "xià yǔ", right = "turun hujan"),
+            MatchPair(id = "u13_s4_p2_mp2", left = "雪", leftPinyin = "xuě", right = "salju"),
+            MatchPair(id = "u13_s4_p2_mp3", left = "天气", leftPinyin = "tiānqì", right = "cuaca"),
+            MatchPair(id = "u13_s4_p2_mp4", left = "天", leftPinyin = "tiān", right = "hari / langit")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (sungguh -> zhēn)
     Exercise(
         id = "u13_s4_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "sungguh / benar-benar",
-        sentenceWithBlank = "真 (________)",
-        targetHanzi = "真",
-        targetPinyin = "zhēn",
-        correctAnswer = "zhen",
-        keyboardKeys = listOf("z", "h", "e", "n", "a", "i", "o", "u", "b", "d", "g"),
-        audioToSpeak = "真"
+        prompt = "Ketik pinyin yang tepat",
+        hanziPrompt = "下雨",
+        pinyinPrompt = "xià yǔ",
+        audioText = "下雨",
+        targetWord = "下雨",
+        correctAnswer = "xiayu",
+        keyboardKeys = listOf("x", "i", "a", "y", "u")
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u13_s4_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Pangsit ini sungguh lezat!",
-        targetHanzi = "这个 饺子 真 好吃！",
-        targetPinyin = "Zhège jiǎozi zhēn hǎochī!",
-        wordChips = listOf("这个:zhège", "饺子:jiǎozi", "真:zhēn", "好吃！:hǎochī!", "苹果:píngguǒ"),
-        correctAnswer = "这个,饺子,真,好吃！",
-        illustrationRes = 0,
-        audioToSpeak = "这个饺子真好吃！"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        prompt = "Ketik pinyin yang tepat",
+        hanziPrompt = "雪",
+        pinyinPrompt = "xuě",
+        audioText = "雪",
+        targetWord = "雪",
+        correctAnswer = "xue",
+        keyboardKeys = listOf("x", "u", "e")
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u13_s4_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "外边 真 冷 啊！",
-        targetPinyin = "Wàibian zhēn lěng a!",
-        targetTranslation = "Di luar sungguh dingin ya!",
-        correctAnswer = "Wàibian zhēn lěng a!\n外边 真 冷 啊！",
+        prompt = "Pilih terjemahan yang tepat",
+        hanziPrompt = "下午 可能会 下雨 记得 带把 雨伞",
+        pinyinPrompt = "Xiàwǔ kěnénghuì xiàyǔ jìde dàibǎ yǔsǎn",
+        audioText = "下午可能会下雨记得带把雨伞。",
         options = listOf(
-            "Wàibian zhēn lěng a!\n外边 真 冷 啊！",
-            "Wàibian zhēn rè a!\n外边 真 热 啊！",
-            "Jiālǐ zhēn lěng a!\n家里 真 冷 啊！"
+            ExerciseOption(id = "u13_s4_p2_q6_o1", text = "Sore mungkin turun hujan, ingat bawa payung.", isCorrect = true),
+            ExerciseOption(id = "u13_s4_p2_q6_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
+            ExerciseOption(id = "u13_s4_p2_q6_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
+            ExerciseOption(id = "u13_s4_p2_q6_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
         ),
-        audioToSpeak = "外边真冷啊！"
+        correctAnswer = "Sore mungkin turun hujan, ingat bawa payung."
     ),
-
-    // 7. Soal 7: Pilihan Gambar (真好 -> sungguh bagus)
     Exercise(
         id = "u13_s4_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "真好",
-        targetPinyin = "zhēn hǎo",
-        targetTranslation = "sungguh bagus",
-        correctAnswer = "sungguh bagus",
-        audioToSpeak = "真好",
-        pictureOptions = listOf(
-            PictureOption("u13_s4_p2_opt7_1", "sungguh bagus", "", R.drawable.ic_weather_really_good, true),
-            PictureOption("u13_s4_p2_opt7_2", "hujan", "", R.drawable.art_weather_rain, false),
-            PictureOption("u13_s4_p2_opt7_3", "dingin", "", R.drawable.art_weather_cold, false),
-            PictureOption("u13_s4_p2_opt7_4", "panas", "", R.drawable.art_weather_hot, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        prompt = "Pilih terjemahan yang tepat",
+        hanziPrompt = "我 从没 见过 这么 厚的 白雪",
+        pinyinPrompt = "Wǒ cóngméi jiànguò zhème hòude báixuě",
+        audioText = "我从没见过这么厚的白雪。",
+        options = listOf(
+            ExerciseOption(id = "u13_s4_p2_q7_o1", text = "Saya belum pernah melihat salju putih setebal ini.", isCorrect = true),
+            ExerciseOption(id = "u13_s4_p2_q7_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
+            ExerciseOption(id = "u13_s4_p2_q7_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
+            ExerciseOption(id = "u13_s4_p2_q7_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+        ),
+        correctAnswer = "Saya belum pernah melihat salju putih setebal ini."
     ),
-
-    // 8. Soal 8: Ketik Pinyin (sungguh bagus -> zhēnhǎo)
     Exercise(
         id = "u13_s4_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "sungguh bagus",
-        sentenceWithBlank = "真好 (________)",
-        targetHanzi = "真好",
-        targetPinyin = "zhēnhǎo",
-        correctAnswer = "zhenhao",
-        keyboardKeys = listOf("z", "h", "e", "n", "a", "o", "i", "u", "b", "d", "g"),
-        audioToSpeak = "真好"
+        type = ExerciseType.FILL_BLANK,
+        prompt = "Lengkapi terjemahan kalimat: \"Sore mungkin turun hujan, ingat bawa payung.\" (arti 下雨 = ________)",
+        hanziPrompt = "下午 可能会 下雨 记得 带把 雨伞",
+        pinyinPrompt = "Xiàwǔ kěnénghuì xiàyǔ jìde dàibǎ yǔsǎn",
+        audioText = "下午可能会下雨记得带把雨伞。",
+        options = listOf(
+            ExerciseOption(id = "u13_s4_p2_q8_o1", text = "turun hujan", isCorrect = true),
+            ExerciseOption(id = "u13_s4_p2_q8_o2", text = "cuaca", isCorrect = false),
+            ExerciseOption(id = "u13_s4_p2_q8_o3", text = "hari", isCorrect = false),
+            ExerciseOption(id = "u13_s4_p2_q8_o4", text = "bagaimana", isCorrect = false)
+        ),
+        correctAnswer = "turun hujan"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Baju ini sungguh cantik.)
     Exercise(
         id = "u13_s4_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Baju ini sungguh cantik.",
-        targetHanzi = "这 件 衣服 真 漂亮。",
-        targetPinyin = "Zhè jiàn yīfu zhēn piàoliang.",
-        wordChips = listOf("这:zhè", "件:jiàn", "衣服:yīfu", "真:zhēn", "漂亮:piàoliang", "那:nà"),
-        correctAnswer = "这,件,衣服,真,漂亮",
-        audioToSpeak = "这件衣服真漂亮。"
+        prompt = "Apa yang Anda dengar?",
+        hanziPrompt = "Sore mungkin turun hujan, ingat bawa payung.",
+        audioText = "下午可能会下雨记得带把雨伞。",
+        wordChips = listOf(
+            WordChip(id = "u13_s4_p2_q9_c1", hanzi = "下午", pinyin = "Xiàwǔ"),
+            WordChip(id = "u13_s4_p2_q9_c2", hanzi = "可能会", pinyin = "kěnénghuì"),
+            WordChip(id = "u13_s4_p2_q9_c3", hanzi = "下雨", pinyin = "xiàyǔ"),
+            WordChip(id = "u13_s4_p2_q9_c4", hanzi = "记得", pinyin = "jìde"),
+            WordChip(id = "u13_s4_p2_q9_c5", hanzi = "带把", pinyin = "dàibǎ"),
+            WordChip(id = "u13_s4_p2_q9_c6", hanzi = "雨伞", pinyin = "yǔsǎn")
+        ),
+        correctOrder = listOf("下午", "可能会", "下雨", "记得", "带把", "雨伞"),
+        correctAnswer = "下午可能会下雨记得带把雨伞"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Kekaguman)
     Exercise(
-        id = "u13_s4_p2_m10_1",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u13_s4_p2_m10_1", "真好", "zhēn hǎo", "sungguh bagus"),
-            MatchPairItem("u13_s4_p2_m10_2", "真漂亮", "zhēn piàoliang", "sungguh cantik"),
-            MatchPairItem("u13_s4_p2_m10_3", "真好吃", "zhēn hǎochī", "sungguh enak"),
-            MatchPairItem("u13_s4_p2_m10_4", "真冷", "zhēn lěng", "sungguh dingin")
-        )
+        id = "u13_s4_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        prompt = "Susun kalimat Mandarin yang tepat",
+        hanziPrompt = "Saya belum pernah melihat salju putih setebal ini.",
+        audioText = "我从没见过这么厚的白雪。",
+        wordChips = listOf(
+            WordChip(id = "u13_s4_p2_q10_c1", hanzi = "我", pinyin = "Wǒ"),
+            WordChip(id = "u13_s4_p2_q10_c2", hanzi = "从没", pinyin = "cóngméi"),
+            WordChip(id = "u13_s4_p2_q10_c3", hanzi = "见过", pinyin = "jiànguò"),
+            WordChip(id = "u13_s4_p2_q10_c4", hanzi = "这么", pinyin = "zhème"),
+            WordChip(id = "u13_s4_p2_q10_c5", hanzi = "厚的", pinyin = "hòude"),
+            WordChip(id = "u13_s4_p2_q10_c6", hanzi = "白雪", pinyin = "báixuě")
+        ),
+        correctOrder = listOf("我", "从没", "见过", "这么", "厚的", "白雪"),
+        correctAnswer = "我从没见过这么厚的白雪"
     )
 )
