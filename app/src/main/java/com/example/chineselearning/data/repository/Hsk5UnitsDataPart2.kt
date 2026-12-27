@@ -2528,6 +2528,198 @@ val hsk5UnitsPart2: List<UnitCourse> by lazy {
                     exercisesPart2 = bab171Stage5Part2Exercises
                 )
             )
+        ),
+        LearningUnit(
+            id = "unit_172",
+            unitNumber = 172,
+            title = "Telekomunikasi, Pesan, Jaringan & Konektivitas",
+            subtitle = "Komunikasi modern, pesan, pendaftaran, kerja sama, mode layanan, saluran sibuk, dan penyampaian pesan HSK 5",
+            bannerTitle = "Komunikasi & Pesan",
+            emoji = "📡",
+            level = "Level 172 (HSK 5)",
+            story = stories.getOrElse(171) { stories.first() },
+            nodes = listOf(
+                PathNode("u172_n1", "Penutupan, Sebutan & Ganti", Color(0xFF0E7490), NodeIconType.CAP, isCompleted = false, lessonId = "u172_l1"),
+                PathNode("u172_n2", "Oper, Komunikasi & Daftar", Color(0xFF0E7490), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u172_l2"),
+                PathNode("u172_n3", "Pidato, Kenal & Gabung", Color(0xFF0E7490), NodeIconType.CAP, isCompleted = false, lessonId = "u172_l3"),
+                PathNode("u172_n4", "Pesan, Pola & Kedua Pihak", Color(0xFF0E7490), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u172_l4"),
+                PathNode("u172_n5", "Modern, Sibuk & Sampaikan", Color(0xFF0E7490), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u172_l5"),
+                PathNode("u172_n6", "Kuis Cerita Bab 172", Color(0xFF0E7490), NodeIconType.BOOK, isCompleted = false, lessonId = "u172_l1"),
+                PathNode("u172_n7", "Review & Checkpoint Bab 172", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u172_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u172_l1",
+                    title = "Upacara Penutupan, Menyebut, Meneruskan & Menggantikan",
+                    subtitle = "Kosakata 闭幕式, 称, 传递, dan 代替",
+                    grammarNote = "Acara & pertukaran pesan: 闭幕式 (bìmùshì - upacara penutupan), 称 (chēng - menyebut/menimbang), 传递 (chuándì - meneruskan/menyampaikan), 代替 (dàitì - menggantikan).",
+                    newWords = listOf(
+                        Word("w172_1", "闭幕式", "bìmùshì", "Upacara penutupan", "Benda", "明晚八点将举行电影节的闭幕式。", "Míngwǎn bādiǎn jiāng jǔxíng diànyǐngjié de bìmùshì.", "Besok malam pukul delapan akan digelar upacara penutupan festival film."),
+                        Word("w172_2", "称", "chēng", "Menyebut / menimbang", "Kerja", "大家都亲切地称他为王老师。", "Dàjiā dōu qīnqiè de chēng tā wéi Wáng lǎoshī.", "Semua orang dengan akrab menyebutnya Guru Wang."),
+                        Word("w172_3", "传递", "chuándì", "Meneruskan / menyampaikan", "Kerja", "微笑能向陌生人传递善意和温暖。", "Wēixiào néng xiàng mòshēngrén chuándì shànyì hé wēnnuǎn.", "Senyuman bisa menyampaikan kebaikan dan kehangatan kepada orang asing."),
+                        Word("w172_4", "代替", "dàitì", "Menggantikan", "Kerja", "现在很多人用手机支付代替现金。", "Xiànzài hěn duō rén yòng shǒujī zhīfù dàitì xiànjīn.", "Sekarang banyak orang memakai pembayaran ponsel menggantikan uang tunai.")
+                    ),
+                    exercises = bab172Stage1Part1Exercises,
+                    exercisesPart1 = bab172Stage1Part1Exercises,
+                    exercisesPart2 = bab172Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u172_l2",
+                    title = "Mengoper, Berkomunikasi, Daftar Antrean & Hampir",
+                    subtitle = "Kosakata 递, 沟通, 挂号, dan 将近",
+                    grammarNote = "Interaksi harian & layanan: 递 (dì - mengoper/menyerahkan), 沟通 (gōutōng - berkomunikasi), 挂号 (guàhào - mendaftar antrean/tercatat), 将近 (jiāngjìn - hampir/mendekati).",
+                    newWords = listOf(
+                        Word("w172_5", "递", "dì", "Mengoper / menyerahkan", "Kerja", "麻烦把桌上的纸巾递给我一下。", "Máfan bǎ zhuōshàng de zhǐjīn dì gěi wǒ yíxià.", "Tolong oper tisu di atas meja itu ke saya sebentar."),
+                        Word("w172_6", "沟通", "gōutōng", "Berkomunikasi", "Kerja", "遇到问题时，团队成员应该多沟通。", "Yùdào wèntí shí, tuánduì chéngyuán yīnggāi duō gōutōng.", "Saat menghadapi masalah, anggota tim sebaiknya lebih banyak berkomunikasi."),
+                        Word("w172_7", "挂号", "guàhào", "Mendaftar antrean / tercatat", "Kerja", "现在去医院看病可以提前在网上挂号。", "Xiànzài qù yīyuàn kànbìng kěyǐ tíqián zài wǎngshàng guàhào.", "Sekarang pergi berobat ke rumah sakit bisa daftar antrean online lebih dulu."),
+                        Word("w172_8", "将近", "jiāngjìn", "Hampir / mendekati", "Keterangan", "我在这座城市已经生活了将近五年。", "Wǒ zài zhè zuò chéngshì yǐjīng shēnghuó le jiāngjìn wǔ nián.", "Saya sudah tinggal di kota ini hampir lima tahun.")
+                    ),
+                    exercises = bab172Stage2Part1Exercises,
+                    exercisesPart1 = bab172Stage2Part1Exercises,
+                    exercisesPart2 = bab172Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u172_l3",
+                    title = "Berbicara, Mengenal, Zaman Modern Awal & Bergabung",
+                    subtitle = "Kosakata 讲话, 接触, 近代, dan 联合",
+                    grammarNote = "Relasi & kolaborasi: 讲话 (jiǎnghuà - berbicara/berpidato), 接触 (jiēchù - bersentuhan/mengenal), 近代 (jìndài - zaman modern awal), 联合 (liánhé - bergabung/bekerja sama).",
+                    newWords = listOf(
+                        Word("w172_9", "讲话", "jiǎnghuà", "Berbicara / berpidato", "Kerja / Benda", "校长在开学典礼上发表了热情的讲话。", "Xiàozhǎng zài kāixué diǎnlǐ shàng fābiǎo le rèqíng de jiǎnghuà.", "Kepala sekolah menyampaikan pidato yang penuh semangat pada upacara pembukaan."),
+                        Word("w172_10", "接触", "jiēchù", "Bersentuhan / mengenal", "Kerja", "通过这份工作，我接触到了各行各业的人。", "Tōngguò zhè fèn gōngzuò, wǒ jiēchù dào le gèhánggèyè de rén.", "Melalui pekerjaan ini, saya mengenal orang-orang dari berbagai profesi."),
+                        Word("w172_11", "近代", "jìndài", "Zaman modern awal", "Benda", "他对中国近代历史非常感兴趣。", "Tā duì Zhōngguó jìndài lìshǐ fēicháng gǎn xìngqù.", "Ia sangat tertarik pada sejarah zaman modern awal Tiongkok."),
+                        Word("w172_12", "联合", "liánhé", "Bergabung / bekerja sama", "Kerja", "两家机构联合举办了这次科技展。", "Liǎng jiā jīgòu liánhé jǔbàn le zhè cì kējì zhǎn.", "Dua lembaga bekerja sama menyelenggarakan pameran teknologi ini.")
+                    ),
+                    exercises = bab172Stage3Part1Exercises,
+                    exercisesPart1 = bab172Stage3Part1Exercises,
+                    exercisesPart2 = bab172Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u172_l4",
+                    title = "Meninggalkan Pesan, Pola, Kedua Pihak & Mempersingkat",
+                    subtitle = "Kosakata 留言, 模式, 双方, dan 缩短",
+                    grammarNote = "Efisiensi komunikasi: 留言 (liúyán - meninggalkan pesan), 模式 (móshì - pola/mode), 双方 (shuāngfāng - kedua belah pihak), 缩短 (suōduǎn - mempersingkat).",
+                    newWords = listOf(
+                        Word("w172_13", "留言", "liúyán", "Meninggalkan pesan", "Kerja / Benda", "如果我没接电话，请给我留言。", "Rúguǒ wǒ méi jiē diànhuà, qǐng gěi wǒ liúyán.", "Kalau saya tidak mengangkat telepon, tolong tinggalkan pesan."),
+                        Word("w172_14", "模式", "móshì", "Pola / mode", "Benda", "在线教育改变了传统的学习模式。", "Zàixiàn jiàoyù gǎibiàn le chuántǒng de xuéxí móshì.", "Pendidikan daring mengubah pola belajar tradisional."),
+                        Word("w172_15", "双方", "shuāngfāng", "Kedua belah pihak", "Benda", "经过友好协商，双方终于达成了协议。", "Jīngguò yǒuhǎo xiéshāng, shuāngfāng zhōngyú dáchéng le xiéyì.", "Setelah perundingan yang bersahabat, kedua belah pihak akhirnya mencapai kesepakatan."),
+                        Word("w172_16", "缩短", "suōduǎn", "Mempersingkat", "Kerja", "新路线开通后，通勤时间大大缩短了。", "Xīn lùxiàn kāitōng hòu, tōngqín shíjiān dàdà suōduǎn le.", "Setelah rute baru dibuka, waktu perjalanan pulang-pergi kerja jauh lebih singkat.")
+                    ),
+                    exercises = bab172Stage4Part1Exercises,
+                    exercisesPart1 = bab172Stage4Part1Exercises,
+                    exercisesPart2 = bab172Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u172_l5",
+                    title = "Modern, Modernisasi, Saluran Sibuk & Menyampaikan Pesan",
+                    subtitle = "Kosakata 现代, 现代化, 占线, dan 转告",
+                    grammarNote = "Telekomunikasi modern: 现代 (xiàndài - modern), 现代化 (xiàndàihuà - modernisasi), 占线 (zhànxiàn - saluran sibuk), 转告 (zhuǎngào - menyampaikan pesan).",
+                    newWords = listOf(
+                        Word("w172_17", "现代", "xiàndài", "Modern / masa kini", "Benda / Sifat", "现代社会的节奏比以前快得多。", "Xiàndài shèhuì de jiézòu bǐ yǐqián kuài deduō.", "Ritme masyarakat modern jauh lebih cepat daripada dulu."),
+                        Word("w172_18", "现代化", "xiàndàihuà", "Modernisasi", "Benda / Kerja", "这座城市建起了很多现代化的医院和学校。", "Zhèzuò chéngshì jiànqǐ le hěnduō xiàndàihuà de yīyuàn hé xuéxiào.", "Kota ini telah membangun banyak rumah sakit dan sekolah yang termodernisasi."),
+                        Word("w172_19", "占线", "zhànxiàn", "Saluran sibuk", "Kerja", "我刚才给客服打电话，一直占线。", "Wǒ gāngcái gěi kèfú dǎ diànhuà, yìzhí zhànxiàn.", "Saya barusan menelepon layanan pelanggan, tetapi terus sibuk."),
+                        Word("w172_20", "转告", "zhuǎngào", "Menyampaikan pesan", "Kerja", "请帮我转告李经理，明天会议改到下午。", "Qǐng bāng wǒ zhuǎngào Lǐ jīnglǐ, míngtiān huìyì gǎi dào xiàwǔ.", "Tolong bantu saya sampaikan ke Manajer Li, rapat besok dipindah ke sore.")
+                    ),
+                    exercises = bab172Stage5Part1Exercises,
+                    exercisesPart1 = bab172Stage5Part1Exercises,
+                    exercisesPart2 = bab172Stage5Part2Exercises
+                )
+            )
+        ),
+        LearningUnit(
+            id = "unit_173",
+            unitNumber = 173,
+            title = "Seni, Sastra, Musik, Film & Pertunjukan",
+            subtitle = "Lukisan tradisional, teater, seni rupa, puisi, sastra, tarian, bela diri, panggung, dan perfilman HSK 5",
+            bannerTitle = "Seni & Pertunjukan",
+            emoji = "🎭",
+            level = "Level 173 (HSK 5)",
+            story = stories.getOrElse(172) { stories.first() },
+            nodes = listOf(
+                PathNode("u173_n1", "Televisi, Lukisan & Teater", Color(0xFF7C3AED), NodeIconType.CAP, isCompleted = false, lessonId = "u173_l1"),
+                PathNode("u173_n2", "Seni Rupa, Pesona & Puisi", Color(0xFF7C3AED), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u173_l2"),
+                PathNode("u173_n3", "Sastra, Tari & Bela Diri", Color(0xFF7C3AED), NodeIconType.CAP, isCompleted = false, lessonId = "u173_l3"),
+                PathNode("u173_n4", "Panggung, Drama & Nona", Color(0xFF7C3AED), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u173_l4"),
+                PathNode("u173_n5", "Pidato, Film & Perfilman", Color(0xFF7C3AED), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u173_l5"),
+                PathNode("u173_n6", "Kuis Cerita Bab 173", Color(0xFF7C3AED), NodeIconType.BOOK, isCompleted = false, lessonId = "u173_l1"),
+                PathNode("u173_n7", "Review & Checkpoint Bab 173", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u173_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u173_l1",
+                    title = "Penakut, Stasiun TV, Lukisan Tiongkok & Teater",
+                    subtitle = "Kosakata 胆小, 电视台, 国画, dan 剧场",
+                    grammarNote = "Ruang seni & siaran: 胆小 (dǎnxiǎo - penakut), 电视台 (diànshìtái - stasiun televisi), 国画 (guóhuà - lukisan tradisional Tiongkok), 剧场 (jùchǎng - gedung teater).",
+                    newWords = listOf(
+                        Word("w173_1", "胆小", "dǎnxiǎo", "Penakut", "Sifat", "别看这只小猫胆小，熟了以后很粘人。", "Bié kàn zhè zhī xiǎomāo dǎnxiǎo, shú le yǐhòu hěn niánrén.", "Jangan lihat kucing kecil ini penakut, setelah akrab ia sangat manja."),
+                        Word("w173_2", "电视台", "diànshìtái", "Stasiun televisi", "Benda", "她毕业后进了当地的电视台工作。", "Tā bìyè hòu jìn le dāngdì de diànshìtái gōngzuò.", "Setelah lulus ia masuk bekerja di stasiun televisi setempat."),
+                        Word("w173_3", "国画", "guóhuà", "Lukisan tradisional Tiongkok", "Benda", "客厅墙上挂着一幅精美的国画。", "Kètīng qiáng shàng guà zhe yì fú jīngměi de guóhuà.", "Di dinding ruang tamu tergantung sebuah lukisan tradisional Tiongkok yang indah."),
+                        Word("w173_4", "剧场", "jùchǎng", "Gedung teater", "Benda", "今晚剧场里有一场精彩的音乐会。", "Jīnwǎn jùchǎng lǐ yǒu yì chǎng jīngcǎi de yīnyuèhuì.", "Malam ini di gedung teater ada konser musik yang memukau.")
+                    ),
+                    exercises = bab173Stage1Part1Exercises,
+                    exercisesPart1 = bab173Stage1Part1Exercises,
+                    exercisesPart2 = bab173Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u173_l2",
+                    title = "Seni Rupa, Pesona, Puisi & Memperkecil",
+                    subtitle = "Kosakata 美术, 魅力, 诗, dan 缩小",
+                    grammarNote = "Apresiasi estetika: 美术 (měishù - seni rupa), 魅力 (mèilì - pesona/daya tarik), 诗 (shī - puisi), 缩小 (suōxiǎo - memperkecil).",
+                    newWords = listOf(
+                        Word("w173_5", "美术", "měishù", "Seni rupa", "Benda", "女儿从小就对美术表现出浓厚的兴趣。", "Nǚ'ér cóngxiǎo jiù duì měishù biǎoxiàn chū nónghòu de xìngqù.", "Putri saya sejak kecil menunjukkan minat yang besar pada seni rupa."),
+                        Word("w173_6", "魅力", "mèilì", "Pesona / daya tarik", "Benda", "音乐的魅力在于它能跨越语言的障碍。", "Yīnyuè de mèilì zàiyú tā néng kuàyuè yǔyán de zhàng'ài.", "Pesona musik terletak pada kemampuannya melampaui batas bahasa."),
+                        Word("w173_7", "诗", "shī", "Puisi", "Benda", "这首诗语言简单，却充满了深情。", "Zhè shǒu shī yǔyán jiǎndān, què chōngmǎn le shēnqíng.", "Puisi ini bahasanya sederhana, tetapi penuh perasaan mendalam."),
+                        Word("w173_8", "缩小", "suōxiǎo", "Memperkecil", "Kerja", "请把这张照片缩小一点再打印。", "Qǐng bǎ zhè zhāng zhàopiàn suōxiǎo yìdiǎn zài dǎyìn.", "Tolong perkecil sedikit foto ini baru dicetak.")
+                    ),
+                    exercises = bab173Stage2Part1Exercises,
+                    exercisesPart1 = bab173Stage2Part1Exercises,
+                    exercisesPart2 = bab173Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u173_l3",
+                    title = "Gambar, Sastra, Tarian & Seni Bela Diri",
+                    subtitle = "Kosakata 图画, 文学, 舞蹈, dan 武术",
+                    grammarNote = "Ragam cabang seni: 图画 (túhuà - gambar/lukisan), 文学 (wénxué - sastra), 舞蹈 (wǔdǎo - tarian), 武术 (wǔshù - seni bela diri).",
+                    newWords = listOf(
+                        Word("w173_9", "图画", "túhuà", "Gambar / lukisan", "Benda", "这本儿童书里有很多色彩丰富的图画。", "Zhè běn értóng shū lǐ yǒu hěnduō sècǎi fēngfù de túhuà.", "Di dalam buku anak ini ada banyak gambar yang penuh warna."),
+                        Word("w173_10", "文学", "wénxué", "Sastra", "Benda", "她大学时学的专业是中国现代文学。", "Tā dàxué shí xué de zhuānyè shì Zhōngguó xiàndài wénxué.", "Jurusan yang ia ambil saat kuliah adalah sastra modern Tiongkok."),
+                        Word("w173_11", "舞蹈", "wǔdǎo", "Tarian", "Benda", "这支民族舞蹈的动作既优雅又有力量。", "Zhè zhī mínzú wǔdǎo de dòngzuò jì yōuyǎ yòu yǒu lìliàng.", "Gerakan tarian tradisional ini anggun sekaligus bertenaga."),
+                        Word("w173_12", "武术", "wǔshù", "Seni bela diri", "Benda", "中国武术不仅能强身健体，还蕴含着哲学思想。", "Zhōngguó wǔshù bùjǐn néng qiángshēnjiàntǐ, hái yùnhán zhe zhéxué sīxiǎng.", "Seni bela diri Tiongkok tidak hanya menyehatkan tubuh, tetapi juga mengandung filosofi.")
+                    ),
+                    exercises = bab173Stage3Part1Exercises,
+                    exercisesPart1 = bab173Stage3Part1Exercises,
+                    exercisesPart2 = bab173Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u173_l4",
+                    title = "Panggung, Pertunjukan, Seni Drama & Nona",
+                    subtitle = "Kosakata 舞台, 戏, 戏剧, dan 小姐",
+                    grammarNote = "Dunia panggung & teater: 舞台 (wǔtái - panggung), 戏 (xì - pertunjukan/drama), 戏剧 (xìjù - seni drama/teater), 小姐 (xiǎojiě - nona/mbak).",
+                    newWords = listOf(
+                        Word("w173_13", "舞台", "wǔtái", "Panggung", "Benda", "灯光亮起时，歌手走上了舞台。", "Dēngguāng liàng qǐ shí, gēshǒu zǒu shàng le wǔtái.", "Saat lampu menyala, penyanyi itu melangkah naik ke atas panggung."),
+                        Word("w173_14", "戏", "xì", "Pertunjukan / drama", "Benda", "这部戏演得太感人了，很多观众都哭了。", "Zhè bù xì yǎn de tài gǎnrén le, hěn duō guānzhòng dōu kū le.", "Drama ini dimainkan sangat menyentuh, banyak penonton sampai menangis."),
+                        Word("w173_15", "戏剧", "xìjù", "Seni drama / teater", "Benda", "戏剧艺术让观众在短短两小时内体验不同人生。", "Xìjù yìshù ràng guānzhòng zài duǎnduǎn liǎng xiǎoshí nèi tǐyàn bùtóng rénshēng.", "Seni drama membuat penonton merasakan berbagai kehidupan dalam dua jam singkat."),
+                        Word("w173_16", "小姐", "xiǎojiě", "Nona / mbak", "Benda", "请问这位小姐，去音乐厅怎么走？", "Qǐngwèn zhè wèi xiǎojiě, qù yīnyuètīng zěnme zǒu?", "Permisi Nona, bagaimana jalan menuju gedung konser?")
+                    ),
+                    exercises = bab173Stage4Part1Exercises,
+                    exercisesPart1 = bab173Stage4Part1Exercises,
+                    exercisesPart2 = bab173Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u173_l5",
+                    title = "Kurang Dari, Pidato, Film & Perfilman",
+                    subtitle = "Kosakata 小于, 演讲, 影片, dan 影视",
+                    grammarNote = "Layar lebar & orasi: 小于 (xiǎoyú - kurang dari), 演讲 (yǎnjiǎng - pidato/ceramah), 影片 (yǐngpiàn - film/rekaman video), 影视 (yǐngshì - perfilman & pertelevisian).",
+                    newWords = listOf(
+                        Word("w173_17", "小于", "xiǎoyú", "Kurang dari", "Kerja", "报名参加少儿组的选手年龄必须小于十二岁。", "Bàomíng cānjiā shào'ér zǔ de xuǎnshǒu niánlíng bìxū xiǎoyú shí'èr suì.", "Peserta yang mendaftar kategori anak usianya harus kurang dari dua belas tahun."),
+                        Word("w173_18", "演讲", "yǎnjiǎng", "Pidato / ceramah", "Kerja / Benda", "他的演讲充满激情，赢得了全场掌声。", "Tā de yǎnjiǎng chōngmǎn jīqíng, yíngdé le quánchǎng zhǎngshēng.", "Pidatonya penuh semangat dan mendapat tepuk tangan seluruh hadirin."),
+                        Word("w173_19", "影片", "yǐngpiàn", "Film / rekaman video", "Benda", "这部纪录影片真实地展示了大自然的美丽。", "Zhè bù jìlù yǐngpiàn zhēnshí de zhǎnshì le dàzìrán de měilì.", "Film dokumenter ini menampilkan keindahan alam secara nyata."),
+                        Word("w173_20", "影视", "yǐngshì", "Perfilman & pertelevisian", "Benda", "这座城市建了一个很大的影视拍摄基地。", "Zhè zuò chéngshì jiàn le yí ge hěn dà de yǐngshì pāishè jīdì.", "Kota ini membangun sebuah lokasi syuting film dan televisi yang sangat besar.")
+                    ),
+                    exercises = bab173Stage5Part1Exercises,
+                    exercisesPart1 = bab173Stage5Part1Exercises,
+                    exercisesPart2 = bab173Stage5Part2Exercises
+                )
+            )
         )
     )
 }
