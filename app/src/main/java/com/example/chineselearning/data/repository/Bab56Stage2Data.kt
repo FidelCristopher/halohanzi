@@ -13,27 +13,32 @@ val bab56Stage2Part1Exercises = listOf(
         title = "Pilih gambar yang benar",
         targetHanzi = "父亲",
         targetPinyin = "fùqīn",
-        targetTranslation = "ayah",
-        correctAnswer = "ayah",
+        targetTranslation = "Ayah",
+        correctAnswer = "Ayah",
         audioToSpeak = "父亲",
         pictureOptions = listOf(
-            PictureOption("u56_s2_p1_opt1_1", "ayah", "", R.drawable.art_work_gentleman, true),
-            PictureOption("u56_s2_p1_opt1_2", "nenek", "", R.drawable.art_fam_grandmother, false),
-            PictureOption("u56_s2_p1_opt1_3", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u56_s2_p1_opt1_4", "rumah", "", R.drawable.art_fam_home, false)
+            PictureOption("u56_s2_p1_opt1_1", "Ayah", "", R.drawable.art_etq_bow, true),
+            PictureOption("u56_s2_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u56_s2_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u56_s2_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
 
     Exercise(
         id = "u56_s2_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Ayahku adalah seorang guru sejarah yang sabar.",
-        targetHanzi = "我 的 父亲 是 一位 耐心 的 老师",
-        targetPinyin = "Wǒ de fùqīn shì yíwèi nàixīn de lǎoshī",
-        wordChips = listOf("我:Wǒ", "的:de", "父亲:fùqīn", "是:shì", "一位:yíwèi", "耐心:nàixīn", "的:de", "老师:lǎoshī"),
-        correctAnswer = "我,的,父亲,是,一位,耐心,的,老师",
-        audioToSpeak = "我的父亲是一位耐心的老师。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "父子",
+        targetPinyin = "fùzǐ",
+        targetTranslation = "Ayah dan putra",
+        correctAnswer = "Ayah dan putra",
+        audioToSpeak = "父子",
+        pictureOptions = listOf(
+            PictureOption("u56_s2_p1_opt2_1", "Ayah dan putra", "", R.drawable.art_etq_gift, true),
+            PictureOption("u56_s2_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u56_s2_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u56_s2_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+        )
     ),
 
     Exercise(
@@ -42,10 +47,9 @@ val bab56Stage2Part1Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u56_s2_p1_m3_1", "父亲", "fùqīn", "ayah"),
-            MatchPairItem("u56_s2_p1_m3_2", "父子", "fùzǐ", "ayah dan putra"),
-            MatchPairItem("u56_s2_p1_m3_3", "耐心", "nàixīn", "sabar"),
-            MatchPairItem("u56_s2_p1_m3_4", "相似", "xiāngsì", "mirip")
+            MatchPairItem("u56_s2_p1_m3_1", "父亲", "fùqīn", "Ayah"),
+            MatchPairItem("u56_s2_p1_m3_2", "父子", "fùzǐ", "Ayah dan putra"),
+            MatchPairItem("u56_s2_p1_m3_3", "父女", "fùnǚ", "Ayah dan putri")
         )
     ),
 
@@ -53,97 +57,86 @@ val bab56Stage2Part1Exercises = listOf(
         id = "u56_s2_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "ayah",
+        targetTranslation = "Ayah",
         sentenceWithBlank = "父亲 (________)",
         targetHanzi = "父亲",
         targetPinyin = "fùqīn",
         correctAnswer = "fuqin",
-        keyboardKeys = listOf("f", "u", "q", "i", "n", "a", "e", "o", "b", "d", "g", "h"),
+        keyboardKeys = listOf("f", "u", "q", "i", "n", "a", "e", "o", "g", "h", "s", "t"),
         audioToSpeak = "父亲"
     ),
 
     Exercise(
         id = "u56_s2_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Ayah dan anak laki-laki itu memiliki hobi yang sangat mirip.",
-        targetHanzi = "这对 父子 的 爱好 非常 相似",
-        targetPinyin = "Zhèduì fùzǐ de àihào fēicháng xiāngsì",
-        wordChips = listOf("这对:Zhèduì", "父子:fùzǐ", "的:de", "爱好:àihào", "非常:fēicháng", "相似:xiāngsì"),
-        correctAnswer = "这对,父子,的,爱好,非常,相似",
-        illustrationRes = 0,
-        audioToSpeak = "这对父子的爱好非常相似。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Ayah dan putra",
+        sentenceWithBlank = "父子 (________)",
+        targetHanzi = "父子",
+        targetPinyin = "fùzǐ",
+        correctAnswer = "fuzi",
+        keyboardKeys = listOf("f", "u", "z", "i", "a", "e", "o", "n", "g", "h", "s", "t"),
+        audioToSpeak = "父子"
     ),
 
     Exercise(
         id = "u56_s2_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "为了 家庭 幸福 父亲 每天 努力 工作",
-        targetPinyin = "Wèile jiātíng xìngfú fùqīn měitiān nǔlì gōngzuò",
-        targetTranslation = "Ayah bekerja keras setiap hari demi kebahagiaan keluarga.",
-        correctAnswer = "Wèile jiātíng xìngfú fùqīn měitiān nǔlì gōngzuò\n为了 家庭 幸福 父亲 每天 努力 工作",
+        targetHanzi = "我 爱 父亲。",
+        targetPinyin = "Wǒ ài fùqīn.",
+        targetTranslation = "Saya menyayangi ayah.",
+        correctAnswer = "Saya menyayangi ayah.",
+        audioToSpeak = "我爱父亲。",
         options = listOf(
-            "Wèile jiātíng xìngfú fùqīn měitiān nǔlì gōngzuò\n为了 家庭 幸福 父亲 每天 努力 工作",
-            "Yīnwèi tiānqì hánlěng dàjiā juédìng liúzài jiālǐ\n因为 天气 寒冷 大家 决定 留在 家里",
-            "Chúle xuéxí Hànyǔ tā hái xǐhuan liànxí gāngqín\n除了 学习 汉语 她 还 喜欢 练习 钢琴"
-        ),
-        audioToSpeak = "为了家庭幸福，父亲每天努力工作。"
+            "Saya menyayangi ayah.",
+            "Ayah dan putri ini sangat senang.",
+            "Ayah setiap hari menemani putranya mengobrol.",
+            "Ibu sangat sibuk."
+        )
     ),
 
     Exercise(
         id = "u56_s2_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "父子",
-        targetPinyin = "fùzǐ",
-        targetTranslation = "ayah dan putra",
-        correctAnswer = "ayah dan putra",
-        audioToSpeak = "父子",
-        pictureOptions = listOf(
-            PictureOption("u56_s2_p1_opt7_1", "ayah dan putra", "", R.drawable.art_child_boy, true),
-            PictureOption("u56_s2_p1_opt7_2", "paman", "", R.drawable.art_rel_uncle, false),
-            PictureOption("u56_s2_p1_opt7_3", "buku", "", R.drawable.art_edu_book_chinese, false),
-            PictureOption("u56_s2_p1_opt7_4", "teh", "", R.drawable.art_food_tea, false)
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "他们 是 父子。",
+        targetPinyin = "Tāmen shì fùzǐ.",
+        targetTranslation = "Mereka adalah ayah dan putra.",
+        correctAnswer = "Mereka adalah ayah dan putra.",
+        illustrationRes = 0,
+        audioToSpeak = "他们是父子。",
+        options = listOf(
+            "Mereka adalah ayah dan putra.",
+            "Mereka adalah ibu dan putri.",
+            "Ibu dan putra itu pulang bersama.",
+            "Saya sangat menyayangi ibu saya."
         )
     ),
 
     Exercise(
         id = "u56_s2_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "ayah dan anak laki-laki",
-        sentenceWithBlank = "父子 (________)",
-        targetHanzi = "父子",
-        targetPinyin = "fùzǐ",
-        correctAnswer = "fuzi",
-        keyboardKeys = listOf("f", "u", "z", "i", "a", "e", "o", "b", "d", "g", "h", "j"),
-        audioToSpeak = "父子"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Saya menyayangi ayah.",
+        targetHanzi = "我 爱 父亲。",
+        targetPinyin = "Wǒ ài fùqīn.",
+        wordChips = listOf("我:Wǒ", "爱:ài", "父亲。:fùqīn."),
+        correctAnswer = "我,爱,父亲。",
+        illustrationRes = 0,
+        audioToSpeak = "我爱父亲。"
     ),
 
     Exercise(
         id = "u56_s2_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Ayah dan putranya bermain sepak bola bersama di lapangan.",
-        targetHanzi = "父子 俩 一起 在 球场 踢 足球",
-        targetPinyin = "Fùzǐ liǎ yìqǐ zài qiúchǎng tī zúqiú",
-        wordChips = listOf("父子:Fùzǐ", "俩:liǎ", "一起:yìqǐ", "在:zài", "球场:qiúchǎng", "踢:tī", "足球:zúqiú"),
-        correctAnswer = "父子,俩,一起,在,球场,踢,足球",
-        audioToSpeak = "父子俩一起在球场踢足球。"
-    ),
-
-    Exercise(
-        id = "u56_s2_p1_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u56_s2_p1_m10_1", "父亲", "fùqīn", "ayah"),
-            MatchPairItem("u56_s2_p1_m10_2", "父子", "fùzǐ", "ayah dan putra"),
-            MatchPairItem("u56_s2_p1_m10_3", "家庭", "jiātíng", "keluarga"),
-            MatchPairItem("u56_s2_p1_m10_4", "努力", "nǔlì", "giat berusaha")
-        )
+        targetTranslation = "Mereka adalah ayah dan putra.",
+        targetHanzi = "他们 是 父子。",
+        targetPinyin = "Tāmen shì fùzǐ.",
+        wordChips = listOf("他们:Tāmen", "是:shì", "父子。:fùzǐ."),
+        correctAnswer = "他们,是,父子。",
+        audioToSpeak = "他们是父子。"
     )
 )
 
@@ -152,29 +145,34 @@ val bab56Stage2Part2Exercises = listOf(
         id = "u56_s2_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "感谢",
-        targetPinyin = "gǎnxiè",
-        targetTranslation = "berterima kasih",
-        correctAnswer = "berterima kasih",
-        audioToSpeak = "感谢",
+        targetHanzi = "父子",
+        targetPinyin = "fùzǐ",
+        targetTranslation = "Ayah dan putra",
+        correctAnswer = "Ayah dan putra",
+        audioToSpeak = "父子",
         pictureOptions = listOf(
-            PictureOption("u56_s2_p2_opt1_1", "berterima kasih", "", R.drawable.art_two_friends, true),
-            PictureOption("u56_s2_p2_opt1_2", "tidur", "", R.drawable.art_action_sleep, false),
-            PictureOption("u56_s2_p2_opt1_3", "dingin", "", R.drawable.art_weather_cold, false),
-            PictureOption("u56_s2_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u56_s2_p2_opt1_1", "Ayah dan putra", "", R.drawable.art_gram_future, true),
+            PictureOption("u56_s2_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u56_s2_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u56_s2_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
 
     Exercise(
         id = "u56_s2_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Terima kasih banyak atas bantuan tulus Anda.",
-        targetHanzi = "非常 感谢 您 的 真诚 帮助",
-        targetPinyin = "Fēicháng gǎnxiè nín de zhēnchéng bāngzhù",
-        wordChips = listOf("非常:Fēicháng", "感谢:gǎnxiè", "您:nín", "的:de", "真诚:zhēnchéng", "帮助:bāngzhù"),
-        correctAnswer = "非常,感谢,您,的,真诚,帮助",
-        audioToSpeak = "非常感谢您的真诚帮助。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "父女",
+        targetPinyin = "fùnǚ",
+        targetTranslation = "Ayah dan putri",
+        correctAnswer = "Ayah dan putri",
+        audioToSpeak = "父女",
+        pictureOptions = listOf(
+            PictureOption("u56_s2_p2_opt2_1", "Ayah dan putri", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u56_s2_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u56_s2_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u56_s2_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+        )
     ),
 
     Exercise(
@@ -183,10 +181,9 @@ val bab56Stage2Part2Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u56_s2_p2_m3_1", "感谢", "gǎnxiè", "berterima kasih"),
-            MatchPairItem("u56_s2_p2_m3_2", "姑娘", "gūniang", "gadis"),
-            MatchPairItem("u56_s2_p2_m3_3", "真诚", "zhēnchéng", "tulus ikhlas"),
-            MatchPairItem("u56_s2_p2_m3_4", "善良", "shànliáng", "baik hati")
+            MatchPairItem("u56_s2_p2_m3_1", "父亲", "fùqīn", "Ayah"),
+            MatchPairItem("u56_s2_p2_m3_2", "父子", "fùzǐ", "Ayah dan putra"),
+            MatchPairItem("u56_s2_p2_m3_3", "父女", "fùnǚ", "Ayah dan putri")
         )
     ),
 
@@ -194,96 +191,85 @@ val bab56Stage2Part2Exercises = listOf(
         id = "u56_s2_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "berterima kasih",
-        sentenceWithBlank = "感谢 (________)",
-        targetHanzi = "感谢",
-        targetPinyin = "gǎnxiè",
-        correctAnswer = "ganxie",
-        keyboardKeys = listOf("g", "a", "n", "x", "i", "e", "o", "u", "b", "d", "h", "j"),
-        audioToSpeak = "感谢"
+        targetTranslation = "Ayah dan putra",
+        sentenceWithBlank = "父子 (________)",
+        targetHanzi = "父子",
+        targetPinyin = "fùzǐ",
+        correctAnswer = "fuzi",
+        keyboardKeys = listOf("f", "u", "z", "i", "a", "e", "o", "n", "g", "h", "s", "t"),
+        audioToSpeak = "父子"
     ),
 
     Exercise(
         id = "u56_s2_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Gadis ini tidak hanya cerdas tetapi juga sangat baik hati.",
-        targetHanzi = "这位 姑娘 不但 聪明 而且 很 善良",
-        targetPinyin = "Zhèwèi gūniang búdàn cōngmíng érqiě hěn shànliáng",
-        wordChips = listOf("这位:Zhèwèi", "姑娘:gūniang", "不但:búdàn", "聪明:cōngmíng", "而且:érqiě", "很:hěn", "善良:shànliáng"),
-        correctAnswer = "这位,姑娘,不但,聪明,而且,很,善良",
-        illustrationRes = 0,
-        audioToSpeak = "这位姑娘不但聪明，而且很善良。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Ayah dan putri",
+        sentenceWithBlank = "父女 (________)",
+        targetHanzi = "父女",
+        targetPinyin = "fùnǚ",
+        correctAnswer = "funu",
+        keyboardKeys = listOf("f", "u", "n", "a", "e", "i", "o", "g", "h", "s", "t", "l"),
+        audioToSpeak = "父女"
     ),
 
     Exercise(
         id = "u56_s2_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "我们 都 十分 感谢 老师 的 耐心 指导",
-        targetPinyin = "Wǒmen dōu shífēn gǎnxiè lǎoshī de nàixīn zhǐdǎo",
-        targetTranslation = "Kami semua sangat berterima kasih atas bimbingan sabar sang guru.",
-        correctAnswer = "Wǒmen dōu shífēn gǎnxiè lǎoshī de nàixīn zhǐdǎo\n我们 都 十分 感谢 老师 的 耐心 指导",
+        targetHanzi = "这 对 父女 很 高兴。",
+        targetPinyin = "Zhè duì fùnǚ hěn gāoxìng.",
+        targetTranslation = "Ayah dan putri ini sangat senang.",
+        correctAnswer = "Ayah dan putri ini sangat senang.",
+        audioToSpeak = "这对父女很高兴。",
         options = listOf(
-            "Wǒmen dōu shífēn gǎnxiè lǎoshī de nàixīn zhǐdǎo\n我们 都 十分 感谢 老师 的 耐心 指导",
-            "Tāmen zuótiān xiàwǔ cānguān le lìshǐ bówù guǎn\n他们 昨天 下午 参观 了 历史 博物 馆",
-            "Jīnnián dōngtiān běifāng xià le yìchǎng hěndà de xuě\n今年 冬天 北方 下 了 一场 很大 的 雪"
-        ),
-        audioToSpeak = "我们都十分感谢老师的耐心指导。"
+            "Ayah dan putri ini sangat senang.",
+            "Ayah setiap hari menemani putranya mengobrol.",
+            "Ibu sangat sibuk.",
+            "Mereka adalah ibu dan putri."
+        )
     ),
 
     Exercise(
         id = "u56_s2_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "姑娘",
-        targetPinyin = "gūniang",
-        targetTranslation = "gadis",
-        correctAnswer = "gadis",
-        audioToSpeak = "姑娘",
-        pictureOptions = listOf(
-            PictureOption("u56_s2_p2_opt7_1", "gadis", "", R.drawable.art_child_girl, true),
-            PictureOption("u56_s2_p2_opt7_2", "kakek", "", R.drawable.art_fam_grandfather, false),
-            PictureOption("u56_s2_p2_opt7_3", "kamar", "", R.drawable.art_fam_room, false),
-            PictureOption("u56_s2_p2_opt7_4", "tiket", "", R.drawable.art_tour_flight_ticket, false)
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "父亲 每天 陪 儿子 说话。",
+        targetPinyin = "Fùqīn měitiān péi érzi shuōhuà.",
+        targetTranslation = "Ayah setiap hari menemani putranya mengobrol.",
+        correctAnswer = "Ayah setiap hari menemani putranya mengobrol.",
+        illustrationRes = 0,
+        audioToSpeak = "父亲每天陪儿子说话。",
+        options = listOf(
+            "Ayah setiap hari menemani putranya mengobrol.",
+            "Ibu dan putra itu pulang bersama.",
+            "Saya sangat menyayangi ibu saya.",
+            "Gadis itu sangat baik."
         )
     ),
 
     Exercise(
         id = "u56_s2_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "gadis",
-        sentenceWithBlank = "姑娘 (________)",
-        targetHanzi = "姑娘",
-        targetPinyin = "gūniang",
-        correctAnswer = "guniang",
-        keyboardKeys = listOf("g", "u", "n", "i", "a", "e", "o", "b", "d", "h", "j", "l"),
-        audioToSpeak = "姑娘"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Ayah dan putri ini sangat senang.",
+        targetHanzi = "这 对 父女 很 高兴。",
+        targetPinyin = "Zhè duì fùnǚ hěn gāoxìng.",
+        wordChips = listOf("这:Zhè", "对:duì", "父女:fùnǚ", "很:hěn", "高兴。:gāoxìng."),
+        correctAnswer = "这,对,父女,很,高兴。",
+        illustrationRes = 0,
+        audioToSpeak = "这对父女很高兴。"
     ),
 
     Exercise(
         id = "u56_s2_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Gadis itu sedang melukis bunga di taman.",
-        targetHanzi = "那位 姑娘 正在 花园 里 画 花",
-        targetPinyin = "Nàwèi gūniang zhèngzài huāyuán lǐ huà huā",
-        wordChips = listOf("那位:Nàwèi", "姑娘:gūniang", "正在:zhèngzài", "花园:huāyuán", "里:lǐ", "画:huà", "花:huā"),
-        correctAnswer = "那位,姑娘,正在,花园,里,画,花",
-        audioToSpeak = "那位姑娘正在花园里画花。"
-    ),
-
-    Exercise(
-        id = "u56_s2_p2_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u56_s2_p2_m10_1", "父亲", "fùqīn", "ayah"),
-            MatchPairItem("u56_s2_p2_m10_2", "父子", "fùzǐ", "ayah dan putra"),
-            MatchPairItem("u56_s2_p2_m10_3", "感谢", "gǎnxiè", "berterima kasih"),
-            MatchPairItem("u56_s2_p2_m10_4", "姑娘", "gūniang", "gadis")
-        )
+        targetTranslation = "Ayah setiap hari menemani putranya mengobrol.",
+        targetHanzi = "父亲 每天 陪 儿子 说话。",
+        targetPinyin = "Fùqīn měitiān péi érzi shuōhuà.",
+        wordChips = listOf("父亲:Fùqīn", "每天:měitiān", "陪:péi", "儿子:érzi", "说话。:shuōhuà."),
+        correctAnswer = "父亲,每天,陪,儿子,说话。",
+        audioToSpeak = "父亲每天陪儿子说话。"
     )
 )

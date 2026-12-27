@@ -6,38 +6,39 @@ import com.example.chineselearning.data.model.ExerciseType
 import com.example.chineselearning.data.model.MatchPairItem
 import com.example.chineselearning.data.model.PictureOption
 
-// =========================================================================
-// BAB 64: Keterampilan, Bakat & Pertumbuhan Diri - STAGE 5
-// =========================================================================
-
 val bab64Stage5Part1Exercises = listOf(
     Exercise(
         id = "u64_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "听力",
-        targetPinyin = "tīnglì",
-        targetTranslation = "kemampuan menyimak",
-        correctAnswer = "kemampuan menyimak",
-        audioToSpeak = "听力",
+        targetHanzi = "功夫",
+        targetPinyin = "gōngfu",
+        targetTranslation = "Kungfu / keterampilan",
+        correctAnswer = "Kungfu / keterampilan",
+        audioToSpeak = "功夫",
         pictureOptions = listOf(
-            PictureOption("u64_s5_p1_opt1_1", "kemampuan menyimak", "", R.drawable.art_body_ear, true),
-            PictureOption("u64_s5_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u64_s5_p1_opt1_3", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u64_s5_p1_opt1_4", "kereta", "", R.drawable.art_trans_train, false)
+            PictureOption("u64_s5_p1_opt1_1", "Kungfu / keterampilan", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u64_s5_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u64_s5_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u64_s5_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
 
     Exercise(
         id = "u64_s5_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Mendengarkan rekaman Mandarin tiap hari meningkatkan kemampuan menyimak.",
-        targetHanzi = "每天 听 中文 录音 可以 快速 提高 听力",
-        targetPinyin = "Měitiān tīng Zhōngwén lùyīn kěyǐ kuàisù tígāo tīnglì",
-        wordChips = listOf("每天:Měitiān", "听:tīng", "中文:Zhōngwén", "录音:lùyīn", "可以:kěyǐ", "快速:kuàisù", "提高:tígāo", "听力:tīnglì"),
-        correctAnswer = "每天,听,中文,录音,可以,快速,提高,听力",
-        audioToSpeak = "每天听中文录音可以快速提高听力。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "师傅",
+        targetPinyin = "shīfu",
+        targetTranslation = "Master / guru ahli",
+        correctAnswer = "Master / guru ahli",
+        audioToSpeak = "师傅",
+        pictureOptions = listOf(
+            PictureOption("u64_s5_p1_opt2_1", "Master / guru ahli", "", R.drawable.art_rel_care, true),
+            PictureOption("u64_s5_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u64_s5_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u64_s5_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
     ),
 
     Exercise(
@@ -46,10 +47,9 @@ val bab64Stage5Part1Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u64_s5_p1_m3_1", "听力", "tīnglì", "kemampuan menyimak"),
-            MatchPairItem("u64_s5_p1_m3_2", "无法", "wúfǎ", "tidak mampu / tak bisa"),
-            MatchPairItem("u64_s5_p1_m3_3", "录音", "lùyīn", "rekaman audio"),
-            MatchPairItem("u64_s5_p1_m3_4", "参加", "cānjiā", "mengikuti")
+            MatchPairItem("u64_s5_p1_m3_1", "功夫", "gōngfu", "Kungfu / keterampilan"),
+            MatchPairItem("u64_s5_p1_m3_2", "师傅", "shīfu", "Master / guru ahli"),
+            MatchPairItem("u64_s5_p1_m3_3", "巧", "qiǎo", "Terampil / kebetulan")
         )
     ),
 
@@ -57,97 +57,86 @@ val bab64Stage5Part1Exercises = listOf(
         id = "u64_s5_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "kemampuan menyimak",
-        sentenceWithBlank = "听力 (________)",
-        targetHanzi = "听力",
-        targetPinyin = "tīnglì",
-        correctAnswer = "tingli",
-        keyboardKeys = listOf("t", "i", "n", "g", "l", "a", "e", "o", "u", "b", "d", "h"),
-        audioToSpeak = "听力"
+        targetTranslation = "Kungfu / keterampilan",
+        sentenceWithBlank = "功夫 (________)",
+        targetHanzi = "功夫",
+        targetPinyin = "gōngfu",
+        correctAnswer = "gongfu",
+        keyboardKeys = listOf("g", "o", "n", "f", "u", "a", "e", "i", "h", "s", "t", "l"),
+        audioToSpeak = "功夫"
     ),
 
     Exercise(
         id = "u64_s5_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Karena cuaca hujan deras pesawat tidak dapat lepas landas tepat waktu.",
-        targetHanzi = "因为 下 大雨 飞机 无法 按时 起飞",
-        targetPinyin = "Yīnwèi xià dàyǔ fēijī wúfǎ ànshí qǐfēi",
-        wordChips = listOf("因为:Yīnwèi", "下:xià", "大雨:dàyǔ", "飞机:fēijī", "无法:wúfǎ", "按时:ànshí", "起飞:qǐfēi"),
-        correctAnswer = "因为,下,大雨,飞机,无法,按时,起飞",
-        illustrationRes = 0,
-        audioToSpeak = "因为下大雨，飞机无法按时起飞。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Master / guru ahli",
+        sentenceWithBlank = "师傅 (________)",
+        targetHanzi = "师傅",
+        targetPinyin = "shīfu",
+        correctAnswer = "shifu",
+        keyboardKeys = listOf("s", "h", "i", "f", "u", "a", "e", "o", "n", "g", "t", "l"),
+        audioToSpeak = "师傅"
     ),
 
     Exercise(
         id = "u64_s5_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "她 的 汉语 听力 考试 成绩 达到 了 满分 。",
-        targetPinyin = "Tā de Hànyǔ tīnglì kǎoshì chéngjì dádào le mǎnfēn .",
-        targetTranslation = "Nilai ujian menyimak bahasa Mandarinnya mencapai skor sempurna.",
-        correctAnswer = "Tā de Hànyǔ tīnglì kǎoshì chéngjì dádào le mǎnfēn .\n她 的 汉语 听力 考试 成绩 达到 了 满分 。",
+        targetHanzi = "他 会 中国 功夫。",
+        targetPinyin = "Tā huì Zhōngguó gōngfu.",
+        targetTranslation = "Dia bisa kungfu Tiongkok.",
+        correctAnswer = "Dia bisa kungfu Tiongkok.",
+        audioToSpeak = "他会中国功夫。",
         options = listOf(
-            "Tā de Hànyǔ tīnglì kǎoshì chéngjì dádào le mǎnfēn .\n她 的 汉语 听力 考试 成绩 达到 了 满分 。",
-            "Tā de xiàoyuán chángpǎo bǐsài jùlí dádào le zhōngdiǎn .\n她 的 校园 长跑 比赛 距离 达到 了 终点 。",
-            "Tā de gèrén huìhuà zuòpǐn shùliàng dádào le bǎifú .\n她 的 个人 绘画 作品 数量 达到 了 百幅 。"
-        ),
-        audioToSpeak = "她的汉语听力考试成绩达到了满分。"
+            "Dia bisa kungfu Tiongkok.",
+            "Di luar hujan deras, kami tidak dapat keluar rumah.",
+            "Kami akhirnya berhasil!",
+            "Jangan takut gagal."
+        )
     ),
 
     Exercise(
         id = "u64_s5_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "无法",
-        targetPinyin = "wúfǎ",
-        targetTranslation = "tidak mampu",
-        correctAnswer = "tidak mampu",
-        audioToSpeak = "无法",
-        pictureOptions = listOf(
-            PictureOption("u64_s5_p1_opt7_1", "tidak mampu", "", R.drawable.art_weather_cold, true),
-            PictureOption("u64_s5_p1_opt7_2", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u64_s5_p1_opt7_3", "buku catatan", "", R.drawable.art_edu_notebook, false),
-            PictureOption("u64_s5_p1_opt7_4", "teh", "", R.drawable.art_food_tea, false)
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "真 巧， 又 见 你！",
+        targetPinyin = "Zhēn qiǎo, yòu jiàn nǐ!",
+        targetTranslation = "Kebetulan sekali, bertemu kamu lagi!",
+        correctAnswer = "Kebetulan sekali, bertemu kamu lagi!",
+        illustrationRes = 0,
+        audioToSpeak = "真巧，又见你！",
+        options = listOf(
+            "Kebetulan sekali, bertemu kamu lagi!",
+            "Pak, permisi bagaimana jalan ke bandara?",
+            "Dia meluangkan usaha berlatih kaligrafi setiap hari.",
+            "Dia sedang kuliah magister."
         )
     ),
 
     Exercise(
         id = "u64_s5_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "tidak mampu / tak dapat",
-        sentenceWithBlank = "无法 (________)",
-        targetHanzi = "无法",
-        targetPinyin = "wúfǎ",
-        correctAnswer = "wufa",
-        keyboardKeys = listOf("w", "u", "f", "a", "e", "i", "o", "b", "d", "g", "h", "j"),
-        audioToSpeak = "无法"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Dia bisa kungfu Tiongkok.",
+        targetHanzi = "他 会 中国 功夫。",
+        targetPinyin = "Tā huì Zhōngguó gōngfu.",
+        wordChips = listOf("他:Tā", "会:huì", "中国:Zhōngguó", "功夫。:gōngfu."),
+        correctAnswer = "他,会,中国,功夫。",
+        illustrationRes = 0,
+        audioToSpeak = "他会中国功夫。"
     ),
 
     Exercise(
         id = "u64_s5_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Masalah mendadak ini sementara tidak dapat segera diselesaikan.",
-        targetHanzi = "这个 突然 出现 的 问题 暂时 无法 解决",
-        targetPinyin = "Zhège tūrán chūxiàn de wèntí zànshí wúfǎ jiějué",
-        wordChips = listOf("这个:Zhège", "突然:tūrán", "出现:chūxiàn", "的:de", "问题:wèntí", "暂时:zànshí", "无法:wúfǎ", "解决:jiějué"),
-        correctAnswer = "这个,突然,出现,的,问题,暂时,无法,解决",
-        audioToSpeak = "这个突然出现的问题暂时无法解决。"
-    ),
-
-    Exercise(
-        id = "u64_s5_p1_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u64_s5_p1_m10_1", "听力", "tīnglì", "kemampuan menyimak"),
-            MatchPairItem("u64_s5_p1_m10_2", "无法", "wúfǎ", "tidak mampu"),
-            MatchPairItem("u64_s5_p1_m10_3", "起飞", "qǐfēi", "lepas landas"),
-            MatchPairItem("u64_s5_p1_m10_4", "满分", "mǎnfēn", "nilai sempurna")
-        )
+        targetTranslation = "Kebetulan sekali, bertemu kamu lagi!",
+        targetHanzi = "真 巧， 又 见 你！",
+        targetPinyin = "Zhēn qiǎo, yòu jiàn nǐ!",
+        wordChips = listOf("真:Zhēn", "巧，:qiǎo,", "又:yòu", "见:jiàn", "你！:nǐ!"),
+        correctAnswer = "真,巧，,又,见,你！",
+        audioToSpeak = "真巧，又见你！"
     )
 )
 
@@ -156,29 +145,34 @@ val bab64Stage5Part2Exercises = listOf(
         id = "u64_s5_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "养成",
-        targetPinyin = "yǎngchéng",
-        targetTranslation = "membentuk kebiasaan",
-        correctAnswer = "membentuk kebiasaan",
-        audioToSpeak = "养成",
+        targetHanzi = "师傅",
+        targetPinyin = "shīfu",
+        targetTranslation = "Master / guru ahli",
+        correctAnswer = "Master / guru ahli",
+        audioToSpeak = "师傅",
         pictureOptions = listOf(
-            PictureOption("u64_s5_p2_opt1_1", "membentuk kebiasaan", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u64_s5_p2_opt1_2", "anak laki-laki", "", R.drawable.art_child_boy, false),
-            PictureOption("u64_s5_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u64_s5_p2_opt1_4", "gelas", "", R.drawable.art_food_cup, false)
+            PictureOption("u64_s5_p2_opt1_1", "Master / guru ahli", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u64_s5_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u64_s5_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u64_s5_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
 
     Exercise(
         id = "u64_s5_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Sejak kecil harus membentuk kebiasaan baik tidur dan bangun pagi.",
-        targetHanzi = "从小 要 养成 早睡 早起 的 好 习惯",
-        targetPinyin = "Cóngxiǎo yào yǎngchéng zǎoshuì zǎoqǐ de hǎo xíguàn",
-        wordChips = listOf("从小:Cóngxiǎo", "要:yào", "养成:yǎngchéng", "早睡:zǎoshuì", "早起:zǎoqǐ", "的:de", "好:hǎo", "习惯:xíguàn"),
-        correctAnswer = "从小,要,养成,早睡,早起,的,好,习惯",
-        audioToSpeak = "从小要养成早睡早起的好习惯。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "巧",
+        targetPinyin = "qiǎo",
+        targetTranslation = "Terampil / kebetulan",
+        correctAnswer = "Terampil / kebetulan",
+        audioToSpeak = "巧",
+        pictureOptions = listOf(
+            PictureOption("u64_s5_p2_opt2_1", "Terampil / kebetulan", "", R.drawable.art_med_healthy, true),
+            PictureOption("u64_s5_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u64_s5_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u64_s5_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
     ),
 
     Exercise(
@@ -187,10 +181,9 @@ val bab64Stage5Part2Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u64_s5_p2_m3_1", "养成", "yǎngchéng", "membentuk kebiasaan"),
-            MatchPairItem("u64_s5_p2_m3_2", "做梦", "zuòmèng", "bermimpi"),
-            MatchPairItem("u64_s5_p2_m3_3", "习惯", "xíguàn", "kebiasaan"),
-            MatchPairItem("u64_s5_p2_m3_4", "早起", "zǎoqǐ", "bangun pagi")
+            MatchPairItem("u64_s5_p2_m3_1", "功夫", "gōngfu", "Kungfu / keterampilan"),
+            MatchPairItem("u64_s5_p2_m3_2", "师傅", "shīfu", "Master / guru ahli"),
+            MatchPairItem("u64_s5_p2_m3_3", "巧", "qiǎo", "Terampil / kebetulan")
         )
     ),
 
@@ -198,96 +191,85 @@ val bab64Stage5Part2Exercises = listOf(
         id = "u64_s5_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "membentuk kebiasaan",
-        sentenceWithBlank = "养成 (________)",
-        targetHanzi = "养成",
-        targetPinyin = "yǎngchéng",
-        correctAnswer = "yangcheng",
-        keyboardKeys = listOf("y", "a", "n", "g", "c", "h", "e", "i", "o", "u", "b", "d"),
-        audioToSpeak = "养成"
+        targetTranslation = "Master / guru ahli",
+        sentenceWithBlank = "师傅 (________)",
+        targetHanzi = "师傅",
+        targetPinyin = "shīfu",
+        correctAnswer = "shifu",
+        keyboardKeys = listOf("s", "h", "i", "f", "u", "a", "e", "o", "n", "g", "t", "l"),
+        audioToSpeak = "师傅"
     ),
 
     Exercise(
         id = "u64_s5_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Malam tadi saya bermimpi sedang berlibur di tepi pantai.",
-        targetHanzi = "昨天 晚上 我 做梦 自己 在 海边 度假",
-        targetPinyin = "Zuótiān wǎnshang wǒ zuòmèng zìjǐ zài hǎibiān dùjià",
-        wordChips = listOf("昨天:Zuótiān", "晚上:wǎnshang", "我:wǒ", "做梦:zuòmèng", "自己:zìjǐ", "在:zài", "海边:hǎibiān", "度假:dùjià"),
-        correctAnswer = "昨天,晚上,我,做梦,自己,在,海边,度假",
-        illustrationRes = 0,
-        audioToSpeak = "昨天晚上我做梦自己在海边度假。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Terampil / kebetulan",
+        sentenceWithBlank = "巧 (________)",
+        targetHanzi = "巧",
+        targetPinyin = "qiǎo",
+        correctAnswer = "qiao",
+        keyboardKeys = listOf("q", "i", "a", "o", "e", "u", "n", "g", "h", "s", "t", "l"),
+        audioToSpeak = "巧"
     ),
 
     Exercise(
         id = "u64_s5_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "不能 只顾着 做梦 而 不 付出 实际 行动 。",
-        targetPinyin = "Bùnéng zhǐgùzhe zuòmèng ér bù fùchū shíjì xíngdòng .",
-        targetTranslation = "Jangan hanya bermimpi tanpa berusaha mengambil tindakan nyata.",
-        correctAnswer = "Bùnéng zhǐgùzhe zuòmèng ér bù fùchū shíjì xíngdòng .\n不能 只顾着 做梦 而 不 付出 实际 行动 。",
+        targetHanzi = "师傅， 请问 去 机场 怎么 走？",
+        targetPinyin = "Shīfu, qǐngwèn qù jīchǎng zěnme zǒu?",
+        targetTranslation = "Pak, permisi bagaimana jalan ke bandara?",
+        correctAnswer = "Pak, permisi bagaimana jalan ke bandara?",
+        audioToSpeak = "师傅，请问去机场怎么走？",
         options = listOf(
-            "Bùnéng zhǐgùzhe zuòmèng ér bù fùchū shíjì xíngdòng .\n不能 只顾着 做梦 而 不 付出 实际 行动 。",
-            "Bùnéng zhǐgùzhe wánshuǎ ér bù wánchéng jiātíng zuòyè .\n不能 只顾着 玩耍 而 不 完成 家庭 作业 。",
-            "Bùnéng zhǐgùzhe liáotiān ér bù zhùyì jiāotōng ānquán .\n不能 只顾着 聊天 而 不 注意 交通 安全 。"
-        ),
-        audioToSpeak = "不能只顾着做梦而不付出实际行动。"
+            "Pak, permisi bagaimana jalan ke bandara?",
+            "Kami akhirnya berhasil!",
+            "Jangan takut gagal.",
+            "Kita harus membentuk kebiasaan bangun pagi."
+        )
     ),
 
     Exercise(
         id = "u64_s5_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "做梦",
-        targetPinyin = "zuòmèng",
-        targetTranslation = "bermimpi",
-        correctAnswer = "bermimpi",
-        audioToSpeak = "做梦",
-        pictureOptions = listOf(
-            PictureOption("u64_s5_p2_opt7_1", "bermimpi", "", R.drawable.art_action_sleep, true),
-            PictureOption("u64_s5_p2_opt7_2", "ruang kelas", "", R.drawable.art_edu_classroom, false),
-            PictureOption("u64_s5_p2_opt7_3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
-            PictureOption("u64_s5_p2_opt7_4", "pasangan", "", R.drawable.art_rel_couple, false)
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "他 每天 花 功夫 练习 书法。",
+        targetPinyin = "Tā měitiān huā gōngfu liànxí shūfǎ.",
+        targetTranslation = "Dia meluangkan usaha berlatih kaligrafi setiap hari.",
+        correctAnswer = "Dia meluangkan usaha berlatih kaligrafi setiap hari.",
+        illustrationRes = 0,
+        audioToSpeak = "他每天花功夫练习书法。",
+        options = listOf(
+            "Dia meluangkan usaha berlatih kaligrafi setiap hari.",
+            "Pak, permisi bagaimana jalan ke bandara?",
+            "Dia sedang kuliah magister.",
+            "Kemampuan menyimak saya meningkat."
         )
     ),
 
     Exercise(
         id = "u64_s5_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "bermimpi",
-        sentenceWithBlank = "做梦 (________)",
-        targetHanzi = "做梦",
-        targetPinyin = "zuòmèng",
-        correctAnswer = "zuomeng",
-        keyboardKeys = listOf("z", "u", "o", "m", "e", "n", "g", "a", "i", "b", "d", "h"),
-        audioToSpeak = "做梦"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Pak, permisi bagaimana jalan ke bandara?",
+        targetHanzi = "师傅， 请问 去 机场 怎么 走？",
+        targetPinyin = "Shīfu, qǐngwèn qù jīchǎng zěnme zǒu?",
+        wordChips = listOf("师傅，:Shīfu,", "请问:qǐngwèn", "去:qù", "机场:jīchǎng", "怎么:zěnme", "走？:zǒu?"),
+        correctAnswer = "师傅，,请问,去,机场,怎么,走？",
+        illustrationRes = 0,
+        audioToSpeak = "师傅，请问去机场怎么走？"
     ),
 
     Exercise(
         id = "u64_s5_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Dia telah membentuk kebiasaan rutin mencatat kosakata setiap hari.",
-        targetHanzi = "他 已经 养成 了 每天 记 笔记 的 习惯",
-        targetPinyin = "Tā yǐjīng yǎngchéng le měitiān jì bǐjì de xíguàn",
-        wordChips = listOf("他:Tā", "已经:yǐjīng", "养成:yǎngchéng", "了:le", "每天:měitiān", "记:jì", "笔记:bǐjì", "的:de", "习惯:xíguàn"),
-        correctAnswer = "他,已经,养成,了,每天,记,笔记,的,习惯",
-        audioToSpeak = "他已经养成了每天记笔记的习惯。"
-    ),
-
-    Exercise(
-        id = "u64_s5_p2_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u64_s5_p2_m10_1", "听力", "tīnglì", "kemampuan menyimak"),
-            MatchPairItem("u64_s5_p2_m10_2", "无法", "wúfǎ", "tidak mampu"),
-            MatchPairItem("u64_s5_p2_m10_3", "养成", "yǎngchéng", "membentuk kebiasaan"),
-            MatchPairItem("u64_s5_p2_m10_4", "做梦", "zuòmèng", "bermimpi")
-        )
+        targetTranslation = "Dia meluangkan usaha berlatih kaligrafi setiap hari.",
+        targetHanzi = "他 每天 花 功夫 练习 书法。",
+        targetPinyin = "Tā měitiān huā gōngfu liànxí shūfǎ.",
+        wordChips = listOf("他:Tā", "每天:měitiān", "花:huā", "功夫:gōngfu", "练习:liànxí", "书法。:shūfǎ."),
+        correctAnswer = "他,每天,花,功夫,练习,书法。",
+        audioToSpeak = "他每天花功夫练习书法。"
     )
 )

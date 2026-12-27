@@ -1,0 +1,243 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.Exercise
+import com.example.chineselearning.data.model.ExerciseType
+import com.example.chineselearning.data.model.MatchPairItem
+import com.example.chineselearning.data.model.PictureOption
+
+val bab59Stage7Part1Exercises = listOf(
+    Exercise(
+        id = "u59_s7_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "性",
+        targetPinyin = "xìng",
+        targetTranslation = "Sifat / kualitas (-itas)",
+        correctAnswer = "Sifat / kualitas (-itas)",
+        audioToSpeak = "性",
+        pictureOptions = listOf(
+            PictureOption("u59_s7_p1_opt1_1", "Sifat / kualitas (-itas)", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u59_s7_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u59_s7_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u59_s7_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+        )
+    ),
+
+    Exercise(
+        id = "u59_s7_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "将要",
+        targetPinyin = "jiāngyào",
+        targetTranslation = "Akan segera",
+        correctAnswer = "Akan segera",
+        audioToSpeak = "将要",
+        pictureOptions = listOf(
+            PictureOption("u59_s7_p1_opt2_1", "Akan segera", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u59_s7_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u59_s7_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u59_s7_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
+    ),
+
+    Exercise(
+        id = "u59_s7_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u59_s7_p1_m3_1", "性", "xìng", "Sifat / kualitas (-itas)"),
+            MatchPairItem("u59_s7_p1_m3_2", "将要", "jiāngyào", "Akan segera")
+        )
+    ),
+
+    Exercise(
+        id = "u59_s7_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Sifat / kualitas (-itas)",
+        sentenceWithBlank = "性 (________)",
+        targetHanzi = "性",
+        targetPinyin = "xìng",
+        correctAnswer = "xing",
+        keyboardKeys = listOf("x", "i", "n", "g", "a", "e", "o", "u", "h", "s", "t", "l"),
+        audioToSpeak = "性"
+    ),
+
+    Exercise(
+        id = "u59_s7_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Akan segera",
+        sentenceWithBlank = "将要 (________)",
+        targetHanzi = "将要",
+        targetPinyin = "jiāngyào",
+        correctAnswer = "jiangyao",
+        keyboardKeys = listOf("j", "i", "a", "n", "g", "y", "o", "e", "u", "h", "s", "t"),
+        audioToSpeak = "将要"
+    ),
+
+    Exercise(
+        id = "u59_s7_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "火车 将要 开 了。",
+        targetPinyin = "Huǒchē jiāngyào kāi le.",
+        targetTranslation = "Kereta akan segera berangkat.",
+        correctAnswer = "Kereta akan segera berangkat.",
+        audioToSpeak = "火车将要开了。",
+        options = listOf(
+            "Kereta akan segera berangkat.",
+            "Ayah dengan sabar mengajari saya menulis Hanzi.",
+            "Saya terlalu ceroboh.",
+            "Pohon ini sangat besar batangnya."
+        )
+    ),
+
+    Exercise(
+        id = "u59_s7_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "这里 安全 性 很 高。",
+        targetPinyin = "Zhèlǐ ānquán xìng hěn gāo.",
+        targetTranslation = "Tingkat keamanan di sini sangat tinggi.",
+        correctAnswer = "Tingkat keamanan di sini sangat tinggi.",
+        illustrationRes = 0,
+        audioToSpeak = "这里安全性很高。",
+        options = listOf(
+            "Tingkat keamanan di sini sangat tinggi.",
+            "Buahnya sudah matang, sangat manis.",
+            "Kereta akan segera berangkat.",
+            "Tahun baru akan segera dimulai."
+        )
+    ),
+
+    Exercise(
+        id = "u59_s7_p1_q8",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Kereta akan segera berangkat.",
+        targetHanzi = "火车 将要 开 了。",
+        targetPinyin = "Huǒchē jiāngyào kāi le.",
+        wordChips = listOf("火车:Huǒchē", "将要:jiāngyào", "开:kāi", "了。:le."),
+        correctAnswer = "火车,将要,开,了。",
+        illustrationRes = 0,
+        audioToSpeak = "火车将要开了。"
+    ),
+
+    Exercise(
+        id = "u59_s7_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Susun kalimat berikut",
+        targetTranslation = "Tingkat keamanan di sini sangat tinggi.",
+        targetHanzi = "这里 安全 性 很 高。",
+        targetPinyin = "Zhèlǐ ānquán xìng hěn gāo.",
+        wordChips = listOf("这里:Zhèlǐ", "安全:ānquán", "性:xìng", "很:hěn", "高。:gāo."),
+        correctAnswer = "这里,安全,性,很,高。",
+        audioToSpeak = "这里安全性很高。"
+    )
+)
+
+val bab59Stage7Part2Exercises = listOf(
+    Exercise(
+        id = "u59_s7_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "将要",
+        targetPinyin = "jiāngyào",
+        targetTranslation = "Akan segera",
+        correctAnswer = "Akan segera",
+        audioToSpeak = "将要",
+        pictureOptions = listOf(
+            PictureOption("u59_s7_p2_opt1_1", "Akan segera", "", R.drawable.art_etq_gift, true),
+            PictureOption("u59_s7_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u59_s7_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u59_s7_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
+
+    Exercise(
+        id = "u59_s7_p2_q2",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u59_s7_p2_m2_1", "性", "xìng", "Sifat / kualitas (-itas)"),
+            MatchPairItem("u59_s7_p2_m2_2", "将要", "jiāngyào", "Akan segera")
+        )
+    ),
+
+    Exercise(
+        id = "u59_s7_p2_q3",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Akan segera",
+        sentenceWithBlank = "将要 (________)",
+        targetHanzi = "将要",
+        targetPinyin = "jiāngyào",
+        correctAnswer = "jiangyao",
+        keyboardKeys = listOf("j", "i", "a", "n", "g", "y", "o", "e", "u", "h", "s", "t"),
+        audioToSpeak = "将要"
+    ),
+
+    Exercise(
+        id = "u59_s7_p2_q4",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "新 一年 将要 开始 了。",
+        targetPinyin = "Xīn yìnián jiāngyào kāishǐ le.",
+        targetTranslation = "Tahun baru akan segera dimulai.",
+        correctAnswer = "Tahun baru akan segera dimulai.",
+        audioToSpeak = "新一年将要开始了。",
+        options = listOf(
+            "Tahun baru akan segera dimulai.",
+            "Saya terlalu ceroboh.",
+            "Pohon ini sangat besar batangnya.",
+            "Kucing kecil itu sangat malas, suka tidur."
+        )
+    ),
+
+    Exercise(
+        id = "u59_s7_p2_q5",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "我们 知道 学习 的 重要 性。",
+        targetPinyin = "Wǒmen zhīdào xuéxí de zhòngyào xìng.",
+        targetTranslation = "Kami mengetahui pentingnya belajar.",
+        correctAnswer = "Kami mengetahui pentingnya belajar.",
+        illustrationRes = 0,
+        audioToSpeak = "我们知道学习的重要性。",
+        options = listOf(
+            "Kami mengetahui pentingnya belajar.",
+            "Kereta akan segera berangkat.",
+            "Tingkat keamanan di sini sangat tinggi.",
+            "Tahun baru akan segera dimulai."
+        )
+    ),
+
+    Exercise(
+        id = "u59_s7_p2_q6",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Tahun baru akan segera dimulai.",
+        targetHanzi = "新 一年 将要 开始 了。",
+        targetPinyin = "Xīn yìnián jiāngyào kāishǐ le.",
+        wordChips = listOf("新:Xīn", "一年:yìnián", "将要:jiāngyào", "开始:kāishǐ", "了。:le."),
+        correctAnswer = "新,一年,将要,开始,了。",
+        illustrationRes = 0,
+        audioToSpeak = "新一年将要开始了。"
+    ),
+
+    Exercise(
+        id = "u59_s7_p2_q7",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Susun kalimat berikut",
+        targetTranslation = "Kami mengetahui pentingnya belajar.",
+        targetHanzi = "我们 知道 学习 的 重要 性。",
+        targetPinyin = "Wǒmen zhīdào xuéxí de zhòngyào xìng.",
+        wordChips = listOf("我们:Wǒmen", "知道:zhīdào", "学习:xuéxí", "的:de", "重要:zhòngyào", "性。:xìng."),
+        correctAnswer = "我们,知道,学习,的,重要,性。",
+        audioToSpeak = "我们知道学习的重要性。"
+    )
+)

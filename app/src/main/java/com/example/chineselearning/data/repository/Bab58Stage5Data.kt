@@ -11,29 +11,34 @@ val bab58Stage5Part1Exercises = listOf(
         id = "u58_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "心情",
-        targetPinyin = "xīnqíng",
-        targetTranslation = "suasana hati",
-        correctAnswer = "suasana hati",
-        audioToSpeak = "心情",
+        targetHanzi = "压",
+        targetPinyin = "yā",
+        targetTranslation = "Menekan / menindih",
+        correctAnswer = "Menekan / menindih",
+        audioToSpeak = "压",
         pictureOptions = listOf(
-            PictureOption("u58_s5_p1_opt1_1", "suasana hati", "", R.drawable.art_weather_sunny, true),
-            PictureOption("u58_s5_p1_opt1_2", "kantor", "", R.drawable.art_work_office, false),
+            PictureOption("u58_s5_p1_opt1_1", "Menekan / menindih", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u58_s5_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u58_s5_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u58_s5_p1_opt1_4", "roti", "", R.drawable.art_food_bread, false)
+            PictureOption("u58_s5_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
 
     Exercise(
         id = "u58_s5_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Cuaca cerah hari ini membuat suasana hati saya sangat gembira.",
-        targetHanzi = "今天 阳光 灿烂 我 心情 非常 愉快",
-        targetPinyin = "Jīntiān yángguāng cànlàn wǒ xīnqíng fēicháng yúkuài",
-        wordChips = listOf("今天:Jīntiān", "阳光:yángguāng", "灿烂:cànlàn", "我:wǒ", "心情:xīnqíng", "非常:fēicháng", "愉快:yúkuài"),
-        correctAnswer = "今天,阳光,灿烂,我,心情,非常,愉快",
-        audioToSpeak = "今天阳光灿烂，我心情非常愉快。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "压力",
+        targetPinyin = "yālì",
+        targetTranslation = "Tekanan / stres",
+        correctAnswer = "Tekanan / stres",
+        audioToSpeak = "压力",
+        pictureOptions = listOf(
+            PictureOption("u58_s5_p1_opt2_1", "Tekanan / stres", "", R.drawable.art_log_question, true),
+            PictureOption("u58_s5_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u58_s5_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u58_s5_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
     ),
 
     Exercise(
@@ -42,10 +47,9 @@ val bab58Stage5Part1Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u58_s5_p1_m3_1", "心情", "xīnqíng", "suasana hati"),
-            MatchPairItem("u58_s5_p1_m3_2", "兴奋", "xīngfèn", "bersemangat gembira"),
-            MatchPairItem("u58_s5_p1_m3_3", "愉快", "yúkuài", "riang gembira"),
-            MatchPairItem("u58_s5_p1_m3_4", "旅行", "lǚxíng", "berwisata")
+            MatchPairItem("u58_s5_p1_m3_1", "压", "yā", "Menekan / menindih"),
+            MatchPairItem("u58_s5_p1_m3_2", "压力", "yālì", "Tekanan / stres"),
+            MatchPairItem("u58_s5_p1_m3_3", "头痛", "tóutòng", "Sakit kepala")
         )
     ),
 
@@ -53,97 +57,86 @@ val bab58Stage5Part1Exercises = listOf(
         id = "u58_s5_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "suasana hati",
-        sentenceWithBlank = "心情 (________)",
-        targetHanzi = "心情",
-        targetPinyin = "xīnqíng",
-        correctAnswer = "xinqing",
-        keyboardKeys = listOf("x", "i", "n", "q", "g", "a", "e", "o", "u", "b", "d", "h"),
-        audioToSpeak = "心情"
+        targetTranslation = "Menekan / menindih",
+        sentenceWithBlank = "压 (________)",
+        targetHanzi = "压",
+        targetPinyin = "yā",
+        correctAnswer = "ya",
+        keyboardKeys = listOf("y", "a", "e", "i", "o", "u", "n", "g", "h", "s", "t", "l"),
+        audioToSpeak = "压"
     ),
 
     Exercise(
         id = "u58_s5_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Besok akan pergi bertamasya, anak-anak sangat bersemangat hingga sulit tidur.",
-        targetHanzi = "明天 要 去 郊游 孩子们 非常 兴奋",
-        targetPinyin = "Míngtiān yào qù jiāoyóu háizimen fēicháng xīngfèn",
-        wordChips = listOf("明天:Míngtiān", "要:yào", "去:qù", "郊游:jiāoyóu", "孩子们:háizimen", "非常:fēicháng", "兴奋:xīngfèn"),
-        correctAnswer = "明天,要,去,郊游,孩子们,非常,兴奋",
-        illustrationRes = 0,
-        audioToSpeak = "明天要去郊游，孩子们非常兴奋。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Tekanan / stres",
+        sentenceWithBlank = "压力 (________)",
+        targetHanzi = "压力",
+        targetPinyin = "yālì",
+        correctAnswer = "yali",
+        keyboardKeys = listOf("y", "a", "l", "i", "e", "o", "u", "n", "g", "h", "s", "t"),
+        audioToSpeak = "压力"
     ),
 
     Exercise(
         id = "u58_s5_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "心情 不好 时 出去 散步 能 放松",
-        targetPinyin = "Xīnqíng bùhǎo shí chūqù sànbù néng fàngsōng",
-        targetTranslation = "Saat suasana hati sedang kurang baik, berjalan kaki bisa menenangkan pikiran.",
-        correctAnswer = "Xīnqíng bùhǎo shí chūqù sànbù néng fàngsōng\n心情 不好 时 出去 散步 能 放松",
+        targetHanzi = "我 今天 有点儿 头痛。",
+        targetPinyin = "Wǒ jīntiān yǒudiǎnr tóutòng.",
+        targetTranslation = "Hari ini saya sedikit sakit kepala.",
+        correctAnswer = "Hari ini saya sedikit sakit kepala.",
+        audioToSpeak = "我今天有点儿头痛。",
         options = listOf(
-            "Xīnqíng bùhǎo shí chūqù sànbù néng fàngsōng\n心情 不好 时 出去 散步 能 放松",
-            "Zhōumò fàngjià shí qù túshūguǎn kàn lìshǐ\n周末 放假 时 去 图书馆 看 历史",
-            "Zǎoshang qǐchuáng hòu hē bēi wēnshuǐ hěn jiànkāng\n早上 起床 后 喝 杯 温水 很 健康"
-        ),
-        audioToSpeak = "心情不好时，出去散步能放松。"
+            "Hari ini saya sedikit sakit kepala.",
+            "Ayah dan ibu merasa bangga padaku.",
+            "Tolong tenanglah sebentar.",
+            "Jangan gugup, rileks saja."
+        )
     ),
 
     Exercise(
         id = "u58_s5_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "兴奋",
-        targetPinyin = "xīngfèn",
-        targetTranslation = "gembira semangat",
-        correctAnswer = "gembira semangat",
-        audioToSpeak = "兴奋",
-        pictureOptions = listOf(
-            PictureOption("u58_s5_p1_opt7_1", "gembira semangat", "", R.drawable.art_sport_running, true),
-            PictureOption("u58_s5_p1_opt7_2", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u58_s5_p1_opt7_3", "hujan", "", R.drawable.art_weather_rain, false),
-            PictureOption("u58_s5_p1_opt7_4", "uang", "", R.drawable.art_yuan_currency, false)
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "他 的 压力 很 大。",
+        targetPinyin = "Tā de yālì hěn dà.",
+        targetTranslation = "Tekanannya sangat besar.",
+        correctAnswer = "Tekanannya sangat besar.",
+        illustrationRes = 0,
+        audioToSpeak = "他的压力很大。",
+        options = listOf(
+            "Tekanannya sangat besar.",
+            "Jangan menindih ponsel dengan buku.",
+            "Tekanan kerja besar, dia sering sakit kepala.",
+            "Saya sedang sangat kesal sekarang."
         )
     ),
 
     Exercise(
         id = "u58_s5_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "bersemangat / gembira",
-        sentenceWithBlank = "兴奋 (________)",
-        targetHanzi = "兴奋",
-        targetPinyin = "xīngfèn",
-        correctAnswer = "xingfen",
-        keyboardKeys = listOf("x", "i", "n", "g", "f", "e", "a", "o", "u", "b", "d", "h"),
-        audioToSpeak = "兴奋"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Hari ini saya sedikit sakit kepala.",
+        targetHanzi = "我 今天 有点儿 头痛。",
+        targetPinyin = "Wǒ jīntiān yǒudiǎnr tóutòng.",
+        wordChips = listOf("我:Wǒ", "今天:jīntiān", "有点儿:yǒudiǎnr", "头痛。:tóutòng."),
+        correctAnswer = "我,今天,有点儿,头痛。",
+        illustrationRes = 0,
+        audioToSpeak = "我今天有点儿头痛。"
     ),
 
     Exercise(
         id = "u58_s5_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Mendengar kabar baik itu, semua orang bersorak penuh semangat.",
-        targetHanzi = "听到 好 消息 大家 兴奋 得 鼓掌",
-        targetPinyin = "Tīngdào hǎo xiāoxi dàjiā xīngfèn de gǔzhǎng",
-        wordChips = listOf("听到:Tīngdào", "好:hǎo", "消息:xiāoxi", "大家:dàjiā", "兴奋:xīngfèn", "得:de", "鼓掌:gǔzhǎng"),
-        correctAnswer = "听到,好,消息,大家,兴奋,得,鼓掌",
-        audioToSpeak = "听到好消息，大家兴奋得鼓掌。"
-    ),
-
-    Exercise(
-        id = "u58_s5_p1_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u58_s5_p1_m10_1", "心情", "xīnqíng", "suasana hati"),
-            MatchPairItem("u58_s5_p1_m10_2", "兴奋", "xīngfèn", "bersemangat"),
-            MatchPairItem("u58_s5_p1_m10_3", "郊游", "jiāoyóu", "bertamasya"),
-            MatchPairItem("u58_s5_p1_m10_4", "鼓掌", "gǔzhǎng", "bertepuk tangan")
-        )
+        targetTranslation = "Tekanannya sangat besar.",
+        targetHanzi = "他 的 压力 很 大。",
+        targetPinyin = "Tā de yālì hěn dà.",
+        wordChips = listOf("他:Tā", "的:de", "压力:yālì", "很:hěn", "大。:dà."),
+        correctAnswer = "他,的,压力,很,大。",
+        audioToSpeak = "他的压力很大。"
     )
 )
 
@@ -152,29 +145,34 @@ val bab58Stage5Part2Exercises = listOf(
         id = "u58_s5_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "压",
-        targetPinyin = "yā",
-        targetTranslation = "menekan",
-        correctAnswer = "menekan",
-        audioToSpeak = "压",
+        targetHanzi = "压力",
+        targetPinyin = "yālì",
+        targetTranslation = "Tekanan / stres",
+        correctAnswer = "Tekanan / stres",
+        audioToSpeak = "压力",
         pictureOptions = listOf(
-            PictureOption("u58_s5_p2_opt1_1", "menekan", "", R.drawable.art_pos_down, true),
-            PictureOption("u58_s5_p2_opt1_2", "anak perempuan", "", R.drawable.art_child_girl, false),
-            PictureOption("u58_s5_p2_opt1_3", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u58_s5_p2_opt1_4", "tiket", "", R.drawable.art_tour_flight_ticket, false)
+            PictureOption("u58_s5_p2_opt1_1", "Tekanan / stres", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u58_s5_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u58_s5_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u58_s5_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
 
     Exercise(
         id = "u58_s5_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Tolong letakkan buku untuk menindih kertas agar tidak tertiup angin.",
-        targetHanzi = "用 书 把 纸 压 住 别 吹跑",
-        targetPinyin = "Yòng shū bǎ zhǐ yā zhù bié chuīpǎo",
-        wordChips = listOf("用:Yòng", "书:shū", "把:bǎ", "纸:zhǐ", "压:yā", "住:zhù", "别:bié", "吹跑:chuīpǎo"),
-        correctAnswer = "用,书,把,纸,压,住,别,吹跑",
-        audioToSpeak = "用书把纸压住，别吹跑了。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "头痛",
+        targetPinyin = "tóutòng",
+        targetTranslation = "Sakit kepala",
+        correctAnswer = "Sakit kepala",
+        audioToSpeak = "头痛",
+        pictureOptions = listOf(
+            PictureOption("u58_s5_p2_opt2_1", "Sakit kepala", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u58_s5_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u58_s5_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u58_s5_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
     ),
 
     Exercise(
@@ -183,10 +181,9 @@ val bab58Stage5Part2Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u58_s5_p2_m3_1", "压", "yā", "menekan / menindih"),
-            MatchPairItem("u58_s5_p2_m3_2", "压力", "yālì", "tekanan / stres"),
-            MatchPairItem("u58_s5_p2_m3_3", "减轻", "jiǎnqīng", "meringankan"),
-            MatchPairItem("u58_s5_p2_m3_4", "动力", "dònglì", "dorongan motivasi")
+            MatchPairItem("u58_s5_p2_m3_1", "压", "yā", "Menekan / menindih"),
+            MatchPairItem("u58_s5_p2_m3_2", "压力", "yālì", "Tekanan / stres"),
+            MatchPairItem("u58_s5_p2_m3_3", "头痛", "tóutòng", "Sakit kepala")
         )
     ),
 
@@ -194,96 +191,85 @@ val bab58Stage5Part2Exercises = listOf(
         id = "u58_s5_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "menekan / membebani",
-        sentenceWithBlank = "压 (________)",
-        targetHanzi = "压",
-        targetPinyin = "yā",
-        correctAnswer = "ya",
-        keyboardKeys = listOf("y", "a", "e", "i", "o", "u", "b", "d", "g", "h", "j", "l"),
-        audioToSpeak = "压"
+        targetTranslation = "Tekanan / stres",
+        sentenceWithBlank = "压力 (________)",
+        targetHanzi = "压力",
+        targetPinyin = "yālì",
+        correctAnswer = "yali",
+        keyboardKeys = listOf("y", "a", "l", "i", "e", "o", "u", "n", "g", "h", "s", "t"),
+        audioToSpeak = "压力"
     ),
 
     Exercise(
         id = "u58_s5_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Berolahraga secara teratur dapat meringankan tekanan kerja.",
-        targetHanzi = "坚持 锻炼 能 有效 减轻 工作 压力",
-        targetPinyin = "Jiānchí duànliàn néng yǒuxiào jiǎnqīng gōngzuò yālì",
-        wordChips = listOf("坚持:Jiānchí", "锻炼:duànliàn", "能:néng", "有效:yǒuxiào", "减轻:jiǎnqīng", "工作:gōngzuò", "压力:yālì"),
-        correctAnswer = "坚持,锻炼,能,有效,减轻,工作,压力",
-        illustrationRes = 0,
-        audioToSpeak = "坚持锻炼能有效减轻工作压力。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Sakit kepala",
+        sentenceWithBlank = "头痛 (________)",
+        targetHanzi = "头痛",
+        targetPinyin = "tóutòng",
+        correctAnswer = "toutong",
+        keyboardKeys = listOf("t", "o", "u", "n", "g", "a", "e", "i", "h", "s", "l", "m"),
+        audioToSpeak = "头痛"
     ),
 
     Exercise(
         id = "u58_s5_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "我们 要 学会 把 压力 变成 动力",
-        targetPinyin = "Wǒmen yào xuéhuì bǎ yālì biànchéng dònglì",
-        targetTranslation = "Kita harus belajar mengubah tekanan menjadi dorongan semangat.",
-        correctAnswer = "Wǒmen yào xuéhuì bǎ yālì biànchéng dònglì\n我们 要 学会 把 压力 变成 动力",
+        targetHanzi = "别 把 书 压 在 手机上。",
+        targetPinyin = "Bié bǎ shū yā zài shǒujīshàng.",
+        targetTranslation = "Jangan menindih ponsel dengan buku.",
+        correctAnswer = "Jangan menindih ponsel dengan buku.",
+        audioToSpeak = "别把书压在手机上。",
         options = listOf(
-            "Wǒmen yào xuéhuì bǎ yālì biànchéng dònglì\n我们 要 学会 把 压力 变成 动力",
-            "Dàjiā yào jìzhù bǎ chuānghu quánbù guānhǎo\n大家 要 记住 把 窗户 全部 关好",
-            "Tóngxué yào jìde bǎ bǐjì zhěnglǐ qīngchu\n同学 要 记得 把 笔记 整理 清楚"
-        ),
-        audioToSpeak = "我们要学会把压力变成动力。"
+            "Jangan menindih ponsel dengan buku.",
+            "Tolong tenanglah sebentar.",
+            "Jangan gugup, rileks saja.",
+            "Besok ada ujian, saya sedikit gugup."
+        )
     ),
 
     Exercise(
         id = "u58_s5_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "压力",
-        targetPinyin = "yālì",
-        targetTranslation = "tekanan stres",
-        correctAnswer = "tekanan stres",
-        audioToSpeak = "压力",
-        pictureOptions = listOf(
-            PictureOption("u58_s5_p2_opt7_1", "tekanan stres", "", R.drawable.art_work_office, true),
-            PictureOption("u58_s5_p2_opt7_2", "makan", "", R.drawable.art_action_eat, false),
-            PictureOption("u58_s5_p2_opt7_3", "jam", "", R.drawable.art_time_clock, false),
-            PictureOption("u58_s5_p2_opt7_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "工作 压力 大， 他 常常 头痛。",
+        targetPinyin = "Gōngzuò yālì dà, tā chángcháng tóutòng.",
+        targetTranslation = "Tekanan kerja besar, dia sering sakit kepala.",
+        correctAnswer = "Tekanan kerja besar, dia sering sakit kepala.",
+        illustrationRes = 0,
+        audioToSpeak = "工作压力大，他常常头痛。",
+        options = listOf(
+            "Tekanan kerja besar, dia sering sakit kepala.",
+            "Jangan menindih ponsel dengan buku.",
+            "Saya sedang sangat kesal sekarang.",
+            "Dia sangat menyesal."
         )
     ),
 
     Exercise(
         id = "u58_s5_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "tekanan / stres",
-        sentenceWithBlank = "压力 (________)",
-        targetHanzi = "压力",
-        targetPinyin = "yālì",
-        correctAnswer = "yali",
-        keyboardKeys = listOf("y", "a", "l", "i", "e", "o", "u", "b", "d", "g", "h", "j"),
-        audioToSpeak = "压力"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Jangan menindih ponsel dengan buku.",
+        targetHanzi = "别 把 书 压 在 手机上。",
+        targetPinyin = "Bié bǎ shū yā zài shǒujīshàng.",
+        wordChips = listOf("别:Bié", "把:bǎ", "书:shū", "压:yā", "在:zài", "手机上。:shǒujīshàng."),
+        correctAnswer = "别,把,书,压,在,手机上。",
+        illustrationRes = 0,
+        audioToSpeak = "别把书压在手机上。"
     ),
 
     Exercise(
         id = "u58_s5_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Jangan memberi diri sendiri tekanan yang terlalu besar.",
-        targetHanzi = "不要 给 自己 太 大 的 压力",
-        targetPinyin = "Búyào gěi zìjǐ tài dà de yālì",
-        wordChips = listOf("不要:Búyào", "给:gěi", "自己:zìjǐ", "太:tài", "大:dà", "的:de", "压力:yālì"),
-        correctAnswer = "不要,给,自己,太,大,的,压力",
-        audioToSpeak = "不要给自己太大的压力。"
-    ),
-
-    Exercise(
-        id = "u58_s5_p2_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u58_s5_p2_m10_1", "放松", "fàngsōng", "bersantai"),
-            MatchPairItem("u58_s5_p2_m10_2", "冷静", "lěngjìng", "tenang"),
-            MatchPairItem("u58_s5_p2_m10_3", "心情", "xīnqíng", "suasana hati"),
-            MatchPairItem("u58_s5_p2_m10_4", "压力", "yālì", "tekanan stres")
-        )
+        targetTranslation = "Tekanan kerja besar, dia sering sakit kepala.",
+        targetHanzi = "工作 压力 大， 他 常常 头痛。",
+        targetPinyin = "Gōngzuò yālì dà, tā chángcháng tóutòng.",
+        wordChips = listOf("工作:Gōngzuò", "压力:yālì", "大，:dà,", "他:tā", "常常:chángcháng", "头痛。:tóutòng."),
+        correctAnswer = "工作,压力,大，,他,常常,头痛。",
+        audioToSpeak = "工作压力大，他常常头痛。"
     )
 )
