@@ -6,22 +6,21 @@ import com.example.chineselearning.data.model.ExerciseType
 import com.example.chineselearning.data.model.MatchPairItem
 import com.example.chineselearning.data.model.PictureOption
 
-// BAB 125 (New HSK 5) — Stage 5: 维修, 无关, 拥有, 邮寄
 val bab125Stage5Part1Exercises = listOf(
     Exercise(
         id = "u125_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "维修",
-        targetPinyin = "wéixiū",
-        targetTranslation = "memperbaiki / perawatan",
-        correctAnswer = "memperbaiki / perawatan",
-        audioToSpeak = "维修",
+        targetHanzi = "开通",
+        targetPinyin = "kāitōng",
+        targetTranslation = "Mengaktifkan layanan",
+        correctAnswer = "Mengaktifkan layanan",
+        audioToSpeak = "开通",
         pictureOptions = listOf(
-            PictureOption("u125_s5_p1_q1_o_1", "memperbaiki / perawatan", "", R.drawable.art_work_office, true),
-            PictureOption("u125_s5_p1_q1_o_2", "makan siang", "", R.drawable.art_action_eat, false),
-            PictureOption("u125_s5_p1_q1_o_3", "minum air", "", R.drawable.art_action_drink, false),
-            PictureOption("u125_s5_p1_q1_o_4", "melukis", "", R.drawable.art_hobby_painting, false)
+            PictureOption("u125_s5_p1_opt1_1", "Mengaktifkan layanan", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u125_s5_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u125_s5_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u125_s5_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
 
@@ -29,16 +28,16 @@ val bab125Stage5Part1Exercises = listOf(
         id = "u125_s5_p1_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "无关",
-        targetPinyin = "wúguān",
-        targetTranslation = "tidak berkaitan",
-        correctAnswer = "tidak berkaitan",
-        audioToSpeak = "无关",
+        targetHanzi = "二维码",
+        targetPinyin = "èrwéimǎ",
+        targetTranslation = "Kode QR",
+        correctAnswer = "Kode QR",
+        audioToSpeak = "二维码",
         pictureOptions = listOf(
-            PictureOption("u125_s5_p1_q2_o_1", "tidak berkaitan", "", R.drawable.art_log_question, true),
-            PictureOption("u125_s5_p1_q2_o_2", "dua teman", "", R.drawable.art_two_friends, false),
-            PictureOption("u125_s5_p1_q2_o_3", "pasangan", "", R.drawable.art_rel_couple, false),
-            PictureOption("u125_s5_p1_q2_o_4", "tetangga", "", R.drawable.art_rel_neighbor, false)
+            PictureOption("u125_s5_p1_opt2_1", "Kode QR", "", R.drawable.art_gram_future, true),
+            PictureOption("u125_s5_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u125_s5_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u125_s5_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
 
@@ -48,10 +47,9 @@ val bab125Stage5Part1Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u125_s5_p1_q3_1", "维修", "wéixiū", "memperbaiki / perawatan"),
-            MatchPairItem("u125_s5_p1_q3_2", "无关", "wúguān", "tidak berkaitan"),
-            MatchPairItem("u125_s5_p1_q3_3", "家电", "jiādiàn", "elektronik rumah"),
-            MatchPairItem("u125_s5_p1_q3_4", "客观", "kèguān", "objektif")
+            MatchPairItem("u125_s5_p1_m3_1", "开通", "kāitōng", "Mengaktifkan layanan"),
+            MatchPairItem("u125_s5_p1_m3_2", "二维码", "èrwéimǎ", "Kode QR"),
+            MatchPairItem("u125_s5_p1_m3_3", "填", "tián", "Mengisi formulir")
         )
     ),
 
@@ -59,98 +57,86 @@ val bab125Stage5Part1Exercises = listOf(
         id = "u125_s5_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "memperbaiki / perawatan",
-        sentenceWithBlank = "维修 (________)",
-        targetHanzi = "维修",
-        targetPinyin = "wéixiū",
-        correctAnswer = "weixiu",
-        keyboardKeys = listOf("w", "e", "i", "x", "u", "a", "o", "b", "d", "g", "h", "j"),
-        audioToSpeak = "维修"
+        targetTranslation = "Mengaktifkan layanan",
+        sentenceWithBlank = "开通 (________)",
+        targetHanzi = "开通",
+        targetPinyin = "kāitōng",
+        correctAnswer = "kaitong",
+        keyboardKeys = listOf("k", "a", "i", "t", "o", "n", "g", "e", "u", "h", "s", "l"),
+        audioToSpeak = "开通"
     ),
 
     Exercise(
         id = "u125_s5_p1_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "tidak berkaitan",
-        sentenceWithBlank = "无关 (________)",
-        targetHanzi = "无关",
-        targetPinyin = "wúguān",
-        correctAnswer = "wuguan",
-        keyboardKeys = listOf("w", "u", "g", "a", "n", "e", "i", "o", "b", "d", "h", "j"),
-        audioToSpeak = "无关"
+        targetTranslation = "Kode QR",
+        sentenceWithBlank = "二维码 (________)",
+        targetHanzi = "二维码",
+        targetPinyin = "èrwéimǎ",
+        correctAnswer = "erweima",
+        keyboardKeys = listOf("e", "r", "w", "i", "m", "a", "o", "u", "n", "g", "h", "s"),
+        audioToSpeak = "二维码"
     ),
 
     Exercise(
         id = "u125_s5_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "空调 不 制冷 了 我 预约 了 售后 师傅 上门 维修",
-        targetPinyin = "Kōngtiáo bù zhìlěng le wǒ yùyuē le shòuhòu shīfu shàngmén wéixiū",
-        targetTranslation = "Pendingin udara tidak dingin lagi, saya sudah memesan teknisi layanan purnajual datang memperbaiki.",
+        targetHanzi = "请 扫 这个 二维码。",
+        targetPinyin = "Qǐng sǎo zhège èrwéimǎ.",
+        targetTranslation = "Silakan pindai kode QR ini.",
+        correctAnswer = "Silakan pindai kode QR ini.",
+        audioToSpeak = "请扫这个二维码。",
         options = listOf(
-            "Pendingin udara tidak dingin lagi, saya sudah memesan teknisi layanan purnajual datang memperbaiki.",
-            "Kereta pagi sudah hampir berangkat, kami segera berlari menuju peron empat.",
-            "Persediaan beras di dapur sudah habis, saya mampir ke minimarket membeli sekantong.",
-            "Hujan sore sudah mulai reda, warga kembali berjalan santai di taman lingkungan."
-        ),
-        correctAnswer = "Pendingin udara tidak dingin lagi, saya sudah memesan teknisi layanan purnajual datang memperbaiki.",
-        audioToSpeak = "空调不制冷了我预约了售后师傅上门维修。"
+            "Silakan pindai kode QR ini.",
+            "Seluruh keluarga berbagi pekerjaan rumah bersama sangat menyenangkan.",
+            "Kamu punya sebuah paket baru.",
+            "Kemasan hadiah ini sangat indah."
+        )
     ),
 
     Exercise(
         id = "u125_s5_p1_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "幸福 感 往往 和 心态 有关 而 与 物质 多少 无关",
-        targetPinyin = "Xìngfú gǎn wǎngwǎng hé xīntài yǒuguān ér yǔ wùzhì duōshao wúguān",
-        targetTranslation = "Rasa bahagia sering kali berkaitan dengan pola pikir dan tidak berkaitan dengan banyaknya materi.",
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "请 填 一 下 表格。",
+        targetPinyin = "Qǐng tián yí xià biǎogé.",
+        targetTranslation = "Silakan isi formulir sebentar.",
+        correctAnswer = "Silakan isi formulir sebentar.",
+        illustrationRes = 0,
+        audioToSpeak = "请填一下表格。",
         options = listOf(
-            "Rasa bahagia sering kali berkaitan dengan pola pikir dan tidak berkaitan dengan banyaknya materi.",
-            "Kualitas hasil masakan sangat bergantung pada kesegaran bahan dan ketepatan bumbu.",
-            "Kemajuan belajar bahasa sangat dipengaruhi konsistensi latihan setiap hari.",
-            "Kelancaran acara besar sangat didukung kerja sama erat seluruh panitia."
-        ),
-        correctAnswer = "Rasa bahagia sering kali berkaitan dengan pola pikir dan tidak berkaitan dengan banyaknya materi.",
-        audioToSpeak = "幸福感往往和心态有关而与物质多少无关。"
+            "Silakan isi formulir sebentar.",
+            "Di sini baru dibuka satu jalur kereta bawah tanah.",
+            "Membayar dengan memindai kode QR di ponsel sangat praktis.",
+            "Apakah biayanya termasuk sarapan?"
+        )
     ),
 
     Exercise(
         id = "u125_s5_p1_q8",
-        type = ExerciseType.FILL_BLANK,
-        title = "Lengkapi terjemahan",
-        targetHanzi = "这 起 意外 与 他 完全 无关 请 大家 不要 误会",
-        targetPinyin = "Zhè qǐ yìwài yǔ tā wánquán wúguān qǐng dàjiā búyào wùhuì",
-        targetTranslation = "Kejadian tak terduga ini sama sekali tidak berkaitan dengannya, harap semua jangan salah paham.",
-        sentenceWithBlank = "Kejadian tak terduga ini sama sekali ________ dengannya, harap semua jangan salah paham.",
-        options = listOf("tidak berkaitan", "sangat besar", "sangat aman", "sudah terkunci"),
-        correctAnswer = "tidak berkaitan",
-        audioToSpeak = "这起意外与他完全无关请大家不要误会。"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Silakan pindai kode QR ini.",
+        targetHanzi = "请 扫 这个 二维码。",
+        targetPinyin = "Qǐng sǎo zhège èrwéimǎ.",
+        wordChips = listOf("请:Qǐng", "扫:sǎo", "这个:zhège", "二维码。:èrwéimǎ."),
+        correctAnswer = "请,扫,这个,二维码。",
+        illustrationRes = 0,
+        audioToSpeak = "请扫这个二维码。"
     ),
 
     Exercise(
         id = "u125_s5_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Teknisi itu memperbaiki mesin cuci yang rusak dengan sangat cepat.",
-        targetHanzi = "师傅 很快 维修 好 了 洗衣机",
-        targetPinyin = "Shīfu hěnkuài wéixiū hǎo le xǐyījī",
-        wordChips = listOf("师傅:Shīfu", "很快:hěnkuài", "维修:wéixiū", "好:hǎo", "了:le", "洗衣机:xǐyījī"),
-        correctAnswer = "师傅,很快,维修,好,了,洗衣机",
-        illustrationRes = 0,
-        audioToSpeak = "师傅很快维修好了洗衣机。"
-    ),
-
-    Exercise(
-        id = "u125_s5_p1_q10",
-        type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Jangan mencampurkan urusan pribadi yang tidak berkaitan ke dalam pekerjaan.",
-        targetHanzi = "这 件 事 与 工作 完全 无关",
-        targetPinyin = "Zhè jiàn shì yǔ gōngzuò wánquán wúguān",
-        wordChips = listOf("这:Zhè", "件:jiàn", "事:shì", "与:yǔ", "工作:gōngzuò", "完全:wánquán", "无关:wúguān"),
-        correctAnswer = "这,件,事,与,工作,完全,无关",
-        audioToSpeak = "这件事与工作完全无关。"
+        targetTranslation = "Silakan isi formulir sebentar.",
+        targetHanzi = "请 填 一 下 表格。",
+        targetPinyin = "Qǐng tián yí xià biǎogé.",
+        wordChips = listOf("请:Qǐng", "填:tián", "一:yí", "下:xià", "表格。:biǎogé."),
+        correctAnswer = "请,填,一,下,表格。",
+        audioToSpeak = "请填一下表格。"
     )
 )
 
@@ -159,16 +145,16 @@ val bab125Stage5Part2Exercises = listOf(
         id = "u125_s5_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "拥有",
-        targetPinyin = "yōngyǒu",
-        targetTranslation = "memiliki",
-        correctAnswer = "memiliki",
-        audioToSpeak = "拥有",
+        targetHanzi = "二维码",
+        targetPinyin = "èrwéimǎ",
+        targetTranslation = "Kode QR",
+        correctAnswer = "Kode QR",
+        audioToSpeak = "二维码",
         pictureOptions = listOf(
-            PictureOption("u125_s5_p2_q1_o_1", "memiliki", "", R.drawable.art_med_healthy, true),
-            PictureOption("u125_s5_p2_q1_o_2", "sakit", "", R.drawable.art_med_bed_rest, false),
-            PictureOption("u125_s5_p2_q1_o_3", "apotek", "", R.drawable.art_med_pharmacy, false),
-            PictureOption("u125_s5_p2_q1_o_4", "cuaca dingin", "", R.drawable.art_weather_cold, false)
+            PictureOption("u125_s5_p2_opt1_1", "Kode QR", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u125_s5_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u125_s5_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u125_s5_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
 
@@ -176,16 +162,16 @@ val bab125Stage5Part2Exercises = listOf(
         id = "u125_s5_p2_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "邮寄",
-        targetPinyin = "yóujì",
-        targetTranslation = "mengirim lewat pos",
-        correctAnswer = "mengirim lewat pos",
-        audioToSpeak = "邮寄",
+        targetHanzi = "填",
+        targetPinyin = "tián",
+        targetTranslation = "Mengisi formulir",
+        correctAnswer = "Mengisi formulir",
+        audioToSpeak = "填",
         pictureOptions = listOf(
-            PictureOption("u125_s5_p2_q2_o_1", "mengirim lewat pos", "", R.drawable.art_tour_flight_ticket, true),
-            PictureOption("u125_s5_p2_q2_o_2", "paspor", "", R.drawable.art_tour_passport, false),
-            PictureOption("u125_s5_p2_q2_o_3", "koper", "", R.drawable.art_tour_travel, false),
-            PictureOption("u125_s5_p2_q2_o_4", "hotel", "", R.drawable.art_tour_hotel, false)
+            PictureOption("u125_s5_p2_opt2_1", "Mengisi formulir", "", R.drawable.art_log_question, true),
+            PictureOption("u125_s5_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u125_s5_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u125_s5_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
 
@@ -195,10 +181,9 @@ val bab125Stage5Part2Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u125_s5_p2_q3_1", "拥有", "yōngyǒu", "memiliki"),
-            MatchPairItem("u125_s5_p2_q3_2", "邮寄", "yóujì", "mengirim lewat pos"),
-            MatchPairItem("u125_s5_p2_q3_3", "健康", "jiànkāng", "kesehatan"),
-            MatchPairItem("u125_s5_p2_q3_4", "文件", "wénjiàn", "dokumen")
+            MatchPairItem("u125_s5_p2_m3_1", "开通", "kāitōng", "Mengaktifkan layanan"),
+            MatchPairItem("u125_s5_p2_m3_2", "二维码", "èrwéimǎ", "Kode QR"),
+            MatchPairItem("u125_s5_p2_m3_3", "填", "tián", "Mengisi formulir")
         )
     ),
 
@@ -206,97 +191,85 @@ val bab125Stage5Part2Exercises = listOf(
         id = "u125_s5_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "memiliki",
-        sentenceWithBlank = "拥有 (________)",
-        targetHanzi = "拥有",
-        targetPinyin = "yōngyǒu",
-        correctAnswer = "yongyou",
-        keyboardKeys = listOf("y", "o", "n", "g", "u", "a", "e", "i", "b", "d", "h", "j"),
-        audioToSpeak = "拥有"
+        targetTranslation = "Kode QR",
+        sentenceWithBlank = "二维码 (________)",
+        targetHanzi = "二维码",
+        targetPinyin = "èrwéimǎ",
+        correctAnswer = "erweima",
+        keyboardKeys = listOf("e", "r", "w", "i", "m", "a", "o", "u", "n", "g", "h", "s"),
+        audioToSpeak = "二维码"
     ),
 
     Exercise(
         id = "u125_s5_p2_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "mengirim lewat pos",
-        sentenceWithBlank = "邮寄 (________)",
-        targetHanzi = "邮寄",
-        targetPinyin = "yóujì",
-        correctAnswer = "youji",
-        keyboardKeys = listOf("y", "o", "u", "j", "i", "a", "e", "b", "d", "g", "h", "l"),
-        audioToSpeak = "邮寄"
+        targetTranslation = "Mengisi formulir",
+        sentenceWithBlank = "填 (________)",
+        targetHanzi = "填",
+        targetPinyin = "tián",
+        correctAnswer = "tian",
+        keyboardKeys = listOf("t", "i", "a", "n", "e", "o", "u", "g", "h", "s", "l", "m"),
+        audioToSpeak = "填"
     ),
 
     Exercise(
         id = "u125_s5_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "拥有 一 个 温暖 和睦 的 家庭 是 最大 的 幸福",
-        targetPinyin = "Yōngyǒu yí gè wēnnuǎn hémù de jiātíng shì zuìdà de xìngfú",
-        targetTranslation = "Memiliki keluarga yang hangat dan harmonis adalah kebahagiaan terbesar.",
+        targetHanzi = "这里 新 开通了 一条 地铁 线。",
+        targetPinyin = "Zhèlǐ xīn kāitōngle yìtiáo dìtiě xiàn.",
+        targetTranslation = "Di sini baru dibuka satu jalur kereta bawah tanah.",
+        correctAnswer = "Di sini baru dibuka satu jalur kereta bawah tanah.",
+        audioToSpeak = "这里新开通了一条地铁线。",
         options = listOf(
-            "Memiliki keluarga yang hangat dan harmonis adalah kebahagiaan terbesar.",
-            "Menjaga kebersihan lingkungan sekitar adalah tanggung jawab seluruh warga.",
-            "Menyusun rencana kerja sejak pagi adalah kebiasaan orang yang disiplin.",
-            "Berolahraga ringan tiga kali sepekan adalah cara efektif menjaga stamina."
-        ),
-        correctAnswer = "Memiliki keluarga yang hangat dan harmonis adalah kebahagiaan terbesar.",
-        audioToSpeak = "拥有一个温暖和睦的家庭是最大的幸福。"
+            "Di sini baru dibuka satu jalur kereta bawah tanah.",
+            "Kamu punya sebuah paket baru.",
+            "Kemasan hadiah ini sangat indah.",
+            "Sore ini saya pergi mengirim paket ini lewat pos."
+        )
     ),
 
     Exercise(
         id = "u125_s5_p2_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "请 把 签好 字 的 合同 原件 通过 快递 邮寄 给 我们",
-        targetPinyin = "Qǐng bǎ qiānhǎo zì de hétong yuánjiàn tōngguò kuàidì yóujì gěi wǒmen",
-        targetTranslation = "Harap kirimkan dokumen asli kontrak yang sudah ditandatangani lewat pos ekspres kepada kami.",
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "手机 扫 二维码 付款 非常 方便。",
+        targetPinyin = "Shǒujī sǎo èrwéimǎ fùkuǎn fēicháng fāngbiàn.",
+        targetTranslation = "Membayar dengan memindai kode QR di ponsel sangat praktis.",
+        correctAnswer = "Membayar dengan memindai kode QR di ponsel sangat praktis.",
+        illustrationRes = 0,
+        audioToSpeak = "手机扫二维码付款非常方便。",
         options = listOf(
-            "Harap kirimkan dokumen asli kontrak yang sudah ditandatangani lewat pos ekspres kepada kami.",
-            "Harap simpan salinan kartu garansi ini di tempat aman untuk keperluan perawatan.",
-            "Harap konfirmasi jadwal kedatangan teknisi sebelum hari Jumat siang.",
-            "Harap periksa kelengkapan isi paket sebelum menandatangani tanda terima."
-        ),
-        correctAnswer = "Harap kirimkan dokumen asli kontrak yang sudah ditandatangani lewat pos ekspres kepada kami.",
-        audioToSpeak = "请把签好字的合同原件通过快递邮寄给我们。"
+            "Membayar dengan memindai kode QR di ponsel sangat praktis.",
+            "Di sini baru dibuka satu jalur kereta bawah tanah.",
+            "Apakah biayanya termasuk sarapan?",
+            "Saya ingin menambahkan satu kalimat."
+        )
     ),
 
     Exercise(
         id = "u125_s5_p2_q8",
-        type = ExerciseType.FILL_BLANK,
-        title = "Lengkapi terjemahan",
-        targetHanzi = "她 不仅 拥有 扎实 专业 知识 还 非常 乐于助人",
-        targetPinyin = "Tā bùjǐn yōngyǒu zhāshí zhuānyè zhīshi hái fēicháng lèyúzhùrén",
-        targetTranslation = "Ia tidak hanya memiliki pengetahuan profesional yang kokoh, tetapi juga sangat suka menolong.",
-        sentenceWithBlank = "Ia tidak hanya ________ pengetahuan profesional yang kokoh, tetapi juga sangat suka menolong.",
-        options = listOf("memiliki", "mengunci", "mengisi", "membocor"),
-        correctAnswer = "memiliki",
-        audioToSpeak = "她不仅拥有扎实专业知识还非常乐于助人。"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Di sini baru dibuka satu jalur kereta bawah tanah.",
+        targetHanzi = "这里 新 开通了 一条 地铁 线。",
+        targetPinyin = "Zhèlǐ xīn kāitōngle yìtiáo dìtiě xiàn.",
+        wordChips = listOf("这里:Zhèlǐ", "新:xīn", "开通了:kāitōngle", "一条:yìtiáo", "地铁:dìtiě", "线。:xiàn."),
+        correctAnswer = "这里,新,开通了,一条,地铁,线。",
+        illustrationRes = 0,
+        audioToSpeak = "这里新开通了一条地铁线。"
     ),
 
     Exercise(
         id = "u125_s5_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Saya baru saja mengirim kartu pos bergambar pemandangan ke teman di luar negeri.",
-        targetHanzi = "我 给 朋友 邮寄 了 一 张 明信片",
-        targetPinyin = "Wǒ gěi péngyou yóujì le yì zhāng míngxìnpiàn",
-        wordChips = listOf("我:Wǒ", "给:gěi", "朋友:péngyou", "邮寄:yóujì", "了:le", "一:yì", "张:zhāng", "明信片:míngxìnpiàn"),
-        correctAnswer = "我,给,朋友,邮寄,了,一,张,明信片",
-        illustrationRes = 0,
-        audioToSpeak = "我给朋友邮寄了一张明信片。"
-    ),
-
-    Exercise(
-        id = "u125_s5_p2_q10",
-        type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Setiap orang berhak memiliki lingkungan tempat tinggal yang aman dan nyaman.",
-        targetHanzi = "每个 人 都 希望 拥有 幸福 生活",
-        targetPinyin = "Měigè rén dōu xīwàng yōngyǒu xìngfú shēnghuó",
-        wordChips = listOf("每个:Měigè", "人:rén", "都:dōu", "希望:xīwàng", "拥有:yōngyǒu", "幸福:xìngfú", "生活:shēnghuó"),
-        correctAnswer = "每个,人,都,希望,拥有,幸福,生活",
-        audioToSpeak = "每个人都希望拥有幸福生活。"
+        targetTranslation = "Membayar dengan memindai kode QR di ponsel sangat praktis.",
+        targetHanzi = "手机 扫 二维码 付款 非常 方便。",
+        targetPinyin = "Shǒujī sǎo èrwéimǎ fùkuǎn fēicháng fāngbiàn.",
+        wordChips = listOf("手机:Shǒujī", "扫:sǎo", "二维码:èrwéimǎ", "付款:fùkuǎn", "非常:fēicháng", "方便。:fāngbiàn."),
+        correctAnswer = "手机,扫,二维码,付款,非常,方便。",
+        audioToSpeak = "手机扫二维码付款非常方便。"
     )
 )

@@ -6,22 +6,21 @@ import com.example.chineselearning.data.model.ExerciseType
 import com.example.chineselearning.data.model.MatchPairItem
 import com.example.chineselearning.data.model.PictureOption
 
-// BAB 124 (New HSK 5) — Stage 4: 深刻, 省会, 时刻, 细节
 val bab124Stage4Part1Exercises = listOf(
     Exercise(
         id = "u124_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "深刻",
-        targetPinyin = "shēnkè",
-        targetTranslation = "mendalam",
-        correctAnswer = "mendalam",
-        audioToSpeak = "深刻",
+        targetHanzi = "当年",
+        targetPinyin = "dāngnián",
+        targetTranslation = "Tahun itu / masa lalu",
+        correctAnswer = "Tahun itu / masa lalu",
+        audioToSpeak = "当年",
         pictureOptions = listOf(
-            PictureOption("u124_s4_p1_q1_o_1", "mendalam", "", R.drawable.art_edu_study, true),
-            PictureOption("u124_s4_p1_q1_o_2", "berlari", "", R.drawable.art_sport_running, false),
-            PictureOption("u124_s4_p1_q1_o_3", "sepak bola", "", R.drawable.art_sport_soccer, false),
-            PictureOption("u124_s4_p1_q1_o_4", "berenang", "", R.drawable.art_sport_swim, false)
+            PictureOption("u124_s4_p1_opt1_1", "Tahun itu / masa lalu", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u124_s4_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u124_s4_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u124_s4_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
 
@@ -29,16 +28,16 @@ val bab124Stage4Part1Exercises = listOf(
         id = "u124_s4_p1_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "省会",
-        targetPinyin = "shěnghuì",
-        targetTranslation = "ibu kota provinsi",
-        correctAnswer = "ibu kota provinsi",
-        audioToSpeak = "省会",
+        targetHanzi = "如今",
+        targetPinyin = "rújīn",
+        targetTranslation = "Saat ini / sekarang",
+        correctAnswer = "Saat ini / sekarang",
+        audioToSpeak = "如今",
         pictureOptions = listOf(
-            PictureOption("u124_s4_p1_q2_o_1", "ibu kota provinsi", "", R.drawable.art_trans_train_station, true),
-            PictureOption("u124_s4_p1_q2_o_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u124_s4_p1_q2_o_3", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u124_s4_p1_q2_o_4", "kereta", "", R.drawable.art_trans_train, false)
+            PictureOption("u124_s4_p1_opt2_1", "Saat ini / sekarang", "", R.drawable.art_edu_study, true),
+            PictureOption("u124_s4_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u124_s4_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u124_s4_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
 
@@ -48,10 +47,9 @@ val bab124Stage4Part1Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u124_s4_p1_q3_1", "深刻", "shēnkè", "mendalam"),
-            MatchPairItem("u124_s4_p1_q3_2", "省会", "shěnghuì", "ibu kota provinsi"),
-            MatchPairItem("u124_s4_p1_q3_3", "印象", "yìnxiàng", "kesan"),
-            MatchPairItem("u124_s4_p1_q3_4", "枢纽", "shūniǔ", "pusat penghubung")
+            MatchPairItem("u124_s4_p1_m3_1", "当年", "dāngnián", "Tahun itu / masa lalu"),
+            MatchPairItem("u124_s4_p1_m3_2", "如今", "rújīn", "Saat ini / sekarang"),
+            MatchPairItem("u124_s4_p1_m3_3", "时刻", "shíkè", "Momen / selalu")
         )
     ),
 
@@ -59,98 +57,86 @@ val bab124Stage4Part1Exercises = listOf(
         id = "u124_s4_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "mendalam",
-        sentenceWithBlank = "深刻 (________)",
-        targetHanzi = "深刻",
-        targetPinyin = "shēnkè",
-        correctAnswer = "shenke",
-        keyboardKeys = listOf("s", "h", "e", "n", "k", "a", "i", "o", "u", "b", "d", "g"),
-        audioToSpeak = "深刻"
+        targetTranslation = "Tahun itu / masa lalu",
+        sentenceWithBlank = "当年 (________)",
+        targetHanzi = "当年",
+        targetPinyin = "dāngnián",
+        correctAnswer = "dangnian",
+        keyboardKeys = listOf("d", "a", "n", "g", "i", "e", "o", "u", "h", "s", "t", "l"),
+        audioToSpeak = "当年"
     ),
 
     Exercise(
         id = "u124_s4_p1_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "ibu kota provinsi",
-        sentenceWithBlank = "省会 (________)",
-        targetHanzi = "省会",
-        targetPinyin = "shěnghuì",
-        correctAnswer = "shenghui",
-        keyboardKeys = listOf("s", "h", "e", "n", "g", "u", "i", "a", "o", "b", "d", "j"),
-        audioToSpeak = "省会"
+        targetTranslation = "Saat ini / sekarang",
+        sentenceWithBlank = "如今 (________)",
+        targetHanzi = "如今",
+        targetPinyin = "rújīn",
+        correctAnswer = "rujin",
+        keyboardKeys = listOf("r", "u", "j", "i", "n", "a", "e", "o", "g", "h", "s", "t"),
+        audioToSpeak = "如今"
     ),
 
     Exercise(
         id = "u124_s4_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "那 场 精彩 的 跨年 音乐会 给 我 留下 了 深刻 印象",
-        targetPinyin = "Nà chǎng jīngcǎi de kuànián yīnyuèhuì gěi wǒ liúxià le shēnkè yìnxiàng",
-        targetTranslation = "Konser malam tahun baru yang memukau itu meninggalkan kesan mendalam bagi saya.",
+        targetHanzi = "如今 生活 越来越 好。",
+        targetPinyin = "Rújīn shēnghuó yuèláiyuè hǎo.",
+        targetTranslation = "Saat ini kehidupan semakin baik.",
+        correctAnswer = "Saat ini kehidupan semakin baik.",
+        audioToSpeak = "如今生活越来越好。",
         options = listOf(
-            "Konser malam tahun baru yang memukau itu meninggalkan kesan mendalam bagi saya.",
-            "Pameran kerajinan kayu itu menarik banyak kolektor dari kota-kota tetangga.",
-            "Pelatihan memasak itu mengajarkan lima resep hidangan sehat yang praktis.",
-            "Perjalanan kereta cepat itu melintasi jembatan panjang di atas sungai besar."
-        ),
-        correctAnswer = "Konser malam tahun baru yang memukau itu meninggalkan kesan mendalam bagi saya.",
-        audioToSpeak = "那场精彩的跨年音乐会给我留下了深刻印象。"
+            "Saat ini kehidupan semakin baik.",
+            "Toko memberikan hadiah yang cantik.",
+            "Teman menghadiahkan sebuah lukisan kepada saya.",
+            "Hari ini beli kopi gratis hadiah kue kecil."
+        )
     ),
 
     Exercise(
         id = "u124_s4_p1_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "杭州 和 成都 都 是 风景 如画 的 著名 省会 城市",
-        targetPinyin = "Hángzhōu hé Chéngdū dōu shì fēngjǐng rúhuà de zhùmíng shěnghuì chéngshì",
-        targetTranslation = "Hangzhou dan Chengdu keduanya adalah ibu kota provinsi ternama berpanorama indah.",
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "我 时刻 记得 你的 话。",
+        targetPinyin = "Wǒ shíkè jìde nǐde huà.",
+        targetTranslation = "Saya selalu mengingat perkataanmu.",
+        correctAnswer = "Saya selalu mengingat perkataanmu.",
+        illustrationRes = 0,
+        audioToSpeak = "我时刻记得你的话。",
         options = listOf(
-            "Hangzhou dan Chengdu keduanya adalah ibu kota provinsi ternama berpanorama indah.",
-            "Beras dan gandum keduanya adalah komoditas pangan pokok penting dunia.",
-            "Berenang dan berlari keduanya adalah olahraga aerobik yang menyehatkan jantung.",
-            "Tahu dan tempe keduanya adalah olahan kedelai yang kaya protein nabati."
-        ),
-        correctAnswer = "Hangzhou dan Chengdu keduanya adalah ibu kota provinsi ternama berpanorama indah.",
-        audioToSpeak = "杭州和成都都是风景如画的著名省会城市。"
+            "Saya selalu mengingat perkataanmu.",
+            "Ini adalah momen paling bahagia dalam hidup saya.",
+            "Di sini ada supermarket berskala besar.",
+            "Lima lebih besar dari tiga."
+        )
     ),
 
     Exercise(
         id = "u124_s4_p1_q8",
-        type = ExerciseType.FILL_BLANK,
-        title = "Lengkapi terjemahan",
-        targetHanzi = "这篇 散文 语言 朴实 却 蕴含 着 深刻 的 人生 道理",
-        targetPinyin = "Zhèpiān sǎnwén yǔyán pǔshí què yùnhán zhe shēnkè de rénshēng dàolǐ",
-        targetTranslation = "Esai ini bahasanya bersahaja namun mengandung makna hidup yang mendalam.",
-        sentenceWithBlank = "Esai ini bahasanya bersahaja namun mengandung makna hidup yang ________.",
-        options = listOf("mendalam", "dangkal", "miring", "cepat"),
-        correctAnswer = "mendalam",
-        audioToSpeak = "这篇散文语言朴实却蕴含着深刻的人生道理。"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Saat ini kehidupan semakin baik.",
+        targetHanzi = "如今 生活 越来越 好。",
+        targetPinyin = "Rújīn shēnghuó yuèláiyuè hǎo.",
+        wordChips = listOf("如今:Rújīn", "生活:shēnghuó", "越来越:yuèláiyuè", "好。:hǎo."),
+        correctAnswer = "如今,生活,越来越,好。",
+        illustrationRes = 0,
+        audioToSpeak = "如今生活越来越好。"
     ),
 
     Exercise(
         id = "u124_s4_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Ibu kota provinsi ini memiliki jaringan transportasi yang sangat maju.",
-        targetHanzi = "这座 省会 城市 交通 十分 发达",
-        targetPinyin = "Zhèzuò shěnghuì chéngshì jiāotōng shífēn fādá",
-        wordChips = listOf("这座:Zhèzuò", "省会:shěnghuì", "城市:chéngshì", "交通:jiāotōng", "十分:shífēn", "发达:fādá"),
-        correctAnswer = "这座,省会,城市,交通,十分,发达",
-        illustrationRes = 0,
-        audioToSpeak = "这座省会城市交通十分发达。"
-    ),
-
-    Exercise(
-        id = "u124_s4_p1_q10",
-        type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Pengalaman merayakan festival di desa itu memberi kesan mendalam.",
-        targetHanzi = "这次 经历 让 我 印象 深刻",
-        targetPinyin = "Zhècì jīnglì ràng wǒ yìnxiàng shēnkè",
-        wordChips = listOf("这次:Zhècì", "经历:jīnglì", "让:ràng", "我:wǒ", "印象:yìnxiàng", "深刻:shēnkè"),
-        correctAnswer = "这次,经历,让,我,印象,深刻",
-        audioToSpeak = "这次经历让我印象深刻。"
+        targetTranslation = "Saya selalu mengingat perkataanmu.",
+        targetHanzi = "我 时刻 记得 你的 话。",
+        targetPinyin = "Wǒ shíkè jìde nǐde huà.",
+        wordChips = listOf("我:Wǒ", "时刻:shíkè", "记得:jìde", "你的:nǐde", "话。:huà."),
+        correctAnswer = "我,时刻,记得,你的,话。",
+        audioToSpeak = "我时刻记得你的话。"
     )
 )
 
@@ -159,16 +145,16 @@ val bab124Stage4Part2Exercises = listOf(
         id = "u124_s4_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "时刻",
-        targetPinyin = "shíkè",
-        targetTranslation = "momen / senantiasa",
-        correctAnswer = "momen / senantiasa",
-        audioToSpeak = "时刻",
+        targetHanzi = "如今",
+        targetPinyin = "rújīn",
+        targetTranslation = "Saat ini / sekarang",
+        correctAnswer = "Saat ini / sekarang",
+        audioToSpeak = "如今",
         pictureOptions = listOf(
-            PictureOption("u124_s4_p2_q1_o_1", "momen / senantiasa", "", R.drawable.art_calendar_clock, true),
-            PictureOption("u124_s4_p2_q1_o_2", "koper", "", R.drawable.art_tour_travel, false),
-            PictureOption("u124_s4_p2_q1_o_3", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u124_s4_p2_q1_o_4", "baju", "", R.drawable.art_cloth_shirt, false)
+            PictureOption("u124_s4_p2_opt1_1", "Saat ini / sekarang", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u124_s4_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u124_s4_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u124_s4_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
 
@@ -176,16 +162,16 @@ val bab124Stage4Part2Exercises = listOf(
         id = "u124_s4_p2_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "细节",
-        targetPinyin = "xìjié",
-        targetTranslation = "detail",
-        correctAnswer = "detail",
-        audioToSpeak = "细节",
+        targetHanzi = "时刻",
+        targetPinyin = "shíkè",
+        targetTranslation = "Momen / selalu",
+        correctAnswer = "Momen / selalu",
+        audioToSpeak = "时刻",
         pictureOptions = listOf(
-            PictureOption("u124_s4_p2_q2_o_1", "detail", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u124_s4_p2_q2_o_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u124_s4_p2_q2_o_3", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u124_s4_p2_q2_o_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u124_s4_p2_opt2_1", "Momen / selalu", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u124_s4_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u124_s4_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u124_s4_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
 
@@ -195,10 +181,9 @@ val bab124Stage4Part2Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u124_s4_p2_q3_1", "时刻", "shíkè", "momen / senantiasa"),
-            MatchPairItem("u124_s4_p2_q3_2", "细节", "xìjié", "detail"),
-            MatchPairItem("u124_s4_p2_q3_3", "难忘", "nánwàng", "tak terlupakan"),
-            MatchPairItem("u124_s4_p2_q3_4", "注重", "zhùzhòng", "mengutamakan")
+            MatchPairItem("u124_s4_p2_m3_1", "当年", "dāngnián", "Tahun itu / masa lalu"),
+            MatchPairItem("u124_s4_p2_m3_2", "如今", "rújīn", "Saat ini / sekarang"),
+            MatchPairItem("u124_s4_p2_m3_3", "时刻", "shíkè", "Momen / selalu")
         )
     ),
 
@@ -206,97 +191,85 @@ val bab124Stage4Part2Exercises = listOf(
         id = "u124_s4_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "momen / senantiasa",
-        sentenceWithBlank = "时刻 (________)",
-        targetHanzi = "时刻",
-        targetPinyin = "shíkè",
-        correctAnswer = "shike",
-        keyboardKeys = listOf("s", "h", "i", "k", "e", "a", "o", "u", "b", "d", "g", "j"),
-        audioToSpeak = "时刻"
+        targetTranslation = "Saat ini / sekarang",
+        sentenceWithBlank = "如今 (________)",
+        targetHanzi = "如今",
+        targetPinyin = "rújīn",
+        correctAnswer = "rujin",
+        keyboardKeys = listOf("r", "u", "j", "i", "n", "a", "e", "o", "g", "h", "s", "t"),
+        audioToSpeak = "如今"
     ),
 
     Exercise(
         id = "u124_s4_p2_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "detail",
-        sentenceWithBlank = "细节 (________)",
-        targetHanzi = "细节",
-        targetPinyin = "xìjié",
-        correctAnswer = "xijie",
-        keyboardKeys = listOf("x", "i", "j", "e", "a", "o", "u", "b", "d", "g", "h", "l"),
-        audioToSpeak = "细节"
+        targetTranslation = "Momen / selalu",
+        sentenceWithBlank = "时刻 (________)",
+        targetHanzi = "时刻",
+        targetPinyin = "shíkè",
+        correctAnswer = "shike",
+        keyboardKeys = listOf("s", "h", "i", "k", "e", "a", "o", "u", "n", "g", "t", "l"),
+        audioToSpeak = "时刻"
     ),
 
     Exercise(
         id = "u124_s4_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "相机 记录 下 了 家人 欢聚 一堂 的 珍贵 时刻",
-        targetPinyin = "Xiàngjī jìlù xià le jiārén huānjù yìtáng de zhēnguì shíkè",
-        targetTranslation = "Kamera mengabadikan momen berharga saat seluruh keluarga berkumpul gembira.",
+        targetHanzi = "爷爷 常给 我们 讲 当年的 故事。",
+        targetPinyin = "Yéye chánggěi wǒmen jiǎng dāngniánde gùshi.",
+        targetTranslation = "Kakek sering menceritakan kisah masa lalu kepada kami.",
+        correctAnswer = "Kakek sering menceritakan kisah masa lalu kepada kami.",
+        audioToSpeak = "爷爷常给我们讲当年的故事。",
         options = listOf(
-            "Kamera mengabadikan momen berharga saat seluruh keluarga berkumpul gembira.",
-            "Komputer menyimpan seluruh dokumen presentasi yang akan digunakan besok.",
-            "Kalender meja menandai jadwal liburan nasional sepanjang tahun ini.",
-            "Layar besar menampilkan daftar pemenang lomba desain poster kampus."
-        ),
-        correctAnswer = "Kamera mengabadikan momen berharga saat seluruh keluarga berkumpul gembira.",
-        audioToSpeak = "相机记录下了家人欢聚一堂的珍贵时刻。"
+            "Kakek sering menceritakan kisah masa lalu kepada kami.",
+            "Teman menghadiahkan sebuah lukisan kepada saya.",
+            "Hari ini beli kopi gratis hadiah kue kecil.",
+            "Saat ini kehidupan semakin baik."
+        )
     ),
 
     Exercise(
         id = "u124_s4_p2_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "筹办 庆典 活动 时 每 一个 小 细节 都 不 能 忽视",
-        targetPinyin = "Chóubàn qìngdiǎn huódòng shí měi yígè xiǎo xìjié dōu bù néng hūshì",
-        targetTranslation = "Saat mempersiapkan acara perayaan, setiap detail kecil pun tidak boleh diabaikan.",
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "这是 我 人生中 最 幸福的 时刻。",
+        targetPinyin = "Zhèshì wǒ rénshēngzhōng zuì xìngfúde shíkè.",
+        targetTranslation = "Ini adalah momen paling bahagia dalam hidup saya.",
+        correctAnswer = "Ini adalah momen paling bahagia dalam hidup saya.",
+        illustrationRes = 0,
+        audioToSpeak = "这是我人生中最幸福的时刻。",
         options = listOf(
-            "Saat mempersiapkan acara perayaan, setiap detail kecil pun tidak boleh diabaikan.",
-            "Saat menyeduh teh hijau, suhu air sebaiknya dijaga agar rasanya tetap lembut.",
-            "Saat berlari jarak jauh, irama napas sebaiknya diatur secara stabil sejak awal.",
-            "Saat membaca buku tebal, membuat ringkasan tiap bab sangat membantu ingatan."
-        ),
-        correctAnswer = "Saat mempersiapkan acara perayaan, setiap detail kecil pun tidak boleh diabaikan.",
-        audioToSpeak = "筹办庆典活动时每一个小细节都不能忽视。"
+            "Ini adalah momen paling bahagia dalam hidup saya.",
+            "Di sini ada supermarket berskala besar.",
+            "Lima lebih besar dari tiga.",
+            "Beberapa tahun ini perubahan kampung halaman sangat besar."
+        )
     ),
 
     Exercise(
         id = "u124_s4_p2_q8",
-        type = ExerciseType.FILL_BLANK,
-        title = "Lengkapi terjemahan",
-        targetHanzi = "成功 往往 取决于 对 关键 细节 的 精准 把握",
-        targetPinyin = "Chénggōng wǎngwǎng qǔjuéyú duì guānjiàn xìjié de jīngzhǔn bǎwò",
-        targetTranslation = "Keberhasilan sering kali ditentukan oleh ketepatan mengelola detail penting.",
-        sentenceWithBlank = "Keberhasilan sering kali ditentukan oleh ketepatan mengelola ________ penting.",
-        options = listOf("detail", "ibu kota", "tahun baru", "isi ulang"),
-        correctAnswer = "detail",
-        audioToSpeak = "成功往往取决于对关键细节的精准把握。"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Kakek sering menceritakan kisah masa lalu kepada kami.",
+        targetHanzi = "爷爷 常给 我们 讲 当年的 故事。",
+        targetPinyin = "Yéye chánggěi wǒmen jiǎng dāngniánde gùshi.",
+        wordChips = listOf("爷爷:Yéye", "常给:chánggěi", "我们:wǒmen", "讲:jiǎng", "当年的:dāngniánde", "故事。:gùshi."),
+        correctAnswer = "爷爷,常给,我们,讲,当年的,故事。",
+        illustrationRes = 0,
+        audioToSpeak = "爷爷常给我们讲当年的故事。"
     ),
 
     Exercise(
         id = "u124_s4_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Pada momen penting ini, mari kita angkat gelas bersama-sama.",
-        targetHanzi = "在 这 难忘 时刻 大家 一起 庆祝",
-        targetPinyin = "Zài zhè nánwàng shíkè dàjiā yìqǐ qìngzhù",
-        wordChips = listOf("在:Zài", "这:zhè", "难忘:nánwàng", "时刻:shíkè", "大家:dàjiā", "一起:yìqǐ", "庆祝:qìngzhù"),
-        correctAnswer = "在,这,难忘,时刻,大家,一起,庆祝",
-        illustrationRes = 0,
-        audioToSpeak = "在这难忘时刻大家一起庆祝。"
-    ),
-
-    Exercise(
-        id = "u124_s4_p2_q10",
-        type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Desainer ini sangat memperhatikan setiap detail kecil dalam karyanya.",
-        targetHanzi = "她 做事 非常 注重 每 个 细节",
-        targetPinyin = "Tā zuòshì fēicháng zhùzhòng měi gè xìjié",
-        wordChips = listOf("她:Tā", "做事:zuòshì", "非常:fēicháng", "注重:zhùzhòng", "每:měi", "个:gè", "细节:xìjié"),
-        correctAnswer = "她,做事,非常,注重,每,个,细节",
-        audioToSpeak = "她做事非常注重每个细节。"
+        targetTranslation = "Ini adalah momen paling bahagia dalam hidup saya.",
+        targetHanzi = "这是 我 人生中 最 幸福的 时刻。",
+        targetPinyin = "Zhèshì wǒ rénshēngzhōng zuì xìngfúde shíkè.",
+        wordChips = listOf("这是:Zhèshì", "我:wǒ", "人生中:rénshēngzhōng", "最:zuì", "幸福的:xìngfúde", "时刻。:shíkè."),
+        correctAnswer = "这是,我,人生中,最,幸福的,时刻。",
+        audioToSpeak = "这是我人生中最幸福的时刻。"
     )
 )

@@ -13,14 +13,14 @@ val bab154Stage5Part1Exercises = listOf(
         title = "Pilih gambar yang benar",
         targetHanzi = "证书",
         targetPinyin = "zhèngshū",
-        targetTranslation = "sertifikat",
-        correctAnswer = "sertifikat",
+        targetTranslation = "Sertifikat",
+        correctAnswer = "Sertifikat",
         audioToSpeak = "证书",
         pictureOptions = listOf(
-            PictureOption("u154_s5_p1_opt1_1", "sertifikat", "", R.drawable.art_edu_notebook, true),
-            PictureOption("u154_s5_p1_opt1_2", "jam dinding", "", R.drawable.art_time_clock, false),
-            PictureOption("u154_s5_p1_opt1_3", "musik", "", R.drawable.art_digi_music_sing, false),
-            PictureOption("u154_s5_p1_opt1_4", "wisata", "", R.drawable.art_tour_travel, false)
+            PictureOption("u154_s5_p1_opt1_1", "Sertifikat", "", R.drawable.art_edu_study, true),
+            PictureOption("u154_s5_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u154_s5_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u154_s5_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
 
@@ -28,16 +28,16 @@ val bab154Stage5Part1Exercises = listOf(
         id = "u154_s5_p1_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "中级",
-        targetPinyin = "zhōngjí",
-        targetTranslation = "tingkat menengah",
-        correctAnswer = "tingkat menengah",
-        audioToSpeak = "中级",
+        targetHanzi = "参考",
+        targetPinyin = "cānkǎo",
+        targetTranslation = "Merujuk / referensi",
+        correctAnswer = "Merujuk / referensi",
+        audioToSpeak = "参考",
         pictureOptions = listOf(
-            PictureOption("u154_s5_p1_opt2_1", "tingkat menengah", "", R.drawable.art_edu_classroom, true),
-            PictureOption("u154_s5_p1_opt2_2", "makan", "", R.drawable.art_action_eat, false),
-            PictureOption("u154_s5_p1_opt2_3", "mata uang yuan", "", R.drawable.art_yuan_currency, false),
-            PictureOption("u154_s5_p1_opt2_4", "cuaca panas", "", R.drawable.art_weather_hot, false)
+            PictureOption("u154_s5_p1_opt2_1", "Merujuk / referensi", "", R.drawable.art_edu_school, true),
+            PictureOption("u154_s5_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u154_s5_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u154_s5_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
 
@@ -47,10 +47,9 @@ val bab154Stage5Part1Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u154_s5_p1_m3_1", "证书", "zhèngshū", "sertifikat"),
-            MatchPairItem("u154_s5_p1_m3_2", "中级", "zhōngjí", "tingkat menengah"),
-            MatchPairItem("u154_s5_p1_m3_3", "追", "zhuī", "mengejar"),
-            MatchPairItem("u154_s5_p1_m3_4", "追求", "zhuīqiú", "mengupayakan / mengejar")
+            MatchPairItem("u154_s5_p1_m3_1", "证书", "zhèngshū", "Sertifikat"),
+            MatchPairItem("u154_s5_p1_m3_2", "参考", "cānkǎo", "Merujuk / referensi"),
+            MatchPairItem("u154_s5_p1_m3_3", "等于", "děngyú", "Sama dengan")
         )
     ),
 
@@ -58,12 +57,12 @@ val bab154Stage5Part1Exercises = listOf(
         id = "u154_s5_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "sertifikat",
+        targetTranslation = "Sertifikat",
         sentenceWithBlank = "证书 (________)",
         targetHanzi = "证书",
         targetPinyin = "zhèngshū",
         correctAnswer = "zhengshu",
-        keyboardKeys = listOf("z", "h", "e", "n", "g", "s", "u", "o", "j", "i", "q", "a"),
+        keyboardKeys = listOf("z", "h", "e", "n", "g", "s", "u", "a", "i", "o", "t", "l"),
         audioToSpeak = "证书"
     ),
 
@@ -71,83 +70,73 @@ val bab154Stage5Part1Exercises = listOf(
         id = "u154_s5_p1_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "tingkat menengah",
-        sentenceWithBlank = "中级 (________)",
-        targetHanzi = "中级",
-        targetPinyin = "zhōngjí",
-        correctAnswer = "zhongji",
-        keyboardKeys = listOf("z", "h", "o", "n", "g", "j", "i", "e", "s", "u", "q", "a"),
-        audioToSpeak = "中级"
+        targetTranslation = "Merujuk / referensi",
+        sentenceWithBlank = "参考 (________)",
+        targetHanzi = "参考",
+        targetPinyin = "cānkǎo",
+        correctAnswer = "cankao",
+        keyboardKeys = listOf("c", "a", "n", "k", "o", "e", "i", "u", "g", "h", "s", "t"),
+        audioToSpeak = "参考"
     ),
 
     Exercise(
         id = "u154_s5_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "通过 考核 的 学员 都 会 获得 官方 结业 证书 。",
-        targetPinyin = "Tōngguò kǎohé de xuéyuán dōu huì huòdé guānfāng jiéyè zhèngshū .",
-        targetTranslation = "Peserta yang lulus evaluasi semuanya akan memperoleh sertifikat kelulusan resmi.",
-        correctAnswer = "Tōngguò kǎohé de xuéyuán dōu huì huòdé guānfāng jiéyè zhèngshū .\n通过 考核 的 学员 都 会 获得 官方 结业 证书 。",
+        targetHanzi = "我 拿到 了 毕业 证书。",
+        targetPinyin = "Wǒ nádào le bìyè zhèngshū.",
+        targetTranslation = "Saya sudah mendapat sertifikat kelulusan.",
+        correctAnswer = "Saya sudah mendapat sertifikat kelulusan.",
+        audioToSpeak = "我拿到了毕业证书。",
         options = listOf(
-            "Tōngguò kǎohé de xuéyuán dōu huì huòdé guānfāng jiéyè zhèngshū .\n通过 考核 的 学员 都 会 获得 官方 结业 证书 。",
-            "Wǒmen měitiān wǎnshang bā diǎn kàn xīnwén .\n我们 每天 晚上 八 点 看 新闻 。",
-            "Tā bǎ xīn mǎi de huā fàng zài le kètīng lǐ .\n她 把 新 买 的 花 放 在 了 客厅 里 。"
-        ),
-        audioToSpeak = "通过考核的学员都会获得官方结业证书。"
+            "Saya sudah mendapat sertifikat kelulusan.",
+            "Saya super menantikan film ini.",
+            "Penampilannya sangat luar biasa.",
+            "Dia memecahkan rekor dunia."
+        )
     ),
 
     Exercise(
         id = "u154_s5_p1_q7",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Apa yang Anda dengar?",
-        targetHanzi = "这 本 中级 阅读 教材 收录 了 很 多 实用 短文 。",
-        targetPinyin = "Zhè běn zhōngjí yuèdú jiàocái shōulù le hěn duō shíyòng duǎnwén .",
-        targetTranslation = "Buku bacaan tingkat menengah ini memuat banyak bacaan pendek yang praktis.",
-        correctAnswer = "Zhè běn zhōngjí yuèdú jiàocái shōulù le hěn duō shíyòng duǎnwén .\n这 本 中级 阅读 教材 收录 了 很 多 实用 短文 。",
-        options = listOf(
-            "Zhè běn zhōngjí yuèdú jiàocái shōulù le hěn duō shíyòng duǎnwén .\n这 本 中级 阅读 教材 收录 了 很 多 实用 短文 。",
-            "Zhōumò wǒ dǎsuàn hé jiārén qù jiāowài yěcān .\n周末 我 打算 和 家人 去 郊外 野餐 。",
-            "Lǎoshī shuō míngtiān de kè gǎi zài xiàwǔ shàng .\n老师 说 明天 的 课 改 在 下午 上 。"
-        ),
+        targetHanzi = "三 加 二 等于 五。",
+        targetPinyin = "Sān jiā èr děngyú wǔ.",
+        targetTranslation = "Tiga tambah dua sama dengan lima.",
+        correctAnswer = "Tiga tambah dua sama dengan lima.",
         illustrationRes = 0,
-        audioToSpeak = "这本中级阅读教材收录了很多实用短文。"
+        audioToSpeak = "三加二等于五。",
+        options = listOf(
+            "Tiga tambah dua sama dengan lima.",
+            "Saranmu sangat bernilai untuk dijadikan rujukan.",
+            "Setelah lulus akan diberikan sertifikat resmi.",
+            "Jangan lari, saya tidak terkejar!"
+        )
     ),
 
     Exercise(
         id = "u154_s5_p1_q8",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Apa yang Anda dengar?",
-        targetTranslation = "Setelah memperoleh sertifikat profesi ini, ia cepat diterima di perusahaan impiannya.",
-        targetHanzi = "拿到 这 张 专业 证书 后 ， 她 顺利 入职 了 。",
-        targetPinyin = "Nádào zhè zhāng zhuānyè zhèngshū hòu , tā shùnlì rùzhí le .",
-        wordChips = listOf("拿到:Nádào", "这:zhè", "张:zhāng", "专业:zhuānyè", "证书:zhèngshū", "后:hòu", "，:,", "她:tā", "顺利:shùnlì", "入职:rùzhí", "了:le", "。:."),
-        correctAnswer = "拿到,这,张,专业,证书,后,，,她,顺利,入职,了,。",
+        targetTranslation = "Saya sudah mendapat sertifikat kelulusan.",
+        targetHanzi = "我 拿到 了 毕业 证书。",
+        targetPinyin = "Wǒ nádào le bìyè zhèngshū.",
+        wordChips = listOf("我:Wǒ", "拿到:nádào", "了:le", "毕业:bìyè", "证书。:zhèngshū."),
+        correctAnswer = "我,拿到,了,毕业,证书。",
         illustrationRes = 0,
-        audioToSpeak = "拿到这张专业证书后，她顺利入职了。"
+        audioToSpeak = "我拿到了毕业证书。"
     ),
 
     Exercise(
         id = "u154_s5_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Harap simpan sertifikat kelulusan kamu dengan baik untuk pendaftaran beasiswa.",
-        targetHanzi = "请 妥善 保管 你 的 结业 证书 。",
-        targetPinyin = "Qǐng tuǒshàn bǎoguǎn nǐ de jiéyè zhèngshū .",
-        wordChips = listOf("请:Qǐng", "妥善:tuǒshàn", "保管:bǎoguǎn", "你:nǐ", "的:de", "结业:jiéyè", "证书:zhèngshū", "。:."),
-        correctAnswer = "请,妥善,保管,你,的,结业,证书,。",
-        audioToSpeak = "请妥善保管你的结业证书。"
-    ),
-
-    Exercise(
-        id = "u154_s5_p1_q10",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Saat ini ia sedang mengikuti pelatihan berbicara Mandarin tingkat menengah.",
-        targetHanzi = "他 目前 正在 上 中级 汉语 口语 班 。",
-        targetPinyin = "Tā mùqián zhèngzài shàng zhōngjí Hànyǔ kǒuyǔ bān .",
-        wordChips = listOf("他:Tā", "目前:mùqián", "正在:zhèngzài", "上:shàng", "中级:zhōngjí", "汉语:Hànyǔ", "口语:kǒuyǔ", "班:bān", "。:."),
-        correctAnswer = "他,目前,正在,上,中级,汉语,口语,班,。",
-        audioToSpeak = "他目前正在上中级汉语口语班。"
+        targetTranslation = "Tiga tambah dua sama dengan lima.",
+        targetHanzi = "三 加 二 等于 五。",
+        targetPinyin = "Sān jiā èr děngyú wǔ.",
+        wordChips = listOf("三:Sān", "加:jiā", "二:èr", "等于:děngyú", "五。:wǔ."),
+        correctAnswer = "三,加,二,等于,五。",
+        audioToSpeak = "三加二等于五。"
     )
 )
 
@@ -156,16 +145,16 @@ val bab154Stage5Part2Exercises = listOf(
         id = "u154_s5_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "追",
-        targetPinyin = "zhuī",
-        targetTranslation = "mengejar",
-        correctAnswer = "mengejar",
-        audioToSpeak = "追",
+        targetHanzi = "参考",
+        targetPinyin = "cānkǎo",
+        targetTranslation = "Merujuk / referensi",
+        correctAnswer = "Merujuk / referensi",
+        audioToSpeak = "参考",
         pictureOptions = listOf(
-            PictureOption("u154_s5_p2_opt1_1", "mengejar", "", R.drawable.art_sport_running, true),
-            PictureOption("u154_s5_p2_opt1_2", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u154_s5_p2_opt1_3", "minum", "", R.drawable.art_action_drink, false),
-            PictureOption("u154_s5_p2_opt1_4", "kalender", "", R.drawable.art_cal_today, false)
+            PictureOption("u154_s5_p2_opt1_1", "Merujuk / referensi", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u154_s5_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u154_s5_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u154_s5_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
 
@@ -173,16 +162,16 @@ val bab154Stage5Part2Exercises = listOf(
         id = "u154_s5_p2_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "追求",
-        targetPinyin = "zhuīqiú",
-        targetTranslation = "mengupayakan / mengejar",
-        correctAnswer = "mengupayakan / mengejar",
-        audioToSpeak = "追求",
+        targetHanzi = "等于",
+        targetPinyin = "děngyú",
+        targetTranslation = "Sama dengan",
+        correctAnswer = "Sama dengan",
+        audioToSpeak = "等于",
         pictureOptions = listOf(
-            PictureOption("u154_s5_p2_opt2_1", "mengupayakan / mengejar", "", R.drawable.art_gram_future, true),
-            PictureOption("u154_s5_p2_opt2_2", "kakek", "", R.drawable.art_fam_grandfather, false),
-            PictureOption("u154_s5_p2_opt2_3", "mandi", "", R.drawable.art_clean_bath, false),
-            PictureOption("u154_s5_p2_opt2_4", "sekolah", "", R.drawable.art_edu_school, false)
+            PictureOption("u154_s5_p2_opt2_1", "Sama dengan", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u154_s5_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u154_s5_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u154_s5_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
 
@@ -192,10 +181,9 @@ val bab154Stage5Part2Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u154_s5_p2_m3_1", "追", "zhuī", "mengejar"),
-            MatchPairItem("u154_s5_p2_m3_2", "追求", "zhuīqiú", "mengupayakan / mengejar"),
-            MatchPairItem("u154_s5_p2_m3_3", "证书", "zhèngshū", "sertifikat"),
-            MatchPairItem("u154_s5_p2_m3_4", "中级", "zhōngjí", "tingkat menengah")
+            MatchPairItem("u154_s5_p2_m3_1", "证书", "zhèngshū", "Sertifikat"),
+            MatchPairItem("u154_s5_p2_m3_2", "参考", "cānkǎo", "Merujuk / referensi"),
+            MatchPairItem("u154_s5_p2_m3_3", "等于", "děngyú", "Sama dengan")
         )
     ),
 
@@ -203,95 +191,85 @@ val bab154Stage5Part2Exercises = listOf(
         id = "u154_s5_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "mengejar",
-        sentenceWithBlank = "追 (________)",
-        targetHanzi = "追",
-        targetPinyin = "zhuī",
-        correctAnswer = "zhui",
-        keyboardKeys = listOf("z", "h", "u", "i", "q", "e", "n", "g", "s", "o", "j", "a"),
-        audioToSpeak = "追"
+        targetTranslation = "Merujuk / referensi",
+        sentenceWithBlank = "参考 (________)",
+        targetHanzi = "参考",
+        targetPinyin = "cānkǎo",
+        correctAnswer = "cankao",
+        keyboardKeys = listOf("c", "a", "n", "k", "o", "e", "i", "u", "g", "h", "s", "t"),
+        audioToSpeak = "参考"
     ),
 
     Exercise(
         id = "u154_s5_p2_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "mengupayakan / mengejar",
-        sentenceWithBlank = "追求 (________)",
-        targetHanzi = "追求",
-        targetPinyin = "zhuīqiú",
-        correctAnswer = "zhuiqiu",
-        keyboardKeys = listOf("z", "h", "u", "i", "q", "e", "n", "g", "s", "o", "j", "a"),
-        audioToSpeak = "追求"
+        targetTranslation = "Sama dengan",
+        sentenceWithBlank = "等于 (________)",
+        targetHanzi = "等于",
+        targetPinyin = "děngyú",
+        correctAnswer = "dengyu",
+        keyboardKeys = listOf("d", "e", "n", "g", "y", "u", "a", "i", "o", "h", "s", "t"),
+        audioToSpeak = "等于"
     ),
 
     Exercise(
         id = "u154_s5_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "即使 暂时 落后 ， 他 也 从不 放弃 追 赶 进度 。",
-        targetPinyin = "Jíshǐ zànshí luòhòu , tā yě cóngbù fàngqì zhuī gǎn jìndù .",
-        targetTranslation = "Meskipun sementara tertinggal, ia tidak pernah menyerah mengejar ketertinggalan.",
-        correctAnswer = "Jíshǐ zànshí luòhòu , tā yě cóngbù fàngqì zhuī gǎn jìndù .\n即使 暂时 落后 ， 他 也 从不 放弃 追 赶 进度 。",
+        targetHanzi = "你 的 建议 很有 参考 价值。",
+        targetPinyin = "Nǐ de jiànyì hěnyǒu cānkǎo jiàzhí.",
+        targetTranslation = "Saranmu sangat bernilai untuk dijadikan rujukan.",
+        correctAnswer = "Saranmu sangat bernilai untuk dijadikan rujukan.",
+        audioToSpeak = "你的建议很有参考价值。",
         options = listOf(
-            "Jíshǐ zànshí luòhòu , tā yě cóngbù fàngqì zhuī gǎn jìndù .\n即使 暂时 落后 ， 他 也 从不 放弃 追 赶 进度 。",
-            "Wǒ jīntiān zǎoshang qí zìxíngchē qù gōngsī .\n我 今天 早上 骑 自行车 去 公司 。",
-            "Nǎinai zài huāyuán lǐ zhòng le hěn duō méiguī .\n奶奶 在 花园 里 种 了 很 多 玫瑰 。"
-        ),
-        audioToSpeak = "即使暂时落后，他也从不放弃追赶进度。"
+            "Saranmu sangat bernilai untuk dijadikan rujukan.",
+            "Penampilannya sangat luar biasa.",
+            "Dia memecahkan rekor dunia.",
+            "Kualitas produk pabrik ini sangat baik."
+        )
     ),
 
     Exercise(
         id = "u154_s5_p2_q7",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Apa yang Anda dengar?",
-        targetHanzi = "精益求精 的 工匠 始终 追求 最高 品质 标准 。",
-        targetPinyin = "Jīngyìqiújīng de gōngjiàng shǐzhōng zhuīqiú zuìgāo pǐnzhì biāozhǔn .",
-        targetTranslation = "Perajin yang perfeksionis selalu mengejar standar mutu tertinggi.",
-        correctAnswer = "Jīngyìqiújīng de gōngjiàng shǐzhōng zhuīqiú zuìgāo pǐnzhì biāozhǔn .\n精益求精 的 工匠 始终 追求 最高 品质 标准 。",
-        options = listOf(
-            "Jīngyìqiújīng de gōngjiàng shǐzhōng zhuīqiú zuìgāo pǐnzhì biāozhǔn .\n精益求精 的 工匠 始终 追求 最高 品质 标准 。",
-            "Wǒmen xīngqīwǔ wǎnshang qù kàn yì chǎng yīnyuèhuì .\n我们 星期五 晚上 去 看 一 场 音乐会 。",
-            "Zhè bēi níngméngchá fàng diǎnr bīngkuài gèng hǎohē .\n这 杯 柠檬茶 放 点儿 冰块 更 好喝 。"
-        ),
+        targetHanzi = "考过 后 会 发放 正式 证书。",
+        targetPinyin = "Kǎoguò hòu huì fāfàng zhèngshì zhèngshū.",
+        targetTranslation = "Setelah lulus akan diberikan sertifikat resmi.",
+        correctAnswer = "Setelah lulus akan diberikan sertifikat resmi.",
         illustrationRes = 0,
-        audioToSpeak = "精益求精的工匠始终追求最高品质标准。"
+        audioToSpeak = "考过后会发放正式证书。",
+        options = listOf(
+            "Setelah lulus akan diberikan sertifikat resmi.",
+            "Saranmu sangat bernilai untuk dijadikan rujukan.",
+            "Jangan lari, saya tidak terkejar!",
+            "Tim kami sangat kompak."
+        )
     ),
 
     Exercise(
         id = "u154_s5_p2_q8",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Apa yang Anda dengar?",
-        targetTranslation = "Generasi muda hendaknya berani mengejar cita-cita dan terus mengembangkan diri.",
-        targetHanzi = "年轻人 应当 勇敢 追求 自己 的 学术 理想 。",
-        targetPinyin = "Niánqīngrén yīngdāng yǒnggǎn zhuīqiú zìjǐ de xuéshù lǐxiǎng .",
-        wordChips = listOf("年轻人:Niánqīngrén", "应当:yīngdāng", "勇敢:yǒnggǎn", "追求:zhuīqiú", "自己:zìjǐ", "的:de", "学术:xuéshù", "理想:lǐxiǎng", "。:."),
-        correctAnswer = "年轻人,应当,勇敢,追求,自己,的,学术,理想,。",
+        targetTranslation = "Saranmu sangat bernilai untuk dijadikan rujukan.",
+        targetHanzi = "你 的 建议 很有 参考 价值。",
+        targetPinyin = "Nǐ de jiànyì hěnyǒu cānkǎo jiàzhí.",
+        wordChips = listOf("你:Nǐ", "的:de", "建议:jiànyì", "很有:hěnyǒu", "参考:cānkǎo", "价值。:jiàzhí."),
+        correctAnswer = "你,的,建议,很有,参考,价值。",
         illustrationRes = 0,
-        audioToSpeak = "年轻人应当勇敢追求自己的学术理想。"
+        audioToSpeak = "你的建议很有参考价值。"
     ),
 
     Exercise(
         id = "u154_s5_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Cepat kejar bus di depan sebelum berangkat.",
-        targetHanzi = "快 追 上 前面 那 辆 公交车 。",
-        targetPinyin = "Kuài zhuī shàng qiánmiàn nà liàng gōngjiāochē .",
-        wordChips = listOf("快:Kuài", "追:zhuī", "上:shàng", "前面:qiánmiàn", "那:nà", "辆:liàng", "公交车:gōngjiāochē", "。:."),
-        correctAnswer = "快,追,上,前面,那,辆,公交车,。",
-        audioToSpeak = "快追上前面那辆公交车。"
-    ),
-
-    Exercise(
-        id = "u154_s5_p2_q10",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Kita tidak hanya mengejar nilai tinggi, tetapi juga kemampuan penerapan nyata.",
-        targetHanzi = "我们 不仅 追求 高分 ， 更 重视 实际 能力 。",
-        targetPinyin = "Wǒmen bùjǐn zhuīqiú gāofēn , gèng zhòngshì shíjì nénglì .",
-        wordChips = listOf("我们:Wǒmen", "不仅:bùjǐn", "追求:zhuīqiú", "高分:gāofēn", "，:,", "更:gèng", "重视:zhòngshì", "实际:shíjì", "能力:nénglì", "。:."),
-        correctAnswer = "我们,不仅,追求,高分,，,更,重视,实际,能力,。",
-        audioToSpeak = "我们不仅追求高分，更重视实际能力。"
+        targetTranslation = "Setelah lulus akan diberikan sertifikat resmi.",
+        targetHanzi = "考过 后 会 发放 正式 证书。",
+        targetPinyin = "Kǎoguò hòu huì fāfàng zhèngshì zhèngshū.",
+        wordChips = listOf("考过:Kǎoguò", "后:hòu", "会:huì", "发放:fāfàng", "正式:zhèngshì", "证书。:zhèngshū."),
+        correctAnswer = "考过,后,会,发放,正式,证书。",
+        audioToSpeak = "考过后会发放正式证书。"
     )
 )

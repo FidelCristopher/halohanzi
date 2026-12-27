@@ -11,16 +11,16 @@ val bab160Stage4Part1Exercises = listOf(
         id = "u160_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "推广",
-        targetPinyin = "tuīguǎng",
-        targetTranslation = "memopulerkan / promosi",
-        correctAnswer = "memopulerkan / promosi",
-        audioToSpeak = "推广",
+        targetHanzi = "品牌",
+        targetPinyin = "pǐnpái",
+        targetTranslation = "Merek",
+        correctAnswer = "Merek",
+        audioToSpeak = "品牌",
         pictureOptions = listOf(
-            PictureOption("u160_s4_p1_opt1_1", "memopulerkan / promosi", "", R.drawable.art_digi_internet, true),
-            PictureOption("u160_s4_p1_opt1_2", "kebugaran", "", R.drawable.art_sport_fitness, false),
-            PictureOption("u160_s4_p1_opt1_3", "hadiah", "", R.drawable.art_etq_gift, false),
-            PictureOption("u160_s4_p1_opt1_4", "stasiun kereta", "", R.drawable.art_trans_train_station, false)
+            PictureOption("u160_s4_p1_opt1_1", "Merek", "", R.drawable.art_fam_home, true),
+            PictureOption("u160_s4_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u160_s4_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u160_s4_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
 
@@ -28,16 +28,16 @@ val bab160Stage4Part1Exercises = listOf(
         id = "u160_s4_p1_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "推荐",
-        targetPinyin = "tuījiàn",
-        targetTranslation = "merekomendasikan",
-        correctAnswer = "merekomendasikan",
-        audioToSpeak = "推荐",
+        targetHanzi = "名牌",
+        targetPinyin = "míngpái",
+        targetTranslation = "Merek terkenal",
+        correctAnswer = "Merek terkenal",
+        audioToSpeak = "名牌",
         pictureOptions = listOf(
-            PictureOption("u160_s4_p1_opt2_1", "merekomendasikan", "", R.drawable.art_eval_trophy, true),
-            PictureOption("u160_s4_p1_opt2_2", "melukis", "", R.drawable.art_hobby_painting, false),
-            PictureOption("u160_s4_p1_opt2_3", "mal", "", R.drawable.art_shop_mall, false),
-            PictureOption("u160_s4_p1_opt2_4", "cuaca cerah", "", R.drawable.art_weather_sunny, false)
+            PictureOption("u160_s4_p1_opt2_1", "Merek terkenal", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u160_s4_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u160_s4_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u160_s4_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
 
@@ -47,10 +47,9 @@ val bab160Stage4Part1Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u160_s4_p1_m3_1", "推广", "tuīguǎng", "memopulerkan / promosi"),
-            MatchPairItem("u160_s4_p1_m3_2", "推荐", "tuījiàn", "merekomendasikan"),
-            MatchPairItem("u160_s4_p1_m3_3", "销量", "xiāoliàng", "volume penjualan"),
-            MatchPairItem("u160_s4_p1_m3_4", "销售", "xiāoshòu", "pemasaran / menjual")
+            MatchPairItem("u160_s4_p1_m3_1", "品牌", "pǐnpái", "Merek"),
+            MatchPairItem("u160_s4_p1_m3_2", "名牌", "míngpái", "Merek terkenal"),
+            MatchPairItem("u160_s4_p1_m3_3", "电商", "diànshāng", "E-dagang / niaga daring")
         )
     ),
 
@@ -58,96 +57,86 @@ val bab160Stage4Part1Exercises = listOf(
         id = "u160_s4_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "memopulerkan / promosi",
-        sentenceWithBlank = "推广 (________)",
-        targetHanzi = "推广",
-        targetPinyin = "tuīguǎng",
-        correctAnswer = "tuiguang",
-        keyboardKeys = listOf("t", "u", "i", "g", "a", "n", "j", "e", "x", "o", "l", "s"),
-        audioToSpeak = "推广"
+        targetTranslation = "Merek",
+        sentenceWithBlank = "品牌 (________)",
+        targetHanzi = "品牌",
+        targetPinyin = "pǐnpái",
+        correctAnswer = "pinpai",
+        keyboardKeys = listOf("p", "i", "n", "a", "e", "o", "u", "g", "h", "s", "t", "l"),
+        audioToSpeak = "品牌"
     ),
 
     Exercise(
         id = "u160_s4_p1_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "merekomendasikan",
-        sentenceWithBlank = "推荐 (________)",
-        targetHanzi = "推荐",
-        targetPinyin = "tuījiàn",
-        correctAnswer = "tuijian",
-        keyboardKeys = listOf("t", "u", "i", "j", "a", "n", "g", "e", "x", "o", "l", "s"),
-        audioToSpeak = "推荐"
+        targetTranslation = "Merek terkenal",
+        sentenceWithBlank = "名牌 (________)",
+        targetHanzi = "名牌",
+        targetPinyin = "míngpái",
+        correctAnswer = "mingpai",
+        keyboardKeys = listOf("m", "i", "n", "g", "p", "a", "e", "o", "u", "h", "s", "t"),
+        audioToSpeak = "名牌"
     ),
 
     Exercise(
         id = "u160_s4_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "这 项 节能 环保 技术 值得 在 全 国 推广 。",
-        targetPinyin = "Zhè xiàng jiénéng huánbǎo jìshù zhídé zài quán guó tuīguǎng .",
-        targetTranslation = "Teknologi hemat energi ramah lingkungan ini layak disebarluaskan ke seluruh negeri.",
-        correctAnswer = "Zhè xiàng jiénéng huánbǎo jìshù zhídé zài quán guó tuīguǎng .\n这 项 节能 环保 技术 值得 在 全 国 推广 。",
+        targetHanzi = "我 喜欢 这个 品牌。",
+        targetPinyin = "Wǒ xǐhuan zhège pǐnpái.",
+        targetTranslation = "Saya suka merek ini.",
+        correctAnswer = "Saya suka merek ini.",
+        audioToSpeak = "我喜欢这个品牌。",
         options = listOf(
-            "Zhè xiàng jiénéng huánbǎo jìshù zhídé zài quán guó tuīguǎng .\n这 项 节能 环保 技术 值得 在 全 国 推广 。",
-            "Wǒ hé péngyou zhōumò qù hǎibiān wán le .\n我 和 朋友 周末 去 海边 玩 了 。",
-            "Zhè jiā diàn de kāfēi hé dàngāo dōu hěn xiāng .\n这 家 店 的 咖啡 和 蛋糕 都 很 香 。"
-        ),
-        audioToSpeak = "这项节能环保技术值得在全国推广。"
+            "Saya suka merek ini.",
+            "Saya merekomendasikan buku ini.",
+            "Tolong rekomendasikan tempat yang bagus untuk saya.",
+            "Perusahaan sedang gencar mempromosikan produk baru."
+        )
     ),
 
     Exercise(
         id = "u160_s4_p1_q7",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Apa yang Anda dengar?",
-        targetHanzi = "朋友 向 我 推荐 了 一 本 非常 实用 的 商务 书籍 。",
-        targetPinyin = "Péngyou xiàng wǒ tuījiàn le yì běn fēicháng shíyòng de shāngwù shūjí .",
-        targetTranslation = "Teman merekomendasikan sebuah buku bisnis yang sangat praktis kepada saya.",
-        correctAnswer = "Péngyou xiàng wǒ tuījiàn le yì běn fēicháng shíyòng de shāngwù shūjí .\n朋友 向 我 推荐 了 一 本 非常 实用 的 商务 书籍 。",
-        options = listOf(
-            "Péngyou xiàng wǒ tuījiàn le yì běn fēicháng shíyòng de shāngwù shūjí .\n朋友 向 我 推荐 了 一 本 非常 实用 的 商务 书籍 。",
-            "Tā měitiān xiàwǔ zài cāochǎng dǎ lánqiú .\n他 每天 下午 在 操场 打 篮球 。",
-            "Jīntiān wǎnshang de yuèliang yòu dà yòu yuán .\n今天 晚上 的 月亮 又 大 又 圆 。"
-        ),
+        targetHanzi = "电商 发展 很 快。",
+        targetPinyin = "Diànshāng fāzhǎn hěn kuài.",
+        targetTranslation = "E-dagang berkembang sangat cepat.",
+        correctAnswer = "E-dagang berkembang sangat cepat.",
         illustrationRes = 0,
-        audioToSpeak = "朋友向我推荐了一本非常实用的商务书籍。"
+        audioToSpeak = "电商发展很快。",
+        options = listOf(
+            "E-dagang berkembang sangat cepat.",
+            "Sekarang banyak orang belanja di e-dagang.",
+            "Dia adalah klien penting.",
+            "Malam hari pergi jalan-jalan ke pasar malam."
+        )
     ),
 
     Exercise(
         id = "u160_s4_p1_q8",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Apa yang Anda dengar?",
-        targetTranslation = "Bolehkah Anda merekomendasikan beberapa hidangan khas di restoran ini?",
-        targetHanzi = "请问 您 能 推荐 几 道 招牌菜 吗 ？",
-        targetPinyin = "Qǐngwèn nín néng tuījiàn jǐ dào zhāopáicài ma ?",
-        wordChips = listOf("请问:Qǐngwèn", "您:nín", "能:néng", "推荐:tuījiàn", "几:jǐ", "道:dào", "招牌菜:zhāopáicài", "吗:ma", "？:?"),
-        correctAnswer = "请问,您,能,推荐,几,道,招牌菜,吗,？",
+        targetTranslation = "Saya suka merek ini.",
+        targetHanzi = "我 喜欢 这个 品牌。",
+        targetPinyin = "Wǒ xǐhuan zhège pǐnpái.",
+        wordChips = listOf("我:Wǒ", "喜欢:xǐhuan", "这个:zhège", "品牌。:pǐnpái."),
+        correctAnswer = "我,喜欢,这个,品牌。",
         illustrationRes = 0,
-        audioToSpeak = "请问您能推荐几道招牌菜吗？"
+        audioToSpeak = "我喜欢这个品牌。"
     ),
 
     Exercise(
         id = "u160_s4_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Tim pemasaran sedang merancang rencana promosi produk baru bulan depan.",
-        targetHanzi = "市场 部 正在 策划 新品 推广 方案 。",
-        targetPinyin = "Shìchǎng bù zhèngzài cèhuà xīnpǐn tuīguǎng fāng'àn .",
-        wordChips = listOf("市场:Shìchǎng", "部:bù", "正在:zhèngzài", "策划:cèhuà", "新品:xīnpǐn", "推广:tuīguǎng", "方案:fāng'àn", "。:."),
-        correctAnswer = "市场,部,正在,策划,新品,推广,方案,。",
-        audioToSpeak = "市场部正在策划新品推广方案。"
-    ),
-
-    Exercise(
-        id = "u160_s4_p1_q10",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Saya dengan tulus merekomendasikan kursus bahasa Mandarin interaktif ini.",
-        targetHanzi = "我 真诚 推荐 这 门 互动 汉语 课程 。",
-        targetPinyin = "Wǒ zhēnchéng tuījiàn zhè mén hùdòng Hànyǔ kèchéng .",
-        wordChips = listOf("我:Wǒ", "真诚:zhēnchéng", "推荐:tuījiàn", "这:zhè", "门:mén", "互动:hùdòng", "汉语:Hànyǔ", "课程:kèchéng", "。:."),
-        correctAnswer = "我,真诚,推荐,这,门,互动,汉语,课程,。",
-        audioToSpeak = "我真诚推荐这门互动汉语课程。"
+        targetTranslation = "E-dagang berkembang sangat cepat.",
+        targetHanzi = "电商 发展 很 快。",
+        targetPinyin = "Diànshāng fāzhǎn hěn kuài.",
+        wordChips = listOf("电商:Diànshāng", "发展:fāzhǎn", "很:hěn", "快。:kuài."),
+        correctAnswer = "电商,发展,很,快。",
+        audioToSpeak = "电商发展很快。"
     )
 )
 
@@ -156,16 +145,16 @@ val bab160Stage4Part2Exercises = listOf(
         id = "u160_s4_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "销量",
-        targetPinyin = "xiāoliàng",
-        targetTranslation = "volume penjualan",
-        correctAnswer = "volume penjualan",
-        audioToSpeak = "销量",
+        targetHanzi = "名牌",
+        targetPinyin = "míngpái",
+        targetTranslation = "Merek terkenal",
+        correctAnswer = "Merek terkenal",
+        audioToSpeak = "名牌",
         pictureOptions = listOf(
-            PictureOption("u160_s4_p2_opt1_1", "volume penjualan", "", R.drawable.art_gram_speedometer, true),
-            PictureOption("u160_s4_p2_opt1_2", "berlari", "", R.drawable.art_sport_running, false),
-            PictureOption("u160_s4_p2_opt1_3", "tiket pesawat", "", R.drawable.art_tour_flight_ticket, false),
-            PictureOption("u160_s4_p2_opt1_4", "sehat", "", R.drawable.art_med_healthy, false)
+            PictureOption("u160_s4_p2_opt1_1", "Merek terkenal", "", R.drawable.art_edu_study, true),
+            PictureOption("u160_s4_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u160_s4_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u160_s4_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
 
@@ -173,16 +162,16 @@ val bab160Stage4Part2Exercises = listOf(
         id = "u160_s4_p2_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "销售",
-        targetPinyin = "xiāoshòu",
-        targetTranslation = "pemasaran / menjual",
-        correctAnswer = "pemasaran / menjual",
-        audioToSpeak = "销售",
+        targetHanzi = "电商",
+        targetPinyin = "diànshāng",
+        targetTranslation = "E-dagang / niaga daring",
+        correctAnswer = "E-dagang / niaga daring",
+        audioToSpeak = "电商",
         pictureOptions = listOf(
-            PictureOption("u160_s4_p2_opt2_1", "pemasaran / menjual", "", R.drawable.art_shop_mall, true),
-            PictureOption("u160_s4_p2_opt2_2", "dingin", "", R.drawable.art_weather_cold, false),
-            PictureOption("u160_s4_p2_opt2_3", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u160_s4_p2_opt2_4", "tidur", "", R.drawable.art_action_sleep, false)
+            PictureOption("u160_s4_p2_opt2_1", "E-dagang / niaga daring", "", R.drawable.art_edu_school, true),
+            PictureOption("u160_s4_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u160_s4_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u160_s4_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
 
@@ -192,10 +181,9 @@ val bab160Stage4Part2Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u160_s4_p2_m3_1", "销量", "xiāoliàng", "volume penjualan"),
-            MatchPairItem("u160_s4_p2_m3_2", "销售", "xiāoshòu", "pemasaran / menjual"),
-            MatchPairItem("u160_s4_p2_m3_3", "推广", "tuīguǎng", "memopulerkan / promosi"),
-            MatchPairItem("u160_s4_p2_m3_4", "推荐", "tuījiàn", "merekomendasikan")
+            MatchPairItem("u160_s4_p2_m3_1", "品牌", "pǐnpái", "Merek"),
+            MatchPairItem("u160_s4_p2_m3_2", "名牌", "míngpái", "Merek terkenal"),
+            MatchPairItem("u160_s4_p2_m3_3", "电商", "diànshāng", "E-dagang / niaga daring")
         )
     ),
 
@@ -203,95 +191,85 @@ val bab160Stage4Part2Exercises = listOf(
         id = "u160_s4_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "volume penjualan",
-        sentenceWithBlank = "销量 (________)",
-        targetHanzi = "销量",
-        targetPinyin = "xiāoliàng",
-        correctAnswer = "xiaoliang",
-        keyboardKeys = listOf("x", "i", "a", "o", "l", "n", "g", "s", "h", "u", "t", "j"),
-        audioToSpeak = "销量"
+        targetTranslation = "Merek terkenal",
+        sentenceWithBlank = "名牌 (________)",
+        targetHanzi = "名牌",
+        targetPinyin = "míngpái",
+        correctAnswer = "mingpai",
+        keyboardKeys = listOf("m", "i", "n", "g", "p", "a", "e", "o", "u", "h", "s", "t"),
+        audioToSpeak = "名牌"
     ),
 
     Exercise(
         id = "u160_s4_p2_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "pemasaran / menjual",
-        sentenceWithBlank = "销售 (________)",
-        targetHanzi = "销售",
-        targetPinyin = "xiāoshòu",
-        correctAnswer = "xiaoshou",
-        keyboardKeys = listOf("x", "i", "a", "o", "s", "h", "u", "l", "n", "g", "t", "j"),
-        audioToSpeak = "销售"
+        targetTranslation = "E-dagang / niaga daring",
+        sentenceWithBlank = "电商 (________)",
+        targetHanzi = "电商",
+        targetPinyin = "diànshāng",
+        correctAnswer = "dianshang",
+        keyboardKeys = listOf("d", "i", "a", "n", "s", "h", "g", "e", "o", "u", "t", "l"),
+        audioToSpeak = "电商"
     ),
 
     Exercise(
         id = "u160_s4_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "凭借 出色 的 口碑 ， 这 款 手机 销量 稳居 第一 。",
-        targetPinyin = "Píngjiè chūsè de kǒubēi , zhè kuǎn shǒujī xiāoliàng wěnjū dìyī .",
-        targetTranslation = "Berkat reputasi yang luar biasa, volume penjualan ponsel ini kokoh di peringkat pertama.",
-        correctAnswer = "Píngjiè chūsè de kǒubēi , zhè kuǎn shǒujī xiāoliàng wěnjū dìyī .\n凭借 出色 的 口碑 ， 这 款 手机 销量 稳居 第一 。",
+        targetHanzi = "他 买 了 一件 名牌 衣服。",
+        targetPinyin = "Tā mǎi le yíjiàn míngpái yīfu.",
+        targetTranslation = "Dia membeli sehelai baju merek terkenal.",
+        correctAnswer = "Dia membeli sehelai baju merek terkenal.",
+        audioToSpeak = "他买了一件名牌衣服。",
         options = listOf(
-            "Píngjiè chūsè de kǒubēi , zhè kuǎn shǒujī xiāoliàng wěnjū dìyī .\n凭借 出色 的 口碑 ， 这 款 手机 销量 稳居 第一 。",
-            "Tā zuótiān zài túshūguǎn jiè le sān běn xiǎoshuō .\n他 昨天 在 图书馆 借 了 三 本 小说 。",
-            "Wǒmen jīntiān zhōngwǔ yìqǐ qù chī huǒguō ba .\n我们 今天 中午 一起 去 吃 火锅 吧 。"
-        ),
-        audioToSpeak = "凭借出色的口碑，这款手机销量稳居第一。"
+            "Dia membeli sehelai baju merek terkenal.",
+            "Tolong rekomendasikan tempat yang bagus untuk saya.",
+            "Perusahaan sedang gencar mempromosikan produk baru.",
+            "Saya suka merek ini."
+        )
     ),
 
     Exercise(
         id = "u160_s4_p2_q7",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Apa yang Anda dengar?",
-        targetHanzi = "销售 团队 本 季度 提前 完成 了 全年 目标 。",
-        targetPinyin = "Xiāoshòu tuánduì běn jìdù tíqián wánchéng le quánnián mùbiāo .",
-        targetTranslation = "Tim penjualan pada triwulan ini menuntaskan target setahun lebih awal.",
-        correctAnswer = "Xiāoshòu tuánduì běn jìdù tíqián wánchéng le quánnián mùbiāo .\n销售 团队 本 季度 提前 完成 了 全年 目标 。",
-        options = listOf(
-            "Xiāoshòu tuánduì běn jìdù tíqián wánchéng le quánnián mùbiāo .\n销售 团队 本 季度 提前 完成 了 全年 目标 。",
-            "Xiàtiān de bàngwǎn qù hébiān sànbù hěn liángkuai .\n夏天 的 傍晚 去 河边 散步 很 凉快 。",
-            "Tā mǎi le yì zhāng míngtiān qù Shànghǎi de huǒchēpiào .\n他 买 了 一 张 明天 去 上海 的 火车票 。"
-        ),
+        targetHanzi = "现在 很多 人在 电商 买 东西。",
+        targetPinyin = "Xiànzài hěnduō rénzài diànshāng mǎi dōngxi.",
+        targetTranslation = "Sekarang banyak orang belanja di e-dagang.",
+        correctAnswer = "Sekarang banyak orang belanja di e-dagang.",
         illustrationRes = 0,
-        audioToSpeak = "销售团队本季度提前完成了全年目标。"
+        audioToSpeak = "现在很多人在电商买东西。",
+        options = listOf(
+            "Sekarang banyak orang belanja di e-dagang.",
+            "Dia adalah klien penting.",
+            "Malam hari pergi jalan-jalan ke pasar malam.",
+            "Jika ada masalah bisa menghubungi layanan pelanggan daring."
+        )
     ),
 
     Exercise(
         id = "u160_s4_p2_q8",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Apa yang Anda dengar?",
-        targetTranslation = "Volume penjualan buku anak-anak terus tumbuh stabil setiap tahun.",
-        targetHanzi = "儿童 图书 的 销量 每年 都 稳步 增长 。",
-        targetPinyin = "Értóng túshū de xiāoliàng měinián dōu wěnbù zēngzhǎng .",
-        wordChips = listOf("儿童:Értóng", "图书:túshū", "的:de", "销量:xiāoliàng", "每年:měinián", "都:dōu", "稳步:wěnbù", "增长:zēngzhǎng", "。:."),
-        correctAnswer = "儿童,图书,的,销量,每年,都,稳步,增长,。",
+        targetTranslation = "Dia membeli sehelai baju merek terkenal.",
+        targetHanzi = "他 买 了 一件 名牌 衣服。",
+        targetPinyin = "Tā mǎi le yíjiàn míngpái yīfu.",
+        wordChips = listOf("他:Tā", "买:mǎi", "了:le", "一件:yíjiàn", "名牌:míngpái", "衣服。:yīfu."),
+        correctAnswer = "他,买,了,一件,名牌,衣服。",
         illustrationRes = 0,
-        audioToSpeak = "儿童图书的销量每年都稳步增长。"
+        audioToSpeak = "他买了一件名牌衣服。"
     ),
 
     Exercise(
         id = "u160_s4_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Kampanye promosi daring berhasil mendorong lonjakan volume penjualan bulan ini.",
-        targetHanzi = "线上 推广 带动 了 本 月 产品 销量 。",
-        targetPinyin = "Xiànshàng tuīguǎng dàidòng le běn yuè chǎnpǐn xiāoliàng .",
-        wordChips = listOf("线上:Xiànshàng", "推广:tuīguǎng", "带动:dàidòng", "了:le", "本:běn", "月:yuè", "产品:chǎnpǐn", "销量:xiāoliàng", "。:."),
-        correctAnswer = "线上,推广,带动,了,本,月,产品,销量,。",
-        audioToSpeak = "线上推广带动了本月产品销量。"
-    ),
-
-    Exercise(
-        id = "u160_s4_p2_q10",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Ia memiliki pengalaman luas dalam pemasaran internasional dan negosiasi.",
-        targetHanzi = "她 拥有 丰富 的 国际 销售 经验 。",
-        targetPinyin = "Tā yōngyǒu fēngfù de guójì xiāoshòu jīngyàn .",
-        wordChips = listOf("她:Tā", "拥有:yōngyǒu", "丰富:fēngfù", "的:de", "国际:guójì", "销售:xiāoshòu", "经验:jīngyàn", "。:."),
-        correctAnswer = "她,拥有,丰富,的,国际,销售,经验,。",
-        audioToSpeak = "她拥有丰富的国际销售经验。"
+        targetTranslation = "Sekarang banyak orang belanja di e-dagang.",
+        targetHanzi = "现在 很多 人在 电商 买 东西。",
+        targetPinyin = "Xiànzài hěnduō rénzài diànshāng mǎi dōngxi.",
+        wordChips = listOf("现在:Xiànzài", "很多:hěnduō", "人在:rénzài", "电商:diànshāng", "买:mǎi", "东西。:dōngxi."),
+        correctAnswer = "现在,很多,人在,电商,买,东西。",
+        audioToSpeak = "现在很多人在电商买东西。"
     )
 )

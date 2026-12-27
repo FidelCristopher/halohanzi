@@ -6,22 +6,21 @@ import com.example.chineselearning.data.model.ExerciseType
 import com.example.chineselearning.data.model.MatchPairItem
 import com.example.chineselearning.data.model.PictureOption
 
-// BAB 145 (New HSK 5) — Stage 5: 色彩, 响声, 音量, 紫
 val bab145Stage5Part1Exercises = listOf(
     Exercise(
         id = "u145_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "色彩",
-        targetPinyin = "sècǎi",
-        targetTranslation = "warna / nuansa warna",
-        correctAnswer = "warna / nuansa warna",
-        audioToSpeak = "色彩",
+        targetHanzi = "彩色",
+        targetPinyin = "cǎisè",
+        targetTranslation = "berwarna-warni",
+        correctAnswer = "berwarna-warni",
+        audioToSpeak = "彩色",
         pictureOptions = listOf(
-            PictureOption("u145_s5_p1_q1_o_1", "warna / nuansa warna", "", R.drawable.art_hobby_painting, true),
-            PictureOption("u145_s5_p1_q1_o_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u145_s5_p1_q1_o_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u145_s5_p1_q1_o_4", "tidur", "", R.drawable.art_action_sleep, false)
+            PictureOption("u145_s5_p1_opt1_1", "berwarna-warni", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u145_s5_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u145_s5_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u145_s5_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
 
@@ -29,16 +28,16 @@ val bab145Stage5Part1Exercises = listOf(
         id = "u145_s5_p1_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "响声",
-        targetPinyin = "xiǎngshēng",
-        targetTranslation = "suara bunyi / gemuruh",
-        correctAnswer = "suara bunyi / gemuruh",
-        audioToSpeak = "响声",
+        targetHanzi = "色彩",
+        targetPinyin = "sècǎi",
+        targetTranslation = "warna, nuansa warna",
+        correctAnswer = "warna, nuansa warna",
+        audioToSpeak = "色彩",
         pictureOptions = listOf(
-            PictureOption("u145_s5_p1_q2_o_1", "suara bunyi / gemuruh", "", R.drawable.art_digi_music_sing, true),
-            PictureOption("u145_s5_p1_q2_o_2", "kopi", "", R.drawable.art_food_cup, false),
-            PictureOption("u145_s5_p1_q2_o_3", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u145_s5_p1_q2_o_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u145_s5_p1_opt2_1", "warna, nuansa warna", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u145_s5_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u145_s5_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u145_s5_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
 
@@ -48,10 +47,9 @@ val bab145Stage5Part1Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u145_s5_p1_q3_1", "色彩", "sècǎi", "nuansa warna"),
-            MatchPairItem("u145_s5_p1_q3_2", "响声", "xiǎngshēng", "bunyi / suara"),
-            MatchPairItem("u145_s5_p1_q3_3", "鲜艳", "xiānyàn", "cerah / mencolok"),
-            MatchPairItem("u145_s5_p1_q3_4", "清脆", "qīngcuì", "nyaring / jernih")
+            MatchPairItem("u145_s5_p1_m3_1", "彩色", "cǎisè", "berwarna-warni"),
+            MatchPairItem("u145_s5_p1_m3_2", "色彩", "sècǎi", "warna, nuansa warna"),
+            MatchPairItem("u145_s5_p1_m3_3", "迷", "mí", "terpesona, gemar sekali")
         )
     ),
 
@@ -59,98 +57,86 @@ val bab145Stage5Part1Exercises = listOf(
         id = "u145_s5_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "warna / nuansa warna",
-        sentenceWithBlank = "色彩 (________)",
-        targetHanzi = "色彩",
-        targetPinyin = "sècǎi",
-        correctAnswer = "secai",
-        keyboardKeys = listOf("s", "e", "c", "a", "i", "o", "u", "b", "d", "g", "h", "j"),
-        audioToSpeak = "色彩"
+        targetTranslation = "berwarna-warni",
+        sentenceWithBlank = "彩色 (________)",
+        targetHanzi = "彩色",
+        targetPinyin = "cǎisè",
+        correctAnswer = "caise",
+        keyboardKeys = listOf("c", "a", "i", "s", "e", "o", "u", "n", "g", "h", "t", "l"),
+        audioToSpeak = "彩色"
     ),
 
     Exercise(
         id = "u145_s5_p1_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "suara bunyi / gemuruh",
-        sentenceWithBlank = "响声 (________)",
-        targetHanzi = "响声",
-        targetPinyin = "xiǎngshēng",
-        correctAnswer = "xiangsheng",
-        keyboardKeys = listOf("x", "i", "a", "n", "g", "s", "h", "e", "o", "u", "b", "d"),
-        audioToSpeak = "响声"
+        targetTranslation = "warna, nuansa warna",
+        sentenceWithBlank = "色彩 (________)",
+        targetHanzi = "色彩",
+        targetPinyin = "sècǎi",
+        correctAnswer = "secai",
+        keyboardKeys = listOf("s", "e", "c", "a", "i", "o", "u", "n", "g", "h", "t", "l"),
+        audioToSpeak = "色彩"
     ),
 
     Exercise(
         id = "u145_s5_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "秋天 的 山林 色彩 斑斓 金黄 火红 与 翠绿 交织 在一起",
-        targetPinyin = "Qiūtiān de shānlín sècǎi bānlán jīnhuáng huǒhóng yǔ cuìlǜ jiāozhī zàiyìqǐ",
-        targetTranslation = "Hutan pegunungan di musim gugur penuh nuansa warna: kuning emas, merah menyala, dan hijau berpadu.",
+        targetHanzi = "这 是 彩色 照片。",
+        targetPinyin = "Zhè shì cǎisè zhàopiàn.",
+        targetTranslation = "Ini adalah foto berwarna.",
+        correctAnswer = "Ini adalah foto berwarna.",
+        audioToSpeak = "这是彩色照片。",
         options = listOf(
-            "Hutan pegunungan di musim gugur penuh nuansa warna: kuning emas, merah menyala, dan hijau berpadu.",
-            "Perpustakaan kota di akhir pekan sangat ramai oleh pelajar yang meminjam buku bacaan.",
-            "Restoran lokal di dekat pelabuhan menyajikan sup ikan hangat yang sangat segar.",
-            "Stasiun kereta cepat di pinggir kota dilengkapi ruang tunggu yang luas dan terang."
-        ),
-        correctAnswer = "Hutan pegunungan di musim gugur penuh nuansa warna: kuning emas, merah menyala, dan hijau berpadu.",
-        audioToSpeak = "秋天的山林色彩斑斓金黄火红与翠绿交织在一起。"
+            "Ini adalah foto berwarna.",
+            "Makan timun dingin di musim panas sangat segar.",
+            "Di atas meja ada debu.",
+            "Rona wajahmu hari ini kurang baik."
+        )
     ),
 
     Exercise(
         id = "u145_s5_p1_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "微风 吹动 屋檐 下 的 风铃 发出 一 阵 清脆 悦耳 的 响声",
-        targetPinyin = "Wēifēng chuīdòng wūyán xià de fēnglíng fāchū yí zhèn qīngcuì yuèěr de xiǎngshēng",
-        targetTranslation = "Angin sepoi-sepoi menggerakkan lonceng angin di bawah atap, mengeluarkan bunyi nyaring yang merdu.",
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "他 非常 迷 足球。",
+        targetPinyin = "Tā fēicháng mí zúqiú.",
+        targetTranslation = "Dia sangat menggemari sepak bola.",
+        correctAnswer = "Dia sangat menggemari sepak bola.",
+        illustrationRes = 0,
+        audioToSpeak = "他非常迷足球。",
         options = listOf(
-            "Angin sepoi-sepoi menggerakkan lonceng angin di bawah atap, mengeluarkan bunyi nyaring yang merdu.",
-            "Matahari pagi menyinari kebun sayur di belakang rumah, membuat embun pagi berkilauan.",
-            "Petugas taman merapikan jalan setapak yang dipenuhi daun gugur sejak pukul enam pagi.",
-            "Keluarga kami berkumpul di ruang tamu sambil menikmati buah segar dan teh hangat."
-        ),
-        correctAnswer = "Angin sepoi-sepoi menggerakkan lonceng angin di bawah atap, mengeluarkan bunyi nyaring yang merdu.",
-        audioToSpeak = "微风吹动屋檐下的风铃发出一阵清脆悦耳的响声。"
+            "Dia sangat menggemari sepak bola.",
+            "Nuansa warna lukisan ini sangat kaya.",
+            "Adik perempuan menggambar dengan pensil warna.",
+            "Di luar ada suara bunyi."
+        )
     ),
 
     Exercise(
         id = "u145_s5_p1_q8",
-        type = ExerciseType.FILL_BLANK,
-        title = "Lengkapi terjemahan",
-        targetHanzi = "这 幅 风景画 的 色彩 搭配 非常 柔和 令 人 赏心悦目",
-        targetPinyin = "Zhè fú fēngjǐnghuà de sècǎi dāpèi fēicháng róuhé lìng rén shǎngxīnyuèmù",
-        targetTranslation = "Perpaduan warna lukisan pemandangan ini sangat lembut dan menyejukkan mata.",
-        sentenceWithBlank = "Perpaduan ________ lukisan pemandangan ini sangat lembut dan menyejukkan mata.",
-        options = listOf("warna", "volume", "debu", "mentimun"),
-        correctAnswer = "warna",
-        audioToSpeak = "这幅风景画的色彩搭配非常柔和令人赏心悦目。"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Ini adalah foto berwarna.",
+        targetHanzi = "这 是 彩色 照片。",
+        targetPinyin = "Zhè shì cǎisè zhàopiàn.",
+        wordChips = listOf("这:Zhè", "是:shì", "彩色:cǎisè", "照片。:zhàopiàn."),
+        correctAnswer = "这,是,彩色,照片。",
+        illustrationRes = 0,
+        audioToSpeak = "这是彩色照片。"
     ),
 
     Exercise(
         id = "u145_s5_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Tiba-tiba terdengar suara bunyi ranting patah di luar jendela.",
-        targetHanzi = "窗外 突然 传来 一 声 清脆 的 响声",
-        targetPinyin = "Chuāngwài tūrán chuánlái yì shēng qīngcuì de xiǎngshēng",
-        wordChips = listOf("窗外:Chuāngwài", "突然:tūrán", "传来:chuánlái", "一:yì", "声:shēng", "清脆:qīngcuì", "的:de", "响声:xiǎngshēng"),
-        correctAnswer = "窗外,突然,传来,一,声,清脆,的,响声",
-        illustrationRes = 0,
-        audioToSpeak = "窗外突然传来一声清脆的响声。"
-    ),
-
-    Exercise(
-        id = "u145_s5_p1_q10",
-        type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Bunga-bunga di kebun raya menambah nuansa warna yang indah.",
-        targetHanzi = "鲜花 为 公园 增添 了 丰富 色彩",
-        targetPinyin = "Xiānhuā wèi gōngyuán zēngtiān le fēngfù sècǎi",
-        wordChips = listOf("鲜花:Xiānhuā", "为:wèi", "公园:gōngyuán", "增添:zēngtiān", "了:le", "丰富:fēngfù", "色彩:sècǎi"),
-        correctAnswer = "鲜花,为,公园,增添,了,丰富,色彩",
-        audioToSpeak = "鲜花为公园增添了丰富色彩。"
+        targetTranslation = "Dia sangat menggemari sepak bola.",
+        targetHanzi = "他 非常 迷 足球。",
+        targetPinyin = "Tā fēicháng mí zúqiú.",
+        wordChips = listOf("他:Tā", "非常:fēicháng", "迷:mí", "足球。:zúqiú."),
+        correctAnswer = "他,非常,迷,足球。",
+        audioToSpeak = "他非常迷足球。"
     )
 )
 
@@ -159,16 +145,16 @@ val bab145Stage5Part2Exercises = listOf(
         id = "u145_s5_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "音量",
-        targetPinyin = "yīnliàng",
-        targetTranslation = "volume suara",
-        correctAnswer = "volume suara",
-        audioToSpeak = "音量",
+        targetHanzi = "色彩",
+        targetPinyin = "sècǎi",
+        targetTranslation = "warna, nuansa warna",
+        correctAnswer = "warna, nuansa warna",
+        audioToSpeak = "色彩",
         pictureOptions = listOf(
-            PictureOption("u145_s5_p2_q1_o_1", "volume suara", "", R.drawable.art_digi_music_sing, true),
-            PictureOption("u145_s5_p2_q1_o_2", "mi", "", R.drawable.art_food_noodles, false),
-            PictureOption("u145_s5_p2_q1_o_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u145_s5_p2_q1_o_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u145_s5_p2_opt1_1", "warna, nuansa warna", "", R.drawable.art_etq_gift, true),
+            PictureOption("u145_s5_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u145_s5_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u145_s5_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
 
@@ -176,16 +162,16 @@ val bab145Stage5Part2Exercises = listOf(
         id = "u145_s5_p2_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "紫",
-        targetPinyin = "zǐ",
-        targetTranslation = "ungu",
-        correctAnswer = "ungu",
-        audioToSpeak = "紫",
+        targetHanzi = "迷",
+        targetPinyin = "mí",
+        targetTranslation = "terpesona, gemar sekali",
+        correctAnswer = "terpesona, gemar sekali",
+        audioToSpeak = "迷",
         pictureOptions = listOf(
-            PictureOption("u145_s5_p2_q2_o_1", "ungu", "", R.drawable.art_nature_flower, true),
-            PictureOption("u145_s5_p2_q2_o_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u145_s5_p2_q2_o_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u145_s5_p2_q2_o_4", "taksi", "", R.drawable.art_trans_taxi, false)
+            PictureOption("u145_s5_p2_opt2_1", "terpesona, gemar sekali", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u145_s5_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u145_s5_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u145_s5_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
 
@@ -195,10 +181,9 @@ val bab145Stage5Part2Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u145_s5_p2_q3_1", "音量", "yīnliàng", "volume suara"),
-            MatchPairItem("u145_s5_p2_q3_2", "紫", "zǐ", "ungu"),
-            MatchPairItem("u145_s5_p2_q3_3", "调低", "tiáodī", "mengecilkan"),
-            MatchPairItem("u145_s5_p2_q3_4", "葡萄", "pútao", "anggur")
+            MatchPairItem("u145_s5_p2_m3_1", "彩色", "cǎisè", "berwarna-warni"),
+            MatchPairItem("u145_s5_p2_m3_2", "色彩", "sècǎi", "warna, nuansa warna"),
+            MatchPairItem("u145_s5_p2_m3_3", "迷", "mí", "terpesona, gemar sekali")
         )
     ),
 
@@ -206,97 +191,85 @@ val bab145Stage5Part2Exercises = listOf(
         id = "u145_s5_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "volume suara",
-        sentenceWithBlank = "音量 (________)",
-        targetHanzi = "音量",
-        targetPinyin = "yīnliàng",
-        correctAnswer = "yinliang",
-        keyboardKeys = listOf("y", "i", "n", "l", "a", "g", "e", "o", "u", "b", "d", "h"),
-        audioToSpeak = "音量"
+        targetTranslation = "warna, nuansa warna",
+        sentenceWithBlank = "色彩 (________)",
+        targetHanzi = "色彩",
+        targetPinyin = "sècǎi",
+        correctAnswer = "secai",
+        keyboardKeys = listOf("s", "e", "c", "a", "i", "o", "u", "n", "g", "h", "t", "l"),
+        audioToSpeak = "色彩"
     ),
 
     Exercise(
         id = "u145_s5_p2_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "ungu",
-        sentenceWithBlank = "紫 (________)",
-        targetHanzi = "紫",
-        targetPinyin = "zǐ",
-        correctAnswer = "zi",
-        keyboardKeys = listOf("z", "i", "a", "e", "o", "u", "b", "d", "g", "h", "j", "l"),
-        audioToSpeak = "紫"
+        targetTranslation = "terpesona, gemar sekali",
+        sentenceWithBlank = "迷 (________)",
+        targetHanzi = "迷",
+        targetPinyin = "mí",
+        correctAnswer = "mi",
+        keyboardKeys = listOf("m", "i", "a", "e", "o", "u", "n", "g", "h", "s", "t", "l"),
+        audioToSpeak = "迷"
     ),
 
     Exercise(
         id = "u145_s5_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "在 公共 交通 工具 上 听 音乐 请 戴 耳机 或 调低 音量",
-        targetPinyin = "Zài gōnggòng jiāotōng gōngjù shàng tīng yīnyuè qǐng dài ěrjī huò tiáodī yīnliàng",
-        targetTranslation = "Saat mendengarkan musik di transportasi umum, harap pakai earphone atau kecilkan volume.",
+        targetHanzi = "这幅 画 的 色彩 很 丰富。",
+        targetPinyin = "Zhèfú huà de sècǎi hěn fēngfù.",
+        targetTranslation = "Nuansa warna lukisan ini sangat kaya.",
+        correctAnswer = "Nuansa warna lukisan ini sangat kaya.",
+        audioToSpeak = "这幅画的色彩很丰富。",
         options = listOf(
-            "Saat mendengarkan musik di transportasi umum, harap pakai earphone atau kecilkan volume.",
-            "Saat berolahraga di taman pagi hari, harap bawa botol air minum agar tidak dehidrasi.",
-            "Saat berkunjung ke kebun raya kota, harap jaga kebersihan dan jangan memetik bunga.",
-            "Saat memasak makan malam di rumah, harap periksa kembali api kompor setelah selesai."
-        ),
-        correctAnswer = "Saat mendengarkan musik di transportasi umum, harap pakai earphone atau kecilkan volume.",
-        audioToSpeak = "在公共交通工具上听音乐请戴耳机或调低音量。"
+            "Nuansa warna lukisan ini sangat kaya.",
+            "Di atas meja ada debu.",
+            "Rona wajahmu hari ini kurang baik.",
+            "Dia suka memakai jaket berwarna abu-abu."
+        )
     ),
 
     Exercise(
         id = "u145_s5_p2_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "山谷 里 成片 的 紫 色 薰衣草 盛开 时 宛如 梦幻 的 花海",
-        targetPinyin = "Shāngǔ lǐ chéngpiàn de zǐ sè xūnyīcǎo shèngkāi shí wǎnrú mènghuàn de huāhǎi",
-        targetTranslation = "Hamparan bunga lavender warna ungu di lembah saat mekar bagaikan lautan bunga yang memukau.",
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "妹妹 用 彩色 铅笔 画 画。",
+        targetPinyin = "Mèimei yòng cǎisè qiānbǐ huà huà.",
+        targetTranslation = "Adik perempuan menggambar dengan pensil warna.",
+        correctAnswer = "Adik perempuan menggambar dengan pensil warna.",
+        illustrationRes = 0,
+        audioToSpeak = "妹妹用彩色铅笔画画。",
         options = listOf(
-            "Hamparan bunga lavender warna ungu di lembah saat mekar bagaikan lautan bunga yang memukau.",
-            "Deretan lampu jalan di jembatan kota saat malam hari tampak sangat terang dan rapi.",
-            "Koleksi buku cerita anak di ruang baca perpustakaan sangat disukai para pelajar.",
-            "Hidangan sup hangat di kedai sudut jalan sangat cocok dinikmati saat hujan sore."
-        ),
-        correctAnswer = "Hamparan bunga lavender warna ungu di lembah saat mekar bagaikan lautan bunga yang memukau.",
-        audioToSpeak = "山谷里成片的紫色薰衣草盛开时宛如梦幻的花海。"
+            "Adik perempuan menggambar dengan pensil warna.",
+            "Nuansa warna lukisan ini sangat kaya.",
+            "Di luar ada suara bunyi.",
+            "Di sini terlalu berisik."
+        )
     ),
 
     Exercise(
         id = "u145_s5_p2_q8",
-        type = ExerciseType.FILL_BLANK,
-        title = "Lengkapi terjemahan",
-        targetHanzi = "夜 深 了 请 把 电视 的 音量 调小 一点 别 吵着 邻居",
-        targetPinyin = "Yè shēn le qǐng bǎ diànshì de yīnliàng tiáoxiǎo yìdiǎn bié chǎozhe línjū",
-        targetTranslation = "Sudah larut malam, tolong kecilkan sedikit volume televisi agar tidak mengganggu tetangga.",
-        sentenceWithBlank = "Sudah larut malam, tolong kecilkan sedikit ________ televisi agar tidak mengganggu tetangga.",
-        options = listOf("volume", "cahaya", "warna", "debu"),
-        correctAnswer = "volume",
-        audioToSpeak = "夜深了请把电视的音量调小一点别吵着邻居。"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Nuansa warna lukisan ini sangat kaya.",
+        targetHanzi = "这幅 画 的 色彩 很 丰富。",
+        targetPinyin = "Zhèfú huà de sècǎi hěn fēngfù.",
+        wordChips = listOf("这幅:Zhèfú", "画:huà", "的:de", "色彩:sècǎi", "很:hěn", "丰富。:fēngfù."),
+        correctAnswer = "这幅,画,的,色彩,很,丰富。",
+        illustrationRes = 0,
+        audioToSpeak = "这幅画的色彩很丰富。"
     ),
 
     Exercise(
         id = "u145_s5_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Anggur ungu di kebun buah ini rasanya manis dan berair.",
-        targetHanzi = "果园 里 的 紫 葡萄 又 甜 又 多汁",
-        targetPinyin = "Guǒyuán lǐ de zǐ pútao yòu tián yòu duōzhī",
-        wordChips = listOf("果园:Guǒyuán", "里:lǐ", "的:de", "紫:zǐ", "葡萄:pútao", "又:yòu", "甜:tián", "又:yòu", "多汁:duōzhī"),
-        correctAnswer = "果园,里,的,紫,葡萄,又,甜,又,多汁",
-        illustrationRes = 0,
-        audioToSpeak = "果园里的紫葡萄又甜又多汁。"
-    ),
-
-    Exercise(
-        id = "u145_s5_p2_q10",
-        type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Tolong besarkan sedikit volume pengeras suara agar terdengar jelas.",
-        targetHanzi = "请 把 音响 的 音量 调高 一点",
-        targetPinyin = "Qǐng bǎ yīnxiǎng de yīnliàng tiáogāo yìdiǎn",
-        wordChips = listOf("请:Qǐng", "把:bǎ", "音响:yīnxiǎng", "的:de", "音量:yīnliàng", "调高:tiáogāo", "一点:yìdiǎn"),
-        correctAnswer = "请,把,音响,的,音量,调高,一点",
-        audioToSpeak = "请把音响的音量调高一点。"
+        targetTranslation = "Adik perempuan menggambar dengan pensil warna.",
+        targetHanzi = "妹妹 用 彩色 铅笔 画 画。",
+        targetPinyin = "Mèimei yòng cǎisè qiānbǐ huà huà.",
+        wordChips = listOf("妹妹:Mèimei", "用:yòng", "彩色:cǎisè", "铅笔:qiānbǐ", "画:huà", "画。:huà."),
+        correctAnswer = "妹妹,用,彩色,铅笔,画,画。",
+        audioToSpeak = "妹妹用彩色铅笔画画。"
     )
 )

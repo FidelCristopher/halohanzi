@@ -1,0 +1,243 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.Exercise
+import com.example.chineselearning.data.model.ExerciseType
+import com.example.chineselearning.data.model.MatchPairItem
+import com.example.chineselearning.data.model.PictureOption
+
+val bab135Stage7Part1Exercises = listOf(
+    Exercise(
+        id = "u135_s7_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "非洲",
+        targetPinyin = "Fēizhōu",
+        targetTranslation = "Afrika",
+        correctAnswer = "Afrika",
+        audioToSpeak = "非洲",
+        pictureOptions = listOf(
+            PictureOption("u135_s7_p1_opt1_1", "Afrika", "", R.drawable.art_fam_home, true),
+            PictureOption("u135_s7_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u135_s7_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u135_s7_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
+
+    Exercise(
+        id = "u135_s7_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "至",
+        targetPinyin = "zhì",
+        targetTranslation = "hingga, sampai",
+        correctAnswer = "hingga, sampai",
+        audioToSpeak = "至",
+        pictureOptions = listOf(
+            PictureOption("u135_s7_p1_opt2_1", "hingga, sampai", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u135_s7_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u135_s7_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u135_s7_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+        )
+    ),
+
+    Exercise(
+        id = "u135_s7_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u135_s7_p1_m3_1", "非洲", "Fēizhōu", "Afrika"),
+            MatchPairItem("u135_s7_p1_m3_2", "至", "zhì", "hingga, sampai")
+        )
+    ),
+
+    Exercise(
+        id = "u135_s7_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Afrika",
+        sentenceWithBlank = "非洲 (________)",
+        targetHanzi = "非洲",
+        targetPinyin = "Fēizhōu",
+        correctAnswer = "feizhou",
+        keyboardKeys = listOf("f", "e", "i", "z", "h", "o", "u", "a", "n", "g", "s", "t"),
+        audioToSpeak = "非洲"
+    ),
+
+    Exercise(
+        id = "u135_s7_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "hingga, sampai",
+        sentenceWithBlank = "至 (________)",
+        targetHanzi = "至",
+        targetPinyin = "zhì",
+        correctAnswer = "zhi",
+        keyboardKeys = listOf("z", "h", "i", "a", "e", "o", "u", "n", "g", "s", "t", "l"),
+        audioToSpeak = "至"
+    ),
+
+    Exercise(
+        id = "u135_s7_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我想 去 非洲 旅游。",
+        targetPinyin = "Wǒxiǎng qù Fēizhōu lǚyóu.",
+        targetTranslation = "Saya ingin berwisata ke Afrika.",
+        correctAnswer = "Saya ingin berwisata ke Afrika.",
+        audioToSpeak = "我想去非洲旅游。",
+        options = listOf(
+            "Saya ingin berwisata ke Afrika.",
+            "Kita perlu menyusun rencana istirahat yang spesifik.",
+            "Dia buru-buru berdiri.",
+            "Tolong bantu timbang apelnya sebentar."
+        )
+    ),
+
+    Exercise(
+        id = "u135_s7_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "营业 时间 九点 至 六点。",
+        targetPinyin = "Yíngyè shíjiān jiǔdiǎn zhì liùdiǎn.",
+        targetTranslation = "Jam buka pukul sembilan hingga pukul enam.",
+        correctAnswer = "Jam buka pukul sembilan hingga pukul enam.",
+        illustrationRes = 0,
+        audioToSpeak = "营业时间九点至六点。",
+        options = listOf(
+            "Jam buka pukul sembilan hingga pukul enam.",
+            "Dia tersenyum memberiku sebuah hadiah misterius.",
+            "Saya ingin berwisata ke Afrika.",
+            "Di sabana Afrika ada banyak hewan liar."
+        )
+    ),
+
+    Exercise(
+        id = "u135_s7_p1_q8",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Saya ingin berwisata ke Afrika.",
+        targetHanzi = "我想 去 非洲 旅游。",
+        targetPinyin = "Wǒxiǎng qù Fēizhōu lǚyóu.",
+        wordChips = listOf("我想:Wǒxiǎng", "去:qù", "非洲:Fēizhōu", "旅游。:lǚyóu."),
+        correctAnswer = "我想,去,非洲,旅游。",
+        illustrationRes = 0,
+        audioToSpeak = "我想去非洲旅游。"
+    ),
+
+    Exercise(
+        id = "u135_s7_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Susun kalimat berikut",
+        targetTranslation = "Jam buka pukul sembilan hingga pukul enam.",
+        targetHanzi = "营业 时间 九点 至 六点。",
+        targetPinyin = "Yíngyè shíjiān jiǔdiǎn zhì liùdiǎn.",
+        wordChips = listOf("营业:Yíngyè", "时间:shíjiān", "九点:jiǔdiǎn", "至:zhì", "六点。:liùdiǎn."),
+        correctAnswer = "营业,时间,九点,至,六点。",
+        audioToSpeak = "营业时间九点至六点。"
+    )
+)
+
+val bab135Stage7Part2Exercises = listOf(
+    Exercise(
+        id = "u135_s7_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "至",
+        targetPinyin = "zhì",
+        targetTranslation = "hingga, sampai",
+        correctAnswer = "hingga, sampai",
+        audioToSpeak = "至",
+        pictureOptions = listOf(
+            PictureOption("u135_s7_p2_opt1_1", "hingga, sampai", "", R.drawable.art_edu_study, true),
+            PictureOption("u135_s7_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u135_s7_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u135_s7_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
+    ),
+
+    Exercise(
+        id = "u135_s7_p2_q2",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u135_s7_p2_m2_1", "非洲", "Fēizhōu", "Afrika"),
+            MatchPairItem("u135_s7_p2_m2_2", "至", "zhì", "hingga, sampai")
+        )
+    ),
+
+    Exercise(
+        id = "u135_s7_p2_q3",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "hingga, sampai",
+        sentenceWithBlank = "至 (________)",
+        targetHanzi = "至",
+        targetPinyin = "zhì",
+        correctAnswer = "zhi",
+        keyboardKeys = listOf("z", "h", "i", "a", "e", "o", "u", "n", "g", "s", "t", "l"),
+        audioToSpeak = "至"
+    ),
+
+    Exercise(
+        id = "u135_s7_p2_q4",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "非洲 大草原 上有 很多 野生 动物。",
+        targetPinyin = "Fēizhōu dàcǎoyuán shàngyǒu hěnduō yěshēng dòngwù.",
+        targetTranslation = "Di sabana Afrika ada banyak hewan liar.",
+        correctAnswer = "Di sabana Afrika ada banyak hewan liar.",
+        audioToSpeak = "非洲大草原上有很多野生动物。",
+        options = listOf(
+            "Di sabana Afrika ada banyak hewan liar.",
+            "Dia buru-buru berdiri.",
+            "Tolong bantu timbang apelnya sebentar.",
+            "Dompet jatuh ke tanah, dia segera memungutnya."
+        )
+    ),
+
+    Exercise(
+        id = "u135_s7_p2_q5",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "图书馆 周一至 周五 正常 对外 开放。",
+        targetPinyin = "Túshūguǎn zhōuyīzhì zhōuwǔ zhèngcháng duìwài kāifàng.",
+        targetTranslation = "Perpustakaan buka normal dari Senin hingga Jumat.",
+        correctAnswer = "Perpustakaan buka normal dari Senin hingga Jumat.",
+        illustrationRes = 0,
+        audioToSpeak = "图书馆周一至周五正常对外开放。",
+        options = listOf(
+            "Perpustakaan buka normal dari Senin hingga Jumat.",
+            "Saya ingin berwisata ke Afrika.",
+            "Jam buka pukul sembilan hingga pukul enam.",
+            "Di sabana Afrika ada banyak hewan liar."
+        )
+    ),
+
+    Exercise(
+        id = "u135_s7_p2_q6",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Di sabana Afrika ada banyak hewan liar.",
+        targetHanzi = "非洲 大草原 上有 很多 野生 动物。",
+        targetPinyin = "Fēizhōu dàcǎoyuán shàngyǒu hěnduō yěshēng dòngwù.",
+        wordChips = listOf("非洲:Fēizhōu", "大草原:dàcǎoyuán", "上有:shàngyǒu", "很多:hěnduō", "野生:yěshēng", "动物。:dòngwù."),
+        correctAnswer = "非洲,大草原,上有,很多,野生,动物。",
+        illustrationRes = 0,
+        audioToSpeak = "非洲大草原上有很多野生动物。"
+    ),
+
+    Exercise(
+        id = "u135_s7_p2_q7",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Susun kalimat berikut",
+        targetTranslation = "Perpustakaan buka normal dari Senin hingga Jumat.",
+        targetHanzi = "图书馆 周一至 周五 正常 对外 开放。",
+        targetPinyin = "Túshūguǎn zhōuyīzhì zhōuwǔ zhèngcháng duìwài kāifàng.",
+        wordChips = listOf("图书馆:Túshūguǎn", "周一至:zhōuyīzhì", "周五:zhōuwǔ", "正常:zhèngcháng", "对外:duìwài", "开放。:kāifàng."),
+        correctAnswer = "图书馆,周一至,周五,正常,对外,开放。",
+        audioToSpeak = "图书馆周一至周五正常对外开放。"
+    )
+)

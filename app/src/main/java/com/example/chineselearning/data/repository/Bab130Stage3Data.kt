@@ -6,22 +6,21 @@ import com.example.chineselearning.data.model.ExerciseType
 import com.example.chineselearning.data.model.MatchPairItem
 import com.example.chineselearning.data.model.PictureOption
 
-// BAB 130 (New HSK 5) — Stage 3: 强大, 身份, 生存, 收获
 val bab130Stage3Part1Exercises = listOf(
     Exercise(
         id = "u130_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "强大",
-        targetPinyin = "qiángdà",
-        targetTranslation = "kuat / perkasa",
-        correctAnswer = "kuat / perkasa",
-        audioToSpeak = "强大",
+        targetHanzi = "保质期",
+        targetPinyin = "bǎozhìqī",
+        targetTranslation = "masa simpan, kedaluwarsa",
+        correctAnswer = "masa simpan, kedaluwarsa",
+        audioToSpeak = "保质期",
         pictureOptions = listOf(
-            PictureOption("u130_s3_p1_q1_o_1", "kuat / perkasa", "", R.drawable.art_eval_trophy, true),
-            PictureOption("u130_s3_p1_q1_o_2", "sakit", "", R.drawable.art_med_bed_rest, false),
-            PictureOption("u130_s3_p1_q1_o_3", "hujan", "", R.drawable.art_weather_rain, false),
-            PictureOption("u130_s3_p1_q1_o_4", "dingin", "", R.drawable.art_weather_cold, false)
+            PictureOption("u130_s3_p1_opt1_1", "masa simpan, kedaluwarsa", "", R.drawable.art_med_healthy, true),
+            PictureOption("u130_s3_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u130_s3_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u130_s3_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
 
@@ -29,16 +28,16 @@ val bab130Stage3Part1Exercises = listOf(
         id = "u130_s3_p1_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "身份",
-        targetPinyin = "shēnfèn",
-        targetTranslation = "identitas / status",
-        correctAnswer = "identitas / status",
-        audioToSpeak = "身份",
+        targetHanzi = "浓",
+        targetPinyin = "nóng",
+        targetTranslation = "kental, pekat",
+        correctAnswer = "kental, pekat",
+        audioToSpeak = "浓",
         pictureOptions = listOf(
-            PictureOption("u130_s3_p1_q2_o_1", "identitas / status", "", R.drawable.art_tour_passport, true),
-            PictureOption("u130_s3_p1_q2_o_2", "tiket pesawat", "", R.drawable.art_tour_flight_ticket, false),
-            PictureOption("u130_s3_p1_q2_o_3", "koper", "", R.drawable.art_tour_travel, false),
-            PictureOption("u130_s3_p1_q2_o_4", "kamera", "", R.drawable.art_digi_camera, false)
+            PictureOption("u130_s3_p1_opt2_1", "kental, pekat", "", R.drawable.art_fam_home, true),
+            PictureOption("u130_s3_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u130_s3_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u130_s3_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
 
@@ -48,10 +47,9 @@ val bab130Stage3Part1Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u130_s3_p1_q3_1", "强大", "qiángdà", "kuat / perkasa"),
-            MatchPairItem("u130_s3_p1_q3_2", "身份", "shēnfèn", "identitas / status"),
-            MatchPairItem("u130_s3_p1_q3_3", "免疫力", "miǎnyìlì", "daya tahan imun"),
-            MatchPairItem("u130_s3_p1_q3_4", "身份证", "shēnfènzhèng", "kartu identitas")
+            MatchPairItem("u130_s3_p1_m3_1", "保质期", "bǎozhìqī", "masa simpan, kedaluwarsa"),
+            MatchPairItem("u130_s3_p1_m3_2", "浓", "nóng", "kental, pekat"),
+            MatchPairItem("u130_s3_p1_m3_3", "享受", "xiǎngshòu", "menikmati")
         )
     ),
 
@@ -59,98 +57,86 @@ val bab130Stage3Part1Exercises = listOf(
         id = "u130_s3_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "kuat / perkasa",
-        sentenceWithBlank = "强大 (________)",
-        targetHanzi = "强大",
-        targetPinyin = "qiángdà",
-        correctAnswer = "qiangda",
-        keyboardKeys = listOf("q", "i", "a", "n", "g", "d", "e", "o", "u", "b", "h", "j"),
-        audioToSpeak = "强大"
+        targetTranslation = "masa simpan, kedaluwarsa",
+        sentenceWithBlank = "保质期 (________)",
+        targetHanzi = "保质期",
+        targetPinyin = "bǎozhìqī",
+        correctAnswer = "baozhiqi",
+        keyboardKeys = listOf("b", "a", "o", "z", "h", "i", "q", "e", "u", "n", "g", "s"),
+        audioToSpeak = "保质期"
     ),
 
     Exercise(
         id = "u130_s3_p1_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "identitas / status",
-        sentenceWithBlank = "身份 (________)",
-        targetHanzi = "身份",
-        targetPinyin = "shēnfèn",
-        correctAnswer = "shenfen",
-        keyboardKeys = listOf("s", "h", "e", "n", "f", "a", "i", "o", "u", "b", "d", "g"),
-        audioToSpeak = "身份"
+        targetTranslation = "kental, pekat",
+        sentenceWithBlank = "浓 (________)",
+        targetHanzi = "浓",
+        targetPinyin = "nóng",
+        correctAnswer = "nong",
+        keyboardKeys = listOf("n", "o", "g", "a", "e", "i", "u", "h", "s", "t", "l", "m"),
+        audioToSpeak = "浓"
     ),
 
     Exercise(
         id = "u130_s3_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "均衡 营养 与 规律 作息 能 打造 强大 的 免疫 系统",
-        targetPinyin = "Jūnhéng yíngyǎng yǔ guīlǜ zuòxī néng dǎzào qiángdà de miǎnyì xìtǒng",
-        targetTranslation = "Nutrisi seimbang dan pola istirahat teratur membangun sistem imun yang kuat.",
+        targetHanzi = "这杯 茶 太 浓。",
+        targetPinyin = "Zhèbēi chá tài nóng.",
+        targetTranslation = "Teh segelas ini terlalu pekat.",
+        correctAnswer = "Teh segelas ini terlalu pekat.",
+        audioToSpeak = "这杯茶太浓。",
         options = listOf(
-            "Nutrisi seimbang dan pola istirahat teratur membangun sistem imun yang kuat.",
-            "Kerja sama erat dan komunikasi terbuka memperlancar penyelesaian proyek tim.",
-            "Pencahayaan alami dan ventilasi baik membuat ruang belajar sangat nyaman.",
-            "Latihan rutin dan evaluasi berkala meningkatkan kemampuan berbicara asing."
-        ),
-        correctAnswer = "Nutrisi seimbang dan pola istirahat teratur membangun sistem imun yang kuat.",
-        audioToSpeak = "均衡营养与规律作息能打造强大的免疫系统。"
+            "Teh segelas ini terlalu pekat.",
+            "Bernapas dalam-dalam bisa membuatmu merasa rileks.",
+            "Kami menikmati waktu akhir pekan.",
+            "Sebelum membeli susu harus melihat tanggal kedaluwarsa."
+        )
     ),
 
     Exercise(
         id = "u130_s3_p1_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "办理 健身房 会员卡 时 需要 先 核实 本人 身份",
-        targetPinyin = "Bànlǐ jiànshēnfáng huìyuánkǎ shí xūyào xiān héshí běnrén shēnfèn",
-        targetTranslation = "Saat mengurus kartu anggota pusat kebugaran perlu memverifikasi identitas diri lebih dulu.",
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "我们 享受 周末 时光。",
+        targetPinyin = "Wǒmen xiǎngshòu zhōumò shíguāng.",
+        targetTranslation = "Kami menikmati waktu akhir pekan.",
+        correctAnswer = "Kami menikmati waktu akhir pekan.",
+        illustrationRes = 0,
+        audioToSpeak = "我们享受周末时光。",
         options = listOf(
-            "Saat mengurus kartu anggota pusat kebugaran perlu memverifikasi identitas diri lebih dulu.",
-            "Saat memasak sup sayur perlu mencuci seluruh bahan di bawah air mengalir.",
-            "Saat berangkat wisata perlu memeriksa ramalan cuaca kota tujuan.",
-            "Saat masuk ruang konser perlu menonaktifkan suara dering ponsel."
-        ),
-        correctAnswer = "Saat mengurus kartu anggota pusat kebugaran perlu memverifikasi identitas diri lebih dulu.",
-        audioToSpeak = "办理健身房会员卡时需要先核实本人身份。"
+            "Kami menikmati waktu akhir pekan.",
+            "Dia gadis yang tegar.",
+            "Air adalah kebutuhan pokok bertahan hidup.",
+            "Saat menghadapi kesulitan kita harus tetap tegar."
+        )
     ),
 
     Exercise(
         id = "u130_s3_p1_q8",
-        type = ExerciseType.FILL_BLANK,
-        title = "Lengkapi terjemahan",
-        targetHanzi = "这 支 团结 的 团队 拥有 非常 强大 的 执行力",
-        targetPinyin = "Zhè zhī tuánjié de tuánduì yōngyǒu fēicháng qiángdà de zhíxínglì",
-        targetTranslation = "Tim yang kompak ini memiliki daya eksekusi yang sangat kuat.",
-        sentenceWithBlank = "Tim yang kompak ini memiliki daya eksekusi yang sangat ________.",
-        options = listOf("kuat", "pekat", "padat", "hambar"),
-        correctAnswer = "kuat",
-        audioToSpeak = "这支团结的团队拥有非常强大的执行力。"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Teh segelas ini terlalu pekat.",
+        targetHanzi = "这杯 茶 太 浓。",
+        targetPinyin = "Zhèbēi chá tài nóng.",
+        wordChips = listOf("这杯:Zhèbēi", "茶:chá", "太:tài", "浓。:nóng."),
+        correctAnswer = "这杯,茶,太,浓。",
+        illustrationRes = 0,
+        audioToSpeak = "这杯茶太浓。"
     ),
 
     Exercise(
         id = "u130_s3_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Saat naik kereta cepat jangan lupa membawa kartu identitas asli.",
-        targetHanzi = "坐 火车 请 随身 带好 身份证",
-        targetPinyin = "Zuò huǒchē qǐng suíshēn dàihǎo shēnfènzhèng",
-        wordChips = listOf("坐:Zuò", "火车:huǒchē", "请:qǐng", "随身:suíshēn", "带好:dàihǎo", "身份证:shēnfènzhèng"),
-        correctAnswer = "坐,火车,请,随身,带好,身份证",
-        illustrationRes = 0,
-        audioToSpeak = "坐火车请随身带好身份证。"
-    ),
-
-    Exercise(
-        id = "u130_s3_p1_q10",
-        type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Olahraga teratur memberi kita tubuh yang sehat dan hati yang kuat.",
-        targetHanzi = "坚持 锻炼 让 内心 更 强大",
-        targetPinyin = "Jiānchí duànliàn ràng nèixīn gèng qiángdà",
-        wordChips = listOf("坚持:Jiānchí", "锻炼:duànliàn", "让:ràng", "内心:nèixīn", "更:gèng", "强大:qiángdà"),
-        correctAnswer = "坚持,锻炼,让,内心,更,强大",
-        audioToSpeak = "坚持锻炼让内心更强大。"
+        targetTranslation = "Kami menikmati waktu akhir pekan.",
+        targetHanzi = "我们 享受 周末 时光。",
+        targetPinyin = "Wǒmen xiǎngshòu zhōumò shíguāng.",
+        wordChips = listOf("我们:Wǒmen", "享受:xiǎngshòu", "周末:zhōumò", "时光。:shíguāng."),
+        correctAnswer = "我们,享受,周末,时光。",
+        audioToSpeak = "我们享受周末时光。"
     )
 )
 
@@ -159,16 +145,16 @@ val bab130Stage3Part2Exercises = listOf(
         id = "u130_s3_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "生存",
-        targetPinyin = "shēngcún",
-        targetTranslation = "bertahan hidup",
-        correctAnswer = "bertahan hidup",
-        audioToSpeak = "生存",
+        targetHanzi = "浓",
+        targetPinyin = "nóng",
+        targetTranslation = "kental, pekat",
+        correctAnswer = "kental, pekat",
+        audioToSpeak = "浓",
         pictureOptions = listOf(
-            PictureOption("u130_s3_p2_q1_o_1", "bertahan hidup", "", R.drawable.art_nature_bird, true),
-            PictureOption("u130_s3_p2_q1_o_2", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u130_s3_p2_q1_o_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u130_s3_p2_q1_o_4", "sepatu", "", R.drawable.art_cloth_shoes, false)
+            PictureOption("u130_s3_p2_opt1_1", "kental, pekat", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u130_s3_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u130_s3_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u130_s3_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
 
@@ -176,16 +162,16 @@ val bab130Stage3Part2Exercises = listOf(
         id = "u130_s3_p2_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "收获",
-        targetPinyin = "shōuhuò",
-        targetTranslation = "panen / meraih hasil",
-        correctAnswer = "panen / meraih hasil",
-        audioToSpeak = "收获",
+        targetHanzi = "享受",
+        targetPinyin = "xiǎngshòu",
+        targetTranslation = "menikmati",
+        correctAnswer = "menikmati",
+        audioToSpeak = "享受",
         pictureOptions = listOf(
-            PictureOption("u130_s3_p2_q2_o_1", "panen / meraih hasil", "", R.drawable.art_trophy_celebration, true),
-            PictureOption("u130_s3_p2_q2_o_2", "tanda salah", "", R.drawable.art_mod_wrong, false),
-            PictureOption("u130_s3_p2_q2_o_3", "sakit kepala", "", R.drawable.art_med_headache, false),
-            PictureOption("u130_s3_p2_q2_o_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u130_s3_p2_opt2_1", "menikmati", "", R.drawable.art_edu_study, true),
+            PictureOption("u130_s3_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u130_s3_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u130_s3_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
 
@@ -195,10 +181,9 @@ val bab130Stage3Part2Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u130_s3_p2_q3_1", "生存", "shēngcún", "bertahan hidup"),
-            MatchPairItem("u130_s3_p2_q3_2", "收获", "shōuhuò", "panen / meraih hasil"),
-            MatchPairItem("u130_s3_p2_q3_3", "环境", "huánjìng", "lingkungan"),
-            MatchPairItem("u130_s3_p2_q3_4", "健康", "jiànkāng", "kesehatan")
+            MatchPairItem("u130_s3_p2_m3_1", "保质期", "bǎozhìqī", "masa simpan, kedaluwarsa"),
+            MatchPairItem("u130_s3_p2_m3_2", "浓", "nóng", "kental, pekat"),
+            MatchPairItem("u130_s3_p2_m3_3", "享受", "xiǎngshòu", "menikmati")
         )
     ),
 
@@ -206,97 +191,85 @@ val bab130Stage3Part2Exercises = listOf(
         id = "u130_s3_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "bertahan hidup",
-        sentenceWithBlank = "生存 (________)",
-        targetHanzi = "生存",
-        targetPinyin = "shēngcún",
-        correctAnswer = "shengcun",
-        keyboardKeys = listOf("s", "h", "e", "n", "g", "c", "u", "a", "i", "o", "b", "d"),
-        audioToSpeak = "生存"
+        targetTranslation = "kental, pekat",
+        sentenceWithBlank = "浓 (________)",
+        targetHanzi = "浓",
+        targetPinyin = "nóng",
+        correctAnswer = "nong",
+        keyboardKeys = listOf("n", "o", "g", "a", "e", "i", "u", "h", "s", "t", "l", "m"),
+        audioToSpeak = "浓"
     ),
 
     Exercise(
         id = "u130_s3_p2_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "panen / meraih hasil",
-        sentenceWithBlank = "收获 (________)",
-        targetHanzi = "收获",
-        targetPinyin = "shōuhuò",
-        correctAnswer = "shouhuo",
-        keyboardKeys = listOf("s", "h", "o", "u", "a", "e", "i", "b", "d", "g", "j", "l"),
-        audioToSpeak = "收获"
+        targetTranslation = "menikmati",
+        sentenceWithBlank = "享受 (________)",
+        targetHanzi = "享受",
+        targetPinyin = "xiǎngshòu",
+        correctAnswer = "xiangshou",
+        keyboardKeys = listOf("x", "i", "a", "n", "g", "s", "h", "o", "u", "e", "t", "l"),
+        audioToSpeak = "享受"
     ),
 
     Exercise(
         id = "u130_s3_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "清澈 的 水源 与 洁净 的 空气 是 人类 生存 的 基础",
-        targetPinyin = "Qīngchè de shuǐyuán yǔ jiéjìng de kōngqì shì rénlèi shēngcún de jīchǔ",
-        targetTranslation = "Sumber air jernih dan udara bersih adalah dasar bagi manusia untuk bertahan hidup.",
+        targetHanzi = "买 牛奶 前 一定 要看 保质期。",
+        targetPinyin = "Mǎi niúnǎi qián yídìng yàokàn bǎozhìqī.",
+        targetTranslation = "Sebelum membeli susu harus melihat tanggal kedaluwarsa.",
+        correctAnswer = "Sebelum membeli susu harus melihat tanggal kedaluwarsa.",
+        audioToSpeak = "买牛奶前一定要看保质期。",
         options = listOf(
-            "Sumber air jernih dan udara bersih adalah dasar bagi manusia untuk bertahan hidup.",
-            "Perpustakaan modern dan ruang diskusi adalah fasilitas penting di kampus.",
-            "Pelatihan rutin dan disiplin tinggi adalah modal utama atlet berprestasi.",
-            "Komunikasi jujur dan saling percaya adalah landasan persahabatan sejati."
-        ),
-        correctAnswer = "Sumber air jernih dan udara bersih adalah dasar bagi manusia untuk bertahan hidup.",
-        audioToSpeak = "清澈的水源与洁净的空气是人类生存的基础。"
+            "Sebelum membeli susu harus melihat tanggal kedaluwarsa.",
+            "Teh segelas ini terlalu pekat.",
+            "Kami menikmati waktu akhir pekan.",
+            "Akhir pekan minum teh di rumah sungguh nikmat."
+        )
     ),
 
     Exercise(
         id = "u130_s3_p2_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "坚持 科学 健身 半 年 后 我 收获 了 健康 和 自信",
-        targetPinyin = "Jiānchí kēxué jiànshēn bàn nián hòu wǒ shōuhuò le jiànkāng hé zìxìn",
-        targetTranslation = "Setelah tekun berolahraga secara ilmiah setengah tahun, saya meraih kesehatan dan rasa percaya diri.",
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "周末 在家 喝茶 真 是 享受。",
+        targetPinyin = "Zhōumò zàijiā hēchá zhēn shì xiǎngshòu.",
+        targetTranslation = "Akhir pekan minum teh di rumah sungguh nikmat.",
+        correctAnswer = "Akhir pekan minum teh di rumah sungguh nikmat.",
+        illustrationRes = 0,
+        audioToSpeak = "周末在家喝茶真是享受。",
         options = listOf(
-            "Setelah tekun berolahraga secara ilmiah setengah tahun, saya meraih kesehatan dan rasa percaya diri.",
-            "Setelah menempuh perjalanan kereta delapan jam, kami tiba di kota pegunungan.",
-            "Setelah membersihkan rumah bersama keluarga, seluruh ruangan tampak rapi dan terang.",
-            "Setelah menyimak seminar gizi nasional, kami mulai mengurangi gula dalam minuman."
-        ),
-        correctAnswer = "Setelah tekun berolahraga secara ilmiah setengah tahun, saya meraih kesehatan dan rasa percaya diri.",
-        audioToSpeak = "坚持科学健身半年后我收获了健康和自信。"
+            "Akhir pekan minum teh di rumah sungguh nikmat.",
+            "Air adalah kebutuhan pokok bertahan hidup.",
+            "Saat menghadapi kesulitan kita harus tetap tegar.",
+            "Kekuatan tim ini sangat besar."
+        )
     ),
 
     Exercise(
         id = "u130_s3_p2_q8",
-        type = ExerciseType.FILL_BLANK,
-        title = "Lengkapi terjemahan",
-        targetHanzi = "参加 这 次 户外 徒步 活动 让 大家 收获 颇丰",
-        targetPinyin = "Cānjiā zhè cì hùwài túbù huódòng ràng dàjiā shōuhuò pōfēng",
-        targetTranslation = "Mengikuti kegiatan lintas alam luar ruang ini membuat semua meraih banyak manfaat.",
-        sentenceWithBlank = "Mengikuti kegiatan lintas alam luar ruang ini membuat semua ________ banyak manfaat.",
-        options = listOf("meraih", "memeras", "mencerna", "mengelola"),
-        correctAnswer = "meraih",
-        audioToSpeak = "参加这次户外徒步活动让大家收获颇丰。"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Sebelum membeli susu harus melihat tanggal kedaluwarsa.",
+        targetHanzi = "买 牛奶 前 一定 要看 保质期。",
+        targetPinyin = "Mǎi niúnǎi qián yídìng yàokàn bǎozhìqī.",
+        wordChips = listOf("买:Mǎi", "牛奶:niúnǎi", "前:qián", "一定:yídìng", "要看:yàokàn", "保质期。:bǎozhìqī."),
+        correctAnswer = "买,牛奶,前,一定,要看,保质期。",
+        illustrationRes = 0,
+        audioToSpeak = "买牛奶前一定要看保质期。"
     ),
 
     Exercise(
         id = "u130_s3_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Melindungi hutan berarti menjaga ruang hidup berbagai satwa liar.",
-        targetHanzi = "保护 森林 就是 保护 生存 环境",
-        targetPinyin = "Bǎohù sēnlín jiùshì bǎohù shēngcún huánjìng",
-        wordChips = listOf("保护:Bǎohù", "森林:sēnlín", "就是:jiùshì", "保护:bǎohù", "生存:shēngcún", "环境:huánjìng"),
-        correctAnswer = "保护,森林,就是,保护,生存,环境",
-        illustrationRes = 0,
-        audioToSpeak = "保护森林就是保护生存环境。"
-    ),
-
-    Exercise(
-        id = "u130_s3_p2_q10",
-        type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Usaha keras selama satu semester membuahkan hasil yang membanggakan.",
-        targetHanzi = "辛勤 付出 带来 满满 收获",
-        targetPinyin = "Xīnqín fùchū dàilái mǎnmǎn shōuhuò",
-        wordChips = listOf("辛勤:Xīnqín", "付出:fùchū", "带来:dàilái", "满满:mǎnmǎn", "收获:shōuhuò"),
-        correctAnswer = "辛勤,付出,带来,满满,收获",
-        audioToSpeak = "辛勤付出带来满满收获。"
+        targetTranslation = "Akhir pekan minum teh di rumah sungguh nikmat.",
+        targetHanzi = "周末 在家 喝茶 真 是 享受。",
+        targetPinyin = "Zhōumò zàijiā hēchá zhēn shì xiǎngshòu.",
+        wordChips = listOf("周末:Zhōumò", "在家:zàijiā", "喝茶:hēchá", "真:zhēn", "是:shì", "享受。:xiǎngshòu."),
+        correctAnswer = "周末,在家,喝茶,真,是,享受。",
+        audioToSpeak = "周末在家喝茶真是享受。"
     )
 )

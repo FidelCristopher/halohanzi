@@ -6,22 +6,21 @@ import com.example.chineselearning.data.model.ExerciseType
 import com.example.chineselearning.data.model.MatchPairItem
 import com.example.chineselearning.data.model.PictureOption
 
-// BAB 129 (New HSK 5) — Stage 5: 展示, 诊断, 治, 治疗
 val bab129Stage5Part1Exercises = listOf(
     Exercise(
         id = "u129_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "展示",
-        targetPinyin = "zhǎnshì",
-        targetTranslation = "menampilkan / memamerkan",
-        correctAnswer = "menampilkan / memamerkan",
-        audioToSpeak = "展示",
+        targetHanzi = "握手",
+        targetPinyin = "wòshǒu",
+        targetTranslation = "berjabat tangan",
+        correctAnswer = "berjabat tangan",
+        audioToSpeak = "握手",
         pictureOptions = listOf(
-            PictureOption("u129_s5_p1_q1_o_1", "menampilkan / memamerkan", "", R.drawable.art_hobby_painting, true),
-            PictureOption("u129_s5_p1_q1_o_2", "tidur", "", R.drawable.art_action_sleep, false),
-            PictureOption("u129_s5_p1_q1_o_3", "makan", "", R.drawable.art_action_eat, false),
-            PictureOption("u129_s5_p1_q1_o_4", "minum", "", R.drawable.art_action_drink, false)
+            PictureOption("u129_s5_p1_opt1_1", "berjabat tangan", "", R.drawable.art_digi_internet, true),
+            PictureOption("u129_s5_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u129_s5_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u129_s5_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
 
@@ -29,16 +28,16 @@ val bab129Stage5Part1Exercises = listOf(
         id = "u129_s5_p1_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "诊断",
-        targetPinyin = "zhěnduàn",
-        targetTranslation = "mendiagnosis",
-        correctAnswer = "mendiagnosis",
-        audioToSpeak = "诊断",
+        targetHanzi = "手段",
+        targetPinyin = "shǒuduàn",
+        targetTranslation = "cara, metode",
+        correctAnswer = "cara, metode",
+        audioToSpeak = "手段",
         pictureOptions = listOf(
-            PictureOption("u129_s5_p1_q2_o_1", "mendiagnosis", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u129_s5_p1_q2_o_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u129_s5_p1_q2_o_3", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u129_s5_p1_q2_o_4", "kereta", "", R.drawable.art_trans_train, false)
+            PictureOption("u129_s5_p1_opt2_1", "cara, metode", "", R.drawable.art_digi_camera, true),
+            PictureOption("u129_s5_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u129_s5_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u129_s5_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
 
@@ -48,10 +47,9 @@ val bab129Stage5Part1Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u129_s5_p1_q3_1", "展示", "zhǎnshì", "menampilkan / memamerkan"),
-            MatchPairItem("u129_s5_p1_q3_2", "诊断", "zhěnduàn", "mendiagnosis"),
-            MatchPairItem("u129_s5_p1_q3_3", "成果", "chéngguǒ", "hasil karya"),
-            MatchPairItem("u129_s5_p1_q3_4", "准确", "zhǔnquè", "akurat")
+            MatchPairItem("u129_s5_p1_m3_1", "握手", "wòshǒu", "berjabat tangan"),
+            MatchPairItem("u129_s5_p1_m3_2", "手段", "shǒuduàn", "cara, metode"),
+            MatchPairItem("u129_s5_p1_m3_3", "二手", "èrshǒu", "bekas, tangan kedua")
         )
     ),
 
@@ -59,98 +57,86 @@ val bab129Stage5Part1Exercises = listOf(
         id = "u129_s5_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "menampilkan / memamerkan",
-        sentenceWithBlank = "展示 (________)",
-        targetHanzi = "展示",
-        targetPinyin = "zhǎnshì",
-        correctAnswer = "zhanshi",
-        keyboardKeys = listOf("z", "h", "a", "n", "s", "i", "e", "o", "u", "b", "d", "g"),
-        audioToSpeak = "展示"
+        targetTranslation = "berjabat tangan",
+        sentenceWithBlank = "握手 (________)",
+        targetHanzi = "握手",
+        targetPinyin = "wòshǒu",
+        correctAnswer = "woshou",
+        keyboardKeys = listOf("w", "o", "s", "h", "u", "a", "e", "i", "n", "g", "t", "l"),
+        audioToSpeak = "握手"
     ),
 
     Exercise(
         id = "u129_s5_p1_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "mendiagnosis",
-        sentenceWithBlank = "诊断 (________)",
-        targetHanzi = "诊断",
-        targetPinyin = "zhěnduàn",
-        correctAnswer = "zhenduan",
-        keyboardKeys = listOf("z", "h", "e", "n", "d", "u", "a", "i", "o", "b", "g", "j"),
-        audioToSpeak = "诊断"
+        targetTranslation = "cara, metode",
+        sentenceWithBlank = "手段 (________)",
+        targetHanzi = "手段",
+        targetPinyin = "shǒuduàn",
+        correctAnswer = "shouduan",
+        keyboardKeys = listOf("s", "h", "o", "u", "d", "a", "n", "e", "i", "g", "t", "l"),
+        audioToSpeak = "手段"
     ),
 
     Exercise(
         id = "u129_s5_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "博览会 集中 展示 了 全球 最新 的 智能 医疗 成果",
-        targetPinyin = "Bólǎnhuì jízhōng zhǎnshì le quánqiú zuìxīn de zhìnéng yīliáo chéngguǒ",
-        targetTranslation = "Pameran ini secara terpusat menampilkan capaian medis pintar terbaru dunia.",
+        targetHanzi = "两人 微笑 着 握手。",
+        targetPinyin = "Liǎngrén wēixiào zhe wòshǒu.",
+        targetTranslation = "Keduanya berjabat tangan sambil tersenyum.",
+        correctAnswer = "Keduanya berjabat tangan sambil tersenyum.",
+        audioToSpeak = "两人微笑着握手。",
         options = listOf(
-            "Pameran ini secara terpusat menampilkan capaian medis pintar terbaru dunia.",
-            "Seminar ini membahas strategi pengelolaan waktu belajar bagi pelajar mandiri.",
-            "Kompetisi ini mempertemukan tim olahraga terbaik dari berbagai universitas.",
-            "Festival ini merayakan keragaman seni musik dan kuliner tradisional daerah."
-        ),
-        correctAnswer = "Pameran ini secara terpusat menampilkan capaian medis pintar terbaru dunia.",
-        audioToSpeak = "博览会集中展示了全球最新的智能医疗成果。"
+            "Keduanya berjabat tangan sambil tersenyum.",
+            "Saat membeli obat harus melihat tanggal produksi dengan jelas.",
+            "Operasinya sangat berhasil.",
+            "Dokter memakai sarung tangan."
+        )
     ),
 
     Exercise(
         id = "u129_s5_p1_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "医生 结合 化验 结果 迅速 做出 了 准确 的 诊断",
-        targetPinyin = "Yīshēng jiéhé huàyàn jiéguǒ xùnsù zuòchū le zhǔnquè de zhěnduàn",
-        targetTranslation = "Dokter menggabungkan hasil laboratorium dan segera membuat diagnosis yang akurat.",
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "我 买了 二手 自行车。",
+        targetPinyin = "Wǒ mǎile èrshǒu zìxíngchē.",
+        targetTranslation = "Saya membeli sepeda bekas.",
+        correctAnswer = "Saya membeli sepeda bekas.",
+        illustrationRes = 0,
+        audioToSpeak = "我买了二手自行车。",
         options = listOf(
-            "Dokter menggabungkan hasil laboratorium dan segera membuat diagnosis yang akurat.",
-            "Arsitek menggabungkan unsur kayu dan kaca dalam desain ruang baca rumah.",
-            "Koki menggabungkan rempah lokal dan sayuran segar dalam sup andalannya.",
-            "Guru menggabungkan permainan kosakata dan latihan audio di kelas Mandarin."
-        ),
-        correctAnswer = "Dokter menggabungkan hasil laboratorium dan segera membuat diagnosis yang akurat.",
-        audioToSpeak = "医生结合化验结果迅速做出了准确的诊断。"
+            "Saya membeli sepeda bekas.",
+            "Menyelesaikan masalah harus memakai cara yang wajar.",
+            "Membeli buku bekas di internet sangat hemat.",
+            "Rambut saya basah."
+        )
     ),
 
     Exercise(
         id = "u129_s5_p1_q8",
-        type = ExerciseType.FILL_BLANK,
-        title = "Lengkapi terjemahan",
-        targetHanzi = "早期 精准 诊断 对 许多 疾病 的 康复 至 关 重要",
-        targetPinyin = "Zǎoqī jīngzhǔn zhěnduàn duì xǔduō jíbìng de kāngfù zhì guān zhòngyào",
-        targetTranslation = "Diagnosis dini yang tepat sangat menentukan pemulihan berbagai penyakit.",
-        sentenceWithBlank = "________ dini yang tepat sangat menentukan pemulihan berbagai penyakit.",
-        options = listOf("Diagnosis", "Sarung tangan", "Prosedur", "Barang bekas"),
-        correctAnswer = "Diagnosis",
-        audioToSpeak = "早期精准诊断对许多疾病的康复至关重要。"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Keduanya berjabat tangan sambil tersenyum.",
+        targetHanzi = "两人 微笑 着 握手。",
+        targetPinyin = "Liǎngrén wēixiào zhe wòshǒu.",
+        wordChips = listOf("两人:Liǎngrén", "微笑:wēixiào", "着:zhe", "握手。:wòshǒu."),
+        correctAnswer = "两人,微笑,着,握手。",
+        illustrationRes = 0,
+        audioToSpeak = "两人微笑着握手。"
     ),
 
     Exercise(
         id = "u129_s5_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Pameran kesehatan ini menampilkan berbagai alat pengukur detak jantung modern.",
-        targetHanzi = "展台 展示 了 新型 健康 仪器",
-        targetPinyin = "Zhǎntái zhǎnshì le xīnxíng jiànkāng yíqì",
-        wordChips = listOf("展台:Zhǎntái", "展示:zhǎnshì", "了:le", "新型:xīnxíng", "健康:jiànkāng", "仪器:yíqì"),
-        correctAnswer = "展台,展示,了,新型,健康,仪器",
-        illustrationRes = 0,
-        audioToSpeak = "展台展示了新型健康仪器。"
-    ),
-
-    Exercise(
-        id = "u129_s5_p1_q10",
-        type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Hasil diagnosis dokter menunjukkan kondisinya hanya butuh istirahat cukup.",
-        targetHanzi = "医生 诊断 他 只是 轻微 感冒",
-        targetPinyin = "Yīshēng zhěnduàn tā zhǐshì qīngwēi gǎnmào",
-        wordChips = listOf("医生:Yīshēng", "诊断:zhěnduàn", "他:tā", "只是:zhǐshì", "轻微:qīngwēi", "感冒:gǎnmào"),
-        correctAnswer = "医生,诊断,他,只是,轻微,感冒",
-        audioToSpeak = "医生诊断他只是轻微感冒。"
+        targetTranslation = "Saya membeli sepeda bekas.",
+        targetHanzi = "我 买了 二手 自行车。",
+        targetPinyin = "Wǒ mǎile èrshǒu zìxíngchē.",
+        wordChips = listOf("我:Wǒ", "买了:mǎile", "二手:èrshǒu", "自行车。:zìxíngchē."),
+        correctAnswer = "我,买了,二手,自行车。",
+        audioToSpeak = "我买了二手自行车。"
     )
 )
 
@@ -159,16 +145,16 @@ val bab129Stage5Part2Exercises = listOf(
         id = "u129_s5_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "治",
-        targetPinyin = "zhì",
-        targetTranslation = "mengobati / menyembuhkan",
-        correctAnswer = "mengobati / menyembuhkan",
-        audioToSpeak = "治",
+        targetHanzi = "手段",
+        targetPinyin = "shǒuduàn",
+        targetTranslation = "cara, metode",
+        correctAnswer = "cara, metode",
+        audioToSpeak = "手段",
         pictureOptions = listOf(
-            PictureOption("u129_s5_p2_q1_o_1", "mengobati / menyembuhkan", "", R.drawable.art_med_healthy, true),
-            PictureOption("u129_s5_p2_q1_o_2", "hujan", "", R.drawable.art_weather_rain, false),
-            PictureOption("u129_s5_p2_q1_o_3", "salju", "", R.drawable.art_weather_snow, false),
-            PictureOption("u129_s5_p2_q1_o_4", "dingin", "", R.drawable.art_weather_cold, false)
+            PictureOption("u129_s5_p2_opt1_1", "cara, metode", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u129_s5_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u129_s5_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u129_s5_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
 
@@ -176,16 +162,16 @@ val bab129Stage5Part2Exercises = listOf(
         id = "u129_s5_p2_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "治疗",
-        targetPinyin = "zhìliáo",
-        targetTranslation = "pengobatan medis",
-        correctAnswer = "pengobatan medis",
-        audioToSpeak = "治疗",
+        targetHanzi = "二手",
+        targetPinyin = "èrshǒu",
+        targetTranslation = "bekas, tangan kedua",
+        correctAnswer = "bekas, tangan kedua",
+        audioToSpeak = "二手",
         pictureOptions = listOf(
-            PictureOption("u129_s5_p2_q2_o_1", "pengobatan medis", "", R.drawable.art_med_bed_rest, true),
-            PictureOption("u129_s5_p2_q2_o_2", "sekolah", "", R.drawable.art_edu_school, false),
-            PictureOption("u129_s5_p2_q2_o_3", "restoran", "", R.drawable.art_food_restaurant, false),
-            PictureOption("u129_s5_p2_q2_o_4", "hotel", "", R.drawable.art_tour_hotel, false)
+            PictureOption("u129_s5_p2_opt2_1", "bekas, tangan kedua", "", R.drawable.art_etq_bow, true),
+            PictureOption("u129_s5_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u129_s5_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u129_s5_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
 
@@ -195,10 +181,9 @@ val bab129Stage5Part2Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u129_s5_p2_q3_1", "治", "zhì", "mengobati / menyembuhkan"),
-            MatchPairItem("u129_s5_p2_q3_2", "治疗", "zhìliáo", "pengobatan medis"),
-            MatchPairItem("u129_s5_p2_q3_3", "治好", "zhìhǎo", "sembuh tuntas"),
-            MatchPairItem("u129_s5_p2_q3_4", "方案", "fāng'àn", "rencana terapi")
+            MatchPairItem("u129_s5_p2_m3_1", "握手", "wòshǒu", "berjabat tangan"),
+            MatchPairItem("u129_s5_p2_m3_2", "手段", "shǒuduàn", "cara, metode"),
+            MatchPairItem("u129_s5_p2_m3_3", "二手", "èrshǒu", "bekas, tangan kedua")
         )
     ),
 
@@ -206,97 +191,85 @@ val bab129Stage5Part2Exercises = listOf(
         id = "u129_s5_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "mengobati / menyembuhkan",
-        sentenceWithBlank = "治 (________)",
-        targetHanzi = "治",
-        targetPinyin = "zhì",
-        correctAnswer = "zhi",
-        keyboardKeys = listOf("z", "h", "i", "a", "e", "o", "u", "b", "d", "g", "j", "l"),
-        audioToSpeak = "治"
+        targetTranslation = "cara, metode",
+        sentenceWithBlank = "手段 (________)",
+        targetHanzi = "手段",
+        targetPinyin = "shǒuduàn",
+        correctAnswer = "shouduan",
+        keyboardKeys = listOf("s", "h", "o", "u", "d", "a", "n", "e", "i", "g", "t", "l"),
+        audioToSpeak = "手段"
     ),
 
     Exercise(
         id = "u129_s5_p2_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "pengobatan medis",
-        sentenceWithBlank = "治疗 (________)",
-        targetHanzi = "治疗",
-        targetPinyin = "zhìliáo",
-        correctAnswer = "zhiliao",
-        keyboardKeys = listOf("z", "h", "i", "l", "a", "o", "e", "u", "b", "d", "g", "j"),
-        audioToSpeak = "治疗"
+        targetTranslation = "bekas, tangan kedua",
+        sentenceWithBlank = "二手 (________)",
+        targetHanzi = "二手",
+        targetPinyin = "èrshǒu",
+        correctAnswer = "ershou",
+        keyboardKeys = listOf("e", "r", "s", "h", "o", "u", "a", "i", "n", "g", "t", "l"),
+        audioToSpeak = "二手"
     ),
 
     Exercise(
         id = "u129_s5_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "这 位 老 中医 医术 高明 治 好 了 许多 疑难 杂症",
-        targetPinyin = "Zhè wèi lǎo Zhōngyī yīshù gāomíng zhì hǎo le xǔduō yínán zázhèng",
-        targetTranslation = "Tabib senior pengobatan tradisional ini sangat ahli dan menyembuhkan banyak penyakit sulit.",
+        targetHanzi = "解决 问题 要用 合理 的 手段。",
+        targetPinyin = "Jiějué wèntí yàoyòng hélǐ de shǒuduàn.",
+        targetTranslation = "Menyelesaikan masalah harus memakai cara yang wajar.",
+        correctAnswer = "Menyelesaikan masalah harus memakai cara yang wajar.",
+        audioToSpeak = "解决问题要用合理的手段。",
         options = listOf(
-            "Tabib senior pengobatan tradisional ini sangat ahli dan menyembuhkan banyak penyakit sulit.",
-            "Pelatih renang ini sangat berpengalaman dan membimbing banyak juara nasional.",
-            "Koki senior ini sangat telaten dan menciptakan banyak hidangan khas baru.",
-            "Guru bahasa ini sangat sabar dan membantu banyak pemula lancar berbicara."
-        ),
-        correctAnswer = "Tabib senior pengobatan tradisional ini sangat ahli dan menyembuhkan banyak penyakit sulit.",
-        audioToSpeak = "这位老中医医术高明治好了许多疑难杂症。"
+            "Menyelesaikan masalah harus memakai cara yang wajar.",
+            "Operasinya sangat berhasil.",
+            "Dokter memakai sarung tangan.",
+            "Kami sedang mengurus prosedur keluar rumah sakit."
+        )
     ),
 
     Exercise(
         id = "u129_s5_p2_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "只要 积极 配合 医生 的 治疗 方案 很快 就 会 痊愈",
-        targetPinyin = "Zhǐyào jījí pèihé yīshēng de zhìliáo fāng'àn hěnkuài jiù huì quányù",
-        targetTranslation = "Asalkan aktif bekerja sama dengan rencana pengobatan dokter, sebentar lagi pasti sembuh.",
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "在 网上 买 二手 书很 划算。",
+        targetPinyin = "Zài wǎngshàng mǎi èrshǒu shūhěn huásuàn.",
+        targetTranslation = "Membeli buku bekas di internet sangat hemat.",
+        correctAnswer = "Membeli buku bekas di internet sangat hemat.",
+        illustrationRes = 0,
+        audioToSpeak = "在网上买二手书很划算。",
         options = listOf(
-            "Asalkan aktif bekerja sama dengan rencana pengobatan dokter, sebentar lagi pasti sembuh.",
-            "Asalkan rutin berlatih berbicara setiap hari, sebentar lagi pasti lancar berbahasa.",
-            "Asalkan berangkat tiga puluh menit lebih awal, kita pasti tiba sebelum acara mulai.",
-            "Asalkan menyiapkan payung sejak pagi, kita tidak akan kehujanan saat pulang."
-        ),
-        correctAnswer = "Asalkan aktif bekerja sama dengan rencana pengobatan dokter, sebentar lagi pasti sembuh.",
-        audioToSpeak = "只要积极配合医生的治疗方案很快就会痊愈。"
+            "Membeli buku bekas di internet sangat hemat.",
+            "Menyelesaikan masalah harus memakai cara yang wajar.",
+            "Rambut saya basah.",
+            "Talinya tiba-tiba putus."
+        )
     ),
 
     Exercise(
         id = "u129_s5_p2_q8",
-        type = ExerciseType.FILL_BLANK,
-        title = "Lengkapi terjemahan",
-        targetHanzi = "经过 一 个 月 的 康复 治疗 他 的 膝盖 完全 恢复 了",
-        targetPinyin = "Jīngguò yí gè yuè de kāngfù zhìliáo tā de xīgài wánquán huīfù le",
-        targetTranslation = "Setelah satu bulan pengobatan pemulihan, lututnya pulih sepenuhnya.",
-        sentenceWithBlank = "Setelah satu bulan ________ pemulihan, lututnya pulih sepenuhnya.",
-        options = listOf("pengobatan", "pameran", "prosedur", "ancaman"),
-        correctAnswer = "pengobatan",
-        audioToSpeak = "经过一个月的康复治疗他的膝盖完全恢复了。"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Menyelesaikan masalah harus memakai cara yang wajar.",
+        targetHanzi = "解决 问题 要用 合理 的 手段。",
+        targetPinyin = "Jiějué wèntí yàoyòng hélǐ de shǒuduàn.",
+        wordChips = listOf("解决:Jiějué", "问题:wèntí", "要用:yàoyòng", "合理:hélǐ", "的:de", "手段。:shǒuduàn."),
+        correctAnswer = "解决,问题,要用,合理,的,手段。",
+        illustrationRes = 0,
+        audioToSpeak = "解决问题要用合理的手段。"
     ),
 
     Exercise(
         id = "u129_s5_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Penyakit ringan seperti flu lebih baik diobati sejak gejala awal muncul.",
-        targetHanzi = "小病 早 发现 早 治 更 安心",
-        targetPinyin = "Xiǎobìng zǎo fāxiàn zǎo zhì gèng ānxīn",
-        wordChips = listOf("小病:Xiǎobìng", "早:zǎo", "发现:fāxiàn", "早:zǎo", "治:zhì", "更:gèng", "安心:ānxīn"),
-        correctAnswer = "小病,早,发现,早,治,更,安心",
-        illustrationRes = 0,
-        audioToSpeak = "小病早发现早治更安心。"
-    ),
-
-    Exercise(
-        id = "u129_s5_p2_q10",
-        type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Dokter menyusun rencana pengobatan yang paling sesuai untuk pasien.",
-        targetHanzi = "医生 制定 了 科学 治疗 方案",
-        targetPinyin = "Yīshēng zhìdìng le kēxué zhìliáo fāng'àn",
-        wordChips = listOf("医生:Yīshēng", "制定:zhìdìng", "了:le", "科学:kēxué", "治疗:zhìliáo", "方案:fāng'àn"),
-        correctAnswer = "医生,制定,了,科学,治疗,方案",
-        audioToSpeak = "医生制定了科学治疗方案。"
+        targetTranslation = "Membeli buku bekas di internet sangat hemat.",
+        targetHanzi = "在 网上 买 二手 书很 划算。",
+        targetPinyin = "Zài wǎngshàng mǎi èrshǒu shūhěn huásuàn.",
+        wordChips = listOf("在:Zài", "网上:wǎngshàng", "买:mǎi", "二手:èrshǒu", "书很:shūhěn", "划算。:huásuàn."),
+        correctAnswer = "在,网上,买,二手,书很,划算。",
+        audioToSpeak = "在网上买二手书很划算。"
     )
 )

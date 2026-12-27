@@ -6,22 +6,21 @@ import com.example.chineselearning.data.model.ExerciseType
 import com.example.chineselearning.data.model.MatchPairItem
 import com.example.chineselearning.data.model.PictureOption
 
-// BAB 122 (New HSK 5) — Stage 3: 省份, 售价, 挑选, 物价
 val bab122Stage3Part1Exercises = listOf(
     Exercise(
         id = "u122_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "省份",
-        targetPinyin = "shěngfèn",
-        targetTranslation = "provinsi",
-        correctAnswer = "provinsi",
-        audioToSpeak = "省份",
+        targetHanzi = "物价",
+        targetPinyin = "wùjià",
+        targetTranslation = "Harga barang",
+        correctAnswer = "Harga barang",
+        audioToSpeak = "物价",
         pictureOptions = listOf(
-            PictureOption("u122_s3_p1_q1_o_1", "provinsi", "", R.drawable.art_tour_airport, true),
-            PictureOption("u122_s3_p1_q1_o_2", "kamar tidur", "", R.drawable.art_fam_room, false),
-            PictureOption("u122_s3_p1_q1_o_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u122_s3_p1_q1_o_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u122_s3_p1_opt1_1", "Harga barang", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u122_s3_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u122_s3_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u122_s3_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
 
@@ -31,14 +30,14 @@ val bab122Stage3Part1Exercises = listOf(
         title = "Pilih gambar yang benar",
         targetHanzi = "售价",
         targetPinyin = "shòujià",
-        targetTranslation = "harga jual",
-        correctAnswer = "harga jual",
+        targetTranslation = "Harga jual",
+        correctAnswer = "Harga jual",
         audioToSpeak = "售价",
         pictureOptions = listOf(
-            PictureOption("u122_s3_p1_q2_o_1", "harga jual", "", R.drawable.art_yuan_currency, true),
-            PictureOption("u122_s3_p1_q2_o_2", "buku catatan", "", R.drawable.art_edu_notebook, false),
-            PictureOption("u122_s3_p1_q2_o_3", "pena", "", R.drawable.art_edu_pen_pencil, false),
-            PictureOption("u122_s3_p1_q2_o_4", "sepatu", "", R.drawable.art_cloth_shoes, false)
+            PictureOption("u122_s3_p1_opt2_1", "Harga jual", "", R.drawable.art_etq_bow, true),
+            PictureOption("u122_s3_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u122_s3_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u122_s3_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
 
@@ -48,10 +47,9 @@ val bab122Stage3Part1Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u122_s3_p1_q3_1", "省份", "shěngfèn", "provinsi"),
-            MatchPairItem("u122_s3_p1_q3_2", "售价", "shòujià", "harga jual"),
-            MatchPairItem("u122_s3_p1_q3_3", "特产", "tèchǎn", "produk khas daerah"),
-            MatchPairItem("u122_s3_p1_q3_4", "标明", "biāomíng", "mencantumkan jelas")
+            MatchPairItem("u122_s3_p1_m3_1", "物价", "wùjià", "Harga barang"),
+            MatchPairItem("u122_s3_p1_m3_2", "售价", "shòujià", "Harga jual"),
+            MatchPairItem("u122_s3_p1_m3_3", "涨价", "zhǎngjià", "Naik harga")
         )
     ),
 
@@ -59,25 +57,25 @@ val bab122Stage3Part1Exercises = listOf(
         id = "u122_s3_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "provinsi",
-        sentenceWithBlank = "省份 (________)",
-        targetHanzi = "省份",
-        targetPinyin = "shěngfèn",
-        correctAnswer = "shengfen",
-        keyboardKeys = listOf("s", "h", "e", "n", "g", "f", "a", "i", "o", "u", "b", "d"),
-        audioToSpeak = "省份"
+        targetTranslation = "Harga barang",
+        sentenceWithBlank = "物价 (________)",
+        targetHanzi = "物价",
+        targetPinyin = "wùjià",
+        correctAnswer = "wujia",
+        keyboardKeys = listOf("w", "u", "j", "i", "a", "e", "o", "n", "g", "h", "s", "t"),
+        audioToSpeak = "物价"
     ),
 
     Exercise(
         id = "u122_s3_p1_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "harga jual",
+        targetTranslation = "Harga jual",
         sentenceWithBlank = "售价 (________)",
         targetHanzi = "售价",
         targetPinyin = "shòujià",
         correctAnswer = "shoujia",
-        keyboardKeys = listOf("s", "h", "o", "u", "j", "i", "a", "e", "b", "d", "g", "l"),
+        keyboardKeys = listOf("s", "h", "o", "u", "j", "i", "a", "e", "n", "g", "t", "l"),
         audioToSpeak = "售价"
     ),
 
@@ -85,72 +83,60 @@ val bab122Stage3Part1Exercises = listOf(
         id = "u122_s3_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "中国 不同 省份 都 有 各自 独特 的 美食 与 风俗",
-        targetPinyin = "Zhōngguó bùtóng shěngfèn dōu yǒu gèzì dútè de měishí yǔ fēngsú",
-        targetTranslation = "Berbagai provinsi di Tiongkok masing-masing memiliki kuliner dan adat istiadat yang unik.",
+        targetHanzi = "这里 物价 不 算 高。",
+        targetPinyin = "Zhèlǐ wùjià bú suàn gāo.",
+        targetTranslation = "Harga barang di sini tidak terlalu tinggi.",
+        correctAnswer = "Harga barang di sini tidak terlalu tinggi.",
+        audioToSpeak = "这里物价不算高。",
         options = listOf(
-            "Berbagai provinsi di Tiongkok masing-masing memiliki kuliner dan adat istiadat yang unik.",
-            "Berbagai jurusan di universitas masing-masing memiliki program magang unggulan.",
-            "Berbagai cabang restoran ini masing-masing memiliki menu hidangan penutup spesial.",
-            "Berbagai taman di kota ini masing-masing memiliki jalur lari yang nyaman."
-        ),
-        correctAnswer = "Berbagai provinsi di Tiongkok masing-masing memiliki kuliner dan adat istiadat yang unik.",
-        audioToSpeak = "中国不同省份都有各自独特的美食与风俗。"
+            "Harga barang di sini tidak terlalu tinggi.",
+            "Barang dagangan di toko tersusun sangat rapi.",
+            "Tahun ini kopi naik harga lagi.",
+            "Harga jual baju ini adalah dua ratus yuan."
+        )
     ),
 
     Exercise(
         id = "u122_s3_p1_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "商店 里 每 件 商品 都 清楚 标明 了 售价",
-        targetPinyin = "Shāngdiàn lǐ měi jiàn shāngpǐn dōu qīngchu biāomíng le shòujià",
-        targetTranslation = "Setiap produk di dalam toko mencantumkan harga jual dengan jelas.",
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "今年 咖啡 又 涨价 了。",
+        targetPinyin = "Jīnnián kāfēi yòu zhǎngjià le.",
+        targetTranslation = "Tahun ini kopi naik harga lagi.",
+        correctAnswer = "Tahun ini kopi naik harga lagi.",
+        illustrationRes = 0,
+        audioToSpeak = "今年咖啡又涨价了。",
         options = listOf(
-            "Setiap produk di dalam toko mencantumkan harga jual dengan jelas.",
-            "Setiap buku di dalam rak disusun berdasarkan urutan abjad judul.",
-            "Setiap kamar di dalam hotel dilengkapi pemandangan taman yang asri.",
-            "Setiap penumpang di dalam pesawat wajib menyimpan koper di kompartemen atas."
-        ),
-        correctAnswer = "Setiap produk di dalam toko mencantumkan harga jual dengan jelas.",
-        audioToSpeak = "商店里每件商品都清楚标明了售价。"
+            "Tahun ini kopi naik harga lagi.",
+            "Hari ini baju ada diskon.",
+            "Dengan begini bisa menghemat banyak uang.",
+            "Naik kereta bawah tanah ke kantor bisa menghemat waktu."
+        )
     ),
 
     Exercise(
         id = "u122_s3_p1_q8",
-        type = ExerciseType.FILL_BLANK,
-        title = "Lengkapi terjemahan",
-        targetHanzi = "这 款 新款 电脑 性价比 很 高 售价 也 很 亲民",
-        targetPinyin = "Zhè kuǎn xīnkuǎn diànnǎo xìngjiàbǐ hěn gāo shòujià yě hěn qīnmín",
-        targetTranslation = "Komputer model baru ini bernilai tinggi dan harga jualnya pun ramah di kantong.",
-        sentenceWithBlank = "Komputer model baru ini bernilai tinggi dan ________ pun ramah di kantong.",
-        options = listOf("harga jualnya", "provinsinya", "jam bekernya", "koper besarnya"),
-        correctAnswer = "harga jualnya",
-        audioToSpeak = "这款新款电脑性价比很高售价也很亲民。"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Harga barang di sini tidak terlalu tinggi.",
+        targetHanzi = "这里 物价 不 算 高。",
+        targetPinyin = "Zhèlǐ wùjià bú suàn gāo.",
+        wordChips = listOf("这里:Zhèlǐ", "物价:wùjià", "不:bú", "算:suàn", "高。:gāo."),
+        correctAnswer = "这里,物价,不,算,高。",
+        illustrationRes = 0,
+        audioToSpeak = "这里物价不算高。"
     ),
 
     Exercise(
         id = "u122_s3_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Kami telah berkunjung ke lebih dari sepuluh provinsi dalam dua tahun.",
-        targetHanzi = "我 去 过 中国 十 几个 省份",
-        targetPinyin = "Wǒ qù guo Zhōngguó shí jǐgè shěngfèn",
-        wordChips = listOf("我:Wǒ", "去:qù", "过:guo", "中国:Zhōngguó", "十:shí", "几个:jǐgè", "省份:shěngfèn"),
-        correctAnswer = "我,去,过,中国,十,几个,省份",
-        illustrationRes = 0,
-        audioToSpeak = "我去过中国十几个省份。"
-    ),
-
-    Exercise(
-        id = "u122_s3_p1_q10",
-        type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Harga jual buah musiman di pasar pagi jauh lebih murah.",
-        targetHanzi = "早市 水果 的 售价 更 便宜",
-        targetPinyin = "Zǎoshì shuǐguǒ de shòujià gèng piányi",
-        wordChips = listOf("早市:Zǎoshì", "水果:shuǐguǒ", "的:de", "售价:shòujià", "更:gèng", "便宜:piányi"),
-        correctAnswer = "早市,水果,的,售价,更,便宜",
-        audioToSpeak = "早市水果的售价更便宜。"
+        targetTranslation = "Tahun ini kopi naik harga lagi.",
+        targetHanzi = "今年 咖啡 又 涨价 了。",
+        targetPinyin = "Jīnnián kāfēi yòu zhǎngjià le.",
+        wordChips = listOf("今年:Jīnnián", "咖啡:kāfēi", "又:yòu", "涨价:zhǎngjià", "了。:le."),
+        correctAnswer = "今年,咖啡,又,涨价,了。",
+        audioToSpeak = "今年咖啡又涨价了。"
     )
 )
 
@@ -159,16 +145,16 @@ val bab122Stage3Part2Exercises = listOf(
         id = "u122_s3_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "挑选",
-        targetPinyin = "tiāoxuǎn",
-        targetTranslation = "memilih dengan teliti",
-        correctAnswer = "memilih dengan teliti",
-        audioToSpeak = "挑选",
+        targetHanzi = "售价",
+        targetPinyin = "shòujià",
+        targetTranslation = "Harga jual",
+        correctAnswer = "Harga jual",
+        audioToSpeak = "售价",
         pictureOptions = listOf(
-            PictureOption("u122_s3_p2_q1_o_1", "memilih dengan teliti", "", R.drawable.art_cloth_shirt, true),
-            PictureOption("u122_s3_p2_q1_o_2", "berlari", "", R.drawable.art_sport_running, false),
-            PictureOption("u122_s3_p2_q1_o_3", "bermain bola", "", R.drawable.art_sport_soccer, false),
-            PictureOption("u122_s3_p2_q1_o_4", "kebugaran", "", R.drawable.art_sport_fitness, false)
+            PictureOption("u122_s3_p2_opt1_1", "Harga jual", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u122_s3_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u122_s3_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u122_s3_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
 
@@ -176,16 +162,16 @@ val bab122Stage3Part2Exercises = listOf(
         id = "u122_s3_p2_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "物价",
-        targetPinyin = "wùjià",
-        targetTranslation = "harga kebutuhan",
-        correctAnswer = "harga kebutuhan",
-        audioToSpeak = "物价",
+        targetHanzi = "涨价",
+        targetPinyin = "zhǎngjià",
+        targetTranslation = "Naik harga",
+        correctAnswer = "Naik harga",
+        audioToSpeak = "涨价",
         pictureOptions = listOf(
-            PictureOption("u122_s3_p2_q2_o_1", "harga kebutuhan", "", R.drawable.art_gram_speedometer, true),
-            PictureOption("u122_s3_p2_q2_o_2", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u122_s3_p2_q2_o_3", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u122_s3_p2_q2_o_4", "murid", "", R.drawable.art_person_murid, false)
+            PictureOption("u122_s3_p2_opt2_1", "Naik harga", "", R.drawable.art_gram_future, true),
+            PictureOption("u122_s3_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u122_s3_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u122_s3_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
 
@@ -195,10 +181,9 @@ val bab122Stage3Part2Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u122_s3_p2_q3_1", "挑选", "tiāoxuǎn", "memilih teliti"),
-            MatchPairItem("u122_s3_p2_q3_2", "物价", "wùjià", "harga kebutuhan"),
-            MatchPairItem("u122_s3_p2_q3_3", "仔细", "zǐxì", "teliti / cermat"),
-            MatchPairItem("u122_s3_p2_q3_4", "稳定", "wěndìng", "stabil")
+            MatchPairItem("u122_s3_p2_m3_1", "物价", "wùjià", "Harga barang"),
+            MatchPairItem("u122_s3_p2_m3_2", "售价", "shòujià", "Harga jual"),
+            MatchPairItem("u122_s3_p2_m3_3", "涨价", "zhǎngjià", "Naik harga")
         )
     ),
 
@@ -206,97 +191,85 @@ val bab122Stage3Part2Exercises = listOf(
         id = "u122_s3_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "memilih dengan teliti",
-        sentenceWithBlank = "挑选 (________)",
-        targetHanzi = "挑选",
-        targetPinyin = "tiāoxuǎn",
-        correctAnswer = "tiaoxuan",
-        keyboardKeys = listOf("t", "i", "a", "o", "x", "u", "n", "e", "b", "d", "g", "h"),
-        audioToSpeak = "挑选"
+        targetTranslation = "Harga jual",
+        sentenceWithBlank = "售价 (________)",
+        targetHanzi = "售价",
+        targetPinyin = "shòujià",
+        correctAnswer = "shoujia",
+        keyboardKeys = listOf("s", "h", "o", "u", "j", "i", "a", "e", "n", "g", "t", "l"),
+        audioToSpeak = "售价"
     ),
 
     Exercise(
         id = "u122_s3_p2_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "harga kebutuhan",
-        sentenceWithBlank = "物价 (________)",
-        targetHanzi = "物价",
-        targetPinyin = "wùjià",
-        correctAnswer = "wujia",
-        keyboardKeys = listOf("w", "u", "j", "i", "a", "e", "o", "b", "d", "g", "h", "l"),
-        audioToSpeak = "物价"
+        targetTranslation = "Naik harga",
+        sentenceWithBlank = "涨价 (________)",
+        targetHanzi = "涨价",
+        targetPinyin = "zhǎngjià",
+        correctAnswer = "zhangjia",
+        keyboardKeys = listOf("z", "h", "a", "n", "g", "j", "i", "e", "o", "u", "s", "t"),
+        audioToSpeak = "涨价"
     ),
 
     Exercise(
         id = "u122_s3_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "妈妈 在 市场 里 仔细 挑选 了 最 新鲜 的 蔬果",
-        targetPinyin = "Māma zài shìchǎng lǐ zǐxì tiāoxuǎn le zuì xīnxiān de shūguǒ",
-        targetTranslation = "Ibu memilih dengan teliti sayur dan buah paling segar di pasar.",
+        targetHanzi = "这件 衣服的 售价 是 两百 块。",
+        targetPinyin = "Zhèjiàn yīfude shòujià shì liǎngbǎi kuài.",
+        targetTranslation = "Harga jual baju ini adalah dua ratus yuan.",
+        correctAnswer = "Harga jual baju ini adalah dua ratus yuan.",
+        audioToSpeak = "这件衣服的售价是两百块。",
         options = listOf(
-            "Ibu memilih dengan teliti sayur dan buah paling segar di pasar.",
-            "Ayah memarkir mobil dengan rapi di halaman depan kantor.",
-            "Kakak menyiapkan materi presentasi dengan cermat di ruang baca.",
-            "Adik menyusun potongan puzzle dengan sabar di ruang tamu."
-        ),
-        correctAnswer = "Ibu memilih dengan teliti sayur dan buah paling segar di pasar.",
-        audioToSpeak = "妈妈在市场里仔细挑选了最新鲜的蔬果。"
+            "Harga jual baju ini adalah dua ratus yuan.",
+            "Harga barang di sini tidak terlalu tinggi.",
+            "Tahun ini kopi naik harga lagi.",
+            "Kabarnya bulan depan sayuran mungkin akan naik harga."
+        )
     ),
 
     Exercise(
         id = "u122_s3_p2_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "今年 以来 市场 供应 充足 整体 物价 保持 稳定",
-        targetPinyin = "Jīnnián yǐlái shìchǎng gōngyìng chōngzú zhěngtǐ wùjià bǎochí wěndìng",
-        targetTranslation = "Sejak awal tahun pasokan pasar melimpah, harga kebutuhan secara umum tetap stabil.",
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "听说 下个月 蔬菜 可能 要 涨价。",
+        targetPinyin = "Tīngshuō xiàgèyuè shūcài kěnéng yào zhǎngjià.",
+        targetTranslation = "Kabarnya bulan depan sayuran mungkin akan naik harga.",
+        correctAnswer = "Kabarnya bulan depan sayuran mungkin akan naik harga.",
+        illustrationRes = 0,
+        audioToSpeak = "听说下个月蔬菜可能要涨价。",
         options = listOf(
-            "Sejak awal tahun pasokan pasar melimpah, harga kebutuhan secara umum tetap stabil.",
-            "Sejak bulan lalu cuaca cerah terus, kunjungan wisatawan meningkat tajam.",
-            "Sejak semester baru dimulai, jumlah anggota klub membaca terus bertambah.",
-            "Sejak jalur baru dibuka, waktu tempuh menuju bandara jauh lebih singkat."
-        ),
-        correctAnswer = "Sejak awal tahun pasokan pasar melimpah, harga kebutuhan secara umum tetap stabil.",
-        audioToSpeak = "今年以来市场供应充足整体物价保持稳定。"
+            "Kabarnya bulan depan sayuran mungkin akan naik harga.",
+            "Dengan begini bisa menghemat banyak uang.",
+            "Naik kereta bawah tanah ke kantor bisa menghemat waktu.",
+            "Toko ini memberi diskon besar untuk pelanggan lama."
+        )
     ),
 
     Exercise(
         id = "u122_s3_p2_q8",
-        type = ExerciseType.FILL_BLANK,
-        title = "Lengkapi terjemahan",
-        targetHanzi = "我 花 了 半 小时 给 朋友 挑选 了 一 份 礼物",
-        targetPinyin = "Wǒ huā le bàn xiǎoshí gěi péngyou tiāoxuǎn le yí fèn lǐwù",
-        targetTranslation = "Saya menghabiskan setengah jam memilih sebuah hadiah untuk teman.",
-        sentenceWithBlank = "Saya menghabiskan setengah jam ________ sebuah hadiah untuk teman.",
-        options = listOf("memilih", "mengirim", "menghemat", "menyetel"),
-        correctAnswer = "memilih",
-        audioToSpeak = "我花了半小时给朋友挑选了一份礼物。"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Harga jual baju ini adalah dua ratus yuan.",
+        targetHanzi = "这件 衣服的 售价 是 两百 块。",
+        targetPinyin = "Zhèjiàn yīfude shòujià shì liǎngbǎi kuài.",
+        wordChips = listOf("这件:Zhèjiàn", "衣服的:yīfude", "售价:shòujià", "是:shì", "两百:liǎngbǎi", "块。:kuài."),
+        correctAnswer = "这件,衣服的,售价,是,两百,块。",
+        illustrationRes = 0,
+        audioToSpeak = "这件衣服的售价是两百块。"
     ),
 
     Exercise(
         id = "u122_s3_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Harga kebutuhan pokok di kota kecil ini relatif stabil dan terjangkau.",
-        targetHanzi = "这座 小城 的 物价 比较 稳定",
-        targetPinyin = "Zhèzuò xiǎochéng de wùjià bǐjiào wěndìng",
-        wordChips = listOf("这座:Zhèzuò", "小城:xiǎochéng", "的:de", "物价:wùjià", "比较:bǐjiào", "稳定:wěndìng"),
-        correctAnswer = "这座,小城,的,物价,比较,稳定",
-        illustrationRes = 0,
-        audioToSpeak = "这座小城的物价比较稳定。"
-    ),
-
-    Exercise(
-        id = "u122_s3_p2_q10",
-        type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Silakan memilih warna kemeja yang paling kamu sukai.",
-        targetHanzi = "请 挑选 你 最 喜欢 的 颜色",
-        targetPinyin = "Qǐng tiāoxuǎn nǐ zuì xǐhuan de yánsè",
-        wordChips = listOf("请:Qǐng", "挑选:tiāoxuǎn", "你:nǐ", "最:zuì", "喜欢:xǐhuan", "的:de", "颜色:yánsè"),
-        correctAnswer = "请,挑选,你,最,喜欢,的,颜色",
-        audioToSpeak = "请挑选你最喜欢的颜色。"
+        targetTranslation = "Kabarnya bulan depan sayuran mungkin akan naik harga.",
+        targetHanzi = "听说 下个月 蔬菜 可能 要 涨价。",
+        targetPinyin = "Tīngshuō xiàgèyuè shūcài kěnéng yào zhǎngjià.",
+        wordChips = listOf("听说:Tīngshuō", "下个月:xiàgèyuè", "蔬菜:shūcài", "可能:kěnéng", "要:yào", "涨价。:zhǎngjià."),
+        correctAnswer = "听说,下个月,蔬菜,可能,要,涨价。",
+        audioToSpeak = "听说下个月蔬菜可能要涨价。"
     )
 )

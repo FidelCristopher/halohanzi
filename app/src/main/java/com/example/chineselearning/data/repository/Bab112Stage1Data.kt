@@ -6,38 +6,39 @@ import com.example.chineselearning.data.model.ExerciseType
 import com.example.chineselearning.data.model.MatchPairItem
 import com.example.chineselearning.data.model.PictureOption
 
-// =========================================================================
-// BAB 112 (NEW HSK 5) - STAGE 1: Etika Pergaulan, Sopan Santun & Penghormatan
-// =========================================================================
-
 val bab112Stage1Part1Exercises = listOf(
     Exercise(
         id = "u112_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "称赞",
-        targetPinyin = "chēngzàn",
-        targetTranslation = "memuji",
-        correctAnswer = "memuji",
-        audioToSpeak = "称赞",
+        targetHanzi = "光临",
+        targetPinyin = "guānglín",
+        targetTranslation = "Berkenan hadir",
+        correctAnswer = "Berkenan hadir",
+        audioToSpeak = "光临",
         pictureOptions = listOf(
-            PictureOption("u112_s1_p1_o1_1", "memuji", "", R.drawable.art_trophy_celebration, true),
-            PictureOption("u112_s1_p1_o1_2", "kereta cepat", "", R.drawable.art_trans_train, false),
-            PictureOption("u112_s1_p1_o1_3", "hujan deras", "", R.drawable.art_weather_rain, false),
-            PictureOption("u112_s1_p1_o1_4", "sepatu", "", R.drawable.art_cloth_shoes, false)
+            PictureOption("u112_s1_p1_opt1_1", "Berkenan hadir", "", R.drawable.art_med_healthy, true),
+            PictureOption("u112_s1_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u112_s1_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u112_s1_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
 
     Exercise(
         id = "u112_s1_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Semua tamu memuji keramahannya dalam menjamu pengunjung.",
-        targetHanzi = "客人们 都 称赞 她 热情 周到 的 服务",
-        targetPinyin = "Kèrénmen dōu chēngzàn tā rèqíng zhōudào de fúwù",
-        wordChips = listOf("客人们:Kèrénmen", "都:dōu", "称赞:chēngzàn", "她:tā", "热情:rèqíng", "周到:zhōudào", "的:de", "服务:fúwù"),
-        correctAnswer = "客人们,都,称赞,她,热情,周到,的,服务",
-        audioToSpeak = "客人们都称赞她热情周到的服务。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "嘉宾",
+        targetPinyin = "jiābīn",
+        targetTranslation = "Tamu kehormatan",
+        correctAnswer = "Tamu kehormatan",
+        audioToSpeak = "嘉宾",
+        pictureOptions = listOf(
+            PictureOption("u112_s1_p1_opt2_1", "Tamu kehormatan", "", R.drawable.art_fam_home, true),
+            PictureOption("u112_s1_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u112_s1_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u112_s1_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+        )
     ),
 
     Exercise(
@@ -46,10 +47,9 @@ val bab112Stage1Part1Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u112_s1_p1_m1_1", "称赞", "chēngzàn", "memuji"),
-            MatchPairItem("u112_s1_p1_m1_2", "重复", "chóngfù", "mengulang"),
-            MatchPairItem("u112_s1_p1_m1_3", "服务", "fúwù", "pelayanan"),
-            MatchPairItem("u112_s1_p1_m1_4", "练习", "liànxí", "berlatih")
+            MatchPairItem("u112_s1_p1_m3_1", "光临", "guānglín", "Berkenan hadir"),
+            MatchPairItem("u112_s1_p1_m3_2", "嘉宾", "jiābīn", "Tamu kehormatan"),
+            MatchPairItem("u112_s1_p1_m3_3", "主人", "zhǔrén", "Tuan rumah / pemilik")
         )
     ),
 
@@ -57,97 +57,86 @@ val bab112Stage1Part1Exercises = listOf(
         id = "u112_s1_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "memuji",
-        sentenceWithBlank = "称赞 (________)",
-        targetHanzi = "称赞",
-        targetPinyin = "chēngzàn",
-        correctAnswer = "chengzan",
-        keyboardKeys = listOf("c", "h", "e", "n", "g", "z", "a", "i", "o", "u", "b", "d"),
-        audioToSpeak = "称赞"
+        targetTranslation = "Berkenan hadir",
+        sentenceWithBlank = "光临 (________)",
+        targetHanzi = "光临",
+        targetPinyin = "guānglín",
+        correctAnswer = "guanglin",
+        keyboardKeys = listOf("g", "u", "a", "n", "l", "i", "e", "o", "h", "s", "t", "m"),
+        audioToSpeak = "光临"
     ),
 
     Exercise(
         id = "u112_s1_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Maaf saya kurang jelas mendengar, tolong ulangi sekali lagi.",
-        targetHanzi = "不好意思 没 听清 请 您 重复 一 遍",
-        targetPinyin = "Bùhǎoyìsi méi tīngqīng qǐng nín chóngfù yí biàn",
-        wordChips = listOf("不好意思:Bùhǎoyìsi", "没:méi", "听清:tīngqīng", "请:qǐng", "您:nín", "重复:chóngfù", "一:yí", "遍:biàn"),
-        correctAnswer = "不好意思,没,听清,请,您,重复,一,遍",
-        illustrationRes = 0,
-        audioToSpeak = "不好意思没听清，请您重复一遍。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Tamu kehormatan",
+        sentenceWithBlank = "嘉宾 (________)",
+        targetHanzi = "嘉宾",
+        targetPinyin = "jiābīn",
+        correctAnswer = "jiabin",
+        keyboardKeys = listOf("j", "i", "a", "b", "n", "e", "o", "u", "g", "h", "s", "t"),
+        audioToSpeak = "嘉宾"
     ),
 
     Exercise(
         id = "u112_s1_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "老师 称赞 这 篇 作文 写 得 很 精彩",
-        targetPinyin = "Lǎoshī chēngzàn zhè piān zuòwén xiě de hěn jīngcǎi",
-        targetTranslation = "Guru memuji karangan siswa itu yang rapi dan penuh gagasan.",
-        correctAnswer = "Lǎoshī chēngzàn zhè piān zuòwén xiě de hěn jīngcǎi\n老师 称赞 这 篇 作文 写 得 很 精彩",
+        targetHanzi = "欢迎 光临 我们 店！",
+        targetPinyin = "Huānyíng guānglín wǒmen diàn!",
+        targetTranslation = "Selamat datang di toko kami!",
+        correctAnswer = "Selamat datang di toko kami!",
+        audioToSpeak = "欢迎光临我们店！",
         options = listOf(
-            "Lǎoshī chēngzàn zhè piān zuòwén xiě de hěn jīngcǎi\n老师 称赞 这 篇 作文 写 得 很 精彩",
-            "Xiǎo péngyou zuótiān xiàwǔ qù gōngyuán fàng fēngzheng\n小 朋友 昨天 下午 去 公园 放 风筝",
-            "Jīntiān zǎoshang māma zuò le yì guō rè miàntiáo\n今天 早上 妈妈 做 了 一 锅 热 面条"
-        ),
-        audioToSpeak = "老师称赞这篇作文写得很精彩。"
+            "Selamat datang di toko kami!",
+            "Kami pergi menyambut tamu.",
+            "Dia menjamu semua orang dengan hangat.",
+            "Semua orang bersama-sama menyambut tahun baru."
+        )
     ),
 
     Exercise(
         id = "u112_s1_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "重复",
-        targetPinyin = "chóngfù",
-        targetTranslation = "mengulang kembali",
-        correctAnswer = "mengulang kembali",
-        audioToSpeak = "重复",
-        pictureOptions = listOf(
-            PictureOption("u112_s1_p1_o7_1", "mengulang kembali", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u112_s1_p1_o7_2", "paspor", "", R.drawable.art_tour_passport, false),
-            PictureOption("u112_s1_p1_o7_3", "teh hangat", "", R.drawable.art_food_tea, false),
-            PictureOption("u112_s1_p1_o7_4", "kantor", "", R.drawable.art_work_office, false)
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "他 是 这里 的 主人。",
+        targetPinyin = "Tā shì zhèlǐ de zhǔrén.",
+        targetTranslation = "Dia adalah tuan rumah di sini.",
+        correctAnswer = "Dia adalah tuan rumah di sini.",
+        illustrationRes = 0,
+        audioToSpeak = "他是这里的主人。",
+        options = listOf(
+            "Dia adalah tuan rumah di sini.",
+            "Semua orang bersama-sama menyambut tahun baru.",
+            "Kami berjalan pelan menghadap matahari.",
+            "Permisi, siapa marga Anda?"
         )
     ),
 
     Exercise(
         id = "u112_s1_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "mengulang",
-        sentenceWithBlank = "重复 (________)",
-        targetHanzi = "重复",
-        targetPinyin = "chóngfù",
-        correctAnswer = "chongfu",
-        keyboardKeys = listOf("c", "h", "o", "n", "g", "f", "u", "a", "e", "i", "b", "d"),
-        audioToSpeak = "重复"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Selamat datang di toko kami!",
+        targetHanzi = "欢迎 光临 我们 店！",
+        targetPinyin = "Huānyíng guānglín wǒmen diàn!",
+        wordChips = listOf("欢迎:Huānyíng", "光临:guānglín", "我们:wǒmen", "店！:diàn!"),
+        correctAnswer = "欢迎,光临,我们,店！",
+        illustrationRes = 0,
+        audioToSpeak = "欢迎光临我们店！"
     ),
 
     Exercise(
         id = "u112_s1_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Jangan mengulang kesalahan yang sama pada ujian berikutnya.",
-        targetHanzi = "下次 考试 不要 再 重复 同样 的 错误",
-        targetPinyin = "Xiàcì kǎoshì búyào zài chóngfù tóngyàng de cuòwù",
-        wordChips = listOf("下次:Xiàcì", "考试:kǎoshì", "不要:búyào", "再:zài", "重复:chóngfù", "同样:tóngyàng", "的:de", "错误:cuòwù"),
-        correctAnswer = "下次,考试,不要,再,重复,同样,的,错误",
-        audioToSpeak = "下次考试不要再重复同样的错误。"
-    ),
-
-    Exercise(
-        id = "u112_s1_p1_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u112_s1_p1_m2_1", "称赞", "chēngzàn", "memberi pujian"),
-            MatchPairItem("u112_s1_p1_m2_2", "重复", "chóngfù", "mengulangi"),
-            MatchPairItem("u112_s1_p1_m2_3", "作文", "zuòwén", "karangan"),
-            MatchPairItem("u112_s1_p1_m2_4", "同样", "tóngyàng", "sama / serupa")
-        )
+        targetTranslation = "Dia adalah tuan rumah di sini.",
+        targetHanzi = "他 是 这里 的 主人。",
+        targetPinyin = "Tā shì zhèlǐ de zhǔrén.",
+        wordChips = listOf("他:Tā", "是:shì", "这里:zhèlǐ", "的:de", "主人。:zhǔrén."),
+        correctAnswer = "他,是,这里,的,主人。",
+        audioToSpeak = "他是这里的主人。"
     )
 )
 
@@ -156,29 +145,34 @@ val bab112Stage1Part2Exercises = listOf(
         id = "u112_s1_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "待遇",
-        targetPinyin = "dàiyù",
-        targetTranslation = "gaji & fasilitas",
-        correctAnswer = "gaji & fasilitas",
-        audioToSpeak = "待遇",
+        targetHanzi = "嘉宾",
+        targetPinyin = "jiābīn",
+        targetTranslation = "Tamu kehormatan",
+        correctAnswer = "Tamu kehormatan",
+        audioToSpeak = "嘉宾",
         pictureOptions = listOf(
-            PictureOption("u112_s1_p2_o1_1", "gaji & fasilitas", "", R.drawable.art_yuan_currency, true),
-            PictureOption("u112_s1_p2_o1_2", "kue manis", "", R.drawable.art_food_cake, false),
-            PictureOption("u112_s1_p2_o1_3", "berenang", "", R.drawable.art_sport_swim, false),
-            PictureOption("u112_s1_p2_o1_4", "hotel", "", R.drawable.art_tour_hotel, false)
+            PictureOption("u112_s1_p2_opt1_1", "Tamu kehormatan", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u112_s1_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u112_s1_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u112_s1_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
 
     Exercise(
         id = "u112_s1_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Perusahaan ini menawarkan gaji dan fasilitas yang sangat baik.",
-        targetHanzi = "这家 公司 提供 的 工资 待遇 非常 优厚",
-        targetPinyin = "Zhèjiā gōngsī tígōng de gōngzī dàiyù fēicháng yōuhòu",
-        wordChips = listOf("这家:Zhèjiā", "公司:gōngsī", "提供:tígōng", "的:de", "工资:gōngzī", "待遇:dàiyù", "非常:fēicháng", "优厚:yōuhòu"),
-        correctAnswer = "这家,公司,提供,的,工资,待遇,非常,优厚",
-        audioToSpeak = "这家公司提供的工资待遇非常优厚。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "主人",
+        targetPinyin = "zhǔrén",
+        targetTranslation = "Tuan rumah / pemilik",
+        correctAnswer = "Tuan rumah / pemilik",
+        audioToSpeak = "主人",
+        pictureOptions = listOf(
+            PictureOption("u112_s1_p2_opt2_1", "Tuan rumah / pemilik", "", R.drawable.art_edu_study, true),
+            PictureOption("u112_s1_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u112_s1_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u112_s1_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
     ),
 
     Exercise(
@@ -187,10 +181,9 @@ val bab112Stage1Part2Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u112_s1_p2_m1_1", "待遇", "dàiyù", "perlakuan / gaji"),
-            MatchPairItem("u112_s1_p2_m1_2", "等待", "děngdài", "menunggu"),
-            MatchPairItem("u112_s1_p2_m1_3", "耐心", "nàixīn", "sabar"),
-            MatchPairItem("u112_s1_p2_m1_4", "机会", "jīhuì", "kesempatan")
+            MatchPairItem("u112_s1_p2_m3_1", "光临", "guānglín", "Berkenan hadir"),
+            MatchPairItem("u112_s1_p2_m3_2", "嘉宾", "jiābīn", "Tamu kehormatan"),
+            MatchPairItem("u112_s1_p2_m3_3", "主人", "zhǔrén", "Tuan rumah / pemilik")
         )
     ),
 
@@ -198,96 +191,85 @@ val bab112Stage1Part2Exercises = listOf(
         id = "u112_s1_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "perlakuan / gaji",
-        sentenceWithBlank = "待遇 (________)",
-        targetHanzi = "待遇",
-        targetPinyin = "dàiyù",
-        correctAnswer = "daiyu",
-        keyboardKeys = listOf("d", "a", "i", "y", "u", "e", "o", "b", "g", "h", "j", "l"),
-        audioToSpeak = "待遇"
+        targetTranslation = "Tamu kehormatan",
+        sentenceWithBlank = "嘉宾 (________)",
+        targetHanzi = "嘉宾",
+        targetPinyin = "jiābīn",
+        correctAnswer = "jiabin",
+        keyboardKeys = listOf("j", "i", "a", "b", "n", "e", "o", "u", "g", "h", "s", "t"),
+        audioToSpeak = "嘉宾"
     ),
 
     Exercise(
         id = "u112_s1_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Para penumpang sedang menunggu kereta dengan tertib di peron.",
-        targetHanzi = "乘客 们 在 站台 上 耐心 等待 列车",
-        targetPinyin = "Chéngkè men zài zhàntái shang nàixīn děngdài lièchē",
-        wordChips = listOf("乘客:Chéngkè", "们:men", "在:zài", "站台:zhàntái", "上:shang", "耐心:nàixīn", "等待:děngdài", "列车:lièchē"),
-        correctAnswer = "乘客,们,在,站台,上,耐心,等待,列车",
-        illustrationRes = 0,
-        audioToSpeak = "乘客们在站台上耐心等待列车。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Tuan rumah / pemilik",
+        sentenceWithBlank = "主人 (________)",
+        targetHanzi = "主人",
+        targetPinyin = "zhǔrén",
+        correctAnswer = "zhuren",
+        keyboardKeys = listOf("z", "h", "u", "r", "e", "n", "a", "i", "o", "g", "s", "t"),
+        audioToSpeak = "主人"
     ),
 
     Exercise(
         id = "u112_s1_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "请 您 在 大厅 稍坐 片刻 耐心 等待",
-        targetPinyin = "Qǐng nín zài dàtīng shāozuò piànkè nàixīn děngdài",
-        targetTranslation = "Silakan duduk sebentar di ruang tunggu sambil menunggu panggilan.",
-        correctAnswer = "Qǐng nín zài dàtīng shāozuò piànkè nàixīn děngdài\n请 您 在 大厅 稍坐 片刻 耐心 等待",
+        targetHanzi = "今天 来 了 很多 重要 嘉宾。",
+        targetPinyin = "Jīntiān lái le hěnduō zhòngyào jiābīn.",
+        targetTranslation = "Hari ini datang banyak tamu kehormatan penting.",
+        correctAnswer = "Hari ini datang banyak tamu kehormatan penting.",
+        audioToSpeak = "今天来了很多重要嘉宾。",
         options = listOf(
-            "Qǐng nín zài dàtīng shāozuò piànkè nàixīn děngdài\n请 您 在 大厅 稍坐 片刻 耐心 等待",
-            "Míngtiān xiàwǔ dàjiā yìqǐ qù chāoshì mǎi shuǐguǒ\n明天 下午 大家 一起 去 超市 买 水果",
-            "Zuótiān wǎnshang tiānqì hánlěng wàimiàn xià le xuě\n昨天 晚上 天气 寒冷 外面 下 了 雪"
-        ),
-        audioToSpeak = "请您在大厅稍坐片刻，耐心等待。"
+            "Hari ini datang banyak tamu kehormatan penting.",
+            "Dia menjamu semua orang dengan hangat.",
+            "Semua orang bersama-sama menyambut tahun baru.",
+            "Kami berjalan pelan menghadap matahari."
+        )
     ),
 
     Exercise(
         id = "u112_s1_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "等待",
-        targetPinyin = "děngdài",
-        targetTranslation = "menunggu",
-        correctAnswer = "menunggu",
-        audioToSpeak = "等待",
-        pictureOptions = listOf(
-            PictureOption("u112_s1_p2_o7_1", "menunggu", "", R.drawable.art_time_clock, true),
-            PictureOption("u112_s1_p2_o7_2", "tidur malam", "", R.drawable.art_action_sleep, false),
-            PictureOption("u112_s1_p2_o7_3", "roti pagi", "", R.drawable.art_food_bread, false),
-            PictureOption("u112_s1_p2_o7_4", "apotek", "", R.drawable.art_med_pharmacy, false)
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "小狗 看 到 主人 非常 开心。",
+        targetPinyin = "Xiǎogǒu kàn dào zhǔrén fēicháng kāixīn.",
+        targetTranslation = "Anak anjing sangat senang melihat pemiliknya.",
+        correctAnswer = "Anak anjing sangat senang melihat pemiliknya.",
+        illustrationRes = 0,
+        audioToSpeak = "小狗看到主人非常开心。",
+        options = listOf(
+            "Anak anjing sangat senang melihat pemiliknya.",
+            "Kami berjalan pelan menghadap matahari.",
+            "Permisi, siapa marga Anda?",
+            "Kami sangat menghormati guru."
         )
     ),
 
     Exercise(
         id = "u112_s1_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "menunggu",
-        sentenceWithBlank = "等待 (________)",
-        targetHanzi = "等待",
-        targetPinyin = "děngdài",
-        correctAnswer = "dengdai",
-        keyboardKeys = listOf("d", "e", "n", "g", "a", "i", "o", "u", "b", "h", "j", "l"),
-        audioToSpeak = "等待"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Hari ini datang banyak tamu kehormatan penting.",
+        targetHanzi = "今天 来 了 很多 重要 嘉宾。",
+        targetPinyin = "Jīntiān lái le hěnduō zhòngyào jiābīn.",
+        wordChips = listOf("今天:Jīntiān", "来:lái", "了:le", "很多:hěnduō", "重要:zhòngyào", "嘉宾。:jiābīn."),
+        correctAnswer = "今天,来,了,很多,重要,嘉宾。",
+        illustrationRes = 0,
+        audioToSpeak = "今天来了很多重要嘉宾。"
     ),
 
     Exercise(
         id = "u112_s1_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Semua karyawan berhak mendapatkan perlakuan yang adil dan setara.",
-        targetHanzi = "每位 员工 都 应 享受 公平 的 待遇",
-        targetPinyin = "Měiwèi yuángōng dōu yīng xiǎngshòu gōngpíng de dàiyù",
-        wordChips = listOf("每位:Měiwèi", "员工:yuángōng", "都:dōu", "应:yīng", "享受:xiǎngshòu", "公平:gōngpíng", "的:de", "待遇:dàiyù"),
-        correctAnswer = "每位,员工,都,应,享受,公平,的,待遇",
-        audioToSpeak = "每位员工都应享受公平的待遇。"
-    ),
-
-    Exercise(
-        id = "u112_s1_p2_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u112_s1_p2_m2_1", "称赞", "chēngzàn", "memuji"),
-            MatchPairItem("u112_s1_p2_m2_2", "重复", "chóngfù", "mengulang"),
-            MatchPairItem("u112_s1_p2_m2_3", "待遇", "dàiyù", "perlakuan / gaji"),
-            MatchPairItem("u112_s1_p2_m2_4", "等待", "děngdài", "menunggu")
-        )
+        targetTranslation = "Anak anjing sangat senang melihat pemiliknya.",
+        targetHanzi = "小狗 看 到 主人 非常 开心。",
+        targetPinyin = "Xiǎogǒu kàn dào zhǔrén fēicháng kāixīn.",
+        wordChips = listOf("小狗:Xiǎogǒu", "看:kàn", "到:dào", "主人:zhǔrén", "非常:fēicháng", "开心。:kāixīn."),
+        correctAnswer = "小狗,看,到,主人,非常,开心。",
+        audioToSpeak = "小狗看到主人非常开心。"
     )
 )

@@ -6,22 +6,21 @@ import com.example.chineselearning.data.model.ExerciseType
 import com.example.chineselearning.data.model.MatchPairItem
 import com.example.chineselearning.data.model.PictureOption
 
-// BAB 126 (New HSK 5) — Stage 2: 机构, 机器人, 肌肉, 建造
 val bab126Stage2Part1Exercises = listOf(
     Exercise(
         id = "u126_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "机构",
-        targetPinyin = "jīgòu",
-        targetTranslation = "lembaga / institusi",
-        correctAnswer = "lembaga / institusi",
-        audioToSpeak = "机构",
+        targetHanzi = "背",
+        targetPinyin = "bèi",
+        targetTranslation = "punggung; menggendong",
+        correctAnswer = "punggung; menggendong",
+        audioToSpeak = "背",
         pictureOptions = listOf(
-            PictureOption("u126_s2_p1_q1_o_1", "lembaga / institusi", "", R.drawable.art_work_office, true),
-            PictureOption("u126_s2_p1_q1_o_2", "sekolah", "", R.drawable.art_edu_school, false),
-            PictureOption("u126_s2_p1_q1_o_3", "hotel", "", R.drawable.art_tour_hotel, false),
-            PictureOption("u126_s2_p1_q1_o_4", "restoran", "", R.drawable.art_food_restaurant, false)
+            PictureOption("u126_s2_p1_opt1_1", "punggung; menggendong", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u126_s2_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u126_s2_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u126_s2_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
 
@@ -29,16 +28,16 @@ val bab126Stage2Part1Exercises = listOf(
         id = "u126_s2_p1_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "机器人",
-        targetPinyin = "jīqìrén",
-        targetTranslation = "robot",
-        correctAnswer = "robot",
-        audioToSpeak = "机器人",
+        targetHanzi = "腰",
+        targetPinyin = "yāo",
+        targetTranslation = "pinggang",
+        correctAnswer = "pinggang",
+        audioToSpeak = "腰",
         pictureOptions = listOf(
-            PictureOption("u126_s2_p1_q2_o_1", "robot", "", R.drawable.art_digi_internet, true),
-            PictureOption("u126_s2_p1_q2_o_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u126_s2_p1_q2_o_3", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u126_s2_p1_q2_o_4", "kereta", "", R.drawable.art_trans_train, false)
+            PictureOption("u126_s2_p1_opt2_1", "pinggang", "", R.drawable.art_med_healthy, true),
+            PictureOption("u126_s2_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u126_s2_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u126_s2_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
 
@@ -48,10 +47,9 @@ val bab126Stage2Part1Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u126_s2_p1_q3_1", "机构", "jīgòu", "lembaga / institusi"),
-            MatchPairItem("u126_s2_p1_q3_2", "机器人", "jīqìrén", "robot"),
-            MatchPairItem("u126_s2_p1_q3_3", "科研", "kēyán", "riset ilmiah"),
-            MatchPairItem("u126_s2_p1_q3_4", "智能", "zhìnéng", "cerdas / pintar")
+            MatchPairItem("u126_s2_p1_m3_1", "背", "bèi", "punggung; menggendong"),
+            MatchPairItem("u126_s2_p1_m3_2", "腰", "yāo", "pinggang"),
+            MatchPairItem("u126_s2_p1_m3_3", "胃", "wèi", "lambung, perut")
         )
     ),
 
@@ -59,98 +57,86 @@ val bab126Stage2Part1Exercises = listOf(
         id = "u126_s2_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "lembaga / institusi",
-        sentenceWithBlank = "机构 (________)",
-        targetHanzi = "机构",
-        targetPinyin = "jīgòu",
-        correctAnswer = "jigou",
-        keyboardKeys = listOf("j", "i", "g", "o", "u", "a", "e", "b", "d", "h", "l", "m"),
-        audioToSpeak = "机构"
+        targetTranslation = "punggung; menggendong",
+        sentenceWithBlank = "背 (________)",
+        targetHanzi = "背",
+        targetPinyin = "bèi",
+        correctAnswer = "bei",
+        keyboardKeys = listOf("b", "e", "i", "a", "o", "u", "n", "g", "h", "s", "t", "l"),
+        audioToSpeak = "背"
     ),
 
     Exercise(
         id = "u126_s2_p1_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "robot",
-        sentenceWithBlank = "机器人 (________)",
-        targetHanzi = "机器人",
-        targetPinyin = "jīqìrén",
-        correctAnswer = "jiqiren",
-        keyboardKeys = listOf("j", "i", "q", "r", "e", "n", "a", "o", "u", "b", "d", "g"),
-        audioToSpeak = "机器人"
+        targetTranslation = "pinggang",
+        sentenceWithBlank = "腰 (________)",
+        targetHanzi = "腰",
+        targetPinyin = "yāo",
+        correctAnswer = "yao",
+        keyboardKeys = listOf("y", "a", "o", "e", "i", "u", "n", "g", "h", "s", "t", "l"),
+        audioToSpeak = "腰"
     ),
 
     Exercise(
         id = "u126_s2_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "这 家 医学 研究 机构 每年 发布 多 项 健康 报告",
-        targetPinyin = "Zhè jiā yīxué yánjiū jīgòu měinián fābù duō xiàng jiànkāng bàogào",
-        targetTranslation = "Lembaga riset medis ini setiap tahun menerbitkan berbagai laporan kesehatan.",
+        targetHanzi = "我 今天 腰 疼。",
+        targetPinyin = "Wǒ jīntiān yāo téng.",
+        targetTranslation = "Pinggang saya sakit hari ini.",
+        correctAnswer = "Pinggang saya sakit hari ini.",
+        audioToSpeak = "我今天腰疼。",
         options = listOf(
-            "Lembaga riset medis ini setiap tahun menerbitkan berbagai laporan kesehatan.",
-            "Perpustakaan pusat kota ini setiap pekan menggelar kelas membaca anak.",
-            "Restoran vegetarian ini setiap musim menghadirkan menu sayuran baru.",
-            "Komunitas lari ini setiap Minggu pagi berlatih bersama di stadion."
-        ),
-        correctAnswer = "Lembaga riset medis ini setiap tahun menerbitkan berbagai laporan kesehatan.",
-        audioToSpeak = "这家医学研究机构每年发布多项健康报告。"
+            "Pinggang saya sakit hari ini.",
+            "Makan terlalu pedas tidak baik untuk lambung.",
+            "Duduk terlalu lama membuat punggung pegal.",
+            "Giginya sangat putih."
+        )
     ),
 
     Exercise(
         id = "u126_s2_p1_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "现代 医疗 机器人 可以 协助 医生 完成 精细 手术",
-        targetPinyin = "Xiàndài yīliáo jīqìrén kěyǐ xiézhù yīshēng wánchéng jīngxì shǒushù",
-        targetTranslation = "Robot medis modern dapat membantu dokter menyelesaikan operasi presisi tinggi.",
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "爸爸 背 着 孩子。",
+        targetPinyin = "Bàba bèi zhe háizi.",
+        targetTranslation = "Ayah sedang menggendong anak.",
+        correctAnswer = "Ayah sedang menggendong anak.",
+        illustrationRes = 0,
+        audioToSpeak = "爸爸背着孩子。",
         options = listOf(
-            "Robot medis modern dapat membantu dokter menyelesaikan operasi presisi tinggi.",
-            "Kamera satelit modern dapat memantau perubahan cuaca di seluruh samudra.",
-            "Kereta cepat modern dapat menghubungkan dua kota besar dalam satu jam.",
-            "Kamus digital modern dapat melafalkan kosakata dengan intonasi yang jelas."
-        ),
-        correctAnswer = "Robot medis modern dapat membantu dokter menyelesaikan operasi presisi tinggi.",
-        audioToSpeak = "现代医疗机器人可以协助医生完成精细手术。"
+            "Ayah sedang menggendong anak.",
+            "Jangan terus menunduk melihat ponsel.",
+            "Saya melukai jari saat memotong sayur.",
+            "Menyikat gigi setiap hari bisa menjaga gigi."
+        )
     ),
 
     Exercise(
         id = "u126_s2_p1_q8",
-        type = ExerciseType.FILL_BLANK,
-        title = "Lengkapi terjemahan",
-        targetHanzi = "家里 的 扫地 机器人 帮 我们 省下 了 不少 时间",
-        targetPinyin = "Jiālǐ de sǎodì jīqìrén bāng wǒmen shěngxià le bùshǎo shíjiān",
-        targetTranslation = "Robot penyapu lantai di rumah menghemat banyak waktu kami.",
-        sentenceWithBlank = "________ penyapu lantai di rumah menghemat banyak waktu kami.",
-        options = listOf("Robot", "Otot", "Batu", "Gigi"),
-        correctAnswer = "Robot",
-        audioToSpeak = "家里的扫地机器人帮我们省下了不少时间。"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Pinggang saya sakit hari ini.",
+        targetHanzi = "我 今天 腰 疼。",
+        targetPinyin = "Wǒ jīntiān yāo téng.",
+        wordChips = listOf("我:Wǒ", "今天:jīntiān", "腰:yāo", "疼。:téng."),
+        correctAnswer = "我,今天,腰,疼。",
+        illustrationRes = 0,
+        audioToSpeak = "我今天腰疼。"
     ),
 
     Exercise(
         id = "u126_s2_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Lembaga pelatihan bahasa ini memiliki pengajar yang sangat berpengalaman.",
-        targetHanzi = "这家 培训 机构 师资 力量 雄厚",
-        targetPinyin = "Zhèjiā péixùn jīgòu shīzī lìliàng xiónghòu",
-        wordChips = listOf("这家:Zhèjiā", "培训:péixùn", "机构:jīgòu", "师资:shīzī", "力量:lìliàng", "雄厚:xiónghòu"),
-        correctAnswer = "这家,培训,机构,师资,力量,雄厚",
-        illustrationRes = 0,
-        audioToSpeak = "这家培训机构师资力量雄厚。"
-    ),
-
-    Exercise(
-        id = "u126_s2_p1_q10",
-        type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Robot layanan di lobi hotel dapat mengantar barang ke kamar tamu.",
-        targetHanzi = "智能 机器人 能 协助 人类 工作",
-        targetPinyin = "Zhìnéng jīqìrén néng xiézhù rénlèi gōngzuò",
-        wordChips = listOf("智能:Zhìnéng", "机器人:jīqìrén", "能:néng", "协助:xiézhù", "人类:rénlèi", "工作:gōngzuò"),
-        correctAnswer = "智能,机器人,能,协助,人类,工作",
-        audioToSpeak = "智能机器人能协助人类工作。"
+        targetTranslation = "Ayah sedang menggendong anak.",
+        targetHanzi = "爸爸 背 着 孩子。",
+        targetPinyin = "Bàba bèi zhe háizi.",
+        wordChips = listOf("爸爸:Bàba", "背:bèi", "着:zhe", "孩子。:háizi."),
+        correctAnswer = "爸爸,背,着,孩子。",
+        audioToSpeak = "爸爸背着孩子。"
     )
 )
 
@@ -159,16 +145,16 @@ val bab126Stage2Part2Exercises = listOf(
         id = "u126_s2_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "肌肉",
-        targetPinyin = "jīròu",
-        targetTranslation = "otot",
-        correctAnswer = "otot",
-        audioToSpeak = "肌肉",
+        targetHanzi = "腰",
+        targetPinyin = "yāo",
+        targetTranslation = "pinggang",
+        correctAnswer = "pinggang",
+        audioToSpeak = "腰",
         pictureOptions = listOf(
-            PictureOption("u126_s2_p2_q1_o_1", "otot", "", R.drawable.art_sport_fitness, true),
-            PictureOption("u126_s2_p2_q1_o_2", "berlari", "", R.drawable.art_sport_running, false),
-            PictureOption("u126_s2_p2_q1_o_3", "berenang", "", R.drawable.art_sport_swim, false),
-            PictureOption("u126_s2_p2_q1_o_4", "sepak bola", "", R.drawable.art_sport_soccer, false)
+            PictureOption("u126_s2_p2_opt1_1", "pinggang", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u126_s2_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u126_s2_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u126_s2_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
 
@@ -176,16 +162,16 @@ val bab126Stage2Part2Exercises = listOf(
         id = "u126_s2_p2_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "建造",
-        targetPinyin = "jiànzào",
-        targetTranslation = "membangun",
-        correctAnswer = "membangun",
-        audioToSpeak = "建造",
+        targetHanzi = "胃",
+        targetPinyin = "wèi",
+        targetTranslation = "lambung, perut",
+        correctAnswer = "lambung, perut",
+        audioToSpeak = "胃",
         pictureOptions = listOf(
-            PictureOption("u126_s2_p2_q2_o_1", "membangun", "", R.drawable.art_fam_home, true),
-            PictureOption("u126_s2_p2_q2_o_2", "kamar tidur", "", R.drawable.art_fam_room, false),
-            PictureOption("u126_s2_p2_q2_o_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u126_s2_p2_q2_o_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u126_s2_p2_opt2_1", "lambung, perut", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u126_s2_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u126_s2_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u126_s2_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
 
@@ -195,10 +181,9 @@ val bab126Stage2Part2Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u126_s2_p2_q3_1", "肌肉", "jīròu", "otot"),
-            MatchPairItem("u126_s2_p2_q3_2", "建造", "jiànzào", "membangun"),
-            MatchPairItem("u126_s2_p2_q3_3", "拉伸", "lāshēn", "peregangan"),
-            MatchPairItem("u126_s2_p2_q3_4", "桥梁", "qiáoliáng", "jembatan")
+            MatchPairItem("u126_s2_p2_m3_1", "背", "bèi", "punggung; menggendong"),
+            MatchPairItem("u126_s2_p2_m3_2", "腰", "yāo", "pinggang"),
+            MatchPairItem("u126_s2_p2_m3_3", "胃", "wèi", "lambung, perut")
         )
     ),
 
@@ -206,97 +191,85 @@ val bab126Stage2Part2Exercises = listOf(
         id = "u126_s2_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "otot",
-        sentenceWithBlank = "肌肉 (________)",
-        targetHanzi = "肌肉",
-        targetPinyin = "jīròu",
-        correctAnswer = "jirou",
-        keyboardKeys = listOf("j", "i", "r", "o", "u", "a", "e", "b", "d", "g", "h", "l"),
-        audioToSpeak = "肌肉"
+        targetTranslation = "pinggang",
+        sentenceWithBlank = "腰 (________)",
+        targetHanzi = "腰",
+        targetPinyin = "yāo",
+        correctAnswer = "yao",
+        keyboardKeys = listOf("y", "a", "o", "e", "i", "u", "n", "g", "h", "s", "t", "l"),
+        audioToSpeak = "腰"
     ),
 
     Exercise(
         id = "u126_s2_p2_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "membangun",
-        sentenceWithBlank = "建造 (________)",
-        targetHanzi = "建造",
-        targetPinyin = "jiànzào",
-        correctAnswer = "jianzao",
-        keyboardKeys = listOf("j", "i", "a", "n", "z", "o", "e", "u", "b", "d", "g", "h"),
-        audioToSpeak = "建造"
+        targetTranslation = "lambung, perut",
+        sentenceWithBlank = "胃 (________)",
+        targetHanzi = "胃",
+        targetPinyin = "wèi",
+        correctAnswer = "wei",
+        keyboardKeys = listOf("w", "e", "i", "a", "o", "u", "n", "g", "h", "s", "t", "l"),
+        audioToSpeak = "胃"
     ),
 
     Exercise(
         id = "u126_s2_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "剧烈 运动 之后 适当 拉伸 可以 缓解 肌肉 酸痛",
-        targetPinyin = "Jùliè yùndòng zhīhòu shìdàng lāshēn kěyǐ huǎnjiě jīròu suāntòng",
-        targetTranslation = "Setelah olahraga berat, peregangan secukupnya dapat meredakan nyeri otot.",
+        targetHanzi = "吃 太 辣 对 胃 不好。",
+        targetPinyin = "Chī tài là duì wèi bùhǎo.",
+        targetTranslation = "Makan terlalu pedas tidak baik untuk lambung.",
+        correctAnswer = "Makan terlalu pedas tidak baik untuk lambung.",
+        audioToSpeak = "吃太辣对胃不好。",
         options = listOf(
-            "Setelah olahraga berat, peregangan secukupnya dapat meredakan nyeri otot.",
-            "Setelah membaca lama, melihat tanaman hijau dapat merilekskan mata lelah.",
-            "Setelah bekerja seharian, mandi air hangat dapat membantu tidur lebih lelap.",
-            "Setelah makan siang, berjalan santai sebentar dapat membantu pencernaan."
-        ),
-        correctAnswer = "Setelah olahraga berat, peregangan secukupnya dapat meredakan nyeri otot.",
-        audioToSpeak = "剧烈运动之后适当拉伸可以缓解肌肉酸痛。"
+            "Makan terlalu pedas tidak baik untuk lambung.",
+            "Duduk terlalu lama membuat punggung pegal.",
+            "Giginya sangat putih.",
+            "Jangan terus menunduk melihat ponsel."
+        )
     ),
 
     Exercise(
         id = "u126_s2_p2_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "工程师 们 历时 三 年 在 江面 上 建造 了 这 座 大桥",
-        targetPinyin = "Gōngchéngshī men lìshí sān nián zài jiāngmiàn shang jiànzào le zhè zuò dàqiáo",
-        targetTranslation = "Para insinyur memerlukan waktu tiga tahun untuk membangun jembatan besar di atas sungai ini.",
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "坐 久 了 背 会 酸。",
+        targetPinyin = "Zuò jiǔ le bèi huì suān.",
+        targetTranslation = "Duduk terlalu lama membuat punggung pegal.",
+        correctAnswer = "Duduk terlalu lama membuat punggung pegal.",
+        illustrationRes = 0,
+        audioToSpeak = "坐久了背会酸。",
         options = listOf(
-            "Para insinyur memerlukan waktu tiga tahun untuk membangun jembatan besar di atas sungai ini.",
-            "Para arsitek merancang ulang taman budaya dengan jalur pejalan kaki yang rindang.",
-            "Para peneliti mengumpulkan data iklim selama sepuluh tahun di wilayah pegunungan.",
-            "Para seniman menyelesaikan lukisan dinding raksasa di aula utama stasiun kota."
-        ),
-        correctAnswer = "Para insinyur memerlukan waktu tiga tahun untuk membangun jembatan besar di atas sungai ini.",
-        audioToSpeak = "工程师们历时三年在江面上建造了这座大桥。"
+            "Duduk terlalu lama membuat punggung pegal.",
+            "Saya melukai jari saat memotong sayur.",
+            "Menyikat gigi setiap hari bisa menjaga gigi.",
+            "Di dalam kotak ada buku."
+        )
     ),
 
     Exercise(
         id = "u126_s2_p2_q8",
-        type = ExerciseType.FILL_BLANK,
-        title = "Lengkapi terjemahan",
-        targetHanzi = "规律 的 力量 训练 有助于 增强 核心 肌肉 力量",
-        targetPinyin = "Guīlǜ de lìliàng xùnliàn yǒuzhùyú zēngqiáng héxīn jīròu lìliàng",
-        targetTranslation = "Latihan kekuatan secara teratur membantu meningkatkan kekuatan otot inti.",
-        sentenceWithBlank = "Latihan kekuatan secara teratur membantu meningkatkan kekuatan ________ inti.",
-        options = listOf("otot", "batu", "lembaga", "robot"),
-        correctAnswer = "otot",
-        audioToSpeak = "规律的力量训练有助于增强核心肌肉力量。"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Makan terlalu pedas tidak baik untuk lambung.",
+        targetHanzi = "吃 太 辣 对 胃 不好。",
+        targetPinyin = "Chī tài là duì wèi bùhǎo.",
+        wordChips = listOf("吃:Chī", "太:tài", "辣:là", "对:duì", "胃:wèi", "不好。:bùhǎo."),
+        correctAnswer = "吃,太,辣,对,胃,不好。",
+        illustrationRes = 0,
+        audioToSpeak = "吃太辣对胃不好。"
     ),
 
     Exercise(
         id = "u126_s2_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Kota kami sedang membangun sebuah gedung olahraga modern baru.",
-        targetHanzi = "城市 正在 建造 新 的 体育馆",
-        targetPinyin = "Chéngshì zhèngzài jiànzào xīn de tǐyùguǎn",
-        wordChips = listOf("城市:Chéngshì", "正在:zhèngzài", "建造:jiànzào", "新:xīn", "的:de", "体育馆:tǐyùguǎn"),
-        correctAnswer = "城市,正在,建造,新,的,体育馆",
-        illustrationRes = 0,
-        audioToSpeak = "城市正在建造新的体育馆。"
-    ),
-
-    Exercise(
-        id = "u126_s2_p2_q10",
-        type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Pemanasan sebelum berlari melindungi otot agar tidak cedera.",
-        targetHanzi = "运动 前 热身 保护 肌肉 健康",
-        targetPinyin = "Yùndòng qián rèshēn bǎohù jīròu jiànkāng",
-        wordChips = listOf("运动:Yùndòng", "前:qián", "热身:rèshēn", "保护:bǎohù", "肌肉:jīròu", "健康:jiànkāng"),
-        correctAnswer = "运动,前,热身,保护,肌肉,健康",
-        audioToSpeak = "运动前热身保护肌肉健康。"
+        targetTranslation = "Duduk terlalu lama membuat punggung pegal.",
+        targetHanzi = "坐 久 了 背 会 酸。",
+        targetPinyin = "Zuò jiǔ le bèi huì suān.",
+        wordChips = listOf("坐:Zuò", "久:jiǔ", "了:le", "背:bèi", "会:huì", "酸。:suān."),
+        correctAnswer = "坐,久,了,背,会,酸。",
+        audioToSpeak = "坐久了背会酸。"
     )
 )

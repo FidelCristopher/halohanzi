@@ -6,22 +6,21 @@ import com.example.chineselearning.data.model.ExerciseType
 import com.example.chineselearning.data.model.MatchPairItem
 import com.example.chineselearning.data.model.PictureOption
 
-// BAB 138 (New HSK 5) — Stage 3: 农业, 品种, 如此, 生物
 val bab138Stage3Part1Exercises = listOf(
     Exercise(
         id = "u138_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "农业",
-        targetPinyin = "nóngyè",
-        targetTranslation = "pertanian",
-        correctAnswer = "pertanian",
-        audioToSpeak = "农业",
+        targetHanzi = "木头",
+        targetPinyin = "mùtou",
+        targetTranslation = "kayu",
+        correctAnswer = "kayu",
+        audioToSpeak = "木头",
         pictureOptions = listOf(
-            PictureOption("u138_s3_p1_q1_o_1", "pertanian", "", R.drawable.art_nature_flower, true),
-            PictureOption("u138_s3_p1_q1_o_2", "kantor", "", R.drawable.art_work_office, false),
-            PictureOption("u138_s3_p1_q1_o_3", "bandara", "", R.drawable.art_tour_airport, false),
-            PictureOption("u138_s3_p1_q1_o_4", "mi", "", R.drawable.art_food_noodles, false)
+            PictureOption("u138_s3_p1_opt1_1", "kayu", "", R.drawable.art_etq_gift, true),
+            PictureOption("u138_s3_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u138_s3_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u138_s3_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
 
@@ -29,16 +28,16 @@ val bab138Stage3Part1Exercises = listOf(
         id = "u138_s3_p1_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "品种",
-        targetPinyin = "pǐnzhǒng",
-        targetTranslation = "varietas / jenis unggulan",
-        correctAnswer = "varietas / jenis unggulan",
-        audioToSpeak = "品种",
+        targetHanzi = "生物",
+        targetPinyin = "shēngwù",
+        targetTranslation = "makhluk hidup, organisme",
+        correctAnswer = "makhluk hidup, organisme",
+        audioToSpeak = "生物",
         pictureOptions = listOf(
-            PictureOption("u138_s3_p1_q2_o_1", "varietas / jenis unggulan", "", R.drawable.art_food_rice, true),
-            PictureOption("u138_s3_p1_q2_o_2", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u138_s3_p1_q2_o_3", "tidur", "", R.drawable.art_action_sleep, false),
-            PictureOption("u138_s3_p1_q2_o_4", "kereta", "", R.drawable.art_trans_train, false)
+            PictureOption("u138_s3_p1_opt2_1", "makhluk hidup, organisme", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u138_s3_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u138_s3_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u138_s3_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
 
@@ -48,10 +47,9 @@ val bab138Stage3Part1Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u138_s3_p1_q3_1", "农业", "nóngyè", "pertanian"),
-            MatchPairItem("u138_s3_p1_q3_2", "品种", "pǐnzhǒng", "varietas / jenis"),
-            MatchPairItem("u138_s3_p1_q3_3", "科技", "kējì", "teknologi"),
-            MatchPairItem("u138_s3_p1_q3_4", "水稻", "shuǐdào", "padi")
+            MatchPairItem("u138_s3_p1_m3_1", "木头", "mùtou", "kayu"),
+            MatchPairItem("u138_s3_p1_m3_2", "生物", "shēngwù", "makhluk hidup, organisme"),
+            MatchPairItem("u138_s3_p1_m3_3", "生肖", "shēngxiào", "shio")
         )
     ),
 
@@ -59,98 +57,86 @@ val bab138Stage3Part1Exercises = listOf(
         id = "u138_s3_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "pertanian",
-        sentenceWithBlank = "农业 (________)",
-        targetHanzi = "农业",
-        targetPinyin = "nóngyè",
-        correctAnswer = "nongye",
-        keyboardKeys = listOf("n", "o", "g", "y", "e", "a", "i", "u", "b", "d", "h", "j"),
-        audioToSpeak = "农业"
+        targetTranslation = "kayu",
+        sentenceWithBlank = "木头 (________)",
+        targetHanzi = "木头",
+        targetPinyin = "mùtou",
+        correctAnswer = "mutou",
+        keyboardKeys = listOf("m", "u", "t", "o", "a", "e", "i", "n", "g", "h", "s", "l"),
+        audioToSpeak = "木头"
     ),
 
     Exercise(
         id = "u138_s3_p1_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "varietas / jenis unggulan",
-        sentenceWithBlank = "品种 (________)",
-        targetHanzi = "品种",
-        targetPinyin = "pǐnzhǒng",
-        correctAnswer = "pinzhong",
-        keyboardKeys = listOf("p", "i", "n", "z", "h", "o", "g", "a", "e", "u", "b", "d"),
-        audioToSpeak = "品种"
+        targetTranslation = "makhluk hidup, organisme",
+        sentenceWithBlank = "生物 (________)",
+        targetHanzi = "生物",
+        targetPinyin = "shēngwù",
+        correctAnswer = "shengwu",
+        keyboardKeys = listOf("s", "h", "e", "n", "g", "w", "u", "a", "i", "o", "t", "l"),
+        audioToSpeak = "生物"
     ),
 
     Exercise(
         id = "u138_s3_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "现代 农业 科技 大大 提高 了 粮食 的 产量 与 品质",
-        targetPinyin = "Xiàndài nóngyè kējì dàdà tígāo le liángshi de chǎnliàng yǔ pǐnzhì",
-        targetTranslation = "Teknologi pertanian modern sangat meningkatkan hasil panen dan kualitas pangan.",
+        targetHanzi = "桌子 是 木头 的。",
+        targetPinyin = "Zhuōzi shì mùtou de.",
+        targetTranslation = "Meja ini terbuat dari kayu.",
+        correctAnswer = "Meja ini terbuat dari kayu.",
+        audioToSpeak = "桌子是木头的。",
         options = listOf(
-            "Teknologi pertanian modern sangat meningkatkan hasil panen dan kualitas pangan.",
-            "Layanan kereta cepat modern sangat mempersingkat waktu perjalanan antar provinsi.",
-            "Desain arsitektur hijau sangat menghemat penggunaan listrik di gedung perkantoran.",
-            "Metode belajar interaktif sangat membantu siswa mengingat kosakata baru lebih lama."
-        ),
-        correctAnswer = "Teknologi pertanian modern sangat meningkatkan hasil panen dan kualitas pangan.",
-        audioToSpeak = "现代农业科技大大提高了粮食的产量与品质。"
+            "Meja ini terbuat dari kayu.",
+            "Saya memasukkan benih ke dalam tanah.",
+            "Apa shio kamu?",
+            "Kita harus melindungi semua makhluk hidup."
+        )
     ),
 
     Exercise(
         id = "u138_s3_p1_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "农业 专家 培育 出 一 种 既 耐旱 又 高产 的 水稻 新 品种",
-        targetPinyin = "Nóngyè zhuānjiā péiyù chū yì zhǒng jì nàihàn yòu gāochǎn de shuǐdào xīn pǐnzhǒng",
-        targetTranslation = "Para ahli pertanian mengembangkan varietas padi baru yang tahan kering sekaligus berproduksi tinggi.",
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "你 的 生肖 是 什么？",
+        targetPinyin = "Nǐ de shēngxiào shì shénme?",
+        targetTranslation = "Apa shio kamu?",
+        correctAnswer = "Apa shio kamu?",
+        illustrationRes = 0,
+        audioToSpeak = "你的生肖是什么？",
         options = listOf(
-            "Para ahli pertanian mengembangkan varietas padi baru yang tahan kering sekaligus berproduksi tinggi.",
-            "Para musisi lokal menggelar konser akustik terbuka di taman kota setiap malam Minggu.",
-            "Para relawan lingkungan membersihkan sampah plastik di sepanjang pantai sejak pagi.",
-            "Para pustakawan menata koleksi buku sejarah daerah di ruang baca lantai dua."
-        ),
-        correctAnswer = "Para ahli pertanian mengembangkan varietas padi baru yang tahan kering sekaligus berproduksi tinggi.",
-        audioToSpeak = "农业专家培育出一种既耐旱又高产的水稻新品种。"
+            "Apa shio kamu?",
+            "Jenis buah sangat banyak.",
+            "Saya sama sekali tidak tahu.",
+            "Apel varietas ini sangat manis."
+        )
     ),
 
     Exercise(
         id = "u138_s3_p1_q8",
-        type = ExerciseType.FILL_BLANK,
-        title = "Lengkapi terjemahan",
-        targetHanzi = "这 家 花卉 市场 里 玫瑰花 的 品种 非常 齐全",
-        targetPinyin = "Zhè jiā huāhuì shìchǎng lǐ méiguīhuā de pǐnzhǒng fēicháng qíquán",
-        targetTranslation = "Varietas bunga mawar di pasar bunga ini sangat lengkap.",
-        sentenceWithBlank = "________ bunga mawar di pasar bunga ini sangat lengkap.",
-        options = listOf("Varietas", "Pertanian", "Shio", "Kayu"),
-        correctAnswer = "Varietas",
-        audioToSpeak = "这家花卉市场里玫瑰花的品种非常齐全。"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Meja ini terbuat dari kayu.",
+        targetHanzi = "桌子 是 木头 的。",
+        targetPinyin = "Zhuōzi shì mùtou de.",
+        wordChips = listOf("桌子:Zhuōzi", "是:shì", "木头:mùtou", "的。:de."),
+        correctAnswer = "桌子,是,木头,的。",
+        illustrationRes = 0,
+        audioToSpeak = "桌子是木头的。"
     ),
 
     Exercise(
         id = "u138_s3_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Pertanian ekologis hijau semakin populer di berbagai daerah.",
-        targetHanzi = "绿色 生态 农业 越来越 受 欢迎",
-        targetPinyin = "Lǜsè shēngtài nóngyè yuèláiyuè shòu huānyíng",
-        wordChips = listOf("绿色:Lǜsè", "生态:shēngtài", "农业:nóngyè", "越来越:yuèláiyuè", "受:shòu", "欢迎:huānyíng"),
-        correctAnswer = "绿色,生态,农业,越来越,受,欢迎",
-        illustrationRes = 0,
-        audioToSpeak = "绿色生态农业越来越受欢迎。"
-    ),
-
-    Exercise(
-        id = "u138_s3_p1_q10",
-        type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Kebun buah ini menanam banyak varietas apel manis unggulan.",
-        targetHanzi = "这 个 果园 种 了 许多 苹果 品种",
-        targetPinyin = "Zhè gè guǒyuán zhòng le xǔduō píngguǒ pǐnzhǒng",
-        wordChips = listOf("这:Zhè", "个:gè", "果园:guǒyuán", "种:zhòng", "了:le", "许多:xǔduō", "苹果:píngguǒ", "品种:pǐnzhǒng"),
-        correctAnswer = "这,个,果园,种,了,许多,苹果,品种",
-        audioToSpeak = "这个果园种了许多苹果品种。"
+        targetTranslation = "Apa shio kamu?",
+        targetHanzi = "你 的 生肖 是 什么？",
+        targetPinyin = "Nǐ de shēngxiào shì shénme?",
+        wordChips = listOf("你:Nǐ", "的:de", "生肖:shēngxiào", "是:shì", "什么？:shénme?"),
+        correctAnswer = "你,的,生肖,是,什么？",
+        audioToSpeak = "你的生肖是什么？"
     )
 )
 
@@ -159,16 +145,16 @@ val bab138Stage3Part2Exercises = listOf(
         id = "u138_s3_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "如此",
-        targetPinyin = "rúcǐ",
-        targetTranslation = "demikian / sebegitu",
-        correctAnswer = "demikian / sebegitu",
-        audioToSpeak = "如此",
+        targetHanzi = "生物",
+        targetPinyin = "shēngwù",
+        targetTranslation = "makhluk hidup, organisme",
+        correctAnswer = "makhluk hidup, organisme",
+        audioToSpeak = "生物",
         pictureOptions = listOf(
-            PictureOption("u138_s3_p2_q1_o_1", "demikian / sebegitu", "", R.drawable.art_weather_sunny, true),
-            PictureOption("u138_s3_p2_q1_o_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u138_s3_p2_q1_o_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u138_s3_p2_q1_o_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u138_s3_p2_opt1_1", "makhluk hidup, organisme", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u138_s3_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u138_s3_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u138_s3_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
 
@@ -176,16 +162,16 @@ val bab138Stage3Part2Exercises = listOf(
         id = "u138_s3_p2_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "生物",
-        targetPinyin = "shēngwù",
-        targetTranslation = "makhluk hidup / biologi",
-        correctAnswer = "makhluk hidup / biologi",
-        audioToSpeak = "生物",
+        targetHanzi = "生肖",
+        targetPinyin = "shēngxiào",
+        targetTranslation = "shio",
+        correctAnswer = "shio",
+        audioToSpeak = "生肖",
         pictureOptions = listOf(
-            PictureOption("u138_s3_p2_q2_o_1", "makhluk hidup / biologi", "", R.drawable.art_nature_bird, true),
-            PictureOption("u138_s3_p2_q2_o_2", "kopi", "", R.drawable.art_food_cup, false),
-            PictureOption("u138_s3_p2_q2_o_3", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u138_s3_p2_q2_o_4", "taksi", "", R.drawable.art_trans_taxi, false)
+            PictureOption("u138_s3_p2_opt2_1", "shio", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u138_s3_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u138_s3_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u138_s3_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
 
@@ -195,10 +181,9 @@ val bab138Stage3Part2Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u138_s3_p2_q3_1", "如此", "rúcǐ", "demikian / begitu"),
-            MatchPairItem("u138_s3_p2_q3_2", "生物", "shēngwù", "makhluk hidup"),
-            MatchPairItem("u138_s3_p2_q3_3", "美丽", "měilì", "indah"),
-            MatchPairItem("u138_s3_p2_q3_4", "保护", "bǎohù", "melindungi")
+            MatchPairItem("u138_s3_p2_m3_1", "木头", "mùtou", "kayu"),
+            MatchPairItem("u138_s3_p2_m3_2", "生物", "shēngwù", "makhluk hidup, organisme"),
+            MatchPairItem("u138_s3_p2_m3_3", "生肖", "shēngxiào", "shio")
         )
     ),
 
@@ -206,97 +191,85 @@ val bab138Stage3Part2Exercises = listOf(
         id = "u138_s3_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "demikian / sebegitu",
-        sentenceWithBlank = "如此 (________)",
-        targetHanzi = "如此",
-        targetPinyin = "rúcǐ",
-        correctAnswer = "ruci",
-        keyboardKeys = listOf("r", "u", "c", "i", "a", "e", "o", "b", "d", "g", "h", "j"),
-        audioToSpeak = "如此"
+        targetTranslation = "makhluk hidup, organisme",
+        sentenceWithBlank = "生物 (________)",
+        targetHanzi = "生物",
+        targetPinyin = "shēngwù",
+        correctAnswer = "shengwu",
+        keyboardKeys = listOf("s", "h", "e", "n", "g", "w", "u", "a", "i", "o", "t", "l"),
+        audioToSpeak = "生物"
     ),
 
     Exercise(
         id = "u138_s3_p2_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "makhluk hidup / biologi",
-        sentenceWithBlank = "生物 (________)",
-        targetHanzi = "生物",
-        targetPinyin = "shēngwù",
-        correctAnswer = "shengwu",
-        keyboardKeys = listOf("s", "h", "e", "n", "g", "w", "u", "a", "i", "o", "b", "d"),
-        audioToSpeak = "生物"
+        targetTranslation = "shio",
+        sentenceWithBlank = "生肖 (________)",
+        targetHanzi = "生肖",
+        targetPinyin = "shēngxiào",
+        correctAnswer = "shengxiao",
+        keyboardKeys = listOf("s", "h", "e", "n", "g", "x", "i", "a", "o", "u", "t", "l"),
+        audioToSpeak = "生肖"
     ),
 
     Exercise(
         id = "u138_s3_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "我 从未 见过 如此 壮观 的 原始 森林 景色",
-        targetPinyin = "Wǒ cóngwèi jiànguò rúcǐ zhuàngguān de yuánshǐ sēnlín jǐngsè",
-        targetTranslation = "Saya belum pernah melihat pemandangan hutan purba yang sedemikian megah.",
+        targetHanzi = "我们 要 保护 所有 的 生物。",
+        targetPinyin = "Wǒmen yào bǎohù suǒyǒu de shēngwù.",
+        targetTranslation = "Kita harus melindungi semua makhluk hidup.",
+        correctAnswer = "Kita harus melindungi semua makhluk hidup.",
+        audioToSpeak = "我们要保护所有的生物。",
         options = listOf(
-            "Saya belum pernah melihat pemandangan hutan purba yang sedemikian megah.",
-            "Saya selalu membawa botol air minum sendiri setiap kali pergi ke kantor.",
-            "Saya berencana mengunjungi museum sejarah kota bersama teman akhir pekan ini.",
-            "Saya suka mendengarkan musik klasik pelan saat membaca buku di ruang tamu."
-        ),
-        correctAnswer = "Saya belum pernah melihat pemandangan hutan purba yang sedemikian megah.",
-        audioToSpeak = "我从未见过如此壮观的原始森林景色。"
+            "Kita harus melindungi semua makhluk hidup.",
+            "Meja ini terbuat dari kayu.",
+            "Apa shio kamu?",
+            "Dia membuat sebuah kursi dari kayu."
+        )
     ),
 
     Exercise(
         id = "u138_s3_p2_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "热带 雨林 为 无数 珍稀 生物 提供 了 温暖 的 家园",
-        targetPinyin = "Rèdài yǔlín wèi wúshù zhēnxī shēngwù tígōng le wēnnuǎn de jiāyuán",
-        targetTranslation = "Hutan hujan tropis menyediakan rumah yang hangat bagi tak terhitung makhluk hidup langka.",
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "他 用 木头 做 一把 椅子。",
+        targetPinyin = "Tā yòng mùtou zuò yībǎ yǐzi.",
+        targetTranslation = "Dia membuat sebuah kursi dari kayu.",
+        correctAnswer = "Dia membuat sebuah kursi dari kayu.",
+        illustrationRes = 0,
+        audioToSpeak = "他用木头做一把椅子。",
         options = listOf(
-            "Hutan hujan tropis menyediakan rumah yang hangat bagi tak terhitung makhluk hidup langka.",
-            "Perpustakaan kota menyediakan ruang baca yang tenang bagi seluruh pelajar setiap hari.",
-            "Pasar pagi menyediakan sayuran segar dan buah lokal dengan harga yang terjangkau.",
-            "Stasiun kereta cepat menyediakan ruang tunggu yang luas dan nyaman bagi penumpang."
-        ),
-        correctAnswer = "Hutan hujan tropis menyediakan rumah yang hangat bagi tak terhitung makhluk hidup langka.",
-        audioToSpeak = "热带雨林为无数珍稀生物提供了温暖的家园。"
+            "Dia membuat sebuah kursi dari kayu.",
+            "Saya sama sekali tidak tahu.",
+            "Apel varietas ini sangat manis.",
+            "Jenis bunga di toko sangat beragam."
+        )
     ),
 
     Exercise(
         id = "u138_s3_p2_q8",
-        type = ExerciseType.FILL_BLANK,
-        title = "Lengkapi terjemahan",
-        targetHanzi = "保护 生物 多样性 对 维持 地球 生态 平衡 至关重要",
-        targetPinyin = "Bǎohù shēngwù duōyàngxìng duì wéichí dìqiú shēngtài pínghéng zhìguānzhòngyào",
-        targetTranslation = "Melindungi keanekaragaman makhluk hidup sangat penting untuk menjaga keseimbangan ekosistem bumi.",
-        sentenceWithBlank = "Melindungi keanekaragaman ________ sangat penting untuk menjaga keseimbangan ekosistem bumi.",
-        options = listOf("makhluk hidup", "kayu", "shio", "kabupaten"),
-        correctAnswer = "makhluk hidup",
-        audioToSpeak = "保护生物多样性对维持地球生态平衡至关重要。"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Kita harus melindungi semua makhluk hidup.",
+        targetHanzi = "我们 要 保护 所有 的 生物。",
+        targetPinyin = "Wǒmen yào bǎohù suǒyǒu de shēngwù.",
+        wordChips = listOf("我们:Wǒmen", "要:yào", "保护:bǎohù", "所有:suǒyǒu", "的:de", "生物。:shēngwù."),
+        correctAnswer = "我们,要,保护,所有,的,生物。",
+        illustrationRes = 0,
+        audioToSpeak = "我们要保护所有的生物。"
     ),
 
     Exercise(
         id = "u138_s3_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Tidak disangka bunga di pegunungan ini bisa mekar sedemikian indah.",
-        targetHanzi = "没想到 山上 的 花 开得 如此 灿烂",
-        targetPinyin = "Méixiǎngdào shānshàng de huā kāide rúcǐ cànlàn",
-        wordChips = listOf("没想到:Méixiǎngdào", "山上:shānshàng", "的:de", "花:huā", "开得:kāide", "如此:rúcǐ", "灿烂:cànlàn"),
-        correctAnswer = "没想到,山上,的,花,开得,如此,灿烂",
-        illustrationRes = 0,
-        audioToSpeak = "没想到山上的花开得如此灿烂。"
-    ),
-
-    Exercise(
-        id = "u138_s3_p2_q10",
-        type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Semua makhluk hidup di bumi membutuhkan air dan sinar matahari.",
-        targetHanzi = "地球 上 的 生物 都 需要 水 和 阳光",
-        targetPinyin = "Dìqiú shàng de shēngwù dōu xūyào shuǐ hé yángguāng",
-        wordChips = listOf("地球:Dìqiú", "上:shàng", "的:de", "生物:shēngwù", "都:dōu", "需要:xūyào", "水:shuǐ", "和:hé", "阳光:yángguāng"),
-        correctAnswer = "地球,上,的,生物,都,需要,水,和,阳光",
-        audioToSpeak = "地球上的生物都需要水和阳光。"
+        targetTranslation = "Dia membuat sebuah kursi dari kayu.",
+        targetHanzi = "他 用 木头 做 一把 椅子。",
+        targetPinyin = "Tā yòng mùtou zuò yībǎ yǐzi.",
+        wordChips = listOf("他:Tā", "用:yòng", "木头:mùtou", "做:zuò", "一把:yībǎ", "椅子。:yǐzi."),
+        correctAnswer = "他,用,木头,做,一把,椅子。",
+        audioToSpeak = "他用木头做一把椅子。"
     )
 )

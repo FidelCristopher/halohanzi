@@ -6,22 +6,21 @@ import com.example.chineselearning.data.model.ExerciseType
 import com.example.chineselearning.data.model.MatchPairItem
 import com.example.chineselearning.data.model.PictureOption
 
-// BAB 125 (New HSK 5) — Stage 1: 安全带, 包裹, 包含, 包括
 val bab125Stage1Part1Exercises = listOf(
     Exercise(
         id = "u125_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "安全带",
-        targetPinyin = "ānquándài",
-        targetTranslation = "sabuk pengaman",
-        correctAnswer = "sabuk pengaman",
-        audioToSpeak = "安全带",
+        targetHanzi = "平安",
+        targetPinyin = "píng’ān",
+        targetTranslation = "Aman / selamat",
+        correctAnswer = "Aman / selamat",
+        audioToSpeak = "平安",
         pictureOptions = listOf(
-            PictureOption("u125_s1_p1_q1_o_1", "sabuk pengaman", "", R.drawable.art_trans_car, true),
-            PictureOption("u125_s1_p1_q1_o_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u125_s1_p1_q1_o_3", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u125_s1_p1_q1_o_4", "bandara", "", R.drawable.art_tour_airport, false)
+            PictureOption("u125_s1_p1_opt1_1", "Aman / selamat", "", R.drawable.art_etq_bow, true),
+            PictureOption("u125_s1_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u125_s1_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u125_s1_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
 
@@ -29,16 +28,16 @@ val bab125Stage1Part1Exercises = listOf(
         id = "u125_s1_p1_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "包裹",
-        targetPinyin = "bāoguǒ",
-        targetTranslation = "paket / parsel",
-        correctAnswer = "paket / parsel",
-        audioToSpeak = "包裹",
+        targetHanzi = "保安",
+        targetPinyin = "bǎo’ān",
+        targetTranslation = "Satpam / penjaga keamanan",
+        correctAnswer = "Satpam / penjaga keamanan",
+        audioToSpeak = "保安",
         pictureOptions = listOf(
-            PictureOption("u125_s1_p1_q2_o_1", "paket / parsel", "", R.drawable.art_etq_gift, true),
-            PictureOption("u125_s1_p1_q2_o_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u125_s1_p1_q2_o_3", "koper", "", R.drawable.art_tour_travel, false),
-            PictureOption("u125_s1_p1_q2_o_4", "buku", "", R.drawable.art_edu_book_chinese, false)
+            PictureOption("u125_s1_p1_opt2_1", "Satpam / penjaga keamanan", "", R.drawable.art_etq_gift, true),
+            PictureOption("u125_s1_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u125_s1_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u125_s1_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
 
@@ -48,10 +47,9 @@ val bab125Stage1Part1Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u125_s1_p1_q3_1", "安全带", "ānquándài", "sabuk pengaman"),
-            MatchPairItem("u125_s1_p1_q3_2", "包裹", "bāoguǒ", "paket / parsel"),
-            MatchPairItem("u125_s1_p1_q3_3", "系好", "jìhǎo", "memasang erat"),
-            MatchPairItem("u125_s1_p1_q3_4", "签收", "qiānshōu", "menandatangani terima")
+            MatchPairItem("u125_s1_p1_m3_1", "平安", "píng’ān", "Aman / selamat"),
+            MatchPairItem("u125_s1_p1_m3_2", "保安", "bǎo’ān", "Satpam / penjaga keamanan"),
+            MatchPairItem("u125_s1_p1_m3_3", "安全带", "ānquándài", "Sabuk pengaman")
         )
     ),
 
@@ -59,98 +57,86 @@ val bab125Stage1Part1Exercises = listOf(
         id = "u125_s1_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "sabuk pengaman",
-        sentenceWithBlank = "安全带 (________)",
-        targetHanzi = "安全带",
-        targetPinyin = "ānquándài",
-        correctAnswer = "anquandai",
-        keyboardKeys = listOf("a", "n", "q", "u", "d", "i", "e", "o", "b", "g", "h", "j"),
-        audioToSpeak = "安全带"
+        targetTranslation = "Aman / selamat",
+        sentenceWithBlank = "平安 (________)",
+        targetHanzi = "平安",
+        targetPinyin = "píng’ān",
+        correctAnswer = "pingan",
+        keyboardKeys = listOf("p", "i", "n", "g", "a", "e", "o", "u", "h", "s", "t", "l"),
+        audioToSpeak = "平安"
     ),
 
     Exercise(
         id = "u125_s1_p1_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "paket / parsel",
-        sentenceWithBlank = "包裹 (________)",
-        targetHanzi = "包裹",
-        targetPinyin = "bāoguǒ",
-        correctAnswer = "baoguo",
-        keyboardKeys = listOf("b", "a", "o", "g", "u", "e", "i", "d", "h", "j", "l", "m"),
-        audioToSpeak = "包裹"
+        targetTranslation = "Satpam / penjaga keamanan",
+        sentenceWithBlank = "保安 (________)",
+        targetHanzi = "保安",
+        targetPinyin = "bǎo’ān",
+        correctAnswer = "baoan",
+        keyboardKeys = listOf("b", "a", "o", "n", "e", "i", "u", "g", "h", "s", "t", "l"),
+        audioToSpeak = "保安"
     ),
 
     Exercise(
         id = "u125_s1_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "无论 坐 前排 还是 后排 上车 后 都 请 系好 安全带",
-        targetPinyin = "Wúlùn zuò qiánpái háishi hòupái shàngchē hòu dōu qǐng jìhǎo ānquándài",
-        targetTranslation = "Baik duduk di kursi depan maupun belakang, setelah naik mobil harap pasang sabuk pengaman.",
+        targetHanzi = "祝 你 一路 平安！",
+        targetPinyin = "Zhù nǐ yílù píng’ān!",
+        targetTranslation = "Semoga kamu selamat di jalan!",
+        correctAnswer = "Semoga kamu selamat di jalan!",
+        audioToSpeak = "祝你一路平安！",
         options = listOf(
-            "Baik duduk di kursi depan maupun belakang, setelah naik mobil harap pasang sabuk pengaman.",
-            "Baik saat hujan maupun cerah, sebelum berangkat kerja harap cek jadwal kereta.",
-            "Baik di rumah maupun di kantor, setiap selesai bekerja harap rapikan meja.",
-            "Baik pagi maupun malam, sebelum menyantap makanan harap cuci tangan bersih."
-        ),
-        correctAnswer = "Baik duduk di kursi depan maupun belakang, setelah naik mobil harap pasang sabuk pengaman.",
-        audioToSpeak = "无论坐前排还是后排上车后都请系好安全带。"
+            "Semoga kamu selamat di jalan!",
+            "Keluar rumah jangan lupa mengunci pintu.",
+            "Gelas ini bocor air.",
+            "Komputer rusak, perlu dibawa untuk diperbaiki."
+        )
     ),
 
     Exercise(
         id = "u125_s1_p1_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "快递员 刚才 把 我 在 网上 买 的 包裹 送到 了 门口",
-        targetPinyin = "Kuàidìyuán gāngcái bǎ wǒ zài wǎngshàng mǎi de bāoguǒ sòngdào le ménkǒu",
-        targetTranslation = "Kurir baru saja mengantarkan paket yang saya beli secara daring ke depan pintu.",
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "请 系好 安全带。",
+        targetPinyin = "Qǐng jìhǎo ānquándài.",
+        targetTranslation = "Silakan pasang sabuk pengaman.",
+        correctAnswer = "Silakan pasang sabuk pengaman.",
+        illustrationRes = 0,
+        audioToSpeak = "请系好安全带。",
         options = listOf(
-            "Kurir baru saja mengantarkan paket yang saya beli secara daring ke depan pintu.",
-            "Teknisi baru saja memperbaiki pipa air yang bocor di kamar mandi lantai dua.",
-            "Tetangga baru saja membawakan sekeranjang jeruk manis hasil panen kebun.",
-            "Guru baru saja membagikan jadwal ujian semester kepada seluruh siswa di kelas."
-        ),
-        correctAnswer = "Kurir baru saja mengantarkan paket yang saya beli secara daring ke depan pintu.",
-        audioToSpeak = "快递员刚才把我在网上买的包裹送到了门口。"
+            "Silakan pasang sabuk pengaman.",
+            "Komputer rusak, perlu dibawa untuk diperbaiki.",
+            "Tolong periksa apakah jendela sudah terkunci dengan baik?",
+            "Saya memerlukan satu set perkakas."
+        )
     ),
 
     Exercise(
         id = "u125_s1_p1_q8",
-        type = ExerciseType.FILL_BLANK,
-        title = "Lengkapi terjemahan",
-        targetHanzi = "飞机 起飞 和 降落 前 乘客 必须 系紧 安全带",
-        targetPinyin = "Fēijī qǐfēi hé jiàngluò qián chéngkè bìxū jìjǐn ānquándài",
-        targetTranslation = "Sebelum pesawat lepas landas dan mendarat, penumpang wajib mengencangkan sabuk pengaman.",
-        sentenceWithBlank = "Sebelum pesawat lepas landas dan mendarat, penumpang wajib mengencangkan ________.",
-        options = listOf("sabuk pengaman", "kode QR", "perkakas", "gembok"),
-        correctAnswer = "sabuk pengaman",
-        audioToSpeak = "飞机起飞和降落前乘客必须系紧安全带。"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Semoga kamu selamat di jalan!",
+        targetHanzi = "祝 你 一路 平安！",
+        targetPinyin = "Zhù nǐ yílù píng’ān!",
+        wordChips = listOf("祝:Zhù", "你:nǐ", "一路:yílù", "平安！:píng’ān!"),
+        correctAnswer = "祝,你,一路,平安！",
+        illustrationRes = 0,
+        audioToSpeak = "祝你一路平安！"
     ),
 
     Exercise(
         id = "u125_s1_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Ibu mengirim sebuah paket berisi makanan khas kampung halaman.",
-        targetHanzi = "妈妈 寄 来 了 一 个 大 包裹",
-        targetPinyin = "Māma jì lái le yí gè dà bāoguǒ",
-        wordChips = listOf("妈妈:Māma", "寄:jì", "来:lái", "了:le", "一:yí", "个:gè", "大:dà", "包裹:bāoguǒ"),
-        correctAnswer = "妈妈,寄,来,了,一,个,大,包裹",
-        illustrationRes = 0,
-        audioToSpeak = "妈妈寄来了一个大包裹。"
-    ),
-
-    Exercise(
-        id = "u125_s1_p1_q10",
-        type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Memakai sabuk pengaman dengan benar melindungi keselamatan kita di jalan.",
-        targetHanzi = "系好 安全带 能 保护 出行 安全",
-        targetPinyin = "Jìhǎo ānquándài néng bǎohù chūxíng ānquán",
-        wordChips = listOf("系好:Jìhǎo", "安全带:ānquándài", "能:néng", "保护:bǎohù", "出行:chūxíng", "安全:ānquán"),
-        correctAnswer = "系好,安全带,能,保护,出行,安全",
-        audioToSpeak = "系好安全带能保护出行安全。"
+        targetTranslation = "Silakan pasang sabuk pengaman.",
+        targetHanzi = "请 系好 安全带。",
+        targetPinyin = "Qǐng jìhǎo ānquándài.",
+        wordChips = listOf("请:Qǐng", "系好:jìhǎo", "安全带。:ānquándài."),
+        correctAnswer = "请,系好,安全带。",
+        audioToSpeak = "请系好安全带。"
     )
 )
 
@@ -159,16 +145,16 @@ val bab125Stage1Part2Exercises = listOf(
         id = "u125_s1_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "包含",
-        targetPinyin = "bāohán",
-        targetTranslation = "mengandung / memuat",
-        correctAnswer = "mengandung / memuat",
-        audioToSpeak = "包含",
+        targetHanzi = "保安",
+        targetPinyin = "bǎo’ān",
+        targetTranslation = "Satpam / penjaga keamanan",
+        correctAnswer = "Satpam / penjaga keamanan",
+        audioToSpeak = "保安",
         pictureOptions = listOf(
-            PictureOption("u125_s1_p2_q1_o_1", "mengandung / memuat", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u125_s1_p2_q1_o_2", "jam dinding", "", R.drawable.art_time_clock, false),
-            PictureOption("u125_s1_p2_q1_o_3", "kalender", "", R.drawable.art_cal_today, false),
-            PictureOption("u125_s1_p2_q1_o_4", "sepatu", "", R.drawable.art_cloth_shoes, false)
+            PictureOption("u125_s1_p2_opt1_1", "Satpam / penjaga keamanan", "", R.drawable.art_gram_future, true),
+            PictureOption("u125_s1_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u125_s1_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u125_s1_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
 
@@ -176,16 +162,16 @@ val bab125Stage1Part2Exercises = listOf(
         id = "u125_s1_p2_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "包括",
-        targetPinyin = "bāokuò",
-        targetTranslation = "mencakup / termasuk",
-        correctAnswer = "mencakup / termasuk",
-        audioToSpeak = "包括",
+        targetHanzi = "安全带",
+        targetPinyin = "ānquándài",
+        targetTranslation = "Sabuk pengaman",
+        correctAnswer = "Sabuk pengaman",
+        audioToSpeak = "安全带",
         pictureOptions = listOf(
-            PictureOption("u125_s1_p2_q2_o_1", "mencakup / termasuk", "", R.drawable.art_edu_notebook, true),
-            PictureOption("u125_s1_p2_q2_o_2", "pena", "", R.drawable.art_edu_pen_pencil, false),
-            PictureOption("u125_s1_p2_q2_o_3", "sekolah", "", R.drawable.art_edu_school, false),
-            PictureOption("u125_s1_p2_q2_o_4", "ujian", "", R.drawable.art_edu_exam_test, false)
+            PictureOption("u125_s1_p2_opt2_1", "Sabuk pengaman", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u125_s1_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u125_s1_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u125_s1_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
 
@@ -195,10 +181,9 @@ val bab125Stage1Part2Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u125_s1_p2_q3_1", "包含", "bāohán", "mengandung / memuat"),
-            MatchPairItem("u125_s1_p2_q3_2", "包括", "bāokuò", "mencakup / termasuk"),
-            MatchPairItem("u125_s1_p2_q3_3", "服务", "fúwù", "layanan"),
-            MatchPairItem("u125_s1_p2_q3_4", "费用", "fèiyòng", "biaya")
+            MatchPairItem("u125_s1_p2_m3_1", "平安", "píng’ān", "Aman / selamat"),
+            MatchPairItem("u125_s1_p2_m3_2", "保安", "bǎo’ān", "Satpam / penjaga keamanan"),
+            MatchPairItem("u125_s1_p2_m3_3", "安全带", "ānquándài", "Sabuk pengaman")
         )
     ),
 
@@ -206,97 +191,85 @@ val bab125Stage1Part2Exercises = listOf(
         id = "u125_s1_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "mengandung / memuat",
-        sentenceWithBlank = "包含 (________)",
-        targetHanzi = "包含",
-        targetPinyin = "bāohán",
-        correctAnswer = "baohan",
-        keyboardKeys = listOf("b", "a", "o", "h", "n", "e", "i", "u", "d", "g", "j", "l"),
-        audioToSpeak = "包含"
+        targetTranslation = "Satpam / penjaga keamanan",
+        sentenceWithBlank = "保安 (________)",
+        targetHanzi = "保安",
+        targetPinyin = "bǎo’ān",
+        correctAnswer = "baoan",
+        keyboardKeys = listOf("b", "a", "o", "n", "e", "i", "u", "g", "h", "s", "t", "l"),
+        audioToSpeak = "保安"
     ),
 
     Exercise(
         id = "u125_s1_p2_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "mencakup / termasuk",
-        sentenceWithBlank = "包括 (________)",
-        targetHanzi = "包括",
-        targetPinyin = "bāokuò",
-        correctAnswer = "baokuo",
-        keyboardKeys = listOf("b", "a", "o", "k", "u", "e", "i", "d", "g", "h", "j", "l"),
-        audioToSpeak = "包括"
+        targetTranslation = "Sabuk pengaman",
+        sentenceWithBlank = "安全带 (________)",
+        targetHanzi = "安全带",
+        targetPinyin = "ānquándài",
+        correctAnswer = "anquandai",
+        keyboardKeys = listOf("a", "n", "q", "u", "d", "i", "e", "o", "g", "h", "s", "t"),
+        audioToSpeak = "安全带"
     ),
 
     Exercise(
         id = "u125_s1_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "这 份 维修 报价单 已经 包含 了 零件费 和 人工费",
-        targetPinyin = "Zhè fèn wéixiū bàojiàdān yǐjīng bāohán le língjiànfèi hé réngōngfèi",
-        targetTranslation = "Rincian biaya perbaikan ini sudah memuat biaya suku cadang dan tenaga kerja.",
+        targetHanzi = "门口 的 保安 叔叔 非常 热情。",
+        targetPinyin = "Ménkǒu de bǎo’ān shūshu fēicháng rèqíng.",
+        targetTranslation = "Paman satpam di pintu masuk sangat ramah.",
+        correctAnswer = "Paman satpam di pintu masuk sangat ramah.",
+        audioToSpeak = "门口的保安叔叔非常热情。",
         options = listOf(
-            "Rincian biaya perbaikan ini sudah memuat biaya suku cadang dan tenaga kerja.",
-            "Panduan wisata ini sudah mencantumkan peta stasiun dan daftar hotel terdekat.",
-            "Laporan tahunan ini sudah merangkum pencapaian seluruh divisi perusahaan.",
-            "Jadwal kuliah ini sudah disesuaikan dengan waktu praktikum laboratorium."
-        ),
-        correctAnswer = "Rincian biaya perbaikan ini sudah memuat biaya suku cadang dan tenaga kerja.",
-        audioToSpeak = "这份维修报价单已经包含了零件费和人工费。"
+            "Paman satpam di pintu masuk sangat ramah.",
+            "Gelas ini bocor air.",
+            "Komputer rusak, perlu dibawa untuk diperbaiki.",
+            "Tolong periksa apakah jendela sudah terkunci dengan baik?"
+        )
     ),
 
     Exercise(
         id = "u125_s1_p2_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "社区 便民 服务 包括 家电 维修 快递 代收 和 保洁",
-        targetPinyin = "Shèqū biànmín fúwù bāokuò jiādiàn wéixiū kuàidì dàishōu hé bǎojié",
-        targetTranslation = "Layanan warga komunitas mencakup perbaikan elektronik, titip paket, dan kebersihan.",
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "坐 汽车 一定 要 系好 安全带。",
+        targetPinyin = "Zuò qìchē yídìng yào jìhǎo ānquándài.",
+        targetTranslation = "Naik mobil harus selalu memasang sabuk pengaman.",
+        correctAnswer = "Naik mobil harus selalu memasang sabuk pengaman.",
+        illustrationRes = 0,
+        audioToSpeak = "坐汽车一定要系好安全带。",
         options = listOf(
-            "Layanan warga komunitas mencakup perbaikan elektronik, titip paket, dan kebersihan.",
-            "Menu sarapan hotel menyajikan roti panggang, buah segar, susu kedelai, dan teh.",
-            "Program pelatihan kerja melatih komunikasi bisnis, negosiasi, dan manajemen waktu.",
-            "Fasilitas olahraga taman menyediakan lapangan basket, lintasan lari, dan alat kebugaran."
-        ),
-        correctAnswer = "Layanan warga komunitas mencakup perbaikan elektronik, titip paket, dan kebersihan.",
-        audioToSpeak = "社区便民服务包括家电维修快递代收和保洁。"
+            "Naik mobil harus selalu memasang sabuk pengaman.",
+            "Tolong periksa apakah jendela sudah terkunci dengan baik?",
+            "Saya memerlukan satu set perkakas.",
+            "Akhir pekan saya membantu ibu mengerjakan pekerjaan rumah."
+        )
     ),
 
     Exercise(
         id = "u125_s1_p2_q8",
-        type = ExerciseType.FILL_BLANK,
-        title = "Lengkapi terjemahan",
-        targetHanzi = "这 本 生活 指南 涵盖 范围 很 广 包括 居家 安全 常识",
-        targetPinyin = "Zhè běn shēnghuó zhǐnán hángài fànwéi hěn guǎng bāokuò jūjiā ānquán chángshí",
-        targetTranslation = "Buku panduan hidup ini cakupannya luas, termasuk pengetahuan dasar keamanan rumah.",
-        sentenceWithBlank = "Buku panduan hidup ini cakupannya luas, ________ pengetahuan dasar keamanan rumah.",
-        options = listOf("termasuk", "bocor", "miskin", "tidak terkait"),
-        correctAnswer = "termasuk",
-        audioToSpeak = "这本生活指南涵盖范围很广包括居家安全常识。"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Paman satpam di pintu masuk sangat ramah.",
+        targetHanzi = "门口 的 保安 叔叔 非常 热情。",
+        targetPinyin = "Ménkǒu de bǎo’ān shūshu fēicháng rèqíng.",
+        wordChips = listOf("门口:Ménkǒu", "的:de", "保安:bǎo’ān", "叔叔:shūshu", "非常:fēicháng", "热情。:rèqíng."),
+        correctAnswer = "门口,的,保安,叔叔,非常,热情。",
+        illustrationRes = 0,
+        audioToSpeak = "门口的保安叔叔非常热情。"
     ),
 
     Exercise(
         id = "u125_s1_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Kata-kata sederhana ini mengandung rasa terima kasih yang tulus.",
-        targetHanzi = "这 句 话 包含 着 深厚 情谊",
-        targetPinyin = "Zhè jù huà bāohán zhe shēnhòu qíngyì",
-        wordChips = listOf("这:Zhè", "句:jù", "话:huà", "包含:bāohán", "着:zhe", "深厚:shēnhòu", "情谊:qíngyì"),
-        correctAnswer = "这,句,话,包含,着,深厚,情谊",
-        illustrationRes = 0,
-        audioToSpeak = "这句话包含着深厚情谊。"
-    ),
-
-    Exercise(
-        id = "u125_s1_p2_q10",
-        type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Biaya paket layanan ini sudah mencakup pemasangan dan perawatan.",
-        targetHanzi = "服务 范围 包括 安装 与 维修",
-        targetPinyin = "Fúwù fànwéi bāokuò ānzhuāng yǔ wéixiū",
-        wordChips = listOf("服务:Fúwù", "范围:fànwéi", "包括:bāokuò", "安装:ānzhuāng", "与:yǔ", "维修:wéixiū"),
-        correctAnswer = "服务,范围,包括,安装,与,维修",
-        audioToSpeak = "服务范围包括安装与维修。"
+        targetTranslation = "Naik mobil harus selalu memasang sabuk pengaman.",
+        targetHanzi = "坐 汽车 一定 要 系好 安全带。",
+        targetPinyin = "Zuò qìchē yídìng yào jìhǎo ānquándài.",
+        wordChips = listOf("坐:Zuò", "汽车:qìchē", "一定:yídìng", "要:yào", "系好:jìhǎo", "安全带。:ānquándài."),
+        correctAnswer = "坐,汽车,一定,要,系好,安全带。",
+        audioToSpeak = "坐汽车一定要系好安全带。"
     )
 )

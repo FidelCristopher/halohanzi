@@ -6,22 +6,21 @@ import com.example.chineselearning.data.model.ExerciseType
 import com.example.chineselearning.data.model.MatchPairItem
 import com.example.chineselearning.data.model.PictureOption
 
-// BAB 118 (New HSK 5) — Stage 3: 忙碌, 汽油, 强调, 上下
 val bab118Stage3Part1Exercises = listOf(
     Exercise(
         id = "u118_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "忙碌",
-        targetPinyin = "mánglù",
-        targetTranslation = "sibuk",
-        correctAnswer = "sibuk",
-        audioToSpeak = "忙碌",
+        targetHanzi = "豆腐",
+        targetPinyin = "dòufu",
+        targetTranslation = "Tahu",
+        correctAnswer = "Tahu",
+        audioToSpeak = "豆腐",
         pictureOptions = listOf(
-            PictureOption("u118_s3_p1_q1_o_1", "sibuk", "", R.drawable.art_work_office, true),
-            PictureOption("u118_s3_p1_q1_o_2", "berlibur", "", R.drawable.art_tour_travel, false),
-            PictureOption("u118_s3_p1_q1_o_3", "berenang", "", R.drawable.art_sport_swim, false),
-            PictureOption("u118_s3_p1_q1_o_4", "bernyanyi", "", R.drawable.art_digi_music_sing, false)
+            PictureOption("u118_s3_p1_opt1_1", "Tahu", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u118_s3_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u118_s3_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u118_s3_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
 
@@ -29,16 +28,16 @@ val bab118Stage3Part1Exercises = listOf(
         id = "u118_s3_p1_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "汽油",
-        targetPinyin = "qìyóu",
-        targetTranslation = "bensin",
-        correctAnswer = "bensin",
-        audioToSpeak = "汽油",
+        targetHanzi = "豆浆",
+        targetPinyin = "dòujiāng",
+        targetTranslation = "Susu kedelai",
+        correctAnswer = "Susu kedelai",
+        audioToSpeak = "豆浆",
         pictureOptions = listOf(
-            PictureOption("u118_s3_p1_q2_o_1", "bensin", "", R.drawable.art_trans_car, true),
-            PictureOption("u118_s3_p1_q2_o_2", "kereta api", "", R.drawable.art_trans_train, false),
-            PictureOption("u118_s3_p1_q2_o_3", "bandara", "", R.drawable.art_tour_airport, false),
-            PictureOption("u118_s3_p1_q2_o_4", "apotek", "", R.drawable.art_med_pharmacy, false)
+            PictureOption("u118_s3_p1_opt2_1", "Susu kedelai", "", R.drawable.art_log_question, true),
+            PictureOption("u118_s3_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u118_s3_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u118_s3_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
 
@@ -48,10 +47,9 @@ val bab118Stage3Part1Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u118_s3_p1_q3_1", "忙碌", "mánglù", "sibuk"),
-            MatchPairItem("u118_s3_p1_q3_2", "汽油", "qìyóu", "bensin"),
-            MatchPairItem("u118_s3_p1_q3_3", "加油站", "jiāyóuzhàn", "pom bensin"),
-            MatchPairItem("u118_s3_p1_q3_4", "充实", "chōngshí", "penuh makna")
+            MatchPairItem("u118_s3_p1_m3_1", "豆腐", "dòufu", "Tahu"),
+            MatchPairItem("u118_s3_p1_m3_2", "豆浆", "dòujiāng", "Susu kedelai"),
+            MatchPairItem("u118_s3_p1_m3_3", "油条", "yóutiáo", "Cakwe / adonan goreng")
         )
     ),
 
@@ -59,98 +57,86 @@ val bab118Stage3Part1Exercises = listOf(
         id = "u118_s3_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "sibuk",
-        sentenceWithBlank = "忙碌 (________)",
-        targetHanzi = "忙碌",
-        targetPinyin = "mánglù",
-        correctAnswer = "manglu",
-        keyboardKeys = listOf("m", "a", "n", "g", "l", "u", "e", "i", "o", "b", "d", "h"),
-        audioToSpeak = "忙碌"
+        targetTranslation = "Tahu",
+        sentenceWithBlank = "豆腐 (________)",
+        targetHanzi = "豆腐",
+        targetPinyin = "dòufu",
+        correctAnswer = "doufu",
+        keyboardKeys = listOf("d", "o", "u", "f", "a", "e", "i", "n", "g", "h", "s", "t"),
+        audioToSpeak = "豆腐"
     ),
 
     Exercise(
         id = "u118_s3_p1_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "bensin",
-        sentenceWithBlank = "汽油 (________)",
-        targetHanzi = "汽油",
-        targetPinyin = "qìyóu",
-        correctAnswer = "qiyou",
-        keyboardKeys = listOf("q", "i", "y", "o", "u", "a", "e", "b", "d", "g", "h", "j"),
-        audioToSpeak = "汽油"
+        targetTranslation = "Susu kedelai",
+        sentenceWithBlank = "豆浆 (________)",
+        targetHanzi = "豆浆",
+        targetPinyin = "dòujiāng",
+        correctAnswer = "doujiang",
+        keyboardKeys = listOf("d", "o", "u", "j", "i", "a", "n", "g", "e", "h", "s", "t"),
+        audioToSpeak = "豆浆"
     ),
 
     Exercise(
         id = "u118_s3_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "工作 再 忙碌 也 要 记得 按时 吃饭 休息",
-        targetPinyin = "Gōngzuò zài mánglù yě yào jìde ànshí chīfàn xiūxi",
-        targetTranslation = "Sesibuk apa pun pekerjaan, tetap harus ingat makan dan istirahat tepat waktu.",
+        targetHanzi = "我 早上 喝 热 豆浆。",
+        targetPinyin = "Wǒ zǎoshang hē rè dòujiāng.",
+        targetTranslation = "Pagi hari saya minum susu kedelai hangat.",
+        correctAnswer = "Pagi hari saya minum susu kedelai hangat.",
+        audioToSpeak = "我早上喝热豆浆。",
         options = listOf(
-            "Sesibuk apa pun pekerjaan, tetap harus ingat makan dan istirahat tepat waktu.",
-            "Sejauh apa pun perjalanan, tetap harus menjaga barang bawaan dengan aman.",
-            "Sesulit apa pun ujian, tetap harus percaya diri dan membaca soal dengan teliti.",
-            "Sedingin apa pun cuaca, tetap harus rutin berolahraga ringan setiap pagi."
-        ),
-        correctAnswer = "Sesibuk apa pun pekerjaan, tetap harus ingat makan dan istirahat tepat waktu.",
-        audioToSpeak = "工作再忙碌也要记得按时吃饭休息。"
+            "Pagi hari saya minum susu kedelai hangat.",
+            "Musim gugur adalah musim yang baik untuk memanen buah.",
+            "Sepiring tahu ini sangat enak.",
+            "Ayah suka sarapan cakwe dengan susu kedelai."
+        )
     ),
 
     Exercise(
         id = "u118_s3_p1_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "出发 自驾游 前 我们 先 给 汽车 加满 了 汽油",
-        targetPinyin = "Chūfā zìjiàyóu qián wǒmen xiān gěi qìchē jiāmǎn le qìyóu",
-        targetTranslation = "Sebelum berangkat wisata berkendara, kami isi penuh bensin mobil terlebih dahulu.",
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "这 盘 豆腐 很 好吃。",
+        targetPinyin = "Zhè pán dòufu hěn hǎochī.",
+        targetTranslation = "Sepiring tahu ini sangat enak.",
+        correctAnswer = "Sepiring tahu ini sangat enak.",
+        illustrationRes = 0,
+        audioToSpeak = "这盘豆腐很好吃。",
         options = listOf(
-            "Sebelum berangkat wisata berkendara, kami isi penuh bensin mobil terlebih dahulu.",
-            "Sebelum berangkat ke bandara, kami memeriksa paspor dan tiket pesawat.",
-            "Sebelum memulai rapat pagi, kami menyiapkan berkas presentasi di meja.",
-            "Sebelum masuk ruang kelas, kami menyapa guru dengan ramah dan sopan."
-        ),
-        correctAnswer = "Sebelum berangkat wisata berkendara, kami isi penuh bensin mobil terlebih dahulu.",
-        audioToSpeak = "出发自驾游前我们先给汽车加满了汽油。"
+            "Sepiring tahu ini sangat enak.",
+            "Postur tubuhnya sangat bagus.",
+            "Penggaris ini panjangnya dua puluh sentimeter.",
+            "Usianya kira-kira sekitar tiga puluh tahun."
+        )
     ),
 
     Exercise(
         id = "u118_s3_p1_q8",
-        type = ExerciseType.FILL_BLANK,
-        title = "Lengkapi terjemahan",
-        targetHanzi = "经过 一 天 忙碌 的 工作 喝 碗 热汤 真 舒服",
-        targetPinyin = "Jīngguò yì tiān mánglù de gōngzuò hē wǎn rètāng zhēn shūfu",
-        targetTranslation = "Setelah seharian bekerja sibuk, minum semangkuk sup hangat sungguh nyaman.",
-        sentenceWithBlank = "Setelah seharian bekerja ________, minum semangkuk sup hangat sungguh nyaman.",
-        options = listOf("sibuk", "manis", "pendek", "dingin"),
-        correctAnswer = "sibuk",
-        audioToSpeak = "经过一天忙碌的工作喝碗热汤真舒服。"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Pagi hari saya minum susu kedelai hangat.",
+        targetHanzi = "我 早上 喝 热 豆浆。",
+        targetPinyin = "Wǒ zǎoshang hē rè dòujiāng.",
+        wordChips = listOf("我:Wǒ", "早上:zǎoshang", "喝:hē", "热:rè", "豆浆。:dòujiāng."),
+        correctAnswer = "我,早上,喝,热,豆浆。",
+        illustrationRes = 0,
+        audioToSpeak = "我早上喝热豆浆。"
     ),
 
     Exercise(
         id = "u118_s3_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Bensin mobil hampir habis, mari cari pom bensin terdekat.",
-        targetHanzi = "车 里 的 汽油 快 用完 了",
-        targetPinyin = "Chē lǐ de qìyóu kuài yòngwán le",
-        wordChips = listOf("车:Chē", "里:lǐ", "的:de", "汽油:qìyóu", "快:kuài", "用完:yòngwán", "了:le"),
-        correctAnswer = "车,里,的,汽油,快,用完,了",
-        illustrationRes = 0,
-        audioToSpeak = "车里的汽油快用完了。"
-    ),
-
-    Exercise(
-        id = "u118_s3_p1_q10",
-        type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Kehidupan minggu ini sangat sibuk tetapi penuh pencapaian.",
-        targetHanzi = "这 周 虽然 忙碌 但 很 充实",
-        targetPinyin = "Zhè zhōu suīrán mánglù dàn hěn chōngshí",
-        wordChips = listOf("这:Zhè", "周:zhōu", "虽然:suīrán", "忙碌:mánglù", "但:dàn", "很:hěn", "充实:chōngshí"),
-        correctAnswer = "这,周,虽然,忙碌,但,很,充实",
-        audioToSpeak = "这周虽然忙碌但很充实。"
+        targetTranslation = "Sepiring tahu ini sangat enak.",
+        targetHanzi = "这 盘 豆腐 很 好吃。",
+        targetPinyin = "Zhè pán dòufu hěn hǎochī.",
+        wordChips = listOf("这:Zhè", "盘:pán", "豆腐:dòufu", "很:hěn", "好吃。:hǎochī."),
+        correctAnswer = "这,盘,豆腐,很,好吃。",
+        audioToSpeak = "这盘豆腐很好吃。"
     )
 )
 
@@ -159,16 +145,16 @@ val bab118Stage3Part2Exercises = listOf(
         id = "u118_s3_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "强调",
-        targetPinyin = "qiángdiào",
-        targetTranslation = "menekankan",
-        correctAnswer = "menekankan",
-        audioToSpeak = "强调",
+        targetHanzi = "豆浆",
+        targetPinyin = "dòujiāng",
+        targetTranslation = "Susu kedelai",
+        correctAnswer = "Susu kedelai",
+        audioToSpeak = "豆浆",
         pictureOptions = listOf(
-            PictureOption("u118_s3_p2_q1_o_1", "menekankan", "", R.drawable.art_person_guru, true),
-            PictureOption("u118_s3_p2_q1_o_2", "murid", "", R.drawable.art_person_murid, false),
-            PictureOption("u118_s3_p2_q1_o_3", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u118_s3_p2_q1_o_4", "tetangga", "", R.drawable.art_rel_neighbor, false)
+            PictureOption("u118_s3_p2_opt1_1", "Susu kedelai", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u118_s3_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u118_s3_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u118_s3_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
 
@@ -176,16 +162,16 @@ val bab118Stage3Part2Exercises = listOf(
         id = "u118_s3_p2_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "上下",
-        targetPinyin = "shàngxià",
-        targetTranslation = "atas bawah / sekitar",
-        correctAnswer = "atas bawah / sekitar",
-        audioToSpeak = "上下",
+        targetHanzi = "油条",
+        targetPinyin = "yóutiáo",
+        targetTranslation = "Cakwe / adonan goreng",
+        correctAnswer = "Cakwe / adonan goreng",
+        audioToSpeak = "油条",
         pictureOptions = listOf(
-            PictureOption("u118_s3_p2_q2_o_1", "atas bawah / sekitar", "", R.drawable.art_pos_up, true),
-            PictureOption("u118_s3_p2_q2_o_2", "sebelah kiri", "", R.drawable.art_pos_left, false),
-            PictureOption("u118_s3_p2_q2_o_3", "sebelah kanan", "", R.drawable.art_pos_right, false),
-            PictureOption("u118_s3_p2_q2_o_4", "di depan", "", R.drawable.art_pos_front, false)
+            PictureOption("u118_s3_p2_opt2_1", "Cakwe / adonan goreng", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u118_s3_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u118_s3_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u118_s3_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
 
@@ -195,10 +181,9 @@ val bab118Stage3Part2Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u118_s3_p2_q3_1", "强调", "qiángdiào", "menekankan"),
-            MatchPairItem("u118_s3_p2_q3_2", "上下", "shàngxià", "atas bawah / sekitar"),
-            MatchPairItem("u118_s3_p2_q3_3", "安全", "ānquán", "keselamatan"),
-            MatchPairItem("u118_s3_p2_q3_4", "反复", "fǎnfù", "berulang kali")
+            MatchPairItem("u118_s3_p2_m3_1", "豆腐", "dòufu", "Tahu"),
+            MatchPairItem("u118_s3_p2_m3_2", "豆浆", "dòujiāng", "Susu kedelai"),
+            MatchPairItem("u118_s3_p2_m3_3", "油条", "yóutiáo", "Cakwe / adonan goreng")
         )
     ),
 
@@ -206,97 +191,85 @@ val bab118Stage3Part2Exercises = listOf(
         id = "u118_s3_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "menekankan",
-        sentenceWithBlank = "强调 (________)",
-        targetHanzi = "强调",
-        targetPinyin = "qiángdiào",
-        correctAnswer = "qiangdiao",
-        keyboardKeys = listOf("q", "i", "a", "n", "g", "d", "o", "e", "u", "b", "h", "j"),
-        audioToSpeak = "强调"
+        targetTranslation = "Susu kedelai",
+        sentenceWithBlank = "豆浆 (________)",
+        targetHanzi = "豆浆",
+        targetPinyin = "dòujiāng",
+        correctAnswer = "doujiang",
+        keyboardKeys = listOf("d", "o", "u", "j", "i", "a", "n", "g", "e", "h", "s", "t"),
+        audioToSpeak = "豆浆"
     ),
 
     Exercise(
         id = "u118_s3_p2_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "atas bawah / sekitar",
-        sentenceWithBlank = "上下 (________)",
-        targetHanzi = "上下",
-        targetPinyin = "shàngxià",
-        correctAnswer = "shangxia",
-        keyboardKeys = listOf("s", "h", "a", "n", "g", "x", "i", "e", "o", "u", "b", "d"),
-        audioToSpeak = "上下"
+        targetTranslation = "Cakwe / adonan goreng",
+        sentenceWithBlank = "油条 (________)",
+        targetHanzi = "油条",
+        targetPinyin = "yóutiáo",
+        correctAnswer = "youtiao",
+        keyboardKeys = listOf("y", "o", "u", "t", "i", "a", "e", "n", "g", "h", "s", "l"),
+        audioToSpeak = "油条"
     ),
 
     Exercise(
         id = "u118_s3_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "营养师 反复 强调 每天 要 多 吃 新鲜 蔬菜",
-        targetPinyin = "Yíngyǎngshī fǎnfù qiángdiào měitiān yào duō chī xīnxiān shūcài",
-        targetTranslation = "Ahli gizi berulang kali menekankan agar setiap hari banyak makan sayuran segar.",
+        targetHanzi = "爸爸 早饭 喜欢吃 油条 配 豆浆。",
+        targetPinyin = "Bàba zǎofàn xǐhuanchī yóutiáo pèi dòujiāng.",
+        targetTranslation = "Ayah suka sarapan cakwe dengan susu kedelai.",
+        correctAnswer = "Ayah suka sarapan cakwe dengan susu kedelai.",
+        audioToSpeak = "爸爸早饭喜欢吃油条配豆浆。",
         options = listOf(
-            "Ahli gizi berulang kali menekankan agar setiap hari banyak makan sayuran segar.",
-            "Pelatih renang berulang kali mencontohkan teknik pernapasan di tepi kolam.",
-            "Manajer proyek berulang kali memeriksa jadwal pengiriman barang di gudang.",
-            "Pemandu wisata berulang kali mengingatkan waktu berkumpul di pintu gerbang."
-        ),
-        correctAnswer = "Ahli gizi berulang kali menekankan agar setiap hari banyak makan sayuran segar.",
-        audioToSpeak = "营养师反复强调每天要多吃新鲜蔬菜。"
+            "Ayah suka sarapan cakwe dengan susu kedelai.",
+            "Pagi hari saya minum susu kedelai hangat.",
+            "Sepiring tahu ini sangat enak.",
+            "Sup tahu buatan ibu sangat lezat."
+        )
     ),
 
     Exercise(
         id = "u118_s3_p2_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "这 位 经验 丰富 的 大厨 年龄 在 五十 岁 上下",
-        targetPinyin = "Zhè wèi jīngyàn fēngfù de dàchú niánlíng zài wǔshí suì shàngxià",
-        targetTranslation = "Usia koki berpengalaman ini sekitar lima puluh tahun.",
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "妈妈 做的 豆腐 汤 非常 美味。",
+        targetPinyin = "Māma zuòde dòufu tāng fēicháng měiwèi.",
+        targetTranslation = "Sup tahu buatan ibu sangat lezat.",
+        correctAnswer = "Sup tahu buatan ibu sangat lezat.",
+        illustrationRes = 0,
+        audioToSpeak = "妈妈做的豆腐汤非常美味。",
         options = listOf(
-            "Usia koki berpengalaman ini sekitar lima puluh tahun.",
-            "Jarak restoran baru ini dari stasiun sekitar dua kilometer.",
-            "Harga paket makan siang ini sekitar tiga puluh yuan.",
-            "Waktu perjalanan kereta cepat ini sekitar dua jam."
-        ),
-        correctAnswer = "Usia koki berpengalaman ini sekitar lima puluh tahun.",
-        audioToSpeak = "这位经验丰富的大厨年龄在五十岁上下。"
+            "Sup tahu buatan ibu sangat lezat.",
+            "Penggaris ini panjangnya dua puluh sentimeter.",
+            "Usianya kira-kira sekitar tiga puluh tahun.",
+            "Berlari setiap hari dapat menjaga bentuk tubuh yang baik."
+        )
     ),
 
     Exercise(
         id = "u118_s3_p2_q8",
-        type = ExerciseType.FILL_BLANK,
-        title = "Lengkapi terjemahan",
-        targetHanzi = "老师 在 课上 特别 强调 了 食品 安全 问题",
-        targetPinyin = "Lǎoshī zài kèshàng tèbié qiángdiào le shípǐn ānquán wèntí",
-        targetTranslation = "Guru di kelas secara khusus menekankan masalah keamanan pangan.",
-        sentenceWithBlank = "Guru di kelas secara khusus ________ masalah keamanan pangan.",
-        options = listOf("menekankan", "menjemur", "membeli", "memotong"),
-        correctAnswer = "menekankan",
-        audioToSpeak = "老师在课上特别强调了食品安全问题。"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Ayah suka sarapan cakwe dengan susu kedelai.",
+        targetHanzi = "爸爸 早饭 喜欢吃 油条 配 豆浆。",
+        targetPinyin = "Bàba zǎofàn xǐhuanchī yóutiáo pèi dòujiāng.",
+        wordChips = listOf("爸爸:Bàba", "早饭:zǎofàn", "喜欢吃:xǐhuanchī", "油条:yóutiáo", "配:pèi", "豆浆。:dòujiāng."),
+        correctAnswer = "爸爸,早饭,喜欢吃,油条,配,豆浆。",
+        illustrationRes = 0,
+        audioToSpeak = "爸爸早饭喜欢吃油条配豆浆。"
     ),
 
     Exercise(
         id = "u118_s3_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Saat naik turun tangga harap selalu berpegangan pada pegangan tangan.",
-        targetHanzi = "上下 楼梯 时 请 注意 安全",
-        targetPinyin = "Shàngxià lóutī shí qǐng zhùyì ānquán",
-        wordChips = listOf("上下:Shàngxià", "楼梯:lóutī", "时:shí", "请:qǐng", "注意:zhùyì", "安全:ānquán"),
-        correctAnswer = "上下,楼梯,时,请,注意,安全",
-        illustrationRes = 0,
-        audioToSpeak = "上下楼梯时请注意安全。"
-    ),
-
-    Exercise(
-        id = "u118_s3_p2_q10",
-        type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Dokter menekankan pentingnya pola makan seimbang setiap hari.",
-        targetHanzi = "医生 强调 保持 饮食 均衡",
-        targetPinyin = "Yīshēng qiángdiào bǎochí yǐnshí jūnhéng",
-        wordChips = listOf("医生:Yīshēng", "强调:qiángdiào", "保持:bǎochí", "饮食:yǐnshí", "均衡:jūnhéng"),
-        correctAnswer = "医生,强调,保持,饮食,均衡",
-        audioToSpeak = "医生强调保持饮食均衡。"
+        targetTranslation = "Sup tahu buatan ibu sangat lezat.",
+        targetHanzi = "妈妈 做的 豆腐 汤 非常 美味。",
+        targetPinyin = "Māma zuòde dòufu tāng fēicháng měiwèi.",
+        wordChips = listOf("妈妈:Māma", "做的:zuòde", "豆腐:dòufu", "汤:tāng", "非常:fēicháng", "美味。:měiwèi."),
+        correctAnswer = "妈妈,做的,豆腐,汤,非常,美味。",
+        audioToSpeak = "妈妈做的豆腐汤非常美味。"
     )
 )

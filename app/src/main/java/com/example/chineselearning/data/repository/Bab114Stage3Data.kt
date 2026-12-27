@@ -6,38 +6,39 @@ import com.example.chineselearning.data.model.ExerciseType
 import com.example.chineselearning.data.model.MatchPairItem
 import com.example.chineselearning.data.model.PictureOption
 
-// =========================================================================
-// BAB 114 (NEW HSK 5) - STAGE 3: Empati, Kepedulian & Dukungan Moral
-// =========================================================================
-
 val bab114Stage3Part1Exercises = listOf(
     Exercise(
         id = "u114_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "赔",
-        targetPinyin = "péi",
-        targetTranslation = "mengganti rugi",
-        correctAnswer = "mengganti rugi",
-        audioToSpeak = "赔",
+        targetHanzi = "信任",
+        targetPinyin = "xìnrèn",
+        targetTranslation = "Mempercayai",
+        correctAnswer = "Mempercayai",
+        audioToSpeak = "信任",
         pictureOptions = listOf(
-            PictureOption("u114_s3_p1_o1_1", "mengganti rugi", "", R.drawable.art_yuan_currency, true),
-            PictureOption("u114_s3_p1_o1_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u114_s3_p1_o1_3", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u114_s3_p1_o1_4", "restoran", "", R.drawable.art_food_restaurant, false)
+            PictureOption("u114_s3_p1_opt1_1", "Mempercayai", "", R.drawable.art_rel_couple, true),
+            PictureOption("u114_s3_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u114_s3_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u114_s3_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
 
     Exercise(
         id = "u114_s3_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Jika tidak sengaja memecahkan barang orang, kita harus bertanggung jawab menggantinya.",
-        targetHanzi = "不 小心 弄坏 别人 东西 应该 主动 赔",
-        targetPinyin = "Bù xiǎoxīn nònghuài biérén dōngxi yīnggāi zhǔdòng péi",
-        wordChips = listOf("不:Bù", "小心:xiǎoxīn", "弄坏:nònghuài", "别人:biérén", "东西:dōngxi", "应该:yīnggāi", "主动:zhǔdòng", "赔:péi"),
-        correctAnswer = "不,小心,弄坏,别人,东西,应该,主动,赔",
-        audioToSpeak = "不小心弄坏别人东西，应该主动赔。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "信用",
+        targetPinyin = "xìnyòng",
+        targetTranslation = "Kredibilitas / kredit",
+        correctAnswer = "Kredibilitas / kredit",
+        audioToSpeak = "信用",
+        pictureOptions = listOf(
+            PictureOption("u114_s3_p1_opt2_1", "Kredibilitas / kredit", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u114_s3_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u114_s3_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u114_s3_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
     ),
 
     Exercise(
@@ -46,10 +47,8 @@ val bab114Stage3Part1Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u114_s3_p1_m1_1", "赔", "péi", "mengganti rugi"),
-            MatchPairItem("u114_s3_p1_m1_2", "凭", "píng", "berdasarkan / tunjukkan"),
-            MatchPairItem("u114_s3_p1_m1_3", "学生证", "xuéshengzhèng", "kartu pelajar"),
-            MatchPairItem("u114_s3_p1_m1_4", "主动", "zhǔdòng", "berinisiatif")
+            MatchPairItem("u114_s3_p1_m3_1", "信任", "xìnrèn", "Mempercayai"),
+            MatchPairItem("u114_s3_p1_m3_2", "信用", "xìnyòng", "Kredibilitas / kredit")
         )
     ),
 
@@ -57,97 +56,86 @@ val bab114Stage3Part1Exercises = listOf(
         id = "u114_s3_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "mengganti rugi",
-        sentenceWithBlank = "赔 (________)",
-        targetHanzi = "赔",
-        targetPinyin = "péi",
-        correctAnswer = "pei",
-        keyboardKeys = listOf("p", "e", "i", "a", "o", "u", "b", "d", "g", "h", "j", "l"),
-        audioToSpeak = "赔"
+        targetTranslation = "Mempercayai",
+        sentenceWithBlank = "信任 (________)",
+        targetHanzi = "信任",
+        targetPinyin = "xìnrèn",
+        correctAnswer = "xinren",
+        keyboardKeys = listOf("x", "i", "n", "r", "e", "a", "o", "u", "g", "h", "s", "t"),
+        audioToSpeak = "信任"
     ),
 
     Exercise(
         id = "u114_s3_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Siswa dapat membeli tiket setengah harga dengan menunjukkan kartu pelajar.",
-        targetHanzi = "学生 凭 学生证 可以 购买 半价 门票",
-        targetPinyin = "Xuésheng píng xuéshengzhèng kěyǐ gòumǎi bànjià ménpiào",
-        wordChips = listOf("学生:Xuésheng", "凭:píng", "学生证:xuéshengzhèng", "可以:kěyǐ", "购买:gòumǎi", "半价:bànjià", "门票:ménpiào"),
-        correctAnswer = "学生,凭,学生证,可以,购买,半价,门票",
-        illustrationRes = 0,
-        audioToSpeak = "学生凭学生证可以购买半价门票。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Kredibilitas / kredit",
+        sentenceWithBlank = "信用 (________)",
+        targetHanzi = "信用",
+        targetPinyin = "xìnyòng",
+        correctAnswer = "xinyong",
+        keyboardKeys = listOf("x", "i", "n", "y", "o", "g", "a", "e", "u", "h", "s", "t"),
+        audioToSpeak = "信用"
     ),
 
     Exercise(
         id = "u114_s3_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "说话 做事 要 凭 事实 不能 随便 猜测",
-        targetPinyin = "Shuōhuà zuòshì yào píng shìshí bùnéng suíbiàn cāicè",
-        targetTranslation = "Kita harus berbicara berdasarkan fakta, tidak boleh menebak sembarangan.",
-        correctAnswer = "Shuōhuà zuòshì yào píng shìshí bùnéng suíbiàn cāicè\n说话 做事 要 凭 事实 不能 随便 猜测",
+        targetHanzi = "我 非常 信任 你。",
+        targetPinyin = "Wǒ fēicháng xìnrèn nǐ.",
+        targetTranslation = "Aku sangat mempercayaimu.",
+        correctAnswer = "Aku sangat mempercayaimu.",
+        audioToSpeak = "我非常信任你。",
         options = listOf(
-            "Shuōhuà zuòshì yào píng shìshí bùnéng suíbiàn cāicè\n说话 做事 要 凭 事实 不能 随便 猜测",
-            "Zuótiān xiàwǔ wǒmen yìqǐ qù diànyǐngyuàn kàn diànyǐng\n昨天 下午 我们 一起 去 电影院 看 电影",
-            "Jīntiān wǎnshang tiānqì qínglǎng shìhé zài hùwài sànbù\n今天 晚上 天气 晴朗 适合 在 户外 散步"
-        ),
-        audioToSpeak = "说话做事要凭事实，不能随便猜测。"
+            "Aku sangat mempercayaimu.",
+            "Semua orang harus menghargai kesempatan baik ini.",
+            "Menjadi orang harus menjaga kepercayaan.",
+            "Terima kasih atas kepercayaan semuanya kepadaku."
+        )
     ),
 
     Exercise(
         id = "u114_s3_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "凭",
-        targetPinyin = "píng",
-        targetTranslation = "tunjukkan tiket / kartu",
-        correctAnswer = "tunjukkan tiket / kartu",
-        audioToSpeak = "凭",
-        pictureOptions = listOf(
-            PictureOption("u114_s3_p1_o7_1", "tunjukkan tiket / kartu", "", R.drawable.art_tour_flight_ticket, true),
-            PictureOption("u114_s3_p1_o7_2", "rok panjang", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u114_s3_p1_o7_3", "bandara", "", R.drawable.art_tour_airport, false),
-            PictureOption("u114_s3_p1_o7_4", "mi kuah", "", R.drawable.art_food_noodles, false)
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "做人 要 讲 信用。",
+        targetPinyin = "Zuòrén yào jiǎng xìnyòng.",
+        targetTranslation = "Menjadi orang harus menjaga kepercayaan.",
+        correctAnswer = "Menjadi orang harus menjaga kepercayaan.",
+        illustrationRes = 0,
+        audioToSpeak = "做人要讲信用。",
+        options = listOf(
+            "Menjadi orang harus menjaga kepercayaan.",
+            "Silakan masuk dengan menunjukkan tiket.",
+            "Kami saling bergantung satu sama lain.",
+            "Dia masuk universitas dengan mengandalkan kerja keras."
         )
     ),
 
     Exercise(
         id = "u114_s3_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "berdasarkan / kartu",
-        sentenceWithBlank = "凭 (________)",
-        targetHanzi = "凭",
-        targetPinyin = "píng",
-        correctAnswer = "ping",
-        keyboardKeys = listOf("p", "i", "n", "g", "a", "e", "o", "u", "b", "d", "h", "j"),
-        audioToSpeak = "凭"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Aku sangat mempercayaimu.",
+        targetHanzi = "我 非常 信任 你。",
+        targetPinyin = "Wǒ fēicháng xìnrèn nǐ.",
+        wordChips = listOf("我:Wǒ", "非常:fēicháng", "信任:xìnrèn", "你。:nǐ."),
+        correctAnswer = "我,非常,信任,你。",
+        illustrationRes = 0,
+        audioToSpeak = "我非常信任你。"
     ),
 
     Exercise(
         id = "u114_s3_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Penjual segera meminta maaf dan mengganti paket yang rusak di jalan.",
-        targetHanzi = "商家 诚恳 道歉 并 及时 赔 了 新 货",
-        targetPinyin = "Shāngjiā chéngkěn dàoqiàn bìng jíshí péi le xīn huò",
-        wordChips = listOf("商家:Shāngjiā", "诚恳:chéngkěn", "道歉:dàoqiàn", "并:bìng", "及时:jíshí", "赔:péi", "了:le", "新:xīn", "货:huò"),
-        correctAnswer = "商家,诚恳,道歉,并,及时,赔,了,新,货",
-        audioToSpeak = "商家诚恳道歉，并及时赔了新货。"
-    ),
-
-    Exercise(
-        id = "u114_s3_p1_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u114_s3_p1_m2_1", "赔", "péi", "ganti rugi"),
-            MatchPairItem("u114_s3_p1_m2_2", "凭", "píng", "berdasarkan"),
-            MatchPairItem("u114_s3_p1_m2_3", "半价", "bànjià", "setengah harga"),
-            MatchPairItem("u114_s3_p1_m2_4", "事实", "shìshí", "fakta nyata")
-        )
+        targetTranslation = "Menjadi orang harus menjaga kepercayaan.",
+        targetHanzi = "做人 要 讲 信用。",
+        targetPinyin = "Zuòrén yào jiǎng xìnyòng.",
+        wordChips = listOf("做人:Zuòrén", "要:yào", "讲:jiǎng", "信用。:xìnyòng."),
+        correctAnswer = "做人,要,讲,信用。",
+        audioToSpeak = "做人要讲信用。"
     )
 )
 
@@ -156,138 +144,100 @@ val bab114Stage3Part2Exercises = listOf(
         id = "u114_s3_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "凭借",
-        targetPinyin = "píngjiè",
-        targetTranslation = "mengandalkan usaha",
-        correctAnswer = "mengandalkan usaha",
-        audioToSpeak = "凭借",
+        targetHanzi = "信用",
+        targetPinyin = "xìnyòng",
+        targetTranslation = "Kredibilitas / kredit",
+        correctAnswer = "Kredibilitas / kredit",
+        audioToSpeak = "信用",
         pictureOptions = listOf(
-            PictureOption("u114_s3_p2_o1_1", "mengandalkan usaha", "", R.drawable.art_sport_running, true),
-            PictureOption("u114_s3_p2_o1_2", "mandi", "", R.drawable.art_clean_bath, false),
-            PictureOption("u114_s3_p2_o1_3", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u114_s3_p2_o1_4", "apotek", "", R.drawable.art_med_pharmacy, false)
+            PictureOption("u114_s3_p2_opt1_1", "Kredibilitas / kredit", "", R.drawable.art_fam_home, true),
+            PictureOption("u114_s3_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u114_s3_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u114_s3_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
 
     Exercise(
         id = "u114_s3_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Dengan mengandalkan ketekunan, ia akhirnya meraih medali emas.",
-        targetHanzi = "他 凭借 多年 的 坚持 终于 赢得 金牌",
-        targetPinyin = "Tā píngjiè duōnián de jiānchí zhōngyú yíngdé jīnpái",
-        wordChips = listOf("他:Tā", "凭借:píngjiè", "多年:duōnián", "的:de", "坚持:jiānchí", "终于:zhōngyú", "赢得:yíngdé", "金牌:jīnpái"),
-        correctAnswer = "他,凭借,多年,的,坚持,终于,赢得,金牌",
-        audioToSpeak = "他凭借多年的坚持，终于赢得金牌。"
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u114_s3_p2_m2_1", "信任", "xìnrèn", "Mempercayai"),
+            MatchPairItem("u114_s3_p2_m2_2", "信用", "xìnyòng", "Kredibilitas / kredit")
+        )
     ),
 
     Exercise(
         id = "u114_s3_p2_q3",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u114_s3_p2_m1_1", "凭借", "píngjiè", "mengandalkan"),
-            MatchPairItem("u114_s3_p2_m1_2", "贴", "tiē", "menempelkan"),
-            MatchPairItem("u114_s3_p2_m1_3", "春联", "chūnlián", "kuplet Imlek"),
-            MatchPairItem("u114_s3_p2_m1_4", "金牌", "jīnpái", "medali emas")
-        )
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Kredibilitas / kredit",
+        sentenceWithBlank = "信用 (________)",
+        targetHanzi = "信用",
+        targetPinyin = "xìnyòng",
+        correctAnswer = "xinyong",
+        keyboardKeys = listOf("x", "i", "n", "y", "o", "g", "a", "e", "u", "h", "s", "t"),
+        audioToSpeak = "信用"
     ),
 
     Exercise(
         id = "u114_s3_p2_q4",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "mengandalkan",
-        sentenceWithBlank = "凭借 (________)",
-        targetHanzi = "凭借",
-        targetPinyin = "píngjiè",
-        correctAnswer = "pingjie",
-        keyboardKeys = listOf("p", "i", "n", "g", "j", "e", "a", "o", "u", "b", "d", "h"),
-        audioToSpeak = "凭借"
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "谢谢 大家 对 我的 信任。",
+        targetPinyin = "Xièxie dàjiā duì wǒde xìnrèn.",
+        targetTranslation = "Terima kasih atas kepercayaan semuanya kepadaku.",
+        correctAnswer = "Terima kasih atas kepercayaan semuanya kepadaku.",
+        audioToSpeak = "谢谢大家对我的信任。",
+        options = listOf(
+            "Terima kasih atas kepercayaan semuanya kepadaku.",
+            "Aku sangat mempercayaimu.",
+            "Menjadi orang harus menjaga kepercayaan.",
+            "Kredibilitas toko ini selalu sangat baik."
+        )
     ),
 
     Exercise(
         id = "u114_s3_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
+        type = ExerciseType.SENTENCE_CHOICE,
         title = "Apa yang Anda dengar?",
-        targetTranslation = "Menjelang Tahun Baru Imlek, semua keluarga menempelkan kuplet merah di pintu.",
-        targetHanzi = "春节 前 家家户户 都 在 门上 贴 红 春联",
-        targetPinyin = "Chūnjié qián jiājiāhùhù dōu zài ménshang tiē hóng chūnlián",
-        wordChips = listOf("春节:Chūnjié", "前:qián", "家家户户:jiājiāhùhù", "都:dōu", "在:zài", "门上:ménshang", "贴:tiē", "红:hóng", "春联:chūnlián"),
-        correctAnswer = "春节,前,家家户户,都,在,门上,贴,红,春联",
+        targetHanzi = "这家 商店 的 信用 一直 很好。",
+        targetPinyin = "Zhèjiā shāngdiàn de xìnyòng yīzhí hěnhǎo.",
+        targetTranslation = "Kredibilitas toko ini selalu sangat baik.",
+        correctAnswer = "Kredibilitas toko ini selalu sangat baik.",
         illustrationRes = 0,
-        audioToSpeak = "春节前，家家户户都在门上贴红春联。"
+        audioToSpeak = "这家商店的信用一直很好。",
+        options = listOf(
+            "Kredibilitas toko ini selalu sangat baik.",
+            "Kami saling bergantung satu sama lain.",
+            "Dia masuk universitas dengan mengandalkan kerja keras.",
+            "Orang tua adalah sandaran kita selamanya."
+        )
     ),
 
     Exercise(
         id = "u114_s3_p2_q6",
-        type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "请 把 这 张 会议 通知 贴 在 公告栏 上",
-        targetPinyin = "Qǐng bǎ zhè zhāng huìyì tōngzhī tiē zài gōnggàolán shang",
-        targetTranslation = "Tolong tempelkan pemberitahuan rapat ini di papan pengumuman kelas.",
-        correctAnswer = "Qǐng bǎ zhè zhāng huìyì tōngzhī tiē zài gōnggàolán shang\n请 把 这 张 会议 通知 贴 在 公告栏 上",
-        options = listOf(
-            "Qǐng bǎ zhè zhāng huìyì tōngzhī tiē zài gōnggàolán shang\n请 把 这 张 会议 通知 贴 在 公告栏 上",
-            "Zuótiān wǎnshang wǒmen zài shūdiàn mǎile sān běn shū\n昨天 晚上 我们 在 书店 买了 三 本 书",
-            "Míngtiān shàngwǔ huǒchē zhǔnshí dàodá Běijīng Nánzhàn\n明天 上午 火车 准时 到达 北京 南站"
-        ),
-        audioToSpeak = "请把这张会议通知贴在公告栏上。"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Terima kasih atas kepercayaan semuanya kepadaku.",
+        targetHanzi = "谢谢 大家 对 我的 信任。",
+        targetPinyin = "Xièxie dàjiā duì wǒde xìnrèn.",
+        wordChips = listOf("谢谢:Xièxie", "大家:dàjiā", "对:duì", "我的:wǒde", "信任。:xìnrèn."),
+        correctAnswer = "谢谢,大家,对,我的,信任。",
+        illustrationRes = 0,
+        audioToSpeak = "谢谢大家对我的信任。"
     ),
 
     Exercise(
         id = "u114_s3_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "贴",
-        targetPinyin = "tiē",
-        targetTranslation = "menempelkan kertas",
-        correctAnswer = "menempelkan kertas",
-        audioToSpeak = "贴",
-        pictureOptions = listOf(
-            PictureOption("u114_s3_p2_o7_1", "menempelkan kertas", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u114_s3_p2_o7_2", "uang yuan", "", R.drawable.art_yuan_currency, false),
-            PictureOption("u114_s3_p2_o7_3", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u114_s3_p2_o7_4", "jam tangan", "", R.drawable.art_acc_wristwatch, false)
-        )
-    ),
-
-    Exercise(
-        id = "u114_s3_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "menempelkan",
-        sentenceWithBlank = "贴 (________)",
-        targetHanzi = "贴",
-        targetPinyin = "tiē",
-        correctAnswer = "tie",
-        keyboardKeys = listOf("t", "i", "e", "a", "o", "u", "b", "d", "g", "h", "j", "l"),
-        audioToSpeak = "贴"
-    ),
-
-    Exercise(
-        id = "u114_s3_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Berbekal pengalaman kaya, tim ini menyelesaikan proyek dengan gemilang.",
-        targetHanzi = "团队 凭借 丰富 经验 顺利 完成 任务",
-        targetPinyin = "Tuánduì píngjiè fēngfù jīngyàn shùnlì wánchéng rènwu",
-        wordChips = listOf("团队:Tuánduì", "凭借:píngjiè", "丰富:fēngfù", "经验:jīngyàn", "顺利:shùnlì", "完成:wánchéng", "任务:rènwu"),
-        correctAnswer = "团队,凭借,丰富,经验,顺利,完成,任务",
-        audioToSpeak = "团队凭借丰富经验顺利完成了任务。"
-    ),
-
-    Exercise(
-        id = "u114_s3_p2_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u114_s3_p2_m2_1", "赔", "péi", "mengganti rugi"),
-            MatchPairItem("u114_s3_p2_m2_2", "凭", "píng", "berdasarkan"),
-            MatchPairItem("u114_s3_p2_m2_3", "凭借", "píngjiè", "mengandalkan"),
-            MatchPairItem("u114_s3_p2_m2_4", "贴", "tiē", "menempelkan")
-        )
+        targetTranslation = "Kredibilitas toko ini selalu sangat baik.",
+        targetHanzi = "这家 商店 的 信用 一直 很好。",
+        targetPinyin = "Zhèjiā shāngdiàn de xìnyòng yīzhí hěnhǎo.",
+        wordChips = listOf("这家:Zhèjiā", "商店:shāngdiàn", "的:de", "信用:xìnyòng", "一直:yīzhí", "很好。:hěnhǎo."),
+        correctAnswer = "这家,商店,的,信用,一直,很好。",
+        audioToSpeak = "这家商店的信用一直很好。"
     )
 )

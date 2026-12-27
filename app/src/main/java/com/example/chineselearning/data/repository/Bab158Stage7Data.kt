@@ -1,0 +1,243 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.Exercise
+import com.example.chineselearning.data.model.ExerciseType
+import com.example.chineselearning.data.model.MatchPairItem
+import com.example.chineselearning.data.model.PictureOption
+
+val bab158Stage7Part1Exercises = listOf(
+    Exercise(
+        id = "u158_s7_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "别",
+        targetPinyin = "bié",
+        targetTranslation = "Berpisah",
+        correctAnswer = "Berpisah",
+        audioToSpeak = "别",
+        pictureOptions = listOf(
+            PictureOption("u158_s7_p1_opt1_1", "Berpisah", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u158_s7_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u158_s7_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u158_s7_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
+
+    Exercise(
+        id = "u158_s7_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "分手",
+        targetPinyin = "fēnshǒu",
+        targetTranslation = "Berpisah / putus",
+        correctAnswer = "Berpisah / putus",
+        audioToSpeak = "分手",
+        pictureOptions = listOf(
+            PictureOption("u158_s7_p1_opt2_1", "Berpisah / putus", "", R.drawable.art_etq_bow, true),
+            PictureOption("u158_s7_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u158_s7_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u158_s7_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
+
+    Exercise(
+        id = "u158_s7_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u158_s7_p1_m3_1", "别", "bié", "Berpisah"),
+            MatchPairItem("u158_s7_p1_m3_2", "分手", "fēnshǒu", "Berpisah / putus")
+        )
+    ),
+
+    Exercise(
+        id = "u158_s7_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Berpisah",
+        sentenceWithBlank = "别 (________)",
+        targetHanzi = "别",
+        targetPinyin = "bié",
+        correctAnswer = "bie",
+        keyboardKeys = listOf("b", "i", "e", "a", "o", "u", "n", "g", "h", "s", "t", "l"),
+        audioToSpeak = "别"
+    ),
+
+    Exercise(
+        id = "u158_s7_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Berpisah / putus",
+        sentenceWithBlank = "分手 (________)",
+        targetHanzi = "分手",
+        targetPinyin = "fēnshǒu",
+        correctAnswer = "fenshou",
+        keyboardKeys = listOf("f", "e", "n", "s", "h", "o", "u", "a", "i", "g", "t", "l"),
+        audioToSpeak = "分手"
+    ),
+
+    Exercise(
+        id = "u158_s7_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "他们 昨天 分手 了。",
+        targetPinyin = "Tāmen zuótiān fēnshǒu le.",
+        targetTranslation = "Mereka putus kemarin.",
+        correctAnswer = "Mereka putus kemarin.",
+        audioToSpeak = "他们昨天分手了。",
+        options = listOf(
+            "Mereka putus kemarin.",
+            "Kamu punya waktu yang cukup untuk istirahat.",
+            "Saya suka berbagi kebahagiaan.",
+            "Ini adalah rahasia saya."
+        )
+    ),
+
+    Exercise(
+        id = "u158_s7_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "我们 就要 别 了。",
+        targetPinyin = "Wǒmen jiùyào bié le.",
+        targetTranslation = "Kita akan segera berpisah.",
+        correctAnswer = "Kita akan segera berpisah.",
+        illustrationRes = 0,
+        audioToSpeak = "我们就要别了。",
+        options = listOf(
+            "Kita akan segera berpisah.",
+            "Saya sudah memasang aplikasi di ponsel.",
+            "Mereka putus kemarin.",
+            "Setelah putus mereka masih berteman baik."
+        )
+    ),
+
+    Exercise(
+        id = "u158_s7_p1_q8",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Mereka putus kemarin.",
+        targetHanzi = "他们 昨天 分手 了。",
+        targetPinyin = "Tāmen zuótiān fēnshǒu le.",
+        wordChips = listOf("他们:Tāmen", "昨天:zuótiān", "分手:fēnshǒu", "了。:le."),
+        correctAnswer = "他们,昨天,分手,了。",
+        illustrationRes = 0,
+        audioToSpeak = "他们昨天分手了。"
+    ),
+
+    Exercise(
+        id = "u158_s7_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Susun kalimat berikut",
+        targetTranslation = "Kita akan segera berpisah.",
+        targetHanzi = "我们 就要 别 了。",
+        targetPinyin = "Wǒmen jiùyào bié le.",
+        wordChips = listOf("我们:Wǒmen", "就要:jiùyào", "别:bié", "了。:le."),
+        correctAnswer = "我们,就要,别,了。",
+        audioToSpeak = "我们就要别了。"
+    )
+)
+
+val bab158Stage7Part2Exercises = listOf(
+    Exercise(
+        id = "u158_s7_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "分手",
+        targetPinyin = "fēnshǒu",
+        targetTranslation = "Berpisah / putus",
+        correctAnswer = "Berpisah / putus",
+        audioToSpeak = "分手",
+        pictureOptions = listOf(
+            PictureOption("u158_s7_p2_opt1_1", "Berpisah / putus", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u158_s7_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u158_s7_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u158_s7_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+        )
+    ),
+
+    Exercise(
+        id = "u158_s7_p2_q2",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u158_s7_p2_m2_1", "别", "bié", "Berpisah"),
+            MatchPairItem("u158_s7_p2_m2_2", "分手", "fēnshǒu", "Berpisah / putus")
+        )
+    ),
+
+    Exercise(
+        id = "u158_s7_p2_q3",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "Berpisah / putus",
+        sentenceWithBlank = "分手 (________)",
+        targetHanzi = "分手",
+        targetPinyin = "fēnshǒu",
+        correctAnswer = "fenshou",
+        keyboardKeys = listOf("f", "e", "n", "s", "h", "o", "u", "a", "i", "g", "t", "l"),
+        audioToSpeak = "分手"
+    ),
+
+    Exercise(
+        id = "u158_s7_p2_q4",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "他们 分手 后 还是 好 朋友。",
+        targetPinyin = "Tāmen fēnshǒu hòu háishì hǎo péngyou.",
+        targetTranslation = "Setelah putus mereka masih berteman baik.",
+        correctAnswer = "Setelah putus mereka masih berteman baik.",
+        audioToSpeak = "他们分手后还是好朋友。",
+        options = listOf(
+            "Setelah putus mereka masih berteman baik.",
+            "Saya suka berbagi kebahagiaan.",
+            "Ini adalah rahasia saya.",
+            "Ayah hari ini memakai dasi baru."
+        )
+    ),
+
+    Exercise(
+        id = "u158_s7_p2_q5",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "老 朋友 一 别 就是 三年。",
+        targetPinyin = "Lǎo péngyou yì bié jiùshì sānnián.",
+        targetTranslation = "Teman lama sekali berpisah langsung tiga tahun.",
+        correctAnswer = "Teman lama sekali berpisah langsung tiga tahun.",
+        illustrationRes = 0,
+        audioToSpeak = "老朋友一别就是三年。",
+        options = listOf(
+            "Teman lama sekali berpisah langsung tiga tahun.",
+            "Mereka putus kemarin.",
+            "Kita akan segera berpisah.",
+            "Setelah putus mereka masih berteman baik."
+        )
+    ),
+
+    Exercise(
+        id = "u158_s7_p2_q6",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Setelah putus mereka masih berteman baik.",
+        targetHanzi = "他们 分手 后 还是 好 朋友。",
+        targetPinyin = "Tāmen fēnshǒu hòu háishì hǎo péngyou.",
+        wordChips = listOf("他们:Tāmen", "分手:fēnshǒu", "后:hòu", "还是:háishì", "好:hǎo", "朋友。:péngyou."),
+        correctAnswer = "他们,分手,后,还是,好,朋友。",
+        illustrationRes = 0,
+        audioToSpeak = "他们分手后还是好朋友。"
+    ),
+
+    Exercise(
+        id = "u158_s7_p2_q7",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Susun kalimat berikut",
+        targetTranslation = "Teman lama sekali berpisah langsung tiga tahun.",
+        targetHanzi = "老 朋友 一 别 就是 三年。",
+        targetPinyin = "Lǎo péngyou yì bié jiùshì sānnián.",
+        wordChips = listOf("老:Lǎo", "朋友:péngyou", "一:yì", "别:bié", "就是:jiùshì", "三年。:sānnián."),
+        correctAnswer = "老,朋友,一,别,就是,三年。",
+        audioToSpeak = "老朋友一别就是三年。"
+    )
+)

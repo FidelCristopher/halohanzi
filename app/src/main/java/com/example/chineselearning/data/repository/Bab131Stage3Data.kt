@@ -6,22 +6,21 @@ import com.example.chineselearning.data.model.ExerciseType
 import com.example.chineselearning.data.model.MatchPairItem
 import com.example.chineselearning.data.model.PictureOption
 
-// BAB 131 (New HSK 5) — Stage 3: 力量, 平静, 情感, 情绪
 val bab131Stage3Part1Exercises = listOf(
     Exercise(
         id = "u131_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "力量",
-        targetPinyin = "lìliàng",
-        targetTranslation = "kekuatan / daya",
-        correctAnswer = "kekuatan / daya",
-        audioToSpeak = "力量",
+        targetHanzi = "精神",
+        targetPinyin = "jīngshen",
+        targetTranslation = "semangat, mental",
+        correctAnswer = "semangat, mental",
+        audioToSpeak = "精神",
         pictureOptions = listOf(
-            PictureOption("u131_s3_p1_q1_o_1", "kekuatan / daya", "", R.drawable.art_sport_fitness, true),
-            PictureOption("u131_s3_p1_q1_o_2", "berlari", "", R.drawable.art_sport_running, false),
-            PictureOption("u131_s3_p1_q1_o_3", "berenang", "", R.drawable.art_sport_swim, false),
-            PictureOption("u131_s3_p1_q1_o_4", "koper", "", R.drawable.art_tour_travel, false)
+            PictureOption("u131_s3_p1_opt1_1", "semangat, mental", "", R.drawable.art_edu_school, true),
+            PictureOption("u131_s3_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u131_s3_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u131_s3_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
 
@@ -29,16 +28,16 @@ val bab131Stage3Part1Exercises = listOf(
         id = "u131_s3_p1_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "平静",
-        targetPinyin = "píngjìng",
-        targetTranslation = "tenang / damai",
-        correctAnswer = "tenang / damai",
-        audioToSpeak = "平静",
+        targetHanzi = "力量",
+        targetPinyin = "lìliàng",
+        targetTranslation = "kekuatan",
+        correctAnswer = "kekuatan",
+        audioToSpeak = "力量",
         pictureOptions = listOf(
-            PictureOption("u131_s3_p1_q2_o_1", "tenang / damai", "", R.drawable.art_weather_sunny, true),
-            PictureOption("u131_s3_p1_q2_o_2", "hujan", "", R.drawable.art_weather_rain, false),
-            PictureOption("u131_s3_p1_q2_o_3", "panas", "", R.drawable.art_weather_hot, false),
-            PictureOption("u131_s3_p1_q2_o_4", "dingin", "", R.drawable.art_weather_cold, false)
+            PictureOption("u131_s3_p1_opt2_1", "kekuatan", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u131_s3_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u131_s3_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u131_s3_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
 
@@ -48,10 +47,9 @@ val bab131Stage3Part1Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u131_s3_p1_q3_1", "力量", "lìliàng", "kekuatan / daya"),
-            MatchPairItem("u131_s3_p1_q3_2", "平静", "píngjìng", "tenang / damai"),
-            MatchPairItem("u131_s3_p1_q3_3", "鼓舞", "gǔwǔ", "menyemangati"),
-            MatchPairItem("u131_s3_p1_q3_4", "湖面", "húmiàn", "permukaan danau")
+            MatchPairItem("u131_s3_p1_m3_1", "精神", "jīngshen", "semangat, mental"),
+            MatchPairItem("u131_s3_p1_m3_2", "力量", "lìliàng", "kekuatan"),
+            MatchPairItem("u131_s3_p1_m3_3", "实力", "shílì", "kemampuan, kekuatan")
         )
     ),
 
@@ -59,98 +57,86 @@ val bab131Stage3Part1Exercises = listOf(
         id = "u131_s3_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "kekuatan / daya",
-        sentenceWithBlank = "力量 (________)",
-        targetHanzi = "力量",
-        targetPinyin = "lìliàng",
-        correctAnswer = "liliang",
-        keyboardKeys = listOf("l", "i", "a", "n", "g", "e", "o", "u", "b", "d", "h", "j"),
-        audioToSpeak = "力量"
+        targetTranslation = "semangat, mental",
+        sentenceWithBlank = "精神 (________)",
+        targetHanzi = "精神",
+        targetPinyin = "jīngshen",
+        correctAnswer = "jingshen",
+        keyboardKeys = listOf("j", "i", "n", "g", "s", "h", "e", "a", "o", "u", "t", "l"),
+        audioToSpeak = "精神"
     ),
 
     Exercise(
         id = "u131_s3_p1_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "tenang / damai",
-        sentenceWithBlank = "平静 (________)",
-        targetHanzi = "平静",
-        targetPinyin = "píngjìng",
-        correctAnswer = "pingjing",
-        keyboardKeys = listOf("p", "i", "n", "g", "j", "a", "e", "o", "u", "b", "d", "h"),
-        audioToSpeak = "平静"
+        targetTranslation = "kekuatan",
+        sentenceWithBlank = "力量 (________)",
+        targetHanzi = "力量",
+        targetPinyin = "lìliàng",
+        correctAnswer = "liliang",
+        keyboardKeys = listOf("l", "i", "a", "n", "g", "e", "o", "u", "h", "s", "t", "m"),
+        audioToSpeak = "力量"
     ),
 
     Exercise(
         id = "u131_s3_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "朋友 一 句 温暖 的 鼓励 给 了 我 前行 的 力量",
-        targetPinyin = "Péngyou yí jù wēnnuǎn de gǔlì gěi le wǒ qiánxíng de lìliàng",
-        targetTranslation = "Sepatah kata semangat yang hangat dari teman memberiku kekuatan untuk terus melangkah.",
+        targetHanzi = "今天 你 真 精神。",
+        targetPinyin = "Jīntiān nǐ zhēn jīngshen.",
+        targetTranslation = "Hari ini kamu tampak sangat bersemangat.",
+        correctAnswer = "Hari ini kamu tampak sangat bersemangat.",
+        audioToSpeak = "今天你真精神。",
         options = listOf(
-            "Sepatah kata semangat yang hangat dari teman memberiku kekuatan untuk terus melangkah.",
-            "Secangkir teh melati hangat di sore hari membuat suasana ruang tamu terasa nyaman.",
-            "Sebuah catatan kecil di meja belajar mengingatkanku pada jadwal ujian besok.",
-            "Sepasang sepatu lari baru membuat latihan pagi di taman terasa lebih ringan."
-        ),
-        correctAnswer = "Sepatah kata semangat yang hangat dari teman memberiku kekuatan untuk terus melangkah.",
-        audioToSpeak = "朋友一句温暖的鼓励给了我前行的力量。"
+            "Hari ini kamu tampak sangat bersemangat.",
+            "Memakai sepatu nyaman baru tidak lelah saat berjalan.",
+            "Persatuan adalah kekuatan.",
+            "Kemampuan keseluruhan tim bola ini sangat kuat."
+        )
     ),
 
     Exercise(
         id = "u131_s3_p1_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "听 了 一会儿 轻音乐 后 我 紧张 的 心情 渐渐 平静 下来",
-        targetPinyin = "Tīng le yíhuìr qīngyīnyuè hòu wǒ jǐnzhāng de xīnqíng jiànjiàn píngjìng xiàlái",
-        targetTranslation = "Setelah mendengarkan musik lembut sebentar, perasaanku yang tegang perlahan menjadi tenang.",
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "团结 就是 力量。",
+        targetPinyin = "Tuánjié jiùshì lìliàng.",
+        targetTranslation = "Persatuan adalah kekuatan.",
+        correctAnswer = "Persatuan adalah kekuatan.",
+        illustrationRes = 0,
+        audioToSpeak = "团结就是力量。",
         options = listOf(
-            "Setelah mendengarkan musik lembut sebentar, perasaanku yang tegang perlahan menjadi tenang.",
-            "Setelah berlatih menyusun kalimat setiap hari, tulisanku perlahan menjadi rapi.",
-            "Setelah hujan turun selama satu jam, jalanan kota perlahan menjadi bersih.",
-            "Setelah menyantap makan siang hangat, tenagaku perlahan pulih untuk rapat sore."
-        ),
-        correctAnswer = "Setelah mendengarkan musik lembut sebentar, perasaanku yang tegang perlahan menjadi tenang.",
-        audioToSpeak = "听了一会儿轻音乐后我紧张的心情渐渐平静下来。"
+            "Persatuan adalah kekuatan.",
+            "Performa saya belakangan sangat baik.",
+            "Jangan terlalu memedulikan omongan orang.",
+            "Kondisi tubuh nenek belakangan sangat stabil."
+        )
     ),
 
     Exercise(
         id = "u131_s3_p1_q8",
-        type = ExerciseType.FILL_BLANK,
-        title = "Lengkapi terjemahan",
-        targetHanzi = "早晨 的 湖面 平静 得 像 一 面 镜子 倒映 着 蓝天",
-        targetPinyin = "Zǎochén de húmiàn píngjìng de xiàng yí miàn jìngzi dàoyìng zhe lántiān",
-        targetTranslation = "Permukaan danau pagi hari begitu tenang bagaikan cermin memantulkan langit biru.",
-        sentenceWithBlank = "Permukaan danau pagi hari begitu ________ bagaikan cermin memantulkan langit biru.",
-        options = listOf("tenang", "sengit", "mendesak", "ketat"),
-        correctAnswer = "tenang",
-        audioToSpeak = "早晨的湖面平静得像一面镜子倒映着蓝天。"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Hari ini kamu tampak sangat bersemangat.",
+        targetHanzi = "今天 你 真 精神。",
+        targetPinyin = "Jīntiān nǐ zhēn jīngshen.",
+        wordChips = listOf("今天:Jīntiān", "你:nǐ", "真:zhēn", "精神。:jīngshen."),
+        correctAnswer = "今天,你,真,精神。",
+        illustrationRes = 0,
+        audioToSpeak = "今天你真精神。"
     ),
 
     Exercise(
         id = "u131_s3_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Persatuan dan kerja sama melahirkan kekuatan yang luar biasa besar.",
-        targetHanzi = "团结 合作 能 产生 巨大 力量",
-        targetPinyin = "Tuánjié hézuò néng chǎnshēng jùdà lìliàng",
-        wordChips = listOf("团结:Tuánjié", "合作:hézuò", "能:néng", "产生:chǎnshēng", "巨大:jùdà", "力量:lìliàng"),
-        correctAnswer = "团结,合作,能,产生,巨大,力量",
-        illustrationRes = 0,
-        audioToSpeak = "团结合作能产生巨大力量。"
-    ),
-
-    Exercise(
-        id = "u131_s3_p1_q10",
-        type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Tarik napas pelan dan biarkan suasana hatimu kembali tenang.",
-        targetHanzi = "放慢 呼吸 让 心情 恢复 平静",
-        targetPinyin = "Fàngmàn hūxī ràng xīnqíng huīfù píngjìng",
-        wordChips = listOf("放慢:Fàngmàn", "呼吸:hūxī", "让:ràng", "心情:xīnqíng", "恢复:huīfù", "平静:píngjìng"),
-        correctAnswer = "放慢,呼吸,让,心情,恢复,平静",
-        audioToSpeak = "放慢呼吸让心情恢复平静。"
+        targetTranslation = "Persatuan adalah kekuatan.",
+        targetHanzi = "团结 就是 力量。",
+        targetPinyin = "Tuánjié jiùshì lìliàng.",
+        wordChips = listOf("团结:Tuánjié", "就是:jiùshì", "力量。:lìliàng."),
+        correctAnswer = "团结,就是,力量。",
+        audioToSpeak = "团结就是力量。"
     )
 )
 
@@ -159,16 +145,16 @@ val bab131Stage3Part2Exercises = listOf(
         id = "u131_s3_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "情感",
-        targetPinyin = "qínggǎn",
-        targetTranslation = "perasaan / emosi",
-        correctAnswer = "perasaan / emosi",
-        audioToSpeak = "情感",
+        targetHanzi = "力量",
+        targetPinyin = "lìliàng",
+        targetTranslation = "kekuatan",
+        correctAnswer = "kekuatan",
+        audioToSpeak = "力量",
         pictureOptions = listOf(
-            PictureOption("u131_s3_p2_q1_o_1", "perasaan / emosi", "", R.drawable.art_rel_care, true),
-            PictureOption("u131_s3_p2_q1_o_2", "kantor", "", R.drawable.art_work_office, false),
-            PictureOption("u131_s3_p2_q1_o_3", "sekolah", "", R.drawable.art_edu_school, false),
-            PictureOption("u131_s3_p2_q1_o_4", "stasiun", "", R.drawable.art_trans_train_station, false)
+            PictureOption("u131_s3_p2_opt1_1", "kekuatan", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u131_s3_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u131_s3_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u131_s3_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
 
@@ -176,16 +162,16 @@ val bab131Stage3Part2Exercises = listOf(
         id = "u131_s3_p2_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "情绪",
-        targetPinyin = "qíngxù",
-        targetTranslation = "suasana hati",
-        correctAnswer = "suasana hati",
-        audioToSpeak = "情绪",
+        targetHanzi = "实力",
+        targetPinyin = "shílì",
+        targetTranslation = "kemampuan, kekuatan",
+        correctAnswer = "kemampuan, kekuatan",
+        audioToSpeak = "实力",
         pictureOptions = listOf(
-            PictureOption("u131_s3_p2_q2_o_1", "suasana hati", "", R.drawable.art_body_face, true),
-            PictureOption("u131_s3_p2_q2_o_2", "telinga", "", R.drawable.art_body_ear, false),
-            PictureOption("u131_s3_p2_q2_o_3", "hidung", "", R.drawable.art_body_nose, false),
-            PictureOption("u131_s3_p2_q2_o_4", "rambut", "", R.drawable.art_body_hair, false)
+            PictureOption("u131_s3_p2_opt2_1", "kemampuan, kekuatan", "", R.drawable.art_digi_internet, true),
+            PictureOption("u131_s3_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u131_s3_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u131_s3_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
 
@@ -195,10 +181,9 @@ val bab131Stage3Part2Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u131_s3_p2_q3_1", "情感", "qínggǎn", "perasaan / emosi"),
-            MatchPairItem("u131_s3_p2_q3_2", "情绪", "qíngxù", "suasana hati"),
-            MatchPairItem("u131_s3_p2_q3_3", "交流", "jiāoliú", "berkomunikasi"),
-            MatchPairItem("u131_s3_p2_q3_4", "调节", "tiáojié", "mengelola / menyeimbangkan")
+            MatchPairItem("u131_s3_p2_m3_1", "精神", "jīngshen", "semangat, mental"),
+            MatchPairItem("u131_s3_p2_m3_2", "力量", "lìliàng", "kekuatan"),
+            MatchPairItem("u131_s3_p2_m3_3", "实力", "shílì", "kemampuan, kekuatan")
         )
     ),
 
@@ -206,97 +191,85 @@ val bab131Stage3Part2Exercises = listOf(
         id = "u131_s3_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "perasaan / emosi",
-        sentenceWithBlank = "情感 (________)",
-        targetHanzi = "情感",
-        targetPinyin = "qínggǎn",
-        correctAnswer = "qinggan",
-        keyboardKeys = listOf("q", "i", "n", "g", "a", "e", "o", "u", "b", "d", "h", "j"),
-        audioToSpeak = "情感"
+        targetTranslation = "kekuatan",
+        sentenceWithBlank = "力量 (________)",
+        targetHanzi = "力量",
+        targetPinyin = "lìliàng",
+        correctAnswer = "liliang",
+        keyboardKeys = listOf("l", "i", "a", "n", "g", "e", "o", "u", "h", "s", "t", "m"),
+        audioToSpeak = "力量"
     ),
 
     Exercise(
         id = "u131_s3_p2_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "suasana hati",
-        sentenceWithBlank = "情绪 (________)",
-        targetHanzi = "情绪",
-        targetPinyin = "qíngxù",
-        correctAnswer = "qingxu",
-        keyboardKeys = listOf("q", "i", "n", "g", "x", "u", "a", "e", "o", "b", "d", "h"),
-        audioToSpeak = "情绪"
+        targetTranslation = "kemampuan, kekuatan",
+        sentenceWithBlank = "实力 (________)",
+        targetHanzi = "实力",
+        targetPinyin = "shílì",
+        correctAnswer = "shili",
+        keyboardKeys = listOf("s", "h", "i", "l", "a", "e", "o", "u", "n", "g", "t", "m"),
+        audioToSpeak = "实力"
     ),
 
     Exercise(
         id = "u131_s3_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "真诚 的 沟通 能 拉近 家人 之间 的 情感 距离",
-        targetPinyin = "Zhēnchéng de gōutōng néng lājìn jiārén zhījiān de qínggǎn jùlí",
-        targetTranslation = "Komunikasi yang tulus dapat mempererat jarak emosional antar anggota keluarga.",
+        targetHanzi = "这支 球队的 整体 实力 很 强。",
+        targetPinyin = "Zhèzhī qiúduìde zhěngtǐ shílì hěn qiáng.",
+        targetTranslation = "Kemampuan keseluruhan tim bola ini sangat kuat.",
+        correctAnswer = "Kemampuan keseluruhan tim bola ini sangat kuat.",
+        audioToSpeak = "这支球队的整体实力很强。",
         options = listOf(
-            "Komunikasi yang tulus dapat mempererat jarak emosional antar anggota keluarga.",
-            "Perencanaan yang cermat dapat mempercepat penyelesaian proyek kerja tim.",
-            "Pemanasan yang cukup dapat mengurangi risiko cedera saat berolahraga.",
-            "Pencahayaan yang baik dapat menjaga kesehatan mata saat membaca malam."
-        ),
-        correctAnswer = "Komunikasi yang tulus dapat mempererat jarak emosional antar anggota keluarga.",
-        audioToSpeak = "真诚的沟通能拉近家人之间的情感距离。"
+            "Kemampuan keseluruhan tim bola ini sangat kuat.",
+            "Hari ini kamu tampak sangat bersemangat.",
+            "Persatuan adalah kekuatan.",
+            "Dukungan keluarga memberi saya kekuatan yang besar."
+        )
     ),
 
     Exercise(
         id = "u131_s3_p2_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "学会 合理 调节 负面 情绪 是 保持 心理 健康 的 秘诀",
-        targetPinyin = "Xuéhuì hélǐ tiáojié fùmiàn qíngxù shì bǎochí xīnlǐ jiànkāng de mìjué",
-        targetTranslation = "Belajar mengelola suasana hati negatif dengan bijak adalah rahasia menjaga kesehatan mental.",
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "家人的 支持 给 了我 很大 力量。",
+        targetPinyin = "Jiārénde zhīchí gěi lewǒ hěndà lìliàng.",
+        targetTranslation = "Dukungan keluarga memberi saya kekuatan yang besar.",
+        correctAnswer = "Dukungan keluarga memberi saya kekuatan yang besar.",
+        illustrationRes = 0,
+        audioToSpeak = "家人的支持给了我很大力量。",
         options = listOf(
-            "Belajar mengelola suasana hati negatif dengan bijak adalah rahasia menjaga kesehatan mental.",
-            "Belajar mengatur jadwal belajar harian adalah cara efektif meraih nilai tinggi.",
-            "Belajar memilih sayuran segar di pasar adalah bekal penting memasak hidangan sehat.",
-            "Belajar membaca peta rute metro adalah keterampilan praktis saat berkunjung ke kota besar."
-        ),
-        correctAnswer = "Belajar mengelola suasana hati negatif dengan bijak adalah rahasia menjaga kesehatan mental.",
-        audioToSpeak = "学会合理调节负面情绪是保持心理健康的秘诀。"
+            "Dukungan keluarga memberi saya kekuatan yang besar.",
+            "Jangan terlalu memedulikan omongan orang.",
+            "Kondisi tubuh nenek belakangan sangat stabil.",
+            "Dia sangat peduli pada perasaan keluarganya."
+        )
     ),
 
     Exercise(
         id = "u131_s3_p2_q8",
-        type = ExerciseType.FILL_BLANK,
-        title = "Lengkapi terjemahan",
-        targetHanzi = "遇到 压力 大 时 和 好友 倾诉 能 有效 舒缓 情绪",
-        targetPinyin = "Yùdào yālì dà shí hé hǎoyǒu qīngsù néng yǒuxiào shūhuǎn qíngxù",
-        targetTranslation = "Saat tekanan besar, bercerita kepada sahabat sangat efektif meredakan suasana hati.",
-        sentenceWithBlank = "Saat tekanan besar, bercerita kepada sahabat sangat efektif meredakan ________.",
-        options = listOf("suasana hati", "angpao", "kekuatan", "loker"),
-        correctAnswer = "suasana hati",
-        audioToSpeak = "遇到压力大时和好友倾诉能有效舒缓情绪。"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Kemampuan keseluruhan tim bola ini sangat kuat.",
+        targetHanzi = "这支 球队的 整体 实力 很 强。",
+        targetPinyin = "Zhèzhī qiúduìde zhěngtǐ shílì hěn qiáng.",
+        wordChips = listOf("这支:Zhèzhī", "球队的:qiúduìde", "整体:zhěngtǐ", "实力:shílì", "很:hěn", "强。:qiáng."),
+        correctAnswer = "这支,球队的,整体,实力,很,强。",
+        illustrationRes = 0,
+        audioToSpeak = "这支球队的整体实力很强。"
     ),
 
     Exercise(
         id = "u131_s3_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Puisi indah ini mengungkapkan perasaan rindu yang dalam pada kampung halaman.",
-        targetHanzi = "这 首 诗 表达 了 真挚 情感",
-        targetPinyin = "Zhè shǒu shī biǎodá le zhēnzhì qínggǎn",
-        wordChips = listOf("这:Zhè", "首:shǒu", "诗:shī", "表达:biǎodá", "了:le", "真挚:zhēnzhì", "情感:qínggǎn"),
-        correctAnswer = "这,首,诗,表达,了,真挚,情感",
-        illustrationRes = 0,
-        audioToSpeak = "这首诗表达了真挚情感。"
-    ),
-
-    Exercise(
-        id = "u131_s3_p2_q10",
-        type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Jangan mengambil keputusan penting ketika suasana hati sedang tidak stabil.",
-        targetHanzi = "情绪 激动 时 别 急着 做 决定",
-        targetPinyin = "Qíngxù jīdòng shí bié jízhe zuò juédìng",
-        wordChips = listOf("情绪:Qíngxù", "激动:jīdòng", "时:shí", "别:bié", "急着:jízhe", "做:zuò", "决定:juédìng"),
-        correctAnswer = "情绪,激动,时,别,急着,做,决定",
-        audioToSpeak = "情绪激动时别急着做决定。"
+        targetTranslation = "Dukungan keluarga memberi saya kekuatan yang besar.",
+        targetHanzi = "家人的 支持 给 了我 很大 力量。",
+        targetPinyin = "Jiārénde zhīchí gěi lewǒ hěndà lìliàng.",
+        wordChips = listOf("家人的:Jiārénde", "支持:zhīchí", "给:gěi", "了我:lewǒ", "很大:hěndà", "力量。:lìliàng."),
+        correctAnswer = "家人的,支持,给,了我,很大,力量。",
+        audioToSpeak = "家人的支持给了我很大力量。"
     )
 )

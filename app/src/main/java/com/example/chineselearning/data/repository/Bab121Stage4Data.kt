@@ -6,22 +6,21 @@ import com.example.chineselearning.data.model.ExerciseType
 import com.example.chineselearning.data.model.MatchPairItem
 import com.example.chineselearning.data.model.PictureOption
 
-// BAB 121 (New HSK 5) — Stage 4: 人工, 人口, 人群, 守
 val bab121Stage4Part1Exercises = listOf(
     Exercise(
         id = "u121_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "人工",
-        targetPinyin = "réngōng",
-        targetTranslation = "buatan / tenaga manusia",
-        correctAnswer = "buatan / tenaga manusia",
-        audioToSpeak = "人工",
+        targetHanzi = "人口",
+        targetPinyin = "rénkǒu",
+        targetTranslation = "Populasi / jumlah penduduk",
+        correctAnswer = "Populasi / jumlah penduduk",
+        audioToSpeak = "人口",
         pictureOptions = listOf(
-            PictureOption("u121_s4_p1_q1_o_1", "buatan / tenaga manusia", "", R.drawable.art_digi_internet, true),
-            PictureOption("u121_s4_p1_q1_o_2", "bunga alam", "", R.drawable.art_nature_flower, false),
-            PictureOption("u121_s4_p1_q1_o_3", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u121_s4_p1_q1_o_4", "matahari", "", R.drawable.art_sun_morning, false)
+            PictureOption("u121_s4_p1_opt1_1", "Populasi / jumlah penduduk", "", R.drawable.art_etq_gift, true),
+            PictureOption("u121_s4_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u121_s4_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u121_s4_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
 
@@ -29,16 +28,16 @@ val bab121Stage4Part1Exercises = listOf(
         id = "u121_s4_p1_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "人口",
-        targetPinyin = "rénkǒu",
-        targetTranslation = "populasi / penduduk",
-        correctAnswer = "populasi / penduduk",
-        audioToSpeak = "人口",
+        targetHanzi = "人群",
+        targetPinyin = "rénqún",
+        targetTranslation = "Kerumunan",
+        correctAnswer = "Kerumunan",
+        audioToSpeak = "人群",
         pictureOptions = listOf(
-            PictureOption("u121_s4_p1_q2_o_1", "populasi / penduduk", "", R.drawable.art_fam_home, true),
-            PictureOption("u121_s4_p1_q2_o_2", "kamar tidur", "", R.drawable.art_fam_room, false),
-            PictureOption("u121_s4_p1_q2_o_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u121_s4_p1_q2_o_4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u121_s4_p1_opt2_1", "Kerumunan", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u121_s4_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u121_s4_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u121_s4_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
         )
     ),
 
@@ -48,10 +47,9 @@ val bab121Stage4Part1Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u121_s4_p1_q3_1", "人工", "réngōng", "buatan / tenaga manusia"),
-            MatchPairItem("u121_s4_p1_q3_2", "人口", "rénkǒu", "populasi / penduduk"),
-            MatchPairItem("u121_s4_p1_q3_3", "智能", "zhìnéng", "kecerdasan"),
-            MatchPairItem("u121_s4_p1_q3_4", "城市", "chéngshì", "kota")
+            MatchPairItem("u121_s4_p1_m3_1", "人口", "rénkǒu", "Populasi / jumlah penduduk"),
+            MatchPairItem("u121_s4_p1_m3_2", "人群", "rénqún", "Kerumunan"),
+            MatchPairItem("u121_s4_p1_m3_3", "行人", "xíngrén", "Pejalan kaki")
         )
     ),
 
@@ -59,98 +57,86 @@ val bab121Stage4Part1Exercises = listOf(
         id = "u121_s4_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "buatan / tenaga manusia",
-        sentenceWithBlank = "人工 (________)",
-        targetHanzi = "人工",
-        targetPinyin = "réngōng",
-        correctAnswer = "rengong",
-        keyboardKeys = listOf("r", "e", "n", "g", "o", "a", "i", "u", "b", "d", "h", "j"),
-        audioToSpeak = "人工"
+        targetTranslation = "Populasi / jumlah penduduk",
+        sentenceWithBlank = "人口 (________)",
+        targetHanzi = "人口",
+        targetPinyin = "rénkǒu",
+        correctAnswer = "renkou",
+        keyboardKeys = listOf("r", "e", "n", "k", "o", "u", "a", "i", "g", "h", "s", "t"),
+        audioToSpeak = "人口"
     ),
 
     Exercise(
         id = "u121_s4_p1_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "populasi / penduduk",
-        sentenceWithBlank = "人口 (________)",
-        targetHanzi = "人口",
-        targetPinyin = "rénkǒu",
-        correctAnswer = "renkou",
-        keyboardKeys = listOf("r", "e", "n", "k", "o", "u", "a", "i", "b", "d", "g", "h"),
-        audioToSpeak = "人口"
+        targetTranslation = "Kerumunan",
+        sentenceWithBlank = "人群 (________)",
+        targetHanzi = "人群",
+        targetPinyin = "rénqún",
+        correctAnswer = "renqun",
+        keyboardKeys = listOf("r", "e", "n", "q", "u", "a", "i", "o", "g", "h", "s", "t"),
+        audioToSpeak = "人群"
     ),
 
     Exercise(
         id = "u121_s4_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "人工 智能 技术 正在 深刻 改变 我们 的 日常 生活",
-        targetPinyin = "Réngōng zhìnéng jìshù zhèngzài shēnkè gǎibiàn wǒmen de rìcháng shēnghuó",
-        targetTranslation = "Teknologi kecerdasan buatan sedang mengubah kehidupan sehari-hari kita secara mendalam.",
+        targetHanzi = "这个 城市 人口 很 多。",
+        targetPinyin = "Zhège chéngshì rénkǒu hěn duō.",
+        targetTranslation = "Populasi kota ini sangat banyak.",
+        correctAnswer = "Populasi kota ini sangat banyak.",
+        audioToSpeak = "这个城市人口很多。",
         options = listOf(
-            "Teknologi kecerdasan buatan sedang mengubah kehidupan sehari-hari kita secara mendalam.",
-            "Jaringan kereta cepat sedang menghubungkan kota-kota pesisir dengan lebih singkat.",
-            "Program penghijauan kota sedang menambah banyak taman rindang bagi warga.",
-            "Gerakan hemat energi sedang mendorong penggunaan lampu ramah lingkungan."
-        ),
-        correctAnswer = "Teknologi kecerdasan buatan sedang mengubah kehidupan sehari-hari kita secara mendalam.",
-        audioToSpeak = "人工智能技术正在深刻改变我们的日常生活。"
+            "Populasi kota ini sangat banyak.",
+            "Dia tidak memiliki musuh sama sekali.",
+            "Melihat kenalan di jalan sungguh menyenangkan.",
+            "Terkadang diri sendiri adalah musuh terbesar."
+        )
     ),
 
     Exercise(
         id = "u121_s4_p1_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "这 座 沿海 大 城市 的 常住 人口 超过 了 一千万",
-        targetPinyin = "Zhè zuò yánhǎi dà chéngshì de chángzhù rénkǒu chāoguò le yìqiānwàn",
-        targetTranslation = "Populasi penduduk tetap kota pesisir besar ini melebihi sepuluh juta jiwa.",
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "路上 行人 非常 多。",
+        targetPinyin = "Lùshàng xíngrén fēicháng duō.",
+        targetTranslation = "Pejalan kaki di jalan sangat banyak.",
+        correctAnswer = "Pejalan kaki di jalan sangat banyak.",
+        illustrationRes = 0,
+        audioToSpeak = "路上行人非常多。",
         options = listOf(
-            "Populasi penduduk tetap kota pesisir besar ini melebihi sepuluh juta jiwa.",
-            "Luas taman nasional di wilayah pegunungan ini mencapai ratusan hektare.",
-            "Jumlah pengunjung pameran teknologi tahun ini meningkat dua kali lipat.",
-            "Koleksi buku digital di perpustakaan baru ini mencapai jutaan judul."
-        ),
-        correctAnswer = "Populasi penduduk tetap kota pesisir besar ini melebihi sepuluh juta jiwa.",
-        audioToSpeak = "这座沿海大城市的常住人口超过了一千万。"
+            "Pejalan kaki di jalan sangat banyak.",
+            "Saat menyetir harus memperhatikan pejalan kaki di jalan.",
+            "Perusahaan membutuhkan talenta yang unggul.",
+            "Danau ini adalah buatan manusia."
+        )
     ),
 
     Exercise(
         id = "u121_s4_p1_q8",
-        type = ExerciseType.FILL_BLANK,
-        title = "Lengkapi terjemahan",
-        targetHanzi = "公园 中央 有 一 座 风景 优美 的 人工 湖",
-        targetPinyin = "Gōngyuán zhōngyāng yǒu yí zuò fēngjǐng yōuměi de réngōng hú",
-        targetTranslation = "Di tengah taman terdapat sebuah danau buatan dengan pemandangan indah.",
-        sentenceWithBlank = "Di tengah taman terdapat sebuah danau ________ dengan pemandangan indah.",
-        options = listOf("buatan", "mandiri", "pribadi", "tertentu"),
-        correctAnswer = "buatan",
-        audioToSpeak = "公园中央有一座风景优美的人工湖。"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Populasi kota ini sangat banyak.",
+        targetHanzi = "这个 城市 人口 很 多。",
+        targetPinyin = "Zhège chéngshì rénkǒu hěn duō.",
+        wordChips = listOf("这个:Zhège", "城市:chéngshì", "人口:rénkǒu", "很:hěn", "多。:duō."),
+        correctAnswer = "这个,城市,人口,很,多。",
+        illustrationRes = 0,
+        audioToSpeak = "这个城市人口很多。"
     ),
 
     Exercise(
         id = "u121_s4_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Jumlah penduduk desa kecil ini tidak banyak, suasananya sangat tenang.",
-        targetHanzi = "这个 小镇 人口 不多 环境 安静",
-        targetPinyin = "Zhège xiǎozhèn rénkǒu bùduō huánjìng ānjìng",
-        wordChips = listOf("这个:Zhège", "小镇:xiǎozhèn", "人口:rénkǒu", "不多:bùduō", "环境:huánjìng", "安静:ānjìng"),
-        correctAnswer = "这个,小镇,人口,不多,环境,安静",
-        illustrationRes = 0,
-        audioToSpeak = "这个小镇人口不多环境安静。"
-    ),
-
-    Exercise(
-        id = "u121_s4_p1_q10",
-        type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Jika mesin otomatis bermasalah, silakan hubungi layanan pelanggan manusia.",
-        targetHanzi = "请 转接 人工 客服 咨询",
-        targetPinyin = "Qǐng zhuǎnjiē réngōng kèfú zīxún",
-        wordChips = listOf("请:Qǐng", "转接:zhuǎnjiē", "人工:réngōng", "客服:kèfú", "咨询:zīxún"),
-        correctAnswer = "请,转接,人工,客服,咨询",
-        audioToSpeak = "请转接人工客服咨询。"
+        targetTranslation = "Pejalan kaki di jalan sangat banyak.",
+        targetHanzi = "路上 行人 非常 多。",
+        targetPinyin = "Lùshàng xíngrén fēicháng duō.",
+        wordChips = listOf("路上:Lùshàng", "行人:xíngrén", "非常:fēicháng", "多。:duō."),
+        correctAnswer = "路上,行人,非常,多。",
+        audioToSpeak = "路上行人非常多。"
     )
 )
 
@@ -161,14 +147,14 @@ val bab121Stage4Part2Exercises = listOf(
         title = "Pilih gambar yang benar",
         targetHanzi = "人群",
         targetPinyin = "rénqún",
-        targetTranslation = "kerumunan orang",
-        correctAnswer = "kerumunan orang",
+        targetTranslation = "Kerumunan",
+        correctAnswer = "Kerumunan",
         audioToSpeak = "人群",
         pictureOptions = listOf(
-            PictureOption("u121_s4_p2_q1_o_1", "kerumunan orang", "", R.drawable.art_two_friends, true),
-            PictureOption("u121_s4_p2_q1_o_2", "satu orang", "", R.drawable.art_person_single, false),
-            PictureOption("u121_s4_p2_q1_o_3", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u121_s4_p2_q1_o_4", "guru", "", R.drawable.art_person_guru, false)
+            PictureOption("u121_s4_p2_opt1_1", "Kerumunan", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u121_s4_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u121_s4_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u121_s4_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
         )
     ),
 
@@ -176,16 +162,16 @@ val bab121Stage4Part2Exercises = listOf(
         id = "u121_s4_p2_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "守",
-        targetPinyin = "shǒu",
-        targetTranslation = "menjaga / mematuhi",
-        correctAnswer = "menjaga / mematuhi",
-        audioToSpeak = "守",
+        targetHanzi = "行人",
+        targetPinyin = "xíngrén",
+        targetTranslation = "Pejalan kaki",
+        correctAnswer = "Pejalan kaki",
+        audioToSpeak = "行人",
         pictureOptions = listOf(
-            PictureOption("u121_s4_p2_q2_o_1", "menjaga / mematuhi", "", R.drawable.art_time_clock, true),
-            PictureOption("u121_s4_p2_q2_o_2", "berlari", "", R.drawable.art_sport_running, false),
-            PictureOption("u121_s4_p2_q2_o_3", "berenang", "", R.drawable.art_sport_swim, false),
-            PictureOption("u121_s4_p2_q2_o_4", "melukis", "", R.drawable.art_hobby_painting, false)
+            PictureOption("u121_s4_p2_opt2_1", "Pejalan kaki", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u121_s4_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u121_s4_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u121_s4_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
 
@@ -195,10 +181,9 @@ val bab121Stage4Part2Exercises = listOf(
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u121_s4_p2_q3_1", "人群", "rénqún", "kerumunan orang"),
-            MatchPairItem("u121_s4_p2_q3_2", "守", "shǒu", "menjaga / mematuhi"),
-            MatchPairItem("u121_s4_p2_q3_3", "热闹", "rènao", "ramai"),
-            MatchPairItem("u121_s4_p2_q3_4", "守时", "shǒushí", "tepat waktu")
+            MatchPairItem("u121_s4_p2_m3_1", "人口", "rénkǒu", "Populasi / jumlah penduduk"),
+            MatchPairItem("u121_s4_p2_m3_2", "人群", "rénqún", "Kerumunan"),
+            MatchPairItem("u121_s4_p2_m3_3", "行人", "xíngrén", "Pejalan kaki")
         )
     ),
 
@@ -206,12 +191,12 @@ val bab121Stage4Part2Exercises = listOf(
         id = "u121_s4_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "kerumunan orang",
+        targetTranslation = "Kerumunan",
         sentenceWithBlank = "人群 (________)",
         targetHanzi = "人群",
         targetPinyin = "rénqún",
         correctAnswer = "renqun",
-        keyboardKeys = listOf("r", "e", "n", "q", "u", "a", "i", "o", "b", "d", "g", "h"),
+        keyboardKeys = listOf("r", "e", "n", "q", "u", "a", "i", "o", "g", "h", "s", "t"),
         audioToSpeak = "人群"
     ),
 
@@ -219,84 +204,72 @@ val bab121Stage4Part2Exercises = listOf(
         id = "u121_s4_p2_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "menjaga / mematuhi",
-        sentenceWithBlank = "守 (________)",
-        targetHanzi = "守",
-        targetPinyin = "shǒu",
-        correctAnswer = "shou",
-        keyboardKeys = listOf("s", "h", "o", "u", "a", "e", "i", "b", "d", "g", "j", "l"),
-        audioToSpeak = "守"
+        targetTranslation = "Pejalan kaki",
+        sentenceWithBlank = "行人 (________)",
+        targetHanzi = "行人",
+        targetPinyin = "xíngrén",
+        correctAnswer = "xingren",
+        keyboardKeys = listOf("x", "i", "n", "g", "r", "e", "a", "o", "u", "h", "s", "t"),
+        audioToSpeak = "行人"
     ),
 
     Exercise(
         id = "u121_s4_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "节日 广场 上 挤满 了 欢庆 新年 的 热闹 人群",
-        targetPinyin = "Jiérì guǎngchǎng shang jǐmǎn le huānqìng xīnnián de rènao rénqún",
-        targetTranslation = "Alun-alun hari raya dipadati kerumunan orang yang merayakan tahun baru dengan meriah.",
+        targetHanzi = "我 在 人群 中 看到了 你。",
+        targetPinyin = "Wǒ zài rénqún zhōng kàndàole nǐ.",
+        targetTranslation = "Saya melihatmu di tengah kerumunan.",
+        correctAnswer = "Saya melihatmu di tengah kerumunan.",
+        audioToSpeak = "我在人群中看到了你。",
         options = listOf(
-            "Alun-alun hari raya dipadati kerumunan orang yang merayakan tahun baru dengan meriah.",
-            "Ruang baca perpustakaan dipenuhi mahasiswa yang menyiapkan ujian akhir.",
-            "Halaman sekolah dipenuhi siswa yang mengikuti upacara pagi hari Senin.",
-            "Pasar pagi desa dipenuhi petani yang membawa hasil panen sayuran segar."
-        ),
-        correctAnswer = "Alun-alun hari raya dipadati kerumunan orang yang merayakan tahun baru dengan meriah.",
-        audioToSpeak = "节日广场上挤满了欢庆新年的热闹人群。"
+            "Saya melihatmu di tengah kerumunan.",
+            "Melihat kenalan di jalan sungguh menyenangkan.",
+            "Terkadang diri sendiri adalah musuh terbesar.",
+            "Populasi kota ini sangat banyak."
+        )
     ),
 
     Exercise(
         id = "u121_s4_p2_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "做人 最 重要 的 品质 是 守 信用 和 守 时间",
-        targetPinyin = "Zuòrén zuì zhòngyào de pǐnzhì shì shǒu xìnyòng hé shǒu shíjiān",
-        targetTranslation = "Sifat terpenting dalam hidup adalah menjaga kepercayaan dan menepati waktu.",
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "开车的 时候 要 注意 路上 行人。",
+        targetPinyin = "Kāichēde shíhou yào zhùyì lùshàng xíngrén.",
+        targetTranslation = "Saat menyetir harus memperhatikan pejalan kaki di jalan.",
+        correctAnswer = "Saat menyetir harus memperhatikan pejalan kaki di jalan.",
+        illustrationRes = 0,
+        audioToSpeak = "开车的时候要注意路上行人。",
         options = listOf(
-            "Sifat terpenting dalam hidup adalah menjaga kepercayaan dan menepati waktu.",
-            "Kebiasaan terpenting setiap pagi adalah minum air putih dan berolahraga.",
-            "Langkah terpenting sebelum bepergian adalah memeriksa tiket dan cuaca.",
-            "Cara terpenting menguasai bahasa adalah rajin mendengar dan berlatih bicara."
-        ),
-        correctAnswer = "Sifat terpenting dalam hidup adalah menjaga kepercayaan dan menepati waktu.",
-        audioToSpeak = "做人最重要的品质是守信用和守时间。"
+            "Saat menyetir harus memperhatikan pejalan kaki di jalan.",
+            "Perusahaan membutuhkan talenta yang unggul.",
+            "Danau ini adalah buatan manusia.",
+            "Sekarang biaya tenaga manusia semakin tinggi."
+        )
     ),
 
     Exercise(
         id = "u121_s4_p2_q8",
-        type = ExerciseType.FILL_BLANK,
-        title = "Lengkapi terjemahan",
-        targetHanzi = "我 在 车站 熙熙攘攘 的 人群 中 一眼 认出 了 他",
-        targetPinyin = "Wǒ zài chēzhàn xīxīrǎngrǎng de rénqún zhōng yìyǎn rènchū le tā",
-        targetTranslation = "Saya langsung mengenalinya dalam sekejap di tengah kerumunan ramai stasiun.",
-        sentenceWithBlank = "Saya langsung mengenalinya dalam sekejap di tengah ________ ramai stasiun.",
-        options = listOf("kerumunan", "talenta", "tengah malam", "senja"),
-        correctAnswer = "kerumunan",
-        audioToSpeak = "我在车站熙熙攘攘的人群中一眼认出了他。"
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Saya melihatmu di tengah kerumunan.",
+        targetHanzi = "我 在 人群 中 看到了 你。",
+        targetPinyin = "Wǒ zài rénqún zhōng kàndàole nǐ.",
+        wordChips = listOf("我:Wǒ", "在:zài", "人群:rénqún", "中:zhōng", "看到了:kàndàole", "你。:nǐ."),
+        correctAnswer = "我,在,人群,中,看到了,你。",
+        illustrationRes = 0,
+        audioToSpeak = "我在人群中看到了你。"
     ),
 
     Exercise(
         id = "u121_s4_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Setiap warga negara wajib mematuhi peraturan lalu lintas di jalan.",
-        targetHanzi = "大家 都 要 守 交通 规则",
-        targetPinyin = "Dàjiā dōu yào shǒu jiāotōng guīzé",
-        wordChips = listOf("大家:Dàjiā", "都:dōu", "要:yào", "守:shǒu", "交通:jiāotōng", "规则:guīzé"),
-        correctAnswer = "大家,都,要,守,交通,规则",
-        illustrationRes = 0,
-        audioToSpeak = "大家都要守交通规则。"
-    ),
-
-    Exercise(
-        id = "u121_s4_p2_q10",
-        type = ExerciseType.SENTENCE_BUILDER,
         title = "Susun kalimat berikut",
-        targetTranslation = "Kerumunan penonton bertepuk tangan meriah menyambut penampil.",
-        targetHanzi = "人群 中 响起 了 热烈 掌声",
-        targetPinyin = "Rénqún zhōng xiǎngqǐ le rèliè zhǎngshēng",
-        wordChips = listOf("人群:Rénqún", "中:zhōng", "响起:xiǎngqǐ", "了:le", "热烈:rèliè", "掌声:zhǎngshēng"),
-        correctAnswer = "人群,中,响起,了,热烈,掌声",
-        audioToSpeak = "人群中响起了热烈掌声。"
+        targetTranslation = "Saat menyetir harus memperhatikan pejalan kaki di jalan.",
+        targetHanzi = "开车的 时候 要 注意 路上 行人。",
+        targetPinyin = "Kāichēde shíhou yào zhùyì lùshàng xíngrén.",
+        wordChips = listOf("开车的:Kāichēde", "时候:shíhou", "要:yào", "注意:zhùyì", "路上:lùshàng", "行人。:xíngrén."),
+        correctAnswer = "开车的,时候,要,注意,路上,行人。",
+        audioToSpeak = "开车的时候要注意路上行人。"
     )
 )
