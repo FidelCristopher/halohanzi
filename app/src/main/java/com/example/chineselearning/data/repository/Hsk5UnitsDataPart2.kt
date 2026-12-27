@@ -2337,7 +2337,7 @@ val hsk5UnitsPart2: List<UnitCourse> by lazy {
                 )
             )
         ),
-        LearningUnit(
+        UnitCourse(
             id = "unit_170",
             unitNumber = 170,
             title = "Berita, Jurnalisme, Opini Publik & Penerbitan",
@@ -2433,7 +2433,7 @@ val hsk5UnitsPart2: List<UnitCourse> by lazy {
                 )
             )
         ),
-        LearningUnit(
+        UnitCourse(
             id = "unit_171",
             unitNumber = 171,
             title = "Internet, Komputer, Perangkat Lunak & Era Digital",
