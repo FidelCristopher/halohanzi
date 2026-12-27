@@ -1,0 +1,275 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.Exercise
+import com.example.chineselearning.data.model.ExerciseType
+import com.example.chineselearning.data.model.MatchPairItem
+import com.example.chineselearning.data.model.PictureOption
+
+val bab130Stage1Part1Exercises = listOf(
+    Exercise(
+        id = "u130_s1_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "营养",
+        targetPinyin = "yíngyǎng",
+        targetTranslation = "nutrisi, gizi",
+        correctAnswer = "nutrisi, gizi",
+        audioToSpeak = "营养",
+        pictureOptions = listOf(
+            PictureOption("u130_s1_p1_opt1_1", "nutrisi, gizi", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u130_s1_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u130_s1_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u130_s1_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+        )
+    ),
+
+    Exercise(
+        id = "u130_s1_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "消化",
+        targetPinyin = "xiāohuà",
+        targetTranslation = "mencerna",
+        correctAnswer = "mencerna",
+        audioToSpeak = "消化",
+        pictureOptions = listOf(
+            PictureOption("u130_s1_p1_opt2_1", "mencerna", "", R.drawable.art_etq_bow, true),
+            PictureOption("u130_s1_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u130_s1_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u130_s1_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+        )
+    ),
+
+    Exercise(
+        id = "u130_s1_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u130_s1_p1_m3_1", "营养", "yíngyǎng", "nutrisi, gizi"),
+            MatchPairItem("u130_s1_p1_m3_2", "消化", "xiāohuà", "mencerna"),
+            MatchPairItem("u130_s1_p1_m3_3", "吸收", "xīshōu", "menyerap")
+        )
+    ),
+
+    Exercise(
+        id = "u130_s1_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "nutrisi, gizi",
+        sentenceWithBlank = "营养 (________)",
+        targetHanzi = "营养",
+        targetPinyin = "yíngyǎng",
+        correctAnswer = "yingyang",
+        keyboardKeys = listOf("y", "i", "n", "g", "a", "e", "o", "u", "h", "s", "t", "l"),
+        audioToSpeak = "营养"
+    ),
+
+    Exercise(
+        id = "u130_s1_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "mencerna",
+        sentenceWithBlank = "消化 (________)",
+        targetHanzi = "消化",
+        targetPinyin = "xiāohuà",
+        correctAnswer = "xiaohua",
+        keyboardKeys = listOf("x", "i", "a", "o", "h", "u", "e", "n", "g", "s", "t", "l"),
+        audioToSpeak = "消化"
+    ),
+
+    Exercise(
+        id = "u130_s1_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "早餐 要 有 营养。",
+        targetPinyin = "Zǎocān yào yǒu yíngyǎng.",
+        targetTranslation = "Sarapan harus bergizi.",
+        correctAnswer = "Sarapan harus bergizi.",
+        audioToSpeak = "早餐要有营养。",
+        options = listOf(
+            "Sarapan harus bergizi.",
+            "Bangun pagi menghirup udara segar.",
+            "Tolong beri saya satu sedotan.",
+            "Banyak orang berlari di lintasan pada pagi hari."
+        )
+    ),
+
+    Exercise(
+        id = "u130_s1_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "散步 有助于 消化。",
+        targetPinyin = "Sànbù yǒuzhùyú xiāohuà.",
+        targetTranslation = "Jalan santai membantu pencernaan.",
+        correctAnswer = "Jalan santai membantu pencernaan.",
+        illustrationRes = 0,
+        audioToSpeak = "散步有助于消化。",
+        options = listOf(
+            "Jalan santai membantu pencernaan.",
+            "Banyak orang berlari di lintasan pada pagi hari.",
+            "Bernapas dalam-dalam bisa membuatmu merasa rileks.",
+            "Teh segelas ini terlalu pekat."
+        )
+    ),
+
+    Exercise(
+        id = "u130_s1_p1_q8",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Sarapan harus bergizi.",
+        targetHanzi = "早餐 要 有 营养。",
+        targetPinyin = "Zǎocān yào yǒu yíngyǎng.",
+        wordChips = listOf("早餐:Zǎocān", "要:yào", "有:yǒu", "营养。:yíngyǎng."),
+        correctAnswer = "早餐,要,有,营养。",
+        illustrationRes = 0,
+        audioToSpeak = "早餐要有营养。"
+    ),
+
+    Exercise(
+        id = "u130_s1_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Susun kalimat berikut",
+        targetTranslation = "Jalan santai membantu pencernaan.",
+        targetHanzi = "散步 有助于 消化。",
+        targetPinyin = "Sànbù yǒuzhùyú xiāohuà.",
+        wordChips = listOf("散步:Sànbù", "有助于:yǒuzhùyú", "消化。:xiāohuà."),
+        correctAnswer = "散步,有助于,消化。",
+        audioToSpeak = "散步有助于消化。"
+    )
+)
+
+val bab130Stage1Part2Exercises = listOf(
+    Exercise(
+        id = "u130_s1_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "消化",
+        targetPinyin = "xiāohuà",
+        targetTranslation = "mencerna",
+        correctAnswer = "mencerna",
+        audioToSpeak = "消化",
+        pictureOptions = listOf(
+            PictureOption("u130_s1_p2_opt1_1", "mencerna", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u130_s1_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u130_s1_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u130_s1_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+        )
+    ),
+
+    Exercise(
+        id = "u130_s1_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "吸收",
+        targetPinyin = "xīshōu",
+        targetTranslation = "menyerap",
+        correctAnswer = "menyerap",
+        audioToSpeak = "吸收",
+        pictureOptions = listOf(
+            PictureOption("u130_s1_p2_opt2_1", "menyerap", "", R.drawable.art_gram_future, true),
+            PictureOption("u130_s1_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u130_s1_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u130_s1_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
+
+    Exercise(
+        id = "u130_s1_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u130_s1_p2_m3_1", "营养", "yíngyǎng", "nutrisi, gizi"),
+            MatchPairItem("u130_s1_p2_m3_2", "消化", "xiāohuà", "mencerna"),
+            MatchPairItem("u130_s1_p2_m3_3", "吸收", "xīshōu", "menyerap")
+        )
+    ),
+
+    Exercise(
+        id = "u130_s1_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "mencerna",
+        sentenceWithBlank = "消化 (________)",
+        targetHanzi = "消化",
+        targetPinyin = "xiāohuà",
+        correctAnswer = "xiaohua",
+        keyboardKeys = listOf("x", "i", "a", "o", "h", "u", "e", "n", "g", "s", "t", "l"),
+        audioToSpeak = "消化"
+    ),
+
+    Exercise(
+        id = "u130_s1_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menyerap",
+        sentenceWithBlank = "吸收 (________)",
+        targetHanzi = "吸收",
+        targetPinyin = "xīshōu",
+        correctAnswer = "xishou",
+        keyboardKeys = listOf("x", "i", "s", "h", "o", "u", "a", "e", "n", "g", "t", "l"),
+        audioToSpeak = "吸收"
+    ),
+
+    Exercise(
+        id = "u130_s1_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "植物 通过 叶子 吸收 阳光。",
+        targetPinyin = "Zhíwù tōngguò yèzi xīshōu yángguāng.",
+        targetTranslation = "Tumbuhan menyerap sinar matahari melalui daun.",
+        correctAnswer = "Tumbuhan menyerap sinar matahari melalui daun.",
+        audioToSpeak = "植物通过叶子吸收阳光。",
+        options = listOf(
+            "Tumbuhan menyerap sinar matahari melalui daun.",
+            "Tolong beri saya satu sedotan.",
+            "Banyak orang berlari di lintasan pada pagi hari.",
+            "Bernapas dalam-dalam bisa membuatmu merasa rileks."
+        )
+    ),
+
+    Exercise(
+        id = "u130_s1_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "细嚼慢咽 能让 身体 更好 吸收 营养。",
+        targetPinyin = "Xìjiáomànyàn néngràng shēntǐ gènghǎo xīshōu yíngyǎng.",
+        targetTranslation = "Mengunyah pelan membuat tubuh lebih baik menyerap nutrisi.",
+        correctAnswer = "Mengunyah pelan membuat tubuh lebih baik menyerap nutrisi.",
+        illustrationRes = 0,
+        audioToSpeak = "细嚼慢咽能让身体更好吸收营养。",
+        options = listOf(
+            "Mengunyah pelan membuat tubuh lebih baik menyerap nutrisi.",
+            "Bernapas dalam-dalam bisa membuatmu merasa rileks.",
+            "Teh segelas ini terlalu pekat.",
+            "Kami menikmati waktu akhir pekan."
+        )
+    ),
+
+    Exercise(
+        id = "u130_s1_p2_q8",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Tumbuhan menyerap sinar matahari melalui daun.",
+        targetHanzi = "植物 通过 叶子 吸收 阳光。",
+        targetPinyin = "Zhíwù tōngguò yèzi xīshōu yángguāng.",
+        wordChips = listOf("植物:Zhíwù", "通过:tōngguò", "叶子:yèzi", "吸收:xīshōu", "阳光。:yángguāng."),
+        correctAnswer = "植物,通过,叶子,吸收,阳光。",
+        illustrationRes = 0,
+        audioToSpeak = "植物通过叶子吸收阳光。"
+    ),
+
+    Exercise(
+        id = "u130_s1_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Susun kalimat berikut",
+        targetTranslation = "Mengunyah pelan membuat tubuh lebih baik menyerap nutrisi.",
+        targetHanzi = "细嚼慢咽 能让 身体 更好 吸收 营养。",
+        targetPinyin = "Xìjiáomànyàn néngràng shēntǐ gènghǎo xīshōu yíngyǎng.",
+        wordChips = listOf("细嚼慢咽:Xìjiáomànyàn", "能让:néngràng", "身体:shēntǐ", "更好:gènghǎo", "吸收:xīshōu", "营养。:yíngyǎng."),
+        correctAnswer = "细嚼慢咽,能让,身体,更好,吸收,营养。",
+        audioToSpeak = "细嚼慢咽能让身体更好吸收营养。"
+    )
+)

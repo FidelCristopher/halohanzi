@@ -1,0 +1,275 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.Exercise
+import com.example.chineselearning.data.model.ExerciseType
+import com.example.chineselearning.data.model.MatchPairItem
+import com.example.chineselearning.data.model.PictureOption
+
+val bab140Stage3Part1Exercises = listOf(
+    Exercise(
+        id = "u140_s3_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "台阶",
+        targetPinyin = "táijiē",
+        targetTranslation = "anak tangga",
+        correctAnswer = "anak tangga",
+        audioToSpeak = "台阶",
+        pictureOptions = listOf(
+            PictureOption("u140_s3_p1_opt1_1", "anak tangga", "", R.drawable.art_rel_couple, true),
+            PictureOption("u140_s3_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u140_s3_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u140_s3_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+        )
+    ),
+
+    Exercise(
+        id = "u140_s3_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "站台",
+        targetPinyin = "zhàntái",
+        targetTranslation = "peron",
+        correctAnswer = "peron",
+        audioToSpeak = "站台",
+        pictureOptions = listOf(
+            PictureOption("u140_s3_p1_opt2_1", "peron", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u140_s3_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u140_s3_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u140_s3_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+        )
+    ),
+
+    Exercise(
+        id = "u140_s3_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u140_s3_p1_m3_1", "台阶", "táijiē", "anak tangga"),
+            MatchPairItem("u140_s3_p1_m3_2", "站台", "zhàntái", "peron"),
+            MatchPairItem("u140_s3_p1_m3_3", "车库", "chēkù", "garasi")
+        )
+    ),
+
+    Exercise(
+        id = "u140_s3_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "anak tangga",
+        sentenceWithBlank = "台阶 (________)",
+        targetHanzi = "台阶",
+        targetPinyin = "táijiē",
+        correctAnswer = "taijie",
+        keyboardKeys = listOf("t", "a", "i", "j", "e", "o", "u", "n", "g", "h", "s", "l"),
+        audioToSpeak = "台阶"
+    ),
+
+    Exercise(
+        id = "u140_s3_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "peron",
+        sentenceWithBlank = "站台 (________)",
+        targetHanzi = "站台",
+        targetPinyin = "zhàntái",
+        correctAnswer = "zhantai",
+        keyboardKeys = listOf("z", "h", "a", "n", "t", "i", "e", "o", "u", "g", "s", "l"),
+        audioToSpeak = "站台"
+    ),
+
+    Exercise(
+        id = "u140_s3_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "门口 有 几级 台阶。",
+        targetPinyin = "Ménkǒu yǒu jǐjí táijiē.",
+        targetTranslation = "Di depan pintu ada beberapa anak tangga.",
+        correctAnswer = "Di depan pintu ada beberapa anak tangga.",
+        audioToSpeak = "门口有几级台阶。",
+        options = listOf(
+            "Di depan pintu ada beberapa anak tangga.",
+            "Merokok akan sangat merusak kesehatan tubuh.",
+            "Mobil ada di dalam garasi.",
+            "Kami menunggu kereta di atas peron."
+        )
+    ),
+
+    Exercise(
+        id = "u140_s3_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "车 在 车库 里。",
+        targetPinyin = "Chē zài chēkù lǐ.",
+        targetTranslation = "Mobil ada di dalam garasi.",
+        correctAnswer = "Mobil ada di dalam garasi.",
+        illustrationRes = 0,
+        audioToSpeak = "车在车库里。",
+        options = listOf(
+            "Mobil ada di dalam garasi.",
+            "Hari ini memang turun hujan.",
+            "Ini hanyalah kebetulan.",
+            "Dia ternyata melupakan nama saya."
+        )
+    ),
+
+    Exercise(
+        id = "u140_s3_p1_q8",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Di depan pintu ada beberapa anak tangga.",
+        targetHanzi = "门口 有 几级 台阶。",
+        targetPinyin = "Ménkǒu yǒu jǐjí táijiē.",
+        wordChips = listOf("门口:Ménkǒu", "有:yǒu", "几级:jǐjí", "台阶。:táijiē."),
+        correctAnswer = "门口,有,几级,台阶。",
+        illustrationRes = 0,
+        audioToSpeak = "门口有几级台阶。"
+    ),
+
+    Exercise(
+        id = "u140_s3_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Susun kalimat berikut",
+        targetTranslation = "Mobil ada di dalam garasi.",
+        targetHanzi = "车 在 车库 里。",
+        targetPinyin = "Chē zài chēkù lǐ.",
+        wordChips = listOf("车:Chē", "在:zài", "车库:chēkù", "里。:lǐ."),
+        correctAnswer = "车,在,车库,里。",
+        audioToSpeak = "车在车库里。"
+    )
+)
+
+val bab140Stage3Part2Exercises = listOf(
+    Exercise(
+        id = "u140_s3_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "站台",
+        targetPinyin = "zhàntái",
+        targetTranslation = "peron",
+        correctAnswer = "peron",
+        audioToSpeak = "站台",
+        pictureOptions = listOf(
+            PictureOption("u140_s3_p2_opt1_1", "peron", "", R.drawable.art_fam_home, true),
+            PictureOption("u140_s3_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u140_s3_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u140_s3_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+        )
+    ),
+
+    Exercise(
+        id = "u140_s3_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "车库",
+        targetPinyin = "chēkù",
+        targetTranslation = "garasi",
+        correctAnswer = "garasi",
+        audioToSpeak = "车库",
+        pictureOptions = listOf(
+            PictureOption("u140_s3_p2_opt2_1", "garasi", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u140_s3_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u140_s3_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u140_s3_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
+
+    Exercise(
+        id = "u140_s3_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u140_s3_p2_m3_1", "台阶", "táijiē", "anak tangga"),
+            MatchPairItem("u140_s3_p2_m3_2", "站台", "zhàntái", "peron"),
+            MatchPairItem("u140_s3_p2_m3_3", "车库", "chēkù", "garasi")
+        )
+    ),
+
+    Exercise(
+        id = "u140_s3_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "peron",
+        sentenceWithBlank = "站台 (________)",
+        targetHanzi = "站台",
+        targetPinyin = "zhàntái",
+        correctAnswer = "zhantai",
+        keyboardKeys = listOf("z", "h", "a", "n", "t", "i", "e", "o", "u", "g", "s", "l"),
+        audioToSpeak = "站台"
+    ),
+
+    Exercise(
+        id = "u140_s3_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "garasi",
+        sentenceWithBlank = "车库 (________)",
+        targetHanzi = "车库",
+        targetPinyin = "chēkù",
+        correctAnswer = "cheku",
+        keyboardKeys = listOf("c", "h", "e", "k", "u", "a", "i", "o", "n", "g", "s", "t"),
+        audioToSpeak = "车库"
+    ),
+
+    Exercise(
+        id = "u140_s3_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我们 在 站台 上 等 火车。",
+        targetPinyin = "Wǒmen zài zhàntái shàng děng huǒchē.",
+        targetTranslation = "Kami menunggu kereta di atas peron.",
+        correctAnswer = "Kami menunggu kereta di atas peron.",
+        audioToSpeak = "我们在站台上等火车。",
+        options = listOf(
+            "Kami menunggu kereta di atas peron.",
+            "Di depan pintu ada beberapa anak tangga.",
+            "Mobil ada di dalam garasi.",
+            "Ayah memarkir mobil ke dalam garasi."
+        )
+    ),
+
+    Exercise(
+        id = "u140_s3_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "爸爸 把 车 停进 了 车库。",
+        targetPinyin = "Bàba bǎ chē tíngjìn le chēkù.",
+        targetTranslation = "Ayah memarkir mobil ke dalam garasi.",
+        correctAnswer = "Ayah memarkir mobil ke dalam garasi.",
+        illustrationRes = 0,
+        audioToSpeak = "爸爸把车停进了车库。",
+        options = listOf(
+            "Ayah memarkir mobil ke dalam garasi.",
+            "Ini hanyalah kebetulan.",
+            "Dia ternyata melupakan nama saya.",
+            "Saya secara kebetulan bertemu dengannya di jalan."
+        )
+    ),
+
+    Exercise(
+        id = "u140_s3_p2_q8",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Kami menunggu kereta di atas peron.",
+        targetHanzi = "我们 在 站台 上 等 火车。",
+        targetPinyin = "Wǒmen zài zhàntái shàng děng huǒchē.",
+        wordChips = listOf("我们:Wǒmen", "在:zài", "站台:zhàntái", "上:shàng", "等:děng", "火车。:huǒchē."),
+        correctAnswer = "我们,在,站台,上,等,火车。",
+        illustrationRes = 0,
+        audioToSpeak = "我们在站台上等火车。"
+    ),
+
+    Exercise(
+        id = "u140_s3_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Susun kalimat berikut",
+        targetTranslation = "Ayah memarkir mobil ke dalam garasi.",
+        targetHanzi = "爸爸 把 车 停进 了 车库。",
+        targetPinyin = "Bàba bǎ chē tíngjìn le chēkù.",
+        wordChips = listOf("爸爸:Bàba", "把:bǎ", "车:chē", "停进:tíngjìn", "了:le", "车库。:chēkù."),
+        correctAnswer = "爸爸,把,车,停进,了,车库。",
+        audioToSpeak = "爸爸把车停进了车库。"
+    )
+)

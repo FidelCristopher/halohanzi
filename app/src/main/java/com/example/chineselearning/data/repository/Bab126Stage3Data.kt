@@ -1,0 +1,275 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.Exercise
+import com.example.chineselearning.data.model.ExerciseType
+import com.example.chineselearning.data.model.MatchPairItem
+import com.example.chineselearning.data.model.PictureOption
+
+val bab126Stage3Part1Exercises = listOf(
+    Exercise(
+        id = "u126_s3_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "牙齿",
+        targetPinyin = "yáchǐ",
+        targetTranslation = "gigi",
+        correctAnswer = "gigi",
+        audioToSpeak = "牙齿",
+        pictureOptions = listOf(
+            PictureOption("u126_s3_p1_opt1_1", "gigi", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u126_s3_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u126_s3_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u126_s3_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
+
+    Exercise(
+        id = "u126_s3_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "手指",
+        targetPinyin = "shǒuzhǐ",
+        targetTranslation = "jari tangan",
+        correctAnswer = "jari tangan",
+        audioToSpeak = "手指",
+        pictureOptions = listOf(
+            PictureOption("u126_s3_p1_opt2_1", "jari tangan", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u126_s3_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u126_s3_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u126_s3_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
+
+    Exercise(
+        id = "u126_s3_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u126_s3_p1_m3_1", "牙齿", "yáchǐ", "gigi"),
+            MatchPairItem("u126_s3_p1_m3_2", "手指", "shǒuzhǐ", "jari tangan"),
+            MatchPairItem("u126_s3_p1_m3_3", "低头", "dītóu", "menundukkan kepala")
+        )
+    ),
+
+    Exercise(
+        id = "u126_s3_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "gigi",
+        sentenceWithBlank = "牙齿 (________)",
+        targetHanzi = "牙齿",
+        targetPinyin = "yáchǐ",
+        correctAnswer = "yachi",
+        keyboardKeys = listOf("y", "a", "c", "h", "i", "e", "o", "u", "n", "g", "s", "t"),
+        audioToSpeak = "牙齿"
+    ),
+
+    Exercise(
+        id = "u126_s3_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "jari tangan",
+        sentenceWithBlank = "手指 (________)",
+        targetHanzi = "手指",
+        targetPinyin = "shǒuzhǐ",
+        correctAnswer = "shouzhi",
+        keyboardKeys = listOf("s", "h", "o", "u", "z", "i", "a", "e", "n", "g", "t", "l"),
+        audioToSpeak = "手指"
+    ),
+
+    Exercise(
+        id = "u126_s3_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "她 牙齿 很 白。",
+        targetPinyin = "Tā yáchǐ hěn bái.",
+        targetTranslation = "Giginya sangat putih.",
+        correctAnswer = "Giginya sangat putih.",
+        audioToSpeak = "她牙齿很白。",
+        options = listOf(
+            "Giginya sangat putih.",
+            "Duduk terlalu lama membuat punggung pegal.",
+            "Jangan terus menunduk melihat ponsel.",
+            "Saya melukai jari saat memotong sayur."
+        )
+    ),
+
+    Exercise(
+        id = "u126_s3_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "别 一直 低头 看 手机。",
+        targetPinyin = "Bié yìzhí dītóu kàn shǒujī.",
+        targetTranslation = "Jangan terus menunduk melihat ponsel.",
+        correctAnswer = "Jangan terus menunduk melihat ponsel.",
+        illustrationRes = 0,
+        audioToSpeak = "别一直低头看手机。",
+        options = listOf(
+            "Jangan terus menunduk melihat ponsel.",
+            "Di dalam kotak ada buku.",
+            "Dia berdiri di belakang.",
+            "Jangan membicarakan keburukan orang di belakangnya."
+        )
+    ),
+
+    Exercise(
+        id = "u126_s3_p1_q8",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Giginya sangat putih.",
+        targetHanzi = "她 牙齿 很 白。",
+        targetPinyin = "Tā yáchǐ hěn bái.",
+        wordChips = listOf("她:Tā", "牙齿:yáchǐ", "很:hěn", "白。:bái."),
+        correctAnswer = "她,牙齿,很,白。",
+        illustrationRes = 0,
+        audioToSpeak = "她牙齿很白。"
+    ),
+
+    Exercise(
+        id = "u126_s3_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Susun kalimat berikut",
+        targetTranslation = "Jangan terus menunduk melihat ponsel.",
+        targetHanzi = "别 一直 低头 看 手机。",
+        targetPinyin = "Bié yìzhí dītóu kàn shǒujī.",
+        wordChips = listOf("别:Bié", "一直:yìzhí", "低头:dītóu", "看:kàn", "手机。:shǒujī."),
+        correctAnswer = "别,一直,低头,看,手机。",
+        audioToSpeak = "别一直低头看手机。"
+    )
+)
+
+val bab126Stage3Part2Exercises = listOf(
+    Exercise(
+        id = "u126_s3_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "手指",
+        targetPinyin = "shǒuzhǐ",
+        targetTranslation = "jari tangan",
+        correctAnswer = "jari tangan",
+        audioToSpeak = "手指",
+        pictureOptions = listOf(
+            PictureOption("u126_s3_p2_opt1_1", "jari tangan", "", R.drawable.art_digi_internet, true),
+            PictureOption("u126_s3_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u126_s3_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u126_s3_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+        )
+    ),
+
+    Exercise(
+        id = "u126_s3_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "低头",
+        targetPinyin = "dītóu",
+        targetTranslation = "menundukkan kepala",
+        correctAnswer = "menundukkan kepala",
+        audioToSpeak = "低头",
+        pictureOptions = listOf(
+            PictureOption("u126_s3_p2_opt2_1", "menundukkan kepala", "", R.drawable.art_digi_camera, true),
+            PictureOption("u126_s3_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u126_s3_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u126_s3_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
+    ),
+
+    Exercise(
+        id = "u126_s3_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u126_s3_p2_m3_1", "牙齿", "yáchǐ", "gigi"),
+            MatchPairItem("u126_s3_p2_m3_2", "手指", "shǒuzhǐ", "jari tangan"),
+            MatchPairItem("u126_s3_p2_m3_3", "低头", "dītóu", "menundukkan kepala")
+        )
+    ),
+
+    Exercise(
+        id = "u126_s3_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "jari tangan",
+        sentenceWithBlank = "手指 (________)",
+        targetHanzi = "手指",
+        targetPinyin = "shǒuzhǐ",
+        correctAnswer = "shouzhi",
+        keyboardKeys = listOf("s", "h", "o", "u", "z", "i", "a", "e", "n", "g", "t", "l"),
+        audioToSpeak = "手指"
+    ),
+
+    Exercise(
+        id = "u126_s3_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menundukkan kepala",
+        sentenceWithBlank = "低头 (________)",
+        targetHanzi = "低头",
+        targetPinyin = "dītóu",
+        correctAnswer = "ditou",
+        keyboardKeys = listOf("d", "i", "t", "o", "u", "a", "e", "n", "g", "h", "s", "l"),
+        audioToSpeak = "低头"
+    ),
+
+    Exercise(
+        id = "u126_s3_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我 切菜 时 伤 了 手指。",
+        targetPinyin = "Wǒ qiēcài shí shāng le shǒuzhǐ.",
+        targetTranslation = "Saya melukai jari saat memotong sayur.",
+        correctAnswer = "Saya melukai jari saat memotong sayur.",
+        audioToSpeak = "我切菜时伤了手指。",
+        options = listOf(
+            "Saya melukai jari saat memotong sayur.",
+            "Giginya sangat putih.",
+            "Jangan terus menunduk melihat ponsel.",
+            "Menyikat gigi setiap hari bisa menjaga gigi."
+        )
+    ),
+
+    Exercise(
+        id = "u126_s3_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "每天 刷牙 能 保护 好 牙齿。",
+        targetPinyin = "Měitiān shuāyá néng bǎohù hǎo yáchǐ.",
+        targetTranslation = "Menyikat gigi setiap hari bisa menjaga gigi.",
+        correctAnswer = "Menyikat gigi setiap hari bisa menjaga gigi.",
+        illustrationRes = 0,
+        audioToSpeak = "每天刷牙能保护好牙齿。",
+        options = listOf(
+            "Menyikat gigi setiap hari bisa menjaga gigi.",
+            "Dia berdiri di belakang.",
+            "Jangan membicarakan keburukan orang di belakangnya.",
+            "Kayu ini ditaruh di dalam ruangan."
+        )
+    ),
+
+    Exercise(
+        id = "u126_s3_p2_q8",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Saya melukai jari saat memotong sayur.",
+        targetHanzi = "我 切菜 时 伤 了 手指。",
+        targetPinyin = "Wǒ qiēcài shí shāng le shǒuzhǐ.",
+        wordChips = listOf("我:Wǒ", "切菜:qiēcài", "时:shí", "伤:shāng", "了:le", "手指。:shǒuzhǐ."),
+        correctAnswer = "我,切菜,时,伤,了,手指。",
+        illustrationRes = 0,
+        audioToSpeak = "我切菜时伤了手指。"
+    ),
+
+    Exercise(
+        id = "u126_s3_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Susun kalimat berikut",
+        targetTranslation = "Menyikat gigi setiap hari bisa menjaga gigi.",
+        targetHanzi = "每天 刷牙 能 保护 好 牙齿。",
+        targetPinyin = "Měitiān shuāyá néng bǎohù hǎo yáchǐ.",
+        wordChips = listOf("每天:Měitiān", "刷牙:shuāyá", "能:néng", "保护:bǎohù", "好:hǎo", "牙齿。:yáchǐ."),
+        correctAnswer = "每天,刷牙,能,保护,好,牙齿。",
+        audioToSpeak = "每天刷牙能保护好牙齿。"
+    )
+)
