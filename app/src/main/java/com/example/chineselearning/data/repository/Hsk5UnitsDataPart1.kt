@@ -3292,6 +3292,198 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                     exercisesPart2 = bab139Stage5Part2Exercises
                 )
             )
+        ),
+        UnitCourse(
+            id = "unit_140",
+            unitNumber = 140,
+            title = "Bencana Alam, Risiko Iklim & Mitigasi",
+            subtitle = "Gempa bumi, badai, mitigasi bencana, keselamatan peron, dan respons darurat cepat",
+            bannerTitle = "Mitigasi Bencana",
+            emoji = "",
+            level = "Level 140 (HSK 5)",
+            story = LearningRepository.stories.first(),
+            nodes = listOf(
+                PathNode("u140_n1", "Garasi, Roboh, Gempa & Sendirian", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u140_l1"),
+                PathNode("u140_n2", "Lain Hari, Benar Saja, Licin & Tak Disangka", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u140_l2"),
+                PathNode("u140_n3", "Kebetulan, Merusak, Langsung & Merugikan", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u140_l3"),
+                PathNode("u140_n4", "Tangga, Jelas, Pesimis & Cepat", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u140_l4"),
+                PathNode("u140_n5", "Tetap, Peron, Nafkah & Otomatis", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u140_l5"),
+                PathNode("u140_n6", "Kuis Cerita Bab 140", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u140_l1"),
+                PathNode("u140_n7", "Review & Checkpoint Bab 140", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u140_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u140_l1",
+                    title = "Garasi, Roboh, Gempa Bumi & Sendirian",
+                    subtitle = "Kosakata 车库, 倒, 地震, dan 独自",
+                    grammarNote = "Kesiapsiagaan: 车库 (chēkù - garasi), 倒 (dǎo - roboh/tumbang), 地震 (dìzhèn - gempa bumi), 独自 (dúzì - sendirian).",
+                    newWords = listOf(
+                        Word("w140_1", "车库", "chēkù", "Garasi mobil", "Kata Benda", "台风来临前爸爸赶紧把汽车停进了地下车库。", "Táifēng láilín qián bàba gǎnjǐn bǎ qìchē tíng jìn le dìxià chēkù.", "Sebelum angin topan datang, ayah buru-buru memarkir mobil ke dalam garasi bawah tanah.", hskLevel = 5),
+                        Word("w140_2", "倒", "dǎo", "Roboh / jatuh", "Kata Kerja", "昨晚的狂风刮倒了公园门口的两棵老树。", "Zuówǎn de kuángfēng guā dǎo le gōngyuán ménkǒu de liǎng kē lǎoshù.", "Angin kencang semalam menumbangkan dua pohon tua di depan gerbang taman.", hskLevel = 5),
+                        Word("w140_3", "地震", "dìzhèn", "Gempa bumi", "Kata Benda", "学校每学期都会组织防地震应急疏散演练。", "Xuéxiào měi xuéqī dōu huì zǔzhī fáng dìzhèn yìngjí shūsàn yǎnliàn.", "Sekolah setiap semester selalu mengadakan simulasi evakuasi darurat menghadapi gempa bumi.", hskLevel = 5),
+                        Word("w140_4", "独自", "dúzì", "Sendirian", "Kata Keterangan", "暴风雨天气里千万不要独自前往偏僻的山区徒步。", "Bàofēngyǔ tiānqì lǐ qiānwàn búyào dúzì qiánwǎng piānpì de shānqū túbù.", "Saat cuaca badai, jangan sekali-kali pergi mendaki sendirian ke daerah pegunungan terpencil.", hskLevel = 5)
+                    ),
+                    exercises = bab140Stage1Part1Exercises,
+                    exercisesPart1 = bab140Stage1Part1Exercises,
+                    exercisesPart2 = bab140Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u140_l2",
+                    title = "Lain Hari, Benar Saja, Licin & Tak Disangka",
+                    subtitle = "Kosakata 改天, 果然, 滑, dan 居然",
+                    grammarNote = "Cuaca ekstrem & keterangan: 改天 (gǎitiān - lain hari), 果然 (guǒrán - benar saja), 滑 (huá - licin), 居然 (jūrán - tak disangka).",
+                    newWords = listOf(
+                        Word("w140_5", "改天", "gǎitiān", "Lain hari / lain kali", "Kata Keterangan", "今天风雨太大了咱们改天天气好再去爬山吧。", "Jīntiān fēngyǔ tài dà le zánmen gǎitiān tiānqì hǎo zài qù páshān ba.", "Hari ini angin dan hujan terlalu besar, yuk kita mendaki gunung lain hari saat cuaca cerah.", hskLevel = 5),
+                        Word("w140_6", "果然", "guǒrán", "Benar saja", "Kata Keterangan", "天气预报说午后有雷阵雨下午两点果然下起了大雨。", "Tiānqì yùbào shuō wǔhòu yǒu léizhènyǔ xiàwǔ liǎngdiǎn guǒrán xiàqǐ le dàyǔ.", "Prakiraan cuaca mengatakan siang ada hujan petir, benar saja pukul dua sore turun hujan deras.", hskLevel = 5),
+                        Word("w140_7", "滑", "huá", "Licin / meluncur", "Kata Sifat", "下雪后路面结冰特别滑骑车出行一定要慢一点。", "Xiàxuě hòu lùmiàn jiébīng tèbié huá qíchē chūxíng yídìng yào màn yìdiǎn.", "Setelah turun salju jalanan membeku dan sangat licin, saat bersepeda wajib melaju lebih pelan.", hskLevel = 5),
+                        Word("w140_8", "居然", "jūrán", "Ternyata / tak disangka", "Kata Keterangan", "没想到都四月份了山顶上居然还下起了一场小雪。", "Méixiǎngdào dōu sì yuèfèn le shāndǐng shàng jūrán hái xiàqǐ le yì chǎng xiǎoxuě.", "Tak disangka sudah bulan April, di puncak gunung ternyata masih turun salju ringan.", hskLevel = 5)
+                    ),
+                    exercises = bab140Stage2Part1Exercises,
+                    exercisesPart1 = bab140Stage2Part1Exercises,
+                    exercisesPart2 = bab140Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u140_l3",
+                    title = "Kebetulan, Merusak, Secara Pribadi & Merugikan",
+                    subtitle = "Kosakata 偶然, 破坏, 亲自, dan 损害",
+                    grammarNote = "Dampak & kepedulian: 偶然 (ǒurán - kebetulan), 破坏 (pòhuài - merusak), 亲自 (qīnzì - langsung sendiri), 损害 (sǔnhài - merugikan).",
+                    newWords = listOf(
+                        Word("w140_9", "偶然", "ǒurán", "Kebetulan / tak sengaja", "Kata Sifat", "一次偶然的机会我参加了社区的防灾志愿培训。", "Yí cì ǒurán de jīhuì wǒ cānjiā le shèqū de fángzāi zhìyuàn péixùn.", "Dalam sebuah kesempatan kebetulan, saya mengikuti pelatihan relawan mitigasi bencana komunitas.", hskLevel = 5),
+                        Word("w140_10", "破坏", "pòhuài", "Merusak / menghancurkan", "Kata Kerja", "乱砍伐森林会严重破坏山区的水土生态平衡。", "Luàn kǎnfá sēnlín huì yánzhòng pòhuài shānqū de shuǐtǔ shēngtài pínghéng.", "Penebangan hutan sembarangan akan merusak keseimbangan ekologi tanah dan air pegunungan secara serius.", hskLevel = 5),
+                        Word("w140_11", "亲自", "qīnzì", "Secara pribadi / langsung sendiri", "Kata Keterangan", "暴雨过后村长亲自带着大家检查河堤的安全情况。", "Bàoyǔ guòhòu cūnzhǎng qīnzì dàizhe dàjiā jiǎnchá hédī de ānquán qíngkuàng.", "Setelah hujan badai, kepala desa turun langsung memimpin warga memeriksa keamanan tanggul sungai.", hskLevel = 5),
+                        Word("w140_12", "损害", "sǔnhài", "Merugikan / merusak", "Kata Kerja", "长期吸入严重污染的空气会极大损害呼吸系统健康。", "Chángqī xīrù yánzhòng wūrǎn de kōngqì huì jídà sǔnhài hūxī xìtǒng jiànkāng.", "Menghirup udara tercemar berat dalam jangka panjang sangat merusak kesehatan sistem pernapasan.", hskLevel = 5)
+                    ),
+                    exercises = bab140Stage3Part1Exercises,
+                    exercisesPart1 = bab140Stage3Part1Exercises,
+                    exercisesPart2 = bab140Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u140_l4",
+                    title = "Anak Tangga, Jelas Sekali, Pesimis & Cepat",
+                    subtitle = "Kosakata 台阶, 显然, 消极, dan 迅速",
+                    grammarNote = "Respons darurat: 台阶 (táijiē - anak tangga), 显然 (xiǎnrán - jelas sekali), 消极 (xiāojí - pesimis), 迅速 (xùnsù - cepat/tangkas).",
+                    newWords = listOf(
+                        Word("w140_13", "台阶", "táijiē", "Anak tangga", "Kata Benda", "雨天上下户外台阶时请扶好栏杆注意脚下安全。", "Yǔtiān shàngxià hùwài táijiē shí qǐng fúhǎo lángān zhùyì jiǎoxià ānquán.", "Saat naik turun anak tangga luar ruangan di hari hujan, harap pegang pagar dan perhatikan langkah.", hskLevel = 5),
+                        Word("w140_14", "显然", "xiǎnrán", "Jelas sekali", "Kata Keterangan", "天空乌云密布狂风四起显然马上就要下大雨了。", "Tiānkōng wūyún mìbù kuángfēng sìqǐ xiǎnrán mǎshàng jiù yào xià dàyǔ le.", "Langit tertutup awan gelap dan angin kencang bertiup, jelas sekali sebentar lagi akan turun hujan deras.", hskLevel = 5),
+                        Word("w140_15", "消极", "xiāojí", "Pasif / pesimis / negatif", "Kata Sifat", "遇到困难与灾害时消极抱怨没有用积极应对才是关键。", "Yùdào kùnnan yǔ zāihài shí xiāojí bàoyuàn méiyǒu yòng jījí yìngduì cái shì guānjiàn.", "Saat menghadapi kesulitan dan bencana, mengeluh pesimis tidak berguna; bertindak positiflah kuncinya.", hskLevel = 5),
+                        Word("w140_16", "迅速", "xùnsù", "Cepat / tangkas", "Kata Sifat", "接到险情报告后救援队迅速赶赴现场展开搜救。", "Jiēdào xiǎnqíng bàogào hòu jiùyuánduì xùnsù gǎnfù xiànchǎng zhǎnkāi sōujiù.", "Setelah menerima laporan bahaya, tim penyelamat segera menuju lokasi untuk melakukan evakuasi.", hskLevel = 5)
+                    ),
+                    exercises = bab140Stage4Part1Exercises,
+                    exercisesPart1 = bab140Stage4Part1Exercises,
+                    exercisesPart2 = bab140Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u140_l5",
+                    title = "Masih Tetap, Peron, Mencari Nafkah & Otomatis",
+                    subtitle = "Kosakata 依然, 站台, 挣, dan 自动",
+                    grammarNote = "Ketangguhan & sistem pintar: 依然 (yīrán - masih tetap), 站台 (zhàntái - peron), 挣 (zhèng - mencari nafkah), 自动 (zìdòng - otomatis).",
+                    newWords = listOf(
+                        Word("w140_17", "依然", "yīrán", "Tetap / masih tetap", "Kata Keterangan", "虽然外面刮风下雨抢修工人们依然坚守在一线。", "Suīrán wàimiàn guāfēng xiàyǔ qiǎngxiū gōngrén men yīrán jiānshǒu zài yíxiàn.", "Meskipun di luar berangin dan hujan, para pekerja perbaikan tetap berjaga di garis depan.", hskLevel = 5),
+                        Word("w140_18", "站台", "zhàntái", "Peron stasiun", "Kata Benda", "受暴雨影响列车晚点请旅客在站台安全线内候车。", "Shòu bàoyǔ yǐngxiǎng lièchē wǎndiǎn qǐng lǚkè zài zhàntái ānquánxiàn nèi hòuchē.", "Karena hujan badai kereta tertunda, harap penumpang menunggu di dalam garis aman peron.", hskLevel = 5),
+                        Word("w140_19", "挣", "zhèng", "Mencari nafkah / menghasilkan uang", "Kata Kerja", "父母靠勤劳的双手辛苦挣钱供我们安心读书。", "Fùmǔ kào qínláo de shuāngshǒu xīnkǔ zhèng qián gōng wǒmen ānxīn dúshū.", "Orang tua bekerja keras mencari nafkah dengan tangan sendiri agar kami tenang bersekolah.", hskLevel = 5),
+                        Word("w140_20", "自动", "zìdòng", "Otomatis", "Kata Sifat", "这套智能消防系统一旦发现烟雾就会自动报警。", "Zhè tào zhìnéng xiāofáng xìtǒng yídàn fāxiàn yānwù jiù huì zìdòng bàojǐng.", "Sistem pemadam pintar ini begitu mendeteksi asap akan langsung membunyikan alarm secara otomatis.", hskLevel = 5)
+                    ),
+                    exercises = bab140Stage5Part1Exercises,
+                    exercisesPart1 = bab140Stage5Part1Exercises,
+                    exercisesPart2 = bab140Stage5Part2Exercises
+                )
+            )
+        ),
+        UnitCourse(
+            id = "unit_141",
+            unitNumber = 141,
+            title = "Energi, Sumber Daya Alam & Pertambangan",
+            subtitle = "Pengisian daya, kendaraan listrik, pengembangan energi bersih, dan pemanfaatan sumber daya",
+            bannerTitle = "Energi & Sumber Daya",
+            emoji = "",
+            level = "Level 141 (HSK 5)",
+            story = LearningRepository.stories.first(),
+            nodes = listOf(
+                PathNode("u141_n1", "Merugikan, Gerbong, Cas & Listrik", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u141_l1"),
+                PathNode("u141_n2", "Pidato, Emas, Kembangkan & Buka", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u141_l2"),
+                PathNode("u141_n3", "Pembukaan, Air Panas, Sumber & Manfaat", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u141_l3"),
+                PathNode("u141_n4", "Uji Coba, Deposit, Sejak & Pengguna", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u141_l4"),
+                PathNode("u141_n5", "Terapkan, Gelar, Rapat & Sumber Daya", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u141_l5"),
+                PathNode("u141_n6", "Kuis Cerita Bab 141", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u141_l1"),
+                PathNode("u141_n7", "Review & Checkpoint Bab 141", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u141_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u141_l1",
+                    title = "Merugikan, Gerbong, Mengisi Daya & Elektrik",
+                    subtitle = "Kosakata 不利, 车厢, 充电, dan 电动",
+                    grammarNote = "Transportasi bersih: 不利 (búlì - merugikan), 车厢 (chēxiāng - gerbong), 充电 (chōngdiàn - mengisi daya), 电动 (diàndòng - elektrik).",
+                    newWords = listOf(
+                        Word("w141_1", "不利", "búlì", "Merugikan / tidak menguntungkan", "Kata Sifat", "过度开采矿产资源对长期生态保护十分不利。", "Guòdù kāicǎi kuàngchǎn zīyuán duì chángqī shēngtài bǎohù shífēn búlì.", "Penambangan sumber daya mineral berlebihan sangat merugikan pelestarian ekologi jangka panjang.", hskLevel = 5),
+                        Word("w141_2", "车厢", "chēxiāng", "Gerbong kereta", "Kata Benda", "这趟高铁的车厢宽敞明亮每个座位下都有充电口。", "Zhè tàng gāotiě de chēxiāng kuānchǎng míngliàng měigè zuòwèi xià dōu yǒu chōngdiànkǒu.", "Gerbong kereta cepat ini luas dan terang, di bawah setiap kursi tersedia colokan pengisi daya.", hskLevel = 5),
+                        Word("w141_3", "充电", "chōngdiàn", "Mengisi daya listrik", "Kata Kerja", "小区停车场新增了十个充电桩车主们方便多了。", "Xiǎoqū tíngchēchǎng xīnzēng le shí gè chōngdiàn zhuāng chēzhǔ men fāngbiàn duō le.", "Area parkir kompleks menambah sepuluh tiang pengisian daya, pemilik mobil jauh lebih mudah.", hskLevel = 5),
+                        Word("w141_4", "电动", "diàndòng", "Bertenaga listrik / elektrik", "Kata Sifat", "现在越来越多市民选择购买静音又环保的电动汽车。", "Xiànzài yuèláiyuèduō shìmín xuǎnzé gòumǎi jìngyīn yòu huánbǎo de diàndòng qìchē.", "Sekarang makin banyak warga memilih membeli mobil listrik yang senyap dan ramah lingkungan.", hskLevel = 5)
+                    ),
+                    exercises = bab141Stage1Part1Exercises,
+                    exercisesPart1 = bab141Stage1Part1Exercises,
+                    exercisesPart2 = bab141Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u141_l2",
+                    title = "Berpidato, Emas, Mengembangkan & Pembukaan",
+                    subtitle = "Kosakata 发言, 黄金, 开发, dan 开幕",
+                    grammarNote = "Industri & forum: 发言 (fāyán - berbicara), 黄金 (huángjīn - emas), 开发 (kāifā - mengembangkan), 开幕 (kāimù - resmi dibuka).",
+                    newWords = listOf(
+                        Word("w141_5", "发言", "fāyán", "Berbicara / menyampaikan pendapat", "Kata Kerja", "在清洁能源论坛上专家的发言赢得了全场掌声。", "Zài qīngjié néngyuán lùntán shàng zhuānjiā de fāyán yíngdé le quánchǎng zhǎngshēng.", "Di forum energi bersih, pidato pakar tersebut meraih tepuk tangan meriah seluruh hadirin.", hskLevel = 5),
+                        Word("w141_6", "黄金", "huángjīn", "Emas", "Kata Benda", "黄金是一种珍贵的金属广泛用于工业和金融领域。", "Huángjīn shì yì zhǒng zhēnguì de jīnshǔ guǎngfàn yòngyú gōngyè hé jīnróng lǐngyù.", "Emas adalah logam berharga yang digunakan secara luas di bidang industri dan keuangan.", hskLevel = 5),
+                        Word("w141_7", "开发", "kāifā", "Mengembangkan / mengeksplorasi", "Kata Kerja", "我们应该大力开发太阳能和风能等清洁能源。", "Wǒmen yīnggāi dàlì kāifā tàiyángnéng hé fēngnéng děng qīngjié néngyuán.", "Kita harus giat mengembangkan energi bersih seperti tenaga surya dan tenaga angin.", hskLevel = 5),
+                        Word("w141_8", "开幕", "kāimù", "Dibuka secara resmi", "Kata Kerja", "国际绿色科技博览会将于本周五上午正式开幕。", "Guójì lǜsè kējì bólǎnhuì jiāngyú běn zhōuwǔ shàngwǔ zhèngshì kāimù.", "Pameran Teknologi Hijau Internasional akan resmi dibuka pada Jumat pagi pekan ini.", hskLevel = 5)
+                    ),
+                    exercises = bab141Stage2Part1Exercises,
+                    exercisesPart1 = bab141Stage2Part1Exercises,
+                    exercisesPart2 = bab141Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u141_l3",
+                    title = "Upacara Pembukaan, Air Mendidih, Sumber & Pemanfaatan",
+                    subtitle = "Kosakata 开幕式, 开水, 来源, dan 利用",
+                    grammarNote = "Sumber & efisiensi: 开幕式 (kāimùshì - upacara pembukaan), 开水 (kāishuǐ - air mendidih), 来源 (láiyuán - sumber), 利用 (lìyòng - memanfaatkan).",
+                    newWords = listOf(
+                        Word("w141_9", "开幕式", "kāimùshì", "Upacara pembukaan", "Kata Benda", "昨晚运动会的开幕式表演融合了科技与艺术非常震撼。", "Zuówǎn yùndònghuì de kāimùshì biǎoyǎn rónghé le kējì yǔ yìshù fēicháng zhènhàn.", "Pertunjukan upacara pembukaan pekan olahraga semalam memadukan teknologi dan seni, sangat memukau.", hskLevel = 5),
+                        Word("w141_10", "开水", "kāishuǐ", "Air mendidih / air matang panas", "Kata Benda", "刚烧好的开水很烫倒水时请小心别烫着手。", "Gāng shāohǎo de kāishuǐ hěn tàng dào shuǐ shí qǐng xiǎoxīn bié tàngzhe shǒu.", "Air mendidih yang baru dimasak sangat panas, berhati-hatilah saat menuang agar tangan tidak melepuh.", hskLevel = 5),
+                        Word("w141_11", "来源", "láiyuán", "Sumber / asal mula", "Kata Benda", "风力发电和水力发电正在成为重要的电力来源。", "Fēnglì fādiàn hé shuǐlì fādiàn zhèngzài chéngwéi zhòngyào de diànlì láiyuán.", "Pembangkit listrik tenaga angin dan air kini menjadi sumber listrik yang penting.", hskLevel = 5),
+                        Word("w141_12", "利用", "lìyòng", "Memanfaatkan / menggunakan", "Kata Kerja", "我们要学会充分利用每一滴水杜绝浪费现象。", "Wǒmen yào xuéhuì chōngfèn lìyòng měiyī dī shuǐ dùjué làngfèi xiànxiàng.", "Kita harus belajar memanfaatkan setiap tetes air sepenuhnya dan menghentikan pemborosan.", hskLevel = 5)
+                    ),
+                    exercises = bab141Stage3Part1Exercises,
+                    exercisesPart1 = bab141Stage3Part1Exercises,
+                    exercisesPart2 = bab141Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u141_l4",
+                    title = "Uji Coba, Deposit, Sejak & Pengguna",
+                    subtitle = "Kosakata 试用, 押金, 以来, dan 用户",
+                    grammarNote = "Layanan & konsumsi: 试用 (shìyòng - uji coba), 押金 (yājīn - uang jaminan/deposit), 以来 (yǐlái - sejak), 用户 (yònghù - pengguna).",
+                    newWords = listOf(
+                        Word("w141_13", "试用", "shìyòng", "Mencoba pakai / uji coba", "Kata Kerja", "这款节能智能电表可以免费试用一个月再决定。", "Zhè kuǎn jiénéng zhìnéng diànbiǎo kěyǐ miǎnfèi shìyòng yí gè yuè zài juédìng.", "Meteran listrik pintar hemat energi ini bisa dicoba gratis selama satu bulan sebelum memutuskan.", hskLevel = 5),
+                        Word("w141_14", "押金", "yājīn", "Uang jaminan / deposit", "Kata Benda", "在景区租电动观光车需要交两百元押金还车时退还。", "Zài jǐngqū zū diàndòng guānguāngchē xūyào jiāo liǎngbǎi yuán yājīn huánchē shí tuìhuán.", "Menyewa mobil wisata listrik di objek wisata perlu menyerahkan deposit dua ratus yuan, dikembalikan saat pengembalian.", hskLevel = 5),
+                        Word("w141_15", "以来", "yǐlái", "Sejak / semenjak", "Kata Benda", "今年以来我们城市的空气质量有了非常明显的改善。", "Jīnnián yǐlái wǒmen chéngshì de kōngqì zhìliàng yǒu le fēicháng míngxiǎn de gǎishàn.", "Sejak awal tahun ini, kualitas udara kota kami mengalami perbaikan yang sangat nyata.", hskLevel = 5),
+                        Word("w141_16", "用户", "yònghù", "Pengguna / pelanggan", "Kata Benda", "电力公司推出新应用方便用户在手机上查询用电量。", "Diànlì gōngsī tuīchū xīn yìngyòng fāngbiàn yònghù zài shǒujī shàng cháxún yòngdiànliàng.", "Perusahaan listrik meluncurkan aplikasi baru agar pengguna mudah mengecek pemakaian listrik di ponsel.", hskLevel = 5)
+                    ),
+                    exercises = bab141Stage4Part1Exercises,
+                    exercisesPart1 = bab141Stage4Part1Exercises,
+                    exercisesPart2 = bab141Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u141_l5",
+                    title = "Menerapkan, Menggelar, Menyelenggarakan & Sumber Daya",
+                    subtitle = "Kosakata 运用, 展开, 召开, dan 资源",
+                    grammarNote = "Inovasi & tata kelola: 运用 (yùnyòng - menerapkan), 展开 (zhǎnkāi - menggelar), 召开 (zhàokāi - mengadakan rapat), 资源 (zīyuán - sumber daya).",
+                    newWords = listOf(
+                        Word("w141_17", "运用", "yùnyòng", "Menerapkan / mengaplikasikan", "Kata Kerja", "工程师巧妙运用新材料大幅提高了电池的续航能力。", "Gōngchéngshī qiǎomiào yùnyòng xīn cáiliào dàfú tígāo le diànchí de xùháng nénglì.", "Insinyur dengan cerdas menerapkan material baru sehingga meningkatkan daya tahan baterai secara signifikan.", hskLevel = 5),
+                        Word("w141_18", "展开", "zhǎnkāi", "Membentangkan / menggelar", "Kata Kerja", "专家们围绕新能源发展展开了深入而热烈的讨论。", "Zhuānjiā men wéirào xīnnéngyuán fāzhǎn zhǎnkāi le shēnrù ér rèliè de tǎolùn.", "Para pakar menggelar diskusi mendalam dan hangat seputar pengembangan energi baru.", hskLevel = 5),
+                        Word("w141_19", "召开", "zhàokāi", "Mengadakan / menyelenggarakan", "Kata Kerja", "世界清洁能源大会下个月将在这座城市隆重召开。", "Shìjiè qīngjié néngyuán dàhuì xiàgèyuè jiāng zài zhè zuò chéngshì lóngzhòng zhàokāi.", "Konferensi Energi Bersih Dunia bulan depan akan diselenggarakan meriah di kota ini.", hskLevel = 5),
+                        Word("w141_20", "资源", "zīyuán", "Sumber daya", "Kata Benda", "淡水和矿产都是有限的自然资源我们必须合理节约。", "Dànshuǐ hé kuàngchǎn dōu shì yǒuxiàn de zìrán zīyuán wǒmen bìxū hélǐ jiéyuē.", "Air tawar dan mineral adalah sumber daya alam terbatas yang wajib kita hemat secara bijak.", hskLevel = 5)
+                    ),
+                    exercises = bab141Stage5Part1Exercises,
+                    exercisesPart1 = bab141Stage5Part1Exercises,
+                    exercisesPart2 = bab141Stage5Part2Exercises
+                )
+            )
         )
     )
 }
