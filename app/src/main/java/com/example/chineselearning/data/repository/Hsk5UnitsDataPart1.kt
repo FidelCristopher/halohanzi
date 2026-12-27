@@ -2524,6 +2524,198 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                     exercisesPart2 = bab131Stage5Part2Exercises
                 )
             )
+        ),
+        UnitData(
+            id = "unit_132",
+            unitNumber = 132,
+            title = "Olahraga Lapangan, Atletik & Kompetisi",
+            subtitle = "Skor, wasit, babak final, latihan fisik, kemenangan, dan semangat juang",
+            bannerTitle = "Olahraga & Kompetisi",
+            emoji = "",
+            level = "Level 132 (HSK 5)",
+            story = LearningRepository.stories.first(),
+            nodes = listOf(
+                PathNode("u132_n1", "Skor, Wasit, Fasilitas & Animasi", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u132_l1"),
+                PathNode("u132_n2", "Juara, Final, Berjuang & Pinyin", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u132_l2"),
+                PathNode("u132_n3", "Berguru, Arena & Kemenangan", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u132_l3"),
+                PathNode("u132_n4", "Terampil, Persik, Cerminan & Beruntung", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u132_l4"),
+                PathNode("u132_n5", "Kebutuhan, Latihan, Lurus & Dunia Kerja", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u132_l5"),
+                PathNode("u132_n6", "Kuis Cerita Bab 132", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u132_l1"),
+                PathNode("u132_n7", "Review & Checkpoint Bab 132", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u132_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u132_l1",
+                    title = "Skor, Wasit, Fasilitas Umum & Animasi",
+                    subtitle = "Kosakata 比分, 裁判, 场所, dan 动画",
+                    grammarNote = "Istilah pertandingan & ruang publik: 比分 (bǐfēn - skor), 裁判 (cáipàn - wasit), 场所 (chǎngsuǒ - tempat/fasilitas), 动画 (dònghuà - animasi).",
+                    newWords = listOf(
+                        Word("w132_1", "比分", "bǐfēn", "Skor pertandingan", "Kata Benda", "下半场刚开始双方的比分还是二比二。", "Xiàbànchǎng gāng kāishǐ shuāngfāng de bǐfēn háishì èr bǐ èr.", "Babak kedua baru saja dimulai, skor kedua tim masih dua sama.", hskLevel = 5),
+                        Word("w132_2", "裁判", "cáipàn", "Wasit", "Kata Benda", "裁判吹响哨声宣布这场足球赛正式结束。", "Cáipàn chuīxiǎng shàoshēng xuānbù zhè chǎng zúqiúsài zhèngshì jiéshù.", "Wasit meniup peluit dan mengumumkan pertandingan sepak bola ini resmi berakhir.", hskLevel = 5),
+                        Word("w132_3", "场所", "chǎngsuǒ", "Tempat / fasilitas umum", "Kata Benda", "在公共场所请保持安静不要大声喧哗。", "Zài gōnggòng chǎngsuǒ qǐng bǎochí ānjìng búyào dàshēng xuānhuá.", "Di tempat umum, harap jaga ketenangan dan jangan berbicara terlalu keras.", hskLevel = 5),
+                        Word("w132_4", "动画", "dònghuà", "Animasi / kartun", "Kata Benda", "这部国产动画画面精美深受孩子们喜爱。", "Zhè bù guóchǎn dònghuà huàmiàn jīngměi shēnshòu háizi men xǐài.", "Film animasi lokal ini visualnya sangat indah dan sangat digemari anak-anak.", hskLevel = 5)
+                    ),
+                    exercises = bab132Stage1Part1Exercises,
+                    exercisesPart1 = bab132Stage1Part1Exercises,
+                    exercisesPart2 = bab132Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u132_l2",
+                    title = "Juara, Final, Berjuang Keras & Pinyin",
+                    subtitle = "Kosakata 冠军, 决赛, 拼, dan 拼音",
+                    grammarNote = "Kompetisi & ketekunan: 冠军 (guànjūn - juara), 决赛 (juésài - final), 拼 (pīn - berjuang habis-habisan), 拼音 (pīnyīn - pinyin).",
+                    newWords = listOf(
+                        Word("w132_5", "冠军", "guànjūn", "Juara pertama", "Kata Benda", "经过多年刻苦训练她终于拿到了世界冠军。", "Jīngguò duōnián kèkǔ xùnliàn tā zhōngyú nádào le shìjiè guànjūn.", "Setelah bertahun-tahun berlatih keras, ia akhirnya meraih gelar juara dunia.", hskLevel = 5),
+                        Word("w132_6", "决赛", "juésài", "Babak final", "Kata Benda", "明晚的篮球决赛门票早在一周前就卖光了。", "Míngwǎn de lánqiú juésài ménpiào zǎozài yì zhōu qián jiù màiguāng le.", "Tiket babak final basket besok malam sudah habis terjual sejak seminggu lalu.", hskLevel = 5),
+                        Word("w132_7", "拼", "pīn", "Berjuang habis-habisan", "Kata Kerja", "只要还有一分钟我们就要拼到最后。", "Zhǐyào háiyǒu yì fēnzhōng wǒmen jiù yào pīn dào zuìhòu.", "Selama masih ada satu menit tersisa, kita harus berjuang habis-habisan sampai akhir.", hskLevel = 5),
+                        Word("w132_8", "拼音", "pīnyīn", "Pinyin / ejaan fonetik", "Kata Benda", "学好拼音能帮助初学者更快掌握标准发音。", "Xué hǎo pīnyīn néng bāngzhù chūxuézhě gèng kuài zhǎngwò biāozhǔn fāyīn.", "Menguasai pinyin dengan baik membantu pemula lebih cepat menguasai pelafalan standar.", hskLevel = 5)
+                    ),
+                    exercises = bab132Stage2Part1Exercises,
+                    exercisesPart1 = bab132Stage2Part1Exercises,
+                    exercisesPart2 = bab132Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u132_l3",
+                    title = "Meminta Petunjuk, Arena & Kemenangan",
+                    subtitle = "Kosakata 请教, 赛场, 胜, dan 胜利",
+                    grammarNote = "Sportivitas & hasil laga: 请教 (qǐngjiào - meminta petunjuk), 赛场 (sàichǎng - arena), 胜 (shèng - menang), 胜利 (shènglì - kemenangan).",
+                    newWords = listOf(
+                        Word("w132_9", "请教", "qǐngjiào", "Meminta petunjuk / berguru", "Kata Kerja", "遇到不懂的技术动作他总是虚心向教练请教。", "Yùdào bùdǒng de jìshù dòngzuò tā zǒngshì xūxīn xiàng jiàoliàn qǐngjiào.", "Saat menemui gerakan teknik yang belum dipahami, ia selalu rendah hati meminta petunjuk pelatih.", hskLevel = 5),
+                        Word("w132_10", "赛场", "sàichǎng", "Arena pertandingan", "Kata Benda", "一踏上赛场运动员们就全神贯注投入比赛。", "Yī tàshàng sàichǎng yùndòngyuán men jiù quánshénguànzhù tóurù bǐsài.", "Begitu menginjakkan kaki di arena pertandingan, para atlet langsung fokus penuh bertanding.", hskLevel = 5),
+                        Word("w132_11", "胜", "shèng", "Menang / unggul", "Kata Kerja", "这场友谊赛我们队以三比一险胜对手。", "Zhè chǎng yǒuyìsài wǒmen duì yǐ sān bǐ yī xiǎnshèng duìshǒu.", "Dalam laga persahabatan ini, tim kami menang tipis tiga satu atas lawan.", hskLevel = 5),
+                        Word("w132_12", "胜利", "shènglì", "Kemenangan", "Kata Benda", "这次胜利离不开每一位队员的默契配合。", "Zhè cì shènglì líbukāi měi yí wèi duìyuán de mòqì pèihé.", "Kemenangan kali ini tidak lepas dari kerja sama kompak setiap anggota tim.", hskLevel = 5)
+                    ),
+                    exercises = bab132Stage3Part1Exercises,
+                    exercisesPart1 = bab132Stage3Part1Exercises,
+                    exercisesPart2 = bab132Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u132_l4",
+                    title = "Keterampilan, Buah Persik, Cerminan & Keberuntungan",
+                    subtitle = "Kosakata 熟练, 桃, 体现, dan 幸运",
+                    grammarNote = "Kualitas & sikap: 熟练 (shúliàn - terampil), 桃 (táo - buah persik), 体现 (tǐxiàn - mencerminkan), 幸运 (xìngyùn - beruntung).",
+                    newWords = listOf(
+                        Word("w132_13", "熟练", "shúliàn", "Terampil / mahir", "Kata Sifat", "反复练习几遍后她的运球动作越来越熟练了。", "Fǎnfù liànxí jǐ biàn hòu tā de yùnqiú dòngzuò yuèláiyuè shúliàn le.", "Setelah berlatih berulang kali, gerakan menggiring bolanya semakin terampil.", hskLevel = 5),
+                        Word("w132_14", "桃", "táo", "Buah persik", "Kata Benda", "夏天刚摘下来的桃又甜又多汁特别好吃。", "Xiàtiān gāng zhāi xiàlái de táo yòu tián yòu duōzhī tèbié hǎochī.", "Buah persik yang baru dipetik di musim panas manis dan berair, sangat lezat.", hskLevel = 5),
+                        Word("w132_15", "体现", "tǐxiàn", "Mencerminkan / mewujudkan", "Kata Kerja", "这场比赛充分体现了队员们永不放弃的精神。", "Zhè chǎng bǐsài chōngfèn tǐxiàn le duìyuán men yǒngbù fàngqì de jīngshén.", "Pertandingan ini sepenuhnya mencerminkan semangat pantang menyerah para pemain.", hskLevel = 5),
+                        Word("w132_16", "幸运", "xìngyùn", "Beruntung", "Kata Sifat", "能结识这么多志同道合的朋友我觉得非常幸运。", "Néng jiéshí zhème duō zhìtóngdàohé de péngyou wǒ juéde fēicháng xìngyùn.", "Bisa mengenal begitu banyak teman yang sejalan, saya merasa sangat beruntung.", hskLevel = 5)
+                    ),
+                    exercises = bab132Stage4Part1Exercises,
+                    exercisesPart1 = bab132Stage4Part1Exercises,
+                    exercisesPart2 = bab132Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u132_l5",
+                    title = "Kebutuhan, Latihan, Lurus & Dunia Kerja",
+                    subtitle = "Kosakata 需, 训练, 直, dan 职场",
+                    grammarNote = "Disiplin & profesionalisme: 需 (xū - memerlukan), 训练 (xùnliàn - latihan), 直 (zhí - lurus), 职场 (zhíchǎng - dunia kerja).",
+                    newWords = listOf(
+                        Word("w132_17", "需", "xū", "Memerlukan / butuh", "Kata Kerja", "参加马拉松比赛需提前做好充分的热身准备。", "Cānjiā mǎlāsōng bǐsài xū tíqián zuòhǎo chōngfèn de rèshēn zhǔnbèi.", "Mengikuti lomba maraton memerlukan persiapan pemanasan yang matang sebelumnya.", hskLevel = 5),
+                        Word("w132_18", "训练", "xùnliàn", "Latihan / melatih", "Kata Kerja", "教练为队员们制定了科学的体能训练计划。", "Jiàoliàn wèi duìyuán men zhìdìng le kēxué de tǐnéng xùnliàn jìhuà.", "Pelatih menyusun rencana latihan fisik yang ilmiah bagi para pemain.", hskLevel = 5),
+                        Word("w132_19", "直", "zhí", "Lurus", "Kata Sifat", "沿着这条马路一直往前走就能看到体育馆。", "Yánzhe zhè tiáo mǎlù yìzhí wǎngqián zǒu jiù néng kàndào tǐyùguǎn.", "Jalan lurus terus menyusuri jalan raya ini, kamu akan langsung melihat gedung olahraga.", hskLevel = 5),
+                        Word("w132_20", "职场", "zhíchǎng", "Dunia kerja / tempat kerja", "Kata Benda", "在职场中良好的团队合作意识同样非常重要。", "Zài zhíchǎng zhōng liánghǎo de tuánduì hézuò yìshí tóngyàng fēicháng zhòngyào.", "Di dunia kerja, kesadaran kerja sama tim yang baik juga sangat penting.", hskLevel = 5)
+                    ),
+                    exercises = bab132Stage5Part1Exercises,
+                    exercisesPart1 = bab132Stage5Part1Exercises,
+                    exercisesPart2 = bab132Stage5Part2Exercises
+                )
+            )
+        ),
+        UnitData(
+            id = "unit_133",
+            unitNumber = 133,
+            title = "Keselamatan, Cedera & Pertolongan Pertama",
+            subtitle = "Asuransi, kecelakaan lalu lintas, pencegahan, IGD, ambulans, dan P3K",
+            bannerTitle = "Keselamatan & P3K",
+            emoji = "",
+            level = "Level 133 (HSK 5)",
+            story = LearningRepository.stories.first(),
+            nodes = listOf(
+                PathNode("u133_n1", "Asuransi, Kecelakaan & Pencegahan", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u133_l1"),
+                PathNode("u133_n2", "Mendesak, IGD & Pihak Pertama", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u133_l2"),
+                PathNode("u133_n3", "Penyelamatan, Ambulans & Cedera", Color(0xFF43A018), NodeIconType.CAP, isCompleted = false, lessonId = "u133_l3"),
+                PathNode("u133_n4", "Melukai, Insiden, Perdana & Bahaya", Color(0xFF43A018), NodeIconType.DUMBBELL, isCompleted = false, lessonId = "u133_l4"),
+                PathNode("u133_n5", "Syal, Tak Terduga, Berbahaya & Cegah", Color(0xFF43A018), NodeIconType.SHUFFLE, isCompleted = false, lessonId = "u133_l5"),
+                PathNode("u133_n6", "Kuis Cerita Bab 133", Color(0xFF43A018), NodeIconType.BOOK, isCompleted = false, lessonId = "u133_l1"),
+                PathNode("u133_n7", "Review & Checkpoint Bab 133", Color(0xFFFFB300), NodeIconType.CHEST, isCompleted = false, lessonId = "u133_l1")
+            ),
+            lessons = listOf(
+                Lesson(
+                    id = "u133_l1",
+                    title = "Asuransi, Kecelakaan & Pencegahan",
+                    subtitle = "Kosakata 保险, 车祸, 防, dan 防止",
+                    grammarNote = "Perlindungan & pencegahan: 保险 (bǎoxiǎn - asuransi), 车祸 (chēhuò - kecelakaan), 防 (fáng - menangkal), 防止 (fángzhǐ - mencegah).",
+                    newWords = listOf(
+                        Word("w133_1", "保险", "bǎoxiǎn", "Asuransi / aman", "Kata Benda", "出国旅游前最好提前买一份医疗保险。", "Chūguó lǚyóu qián zuìhǎo tíqián mǎi yí fèn yīliáo bǎoxiǎn.", "Sebelum berwisata ke luar negeri, sebaiknya beli satu polis asuransi kesehatan terlebih dahulu.", hskLevel = 5),
+                        Word("w133_2", "车祸", "chēhuò", "Kecelakaan lalu lintas", "Kata Benda", "那起车祸幸好没有造成人员重伤大家都松了口气。", "Nà qǐ chēhuò xìnghǎo méiyǒu zàochéng rényuán zhòngshāng dàjiā dōu sōnglekǒuqì.", "Kecelakaan lalu lintas itu untungnya tidak menimbulkan luka berat, semua orang merasa lega.", hskLevel = 5),
+                        Word("w133_3", "防", "fáng", "Menjaga / menangkal", "Kata Kerja", "夏天去海边玩一定要涂防晒霜防晒伤。", "Xiàtiān qù hǎibiān wán yídìng yào tú fángshàishuāng fáng shàishāng.", "Saat berlibur ke pantai di musim panas, wajib memakai tabir surya untuk menangkal kulit terbakar.", hskLevel = 5),
+                        Word("w133_4", "防止", "fángzhǐ", "Mencegah", "Kata Kerja", "雨天地面很滑走路要小心防止摔倒。", "Yǔtiān dìmiàn hěn huá zǒulù yào xiǎoxīn fángzhǐ shuāidǎo.", "Saat hujan lantai sangat licin, berjalanlah dengan hati-hati untuk mencegah terpeleset.", hskLevel = 5)
+                    ),
+                    exercises = bab133Stage1Part1Exercises,
+                    exercisesPart1 = bab133Stage1Part1Exercises,
+                    exercisesPart2 = bab133Stage1Part2Exercises
+                ),
+                Lesson(
+                    id = "u133_l2",
+                    title = "Situasi Mendesak, IGD & Pihak Pertama",
+                    subtitle = "Kosakata 急忙, 急需, 急诊, dan 甲",
+                    grammarNote = "Kedaruratan: 急忙 (jímáng - buru-buru), 急需 (jíxū - sangat butuh), 急诊 (jízhěn - IGD), 甲 (jiǎ - pihak A / pertama).",
+                    newWords = listOf(
+                        Word("w133_5", "急忙", "jímáng", "Tergesa-gesa / buru-buru", "Kata Keterangan", "听到孩子哭声妈妈急忙放下手里的活跑过去。", "Tīngdào háizi kūshēng māma jímáng fàngxià shǒulǐ de huó pǎo guòqù.", "Mendengar tangisan anak, ibu buru-buru meletakkan pekerjaannya dan berlari menghampiri.", hskLevel = 5),
+                        Word("w133_6", "急需", "jíxū", "Sangat membutuhkan segera", "Kata Kerja", "灾区群众目前急需干净的饮用水和常用药品。", "Zāiqū qúnzhòng mùqián jíxū gānjìng de yǐnyòngshuǐ hé chángyòng yàopǐn.", "Warga di daerah bencana saat ini sangat membutuhkan air minum bersih dan obat-obatan umum.", hskLevel = 5),
+                        Word("w133_7", "急诊", "jízhěn", "Unit gawat darurat (IGD)", "Kata Benda", "半夜突然发高烧家人立刻送他去医院挂急诊。", "Bànyè tūrán fā gāoshāo jiārén lìkè sòng tā qù yīyuàn guà jízhěn.", "Tengah malam mendadak demam tinggi, keluarga segera membawanya ke IGD rumah sakit.", hskLevel = 5),
+                        Word("w133_8", "甲", "jiǎ", "Pertama / pihak A", "Kata Benda", "合同上清楚写着甲乙双方的权利与义务。", "Hétong shàng qīngchu xiězhe jiǎ yǐ shuāngfāng de quánlì yǔ yìwù.", "Di dalam kontrak tertulis jelas hak dan kewajiban pihak A dan pihak B.", hskLevel = 5)
+                    ),
+                    exercises = bab133Stage2Part1Exercises,
+                    exercisesPart1 = bab133Stage2Part1Exercises,
+                    exercisesPart2 = bab133Stage2Part2Exercises
+                ),
+                Lesson(
+                    id = "u133_l3",
+                    title = "Penyelamatan, Ambulans, Darurat & Luka",
+                    subtitle = "Kosakata 救, 救护车, 抢救, dan 伤",
+                    grammarNote = "Pertolongan medis: 救 (jiù - menyelamatkan), 救护车 (jiùhùchē - ambulans), 抢救 (qiǎngjiù - pertolongan darurat), 伤 (shāng - luka/cedera).",
+                    newWords = listOf(
+                        Word("w133_9", "救", "jiù", "Menyelamatkan / menolong", "Kata Kerja", "那位勇敢的青年跳进河里救起了落水儿童。", "Nà wèi yǒnggǎn de qīngnián tiào jìn hé lǐ jiù qǐ le luòshuǐ értóng.", "Pemuda pemberani itu melompat ke sungai dan menyelamatkan anak yang terjatuh ke air.", hskLevel = 5),
+                        Word("w133_10", "救护车", "jiùhùchē", "Ambulans", "Kata Benda", "听到救护车的警笛声前方车辆纷纷主动让道。", "Tīngdào jiùhùchē de jǐngdíshēng qiánfāng chēliàng fēnfēn zhǔdòng ràngdào.", "Mendengar suara sirene ambulans, kendaraan di depan serempak memberi jalan.", hskLevel = 5),
+                        Word("w133_11", "抢救", "qiǎngjiù", "Memberi pertolongan darurat", "Kata Kerja", "经过医生三个小时的紧张抢救病人终于脱离危险。", "Jīngguò yīshēng sāngè xiǎoshí de jǐnzhāng qiǎngjiù bìngrén zhōngyú tuōlí wēixiǎn.", "Setelah tiga jam pertolongan darurat oleh dokter, pasien akhirnya melewati masa kritis.", hskLevel = 5),
+                        Word("w133_12", "伤", "shāng", "Luka / cedera", "Kata Benda", "他打篮球时不小心扭伤了脚踝需要静养一周。", "Tā dǎ lánqiú shí bùxiǎoxīn niǔ shāng le jiǎohuái xūyào jìngyǎng yì zhōu.", "Saat bermain basket ia tidak sengaja terkilir dan cedera pergelangan kaki, perlu istirahat seminggu.", hskLevel = 5)
+                    ),
+                    exercises = bab133Stage3Part1Exercises,
+                    exercisesPart1 = bab133Stage3Part1Exercises,
+                    exercisesPart2 = bab133Stage3Part2Exercises
+                ),
+                Lesson(
+                    id = "u133_l4",
+                    title = "Melukai, Insiden, Pertama Kali & Bahaya",
+                    subtitle = "Kosakata 伤害, 事故, 首次, dan 危害",
+                    grammarNote = "Risiko & dampak: 伤害 (shānghài - melukai), 事故 (shìgù - insiden), 首次 (shǒucì - pertama kalinya), 危害 (wēihài - membahayakan).",
+                    newWords = listOf(
+                        Word("w133_13", "伤害", "shānghài", "Melukai / menyakiti", "Kata Kerja", "长期熬夜不仅降低效率还会严重伤害身体健康。", "Chángqī áoyè bùjǐn jiàngdī xiàolǜ hái huì yánzhòng shānghài shēntǐ jiànkāng.", "Begadang dalam jangka panjang tidak hanya menurunkan efisiensi, tetapi juga merusak kesehatan tubuh.", hskLevel = 5),
+                        Word("w133_14", "事故", "shìgù", "Insiden / kecelakaan", "Kata Benda", "交警正在现场仔细调查这起交通事故的原因。", "Jiāojǐng zhèngzài xiànchǎng zǐxì diàochá zhè qǐ jiāotōng shìgù de yuányīn.", "Polisi lalu lintas sedang menyelidiki penyebab kecelakaan lalu lintas ini di lokasi.", hskLevel = 5),
+                        Word("w133_15", "首次", "shǒucì", "Pertama kalinya", "Kata Keterangan", "这是我们社区首次举办急救知识免费培训班。", "Zhè shì wǒmen shèqū shǒucì jǔbàn jíjiù zhīshi miǎnfèi péixùnbān.", "Ini adalah pertama kalinya komunitas kami mengadakan kelas pelatihan pertolongan pertama gratis.", hskLevel = 5),
+                        Word("w133_16", "危害", "wēihài", "Membahayakan / bahaya", "Kata Kerja", "吸烟对肺部和心血管的危害已经得到医学证实。", "Xīyān duì fèibù hé xīnxuèguǎn de wēihài yǐjīng dédào yīxué zhèngshí.", "Bahaya merokok bagi paru-paru dan pembuluh darah telah terbukti secara medis.", hskLevel = 5)
+                    ),
+                    exercises = bab133Stage4Part1Exercises,
+                    exercisesPart1 = bab133Stage4Part1Exercises,
+                    exercisesPart2 = bab133Stage4Part2Exercises
+                ),
+                Lesson(
+                    id = "u133_l5",
+                    title = "Syal, Kejadian Tak Terduga, Zat Berbahaya & Pencegahan",
+                    subtitle = "Kosakata 围巾, 意外, 有害, dan 预防",
+                    grammarNote = "Kewaspadaan sehari-hari: 围巾 (wéijīn - syal), 意外 (yìwài - tak terduga), 有害 (yǒuhài - berbahaya), 预防 (yùfáng - mencegah).",
+                    newWords = listOf(
+                        Word("w133_17", "围巾", "wéijīn", "Syal / selendang", "Kata Benda", "外面刮大风记着戴上围巾免得脖子受凉感冒。", "Wàimiàn guā dàfēng jìzhe dài shàng wéijīn miǎnde bózi shòuliáng gǎnmào.", "Di luar angin kencang, ingat pakai syal agar leher tidak kedinginan dan masuk angin.", hskLevel = 5),
+                        Word("w133_18", "意外", "yìwài", "Tak terduga / kecelakaan", "Kata Benda", "平时掌握一些急救常识遇到意外时才不会慌张。", "Píngshí zhǎngwò yìxiē jíjiù chángshí yùdào yìwài shí cái búhuì huāngzhāng.", "Biasakan menguasai sedikit pengetahuan P3K agar tidak panik saat menghadapi kejadian tak terduga.", hskLevel = 5),
+                        Word("w133_19", "有害", "yǒuhài", "Berbahaya / merugikan", "Kata Sifat", "废旧电池属于有害垃圾不能随便扔进普通垃圾桶。", "Fèijiù diànchí shǔyú yǒuhài lājī bùnéng suíbiàn rēng jìn pǔtōng lājītǒng.", "Baterai bekas termasuk sampah berbahaya, tidak boleh dibuang sembarangan ke tempat sampah biasa.", hskLevel = 5),
+                        Word("w133_20", "预防", "yùfáng", "Pencegahan / mencegah", "Kata Kerja", "坚持锻炼和均衡饮食能有效预防多种慢性疾病。", "Jiānchí duànliàn hé jūnhéng yǐnshí néng yǒuxiào yùfáng duōzhǒng mànxìng jíbìng.", "Rutin berolahraga dan pola makan seimbang dapat efektif mencegah berbagai penyakit kronis.", hskLevel = 5)
+                    ),
+                    exercises = bab133Stage5Part1Exercises,
+                    exercisesPart1 = bab133Stage5Part1Exercises,
+                    exercisesPart2 = bab133Stage5Part2Exercises
+                )
+            )
         )
     )
 }
