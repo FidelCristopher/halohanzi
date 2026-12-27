@@ -2525,7 +2525,7 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                 )
             )
         ),
-        UnitData(
+        UnitCourse(
             id = "unit_132",
             unitNumber = 132,
             title = "Olahraga Lapangan, Atletik & Kompetisi",
@@ -2621,7 +2621,7 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                 )
             )
         ),
-        UnitData(
+        UnitCourse(
             id = "unit_133",
             unitNumber = 133,
             title = "Keselamatan, Cedera & Pertolongan Pertama",
@@ -2717,7 +2717,7 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                 )
             )
         ),
-        UnitData(
+        UnitCourse(
             id = "unit_134",
             unitNumber = 134,
             title = "Siklus Hidup, Usia & Tahapan Kehidupan",
@@ -2813,7 +2813,7 @@ val hsk5UnitsPart1: List<UnitCourse> by lazy {
                 )
             )
         ),
-        UnitData(
+        UnitCourse(
             id = "unit_135",
             unitNumber = 135,
             title = "Tidur, Istirahat, Energi & Pemulihan Tenaga",
