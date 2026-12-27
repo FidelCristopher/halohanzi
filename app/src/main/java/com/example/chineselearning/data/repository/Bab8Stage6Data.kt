@@ -1,309 +1,297 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 8 - Stage 6: Potong (Baju) & Baru
+ * Kosakata: 件 (jiàn), 新 (xīn)
+ */
 
 val bab8Stage6Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (买 -> membeli)
     Exercise(
         id = "u8_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "买",
-        targetPinyin = "mǎi",
-        targetTranslation = "membeli",
-        correctAnswer = "membeli",
-        audioToSpeak = "买",
-        pictureOptions = listOf(
-            PictureOption("u8_s6_p1_opt1", "membeli", "", R.drawable.ic_shop_buy, true),
-            PictureOption("u8_s6_p1_opt2", "menjual", "", R.drawable.ic_price_tag, false),
-            PictureOption("u8_s6_p1_opt3", "makan", "", R.drawable.art_action_eat, false),
-            PictureOption("u8_s6_p1_opt4", "minum", "", R.drawable.art_action_drink, false)
-        )
+        prompt = "Pilih gambar yang tepat untuk arti kata ini",
+        hanziPrompt = "件",
+        pinyinPrompt = "jiàn",
+        audioText = "件",
+        options = listOf(
+            ExerciseOption(id = "u8_s6_p1_q1_o1", text = "helai / potong (baju)", imageRes = R.drawable.art_cloth_shirt, isCorrect = true),
+            ExerciseOption(id = "u8_s6_p1_q1_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
+            ExerciseOption(id = "u8_s6_p1_q1_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
+            ExerciseOption(id = "u8_s6_p1_q1_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
+        ),
+        correctAnswer = "helai / potong (baju)"
     ),
-
-    // 2. Soal 2: Susun Kalimat (Baju ini seratus yuan.)
     Exercise(
         id = "u8_s6_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Baju ini seratus yuan.",
-        targetHanzi = "这 件 衣服 一百 块 钱。",
-        targetPinyin = "Zhè jiàn yīfu yìbǎi kuài qián.",
-        wordChips = listOf("这:zhè", "件:jiàn", "衣服:yīfu", "一百:yìbǎi", "块:kuài", "钱:qián", "那:nà"),
-        correctAnswer = "这,件,衣服,一百,块,钱",
-        audioToSpeak = "这件衣服一百块钱。"
+        type = ExerciseType.PICTURE_CHOICE,
+        prompt = "Pilih gambar yang tepat untuk arti kata ini",
+        hanziPrompt = "新",
+        pinyinPrompt = "xīn",
+        audioText = "新",
+        options = listOf(
+            ExerciseOption(id = "u8_s6_p1_q2_o1", text = "baru", imageRes = R.drawable.art_tour_travel, isCorrect = true),
+            ExerciseOption(id = "u8_s6_p1_q2_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
+            ExerciseOption(id = "u8_s6_p1_q2_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
+            ExerciseOption(id = "u8_s6_p1_q2_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
+        ),
+        correctAnswer = "baru"
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Rangkuman Transaksi Bab 8)
     Exercise(
         id = "u8_s6_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
+        prompt = "Pasangkan kosakata Mandarin dengan artinya",
         matchPairs = listOf(
-            MatchPairItem("u8_s6_p1_m1", "商店", "shāngdiàn", "toko"),
-            MatchPairItem("u8_s6_p1_m2", "多少钱", "duōshao qián", "berapa harganya"),
-            MatchPairItem("u8_s6_p1_m3", "太贵了", "tài guì le", "terlalu mahal"),
-            MatchPairItem("u8_s6_p1_m4", "便宜", "piányi", "murah")
+            MatchPair(id = "u8_s6_p1_mp1", left = "件", leftPinyin = "jiàn", right = "helai / potong (baju)"),
+            MatchPair(id = "u8_s6_p1_mp2", left = "新", leftPinyin = "xīn", right = "baru"),
+            MatchPair(id = "u8_s6_p1_mp3", left = "买", leftPinyin = "mǎi", right = "membeli"),
+            MatchPair(id = "u8_s6_p1_mp4", left = "卖", leftPinyin = "mài", right = "menjual")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (berapa harga -> duōshao qián)
     Exercise(
         id = "u8_s6_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "berapa harganya",
-        sentenceWithBlank = "多少钱 (________)",
-        targetHanzi = "多少钱",
-        targetPinyin = "duōshaoqián",
-        correctAnswer = "duoshaoqian",
-        keyboardKeys = listOf("d", "u", "o", "s", "h", "a", "q", "i", "n", "e", "b"),
-        audioToSpeak = "多少钱"
+        prompt = "Ketik pinyin yang tepat",
+        hanziPrompt = "件",
+        pinyinPrompt = "jiàn",
+        audioText = "件",
+        targetWord = "件",
+        correctAnswer = "jian",
+        keyboardKeys = listOf("j", "i", "a", "n")
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u8_s6_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Saya pergi ke supermarket membeli beberapa apel.",
-        targetHanzi = "我 去 超市 买 一些 苹果。",
-        targetPinyin = "Wǒ qù chāoshì mǎi yìxiē píngguǒ.",
-        wordChips = listOf("我:wǒ", "去:qù", "超市:chāoshì", "买:mǎi", "一些:yìxiē", "苹果:píngguǒ"),
-        correctAnswer = "我,去,超市,买,一些,苹果",
-        illustrationRes = 0,
-        audioToSpeak = "我去超市买一些苹果。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        prompt = "Ketik pinyin yang tepat",
+        hanziPrompt = "新",
+        pinyinPrompt = "xīn",
+        audioText = "新",
+        targetWord = "新",
+        correctAnswer = "xin",
+        keyboardKeys = listOf("x", "i", "n")
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u8_s6_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "这 件 衣服 太 贵 了。",
-        targetPinyin = "Zhè jiàn yīfu tài guì le.",
-        targetTranslation = "Baju ini terlalu mahal.",
-        correctAnswer = "Zhè jiàn yīfu tài guì le.\n这 件 衣服 太 贵 了。",
+        prompt = "Pilih terjemahan yang tepat",
+        hanziPrompt = "我 买 两 件 衣服",
+        pinyinPrompt = "Wǒ mǎi liǎng jiàn yīfu",
+        audioText = "我买两件衣服。",
         options = listOf(
-            "Zhè jiàn yīfu tài guì le.\n这 件 衣服 太 贵 了。",
-            "Zhè jiàn yīfu hěn piányi.\n这 件 衣服 很 便宜。",
-            "Nà jiàn yīfu tài guì le.\n那 件 衣服 太 贵 了。"
+            ExerciseOption(id = "u8_s6_p1_q6_o1", text = "Saya beli dua potong baju.", isCorrect = true),
+            ExerciseOption(id = "u8_s6_p1_q6_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
+            ExerciseOption(id = "u8_s6_p1_q6_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
+            ExerciseOption(id = "u8_s6_p1_q6_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
         ),
-        audioToSpeak = "这件衣服太贵了。"
+        correctAnswer = "Saya beli dua potong baju."
     ),
-
-    // 7. Soal 7: Pilihan Gambar (衣服 -> pakaian)
     Exercise(
         id = "u8_s6_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "衣服",
-        targetPinyin = "yīfu",
-        targetTranslation = "pakaian / baju",
-        correctAnswer = "pakaian / baju",
-        audioToSpeak = "衣服",
-        pictureOptions = listOf(
-            PictureOption("u8_s6_p1_opt7_1", "pakaian / baju", "", R.drawable.ic_shop_clothes, true),
-            PictureOption("u8_s6_p1_opt7_2", "buku", "", R.drawable.art_edu_book_chinese, false),
-            PictureOption("u8_s6_p1_opt7_3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u8_s6_p1_opt7_4", "kursi", "", R.drawable.art_fam_chair, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        prompt = "Pilih terjemahan yang tepat",
+        hanziPrompt = "这 是 我 新 手机",
+        pinyinPrompt = "Zhè shì wǒ xīn shǒujī",
+        audioText = "这是我新手机。",
+        options = listOf(
+            ExerciseOption(id = "u8_s6_p1_q7_o1", text = "Ini ponsel baru saya.", isCorrect = true),
+            ExerciseOption(id = "u8_s6_p1_q7_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
+            ExerciseOption(id = "u8_s6_p1_q7_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
+            ExerciseOption(id = "u8_s6_p1_q7_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+        ),
+        correctAnswer = "Ini ponsel baru saya."
     ),
-
-    // 8. Soal 8: Ketik Pinyin (pakaian -> yīfu)
     Exercise(
         id = "u8_s6_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "pakaian / baju",
-        sentenceWithBlank = "衣服 (________)",
-        targetHanzi = "衣服",
-        targetPinyin = "yīfu",
-        correctAnswer = "yifu",
-        keyboardKeys = listOf("y", "i", "f", "u", "a", "e", "o", "b", "d", "g", "h"),
-        audioToSpeak = "衣服"
+        type = ExerciseType.FILL_BLANK,
+        prompt = "Lengkapi terjemahan kalimat: \"Saya beli dua potong baju.\" (arti 件 = ________)",
+        hanziPrompt = "我 买 两 件 衣服",
+        pinyinPrompt = "Wǒ mǎi liǎng jiàn yīfu",
+        audioText = "我买两件衣服。",
+        options = listOf(
+            ExerciseOption(id = "u8_s6_p1_q8_o1", text = "helai", isCorrect = true),
+            ExerciseOption(id = "u8_s6_p1_q8_o2", text = "membeli", isCorrect = false),
+            ExerciseOption(id = "u8_s6_p1_q8_o3", text = "menjual", isCorrect = false),
+            ExerciseOption(id = "u8_s6_p1_q8_o4", text = "barang", isCorrect = false)
+        ),
+        correctAnswer = "helai"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Bisakah lebih murah sedikit?)
     Exercise(
         id = "u8_s6_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Bisa lebih murah sedikit?",
-        targetHanzi = "能 便宜 一点儿 吗？",
-        targetPinyin = "Néng piányi yìdiǎnr ma?",
-        wordChips = listOf("能:néng", "便宜:piányi", "一点儿:yìdiǎnr", "吗？:ma?", "太:tài"),
-        correctAnswer = "能,便宜,一点儿,吗？",
-        audioToSpeak = "能便宜一点儿吗？"
+        prompt = "Apa yang Anda dengar?",
+        hanziPrompt = "Saya beli dua potong baju.",
+        audioText = "我买两件衣服。",
+        wordChips = listOf(
+            WordChip(id = "u8_s6_p1_q9_c1", hanzi = "我", pinyin = "Wǒ"),
+            WordChip(id = "u8_s6_p1_q9_c2", hanzi = "买", pinyin = "mǎi"),
+            WordChip(id = "u8_s6_p1_q9_c3", hanzi = "两", pinyin = "liǎng"),
+            WordChip(id = "u8_s6_p1_q9_c4", hanzi = "件", pinyin = "jiàn"),
+            WordChip(id = "u8_s6_p1_q9_c5", hanzi = "衣服", pinyin = "yīfu")
+        ),
+        correctOrder = listOf("我", "买", "两", "件", "衣服"),
+        correctAnswer = "我买两件衣服"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Transaksi)
     Exercise(
-        id = "u8_s6_p1_m10_1",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u8_s6_p1_m10_1", "买衣服", "mǎi yīfu", "beli pakaian"),
-            MatchPairItem("u8_s6_p1_m10_2", "穿新衣服", "chuān xīn yīfu", "pakai baju baru"),
-            MatchPairItem("u8_s6_p1_m10_3", "便宜一点儿", "piányi yìdiǎnr", "sedikit lebih murah"),
-            MatchPairItem("u8_s6_p1_m10_4", "一百块钱", "yìbǎi kuài qián", "seratus yuan")
-        )
+        id = "u8_s6_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        prompt = "Susun kalimat Mandarin yang tepat",
+        hanziPrompt = "Ini ponsel baru saya.",
+        audioText = "这是我新手机。",
+        wordChips = listOf(
+            WordChip(id = "u8_s6_p1_q10_c1", hanzi = "这", pinyin = "Zhè"),
+            WordChip(id = "u8_s6_p1_q10_c2", hanzi = "是", pinyin = "shì"),
+            WordChip(id = "u8_s6_p1_q10_c3", hanzi = "我", pinyin = "wǒ"),
+            WordChip(id = "u8_s6_p1_q10_c4", hanzi = "新", pinyin = "xīn"),
+            WordChip(id = "u8_s6_p1_q10_c5", hanzi = "手机", pinyin = "shǒujī")
+        ),
+        correctOrder = listOf("这", "是", "我", "新", "手机"),
+        correctAnswer = "这是我新手机"
     )
 )
 
 val bab8Stage6Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (新衣服 -> pakaian baru)
     Exercise(
         id = "u8_s6_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "新衣服",
-        targetPinyin = "xīn yīfu",
-        targetTranslation = "pakaian baru",
-        correctAnswer = "pakaian baru",
-        audioToSpeak = "新衣服",
-        pictureOptions = listOf(
-            PictureOption("u8_s6_p2_opt1", "pakaian baru", "", R.drawable.ic_shop_new, true),
-            PictureOption("u8_s6_p2_opt2", "buku", "", R.drawable.art_edu_book_chinese, false),
-            PictureOption("u8_s6_p2_opt3", "uang", "", R.drawable.ic_money_pouch, false),
-            PictureOption("u8_s6_p2_opt4", "meja", "", R.drawable.art_fam_table, false)
-        )
+        prompt = "Pilih gambar yang tepat untuk arti kata ini",
+        hanziPrompt = "件",
+        pinyinPrompt = "jiàn",
+        audioText = "件",
+        options = listOf(
+            ExerciseOption(id = "u8_s6_p2_q1_o1", text = "helai / potong (baju)", imageRes = R.drawable.art_cloth_shirt, isCorrect = true),
+            ExerciseOption(id = "u8_s6_p2_q1_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
+            ExerciseOption(id = "u8_s6_p2_q1_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
+            ExerciseOption(id = "u8_s6_p2_q1_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
+        ),
+        correctAnswer = "helai / potong (baju)"
     ),
-
-    // 2. Soal 2: Susun Kalimat (Saya ingin membeli sehelai baju baru.)
     Exercise(
         id = "u8_s6_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Saya ingin beli sehelai baju baru.",
-        targetHanzi = "我 想 买 一 件 新 衣服。",
-        targetPinyin = "Wǒ xiǎng mǎi yí jiàn xīn yīfu.",
-        wordChips = listOf("我:wǒ", "想:xiǎng", "买:mǎi", "一:yí", "件:jiàn", "新:xīn", "衣服:yīfu"),
-        correctAnswer = "我,想,买,一,件,新,衣服",
-        audioToSpeak = "我想买一件新衣服。"
+        type = ExerciseType.PICTURE_CHOICE,
+        prompt = "Pilih gambar yang tepat untuk arti kata ini",
+        hanziPrompt = "新",
+        pinyinPrompt = "xīn",
+        audioText = "新",
+        options = listOf(
+            ExerciseOption(id = "u8_s6_p2_q2_o1", text = "baru", imageRes = R.drawable.art_cal_week_cycle, isCorrect = true),
+            ExerciseOption(id = "u8_s6_p2_q2_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
+            ExerciseOption(id = "u8_s6_p2_q2_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
+            ExerciseOption(id = "u8_s6_p2_q2_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
+        ),
+        correctAnswer = "baru"
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Grand Review Bab 8)
     Exercise(
-        id = "u8_s6_p2_m3",
+        id = "u8_s6_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
+        prompt = "Pasangkan kosakata Mandarin dengan artinya",
         matchPairs = listOf(
-            MatchPairItem("u8_s6_p2_m1", "买", "mǎi", "membeli"),
-            MatchPairItem("u8_s6_p2_m2", "卖", "mài", "menjual"),
-            MatchPairItem("u8_s6_p2_m3", "贵", "guì", "mahal"),
-            MatchPairItem("u8_s6_p2_m4", "便宜", "piányi", "murah")
+            MatchPair(id = "u8_s6_p2_mp1", left = "件", leftPinyin = "jiàn", right = "helai / potong (baju)"),
+            MatchPair(id = "u8_s6_p2_mp2", left = "新", leftPinyin = "xīn", right = "baru"),
+            MatchPair(id = "u8_s6_p2_mp3", left = "买", leftPinyin = "mǎi", right = "membeli"),
+            MatchPair(id = "u8_s6_p2_mp4", left = "卖", leftPinyin = "mài", right = "menjual")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (terlalu mahal -> tài guì le)
     Exercise(
         id = "u8_s6_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "terlalu mahal",
-        sentenceWithBlank = "太贵了 (________)",
-        targetHanzi = "太贵了",
-        targetPinyin = "tàiguìle",
-        correctAnswer = "taiguile",
-        keyboardKeys = listOf("t", "a", "i", "g", "u", "l", "e", "o", "b", "d", "h"),
-        audioToSpeak = "太贵了"
+        prompt = "Ketik pinyin yang tepat",
+        hanziPrompt = "件",
+        pinyinPrompt = "jiàn",
+        audioText = "件",
+        targetWord = "件",
+        correctAnswer = "jian",
+        keyboardKeys = listOf("j", "i", "a", "n")
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u8_s6_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Totalnya lima puluh yuan.",
-        targetHanzi = "一共 五十 块 钱。",
-        targetPinyin = "Yígòng wǔshí kuài qián.",
-        wordChips = listOf("一共:yígòng", "五十:wǔshí", "块:kuài", "钱:qián", "六十:liùshí"),
-        correctAnswer = "一共,五十,块,钱",
-        illustrationRes = 0,
-        audioToSpeak = "一共五十块钱。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        prompt = "Ketik pinyin yang tepat",
+        hanziPrompt = "新",
+        pinyinPrompt = "xīn",
+        audioText = "新",
+        targetWord = "新",
+        correctAnswer = "xin",
+        keyboardKeys = listOf("x", "i", "n")
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u8_s6_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "这 件 衣服 很 便宜， 我 买 了。",
-        targetPinyin = "Zhè jiàn yīfu hěn piányi, wǒ mǎi le.",
-        targetTranslation = "Baju ini sangat murah, saya membelinya.",
-        correctAnswer = "Zhè jiàn yīfu hěn piányi, wǒ mǎi le.\n这 件 衣服 很 便宜， 我 买 了。",
+        prompt = "Pilih terjemahan yang tepat",
+        hanziPrompt = "我想 给 妈妈 买一 件新 外套",
+        pinyinPrompt = "Wǒxiǎng gěi māma mǎiyí jiànxīn wàitào",
+        audioText = "我想给妈妈买一件新外套。",
         options = listOf(
-            "Zhè jiàn yīfu hěn piányi, wǒ mǎi le.\n这 件 衣服 很 便宜， 我 买 了。",
-            "Zhè jiàn yīfu tài guì le, wǒ bù mǎi.\n这 件 衣服 太 贵 了， 我 不 买。",
-            "Nà jiàn yīfu hěn piányi, wǒ mǎi le.\n那 件 衣服 很 便宜， 我 买 了。"
+            ExerciseOption(id = "u8_s6_p2_q6_o1", text = "Saya ingin membelikan ibu satu potong jaket baru.", isCorrect = true),
+            ExerciseOption(id = "u8_s6_p2_q6_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
+            ExerciseOption(id = "u8_s6_p2_q6_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
+            ExerciseOption(id = "u8_s6_p2_q6_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
         ),
-        audioToSpeak = "这件衣服很便宜，我买了。"
+        correctAnswer = "Saya ingin membelikan ibu satu potong jaket baru."
     ),
-
-    // 7. Soal 7: Pilihan Gambar (便宜 -> murah)
     Exercise(
         id = "u8_s6_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "便宜",
-        targetPinyin = "piányi",
-        targetTranslation = "murah",
-        correctAnswer = "murah",
-        audioToSpeak = "便宜",
-        pictureOptions = listOf(
-            PictureOption("u8_s6_p2_opt7_1", "murah", "", R.drawable.ic_shop_cheap, true),
-            PictureOption("u8_s6_p2_opt7_2", "mahal", "", R.drawable.ic_shop_expensive, false),
-            PictureOption("u8_s6_p2_opt7_3", "uang", "", R.drawable.ic_money_pouch, false),
-            PictureOption("u8_s6_p2_opt7_4", "buku", "", R.drawable.art_edu_book_chinese, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        prompt = "Pilih terjemahan yang tepat",
+        hanziPrompt = "这件新 衬衫 穿 起来 很 舒服",
+        pinyinPrompt = "Zhèjiànxīn chènshān chuān qǐlái hěn shūfu",
+        audioText = "这件新衬衫穿起来很舒服。",
+        options = listOf(
+            ExerciseOption(id = "u8_s6_p2_q7_o1", text = "Kemeja baru ini sangat nyaman dipakai.", isCorrect = true),
+            ExerciseOption(id = "u8_s6_p2_q7_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
+            ExerciseOption(id = "u8_s6_p2_q7_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
+            ExerciseOption(id = "u8_s6_p2_q7_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+        ),
+        correctAnswer = "Kemeja baru ini sangat nyaman dipakai."
     ),
-
-    // 8. Soal 8: Ketik Pinyin (murah -> piányi)
     Exercise(
         id = "u8_s6_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "murah",
-        sentenceWithBlank = "便宜 (________)",
-        targetHanzi = "便宜",
-        targetPinyin = "piányi",
-        correctAnswer = "pianyi",
-        keyboardKeys = listOf("p", "i", "a", "n", "y", "e", "o", "u", "b", "d", "g"),
-        audioToSpeak = "便宜"
+        type = ExerciseType.FILL_BLANK,
+        prompt = "Lengkapi terjemahan kalimat: \"Saya ingin membelikan ibu satu potong jaket baru.\" (arti 件 = ________)",
+        hanziPrompt = "我想 给 妈妈 买一 件新 外套",
+        pinyinPrompt = "Wǒxiǎng gěi māma mǎiyí jiànxīn wàitào",
+        audioText = "我想给妈妈买一件新外套。",
+        options = listOf(
+            ExerciseOption(id = "u8_s6_p2_q8_o1", text = "helai", isCorrect = true),
+            ExerciseOption(id = "u8_s6_p2_q8_o2", text = "membeli", isCorrect = false),
+            ExerciseOption(id = "u8_s6_p2_q8_o3", text = "menjual", isCorrect = false),
+            ExerciseOption(id = "u8_s6_p2_q8_o4", text = "barang", isCorrect = false)
+        ),
+        correctAnswer = "helai"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Grand Evaluasi Bab 8)
     Exercise(
         id = "u8_s6_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Saya pergi ke supermarket membeli pakaian.",
-        targetHanzi = "我 去 超市 买 衣服。",
-        targetPinyin = "Wǒ qù chāoshì mǎi yīfu.",
-        wordChips = listOf("我:wǒ", "去:qù", "超市:chāoshì", "买:mǎi", "衣服:yīfu", "商店:shāngdiàn"),
-        correctAnswer = "我,去,超市,买,衣服",
-        audioToSpeak = "我去超市买衣服。"
+        prompt = "Apa yang Anda dengar?",
+        hanziPrompt = "Saya ingin membelikan ibu satu potong jaket baru.",
+        audioText = "我想给妈妈买一件新外套。",
+        wordChips = listOf(
+            WordChip(id = "u8_s6_p2_q9_c1", hanzi = "我想", pinyin = "Wǒxiǎng"),
+            WordChip(id = "u8_s6_p2_q9_c2", hanzi = "给", pinyin = "gěi"),
+            WordChip(id = "u8_s6_p2_q9_c3", hanzi = "妈妈", pinyin = "māma"),
+            WordChip(id = "u8_s6_p2_q9_c4", hanzi = "买一", pinyin = "mǎiyí"),
+            WordChip(id = "u8_s6_p2_q9_c5", hanzi = "件新", pinyin = "jiànxīn"),
+            WordChip(id = "u8_s6_p2_q9_c6", hanzi = "外套", pinyin = "wàitào")
+        ),
+        correctOrder = listOf("我想", "给", "妈妈", "买一", "件新", "外套"),
+        correctAnswer = "我想给妈妈买一件新外套"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Grand Review Bab 8 Akhir)
     Exercise(
-        id = "u8_s6_p2_m10_1",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u8_s6_p2_m10_1", "多少钱", "duōshao qián", "berapa harganya"),
-            MatchPairItem("u8_s6_p2_m10_2", "太贵了", "tài guì le", "terlalu mahal"),
-            MatchPairItem("u8_s6_p2_m10_3", "新衣服", "xīn yīfu", "baju baru"),
-            MatchPairItem("u8_s6_p2_m10_4", "去超市", "qù chāoshì", "pergi ke supermarket")
-        )
+        id = "u8_s6_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        prompt = "Susun kalimat Mandarin yang tepat",
+        hanziPrompt = "Kemeja baru ini sangat nyaman dipakai.",
+        audioText = "这件新衬衫穿起来很舒服。",
+        wordChips = listOf(
+            WordChip(id = "u8_s6_p2_q10_c1", hanzi = "这件新", pinyin = "Zhèjiànxīn"),
+            WordChip(id = "u8_s6_p2_q10_c2", hanzi = "衬衫", pinyin = "chènshān"),
+            WordChip(id = "u8_s6_p2_q10_c3", hanzi = "穿", pinyin = "chuān"),
+            WordChip(id = "u8_s6_p2_q10_c4", hanzi = "起来", pinyin = "qǐlái"),
+            WordChip(id = "u8_s6_p2_q10_c5", hanzi = "很", pinyin = "hěn"),
+            WordChip(id = "u8_s6_p2_q10_c6", hanzi = "舒服", pinyin = "shūfu")
+        ),
+        correctOrder = listOf("这件新", "衬衫", "穿", "起来", "很", "舒服"),
+        correctAnswer = "这件新衬衫穿起来很舒服"
     )
 )

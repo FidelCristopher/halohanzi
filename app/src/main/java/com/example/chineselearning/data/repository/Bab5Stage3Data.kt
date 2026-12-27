@@ -1,309 +1,296 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 5 - Stage 3: Sore & Malam Hari
+ * Kosakata: 下午 (xiàwǔ), 晚上 (wǎnshang)
+ */
 
 val bab5Stage3Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (早饭 -> sarapan)
     Exercise(
         id = "u5_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "早饭",
-        targetPinyin = "zǎofàn",
-        targetTranslation = "sarapan",
-        correctAnswer = "sarapan",
-        audioToSpeak = "早饭",
-        pictureOptions = listOf(
-            PictureOption("u5_s3_p1_opt1", "sarapan", "", R.drawable.ic_meal_breakfast, true),
-            PictureOption("u5_s3_p1_opt2", "makan siang", "", R.drawable.ic_meal_lunch, false),
-            PictureOption("u5_s3_p1_opt3", "makan malam", "", R.drawable.ic_meal_dinner, false),
-            PictureOption("u5_s3_p1_opt4", "minum", "", R.drawable.art_action_drink, false)
-        )
+        prompt = "Pilih gambar yang tepat untuk arti kata ini",
+        hanziPrompt = "下午",
+        pinyinPrompt = "xiàwǔ",
+        audioText = "下午",
+        options = listOf(
+            ExerciseOption(id = "u5_s3_p1_q1_o1", text = "sore hari", imageRes = R.drawable.art_cal_today, isCorrect = true),
+            ExerciseOption(id = "u5_s3_p1_q1_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
+            ExerciseOption(id = "u5_s3_p1_q1_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
+            ExerciseOption(id = "u5_s3_p1_q1_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
+        ),
+        correctAnswer = "sore hari"
     ),
-
-    // 2. Soal 2: Susun Kalimat (Saya makan sarapan.)
     Exercise(
         id = "u5_s3_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Saya makan sarapan.",
-        targetHanzi = "我 吃 早饭。",
-        targetPinyin = "Wǒ chī zǎofàn.",
-        wordChips = listOf("我:wǒ", "吃:chī", "早饭:zǎofàn", "午饭:wǔfàn", "他:tā"),
-        correctAnswer = "我,吃,早饭",
-        audioToSpeak = "我吃早饭。"
+        type = ExerciseType.PICTURE_CHOICE,
+        prompt = "Pilih gambar yang tepat untuk arti kata ini",
+        hanziPrompt = "晚上",
+        pinyinPrompt = "wǎnshang",
+        audioText = "晚上",
+        options = listOf(
+            ExerciseOption(id = "u5_s3_p1_q2_o1", text = "malam hari", imageRes = R.drawable.art_cal_today, isCorrect = true),
+            ExerciseOption(id = "u5_s3_p1_q2_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
+            ExerciseOption(id = "u5_s3_p1_q2_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
+            ExerciseOption(id = "u5_s3_p1_q2_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
+        ),
+        correctAnswer = "malam hari"
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Sarapan & Makan Siang)
     Exercise(
         id = "u5_s3_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
+        prompt = "Pasangkan kosakata Mandarin dengan artinya",
         matchPairs = listOf(
-            MatchPairItem("u5_s3_p1_m1", "早饭", "zǎofàn", "sarapan"),
-            MatchPairItem("u5_s3_p1_m2", "午饭", "wǔfàn", "makan siang"),
-            MatchPairItem("u5_s3_p1_m3", "吃早饭", "chī zǎofàn", "makan sarapan"),
-            MatchPairItem("u5_s3_p1_m4", "吃午饭", "chī wǔfàn", "makan siang")
+            MatchPair(id = "u5_s3_p1_mp1", left = "下午", leftPinyin = "xiàwǔ", right = "sore hari"),
+            MatchPair(id = "u5_s3_p1_mp2", left = "晚上", leftPinyin = "wǎnshang", right = "malam hari"),
+            MatchPair(id = "u5_s3_p1_mp3", left = "早上", leftPinyin = "zǎoshang", right = "pagi hari"),
+            MatchPair(id = "u5_s3_p1_mp4", left = "早", leftPinyin = "zǎo", right = "pagi / awal")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (sarapan -> zǎofàn)
     Exercise(
         id = "u5_s3_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "sarapan",
-        sentenceWithBlank = "早饭 (________)",
-        targetHanzi = "早饭",
-        targetPinyin = "zǎofàn",
-        correctAnswer = "zaofan",
-        keyboardKeys = listOf("z", "a", "o", "f", "n", "e", "i", "u", "b", "d", "g"),
-        audioToSpeak = "早饭"
+        prompt = "Ketik pinyin yang tepat",
+        hanziPrompt = "下午",
+        pinyinPrompt = "xiàwǔ",
+        audioText = "下午",
+        targetWord = "下午",
+        correctAnswer = "xiawu",
+        keyboardKeys = listOf("x", "i", "a", "w", "u")
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u5_s3_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Jam 12 makan siang.",
-        targetHanzi = "十二 点 吃 午饭。",
-        targetPinyin = "Shí'èr diǎn chī wǔfàn.",
-        wordChips = listOf("十二:shí'èr", "点:diǎn", "吃:chī", "午饭:wǔfàn", "早饭:zǎofàn", "七:qī"),
-        correctAnswer = "十二,点,吃,午饭",
-        illustrationRes = 0,
-        audioToSpeak = "十二点吃午饭。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        prompt = "Ketik pinyin yang tepat",
+        hanziPrompt = "晚上",
+        pinyinPrompt = "wǎnshang",
+        audioText = "晚上",
+        targetWord = "晚上",
+        correctAnswer = "wanshang",
+        keyboardKeys = listOf("w", "a", "n", "s", "h", "a", "n", "g")
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u5_s3_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "你 吃 早饭 了 吗？",
-        targetPinyin = "Nǐ chī zǎofàn le ma?",
-        targetTranslation = "Apakah kamu sudah sarapan?",
-        correctAnswer = "Nǐ chī zǎofàn le ma?\n你 吃 早饭 了 吗？",
+        prompt = "Pilih terjemahan yang tepat",
+        hanziPrompt = "下午 我 去 图书馆",
+        pinyinPrompt = "Xiàwǔ wǒ qù túshūguǎn",
+        audioText = "下午我去图书馆。",
         options = listOf(
-            "Nǐ chī zǎofàn le ma?\n你 吃 早饭 了 吗？",
-            "Nǐ chī wǔfàn le ma?\n你 吃 午饭 了 吗？",
-            "Tā chī zǎofàn le ma?\n他 吃 早饭 了 吗？"
+            ExerciseOption(id = "u5_s3_p1_q6_o1", text = "Sore ini saya pergi ke perpustakaan.", isCorrect = true),
+            ExerciseOption(id = "u5_s3_p1_q6_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
+            ExerciseOption(id = "u5_s3_p1_q6_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
+            ExerciseOption(id = "u5_s3_p1_q6_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
         ),
-        audioToSpeak = "你吃早饭了吗？"
+        correctAnswer = "Sore ini saya pergi ke perpustakaan."
     ),
-
-    // 7. Soal 7: Pilihan Gambar (午饭 -> makan siang)
     Exercise(
         id = "u5_s3_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "午饭",
-        targetPinyin = "wǔfàn",
-        targetTranslation = "makan siang",
-        correctAnswer = "makan siang",
-        audioToSpeak = "午饭",
-        pictureOptions = listOf(
-            PictureOption("u5_s3_p1_opt7_1", "makan siang", "", R.drawable.ic_meal_lunch, true),
-            PictureOption("u5_s3_p1_opt7_2", "sarapan", "", R.drawable.ic_meal_breakfast, false),
-            PictureOption("u5_s3_p1_opt7_3", "makan malam", "", R.drawable.ic_meal_dinner, false),
-            PictureOption("u5_s3_p1_opt7_4", "minum", "", R.drawable.art_action_drink, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        prompt = "Pilih terjemahan yang tepat",
+        hanziPrompt = "晚上 好吃 饭 了 吗",
+        pinyinPrompt = "Wǎnshang hǎochī fàn le ma",
+        audioText = "晚上好吃饭了吗。",
+        options = listOf(
+            ExerciseOption(id = "u5_s3_p1_q7_o1", text = "Selamat malam, sudah makan?", isCorrect = true),
+            ExerciseOption(id = "u5_s3_p1_q7_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
+            ExerciseOption(id = "u5_s3_p1_q7_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
+            ExerciseOption(id = "u5_s3_p1_q7_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+        ),
+        correctAnswer = "Selamat malam, sudah makan?"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (makan siang -> wǔfàn)
     Exercise(
         id = "u5_s3_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "makan siang",
-        sentenceWithBlank = "午饭 (________)",
-        targetHanzi = "午饭",
-        targetPinyin = "wǔfàn",
-        correctAnswer = "wufan",
-        keyboardKeys = listOf("w", "u", "f", "a", "n", "e", "i", "o", "b", "d", "g"),
-        audioToSpeak = "午饭"
+        type = ExerciseType.FILL_BLANK,
+        prompt = "Lengkapi terjemahan kalimat: \"Sore ini saya pergi ke perpustakaan.\" (arti 下午 = ________)",
+        hanziPrompt = "下午 我 去 图书馆",
+        pinyinPrompt = "Xiàwǔ wǒ qù túshūguǎn",
+        audioText = "下午我去图书馆。",
+        options = listOf(
+            ExerciseOption(id = "u5_s3_p1_q8_o1", text = "sore hari", isCorrect = true),
+            ExerciseOption(id = "u5_s3_p1_q8_o2", text = "pagi hari", isCorrect = false),
+            ExerciseOption(id = "u5_s3_p1_q8_o3", text = "pagi", isCorrect = false),
+            ExerciseOption(id = "u5_s3_p1_q8_o4", text = "pagi menjelang siang", isCorrect = false)
+        ),
+        correctAnswer = "sore hari"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Saya jam tujuh makan sarapan.)
     Exercise(
         id = "u5_s3_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Saya jam tujuh sarapan.",
-        targetHanzi = "我 七 点 吃 早饭。",
-        targetPinyin = "Wǒ qī diǎn chī zǎofàn.",
-        wordChips = listOf("我:wǒ", "七:qī", "点:diǎn", "吃:chī", "早饭:zǎofàn", "八:bā"),
-        correctAnswer = "我,七,点,吃,早饭",
-        audioToSpeak = "我七点吃早饭。"
+        prompt = "Apa yang Anda dengar?",
+        hanziPrompt = "Sore ini saya pergi ke perpustakaan.",
+        audioText = "下午我去图书馆。",
+        wordChips = listOf(
+            WordChip(id = "u5_s3_p1_q9_c1", hanzi = "下午", pinyin = "Xiàwǔ"),
+            WordChip(id = "u5_s3_p1_q9_c2", hanzi = "我", pinyin = "wǒ"),
+            WordChip(id = "u5_s3_p1_q9_c3", hanzi = "去", pinyin = "qù"),
+            WordChip(id = "u5_s3_p1_q9_c4", hanzi = "图书馆", pinyin = "túshūguǎn")
+        ),
+        correctOrder = listOf("下午", "我", "去", "图书馆"),
+        correctAnswer = "下午我去图书馆"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Pola Jam Makan)
     Exercise(
         id = "u5_s3_p1_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u5_s3_p1_m10_1", "早饭", "zǎofàn", "sarapan"),
-            MatchPairItem("u5_s3_p1_m10_2", "午饭", "wǔfàn", "makan siang"),
-            MatchPairItem("u5_s3_p1_m10_3", "七点", "qīdiǎn", "jam tujuh"),
-            MatchPairItem("u5_s3_p1_m10_4", "十二点", "shí'èrdiǎn", "jam dua belas")
-        )
+        type = ExerciseType.SENTENCE_BUILDER,
+        prompt = "Susun kalimat Mandarin yang tepat",
+        hanziPrompt = "Selamat malam, sudah makan?",
+        audioText = "晚上好吃饭了吗。",
+        wordChips = listOf(
+            WordChip(id = "u5_s3_p1_q10_c1", hanzi = "晚上", pinyin = "Wǎnshang"),
+            WordChip(id = "u5_s3_p1_q10_c2", hanzi = "好吃", pinyin = "hǎochī"),
+            WordChip(id = "u5_s3_p1_q10_c3", hanzi = "饭", pinyin = "fàn"),
+            WordChip(id = "u5_s3_p1_q10_c4", hanzi = "了", pinyin = "le"),
+            WordChip(id = "u5_s3_p1_q10_c5", hanzi = "吗", pinyin = "ma")
+        ),
+        correctOrder = listOf("晚上", "好吃", "饭", "了", "吗"),
+        correctAnswer = "晚上好吃饭了吗"
     )
 )
 
 val bab5Stage3Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (晚饭 -> makan malam)
     Exercise(
         id = "u5_s3_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "晚饭",
-        targetPinyin = "wǎnfàn",
-        targetTranslation = "makan malam",
-        correctAnswer = "makan malam",
-        audioToSpeak = "晚饭",
-        pictureOptions = listOf(
-            PictureOption("u5_s3_p2_opt1", "makan malam", "", R.drawable.ic_meal_dinner, true),
-            PictureOption("u5_s3_p2_opt2", "sarapan", "", R.drawable.ic_meal_breakfast, false),
-            PictureOption("u5_s3_p2_opt3", "makan siang", "", R.drawable.ic_meal_lunch, false),
-            PictureOption("u5_s3_p2_opt4", "minum", "", R.drawable.art_action_drink, false)
-        )
+        prompt = "Pilih gambar yang tepat untuk arti kata ini",
+        hanziPrompt = "下午",
+        pinyinPrompt = "xiàwǔ",
+        audioText = "下午",
+        options = listOf(
+            ExerciseOption(id = "u5_s3_p2_q1_o1", text = "sore hari", imageRes = R.drawable.art_cal_today, isCorrect = true),
+            ExerciseOption(id = "u5_s3_p2_q1_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
+            ExerciseOption(id = "u5_s3_p2_q1_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
+            ExerciseOption(id = "u5_s3_p2_q1_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
+        ),
+        correctAnswer = "sore hari"
     ),
-
-    // 2. Soal 2: Susun Kalimat (Kita jam berapa makan malam?)
     Exercise(
         id = "u5_s3_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Kita jam berapa makan malam?",
-        targetHanzi = "我们 几 点 吃 晚饭？",
-        targetPinyin = "Wǒmen jǐ diǎn chī wǎnfàn?",
-        wordChips = listOf("我们:wǒmen", "几:jǐ", "点:diǎn", "吃:chī", "晚饭:wǎnfàn", "早饭:zǎofàn"),
-        correctAnswer = "我们,几,点,吃,晚饭",
-        audioToSpeak = "我们几点吃晚饭？"
+        type = ExerciseType.PICTURE_CHOICE,
+        prompt = "Pilih gambar yang tepat untuk arti kata ini",
+        hanziPrompt = "晚上",
+        pinyinPrompt = "wǎnshang",
+        audioText = "晚上",
+        options = listOf(
+            ExerciseOption(id = "u5_s3_p2_q2_o1", text = "malam hari", imageRes = R.drawable.art_cal_today, isCorrect = true),
+            ExerciseOption(id = "u5_s3_p2_q2_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
+            ExerciseOption(id = "u5_s3_p2_q2_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
+            ExerciseOption(id = "u5_s3_p2_q2_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
+        ),
+        correctAnswer = "malam hari"
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Rangkuman 3 Kali Makan)
     Exercise(
         id = "u5_s3_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
+        prompt = "Pasangkan kosakata Mandarin dengan artinya",
         matchPairs = listOf(
-            MatchPairItem("u5_s3_p2_m1", "早饭", "zǎofàn", "sarapan"),
-            MatchPairItem("u5_s3_p2_m2", "午饭", "wǔfàn", "makan siang"),
-            MatchPairItem("u5_s3_p2_m3", "晚饭", "wǎnfàn", "makan malam"),
-            MatchPairItem("u5_s3_p2_m4", "吃饭", "chīfàn", "makan nasi / makan")
+            MatchPair(id = "u5_s3_p2_mp1", left = "下午", leftPinyin = "xiàwǔ", right = "sore hari"),
+            MatchPair(id = "u5_s3_p2_mp2", left = "晚上", leftPinyin = "wǎnshang", right = "malam hari"),
+            MatchPair(id = "u5_s3_p2_mp3", left = "早上", leftPinyin = "zǎoshang", right = "pagi hari"),
+            MatchPair(id = "u5_s3_p2_mp4", left = "早", leftPinyin = "zǎo", right = "pagi / awal")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (makan malam -> wǎnfàn)
     Exercise(
         id = "u5_s3_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "makan malam",
-        sentenceWithBlank = "晚饭 (________)",
-        targetHanzi = "晚饭",
-        targetPinyin = "wǎnfàn",
-        correctAnswer = "wanfan",
-        keyboardKeys = listOf("w", "a", "n", "f", "e", "i", "o", "u", "b", "d", "g"),
-        audioToSpeak = "晚饭"
+        prompt = "Ketik pinyin yang tepat",
+        hanziPrompt = "下午",
+        pinyinPrompt = "xiàwǔ",
+        audioText = "下午",
+        targetWord = "下午",
+        correctAnswer = "xiawu",
+        keyboardKeys = listOf("x", "i", "a", "w", "u")
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u5_s3_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Jam tujuh malam makan malam.",
-        targetHanzi = "晚上 七 点 吃 晚饭。",
-        targetPinyin = "Wǎnshang qī diǎn chī wǎnfàn.",
-        wordChips = listOf("晚上:wǎnshang", "七:qī", "点:diǎn", "吃:chī", "晚饭:wǎnfàn", "早上:zǎoshang"),
-        correctAnswer = "晚上,七,点,吃,晚饭",
-        illustrationRes = 0,
-        audioToSpeak = "晚上七点吃晚饭。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        prompt = "Ketik pinyin yang tepat",
+        hanziPrompt = "晚上",
+        pinyinPrompt = "wǎnshang",
+        audioText = "晚上",
+        targetWord = "晚上",
+        correctAnswer = "wanshang",
+        keyboardKeys = listOf("w", "a", "n", "s", "h", "a", "n", "g")
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u5_s3_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "我和朋友 吃 午饭。",
-        targetPinyin = "Wǒ hé péngyou chī wǔfàn.",
-        targetTranslation = "Saya dan teman makan siang.",
-        correctAnswer = "Wǒ hé péngyou chī wǔfàn.\n我和朋友 吃 午饭。",
+        prompt = "Pilih terjemahan yang tepat",
+        hanziPrompt = "下午 四点 我们 去 打 篮球",
+        pinyinPrompt = "Xiàwǔ sìdiǎn wǒmen qù dǎ lánqiú",
+        audioText = "下午四点我们去打篮球。",
         options = listOf(
-            "Wǒ hé péngyou chī wǔfàn.\n我和朋友 吃 午饭。",
-            "Wǒ hé lǎoshī chī zǎofàn.\n我和老师 吃 早饭。",
-            "Tā hé péngyou chī wǎnfàn.\n他 和 朋友 吃 晚饭。"
+            ExerciseOption(id = "u5_s3_p2_q6_o1", text = "Pukul empat sore kita pergi main basket.", isCorrect = true),
+            ExerciseOption(id = "u5_s3_p2_q6_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
+            ExerciseOption(id = "u5_s3_p2_q6_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
+            ExerciseOption(id = "u5_s3_p2_q6_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
         ),
-        audioToSpeak = "我和朋友吃午饭。"
+        correctAnswer = "Pukul empat sore kita pergi main basket."
     ),
-
-    // 7. Soal 7: Pilihan Gambar (吃饭 -> makan)
     Exercise(
         id = "u5_s3_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "吃饭",
-        targetPinyin = "chīfàn",
-        targetTranslation = "makan",
-        correctAnswer = "makan",
-        audioToSpeak = "吃饭",
-        pictureOptions = listOf(
-            PictureOption("u5_s3_p2_opt7_1", "makan", "", R.drawable.art_action_eat, true),
-            PictureOption("u5_s3_p2_opt7_2", "tidur", "", R.drawable.art_action_sleep, false),
-            PictureOption("u5_s3_p2_opt7_3", "minum", "", R.drawable.art_action_drink, false),
-            PictureOption("u5_s3_p2_opt7_4", "belajar", "", R.drawable.art_edu_book_chinese, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        prompt = "Pilih terjemahan yang tepat",
+        hanziPrompt = "晚上 公园 里很 凉快 适合 散步",
+        pinyinPrompt = "Wǎnshang gōngyuán lǐhěn liángkuai shìhé sànbù",
+        audioText = "晚上公园里很凉快适合散步。",
+        options = listOf(
+            ExerciseOption(id = "u5_s3_p2_q7_o1", text = "Malam hari di taman sangat sejuk, cocok untuk jalan santai.", isCorrect = true),
+            ExerciseOption(id = "u5_s3_p2_q7_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
+            ExerciseOption(id = "u5_s3_p2_q7_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
+            ExerciseOption(id = "u5_s3_p2_q7_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+        ),
+        correctAnswer = "Malam hari di taman sangat sejuk, cocok untuk jalan santai."
     ),
-
-    // 8. Soal 8: Ketik Pinyin (makan -> chīfàn)
     Exercise(
         id = "u5_s3_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "makan",
-        sentenceWithBlank = "吃饭 (________)",
-        targetHanzi = "吃饭",
-        targetPinyin = "chīfàn",
-        correctAnswer = "chifan",
-        keyboardKeys = listOf("c", "h", "i", "f", "a", "n", "e", "o", "u", "b", "d"),
-        audioToSpeak = "吃饭"
+        type = ExerciseType.FILL_BLANK,
+        prompt = "Lengkapi terjemahan kalimat: \"Pukul empat sore kita pergi main basket.\" (arti 下午 = ________)",
+        hanziPrompt = "下午 四点 我们 去 打 篮球",
+        pinyinPrompt = "Xiàwǔ sìdiǎn wǒmen qù dǎ lánqiú",
+        audioText = "下午四点我们去打篮球。",
+        options = listOf(
+            ExerciseOption(id = "u5_s3_p2_q8_o1", text = "sore hari", isCorrect = true),
+            ExerciseOption(id = "u5_s3_p2_q8_o2", text = "pagi hari", isCorrect = false),
+            ExerciseOption(id = "u5_s3_p2_q8_o3", text = "pagi", isCorrect = false),
+            ExerciseOption(id = "u5_s3_p2_q8_o4", text = "pagi menjelang siang", isCorrect = false)
+        ),
+        correctAnswer = "sore hari"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Saya makan malam di rumah.)
     Exercise(
         id = "u5_s3_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Saya makan malam di rumah.",
-        targetHanzi = "我 在 家 吃 晚饭。",
-        targetPinyin = "Wǒ zài jiā chī wǎnfàn.",
-        wordChips = listOf("我:wǒ", "在:zài", "家:jiā", "吃:chī", "晚饭:wǎnfàn", "学校:xuéxiào"),
-        correctAnswer = "我,在,家,吃,晚饭",
-        audioToSpeak = "我在家吃晚饭。"
+        prompt = "Apa yang Anda dengar?",
+        hanziPrompt = "Pukul empat sore kita pergi main basket.",
+        audioText = "下午四点我们去打篮球。",
+        wordChips = listOf(
+            WordChip(id = "u5_s3_p2_q9_c1", hanzi = "下午", pinyin = "Xiàwǔ"),
+            WordChip(id = "u5_s3_p2_q9_c2", hanzi = "四点", pinyin = "sìdiǎn"),
+            WordChip(id = "u5_s3_p2_q9_c3", hanzi = "我们", pinyin = "wǒmen"),
+            WordChip(id = "u5_s3_p2_q9_c4", hanzi = "去", pinyin = "qù"),
+            WordChip(id = "u5_s3_p2_q9_c5", hanzi = "打", pinyin = "dǎ"),
+            WordChip(id = "u5_s3_p2_q9_c6", hanzi = "篮球", pinyin = "lánqiú")
+        ),
+        correctOrder = listOf("下午", "四点", "我们", "去", "打", "篮球"),
+        correctAnswer = "下午四点我们去打篮球"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Makanan Harian)
     Exercise(
-        id = "u5_s3_p2_m10_1",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u5_s3_p2_m10_1", "吃晚饭", "chī wǎnfàn", "makan malam"),
-            MatchPairItem("u5_s3_p2_m10_2", "吃早饭", "chī zǎofàn", "makan sarapan"),
-            MatchPairItem("u5_s3_p2_m10_3", "吃午饭", "chī wǔfàn", "makan siang"),
-            MatchPairItem("u5_s3_p2_m10_4", "在家", "zài jiā", "di rumah")
-        )
+        id = "u5_s3_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        prompt = "Susun kalimat Mandarin yang tepat",
+        hanziPrompt = "Malam hari di taman sangat sejuk, cocok untuk jalan santai.",
+        audioText = "晚上公园里很凉快适合散步。",
+        wordChips = listOf(
+            WordChip(id = "u5_s3_p2_q10_c1", hanzi = "晚上", pinyin = "Wǎnshang"),
+            WordChip(id = "u5_s3_p2_q10_c2", hanzi = "公园", pinyin = "gōngyuán"),
+            WordChip(id = "u5_s3_p2_q10_c3", hanzi = "里很", pinyin = "lǐhěn"),
+            WordChip(id = "u5_s3_p2_q10_c4", hanzi = "凉快", pinyin = "liángkuai"),
+            WordChip(id = "u5_s3_p2_q10_c5", hanzi = "适合", pinyin = "shìhé"),
+            WordChip(id = "u5_s3_p2_q10_c6", hanzi = "散步", pinyin = "sànbù")
+        ),
+        correctOrder = listOf("晚上", "公园", "里很", "凉快", "适合", "散步"),
+        correctAnswer = "晚上公园里很凉快适合散步"
     )
 )

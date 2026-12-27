@@ -1,309 +1,297 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 7 - Stage 5: Telur & Masakan
+ * Kosakata: 鸡蛋 (jīdàn), 菜 (cài)
+ */
 
 val bab7Stage5Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (饭店 -> restoran)
     Exercise(
         id = "u7_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "饭店",
-        targetPinyin = "fàndiàn",
-        targetTranslation = "restoran",
-        correctAnswer = "restoran",
-        audioToSpeak = "饭店",
-        pictureOptions = listOf(
-            PictureOption("u7_s5_p1_opt1", "restoran", "", R.drawable.art_food_restaurant, true),
-            PictureOption("u7_s5_p1_opt2", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u7_s5_p1_opt3", "kamar", "", R.drawable.art_fam_room, false),
-            PictureOption("u7_s5_p1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
-        )
+        prompt = "Pilih gambar yang tepat untuk arti kata ini",
+        hanziPrompt = "鸡蛋",
+        pinyinPrompt = "jīdàn",
+        audioText = "鸡蛋",
+        options = listOf(
+            ExerciseOption(id = "u7_s5_p1_q1_o1", text = "telur ayam", imageRes = R.drawable.art_action_eat, isCorrect = true),
+            ExerciseOption(id = "u7_s5_p1_q1_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
+            ExerciseOption(id = "u7_s5_p1_q1_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
+            ExerciseOption(id = "u7_s5_p1_q1_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
+        ),
+        correctAnswer = "telur ayam"
     ),
-
-    // 2. Soal 2: Susun Kalimat (Hari ini kita pergi ke restoran makan makanan.)
     Exercise(
         id = "u7_s5_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Hari ini kita pergi ke restoran makan.",
-        targetHanzi = "今天 我们 去 饭店 吃饭。",
-        targetPinyin = "Jīntiān wǒmen qù fàndiàn chīfàn.",
-        wordChips = listOf("今天:jīntiān", "我们:wǒmen", "去:qù", "饭店:fàndiàn", "吃饭:chīfàn", "学校:xuéxiào"),
-        correctAnswer = "今天,我们,去,饭店,吃饭",
-        audioToSpeak = "今天我们去饭店吃饭。"
+        type = ExerciseType.PICTURE_CHOICE,
+        prompt = "Pilih gambar yang tepat untuk arti kata ini",
+        hanziPrompt = "菜",
+        pinyinPrompt = "cài",
+        audioText = "菜",
+        options = listOf(
+            ExerciseOption(id = "u7_s5_p1_q2_o1", text = "masakan / sayur", imageRes = R.drawable.art_action_eat, isCorrect = true),
+            ExerciseOption(id = "u7_s5_p1_q2_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
+            ExerciseOption(id = "u7_s5_p1_q2_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
+            ExerciseOption(id = "u7_s5_p1_q2_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
+        ),
+        correctAnswer = "masakan / sayur"
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Di Restoran)
     Exercise(
         id = "u7_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
+        prompt = "Pasangkan kosakata Mandarin dengan artinya",
         matchPairs = listOf(
-            MatchPairItem("u7_s5_p1_m1", "饭店", "fàndiàn", "restoran"),
-            MatchPairItem("u7_s5_p1_m2", "去饭店", "qù fàndiàn", "pergi ke restoran"),
-            MatchPairItem("u7_s5_p1_m3", "吃饭", "chīfàn", "makan"),
-            MatchPairItem("u7_s5_p1_m4", "很好吃", "hěn hǎochī", "sangat enak")
+            MatchPair(id = "u7_s5_p1_mp1", left = "鸡蛋", leftPinyin = "jīdàn", right = "telur ayam"),
+            MatchPair(id = "u7_s5_p1_mp2", left = "菜", leftPinyin = "cài", right = "masakan / sayur"),
+            MatchPair(id = "u7_s5_p1_mp3", left = "吃", leftPinyin = "chī", right = "makan"),
+            MatchPair(id = "u7_s5_p1_mp4", left = "喝", leftPinyin = "hē", right = "minum")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (restoran -> fàndiàn)
     Exercise(
         id = "u7_s5_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "restoran",
-        sentenceWithBlank = "饭店 (________)",
-        targetHanzi = "饭店",
-        targetPinyin = "fàndiàn",
-        correctAnswer = "fandian",
-        keyboardKeys = listOf("f", "a", "n", "d", "i", "e", "o", "u", "b", "g", "h"),
-        audioToSpeak = "饭店"
+        prompt = "Ketik pinyin yang tepat",
+        hanziPrompt = "鸡蛋",
+        pinyinPrompt = "jīdàn",
+        audioText = "鸡蛋",
+        targetWord = "鸡蛋",
+        correctAnswer = "jidan",
+        keyboardKeys = listOf("j", "i", "d", "a", "n")
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u7_s5_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Restoran itu sangat besar.",
-        targetHanzi = "那个 饭店 很 大。",
-        targetPinyin = "Nàgè fàndiàn hěn dà.",
-        wordChips = listOf("那个:nàgè", "饭店:fàndiàn", "很:hěn", "大:dà", "小:xiǎo", "这个:zhège"),
-        correctAnswer = "那个,饭店,很,大",
-        illustrationRes = 0,
-        audioToSpeak = "那个饭店很大。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        prompt = "Ketik pinyin yang tepat",
+        hanziPrompt = "菜",
+        pinyinPrompt = "cài",
+        audioText = "菜",
+        targetWord = "菜",
+        correctAnswer = "cai",
+        keyboardKeys = listOf("c", "a", "i")
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u7_s5_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "我们 在 饭店 见。",
-        targetPinyin = "Wǒmen zài fàndiàn jiàn.",
-        targetTranslation = "Kita bertemu di restoran.",
-        correctAnswer = "Wǒmen zài fàndiàn jiàn.\n我们 在 饭店 见。",
+        prompt = "Pilih terjemahan yang tepat",
+        hanziPrompt = "我 每天 吃 个 鸡蛋",
+        pinyinPrompt = "Wǒ měitiān chī gè jīdàn",
+        audioText = "我每天吃个鸡蛋。",
         options = listOf(
-            "Wǒmen zài fàndiàn jiàn.\n我们 在 饭店 见。",
-            "Wǒmen zài xuéxiào jiàn.\n我们 在 学校 见。",
-            "Tāmen zài fàndiàn jiàn.\n他们 在 饭店 见。"
+            ExerciseOption(id = "u7_s5_p1_q6_o1", text = "Saya setiap hari makan sebutir telur.", isCorrect = true),
+            ExerciseOption(id = "u7_s5_p1_q6_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
+            ExerciseOption(id = "u7_s5_p1_q6_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
+            ExerciseOption(id = "u7_s5_p1_q6_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
         ),
-        audioToSpeak = "我们在饭店见。"
+        correctAnswer = "Saya setiap hari makan sebutir telur."
     ),
-
-    // 7. Soal 7: Pilihan Gambar (去饭店 -> pergi ke restoran)
     Exercise(
         id = "u7_s5_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "饭店",
-        targetPinyin = "fàndiàn",
-        targetTranslation = "restoran",
-        correctAnswer = "restoran",
-        audioToSpeak = "饭店",
-        pictureOptions = listOf(
-            PictureOption("u7_s5_p1_opt7_1", "restoran", "", R.drawable.art_food_restaurant, true),
-            PictureOption("u7_s5_p1_opt7_2", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u7_s5_p1_opt7_3", "kamar", "", R.drawable.art_fam_room, false),
-            PictureOption("u7_s5_p1_opt7_4", "meja", "", R.drawable.art_fam_table, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        prompt = "Pilih terjemahan yang tepat",
+        hanziPrompt = "今天 的 菜 真 丰富",
+        pinyinPrompt = "Jīntiān de cài zhēn fēngfù",
+        audioText = "今天的菜真丰富。",
+        options = listOf(
+            ExerciseOption(id = "u7_s5_p1_q7_o1", text = "Masakan hari ini benar-benar beragam.", isCorrect = true),
+            ExerciseOption(id = "u7_s5_p1_q7_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
+            ExerciseOption(id = "u7_s5_p1_q7_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
+            ExerciseOption(id = "u7_s5_p1_q7_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+        ),
+        correctAnswer = "Masakan hari ini benar-benar beragam."
     ),
-
-    // 8. Soal 8: Ketik Pinyin (pelayan -> fúwùyuán)
     Exercise(
         id = "u7_s5_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "pelayan",
-        sentenceWithBlank = "服务员 (________)",
-        targetHanzi = "服务员",
-        targetPinyin = "fúwùyuán",
-        correctAnswer = "fuwuyuan",
-        keyboardKeys = listOf("f", "u", "w", "y", "a", "n", "e", "i", "o", "b", "d"),
-        audioToSpeak = "服务员"
+        type = ExerciseType.FILL_BLANK,
+        prompt = "Lengkapi terjemahan kalimat: \"Saya setiap hari makan sebutir telur.\" (arti 鸡蛋 = ________)",
+        hanziPrompt = "我 每天 吃 个 鸡蛋",
+        pinyinPrompt = "Wǒ měitiān chī gè jīdàn",
+        audioText = "我每天吃个鸡蛋。",
+        options = listOf(
+            ExerciseOption(id = "u7_s5_p1_q8_o1", text = "telur ayam", isCorrect = true),
+            ExerciseOption(id = "u7_s5_p1_q8_o2", text = "makan", isCorrect = false),
+            ExerciseOption(id = "u7_s5_p1_q8_o3", text = "minum", isCorrect = false),
+            ExerciseOption(id = "u7_s5_p1_q8_o4", text = "air", isCorrect = false)
+        ),
+        correctAnswer = "telur ayam"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Pelayan, saya ingin secangkir teh.)
     Exercise(
         id = "u7_s5_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Pelayan, saya ingin secangkir teh.",
-        targetHanzi = "服务员， 我 想 喝 一杯 茶。",
-        targetPinyin = "Fúwùyuán, wǒ xiǎng hē yìbēi chá.",
-        wordChips = listOf("服务员，:fúwùyuán,", "我:wǒ", "想:xiǎng", "喝:hē", "一杯:yìbēi", "茶。:chá.", "水。:shuǐ."),
-        correctAnswer = "服务员，,我,想,喝,一杯,茶。",
-        audioToSpeak = "服务员，我想喝一杯茶。"
+        prompt = "Apa yang Anda dengar?",
+        hanziPrompt = "Saya setiap hari makan sebutir telur.",
+        audioText = "我每天吃个鸡蛋。",
+        wordChips = listOf(
+            WordChip(id = "u7_s5_p1_q9_c1", hanzi = "我", pinyin = "Wǒ"),
+            WordChip(id = "u7_s5_p1_q9_c2", hanzi = "每天", pinyin = "měitiān"),
+            WordChip(id = "u7_s5_p1_q9_c3", hanzi = "吃", pinyin = "chī"),
+            WordChip(id = "u7_s5_p1_q9_c4", hanzi = "个", pinyin = "gè"),
+            WordChip(id = "u7_s5_p1_q9_c5", hanzi = "鸡蛋", pinyin = "jīdàn")
+        ),
+        correctOrder = listOf("我", "每天", "吃", "个", "鸡蛋"),
+        correctAnswer = "我每天吃个鸡蛋"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Restoran & Pelayan)
     Exercise(
-        id = "u7_s5_p1_m10_1",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u7_s5_p1_m10_1", "饭店", "fàndiàn", "restoran"),
-            MatchPairItem("u7_s5_p1_m10_2", "服务员", "fúwùyuán", "pelayan"),
-            MatchPairItem("u7_s5_p1_m10_3", "去饭店", "qù fàndiàn", "pergi restoran"),
-            MatchPairItem("u7_s5_p1_m10_4", "在饭店", "zài fàndiàn", "di restoran")
-        )
+        id = "u7_s5_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        prompt = "Susun kalimat Mandarin yang tepat",
+        hanziPrompt = "Masakan hari ini benar-benar beragam.",
+        audioText = "今天的菜真丰富。",
+        wordChips = listOf(
+            WordChip(id = "u7_s5_p1_q10_c1", hanzi = "今天", pinyin = "Jīntiān"),
+            WordChip(id = "u7_s5_p1_q10_c2", hanzi = "的", pinyin = "de"),
+            WordChip(id = "u7_s5_p1_q10_c3", hanzi = "菜", pinyin = "cài"),
+            WordChip(id = "u7_s5_p1_q10_c4", hanzi = "真", pinyin = "zhēn"),
+            WordChip(id = "u7_s5_p1_q10_c5", hanzi = "丰富", pinyin = "fēngfù")
+        ),
+        correctOrder = listOf("今天", "的", "菜", "真", "丰富"),
+        correctAnswer = "今天的菜真丰富"
     )
 )
 
 val bab7Stage5Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (想吃 -> ingin makan)
     Exercise(
         id = "u7_s5_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "想吃",
-        targetPinyin = "xiǎng chī",
-        targetTranslation = "ingin makan",
-        correctAnswer = "ingin makan",
-        audioToSpeak = "想吃",
-        pictureOptions = listOf(
-            PictureOption("u7_s5_p2_opt1", "ingin makan", "", R.drawable.ic_food_want_to_eat, true),
-            PictureOption("u7_s5_p2_opt2", "tidur", "", R.drawable.art_action_sleep, false),
-            PictureOption("u7_s5_p2_opt3", "minum", "", R.drawable.art_action_drink, false),
-            PictureOption("u7_s5_p2_opt4", "beristirahat", "", R.drawable.ic_action_rest, false)
-        )
+        prompt = "Pilih gambar yang tepat untuk arti kata ini",
+        hanziPrompt = "鸡蛋",
+        pinyinPrompt = "jīdàn",
+        audioText = "鸡蛋",
+        options = listOf(
+            ExerciseOption(id = "u7_s5_p2_q1_o1", text = "telur ayam", imageRes = R.drawable.art_action_eat, isCorrect = true),
+            ExerciseOption(id = "u7_s5_p2_q1_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
+            ExerciseOption(id = "u7_s5_p2_q1_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
+            ExerciseOption(id = "u7_s5_p2_q1_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
+        ),
+        correctAnswer = "telur ayam"
     ),
-
-    // 2. Soal 2: Susun Kalimat (Kamu ingin makan apa?)
     Exercise(
         id = "u7_s5_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Kamu ingin makan apa?",
-        targetHanzi = "你 想 吃 什么？",
-        targetPinyin = "Nǐ xiǎng chī shénme?",
-        wordChips = listOf("你:nǐ", "想:xiǎng", "吃:chī", "什么:shénme", "喝:hē", "他:tā"),
-        correctAnswer = "你,想,吃,什么",
-        audioToSpeak = "你想吃什么？"
+        type = ExerciseType.PICTURE_CHOICE,
+        prompt = "Pilih gambar yang tepat untuk arti kata ini",
+        hanziPrompt = "菜",
+        pinyinPrompt = "cài",
+        audioText = "菜",
+        options = listOf(
+            ExerciseOption(id = "u7_s5_p2_q2_o1", text = "masakan / sayur", imageRes = R.drawable.art_action_eat, isCorrect = true),
+            ExerciseOption(id = "u7_s5_p2_q2_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
+            ExerciseOption(id = "u7_s5_p2_q2_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
+            ExerciseOption(id = "u7_s5_p2_q2_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
+        ),
+        correctAnswer = "masakan / sayur"
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Pemesanan Makanan)
     Exercise(
         id = "u7_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
+        prompt = "Pasangkan kosakata Mandarin dengan artinya",
         matchPairs = listOf(
-            MatchPairItem("u7_s5_p2_m1", "想吃什么", "xiǎng chī shénme", "ingin makan apa"),
-            MatchPairItem("u7_s5_p2_m2", "想喝什么", "xiǎng hē shénme", "ingin minum apa"),
-            MatchPairItem("u7_s5_p2_m3", "吃米饭", "chī mǐfàn", "makan nasi"),
-            MatchPairItem("u7_s5_p2_m4", "吃面条儿", "chī miàntiáor", "makan mie")
+            MatchPair(id = "u7_s5_p2_mp1", left = "鸡蛋", leftPinyin = "jīdàn", right = "telur ayam"),
+            MatchPair(id = "u7_s5_p2_mp2", left = "菜", leftPinyin = "cài", right = "masakan / sayur"),
+            MatchPair(id = "u7_s5_p2_mp3", left = "吃", leftPinyin = "chī", right = "makan"),
+            MatchPair(id = "u7_s5_p2_mp4", left = "喝", leftPinyin = "hē", right = "minum")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (ingin makan -> xiǎngchī)
     Exercise(
         id = "u7_s5_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "ingin makan",
-        sentenceWithBlank = "想吃 (________)",
-        targetHanzi = "想吃",
-        targetPinyin = "xiǎngchī",
-        correctAnswer = "xiangchi",
-        keyboardKeys = listOf("x", "i", "a", "n", "g", "c", "h", "e", "o", "u", "b"),
-        audioToSpeak = "想吃"
+        prompt = "Ketik pinyin yang tepat",
+        hanziPrompt = "鸡蛋",
+        pinyinPrompt = "jīdàn",
+        audioText = "鸡蛋",
+        targetWord = "鸡蛋",
+        correctAnswer = "jidan",
+        keyboardKeys = listOf("j", "i", "d", "a", "n")
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u7_s5_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Saya ingin makan pangsit dan minum teh.",
-        targetHanzi = "我 想 吃 饺子， 喝 茶。",
-        targetPinyin = "Wǒ xiǎng chī jiǎozi, hē chá.",
-        wordChips = listOf("我:wǒ", "想:xiǎng", "吃:chī", "饺子，:jiǎozi,", "喝:hē", "茶。:chá.", "米饭:mǐfàn"),
-        correctAnswer = "我,想,吃,饺子，,喝,茶。",
-        illustrationRes = 0,
-        audioToSpeak = "我想吃饺子，喝茶。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        prompt = "Ketik pinyin yang tepat",
+        hanziPrompt = "菜",
+        pinyinPrompt = "cài",
+        audioText = "菜",
+        targetWord = "菜",
+        correctAnswer = "cai",
+        keyboardKeys = listOf("c", "a", "i")
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u7_s5_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "你 想 喝 什么？",
-        targetPinyin = "Nǐ xiǎng hē shénme?",
-        targetTranslation = "Kamu ingin minum apa?",
-        correctAnswer = "Nǐ xiǎng hē shénme?\n你 想 喝 什么？",
+        prompt = "Pilih terjemahan yang tepat",
+        hanziPrompt = "早饭 吃一 个煮 鸡蛋 很有 营养",
+        pinyinPrompt = "Zǎofàn chīyí gèzhǔ jīdàn hěnyǒu yíngyǎng",
+        audioText = "早饭吃一个煮鸡蛋很有营养。",
         options = listOf(
-            "Nǐ xiǎng hē shénme?\n你 想 喝 什么？",
-            "Nǐ xiǎng chī shénme?\n你 想 吃 什么？",
-            "Tā xiǎng hē shénme?\n他 想 喝 什么？"
+            ExerciseOption(id = "u7_s5_p2_q6_o1", text = "Sarapan sebutir telur rebus sangat bergizi.", isCorrect = true),
+            ExerciseOption(id = "u7_s5_p2_q6_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
+            ExerciseOption(id = "u7_s5_p2_q6_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
+            ExerciseOption(id = "u7_s5_p2_q6_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
         ),
-        audioToSpeak = "你想喝什么？"
+        correctAnswer = "Sarapan sebutir telur rebus sangat bergizi."
     ),
-
-    // 7. Soal 7: Pilihan Gambar (多少钱 -> berapa harganya)
     Exercise(
         id = "u7_s5_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "多少钱",
-        targetPinyin = "duōshao qián",
-        targetTranslation = "berapa harganya",
-        correctAnswer = "berapa harganya",
-        audioToSpeak = "多少钱",
-        pictureOptions = listOf(
-            PictureOption("u7_s5_p2_opt7_1", "berapa harganya", "", R.drawable.ic_price_tag, true),
-            PictureOption("u7_s5_p2_opt7_2", "berapa orang", "", R.drawable.art_two_friends, false),
-            PictureOption("u7_s5_p2_opt7_3", "jam berapa", "", R.drawable.art_time_clock, false),
-            PictureOption("u7_s5_p2_opt7_4", "kapan", "", R.drawable.ic_question_when, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        prompt = "Pilih terjemahan yang tepat",
+        hanziPrompt = "我很 喜欢吃 妈妈 做的 印尼 菜",
+        pinyinPrompt = "Wǒhěn xǐhuanchī māma zuòde Yìnní cài",
+        audioText = "我很喜欢吃妈妈做的印尼菜。",
+        options = listOf(
+            ExerciseOption(id = "u7_s5_p2_q7_o1", text = "Saya sangat suka makan masakan Indonesia buatan ibu.", isCorrect = true),
+            ExerciseOption(id = "u7_s5_p2_q7_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
+            ExerciseOption(id = "u7_s5_p2_q7_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
+            ExerciseOption(id = "u7_s5_p2_q7_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+        ),
+        correctAnswer = "Saya sangat suka makan masakan Indonesia buatan ibu."
     ),
-
-    // 8. Soal 8: Ketik Pinyin (berapa harga -> duōshao qián)
     Exercise(
         id = "u7_s5_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "berapa harganya",
-        sentenceWithBlank = "多少钱 (________)",
-        targetHanzi = "多少钱",
-        targetPinyin = "duōshaoqián",
-        correctAnswer = "duoshaoqian",
-        keyboardKeys = listOf("d", "u", "o", "s", "h", "a", "q", "i", "n", "e", "b"),
-        audioToSpeak = "多少钱"
+        type = ExerciseType.FILL_BLANK,
+        prompt = "Lengkapi terjemahan kalimat: \"Sarapan sebutir telur rebus sangat bergizi.\" (arti 鸡蛋 = ________)",
+        hanziPrompt = "早饭 吃一 个煮 鸡蛋 很有 营养",
+        pinyinPrompt = "Zǎofàn chīyí gèzhǔ jīdàn hěnyǒu yíngyǎng",
+        audioText = "早饭吃一个煮鸡蛋很有营养。",
+        options = listOf(
+            ExerciseOption(id = "u7_s5_p2_q8_o1", text = "telur ayam", isCorrect = true),
+            ExerciseOption(id = "u7_s5_p2_q8_o2", text = "makan", isCorrect = false),
+            ExerciseOption(id = "u7_s5_p2_q8_o3", text = "minum", isCorrect = false),
+            ExerciseOption(id = "u7_s5_p2_q8_o4", text = "air", isCorrect = false)
+        ),
+        correctAnswer = "telur ayam"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Mie ini berapa harganya?)
     Exercise(
         id = "u7_s5_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Mie ini berapa harganya?",
-        targetHanzi = "这个 面条儿 多少 钱？",
-        targetPinyin = "Zhège miàntiáor duōshao qián?",
-        wordChips = listOf("这个:zhège", "面条儿:miàntiáor", "多少:duōshao", "钱？:qián?", "米饭:mǐfàn"),
-        correctAnswer = "这个,面条儿,多少,钱？",
-        audioToSpeak = "这个面条儿多少钱？"
+        prompt = "Apa yang Anda dengar?",
+        hanziPrompt = "Sarapan sebutir telur rebus sangat bergizi.",
+        audioText = "早饭吃一个煮鸡蛋很有营养。",
+        wordChips = listOf(
+            WordChip(id = "u7_s5_p2_q9_c1", hanzi = "早饭", pinyin = "Zǎofàn"),
+            WordChip(id = "u7_s5_p2_q9_c2", hanzi = "吃一", pinyin = "chīyí"),
+            WordChip(id = "u7_s5_p2_q9_c3", hanzi = "个煮", pinyin = "gèzhǔ"),
+            WordChip(id = "u7_s5_p2_q9_c4", hanzi = "鸡蛋", pinyin = "jīdàn"),
+            WordChip(id = "u7_s5_p2_q9_c5", hanzi = "很有", pinyin = "hěnyǒu"),
+            WordChip(id = "u7_s5_p2_q9_c6", hanzi = "营养", pinyin = "yíngyǎng")
+        ),
+        correctOrder = listOf("早饭", "吃一", "个煮", "鸡蛋", "很有", "营养"),
+        correctAnswer = "早饭吃一个煮鸡蛋很有营养"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Pesan & Bayar)
     Exercise(
-        id = "u7_s5_p2_m10_1",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u7_s5_p2_m10_1", "多少钱", "duōshao qián", "berapa harganya"),
-            MatchPairItem("u7_s5_p2_m10_2", "二十块", "èrshí kuài", "dua puluh yuan"),
-            MatchPairItem("u7_s5_p2_m10_3", "想吃", "xiǎng chī", "ingin makan"),
-            MatchPairItem("u7_s5_p2_m10_4", "想喝", "xiǎng hē", "ingin minum")
-        )
+        id = "u7_s5_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        prompt = "Susun kalimat Mandarin yang tepat",
+        hanziPrompt = "Saya sangat suka makan masakan Indonesia buatan ibu.",
+        audioText = "我很喜欢吃妈妈做的印尼菜。",
+        wordChips = listOf(
+            WordChip(id = "u7_s5_p2_q10_c1", hanzi = "我很", pinyin = "Wǒhěn"),
+            WordChip(id = "u7_s5_p2_q10_c2", hanzi = "喜欢吃", pinyin = "xǐhuanchī"),
+            WordChip(id = "u7_s5_p2_q10_c3", hanzi = "妈妈", pinyin = "māma"),
+            WordChip(id = "u7_s5_p2_q10_c4", hanzi = "做的", pinyin = "zuòde"),
+            WordChip(id = "u7_s5_p2_q10_c5", hanzi = "印尼", pinyin = "Yìnní"),
+            WordChip(id = "u7_s5_p2_q10_c6", hanzi = "菜", pinyin = "cài")
+        ),
+        correctOrder = listOf("我很", "喜欢吃", "妈妈", "做的", "印尼", "菜"),
+        correctAnswer = "我很喜欢吃妈妈做的印尼菜"
     )
 )

@@ -4,302 +4,294 @@ import com.example.chineselearning.R
 import com.example.chineselearning.data.model.*
 
 /**
- * Bab 3 - Stage 5 (Latihan Komprehensif Bab 3)
- * Review terpadu 20 kosakata: Angka, Kuantitas, Penggolong 个, Uang (块/元), dan Umur (岁/几岁/多大).
+ * Bab 3 - Stage 5: Ratusan & Ribuan
+ * Kosakata: 百 (bǎi), 千 (qiān)
  */
 
 val bab3Stage5Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (两块钱 -> dua yuan uang)
     Exercise(
         id = "u3_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "两 块 钱",
-        targetPinyin = "liǎng kuài qián",
-        targetTranslation = "dua yuan uang",
-        correctAnswer = "dua yuan uang",
-        audioToSpeak = "两块钱",
-        pictureOptions = listOf(
-            PictureOption("u3_s5_p1_opt1", "dua yuan uang", "", R.drawable.ic_two_yuan, true),
-            PictureOption("u3_s5_p1_opt2", "dua orang", "", R.drawable.art_two_friends, false),
-            PictureOption("u3_s5_p1_opt3", "dua tahun", "", R.drawable.ic_cake_two_candles, false),
-            PictureOption("u3_s5_p1_opt4", "dua buku", "", R.drawable.ic_two_books, false)
-        )
+        prompt = "Pilih gambar yang tepat untuk arti kata ini",
+        hanziPrompt = "百",
+        pinyinPrompt = "bǎi",
+        audioText = "百",
+        options = listOf(
+            ExerciseOption(id = "u3_s5_p1_q1_o1", text = "ratus", imageRes = R.drawable.art_cal_week_cycle, isCorrect = true),
+            ExerciseOption(id = "u3_s5_p1_q1_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
+            ExerciseOption(id = "u3_s5_p1_q1_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
+            ExerciseOption(id = "u3_s5_p1_q1_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
+        ),
+        correctAnswer = "ratus"
     ),
-
-    // 2. Soal 2: Susun Kalimat (我有三个中国朋友。 -> Saya punya tiga teman Tiongkok.)
     Exercise(
         id = "u3_s5_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Saya punya tiga teman Tiongkok.",
-        targetHanzi = "我 有 三 个 中国 朋友。",
-        targetPinyin = "Wǒ yǒu sān gè Zhōngguó péngyou.",
-        wordChips = listOf("我:wǒ", "有:yǒu", "三:sān", "个:gè", "中国:Zhōngguó", "朋友:péngyou", "五:wǔ", "老师:lǎoshī"),
-        correctAnswer = "我,有,三,个,中国,朋友",
-        audioToSpeak = "我有三个中国朋友。"
+        type = ExerciseType.PICTURE_CHOICE,
+        prompt = "Pilih gambar yang tepat untuk arti kata ini",
+        hanziPrompt = "千",
+        pinyinPrompt = "qiān",
+        audioText = "千",
+        options = listOf(
+            ExerciseOption(id = "u3_s5_p1_q2_o1", text = "ribu", imageRes = R.drawable.art_fam_grandmother, isCorrect = true),
+            ExerciseOption(id = "u3_s5_p1_q2_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
+            ExerciseOption(id = "u3_s5_p1_q2_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
+            ExerciseOption(id = "u3_s5_p1_q2_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
+        ),
+        correctAnswer = "ribu"
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Review Angka & Kuantitas)
     Exercise(
         id = "u3_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
+        prompt = "Pasangkan kosakata Mandarin dengan artinya",
         matchPairs = listOf(
-            MatchPairItem("u3_s5_p1_m1", "一千", "yìqiān", "seribu"),
-            MatchPairItem("u3_s5_p1_m2", "两百", "liǎngbǎi", "dua ratus"),
-            MatchPairItem("u3_s5_p1_m3", "五十", "wǔshí", "lima puluh"),
-            MatchPairItem("u3_s5_p1_m4", "多少钱", "duōshao qián", "berapa harganya")
+            MatchPair(id = "u3_s5_p1_mp1", left = "百", leftPinyin = "bǎi", right = "ratus"),
+            MatchPair(id = "u3_s5_p1_mp2", left = "千", leftPinyin = "qiān", right = "ribu"),
+            MatchPair(id = "u3_s5_p1_mp3", left = "一", leftPinyin = "yī", right = "satu"),
+            MatchPair(id = "u3_s5_p1_mp4", left = "二", leftPinyin = "èr", right = "dua")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (dua orang -> liǎnggè)
     Exercise(
         id = "u3_s5_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "dua orang",
-        sentenceWithBlank = "两个人 (________)",
-        targetHanzi = "两 个 人",
-        targetPinyin = "liǎng gè rén",
-        correctAnswer = "liangge",
-        keyboardKeys = listOf("l", "i", "a", "n", "g", "e", "r", "s"),
-        audioToSpeak = "两个人"
+        prompt = "Ketik pinyin yang tepat",
+        hanziPrompt = "百",
+        pinyinPrompt = "bǎi",
+        audioText = "百",
+        targetWord = "百",
+        correctAnswer = "bai",
+        keyboardKeys = listOf("b", "a", "i")
     ),
-
-    // 5. Soal 5: Pilihan Terjemahan (Ini lima puluh yuan)
     Exercise(
         id = "u3_s5_p1_q5",
-        type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetTranslation = "Ini lima puluh yuan",
-        options = listOf(
-            "Zhège wǔshí kuài\n这个 五十 块。",
-            "Zhège shí kuài\n这个 十 块。",
-            "Nàge wǔshí kuài\n那个 五十 块。",
-            "Zhège wǔ kuài\n这个 五 块。"
-        ),
-        correctAnswer = "Zhège wǔshí kuài\n这个 五十 块。",
-        audioToSpeak = "这个五十块。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        prompt = "Ketik pinyin yang tepat",
+        hanziPrompt = "千",
+        pinyinPrompt = "qiān",
+        audioText = "千",
+        targetWord = "千",
+        correctAnswer = "qian",
+        keyboardKeys = listOf("q", "i", "a", "n")
     ),
-
-    // 6. Soal 6: Apa yang Anda dengar? (他有两个老师。 -> Dia punya dua orang guru.)
     Exercise(
         id = "u3_s5_p1_q6",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        isImmersiveSpeaker = true,
-        illustrationRes = 0,
-        targetHanzi = "他 有 两 个 老师。",
-        targetPinyin = "Tā yǒu liǎng gè lǎoshī.",
-        targetTranslation = "Dia punya dua orang guru.",
-        wordChips = listOf("他:tā", "有:yǒu", "两:liǎng", "个:gè", "老师:lǎoshī", "三:sān", "朋友:péngyou"),
-        correctAnswer = "他,有,两,个,老师",
-        audioToSpeak = "他有两个老师。"
+        type = ExerciseType.SENTENCE_CHOICE,
+        prompt = "Pilih terjemahan yang tepat",
+        hanziPrompt = "这 件 一 百 块",
+        pinyinPrompt = "Zhè jiàn yì bǎi kuài",
+        audioText = "这件一百块。",
+        options = listOf(
+            ExerciseOption(id = "u3_s5_p1_q6_o1", text = "Baju ini seratus yuan.", isCorrect = true),
+            ExerciseOption(id = "u3_s5_p1_q6_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
+            ExerciseOption(id = "u3_s5_p1_q6_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
+            ExerciseOption(id = "u3_s5_p1_q6_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+        ),
+        correctAnswer = "Baju ini seratus yuan."
     ),
-
-    // 7. Soal 7: Pilihan Terjemahan (Berapa umur dokter Wang?)
     Exercise(
         id = "u3_s5_p1_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetTranslation = "Berapa umur dokter Wang?",
+        prompt = "Pilih terjemahan yang tepat",
+        hanziPrompt = "这 台 电脑 三 千",
+        pinyinPrompt = "Zhè tái diànnǎo sān qiān",
+        audioText = "这台电脑三千。",
         options = listOf(
-            "Wáng yīshēng duō dà\n王 医生 多 大？",
-            "Wáng lǎoshī jǐ suì\n王 老师 几 岁？",
-            "Wáng yīshēng jǐ gè\n王 医生 几 个？",
-            "Shéi shì Wáng yīshēng\n谁 是 王 医生？"
+            ExerciseOption(id = "u3_s5_p1_q7_o1", text = "Komputer ini tiga ribu.", isCorrect = true),
+            ExerciseOption(id = "u3_s5_p1_q7_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
+            ExerciseOption(id = "u3_s5_p1_q7_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
+            ExerciseOption(id = "u3_s5_p1_q7_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
         ),
-        correctAnswer = "Wáng yīshēng duō dà\n王 医生 多 大？",
-        audioToSpeak = "王医生多大？"
+        correctAnswer = "Komputer ini tiga ribu."
     ),
-
-    // 8. Soal 8: Susun Kalimat (这个苹果五块钱。 -> Apel ini lima yuan uang.)
     Exercise(
         id = "u3_s5_p1_q8",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Apel ini lima yuan uang.",
-        targetHanzi = "这个 苹果 五 块 钱。",
-        targetPinyin = "Zhège píngguǒ wǔ kuài qián.",
-        wordChips = listOf("这个:zhège", "苹果:píngguǒ", "五:wǔ", "块:kuài", "钱:qián", "十:shí", "那个:nàge"),
-        correctAnswer = "这个,苹果,五,块,钱",
-        audioToSpeak = "这个苹果五块钱。"
+        type = ExerciseType.FILL_BLANK,
+        prompt = "Lengkapi terjemahan kalimat: \"Baju ini seratus yuan.\" (arti 百 = ________)",
+        hanziPrompt = "这 件 一 百 块",
+        pinyinPrompt = "Zhè jiàn yì bǎi kuài",
+        audioText = "这件一百块。",
+        options = listOf(
+            ExerciseOption(id = "u3_s5_p1_q8_o1", text = "ratus", isCorrect = true),
+            ExerciseOption(id = "u3_s5_p1_q8_o2", text = "satu", isCorrect = false),
+            ExerciseOption(id = "u3_s5_p1_q8_o3", text = "dua", isCorrect = false),
+            ExerciseOption(id = "u3_s5_p1_q8_o4", text = "tiga", isCorrect = false)
+        ),
+        correctAnswer = "ratus"
     ),
-
-    // 9. Soal 9: Apa yang Anda dengar? (我有十个同学。 -> Saya punya sepuluh orang teman sekolah.)
     Exercise(
         id = "u3_s5_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        isImmersiveSpeaker = true,
-        illustrationRes = 0,
-        targetHanzi = "我 有 十 个 同学。",
-        targetPinyin = "Wǒ yǒu shí gè tóngxué.",
-        targetTranslation = "Saya punya sepuluh orang teman sekolah.",
-        wordChips = listOf("我:wǒ", "有:yǒu", "十:shí", "个:gè", "同学:tóngxué", "朋友:péngyou", "八:bā"),
-        correctAnswer = "我,有,十,个,同学",
-        audioToSpeak = "我有十个同学。"
+        prompt = "Apa yang Anda dengar?",
+        hanziPrompt = "Baju ini seratus yuan.",
+        audioText = "这件一百块。",
+        wordChips = listOf(
+            WordChip(id = "u3_s5_p1_q9_c1", hanzi = "这", pinyin = "Zhè"),
+            WordChip(id = "u3_s5_p1_q9_c2", hanzi = "件", pinyin = "jiàn"),
+            WordChip(id = "u3_s5_p1_q9_c3", hanzi = "一", pinyin = "yì"),
+            WordChip(id = "u3_s5_p1_q9_c4", hanzi = "百", pinyin = "bǎi"),
+            WordChip(id = "u3_s5_p1_q9_c5", hanzi = "块", pinyin = "kuài")
+        ),
+        correctOrder = listOf("这", "件", "一", "百", "块"),
+        correctAnswer = "这件一百块"
     ),
-
-    // 10. Soal 10: Susun Kalimat (学校里有一百个学生。 -> Di dalam sekolah ada seratus orang murid.)
     Exercise(
         id = "u3_s5_p1_q10",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Di dalam sekolah ada seratus orang murid.",
-        targetHanzi = "学校 里 有 一百 个 学生。",
-        targetPinyin = "Xuéxiào lǐ yǒu yìbǎi gè xuéshēng.",
-        wordChips = listOf("学校:xuéxiào", "里:lǐ", "有:yǒu", "一百:yìbǎi", "个:gè", "学生:xuéshēng", "老师:lǎoshī"),
-        correctAnswer = "学校,里,有,一百,个,学生",
-        audioToSpeak = "学校里有一百个学生。"
+        prompt = "Susun kalimat Mandarin yang tepat",
+        hanziPrompt = "Komputer ini tiga ribu.",
+        audioText = "这台电脑三千。",
+        wordChips = listOf(
+            WordChip(id = "u3_s5_p1_q10_c1", hanzi = "这", pinyin = "Zhè"),
+            WordChip(id = "u3_s5_p1_q10_c2", hanzi = "台", pinyin = "tái"),
+            WordChip(id = "u3_s5_p1_q10_c3", hanzi = "电脑", pinyin = "diànnǎo"),
+            WordChip(id = "u3_s5_p1_q10_c4", hanzi = "三", pinyin = "sān"),
+            WordChip(id = "u3_s5_p1_q10_c5", hanzi = "千", pinyin = "qiān")
+        ),
+        correctOrder = listOf("这", "台", "电脑", "三", "千"),
+        correctAnswer = "这台电脑三千"
     )
 )
 
 val bab3Stage5Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Terjemahan (Sembilan orang teman)
     Exercise(
         id = "u3_s5_p2_q1",
-        type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetTranslation = "Sembilan orang teman",
+        type = ExerciseType.PICTURE_CHOICE,
+        prompt = "Pilih gambar yang tepat untuk arti kata ini",
+        hanziPrompt = "百",
+        pinyinPrompt = "bǎi",
+        audioText = "百",
         options = listOf(
-            "Jiǔ gè péngyou\n九 个 朋友",
-            "Bā gè péngyou\n八 个 朋友",
-            "Shí gè péngyou\n十 个 朋友",
-            "Qī gè tóngxué\n七 个 同学"
+            ExerciseOption(id = "u3_s5_p2_q1_o1", text = "ratus", imageRes = R.drawable.art_edu_study, isCorrect = true),
+            ExerciseOption(id = "u3_s5_p2_q1_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
+            ExerciseOption(id = "u3_s5_p2_q1_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
+            ExerciseOption(id = "u3_s5_p2_q1_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
         ),
-        correctAnswer = "Jiǔ gè péngyou\n九 个 朋友",
-        audioToSpeak = "九个朋友"
+        correctAnswer = "ratus"
     ),
-
-    // 2. Soal 2: Apa yang Anda dengar? (你有几个苹果？ -> Kamu punya berapa buah apel?)
     Exercise(
         id = "u3_s5_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        isImmersiveSpeaker = true,
-        illustrationRes = 0,
-        targetHanzi = "你 有 几 个 苹果？",
-        targetPinyin = "Nǐ yǒu jǐ gè píngguǒ?",
-        targetTranslation = "Kamu punya berapa buah apel?",
-        wordChips = listOf("你:nǐ", "有:yǒu", "几:jǐ", "个:gè", "苹果:píngguǒ", "多少:duōshao", "钱:qián"),
-        correctAnswer = "你,有,几,个,苹果",
-        audioToSpeak = "你有几个苹果？"
+        type = ExerciseType.PICTURE_CHOICE,
+        prompt = "Pilih gambar yang tepat untuk arti kata ini",
+        hanziPrompt = "千",
+        pinyinPrompt = "qiān",
+        audioText = "千",
+        options = listOf(
+            ExerciseOption(id = "u3_s5_p2_q2_o1", text = "ribu", imageRes = R.drawable.art_fam_grandmother, isCorrect = true),
+            ExerciseOption(id = "u3_s5_p2_q2_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
+            ExerciseOption(id = "u3_s5_p2_q2_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
+            ExerciseOption(id = "u3_s5_p2_q2_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
+        ),
+        correctAnswer = "ribu"
     ),
-
-    // 3. Soal 3: Susun Kalimat (我有两千块钱。 -> Saya punya dua ribu yuan uang.)
     Exercise(
         id = "u3_s5_p2_q3",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Saya punya dua ribu yuan uang.",
-        targetHanzi = "我 有 两千 块 钱。",
-        targetPinyin = "Wǒ yǒu liǎngqiān kuài qián.",
-        wordChips = listOf("我:wǒ", "有:yǒu", "两千:liǎngqiān", "块:kuài", "钱:qián", "一千:yìqiān", "元:yuán"),
-        correctAnswer = "我,有,两千,块,钱",
-        audioToSpeak = "我有两千块钱。"
-    ),
-
-    // 4. Soal 4: Ketuk Pasangan yang Sesuai (Review Komprehensif)
-    Exercise(
-        id = "u3_s5_p2_q4",
         type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
+        prompt = "Pasangkan kosakata Mandarin dengan artinya",
         matchPairs = listOf(
-            MatchPairItem("u3_s5_p2_m1", "零", "líng", "nol"),
-            MatchPairItem("u3_s5_p2_m2", "几", "jǐ", "berapa"),
-            MatchPairItem("u3_s5_p2_m3", "块", "kuài", "yuan (lisan)"),
-            MatchPairItem("u3_s5_p2_m4", "岁", "suì", "tahun (umur)")
+            MatchPair(id = "u3_s5_p2_mp1", left = "百", leftPinyin = "bǎi", right = "ratus"),
+            MatchPair(id = "u3_s5_p2_mp2", left = "千", leftPinyin = "qiān", right = "ribu"),
+            MatchPair(id = "u3_s5_p2_mp3", left = "一", leftPinyin = "yī", right = "satu"),
+            MatchPair(id = "u3_s5_p2_mp4", left = "二", leftPinyin = "èr", right = "dua")
         )
     ),
-
-    // 5. Soal 5: Apa yang Anda dengar? (那个八十块。 -> Yang itu delapan puluh yuan.)
+    Exercise(
+        id = "u3_s5_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        prompt = "Ketik pinyin yang tepat",
+        hanziPrompt = "百",
+        pinyinPrompt = "bǎi",
+        audioText = "百",
+        targetWord = "百",
+        correctAnswer = "bai",
+        keyboardKeys = listOf("b", "a", "i")
+    ),
     Exercise(
         id = "u3_s5_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        isImmersiveSpeaker = true,
-        illustrationRes = 0,
-        targetHanzi = "那个 八十 块。",
-        targetPinyin = "Nàge bāshí kuài.",
-        targetTranslation = "Yang itu delapan puluh yuan.",
-        wordChips = listOf("那个:nàge", "八十:bāshí", "块:kuài", "这个:zhège", "五十:wǔshí", "元:yuán"),
-        correctAnswer = "那个,八十,块",
-        audioToSpeak = "那个八十块。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        prompt = "Ketik pinyin yang tepat",
+        hanziPrompt = "千",
+        pinyinPrompt = "qiān",
+        audioText = "千",
+        targetWord = "千",
+        correctAnswer = "qian",
+        keyboardKeys = listOf("q", "i", "a", "n")
     ),
-
-    // 6. Soal 6: Susun Kalimat (王飞今年二十岁。 -> Wang Fei tahun ini berumur dua puluh tahun.)
     Exercise(
         id = "u3_s5_p2_q6",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Wang Fei tahun ini berumur dua puluh tahun.",
-        targetHanzi = "王飞 今年 二十 岁。",
-        targetPinyin = "WángFēi jīnnián èrshí suì.",
-        wordChips = listOf("王飞:WángFēi", "今年:jīnnián", "二十:èrshí", "岁:suì", "三十:sānshí", "是:shì"),
-        correctAnswer = "王飞,今年,二十,岁",
-        audioToSpeak = "王飞今年二十岁。"
+        type = ExerciseType.SENTENCE_CHOICE,
+        prompt = "Pilih terjemahan yang tepat",
+        hanziPrompt = "这双 运动鞋 只卖 两 百 块",
+        pinyinPrompt = "Zhèshuāng yùndòngxié zhǐmài liǎng bǎi kuài",
+        audioText = "这双运动鞋只卖两百块。",
+        options = listOf(
+            ExerciseOption(id = "u3_s5_p2_q6_o1", text = "Sepatu olahraga ini hanya dijual dua ratus yuan.", isCorrect = true),
+            ExerciseOption(id = "u3_s5_p2_q6_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
+            ExerciseOption(id = "u3_s5_p2_q6_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
+            ExerciseOption(id = "u3_s5_p2_q6_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+        ),
+        correctAnswer = "Sepatu olahraga ini hanya dijual dua ratus yuan."
     ),
-
-    // 7. Soal 7: Pilihan Terjemahan (Kamu mau berapa buah?)
     Exercise(
         id = "u3_s5_p2_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetTranslation = "Kamu mau berapa buah?",
+        prompt = "Pilih terjemahan yang tepat",
+        hanziPrompt = "我们 学校 有两 千 名 学生",
+        pinyinPrompt = "Wǒmen xuéxiào yǒuliǎng qiān míng xuéshēng",
+        audioText = "我们学校有两千名学生。",
         options = listOf(
-            "Nǐ yào jǐ gè\n你 要 几 个？",
-            "Nǐ yǒu jǐ gè\n你 有 几 个？",
-            "Zhège duōshao qián\n这个 多少 钱？",
-            "Nǐ jǐ suì\n你 几 岁？"
+            ExerciseOption(id = "u3_s5_p2_q7_o1", text = "Sekolah kami memiliki dua ribu siswa.", isCorrect = true),
+            ExerciseOption(id = "u3_s5_p2_q7_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
+            ExerciseOption(id = "u3_s5_p2_q7_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
+            ExerciseOption(id = "u3_s5_p2_q7_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
         ),
-        correctAnswer = "Nǐ yào jǐ gè\n你 要 几 个？",
-        audioToSpeak = "你要几个？"
+        correctAnswer = "Sekolah kami memiliki dua ribu siswa."
     ),
-
-    // 8. Soal 8: Ketik Pinyin (tiga orang -> sāngè)
     Exercise(
         id = "u3_s5_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "tiga orang",
-        sentenceWithBlank = "三个人 (________)",
-        targetHanzi = "三 个 人",
-        targetPinyin = "sān gè rén",
-        correctAnswer = "sange",
-        keyboardKeys = listOf("s", "a", "n", "g", "e", "l", "i", "u"),
-        audioToSpeak = "三个人"
+        type = ExerciseType.FILL_BLANK,
+        prompt = "Lengkapi terjemahan kalimat: \"Sepatu olahraga ini hanya dijual dua ratus yuan.\" (arti 百 = ________)",
+        hanziPrompt = "这双 运动鞋 只卖 两 百 块",
+        pinyinPrompt = "Zhèshuāng yùndòngxié zhǐmài liǎng bǎi kuài",
+        audioText = "这双运动鞋只卖两百块。",
+        options = listOf(
+            ExerciseOption(id = "u3_s5_p2_q8_o1", text = "ratus", isCorrect = true),
+            ExerciseOption(id = "u3_s5_p2_q8_o2", text = "satu", isCorrect = false),
+            ExerciseOption(id = "u3_s5_p2_q8_o3", text = "dua", isCorrect = false),
+            ExerciseOption(id = "u3_s5_p2_q8_o4", text = "tiga", isCorrect = false)
+        ),
+        correctAnswer = "ratus"
     ),
-
-    // 9. Soal 9: Susun Kalimat (这个多少钱？ -> Ini berapa harganya?)
     Exercise(
         id = "u3_s5_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Ini berapa harganya?",
-        targetHanzi = "这个 多少 钱？",
-        targetPinyin = "Zhège duōshao qián?",
-        wordChips = listOf("这个:zhège", "多少:duōshao", "钱:qián", "那个:nàge", "块:kuài"),
-        correctAnswer = "这个,多少,钱",
-        audioToSpeak = "这个多少钱？"
+        prompt = "Apa yang Anda dengar?",
+        hanziPrompt = "Sepatu olahraga ini hanya dijual dua ratus yuan.",
+        audioText = "这双运动鞋只卖两百块。",
+        wordChips = listOf(
+            WordChip(id = "u3_s5_p2_q9_c1", hanzi = "这双", pinyin = "Zhèshuāng"),
+            WordChip(id = "u3_s5_p2_q9_c2", hanzi = "运动鞋", pinyin = "yùndòngxié"),
+            WordChip(id = "u3_s5_p2_q9_c3", hanzi = "只卖", pinyin = "zhǐmài"),
+            WordChip(id = "u3_s5_p2_q9_c4", hanzi = "两", pinyin = "liǎng"),
+            WordChip(id = "u3_s5_p2_q9_c5", hanzi = "百", pinyin = "bǎi"),
+            WordChip(id = "u3_s5_p2_q9_c6", hanzi = "块", pinyin = "kuài")
+        ),
+        correctOrder = listOf("这双", "运动鞋", "只卖", "两", "百", "块"),
+        correctAnswer = "这双运动鞋只卖两百块"
     ),
-
-    // 10. Soal 10: Pilihan Terjemahan (Delapan ratus yuan)
     Exercise(
         id = "u3_s5_p2_q10",
-        type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetTranslation = "Delapan ratus yuan",
-        options = listOf(
-            "Bābǎi yuán\n八百 元。",
-            "Jiǔbǎi yuán\n九百 元。",
-            "Bāshí yuán\n八十 元。",
-            "Liǎngbǎi yuán\n两百 元。"
+        type = ExerciseType.SENTENCE_BUILDER,
+        prompt = "Susun kalimat Mandarin yang tepat",
+        hanziPrompt = "Sekolah kami memiliki dua ribu siswa.",
+        audioText = "我们学校有两千名学生。",
+        wordChips = listOf(
+            WordChip(id = "u3_s5_p2_q10_c1", hanzi = "我们", pinyin = "Wǒmen"),
+            WordChip(id = "u3_s5_p2_q10_c2", hanzi = "学校", pinyin = "xuéxiào"),
+            WordChip(id = "u3_s5_p2_q10_c3", hanzi = "有两", pinyin = "yǒuliǎng"),
+            WordChip(id = "u3_s5_p2_q10_c4", hanzi = "千", pinyin = "qiān"),
+            WordChip(id = "u3_s5_p2_q10_c5", hanzi = "名", pinyin = "míng"),
+            WordChip(id = "u3_s5_p2_q10_c6", hanzi = "学生", pinyin = "xuéshēng")
         ),
-        correctAnswer = "Bābǎi yuán\n八百 元。",
-        audioToSpeak = "八百元。"
+        correctOrder = listOf("我们", "学校", "有两", "千", "名", "学生"),
+        correctAnswer = "我们学校有两千名学生"
     )
 )

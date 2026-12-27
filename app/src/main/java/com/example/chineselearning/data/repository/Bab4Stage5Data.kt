@@ -1,309 +1,296 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 4 - Stage 5: Sekarang, Jam & Menit
+ * Kosakata: 现在 (xiànzài), 点 (diǎn), 分 (fēn)
+ */
 
 val bab4Stage5Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (明天见 -> sampai jumpa besok)
     Exercise(
         id = "u4_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "明天 见",
-        targetPinyin = "míngtiān jiàn",
-        targetTranslation = "sampai jumpa besok",
-        correctAnswer = "sampai jumpa besok",
-        audioToSpeak = "明天见",
-        pictureOptions = listOf(
-            PictureOption("u4_s5_p1_opt1", "sampai jumpa besok", "", R.drawable.ic_hand_wave, true),
-            PictureOption("u4_s5_p1_opt2", "terima kasih", "", R.drawable.ic_handshake, false),
-            PictureOption("u4_s5_p1_opt3", "besok", "", R.drawable.ic_cal_tomorrow, false),
-            PictureOption("u4_s5_p1_opt4", "hari ini", "", R.drawable.art_cal_today, false)
-        )
+        prompt = "Pilih gambar yang tepat untuk arti kata ini",
+        hanziPrompt = "现在",
+        pinyinPrompt = "xiànzài",
+        audioText = "现在",
+        options = listOf(
+            ExerciseOption(id = "u4_s5_p1_q1_o1", text = "sekarang", imageRes = R.drawable.art_time_clock, isCorrect = true),
+            ExerciseOption(id = "u4_s5_p1_q1_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
+            ExerciseOption(id = "u4_s5_p1_q1_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
+            ExerciseOption(id = "u4_s5_p1_q1_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
+        ),
+        correctAnswer = "sekarang"
     ),
-
-    // 2. Soal 2: Susun Kalimat (Besok jam tiga sore kita bertemu.)
     Exercise(
         id = "u4_s5_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Besok jam tiga kita bertemu.",
-        targetHanzi = "明天 三 点 见。",
-        targetPinyin = "Míngtiān sān diǎn jiàn.",
-        wordChips = listOf("明天:míngtiān", "三:sān", "点:diǎn", "见:jiàn", "今天:jīntiān", "四:sì"),
-        correctAnswer = "明天,三,点,见",
-        audioToSpeak = "明天三点见。"
+        type = ExerciseType.PICTURE_CHOICE,
+        prompt = "Pilih gambar yang tepat untuk arti kata ini",
+        hanziPrompt = "点",
+        pinyinPrompt = "diǎn",
+        audioText = "点",
+        options = listOf(
+            ExerciseOption(id = "u4_s5_p1_q2_o1", text = "jam / pukul", imageRes = R.drawable.art_time_clock, isCorrect = true),
+            ExerciseOption(id = "u4_s5_p1_q2_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
+            ExerciseOption(id = "u4_s5_p1_q2_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
+            ExerciseOption(id = "u4_s5_p1_q2_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
+        ),
+        correctAnswer = "jam / pukul"
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Jadwal & Janji Temu)
     Exercise(
         id = "u4_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
+        prompt = "Pasangkan kosakata Mandarin dengan artinya",
         matchPairs = listOf(
-            MatchPairItem("u4_s5_p1_m1", "明天见", "míngtiān jiàn", "sampai jumpa besok"),
-            MatchPairItem("u4_s5_p1_m2", "星期一见", "xīngqīyī jiàn", "sampai jumpa hari senin"),
-            MatchPairItem("u4_s5_p1_m3", "八点见", "bā diǎn jiàn", "sampai jumpa jam delapan"),
-            MatchPairItem("u4_s5_p1_m4", "再见", "zàijiàn", "sampai jumpa")
+            MatchPair(id = "u4_s5_p1_mp1", left = "现在", leftPinyin = "xiànzài", right = "sekarang"),
+            MatchPair(id = "u4_s5_p1_mp2", left = "点", leftPinyin = "diǎn", right = "jam / pukul"),
+            MatchPair(id = "u4_s5_p1_mp3", left = "今天", leftPinyin = "jīntiān", right = "hari ini"),
+            MatchPair(id = "u4_s5_p1_mp4", left = "明天", leftPinyin = "míngtiān", right = "besok")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (bertemu / melihat -> jiàn)
     Exercise(
         id = "u4_s5_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "bertemu / melihat",
-        sentenceWithBlank = "见 (________)",
-        targetHanzi = "见",
-        targetPinyin = "jiàn",
-        correctAnswer = "jian",
-        keyboardKeys = listOf("j", "i", "a", "n", "e", "o", "u", "b", "d", "g", "h"),
-        audioToSpeak = "见"
+        prompt = "Ketik pinyin yang tepat",
+        hanziPrompt = "现在",
+        pinyinPrompt = "xiànzài",
+        audioText = "现在",
+        targetWord = "现在",
+        correctAnswer = "xianzai",
+        keyboardKeys = listOf("x", "i", "a", "n", "z", "a", "i")
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u4_s5_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Hari ini jam lima sore bertemu.",
-        targetHanzi = "今天 五 点 见。",
-        targetPinyin = "Jīntiān wǔ diǎn jiàn.",
-        wordChips = listOf("今天:jīntiān", "五:wǔ", "点:diǎn", "见:jiàn", "昨天:zuótiān", "六:liù"),
-        correctAnswer = "今天,五,点,见",
-        illustrationRes = 0,
-        audioToSpeak = "今天五点见。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        prompt = "Ketik pinyin yang tepat",
+        hanziPrompt = "点",
+        pinyinPrompt = "diǎn",
+        audioText = "点",
+        targetWord = "点",
+        correctAnswer = "dian",
+        keyboardKeys = listOf("d", "i", "a", "n")
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u4_s5_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "星期三 下午 见。",
-        targetPinyin = "Xīngqīsān xiàwǔ jiàn.",
-        targetTranslation = "Sampai jumpa Rabu sore.",
-        correctAnswer = "Xīngqīsān xiàwǔ jiàn.\n星期三 下午 见。",
+        prompt = "Pilih terjemahan yang tepat",
+        hanziPrompt = "现在 几 点 了",
+        pinyinPrompt = "Xiànzài jǐ diǎn le",
+        audioText = "现在几点了。",
         options = listOf(
-            "Xīngqīsān xiàwǔ jiàn.\n星期三 下午 见。",
-            "Xīngqīsān shàngwǔ jiàn.\n星期三 上午 见。",
-            "Xīngqīsì xiàwǔ jiàn.\n星期四 下午 见。"
+            ExerciseOption(id = "u4_s5_p1_q6_o1", text = "Sekarang pukul berapa?", isCorrect = true),
+            ExerciseOption(id = "u4_s5_p1_q6_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
+            ExerciseOption(id = "u4_s5_p1_q6_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
+            ExerciseOption(id = "u4_s5_p1_q6_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
         ),
-        audioToSpeak = "星期三下午见。"
+        correctAnswer = "Sekarang pukul berapa?"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (星期日见 -> sampai jumpa hari minggu)
     Exercise(
         id = "u4_s5_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "星期日 见",
-        targetPinyin = "xīngqīrì jiàn",
-        targetTranslation = "sampai jumpa hari Minggu",
-        correctAnswer = "sampai jumpa hari Minggu",
-        audioToSpeak = "星期日见",
-        pictureOptions = listOf(
-            PictureOption("u4_s5_p1_opt7_1", "sampai jumpa hari Minggu", "", R.drawable.ic_cal_sunday, true),
-            PictureOption("u4_s5_p1_opt7_2", "hari ini", "", R.drawable.art_cal_today, false),
-            PictureOption("u4_s5_p1_opt7_3", "belajar", "", R.drawable.art_edu_book_chinese, false),
-            PictureOption("u4_s5_p1_opt7_4", "kemarin", "", R.drawable.ic_cal_yesterday, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        prompt = "Pilih terjemahan yang tepat",
+        hanziPrompt = "现在 八 点 十 分",
+        pinyinPrompt = "Xiànzài bā diǎn shí fēn",
+        audioText = "现在八点十分。",
+        options = listOf(
+            ExerciseOption(id = "u4_s5_p1_q7_o1", text = "Sekarang pukul delapan lewat sepuluh.", isCorrect = true),
+            ExerciseOption(id = "u4_s5_p1_q7_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
+            ExerciseOption(id = "u4_s5_p1_q7_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
+            ExerciseOption(id = "u4_s5_p1_q7_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+        ),
+        correctAnswer = "Sekarang pukul delapan lewat sepuluh."
     ),
-
-    // 8. Soal 8: Ketik Pinyin (sampai jumpa besok -> míngtiān jiàn)
     Exercise(
         id = "u4_s5_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "sampai jumpa besok",
-        sentenceWithBlank = "明天见 (________)",
-        targetHanzi = "明天 见",
-        targetPinyin = "míngtiān jiàn",
-        correctAnswer = "mingtianjian",
-        keyboardKeys = listOf("m", "i", "n", "g", "t", "a", "j", "e", "o", "u", "b"),
-        audioToSpeak = "明天见"
+        type = ExerciseType.FILL_BLANK,
+        prompt = "Lengkapi terjemahan kalimat: \"Sekarang pukul berapa?\" (arti 现在 = ________)",
+        hanziPrompt = "现在 几 点 了",
+        pinyinPrompt = "Xiànzài jǐ diǎn le",
+        audioText = "现在几点了。",
+        options = listOf(
+            ExerciseOption(id = "u4_s5_p1_q8_o1", text = "sekarang", isCorrect = true),
+            ExerciseOption(id = "u4_s5_p1_q8_o2", text = "hari ini", isCorrect = false),
+            ExerciseOption(id = "u4_s5_p1_q8_o3", text = "besok", isCorrect = false),
+            ExerciseOption(id = "u4_s5_p1_q8_o4", text = "kemarin", isCorrect = false)
+        ),
+        correctAnswer = "sekarang"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Sampai jumpa jam dua.)
     Exercise(
         id = "u4_s5_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Sampai jumpa jam dua.",
-        targetHanzi = "两 点 见。",
-        targetPinyin = "Liǎng diǎn jiàn.",
-        wordChips = listOf("两:liǎng", "点:diǎn", "见:jiàn", "二:èr", "半:bàn", "去:qù"),
-        correctAnswer = "两,点,见",
-        audioToSpeak = "两点见。"
+        prompt = "Apa yang Anda dengar?",
+        hanziPrompt = "Sekarang pukul berapa?",
+        audioText = "现在几点了。",
+        wordChips = listOf(
+            WordChip(id = "u4_s5_p1_q9_c1", hanzi = "现在", pinyin = "Xiànzài"),
+            WordChip(id = "u4_s5_p1_q9_c2", hanzi = "几", pinyin = "jǐ"),
+            WordChip(id = "u4_s5_p1_q9_c3", hanzi = "点", pinyin = "diǎn"),
+            WordChip(id = "u4_s5_p1_q9_c4", hanzi = "了", pinyin = "le")
+        ),
+        correctOrder = listOf("现在", "几", "点", "了"),
+        correctAnswer = "现在几点了"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Janji Temu)
     Exercise(
         id = "u4_s5_p1_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u4_s5_p1_m10_1", "两点见", "liǎng diǎn jiàn", "jumpa jam dua"),
-            MatchPairItem("u4_s5_p1_m10_2", "十点半见", "shí diǎn bàn jiàn", "jumpa jam 10:30"),
-            MatchPairItem("u4_s5_p1_m10_3", "明天见", "míngtiān jiàn", "jumpa besok"),
-            MatchPairItem("u4_s5_p1_m10_4", "什么时候见", "shénme shíhou jiàn", "kapan bertemu")
-        )
+        type = ExerciseType.SENTENCE_BUILDER,
+        prompt = "Susun kalimat Mandarin yang tepat",
+        hanziPrompt = "Sekarang pukul delapan lewat sepuluh.",
+        audioText = "现在八点十分。",
+        wordChips = listOf(
+            WordChip(id = "u4_s5_p1_q10_c1", hanzi = "现在", pinyin = "Xiànzài"),
+            WordChip(id = "u4_s5_p1_q10_c2", hanzi = "八", pinyin = "bā"),
+            WordChip(id = "u4_s5_p1_q10_c3", hanzi = "点", pinyin = "diǎn"),
+            WordChip(id = "u4_s5_p1_q10_c4", hanzi = "十", pinyin = "shí"),
+            WordChip(id = "u4_s5_p1_q10_c5", hanzi = "分", pinyin = "fēn")
+        ),
+        correctOrder = listOf("现在", "八", "点", "十", "分"),
+        correctAnswer = "现在八点十分"
     )
 )
 
 val bab4Stage5Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (现在 -> sekarang)
     Exercise(
         id = "u4_s5_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "现在",
-        targetPinyin = "xiànzài",
-        targetTranslation = "sekarang",
-        correctAnswer = "sekarang",
-        audioToSpeak = "现在",
-        pictureOptions = listOf(
-            PictureOption("u4_s5_p2_opt1", "sekarang", "", R.drawable.ic_time_now, true),
-            PictureOption("u4_s5_p2_opt2", "jam (durasi)", "", R.drawable.ic_hourglass_duration, false),
-            PictureOption("u4_s5_p2_opt3", "kemarin", "", R.drawable.ic_cal_yesterday, false),
-            PictureOption("u4_s5_p2_opt4", "besok", "", R.drawable.ic_cal_tomorrow, false)
-        )
+        prompt = "Pilih gambar yang tepat untuk arti kata ini",
+        hanziPrompt = "点",
+        pinyinPrompt = "diǎn",
+        audioText = "点",
+        options = listOf(
+            ExerciseOption(id = "u4_s5_p2_q1_o1", text = "jam / pukul", imageRes = R.drawable.art_time_clock, isCorrect = true),
+            ExerciseOption(id = "u4_s5_p2_q1_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
+            ExerciseOption(id = "u4_s5_p2_q1_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
+            ExerciseOption(id = "u4_s5_p2_q1_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
+        ),
+        correctAnswer = "jam / pukul"
     ),
-
-    // 2. Soal 2: Susun Kalimat (Hari ini tanggal 15 Oktober 2024.)
     Exercise(
         id = "u4_s5_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Hari ini 15 Oktober.",
-        targetHanzi = "今天 是 十月 十五号。",
-        targetPinyin = "Jīntiān shì shíyuè shíwǔhào.",
-        wordChips = listOf("今天:jīntiān", "是:shì", "十月:shíyuè", "十五号:shíwǔhào", "明天:míngtiān", "九月:jiǔyuè"),
-        correctAnswer = "今天,是,十月,十五号",
-        audioToSpeak = "今天是十月十五号。"
+        type = ExerciseType.PICTURE_CHOICE,
+        prompt = "Pilih gambar yang tepat untuk arti kata ini",
+        hanziPrompt = "分",
+        pinyinPrompt = "fēn",
+        audioText = "分",
+        options = listOf(
+            ExerciseOption(id = "u4_s5_p2_q2_o1", text = "menit", imageRes = R.drawable.art_time_clock, isCorrect = true),
+            ExerciseOption(id = "u4_s5_p2_q2_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
+            ExerciseOption(id = "u4_s5_p2_q2_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
+            ExerciseOption(id = "u4_s5_p2_q2_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
+        ),
+        correctAnswer = "menit"
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Jadwal Lengkap)
     Exercise(
         id = "u4_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
+        prompt = "Pasangkan kosakata Mandarin dengan artinya",
         matchPairs = listOf(
-            MatchPairItem("u4_s5_p2_m1", "今天", "jīntiān", "hari ini"),
-            MatchPairItem("u4_s5_p2_m2", "星期五", "xīngqīwǔ", "hari jumat"),
-            MatchPairItem("u4_s5_p2_m3", "八点", "bā diǎn", "jam delapan"),
-            MatchPairItem("u4_s5_p2_m4", "学校见", "xuéxiào jiàn", "bertemu di sekolah")
+            MatchPair(id = "u4_s5_p2_mp1", left = "点", leftPinyin = "diǎn", right = "jam / pukul"),
+            MatchPair(id = "u4_s5_p2_mp2", left = "分", leftPinyin = "fēn", right = "menit"),
+            MatchPair(id = "u4_s5_p2_mp3", left = "今天", leftPinyin = "jīntiān", right = "hari ini"),
+            MatchPair(id = "u4_s5_p2_mp4", left = "明天", leftPinyin = "míngtiān", right = "besok")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (jam 10 tepat -> shídiǎn)
     Exercise(
         id = "u4_s5_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "jam sepuluh",
-        sentenceWithBlank = "十点 (________)",
-        targetHanzi = "十点",
-        targetPinyin = "shídiǎn",
-        correctAnswer = "shidian",
-        keyboardKeys = listOf("s", "h", "i", "d", "a", "n", "e", "o", "u", "b", "g"),
-        audioToSpeak = "十点"
+        prompt = "Ketik pinyin yang tepat",
+        hanziPrompt = "点",
+        pinyinPrompt = "diǎn",
+        audioText = "点",
+        targetWord = "点",
+        correctAnswer = "dian",
+        keyboardKeys = listOf("d", "i", "a", "n")
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u4_s5_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Kapan Anda pergi ke sekolah?",
-        targetHanzi = "你 什么时候 去 学校？",
-        targetPinyin = "Nǐ shénme shíhou qù xuéxiào?",
-        wordChips = listOf("你:nǐ", "什么时候:shénme shíhou", "去:qù", "学校:xuéxiào", "来:lái", "看:kàn"),
-        correctAnswer = "你,什么时候,去,学校",
-        illustrationRes = 0,
-        audioToSpeak = "你什么时候去学校？"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        prompt = "Ketik pinyin yang tepat",
+        hanziPrompt = "分",
+        pinyinPrompt = "fēn",
+        audioText = "分",
+        targetWord = "分",
+        correctAnswer = "fen",
+        keyboardKeys = listOf("f", "e", "n")
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u4_s5_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "明天 上午 九 点 见。",
-        targetPinyin = "Míngtiān shàngwǔ jiǔ diǎn jiàn.",
-        targetTranslation = "Sampai jumpa besok pagi jam 9.",
-        correctAnswer = "Míngtiān shàngwǔ jiǔ diǎn jiàn.\n明天 上午 九 点 见。",
+        prompt = "Pilih terjemahan yang tepat",
+        hanziPrompt = "现在 九点 了 我们 出发 吧",
+        pinyinPrompt = "Xiànzài jiǔdiǎn le wǒmen chūfā ba",
+        audioText = "现在九点了我们出发吧。",
         options = listOf(
-            "Míngtiān shàngwǔ jiǔ diǎn jiàn.\n明天 上午 九 点 见。",
-            "Jīntiān xiàwǔ jiǔ diǎn jiàn.\n今天 下午 九 点 见。",
-            "Míngtiān wǎnshang jiǔ diǎn jiàn.\n明天 晚上 九 点 见。"
+            ExerciseOption(id = "u4_s5_p2_q6_o1", text = "Sekarang sudah pukul sembilan, yuk kita berangkat.", isCorrect = true),
+            ExerciseOption(id = "u4_s5_p2_q6_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
+            ExerciseOption(id = "u4_s5_p2_q6_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
+            ExerciseOption(id = "u4_s5_p2_q6_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
         ),
-        audioToSpeak = "明天上午九点见。"
+        correctAnswer = "Sekarang sudah pukul sembilan, yuk kita berangkat."
     ),
-
-    // 7. Soal 7: Pilihan Gambar (星期六 -> hari Sabtu)
     Exercise(
         id = "u4_s5_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "星期六",
-        targetPinyin = "xīngqīliù",
-        targetTranslation = "hari Sabtu",
-        correctAnswer = "hari Sabtu",
-        audioToSpeak = "星期六",
-        pictureOptions = listOf(
-            PictureOption("u4_s5_p2_opt7_1", "minggu / pekan", "", R.drawable.ic_cal_week, true),
-            PictureOption("u4_s5_p2_opt7_2", "hari ini", "", R.drawable.art_cal_today, false),
-            PictureOption("u4_s5_p2_opt7_3", "hari Minggu", "", R.drawable.ic_cal_sunday, false),
-            PictureOption("u4_s5_p2_opt7_4", "besok", "", R.drawable.ic_cal_tomorrow, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        prompt = "Pilih terjemahan yang tepat",
+        hanziPrompt = "火车 十 点 二十 分 开车",
+        pinyinPrompt = "Huǒchē shí diǎn èrshí fēn kāichē",
+        audioText = "火车十点二十分开车。",
+        options = listOf(
+            ExerciseOption(id = "u4_s5_p2_q7_o1", text = "Kereta api berangkat pukul sepuluh lewat dua puluh.", isCorrect = true),
+            ExerciseOption(id = "u4_s5_p2_q7_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
+            ExerciseOption(id = "u4_s5_p2_q7_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
+            ExerciseOption(id = "u4_s5_p2_q7_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+        ),
+        correctAnswer = "Kereta api berangkat pukul sepuluh lewat dua puluh."
     ),
-
-    // 8. Soal 8: Ketik Pinyin (pagi hari -> shàngwǔ)
     Exercise(
         id = "u4_s5_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "pagi hari (menjelang siang)",
-        sentenceWithBlank = "上午 (________)",
-        targetHanzi = "上午",
-        targetPinyin = "shàngwǔ",
-        correctAnswer = "shangwu",
-        keyboardKeys = listOf("s", "h", "a", "n", "g", "w", "u", "e", "i", "o", "b"),
-        audioToSpeak = "上午"
+        type = ExerciseType.FILL_BLANK,
+        prompt = "Lengkapi terjemahan kalimat: \"Sekarang sudah pukul sembilan, yuk kita berangkat.\" (arti 点 = ________)",
+        hanziPrompt = "现在 九点 了 我们 出发 吧",
+        pinyinPrompt = "Xiànzài jiǔdiǎn le wǒmen chūfā ba",
+        audioText = "现在九点了我们出发吧。",
+        options = listOf(
+            ExerciseOption(id = "u4_s5_p2_q8_o1", text = "jam", isCorrect = true),
+            ExerciseOption(id = "u4_s5_p2_q8_o2", text = "hari ini", isCorrect = false),
+            ExerciseOption(id = "u4_s5_p2_q8_o3", text = "besok", isCorrect = false),
+            ExerciseOption(id = "u4_s5_p2_q8_o4", text = "kemarin", isCorrect = false)
+        ),
+        correctAnswer = "jam"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Kita bertemu hari Minggu.)
     Exercise(
         id = "u4_s5_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Sampai jumpa hari Minggu.",
-        targetHanzi = "星期天 见。",
-        targetPinyin = "Xīngqītiān jiàn.",
-        wordChips = listOf("星期天:xīngqītiān", "见:jiàn", "星期六:xīngqīliù", "去:qù", "明天:míngtiān"),
-        correctAnswer = "星期天,见",
-        audioToSpeak = "星期天见。"
+        prompt = "Apa yang Anda dengar?",
+        hanziPrompt = "Sekarang sudah pukul sembilan, yuk kita berangkat.",
+        audioText = "现在九点了我们出发吧。",
+        wordChips = listOf(
+            WordChip(id = "u4_s5_p2_q9_c1", hanzi = "现在", pinyin = "Xiànzài"),
+            WordChip(id = "u4_s5_p2_q9_c2", hanzi = "九点", pinyin = "jiǔdiǎn"),
+            WordChip(id = "u4_s5_p2_q9_c3", hanzi = "了", pinyin = "le"),
+            WordChip(id = "u4_s5_p2_q9_c4", hanzi = "我们", pinyin = "wǒmen"),
+            WordChip(id = "u4_s5_p2_q9_c5", hanzi = "出发", pinyin = "chūfā"),
+            WordChip(id = "u4_s5_p2_q9_c6", hanzi = "吧", pinyin = "ba")
+        ),
+        correctOrder = listOf("现在", "九点", "了", "我们", "出发", "吧"),
+        correctAnswer = "现在九点了我们出发吧"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Waktu & Aksi)
     Exercise(
         id = "u4_s5_p2_q10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u4_s5_p2_m10_1", "昨天", "zuótiān", "kemarin"),
-            MatchPairItem("u4_s5_p2_m10_2", "今天", "jīntiān", "hari ini"),
-            MatchPairItem("u4_s5_p2_m10_3", "明天", "míngtiān", "besok"),
-            MatchPairItem("u4_s5_p2_m10_4", "再见", "zàijiàn", "sampai jumpa")
-        )
+        type = ExerciseType.SENTENCE_BUILDER,
+        prompt = "Susun kalimat Mandarin yang tepat",
+        hanziPrompt = "Kereta api berangkat pukul sepuluh lewat dua puluh.",
+        audioText = "火车十点二十分开车。",
+        wordChips = listOf(
+            WordChip(id = "u4_s5_p2_q10_c1", hanzi = "火车", pinyin = "Huǒchē"),
+            WordChip(id = "u4_s5_p2_q10_c2", hanzi = "十", pinyin = "shí"),
+            WordChip(id = "u4_s5_p2_q10_c3", hanzi = "点", pinyin = "diǎn"),
+            WordChip(id = "u4_s5_p2_q10_c4", hanzi = "二十", pinyin = "èrshí"),
+            WordChip(id = "u4_s5_p2_q10_c5", hanzi = "分", pinyin = "fēn"),
+            WordChip(id = "u4_s5_p2_q10_c6", hanzi = "开车", pinyin = "kāichē")
+        ),
+        correctOrder = listOf("火车", "十", "点", "二十", "分", "开车"),
+        correctAnswer = "火车十点二十分开车"
     )
 )

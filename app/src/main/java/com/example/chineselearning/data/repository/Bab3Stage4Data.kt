@@ -4,304 +4,293 @@ import com.example.chineselearning.R
 import com.example.chineselearning.data.model.*
 
 /**
- * Bab 3 - Stage 4 (Menanyakan Umur & Usia (几岁 / 多大 / 岁))
- * Kosakata: 岁 (suì), 几岁 (jǐ suì), 多大 (duō dà), 今年 (jīnnián).
+ * Bab 3 - Stage 4: Dua (Kuantitas) & Nol
+ * Kosakata: 两 (liǎng), 零 (líng)
  */
 
 val bab3Stage4Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (岁 -> tahun umur / usia)
     Exercise(
         id = "u3_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "岁",
-        targetPinyin = "suì",
-        targetTranslation = "tahun (umur)",
-        correctAnswer = "tahun (umur)",
-        audioToSpeak = "岁",
-        pictureOptions = listOf(
-            PictureOption("u3_s4_p1_opt1", "tahun (umur)", "", R.drawable.ic_birthday_cake, true),
-            PictureOption("u3_s4_p1_opt2", "uang", "", R.drawable.art_yuan_currency, false),
-            PictureOption("u3_s4_p1_opt3", "orang", "", R.drawable.art_person_single, false),
-            PictureOption("u3_s4_p1_opt4", "buku", "", R.drawable.art_edu_book_chinese, false)
-        )
+        prompt = "Pilih gambar yang tepat untuk arti kata ini",
+        hanziPrompt = "两",
+        pinyinPrompt = "liǎng",
+        audioText = "两",
+        options = listOf(
+            ExerciseOption(id = "u3_s4_p1_q1_o1", text = "dua (kuantitas)", imageRes = R.drawable.art_tour_travel, isCorrect = true),
+            ExerciseOption(id = "u3_s4_p1_q1_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
+            ExerciseOption(id = "u3_s4_p1_q1_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
+            ExerciseOption(id = "u3_s4_p1_q1_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
+        ),
+        correctAnswer = "dua (kuantitas)"
     ),
-
-    // 2. Soal 2: Susun Kalimat (你几岁？ -> Berapa umurmu?)
     Exercise(
         id = "u3_s4_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Berapa umurmu?",
-        targetHanzi = "你 几 岁？",
-        targetPinyin = "Nǐ jǐ suì?",
-        wordChips = listOf("你:nǐ", "几:jǐ", "岁:suì", "多:duō", "大:dà", "是:shì"),
-        correctAnswer = "你,几,岁",
-        audioToSpeak = "你几岁？"
+        type = ExerciseType.PICTURE_CHOICE,
+        prompt = "Pilih gambar yang tepat untuk arti kata ini",
+        hanziPrompt = "零",
+        pinyinPrompt = "líng",
+        audioText = "零",
+        options = listOf(
+            ExerciseOption(id = "u3_s4_p1_q2_o1", text = "nol", imageRes = R.drawable.art_two_friends, isCorrect = true),
+            ExerciseOption(id = "u3_s4_p1_q2_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
+            ExerciseOption(id = "u3_s4_p1_q2_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
+            ExerciseOption(id = "u3_s4_p1_q2_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
+        ),
+        correctAnswer = "nol"
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Istilah Usia & Umur)
     Exercise(
         id = "u3_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
+        prompt = "Pasangkan kosakata Mandarin dengan artinya",
         matchPairs = listOf(
-            MatchPairItem("u3_s4_p1_m1", "岁", "suì", "tahun (umur)"),
-            MatchPairItem("u3_s4_p1_m2", "几岁", "jǐ suì", "berapa umur (anak)"),
-            MatchPairItem("u3_s4_p1_m3", "多大", "duō dà", "berapa usia (dewasa)"),
-            MatchPairItem("u3_s4_p1_m4", "今年", "jīnnián", "tahun ini")
+            MatchPair(id = "u3_s4_p1_mp1", left = "两", leftPinyin = "liǎng", right = "dua (kuantitas)"),
+            MatchPair(id = "u3_s4_p1_mp2", left = "零", leftPinyin = "líng", right = "nol"),
+            MatchPair(id = "u3_s4_p1_mp3", left = "一", leftPinyin = "yī", right = "satu"),
+            MatchPair(id = "u3_s4_p1_mp4", left = "二", leftPinyin = "èr", right = "dua")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (umur -> suì)
     Exercise(
         id = "u3_s4_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "tahun (umur)",
-        sentenceWithBlank = "岁 (________)",
-        targetHanzi = "岁",
-        targetPinyin = "suì",
-        correctAnswer = "sui",
-        keyboardKeys = listOf("s", "u", "i", "d", "a", "j", "n", "y"),
-        audioToSpeak = "岁"
+        prompt = "Ketik pinyin yang tepat",
+        hanziPrompt = "两",
+        pinyinPrompt = "liǎng",
+        audioText = "两",
+        targetWord = "两",
+        correctAnswer = "liang",
+        keyboardKeys = listOf("l", "i", "a", "n", "g")
     ),
-
-    // 5. Soal 5: Pilihan Terjemahan (Saya berumur sembilan tahun)
     Exercise(
         id = "u3_s4_p1_q5",
-        type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetTranslation = "Saya berumur sembilan tahun",
-        options = listOf(
-            "Wǒ jiǔ suì\n我 九 岁。",
-            "Wǒ bā suì\n我 八 岁。",
-            "Wǒ shí suì\n我 十 岁。",
-            "Wǒ qī suì\n我 七 岁。"
-        ),
-        correctAnswer = "Wǒ jiǔ suì\n我 九 岁。",
-        audioToSpeak = "我九岁。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        prompt = "Ketik pinyin yang tepat",
+        hanziPrompt = "零",
+        pinyinPrompt = "líng",
+        audioText = "零",
+        targetWord = "零",
+        correctAnswer = "ling",
+        keyboardKeys = listOf("l", "i", "n", "g")
     ),
-
-    // 6. Soal 6: Apa yang Anda dengar? (我七岁。 -> Saya berumur tujuh tahun.)
     Exercise(
         id = "u3_s4_p1_q6",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        isImmersiveSpeaker = true,
-        illustrationRes = 0,
-        targetHanzi = "我 七 岁。",
-        targetPinyin = "Wǒ qī suì.",
-        targetTranslation = "Saya berumur tujuh tahun.",
-        wordChips = listOf("我:wǒ", "七:qī", "岁:suì", "八:bā", "六:liù", "是:shì"),
-        correctAnswer = "我,七,岁",
-        audioToSpeak = "我七岁。"
+        type = ExerciseType.SENTENCE_CHOICE,
+        prompt = "Pilih terjemahan yang tepat",
+        hanziPrompt = "我 有 两 个 哥哥",
+        pinyinPrompt = "Wǒ yǒu liǎng gè gēge",
+        audioText = "我有两个哥哥。",
+        options = listOf(
+            ExerciseOption(id = "u3_s4_p1_q6_o1", text = "Saya punya dua kakak laki-laki.", isCorrect = true),
+            ExerciseOption(id = "u3_s4_p1_q6_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
+            ExerciseOption(id = "u3_s4_p1_q6_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
+            ExerciseOption(id = "u3_s4_p1_q6_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+        ),
+        correctAnswer = "Saya punya dua kakak laki-laki."
     ),
-
-    // 7. Soal 7: Pilihan Terjemahan (Dia berumur lima tahun)
     Exercise(
         id = "u3_s4_p1_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetTranslation = "Dia berumur lima tahun",
+        prompt = "Pilih terjemahan yang tepat",
+        hanziPrompt = "今天 气温 零 度",
+        pinyinPrompt = "Jīntiān qìwēn líng dù",
+        audioText = "今天气温零度。",
         options = listOf(
-            "Tā wǔ suì\n他 五 岁。",
-            "Tā sì suì\n他 四 岁。",
-            "Wǒ wǔ suì\n我 五 岁。",
-            "Tā liù suì\n他 六 岁。"
+            ExerciseOption(id = "u3_s4_p1_q7_o1", text = "Suhu hari ini nol derajat.", isCorrect = true),
+            ExerciseOption(id = "u3_s4_p1_q7_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
+            ExerciseOption(id = "u3_s4_p1_q7_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
+            ExerciseOption(id = "u3_s4_p1_q7_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
         ),
-        correctAnswer = "Tā wǔ suì\n他 五 岁。",
-        audioToSpeak = "他五岁。"
+        correctAnswer = "Suhu hari ini nol derajat."
     ),
-
-    // 8. Soal 8: Susun Kalimat (他几岁？ -> Berapa umurnya?)
     Exercise(
         id = "u3_s4_p1_q8",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Berapa umurnya?",
-        targetHanzi = "他 几 岁？",
-        targetPinyin = "Tā jǐ suì?",
-        wordChips = listOf("他:tā", "几:jǐ", "岁:suì", "谁:shéi", "你:nǐ"),
-        correctAnswer = "他,几,岁",
-        audioToSpeak = "他几岁？"
+        type = ExerciseType.FILL_BLANK,
+        prompt = "Lengkapi terjemahan kalimat: \"Saya punya dua kakak laki-laki.\" (arti 两 = ________)",
+        hanziPrompt = "我 有 两 个 哥哥",
+        pinyinPrompt = "Wǒ yǒu liǎng gè gēge",
+        audioText = "我有两个哥哥。",
+        options = listOf(
+            ExerciseOption(id = "u3_s4_p1_q8_o1", text = "dua (kuantitas)", isCorrect = true),
+            ExerciseOption(id = "u3_s4_p1_q8_o2", text = "satu", isCorrect = false),
+            ExerciseOption(id = "u3_s4_p1_q8_o3", text = "dua", isCorrect = false),
+            ExerciseOption(id = "u3_s4_p1_q8_o4", text = "tiga", isCorrect = false)
+        ),
+        correctAnswer = "dua (kuantitas)"
     ),
-
-    // 9. Soal 9: Apa yang Anda dengar? (他十岁。 -> Dia berumur sepuluh tahun.)
     Exercise(
         id = "u3_s4_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        isImmersiveSpeaker = true,
-        illustrationRes = 0,
-        targetHanzi = "他 十 岁。",
-        targetPinyin = "Tā shí suì.",
-        targetTranslation = "Dia berumur sepuluh tahun.",
-        wordChips = listOf("他:tā", "十:shí", "岁:suì", "我:wǒ", "九:jiǔ", "是:shì"),
-        correctAnswer = "他,十,岁",
-        audioToSpeak = "他十岁。"
+        prompt = "Apa yang Anda dengar?",
+        hanziPrompt = "Saya punya dua kakak laki-laki.",
+        audioText = "我有两个哥哥。",
+        wordChips = listOf(
+            WordChip(id = "u3_s4_p1_q9_c1", hanzi = "我", pinyin = "Wǒ"),
+            WordChip(id = "u3_s4_p1_q9_c2", hanzi = "有", pinyin = "yǒu"),
+            WordChip(id = "u3_s4_p1_q9_c3", hanzi = "两", pinyin = "liǎng"),
+            WordChip(id = "u3_s4_p1_q9_c4", hanzi = "个", pinyin = "gè"),
+            WordChip(id = "u3_s4_p1_q9_c5", hanzi = "哥哥", pinyin = "gēge")
+        ),
+        correctOrder = listOf("我", "有", "两", "个", "哥哥"),
+        correctAnswer = "我有两个哥哥"
     ),
-
-    // 10. Soal 10: Susun Kalimat (我今年六岁。 -> Saya tahun ini berumur enam tahun.)
     Exercise(
         id = "u3_s4_p1_q10",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Saya tahun ini berumur enam tahun.",
-        targetHanzi = "我 今年 六 岁。",
-        targetPinyin = "Wǒ jīnnián liù suì.",
-        wordChips = listOf("我:wǒ", "今年:jīnnián", "六:liù", "岁:suì", "七:qī", "是:shì"),
-        correctAnswer = "我,今年,六,岁",
-        audioToSpeak = "我今年六岁。"
+        prompt = "Susun kalimat Mandarin yang tepat",
+        hanziPrompt = "Suhu hari ini nol derajat.",
+        audioText = "今天气温零度。",
+        wordChips = listOf(
+            WordChip(id = "u3_s4_p1_q10_c1", hanzi = "今天", pinyin = "Jīntiān"),
+            WordChip(id = "u3_s4_p1_q10_c2", hanzi = "气温", pinyin = "qìwēn"),
+            WordChip(id = "u3_s4_p1_q10_c3", hanzi = "零", pinyin = "líng"),
+            WordChip(id = "u3_s4_p1_q10_c4", hanzi = "度", pinyin = "dù")
+        ),
+        correctOrder = listOf("今天", "气温", "零", "度"),
+        correctAnswer = "今天气温零度"
     )
 )
 
 val bab3Stage4Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (多大 -> berapa usia dewasa)
     Exercise(
         id = "u3_s4_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "多大",
-        targetPinyin = "duōdà",
-        targetTranslation = "berapa usia",
-        correctAnswer = "berapa usia",
-        audioToSpeak = "多大",
-        pictureOptions = listOf(
-            PictureOption("u3_s4_p2_opt1", "berapa usia", "", R.drawable.ic_birthday_cake, true),
-            PictureOption("u3_s4_p2_opt2", "berapa uang", "", R.drawable.ic_price_tag, false),
-            PictureOption("u3_s4_p2_opt3", "berapa orang", "", R.drawable.art_two_friends, false),
-            PictureOption("u3_s4_p2_opt4", "siapa", "", R.drawable.art_person_single, false)
-        )
+        prompt = "Pilih gambar yang tepat untuk arti kata ini",
+        hanziPrompt = "两",
+        pinyinPrompt = "liǎng",
+        audioText = "两",
+        options = listOf(
+            ExerciseOption(id = "u3_s4_p2_q1_o1", text = "dua (kuantitas)", imageRes = R.drawable.art_cal_week_cycle, isCorrect = true),
+            ExerciseOption(id = "u3_s4_p2_q1_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
+            ExerciseOption(id = "u3_s4_p2_q1_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
+            ExerciseOption(id = "u3_s4_p2_q1_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
+        ),
+        correctAnswer = "dua (kuantitas)"
     ),
-
-    // 2. Soal 2: Susun Kalimat (你今年多大？ -> Berapa usiamu tahun ini?)
     Exercise(
         id = "u3_s4_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Berapa usiamu tahun ini?",
-        targetHanzi = "你 今年 多 大？",
-        targetPinyin = "Nǐ jīnnián duō dà?",
-        wordChips = listOf("你:nǐ", "今年:jīnnián", "多:duō", "大:dà", "岁:suì", "几:jǐ"),
-        correctAnswer = "你,今年,多,大",
-        audioToSpeak = "你今年多大？"
+        type = ExerciseType.PICTURE_CHOICE,
+        prompt = "Pilih gambar yang tepat untuk arti kata ini",
+        hanziPrompt = "零",
+        pinyinPrompt = "líng",
+        audioText = "零",
+        options = listOf(
+            ExerciseOption(id = "u3_s4_p2_q2_o1", text = "nol", imageRes = R.drawable.art_work_clipboard, isCorrect = true),
+            ExerciseOption(id = "u3_s4_p2_q2_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
+            ExerciseOption(id = "u3_s4_p2_q2_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
+            ExerciseOption(id = "u3_s4_p2_q2_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
+        ),
+        correctAnswer = "nol"
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Penyebutan Usia)
     Exercise(
         id = "u3_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
+        prompt = "Pasangkan kosakata Mandarin dengan artinya",
         matchPairs = listOf(
-            MatchPairItem("u3_s4_p2_m1", "几岁", "jǐ suì", "berapa umur"),
-            MatchPairItem("u3_s4_p2_m2", "多大", "duō dà", "berapa usia"),
-            MatchPairItem("u3_s4_p2_m3", "二十岁", "èrshí suì", "dua puluh tahun"),
-            MatchPairItem("u3_s4_p2_m4", "三十岁", "sānshí suì", "tiga puluh tahun")
+            MatchPair(id = "u3_s4_p2_mp1", left = "两", leftPinyin = "liǎng", right = "dua (kuantitas)"),
+            MatchPair(id = "u3_s4_p2_mp2", left = "零", leftPinyin = "líng", right = "nol"),
+            MatchPair(id = "u3_s4_p2_mp3", left = "一", leftPinyin = "yī", right = "satu"),
+            MatchPair(id = "u3_s4_p2_mp4", left = "二", leftPinyin = "èr", right = "dua")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (berapa usia -> duōdà)
     Exercise(
         id = "u3_s4_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "berapa usia",
-        sentenceWithBlank = "多大 (________)",
-        targetHanzi = "多大",
-        targetPinyin = "duōdà",
-        correctAnswer = "duoda",
-        keyboardKeys = listOf("d", "u", "o", "a", "s", "i", "j", "n"),
-        audioToSpeak = "多大"
+        prompt = "Ketik pinyin yang tepat",
+        hanziPrompt = "两",
+        pinyinPrompt = "liǎng",
+        audioText = "两",
+        targetWord = "两",
+        correctAnswer = "liang",
+        keyboardKeys = listOf("l", "i", "a", "n", "g")
     ),
-
-    // 5. Soal 5: Pilihan Terjemahan (Guru Wang berumur tiga puluh tahun)
     Exercise(
         id = "u3_s4_p2_q5",
-        type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetTranslation = "Guru Wang berumur tiga puluh tahun",
-        options = listOf(
-            "Wáng lǎoshī sānshí suì\n王 老师 三十 岁。",
-            "Wáng lǎoshī èrshí suì\n王 老师 二十 岁。",
-            "Wáng lǎoshī wǔshí suì\n王 老师 五十 岁。",
-            "Wǒ de lǎoshī sān suì\n我 的 老师 三 岁。"
-        ),
-        correctAnswer = "Wáng lǎoshī sānshí suì\n王 老师 三十 岁。",
-        audioToSpeak = "王老师三十岁。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        prompt = "Ketik pinyin yang tepat",
+        hanziPrompt = "零",
+        pinyinPrompt = "líng",
+        audioText = "零",
+        targetWord = "零",
+        correctAnswer = "ling",
+        keyboardKeys = listOf("l", "i", "n", "g")
     ),
-
-    // 6. Soal 6: Apa yang Anda dengar? (我二十岁。 -> Saya berumur dua puluh tahun.)
     Exercise(
         id = "u3_s4_p2_q6",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        isImmersiveSpeaker = true,
-        illustrationRes = 0,
-        targetHanzi = "我 二十 岁。",
-        targetPinyin = "Wǒ èrshí suì.",
-        targetTranslation = "Saya berumur dua puluh tahun.",
-        wordChips = listOf("我:wǒ", "二十:èrshí", "岁:suì", "三十:sānshí", "是:shì", "你:nǐ"),
-        correctAnswer = "我,二十,岁",
-        audioToSpeak = "我二十岁。"
+        type = ExerciseType.SENTENCE_CHOICE,
+        prompt = "Pilih terjemahan yang tepat",
+        hanziPrompt = "请给 我们 来 两 碗 米饭",
+        pinyinPrompt = "Qǐnggěi wǒmen lái liǎng wǎn mǐfàn",
+        audioText = "请给我们来两碗米饭。",
+        options = listOf(
+            ExerciseOption(id = "u3_s4_p2_q6_o1", text = "Tolong beri kami dua mangkuk nasi.", isCorrect = true),
+            ExerciseOption(id = "u3_s4_p2_q6_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
+            ExerciseOption(id = "u3_s4_p2_q6_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
+            ExerciseOption(id = "u3_s4_p2_q6_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+        ),
+        correctAnswer = "Tolong beri kami dua mangkuk nasi."
     ),
-
-    // 7. Soal 7: Pilihan Terjemahan (Pacar saya berumur dua puluh dua tahun)
     Exercise(
         id = "u3_s4_p2_q7",
         type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetTranslation = "Pacar saya berumur dua puluh dua tahun",
+        prompt = "Pilih terjemahan yang tepat",
+        hanziPrompt = "我 手机 尾号 是零 八 五",
+        pinyinPrompt = "Wǒ shǒujī wěihào shìlíng bā wǔ",
+        audioText = "我手机尾号是零八五。",
         options = listOf(
-            "Wǒ de nánpéngyou èrshí'èr suì\n我 的 男朋友 二十二 岁。",
-            "Wǒ de nánpéngyou èrshí suì\n我 的 男朋友 二十 岁。",
-            "Wǒ de nǚpéngyou sānshí suì\n我 的 女朋友 三十 岁。",
-            "Wǒ de péngyou shí'èr suì\n我 的 朋友 十二 岁。"
+            ExerciseOption(id = "u3_s4_p2_q7_o1", text = "Tiga digit terakhir nomor ponsel saya nol delapan lima.", isCorrect = true),
+            ExerciseOption(id = "u3_s4_p2_q7_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
+            ExerciseOption(id = "u3_s4_p2_q7_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
+            ExerciseOption(id = "u3_s4_p2_q7_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
         ),
-        correctAnswer = "Wǒ de nánpéngyou èrshí'èr suì\n我 的 男朋友 二十二 岁。",
-        audioToSpeak = "我的男朋友二十二岁。"
+        correctAnswer = "Tiga digit terakhir nomor ponsel saya nol delapan lima."
     ),
-
-    // 8. Soal 8: Susun Kalimat (老师今年多大？ -> Berapa usia guru tahun ini?)
     Exercise(
         id = "u3_s4_p2_q8",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Berapa usia guru tahun ini?",
-        targetHanzi = "老师 今年 多 大？",
-        targetPinyin = "Lǎoshī jīnnián duō dà?",
-        wordChips = listOf("老师:lǎoshī", "今年:jīnnián", "多:duō", "大:dà", "几:jǐ", "岁:suì"),
-        correctAnswer = "老师,今年,多,大",
-        audioToSpeak = "老师今年多大？"
+        type = ExerciseType.FILL_BLANK,
+        prompt = "Lengkapi terjemahan kalimat: \"Tolong beri kami dua mangkuk nasi.\" (arti 两 = ________)",
+        hanziPrompt = "请给 我们 来 两 碗 米饭",
+        pinyinPrompt = "Qǐnggěi wǒmen lái liǎng wǎn mǐfàn",
+        audioText = "请给我们来两碗米饭。",
+        options = listOf(
+            ExerciseOption(id = "u3_s4_p2_q8_o1", text = "dua (kuantitas)", isCorrect = true),
+            ExerciseOption(id = "u3_s4_p2_q8_o2", text = "satu", isCorrect = false),
+            ExerciseOption(id = "u3_s4_p2_q8_o3", text = "dua", isCorrect = false),
+            ExerciseOption(id = "u3_s4_p2_q8_o4", text = "tiga", isCorrect = false)
+        ),
+        correctAnswer = "dua (kuantitas)"
     ),
-
-    // 9. Soal 9: Apa yang Anda dengar? (她二十五岁。 -> Dia berumur dua puluh lima tahun.)
     Exercise(
         id = "u3_s4_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        isImmersiveSpeaker = true,
-        illustrationRes = 0,
-        targetHanzi = "她 二十五 岁。",
-        targetPinyin = "Tā èrshíwǔ suì.",
-        targetTranslation = "Dia berumur dua puluh lima tahun.",
-        wordChips = listOf("她:tā", "二十五:èrshíwǔ", "岁:suì", "他:tā", "三十:sānshí", "是:shì"),
-        correctAnswer = "她,二十五,岁",
-        audioToSpeak = "她二十五岁。"
+        prompt = "Apa yang Anda dengar?",
+        hanziPrompt = "Tolong beri kami dua mangkuk nasi.",
+        audioText = "请给我们来两碗米饭。",
+        wordChips = listOf(
+            WordChip(id = "u3_s4_p2_q9_c1", hanzi = "请给", pinyin = "Qǐnggěi"),
+            WordChip(id = "u3_s4_p2_q9_c2", hanzi = "我们", pinyin = "wǒmen"),
+            WordChip(id = "u3_s4_p2_q9_c3", hanzi = "来", pinyin = "lái"),
+            WordChip(id = "u3_s4_p2_q9_c4", hanzi = "两", pinyin = "liǎng"),
+            WordChip(id = "u3_s4_p2_q9_c5", hanzi = "碗", pinyin = "wǎn"),
+            WordChip(id = "u3_s4_p2_q9_c6", hanzi = "米饭", pinyin = "mǐfàn")
+        ),
+        correctOrder = listOf("请给", "我们", "来", "两", "碗", "米饭"),
+        correctAnswer = "请给我们来两碗米饭"
     ),
-
-    // 10. Soal 10: Susun Kalimat (我的同学十八岁。 -> Teman sekelasku berumur delapan belas tahun.)
     Exercise(
         id = "u3_s4_p2_q10",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Teman sekelasku berumur delapan belas tahun.",
-        targetHanzi = "我 的 同学 十八 岁。",
-        targetPinyin = "Wǒ de tóngxué shíbā suì.",
-        wordChips = listOf("我:wǒ", "的:de", "同学:tóngxué", "十八:shíbā", "岁:suì", "朋友:péngyou", "二十:èrshí"),
-        correctAnswer = "我,的,同学,十八,岁",
-        audioToSpeak = "我的同学十八岁。"
+        prompt = "Susun kalimat Mandarin yang tepat",
+        hanziPrompt = "Tiga digit terakhir nomor ponsel saya nol delapan lima.",
+        audioText = "我手机尾号是零八五。",
+        wordChips = listOf(
+            WordChip(id = "u3_s4_p2_q10_c1", hanzi = "我", pinyin = "Wǒ"),
+            WordChip(id = "u3_s4_p2_q10_c2", hanzi = "手机", pinyin = "shǒujī"),
+            WordChip(id = "u3_s4_p2_q10_c3", hanzi = "尾号", pinyin = "wěihào"),
+            WordChip(id = "u3_s4_p2_q10_c4", hanzi = "是零", pinyin = "shìlíng"),
+            WordChip(id = "u3_s4_p2_q10_c5", hanzi = "八", pinyin = "bā"),
+            WordChip(id = "u3_s4_p2_q10_c6", hanzi = "五", pinyin = "wǔ")
+        ),
+        correctOrder = listOf("我", "手机", "尾号", "是零", "八", "五"),
+        correctAnswer = "我手机尾号是零八五"
     )
 )

@@ -1,309 +1,296 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 6 - Stage 6: Rumah, Keluarga & Tinggal
+ * Kosakata: 家 (jiā), 家人 (jiārén), 住 (zhù)
+ */
 
 val bab6Stage6Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (家 -> rumah / keluarga)
     Exercise(
         id = "u6_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "家",
-        targetPinyin = "jiā",
-        targetTranslation = "rumah / keluarga",
-        correctAnswer = "rumah / keluarga",
-        audioToSpeak = "家",
-        pictureOptions = listOf(
-            PictureOption("u6_s6_p1_opt1", "rumah / keluarga", "", R.drawable.art_fam_home, true),
-            PictureOption("u6_s6_p1_opt2", "ayah", "", R.drawable.art_fam_father, false),
-            PictureOption("u6_s6_p1_opt3", "kamar", "", R.drawable.art_fam_room, false),
-            PictureOption("u6_s6_p1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
-        )
+        prompt = "Pilih gambar yang tepat untuk arti kata ini",
+        hanziPrompt = "家",
+        pinyinPrompt = "jiā",
+        audioText = "家",
+        options = listOf(
+            ExerciseOption(id = "u6_s6_p1_q1_o1", text = "rumah / keluarga", imageRes = R.drawable.art_fam_home, isCorrect = true),
+            ExerciseOption(id = "u6_s6_p1_q1_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
+            ExerciseOption(id = "u6_s6_p1_q1_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
+            ExerciseOption(id = "u6_s6_p1_q1_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
+        ),
+        correctAnswer = "rumah / keluarga"
     ),
-
-    // 2. Soal 2: Susun Kalimat (Keluarga saya ada lima orang.)
     Exercise(
         id = "u6_s6_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Keluarga saya ada lima orang.",
-        targetHanzi = "我家 有 五 口 人。",
-        targetPinyin = "Wǒjiā yǒu wǔ kǒu rén.",
-        wordChips = listOf("我家:wǒjiā", "有:yǒu", "五:wǔ", "口:kǒu", "人:rén", "四:sì", "个:gè"),
-        correctAnswer = "我家,有,五,口,人",
-        audioToSpeak = "我家有五口人。"
+        type = ExerciseType.PICTURE_CHOICE,
+        prompt = "Pilih gambar yang tepat untuk arti kata ini",
+        hanziPrompt = "家人",
+        pinyinPrompt = "jiārén",
+        audioText = "家人",
+        options = listOf(
+            ExerciseOption(id = "u6_s6_p1_q2_o1", text = "anggota keluarga", imageRes = R.drawable.art_fam_home, isCorrect = true),
+            ExerciseOption(id = "u6_s6_p1_q2_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
+            ExerciseOption(id = "u6_s6_p1_q2_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
+            ExerciseOption(id = "u6_s6_p1_q2_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
+        ),
+        correctAnswer = "anggota keluarga"
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Rangkuman Bab 6 Bagian 1)
     Exercise(
         id = "u6_s6_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
+        prompt = "Pasangkan kosakata Mandarin dengan artinya",
         matchPairs = listOf(
-            MatchPairItem("u6_s6_p1_m1", "爸爸", "bàba", "ayah"),
-            MatchPairItem("u6_s6_p1_m2", "妈妈", "māma", "ibu"),
-            MatchPairItem("u6_s6_p1_m3", "儿子", "érzi", "anak laki-laki"),
-            MatchPairItem("u6_s6_p1_m4", "女儿", "nǚ'ér", "anak perempuan")
+            MatchPair(id = "u6_s6_p1_mp1", left = "家", leftPinyin = "jiā", right = "rumah / keluarga"),
+            MatchPair(id = "u6_s6_p1_mp2", left = "家人", leftPinyin = "jiārén", right = "anggota keluarga"),
+            MatchPair(id = "u6_s6_p1_mp3", left = "爸爸", leftPinyin = "bàba", right = "ayah"),
+            MatchPair(id = "u6_s6_p1_mp4", left = "妈妈", leftPinyin = "māma", right = "ibu")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (anggota keluarga -> jiārén)
     Exercise(
         id = "u6_s6_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "anggota keluarga",
-        sentenceWithBlank = "家人 (________)",
-        targetHanzi = "家人",
-        targetPinyin = "jiārén",
-        correctAnswer = "jiaren",
-        keyboardKeys = listOf("j", "i", "a", "r", "e", "n", "o", "u", "b", "d", "g"),
-        audioToSpeak = "家人"
+        prompt = "Ketik pinyin yang tepat",
+        hanziPrompt = "家",
+        pinyinPrompt = "jiā",
+        audioText = "家",
+        targetWord = "家",
+        correctAnswer = "jia",
+        keyboardKeys = listOf("j", "i", "a")
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u6_s6_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Saya dan keluarga tinggal di Beijing.",
-        targetHanzi = "我 和 家人 住 在 北京。",
-        targetPinyin = "Wǒ hé jiārén zhù zài Běijīng.",
-        wordChips = listOf("我:wǒ", "和:hé", "家人:jiārén", "住:zhù", "在:zài", "北京:Běijīng"),
-        correctAnswer = "我,和,家人,住,在,北京",
-        illustrationRes = 0,
-        audioToSpeak = "我和家人住在北京。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        prompt = "Ketik pinyin yang tepat",
+        hanziPrompt = "家人",
+        pinyinPrompt = "jiārén",
+        audioText = "家人",
+        targetWord = "家人",
+        correctAnswer = "jiaren",
+        keyboardKeys = listOf("j", "i", "a", "r", "e", "n")
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u6_s6_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "房间 里 有 桌子 和 椅子。",
-        targetPinyin = "Fángjiān lǐ yǒu zhuōzi hé yǐzi.",
-        targetTranslation = "Di dalam kamar ada meja dan kursi.",
-        correctAnswer = "Fángjiān lǐ yǒu zhuōzi hé yǐzi.\n房间 里 有 桌子 和 椅子。",
+        prompt = "Pilih terjemahan yang tepat",
+        hanziPrompt = "下班 后 我 马上 回家",
+        pinyinPrompt = "Xiàbān hòu wǒ mǎshàng huíjiā",
+        audioText = "下班后我马上回家。",
         options = listOf(
-            "Fángjiān lǐ yǒu zhuōzi hé yǐzi.\n房间 里 有 桌子 和 椅子。",
-            "Jiā lǐ yǒu zhuōzi hé yǐzi.\n家 里 有 桌子 和 椅子。",
-            "Fángjiān lǐ yǒu shū hé bǐ.\n房间 里 有 书 和 笔。"
+            ExerciseOption(id = "u6_s6_p1_q6_o1", text = "Sepulang kerja saya langsung pulang ke rumah.", isCorrect = true),
+            ExerciseOption(id = "u6_s6_p1_q6_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
+            ExerciseOption(id = "u6_s6_p1_q6_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
+            ExerciseOption(id = "u6_s6_p1_q6_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
         ),
-        audioToSpeak = "房间里有桌子和椅子。"
+        correctAnswer = "Sepulang kerja saya langsung pulang ke rumah."
     ),
-
-    // 7. Soal 7: Pilihan Gambar (房间 -> kamar)
     Exercise(
         id = "u6_s6_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "房间",
-        targetPinyin = "fángjiān",
-        targetTranslation = "kamar / ruangan",
-        correctAnswer = "kamar / ruangan",
-        audioToSpeak = "房间",
-        pictureOptions = listOf(
-            PictureOption("u6_s6_p1_opt7_1", "kamar / ruangan", "", R.drawable.art_fam_room, true),
-            PictureOption("u6_s6_p1_opt7_2", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u6_s6_p1_opt7_3", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u6_s6_p1_opt7_4", "anggota keluarga", "", R.drawable.ic_fam_family_group, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        prompt = "Pilih terjemahan yang tepat",
+        hanziPrompt = "你 住 在 哪儿",
+        pinyinPrompt = "Nǐ zhù zài nǎr",
+        audioText = "你住在哪儿。",
+        options = listOf(
+            ExerciseOption(id = "u6_s6_p1_q7_o1", text = "Kamu tinggal di mana?", isCorrect = true),
+            ExerciseOption(id = "u6_s6_p1_q7_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
+            ExerciseOption(id = "u6_s6_p1_q7_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
+            ExerciseOption(id = "u6_s6_p1_q7_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+        ),
+        correctAnswer = "Kamu tinggal di mana?"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (kamar -> fángjiān)
     Exercise(
         id = "u6_s6_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "kamar / ruangan",
-        sentenceWithBlank = "房间 (________)",
-        targetHanzi = "房间",
-        targetPinyin = "fángjiān",
-        correctAnswer = "fangjian",
-        keyboardKeys = listOf("f", "a", "n", "g", "j", "i", "e", "o", "u", "b", "d"),
-        audioToSpeak = "房间"
+        type = ExerciseType.FILL_BLANK,
+        prompt = "Lengkapi terjemahan kalimat: \"Sepulang kerja saya langsung pulang ke rumah.\" (arti 家 = ________)",
+        hanziPrompt = "下班 后 我 马上 回家",
+        pinyinPrompt = "Xiàbān hòu wǒ mǎshàng huíjiā",
+        audioText = "下班后我马上回家。",
+        options = listOf(
+            ExerciseOption(id = "u6_s6_p1_q8_o1", text = "rumah", isCorrect = true),
+            ExerciseOption(id = "u6_s6_p1_q8_o2", text = "ayah", isCorrect = false),
+            ExerciseOption(id = "u6_s6_p1_q8_o3", text = "ibu", isCorrect = false),
+            ExerciseOption(id = "u6_s6_p1_q8_o4", text = "kakak laki-laki", isCorrect = false)
+        ),
+        correctAnswer = "rumah"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Adik perempuan saya sangat cantik.)
     Exercise(
         id = "u6_s6_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Adik perempuan saya berumur delapan tahun.",
-        targetHanzi = "我 妹妹 八 岁。",
-        targetPinyin = "Wǒ mèimei bā suì.",
-        wordChips = listOf("我:wǒ", "妹妹:mèimei", "八:bā", "岁:suì", "弟弟:dìdi", "九:jiǔ"),
-        correctAnswer = "我,妹妹,八,岁",
-        audioToSpeak = "我妹妹八岁。"
+        prompt = "Apa yang Anda dengar?",
+        hanziPrompt = "Sepulang kerja saya langsung pulang ke rumah.",
+        audioText = "下班后我马上回家。",
+        wordChips = listOf(
+            WordChip(id = "u6_s6_p1_q9_c1", hanzi = "下班", pinyin = "Xiàbān"),
+            WordChip(id = "u6_s6_p1_q9_c2", hanzi = "后", pinyin = "hòu"),
+            WordChip(id = "u6_s6_p1_q9_c3", hanzi = "我", pinyin = "wǒ"),
+            WordChip(id = "u6_s6_p1_q9_c4", hanzi = "马上", pinyin = "mǎshàng"),
+            WordChip(id = "u6_s6_p1_q9_c5", hanzi = "回家", pinyin = "huíjiā")
+        ),
+        correctOrder = listOf("下班", "后", "我", "马上", "回家"),
+        correctAnswer = "下班后我马上回家"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Perabot & Ruang)
     Exercise(
-        id = "u6_s6_p1_m10_1",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u6_s6_p1_m10_1", "房间", "fángjiān", "kamar"),
-            MatchPairItem("u6_s6_p1_m10_2", "桌子", "zhuōzi", "meja"),
-            MatchPairItem("u6_s6_p1_m10_3", "椅子", "yǐzi", "kursi"),
-            MatchPairItem("u6_s6_p1_m10_4", "住", "zhù", "tinggal")
-        )
+        id = "u6_s6_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        prompt = "Susun kalimat Mandarin yang tepat",
+        hanziPrompt = "Kamu tinggal di mana?",
+        audioText = "你住在哪儿。",
+        wordChips = listOf(
+            WordChip(id = "u6_s6_p1_q10_c1", hanzi = "你", pinyin = "Nǐ"),
+            WordChip(id = "u6_s6_p1_q10_c2", hanzi = "住", pinyin = "zhù"),
+            WordChip(id = "u6_s6_p1_q10_c3", hanzi = "在", pinyin = "zài"),
+            WordChip(id = "u6_s6_p1_q10_c4", hanzi = "哪儿", pinyin = "nǎr")
+        ),
+        correctOrder = listOf("你", "住", "在", "哪儿"),
+        correctAnswer = "你住在哪儿"
     )
 )
 
 val bab6Stage6Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (桌子 -> meja)
     Exercise(
         id = "u6_s6_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "桌子",
-        targetPinyin = "zhuōzi",
-        targetTranslation = "meja",
-        correctAnswer = "meja",
-        audioToSpeak = "桌子",
-        pictureOptions = listOf(
-            PictureOption("u6_s6_p2_opt1", "meja", "", R.drawable.art_fam_table, true),
-            PictureOption("u6_s6_p2_opt2", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u6_s6_p2_opt3", "kamar", "", R.drawable.art_fam_room, false),
-            PictureOption("u6_s6_p2_opt4", "rumah", "", R.drawable.art_fam_home, false)
-        )
+        prompt = "Pilih gambar yang tepat untuk arti kata ini",
+        hanziPrompt = "家人",
+        pinyinPrompt = "jiārén",
+        audioText = "家人",
+        options = listOf(
+            ExerciseOption(id = "u6_s6_p2_q1_o1", text = "anggota keluarga", imageRes = R.drawable.art_fam_home, isCorrect = true),
+            ExerciseOption(id = "u6_s6_p2_q1_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
+            ExerciseOption(id = "u6_s6_p2_q1_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
+            ExerciseOption(id = "u6_s6_p2_q1_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
+        ),
+        correctAnswer = "anggota keluarga"
     ),
-
-    // 2. Soal 2: Susun Kalimat (Kakak laki-laki saya seorang guru.)
     Exercise(
         id = "u6_s6_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Kakak laki-laki saya adalah seorang guru.",
-        targetHanzi = "我 哥哥 是 老师。",
-        targetPinyin = "Wǒ gēge shì lǎoshī.",
-        wordChips = listOf("我:wǒ", "哥哥:gēge", "是:shì", "老师:lǎoshī", "学生:xuéshēng", "弟弟:dìdi"),
-        correctAnswer = "我,哥哥,是,老师",
-        audioToSpeak = "我哥哥是老师。"
+        type = ExerciseType.PICTURE_CHOICE,
+        prompt = "Pilih gambar yang tepat untuk arti kata ini",
+        hanziPrompt = "住",
+        pinyinPrompt = "zhù",
+        audioText = "住",
+        options = listOf(
+            ExerciseOption(id = "u6_s6_p2_q2_o1", text = "tinggal", imageRes = R.drawable.art_fam_home, isCorrect = true),
+            ExerciseOption(id = "u6_s6_p2_q2_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
+            ExerciseOption(id = "u6_s6_p2_q2_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
+            ExerciseOption(id = "u6_s6_p2_q2_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
+        ),
+        correctAnswer = "tinggal"
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Rangkuman Akhir Bab 6)
     Exercise(
-        id = "u6_s6_p2_m3",
+        id = "u6_s6_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
+        prompt = "Pasangkan kosakata Mandarin dengan artinya",
         matchPairs = listOf(
-            MatchPairItem("u6_s6_p2_m1", "家", "jiā", "rumah"),
-            MatchPairItem("u6_s6_p2_m2", "家人", "jiārén", "keluarga"),
-            MatchPairItem("u6_s6_p2_m3", "孩子", "háizi", "anak"),
-            MatchPairItem("u6_s6_p2_m4", "岁", "suì", "tahun umur")
+            MatchPair(id = "u6_s6_p2_mp1", left = "家人", leftPinyin = "jiārén", right = "anggota keluarga"),
+            MatchPair(id = "u6_s6_p2_mp2", left = "住", leftPinyin = "zhù", right = "tinggal"),
+            MatchPair(id = "u6_s6_p2_mp3", left = "爸爸", leftPinyin = "bàba", right = "ayah"),
+            MatchPair(id = "u6_s6_p2_mp4", left = "妈妈", leftPinyin = "māma", right = "ibu")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (meja -> zhuōzi)
     Exercise(
         id = "u6_s6_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "meja",
-        sentenceWithBlank = "桌子 (________)",
-        targetHanzi = "桌子",
-        targetPinyin = "zhuōzi",
-        correctAnswer = "zhuozi",
-        keyboardKeys = listOf("z", "h", "u", "o", "i", "a", "e", "b", "d", "g", "j"),
-        audioToSpeak = "桌子"
+        prompt = "Ketik pinyin yang tepat",
+        hanziPrompt = "家人",
+        pinyinPrompt = "jiārén",
+        audioText = "家人",
+        targetWord = "家人",
+        correctAnswer = "jiaren",
+        keyboardKeys = listOf("j", "i", "a", "r", "e", "n")
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u6_s6_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Saya punya dua orang anak.",
-        targetHanzi = "我 有 两 个 孩子。",
-        targetPinyin = "Wǒ yǒu liǎng gè háizi.",
-        wordChips = listOf("我:wǒ", "有:yǒu", "两:liǎng", "个:gè", "孩子:háizi", "三:sān"),
-        correctAnswer = "我,有,两,个,孩子",
-        illustrationRes = 0,
-        audioToSpeak = "我有两个孩子。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        prompt = "Ketik pinyin yang tepat",
+        hanziPrompt = "住",
+        pinyinPrompt = "zhù",
+        audioText = "住",
+        targetWord = "住",
+        correctAnswer = "zhu",
+        keyboardKeys = listOf("z", "h", "u")
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u6_s6_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "他 坐 在 椅子 上。",
-        targetPinyin = "Tā zuò zài yǐzi shang.",
-        targetTranslation = "Dia duduk di kursi.",
-        correctAnswer = "Tā zuò zài yǐzi shang.\n他 坐 在 椅子 上。",
+        prompt = "Pilih terjemahan yang tepat",
+        hanziPrompt = "周末我 喜欢 和 家人 一起 吃饭",
+        pinyinPrompt = "Zhōumòwǒ xǐhuan hé jiārén yìqǐ chīfàn",
+        audioText = "周末我喜欢和家人一起吃饭。",
         options = listOf(
-            "Tā zuò zài yǐzi shang.\n他 坐 在 椅子 上。",
-            "Wǒ zuò zài yǐzi shang.\n我 坐 在 椅子 上。",
-            "Tā zuò zài zhuōzi shang.\n他 坐 在 桌子 上。"
+            ExerciseOption(id = "u6_s6_p2_q6_o1", text = "Akhir pekan saya suka makan bersama keluarga.", isCorrect = true),
+            ExerciseOption(id = "u6_s6_p2_q6_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
+            ExerciseOption(id = "u6_s6_p2_q6_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
+            ExerciseOption(id = "u6_s6_p2_q6_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
         ),
-        audioToSpeak = "他坐在椅子上。"
+        correctAnswer = "Akhir pekan saya suka makan bersama keluarga."
     ),
-
-    // 7. Soal 7: Pilihan Gambar (孩子 -> anak)
     Exercise(
         id = "u6_s6_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "孩子",
-        targetPinyin = "háizi",
-        targetTranslation = "anak",
-        correctAnswer = "anak",
-        audioToSpeak = "孩子",
-        pictureOptions = listOf(
-            PictureOption("u6_s6_p2_opt7_1", "anak", "", R.drawable.ic_fam_child, true),
-            PictureOption("u6_s6_p2_opt7_2", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u6_s6_p2_opt7_3", "ibu", "", R.drawable.ic_fam_mother, false),
-            PictureOption("u6_s6_p2_opt7_4", "rumah", "", R.drawable.art_fam_home, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        prompt = "Pilih terjemahan yang tepat",
+        hanziPrompt = "我们 住在离 学校 很近 的 地方",
+        pinyinPrompt = "Wǒmen zhùzàilí xuéxiào hěnjìn de dìfang",
+        audioText = "我们住在离学校很近的地方。",
+        options = listOf(
+            ExerciseOption(id = "u6_s6_p2_q7_o1", text = "Kami tinggal di tempat yang sangat dekat dengan sekolah.", isCorrect = true),
+            ExerciseOption(id = "u6_s6_p2_q7_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
+            ExerciseOption(id = "u6_s6_p2_q7_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
+            ExerciseOption(id = "u6_s6_p2_q7_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+        ),
+        correctAnswer = "Kami tinggal di tempat yang sangat dekat dengan sekolah."
     ),
-
-    // 8. Soal 8: Ketik Pinyin (anak -> háizi)
     Exercise(
         id = "u6_s6_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "anak",
-        sentenceWithBlank = "孩子 (________)",
-        targetHanzi = "孩子",
-        targetPinyin = "háizi",
-        correctAnswer = "haizi",
-        keyboardKeys = listOf("h", "a", "i", "z", "e", "o", "u", "b", "d", "g", "j"),
-        audioToSpeak = "孩子"
+        type = ExerciseType.FILL_BLANK,
+        prompt = "Lengkapi terjemahan kalimat: \"Akhir pekan saya suka makan bersama keluarga.\" (arti 家人 = ________)",
+        hanziPrompt = "周末我 喜欢 和 家人 一起 吃饭",
+        pinyinPrompt = "Zhōumòwǒ xǐhuan hé jiārén yìqǐ chīfàn",
+        audioText = "周末我喜欢和家人一起吃饭。",
+        options = listOf(
+            ExerciseOption(id = "u6_s6_p2_q8_o1", text = "anggota keluarga", isCorrect = true),
+            ExerciseOption(id = "u6_s6_p2_q8_o2", text = "ayah", isCorrect = false),
+            ExerciseOption(id = "u6_s6_p2_q8_o3", text = "ibu", isCorrect = false),
+            ExerciseOption(id = "u6_s6_p2_q8_o4", text = "kakak laki-laki", isCorrect = false)
+        ),
+        correctAnswer = "anggota keluarga"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Grand Evaluasi Bab 6)
     Exercise(
         id = "u6_s6_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Keluarga saya tinggal di Beijing.",
-        targetHanzi = "我 家人 住 在 北京。",
-        targetPinyin = "Wǒ jiārén zhù zài Běijīng.",
-        wordChips = listOf("我:wǒ", "家人:jiārén", "住:zhù", "在:zài", "北京:Běijīng", "学校:xuéxiào"),
-        correctAnswer = "我,家人,住,在,北京",
-        audioToSpeak = "我家人住在北京。"
+        prompt = "Apa yang Anda dengar?",
+        hanziPrompt = "Akhir pekan saya suka makan bersama keluarga.",
+        audioText = "周末我喜欢和家人一起吃饭。",
+        wordChips = listOf(
+            WordChip(id = "u6_s6_p2_q9_c1", hanzi = "周末我", pinyin = "Zhōumòwǒ"),
+            WordChip(id = "u6_s6_p2_q9_c2", hanzi = "喜欢", pinyin = "xǐhuan"),
+            WordChip(id = "u6_s6_p2_q9_c3", hanzi = "和", pinyin = "hé"),
+            WordChip(id = "u6_s6_p2_q9_c4", hanzi = "家人", pinyin = "jiārén"),
+            WordChip(id = "u6_s6_p2_q9_c5", hanzi = "一起", pinyin = "yìqǐ"),
+            WordChip(id = "u6_s6_p2_q9_c6", hanzi = "吃饭", pinyin = "chīfàn")
+        ),
+        correctOrder = listOf("周末我", "喜欢", "和", "家人", "一起", "吃饭"),
+        correctAnswer = "周末我喜欢和家人一起吃饭"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Grand Review Bab 6)
     Exercise(
-        id = "u6_s6_p2_m10_1",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u6_s6_p2_m10_1", "住在北京", "zhù zài Běijīng", "tinggal di Beijing"),
-            MatchPairItem("u6_s6_p2_m10_2", "桌子和椅子", "zhuōzi hé yǐzi", "meja dan kursi"),
-            MatchPairItem("u6_s6_p2_m10_3", "四口人", "sì kǒu rén", "empat orang"),
-            MatchPairItem("u6_s6_p2_m10_4", "爱家人", "ài jiārén", "sayang keluarga")
-        )
+        id = "u6_s6_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        prompt = "Susun kalimat Mandarin yang tepat",
+        hanziPrompt = "Kami tinggal di tempat yang sangat dekat dengan sekolah.",
+        audioText = "我们住在离学校很近的地方。",
+        wordChips = listOf(
+            WordChip(id = "u6_s6_p2_q10_c1", hanzi = "我们", pinyin = "Wǒmen"),
+            WordChip(id = "u6_s6_p2_q10_c2", hanzi = "住在离", pinyin = "zhùzàilí"),
+            WordChip(id = "u6_s6_p2_q10_c3", hanzi = "学校", pinyin = "xuéxiào"),
+            WordChip(id = "u6_s6_p2_q10_c4", hanzi = "很近", pinyin = "hěnjìn"),
+            WordChip(id = "u6_s6_p2_q10_c5", hanzi = "的", pinyin = "de"),
+            WordChip(id = "u6_s6_p2_q10_c6", hanzi = "地方", pinyin = "dìfang")
+        ),
+        correctOrder = listOf("我们", "住在离", "学校", "很近", "的", "地方"),
+        correctAnswer = "我们住在离学校很近的地方"
     )
 )

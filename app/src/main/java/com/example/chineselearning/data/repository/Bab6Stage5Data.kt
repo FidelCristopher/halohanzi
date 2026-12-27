@@ -1,309 +1,296 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 6 - Stage 5: Anak-anak & Anggota Keluarga
+ * Kosakata: 孩子 (háizi), 小朋友 (xiǎopéngyǒu), 口 (kǒu)
+ */
 
 val bab6Stage5Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (岁 -> tahun umur)
     Exercise(
         id = "u6_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "岁",
-        targetPinyin = "suì",
-        targetTranslation = "tahun (umur)",
-        correctAnswer = "tahun (umur)",
-        audioToSpeak = "岁",
-        pictureOptions = listOf(
-            PictureOption("u6_s5_p1_opt1", "tahun (umur)", "", R.drawable.ic_birthday_cake, true),
-            PictureOption("u6_s5_p1_opt2", "jam", "", R.drawable.art_time_clock, false),
-            PictureOption("u6_s5_p1_opt3", "uang", "", R.drawable.art_yuan_currency, false),
-            PictureOption("u6_s5_p1_opt4", "buku", "", R.drawable.art_edu_book_chinese, false)
-        )
+        prompt = "Pilih gambar yang tepat untuk arti kata ini",
+        hanziPrompt = "孩子",
+        pinyinPrompt = "háizi",
+        audioText = "孩子",
+        options = listOf(
+            ExerciseOption(id = "u6_s5_p1_q1_o1", text = "anak", imageRes = R.drawable.art_two_friends, isCorrect = true),
+            ExerciseOption(id = "u6_s5_p1_q1_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
+            ExerciseOption(id = "u6_s5_p1_q1_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
+            ExerciseOption(id = "u6_s5_p1_q1_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
+        ),
+        correctAnswer = "anak"
     ),
-
-    // 2. Soal 2: Susun Kalimat (Kakak laki-laki saya tahun ini 20 tahun.)
     Exercise(
         id = "u6_s5_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Kakak saya tahun ini 20 tahun.",
-        targetHanzi = "我 哥哥 今年 二十 岁。",
-        targetPinyin = "Wǒ gēge jīnnián èrshí suì.",
-        wordChips = listOf("我:wǒ", "哥哥:gēge", "今年:jīnnián", "二十:èrshí", "岁:suì", "弟弟:dìdi"),
-        correctAnswer = "我,哥哥,今年,二十,岁",
-        audioToSpeak = "我哥哥今年二十岁。"
+        type = ExerciseType.PICTURE_CHOICE,
+        prompt = "Pilih gambar yang tepat untuk arti kata ini",
+        hanziPrompt = "小朋友",
+        pinyinPrompt = "xiǎopéngyǒu",
+        audioText = "小朋友",
+        options = listOf(
+            ExerciseOption(id = "u6_s5_p1_q2_o1", text = "anak kecil / adik kecil", imageRes = R.drawable.art_two_friends, isCorrect = true),
+            ExerciseOption(id = "u6_s5_p1_q2_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
+            ExerciseOption(id = "u6_s5_p1_q2_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
+            ExerciseOption(id = "u6_s5_p1_q2_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
+        ),
+        correctAnswer = "anak kecil / adik kecil"
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Usia Anggota Keluarga)
     Exercise(
         id = "u6_s5_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
+        prompt = "Pasangkan kosakata Mandarin dengan artinya",
         matchPairs = listOf(
-            MatchPairItem("u6_s5_p1_m1", "二十岁", "èrshí suì", "dua puluh tahun"),
-            MatchPairItem("u6_s5_p1_m2", "五岁", "wǔ suì", "lima tahun"),
-            MatchPairItem("u6_s5_p1_m3", "多大", "duō dà", "berapa umur (dewasa)"),
-            MatchPairItem("u6_s5_p1_m4", "几岁", "jǐ suì", "berapa umur (anak)")
+            MatchPair(id = "u6_s5_p1_mp1", left = "孩子", leftPinyin = "háizi", right = "anak"),
+            MatchPair(id = "u6_s5_p1_mp2", left = "小朋友", leftPinyin = "xiǎopéngyǒu", right = "anak kecil / adik kecil"),
+            MatchPair(id = "u6_s5_p1_mp3", left = "爸爸", leftPinyin = "bàba", right = "ayah"),
+            MatchPair(id = "u6_s5_p1_mp4", left = "妈妈", leftPinyin = "māma", right = "ibu")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (tahun umur -> suì)
     Exercise(
         id = "u6_s5_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "tahun (umur)",
-        sentenceWithBlank = "岁 (________)",
-        targetHanzi = "岁",
-        targetPinyin = "suì",
-        correctAnswer = "sui",
-        keyboardKeys = listOf("s", "u", "i", "a", "e", "o", "b", "d", "g", "h", "j"),
-        audioToSpeak = "岁"
+        prompt = "Ketik pinyin yang tepat",
+        hanziPrompt = "孩子",
+        pinyinPrompt = "háizi",
+        audioText = "孩子",
+        targetWord = "孩子",
+        correctAnswer = "haizi",
+        keyboardKeys = listOf("h", "a", "i", "z", "i")
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u6_s5_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Anak perempuannya berumur lima tahun.",
-        targetHanzi = "他 女儿 五 岁。",
-        targetPinyin = "Tā nǚ'ér wǔ suì.",
-        wordChips = listOf("他:tā", "女儿:nǚ'ér", "五:wǔ", "岁:suì", "儿子:érzi", "六:liù"),
-        correctAnswer = "他,女儿,五,岁",
-        illustrationRes = 0,
-        audioToSpeak = "他女儿五岁。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        prompt = "Ketik pinyin yang tepat",
+        hanziPrompt = "小朋友",
+        pinyinPrompt = "xiǎopéngyǒu",
+        audioText = "小朋友",
+        targetWord = "小朋友",
+        correctAnswer = "xiaopengyou",
+        keyboardKeys = listOf("x", "i", "a", "o", "p", "e", "n", "g", "y", "o", "u")
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u6_s5_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "你 儿子 几 岁？",
-        targetPinyin = "Nǐ érzi jǐ suì?",
-        targetTranslation = "Berapa umur anak laki-lakimu?",
-        correctAnswer = "Nǐ érzi jǐ suì?\n你 儿子 几 岁？",
+        prompt = "Pilih terjemahan yang tepat",
+        hanziPrompt = "你 家 有 几 口人",
+        pinyinPrompt = "Nǐ jiā yǒu jǐ kǒurén",
+        audioText = "你家有几口人。",
         options = listOf(
-            "Nǐ érzi jǐ suì?\n你 儿子 几 岁？",
-            "Nǐ nǚ'ér jǐ suì?\n你 女儿 几 岁？",
-            "Tā érzi jǐ suì?\n他 儿子 几 岁？"
+            ExerciseOption(id = "u6_s5_p1_q6_o1", text = "Keluargamu ada berapa orang?", isCorrect = true),
+            ExerciseOption(id = "u6_s5_p1_q6_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
+            ExerciseOption(id = "u6_s5_p1_q6_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
+            ExerciseOption(id = "u6_s5_p1_q6_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
         ),
-        audioToSpeak = "你儿子几岁？"
+        correctAnswer = "Keluargamu ada berapa orang?"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (多大 -> berapa umur)
     Exercise(
         id = "u6_s5_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "多大",
-        targetPinyin = "duō dà",
-        targetTranslation = "berapa umur",
-        correctAnswer = "berapa umur",
-        audioToSpeak = "多大",
-        pictureOptions = listOf(
-            PictureOption("u6_s5_p1_opt7_1", "berapa umur", "", R.drawable.ic_birthday_cake, true),
-            PictureOption("u6_s5_p1_opt7_2", "berapa harga", "", R.drawable.ic_price_tag, false),
-            PictureOption("u6_s5_p1_opt7_3", "kapan", "", R.drawable.ic_question_when, false),
-            PictureOption("u6_s5_p1_opt7_4", "siapa", "", R.drawable.art_fam_father, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        prompt = "Pilih terjemahan yang tepat",
+        hanziPrompt = "小朋友 你 真 棒",
+        pinyinPrompt = "Xiǎopéngyǒu nǐ zhēn bàng",
+        audioText = "小朋友你真棒。",
+        options = listOf(
+            ExerciseOption(id = "u6_s5_p1_q7_o1", text = "Adik kecil, kamu hebat sekali.", isCorrect = true),
+            ExerciseOption(id = "u6_s5_p1_q7_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
+            ExerciseOption(id = "u6_s5_p1_q7_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
+            ExerciseOption(id = "u6_s5_p1_q7_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+        ),
+        correctAnswer = "Adik kecil, kamu hebat sekali."
     ),
-
-    // 8. Soal 8: Ketik Pinyin (berapa umur -> duōdà)
     Exercise(
         id = "u6_s5_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "berapa umur",
-        sentenceWithBlank = "多大 (________)",
-        targetHanzi = "多大",
-        targetPinyin = "duōdà",
-        correctAnswer = "duoda",
-        keyboardKeys = listOf("d", "u", "o", "a", "e", "i", "b", "g", "h", "j", "l"),
-        audioToSpeak = "多大"
+        type = ExerciseType.FILL_BLANK,
+        prompt = "Lengkapi terjemahan kalimat: \"Keluargamu ada berapa orang?\" (arti 孩子 = ________)",
+        hanziPrompt = "你 家 有 几 口人",
+        pinyinPrompt = "Nǐ jiā yǒu jǐ kǒurén",
+        audioText = "你家有几口人。",
+        options = listOf(
+            ExerciseOption(id = "u6_s5_p1_q8_o1", text = "anak", isCorrect = true),
+            ExerciseOption(id = "u6_s5_p1_q8_o2", text = "ayah", isCorrect = false),
+            ExerciseOption(id = "u6_s5_p1_q8_o3", text = "ibu", isCorrect = false),
+            ExerciseOption(id = "u6_s5_p1_q8_o4", text = "kakak laki-laki", isCorrect = false)
+        ),
+        correctAnswer = "anak"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Ibu saya tahun ini 45 tahun.)
     Exercise(
         id = "u6_s5_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Ibu saya tahun ini 45 tahun.",
-        targetHanzi = "我 妈妈 今年 四十五 岁。",
-        targetPinyin = "Wǒ māma jīnnián sìshíwǔ suì.",
-        wordChips = listOf("我:wǒ", "妈妈:māma", "今年:jīnnián", "四十五:sìshíwǔ", "岁:suì", "爸爸:bàba"),
-        correctAnswer = "我,妈妈,今年,四十五,岁",
-        audioToSpeak = "我妈妈今年四十五岁。"
+        prompt = "Apa yang Anda dengar?",
+        hanziPrompt = "Keluargamu ada berapa orang?",
+        audioText = "你家有几口人。",
+        wordChips = listOf(
+            WordChip(id = "u6_s5_p1_q9_c1", hanzi = "你", pinyin = "Nǐ"),
+            WordChip(id = "u6_s5_p1_q9_c2", hanzi = "家", pinyin = "jiā"),
+            WordChip(id = "u6_s5_p1_q9_c3", hanzi = "有", pinyin = "yǒu"),
+            WordChip(id = "u6_s5_p1_q9_c4", hanzi = "几", pinyin = "jǐ"),
+            WordChip(id = "u6_s5_p1_q9_c5", hanzi = "口人", pinyin = "kǒurén")
+        ),
+        correctOrder = listOf("你", "家", "有", "几", "口人"),
+        correctAnswer = "你家有几口人"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Umur Keluarga)
     Exercise(
-        id = "u6_s5_p1_m10_1",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u6_s5_p1_m10_1", "我哥哥", "wǒ gēge", "kakak laki-laki"),
-            MatchPairItem("u6_s5_p1_m10_2", "我妹妹", "wǒ mèimei", "adik perempuan"),
-            MatchPairItem("u6_s5_p1_m10_3", "今年多大", "jīnnián duō dà", "berapa umur tahun ini"),
-            MatchPairItem("u6_s5_p1_m10_4", "七岁", "qī suì", "tujuh tahun")
-        )
+        id = "u6_s5_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        prompt = "Susun kalimat Mandarin yang tepat",
+        hanziPrompt = "Adik kecil, kamu hebat sekali.",
+        audioText = "小朋友你真棒。",
+        wordChips = listOf(
+            WordChip(id = "u6_s5_p1_q10_c1", hanzi = "小朋友", pinyin = "Xiǎopéngyǒu"),
+            WordChip(id = "u6_s5_p1_q10_c2", hanzi = "你", pinyin = "nǐ"),
+            WordChip(id = "u6_s5_p1_q10_c3", hanzi = "真", pinyin = "zhēn"),
+            WordChip(id = "u6_s5_p1_q10_c4", hanzi = "棒", pinyin = "bàng")
+        ),
+        correctOrder = listOf("小朋友", "你", "真", "棒"),
+        correctAnswer = "小朋友你真棒"
     )
 )
 
 val bab6Stage5Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (今年 -> tahun ini)
     Exercise(
         id = "u6_s5_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "今年",
-        targetPinyin = "jīnnián",
-        targetTranslation = "tahun ini",
-        correctAnswer = "tahun ini",
-        audioToSpeak = "今年",
-        pictureOptions = listOf(
-            PictureOption("u6_s5_p2_opt1", "tahun ini", "", R.drawable.art_calendar_clock, true),
-            PictureOption("u6_s5_p2_opt2", "kemarin", "", R.drawable.ic_cal_yesterday, false),
-            PictureOption("u6_s5_p2_opt3", "tahun depan", "", R.drawable.ic_cal_next_year, false),
-            PictureOption("u6_s5_p2_opt4", "hari ini", "", R.drawable.art_cal_today, false)
-        )
+        prompt = "Pilih gambar yang tepat untuk arti kata ini",
+        hanziPrompt = "小朋友",
+        pinyinPrompt = "xiǎopéngyǒu",
+        audioText = "小朋友",
+        options = listOf(
+            ExerciseOption(id = "u6_s5_p2_q1_o1", text = "anak kecil / adik kecil", imageRes = R.drawable.art_two_friends, isCorrect = true),
+            ExerciseOption(id = "u6_s5_p2_q1_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
+            ExerciseOption(id = "u6_s5_p2_q1_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
+            ExerciseOption(id = "u6_s5_p2_q1_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
+        ),
+        correctAnswer = "anak kecil / adik kecil"
     ),
-
-    // 2. Soal 2: Susun Kalimat (Ayahmu tahun ini berapa umur?)
     Exercise(
         id = "u6_s5_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Ayahmu tahun ini berapa umur?",
-        targetHanzi = "你 爸爸 今年 多大？",
-        targetPinyin = "Nǐ bàba jīnnián duō dà?",
-        wordChips = listOf("你:nǐ", "爸爸:bàba", "今年:jīnnián", "多大:duō dà", "妈妈:māma", "岁:suì"),
-        correctAnswer = "你,爸爸,今年,多大",
-        audioToSpeak = "你爸爸今年多大？"
+        type = ExerciseType.PICTURE_CHOICE,
+        prompt = "Pilih gambar yang tepat untuk arti kata ini",
+        hanziPrompt = "口",
+        pinyinPrompt = "kǒu",
+        audioText = "口",
+        options = listOf(
+            ExerciseOption(id = "u6_s5_p2_q2_o1", text = "orang (anggota keluarga)", imageRes = R.drawable.art_fam_home, isCorrect = true),
+            ExerciseOption(id = "u6_s5_p2_q2_o2", text = "teh", imageRes = R.drawable.art_food_tea, isCorrect = false),
+            ExerciseOption(id = "u6_s5_p2_q2_o3", text = "sepatu", imageRes = R.drawable.art_cloth_shoes, isCorrect = false),
+            ExerciseOption(id = "u6_s5_p2_q2_o4", text = "payung", imageRes = R.drawable.art_cloth_umbrella, isCorrect = false)
+        ),
+        correctAnswer = "orang (anggota keluarga)"
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Relasi Umur & Keluarga)
     Exercise(
         id = "u6_s5_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
+        prompt = "Pasangkan kosakata Mandarin dengan artinya",
         matchPairs = listOf(
-            MatchPairItem("u6_s5_p2_m1", "你爸爸", "nǐ bàba", "ayahmu"),
-            MatchPairItem("u6_s5_p2_m2", "你妈妈", "nǐ māma", "ibumu"),
-            MatchPairItem("u6_s5_p2_m3", "今年多大", "jīnnián duō dà", "berapa umur tahun ini"),
-            MatchPairItem("u6_s5_p2_m4", "五十岁", "wǔshí suì", "lima puluh tahun")
+            MatchPair(id = "u6_s5_p2_mp1", left = "小朋友", leftPinyin = "xiǎopéngyǒu", right = "anak kecil / adik kecil"),
+            MatchPair(id = "u6_s5_p2_mp2", left = "口", leftPinyin = "kǒu", right = "orang (anggota keluarga)"),
+            MatchPair(id = "u6_s5_p2_mp3", left = "爸爸", leftPinyin = "bàba", right = "ayah"),
+            MatchPair(id = "u6_s5_p2_mp4", left = "妈妈", leftPinyin = "māma", right = "ibu")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (tahun ini -> jīnnián)
     Exercise(
         id = "u6_s5_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "tahun ini",
-        sentenceWithBlank = "今年 (________)",
-        targetHanzi = "今年",
-        targetPinyin = "jīnnián",
-        correctAnswer = "jinnian",
-        keyboardKeys = listOf("j", "i", "n", "a", "e", "o", "u", "b", "d", "g", "h"),
-        audioToSpeak = "今年"
+        prompt = "Ketik pinyin yang tepat",
+        hanziPrompt = "小朋友",
+        pinyinPrompt = "xiǎopéngyǒu",
+        audioText = "小朋友",
+        targetWord = "小朋友",
+        correctAnswer = "xiaopengyou",
+        keyboardKeys = listOf("x", "i", "a", "o", "p", "e", "n", "g", "y", "o", "u")
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u6_s5_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Adik laki-laki saya berumur sepuluh tahun.",
-        targetHanzi = "我 弟弟 十 岁。",
-        targetPinyin = "Wǒ dìdi shí suì.",
-        wordChips = listOf("我:wǒ", "弟弟:dìdi", "十:shí", "岁:suì", "哥哥:gēge", "九:jiǔ"),
-        correctAnswer = "我,弟弟,十,岁",
-        illustrationRes = 0,
-        audioToSpeak = "我弟弟十岁。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        prompt = "Ketik pinyin yang tepat",
+        hanziPrompt = "口",
+        pinyinPrompt = "kǒu",
+        audioText = "口",
+        targetWord = "口",
+        correctAnswer = "kou",
+        keyboardKeys = listOf("k", "o", "u")
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u6_s5_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
-        title = "Pilih terjemahan yang benar",
-        targetHanzi = "我 妹妹 六 岁。",
-        targetPinyin = "Wǒ mèimei liù suì.",
-        targetTranslation = "Adik perempuan saya berumur enam tahun.",
-        correctAnswer = "Wǒ mèimei liù suì.\n我 妹妹 六 岁。",
+        prompt = "Pilih terjemahan yang tepat",
+        hanziPrompt = "我家 一共 有 四 口 人",
+        pinyinPrompt = "Wǒjiā yígòng yǒu sì kǒu rén",
+        audioText = "我家一共有四口人。",
         options = listOf(
-            "Wǒ mèimei liù suì.\n我 妹妹 六 岁。",
-            "Wǒ jiějie liù suì.\n我 姐姐 六 岁。",
-            "Tā mèimei liù suì.\n他 妹妹 六 岁。"
+            ExerciseOption(id = "u6_s5_p2_q6_o1", text = "Keluarga saya total terdiri dari empat orang.", isCorrect = true),
+            ExerciseOption(id = "u6_s5_p2_q6_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
+            ExerciseOption(id = "u6_s5_p2_q6_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
+            ExerciseOption(id = "u6_s5_p2_q6_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
         ),
-        audioToSpeak = "我妹妹六岁。"
+        correctAnswer = "Keluarga saya total terdiri dari empat orang."
     ),
-
-    // 7. Soal 7: Pilihan Gambar (几岁 -> berapa umur anak)
     Exercise(
         id = "u6_s5_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "几岁",
-        targetPinyin = "jǐ suì",
-        targetTranslation = "berapa umur (anak)",
-        correctAnswer = "berapa umur (anak)",
-        audioToSpeak = "几岁",
-        pictureOptions = listOf(
-            PictureOption("u6_s5_p2_opt7_1", "berapa umur (anak)", "", R.drawable.ic_cake_two_candles, true),
-            PictureOption("u6_s5_p2_opt7_2", "anggota keluarga", "", R.drawable.ic_fam_family_group, false),
-            PictureOption("u6_s5_p2_opt7_3", "jam", "", R.drawable.art_time_clock, false),
-            PictureOption("u6_s5_p2_opt7_4", "berapa harga", "", R.drawable.ic_price_tag, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        prompt = "Pilih terjemahan yang tepat",
+        hanziPrompt = "公园 里有 很多 孩子 在 玩",
+        pinyinPrompt = "Gōngyuán lǐyǒu hěnduō háizi zài wán",
+        audioText = "公园里有很多孩子在玩。",
+        options = listOf(
+            ExerciseOption(id = "u6_s5_p2_q7_o1", text = "Di taman ada banyak anak-anak yang sedang bermain.", isCorrect = true),
+            ExerciseOption(id = "u6_s5_p2_q7_o2", text = "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.", isCorrect = false),
+            ExerciseOption(id = "u6_s5_p2_q7_o3", text = "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.", isCorrect = false),
+            ExerciseOption(id = "u6_s5_p2_q7_o4", text = "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah.", isCorrect = false)
+        ),
+        correctAnswer = "Di taman ada banyak anak-anak yang sedang bermain."
     ),
-
-    // 8. Soal 8: Ketik Pinyin (berapa umur -> jǐsuì)
     Exercise(
         id = "u6_s5_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "berapa umur (anak)",
-        sentenceWithBlank = "几岁 (________)",
-        targetHanzi = "几岁",
-        targetPinyin = "jǐsuì",
-        correctAnswer = "jisui",
-        keyboardKeys = listOf("j", "i", "s", "u", "a", "e", "o", "b", "d", "g", "h"),
-        audioToSpeak = "几岁"
+        type = ExerciseType.FILL_BLANK,
+        prompt = "Lengkapi terjemahan kalimat: \"Keluarga saya total terdiri dari empat orang.\" (arti 小朋友 = ________)",
+        hanziPrompt = "我家 一共 有 四 口 人",
+        pinyinPrompt = "Wǒjiā yígòng yǒu sì kǒu rén",
+        audioText = "我家一共有四口人。",
+        options = listOf(
+            ExerciseOption(id = "u6_s5_p2_q8_o1", text = "anak kecil", isCorrect = true),
+            ExerciseOption(id = "u6_s5_p2_q8_o2", text = "ayah", isCorrect = false),
+            ExerciseOption(id = "u6_s5_p2_q8_o3", text = "ibu", isCorrect = false),
+            ExerciseOption(id = "u6_s5_p2_q8_o4", text = "kakak laki-laki", isCorrect = false)
+        ),
+        correctAnswer = "anak kecil"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Dia berumur delapan belas tahun.)
     Exercise(
         id = "u6_s5_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Dia berumur delapan belas tahun.",
-        targetHanzi = "他 十八 岁。",
-        targetPinyin = "Tā shíbā suì.",
-        wordChips = listOf("他:tā", "十八:shíbā", "岁:suì", "我:wǒ", "二十:èrshí"),
-        correctAnswer = "他,十八,岁",
-        audioToSpeak = "他十八岁。"
+        prompt = "Apa yang Anda dengar?",
+        hanziPrompt = "Keluarga saya total terdiri dari empat orang.",
+        audioText = "我家一共有四口人。",
+        wordChips = listOf(
+            WordChip(id = "u6_s5_p2_q9_c1", hanzi = "我家", pinyin = "Wǒjiā"),
+            WordChip(id = "u6_s5_p2_q9_c2", hanzi = "一共", pinyin = "yígòng"),
+            WordChip(id = "u6_s5_p2_q9_c3", hanzi = "有", pinyin = "yǒu"),
+            WordChip(id = "u6_s5_p2_q9_c4", hanzi = "四", pinyin = "sì"),
+            WordChip(id = "u6_s5_p2_q9_c5", hanzi = "口", pinyin = "kǒu"),
+            WordChip(id = "u6_s5_p2_q9_c6", hanzi = "人", pinyin = "rén")
+        ),
+        correctOrder = listOf("我家", "一共", "有", "四", "口", "人"),
+        correctAnswer = "我家一共有四口人"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Usia & Saudara)
     Exercise(
-        id = "u6_s5_p2_m10_1",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u6_s5_p2_m10_1", "十八岁", "shíbā suì", "18 tahun"),
-            MatchPairItem("u6_s5_p2_m10_2", "十岁", "shí suì", "10 tahun"),
-            MatchPairItem("u6_s5_p2_m10_3", "六岁", "liù suì", "6 tahun"),
-            MatchPairItem("u6_s5_p2_m10_4", "几岁", "jǐ suì", "berapa umur")
-        )
+        id = "u6_s5_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        prompt = "Susun kalimat Mandarin yang tepat",
+        hanziPrompt = "Di taman ada banyak anak-anak yang sedang bermain.",
+        audioText = "公园里有很多孩子在玩。",
+        wordChips = listOf(
+            WordChip(id = "u6_s5_p2_q10_c1", hanzi = "公园", pinyin = "Gōngyuán"),
+            WordChip(id = "u6_s5_p2_q10_c2", hanzi = "里有", pinyin = "lǐyǒu"),
+            WordChip(id = "u6_s5_p2_q10_c3", hanzi = "很多", pinyin = "hěnduō"),
+            WordChip(id = "u6_s5_p2_q10_c4", hanzi = "孩子", pinyin = "háizi"),
+            WordChip(id = "u6_s5_p2_q10_c5", hanzi = "在", pinyin = "zài"),
+            WordChip(id = "u6_s5_p2_q10_c6", hanzi = "玩", pinyin = "wán")
+        ),
+        correctOrder = listOf("公园", "里有", "很多", "孩子", "在", "玩"),
+        correctAnswer = "公园里有很多孩子在玩"
     )
 )
