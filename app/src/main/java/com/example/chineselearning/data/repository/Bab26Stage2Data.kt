@@ -1,15 +1,32 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 26 - Stage 2: Nyaman & Obat
+ * Kosakata: 舒服 (shūfu), 药 (yào)
+ */
 
 val bab26Stage2Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (药 -> obat)
     Exercise(
         id = "u26_s2_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "舒服",
+        targetPinyin = "shūfu",
+        targetTranslation = "nyaman / enak badan",
+        correctAnswer = "nyaman / enak badan",
+        audioToSpeak = "舒服",
+        pictureOptions = listOf(
+            PictureOption("u26_s2_p1_p1_1", "nyaman / enak badan", "", R.drawable.art_action_eat, true),
+            PictureOption("u26_s2_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u26_s2_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u26_s2_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u26_s2_p1_q2",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
         targetHanzi = "药",
@@ -18,43 +35,38 @@ val bab26Stage2Part1Exercises = listOf(
         correctAnswer = "obat",
         audioToSpeak = "药",
         pictureOptions = listOf(
-            PictureOption("u26_s2_p1_opt1", "obat", "", R.drawable.art_med_pharmacy, true),
-            PictureOption("u26_s2_p1_opt2", "ranjang", "", R.drawable.art_med_bed_rest, false),
-            PictureOption("u26_s2_p1_opt3", "tidur", "", R.drawable.ic_med_rest_sleep, false),
-            PictureOption("u26_s2_p1_opt4", "pusing", "", R.drawable.art_med_headache, false)
+            PictureOption("u26_s2_p1_p2_1", "obat", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u26_s2_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u26_s2_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u26_s2_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Dokter berkata obat ini harus diminum tiga kali sehari.)
-    Exercise(
-        id = "u26_s2_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Obat ini diminum tiga kali sehari.",
-        targetHanzi = "这 种 药 一天 吃 三 次。",
-        targetPinyin = "Zhè zhǒng yào yìtiān chī sān cì.",
-        wordChips = listOf("这:zhè", "种:zhǒng", "药:yào", "一天:yìtiān", "吃:chī", "三:sān", "次。:cì.", "两:liǎng"),
-        correctAnswer = "这,种,药,一天,吃,三,次。",
-        audioToSpeak = "这种药一天吃三次。"
-    ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Obat & Apotek)
     Exercise(
         id = "u26_s2_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u26_s2_p1_m1", "药", "yào", "obat"),
-            MatchPairItem("u26_s2_p1_m2", "药店", "yàodiàn", "apotek / toko obat"),
-            MatchPairItem("u26_s2_p1_m3", "吃药", "chī yào", "minum obat"),
-            MatchPairItem("u26_s2_p1_m4", "三次", "sān cì", "tiga kali")
+            MatchPairItem("u26_s2_p1_q3_1", "舒服", "shūfu", "nyaman / enak badan"),
+            MatchPairItem("u26_s2_p1_q3_2", "药", "yào", "obat"),
+            MatchPairItem("u26_s2_p1_q3_3", "头", "tóu", "kepala"),
+            MatchPairItem("u26_s2_p1_q3_4", "疼", "téng", "sakit / nyeri")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (obat -> yào)
     Exercise(
         id = "u26_s2_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "nyaman / enak badan",
+        sentenceWithBlank = "舒服 (________)",
+        targetHanzi = "舒服",
+        targetPinyin = "shūfu",
+        correctAnswer = "shufu",
+        keyboardKeys = listOf("s", "h", "u", "f", "a", "e", "i", "o", "b", "d", "g", "j"),
+        audioToSpeak = "舒服"
+    ),
+    Exercise(
+        id = "u26_s2_p1_q5",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
         targetTranslation = "obat",
@@ -65,245 +77,209 @@ val bab26Stage2Part1Exercises = listOf(
         keyboardKeys = listOf("y", "a", "o", "e", "i", "u", "b", "d", "g", "h", "j", "l"),
         audioToSpeak = "药"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
-    Exercise(
-        id = "u26_s2_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Di seberang jalan ada sebuah apotek.",
-        targetHanzi = "马路 对面 有 一 家 药店。",
-        targetPinyin = "Mǎlù duìmiàn yǒu yì jiā yàodiàn.",
-        wordChips = listOf("马路:mǎlù", "对面:duìmiàn", "有:yǒu", "一:yì", "家:jiā", "药店。:yàodiàn.", "饭馆:fànguǎn"),
-        correctAnswer = "马路,对面,有,一,家,药店。",
-        illustrationRes = 0,
-        audioToSpeak = "马路对面有一家药店。"
-    ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u26_s2_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "你 吃 药 了 没有？",
-        targetPinyin = "Nǐ chī yào le méiyǒu?",
-        targetTranslation = "Kamu sudah minum obat belum?",
-        correctAnswer = "Nǐ chī yào le méiyǒu?\n你 吃 药 了 没有？",
+        targetHanzi = "喝 杯 热茶 很 舒服",
+        targetPinyin = "Hē bēi rèchá hěn shūfu",
+        targetTranslation = "Minum secangkir teh hangat sangat nyaman.",
         options = listOf(
-            "Nǐ chī yào le méiyǒu?\n你 吃 药 了 没有？",
-            "Nǐ chī fàn le méiyǒu?\n你 吃 饭 了 没有？",
-            "Tā chī yào le méiyǒu?\n他 吃 药 了 没有？"
+            "Minum secangkir teh hangat sangat nyaman.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "你吃药了没有？"
+        correctAnswer = "Minum secangkir teh hangat sangat nyaman.",
+        audioToSpeak = "喝杯热茶很舒服。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (药店 -> apotek)
     Exercise(
         id = "u26_s2_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "药店",
-        targetPinyin = "yàodiàn",
-        targetTranslation = "apotek",
-        correctAnswer = "apotek",
-        audioToSpeak = "药店",
-        pictureOptions = listOf(
-            PictureOption("u26_s2_p1_opt7_1", "apotek", "", R.drawable.art_med_pharmacy, true),
-            PictureOption("u26_s2_p1_opt7_2", "ranjang", "", R.drawable.art_med_bed_rest, false),
-            PictureOption("u26_s2_p1_opt7_3", "sehat", "", R.drawable.art_med_healthy, false),
-            PictureOption("u26_s2_p1_opt7_4", "tidur", "", R.drawable.ic_med_rest_sleep, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "记得 按时 吃 药",
+        targetPinyin = "Jìde ànshí chī yào",
+        targetTranslation = "Ingat minum obat tepat waktu.",
+        options = listOf(
+            "Ingat minum obat tepat waktu.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Ingat minum obat tepat waktu.",
+        audioToSpeak = "记得按时吃药。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (apotek -> yàodiàn)
     Exercise(
         id = "u26_s2_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "apotek / toko obat",
-        sentenceWithBlank = "药店 (________)",
-        targetHanzi = "药店",
-        targetPinyin = "yàodiàn",
-        correctAnswer = "yaodian",
-        keyboardKeys = listOf("y", "a", "o", "d", "i", "n", "e", "u", "b", "g", "h", "j"),
-        audioToSpeak = "药店"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "喝 杯 热茶 很 舒服",
+        targetPinyin = "Hē bēi rèchá hěn shūfu",
+        targetTranslation = "Minum secangkir teh hangat sangat nyaman.",
+        sentenceWithBlank = "Minum secangkir teh hangat sangat nyaman. (arti 舒服 = ________)",
+        options = listOf("nyaman", "kepala", "sakit", "obat"),
+        correctAnswer = "nyaman",
+        audioToSpeak = "喝杯热茶很舒服。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Saya pergi ke apotek membeli obat.)
     Exercise(
         id = "u26_s2_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Saya ke apotek beli obat.",
-        targetHanzi = "我 去 药店 买 药。",
-        targetPinyin = "Wǒ qù yàodiàn mǎi yào.",
-        wordChips = listOf("我:wǒ", "去:qù", "药店:yàodiàn", "买:mǎi", "药。:yào.", "卖:mài"),
-        correctAnswer = "我,去,药店,买,药。",
-        audioToSpeak = "我去药店买药。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Minum secangkir teh hangat sangat nyaman.",
+        targetHanzi = "喝 杯 热茶 很 舒服",
+        targetPinyin = "Hē bēi rèchá hěn shūfu",
+        wordChips = listOf("喝:Hē", "杯:bēi", "热茶:rèchá", "很:hěn", "舒服:shūfu"),
+        correctAnswer = "喝,杯,热茶,很,舒服",
+        illustrationRes = 0,
+        audioToSpeak = "喝杯热茶很舒服。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Obat & Apotek)
     Exercise(
-        id = "u26_s2_p1_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u26_s2_p1_m10_1", "买药", "mǎi yào", "beli obat"),
-            MatchPairItem("u26_s2_p1_m10_2", "去药店", "qù yàodiàn", "ke apotek"),
-            MatchPairItem("u26_s2_p1_m10_3", "吃完药", "chī wán yào", "selesai minum obat"),
-            MatchPairItem("u26_s2_p1_m10_4", "一家药店", "yì jiā yàodiàn", "sebuah apotek")
-        )
+        id = "u26_s2_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Ingat minum obat tepat waktu.",
+        targetHanzi = "记得 按时 吃 药",
+        targetPinyin = "Jìde ànshí chī yào",
+        wordChips = listOf("记得:Jìde", "按时:ànshí", "吃:chī", "药:yào"),
+        correctAnswer = "记得,按时,吃,药",
+        audioToSpeak = "记得按时吃药。"
     )
 )
 
 val bab26Stage2Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (床 -> ranjang / tempat tidur)
     Exercise(
         id = "u26_s2_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "床",
-        targetPinyin = "chuáng",
-        targetTranslation = "ranjang / tempat tidur",
-        correctAnswer = "ranjang / tempat tidur",
-        audioToSpeak = "床",
+        targetHanzi = "舒服",
+        targetPinyin = "shūfu",
+        targetTranslation = "nyaman / enak badan",
+        correctAnswer = "nyaman / enak badan",
+        audioToSpeak = "舒服",
         pictureOptions = listOf(
-            PictureOption("u26_s2_p2_opt1", "ranjang", "", R.drawable.art_med_bed_rest, true),
-            PictureOption("u26_s2_p2_opt2", "istirahat", "", R.drawable.ic_med_rest_sleep, false),
-            PictureOption("u26_s2_p2_opt3", "obat", "", R.drawable.art_med_pharmacy, false),
-            PictureOption("u26_s2_p2_opt4", "sehat", "", R.drawable.art_med_healthy, false)
+            PictureOption("u26_s2_p2_p1_1", "nyaman / enak badan", "", R.drawable.art_action_eat, true),
+            PictureOption("u26_s2_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u26_s2_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u26_s2_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Pasien sedang beristirahat dengan baik di atas ranjang.)
     Exercise(
         id = "u26_s2_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Pasien istirahat di ranjang.",
-        targetHanzi = "病人 在 床 上 休息。",
-        targetPinyin = "Bìngrén zài chuáng shang xiūxi.",
-        wordChips = listOf("病人:bìngrén", "在:zài", "床:chuáng", "上:shang", "休息。:xiūxi.", "坐:zuò"),
-        correctAnswer = "病人,在,床,上,休息。",
-        audioToSpeak = "病人在床上休息。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "药",
+        targetPinyin = "yào",
+        targetTranslation = "obat",
+        correctAnswer = "obat",
+        audioToSpeak = "药",
+        pictureOptions = listOf(
+            PictureOption("u26_s2_p2_p2_1", "obat", "", R.drawable.art_tour_travel, true),
+            PictureOption("u26_s2_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u26_s2_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u26_s2_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Ranjang & Istirahat)
     Exercise(
-        id = "u26_s2_p2_m3",
+        id = "u26_s2_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u26_s2_p2_m1", "床", "chuáng", "ranjang"),
-            MatchPairItem("u26_s2_p2_m2", "休息", "xiūxi", "beristirahat"),
-            MatchPairItem("u26_s2_p2_m3", "起床", "qǐchuáng", "bangun tidur"),
-            MatchPairItem("u26_s2_p2_m4", "一张床", "yì zhāng chuáng", "sebuah ranjang")
+            MatchPairItem("u26_s2_p2_q3_1", "舒服", "shūfu", "nyaman / enak badan"),
+            MatchPairItem("u26_s2_p2_q3_2", "药", "yào", "obat"),
+            MatchPairItem("u26_s2_p2_q3_3", "头", "tóu", "kepala"),
+            MatchPairItem("u26_s2_p2_q3_4", "疼", "téng", "sakit / nyeri")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (ranjang -> chuáng)
     Exercise(
         id = "u26_s2_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "ranjang / tempat tidur",
-        sentenceWithBlank = "床 (________)",
-        targetHanzi = "床",
-        targetPinyin = "chuáng",
-        correctAnswer = "chuang",
-        keyboardKeys = listOf("c", "h", "u", "a", "n", "g", "e", "i", "o", "b", "d", "j"),
-        audioToSpeak = "床"
+        targetTranslation = "nyaman / enak badan",
+        sentenceWithBlank = "舒服 (________)",
+        targetHanzi = "舒服",
+        targetPinyin = "shūfu",
+        correctAnswer = "shufu",
+        keyboardKeys = listOf("s", "h", "u", "f", "a", "e", "i", "o", "b", "d", "g", "j"),
+        audioToSpeak = "舒服"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u26_s2_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Kamu cepatlah berbaring di atas ranjang istirahat.",
-        targetHanzi = "你 快 躺 在 床 上 休息。",
-        targetPinyin = "Nǐ kuài tǎng zài chuáng shang xiūxi.",
-        wordChips = listOf("你:nǐ", "快:kuài", "躺:tǎng", "在:zài", "床:chuáng", "上:shang", "休息。:xiūxi.", "看书:kànshū"),
-        correctAnswer = "你,快,躺,在,床,上,休息。",
-        illustrationRes = 0,
-        audioToSpeak = "你快躺在床上休息。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "obat",
+        sentenceWithBlank = "药 (________)",
+        targetHanzi = "药",
+        targetPinyin = "yào",
+        correctAnswer = "yao",
+        keyboardKeys = listOf("y", "a", "o", "e", "i", "u", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "药"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u26_s2_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "这 张 床 非常 大， 也 很 舒服。",
-        targetPinyin = "Zhè zhāng chuáng fēicháng dà, yě hěn shūfu.",
-        targetTranslation = "Ranjang ini sangat besar, dan juga sangat nyaman.",
-        correctAnswer = "Zhè zhāng chuáng fēicháng dà, yě hěn shūfu.\n这 张 床 非常 大， 也 很 舒服。",
+        targetHanzi = "吃了药睡 一觉 现在 感觉 舒服 多了",
+        targetPinyin = "Chīleyàoshuì yíjiào xiànzài gǎnjué shūfu duōle",
+        targetTranslation = "Setelah minum obat dan tidur, sekarang terasa jauh lebih nyaman.",
         options = listOf(
-            "Zhè zhāng chuáng fēicháng dà, yě hěn shūfu.\n这 张 床 非常 大， 也 很 舒服。",
-            "Zhè zhāng chuáng fēicháng xiǎo, bù shūfu.\n这 张 床 非常 小， 不 舒服。",
-            "Zhè bǎ yǐzi fēicháng dà, yě hěn shūfu.\n这 把 椅子 非常 大， 也 很 舒服。"
+            "Setelah minum obat dan tidur, sekarang terasa jauh lebih nyaman.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "这张床非常大，也很舒服。"
+        correctAnswer = "Setelah minum obat dan tidur, sekarang terasa jauh lebih nyaman.",
+        audioToSpeak = "吃了药睡一觉现在感觉舒服多了。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (床 -> tempat tidur)
     Exercise(
         id = "u26_s2_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "床",
-        targetPinyin = "chuáng",
-        targetTranslation = "tempat tidur",
-        correctAnswer = "tempat tidur",
-        audioToSpeak = "床",
-        pictureOptions = listOf(
-            PictureOption("u26_s2_p2_opt7_1", "tempat tidur", "", R.drawable.art_med_bed_rest, true),
-            PictureOption("u26_s2_p2_opt7_2", "obat", "", R.drawable.art_med_pharmacy, false),
-            PictureOption("u26_s2_p2_opt7_3", "sehat", "", R.drawable.art_med_healthy, false),
-            PictureOption("u26_s2_p2_opt7_4", "pusing", "", R.drawable.art_med_headache, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这种 感冒药 饭后 用 温水 服用",
+        targetPinyin = "Zhèzhǒng gǎnmàoyào fànhòu yòng wēnshuǐ fúyòng",
+        targetTranslation = "Obat flu ini diminum dengan air hangat setelah makan.",
+        options = listOf(
+            "Obat flu ini diminum dengan air hangat setelah makan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Obat flu ini diminum dengan air hangat setelah makan.",
+        audioToSpeak = "这种感冒药饭后用温水服用。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (minum obat -> chīyào)
     Exercise(
         id = "u26_s2_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "minum obat",
-        sentenceWithBlank = "吃药 (________)",
-        targetHanzi = "吃药",
-        targetPinyin = "chīyào",
-        correctAnswer = "chiyao",
-        keyboardKeys = listOf("c", "h", "i", "y", "a", "o", "e", "u", "b", "d", "g", "j"),
-        audioToSpeak = "吃药"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "吃了药睡 一觉 现在 感觉 舒服 多了",
+        targetPinyin = "Chīleyàoshuì yíjiào xiànzài gǎnjué shūfu duōle",
+        targetTranslation = "Setelah minum obat dan tidur, sekarang terasa jauh lebih nyaman.",
+        sentenceWithBlank = "Setelah minum obat dan tidur, sekarang terasa jauh lebih nyaman. (arti 舒服 = ________)",
+        options = listOf("nyaman", "kepala", "sakit", "obat"),
+        correctAnswer = "nyaman",
+        audioToSpeak = "吃了药睡一觉现在感觉舒服多了。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Minum obat lalu tidur di ranjang.)
     Exercise(
         id = "u26_s2_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Minum obat lalu tidur di ranjang.",
-        targetHanzi = "吃 了 药 在 床 上 睡。",
-        targetPinyin = "Chī le yào zài chuáng shang shuì.",
-        wordChips = listOf("吃:chī", "了:le", "药:yào", "在:zài", "床:chuáng", "上:shang", "睡。:shuì.", "玩:wán"),
-        correctAnswer = "吃,了,药,在,床,上,睡。",
-        audioToSpeak = "吃了药在床上睡。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Setelah minum obat dan tidur, sekarang terasa jauh lebih nyaman.",
+        targetHanzi = "吃了药睡 一觉 现在 感觉 舒服 多了",
+        targetPinyin = "Chīleyàoshuì yíjiào xiànzài gǎnjué shūfu duōle",
+        wordChips = listOf("吃了药睡:Chīleyàoshuì", "一觉:yíjiào", "现在:xiànzài", "感觉:gǎnjué", "舒服:shūfu", "多了:duōle"),
+        correctAnswer = "吃了药睡,一觉,现在,感觉,舒服,多了",
+        illustrationRes = 0,
+        audioToSpeak = "吃了药睡一觉现在感觉舒服多了。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Istirahat di Ranjang)
     Exercise(
-        id = "u26_s2_p2_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u26_s2_p2_m10_1", "床", "chuáng", "tempat tidur"),
-            MatchPairItem("u26_s2_p2_m10_2", "吃药", "chī yào", "minum obat"),
-            MatchPairItem("u26_s2_p2_m10_3", "躺在床上", "tǎng zài chuáng shang", "baring di kasur"),
-            MatchPairItem("u26_s2_p2_m10_4", "好好休息", "hǎohāo xiūxi", "istirahat nyenyak")
-        )
+        id = "u26_s2_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Obat flu ini diminum dengan air hangat setelah makan.",
+        targetHanzi = "这种 感冒药 饭后 用 温水 服用",
+        targetPinyin = "Zhèzhǒng gǎnmàoyào fànhòu yòng wēnshuǐ fúyòng",
+        wordChips = listOf("这种:Zhèzhǒng", "感冒药:gǎnmàoyào", "饭后:fànhòu", "用:yòng", "温水:wēnshuǐ", "服用:fúyòng"),
+        correctAnswer = "这种,感冒药,饭后,用,温水,服用",
+        audioToSpeak = "这种感冒药饭后用温水服用。"
     )
 )

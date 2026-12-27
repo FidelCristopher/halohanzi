@@ -1,309 +1,285 @@
 package com.example.chineselearning.data.repository
 
 import com.example.chineselearning.R
-import com.example.chineselearning.data.model.Exercise
-import com.example.chineselearning.data.model.ExerciseType
-import com.example.chineselearning.data.model.MatchPairItem
-import com.example.chineselearning.data.model.PictureOption
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 26 - Stage 4: Membantu & Tolong
+ * Kosakata: 帮 (bāng), 帮忙 (bāngmáng)
+ */
 
 val bab26Stage4Part1Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (告诉 -> memberitahu / mengabari)
     Exercise(
         id = "u26_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "告诉",
-        targetPinyin = "gàosu",
-        targetTranslation = "memberitahu / mengabari",
-        correctAnswer = "memberitahu / mengabari",
-        audioToSpeak = "告诉",
+        targetHanzi = "帮",
+        targetPinyin = "bāng",
+        targetTranslation = "membantu",
+        correctAnswer = "membantu",
+        audioToSpeak = "帮",
         pictureOptions = listOf(
-            PictureOption("u26_s4_p1_opt1", "memberitahu", "", R.drawable.art_med_healthy, true),
-            PictureOption("u26_s4_p1_opt2", "sakit", "", R.drawable.art_med_headache, false),
-            PictureOption("u26_s4_p1_opt3", "obat", "", R.drawable.art_med_pharmacy, false),
-            PictureOption("u26_s4_p1_opt4", "ranjang", "", R.drawable.art_med_bed_rest, false)
+            PictureOption("u26_s4_p1_p1_1", "membantu", "", R.drawable.art_two_friends, true),
+            PictureOption("u26_s4_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u26_s4_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u26_s4_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Tolong beritahukan dokter saya sakit kepala.)
     Exercise(
         id = "u26_s4_p1_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Tolong beritahu dokter saya pusing.",
-        targetHanzi = "请 告诉 医生 我 头疼。",
-        targetPinyin = "Qǐng gàosu yīshēng wǒ tóuténg.",
-        wordChips = listOf("请:qǐng", "告诉:gàosu", "医生:yīshēng", "我:wǒ", "头疼。:tóuténg.", "脚疼:jiǎoténg"),
-        correctAnswer = "请,告诉,医生,我,头疼。",
-        audioToSpeak = "请告诉医生我头疼。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "帮忙",
+        targetPinyin = "bāngmáng",
+        targetTranslation = "membantu / memberi pertolongan",
+        correctAnswer = "membantu / memberi pertolongan",
+        audioToSpeak = "帮忙",
+        pictureOptions = listOf(
+            PictureOption("u26_s4_p1_p2_1", "membantu / memberi pertolongan", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u26_s4_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u26_s4_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u26_s4_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Mengabari & Berharap)
     Exercise(
         id = "u26_s4_p1_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u26_s4_p1_m1", "告诉", "gàosu", "memberitahu"),
-            MatchPairItem("u26_s4_p1_m2", "希望", "xīwàng", "berharap / semoga"),
-            MatchPairItem("u26_s4_p1_m3", "早日康复", "zǎorì kāngfù", "lekas sembuh"),
-            MatchPairItem("u26_s4_p1_m4", "好起来", "hǎo qǐlai", "membaik sembuh")
+            MatchPairItem("u26_s4_p1_q3_1", "帮", "bāng", "membantu"),
+            MatchPairItem("u26_s4_p1_q3_2", "帮忙", "bāngmáng", "membantu / memberi pertolongan"),
+            MatchPairItem("u26_s4_p1_q3_3", "头", "tóu", "kepala"),
+            MatchPairItem("u26_s4_p1_q3_4", "疼", "téng", "sakit / nyeri")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (memberitahu -> gàosu)
     Exercise(
         id = "u26_s4_p1_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "memberitahu / mengabarkan",
-        sentenceWithBlank = "告诉 (________)",
-        targetHanzi = "告诉",
-        targetPinyin = "gàosu",
-        correctAnswer = "gaosu",
-        keyboardKeys = listOf("g", "a", "o", "s", "u", "e", "i", "b", "d", "h", "j", "l"),
-        audioToSpeak = "告诉"
+        targetTranslation = "membantu",
+        sentenceWithBlank = "帮 (________)",
+        targetHanzi = "帮",
+        targetPinyin = "bāng",
+        correctAnswer = "bang",
+        keyboardKeys = listOf("b", "a", "n", "g", "e", "i", "o", "u", "d", "h", "j", "l"),
+        audioToSpeak = "帮"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u26_s4_p1_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Saya berharap kamu bisa segera sembuh membaik.",
-        targetHanzi = "我 希望 你 快点 好起来。",
-        targetPinyin = "Wǒ xīwàng nǐ kuàidiǎn hǎoqǐlai.",
-        wordChips = listOf("我:wǒ", "希望:xīwàng", "你:nǐ", "快点:kuàidiǎn", "好起来。:hǎoqǐlai.", "慢:màn"),
-        correctAnswer = "我,希望,你,快点,好起来。",
-        illustrationRes = 0,
-        audioToSpeak = "我希望你快点好起来。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "membantu / memberi pertolongan",
+        sentenceWithBlank = "帮忙 (________)",
+        targetHanzi = "帮忙",
+        targetPinyin = "bāngmáng",
+        correctAnswer = "bangmang",
+        keyboardKeys = listOf("b", "a", "n", "g", "m", "e", "i", "o", "u", "d", "h", "j"),
+        audioToSpeak = "帮忙"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u26_s4_p1_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "请 把 这 件 事 告诉 老师。",
-        targetPinyin = "Qǐng bǎ zhè jiàn shì gàosu lǎoshī.",
-        targetTranslation = "Tolong beritahukan hal ini kepada guru.",
-        correctAnswer = "Qǐng bǎ zhè jiàn shì gàosu lǎoshī.\n请 把 这 件 事 告诉 老师。",
+        targetHanzi = "我来 帮 你 拿 包",
+        targetPinyin = "Wǒlái bāng nǐ ná bāo",
+        targetTranslation = "Sini saya bantu bawakan tasmu.",
         options = listOf(
-            "Qǐng bǎ zhè jiàn shì gàosu lǎoshī.\n请 把 这 件 事 告诉 老师。",
-            "Qǐng bǎ zhè jiàn shì gàosu yīshēng.\n请 把 这 件 事 告诉 医生。",
-            "Qǐng bǎ zhè běn shū sòng gěi lǎoshī.\n请 把 这 本 书 送 给 老师。"
+            "Sini saya bantu bawakan tasmu.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "请把这件事告诉老师。"
+        correctAnswer = "Sini saya bantu bawakan tasmu.",
+        audioToSpeak = "我来帮你拿包。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (希望 -> berharap semoga)
     Exercise(
         id = "u26_s4_p1_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "希望",
-        targetPinyin = "xīwàng",
-        targetTranslation = "berharap / semoga",
-        correctAnswer = "berharap / semoga",
-        audioToSpeak = "希望",
-        pictureOptions = listOf(
-            PictureOption("u26_s4_p1_opt7_1", "harapan sembuh", "", R.drawable.art_med_healthy, true),
-            PictureOption("u26_s4_p1_opt7_2", "demam", "", R.drawable.ic_med_thermometer_fever, false),
-            PictureOption("u26_s4_p1_opt7_3", "pusing", "", R.drawable.art_med_headache, false),
-            PictureOption("u26_s4_p1_opt7_4", "istirahat", "", R.drawable.ic_med_rest_sleep, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "谢谢 你 过来 帮忙",
+        targetPinyin = "Xièxie nǐ guòlái bāngmáng",
+        targetTranslation = "Terima kasih sudah datang membantu.",
+        options = listOf(
+            "Terima kasih sudah datang membantu.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Terima kasih sudah datang membantu.",
+        audioToSpeak = "谢谢你过来帮忙。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (berharap/semoga -> xīwàng)
     Exercise(
         id = "u26_s4_p1_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "berharap / semoga",
-        sentenceWithBlank = "希望 (________)",
-        targetHanzi = "希望",
-        targetPinyin = "xīwàng",
-        correctAnswer = "xiwang",
-        keyboardKeys = listOf("x", "i", "w", "a", "n", "g", "e", "o", "u", "b", "d", "h"),
-        audioToSpeak = "希望"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "我来 帮 你 拿 包",
+        targetPinyin = "Wǒlái bāng nǐ ná bāo",
+        targetTranslation = "Sini saya bantu bawakan tasmu.",
+        sentenceWithBlank = "Sini saya bantu bawakan tasmu. (arti 帮 = ________)",
+        options = listOf("membantu", "kepala", "sakit", "nyaman"),
+        correctAnswer = "membantu",
+        audioToSpeak = "我来帮你拿包。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Semoga semua orang sehat selalu.)
     Exercise(
         id = "u26_s4_p1_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Semoga semua orang sehat.",
-        targetHanzi = "希望 大家 身体 健康。",
-        targetPinyin = "Xīwàng dàjiā shēntǐ jiànkāng.",
-        wordChips = listOf("希望:xīwàng", "大家:dàjiā", "身体:shēntǐ", "健康。:jiànkāng.", "生病:shēngbìng"),
-        correctAnswer = "希望,大家,身体,健康。",
-        audioToSpeak = "希望大家身体健康。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Sini saya bantu bawakan tasmu.",
+        targetHanzi = "我来 帮 你 拿 包",
+        targetPinyin = "Wǒlái bāng nǐ ná bāo",
+        wordChips = listOf("我来:Wǒlái", "帮:bāng", "你:nǐ", "拿:ná", "包:bāo"),
+        correctAnswer = "我来,帮,你,拿,包",
+        illustrationRes = 0,
+        audioToSpeak = "我来帮你拿包。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Doa Kesembuhan)
     Exercise(
-        id = "u26_s4_p1_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u26_s4_p1_m10_1", "希望", "xīwàng", "semoga"),
-            MatchPairItem("u26_s4_p1_m10_2", "告诉", "gàosu", "memberitahu"),
-            MatchPairItem("u26_s4_p1_m3", "身体健康", "shēntǐ jiànkāng", "badan sehat"),
-            MatchPairItem("u26_s4_p1_m4", "快点好", "kuàidiǎn hǎo", "lekas baik")
-        )
+        id = "u26_s4_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Terima kasih sudah datang membantu.",
+        targetHanzi = "谢谢 你 过来 帮忙",
+        targetPinyin = "Xièxie nǐ guòlái bāngmáng",
+        wordChips = listOf("谢谢:Xièxie", "你:nǐ", "过来:guòlái", "帮忙:bāngmáng"),
+        correctAnswer = "谢谢,你,过来,帮忙",
+        audioToSpeak = "谢谢你过来帮忙。"
     )
 )
 
 val bab26Stage4Part2Exercises = listOf(
-    // 1. Soal 1: Pilihan Gambar (好起来 -> membaik / sembuh)
     Exercise(
         id = "u26_s4_p2_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
-        targetHanzi = "好起来",
-        targetPinyin = "hǎo qǐlai",
-        targetTranslation = "sembuh membaik",
-        correctAnswer = "sembuh membaik",
-        audioToSpeak = "好起来",
+        targetHanzi = "帮",
+        targetPinyin = "bāng",
+        targetTranslation = "membantu",
+        correctAnswer = "membantu",
+        audioToSpeak = "帮",
         pictureOptions = listOf(
-            PictureOption("u26_s4_p2_opt1", "sembuh", "", R.drawable.art_med_healthy, true),
-            PictureOption("u26_s4_p2_opt2", "demam", "", R.drawable.ic_med_thermometer_fever, false),
-            PictureOption("u26_s4_p2_opt3", "pusing", "", R.drawable.art_med_headache, false),
-            PictureOption("u26_s4_p2_opt4", "ranjang", "", R.drawable.art_med_bed_rest, false)
+            PictureOption("u26_s4_p2_p1_1", "membantu", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u26_s4_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u26_s4_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u26_s4_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
-
-    // 2. Soal 2: Susun Kalimat (Penyakitnya sudah sembuh membaik.)
     Exercise(
         id = "u26_s4_p2_q2",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Penyakitnya sudah sembuh.",
-        targetHanzi = "他 的 病 好 了。",
-        targetPinyin = "Tā de bìng hǎo le.",
-        wordChips = listOf("他:tā", "的:de", "病:bìng", "好:hǎo", "了。:le.", "坏:huài"),
-        correctAnswer = "他,的,病,好,了。",
-        audioToSpeak = "他的病好了。"
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "帮忙",
+        targetPinyin = "bāngmáng",
+        targetTranslation = "membantu / memberi pertolongan",
+        correctAnswer = "membantu / memberi pertolongan",
+        audioToSpeak = "帮忙",
+        pictureOptions = listOf(
+            PictureOption("u26_s4_p2_p2_1", "membantu / memberi pertolongan", "", R.drawable.art_edu_study, true),
+            PictureOption("u26_s4_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u26_s4_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u26_s4_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
     ),
-
-    // 3. Soal 3: Ketuk Pasangan yang Sesuai (Pemulihan & Sehat)
     Exercise(
-        id = "u26_s4_p2_m3",
+        id = "u26_s4_p2_q3",
         type = ExerciseType.MATCH_PAIRS,
         title = "Ketuk pasangan yang sesuai",
         correctAnswer = "ALL_MATCHED",
         matchPairs = listOf(
-            MatchPairItem("u26_s4_p2_m1", "好起来", "hǎo qǐlai", "sembuh pulih"),
-            MatchPairItem("u26_s4_p2_m2", "病好了", "bìng hǎo le", "penyakit sembuh"),
-            MatchPairItem("u26_s4_p2_m3", "快点", "kuàidiǎn", "segera / lekas"),
-            MatchPairItem("u26_s4_p2_m4", "心情好", "xīnqíng hǎo", "hati senang")
+            MatchPairItem("u26_s4_p2_q3_1", "帮", "bāng", "membantu"),
+            MatchPairItem("u26_s4_p2_q3_2", "帮忙", "bāngmáng", "membantu / memberi pertolongan"),
+            MatchPairItem("u26_s4_p2_q3_3", "头", "tóu", "kepala"),
+            MatchPairItem("u26_s4_p2_q3_4", "疼", "téng", "sakit / nyeri")
         )
     ),
-
-    // 4. Soal 4: Ketik Pinyin (lekas / cepat sedikit -> kuàidiǎn)
     Exercise(
         id = "u26_s4_p2_q4",
         type = ExerciseType.PINYIN_KEYBOARD,
         title = "Ketik pinyin yang tepat",
-        targetTranslation = "segera / lekas",
-        sentenceWithBlank = "快点 (________)",
-        targetHanzi = "快点",
-        targetPinyin = "kuàidiǎn",
-        correctAnswer = "kuaidian",
-        keyboardKeys = listOf("k", "u", "a", "i", "d", "n", "e", "o", "b", "g", "h", "j"),
-        audioToSpeak = "快点"
+        targetTranslation = "membantu",
+        sentenceWithBlank = "帮 (________)",
+        targetHanzi = "帮",
+        targetPinyin = "bāng",
+        correctAnswer = "bang",
+        keyboardKeys = listOf("b", "a", "n", "g", "e", "i", "o", "u", "d", "h", "j", "l"),
+        audioToSpeak = "帮"
     ),
-
-    // 5. Soal 5: Mendengar Kalimat (Rule 10: illustrationRes = 0)
     Exercise(
         id = "u26_s4_p2_q5",
-        type = ExerciseType.SENTENCE_BUILDER,
-        title = "Apa yang Anda dengar?",
-        targetTranslation = "Saya memberitahunya besok tidak perlu datang.",
-        targetHanzi = "我 告诉 他 明天 不用 来。",
-        targetPinyin = "Wǒ gàosu tā míngtiān búyòng lái.",
-        wordChips = listOf("我:wǒ", "告诉:gàosu", "他:tā", "明天:míngtiān", "不用:búyòng", "来。:lái.", "去:qù"),
-        correctAnswer = "我,告诉,他,明天,不用,来。",
-        illustrationRes = 0,
-        audioToSpeak = "我告诉他明天不用来。"
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "membantu / memberi pertolongan",
+        sentenceWithBlank = "帮忙 (________)",
+        targetHanzi = "帮忙",
+        targetPinyin = "bāngmáng",
+        correctAnswer = "bangmang",
+        keyboardKeys = listOf("b", "a", "n", "g", "m", "e", "i", "o", "u", "d", "h", "j"),
+        audioToSpeak = "帮忙"
     ),
-
-    // 6. Soal 6: Pilihan Kalimat
     Exercise(
         id = "u26_s4_p2_q6",
         type = ExerciseType.SENTENCE_CHOICE,
         title = "Pilih terjemahan yang benar",
-        targetHanzi = "祝 你 身体 健康， 万事 如意！",
-        targetPinyin = "Zhù nǐ shēntǐ jiànkāng, wànshì rúyì!",
-        targetTranslation = "Mendoakanmu sehat walafiat, segala hal lancar!",
-        correctAnswer = "Zhù nǐ shēntǐ jiànkāng, wànshì rúyì!\n祝 你 身体 健康， 万事 如意！",
+        targetHanzi = "能帮 我倒 一 杯 温开水 吗",
+        targetPinyin = "Néngbāng wǒdào yì bēi wēnkāishuǐ ma",
+        targetTranslation = "Bisa bantu tuangkan saya segelas air matang hangat?",
         options = listOf(
-            "Zhù nǐ shēntǐ jiànkāng, wànshì rúyì!\n祝 你 身体 健康， 万事 如意！",
-            "Zhù nǐ shēngrì kuàilè, wànshì rúyì!\n祝 你 生日 快乐， 万事 如意！",
-            "Zhù nǐ xīnnián kuàilè, wànshì rúyì!\n祝 你 新年 快乐， 万事 如意！"
+            "Bisa bantu tuangkan saya segelas air matang hangat?",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
         ),
-        audioToSpeak = "祝你身体健康，万事如意！"
+        correctAnswer = "Bisa bantu tuangkan saya segelas air matang hangat?",
+        audioToSpeak = "能帮我倒一杯温开水吗。"
     ),
-
-    // 7. Soal 7: Pilihan Gambar (康复 -> sembuh sehat)
     Exercise(
         id = "u26_s4_p2_q7",
-        type = ExerciseType.PICTURE_CHOICE,
-        title = "Pilih gambar yang benar",
-        targetHanzi = "健康",
-        targetPinyin = "jiànkāng",
-        targetTranslation = "sehat",
-        correctAnswer = "sehat",
-        audioToSpeak = "健康",
-        pictureOptions = listOf(
-            PictureOption("u26_s4_p2_opt7_1", "sehat", "", R.drawable.art_med_healthy, true),
-            PictureOption("u26_s4_p2_opt7_2", "demam", "", R.drawable.ic_med_thermometer_fever, false),
-            PictureOption("u26_s4_p2_opt7_3", "pusing", "", R.drawable.art_med_headache, false),
-            PictureOption("u26_s4_p2_opt7_4", "ranjang", "", R.drawable.art_med_bed_rest, false)
-        )
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "邻里之间 互相 帮忙 住着 才更 温暖",
+        targetPinyin = "Línlǐzhījiān hùxiāng bāngmáng zhùzhe cáigèng wēnnuǎn",
+        targetTranslation = "Sesama tetangga saling membantu membuat lingkungan lebih hangat.",
+        options = listOf(
+            "Sesama tetangga saling membantu membuat lingkungan lebih hangat.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Sesama tetangga saling membantu membuat lingkungan lebih hangat.",
+        audioToSpeak = "邻里之间互相帮忙住着才更温暖。"
     ),
-
-    // 8. Soal 8: Ketik Pinyin (membaik/sembuh -> hǎoqǐlai)
     Exercise(
         id = "u26_s4_p2_q8",
-        type = ExerciseType.PINYIN_KEYBOARD,
-        title = "Ketik pinyin yang tepat",
-        targetTranslation = "sembuh / membaik",
-        sentenceWithBlank = "好起来 (________)",
-        targetHanzi = "好起来",
-        targetPinyin = "hǎoqǐlai",
-        correctAnswer = "haoqilai",
-        keyboardKeys = listOf("h", "a", "o", "q", "i", "l", "e", "u", "b", "d", "g", "j"),
-        audioToSpeak = "好起来"
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "能帮 我倒 一 杯 温开水 吗",
+        targetPinyin = "Néngbāng wǒdào yì bēi wēnkāishuǐ ma",
+        targetTranslation = "Bisa bantu tuangkan saya segelas air matang hangat?",
+        sentenceWithBlank = "Bisa bantu tuangkan saya segelas air matang hangat? (arti 帮 = ________)",
+        options = listOf("membantu", "kepala", "sakit", "nyaman"),
+        correctAnswer = "membantu",
+        audioToSpeak = "能帮我倒一杯温开水吗。"
     ),
-
-    // 9. Soal 9: Susun Kalimat (Ibu menyuruh saya beristirahat dengan baik di rumah.)
     Exercise(
         id = "u26_s4_p2_q9",
         type = ExerciseType.SENTENCE_BUILDER,
-        title = "Susun kalimat berikut",
-        targetTranslation = "Ibu menyuruh saya istirahat.",
-        targetHanzi = "妈妈 叫 我 好好 休息。",
-        targetPinyin = "Māma jiào wǒ hǎohāo xiūxi.",
-        wordChips = listOf("妈妈:māma", "叫:jiào", "我:wǒ", "好好:hǎohāo", "休息。:xiūxi.", "去:qù"),
-        correctAnswer = "妈妈,叫,我,好好,休息。",
-        audioToSpeak = "妈妈叫我好好休息。"
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Bisa bantu tuangkan saya segelas air matang hangat?",
+        targetHanzi = "能帮 我倒 一 杯 温开水 吗",
+        targetPinyin = "Néngbāng wǒdào yì bēi wēnkāishuǐ ma",
+        wordChips = listOf("能帮:Néngbāng", "我倒:wǒdào", "一:yì", "杯:bēi", "温开水:wēnkāishuǐ", "吗:ma"),
+        correctAnswer = "能帮,我倒,一,杯,温开水,吗",
+        illustrationRes = 0,
+        audioToSpeak = "能帮我倒一杯温开水吗。"
     ),
-
-    // 10. Soal 10: Ketuk Pasangan yang Sesuai (Rangkuman Harapan Kesembuhan)
     Exercise(
-        id = "u26_s4_p2_m10",
-        type = ExerciseType.MATCH_PAIRS,
-        title = "Ketuk pasangan yang sesuai",
-        correctAnswer = "ALL_MATCHED",
-        matchPairs = listOf(
-            MatchPairItem("u26_s4_p2_m10_1", "好起来", "hǎo qǐlai", "membaik"),
-            MatchPairItem("u26_s4_p2_m10_2", "好好休息", "hǎohāo xiūxi", "istirahat baik"),
-            MatchPairItem("u26_s4_p2_m10_3", "不用来", "búyòng lái", "tak perlu datang"),
-            MatchPairItem("u26_s4_p2_m10_4", "万事如意", "wànshì rúyì", "semua lancar")
-        )
+        id = "u26_s4_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Sesama tetangga saling membantu membuat lingkungan lebih hangat.",
+        targetHanzi = "邻里之间 互相 帮忙 住着 才更 温暖",
+        targetPinyin = "Línlǐzhījiān hùxiāng bāngmáng zhùzhe cáigèng wēnnuǎn",
+        wordChips = listOf("邻里之间:Línlǐzhījiān", "互相:hùxiāng", "帮忙:bāngmáng", "住着:zhùzhe", "才更:cáigèng", "温暖:wēnnuǎn"),
+        correctAnswer = "邻里之间,互相,帮忙,住着,才更,温暖",
+        audioToSpeak = "邻里之间互相帮忙住着才更温暖。"
     )
 )
