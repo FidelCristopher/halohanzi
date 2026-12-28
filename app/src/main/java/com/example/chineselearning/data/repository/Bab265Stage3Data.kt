@@ -20,9 +20,9 @@ val bab265Stage3Part1Exercises = listOf(
         audioToSpeak = "承诺",
         pictureOptions = listOf(
             PictureOption("u265_s3_p1_p1_1", "berjanji / komitmen", "", R.drawable.art_food_noodles, true),
-            PictureOption("u265_s3_p1_p1_3", "angpao", "", R.drawable.art_cul_hongbao, false),
-            PictureOption("u265_s3_p1_p1_4", "tomat", "", R.drawable.art_food_tomato, false),
-            PictureOption("u265_s3_p1_p1_2", "hujan", "", R.drawable.art_weather_rain, false)
+            PictureOption("u265_s3_p1_p1_3", "hujan", "", R.drawable.art_weather_rain, false),
+            PictureOption("u265_s3_p1_p1_4", "angpao", "", R.drawable.art_cul_hongbao, false),
+            PictureOption("u265_s3_p1_p1_2", "tomat", "", R.drawable.art_food_tomato, false)
         )
     ),
     Exercise(
@@ -35,9 +35,9 @@ val bab265Stage3Part1Exercises = listOf(
         correctAnswer = "sepakat transaksi / deal",
         audioToSpeak = "成交",
         pictureOptions = listOf(
-            PictureOption("u265_s3_p1_p2_4", "bandara", "", R.drawable.art_tour_airport, false),
-            PictureOption("u265_s3_p1_p2_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u265_s3_p1_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u265_s3_p1_p2_4", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u265_s3_p1_p2_2", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u265_s3_p1_p2_3", "bandara", "", R.drawable.art_tour_airport, false),
             PictureOption("u265_s3_p1_p2_1", "sepakat transaksi / deal", "", R.drawable.art_pay_cashier, true)
         )
     ),
@@ -51,9 +51,9 @@ val bab265Stage3Part1Exercises = listOf(
         correctAnswer = "melestarikan & meneruskan",
         audioToSpeak = "传承",
         pictureOptions = listOf(
-            PictureOption("u265_s3_p1_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u265_s3_p1_q3_pc1_opt1", "piala", "", R.drawable.art_eval_trophy, false),
-            PictureOption("u265_s3_p1_q3_pc1_opt2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u265_s3_p1_q3_pc1_opt4", "hotel", "", R.drawable.art_tour_hotel, false),
+            PictureOption("u265_s3_p1_q3_pc1_opt1", "uang", "", R.drawable.art_yuan_currency, false),
+            PictureOption("u265_s3_p1_q3_pc1_opt2", "melukis", "", R.drawable.art_hobby_painting, false),
             PictureOption("u265_s3_p1_q3_pc1_opt3", "melestarikan & meneruskan", "", R.drawable.art_work_clipboard, true)
         )
     ),
@@ -68,9 +68,9 @@ val bab265Stage3Part1Exercises = listOf(
         audioToSpeak = "继承",
         pictureOptions = listOf(
             PictureOption("u265_s3_p1_q3_pc2_opt2", "mewarisi", "", R.drawable.art_edu_study, true),
-            PictureOption("u265_s3_p1_q3_pc2_opt3", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u265_s3_p1_q3_pc2_opt1", "paspor", "", R.drawable.art_tour_passport, false),
-            PictureOption("u265_s3_p1_q3_pc2_opt4", "meja", "", R.drawable.art_fam_table, false)
+            PictureOption("u265_s3_p1_q3_pc2_opt3", "bandara", "", R.drawable.art_tour_airport, false),
+            PictureOption("u265_s3_p1_q3_pc2_opt1", "hujan", "", R.drawable.art_weather_rain, false),
+            PictureOption("u265_s3_p1_q3_pc2_opt4", "angpao", "", R.drawable.art_cul_hongbao, false)
         )
     ),
     Exercise(
@@ -205,10 +205,10 @@ val bab265Stage3Part2Exercises = listOf(
         correctAnswer = "kelas satu / terbaik",
         audioToSpeak = "一流",
         pictureOptions = listOf(
-            PictureOption("u265_s3_p2_p2_4", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u265_s3_p2_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u265_s3_p2_p2_4", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u265_s3_p2_p2_2", "pensil", "", R.drawable.art_edu_pen_pencil, false),
             PictureOption("u265_s3_p2_p2_1", "kelas satu / terbaik", "", R.drawable.art_num_digits, true),
-            PictureOption("u265_s3_p2_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false)
+            PictureOption("u265_s3_p2_p2_3", "dokter", "", R.drawable.art_person_dokter, false)
         )
     ),
     Exercise(
@@ -222,9 +222,9 @@ val bab265Stage3Part2Exercises = listOf(
         audioToSpeak = "传承",
         pictureOptions = listOf(
             PictureOption("u265_s3_p2_q3_pc1_opt3", "melestarikan & meneruskan", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u265_s3_p2_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u265_s3_p2_q3_pc1_opt2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u265_s3_p2_q3_pc1_opt1", "piala", "", R.drawable.art_eval_trophy, false)
+            PictureOption("u265_s3_p2_q3_pc1_opt4", "bandara", "", R.drawable.art_tour_airport, false),
+            PictureOption("u265_s3_p2_q3_pc1_opt2", "hujan", "", R.drawable.art_weather_rain, false),
+            PictureOption("u265_s3_p2_q3_pc1_opt1", "angpao", "", R.drawable.art_cul_hongbao, false)
         )
     ),
     Exercise(
@@ -237,10 +237,10 @@ val bab265Stage3Part2Exercises = listOf(
         correctAnswer = "mewarisi",
         audioToSpeak = "继承",
         pictureOptions = listOf(
-            PictureOption("u265_s3_p2_q3_pc2_opt1", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u265_s3_p2_q3_pc2_opt1", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u265_s3_p2_q3_pc2_opt3", "mewarisi", "", R.drawable.art_edu_study, true),
-            PictureOption("u265_s3_p2_q3_pc2_opt4", "paspor", "", R.drawable.art_tour_passport, false),
-            PictureOption("u265_s3_p2_q3_pc2_opt2", "meja", "", R.drawable.art_fam_table, false)
+            PictureOption("u265_s3_p2_q3_pc2_opt4", "salju", "", R.drawable.art_weather_snow, false),
+            PictureOption("u265_s3_p2_q3_pc2_opt2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
     Exercise(

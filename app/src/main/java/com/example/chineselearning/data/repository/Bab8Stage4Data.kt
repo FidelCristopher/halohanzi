@@ -21,8 +21,8 @@ val bab8Stage4Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u8_s4_p1_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
             PictureOption("u8_s4_p1_p1_1", "total / semuanya", "", R.drawable.art_num_digits, true),
-            PictureOption("u8_s4_p1_p1_4", "piala", "", R.drawable.art_eval_trophy, false),
-            PictureOption("u8_s4_p1_p1_3", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u8_s4_p1_p1_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u8_s4_p1_p1_3", "piala", "", R.drawable.art_eval_trophy, false)
         )
     ),
     Exercise(
@@ -35,8 +35,8 @@ val bab8Stage4Part1Exercises = listOf(
         correctAnswer = "mahal",
         audioToSpeak = "贵",
         pictureOptions = listOf(
-            PictureOption("u8_s4_p1_p2_3", "berenang", "", R.drawable.art_sport_swim, false),
-            PictureOption("u8_s4_p1_p2_2", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u8_s4_p1_p2_3", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u8_s4_p1_p2_2", "berenang", "", R.drawable.art_sport_swim, false),
             PictureOption("u8_s4_p1_p2_4", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u8_s4_p1_p2_1", "mahal", "", R.drawable.art_yuan_currency, true)
         )
@@ -51,9 +51,9 @@ val bab8Stage4Part1Exercises = listOf(
         correctAnswer = "membeli",
         audioToSpeak = "买",
         pictureOptions = listOf(
-            PictureOption("u8_s4_p1_q3_pc1_opt4", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u8_s4_p1_q3_pc1_opt3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
-            PictureOption("u8_s4_p1_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u8_s4_p1_q3_pc1_opt4", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u8_s4_p1_q3_pc1_opt3", "polisi", "", R.drawable.art_law_police_station, false),
+            PictureOption("u8_s4_p1_q3_pc1_opt2", "berenang", "", R.drawable.art_sport_swim, false),
             PictureOption("u8_s4_p1_q3_pc1_opt1", "membeli", "", R.drawable.art_shop_mall, true)
         )
     ),
@@ -67,9 +67,9 @@ val bab8Stage4Part1Exercises = listOf(
         correctAnswer = "menjual",
         audioToSpeak = "卖",
         pictureOptions = listOf(
-            PictureOption("u8_s4_p1_q3_pc2_opt1", "buku catatan", "", R.drawable.art_edu_notebook, false),
-            PictureOption("u8_s4_p1_q3_pc2_opt2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u8_s4_p1_q3_pc2_opt3", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u8_s4_p1_q3_pc2_opt1", "paspor", "", R.drawable.art_tour_passport, false),
+            PictureOption("u8_s4_p1_q3_pc2_opt2", "apotek", "", R.drawable.art_med_pharmacy, false),
+            PictureOption("u8_s4_p1_q3_pc2_opt3", "berlari", "", R.drawable.art_sport_running, false),
             PictureOption("u8_s4_p1_q3_pc2_opt4", "menjual", "", R.drawable.art_shop_mall, true)
         )
     ),
@@ -189,10 +189,10 @@ val bab8Stage4Part2Exercises = listOf(
         correctAnswer = "mahal",
         audioToSpeak = "贵",
         pictureOptions = listOf(
-            PictureOption("u8_s4_p2_p1_3", "berenang", "", R.drawable.art_sport_swim, false),
+            PictureOption("u8_s4_p2_p1_3", "pilot", "", R.drawable.art_person_pilot, false),
             PictureOption("u8_s4_p2_p1_1", "mahal", "", R.drawable.art_yuan_currency, true),
-            PictureOption("u8_s4_p2_p1_4", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u8_s4_p2_p1_2", "pilot", "", R.drawable.art_person_pilot, false)
+            PictureOption("u8_s4_p2_p1_4", "berenang", "", R.drawable.art_sport_swim, false),
+            PictureOption("u8_s4_p2_p1_2", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
     Exercise(
@@ -205,10 +205,10 @@ val bab8Stage4Part2Exercises = listOf(
         correctAnswer = "murah",
         audioToSpeak = "便宜",
         pictureOptions = listOf(
-            PictureOption("u8_s4_p2_p2_4", "mi", "", R.drawable.art_food_noodles, false),
+            PictureOption("u8_s4_p2_p2_4", "polisi", "", R.drawable.art_law_police_station, false),
             PictureOption("u8_s4_p2_p2_3", "berlari", "", R.drawable.art_sport_running, false),
             PictureOption("u8_s4_p2_p2_1", "murah", "", R.drawable.art_yuan_currency, true),
-            PictureOption("u8_s4_p2_p2_2", "polisi", "", R.drawable.art_law_police_station, false)
+            PictureOption("u8_s4_p2_p2_2", "mi", "", R.drawable.art_food_noodles, false)
         )
     ),
     Exercise(
@@ -221,9 +221,9 @@ val bab8Stage4Part2Exercises = listOf(
         correctAnswer = "membeli",
         audioToSpeak = "买",
         pictureOptions = listOf(
-            PictureOption("u8_s4_p2_q3_pc1_opt2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u8_s4_p2_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u8_s4_p2_q3_pc1_opt3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u8_s4_p2_q3_pc1_opt2", "paspor", "", R.drawable.art_tour_passport, false),
+            PictureOption("u8_s4_p2_q3_pc1_opt1", "apotek", "", R.drawable.art_med_pharmacy, false),
+            PictureOption("u8_s4_p2_q3_pc1_opt3", "berlari", "", R.drawable.art_sport_running, false),
             PictureOption("u8_s4_p2_q3_pc1_opt4", "membeli", "", R.drawable.art_shop_mall, true)
         )
     ),
@@ -237,10 +237,10 @@ val bab8Stage4Part2Exercises = listOf(
         correctAnswer = "menjual",
         audioToSpeak = "卖",
         pictureOptions = listOf(
-            PictureOption("u8_s4_p2_q3_pc2_opt1", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u8_s4_p2_q3_pc2_opt1", "hotel", "", R.drawable.art_tour_hotel, false),
             PictureOption("u8_s4_p2_q3_pc2_opt4", "menjual", "", R.drawable.art_shop_mall, true),
-            PictureOption("u8_s4_p2_q3_pc2_opt2", "buku catatan", "", R.drawable.art_edu_notebook, false),
-            PictureOption("u8_s4_p2_q3_pc2_opt3", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u8_s4_p2_q3_pc2_opt2", "uang", "", R.drawable.art_yuan_currency, false),
+            PictureOption("u8_s4_p2_q3_pc2_opt3", "melukis", "", R.drawable.art_hobby_painting, false)
         )
     ),
     Exercise(

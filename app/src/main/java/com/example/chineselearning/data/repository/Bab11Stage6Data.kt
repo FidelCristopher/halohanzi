@@ -20,9 +20,9 @@ val bab11Stage6Part1Exercises = listOf(
         audioToSpeak = "读",
         pictureOptions = listOf(
             PictureOption("u11_s6_p1_p1_1", "membaca nyaring", "", R.drawable.art_edu_book_chinese, true),
-            PictureOption("u11_s6_p1_p1_3", "uang", "", R.drawable.art_yuan_currency, false),
-            PictureOption("u11_s6_p1_p1_4", "melukis", "", R.drawable.art_hobby_painting, false),
-            PictureOption("u11_s6_p1_p1_2", "hotel", "", R.drawable.art_tour_hotel, false)
+            PictureOption("u11_s6_p1_p1_3", "hotel", "", R.drawable.art_tour_hotel, false),
+            PictureOption("u11_s6_p1_p1_4", "uang", "", R.drawable.art_yuan_currency, false),
+            PictureOption("u11_s6_p1_p1_2", "melukis", "", R.drawable.art_hobby_painting, false)
         )
     ),
     Exercise(
@@ -51,10 +51,10 @@ val bab11Stage6Part1Exercises = listOf(
         correctAnswer = "sekolah",
         audioToSpeak = "学校",
         pictureOptions = listOf(
-            PictureOption("u11_s6_p1_q3_pc1_opt4", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u11_s6_p1_q3_pc1_opt4", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u11_s6_p1_q3_pc1_opt3", "sekolah", "", R.drawable.art_edu_school, true),
-            PictureOption("u11_s6_p1_q3_pc1_opt1", "tomat", "", R.drawable.art_food_tomato, false),
-            PictureOption("u11_s6_p1_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false)
+            PictureOption("u11_s6_p1_q3_pc1_opt1", "hotel", "", R.drawable.art_tour_hotel, false),
+            PictureOption("u11_s6_p1_q3_pc1_opt2", "uang", "", R.drawable.art_yuan_currency, false)
         )
     ),
     Exercise(
@@ -67,9 +67,9 @@ val bab11Stage6Part1Exercises = listOf(
         correctAnswer = "sekolah dasar (SD)",
         audioToSpeak = "小学",
         pictureOptions = listOf(
-            PictureOption("u11_s6_p1_q3_pc2_opt1", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u11_s6_p1_q3_pc2_opt3", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u11_s6_p1_q3_pc2_opt4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u11_s6_p1_q3_pc2_opt1", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u11_s6_p1_q3_pc2_opt3", "bandara", "", R.drawable.art_tour_airport, false),
+            PictureOption("u11_s6_p1_q3_pc2_opt4", "hujan", "", R.drawable.art_weather_rain, false),
             PictureOption("u11_s6_p1_q3_pc2_opt2", "sekolah dasar (SD)", "", R.drawable.art_edu_school, true)
         )
     ),
@@ -189,9 +189,9 @@ val bab11Stage6Part2Exercises = listOf(
         correctAnswer = "membaca nyaring",
         audioToSpeak = "读",
         pictureOptions = listOf(
-            PictureOption("u11_s6_p2_p1_3", "hujan", "", R.drawable.art_weather_rain, false),
+            PictureOption("u11_s6_p2_p1_3", "bandara", "", R.drawable.art_tour_airport, false),
             PictureOption("u11_s6_p2_p1_1", "membaca nyaring", "", R.drawable.art_edu_book_chinese, true),
-            PictureOption("u11_s6_p2_p1_2", "bandara", "", R.drawable.art_tour_airport, false),
+            PictureOption("u11_s6_p2_p1_2", "hujan", "", R.drawable.art_weather_rain, false),
             PictureOption("u11_s6_p2_p1_4", "angpao", "", R.drawable.art_cul_hongbao, false)
         )
     ),
@@ -221,10 +221,10 @@ val bab11Stage6Part2Exercises = listOf(
         correctAnswer = "sekolah",
         audioToSpeak = "学校",
         pictureOptions = listOf(
-            PictureOption("u11_s6_p2_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u11_s6_p2_q3_pc1_opt1", "tomat", "", R.drawable.art_food_tomato, false),
+            PictureOption("u11_s6_p2_q3_pc1_opt2", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u11_s6_p2_q3_pc1_opt1", "bandara", "", R.drawable.art_tour_airport, false),
             PictureOption("u11_s6_p2_q3_pc1_opt3", "sekolah", "", R.drawable.art_edu_school, true),
-            PictureOption("u11_s6_p2_q3_pc1_opt4", "taksi", "", R.drawable.art_trans_taxi, false)
+            PictureOption("u11_s6_p2_q3_pc1_opt4", "hujan", "", R.drawable.art_weather_rain, false)
         )
     ),
     Exercise(
@@ -237,10 +237,10 @@ val bab11Stage6Part2Exercises = listOf(
         correctAnswer = "sekolah dasar (SD)",
         audioToSpeak = "小学",
         pictureOptions = listOf(
-            PictureOption("u11_s6_p2_q3_pc2_opt2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u11_s6_p2_q3_pc2_opt3", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u11_s6_p2_q3_pc2_opt2", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u11_s6_p2_q3_pc2_opt3", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u11_s6_p2_q3_pc2_opt1", "sekolah dasar (SD)", "", R.drawable.art_edu_school, true),
-            PictureOption("u11_s6_p2_q3_pc2_opt4", "air", "", R.drawable.art_food_water, false)
+            PictureOption("u11_s6_p2_q3_pc2_opt4", "salju", "", R.drawable.art_weather_snow, false)
         )
     ),
     Exercise(

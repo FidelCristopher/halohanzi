@@ -19,10 +19,10 @@ val bab49Stage2Part1Exercises = listOf(
         correctAnswer = "musim semi",
         audioToSpeak = "春天",
         pictureOptions = listOf(
-            PictureOption("u49_s2_p1_p1_3", "melukis", "", R.drawable.art_hobby_painting, false),
-            PictureOption("u49_s2_p1_p1_4", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u49_s2_p1_p1_3", "uang", "", R.drawable.art_yuan_currency, false),
+            PictureOption("u49_s2_p1_p1_4", "melukis", "", R.drawable.art_hobby_painting, false),
             PictureOption("u49_s2_p1_p1_1", "musim semi", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u49_s2_p1_p1_2", "uang", "", R.drawable.art_yuan_currency, false)
+            PictureOption("u49_s2_p1_p1_2", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
     Exercise(
@@ -35,9 +35,9 @@ val bab49Stage2Part1Exercises = listOf(
         correctAnswer = "musim panas",
         audioToSpeak = "夏天",
         pictureOptions = listOf(
-            PictureOption("u49_s2_p1_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u49_s2_p1_p2_3", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u49_s2_p1_p2_1", "musim panas", "", R.drawable.art_gram_speedometer, true),
-            PictureOption("u49_s2_p1_p2_2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u49_s2_p1_p2_2", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u49_s2_p1_p2_4", "bandara", "", R.drawable.art_tour_airport, false)
         )
     ),
@@ -51,10 +51,10 @@ val bab49Stage2Part1Exercises = listOf(
         correctAnswer = "angin",
         audioToSpeak = "风",
         pictureOptions = listOf(
-            PictureOption("u49_s2_p1_q3_pc1_opt2", "berlari", "", R.drawable.art_sport_running, false),
+            PictureOption("u49_s2_p1_q3_pc1_opt2", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u49_s2_p1_q3_pc1_opt3", "angin", "", R.drawable.art_weather_rain, true),
-            PictureOption("u49_s2_p1_q3_pc1_opt4", "mi", "", R.drawable.art_food_noodles, false),
-            PictureOption("u49_s2_p1_q3_pc1_opt1", "polisi", "", R.drawable.art_law_police_station, false)
+            PictureOption("u49_s2_p1_q3_pc1_opt4", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u49_s2_p1_q3_pc1_opt1", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),
     Exercise(
@@ -67,10 +67,10 @@ val bab49Stage2Part1Exercises = listOf(
         correctAnswer = "bertiup kencang",
         audioToSpeak = "刮",
         pictureOptions = listOf(
-            PictureOption("u49_s2_p1_q3_pc2_opt4", "hotel", "", R.drawable.art_tour_hotel, false),
+            PictureOption("u49_s2_p1_q3_pc2_opt4", "bandara", "", R.drawable.art_tour_airport, false),
             PictureOption("u49_s2_p1_q3_pc2_opt2", "bertiup kencang", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u49_s2_p1_q3_pc2_opt3", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u49_s2_p1_q3_pc2_opt1", "rumah", "", R.drawable.art_fam_home, false)
+            PictureOption("u49_s2_p1_q3_pc2_opt3", "hujan", "", R.drawable.art_weather_rain, false),
+            PictureOption("u49_s2_p1_q3_pc2_opt1", "angpao", "", R.drawable.art_cul_hongbao, false)
         )
     ),
     Exercise(
@@ -189,10 +189,10 @@ val bab49Stage2Part2Exercises = listOf(
         correctAnswer = "musim panas",
         audioToSpeak = "夏天",
         pictureOptions = listOf(
-            PictureOption("u49_s2_p2_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false),
-            PictureOption("u49_s2_p2_p1_4", "bandara", "", R.drawable.art_tour_airport, false),
+            PictureOption("u49_s2_p2_p1_3", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u49_s2_p2_p1_4", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u49_s2_p2_p1_1", "musim panas", "", R.drawable.art_gram_speedometer, true),
-            PictureOption("u49_s2_p2_p1_2", "kereta", "", R.drawable.art_trans_train, false)
+            PictureOption("u49_s2_p2_p1_2", "bandara", "", R.drawable.art_tour_airport, false)
         )
     ),
     Exercise(
@@ -207,8 +207,8 @@ val bab49Stage2Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u49_s2_p2_p2_1", "musim gugur", "", R.drawable.art_cal_week_cycle, true),
             PictureOption("u49_s2_p2_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u49_s2_p2_p2_4", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u49_s2_p2_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false)
+            PictureOption("u49_s2_p2_p2_4", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u49_s2_p2_p2_3", "dokter", "", R.drawable.art_person_dokter, false)
         )
     ),
     Exercise(
@@ -222,9 +222,9 @@ val bab49Stage2Part2Exercises = listOf(
         audioToSpeak = "风",
         pictureOptions = listOf(
             PictureOption("u49_s2_p2_q3_pc1_opt1", "angin", "", R.drawable.art_weather_rain, true),
-            PictureOption("u49_s2_p2_q3_pc1_opt2", "polisi", "", R.drawable.art_law_police_station, false),
-            PictureOption("u49_s2_p2_q3_pc1_opt4", "berlari", "", R.drawable.art_sport_running, false),
-            PictureOption("u49_s2_p2_q3_pc1_opt3", "mi", "", R.drawable.art_food_noodles, false)
+            PictureOption("u49_s2_p2_q3_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u49_s2_p2_q3_pc1_opt4", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u49_s2_p2_q3_pc1_opt3", "buku", "", R.drawable.art_edu_book_chinese, false)
         )
     ),
     Exercise(
@@ -237,10 +237,10 @@ val bab49Stage2Part2Exercises = listOf(
         correctAnswer = "bertiup kencang",
         audioToSpeak = "刮",
         pictureOptions = listOf(
-            PictureOption("u49_s2_p2_q3_pc2_opt1", "hotel", "", R.drawable.art_tour_hotel, false),
-            PictureOption("u49_s2_p2_q3_pc2_opt2", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u49_s2_p2_q3_pc2_opt1", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u49_s2_p2_q3_pc2_opt2", "salju", "", R.drawable.art_weather_snow, false),
             PictureOption("u49_s2_p2_q3_pc2_opt3", "bertiup kencang", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u49_s2_p2_q3_pc2_opt4", "mobil", "", R.drawable.art_trans_car, false)
+            PictureOption("u49_s2_p2_q3_pc2_opt4", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
     Exercise(

@@ -21,8 +21,8 @@ val bab270Stage6Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u270_s6_p1_p1_1", "memainkan alat musik", "", R.drawable.art_digi_music_sing, true),
             PictureOption("u270_s6_p1_p1_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u270_s6_p1_p1_4", "paspor", "", R.drawable.art_tour_passport, false),
-            PictureOption("u270_s6_p1_p1_3", "meja", "", R.drawable.art_fam_table, false)
+            PictureOption("u270_s6_p1_p1_4", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u270_s6_p1_p1_3", "paspor", "", R.drawable.art_tour_passport, false)
         )
     ),
     Exercise(
@@ -35,9 +35,9 @@ val bab270Stage6Part1Exercises = listOf(
         correctAnswer = "menempuh pendidikan di",
         audioToSpeak = "就读",
         pictureOptions = listOf(
-            PictureOption("u270_s6_p1_p2_3", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u270_s6_p1_p2_4", "hotel", "", R.drawable.art_tour_hotel, false),
-            PictureOption("u270_s6_p1_p2_2", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u270_s6_p1_p2_3", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u270_s6_p1_p2_4", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u270_s6_p1_p2_2", "hotel", "", R.drawable.art_tour_hotel, false),
             PictureOption("u270_s6_p1_p2_1", "menempuh pendidikan di", "", R.drawable.art_edu_school, true)
         )
     ),
@@ -52,9 +52,9 @@ val bab270Stage6Part1Exercises = listOf(
         audioToSpeak = "优化",
         pictureOptions = listOf(
             PictureOption("u270_s6_p1_q3_pc1_opt4", "mengoptimalkan", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u270_s6_p1_q3_pc1_opt2", "buku", "", R.drawable.art_edu_book_chinese, false),
-            PictureOption("u270_s6_p1_q3_pc1_opt3", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u270_s6_p1_q3_pc1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false)
+            PictureOption("u270_s6_p1_q3_pc1_opt2", "paspor", "", R.drawable.art_tour_passport, false),
+            PictureOption("u270_s6_p1_q3_pc1_opt3", "apotek", "", R.drawable.art_med_pharmacy, false),
+            PictureOption("u270_s6_p1_q3_pc1_opt1", "berlari", "", R.drawable.art_sport_running, false)
         )
     ),
     Exercise(
@@ -67,10 +67,10 @@ val bab270Stage6Part1Exercises = listOf(
         correctAnswer = "evolusi / berkembang maju",
         audioToSpeak = "进化",
         pictureOptions = listOf(
-            PictureOption("u270_s6_p1_q3_pc2_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u270_s6_p1_q3_pc2_opt1", "hotel", "", R.drawable.art_tour_hotel, false),
             PictureOption("u270_s6_p1_q3_pc2_opt2", "evolusi / berkembang maju", "", R.drawable.art_gram_future, true),
-            PictureOption("u270_s6_p1_q3_pc2_opt4", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u270_s6_p1_q3_pc2_opt3", "pensil", "", R.drawable.art_edu_pen_pencil, false)
+            PictureOption("u270_s6_p1_q3_pc2_opt4", "uang", "", R.drawable.art_yuan_currency, false),
+            PictureOption("u270_s6_p1_q3_pc2_opt3", "melukis", "", R.drawable.art_hobby_painting, false)
         )
     ),
     Exercise(
@@ -189,10 +189,10 @@ val bab270Stage6Part2Exercises = listOf(
         correctAnswer = "menempuh pendidikan di",
         audioToSpeak = "就读",
         pictureOptions = listOf(
-            PictureOption("u270_s6_p2_p1_3", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u270_s6_p2_p1_3", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u270_s6_p2_p1_1", "menempuh pendidikan di", "", R.drawable.art_edu_school, true),
-            PictureOption("u270_s6_p2_p1_4", "hotel", "", R.drawable.art_tour_hotel, false),
-            PictureOption("u270_s6_p2_p1_2", "mobil", "", R.drawable.art_trans_car, false)
+            PictureOption("u270_s6_p2_p1_4", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u270_s6_p2_p1_2", "hotel", "", R.drawable.art_tour_hotel, false)
         )
     ),
     Exercise(
@@ -206,9 +206,9 @@ val bab270Stage6Part2Exercises = listOf(
         audioToSpeak = "舅舅",
         pictureOptions = listOf(
             PictureOption("u270_s6_p2_p2_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u270_s6_p2_p2_4", "bandara", "", R.drawable.art_tour_airport, false),
+            PictureOption("u270_s6_p2_p2_4", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u270_s6_p2_p2_1", "paman (kakak/adik ibu)", "", R.drawable.art_fam_grandmother, true),
-            PictureOption("u270_s6_p2_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false)
+            PictureOption("u270_s6_p2_p2_3", "bandara", "", R.drawable.art_tour_airport, false)
         )
     ),
     Exercise(
@@ -221,9 +221,9 @@ val bab270Stage6Part2Exercises = listOf(
         correctAnswer = "mengoptimalkan",
         audioToSpeak = "优化",
         pictureOptions = listOf(
-            PictureOption("u270_s6_p2_q3_pc1_opt4", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u270_s6_p2_q3_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u270_s6_p2_q3_pc1_opt3", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u270_s6_p2_q3_pc1_opt4", "hotel", "", R.drawable.art_tour_hotel, false),
+            PictureOption("u270_s6_p2_q3_pc1_opt2", "uang", "", R.drawable.art_yuan_currency, false),
+            PictureOption("u270_s6_p2_q3_pc1_opt3", "melukis", "", R.drawable.art_hobby_painting, false),
             PictureOption("u270_s6_p2_q3_pc1_opt1", "mengoptimalkan", "", R.drawable.art_work_clipboard, true)
         )
     ),
@@ -237,9 +237,9 @@ val bab270Stage6Part2Exercises = listOf(
         correctAnswer = "evolusi / berkembang maju",
         audioToSpeak = "进化",
         pictureOptions = listOf(
-            PictureOption("u270_s6_p2_q3_pc2_opt2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u270_s6_p2_q3_pc2_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u270_s6_p2_q3_pc2_opt4", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u270_s6_p2_q3_pc2_opt2", "bandara", "", R.drawable.art_tour_airport, false),
+            PictureOption("u270_s6_p2_q3_pc2_opt1", "hujan", "", R.drawable.art_weather_rain, false),
+            PictureOption("u270_s6_p2_q3_pc2_opt4", "angpao", "", R.drawable.art_cul_hongbao, false),
             PictureOption("u270_s6_p2_q3_pc2_opt3", "evolusi / berkembang maju", "", R.drawable.art_gram_future, true)
         )
     ),

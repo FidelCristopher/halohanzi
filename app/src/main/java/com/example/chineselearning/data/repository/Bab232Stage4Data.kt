@@ -19,8 +19,8 @@ val bab232Stage4Part1Exercises = listOf(
         correctAnswer = "kapasitas",
         audioToSpeak = "容量",
         pictureOptions = listOf(
-            PictureOption("u232_s4_p1_p1_3", "cerah", "", R.drawable.art_weather_sunny, false),
-            PictureOption("u232_s4_p1_p1_2", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u232_s4_p1_p1_3", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u232_s4_p1_p1_2", "cerah", "", R.drawable.art_weather_sunny, false),
             PictureOption("u232_s4_p1_p1_4", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u232_s4_p1_p1_1", "kapasitas", "", R.drawable.art_work_clipboard, true)
         )
@@ -35,9 +35,9 @@ val bab232Stage4Part1Exercises = listOf(
         correctAnswer = "seri",
         audioToSpeak = "系列",
         pictureOptions = listOf(
-            PictureOption("u232_s4_p1_p2_3", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u232_s4_p1_p2_4", "buku catatan", "", R.drawable.art_edu_notebook, false),
-            PictureOption("u232_s4_p1_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u232_s4_p1_p2_3", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u232_s4_p1_p2_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u232_s4_p1_p2_2", "buku catatan", "", R.drawable.art_edu_notebook, false),
             PictureOption("u232_s4_p1_p2_1", "seri", "", R.drawable.art_edu_study, true)
         )
     ),
@@ -51,10 +51,10 @@ val bab232Stage4Part1Exercises = listOf(
         correctAnswer = "bahan dan tekstur",
         audioToSpeak = "材质",
         pictureOptions = listOf(
-            PictureOption("u232_s4_p1_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u232_s4_p1_q3_pc1_opt4", "mantel", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u232_s4_p1_q3_pc1_opt2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u232_s4_p1_q3_pc1_opt1", "bahan dan tekstur", "", R.drawable.art_cal_week_cycle, true)
+            PictureOption("u232_s4_p1_q3_pc1_opt3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u232_s4_p1_q3_pc1_opt4", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u232_s4_p1_q3_pc1_opt2", "salju", "", R.drawable.art_weather_snow, false),
+            PictureOption("u232_s4_p1_q3_pc1_opt1", "bahan dan tekstur", "", R.drawable.art_work_materials, true)
         )
     ),
     Exercise(
@@ -67,10 +67,10 @@ val bab232Stage4Part1Exercises = listOf(
         correctAnswer = "bahan mentah",
         audioToSpeak = "原材料",
         pictureOptions = listOf(
-            PictureOption("u232_s4_p1_q3_pc2_opt4", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u232_s4_p1_q3_pc2_opt3", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u232_s4_p1_q3_pc2_opt2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u232_s4_p1_q3_pc2_opt1", "bahan mentah", "", R.drawable.art_work_clipboard, true)
+            PictureOption("u232_s4_p1_q3_pc2_opt4", "buku catatan", "", R.drawable.art_edu_notebook, false),
+            PictureOption("u232_s4_p1_q3_pc2_opt3", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u232_s4_p1_q3_pc2_opt2", "cerah", "", R.drawable.art_weather_sunny, false),
+            PictureOption("u232_s4_p1_q3_pc2_opt1", "bahan mentah", "", R.drawable.art_work_materials, true)
         )
     ),
     Exercise(
@@ -190,9 +190,9 @@ val bab232Stage4Part2Exercises = listOf(
         audioToSpeak = "系列",
         pictureOptions = listOf(
             PictureOption("u232_s4_p2_p1_1", "seri", "", R.drawable.art_tour_travel, true),
-            PictureOption("u232_s4_p2_p1_4", "buku catatan", "", R.drawable.art_edu_notebook, false),
+            PictureOption("u232_s4_p2_p1_4", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
             PictureOption("u232_s4_p2_p1_3", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u232_s4_p2_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false)
+            PictureOption("u232_s4_p2_p1_2", "buku catatan", "", R.drawable.art_edu_notebook, false)
         )
     ),
     Exercise(
@@ -206,8 +206,8 @@ val bab232Stage4Part2Exercises = listOf(
         audioToSpeak = "制",
         pictureOptions = listOf(
             PictureOption("u232_s4_p2_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u232_s4_p2_p2_4", "hadiah", "", R.drawable.art_etq_gift, false),
-            PictureOption("u232_s4_p2_p2_3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u232_s4_p2_p2_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u232_s4_p2_p2_3", "hadiah", "", R.drawable.art_etq_gift, false),
             PictureOption("u232_s4_p2_p2_1", "memproduksi", "", R.drawable.art_two_friends, true)
         )
     ),
@@ -221,10 +221,10 @@ val bab232Stage4Part2Exercises = listOf(
         correctAnswer = "bahan dan tekstur",
         audioToSpeak = "材质",
         pictureOptions = listOf(
-            PictureOption("u232_s4_p2_q3_pc1_opt1", "bahan dan tekstur", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u232_s4_p2_q3_pc1_opt2", "mantel", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u232_s4_p2_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u232_s4_p2_q3_pc1_opt4", "komputer", "", R.drawable.art_work_computer, false)
+            PictureOption("u232_s4_p2_q3_pc1_opt1", "bahan dan tekstur", "", R.drawable.art_work_materials, true),
+            PictureOption("u232_s4_p2_q3_pc1_opt2", "buku catatan", "", R.drawable.art_edu_notebook, false),
+            PictureOption("u232_s4_p2_q3_pc1_opt3", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u232_s4_p2_q3_pc1_opt4", "cerah", "", R.drawable.art_weather_sunny, false)
         )
     ),
     Exercise(
@@ -237,10 +237,10 @@ val bab232Stage4Part2Exercises = listOf(
         correctAnswer = "bahan mentah",
         audioToSpeak = "原材料",
         pictureOptions = listOf(
-            PictureOption("u232_s4_p2_q3_pc2_opt4", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u232_s4_p2_q3_pc2_opt2", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u232_s4_p2_q3_pc2_opt3", "bahan mentah", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u232_s4_p2_q3_pc2_opt1", "rumah", "", R.drawable.art_fam_home, false)
+            PictureOption("u232_s4_p2_q3_pc2_opt4", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u232_s4_p2_q3_pc2_opt2", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u232_s4_p2_q3_pc2_opt3", "bahan mentah", "", R.drawable.art_work_materials, true),
+            PictureOption("u232_s4_p2_q3_pc2_opt1", "sepak bola", "", R.drawable.art_sport_soccer, false)
         )
     ),
     Exercise(

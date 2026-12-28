@@ -51,10 +51,10 @@ val bab23Stage3Part1Exercises = listOf(
         correctAnswer = "berwisata",
         audioToSpeak = "旅游",
         pictureOptions = listOf(
-            PictureOption("u23_s3_p1_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u23_s3_p1_q3_pc1_opt4", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u23_s3_p1_q3_pc1_opt1", "berwisata", "", R.drawable.art_tour_travel, true),
-            PictureOption("u23_s3_p1_q3_pc1_opt3", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u23_s3_p1_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u23_s3_p1_q3_pc1_opt3", "hotel", "", R.drawable.art_tour_hotel, false),
+            PictureOption("u23_s3_p1_q3_pc1_opt2", "uang", "", R.drawable.art_yuan_currency, false)
         )
     ),
     Exercise(
@@ -67,9 +67,9 @@ val bab23Stage3Part1Exercises = listOf(
         correctAnswer = "luar negeri",
         audioToSpeak = "外国",
         pictureOptions = listOf(
-            PictureOption("u23_s3_p1_q3_pc2_opt2", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u23_s3_p1_q3_pc2_opt4", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u23_s3_p1_q3_pc2_opt1", "mantel", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u23_s3_p1_q3_pc2_opt2", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u23_s3_p1_q3_pc2_opt4", "bandara", "", R.drawable.art_tour_airport, false),
+            PictureOption("u23_s3_p1_q3_pc2_opt1", "hujan", "", R.drawable.art_weather_rain, false),
             PictureOption("u23_s3_p1_q3_pc2_opt3", "luar negeri", "", R.drawable.art_pos_out, true)
         )
     ),
@@ -205,10 +205,10 @@ val bab23Stage3Part2Exercises = listOf(
         correctAnswer = "terbang",
         audioToSpeak = "飞",
         pictureOptions = listOf(
-            PictureOption("u23_s3_p2_p2_3", "salju", "", R.drawable.art_weather_snow, false),
+            PictureOption("u23_s3_p2_p2_3", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u23_s3_p2_p2_1", "terbang", "", R.drawable.art_nature_bird, true),
-            PictureOption("u23_s3_p2_p2_4", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u23_s3_p2_p2_2", "dokter", "", R.drawable.art_person_dokter, false)
+            PictureOption("u23_s3_p2_p2_4", "salju", "", R.drawable.art_weather_snow, false),
+            PictureOption("u23_s3_p2_p2_2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
     Exercise(
@@ -221,9 +221,9 @@ val bab23Stage3Part2Exercises = listOf(
         correctAnswer = "berwisata",
         audioToSpeak = "旅游",
         pictureOptions = listOf(
-            PictureOption("u23_s3_p2_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u23_s3_p2_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u23_s3_p2_q3_pc1_opt4", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u23_s3_p2_q3_pc1_opt3", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u23_s3_p2_q3_pc1_opt2", "bandara", "", R.drawable.art_tour_airport, false),
+            PictureOption("u23_s3_p2_q3_pc1_opt4", "hujan", "", R.drawable.art_weather_rain, false),
             PictureOption("u23_s3_p2_q3_pc1_opt1", "berwisata", "", R.drawable.art_tour_travel, true)
         )
     ),
@@ -237,9 +237,9 @@ val bab23Stage3Part2Exercises = listOf(
         correctAnswer = "luar negeri",
         audioToSpeak = "外国",
         pictureOptions = listOf(
-            PictureOption("u23_s3_p2_q3_pc2_opt2", "mantel", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u23_s3_p2_q3_pc2_opt4", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u23_s3_p2_q3_pc2_opt3", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u23_s3_p2_q3_pc2_opt2", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u23_s3_p2_q3_pc2_opt4", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u23_s3_p2_q3_pc2_opt3", "salju", "", R.drawable.art_weather_snow, false),
             PictureOption("u23_s3_p2_q3_pc2_opt1", "luar negeri", "", R.drawable.art_pos_out, true)
         )
     ),

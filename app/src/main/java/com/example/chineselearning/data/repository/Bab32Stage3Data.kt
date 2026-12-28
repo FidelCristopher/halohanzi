@@ -51,10 +51,10 @@ val bab32Stage3Part1Exercises = listOf(
         correctAnswer = "pendek (tinggi)",
         audioToSpeak = "矮",
         pictureOptions = listOf(
-            PictureOption("u32_s3_p1_q3_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u32_s3_p1_q3_pc1_opt3", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u32_s3_p1_q3_pc1_opt1", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u32_s3_p1_q3_pc1_opt3", "hotel", "", R.drawable.art_tour_hotel, false),
             PictureOption("u32_s3_p1_q3_pc1_opt2", "pendek (tinggi)", "", R.drawable.art_body_height, true),
-            PictureOption("u32_s3_p1_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u32_s3_p1_q3_pc1_opt4", "uang", "", R.drawable.art_yuan_currency, false)
         )
     ),
     Exercise(
@@ -67,10 +67,10 @@ val bab32Stage3Part1Exercises = listOf(
         correctAnswer = "gemuk",
         audioToSpeak = "胖",
         pictureOptions = listOf(
-            PictureOption("u32_s3_p1_q3_pc2_opt4", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u32_s3_p1_q3_pc2_opt4", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u32_s3_p1_q3_pc2_opt2", "gemuk", "", R.drawable.art_body_height, true),
-            PictureOption("u32_s3_p1_q3_pc2_opt3", "mantel", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u32_s3_p1_q3_pc2_opt1", "komputer", "", R.drawable.art_work_computer, false)
+            PictureOption("u32_s3_p1_q3_pc2_opt3", "bandara", "", R.drawable.art_tour_airport, false),
+            PictureOption("u32_s3_p1_q3_pc2_opt1", "hujan", "", R.drawable.art_weather_rain, false)
         )
     ),
     Exercise(
@@ -206,9 +206,9 @@ val bab32Stage3Part2Exercises = listOf(
         audioToSpeak = "牙",
         pictureOptions = listOf(
             PictureOption("u32_s3_p2_p2_1", "gigi", "", R.drawable.art_body_mouth, true),
-            PictureOption("u32_s3_p2_p2_3", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u32_s3_p2_p2_4", "pensil", "", R.drawable.art_edu_pen_pencil, false),
-            PictureOption("u32_s3_p2_p2_2", "rok", "", R.drawable.art_cloth_skirt, false)
+            PictureOption("u32_s3_p2_p2_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u32_s3_p2_p2_4", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u32_s3_p2_p2_2", "pensil", "", R.drawable.art_edu_pen_pencil, false)
         )
     ),
     Exercise(
@@ -221,9 +221,9 @@ val bab32Stage3Part2Exercises = listOf(
         correctAnswer = "pendek (tinggi)",
         audioToSpeak = "矮",
         pictureOptions = listOf(
-            PictureOption("u32_s3_p2_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u32_s3_p2_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u32_s3_p2_q3_pc1_opt4", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u32_s3_p2_q3_pc1_opt2", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u32_s3_p2_q3_pc1_opt1", "bandara", "", R.drawable.art_tour_airport, false),
+            PictureOption("u32_s3_p2_q3_pc1_opt4", "hujan", "", R.drawable.art_weather_rain, false),
             PictureOption("u32_s3_p2_q3_pc1_opt3", "pendek (tinggi)", "", R.drawable.art_body_height, true)
         )
     ),
@@ -237,10 +237,10 @@ val bab32Stage3Part2Exercises = listOf(
         correctAnswer = "gemuk",
         audioToSpeak = "胖",
         pictureOptions = listOf(
-            PictureOption("u32_s3_p2_q3_pc2_opt4", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u32_s3_p2_q3_pc2_opt3", "mantel", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u32_s3_p2_q3_pc2_opt4", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u32_s3_p2_q3_pc2_opt3", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u32_s3_p2_q3_pc2_opt1", "gemuk", "", R.drawable.art_body_height, true),
-            PictureOption("u32_s3_p2_q3_pc2_opt2", "komputer", "", R.drawable.art_work_computer, false)
+            PictureOption("u32_s3_p2_q3_pc2_opt2", "salju", "", R.drawable.art_weather_snow, false)
         )
     ),
     Exercise(

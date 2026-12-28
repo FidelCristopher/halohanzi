@@ -35,10 +35,10 @@ val bab16Stage5Part1Exercises = listOf(
         correctAnswer = "benar / terhadap",
         audioToSpeak = "对",
         pictureOptions = listOf(
-            PictureOption("u16_s5_p1_p2_4", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u16_s5_p1_p2_4", "kamera", "", R.drawable.art_digi_camera, false),
             PictureOption("u16_s5_p1_p2_3", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u16_s5_p1_p2_1", "benar / terhadap", "", R.drawable.art_eval_check_correct, true),
-            PictureOption("u16_s5_p1_p2_2", "kamera", "", R.drawable.art_digi_camera, false)
+            PictureOption("u16_s5_p1_p2_2", "piala", "", R.drawable.art_eval_trophy, false)
         )
     ),
     Exercise(
@@ -51,10 +51,10 @@ val bab16Stage5Part1Exercises = listOf(
         correctAnswer = "sakit",
         audioToSpeak = "生病",
         pictureOptions = listOf(
-            PictureOption("u16_s5_p1_q3_pc1_opt1", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u16_s5_p1_q3_pc1_opt1", "hadiah", "", R.drawable.art_etq_gift, false),
             PictureOption("u16_s5_p1_q3_pc1_opt2", "sakit", "", R.drawable.art_med_bed_rest, true),
-            PictureOption("u16_s5_p1_q3_pc1_opt4", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u16_s5_p1_q3_pc1_opt3", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u16_s5_p1_q3_pc1_opt4", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u16_s5_p1_q3_pc1_opt3", "sepak bola", "", R.drawable.art_sport_soccer, false)
         )
     ),
     Exercise(
@@ -67,9 +67,9 @@ val bab16Stage5Part1Exercises = listOf(
         correctAnswer = "berobat / periksa dokter",
         audioToSpeak = "看病",
         pictureOptions = listOf(
-            PictureOption("u16_s5_p1_q3_pc2_opt2", "angpao", "", R.drawable.art_cul_hongbao, false),
-            PictureOption("u16_s5_p1_q3_pc2_opt4", "hujan", "", R.drawable.art_weather_rain, false),
-            PictureOption("u16_s5_p1_q3_pc2_opt3", "hotel", "", R.drawable.art_tour_hotel, false),
+            PictureOption("u16_s5_p1_q3_pc2_opt2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u16_s5_p1_q3_pc2_opt4", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u16_s5_p1_q3_pc2_opt3", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u16_s5_p1_q3_pc2_opt1", "berobat / periksa dokter", "", R.drawable.art_person_dokter, true)
         )
     ),
@@ -205,9 +205,9 @@ val bab16Stage5Part2Exercises = listOf(
         correctAnswer = "benar / terhadap",
         audioToSpeak = "对",
         pictureOptions = listOf(
-            PictureOption("u16_s5_p2_p2_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u16_s5_p2_p2_3", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u16_s5_p2_p2_1", "benar / terhadap", "", R.drawable.art_eval_check_correct, true),
-            PictureOption("u16_s5_p2_p2_2", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u16_s5_p2_p2_2", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u16_s5_p2_p2_4", "paspor", "", R.drawable.art_tour_passport, false)
         )
     ),
@@ -221,10 +221,10 @@ val bab16Stage5Part2Exercises = listOf(
         correctAnswer = "sakit",
         audioToSpeak = "生病",
         pictureOptions = listOf(
-            PictureOption("u16_s5_p2_q3_pc1_opt2", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u16_s5_p2_q3_pc1_opt2", "piala", "", R.drawable.art_eval_trophy, false),
             PictureOption("u16_s5_p2_q3_pc1_opt3", "sakit", "", R.drawable.art_med_bed_rest, true),
-            PictureOption("u16_s5_p2_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u16_s5_p2_q3_pc1_opt1", "rumah", "", R.drawable.art_fam_home, false)
+            PictureOption("u16_s5_p2_q3_pc1_opt4", "polisi", "", R.drawable.art_law_police_station, false),
+            PictureOption("u16_s5_p2_q3_pc1_opt1", "berenang", "", R.drawable.art_sport_swim, false)
         )
     ),
     Exercise(
@@ -237,10 +237,10 @@ val bab16Stage5Part2Exercises = listOf(
         correctAnswer = "berobat / periksa dokter",
         audioToSpeak = "看病",
         pictureOptions = listOf(
-            PictureOption("u16_s5_p2_q3_pc2_opt1", "hujan", "", R.drawable.art_weather_rain, false),
-            PictureOption("u16_s5_p2_q3_pc2_opt3", "hotel", "", R.drawable.art_tour_hotel, false),
+            PictureOption("u16_s5_p2_q3_pc2_opt1", "mantel", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u16_s5_p2_q3_pc2_opt3", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u16_s5_p2_q3_pc2_opt4", "berobat / periksa dokter", "", R.drawable.art_person_dokter, true),
-            PictureOption("u16_s5_p2_q3_pc2_opt2", "angpao", "", R.drawable.art_cul_hongbao, false)
+            PictureOption("u16_s5_p2_q3_pc2_opt2", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
     Exercise(

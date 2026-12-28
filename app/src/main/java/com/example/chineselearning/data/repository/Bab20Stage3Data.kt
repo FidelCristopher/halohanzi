@@ -36,9 +36,9 @@ val bab20Stage3Part1Exercises = listOf(
         audioToSpeak = "后面",
         pictureOptions = listOf(
             PictureOption("u20_s3_p1_p2_1", "di belakang", "", R.drawable.art_pos_back, true),
-            PictureOption("u20_s3_p1_p2_3", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u20_s3_p1_p2_4", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u20_s3_p1_p2_2", "tas", "", R.drawable.art_cloth_bag, false)
+            PictureOption("u20_s3_p1_p2_3", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u20_s3_p1_p2_4", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u20_s3_p1_p2_2", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
     Exercise(
@@ -52,9 +52,9 @@ val bab20Stage3Part1Exercises = listOf(
         audioToSpeak = "左",
         pictureOptions = listOf(
             PictureOption("u20_s3_p1_q3_pc1_opt1", "kiri", "", R.drawable.art_pos_left, true),
-            PictureOption("u20_s3_p1_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u20_s3_p1_q3_pc1_opt2", "tomat", "", R.drawable.art_food_tomato, false),
-            PictureOption("u20_s3_p1_q3_pc1_opt3", "taksi", "", R.drawable.art_trans_taxi, false)
+            PictureOption("u20_s3_p1_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u20_s3_p1_q3_pc1_opt2", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u20_s3_p1_q3_pc1_opt3", "pilot", "", R.drawable.art_person_pilot, false)
         )
     ),
     Exercise(
@@ -67,9 +67,9 @@ val bab20Stage3Part1Exercises = listOf(
         correctAnswer = "sebelah kiri",
         audioToSpeak = "左边",
         pictureOptions = listOf(
-            PictureOption("u20_s3_p1_q3_pc2_opt2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u20_s3_p1_q3_pc2_opt4", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u20_s3_p1_q3_pc2_opt1", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u20_s3_p1_q3_pc2_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u20_s3_p1_q3_pc2_opt4", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u20_s3_p1_q3_pc2_opt1", "polisi", "", R.drawable.art_law_police_station, false),
             PictureOption("u20_s3_p1_q3_pc2_opt3", "sebelah kiri", "", R.drawable.art_pos_left, true)
         )
     ),
@@ -189,9 +189,9 @@ val bab20Stage3Part2Exercises = listOf(
         correctAnswer = "di depan",
         audioToSpeak = "前面",
         pictureOptions = listOf(
-            PictureOption("u20_s3_p2_p1_4", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u20_s3_p2_p1_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u20_s3_p2_p1_3", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u20_s3_p2_p1_4", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u20_s3_p2_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u20_s3_p2_p1_3", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u20_s3_p2_p1_1", "di depan", "", R.drawable.art_pos_front, true)
         )
     ),
@@ -221,9 +221,9 @@ val bab20Stage3Part2Exercises = listOf(
         correctAnswer = "kiri",
         audioToSpeak = "左",
         pictureOptions = listOf(
-            PictureOption("u20_s3_p2_q3_pc1_opt1", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u20_s3_p2_q3_pc1_opt2", "tomat", "", R.drawable.art_food_tomato, false),
-            PictureOption("u20_s3_p2_q3_pc1_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u20_s3_p2_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u20_s3_p2_q3_pc1_opt2", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u20_s3_p2_q3_pc1_opt3", "polisi", "", R.drawable.art_law_police_station, false),
             PictureOption("u20_s3_p2_q3_pc1_opt4", "kiri", "", R.drawable.art_pos_left, true)
         )
     ),
@@ -237,9 +237,9 @@ val bab20Stage3Part2Exercises = listOf(
         correctAnswer = "sebelah kiri",
         audioToSpeak = "左边",
         pictureOptions = listOf(
-            PictureOption("u20_s3_p2_q3_pc2_opt1", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u20_s3_p2_q3_pc2_opt3", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u20_s3_p2_q3_pc2_opt2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u20_s3_p2_q3_pc2_opt1", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u20_s3_p2_q3_pc2_opt3", "paspor", "", R.drawable.art_tour_passport, false),
+            PictureOption("u20_s3_p2_q3_pc2_opt2", "apotek", "", R.drawable.art_med_pharmacy, false),
             PictureOption("u20_s3_p2_q3_pc2_opt4", "sebelah kiri", "", R.drawable.art_pos_left, true)
         )
     ),

@@ -19,9 +19,9 @@ val bab268Stage5Part1Exercises = listOf(
         correctAnswer = "akurat / presisi",
         audioToSpeak = "精准",
         pictureOptions = listOf(
-            PictureOption("u268_s5_p1_p1_3", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u268_s5_p1_p1_3", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u268_s5_p1_p1_1", "akurat / presisi", "", R.drawable.art_target_goal, true),
-            PictureOption("u268_s5_p1_p1_2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u268_s5_p1_p1_2", "piala", "", R.drawable.art_eval_trophy, false),
             PictureOption("u268_s5_p1_p1_4", "polisi", "", R.drawable.art_law_police_station, false)
         )
     ),
@@ -35,8 +35,8 @@ val bab268Stage5Part1Exercises = listOf(
         correctAnswer = "lensa kamera / adegan",
         audioToSpeak = "镜头",
         pictureOptions = listOf(
-            PictureOption("u268_s5_p1_p2_3", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u268_s5_p1_p2_2", "melukis", "", R.drawable.art_hobby_painting, false),
+            PictureOption("u268_s5_p1_p2_3", "melukis", "", R.drawable.art_hobby_painting, false),
+            PictureOption("u268_s5_p1_p2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u268_s5_p1_p2_1", "lensa kamera / adegan", "", R.drawable.art_digi_camera, true),
             PictureOption("u268_s5_p1_p2_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
@@ -51,9 +51,9 @@ val bab268Stage5Part1Exercises = listOf(
         correctAnswer = "sangat amat",
         audioToSpeak = "极为",
         pictureOptions = listOf(
-            PictureOption("u268_s5_p1_q3_pc1_opt1", "bandara", "", R.drawable.art_tour_airport, false),
-            PictureOption("u268_s5_p1_q3_pc1_opt2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u268_s5_p1_q3_pc1_opt4", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u268_s5_p1_q3_pc1_opt1", "polisi", "", R.drawable.art_law_police_station, false),
+            PictureOption("u268_s5_p1_q3_pc1_opt2", "berenang", "", R.drawable.art_sport_swim, false),
+            PictureOption("u268_s5_p1_q3_pc1_opt4", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u268_s5_p1_q3_pc1_opt3", "sangat amat", "", R.drawable.art_edu_study, true)
         )
     ),
@@ -67,9 +67,9 @@ val bab268Stage5Part1Exercises = listOf(
         correctAnswer = "ekstrem",
         audioToSpeak = "极端",
         pictureOptions = listOf(
-            PictureOption("u268_s5_p1_q3_pc2_opt4", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u268_s5_p1_q3_pc2_opt2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u268_s5_p1_q3_pc2_opt3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u268_s5_p1_q3_pc2_opt4", "apotek", "", R.drawable.art_med_pharmacy, false),
+            PictureOption("u268_s5_p1_q3_pc2_opt2", "berlari", "", R.drawable.art_sport_running, false),
+            PictureOption("u268_s5_p1_q3_pc2_opt3", "mi", "", R.drawable.art_food_noodles, false),
             PictureOption("u268_s5_p1_q3_pc2_opt1", "ekstrem", "", R.drawable.art_tour_travel, true)
         )
     ),
@@ -205,9 +205,9 @@ val bab268Stage5Part2Exercises = listOf(
         correctAnswer = "kamera pengawas / webcam",
         audioToSpeak = "摄像头",
         pictureOptions = listOf(
-            PictureOption("u268_s5_p2_p2_3", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u268_s5_p2_p2_3", "angpao", "", R.drawable.art_cul_hongbao, false),
             PictureOption("u268_s5_p2_p2_1", "kamera pengawas / webcam", "", R.drawable.art_digi_camera, true),
-            PictureOption("u268_s5_p2_p2_2", "angpao", "", R.drawable.art_cul_hongbao, false),
+            PictureOption("u268_s5_p2_p2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u268_s5_p2_p2_4", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
@@ -221,10 +221,10 @@ val bab268Stage5Part2Exercises = listOf(
         correctAnswer = "sangat amat",
         audioToSpeak = "极为",
         pictureOptions = listOf(
-            PictureOption("u268_s5_p2_q3_pc1_opt3", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u268_s5_p2_q3_pc1_opt3", "apotek", "", R.drawable.art_med_pharmacy, false),
             PictureOption("u268_s5_p2_q3_pc1_opt2", "sangat amat", "", R.drawable.art_edu_study, true),
-            PictureOption("u268_s5_p2_q3_pc1_opt4", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u268_s5_p2_q3_pc1_opt1", "bandara", "", R.drawable.art_tour_airport, false)
+            PictureOption("u268_s5_p2_q3_pc1_opt4", "berlari", "", R.drawable.art_sport_running, false),
+            PictureOption("u268_s5_p2_q3_pc1_opt1", "mi", "", R.drawable.art_food_noodles, false)
         )
     ),
     Exercise(
@@ -237,9 +237,9 @@ val bab268Stage5Part2Exercises = listOf(
         correctAnswer = "ekstrem",
         audioToSpeak = "极端",
         pictureOptions = listOf(
-            PictureOption("u268_s5_p2_q3_pc2_opt1", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u268_s5_p2_q3_pc2_opt3", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u268_s5_p2_q3_pc2_opt2", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u268_s5_p2_q3_pc2_opt1", "uang", "", R.drawable.art_yuan_currency, false),
+            PictureOption("u268_s5_p2_q3_pc2_opt3", "melukis", "", R.drawable.art_hobby_painting, false),
+            PictureOption("u268_s5_p2_q3_pc2_opt2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u268_s5_p2_q3_pc2_opt4", "ekstrem", "", R.drawable.art_tour_travel, true)
         )
     ),

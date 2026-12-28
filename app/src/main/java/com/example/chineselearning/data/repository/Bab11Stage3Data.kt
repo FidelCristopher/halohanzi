@@ -21,8 +21,8 @@ val bab11Stage3Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u11_s3_p1_p1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u11_s3_p1_p1_1", "belajar", "", R.drawable.art_edu_study, true),
-            PictureOption("u11_s3_p1_p1_4", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u11_s3_p1_p1_3", "jam tangan", "", R.drawable.art_acc_wristwatch, false)
+            PictureOption("u11_s3_p1_p1_4", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u11_s3_p1_p1_3", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
     Exercise(
@@ -35,9 +35,9 @@ val bab11Stage3Part1Exercises = listOf(
         correctAnswer = "pelajaran / kelas",
         audioToSpeak = "课",
         pictureOptions = listOf(
-            PictureOption("u11_s3_p1_p2_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u11_s3_p1_p2_4", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u11_s3_p1_p2_3", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u11_s3_p1_p2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u11_s3_p1_p2_2", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u11_s3_p1_p2_1", "pelajaran / kelas", "", R.drawable.art_edu_classroom, true)
         )
     ),
@@ -51,9 +51,9 @@ val bab11Stage3Part1Exercises = listOf(
         correctAnswer = "sekolah",
         audioToSpeak = "学校",
         pictureOptions = listOf(
-            PictureOption("u11_s3_p1_q3_pc1_opt4", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u11_s3_p1_q3_pc1_opt1", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u11_s3_p1_q3_pc1_opt3", "tomat", "", R.drawable.art_food_tomato, false),
+            PictureOption("u11_s3_p1_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u11_s3_p1_q3_pc1_opt1", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u11_s3_p1_q3_pc1_opt3", "pilot", "", R.drawable.art_person_pilot, false),
             PictureOption("u11_s3_p1_q3_pc1_opt2", "sekolah", "", R.drawable.art_edu_school, true)
         )
     ),
@@ -67,10 +67,10 @@ val bab11Stage3Part1Exercises = listOf(
         correctAnswer = "sekolah dasar (SD)",
         audioToSpeak = "小学",
         pictureOptions = listOf(
-            PictureOption("u11_s3_p1_q3_pc2_opt1", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u11_s3_p1_q3_pc2_opt1", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u11_s3_p1_q3_pc2_opt3", "sekolah dasar (SD)", "", R.drawable.art_edu_school, true),
-            PictureOption("u11_s3_p1_q3_pc2_opt2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u11_s3_p1_q3_pc2_opt4", "air", "", R.drawable.art_food_water, false)
+            PictureOption("u11_s3_p1_q3_pc2_opt2", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u11_s3_p1_q3_pc2_opt4", "polisi", "", R.drawable.art_law_police_station, false)
         )
     ),
     Exercise(
@@ -189,9 +189,9 @@ val bab11Stage3Part2Exercises = listOf(
         correctAnswer = "belajar",
         audioToSpeak = "学习",
         pictureOptions = listOf(
-            PictureOption("u11_s3_p2_p1_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u11_s3_p2_p1_4", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u11_s3_p2_p1_3", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u11_s3_p2_p1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u11_s3_p2_p1_2", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u11_s3_p2_p1_1", "belajar", "", R.drawable.art_edu_study, true)
         )
     ),
@@ -206,8 +206,8 @@ val bab11Stage3Part2Exercises = listOf(
         audioToSpeak = "课",
         pictureOptions = listOf(
             PictureOption("u11_s3_p2_p2_2", "mantel", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u11_s3_p2_p2_4", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u11_s3_p2_p2_3", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u11_s3_p2_p2_4", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u11_s3_p2_p2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u11_s3_p2_p2_1", "pelajaran / kelas", "", R.drawable.art_edu_classroom, true)
         )
     ),
@@ -221,9 +221,9 @@ val bab11Stage3Part2Exercises = listOf(
         correctAnswer = "sekolah",
         audioToSpeak = "学校",
         pictureOptions = listOf(
-            PictureOption("u11_s3_p2_q3_pc1_opt2", "tomat", "", R.drawable.art_food_tomato, false),
-            PictureOption("u11_s3_p2_q3_pc1_opt3", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u11_s3_p2_q3_pc1_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u11_s3_p2_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u11_s3_p2_q3_pc1_opt3", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u11_s3_p2_q3_pc1_opt1", "polisi", "", R.drawable.art_law_police_station, false),
             PictureOption("u11_s3_p2_q3_pc1_opt4", "sekolah", "", R.drawable.art_edu_school, true)
         )
     ),
@@ -237,9 +237,9 @@ val bab11Stage3Part2Exercises = listOf(
         correctAnswer = "sekolah dasar (SD)",
         audioToSpeak = "小学",
         pictureOptions = listOf(
-            PictureOption("u11_s3_p2_q3_pc2_opt2", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u11_s3_p2_q3_pc2_opt4", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u11_s3_p2_q3_pc2_opt3", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u11_s3_p2_q3_pc2_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u11_s3_p2_q3_pc2_opt4", "paspor", "", R.drawable.art_tour_passport, false),
+            PictureOption("u11_s3_p2_q3_pc2_opt3", "apotek", "", R.drawable.art_med_pharmacy, false),
             PictureOption("u11_s3_p2_q3_pc2_opt1", "sekolah dasar (SD)", "", R.drawable.art_edu_school, true)
         )
     ),

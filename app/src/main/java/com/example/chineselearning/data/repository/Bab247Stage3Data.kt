@@ -19,10 +19,10 @@ val bab247Stage3Part1Exercises = listOf(
         correctAnswer = "memperbaiki / meluruskan",
         audioToSpeak = "纠正",
         pictureOptions = listOf(
-            PictureOption("u247_s3_p1_p1_3", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u247_s3_p1_p1_4", "hotel", "", R.drawable.art_tour_hotel, false),
+            PictureOption("u247_s3_p1_p1_3", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u247_s3_p1_p1_4", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u247_s3_p1_p1_1", "memperbaiki / meluruskan", "", R.drawable.art_city_construction, true),
-            PictureOption("u247_s3_p1_p1_2", "mobil", "", R.drawable.art_trans_car, false)
+            PictureOption("u247_s3_p1_p1_2", "hotel", "", R.drawable.art_tour_hotel, false)
         )
     ),
     Exercise(
@@ -35,10 +35,10 @@ val bab247Stage3Part1Exercises = listOf(
         correctAnswer = "mengajukan keluhan",
         audioToSpeak = "投诉",
         pictureOptions = listOf(
-            PictureOption("u247_s3_p1_p2_4", "bandara", "", R.drawable.art_tour_airport, false),
+            PictureOption("u247_s3_p1_p2_4", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u247_s3_p1_p2_1", "mengajukan keluhan", "", R.drawable.art_cal_week_cycle, true),
             PictureOption("u247_s3_p1_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false),
-            PictureOption("u247_s3_p1_p2_2", "kereta", "", R.drawable.art_trans_train, false)
+            PictureOption("u247_s3_p1_p2_2", "bandara", "", R.drawable.art_tour_airport, false)
         )
     ),
     Exercise(
@@ -52,9 +52,9 @@ val bab247Stage3Part1Exercises = listOf(
         audioToSpeak = "案例",
         pictureOptions = listOf(
             PictureOption("u247_s3_p1_q3_pc1_opt2", "kasus / studi kasus", "", R.drawable.art_edu_study, true),
-            PictureOption("u247_s3_p1_q3_pc1_opt3", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u247_s3_p1_q3_pc1_opt4", "piala", "", R.drawable.art_eval_trophy, false),
-            PictureOption("u247_s3_p1_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u247_s3_p1_q3_pc1_opt3", "hotel", "", R.drawable.art_tour_hotel, false),
+            PictureOption("u247_s3_p1_q3_pc1_opt4", "uang", "", R.drawable.art_yuan_currency, false),
+            PictureOption("u247_s3_p1_q3_pc1_opt1", "melukis", "", R.drawable.art_hobby_painting, false)
         )
     ),
     Exercise(
@@ -67,10 +67,10 @@ val bab247Stage3Part1Exercises = listOf(
         correctAnswer = "arsip / berkas",
         audioToSpeak = "档案",
         pictureOptions = listOf(
-            PictureOption("u247_s3_p1_q3_pc2_opt1", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u247_s3_p1_q3_pc2_opt1", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u247_s3_p1_q3_pc2_opt2", "arsip / berkas", "", R.drawable.art_edu_notebook, true),
-            PictureOption("u247_s3_p1_q3_pc2_opt4", "melukis", "", R.drawable.art_hobby_painting, false),
-            PictureOption("u247_s3_p1_q3_pc2_opt3", "uang", "", R.drawable.art_yuan_currency, false)
+            PictureOption("u247_s3_p1_q3_pc2_opt4", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u247_s3_p1_q3_pc2_opt3", "pensil", "", R.drawable.art_edu_pen_pencil, false)
         )
     ),
     Exercise(
@@ -189,10 +189,10 @@ val bab247Stage3Part2Exercises = listOf(
         correctAnswer = "mengajukan keluhan",
         audioToSpeak = "投诉",
         pictureOptions = listOf(
-            PictureOption("u247_s3_p2_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u247_s3_p2_p1_3", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u247_s3_p2_p1_1", "mengajukan keluhan", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u247_s3_p2_p1_4", "bandara", "", R.drawable.art_tour_airport, false),
-            PictureOption("u247_s3_p2_p1_2", "kereta", "", R.drawable.art_trans_train, false)
+            PictureOption("u247_s3_p2_p1_4", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u247_s3_p2_p1_2", "bandara", "", R.drawable.art_tour_airport, false)
         )
     ),
     Exercise(
@@ -205,9 +205,9 @@ val bab247Stage3Part2Exercises = listOf(
         correctAnswer = "pengambilan keputusan",
         audioToSpeak = "决策",
         pictureOptions = listOf(
-            PictureOption("u247_s3_p2_p2_4", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u247_s3_p2_p2_4", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u247_s3_p2_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
-            PictureOption("u247_s3_p2_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u247_s3_p2_p2_2", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u247_s3_p2_p2_1", "pengambilan keputusan", "", R.drawable.art_law_court, true)
         )
     ),
@@ -221,10 +221,10 @@ val bab247Stage3Part2Exercises = listOf(
         correctAnswer = "kasus / studi kasus",
         audioToSpeak = "案例",
         pictureOptions = listOf(
-            PictureOption("u247_s3_p2_q3_pc1_opt1", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u247_s3_p2_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u247_s3_p2_q3_pc1_opt1", "bandara", "", R.drawable.art_tour_airport, false),
+            PictureOption("u247_s3_p2_q3_pc1_opt3", "hujan", "", R.drawable.art_weather_rain, false),
             PictureOption("u247_s3_p2_q3_pc1_opt4", "kasus / studi kasus", "", R.drawable.art_edu_study, true),
-            PictureOption("u247_s3_p2_q3_pc1_opt2", "piala", "", R.drawable.art_eval_trophy, false)
+            PictureOption("u247_s3_p2_q3_pc1_opt2", "angpao", "", R.drawable.art_cul_hongbao, false)
         )
     ),
     Exercise(
@@ -237,9 +237,9 @@ val bab247Stage3Part2Exercises = listOf(
         correctAnswer = "arsip / berkas",
         audioToSpeak = "档案",
         pictureOptions = listOf(
-            PictureOption("u247_s3_p2_q3_pc2_opt4", "uang", "", R.drawable.art_yuan_currency, false),
-            PictureOption("u247_s3_p2_q3_pc2_opt1", "melukis", "", R.drawable.art_hobby_painting, false),
-            PictureOption("u247_s3_p2_q3_pc2_opt2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u247_s3_p2_q3_pc2_opt4", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u247_s3_p2_q3_pc2_opt1", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u247_s3_p2_q3_pc2_opt2", "hadiah", "", R.drawable.art_etq_gift, false),
             PictureOption("u247_s3_p2_q3_pc2_opt3", "arsip / berkas", "", R.drawable.art_edu_notebook, true)
         )
     ),

@@ -35,8 +35,8 @@ val bab19Stage4Part1Exercises = listOf(
         correctAnswer = "kopi",
         audioToSpeak = "咖啡",
         pictureOptions = listOf(
-            PictureOption("u19_s4_p1_p2_3", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u19_s4_p1_p2_2", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u19_s4_p1_p2_3", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u19_s4_p1_p2_2", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u19_s4_p1_p2_4", "hotel", "", R.drawable.art_tour_hotel, false),
             PictureOption("u19_s4_p1_p2_1", "kopi", "", R.drawable.art_food_straw, true)
         )
@@ -51,10 +51,10 @@ val bab19Stage4Part1Exercises = listOf(
         correctAnswer = "rumah makan / restoran",
         audioToSpeak = "饭馆",
         pictureOptions = listOf(
-            PictureOption("u19_s4_p1_q3_pc1_opt3", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u19_s4_p1_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u19_s4_p1_q3_pc1_opt3", "mantel", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u19_s4_p1_q3_pc1_opt2", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u19_s4_p1_q3_pc1_opt1", "rumah makan / restoran", "", R.drawable.art_action_eat, true),
-            PictureOption("u19_s4_p1_q3_pc1_opt4", "cerah", "", R.drawable.art_weather_sunny, false)
+            PictureOption("u19_s4_p1_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
     Exercise(
@@ -68,9 +68,9 @@ val bab19Stage4Part1Exercises = listOf(
         audioToSpeak = "点",
         pictureOptions = listOf(
             PictureOption("u19_s4_p1_q3_pc2_opt3", "memesan (makanan)", "", R.drawable.art_time_clock, true),
-            PictureOption("u19_s4_p1_q3_pc2_opt4", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u19_s4_p1_q3_pc2_opt2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u19_s4_p1_q3_pc2_opt1", "hadiah", "", R.drawable.art_etq_gift, false)
+            PictureOption("u19_s4_p1_q3_pc2_opt4", "hotel", "", R.drawable.art_tour_hotel, false),
+            PictureOption("u19_s4_p1_q3_pc2_opt2", "uang", "", R.drawable.art_yuan_currency, false),
+            PictureOption("u19_s4_p1_q3_pc2_opt1", "melukis", "", R.drawable.art_hobby_painting, false)
         )
     ),
     Exercise(
@@ -189,9 +189,9 @@ val bab19Stage4Part2Exercises = listOf(
         correctAnswer = "teh susu / boba",
         audioToSpeak = "奶茶",
         pictureOptions = listOf(
-            PictureOption("u19_s4_p2_p1_4", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u19_s4_p2_p1_2", "uang", "", R.drawable.art_yuan_currency, false),
-            PictureOption("u19_s4_p2_p1_3", "melukis", "", R.drawable.art_hobby_painting, false),
+            PictureOption("u19_s4_p2_p1_4", "uang", "", R.drawable.art_yuan_currency, false),
+            PictureOption("u19_s4_p2_p1_2", "melukis", "", R.drawable.art_hobby_painting, false),
+            PictureOption("u19_s4_p2_p1_3", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u19_s4_p2_p1_1", "teh susu / boba", "", R.drawable.art_food_straw, true)
         )
     ),
@@ -221,10 +221,10 @@ val bab19Stage4Part2Exercises = listOf(
         correctAnswer = "rumah makan / restoran",
         audioToSpeak = "饭馆",
         pictureOptions = listOf(
-            PictureOption("u19_s4_p2_q3_pc1_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u19_s4_p2_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u19_s4_p2_q3_pc1_opt2", "rumah makan / restoran", "", R.drawable.art_action_eat, true),
-            PictureOption("u19_s4_p2_q3_pc1_opt4", "cerah", "", R.drawable.art_weather_sunny, false),
-            PictureOption("u19_s4_p2_q3_pc1_opt3", "guru", "", R.drawable.art_person_guru, false)
+            PictureOption("u19_s4_p2_q3_pc1_opt4", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u19_s4_p2_q3_pc1_opt3", "buku", "", R.drawable.art_edu_book_chinese, false)
         )
     ),
     Exercise(
@@ -237,10 +237,10 @@ val bab19Stage4Part2Exercises = listOf(
         correctAnswer = "memesan (makanan)",
         audioToSpeak = "点",
         pictureOptions = listOf(
-            PictureOption("u19_s4_p2_q3_pc2_opt4", "hadiah", "", R.drawable.art_etq_gift, false),
-            PictureOption("u19_s4_p2_q3_pc2_opt2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u19_s4_p2_q3_pc2_opt4", "bandara", "", R.drawable.art_tour_airport, false),
+            PictureOption("u19_s4_p2_q3_pc2_opt2", "hujan", "", R.drawable.art_weather_rain, false),
             PictureOption("u19_s4_p2_q3_pc2_opt1", "memesan (makanan)", "", R.drawable.art_time_clock, true),
-            PictureOption("u19_s4_p2_q3_pc2_opt3", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u19_s4_p2_q3_pc2_opt3", "angpao", "", R.drawable.art_cul_hongbao, false)
         )
     ),
     Exercise(

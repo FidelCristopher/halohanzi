@@ -20,8 +20,8 @@ val bab270Stage2Part1Exercises = listOf(
         audioToSpeak = "挫折",
         pictureOptions = listOf(
             PictureOption("u270_s2_p1_p1_1", "kegagalan / rintangan", "", R.drawable.art_mod_wrong, true),
-            PictureOption("u270_s2_p1_p1_3", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u270_s2_p1_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u270_s2_p1_p1_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u270_s2_p1_p1_2", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u270_s2_p1_p1_4", "pensil", "", R.drawable.art_edu_pen_pencil, false)
         )
     ),
@@ -35,10 +35,10 @@ val bab270Stage2Part1Exercises = listOf(
         correctAnswer = "masa lalu / sebelumnya",
         audioToSpeak = "以往",
         pictureOptions = listOf(
-            PictureOption("u270_s2_p1_p2_4", "buku catatan", "", R.drawable.art_edu_notebook, false),
+            PictureOption("u270_s2_p1_p2_4", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
             PictureOption("u270_s2_p1_p2_3", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u270_s2_p1_p2_1", "masa lalu / sebelumnya", "", R.drawable.art_time_clock, true),
-            PictureOption("u270_s2_p1_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false)
+            PictureOption("u270_s2_p1_p2_2", "buku catatan", "", R.drawable.art_edu_notebook, false)
         )
     ),
     Exercise(
@@ -51,10 +51,10 @@ val bab270Stage2Part1Exercises = listOf(
         correctAnswer = "mengoptimalkan",
         audioToSpeak = "优化",
         pictureOptions = listOf(
-            PictureOption("u270_s2_p1_q3_pc1_opt3", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u270_s2_p1_q3_pc1_opt3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
             PictureOption("u270_s2_p1_q3_pc1_opt4", "mengoptimalkan", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u270_s2_p1_q3_pc1_opt2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u270_s2_p1_q3_pc1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false)
+            PictureOption("u270_s2_p1_q3_pc1_opt2", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u270_s2_p1_q3_pc1_opt1", "salju", "", R.drawable.art_weather_snow, false)
         )
     ),
     Exercise(
@@ -67,9 +67,9 @@ val bab270Stage2Part1Exercises = listOf(
         correctAnswer = "evolusi / berkembang maju",
         audioToSpeak = "进化",
         pictureOptions = listOf(
-            PictureOption("u270_s2_p1_q3_pc2_opt1", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u270_s2_p1_q3_pc2_opt4", "pensil", "", R.drawable.art_edu_pen_pencil, false),
-            PictureOption("u270_s2_p1_q3_pc2_opt3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u270_s2_p1_q3_pc2_opt1", "buku catatan", "", R.drawable.art_edu_notebook, false),
+            PictureOption("u270_s2_p1_q3_pc2_opt4", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u270_s2_p1_q3_pc2_opt3", "cerah", "", R.drawable.art_weather_sunny, false),
             PictureOption("u270_s2_p1_q3_pc2_opt2", "evolusi / berkembang maju", "", R.drawable.art_gram_future, true)
         )
     ),
@@ -189,10 +189,10 @@ val bab270Stage2Part2Exercises = listOf(
         correctAnswer = "masa lalu / sebelumnya",
         audioToSpeak = "以往",
         pictureOptions = listOf(
-            PictureOption("u270_s2_p2_p1_4", "buku catatan", "", R.drawable.art_edu_notebook, false),
+            PictureOption("u270_s2_p2_p1_4", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
             PictureOption("u270_s2_p2_p1_1", "masa lalu / sebelumnya", "", R.drawable.art_time_clock, true),
-            PictureOption("u270_s2_p2_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u270_s2_p2_p1_3", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u270_s2_p2_p1_2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u270_s2_p2_p1_3", "buku catatan", "", R.drawable.art_edu_notebook, false)
         )
     ),
     Exercise(
@@ -205,8 +205,8 @@ val bab270Stage2Part2Exercises = listOf(
         correctAnswer = "sebagian besar",
         audioToSpeak = "大都",
         pictureOptions = listOf(
-            PictureOption("u270_s2_p2_p2_3", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u270_s2_p2_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u270_s2_p2_p2_3", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u270_s2_p2_p2_2", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u270_s2_p2_p2_1", "sebagian besar", "", R.drawable.art_work_clipboard, true),
             PictureOption("u270_s2_p2_p2_4", "hadiah", "", R.drawable.art_etq_gift, false)
         )
@@ -221,9 +221,9 @@ val bab270Stage2Part2Exercises = listOf(
         correctAnswer = "mengoptimalkan",
         audioToSpeak = "优化",
         pictureOptions = listOf(
-            PictureOption("u270_s2_p2_q3_pc1_opt4", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u270_s2_p2_q3_pc1_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u270_s2_p2_q3_pc1_opt3", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u270_s2_p2_q3_pc1_opt4", "buku catatan", "", R.drawable.art_edu_notebook, false),
+            PictureOption("u270_s2_p2_q3_pc1_opt2", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u270_s2_p2_q3_pc1_opt3", "cerah", "", R.drawable.art_weather_sunny, false),
             PictureOption("u270_s2_p2_q3_pc1_opt1", "mengoptimalkan", "", R.drawable.art_work_clipboard, true)
         )
     ),
@@ -237,9 +237,9 @@ val bab270Stage2Part2Exercises = listOf(
         correctAnswer = "evolusi / berkembang maju",
         audioToSpeak = "进化",
         pictureOptions = listOf(
-            PictureOption("u270_s2_p2_q3_pc2_opt4", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u270_s2_p2_q3_pc2_opt1", "pensil", "", R.drawable.art_edu_pen_pencil, false),
-            PictureOption("u270_s2_p2_q3_pc2_opt3", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u270_s2_p2_q3_pc2_opt4", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u270_s2_p2_q3_pc2_opt1", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u270_s2_p2_q3_pc2_opt3", "sepak bola", "", R.drawable.art_sport_soccer, false),
             PictureOption("u270_s2_p2_q3_pc2_opt2", "evolusi / berkembang maju", "", R.drawable.art_gram_future, true)
         )
     ),

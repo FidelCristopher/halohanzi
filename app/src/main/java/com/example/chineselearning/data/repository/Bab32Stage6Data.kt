@@ -20,8 +20,8 @@ val bab32Stage6Part1Exercises = listOf(
         audioToSpeak = "难听",
         pictureOptions = listOf(
             PictureOption("u32_s6_p1_p1_1", "tidak enak didengar", "", R.drawable.art_food_chinese_cuisine, true),
-            PictureOption("u32_s6_p1_p1_3", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u32_s6_p1_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u32_s6_p1_p1_3", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u32_s6_p1_p1_2", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u32_s6_p1_p1_4", "buku catatan", "", R.drawable.art_edu_notebook, false)
         )
     ),
@@ -36,9 +36,9 @@ val bab32Stage6Part1Exercises = listOf(
         audioToSpeak = "干净",
         pictureOptions = listOf(
             PictureOption("u32_s6_p1_p2_1", "bersih", "", R.drawable.art_clean_bath, true),
-            PictureOption("u32_s6_p1_p2_4", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u32_s6_p1_p2_4", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
             PictureOption("u32_s6_p1_p2_3", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u32_s6_p1_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false)
+            PictureOption("u32_s6_p1_p2_2", "hadiah", "", R.drawable.art_etq_gift, false)
         )
     ),
     Exercise(
@@ -51,9 +51,9 @@ val bab32Stage6Part1Exercises = listOf(
         correctAnswer = "pendek (tinggi)",
         audioToSpeak = "矮",
         pictureOptions = listOf(
-            PictureOption("u32_s6_p1_q3_pc1_opt3", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u32_s6_p1_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u32_s6_p1_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u32_s6_p1_q3_pc1_opt3", "buku catatan", "", R.drawable.art_edu_notebook, false),
+            PictureOption("u32_s6_p1_q3_pc1_opt1", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u32_s6_p1_q3_pc1_opt2", "cerah", "", R.drawable.art_weather_sunny, false),
             PictureOption("u32_s6_p1_q3_pc1_opt4", "pendek (tinggi)", "", R.drawable.art_body_height, true)
         )
     ),
@@ -67,10 +67,10 @@ val bab32Stage6Part1Exercises = listOf(
         correctAnswer = "gemuk",
         audioToSpeak = "胖",
         pictureOptions = listOf(
-            PictureOption("u32_s6_p1_q3_pc2_opt2", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u32_s6_p1_q3_pc2_opt3", "mantel", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u32_s6_p1_q3_pc2_opt2", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u32_s6_p1_q3_pc2_opt3", "pilot", "", R.drawable.art_person_pilot, false),
             PictureOption("u32_s6_p1_q3_pc2_opt4", "gemuk", "", R.drawable.art_body_height, true),
-            PictureOption("u32_s6_p1_q3_pc2_opt1", "komputer", "", R.drawable.art_work_computer, false)
+            PictureOption("u32_s6_p1_q3_pc2_opt1", "sepak bola", "", R.drawable.art_sport_soccer, false)
         )
     ),
     Exercise(
@@ -206,9 +206,9 @@ val bab32Stage6Part2Exercises = listOf(
         audioToSpeak = "脏",
         pictureOptions = listOf(
             PictureOption("u32_s6_p2_p2_1", "kotor", "", R.drawable.art_clean_bath, true),
-            PictureOption("u32_s6_p2_p2_4", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u32_s6_p2_p2_4", "kamera", "", R.drawable.art_digi_camera, false),
             PictureOption("u32_s6_p2_p2_3", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u32_s6_p2_p2_2", "kamera", "", R.drawable.art_digi_camera, false)
+            PictureOption("u32_s6_p2_p2_2", "piala", "", R.drawable.art_eval_trophy, false)
         )
     ),
     Exercise(
@@ -222,9 +222,9 @@ val bab32Stage6Part2Exercises = listOf(
         audioToSpeak = "矮",
         pictureOptions = listOf(
             PictureOption("u32_s6_p2_q3_pc1_opt2", "pendek (tinggi)", "", R.drawable.art_body_height, true),
-            PictureOption("u32_s6_p2_q3_pc1_opt4", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u32_s6_p2_q3_pc1_opt1", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u32_s6_p2_q3_pc1_opt3", "tas", "", R.drawable.art_cloth_bag, false)
+            PictureOption("u32_s6_p2_q3_pc1_opt4", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u32_s6_p2_q3_pc1_opt1", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u32_s6_p2_q3_pc1_opt3", "sepak bola", "", R.drawable.art_sport_soccer, false)
         )
     ),
     Exercise(
@@ -238,9 +238,9 @@ val bab32Stage6Part2Exercises = listOf(
         audioToSpeak = "胖",
         pictureOptions = listOf(
             PictureOption("u32_s6_p2_q3_pc2_opt1", "gemuk", "", R.drawable.art_body_height, true),
-            PictureOption("u32_s6_p2_q3_pc2_opt2", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u32_s6_p2_q3_pc2_opt3", "mantel", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u32_s6_p2_q3_pc2_opt4", "komputer", "", R.drawable.art_work_computer, false)
+            PictureOption("u32_s6_p2_q3_pc2_opt2", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u32_s6_p2_q3_pc2_opt3", "polisi", "", R.drawable.art_law_police_station, false),
+            PictureOption("u32_s6_p2_q3_pc2_opt4", "berenang", "", R.drawable.art_sport_swim, false)
         )
     ),
     Exercise(

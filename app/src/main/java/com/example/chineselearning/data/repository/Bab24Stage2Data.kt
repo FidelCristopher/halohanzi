@@ -21,8 +21,8 @@ val bab24Stage2Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u24_s2_p1_p1_1", "ruang kelas", "", R.drawable.art_edu_classroom, true),
             PictureOption("u24_s2_p1_p1_2", "paspor", "", R.drawable.art_tour_passport, false),
-            PictureOption("u24_s2_p1_p1_4", "melukis", "", R.drawable.art_hobby_painting, false),
-            PictureOption("u24_s2_p1_p1_3", "apotek", "", R.drawable.art_med_pharmacy, false)
+            PictureOption("u24_s2_p1_p1_4", "apotek", "", R.drawable.art_med_pharmacy, false),
+            PictureOption("u24_s2_p1_p1_3", "melukis", "", R.drawable.art_hobby_painting, false)
         )
     ),
     Exercise(
@@ -36,9 +36,9 @@ val bab24Stage2Part1Exercises = listOf(
         audioToSpeak = "开学",
         pictureOptions = listOf(
             PictureOption("u24_s2_p1_p2_1", "masuk sekolah / awal semester", "", R.drawable.art_edu_school, true),
-            PictureOption("u24_s2_p1_p2_4", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u24_s2_p1_p2_4", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u24_s2_p1_p2_3", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u24_s2_p1_p2_2", "kemeja", "", R.drawable.art_cloth_shirt, false)
+            PictureOption("u24_s2_p1_p2_2", "buku", "", R.drawable.art_edu_book_chinese, false)
         )
     ),
     Exercise(
@@ -51,10 +51,10 @@ val bab24Stage2Part1Exercises = listOf(
         correctAnswer = "SMA",
         audioToSpeak = "高中",
         pictureOptions = listOf(
-            PictureOption("u24_s2_p1_q3_pc1_opt2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u24_s2_p1_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u24_s2_p1_q3_pc1_opt2", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u24_s2_p1_q3_pc1_opt3", "hotel", "", R.drawable.art_tour_hotel, false),
             PictureOption("u24_s2_p1_q3_pc1_opt1", "SMA", "", R.drawable.art_pos_in, true),
-            PictureOption("u24_s2_p1_q3_pc1_opt4", "mantel", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u24_s2_p1_q3_pc1_opt4", "uang", "", R.drawable.art_yuan_currency, false)
         )
     ),
     Exercise(
@@ -67,10 +67,10 @@ val bab24Stage2Part1Exercises = listOf(
         correctAnswer = "kelas / rombongan",
         audioToSpeak = "班",
         pictureOptions = listOf(
-            PictureOption("u24_s2_p1_q3_pc2_opt2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u24_s2_p1_q3_pc2_opt3", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u24_s2_p1_q3_pc2_opt2", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u24_s2_p1_q3_pc2_opt3", "bandara", "", R.drawable.art_tour_airport, false),
             PictureOption("u24_s2_p1_q3_pc2_opt4", "kelas / rombongan", "", R.drawable.art_edu_classroom, true),
-            PictureOption("u24_s2_p1_q3_pc2_opt1", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u24_s2_p1_q3_pc2_opt1", "hujan", "", R.drawable.art_weather_rain, false)
         )
     ),
     Exercise(
@@ -189,10 +189,10 @@ val bab24Stage2Part2Exercises = listOf(
         correctAnswer = "ruang kelas",
         audioToSpeak = "教室",
         pictureOptions = listOf(
-            PictureOption("u24_s2_p2_p1_4", "angpao", "", R.drawable.art_cul_hongbao, false),
-            PictureOption("u24_s2_p2_p1_2", "hotel", "", R.drawable.art_tour_hotel, false),
+            PictureOption("u24_s2_p2_p1_4", "hotel", "", R.drawable.art_tour_hotel, false),
+            PictureOption("u24_s2_p2_p1_2", "hujan", "", R.drawable.art_weather_rain, false),
             PictureOption("u24_s2_p2_p1_1", "ruang kelas", "", R.drawable.art_edu_classroom, true),
-            PictureOption("u24_s2_p2_p1_3", "hujan", "", R.drawable.art_weather_rain, false)
+            PictureOption("u24_s2_p2_p1_3", "angpao", "", R.drawable.art_cul_hongbao, false)
         )
     ),
     Exercise(
@@ -221,10 +221,10 @@ val bab24Stage2Part2Exercises = listOf(
         correctAnswer = "SMA",
         audioToSpeak = "高中",
         pictureOptions = listOf(
-            PictureOption("u24_s2_p2_q3_pc1_opt3", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u24_s2_p2_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u24_s2_p2_q3_pc1_opt3", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u24_s2_p2_q3_pc1_opt2", "bandara", "", R.drawable.art_tour_airport, false),
             PictureOption("u24_s2_p2_q3_pc1_opt1", "SMA", "", R.drawable.art_pos_in, true),
-            PictureOption("u24_s2_p2_q3_pc1_opt4", "mantel", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u24_s2_p2_q3_pc1_opt4", "hujan", "", R.drawable.art_weather_rain, false)
         )
     ),
     Exercise(
@@ -237,10 +237,10 @@ val bab24Stage2Part2Exercises = listOf(
         correctAnswer = "kelas / rombongan",
         audioToSpeak = "班",
         pictureOptions = listOf(
-            PictureOption("u24_s2_p2_q3_pc2_opt2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u24_s2_p2_q3_pc2_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u24_s2_p2_q3_pc2_opt2", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u24_s2_p2_q3_pc2_opt1", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u24_s2_p2_q3_pc2_opt4", "kelas / rombongan", "", R.drawable.art_edu_classroom, true),
-            PictureOption("u24_s2_p2_q3_pc2_opt3", "rumah", "", R.drawable.art_fam_home, false)
+            PictureOption("u24_s2_p2_q3_pc2_opt3", "salju", "", R.drawable.art_weather_snow, false)
         )
     ),
     Exercise(

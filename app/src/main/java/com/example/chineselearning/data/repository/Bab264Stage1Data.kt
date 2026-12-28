@@ -52,9 +52,9 @@ val bab264Stage1Part1Exercises = listOf(
         audioToSpeak = "神奇",
         pictureOptions = listOf(
             PictureOption("u264_s1_p1_q3_pc1_opt4", "ajaib / menakjubkan", "", R.drawable.art_expr_wow, true),
-            PictureOption("u264_s1_p1_q3_pc1_opt3", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u264_s1_p1_q3_pc1_opt2", "paspor", "", R.drawable.art_tour_passport, false),
-            PictureOption("u264_s1_p1_q3_pc1_opt1", "meja", "", R.drawable.art_fam_table, false)
+            PictureOption("u264_s1_p1_q3_pc1_opt3", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u264_s1_p1_q3_pc1_opt2", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u264_s1_p1_q3_pc1_opt1", "sepak bola", "", R.drawable.art_sport_soccer, false)
         )
     ),
     Exercise(
@@ -67,10 +67,10 @@ val bab264Stage1Part1Exercises = listOf(
         correctAnswer = "cerita dongeng",
         audioToSpeak = "童话",
         pictureOptions = listOf(
-            PictureOption("u264_s1_p1_q3_pc2_opt2", "apotek", "", R.drawable.art_med_pharmacy, false),
+            PictureOption("u264_s1_p1_q3_pc2_opt2", "mantel", "", R.drawable.art_cloth_coat, false),
             PictureOption("u264_s1_p1_q3_pc2_opt3", "cerita dongeng", "", R.drawable.art_edu_book_chinese, true),
-            PictureOption("u264_s1_p1_q3_pc2_opt1", "mi", "", R.drawable.art_food_noodles, false),
-            PictureOption("u264_s1_p1_q3_pc2_opt4", "berlari", "", R.drawable.art_sport_running, false)
+            PictureOption("u264_s1_p1_q3_pc2_opt1", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u264_s1_p1_q3_pc2_opt4", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
     Exercise(
@@ -189,9 +189,9 @@ val bab264Stage1Part2Exercises = listOf(
         correctAnswer = "keyakinan teguh",
         audioToSpeak = "信念",
         pictureOptions = listOf(
-            PictureOption("u264_s1_p2_p1_4", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u264_s1_p2_p1_4", "kamera", "", R.drawable.art_digi_camera, false),
             PictureOption("u264_s1_p2_p1_3", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u264_s1_p2_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u264_s1_p2_p1_2", "piala", "", R.drawable.art_eval_trophy, false),
             PictureOption("u264_s1_p2_p1_1", "keyakinan teguh", "", R.drawable.art_action_think, true)
         )
     ),
@@ -206,9 +206,9 @@ val bab264Stage1Part2Exercises = listOf(
         audioToSpeak = "神奇",
         pictureOptions = listOf(
             PictureOption("u264_s1_p2_p2_1", "ajaib / menakjubkan", "", R.drawable.art_expr_wow, true),
-            PictureOption("u264_s1_p2_p2_4", "paspor", "", R.drawable.art_tour_passport, false),
-            PictureOption("u264_s1_p2_p2_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u264_s1_p2_p2_3", "meja", "", R.drawable.art_fam_table, false)
+            PictureOption("u264_s1_p2_p2_4", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u264_s1_p2_p2_2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u264_s1_p2_p2_3", "paspor", "", R.drawable.art_tour_passport, false)
         )
     ),
     Exercise(
@@ -221,10 +221,10 @@ val bab264Stage1Part2Exercises = listOf(
         correctAnswer = "jiwa / batin",
         audioToSpeak = "心灵",
         pictureOptions = listOf(
-            PictureOption("u264_s1_p2_q3_pc1_opt2", "hadiah", "", R.drawable.art_etq_gift, false),
-            PictureOption("u264_s1_p2_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u264_s1_p2_q3_pc1_opt2", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u264_s1_p2_q3_pc1_opt4", "polisi", "", R.drawable.art_law_police_station, false),
             PictureOption("u264_s1_p2_q3_pc1_opt3", "jiwa / batin", "", R.drawable.art_two_friends, true),
-            PictureOption("u264_s1_p2_q3_pc1_opt1", "jam tangan", "", R.drawable.art_acc_wristwatch, false)
+            PictureOption("u264_s1_p2_q3_pc1_opt1", "berenang", "", R.drawable.art_sport_swim, false)
         )
     ),
     Exercise(
@@ -237,9 +237,9 @@ val bab264Stage1Part2Exercises = listOf(
         correctAnswer = "cerita dongeng",
         audioToSpeak = "童话",
         pictureOptions = listOf(
-            PictureOption("u264_s1_p2_q3_pc2_opt3", "mi", "", R.drawable.art_food_noodles, false),
-            PictureOption("u264_s1_p2_q3_pc2_opt2", "berlari", "", R.drawable.art_sport_running, false),
-            PictureOption("u264_s1_p2_q3_pc2_opt1", "apotek", "", R.drawable.art_med_pharmacy, false),
+            PictureOption("u264_s1_p2_q3_pc2_opt3", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u264_s1_p2_q3_pc2_opt2", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u264_s1_p2_q3_pc2_opt1", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u264_s1_p2_q3_pc2_opt4", "cerita dongeng", "", R.drawable.art_edu_book_chinese, true)
         )
     ),

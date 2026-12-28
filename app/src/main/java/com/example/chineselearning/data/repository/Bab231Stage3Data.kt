@@ -19,9 +19,9 @@ val bab231Stage3Part1Exercises = listOf(
         correctAnswer = "kondisi jalan",
         audioToSpeak = "路况",
         pictureOptions = listOf(
-            PictureOption("u231_s3_p1_p1_3", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u231_s3_p1_p1_3", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u231_s3_p1_p1_1", "kondisi jalan", "", R.drawable.art_city_plaza, true),
-            PictureOption("u231_s3_p1_p1_2", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u231_s3_p1_p1_2", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u231_s3_p1_p1_4", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),
@@ -35,10 +35,10 @@ val bab231Stage3Part1Exercises = listOf(
         correctAnswer = "permukaan jalan",
         audioToSpeak = "路面",
         pictureOptions = listOf(
-            PictureOption("u231_s3_p1_p2_3", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u231_s3_p1_p2_4", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u231_s3_p1_p2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u231_s3_p1_p2_4", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u231_s3_p1_p2_1", "permukaan jalan", "", R.drawable.art_city_plaza, true),
-            PictureOption("u231_s3_p1_p2_2", "kemeja", "", R.drawable.art_cloth_shirt, false)
+            PictureOption("u231_s3_p1_p2_2", "buku", "", R.drawable.art_edu_book_chinese, false)
         )
     ),
     Exercise(
@@ -51,10 +51,10 @@ val bab231Stage3Part1Exercises = listOf(
         correctAnswer = "pelabuhan",
         audioToSpeak = "港口",
         pictureOptions = listOf(
-            PictureOption("u231_s3_p1_q3_pc1_opt2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u231_s3_p1_q3_pc1_opt2", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u231_s3_p1_q3_pc1_opt3", "pelabuhan", "", R.drawable.art_trans_train_station, true),
-            PictureOption("u231_s3_p1_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u231_s3_p1_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u231_s3_p1_q3_pc1_opt4", "hotel", "", R.drawable.art_tour_hotel, false),
+            PictureOption("u231_s3_p1_q3_pc1_opt1", "uang", "", R.drawable.art_yuan_currency, false)
         )
     ),
     Exercise(
@@ -67,10 +67,10 @@ val bab231Stage3Part1Exercises = listOf(
         correctAnswer = "penerbangan",
         audioToSpeak = "航空",
         pictureOptions = listOf(
-            PictureOption("u231_s3_p1_q3_pc2_opt3", "uang", "", R.drawable.art_yuan_currency, false),
+            PictureOption("u231_s3_p1_q3_pc2_opt3", "tomat", "", R.drawable.art_food_tomato, false),
             PictureOption("u231_s3_p1_q3_pc2_opt4", "penerbangan", "", R.drawable.art_tour_airport, true),
-            PictureOption("u231_s3_p1_q3_pc2_opt2", "paspor", "", R.drawable.art_tour_passport, false),
-            PictureOption("u231_s3_p1_q3_pc2_opt1", "melukis", "", R.drawable.art_hobby_painting, false)
+            PictureOption("u231_s3_p1_q3_pc2_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u231_s3_p1_q3_pc2_opt1", "taksi", "", R.drawable.art_trans_taxi, false)
         )
     ),
     Exercise(
@@ -190,9 +190,9 @@ val bab231Stage3Part2Exercises = listOf(
         audioToSpeak = "路面",
         pictureOptions = listOf(
             PictureOption("u231_s3_p2_p1_1", "permukaan jalan", "", R.drawable.art_city_plaza, true),
-            PictureOption("u231_s3_p2_p1_4", "buku", "", R.drawable.art_edu_book_chinese, false),
-            PictureOption("u231_s3_p2_p1_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u231_s3_p2_p1_3", "kereta", "", R.drawable.art_trans_train, false)
+            PictureOption("u231_s3_p2_p1_4", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u231_s3_p2_p1_2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u231_s3_p2_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false)
         )
     ),
     Exercise(
@@ -221,10 +221,10 @@ val bab231Stage3Part2Exercises = listOf(
         correctAnswer = "pelabuhan",
         audioToSpeak = "港口",
         pictureOptions = listOf(
-            PictureOption("u231_s3_p2_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u231_s3_p2_q3_pc1_opt2", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u231_s3_p2_q3_pc1_opt1", "pelabuhan", "", R.drawable.art_trans_train_station, true),
-            PictureOption("u231_s3_p2_q3_pc1_opt4", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u231_s3_p2_q3_pc1_opt3", "tas", "", R.drawable.art_cloth_bag, false)
+            PictureOption("u231_s3_p2_q3_pc1_opt4", "bandara", "", R.drawable.art_tour_airport, false),
+            PictureOption("u231_s3_p2_q3_pc1_opt3", "hujan", "", R.drawable.art_weather_rain, false)
         )
     ),
     Exercise(
@@ -237,9 +237,9 @@ val bab231Stage3Part2Exercises = listOf(
         correctAnswer = "penerbangan",
         audioToSpeak = "航空",
         pictureOptions = listOf(
-            PictureOption("u231_s3_p2_q3_pc2_opt1", "melukis", "", R.drawable.art_hobby_painting, false),
-            PictureOption("u231_s3_p2_q3_pc2_opt2", "uang", "", R.drawable.art_yuan_currency, false),
-            PictureOption("u231_s3_p2_q3_pc2_opt3", "paspor", "", R.drawable.art_tour_passport, false),
+            PictureOption("u231_s3_p2_q3_pc2_opt1", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u231_s3_p2_q3_pc2_opt2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u231_s3_p2_q3_pc2_opt3", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u231_s3_p2_q3_pc2_opt4", "penerbangan", "", R.drawable.art_tour_airport, true)
         )
     ),

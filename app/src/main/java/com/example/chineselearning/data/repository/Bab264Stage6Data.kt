@@ -19,8 +19,8 @@ val bab264Stage6Part1Exercises = listOf(
         correctAnswer = "meningkat berlipat ganda",
         audioToSpeak = "倍增",
         pictureOptions = listOf(
-            PictureOption("u264_s6_p1_p1_3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
-            PictureOption("u264_s6_p1_p1_2", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u264_s6_p1_p1_3", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u264_s6_p1_p1_2", "pensil", "", R.drawable.art_edu_pen_pencil, false),
             PictureOption("u264_s6_p1_p1_1", "meningkat berlipat ganda", "", R.drawable.art_pos_up, true),
             PictureOption("u264_s6_p1_p1_4", "dokter", "", R.drawable.art_person_dokter, false)
         )
@@ -36,9 +36,9 @@ val bab264Stage6Part1Exercises = listOf(
         audioToSpeak = "平方",
         pictureOptions = listOf(
             PictureOption("u264_s6_p1_p2_1", "persegi / kuadrat", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u264_s6_p1_p2_4", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u264_s6_p1_p2_4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u264_s6_p1_p2_3", "buku catatan", "", R.drawable.art_edu_notebook, false),
-            PictureOption("u264_s6_p1_p2_2", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u264_s6_p1_p2_2", "guru", "", R.drawable.art_person_guru, false)
         )
     ),
     Exercise(
@@ -52,9 +52,9 @@ val bab264Stage6Part1Exercises = listOf(
         audioToSpeak = "心灵",
         pictureOptions = listOf(
             PictureOption("u264_s6_p1_q3_pc1_opt3", "jiwa / batin", "", R.drawable.art_two_friends, true),
-            PictureOption("u264_s6_p1_q3_pc1_opt2", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u264_s6_p1_q3_pc1_opt4", "hadiah", "", R.drawable.art_etq_gift, false),
-            PictureOption("u264_s6_p1_q3_pc1_opt1", "jam tangan", "", R.drawable.art_acc_wristwatch, false)
+            PictureOption("u264_s6_p1_q3_pc1_opt2", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u264_s6_p1_q3_pc1_opt4", "salju", "", R.drawable.art_weather_snow, false),
+            PictureOption("u264_s6_p1_q3_pc1_opt1", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
     Exercise(
@@ -68,9 +68,9 @@ val bab264Stage6Part1Exercises = listOf(
         audioToSpeak = "信念",
         pictureOptions = listOf(
             PictureOption("u264_s6_p1_q3_pc2_opt3", "keyakinan teguh", "", R.drawable.art_action_think, true),
-            PictureOption("u264_s6_p1_q3_pc2_opt1", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u264_s6_p1_q3_pc2_opt2", "piala", "", R.drawable.art_eval_trophy, false),
-            PictureOption("u264_s6_p1_q3_pc2_opt4", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u264_s6_p1_q3_pc2_opt1", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u264_s6_p1_q3_pc2_opt2", "cerah", "", R.drawable.art_weather_sunny, false),
+            PictureOption("u264_s6_p1_q3_pc2_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
     Exercise(
@@ -190,9 +190,9 @@ val bab264Stage6Part2Exercises = listOf(
         audioToSpeak = "平方",
         pictureOptions = listOf(
             PictureOption("u264_s6_p2_p1_1", "persegi / kuadrat", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u264_s6_p2_p1_3", "buku catatan", "", R.drawable.art_edu_notebook, false),
-            PictureOption("u264_s6_p2_p1_4", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u264_s6_p2_p1_2", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u264_s6_p2_p1_3", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u264_s6_p2_p1_4", "buku catatan", "", R.drawable.art_edu_notebook, false),
+            PictureOption("u264_s6_p2_p1_2", "guru", "", R.drawable.art_person_guru, false)
         )
     ),
     Exercise(
@@ -205,10 +205,10 @@ val bab264Stage6Part2Exercises = listOf(
         correctAnswer = "pusing / pening",
         audioToSpeak = "晕",
         pictureOptions = listOf(
-            PictureOption("u264_s6_p2_p2_4", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u264_s6_p2_p2_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u264_s6_p2_p2_3", "hadiah", "", R.drawable.art_etq_gift, false),
             PictureOption("u264_s6_p2_p2_1", "pusing / pening", "", R.drawable.art_med_headache, true),
-            PictureOption("u264_s6_p2_p2_2", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u264_s6_p2_p2_2", "pilot", "", R.drawable.art_person_pilot, false)
         )
     ),
     Exercise(
@@ -222,9 +222,9 @@ val bab264Stage6Part2Exercises = listOf(
         audioToSpeak = "心灵",
         pictureOptions = listOf(
             PictureOption("u264_s6_p2_q3_pc1_opt2", "jiwa / batin", "", R.drawable.art_two_friends, true),
-            PictureOption("u264_s6_p2_q3_pc1_opt3", "hadiah", "", R.drawable.art_etq_gift, false),
-            PictureOption("u264_s6_p2_q3_pc1_opt1", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u264_s6_p2_q3_pc1_opt4", "jam tangan", "", R.drawable.art_acc_wristwatch, false)
+            PictureOption("u264_s6_p2_q3_pc1_opt3", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u264_s6_p2_q3_pc1_opt1", "cerah", "", R.drawable.art_weather_sunny, false),
+            PictureOption("u264_s6_p2_q3_pc1_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
     Exercise(
@@ -237,10 +237,10 @@ val bab264Stage6Part2Exercises = listOf(
         correctAnswer = "keyakinan teguh",
         audioToSpeak = "信念",
         pictureOptions = listOf(
-            PictureOption("u264_s6_p2_q3_pc2_opt1", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u264_s6_p2_q3_pc2_opt1", "pilot", "", R.drawable.art_person_pilot, false),
             PictureOption("u264_s6_p2_q3_pc2_opt4", "keyakinan teguh", "", R.drawable.art_action_think, true),
-            PictureOption("u264_s6_p2_q3_pc2_opt2", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u264_s6_p2_q3_pc2_opt3", "piala", "", R.drawable.art_eval_trophy, false)
+            PictureOption("u264_s6_p2_q3_pc2_opt2", "sepak bola", "", R.drawable.art_sport_soccer, false),
+            PictureOption("u264_s6_p2_q3_pc2_opt3", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

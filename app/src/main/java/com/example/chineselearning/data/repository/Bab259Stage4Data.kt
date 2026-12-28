@@ -20,9 +20,9 @@ val bab259Stage4Part1Exercises = listOf(
         audioToSpeak = "俱乐部",
         pictureOptions = listOf(
             PictureOption("u259_s4_p1_p1_1", "klub / komunitas", "", R.drawable.art_rel_neighbor, true),
-            PictureOption("u259_s4_p1_p1_4", "mantel", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u259_s4_p1_p1_4", "berenang", "", R.drawable.art_sport_swim, false),
             PictureOption("u259_s4_p1_p1_3", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u259_s4_p1_p1_2", "berenang", "", R.drawable.art_sport_swim, false)
+            PictureOption("u259_s4_p1_p1_2", "mantel", "", R.drawable.art_cloth_coat, false)
         )
     ),
     Exercise(
@@ -51,10 +51,10 @@ val bab259Stage4Part1Exercises = listOf(
         correctAnswer = "memerankan tokoh",
         audioToSpeak = "扮演",
         pictureOptions = listOf(
-            PictureOption("u259_s4_p1_q3_pc1_opt4", "bandara", "", R.drawable.art_tour_airport, false),
-            PictureOption("u259_s4_p1_q3_pc1_opt2", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u259_s4_p1_q3_pc1_opt4", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u259_s4_p1_q3_pc1_opt2", "sepak bola", "", R.drawable.art_sport_soccer, false),
             PictureOption("u259_s4_p1_q3_pc1_opt3", "memerankan tokoh", "", R.drawable.art_shop_store, true),
-            PictureOption("u259_s4_p1_q3_pc1_opt1", "kereta", "", R.drawable.art_trans_train, false)
+            PictureOption("u259_s4_p1_q3_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(
@@ -67,9 +67,9 @@ val bab259Stage4Part1Exercises = listOf(
         correctAnswer = "pemeran utama / membintangi",
         audioToSpeak = "主演",
         pictureOptions = listOf(
-            PictureOption("u259_s4_p1_q3_pc2_opt1", "pensil", "", R.drawable.art_edu_pen_pencil, false),
-            PictureOption("u259_s4_p1_q3_pc2_opt3", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u259_s4_p1_q3_pc2_opt4", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u259_s4_p1_q3_pc2_opt1", "polisi", "", R.drawable.art_law_police_station, false),
+            PictureOption("u259_s4_p1_q3_pc2_opt3", "berenang", "", R.drawable.art_sport_swim, false),
+            PictureOption("u259_s4_p1_q3_pc2_opt4", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u259_s4_p1_q3_pc2_opt2", "pemeran utama / membintangi", "", R.drawable.art_art_actor, true)
         )
     ),
@@ -189,9 +189,9 @@ val bab259Stage4Part2Exercises = listOf(
         correctAnswer = "bermain seluncur es",
         audioToSpeak = "滑冰",
         pictureOptions = listOf(
-            PictureOption("u259_s4_p2_p1_4", "mantel", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u259_s4_p2_p1_2", "berlari", "", R.drawable.art_sport_running, false),
-            PictureOption("u259_s4_p2_p1_3", "mi", "", R.drawable.art_food_noodles, false),
+            PictureOption("u259_s4_p2_p1_4", "berlari", "", R.drawable.art_sport_running, false),
+            PictureOption("u259_s4_p2_p1_2", "mi", "", R.drawable.art_food_noodles, false),
+            PictureOption("u259_s4_p2_p1_3", "mantel", "", R.drawable.art_cloth_coat, false),
             PictureOption("u259_s4_p2_p1_1", "bermain seluncur es", "", R.drawable.art_sport_soccer, true)
         )
     ),
@@ -205,9 +205,9 @@ val bab259Stage4Part2Exercises = listOf(
         correctAnswer = "biliar",
         audioToSpeak = "台球",
         pictureOptions = listOf(
-            PictureOption("u259_s4_p2_p2_3", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u259_s4_p2_p2_4", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u259_s4_p2_p2_2", "melukis", "", R.drawable.art_hobby_painting, false),
+            PictureOption("u259_s4_p2_p2_3", "melukis", "", R.drawable.art_hobby_painting, false),
+            PictureOption("u259_s4_p2_p2_4", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u259_s4_p2_p2_2", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u259_s4_p2_p2_1", "biliar", "", R.drawable.art_sport_soccer, true)
         )
     ),
@@ -221,10 +221,10 @@ val bab259Stage4Part2Exercises = listOf(
         correctAnswer = "memerankan tokoh",
         audioToSpeak = "扮演",
         pictureOptions = listOf(
-            PictureOption("u259_s4_p2_q3_pc1_opt3", "bandara", "", R.drawable.art_tour_airport, false),
+            PictureOption("u259_s4_p2_q3_pc1_opt3", "polisi", "", R.drawable.art_law_police_station, false),
             PictureOption("u259_s4_p2_q3_pc1_opt4", "memerankan tokoh", "", R.drawable.art_shop_store, true),
-            PictureOption("u259_s4_p2_q3_pc1_opt1", "buku", "", R.drawable.art_edu_book_chinese, false),
-            PictureOption("u259_s4_p2_q3_pc1_opt2", "kereta", "", R.drawable.art_trans_train, false)
+            PictureOption("u259_s4_p2_q3_pc1_opt1", "berenang", "", R.drawable.art_sport_swim, false),
+            PictureOption("u259_s4_p2_q3_pc1_opt2", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
     Exercise(
@@ -237,10 +237,10 @@ val bab259Stage4Part2Exercises = listOf(
         correctAnswer = "pemeran utama / membintangi",
         audioToSpeak = "主演",
         pictureOptions = listOf(
-            PictureOption("u259_s4_p2_q3_pc2_opt4", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u259_s4_p2_q3_pc2_opt4", "apotek", "", R.drawable.art_med_pharmacy, false),
             PictureOption("u259_s4_p2_q3_pc2_opt1", "pemeran utama / membintangi", "", R.drawable.art_art_actor, true),
-            PictureOption("u259_s4_p2_q3_pc2_opt2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u259_s4_p2_q3_pc2_opt3", "dokter", "", R.drawable.art_person_dokter, false)
+            PictureOption("u259_s4_p2_q3_pc2_opt2", "berlari", "", R.drawable.art_sport_running, false),
+            PictureOption("u259_s4_p2_q3_pc2_opt3", "mi", "", R.drawable.art_food_noodles, false)
         )
     ),
     Exercise(

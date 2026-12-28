@@ -20,9 +20,9 @@ val bab4Stage5Part1Exercises = listOf(
         audioToSpeak = "现在",
         pictureOptions = listOf(
             PictureOption("u4_s5_p1_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u4_s5_p1_p1_4", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u4_s5_p1_p1_4", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u4_s5_p1_p1_1", "sekarang", "", R.drawable.art_time_clock, true),
-            PictureOption("u4_s5_p1_p1_3", "taksi", "", R.drawable.art_trans_taxi, false)
+            PictureOption("u4_s5_p1_p1_3", "pensil", "", R.drawable.art_edu_pen_pencil, false)
         )
     ),
     Exercise(
@@ -37,8 +37,8 @@ val bab4Stage5Part1Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u4_s5_p1_p2_1", "jam / pukul", "", R.drawable.art_time_clock, true),
             PictureOption("u4_s5_p1_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u4_s5_p1_p2_4", "buku catatan", "", R.drawable.art_edu_notebook, false),
-            PictureOption("u4_s5_p1_p2_3", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u4_s5_p1_p2_4", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u4_s5_p1_p2_3", "buku catatan", "", R.drawable.art_edu_notebook, false)
         )
     ),
     Exercise(
@@ -51,10 +51,10 @@ val bab4Stage5Part1Exercises = listOf(
         correctAnswer = "hari ini",
         audioToSpeak = "今天",
         pictureOptions = listOf(
-            PictureOption("u4_s5_p1_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u4_s5_p1_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u4_s5_p1_q3_pc1_opt4", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u4_s5_p1_q3_pc1_opt2", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u4_s5_p1_q3_pc1_opt1", "hari ini", "", R.drawable.art_gram_pointer_near, true),
-            PictureOption("u4_s5_p1_q3_pc1_opt3", "kamera", "", R.drawable.art_digi_camera, false)
+            PictureOption("u4_s5_p1_q3_pc1_opt3", "salju", "", R.drawable.art_weather_snow, false)
         )
     ),
     Exercise(
@@ -68,9 +68,9 @@ val bab4Stage5Part1Exercises = listOf(
         audioToSpeak = "明天",
         pictureOptions = listOf(
             PictureOption("u4_s5_p1_q3_pc2_opt1", "besok", "", R.drawable.art_cal_today, true),
-            PictureOption("u4_s5_p1_q3_pc2_opt4", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u4_s5_p1_q3_pc2_opt3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u4_s5_p1_q3_pc2_opt2", "mantel", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u4_s5_p1_q3_pc2_opt4", "buku catatan", "", R.drawable.art_edu_notebook, false),
+            PictureOption("u4_s5_p1_q3_pc2_opt3", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u4_s5_p1_q3_pc2_opt2", "cerah", "", R.drawable.art_weather_sunny, false)
         )
     ),
     Exercise(
@@ -190,9 +190,9 @@ val bab4Stage5Part2Exercises = listOf(
         audioToSpeak = "点",
         pictureOptions = listOf(
             PictureOption("u4_s5_p2_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u4_s5_p2_p1_4", "buku catatan", "", R.drawable.art_edu_notebook, false),
+            PictureOption("u4_s5_p2_p1_4", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u4_s5_p2_p1_1", "jam / pukul", "", R.drawable.art_time_clock, true),
-            PictureOption("u4_s5_p2_p1_3", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u4_s5_p2_p1_3", "buku catatan", "", R.drawable.art_edu_notebook, false)
         )
     ),
     Exercise(
@@ -221,10 +221,10 @@ val bab4Stage5Part2Exercises = listOf(
         correctAnswer = "hari ini",
         audioToSpeak = "今天",
         pictureOptions = listOf(
-            PictureOption("u4_s5_p2_q3_pc1_opt3", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u4_s5_p2_q3_pc1_opt3", "buku catatan", "", R.drawable.art_edu_notebook, false),
             PictureOption("u4_s5_p2_q3_pc1_opt2", "hari ini", "", R.drawable.art_gram_pointer_near, true),
-            PictureOption("u4_s5_p2_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u4_s5_p2_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u4_s5_p2_q3_pc1_opt4", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u4_s5_p2_q3_pc1_opt1", "cerah", "", R.drawable.art_weather_sunny, false)
         )
     ),
     Exercise(
@@ -238,9 +238,9 @@ val bab4Stage5Part2Exercises = listOf(
         audioToSpeak = "明天",
         pictureOptions = listOf(
             PictureOption("u4_s5_p2_q3_pc2_opt3", "besok", "", R.drawable.art_cal_today, true),
-            PictureOption("u4_s5_p2_q3_pc2_opt1", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u4_s5_p2_q3_pc2_opt2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u4_s5_p2_q3_pc2_opt4", "mantel", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u4_s5_p2_q3_pc2_opt1", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u4_s5_p2_q3_pc2_opt2", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u4_s5_p2_q3_pc2_opt4", "sepak bola", "", R.drawable.art_sport_soccer, false)
         )
     ),
     Exercise(

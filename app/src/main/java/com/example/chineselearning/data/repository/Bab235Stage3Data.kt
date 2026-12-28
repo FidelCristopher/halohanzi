@@ -19,9 +19,9 @@ val bab235Stage3Part1Exercises = listOf(
         correctAnswer = "dampak / guncangan",
         audioToSpeak = "冲击",
         pictureOptions = listOf(
-            PictureOption("u235_s3_p1_p1_3", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u235_s3_p1_p1_4", "hadiah", "", R.drawable.art_etq_gift, false),
-            PictureOption("u235_s3_p1_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u235_s3_p1_p1_3", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u235_s3_p1_p1_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u235_s3_p1_p1_2", "hadiah", "", R.drawable.art_etq_gift, false),
             PictureOption("u235_s3_p1_p1_1", "dampak / guncangan", "", R.drawable.art_pos_front, true)
         )
     ),
@@ -36,9 +36,9 @@ val bab235Stage3Part1Exercises = listOf(
         audioToSpeak = "科普",
         pictureOptions = listOf(
             PictureOption("u235_s3_p1_p2_1", "edukasi sains populer", "", R.drawable.art_gram_speedometer, true),
-            PictureOption("u235_s3_p1_p2_3", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u235_s3_p1_p2_4", "piala", "", R.drawable.art_eval_trophy, false),
-            PictureOption("u235_s3_p1_p2_2", "kamera", "", R.drawable.art_digi_camera, false)
+            PictureOption("u235_s3_p1_p2_3", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u235_s3_p1_p2_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u235_s3_p1_p2_2", "piala", "", R.drawable.art_eval_trophy, false)
         )
     ),
     Exercise(
@@ -51,10 +51,10 @@ val bab235Stage3Part1Exercises = listOf(
         correctAnswer = "langkah / tahapan",
         audioToSpeak = "步骤",
         pictureOptions = listOf(
-            PictureOption("u235_s3_p1_q3_pc1_opt1", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u235_s3_p1_q3_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u235_s3_p1_q3_pc1_opt4", "langkah / tahapan", "", R.drawable.art_sport_running, true),
-            PictureOption("u235_s3_p1_q3_pc1_opt3", "salju", "", R.drawable.art_weather_snow, false),
-            PictureOption("u235_s3_p1_q3_pc1_opt2", "sepatu", "", R.drawable.art_cloth_shoes, false)
+            PictureOption("u235_s3_p1_q3_pc1_opt3", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u235_s3_p1_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false)
         )
     ),
     Exercise(
@@ -67,10 +67,10 @@ val bab235Stage3Part1Exercises = listOf(
         correctAnswer = "awal / pendahuluan",
         audioToSpeak = "初步",
         pictureOptions = listOf(
-            PictureOption("u235_s3_p1_q3_pc2_opt4", "cerah", "", R.drawable.art_weather_sunny, false),
+            PictureOption("u235_s3_p1_q3_pc2_opt4", "mantel", "", R.drawable.art_cloth_coat, false),
             PictureOption("u235_s3_p1_q3_pc2_opt3", "awal / pendahuluan", "", R.drawable.art_sport_running, true),
-            PictureOption("u235_s3_p1_q3_pc2_opt1", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u235_s3_p1_q3_pc2_opt2", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u235_s3_p1_q3_pc2_opt1", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u235_s3_p1_q3_pc2_opt2", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
     Exercise(
@@ -189,10 +189,10 @@ val bab235Stage3Part2Exercises = listOf(
         correctAnswer = "edukasi sains populer",
         audioToSpeak = "科普",
         pictureOptions = listOf(
-            PictureOption("u235_s3_p2_p1_4", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u235_s3_p2_p1_4", "kamera", "", R.drawable.art_digi_camera, false),
             PictureOption("u235_s3_p2_p1_3", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u235_s3_p2_p1_1", "edukasi sains populer", "", R.drawable.art_gram_speedometer, true),
-            PictureOption("u235_s3_p2_p1_2", "kamera", "", R.drawable.art_digi_camera, false)
+            PictureOption("u235_s3_p2_p1_2", "piala", "", R.drawable.art_eval_trophy, false)
         )
     ),
     Exercise(
@@ -205,10 +205,10 @@ val bab235Stage3Part2Exercises = listOf(
         correctAnswer = "tingkatan / peringkat",
         audioToSpeak = "等级",
         pictureOptions = listOf(
-            PictureOption("u235_s3_p2_p2_4", "paspor", "", R.drawable.art_tour_passport, false),
+            PictureOption("u235_s3_p2_p2_4", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u235_s3_p2_p2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u235_s3_p2_p2_1", "tingkatan / peringkat", "", R.drawable.art_gram_speedometer, true),
-            PictureOption("u235_s3_p2_p2_2", "komputer", "", R.drawable.art_work_computer, false)
+            PictureOption("u235_s3_p2_p2_2", "paspor", "", R.drawable.art_tour_passport, false)
         )
     ),
     Exercise(
@@ -221,9 +221,9 @@ val bab235Stage3Part2Exercises = listOf(
         correctAnswer = "langkah / tahapan",
         audioToSpeak = "步骤",
         pictureOptions = listOf(
-            PictureOption("u235_s3_p2_q3_pc1_opt4", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u235_s3_p2_q3_pc1_opt3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u235_s3_p2_q3_pc1_opt2", "salju", "", R.drawable.art_weather_snow, false),
+            PictureOption("u235_s3_p2_q3_pc1_opt4", "mantel", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u235_s3_p2_q3_pc1_opt3", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u235_s3_p2_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u235_s3_p2_q3_pc1_opt1", "langkah / tahapan", "", R.drawable.art_sport_running, true)
         )
     ),
@@ -238,9 +238,9 @@ val bab235Stage3Part2Exercises = listOf(
         audioToSpeak = "初步",
         pictureOptions = listOf(
             PictureOption("u235_s3_p2_q3_pc2_opt2", "awal / pendahuluan", "", R.drawable.art_sport_running, true),
-            PictureOption("u235_s3_p2_q3_pc2_opt3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u235_s3_p2_q3_pc2_opt4", "cerah", "", R.drawable.art_weather_sunny, false),
-            PictureOption("u235_s3_p2_q3_pc2_opt1", "guru", "", R.drawable.art_person_guru, false)
+            PictureOption("u235_s3_p2_q3_pc2_opt3", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u235_s3_p2_q3_pc2_opt4", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u235_s3_p2_q3_pc2_opt1", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),
     Exercise(

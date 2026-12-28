@@ -35,8 +35,8 @@ val bab38Stage2Part1Exercises = listOf(
         correctAnswer = "stasiun / halte",
         audioToSpeak = "站",
         pictureOptions = listOf(
-            PictureOption("u38_s2_p1_p2_3", "berlari", "", R.drawable.art_sport_running, false),
-            PictureOption("u38_s2_p1_p2_2", "apotek", "", R.drawable.art_med_pharmacy, false),
+            PictureOption("u38_s2_p1_p2_3", "apotek", "", R.drawable.art_med_pharmacy, false),
+            PictureOption("u38_s2_p1_p2_2", "berlari", "", R.drawable.art_sport_running, false),
             PictureOption("u38_s2_p1_p2_4", "mi", "", R.drawable.art_food_noodles, false),
             PictureOption("u38_s2_p1_p2_1", "stasiun / halte", "", R.drawable.art_trans_train_station, true)
         )
@@ -51,10 +51,10 @@ val bab38Stage2Part1Exercises = listOf(
         correctAnswer = "mobil",
         audioToSpeak = "汽车",
         pictureOptions = listOf(
-            PictureOption("u38_s2_p1_q3_pc1_opt1", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u38_s2_p1_q3_pc1_opt4", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u38_s2_p1_q3_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u38_s2_p1_q3_pc1_opt4", "kamera", "", R.drawable.art_digi_camera, false),
             PictureOption("u38_s2_p1_q3_pc1_opt3", "mobil", "", R.drawable.art_trans_car, true),
-            PictureOption("u38_s2_p1_q3_pc1_opt2", "sepak bola", "", R.drawable.art_sport_soccer, false)
+            PictureOption("u38_s2_p1_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
     Exercise(
@@ -67,10 +67,10 @@ val bab38Stage2Part1Exercises = listOf(
         correctAnswer = "sepeda",
         audioToSpeak = "自行车",
         pictureOptions = listOf(
-            PictureOption("u38_s2_p1_q3_pc2_opt3", "berenang", "", R.drawable.art_sport_swim, false),
-            PictureOption("u38_s2_p1_q3_pc2_opt1", "polisi", "", R.drawable.art_law_police_station, false),
+            PictureOption("u38_s2_p1_q3_pc2_opt3", "mantel", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u38_s2_p1_q3_pc2_opt1", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u38_s2_p1_q3_pc2_opt2", "sepeda", "", R.drawable.art_trans_car, true),
-            PictureOption("u38_s2_p1_q3_pc2_opt4", "nasi", "", R.drawable.art_food_rice, false)
+            PictureOption("u38_s2_p1_q3_pc2_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),
     Exercise(
@@ -189,8 +189,8 @@ val bab38Stage2Part2Exercises = listOf(
         correctAnswer = "stasiun / halte",
         audioToSpeak = "站",
         pictureOptions = listOf(
-            PictureOption("u38_s2_p2_p1_3", "berlari", "", R.drawable.art_sport_running, false),
-            PictureOption("u38_s2_p2_p1_2", "apotek", "", R.drawable.art_med_pharmacy, false),
+            PictureOption("u38_s2_p2_p1_3", "apotek", "", R.drawable.art_med_pharmacy, false),
+            PictureOption("u38_s2_p2_p1_2", "berlari", "", R.drawable.art_sport_running, false),
             PictureOption("u38_s2_p2_p1_4", "mi", "", R.drawable.art_food_noodles, false),
             PictureOption("u38_s2_p2_p1_1", "stasiun / halte", "", R.drawable.art_trans_train_station, true)
         )
@@ -222,9 +222,9 @@ val bab38Stage2Part2Exercises = listOf(
         audioToSpeak = "汽车",
         pictureOptions = listOf(
             PictureOption("u38_s2_p2_q3_pc1_opt1", "mobil", "", R.drawable.art_trans_car, true),
-            PictureOption("u38_s2_p2_q3_pc1_opt2", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u38_s2_p2_q3_pc1_opt4", "sepak bola", "", R.drawable.art_sport_soccer, false),
-            PictureOption("u38_s2_p2_q3_pc1_opt3", "pilot", "", R.drawable.art_person_pilot, false)
+            PictureOption("u38_s2_p2_q3_pc1_opt2", "mantel", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u38_s2_p2_q3_pc1_opt4", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u38_s2_p2_q3_pc1_opt3", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),
     Exercise(
@@ -238,9 +238,9 @@ val bab38Stage2Part2Exercises = listOf(
         audioToSpeak = "自行车",
         pictureOptions = listOf(
             PictureOption("u38_s2_p2_q3_pc2_opt4", "sepeda", "", R.drawable.art_trans_car, true),
-            PictureOption("u38_s2_p2_q3_pc2_opt3", "berenang", "", R.drawable.art_sport_swim, false),
-            PictureOption("u38_s2_p2_q3_pc2_opt1", "polisi", "", R.drawable.art_law_police_station, false),
-            PictureOption("u38_s2_p2_q3_pc2_opt2", "nasi", "", R.drawable.art_food_rice, false)
+            PictureOption("u38_s2_p2_q3_pc2_opt3", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u38_s2_p2_q3_pc2_opt1", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u38_s2_p2_q3_pc2_opt2", "buku", "", R.drawable.art_edu_book_chinese, false)
         )
     ),
     Exercise(

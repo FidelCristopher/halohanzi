@@ -20,9 +20,9 @@ val bab261Stage5Part1Exercises = listOf(
         audioToSpeak = "延期",
         pictureOptions = listOf(
             PictureOption("u261_s5_p1_p1_1", "ditunda / diperpanjang", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u261_s5_p1_p1_3", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u261_s5_p1_p1_4", "piala", "", R.drawable.art_eval_trophy, false),
-            PictureOption("u261_s5_p1_p1_2", "kamera", "", R.drawable.art_digi_camera, false)
+            PictureOption("u261_s5_p1_p1_3", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u261_s5_p1_p1_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u261_s5_p1_p1_2", "piala", "", R.drawable.art_eval_trophy, false)
         )
     ),
     Exercise(
@@ -51,10 +51,10 @@ val bab261Stage5Part1Exercises = listOf(
         correctAnswer = "konsep / prinsip",
         audioToSpeak = "理念",
         pictureOptions = listOf(
-            PictureOption("u261_s5_p1_q3_pc1_opt2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u261_s5_p1_q3_pc1_opt4", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u261_s5_p1_q3_pc1_opt2", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u261_s5_p1_q3_pc1_opt4", "polisi", "", R.drawable.art_law_police_station, false),
             PictureOption("u261_s5_p1_q3_pc1_opt1", "konsep / prinsip", "", R.drawable.art_action_think, true),
-            PictureOption("u261_s5_p1_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false)
+            PictureOption("u261_s5_p1_q3_pc1_opt3", "berenang", "", R.drawable.art_sport_swim, false)
         )
     ),
     Exercise(
@@ -67,10 +67,10 @@ val bab261Stage5Part1Exercises = listOf(
         correctAnswer = "alur pemikiran",
         audioToSpeak = "思路",
         pictureOptions = listOf(
-            PictureOption("u261_s5_p1_q3_pc2_opt3", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u261_s5_p1_q3_pc2_opt1", "cerah", "", R.drawable.art_weather_sunny, false),
+            PictureOption("u261_s5_p1_q3_pc2_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u261_s5_p1_q3_pc2_opt1", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u261_s5_p1_q3_pc2_opt2", "alur pemikiran", "", R.drawable.art_edu_study, true),
-            PictureOption("u261_s5_p1_q3_pc2_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false)
+            PictureOption("u261_s5_p1_q3_pc2_opt4", "buku", "", R.drawable.art_edu_book_chinese, false)
         )
     ),
     Exercise(
@@ -189,10 +189,10 @@ val bab261Stage5Part2Exercises = listOf(
         correctAnswer = "bertugas piket / jaga",
         audioToSpeak = "值班",
         pictureOptions = listOf(
-            PictureOption("u261_s5_p2_p1_4", "paspor", "", R.drawable.art_tour_passport, false),
-            PictureOption("u261_s5_p2_p1_2", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u261_s5_p2_p1_4", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u261_s5_p2_p1_2", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u261_s5_p2_p1_1", "bertugas piket / jaga", "", R.drawable.art_tour_travel, true),
-            PictureOption("u261_s5_p2_p1_3", "meja", "", R.drawable.art_fam_table, false)
+            PictureOption("u261_s5_p2_p1_3", "paspor", "", R.drawable.art_tour_passport, false)
         )
     ),
     Exercise(
@@ -206,8 +206,8 @@ val bab261Stage5Part2Exercises = listOf(
         audioToSpeak = "周到",
         pictureOptions = listOf(
             PictureOption("u261_s5_p2_p2_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u261_s5_p2_p2_4", "hotel", "", R.drawable.art_tour_hotel, false),
-            PictureOption("u261_s5_p2_p2_3", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u261_s5_p2_p2_4", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u261_s5_p2_p2_3", "hotel", "", R.drawable.art_tour_hotel, false),
             PictureOption("u261_s5_p2_p2_1", "penuh perhatian / teliti", "", R.drawable.art_rel_care, true)
         )
     ),
@@ -222,9 +222,9 @@ val bab261Stage5Part2Exercises = listOf(
         audioToSpeak = "理念",
         pictureOptions = listOf(
             PictureOption("u261_s5_p2_q3_pc1_opt3", "konsep / prinsip", "", R.drawable.art_action_think, true),
-            PictureOption("u261_s5_p2_q3_pc1_opt2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u261_s5_p2_q3_pc1_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u261_s5_p2_q3_pc1_opt1", "buku", "", R.drawable.art_edu_book_chinese, false)
+            PictureOption("u261_s5_p2_q3_pc1_opt2", "paspor", "", R.drawable.art_tour_passport, false),
+            PictureOption("u261_s5_p2_q3_pc1_opt4", "apotek", "", R.drawable.art_med_pharmacy, false),
+            PictureOption("u261_s5_p2_q3_pc1_opt1", "berlari", "", R.drawable.art_sport_running, false)
         )
     ),
     Exercise(
@@ -237,10 +237,10 @@ val bab261Stage5Part2Exercises = listOf(
         correctAnswer = "alur pemikiran",
         audioToSpeak = "思路",
         pictureOptions = listOf(
-            PictureOption("u261_s5_p2_q3_pc2_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u261_s5_p2_q3_pc2_opt4", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u261_s5_p2_q3_pc2_opt1", "alur pemikiran", "", R.drawable.art_edu_study, true),
-            PictureOption("u261_s5_p2_q3_pc2_opt2", "cerah", "", R.drawable.art_weather_sunny, false),
-            PictureOption("u261_s5_p2_q3_pc2_opt3", "guru", "", R.drawable.art_person_guru, false)
+            PictureOption("u261_s5_p2_q3_pc2_opt2", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u261_s5_p2_q3_pc2_opt3", "pensil", "", R.drawable.art_edu_pen_pencil, false)
         )
     ),
     Exercise(

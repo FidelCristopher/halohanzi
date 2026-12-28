@@ -19,8 +19,8 @@ val bab245Stage7Part1Exercises = listOf(
         correctAnswer = "protein",
         audioToSpeak = "蛋白质",
         pictureOptions = listOf(
-            PictureOption("u245_s7_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u245_s7_p1_p1_2", "salju", "", R.drawable.art_weather_snow, false),
+            PictureOption("u245_s7_p1_p1_3", "salju", "", R.drawable.art_weather_snow, false),
+            PictureOption("u245_s7_p1_p1_2", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u245_s7_p1_p1_1", "protein", "", R.drawable.art_hobby_painting, true),
             PictureOption("u245_s7_p1_p1_4", "air", "", R.drawable.art_food_water, false)
         )
@@ -36,9 +36,9 @@ val bab245Stage7Part1Exercises = listOf(
         audioToSpeak = "痒",
         pictureOptions = listOf(
             PictureOption("u245_s7_p1_p2_2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u245_s7_p1_p2_4", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u245_s7_p1_p2_4", "buku catatan", "", R.drawable.art_edu_notebook, false),
             PictureOption("u245_s7_p1_p2_1", "gatal", "", R.drawable.art_two_friends, true),
-            PictureOption("u245_s7_p1_p2_3", "buku catatan", "", R.drawable.art_edu_notebook, false)
+            PictureOption("u245_s7_p1_p2_3", "guru", "", R.drawable.art_person_guru, false)
         )
     ),
     Exercise(
@@ -52,9 +52,9 @@ val bab245Stage7Part1Exercises = listOf(
         audioToSpeak = "仓库",
         pictureOptions = listOf(
             PictureOption("u245_s7_p1_q3_pc1_opt1", "gudang", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u245_s7_p1_q3_pc1_opt3", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u245_s7_p1_q3_pc1_opt4", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u245_s7_p1_q3_pc1_opt2", "buku catatan", "", R.drawable.art_edu_notebook, false)
+            PictureOption("u245_s7_p1_q3_pc1_opt3", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u245_s7_p1_q3_pc1_opt4", "salju", "", R.drawable.art_weather_snow, false),
+            PictureOption("u245_s7_p1_q3_pc1_opt2", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
     Exercise(
@@ -67,10 +67,10 @@ val bab245Stage7Part1Exercises = listOf(
         correctAnswer = "menyimpan persediaan",
         audioToSpeak = "储存",
         pictureOptions = listOf(
-            PictureOption("u245_s7_p1_q3_pc2_opt2", "menyimpan persediaan", "", R.drawable.art_yuan_currency, true),
-            PictureOption("u245_s7_p1_q3_pc2_opt4", "pilot", "", R.drawable.art_person_pilot, false),
-            PictureOption("u245_s7_p1_q3_pc2_opt3", "berenang", "", R.drawable.art_sport_swim, false),
-            PictureOption("u245_s7_p1_q3_pc2_opt1", "nasi", "", R.drawable.art_food_rice, false)
+            PictureOption("u245_s7_p1_q3_pc2_opt2", "menyimpan persediaan", "", R.drawable.art_work_materials, true),
+            PictureOption("u245_s7_p1_q3_pc2_opt4", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u245_s7_p1_q3_pc2_opt3", "cerah", "", R.drawable.art_weather_sunny, false),
+            PictureOption("u245_s7_p1_q3_pc2_opt1", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
     Exercise(
@@ -189,8 +189,8 @@ val bab245Stage7Part2Exercises = listOf(
         correctAnswer = "protein",
         audioToSpeak = "蛋白质",
         pictureOptions = listOf(
-            PictureOption("u245_s7_p2_p1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
-            PictureOption("u245_s7_p2_p1_2", "cerah", "", R.drawable.art_weather_sunny, false),
+            PictureOption("u245_s7_p2_p1_3", "cerah", "", R.drawable.art_weather_sunny, false),
+            PictureOption("u245_s7_p2_p1_2", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u245_s7_p2_p1_1", "protein", "", R.drawable.art_hobby_painting, true),
             PictureOption("u245_s7_p2_p1_4", "cangkir", "", R.drawable.art_food_cup, false)
         )
@@ -205,8 +205,8 @@ val bab245Stage7Part2Exercises = listOf(
         correctAnswer = "gatal",
         audioToSpeak = "痒",
         pictureOptions = listOf(
-            PictureOption("u245_s7_p2_p2_3", "hadiah", "", R.drawable.art_etq_gift, false),
-            PictureOption("u245_s7_p2_p2_2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u245_s7_p2_p2_3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u245_s7_p2_p2_2", "hadiah", "", R.drawable.art_etq_gift, false),
             PictureOption("u245_s7_p2_p2_4", "pilot", "", R.drawable.art_person_pilot, false),
             PictureOption("u245_s7_p2_p2_1", "gatal", "", R.drawable.art_work_clipboard, true)
         )
@@ -221,10 +221,10 @@ val bab245Stage7Part2Exercises = listOf(
         correctAnswer = "gudang",
         audioToSpeak = "仓库",
         pictureOptions = listOf(
-            PictureOption("u245_s7_p2_q3_pc1_opt1", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u245_s7_p2_q3_pc1_opt3", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u245_s7_p2_q3_pc1_opt1", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u245_s7_p2_q3_pc1_opt3", "cerah", "", R.drawable.art_weather_sunny, false),
             PictureOption("u245_s7_p2_q3_pc1_opt2", "gudang", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u245_s7_p2_q3_pc1_opt4", "buku catatan", "", R.drawable.art_edu_notebook, false)
+            PictureOption("u245_s7_p2_q3_pc1_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
     Exercise(
@@ -237,10 +237,10 @@ val bab245Stage7Part2Exercises = listOf(
         correctAnswer = "menyimpan persediaan",
         audioToSpeak = "储存",
         pictureOptions = listOf(
-            PictureOption("u245_s7_p2_q3_pc2_opt4", "menyimpan persediaan", "", R.drawable.art_yuan_currency, true),
-            PictureOption("u245_s7_p2_q3_pc2_opt2", "berenang", "", R.drawable.art_sport_swim, false),
-            PictureOption("u245_s7_p2_q3_pc2_opt3", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u245_s7_p2_q3_pc2_opt1", "pilot", "", R.drawable.art_person_pilot, false)
+            PictureOption("u245_s7_p2_q3_pc2_opt4", "menyimpan persediaan", "", R.drawable.art_work_materials, true),
+            PictureOption("u245_s7_p2_q3_pc2_opt2", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u245_s7_p2_q3_pc2_opt3", "sepak bola", "", R.drawable.art_sport_soccer, false),
+            PictureOption("u245_s7_p2_q3_pc2_opt1", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
     Exercise(

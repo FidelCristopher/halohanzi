@@ -20,9 +20,9 @@ val bab14Stage4Part1Exercises = listOf(
         audioToSpeak = "唱",
         pictureOptions = listOf(
             PictureOption("u14_s4_p1_p1_1", "menyanyi", "", R.drawable.art_digi_music_sing, true),
-            PictureOption("u14_s4_p1_p1_3", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u14_s4_p1_p1_4", "buku", "", R.drawable.art_edu_book_chinese, false),
-            PictureOption("u14_s4_p1_p1_2", "kemeja", "", R.drawable.art_cloth_shirt, false)
+            PictureOption("u14_s4_p1_p1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u14_s4_p1_p1_4", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u14_s4_p1_p1_2", "buku", "", R.drawable.art_edu_book_chinese, false)
         )
     ),
     Exercise(
@@ -52,9 +52,9 @@ val bab14Stage4Part1Exercises = listOf(
         audioToSpeak = "喜欢",
         pictureOptions = listOf(
             PictureOption("u14_s4_p1_q3_pc1_opt3", "suka", "", R.drawable.art_emotion_like, true),
-            PictureOption("u14_s4_p1_q3_pc1_opt4", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u14_s4_p1_q3_pc1_opt1", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u14_s4_p1_q3_pc1_opt2", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u14_s4_p1_q3_pc1_opt4", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u14_s4_p1_q3_pc1_opt1", "bandara", "", R.drawable.art_tour_airport, false),
+            PictureOption("u14_s4_p1_q3_pc1_opt2", "hujan", "", R.drawable.art_weather_rain, false)
         )
     ),
     Exercise(
@@ -67,10 +67,10 @@ val bab14Stage4Part1Exercises = listOf(
         correctAnswer = "cinta / gemar",
         audioToSpeak = "爱",
         pictureOptions = listOf(
-            PictureOption("u14_s4_p1_q3_pc2_opt3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u14_s4_p1_q3_pc2_opt1", "mantel", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u14_s4_p1_q3_pc2_opt3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u14_s4_p1_q3_pc2_opt1", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u14_s4_p1_q3_pc2_opt2", "cinta / gemar", "", R.drawable.art_emotion_like, true),
-            PictureOption("u14_s4_p1_q3_pc2_opt4", "komputer", "", R.drawable.art_work_computer, false)
+            PictureOption("u14_s4_p1_q3_pc2_opt4", "salju", "", R.drawable.art_weather_snow, false)
         )
     ),
     Exercise(
@@ -190,9 +190,9 @@ val bab14Stage4Part2Exercises = listOf(
         audioToSpeak = "唱",
         pictureOptions = listOf(
             PictureOption("u14_s4_p2_p1_1", "menyanyi", "", R.drawable.art_digi_music_sing, true),
-            PictureOption("u14_s4_p2_p1_4", "pensil", "", R.drawable.art_edu_pen_pencil, false),
-            PictureOption("u14_s4_p2_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u14_s4_p2_p1_3", "taksi", "", R.drawable.art_trans_taxi, false)
+            PictureOption("u14_s4_p2_p1_4", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u14_s4_p2_p1_2", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u14_s4_p2_p1_3", "pensil", "", R.drawable.art_edu_pen_pencil, false)
         )
     ),
     Exercise(
@@ -205,10 +205,10 @@ val bab14Stage4Part2Exercises = listOf(
         correctAnswer = "enak didengar / merdu",
         audioToSpeak = "好听",
         pictureOptions = listOf(
-            PictureOption("u14_s4_p2_p2_4", "buku catatan", "", R.drawable.art_edu_notebook, false),
-            PictureOption("u14_s4_p2_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u14_s4_p2_p2_4", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u14_s4_p2_p2_2", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u14_s4_p2_p2_1", "enak didengar / merdu", "", R.drawable.art_food_chinese_cuisine, true),
-            PictureOption("u14_s4_p2_p2_3", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u14_s4_p2_p2_3", "buku catatan", "", R.drawable.art_edu_notebook, false)
         )
     ),
     Exercise(
@@ -221,9 +221,9 @@ val bab14Stage4Part2Exercises = listOf(
         correctAnswer = "suka",
         audioToSpeak = "喜欢",
         pictureOptions = listOf(
-            PictureOption("u14_s4_p2_q3_pc1_opt1", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u14_s4_p2_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u14_s4_p2_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u14_s4_p2_q3_pc1_opt1", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u14_s4_p2_q3_pc1_opt2", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u14_s4_p2_q3_pc1_opt3", "salju", "", R.drawable.art_weather_snow, false),
             PictureOption("u14_s4_p2_q3_pc1_opt4", "suka", "", R.drawable.art_emotion_like, true)
         )
     ),
@@ -237,10 +237,10 @@ val bab14Stage4Part2Exercises = listOf(
         correctAnswer = "cinta / gemar",
         audioToSpeak = "爱",
         pictureOptions = listOf(
-            PictureOption("u14_s4_p2_q3_pc2_opt3", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u14_s4_p2_q3_pc2_opt2", "mantel", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u14_s4_p2_q3_pc2_opt3", "buku catatan", "", R.drawable.art_edu_notebook, false),
+            PictureOption("u14_s4_p2_q3_pc2_opt2", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u14_s4_p2_q3_pc2_opt1", "cinta / gemar", "", R.drawable.art_emotion_like, true),
-            PictureOption("u14_s4_p2_q3_pc2_opt4", "meja", "", R.drawable.art_fam_table, false)
+            PictureOption("u14_s4_p2_q3_pc2_opt4", "cerah", "", R.drawable.art_weather_sunny, false)
         )
     ),
     Exercise(

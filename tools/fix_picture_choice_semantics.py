@@ -82,6 +82,15 @@ DISTRACTOR_POOL = [
 # Semantic mapping rules ordered from most specific to broader thematic matches.
 # Each entry: (art_name, list_of_indonesian_keywords, list_of_hanzi_keywords)
 SEMANTIC_RULES = [
+    # --- Batch #19 Part 1 (7 new HSK 6 concrete assets) ---
+    ("art_digi_communication", ["komunikasi", "telekomunikasi", "sinyal", "jaringan", "siaran", "transmisi", "menghubungi", "kontak", "pesan"], ["通讯", "通信", "电信", "信号", "联络", "联系", "传播", "传达", "信息"]),
+    ("art_toy_doll", ["boneka", "mainan", "wayang", "figur", "patung mainan"], ["玩具", "娃娃", "玩偶", "木偶", "布娃娃"]),
+    ("art_nature_turtle", ["kura-kura", "penyu"], ["乌龟", "龟", "海龟", "甲鱼"]),
+    ("art_person_king", ["raja", "kerajaan", "kaisar", "ratu", "pangeran", "putri raja", "monarki", "dinasti", "istana"], ["国王", "皇帝", "帝王", "君主", "王国", "王朝", "王子", "王后", "皇宫"]),
+    ("art_work_materials", ["bahan baku", "material", "bahan", "materi", "sumber daya", "logistik", "perlengkapan", "persediaan", "komponen"], ["材料", "原料", "原材料", "物资", "素材", "资料", "资源", "器材"]),
+    ("art_action_fight", ["bertarung", "bertinju", "pertarungan", "berkelahi", "perkelahian", "konflik", "berjuang", "perjuangan", "perang", "tempur", "bertempur", "melawan", "perlawanan", "tinju"], ["打架", "战斗", "斗争", "搏斗", "拳击", "冲突", "抗争", "对抗", "战争", "战役", "反抗", "奋战"]),
+    ("art_biz_merger", ["merger", "penggabungan", "menggabungkan", "akuisisi", "konsolidasi", "aliansi", "kemitraan", "bergabung"], ["合并", "并购", "兼并", "收购", "联合", "整合", "重组"]),
+
     # --- Batch #17 Part 2B + Batch #18 Prioritas 1 (14 new assets) ---
     ("art_art_actor", ["aktor", "aktris", "pemeran", "komedi", "xiangsheng", "pertunjukan", "pementasan", "teater", "drama", "panggung"], ["演员", "喜剧", "相声", "演出", "戏剧", "舞台", "表演"]),
     ("art_eco_recycle", ["plastik", "daur ulang", "rendah karbon", "ramah lingkungan", "ekologi", "lingkungan hidup", "terbarukan", "hemat energi"], ["塑料", "回收", "低碳", "环保", "循环", "生态", "节能"]),

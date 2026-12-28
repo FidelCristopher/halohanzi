@@ -19,7 +19,7 @@ val bab240Stage4Part1Exercises = listOf(
         correctAnswer = "berjuang / perjuangan",
         audioToSpeak = "斗争",
         pictureOptions = listOf(
-            PictureOption("u240_s4_p1_p1_1", "berjuang / perjuangan", "", R.drawable.art_sport_fitness, true),
+            PictureOption("u240_s4_p1_p1_1", "berjuang / perjuangan", "", R.drawable.art_action_fight, true),
             PictureOption("u240_s4_p1_p1_2", "bandara", "", R.drawable.art_tour_airport, false),
             PictureOption("u240_s4_p1_p1_3", "salju", "", R.drawable.art_weather_snow, false),
             PictureOption("u240_s4_p1_p1_4", "teh", "", R.drawable.art_food_tea, false)
@@ -35,9 +35,9 @@ val bab240Stage4Part1Exercises = listOf(
         correctAnswer = "menghadapi / melawan",
         audioToSpeak = "对抗",
         pictureOptions = listOf(
-            PictureOption("u240_s4_p1_p2_3", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u240_s4_p1_p2_1", "menghadapi / melawan", "", R.drawable.art_pos_front, true),
-            PictureOption("u240_s4_p1_p2_2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u240_s4_p1_p2_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u240_s4_p1_p2_1", "menghadapi / melawan", "", R.drawable.art_action_fight, true),
+            PictureOption("u240_s4_p1_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u240_s4_p1_p2_4", "pensil", "", R.drawable.art_edu_pen_pencil, false)
         )
     ),
@@ -52,9 +52,9 @@ val bab240Stage4Part1Exercises = listOf(
         audioToSpeak = "畅销",
         pictureOptions = listOf(
             PictureOption("u240_s4_p1_q3_pc1_opt3", "laris manis", "", R.drawable.art_food_cake, true),
-            PictureOption("u240_s4_p1_q3_pc1_opt2", "berlari", "", R.drawable.art_sport_running, false),
-            PictureOption("u240_s4_p1_q3_pc1_opt1", "paspor", "", R.drawable.art_tour_passport, false),
-            PictureOption("u240_s4_p1_q3_pc1_opt4", "apotek", "", R.drawable.art_med_pharmacy, false)
+            PictureOption("u240_s4_p1_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u240_s4_p1_q3_pc1_opt1", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u240_s4_p1_q3_pc1_opt4", "bunga", "", R.drawable.art_nature_flower, false)
         )
     ),
     Exercise(
@@ -67,10 +67,10 @@ val bab240Stage4Part1Exercises = listOf(
         correctAnswer = "mempromosikan / menjual",
         audioToSpeak = "推销",
         pictureOptions = listOf(
-            PictureOption("u240_s4_p1_q3_pc2_opt4", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u240_s4_p1_q3_pc2_opt4", "pensil", "", R.drawable.art_edu_pen_pencil, false),
             PictureOption("u240_s4_p1_q3_pc2_opt1", "mempromosikan / menjual", "", R.drawable.art_shop_mall, true),
-            PictureOption("u240_s4_p1_q3_pc2_opt3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u240_s4_p1_q3_pc2_opt2", "mantel", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u240_s4_p1_q3_pc2_opt3", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u240_s4_p1_q3_pc2_opt2", "salju", "", R.drawable.art_weather_snow, false)
         )
     ),
     Exercise(
@@ -189,10 +189,10 @@ val bab240Stage4Part2Exercises = listOf(
         correctAnswer = "menghadapi / melawan",
         audioToSpeak = "对抗",
         pictureOptions = listOf(
-            PictureOption("u240_s4_p2_p1_4", "pensil", "", R.drawable.art_edu_pen_pencil, false),
-            PictureOption("u240_s4_p2_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u240_s4_p2_p1_1", "menghadapi / melawan", "", R.drawable.art_pos_front, true),
-            PictureOption("u240_s4_p2_p1_3", "taksi", "", R.drawable.art_trans_taxi, false)
+            PictureOption("u240_s4_p2_p1_4", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u240_s4_p2_p1_2", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u240_s4_p2_p1_1", "menghadapi / melawan", "", R.drawable.art_action_fight, true),
+            PictureOption("u240_s4_p2_p1_3", "pensil", "", R.drawable.art_edu_pen_pencil, false)
         )
     ),
     Exercise(
@@ -221,9 +221,9 @@ val bab240Stage4Part2Exercises = listOf(
         correctAnswer = "laris manis",
         audioToSpeak = "畅销",
         pictureOptions = listOf(
-            PictureOption("u240_s4_p2_q3_pc1_opt2", "paspor", "", R.drawable.art_tour_passport, false),
-            PictureOption("u240_s4_p2_q3_pc1_opt3", "berlari", "", R.drawable.art_sport_running, false),
-            PictureOption("u240_s4_p2_q3_pc1_opt4", "apotek", "", R.drawable.art_med_pharmacy, false),
+            PictureOption("u240_s4_p2_q3_pc1_opt2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u240_s4_p2_q3_pc1_opt3", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u240_s4_p2_q3_pc1_opt4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u240_s4_p2_q3_pc1_opt1", "laris manis", "", R.drawable.art_food_cake, true)
         )
     ),
@@ -238,9 +238,9 @@ val bab240Stage4Part2Exercises = listOf(
         audioToSpeak = "推销",
         pictureOptions = listOf(
             PictureOption("u240_s4_p2_q3_pc2_opt4", "mempromosikan / menjual", "", R.drawable.art_shop_mall, true),
-            PictureOption("u240_s4_p2_q3_pc2_opt3", "mantel", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u240_s4_p2_q3_pc2_opt2", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u240_s4_p2_q3_pc2_opt1", "komputer", "", R.drawable.art_work_computer, false)
+            PictureOption("u240_s4_p2_q3_pc2_opt3", "buku catatan", "", R.drawable.art_edu_notebook, false),
+            PictureOption("u240_s4_p2_q3_pc2_opt2", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u240_s4_p2_q3_pc2_opt1", "cerah", "", R.drawable.art_weather_sunny, false)
         )
     ),
     Exercise(

@@ -20,8 +20,8 @@ val bab274Stage2Part1Exercises = listOf(
         audioToSpeak = "大吃一惊",
         pictureOptions = listOf(
             PictureOption("u274_s2_p1_p1_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u274_s2_p1_p1_4", "paspor", "", R.drawable.art_tour_passport, false),
-            PictureOption("u274_s2_p1_p1_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u274_s2_p1_p1_4", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u274_s2_p1_p1_3", "paspor", "", R.drawable.art_tour_passport, false),
             PictureOption("u274_s2_p1_p1_1", "sangat terkejut", "", R.drawable.art_emotion_surprise, true)
         )
     ),
@@ -35,10 +35,10 @@ val bab274Stage2Part1Exercises = listOf(
         correctAnswer = "lautan manusia / ramai sekali",
         audioToSpeak = "人山人海",
         pictureOptions = listOf(
-            PictureOption("u274_s2_p1_p2_4", "hotel", "", R.drawable.art_tour_hotel, false),
-            PictureOption("u274_s2_p1_p2_2", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u274_s2_p1_p2_4", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u274_s2_p1_p2_2", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u274_s2_p1_p2_1", "lautan manusia / ramai sekali", "", R.drawable.art_person_single, true),
-            PictureOption("u274_s2_p1_p2_3", "rumah", "", R.drawable.art_fam_home, false)
+            PictureOption("u274_s2_p1_p2_3", "hotel", "", R.drawable.art_tour_hotel, false)
         )
     ),
     Exercise(
@@ -51,10 +51,10 @@ val bab274Stage2Part1Exercises = listOf(
         correctAnswer = "sangat krusial / amat penting",
         audioToSpeak = "至关重要",
         pictureOptions = listOf(
-            PictureOption("u274_s2_p1_q3_pc1_opt1", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u274_s2_p1_q3_pc1_opt3", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u274_s2_p1_q3_pc1_opt1", "paspor", "", R.drawable.art_tour_passport, false),
+            PictureOption("u274_s2_p1_q3_pc1_opt3", "apotek", "", R.drawable.art_med_pharmacy, false),
             PictureOption("u274_s2_p1_q3_pc1_opt4", "sangat krusial / amat penting", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u274_s2_p1_q3_pc1_opt2", "kamera", "", R.drawable.art_digi_camera, false)
+            PictureOption("u274_s2_p1_q3_pc1_opt2", "berlari", "", R.drawable.art_sport_running, false)
         )
     ),
     Exercise(
@@ -68,9 +68,9 @@ val bab274Stage2Part1Exercises = listOf(
         audioToSpeak = "众所周知",
         pictureOptions = listOf(
             PictureOption("u274_s2_p1_q3_pc2_opt4", "sebagaimana diketahui umum", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u274_s2_p1_q3_pc2_opt3", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u274_s2_p1_q3_pc2_opt2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u274_s2_p1_q3_pc2_opt1", "paspor", "", R.drawable.art_tour_passport, false)
+            PictureOption("u274_s2_p1_q3_pc2_opt3", "hotel", "", R.drawable.art_tour_hotel, false),
+            PictureOption("u274_s2_p1_q3_pc2_opt2", "uang", "", R.drawable.art_yuan_currency, false),
+            PictureOption("u274_s2_p1_q3_pc2_opt1", "melukis", "", R.drawable.art_hobby_painting, false)
         )
     ),
     Exercise(
@@ -189,9 +189,9 @@ val bab274Stage2Part2Exercises = listOf(
         correctAnswer = "lautan manusia / ramai sekali",
         audioToSpeak = "人山人海",
         pictureOptions = listOf(
-            PictureOption("u274_s2_p2_p1_3", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u274_s2_p2_p1_3", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u274_s2_p2_p1_1", "lautan manusia / ramai sekali", "", R.drawable.art_person_single, true),
-            PictureOption("u274_s2_p2_p1_2", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u274_s2_p2_p1_2", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u274_s2_p2_p1_4", "hotel", "", R.drawable.art_tour_hotel, false)
         )
     ),
@@ -206,9 +206,9 @@ val bab274Stage2Part2Exercises = listOf(
         audioToSpeak = "自言自语",
         pictureOptions = listOf(
             PictureOption("u274_s2_p2_p2_1", "berbicara sendiri", "", R.drawable.art_person_single, true),
-            PictureOption("u274_s2_p2_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false),
-            PictureOption("u274_s2_p2_p2_4", "bandara", "", R.drawable.art_tour_airport, false),
-            PictureOption("u274_s2_p2_p2_2", "kereta", "", R.drawable.art_trans_train, false)
+            PictureOption("u274_s2_p2_p2_3", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u274_s2_p2_p2_4", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u274_s2_p2_p2_2", "bandara", "", R.drawable.art_tour_airport, false)
         )
     ),
     Exercise(
@@ -221,10 +221,10 @@ val bab274Stage2Part2Exercises = listOf(
         correctAnswer = "sangat krusial / amat penting",
         audioToSpeak = "至关重要",
         pictureOptions = listOf(
-            PictureOption("u274_s2_p2_q3_pc1_opt4", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u274_s2_p2_q3_pc1_opt1", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u274_s2_p2_q3_pc1_opt4", "hotel", "", R.drawable.art_tour_hotel, false),
+            PictureOption("u274_s2_p2_q3_pc1_opt1", "uang", "", R.drawable.art_yuan_currency, false),
             PictureOption("u274_s2_p2_q3_pc1_opt2", "sangat krusial / amat penting", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u274_s2_p2_q3_pc1_opt3", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u274_s2_p2_q3_pc1_opt3", "melukis", "", R.drawable.art_hobby_painting, false)
         )
     ),
     Exercise(
@@ -238,9 +238,9 @@ val bab274Stage2Part2Exercises = listOf(
         audioToSpeak = "众所周知",
         pictureOptions = listOf(
             PictureOption("u274_s2_p2_q3_pc2_opt4", "sebagaimana diketahui umum", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u274_s2_p2_q3_pc2_opt2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u274_s2_p2_q3_pc2_opt3", "paspor", "", R.drawable.art_tour_passport, false),
-            PictureOption("u274_s2_p2_q3_pc2_opt1", "meja", "", R.drawable.art_fam_table, false)
+            PictureOption("u274_s2_p2_q3_pc2_opt2", "bandara", "", R.drawable.art_tour_airport, false),
+            PictureOption("u274_s2_p2_q3_pc2_opt3", "hujan", "", R.drawable.art_weather_rain, false),
+            PictureOption("u274_s2_p2_q3_pc2_opt1", "angpao", "", R.drawable.art_cul_hongbao, false)
         )
     ),
     Exercise(

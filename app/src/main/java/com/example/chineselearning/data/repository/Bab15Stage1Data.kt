@@ -20,9 +20,9 @@ val bab15Stage1Part1Exercises = listOf(
         audioToSpeak = "电话",
         pictureOptions = listOf(
             PictureOption("u15_s1_p1_p1_2", "mantel", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u15_s1_p1_p1_4", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u15_s1_p1_p1_4", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u15_s1_p1_p1_1", "telepon", "", R.drawable.art_digi_internet, true),
-            PictureOption("u15_s1_p1_p1_3", "komputer", "", R.drawable.art_work_computer, false)
+            PictureOption("u15_s1_p1_p1_3", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
     Exercise(
@@ -51,10 +51,10 @@ val bab15Stage1Part1Exercises = listOf(
         correctAnswer = "halo (saat menelepon)",
         audioToSpeak = "喂",
         pictureOptions = listOf(
-            PictureOption("u15_s1_p1_q3_pc1_opt2", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u15_s1_p1_q3_pc1_opt1", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u15_s1_p1_q3_pc1_opt2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u15_s1_p1_q3_pc1_opt1", "paspor", "", R.drawable.art_tour_passport, false),
             PictureOption("u15_s1_p1_q3_pc1_opt3", "halo (saat menelepon)", "", R.drawable.art_expr_hey_oh, true),
-            PictureOption("u15_s1_p1_q3_pc1_opt4", "tas", "", R.drawable.art_cloth_bag, false)
+            PictureOption("u15_s1_p1_q3_pc1_opt4", "apotek", "", R.drawable.art_med_pharmacy, false)
         )
     ),
     Exercise(
@@ -67,10 +67,10 @@ val bab15Stage1Part1Exercises = listOf(
         correctAnswer = "berbicara",
         audioToSpeak = "说话",
         pictureOptions = listOf(
-            PictureOption("u15_s1_p1_q3_pc2_opt1", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u15_s1_p1_q3_pc2_opt3", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u15_s1_p1_q3_pc2_opt1", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u15_s1_p1_q3_pc2_opt3", "hotel", "", R.drawable.art_tour_hotel, false),
             PictureOption("u15_s1_p1_q3_pc2_opt2", "berbicara", "", R.drawable.art_body_mouth, true),
-            PictureOption("u15_s1_p1_q3_pc2_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false)
+            PictureOption("u15_s1_p1_q3_pc2_opt4", "uang", "", R.drawable.art_yuan_currency, false)
         )
     ),
     Exercise(
@@ -189,9 +189,9 @@ val bab15Stage1Part2Exercises = listOf(
         correctAnswer = "telepon",
         audioToSpeak = "电话",
         pictureOptions = listOf(
-            PictureOption("u15_s1_p2_p1_4", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u15_s1_p2_p1_2", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u15_s1_p2_p1_3", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u15_s1_p2_p1_4", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u15_s1_p2_p1_2", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u15_s1_p2_p1_3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u15_s1_p2_p1_1", "telepon", "", R.drawable.art_digi_internet, true)
         )
     ),
@@ -205,9 +205,9 @@ val bab15Stage1Part2Exercises = listOf(
         correctAnswer = "ponsel / HP",
         audioToSpeak = "手机",
         pictureOptions = listOf(
-            PictureOption("u15_s1_p2_p2_4", "buku", "", R.drawable.art_edu_book_chinese, false),
-            PictureOption("u15_s1_p2_p2_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u15_s1_p2_p2_3", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u15_s1_p2_p2_4", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u15_s1_p2_p2_2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u15_s1_p2_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u15_s1_p2_p2_1", "ponsel / HP", "", R.drawable.art_digi_internet, true)
         )
     ),
@@ -221,10 +221,10 @@ val bab15Stage1Part2Exercises = listOf(
         correctAnswer = "halo (saat menelepon)",
         audioToSpeak = "喂",
         pictureOptions = listOf(
-            PictureOption("u15_s1_p2_q3_pc1_opt2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u15_s1_p2_q3_pc1_opt2", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u15_s1_p2_q3_pc1_opt3", "halo (saat menelepon)", "", R.drawable.art_expr_hey_oh, true),
-            PictureOption("u15_s1_p2_q3_pc1_opt1", "air", "", R.drawable.art_food_water, false),
-            PictureOption("u15_s1_p2_q3_pc1_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u15_s1_p2_q3_pc1_opt1", "hotel", "", R.drawable.art_tour_hotel, false),
+            PictureOption("u15_s1_p2_q3_pc1_opt4", "uang", "", R.drawable.art_yuan_currency, false)
         )
     ),
     Exercise(
@@ -239,8 +239,8 @@ val bab15Stage1Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u15_s1_p2_q3_pc2_opt3", "berbicara", "", R.drawable.art_body_mouth, true),
             PictureOption("u15_s1_p2_q3_pc2_opt4", "buku", "", R.drawable.art_edu_book_chinese, false),
-            PictureOption("u15_s1_p2_q3_pc2_opt1", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u15_s1_p2_q3_pc2_opt2", "kemeja", "", R.drawable.art_cloth_shirt, false)
+            PictureOption("u15_s1_p2_q3_pc2_opt1", "bandara", "", R.drawable.art_tour_airport, false),
+            PictureOption("u15_s1_p2_q3_pc2_opt2", "hujan", "", R.drawable.art_weather_rain, false)
         )
     ),
     Exercise(

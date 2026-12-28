@@ -19,10 +19,10 @@ val bab250Stage5Part1Exercises = listOf(
         correctAnswer = "mengalahkan / mengatasi",
         audioToSpeak = "战胜",
         pictureOptions = listOf(
-            PictureOption("u250_s5_p1_p1_3", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u250_s5_p1_p1_4", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u250_s5_p1_p1_3", "mantel", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u250_s5_p1_p1_4", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u250_s5_p1_p1_1", "mengalahkan / mengatasi", "", R.drawable.art_law_police_station, true),
-            PictureOption("u250_s5_p1_p1_2", "mantel", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u250_s5_p1_p1_2", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
     Exercise(
@@ -35,10 +35,10 @@ val bab250Stage5Part1Exercises = listOf(
         correctAnswer = "bertempur / berjuang",
         audioToSpeak = "战斗",
         pictureOptions = listOf(
-            PictureOption("u250_s5_p1_p2_1", "bertempur / berjuang", "", R.drawable.art_sport_fitness, true),
+            PictureOption("u250_s5_p1_p2_1", "bertempur / berjuang", "", R.drawable.art_action_fight, true),
             PictureOption("u250_s5_p1_p2_2", "pilot", "", R.drawable.art_person_pilot, false),
-            PictureOption("u250_s5_p1_p2_4", "nasi", "", R.drawable.art_food_rice, false),
-            PictureOption("u250_s5_p1_p2_3", "berenang", "", R.drawable.art_sport_swim, false)
+            PictureOption("u250_s5_p1_p2_4", "berenang", "", R.drawable.art_sport_swim, false),
+            PictureOption("u250_s5_p1_p2_3", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
     Exercise(
@@ -51,10 +51,10 @@ val bab250Stage5Part1Exercises = listOf(
         correctAnswer = "perdamaian",
         audioToSpeak = "和平",
         pictureOptions = listOf(
-            PictureOption("u250_s5_p1_q3_pc1_opt4", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u250_s5_p1_q3_pc1_opt2", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u250_s5_p1_q3_pc1_opt4", "buku catatan", "", R.drawable.art_edu_notebook, false),
+            PictureOption("u250_s5_p1_q3_pc1_opt2", "guru", "", R.drawable.art_person_guru, false),
             PictureOption("u250_s5_p1_q3_pc1_opt3", "perdamaian", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u250_s5_p1_q3_pc1_opt1", "mantel", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u250_s5_p1_q3_pc1_opt1", "cerah", "", R.drawable.art_weather_sunny, false)
         )
     ),
     Exercise(
@@ -67,10 +67,10 @@ val bab250Stage5Part1Exercises = listOf(
         correctAnswer = "harmonis",
         audioToSpeak = "和谐",
         pictureOptions = listOf(
-            PictureOption("u250_s5_p1_q3_pc2_opt2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u250_s5_p1_q3_pc2_opt3", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u250_s5_p1_q3_pc2_opt2", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u250_s5_p1_q3_pc2_opt3", "pilot", "", R.drawable.art_person_pilot, false),
             PictureOption("u250_s5_p1_q3_pc2_opt1", "harmonis", "", R.drawable.art_rel_handshake, true),
-            PictureOption("u250_s5_p1_q3_pc2_opt4", "celana", "", R.drawable.art_cloth_pants, false)
+            PictureOption("u250_s5_p1_q3_pc2_opt4", "sepak bola", "", R.drawable.art_sport_soccer, false)
         )
     ),
     Exercise(
@@ -189,7 +189,7 @@ val bab250Stage5Part2Exercises = listOf(
         correctAnswer = "bertempur / berjuang",
         audioToSpeak = "战斗",
         pictureOptions = listOf(
-            PictureOption("u250_s5_p2_p1_1", "bertempur / berjuang", "", R.drawable.art_sport_fitness, true),
+            PictureOption("u250_s5_p2_p1_1", "bertempur / berjuang", "", R.drawable.art_action_fight, true),
             PictureOption("u250_s5_p2_p1_2", "pilot", "", R.drawable.art_person_pilot, false),
             PictureOption("u250_s5_p2_p1_3", "berenang", "", R.drawable.art_sport_swim, false),
             PictureOption("u250_s5_p2_p1_4", "nasi", "", R.drawable.art_food_rice, false)
@@ -205,10 +205,10 @@ val bab250Stage5Part2Exercises = listOf(
         correctAnswer = "peperangan",
         audioToSpeak = "战争",
         pictureOptions = listOf(
-            PictureOption("u250_s5_p2_p2_2", "apotek", "", R.drawable.art_med_pharmacy, false),
-            PictureOption("u250_s5_p2_p2_4", "mi", "", R.drawable.art_food_noodles, false),
-            PictureOption("u250_s5_p2_p2_3", "berlari", "", R.drawable.art_sport_running, false),
-            PictureOption("u250_s5_p2_p2_1", "peperangan", "", R.drawable.art_law_police_station, true)
+            PictureOption("u250_s5_p2_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u250_s5_p2_p2_4", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u250_s5_p2_p2_3", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u250_s5_p2_p2_1", "peperangan", "", R.drawable.art_action_fight, true)
         )
     ),
     Exercise(
@@ -221,9 +221,9 @@ val bab250Stage5Part2Exercises = listOf(
         correctAnswer = "perdamaian",
         audioToSpeak = "和平",
         pictureOptions = listOf(
-            PictureOption("u250_s5_p2_q3_pc1_opt2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u250_s5_p2_q3_pc1_opt4", "mantel", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u250_s5_p2_q3_pc1_opt3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u250_s5_p2_q3_pc1_opt2", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u250_s5_p2_q3_pc1_opt4", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u250_s5_p2_q3_pc1_opt3", "sepak bola", "", R.drawable.art_sport_soccer, false),
             PictureOption("u250_s5_p2_q3_pc1_opt1", "perdamaian", "", R.drawable.art_work_clipboard, true)
         )
     ),
@@ -238,9 +238,9 @@ val bab250Stage5Part2Exercises = listOf(
         audioToSpeak = "和谐",
         pictureOptions = listOf(
             PictureOption("u250_s5_p2_q3_pc2_opt2", "harmonis", "", R.drawable.art_rel_handshake, true),
-            PictureOption("u250_s5_p2_q3_pc2_opt3", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u250_s5_p2_q3_pc2_opt1", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u250_s5_p2_q3_pc2_opt4", "rumah", "", R.drawable.art_fam_home, false)
+            PictureOption("u250_s5_p2_q3_pc2_opt3", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u250_s5_p2_q3_pc2_opt1", "polisi", "", R.drawable.art_law_police_station, false),
+            PictureOption("u250_s5_p2_q3_pc2_opt4", "berenang", "", R.drawable.art_sport_swim, false)
         )
     ),
     Exercise(

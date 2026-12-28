@@ -19,9 +19,9 @@ val bab234Stage3Part1Exercises = listOf(
         correctAnswer = "lorong / jalur",
         audioToSpeak = "通道",
         pictureOptions = listOf(
-            PictureOption("u234_s3_p1_p1_3", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u234_s3_p1_p1_3", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
             PictureOption("u234_s3_p1_p1_1", "lorong / jalur", "", R.drawable.art_tour_travel, true),
-            PictureOption("u234_s3_p1_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u234_s3_p1_p1_2", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u234_s3_p1_p1_4", "buku catatan", "", R.drawable.art_edu_notebook, false)
         )
     ),
@@ -36,8 +36,8 @@ val bab234Stage3Part1Exercises = listOf(
         audioToSpeak = "途径",
         pictureOptions = listOf(
             PictureOption("u234_s3_p1_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u234_s3_p1_p2_4", "hadiah", "", R.drawable.art_etq_gift, false),
-            PictureOption("u234_s3_p1_p2_3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u234_s3_p1_p2_4", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u234_s3_p1_p2_3", "hadiah", "", R.drawable.art_etq_gift, false),
             PictureOption("u234_s3_p1_p2_1", "cara / jalur", "", R.drawable.art_work_clipboard, true)
         )
     ),
@@ -51,10 +51,10 @@ val bab234Stage3Part1Exercises = listOf(
         correctAnswer = "menyampaikan",
         audioToSpeak = "传达",
         pictureOptions = listOf(
-            PictureOption("u234_s3_p1_q3_pc1_opt3", "buku", "", R.drawable.art_edu_book_chinese, false),
-            PictureOption("u234_s3_p1_q3_pc1_opt1", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u234_s3_p1_q3_pc1_opt4", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u234_s3_p1_q3_pc1_opt2", "menyampaikan", "", R.drawable.art_two_friends, true)
+            PictureOption("u234_s3_p1_q3_pc1_opt3", "buku catatan", "", R.drawable.art_edu_notebook, false),
+            PictureOption("u234_s3_p1_q3_pc1_opt1", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u234_s3_p1_q3_pc1_opt4", "cerah", "", R.drawable.art_weather_sunny, false),
+            PictureOption("u234_s3_p1_q3_pc1_opt2", "menyampaikan", "", R.drawable.art_digi_communication, true)
         )
     ),
     Exercise(
@@ -67,10 +67,10 @@ val bab234Stage3Part1Exercises = listOf(
         correctAnswer = "mengirimkan / transmisi",
         audioToSpeak = "传输",
         pictureOptions = listOf(
-            PictureOption("u234_s3_p1_q3_pc2_opt2", "cerah", "", R.drawable.art_weather_sunny, false),
-            PictureOption("u234_s3_p1_q3_pc2_opt3", "mengirimkan / transmisi", "", R.drawable.art_trans_go, true),
-            PictureOption("u234_s3_p1_q3_pc2_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u234_s3_p1_q3_pc2_opt1", "guru", "", R.drawable.art_person_guru, false)
+            PictureOption("u234_s3_p1_q3_pc2_opt2", "mantel", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u234_s3_p1_q3_pc2_opt3", "mengirimkan / transmisi", "", R.drawable.art_digi_communication, true),
+            PictureOption("u234_s3_p1_q3_pc2_opt4", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u234_s3_p1_q3_pc2_opt1", "meja", "", R.drawable.art_fam_table, false)
         )
     ),
     Exercise(
@@ -189,10 +189,10 @@ val bab234Stage3Part2Exercises = listOf(
         correctAnswer = "cara / jalur",
         audioToSpeak = "途径",
         pictureOptions = listOf(
-            PictureOption("u234_s3_p2_p1_3", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u234_s3_p2_p1_4", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u234_s3_p2_p1_3", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u234_s3_p2_p1_4", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u234_s3_p2_p1_1", "cara / jalur", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u234_s3_p2_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false)
+            PictureOption("u234_s3_p2_p1_2", "hadiah", "", R.drawable.art_etq_gift, false)
         )
     ),
     Exercise(
@@ -206,9 +206,9 @@ val bab234Stage3Part2Exercises = listOf(
         audioToSpeak = "通用",
         pictureOptions = listOf(
             PictureOption("u234_s3_p2_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u234_s3_p2_p2_4", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u234_s3_p2_p2_4", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u234_s3_p2_p2_1", "berlaku umum", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u234_s3_p2_p2_3", "kursi", "", R.drawable.art_fam_chair, false)
+            PictureOption("u234_s3_p2_p2_3", "piala", "", R.drawable.art_eval_trophy, false)
         )
     ),
     Exercise(
@@ -221,10 +221,10 @@ val bab234Stage3Part2Exercises = listOf(
         correctAnswer = "menyampaikan",
         audioToSpeak = "传达",
         pictureOptions = listOf(
-            PictureOption("u234_s3_p2_q3_pc1_opt2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u234_s3_p2_q3_pc1_opt4", "menyampaikan", "", R.drawable.art_two_friends, true),
-            PictureOption("u234_s3_p2_q3_pc1_opt3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u234_s3_p2_q3_pc1_opt1", "buku", "", R.drawable.art_edu_book_chinese, false)
+            PictureOption("u234_s3_p2_q3_pc1_opt2", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u234_s3_p2_q3_pc1_opt4", "menyampaikan", "", R.drawable.art_digi_communication, true),
+            PictureOption("u234_s3_p2_q3_pc1_opt3", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u234_s3_p2_q3_pc1_opt1", "sepak bola", "", R.drawable.art_sport_soccer, false)
         )
     ),
     Exercise(
@@ -237,10 +237,10 @@ val bab234Stage3Part2Exercises = listOf(
         correctAnswer = "mengirimkan / transmisi",
         audioToSpeak = "传输",
         pictureOptions = listOf(
-            PictureOption("u234_s3_p2_q3_pc2_opt2", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u234_s3_p2_q3_pc2_opt3", "mengirimkan / transmisi", "", R.drawable.art_trans_go, true),
-            PictureOption("u234_s3_p2_q3_pc2_opt1", "cerah", "", R.drawable.art_weather_sunny, false),
-            PictureOption("u234_s3_p2_q3_pc2_opt4", "sepatu", "", R.drawable.art_cloth_shoes, false)
+            PictureOption("u234_s3_p2_q3_pc2_opt2", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u234_s3_p2_q3_pc2_opt3", "mengirimkan / transmisi", "", R.drawable.art_digi_communication, true),
+            PictureOption("u234_s3_p2_q3_pc2_opt1", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u234_s3_p2_q3_pc2_opt4", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),
     Exercise(

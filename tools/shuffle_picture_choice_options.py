@@ -99,7 +99,8 @@ def deterministic_shuffle(items, exercise_id: str):
     seed_bytes = hashlib.sha256(exercise_id.encode("utf-8")).digest()
     seed_int = int.from_bytes(seed_bytes[:8], "big")
     rng = random.Random(seed_int)
-    out = list(items)
+    # Sort canonically first so shuffling is 100% idempotent regardless of current order
+    out = sorted(items)
     rng.shuffle(out)
     return out
 

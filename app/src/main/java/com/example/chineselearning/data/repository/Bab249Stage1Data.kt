@@ -20,9 +20,9 @@ val bab249Stage1Part1Exercises = listOf(
         audioToSpeak = "外交",
         pictureOptions = listOf(
             PictureOption("u249_s1_p1_p1_1", "diplomasi", "", R.drawable.art_pos_out, true),
-            PictureOption("u249_s1_p1_p1_4", "hotel", "", R.drawable.art_tour_hotel, false),
-            PictureOption("u249_s1_p1_p1_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u249_s1_p1_p1_3", "rumah", "", R.drawable.art_fam_home, false)
+            PictureOption("u249_s1_p1_p1_4", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u249_s1_p1_p1_2", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u249_s1_p1_p1_3", "hotel", "", R.drawable.art_tour_hotel, false)
         )
     ),
     Exercise(
@@ -51,10 +51,10 @@ val bab249Stage1Part1Exercises = listOf(
         correctAnswer = "interaksi sosial",
         audioToSpeak = "交际",
         pictureOptions = listOf(
-            PictureOption("u249_s1_p1_q3_pc1_opt2", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u249_s1_p1_q3_pc1_opt2", "hotel", "", R.drawable.art_tour_hotel, false),
             PictureOption("u249_s1_p1_q3_pc1_opt1", "interaksi sosial", "", R.drawable.art_two_friends, true),
-            PictureOption("u249_s1_p1_q3_pc1_opt3", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u249_s1_p1_q3_pc1_opt4", "taksi", "", R.drawable.art_trans_taxi, false)
+            PictureOption("u249_s1_p1_q3_pc1_opt3", "uang", "", R.drawable.art_yuan_currency, false),
+            PictureOption("u249_s1_p1_q3_pc1_opt4", "melukis", "", R.drawable.art_hobby_painting, false)
         )
     ),
     Exercise(
@@ -68,8 +68,8 @@ val bab249Stage1Part1Exercises = listOf(
         audioToSpeak = "国产",
         pictureOptions = listOf(
             PictureOption("u249_s1_p1_q3_pc2_opt4", "bandara", "", R.drawable.art_tour_airport, false),
-            PictureOption("u249_s1_p1_q3_pc2_opt1", "buku", "", R.drawable.art_edu_book_chinese, false),
-            PictureOption("u249_s1_p1_q3_pc2_opt2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u249_s1_p1_q3_pc2_opt1", "hujan", "", R.drawable.art_weather_rain, false),
+            PictureOption("u249_s1_p1_q3_pc2_opt2", "angpao", "", R.drawable.art_cul_hongbao, false),
             PictureOption("u249_s1_p1_q3_pc2_opt3", "buatan dalam negeri", "", R.drawable.art_pos_in, true)
         )
     ),
@@ -189,9 +189,9 @@ val bab249Stage1Part2Exercises = listOf(
         correctAnswer = "dalam dan luar negeri",
         audioToSpeak = "海内外",
         pictureOptions = listOf(
-            PictureOption("u249_s1_p2_p1_4", "bandara", "", R.drawable.art_tour_airport, false),
+            PictureOption("u249_s1_p2_p1_4", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u249_s1_p2_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false),
-            PictureOption("u249_s1_p2_p1_2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u249_s1_p2_p1_2", "bandara", "", R.drawable.art_tour_airport, false),
             PictureOption("u249_s1_p2_p1_1", "dalam dan luar negeri", "", R.drawable.art_pos_in, true)
         )
     ),
@@ -205,10 +205,10 @@ val bab249Stage1Part2Exercises = listOf(
         correctAnswer = "interaksi sosial",
         audioToSpeak = "交际",
         pictureOptions = listOf(
-            PictureOption("u249_s1_p2_p2_4", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u249_s1_p2_p2_4", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u249_s1_p2_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
             PictureOption("u249_s1_p2_p2_1", "interaksi sosial", "", R.drawable.art_two_friends, true),
-            PictureOption("u249_s1_p2_p2_2", "taksi", "", R.drawable.art_trans_taxi, false)
+            PictureOption("u249_s1_p2_p2_2", "dokter", "", R.drawable.art_person_dokter, false)
         )
     ),
     Exercise(
@@ -222,9 +222,9 @@ val bab249Stage1Part2Exercises = listOf(
         audioToSpeak = "外交",
         pictureOptions = listOf(
             PictureOption("u249_s1_p2_q3_pc1_opt3", "diplomasi", "", R.drawable.art_pos_out, true),
-            PictureOption("u249_s1_p2_q3_pc1_opt2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u249_s1_p2_q3_pc1_opt1", "hotel", "", R.drawable.art_tour_hotel, false),
-            PictureOption("u249_s1_p2_q3_pc1_opt4", "rumah", "", R.drawable.art_fam_home, false)
+            PictureOption("u249_s1_p2_q3_pc1_opt2", "bandara", "", R.drawable.art_tour_airport, false),
+            PictureOption("u249_s1_p2_q3_pc1_opt1", "hujan", "", R.drawable.art_weather_rain, false),
+            PictureOption("u249_s1_p2_q3_pc1_opt4", "angpao", "", R.drawable.art_cul_hongbao, false)
         )
     ),
     Exercise(
@@ -237,10 +237,10 @@ val bab249Stage1Part2Exercises = listOf(
         correctAnswer = "buatan dalam negeri",
         audioToSpeak = "国产",
         pictureOptions = listOf(
-            PictureOption("u249_s1_p2_q3_pc2_opt2", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u249_s1_p2_q3_pc2_opt2", "dokter", "", R.drawable.art_person_dokter, false),
             PictureOption("u249_s1_p2_q3_pc2_opt4", "buatan dalam negeri", "", R.drawable.art_pos_in, true),
-            PictureOption("u249_s1_p2_q3_pc2_opt1", "bandara", "", R.drawable.art_tour_airport, false),
-            PictureOption("u249_s1_p2_q3_pc2_opt3", "kereta", "", R.drawable.art_trans_train, false)
+            PictureOption("u249_s1_p2_q3_pc2_opt1", "salju", "", R.drawable.art_weather_snow, false),
+            PictureOption("u249_s1_p2_q3_pc2_opt3", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
     Exercise(

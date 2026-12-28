@@ -19,9 +19,9 @@ val bab266Stage1Part1Exercises = listOf(
         correctAnswer = "syarat utama / premis",
         audioToSpeak = "前提",
         pictureOptions = listOf(
-            PictureOption("u266_s1_p1_p1_3", "melukis", "", R.drawable.art_hobby_painting, false),
+            PictureOption("u266_s1_p1_p1_3", "uang", "", R.drawable.art_yuan_currency, false),
             PictureOption("u266_s1_p1_p1_1", "syarat utama / premis", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u266_s1_p1_p1_2", "uang", "", R.drawable.art_yuan_currency, false),
+            PictureOption("u266_s1_p1_p1_2", "melukis", "", R.drawable.art_hobby_painting, false),
             PictureOption("u266_s1_p1_p1_4", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
@@ -51,10 +51,10 @@ val bab266Stage1Part1Exercises = listOf(
         correctAnswer = "makna / arti mendalam",
         audioToSpeak = "含义",
         pictureOptions = listOf(
-            PictureOption("u266_s1_p1_q3_pc1_opt2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u266_s1_p1_q3_pc1_opt1", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u266_s1_p1_q3_pc1_opt2", "paspor", "", R.drawable.art_tour_passport, false),
+            PictureOption("u266_s1_p1_q3_pc1_opt1", "apotek", "", R.drawable.art_med_pharmacy, false),
             PictureOption("u266_s1_p1_q3_pc1_opt4", "makna / arti mendalam", "", R.drawable.art_pos_in, true),
-            PictureOption("u266_s1_p1_q3_pc1_opt3", "bandara", "", R.drawable.art_tour_airport, false)
+            PictureOption("u266_s1_p1_q3_pc1_opt3", "berlari", "", R.drawable.art_sport_running, false)
         )
     ),
     Exercise(
@@ -67,10 +67,10 @@ val bab266Stage1Part1Exercises = listOf(
         correctAnswer = "mengisyaratkan / kode",
         audioToSpeak = "暗示",
         pictureOptions = listOf(
-            PictureOption("u266_s1_p1_q3_pc2_opt4", "hujan", "", R.drawable.art_weather_rain, false),
+            PictureOption("u266_s1_p1_q3_pc2_opt4", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u266_s1_p1_q3_pc2_opt1", "mengisyaratkan / kode", "", R.drawable.art_work_computer, true),
-            PictureOption("u266_s1_p1_q3_pc2_opt3", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u266_s1_p1_q3_pc2_opt2", "angpao", "", R.drawable.art_cul_hongbao, false)
+            PictureOption("u266_s1_p1_q3_pc2_opt3", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u266_s1_p1_q3_pc2_opt2", "pensil", "", R.drawable.art_edu_pen_pencil, false)
         )
     ),
     Exercise(
@@ -189,10 +189,10 @@ val bab266Stage1Part2Exercises = listOf(
         correctAnswer = "andaikan / hipotesis",
         audioToSpeak = "假设",
         pictureOptions = listOf(
-            PictureOption("u266_s1_p2_p1_3", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u266_s1_p2_p1_4", "hotel", "", R.drawable.art_tour_hotel, false),
+            PictureOption("u266_s1_p2_p1_3", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u266_s1_p2_p1_4", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u266_s1_p2_p1_1", "andaikan / hipotesis", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u266_s1_p2_p1_2", "mobil", "", R.drawable.art_trans_car, false)
+            PictureOption("u266_s1_p2_p1_2", "hotel", "", R.drawable.art_tour_hotel, false)
         )
     ),
     Exercise(
@@ -207,8 +207,8 @@ val bab266Stage1Part2Exercises = listOf(
         pictureOptions = listOf(
             PictureOption("u266_s1_p2_p2_2", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u266_s1_p2_p2_1", "makna / arti mendalam", "", R.drawable.art_pos_in, true),
-            PictureOption("u266_s1_p2_p2_4", "bandara", "", R.drawable.art_tour_airport, false),
-            PictureOption("u266_s1_p2_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false)
+            PictureOption("u266_s1_p2_p2_4", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u266_s1_p2_p2_3", "bandara", "", R.drawable.art_tour_airport, false)
         )
     ),
     Exercise(
@@ -221,9 +221,9 @@ val bab266Stage1Part2Exercises = listOf(
         correctAnswer = "syarat utama / premis",
         audioToSpeak = "前提",
         pictureOptions = listOf(
-            PictureOption("u266_s1_p2_q3_pc1_opt2", "uang", "", R.drawable.art_yuan_currency, false),
-            PictureOption("u266_s1_p2_q3_pc1_opt4", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u266_s1_p2_q3_pc1_opt1", "melukis", "", R.drawable.art_hobby_painting, false),
+            PictureOption("u266_s1_p2_q3_pc1_opt2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u266_s1_p2_q3_pc1_opt4", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u266_s1_p2_q3_pc1_opt1", "pensil", "", R.drawable.art_edu_pen_pencil, false),
             PictureOption("u266_s1_p2_q3_pc1_opt3", "syarat utama / premis", "", R.drawable.art_gram_compare_scale, true)
         )
     ),
@@ -237,10 +237,10 @@ val bab266Stage1Part2Exercises = listOf(
         correctAnswer = "mengisyaratkan / kode",
         audioToSpeak = "暗示",
         pictureOptions = listOf(
-            PictureOption("u266_s1_p2_q3_pc2_opt4", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u266_s1_p2_q3_pc2_opt1", "hujan", "", R.drawable.art_weather_rain, false),
+            PictureOption("u266_s1_p2_q3_pc2_opt4", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u266_s1_p2_q3_pc2_opt1", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u266_s1_p2_q3_pc2_opt2", "mengisyaratkan / kode", "", R.drawable.art_work_computer, true),
-            PictureOption("u266_s1_p2_q3_pc2_opt3", "angpao", "", R.drawable.art_cul_hongbao, false)
+            PictureOption("u266_s1_p2_q3_pc2_opt3", "buku catatan", "", R.drawable.art_edu_notebook, false)
         )
     ),
     Exercise(
