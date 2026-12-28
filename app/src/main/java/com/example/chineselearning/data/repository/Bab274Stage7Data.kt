@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 274 - Stage 7: Hangat & Saus
+ * Kosakata: 暖 (nuǎn), 酱 (jiàng)
+ */
+
+val bab274Stage7Part1Exercises = listOf(
+    Exercise(
+        id = "u274_s7_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "暖",
+        targetPinyin = "nuǎn",
+        targetTranslation = "hangat",
+        correctAnswer = "hangat",
+        audioToSpeak = "暖",
+        pictureOptions = listOf(
+            PictureOption("u274_s7_p1_p1_1", "hangat", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u274_s7_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u274_s7_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u274_s7_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u274_s7_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "酱",
+        targetPinyin = "jiàng",
+        targetTranslation = "saus / selai",
+        correctAnswer = "saus / selai",
+        audioToSpeak = "酱",
+        pictureOptions = listOf(
+            PictureOption("u274_s7_p1_p2_1", "saus / selai", "", R.drawable.art_edu_study, true),
+            PictureOption("u274_s7_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u274_s7_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u274_s7_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u274_s7_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u274_s7_p1_q3_1", "暖", "nuǎn", "hangat"),
+            MatchPairItem("u274_s7_p1_q3_2", "酱", "jiàng", "saus / selai"),
+            MatchPairItem("u274_s7_p1_q3_3", "至关重要", "zhìguānzhòngyào", "sangat krusial / amat penting"),
+            MatchPairItem("u274_s7_p1_q3_4", "众所周知", "zhòngsuǒzhōuzhī", "sebagaimana diketahui umum")
+        )
+    ),
+    Exercise(
+        id = "u274_s7_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "hangat",
+        sentenceWithBlank = "暖 (________)",
+        targetHanzi = "暖",
+        targetPinyin = "nuǎn",
+        correctAnswer = "nuan",
+        keyboardKeys = listOf("n", "u", "a", "e", "i", "o", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "暖"
+    ),
+    Exercise(
+        id = "u274_s7_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "saus / selai",
+        sentenceWithBlank = "酱 (________)",
+        targetHanzi = "酱",
+        targetPinyin = "jiàng",
+        correctAnswer = "jiang",
+        keyboardKeys = listOf("j", "i", "a", "n", "g", "e", "o", "u", "b", "d", "h", "l"),
+        audioToSpeak = "酱"
+    ),
+    Exercise(
+        id = "u274_s7_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "冬天 晒着 太阳喝 热茶 心里 暖 烘烘 的",
+        targetPinyin = "Dōngtiān shàizhe tàiyánghē rèchá xīnlǐ nuǎn hōnghōng de",
+        targetTranslation = "Musim dingin berjemur sambil minum teh panas, hati terasa hangat sekali.",
+        options = listOf(
+            "Musim dingin berjemur sambil minum teh panas, hati terasa hangat sekali.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Musim dingin berjemur sambil minum teh panas, hati terasa hangat sekali.",
+        audioToSpeak = "冬天晒着太阳喝热茶心里暖烘烘的。"
+    ),
+    Exercise(
+        id = "u274_s7_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "早上 烤面包 涂 一点 草莓 酱 特别 好吃",
+        targetPinyin = "Zǎoshang kǎomiànbāo tú yìdiǎn cǎoméi jiàng tèbié hǎochī",
+        targetTranslation = "Pagi hari roti panggang diolesi sedikit selai stroberi sangat lezat.",
+        options = listOf(
+            "Pagi hari roti panggang diolesi sedikit selai stroberi sangat lezat.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Pagi hari roti panggang diolesi sedikit selai stroberi sangat lezat.",
+        audioToSpeak = "早上烤面包涂一点草莓酱特别好吃。"
+    ),
+    Exercise(
+        id = "u274_s7_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "冬天 晒着 太阳喝 热茶 心里 暖 烘烘 的",
+        targetPinyin = "Dōngtiān shàizhe tàiyánghē rèchá xīnlǐ nuǎn hōnghōng de",
+        targetTranslation = "Musim dingin berjemur sambil minum teh panas, hati terasa hangat sekali.",
+        sentenceWithBlank = "Musim dingin berjemur sambil minum teh panas, hati terasa hangat sekali. (arti 暖 = ________)",
+        options = listOf("hangat", "sangat krusial", "sebagaimana diketahui umum", "segala aspek"),
+        correctAnswer = "hangat",
+        audioToSpeak = "冬天晒着太阳喝热茶心里暖烘烘的。"
+    ),
+    Exercise(
+        id = "u274_s7_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Musim dingin berjemur sambil minum teh panas, hati terasa hangat sekali.",
+        targetHanzi = "冬天 晒着 太阳喝 热茶 心里 暖 烘烘 的",
+        targetPinyin = "Dōngtiān shàizhe tàiyánghē rèchá xīnlǐ nuǎn hōnghōng de",
+        wordChips = listOf("冬天:Dōngtiān", "晒着:shàizhe", "太阳喝:tàiyánghē", "热茶:rèchá", "心里:xīnlǐ", "暖:nuǎn", "烘烘:hōnghōng", "的:de"),
+        correctAnswer = "冬天,晒着,太阳喝,热茶,心里,暖,烘烘,的",
+        illustrationRes = 0,
+        audioToSpeak = "冬天晒着太阳喝热茶心里暖烘烘的。"
+    ),
+    Exercise(
+        id = "u274_s7_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Pagi hari roti panggang diolesi sedikit selai stroberi sangat lezat.",
+        targetHanzi = "早上 烤面包 涂 一点 草莓 酱 特别 好吃",
+        targetPinyin = "Zǎoshang kǎomiànbāo tú yìdiǎn cǎoméi jiàng tèbié hǎochī",
+        wordChips = listOf("早上:Zǎoshang", "烤面包:kǎomiànbāo", "涂:tú", "一点:yìdiǎn", "草莓:cǎoméi", "酱:jiàng", "特别:tèbié", "好吃:hǎochī"),
+        correctAnswer = "早上,烤面包,涂,一点,草莓,酱,特别,好吃",
+        audioToSpeak = "早上烤面包涂一点草莓酱特别好吃。"
+    )
+)
+
+val bab274Stage7Part2Exercises = listOf(
+    Exercise(
+        id = "u274_s7_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "暖",
+        targetPinyin = "nuǎn",
+        targetTranslation = "hangat",
+        correctAnswer = "hangat",
+        audioToSpeak = "暖",
+        pictureOptions = listOf(
+            PictureOption("u274_s7_p2_p1_1", "hangat", "", R.drawable.art_tour_travel, true),
+            PictureOption("u274_s7_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u274_s7_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u274_s7_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u274_s7_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "酱",
+        targetPinyin = "jiàng",
+        targetTranslation = "saus / selai",
+        correctAnswer = "saus / selai",
+        audioToSpeak = "酱",
+        pictureOptions = listOf(
+            PictureOption("u274_s7_p2_p2_1", "saus / selai", "", R.drawable.art_two_friends, true),
+            PictureOption("u274_s7_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u274_s7_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u274_s7_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u274_s7_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u274_s7_p2_q3_1", "暖", "nuǎn", "hangat"),
+            MatchPairItem("u274_s7_p2_q3_2", "酱", "jiàng", "saus / selai"),
+            MatchPairItem("u274_s7_p2_q3_3", "至关重要", "zhìguānzhòngyào", "sangat krusial / amat penting"),
+            MatchPairItem("u274_s7_p2_q3_4", "众所周知", "zhòngsuǒzhōuzhī", "sebagaimana diketahui umum")
+        )
+    ),
+    Exercise(
+        id = "u274_s7_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "hangat",
+        sentenceWithBlank = "暖 (________)",
+        targetHanzi = "暖",
+        targetPinyin = "nuǎn",
+        correctAnswer = "nuan",
+        keyboardKeys = listOf("n", "u", "a", "e", "i", "o", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "暖"
+    ),
+    Exercise(
+        id = "u274_s7_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "saus / selai",
+        sentenceWithBlank = "酱 (________)",
+        targetHanzi = "酱",
+        targetPinyin = "jiàng",
+        correctAnswer = "jiang",
+        keyboardKeys = listOf("j", "i", "a", "n", "g", "e", "o", "u", "b", "d", "h", "l"),
+        audioToSpeak = "酱"
+    ),
+    Exercise(
+        id = "u274_s7_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这碗 老北京 炸酱 面 香味 扑鼻 非常 地道",
+        targetPinyin = "Zhèwǎn LǎoBěijīng zhájiàng miàn xiāngwèi pūbí fēicháng dìdào",
+        targetTranslation = "Semangkuk mi saus khas Beijing ini aromanya harum dan sangat autentik.",
+        options = listOf(
+            "Semangkuk mi saus khas Beijing ini aromanya harum dan sangat autentik.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Semangkuk mi saus khas Beijing ini aromanya harum dan sangat autentik.",
+        audioToSpeak = "这碗老北京炸酱面香味扑鼻非常地道。"
+    ),
+    Exercise(
+        id = "u274_s7_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "天气 慢慢 转暖了 公园 里的 柳树 发芽 了",
+        targetPinyin = "Tiānqì mànmàn zhuǎnnuǎnle gōngyuán lǐde liǔshù fāyá le",
+        targetTranslation = "Cuaca perlahan menghangat, pohon willow di taman mulai bertunas.",
+        options = listOf(
+            "Cuaca perlahan menghangat, pohon willow di taman mulai bertunas.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Cuaca perlahan menghangat, pohon willow di taman mulai bertunas.",
+        audioToSpeak = "天气慢慢转暖了公园里的柳树发芽了。"
+    ),
+    Exercise(
+        id = "u274_s7_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "这碗 老北京 炸酱 面 香味 扑鼻 非常 地道",
+        targetPinyin = "Zhèwǎn LǎoBěijīng zhájiàng miàn xiāngwèi pūbí fēicháng dìdào",
+        targetTranslation = "Semangkuk mi saus khas Beijing ini aromanya harum dan sangat autentik.",
+        sentenceWithBlank = "Semangkuk mi saus khas Beijing ini aromanya harum dan sangat autentik. (arti 暖 = ________)",
+        options = listOf("hangat", "sangat krusial", "sebagaimana diketahui umum", "segala aspek"),
+        correctAnswer = "hangat",
+        audioToSpeak = "这碗老北京炸酱面香味扑鼻非常地道。"
+    ),
+    Exercise(
+        id = "u274_s7_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Semangkuk mi saus khas Beijing ini aromanya harum dan sangat autentik.",
+        targetHanzi = "这碗 老北京 炸酱 面 香味 扑鼻 非常 地道",
+        targetPinyin = "Zhèwǎn LǎoBěijīng zhájiàng miàn xiāngwèi pūbí fēicháng dìdào",
+        wordChips = listOf("这碗:Zhèwǎn", "老北京:LǎoBěijīng", "炸酱:zhájiàng", "面:miàn", "香味:xiāngwèi", "扑鼻:pūbí", "非常:fēicháng", "地道:dìdào"),
+        correctAnswer = "这碗,老北京,炸酱,面,香味,扑鼻,非常,地道",
+        illustrationRes = 0,
+        audioToSpeak = "这碗老北京炸酱面香味扑鼻非常地道。"
+    ),
+    Exercise(
+        id = "u274_s7_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Cuaca perlahan menghangat, pohon willow di taman mulai bertunas.",
+        targetHanzi = "天气 慢慢 转暖了 公园 里的 柳树 发芽 了",
+        targetPinyin = "Tiānqì mànmàn zhuǎnnuǎnle gōngyuán lǐde liǔshù fāyá le",
+        wordChips = listOf("天气:Tiānqì", "慢慢:mànmàn", "转暖了:zhuǎnnuǎnle", "公园:gōngyuán", "里的:lǐde", "柳树:liǔshù", "发芽:fāyá", "了:le"),
+        correctAnswer = "天气,慢慢,转暖了,公园,里的,柳树,发芽,了",
+        audioToSpeak = "天气慢慢转暖了公园里的柳树发芽了。"
+    )
+)

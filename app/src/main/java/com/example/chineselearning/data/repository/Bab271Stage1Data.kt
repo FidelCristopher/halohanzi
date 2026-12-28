@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 271 - Stage 1: Poin Kunci, Faktor Utama & Menimbang
+ * Kosakata: 要点 (yàodiǎn), 要素 (yàosù), 衡量 (héngliáng)
+ */
+
+val bab271Stage1Part1Exercises = listOf(
+    Exercise(
+        id = "u271_s1_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "要点",
+        targetPinyin = "yàodiǎn",
+        targetTranslation = "poin utama",
+        correctAnswer = "poin utama",
+        audioToSpeak = "要点",
+        pictureOptions = listOf(
+            PictureOption("u271_s1_p1_p1_1", "poin utama", "", R.drawable.art_tour_travel, true),
+            PictureOption("u271_s1_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u271_s1_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u271_s1_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u271_s1_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "要素",
+        targetPinyin = "yàosù",
+        targetTranslation = "unsur penting / faktor",
+        correctAnswer = "unsur penting / faktor",
+        audioToSpeak = "要素",
+        pictureOptions = listOf(
+            PictureOption("u271_s1_p1_p2_1", "unsur penting / faktor", "", R.drawable.art_two_friends, true),
+            PictureOption("u271_s1_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u271_s1_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u271_s1_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u271_s1_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u271_s1_p1_q3_1", "要点", "yàodiǎn", "poin utama"),
+            MatchPairItem("u271_s1_p1_q3_2", "要素", "yàosù", "unsur penting / faktor"),
+            MatchPairItem("u271_s1_p1_q3_3", "衡量", "héngliáng", "menimbang / mengukur"),
+            MatchPairItem("u271_s1_p1_q3_4", "听取", "tīngqǔ", "mendengarkan masukan")
+        )
+    ),
+    Exercise(
+        id = "u271_s1_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "poin utama",
+        sentenceWithBlank = "要点 (________)",
+        targetHanzi = "要点",
+        targetPinyin = "yàodiǎn",
+        correctAnswer = "yaodian",
+        keyboardKeys = listOf("y", "a", "o", "d", "i", "n", "e", "u", "b", "g", "h", "j"),
+        audioToSpeak = "要点"
+    ),
+    Exercise(
+        id = "u271_s1_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "unsur penting / faktor",
+        sentenceWithBlank = "要素 (________)",
+        targetHanzi = "要素",
+        targetPinyin = "yàosù",
+        correctAnswer = "yaosu",
+        keyboardKeys = listOf("y", "a", "o", "s", "u", "e", "i", "b", "d", "g", "h", "j"),
+        audioToSpeak = "要素"
+    ),
+    Exercise(
+        id = "u271_s1_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "会议 结束前 经理 总结 了 三条 核心 要点",
+        targetPinyin = "Huìyì jiéshùqián jīnglǐ zǒngjié le sāntiáo héxīn yàodiǎn",
+        targetTranslation = "Sebelum rapat usai, manajer merangkum tiga poin utama.",
+        options = listOf(
+            "Sebelum rapat usai, manajer merangkum tiga poin utama.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Sebelum rapat usai, manajer merangkum tiga poin utama.",
+        audioToSpeak = "会议结束前经理总结了三条核心要点。"
+    ),
+    Exercise(
+        id = "u271_s1_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "健康与 快乐 是 衡量 幸福 的 重要 标准",
+        targetPinyin = "Jiànkāngyǔ kuàilè shì héngliáng xìngfú de zhòngyào biāozhǔn",
+        targetTranslation = "Kesehatan dan kebahagiaan adalah tolok ukur penting kebahagiaan.",
+        options = listOf(
+            "Kesehatan dan kebahagiaan adalah tolok ukur penting kebahagiaan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Kesehatan dan kebahagiaan adalah tolok ukur penting kebahagiaan.",
+        audioToSpeak = "健康与快乐是衡量幸福的重要标准。"
+    ),
+    Exercise(
+        id = "u271_s1_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "会议 结束前 经理 总结 了 三条 核心 要点",
+        targetPinyin = "Huìyì jiéshùqián jīnglǐ zǒngjié le sāntiáo héxīn yàodiǎn",
+        targetTranslation = "Sebelum rapat usai, manajer merangkum tiga poin utama.",
+        sentenceWithBlank = "Sebelum rapat usai, manajer merangkum tiga poin utama. (arti 要点 = ________)",
+        options = listOf("poin utama", "unsur penting", "menimbang", "mendengarkan masukan"),
+        correctAnswer = "poin utama",
+        audioToSpeak = "会议结束前经理总结了三条核心要点。"
+    ),
+    Exercise(
+        id = "u271_s1_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Sebelum rapat usai, manajer merangkum tiga poin utama.",
+        targetHanzi = "会议 结束前 经理 总结 了 三条 核心 要点",
+        targetPinyin = "Huìyì jiéshùqián jīnglǐ zǒngjié le sāntiáo héxīn yàodiǎn",
+        wordChips = listOf("会议:Huìyì", "结束前:jiéshùqián", "经理:jīnglǐ", "总结:zǒngjié", "了:le", "三条:sāntiáo", "核心:héxīn", "要点:yàodiǎn"),
+        correctAnswer = "会议,结束前,经理,总结,了,三条,核心,要点",
+        illustrationRes = 0,
+        audioToSpeak = "会议结束前经理总结了三条核心要点。"
+    ),
+    Exercise(
+        id = "u271_s1_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Kesehatan dan kebahagiaan adalah tolok ukur penting kebahagiaan.",
+        targetHanzi = "健康与 快乐 是 衡量 幸福 的 重要 标准",
+        targetPinyin = "Jiànkāngyǔ kuàilè shì héngliáng xìngfú de zhòngyào biāozhǔn",
+        wordChips = listOf("健康与:Jiànkāngyǔ", "快乐:kuàilè", "是:shì", "衡量:héngliáng", "幸福:xìngfú", "的:de", "重要:zhòngyào", "标准:biāozhǔn"),
+        correctAnswer = "健康与,快乐,是,衡量,幸福,的,重要,标准",
+        audioToSpeak = "健康与快乐是衡量幸福的重要标准。"
+    )
+)
+
+val bab271Stage1Part2Exercises = listOf(
+    Exercise(
+        id = "u271_s1_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "要素",
+        targetPinyin = "yàosù",
+        targetTranslation = "unsur penting / faktor",
+        correctAnswer = "unsur penting / faktor",
+        audioToSpeak = "要素",
+        pictureOptions = listOf(
+            PictureOption("u271_s1_p2_p1_1", "unsur penting / faktor", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u271_s1_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u271_s1_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u271_s1_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u271_s1_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "衡量",
+        targetPinyin = "héngliáng",
+        targetTranslation = "menimbang / mengukur",
+        correctAnswer = "menimbang / mengukur",
+        audioToSpeak = "衡量",
+        pictureOptions = listOf(
+            PictureOption("u271_s1_p2_p2_1", "menimbang / mengukur", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u271_s1_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u271_s1_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u271_s1_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u271_s1_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u271_s1_p2_q3_1", "要素", "yàosù", "unsur penting / faktor"),
+            MatchPairItem("u271_s1_p2_q3_2", "衡量", "héngliáng", "menimbang / mengukur"),
+            MatchPairItem("u271_s1_p2_q3_3", "要点", "yàodiǎn", "poin utama"),
+            MatchPairItem("u271_s1_p2_q3_4", "听取", "tīngqǔ", "mendengarkan masukan")
+        )
+    ),
+    Exercise(
+        id = "u271_s1_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "unsur penting / faktor",
+        sentenceWithBlank = "要素 (________)",
+        targetHanzi = "要素",
+        targetPinyin = "yàosù",
+        correctAnswer = "yaosu",
+        keyboardKeys = listOf("y", "a", "o", "s", "u", "e", "i", "b", "d", "g", "h", "j"),
+        audioToSpeak = "要素"
+    ),
+    Exercise(
+        id = "u271_s1_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menimbang / mengukur",
+        sentenceWithBlank = "衡量 (________)",
+        targetHanzi = "衡量",
+        targetPinyin = "héngliáng",
+        correctAnswer = "hengliang",
+        keyboardKeys = listOf("h", "e", "n", "g", "l", "i", "a", "o", "u", "b", "d", "j"),
+        audioToSpeak = "衡量"
+    ),
+    Exercise(
+        id = "u271_s1_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "沟通与 信任 是 团队 成功 的 关键 要素",
+        targetPinyin = "Gōutōngyǔ xìnrèn shì tuánduì chénggōng de guānjiàn yàosù",
+        targetTranslation = "Komunikasi dan kepercayaan adalah unsur kunci keberhasilan tim.",
+        options = listOf(
+            "Komunikasi dan kepercayaan adalah unsur kunci keberhasilan tim.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Komunikasi dan kepercayaan adalah unsur kunci keberhasilan tim.",
+        audioToSpeak = "沟通与信任是团队成功的关键要素。"
+    ),
+    Exercise(
+        id = "u271_s1_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "复习 时 先 记住 每章 的 知识 要点",
+        targetPinyin = "Fùxí shí xiān jìzhù měizhāng de zhīshi yàodiǎn",
+        targetTranslation = "Saat mengulang pelajaran, ingat dulu poin utama setiap bab.",
+        options = listOf(
+            "Saat mengulang pelajaran, ingat dulu poin utama setiap bab.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saat mengulang pelajaran, ingat dulu poin utama setiap bab.",
+        audioToSpeak = "复习时先记住每章的知识要点。"
+    ),
+    Exercise(
+        id = "u271_s1_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "沟通与 信任 是 团队 成功 的 关键 要素",
+        targetPinyin = "Gōutōngyǔ xìnrèn shì tuánduì chénggōng de guānjiàn yàosù",
+        targetTranslation = "Komunikasi dan kepercayaan adalah unsur kunci keberhasilan tim.",
+        sentenceWithBlank = "Komunikasi dan kepercayaan adalah unsur kunci keberhasilan tim. (arti 要素 = ________)",
+        options = listOf("unsur penting", "poin utama", "menimbang", "mendengarkan masukan"),
+        correctAnswer = "unsur penting",
+        audioToSpeak = "沟通与信任是团队成功的关键要素。"
+    ),
+    Exercise(
+        id = "u271_s1_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Komunikasi dan kepercayaan adalah unsur kunci keberhasilan tim.",
+        targetHanzi = "沟通与 信任 是 团队 成功 的 关键 要素",
+        targetPinyin = "Gōutōngyǔ xìnrèn shì tuánduì chénggōng de guānjiàn yàosù",
+        wordChips = listOf("沟通与:Gōutōngyǔ", "信任:xìnrèn", "是:shì", "团队:tuánduì", "成功:chénggōng", "的:de", "关键:guānjiàn", "要素:yàosù"),
+        correctAnswer = "沟通与,信任,是,团队,成功,的,关键,要素",
+        illustrationRes = 0,
+        audioToSpeak = "沟通与信任是团队成功的关键要素。"
+    ),
+    Exercise(
+        id = "u271_s1_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Saat mengulang pelajaran, ingat dulu poin utama setiap bab.",
+        targetHanzi = "复习 时 先 记住 每章 的 知识 要点",
+        targetPinyin = "Fùxí shí xiān jìzhù měizhāng de zhīshi yàodiǎn",
+        wordChips = listOf("复习:Fùxí", "时:shí", "先:xiān", "记住:jìzhù", "每章:měizhāng", "的:de", "知识:zhīshi", "要点:yàodiǎn"),
+        correctAnswer = "复习,时,先,记住,每章,的,知识,要点",
+        audioToSpeak = "复习时先记住每章的知识要点。"
+    )
+)

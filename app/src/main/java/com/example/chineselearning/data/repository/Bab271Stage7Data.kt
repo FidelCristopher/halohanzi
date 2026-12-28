@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 271 - Stage 7: Bunga Krisan & Seruan Wah
+ * Kosakata: 菊花 (júhuā), 哇 (wā)
+ */
+
+val bab271Stage7Part1Exercises = listOf(
+    Exercise(
+        id = "u271_s7_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "菊花",
+        targetPinyin = "júhuā",
+        targetTranslation = "bunga krisan",
+        correctAnswer = "bunga krisan",
+        audioToSpeak = "菊花",
+        pictureOptions = listOf(
+            PictureOption("u271_s7_p1_p1_1", "bunga krisan", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u271_s7_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u271_s7_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u271_s7_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u271_s7_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "哇",
+        targetPinyin = "wā",
+        targetTranslation = "wah / wow",
+        correctAnswer = "wah / wow",
+        audioToSpeak = "哇",
+        pictureOptions = listOf(
+            PictureOption("u271_s7_p1_p2_1", "wah / wow", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u271_s7_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u271_s7_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u271_s7_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u271_s7_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u271_s7_p1_q3_1", "菊花", "júhuā", "bunga krisan"),
+            MatchPairItem("u271_s7_p1_q3_2", "哇", "wā", "wah / wow"),
+            MatchPairItem("u271_s7_p1_q3_3", "要点", "yàodiǎn", "poin utama"),
+            MatchPairItem("u271_s7_p1_q3_4", "要素", "yàosù", "unsur penting / faktor")
+        )
+    ),
+    Exercise(
+        id = "u271_s7_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "bunga krisan",
+        sentenceWithBlank = "菊花 (________)",
+        targetHanzi = "菊花",
+        targetPinyin = "júhuā",
+        correctAnswer = "juhua",
+        keyboardKeys = listOf("j", "u", "h", "a", "e", "i", "o", "b", "d", "g", "l", "m"),
+        audioToSpeak = "菊花"
+    ),
+    Exercise(
+        id = "u271_s7_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "wah / wow",
+        sentenceWithBlank = "哇 (________)",
+        targetHanzi = "哇",
+        targetPinyin = "wā",
+        correctAnswer = "wa",
+        keyboardKeys = listOf("w", "a", "e", "i", "o", "u", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "哇"
+    ),
+    Exercise(
+        id = "u271_s7_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "秋天 公园 里 举办 了 盛大的 菊花 展览",
+        targetPinyin = "Qiūtiān gōngyuán lǐ jǔbàn le shèngdàde júhuā zhǎnlǎn",
+        targetTranslation = "Di musim gugur taman mengadakan pameran bunga krisan yang meriah.",
+        options = listOf(
+            "Di musim gugur taman mengadakan pameran bunga krisan yang meriah.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Di musim gugur taman mengadakan pameran bunga krisan yang meriah.",
+        audioToSpeak = "秋天公园里举办了盛大的菊花展览。"
+    ),
+    Exercise(
+        id = "u271_s7_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "哇今晚 的 星空 真是 太 璀璨 迷人 了",
+        targetPinyin = "Wājīnwǎn de xīngkōng zhēnshì tài cuǐcàn mírén le",
+        targetTranslation = "Wah, langit berbintang malam ini sungguh sangat indah berkilauan!",
+        options = listOf(
+            "Wah, langit berbintang malam ini sungguh sangat indah berkilauan!",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Wah, langit berbintang malam ini sungguh sangat indah berkilauan!",
+        audioToSpeak = "哇今晚的星空真是太璀璨迷人了。"
+    ),
+    Exercise(
+        id = "u271_s7_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "秋天 公园 里 举办 了 盛大的 菊花 展览",
+        targetPinyin = "Qiūtiān gōngyuán lǐ jǔbàn le shèngdàde júhuā zhǎnlǎn",
+        targetTranslation = "Di musim gugur taman mengadakan pameran bunga krisan yang meriah.",
+        sentenceWithBlank = "Di musim gugur taman mengadakan pameran bunga krisan yang meriah. (arti 菊花 = ________)",
+        options = listOf("bunga krisan", "poin utama", "unsur penting", "menimbang"),
+        correctAnswer = "bunga krisan",
+        audioToSpeak = "秋天公园里举办了盛大的菊花展览。"
+    ),
+    Exercise(
+        id = "u271_s7_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Di musim gugur taman mengadakan pameran bunga krisan yang meriah.",
+        targetHanzi = "秋天 公园 里 举办 了 盛大的 菊花 展览",
+        targetPinyin = "Qiūtiān gōngyuán lǐ jǔbàn le shèngdàde júhuā zhǎnlǎn",
+        wordChips = listOf("秋天:Qiūtiān", "公园:gōngyuán", "里:lǐ", "举办:jǔbàn", "了:le", "盛大的:shèngdàde", "菊花:júhuā", "展览:zhǎnlǎn"),
+        correctAnswer = "秋天,公园,里,举办,了,盛大的,菊花,展览",
+        illustrationRes = 0,
+        audioToSpeak = "秋天公园里举办了盛大的菊花展览。"
+    ),
+    Exercise(
+        id = "u271_s7_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Wah, langit berbintang malam ini sungguh sangat indah berkilauan!",
+        targetHanzi = "哇今晚 的 星空 真是 太 璀璨 迷人 了",
+        targetPinyin = "Wājīnwǎn de xīngkōng zhēnshì tài cuǐcàn mírén le",
+        wordChips = listOf("哇今晚:Wājīnwǎn", "的:de", "星空:xīngkōng", "真是:zhēnshì", "太:tài", "璀璨:cuǐcàn", "迷人:mírén", "了:le"),
+        correctAnswer = "哇今晚,的,星空,真是,太,璀璨,迷人,了",
+        audioToSpeak = "哇今晚的星空真是太璀璨迷人了。"
+    )
+)
+
+val bab271Stage7Part2Exercises = listOf(
+    Exercise(
+        id = "u271_s7_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "菊花",
+        targetPinyin = "júhuā",
+        targetTranslation = "bunga krisan",
+        correctAnswer = "bunga krisan",
+        audioToSpeak = "菊花",
+        pictureOptions = listOf(
+            PictureOption("u271_s7_p2_p1_1", "bunga krisan", "", R.drawable.art_edu_study, true),
+            PictureOption("u271_s7_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u271_s7_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u271_s7_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u271_s7_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "哇",
+        targetPinyin = "wā",
+        targetTranslation = "wah / wow",
+        correctAnswer = "wah / wow",
+        audioToSpeak = "哇",
+        pictureOptions = listOf(
+            PictureOption("u271_s7_p2_p2_1", "wah / wow", "", R.drawable.art_tour_travel, true),
+            PictureOption("u271_s7_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u271_s7_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u271_s7_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u271_s7_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u271_s7_p2_q3_1", "菊花", "júhuā", "bunga krisan"),
+            MatchPairItem("u271_s7_p2_q3_2", "哇", "wā", "wah / wow"),
+            MatchPairItem("u271_s7_p2_q3_3", "要点", "yàodiǎn", "poin utama"),
+            MatchPairItem("u271_s7_p2_q3_4", "要素", "yàosù", "unsur penting / faktor")
+        )
+    ),
+    Exercise(
+        id = "u271_s7_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "bunga krisan",
+        sentenceWithBlank = "菊花 (________)",
+        targetHanzi = "菊花",
+        targetPinyin = "júhuā",
+        correctAnswer = "juhua",
+        keyboardKeys = listOf("j", "u", "h", "a", "e", "i", "o", "b", "d", "g", "l", "m"),
+        audioToSpeak = "菊花"
+    ),
+    Exercise(
+        id = "u271_s7_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "wah / wow",
+        sentenceWithBlank = "哇 (________)",
+        targetHanzi = "哇",
+        targetPinyin = "wā",
+        correctAnswer = "wa",
+        keyboardKeys = listOf("w", "a", "e", "i", "o", "u", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "哇"
+    ),
+    Exercise(
+        id = "u271_s7_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "下午 办公 累了 泡 一杯 菊花茶 非常 舒服",
+        targetPinyin = "Xiàwǔ bàngōng lèile pào yìbēi júhuāchá fēicháng shūfu",
+        targetTranslation = "Sore hari lelah bekerja, menyeduh secangkir teh krisan sangat nyaman.",
+        options = listOf(
+            "Sore hari lelah bekerja, menyeduh secangkir teh krisan sangat nyaman.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Sore hari lelah bekerja, menyeduh secangkir teh krisan sangat nyaman.",
+        audioToSpeak = "下午办公累了泡一杯菊花茶非常舒服。"
+    ),
+    Exercise(
+        id = "u271_s7_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "哇 这家 面包店 的 芝士 蛋糕 太香 了",
+        targetPinyin = "Wā zhèjiā miànbāodiàn de zhīshì dàngāo tàixiāng le",
+        targetTranslation = "Wow, kue keju di toko roti ini harum sekali!",
+        options = listOf(
+            "Wow, kue keju di toko roti ini harum sekali!",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Wow, kue keju di toko roti ini harum sekali!",
+        audioToSpeak = "哇这家面包店的芝士蛋糕太香了。"
+    ),
+    Exercise(
+        id = "u271_s7_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "下午 办公 累了 泡 一杯 菊花茶 非常 舒服",
+        targetPinyin = "Xiàwǔ bàngōng lèile pào yìbēi júhuāchá fēicháng shūfu",
+        targetTranslation = "Sore hari lelah bekerja, menyeduh secangkir teh krisan sangat nyaman.",
+        sentenceWithBlank = "Sore hari lelah bekerja, menyeduh secangkir teh krisan sangat nyaman. (arti 菊花 = ________)",
+        options = listOf("bunga krisan", "poin utama", "unsur penting", "menimbang"),
+        correctAnswer = "bunga krisan",
+        audioToSpeak = "下午办公累了泡一杯菊花茶非常舒服。"
+    ),
+    Exercise(
+        id = "u271_s7_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Sore hari lelah bekerja, menyeduh secangkir teh krisan sangat nyaman.",
+        targetHanzi = "下午 办公 累了 泡 一杯 菊花茶 非常 舒服",
+        targetPinyin = "Xiàwǔ bàngōng lèile pào yìbēi júhuāchá fēicháng shūfu",
+        wordChips = listOf("下午:Xiàwǔ", "办公:bàngōng", "累了:lèile", "泡:pào", "一杯:yìbēi", "菊花茶:júhuāchá", "非常:fēicháng", "舒服:shūfu"),
+        correctAnswer = "下午,办公,累了,泡,一杯,菊花茶,非常,舒服",
+        illustrationRes = 0,
+        audioToSpeak = "下午办公累了泡一杯菊花茶非常舒服。"
+    ),
+    Exercise(
+        id = "u271_s7_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Wow, kue keju di toko roti ini harum sekali!",
+        targetHanzi = "哇 这家 面包店 的 芝士 蛋糕 太香 了",
+        targetPinyin = "Wā zhèjiā miànbāodiàn de zhīshì dàngāo tàixiāng le",
+        wordChips = listOf("哇:Wā", "这家:zhèjiā", "面包店:miànbāodiàn", "的:de", "芝士:zhīshì", "蛋糕:dàngāo", "太香:tàixiāng", "了:le"),
+        correctAnswer = "哇,这家,面包店,的,芝士,蛋糕,太香,了",
+        audioToSpeak = "哇这家面包店的芝士蛋糕太香了。"
+    )
+)

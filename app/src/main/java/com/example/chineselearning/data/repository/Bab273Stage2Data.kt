@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 273 - Stage 2: Beribu-ribu, Setiap Rumah & Sama Persis
+ * Kosakata: 成千上万 (chéngqiānshàngwàn), 家家户户 (jiājiāhùhù), 一模一样 (yīmúyīyàng)
+ */
+
+val bab273Stage2Part1Exercises = listOf(
+    Exercise(
+        id = "u273_s2_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "成千上万",
+        targetPinyin = "chéngqiānshàngwàn",
+        targetTranslation = "beribu-ribu / sangat banyak",
+        correctAnswer = "beribu-ribu / sangat banyak",
+        audioToSpeak = "成千上万",
+        pictureOptions = listOf(
+            PictureOption("u273_s2_p1_p1_1", "beribu-ribu / sangat banyak", "", R.drawable.art_fam_grandmother, true),
+            PictureOption("u273_s2_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u273_s2_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u273_s2_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u273_s2_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "家家户户",
+        targetPinyin = "jiājiāhùhù",
+        targetTranslation = "setiap rumah tangga",
+        correctAnswer = "setiap rumah tangga",
+        audioToSpeak = "家家户户",
+        pictureOptions = listOf(
+            PictureOption("u273_s2_p1_p2_1", "setiap rumah tangga", "", R.drawable.art_fam_home, true),
+            PictureOption("u273_s2_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u273_s2_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u273_s2_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u273_s2_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u273_s2_p1_q3_1", "成千上万", "chéngqiānshàngwàn", "beribu-ribu / sangat banyak"),
+            MatchPairItem("u273_s2_p1_q3_2", "家家户户", "jiājiāhùhù", "setiap rumah tangga"),
+            MatchPairItem("u273_s2_p1_q3_3", "成语", "chéngyǔ", "idiom / peribahasa empat aksara"),
+            MatchPairItem("u273_s2_p1_q3_4", "一帆风顺", "yīfānfēngshùn", "lancar jaya tanpa hambatan")
+        )
+    ),
+    Exercise(
+        id = "u273_s2_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "beribu-ribu / sangat banyak",
+        sentenceWithBlank = "成千上万 (________)",
+        targetHanzi = "成千上万",
+        targetPinyin = "chéngqiānshàngwàn",
+        correctAnswer = "chengqianshangwan",
+        keyboardKeys = listOf("c", "h", "e", "n", "g", "q", "i", "a", "s", "w", "o", "u"),
+        audioToSpeak = "成千上万"
+    ),
+    Exercise(
+        id = "u273_s2_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "setiap rumah tangga",
+        sentenceWithBlank = "家家户户 (________)",
+        targetHanzi = "家家户户",
+        targetPinyin = "jiājiāhùhù",
+        correctAnswer = "jiajiahuhu",
+        keyboardKeys = listOf("j", "i", "a", "h", "u", "e", "o", "b", "d", "g", "l", "m"),
+        audioToSpeak = "家家户户"
+    ),
+    Exercise(
+        id = "u273_s2_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "每年 春天 成千上万 的 游客 来 杭州 赏花",
+        targetPinyin = "Měinián chūntiān chéngqiānshàngwàn de yóukè lái Hángzhōu shǎnghuā",
+        targetTranslation = "Setiap musim semi beribu-ribu wisatawan datang ke Hangzhou menikmati bunga.",
+        options = listOf(
+            "Setiap musim semi beribu-ribu wisatawan datang ke Hangzhou menikmati bunga.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Setiap musim semi beribu-ribu wisatawan datang ke Hangzhou menikmati bunga.",
+        audioToSpeak = "每年春天成千上万的游客来杭州赏花。"
+    ),
+    Exercise(
+        id = "u273_s2_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "春节前 家家户户 都 忙着 贴 春联 挂 灯笼",
+        targetPinyin = "Chūnjiéqián jiājiāhùhù dōu mángzhe tiē chūnlián guà dēnglong",
+        targetTranslation = "Menjelang Imlek setiap rumah tangga sibuk menempel sajak dan lampion.",
+        options = listOf(
+            "Menjelang Imlek setiap rumah tangga sibuk menempel sajak dan lampion.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Menjelang Imlek setiap rumah tangga sibuk menempel sajak dan lampion.",
+        audioToSpeak = "春节前家家户户都忙着贴春联挂灯笼。"
+    ),
+    Exercise(
+        id = "u273_s2_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "每年 春天 成千上万 的 游客 来 杭州 赏花",
+        targetPinyin = "Měinián chūntiān chéngqiānshàngwàn de yóukè lái Hángzhōu shǎnghuā",
+        targetTranslation = "Setiap musim semi beribu-ribu wisatawan datang ke Hangzhou menikmati bunga.",
+        sentenceWithBlank = "Setiap musim semi beribu-ribu wisatawan datang ke Hangzhou menikmati bunga. (arti 成千上万 = ________)",
+        options = listOf("beribu-ribu", "idiom", "lancar jaya tanpa hambatan", "serba bisa"),
+        correctAnswer = "beribu-ribu",
+        audioToSpeak = "每年春天成千上万的游客来杭州赏花。"
+    ),
+    Exercise(
+        id = "u273_s2_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Setiap musim semi beribu-ribu wisatawan datang ke Hangzhou menikmati bunga.",
+        targetHanzi = "每年 春天 成千上万 的 游客 来 杭州 赏花",
+        targetPinyin = "Měinián chūntiān chéngqiānshàngwàn de yóukè lái Hángzhōu shǎnghuā",
+        wordChips = listOf("每年:Měinián", "春天:chūntiān", "成千上万:chéngqiānshàngwàn", "的:de", "游客:yóukè", "来:lái", "杭州:Hángzhōu", "赏花:shǎnghuā"),
+        correctAnswer = "每年,春天,成千上万,的,游客,来,杭州,赏花",
+        illustrationRes = 0,
+        audioToSpeak = "每年春天成千上万的游客来杭州赏花。"
+    ),
+    Exercise(
+        id = "u273_s2_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Menjelang Imlek setiap rumah tangga sibuk menempel sajak dan lampion.",
+        targetHanzi = "春节前 家家户户 都 忙着 贴 春联 挂 灯笼",
+        targetPinyin = "Chūnjiéqián jiājiāhùhù dōu mángzhe tiē chūnlián guà dēnglong",
+        wordChips = listOf("春节前:Chūnjiéqián", "家家户户:jiājiāhùhù", "都:dōu", "忙着:mángzhe", "贴:tiē", "春联:chūnlián", "挂:guà", "灯笼:dēnglong"),
+        correctAnswer = "春节前,家家户户,都,忙着,贴,春联,挂,灯笼",
+        audioToSpeak = "春节前家家户户都忙着贴春联挂灯笼。"
+    )
+)
+
+val bab273Stage2Part2Exercises = listOf(
+    Exercise(
+        id = "u273_s2_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "家家户户",
+        targetPinyin = "jiājiāhùhù",
+        targetTranslation = "setiap rumah tangga",
+        correctAnswer = "setiap rumah tangga",
+        audioToSpeak = "家家户户",
+        pictureOptions = listOf(
+            PictureOption("u273_s2_p2_p1_1", "setiap rumah tangga", "", R.drawable.art_fam_home, true),
+            PictureOption("u273_s2_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u273_s2_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u273_s2_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u273_s2_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "一模一样",
+        targetPinyin = "yīmúyīyàng",
+        targetTranslation = "sama persis / identik",
+        correctAnswer = "sama persis / identik",
+        audioToSpeak = "一模一样",
+        pictureOptions = listOf(
+            PictureOption("u273_s2_p2_p2_1", "sama persis / identik", "", R.drawable.art_edu_study, true),
+            PictureOption("u273_s2_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u273_s2_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u273_s2_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u273_s2_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u273_s2_p2_q3_1", "家家户户", "jiājiāhùhù", "setiap rumah tangga"),
+            MatchPairItem("u273_s2_p2_q3_2", "一模一样", "yīmúyīyàng", "sama persis / identik"),
+            MatchPairItem("u273_s2_p2_q3_3", "成语", "chéngyǔ", "idiom / peribahasa empat aksara"),
+            MatchPairItem("u273_s2_p2_q3_4", "一帆风顺", "yīfānfēngshùn", "lancar jaya tanpa hambatan")
+        )
+    ),
+    Exercise(
+        id = "u273_s2_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "setiap rumah tangga",
+        sentenceWithBlank = "家家户户 (________)",
+        targetHanzi = "家家户户",
+        targetPinyin = "jiājiāhùhù",
+        correctAnswer = "jiajiahuhu",
+        keyboardKeys = listOf("j", "i", "a", "h", "u", "e", "o", "b", "d", "g", "l", "m"),
+        audioToSpeak = "家家户户"
+    ),
+    Exercise(
+        id = "u273_s2_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "sama persis / identik",
+        sentenceWithBlank = "一模一样 (________)",
+        targetHanzi = "一模一样",
+        targetPinyin = "yīmúyīyàng",
+        correctAnswer = "yimuyiyang",
+        keyboardKeys = listOf("y", "i", "m", "u", "a", "n", "g", "e", "o", "b", "d", "h"),
+        audioToSpeak = "一模一样"
+    ),
+    Exercise(
+        id = "u273_s2_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这对 双胞胎 姐妹 长得 几乎 一模一样",
+        targetPinyin = "Zhèduì shuāngbāotāi jiěmèi zhǎngde jīhū yīmúyīyàng",
+        targetTranslation = "Pasangan saudari kembar ini wajahnya hampir sama persis.",
+        options = listOf(
+            "Pasangan saudari kembar ini wajahnya hampir sama persis.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Pasangan saudari kembar ini wajahnya hampir sama persis.",
+        audioToSpeak = "这对双胞胎姐妹长得几乎一模一样。"
+    ),
+    Exercise(
+        id = "u273_s2_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我 和 朋友 居然 买了 一模一样 的 运动鞋",
+        targetPinyin = "Wǒ hé péngyou jūrán mǎile yīmúyīyàng de yùndòngxié",
+        targetTranslation = "Saya dan teman ternyata membeli sepatu olahraga yang sama persis.",
+        options = listOf(
+            "Saya dan teman ternyata membeli sepatu olahraga yang sama persis.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saya dan teman ternyata membeli sepatu olahraga yang sama persis.",
+        audioToSpeak = "我和朋友居然买了一模一样的运动鞋。"
+    ),
+    Exercise(
+        id = "u273_s2_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "这对 双胞胎 姐妹 长得 几乎 一模一样",
+        targetPinyin = "Zhèduì shuāngbāotāi jiěmèi zhǎngde jīhū yīmúyīyàng",
+        targetTranslation = "Pasangan saudari kembar ini wajahnya hampir sama persis.",
+        sentenceWithBlank = "Pasangan saudari kembar ini wajahnya hampir sama persis. (arti 家家户户 = ________)",
+        options = listOf("setiap rumah tangga", "idiom", "lancar jaya tanpa hambatan", "serba bisa"),
+        correctAnswer = "setiap rumah tangga",
+        audioToSpeak = "这对双胞胎姐妹长得几乎一模一样。"
+    ),
+    Exercise(
+        id = "u273_s2_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Pasangan saudari kembar ini wajahnya hampir sama persis.",
+        targetHanzi = "这对 双胞胎 姐妹 长得 几乎 一模一样",
+        targetPinyin = "Zhèduì shuāngbāotāi jiěmèi zhǎngde jīhū yīmúyīyàng",
+        wordChips = listOf("这对:Zhèduì", "双胞胎:shuāngbāotāi", "姐妹:jiěmèi", "长得:zhǎngde", "几乎:jīhū", "一模一样:yīmúyīyàng"),
+        correctAnswer = "这对,双胞胎,姐妹,长得,几乎,一模一样",
+        illustrationRes = 0,
+        audioToSpeak = "这对双胞胎姐妹长得几乎一模一样。"
+    ),
+    Exercise(
+        id = "u273_s2_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Saya dan teman ternyata membeli sepatu olahraga yang sama persis.",
+        targetHanzi = "我 和 朋友 居然 买了 一模一样 的 运动鞋",
+        targetPinyin = "Wǒ hé péngyou jūrán mǎile yīmúyīyàng de yùndòngxié",
+        wordChips = listOf("我:Wǒ", "和:hé", "朋友:péngyou", "居然:jūrán", "买了:mǎile", "一模一样:yīmúyīyàng", "的:de", "运动鞋:yùndòngxié"),
+        correctAnswer = "我,和,朋友,居然,买了,一模一样,的,运动鞋",
+        audioToSpeak = "我和朋友居然买了一模一样的运动鞋。"
+    )
+)

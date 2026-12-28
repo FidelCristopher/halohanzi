@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 273 - Stage 7: Anak di Bawah Umur & Karbon Dioksida
+ * Kosakata: 未成年人 (wèichéngniánrén), 二氧化碳 (èryǎnghuàtàn)
+ */
+
+val bab273Stage7Part1Exercises = listOf(
+    Exercise(
+        id = "u273_s7_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "未成年人",
+        targetPinyin = "wèichéngniánrén",
+        targetTranslation = "anak di bawah umur",
+        correctAnswer = "anak di bawah umur",
+        audioToSpeak = "未成年人",
+        pictureOptions = listOf(
+            PictureOption("u273_s7_p1_p1_1", "anak di bawah umur", "", R.drawable.art_two_friends, true),
+            PictureOption("u273_s7_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u273_s7_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u273_s7_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u273_s7_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "二氧化碳",
+        targetPinyin = "èryǎnghuàtàn",
+        targetTranslation = "karbon dioksida",
+        correctAnswer = "karbon dioksida",
+        audioToSpeak = "二氧化碳",
+        pictureOptions = listOf(
+            PictureOption("u273_s7_p1_p2_1", "karbon dioksida", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u273_s7_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u273_s7_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u273_s7_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u273_s7_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u273_s7_p1_q3_1", "未成年人", "wèichéngniánrén", "anak di bawah umur"),
+            MatchPairItem("u273_s7_p1_q3_2", "二氧化碳", "èryǎnghuàtàn", "karbon dioksida"),
+            MatchPairItem("u273_s7_p1_q3_3", "成语", "chéngyǔ", "idiom / peribahasa empat aksara"),
+            MatchPairItem("u273_s7_p1_q3_4", "一帆风顺", "yīfānfēngshùn", "lancar jaya tanpa hambatan")
+        )
+    ),
+    Exercise(
+        id = "u273_s7_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "anak di bawah umur",
+        sentenceWithBlank = "未成年人 (________)",
+        targetHanzi = "未成年人",
+        targetPinyin = "wèichéngniánrén",
+        correctAnswer = "weichengnianren",
+        keyboardKeys = listOf("w", "e", "i", "c", "h", "n", "g", "a", "r", "o", "u", "b"),
+        audioToSpeak = "未成年人"
+    ),
+    Exercise(
+        id = "u273_s7_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "karbon dioksida",
+        sentenceWithBlank = "二氧化碳 (________)",
+        targetHanzi = "二氧化碳",
+        targetPinyin = "èryǎnghuàtàn",
+        correctAnswer = "eryanghuatan",
+        keyboardKeys = listOf("e", "r", "y", "a", "n", "g", "h", "u", "t", "i", "o", "b"),
+        audioToSpeak = "二氧化碳"
+    ),
+    Exercise(
+        id = "u273_s7_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "社会 各界 都 应该 共同 保护 未成年人 成长",
+        targetPinyin = "Shèhuì gèjiè dōu yīnggāi gòngtóng bǎohù wèichéngniánrén chéngzhǎng",
+        targetTranslation = "Seluruh lapisan masyarakat harus bersama melindungi tumbuh kembang anak.",
+        options = listOf(
+            "Seluruh lapisan masyarakat harus bersama melindungi tumbuh kembang anak.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Seluruh lapisan masyarakat harus bersama melindungi tumbuh kembang anak.",
+        audioToSpeak = "社会各界都应该共同保护未成年人成长。"
+    ),
+    Exercise(
+        id = "u273_s7_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "绿色 植物 可以 吸收 空气 中的 二氧化碳",
+        targetPinyin = "Lǜsè zhíwù kěyǐ xīshōu kōngqì zhōngde èryǎnghuàtàn",
+        targetTranslation = "Tanaman hijau dapat menyerap karbon dioksida di udara.",
+        options = listOf(
+            "Tanaman hijau dapat menyerap karbon dioksida di udara.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Tanaman hijau dapat menyerap karbon dioksida di udara.",
+        audioToSpeak = "绿色植物可以吸收空气中的二氧化碳。"
+    ),
+    Exercise(
+        id = "u273_s7_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "社会 各界 都 应该 共同 保护 未成年人 成长",
+        targetPinyin = "Shèhuì gèjiè dōu yīnggāi gòngtóng bǎohù wèichéngniánrén chéngzhǎng",
+        targetTranslation = "Seluruh lapisan masyarakat harus bersama melindungi tumbuh kembang anak.",
+        sentenceWithBlank = "Seluruh lapisan masyarakat harus bersama melindungi tumbuh kembang anak. (arti 未成年人 = ________)",
+        options = listOf("anak di bawah umur", "idiom", "lancar jaya tanpa hambatan", "serba bisa"),
+        correctAnswer = "anak di bawah umur",
+        audioToSpeak = "社会各界都应该共同保护未成年人成长。"
+    ),
+    Exercise(
+        id = "u273_s7_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Seluruh lapisan masyarakat harus bersama melindungi tumbuh kembang anak.",
+        targetHanzi = "社会 各界 都 应该 共同 保护 未成年人 成长",
+        targetPinyin = "Shèhuì gèjiè dōu yīnggāi gòngtóng bǎohù wèichéngniánrén chéngzhǎng",
+        wordChips = listOf("社会:Shèhuì", "各界:gèjiè", "都:dōu", "应该:yīnggāi", "共同:gòngtóng", "保护:bǎohù", "未成年人:wèichéngniánrén", "成长:chéngzhǎng"),
+        correctAnswer = "社会,各界,都,应该,共同,保护,未成年人,成长",
+        illustrationRes = 0,
+        audioToSpeak = "社会各界都应该共同保护未成年人成长。"
+    ),
+    Exercise(
+        id = "u273_s7_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Tanaman hijau dapat menyerap karbon dioksida di udara.",
+        targetHanzi = "绿色 植物 可以 吸收 空气 中的 二氧化碳",
+        targetPinyin = "Lǜsè zhíwù kěyǐ xīshōu kōngqì zhōngde èryǎnghuàtàn",
+        wordChips = listOf("绿色:Lǜsè", "植物:zhíwù", "可以:kěyǐ", "吸收:xīshōu", "空气:kōngqì", "中的:zhōngde", "二氧化碳:èryǎnghuàtàn"),
+        correctAnswer = "绿色,植物,可以,吸收,空气,中的,二氧化碳",
+        audioToSpeak = "绿色植物可以吸收空气中的二氧化碳。"
+    )
+)
+
+val bab273Stage7Part2Exercises = listOf(
+    Exercise(
+        id = "u273_s7_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "未成年人",
+        targetPinyin = "wèichéngniánrén",
+        targetTranslation = "anak di bawah umur",
+        correctAnswer = "anak di bawah umur",
+        audioToSpeak = "未成年人",
+        pictureOptions = listOf(
+            PictureOption("u273_s7_p2_p1_1", "anak di bawah umur", "", R.drawable.art_two_friends, true),
+            PictureOption("u273_s7_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u273_s7_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u273_s7_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u273_s7_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "二氧化碳",
+        targetPinyin = "èryǎnghuàtàn",
+        targetTranslation = "karbon dioksida",
+        correctAnswer = "karbon dioksida",
+        audioToSpeak = "二氧化碳",
+        pictureOptions = listOf(
+            PictureOption("u273_s7_p2_p2_1", "karbon dioksida", "", R.drawable.art_edu_study, true),
+            PictureOption("u273_s7_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u273_s7_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u273_s7_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u273_s7_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u273_s7_p2_q3_1", "未成年人", "wèichéngniánrén", "anak di bawah umur"),
+            MatchPairItem("u273_s7_p2_q3_2", "二氧化碳", "èryǎnghuàtàn", "karbon dioksida"),
+            MatchPairItem("u273_s7_p2_q3_3", "成语", "chéngyǔ", "idiom / peribahasa empat aksara"),
+            MatchPairItem("u273_s7_p2_q3_4", "一帆风顺", "yīfānfēngshùn", "lancar jaya tanpa hambatan")
+        )
+    ),
+    Exercise(
+        id = "u273_s7_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "anak di bawah umur",
+        sentenceWithBlank = "未成年人 (________)",
+        targetHanzi = "未成年人",
+        targetPinyin = "wèichéngniánrén",
+        correctAnswer = "weichengnianren",
+        keyboardKeys = listOf("w", "e", "i", "c", "h", "n", "g", "a", "r", "o", "u", "b"),
+        audioToSpeak = "未成年人"
+    ),
+    Exercise(
+        id = "u273_s7_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "karbon dioksida",
+        sentenceWithBlank = "二氧化碳 (________)",
+        targetHanzi = "二氧化碳",
+        targetPinyin = "èryǎnghuàtàn",
+        correctAnswer = "eryanghuatan",
+        keyboardKeys = listOf("e", "r", "y", "a", "n", "g", "h", "u", "t", "i", "o", "b"),
+        audioToSpeak = "二氧化碳"
+    ),
+    Exercise(
+        id = "u273_s7_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "绿色 出行 能 减少 汽车 排放 的 二氧化碳",
+        targetPinyin = "Lǜsè chūxíng néng jiǎnshǎo qìchē páifàng de èryǎnghuàtàn",
+        targetTranslation = "Transportasi ramah lingkungan mengurangi emisi karbon dioksida mobil.",
+        options = listOf(
+            "Transportasi ramah lingkungan mengurangi emisi karbon dioksida mobil.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Transportasi ramah lingkungan mengurangi emisi karbon dioksida mobil.",
+        audioToSpeak = "绿色出行能减少汽车排放的二氧化碳。"
+    ),
+    Exercise(
+        id = "u273_s7_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "家长 要 引导 未成年人 合理 控制 上网 时间",
+        targetPinyin = "Jiāzhǎng yào yǐndǎo wèichéngniánrén hélǐ kòngzhì shàngwǎng shíjiān",
+        targetTranslation = "Orang tua perlu membimbing anak di bawah umur mengatur waktu internet.",
+        options = listOf(
+            "Orang tua perlu membimbing anak di bawah umur mengatur waktu internet.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Orang tua perlu membimbing anak di bawah umur mengatur waktu internet.",
+        audioToSpeak = "家长要引导未成年人合理控制上网时间。"
+    ),
+    Exercise(
+        id = "u273_s7_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "绿色 出行 能 减少 汽车 排放 的 二氧化碳",
+        targetPinyin = "Lǜsè chūxíng néng jiǎnshǎo qìchē páifàng de èryǎnghuàtàn",
+        targetTranslation = "Transportasi ramah lingkungan mengurangi emisi karbon dioksida mobil.",
+        sentenceWithBlank = "Transportasi ramah lingkungan mengurangi emisi karbon dioksida mobil. (arti 未成年人 = ________)",
+        options = listOf("anak di bawah umur", "idiom", "lancar jaya tanpa hambatan", "serba bisa"),
+        correctAnswer = "anak di bawah umur",
+        audioToSpeak = "绿色出行能减少汽车排放的二氧化碳。"
+    ),
+    Exercise(
+        id = "u273_s7_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Transportasi ramah lingkungan mengurangi emisi karbon dioksida mobil.",
+        targetHanzi = "绿色 出行 能 减少 汽车 排放 的 二氧化碳",
+        targetPinyin = "Lǜsè chūxíng néng jiǎnshǎo qìchē páifàng de èryǎnghuàtàn",
+        wordChips = listOf("绿色:Lǜsè", "出行:chūxíng", "能:néng", "减少:jiǎnshǎo", "汽车:qìchē", "排放:páifàng", "的:de", "二氧化碳:èryǎnghuàtàn"),
+        correctAnswer = "绿色,出行,能,减少,汽车,排放,的,二氧化碳",
+        illustrationRes = 0,
+        audioToSpeak = "绿色出行能减少汽车排放的二氧化碳。"
+    ),
+    Exercise(
+        id = "u273_s7_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Orang tua perlu membimbing anak di bawah umur mengatur waktu internet.",
+        targetHanzi = "家长 要 引导 未成年人 合理 控制 上网 时间",
+        targetPinyin = "Jiāzhǎng yào yǐndǎo wèichéngniánrén hélǐ kòngzhì shàngwǎng shíjiān",
+        wordChips = listOf("家长:Jiāzhǎng", "要:yào", "引导:yǐndǎo", "未成年人:wèichéngniánrén", "合理:hélǐ", "控制:kòngzhì", "上网:shàngwǎng", "时间:shíjiān"),
+        correctAnswer = "家长,要,引导,未成年人,合理,控制,上网,时间",
+        audioToSpeak = "家长要引导未成年人合理控制上网时间。"
+    )
+)

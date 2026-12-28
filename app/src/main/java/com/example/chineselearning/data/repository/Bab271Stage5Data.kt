@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 271 - Stage 5: Pesimis, Memperberat & Meraih
+ * Kosakata: 悲观 (bēiguān), 加重 (jiāzhòng), 夺取 (duóqǔ)
+ */
+
+val bab271Stage5Part1Exercises = listOf(
+    Exercise(
+        id = "u271_s5_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "悲观",
+        targetPinyin = "bēiguān",
+        targetTranslation = "pesimis",
+        correctAnswer = "pesimis",
+        audioToSpeak = "悲观",
+        pictureOptions = listOf(
+            PictureOption("u271_s5_p1_p1_1", "pesimis", "", R.drawable.art_food_noodles, true),
+            PictureOption("u271_s5_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u271_s5_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u271_s5_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u271_s5_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "加重",
+        targetPinyin = "jiāzhòng",
+        targetTranslation = "memperberat / makin parah",
+        correctAnswer = "memperberat / makin parah",
+        audioToSpeak = "加重",
+        pictureOptions = listOf(
+            PictureOption("u271_s5_p1_p2_1", "memperberat / makin parah", "", R.drawable.art_edu_study, true),
+            PictureOption("u271_s5_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u271_s5_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u271_s5_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u271_s5_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u271_s5_p1_q3_1", "悲观", "bēiguān", "pesimis"),
+            MatchPairItem("u271_s5_p1_q3_2", "加重", "jiāzhòng", "memperberat / makin parah"),
+            MatchPairItem("u271_s5_p1_q3_3", "要点", "yàodiǎn", "poin utama"),
+            MatchPairItem("u271_s5_p1_q3_4", "要素", "yàosù", "unsur penting / faktor")
+        )
+    ),
+    Exercise(
+        id = "u271_s5_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "pesimis",
+        sentenceWithBlank = "悲观 (________)",
+        targetHanzi = "悲观",
+        targetPinyin = "bēiguān",
+        correctAnswer = "beiguan",
+        keyboardKeys = listOf("b", "e", "i", "g", "u", "a", "n", "o", "d", "h", "j", "l"),
+        audioToSpeak = "悲观"
+    ),
+    Exercise(
+        id = "u271_s5_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "memperberat / makin parah",
+        sentenceWithBlank = "加重 (________)",
+        targetHanzi = "加重",
+        targetPinyin = "jiāzhòng",
+        correctAnswer = "jiazhong",
+        keyboardKeys = listOf("j", "i", "a", "z", "h", "o", "n", "g", "e", "u", "b", "d"),
+        audioToSpeak = "加重"
+    ),
+    Exercise(
+        id = "u271_s5_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "遇到 困难 别太 悲观 办法 总比 困难 多",
+        targetPinyin = "Yùdào kùnnan biétài bēiguān bànfǎ zǒngbǐ kùnnan duō",
+        targetTranslation = "Saat menemui kesulitan jangan terlalu pesimis, selalu ada jalan keluar.",
+        options = listOf(
+            "Saat menemui kesulitan jangan terlalu pesimis, selalu ada jalan keluar.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saat menemui kesulitan jangan terlalu pesimis, selalu ada jalan keluar.",
+        audioToSpeak = "遇到困难别太悲观办法总比困难多。"
+    ),
+    Exercise(
+        id = "u271_s5_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "感冒 了要 多 休息 熬夜 会 加重 病情",
+        targetPinyin = "Gǎnmào leyào duō xiūxi áoyè huì jiāzhòng bìngqíng",
+        targetTranslation = "Kalau sedang flu banyaklah istirahat, begadang akan memperparah sakit.",
+        options = listOf(
+            "Kalau sedang flu banyaklah istirahat, begadang akan memperparah sakit.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Kalau sedang flu banyaklah istirahat, begadang akan memperparah sakit.",
+        audioToSpeak = "感冒了要多休息熬夜会加重病情。"
+    ),
+    Exercise(
+        id = "u271_s5_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "遇到 困难 别太 悲观 办法 总比 困难 多",
+        targetPinyin = "Yùdào kùnnan biétài bēiguān bànfǎ zǒngbǐ kùnnan duō",
+        targetTranslation = "Saat menemui kesulitan jangan terlalu pesimis, selalu ada jalan keluar.",
+        sentenceWithBlank = "Saat menemui kesulitan jangan terlalu pesimis, selalu ada jalan keluar. (arti 悲观 = ________)",
+        options = listOf("pesimis", "poin utama", "unsur penting", "menimbang"),
+        correctAnswer = "pesimis",
+        audioToSpeak = "遇到困难别太悲观办法总比困难多。"
+    ),
+    Exercise(
+        id = "u271_s5_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Saat menemui kesulitan jangan terlalu pesimis, selalu ada jalan keluar.",
+        targetHanzi = "遇到 困难 别太 悲观 办法 总比 困难 多",
+        targetPinyin = "Yùdào kùnnan biétài bēiguān bànfǎ zǒngbǐ kùnnan duō",
+        wordChips = listOf("遇到:Yùdào", "困难:kùnnan", "别太:biétài", "悲观:bēiguān", "办法:bànfǎ", "总比:zǒngbǐ", "困难:kùnnan", "多:duō"),
+        correctAnswer = "遇到,困难,别太,悲观,办法,总比,困难,多",
+        illustrationRes = 0,
+        audioToSpeak = "遇到困难别太悲观办法总比困难多。"
+    ),
+    Exercise(
+        id = "u271_s5_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Kalau sedang flu banyaklah istirahat, begadang akan memperparah sakit.",
+        targetHanzi = "感冒 了要 多 休息 熬夜 会 加重 病情",
+        targetPinyin = "Gǎnmào leyào duō xiūxi áoyè huì jiāzhòng bìngqíng",
+        wordChips = listOf("感冒:Gǎnmào", "了要:leyào", "多:duō", "休息:xiūxi", "熬夜:áoyè", "会:huì", "加重:jiāzhòng", "病情:bìngqíng"),
+        correctAnswer = "感冒,了要,多,休息,熬夜,会,加重,病情",
+        audioToSpeak = "感冒了要多休息熬夜会加重病情。"
+    )
+)
+
+val bab271Stage5Part2Exercises = listOf(
+    Exercise(
+        id = "u271_s5_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "加重",
+        targetPinyin = "jiāzhòng",
+        targetTranslation = "memperberat / makin parah",
+        correctAnswer = "memperberat / makin parah",
+        audioToSpeak = "加重",
+        pictureOptions = listOf(
+            PictureOption("u271_s5_p2_p1_1", "memperberat / makin parah", "", R.drawable.art_tour_travel, true),
+            PictureOption("u271_s5_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u271_s5_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u271_s5_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u271_s5_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "夺取",
+        targetPinyin = "duóqǔ",
+        targetTranslation = "meraih / merebut",
+        correctAnswer = "meraih / merebut",
+        audioToSpeak = "夺取",
+        pictureOptions = listOf(
+            PictureOption("u271_s5_p2_p2_1", "meraih / merebut", "", R.drawable.art_two_friends, true),
+            PictureOption("u271_s5_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u271_s5_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u271_s5_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u271_s5_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u271_s5_p2_q3_1", "加重", "jiāzhòng", "memperberat / makin parah"),
+            MatchPairItem("u271_s5_p2_q3_2", "夺取", "duóqǔ", "meraih / merebut"),
+            MatchPairItem("u271_s5_p2_q3_3", "要点", "yàodiǎn", "poin utama"),
+            MatchPairItem("u271_s5_p2_q3_4", "要素", "yàosù", "unsur penting / faktor")
+        )
+    ),
+    Exercise(
+        id = "u271_s5_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "memperberat / makin parah",
+        sentenceWithBlank = "加重 (________)",
+        targetHanzi = "加重",
+        targetPinyin = "jiāzhòng",
+        correctAnswer = "jiazhong",
+        keyboardKeys = listOf("j", "i", "a", "z", "h", "o", "n", "g", "e", "u", "b", "d"),
+        audioToSpeak = "加重"
+    ),
+    Exercise(
+        id = "u271_s5_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "meraih / merebut",
+        sentenceWithBlank = "夺取 (________)",
+        targetHanzi = "夺取",
+        targetPinyin = "duóqǔ",
+        correctAnswer = "duoqu",
+        keyboardKeys = listOf("d", "u", "o", "q", "a", "e", "i", "b", "g", "h", "j", "l"),
+        audioToSpeak = "夺取"
+    ),
+    Exercise(
+        id = "u271_s5_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "球队 团结 拼搏 最终 夺取 了 本赛季 冠军",
+        targetPinyin = "Qiúduì tuánjié pīnbó zuìzhōng duóqǔ le běnsàijì guànjūn",
+        targetTranslation = "Tim berjuang kompak dan akhirnya meraih gelar juara musim ini.",
+        options = listOf(
+            "Tim berjuang kompak dan akhirnya meraih gelar juara musim ini.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Tim berjuang kompak dan akhirnya meraih gelar juara musim ini.",
+        audioToSpeak = "球队团结拼搏最终夺取了本赛季冠军。"
+    ),
+    Exercise(
+        id = "u271_s5_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "保持 乐观 心态 不要 为 小事 感到 悲观",
+        targetPinyin = "Bǎochí lèguān xīntài búyào wèi xiǎoshì gǎndào bēiguān",
+        targetTranslation = "Jaga sikap optimis, jangan merasa pesimis karena hal kecil.",
+        options = listOf(
+            "Jaga sikap optimis, jangan merasa pesimis karena hal kecil.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Jaga sikap optimis, jangan merasa pesimis karena hal kecil.",
+        audioToSpeak = "保持乐观心态不要为小事感到悲观。"
+    ),
+    Exercise(
+        id = "u271_s5_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "球队 团结 拼搏 最终 夺取 了 本赛季 冠军",
+        targetPinyin = "Qiúduì tuánjié pīnbó zuìzhōng duóqǔ le běnsàijì guànjūn",
+        targetTranslation = "Tim berjuang kompak dan akhirnya meraih gelar juara musim ini.",
+        sentenceWithBlank = "Tim berjuang kompak dan akhirnya meraih gelar juara musim ini. (arti 加重 = ________)",
+        options = listOf("memperberat", "poin utama", "unsur penting", "menimbang"),
+        correctAnswer = "memperberat",
+        audioToSpeak = "球队团结拼搏最终夺取了本赛季冠军。"
+    ),
+    Exercise(
+        id = "u271_s5_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Tim berjuang kompak dan akhirnya meraih gelar juara musim ini.",
+        targetHanzi = "球队 团结 拼搏 最终 夺取 了 本赛季 冠军",
+        targetPinyin = "Qiúduì tuánjié pīnbó zuìzhōng duóqǔ le běnsàijì guànjūn",
+        wordChips = listOf("球队:Qiúduì", "团结:tuánjié", "拼搏:pīnbó", "最终:zuìzhōng", "夺取:duóqǔ", "了:le", "本赛季:běnsàijì", "冠军:guànjūn"),
+        correctAnswer = "球队,团结,拼搏,最终,夺取,了,本赛季,冠军",
+        illustrationRes = 0,
+        audioToSpeak = "球队团结拼搏最终夺取了本赛季冠军。"
+    ),
+    Exercise(
+        id = "u271_s5_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Jaga sikap optimis, jangan merasa pesimis karena hal kecil.",
+        targetHanzi = "保持 乐观 心态 不要 为 小事 感到 悲观",
+        targetPinyin = "Bǎochí lèguān xīntài búyào wèi xiǎoshì gǎndào bēiguān",
+        wordChips = listOf("保持:Bǎochí", "乐观:lèguān", "心态:xīntài", "不要:búyào", "为:wèi", "小事:xiǎoshì", "感到:gǎndào", "悲观:bēiguān"),
+        correctAnswer = "保持,乐观,心态,不要,为,小事,感到,悲观",
+        audioToSpeak = "保持乐观心态不要为小事感到悲观。"
+    )
+)

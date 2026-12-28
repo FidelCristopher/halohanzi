@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 273 - Stage 6: Menata, Menyeduh/Menuju & Kekurangan
+ * Kosakata: 摆 (bǎi), 冲 (chōng), 短缺 (duǎnquē)
+ */
+
+val bab273Stage6Part1Exercises = listOf(
+    Exercise(
+        id = "u273_s6_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "摆",
+        targetPinyin = "bǎi",
+        targetTranslation = "menata / meletakkan",
+        correctAnswer = "menata / meletakkan",
+        audioToSpeak = "摆",
+        pictureOptions = listOf(
+            PictureOption("u273_s6_p1_p1_1", "menata / meletakkan", "", R.drawable.art_edu_study, true),
+            PictureOption("u273_s6_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u273_s6_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u273_s6_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u273_s6_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "冲",
+        targetPinyin = "chōng",
+        targetTranslation = "menyeduh / menuju",
+        correctAnswer = "menyeduh / menuju",
+        audioToSpeak = "冲",
+        pictureOptions = listOf(
+            PictureOption("u273_s6_p1_p2_1", "menyeduh / menuju", "", R.drawable.art_tour_travel, true),
+            PictureOption("u273_s6_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u273_s6_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u273_s6_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u273_s6_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u273_s6_p1_q3_1", "摆", "bǎi", "menata / meletakkan"),
+            MatchPairItem("u273_s6_p1_q3_2", "冲", "chōng", "menyeduh / menuju"),
+            MatchPairItem("u273_s6_p1_q3_3", "成语", "chéngyǔ", "idiom / peribahasa empat aksara"),
+            MatchPairItem("u273_s6_p1_q3_4", "一帆风顺", "yīfānfēngshùn", "lancar jaya tanpa hambatan")
+        )
+    ),
+    Exercise(
+        id = "u273_s6_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menata / meletakkan",
+        sentenceWithBlank = "摆 (________)",
+        targetHanzi = "摆",
+        targetPinyin = "bǎi",
+        correctAnswer = "bai",
+        keyboardKeys = listOf("b", "a", "i", "e", "o", "u", "d", "g", "h", "j", "l", "m"),
+        audioToSpeak = "摆"
+    ),
+    Exercise(
+        id = "u273_s6_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menyeduh / menuju",
+        sentenceWithBlank = "冲 (________)",
+        targetHanzi = "冲",
+        targetPinyin = "chōng",
+        correctAnswer = "chong",
+        keyboardKeys = listOf("c", "h", "o", "n", "g", "a", "e", "i", "u", "b", "d", "j"),
+        audioToSpeak = "冲"
+    ),
+    Exercise(
+        id = "u273_s6_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "客厅 茶几 上 摆 着 一盆 新鲜的 向日葵",
+        targetPinyin = "Kètīng chájī shàng bǎi zhe yìpén xīnxiānde xiàngrìkuí",
+        targetTranslation = "Di atas meja tamu diletakkan sepot bunga matahari segar.",
+        options = listOf(
+            "Di atas meja tamu diletakkan sepot bunga matahari segar.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Di atas meja tamu diletakkan sepot bunga matahari segar.",
+        audioToSpeak = "客厅茶几上摆着一盆新鲜的向日葵。"
+    ),
+    Exercise(
+        id = "u273_s6_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "早上 我 习惯 冲 一杯 黑咖啡 提提神",
+        targetPinyin = "Zǎoshang wǒ xíguàn chōng yìbēi hēikāfēi títíshén",
+        targetTranslation = "Pagi hari saya terbiasa menyeduh secangkir kopi hitam biar segar.",
+        options = listOf(
+            "Pagi hari saya terbiasa menyeduh secangkir kopi hitam biar segar.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Pagi hari saya terbiasa menyeduh secangkir kopi hitam biar segar.",
+        audioToSpeak = "早上我习惯冲一杯黑咖啡提提神。"
+    ),
+    Exercise(
+        id = "u273_s6_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "客厅 茶几 上 摆 着 一盆 新鲜的 向日葵",
+        targetPinyin = "Kètīng chájī shàng bǎi zhe yìpén xīnxiānde xiàngrìkuí",
+        targetTranslation = "Di atas meja tamu diletakkan sepot bunga matahari segar.",
+        sentenceWithBlank = "Di atas meja tamu diletakkan sepot bunga matahari segar. (arti 摆 = ________)",
+        options = listOf("menata", "idiom", "lancar jaya tanpa hambatan", "serba bisa"),
+        correctAnswer = "menata",
+        audioToSpeak = "客厅茶几上摆着一盆新鲜的向日葵。"
+    ),
+    Exercise(
+        id = "u273_s6_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Di atas meja tamu diletakkan sepot bunga matahari segar.",
+        targetHanzi = "客厅 茶几 上 摆 着 一盆 新鲜的 向日葵",
+        targetPinyin = "Kètīng chájī shàng bǎi zhe yìpén xīnxiānde xiàngrìkuí",
+        wordChips = listOf("客厅:Kètīng", "茶几:chájī", "上:shàng", "摆:bǎi", "着:zhe", "一盆:yìpén", "新鲜的:xīnxiānde", "向日葵:xiàngrìkuí"),
+        correctAnswer = "客厅,茶几,上,摆,着,一盆,新鲜的,向日葵",
+        illustrationRes = 0,
+        audioToSpeak = "客厅茶几上摆着一盆新鲜的向日葵。"
+    ),
+    Exercise(
+        id = "u273_s6_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Pagi hari saya terbiasa menyeduh secangkir kopi hitam biar segar.",
+        targetHanzi = "早上 我 习惯 冲 一杯 黑咖啡 提提神",
+        targetPinyin = "Zǎoshang wǒ xíguàn chōng yìbēi hēikāfēi títíshén",
+        wordChips = listOf("早上:Zǎoshang", "我:wǒ", "习惯:xíguàn", "冲:chōng", "一杯:yìbēi", "黑咖啡:hēikāfēi", "提提神:títíshén"),
+        correctAnswer = "早上,我,习惯,冲,一杯,黑咖啡,提提神",
+        audioToSpeak = "早上我习惯冲一杯黑咖啡提提神。"
+    )
+)
+
+val bab273Stage6Part2Exercises = listOf(
+    Exercise(
+        id = "u273_s6_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "冲",
+        targetPinyin = "chōng",
+        targetTranslation = "menyeduh / menuju",
+        correctAnswer = "menyeduh / menuju",
+        audioToSpeak = "冲",
+        pictureOptions = listOf(
+            PictureOption("u273_s6_p2_p1_1", "menyeduh / menuju", "", R.drawable.art_two_friends, true),
+            PictureOption("u273_s6_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u273_s6_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u273_s6_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u273_s6_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "短缺",
+        targetPinyin = "duǎnquē",
+        targetTranslation = "kekurangan pasokan",
+        correctAnswer = "kekurangan pasokan",
+        audioToSpeak = "短缺",
+        pictureOptions = listOf(
+            PictureOption("u273_s6_p2_p2_1", "kekurangan pasokan", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u273_s6_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u273_s6_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u273_s6_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u273_s6_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u273_s6_p2_q3_1", "冲", "chōng", "menyeduh / menuju"),
+            MatchPairItem("u273_s6_p2_q3_2", "短缺", "duǎnquē", "kekurangan pasokan"),
+            MatchPairItem("u273_s6_p2_q3_3", "成语", "chéngyǔ", "idiom / peribahasa empat aksara"),
+            MatchPairItem("u273_s6_p2_q3_4", "一帆风顺", "yīfānfēngshùn", "lancar jaya tanpa hambatan")
+        )
+    ),
+    Exercise(
+        id = "u273_s6_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menyeduh / menuju",
+        sentenceWithBlank = "冲 (________)",
+        targetHanzi = "冲",
+        targetPinyin = "chōng",
+        correctAnswer = "chong",
+        keyboardKeys = listOf("c", "h", "o", "n", "g", "a", "e", "i", "u", "b", "d", "j"),
+        audioToSpeak = "冲"
+    ),
+    Exercise(
+        id = "u273_s6_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "kekurangan pasokan",
+        sentenceWithBlank = "短缺 (________)",
+        targetHanzi = "短缺",
+        targetPinyin = "duǎnquē",
+        correctAnswer = "duanque",
+        keyboardKeys = listOf("d", "u", "a", "n", "q", "e", "i", "o", "b", "g", "h", "j"),
+        audioToSpeak = "短缺"
+    ),
+    Exercise(
+        id = "u273_s6_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "节约 用水 可以 有效 缓解 水资源 短缺 问题",
+        targetPinyin = "Jiéyuē yòngshuǐ kěyǐ yǒuxiào huǎnjiě shuǐzīyuán duǎnquē wèntí",
+        targetTranslation = "Menghemat air efektif membantu mengatasi kekurangan sumber air.",
+        options = listOf(
+            "Menghemat air efektif membantu mengatasi kekurangan sumber air.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Menghemat air efektif membantu mengatasi kekurangan sumber air.",
+        audioToSpeak = "节约用水可以有效缓解水资源短缺问题。"
+    ),
+    Exercise(
+        id = "u273_s6_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "快 开饭 了请 帮我 把 碗筷 摆 好",
+        targetPinyin = "Kuài kāifàn leqǐng bāngwǒ bǎ wǎnkuài bǎi hǎo",
+        targetTranslation = "Sebentar lagi makan, tolong bantu tata mangkuk dan sumpit.",
+        options = listOf(
+            "Sebentar lagi makan, tolong bantu tata mangkuk dan sumpit.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Sebentar lagi makan, tolong bantu tata mangkuk dan sumpit.",
+        audioToSpeak = "快开饭了请帮我把碗筷摆好。"
+    ),
+    Exercise(
+        id = "u273_s6_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "节约 用水 可以 有效 缓解 水资源 短缺 问题",
+        targetPinyin = "Jiéyuē yòngshuǐ kěyǐ yǒuxiào huǎnjiě shuǐzīyuán duǎnquē wèntí",
+        targetTranslation = "Menghemat air efektif membantu mengatasi kekurangan sumber air.",
+        sentenceWithBlank = "Menghemat air efektif membantu mengatasi kekurangan sumber air. (arti 冲 = ________)",
+        options = listOf("menyeduh", "idiom", "lancar jaya tanpa hambatan", "serba bisa"),
+        correctAnswer = "menyeduh",
+        audioToSpeak = "节约用水可以有效缓解水资源短缺问题。"
+    ),
+    Exercise(
+        id = "u273_s6_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Menghemat air efektif membantu mengatasi kekurangan sumber air.",
+        targetHanzi = "节约 用水 可以 有效 缓解 水资源 短缺 问题",
+        targetPinyin = "Jiéyuē yòngshuǐ kěyǐ yǒuxiào huǎnjiě shuǐzīyuán duǎnquē wèntí",
+        wordChips = listOf("节约:Jiéyuē", "用水:yòngshuǐ", "可以:kěyǐ", "有效:yǒuxiào", "缓解:huǎnjiě", "水资源:shuǐzīyuán", "短缺:duǎnquē", "问题:wèntí"),
+        correctAnswer = "节约,用水,可以,有效,缓解,水资源,短缺,问题",
+        illustrationRes = 0,
+        audioToSpeak = "节约用水可以有效缓解水资源短缺问题。"
+    ),
+    Exercise(
+        id = "u273_s6_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Sebentar lagi makan, tolong bantu tata mangkuk dan sumpit.",
+        targetHanzi = "快 开饭 了请 帮我 把 碗筷 摆 好",
+        targetPinyin = "Kuài kāifàn leqǐng bāngwǒ bǎ wǎnkuài bǎi hǎo",
+        wordChips = listOf("快:Kuài", "开饭:kāifàn", "了请:leqǐng", "帮我:bāngwǒ", "把:bǎ", "碗筷:wǎnkuài", "摆:bǎi", "好:hǎo"),
+        correctAnswer = "快,开饭,了请,帮我,把,碗筷,摆,好",
+        audioToSpeak = "快开饭了请帮我把碗筷摆好。"
+    )
+)
