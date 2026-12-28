@@ -168,7 +168,7 @@ val bab126Stage3Part2Exercises = listOf(
         correctAnswer = "menundukkan kepala",
         audioToSpeak = "低头",
         pictureOptions = listOf(
-            PictureOption("u126_s3_p2_opt2_1", "menundukkan kepala", "", R.drawable.art_digi_camera, true),
+            PictureOption("u126_s3_p2_opt2_1", "menundukkan kepala", "", R.drawable.art_pos_down, true),
             PictureOption("u126_s3_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u126_s3_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u126_s3_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)

@@ -17,7 +17,7 @@ val bab155Stage3Part1Exercises = listOf(
         correctAnswer = "Mengalami / pengalaman",
         audioToSpeak = "体验",
         pictureOptions = listOf(
-            PictureOption("u155_s3_p1_opt1_1", "Mengalami / pengalaman", "", R.drawable.art_sport_soccer, true),
+            PictureOption("u155_s3_p1_opt1_1", "Mengalami / pengalaman", "", R.drawable.art_med_healthy, true),
             PictureOption("u155_s3_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u155_s3_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u155_s3_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

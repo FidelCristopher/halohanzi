@@ -17,7 +17,7 @@ val bab72Stage5Part1Exercises = listOf(
         correctAnswer = "Menarik / menyenangkan",
         audioToSpeak = "有趣",
         pictureOptions = listOf(
-            PictureOption("u72_s5_p1_opt1_1", "Menarik / menyenangkan", "", R.drawable.art_digi_camera, true),
+            PictureOption("u72_s5_p1_opt1_1", "Menarik / menyenangkan", "", R.drawable.art_trans_go, true),
             PictureOption("u72_s5_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u72_s5_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u72_s5_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)

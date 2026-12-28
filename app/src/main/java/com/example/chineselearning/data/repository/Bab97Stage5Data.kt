@@ -17,7 +17,7 @@ val bab97Stage5Part1Exercises = listOf(
         correctAnswer = "Biasa / biasanya",
         audioToSpeak = "平常",
         pictureOptions = listOf(
-            PictureOption("u97_s5_p1_opt1_1", "Biasa / biasanya", "", R.drawable.art_edu_school, true),
+            PictureOption("u97_s5_p1_opt1_1", "Biasa / biasanya", "", R.drawable.art_cal_week_cycle, true),
             PictureOption("u97_s5_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u97_s5_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u97_s5_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

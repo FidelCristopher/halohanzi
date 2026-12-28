@@ -34,7 +34,7 @@ val bab73Stage2Part1Exercises = listOf(
         correctAnswer = "Menarik minat",
         audioToSpeak = "吸引",
         pictureOptions = listOf(
-            PictureOption("u73_s2_p1_opt2_1", "Menarik minat", "", R.drawable.art_food_noodles, true),
+            PictureOption("u73_s2_p1_opt2_1", "Menarik minat", "", R.drawable.art_trans_go, true),
             PictureOption("u73_s2_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u73_s2_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u73_s2_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -151,7 +151,7 @@ val bab73Stage2Part2Exercises = listOf(
         correctAnswer = "Menarik minat",
         audioToSpeak = "吸引",
         pictureOptions = listOf(
-            PictureOption("u73_s2_p2_opt1_1", "Menarik minat", "", R.drawable.art_food_noodles, true),
+            PictureOption("u73_s2_p2_opt1_1", "Menarik minat", "", R.drawable.art_trans_go, true),
             PictureOption("u73_s2_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u73_s2_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u73_s2_p2_opt1_4", "mie", "", R.drawable.art_food_cake, false)

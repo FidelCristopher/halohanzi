@@ -34,7 +34,7 @@ val bab108Stage8Part1Exercises = listOf(
         correctAnswer = "Menyebarluaskan / meluas",
         audioToSpeak = "普及",
         pictureOptions = listOf(
-            PictureOption("u108_s8_p1_opt2_1", "Menyebarluaskan / meluas", "", R.drawable.art_edu_study, true),
+            PictureOption("u108_s8_p1_opt2_1", "Menyebarluaskan / meluas", "", R.drawable.art_work_clipboard, true),
             PictureOption("u108_s8_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u108_s8_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u108_s8_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -150,7 +150,7 @@ val bab108Stage8Part2Exercises = listOf(
         correctAnswer = "Menyebarluaskan / meluas",
         audioToSpeak = "普及",
         pictureOptions = listOf(
-            PictureOption("u108_s8_p2_opt1_1", "Menyebarluaskan / meluas", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u108_s8_p2_opt1_1", "Menyebarluaskan / meluas", "", R.drawable.art_work_clipboard, true),
             PictureOption("u108_s8_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u108_s8_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u108_s8_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)

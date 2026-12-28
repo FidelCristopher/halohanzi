@@ -34,7 +34,7 @@ val bab68Stage4Part1Exercises = listOf(
         correctAnswer = "Mencari data",
         audioToSpeak = "查找",
         pictureOptions = listOf(
-            PictureOption("u68_s4_p1_opt2_1", "Mencari data", "", R.drawable.art_digi_camera, true),
+            PictureOption("u68_s4_p1_opt2_1", "Mencari data", "", R.drawable.art_digi_internet, true),
             PictureOption("u68_s4_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u68_s4_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u68_s4_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -151,7 +151,7 @@ val bab68Stage4Part2Exercises = listOf(
         correctAnswer = "Mencari data",
         audioToSpeak = "查找",
         pictureOptions = listOf(
-            PictureOption("u68_s4_p2_opt1_1", "Mencari data", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u68_s4_p2_opt1_1", "Mencari data", "", R.drawable.art_digi_internet, true),
             PictureOption("u68_s4_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u68_s4_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u68_s4_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)

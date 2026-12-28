@@ -34,7 +34,7 @@ val bab70Stage5Part1Exercises = listOf(
         correctAnswer = "Anggota / member",
         audioToSpeak = "会员",
         pictureOptions = listOf(
-            PictureOption("u70_s5_p1_opt2_1", "Anggota / member", "", R.drawable.art_fam_home, true),
+            PictureOption("u70_s5_p1_opt2_1", "Anggota / member", "", R.drawable.art_work_clipboard, true),
             PictureOption("u70_s5_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u70_s5_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u70_s5_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -151,7 +151,7 @@ val bab70Stage5Part2Exercises = listOf(
         correctAnswer = "Anggota / member",
         audioToSpeak = "会员",
         pictureOptions = listOf(
-            PictureOption("u70_s5_p2_opt1_1", "Anggota / member", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u70_s5_p2_opt1_1", "Anggota / member", "", R.drawable.art_work_clipboard, true),
             PictureOption("u70_s5_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u70_s5_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u70_s5_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

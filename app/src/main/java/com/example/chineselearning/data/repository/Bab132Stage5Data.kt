@@ -168,7 +168,7 @@ val bab132Stage5Part2Exercises = listOf(
         correctAnswer = "mencerminkan, mewujudkan",
         audioToSpeak = "体现",
         pictureOptions = listOf(
-            PictureOption("u132_s5_p2_opt2_1", "mencerminkan, mewujudkan", "", R.drawable.art_sport_soccer, true),
+            PictureOption("u132_s5_p2_opt2_1", "mencerminkan, mewujudkan", "", R.drawable.art_med_healthy, true),
             PictureOption("u132_s5_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u132_s5_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u132_s5_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)

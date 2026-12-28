@@ -17,7 +17,7 @@ val bab134Stage1Part1Exercises = listOf(
         correctAnswer = "tumbuh dewasa",
         audioToSpeak = "成长",
         pictureOptions = listOf(
-            PictureOption("u134_s1_p1_opt1_1", "tumbuh dewasa", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u134_s1_p1_opt1_1", "tumbuh dewasa", "", R.drawable.art_body_height, true),
             PictureOption("u134_s1_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u134_s1_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u134_s1_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)

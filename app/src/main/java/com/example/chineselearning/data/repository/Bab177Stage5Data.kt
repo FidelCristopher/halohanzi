@@ -34,7 +34,7 @@ val bab177Stage5Part1Exercises = listOf(
         correctAnswer = "kelebihan, keunggulan",
         audioToSpeak = "长处",
         pictureOptions = listOf(
-            PictureOption("u177_s5_p1_opt2_1", "kelebihan, keunggulan", "", R.drawable.art_gram_future, true),
+            PictureOption("u177_s5_p1_opt2_1", "kelebihan, keunggulan", "", R.drawable.art_body_height, true),
             PictureOption("u177_s5_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u177_s5_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u177_s5_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -151,7 +151,7 @@ val bab177Stage5Part2Exercises = listOf(
         correctAnswer = "kelebihan, keunggulan",
         audioToSpeak = "长处",
         pictureOptions = listOf(
-            PictureOption("u177_s5_p2_opt1_1", "kelebihan, keunggulan", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u177_s5_p2_opt1_1", "kelebihan, keunggulan", "", R.drawable.art_body_height, true),
             PictureOption("u177_s5_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u177_s5_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u177_s5_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)

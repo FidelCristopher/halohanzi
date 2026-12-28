@@ -168,7 +168,7 @@ val bab61Stage2Part2Exercises = listOf(
         correctAnswer = "Dekan",
         audioToSpeak = "院长",
         pictureOptions = listOf(
-            PictureOption("u61_s2_p2_opt2_1", "Dekan", "", R.drawable.art_edu_school, true),
+            PictureOption("u61_s2_p2_opt2_1", "Dekan", "", R.drawable.art_body_height, true),
             PictureOption("u61_s2_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u61_s2_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u61_s2_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)

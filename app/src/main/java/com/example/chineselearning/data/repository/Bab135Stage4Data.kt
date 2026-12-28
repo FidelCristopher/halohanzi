@@ -168,7 +168,7 @@ val bab135Stage4Part2Exercises = listOf(
         correctAnswer = "spesifik, konkret",
         audioToSpeak = "具体",
         pictureOptions = listOf(
-            PictureOption("u135_s4_p2_opt2_1", "spesifik, konkret", "", R.drawable.art_sport_soccer, true),
+            PictureOption("u135_s4_p2_opt2_1", "spesifik, konkret", "", R.drawable.art_med_healthy, true),
             PictureOption("u135_s4_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u135_s4_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u135_s4_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)

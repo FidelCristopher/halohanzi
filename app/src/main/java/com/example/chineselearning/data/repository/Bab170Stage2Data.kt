@@ -17,7 +17,7 @@ val bab170Stage2Part1Exercises = listOf(
         correctAnswer = "Media",
         audioToSpeak = "媒体",
         pictureOptions = listOf(
-            PictureOption("u170_s2_p1_opt1_1", "Media", "", R.drawable.art_sport_soccer, true),
+            PictureOption("u170_s2_p1_opt1_1", "Media", "", R.drawable.art_med_healthy, true),
             PictureOption("u170_s2_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u170_s2_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u170_s2_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)

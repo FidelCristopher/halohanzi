@@ -34,7 +34,7 @@ val bab134Stage2Part1Exercises = listOf(
         correctAnswer = "anggota",
         audioToSpeak = "成员",
         pictureOptions = listOf(
-            PictureOption("u134_s2_p1_opt2_1", "anggota", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u134_s2_p1_opt2_1", "anggota", "", R.drawable.art_work_clipboard, true),
             PictureOption("u134_s2_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u134_s2_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u134_s2_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -151,7 +151,7 @@ val bab134Stage2Part2Exercises = listOf(
         correctAnswer = "anggota",
         audioToSpeak = "成员",
         pictureOptions = listOf(
-            PictureOption("u134_s2_p2_opt1_1", "anggota", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u134_s2_p2_opt1_1", "anggota", "", R.drawable.art_work_clipboard, true),
             PictureOption("u134_s2_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u134_s2_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u134_s2_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

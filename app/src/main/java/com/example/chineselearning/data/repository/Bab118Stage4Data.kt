@@ -17,7 +17,7 @@ val bab118Stage4Part1Exercises = listOf(
         correctAnswer = "Postur / bentuk tubuh",
         audioToSpeak = "身材",
         pictureOptions = listOf(
-            PictureOption("u118_s4_p1_opt1_1", "Postur / bentuk tubuh", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u118_s4_p1_opt1_1", "Postur / bentuk tubuh", "", R.drawable.art_med_healthy, true),
             PictureOption("u118_s4_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u118_s4_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u118_s4_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

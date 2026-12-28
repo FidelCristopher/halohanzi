@@ -17,7 +17,7 @@ val bab122Stage8Part1Exercises = listOf(
         correctAnswer = "Provinsi",
         audioToSpeak = "省份",
         pictureOptions = listOf(
-            PictureOption("u122_s8_p1_opt1_1", "Provinsi", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u122_s8_p1_opt1_1", "Provinsi", "", R.drawable.art_tour_travel, true),
             PictureOption("u122_s8_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u122_s8_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u122_s8_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)

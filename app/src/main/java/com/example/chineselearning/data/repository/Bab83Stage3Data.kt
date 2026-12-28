@@ -34,7 +34,7 @@ val bab83Stage3Part1Exercises = listOf(
         correctAnswer = "Kawasan wisata",
         audioToSpeak = "景区",
         pictureOptions = listOf(
-            PictureOption("u83_s3_p1_opt2_1", "Kawasan wisata", "", R.drawable.art_nature_flower, true),
+            PictureOption("u83_s3_p1_opt2_1", "Kawasan wisata", "", R.drawable.art_tour_travel, true),
             PictureOption("u83_s3_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u83_s3_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u83_s3_p1_opt2_4", "bunga", "", R.drawable.art_food_tea, false)
@@ -151,7 +151,7 @@ val bab83Stage3Part2Exercises = listOf(
         correctAnswer = "Kawasan wisata",
         audioToSpeak = "景区",
         pictureOptions = listOf(
-            PictureOption("u83_s3_p2_opt1_1", "Kawasan wisata", "", R.drawable.art_nature_flower, true),
+            PictureOption("u83_s3_p2_opt1_1", "Kawasan wisata", "", R.drawable.art_tour_travel, true),
             PictureOption("u83_s3_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u83_s3_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u83_s3_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)

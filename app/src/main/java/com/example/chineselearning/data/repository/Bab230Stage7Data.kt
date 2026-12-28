@@ -17,7 +17,7 @@ val bab230Stage7Part1Exercises = listOf(
         correctAnswer = "di mana-mana",
         audioToSpeak = "遍地",
         pictureOptions = listOf(
-            PictureOption("u230_s7_p1_opt1_1", "di mana-mana", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u230_s7_p1_opt1_1", "di mana-mana", "", R.drawable.art_tour_travel, true),
             PictureOption("u230_s7_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u230_s7_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u230_s7_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -34,7 +34,7 @@ val bab230Stage7Part1Exercises = listOf(
         correctAnswer = "khusus / sengaja demi",
         audioToSpeak = "特地",
         pictureOptions = listOf(
-            PictureOption("u230_s7_p1_opt2_1", "khusus / sengaja demi", "", R.drawable.art_food_noodles, true),
+            PictureOption("u230_s7_p1_opt2_1", "khusus / sengaja demi", "", R.drawable.art_tour_travel, true),
             PictureOption("u230_s7_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u230_s7_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u230_s7_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -150,7 +150,7 @@ val bab230Stage7Part2Exercises = listOf(
         correctAnswer = "khusus / sengaja demi",
         audioToSpeak = "特地",
         pictureOptions = listOf(
-            PictureOption("u230_s7_p2_opt1_1", "khusus / sengaja demi", "", R.drawable.art_food_noodles, true),
+            PictureOption("u230_s7_p2_opt1_1", "khusus / sengaja demi", "", R.drawable.art_tour_travel, true),
             PictureOption("u230_s7_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u230_s7_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u230_s7_p2_opt1_4", "mie", "", R.drawable.art_food_cake, false)

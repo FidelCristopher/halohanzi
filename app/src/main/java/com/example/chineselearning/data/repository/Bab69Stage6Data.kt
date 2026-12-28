@@ -168,7 +168,7 @@ val bab69Stage6Part2Exercises = listOf(
         correctAnswer = "Jus buah",
         audioToSpeak = "果汁",
         pictureOptions = listOf(
-            PictureOption("u69_s6_p2_opt2_1", "Jus buah", "", R.drawable.art_expr_oh_my, true),
+            PictureOption("u69_s6_p2_opt2_1", "Jus buah", "", R.drawable.art_eval_trophy, true),
             PictureOption("u69_s6_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u69_s6_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u69_s6_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)

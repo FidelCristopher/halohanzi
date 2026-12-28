@@ -168,7 +168,7 @@ val bab185Stage3Part2Exercises = listOf(
         correctAnswer = "pendatang baru, orang baru",
         audioToSpeak = "新人",
         pictureOptions = listOf(
-            PictureOption("u185_s3_p2_opt2_1", "pendatang baru, orang baru", "", R.drawable.art_log_question, true),
+            PictureOption("u185_s3_p2_opt2_1", "pendatang baru, orang baru", "", R.drawable.art_digi_internet, true),
             PictureOption("u185_s3_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u185_s3_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u185_s3_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

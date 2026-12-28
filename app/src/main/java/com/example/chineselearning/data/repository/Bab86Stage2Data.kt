@@ -34,7 +34,7 @@ val bab86Stage2Part1Exercises = listOf(
         correctAnswer = "Tubuh / setelan",
         audioToSpeak = "身",
         pictureOptions = listOf(
-            PictureOption("u86_s2_p1_opt2_1", "Tubuh / setelan", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u86_s2_p1_opt2_1", "Tubuh / setelan", "", R.drawable.art_med_healthy, true),
             PictureOption("u86_s2_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u86_s2_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u86_s2_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -151,7 +151,7 @@ val bab86Stage2Part2Exercises = listOf(
         correctAnswer = "Tubuh / setelan",
         audioToSpeak = "身",
         pictureOptions = listOf(
-            PictureOption("u86_s2_p2_opt1_1", "Tubuh / setelan", "", R.drawable.art_digi_camera, true),
+            PictureOption("u86_s2_p2_opt1_1", "Tubuh / setelan", "", R.drawable.art_med_healthy, true),
             PictureOption("u86_s2_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u86_s2_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u86_s2_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

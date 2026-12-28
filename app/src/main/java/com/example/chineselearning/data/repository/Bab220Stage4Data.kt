@@ -17,7 +17,7 @@ val bab220Stage4Part1Exercises = listOf(
         correctAnswer = "menarik",
         audioToSpeak = "引",
         pictureOptions = listOf(
-            PictureOption("u220_s4_p1_opt1_1", "menarik", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u220_s4_p1_opt1_1", "menarik", "", R.drawable.art_trans_go, true),
             PictureOption("u220_s4_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u220_s4_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u220_s4_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

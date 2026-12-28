@@ -34,7 +34,7 @@ val bab130Stage6Part1Exercises = listOf(
         correctAnswer = "identitas",
         audioToSpeak = "身份",
         pictureOptions = listOf(
-            PictureOption("u130_s6_p1_opt2_1", "identitas", "", R.drawable.art_tour_passport, true),
+            PictureOption("u130_s6_p1_opt2_1", "identitas", "", R.drawable.art_med_healthy, true),
             PictureOption("u130_s6_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u130_s6_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u130_s6_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -151,7 +151,7 @@ val bab130Stage6Part2Exercises = listOf(
         correctAnswer = "identitas",
         audioToSpeak = "身份",
         pictureOptions = listOf(
-            PictureOption("u130_s6_p2_opt1_1", "identitas", "", R.drawable.art_tour_passport, true),
+            PictureOption("u130_s6_p2_opt1_1", "identitas", "", R.drawable.art_med_healthy, true),
             PictureOption("u130_s6_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u130_s6_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u130_s6_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

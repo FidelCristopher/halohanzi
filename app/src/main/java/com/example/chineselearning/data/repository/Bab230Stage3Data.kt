@@ -17,7 +17,7 @@ val bab230Stage3Part1Exercises = listOf(
         correctAnswer = "pangkalan / pusat basis",
         audioToSpeak = "基地",
         pictureOptions = listOf(
-            PictureOption("u230_s3_p1_opt1_1", "pangkalan / pusat basis", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u230_s3_p1_opt1_1", "pangkalan / pusat basis", "", R.drawable.art_tour_travel, true),
             PictureOption("u230_s3_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u230_s3_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u230_s3_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -168,7 +168,7 @@ val bab230Stage3Part2Exercises = listOf(
         correctAnswer = "autentik / asli khas",
         audioToSpeak = "地道",
         pictureOptions = listOf(
-            PictureOption("u230_s3_p2_opt2_1", "autentik / asli khas", "", R.drawable.art_trans_train_station, true),
+            PictureOption("u230_s3_p2_opt2_1", "autentik / asli khas", "", R.drawable.art_tour_travel, true),
             PictureOption("u230_s3_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u230_s3_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u230_s3_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)

@@ -34,7 +34,7 @@ val bab171Stage1Part1Exercises = listOf(
         correctAnswer = "Perangkat lunak",
         audioToSpeak = "软件",
         pictureOptions = listOf(
-            PictureOption("u171_s1_p1_opt2_1", "Perangkat lunak", "", R.drawable.art_digi_camera, true),
+            PictureOption("u171_s1_p1_opt2_1", "Perangkat lunak", "", R.drawable.art_digi_internet, true),
             PictureOption("u171_s1_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u171_s1_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u171_s1_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -151,7 +151,7 @@ val bab171Stage1Part2Exercises = listOf(
         correctAnswer = "Perangkat lunak",
         audioToSpeak = "软件",
         pictureOptions = listOf(
-            PictureOption("u171_s1_p2_opt1_1", "Perangkat lunak", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u171_s1_p2_opt1_1", "Perangkat lunak", "", R.drawable.art_digi_internet, true),
             PictureOption("u171_s1_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u171_s1_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u171_s1_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

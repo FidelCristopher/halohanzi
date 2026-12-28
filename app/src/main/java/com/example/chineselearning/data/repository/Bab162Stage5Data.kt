@@ -34,7 +34,7 @@ val bab162Stage5Part1Exercises = listOf(
         correctAnswer = "Jangka panjang",
         audioToSpeak = "长远",
         pictureOptions = listOf(
-            PictureOption("u162_s5_p1_opt2_1", "Jangka panjang", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u162_s5_p1_opt2_1", "Jangka panjang", "", R.drawable.art_body_height, true),
             PictureOption("u162_s5_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u162_s5_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u162_s5_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -151,7 +151,7 @@ val bab162Stage5Part2Exercises = listOf(
         correctAnswer = "Jangka panjang",
         audioToSpeak = "长远",
         pictureOptions = listOf(
-            PictureOption("u162_s5_p2_opt1_1", "Jangka panjang", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u162_s5_p2_opt1_1", "Jangka panjang", "", R.drawable.art_body_height, true),
             PictureOption("u162_s5_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u162_s5_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u162_s5_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

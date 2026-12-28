@@ -34,7 +34,7 @@ val bab98Stage3Part1Exercises = listOf(
         correctAnswer = "Serius / parah",
         audioToSpeak = "严重",
         pictureOptions = listOf(
-            PictureOption("u98_s3_p1_opt2_1", "Serius / parah", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u98_s3_p1_opt2_1", "Serius / parah", "", R.drawable.art_body_height, true),
             PictureOption("u98_s3_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u98_s3_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u98_s3_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -151,7 +151,7 @@ val bab98Stage3Part2Exercises = listOf(
         correctAnswer = "Serius / parah",
         audioToSpeak = "严重",
         pictureOptions = listOf(
-            PictureOption("u98_s3_p2_opt1_1", "Serius / parah", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u98_s3_p2_opt1_1", "Serius / parah", "", R.drawable.art_body_height, true),
             PictureOption("u98_s3_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u98_s3_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u98_s3_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

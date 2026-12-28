@@ -17,7 +17,7 @@ val bab91Stage1Part1Exercises = listOf(
         correctAnswer = "Serial TV / drama TV",
         audioToSpeak = "电视剧",
         pictureOptions = listOf(
-            PictureOption("u91_s1_p1_opt1_1", "Serial TV / drama TV", "", R.drawable.art_weather_sunny, true),
+            PictureOption("u91_s1_p1_opt1_1", "Serial TV / drama TV", "", R.drawable.art_hobby_painting, true),
             PictureOption("u91_s1_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u91_s1_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u91_s1_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

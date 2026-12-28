@@ -34,7 +34,7 @@ val bab113Stage5Part1Exercises = listOf(
         correctAnswer = "Biasanya / umumnya",
         audioToSpeak = "通常",
         pictureOptions = listOf(
-            PictureOption("u113_s5_p1_opt2_1", "Biasanya / umumnya", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u113_s5_p1_opt2_1", "Biasanya / umumnya", "", R.drawable.art_cal_week_cycle, true),
             PictureOption("u113_s5_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u113_s5_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u113_s5_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -150,7 +150,7 @@ val bab113Stage5Part2Exercises = listOf(
         correctAnswer = "Biasanya / umumnya",
         audioToSpeak = "通常",
         pictureOptions = listOf(
-            PictureOption("u113_s5_p2_opt1_1", "Biasanya / umumnya", "", R.drawable.art_digi_camera, true),
+            PictureOption("u113_s5_p2_opt1_1", "Biasanya / umumnya", "", R.drawable.art_cal_week_cycle, true),
             PictureOption("u113_s5_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u113_s5_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u113_s5_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

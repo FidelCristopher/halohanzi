@@ -17,7 +17,7 @@ val bab185Stage2Part1Exercises = listOf(
         correctAnswer = "sepanjang perjalanan",
         audioToSpeak = "一路",
         pictureOptions = listOf(
-            PictureOption("u185_s2_p1_opt1_1", "sepanjang perjalanan", "", R.drawable.art_tour_travel, true),
+            PictureOption("u185_s2_p1_opt1_1", "sepanjang perjalanan", "", R.drawable.art_body_height, true),
             PictureOption("u185_s2_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u185_s2_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u185_s2_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

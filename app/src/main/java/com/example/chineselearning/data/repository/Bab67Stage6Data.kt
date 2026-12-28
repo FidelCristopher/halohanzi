@@ -17,7 +17,7 @@ val bab67Stage6Part1Exercises = listOf(
         correctAnswer = "Memberitahu / pengumuman",
         audioToSpeak = "通知",
         pictureOptions = listOf(
-            PictureOption("u67_s6_p1_opt1_1", "Memberitahu / pengumuman", "", R.drawable.art_etq_gift, true),
+            PictureOption("u67_s6_p1_opt1_1", "Memberitahu / pengumuman", "", R.drawable.art_work_clipboard, true),
             PictureOption("u67_s6_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u67_s6_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u67_s6_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

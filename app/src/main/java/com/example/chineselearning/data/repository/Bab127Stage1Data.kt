@@ -17,7 +17,7 @@ val bab127Stage1Part1Exercises = listOf(
         correctAnswer = "postur, sikap tubuh",
         audioToSpeak = "姿势",
         pictureOptions = listOf(
-            PictureOption("u127_s1_p1_opt1_1", "postur, sikap tubuh", "", R.drawable.art_rel_care, true),
+            PictureOption("u127_s1_p1_opt1_1", "postur, sikap tubuh", "", R.drawable.art_med_healthy, true),
             PictureOption("u127_s1_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u127_s1_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u127_s1_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

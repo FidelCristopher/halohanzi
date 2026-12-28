@@ -34,7 +34,7 @@ val bab127Stage6Part1Exercises = listOf(
         correctAnswer = "mendorong, memicu",
         audioToSpeak = "促使",
         pictureOptions = listOf(
-            PictureOption("u127_s6_p1_opt2_1", "mendorong, memicu", "", R.drawable.art_food_noodles, true),
+            PictureOption("u127_s6_p1_opt2_1", "mendorong, memicu", "", R.drawable.art_trans_go, true),
             PictureOption("u127_s6_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u127_s6_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u127_s6_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -151,7 +151,7 @@ val bab127Stage6Part2Exercises = listOf(
         correctAnswer = "mendorong, memicu",
         audioToSpeak = "促使",
         pictureOptions = listOf(
-            PictureOption("u127_s6_p2_opt1_1", "mendorong, memicu", "", R.drawable.art_food_noodles, true),
+            PictureOption("u127_s6_p2_opt1_1", "mendorong, memicu", "", R.drawable.art_trans_go, true),
             PictureOption("u127_s6_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u127_s6_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u127_s6_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)

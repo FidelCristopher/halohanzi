@@ -17,7 +17,7 @@ val bab140Stage1Part1Exercises = listOf(
         correctAnswer = "gempa bumi",
         audioToSpeak = "地震",
         pictureOptions = listOf(
-            PictureOption("u140_s1_p1_opt1_1", "gempa bumi", "", R.drawable.art_food_noodles, true),
+            PictureOption("u140_s1_p1_opt1_1", "gempa bumi", "", R.drawable.art_tour_travel, true),
             PictureOption("u140_s1_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u140_s1_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u140_s1_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)

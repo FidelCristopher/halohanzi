@@ -168,7 +168,7 @@ val bab218Stage5Part2Exercises = listOf(
         correctAnswer = "menerima",
         audioToSpeak = "招收",
         pictureOptions = listOf(
-            PictureOption("u218_s5_p2_opt2_1", "menerima", "", R.drawable.art_edu_school, true),
+            PictureOption("u218_s5_p2_opt2_1", "menerima", "", R.drawable.art_etq_gift, true),
             PictureOption("u218_s5_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u218_s5_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u218_s5_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)

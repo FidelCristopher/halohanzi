@@ -34,7 +34,7 @@ val bab211Stage4Part1Exercises = listOf(
         correctAnswer = "monoton / membosankan",
         audioToSpeak = "单调",
         pictureOptions = listOf(
-            PictureOption("u211_s4_p1_opt2_1", "monoton / membosankan", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u211_s4_p1_opt2_1", "monoton / membosankan", "", R.drawable.art_expr_sigh, true),
             PictureOption("u211_s4_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u211_s4_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u211_s4_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -151,7 +151,7 @@ val bab211Stage4Part2Exercises = listOf(
         correctAnswer = "monoton / membosankan",
         audioToSpeak = "单调",
         pictureOptions = listOf(
-            PictureOption("u211_s4_p2_opt1_1", "monoton / membosankan", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u211_s4_p2_opt1_1", "monoton / membosankan", "", R.drawable.art_expr_sigh, true),
             PictureOption("u211_s4_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u211_s4_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u211_s4_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

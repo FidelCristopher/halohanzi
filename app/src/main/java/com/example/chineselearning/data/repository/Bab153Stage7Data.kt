@@ -17,7 +17,7 @@ val bab153Stage7Part1Exercises = listOf(
         correctAnswer = "Menurunkan berat badan",
         audioToSpeak = "减肥",
         pictureOptions = listOf(
-            PictureOption("u153_s7_p1_opt1_1", "Menurunkan berat badan", "", R.drawable.art_etq_bow, true),
+            PictureOption("u153_s7_p1_opt1_1", "Menurunkan berat badan", "", R.drawable.art_body_height, true),
             PictureOption("u153_s7_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u153_s7_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u153_s7_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)

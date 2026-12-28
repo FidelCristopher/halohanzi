@@ -17,7 +17,7 @@ val bab106Stage6Part1Exercises = listOf(
         correctAnswer = "Sering kali",
         audioToSpeak = "时常",
         pictureOptions = listOf(
-            PictureOption("u106_s6_p1_opt1_1", "Sering kali", "", R.drawable.art_time_clock, true),
+            PictureOption("u106_s6_p1_opt1_1", "Sering kali", "", R.drawable.art_cal_week_cycle, true),
             PictureOption("u106_s6_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u106_s6_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u106_s6_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)

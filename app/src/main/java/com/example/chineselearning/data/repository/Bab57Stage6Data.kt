@@ -151,7 +151,7 @@ val bab57Stage6Part2Exercises = listOf(
         correctAnswer = "Sering kali",
         audioToSpeak = "往往",
         pictureOptions = listOf(
-            PictureOption("u57_s6_p2_opt1_1", "Sering kali", "", R.drawable.art_rel_care, true),
+            PictureOption("u57_s6_p2_opt1_1", "Sering kali", "", R.drawable.art_cal_week_cycle, true),
             PictureOption("u57_s6_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u57_s6_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u57_s6_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

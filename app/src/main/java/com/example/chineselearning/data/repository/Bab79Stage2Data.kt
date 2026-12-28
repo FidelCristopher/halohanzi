@@ -168,7 +168,7 @@ val bab79Stage2Part2Exercises = listOf(
         correctAnswer = "Meluncurkan",
         audioToSpeak = "推出",
         pictureOptions = listOf(
-            PictureOption("u79_s2_p2_opt2_1", "Meluncurkan", "", R.drawable.art_pos_out, true),
+            PictureOption("u79_s2_p2_opt2_1", "Meluncurkan", "", R.drawable.art_trans_go, true),
             PictureOption("u79_s2_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u79_s2_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u79_s2_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)

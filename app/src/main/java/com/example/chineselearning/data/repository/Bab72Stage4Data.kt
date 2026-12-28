@@ -168,7 +168,7 @@ val bab72Stage4Part2Exercises = listOf(
         correctAnswer = "Berbagai tempat",
         audioToSpeak = "各地",
         pictureOptions = listOf(
-            PictureOption("u72_s4_p2_opt2_1", "Berbagai tempat", "", R.drawable.art_digi_internet, true),
+            PictureOption("u72_s4_p2_opt2_1", "Berbagai tempat", "", R.drawable.art_tour_travel, true),
             PictureOption("u72_s4_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u72_s4_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u72_s4_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
