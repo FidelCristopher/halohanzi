@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 260 - Stage 2: Dinasti, Orang Zaman Dulu & Arkeologi
+ * Kosakata: 朝代 (cháodài), 古人 (gǔrén), 考古 (kǎogǔ)
+ */
+
+val bab260Stage2Part1Exercises = listOf(
+    Exercise(
+        id = "u260_s2_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "朝代",
+        targetPinyin = "cháodài",
+        targetTranslation = "dinasti",
+        correctAnswer = "dinasti",
+        audioToSpeak = "朝代",
+        pictureOptions = listOf(
+            PictureOption("u260_s2_p1_p1_1", "dinasti", "", R.drawable.art_tour_travel, true),
+            PictureOption("u260_s2_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u260_s2_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u260_s2_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u260_s2_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "古人",
+        targetPinyin = "gǔrén",
+        targetTranslation = "orang zaman kuno",
+        correctAnswer = "orang zaman kuno",
+        audioToSpeak = "古人",
+        pictureOptions = listOf(
+            PictureOption("u260_s2_p1_p2_1", "orang zaman kuno", "", R.drawable.art_two_friends, true),
+            PictureOption("u260_s2_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u260_s2_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u260_s2_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u260_s2_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u260_s2_p1_q3_1", "朝代", "cháodài", "dinasti"),
+            MatchPairItem("u260_s2_p1_q3_2", "古人", "gǔrén", "orang zaman kuno"),
+            MatchPairItem("u260_s2_p1_q3_3", "文明", "wénmíng", "peradaban / beradab"),
+            MatchPairItem("u260_s2_p1_q3_4", "文物", "wénwù", "benda cagar budaya / artefak")
+        )
+    ),
+    Exercise(
+        id = "u260_s2_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "dinasti",
+        sentenceWithBlank = "朝代 (________)",
+        targetHanzi = "朝代",
+        targetPinyin = "cháodài",
+        correctAnswer = "chaodai",
+        keyboardKeys = listOf("c", "h", "a", "o", "d", "i", "e", "u", "b", "g", "j", "l"),
+        audioToSpeak = "朝代"
+    ),
+    Exercise(
+        id = "u260_s2_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "orang zaman kuno",
+        sentenceWithBlank = "古人 (________)",
+        targetHanzi = "古人",
+        targetPinyin = "gǔrén",
+        correctAnswer = "guren",
+        keyboardKeys = listOf("g", "u", "r", "e", "n", "a", "i", "o", "b", "d", "h", "j"),
+        audioToSpeak = "古人"
+    ),
+    Exercise(
+        id = "u260_s2_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "唐朝是 中国 历史 上 文化 繁荣 的 朝代",
+        targetPinyin = "Tángcháoshì Zhōngguó lìshǐ shàng wénhuà fánróng de cháodài",
+        targetTranslation = "Dinasti Tang adalah dinasti dengan budaya yang sangat makmur dalam sejarah Tiongkok.",
+        options = listOf(
+            "Dinasti Tang adalah dinasti dengan budaya yang sangat makmur dalam sejarah Tiongkok.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Dinasti Tang adalah dinasti dengan budaya yang sangat makmur dalam sejarah Tiongkok.",
+        audioToSpeak = "唐朝是中国历史上文化繁荣的朝代。"
+    ),
+    Exercise(
+        id = "u260_s2_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "古人 留下了 许多 充满 智慧 的 成语 故事",
+        targetPinyin = "Gǔrén liúxiàle xǔduō chōngmǎn zhìhuì de chéngyǔ gùshi",
+        targetTranslation = "Orang zaman kuno mewariskan banyak kisah peribahasa penuh kebijaksanaan.",
+        options = listOf(
+            "Orang zaman kuno mewariskan banyak kisah peribahasa penuh kebijaksanaan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Orang zaman kuno mewariskan banyak kisah peribahasa penuh kebijaksanaan.",
+        audioToSpeak = "古人留下了许多充满智慧的成语故事。"
+    ),
+    Exercise(
+        id = "u260_s2_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "唐朝是 中国 历史 上 文化 繁荣 的 朝代",
+        targetPinyin = "Tángcháoshì Zhōngguó lìshǐ shàng wénhuà fánróng de cháodài",
+        targetTranslation = "Dinasti Tang adalah dinasti dengan budaya yang sangat makmur dalam sejarah Tiongkok.",
+        sentenceWithBlank = "Dinasti Tang adalah dinasti dengan budaya yang sangat makmur dalam sejarah Tiongkok. (arti 朝代 = ________)",
+        options = listOf("dinasti", "peradaban", "benda cagar budaya", "situs bersejarah"),
+        correctAnswer = "dinasti",
+        audioToSpeak = "唐朝是中国历史上文化繁荣的朝代。"
+    ),
+    Exercise(
+        id = "u260_s2_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Dinasti Tang adalah dinasti dengan budaya yang sangat makmur dalam sejarah Tiongkok.",
+        targetHanzi = "唐朝是 中国 历史 上 文化 繁荣 的 朝代",
+        targetPinyin = "Tángcháoshì Zhōngguó lìshǐ shàng wénhuà fánróng de cháodài",
+        wordChips = listOf("唐朝是:Tángcháoshì", "中国:Zhōngguó", "历史:lìshǐ", "上:shàng", "文化:wénhuà", "繁荣:fánróng", "的:de", "朝代:cháodài"),
+        correctAnswer = "唐朝是,中国,历史,上,文化,繁荣,的,朝代",
+        illustrationRes = 0,
+        audioToSpeak = "唐朝是中国历史上文化繁荣的朝代。"
+    ),
+    Exercise(
+        id = "u260_s2_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Orang zaman kuno mewariskan banyak kisah peribahasa penuh kebijaksanaan.",
+        targetHanzi = "古人 留下了 许多 充满 智慧 的 成语 故事",
+        targetPinyin = "Gǔrén liúxiàle xǔduō chōngmǎn zhìhuì de chéngyǔ gùshi",
+        wordChips = listOf("古人:Gǔrén", "留下了:liúxiàle", "许多:xǔduō", "充满:chōngmǎn", "智慧:zhìhuì", "的:de", "成语:chéngyǔ", "故事:gùshi"),
+        correctAnswer = "古人,留下了,许多,充满,智慧,的,成语,故事",
+        audioToSpeak = "古人留下了许多充满智慧的成语故事。"
+    )
+)
+
+val bab260Stage2Part2Exercises = listOf(
+    Exercise(
+        id = "u260_s2_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "古人",
+        targetPinyin = "gǔrén",
+        targetTranslation = "orang zaman kuno",
+        correctAnswer = "orang zaman kuno",
+        audioToSpeak = "古人",
+        pictureOptions = listOf(
+            PictureOption("u260_s2_p2_p1_1", "orang zaman kuno", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u260_s2_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u260_s2_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u260_s2_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u260_s2_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "考古",
+        targetPinyin = "kǎogǔ",
+        targetTranslation = "arkeologi",
+        correctAnswer = "arkeologi",
+        audioToSpeak = "考古",
+        pictureOptions = listOf(
+            PictureOption("u260_s2_p2_p2_1", "arkeologi", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u260_s2_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u260_s2_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u260_s2_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u260_s2_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u260_s2_p2_q3_1", "古人", "gǔrén", "orang zaman kuno"),
+            MatchPairItem("u260_s2_p2_q3_2", "考古", "kǎogǔ", "arkeologi"),
+            MatchPairItem("u260_s2_p2_q3_3", "文明", "wénmíng", "peradaban / beradab"),
+            MatchPairItem("u260_s2_p2_q3_4", "文物", "wénwù", "benda cagar budaya / artefak")
+        )
+    ),
+    Exercise(
+        id = "u260_s2_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "orang zaman kuno",
+        sentenceWithBlank = "古人 (________)",
+        targetHanzi = "古人",
+        targetPinyin = "gǔrén",
+        correctAnswer = "guren",
+        keyboardKeys = listOf("g", "u", "r", "e", "n", "a", "i", "o", "b", "d", "h", "j"),
+        audioToSpeak = "古人"
+    ),
+    Exercise(
+        id = "u260_s2_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "arkeologi",
+        sentenceWithBlank = "考古 (________)",
+        targetHanzi = "考古",
+        targetPinyin = "kǎogǔ",
+        correctAnswer = "kaogu",
+        keyboardKeys = listOf("k", "a", "o", "g", "u", "e", "i", "b", "d", "h", "j", "l"),
+        audioToSpeak = "考古"
+    ),
+    Exercise(
+        id = "u260_s2_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "考古 队员 在 山谷 里 发现了 一座 古墓",
+        targetPinyin = "Kǎogǔ duìyuán zài shāngǔ lǐ fāxiànle yízuò gǔmù",
+        targetTranslation = "Tim arkeologi menemukan sebuah makam kuno di lembah.",
+        options = listOf(
+            "Tim arkeologi menemukan sebuah makam kuno di lembah.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Tim arkeologi menemukan sebuah makam kuno di lembah.",
+        audioToSpeak = "考古队员在山谷里发现了一座古墓。"
+    ),
+    Exercise(
+        id = "u260_s2_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "他对 中国 各个 朝代 的 历史 了如指掌",
+        targetPinyin = "Tāduì Zhōngguó gègè cháodài de lìshǐ liǎorúzhǐzhǎng",
+        targetTranslation = "Dia sangat hafal sejarah setiap dinasti di Tiongkok.",
+        options = listOf(
+            "Dia sangat hafal sejarah setiap dinasti di Tiongkok.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Dia sangat hafal sejarah setiap dinasti di Tiongkok.",
+        audioToSpeak = "他对中国各个朝代的历史了如指掌。"
+    ),
+    Exercise(
+        id = "u260_s2_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "考古 队员 在 山谷 里 发现了 一座 古墓",
+        targetPinyin = "Kǎogǔ duìyuán zài shāngǔ lǐ fāxiànle yízuò gǔmù",
+        targetTranslation = "Tim arkeologi menemukan sebuah makam kuno di lembah.",
+        sentenceWithBlank = "Tim arkeologi menemukan sebuah makam kuno di lembah. (arti 古人 = ________)",
+        options = listOf("orang zaman kuno", "peradaban", "benda cagar budaya", "situs bersejarah"),
+        correctAnswer = "orang zaman kuno",
+        audioToSpeak = "考古队员在山谷里发现了一座古墓。"
+    ),
+    Exercise(
+        id = "u260_s2_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Tim arkeologi menemukan sebuah makam kuno di lembah.",
+        targetHanzi = "考古 队员 在 山谷 里 发现了 一座 古墓",
+        targetPinyin = "Kǎogǔ duìyuán zài shāngǔ lǐ fāxiànle yízuò gǔmù",
+        wordChips = listOf("考古:Kǎogǔ", "队员:duìyuán", "在:zài", "山谷:shāngǔ", "里:lǐ", "发现了:fāxiànle", "一座:yízuò", "古墓:gǔmù"),
+        correctAnswer = "考古,队员,在,山谷,里,发现了,一座,古墓",
+        illustrationRes = 0,
+        audioToSpeak = "考古队员在山谷里发现了一座古墓。"
+    ),
+    Exercise(
+        id = "u260_s2_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Dia sangat hafal sejarah setiap dinasti di Tiongkok.",
+        targetHanzi = "他对 中国 各个 朝代 的 历史 了如指掌",
+        targetPinyin = "Tāduì Zhōngguó gègè cháodài de lìshǐ liǎorúzhǐzhǎng",
+        wordChips = listOf("他对:Tāduì", "中国:Zhōngguó", "各个:gègè", "朝代:cháodài", "的:de", "历史:lìshǐ", "了如指掌:liǎorúzhǐzhǎng"),
+        correctAnswer = "他对,中国,各个,朝代,的,历史,了如指掌",
+        audioToSpeak = "他对中国各个朝代的历史了如指掌。"
+    )
+)

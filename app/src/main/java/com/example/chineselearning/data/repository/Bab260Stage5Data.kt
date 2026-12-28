@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 260 - Stage 5: Selama Bertahun-tahun, Menggantikan & Keahlian
+ * Kosakata: 历年 (lìnián), 取代 (qǔdài), 特长 (tècháng)
+ */
+
+val bab260Stage5Part1Exercises = listOf(
+    Exercise(
+        id = "u260_s5_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "历年",
+        targetPinyin = "lìnián",
+        targetTranslation = "tahun-tahun sebelumnya",
+        correctAnswer = "tahun-tahun sebelumnya",
+        audioToSpeak = "历年",
+        pictureOptions = listOf(
+            PictureOption("u260_s5_p1_p1_1", "tahun-tahun sebelumnya", "", R.drawable.art_cal_today, true),
+            PictureOption("u260_s5_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u260_s5_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u260_s5_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u260_s5_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "取代",
+        targetPinyin = "qǔdài",
+        targetTranslation = "menggantikan",
+        correctAnswer = "menggantikan",
+        audioToSpeak = "取代",
+        pictureOptions = listOf(
+            PictureOption("u260_s5_p1_p2_1", "menggantikan", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u260_s5_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u260_s5_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u260_s5_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u260_s5_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u260_s5_p1_q3_1", "历年", "lìnián", "tahun-tahun sebelumnya"),
+            MatchPairItem("u260_s5_p1_q3_2", "取代", "qǔdài", "menggantikan"),
+            MatchPairItem("u260_s5_p1_q3_3", "文明", "wénmíng", "peradaban / beradab"),
+            MatchPairItem("u260_s5_p1_q3_4", "文物", "wénwù", "benda cagar budaya / artefak")
+        )
+    ),
+    Exercise(
+        id = "u260_s5_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "tahun-tahun sebelumnya",
+        sentenceWithBlank = "历年 (________)",
+        targetHanzi = "历年",
+        targetPinyin = "lìnián",
+        correctAnswer = "linian",
+        keyboardKeys = listOf("l", "i", "n", "a", "e", "o", "u", "b", "d", "g", "h", "j"),
+        audioToSpeak = "历年"
+    ),
+    Exercise(
+        id = "u260_s5_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menggantikan",
+        sentenceWithBlank = "取代 (________)",
+        targetHanzi = "取代",
+        targetPinyin = "qǔdài",
+        correctAnswer = "qudai",
+        keyboardKeys = listOf("q", "u", "d", "a", "i", "e", "o", "b", "g", "h", "j", "l"),
+        audioToSpeak = "取代"
+    ),
+    Exercise(
+        id = "u260_s5_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "考前 多做 历年 真题 能 熟悉 考试 题型",
+        targetPinyin = "Kǎoqián duōzuò lìnián zhēntí néng shúxī kǎoshì tíxíng",
+        targetTranslation = "Sebelum ujian, banyak berlatih soal tahun-tahun lalu membantu mengenali pola soal.",
+        options = listOf(
+            "Sebelum ujian, banyak berlatih soal tahun-tahun lalu membantu mengenali pola soal.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Sebelum ujian, banyak berlatih soal tahun-tahun lalu membantu mengenali pola soal.",
+        audioToSpeak = "考前多做历年真题能熟悉考试题型。"
+    ),
+    Exercise(
+        id = "u260_s5_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "移动 支付 已经 逐渐 取代 了 现金 付款",
+        targetPinyin = "Yídòng zhīfù yǐjīng zhújiàn qǔdài le xiànjīn fùkuǎn",
+        targetTranslation = "Pembayaran digital perlahan sudah menggantikan pembayaran tunai.",
+        options = listOf(
+            "Pembayaran digital perlahan sudah menggantikan pembayaran tunai.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Pembayaran digital perlahan sudah menggantikan pembayaran tunai.",
+        audioToSpeak = "移动支付已经逐渐取代了现金付款。"
+    ),
+    Exercise(
+        id = "u260_s5_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "考前 多做 历年 真题 能 熟悉 考试 题型",
+        targetPinyin = "Kǎoqián duōzuò lìnián zhēntí néng shúxī kǎoshì tíxíng",
+        targetTranslation = "Sebelum ujian, banyak berlatih soal tahun-tahun lalu membantu mengenali pola soal.",
+        sentenceWithBlank = "Sebelum ujian, banyak berlatih soal tahun-tahun lalu membantu mengenali pola soal. (arti 历年 = ________)",
+        options = listOf("tahun-tahun sebelumnya", "peradaban", "benda cagar budaya", "situs bersejarah"),
+        correctAnswer = "tahun-tahun sebelumnya",
+        audioToSpeak = "考前多做历年真题能熟悉考试题型。"
+    ),
+    Exercise(
+        id = "u260_s5_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Sebelum ujian, banyak berlatih soal tahun-tahun lalu membantu mengenali pola soal.",
+        targetHanzi = "考前 多做 历年 真题 能 熟悉 考试 题型",
+        targetPinyin = "Kǎoqián duōzuò lìnián zhēntí néng shúxī kǎoshì tíxíng",
+        wordChips = listOf("考前:Kǎoqián", "多做:duōzuò", "历年:lìnián", "真题:zhēntí", "能:néng", "熟悉:shúxī", "考试:kǎoshì", "题型:tíxíng"),
+        correctAnswer = "考前,多做,历年,真题,能,熟悉,考试,题型",
+        illustrationRes = 0,
+        audioToSpeak = "考前多做历年真题能熟悉考试题型。"
+    ),
+    Exercise(
+        id = "u260_s5_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Pembayaran digital perlahan sudah menggantikan pembayaran tunai.",
+        targetHanzi = "移动 支付 已经 逐渐 取代 了 现金 付款",
+        targetPinyin = "Yídòng zhīfù yǐjīng zhújiàn qǔdài le xiànjīn fùkuǎn",
+        wordChips = listOf("移动:Yídòng", "支付:zhīfù", "已经:yǐjīng", "逐渐:zhújiàn", "取代:qǔdài", "了:le", "现金:xiànjīn", "付款:fùkuǎn"),
+        correctAnswer = "移动,支付,已经,逐渐,取代,了,现金,付款",
+        audioToSpeak = "移动支付已经逐渐取代了现金付款。"
+    )
+)
+
+val bab260Stage5Part2Exercises = listOf(
+    Exercise(
+        id = "u260_s5_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "取代",
+        targetPinyin = "qǔdài",
+        targetTranslation = "menggantikan",
+        correctAnswer = "menggantikan",
+        audioToSpeak = "取代",
+        pictureOptions = listOf(
+            PictureOption("u260_s5_p2_p1_1", "menggantikan", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u260_s5_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u260_s5_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u260_s5_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u260_s5_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "特长",
+        targetPinyin = "tècháng",
+        targetTranslation = "bakat / keahlian khusus",
+        correctAnswer = "bakat / keahlian khusus",
+        audioToSpeak = "特长",
+        pictureOptions = listOf(
+            PictureOption("u260_s5_p2_p2_1", "bakat / keahlian khusus", "", R.drawable.art_edu_study, true),
+            PictureOption("u260_s5_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u260_s5_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u260_s5_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u260_s5_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u260_s5_p2_q3_1", "取代", "qǔdài", "menggantikan"),
+            MatchPairItem("u260_s5_p2_q3_2", "特长", "tècháng", "bakat / keahlian khusus"),
+            MatchPairItem("u260_s5_p2_q3_3", "文明", "wénmíng", "peradaban / beradab"),
+            MatchPairItem("u260_s5_p2_q3_4", "文物", "wénwù", "benda cagar budaya / artefak")
+        )
+    ),
+    Exercise(
+        id = "u260_s5_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menggantikan",
+        sentenceWithBlank = "取代 (________)",
+        targetHanzi = "取代",
+        targetPinyin = "qǔdài",
+        correctAnswer = "qudai",
+        keyboardKeys = listOf("q", "u", "d", "a", "i", "e", "o", "b", "g", "h", "j", "l"),
+        audioToSpeak = "取代"
+    ),
+    Exercise(
+        id = "u260_s5_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "bakat / keahlian khusus",
+        sentenceWithBlank = "特长 (________)",
+        targetHanzi = "特长",
+        targetPinyin = "tècháng",
+        correctAnswer = "techang",
+        keyboardKeys = listOf("t", "e", "c", "h", "a", "n", "g", "i", "o", "u", "b", "d"),
+        audioToSpeak = "特长"
+    ),
+    Exercise(
+        id = "u260_s5_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "每个 孩子 都有 自己 独特的 兴趣 和 特长",
+        targetPinyin = "Měigè háizi dōuyǒu zìjǐ dútède xìngqù hé tècháng",
+        targetTranslation = "Setiap anak memiliki minat dan keahlian uniknya masing-masing.",
+        options = listOf(
+            "Setiap anak memiliki minat dan keahlian uniknya masing-masing.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Setiap anak memiliki minat dan keahlian uniknya masing-masing.",
+        audioToSpeak = "每个孩子都有自己独特的兴趣和特长。"
+    ),
+    Exercise(
+        id = "u260_s5_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "电子书 很 方便 但 无法 完全 取代 纸质书",
+        targetPinyin = "Diànzǐshū hěn fāngbiàn dàn wúfǎ wánquán qǔdài zhǐzhìshū",
+        targetTranslation = "Buku elektronik praktis, tapi tidak bisa sepenuhnya menggantikan buku cetak.",
+        options = listOf(
+            "Buku elektronik praktis, tapi tidak bisa sepenuhnya menggantikan buku cetak.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Buku elektronik praktis, tapi tidak bisa sepenuhnya menggantikan buku cetak.",
+        audioToSpeak = "电子书很方便但无法完全取代纸质书。"
+    ),
+    Exercise(
+        id = "u260_s5_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "每个 孩子 都有 自己 独特的 兴趣 和 特长",
+        targetPinyin = "Měigè háizi dōuyǒu zìjǐ dútède xìngqù hé tècháng",
+        targetTranslation = "Setiap anak memiliki minat dan keahlian uniknya masing-masing.",
+        sentenceWithBlank = "Setiap anak memiliki minat dan keahlian uniknya masing-masing. (arti 取代 = ________)",
+        options = listOf("menggantikan", "peradaban", "benda cagar budaya", "situs bersejarah"),
+        correctAnswer = "menggantikan",
+        audioToSpeak = "每个孩子都有自己独特的兴趣和特长。"
+    ),
+    Exercise(
+        id = "u260_s5_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Setiap anak memiliki minat dan keahlian uniknya masing-masing.",
+        targetHanzi = "每个 孩子 都有 自己 独特的 兴趣 和 特长",
+        targetPinyin = "Měigè háizi dōuyǒu zìjǐ dútède xìngqù hé tècháng",
+        wordChips = listOf("每个:Měigè", "孩子:háizi", "都有:dōuyǒu", "自己:zìjǐ", "独特的:dútède", "兴趣:xìngqù", "和:hé", "特长:tècháng"),
+        correctAnswer = "每个,孩子,都有,自己,独特的,兴趣,和,特长",
+        illustrationRes = 0,
+        audioToSpeak = "每个孩子都有自己独特的兴趣和特长。"
+    ),
+    Exercise(
+        id = "u260_s5_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Buku elektronik praktis, tapi tidak bisa sepenuhnya menggantikan buku cetak.",
+        targetHanzi = "电子书 很 方便 但 无法 完全 取代 纸质书",
+        targetPinyin = "Diànzǐshū hěn fāngbiàn dàn wúfǎ wánquán qǔdài zhǐzhìshū",
+        wordChips = listOf("电子书:Diànzǐshū", "很:hěn", "方便:fāngbiàn", "但:dàn", "无法:wúfǎ", "完全:wánquán", "取代:qǔdài", "纸质书:zhǐzhìshū"),
+        correctAnswer = "电子书,很,方便,但,无法,完全,取代,纸质书",
+        audioToSpeak = "电子书很方便但无法完全取代纸质书。"
+    )
+)

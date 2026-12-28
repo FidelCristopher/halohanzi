@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 258 - Stage 3: Menggambarkan, Membentuk & Mendirikan
+ * Kosakata: 描绘 (miáohuì), 塑造 (sùzào), 创立 (chuànglì)
+ */
+
+val bab258Stage3Part1Exercises = listOf(
+    Exercise(
+        id = "u258_s3_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "描绘",
+        targetPinyin = "miáohuì",
+        targetTranslation = "menggambarkan / melukiskan",
+        correctAnswer = "menggambarkan / melukiskan",
+        audioToSpeak = "描绘",
+        pictureOptions = listOf(
+            PictureOption("u258_s3_p1_p1_1", "menggambarkan / melukiskan", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u258_s3_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u258_s3_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u258_s3_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u258_s3_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "塑造",
+        targetPinyin = "sùzào",
+        targetTranslation = "membentuk karakter",
+        correctAnswer = "membentuk karakter",
+        audioToSpeak = "塑造",
+        pictureOptions = listOf(
+            PictureOption("u258_s3_p1_p2_1", "membentuk karakter", "", R.drawable.art_edu_study, true),
+            PictureOption("u258_s3_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u258_s3_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u258_s3_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u258_s3_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u258_s3_p1_q3_1", "描绘", "miáohuì", "menggambarkan / melukiskan"),
+            MatchPairItem("u258_s3_p1_q3_2", "塑造", "sùzào", "membentuk karakter"),
+            MatchPairItem("u258_s3_p1_q3_3", "绘画", "huìhuà", "seni lukis / melukis"),
+            MatchPairItem("u258_s3_p1_q3_4", "漫画", "mànhuà", "komik / kartun")
+        )
+    ),
+    Exercise(
+        id = "u258_s3_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menggambarkan / melukiskan",
+        sentenceWithBlank = "描绘 (________)",
+        targetHanzi = "描绘",
+        targetPinyin = "miáohuì",
+        correctAnswer = "miaohui",
+        keyboardKeys = listOf("m", "i", "a", "o", "h", "u", "e", "b", "d", "g", "j", "l"),
+        audioToSpeak = "描绘"
+    ),
+    Exercise(
+        id = "u258_s3_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "membentuk karakter",
+        sentenceWithBlank = "塑造 (________)",
+        targetHanzi = "塑造",
+        targetPinyin = "sùzào",
+        correctAnswer = "suzao",
+        keyboardKeys = listOf("s", "u", "z", "a", "o", "e", "i", "b", "d", "g", "h", "j"),
+        audioToSpeak = "塑造"
+    ),
+    Exercise(
+        id = "u258_s3_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这幅画 细腻地 描绘 了 江南 水乡 的 秋景",
+        targetPinyin = "Zhèfúhuà xìnìde miáohuì le Jiāngnán shuǐxiāng de qiūjǐng",
+        targetTranslation = "Lukisan ini menggambarkan pemandangan musim gugur desa air Jiangnan dengan halus.",
+        options = listOf(
+            "Lukisan ini menggambarkan pemandangan musim gugur desa air Jiangnan dengan halus.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Lukisan ini menggambarkan pemandangan musim gugur desa air Jiangnan dengan halus.",
+        audioToSpeak = "这幅画细腻地描绘了江南水乡的秋景。"
+    ),
+    Exercise(
+        id = "u258_s3_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "演员 用心 塑造了 一个 令人 难忘 的 角色",
+        targetPinyin = "Yǎnyuán yòngxīn sùzàole yígè lìngrén nánwàng de juésè",
+        targetTranslation = "Aktor membentuk karakter yang tak terlupakan dengan sepenuh hati.",
+        options = listOf(
+            "Aktor membentuk karakter yang tak terlupakan dengan sepenuh hati.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Aktor membentuk karakter yang tak terlupakan dengan sepenuh hati.",
+        audioToSpeak = "演员用心塑造了一个令人难忘的角色。"
+    ),
+    Exercise(
+        id = "u258_s3_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "这幅画 细腻地 描绘 了 江南 水乡 的 秋景",
+        targetPinyin = "Zhèfúhuà xìnìde miáohuì le Jiāngnán shuǐxiāng de qiūjǐng",
+        targetTranslation = "Lukisan ini menggambarkan pemandangan musim gugur desa air Jiangnan dengan halus.",
+        sentenceWithBlank = "Lukisan ini menggambarkan pemandangan musim gugur desa air Jiangnan dengan halus. (arti 描绘 = ________)",
+        options = listOf("menggambarkan", "seni lukis", "komik", "kaligrafi dan lukisan"),
+        correctAnswer = "menggambarkan",
+        audioToSpeak = "这幅画细腻地描绘了江南水乡的秋景。"
+    ),
+    Exercise(
+        id = "u258_s3_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Lukisan ini menggambarkan pemandangan musim gugur desa air Jiangnan dengan halus.",
+        targetHanzi = "这幅画 细腻地 描绘 了 江南 水乡 的 秋景",
+        targetPinyin = "Zhèfúhuà xìnìde miáohuì le Jiāngnán shuǐxiāng de qiūjǐng",
+        wordChips = listOf("这幅画:Zhèfúhuà", "细腻地:xìnìde", "描绘:miáohuì", "了:le", "江南:Jiāngnán", "水乡:shuǐxiāng", "的:de", "秋景:qiūjǐng"),
+        correctAnswer = "这幅画,细腻地,描绘,了,江南,水乡,的,秋景",
+        illustrationRes = 0,
+        audioToSpeak = "这幅画细腻地描绘了江南水乡的秋景。"
+    ),
+    Exercise(
+        id = "u258_s3_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Aktor membentuk karakter yang tak terlupakan dengan sepenuh hati.",
+        targetHanzi = "演员 用心 塑造了 一个 令人 难忘 的 角色",
+        targetPinyin = "Yǎnyuán yòngxīn sùzàole yígè lìngrén nánwàng de juésè",
+        wordChips = listOf("演员:Yǎnyuán", "用心:yòngxīn", "塑造了:sùzàole", "一个:yígè", "令人:lìngrén", "难忘:nánwàng", "的:de", "角色:juésè"),
+        correctAnswer = "演员,用心,塑造了,一个,令人,难忘,的,角色",
+        audioToSpeak = "演员用心塑造了一个令人难忘的角色。"
+    )
+)
+
+val bab258Stage3Part2Exercises = listOf(
+    Exercise(
+        id = "u258_s3_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "塑造",
+        targetPinyin = "sùzào",
+        targetTranslation = "membentuk karakter",
+        correctAnswer = "membentuk karakter",
+        audioToSpeak = "塑造",
+        pictureOptions = listOf(
+            PictureOption("u258_s3_p2_p1_1", "membentuk karakter", "", R.drawable.art_tour_travel, true),
+            PictureOption("u258_s3_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u258_s3_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u258_s3_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u258_s3_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "创立",
+        targetPinyin = "chuànglì",
+        targetTranslation = "mendirikan merek/lembaga",
+        correctAnswer = "mendirikan merek/lembaga",
+        audioToSpeak = "创立",
+        pictureOptions = listOf(
+            PictureOption("u258_s3_p2_p2_1", "mendirikan merek/lembaga", "", R.drawable.art_two_friends, true),
+            PictureOption("u258_s3_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u258_s3_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u258_s3_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u258_s3_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u258_s3_p2_q3_1", "塑造", "sùzào", "membentuk karakter"),
+            MatchPairItem("u258_s3_p2_q3_2", "创立", "chuànglì", "mendirikan merek/lembaga"),
+            MatchPairItem("u258_s3_p2_q3_3", "绘画", "huìhuà", "seni lukis / melukis"),
+            MatchPairItem("u258_s3_p2_q3_4", "漫画", "mànhuà", "komik / kartun")
+        )
+    ),
+    Exercise(
+        id = "u258_s3_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "membentuk karakter",
+        sentenceWithBlank = "塑造 (________)",
+        targetHanzi = "塑造",
+        targetPinyin = "sùzào",
+        correctAnswer = "suzao",
+        keyboardKeys = listOf("s", "u", "z", "a", "o", "e", "i", "b", "d", "g", "h", "j"),
+        audioToSpeak = "塑造"
+    ),
+    Exercise(
+        id = "u258_s3_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "mendirikan merek/lembaga",
+        sentenceWithBlank = "创立 (________)",
+        targetHanzi = "创立",
+        targetPinyin = "chuànglì",
+        correctAnswer = "chuangli",
+        keyboardKeys = listOf("c", "h", "u", "a", "n", "g", "l", "i", "e", "o", "b", "d"),
+        audioToSpeak = "创立"
+    ),
+    Exercise(
+        id = "u258_s3_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这个 运动 品牌 创立 于 三十 年 前",
+        targetPinyin = "Zhège yùndòng pǐnpái chuànglì yú sānshí nián qián",
+        targetTranslation = "Merek olahraga ini didirikan tiga puluh tahun yang lalu.",
+        options = listOf(
+            "Merek olahraga ini didirikan tiga puluh tahun yang lalu.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Merek olahraga ini didirikan tiga puluh tahun yang lalu.",
+        audioToSpeak = "这个运动品牌创立于三十年前。"
+    ),
+    Exercise(
+        id = "u258_s3_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "运动 不仅 强身健体 还 能 塑造 良好 体型",
+        targetPinyin = "Yùndòng bùjǐn qiángshēnjiàntǐ hái néng sùzào liánghǎo tǐxíng",
+        targetTranslation = "Olahraga tidak hanya menyehatkan, tapi juga membentuk postur tubuh ideal.",
+        options = listOf(
+            "Olahraga tidak hanya menyehatkan, tapi juga membentuk postur tubuh ideal.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Olahraga tidak hanya menyehatkan, tapi juga membentuk postur tubuh ideal.",
+        audioToSpeak = "运动不仅强身健体还能塑造良好体型。"
+    ),
+    Exercise(
+        id = "u258_s3_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "这个 运动 品牌 创立 于 三十 年 前",
+        targetPinyin = "Zhège yùndòng pǐnpái chuànglì yú sānshí nián qián",
+        targetTranslation = "Merek olahraga ini didirikan tiga puluh tahun yang lalu.",
+        sentenceWithBlank = "Merek olahraga ini didirikan tiga puluh tahun yang lalu. (arti 塑造 = ________)",
+        options = listOf("membentuk karakter", "seni lukis", "komik", "kaligrafi dan lukisan"),
+        correctAnswer = "membentuk karakter",
+        audioToSpeak = "这个运动品牌创立于三十年前。"
+    ),
+    Exercise(
+        id = "u258_s3_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Merek olahraga ini didirikan tiga puluh tahun yang lalu.",
+        targetHanzi = "这个 运动 品牌 创立 于 三十 年 前",
+        targetPinyin = "Zhège yùndòng pǐnpái chuànglì yú sānshí nián qián",
+        wordChips = listOf("这个:Zhège", "运动:yùndòng", "品牌:pǐnpái", "创立:chuànglì", "于:yú", "三十:sānshí", "年:nián", "前:qián"),
+        correctAnswer = "这个,运动,品牌,创立,于,三十,年,前",
+        illustrationRes = 0,
+        audioToSpeak = "这个运动品牌创立于三十年前。"
+    ),
+    Exercise(
+        id = "u258_s3_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Olahraga tidak hanya menyehatkan, tapi juga membentuk postur tubuh ideal.",
+        targetHanzi = "运动 不仅 强身健体 还 能 塑造 良好 体型",
+        targetPinyin = "Yùndòng bùjǐn qiángshēnjiàntǐ hái néng sùzào liánghǎo tǐxíng",
+        wordChips = listOf("运动:Yùndòng", "不仅:bùjǐn", "强身健体:qiángshēnjiàntǐ", "还:hái", "能:néng", "塑造:sùzào", "良好:liánghǎo", "体型:tǐxíng"),
+        correctAnswer = "运动,不仅,强身健体,还,能,塑造,良好,体型",
+        audioToSpeak = "运动不仅强身健体还能塑造良好体型。"
+    )
+)

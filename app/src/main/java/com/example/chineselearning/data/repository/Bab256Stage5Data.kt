@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 256 - Stage 5: Mengembalikan, Selisih & Tagihan
+ * Kosakata: 归还 (guīhuán), 出入 (chūrù), 账单 (zhàngdān)
+ */
+
+val bab256Stage5Part1Exercises = listOf(
+    Exercise(
+        id = "u256_s5_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "归还",
+        targetPinyin = "guīhuán",
+        targetTranslation = "mengembalikan",
+        correctAnswer = "mengembalikan",
+        audioToSpeak = "归还",
+        pictureOptions = listOf(
+            PictureOption("u256_s5_p1_p1_1", "mengembalikan", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u256_s5_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u256_s5_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u256_s5_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u256_s5_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "出入",
+        targetPinyin = "chūrù",
+        targetTranslation = "selisih / keluar masuk",
+        correctAnswer = "selisih / keluar masuk",
+        audioToSpeak = "出入",
+        pictureOptions = listOf(
+            PictureOption("u256_s5_p1_p2_1", "selisih / keluar masuk", "", R.drawable.art_pos_out, true),
+            PictureOption("u256_s5_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u256_s5_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u256_s5_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u256_s5_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u256_s5_p1_q3_1", "归还", "guīhuán", "mengembalikan"),
+            MatchPairItem("u256_s5_p1_q3_2", "出入", "chūrù", "selisih / keluar masuk"),
+            MatchPairItem("u256_s5_p1_q3_3", "学位", "xuéwèi", "gelar akademik"),
+            MatchPairItem("u256_s5_p1_q3_4", "导师", "dǎoshī", "dosen pembimbing")
+        )
+    ),
+    Exercise(
+        id = "u256_s5_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "mengembalikan",
+        sentenceWithBlank = "归还 (________)",
+        targetHanzi = "归还",
+        targetPinyin = "guīhuán",
+        correctAnswer = "guihuan",
+        keyboardKeys = listOf("g", "u", "i", "h", "a", "n", "e", "o", "b", "d", "j", "l"),
+        audioToSpeak = "归还"
+    ),
+    Exercise(
+        id = "u256_s5_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "selisih / keluar masuk",
+        sentenceWithBlank = "出入 (________)",
+        targetHanzi = "出入",
+        targetPinyin = "chūrù",
+        correctAnswer = "churu",
+        keyboardKeys = listOf("c", "h", "u", "r", "a", "e", "i", "o", "b", "d", "g", "j"),
+        audioToSpeak = "出入"
+    ),
+    Exercise(
+        id = "u256_s5_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "图书馆 借的 书请 在 一个月 内 按时 归还",
+        targetPinyin = "Túshūguǎn jiède shūqǐng zài yígèyuè nèi ànshí guīhuán",
+        targetTranslation = "Buku pinjaman perpustakaan mohon dikembalikan tepat waktu dalam sebulan.",
+        options = listOf(
+            "Buku pinjaman perpustakaan mohon dikembalikan tepat waktu dalam sebulan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Buku pinjaman perpustakaan mohon dikembalikan tepat waktu dalam sebulan.",
+        audioToSpeak = "图书馆借的书请在一个月内按时归还。"
+    ),
+    Exercise(
+        id = "u256_s5_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这个 方案的 预算 和 实际 花费 有些 出入",
+        targetPinyin = "Zhège fāng'ànde yùsuàn hé shíjì huāfèi yǒuxiē chūrù",
+        targetTranslation = "Anggaran rencana ini sedikit berselisih dengan pengeluaran aktual.",
+        options = listOf(
+            "Anggaran rencana ini sedikit berselisih dengan pengeluaran aktual.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Anggaran rencana ini sedikit berselisih dengan pengeluaran aktual.",
+        audioToSpeak = "这个方案的预算和实际花费有些出入。"
+    ),
+    Exercise(
+        id = "u256_s5_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "图书馆 借的 书请 在 一个月 内 按时 归还",
+        targetPinyin = "Túshūguǎn jiède shūqǐng zài yígèyuè nèi ànshí guīhuán",
+        targetTranslation = "Buku pinjaman perpustakaan mohon dikembalikan tepat waktu dalam sebulan.",
+        sentenceWithBlank = "Buku pinjaman perpustakaan mohon dikembalikan tepat waktu dalam sebulan. (arti 归还 = ________)",
+        options = listOf("mengembalikan", "gelar akademik", "dosen pembimbing", "melanjutkan studi"),
+        correctAnswer = "mengembalikan",
+        audioToSpeak = "图书馆借的书请在一个月内按时归还。"
+    ),
+    Exercise(
+        id = "u256_s5_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Buku pinjaman perpustakaan mohon dikembalikan tepat waktu dalam sebulan.",
+        targetHanzi = "图书馆 借的 书请 在 一个月 内 按时 归还",
+        targetPinyin = "Túshūguǎn jiède shūqǐng zài yígèyuè nèi ànshí guīhuán",
+        wordChips = listOf("图书馆:Túshūguǎn", "借的:jiède", "书请:shūqǐng", "在:zài", "一个月:yígèyuè", "内:nèi", "按时:ànshí", "归还:guīhuán"),
+        correctAnswer = "图书馆,借的,书请,在,一个月,内,按时,归还",
+        illustrationRes = 0,
+        audioToSpeak = "图书馆借的书请在一个月内按时归还。"
+    ),
+    Exercise(
+        id = "u256_s5_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Anggaran rencana ini sedikit berselisih dengan pengeluaran aktual.",
+        targetHanzi = "这个 方案的 预算 和 实际 花费 有些 出入",
+        targetPinyin = "Zhège fāng'ànde yùsuàn hé shíjì huāfèi yǒuxiē chūrù",
+        wordChips = listOf("这个:Zhège", "方案的:fāng'ànde", "预算:yùsuàn", "和:hé", "实际:shíjì", "花费:huāfèi", "有些:yǒuxiē", "出入:chūrù"),
+        correctAnswer = "这个,方案的,预算,和,实际,花费,有些,出入",
+        audioToSpeak = "这个方案的预算和实际花费有些出入。"
+    )
+)
+
+val bab256Stage5Part2Exercises = listOf(
+    Exercise(
+        id = "u256_s5_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "出入",
+        targetPinyin = "chūrù",
+        targetTranslation = "selisih / keluar masuk",
+        correctAnswer = "selisih / keluar masuk",
+        audioToSpeak = "出入",
+        pictureOptions = listOf(
+            PictureOption("u256_s5_p2_p1_1", "selisih / keluar masuk", "", R.drawable.art_pos_out, true),
+            PictureOption("u256_s5_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u256_s5_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u256_s5_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u256_s5_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "账单",
+        targetPinyin = "zhàngdān",
+        targetTranslation = "tagihan / bon",
+        correctAnswer = "tagihan / bon",
+        audioToSpeak = "账单",
+        pictureOptions = listOf(
+            PictureOption("u256_s5_p2_p2_1", "tagihan / bon", "", R.drawable.art_two_friends, true),
+            PictureOption("u256_s5_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u256_s5_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u256_s5_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u256_s5_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u256_s5_p2_q3_1", "出入", "chūrù", "selisih / keluar masuk"),
+            MatchPairItem("u256_s5_p2_q3_2", "账单", "zhàngdān", "tagihan / bon"),
+            MatchPairItem("u256_s5_p2_q3_3", "学位", "xuéwèi", "gelar akademik"),
+            MatchPairItem("u256_s5_p2_q3_4", "导师", "dǎoshī", "dosen pembimbing")
+        )
+    ),
+    Exercise(
+        id = "u256_s5_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "selisih / keluar masuk",
+        sentenceWithBlank = "出入 (________)",
+        targetHanzi = "出入",
+        targetPinyin = "chūrù",
+        correctAnswer = "churu",
+        keyboardKeys = listOf("c", "h", "u", "r", "a", "e", "i", "o", "b", "d", "g", "j"),
+        audioToSpeak = "出入"
+    ),
+    Exercise(
+        id = "u256_s5_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "tagihan / bon",
+        sentenceWithBlank = "账单 (________)",
+        targetHanzi = "账单",
+        targetPinyin = "zhàngdān",
+        correctAnswer = "zhangdan",
+        keyboardKeys = listOf("z", "h", "a", "n", "g", "d", "e", "i", "o", "u", "b", "j"),
+        audioToSpeak = "账单"
+    ),
+    Exercise(
+        id = "u256_s5_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "服务员 你好 请 把 我们的 账单 拿 过来",
+        targetPinyin = "Fúwùyuán nǐhǎo qǐng bǎ wǒmende zhàngdān ná guòlái",
+        targetTranslation = "Permisi pelayan, tolong bawakan tagihan kami.",
+        options = listOf(
+            "Permisi pelayan, tolong bawakan tagihan kami.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Permisi pelayan, tolong bawakan tagihan kami.",
+        audioToSpeak = "服务员你好请把我们的账单拿过来。"
+    ),
+    Exercise(
+        id = "u256_s5_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "每月底 我 都会 检查 信用卡 账单 明细",
+        targetPinyin = "Měiyuèdǐ wǒ dōuhuì jiǎnchá xìnyòngkǎ zhàngdān míngxì",
+        targetTranslation = "Setiap akhir bulan saya selalu memeriksa rincian tagihan kartu kredit.",
+        options = listOf(
+            "Setiap akhir bulan saya selalu memeriksa rincian tagihan kartu kredit.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Setiap akhir bulan saya selalu memeriksa rincian tagihan kartu kredit.",
+        audioToSpeak = "每月底我都会检查信用卡账单明细。"
+    ),
+    Exercise(
+        id = "u256_s5_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "服务员 你好 请 把 我们的 账单 拿 过来",
+        targetPinyin = "Fúwùyuán nǐhǎo qǐng bǎ wǒmende zhàngdān ná guòlái",
+        targetTranslation = "Permisi pelayan, tolong bawakan tagihan kami.",
+        sentenceWithBlank = "Permisi pelayan, tolong bawakan tagihan kami. (arti 出入 = ________)",
+        options = listOf("selisih", "gelar akademik", "dosen pembimbing", "melanjutkan studi"),
+        correctAnswer = "selisih",
+        audioToSpeak = "服务员你好请把我们的账单拿过来。"
+    ),
+    Exercise(
+        id = "u256_s5_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Permisi pelayan, tolong bawakan tagihan kami.",
+        targetHanzi = "服务员 你好 请 把 我们的 账单 拿 过来",
+        targetPinyin = "Fúwùyuán nǐhǎo qǐng bǎ wǒmende zhàngdān ná guòlái",
+        wordChips = listOf("服务员:Fúwùyuán", "你好:nǐhǎo", "请:qǐng", "把:bǎ", "我们的:wǒmende", "账单:zhàngdān", "拿:ná", "过来:guòlái"),
+        correctAnswer = "服务员,你好,请,把,我们的,账单,拿,过来",
+        illustrationRes = 0,
+        audioToSpeak = "服务员你好请把我们的账单拿过来。"
+    ),
+    Exercise(
+        id = "u256_s5_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Setiap akhir bulan saya selalu memeriksa rincian tagihan kartu kredit.",
+        targetHanzi = "每月底 我 都会 检查 信用卡 账单 明细",
+        targetPinyin = "Měiyuèdǐ wǒ dōuhuì jiǎnchá xìnyòngkǎ zhàngdān míngxì",
+        wordChips = listOf("每月底:Měiyuèdǐ", "我:wǒ", "都会:dōuhuì", "检查:jiǎnchá", "信用卡:xìnyòngkǎ", "账单:zhàngdān", "明细:míngxì"),
+        correctAnswer = "每月底,我,都会,检查,信用卡,账单,明细",
+        audioToSpeak = "每月底我都会检查信用卡账单明细。"
+    )
+)

@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 257 - Stage 5: Memberi Makna, Transisi & Signifikan
+ * Kosakata: 赋予 (fùyǔ), 过渡 (guòdù), 显著 (xiǎnzhù)
+ */
+
+val bab257Stage5Part1Exercises = listOf(
+    Exercise(
+        id = "u257_s5_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "赋予",
+        targetPinyin = "fùyǔ",
+        targetTranslation = "memberikan makna/peran",
+        correctAnswer = "memberikan makna/peran",
+        audioToSpeak = "赋予",
+        pictureOptions = listOf(
+            PictureOption("u257_s5_p1_p1_1", "memberikan makna/peran", "", R.drawable.art_tour_travel, true),
+            PictureOption("u257_s5_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u257_s5_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u257_s5_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u257_s5_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "过渡",
+        targetPinyin = "guòdù",
+        targetTranslation = "transisi / peralihan",
+        correctAnswer = "transisi / peralihan",
+        audioToSpeak = "过渡",
+        pictureOptions = listOf(
+            PictureOption("u257_s5_p1_p2_1", "transisi / peralihan", "", R.drawable.art_two_friends, true),
+            PictureOption("u257_s5_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u257_s5_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u257_s5_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u257_s5_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u257_s5_p1_q3_1", "赋予", "fùyǔ", "memberikan makna/peran"),
+            MatchPairItem("u257_s5_p1_q3_2", "过渡", "guòdù", "transisi / peralihan"),
+            MatchPairItem("u257_s5_p1_q3_3", "诗词", "shīcí", "puisi klasik"),
+            MatchPairItem("u257_s5_p1_q3_4", "诗歌", "shīgē", "puisi / sajak")
+        )
+    ),
+    Exercise(
+        id = "u257_s5_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "memberikan makna/peran",
+        sentenceWithBlank = "赋予 (________)",
+        targetHanzi = "赋予",
+        targetPinyin = "fùyǔ",
+        correctAnswer = "fuyu",
+        keyboardKeys = listOf("f", "u", "y", "a", "e", "i", "o", "b", "d", "g", "h", "j"),
+        audioToSpeak = "赋予"
+    ),
+    Exercise(
+        id = "u257_s5_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "transisi / peralihan",
+        sentenceWithBlank = "过渡 (________)",
+        targetHanzi = "过渡",
+        targetPinyin = "guòdù",
+        correctAnswer = "guodu",
+        keyboardKeys = listOf("g", "u", "o", "d", "a", "e", "i", "b", "h", "j", "l", "m"),
+        audioToSpeak = "过渡"
+    ),
+    Exercise(
+        id = "u257_s5_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "设计师 为 这座 老建筑 赋予 了 新的 生命",
+        targetPinyin = "Shèjìshī wèi zhèzuò lǎojiànzhù fùyǔ le xīnde shēngmìng",
+        targetTranslation = "Desainer memberikan kehidupan baru bagi bangunan tua ini.",
+        options = listOf(
+            "Desainer memberikan kehidupan baru bagi bangunan tua ini.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Desainer memberikan kehidupan baru bagi bangunan tua ini.",
+        audioToSpeak = "设计师为这座老建筑赋予了新的生命。"
+    ),
+    Exercise(
+        id = "u257_s5_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "从校园 到 职场 需要 一个 适应 过渡 期",
+        targetPinyin = "Cóngxiàoyuán dào zhíchǎng xūyào yígè shìyìng guòdù qī",
+        targetTranslation = "Dari kampus ke dunia kerja membutuhkan masa transisi adaptasi.",
+        options = listOf(
+            "Dari kampus ke dunia kerja membutuhkan masa transisi adaptasi.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Dari kampus ke dunia kerja membutuhkan masa transisi adaptasi.",
+        audioToSpeak = "从校园到职场需要一个适应过渡期。"
+    ),
+    Exercise(
+        id = "u257_s5_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "设计师 为 这座 老建筑 赋予 了 新的 生命",
+        targetPinyin = "Shèjìshī wèi zhèzuò lǎojiànzhù fùyǔ le xīnde shēngmìng",
+        targetTranslation = "Desainer memberikan kehidupan baru bagi bangunan tua ini.",
+        sentenceWithBlank = "Desainer memberikan kehidupan baru bagi bangunan tua ini. (arti 赋予 = ________)",
+        options = listOf("memberikan makna", "puisi klasik", "puisi", "prosa"),
+        correctAnswer = "memberikan makna",
+        audioToSpeak = "设计师为这座老建筑赋予了新的生命。"
+    ),
+    Exercise(
+        id = "u257_s5_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Desainer memberikan kehidupan baru bagi bangunan tua ini.",
+        targetHanzi = "设计师 为 这座 老建筑 赋予 了 新的 生命",
+        targetPinyin = "Shèjìshī wèi zhèzuò lǎojiànzhù fùyǔ le xīnde shēngmìng",
+        wordChips = listOf("设计师:Shèjìshī", "为:wèi", "这座:zhèzuò", "老建筑:lǎojiànzhù", "赋予:fùyǔ", "了:le", "新的:xīnde", "生命:shēngmìng"),
+        correctAnswer = "设计师,为,这座,老建筑,赋予,了,新的,生命",
+        illustrationRes = 0,
+        audioToSpeak = "设计师为这座老建筑赋予了新的生命。"
+    ),
+    Exercise(
+        id = "u257_s5_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Dari kampus ke dunia kerja membutuhkan masa transisi adaptasi.",
+        targetHanzi = "从校园 到 职场 需要 一个 适应 过渡 期",
+        targetPinyin = "Cóngxiàoyuán dào zhíchǎng xūyào yígè shìyìng guòdù qī",
+        wordChips = listOf("从校园:Cóngxiàoyuán", "到:dào", "职场:zhíchǎng", "需要:xūyào", "一个:yígè", "适应:shìyìng", "过渡:guòdù", "期:qī"),
+        correctAnswer = "从校园,到,职场,需要,一个,适应,过渡,期",
+        audioToSpeak = "从校园到职场需要一个适应过渡期。"
+    )
+)
+
+val bab257Stage5Part2Exercises = listOf(
+    Exercise(
+        id = "u257_s5_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "过渡",
+        targetPinyin = "guòdù",
+        targetTranslation = "transisi / peralihan",
+        correctAnswer = "transisi / peralihan",
+        audioToSpeak = "过渡",
+        pictureOptions = listOf(
+            PictureOption("u257_s5_p2_p1_1", "transisi / peralihan", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u257_s5_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u257_s5_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u257_s5_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u257_s5_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "显著",
+        targetPinyin = "xiǎnzhù",
+        targetTranslation = "signifikan / mencolok",
+        correctAnswer = "signifikan / mencolok",
+        audioToSpeak = "显著",
+        pictureOptions = listOf(
+            PictureOption("u257_s5_p2_p2_1", "signifikan / mencolok", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u257_s5_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u257_s5_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u257_s5_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u257_s5_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u257_s5_p2_q3_1", "过渡", "guòdù", "transisi / peralihan"),
+            MatchPairItem("u257_s5_p2_q3_2", "显著", "xiǎnzhù", "signifikan / mencolok"),
+            MatchPairItem("u257_s5_p2_q3_3", "诗词", "shīcí", "puisi klasik"),
+            MatchPairItem("u257_s5_p2_q3_4", "诗歌", "shīgē", "puisi / sajak")
+        )
+    ),
+    Exercise(
+        id = "u257_s5_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "transisi / peralihan",
+        sentenceWithBlank = "过渡 (________)",
+        targetHanzi = "过渡",
+        targetPinyin = "guòdù",
+        correctAnswer = "guodu",
+        keyboardKeys = listOf("g", "u", "o", "d", "a", "e", "i", "b", "h", "j", "l", "m"),
+        audioToSpeak = "过渡"
+    ),
+    Exercise(
+        id = "u257_s5_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "signifikan / mencolok",
+        sentenceWithBlank = "显著 (________)",
+        targetHanzi = "显著",
+        targetPinyin = "xiǎnzhù",
+        correctAnswer = "xianzhu",
+        keyboardKeys = listOf("x", "i", "a", "n", "z", "h", "u", "e", "o", "b", "d", "g"),
+        audioToSpeak = "显著"
+    ),
+    Exercise(
+        id = "u257_s5_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "每天 坚持 练习 口语 三个月 效果 非常 显著",
+        targetPinyin = "Měitiān jiānchí liànxí kǒuyǔ sāngèyuè xiàoguǒ fēicháng xiǎnzhù",
+        targetTranslation = "Rutin berlatih berbicara setiap hari selama tiga bulan hasilnya sangat signifikan.",
+        options = listOf(
+            "Rutin berlatih berbicara setiap hari selama tiga bulan hasilnya sangat signifikan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Rutin berlatih berbicara setiap hari selama tiga bulan hasilnya sangat signifikan.",
+        audioToSpeak = "每天坚持练习口语三个月效果非常显著。"
+    ),
+    Exercise(
+        id = "u257_s5_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "文章 这两段 之间 的 过渡 非常 自然",
+        targetPinyin = "Wénzhāng zhèliǎngduàn zhījiān de guòdù fēicháng zìrán",
+        targetTranslation = "Transisi antara kedua paragraf artikel ini sangat halus.",
+        options = listOf(
+            "Transisi antara kedua paragraf artikel ini sangat halus.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Transisi antara kedua paragraf artikel ini sangat halus.",
+        audioToSpeak = "文章这两段之间的过渡非常自然。"
+    ),
+    Exercise(
+        id = "u257_s5_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "每天 坚持 练习 口语 三个月 效果 非常 显著",
+        targetPinyin = "Měitiān jiānchí liànxí kǒuyǔ sāngèyuè xiàoguǒ fēicháng xiǎnzhù",
+        targetTranslation = "Rutin berlatih berbicara setiap hari selama tiga bulan hasilnya sangat signifikan.",
+        sentenceWithBlank = "Rutin berlatih berbicara setiap hari selama tiga bulan hasilnya sangat signifikan. (arti 过渡 = ________)",
+        options = listOf("transisi", "puisi klasik", "puisi", "prosa"),
+        correctAnswer = "transisi",
+        audioToSpeak = "每天坚持练习口语三个月效果非常显著。"
+    ),
+    Exercise(
+        id = "u257_s5_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Rutin berlatih berbicara setiap hari selama tiga bulan hasilnya sangat signifikan.",
+        targetHanzi = "每天 坚持 练习 口语 三个月 效果 非常 显著",
+        targetPinyin = "Měitiān jiānchí liànxí kǒuyǔ sāngèyuè xiàoguǒ fēicháng xiǎnzhù",
+        wordChips = listOf("每天:Měitiān", "坚持:jiānchí", "练习:liànxí", "口语:kǒuyǔ", "三个月:sāngèyuè", "效果:xiàoguǒ", "非常:fēicháng", "显著:xiǎnzhù"),
+        correctAnswer = "每天,坚持,练习,口语,三个月,效果,非常,显著",
+        illustrationRes = 0,
+        audioToSpeak = "每天坚持练习口语三个月效果非常显著。"
+    ),
+    Exercise(
+        id = "u257_s5_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Transisi antara kedua paragraf artikel ini sangat halus.",
+        targetHanzi = "文章 这两段 之间 的 过渡 非常 自然",
+        targetPinyin = "Wénzhāng zhèliǎngduàn zhījiān de guòdù fēicháng zìrán",
+        wordChips = listOf("文章:Wénzhāng", "这两段:zhèliǎngduàn", "之间:zhījiān", "的:de", "过渡:guòdù", "非常:fēicháng", "自然:zìrán"),
+        correctAnswer = "文章,这两段,之间,的,过渡,非常,自然",
+        audioToSpeak = "文章这两段之间的过渡非常自然。"
+    )
+)

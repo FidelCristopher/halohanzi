@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 258 - Stage 6: Sejenak, Kaisar & Membenci
+ * Kosakata: 片刻 (piànkè), 皇帝 (huángdì), 恨 (hèn)
+ */
+
+val bab258Stage6Part1Exercises = listOf(
+    Exercise(
+        id = "u258_s6_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "片刻",
+        targetPinyin = "piànkè",
+        targetTranslation = "sejenak / sesaat",
+        correctAnswer = "sejenak / sesaat",
+        audioToSpeak = "片刻",
+        pictureOptions = listOf(
+            PictureOption("u258_s6_p1_p1_1", "sejenak / sesaat", "", R.drawable.art_action_eat, true),
+            PictureOption("u258_s6_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u258_s6_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u258_s6_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u258_s6_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "皇帝",
+        targetPinyin = "huángdì",
+        targetTranslation = "kaisar",
+        correctAnswer = "kaisar",
+        audioToSpeak = "皇帝",
+        pictureOptions = listOf(
+            PictureOption("u258_s6_p1_p2_1", "kaisar", "", R.drawable.art_tour_travel, true),
+            PictureOption("u258_s6_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u258_s6_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u258_s6_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u258_s6_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u258_s6_p1_q3_1", "片刻", "piànkè", "sejenak / sesaat"),
+            MatchPairItem("u258_s6_p1_q3_2", "皇帝", "huángdì", "kaisar"),
+            MatchPairItem("u258_s6_p1_q3_3", "绘画", "huìhuà", "seni lukis / melukis"),
+            MatchPairItem("u258_s6_p1_q3_4", "漫画", "mànhuà", "komik / kartun")
+        )
+    ),
+    Exercise(
+        id = "u258_s6_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "sejenak / sesaat",
+        sentenceWithBlank = "片刻 (________)",
+        targetHanzi = "片刻",
+        targetPinyin = "piànkè",
+        correctAnswer = "pianke",
+        keyboardKeys = listOf("p", "i", "a", "n", "k", "e", "o", "u", "b", "d", "g", "h"),
+        audioToSpeak = "片刻"
+    ),
+    Exercise(
+        id = "u258_s6_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "kaisar",
+        sentenceWithBlank = "皇帝 (________)",
+        targetHanzi = "皇帝",
+        targetPinyin = "huángdì",
+        correctAnswer = "huangdi",
+        keyboardKeys = listOf("h", "u", "a", "n", "g", "d", "i", "e", "o", "b", "j", "l"),
+        audioToSpeak = "皇帝"
+    ),
+    Exercise(
+        id = "u258_s6_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "请 稍等 片刻 经理 马上 就 过来 见您",
+        targetPinyin = "Qǐng shāoděng piànkè jīnglǐ mǎshàng jiù guòlái jiànnín",
+        targetTranslation = "Mohon tunggu sejenak, manajer segera datang menemui Anda.",
+        options = listOf(
+            "Mohon tunggu sejenak, manajer segera datang menemui Anda.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Mohon tunggu sejenak, manajer segera datang menemui Anda.",
+        audioToSpeak = "请稍等片刻经理马上就过来见您。"
+    ),
+    Exercise(
+        id = "u258_s6_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "北京 故宫 曾是 明清 两代 皇帝 的 皇宫",
+        targetPinyin = "Běijīng Gùgōng céngshì MíngQīng liǎngdài huángdì de huánggōng",
+        targetTranslation = "Kota Terlarang Beijing dulunya adalah istana kaisar Dinasti Ming dan Qing.",
+        options = listOf(
+            "Kota Terlarang Beijing dulunya adalah istana kaisar Dinasti Ming dan Qing.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Kota Terlarang Beijing dulunya adalah istana kaisar Dinasti Ming dan Qing.",
+        audioToSpeak = "北京故宫曾是明清两代皇帝的皇宫。"
+    ),
+    Exercise(
+        id = "u258_s6_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "请 稍等 片刻 经理 马上 就 过来 见您",
+        targetPinyin = "Qǐng shāoděng piànkè jīnglǐ mǎshàng jiù guòlái jiànnín",
+        targetTranslation = "Mohon tunggu sejenak, manajer segera datang menemui Anda.",
+        sentenceWithBlank = "Mohon tunggu sejenak, manajer segera datang menemui Anda. (arti 片刻 = ________)",
+        options = listOf("sejenak", "seni lukis", "komik", "kaligrafi dan lukisan"),
+        correctAnswer = "sejenak",
+        audioToSpeak = "请稍等片刻经理马上就过来见您。"
+    ),
+    Exercise(
+        id = "u258_s6_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Mohon tunggu sejenak, manajer segera datang menemui Anda.",
+        targetHanzi = "请 稍等 片刻 经理 马上 就 过来 见您",
+        targetPinyin = "Qǐng shāoděng piànkè jīnglǐ mǎshàng jiù guòlái jiànnín",
+        wordChips = listOf("请:Qǐng", "稍等:shāoděng", "片刻:piànkè", "经理:jīnglǐ", "马上:mǎshàng", "就:jiù", "过来:guòlái", "见您:jiànnín"),
+        correctAnswer = "请,稍等,片刻,经理,马上,就,过来,见您",
+        illustrationRes = 0,
+        audioToSpeak = "请稍等片刻经理马上就过来见您。"
+    ),
+    Exercise(
+        id = "u258_s6_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Kota Terlarang Beijing dulunya adalah istana kaisar Dinasti Ming dan Qing.",
+        targetHanzi = "北京 故宫 曾是 明清 两代 皇帝 的 皇宫",
+        targetPinyin = "Běijīng Gùgōng céngshì MíngQīng liǎngdài huángdì de huánggōng",
+        wordChips = listOf("北京:Běijīng", "故宫:Gùgōng", "曾是:céngshì", "明清:MíngQīng", "两代:liǎngdài", "皇帝:huángdì", "的:de", "皇宫:huánggōng"),
+        correctAnswer = "北京,故宫,曾是,明清,两代,皇帝,的,皇宫",
+        audioToSpeak = "北京故宫曾是明清两代皇帝的皇宫。"
+    )
+)
+
+val bab258Stage6Part2Exercises = listOf(
+    Exercise(
+        id = "u258_s6_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "皇帝",
+        targetPinyin = "huángdì",
+        targetTranslation = "kaisar",
+        correctAnswer = "kaisar",
+        audioToSpeak = "皇帝",
+        pictureOptions = listOf(
+            PictureOption("u258_s6_p2_p1_1", "kaisar", "", R.drawable.art_two_friends, true),
+            PictureOption("u258_s6_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u258_s6_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u258_s6_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u258_s6_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "恨",
+        targetPinyin = "hèn",
+        targetTranslation = "membenci / menyesali",
+        correctAnswer = "membenci / menyesali",
+        audioToSpeak = "恨",
+        pictureOptions = listOf(
+            PictureOption("u258_s6_p2_p2_1", "membenci / menyesali", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u258_s6_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u258_s6_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u258_s6_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u258_s6_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u258_s6_p2_q3_1", "皇帝", "huángdì", "kaisar"),
+            MatchPairItem("u258_s6_p2_q3_2", "恨", "hèn", "membenci / menyesali"),
+            MatchPairItem("u258_s6_p2_q3_3", "绘画", "huìhuà", "seni lukis / melukis"),
+            MatchPairItem("u258_s6_p2_q3_4", "漫画", "mànhuà", "komik / kartun")
+        )
+    ),
+    Exercise(
+        id = "u258_s6_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "kaisar",
+        sentenceWithBlank = "皇帝 (________)",
+        targetHanzi = "皇帝",
+        targetPinyin = "huángdì",
+        correctAnswer = "huangdi",
+        keyboardKeys = listOf("h", "u", "a", "n", "g", "d", "i", "e", "o", "b", "j", "l"),
+        audioToSpeak = "皇帝"
+    ),
+    Exercise(
+        id = "u258_s6_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "membenci / menyesali",
+        sentenceWithBlank = "恨 (________)",
+        targetHanzi = "恨",
+        targetPinyin = "hèn",
+        correctAnswer = "hen",
+        keyboardKeys = listOf("h", "e", "n", "a", "i", "o", "u", "b", "d", "g", "j", "l"),
+        audioToSpeak = "恨"
+    ),
+    Exercise(
+        id = "u258_s6_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "别把 过去的 不愉快 一直 放在 心上 恨 别人",
+        targetPinyin = "Biébǎ guòqùde bùyúkuài yìzhí fàngzài xīnshàng hèn biérén",
+        targetTranslation = "Jangan terus menyimpan kekesalan masa lalu dan membenci orang lain.",
+        options = listOf(
+            "Jangan terus menyimpan kekesalan masa lalu dan membenci orang lain.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Jangan terus menyimpan kekesalan masa lalu dan membenci orang lain.",
+        audioToSpeak = "别把过去的不愉快一直放在心上恨别人。"
+    ),
+    Exercise(
+        id = "u258_s6_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "午休 时 闭目 休息 片刻 下午 更有 精神",
+        targetPinyin = "Wǔxiū shí bìmù xiūxi piànkè xiàwǔ gèngyǒu jīngshen",
+        targetTranslation = "Saat istirahat siang pejamkan mata sejenak agar sore lebih segar.",
+        options = listOf(
+            "Saat istirahat siang pejamkan mata sejenak agar sore lebih segar.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saat istirahat siang pejamkan mata sejenak agar sore lebih segar.",
+        audioToSpeak = "午休时闭目休息片刻下午更有精神。"
+    ),
+    Exercise(
+        id = "u258_s6_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "别把 过去的 不愉快 一直 放在 心上 恨 别人",
+        targetPinyin = "Biébǎ guòqùde bùyúkuài yìzhí fàngzài xīnshàng hèn biérén",
+        targetTranslation = "Jangan terus menyimpan kekesalan masa lalu dan membenci orang lain.",
+        sentenceWithBlank = "Jangan terus menyimpan kekesalan masa lalu dan membenci orang lain. (arti 皇帝 = ________)",
+        options = listOf("kaisar", "seni lukis", "komik", "kaligrafi dan lukisan"),
+        correctAnswer = "kaisar",
+        audioToSpeak = "别把过去的不愉快一直放在心上恨别人。"
+    ),
+    Exercise(
+        id = "u258_s6_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Jangan terus menyimpan kekesalan masa lalu dan membenci orang lain.",
+        targetHanzi = "别把 过去的 不愉快 一直 放在 心上 恨 别人",
+        targetPinyin = "Biébǎ guòqùde bùyúkuài yìzhí fàngzài xīnshàng hèn biérén",
+        wordChips = listOf("别把:Biébǎ", "过去的:guòqùde", "不愉快:bùyúkuài", "一直:yìzhí", "放在:fàngzài", "心上:xīnshàng", "恨:hèn", "别人:biérén"),
+        correctAnswer = "别把,过去的,不愉快,一直,放在,心上,恨,别人",
+        illustrationRes = 0,
+        audioToSpeak = "别把过去的不愉快一直放在心上恨别人。"
+    ),
+    Exercise(
+        id = "u258_s6_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Saat istirahat siang pejamkan mata sejenak agar sore lebih segar.",
+        targetHanzi = "午休 时 闭目 休息 片刻 下午 更有 精神",
+        targetPinyin = "Wǔxiū shí bìmù xiūxi piànkè xiàwǔ gèngyǒu jīngshen",
+        wordChips = listOf("午休:Wǔxiū", "时:shí", "闭目:bìmù", "休息:xiūxi", "片刻:piànkè", "下午:xiàwǔ", "更有:gèngyǒu", "精神:jīngshen"),
+        correctAnswer = "午休,时,闭目,休息,片刻,下午,更有,精神",
+        audioToSpeak = "午休时闭目休息片刻下午更有精神。"
+    )
+)
