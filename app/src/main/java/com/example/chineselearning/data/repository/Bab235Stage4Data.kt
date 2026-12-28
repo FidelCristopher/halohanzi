@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 235 - Stage 4: Daerah Asal, Memanfaatkan & Kembali
+ * Kosakata: 产地 (chǎndì), 趁 (chèn), 归 (guī)
+ */
+
+val bab235Stage4Part1Exercises = listOf(
+    Exercise(
+        id = "u235_s4_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "产地",
+        targetPinyin = "chǎndì",
+        targetTranslation = "daerah asal produksi",
+        correctAnswer = "daerah asal produksi",
+        audioToSpeak = "产地",
+        pictureOptions = listOf(
+            PictureOption("u235_s4_p1_p1_1", "daerah asal produksi", "", R.drawable.art_edu_study, true),
+            PictureOption("u235_s4_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u235_s4_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u235_s4_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u235_s4_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "趁",
+        targetPinyin = "chèn",
+        targetTranslation = "mumpung / memanfaatkan",
+        correctAnswer = "mumpung / memanfaatkan",
+        audioToSpeak = "趁",
+        pictureOptions = listOf(
+            PictureOption("u235_s4_p1_p2_1", "mumpung / memanfaatkan", "", R.drawable.art_tour_travel, true),
+            PictureOption("u235_s4_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u235_s4_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u235_s4_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u235_s4_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u235_s4_p1_q3_1", "产地", "chǎndì", "daerah asal produksi"),
+            MatchPairItem("u235_s4_p1_q3_2", "趁", "chèn", "mumpung / memanfaatkan"),
+            MatchPairItem("u235_s4_p1_q3_3", "步骤", "bùzhòu", "langkah / tahapan"),
+            MatchPairItem("u235_s4_p1_q3_4", "初步", "chūbù", "awal / pendahuluan")
+        )
+    ),
+    Exercise(
+        id = "u235_s4_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "daerah asal produksi",
+        sentenceWithBlank = "产地 (________)",
+        targetHanzi = "产地",
+        targetPinyin = "chǎndì",
+        correctAnswer = "chandi",
+        keyboardKeys = listOf("c", "h", "a", "n", "d", "i", "e", "o", "u", "b", "g", "j"),
+        audioToSpeak = "产地"
+    ),
+    Exercise(
+        id = "u235_s4_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "mumpung / memanfaatkan",
+        sentenceWithBlank = "趁 (________)",
+        targetHanzi = "趁",
+        targetPinyin = "chèn",
+        correctAnswer = "chen",
+        keyboardKeys = listOf("c", "h", "e", "n", "a", "i", "o", "u", "b", "d", "g", "j"),
+        audioToSpeak = "趁"
+    ),
+    Exercise(
+        id = "u235_s4_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "买 水果 时 我 喜欢 看看 产地",
+        targetPinyin = "Mǎi shuǐguǒ shí wǒ xǐhuan kànkan chǎndì",
+        targetTranslation = "Saat membeli buah, saya suka melihat daerah asal produksinya.",
+        options = listOf(
+            "Saat membeli buah, saya suka melihat daerah asal produksinya.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saat membeli buah, saya suka melihat daerah asal produksinya.",
+        audioToSpeak = "买水果时我喜欢看看产地。"
+    ),
+    Exercise(
+        id = "u235_s4_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "趁 今天 天气好 我们 去 公园 散步 吧",
+        targetPinyin = "Chèn jīntiān tiānqìhǎo wǒmen qù gōngyuán sànbù ba",
+        targetTranslation = "Mumpung cuaca hari ini cerah, ayo kita jalan santai di taman.",
+        options = listOf(
+            "Mumpung cuaca hari ini cerah, ayo kita jalan santai di taman.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Mumpung cuaca hari ini cerah, ayo kita jalan santai di taman.",
+        audioToSpeak = "趁今天天气好我们去公园散步吧。"
+    ),
+    Exercise(
+        id = "u235_s4_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "买 水果 时 我 喜欢 看看 产地",
+        targetPinyin = "Mǎi shuǐguǒ shí wǒ xǐhuan kànkan chǎndì",
+        targetTranslation = "Saat membeli buah, saya suka melihat daerah asal produksinya.",
+        sentenceWithBlank = "Saat membeli buah, saya suka melihat daerah asal produksinya. (arti 产地 = ________)",
+        options = listOf("daerah asal produksi", "langkah", "awal", "progres"),
+        correctAnswer = "daerah asal produksi",
+        audioToSpeak = "买水果时我喜欢看看产地。"
+    ),
+    Exercise(
+        id = "u235_s4_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Saat membeli buah, saya suka melihat daerah asal produksinya.",
+        targetHanzi = "买 水果 时 我 喜欢 看看 产地",
+        targetPinyin = "Mǎi shuǐguǒ shí wǒ xǐhuan kànkan chǎndì",
+        wordChips = listOf("买:Mǎi", "水果:shuǐguǒ", "时:shí", "我:wǒ", "喜欢:xǐhuan", "看看:kànkan", "产地:chǎndì"),
+        correctAnswer = "买,水果,时,我,喜欢,看看,产地",
+        illustrationRes = 0,
+        audioToSpeak = "买水果时我喜欢看看产地。"
+    ),
+    Exercise(
+        id = "u235_s4_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Mumpung cuaca hari ini cerah, ayo kita jalan santai di taman.",
+        targetHanzi = "趁 今天 天气好 我们 去 公园 散步 吧",
+        targetPinyin = "Chèn jīntiān tiānqìhǎo wǒmen qù gōngyuán sànbù ba",
+        wordChips = listOf("趁:Chèn", "今天:jīntiān", "天气好:tiānqìhǎo", "我们:wǒmen", "去:qù", "公园:gōngyuán", "散步:sànbù", "吧:ba"),
+        correctAnswer = "趁,今天,天气好,我们,去,公园,散步,吧",
+        audioToSpeak = "趁今天天气好我们去公园散步吧。"
+    )
+)
+
+val bab235Stage4Part2Exercises = listOf(
+    Exercise(
+        id = "u235_s4_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "趁",
+        targetPinyin = "chèn",
+        targetTranslation = "mumpung / memanfaatkan",
+        correctAnswer = "mumpung / memanfaatkan",
+        audioToSpeak = "趁",
+        pictureOptions = listOf(
+            PictureOption("u235_s4_p2_p1_1", "mumpung / memanfaatkan", "", R.drawable.art_two_friends, true),
+            PictureOption("u235_s4_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u235_s4_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u235_s4_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u235_s4_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "归",
+        targetPinyin = "guī",
+        targetTranslation = "kembali / menjadi milik",
+        correctAnswer = "kembali / menjadi milik",
+        audioToSpeak = "归",
+        pictureOptions = listOf(
+            PictureOption("u235_s4_p2_p2_1", "kembali / menjadi milik", "", R.drawable.art_food_noodles, true),
+            PictureOption("u235_s4_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u235_s4_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u235_s4_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u235_s4_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u235_s4_p2_q3_1", "趁", "chèn", "mumpung / memanfaatkan"),
+            MatchPairItem("u235_s4_p2_q3_2", "归", "guī", "kembali / menjadi milik"),
+            MatchPairItem("u235_s4_p2_q3_3", "步骤", "bùzhòu", "langkah / tahapan"),
+            MatchPairItem("u235_s4_p2_q3_4", "初步", "chūbù", "awal / pendahuluan")
+        )
+    ),
+    Exercise(
+        id = "u235_s4_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "mumpung / memanfaatkan",
+        sentenceWithBlank = "趁 (________)",
+        targetHanzi = "趁",
+        targetPinyin = "chèn",
+        correctAnswer = "chen",
+        keyboardKeys = listOf("c", "h", "e", "n", "a", "i", "o", "u", "b", "d", "g", "j"),
+        audioToSpeak = "趁"
+    ),
+    Exercise(
+        id = "u235_s4_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "kembali / menjadi milik",
+        sentenceWithBlank = "归 (________)",
+        targetHanzi = "归",
+        targetPinyin = "guī",
+        correctAnswer = "gui",
+        keyboardKeys = listOf("g", "u", "i", "a", "e", "o", "b", "d", "h", "j", "l", "m"),
+        audioToSpeak = "归"
+    ),
+    Exercise(
+        id = "u235_s4_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这 件 事情 归 我 负责 请 放心",
+        targetPinyin = "Zhè jiàn shìqing guī wǒ fùzé qǐng fàngxīn",
+        targetTranslation = "Urusan ini menjadi tanggung jawab saya, silakan tenang saja.",
+        options = listOf(
+            "Urusan ini menjadi tanggung jawab saya, silakan tenang saja.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Urusan ini menjadi tanggung jawab saya, silakan tenang saja.",
+        audioToSpeak = "这件事情归我负责请放心。"
+    ),
+    Exercise(
+        id = "u235_s4_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "趁 年轻 多 学 几 项 实用 技能",
+        targetPinyin = "Chèn niánqīng duō xué jǐ xiàng shíyòng jìnéng",
+        targetTranslation = "Mumpung masih muda, pelajari lebih banyak keterampilan praktis.",
+        options = listOf(
+            "Mumpung masih muda, pelajari lebih banyak keterampilan praktis.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Mumpung masih muda, pelajari lebih banyak keterampilan praktis.",
+        audioToSpeak = "趁年轻多学几项实用技能。"
+    ),
+    Exercise(
+        id = "u235_s4_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "这 件 事情 归 我 负责 请 放心",
+        targetPinyin = "Zhè jiàn shìqing guī wǒ fùzé qǐng fàngxīn",
+        targetTranslation = "Urusan ini menjadi tanggung jawab saya, silakan tenang saja.",
+        sentenceWithBlank = "Urusan ini menjadi tanggung jawab saya, silakan tenang saja. (arti 趁 = ________)",
+        options = listOf("mumpung", "langkah", "awal", "progres"),
+        correctAnswer = "mumpung",
+        audioToSpeak = "这件事情归我负责请放心。"
+    ),
+    Exercise(
+        id = "u235_s4_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Urusan ini menjadi tanggung jawab saya, silakan tenang saja.",
+        targetHanzi = "这 件 事情 归 我 负责 请 放心",
+        targetPinyin = "Zhè jiàn shìqing guī wǒ fùzé qǐng fàngxīn",
+        wordChips = listOf("这:Zhè", "件:jiàn", "事情:shìqing", "归:guī", "我:wǒ", "负责:fùzé", "请:qǐng", "放心:fàngxīn"),
+        correctAnswer = "这,件,事情,归,我,负责,请,放心",
+        illustrationRes = 0,
+        audioToSpeak = "这件事情归我负责请放心。"
+    ),
+    Exercise(
+        id = "u235_s4_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Mumpung masih muda, pelajari lebih banyak keterampilan praktis.",
+        targetHanzi = "趁 年轻 多 学 几 项 实用 技能",
+        targetPinyin = "Chèn niánqīng duō xué jǐ xiàng shíyòng jìnéng",
+        wordChips = listOf("趁:Chèn", "年轻:niánqīng", "多:duō", "学:xué", "几:jǐ", "项:xiàng", "实用:shíyòng", "技能:jìnéng"),
+        correctAnswer = "趁,年轻,多,学,几,项,实用,技能",
+        audioToSpeak = "趁年轻多学几项实用技能。"
+    )
+)

@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 234 - Stage 3: Lorong, Jalur & Umum Dipakai
+ * Kosakata: 通道 (tōngdào), 途径 (tújìng), 通用 (tōngyòng)
+ */
+
+val bab234Stage3Part1Exercises = listOf(
+    Exercise(
+        id = "u234_s3_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "通道",
+        targetPinyin = "tōngdào",
+        targetTranslation = "lorong / jalur",
+        correctAnswer = "lorong / jalur",
+        audioToSpeak = "通道",
+        pictureOptions = listOf(
+            PictureOption("u234_s3_p1_p1_1", "lorong / jalur", "", R.drawable.art_tour_travel, true),
+            PictureOption("u234_s3_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u234_s3_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u234_s3_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u234_s3_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "途径",
+        targetPinyin = "tújìng",
+        targetTranslation = "cara / jalur",
+        correctAnswer = "cara / jalur",
+        audioToSpeak = "途径",
+        pictureOptions = listOf(
+            PictureOption("u234_s3_p1_p2_1", "cara / jalur", "", R.drawable.art_two_friends, true),
+            PictureOption("u234_s3_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u234_s3_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u234_s3_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u234_s3_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u234_s3_p1_q3_1", "通道", "tōngdào", "lorong / jalur"),
+            MatchPairItem("u234_s3_p1_q3_2", "途径", "tújìng", "cara / jalur"),
+            MatchPairItem("u234_s3_p1_q3_3", "传达", "chuándá", "menyampaikan"),
+            MatchPairItem("u234_s3_p1_q3_4", "传输", "chuánshū", "mengirimkan / transmisi")
+        )
+    ),
+    Exercise(
+        id = "u234_s3_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "lorong / jalur",
+        sentenceWithBlank = "通道 (________)",
+        targetHanzi = "通道",
+        targetPinyin = "tōngdào",
+        correctAnswer = "tongdao",
+        keyboardKeys = listOf("t", "o", "n", "g", "d", "a", "e", "i", "u", "b", "h", "j"),
+        audioToSpeak = "通道"
+    ),
+    Exercise(
+        id = "u234_s3_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "cara / jalur",
+        sentenceWithBlank = "途径 (________)",
+        targetHanzi = "途径",
+        targetPinyin = "tújìng",
+        correctAnswer = "tujing",
+        keyboardKeys = listOf("t", "u", "j", "i", "n", "g", "a", "e", "o", "b", "d", "h"),
+        audioToSpeak = "途径"
+    ),
+    Exercise(
+        id = "u234_s3_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "请 不要 在 安全 通道 里 堆放 物品",
+        targetPinyin = "Qǐng búyào zài ānquán tōngdào lǐ duīfàng wùpǐn",
+        targetTranslation = "Mohon jangan menumpuk barang di jalur evakuasi.",
+        options = listOf(
+            "Mohon jangan menumpuk barang di jalur evakuasi.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Mohon jangan menumpuk barang di jalur evakuasi.",
+        audioToSpeak = "请不要在安全通道里堆放物品。"
+    ),
+    Exercise(
+        id = "u234_s3_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "阅读 是 增长 知识 的 重要 途径",
+        targetPinyin = "Yuèdú shì zēngzhǎng zhīshi de zhòngyào tújìng",
+        targetTranslation = "Membaca adalah jalur penting untuk menambah pengetahuan.",
+        options = listOf(
+            "Membaca adalah jalur penting untuk menambah pengetahuan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Membaca adalah jalur penting untuk menambah pengetahuan.",
+        audioToSpeak = "阅读是增长知识的重要途径。"
+    ),
+    Exercise(
+        id = "u234_s3_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "请 不要 在 安全 通道 里 堆放 物品",
+        targetPinyin = "Qǐng búyào zài ānquán tōngdào lǐ duīfàng wùpǐn",
+        targetTranslation = "Mohon jangan menumpuk barang di jalur evakuasi.",
+        sentenceWithBlank = "Mohon jangan menumpuk barang di jalur evakuasi. (arti 通道 = ________)",
+        options = listOf("lorong", "menyampaikan", "mengirimkan", "komunikasi"),
+        correctAnswer = "lorong",
+        audioToSpeak = "请不要在安全通道里堆放物品。"
+    ),
+    Exercise(
+        id = "u234_s3_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Mohon jangan menumpuk barang di jalur evakuasi.",
+        targetHanzi = "请 不要 在 安全 通道 里 堆放 物品",
+        targetPinyin = "Qǐng búyào zài ānquán tōngdào lǐ duīfàng wùpǐn",
+        wordChips = listOf("请:Qǐng", "不要:búyào", "在:zài", "安全:ānquán", "通道:tōngdào", "里:lǐ", "堆放:duīfàng", "物品:wùpǐn"),
+        correctAnswer = "请,不要,在,安全,通道,里,堆放,物品",
+        illustrationRes = 0,
+        audioToSpeak = "请不要在安全通道里堆放物品。"
+    ),
+    Exercise(
+        id = "u234_s3_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Membaca adalah jalur penting untuk menambah pengetahuan.",
+        targetHanzi = "阅读 是 增长 知识 的 重要 途径",
+        targetPinyin = "Yuèdú shì zēngzhǎng zhīshi de zhòngyào tújìng",
+        wordChips = listOf("阅读:Yuèdú", "是:shì", "增长:zēngzhǎng", "知识:zhīshi", "的:de", "重要:zhòngyào", "途径:tújìng"),
+        correctAnswer = "阅读,是,增长,知识,的,重要,途径",
+        audioToSpeak = "阅读是增长知识的重要途径。"
+    )
+)
+
+val bab234Stage3Part2Exercises = listOf(
+    Exercise(
+        id = "u234_s3_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "途径",
+        targetPinyin = "tújìng",
+        targetTranslation = "cara / jalur",
+        correctAnswer = "cara / jalur",
+        audioToSpeak = "途径",
+        pictureOptions = listOf(
+            PictureOption("u234_s3_p2_p1_1", "cara / jalur", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u234_s3_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u234_s3_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u234_s3_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u234_s3_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "通用",
+        targetPinyin = "tōngyòng",
+        targetTranslation = "berlaku umum",
+        correctAnswer = "berlaku umum",
+        audioToSpeak = "通用",
+        pictureOptions = listOf(
+            PictureOption("u234_s3_p2_p2_1", "berlaku umum", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u234_s3_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u234_s3_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u234_s3_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u234_s3_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u234_s3_p2_q3_1", "途径", "tújìng", "cara / jalur"),
+            MatchPairItem("u234_s3_p2_q3_2", "通用", "tōngyòng", "berlaku umum"),
+            MatchPairItem("u234_s3_p2_q3_3", "传达", "chuándá", "menyampaikan"),
+            MatchPairItem("u234_s3_p2_q3_4", "传输", "chuánshū", "mengirimkan / transmisi")
+        )
+    ),
+    Exercise(
+        id = "u234_s3_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "cara / jalur",
+        sentenceWithBlank = "途径 (________)",
+        targetHanzi = "途径",
+        targetPinyin = "tújìng",
+        correctAnswer = "tujing",
+        keyboardKeys = listOf("t", "u", "j", "i", "n", "g", "a", "e", "o", "b", "d", "h"),
+        audioToSpeak = "途径"
+    ),
+    Exercise(
+        id = "u234_s3_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "berlaku umum",
+        sentenceWithBlank = "通用 (________)",
+        targetHanzi = "通用",
+        targetPinyin = "tōngyòng",
+        correctAnswer = "tongyong",
+        keyboardKeys = listOf("t", "o", "n", "g", "y", "a", "e", "i", "u", "b", "d", "h"),
+        audioToSpeak = "通用"
+    ),
+    Exercise(
+        id = "u234_s3_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这 种 充电 接口 几乎 全球 通用",
+        targetPinyin = "Zhè zhǒng chōngdiàn jiēkǒu jīhū quánqiú tōngyòng",
+        targetTranslation = "Port pengisi daya jenis ini hampir berlaku umum di seluruh dunia.",
+        options = listOf(
+            "Port pengisi daya jenis ini hampir berlaku umum di seluruh dunia.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Port pengisi daya jenis ini hampir berlaku umum di seluruh dunia.",
+        audioToSpeak = "这种充电接口几乎全球通用。"
+    ),
+    Exercise(
+        id = "u234_s3_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "机场 为 老人 开通 了 绿色 通道",
+        targetPinyin = "Jīchǎng wèi lǎorén kāitōng le lǜsè tōngdào",
+        targetTranslation = "Bandara membuka jalur prioritas untuk lansia.",
+        options = listOf(
+            "Bandara membuka jalur prioritas untuk lansia.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Bandara membuka jalur prioritas untuk lansia.",
+        audioToSpeak = "机场为老人开通了绿色通道。"
+    ),
+    Exercise(
+        id = "u234_s3_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "这 种 充电 接口 几乎 全球 通用",
+        targetPinyin = "Zhè zhǒng chōngdiàn jiēkǒu jīhū quánqiú tōngyòng",
+        targetTranslation = "Port pengisi daya jenis ini hampir berlaku umum di seluruh dunia.",
+        sentenceWithBlank = "Port pengisi daya jenis ini hampir berlaku umum di seluruh dunia. (arti 途径 = ________)",
+        options = listOf("cara", "menyampaikan", "mengirimkan", "komunikasi"),
+        correctAnswer = "cara",
+        audioToSpeak = "这种充电接口几乎全球通用。"
+    ),
+    Exercise(
+        id = "u234_s3_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Port pengisi daya jenis ini hampir berlaku umum di seluruh dunia.",
+        targetHanzi = "这 种 充电 接口 几乎 全球 通用",
+        targetPinyin = "Zhè zhǒng chōngdiàn jiēkǒu jīhū quánqiú tōngyòng",
+        wordChips = listOf("这:Zhè", "种:zhǒng", "充电:chōngdiàn", "接口:jiēkǒu", "几乎:jīhū", "全球:quánqiú", "通用:tōngyòng"),
+        correctAnswer = "这,种,充电,接口,几乎,全球,通用",
+        illustrationRes = 0,
+        audioToSpeak = "这种充电接口几乎全球通用。"
+    ),
+    Exercise(
+        id = "u234_s3_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Bandara membuka jalur prioritas untuk lansia.",
+        targetHanzi = "机场 为 老人 开通 了 绿色 通道",
+        targetPinyin = "Jīchǎng wèi lǎorén kāitōng le lǜsè tōngdào",
+        wordChips = listOf("机场:Jīchǎng", "为:wèi", "老人:lǎorén", "开通:kāitōng", "了:le", "绿色:lǜsè", "通道:tōngdào"),
+        correctAnswer = "机场,为,老人,开通,了,绿色,通道",
+        audioToSpeak = "机场为老人开通了绿色通道。"
+    )
+)

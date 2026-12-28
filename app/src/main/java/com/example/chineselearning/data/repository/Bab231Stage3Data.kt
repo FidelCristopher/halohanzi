@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 231 - Stage 3: Kondisi & Permukaan Jalan
+ * Kosakata: 路况 (lùkuàng), 路面 (lùmiàn), 赶忙 (gǎnmáng)
+ */
+
+val bab231Stage3Part1Exercises = listOf(
+    Exercise(
+        id = "u231_s3_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "路况",
+        targetPinyin = "lùkuàng",
+        targetTranslation = "kondisi jalan",
+        correctAnswer = "kondisi jalan",
+        audioToSpeak = "路况",
+        pictureOptions = listOf(
+            PictureOption("u231_s3_p1_p1_1", "kondisi jalan", "", R.drawable.art_edu_study, true),
+            PictureOption("u231_s3_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u231_s3_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u231_s3_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u231_s3_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "路面",
+        targetPinyin = "lùmiàn",
+        targetTranslation = "permukaan jalan",
+        correctAnswer = "permukaan jalan",
+        audioToSpeak = "路面",
+        pictureOptions = listOf(
+            PictureOption("u231_s3_p1_p2_1", "permukaan jalan", "", R.drawable.art_tour_travel, true),
+            PictureOption("u231_s3_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u231_s3_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u231_s3_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u231_s3_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u231_s3_p1_q3_1", "路况", "lùkuàng", "kondisi jalan"),
+            MatchPairItem("u231_s3_p1_q3_2", "路面", "lùmiàn", "permukaan jalan"),
+            MatchPairItem("u231_s3_p1_q3_3", "港口", "gǎngkǒu", "pelabuhan"),
+            MatchPairItem("u231_s3_p1_q3_4", "航空", "hángkōng", "penerbangan")
+        )
+    ),
+    Exercise(
+        id = "u231_s3_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "kondisi jalan",
+        sentenceWithBlank = "路况 (________)",
+        targetHanzi = "路况",
+        targetPinyin = "lùkuàng",
+        correctAnswer = "lukuang",
+        keyboardKeys = listOf("l", "u", "k", "a", "n", "g", "e", "i", "o", "b", "d", "h"),
+        audioToSpeak = "路况"
+    ),
+    Exercise(
+        id = "u231_s3_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "permukaan jalan",
+        sentenceWithBlank = "路面 (________)",
+        targetHanzi = "路面",
+        targetPinyin = "lùmiàn",
+        correctAnswer = "lumian",
+        keyboardKeys = listOf("l", "u", "m", "i", "a", "n", "e", "o", "b", "d", "g", "h"),
+        audioToSpeak = "路面"
+    ),
+    Exercise(
+        id = "u231_s3_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "出门 前 记得 先 看看 路况",
+        targetPinyin = "Chūmén qián jìde xiān kànkan lùkuàng",
+        targetTranslation = "Sebelum keluar rumah, ingat cek kondisi jalan dulu.",
+        options = listOf(
+            "Sebelum keluar rumah, ingat cek kondisi jalan dulu.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Sebelum keluar rumah, ingat cek kondisi jalan dulu.",
+        audioToSpeak = "出门前记得先看看路况。"
+    ),
+    Exercise(
+        id = "u231_s3_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "下 完 雨 后 路面 有点 滑",
+        targetPinyin = "Xià wán yǔ hòu lùmiàn yǒudiǎn huá",
+        targetTranslation = "Setelah hujan reda, permukaan jalan agak licin.",
+        options = listOf(
+            "Setelah hujan reda, permukaan jalan agak licin.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Setelah hujan reda, permukaan jalan agak licin.",
+        audioToSpeak = "下完雨后路面有点滑。"
+    ),
+    Exercise(
+        id = "u231_s3_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "出门 前 记得 先 看看 路况",
+        targetPinyin = "Chūmén qián jìde xiān kànkan lùkuàng",
+        targetTranslation = "Sebelum keluar rumah, ingat cek kondisi jalan dulu.",
+        sentenceWithBlank = "Sebelum keluar rumah, ingat cek kondisi jalan dulu. (arti 路况 = ________)",
+        options = listOf("kondisi jalan", "pelabuhan", "penerbangan", "truk barang"),
+        correctAnswer = "kondisi jalan",
+        audioToSpeak = "出门前记得先看看路况。"
+    ),
+    Exercise(
+        id = "u231_s3_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Sebelum keluar rumah, ingat cek kondisi jalan dulu.",
+        targetHanzi = "出门 前 记得 先 看看 路况",
+        targetPinyin = "Chūmén qián jìde xiān kànkan lùkuàng",
+        wordChips = listOf("出门:Chūmén", "前:qián", "记得:jìde", "先:xiān", "看看:kànkan", "路况:lùkuàng"),
+        correctAnswer = "出门,前,记得,先,看看,路况",
+        illustrationRes = 0,
+        audioToSpeak = "出门前记得先看看路况。"
+    ),
+    Exercise(
+        id = "u231_s3_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Setelah hujan reda, permukaan jalan agak licin.",
+        targetHanzi = "下 完 雨 后 路面 有点 滑",
+        targetPinyin = "Xià wán yǔ hòu lùmiàn yǒudiǎn huá",
+        wordChips = listOf("下:Xià", "完:wán", "雨:yǔ", "后:hòu", "路面:lùmiàn", "有点:yǒudiǎn", "滑:huá"),
+        correctAnswer = "下,完,雨,后,路面,有点,滑",
+        audioToSpeak = "下完雨后路面有点滑。"
+    )
+)
+
+val bab231Stage3Part2Exercises = listOf(
+    Exercise(
+        id = "u231_s3_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "路面",
+        targetPinyin = "lùmiàn",
+        targetTranslation = "permukaan jalan",
+        correctAnswer = "permukaan jalan",
+        audioToSpeak = "路面",
+        pictureOptions = listOf(
+            PictureOption("u231_s3_p2_p1_1", "permukaan jalan", "", R.drawable.art_two_friends, true),
+            PictureOption("u231_s3_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u231_s3_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u231_s3_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u231_s3_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "赶忙",
+        targetPinyin = "gǎnmáng",
+        targetTranslation = "buru-buru",
+        correctAnswer = "buru-buru",
+        audioToSpeak = "赶忙",
+        pictureOptions = listOf(
+            PictureOption("u231_s3_p2_p2_1", "buru-buru", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u231_s3_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u231_s3_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u231_s3_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u231_s3_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u231_s3_p2_q3_1", "路面", "lùmiàn", "permukaan jalan"),
+            MatchPairItem("u231_s3_p2_q3_2", "赶忙", "gǎnmáng", "buru-buru"),
+            MatchPairItem("u231_s3_p2_q3_3", "港口", "gǎngkǒu", "pelabuhan"),
+            MatchPairItem("u231_s3_p2_q3_4", "航空", "hángkōng", "penerbangan")
+        )
+    ),
+    Exercise(
+        id = "u231_s3_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "permukaan jalan",
+        sentenceWithBlank = "路面 (________)",
+        targetHanzi = "路面",
+        targetPinyin = "lùmiàn",
+        correctAnswer = "lumian",
+        keyboardKeys = listOf("l", "u", "m", "i", "a", "n", "e", "o", "b", "d", "g", "h"),
+        audioToSpeak = "路面"
+    ),
+    Exercise(
+        id = "u231_s3_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "buru-buru",
+        sentenceWithBlank = "赶忙 (________)",
+        targetHanzi = "赶忙",
+        targetPinyin = "gǎnmáng",
+        correctAnswer = "ganmang",
+        keyboardKeys = listOf("g", "a", "n", "m", "e", "i", "o", "u", "b", "d", "h", "j"),
+        audioToSpeak = "赶忙"
+    ),
+    Exercise(
+        id = "u231_s3_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "听说 要 堵车 他 赶忙 出门 了",
+        targetPinyin = "Tīngshuō yào dǔchē tā gǎnmáng chūmén le",
+        targetTranslation = "Mendengar akan macet, dia buru-buru keluar rumah.",
+        options = listOf(
+            "Mendengar akan macet, dia buru-buru keluar rumah.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Mendengar akan macet, dia buru-buru keluar rumah.",
+        audioToSpeak = "听说要堵车他赶忙出门了。"
+    ),
+    Exercise(
+        id = "u231_s3_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "雨天 开车 一定要 注意 路面 安全",
+        targetPinyin = "Yǔtiān kāichē yídìngyào zhùyì lùmiàn ānquán",
+        targetTranslation = "Saat menyetir di hari hujan, harus perhatikan keamanan permukaan jalan.",
+        options = listOf(
+            "Saat menyetir di hari hujan, harus perhatikan keamanan permukaan jalan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saat menyetir di hari hujan, harus perhatikan keamanan permukaan jalan.",
+        audioToSpeak = "雨天开车一定要注意路面安全。"
+    ),
+    Exercise(
+        id = "u231_s3_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "听说 要 堵车 他 赶忙 出门 了",
+        targetPinyin = "Tīngshuō yào dǔchē tā gǎnmáng chūmén le",
+        targetTranslation = "Mendengar akan macet, dia buru-buru keluar rumah.",
+        sentenceWithBlank = "Mendengar akan macet, dia buru-buru keluar rumah. (arti 路面 = ________)",
+        options = listOf("permukaan jalan", "pelabuhan", "penerbangan", "truk barang"),
+        correctAnswer = "permukaan jalan",
+        audioToSpeak = "听说要堵车他赶忙出门了。"
+    ),
+    Exercise(
+        id = "u231_s3_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Mendengar akan macet, dia buru-buru keluar rumah.",
+        targetHanzi = "听说 要 堵车 他 赶忙 出门 了",
+        targetPinyin = "Tīngshuō yào dǔchē tā gǎnmáng chūmén le",
+        wordChips = listOf("听说:Tīngshuō", "要:yào", "堵车:dǔchē", "他:tā", "赶忙:gǎnmáng", "出门:chūmén", "了:le"),
+        correctAnswer = "听说,要,堵车,他,赶忙,出门,了",
+        illustrationRes = 0,
+        audioToSpeak = "听说要堵车他赶忙出门了。"
+    ),
+    Exercise(
+        id = "u231_s3_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Saat menyetir di hari hujan, harus perhatikan keamanan permukaan jalan.",
+        targetHanzi = "雨天 开车 一定要 注意 路面 安全",
+        targetPinyin = "Yǔtiān kāichē yídìngyào zhùyì lùmiàn ānquán",
+        wordChips = listOf("雨天:Yǔtiān", "开车:kāichē", "一定要:yídìngyào", "注意:zhùyì", "路面:lùmiàn", "安全:ānquán"),
+        correctAnswer = "雨天,开车,一定要,注意,路面,安全",
+        audioToSpeak = "雨天开车一定要注意路面安全。"
+    )
+)
