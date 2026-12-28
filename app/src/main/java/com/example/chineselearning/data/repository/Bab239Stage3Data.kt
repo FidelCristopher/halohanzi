@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 239 - Stage 3: Terkenal, Unggul & Industri
+ * Kosakata: 出名 (chūmíng), 杰出 (jiéchū), 业 (yè)
+ */
+
+val bab239Stage3Part1Exercises = listOf(
+    Exercise(
+        id = "u239_s3_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "出名",
+        targetPinyin = "chūmíng",
+        targetTranslation = "terkenal",
+        correctAnswer = "terkenal",
+        audioToSpeak = "出名",
+        pictureOptions = listOf(
+            PictureOption("u239_s3_p1_p1_1", "terkenal", "", R.drawable.art_tour_travel, true),
+            PictureOption("u239_s3_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u239_s3_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u239_s3_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u239_s3_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "杰出",
+        targetPinyin = "jiéchū",
+        targetTranslation = "luar biasa / unggul",
+        correctAnswer = "luar biasa / unggul",
+        audioToSpeak = "杰出",
+        pictureOptions = listOf(
+            PictureOption("u239_s3_p1_p2_1", "luar biasa / unggul", "", R.drawable.art_pos_out, true),
+            PictureOption("u239_s3_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u239_s3_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u239_s3_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u239_s3_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u239_s3_p1_q3_1", "出名", "chūmíng", "terkenal"),
+            MatchPairItem("u239_s3_p1_q3_2", "杰出", "jiéchū", "luar biasa / unggul"),
+            MatchPairItem("u239_s3_p1_q3_3", "贸易", "màoyì", "perdagangan"),
+            MatchPairItem("u239_s3_p1_q3_4", "商标", "shāngbiāo", "merek dagang")
+        )
+    ),
+    Exercise(
+        id = "u239_s3_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "terkenal",
+        sentenceWithBlank = "出名 (________)",
+        targetHanzi = "出名",
+        targetPinyin = "chūmíng",
+        correctAnswer = "chuming",
+        keyboardKeys = listOf("c", "h", "u", "m", "i", "n", "g", "a", "e", "o", "b", "d"),
+        audioToSpeak = "出名"
+    ),
+    Exercise(
+        id = "u239_s3_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "luar biasa / unggul",
+        sentenceWithBlank = "杰出 (________)",
+        targetHanzi = "杰出",
+        targetPinyin = "jiéchū",
+        correctAnswer = "jiechu",
+        keyboardKeys = listOf("j", "i", "e", "c", "h", "u", "a", "o", "b", "d", "g", "l"),
+        audioToSpeak = "杰出"
+    ),
+    Exercise(
+        id = "u239_s3_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这家 老字号 面馆 在 当地 很 出名",
+        targetPinyin = "Zhèjiā lǎozìhào miànguǎn zài dāngdì hěn chūmíng",
+        targetTranslation = "Kedai mi legendaris ini sangat terkenal di daerah setempat.",
+        options = listOf(
+            "Kedai mi legendaris ini sangat terkenal di daerah setempat.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Kedai mi legendaris ini sangat terkenal di daerah setempat.",
+        audioToSpeak = "这家老字号面馆在当地很出名。"
+    ),
+    Exercise(
+        id = "u239_s3_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "她 是 一位 非常 杰出 的 建筑 设计师",
+        targetPinyin = "Tā shì yíwèi fēicháng jiéchū de jiànzhù shèjìshī",
+        targetTranslation = "Dia adalah seorang arsitek yang sangat unggul.",
+        options = listOf(
+            "Dia adalah seorang arsitek yang sangat unggul.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Dia adalah seorang arsitek yang sangat unggul.",
+        audioToSpeak = "她是一位非常杰出的建筑设计师。"
+    ),
+    Exercise(
+        id = "u239_s3_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "这家 老字号 面馆 在 当地 很 出名",
+        targetPinyin = "Zhèjiā lǎozìhào miànguǎn zài dāngdì hěn chūmíng",
+        targetTranslation = "Kedai mi legendaris ini sangat terkenal di daerah setempat.",
+        sentenceWithBlank = "Kedai mi legendaris ini sangat terkenal di daerah setempat. (arti 出名 = ________)",
+        options = listOf("terkenal", "perdagangan", "merek dagang", "pengeluaran"),
+        correctAnswer = "terkenal",
+        audioToSpeak = "这家老字号面馆在当地很出名。"
+    ),
+    Exercise(
+        id = "u239_s3_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Kedai mi legendaris ini sangat terkenal di daerah setempat.",
+        targetHanzi = "这家 老字号 面馆 在 当地 很 出名",
+        targetPinyin = "Zhèjiā lǎozìhào miànguǎn zài dāngdì hěn chūmíng",
+        wordChips = listOf("这家:Zhèjiā", "老字号:lǎozìhào", "面馆:miànguǎn", "在:zài", "当地:dāngdì", "很:hěn", "出名:chūmíng"),
+        correctAnswer = "这家,老字号,面馆,在,当地,很,出名",
+        illustrationRes = 0,
+        audioToSpeak = "这家老字号面馆在当地很出名。"
+    ),
+    Exercise(
+        id = "u239_s3_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Dia adalah seorang arsitek yang sangat unggul.",
+        targetHanzi = "她 是 一位 非常 杰出 的 建筑 设计师",
+        targetPinyin = "Tā shì yíwèi fēicháng jiéchū de jiànzhù shèjìshī",
+        wordChips = listOf("她:Tā", "是:shì", "一位:yíwèi", "非常:fēicháng", "杰出:jiéchū", "的:de", "建筑:jiànzhù", "设计师:shèjìshī"),
+        correctAnswer = "她,是,一位,非常,杰出,的,建筑,设计师",
+        audioToSpeak = "她是一位非常杰出的建筑设计师。"
+    )
+)
+
+val bab239Stage3Part2Exercises = listOf(
+    Exercise(
+        id = "u239_s3_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "杰出",
+        targetPinyin = "jiéchū",
+        targetTranslation = "luar biasa / unggul",
+        correctAnswer = "luar biasa / unggul",
+        audioToSpeak = "杰出",
+        pictureOptions = listOf(
+            PictureOption("u239_s3_p2_p1_1", "luar biasa / unggul", "", R.drawable.art_pos_out, true),
+            PictureOption("u239_s3_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u239_s3_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u239_s3_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u239_s3_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "业",
+        targetPinyin = "yè",
+        targetTranslation = "industri / bidang usaha",
+        correctAnswer = "industri / bidang usaha",
+        audioToSpeak = "业",
+        pictureOptions = listOf(
+            PictureOption("u239_s3_p2_p2_1", "industri / bidang usaha", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u239_s3_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u239_s3_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u239_s3_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u239_s3_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u239_s3_p2_q3_1", "杰出", "jiéchū", "luar biasa / unggul"),
+            MatchPairItem("u239_s3_p2_q3_2", "业", "yè", "industri / bidang usaha"),
+            MatchPairItem("u239_s3_p2_q3_3", "贸易", "màoyì", "perdagangan"),
+            MatchPairItem("u239_s3_p2_q3_4", "商标", "shāngbiāo", "merek dagang")
+        )
+    ),
+    Exercise(
+        id = "u239_s3_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "luar biasa / unggul",
+        sentenceWithBlank = "杰出 (________)",
+        targetHanzi = "杰出",
+        targetPinyin = "jiéchū",
+        correctAnswer = "jiechu",
+        keyboardKeys = listOf("j", "i", "e", "c", "h", "u", "a", "o", "b", "d", "g", "l"),
+        audioToSpeak = "杰出"
+    ),
+    Exercise(
+        id = "u239_s3_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "industri / bidang usaha",
+        sentenceWithBlank = "业 (________)",
+        targetHanzi = "业",
+        targetPinyin = "yè",
+        correctAnswer = "ye",
+        keyboardKeys = listOf("y", "e", "a", "i", "o", "u", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "业"
+    ),
+    Exercise(
+        id = "u239_s3_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "近几年 旅游 业 发展 得 非常 迅速",
+        targetPinyin = "Jìnjǐnián lǚyóu yè fāzhǎn de fēicháng xùnsù",
+        targetTranslation = "Beberapa tahun terakhir industri pariwisata berkembang sangat pesat.",
+        options = listOf(
+            "Beberapa tahun terakhir industri pariwisata berkembang sangat pesat.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Beberapa tahun terakhir industri pariwisata berkembang sangat pesat.",
+        audioToSpeak = "近几年旅游业发展得非常迅速。"
+    ),
+    Exercise(
+        id = "u239_s3_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这个 小镇 以 制作 手工 陶瓷 而 出名",
+        targetPinyin = "Zhège xiǎozhèn yǐ zhìzuò shǒugōng táocí ér chūmíng",
+        targetTranslation = "Kota kecil ini terkenal karena kerajinan keramik buatannya.",
+        options = listOf(
+            "Kota kecil ini terkenal karena kerajinan keramik buatannya.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Kota kecil ini terkenal karena kerajinan keramik buatannya.",
+        audioToSpeak = "这个小镇以制作手工陶瓷而出名。"
+    ),
+    Exercise(
+        id = "u239_s3_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "近几年 旅游 业 发展 得 非常 迅速",
+        targetPinyin = "Jìnjǐnián lǚyóu yè fāzhǎn de fēicháng xùnsù",
+        targetTranslation = "Beberapa tahun terakhir industri pariwisata berkembang sangat pesat.",
+        sentenceWithBlank = "Beberapa tahun terakhir industri pariwisata berkembang sangat pesat. (arti 杰出 = ________)",
+        options = listOf("luar biasa", "perdagangan", "merek dagang", "pengeluaran"),
+        correctAnswer = "luar biasa",
+        audioToSpeak = "近几年旅游业发展得非常迅速。"
+    ),
+    Exercise(
+        id = "u239_s3_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Beberapa tahun terakhir industri pariwisata berkembang sangat pesat.",
+        targetHanzi = "近几年 旅游 业 发展 得 非常 迅速",
+        targetPinyin = "Jìnjǐnián lǚyóu yè fāzhǎn de fēicháng xùnsù",
+        wordChips = listOf("近几年:Jìnjǐnián", "旅游:lǚyóu", "业:yè", "发展:fāzhǎn", "得:de", "非常:fēicháng", "迅速:xùnsù"),
+        correctAnswer = "近几年,旅游,业,发展,得,非常,迅速",
+        illustrationRes = 0,
+        audioToSpeak = "近几年旅游业发展得非常迅速。"
+    ),
+    Exercise(
+        id = "u239_s3_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Kota kecil ini terkenal karena kerajinan keramik buatannya.",
+        targetHanzi = "这个 小镇 以 制作 手工 陶瓷 而 出名",
+        targetPinyin = "Zhège xiǎozhèn yǐ zhìzuò shǒugōng táocí ér chūmíng",
+        wordChips = listOf("这个:Zhège", "小镇:xiǎozhèn", "以:yǐ", "制作:zhìzuò", "手工:shǒugōng", "陶瓷:táocí", "而:ér", "出名:chūmíng"),
+        correctAnswer = "这个,小镇,以,制作,手工,陶瓷,而,出名",
+        audioToSpeak = "这个小镇以制作手工陶瓷而出名。"
+    )
+)

@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 240 - Stage 6: Simetris, Merah Muda & Menempel
+ * Kosakata: 对称 (duìchèn), 粉 (fěn), 粘 (zhān)
+ */
+
+val bab240Stage6Part1Exercises = listOf(
+    Exercise(
+        id = "u240_s6_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "对称",
+        targetPinyin = "duìchèn",
+        targetTranslation = "simetris",
+        correctAnswer = "simetris",
+        audioToSpeak = "对称",
+        pictureOptions = listOf(
+            PictureOption("u240_s6_p1_p1_1", "simetris", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u240_s6_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u240_s6_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u240_s6_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u240_s6_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "粉",
+        targetPinyin = "fěn",
+        targetTranslation = "bubuk / merah muda",
+        correctAnswer = "bubuk / merah muda",
+        audioToSpeak = "粉",
+        pictureOptions = listOf(
+            PictureOption("u240_s6_p1_p2_1", "bubuk / merah muda", "", R.drawable.art_edu_study, true),
+            PictureOption("u240_s6_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u240_s6_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u240_s6_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u240_s6_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u240_s6_p1_q3_1", "对称", "duìchèn", "simetris"),
+            MatchPairItem("u240_s6_p1_q3_2", "粉", "fěn", "bubuk / merah muda"),
+            MatchPairItem("u240_s6_p1_q3_3", "畅销", "chàngxiāo", "laris manis"),
+            MatchPairItem("u240_s6_p1_q3_4", "推销", "tuīxiāo", "mempromosikan / menjual")
+        )
+    ),
+    Exercise(
+        id = "u240_s6_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "simetris",
+        sentenceWithBlank = "对称 (________)",
+        targetHanzi = "对称",
+        targetPinyin = "duìchèn",
+        correctAnswer = "duichen",
+        keyboardKeys = listOf("d", "u", "i", "c", "h", "e", "n", "a", "o", "b", "g", "j"),
+        audioToSpeak = "对称"
+    ),
+    Exercise(
+        id = "u240_s6_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "bubuk / merah muda",
+        sentenceWithBlank = "粉 (________)",
+        targetHanzi = "粉",
+        targetPinyin = "fěn",
+        correctAnswer = "fen",
+        keyboardKeys = listOf("f", "e", "n", "a", "i", "o", "u", "b", "d", "g", "h", "j"),
+        audioToSpeak = "粉"
+    ),
+    Exercise(
+        id = "u240_s6_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "中国 传统 建筑 非常 讲究 左右 对称",
+        targetPinyin = "Zhōngguó chuántǒng jiànzhù fēicháng jiǎngjiu zuǒyòu duìchèn",
+        targetTranslation = "Arsitektur tradisional Tiongkok sangat mengutamakan simetri kiri-kanan.",
+        options = listOf(
+            "Arsitektur tradisional Tiongkok sangat mengutamakan simetri kiri-kanan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Arsitektur tradisional Tiongkok sangat mengutamakan simetri kiri-kanan.",
+        audioToSpeak = "中国传统建筑非常讲究左右对称。"
+    ),
+    Exercise(
+        id = "u240_s6_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "春天 公园 里 开满了 粉 红色 的 桃花",
+        targetPinyin = "Chūntiān gōngyuán lǐ kāimǎnle fěn hóngsè de táohuā",
+        targetTranslation = "Di musim semi taman dipenuhi bunga persik berwarna merah muda.",
+        options = listOf(
+            "Di musim semi taman dipenuhi bunga persik berwarna merah muda.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Di musim semi taman dipenuhi bunga persik berwarna merah muda.",
+        audioToSpeak = "春天公园里开满了粉红色的桃花。"
+    ),
+    Exercise(
+        id = "u240_s6_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "中国 传统 建筑 非常 讲究 左右 对称",
+        targetPinyin = "Zhōngguó chuántǒng jiànzhù fēicháng jiǎngjiu zuǒyòu duìchèn",
+        targetTranslation = "Arsitektur tradisional Tiongkok sangat mengutamakan simetri kiri-kanan.",
+        sentenceWithBlank = "Arsitektur tradisional Tiongkok sangat mengutamakan simetri kiri-kanan. (arti 对称 = ________)",
+        options = listOf("simetris", "laris manis", "mempromosikan", "produk olahan"),
+        correctAnswer = "simetris",
+        audioToSpeak = "中国传统建筑非常讲究左右对称。"
+    ),
+    Exercise(
+        id = "u240_s6_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Arsitektur tradisional Tiongkok sangat mengutamakan simetri kiri-kanan.",
+        targetHanzi = "中国 传统 建筑 非常 讲究 左右 对称",
+        targetPinyin = "Zhōngguó chuántǒng jiànzhù fēicháng jiǎngjiu zuǒyòu duìchèn",
+        wordChips = listOf("中国:Zhōngguó", "传统:chuántǒng", "建筑:jiànzhù", "非常:fēicháng", "讲究:jiǎngjiu", "左右:zuǒyòu", "对称:duìchèn"),
+        correctAnswer = "中国,传统,建筑,非常,讲究,左右,对称",
+        illustrationRes = 0,
+        audioToSpeak = "中国传统建筑非常讲究左右对称。"
+    ),
+    Exercise(
+        id = "u240_s6_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Di musim semi taman dipenuhi bunga persik berwarna merah muda.",
+        targetHanzi = "春天 公园 里 开满了 粉 红色 的 桃花",
+        targetPinyin = "Chūntiān gōngyuán lǐ kāimǎnle fěn hóngsè de táohuā",
+        wordChips = listOf("春天:Chūntiān", "公园:gōngyuán", "里:lǐ", "开满了:kāimǎnle", "粉:fěn", "红色:hóngsè", "的:de", "桃花:táohuā"),
+        correctAnswer = "春天,公园,里,开满了,粉,红色,的,桃花",
+        audioToSpeak = "春天公园里开满了粉红色的桃花。"
+    )
+)
+
+val bab240Stage6Part2Exercises = listOf(
+    Exercise(
+        id = "u240_s6_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "粉",
+        targetPinyin = "fěn",
+        targetTranslation = "bubuk / merah muda",
+        correctAnswer = "bubuk / merah muda",
+        audioToSpeak = "粉",
+        pictureOptions = listOf(
+            PictureOption("u240_s6_p2_p1_1", "bubuk / merah muda", "", R.drawable.art_tour_travel, true),
+            PictureOption("u240_s6_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u240_s6_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u240_s6_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u240_s6_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "粘",
+        targetPinyin = "zhān",
+        targetTranslation = "menempel / merekat",
+        correctAnswer = "menempel / merekat",
+        audioToSpeak = "粘",
+        pictureOptions = listOf(
+            PictureOption("u240_s6_p2_p2_1", "menempel / merekat", "", R.drawable.art_two_friends, true),
+            PictureOption("u240_s6_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u240_s6_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u240_s6_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u240_s6_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u240_s6_p2_q3_1", "粉", "fěn", "bubuk / merah muda"),
+            MatchPairItem("u240_s6_p2_q3_2", "粘", "zhān", "menempel / merekat"),
+            MatchPairItem("u240_s6_p2_q3_3", "畅销", "chàngxiāo", "laris manis"),
+            MatchPairItem("u240_s6_p2_q3_4", "推销", "tuīxiāo", "mempromosikan / menjual")
+        )
+    ),
+    Exercise(
+        id = "u240_s6_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "bubuk / merah muda",
+        sentenceWithBlank = "粉 (________)",
+        targetHanzi = "粉",
+        targetPinyin = "fěn",
+        correctAnswer = "fen",
+        keyboardKeys = listOf("f", "e", "n", "a", "i", "o", "u", "b", "d", "g", "h", "j"),
+        audioToSpeak = "粉"
+    ),
+    Exercise(
+        id = "u240_s6_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "menempel / merekat",
+        sentenceWithBlank = "粘 (________)",
+        targetHanzi = "粘",
+        targetPinyin = "zhān",
+        correctAnswer = "zhan",
+        keyboardKeys = listOf("z", "h", "a", "n", "e", "i", "o", "u", "b", "d", "g", "j"),
+        audioToSpeak = "粘"
+    ),
+    Exercise(
+        id = "u240_s6_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "请 用 胶水 把 这张 照片 粘在 本子上",
+        targetPinyin = "Qǐng yòng jiāoshuǐ bǎ zhèzhāng zhàopiàn zhānzài běnzishàng",
+        targetTranslation = "Tolong tempel foto ini di buku catatan dengan lem.",
+        options = listOf(
+            "Tolong tempel foto ini di buku catatan dengan lem.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Tolong tempel foto ini di buku catatan dengan lem.",
+        audioToSpeak = "请用胶水把这张照片粘在本子上。"
+    ),
+    Exercise(
+        id = "u240_s6_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "蝴蝶 的 两只 翅膀 图案 完全 对称",
+        targetPinyin = "Húdié de liǎngzhī chìbǎng tú'àn wánquán duìchèn",
+        targetTranslation = "Pola kedua sayap kupu-kupu itu sepenuhnya simetris.",
+        options = listOf(
+            "Pola kedua sayap kupu-kupu itu sepenuhnya simetris.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Pola kedua sayap kupu-kupu itu sepenuhnya simetris.",
+        audioToSpeak = "蝴蝶的两只翅膀图案完全对称。"
+    ),
+    Exercise(
+        id = "u240_s6_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "请 用 胶水 把 这张 照片 粘在 本子上",
+        targetPinyin = "Qǐng yòng jiāoshuǐ bǎ zhèzhāng zhàopiàn zhānzài běnzishàng",
+        targetTranslation = "Tolong tempel foto ini di buku catatan dengan lem.",
+        sentenceWithBlank = "Tolong tempel foto ini di buku catatan dengan lem. (arti 粉 = ________)",
+        options = listOf("bubuk", "laris manis", "mempromosikan", "produk olahan"),
+        correctAnswer = "bubuk",
+        audioToSpeak = "请用胶水把这张照片粘在本子上。"
+    ),
+    Exercise(
+        id = "u240_s6_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Tolong tempel foto ini di buku catatan dengan lem.",
+        targetHanzi = "请 用 胶水 把 这张 照片 粘在 本子上",
+        targetPinyin = "Qǐng yòng jiāoshuǐ bǎ zhèzhāng zhàopiàn zhānzài běnzishàng",
+        wordChips = listOf("请:Qǐng", "用:yòng", "胶水:jiāoshuǐ", "把:bǎ", "这张:zhèzhāng", "照片:zhàopiàn", "粘在:zhānzài", "本子上:běnzishàng"),
+        correctAnswer = "请,用,胶水,把,这张,照片,粘在,本子上",
+        illustrationRes = 0,
+        audioToSpeak = "请用胶水把这张照片粘在本子上。"
+    ),
+    Exercise(
+        id = "u240_s6_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Pola kedua sayap kupu-kupu itu sepenuhnya simetris.",
+        targetHanzi = "蝴蝶 的 两只 翅膀 图案 完全 对称",
+        targetPinyin = "Húdié de liǎngzhī chìbǎng tú'àn wánquán duìchèn",
+        wordChips = listOf("蝴蝶:Húdié", "的:de", "两只:liǎngzhī", "翅膀:chìbǎng", "图案:tú'àn", "完全:wánquán", "对称:duìchèn"),
+        correctAnswer = "蝴蝶,的,两只,翅膀,图案,完全,对称",
+        audioToSpeak = "蝴蝶的两只翅膀图案完全对称。"
+    )
+)
