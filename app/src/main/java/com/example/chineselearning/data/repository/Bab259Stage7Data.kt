@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 259 - Stage 7: Debu & Bayangan
+ * Kosakata: 灰尘 (huīchén), 影子 (yǐngzi)
+ */
+
+val bab259Stage7Part1Exercises = listOf(
+    Exercise(
+        id = "u259_s7_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "灰尘",
+        targetPinyin = "huīchén",
+        targetTranslation = "debu",
+        correctAnswer = "debu",
+        audioToSpeak = "灰尘",
+        pictureOptions = listOf(
+            PictureOption("u259_s7_p1_p1_1", "debu", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u259_s7_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u259_s7_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u259_s7_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u259_s7_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "影子",
+        targetPinyin = "yǐngzi",
+        targetTranslation = "bayangan",
+        correctAnswer = "bayangan",
+        audioToSpeak = "影子",
+        pictureOptions = listOf(
+            PictureOption("u259_s7_p1_p2_1", "bayangan", "", R.drawable.art_edu_study, true),
+            PictureOption("u259_s7_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u259_s7_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u259_s7_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u259_s7_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u259_s7_p1_q3_1", "灰尘", "huīchén", "debu"),
+            MatchPairItem("u259_s7_p1_q3_2", "影子", "yǐngzi", "bayangan"),
+            MatchPairItem("u259_s7_p1_q3_3", "扮演", "bànyǎn", "memerankan tokoh"),
+            MatchPairItem("u259_s7_p1_q3_4", "主演", "zhǔyǎn", "pemeran utama / membintangi")
+        )
+    ),
+    Exercise(
+        id = "u259_s7_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "debu",
+        sentenceWithBlank = "灰尘 (________)",
+        targetHanzi = "灰尘",
+        targetPinyin = "huīchén",
+        correctAnswer = "huichen",
+        keyboardKeys = listOf("h", "u", "i", "c", "e", "n", "a", "o", "b", "d", "g", "j"),
+        audioToSpeak = "灰尘"
+    ),
+    Exercise(
+        id = "u259_s7_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "bayangan",
+        sentenceWithBlank = "影子 (________)",
+        targetHanzi = "影子",
+        targetPinyin = "yǐngzi",
+        correctAnswer = "yingzi",
+        keyboardKeys = listOf("y", "i", "n", "g", "z", "a", "e", "o", "u", "b", "d", "h"),
+        audioToSpeak = "影子"
+    ),
+    Exercise(
+        id = "u259_s7_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "书架 很久 没 擦 上面 落了 一层 灰尘",
+        targetPinyin = "Shūjià hěnjiǔ méi cā shàngmiàn luòle yìcéng huīchén",
+        targetTranslation = "Rak buku sudah lama tidak dilap, di atasnya tertutup selapis debu.",
+        options = listOf(
+            "Rak buku sudah lama tidak dilap, di atasnya tertutup selapis debu.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Rak buku sudah lama tidak dilap, di atasnya tertutup selapis debu.",
+        audioToSpeak = "书架很久没擦上面落了一层灰尘。"
+    ),
+    Exercise(
+        id = "u259_s7_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "傍晚 夕阳 把 我们的 影子 拉得 很 长",
+        targetPinyin = "Bàngwǎn xīyáng bǎ wǒmende yǐngzi lāde hěn cháng",
+        targetTranslation = "Matahari senja membuat bayangan kami memanjang jauh.",
+        options = listOf(
+            "Matahari senja membuat bayangan kami memanjang jauh.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Matahari senja membuat bayangan kami memanjang jauh.",
+        audioToSpeak = "傍晚夕阳把我们的影子拉得很长。"
+    ),
+    Exercise(
+        id = "u259_s7_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "书架 很久 没 擦 上面 落了 一层 灰尘",
+        targetPinyin = "Shūjià hěnjiǔ méi cā shàngmiàn luòle yìcéng huīchén",
+        targetTranslation = "Rak buku sudah lama tidak dilap, di atasnya tertutup selapis debu.",
+        sentenceWithBlank = "Rak buku sudah lama tidak dilap, di atasnya tertutup selapis debu. (arti 灰尘 = ________)",
+        options = listOf("debu", "memerankan tokoh", "pemeran utama", "naik ke atas panggung"),
+        correctAnswer = "debu",
+        audioToSpeak = "书架很久没擦上面落了一层灰尘。"
+    ),
+    Exercise(
+        id = "u259_s7_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Rak buku sudah lama tidak dilap, di atasnya tertutup selapis debu.",
+        targetHanzi = "书架 很久 没 擦 上面 落了 一层 灰尘",
+        targetPinyin = "Shūjià hěnjiǔ méi cā shàngmiàn luòle yìcéng huīchén",
+        wordChips = listOf("书架:Shūjià", "很久:hěnjiǔ", "没:méi", "擦:cā", "上面:shàngmiàn", "落了:luòle", "一层:yìcéng", "灰尘:huīchén"),
+        correctAnswer = "书架,很久,没,擦,上面,落了,一层,灰尘",
+        illustrationRes = 0,
+        audioToSpeak = "书架很久没擦上面落了一层灰尘。"
+    ),
+    Exercise(
+        id = "u259_s7_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Matahari senja membuat bayangan kami memanjang jauh.",
+        targetHanzi = "傍晚 夕阳 把 我们的 影子 拉得 很 长",
+        targetPinyin = "Bàngwǎn xīyáng bǎ wǒmende yǐngzi lāde hěn cháng",
+        wordChips = listOf("傍晚:Bàngwǎn", "夕阳:xīyáng", "把:bǎ", "我们的:wǒmende", "影子:yǐngzi", "拉得:lāde", "很:hěn", "长:cháng"),
+        correctAnswer = "傍晚,夕阳,把,我们的,影子,拉得,很,长",
+        audioToSpeak = "傍晚夕阳把我们的影子拉得很长。"
+    )
+)
+
+val bab259Stage7Part2Exercises = listOf(
+    Exercise(
+        id = "u259_s7_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "灰尘",
+        targetPinyin = "huīchén",
+        targetTranslation = "debu",
+        correctAnswer = "debu",
+        audioToSpeak = "灰尘",
+        pictureOptions = listOf(
+            PictureOption("u259_s7_p2_p1_1", "debu", "", R.drawable.art_tour_travel, true),
+            PictureOption("u259_s7_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u259_s7_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u259_s7_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u259_s7_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "影子",
+        targetPinyin = "yǐngzi",
+        targetTranslation = "bayangan",
+        correctAnswer = "bayangan",
+        audioToSpeak = "影子",
+        pictureOptions = listOf(
+            PictureOption("u259_s7_p2_p2_1", "bayangan", "", R.drawable.art_two_friends, true),
+            PictureOption("u259_s7_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u259_s7_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u259_s7_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u259_s7_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u259_s7_p2_q3_1", "灰尘", "huīchén", "debu"),
+            MatchPairItem("u259_s7_p2_q3_2", "影子", "yǐngzi", "bayangan"),
+            MatchPairItem("u259_s7_p2_q3_3", "扮演", "bànyǎn", "memerankan tokoh"),
+            MatchPairItem("u259_s7_p2_q3_4", "主演", "zhǔyǎn", "pemeran utama / membintangi")
+        )
+    ),
+    Exercise(
+        id = "u259_s7_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "debu",
+        sentenceWithBlank = "灰尘 (________)",
+        targetHanzi = "灰尘",
+        targetPinyin = "huīchén",
+        correctAnswer = "huichen",
+        keyboardKeys = listOf("h", "u", "i", "c", "e", "n", "a", "o", "b", "d", "g", "j"),
+        audioToSpeak = "灰尘"
+    ),
+    Exercise(
+        id = "u259_s7_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "bayangan",
+        sentenceWithBlank = "影子 (________)",
+        targetHanzi = "影子",
+        targetPinyin = "yǐngzi",
+        correctAnswer = "yingzi",
+        keyboardKeys = listOf("y", "i", "n", "g", "z", "a", "e", "o", "u", "b", "d", "h"),
+        audioToSpeak = "影子"
+    ),
+    Exercise(
+        id = "u259_s7_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "大扫除 时 记得 把 窗台 上的 灰尘 擦干净",
+        targetPinyin = "Dàsǎochú shí jìde bǎ chuāngtái shàngde huīchén cāgānjìng",
+        targetTranslation = "Saat bersih-bersih besar, ingat lap bersih debu di ambang jendela.",
+        options = listOf(
+            "Saat bersih-bersih besar, ingat lap bersih debu di ambang jendela.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saat bersih-bersih besar, ingat lap bersih debu di ambang jendela.",
+        audioToSpeak = "大扫除时记得把窗台上的灰尘擦干净。"
+    ),
+    Exercise(
+        id = "u259_s7_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "路灯 下 地上 映出 大树 摇晃 的 影子",
+        targetPinyin = "Lùdēng xià dìshàng yìngchū dàshù yáohuàng de yǐngzi",
+        targetTranslation = "Di bawah lampu jalan, bayangan pohon besar yang bergoyang tampak di tanah.",
+        options = listOf(
+            "Di bawah lampu jalan, bayangan pohon besar yang bergoyang tampak di tanah.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Di bawah lampu jalan, bayangan pohon besar yang bergoyang tampak di tanah.",
+        audioToSpeak = "路灯下地上映出大树摇晃的影子。"
+    ),
+    Exercise(
+        id = "u259_s7_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "大扫除 时 记得 把 窗台 上的 灰尘 擦干净",
+        targetPinyin = "Dàsǎochú shí jìde bǎ chuāngtái shàngde huīchén cāgānjìng",
+        targetTranslation = "Saat bersih-bersih besar, ingat lap bersih debu di ambang jendela.",
+        sentenceWithBlank = "Saat bersih-bersih besar, ingat lap bersih debu di ambang jendela. (arti 灰尘 = ________)",
+        options = listOf("debu", "memerankan tokoh", "pemeran utama", "naik ke atas panggung"),
+        correctAnswer = "debu",
+        audioToSpeak = "大扫除时记得把窗台上的灰尘擦干净。"
+    ),
+    Exercise(
+        id = "u259_s7_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Saat bersih-bersih besar, ingat lap bersih debu di ambang jendela.",
+        targetHanzi = "大扫除 时 记得 把 窗台 上的 灰尘 擦干净",
+        targetPinyin = "Dàsǎochú shí jìde bǎ chuāngtái shàngde huīchén cāgānjìng",
+        wordChips = listOf("大扫除:Dàsǎochú", "时:shí", "记得:jìde", "把:bǎ", "窗台:chuāngtái", "上的:shàngde", "灰尘:huīchén", "擦干净:cāgānjìng"),
+        correctAnswer = "大扫除,时,记得,把,窗台,上的,灰尘,擦干净",
+        illustrationRes = 0,
+        audioToSpeak = "大扫除时记得把窗台上的灰尘擦干净。"
+    ),
+    Exercise(
+        id = "u259_s7_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Di bawah lampu jalan, bayangan pohon besar yang bergoyang tampak di tanah.",
+        targetHanzi = "路灯 下 地上 映出 大树 摇晃 的 影子",
+        targetPinyin = "Lùdēng xià dìshàng yìngchū dàshù yáohuàng de yǐngzi",
+        wordChips = listOf("路灯:Lùdēng", "下:xià", "地上:dìshàng", "映出:yìngchū", "大树:dàshù", "摇晃:yáohuàng", "的:de", "影子:yǐngzi"),
+        correctAnswer = "路灯,下,地上,映出,大树,摇晃,的,影子",
+        audioToSpeak = "路灯下地上映出大树摇晃的影子。"
+    )
+)

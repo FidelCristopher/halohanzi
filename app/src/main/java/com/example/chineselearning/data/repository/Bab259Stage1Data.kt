@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 259 - Stage 1: Berperan, Pemeran Utama & Naik Panggung
+ * Kosakata: 扮演 (bànyǎn), 主演 (zhǔyǎn), 上台 (shàngtái)
+ */
+
+val bab259Stage1Part1Exercises = listOf(
+    Exercise(
+        id = "u259_s1_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "扮演",
+        targetPinyin = "bànyǎn",
+        targetTranslation = "memerankan tokoh",
+        correctAnswer = "memerankan tokoh",
+        audioToSpeak = "扮演",
+        pictureOptions = listOf(
+            PictureOption("u259_s1_p1_p1_1", "memerankan tokoh", "", R.drawable.art_shop_mall, true),
+            PictureOption("u259_s1_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u259_s1_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u259_s1_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u259_s1_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "主演",
+        targetPinyin = "zhǔyǎn",
+        targetTranslation = "pemeran utama / membintangi",
+        correctAnswer = "pemeran utama / membintangi",
+        audioToSpeak = "主演",
+        pictureOptions = listOf(
+            PictureOption("u259_s1_p1_p2_1", "pemeran utama / membintangi", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u259_s1_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u259_s1_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u259_s1_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u259_s1_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u259_s1_p1_q3_1", "扮演", "bànyǎn", "memerankan tokoh"),
+            MatchPairItem("u259_s1_p1_q3_2", "主演", "zhǔyǎn", "pemeran utama / membintangi"),
+            MatchPairItem("u259_s1_p1_q3_3", "上台", "shàngtái", "naik ke atas panggung"),
+            MatchPairItem("u259_s1_p1_q3_4", "戏曲", "xìqǔ", "opera tradisional Tiongkok")
+        )
+    ),
+    Exercise(
+        id = "u259_s1_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "memerankan tokoh",
+        sentenceWithBlank = "扮演 (________)",
+        targetHanzi = "扮演",
+        targetPinyin = "bànyǎn",
+        correctAnswer = "banyan",
+        keyboardKeys = listOf("b", "a", "n", "y", "e", "i", "o", "u", "d", "g", "h", "j"),
+        audioToSpeak = "扮演"
+    ),
+    Exercise(
+        id = "u259_s1_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "pemeran utama / membintangi",
+        sentenceWithBlank = "主演 (________)",
+        targetHanzi = "主演",
+        targetPinyin = "zhǔyǎn",
+        correctAnswer = "zhuyan",
+        keyboardKeys = listOf("z", "h", "u", "y", "a", "n", "e", "i", "o", "b", "d", "g"),
+        audioToSpeak = "主演"
+    ),
+    Exercise(
+        id = "u259_s1_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "她在 这部 话剧 中 扮演 一位 善良的 老师",
+        targetPinyin = "Tāzài zhèbù huàjù zhōng bànyǎn yíwèi shànliángde lǎoshī",
+        targetTranslation = "Dia memerankan seorang guru yang baik hati dalam drama ini.",
+        options = listOf(
+            "Dia memerankan seorang guru yang baik hati dalam drama ini.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Dia memerankan seorang guru yang baik hati dalam drama ini.",
+        audioToSpeak = "她在这部话剧中扮演一位善良的老师。"
+    ),
+    Exercise(
+        id = "u259_s1_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这部 新 电影 由 两位 实力派 演员 主演",
+        targetPinyin = "Zhèbù xīn diànyǐng yóu liǎngwèi shílìpài yǎnyuán zhǔyǎn",
+        targetTranslation = "Film baru ini dibintangi oleh dua aktor berbakat.",
+        options = listOf(
+            "Film baru ini dibintangi oleh dua aktor berbakat.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Film baru ini dibintangi oleh dua aktor berbakat.",
+        audioToSpeak = "这部新电影由两位实力派演员主演。"
+    ),
+    Exercise(
+        id = "u259_s1_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "她在 这部 话剧 中 扮演 一位 善良的 老师",
+        targetPinyin = "Tāzài zhèbù huàjù zhōng bànyǎn yíwèi shànliángde lǎoshī",
+        targetTranslation = "Dia memerankan seorang guru yang baik hati dalam drama ini.",
+        sentenceWithBlank = "Dia memerankan seorang guru yang baik hati dalam drama ini. (arti 扮演 = ________)",
+        options = listOf("memerankan tokoh", "pemeran utama", "naik ke atas panggung", "opera tradisional Tiongkok"),
+        correctAnswer = "memerankan tokoh",
+        audioToSpeak = "她在这部话剧中扮演一位善良的老师。"
+    ),
+    Exercise(
+        id = "u259_s1_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Dia memerankan seorang guru yang baik hati dalam drama ini.",
+        targetHanzi = "她在 这部 话剧 中 扮演 一位 善良的 老师",
+        targetPinyin = "Tāzài zhèbù huàjù zhōng bànyǎn yíwèi shànliángde lǎoshī",
+        wordChips = listOf("她在:Tāzài", "这部:zhèbù", "话剧:huàjù", "中:zhōng", "扮演:bànyǎn", "一位:yíwèi", "善良的:shànliángde", "老师:lǎoshī"),
+        correctAnswer = "她在,这部,话剧,中,扮演,一位,善良的,老师",
+        illustrationRes = 0,
+        audioToSpeak = "她在这部话剧中扮演一位善良的老师。"
+    ),
+    Exercise(
+        id = "u259_s1_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Film baru ini dibintangi oleh dua aktor berbakat.",
+        targetHanzi = "这部 新 电影 由 两位 实力派 演员 主演",
+        targetPinyin = "Zhèbù xīn diànyǐng yóu liǎngwèi shílìpài yǎnyuán zhǔyǎn",
+        wordChips = listOf("这部:Zhèbù", "新:xīn", "电影:diànyǐng", "由:yóu", "两位:liǎngwèi", "实力派:shílìpài", "演员:yǎnyuán", "主演:zhǔyǎn"),
+        correctAnswer = "这部,新,电影,由,两位,实力派,演员,主演",
+        audioToSpeak = "这部新电影由两位实力派演员主演。"
+    )
+)
+
+val bab259Stage1Part2Exercises = listOf(
+    Exercise(
+        id = "u259_s1_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "主演",
+        targetPinyin = "zhǔyǎn",
+        targetTranslation = "pemeran utama / membintangi",
+        correctAnswer = "pemeran utama / membintangi",
+        audioToSpeak = "主演",
+        pictureOptions = listOf(
+            PictureOption("u259_s1_p2_p1_1", "pemeran utama / membintangi", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u259_s1_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u259_s1_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u259_s1_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u259_s1_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "上台",
+        targetPinyin = "shàngtái",
+        targetTranslation = "naik ke atas panggung",
+        correctAnswer = "naik ke atas panggung",
+        audioToSpeak = "上台",
+        pictureOptions = listOf(
+            PictureOption("u259_s1_p2_p2_1", "naik ke atas panggung", "", R.drawable.art_pos_up, true),
+            PictureOption("u259_s1_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u259_s1_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u259_s1_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u259_s1_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u259_s1_p2_q3_1", "主演", "zhǔyǎn", "pemeran utama / membintangi"),
+            MatchPairItem("u259_s1_p2_q3_2", "上台", "shàngtái", "naik ke atas panggung"),
+            MatchPairItem("u259_s1_p2_q3_3", "扮演", "bànyǎn", "memerankan tokoh"),
+            MatchPairItem("u259_s1_p2_q3_4", "戏曲", "xìqǔ", "opera tradisional Tiongkok")
+        )
+    ),
+    Exercise(
+        id = "u259_s1_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "pemeran utama / membintangi",
+        sentenceWithBlank = "主演 (________)",
+        targetHanzi = "主演",
+        targetPinyin = "zhǔyǎn",
+        correctAnswer = "zhuyan",
+        keyboardKeys = listOf("z", "h", "u", "y", "a", "n", "e", "i", "o", "b", "d", "g"),
+        audioToSpeak = "主演"
+    ),
+    Exercise(
+        id = "u259_s1_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "naik ke atas panggung",
+        sentenceWithBlank = "上台 (________)",
+        targetHanzi = "上台",
+        targetPinyin = "shàngtái",
+        correctAnswer = "shangtai",
+        keyboardKeys = listOf("s", "h", "a", "n", "g", "t", "i", "e", "o", "u", "b", "d"),
+        audioToSpeak = "上台"
+    ),
+    Exercise(
+        id = "u259_s1_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "第一次 上台 演讲 时 我 心里 有点 紧张",
+        targetPinyin = "Dìyīcì shàngtái yǎnjiǎng shí wǒ xīnlǐ yǒudiǎn jǐnzhāng",
+        targetTranslation = "Pertama kali naik panggung berpidato, hati saya agak gugup.",
+        options = listOf(
+            "Pertama kali naik panggung berpidato, hati saya agak gugup.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Pertama kali naik panggung berpidato, hati saya agak gugup.",
+        audioToSpeak = "第一次上台演讲时我心里有点紧张。"
+    ),
+    Exercise(
+        id = "u259_s1_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "家庭 在 孩子 成长 中 扮演 重要 角色",
+        targetPinyin = "Jiātíng zài háizi chéngzhǎng zhōng bànyǎn zhòngyào juésè",
+        targetTranslation = "Keluarga memainkan peran penting dalam tumbuh kembang anak.",
+        options = listOf(
+            "Keluarga memainkan peran penting dalam tumbuh kembang anak.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Keluarga memainkan peran penting dalam tumbuh kembang anak.",
+        audioToSpeak = "家庭在孩子成长中扮演重要角色。"
+    ),
+    Exercise(
+        id = "u259_s1_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "第一次 上台 演讲 时 我 心里 有点 紧张",
+        targetPinyin = "Dìyīcì shàngtái yǎnjiǎng shí wǒ xīnlǐ yǒudiǎn jǐnzhāng",
+        targetTranslation = "Pertama kali naik panggung berpidato, hati saya agak gugup.",
+        sentenceWithBlank = "Pertama kali naik panggung berpidato, hati saya agak gugup. (arti 主演 = ________)",
+        options = listOf("pemeran utama", "memerankan tokoh", "naik ke atas panggung", "opera tradisional Tiongkok"),
+        correctAnswer = "pemeran utama",
+        audioToSpeak = "第一次上台演讲时我心里有点紧张。"
+    ),
+    Exercise(
+        id = "u259_s1_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Pertama kali naik panggung berpidato, hati saya agak gugup.",
+        targetHanzi = "第一次 上台 演讲 时 我 心里 有点 紧张",
+        targetPinyin = "Dìyīcì shàngtái yǎnjiǎng shí wǒ xīnlǐ yǒudiǎn jǐnzhāng",
+        wordChips = listOf("第一次:Dìyīcì", "上台:shàngtái", "演讲:yǎnjiǎng", "时:shí", "我:wǒ", "心里:xīnlǐ", "有点:yǒudiǎn", "紧张:jǐnzhāng"),
+        correctAnswer = "第一次,上台,演讲,时,我,心里,有点,紧张",
+        illustrationRes = 0,
+        audioToSpeak = "第一次上台演讲时我心里有点紧张。"
+    ),
+    Exercise(
+        id = "u259_s1_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Keluarga memainkan peran penting dalam tumbuh kembang anak.",
+        targetHanzi = "家庭 在 孩子 成长 中 扮演 重要 角色",
+        targetPinyin = "Jiātíng zài háizi chéngzhǎng zhōng bànyǎn zhòngyào juésè",
+        wordChips = listOf("家庭:Jiātíng", "在:zài", "孩子:háizi", "成长:chéngzhǎng", "中:zhōng", "扮演:bànyǎn", "重要:zhòngyào", "角色:juésè"),
+        correctAnswer = "家庭,在,孩子,成长,中,扮演,重要,角色",
+        audioToSpeak = "家庭在孩子成长中扮演重要角色。"
+    )
+)

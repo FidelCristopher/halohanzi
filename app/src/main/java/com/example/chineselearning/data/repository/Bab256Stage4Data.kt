@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 256 - Stage 4: Membangun, Populer & Posisi Kerja
+ * Kosakata: 打造 (dǎzào), 热门 (rèmén), 职位 (zhíwèi)
+ */
+
+val bab256Stage4Part1Exercises = listOf(
+    Exercise(
+        id = "u256_s4_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "打造",
+        targetPinyin = "dǎzào",
+        targetTranslation = "membangun / menciptakan",
+        correctAnswer = "membangun / menciptakan",
+        audioToSpeak = "打造",
+        pictureOptions = listOf(
+            PictureOption("u256_s4_p1_p1_1", "membangun / menciptakan", "", R.drawable.art_sun_morning, true),
+            PictureOption("u256_s4_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u256_s4_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u256_s4_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u256_s4_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "热门",
+        targetPinyin = "rèmén",
+        targetTranslation = "populer / ramai diminati",
+        correctAnswer = "populer / ramai diminati",
+        audioToSpeak = "热门",
+        pictureOptions = listOf(
+            PictureOption("u256_s4_p1_p2_1", "populer / ramai diminati", "", R.drawable.art_food_noodles, true),
+            PictureOption("u256_s4_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u256_s4_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u256_s4_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u256_s4_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u256_s4_p1_q3_1", "打造", "dǎzào", "membangun / menciptakan"),
+            MatchPairItem("u256_s4_p1_q3_2", "热门", "rèmén", "populer / ramai diminati"),
+            MatchPairItem("u256_s4_p1_q3_3", "学位", "xuéwèi", "gelar akademik"),
+            MatchPairItem("u256_s4_p1_q3_4", "导师", "dǎoshī", "dosen pembimbing")
+        )
+    ),
+    Exercise(
+        id = "u256_s4_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "membangun / menciptakan",
+        sentenceWithBlank = "打造 (________)",
+        targetHanzi = "打造",
+        targetPinyin = "dǎzào",
+        correctAnswer = "dazao",
+        keyboardKeys = listOf("d", "a", "z", "o", "e", "i", "u", "b", "g", "h", "j", "l"),
+        audioToSpeak = "打造"
+    ),
+    Exercise(
+        id = "u256_s4_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "populer / ramai diminati",
+        sentenceWithBlank = "热门 (________)",
+        targetHanzi = "热门",
+        targetPinyin = "rèmén",
+        correctAnswer = "remen",
+        keyboardKeys = listOf("r", "e", "m", "n", "a", "i", "o", "u", "b", "d", "g", "h"),
+        audioToSpeak = "热门"
+    ),
+    Exercise(
+        id = "u256_s4_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "团队 齐心协力 打造 出了 一款 爆款 应用",
+        targetPinyin = "Tuánduì qíxīnxiélì dǎzào chūle yìkuǎn bàokuǎn yìngyòng",
+        targetTranslation = "Tim bekerja kompak membangun sebuah aplikasi yang sangat populer.",
+        options = listOf(
+            "Tim bekerja kompak membangun sebuah aplikasi yang sangat populer.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Tim bekerja kompak membangun sebuah aplikasi yang sangat populer.",
+        audioToSpeak = "团队齐心协力打造出了一款爆款应用。"
+    ),
+    Exercise(
+        id = "u256_s4_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "人工智能 是 近年 最 热门 的 大学 专业",
+        targetPinyin = "Réngōngzhìnéng shì jìnnián zuì rèmén de dàxué zhuānyè",
+        targetTranslation = "Kecerdasan buatan adalah jurusan kuliah paling populer belakangan ini.",
+        options = listOf(
+            "Kecerdasan buatan adalah jurusan kuliah paling populer belakangan ini.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Kecerdasan buatan adalah jurusan kuliah paling populer belakangan ini.",
+        audioToSpeak = "人工智能是近年最热门的大学专业。"
+    ),
+    Exercise(
+        id = "u256_s4_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "团队 齐心协力 打造 出了 一款 爆款 应用",
+        targetPinyin = "Tuánduì qíxīnxiélì dǎzào chūle yìkuǎn bàokuǎn yìngyòng",
+        targetTranslation = "Tim bekerja kompak membangun sebuah aplikasi yang sangat populer.",
+        sentenceWithBlank = "Tim bekerja kompak membangun sebuah aplikasi yang sangat populer. (arti 打造 = ________)",
+        options = listOf("membangun", "gelar akademik", "dosen pembimbing", "melanjutkan studi"),
+        correctAnswer = "membangun",
+        audioToSpeak = "团队齐心协力打造出了一款爆款应用。"
+    ),
+    Exercise(
+        id = "u256_s4_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Tim bekerja kompak membangun sebuah aplikasi yang sangat populer.",
+        targetHanzi = "团队 齐心协力 打造 出了 一款 爆款 应用",
+        targetPinyin = "Tuánduì qíxīnxiélì dǎzào chūle yìkuǎn bàokuǎn yìngyòng",
+        wordChips = listOf("团队:Tuánduì", "齐心协力:qíxīnxiélì", "打造:dǎzào", "出了:chūle", "一款:yìkuǎn", "爆款:bàokuǎn", "应用:yìngyòng"),
+        correctAnswer = "团队,齐心协力,打造,出了,一款,爆款,应用",
+        illustrationRes = 0,
+        audioToSpeak = "团队齐心协力打造出了一款爆款应用。"
+    ),
+    Exercise(
+        id = "u256_s4_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Kecerdasan buatan adalah jurusan kuliah paling populer belakangan ini.",
+        targetHanzi = "人工智能 是 近年 最 热门 的 大学 专业",
+        targetPinyin = "Réngōngzhìnéng shì jìnnián zuì rèmén de dàxué zhuānyè",
+        wordChips = listOf("人工智能:Réngōngzhìnéng", "是:shì", "近年:jìnnián", "最:zuì", "热门:rèmén", "的:de", "大学:dàxué", "专业:zhuānyè"),
+        correctAnswer = "人工智能,是,近年,最,热门,的,大学,专业",
+        audioToSpeak = "人工智能是近年最热门的大学专业。"
+    )
+)
+
+val bab256Stage4Part2Exercises = listOf(
+    Exercise(
+        id = "u256_s4_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "热门",
+        targetPinyin = "rèmén",
+        targetTranslation = "populer / ramai diminati",
+        correctAnswer = "populer / ramai diminati",
+        audioToSpeak = "热门",
+        pictureOptions = listOf(
+            PictureOption("u256_s4_p2_p1_1", "populer / ramai diminati", "", R.drawable.art_food_noodles, true),
+            PictureOption("u256_s4_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u256_s4_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u256_s4_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u256_s4_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "职位",
+        targetPinyin = "zhíwèi",
+        targetTranslation = "jabatan / lowongan posisi",
+        correctAnswer = "jabatan / lowongan posisi",
+        audioToSpeak = "职位",
+        pictureOptions = listOf(
+            PictureOption("u256_s4_p2_p2_1", "jabatan / lowongan posisi", "", R.drawable.art_edu_study, true),
+            PictureOption("u256_s4_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u256_s4_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u256_s4_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u256_s4_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u256_s4_p2_q3_1", "热门", "rèmén", "populer / ramai diminati"),
+            MatchPairItem("u256_s4_p2_q3_2", "职位", "zhíwèi", "jabatan / lowongan posisi"),
+            MatchPairItem("u256_s4_p2_q3_3", "学位", "xuéwèi", "gelar akademik"),
+            MatchPairItem("u256_s4_p2_q3_4", "导师", "dǎoshī", "dosen pembimbing")
+        )
+    ),
+    Exercise(
+        id = "u256_s4_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "populer / ramai diminati",
+        sentenceWithBlank = "热门 (________)",
+        targetHanzi = "热门",
+        targetPinyin = "rèmén",
+        correctAnswer = "remen",
+        keyboardKeys = listOf("r", "e", "m", "n", "a", "i", "o", "u", "b", "d", "g", "h"),
+        audioToSpeak = "热门"
+    ),
+    Exercise(
+        id = "u256_s4_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "jabatan / lowongan posisi",
+        sentenceWithBlank = "职位 (________)",
+        targetHanzi = "职位",
+        targetPinyin = "zhíwèi",
+        correctAnswer = "zhiwei",
+        keyboardKeys = listOf("z", "h", "i", "w", "e", "a", "o", "u", "b", "d", "g", "j"),
+        audioToSpeak = "职位"
+    ),
+    Exercise(
+        id = "u256_s4_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "他在 招聘 网站 申请 了 产品 经理 职位",
+        targetPinyin = "Tāzài zhāopìn wǎngzhàn shēnqǐng le chǎnpǐn jīnglǐ zhíwèi",
+        targetTranslation = "Dia melamar posisi manajer produk di situs lowongan kerja.",
+        options = listOf(
+            "Dia melamar posisi manajer produk di situs lowongan kerja.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Dia melamar posisi manajer produk di situs lowongan kerja.",
+        audioToSpeak = "他在招聘网站申请了产品经理职位。"
+    ),
+    Exercise(
+        id = "u256_s4_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "节假日 热门 景区 的 门票 要 提前 预订",
+        targetPinyin = "Jiéjiàrì rèmén jǐngqū de ménpiào yào tíqián yùdìng",
+        targetTranslation = "Tiket tempat wisata populer saat hari libur harus dipesan lebih awal.",
+        options = listOf(
+            "Tiket tempat wisata populer saat hari libur harus dipesan lebih awal.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Tiket tempat wisata populer saat hari libur harus dipesan lebih awal.",
+        audioToSpeak = "节假日热门景区的门票要提前预订。"
+    ),
+    Exercise(
+        id = "u256_s4_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "他在 招聘 网站 申请 了 产品 经理 职位",
+        targetPinyin = "Tāzài zhāopìn wǎngzhàn shēnqǐng le chǎnpǐn jīnglǐ zhíwèi",
+        targetTranslation = "Dia melamar posisi manajer produk di situs lowongan kerja.",
+        sentenceWithBlank = "Dia melamar posisi manajer produk di situs lowongan kerja. (arti 热门 = ________)",
+        options = listOf("populer", "gelar akademik", "dosen pembimbing", "melanjutkan studi"),
+        correctAnswer = "populer",
+        audioToSpeak = "他在招聘网站申请了产品经理职位。"
+    ),
+    Exercise(
+        id = "u256_s4_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Dia melamar posisi manajer produk di situs lowongan kerja.",
+        targetHanzi = "他在 招聘 网站 申请 了 产品 经理 职位",
+        targetPinyin = "Tāzài zhāopìn wǎngzhàn shēnqǐng le chǎnpǐn jīnglǐ zhíwèi",
+        wordChips = listOf("他在:Tāzài", "招聘:zhāopìn", "网站:wǎngzhàn", "申请:shēnqǐng", "了:le", "产品:chǎnpǐn", "经理:jīnglǐ", "职位:zhíwèi"),
+        correctAnswer = "他在,招聘,网站,申请,了,产品,经理,职位",
+        illustrationRes = 0,
+        audioToSpeak = "他在招聘网站申请了产品经理职位。"
+    ),
+    Exercise(
+        id = "u256_s4_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Tiket tempat wisata populer saat hari libur harus dipesan lebih awal.",
+        targetHanzi = "节假日 热门 景区 的 门票 要 提前 预订",
+        targetPinyin = "Jiéjiàrì rèmén jǐngqū de ménpiào yào tíqián yùdìng",
+        wordChips = listOf("节假日:Jiéjiàrì", "热门:rèmén", "景区:jǐngqū", "的:de", "门票:ménpiào", "要:yào", "提前:tíqián", "预订:yùdìng"),
+        correctAnswer = "节假日,热门,景区,的,门票,要,提前,预订",
+        audioToSpeak = "节假日热门景区的门票要提前预订。"
+    )
+)

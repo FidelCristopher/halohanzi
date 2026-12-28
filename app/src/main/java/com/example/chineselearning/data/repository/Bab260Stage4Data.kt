@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 260 - Stage 4: Panjang Pendek, Panjang Umur & Sangat Lama
+ * Kosakata: 长短 (chángduǎn), 长寿 (chángshòu), 漫长 (màncháng)
+ */
+
+val bab260Stage4Part1Exercises = listOf(
+    Exercise(
+        id = "u260_s4_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "长短",
+        targetPinyin = "chángduǎn",
+        targetTranslation = "panjang pendeknya",
+        correctAnswer = "panjang pendeknya",
+        audioToSpeak = "长短",
+        pictureOptions = listOf(
+            PictureOption("u260_s4_p1_p1_1", "panjang pendeknya", "", R.drawable.art_edu_study, true),
+            PictureOption("u260_s4_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u260_s4_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u260_s4_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u260_s4_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "长寿",
+        targetPinyin = "chángshòu",
+        targetTranslation = "panjang umur",
+        correctAnswer = "panjang umur",
+        audioToSpeak = "长寿",
+        pictureOptions = listOf(
+            PictureOption("u260_s4_p1_p2_1", "panjang umur", "", R.drawable.art_tour_travel, true),
+            PictureOption("u260_s4_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u260_s4_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u260_s4_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u260_s4_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u260_s4_p1_q3_1", "长短", "chángduǎn", "panjang pendeknya"),
+            MatchPairItem("u260_s4_p1_q3_2", "长寿", "chángshòu", "panjang umur"),
+            MatchPairItem("u260_s4_p1_q3_3", "文明", "wénmíng", "peradaban / beradab"),
+            MatchPairItem("u260_s4_p1_q3_4", "文物", "wénwù", "benda cagar budaya / artefak")
+        )
+    ),
+    Exercise(
+        id = "u260_s4_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "panjang pendeknya",
+        sentenceWithBlank = "长短 (________)",
+        targetHanzi = "长短",
+        targetPinyin = "chángduǎn",
+        correctAnswer = "changduan",
+        keyboardKeys = listOf("c", "h", "a", "n", "g", "d", "u", "e", "i", "o", "b", "j"),
+        audioToSpeak = "长短"
+    ),
+    Exercise(
+        id = "u260_s4_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "panjang umur",
+        sentenceWithBlank = "长寿 (________)",
+        targetHanzi = "长寿",
+        targetPinyin = "chángshòu",
+        correctAnswer = "changshou",
+        keyboardKeys = listOf("c", "h", "a", "n", "g", "s", "o", "u", "e", "i", "b", "d"),
+        audioToSpeak = "长寿"
+    ),
+    Exercise(
+        id = "u260_s4_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这条 裤子 的 长短 刚好 不需要 修改",
+        targetPinyin = "Zhètiáo kùzi de chángduǎn gānghǎo bùxūyào xiūgǎi",
+        targetTranslation = "Panjang celana ini pas sekali, tidak perlu dipotong.",
+        options = listOf(
+            "Panjang celana ini pas sekali, tidak perlu dipotong.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Panjang celana ini pas sekali, tidak perlu dipotong.",
+        audioToSpeak = "这条裤子的长短刚好不需要修改。"
+    ),
+    Exercise(
+        id = "u260_s4_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "保持 乐观 心态 和 规律 饮食 有助于 长寿",
+        targetPinyin = "Bǎochí lèguān xīntài hé guīlǜ yǐnshí yǒuzhùyú chángshòu",
+        targetTranslation = "Menjaga pikiran optimis dan makan teratur membantu panjang umur.",
+        options = listOf(
+            "Menjaga pikiran optimis dan makan teratur membantu panjang umur.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Menjaga pikiran optimis dan makan teratur membantu panjang umur.",
+        audioToSpeak = "保持乐观心态和规律饮食有助于长寿。"
+    ),
+    Exercise(
+        id = "u260_s4_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "这条 裤子 的 长短 刚好 不需要 修改",
+        targetPinyin = "Zhètiáo kùzi de chángduǎn gānghǎo bùxūyào xiūgǎi",
+        targetTranslation = "Panjang celana ini pas sekali, tidak perlu dipotong.",
+        sentenceWithBlank = "Panjang celana ini pas sekali, tidak perlu dipotong. (arti 长短 = ________)",
+        options = listOf("panjang pendeknya", "peradaban", "benda cagar budaya", "situs bersejarah"),
+        correctAnswer = "panjang pendeknya",
+        audioToSpeak = "这条裤子的长短刚好不需要修改。"
+    ),
+    Exercise(
+        id = "u260_s4_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Panjang celana ini pas sekali, tidak perlu dipotong.",
+        targetHanzi = "这条 裤子 的 长短 刚好 不需要 修改",
+        targetPinyin = "Zhètiáo kùzi de chángduǎn gānghǎo bùxūyào xiūgǎi",
+        wordChips = listOf("这条:Zhètiáo", "裤子:kùzi", "的:de", "长短:chángduǎn", "刚好:gānghǎo", "不需要:bùxūyào", "修改:xiūgǎi"),
+        correctAnswer = "这条,裤子,的,长短,刚好,不需要,修改",
+        illustrationRes = 0,
+        audioToSpeak = "这条裤子的长短刚好不需要修改。"
+    ),
+    Exercise(
+        id = "u260_s4_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Menjaga pikiran optimis dan makan teratur membantu panjang umur.",
+        targetHanzi = "保持 乐观 心态 和 规律 饮食 有助于 长寿",
+        targetPinyin = "Bǎochí lèguān xīntài hé guīlǜ yǐnshí yǒuzhùyú chángshòu",
+        wordChips = listOf("保持:Bǎochí", "乐观:lèguān", "心态:xīntài", "和:hé", "规律:guīlǜ", "饮食:yǐnshí", "有助于:yǒuzhùyú", "长寿:chángshòu"),
+        correctAnswer = "保持,乐观,心态,和,规律,饮食,有助于,长寿",
+        audioToSpeak = "保持乐观心态和规律饮食有助于长寿。"
+    )
+)
+
+val bab260Stage4Part2Exercises = listOf(
+    Exercise(
+        id = "u260_s4_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "长寿",
+        targetPinyin = "chángshòu",
+        targetTranslation = "panjang umur",
+        correctAnswer = "panjang umur",
+        audioToSpeak = "长寿",
+        pictureOptions = listOf(
+            PictureOption("u260_s4_p2_p1_1", "panjang umur", "", R.drawable.art_two_friends, true),
+            PictureOption("u260_s4_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u260_s4_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u260_s4_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u260_s4_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "漫长",
+        targetPinyin = "màncháng",
+        targetTranslation = "sangat panjang / lama",
+        correctAnswer = "sangat panjang / lama",
+        audioToSpeak = "漫长",
+        pictureOptions = listOf(
+            PictureOption("u260_s4_p2_p2_1", "sangat panjang / lama", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u260_s4_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u260_s4_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u260_s4_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u260_s4_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u260_s4_p2_q3_1", "长寿", "chángshòu", "panjang umur"),
+            MatchPairItem("u260_s4_p2_q3_2", "漫长", "màncháng", "sangat panjang / lama"),
+            MatchPairItem("u260_s4_p2_q3_3", "文明", "wénmíng", "peradaban / beradab"),
+            MatchPairItem("u260_s4_p2_q3_4", "文物", "wénwù", "benda cagar budaya / artefak")
+        )
+    ),
+    Exercise(
+        id = "u260_s4_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "panjang umur",
+        sentenceWithBlank = "长寿 (________)",
+        targetHanzi = "长寿",
+        targetPinyin = "chángshòu",
+        correctAnswer = "changshou",
+        keyboardKeys = listOf("c", "h", "a", "n", "g", "s", "o", "u", "e", "i", "b", "d"),
+        audioToSpeak = "长寿"
+    ),
+    Exercise(
+        id = "u260_s4_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "sangat panjang / lama",
+        sentenceWithBlank = "漫长 (________)",
+        targetHanzi = "漫长",
+        targetPinyin = "màncháng",
+        correctAnswer = "manchang",
+        keyboardKeys = listOf("m", "a", "n", "c", "h", "g", "e", "i", "o", "u", "b", "d"),
+        audioToSpeak = "漫长"
+    ),
+    Exercise(
+        id = "u260_s4_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "经过 漫长 的 冬天 春天 终于 来了",
+        targetPinyin = "Jīngguò màncháng de dōngtiān chūntiān zhōngyú láile",
+        targetTranslation = "Setelah musim dingin yang panjang, musim semi akhirnya tiba.",
+        options = listOf(
+            "Setelah musim dingin yang panjang, musim semi akhirnya tiba.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Setelah musim dingin yang panjang, musim semi akhirnya tiba.",
+        audioToSpeak = "经过漫长的冬天春天终于来了。"
+    ),
+    Exercise(
+        id = "u260_s4_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "生日 吃 一碗 长寿面 是 传统 习俗",
+        targetPinyin = "Shēngrì chī yìwǎn chángshòumiàn shì chuántǒng xísú",
+        targetTranslation = "Makan semangkuk mi panjang umur saat ulang tahun adalah tradisi.",
+        options = listOf(
+            "Makan semangkuk mi panjang umur saat ulang tahun adalah tradisi.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Makan semangkuk mi panjang umur saat ulang tahun adalah tradisi.",
+        audioToSpeak = "生日吃一碗长寿面是传统习俗。"
+    ),
+    Exercise(
+        id = "u260_s4_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "经过 漫长 的 冬天 春天 终于 来了",
+        targetPinyin = "Jīngguò màncháng de dōngtiān chūntiān zhōngyú láile",
+        targetTranslation = "Setelah musim dingin yang panjang, musim semi akhirnya tiba.",
+        sentenceWithBlank = "Setelah musim dingin yang panjang, musim semi akhirnya tiba. (arti 长寿 = ________)",
+        options = listOf("panjang umur", "peradaban", "benda cagar budaya", "situs bersejarah"),
+        correctAnswer = "panjang umur",
+        audioToSpeak = "经过漫长的冬天春天终于来了。"
+    ),
+    Exercise(
+        id = "u260_s4_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Setelah musim dingin yang panjang, musim semi akhirnya tiba.",
+        targetHanzi = "经过 漫长 的 冬天 春天 终于 来了",
+        targetPinyin = "Jīngguò màncháng de dōngtiān chūntiān zhōngyú láile",
+        wordChips = listOf("经过:Jīngguò", "漫长:màncháng", "的:de", "冬天:dōngtiān", "春天:chūntiān", "终于:zhōngyú", "来了:láile"),
+        correctAnswer = "经过,漫长,的,冬天,春天,终于,来了",
+        illustrationRes = 0,
+        audioToSpeak = "经过漫长的冬天春天终于来了。"
+    ),
+    Exercise(
+        id = "u260_s4_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Makan semangkuk mi panjang umur saat ulang tahun adalah tradisi.",
+        targetHanzi = "生日 吃 一碗 长寿面 是 传统 习俗",
+        targetPinyin = "Shēngrì chī yìwǎn chángshòumiàn shì chuántǒng xísú",
+        wordChips = listOf("生日:Shēngrì", "吃:chī", "一碗:yìwǎn", "长寿面:chángshòumiàn", "是:shì", "传统:chuántǒng", "习俗:xísú"),
+        correctAnswer = "生日,吃,一碗,长寿面,是,传统,习俗",
+        audioToSpeak = "生日吃一碗长寿面是传统习俗。"
+    )
+)
