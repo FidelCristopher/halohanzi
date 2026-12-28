@@ -34,7 +34,7 @@ val bab88Stage3Part1Exercises = listOf(
         correctAnswer = "Mentah / segar",
         audioToSpeak = "生",
         pictureOptions = listOf(
-            PictureOption("u88_s3_p1_opt2_1", "Mentah / segar", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u88_s3_p1_opt2_1", "Mentah / segar", "", R.drawable.art_person_murid, true),
             PictureOption("u88_s3_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u88_s3_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u88_s3_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -151,7 +151,7 @@ val bab88Stage3Part2Exercises = listOf(
         correctAnswer = "Mentah / segar",
         audioToSpeak = "生",
         pictureOptions = listOf(
-            PictureOption("u88_s3_p2_opt1_1", "Mentah / segar", "", R.drawable.art_fam_home, true),
+            PictureOption("u88_s3_p2_opt1_1", "Mentah / segar", "", R.drawable.art_person_murid, true),
             PictureOption("u88_s3_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u88_s3_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u88_s3_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -168,7 +168,7 @@ val bab88Stage3Part2Exercises = listOf(
         correctAnswer = "Minuman anggur",
         audioToSpeak = "葡萄酒",
         pictureOptions = listOf(
-            PictureOption("u88_s3_p2_opt2_1", "Minuman anggur", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u88_s3_p2_opt2_1", "Minuman anggur", "", R.drawable.art_food_tea, true),
             PictureOption("u88_s3_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u88_s3_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u88_s3_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)

@@ -34,7 +34,7 @@ val bab143Stage4Part1Exercises = listOf(
         correctAnswer = "sisi, permukaan, aspek",
         audioToSpeak = "面",
         pictureOptions = listOf(
-            PictureOption("u143_s4_p1_opt2_1", "sisi, permukaan, aspek", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u143_s4_p1_opt2_1", "sisi, permukaan, aspek", "", R.drawable.art_body_face, true),
             PictureOption("u143_s4_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u143_s4_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u143_s4_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -151,7 +151,7 @@ val bab143Stage4Part2Exercises = listOf(
         correctAnswer = "sisi, permukaan, aspek",
         audioToSpeak = "面",
         pictureOptions = listOf(
-            PictureOption("u143_s4_p2_opt1_1", "sisi, permukaan, aspek", "", R.drawable.art_rel_care, true),
+            PictureOption("u143_s4_p2_opt1_1", "sisi, permukaan, aspek", "", R.drawable.art_body_face, true),
             PictureOption("u143_s4_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u143_s4_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u143_s4_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

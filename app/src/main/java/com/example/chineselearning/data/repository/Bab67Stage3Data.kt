@@ -17,7 +17,7 @@ val bab67Stage3Part1Exercises = listOf(
         correctAnswer = "Mencetak",
         audioToSpeak = "打印",
         pictureOptions = listOf(
-            PictureOption("u67_s3_p1_opt1_1", "Mencetak", "", R.drawable.art_rel_care, true),
+            PictureOption("u67_s3_p1_opt1_1", "Mencetak", "", R.drawable.art_edu_pen_pencil, true),
             PictureOption("u67_s3_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u67_s3_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u67_s3_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -34,7 +34,7 @@ val bab67Stage3Part1Exercises = listOf(
         correctAnswer = "Mesin pencetak / printer",
         audioToSpeak = "打印机",
         pictureOptions = listOf(
-            PictureOption("u67_s3_p1_opt2_1", "Mesin pencetak / printer", "", R.drawable.art_rel_couple, true),
+            PictureOption("u67_s3_p1_opt2_1", "Mesin pencetak / printer", "", R.drawable.art_digi_internet, true),
             PictureOption("u67_s3_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u67_s3_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u67_s3_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -151,7 +151,7 @@ val bab67Stage3Part2Exercises = listOf(
         correctAnswer = "Mesin pencetak / printer",
         audioToSpeak = "打印机",
         pictureOptions = listOf(
-            PictureOption("u67_s3_p2_opt1_1", "Mesin pencetak / printer", "", R.drawable.art_med_healthy, true),
+            PictureOption("u67_s3_p2_opt1_1", "Mesin pencetak / printer", "", R.drawable.art_digi_internet, true),
             PictureOption("u67_s3_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u67_s3_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u67_s3_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -168,7 +168,7 @@ val bab67Stage3Part2Exercises = listOf(
         correctAnswer = "Memfotokopi",
         audioToSpeak = "复印",
         pictureOptions = listOf(
-            PictureOption("u67_s3_p2_opt2_1", "Memfotokopi", "", R.drawable.art_fam_home, true),
+            PictureOption("u67_s3_p2_opt2_1", "Memfotokopi", "", R.drawable.art_med_bed_rest, true),
             PictureOption("u67_s3_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u67_s3_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u67_s3_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)

@@ -17,7 +17,7 @@ val bab135Stage2Part1Exercises = listOf(
         correctAnswer = "energi, semangat",
         audioToSpeak = "精力",
         pictureOptions = listOf(
-            PictureOption("u135_s2_p1_opt1_1", "energi, semangat", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u135_s2_p1_opt1_1", "energi, semangat", "", R.drawable.art_sport_running, true),
             PictureOption("u135_s2_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u135_s2_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u135_s2_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -34,7 +34,7 @@ val bab135Stage2Part1Exercises = listOf(
         correctAnswer = "tenaga fisik, stamina",
         audioToSpeak = "体力",
         pictureOptions = listOf(
-            PictureOption("u135_s2_p1_opt2_1", "tenaga fisik, stamina", "", R.drawable.art_log_question, true),
+            PictureOption("u135_s2_p1_opt2_1", "tenaga fisik, stamina", "", R.drawable.art_sport_running, true),
             PictureOption("u135_s2_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u135_s2_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u135_s2_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -151,7 +151,7 @@ val bab135Stage2Part2Exercises = listOf(
         correctAnswer = "tenaga fisik, stamina",
         audioToSpeak = "体力",
         pictureOptions = listOf(
-            PictureOption("u135_s2_p2_opt1_1", "tenaga fisik, stamina", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u135_s2_p2_opt1_1", "tenaga fisik, stamina", "", R.drawable.art_sport_running, true),
             PictureOption("u135_s2_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u135_s2_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u135_s2_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -168,7 +168,7 @@ val bab135Stage2Part2Exercises = listOf(
         correctAnswer = "tenaga, kekuatan",
         audioToSpeak = "力",
         pictureOptions = listOf(
-            PictureOption("u135_s2_p2_opt2_1", "tenaga, kekuatan", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u135_s2_p2_opt2_1", "tenaga, kekuatan", "", R.drawable.art_sport_running, true),
             PictureOption("u135_s2_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u135_s2_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u135_s2_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)

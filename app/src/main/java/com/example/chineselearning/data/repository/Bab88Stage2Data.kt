@@ -17,7 +17,7 @@ val bab88Stage2Part1Exercises = listOf(
         correctAnswer = "Camilan / snack",
         audioToSpeak = "零食",
         pictureOptions = listOf(
-            PictureOption("u88_s2_p1_opt1_1", "Camilan / snack", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u88_s2_p1_opt1_1", "Camilan / snack", "", R.drawable.art_food_bread, true),
             PictureOption("u88_s2_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u88_s2_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u88_s2_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

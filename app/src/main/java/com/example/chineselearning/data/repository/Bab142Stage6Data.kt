@@ -34,7 +34,7 @@ val bab142Stage6Part1Exercises = listOf(
         correctAnswer = "masing-masing",
         audioToSpeak = "各自",
         pictureOptions = listOf(
-            PictureOption("u142_s6_p1_opt2_1", "masing-masing", "", R.drawable.art_edu_study, true),
+            PictureOption("u142_s6_p1_opt2_1", "masing-masing", "", R.drawable.art_person_single, true),
             PictureOption("u142_s6_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u142_s6_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u142_s6_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -151,7 +151,7 @@ val bab142Stage6Part2Exercises = listOf(
         correctAnswer = "masing-masing",
         audioToSpeak = "各自",
         pictureOptions = listOf(
-            PictureOption("u142_s6_p2_opt1_1", "masing-masing", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u142_s6_p2_opt1_1", "masing-masing", "", R.drawable.art_person_single, true),
             PictureOption("u142_s6_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u142_s6_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u142_s6_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -168,7 +168,7 @@ val bab142Stage6Part2Exercises = listOf(
         correctAnswer = "sejak",
         audioToSpeak = "自从",
         pictureOptions = listOf(
-            PictureOption("u142_s6_p2_opt2_1", "sejak", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u142_s6_p2_opt2_1", "sejak", "", R.drawable.art_person_single, true),
             PictureOption("u142_s6_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u142_s6_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u142_s6_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)

@@ -17,7 +17,7 @@ val bab161Stage3Part1Exercises = listOf(
         correctAnswer = "Laba / keuntungan",
         audioToSpeak = "利润",
         pictureOptions = listOf(
-            PictureOption("u161_s3_p1_opt1_1", "Laba / keuntungan", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u161_s3_p1_opt1_1", "Laba / keuntungan", "", R.drawable.art_yuan_currency, true),
             PictureOption("u161_s3_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u161_s3_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u161_s3_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -34,7 +34,7 @@ val bab161Stage3Part1Exercises = listOf(
         correctAnswer = "Kepentingan / manfaat",
         audioToSpeak = "利益",
         pictureOptions = listOf(
-            PictureOption("u161_s3_p1_opt2_1", "Kepentingan / manfaat", "", R.drawable.art_med_healthy, true),
+            PictureOption("u161_s3_p1_opt2_1", "Kepentingan / manfaat", "", R.drawable.art_yuan_currency, true),
             PictureOption("u161_s3_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u161_s3_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u161_s3_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -151,7 +151,7 @@ val bab161Stage3Part2Exercises = listOf(
         correctAnswer = "Kepentingan / manfaat",
         audioToSpeak = "利益",
         pictureOptions = listOf(
-            PictureOption("u161_s3_p2_opt1_1", "Kepentingan / manfaat", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u161_s3_p2_opt1_1", "Kepentingan / manfaat", "", R.drawable.art_yuan_currency, true),
             PictureOption("u161_s3_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u161_s3_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u161_s3_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)

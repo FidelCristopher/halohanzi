@@ -17,7 +17,7 @@ val bab65Stage2Part1Exercises = listOf(
         correctAnswer = "Gagasan / pemikiran",
         audioToSpeak = "想法",
         pictureOptions = listOf(
-            PictureOption("u65_s2_p1_opt1_1", "Gagasan / pemikiran", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u65_s2_p1_opt1_1", "Gagasan / pemikiran", "", R.drawable.art_food_noodles, true),
             PictureOption("u65_s2_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u65_s2_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u65_s2_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -34,7 +34,7 @@ val bab65Stage2Part1Exercises = listOf(
         correctAnswer = "Ide / rencana",
         audioToSpeak = "主意",
         pictureOptions = listOf(
-            PictureOption("u65_s2_p1_opt2_1", "Ide / rencana", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u65_s2_p1_opt2_1", "Ide / rencana", "", R.drawable.art_calendar_clock, true),
             PictureOption("u65_s2_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u65_s2_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u65_s2_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -151,7 +151,7 @@ val bab65Stage2Part2Exercises = listOf(
         correctAnswer = "Ide / rencana",
         audioToSpeak = "主意",
         pictureOptions = listOf(
-            PictureOption("u65_s2_p2_opt1_1", "Ide / rencana", "", R.drawable.art_digi_internet, true),
+            PictureOption("u65_s2_p2_opt1_1", "Ide / rencana", "", R.drawable.art_calendar_clock, true),
             PictureOption("u65_s2_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u65_s2_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u65_s2_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -168,7 +168,7 @@ val bab65Stage2Part2Exercises = listOf(
         correctAnswer = "Mempertimbangkan",
         audioToSpeak = "考虑",
         pictureOptions = listOf(
-            PictureOption("u65_s2_p2_opt2_1", "Mempertimbangkan", "", R.drawable.art_digi_camera, true),
+            PictureOption("u65_s2_p2_opt2_1", "Mempertimbangkan", "", R.drawable.art_edu_exam_test, true),
             PictureOption("u65_s2_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u65_s2_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u65_s2_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)

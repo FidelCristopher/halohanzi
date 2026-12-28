@@ -17,7 +17,7 @@ val bab99Stage2Part1Exercises = listOf(
         correctAnswer = "Muncul",
         audioToSpeak = "出现",
         pictureOptions = listOf(
-            PictureOption("u99_s2_p1_opt1_1", "Muncul", "", R.drawable.art_cal_today, true),
+            PictureOption("u99_s2_p1_opt1_1", "Muncul", "", R.drawable.art_pos_out, true),
             PictureOption("u99_s2_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u99_s2_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u99_s2_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)

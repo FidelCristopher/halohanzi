@@ -17,7 +17,7 @@ val bab138Stage4Part1Exercises = listOf(
         correctAnswer = "jenis, macam",
         audioToSpeak = "种类",
         pictureOptions = listOf(
-            PictureOption("u138_s4_p1_opt1_1", "jenis, macam", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u138_s4_p1_opt1_1", "jenis, macam", "", R.drawable.art_nature_flower, true),
             PictureOption("u138_s4_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u138_s4_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u138_s4_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -34,7 +34,7 @@ val bab138Stage4Part1Exercises = listOf(
         correctAnswer = "varietas, jenis",
         audioToSpeak = "品种",
         pictureOptions = listOf(
-            PictureOption("u138_s4_p1_opt2_1", "varietas, jenis", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u138_s4_p1_opt2_1", "varietas, jenis", "", R.drawable.art_nature_flower, true),
             PictureOption("u138_s4_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u138_s4_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u138_s4_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -151,7 +151,7 @@ val bab138Stage4Part2Exercises = listOf(
         correctAnswer = "varietas, jenis",
         audioToSpeak = "品种",
         pictureOptions = listOf(
-            PictureOption("u138_s4_p2_opt1_1", "varietas, jenis", "", R.drawable.art_rel_couple, true),
+            PictureOption("u138_s4_p2_opt1_1", "varietas, jenis", "", R.drawable.art_nature_flower, true),
             PictureOption("u138_s4_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u138_s4_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u138_s4_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

@@ -17,7 +17,7 @@ val bab183Stage6Part1Exercises = listOf(
         correctAnswer = "bergaul, hidup bersama",
         audioToSpeak = "相处",
         pictureOptions = listOf(
-            PictureOption("u183_s6_p1_opt1_1", "bergaul, hidup bersama", "", R.drawable.art_med_healthy, true),
+            PictureOption("u183_s6_p1_opt1_1", "bergaul, hidup bersama", "", R.drawable.art_two_friends, true),
             PictureOption("u183_s6_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u183_s6_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u183_s6_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -34,7 +34,7 @@ val bab183Stage6Part1Exercises = listOf(
         correctAnswer = "berinteraksi, interaksi",
         audioToSpeak = "互动",
         pictureOptions = listOf(
-            PictureOption("u183_s6_p1_opt2_1", "berinteraksi, interaksi", "", R.drawable.art_fam_home, true),
+            PictureOption("u183_s6_p1_opt2_1", "berinteraksi, interaksi", "", R.drawable.art_nature_bird, true),
             PictureOption("u183_s6_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u183_s6_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u183_s6_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -151,7 +151,7 @@ val bab183Stage6Part2Exercises = listOf(
         correctAnswer = "berinteraksi, interaksi",
         audioToSpeak = "互动",
         pictureOptions = listOf(
-            PictureOption("u183_s6_p2_opt1_1", "berinteraksi, interaksi", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u183_s6_p2_opt1_1", "berinteraksi, interaksi", "", R.drawable.art_nature_bird, true),
             PictureOption("u183_s6_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u183_s6_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u183_s6_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -168,7 +168,7 @@ val bab183Stage6Part2Exercises = listOf(
         correctAnswer = "memperlakukan, menyikapi",
         audioToSpeak = "对待",
         pictureOptions = listOf(
-            PictureOption("u183_s6_p2_opt2_1", "memperlakukan, menyikapi", "", R.drawable.art_edu_study, true),
+            PictureOption("u183_s6_p2_opt2_1", "memperlakukan, menyikapi", "", R.drawable.art_tour_hotel, true),
             PictureOption("u183_s6_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u183_s6_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u183_s6_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)

@@ -168,7 +168,7 @@ val bab163Stage2Part2Exercises = listOf(
         correctAnswer = "Memperluas",
         audioToSpeak = "扩大",
         pictureOptions = listOf(
-            PictureOption("u163_s2_p2_opt2_1", "Memperluas", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u163_s2_p2_opt2_1", "Memperluas", "", R.drawable.art_work_gentleman, true),
             PictureOption("u163_s2_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u163_s2_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u163_s2_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)

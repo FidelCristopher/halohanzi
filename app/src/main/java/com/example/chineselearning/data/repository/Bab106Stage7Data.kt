@@ -17,7 +17,7 @@ val bab106Stage7Part1Exercises = listOf(
         correctAnswer = "Mendaki / menaiki",
         audioToSpeak = "登",
         pictureOptions = listOf(
-            PictureOption("u106_s7_p1_opt1_1", "Mendaki / menaiki", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u106_s7_p1_opt1_1", "Mendaki / menaiki", "", R.drawable.art_digi_internet, true),
             PictureOption("u106_s7_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u106_s7_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u106_s7_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)

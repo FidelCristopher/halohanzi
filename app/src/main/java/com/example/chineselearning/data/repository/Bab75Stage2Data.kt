@@ -17,7 +17,7 @@ val bab75Stage2Part1Exercises = listOf(
         correctAnswer = "Seluruh dunia / global",
         audioToSpeak = "全球",
         pictureOptions = listOf(
-            PictureOption("u75_s2_p1_opt1_1", "Seluruh dunia / global", "", R.drawable.art_edu_study, true),
+            PictureOption("u75_s2_p1_opt1_1", "Seluruh dunia / global", "", R.drawable.art_tour_travel, true),
             PictureOption("u75_s2_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u75_s2_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u75_s2_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -34,8 +34,8 @@ val bab75Stage2Part1Exercises = listOf(
         correctAnswer = "Internasional",
         audioToSpeak = "国际",
         pictureOptions = listOf(
-            PictureOption("u75_s2_p1_opt2_1", "Internasional", "", R.drawable.art_edu_school, true),
-            PictureOption("u75_s2_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u75_s2_p1_opt2_1", "Internasional", "", R.drawable.art_food_rice, true),
+            PictureOption("u75_s2_p1_opt2_2", "nasi", "", R.drawable.art_food_cake, false),
             PictureOption("u75_s2_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u75_s2_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
         )
@@ -151,7 +151,7 @@ val bab75Stage2Part2Exercises = listOf(
         correctAnswer = "Internasional",
         audioToSpeak = "国际",
         pictureOptions = listOf(
-            PictureOption("u75_s2_p2_opt1_1", "Internasional", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u75_s2_p2_opt1_1", "Internasional", "", R.drawable.art_food_rice, true),
             PictureOption("u75_s2_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u75_s2_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u75_s2_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

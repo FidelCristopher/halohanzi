@@ -17,7 +17,7 @@ val bab160Stage7Part1Exercises = listOf(
         correctAnswer = "Mendorong / memajukan",
         audioToSpeak = "促进",
         pictureOptions = listOf(
-            PictureOption("u160_s7_p1_opt1_1", "Mendorong / memajukan", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u160_s7_p1_opt1_1", "Mendorong / memajukan", "", R.drawable.art_pos_in, true),
             PictureOption("u160_s7_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u160_s7_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u160_s7_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -34,7 +34,7 @@ val bab160Stage7Part1Exercises = listOf(
         correctAnswer = "Meningkatkan / mempererat",
         audioToSpeak = "增进",
         pictureOptions = listOf(
-            PictureOption("u160_s7_p1_opt2_1", "Meningkatkan / mempererat", "", R.drawable.art_rel_care, true),
+            PictureOption("u160_s7_p1_opt2_1", "Meningkatkan / mempererat", "", R.drawable.art_pos_in, true),
             PictureOption("u160_s7_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u160_s7_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u160_s7_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -150,7 +150,7 @@ val bab160Stage7Part2Exercises = listOf(
         correctAnswer = "Meningkatkan / mempererat",
         audioToSpeak = "增进",
         pictureOptions = listOf(
-            PictureOption("u160_s7_p2_opt1_1", "Meningkatkan / mempererat", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u160_s7_p2_opt1_1", "Meningkatkan / mempererat", "", R.drawable.art_pos_in, true),
             PictureOption("u160_s7_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u160_s7_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u160_s7_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

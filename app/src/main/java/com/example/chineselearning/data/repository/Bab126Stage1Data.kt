@@ -17,7 +17,7 @@ val bab126Stage1Part1Exercises = listOf(
         correctAnswer = "tubuh manusia",
         audioToSpeak = "人体",
         pictureOptions = listOf(
-            PictureOption("u126_s1_p1_opt1_1", "tubuh manusia", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u126_s1_p1_opt1_1", "tubuh manusia", "", R.drawable.art_sport_soccer, true),
             PictureOption("u126_s1_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u126_s1_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u126_s1_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -34,7 +34,7 @@ val bab126Stage1Part1Exercises = listOf(
         correctAnswer = "otak",
         audioToSpeak = "大脑",
         pictureOptions = listOf(
-            PictureOption("u126_s1_p1_opt2_1", "otak", "", R.drawable.art_log_question, true),
+            PictureOption("u126_s1_p1_opt2_1", "otak", "", R.drawable.art_edu_study, true),
             PictureOption("u126_s1_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u126_s1_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u126_s1_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -151,7 +151,7 @@ val bab126Stage1Part2Exercises = listOf(
         correctAnswer = "otak",
         audioToSpeak = "大脑",
         pictureOptions = listOf(
-            PictureOption("u126_s1_p2_opt1_1", "otak", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u126_s1_p2_opt1_1", "otak", "", R.drawable.art_edu_study, true),
             PictureOption("u126_s1_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u126_s1_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u126_s1_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)

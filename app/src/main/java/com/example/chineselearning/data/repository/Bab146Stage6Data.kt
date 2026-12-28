@@ -34,10 +34,10 @@ val bab146Stage6Part1Exercises = listOf(
         correctAnswer = "Taman kanak-kanak",
         audioToSpeak = "幼儿园",
         pictureOptions = listOf(
-            PictureOption("u146_s6_p1_opt2_1", "Taman kanak-kanak", "", R.drawable.art_rel_couple, true),
+            PictureOption("u146_s6_p1_opt2_1", "Taman kanak-kanak", "", R.drawable.art_nature_flower, true),
             PictureOption("u146_s6_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u146_s6_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u146_s6_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u146_s6_p1_opt2_4", "bunga", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -151,7 +151,7 @@ val bab146Stage6Part2Exercises = listOf(
         correctAnswer = "Taman kanak-kanak",
         audioToSpeak = "幼儿园",
         pictureOptions = listOf(
-            PictureOption("u146_s6_p2_opt1_1", "Taman kanak-kanak", "", R.drawable.art_med_healthy, true),
+            PictureOption("u146_s6_p2_opt1_1", "Taman kanak-kanak", "", R.drawable.art_nature_flower, true),
             PictureOption("u146_s6_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u146_s6_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u146_s6_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -168,7 +168,7 @@ val bab146Stage6Part2Exercises = listOf(
         correctAnswer = "Mengutamakan detail / halus",
         audioToSpeak = "讲究",
         pictureOptions = listOf(
-            PictureOption("u146_s6_p2_opt2_1", "Mengutamakan detail / halus", "", R.drawable.art_fam_home, true),
+            PictureOption("u146_s6_p2_opt2_1", "Mengutamakan detail / halus", "", R.drawable.art_action_eat, true),
             PictureOption("u146_s6_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u146_s6_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u146_s6_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

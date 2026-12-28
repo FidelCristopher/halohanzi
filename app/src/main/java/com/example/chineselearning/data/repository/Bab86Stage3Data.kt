@@ -17,7 +17,7 @@ val bab86Stage3Part1Exercises = listOf(
         correctAnswer = "Batuk",
         audioToSpeak = "咳",
         pictureOptions = listOf(
-            PictureOption("u86_s3_p1_opt1_1", "Batuk", "", R.drawable.art_etq_gift, true),
+            PictureOption("u86_s3_p1_opt1_1", "Batuk", "", R.drawable.art_med_headache, true),
             PictureOption("u86_s3_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u86_s3_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u86_s3_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -34,7 +34,7 @@ val bab86Stage3Part1Exercises = listOf(
         correctAnswer = "Batuk-batuk",
         audioToSpeak = "咳嗽",
         pictureOptions = listOf(
-            PictureOption("u86_s3_p1_opt2_1", "Batuk-batuk", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u86_s3_p1_opt2_1", "Batuk-batuk", "", R.drawable.art_med_headache, true),
             PictureOption("u86_s3_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u86_s3_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u86_s3_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -151,7 +151,7 @@ val bab86Stage3Part2Exercises = listOf(
         correctAnswer = "Batuk-batuk",
         audioToSpeak = "咳嗽",
         pictureOptions = listOf(
-            PictureOption("u86_s3_p2_opt1_1", "Batuk-batuk", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u86_s3_p2_opt1_1", "Batuk-batuk", "", R.drawable.art_med_headache, true),
             PictureOption("u86_s3_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u86_s3_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u86_s3_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

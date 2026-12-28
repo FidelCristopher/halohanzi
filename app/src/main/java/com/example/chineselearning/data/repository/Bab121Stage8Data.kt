@@ -17,7 +17,7 @@ val bab121Stage8Part1Exercises = listOf(
         correctAnswer = "Beberapa / sebagian kecil",
         audioToSpeak = "个别",
         pictureOptions = listOf(
-            PictureOption("u121_s8_p1_opt1_1", "Beberapa / sebagian kecil", "", R.drawable.art_gram_future, true),
+            PictureOption("u121_s8_p1_opt1_1", "Beberapa / sebagian kecil", "", R.drawable.art_person_single, true),
             PictureOption("u121_s8_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u121_s8_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u121_s8_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)

@@ -17,7 +17,7 @@ val bab68Stage3Part1Exercises = listOf(
         correctAnswer = "Mengelola / manajemen",
         audioToSpeak = "管理",
         pictureOptions = listOf(
-            PictureOption("u68_s3_p1_opt1_1", "Mengelola / manajemen", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u68_s3_p1_opt1_1", "Mengelola / manajemen", "", R.drawable.art_edu_study, true),
             PictureOption("u68_s3_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u68_s3_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u68_s3_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -34,7 +34,7 @@ val bab68Stage3Part1Exercises = listOf(
         correctAnswer = "Peraturan / menetapkan",
         audioToSpeak = "规定",
         pictureOptions = listOf(
-            PictureOption("u68_s3_p1_opt2_1", "Peraturan / menetapkan", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u68_s3_p1_opt2_1", "Peraturan / menetapkan", "", R.drawable.art_work_clipboard, true),
             PictureOption("u68_s3_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u68_s3_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u68_s3_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -151,7 +151,7 @@ val bab68Stage3Part2Exercises = listOf(
         correctAnswer = "Peraturan / menetapkan",
         audioToSpeak = "规定",
         pictureOptions = listOf(
-            PictureOption("u68_s3_p2_opt1_1", "Peraturan / menetapkan", "", R.drawable.art_edu_school, true),
+            PictureOption("u68_s3_p2_opt1_1", "Peraturan / menetapkan", "", R.drawable.art_work_clipboard, true),
             PictureOption("u68_s3_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u68_s3_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u68_s3_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -168,7 +168,7 @@ val bab68Stage3Part2Exercises = listOf(
         correctAnswer = "Ketua tim / kapten",
         audioToSpeak = "队长",
         pictureOptions = listOf(
-            PictureOption("u68_s3_p2_opt2_1", "Ketua tim / kapten", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u68_s3_p2_opt2_1", "Ketua tim / kapten", "", R.drawable.art_sport_soccer, true),
             PictureOption("u68_s3_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u68_s3_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u68_s3_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)

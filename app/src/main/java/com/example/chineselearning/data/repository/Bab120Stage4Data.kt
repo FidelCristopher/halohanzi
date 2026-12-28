@@ -17,7 +17,7 @@ val bab120Stage4Part1Exercises = listOf(
         correctAnswer = "Gambar / adegan / layar",
         audioToSpeak = "画面",
         pictureOptions = listOf(
-            PictureOption("u120_s4_p1_opt1_1", "Gambar / adegan / layar", "", R.drawable.art_digi_internet, true),
+            PictureOption("u120_s4_p1_opt1_1", "Gambar / adegan / layar", "", R.drawable.art_digi_camera, true),
             PictureOption("u120_s4_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u120_s4_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u120_s4_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -168,7 +168,7 @@ val bab120Stage4Part2Exercises = listOf(
         correctAnswer = "Luas area",
         audioToSpeak = "面积",
         pictureOptions = listOf(
-            PictureOption("u120_s4_p2_opt2_1", "Luas area", "", R.drawable.art_etq_bow, true),
+            PictureOption("u120_s4_p2_opt2_1", "Luas area", "", R.drawable.art_food_noodles, true),
             PictureOption("u120_s4_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u120_s4_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u120_s4_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)

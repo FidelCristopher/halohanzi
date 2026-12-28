@@ -17,7 +17,7 @@ val bab87Stage4Part1Exercises = listOf(
         correctAnswer = "Penggemar bola",
         audioToSpeak = "球迷",
         pictureOptions = listOf(
-            PictureOption("u87_s4_p1_opt1_1", "Penggemar bola", "", R.drawable.art_med_healthy, true),
+            PictureOption("u87_s4_p1_opt1_1", "Penggemar bola", "", R.drawable.art_sport_soccer, true),
             PictureOption("u87_s4_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u87_s4_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u87_s4_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -34,7 +34,7 @@ val bab87Stage4Part1Exercises = listOf(
         correctAnswer = "Kejuaraan besar",
         audioToSpeak = "大赛",
         pictureOptions = listOf(
-            PictureOption("u87_s4_p1_opt2_1", "Kejuaraan besar", "", R.drawable.art_fam_home, true),
+            PictureOption("u87_s4_p1_opt2_1", "Kejuaraan besar", "", R.drawable.art_work_gentleman, true),
             PictureOption("u87_s4_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u87_s4_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u87_s4_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -151,7 +151,7 @@ val bab87Stage4Part2Exercises = listOf(
         correctAnswer = "Kejuaraan besar",
         audioToSpeak = "大赛",
         pictureOptions = listOf(
-            PictureOption("u87_s4_p2_opt1_1", "Kejuaraan besar", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u87_s4_p2_opt1_1", "Kejuaraan besar", "", R.drawable.art_work_gentleman, true),
             PictureOption("u87_s4_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u87_s4_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u87_s4_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -168,7 +168,7 @@ val bab87Stage4Part2Exercises = listOf(
         correctAnswer = "Ikut bertanding",
         audioToSpeak = "参赛",
         pictureOptions = listOf(
-            PictureOption("u87_s4_p2_opt2_1", "Ikut bertanding", "", R.drawable.art_edu_study, true),
+            PictureOption("u87_s4_p2_opt2_1", "Ikut bertanding", "", R.drawable.art_sport_soccer, true),
             PictureOption("u87_s4_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u87_s4_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u87_s4_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)

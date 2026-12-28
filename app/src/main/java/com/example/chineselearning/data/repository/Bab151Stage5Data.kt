@@ -17,7 +17,7 @@ val bab151Stage5Part1Exercises = listOf(
         correctAnswer = "Memimpin / kerah",
         audioToSpeak = "领",
         pictureOptions = listOf(
-            PictureOption("u151_s5_p1_opt1_1", "Memimpin / kerah", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u151_s5_p1_opt1_1", "Memimpin / kerah", "", R.drawable.art_action_sleep, true),
             PictureOption("u151_s5_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u151_s5_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u151_s5_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -168,7 +168,7 @@ val bab151Stage5Part2Exercises = listOf(
         correctAnswer = "Unggul / memimpin",
         audioToSpeak = "领先",
         pictureOptions = listOf(
-            PictureOption("u151_s5_p2_opt2_1", "Unggul / memimpin", "", R.drawable.art_log_question, true),
+            PictureOption("u151_s5_p2_opt2_1", "Unggul / memimpin", "", R.drawable.art_action_sleep, true),
             PictureOption("u151_s5_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u151_s5_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u151_s5_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)

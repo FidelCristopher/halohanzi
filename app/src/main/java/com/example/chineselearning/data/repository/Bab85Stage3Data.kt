@@ -17,7 +17,7 @@ val bab85Stage3Part1Exercises = listOf(
         correctAnswer = "Ibu kota",
         audioToSpeak = "首都",
         pictureOptions = listOf(
-            PictureOption("u85_s3_p1_opt1_1", "Ibu kota", "", R.drawable.art_digi_internet, true),
+            PictureOption("u85_s3_p1_opt1_1", "Ibu kota", "", R.drawable.art_pos_front, true),
             PictureOption("u85_s3_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u85_s3_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u85_s3_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -168,7 +168,7 @@ val bab85Stage3Part2Exercises = listOf(
         correctAnswer = "Distrik / wilayah",
         audioToSpeak = "区",
         pictureOptions = listOf(
-            PictureOption("u85_s3_p2_opt2_1", "Distrik / wilayah", "", R.drawable.art_etq_bow, true),
+            PictureOption("u85_s3_p2_opt2_1", "Distrik / wilayah", "", R.drawable.art_work_clipboard, true),
             PictureOption("u85_s3_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u85_s3_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u85_s3_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)

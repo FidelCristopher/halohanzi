@@ -17,7 +17,7 @@ val bab129Stage2Part1Exercises = listOf(
         correctAnswer = "perawatan medis",
         audioToSpeak = "医疗",
         pictureOptions = listOf(
-            PictureOption("u129_s2_p1_opt1_1", "perawatan medis", "", R.drawable.art_etq_gift, true),
+            PictureOption("u129_s2_p1_opt1_1", "perawatan medis", "", R.drawable.art_person_dokter, true),
             PictureOption("u129_s2_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u129_s2_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u129_s2_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -34,7 +34,7 @@ val bab129Stage2Part1Exercises = listOf(
         correctAnswer = "ilmu kedokteran",
         audioToSpeak = "医学",
         pictureOptions = listOf(
-            PictureOption("u129_s2_p1_opt2_1", "ilmu kedokteran", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u129_s2_p1_opt2_1", "ilmu kedokteran", "", R.drawable.art_person_dokter, true),
             PictureOption("u129_s2_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u129_s2_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u129_s2_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -151,7 +151,7 @@ val bab129Stage2Part2Exercises = listOf(
         correctAnswer = "ilmu kedokteran",
         audioToSpeak = "医学",
         pictureOptions = listOf(
-            PictureOption("u129_s2_p2_opt1_1", "ilmu kedokteran", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u129_s2_p2_opt1_1", "ilmu kedokteran", "", R.drawable.art_person_dokter, true),
             PictureOption("u129_s2_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u129_s2_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u129_s2_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -168,7 +168,7 @@ val bab129Stage2Part2Exercises = listOf(
         correctAnswer = "mengobati, menyembuhkan",
         audioToSpeak = "治",
         pictureOptions = listOf(
-            PictureOption("u129_s2_p2_opt2_1", "mengobati, menyembuhkan", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u129_s2_p2_opt2_1", "mengobati, menyembuhkan", "", R.drawable.art_med_pharmacy, true),
             PictureOption("u129_s2_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u129_s2_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u129_s2_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)

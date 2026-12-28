@@ -17,7 +17,7 @@ val bab105Stage7Part1Exercises = listOf(
         correctAnswer = "Malam hari",
         audioToSpeak = "夜晚",
         pictureOptions = listOf(
-            PictureOption("u105_s7_p1_opt1_1", "Malam hari", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u105_s7_p1_opt1_1", "Malam hari", "", R.drawable.art_time_clock, true),
             PictureOption("u105_s7_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u105_s7_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u105_s7_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)

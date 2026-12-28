@@ -34,10 +34,10 @@ val bab82Stage6Part1Exercises = listOf(
         correctAnswer = "Berhenti / menghentikan",
         audioToSpeak = "停止",
         pictureOptions = listOf(
-            PictureOption("u82_s6_p1_opt2_1", "Berhenti / menghentikan", "", R.drawable.art_gram_future, true),
+            PictureOption("u82_s6_p1_opt2_1", "Berhenti / menghentikan", "", R.drawable.art_nature_bird, true),
             PictureOption("u82_s6_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u82_s6_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u82_s6_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u82_s6_p1_opt2_4", "burung", "", R.drawable.art_food_cake, false)
         )
     ),
 
@@ -151,7 +151,7 @@ val bab82Stage6Part2Exercises = listOf(
         correctAnswer = "Berhenti / menghentikan",
         audioToSpeak = "停止",
         pictureOptions = listOf(
-            PictureOption("u82_s6_p2_opt1_1", "Berhenti / menghentikan", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u82_s6_p2_opt1_1", "Berhenti / menghentikan", "", R.drawable.art_nature_bird, true),
             PictureOption("u82_s6_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u82_s6_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u82_s6_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -168,7 +168,7 @@ val bab82Stage6Part2Exercises = listOf(
         correctAnswer = "Cepat / kilat",
         audioToSpeak = "快速",
         pictureOptions = listOf(
-            PictureOption("u82_s6_p2_opt2_1", "Cepat / kilat", "", R.drawable.art_log_question, true),
+            PictureOption("u82_s6_p2_opt2_1", "Cepat / kilat", "", R.drawable.art_gram_speedometer, true),
             PictureOption("u82_s6_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u82_s6_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u82_s6_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)

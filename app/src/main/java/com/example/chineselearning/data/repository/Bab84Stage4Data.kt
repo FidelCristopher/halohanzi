@@ -17,7 +17,7 @@ val bab84Stage4Part1Exercises = listOf(
         correctAnswer = "Masuk",
         audioToSpeak = "入",
         pictureOptions = listOf(
-            PictureOption("u84_s4_p1_opt1_1", "Masuk", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u84_s4_p1_opt1_1", "Masuk", "", R.drawable.art_pos_in, true),
             PictureOption("u84_s4_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u84_s4_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u84_s4_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -34,7 +34,7 @@ val bab84Stage4Part1Exercises = listOf(
         correctAnswer = "Pintu masuk",
         audioToSpeak = "入口",
         pictureOptions = listOf(
-            PictureOption("u84_s4_p1_opt2_1", "Pintu masuk", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u84_s4_p1_opt2_1", "Pintu masuk", "", R.drawable.art_body_mouth, true),
             PictureOption("u84_s4_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u84_s4_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u84_s4_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -151,7 +151,7 @@ val bab84Stage4Part2Exercises = listOf(
         correctAnswer = "Pintu masuk",
         audioToSpeak = "入口",
         pictureOptions = listOf(
-            PictureOption("u84_s4_p2_opt1_1", "Pintu masuk", "", R.drawable.art_etq_gift, true),
+            PictureOption("u84_s4_p2_opt1_1", "Pintu masuk", "", R.drawable.art_body_mouth, true),
             PictureOption("u84_s4_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u84_s4_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u84_s4_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -168,7 +168,7 @@ val bab84Stage4Part2Exercises = listOf(
         correctAnswer = "Datang ke rumah",
         audioToSpeak = "上门",
         pictureOptions = listOf(
-            PictureOption("u84_s4_p2_opt2_1", "Datang ke rumah", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u84_s4_p2_opt2_1", "Datang ke rumah", "", R.drawable.art_fam_home, true),
             PictureOption("u84_s4_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u84_s4_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u84_s4_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)

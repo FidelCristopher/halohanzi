@@ -17,7 +17,7 @@ val bab83Stage1Part1Exercises = listOf(
         correctAnswer = "Hari libur",
         audioToSpeak = "假日",
         pictureOptions = listOf(
-            PictureOption("u83_s1_p1_opt1_1", "Hari libur", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u83_s1_p1_opt1_1", "Hari libur", "", R.drawable.art_cal_today, true),
             PictureOption("u83_s1_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u83_s1_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u83_s1_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -34,7 +34,7 @@ val bab83Stage1Part1Exercises = listOf(
         correctAnswer = "Liburan musim dingin",
         audioToSpeak = "寒假",
         pictureOptions = listOf(
-            PictureOption("u83_s1_p1_opt2_1", "Liburan musim dingin", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u83_s1_p1_opt2_1", "Liburan musim dingin", "", R.drawable.art_weather_cold, true),
             PictureOption("u83_s1_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u83_s1_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u83_s1_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -151,7 +151,7 @@ val bab83Stage1Part2Exercises = listOf(
         correctAnswer = "Liburan musim dingin",
         audioToSpeak = "寒假",
         pictureOptions = listOf(
-            PictureOption("u83_s1_p2_opt1_1", "Liburan musim dingin", "", R.drawable.art_etq_gift, true),
+            PictureOption("u83_s1_p2_opt1_1", "Liburan musim dingin", "", R.drawable.art_weather_cold, true),
             PictureOption("u83_s1_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u83_s1_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u83_s1_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -168,7 +168,7 @@ val bab83Stage1Part2Exercises = listOf(
         correctAnswer = "Liburan musim panas",
         audioToSpeak = "暑假",
         pictureOptions = listOf(
-            PictureOption("u83_s1_p2_opt2_1", "Liburan musim panas", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u83_s1_p2_opt2_1", "Liburan musim panas", "", R.drawable.art_weather_hot, true),
             PictureOption("u83_s1_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u83_s1_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u83_s1_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)

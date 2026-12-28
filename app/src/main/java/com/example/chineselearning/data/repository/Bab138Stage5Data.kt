@@ -17,7 +17,7 @@ val bab138Stage5Part1Exercises = listOf(
         correctAnswer = "begitu, demikian",
         audioToSpeak = "如此",
         pictureOptions = listOf(
-            PictureOption("u138_s5_p1_opt1_1", "begitu, demikian", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u138_s5_p1_opt1_1", "begitu, demikian", "", R.drawable.art_food_noodles, true),
             PictureOption("u138_s5_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u138_s5_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u138_s5_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -168,7 +168,7 @@ val bab138Stage5Part2Exercises = listOf(
         correctAnswer = "asing, tidak dikenal",
         audioToSpeak = "陌生",
         pictureOptions = listOf(
-            PictureOption("u138_s5_p2_opt2_1", "asing, tidak dikenal", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u138_s5_p2_opt2_1", "asing, tidak dikenal", "", R.drawable.art_person_murid, true),
             PictureOption("u138_s5_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u138_s5_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u138_s5_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)

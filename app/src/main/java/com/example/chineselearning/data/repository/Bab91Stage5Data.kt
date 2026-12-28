@@ -17,7 +17,7 @@ val bab91Stage5Part1Exercises = listOf(
         correctAnswer = "Berekreasi / jalan-jalan",
         audioToSpeak = "游玩",
         pictureOptions = listOf(
-            PictureOption("u91_s5_p1_opt1_1", "Berekreasi / jalan-jalan", "", R.drawable.art_fam_home, true),
+            PictureOption("u91_s5_p1_opt1_1", "Berekreasi / jalan-jalan", "", R.drawable.art_tour_travel, true),
             PictureOption("u91_s5_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u91_s5_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u91_s5_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

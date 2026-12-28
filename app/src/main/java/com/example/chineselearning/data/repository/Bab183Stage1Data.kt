@@ -17,7 +17,7 @@ val bab183Stage1Part1Exercises = listOf(
         correctAnswer = "menjaga, mempertahankan",
         audioToSpeak = "保持",
         pictureOptions = listOf(
-            PictureOption("u183_s1_p1_opt1_1", "menjaga, mempertahankan", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u183_s1_p1_opt1_1", "menjaga, mempertahankan", "", R.drawable.art_work_clipboard, true),
             PictureOption("u183_s1_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u183_s1_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u183_s1_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -34,7 +34,7 @@ val bab183Stage1Part1Exercises = listOf(
         correctAnswer = "mempertahankan, memelihara",
         audioToSpeak = "维持",
         pictureOptions = listOf(
-            PictureOption("u183_s1_p1_opt2_1", "mempertahankan, memelihara", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u183_s1_p1_opt2_1", "mempertahankan, memelihara", "", R.drawable.art_med_pharmacy, true),
             PictureOption("u183_s1_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u183_s1_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u183_s1_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -151,7 +151,7 @@ val bab183Stage1Part2Exercises = listOf(
         correctAnswer = "mempertahankan, memelihara",
         audioToSpeak = "维持",
         pictureOptions = listOf(
-            PictureOption("u183_s1_p2_opt1_1", "mempertahankan, memelihara", "", R.drawable.art_cal_today, true),
+            PictureOption("u183_s1_p2_opt1_1", "mempertahankan, memelihara", "", R.drawable.art_med_pharmacy, true),
             PictureOption("u183_s1_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u183_s1_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u183_s1_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -168,7 +168,7 @@ val bab183Stage1Part2Exercises = listOf(
         correctAnswer = "berlanjut, berlangsung terus",
         audioToSpeak = "持续",
         pictureOptions = listOf(
-            PictureOption("u183_s1_p2_opt2_1", "berlanjut, berlangsung terus", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u183_s1_p2_opt2_1", "berlanjut, berlangsung terus", "", R.drawable.art_tour_passport, true),
             PictureOption("u183_s1_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u183_s1_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u183_s1_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)

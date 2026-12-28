@@ -17,7 +17,7 @@ val bab156Stage2Part1Exercises = listOf(
         correctAnswer = "Mengundurkan diri",
         audioToSpeak = "辞职",
         pictureOptions = listOf(
-            PictureOption("u156_s2_p1_opt1_1", "Mengundurkan diri", "", R.drawable.art_log_question, true),
+            PictureOption("u156_s2_p1_opt1_1", "Mengundurkan diri", "", R.drawable.art_work_office, true),
             PictureOption("u156_s2_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u156_s2_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u156_s2_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -34,7 +34,7 @@ val bab156Stage2Part1Exercises = listOf(
         correctAnswer = "Meninggalkan pekerjaan",
         audioToSpeak = "离职",
         pictureOptions = listOf(
-            PictureOption("u156_s2_p1_opt2_1", "Meninggalkan pekerjaan", "", R.drawable.art_cal_today, true),
+            PictureOption("u156_s2_p1_opt2_1", "Meninggalkan pekerjaan", "", R.drawable.art_work_office, true),
             PictureOption("u156_s2_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u156_s2_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u156_s2_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -151,7 +151,7 @@ val bab156Stage2Part2Exercises = listOf(
         correctAnswer = "Meninggalkan pekerjaan",
         audioToSpeak = "离职",
         pictureOptions = listOf(
-            PictureOption("u156_s2_p2_opt1_1", "Meninggalkan pekerjaan", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u156_s2_p2_opt1_1", "Meninggalkan pekerjaan", "", R.drawable.art_work_office, true),
             PictureOption("u156_s2_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u156_s2_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u156_s2_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -168,7 +168,7 @@ val bab156Stage2Part2Exercises = listOf(
         correctAnswer = "Pensiun",
         audioToSpeak = "退休",
         pictureOptions = listOf(
-            PictureOption("u156_s2_p2_opt2_1", "Pensiun", "", R.drawable.art_rel_care, true),
+            PictureOption("u156_s2_p2_opt2_1", "Pensiun", "", R.drawable.art_med_bed_rest, true),
             PictureOption("u156_s2_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u156_s2_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u156_s2_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

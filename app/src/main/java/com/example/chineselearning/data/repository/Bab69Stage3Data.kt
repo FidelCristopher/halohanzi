@@ -17,7 +17,7 @@ val bab69Stage3Part1Exercises = listOf(
         correctAnswer = "Hasil / akibatnya",
         audioToSpeak = "结果",
         pictureOptions = listOf(
-            PictureOption("u69_s3_p1_opt1_1", "Hasil / akibatnya", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u69_s3_p1_opt1_1", "Hasil / akibatnya", "", R.drawable.art_rel_care, true),
             PictureOption("u69_s3_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u69_s3_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u69_s3_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

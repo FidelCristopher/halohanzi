@@ -168,7 +168,7 @@ val bab68Stage6Part2Exercises = listOf(
         correctAnswer = "Apapun / sebarang",
         audioToSpeak = "任何",
         pictureOptions = listOf(
-            PictureOption("u68_s6_p2_opt2_1", "Apapun / sebarang", "", R.drawable.art_fam_home, true),
+            PictureOption("u68_s6_p2_opt2_1", "Apapun / sebarang", "", R.drawable.art_log_question, true),
             PictureOption("u68_s6_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u68_s6_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u68_s6_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

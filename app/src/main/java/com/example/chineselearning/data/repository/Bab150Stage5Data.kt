@@ -17,7 +17,7 @@ val bab150Stage5Part1Exercises = listOf(
         correctAnswer = "Menerbitkan / mengemukakan",
         audioToSpeak = "发表",
         pictureOptions = listOf(
-            PictureOption("u150_s5_p1_opt1_1", "Menerbitkan / mengemukakan", "", R.drawable.art_digi_camera, true),
+            PictureOption("u150_s5_p1_opt1_1", "Menerbitkan / mengemukakan", "", R.drawable.art_time_clock, true),
             PictureOption("u150_s5_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u150_s5_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u150_s5_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -34,7 +34,7 @@ val bab150Stage5Part1Exercises = listOf(
         correctAnswer = "Merilis / mengumumkan",
         audioToSpeak = "发布",
         pictureOptions = listOf(
-            PictureOption("u150_s5_p1_opt2_1", "Merilis / mengumumkan", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u150_s5_p1_opt2_1", "Merilis / mengumumkan", "", R.drawable.art_cloth_shirt, true),
             PictureOption("u150_s5_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u150_s5_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u150_s5_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -151,7 +151,7 @@ val bab150Stage5Part2Exercises = listOf(
         correctAnswer = "Merilis / mengumumkan",
         audioToSpeak = "发布",
         pictureOptions = listOf(
-            PictureOption("u150_s5_p2_opt1_1", "Merilis / mengumumkan", "", R.drawable.art_etq_bow, true),
+            PictureOption("u150_s5_p2_opt1_1", "Merilis / mengumumkan", "", R.drawable.art_cloth_shirt, true),
             PictureOption("u150_s5_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u150_s5_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u150_s5_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -168,7 +168,7 @@ val bab150Stage5Part2Exercises = listOf(
         correctAnswer = "Mengunjungi / wawancara",
         audioToSpeak = "访问",
         pictureOptions = listOf(
-            PictureOption("u150_s5_p2_opt2_1", "Mengunjungi / wawancara", "", R.drawable.art_etq_gift, true),
+            PictureOption("u150_s5_p2_opt2_1", "Mengunjungi / wawancara", "", R.drawable.art_log_question, true),
             PictureOption("u150_s5_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u150_s5_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u150_s5_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)

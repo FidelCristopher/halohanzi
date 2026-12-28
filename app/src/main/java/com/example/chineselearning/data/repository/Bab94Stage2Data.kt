@@ -17,7 +17,7 @@ val bab94Stage2Part1Exercises = listOf(
         correctAnswer = "Suhu tinggi",
         audioToSpeak = "高温",
         pictureOptions = listOf(
-            PictureOption("u94_s2_p1_opt1_1", "Suhu tinggi", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u94_s2_p1_opt1_1", "Suhu tinggi", "", R.drawable.art_body_height, true),
             PictureOption("u94_s2_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u94_s2_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u94_s2_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -168,7 +168,7 @@ val bab94Stage2Part2Exercises = listOf(
         correctAnswer = "Penurunan suhu / mendingin",
         audioToSpeak = "降温",
         pictureOptions = listOf(
-            PictureOption("u94_s2_p2_opt2_1", "Penurunan suhu / mendingin", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u94_s2_p2_opt2_1", "Penurunan suhu / mendingin", "", R.drawable.art_weather_cold, true),
             PictureOption("u94_s2_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u94_s2_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u94_s2_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)

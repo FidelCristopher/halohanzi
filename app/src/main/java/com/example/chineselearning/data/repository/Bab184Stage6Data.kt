@@ -17,7 +17,7 @@ val bab184Stage6Part1Exercises = listOf(
         correctAnswer = "sebagian besar, kebanyakan",
         audioToSpeak = "大多",
         pictureOptions = listOf(
-            PictureOption("u184_s6_p1_opt1_1", "sebagian besar, kebanyakan", "", R.drawable.art_edu_school, true),
+            PictureOption("u184_s6_p1_opt1_1", "sebagian besar, kebanyakan", "", R.drawable.art_work_gentleman, true),
             PictureOption("u184_s6_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u184_s6_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u184_s6_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -34,7 +34,7 @@ val bab184Stage6Part1Exercises = listOf(
         correctAnswer = "dalam jumlah besar",
         audioToSpeak = "大批",
         pictureOptions = listOf(
-            PictureOption("u184_s6_p1_opt2_1", "dalam jumlah besar", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u184_s6_p1_opt2_1", "dalam jumlah besar", "", R.drawable.art_work_gentleman, true),
             PictureOption("u184_s6_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u184_s6_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u184_s6_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -151,7 +151,7 @@ val bab184Stage6Part2Exercises = listOf(
         correctAnswer = "dalam jumlah besar",
         audioToSpeak = "大批",
         pictureOptions = listOf(
-            PictureOption("u184_s6_p2_opt1_1", "dalam jumlah besar", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u184_s6_p2_opt1_1", "dalam jumlah besar", "", R.drawable.art_work_gentleman, true),
             PictureOption("u184_s6_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u184_s6_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u184_s6_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

@@ -34,7 +34,7 @@ val bab72Stage3Part1Exercises = listOf(
         correctAnswer = "Meraih / memperoleh",
         audioToSpeak = "取得",
         pictureOptions = listOf(
-            PictureOption("u72_s3_p1_opt2_1", "Meraih / memperoleh", "", R.drawable.art_rel_care, true),
+            PictureOption("u72_s3_p1_opt2_1", "Meraih / memperoleh", "", R.drawable.art_digi_internet, true),
             PictureOption("u72_s3_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u72_s3_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u72_s3_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -151,7 +151,7 @@ val bab72Stage3Part2Exercises = listOf(
         correctAnswer = "Meraih / memperoleh",
         audioToSpeak = "取得",
         pictureOptions = listOf(
-            PictureOption("u72_s3_p2_opt1_1", "Meraih / memperoleh", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u72_s3_p2_opt1_1", "Meraih / memperoleh", "", R.drawable.art_digi_internet, true),
             PictureOption("u72_s3_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u72_s3_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u72_s3_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -168,7 +168,7 @@ val bab72Stage3Part2Exercises = listOf(
         correctAnswer = "Mempercepat",
         audioToSpeak = "加快",
         pictureOptions = listOf(
-            PictureOption("u72_s3_p2_opt2_1", "Mempercepat", "", R.drawable.art_med_healthy, true),
+            PictureOption("u72_s3_p2_opt2_1", "Mempercepat", "", R.drawable.art_gram_speedometer, true),
             PictureOption("u72_s3_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u72_s3_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u72_s3_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)

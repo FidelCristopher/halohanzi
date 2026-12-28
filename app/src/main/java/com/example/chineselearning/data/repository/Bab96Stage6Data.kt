@@ -17,7 +17,7 @@ val bab96Stage6Part1Exercises = listOf(
         correctAnswer = "Banyak sekali",
         audioToSpeak = "许多",
         pictureOptions = listOf(
-            PictureOption("u96_s6_p1_opt1_1", "Banyak sekali", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u96_s6_p1_opt1_1", "Banyak sekali", "", R.drawable.art_work_clipboard, true),
             PictureOption("u96_s6_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u96_s6_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u96_s6_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -168,7 +168,7 @@ val bab96Stage6Part2Exercises = listOf(
         correctAnswer = "Anak-anak",
         audioToSpeak = "儿童",
         pictureOptions = listOf(
-            PictureOption("u96_s6_p2_opt2_1", "Anak-anak", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u96_s6_p2_opt2_1", "Anak-anak", "", R.drawable.art_person_murid, true),
             PictureOption("u96_s6_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u96_s6_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u96_s6_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)

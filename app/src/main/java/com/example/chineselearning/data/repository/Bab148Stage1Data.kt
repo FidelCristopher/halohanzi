@@ -17,7 +17,7 @@ val bab148Stage1Part1Exercises = listOf(
         correctAnswer = "Kosakata",
         audioToSpeak = "词汇",
         pictureOptions = listOf(
-            PictureOption("u148_s1_p1_opt1_1", "Kosakata", "", R.drawable.art_rel_couple, true),
+            PictureOption("u148_s1_p1_opt1_1", "Kosakata", "", R.drawable.art_edu_book_chinese, true),
             PictureOption("u148_s1_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u148_s1_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u148_s1_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -34,7 +34,7 @@ val bab148Stage1Part1Exercises = listOf(
         correctAnswer = "Pelafalan bacaan",
         audioToSpeak = "读音",
         pictureOptions = listOf(
-            PictureOption("u148_s1_p1_opt2_1", "Pelafalan bacaan", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u148_s1_p1_opt2_1", "Pelafalan bacaan", "", R.drawable.art_edu_book_chinese, true),
             PictureOption("u148_s1_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u148_s1_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u148_s1_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -151,7 +151,7 @@ val bab148Stage1Part2Exercises = listOf(
         correctAnswer = "Pelafalan bacaan",
         audioToSpeak = "读音",
         pictureOptions = listOf(
-            PictureOption("u148_s1_p2_opt1_1", "Pelafalan bacaan", "", R.drawable.art_fam_home, true),
+            PictureOption("u148_s1_p2_opt1_1", "Pelafalan bacaan", "", R.drawable.art_edu_book_chinese, true),
             PictureOption("u148_s1_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u148_s1_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u148_s1_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -168,7 +168,7 @@ val bab148Stage1Part2Exercises = listOf(
         correctAnswer = "Fonetik / suara ujaran",
         audioToSpeak = "语音",
         pictureOptions = listOf(
-            PictureOption("u148_s1_p2_opt2_1", "Fonetik / suara ujaran", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u148_s1_p2_opt2_1", "Fonetik / suara ujaran", "", R.drawable.art_body_ear, true),
             PictureOption("u148_s1_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u148_s1_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u148_s1_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)

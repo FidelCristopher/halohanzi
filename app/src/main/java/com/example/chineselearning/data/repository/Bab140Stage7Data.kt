@@ -17,7 +17,7 @@ val bab140Stage7Part1Exercises = listOf(
         correctAnswer = "mencari uang, memperoleh",
         audioToSpeak = "挣",
         pictureOptions = listOf(
-            PictureOption("u140_s7_p1_opt1_1", "mencari uang, memperoleh", "", R.drawable.art_med_healthy, true),
+            PictureOption("u140_s7_p1_opt1_1", "mencari uang, memperoleh", "", R.drawable.art_yuan_currency, true),
             PictureOption("u140_s7_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u140_s7_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u140_s7_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -34,7 +34,7 @@ val bab140Stage7Part1Exercises = listOf(
         correctAnswer = "lain kali, suatu hari nanti",
         audioToSpeak = "改天",
         pictureOptions = listOf(
-            PictureOption("u140_s7_p1_opt2_1", "lain kali, suatu hari nanti", "", R.drawable.art_fam_home, true),
+            PictureOption("u140_s7_p1_opt2_1", "lain kali, suatu hari nanti", "", R.drawable.art_weather_sunny, true),
             PictureOption("u140_s7_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u140_s7_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u140_s7_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -150,7 +150,7 @@ val bab140Stage7Part2Exercises = listOf(
         correctAnswer = "lain kali, suatu hari nanti",
         audioToSpeak = "改天",
         pictureOptions = listOf(
-            PictureOption("u140_s7_p2_opt1_1", "lain kali, suatu hari nanti", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u140_s7_p2_opt1_1", "lain kali, suatu hari nanti", "", R.drawable.art_weather_sunny, true),
             PictureOption("u140_s7_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u140_s7_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u140_s7_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

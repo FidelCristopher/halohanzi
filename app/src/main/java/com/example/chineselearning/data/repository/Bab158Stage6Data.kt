@@ -34,7 +34,7 @@ val bab158Stage6Part1Exercises = listOf(
         correctAnswer = "Memasang / instalasi",
         audioToSpeak = "安装",
         pictureOptions = listOf(
-            PictureOption("u158_s6_p1_opt2_1", "Memasang / instalasi", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u158_s6_p1_opt2_1", "Memasang / instalasi", "", R.drawable.art_eval_trophy, true),
             PictureOption("u158_s6_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u158_s6_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u158_s6_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -151,7 +151,7 @@ val bab158Stage6Part2Exercises = listOf(
         correctAnswer = "Memasang / instalasi",
         audioToSpeak = "安装",
         pictureOptions = listOf(
-            PictureOption("u158_s6_p2_opt1_1", "Memasang / instalasi", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u158_s6_p2_opt1_1", "Memasang / instalasi", "", R.drawable.art_eval_trophy, true),
             PictureOption("u158_s6_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u158_s6_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u158_s6_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -168,7 +168,7 @@ val bab158Stage6Part2Exercises = listOf(
         correctAnswer = "Kadar air / kelembapan",
         audioToSpeak = "水分",
         pictureOptions = listOf(
-            PictureOption("u158_s6_p2_opt2_1", "Kadar air / kelembapan", "", R.drawable.art_digi_internet, true),
+            PictureOption("u158_s6_p2_opt2_1", "Kadar air / kelembapan", "", R.drawable.art_weather_rain, true),
             PictureOption("u158_s6_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u158_s6_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u158_s6_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

@@ -17,7 +17,7 @@ val bab73Stage1Part1Exercises = listOf(
         correctAnswer = "Bisnis / dagang",
         audioToSpeak = "生意",
         pictureOptions = listOf(
-            PictureOption("u73_s1_p1_opt1_1", "Bisnis / dagang", "", R.drawable.art_etq_bow, true),
+            PictureOption("u73_s1_p1_opt1_1", "Bisnis / dagang", "", R.drawable.art_person_murid, true),
             PictureOption("u73_s1_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u73_s1_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u73_s1_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -34,7 +34,7 @@ val bab73Stage1Part1Exercises = listOf(
         correctAnswer = "Pasar",
         audioToSpeak = "市场",
         pictureOptions = listOf(
-            PictureOption("u73_s1_p1_opt2_1", "Pasar", "", R.drawable.art_etq_gift, true),
+            PictureOption("u73_s1_p1_opt2_1", "Pasar", "", R.drawable.art_fam_home, true),
             PictureOption("u73_s1_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u73_s1_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u73_s1_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -151,7 +151,7 @@ val bab73Stage1Part2Exercises = listOf(
         correctAnswer = "Pasar",
         audioToSpeak = "市场",
         pictureOptions = listOf(
-            PictureOption("u73_s1_p2_opt1_1", "Pasar", "", R.drawable.art_gram_future, true),
+            PictureOption("u73_s1_p2_opt1_1", "Pasar", "", R.drawable.art_fam_home, true),
             PictureOption("u73_s1_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u73_s1_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u73_s1_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)

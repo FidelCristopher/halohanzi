@@ -34,7 +34,7 @@ val bab182Stage3Part1Exercises = listOf(
         correctAnswer = "kalau tidak, bagaimana kalau",
         audioToSpeak = "要不",
         pictureOptions = listOf(
-            PictureOption("u182_s3_p1_opt2_1", "kalau tidak, bagaimana kalau", "", R.drawable.art_fam_home, true),
+            PictureOption("u182_s3_p1_opt2_1", "kalau tidak, bagaimana kalau", "", R.drawable.art_digi_internet, true),
             PictureOption("u182_s3_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u182_s3_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u182_s3_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -151,7 +151,7 @@ val bab182Stage3Part2Exercises = listOf(
         correctAnswer = "kalau tidak, bagaimana kalau",
         audioToSpeak = "要不",
         pictureOptions = listOf(
-            PictureOption("u182_s3_p2_opt1_1", "kalau tidak, bagaimana kalau", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u182_s3_p2_opt1_1", "kalau tidak, bagaimana kalau", "", R.drawable.art_digi_internet, true),
             PictureOption("u182_s3_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u182_s3_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u182_s3_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

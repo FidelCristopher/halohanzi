@@ -17,7 +17,7 @@ val bab105Stage1Part1Exercises = listOf(
         correctAnswer = "Tujuan",
         audioToSpeak = "目的",
         pictureOptions = listOf(
-            PictureOption("u105_s1_p1_opt1_1", "Tujuan", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u105_s1_p1_opt1_1", "Tujuan", "", R.drawable.art_gram_future, true),
             PictureOption("u105_s1_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u105_s1_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u105_s1_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)

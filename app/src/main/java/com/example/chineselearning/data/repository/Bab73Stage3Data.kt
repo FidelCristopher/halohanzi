@@ -34,7 +34,7 @@ val bab73Stage3Part1Exercises = listOf(
         correctAnswer = "Memperoleh / meraih",
         audioToSpeak = "获得",
         pictureOptions = listOf(
-            PictureOption("u73_s3_p1_opt2_1", "Memperoleh / meraih", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u73_s3_p1_opt2_1", "Memperoleh / meraih", "", R.drawable.art_digi_internet, true),
             PictureOption("u73_s3_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u73_s3_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u73_s3_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -151,7 +151,7 @@ val bab73Stage3Part2Exercises = listOf(
         correctAnswer = "Memperoleh / meraih",
         audioToSpeak = "获得",
         pictureOptions = listOf(
-            PictureOption("u73_s3_p2_opt1_1", "Memperoleh / meraih", "", R.drawable.art_edu_study, true),
+            PictureOption("u73_s3_p2_opt1_1", "Memperoleh / meraih", "", R.drawable.art_digi_internet, true),
             PictureOption("u73_s3_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u73_s3_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u73_s3_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

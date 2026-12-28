@@ -17,7 +17,7 @@ val bab102Stage6Part1Exercises = listOf(
         correctAnswer = "Angka / beberapa",
         audioToSpeak = "数",
         pictureOptions = listOf(
-            PictureOption("u102_s6_p1_opt1_1", "Angka / beberapa", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u102_s6_p1_opt1_1", "Angka / beberapa", "", R.drawable.art_digi_internet, true),
             PictureOption("u102_s6_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u102_s6_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u102_s6_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

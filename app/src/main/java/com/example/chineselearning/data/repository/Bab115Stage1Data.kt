@@ -17,7 +17,7 @@ val bab115Stage1Part1Exercises = listOf(
         correctAnswer = "Gaya khas",
         audioToSpeak = "风格",
         pictureOptions = listOf(
-            PictureOption("u115_s1_p1_opt1_1", "Gaya khas", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u115_s1_p1_opt1_1", "Gaya khas", "", R.drawable.art_weather_sunny, true),
             PictureOption("u115_s1_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u115_s1_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u115_s1_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -34,7 +34,7 @@ val bab115Stage1Part1Exercises = listOf(
         correctAnswer = "Model / corak",
         audioToSpeak = "样式",
         pictureOptions = listOf(
-            PictureOption("u115_s1_p1_opt2_1", "Model / corak", "", R.drawable.art_gram_future, true),
+            PictureOption("u115_s1_p1_opt2_1", "Model / corak", "", R.drawable.art_hobby_painting, true),
             PictureOption("u115_s1_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u115_s1_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u115_s1_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)

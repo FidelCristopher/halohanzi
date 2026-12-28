@@ -17,7 +17,7 @@ val bab73Stage4Part1Exercises = listOf(
         correctAnswer = "Menyerah",
         audioToSpeak = "放弃",
         pictureOptions = listOf(
-            PictureOption("u73_s4_p1_opt1_1", "Menyerah", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u73_s4_p1_opt1_1", "Menyerah", "", R.drawable.art_digi_camera, true),
             PictureOption("u73_s4_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u73_s4_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u73_s4_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)

@@ -17,7 +17,7 @@ val bab75Stage7Part1Exercises = listOf(
         correctAnswer = "Di dalam / dalam kurun",
         audioToSpeak = "内",
         pictureOptions = listOf(
-            PictureOption("u75_s7_p1_opt1_1", "Di dalam / dalam kurun", "", R.drawable.art_etq_bow, true),
+            PictureOption("u75_s7_p1_opt1_1", "Di dalam / dalam kurun", "", R.drawable.art_pos_in, true),
             PictureOption("u75_s7_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u75_s7_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u75_s7_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -34,7 +34,7 @@ val bab75Stage7Part1Exercises = listOf(
         correctAnswer = "Setidaknya",
         audioToSpeak = "至少",
         pictureOptions = listOf(
-            PictureOption("u75_s7_p1_opt2_1", "Setidaknya", "", R.drawable.art_etq_gift, true),
+            PictureOption("u75_s7_p1_opt2_1", "Setidaknya", "", R.drawable.art_person_murid, true),
             PictureOption("u75_s7_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u75_s7_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u75_s7_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -150,7 +150,7 @@ val bab75Stage7Part2Exercises = listOf(
         correctAnswer = "Setidaknya",
         audioToSpeak = "至少",
         pictureOptions = listOf(
-            PictureOption("u75_s7_p2_opt1_1", "Setidaknya", "", R.drawable.art_gram_future, true),
+            PictureOption("u75_s7_p2_opt1_1", "Setidaknya", "", R.drawable.art_person_murid, true),
             PictureOption("u75_s7_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u75_s7_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u75_s7_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

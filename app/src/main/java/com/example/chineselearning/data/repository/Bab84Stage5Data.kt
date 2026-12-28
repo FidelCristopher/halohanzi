@@ -34,7 +34,7 @@ val bab84Stage5Part1Exercises = listOf(
         correctAnswer = "Menyewakan",
         audioToSpeak = "出租",
         pictureOptions = listOf(
-            PictureOption("u84_s5_p1_opt2_1", "Menyewakan", "", R.drawable.art_log_question, true),
+            PictureOption("u84_s5_p1_opt2_1", "Menyewakan", "", R.drawable.art_trans_taxi, true),
             PictureOption("u84_s5_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u84_s5_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u84_s5_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -151,7 +151,7 @@ val bab84Stage5Part2Exercises = listOf(
         correctAnswer = "Menyewakan",
         audioToSpeak = "出租",
         pictureOptions = listOf(
-            PictureOption("u84_s5_p2_opt1_1", "Menyewakan", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u84_s5_p2_opt1_1", "Menyewakan", "", R.drawable.art_trans_taxi, true),
             PictureOption("u84_s5_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u84_s5_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u84_s5_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -168,7 +168,7 @@ val bab84Stage5Part2Exercises = listOf(
         correctAnswer = "Pemilik rumah",
         audioToSpeak = "房东",
         pictureOptions = listOf(
-            PictureOption("u84_s5_p2_opt2_1", "Pemilik rumah", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u84_s5_p2_opt2_1", "Pemilik rumah", "", R.drawable.art_fam_home, true),
             PictureOption("u84_s5_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u84_s5_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u84_s5_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)

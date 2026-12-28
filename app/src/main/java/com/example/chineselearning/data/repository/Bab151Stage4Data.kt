@@ -17,7 +17,7 @@ val bab151Stage4Part1Exercises = listOf(
         correctAnswer = "Mendaftar / mencatat",
         audioToSpeak = "登记",
         pictureOptions = listOf(
-            PictureOption("u151_s4_p1_opt1_1", "Mendaftar / mencatat", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u151_s4_p1_opt1_1", "Mendaftar / mencatat", "", R.drawable.art_edu_notebook, true),
             PictureOption("u151_s4_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u151_s4_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u151_s4_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -168,7 +168,7 @@ val bab151Stage4Part2Exercises = listOf(
         correctAnswer = "Mencatat sejarah",
         audioToSpeak = "记载",
         pictureOptions = listOf(
-            PictureOption("u151_s4_p2_opt2_1", "Mencatat sejarah", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u151_s4_p2_opt2_1", "Mencatat sejarah", "", R.drawable.art_edu_notebook, true),
             PictureOption("u151_s4_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u151_s4_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u151_s4_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)

@@ -17,7 +17,7 @@ val bab57Stage1Part1Exercises = listOf(
         correctAnswer = "Menyapa",
         audioToSpeak = "打招呼",
         pictureOptions = listOf(
-            PictureOption("u57_s1_p1_opt1_1", "Menyapa", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u57_s1_p1_opt1_1", "Menyapa", "", R.drawable.art_edu_school, true),
             PictureOption("u57_s1_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u57_s1_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u57_s1_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)

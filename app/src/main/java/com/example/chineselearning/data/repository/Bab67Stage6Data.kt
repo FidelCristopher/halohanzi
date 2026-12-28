@@ -17,7 +17,7 @@ val bab67Stage6Part1Exercises = listOf(
         correctAnswer = "Memberitahu / pengumuman",
         audioToSpeak = "通知",
         pictureOptions = listOf(
-            PictureOption("u67_s6_p1_opt1_1", "Memberitahu / pengumuman", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u67_s6_p1_opt1_1", "Memberitahu / pengumuman", "", R.drawable.art_etq_gift, true),
             PictureOption("u67_s6_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u67_s6_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u67_s6_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -34,7 +34,7 @@ val bab67Stage6Part1Exercises = listOf(
         correctAnswer = "Satuan proyek / item",
         audioToSpeak = "项",
         pictureOptions = listOf(
-            PictureOption("u67_s6_p1_opt2_1", "Satuan proyek / item", "", R.drawable.art_log_question, true),
+            PictureOption("u67_s6_p1_opt2_1", "Satuan proyek / item", "", R.drawable.art_fam_home, true),
             PictureOption("u67_s6_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u67_s6_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u67_s6_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -151,7 +151,7 @@ val bab67Stage6Part2Exercises = listOf(
         correctAnswer = "Satuan proyek / item",
         audioToSpeak = "项",
         pictureOptions = listOf(
-            PictureOption("u67_s6_p2_opt1_1", "Satuan proyek / item", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u67_s6_p2_opt1_1", "Satuan proyek / item", "", R.drawable.art_fam_home, true),
             PictureOption("u67_s6_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u67_s6_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u67_s6_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -168,7 +168,7 @@ val bab67Stage6Part2Exercises = listOf(
         correctAnswer = "Pergi keluar",
         audioToSpeak = "外出",
         pictureOptions = listOf(
-            PictureOption("u67_s6_p2_opt2_1", "Pergi keluar", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u67_s6_p2_opt2_1", "Pergi keluar", "", R.drawable.art_pos_out, true),
             PictureOption("u67_s6_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u67_s6_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u67_s6_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)

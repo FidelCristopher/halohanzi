@@ -17,7 +17,7 @@ val bab84Stage7Part1Exercises = listOf(
         correctAnswer = "Jumlah besar",
         audioToSpeak = "大量",
         pictureOptions = listOf(
-            PictureOption("u84_s7_p1_opt1_1", "Jumlah besar", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u84_s7_p1_opt1_1", "Jumlah besar", "", R.drawable.art_work_gentleman, true),
             PictureOption("u84_s7_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u84_s7_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u84_s7_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

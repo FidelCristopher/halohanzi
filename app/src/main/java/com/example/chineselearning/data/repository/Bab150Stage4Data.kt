@@ -34,7 +34,7 @@ val bab150Stage4Part1Exercises = listOf(
         correctAnswer = "Merindukan",
         audioToSpeak = "想念",
         pictureOptions = listOf(
-            PictureOption("u150_s4_p1_opt2_1", "Merindukan", "", R.drawable.art_edu_study, true),
+            PictureOption("u150_s4_p1_opt2_1", "Merindukan", "", R.drawable.art_rel_aunt, true),
             PictureOption("u150_s4_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u150_s4_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u150_s4_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -151,7 +151,7 @@ val bab150Stage4Part2Exercises = listOf(
         correctAnswer = "Merindukan",
         audioToSpeak = "想念",
         pictureOptions = listOf(
-            PictureOption("u150_s4_p2_opt1_1", "Merindukan", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u150_s4_p2_opt1_1", "Merindukan", "", R.drawable.art_rel_aunt, true),
             PictureOption("u150_s4_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u150_s4_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u150_s4_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -168,7 +168,7 @@ val bab150Stage4Part2Exercises = listOf(
         correctAnswer = "Sesuka hati / santai",
         audioToSpeak = "随意",
         pictureOptions = listOf(
-            PictureOption("u150_s4_p2_opt2_1", "Sesuka hati / santai", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u150_s4_p2_opt2_1", "Sesuka hati / santai", "", R.drawable.art_weather_snow, true),
             PictureOption("u150_s4_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u150_s4_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u150_s4_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)

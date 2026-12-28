@@ -17,7 +17,7 @@ val bab80Stage2Part1Exercises = listOf(
         correctAnswer = "Isi BBM / semangat",
         audioToSpeak = "加油",
         pictureOptions = listOf(
-            PictureOption("u80_s2_p1_opt1_1", "Isi BBM / semangat", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u80_s2_p1_opt1_1", "Isi BBM / semangat", "", R.drawable.art_gram_future, true),
             PictureOption("u80_s2_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u80_s2_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u80_s2_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -34,7 +34,7 @@ val bab80Stage2Part1Exercises = listOf(
         correctAnswer = "Pom bensin / SPBU",
         audioToSpeak = "加油站",
         pictureOptions = listOf(
-            PictureOption("u80_s2_p1_opt2_1", "Pom bensin / SPBU", "", R.drawable.art_edu_study, true),
+            PictureOption("u80_s2_p1_opt2_1", "Pom bensin / SPBU", "", R.drawable.art_trans_train_station, true),
             PictureOption("u80_s2_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u80_s2_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u80_s2_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -151,7 +151,7 @@ val bab80Stage2Part2Exercises = listOf(
         correctAnswer = "Pom bensin / SPBU",
         audioToSpeak = "加油站",
         pictureOptions = listOf(
-            PictureOption("u80_s2_p2_opt1_1", "Pom bensin / SPBU", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u80_s2_p2_opt1_1", "Pom bensin / SPBU", "", R.drawable.art_trans_train_station, true),
             PictureOption("u80_s2_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u80_s2_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u80_s2_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -168,7 +168,7 @@ val bab80Stage2Part2Exercises = listOf(
         correctAnswer = "Tenaga fisik",
         audioToSpeak = "力气",
         pictureOptions = listOf(
-            PictureOption("u80_s2_p2_opt2_1", "Tenaga fisik", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u80_s2_p2_opt2_1", "Tenaga fisik", "", R.drawable.art_weather_sunny, true),
             PictureOption("u80_s2_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u80_s2_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u80_s2_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)

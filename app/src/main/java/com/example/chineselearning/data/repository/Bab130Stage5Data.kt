@@ -34,7 +34,7 @@ val bab130Stage5Part1Exercises = listOf(
         correctAnswer = "mengelola, menjalankan",
         audioToSpeak = "经营",
         pictureOptions = listOf(
-            PictureOption("u130_s5_p1_opt2_1", "mengelola, menjalankan", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u130_s5_p1_opt2_1", "mengelola, menjalankan", "", R.drawable.art_work_office, true),
             PictureOption("u130_s5_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u130_s5_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u130_s5_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -151,7 +151,7 @@ val bab130Stage5Part2Exercises = listOf(
         correctAnswer = "mengelola, menjalankan",
         audioToSpeak = "经营",
         pictureOptions = listOf(
-            PictureOption("u130_s5_p2_opt1_1", "mengelola, menjalankan", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u130_s5_p2_opt1_1", "mengelola, menjalankan", "", R.drawable.art_work_office, true),
             PictureOption("u130_s5_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u130_s5_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u130_s5_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -168,7 +168,7 @@ val bab130Stage5Part2Exercises = listOf(
         correctAnswer = "menuai, hasil",
         audioToSpeak = "收获",
         pictureOptions = listOf(
-            PictureOption("u130_s5_p2_opt2_1", "menuai, hasil", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u130_s5_p2_opt2_1", "menuai, hasil", "", R.drawable.art_yuan_currency, true),
             PictureOption("u130_s5_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u130_s5_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u130_s5_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)

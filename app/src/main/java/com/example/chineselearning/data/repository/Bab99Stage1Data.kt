@@ -17,7 +17,7 @@ val bab99Stage1Part1Exercises = listOf(
         correctAnswer = "Mengubah / merevisi",
         audioToSpeak = "改",
         pictureOptions = listOf(
-            PictureOption("u99_s1_p1_opt1_1", "Mengubah / merevisi", "", R.drawable.art_etq_bow, true),
+            PictureOption("u99_s1_p1_opt1_1", "Mengubah / merevisi", "", R.drawable.art_edu_book_chinese, true),
             PictureOption("u99_s1_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u99_s1_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u99_s1_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)

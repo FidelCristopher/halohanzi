@@ -17,7 +17,7 @@ val bab135Stage7Part1Exercises = listOf(
         correctAnswer = "Afrika",
         audioToSpeak = "非洲",
         pictureOptions = listOf(
-            PictureOption("u135_s7_p1_opt1_1", "Afrika", "", R.drawable.art_fam_home, true),
+            PictureOption("u135_s7_p1_opt1_1", "Afrika", "", R.drawable.art_tour_travel, true),
             PictureOption("u135_s7_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u135_s7_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u135_s7_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -34,7 +34,7 @@ val bab135Stage7Part1Exercises = listOf(
         correctAnswer = "hingga, sampai",
         audioToSpeak = "至",
         pictureOptions = listOf(
-            PictureOption("u135_s7_p1_opt2_1", "hingga, sampai", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u135_s7_p1_opt2_1", "hingga, sampai", "", R.drawable.art_digi_internet, true),
             PictureOption("u135_s7_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u135_s7_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u135_s7_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -150,7 +150,7 @@ val bab135Stage7Part2Exercises = listOf(
         correctAnswer = "hingga, sampai",
         audioToSpeak = "至",
         pictureOptions = listOf(
-            PictureOption("u135_s7_p2_opt1_1", "hingga, sampai", "", R.drawable.art_edu_study, true),
+            PictureOption("u135_s7_p2_opt1_1", "hingga, sampai", "", R.drawable.art_digi_internet, true),
             PictureOption("u135_s7_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u135_s7_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u135_s7_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

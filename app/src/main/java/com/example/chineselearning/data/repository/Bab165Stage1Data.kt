@@ -34,7 +34,7 @@ val bab165Stage1Part1Exercises = listOf(
         correctAnswer = "Berpartisipasi",
         audioToSpeak = "参与",
         pictureOptions = listOf(
-            PictureOption("u165_s1_p1_opt2_1", "Berpartisipasi", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u165_s1_p1_opt2_1", "Berpartisipasi", "", R.drawable.art_pos_in, true),
             PictureOption("u165_s1_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u165_s1_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u165_s1_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -151,7 +151,7 @@ val bab165Stage1Part2Exercises = listOf(
         correctAnswer = "Berpartisipasi",
         audioToSpeak = "参与",
         pictureOptions = listOf(
-            PictureOption("u165_s1_p2_opt1_1", "Berpartisipasi", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u165_s1_p2_opt1_1", "Berpartisipasi", "", R.drawable.art_pos_in, true),
             PictureOption("u165_s1_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u165_s1_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u165_s1_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -168,7 +168,7 @@ val bab165Stage1Part2Exercises = listOf(
         correctAnswer = "Urusan bisnis / tugas",
         audioToSpeak = "业务",
         pictureOptions = listOf(
-            PictureOption("u165_s1_p2_opt2_1", "Urusan bisnis / tugas", "", R.drawable.art_digi_internet, true),
+            PictureOption("u165_s1_p2_opt2_1", "Urusan bisnis / tugas", "", R.drawable.art_work_office, true),
             PictureOption("u165_s1_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u165_s1_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u165_s1_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)

@@ -17,7 +17,7 @@ val bab139Stage5Part1Exercises = listOf(
         correctAnswer = "menghindari",
         audioToSpeak = "避免",
         pictureOptions = listOf(
-            PictureOption("u139_s5_p1_opt1_1", "menghindari", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u139_s5_p1_opt1_1", "menghindari", "", R.drawable.art_cloth_umbrella, true),
             PictureOption("u139_s5_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u139_s5_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u139_s5_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

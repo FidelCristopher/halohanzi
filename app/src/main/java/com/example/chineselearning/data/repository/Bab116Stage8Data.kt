@@ -34,7 +34,7 @@ val bab116Stage8Part1Exercises = listOf(
         correctAnswer = "Malam hari",
         audioToSpeak = "夜间",
         pictureOptions = listOf(
-            PictureOption("u116_s8_p1_opt2_1", "Malam hari", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u116_s8_p1_opt2_1", "Malam hari", "", R.drawable.art_time_clock, true),
             PictureOption("u116_s8_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u116_s8_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u116_s8_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -150,7 +150,7 @@ val bab116Stage8Part2Exercises = listOf(
         correctAnswer = "Malam hari",
         audioToSpeak = "夜间",
         pictureOptions = listOf(
-            PictureOption("u116_s8_p2_opt1_1", "Malam hari", "", R.drawable.art_cal_today, true),
+            PictureOption("u116_s8_p2_opt1_1", "Malam hari", "", R.drawable.art_time_clock, true),
             PictureOption("u116_s8_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u116_s8_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u116_s8_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

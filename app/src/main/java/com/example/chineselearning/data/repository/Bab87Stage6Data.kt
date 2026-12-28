@@ -34,7 +34,7 @@ val bab87Stage6Part1Exercises = listOf(
         correctAnswer = "Kecewa",
         audioToSpeak = "失望",
         pictureOptions = listOf(
-            PictureOption("u87_s6_p1_opt2_1", "Kecewa", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u87_s6_p1_opt2_1", "Kecewa", "", R.drawable.art_mod_wrong, true),
             PictureOption("u87_s6_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u87_s6_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u87_s6_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -151,7 +151,7 @@ val bab87Stage6Part2Exercises = listOf(
         correctAnswer = "Kecewa",
         audioToSpeak = "失望",
         pictureOptions = listOf(
-            PictureOption("u87_s6_p2_opt1_1", "Kecewa", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u87_s6_p2_opt1_1", "Kecewa", "", R.drawable.art_mod_wrong, true),
             PictureOption("u87_s6_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u87_s6_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u87_s6_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -168,7 +168,7 @@ val bab87Stage6Part2Exercises = listOf(
         correctAnswer = "Kuat / tangguh",
         audioToSpeak = "强",
         pictureOptions = listOf(
-            PictureOption("u87_s6_p2_opt2_1", "Kuat / tangguh", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u87_s6_p2_opt2_1", "Kuat / tangguh", "", R.drawable.art_sport_fitness, true),
             PictureOption("u87_s6_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u87_s6_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u87_s6_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)

@@ -17,7 +17,7 @@ val bab58Stage7Part1Exercises = listOf(
         correctAnswer = "Sedih / patah hati",
         audioToSpeak = "伤心",
         pictureOptions = listOf(
-            PictureOption("u58_s7_p1_opt1_1", "Sedih / patah hati", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u58_s7_p1_opt1_1", "Sedih / patah hati", "", R.drawable.art_med_healthy, true),
             PictureOption("u58_s7_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u58_s7_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u58_s7_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -34,7 +34,7 @@ val bab58Stage7Part1Exercises = listOf(
         correctAnswer = "Kehilangan",
         audioToSpeak = "失去",
         pictureOptions = listOf(
-            PictureOption("u58_s7_p1_opt2_1", "Kehilangan", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u58_s7_p1_opt2_1", "Kehilangan", "", R.drawable.art_mod_wrong, true),
             PictureOption("u58_s7_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u58_s7_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u58_s7_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -150,7 +150,7 @@ val bab58Stage7Part2Exercises = listOf(
         correctAnswer = "Kehilangan",
         audioToSpeak = "失去",
         pictureOptions = listOf(
-            PictureOption("u58_s7_p2_opt1_1", "Kehilangan", "", R.drawable.art_digi_internet, true),
+            PictureOption("u58_s7_p2_opt1_1", "Kehilangan", "", R.drawable.art_mod_wrong, true),
             PictureOption("u58_s7_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u58_s7_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u58_s7_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

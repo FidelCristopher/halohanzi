@@ -17,7 +17,7 @@ val bab166Stage6Part1Exercises = listOf(
         correctAnswer = "Cakupan / jangkauan",
         audioToSpeak = "范围",
         pictureOptions = listOf(
-            PictureOption("u166_s6_p1_opt1_1", "Cakupan / jangkauan", "", R.drawable.art_log_question, true),
+            PictureOption("u166_s6_p1_opt1_1", "Cakupan / jangkauan", "", R.drawable.art_calendar_clock, true),
             PictureOption("u166_s6_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u166_s6_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u166_s6_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)

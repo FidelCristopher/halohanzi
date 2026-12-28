@@ -17,7 +17,7 @@ val bab129Stage7Part1Exercises = listOf(
         correctAnswer = "peserta, atlet",
         audioToSpeak = "选手",
         pictureOptions = listOf(
-            PictureOption("u129_s7_p1_opt1_1", "peserta, atlet", "", R.drawable.art_rel_care, true),
+            PictureOption("u129_s7_p1_opt1_1", "peserta, atlet", "", R.drawable.art_weather_snow, true),
             PictureOption("u129_s7_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u129_s7_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u129_s7_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)

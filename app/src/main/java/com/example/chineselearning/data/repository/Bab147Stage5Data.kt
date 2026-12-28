@@ -17,7 +17,7 @@ val bab147Stage5Part1Exercises = listOf(
         correctAnswer = "Diperlukan / perlu",
         audioToSpeak = "必要",
         pictureOptions = listOf(
-            PictureOption("u147_s5_p1_opt1_1", "Diperlukan / perlu", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u147_s5_p1_opt1_1", "Diperlukan / perlu", "", R.drawable.art_med_headache, true),
             PictureOption("u147_s5_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u147_s5_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u147_s5_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -168,7 +168,7 @@ val bab147Stage5Part2Exercises = listOf(
         correctAnswer = "Khusus / istimewa",
         audioToSpeak = "特殊",
         pictureOptions = listOf(
-            PictureOption("u147_s5_p2_opt2_1", "Khusus / istimewa", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u147_s5_p2_opt2_1", "Khusus / istimewa", "", R.drawable.art_med_healthy, true),
             PictureOption("u147_s5_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u147_s5_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u147_s5_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

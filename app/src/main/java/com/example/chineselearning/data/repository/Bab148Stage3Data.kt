@@ -34,7 +34,7 @@ val bab148Stage3Part1Exercises = listOf(
         correctAnswer = "Cara pemakaian",
         audioToSpeak = "用法",
         pictureOptions = listOf(
-            PictureOption("u148_s3_p1_opt2_1", "Cara pemakaian", "", R.drawable.art_etq_bow, true),
+            PictureOption("u148_s3_p1_opt2_1", "Cara pemakaian", "", R.drawable.art_digi_internet, true),
             PictureOption("u148_s3_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u148_s3_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u148_s3_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -151,7 +151,7 @@ val bab148Stage3Part2Exercises = listOf(
         correctAnswer = "Cara pemakaian",
         audioToSpeak = "用法",
         pictureOptions = listOf(
-            PictureOption("u148_s3_p2_opt1_1", "Cara pemakaian", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u148_s3_p2_opt1_1", "Cara pemakaian", "", R.drawable.art_digi_internet, true),
             PictureOption("u148_s3_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u148_s3_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u148_s3_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -168,7 +168,7 @@ val bab148Stage3Part2Exercises = listOf(
         correctAnswer = "Bahasa dan sastra",
         audioToSpeak = "语文",
         pictureOptions = listOf(
-            PictureOption("u148_s3_p2_opt2_1", "Bahasa dan sastra", "", R.drawable.art_gram_future, true),
+            PictureOption("u148_s3_p2_opt2_1", "Bahasa dan sastra", "", R.drawable.art_body_mouth, true),
             PictureOption("u148_s3_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u148_s3_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u148_s3_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)

@@ -17,7 +17,7 @@ val bab165Stage4Part1Exercises = listOf(
         correctAnswer = "Mengerahkan tenaga",
         audioToSpeak = "用力",
         pictureOptions = listOf(
-            PictureOption("u165_s4_p1_opt1_1", "Mengerahkan tenaga", "", R.drawable.art_med_healthy, true),
+            PictureOption("u165_s4_p1_opt1_1", "Mengerahkan tenaga", "", R.drawable.art_sport_running, true),
             PictureOption("u165_s4_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u165_s4_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u165_s4_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -34,7 +34,7 @@ val bab165Stage4Part1Exercises = listOf(
         correctAnswer = "Dengan giat / kuat",
         audioToSpeak = "大力",
         pictureOptions = listOf(
-            PictureOption("u165_s4_p1_opt2_1", "Dengan giat / kuat", "", R.drawable.art_fam_home, true),
+            PictureOption("u165_s4_p1_opt2_1", "Dengan giat / kuat", "", R.drawable.art_work_gentleman, true),
             PictureOption("u165_s4_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u165_s4_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u165_s4_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -151,7 +151,7 @@ val bab165Stage4Part2Exercises = listOf(
         correctAnswer = "Dengan giat / kuat",
         audioToSpeak = "大力",
         pictureOptions = listOf(
-            PictureOption("u165_s4_p2_opt1_1", "Dengan giat / kuat", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u165_s4_p2_opt1_1", "Dengan giat / kuat", "", R.drawable.art_work_gentleman, true),
             PictureOption("u165_s4_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u165_s4_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u165_s4_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)

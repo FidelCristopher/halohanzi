@@ -17,7 +17,7 @@ val bab177Stage1Part1Exercises = listOf(
         correctAnswer = "berubah, perubahan",
         audioToSpeak = "变动",
         pictureOptions = listOf(
-            PictureOption("u177_s1_p1_opt1_1", "berubah, perubahan", "", R.drawable.art_etq_bow, true),
+            PictureOption("u177_s1_p1_opt1_1", "berubah, perubahan", "", R.drawable.art_nature_bird, true),
             PictureOption("u177_s1_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u177_s1_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u177_s1_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -168,7 +168,7 @@ val bab177Stage1Part2Exercises = listOf(
         correctAnswer = "mencair",
         audioToSpeak = "化",
         pictureOptions = listOf(
-            PictureOption("u177_s1_p2_opt2_1", "mencair", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u177_s1_p2_opt2_1", "mencair", "", R.drawable.art_weather_snow, true),
             PictureOption("u177_s1_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u177_s1_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u177_s1_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)

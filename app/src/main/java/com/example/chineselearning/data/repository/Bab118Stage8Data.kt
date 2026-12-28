@@ -17,7 +17,7 @@ val bab118Stage8Part1Exercises = listOf(
         correctAnswer = "Bahan ajar",
         audioToSpeak = "教材",
         pictureOptions = listOf(
-            PictureOption("u118_s8_p1_opt1_1", "Bahan ajar", "", R.drawable.art_fam_home, true),
+            PictureOption("u118_s8_p1_opt1_1", "Bahan ajar", "", R.drawable.art_edu_classroom, true),
             PictureOption("u118_s8_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u118_s8_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u118_s8_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

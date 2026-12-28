@@ -17,7 +17,7 @@ val bab93Stage7Part1Exercises = listOf(
         correctAnswer = "Tidak sebaik / lebih baik",
         audioToSpeak = "不如",
         pictureOptions = listOf(
-            PictureOption("u93_s7_p1_opt1_1", "Tidak sebaik / lebih baik", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u93_s7_p1_opt1_1", "Tidak sebaik / lebih baik", "", R.drawable.art_digi_internet, true),
             PictureOption("u93_s7_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u93_s7_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u93_s7_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)

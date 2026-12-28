@@ -34,7 +34,7 @@ val bab132Stage2Part1Exercises = listOf(
         correctAnswer = "juara",
         audioToSpeak = "冠军",
         pictureOptions = listOf(
-            PictureOption("u132_s2_p1_opt2_1", "juara", "", R.drawable.art_edu_study, true),
+            PictureOption("u132_s2_p1_opt2_1", "juara", "", R.drawable.art_eval_trophy, true),
             PictureOption("u132_s2_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u132_s2_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u132_s2_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -151,7 +151,7 @@ val bab132Stage2Part2Exercises = listOf(
         correctAnswer = "juara",
         audioToSpeak = "冠军",
         pictureOptions = listOf(
-            PictureOption("u132_s2_p2_opt1_1", "juara", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u132_s2_p2_opt1_1", "juara", "", R.drawable.art_eval_trophy, true),
             PictureOption("u132_s2_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u132_s2_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u132_s2_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -168,7 +168,7 @@ val bab132Stage2Part2Exercises = listOf(
         correctAnswer = "kemenangan",
         audioToSpeak = "胜利",
         pictureOptions = listOf(
-            PictureOption("u132_s2_p2_opt2_1", "kemenangan", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u132_s2_p2_opt2_1", "kemenangan", "", R.drawable.art_eval_trophy, true),
             PictureOption("u132_s2_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u132_s2_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u132_s2_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

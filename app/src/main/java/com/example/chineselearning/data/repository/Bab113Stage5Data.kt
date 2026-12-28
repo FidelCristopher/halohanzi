@@ -17,7 +17,7 @@ val bab113Stage5Part1Exercises = listOf(
         correctAnswer = "Sebelum ini",
         audioToSpeak = "此前",
         pictureOptions = listOf(
-            PictureOption("u113_s5_p1_opt1_1", "Sebelum ini", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u113_s5_p1_opt1_1", "Sebelum ini", "", R.drawable.art_pos_front, true),
             PictureOption("u113_s5_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u113_s5_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u113_s5_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)

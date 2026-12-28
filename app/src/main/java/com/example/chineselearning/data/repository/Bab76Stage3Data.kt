@@ -17,7 +17,7 @@ val bab76Stage3Part1Exercises = listOf(
         correctAnswer = "Pesan singkat / SMS",
         audioToSpeak = "短信",
         pictureOptions = listOf(
-            PictureOption("u76_s3_p1_opt1_1", "Pesan singkat / SMS", "", R.drawable.art_gram_future, true),
+            PictureOption("u76_s3_p1_opt1_1", "Pesan singkat / SMS", "", R.drawable.art_rel_care, true),
             PictureOption("u76_s3_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u76_s3_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u76_s3_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -34,7 +34,7 @@ val bab76Stage3Part1Exercises = listOf(
         correctAnswer = "Berita / pesan",
         audioToSpeak = "消息",
         pictureOptions = listOf(
-            PictureOption("u76_s3_p1_opt2_1", "Berita / pesan", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u76_s3_p1_opt2_1", "Berita / pesan", "", R.drawable.art_weather_snow, true),
             PictureOption("u76_s3_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u76_s3_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u76_s3_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -151,7 +151,7 @@ val bab76Stage3Part2Exercises = listOf(
         correctAnswer = "Berita / pesan",
         audioToSpeak = "消息",
         pictureOptions = listOf(
-            PictureOption("u76_s3_p2_opt1_1", "Berita / pesan", "", R.drawable.art_log_question, true),
+            PictureOption("u76_s3_p2_opt1_1", "Berita / pesan", "", R.drawable.art_weather_snow, true),
             PictureOption("u76_s3_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u76_s3_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u76_s3_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -168,7 +168,7 @@ val bab76Stage3Part2Exercises = listOf(
         correctAnswer = "Informasi / pesan",
         audioToSpeak = "信息",
         pictureOptions = listOf(
-            PictureOption("u76_s3_p2_opt2_1", "Informasi / pesan", "", R.drawable.art_cal_today, true),
+            PictureOption("u76_s3_p2_opt2_1", "Informasi / pesan", "", R.drawable.art_rel_care, true),
             PictureOption("u76_s3_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u76_s3_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u76_s3_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)

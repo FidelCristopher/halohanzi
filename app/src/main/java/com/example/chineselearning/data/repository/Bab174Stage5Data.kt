@@ -17,7 +17,7 @@ val bab174Stage5Part1Exercises = listOf(
         correctAnswer = "Renminbi",
         audioToSpeak = "人民币",
         pictureOptions = listOf(
-            PictureOption("u174_s5_p1_opt1_1", "Renminbi", "", R.drawable.art_med_healthy, true),
+            PictureOption("u174_s5_p1_opt1_1", "Renminbi", "", R.drawable.art_rel_neighbor, true),
             PictureOption("u174_s5_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u174_s5_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u174_s5_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)

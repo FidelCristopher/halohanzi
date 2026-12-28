@@ -168,7 +168,7 @@ val bab86Stage2Part2Exercises = listOf(
         correctAnswer = "Seluruh tubuh",
         audioToSpeak = "全身",
         pictureOptions = listOf(
-            PictureOption("u86_s2_p2_opt2_1", "Seluruh tubuh", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u86_s2_p2_opt2_1", "Seluruh tubuh", "", R.drawable.art_med_healthy, true),
             PictureOption("u86_s2_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u86_s2_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u86_s2_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)

@@ -17,7 +17,7 @@ val bab130Stage3Part1Exercises = listOf(
         correctAnswer = "masa simpan, kedaluwarsa",
         audioToSpeak = "保质期",
         pictureOptions = listOf(
-            PictureOption("u130_s3_p1_opt1_1", "masa simpan, kedaluwarsa", "", R.drawable.art_med_healthy, true),
+            PictureOption("u130_s3_p1_opt1_1", "masa simpan, kedaluwarsa", "", R.drawable.art_calendar_clock, true),
             PictureOption("u130_s3_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u130_s3_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u130_s3_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

@@ -168,7 +168,7 @@ val bab157Stage4Part2Exercises = listOf(
         correctAnswer = "Kombinasi / menggabungkan",
         audioToSpeak = "组合",
         pictureOptions = listOf(
-            PictureOption("u157_s4_p2_opt2_1", "Kombinasi / menggabungkan", "", R.drawable.art_gram_future, true),
+            PictureOption("u157_s4_p2_opt2_1", "Kombinasi / menggabungkan", "", R.drawable.art_food_rice, true),
             PictureOption("u157_s4_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u157_s4_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u157_s4_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)

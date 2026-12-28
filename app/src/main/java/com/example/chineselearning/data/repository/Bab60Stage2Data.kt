@@ -168,7 +168,7 @@ val bab60Stage2Part2Exercises = listOf(
         correctAnswer = "Poin kunci / fokus",
         audioToSpeak = "重点",
         pictureOptions = listOf(
-            PictureOption("u60_s2_p2_opt2_1", "Poin kunci / fokus", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u60_s2_p2_opt2_1", "Poin kunci / fokus", "", R.drawable.art_time_clock, true),
             PictureOption("u60_s2_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u60_s2_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u60_s2_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

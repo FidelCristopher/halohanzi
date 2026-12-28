@@ -17,7 +17,7 @@ val bab103Stage6Part1Exercises = listOf(
         correctAnswer = "Tidak hanya",
         audioToSpeak = "不光",
         pictureOptions = listOf(
-            PictureOption("u103_s6_p1_opt1_1", "Tidak hanya", "", R.drawable.art_gram_future, true),
+            PictureOption("u103_s6_p1_opt1_1", "Tidak hanya", "", R.drawable.art_sun_morning, true),
             PictureOption("u103_s6_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u103_s6_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u103_s6_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -34,7 +34,7 @@ val bab103Stage6Part1Exercises = listOf(
         correctAnswer = "Baik ... maupun ...",
         audioToSpeak = "既",
         pictureOptions = listOf(
-            PictureOption("u103_s6_p1_opt2_1", "Baik ... maupun ...", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u103_s6_p1_opt2_1", "Baik ... maupun ...", "", R.drawable.art_digi_internet, true),
             PictureOption("u103_s6_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u103_s6_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u103_s6_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -151,7 +151,7 @@ val bab103Stage6Part2Exercises = listOf(
         correctAnswer = "Baik ... maupun ...",
         audioToSpeak = "既",
         pictureOptions = listOf(
-            PictureOption("u103_s6_p2_opt1_1", "Baik ... maupun ...", "", R.drawable.art_log_question, true),
+            PictureOption("u103_s6_p2_opt1_1", "Baik ... maupun ...", "", R.drawable.art_digi_internet, true),
             PictureOption("u103_s6_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u103_s6_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u103_s6_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -168,7 +168,7 @@ val bab103Stage6Part2Exercises = listOf(
         correctAnswer = "Mengenai / terhadap",
         audioToSpeak = "对于",
         pictureOptions = listOf(
-            PictureOption("u103_s6_p2_opt2_1", "Mengenai / terhadap", "", R.drawable.art_cal_today, true),
+            PictureOption("u103_s6_p2_opt2_1", "Mengenai / terhadap", "", R.drawable.art_gram_compare_scale, true),
             PictureOption("u103_s6_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u103_s6_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u103_s6_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)

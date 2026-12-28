@@ -17,7 +17,7 @@ val bab182Stage2Part1Exercises = listOf(
         correctAnswer = "sehingga, dengan demikian",
         audioToSpeak = "从而",
         pictureOptions = listOf(
-            PictureOption("u182_s2_p1_opt1_1", "sehingga, dengan demikian", "", R.drawable.art_log_question, true),
+            PictureOption("u182_s2_p1_opt1_1", "sehingga, dengan demikian", "", R.drawable.art_food_noodles, true),
             PictureOption("u182_s2_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u182_s2_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u182_s2_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -168,7 +168,7 @@ val bab182Stage2Part2Exercises = listOf(
         correctAnswer = "sama; bersama, dengan",
         audioToSpeak = "同",
         pictureOptions = listOf(
-            PictureOption("u182_s2_p2_opt2_1", "sama; bersama, dengan", "", R.drawable.art_rel_care, true),
+            PictureOption("u182_s2_p2_opt2_1", "sama; bersama, dengan", "", R.drawable.art_two_friends, true),
             PictureOption("u182_s2_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u182_s2_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u182_s2_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)

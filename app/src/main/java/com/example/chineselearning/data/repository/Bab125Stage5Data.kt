@@ -17,7 +17,7 @@ val bab125Stage5Part1Exercises = listOf(
         correctAnswer = "Mengaktifkan layanan",
         audioToSpeak = "开通",
         pictureOptions = listOf(
-            PictureOption("u125_s5_p1_opt1_1", "Mengaktifkan layanan", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u125_s5_p1_opt1_1", "Mengaktifkan layanan", "", R.drawable.art_gram_speedometer, true),
             PictureOption("u125_s5_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u125_s5_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u125_s5_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -34,7 +34,7 @@ val bab125Stage5Part1Exercises = listOf(
         correctAnswer = "Kode QR",
         audioToSpeak = "二维码",
         pictureOptions = listOf(
-            PictureOption("u125_s5_p1_opt2_1", "Kode QR", "", R.drawable.art_gram_future, true),
+            PictureOption("u125_s5_p1_opt2_1", "Kode QR", "", R.drawable.art_med_pharmacy, true),
             PictureOption("u125_s5_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u125_s5_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u125_s5_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -151,7 +151,7 @@ val bab125Stage5Part2Exercises = listOf(
         correctAnswer = "Kode QR",
         audioToSpeak = "二维码",
         pictureOptions = listOf(
-            PictureOption("u125_s5_p2_opt1_1", "Kode QR", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u125_s5_p2_opt1_1", "Kode QR", "", R.drawable.art_med_pharmacy, true),
             PictureOption("u125_s5_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u125_s5_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u125_s5_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -168,7 +168,7 @@ val bab125Stage5Part2Exercises = listOf(
         correctAnswer = "Mengisi formulir",
         audioToSpeak = "填",
         pictureOptions = listOf(
-            PictureOption("u125_s5_p2_opt2_1", "Mengisi formulir", "", R.drawable.art_log_question, true),
+            PictureOption("u125_s5_p2_opt2_1", "Mengisi formulir", "", R.drawable.art_edu_notebook, true),
             PictureOption("u125_s5_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u125_s5_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u125_s5_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)

@@ -168,7 +168,7 @@ val bab182Stage4Part2Exercises = listOf(
         correctAnswer = "mendorong, menggerakkan",
         audioToSpeak = "带动",
         pictureOptions = listOf(
-            PictureOption("u182_s4_p2_opt2_1", "mendorong, menggerakkan", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u182_s4_p2_opt2_1", "mendorong, menggerakkan", "", R.drawable.art_nature_bird, true),
             PictureOption("u182_s4_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u182_s4_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u182_s4_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)

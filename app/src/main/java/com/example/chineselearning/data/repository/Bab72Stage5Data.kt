@@ -34,7 +34,7 @@ val bab72Stage5Part1Exercises = listOf(
         correctAnswer = "Memukau / cemerlang",
         audioToSpeak = "精彩",
         pictureOptions = listOf(
-            PictureOption("u72_s5_p1_opt2_1", "Memukau / cemerlang", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u72_s5_p1_opt2_1", "Memukau / cemerlang", "", R.drawable.art_hobby_painting, true),
             PictureOption("u72_s5_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u72_s5_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u72_s5_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -151,7 +151,7 @@ val bab72Stage5Part2Exercises = listOf(
         correctAnswer = "Memukau / cemerlang",
         audioToSpeak = "精彩",
         pictureOptions = listOf(
-            PictureOption("u72_s5_p2_opt1_1", "Memukau / cemerlang", "", R.drawable.art_etq_bow, true),
+            PictureOption("u72_s5_p2_opt1_1", "Memukau / cemerlang", "", R.drawable.art_hobby_painting, true),
             PictureOption("u72_s5_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u72_s5_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u72_s5_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

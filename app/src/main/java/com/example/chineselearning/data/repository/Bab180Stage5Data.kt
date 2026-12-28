@@ -17,7 +17,7 @@ val bab180Stage5Part1Exercises = listOf(
         correctAnswer = "kata bantu bilangan untuk p.",
         audioToSpeak = "副",
         pictureOptions = listOf(
-            PictureOption("u180_s5_p1_opt1_1", "kata bantu bilangan untuk p.", "", R.drawable.art_edu_study, true),
+            PictureOption("u180_s5_p1_opt1_1", "kata bantu bilangan untuk p.", "", R.drawable.art_body_mouth, true),
             PictureOption("u180_s5_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u180_s5_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u180_s5_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -168,7 +168,7 @@ val bab180Stage5Part2Exercises = listOf(
         correctAnswer = "kata bantu bilangan untuk b.",
         audioToSpeak = "支",
         pictureOptions = listOf(
-            PictureOption("u180_s5_p2_opt2_1", "kata bantu bilangan untuk b.", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u180_s5_p2_opt2_1", "kata bantu bilangan untuk b.", "", R.drawable.art_body_mouth, true),
             PictureOption("u180_s5_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u180_s5_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u180_s5_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)

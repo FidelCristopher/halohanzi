@@ -17,7 +17,7 @@ val bab115Stage3Part1Exercises = listOf(
         correctAnswer = "Ukuran panjang",
         audioToSpeak = "长度",
         pictureOptions = listOf(
-            PictureOption("u115_s3_p1_opt1_1", "Ukuran panjang", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u115_s3_p1_opt1_1", "Ukuran panjang", "", R.drawable.art_body_height, true),
             PictureOption("u115_s3_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u115_s3_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u115_s3_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -34,7 +34,7 @@ val bab115Stage3Part1Exercises = listOf(
         correctAnswer = "Ukuran lebar",
         audioToSpeak = "宽度",
         pictureOptions = listOf(
-            PictureOption("u115_s3_p1_opt2_1", "Ukuran lebar", "", R.drawable.art_edu_study, true),
+            PictureOption("u115_s3_p1_opt2_1", "Ukuran lebar", "", R.drawable.art_body_height, true),
             PictureOption("u115_s3_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u115_s3_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u115_s3_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -150,7 +150,7 @@ val bab115Stage3Part2Exercises = listOf(
         correctAnswer = "Ukuran lebar",
         audioToSpeak = "宽度",
         pictureOptions = listOf(
-            PictureOption("u115_s3_p2_opt1_1", "Ukuran lebar", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u115_s3_p2_opt1_1", "Ukuran lebar", "", R.drawable.art_body_height, true),
             PictureOption("u115_s3_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u115_s3_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u115_s3_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

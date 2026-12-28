@@ -17,7 +17,7 @@ val bab176Stage2Part1Exercises = listOf(
         correctAnswer = "saat ini, pada saat ini",
         audioToSpeak = "此时",
         pictureOptions = listOf(
-            PictureOption("u176_s2_p1_opt1_1", "saat ini, pada saat ini", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u176_s2_p1_opt1_1", "saat ini, pada saat ini", "", R.drawable.art_time_clock, true),
             PictureOption("u176_s2_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u176_s2_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u176_s2_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -168,7 +168,7 @@ val bab176Stage2Part2Exercises = listOf(
         correctAnswer = "belakangan ini",
         audioToSpeak = "近期",
         pictureOptions = listOf(
-            PictureOption("u176_s2_p2_opt2_1", "belakangan ini", "", R.drawable.art_log_question, true),
+            PictureOption("u176_s2_p2_opt2_1", "belakangan ini", "", R.drawable.art_cal_today, true),
             PictureOption("u176_s2_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u176_s2_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u176_s2_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)

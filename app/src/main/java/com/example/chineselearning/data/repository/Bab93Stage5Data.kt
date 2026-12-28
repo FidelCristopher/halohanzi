@@ -17,7 +17,7 @@ val bab93Stage5Part1Exercises = listOf(
         correctAnswer = "Mengalami / pengalaman",
         audioToSpeak = "经历",
         pictureOptions = listOf(
-            PictureOption("u93_s5_p1_opt1_1", "Mengalami / pengalaman", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u93_s5_p1_opt1_1", "Mengalami / pengalaman", "", R.drawable.art_calendar_clock, true),
             PictureOption("u93_s5_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u93_s5_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u93_s5_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -34,7 +34,7 @@ val bab93Stage5Part1Exercises = listOf(
         correctAnswer = "Keyakinan / percaya diri",
         audioToSpeak = "信心",
         pictureOptions = listOf(
-            PictureOption("u93_s5_p1_opt2_1", "Keyakinan / percaya diri", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u93_s5_p1_opt2_1", "Keyakinan / percaya diri", "", R.drawable.art_med_healthy, true),
             PictureOption("u93_s5_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u93_s5_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u93_s5_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -151,7 +151,7 @@ val bab93Stage5Part2Exercises = listOf(
         correctAnswer = "Keyakinan / percaya diri",
         audioToSpeak = "信心",
         pictureOptions = listOf(
-            PictureOption("u93_s5_p2_opt1_1", "Keyakinan / percaya diri", "", R.drawable.art_etq_gift, true),
+            PictureOption("u93_s5_p2_opt1_1", "Keyakinan / percaya diri", "", R.drawable.art_med_healthy, true),
             PictureOption("u93_s5_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u93_s5_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u93_s5_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -168,7 +168,7 @@ val bab93Stage5Part2Exercises = listOf(
         correctAnswer = "Pertama-tama",
         audioToSpeak = "首先",
         pictureOptions = listOf(
-            PictureOption("u93_s5_p2_opt2_1", "Pertama-tama", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u93_s5_p2_opt2_1", "Pertama-tama", "", R.drawable.art_pos_front, true),
             PictureOption("u93_s5_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u93_s5_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u93_s5_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

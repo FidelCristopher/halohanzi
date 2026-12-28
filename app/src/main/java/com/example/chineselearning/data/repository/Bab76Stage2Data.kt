@@ -17,7 +17,7 @@ val bab76Stage2Part1Exercises = listOf(
         correctAnswer = "Daring / online",
         audioToSpeak = "线上",
         pictureOptions = listOf(
-            PictureOption("u76_s2_p1_opt1_1", "Daring / online", "", R.drawable.art_digi_internet, true),
+            PictureOption("u76_s2_p1_opt1_1", "Daring / online", "", R.drawable.art_log_question, true),
             PictureOption("u76_s2_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u76_s2_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u76_s2_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -34,7 +34,7 @@ val bab76Stage2Part1Exercises = listOf(
         correctAnswer = "Luring / offline",
         audioToSpeak = "线下",
         pictureOptions = listOf(
-            PictureOption("u76_s2_p1_opt2_1", "Luring / offline", "", R.drawable.art_digi_camera, true),
+            PictureOption("u76_s2_p1_opt2_1", "Luring / offline", "", R.drawable.art_log_question, true),
             PictureOption("u76_s2_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u76_s2_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u76_s2_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -151,7 +151,7 @@ val bab76Stage2Part2Exercises = listOf(
         correctAnswer = "Luring / offline",
         audioToSpeak = "线下",
         pictureOptions = listOf(
-            PictureOption("u76_s2_p2_opt1_1", "Luring / offline", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u76_s2_p2_opt1_1", "Luring / offline", "", R.drawable.art_log_question, true),
             PictureOption("u76_s2_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u76_s2_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u76_s2_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -168,7 +168,7 @@ val bab76Stage2Part2Exercises = listOf(
         correctAnswer = "Belanja daring",
         audioToSpeak = "网购",
         pictureOptions = listOf(
-            PictureOption("u76_s2_p2_opt2_1", "Belanja daring", "", R.drawable.art_etq_bow, true),
+            PictureOption("u76_s2_p2_opt2_1", "Belanja daring", "", R.drawable.art_digi_internet, true),
             PictureOption("u76_s2_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u76_s2_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u76_s2_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)

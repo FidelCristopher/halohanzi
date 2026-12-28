@@ -17,7 +17,7 @@ val bab89Stage2Part1Exercises = listOf(
         correctAnswer = "Cermin",
         audioToSpeak = "镜子",
         pictureOptions = listOf(
-            PictureOption("u89_s2_p1_opt1_1", "Cermin", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u89_s2_p1_opt1_1", "Cermin", "", R.drawable.art_child_boy, true),
             PictureOption("u89_s2_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u89_s2_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u89_s2_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

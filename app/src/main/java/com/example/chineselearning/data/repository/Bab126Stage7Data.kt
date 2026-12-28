@@ -17,7 +17,7 @@ val bab126Stage7Part1Exercises = listOf(
         correctAnswer = "menuju ke",
         audioToSpeak = "前往",
         pictureOptions = listOf(
-            PictureOption("u126_s7_p1_opt1_1", "menuju ke", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u126_s7_p1_opt1_1", "menuju ke", "", R.drawable.art_pos_front, true),
             PictureOption("u126_s7_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u126_s7_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u126_s7_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

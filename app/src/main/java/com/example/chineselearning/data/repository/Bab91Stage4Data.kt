@@ -17,7 +17,7 @@ val bab91Stage4Part1Exercises = listOf(
         correctAnswer = "Gedung teater",
         audioToSpeak = "剧院",
         pictureOptions = listOf(
-            PictureOption("u91_s4_p1_opt1_1", "Gedung teater", "", R.drawable.art_cal_today, true),
+            PictureOption("u91_s4_p1_opt1_1", "Gedung teater", "", R.drawable.art_edu_school, true),
             PictureOption("u91_s4_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u91_s4_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u91_s4_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -34,7 +34,7 @@ val bab91Stage4Part1Exercises = listOf(
         correctAnswer = "Penjual tiket",
         audioToSpeak = "售票员",
         pictureOptions = listOf(
-            PictureOption("u91_s4_p1_opt2_1", "Penjual tiket", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u91_s4_p1_opt2_1", "Penjual tiket", "", R.drawable.art_tour_flight_ticket, true),
             PictureOption("u91_s4_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u91_s4_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u91_s4_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -151,7 +151,7 @@ val bab91Stage4Part2Exercises = listOf(
         correctAnswer = "Penjual tiket",
         audioToSpeak = "售票员",
         pictureOptions = listOf(
-            PictureOption("u91_s4_p2_opt1_1", "Penjual tiket", "", R.drawable.art_rel_care, true),
+            PictureOption("u91_s4_p2_opt1_1", "Penjual tiket", "", R.drawable.art_tour_flight_ticket, true),
             PictureOption("u91_s4_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u91_s4_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u91_s4_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

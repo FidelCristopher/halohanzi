@@ -17,7 +17,7 @@ val bab118Stage5Part1Exercises = listOf(
         correctAnswer = "Sibuk",
         audioToSpeak = "忙碌",
         pictureOptions = listOf(
-            PictureOption("u118_s5_p1_opt1_1", "Sibuk", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u118_s5_p1_opt1_1", "Sibuk", "", R.drawable.art_rel_aunt, true),
             PictureOption("u118_s5_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u118_s5_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u118_s5_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)

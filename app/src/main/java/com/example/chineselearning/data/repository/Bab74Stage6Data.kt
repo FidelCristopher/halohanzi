@@ -17,7 +17,7 @@ val bab74Stage6Part1Exercises = listOf(
         correctAnswer = "Tas ransel",
         audioToSpeak = "背包",
         pictureOptions = listOf(
-            PictureOption("u74_s6_p1_opt1_1", "Tas ransel", "", R.drawable.art_fam_home, true),
+            PictureOption("u74_s6_p1_opt1_1", "Tas ransel", "", R.drawable.art_cloth_bag, true),
             PictureOption("u74_s6_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u74_s6_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u74_s6_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -34,10 +34,10 @@ val bab74Stage6Part1Exercises = listOf(
         correctAnswer = "Sepatu kulit",
         audioToSpeak = "皮鞋",
         pictureOptions = listOf(
-            PictureOption("u74_s6_p1_opt2_1", "Sepatu kulit", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u74_s6_p1_opt2_1", "Sepatu kulit", "", R.drawable.art_cloth_shoes, true),
             PictureOption("u74_s6_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
-            PictureOption("u74_s6_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u74_s6_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u74_s6_p1_opt2_3", "sepatu", "", R.drawable.art_nature_flower, false),
+            PictureOption("u74_s6_p1_opt2_4", "bunga", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -151,7 +151,7 @@ val bab74Stage6Part2Exercises = listOf(
         correctAnswer = "Sepatu kulit",
         audioToSpeak = "皮鞋",
         pictureOptions = listOf(
-            PictureOption("u74_s6_p2_opt1_1", "Sepatu kulit", "", R.drawable.art_edu_study, true),
+            PictureOption("u74_s6_p2_opt1_1", "Sepatu kulit", "", R.drawable.art_cloth_shoes, true),
             PictureOption("u74_s6_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u74_s6_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u74_s6_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -168,7 +168,7 @@ val bab74Stage6Part2Exercises = listOf(
         correctAnswer = "Amplop merah / angpao",
         audioToSpeak = "红包",
         pictureOptions = listOf(
-            PictureOption("u74_s6_p2_opt2_1", "Amplop merah / angpao", "", R.drawable.art_edu_school, true),
+            PictureOption("u74_s6_p2_opt2_1", "Amplop merah / angpao", "", R.drawable.art_cloth_bag, true),
             PictureOption("u74_s6_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u74_s6_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u74_s6_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

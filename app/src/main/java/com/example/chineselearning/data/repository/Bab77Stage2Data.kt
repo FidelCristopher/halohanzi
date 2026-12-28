@@ -17,7 +17,7 @@ val bab77Stage2Part1Exercises = listOf(
         correctAnswer = "Naik kendaraan",
         audioToSpeak = "乘坐",
         pictureOptions = listOf(
-            PictureOption("u77_s2_p1_opt1_1", "Naik kendaraan", "", R.drawable.art_etq_gift, true),
+            PictureOption("u77_s2_p1_opt1_1", "Naik kendaraan", "", R.drawable.art_trans_car, true),
             PictureOption("u77_s2_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u77_s2_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u77_s2_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -34,7 +34,7 @@ val bab77Stage2Part1Exercises = listOf(
         correctAnswer = "Melampaui / melebihi",
         audioToSpeak = "超过",
         pictureOptions = listOf(
-            PictureOption("u77_s2_p1_opt2_1", "Melampaui / melebihi", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u77_s2_p1_opt2_1", "Melampaui / melebihi", "", R.drawable.art_gram_future, true),
             PictureOption("u77_s2_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u77_s2_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u77_s2_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -151,7 +151,7 @@ val bab77Stage2Part2Exercises = listOf(
         correctAnswer = "Melampaui / melebihi",
         audioToSpeak = "超过",
         pictureOptions = listOf(
-            PictureOption("u77_s2_p2_opt1_1", "Melampaui / melebihi", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u77_s2_p2_opt1_1", "Melampaui / melebihi", "", R.drawable.art_gram_future, true),
             PictureOption("u77_s2_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u77_s2_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u77_s2_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -168,7 +168,7 @@ val bab77Stage2Part2Exercises = listOf(
         correctAnswer = "Memuat / memasang",
         audioToSpeak = "装",
         pictureOptions = listOf(
-            PictureOption("u77_s2_p2_opt2_1", "Memuat / memasang", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u77_s2_p2_opt2_1", "Memuat / memasang", "", R.drawable.art_eval_trophy, true),
             PictureOption("u77_s2_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u77_s2_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u77_s2_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)

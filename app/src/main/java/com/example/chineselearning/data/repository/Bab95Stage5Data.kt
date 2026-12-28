@@ -17,7 +17,7 @@ val bab95Stage5Part1Exercises = listOf(
         correctAnswer = "Kebersihan / sanitasi",
         audioToSpeak = "卫生",
         pictureOptions = listOf(
-            PictureOption("u95_s5_p1_opt1_1", "Kebersihan / sanitasi", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u95_s5_p1_opt1_1", "Kebersihan / sanitasi", "", R.drawable.art_clean_bath, true),
             PictureOption("u95_s5_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u95_s5_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u95_s5_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)

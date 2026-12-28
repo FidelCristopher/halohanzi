@@ -168,7 +168,7 @@ val bab174Stage1Part2Exercises = listOf(
         correctAnswer = "Kuno / tua",
         audioToSpeak = "古老",
         pictureOptions = listOf(
-            PictureOption("u174_s1_p2_opt2_1", "Kuno / tua", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u174_s1_p2_opt2_1", "Kuno / tua", "", R.drawable.art_fam_grandfather, true),
             PictureOption("u174_s1_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u174_s1_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u174_s1_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)

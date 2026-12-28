@@ -17,7 +17,7 @@ val bab166Stage5Part1Exercises = listOf(
         correctAnswer = "Fasilitas",
         audioToSpeak = "设施",
         pictureOptions = listOf(
-            PictureOption("u166_s5_p1_opt1_1", "Fasilitas", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u166_s5_p1_opt1_1", "Fasilitas", "", R.drawable.art_cloth_bag, true),
             PictureOption("u166_s5_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u166_s5_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u166_s5_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -168,7 +168,7 @@ val bab166Stage5Part2Exercises = listOf(
         correctAnswer = "Bau / berbau tidak sedap",
         audioToSpeak = "臭",
         pictureOptions = listOf(
-            PictureOption("u166_s5_p2_opt2_1", "Bau / berbau tidak sedap", "", R.drawable.art_gram_future, true),
+            PictureOption("u166_s5_p2_opt2_1", "Bau / berbau tidak sedap", "", R.drawable.art_body_nose, true),
             PictureOption("u166_s5_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u166_s5_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u166_s5_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)

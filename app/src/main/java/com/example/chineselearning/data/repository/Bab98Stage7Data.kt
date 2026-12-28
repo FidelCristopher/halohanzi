@@ -17,7 +17,7 @@ val bab98Stage7Part1Exercises = listOf(
         correctAnswer = "Mengantuk / terjebak",
         audioToSpeak = "困",
         pictureOptions = listOf(
-            PictureOption("u98_s7_p1_opt1_1", "Mengantuk / terjebak", "", R.drawable.art_rel_couple, true),
+            PictureOption("u98_s7_p1_opt1_1", "Mengantuk / terjebak", "", R.drawable.art_action_sleep, true),
             PictureOption("u98_s7_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u98_s7_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u98_s7_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)

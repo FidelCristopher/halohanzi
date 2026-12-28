@@ -17,7 +17,7 @@ val bab80Stage1Part1Exercises = listOf(
         correctAnswer = "Pabrik / instalasi",
         audioToSpeak = "厂",
         pictureOptions = listOf(
-            PictureOption("u80_s1_p1_opt1_1", "Pabrik / instalasi", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u80_s1_p1_opt1_1", "Pabrik / instalasi", "", R.drawable.art_work_office, true),
             PictureOption("u80_s1_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u80_s1_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u80_s1_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -34,7 +34,7 @@ val bab80Stage1Part1Exercises = listOf(
         correctAnswer = "Pabrik",
         audioToSpeak = "工厂",
         pictureOptions = listOf(
-            PictureOption("u80_s1_p1_opt2_1", "Pabrik", "", R.drawable.art_rel_care, true),
+            PictureOption("u80_s1_p1_opt2_1", "Pabrik", "", R.drawable.art_work_office, true),
             PictureOption("u80_s1_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u80_s1_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u80_s1_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -151,7 +151,7 @@ val bab80Stage1Part2Exercises = listOf(
         correctAnswer = "Pabrik",
         audioToSpeak = "工厂",
         pictureOptions = listOf(
-            PictureOption("u80_s1_p2_opt1_1", "Pabrik", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u80_s1_p2_opt1_1", "Pabrik", "", R.drawable.art_work_office, true),
             PictureOption("u80_s1_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u80_s1_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u80_s1_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -168,7 +168,7 @@ val bab80Stage1Part2Exercises = listOf(
         correctAnswer = "Jembatan",
         audioToSpeak = "桥",
         pictureOptions = listOf(
-            PictureOption("u80_s1_p2_opt2_1", "Jembatan", "", R.drawable.art_med_healthy, true),
+            PictureOption("u80_s1_p2_opt2_1", "Jembatan", "", R.drawable.art_fam_home, true),
             PictureOption("u80_s1_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u80_s1_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u80_s1_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)

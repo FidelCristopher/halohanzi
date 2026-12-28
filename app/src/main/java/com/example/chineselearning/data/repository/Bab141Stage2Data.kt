@@ -17,7 +17,7 @@ val bab141Stage2Part1Exercises = listOf(
         correctAnswer = "memanfaatkan, menggunakan",
         audioToSpeak = "利用",
         pictureOptions = listOf(
-            PictureOption("u141_s2_p1_opt1_1", "memanfaatkan, menggunakan", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u141_s2_p1_opt1_1", "memanfaatkan, menggunakan", "", R.drawable.art_yuan_currency, true),
             PictureOption("u141_s2_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u141_s2_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u141_s2_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -168,7 +168,7 @@ val bab141Stage2Part2Exercises = listOf(
         correctAnswer = "tidak menguntungkan",
         audioToSpeak = "不利",
         pictureOptions = listOf(
-            PictureOption("u141_s2_p2_opt2_1", "tidak menguntungkan", "", R.drawable.art_med_healthy, true),
+            PictureOption("u141_s2_p2_opt2_1", "tidak menguntungkan", "", R.drawable.art_yuan_currency, true),
             PictureOption("u141_s2_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u141_s2_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u141_s2_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)

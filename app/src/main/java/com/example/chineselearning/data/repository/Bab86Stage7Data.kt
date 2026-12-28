@@ -17,7 +17,7 @@ val bab86Stage7Part1Exercises = listOf(
         correctAnswer = "Perawat",
         audioToSpeak = "护士",
         pictureOptions = listOf(
-            PictureOption("u86_s7_p1_opt1_1", "Perawat", "", R.drawable.art_gram_future, true),
+            PictureOption("u86_s7_p1_opt1_1", "Perawat", "", R.drawable.art_tour_passport, true),
             PictureOption("u86_s7_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u86_s7_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u86_s7_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)

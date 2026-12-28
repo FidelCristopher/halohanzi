@@ -17,7 +17,7 @@ val bab68Stage2Part1Exercises = listOf(
         correctAnswer = "Bertanggung jawab",
         audioToSpeak = "负责",
         pictureOptions = listOf(
-            PictureOption("u68_s2_p1_opt1_1", "Bertanggung jawab", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u68_s2_p1_opt1_1", "Bertanggung jawab", "", R.drawable.art_work_office, true),
             PictureOption("u68_s2_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u68_s2_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u68_s2_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -34,7 +34,7 @@ val bab68Stage2Part1Exercises = listOf(
         correctAnswer = "Penanggung jawab",
         audioToSpeak = "负责人",
         pictureOptions = listOf(
-            PictureOption("u68_s2_p1_opt2_1", "Penanggung jawab", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u68_s2_p1_opt2_1", "Penanggung jawab", "", R.drawable.art_work_office, true),
             PictureOption("u68_s2_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u68_s2_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u68_s2_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -151,7 +151,7 @@ val bab68Stage2Part2Exercises = listOf(
         correctAnswer = "Penanggung jawab",
         audioToSpeak = "负责人",
         pictureOptions = listOf(
-            PictureOption("u68_s2_p2_opt1_1", "Penanggung jawab", "", R.drawable.art_rel_couple, true),
+            PictureOption("u68_s2_p2_opt1_1", "Penanggung jawab", "", R.drawable.art_work_office, true),
             PictureOption("u68_s2_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u68_s2_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u68_s2_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -168,7 +168,7 @@ val bab68Stage2Part2Exercises = listOf(
         correctAnswer = "Tanggung jawab",
         audioToSpeak = "责任",
         pictureOptions = listOf(
-            PictureOption("u68_s2_p2_opt2_1", "Tanggung jawab", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u68_s2_p2_opt2_1", "Tanggung jawab", "", R.drawable.art_work_office, true),
             PictureOption("u68_s2_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u68_s2_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u68_s2_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)

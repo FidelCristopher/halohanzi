@@ -168,7 +168,7 @@ val bab169Stage1Part2Exercises = listOf(
         correctAnswer = "Pegawai negeri sipil",
         audioToSpeak = "公务员",
         pictureOptions = listOf(
-            PictureOption("u169_s1_p2_opt2_1", "Pegawai negeri sipil", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u169_s1_p2_opt2_1", "Pegawai negeri sipil", "", R.drawable.art_rel_care, true),
             PictureOption("u169_s1_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u169_s1_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u169_s1_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

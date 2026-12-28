@@ -17,7 +17,7 @@ val bab69Stage2Part1Exercises = listOf(
         correctAnswer = "Penghargaan / hadiah",
         audioToSpeak = "奖",
         pictureOptions = listOf(
-            PictureOption("u69_s2_p1_opt1_1", "Penghargaan / hadiah", "", R.drawable.art_med_healthy, true),
+            PictureOption("u69_s2_p1_opt1_1", "Penghargaan / hadiah", "", R.drawable.art_eval_trophy, true),
             PictureOption("u69_s2_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u69_s2_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u69_s2_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -34,7 +34,7 @@ val bab69Stage2Part1Exercises = listOf(
         correctAnswer = "Meraih penghargaan",
         audioToSpeak = "获奖",
         pictureOptions = listOf(
-            PictureOption("u69_s2_p1_opt2_1", "Meraih penghargaan", "", R.drawable.art_fam_home, true),
+            PictureOption("u69_s2_p1_opt2_1", "Meraih penghargaan", "", R.drawable.art_yuan_currency, true),
             PictureOption("u69_s2_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u69_s2_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u69_s2_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -151,7 +151,7 @@ val bab69Stage2Part2Exercises = listOf(
         correctAnswer = "Meraih penghargaan",
         audioToSpeak = "获奖",
         pictureOptions = listOf(
-            PictureOption("u69_s2_p2_opt1_1", "Meraih penghargaan", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u69_s2_p2_opt1_1", "Meraih penghargaan", "", R.drawable.art_yuan_currency, true),
             PictureOption("u69_s2_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u69_s2_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u69_s2_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -168,7 +168,7 @@ val bab69Stage2Part2Exercises = listOf(
         correctAnswer = "Bonus / hadiah uang",
         audioToSpeak = "奖金",
         pictureOptions = listOf(
-            PictureOption("u69_s2_p2_opt2_1", "Bonus / hadiah uang", "", R.drawable.art_edu_study, true),
+            PictureOption("u69_s2_p2_opt2_1", "Bonus / hadiah uang", "", R.drawable.art_eval_trophy, true),
             PictureOption("u69_s2_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u69_s2_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u69_s2_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)

@@ -17,7 +17,7 @@ val bab62Stage5Part1Exercises = listOf(
         correctAnswer = "Meneliti / penelitian",
         audioToSpeak = "研究",
         pictureOptions = listOf(
-            PictureOption("u62_s5_p1_opt1_1", "Meneliti / penelitian", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u62_s5_p1_opt1_1", "Meneliti / penelitian", "", R.drawable.art_edu_study, true),
             PictureOption("u62_s5_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u62_s5_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u62_s5_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -34,7 +34,7 @@ val bab62Stage5Part1Exercises = listOf(
         correctAnswer = "Survei / penyelidikan",
         audioToSpeak = "调查",
         pictureOptions = listOf(
-            PictureOption("u62_s5_p1_opt2_1", "Survei / penyelidikan", "", R.drawable.art_etq_bow, true),
+            PictureOption("u62_s5_p1_opt2_1", "Survei / penyelidikan", "", R.drawable.art_gram_compare_scale, true),
             PictureOption("u62_s5_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u62_s5_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u62_s5_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -168,7 +168,7 @@ val bab62Stage5Part2Exercises = listOf(
         correctAnswer = "Cara / pendekatan",
         audioToSpeak = "做法",
         pictureOptions = listOf(
-            PictureOption("u62_s5_p2_opt2_1", "Cara / pendekatan", "", R.drawable.art_gram_future, true),
+            PictureOption("u62_s5_p2_opt2_1", "Cara / pendekatan", "", R.drawable.art_body_mouth, true),
             PictureOption("u62_s5_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u62_s5_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u62_s5_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)

@@ -17,7 +17,7 @@ val bab138Stage2Part1Exercises = listOf(
         correctAnswer = "benih, biji",
         audioToSpeak = "种子",
         pictureOptions = listOf(
-            PictureOption("u138_s2_p1_opt1_1", "benih, biji", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u138_s2_p1_opt1_1", "benih, biji", "", R.drawable.art_nature_flower, true),
             PictureOption("u138_s2_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u138_s2_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u138_s2_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -34,10 +34,10 @@ val bab138Stage2Part1Exercises = listOf(
         correctAnswer = "menanam",
         audioToSpeak = "种植",
         pictureOptions = listOf(
-            PictureOption("u138_s2_p1_opt2_1", "menanam", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u138_s2_p1_opt2_1", "menanam", "", R.drawable.art_nature_flower, true),
             PictureOption("u138_s2_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u138_s2_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u138_s2_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u138_s2_p1_opt2_4", "bunga", "", R.drawable.art_food_tea, false)
         )
     ),
 
@@ -151,7 +151,7 @@ val bab138Stage2Part2Exercises = listOf(
         correctAnswer = "menanam",
         audioToSpeak = "种植",
         pictureOptions = listOf(
-            PictureOption("u138_s2_p2_opt1_1", "menanam", "", R.drawable.art_digi_camera, true),
+            PictureOption("u138_s2_p2_opt1_1", "menanam", "", R.drawable.art_nature_flower, true),
             PictureOption("u138_s2_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u138_s2_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u138_s2_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -168,7 +168,7 @@ val bab138Stage2Part2Exercises = listOf(
         correctAnswer = "pepohonan",
         audioToSpeak = "树木",
         pictureOptions = listOf(
-            PictureOption("u138_s2_p2_opt2_1", "pepohonan", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u138_s2_p2_opt2_1", "pepohonan", "", R.drawable.art_nature_flower, true),
             PictureOption("u138_s2_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u138_s2_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u138_s2_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

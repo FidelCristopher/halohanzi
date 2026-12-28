@@ -17,7 +17,7 @@ val bab95Stage3Part1Exercises = listOf(
         correctAnswer = "Hutan / rimba",
         audioToSpeak = "树林",
         pictureOptions = listOf(
-            PictureOption("u95_s3_p1_opt1_1", "Hutan / rimba", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u95_s3_p1_opt1_1", "Hutan / rimba", "", R.drawable.art_nature_flower, true),
             PictureOption("u95_s3_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u95_s3_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u95_s3_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -34,7 +34,7 @@ val bab95Stage3Part1Exercises = listOf(
         correctAnswer = "Daun",
         audioToSpeak = "叶子",
         pictureOptions = listOf(
-            PictureOption("u95_s3_p1_opt2_1", "Daun", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u95_s3_p1_opt2_1", "Daun", "", R.drawable.art_child_boy, true),
             PictureOption("u95_s3_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u95_s3_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u95_s3_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -151,7 +151,7 @@ val bab95Stage3Part2Exercises = listOf(
         correctAnswer = "Daun",
         audioToSpeak = "叶子",
         pictureOptions = listOf(
-            PictureOption("u95_s3_p2_opt1_1", "Daun", "", R.drawable.art_digi_camera, true),
+            PictureOption("u95_s3_p2_opt1_1", "Daun", "", R.drawable.art_child_boy, true),
             PictureOption("u95_s3_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u95_s3_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u95_s3_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -168,7 +168,7 @@ val bab95Stage3Part2Exercises = listOf(
         correctAnswer = "Daun teh",
         audioToSpeak = "茶叶",
         pictureOptions = listOf(
-            PictureOption("u95_s3_p2_opt2_1", "Daun teh", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u95_s3_p2_opt2_1", "Daun teh", "", R.drawable.art_food_tea, true),
             PictureOption("u95_s3_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u95_s3_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u95_s3_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

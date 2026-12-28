@@ -17,7 +17,7 @@ val bab142Stage7Part1Exercises = listOf(
         correctAnswer = "ragu-ragu",
         audioToSpeak = "犹豫",
         pictureOptions = listOf(
-            PictureOption("u142_s7_p1_opt1_1", "ragu-ragu", "", R.drawable.art_digi_camera, true),
+            PictureOption("u142_s7_p1_opt1_1", "ragu-ragu", "", R.drawable.art_log_question, true),
             PictureOption("u142_s7_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u142_s7_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u142_s7_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)

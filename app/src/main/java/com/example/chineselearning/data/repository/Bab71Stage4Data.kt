@@ -168,7 +168,7 @@ val bab71Stage4Part2Exercises = listOf(
         correctAnswer = "Uang tunai",
         audioToSpeak = "现金",
         pictureOptions = listOf(
-            PictureOption("u71_s4_p2_opt2_1", "Uang tunai", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u71_s4_p2_opt2_1", "Uang tunai", "", R.drawable.art_eval_trophy, true),
             PictureOption("u71_s4_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u71_s4_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u71_s4_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)

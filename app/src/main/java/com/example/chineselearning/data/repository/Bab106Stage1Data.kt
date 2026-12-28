@@ -168,7 +168,7 @@ val bab106Stage1Part2Exercises = listOf(
         correctAnswer = "Aduh / sayangnya",
         audioToSpeak = "唉",
         pictureOptions = listOf(
-            PictureOption("u106_s1_p2_opt2_1", "Aduh / sayangnya", "", R.drawable.art_med_healthy, true),
+            PictureOption("u106_s1_p2_opt2_1", "Aduh / sayangnya", "", R.drawable.art_rel_care, true),
             PictureOption("u106_s1_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u106_s1_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u106_s1_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)

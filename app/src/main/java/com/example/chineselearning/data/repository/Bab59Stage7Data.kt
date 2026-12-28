@@ -17,7 +17,7 @@ val bab59Stage7Part1Exercises = listOf(
         correctAnswer = "Sifat / kualitas (-itas)",
         audioToSpeak = "性",
         pictureOptions = listOf(
-            PictureOption("u59_s7_p1_opt1_1", "Sifat / kualitas (-itas)", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u59_s7_p1_opt1_1", "Sifat / kualitas (-itas)", "", R.drawable.art_cloth_bag, true),
             PictureOption("u59_s7_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u59_s7_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u59_s7_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

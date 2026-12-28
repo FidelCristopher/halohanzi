@@ -34,7 +34,7 @@ val bab81Stage7Part1Exercises = listOf(
         correctAnswer = "Jatuh / tertinggal",
         audioToSpeak = "落",
         pictureOptions = listOf(
-            PictureOption("u81_s7_p1_opt2_1", "Jatuh / tertinggal", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u81_s7_p1_opt2_1", "Jatuh / tertinggal", "", R.drawable.art_tour_hotel, true),
             PictureOption("u81_s7_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u81_s7_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u81_s7_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -150,7 +150,7 @@ val bab81Stage7Part2Exercises = listOf(
         correctAnswer = "Jatuh / tertinggal",
         audioToSpeak = "落",
         pictureOptions = listOf(
-            PictureOption("u81_s7_p2_opt1_1", "Jatuh / tertinggal", "", R.drawable.art_cal_today, true),
+            PictureOption("u81_s7_p2_opt1_1", "Jatuh / tertinggal", "", R.drawable.art_tour_hotel, true),
             PictureOption("u81_s7_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u81_s7_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u81_s7_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

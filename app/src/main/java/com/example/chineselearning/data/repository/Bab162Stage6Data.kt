@@ -17,7 +17,7 @@ val bab162Stage6Part1Exercises = listOf(
         correctAnswer = "Simbol / tanda",
         audioToSpeak = "标志",
         pictureOptions = listOf(
-            PictureOption("u162_s6_p1_opt1_1", "Simbol / tanda", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u162_s6_p1_opt1_1", "Simbol / tanda", "", R.drawable.art_gram_future, true),
             PictureOption("u162_s6_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u162_s6_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u162_s6_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -34,7 +34,7 @@ val bab162Stage6Part1Exercises = listOf(
         correctAnswer = "Menggambarkan",
         audioToSpeak = "描述",
         pictureOptions = listOf(
-            PictureOption("u162_s6_p1_opt2_1", "Menggambarkan", "", R.drawable.art_med_healthy, true),
+            PictureOption("u162_s6_p1_opt2_1", "Menggambarkan", "", R.drawable.art_edu_book_chinese, true),
             PictureOption("u162_s6_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u162_s6_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u162_s6_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)

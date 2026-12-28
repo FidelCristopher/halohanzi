@@ -17,7 +17,7 @@ val bab92Stage7Part1Exercises = listOf(
         correctAnswer = "Semua / seluruh",
         audioToSpeak = "所有",
         pictureOptions = listOf(
-            PictureOption("u92_s7_p1_opt1_1", "Semua / seluruh", "", R.drawable.art_cal_today, true),
+            PictureOption("u92_s7_p1_opt1_1", "Semua / seluruh", "", R.drawable.art_med_healthy, true),
             PictureOption("u92_s7_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u92_s7_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u92_s7_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -34,7 +34,7 @@ val bab92Stage7Part1Exercises = listOf(
         correctAnswer = "Makanan / pangan",
         audioToSpeak = "食品",
         pictureOptions = listOf(
-            PictureOption("u92_s7_p1_opt2_1", "Makanan / pangan", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u92_s7_p1_opt2_1", "Makanan / pangan", "", R.drawable.art_action_eat, true),
             PictureOption("u92_s7_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u92_s7_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u92_s7_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -150,7 +150,7 @@ val bab92Stage7Part2Exercises = listOf(
         correctAnswer = "Makanan / pangan",
         audioToSpeak = "食品",
         pictureOptions = listOf(
-            PictureOption("u92_s7_p2_opt1_1", "Makanan / pangan", "", R.drawable.art_rel_care, true),
+            PictureOption("u92_s7_p2_opt1_1", "Makanan / pangan", "", R.drawable.art_action_eat, true),
             PictureOption("u92_s7_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u92_s7_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u92_s7_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

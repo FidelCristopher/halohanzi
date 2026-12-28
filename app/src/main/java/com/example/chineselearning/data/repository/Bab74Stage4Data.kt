@@ -17,7 +17,7 @@ val bab74Stage4Part1Exercises = listOf(
         correctAnswer = "Bermacam-macam",
         audioToSpeak = "各种",
         pictureOptions = listOf(
-            PictureOption("u74_s4_p1_opt1_1", "Bermacam-macam", "", R.drawable.art_etq_bow, true),
+            PictureOption("u74_s4_p1_opt1_1", "Bermacam-macam", "", R.drawable.art_nature_flower, true),
             PictureOption("u74_s4_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u74_s4_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u74_s4_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

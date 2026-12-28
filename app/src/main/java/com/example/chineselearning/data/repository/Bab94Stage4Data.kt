@@ -17,7 +17,7 @@ val bab94Stage4Part1Exercises = listOf(
         correctAnswer = "Alam semesta",
         audioToSpeak = "大自然",
         pictureOptions = listOf(
-            PictureOption("u94_s4_p1_opt1_1", "Alam semesta", "", R.drawable.art_digi_internet, true),
+            PictureOption("u94_s4_p1_opt1_1", "Alam semesta", "", R.drawable.art_nature_flower, true),
             PictureOption("u94_s4_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u94_s4_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u94_s4_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -34,7 +34,7 @@ val bab94Stage4Part1Exercises = listOf(
         correctAnswer = "Awan",
         audioToSpeak = "云",
         pictureOptions = listOf(
-            PictureOption("u94_s4_p1_opt2_1", "Awan", "", R.drawable.art_digi_camera, true),
+            PictureOption("u94_s4_p1_opt2_1", "Awan", "", R.drawable.art_weather_sunny, true),
             PictureOption("u94_s4_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u94_s4_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u94_s4_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -151,7 +151,7 @@ val bab94Stage4Part2Exercises = listOf(
         correctAnswer = "Awan",
         audioToSpeak = "云",
         pictureOptions = listOf(
-            PictureOption("u94_s4_p2_opt1_1", "Awan", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u94_s4_p2_opt1_1", "Awan", "", R.drawable.art_weather_sunny, true),
             PictureOption("u94_s4_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u94_s4_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u94_s4_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)

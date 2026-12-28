@@ -17,7 +17,7 @@ val bab105Stage5Part1Exercises = listOf(
         correctAnswer = "Menyimpulkan / ringkasan",
         audioToSpeak = "总结",
         pictureOptions = listOf(
-            PictureOption("u105_s5_p1_opt1_1", "Menyimpulkan / ringkasan", "", R.drawable.art_log_question, true),
+            PictureOption("u105_s5_p1_opt1_1", "Menyimpulkan / ringkasan", "", R.drawable.art_work_gentleman, true),
             PictureOption("u105_s5_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u105_s5_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u105_s5_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -168,7 +168,7 @@ val bab105Stage5Part2Exercises = listOf(
         correctAnswer = "Membuat / menyebabkan",
         audioToSpeak = "使",
         pictureOptions = listOf(
-            PictureOption("u105_s5_p2_opt2_1", "Membuat / menyebabkan", "", R.drawable.art_rel_care, true),
+            PictureOption("u105_s5_p2_opt2_1", "Membuat / menyebabkan", "", R.drawable.art_edu_book_chinese, true),
             PictureOption("u105_s5_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u105_s5_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u105_s5_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

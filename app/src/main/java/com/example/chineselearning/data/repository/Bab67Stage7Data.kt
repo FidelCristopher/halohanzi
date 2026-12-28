@@ -17,7 +17,7 @@ val bab67Stage7Part1Exercises = listOf(
         correctAnswer = "Mengantre / berbaris",
         audioToSpeak = "排队",
         pictureOptions = listOf(
-            PictureOption("u67_s7_p1_opt1_1", "Mengantre / berbaris", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u67_s7_p1_opt1_1", "Mengantre / berbaris", "", R.drawable.art_edu_exam_test, true),
             PictureOption("u67_s7_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u67_s7_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u67_s7_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

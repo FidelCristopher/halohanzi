@@ -17,7 +17,7 @@ val bab103Stage4Part1Exercises = listOf(
         correctAnswer = "Jika / seandainya",
         audioToSpeak = "要是",
         pictureOptions = listOf(
-            PictureOption("u103_s4_p1_opt1_1", "Jika / seandainya", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u103_s4_p1_opt1_1", "Jika / seandainya", "", R.drawable.art_digi_internet, true),
             PictureOption("u103_s4_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u103_s4_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u103_s4_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -168,7 +168,7 @@ val bab103Stage4Part2Exercises = listOf(
         correctAnswer = "Bagaimanapun / tak peduli",
         audioToSpeak = "不管",
         pictureOptions = listOf(
-            PictureOption("u103_s4_p2_opt2_1", "Bagaimanapun / tak peduli", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u103_s4_p2_opt2_1", "Bagaimanapun / tak peduli", "", R.drawable.art_rel_care, true),
             PictureOption("u103_s4_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u103_s4_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u103_s4_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)

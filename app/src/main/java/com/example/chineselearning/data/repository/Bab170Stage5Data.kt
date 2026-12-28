@@ -17,7 +17,7 @@ val bab170Stage5Part1Exercises = listOf(
         correctAnswer = "Menghadiri",
         audioToSpeak = "出席",
         pictureOptions = listOf(
-            PictureOption("u170_s5_p1_opt1_1", "Menghadiri", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u170_s5_p1_opt1_1", "Menghadiri", "", R.drawable.art_pos_out, true),
             PictureOption("u170_s5_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u170_s5_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u170_s5_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -34,7 +34,7 @@ val bab170Stage5Part1Exercises = listOf(
         correctAnswer = "Memamerkan",
         audioToSpeak = "展出",
         pictureOptions = listOf(
-            PictureOption("u170_s5_p1_opt2_1", "Memamerkan", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u170_s5_p1_opt2_1", "Memamerkan", "", R.drawable.art_pos_out, true),
             PictureOption("u170_s5_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u170_s5_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u170_s5_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -151,7 +151,7 @@ val bab170Stage5Part2Exercises = listOf(
         correctAnswer = "Memamerkan",
         audioToSpeak = "展出",
         pictureOptions = listOf(
-            PictureOption("u170_s5_p2_opt1_1", "Memamerkan", "", R.drawable.art_digi_internet, true),
+            PictureOption("u170_s5_p2_opt1_1", "Memamerkan", "", R.drawable.art_pos_out, true),
             PictureOption("u170_s5_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u170_s5_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u170_s5_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -168,7 +168,7 @@ val bab170Stage5Part2Exercises = listOf(
         correctAnswer = "Sukarelawan",
         audioToSpeak = "志愿者",
         pictureOptions = listOf(
-            PictureOption("u170_s5_p2_opt2_1", "Sukarelawan", "", R.drawable.art_digi_camera, true),
+            PictureOption("u170_s5_p2_opt2_1", "Sukarelawan", "", R.drawable.art_gram_future, true),
             PictureOption("u170_s5_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u170_s5_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u170_s5_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)

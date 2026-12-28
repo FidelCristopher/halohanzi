@@ -34,7 +34,7 @@ val bab91Stage3Part1Exercises = listOf(
         correctAnswer = "Alat musik (piano/kecapi)",
         audioToSpeak = "琴",
         pictureOptions = listOf(
-            PictureOption("u91_s3_p1_opt2_1", "Alat musik (piano/kecapi)", "", R.drawable.art_etq_gift, true),
+            PictureOption("u91_s3_p1_opt2_1", "Alat musik (piano/kecapi)", "", R.drawable.art_food_restaurant, true),
             PictureOption("u91_s3_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u91_s3_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u91_s3_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -151,7 +151,7 @@ val bab91Stage3Part2Exercises = listOf(
         correctAnswer = "Alat musik (piano/kecapi)",
         audioToSpeak = "琴",
         pictureOptions = listOf(
-            PictureOption("u91_s3_p2_opt1_1", "Alat musik (piano/kecapi)", "", R.drawable.art_gram_future, true),
+            PictureOption("u91_s3_p2_opt1_1", "Alat musik (piano/kecapi)", "", R.drawable.art_food_restaurant, true),
             PictureOption("u91_s3_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u91_s3_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u91_s3_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -168,7 +168,7 @@ val bab91Stage3Part2Exercises = listOf(
         correctAnswer = "Suara nyanyian",
         audioToSpeak = "歌声",
         pictureOptions = listOf(
-            PictureOption("u91_s3_p2_opt2_1", "Suara nyanyian", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u91_s3_p2_opt2_1", "Suara nyanyian", "", R.drawable.art_body_ear, true),
             PictureOption("u91_s3_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u91_s3_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u91_s3_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)

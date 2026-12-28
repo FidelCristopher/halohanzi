@@ -17,7 +17,7 @@ val bab172Stage5Part1Exercises = listOf(
         correctAnswer = "Zaman modern awal",
         audioToSpeak = "近代",
         pictureOptions = listOf(
-            PictureOption("u172_s5_p1_opt1_1", "Zaman modern awal", "", R.drawable.art_gram_future, true),
+            PictureOption("u172_s5_p1_opt1_1", "Zaman modern awal", "", R.drawable.art_pos_front, true),
             PictureOption("u172_s5_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u172_s5_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u172_s5_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)

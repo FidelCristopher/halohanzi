@@ -17,7 +17,7 @@ val bab69Stage5Part1Exercises = listOf(
         correctAnswer = "Standar / baku",
         audioToSpeak = "标准",
         pictureOptions = listOf(
-            PictureOption("u69_s5_p1_opt1_1", "Standar / baku", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u69_s5_p1_opt1_1", "Standar / baku", "", R.drawable.art_work_clipboard, true),
             PictureOption("u69_s5_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u69_s5_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u69_s5_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -151,7 +151,7 @@ val bab69Stage5Part2Exercises = listOf(
         correctAnswer = "Langkah / tahap",
         audioToSpeak = "步",
         pictureOptions = listOf(
-            PictureOption("u69_s5_p2_opt1_1", "Langkah / tahap", "", R.drawable.art_rel_couple, true),
+            PictureOption("u69_s5_p2_opt1_1", "Langkah / tahap", "", R.drawable.art_calendar_clock, true),
             PictureOption("u69_s5_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u69_s5_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u69_s5_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -168,7 +168,7 @@ val bab69Stage5Part2Exercises = listOf(
         correctAnswer = "Mengajukan / mengusulkan",
         audioToSpeak = "提出",
         pictureOptions = listOf(
-            PictureOption("u69_s5_p2_opt2_1", "Mengajukan / mengusulkan", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u69_s5_p2_opt2_1", "Mengajukan / mengusulkan", "", R.drawable.art_pos_out, true),
             PictureOption("u69_s5_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u69_s5_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u69_s5_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

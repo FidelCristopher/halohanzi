@@ -17,7 +17,7 @@ val bab153Stage4Part1Exercises = listOf(
         correctAnswer = "Penggaris",
         audioToSpeak = "尺子",
         pictureOptions = listOf(
-            PictureOption("u153_s4_p1_opt1_1", "Penggaris", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u153_s4_p1_opt1_1", "Penggaris", "", R.drawable.art_child_boy, true),
             PictureOption("u153_s4_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u153_s4_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u153_s4_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -168,7 +168,7 @@ val bab153Stage4Part2Exercises = listOf(
         correctAnswer = "Kedalaman",
         audioToSpeak = "深度",
         pictureOptions = listOf(
-            PictureOption("u153_s4_p2_opt2_1", "Kedalaman", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u153_s4_p2_opt2_1", "Kedalaman", "", R.drawable.art_gram_speedometer, true),
             PictureOption("u153_s4_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u153_s4_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u153_s4_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)

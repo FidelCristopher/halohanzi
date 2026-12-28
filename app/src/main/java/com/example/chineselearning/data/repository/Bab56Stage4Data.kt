@@ -34,7 +34,7 @@ val bab56Stage4Part1Exercises = listOf(
         correctAnswer = "Kerabat",
         audioToSpeak = "亲戚",
         pictureOptions = listOf(
-            PictureOption("u56_s4_p1_opt2_1", "Kerabat", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u56_s4_p1_opt2_1", "Kerabat", "", R.drawable.art_rel_couple, true),
             PictureOption("u56_s4_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u56_s4_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u56_s4_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -151,7 +151,7 @@ val bab56Stage4Part2Exercises = listOf(
         correctAnswer = "Kerabat",
         audioToSpeak = "亲戚",
         pictureOptions = listOf(
-            PictureOption("u56_s4_p2_opt1_1", "Kerabat", "", R.drawable.art_edu_study, true),
+            PictureOption("u56_s4_p2_opt1_1", "Kerabat", "", R.drawable.art_rel_couple, true),
             PictureOption("u56_s4_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u56_s4_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u56_s4_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -168,7 +168,7 @@ val bab56Stage4Part2Exercises = listOf(
         correctAnswer = "Gadis",
         audioToSpeak = "姑娘",
         pictureOptions = listOf(
-            PictureOption("u56_s4_p2_opt2_1", "Gadis", "", R.drawable.art_edu_school, true),
+            PictureOption("u56_s4_p2_opt2_1", "Gadis", "", R.drawable.art_rel_aunt, true),
             PictureOption("u56_s4_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u56_s4_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u56_s4_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)

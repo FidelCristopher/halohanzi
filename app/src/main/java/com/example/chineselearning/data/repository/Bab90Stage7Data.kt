@@ -17,7 +17,7 @@ val bab90Stage7Part1Exercises = listOf(
         correctAnswer = "Di depan mata",
         audioToSpeak = "眼前",
         pictureOptions = listOf(
-            PictureOption("u90_s7_p1_opt1_1", "Di depan mata", "", R.drawable.art_digi_camera, true),
+            PictureOption("u90_s7_p1_opt1_1", "Di depan mata", "", R.drawable.art_pos_front, true),
             PictureOption("u90_s7_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u90_s7_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u90_s7_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -34,7 +34,7 @@ val bab90Stage7Part1Exercises = listOf(
         correctAnswer = "Kekurangan",
         audioToSpeak = "缺少",
         pictureOptions = listOf(
-            PictureOption("u90_s7_p1_opt2_1", "Kekurangan", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u90_s7_p1_opt2_1", "Kekurangan", "", R.drawable.art_person_murid, true),
             PictureOption("u90_s7_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u90_s7_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u90_s7_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -150,7 +150,7 @@ val bab90Stage7Part2Exercises = listOf(
         correctAnswer = "Kekurangan",
         audioToSpeak = "缺少",
         pictureOptions = listOf(
-            PictureOption("u90_s7_p2_opt1_1", "Kekurangan", "", R.drawable.art_etq_bow, true),
+            PictureOption("u90_s7_p2_opt1_1", "Kekurangan", "", R.drawable.art_person_murid, true),
             PictureOption("u90_s7_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u90_s7_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u90_s7_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)

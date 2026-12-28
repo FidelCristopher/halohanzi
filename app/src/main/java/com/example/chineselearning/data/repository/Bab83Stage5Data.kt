@@ -34,10 +34,10 @@ val bab83Stage5Part1Exercises = listOf(
         correctAnswer = "Menonton / menyaksikan",
         audioToSpeak = "观看",
         pictureOptions = listOf(
-            PictureOption("u83_s5_p1_opt2_1", "Menonton / menyaksikan", "", R.drawable.art_etq_gift, true),
+            PictureOption("u83_s5_p1_opt2_1", "Menonton / menyaksikan", "", R.drawable.art_nature_bird, true),
             PictureOption("u83_s5_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u83_s5_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u83_s5_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+            PictureOption("u83_s5_p1_opt2_4", "burung", "", R.drawable.art_food_cake, false)
         )
     ),
 
@@ -151,7 +151,7 @@ val bab83Stage5Part2Exercises = listOf(
         correctAnswer = "Menonton / menyaksikan",
         audioToSpeak = "观看",
         pictureOptions = listOf(
-            PictureOption("u83_s5_p2_opt1_1", "Menonton / menyaksikan", "", R.drawable.art_gram_future, true),
+            PictureOption("u83_s5_p2_opt1_1", "Menonton / menyaksikan", "", R.drawable.art_nature_bird, true),
             PictureOption("u83_s5_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u83_s5_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u83_s5_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

@@ -17,7 +17,7 @@ val bab159Stage1Part1Exercises = listOf(
         correctAnswer = "Perusahaan / korporasi",
         audioToSpeak = "企业",
         pictureOptions = listOf(
-            PictureOption("u159_s1_p1_opt1_1", "Perusahaan / korporasi", "", R.drawable.art_fam_home, true),
+            PictureOption("u159_s1_p1_opt1_1", "Perusahaan / korporasi", "", R.drawable.art_work_office, true),
             PictureOption("u159_s1_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u159_s1_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u159_s1_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)

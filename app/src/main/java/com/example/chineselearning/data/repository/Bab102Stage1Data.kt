@@ -168,7 +168,7 @@ val bab102Stage1Part2Exercises = listOf(
         correctAnswer = "Kilometer",
         audioToSpeak = "公里",
         pictureOptions = listOf(
-            PictureOption("u102_s1_p2_opt2_1", "Kilometer", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u102_s1_p2_opt2_1", "Kilometer", "", R.drawable.art_rel_care, true),
             PictureOption("u102_s1_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u102_s1_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u102_s1_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)

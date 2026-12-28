@@ -17,7 +17,7 @@ val bab70Stage5Part1Exercises = listOf(
         correctAnswer = "Pelanggan",
         audioToSpeak = "顾客",
         pictureOptions = listOf(
-            PictureOption("u70_s5_p1_opt1_1", "Pelanggan", "", R.drawable.art_med_healthy, true),
+            PictureOption("u70_s5_p1_opt1_1", "Pelanggan", "", R.drawable.art_person_guru, true),
             PictureOption("u70_s5_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u70_s5_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u70_s5_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)

@@ -168,7 +168,7 @@ val bab161Stage6Part2Exercises = listOf(
         correctAnswer = "Perilaku / tindakan",
         audioToSpeak = "行为",
         pictureOptions = listOf(
-            PictureOption("u161_s6_p2_opt2_1", "Perilaku / tindakan", "", R.drawable.art_rel_couple, true),
+            PictureOption("u161_s6_p2_opt2_1", "Perilaku / tindakan", "", R.drawable.art_trans_go, true),
             PictureOption("u161_s6_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u161_s6_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u161_s6_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)

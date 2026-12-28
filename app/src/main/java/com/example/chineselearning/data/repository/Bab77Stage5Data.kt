@@ -17,7 +17,7 @@ val bab77Stage5Part1Exercises = listOf(
         correctAnswer = "Masa kecil",
         audioToSpeak = "童年",
         pictureOptions = listOf(
-            PictureOption("u77_s5_p1_opt1_1", "Masa kecil", "", R.drawable.art_digi_internet, true),
+            PictureOption("u77_s5_p1_opt1_1", "Masa kecil", "", R.drawable.art_cal_week_cycle, true),
             PictureOption("u77_s5_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u77_s5_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u77_s5_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -34,7 +34,7 @@ val bab77Stage5Part1Exercises = listOf(
         correctAnswer = "Lincah / ceria",
         audioToSpeak = "活泼",
         pictureOptions = listOf(
-            PictureOption("u77_s5_p1_opt2_1", "Lincah / ceria", "", R.drawable.art_digi_camera, true),
+            PictureOption("u77_s5_p1_opt2_1", "Lincah / ceria", "", R.drawable.art_weather_rain, true),
             PictureOption("u77_s5_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u77_s5_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u77_s5_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -151,7 +151,7 @@ val bab77Stage5Part2Exercises = listOf(
         correctAnswer = "Lincah / ceria",
         audioToSpeak = "活泼",
         pictureOptions = listOf(
-            PictureOption("u77_s5_p2_opt1_1", "Lincah / ceria", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u77_s5_p2_opt1_1", "Lincah / ceria", "", R.drawable.art_weather_rain, true),
             PictureOption("u77_s5_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u77_s5_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u77_s5_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

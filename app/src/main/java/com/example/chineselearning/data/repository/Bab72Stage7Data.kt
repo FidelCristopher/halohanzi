@@ -17,7 +17,7 @@ val bab72Stage7Part1Exercises = listOf(
         correctAnswer = "Memberi contoh",
         audioToSpeak = "举例",
         pictureOptions = listOf(
-            PictureOption("u72_s7_p1_opt1_1", "Memberi contoh", "", R.drawable.art_rel_couple, true),
+            PictureOption("u72_s7_p1_opt1_1", "Memberi contoh", "", R.drawable.art_etq_gift, true),
             PictureOption("u72_s7_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u72_s7_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u72_s7_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

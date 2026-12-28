@@ -17,7 +17,7 @@ val bab63Stage2Part1Exercises = listOf(
         correctAnswer = "Bahasa lisan",
         audioToSpeak = "口语",
         pictureOptions = listOf(
-            PictureOption("u63_s2_p1_opt1_1", "Bahasa lisan", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u63_s2_p1_opt1_1", "Bahasa lisan", "", R.drawable.art_body_mouth, true),
             PictureOption("u63_s2_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u63_s2_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u63_s2_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -34,7 +34,7 @@ val bab63Stage2Part1Exercises = listOf(
         correctAnswer = "Menerjemahkan / terjemahan",
         audioToSpeak = "翻译",
         pictureOptions = listOf(
-            PictureOption("u63_s2_p1_opt2_1", "Menerjemahkan / terjemahan", "", R.drawable.art_rel_care, true),
+            PictureOption("u63_s2_p1_opt2_1", "Menerjemahkan / terjemahan", "", R.drawable.art_edu_book_chinese, true),
             PictureOption("u63_s2_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u63_s2_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u63_s2_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -151,7 +151,7 @@ val bab63Stage2Part2Exercises = listOf(
         correctAnswer = "Menerjemahkan / terjemahan",
         audioToSpeak = "翻译",
         pictureOptions = listOf(
-            PictureOption("u63_s2_p2_opt1_1", "Menerjemahkan / terjemahan", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u63_s2_p2_opt1_1", "Menerjemahkan / terjemahan", "", R.drawable.art_edu_book_chinese, true),
             PictureOption("u63_s2_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u63_s2_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u63_s2_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -168,7 +168,7 @@ val bab63Stage2Part2Exercises = listOf(
         correctAnswer = "Membaca",
         audioToSpeak = "阅读",
         pictureOptions = listOf(
-            PictureOption("u63_s2_p2_opt2_1", "Membaca", "", R.drawable.art_med_healthy, true),
+            PictureOption("u63_s2_p2_opt2_1", "Membaca", "", R.drawable.art_edu_book_chinese, true),
             PictureOption("u63_s2_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u63_s2_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u63_s2_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)

@@ -34,7 +34,7 @@ val bab64Stage5Part1Exercises = listOf(
         correctAnswer = "Master / guru ahli",
         audioToSpeak = "师傅",
         pictureOptions = listOf(
-            PictureOption("u64_s5_p1_opt2_1", "Master / guru ahli", "", R.drawable.art_rel_care, true),
+            PictureOption("u64_s5_p1_opt2_1", "Master / guru ahli", "", R.drawable.art_person_guru, true),
             PictureOption("u64_s5_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u64_s5_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u64_s5_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -151,7 +151,7 @@ val bab64Stage5Part2Exercises = listOf(
         correctAnswer = "Master / guru ahli",
         audioToSpeak = "师傅",
         pictureOptions = listOf(
-            PictureOption("u64_s5_p2_opt1_1", "Master / guru ahli", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u64_s5_p2_opt1_1", "Master / guru ahli", "", R.drawable.art_person_guru, true),
             PictureOption("u64_s5_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u64_s5_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u64_s5_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

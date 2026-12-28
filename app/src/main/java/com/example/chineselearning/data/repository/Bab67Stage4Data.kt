@@ -17,7 +17,7 @@ val bab67Stage4Part1Exercises = listOf(
         correctAnswer = "Tugas / misi",
         audioToSpeak = "任务",
         pictureOptions = listOf(
-            PictureOption("u67_s4_p1_opt1_1", "Tugas / misi", "", R.drawable.art_edu_study, true),
+            PictureOption("u67_s4_p1_opt1_1", "Tugas / misi", "", R.drawable.art_food_noodles, true),
             PictureOption("u67_s4_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u67_s4_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u67_s4_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -34,7 +34,7 @@ val bab67Stage4Part1Exercises = listOf(
         correctAnswer = "Bekerja lembur",
         audioToSpeak = "加班",
         pictureOptions = listOf(
-            PictureOption("u67_s4_p1_opt2_1", "Bekerja lembur", "", R.drawable.art_edu_school, true),
+            PictureOption("u67_s4_p1_opt2_1", "Bekerja lembur", "", R.drawable.art_edu_classroom, true),
             PictureOption("u67_s4_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u67_s4_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u67_s4_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -151,7 +151,7 @@ val bab67Stage4Part2Exercises = listOf(
         correctAnswer = "Bekerja lembur",
         audioToSpeak = "加班",
         pictureOptions = listOf(
-            PictureOption("u67_s4_p2_opt1_1", "Bekerja lembur", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u67_s4_p2_opt1_1", "Bekerja lembur", "", R.drawable.art_edu_classroom, true),
             PictureOption("u67_s4_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u67_s4_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u67_s4_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -168,7 +168,7 @@ val bab67Stage4Part2Exercises = listOf(
         correctAnswer = "Menyerahkan / berteman",
         audioToSpeak = "交",
         pictureOptions = listOf(
-            PictureOption("u67_s4_p2_opt2_1", "Menyerahkan / berteman", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u67_s4_p2_opt2_1", "Menyerahkan / berteman", "", R.drawable.art_two_friends, true),
             PictureOption("u67_s4_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u67_s4_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u67_s4_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)

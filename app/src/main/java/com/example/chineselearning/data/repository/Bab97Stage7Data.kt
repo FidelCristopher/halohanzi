@@ -17,10 +17,10 @@ val bab97Stage7Part1Exercises = listOf(
         correctAnswer = "Hangat",
         audioToSpeak = "暖和",
         pictureOptions = listOf(
-            PictureOption("u97_s7_p1_opt1_1", "Hangat", "", R.drawable.art_log_question, true),
+            PictureOption("u97_s7_p1_opt1_1", "Hangat", "", R.drawable.art_cloth_coat, true),
             PictureOption("u97_s7_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u97_s7_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u97_s7_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u97_s7_p1_opt1_4", "jaket", "", R.drawable.art_food_cake, false)
         )
     ),
 
@@ -34,7 +34,7 @@ val bab97Stage7Part1Exercises = listOf(
         correctAnswer = "Melepas pakaian / sepatu",
         audioToSpeak = "脱",
         pictureOptions = listOf(
-            PictureOption("u97_s7_p1_opt2_1", "Melepas pakaian / sepatu", "", R.drawable.art_cal_today, true),
+            PictureOption("u97_s7_p1_opt2_1", "Melepas pakaian / sepatu", "", R.drawable.art_cloth_shirt, true),
             PictureOption("u97_s7_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u97_s7_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u97_s7_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -150,9 +150,9 @@ val bab97Stage7Part2Exercises = listOf(
         correctAnswer = "Melepas pakaian / sepatu",
         audioToSpeak = "脱",
         pictureOptions = listOf(
-            PictureOption("u97_s7_p2_opt1_1", "Melepas pakaian / sepatu", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u97_s7_p2_opt1_1", "Melepas pakaian / sepatu", "", R.drawable.art_cloth_shirt, true),
             PictureOption("u97_s7_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
-            PictureOption("u97_s7_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u97_s7_p2_opt1_3", "kemeja", "", R.drawable.art_food_cake, false),
             PictureOption("u97_s7_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),

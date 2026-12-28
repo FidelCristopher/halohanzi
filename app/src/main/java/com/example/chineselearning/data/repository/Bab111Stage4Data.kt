@@ -17,7 +17,7 @@ val bab111Stage4Part1Exercises = listOf(
         correctAnswer = "Putra dan putri",
         audioToSpeak = "儿女",
         pictureOptions = listOf(
-            PictureOption("u111_s4_p1_opt1_1", "Putra dan putri", "", R.drawable.art_gram_future, true),
+            PictureOption("u111_s4_p1_opt1_1", "Putra dan putri", "", R.drawable.art_person_murid, true),
             PictureOption("u111_s4_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u111_s4_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u111_s4_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -34,7 +34,7 @@ val bab111Stage4Part1Exercises = listOf(
         correctAnswer = "Putra-putri / anak",
         audioToSpeak = "子女",
         pictureOptions = listOf(
-            PictureOption("u111_s4_p1_opt2_1", "Putra-putri / anak", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u111_s4_p1_opt2_1", "Putra-putri / anak", "", R.drawable.art_child_boy, true),
             PictureOption("u111_s4_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u111_s4_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u111_s4_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -150,7 +150,7 @@ val bab111Stage4Part2Exercises = listOf(
         correctAnswer = "Putra-putri / anak",
         audioToSpeak = "子女",
         pictureOptions = listOf(
-            PictureOption("u111_s4_p2_opt1_1", "Putra-putri / anak", "", R.drawable.art_log_question, true),
+            PictureOption("u111_s4_p2_opt1_1", "Putra-putri / anak", "", R.drawable.art_child_boy, true),
             PictureOption("u111_s4_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u111_s4_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u111_s4_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)

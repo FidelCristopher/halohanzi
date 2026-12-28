@@ -17,7 +17,7 @@ val bab88Stage5Part1Exercises = listOf(
         correctAnswer = "Pedas",
         audioToSpeak = "辣",
         pictureOptions = listOf(
-            PictureOption("u88_s5_p1_opt1_1", "Pedas", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u88_s5_p1_opt1_1", "Pedas", "", R.drawable.art_food_restaurant, true),
             PictureOption("u88_s5_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u88_s5_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u88_s5_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)

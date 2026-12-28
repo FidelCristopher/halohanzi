@@ -17,7 +17,7 @@ val bab96Stage7Part1Exercises = listOf(
         correctAnswer = "Pisau / benda tajam",
         audioToSpeak = "刀",
         pictureOptions = listOf(
-            PictureOption("u96_s7_p1_opt1_1", "Pisau / benda tajam", "", R.drawable.art_etq_gift, true),
+            PictureOption("u96_s7_p1_opt1_1", "Pisau / benda tajam", "", R.drawable.art_time_clock, true),
             PictureOption("u96_s7_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u96_s7_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u96_s7_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -34,7 +34,7 @@ val bab96Stage7Part1Exercises = listOf(
         correctAnswer = "Mati / sangat (ekstrem)",
         audioToSpeak = "死",
         pictureOptions = listOf(
-            PictureOption("u96_s7_p1_opt2_1", "Mati / sangat (ekstrem)", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u96_s7_p1_opt2_1", "Mati / sangat (ekstrem)", "", R.drawable.art_trans_car, true),
             PictureOption("u96_s7_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u96_s7_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u96_s7_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -150,7 +150,7 @@ val bab96Stage7Part2Exercises = listOf(
         correctAnswer = "Mati / sangat (ekstrem)",
         audioToSpeak = "死",
         pictureOptions = listOf(
-            PictureOption("u96_s7_p2_opt1_1", "Mati / sangat (ekstrem)", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u96_s7_p2_opt1_1", "Mati / sangat (ekstrem)", "", R.drawable.art_trans_car, true),
             PictureOption("u96_s7_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u96_s7_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u96_s7_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)

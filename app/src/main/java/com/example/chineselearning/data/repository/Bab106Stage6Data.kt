@@ -17,7 +17,7 @@ val bab106Stage6Part1Exercises = listOf(
         correctAnswer = "Sering kali",
         audioToSpeak = "时常",
         pictureOptions = listOf(
-            PictureOption("u106_s6_p1_opt1_1", "Sering kali", "", R.drawable.art_edu_school, true),
+            PictureOption("u106_s6_p1_opt1_1", "Sering kali", "", R.drawable.art_time_clock, true),
             PictureOption("u106_s6_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u106_s6_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u106_s6_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -34,7 +34,7 @@ val bab106Stage6Part1Exercises = listOf(
         correctAnswer = "Sulit untuk",
         audioToSpeak = "难以",
         pictureOptions = listOf(
-            PictureOption("u106_s6_p1_opt2_1", "Sulit untuk", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u106_s6_p1_opt2_1", "Sulit untuk", "", R.drawable.art_log_question, true),
             PictureOption("u106_s6_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u106_s6_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u106_s6_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -150,7 +150,7 @@ val bab106Stage6Part2Exercises = listOf(
         correctAnswer = "Sulit untuk",
         audioToSpeak = "难以",
         pictureOptions = listOf(
-            PictureOption("u106_s6_p2_opt1_1", "Sulit untuk", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u106_s6_p2_opt1_1", "Sulit untuk", "", R.drawable.art_log_question, true),
             PictureOption("u106_s6_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u106_s6_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u106_s6_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

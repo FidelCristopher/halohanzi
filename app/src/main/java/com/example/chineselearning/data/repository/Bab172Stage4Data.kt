@@ -17,7 +17,7 @@ val bab172Stage4Part1Exercises = listOf(
         correctAnswer = "Pidato / berbicara",
         audioToSpeak = "讲话",
         pictureOptions = listOf(
-            PictureOption("u172_s4_p1_opt1_1", "Pidato / berbicara", "", R.drawable.art_digi_internet, true),
+            PictureOption("u172_s4_p1_opt1_1", "Pidato / berbicara", "", R.drawable.art_body_mouth, true),
             PictureOption("u172_s4_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u172_s4_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u172_s4_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -34,7 +34,7 @@ val bab172Stage4Part1Exercises = listOf(
         correctAnswer = "Upacara penutupan",
         audioToSpeak = "闭幕式",
         pictureOptions = listOf(
-            PictureOption("u172_s4_p1_opt2_1", "Upacara penutupan", "", R.drawable.art_digi_camera, true),
+            PictureOption("u172_s4_p1_opt2_1", "Upacara penutupan", "", R.drawable.art_hobby_painting, true),
             PictureOption("u172_s4_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u172_s4_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u172_s4_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -151,7 +151,7 @@ val bab172Stage4Part2Exercises = listOf(
         correctAnswer = "Upacara penutupan",
         audioToSpeak = "闭幕式",
         pictureOptions = listOf(
-            PictureOption("u172_s4_p2_opt1_1", "Upacara penutupan", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u172_s4_p2_opt1_1", "Upacara penutupan", "", R.drawable.art_hobby_painting, true),
             PictureOption("u172_s4_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u172_s4_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u172_s4_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)

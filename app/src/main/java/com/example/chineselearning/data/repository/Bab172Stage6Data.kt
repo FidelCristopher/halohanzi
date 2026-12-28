@@ -17,7 +17,7 @@ val bab172Stage6Part1Exercises = listOf(
         correctAnswer = "Bersatu / gabungan",
         audioToSpeak = "联合",
         pictureOptions = listOf(
-            PictureOption("u172_s6_p1_opt1_1", "Bersatu / gabungan", "", R.drawable.art_rel_care, true),
+            PictureOption("u172_s6_p1_opt1_1", "Bersatu / gabungan", "", R.drawable.art_nature_flower, true),
             PictureOption("u172_s6_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u172_s6_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u172_s6_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)

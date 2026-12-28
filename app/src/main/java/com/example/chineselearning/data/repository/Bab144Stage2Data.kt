@@ -168,7 +168,7 @@ val bab144Stage2Part2Exercises = listOf(
         correctAnswer = "ketebalan",
         audioToSpeak = "厚度",
         pictureOptions = listOf(
-            PictureOption("u144_s2_p2_opt2_1", "ketebalan", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u144_s2_p2_opt2_1", "ketebalan", "", R.drawable.art_gram_speedometer, true),
             PictureOption("u144_s2_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u144_s2_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u144_s2_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

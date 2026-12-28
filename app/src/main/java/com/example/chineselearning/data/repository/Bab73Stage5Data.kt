@@ -17,7 +17,7 @@ val bab73Stage5Part1Exercises = listOf(
         correctAnswer = "Asia",
         audioToSpeak = "亚洲",
         pictureOptions = listOf(
-            PictureOption("u73_s5_p1_opt1_1", "Asia", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u73_s5_p1_opt1_1", "Asia", "", R.drawable.art_tour_travel, true),
             PictureOption("u73_s5_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u73_s5_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u73_s5_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -34,7 +34,7 @@ val bab73Stage5Part1Exercises = listOf(
         correctAnswer = "Memiliki / mempunyai",
         audioToSpeak = "有着",
         pictureOptions = listOf(
-            PictureOption("u73_s5_p1_opt2_1", "Memiliki / mempunyai", "", R.drawable.art_gram_future, true),
+            PictureOption("u73_s5_p1_opt2_1", "Memiliki / mempunyai", "", R.drawable.art_food_noodles, true),
             PictureOption("u73_s5_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u73_s5_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u73_s5_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -151,7 +151,7 @@ val bab73Stage5Part2Exercises = listOf(
         correctAnswer = "Memiliki / mempunyai",
         audioToSpeak = "有着",
         pictureOptions = listOf(
-            PictureOption("u73_s5_p2_opt1_1", "Memiliki / mempunyai", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u73_s5_p2_opt1_1", "Memiliki / mempunyai", "", R.drawable.art_food_noodles, true),
             PictureOption("u73_s5_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u73_s5_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u73_s5_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -168,7 +168,7 @@ val bab73Stage5Part2Exercises = listOf(
         correctAnswer = "Pemuda / anak muda",
         audioToSpeak = "小伙子",
         pictureOptions = listOf(
-            PictureOption("u73_s5_p2_opt2_1", "Pemuda / anak muda", "", R.drawable.art_log_question, true),
+            PictureOption("u73_s5_p2_opt2_1", "Pemuda / anak muda", "", R.drawable.art_child_boy, true),
             PictureOption("u73_s5_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u73_s5_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u73_s5_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)

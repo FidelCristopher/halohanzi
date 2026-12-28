@@ -17,7 +17,7 @@ val bab126Stage2Part1Exercises = listOf(
         correctAnswer = "punggung; menggendong",
         audioToSpeak = "背",
         pictureOptions = listOf(
-            PictureOption("u126_s2_p1_opt1_1", "punggung; menggendong", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u126_s2_p1_opt1_1", "punggung; menggendong", "", R.drawable.art_med_healthy, true),
             PictureOption("u126_s2_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u126_s2_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u126_s2_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

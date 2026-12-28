@@ -17,7 +17,7 @@ val bab159Stage5Part1Exercises = listOf(
         correctAnswer = "Sistem / aturan",
         audioToSpeak = "制度",
         pictureOptions = listOf(
-            PictureOption("u159_s5_p1_opt1_1", "Sistem / aturan", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u159_s5_p1_opt1_1", "Sistem / aturan", "", R.drawable.art_work_clipboard, true),
             PictureOption("u159_s5_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u159_s5_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u159_s5_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -168,7 +168,7 @@ val bab159Stage5Part2Exercises = listOf(
         correctAnswer = "Mengendalikan / kontrol",
         audioToSpeak = "控制",
         pictureOptions = listOf(
-            PictureOption("u159_s5_p2_opt2_1", "Mengendalikan / kontrol", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u159_s5_p2_opt2_1", "Mengendalikan / kontrol", "", R.drawable.art_nature_bird, true),
             PictureOption("u159_s5_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u159_s5_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u159_s5_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

@@ -17,7 +17,7 @@ val bab110Stage5Part1Exercises = listOf(
         correctAnswer = "Baik / positif",
         audioToSpeak = "良好",
         pictureOptions = listOf(
-            PictureOption("u110_s5_p1_opt1_1", "Baik / positif", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u110_s5_p1_opt1_1", "Baik / positif", "", R.drawable.art_digi_internet, true),
             PictureOption("u110_s5_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u110_s5_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u110_s5_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -34,7 +34,7 @@ val bab110Stage5Part1Exercises = listOf(
         correctAnswer = "Keberuntungan",
         audioToSpeak = "好运",
         pictureOptions = listOf(
-            PictureOption("u110_s5_p1_opt2_1", "Keberuntungan", "", R.drawable.art_log_question, true),
+            PictureOption("u110_s5_p1_opt2_1", "Keberuntungan", "", R.drawable.art_trophy_celebration, true),
             PictureOption("u110_s5_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u110_s5_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u110_s5_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -151,7 +151,7 @@ val bab110Stage5Part2Exercises = listOf(
         correctAnswer = "Keberuntungan",
         audioToSpeak = "好运",
         pictureOptions = listOf(
-            PictureOption("u110_s5_p2_opt1_1", "Keberuntungan", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u110_s5_p2_opt1_1", "Keberuntungan", "", R.drawable.art_trophy_celebration, true),
             PictureOption("u110_s5_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u110_s5_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u110_s5_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -168,7 +168,7 @@ val bab110Stage5Part2Exercises = listOf(
         correctAnswer = "Bermanfaat bagi / membantu",
         audioToSpeak = "有助于",
         pictureOptions = listOf(
-            PictureOption("u110_s5_p2_opt2_1", "Bermanfaat bagi / membantu", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u110_s5_p2_opt2_1", "Bermanfaat bagi / membantu", "", R.drawable.art_rel_care, true),
             PictureOption("u110_s5_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u110_s5_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u110_s5_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)

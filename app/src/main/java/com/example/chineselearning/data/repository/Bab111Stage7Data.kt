@@ -34,7 +34,7 @@ val bab111Stage7Part1Exercises = listOf(
         correctAnswer = "Pengiriman / antar",
         audioToSpeak = "配送",
         pictureOptions = listOf(
-            PictureOption("u111_s7_p1_opt2_1", "Pengiriman / antar", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u111_s7_p1_opt2_1", "Pengiriman / antar", "", R.drawable.art_etq_gift, true),
             PictureOption("u111_s7_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u111_s7_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u111_s7_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)

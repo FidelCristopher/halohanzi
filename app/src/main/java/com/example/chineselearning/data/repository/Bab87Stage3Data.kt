@@ -17,7 +17,7 @@ val bab87Stage3Part1Exercises = listOf(
         correctAnswer = "Tim / regu",
         audioToSpeak = "队",
         pictureOptions = listOf(
-            PictureOption("u87_s3_p1_opt1_1", "Tim / regu", "", R.drawable.art_log_question, true),
+            PictureOption("u87_s3_p1_opt1_1", "Tim / regu", "", R.drawable.art_sport_soccer, true),
             PictureOption("u87_s3_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u87_s3_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u87_s3_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -34,7 +34,7 @@ val bab87Stage3Part1Exercises = listOf(
         correctAnswer = "Anggota tim",
         audioToSpeak = "队员",
         pictureOptions = listOf(
-            PictureOption("u87_s3_p1_opt2_1", "Anggota tim", "", R.drawable.art_cal_today, true),
+            PictureOption("u87_s3_p1_opt2_1", "Anggota tim", "", R.drawable.art_sport_soccer, true),
             PictureOption("u87_s3_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u87_s3_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u87_s3_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -151,7 +151,7 @@ val bab87Stage3Part2Exercises = listOf(
         correctAnswer = "Anggota tim",
         audioToSpeak = "队员",
         pictureOptions = listOf(
-            PictureOption("u87_s3_p2_opt1_1", "Anggota tim", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u87_s3_p2_opt1_1", "Anggota tim", "", R.drawable.art_sport_soccer, true),
             PictureOption("u87_s3_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u87_s3_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u87_s3_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -168,7 +168,7 @@ val bab87Stage3Part2Exercises = listOf(
         correctAnswer = "Tim bola",
         audioToSpeak = "球队",
         pictureOptions = listOf(
-            PictureOption("u87_s3_p2_opt2_1", "Tim bola", "", R.drawable.art_rel_care, true),
+            PictureOption("u87_s3_p2_opt2_1", "Tim bola", "", R.drawable.art_sport_soccer, true),
             PictureOption("u87_s3_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u87_s3_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u87_s3_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)

@@ -17,7 +17,7 @@ val bab91Stage1Part1Exercises = listOf(
         correctAnswer = "Serial TV / drama TV",
         audioToSpeak = "电视剧",
         pictureOptions = listOf(
-            PictureOption("u91_s1_p1_opt1_1", "Serial TV / drama TV", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u91_s1_p1_opt1_1", "Serial TV / drama TV", "", R.drawable.art_weather_sunny, true),
             PictureOption("u91_s1_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u91_s1_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u91_s1_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -34,7 +34,7 @@ val bab91Stage1Part1Exercises = listOf(
         correctAnswer = "Drama panggung / teater",
         audioToSpeak = "话剧",
         pictureOptions = listOf(
-            PictureOption("u91_s1_p1_opt2_1", "Drama panggung / teater", "", R.drawable.art_med_healthy, true),
+            PictureOption("u91_s1_p1_opt2_1", "Drama panggung / teater", "", R.drawable.art_hobby_painting, true),
             PictureOption("u91_s1_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u91_s1_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u91_s1_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -151,7 +151,7 @@ val bab91Stage1Part2Exercises = listOf(
         correctAnswer = "Drama panggung / teater",
         audioToSpeak = "话剧",
         pictureOptions = listOf(
-            PictureOption("u91_s1_p2_opt1_1", "Drama panggung / teater", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u91_s1_p2_opt1_1", "Drama panggung / teater", "", R.drawable.art_hobby_painting, true),
             PictureOption("u91_s1_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u91_s1_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u91_s1_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -168,7 +168,7 @@ val bab91Stage1Part2Exercises = listOf(
         correctAnswer = "Opera Peking",
         audioToSpeak = "京剧",
         pictureOptions = listOf(
-            PictureOption("u91_s1_p2_opt2_1", "Opera Peking", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u91_s1_p2_opt2_1", "Opera Peking", "", R.drawable.art_hobby_painting, true),
             PictureOption("u91_s1_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u91_s1_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u91_s1_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

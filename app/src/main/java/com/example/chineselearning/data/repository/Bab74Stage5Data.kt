@@ -17,7 +17,7 @@ val bab74Stage5Part1Exercises = listOf(
         correctAnswer = "Ringan / lembut",
         audioToSpeak = "轻",
         pictureOptions = listOf(
-            PictureOption("u74_s5_p1_opt1_1", "Ringan / lembut", "", R.drawable.art_cal_today, true),
+            PictureOption("u74_s5_p1_opt1_1", "Ringan / lembut", "", R.drawable.art_action_eat, true),
             PictureOption("u74_s5_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u74_s5_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u74_s5_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -34,7 +34,7 @@ val bab74Stage5Part1Exercises = listOf(
         correctAnswer = "Santai / ringan",
         audioToSpeak = "轻松",
         pictureOptions = listOf(
-            PictureOption("u74_s5_p1_opt2_1", "Santai / ringan", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u74_s5_p1_opt2_1", "Santai / ringan", "", R.drawable.art_action_eat, true),
             PictureOption("u74_s5_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u74_s5_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u74_s5_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -151,7 +151,7 @@ val bab74Stage5Part2Exercises = listOf(
         correctAnswer = "Santai / ringan",
         audioToSpeak = "轻松",
         pictureOptions = listOf(
-            PictureOption("u74_s5_p2_opt1_1", "Santai / ringan", "", R.drawable.art_rel_care, true),
+            PictureOption("u74_s5_p2_opt1_1", "Santai / ringan", "", R.drawable.art_action_eat, true),
             PictureOption("u74_s5_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u74_s5_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u74_s5_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -168,7 +168,7 @@ val bab74Stage5Part2Exercises = listOf(
         correctAnswer = "Tidak nyaman / sakit",
         audioToSpeak = "难受",
         pictureOptions = listOf(
-            PictureOption("u74_s5_p2_opt2_1", "Tidak nyaman / sakit", "", R.drawable.art_rel_couple, true),
+            PictureOption("u74_s5_p2_opt2_1", "Tidak nyaman / sakit", "", R.drawable.art_med_headache, true),
             PictureOption("u74_s5_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u74_s5_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u74_s5_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)

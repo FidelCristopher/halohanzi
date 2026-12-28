@@ -34,7 +34,7 @@ val bab130Stage2Part1Exercises = listOf(
         correctAnswer = "lintasan lari",
         audioToSpeak = "跑道",
         pictureOptions = listOf(
-            PictureOption("u130_s2_p1_opt2_1", "lintasan lari", "", R.drawable.art_cal_today, true),
+            PictureOption("u130_s2_p1_opt2_1", "lintasan lari", "", R.drawable.art_sport_running, true),
             PictureOption("u130_s2_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u130_s2_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u130_s2_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -151,7 +151,7 @@ val bab130Stage2Part2Exercises = listOf(
         correctAnswer = "lintasan lari",
         audioToSpeak = "跑道",
         pictureOptions = listOf(
-            PictureOption("u130_s2_p2_opt1_1", "lintasan lari", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u130_s2_p2_opt1_1", "lintasan lari", "", R.drawable.art_sport_running, true),
             PictureOption("u130_s2_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u130_s2_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u130_s2_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)

@@ -17,7 +17,7 @@ val bab77Stage6Part1Exercises = listOf(
         correctAnswer = "Bercanda / bergurau",
         audioToSpeak = "开玩笑",
         pictureOptions = listOf(
-            PictureOption("u77_s6_p1_opt1_1", "Bercanda / bergurau", "", R.drawable.art_gram_future, true),
+            PictureOption("u77_s6_p1_opt1_1", "Bercanda / bergurau", "", R.drawable.art_body_face, true),
             PictureOption("u77_s6_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u77_s6_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u77_s6_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -34,7 +34,7 @@ val bab77Stage6Part1Exercises = listOf(
         correctAnswer = "Mengganggu",
         audioToSpeak = "打扰",
         pictureOptions = listOf(
-            PictureOption("u77_s6_p1_opt2_1", "Mengganggu", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u77_s6_p1_opt2_1", "Mengganggu", "", R.drawable.art_mod_wrong, true),
             PictureOption("u77_s6_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u77_s6_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u77_s6_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -151,7 +151,7 @@ val bab77Stage6Part2Exercises = listOf(
         correctAnswer = "Mengganggu",
         audioToSpeak = "打扰",
         pictureOptions = listOf(
-            PictureOption("u77_s6_p2_opt1_1", "Mengganggu", "", R.drawable.art_log_question, true),
+            PictureOption("u77_s6_p2_opt1_1", "Mengganggu", "", R.drawable.art_mod_wrong, true),
             PictureOption("u77_s6_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u77_s6_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u77_s6_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

@@ -17,7 +17,7 @@ val bab62Stage7Part1Exercises = listOf(
         correctAnswer = "Melintas / lewat",
         audioToSpeak = "路过",
         pictureOptions = listOf(
-            PictureOption("u62_s7_p1_opt1_1", "Melintas / lewat", "", R.drawable.art_med_healthy, true),
+            PictureOption("u62_s7_p1_opt1_1", "Melintas / lewat", "", R.drawable.art_tour_travel, true),
             PictureOption("u62_s7_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u62_s7_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u62_s7_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)

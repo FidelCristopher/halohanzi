@@ -17,7 +17,7 @@ val bab79Stage3Part1Exercises = listOf(
         correctAnswer = "Jumlah / kuantitas",
         audioToSpeak = "数量",
         pictureOptions = listOf(
-            PictureOption("u79_s3_p1_opt1_1", "Jumlah / kuantitas", "", R.drawable.art_edu_school, true),
+            PictureOption("u79_s3_p1_opt1_1", "Jumlah / kuantitas", "", R.drawable.art_digi_internet, true),
             PictureOption("u79_s3_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u79_s3_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u79_s3_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -34,7 +34,7 @@ val bab79Stage3Part1Exercises = listOf(
         correctAnswer = "Dalam batas / di dalam",
         audioToSpeak = "以内",
         pictureOptions = listOf(
-            PictureOption("u79_s3_p1_opt2_1", "Dalam batas / di dalam", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u79_s3_p1_opt2_1", "Dalam batas / di dalam", "", R.drawable.art_pos_in, true),
             PictureOption("u79_s3_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u79_s3_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u79_s3_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -151,7 +151,7 @@ val bab79Stage3Part2Exercises = listOf(
         correctAnswer = "Dalam batas / di dalam",
         audioToSpeak = "以内",
         pictureOptions = listOf(
-            PictureOption("u79_s3_p2_opt1_1", "Dalam batas / di dalam", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u79_s3_p2_opt1_1", "Dalam batas / di dalam", "", R.drawable.art_pos_in, true),
             PictureOption("u79_s3_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u79_s3_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u79_s3_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

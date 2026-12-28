@@ -34,7 +34,7 @@ val bab158Stage3Part1Exercises = listOf(
         correctAnswer = "Mengelompokkan",
         audioToSpeak = "分类",
         pictureOptions = listOf(
-            PictureOption("u158_s3_p1_opt2_1", "Mengelompokkan", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u158_s3_p1_opt2_1", "Mengelompokkan", "", R.drawable.art_time_clock, true),
             PictureOption("u158_s3_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u158_s3_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u158_s3_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -151,7 +151,7 @@ val bab158Stage3Part2Exercises = listOf(
         correctAnswer = "Mengelompokkan",
         audioToSpeak = "分类",
         pictureOptions = listOf(
-            PictureOption("u158_s3_p2_opt1_1", "Mengelompokkan", "", R.drawable.art_etq_bow, true),
+            PictureOption("u158_s3_p2_opt1_1", "Mengelompokkan", "", R.drawable.art_time_clock, true),
             PictureOption("u158_s3_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u158_s3_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u158_s3_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -168,7 +168,7 @@ val bab158Stage3Part2Exercises = listOf(
         correctAnswer = "Menyusun / mengatur",
         audioToSpeak = "排列",
         pictureOptions = listOf(
-            PictureOption("u158_s3_p2_opt2_1", "Menyusun / mengatur", "", R.drawable.art_etq_gift, true),
+            PictureOption("u158_s3_p2_opt2_1", "Menyusun / mengatur", "", R.drawable.art_edu_exam_test, true),
             PictureOption("u158_s3_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u158_s3_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u158_s3_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)

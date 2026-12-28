@@ -168,7 +168,7 @@ val bab68Stage4Part2Exercises = listOf(
         correctAnswer = "Buku petunjuk / manual",
         audioToSpeak = "说明书",
         pictureOptions = listOf(
-            PictureOption("u68_s4_p2_opt2_1", "Buku petunjuk / manual", "", R.drawable.art_etq_bow, true),
+            PictureOption("u68_s4_p2_opt2_1", "Buku petunjuk / manual", "", R.drawable.art_edu_book_chinese, true),
             PictureOption("u68_s4_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u68_s4_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u68_s4_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)

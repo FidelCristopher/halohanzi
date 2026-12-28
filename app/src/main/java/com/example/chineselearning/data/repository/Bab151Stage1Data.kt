@@ -17,7 +17,7 @@ val bab151Stage1Part1Exercises = listOf(
         correctAnswer = "Berkonsentrasi / terpusat",
         audioToSpeak = "集中",
         pictureOptions = listOf(
-            PictureOption("u151_s1_p1_opt1_1", "Berkonsentrasi / terpusat", "", R.drawable.art_etq_bow, true),
+            PictureOption("u151_s1_p1_opt1_1", "Berkonsentrasi / terpusat", "", R.drawable.art_pos_right, true),
             PictureOption("u151_s1_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u151_s1_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u151_s1_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -34,7 +34,7 @@ val bab151Stage1Part1Exercises = listOf(
         correctAnswer = "Tekun / penuh perhatian",
         audioToSpeak = "专心",
         pictureOptions = listOf(
-            PictureOption("u151_s1_p1_opt2_1", "Tekun / penuh perhatian", "", R.drawable.art_etq_gift, true),
+            PictureOption("u151_s1_p1_opt2_1", "Tekun / penuh perhatian", "", R.drawable.art_edu_study, true),
             PictureOption("u151_s1_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u151_s1_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u151_s1_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -151,7 +151,7 @@ val bab151Stage1Part2Exercises = listOf(
         correctAnswer = "Tekun / penuh perhatian",
         audioToSpeak = "专心",
         pictureOptions = listOf(
-            PictureOption("u151_s1_p2_opt1_1", "Tekun / penuh perhatian", "", R.drawable.art_gram_future, true),
+            PictureOption("u151_s1_p2_opt1_1", "Tekun / penuh perhatian", "", R.drawable.art_edu_study, true),
             PictureOption("u151_s1_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u151_s1_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u151_s1_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)

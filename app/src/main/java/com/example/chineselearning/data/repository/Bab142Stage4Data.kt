@@ -17,7 +17,7 @@ val bab142Stage4Part1Exercises = listOf(
         correctAnswer = "fungsi, kegunaan",
         audioToSpeak = "功能",
         pictureOptions = listOf(
-            PictureOption("u142_s4_p1_opt1_1", "fungsi, kegunaan", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u142_s4_p1_opt1_1", "fungsi, kegunaan", "", R.drawable.art_digi_internet, true),
             PictureOption("u142_s4_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u142_s4_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u142_s4_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -34,7 +34,7 @@ val bab142Stage4Part1Exercises = listOf(
         correctAnswer = "tahap, bagian, mata rantai",
         audioToSpeak = "环节",
         pictureOptions = listOf(
-            PictureOption("u142_s4_p1_opt2_1", "tahap, bagian, mata rantai", "", R.drawable.art_gram_future, true),
+            PictureOption("u142_s4_p1_opt2_1", "tahap, bagian, mata rantai", "", R.drawable.art_calendar_clock, true),
             PictureOption("u142_s4_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u142_s4_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u142_s4_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -151,7 +151,7 @@ val bab142Stage4Part2Exercises = listOf(
         correctAnswer = "tahap, bagian, mata rantai",
         audioToSpeak = "环节",
         pictureOptions = listOf(
-            PictureOption("u142_s4_p2_opt1_1", "tahap, bagian, mata rantai", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u142_s4_p2_opt1_1", "tahap, bagian, mata rantai", "", R.drawable.art_calendar_clock, true),
             PictureOption("u142_s4_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u142_s4_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u142_s4_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -168,7 +168,7 @@ val bab142Stage4Part2Exercises = listOf(
         correctAnswer = "cakap, terampil",
         audioToSpeak = "能干",
         pictureOptions = listOf(
-            PictureOption("u142_s4_p2_opt2_1", "cakap, terampil", "", R.drawable.art_log_question, true),
+            PictureOption("u142_s4_p2_opt2_1", "cakap, terampil", "", R.drawable.art_weather_hot, true),
             PictureOption("u142_s4_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u142_s4_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u142_s4_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

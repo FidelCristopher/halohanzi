@@ -17,7 +17,7 @@ val bab134Stage7Part1Exercises = listOf(
         correctAnswer = "menyiram",
         audioToSpeak = "浇",
         pictureOptions = listOf(
-            PictureOption("u134_s7_p1_opt1_1", "menyiram", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u134_s7_p1_opt1_1", "menyiram", "", R.drawable.art_weather_rain, true),
             PictureOption("u134_s7_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u134_s7_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u134_s7_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -34,8 +34,8 @@ val bab134Stage7Part1Exercises = listOf(
         correctAnswer = "menyeduh, membilas",
         audioToSpeak = "冲",
         pictureOptions = listOf(
-            PictureOption("u134_s7_p1_opt2_1", "menyeduh, membilas", "", R.drawable.art_rel_care, true),
-            PictureOption("u134_s7_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u134_s7_p1_opt2_1", "menyeduh, membilas", "", R.drawable.art_food_tea, true),
+            PictureOption("u134_s7_p1_opt2_2", "teh", "", R.drawable.art_food_cake, false),
             PictureOption("u134_s7_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u134_s7_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
         )
@@ -150,7 +150,7 @@ val bab134Stage7Part2Exercises = listOf(
         correctAnswer = "menyeduh, membilas",
         audioToSpeak = "冲",
         pictureOptions = listOf(
-            PictureOption("u134_s7_p2_opt1_1", "menyeduh, membilas", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u134_s7_p2_opt1_1", "menyeduh, membilas", "", R.drawable.art_food_tea, true),
             PictureOption("u134_s7_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u134_s7_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u134_s7_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

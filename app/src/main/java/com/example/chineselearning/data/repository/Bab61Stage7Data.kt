@@ -17,7 +17,7 @@ val bab61Stage7Part1Exercises = listOf(
         correctAnswer = "Periode / edisi",
         audioToSpeak = "期",
         pictureOptions = listOf(
-            PictureOption("u61_s7_p1_opt1_1", "Periode / edisi", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u61_s7_p1_opt1_1", "Periode / edisi", "", R.drawable.art_calendar_clock, true),
             PictureOption("u61_s7_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u61_s7_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u61_s7_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -150,7 +150,7 @@ val bab61Stage7Part2Exercises = listOf(
         correctAnswer = "Akhir semester",
         audioToSpeak = "期末",
         pictureOptions = listOf(
-            PictureOption("u61_s7_p2_opt1_1", "Akhir semester", "", R.drawable.art_rel_couple, true),
+            PictureOption("u61_s7_p2_opt1_1", "Akhir semester", "", R.drawable.art_calendar_clock, true),
             PictureOption("u61_s7_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u61_s7_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u61_s7_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)

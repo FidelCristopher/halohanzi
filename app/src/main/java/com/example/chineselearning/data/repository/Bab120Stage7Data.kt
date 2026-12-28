@@ -168,7 +168,7 @@ val bab120Stage7Part2Exercises = listOf(
         correctAnswer = "Nakal / usil",
         audioToSpeak = "调皮",
         pictureOptions = listOf(
-            PictureOption("u120_s7_p2_opt2_1", "Nakal / usil", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u120_s7_p2_opt2_1", "Nakal / usil", "", R.drawable.art_child_boy, true),
             PictureOption("u120_s7_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u120_s7_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u120_s7_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)

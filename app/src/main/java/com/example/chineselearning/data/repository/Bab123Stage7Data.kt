@@ -34,7 +34,7 @@ val bab123Stage7Part1Exercises = listOf(
         correctAnswer = "Mengandung",
         audioToSpeak = "含",
         pictureOptions = listOf(
-            PictureOption("u123_s7_p1_opt2_1", "Mengandung", "", R.drawable.art_cal_today, true),
+            PictureOption("u123_s7_p1_opt2_1", "Mengandung", "", R.drawable.art_pos_in, true),
             PictureOption("u123_s7_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u123_s7_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u123_s7_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -150,7 +150,7 @@ val bab123Stage7Part2Exercises = listOf(
         correctAnswer = "Mengandung",
         audioToSpeak = "含",
         pictureOptions = listOf(
-            PictureOption("u123_s7_p2_opt1_1", "Mengandung", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u123_s7_p2_opt1_1", "Mengandung", "", R.drawable.art_pos_in, true),
             PictureOption("u123_s7_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u123_s7_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u123_s7_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

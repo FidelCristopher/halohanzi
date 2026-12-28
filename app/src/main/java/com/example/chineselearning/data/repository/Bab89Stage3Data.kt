@@ -17,7 +17,7 @@ val bab89Stage3Part1Exercises = listOf(
         correctAnswer = "Kotak",
         audioToSpeak = "盒子",
         pictureOptions = listOf(
-            PictureOption("u89_s3_p1_opt1_1", "Kotak", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u89_s3_p1_opt1_1", "Kotak", "", R.drawable.art_child_boy, true),
             PictureOption("u89_s3_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u89_s3_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u89_s3_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -34,7 +34,7 @@ val bab89Stage3Part1Exercises = listOf(
         correctAnswer = "Tas / kantong",
         audioToSpeak = "袋子",
         pictureOptions = listOf(
-            PictureOption("u89_s3_p1_opt2_1", "Tas / kantong", "", R.drawable.art_edu_study, true),
+            PictureOption("u89_s3_p1_opt2_1", "Tas / kantong", "", R.drawable.art_child_boy, true),
             PictureOption("u89_s3_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u89_s3_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u89_s3_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -151,7 +151,7 @@ val bab89Stage3Part2Exercises = listOf(
         correctAnswer = "Tas / kantong",
         audioToSpeak = "袋子",
         pictureOptions = listOf(
-            PictureOption("u89_s3_p2_opt1_1", "Tas / kantong", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u89_s3_p2_opt1_1", "Tas / kantong", "", R.drawable.art_child_boy, true),
             PictureOption("u89_s3_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u89_s3_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u89_s3_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)

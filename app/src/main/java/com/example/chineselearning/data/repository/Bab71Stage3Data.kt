@@ -17,7 +17,7 @@ val bab71Stage3Part1Exercises = listOf(
         correctAnswer = "Biaya / pengeluaran",
         audioToSpeak = "费用",
         pictureOptions = listOf(
-            PictureOption("u71_s3_p1_opt1_1", "Biaya / pengeluaran", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u71_s3_p1_opt1_1", "Biaya / pengeluaran", "", R.drawable.art_yuan_currency, true),
             PictureOption("u71_s3_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u71_s3_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u71_s3_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -34,7 +34,7 @@ val bab71Stage3Part1Exercises = listOf(
         correctAnswer = "Memungut biaya",
         audioToSpeak = "收费",
         pictureOptions = listOf(
-            PictureOption("u71_s3_p1_opt2_1", "Memungut biaya", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u71_s3_p1_opt2_1", "Memungut biaya", "", R.drawable.art_yuan_currency, true),
             PictureOption("u71_s3_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u71_s3_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u71_s3_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -151,7 +151,7 @@ val bab71Stage3Part2Exercises = listOf(
         correctAnswer = "Memungut biaya",
         audioToSpeak = "收费",
         pictureOptions = listOf(
-            PictureOption("u71_s3_p2_opt1_1", "Memungut biaya", "", R.drawable.art_cal_today, true),
+            PictureOption("u71_s3_p2_opt1_1", "Memungut biaya", "", R.drawable.art_yuan_currency, true),
             PictureOption("u71_s3_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u71_s3_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u71_s3_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -168,7 +168,7 @@ val bab71Stage3Part2Exercises = listOf(
         correctAnswer = "Gratis",
         audioToSpeak = "免费",
         pictureOptions = listOf(
-            PictureOption("u71_s3_p2_opt2_1", "Gratis", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u71_s3_p2_opt2_1", "Gratis", "", R.drawable.art_yuan_currency, true),
             PictureOption("u71_s3_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u71_s3_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u71_s3_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

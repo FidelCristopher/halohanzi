@@ -34,7 +34,7 @@ val bab117Stage2Part1Exercises = listOf(
         correctAnswer = "Hotpot",
         audioToSpeak = "火锅",
         pictureOptions = listOf(
-            PictureOption("u117_s2_p1_opt2_1", "Hotpot", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u117_s2_p1_opt2_1", "Hotpot", "", R.drawable.art_weather_hot, true),
             PictureOption("u117_s2_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u117_s2_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u117_s2_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -151,7 +151,7 @@ val bab117Stage2Part2Exercises = listOf(
         correctAnswer = "Hotpot",
         audioToSpeak = "火锅",
         pictureOptions = listOf(
-            PictureOption("u117_s2_p2_opt1_1", "Hotpot", "", R.drawable.art_digi_internet, true),
+            PictureOption("u117_s2_p2_opt1_1", "Hotpot", "", R.drawable.art_weather_hot, true),
             PictureOption("u117_s2_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u117_s2_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u117_s2_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

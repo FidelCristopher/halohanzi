@@ -17,7 +17,7 @@ val bab120Stage5Part1Exercises = listOf(
         correctAnswer = "Kuas kaligrafi",
         audioToSpeak = "毛笔",
         pictureOptions = listOf(
-            PictureOption("u120_s5_p1_opt1_1", "Kuas kaligrafi", "", R.drawable.art_gram_future, true),
+            PictureOption("u120_s5_p1_opt1_1", "Kuas kaligrafi", "", R.drawable.art_edu_pen_pencil, true),
             PictureOption("u120_s5_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u120_s5_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u120_s5_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -168,7 +168,7 @@ val bab120Stage5Part2Exercises = listOf(
         correctAnswer = "Sekretaris",
         audioToSpeak = "秘书",
         pictureOptions = listOf(
-            PictureOption("u120_s5_p2_opt2_1", "Sekretaris", "", R.drawable.art_cal_today, true),
+            PictureOption("u120_s5_p2_opt2_1", "Sekretaris", "", R.drawable.art_edu_book_chinese, true),
             PictureOption("u120_s5_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u120_s5_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u120_s5_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)

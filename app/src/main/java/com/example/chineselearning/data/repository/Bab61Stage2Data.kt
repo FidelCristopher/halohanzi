@@ -17,7 +17,7 @@ val bab61Stage2Part1Exercises = listOf(
         correctAnswer = "Fakultas / akademi",
         audioToSpeak = "学院",
         pictureOptions = listOf(
-            PictureOption("u61_s2_p1_opt1_1", "Fakultas / akademi", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u61_s2_p1_opt1_1", "Fakultas / akademi", "", R.drawable.art_edu_school, true),
             PictureOption("u61_s2_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u61_s2_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u61_s2_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -34,7 +34,7 @@ val bab61Stage2Part1Exercises = listOf(
         correctAnswer = "Jurusan / profesional",
         audioToSpeak = "专业",
         pictureOptions = listOf(
-            PictureOption("u61_s2_p1_opt2_1", "Jurusan / profesional", "", R.drawable.art_etq_bow, true),
+            PictureOption("u61_s2_p1_opt2_1", "Jurusan / profesional", "", R.drawable.art_edu_school, true),
             PictureOption("u61_s2_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u61_s2_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u61_s2_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -151,7 +151,7 @@ val bab61Stage2Part2Exercises = listOf(
         correctAnswer = "Jurusan / profesional",
         audioToSpeak = "专业",
         pictureOptions = listOf(
-            PictureOption("u61_s2_p2_opt1_1", "Jurusan / profesional", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u61_s2_p2_opt1_1", "Jurusan / profesional", "", R.drawable.art_edu_school, true),
             PictureOption("u61_s2_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u61_s2_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u61_s2_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -168,7 +168,7 @@ val bab61Stage2Part2Exercises = listOf(
         correctAnswer = "Dekan",
         audioToSpeak = "院长",
         pictureOptions = listOf(
-            PictureOption("u61_s2_p2_opt2_1", "Dekan", "", R.drawable.art_gram_future, true),
+            PictureOption("u61_s2_p2_opt2_1", "Dekan", "", R.drawable.art_edu_school, true),
             PictureOption("u61_s2_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u61_s2_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u61_s2_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)

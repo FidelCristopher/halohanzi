@@ -17,7 +17,7 @@ val bab177Stage3Part1Exercises = listOf(
         correctAnswer = "tren, kecenderungan",
         audioToSpeak = "趋势",
         pictureOptions = listOf(
-            PictureOption("u177_s3_p1_opt1_1", "tren, kecenderungan", "", R.drawable.art_fam_home, true),
+            PictureOption("u177_s3_p1_opt1_1", "tren, kecenderungan", "", R.drawable.art_hobby_painting, true),
             PictureOption("u177_s3_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u177_s3_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u177_s3_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -168,7 +168,7 @@ val bab177Stage3Part2Exercises = listOf(
         correctAnswer = "membaik, berangsur baik",
         audioToSpeak = "好转",
         pictureOptions = listOf(
-            PictureOption("u177_s3_p2_opt2_1", "membaik, berangsur baik", "", R.drawable.art_edu_school, true),
+            PictureOption("u177_s3_p2_opt2_1", "membaik, berangsur baik", "", R.drawable.art_digi_internet, true),
             PictureOption("u177_s3_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u177_s3_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u177_s3_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)

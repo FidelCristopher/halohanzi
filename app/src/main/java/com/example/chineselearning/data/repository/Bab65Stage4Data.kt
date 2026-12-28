@@ -17,7 +17,7 @@ val bab65Stage4Part1Exercises = listOf(
         correctAnswer = "Meragukan / curiga",
         audioToSpeak = "怀疑",
         pictureOptions = listOf(
-            PictureOption("u65_s4_p1_opt1_1", "Meragukan / curiga", "", R.drawable.art_cal_today, true),
+            PictureOption("u65_s4_p1_opt1_1", "Meragukan / curiga", "", R.drawable.art_log_question, true),
             PictureOption("u65_s4_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u65_s4_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u65_s4_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -34,7 +34,7 @@ val bab65Stage4Part1Exercises = listOf(
         correctAnswer = "Sebab / alasan",
         audioToSpeak = "原因",
         pictureOptions = listOf(
-            PictureOption("u65_s4_p1_opt2_1", "Sebab / alasan", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u65_s4_p1_opt2_1", "Sebab / alasan", "", R.drawable.art_pos_front, true),
             PictureOption("u65_s4_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u65_s4_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u65_s4_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -151,7 +151,7 @@ val bab65Stage4Part2Exercises = listOf(
         correctAnswer = "Sebab / alasan",
         audioToSpeak = "原因",
         pictureOptions = listOf(
-            PictureOption("u65_s4_p2_opt1_1", "Sebab / alasan", "", R.drawable.art_rel_care, true),
+            PictureOption("u65_s4_p2_opt1_1", "Sebab / alasan", "", R.drawable.art_pos_front, true),
             PictureOption("u65_s4_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u65_s4_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u65_s4_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -168,7 +168,7 @@ val bab65Stage4Part2Exercises = listOf(
         correctAnswer = "Dalam / mendalam",
         audioToSpeak = "深",
         pictureOptions = listOf(
-            PictureOption("u65_s4_p2_opt2_1", "Dalam / mendalam", "", R.drawable.art_rel_couple, true),
+            PictureOption("u65_s4_p2_opt2_1", "Dalam / mendalam", "", R.drawable.art_pos_in, true),
             PictureOption("u65_s4_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u65_s4_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u65_s4_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)

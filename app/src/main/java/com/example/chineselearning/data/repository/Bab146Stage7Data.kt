@@ -17,7 +17,7 @@ val bab146Stage7Part1Exercises = listOf(
         correctAnswer = "Menghalangi / memblokir",
         audioToSpeak = "挡",
         pictureOptions = listOf(
-            PictureOption("u146_s7_p1_opt1_1", "Menghalangi / memblokir", "", R.drawable.art_edu_study, true),
+            PictureOption("u146_s7_p1_opt1_1", "Menghalangi / memblokir", "", R.drawable.art_mod_wrong, true),
             PictureOption("u146_s7_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u146_s7_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u146_s7_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -34,7 +34,7 @@ val bab146Stage7Part1Exercises = listOf(
         correctAnswer = "Mabuk / terpesona",
         audioToSpeak = "醉",
         pictureOptions = listOf(
-            PictureOption("u146_s7_p1_opt2_1", "Mabuk / terpesona", "", R.drawable.art_edu_school, true),
+            PictureOption("u146_s7_p1_opt2_1", "Mabuk / terpesona", "", R.drawable.art_weather_snow, true),
             PictureOption("u146_s7_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u146_s7_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u146_s7_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -150,7 +150,7 @@ val bab146Stage7Part2Exercises = listOf(
         correctAnswer = "Mabuk / terpesona",
         audioToSpeak = "醉",
         pictureOptions = listOf(
-            PictureOption("u146_s7_p2_opt1_1", "Mabuk / terpesona", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u146_s7_p2_opt1_1", "Mabuk / terpesona", "", R.drawable.art_weather_snow, true),
             PictureOption("u146_s7_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u146_s7_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u146_s7_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

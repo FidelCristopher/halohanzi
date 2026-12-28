@@ -17,7 +17,7 @@ val bab85Stage8Part1Exercises = listOf(
         correctAnswer = "Tengah semester",
         audioToSpeak = "期中",
         pictureOptions = listOf(
-            PictureOption("u85_s8_p1_opt1_1", "Tengah semester", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u85_s8_p1_opt1_1", "Tengah semester", "", R.drawable.art_calendar_clock, true),
             PictureOption("u85_s8_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u85_s8_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u85_s8_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -34,7 +34,7 @@ val bab85Stage8Part1Exercises = listOf(
         correctAnswer = "Usia paruh baya",
         audioToSpeak = "中年",
         pictureOptions = listOf(
-            PictureOption("u85_s8_p1_opt2_1", "Usia paruh baya", "", R.drawable.art_log_question, true),
+            PictureOption("u85_s8_p1_opt2_1", "Usia paruh baya", "", R.drawable.art_cal_week_cycle, true),
             PictureOption("u85_s8_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u85_s8_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u85_s8_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)

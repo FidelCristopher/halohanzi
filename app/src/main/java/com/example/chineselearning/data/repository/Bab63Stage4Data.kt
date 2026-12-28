@@ -17,7 +17,7 @@ val bab63Stage4Part1Exercises = listOf(
         correctAnswer = "Sastrawan / penulis",
         audioToSpeak = "作家",
         pictureOptions = listOf(
-            PictureOption("u63_s4_p1_opt1_1", "Sastrawan / penulis", "", R.drawable.art_digi_camera, true),
+            PictureOption("u63_s4_p1_opt1_1", "Sastrawan / penulis", "", R.drawable.art_edu_book_chinese, true),
             PictureOption("u63_s4_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u63_s4_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u63_s4_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

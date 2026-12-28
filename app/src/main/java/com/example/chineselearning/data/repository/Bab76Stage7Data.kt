@@ -17,7 +17,7 @@ val bab76Stage7Part1Exercises = listOf(
         correctAnswer = "Memanggil absen",
         audioToSpeak = "点名",
         pictureOptions = listOf(
-            PictureOption("u76_s7_p1_opt1_1", "Memanggil absen", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u76_s7_p1_opt1_1", "Memanggil absen", "", R.drawable.art_time_clock, true),
             PictureOption("u76_s7_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u76_s7_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u76_s7_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -34,7 +34,7 @@ val bab76Stage7Part1Exercises = listOf(
         correctAnswer = "Secara khusus",
         audioToSpeak = "专门",
         pictureOptions = listOf(
-            PictureOption("u76_s7_p1_opt2_1", "Secara khusus", "", R.drawable.art_log_question, true),
+            PictureOption("u76_s7_p1_opt2_1", "Secara khusus", "", R.drawable.art_edu_study, true),
             PictureOption("u76_s7_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u76_s7_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u76_s7_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -150,7 +150,7 @@ val bab76Stage7Part2Exercises = listOf(
         correctAnswer = "Secara khusus",
         audioToSpeak = "专门",
         pictureOptions = listOf(
-            PictureOption("u76_s7_p2_opt1_1", "Secara khusus", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u76_s7_p2_opt1_1", "Secara khusus", "", R.drawable.art_edu_study, true),
             PictureOption("u76_s7_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u76_s7_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u76_s7_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

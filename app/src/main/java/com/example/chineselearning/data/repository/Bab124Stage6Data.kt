@@ -17,7 +17,7 @@ val bab124Stage6Part1Exercises = listOf(
         correctAnswer = "Mendalam",
         audioToSpeak = "深刻",
         pictureOptions = listOf(
-            PictureOption("u124_s6_p1_opt1_1", "Mendalam", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u124_s6_p1_opt1_1", "Mendalam", "", R.drawable.art_time_clock, true),
             PictureOption("u124_s6_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u124_s6_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u124_s6_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -168,7 +168,7 @@ val bab124Stage6Part2Exercises = listOf(
         correctAnswer = "Detail / rincian",
         audioToSpeak = "细节",
         pictureOptions = listOf(
-            PictureOption("u124_s6_p2_opt2_1", "Detail / rincian", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u124_s6_p2_opt2_1", "Detail / rincian", "", R.drawable.art_edu_book_chinese, true),
             PictureOption("u124_s6_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u124_s6_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u124_s6_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)

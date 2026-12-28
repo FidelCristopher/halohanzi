@@ -17,7 +17,7 @@ val bab70Stage7Part1Exercises = listOf(
         correctAnswer = "Bus besar",
         audioToSpeak = "大巴",
         pictureOptions = listOf(
-            PictureOption("u70_s7_p1_opt1_1", "Bus besar", "", R.drawable.art_etq_gift, true),
+            PictureOption("u70_s7_p1_opt1_1", "Bus besar", "", R.drawable.art_work_gentleman, true),
             PictureOption("u70_s7_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u70_s7_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u70_s7_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)

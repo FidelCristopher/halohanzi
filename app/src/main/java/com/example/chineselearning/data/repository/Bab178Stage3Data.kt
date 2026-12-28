@@ -17,7 +17,7 @@ val bab178Stage3Part1Exercises = listOf(
         correctAnswer = "seandainya, jika",
         audioToSpeak = "假如",
         pictureOptions = listOf(
-            PictureOption("u178_s3_p1_opt1_1", "seandainya, jika", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u178_s3_p1_opt1_1", "seandainya, jika", "", R.drawable.art_digi_internet, true),
             PictureOption("u178_s3_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u178_s3_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u178_s3_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -34,7 +34,7 @@ val bab178Stage3Part1Exercises = listOf(
         correctAnswer = "hingga kini, sampai sekarang",
         audioToSpeak = "至今",
         pictureOptions = listOf(
-            PictureOption("u178_s3_p1_opt2_1", "hingga kini, sampai sekarang", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u178_s3_p1_opt2_1", "hingga kini, sampai sekarang", "", R.drawable.art_digi_internet, true),
             PictureOption("u178_s3_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u178_s3_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u178_s3_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)

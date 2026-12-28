@@ -17,7 +17,7 @@ val bab93Stage6Part1Exercises = listOf(
         correctAnswer = "Dokter / tabib",
         audioToSpeak = "大夫",
         pictureOptions = listOf(
-            PictureOption("u93_s6_p1_opt1_1", "Dokter / tabib", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u93_s6_p1_opt1_1", "Dokter / tabib", "", R.drawable.art_person_dokter, true),
             PictureOption("u93_s6_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u93_s6_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u93_s6_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -168,7 +168,7 @@ val bab93Stage6Part2Exercises = listOf(
         correctAnswer = "Menjauhi / jauh dari",
         audioToSpeak = "远离",
         pictureOptions = listOf(
-            PictureOption("u93_s6_p2_opt2_1", "Menjauhi / jauh dari", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u93_s6_p2_opt2_1", "Menjauhi / jauh dari", "", R.drawable.art_tour_travel, true),
             PictureOption("u93_s6_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u93_s6_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u93_s6_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)

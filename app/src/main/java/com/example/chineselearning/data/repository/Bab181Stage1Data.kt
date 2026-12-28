@@ -168,7 +168,7 @@ val bab181Stage1Part2Exercises = listOf(
         correctAnswer = "pasti, memastikan",
         audioToSpeak = "确定",
         pictureOptions = listOf(
-            PictureOption("u181_s1_p2_opt2_1", "pasti, memastikan", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u181_s1_p2_opt2_1", "pasti, memastikan", "", R.drawable.art_work_clipboard, true),
             PictureOption("u181_s1_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u181_s1_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u181_s1_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

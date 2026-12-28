@@ -168,7 +168,7 @@ val bab99Stage6Part2Exercises = listOf(
         correctAnswer = "Setiap / berbagai",
         audioToSpeak = "各个",
         pictureOptions = listOf(
-            PictureOption("u99_s6_p2_opt2_1", "Setiap / berbagai", "", R.drawable.art_med_healthy, true),
+            PictureOption("u99_s6_p2_opt2_1", "Setiap / berbagai", "", R.drawable.art_person_single, true),
             PictureOption("u99_s6_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u99_s6_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u99_s6_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)

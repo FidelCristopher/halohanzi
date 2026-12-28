@@ -17,7 +17,7 @@ val bab173Stage7Part1Exercises = listOf(
         correctAnswer = "Penakut",
         audioToSpeak = "胆小",
         pictureOptions = listOf(
-            PictureOption("u173_s7_p1_opt1_1", "Penakut", "", R.drawable.art_digi_internet, true),
+            PictureOption("u173_s7_p1_opt1_1", "Penakut", "", R.drawable.art_edu_pen_pencil, true),
             PictureOption("u173_s7_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u173_s7_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u173_s7_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

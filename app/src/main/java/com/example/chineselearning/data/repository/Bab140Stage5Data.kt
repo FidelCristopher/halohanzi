@@ -168,7 +168,7 @@ val bab140Stage5Part2Exercises = listOf(
         correctAnswer = "negatif, pesimis",
         audioToSpeak = "消极",
         pictureOptions = listOf(
-            PictureOption("u140_s5_p2_opt2_1", "negatif, pesimis", "", R.drawable.art_gram_future, true),
+            PictureOption("u140_s5_p2_opt2_1", "negatif, pesimis", "", R.drawable.art_mod_wrong, true),
             PictureOption("u140_s5_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u140_s5_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u140_s5_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)

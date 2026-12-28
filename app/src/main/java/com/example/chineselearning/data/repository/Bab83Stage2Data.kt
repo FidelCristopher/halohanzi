@@ -17,7 +17,7 @@ val bab83Stage2Part1Exercises = listOf(
         correctAnswer = "Bepergian / berwisata",
         audioToSpeak = "旅行",
         pictureOptions = listOf(
-            PictureOption("u83_s2_p1_opt1_1", "Bepergian / berwisata", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u83_s2_p1_opt1_1", "Bepergian / berwisata", "", R.drawable.art_tour_travel, true),
             PictureOption("u83_s2_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u83_s2_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u83_s2_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -34,7 +34,7 @@ val bab83Stage2Part1Exercises = listOf(
         correctAnswer = "Berlibur",
         audioToSpeak = "度假",
         pictureOptions = listOf(
-            PictureOption("u83_s2_p1_opt2_1", "Berlibur", "", R.drawable.art_log_question, true),
+            PictureOption("u83_s2_p1_opt2_1", "Berlibur", "", R.drawable.art_gram_speedometer, true),
             PictureOption("u83_s2_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u83_s2_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u83_s2_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -151,7 +151,7 @@ val bab83Stage2Part2Exercises = listOf(
         correctAnswer = "Berlibur",
         audioToSpeak = "度假",
         pictureOptions = listOf(
-            PictureOption("u83_s2_p2_opt1_1", "Berlibur", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u83_s2_p2_opt1_1", "Berlibur", "", R.drawable.art_gram_speedometer, true),
             PictureOption("u83_s2_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u83_s2_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u83_s2_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -168,7 +168,7 @@ val bab83Stage2Part2Exercises = listOf(
         correctAnswer = "Pemandu wisata",
         audioToSpeak = "导游",
         pictureOptions = listOf(
-            PictureOption("u83_s2_p2_opt2_1", "Pemandu wisata", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u83_s2_p2_opt2_1", "Pemandu wisata", "", R.drawable.art_tour_travel, true),
             PictureOption("u83_s2_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u83_s2_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u83_s2_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)

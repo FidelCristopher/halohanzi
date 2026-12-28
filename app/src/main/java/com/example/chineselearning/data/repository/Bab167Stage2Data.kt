@@ -17,7 +17,7 @@ val bab167Stage2Part1Exercises = listOf(
         correctAnswer = "Kendaraan",
         audioToSpeak = "车辆",
         pictureOptions = listOf(
-            PictureOption("u167_s2_p1_opt1_1", "Kendaraan", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u167_s2_p1_opt1_1", "Kendaraan", "", R.drawable.art_trans_car, true),
             PictureOption("u167_s2_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u167_s2_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u167_s2_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -34,7 +34,7 @@ val bab167Stage2Part1Exercises = listOf(
         correctAnswer = "Pemilik kendaraan",
         audioToSpeak = "车主",
         pictureOptions = listOf(
-            PictureOption("u167_s2_p1_opt2_1", "Pemilik kendaraan", "", R.drawable.art_rel_care, true),
+            PictureOption("u167_s2_p1_opt2_1", "Pemilik kendaraan", "", R.drawable.art_trans_car, true),
             PictureOption("u167_s2_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u167_s2_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u167_s2_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -151,7 +151,7 @@ val bab167Stage2Part2Exercises = listOf(
         correctAnswer = "Pemilik kendaraan",
         audioToSpeak = "车主",
         pictureOptions = listOf(
-            PictureOption("u167_s2_p2_opt1_1", "Pemilik kendaraan", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u167_s2_p2_opt1_1", "Pemilik kendaraan", "", R.drawable.art_trans_car, true),
             PictureOption("u167_s2_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u167_s2_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u167_s2_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)

@@ -17,7 +17,7 @@ val bab116Stage6Part1Exercises = listOf(
         correctAnswer = "Ruang rawat / bangsal",
         audioToSpeak = "病房",
         pictureOptions = listOf(
-            PictureOption("u116_s6_p1_opt1_1", "Ruang rawat / bangsal", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u116_s6_p1_opt1_1", "Ruang rawat / bangsal", "", R.drawable.art_med_headache, true),
             PictureOption("u116_s6_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u116_s6_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u116_s6_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

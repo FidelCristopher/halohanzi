@@ -17,7 +17,7 @@ val bab155Stage7Part1Exercises = listOf(
         correctAnswer = "Harta berharga / pusaka",
         audioToSpeak = "宝",
         pictureOptions = listOf(
-            PictureOption("u155_s7_p1_opt1_1", "Harta berharga / pusaka", "", R.drawable.art_rel_care, true),
+            PictureOption("u155_s7_p1_opt1_1", "Harta berharga / pusaka", "", R.drawable.art_yuan_currency, true),
             PictureOption("u155_s7_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u155_s7_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u155_s7_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

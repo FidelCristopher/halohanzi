@@ -17,7 +17,7 @@ val bab180Stage4Part1Exercises = listOf(
         correctAnswer = "kata bantu bilangan untuk b.",
         audioToSpeak = "册",
         pictureOptions = listOf(
-            PictureOption("u180_s4_p1_opt1_1", "kata bantu bilangan untuk b.", "", R.drawable.art_rel_care, true),
+            PictureOption("u180_s4_p1_opt1_1", "kata bantu bilangan untuk b.", "", R.drawable.art_body_mouth, true),
             PictureOption("u180_s4_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u180_s4_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u180_s4_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)

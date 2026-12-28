@@ -17,7 +17,7 @@ val bab85Stage7Part1Exercises = listOf(
         correctAnswer = "Aspek / sisi",
         audioToSpeak = "方面",
         pictureOptions = listOf(
-            PictureOption("u85_s7_p1_opt1_1", "Aspek / sisi", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u85_s7_p1_opt1_1", "Aspek / sisi", "", R.drawable.art_food_noodles, true),
             PictureOption("u85_s7_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u85_s7_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u85_s7_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -34,7 +34,7 @@ val bab85Stage7Part1Exercises = listOf(
         correctAnswer = "Dari antaranya",
         audioToSpeak = "从中",
         pictureOptions = listOf(
-            PictureOption("u85_s7_p1_opt2_1", "Dari antaranya", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u85_s7_p1_opt2_1", "Dari antaranya", "", R.drawable.art_pos_right, true),
             PictureOption("u85_s7_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u85_s7_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u85_s7_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -151,7 +151,7 @@ val bab85Stage7Part2Exercises = listOf(
         correctAnswer = "Dari antaranya",
         audioToSpeak = "从中",
         pictureOptions = listOf(
-            PictureOption("u85_s7_p2_opt1_1", "Dari antaranya", "", R.drawable.art_etq_gift, true),
+            PictureOption("u85_s7_p2_opt1_1", "Dari antaranya", "", R.drawable.art_pos_right, true),
             PictureOption("u85_s7_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u85_s7_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u85_s7_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -168,7 +168,7 @@ val bab85Stage7Part2Exercises = listOf(
         correctAnswer = "Sebenarnya / sampai akhir",
         audioToSpeak = "到底",
         pictureOptions = listOf(
-            PictureOption("u85_s7_p2_opt2_1", "Sebenarnya / sampai akhir", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u85_s7_p2_opt2_1", "Sebenarnya / sampai akhir", "", R.drawable.art_pos_in, true),
             PictureOption("u85_s7_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u85_s7_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u85_s7_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

@@ -17,7 +17,7 @@ val bab144Stage3Part1Exercises = listOf(
         correctAnswer = "berat",
         audioToSpeak = "重量",
         pictureOptions = listOf(
-            PictureOption("u144_s3_p1_opt1_1", "berat", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u144_s3_p1_opt1_1", "berat", "", R.drawable.art_gram_compare_scale, true),
             PictureOption("u144_s3_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u144_s3_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u144_s3_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -34,7 +34,7 @@ val bab144Stage3Part1Exercises = listOf(
         correctAnswer = "berat ringan",
         audioToSpeak = "轻重",
         pictureOptions = listOf(
-            PictureOption("u144_s3_p1_opt2_1", "berat ringan", "", R.drawable.art_log_question, true),
+            PictureOption("u144_s3_p1_opt2_1", "berat ringan", "", R.drawable.art_action_eat, true),
             PictureOption("u144_s3_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u144_s3_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u144_s3_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -151,7 +151,7 @@ val bab144Stage3Part2Exercises = listOf(
         correctAnswer = "berat ringan",
         audioToSpeak = "轻重",
         pictureOptions = listOf(
-            PictureOption("u144_s3_p2_opt1_1", "berat ringan", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u144_s3_p2_opt1_1", "berat ringan", "", R.drawable.art_action_eat, true),
             PictureOption("u144_s3_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u144_s3_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u144_s3_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

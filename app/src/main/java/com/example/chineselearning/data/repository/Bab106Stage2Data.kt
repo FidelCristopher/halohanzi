@@ -168,7 +168,7 @@ val bab106Stage2Part2Exercises = listOf(
         correctAnswer = "Ha (suara tawa)",
         audioToSpeak = "哈",
         pictureOptions = listOf(
-            PictureOption("u106_s2_p2_opt2_1", "Ha (suara tawa)", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u106_s2_p2_opt2_1", "Ha (suara tawa)", "", R.drawable.art_body_ear, true),
             PictureOption("u106_s2_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u106_s2_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u106_s2_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)

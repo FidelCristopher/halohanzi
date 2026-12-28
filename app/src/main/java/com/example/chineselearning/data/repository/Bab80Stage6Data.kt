@@ -17,7 +17,7 @@ val bab80Stage6Part1Exercises = listOf(
         correctAnswer = "Tugas pelajaran",
         audioToSpeak = "功课",
         pictureOptions = listOf(
-            PictureOption("u80_s6_p1_opt1_1", "Tugas pelajaran", "", R.drawable.art_edu_school, true),
+            PictureOption("u80_s6_p1_opt1_1", "Tugas pelajaran", "", R.drawable.art_edu_classroom, true),
             PictureOption("u80_s6_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u80_s6_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u80_s6_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -34,7 +34,7 @@ val bab80Stage6Part1Exercises = listOf(
         correctAnswer = "Mengumpulkan / mengakumulasi",
         audioToSpeak = "积累",
         pictureOptions = listOf(
-            PictureOption("u80_s6_p1_opt2_1", "Mengumpulkan / mengakumulasi", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u80_s6_p1_opt2_1", "Mengumpulkan / mengakumulasi", "", R.drawable.art_med_headache, true),
             PictureOption("u80_s6_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u80_s6_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u80_s6_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -151,7 +151,7 @@ val bab80Stage6Part2Exercises = listOf(
         correctAnswer = "Mengumpulkan / mengakumulasi",
         audioToSpeak = "积累",
         pictureOptions = listOf(
-            PictureOption("u80_s6_p2_opt1_1", "Mengumpulkan / mengakumulasi", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u80_s6_p2_opt1_1", "Mengumpulkan / mengakumulasi", "", R.drawable.art_med_headache, true),
             PictureOption("u80_s6_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u80_s6_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u80_s6_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -168,7 +168,7 @@ val bab80Stage6Part2Exercises = listOf(
         correctAnswer = "Disebut / dinamakan",
         audioToSpeak = "叫作",
         pictureOptions = listOf(
-            PictureOption("u80_s6_p2_opt2_1", "Disebut / dinamakan", "", R.drawable.art_digi_internet, true),
+            PictureOption("u80_s6_p2_opt2_1", "Disebut / dinamakan", "", R.drawable.art_action_eat, true),
             PictureOption("u80_s6_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u80_s6_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u80_s6_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

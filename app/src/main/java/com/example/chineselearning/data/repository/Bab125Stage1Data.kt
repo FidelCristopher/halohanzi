@@ -17,7 +17,7 @@ val bab125Stage1Part1Exercises = listOf(
         correctAnswer = "Aman / selamat",
         audioToSpeak = "平安",
         pictureOptions = listOf(
-            PictureOption("u125_s1_p1_opt1_1", "Aman / selamat", "", R.drawable.art_etq_bow, true),
+            PictureOption("u125_s1_p1_opt1_1", "Aman / selamat", "", R.drawable.art_calendar_clock, true),
             PictureOption("u125_s1_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u125_s1_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u125_s1_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -34,7 +34,7 @@ val bab125Stage1Part1Exercises = listOf(
         correctAnswer = "Satpam / penjaga keamanan",
         audioToSpeak = "保安",
         pictureOptions = listOf(
-            PictureOption("u125_s1_p1_opt2_1", "Satpam / penjaga keamanan", "", R.drawable.art_etq_gift, true),
+            PictureOption("u125_s1_p1_opt2_1", "Satpam / penjaga keamanan", "", R.drawable.art_work_clipboard, true),
             PictureOption("u125_s1_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u125_s1_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u125_s1_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -151,7 +151,7 @@ val bab125Stage1Part2Exercises = listOf(
         correctAnswer = "Satpam / penjaga keamanan",
         audioToSpeak = "保安",
         pictureOptions = listOf(
-            PictureOption("u125_s1_p2_opt1_1", "Satpam / penjaga keamanan", "", R.drawable.art_gram_future, true),
+            PictureOption("u125_s1_p2_opt1_1", "Satpam / penjaga keamanan", "", R.drawable.art_work_clipboard, true),
             PictureOption("u125_s1_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u125_s1_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u125_s1_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)

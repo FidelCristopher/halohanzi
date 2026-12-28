@@ -17,7 +17,7 @@ val bab80Stage5Part1Exercises = listOf(
         correctAnswer = "Di bawah",
         audioToSpeak = "底下",
         pictureOptions = listOf(
-            PictureOption("u80_s5_p1_opt1_1", "Di bawah", "", R.drawable.art_rel_couple, true),
+            PictureOption("u80_s5_p1_opt1_1", "Di bawah", "", R.drawable.art_pos_down, true),
             PictureOption("u80_s5_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u80_s5_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u80_s5_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -168,7 +168,7 @@ val bab80Stage5Part2Exercises = listOf(
         correctAnswer = "Lebih tinggi dari",
         audioToSpeak = "高于",
         pictureOptions = listOf(
-            PictureOption("u80_s5_p2_opt2_1", "Lebih tinggi dari", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u80_s5_p2_opt2_1", "Lebih tinggi dari", "", R.drawable.art_body_height, true),
             PictureOption("u80_s5_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u80_s5_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u80_s5_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)

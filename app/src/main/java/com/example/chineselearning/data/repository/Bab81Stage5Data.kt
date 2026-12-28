@@ -17,7 +17,7 @@ val bab81Stage5Part1Exercises = listOf(
         correctAnswer = "Menunda",
         audioToSpeak = "推迟",
         pictureOptions = listOf(
-            PictureOption("u81_s5_p1_opt1_1", "Menunda", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u81_s5_p1_opt1_1", "Menunda", "", R.drawable.art_calendar_clock, true),
             PictureOption("u81_s5_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u81_s5_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u81_s5_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -168,7 +168,7 @@ val bab81Stage5Part2Exercises = listOf(
         correctAnswer = "Tepat waktu / segera",
         audioToSpeak = "及时",
         pictureOptions = listOf(
-            PictureOption("u81_s5_p2_opt2_1", "Tepat waktu / segera", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u81_s5_p2_opt2_1", "Tepat waktu / segera", "", R.drawable.art_time_clock, true),
             PictureOption("u81_s5_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u81_s5_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u81_s5_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

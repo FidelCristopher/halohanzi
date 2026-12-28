@@ -17,7 +17,7 @@ val bab85Stage1Part1Exercises = listOf(
         correctAnswer = "Bagian timur",
         audioToSpeak = "东部",
         pictureOptions = listOf(
-            PictureOption("u85_s1_p1_opt1_1", "Bagian timur", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u85_s1_p1_opt1_1", "Bagian timur", "", R.drawable.art_sport_soccer, true),
             PictureOption("u85_s1_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u85_s1_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u85_s1_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

@@ -17,7 +17,7 @@ val bab73Stage7Part1Exercises = listOf(
         correctAnswer = "Mengangguk",
         audioToSpeak = "点头",
         pictureOptions = listOf(
-            PictureOption("u73_s7_p1_opt1_1", "Mengangguk", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u73_s7_p1_opt1_1", "Mengangguk", "", R.drawable.art_time_clock, true),
             PictureOption("u73_s7_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u73_s7_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u73_s7_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

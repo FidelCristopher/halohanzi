@@ -17,7 +17,7 @@ val bab145Stage5Part1Exercises = listOf(
         correctAnswer = "berwarna-warni",
         audioToSpeak = "彩色",
         pictureOptions = listOf(
-            PictureOption("u145_s5_p1_opt1_1", "berwarna-warni", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u145_s5_p1_opt1_1", "berwarna-warni", "", R.drawable.art_hobby_painting, true),
             PictureOption("u145_s5_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u145_s5_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u145_s5_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -34,7 +34,7 @@ val bab145Stage5Part1Exercises = listOf(
         correctAnswer = "warna, nuansa warna",
         audioToSpeak = "色彩",
         pictureOptions = listOf(
-            PictureOption("u145_s5_p1_opt2_1", "warna, nuansa warna", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u145_s5_p1_opt2_1", "warna, nuansa warna", "", R.drawable.art_hobby_painting, true),
             PictureOption("u145_s5_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u145_s5_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u145_s5_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -151,7 +151,7 @@ val bab145Stage5Part2Exercises = listOf(
         correctAnswer = "warna, nuansa warna",
         audioToSpeak = "色彩",
         pictureOptions = listOf(
-            PictureOption("u145_s5_p2_opt1_1", "warna, nuansa warna", "", R.drawable.art_etq_gift, true),
+            PictureOption("u145_s5_p2_opt1_1", "warna, nuansa warna", "", R.drawable.art_hobby_painting, true),
             PictureOption("u145_s5_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u145_s5_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u145_s5_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -168,7 +168,7 @@ val bab145Stage5Part2Exercises = listOf(
         correctAnswer = "terpesona, gemar sekali",
         audioToSpeak = "迷",
         pictureOptions = listOf(
-            PictureOption("u145_s5_p2_opt2_1", "terpesona, gemar sekali", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u145_s5_p2_opt2_1", "terpesona, gemar sekali", "", R.drawable.art_weather_snow, true),
             PictureOption("u145_s5_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u145_s5_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u145_s5_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)

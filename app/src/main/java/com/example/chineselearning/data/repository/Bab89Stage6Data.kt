@@ -17,7 +17,7 @@ val bab89Stage6Part1Exercises = listOf(
         correctAnswer = "Menyelenggarakan",
         audioToSpeak = "举办",
         pictureOptions = listOf(
-            PictureOption("u89_s6_p1_opt1_1", "Menyelenggarakan", "", R.drawable.art_rel_couple, true),
+            PictureOption("u89_s6_p1_opt1_1", "Menyelenggarakan", "", R.drawable.art_work_office, true),
             PictureOption("u89_s6_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u89_s6_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u89_s6_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -34,7 +34,7 @@ val bab89Stage6Part1Exercises = listOf(
         correctAnswer = "Tenis meja / pingpong",
         audioToSpeak = "乒乓球",
         pictureOptions = listOf(
-            PictureOption("u89_s6_p1_opt2_1", "Tenis meja / pingpong", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u89_s6_p1_opt2_1", "Tenis meja / pingpong", "", R.drawable.art_sport_soccer, true),
             PictureOption("u89_s6_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u89_s6_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u89_s6_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -151,7 +151,7 @@ val bab89Stage6Part2Exercises = listOf(
         correctAnswer = "Tenis meja / pingpong",
         audioToSpeak = "乒乓球",
         pictureOptions = listOf(
-            PictureOption("u89_s6_p2_opt1_1", "Tenis meja / pingpong", "", R.drawable.art_fam_home, true),
+            PictureOption("u89_s6_p2_opt1_1", "Tenis meja / pingpong", "", R.drawable.art_sport_soccer, true),
             PictureOption("u89_s6_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u89_s6_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u89_s6_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -168,7 +168,7 @@ val bab89Stage6Part2Exercises = listOf(
         correctAnswer = "Meneruskan pesan",
         audioToSpeak = "转发",
         pictureOptions = listOf(
-            PictureOption("u89_s6_p2_opt2_1", "Meneruskan pesan", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u89_s6_p2_opt2_1", "Meneruskan pesan", "", R.drawable.art_body_hair, true),
             PictureOption("u89_s6_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u89_s6_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u89_s6_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)

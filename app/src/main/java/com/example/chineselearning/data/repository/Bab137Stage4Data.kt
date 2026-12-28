@@ -17,7 +17,7 @@ val bab137Stage4Part1Exercises = listOf(
         correctAnswer = "sekeliling, sekitar",
         audioToSpeak = "四周",
         pictureOptions = listOf(
-            PictureOption("u137_s4_p1_opt1_1", "sekeliling, sekitar", "", R.drawable.art_gram_future, true),
+            PictureOption("u137_s4_p1_opt1_1", "sekeliling, sekitar", "", R.drawable.art_cal_week_cycle, true),
             PictureOption("u137_s4_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u137_s4_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u137_s4_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -168,8 +168,8 @@ val bab137Stage4Part2Exercises = listOf(
         correctAnswer = "tak terbatas",
         audioToSpeak = "无限",
         pictureOptions = listOf(
-            PictureOption("u137_s4_p2_opt2_1", "tak terbatas", "", R.drawable.art_cal_today, true),
-            PictureOption("u137_s4_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u137_s4_p2_opt2_1", "tak terbatas", "", R.drawable.art_cloth_bag, true),
+            PictureOption("u137_s4_p2_opt2_2", "tas", "", R.drawable.art_food_cake, false),
             PictureOption("u137_s4_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u137_s4_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
         )

@@ -34,7 +34,7 @@ val bab181Stage6Part1Exercises = listOf(
         correctAnswer = "berkala, rutin",
         audioToSpeak = "定期",
         pictureOptions = listOf(
-            PictureOption("u181_s6_p1_opt2_1", "berkala, rutin", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u181_s6_p1_opt2_1", "berkala, rutin", "", R.drawable.art_cal_week_cycle, true),
             PictureOption("u181_s6_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u181_s6_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u181_s6_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -151,7 +151,7 @@ val bab181Stage6Part2Exercises = listOf(
         correctAnswer = "berkala, rutin",
         audioToSpeak = "定期",
         pictureOptions = listOf(
-            PictureOption("u181_s6_p2_opt1_1", "berkala, rutin", "", R.drawable.art_log_question, true),
+            PictureOption("u181_s6_p2_opt1_1", "berkala, rutin", "", R.drawable.art_cal_week_cycle, true),
             PictureOption("u181_s6_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u181_s6_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u181_s6_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)

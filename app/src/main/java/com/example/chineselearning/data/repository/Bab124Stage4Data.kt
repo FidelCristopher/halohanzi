@@ -17,7 +17,7 @@ val bab124Stage4Part1Exercises = listOf(
         correctAnswer = "Tahun itu / masa lalu",
         audioToSpeak = "当年",
         pictureOptions = listOf(
-            PictureOption("u124_s4_p1_opt1_1", "Tahun itu / masa lalu", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u124_s4_p1_opt1_1", "Tahun itu / masa lalu", "", R.drawable.art_cal_week_cycle, true),
             PictureOption("u124_s4_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u124_s4_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u124_s4_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -168,7 +168,7 @@ val bab124Stage4Part2Exercises = listOf(
         correctAnswer = "Momen / selalu",
         audioToSpeak = "时刻",
         pictureOptions = listOf(
-            PictureOption("u124_s4_p2_opt2_1", "Momen / selalu", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u124_s4_p2_opt2_1", "Momen / selalu", "", R.drawable.art_time_clock, true),
             PictureOption("u124_s4_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u124_s4_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u124_s4_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

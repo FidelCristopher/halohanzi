@@ -34,7 +34,7 @@ val bab143Stage5Part1Exercises = listOf(
         correctAnswer = "kesenjangan, jarak",
         audioToSpeak = "差距",
         pictureOptions = listOf(
-            PictureOption("u143_s5_p1_opt2_1", "kesenjangan, jarak", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u143_s5_p1_opt2_1", "kesenjangan, jarak", "", R.drawable.art_gram_compare_scale, true),
             PictureOption("u143_s5_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u143_s5_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u143_s5_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -151,7 +151,7 @@ val bab143Stage5Part2Exercises = listOf(
         correctAnswer = "kesenjangan, jarak",
         audioToSpeak = "差距",
         pictureOptions = listOf(
-            PictureOption("u143_s5_p2_opt1_1", "kesenjangan, jarak", "", R.drawable.art_edu_study, true),
+            PictureOption("u143_s5_p2_opt1_1", "kesenjangan, jarak", "", R.drawable.art_gram_compare_scale, true),
             PictureOption("u143_s5_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u143_s5_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u143_s5_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -168,7 +168,7 @@ val bab143Stage5Part2Exercises = listOf(
         correctAnswer = "jarak jauh",
         audioToSpeak = "长途",
         pictureOptions = listOf(
-            PictureOption("u143_s5_p2_opt2_1", "jarak jauh", "", R.drawable.art_edu_school, true),
+            PictureOption("u143_s5_p2_opt2_1", "jarak jauh", "", R.drawable.art_work_office, true),
             PictureOption("u143_s5_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u143_s5_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u143_s5_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)

@@ -17,7 +17,7 @@ val bab64Stage3Part1Exercises = listOf(
         correctAnswer = "Kemampuan / kapabilitas",
         audioToSpeak = "能力",
         pictureOptions = listOf(
-            PictureOption("u64_s3_p1_opt1_1", "Kemampuan / kapabilitas", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u64_s3_p1_opt1_1", "Kemampuan / kapabilitas", "", R.drawable.art_sport_running, true),
             PictureOption("u64_s3_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u64_s3_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u64_s3_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -151,7 +151,7 @@ val bab64Stage3Part2Exercises = listOf(
         correctAnswer = "Mampu / dapat",
         audioToSpeak = "能够",
         pictureOptions = listOf(
-            PictureOption("u64_s3_p2_opt1_1", "Mampu / dapat", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u64_s3_p2_opt1_1", "Mampu / dapat", "", R.drawable.art_digi_internet, true),
             PictureOption("u64_s3_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u64_s3_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u64_s3_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
