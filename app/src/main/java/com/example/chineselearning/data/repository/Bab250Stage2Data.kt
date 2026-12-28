@@ -20,9 +20,9 @@ val bab250Stage2Part1Exercises = listOf(
         audioToSpeak = "国旗",
         pictureOptions = listOf(
             PictureOption("u250_s2_p1_p1_1", "bendera nasional", "", R.drawable.art_food_rice, true),
-            PictureOption("u250_s2_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u250_s2_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u250_s2_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u250_s2_p1_p1_2", "bandara", "", R.drawable.art_tour_airport, false),
+            PictureOption("u250_s2_p1_p1_3", "hujan", "", R.drawable.art_weather_rain, false),
+            PictureOption("u250_s2_p1_p1_4", "angpao", "", R.drawable.art_cul_hongbao, false)
         )
     ),
     Exercise(
@@ -36,9 +36,9 @@ val bab250Stage2Part1Exercises = listOf(
         audioToSpeak = "国宝",
         pictureOptions = listOf(
             PictureOption("u250_s2_p1_p2_1", "harta nasional", "", R.drawable.art_food_rice, true),
-            PictureOption("u250_s2_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u250_s2_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u250_s2_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u250_s2_p1_p2_2", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u250_s2_p1_p2_3", "salju", "", R.drawable.art_weather_snow, false),
+            PictureOption("u250_s2_p1_p2_4", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
     Exercise(
@@ -158,9 +158,9 @@ val bab250Stage2Part2Exercises = listOf(
         audioToSpeak = "国宝",
         pictureOptions = listOf(
             PictureOption("u250_s2_p2_p1_1", "harta nasional", "", R.drawable.art_food_rice, true),
-            PictureOption("u250_s2_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u250_s2_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u250_s2_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u250_s2_p2_p1_2", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u250_s2_p2_p1_3", "salju", "", R.drawable.art_weather_snow, false),
+            PictureOption("u250_s2_p2_p1_4", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
     Exercise(
@@ -174,9 +174,9 @@ val bab250Stage2Part2Exercises = listOf(
         audioToSpeak = "国情",
         pictureOptions = listOf(
             PictureOption("u250_s2_p2_p2_1", "kondisi nasional", "", R.drawable.art_food_rice, true),
-            PictureOption("u250_s2_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u250_s2_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u250_s2_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u250_s2_p2_p2_2", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u250_s2_p2_p2_3", "cerah", "", R.drawable.art_weather_sunny, false),
+            PictureOption("u250_s2_p2_p2_4", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
     Exercise(

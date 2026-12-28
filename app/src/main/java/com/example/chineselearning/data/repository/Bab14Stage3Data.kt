@@ -20,9 +20,9 @@ val bab14Stage3Part1Exercises = listOf(
         audioToSpeak = "听",
         pictureOptions = listOf(
             PictureOption("u14_s3_p1_p1_1", "mendengarkan", "", R.drawable.art_digi_music_sing, true),
-            PictureOption("u14_s3_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u14_s3_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u14_s3_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u14_s3_p1_p1_2", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u14_s3_p1_p1_3", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u14_s3_p1_p1_4", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),
     Exercise(
@@ -36,9 +36,9 @@ val bab14Stage3Part1Exercises = listOf(
         audioToSpeak = "歌",
         pictureOptions = listOf(
             PictureOption("u14_s3_p1_p2_1", "lagu", "", R.drawable.art_digi_music_sing, true),
-            PictureOption("u14_s3_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u14_s3_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u14_s3_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u14_s3_p1_p2_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u14_s3_p1_p2_3", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u14_s3_p1_p2_4", "buku", "", R.drawable.art_edu_book_chinese, false)
         )
     ),
     Exercise(
@@ -158,9 +158,9 @@ val bab14Stage3Part2Exercises = listOf(
         audioToSpeak = "听",
         pictureOptions = listOf(
             PictureOption("u14_s3_p2_p1_1", "mendengarkan", "", R.drawable.art_digi_music_sing, true),
-            PictureOption("u14_s3_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u14_s3_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u14_s3_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u14_s3_p2_p1_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u14_s3_p2_p1_3", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u14_s3_p2_p1_4", "buku", "", R.drawable.art_edu_book_chinese, false)
         )
     ),
     Exercise(
@@ -174,9 +174,9 @@ val bab14Stage3Part2Exercises = listOf(
         audioToSpeak = "歌",
         pictureOptions = listOf(
             PictureOption("u14_s3_p2_p2_1", "lagu", "", R.drawable.art_digi_music_sing, true),
-            PictureOption("u14_s3_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u14_s3_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u14_s3_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u14_s3_p2_p2_2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u14_s3_p2_p2_3", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u14_s3_p2_p2_4", "pensil", "", R.drawable.art_edu_pen_pencil, false)
         )
     ),
     Exercise(

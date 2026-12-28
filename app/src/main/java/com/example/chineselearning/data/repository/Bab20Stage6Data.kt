@@ -20,9 +20,9 @@ val bab20Stage6Part1Exercises = listOf(
         audioToSpeak = "上面",
         pictureOptions = listOf(
             PictureOption("u20_s6_p1_p1_1", "di atas", "", R.drawable.art_pos_up, true),
-            PictureOption("u20_s6_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u20_s6_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u20_s6_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u20_s6_p1_p1_2", "hotel", "", R.drawable.art_tour_hotel, false),
+            PictureOption("u20_s6_p1_p1_3", "uang", "", R.drawable.art_yuan_currency, false),
+            PictureOption("u20_s6_p1_p1_4", "melukis", "", R.drawable.art_hobby_painting, false)
         )
     ),
     Exercise(
@@ -36,9 +36,9 @@ val bab20Stage6Part1Exercises = listOf(
         audioToSpeak = "下面",
         pictureOptions = listOf(
             PictureOption("u20_s6_p1_p2_1", "di bawah", "", R.drawable.art_pos_down, true),
-            PictureOption("u20_s6_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u20_s6_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u20_s6_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u20_s6_p1_p2_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u20_s6_p1_p2_3", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u20_s6_p1_p2_4", "buku", "", R.drawable.art_edu_book_chinese, false)
         )
     ),
     Exercise(
@@ -158,9 +158,9 @@ val bab20Stage6Part2Exercises = listOf(
         audioToSpeak = "上面",
         pictureOptions = listOf(
             PictureOption("u20_s6_p2_p1_1", "di atas", "", R.drawable.art_pos_up, true),
-            PictureOption("u20_s6_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u20_s6_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u20_s6_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u20_s6_p2_p1_2", "bandara", "", R.drawable.art_tour_airport, false),
+            PictureOption("u20_s6_p2_p1_3", "hujan", "", R.drawable.art_weather_rain, false),
+            PictureOption("u20_s6_p2_p1_4", "angpao", "", R.drawable.art_cul_hongbao, false)
         )
     ),
     Exercise(
@@ -174,9 +174,9 @@ val bab20Stage6Part2Exercises = listOf(
         audioToSpeak = "下面",
         pictureOptions = listOf(
             PictureOption("u20_s6_p2_p2_1", "di bawah", "", R.drawable.art_pos_down, true),
-            PictureOption("u20_s6_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u20_s6_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u20_s6_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u20_s6_p2_p2_2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u20_s6_p2_p2_3", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u20_s6_p2_p2_4", "pensil", "", R.drawable.art_edu_pen_pencil, false)
         )
     ),
     Exercise(

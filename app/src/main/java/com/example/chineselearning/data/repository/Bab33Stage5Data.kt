@@ -19,10 +19,10 @@ val bab33Stage5Part1Exercises = listOf(
         correctAnswer = "jas hujan",
         audioToSpeak = "雨衣",
         pictureOptions = listOf(
-            PictureOption("u33_s5_p1_p1_1", "jas hujan", "", R.drawable.art_weather_rain, true),
-            PictureOption("u33_s5_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u33_s5_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u33_s5_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u33_s5_p1_p1_1", "jas hujan", "", R.drawable.art_cloth_coat, true),
+            PictureOption("u33_s5_p1_p1_2", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u33_s5_p1_p1_3", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u33_s5_p1_p1_4", "burung", "", R.drawable.art_nature_bird, false)
         )
     ),
     Exercise(
@@ -35,10 +35,10 @@ val bab33Stage5Part1Exercises = listOf(
         correctAnswer = "payung",
         audioToSpeak = "伞",
         pictureOptions = listOf(
-            PictureOption("u33_s5_p1_p2_1", "payung", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u33_s5_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u33_s5_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u33_s5_p1_p2_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u33_s5_p1_p2_1", "payung", "", R.drawable.art_cloth_umbrella, true),
+            PictureOption("u33_s5_p1_p2_2", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u33_s5_p1_p2_3", "sepak bola", "", R.drawable.art_sport_soccer, false),
+            PictureOption("u33_s5_p1_p2_4", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
     Exercise(
@@ -157,10 +157,10 @@ val bab33Stage5Part2Exercises = listOf(
         correctAnswer = "payung",
         audioToSpeak = "伞",
         pictureOptions = listOf(
-            PictureOption("u33_s5_p2_p1_1", "payung", "", R.drawable.art_edu_study, true),
-            PictureOption("u33_s5_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u33_s5_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u33_s5_p2_p1_4", "bunga", "", R.drawable.art_nature_flower, false)
+            PictureOption("u33_s5_p2_p1_1", "payung", "", R.drawable.art_cloth_umbrella, true),
+            PictureOption("u33_s5_p2_p1_2", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u33_s5_p2_p1_3", "sepak bola", "", R.drawable.art_sport_soccer, false),
+            PictureOption("u33_s5_p2_p1_4", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
     Exercise(
@@ -173,10 +173,10 @@ val bab33Stage5Part2Exercises = listOf(
         correctAnswer = "warna kuning",
         audioToSpeak = "黄色",
         pictureOptions = listOf(
-            PictureOption("u33_s5_p2_p2_1", "warna kuning", "", R.drawable.art_tour_travel, true),
-            PictureOption("u33_s5_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u33_s5_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u33_s5_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u33_s5_p2_p2_1", "warna kuning", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u33_s5_p2_p2_2", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u33_s5_p2_p2_3", "sepak bola", "", R.drawable.art_sport_soccer, false),
+            PictureOption("u33_s5_p2_p2_4", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
     Exercise(

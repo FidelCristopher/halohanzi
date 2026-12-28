@@ -19,10 +19,10 @@ val bab275Stage3Part1Exercises = listOf(
         correctAnswer = "Kutub Utara",
         audioToSpeak = "北极",
         pictureOptions = listOf(
-            PictureOption("u275_s3_p1_p1_1", "Kutub Utara", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u275_s3_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u275_s3_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u275_s3_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u275_s3_p1_p1_1", "Kutub Utara", "", R.drawable.art_city_village, true),
+            PictureOption("u275_s3_p1_p1_2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u275_s3_p1_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u275_s3_p1_p1_4", "bandara", "", R.drawable.art_tour_airport, false)
         )
     ),
     Exercise(
@@ -35,10 +35,10 @@ val bab275Stage3Part1Exercises = listOf(
         correctAnswer = "Benua Antartika",
         audioToSpeak = "南极洲",
         pictureOptions = listOf(
-            PictureOption("u275_s3_p1_p2_1", "Benua Antartika", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u275_s3_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u275_s3_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u275_s3_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u275_s3_p1_p2_1", "Benua Antartika", "", R.drawable.art_city_village, true),
+            PictureOption("u275_s3_p1_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u275_s3_p1_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u275_s3_p1_p2_4", "dokter", "", R.drawable.art_person_dokter, false)
         )
     ),
     Exercise(
@@ -157,10 +157,10 @@ val bab275Stage3Part2Exercises = listOf(
         correctAnswer = "Benua Antartika",
         audioToSpeak = "南极洲",
         pictureOptions = listOf(
-            PictureOption("u275_s3_p2_p1_1", "Benua Antartika", "", R.drawable.art_edu_study, true),
-            PictureOption("u275_s3_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u275_s3_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u275_s3_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u275_s3_p2_p1_1", "Benua Antartika", "", R.drawable.art_city_village, true),
+            PictureOption("u275_s3_p2_p1_2", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u275_s3_p2_p1_3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u275_s3_p2_p1_4", "dokter", "", R.drawable.art_person_dokter, false)
         )
     ),
     Exercise(
@@ -173,10 +173,10 @@ val bab275Stage3Part2Exercises = listOf(
         correctAnswer = "kedua kutub bumi",
         audioToSpeak = "两极",
         pictureOptions = listOf(
-            PictureOption("u275_s3_p2_p2_1", "kedua kutub bumi", "", R.drawable.art_food_noodles, true),
-            PictureOption("u275_s3_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u275_s3_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u275_s3_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u275_s3_p2_p2_1", "kedua kutub bumi", "", R.drawable.art_city_village, true),
+            PictureOption("u275_s3_p2_p2_2", "sepak bola", "", R.drawable.art_sport_soccer, false),
+            PictureOption("u275_s3_p2_p2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u275_s3_p2_p2_4", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
     Exercise(

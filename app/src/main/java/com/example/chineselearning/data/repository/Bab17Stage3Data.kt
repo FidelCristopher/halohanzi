@@ -19,10 +19,10 @@ val bab17Stage3Part1Exercises = listOf(
         correctAnswer = "anak laki-laki",
         audioToSpeak = "男孩儿",
         pictureOptions = listOf(
-            PictureOption("u17_s3_p1_p1_1", "anak laki-laki", "", R.drawable.art_two_friends, true),
-            PictureOption("u17_s3_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u17_s3_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u17_s3_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u17_s3_p1_p1_1", "anak laki-laki", "", R.drawable.art_child_boy, true),
+            PictureOption("u17_s3_p1_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u17_s3_p1_p1_3", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u17_s3_p1_p1_4", "buku catatan", "", R.drawable.art_edu_notebook, false)
         )
     ),
     Exercise(
@@ -35,10 +35,10 @@ val bab17Stage3Part1Exercises = listOf(
         correctAnswer = "anak perempuan",
         audioToSpeak = "女孩儿",
         pictureOptions = listOf(
-            PictureOption("u17_s3_p1_p2_1", "anak perempuan", "", R.drawable.art_two_friends, true),
-            PictureOption("u17_s3_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u17_s3_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u17_s3_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u17_s3_p1_p2_1", "anak perempuan", "", R.drawable.art_child_girl, true),
+            PictureOption("u17_s3_p1_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u17_s3_p1_p2_3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u17_s3_p1_p2_4", "hadiah", "", R.drawable.art_etq_gift, false)
         )
     ),
     Exercise(
@@ -157,10 +157,10 @@ val bab17Stage3Part2Exercises = listOf(
         correctAnswer = "anak laki-laki",
         audioToSpeak = "男孩儿",
         pictureOptions = listOf(
-            PictureOption("u17_s3_p2_p1_1", "anak laki-laki", "", R.drawable.art_two_friends, true),
-            PictureOption("u17_s3_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u17_s3_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u17_s3_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u17_s3_p2_p1_1", "anak laki-laki", "", R.drawable.art_child_boy, true),
+            PictureOption("u17_s3_p2_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u17_s3_p2_p1_3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u17_s3_p2_p1_4", "hadiah", "", R.drawable.art_etq_gift, false)
         )
     ),
     Exercise(
@@ -173,10 +173,10 @@ val bab17Stage3Part2Exercises = listOf(
         correctAnswer = "anak perempuan",
         audioToSpeak = "女孩儿",
         pictureOptions = listOf(
-            PictureOption("u17_s3_p2_p2_1", "anak perempuan", "", R.drawable.art_two_friends, true),
-            PictureOption("u17_s3_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u17_s3_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u17_s3_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u17_s3_p2_p2_1", "anak perempuan", "", R.drawable.art_child_girl, true),
+            PictureOption("u17_s3_p2_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u17_s3_p2_p2_3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u17_s3_p2_p2_4", "piala", "", R.drawable.art_eval_trophy, false)
         )
     ),
     Exercise(

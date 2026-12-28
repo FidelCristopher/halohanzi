@@ -19,10 +19,10 @@ val bab244Stage5Part1Exercises = listOf(
         correctAnswer = "merusak / rusak",
         audioToSpeak = "损坏",
         pictureOptions = listOf(
-            PictureOption("u244_s5_p1_p1_1", "merusak / rusak", "", R.drawable.art_edu_study, true),
-            PictureOption("u244_s5_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u244_s5_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u244_s5_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u244_s5_p1_p1_1", "merusak / rusak", "", R.drawable.art_mod_wrong, true),
+            PictureOption("u244_s5_p1_p1_2", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u244_s5_p1_p1_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u244_s5_p1_p1_4", "paspor", "", R.drawable.art_tour_passport, false)
         )
     ),
     Exercise(
@@ -35,10 +35,10 @@ val bab244Stage5Part1Exercises = listOf(
         correctAnswer = "cedera / merusak fungsi",
         audioToSpeak = "损伤",
         pictureOptions = listOf(
-            PictureOption("u244_s5_p1_p2_1", "cedera / merusak fungsi", "", R.drawable.art_tour_travel, true),
-            PictureOption("u244_s5_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u244_s5_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u244_s5_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u244_s5_p1_p2_1", "cedera / merusak fungsi", "", R.drawable.art_med_emergency, true),
+            PictureOption("u244_s5_p1_p2_2", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u244_s5_p1_p2_3", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u244_s5_p1_p2_4", "hotel", "", R.drawable.art_tour_hotel, false)
         )
     ),
     Exercise(
@@ -157,10 +157,10 @@ val bab244Stage5Part2Exercises = listOf(
         correctAnswer = "cedera / merusak fungsi",
         audioToSpeak = "损伤",
         pictureOptions = listOf(
-            PictureOption("u244_s5_p2_p1_1", "cedera / merusak fungsi", "", R.drawable.art_two_friends, true),
-            PictureOption("u244_s5_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u244_s5_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u244_s5_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u244_s5_p2_p1_1", "cedera / merusak fungsi", "", R.drawable.art_med_emergency, true),
+            PictureOption("u244_s5_p2_p1_2", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u244_s5_p2_p1_3", "rumah", "", R.drawable.art_fam_home, false),
+            PictureOption("u244_s5_p2_p1_4", "hotel", "", R.drawable.art_tour_hotel, false)
         )
     ),
     Exercise(
@@ -174,9 +174,9 @@ val bab244Stage5Part2Exercises = listOf(
         audioToSpeak = "夸张",
         pictureOptions = listOf(
             PictureOption("u244_s5_p2_p2_1", "berlebihan / lebay", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u244_s5_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u244_s5_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u244_s5_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u244_s5_p2_p2_2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u244_s5_p2_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u244_s5_p2_p2_4", "bandara", "", R.drawable.art_tour_airport, false)
         )
     ),
     Exercise(

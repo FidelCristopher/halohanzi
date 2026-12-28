@@ -20,9 +20,9 @@ val bab256Stage5Part1Exercises = listOf(
         audioToSpeak = "归还",
         pictureOptions = listOf(
             PictureOption("u256_s5_p1_p1_1", "mengembalikan", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u256_s5_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u256_s5_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u256_s5_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u256_s5_p1_p1_2", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u256_s5_p1_p1_3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u256_s5_p1_p1_4", "dokter", "", R.drawable.art_person_dokter, false)
         )
     ),
     Exercise(
@@ -35,10 +35,10 @@ val bab256Stage5Part1Exercises = listOf(
         correctAnswer = "selisih / keluar masuk",
         audioToSpeak = "出入",
         pictureOptions = listOf(
-            PictureOption("u256_s5_p1_p2_1", "selisih / keluar masuk", "", R.drawable.art_pos_out, true),
-            PictureOption("u256_s5_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u256_s5_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u256_s5_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u256_s5_p1_p2_1", "selisih / keluar masuk", "", R.drawable.art_pos_in, true),
+            PictureOption("u256_s5_p1_p2_2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u256_s5_p1_p2_3", "buku catatan", "", R.drawable.art_edu_notebook, false),
+            PictureOption("u256_s5_p1_p2_4", "guru", "", R.drawable.art_person_guru, false)
         )
     ),
     Exercise(
@@ -157,10 +157,10 @@ val bab256Stage5Part2Exercises = listOf(
         correctAnswer = "selisih / keluar masuk",
         audioToSpeak = "出入",
         pictureOptions = listOf(
-            PictureOption("u256_s5_p2_p1_1", "selisih / keluar masuk", "", R.drawable.art_pos_out, true),
-            PictureOption("u256_s5_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u256_s5_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u256_s5_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u256_s5_p2_p1_1", "selisih / keluar masuk", "", R.drawable.art_pos_in, true),
+            PictureOption("u256_s5_p2_p1_2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u256_s5_p2_p1_3", "buku catatan", "", R.drawable.art_edu_notebook, false),
+            PictureOption("u256_s5_p2_p1_4", "guru", "", R.drawable.art_person_guru, false)
         )
     ),
     Exercise(
@@ -173,10 +173,10 @@ val bab256Stage5Part2Exercises = listOf(
         correctAnswer = "tagihan / bon",
         audioToSpeak = "账单",
         pictureOptions = listOf(
-            PictureOption("u256_s5_p2_p2_1", "tagihan / bon", "", R.drawable.art_two_friends, true),
-            PictureOption("u256_s5_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u256_s5_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u256_s5_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u256_s5_p2_p2_1", "tagihan / bon", "", R.drawable.art_pay_cashier, true),
+            PictureOption("u256_s5_p2_p2_2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u256_s5_p2_p2_3", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u256_s5_p2_p2_4", "pilot", "", R.drawable.art_person_pilot, false)
         )
     ),
     Exercise(

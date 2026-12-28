@@ -19,10 +19,10 @@ val bab43Stage5Part1Exercises = listOf(
         correctAnswer = "menerima kiriman",
         audioToSpeak = "收到",
         pictureOptions = listOf(
-            PictureOption("u43_s5_p1_p1_1", "menerima kiriman", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u43_s5_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u43_s5_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u43_s5_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u43_s5_p1_p1_1", "menerima kiriman", "", R.drawable.art_pos_left, true),
+            PictureOption("u43_s5_p1_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u43_s5_p1_p1_3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u43_s5_p1_p1_4", "hadiah", "", R.drawable.art_etq_gift, false)
         )
     ),
     Exercise(
@@ -35,10 +35,10 @@ val bab43Stage5Part1Exercises = listOf(
         correctAnswer = "mendapat sambutan/pujian",
         audioToSpeak = "受到",
         pictureOptions = listOf(
-            PictureOption("u43_s5_p1_p2_1", "mendapat sambutan/pujian", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u43_s5_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u43_s5_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u43_s5_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u43_s5_p1_p2_1", "mendapat sambutan/pujian", "", R.drawable.art_trans_go, true),
+            PictureOption("u43_s5_p1_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u43_s5_p1_p2_3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u43_s5_p1_p2_4", "piala", "", R.drawable.art_eval_trophy, false)
         )
     ),
     Exercise(
@@ -157,10 +157,10 @@ val bab43Stage5Part2Exercises = listOf(
         correctAnswer = "mendapat sambutan/pujian",
         audioToSpeak = "受到",
         pictureOptions = listOf(
-            PictureOption("u43_s5_p2_p1_1", "mendapat sambutan/pujian", "", R.drawable.art_edu_study, true),
-            PictureOption("u43_s5_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u43_s5_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u43_s5_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u43_s5_p2_p1_1", "mendapat sambutan/pujian", "", R.drawable.art_trans_go, true),
+            PictureOption("u43_s5_p2_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u43_s5_p2_p1_3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u43_s5_p2_p1_4", "piala", "", R.drawable.art_eval_trophy, false)
         )
     ),
     Exercise(
@@ -173,10 +173,10 @@ val bab43Stage5Part2Exercises = listOf(
         correctAnswer = "menerima / menanggung",
         audioToSpeak = "受",
         pictureOptions = listOf(
-            PictureOption("u43_s5_p2_p2_1", "menerima / menanggung", "", R.drawable.art_tour_travel, true),
-            PictureOption("u43_s5_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u43_s5_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u43_s5_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u43_s5_p2_p2_1", "menerima / menanggung", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u43_s5_p2_p2_2", "apotek", "", R.drawable.art_med_pharmacy, false),
+            PictureOption("u43_s5_p2_p2_3", "berlari", "", R.drawable.art_sport_running, false),
+            PictureOption("u43_s5_p2_p2_4", "mi", "", R.drawable.art_food_noodles, false)
         )
     ),
     Exercise(

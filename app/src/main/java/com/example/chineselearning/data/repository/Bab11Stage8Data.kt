@@ -19,10 +19,10 @@ val bab11Stage8Part1Exercises = listOf(
         correctAnswer = "bahasa Mandarin (lisan)",
         audioToSpeak = "汉语",
         pictureOptions = listOf(
-            PictureOption("u11_s8_p1_p1_1", "bahasa Mandarin (lisan)", "", R.drawable.art_person_guru, true),
-            PictureOption("u11_s8_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u11_s8_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u11_s8_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u11_s8_p1_p1_1", "bahasa Mandarin (lisan)", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u11_s8_p1_p1_2", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u11_s8_p1_p1_3", "salju", "", R.drawable.art_weather_snow, false),
+            PictureOption("u11_s8_p1_p1_4", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
     Exercise(
@@ -35,10 +35,10 @@ val bab11Stage8Part1Exercises = listOf(
         correctAnswer = "bahasa Mandarin (umum)",
         audioToSpeak = "中文",
         pictureOptions = listOf(
-            PictureOption("u11_s8_p1_p2_1", "bahasa Mandarin (umum)", "", R.drawable.art_person_guru, true),
-            PictureOption("u11_s8_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u11_s8_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u11_s8_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u11_s8_p1_p2_1", "bahasa Mandarin (umum)", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u11_s8_p1_p2_2", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u11_s8_p1_p2_3", "cerah", "", R.drawable.art_weather_sunny, false),
+            PictureOption("u11_s8_p1_p2_4", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
     Exercise(
@@ -157,10 +157,10 @@ val bab11Stage8Part2Exercises = listOf(
         correctAnswer = "bahasa Mandarin (lisan)",
         audioToSpeak = "汉语",
         pictureOptions = listOf(
-            PictureOption("u11_s8_p2_p1_1", "bahasa Mandarin (lisan)", "", R.drawable.art_person_guru, true),
-            PictureOption("u11_s8_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u11_s8_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u11_s8_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u11_s8_p2_p1_1", "bahasa Mandarin (lisan)", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u11_s8_p2_p1_2", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u11_s8_p2_p1_3", "cerah", "", R.drawable.art_weather_sunny, false),
+            PictureOption("u11_s8_p2_p1_4", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
     Exercise(
@@ -173,9 +173,9 @@ val bab11Stage8Part2Exercises = listOf(
         correctAnswer = "bahasa Mandarin (umum)",
         audioToSpeak = "中文",
         pictureOptions = listOf(
-            PictureOption("u11_s8_p2_p2_1", "bahasa Mandarin (umum)", "", R.drawable.art_person_guru, true),
-            PictureOption("u11_s8_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u11_s8_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u11_s8_p2_p2_1", "bahasa Mandarin (umum)", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u11_s8_p2_p2_2", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u11_s8_p2_p2_3", "sepak bola", "", R.drawable.art_sport_soccer, false),
             PictureOption("u11_s8_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),

@@ -19,10 +19,10 @@ val bab251Stage1Part1Exercises = listOf(
         correctAnswer = "warga negara",
         audioToSpeak = "公民",
         pictureOptions = listOf(
-            PictureOption("u251_s1_p1_p1_1", "warga negara", "", R.drawable.art_tour_travel, true),
-            PictureOption("u251_s1_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u251_s1_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u251_s1_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u251_s1_p1_p1_1", "warga negara", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u251_s1_p1_p1_2", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u251_s1_p1_p1_3", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u251_s1_p1_p1_4", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),
     Exercise(
@@ -35,10 +35,10 @@ val bab251Stage1Part1Exercises = listOf(
         correctAnswer = "demokrasi",
         audioToSpeak = "民主",
         pictureOptions = listOf(
-            PictureOption("u251_s1_p1_p2_1", "demokrasi", "", R.drawable.art_two_friends, true),
-            PictureOption("u251_s1_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u251_s1_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u251_s1_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u251_s1_p1_p2_1", "demokrasi", "", R.drawable.art_law_court, true),
+            PictureOption("u251_s1_p1_p2_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u251_s1_p1_p2_3", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u251_s1_p1_p2_4", "buku", "", R.drawable.art_edu_book_chinese, false)
         )
     ),
     Exercise(
@@ -157,10 +157,10 @@ val bab251Stage1Part2Exercises = listOf(
         correctAnswer = "demokrasi",
         audioToSpeak = "民主",
         pictureOptions = listOf(
-            PictureOption("u251_s1_p2_p1_1", "demokrasi", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u251_s1_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u251_s1_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u251_s1_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u251_s1_p2_p1_1", "demokrasi", "", R.drawable.art_law_court, true),
+            PictureOption("u251_s1_p2_p1_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u251_s1_p2_p1_3", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u251_s1_p2_p1_4", "buku", "", R.drawable.art_edu_book_chinese, false)
         )
     ),
     Exercise(
@@ -173,10 +173,10 @@ val bab251Stage1Part2Exercises = listOf(
         correctAnswer = "setara",
         audioToSpeak = "平等",
         pictureOptions = listOf(
-            PictureOption("u251_s1_p2_p2_1", "setara", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u251_s1_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u251_s1_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u251_s1_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u251_s1_p2_p2_1", "setara", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u251_s1_p2_p2_2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u251_s1_p2_p2_3", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u251_s1_p2_p2_4", "pensil", "", R.drawable.art_edu_pen_pencil, false)
         )
     ),
     Exercise(

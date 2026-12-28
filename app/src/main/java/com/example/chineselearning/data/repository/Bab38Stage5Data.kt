@@ -20,9 +20,9 @@ val bab38Stage5Part1Exercises = listOf(
         audioToSpeak = "方便",
         pictureOptions = listOf(
             PictureOption("u38_s5_p1_p1_1", "praktis / mudah", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u38_s5_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u38_s5_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u38_s5_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u38_s5_p1_p1_2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u38_s5_p1_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u38_s5_p1_p1_4", "bandara", "", R.drawable.art_tour_airport, false)
         )
     ),
     Exercise(
@@ -36,9 +36,9 @@ val bab38Stage5Part1Exercises = listOf(
         audioToSpeak = "辆",
         pictureOptions = listOf(
             PictureOption("u38_s5_p1_p2_1", "unit (kendaraan)", "", R.drawable.art_trans_car, true),
-            PictureOption("u38_s5_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u38_s5_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u38_s5_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u38_s5_p1_p2_2", "salju", "", R.drawable.art_weather_snow, false),
+            PictureOption("u38_s5_p1_p2_3", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u38_s5_p1_p2_4", "tomat", "", R.drawable.art_food_tomato, false)
         )
     ),
     Exercise(
@@ -158,9 +158,9 @@ val bab38Stage5Part2Exercises = listOf(
         audioToSpeak = "辆",
         pictureOptions = listOf(
             PictureOption("u38_s5_p2_p1_1", "unit (kendaraan)", "", R.drawable.art_trans_car, true),
-            PictureOption("u38_s5_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u38_s5_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u38_s5_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u38_s5_p2_p1_2", "salju", "", R.drawable.art_weather_snow, false),
+            PictureOption("u38_s5_p2_p1_3", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u38_s5_p2_p1_4", "tomat", "", R.drawable.art_food_tomato, false)
         )
     ),
     Exercise(
@@ -173,10 +173,10 @@ val bab38Stage5Part2Exercises = listOf(
         correctAnswer = "supir / pengemudi",
         audioToSpeak = "司机",
         pictureOptions = listOf(
-            PictureOption("u38_s5_p2_p2_1", "supir / pengemudi", "", R.drawable.art_tour_travel, true),
-            PictureOption("u38_s5_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u38_s5_p2_p2_1", "supir / pengemudi", "", R.drawable.art_trans_car, true),
+            PictureOption("u38_s5_p2_p2_2", "cerah", "", R.drawable.art_weather_sunny, false),
             PictureOption("u38_s5_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u38_s5_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u38_s5_p2_p2_4", "air", "", R.drawable.art_food_water, false)
         )
     ),
     Exercise(

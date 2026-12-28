@@ -20,9 +20,9 @@ val bab14Stage5Part1Exercises = listOf(
         audioToSpeak = "电视",
         pictureOptions = listOf(
             PictureOption("u14_s5_p1_p1_1", "televisi", "", R.drawable.art_digi_camera, true),
-            PictureOption("u14_s5_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u14_s5_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u14_s5_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u14_s5_p1_p1_2", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u14_s5_p1_p1_3", "salju", "", R.drawable.art_weather_snow, false),
+            PictureOption("u14_s5_p1_p1_4", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
     Exercise(
@@ -36,9 +36,9 @@ val bab14Stage5Part1Exercises = listOf(
         audioToSpeak = "电影",
         pictureOptions = listOf(
             PictureOption("u14_s5_p1_p2_1", "film", "", R.drawable.art_digi_camera, true),
-            PictureOption("u14_s5_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u14_s5_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u14_s5_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u14_s5_p1_p2_2", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u14_s5_p1_p2_3", "cerah", "", R.drawable.art_weather_sunny, false),
+            PictureOption("u14_s5_p1_p2_4", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
     Exercise(
@@ -158,9 +158,9 @@ val bab14Stage5Part2Exercises = listOf(
         audioToSpeak = "电视",
         pictureOptions = listOf(
             PictureOption("u14_s5_p2_p1_1", "televisi", "", R.drawable.art_digi_camera, true),
-            PictureOption("u14_s5_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u14_s5_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u14_s5_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u14_s5_p2_p1_2", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u14_s5_p2_p1_3", "cerah", "", R.drawable.art_weather_sunny, false),
+            PictureOption("u14_s5_p2_p1_4", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
     Exercise(
@@ -174,8 +174,8 @@ val bab14Stage5Part2Exercises = listOf(
         audioToSpeak = "电影",
         pictureOptions = listOf(
             PictureOption("u14_s5_p2_p2_1", "film", "", R.drawable.art_digi_camera, true),
-            PictureOption("u14_s5_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u14_s5_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u14_s5_p2_p2_2", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u14_s5_p2_p2_3", "sepak bola", "", R.drawable.art_sport_soccer, false),
             PictureOption("u14_s5_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),

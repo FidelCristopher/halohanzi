@@ -19,10 +19,10 @@ val bab24Stage4Part1Exercises = listOf(
         correctAnswer = "pintu",
         audioToSpeak = "门",
         pictureOptions = listOf(
-            PictureOption("u24_s4_p1_p1_1", "pintu", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u24_s4_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u24_s4_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u24_s4_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u24_s4_p1_p1_1", "pintu", "", R.drawable.art_fam_table, true),
+            PictureOption("u24_s4_p1_p1_2", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u24_s4_p1_p1_3", "salju", "", R.drawable.art_weather_snow, false),
+            PictureOption("u24_s4_p1_p1_4", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
     Exercise(
@@ -35,10 +35,10 @@ val bab24Stage4Part1Exercises = listOf(
         correctAnswer = "depan pintu / gerbang",
         audioToSpeak = "门口",
         pictureOptions = listOf(
-            PictureOption("u24_s4_p1_p2_1", "depan pintu / gerbang", "", R.drawable.art_pos_front, true),
-            PictureOption("u24_s4_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u24_s4_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u24_s4_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u24_s4_p1_p2_1", "depan pintu / gerbang", "", R.drawable.art_fam_table, true),
+            PictureOption("u24_s4_p1_p2_2", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u24_s4_p1_p2_3", "cerah", "", R.drawable.art_weather_sunny, false),
+            PictureOption("u24_s4_p1_p2_4", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
     Exercise(
@@ -157,10 +157,10 @@ val bab24Stage4Part2Exercises = listOf(
         correctAnswer = "pintu",
         audioToSpeak = "门",
         pictureOptions = listOf(
-            PictureOption("u24_s4_p2_p1_1", "pintu", "", R.drawable.art_edu_study, true),
-            PictureOption("u24_s4_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u24_s4_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u24_s4_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u24_s4_p2_p1_1", "pintu", "", R.drawable.art_fam_table, true),
+            PictureOption("u24_s4_p2_p1_2", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u24_s4_p2_p1_3", "cerah", "", R.drawable.art_weather_sunny, false),
+            PictureOption("u24_s4_p2_p1_4", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
     Exercise(
@@ -173,9 +173,9 @@ val bab24Stage4Part2Exercises = listOf(
         correctAnswer = "depan pintu / gerbang",
         audioToSpeak = "门口",
         pictureOptions = listOf(
-            PictureOption("u24_s4_p2_p2_1", "depan pintu / gerbang", "", R.drawable.art_pos_front, true),
-            PictureOption("u24_s4_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u24_s4_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u24_s4_p2_p2_1", "depan pintu / gerbang", "", R.drawable.art_fam_table, true),
+            PictureOption("u24_s4_p2_p2_2", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u24_s4_p2_p2_3", "sepak bola", "", R.drawable.art_sport_soccer, false),
             PictureOption("u24_s4_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),

@@ -19,10 +19,10 @@ val bab49Stage2Part1Exercises = listOf(
         correctAnswer = "musim semi",
         audioToSpeak = "春天",
         pictureOptions = listOf(
-            PictureOption("u49_s2_p1_p1_1", "musim semi", "", R.drawable.art_food_noodles, true),
-            PictureOption("u49_s2_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u49_s2_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u49_s2_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u49_s2_p1_p1_1", "musim semi", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u49_s2_p1_p1_2", "uang", "", R.drawable.art_yuan_currency, false),
+            PictureOption("u49_s2_p1_p1_3", "melukis", "", R.drawable.art_hobby_painting, false),
+            PictureOption("u49_s2_p1_p1_4", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
     Exercise(
@@ -35,10 +35,10 @@ val bab49Stage2Part1Exercises = listOf(
         correctAnswer = "musim panas",
         audioToSpeak = "夏天",
         pictureOptions = listOf(
-            PictureOption("u49_s2_p1_p2_1", "musim panas", "", R.drawable.art_weather_hot, true),
-            PictureOption("u49_s2_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u49_s2_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u49_s2_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u49_s2_p1_p2_1", "musim panas", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u49_s2_p1_p2_2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u49_s2_p1_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u49_s2_p1_p2_4", "bandara", "", R.drawable.art_tour_airport, false)
         )
     ),
     Exercise(
@@ -157,10 +157,10 @@ val bab49Stage2Part2Exercises = listOf(
         correctAnswer = "musim panas",
         audioToSpeak = "夏天",
         pictureOptions = listOf(
-            PictureOption("u49_s2_p2_p1_1", "musim panas", "", R.drawable.art_weather_hot, true),
-            PictureOption("u49_s2_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u49_s2_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u49_s2_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u49_s2_p2_p1_1", "musim panas", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u49_s2_p2_p1_2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u49_s2_p2_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u49_s2_p2_p1_4", "bandara", "", R.drawable.art_tour_airport, false)
         )
     ),
     Exercise(
@@ -173,10 +173,10 @@ val bab49Stage2Part2Exercises = listOf(
         correctAnswer = "musim gugur",
         audioToSpeak = "秋天",
         pictureOptions = listOf(
-            PictureOption("u49_s2_p2_p2_1", "musim gugur", "", R.drawable.art_two_friends, true),
-            PictureOption("u49_s2_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u49_s2_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u49_s2_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u49_s2_p2_p2_1", "musim gugur", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u49_s2_p2_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u49_s2_p2_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u49_s2_p2_p2_4", "dokter", "", R.drawable.art_person_dokter, false)
         )
     ),
     Exercise(

@@ -20,9 +20,9 @@ val bab268Stage4Part1Exercises = listOf(
         audioToSpeak = "局限",
         pictureOptions = listOf(
             PictureOption("u268_s4_p1_p1_1", "keterbatasan / terbatas", "", R.drawable.art_pos_up, true),
-            PictureOption("u268_s4_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u268_s4_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u268_s4_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u268_s4_p1_p1_2", "berenang", "", R.drawable.art_sport_swim, false),
+            PictureOption("u268_s4_p1_p1_3", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u268_s4_p1_p1_4", "mantel", "", R.drawable.art_cloth_coat, false)
         )
     ),
     Exercise(
@@ -36,9 +36,9 @@ val bab268Stage4Part1Exercises = listOf(
         audioToSpeak = "期限",
         pictureOptions = listOf(
             PictureOption("u268_s4_p1_p2_1", "batas waktu / tenggat", "", R.drawable.art_time_clock, true),
-            PictureOption("u268_s4_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u268_s4_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u268_s4_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u268_s4_p1_p2_2", "berlari", "", R.drawable.art_sport_running, false),
+            PictureOption("u268_s4_p1_p2_3", "mi", "", R.drawable.art_food_noodles, false),
+            PictureOption("u268_s4_p1_p2_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
     Exercise(
@@ -158,9 +158,9 @@ val bab268Stage4Part2Exercises = listOf(
         audioToSpeak = "期限",
         pictureOptions = listOf(
             PictureOption("u268_s4_p2_p1_1", "batas waktu / tenggat", "", R.drawable.art_time_clock, true),
-            PictureOption("u268_s4_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u268_s4_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u268_s4_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u268_s4_p2_p1_2", "berlari", "", R.drawable.art_sport_running, false),
+            PictureOption("u268_s4_p2_p1_3", "mi", "", R.drawable.art_food_noodles, false),
+            PictureOption("u268_s4_p2_p1_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
     Exercise(
@@ -174,9 +174,9 @@ val bab268Stage4Part2Exercises = listOf(
         audioToSpeak = "齐全",
         pictureOptions = listOf(
             PictureOption("u268_s4_p2_p2_1", "lengkap serba ada", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u268_s4_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u268_s4_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u268_s4_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u268_s4_p2_p2_2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u268_s4_p2_p2_3", "paspor", "", R.drawable.art_tour_passport, false),
+            PictureOption("u268_s4_p2_p2_4", "apotek", "", R.drawable.art_med_pharmacy, false)
         )
     ),
     Exercise(

@@ -20,9 +20,9 @@ val bab265Stage6Part1Exercises = listOf(
         audioToSpeak = "明明",
         pictureOptions = listOf(
             PictureOption("u265_s6_p1_p1_1", "jelas-jelas / padahal", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u265_s6_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u265_s6_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u265_s6_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u265_s6_p1_p1_2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u265_s6_p1_p1_3", "buku catatan", "", R.drawable.art_edu_notebook, false),
+            PictureOption("u265_s6_p1_p1_4", "guru", "", R.drawable.art_person_guru, false)
         )
     ),
     Exercise(
@@ -35,10 +35,10 @@ val bab265Stage6Part1Exercises = listOf(
         correctAnswer = "bisbol",
         audioToSpeak = "棒球",
         pictureOptions = listOf(
-            PictureOption("u265_s6_p1_p2_1", "bisbol", "", R.drawable.art_edu_study, true),
-            PictureOption("u265_s6_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u265_s6_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u265_s6_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u265_s6_p1_p2_1", "bisbol", "", R.drawable.art_sport_soccer, true),
+            PictureOption("u265_s6_p1_p2_2", "berenang", "", R.drawable.art_sport_swim, false),
+            PictureOption("u265_s6_p1_p2_3", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u265_s6_p1_p2_4", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
     Exercise(
@@ -157,10 +157,10 @@ val bab265Stage6Part2Exercises = listOf(
         correctAnswer = "bisbol",
         audioToSpeak = "棒球",
         pictureOptions = listOf(
-            PictureOption("u265_s6_p2_p1_1", "bisbol", "", R.drawable.art_tour_travel, true),
-            PictureOption("u265_s6_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u265_s6_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u265_s6_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u265_s6_p2_p1_1", "bisbol", "", R.drawable.art_sport_soccer, true),
+            PictureOption("u265_s6_p2_p1_2", "berenang", "", R.drawable.art_sport_swim, false),
+            PictureOption("u265_s6_p2_p1_3", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u265_s6_p2_p1_4", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
     Exercise(
@@ -173,10 +173,10 @@ val bab265Stage6Part2Exercises = listOf(
         correctAnswer = "onde manis / Cap Go Meh",
         audioToSpeak = "元宵",
         pictureOptions = listOf(
-            PictureOption("u265_s6_p2_p2_1", "onde manis / Cap Go Meh", "", R.drawable.art_two_friends, true),
-            PictureOption("u265_s6_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u265_s6_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u265_s6_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u265_s6_p2_p2_1", "onde manis / Cap Go Meh", "", R.drawable.art_food_cake, true),
+            PictureOption("u265_s6_p2_p2_2", "berlari", "", R.drawable.art_sport_running, false),
+            PictureOption("u265_s6_p2_p2_3", "mi", "", R.drawable.art_food_noodles, false),
+            PictureOption("u265_s6_p2_p2_4", "celana", "", R.drawable.art_cloth_pants, false)
         )
     ),
     Exercise(

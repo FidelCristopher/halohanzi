@@ -19,10 +19,10 @@ val bab275Stage4Part1Exercises = listOf(
         correctAnswer = "akhir tahun",
         audioToSpeak = "年终",
         pictureOptions = listOf(
-            PictureOption("u275_s4_p1_p1_1", "akhir tahun", "", R.drawable.art_cal_today, true),
-            PictureOption("u275_s4_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u275_s4_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u275_s4_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u275_s4_p1_p1_1", "akhir tahun", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u275_s4_p1_p1_2", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u275_s4_p1_p1_3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u275_s4_p1_p1_4", "dokter", "", R.drawable.art_person_dokter, false)
         )
     ),
     Exercise(
@@ -35,10 +35,10 @@ val bab275Stage4Part1Exercises = listOf(
         correctAnswer = "tahun-tahun sebelumnya",
         audioToSpeak = "往年",
         pictureOptions = listOf(
-            PictureOption("u275_s4_p1_p2_1", "tahun-tahun sebelumnya", "", R.drawable.art_cal_today, true),
-            PictureOption("u275_s4_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u275_s4_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u275_s4_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u275_s4_p1_p2_1", "tahun-tahun sebelumnya", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u275_s4_p1_p2_2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u275_s4_p1_p2_3", "buku catatan", "", R.drawable.art_edu_notebook, false),
+            PictureOption("u275_s4_p1_p2_4", "guru", "", R.drawable.art_person_guru, false)
         )
     ),
     Exercise(
@@ -157,10 +157,10 @@ val bab275Stage4Part2Exercises = listOf(
         correctAnswer = "tahun-tahun sebelumnya",
         audioToSpeak = "往年",
         pictureOptions = listOf(
-            PictureOption("u275_s4_p2_p1_1", "tahun-tahun sebelumnya", "", R.drawable.art_cal_today, true),
-            PictureOption("u275_s4_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u275_s4_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u275_s4_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u275_s4_p2_p1_1", "tahun-tahun sebelumnya", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u275_s4_p2_p1_2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u275_s4_p2_p1_3", "buku catatan", "", R.drawable.art_edu_notebook, false),
+            PictureOption("u275_s4_p2_p1_4", "guru", "", R.drawable.art_person_guru, false)
         )
     ),
     Exercise(
@@ -173,10 +173,10 @@ val bab275Stage4Part2Exercises = listOf(
         correctAnswer = "akhir bulan (tgl 21-31)",
         audioToSpeak = "下旬",
         pictureOptions = listOf(
-            PictureOption("u275_s4_p2_p2_1", "akhir bulan (tgl 21-31)", "", R.drawable.art_cal_today, true),
-            PictureOption("u275_s4_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u275_s4_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u275_s4_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u275_s4_p2_p2_1", "akhir bulan (tgl 21-31)", "", R.drawable.art_sun_morning, true),
+            PictureOption("u275_s4_p2_p2_2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u275_s4_p2_p2_3", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u275_s4_p2_p2_4", "pilot", "", R.drawable.art_person_pilot, false)
         )
     ),
     Exercise(

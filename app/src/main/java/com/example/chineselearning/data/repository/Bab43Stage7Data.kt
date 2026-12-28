@@ -19,10 +19,10 @@ val bab43Stage7Part1Exercises = listOf(
         correctAnswer = "permainan / game",
         audioToSpeak = "游戏",
         pictureOptions = listOf(
-            PictureOption("u43_s7_p1_p1_1", "permainan / game", "", R.drawable.art_two_friends, true),
-            PictureOption("u43_s7_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u43_s7_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u43_s7_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u43_s7_p1_p1_1", "permainan / game", "", R.drawable.art_sport_soccer, true),
+            PictureOption("u43_s7_p1_p1_2", "polisi", "", R.drawable.art_law_police_station, false),
+            PictureOption("u43_s7_p1_p1_3", "berlari", "", R.drawable.art_sport_running, false),
+            PictureOption("u43_s7_p1_p1_4", "mi", "", R.drawable.art_food_noodles, false)
         )
     ),
     Exercise(
@@ -35,10 +35,10 @@ val bab43Stage7Part1Exercises = listOf(
         correctAnswer = "kebudayaan",
         audioToSpeak = "文化",
         pictureOptions = listOf(
-            PictureOption("u43_s7_p1_p2_1", "kebudayaan", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u43_s7_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u43_s7_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u43_s7_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u43_s7_p1_p2_1", "kebudayaan", "", R.drawable.art_cul_hongbao, true),
+            PictureOption("u43_s7_p1_p2_2", "apotek", "", R.drawable.art_med_pharmacy, false),
+            PictureOption("u43_s7_p1_p2_3", "berlari", "", R.drawable.art_sport_running, false),
+            PictureOption("u43_s7_p1_p2_4", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
     Exercise(
@@ -157,10 +157,10 @@ val bab43Stage7Part2Exercises = listOf(
         correctAnswer = "permainan / game",
         audioToSpeak = "游戏",
         pictureOptions = listOf(
-            PictureOption("u43_s7_p2_p1_1", "permainan / game", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u43_s7_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u43_s7_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u43_s7_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u43_s7_p2_p1_1", "permainan / game", "", R.drawable.art_sport_soccer, true),
+            PictureOption("u43_s7_p2_p1_2", "apotek", "", R.drawable.art_med_pharmacy, false),
+            PictureOption("u43_s7_p2_p1_3", "melukis", "", R.drawable.art_hobby_painting, false),
+            PictureOption("u43_s7_p2_p1_4", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
     Exercise(
@@ -173,10 +173,10 @@ val bab43Stage7Part2Exercises = listOf(
         correctAnswer = "kebudayaan",
         audioToSpeak = "文化",
         pictureOptions = listOf(
-            PictureOption("u43_s7_p2_p2_1", "kebudayaan", "", R.drawable.art_edu_study, true),
-            PictureOption("u43_s7_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u43_s7_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u43_s7_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u43_s7_p2_p2_1", "kebudayaan", "", R.drawable.art_cul_hongbao, true),
+            PictureOption("u43_s7_p2_p2_2", "uang", "", R.drawable.art_yuan_currency, false),
+            PictureOption("u43_s7_p2_p2_3", "melukis", "", R.drawable.art_hobby_painting, false),
+            PictureOption("u43_s7_p2_p2_4", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
     Exercise(

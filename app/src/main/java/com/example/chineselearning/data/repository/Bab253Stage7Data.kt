@@ -19,10 +19,10 @@ val bab253Stage7Part1Exercises = listOf(
         correctAnswer = "menambahkan",
         audioToSpeak = "添",
         pictureOptions = listOf(
-            PictureOption("u253_s7_p1_p1_1", "menambahkan", "", R.drawable.art_two_friends, true),
-            PictureOption("u253_s7_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u253_s7_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u253_s7_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u253_s7_p1_p1_1", "menambahkan", "", R.drawable.art_pos_up, true),
+            PictureOption("u253_s7_p1_p1_2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u253_s7_p1_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u253_s7_p1_p1_4", "bandara", "", R.drawable.art_tour_airport, false)
         )
     ),
     Exercise(
@@ -35,10 +35,10 @@ val bab253Stage7Part1Exercises = listOf(
         correctAnswer = "badan meteorologi",
         audioToSpeak = "气象局",
         pictureOptions = listOf(
-            PictureOption("u253_s7_p1_p2_1", "badan meteorologi", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u253_s7_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u253_s7_p1_p2_1", "badan meteorologi", "", R.drawable.art_nature_bird, true),
+            PictureOption("u253_s7_p1_p2_2", "cerah", "", R.drawable.art_weather_sunny, false),
             PictureOption("u253_s7_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u253_s7_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u253_s7_p1_p2_4", "air", "", R.drawable.art_food_water, false)
         )
     ),
     Exercise(
@@ -157,10 +157,10 @@ val bab253Stage7Part2Exercises = listOf(
         correctAnswer = "menambahkan",
         audioToSpeak = "添",
         pictureOptions = listOf(
-            PictureOption("u253_s7_p2_p1_1", "menambahkan", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u253_s7_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u253_s7_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u253_s7_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u253_s7_p2_p1_1", "menambahkan", "", R.drawable.art_pos_up, true),
+            PictureOption("u253_s7_p2_p1_2", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u253_s7_p2_p1_3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
+            PictureOption("u253_s7_p2_p1_4", "dokter", "", R.drawable.art_person_dokter, false)
         )
     ),
     Exercise(
@@ -173,10 +173,10 @@ val bab253Stage7Part2Exercises = listOf(
         correctAnswer = "badan meteorologi",
         audioToSpeak = "气象局",
         pictureOptions = listOf(
-            PictureOption("u253_s7_p2_p2_1", "badan meteorologi", "", R.drawable.art_edu_study, true),
-            PictureOption("u253_s7_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u253_s7_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u253_s7_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u253_s7_p2_p2_1", "badan meteorologi", "", R.drawable.art_nature_bird, true),
+            PictureOption("u253_s7_p2_p2_2", "sepak bola", "", R.drawable.art_sport_soccer, false),
+            PictureOption("u253_s7_p2_p2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u253_s7_p2_p2_4", "cangkir", "", R.drawable.art_food_cup, false)
         )
     ),
     Exercise(
