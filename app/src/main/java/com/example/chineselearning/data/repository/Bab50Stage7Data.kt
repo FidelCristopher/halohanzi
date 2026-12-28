@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 50 - Stage 7: Akhirnya & Lama Durasi
+ * Kosakata: 终于 (zhōngyú), 久 (jiǔ)
+ */
+
+val bab50Stage7Part1Exercises = listOf(
+    Exercise(
+        id = "u50_s7_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "终于",
+        targetPinyin = "zhōngyú",
+        targetTranslation = "akhirnya",
+        correctAnswer = "akhirnya",
+        audioToSpeak = "终于",
+        pictureOptions = listOf(
+            PictureOption("u50_s7_p1_p1_1", "akhirnya", "", R.drawable.art_tour_travel, true),
+            PictureOption("u50_s7_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u50_s7_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u50_s7_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u50_s7_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "久",
+        targetPinyin = "jiǔ",
+        targetTranslation = "lama (durasi)",
+        correctAnswer = "lama (durasi)",
+        audioToSpeak = "久",
+        pictureOptions = listOf(
+            PictureOption("u50_s7_p1_p2_1", "lama (durasi)", "", R.drawable.art_two_friends, true),
+            PictureOption("u50_s7_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u50_s7_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u50_s7_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u50_s7_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u50_s7_p1_q3_1", "终于", "zhōngyú", "akhirnya"),
+            MatchPairItem("u50_s7_p1_q3_2", "久", "jiǔ", "lama (durasi)"),
+            MatchPairItem("u50_s7_p1_q3_3", "以前", "yǐqián", "dahulu / sebelum"),
+            MatchPairItem("u50_s7_p1_q3_4", "以后", "yǐhòu", "setelah / kelak")
+        )
+    ),
+    Exercise(
+        id = "u50_s7_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "akhirnya",
+        sentenceWithBlank = "终于 (________)",
+        targetHanzi = "终于",
+        targetPinyin = "zhōngyú",
+        correctAnswer = "zhongyu",
+        keyboardKeys = listOf("z", "h", "o", "n", "g", "y", "u", "a", "e", "i", "b", "d"),
+        audioToSpeak = "终于"
+    ),
+    Exercise(
+        id = "u50_s7_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "lama (durasi)",
+        sentenceWithBlank = "久 (________)",
+        targetHanzi = "久",
+        targetPinyin = "jiǔ",
+        correctAnswer = "jiu",
+        keyboardKeys = listOf("j", "i", "u", "a", "e", "o", "b", "d", "g", "h", "l", "m"),
+        audioToSpeak = "久"
+    ),
+    Exercise(
+        id = "u50_s7_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "盼望 已久的 假期 终于 到了",
+        targetPinyin = "Pànwàng yǐjiǔde jiàqī zhōngyú dàole",
+        targetTranslation = "Liburan yang lama dinantikan akhirnya tiba.",
+        options = listOf(
+            "Liburan yang lama dinantikan akhirnya tiba.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Liburan yang lama dinantikan akhirnya tiba.",
+        audioToSpeak = "盼望已久的假期终于到了。"
+    ),
+    Exercise(
+        id = "u50_s7_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这件 事 不用 花太 久",
+        targetPinyin = "Zhèjiàn shì búyòng huātài jiǔ",
+        targetTranslation = "Urusan ini tidak perlu makan waktu terlalu lama.",
+        options = listOf(
+            "Urusan ini tidak perlu makan waktu terlalu lama.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Urusan ini tidak perlu makan waktu terlalu lama.",
+        audioToSpeak = "这件事不用花太久。"
+    ),
+    Exercise(
+        id = "u50_s7_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "盼望 已久的 假期 终于 到了",
+        targetPinyin = "Pànwàng yǐjiǔde jiàqī zhōngyú dàole",
+        targetTranslation = "Liburan yang lama dinantikan akhirnya tiba.",
+        sentenceWithBlank = "Liburan yang lama dinantikan akhirnya tiba. (arti 终于 = ________)",
+        options = listOf("akhirnya", "dahulu", "setelah", "kemudian"),
+        correctAnswer = "akhirnya",
+        audioToSpeak = "盼望已久的假期终于到了。"
+    ),
+    Exercise(
+        id = "u50_s7_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Liburan yang lama dinantikan akhirnya tiba.",
+        targetHanzi = "盼望 已久的 假期 终于 到了",
+        targetPinyin = "Pànwàng yǐjiǔde jiàqī zhōngyú dàole",
+        wordChips = listOf("盼望:Pànwàng", "已久的:yǐjiǔde", "假期:jiàqī", "终于:zhōngyú", "到了:dàole"),
+        correctAnswer = "盼望,已久的,假期,终于,到了",
+        illustrationRes = 0,
+        audioToSpeak = "盼望已久的假期终于到了。"
+    ),
+    Exercise(
+        id = "u50_s7_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Urusan ini tidak perlu makan waktu terlalu lama.",
+        targetHanzi = "这件 事 不用 花太 久",
+        targetPinyin = "Zhèjiàn shì búyòng huātài jiǔ",
+        wordChips = listOf("这件:Zhèjiàn", "事:shì", "不用:búyòng", "花太:huātài", "久:jiǔ"),
+        correctAnswer = "这件,事,不用,花太,久",
+        audioToSpeak = "这件事不用花太久。"
+    )
+)
+
+val bab50Stage7Part2Exercises = listOf(
+    Exercise(
+        id = "u50_s7_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "终于",
+        targetPinyin = "zhōngyú",
+        targetTranslation = "akhirnya",
+        correctAnswer = "akhirnya",
+        audioToSpeak = "终于",
+        pictureOptions = listOf(
+            PictureOption("u50_s7_p2_p1_1", "akhirnya", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u50_s7_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u50_s7_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u50_s7_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u50_s7_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "久",
+        targetPinyin = "jiǔ",
+        targetTranslation = "lama (durasi)",
+        correctAnswer = "lama (durasi)",
+        audioToSpeak = "久",
+        pictureOptions = listOf(
+            PictureOption("u50_s7_p2_p2_1", "lama (durasi)", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u50_s7_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u50_s7_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u50_s7_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u50_s7_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u50_s7_p2_q3_1", "终于", "zhōngyú", "akhirnya"),
+            MatchPairItem("u50_s7_p2_q3_2", "久", "jiǔ", "lama (durasi)"),
+            MatchPairItem("u50_s7_p2_q3_3", "以前", "yǐqián", "dahulu / sebelum"),
+            MatchPairItem("u50_s7_p2_q3_4", "以后", "yǐhòu", "setelah / kelak")
+        )
+    ),
+    Exercise(
+        id = "u50_s7_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "akhirnya",
+        sentenceWithBlank = "终于 (________)",
+        targetHanzi = "终于",
+        targetPinyin = "zhōngyú",
+        correctAnswer = "zhongyu",
+        keyboardKeys = listOf("z", "h", "o", "n", "g", "y", "u", "a", "e", "i", "b", "d"),
+        audioToSpeak = "终于"
+    ),
+    Exercise(
+        id = "u50_s7_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "lama (durasi)",
+        sentenceWithBlank = "久 (________)",
+        targetHanzi = "久",
+        targetPinyin = "jiǔ",
+        correctAnswer = "jiu",
+        keyboardKeys = listOf("j", "i", "u", "a", "e", "o", "b", "d", "g", "h", "l", "m"),
+        audioToSpeak = "久"
+    ),
+    Exercise(
+        id = "u50_s7_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "经过三个 月的努力 练习他 终于顺利 通过了 驾驶考试",
+        targetPinyin = "Jīngguòsāngè yuèdenǔlì liànxítā zhōngyúshùnlì tōngguòle jiàshǐkǎoshì",
+        targetTranslation = "Setelah tiga bulan tekun berlatih, ia akhirnya lulus ujian mengemudi.",
+        options = listOf(
+            "Setelah tiga bulan tekun berlatih, ia akhirnya lulus ujian mengemudi.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Setelah tiga bulan tekun berlatih, ia akhirnya lulus ujian mengemudi.",
+        audioToSpeak = "经过三个月的努力练习他终于顺利通过了驾驶考试。"
+    ),
+    Exercise(
+        id = "u50_s7_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我们已经 认识十多 年了友情 经得起 长久的 考验",
+        targetPinyin = "Wǒmenyǐjīng rènshishíduō niánleyǒuqíng jīngdeqǐ chángjiǔde kǎoyàn",
+        targetTranslation = "Kami sudah saling kenal lebih dari sepuluh tahun, persahabatan kami tahan uji waktu.",
+        options = listOf(
+            "Kami sudah saling kenal lebih dari sepuluh tahun, persahabatan kami tahan uji waktu.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Kami sudah saling kenal lebih dari sepuluh tahun, persahabatan kami tahan uji waktu.",
+        audioToSpeak = "我们已经认识十多年了友情经得起长久的考验。"
+    ),
+    Exercise(
+        id = "u50_s7_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "经过三个 月的努力 练习他 终于顺利 通过了 驾驶考试",
+        targetPinyin = "Jīngguòsāngè yuèdenǔlì liànxítā zhōngyúshùnlì tōngguòle jiàshǐkǎoshì",
+        targetTranslation = "Setelah tiga bulan tekun berlatih, ia akhirnya lulus ujian mengemudi.",
+        sentenceWithBlank = "Setelah tiga bulan tekun berlatih, ia akhirnya lulus ujian mengemudi. (arti 终于 = ________)",
+        options = listOf("akhirnya", "dahulu", "setelah", "kemudian"),
+        correctAnswer = "akhirnya",
+        audioToSpeak = "经过三个月的努力练习他终于顺利通过了驾驶考试。"
+    ),
+    Exercise(
+        id = "u50_s7_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Setelah tiga bulan tekun berlatih, ia akhirnya lulus ujian mengemudi.",
+        targetHanzi = "经过三个 月的努力 练习他 终于顺利 通过了 驾驶考试",
+        targetPinyin = "Jīngguòsāngè yuèdenǔlì liànxítā zhōngyúshùnlì tōngguòle jiàshǐkǎoshì",
+        wordChips = listOf("经过三个:Jīngguòsāngè", "月的努力:yuèdenǔlì", "练习他:liànxítā", "终于顺利:zhōngyúshùnlì", "通过了:tōngguòle", "驾驶考试:jiàshǐkǎoshì"),
+        correctAnswer = "经过三个,月的努力,练习他,终于顺利,通过了,驾驶考试",
+        illustrationRes = 0,
+        audioToSpeak = "经过三个月的努力练习他终于顺利通过了驾驶考试。"
+    ),
+    Exercise(
+        id = "u50_s7_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Kami sudah saling kenal lebih dari sepuluh tahun, persahabatan kami tahan uji waktu.",
+        targetHanzi = "我们已经 认识十多 年了友情 经得起 长久的 考验",
+        targetPinyin = "Wǒmenyǐjīng rènshishíduō niánleyǒuqíng jīngdeqǐ chángjiǔde kǎoyàn",
+        wordChips = listOf("我们已经:Wǒmenyǐjīng", "认识十多:rènshishíduō", "年了友情:niánleyǒuqíng", "经得起:jīngdeqǐ", "长久的:chángjiǔde", "考验:kǎoyàn"),
+        correctAnswer = "我们已经,认识十多,年了友情,经得起,长久的,考验",
+        audioToSpeak = "我们已经认识十多年了友情经得起长久的考验。"
+    )
+)

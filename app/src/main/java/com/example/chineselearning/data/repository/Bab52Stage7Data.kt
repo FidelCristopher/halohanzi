@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 52 - Stage 7: Tidak Boleh & Boleh
+ * Kosakata: 不行 (bùxíng), 行 (xíng)
+ */
+
+val bab52Stage7Part1Exercises = listOf(
+    Exercise(
+        id = "u52_s7_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "不行",
+        targetPinyin = "bùxíng",
+        targetTranslation = "tidak boleh / tak bisa",
+        correctAnswer = "tidak boleh / tak bisa",
+        audioToSpeak = "不行",
+        pictureOptions = listOf(
+            PictureOption("u52_s7_p1_p1_1", "tidak boleh / tak bisa", "", R.drawable.art_edu_study, true),
+            PictureOption("u52_s7_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u52_s7_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u52_s7_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u52_s7_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "行",
+        targetPinyin = "xíng",
+        targetTranslation = "boleh / bisa / oke",
+        correctAnswer = "boleh / bisa / oke",
+        audioToSpeak = "行",
+        pictureOptions = listOf(
+            PictureOption("u52_s7_p1_p2_1", "boleh / bisa / oke", "", R.drawable.art_tour_travel, true),
+            PictureOption("u52_s7_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u52_s7_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u52_s7_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u52_s7_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u52_s7_p1_q3_1", "不行", "bùxíng", "tidak boleh / tak bisa"),
+            MatchPairItem("u52_s7_p1_q3_2", "行", "xíng", "boleh / bisa / oke"),
+            MatchPairItem("u52_s7_p1_q3_3", "把", "bǎ", "partikel disposisi bǎ"),
+            MatchPairItem("u52_s7_p1_q3_4", "被", "bèi", "oleh (penanda pasif)")
+        )
+    ),
+    Exercise(
+        id = "u52_s7_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "tidak boleh / tak bisa",
+        sentenceWithBlank = "不行 (________)",
+        targetHanzi = "不行",
+        targetPinyin = "bùxíng",
+        correctAnswer = "buxing",
+        keyboardKeys = listOf("b", "u", "x", "i", "n", "g", "a", "e", "o", "d", "h", "j"),
+        audioToSpeak = "不行"
+    ),
+    Exercise(
+        id = "u52_s7_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "boleh / bisa / oke",
+        sentenceWithBlank = "行 (________)",
+        targetHanzi = "行",
+        targetPinyin = "xíng",
+        correctAnswer = "xing",
+        keyboardKeys = listOf("x", "i", "n", "g", "a", "e", "o", "u", "b", "d", "h", "j"),
+        audioToSpeak = "行"
+    ),
+    Exercise(
+        id = "u52_s7_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "行就 这么 愉快 决定 了",
+        targetPinyin = "Xíngjiù zhème yúkuài juédìng le",
+        targetTranslation = "Oke, diputuskan dengan gembira begitu ya.",
+        options = listOf(
+            "Oke, diputuskan dengan gembira begitu ya.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Oke, diputuskan dengan gembira begitu ya.",
+        audioToSpeak = "行就这么愉快决定了。"
+    ),
+    Exercise(
+        id = "u52_s7_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "熬夜伤 身体 这样 可 不行",
+        targetPinyin = "Áoyèshāng shēntǐ zhèyàng kě bùxíng",
+        targetTranslation = "Begadang merusak tubuh, begini tidak boleh ya.",
+        options = listOf(
+            "Begadang merusak tubuh, begini tidak boleh ya.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Begadang merusak tubuh, begini tidak boleh ya.",
+        audioToSpeak = "熬夜伤身体这样可不行。"
+    ),
+    Exercise(
+        id = "u52_s7_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "行就 这么 愉快 决定 了",
+        targetPinyin = "Xíngjiù zhème yúkuài juédìng le",
+        targetTranslation = "Oke, diputuskan dengan gembira begitu ya.",
+        sentenceWithBlank = "Oke, diputuskan dengan gembira begitu ya. (arti 不行 = ________)",
+        options = listOf("tidak boleh", "partikel disposisi bǎ", "oleh (penanda pasif)", "berubah menjadi"),
+        correctAnswer = "tidak boleh",
+        audioToSpeak = "行就这么愉快决定了。"
+    ),
+    Exercise(
+        id = "u52_s7_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Oke, diputuskan dengan gembira begitu ya.",
+        targetHanzi = "行就 这么 愉快 决定 了",
+        targetPinyin = "Xíngjiù zhème yúkuài juédìng le",
+        wordChips = listOf("行就:Xíngjiù", "这么:zhème", "愉快:yúkuài", "决定:juédìng", "了:le"),
+        correctAnswer = "行就,这么,愉快,决定,了",
+        illustrationRes = 0,
+        audioToSpeak = "行就这么愉快决定了。"
+    ),
+    Exercise(
+        id = "u52_s7_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Begadang merusak tubuh, begini tidak boleh ya.",
+        targetHanzi = "熬夜伤 身体 这样 可 不行",
+        targetPinyin = "Áoyèshāng shēntǐ zhèyàng kě bùxíng",
+        wordChips = listOf("熬夜伤:Áoyèshāng", "身体:shēntǐ", "这样:zhèyàng", "可:kě", "不行:bùxíng"),
+        correctAnswer = "熬夜伤,身体,这样,可,不行",
+        audioToSpeak = "熬夜伤身体这样可不行。"
+    )
+)
+
+val bab52Stage7Part2Exercises = listOf(
+    Exercise(
+        id = "u52_s7_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "不行",
+        targetPinyin = "bùxíng",
+        targetTranslation = "tidak boleh / tak bisa",
+        correctAnswer = "tidak boleh / tak bisa",
+        audioToSpeak = "不行",
+        pictureOptions = listOf(
+            PictureOption("u52_s7_p2_p1_1", "tidak boleh / tak bisa", "", R.drawable.art_two_friends, true),
+            PictureOption("u52_s7_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u52_s7_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u52_s7_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u52_s7_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "行",
+        targetPinyin = "xíng",
+        targetTranslation = "boleh / bisa / oke",
+        correctAnswer = "boleh / bisa / oke",
+        audioToSpeak = "行",
+        pictureOptions = listOf(
+            PictureOption("u52_s7_p2_p2_1", "boleh / bisa / oke", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u52_s7_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u52_s7_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u52_s7_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u52_s7_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u52_s7_p2_q3_1", "不行", "bùxíng", "tidak boleh / tak bisa"),
+            MatchPairItem("u52_s7_p2_q3_2", "行", "xíng", "boleh / bisa / oke"),
+            MatchPairItem("u52_s7_p2_q3_3", "把", "bǎ", "partikel disposisi bǎ"),
+            MatchPairItem("u52_s7_p2_q3_4", "被", "bèi", "oleh (penanda pasif)")
+        )
+    ),
+    Exercise(
+        id = "u52_s7_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "tidak boleh / tak bisa",
+        sentenceWithBlank = "不行 (________)",
+        targetHanzi = "不行",
+        targetPinyin = "bùxíng",
+        correctAnswer = "buxing",
+        keyboardKeys = listOf("b", "u", "x", "i", "n", "g", "a", "e", "o", "d", "h", "j"),
+        audioToSpeak = "不行"
+    ),
+    Exercise(
+        id = "u52_s7_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "boleh / bisa / oke",
+        sentenceWithBlank = "行 (________)",
+        targetHanzi = "行",
+        targetPinyin = "xíng",
+        correctAnswer = "xing",
+        keyboardKeys = listOf("x", "i", "n", "g", "a", "e", "o", "u", "b", "d", "h", "j"),
+        audioToSpeak = "行"
+    ),
+    Exercise(
+        id = "u52_s7_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "光有好 想法还 不行必须 付诸实际 行动才能 见效",
+        targetPinyin = "Guāngyǒuhǎo xiǎngfǎhái bùxíngbìxū fùzhūshíjì xíngdòngcáinéng jiànxiào",
+        targetTranslation = "Hanya punya ide bagus saja tidak cukup, harus dijalankan nyata baru terlihat hasilnya.",
+        options = listOf(
+            "Hanya punya ide bagus saja tidak cukup, harus dijalankan nyata baru terlihat hasilnya.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Hanya punya ide bagus saja tidak cukup, harus dijalankan nyata baru terlihat hasilnya.",
+        audioToSpeak = "光有好想法还不行必须付诸实际行动才能见效。"
+    ),
+    Exercise(
+        id = "u52_s7_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "明天上午 十点在 咖啡馆 见面聊 方案你看 行不行",
+        targetPinyin = "Míngtiānshàngwǔ shídiǎnzài kāfēiguǎn jiànmiànliáo fāngànnǐkàn xíngbùxíng",
+        targetTranslation = "Besok pagi jam sepuluh bertemu di kafe membahas rencana, menurutmu oke tidak?",
+        options = listOf(
+            "Besok pagi jam sepuluh bertemu di kafe membahas rencana, menurutmu oke tidak?",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Besok pagi jam sepuluh bertemu di kafe membahas rencana, menurutmu oke tidak?",
+        audioToSpeak = "明天上午十点在咖啡馆见面聊方案你看行不行。"
+    ),
+    Exercise(
+        id = "u52_s7_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "光有好 想法还 不行必须 付诸实际 行动才能 见效",
+        targetPinyin = "Guāngyǒuhǎo xiǎngfǎhái bùxíngbìxū fùzhūshíjì xíngdòngcáinéng jiànxiào",
+        targetTranslation = "Hanya punya ide bagus saja tidak cukup, harus dijalankan nyata baru terlihat hasilnya.",
+        sentenceWithBlank = "Hanya punya ide bagus saja tidak cukup, harus dijalankan nyata baru terlihat hasilnya. (arti 不行 = ________)",
+        options = listOf("tidak boleh", "partikel disposisi bǎ", "oleh (penanda pasif)", "berubah menjadi"),
+        correctAnswer = "tidak boleh",
+        audioToSpeak = "光有好想法还不行必须付诸实际行动才能见效。"
+    ),
+    Exercise(
+        id = "u52_s7_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Hanya punya ide bagus saja tidak cukup, harus dijalankan nyata baru terlihat hasilnya.",
+        targetHanzi = "光有好 想法还 不行必须 付诸实际 行动才能 见效",
+        targetPinyin = "Guāngyǒuhǎo xiǎngfǎhái bùxíngbìxū fùzhūshíjì xíngdòngcáinéng jiànxiào",
+        wordChips = listOf("光有好:Guāngyǒuhǎo", "想法还:xiǎngfǎhái", "不行必须:bùxíngbìxū", "付诸实际:fùzhūshíjì", "行动才能:xíngdòngcáinéng", "见效:jiànxiào"),
+        correctAnswer = "光有好,想法还,不行必须,付诸实际,行动才能,见效",
+        illustrationRes = 0,
+        audioToSpeak = "光有好想法还不行必须付诸实际行动才能见效。"
+    ),
+    Exercise(
+        id = "u52_s7_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Besok pagi jam sepuluh bertemu di kafe membahas rencana, menurutmu oke tidak?",
+        targetHanzi = "明天上午 十点在 咖啡馆 见面聊 方案你看 行不行",
+        targetPinyin = "Míngtiānshàngwǔ shídiǎnzài kāfēiguǎn jiànmiànliáo fāngànnǐkàn xíngbùxíng",
+        wordChips = listOf("明天上午:Míngtiānshàngwǔ", "十点在:shídiǎnzài", "咖啡馆:kāfēiguǎn", "见面聊:jiànmiànliáo", "方案你看:fāngànnǐkàn", "行不行:xíngbùxíng"),
+        correctAnswer = "明天上午,十点在,咖啡馆,见面聊,方案你看,行不行",
+        audioToSpeak = "明天上午十点在咖啡馆见面聊方案你看行不行。"
+    )
+)

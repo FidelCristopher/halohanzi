@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 51 - Stage 6: Tiba-tiba, Bersedia & Sulit
+ * Kosakata: 突然 (tūrán), 愿意 (yuànyì), 难 (nán)
+ */
+
+val bab51Stage6Part1Exercises = listOf(
+    Exercise(
+        id = "u51_s6_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "突然",
+        targetPinyin = "tūrán",
+        targetTranslation = "tiba-tiba",
+        correctAnswer = "tiba-tiba",
+        audioToSpeak = "突然",
+        pictureOptions = listOf(
+            PictureOption("u51_s6_p1_p1_1", "tiba-tiba", "", R.drawable.art_tour_travel, true),
+            PictureOption("u51_s6_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u51_s6_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u51_s6_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u51_s6_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "愿意",
+        targetPinyin = "yuànyì",
+        targetTranslation = "bersedia / rela",
+        correctAnswer = "bersedia / rela",
+        audioToSpeak = "愿意",
+        pictureOptions = listOf(
+            PictureOption("u51_s6_p1_p2_1", "bersedia / rela", "", R.drawable.art_two_friends, true),
+            PictureOption("u51_s6_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u51_s6_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u51_s6_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u51_s6_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u51_s6_p1_q3_1", "突然", "tūrán", "tiba-tiba"),
+            MatchPairItem("u51_s6_p1_q3_2", "愿意", "yuànyì", "bersedia / rela"),
+            MatchPairItem("u51_s6_p1_q3_3", "开心", "kāixīn", "gembira / bahagia"),
+            MatchPairItem("u51_s6_p1_q3_4", "难过", "nánguò", "sedih / duka")
+        )
+    ),
+    Exercise(
+        id = "u51_s6_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "tiba-tiba",
+        sentenceWithBlank = "突然 (________)",
+        targetHanzi = "突然",
+        targetPinyin = "tūrán",
+        correctAnswer = "turan",
+        keyboardKeys = listOf("t", "u", "r", "a", "n", "e", "i", "o", "b", "d", "g", "h"),
+        audioToSpeak = "突然"
+    ),
+    Exercise(
+        id = "u51_s6_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "bersedia / rela",
+        sentenceWithBlank = "愿意 (________)",
+        targetHanzi = "愿意",
+        targetPinyin = "yuànyì",
+        correctAnswer = "yuanyi",
+        keyboardKeys = listOf("y", "u", "a", "n", "i", "e", "o", "b", "d", "g", "h", "j"),
+        audioToSpeak = "愿意"
+    ),
+    Exercise(
+        id = "u51_s6_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "外面 突然 下起 了 大雨",
+        targetPinyin = "Wàimiàn tūrán xiàqǐ le dàyǔ",
+        targetTranslation = "Di luar tiba-tiba turun hujan deras.",
+        options = listOf(
+            "Di luar tiba-tiba turun hujan deras.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Di luar tiba-tiba turun hujan deras.",
+        audioToSpeak = "外面突然下起了大雨。"
+    ),
+    Exercise(
+        id = "u51_s6_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我很 愿意 帮你 这个 忙",
+        targetPinyin = "Wǒhěn yuànyì bāngnǐ zhègè máng",
+        targetTranslation = "Saya sangat bersedia membantumu dalam hal ini.",
+        options = listOf(
+            "Saya sangat bersedia membantumu dalam hal ini.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saya sangat bersedia membantumu dalam hal ini.",
+        audioToSpeak = "我很愿意帮你这个忙。"
+    ),
+    Exercise(
+        id = "u51_s6_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "外面 突然 下起 了 大雨",
+        targetPinyin = "Wàimiàn tūrán xiàqǐ le dàyǔ",
+        targetTranslation = "Di luar tiba-tiba turun hujan deras.",
+        sentenceWithBlank = "Di luar tiba-tiba turun hujan deras. (arti 突然 = ________)",
+        options = listOf("tiba-tiba", "gembira", "sedih", "marah"),
+        correctAnswer = "tiba-tiba",
+        audioToSpeak = "外面突然下起了大雨。"
+    ),
+    Exercise(
+        id = "u51_s6_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Di luar tiba-tiba turun hujan deras.",
+        targetHanzi = "外面 突然 下起 了 大雨",
+        targetPinyin = "Wàimiàn tūrán xiàqǐ le dàyǔ",
+        wordChips = listOf("外面:Wàimiàn", "突然:tūrán", "下起:xiàqǐ", "了:le", "大雨:dàyǔ"),
+        correctAnswer = "外面,突然,下起,了,大雨",
+        illustrationRes = 0,
+        audioToSpeak = "外面突然下起了大雨。"
+    ),
+    Exercise(
+        id = "u51_s6_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Saya sangat bersedia membantumu dalam hal ini.",
+        targetHanzi = "我很 愿意 帮你 这个 忙",
+        targetPinyin = "Wǒhěn yuànyì bāngnǐ zhègè máng",
+        wordChips = listOf("我很:Wǒhěn", "愿意:yuànyì", "帮你:bāngnǐ", "这个:zhègè", "忙:máng"),
+        correctAnswer = "我很,愿意,帮你,这个,忙",
+        audioToSpeak = "我很愿意帮你这个忙。"
+    )
+)
+
+val bab51Stage6Part2Exercises = listOf(
+    Exercise(
+        id = "u51_s6_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "愿意",
+        targetPinyin = "yuànyì",
+        targetTranslation = "bersedia / rela",
+        correctAnswer = "bersedia / rela",
+        audioToSpeak = "愿意",
+        pictureOptions = listOf(
+            PictureOption("u51_s6_p2_p1_1", "bersedia / rela", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u51_s6_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u51_s6_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u51_s6_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u51_s6_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "难",
+        targetPinyin = "nán",
+        targetTranslation = "sulit / sukar",
+        correctAnswer = "sulit / sukar",
+        audioToSpeak = "难",
+        pictureOptions = listOf(
+            PictureOption("u51_s6_p2_p2_1", "sulit / sukar", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u51_s6_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u51_s6_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u51_s6_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u51_s6_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u51_s6_p2_q3_1", "愿意", "yuànyì", "bersedia / rela"),
+            MatchPairItem("u51_s6_p2_q3_2", "难", "nán", "sulit / sukar"),
+            MatchPairItem("u51_s6_p2_q3_3", "开心", "kāixīn", "gembira / bahagia"),
+            MatchPairItem("u51_s6_p2_q3_4", "难过", "nánguò", "sedih / duka")
+        )
+    ),
+    Exercise(
+        id = "u51_s6_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "bersedia / rela",
+        sentenceWithBlank = "愿意 (________)",
+        targetHanzi = "愿意",
+        targetPinyin = "yuànyì",
+        correctAnswer = "yuanyi",
+        keyboardKeys = listOf("y", "u", "a", "n", "i", "e", "o", "b", "d", "g", "h", "j"),
+        audioToSpeak = "愿意"
+    ),
+    Exercise(
+        id = "u51_s6_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "sulit / sukar",
+        sentenceWithBlank = "难 (________)",
+        targetHanzi = "难",
+        targetPinyin = "nán",
+        correctAnswer = "nan",
+        keyboardKeys = listOf("n", "a", "e", "i", "o", "u", "b", "d", "g", "h", "j", "l"),
+        audioToSpeak = "难"
+    ),
+    Exercise(
+        id = "u51_s6_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这门课程 刚开始 学有点 难但掌握 规律后就 顺手多了",
+        targetPinyin = "Zhèménkèchéng gāngkāishǐ xuéyǒudiǎn nándànzhǎngwò guīlǜhòujiù shùnshǒuduōle",
+        targetTranslation = "Mata kuliah ini awalnya agak sulit, namun setelah paham polanya jadi jauh lebih lancar.",
+        options = listOf(
+            "Mata kuliah ini awalnya agak sulit, namun setelah paham polanya jadi jauh lebih lancar.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Mata kuliah ini awalnya agak sulit, namun setelah paham polanya jadi jauh lebih lancar.",
+        audioToSpeak = "这门课程刚开始学有点难但掌握规律后就顺手多了。"
+    ),
+    Exercise(
+        id = "u51_s6_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "无论遇到 什么 困难他 总是乐于 助人愿意 伸出援手",
+        targetPinyin = "Wúlùnyùdào shénme kùnnantā zǒngshìlèyú zhùrényuànyì shēnchūyuánshǒu",
+        targetTranslation = "Kesulitan apa pun yang ada, ia selalu senang menolong dan bersedia mengulurkan tangan.",
+        options = listOf(
+            "Kesulitan apa pun yang ada, ia selalu senang menolong dan bersedia mengulurkan tangan.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Kesulitan apa pun yang ada, ia selalu senang menolong dan bersedia mengulurkan tangan.",
+        audioToSpeak = "无论遇到什么困难他总是乐于助人愿意伸出援手。"
+    ),
+    Exercise(
+        id = "u51_s6_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "这门课程 刚开始 学有点 难但掌握 规律后就 顺手多了",
+        targetPinyin = "Zhèménkèchéng gāngkāishǐ xuéyǒudiǎn nándànzhǎngwò guīlǜhòujiù shùnshǒuduōle",
+        targetTranslation = "Mata kuliah ini awalnya agak sulit, namun setelah paham polanya jadi jauh lebih lancar.",
+        sentenceWithBlank = "Mata kuliah ini awalnya agak sulit, namun setelah paham polanya jadi jauh lebih lancar. (arti 愿意 = ________)",
+        options = listOf("bersedia", "gembira", "sedih", "marah"),
+        correctAnswer = "bersedia",
+        audioToSpeak = "这门课程刚开始学有点难但掌握规律后就顺手多了。"
+    ),
+    Exercise(
+        id = "u51_s6_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Mata kuliah ini awalnya agak sulit, namun setelah paham polanya jadi jauh lebih lancar.",
+        targetHanzi = "这门课程 刚开始 学有点 难但掌握 规律后就 顺手多了",
+        targetPinyin = "Zhèménkèchéng gāngkāishǐ xuéyǒudiǎn nándànzhǎngwò guīlǜhòujiù shùnshǒuduōle",
+        wordChips = listOf("这门课程:Zhèménkèchéng", "刚开始:gāngkāishǐ", "学有点:xuéyǒudiǎn", "难但掌握:nándànzhǎngwò", "规律后就:guīlǜhòujiù", "顺手多了:shùnshǒuduōle"),
+        correctAnswer = "这门课程,刚开始,学有点,难但掌握,规律后就,顺手多了",
+        illustrationRes = 0,
+        audioToSpeak = "这门课程刚开始学有点难但掌握规律后就顺手多了。"
+    ),
+    Exercise(
+        id = "u51_s6_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Kesulitan apa pun yang ada, ia selalu senang menolong dan bersedia mengulurkan tangan.",
+        targetHanzi = "无论遇到 什么 困难他 总是乐于 助人愿意 伸出援手",
+        targetPinyin = "Wúlùnyùdào shénme kùnnantā zǒngshìlèyú zhùrényuànyì shēnchūyuánshǒu",
+        wordChips = listOf("无论遇到:Wúlùnyùdào", "什么:shénme", "困难他:kùnnantā", "总是乐于:zǒngshìlèyú", "助人愿意:zhùrényuànyì", "伸出援手:shēnchūyuánshǒu"),
+        correctAnswer = "无论遇到,什么,困难他,总是乐于,助人愿意,伸出援手",
+        audioToSpeak = "无论遇到什么困难他总是乐于助人愿意伸出援手。"
+    )
+)
