@@ -1,0 +1,275 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.Exercise
+import com.example.chineselearning.data.model.ExerciseType
+import com.example.chineselearning.data.model.MatchPairItem
+import com.example.chineselearning.data.model.PictureOption
+
+val bab224Stage4Part1Exercises = listOf(
+    Exercise(
+        id = "u224_s4_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "重建",
+        targetPinyin = "chóngjiàn",
+        targetTranslation = "membangun kembali",
+        correctAnswer = "membangun kembali",
+        audioToSpeak = "重建",
+        pictureOptions = listOf(
+            PictureOption("u224_s4_p1_opt1_1", "membangun kembali", "", R.drawable.art_digi_internet, true),
+            PictureOption("u224_s4_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u224_s4_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u224_s4_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
+        )
+    ),
+
+    Exercise(
+        id = "u224_s4_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "灾",
+        targetPinyin = "zāi",
+        targetTranslation = "bencana / musibah",
+        correctAnswer = "bencana / musibah",
+        audioToSpeak = "灾",
+        pictureOptions = listOf(
+            PictureOption("u224_s4_p1_opt2_1", "bencana / musibah", "", R.drawable.art_digi_camera, true),
+            PictureOption("u224_s4_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u224_s4_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u224_s4_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
+    ),
+
+    Exercise(
+        id = "u224_s4_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u224_s4_p1_m3_1", "重建", "chóngjiàn", "membangun kembali"),
+            MatchPairItem("u224_s4_p1_m3_2", "灾", "zāi", "bencana / musibah"),
+            MatchPairItem("u224_s4_p1_m3_3", "害", "hài", "merugikan")
+        )
+    ),
+
+    Exercise(
+        id = "u224_s4_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "membangun kembali",
+        sentenceWithBlank = "重建 (________)",
+        targetHanzi = "重建",
+        targetPinyin = "chóngjiàn",
+        correctAnswer = "chongjian",
+        keyboardKeys = listOf("c", "h", "o", "n", "g", "j", "i", "a", "e", "u", "s", "t"),
+        audioToSpeak = "重建"
+    ),
+
+    Exercise(
+        id = "u224_s4_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "bencana / musibah",
+        sentenceWithBlank = "灾 (________)",
+        targetHanzi = "灾",
+        targetPinyin = "zāi",
+        correctAnswer = "zai",
+        keyboardKeys = listOf("z", "a", "i", "e", "o", "u", "n", "g", "h", "s", "t", "l"),
+        audioToSpeak = "灾"
+    ),
+
+    Exercise(
+        id = "u224_s4_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "在 大家 的 帮助 下 家园 很快 开始 了 重建",
+        targetPinyin = "Zài dàjiā de bāngzhù xià jiāyuán hěnkuài kāishǐ le chóngjiàn",
+        targetTranslation = "Dengan bantuan semua orang pembangunan kembali kampung segera dimulai.",
+        correctAnswer = "Dengan bantuan semua orang pembangunan kembali kampung segera dimulai.",
+        audioToSpeak = "在大家的帮助下家园很快开始了重建",
+        options = listOf(
+            "Dengan bantuan semua orang pembangunan kembali kampung segera dimulai.",
+            "Seluruh negeri segera menggelar aksi tanggap darurat bencana.",
+            "Pemerintah menampung semua warga terdampak bencana dengan baik.",
+            "Terima kasih kepada tim penyelamat pemberani yang berjuang siang malam."
+        )
+    ),
+
+    Exercise(
+        id = "u224_s4_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "多 植树造林 可以 有效 防风 防 灾",
+        targetPinyin = "Duō zhíshùzàolín kěyǐ yǒuxiào fángfēng fáng zāi",
+        targetTranslation = "Banyak menanam pohon efektif menahan angin dan mencegah bencana.",
+        correctAnswer = "Banyak menanam pohon efektif menahan angin dan mencegah bencana.",
+        illustrationRes = 0,
+        audioToSpeak = "多植树造林可以有效防风防灾",
+        options = listOf(
+            "Banyak menanam pohon efektif menahan angin dan mencegah bencana.",
+            "Merokok merugikan kesehatan diri sendiri dan keluarga.",
+            "Setelah hujan badai udara luar biasa segar dan sejuk.",
+            "Film ini sudah selesai syuting, sedang tahap penyuntingan akhir."
+        )
+    ),
+
+    Exercise(
+        id = "u224_s4_p1_q8",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Dengan bantuan semua orang pembangunan kembali kampung segera dimulai.",
+        targetHanzi = "在 大家 的 帮助 下 家园 很快 开始 了 重建",
+        targetPinyin = "Zài dàjiā de bāngzhù xià jiāyuán hěnkuài kāishǐ le chóngjiàn",
+        wordChips = listOf("在:Zài", "大家:dàjiā", "的:de", "帮助:bāngzhù", "下:xià", "家园:jiāyuán", "很快:hěnkuài", "开始:kāishǐ", "了:le", "重建:chóngjiàn"),
+        correctAnswer = "在,大家,的,帮助,下,家园,很快,开始,了,重建",
+        illustrationRes = 0,
+        audioToSpeak = "在大家的帮助下家园很快开始了重建"
+    ),
+
+    Exercise(
+        id = "u224_s4_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Susun kalimat berikut",
+        targetTranslation = "Banyak menanam pohon efektif menahan angin dan mencegah bencana.",
+        targetHanzi = "多 植树造林 可以 有效 防风 防 灾",
+        targetPinyin = "Duō zhíshùzàolín kěyǐ yǒuxiào fángfēng fáng zāi",
+        wordChips = listOf("多:Duō", "植树造林:zhíshùzàolín", "可以:kěyǐ", "有效:yǒuxiào", "防风:fángfēng", "防:fáng", "灾:zāi"),
+        correctAnswer = "多,植树造林,可以,有效,防风,防,灾",
+        audioToSpeak = "多植树造林可以有效防风防灾"
+    )
+)
+
+val bab224Stage4Part2Exercises = listOf(
+    Exercise(
+        id = "u224_s4_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "灾",
+        targetPinyin = "zāi",
+        targetTranslation = "bencana / musibah",
+        correctAnswer = "bencana / musibah",
+        audioToSpeak = "灾",
+        pictureOptions = listOf(
+            PictureOption("u224_s4_p2_opt1_1", "bencana / musibah", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u224_s4_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u224_s4_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u224_s4_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
+
+    Exercise(
+        id = "u224_s4_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "害",
+        targetPinyin = "hài",
+        targetTranslation = "merugikan",
+        correctAnswer = "merugikan",
+        audioToSpeak = "害",
+        pictureOptions = listOf(
+            PictureOption("u224_s4_p2_opt2_1", "merugikan", "", R.drawable.art_etq_bow, true),
+            PictureOption("u224_s4_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u224_s4_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u224_s4_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
+
+    Exercise(
+        id = "u224_s4_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u224_s4_p2_m3_1", "重建", "chóngjiàn", "membangun kembali"),
+            MatchPairItem("u224_s4_p2_m3_2", "灾", "zāi", "bencana / musibah"),
+            MatchPairItem("u224_s4_p2_m3_3", "害", "hài", "merugikan")
+        )
+    ),
+
+    Exercise(
+        id = "u224_s4_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "bencana / musibah",
+        sentenceWithBlank = "灾 (________)",
+        targetHanzi = "灾",
+        targetPinyin = "zāi",
+        correctAnswer = "zai",
+        keyboardKeys = listOf("z", "a", "i", "e", "o", "u", "n", "g", "h", "s", "t", "l"),
+        audioToSpeak = "灾"
+    ),
+
+    Exercise(
+        id = "u224_s4_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "merugikan",
+        sentenceWithBlank = "害 (________)",
+        targetHanzi = "害",
+        targetPinyin = "hài",
+        correctAnswer = "hai",
+        keyboardKeys = listOf("h", "a", "i", "e", "o", "u", "n", "g", "s", "t", "l", "m"),
+        audioToSpeak = "害"
+    ),
+
+    Exercise(
+        id = "u224_s4_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "熬夜 太 晚 害 我 今天 上午 一直 打瞌睡",
+        targetPinyin = "Áoyè tài wǎn hài wǒ jīntiān shàngwǔ yìzhí dǎkēshuì",
+        targetTranslation = "Begadang terlalu malam membuatku mengantuk terus pagi ini.",
+        correctAnswer = "Begadang terlalu malam membuatku mengantuk terus pagi ini.",
+        audioToSpeak = "熬夜太晚害我今天上午一直打瞌睡",
+        options = listOf(
+            "Begadang terlalu malam membuatku mengantuk terus pagi ini.",
+            "Pemerintah menampung semua warga terdampak bencana dengan baik.",
+            "Terima kasih kepada tim penyelamat pemberani yang berjuang siang malam.",
+            "Dengan bantuan semua orang pembangunan kembali kampung segera dimulai."
+        )
+    ),
+
+    Exercise(
+        id = "u224_s4_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "抽烟 对 自己 和 家人 的 健康 都 有 害",
+        targetPinyin = "Chōuyān duì zìjǐ hé jiārén de jiànkāng dōu yǒu hài",
+        targetTranslation = "Merokok merugikan kesehatan diri sendiri dan keluarga.",
+        correctAnswer = "Merokok merugikan kesehatan diri sendiri dan keluarga.",
+        illustrationRes = 0,
+        audioToSpeak = "抽烟对自己和家人的健康都有害",
+        options = listOf(
+            "Merokok merugikan kesehatan diri sendiri dan keluarga.",
+            "Setelah hujan badai udara luar biasa segar dan sejuk.",
+            "Film ini sudah selesai syuting, sedang tahap penyuntingan akhir.",
+            "Ke depannya kita harus lebih memperhatikan kesehatan tubuh."
+        )
+    ),
+
+    Exercise(
+        id = "u224_s4_p2_q8",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Begadang terlalu malam membuatku mengantuk terus pagi ini.",
+        targetHanzi = "熬夜 太 晚 害 我 今天 上午 一直 打瞌睡",
+        targetPinyin = "Áoyè tài wǎn hài wǒ jīntiān shàngwǔ yìzhí dǎkēshuì",
+        wordChips = listOf("熬夜:Áoyè", "太:tài", "晚:wǎn", "害:hài", "我:wǒ", "今天:jīntiān", "上午:shàngwǔ", "一直:yìzhí", "打瞌睡:dǎkēshuì"),
+        correctAnswer = "熬夜,太,晚,害,我,今天,上午,一直,打瞌睡",
+        illustrationRes = 0,
+        audioToSpeak = "熬夜太晚害我今天上午一直打瞌睡"
+    ),
+
+    Exercise(
+        id = "u224_s4_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Susun kalimat berikut",
+        targetTranslation = "Merokok merugikan kesehatan diri sendiri dan keluarga.",
+        targetHanzi = "抽烟 对 自己 和 家人 的 健康 都 有 害",
+        targetPinyin = "Chōuyān duì zìjǐ hé jiārén de jiànkāng dōu yǒu hài",
+        wordChips = listOf("抽烟:Chōuyān", "对:duì", "自己:zìjǐ", "和:hé", "家人:jiārén", "的:de", "健康:jiànkāng", "都:dōu", "有:yǒu", "害:hài"),
+        correctAnswer = "抽烟,对,自己,和,家人,的,健康,都,有,害",
+        audioToSpeak = "抽烟对自己和家人的健康都有害"
+    )
+)
