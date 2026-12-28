@@ -17,7 +17,7 @@ val bab106Stage3Part1Exercises = listOf(
         correctAnswer = "Berbincang / percakapan",
         audioToSpeak = "谈话",
         pictureOptions = listOf(
-            PictureOption("u106_s3_p1_opt1_1", "Berbincang / percakapan", "", R.drawable.art_digi_camera, true),
+            PictureOption("u106_s3_p1_opt1_1", "Berbincang / percakapan", "", R.drawable.art_social_discussion, true),
             PictureOption("u106_s3_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u106_s3_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u106_s3_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

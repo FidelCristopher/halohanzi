@@ -34,7 +34,7 @@ val bab149Stage6Part1Exercises = listOf(
         correctAnswer = "Tahan lama / langgeng",
         audioToSpeak = "长久",
         pictureOptions = listOf(
-            PictureOption("u149_s6_p1_opt2_1", "Tahan lama / langgeng", "", R.drawable.art_med_healthy, true),
+            PictureOption("u149_s6_p1_opt2_1", "Tahan lama / langgeng", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u149_s6_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u149_s6_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u149_s6_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -151,7 +151,7 @@ val bab149Stage6Part2Exercises = listOf(
         correctAnswer = "Tahan lama / langgeng",
         audioToSpeak = "长久",
         pictureOptions = listOf(
-            PictureOption("u149_s6_p2_opt1_1", "Tahan lama / langgeng", "", R.drawable.art_med_healthy, true),
+            PictureOption("u149_s6_p2_opt1_1", "Tahan lama / langgeng", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u149_s6_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u149_s6_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u149_s6_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

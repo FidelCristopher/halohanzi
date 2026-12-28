@@ -17,7 +17,7 @@ val bab169Stage1Part1Exercises = listOf(
         correctAnswer = "Pemerintah",
         audioToSpeak = "政府",
         pictureOptions = listOf(
-            PictureOption("u169_s1_p1_opt1_1", "Pemerintah", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u169_s1_p1_opt1_1", "Pemerintah", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u169_s1_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u169_s1_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u169_s1_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

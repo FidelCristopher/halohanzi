@@ -168,7 +168,7 @@ val bab184Stage6Part2Exercises = listOf(
         correctAnswer = "sangat banyak, berlimpah",
         audioToSpeak = "众多",
         pictureOptions = listOf(
-            PictureOption("u184_s6_p2_opt2_1", "sangat banyak, berlimpah", "", R.drawable.art_digi_internet, true),
+            PictureOption("u184_s6_p2_opt2_1", "sangat banyak, berlimpah", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u184_s6_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u184_s6_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u184_s6_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)

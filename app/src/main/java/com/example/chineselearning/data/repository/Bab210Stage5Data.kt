@@ -34,7 +34,7 @@ val bab210Stage5Part1Exercises = listOf(
         correctAnswer = "memperkirakan / menduga",
         audioToSpeak = "预料",
         pictureOptions = listOf(
-            PictureOption("u210_s5_p1_opt2_1", "memperkirakan / menduga", "", R.drawable.art_tour_flight_ticket, true),
+            PictureOption("u210_s5_p1_opt2_1", "memperkirakan / menduga", "", R.drawable.art_expr_hmm_think, true),
             PictureOption("u210_s5_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u210_s5_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u210_s5_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -151,7 +151,7 @@ val bab210Stage5Part2Exercises = listOf(
         correctAnswer = "memperkirakan / menduga",
         audioToSpeak = "预料",
         pictureOptions = listOf(
-            PictureOption("u210_s5_p2_opt1_1", "memperkirakan / menduga", "", R.drawable.art_tour_flight_ticket, true),
+            PictureOption("u210_s5_p2_opt1_1", "memperkirakan / menduga", "", R.drawable.art_expr_hmm_think, true),
             PictureOption("u210_s5_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u210_s5_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u210_s5_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

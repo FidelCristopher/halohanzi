@@ -17,7 +17,7 @@ val bab187Stage6Part1Exercises = listOf(
         correctAnswer = "belum pernah",
         audioToSpeak = "不曾",
         pictureOptions = listOf(
-            PictureOption("u187_s6_p1_opt1_1", "belum pernah", "", R.drawable.art_cal_today, true),
+            PictureOption("u187_s6_p1_opt1_1", "belum pernah", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u187_s6_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u187_s6_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u187_s6_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

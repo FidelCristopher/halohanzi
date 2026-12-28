@@ -168,7 +168,7 @@ val bab65Stage2Part2Exercises = listOf(
         correctAnswer = "Mempertimbangkan",
         audioToSpeak = "考虑",
         pictureOptions = listOf(
-            PictureOption("u65_s2_p2_opt2_1", "Mempertimbangkan", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u65_s2_p2_opt2_1", "Mempertimbangkan", "", R.drawable.art_expr_hmm_think, true),
             PictureOption("u65_s2_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u65_s2_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u65_s2_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)

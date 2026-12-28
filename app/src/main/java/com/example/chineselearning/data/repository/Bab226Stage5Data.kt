@@ -34,7 +34,7 @@ val bab226Stage5Part1Exercises = listOf(
         correctAnswer = "sudahlah / lupakan saja",
         audioToSpeak = "算了",
         pictureOptions = listOf(
-            PictureOption("u226_s5_p1_opt2_1", "sudahlah / lupakan saja", "", R.drawable.art_fam_home, true),
+            PictureOption("u226_s5_p1_opt2_1", "sudahlah / lupakan saja", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u226_s5_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u226_s5_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u226_s5_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -151,7 +151,7 @@ val bab226Stage5Part2Exercises = listOf(
         correctAnswer = "sudahlah / lupakan saja",
         audioToSpeak = "算了",
         pictureOptions = listOf(
-            PictureOption("u226_s5_p2_opt1_1", "sudahlah / lupakan saja", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u226_s5_p2_opt1_1", "sudahlah / lupakan saja", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u226_s5_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u226_s5_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u226_s5_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

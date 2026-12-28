@@ -17,7 +17,7 @@ val bab129Stage4Part1Exercises = listOf(
         correctAnswer = "operasi, pembedahan",
         audioToSpeak = "手术",
         pictureOptions = listOf(
-            PictureOption("u129_s4_p1_opt1_1", "operasi, pembedahan", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u129_s4_p1_opt1_1", "operasi, pembedahan", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u129_s4_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u129_s4_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u129_s4_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

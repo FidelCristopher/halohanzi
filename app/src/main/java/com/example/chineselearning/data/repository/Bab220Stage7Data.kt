@@ -34,7 +34,7 @@ val bab220Stage7Part1Exercises = listOf(
         correctAnswer = "cerdik / luar biasa bagus",
         audioToSpeak = "妙",
         pictureOptions = listOf(
-            PictureOption("u220_s7_p1_opt2_1", "cerdik / luar biasa bagus", "", R.drawable.art_pos_out, true),
+            PictureOption("u220_s7_p1_opt2_1", "cerdik / luar biasa bagus", "", R.drawable.art_expr_wow, true),
             PictureOption("u220_s7_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u220_s7_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u220_s7_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -150,7 +150,7 @@ val bab220Stage7Part2Exercises = listOf(
         correctAnswer = "cerdik / luar biasa bagus",
         audioToSpeak = "妙",
         pictureOptions = listOf(
-            PictureOption("u220_s7_p2_opt1_1", "cerdik / luar biasa bagus", "", R.drawable.art_pos_out, true),
+            PictureOption("u220_s7_p2_opt1_1", "cerdik / luar biasa bagus", "", R.drawable.art_expr_wow, true),
             PictureOption("u220_s7_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u220_s7_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u220_s7_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

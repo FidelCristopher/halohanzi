@@ -168,7 +168,7 @@ val bab176Stage6Part2Exercises = listOf(
         correctAnswer = "lancar, searah, berurutan",
         audioToSpeak = "顺",
         pictureOptions = listOf(
-            PictureOption("u176_s6_p2_opt2_1", "lancar, searah, berurutan", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u176_s6_p2_opt2_1", "lancar, searah, berurutan", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u176_s6_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u176_s6_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u176_s6_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

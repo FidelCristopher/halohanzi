@@ -17,7 +17,7 @@ val bab151Stage6Part1Exercises = listOf(
         correctAnswer = "Bidang / ranah",
         audioToSpeak = "领域",
         pictureOptions = listOf(
-            PictureOption("u151_s6_p1_opt1_1", "Bidang / ranah", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u151_s6_p1_opt1_1", "Bidang / ranah", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u151_s6_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u151_s6_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u151_s6_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

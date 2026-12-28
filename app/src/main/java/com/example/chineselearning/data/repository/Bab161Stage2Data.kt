@@ -34,7 +34,7 @@ val bab161Stage2Part1Exercises = listOf(
         correctAnswer = "Berinvestasi / mencurahkan",
         audioToSpeak = "投入",
         pictureOptions = listOf(
-            PictureOption("u161_s2_p1_opt2_1", "Berinvestasi / mencurahkan", "", R.drawable.art_weather_snow, true),
+            PictureOption("u161_s2_p1_opt2_1", "Berinvestasi / mencurahkan", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u161_s2_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u161_s2_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u161_s2_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -151,7 +151,7 @@ val bab161Stage2Part2Exercises = listOf(
         correctAnswer = "Berinvestasi / mencurahkan",
         audioToSpeak = "投入",
         pictureOptions = listOf(
-            PictureOption("u161_s2_p2_opt1_1", "Berinvestasi / mencurahkan", "", R.drawable.art_weather_snow, true),
+            PictureOption("u161_s2_p2_opt1_1", "Berinvestasi / mencurahkan", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u161_s2_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u161_s2_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u161_s2_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)

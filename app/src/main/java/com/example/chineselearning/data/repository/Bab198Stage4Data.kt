@@ -34,7 +34,7 @@ val bab198Stage4Part1Exercises = listOf(
         correctAnswer = "menakjubkan / mencengangkan",
         audioToSpeak = "惊人",
         pictureOptions = listOf(
-            PictureOption("u198_s4_p1_opt2_1", "menakjubkan / mencengangkan", "", R.drawable.art_digi_camera, true),
+            PictureOption("u198_s4_p1_opt2_1", "menakjubkan / mencengangkan", "", R.drawable.art_expr_wow, true),
             PictureOption("u198_s4_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u198_s4_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u198_s4_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -151,7 +151,7 @@ val bab198Stage4Part2Exercises = listOf(
         correctAnswer = "menakjubkan / mencengangkan",
         audioToSpeak = "惊人",
         pictureOptions = listOf(
-            PictureOption("u198_s4_p2_opt1_1", "menakjubkan / mencengangkan", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u198_s4_p2_opt1_1", "menakjubkan / mencengangkan", "", R.drawable.art_expr_wow, true),
             PictureOption("u198_s4_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u198_s4_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u198_s4_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

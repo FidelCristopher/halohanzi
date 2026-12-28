@@ -17,7 +17,7 @@ val bab224Stage5Part1Exercises = listOf(
         correctAnswer = "setelah (kejadian)",
         audioToSpeak = "过后",
         pictureOptions = listOf(
-            PictureOption("u224_s5_p1_opt1_1", "setelah (kejadian)", "", R.drawable.art_gram_future, true),
+            PictureOption("u224_s5_p1_opt1_1", "setelah (kejadian)", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u224_s5_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u224_s5_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u224_s5_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

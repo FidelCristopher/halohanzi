@@ -17,7 +17,7 @@ val bab163Stage1Part1Exercises = listOf(
         correctAnswer = "Merintis usaha",
         audioToSpeak = "创业",
         pictureOptions = listOf(
-            PictureOption("u163_s1_p1_opt1_1", "Merintis usaha", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u163_s1_p1_opt1_1", "Merintis usaha", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u163_s1_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u163_s1_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u163_s1_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

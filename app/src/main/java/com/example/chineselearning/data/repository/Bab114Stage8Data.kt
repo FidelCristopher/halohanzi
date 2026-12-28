@@ -17,7 +17,7 @@ val bab114Stage8Part1Exercises = listOf(
         correctAnswer = "Buah pir",
         audioToSpeak = "梨",
         pictureOptions = listOf(
-            PictureOption("u114_s8_p1_opt1_1", "Buah pir", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u114_s8_p1_opt1_1", "Buah pir", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u114_s8_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u114_s8_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u114_s8_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

@@ -34,7 +34,7 @@ val bab148Stage4Part1Exercises = listOf(
         correctAnswer = "Membalik / menerjemahkan",
         audioToSpeak = "翻",
         pictureOptions = listOf(
-            PictureOption("u148_s4_p1_opt2_1", "Membalik / menerjemahkan", "", R.drawable.art_cal_today, true),
+            PictureOption("u148_s4_p1_opt2_1", "Membalik / menerjemahkan", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u148_s4_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u148_s4_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u148_s4_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -151,7 +151,7 @@ val bab148Stage4Part2Exercises = listOf(
         correctAnswer = "Membalik / menerjemahkan",
         audioToSpeak = "翻",
         pictureOptions = listOf(
-            PictureOption("u148_s4_p2_opt1_1", "Membalik / menerjemahkan", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u148_s4_p2_opt1_1", "Membalik / menerjemahkan", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u148_s4_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u148_s4_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u148_s4_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)

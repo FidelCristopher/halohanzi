@@ -168,7 +168,7 @@ val bab177Stage2Part2Exercises = listOf(
         correctAnswer = "bertambah, meningkat",
         audioToSpeak = "增",
         pictureOptions = listOf(
-            PictureOption("u177_s2_p2_opt2_1", "bertambah, meningkat", "", R.drawable.art_rel_couple, true),
+            PictureOption("u177_s2_p2_opt2_1", "bertambah, meningkat", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u177_s2_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u177_s2_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u177_s2_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)

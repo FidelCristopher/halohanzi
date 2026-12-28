@@ -34,7 +34,7 @@ val bab209Stage3Part1Exercises = listOf(
         correctAnswer = "merogoh",
         audioToSpeak = "掏",
         pictureOptions = listOf(
-            PictureOption("u209_s3_p1_opt2_1", "merogoh", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u209_s3_p1_opt2_1", "merogoh", "", R.drawable.art_expr_hey_oh, true),
             PictureOption("u209_s3_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u209_s3_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u209_s3_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -151,7 +151,7 @@ val bab209Stage3Part2Exercises = listOf(
         correctAnswer = "merogoh",
         audioToSpeak = "掏",
         pictureOptions = listOf(
-            PictureOption("u209_s3_p2_opt1_1", "merogoh", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u209_s3_p2_opt1_1", "merogoh", "", R.drawable.art_expr_hey_oh, true),
             PictureOption("u209_s3_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u209_s3_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u209_s3_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)

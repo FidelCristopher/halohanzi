@@ -17,7 +17,7 @@ val bab150Stage7Part1Exercises = listOf(
         correctAnswer = "Dengan mudah",
         audioToSpeak = "轻易",
         pictureOptions = listOf(
-            PictureOption("u150_s7_p1_opt1_1", "Dengan mudah", "", R.drawable.art_rel_couple, true),
+            PictureOption("u150_s7_p1_opt1_1", "Dengan mudah", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u150_s7_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u150_s7_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u150_s7_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

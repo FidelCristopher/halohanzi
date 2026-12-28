@@ -168,7 +168,7 @@ val bab88Stage5Part2Exercises = listOf(
         correctAnswer = "Pahit",
         audioToSpeak = "苦",
         pictureOptions = listOf(
-            PictureOption("u88_s5_p2_opt2_1", "Pahit", "", R.drawable.art_gram_future, true),
+            PictureOption("u88_s5_p2_opt2_1", "Pahit", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u88_s5_p2_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u88_s5_p2_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u88_s5_p2_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)

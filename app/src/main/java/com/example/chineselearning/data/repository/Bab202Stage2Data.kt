@@ -17,7 +17,7 @@ val bab202Stage2Part1Exercises = listOf(
         correctAnswer = "rapat / lebat / rahasia",
         audioToSpeak = "密",
         pictureOptions = listOf(
-            PictureOption("u202_s2_p1_opt1_1", "rapat / lebat / rahasia", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u202_s2_p1_opt1_1", "rapat / lebat / rahasia", "", R.drawable.art_social_discussion, true),
             PictureOption("u202_s2_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u202_s2_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u202_s2_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

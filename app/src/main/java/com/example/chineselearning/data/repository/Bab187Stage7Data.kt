@@ -34,7 +34,7 @@ val bab187Stage7Part1Exercises = listOf(
         correctAnswer = "sangat / alangkah",
         audioToSpeak = "好不",
         pictureOptions = listOf(
-            PictureOption("u187_s7_p1_opt2_1", "sangat / alangkah", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u187_s7_p1_opt2_1", "sangat / alangkah", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u187_s7_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u187_s7_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u187_s7_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -150,7 +150,7 @@ val bab187Stage7Part2Exercises = listOf(
         correctAnswer = "sangat / alangkah",
         audioToSpeak = "好不",
         pictureOptions = listOf(
-            PictureOption("u187_s7_p2_opt1_1", "sangat / alangkah", "", R.drawable.art_edu_study, true),
+            PictureOption("u187_s7_p2_opt1_1", "sangat / alangkah", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u187_s7_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u187_s7_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u187_s7_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)

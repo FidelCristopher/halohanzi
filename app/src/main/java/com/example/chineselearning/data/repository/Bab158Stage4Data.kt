@@ -17,7 +17,7 @@ val bab158Stage4Part1Exercises = listOf(
         correctAnswer = "Memerintah / membuat",
         audioToSpeak = "令",
         pictureOptions = listOf(
-            PictureOption("u158_s4_p1_opt1_1", "Memerintah / membuat", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u158_s4_p1_opt1_1", "Memerintah / membuat", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u158_s4_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u158_s4_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u158_s4_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

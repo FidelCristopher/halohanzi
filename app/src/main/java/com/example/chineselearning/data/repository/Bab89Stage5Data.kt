@@ -34,7 +34,7 @@ val bab89Stage5Part1Exercises = listOf(
         correctAnswer = "Sampah",
         audioToSpeak = "垃圾",
         pictureOptions = listOf(
-            PictureOption("u89_s5_p1_opt2_1", "Sampah", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u89_s5_p1_opt2_1", "Sampah", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u89_s5_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u89_s5_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u89_s5_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -151,7 +151,7 @@ val bab89Stage5Part2Exercises = listOf(
         correctAnswer = "Sampah",
         audioToSpeak = "垃圾",
         pictureOptions = listOf(
-            PictureOption("u89_s5_p2_opt1_1", "Sampah", "", R.drawable.art_cal_today, true),
+            PictureOption("u89_s5_p2_opt1_1", "Sampah", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u89_s5_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u89_s5_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u89_s5_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

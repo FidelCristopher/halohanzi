@@ -17,7 +17,7 @@ val bab124Stage1Part1Exercises = listOf(
         correctAnswer = "Tahun Baru Masehi",
         audioToSpeak = "元旦",
         pictureOptions = listOf(
-            PictureOption("u124_s1_p1_opt1_1", "Tahun Baru Masehi", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u124_s1_p1_opt1_1", "Tahun Baru Masehi", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u124_s1_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u124_s1_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u124_s1_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)

@@ -19,6 +19,21 @@ AVAILABLE_ARTS = sorted({
 # High-precision semantic rules: (art_name, indo_keywords, hanzi_keywords)
 # Ordered from most specific to more general
 SEMANTIC_RULES = [
+    # Batch #16 & #17 Part 1 — Expressions, Emotions, Social, Payment (HIGH PRIORITY)
+    ("art_expr_hey_oh", ["hei", "oh", "seruan sapaan"], ["哎", "嘿", "喂"]),
+    ("art_expr_oh_my", ["ya ampun", "astaga", "waduh", "ah"], ["哎呀", "天哪", "哟"]),
+    ("art_expr_sigh", ["aduh", "menghela napas", "sayang sekali", "sesal"], ["唉", "叹", "可惜", "遗憾", "无奈"]),
+    ("art_expr_wow", ["wah", "wow", "menakjubkan", "mencengangkan", "luar biasa"], ["哇", "赞叹", "惊叹", "惊人", "妙"]),
+    ("art_expr_hmm_think", ["hmm", "mempertimbangkan", "memperkirakan", "berpikir", "renung"], ["嗯", "思考", "考虑", "反思", "琢磨", "估计"]),
+    ("art_expr_shh_quiet", ["sst", "diam-diam", "hening", "sunyi", "tenang", "bisik"], ["嘘", "安静", "悄悄", "偷偷", "默默", "静音"]),
+    ("art_expr_cheer_yay", ["hore", "sorak", "puas", "lega sekali", "semangat membara"], ["太棒", "加油", "欢呼", "兴奋", "激动", "痛快", "鼓掌"]),
+    ("art_expr_oops_sorry", ["ups", "maaf", "mohon maaf", "mengakui kesalahan", "ceroboh"], ["抱歉", "不好意思", "失礼", "认错", "对不起", "道歉", "马虎"]),
+    ("art_emotion_surprise", ["terkejut", "kaget", "heran", "ternyata", "tak disangka"], ["惊讶", "吃惊", "震惊", "居然", "竟然", "意外", "没想到"]),
+    ("art_emotion_worry", ["risau", "cemas", "khawatir", "gelisah", "galau", "pusing memikirkan", "beban"], ["烦恼", "焦虑", "担忧", "发愁", "愁", "不安", "紧张", "困扰", "委屈", "灰心"]),
+    ("art_social_party", ["acara kumpul", "reuni", "pesta", "jamuan", "hadirin", "kencan", "janji temu", "ramai"], ["聚会", "宴会", "派对", "各位", "约会", "热闹", "招待", "庆祝"]),
+    ("art_social_discussion", ["berdiskusi", "diskusi", "membahas", "menyebutkan", "mengingatkan", "rapat", "mendengarkan"], ["讨论", "商量", "沟通", "交流", "提到", "提醒", "辩论", "热议", "倾听", "谈话", "会议"]),
+    ("art_pay_cashier", ["membayar", "kasir", "tagihan", "pesanan", "kuitansi", "cicilan", "transfer"], ["支付", "结账", "付款", "买单", "订单", "发票", "收银", "转账", "分期", "刷卡"]),
+
     # Time & Calendar
     ("art_acc_wristwatch", ["jam tangan", "arloji"], ["手表", "腕表"]),
     ("art_time_clock", ["jam", "pukul", "waktu", "detik", "menit", "jadwal", "tepat waktu", "terlambat", "dini hari", "siang", "malam", "sesaat", "sebentar"], ["钟", "表", "时", "分", "秒", "刻", "点", "夜", "晚", "早", "晨", "午", "瞬", "暂"]),

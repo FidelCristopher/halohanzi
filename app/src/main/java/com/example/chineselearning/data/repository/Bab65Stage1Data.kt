@@ -17,7 +17,7 @@ val bab65Stage1Part1Exercises = listOf(
         correctAnswer = "Pengetahuan",
         audioToSpeak = "知识",
         pictureOptions = listOf(
-            PictureOption("u65_s1_p1_opt1_1", "Pengetahuan", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u65_s1_p1_opt1_1", "Pengetahuan", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u65_s1_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u65_s1_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u65_s1_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

@@ -34,7 +34,7 @@ val bab84Stage6Part1Exercises = listOf(
         correctAnswer = "Memudahkan",
         audioToSpeak = "便于",
         pictureOptions = listOf(
-            PictureOption("u84_s6_p1_opt2_1", "Memudahkan", "", R.drawable.art_med_healthy, true),
+            PictureOption("u84_s6_p1_opt2_1", "Memudahkan", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u84_s6_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u84_s6_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u84_s6_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -151,7 +151,7 @@ val bab84Stage6Part2Exercises = listOf(
         correctAnswer = "Memudahkan",
         audioToSpeak = "便于",
         pictureOptions = listOf(
-            PictureOption("u84_s6_p2_opt1_1", "Memudahkan", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u84_s6_p2_opt1_1", "Memudahkan", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u84_s6_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u84_s6_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u84_s6_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -168,7 +168,7 @@ val bab84Stage6Part2Exercises = listOf(
         correctAnswer = "Santai / terserah",
         audioToSpeak = "随便",
         pictureOptions = listOf(
-            PictureOption("u84_s6_p2_opt2_1", "Santai / terserah", "", R.drawable.art_digi_internet, true),
+            PictureOption("u84_s6_p2_opt2_1", "Santai / terserah", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u84_s6_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u84_s6_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u84_s6_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)

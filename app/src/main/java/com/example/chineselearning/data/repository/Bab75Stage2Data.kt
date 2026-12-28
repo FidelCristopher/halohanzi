@@ -168,7 +168,7 @@ val bab75Stage2Part2Exercises = listOf(
         correctAnswer = "Bergabung / menambahkan",
         audioToSpeak = "加入",
         pictureOptions = listOf(
-            PictureOption("u75_s2_p2_opt2_1", "Bergabung / menambahkan", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u75_s2_p2_opt2_1", "Bergabung / menambahkan", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u75_s2_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u75_s2_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u75_s2_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)

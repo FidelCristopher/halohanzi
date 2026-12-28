@@ -17,7 +17,7 @@ val bab145Stage3Part1Exercises = listOf(
         correctAnswer = "merah",
         audioToSpeak = "红",
         pictureOptions = listOf(
-            PictureOption("u145_s3_p1_opt1_1", "merah", "", R.drawable.art_rel_care, true),
+            PictureOption("u145_s3_p1_opt1_1", "merah", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u145_s3_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u145_s3_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u145_s3_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)

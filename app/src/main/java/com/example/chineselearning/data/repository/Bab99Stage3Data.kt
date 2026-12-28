@@ -168,7 +168,7 @@ val bab99Stage3Part2Exercises = listOf(
         correctAnswer = "Setelah itu",
         audioToSpeak = "之后",
         pictureOptions = listOf(
-            PictureOption("u99_s3_p2_opt2_1", "Setelah itu", "", R.drawable.art_edu_school, true),
+            PictureOption("u99_s3_p2_opt2_1", "Setelah itu", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u99_s3_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u99_s3_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u99_s3_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)

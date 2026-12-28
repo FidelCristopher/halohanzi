@@ -34,7 +34,7 @@ val bab181Stage4Part1Exercises = listOf(
         correctAnswer = "memperkirakan, mengestimasi",
         audioToSpeak = "预计",
         pictureOptions = listOf(
-            PictureOption("u181_s4_p1_opt2_1", "memperkirakan, mengestimasi", "", R.drawable.art_tour_flight_ticket, true),
+            PictureOption("u181_s4_p1_opt2_1", "memperkirakan, mengestimasi", "", R.drawable.art_expr_hmm_think, true),
             PictureOption("u181_s4_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u181_s4_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u181_s4_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -151,7 +151,7 @@ val bab181Stage4Part2Exercises = listOf(
         correctAnswer = "memperkirakan, mengestimasi",
         audioToSpeak = "预计",
         pictureOptions = listOf(
-            PictureOption("u181_s4_p2_opt1_1", "memperkirakan, mengestimasi", "", R.drawable.art_tour_flight_ticket, true),
+            PictureOption("u181_s4_p2_opt1_1", "memperkirakan, mengestimasi", "", R.drawable.art_expr_hmm_think, true),
             PictureOption("u181_s4_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u181_s4_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u181_s4_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

@@ -17,7 +17,7 @@ val bab186Stage7Part1Exercises = listOf(
         correctAnswer = "hei (seruan sapaan)",
         audioToSpeak = "嘿",
         pictureOptions = listOf(
-            PictureOption("u186_s7_p1_opt1_1", "hei (seruan sapaan)", "", R.drawable.art_calendar_clock, true),
+            PictureOption("u186_s7_p1_opt1_1", "hei (seruan sapaan)", "", R.drawable.art_expr_hey_oh, true),
             PictureOption("u186_s7_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u186_s7_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u186_s7_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

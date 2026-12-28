@@ -17,7 +17,7 @@ val bab114Stage1Part1Exercises = listOf(
         correctAnswer = "Damai / tenang / menenangkan",
         audioToSpeak = "安",
         pictureOptions = listOf(
-            PictureOption("u114_s1_p1_opt1_1", "Damai / tenang / menenangkan", "", R.drawable.art_digi_internet, true),
+            PictureOption("u114_s1_p1_opt1_1", "Damai / tenang / menenangkan", "", R.drawable.art_expr_shh_quiet, true),
             PictureOption("u114_s1_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u114_s1_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u114_s1_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

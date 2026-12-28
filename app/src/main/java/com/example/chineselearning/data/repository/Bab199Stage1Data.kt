@@ -17,7 +17,7 @@ val bab199Stage1Part1Exercises = listOf(
         correctAnswer = "jamuan makan / pesta resmi",
         audioToSpeak = "宴会",
         pictureOptions = listOf(
-            PictureOption("u199_s1_p1_opt1_1", "jamuan makan / pesta resmi", "", R.drawable.art_food_restaurant, true),
+            PictureOption("u199_s1_p1_opt1_1", "jamuan makan / pesta resmi", "", R.drawable.art_social_party, true),
             PictureOption("u199_s1_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u199_s1_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u199_s1_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

@@ -34,7 +34,7 @@ val bab65Stage6Part1Exercises = listOf(
         correctAnswer = "Mengingatkan",
         audioToSpeak = "提醒",
         pictureOptions = listOf(
-            PictureOption("u65_s6_p1_opt2_1", "Mengingatkan", "", R.drawable.art_digi_internet, true),
+            PictureOption("u65_s6_p1_opt2_1", "Mengingatkan", "", R.drawable.art_social_discussion, true),
             PictureOption("u65_s6_p1_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u65_s6_p1_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u65_s6_p1_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -151,7 +151,7 @@ val bab65Stage6Part2Exercises = listOf(
         correctAnswer = "Mengingatkan",
         audioToSpeak = "提醒",
         pictureOptions = listOf(
-            PictureOption("u65_s6_p2_opt1_1", "Mengingatkan", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u65_s6_p2_opt1_1", "Mengingatkan", "", R.drawable.art_social_discussion, true),
             PictureOption("u65_s6_p2_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u65_s6_p2_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u65_s6_p2_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

@@ -17,7 +17,7 @@ val bab143Stage4Part1Exercises = listOf(
         correctAnswer = "persegi; arah, pihak",
         audioToSpeak = "方",
         pictureOptions = listOf(
-            PictureOption("u143_s4_p1_opt1_1", "persegi; arah, pihak", "", R.drawable.art_cal_today, true),
+            PictureOption("u143_s4_p1_opt1_1", "persegi; arah, pihak", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u143_s4_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u143_s4_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u143_s4_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)

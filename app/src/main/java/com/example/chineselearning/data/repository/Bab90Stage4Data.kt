@@ -17,7 +17,7 @@ val bab90Stage4Part1Exercises = listOf(
         correctAnswer = "Tampan / gagah",
         audioToSpeak = "帅",
         pictureOptions = listOf(
-            PictureOption("u90_s4_p1_opt1_1", "Tampan / gagah", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u90_s4_p1_opt1_1", "Tampan / gagah", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u90_s4_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u90_s4_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u90_s4_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)

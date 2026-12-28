@@ -34,7 +34,7 @@ val bab98Stage7Part1Exercises = listOf(
         correctAnswer = "Hmm / ya",
         audioToSpeak = "嗯",
         pictureOptions = listOf(
-            PictureOption("u98_s7_p1_opt2_1", "Hmm / ya", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u98_s7_p1_opt2_1", "Hmm / ya", "", R.drawable.art_expr_hmm_think, true),
             PictureOption("u98_s7_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u98_s7_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u98_s7_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -150,7 +150,7 @@ val bab98Stage7Part2Exercises = listOf(
         correctAnswer = "Hmm / ya",
         audioToSpeak = "嗯",
         pictureOptions = listOf(
-            PictureOption("u98_s7_p2_opt1_1", "Hmm / ya", "", R.drawable.art_fam_home, true),
+            PictureOption("u98_s7_p2_opt1_1", "Hmm / ya", "", R.drawable.art_expr_hmm_think, true),
             PictureOption("u98_s7_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u98_s7_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u98_s7_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

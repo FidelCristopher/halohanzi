@@ -17,7 +17,7 @@ val bab155Stage4Part1Exercises = listOf(
         correctAnswer = "Bertepuk tangan",
         audioToSpeak = "鼓掌",
         pictureOptions = listOf(
-            PictureOption("u155_s4_p1_opt1_1", "Bertepuk tangan", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u155_s4_p1_opt1_1", "Bertepuk tangan", "", R.drawable.art_expr_cheer_yay, true),
             PictureOption("u155_s4_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u155_s4_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u155_s4_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)

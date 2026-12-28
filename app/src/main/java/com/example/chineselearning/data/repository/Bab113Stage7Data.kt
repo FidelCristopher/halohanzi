@@ -17,7 +17,7 @@ val bab113Stage7Part1Exercises = listOf(
         correctAnswer = "Pecah berkeping",
         audioToSpeak = "碎",
         pictureOptions = listOf(
-            PictureOption("u113_s7_p1_opt1_1", "Pecah berkeping", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u113_s7_p1_opt1_1", "Pecah berkeping", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u113_s7_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u113_s7_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u113_s7_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

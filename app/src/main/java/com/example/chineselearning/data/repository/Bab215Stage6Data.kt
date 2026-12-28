@@ -17,7 +17,7 @@ val bab215Stage6Part1Exercises = listOf(
         correctAnswer = "berbuah / menghasilkan",
         audioToSpeak = "结",
         pictureOptions = listOf(
-            PictureOption("u215_s6_p1_opt1_1", "berbuah / menghasilkan", "", R.drawable.art_edu_study, true),
+            PictureOption("u215_s6_p1_opt1_1", "berbuah / menghasilkan", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u215_s6_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u215_s6_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u215_s6_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)

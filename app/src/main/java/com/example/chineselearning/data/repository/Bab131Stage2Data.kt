@@ -17,7 +17,7 @@ val bab131Stage2Part1Exercises = listOf(
         correctAnswer = "tenang, sunyi",
         audioToSpeak = "静",
         pictureOptions = listOf(
-            PictureOption("u131_s2_p1_opt1_1", "tenang, sunyi", "", R.drawable.art_rel_couple, true),
+            PictureOption("u131_s2_p1_opt1_1", "tenang, sunyi", "", R.drawable.art_expr_shh_quiet, true),
             PictureOption("u131_s2_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u131_s2_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u131_s2_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -34,7 +34,7 @@ val bab131Stage2Part1Exercises = listOf(
         correctAnswer = "tenang, damai",
         audioToSpeak = "平静",
         pictureOptions = listOf(
-            PictureOption("u131_s2_p1_opt2_1", "tenang, damai", "", R.drawable.art_digi_internet, true),
+            PictureOption("u131_s2_p1_opt2_1", "tenang, damai", "", R.drawable.art_expr_shh_quiet, true),
             PictureOption("u131_s2_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u131_s2_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u131_s2_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -151,7 +151,7 @@ val bab131Stage2Part2Exercises = listOf(
         correctAnswer = "tenang, damai",
         audioToSpeak = "平静",
         pictureOptions = listOf(
-            PictureOption("u131_s2_p2_opt1_1", "tenang, damai", "", R.drawable.art_digi_internet, true),
+            PictureOption("u131_s2_p2_opt1_1", "tenang, damai", "", R.drawable.art_expr_shh_quiet, true),
             PictureOption("u131_s2_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u131_s2_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u131_s2_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)

@@ -17,7 +17,7 @@ val bab186Stage5Part1Exercises = listOf(
         correctAnswer = "puas / lega sekali",
         audioToSpeak = "痛快",
         pictureOptions = listOf(
-            PictureOption("u186_s5_p1_opt1_1", "puas / lega sekali", "", R.drawable.art_trophy_celebration, true),
+            PictureOption("u186_s5_p1_opt1_1", "puas / lega sekali", "", R.drawable.art_expr_cheer_yay, true),
             PictureOption("u186_s5_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u186_s5_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u186_s5_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)

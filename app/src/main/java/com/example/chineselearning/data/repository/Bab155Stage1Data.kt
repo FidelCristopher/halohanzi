@@ -34,7 +34,7 @@ val bab155Stage1Part1Exercises = listOf(
         correctAnswer = "Pengetahuan umum",
         audioToSpeak = "常识",
         pictureOptions = listOf(
-            PictureOption("u155_s1_p1_opt2_1", "Pengetahuan umum", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u155_s1_p1_opt2_1", "Pengetahuan umum", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u155_s1_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u155_s1_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u155_s1_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -151,7 +151,7 @@ val bab155Stage1Part2Exercises = listOf(
         correctAnswer = "Pengetahuan umum",
         audioToSpeak = "常识",
         pictureOptions = listOf(
-            PictureOption("u155_s1_p2_opt1_1", "Pengetahuan umum", "", R.drawable.art_digi_camera, true),
+            PictureOption("u155_s1_p2_opt1_1", "Pengetahuan umum", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u155_s1_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u155_s1_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u155_s1_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)

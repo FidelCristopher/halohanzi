@@ -34,7 +34,7 @@ val bab93Stage1Part1Exercises = listOf(
         correctAnswer = "Merayakan",
         audioToSpeak = "庆祝",
         pictureOptions = listOf(
-            PictureOption("u93_s1_p1_opt2_1", "Merayakan", "", R.drawable.art_rel_care, true),
+            PictureOption("u93_s1_p1_opt2_1", "Merayakan", "", R.drawable.art_social_party, true),
             PictureOption("u93_s1_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u93_s1_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u93_s1_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -151,7 +151,7 @@ val bab93Stage1Part2Exercises = listOf(
         correctAnswer = "Merayakan",
         audioToSpeak = "庆祝",
         pictureOptions = listOf(
-            PictureOption("u93_s1_p2_opt1_1", "Merayakan", "", R.drawable.art_rel_care, true),
+            PictureOption("u93_s1_p2_opt1_1", "Merayakan", "", R.drawable.art_social_party, true),
             PictureOption("u93_s1_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u93_s1_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u93_s1_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

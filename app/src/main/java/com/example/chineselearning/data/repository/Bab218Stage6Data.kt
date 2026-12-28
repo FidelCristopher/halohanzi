@@ -34,7 +34,7 @@ val bab218Stage6Part1Exercises = listOf(
         correctAnswer = "mengakui kesalahan",
         audioToSpeak = "认错",
         pictureOptions = listOf(
-            PictureOption("u218_s6_p1_opt2_1", "mengakui kesalahan", "", R.drawable.art_mod_wrong, true),
+            PictureOption("u218_s6_p1_opt2_1", "mengakui kesalahan", "", R.drawable.art_expr_oops_sorry, true),
             PictureOption("u218_s6_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u218_s6_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u218_s6_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -151,7 +151,7 @@ val bab218Stage6Part2Exercises = listOf(
         correctAnswer = "mengakui kesalahan",
         audioToSpeak = "认错",
         pictureOptions = listOf(
-            PictureOption("u218_s6_p2_opt1_1", "mengakui kesalahan", "", R.drawable.art_mod_wrong, true),
+            PictureOption("u218_s6_p2_opt1_1", "mengakui kesalahan", "", R.drawable.art_expr_oops_sorry, true),
             PictureOption("u218_s6_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u218_s6_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u218_s6_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)

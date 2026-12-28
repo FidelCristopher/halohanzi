@@ -34,7 +34,7 @@ val bab168Stage7Part1Exercises = listOf(
         correctAnswer = "Seolah-olah",
         audioToSpeak = "仿佛",
         pictureOptions = listOf(
-            PictureOption("u168_s7_p1_opt2_1", "Seolah-olah", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u168_s7_p1_opt2_1", "Seolah-olah", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u168_s7_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u168_s7_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u168_s7_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -151,7 +151,7 @@ val bab168Stage7Part2Exercises = listOf(
         correctAnswer = "Seolah-olah",
         audioToSpeak = "仿佛",
         pictureOptions = listOf(
-            PictureOption("u168_s7_p2_opt1_1", "Seolah-olah", "", R.drawable.art_etq_bow, true),
+            PictureOption("u168_s7_p2_opt1_1", "Seolah-olah", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u168_s7_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u168_s7_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u168_s7_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)

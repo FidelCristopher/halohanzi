@@ -34,7 +34,7 @@ val bab100Stage3Part1Exercises = listOf(
         correctAnswer = "Unggul / luar biasa",
         audioToSpeak = "优秀",
         pictureOptions = listOf(
-            PictureOption("u100_s3_p1_opt2_1", "Unggul / luar biasa", "", R.drawable.art_pos_out, true),
+            PictureOption("u100_s3_p1_opt2_1", "Unggul / luar biasa", "", R.drawable.art_expr_wow, true),
             PictureOption("u100_s3_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u100_s3_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u100_s3_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -151,7 +151,7 @@ val bab100Stage3Part2Exercises = listOf(
         correctAnswer = "Unggul / luar biasa",
         audioToSpeak = "优秀",
         pictureOptions = listOf(
-            PictureOption("u100_s3_p2_opt1_1", "Unggul / luar biasa", "", R.drawable.art_pos_out, true),
+            PictureOption("u100_s3_p2_opt1_1", "Unggul / luar biasa", "", R.drawable.art_expr_wow, true),
             PictureOption("u100_s3_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u100_s3_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u100_s3_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)

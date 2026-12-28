@@ -168,7 +168,7 @@ val bab223Stage5Part2Exercises = listOf(
         correctAnswer = "sederhana / bersahaja",
         audioToSpeak = "朴素",
         pictureOptions = listOf(
-            PictureOption("u223_s5_p2_opt2_1", "sederhana / bersahaja", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u223_s5_p2_opt2_1", "sederhana / bersahaja", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u223_s5_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u223_s5_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u223_s5_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)

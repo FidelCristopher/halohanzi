@@ -17,7 +17,7 @@ val bab168Stage1Part1Exercises = listOf(
         correctAnswer = "Sah / legal",
         audioToSpeak = "合法",
         pictureOptions = listOf(
-            PictureOption("u168_s1_p1_opt1_1", "Sah / legal", "", R.drawable.art_trophy_celebration, true),
+            PictureOption("u168_s1_p1_opt1_1", "Sah / legal", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u168_s1_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u168_s1_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u168_s1_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

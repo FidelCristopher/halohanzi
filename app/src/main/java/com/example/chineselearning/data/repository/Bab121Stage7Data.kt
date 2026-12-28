@@ -34,7 +34,7 @@ val bab121Stage7Part1Exercises = listOf(
         correctAnswer = "Menyebutkan",
         audioToSpeak = "提起",
         pictureOptions = listOf(
-            PictureOption("u121_s7_p1_opt2_1", "Menyebutkan", "", R.drawable.art_digi_camera, true),
+            PictureOption("u121_s7_p1_opt2_1", "Menyebutkan", "", R.drawable.art_social_discussion, true),
             PictureOption("u121_s7_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u121_s7_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u121_s7_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -151,7 +151,7 @@ val bab121Stage7Part2Exercises = listOf(
         correctAnswer = "Menyebutkan",
         audioToSpeak = "提起",
         pictureOptions = listOf(
-            PictureOption("u121_s7_p2_opt1_1", "Menyebutkan", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u121_s7_p2_opt1_1", "Menyebutkan", "", R.drawable.art_social_discussion, true),
             PictureOption("u121_s7_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u121_s7_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u121_s7_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)

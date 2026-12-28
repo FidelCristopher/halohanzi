@@ -168,7 +168,7 @@ val bab93Stage3Part2Exercises = listOf(
         correctAnswer = "Berkomunikasi / pertukaran",
         audioToSpeak = "交流",
         pictureOptions = listOf(
-            PictureOption("u93_s3_p2_opt2_1", "Berkomunikasi / pertukaran", "", R.drawable.art_fam_home, true),
+            PictureOption("u93_s3_p2_opt2_1", "Berkomunikasi / pertukaran", "", R.drawable.art_social_discussion, true),
             PictureOption("u93_s3_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u93_s3_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u93_s3_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)

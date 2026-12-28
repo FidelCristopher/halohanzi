@@ -34,7 +34,7 @@ val bab58Stage6Part1Exercises = listOf(
         correctAnswer = "Risau / khawatir",
         audioToSpeak = "烦恼",
         pictureOptions = listOf(
-            PictureOption("u58_s6_p1_opt2_1", "Risau / khawatir", "", R.drawable.art_med_healthy, true),
+            PictureOption("u58_s6_p1_opt2_1", "Risau / khawatir", "", R.drawable.art_emotion_worry, true),
             PictureOption("u58_s6_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u58_s6_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u58_s6_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -151,7 +151,7 @@ val bab58Stage6Part2Exercises = listOf(
         correctAnswer = "Risau / khawatir",
         audioToSpeak = "烦恼",
         pictureOptions = listOf(
-            PictureOption("u58_s6_p2_opt1_1", "Risau / khawatir", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u58_s6_p2_opt1_1", "Risau / khawatir", "", R.drawable.art_emotion_worry, true),
             PictureOption("u58_s6_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u58_s6_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u58_s6_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

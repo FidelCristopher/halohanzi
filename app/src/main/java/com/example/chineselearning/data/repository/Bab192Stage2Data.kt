@@ -168,7 +168,7 @@ val bab192Stage2Part2Exercises = listOf(
         correctAnswer = "cerdik / pintar sekali",
         audioToSpeak = "巧妙",
         pictureOptions = listOf(
-            PictureOption("u192_s2_p2_opt2_1", "cerdik / pintar sekali", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u192_s2_p2_opt2_1", "cerdik / pintar sekali", "", R.drawable.art_expr_wow, true),
             PictureOption("u192_s2_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u192_s2_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u192_s2_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

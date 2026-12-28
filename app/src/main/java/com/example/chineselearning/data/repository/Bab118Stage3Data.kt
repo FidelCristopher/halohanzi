@@ -17,7 +17,7 @@ val bab118Stage3Part1Exercises = listOf(
         correctAnswer = "Tahu",
         audioToSpeak = "豆腐",
         pictureOptions = listOf(
-            PictureOption("u118_s3_p1_opt1_1", "Tahu", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u118_s3_p1_opt1_1", "Tahu", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u118_s3_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u118_s3_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u118_s3_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

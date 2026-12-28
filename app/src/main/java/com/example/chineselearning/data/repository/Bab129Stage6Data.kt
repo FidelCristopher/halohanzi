@@ -17,7 +17,7 @@ val bab129Stage6Part1Exercises = listOf(
         correctAnswer = "patah, putus",
         audioToSpeak = "断",
         pictureOptions = listOf(
-            PictureOption("u129_s6_p1_opt1_1", "patah, putus", "", R.drawable.art_gram_future, true),
+            PictureOption("u129_s6_p1_opt1_1", "patah, putus", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u129_s6_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u129_s6_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u129_s6_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)

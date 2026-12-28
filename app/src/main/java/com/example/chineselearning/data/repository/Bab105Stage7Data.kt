@@ -34,7 +34,7 @@ val bab105Stage7Part1Exercises = listOf(
         correctAnswer = "Ah / partikel seru",
         audioToSpeak = "啊",
         pictureOptions = listOf(
-            PictureOption("u105_s7_p1_opt2_1", "Ah / partikel seru", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u105_s7_p1_opt2_1", "Ah / partikel seru", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u105_s7_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u105_s7_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u105_s7_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -150,7 +150,7 @@ val bab105Stage7Part2Exercises = listOf(
         correctAnswer = "Ah / partikel seru",
         audioToSpeak = "啊",
         pictureOptions = listOf(
-            PictureOption("u105_s7_p2_opt1_1", "Ah / partikel seru", "", R.drawable.art_digi_camera, true),
+            PictureOption("u105_s7_p2_opt1_1", "Ah / partikel seru", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u105_s7_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u105_s7_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u105_s7_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

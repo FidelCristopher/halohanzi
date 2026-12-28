@@ -17,7 +17,7 @@ val bab79Stage5Part1Exercises = listOf(
         correctAnswer = "Hebat / luar biasa",
         audioToSpeak = "棒",
         pictureOptions = listOf(
-            PictureOption("u79_s5_p1_opt1_1", "Hebat / luar biasa", "", R.drawable.art_pos_out, true),
+            PictureOption("u79_s5_p1_opt1_1", "Hebat / luar biasa", "", R.drawable.art_expr_wow, true),
             PictureOption("u79_s5_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u79_s5_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u79_s5_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -168,7 +168,7 @@ val bab79Stage5Part2Exercises = listOf(
         correctAnswer = "Terkejut",
         audioToSpeak = "吃惊",
         pictureOptions = listOf(
-            PictureOption("u79_s5_p2_opt2_1", "Terkejut", "", R.drawable.art_action_eat, true),
+            PictureOption("u79_s5_p2_opt2_1", "Terkejut", "", R.drawable.art_emotion_surprise, true),
             PictureOption("u79_s5_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u79_s5_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u79_s5_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)

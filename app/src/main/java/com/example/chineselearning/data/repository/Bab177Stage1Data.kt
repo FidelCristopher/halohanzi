@@ -34,7 +34,7 @@ val bab177Stage1Part1Exercises = listOf(
         correctAnswer = "berubah, bertransformasi",
         audioToSpeak = "转变",
         pictureOptions = listOf(
-            PictureOption("u177_s1_p1_opt2_1", "berubah, bertransformasi", "", R.drawable.art_etq_gift, true),
+            PictureOption("u177_s1_p1_opt2_1", "berubah, bertransformasi", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u177_s1_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u177_s1_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u177_s1_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -151,7 +151,7 @@ val bab177Stage1Part2Exercises = listOf(
         correctAnswer = "berubah, bertransformasi",
         audioToSpeak = "转变",
         pictureOptions = listOf(
-            PictureOption("u177_s1_p2_opt1_1", "berubah, bertransformasi", "", R.drawable.art_gram_future, true),
+            PictureOption("u177_s1_p2_opt1_1", "berubah, bertransformasi", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u177_s1_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u177_s1_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u177_s1_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

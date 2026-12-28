@@ -17,7 +17,7 @@ val bab87Stage6Part1Exercises = listOf(
         correctAnswer = "Kalah",
         audioToSpeak = "输",
         pictureOptions = listOf(
-            PictureOption("u87_s6_p1_opt1_1", "Kalah", "", R.drawable.art_etq_gift, true),
+            PictureOption("u87_s6_p1_opt1_1", "Kalah", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u87_s6_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u87_s6_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u87_s6_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)

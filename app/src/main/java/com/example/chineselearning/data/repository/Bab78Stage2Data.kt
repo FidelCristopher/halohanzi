@@ -168,7 +168,7 @@ val bab78Stage2Part2Exercises = listOf(
         correctAnswer = "Penonton / hadirin",
         audioToSpeak = "观众",
         pictureOptions = listOf(
-            PictureOption("u78_s2_p2_opt2_1", "Penonton / hadirin", "", R.drawable.art_rel_care, true),
+            PictureOption("u78_s2_p2_opt2_1", "Penonton / hadirin", "", R.drawable.art_social_party, true),
             PictureOption("u78_s2_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u78_s2_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u78_s2_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

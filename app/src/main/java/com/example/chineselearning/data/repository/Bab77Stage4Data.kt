@@ -17,7 +17,7 @@ val bab77Stage4Part1Exercises = listOf(
         correctAnswer = "Misalnya / contohnya",
         audioToSpeak = "例如",
         pictureOptions = listOf(
-            PictureOption("u77_s4_p1_opt1_1", "Misalnya / contohnya", "", R.drawable.art_food_noodles, true),
+            PictureOption("u77_s4_p1_opt1_1", "Misalnya / contohnya", "", R.drawable.art_expr_hey_oh, true),
             PictureOption("u77_s4_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u77_s4_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u77_s4_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)

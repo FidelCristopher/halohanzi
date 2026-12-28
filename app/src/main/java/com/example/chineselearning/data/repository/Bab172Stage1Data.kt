@@ -17,7 +17,7 @@ val bab172Stage1Part1Exercises = listOf(
         correctAnswer = "Berkomunikasi",
         audioToSpeak = "沟通",
         pictureOptions = listOf(
-            PictureOption("u172_s1_p1_opt1_1", "Berkomunikasi", "", R.drawable.art_etq_gift, true),
+            PictureOption("u172_s1_p1_opt1_1", "Berkomunikasi", "", R.drawable.art_social_discussion, true),
             PictureOption("u172_s1_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u172_s1_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u172_s1_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -168,7 +168,7 @@ val bab172Stage1Part2Exercises = listOf(
         correctAnswer = "Kedua belah pihak",
         audioToSpeak = "双方",
         pictureOptions = listOf(
-            PictureOption("u172_s1_p2_opt2_1", "Kedua belah pihak", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u172_s1_p2_opt2_1", "Kedua belah pihak", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u172_s1_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u172_s1_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u172_s1_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)

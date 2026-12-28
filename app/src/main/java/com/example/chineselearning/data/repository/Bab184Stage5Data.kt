@@ -17,7 +17,7 @@ val bab184Stage5Part1Exercises = listOf(
         correctAnswer = "kekurangan, kelemahan",
         audioToSpeak = "短处",
         pictureOptions = listOf(
-            PictureOption("u184_s5_p1_opt1_1", "kekurangan, kelemahan", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u184_s5_p1_opt1_1", "kekurangan, kelemahan", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u184_s5_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u184_s5_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u184_s5_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)

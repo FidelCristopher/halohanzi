@@ -17,7 +17,7 @@ val bab75Stage6Part1Exercises = listOf(
         correctAnswer = "Kaya / berlimpah",
         audioToSpeak = "丰富",
         pictureOptions = listOf(
-            PictureOption("u75_s6_p1_opt1_1", "Kaya / berlimpah", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u75_s6_p1_opt1_1", "Kaya / berlimpah", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u75_s6_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u75_s6_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u75_s6_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)

@@ -17,7 +17,7 @@ val bab76Stage6Part1Exercises = listOf(
         correctAnswer = "Bahkan / menghubungkan",
         audioToSpeak = "连",
         pictureOptions = listOf(
-            PictureOption("u76_s6_p1_opt1_1", "Bahkan / menghubungkan", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u76_s6_p1_opt1_1", "Bahkan / menghubungkan", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u76_s6_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u76_s6_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u76_s6_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)

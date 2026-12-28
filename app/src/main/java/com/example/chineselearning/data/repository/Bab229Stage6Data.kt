@@ -17,7 +17,7 @@ val bab229Stage6Part1Exercises = listOf(
         correctAnswer = "gelisah / tidak tenang",
         audioToSpeak = "不安",
         pictureOptions = listOf(
-            PictureOption("u229_s6_p1_opt1_1", "gelisah / tidak tenang", "", R.drawable.art_med_headache, true),
+            PictureOption("u229_s6_p1_opt1_1", "gelisah / tidak tenang", "", R.drawable.art_emotion_worry, true),
             PictureOption("u229_s6_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u229_s6_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u229_s6_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -168,7 +168,7 @@ val bab229Stage6Part2Exercises = listOf(
         correctAnswer = "diam-diam",
         audioToSpeak = "偷偷",
         pictureOptions = listOf(
-            PictureOption("u229_s6_p2_opt2_1", "diam-diam", "", R.drawable.art_mod_wrong, true),
+            PictureOption("u229_s6_p2_opt2_1", "diam-diam", "", R.drawable.art_expr_shh_quiet, true),
             PictureOption("u229_s6_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u229_s6_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u229_s6_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)

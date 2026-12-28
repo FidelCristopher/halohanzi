@@ -168,7 +168,7 @@ val bab145Stage6Part2Exercises = listOf(
         correctAnswer = "berisik, ramai",
         audioToSpeak = "闹",
         pictureOptions = listOf(
-            PictureOption("u145_s6_p2_opt2_1", "berisik, ramai", "", R.drawable.art_digi_internet, true),
+            PictureOption("u145_s6_p2_opt2_1", "berisik, ramai", "", R.drawable.art_social_party, true),
             PictureOption("u145_s6_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u145_s6_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u145_s6_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)

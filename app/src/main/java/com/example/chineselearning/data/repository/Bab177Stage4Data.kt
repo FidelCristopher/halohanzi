@@ -34,7 +34,7 @@ val bab177Stage4Part1Exercises = listOf(
         correctAnswer = "mengolah, memproses",
         audioToSpeak = "加工",
         pictureOptions = listOf(
-            PictureOption("u177_s4_p1_opt2_1", "mengolah, memproses", "", R.drawable.art_weather_snow, true),
+            PictureOption("u177_s4_p1_opt2_1", "mengolah, memproses", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u177_s4_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u177_s4_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u177_s4_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -151,7 +151,7 @@ val bab177Stage4Part2Exercises = listOf(
         correctAnswer = "mengolah, memproses",
         audioToSpeak = "加工",
         pictureOptions = listOf(
-            PictureOption("u177_s4_p2_opt1_1", "mengolah, memproses", "", R.drawable.art_weather_snow, true),
+            PictureOption("u177_s4_p2_opt1_1", "mengolah, memproses", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u177_s4_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u177_s4_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u177_s4_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)

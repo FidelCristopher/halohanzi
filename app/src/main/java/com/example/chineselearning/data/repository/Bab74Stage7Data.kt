@@ -17,7 +17,7 @@ val bab74Stage7Part1Exercises = listOf(
         correctAnswer = "Berdiskusi / berunding",
         audioToSpeak = "商量",
         pictureOptions = listOf(
-            PictureOption("u74_s7_p1_opt1_1", "Berdiskusi / berunding", "", R.drawable.art_work_office, true),
+            PictureOption("u74_s7_p1_opt1_1", "Berdiskusi / berunding", "", R.drawable.art_social_discussion, true),
             PictureOption("u74_s7_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u74_s7_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u74_s7_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)

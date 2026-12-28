@@ -17,7 +17,7 @@ val bab58Stage4Part1Exercises = listOf(
         correctAnswer = "Gugup / tegang",
         audioToSpeak = "紧张",
         pictureOptions = listOf(
-            PictureOption("u58_s4_p1_opt1_1", "Gugup / tegang", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u58_s4_p1_opt1_1", "Gugup / tegang", "", R.drawable.art_emotion_worry, true),
             PictureOption("u58_s4_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u58_s4_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u58_s4_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)

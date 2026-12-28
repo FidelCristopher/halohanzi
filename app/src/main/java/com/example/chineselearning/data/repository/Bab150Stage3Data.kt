@@ -17,7 +17,7 @@ val bab150Stage3Part1Exercises = listOf(
         correctAnswer = "Berpikir mendalam",
         audioToSpeak = "思考",
         pictureOptions = listOf(
-            PictureOption("u150_s3_p1_opt1_1", "Berpikir mendalam", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u150_s3_p1_opt1_1", "Berpikir mendalam", "", R.drawable.art_expr_hmm_think, true),
             PictureOption("u150_s3_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u150_s3_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u150_s3_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)

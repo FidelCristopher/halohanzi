@@ -168,7 +168,7 @@ val bab188Stage2Part2Exercises = listOf(
         correctAnswer = "sedih / risau",
         audioToSpeak = "愁",
         pictureOptions = listOf(
-            PictureOption("u188_s2_p2_opt2_1", "sedih / risau", "", R.drawable.art_med_headache, true),
+            PictureOption("u188_s2_p2_opt2_1", "sedih / risau", "", R.drawable.art_emotion_worry, true),
             PictureOption("u188_s2_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u188_s2_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u188_s2_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)

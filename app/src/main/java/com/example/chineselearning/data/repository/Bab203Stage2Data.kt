@@ -168,7 +168,7 @@ val bab203Stage2Part2Exercises = listOf(
         correctAnswer = "mencegah dan mengatasi",
         audioToSpeak = "防治",
         pictureOptions = listOf(
-            PictureOption("u203_s2_p2_opt2_1", "mencegah dan mengatasi", "", R.drawable.art_cloth_bag, true),
+            PictureOption("u203_s2_p2_opt2_1", "mencegah dan mengatasi", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u203_s2_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u203_s2_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u203_s2_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)

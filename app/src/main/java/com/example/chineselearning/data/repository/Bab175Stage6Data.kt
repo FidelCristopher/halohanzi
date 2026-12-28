@@ -168,7 +168,7 @@ val bab175Stage6Part2Exercises = listOf(
         correctAnswer = "Sepertinya / seolah-olah",
         audioToSpeak = "似乎",
         pictureOptions = listOf(
-            PictureOption("u175_s6_p2_opt2_1", "Sepertinya / seolah-olah", "", R.drawable.art_gram_future, true),
+            PictureOption("u175_s6_p2_opt2_1", "Sepertinya / seolah-olah", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u175_s6_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u175_s6_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u175_s6_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)

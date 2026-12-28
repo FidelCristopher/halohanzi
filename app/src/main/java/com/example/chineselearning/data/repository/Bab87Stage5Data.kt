@@ -168,7 +168,7 @@ val bab87Stage5Part2Exercises = listOf(
         correctAnswer = "Mengalahkan",
         audioToSpeak = "打败",
         pictureOptions = listOf(
-            PictureOption("u87_s5_p2_opt2_1", "Mengalahkan", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u87_s5_p2_opt2_1", "Mengalahkan", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u87_s5_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u87_s5_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u87_s5_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

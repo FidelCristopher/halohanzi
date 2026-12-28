@@ -34,7 +34,7 @@ val bab113Stage4Part1Exercises = listOf(
         correctAnswer = "Berusaha meraih",
         audioToSpeak = "争取",
         pictureOptions = listOf(
-            PictureOption("u113_s4_p1_opt2_1", "Berusaha meraih", "", R.drawable.art_digi_internet, true),
+            PictureOption("u113_s4_p1_opt2_1", "Berusaha meraih", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u113_s4_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u113_s4_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u113_s4_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -151,7 +151,7 @@ val bab113Stage4Part2Exercises = listOf(
         correctAnswer = "Berusaha meraih",
         audioToSpeak = "争取",
         pictureOptions = listOf(
-            PictureOption("u113_s4_p2_opt1_1", "Berusaha meraih", "", R.drawable.art_digi_internet, true),
+            PictureOption("u113_s4_p2_opt1_1", "Berusaha meraih", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u113_s4_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u113_s4_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u113_s4_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

@@ -17,7 +17,7 @@ val bab75Stage3Part1Exercises = listOf(
         correctAnswer = "Menambah / meningkat",
         audioToSpeak = "增加",
         pictureOptions = listOf(
-            PictureOption("u75_s3_p1_opt1_1", "Menambah / meningkat", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u75_s3_p1_opt1_1", "Menambah / meningkat", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u75_s3_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u75_s3_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u75_s3_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -168,7 +168,7 @@ val bab75Stage3Part2Exercises = listOf(
         correctAnswer = "Meringankan beban",
         audioToSpeak = "减轻",
         pictureOptions = listOf(
-            PictureOption("u75_s3_p2_opt2_1", "Meringankan beban", "", R.drawable.art_action_eat, true),
+            PictureOption("u75_s3_p2_opt2_1", "Meringankan beban", "", R.drawable.art_emotion_worry, true),
             PictureOption("u75_s3_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u75_s3_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u75_s3_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)

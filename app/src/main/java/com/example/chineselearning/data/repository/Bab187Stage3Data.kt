@@ -168,7 +168,7 @@ val bab187Stage3Part2Exercises = listOf(
         correctAnswer = "merasa terzalimi",
         audioToSpeak = "委屈",
         pictureOptions = listOf(
-            PictureOption("u187_s3_p2_opt2_1", "merasa terzalimi", "", R.drawable.art_etq_gift, true),
+            PictureOption("u187_s3_p2_opt2_1", "merasa terzalimi", "", R.drawable.art_emotion_worry, true),
             PictureOption("u187_s3_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u187_s3_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u187_s3_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)

@@ -17,7 +17,7 @@ val bab193Stage4Part1Exercises = listOf(
         correctAnswer = "berat (beban/hati)",
         audioToSpeak = "沉重",
         pictureOptions = listOf(
-            PictureOption("u193_s4_p1_opt1_1", "berat (beban/hati)", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u193_s4_p1_opt1_1", "berat (beban/hati)", "", R.drawable.art_emotion_worry, true),
             PictureOption("u193_s4_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u193_s4_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u193_s4_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)

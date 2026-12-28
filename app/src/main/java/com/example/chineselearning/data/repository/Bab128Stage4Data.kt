@@ -168,7 +168,7 @@ val bab128Stage4Part2Exercises = listOf(
         correctAnswer = "tidak pernah",
         audioToSpeak = "从不",
         pictureOptions = listOf(
-            PictureOption("u128_s4_p2_opt2_1", "tidak pernah", "", R.drawable.art_fam_home, true),
+            PictureOption("u128_s4_p2_opt2_1", "tidak pernah", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u128_s4_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u128_s4_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u128_s4_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)

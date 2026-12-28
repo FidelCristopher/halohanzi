@@ -17,7 +17,7 @@ val bab158Stage7Part1Exercises = listOf(
         correctAnswer = "Berpisah",
         audioToSpeak = "别",
         pictureOptions = listOf(
-            PictureOption("u158_s7_p1_opt1_1", "Berpisah", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u158_s7_p1_opt1_1", "Berpisah", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u158_s7_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u158_s7_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u158_s7_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)

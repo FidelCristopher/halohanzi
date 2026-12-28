@@ -34,7 +34,7 @@ val bab59Stage5Part1Exercises = listOf(
         correctAnswer = "Ceroboh",
         audioToSpeak = "粗心",
         pictureOptions = listOf(
-            PictureOption("u59_s5_p1_opt2_1", "Ceroboh", "", R.drawable.art_med_healthy, true),
+            PictureOption("u59_s5_p1_opt2_1", "Ceroboh", "", R.drawable.art_expr_oops_sorry, true),
             PictureOption("u59_s5_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u59_s5_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u59_s5_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -151,7 +151,7 @@ val bab59Stage5Part2Exercises = listOf(
         correctAnswer = "Ceroboh",
         audioToSpeak = "粗心",
         pictureOptions = listOf(
-            PictureOption("u59_s5_p2_opt1_1", "Ceroboh", "", R.drawable.art_med_healthy, true),
+            PictureOption("u59_s5_p2_opt1_1", "Ceroboh", "", R.drawable.art_expr_oops_sorry, true),
             PictureOption("u59_s5_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u59_s5_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u59_s5_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

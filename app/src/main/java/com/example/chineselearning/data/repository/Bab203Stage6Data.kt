@@ -17,7 +17,7 @@ val bab203Stage6Part1Exercises = listOf(
         correctAnswer = "pesanan (order)",
         audioToSpeak = "订单",
         pictureOptions = listOf(
-            PictureOption("u203_s6_p1_opt1_1", "pesanan (order)", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u203_s6_p1_opt1_1", "pesanan (order)", "", R.drawable.art_pay_cashier, true),
             PictureOption("u203_s6_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u203_s6_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u203_s6_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)

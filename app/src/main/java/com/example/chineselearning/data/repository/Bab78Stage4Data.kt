@@ -34,7 +34,7 @@ val bab78Stage4Part1Exercises = listOf(
         correctAnswer = "Tidak puas",
         audioToSpeak = "不满",
         pictureOptions = listOf(
-            PictureOption("u78_s4_p1_opt2_1", "Tidak puas", "", R.drawable.art_trophy_celebration, true),
+            PictureOption("u78_s4_p1_opt2_1", "Tidak puas", "", R.drawable.art_expr_cheer_yay, true),
             PictureOption("u78_s4_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u78_s4_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u78_s4_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -151,7 +151,7 @@ val bab78Stage4Part2Exercises = listOf(
         correctAnswer = "Tidak puas",
         audioToSpeak = "不满",
         pictureOptions = listOf(
-            PictureOption("u78_s4_p2_opt1_1", "Tidak puas", "", R.drawable.art_trophy_celebration, true),
+            PictureOption("u78_s4_p2_opt1_1", "Tidak puas", "", R.drawable.art_expr_cheer_yay, true),
             PictureOption("u78_s4_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u78_s4_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u78_s4_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -168,7 +168,7 @@ val bab78Stage4Part2Exercises = listOf(
         correctAnswer = "Meminta maaf",
         audioToSpeak = "道歉",
         pictureOptions = listOf(
-            PictureOption("u78_s4_p2_opt2_1", "Meminta maaf", "", R.drawable.art_trans_train_station, true),
+            PictureOption("u78_s4_p2_opt2_1", "Meminta maaf", "", R.drawable.art_expr_oops_sorry, true),
             PictureOption("u78_s4_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u78_s4_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u78_s4_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)

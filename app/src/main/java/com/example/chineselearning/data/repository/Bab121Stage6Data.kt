@@ -34,7 +34,7 @@ val bab121Stage6Part1Exercises = listOf(
         correctAnswer = "Hebat / luar biasa",
         audioToSpeak = "了不起",
         pictureOptions = listOf(
-            PictureOption("u121_s6_p1_opt2_1", "Hebat / luar biasa", "", R.drawable.art_pos_out, true),
+            PictureOption("u121_s6_p1_opt2_1", "Hebat / luar biasa", "", R.drawable.art_expr_wow, true),
             PictureOption("u121_s6_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u121_s6_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u121_s6_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -150,7 +150,7 @@ val bab121Stage6Part2Exercises = listOf(
         correctAnswer = "Hebat / luar biasa",
         audioToSpeak = "了不起",
         pictureOptions = listOf(
-            PictureOption("u121_s6_p2_opt1_1", "Hebat / luar biasa", "", R.drawable.art_pos_out, true),
+            PictureOption("u121_s6_p2_opt1_1", "Hebat / luar biasa", "", R.drawable.art_expr_wow, true),
             PictureOption("u121_s6_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u121_s6_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u121_s6_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)

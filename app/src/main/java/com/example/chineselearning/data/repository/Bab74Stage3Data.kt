@@ -17,7 +17,7 @@ val bab74Stage3Part1Exercises = listOf(
         correctAnswer = "Bahan / materi",
         audioToSpeak = "材料",
         pictureOptions = listOf(
-            PictureOption("u74_s3_p1_opt1_1", "Bahan / materi", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u74_s3_p1_opt1_1", "Bahan / materi", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u74_s3_p1_opt1_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u74_s3_p1_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u74_s3_p1_opt1_4", "burung", "", R.drawable.art_nature_bird, false)

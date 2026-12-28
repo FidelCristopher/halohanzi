@@ -17,7 +17,7 @@ val bab216Stage6Part1Exercises = listOf(
         correctAnswer = "diperbincangkan hangat",
         audioToSpeak = "热议",
         pictureOptions = listOf(
-            PictureOption("u216_s6_p1_opt1_1", "diperbincangkan hangat", "", R.drawable.art_weather_hot, true),
+            PictureOption("u216_s6_p1_opt1_1", "diperbincangkan hangat", "", R.drawable.art_social_discussion, true),
             PictureOption("u216_s6_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u216_s6_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u216_s6_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

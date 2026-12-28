@@ -17,7 +17,7 @@ val bab69Stage7Part1Exercises = listOf(
         correctAnswer = "Mengangkat / beri contoh",
         audioToSpeak = "举",
         pictureOptions = listOf(
-            PictureOption("u69_s7_p1_opt1_1", "Mengangkat / beri contoh", "", R.drawable.art_digi_internet, true),
+            PictureOption("u69_s7_p1_opt1_1", "Mengangkat / beri contoh", "", R.drawable.art_expr_hey_oh, true),
             PictureOption("u69_s7_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u69_s7_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u69_s7_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)

@@ -34,7 +34,7 @@ val bab113Stage2Part1Exercises = listOf(
         correctAnswer = "Menyalahkan / aneh",
         audioToSpeak = "怪",
         pictureOptions = listOf(
-            PictureOption("u113_s2_p1_opt2_1", "Menyalahkan / aneh", "", R.drawable.art_etq_bow, true),
+            PictureOption("u113_s2_p1_opt2_1", "Menyalahkan / aneh", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u113_s2_p1_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u113_s2_p1_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u113_s2_p1_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
@@ -151,7 +151,7 @@ val bab113Stage2Part2Exercises = listOf(
         correctAnswer = "Menyalahkan / aneh",
         audioToSpeak = "怪",
         pictureOptions = listOf(
-            PictureOption("u113_s2_p2_opt1_1", "Menyalahkan / aneh", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u113_s2_p2_opt1_1", "Menyalahkan / aneh", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u113_s2_p2_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u113_s2_p2_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u113_s2_p2_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)

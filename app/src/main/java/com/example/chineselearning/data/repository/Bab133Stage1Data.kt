@@ -168,7 +168,7 @@ val bab133Stage1Part2Exercises = listOf(
         correctAnswer = "tak terduga, kecelakaan",
         audioToSpeak = "意外",
         pictureOptions = listOf(
-            PictureOption("u133_s1_p2_opt2_1", "tak terduga, kecelakaan", "", R.drawable.art_pos_out, true),
+            PictureOption("u133_s1_p2_opt2_1", "tak terduga, kecelakaan", "", R.drawable.art_emotion_surprise, true),
             PictureOption("u133_s1_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u133_s1_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u133_s1_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

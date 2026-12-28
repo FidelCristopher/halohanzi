@@ -168,7 +168,7 @@ val bab73Stage4Part2Exercises = listOf(
         correctAnswer = "Lebih rendah dari",
         audioToSpeak = "低于",
         pictureOptions = listOf(
-            PictureOption("u73_s4_p2_opt2_1", "Lebih rendah dari", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u73_s4_p2_opt2_1", "Lebih rendah dari", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u73_s4_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u73_s4_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u73_s4_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)

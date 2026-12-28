@@ -17,7 +17,7 @@ val bab106Stage2Part1Exercises = listOf(
         correctAnswer = "Oh (paham)",
         audioToSpeak = "哦",
         pictureOptions = listOf(
-            PictureOption("u106_s2_p1_opt1_1", "Oh (paham)", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u106_s2_p1_opt1_1", "Oh (paham)", "", R.drawable.art_expr_hey_oh, true),
             PictureOption("u106_s2_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u106_s2_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u106_s2_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
@@ -34,7 +34,7 @@ val bab106Stage2Part1Exercises = listOf(
         correctAnswer = "Wah / ah",
         audioToSpeak = "呀",
         pictureOptions = listOf(
-            PictureOption("u106_s2_p1_opt2_1", "Wah / ah", "", R.drawable.art_edu_study, true),
+            PictureOption("u106_s2_p1_opt2_1", "Wah / ah", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u106_s2_p1_opt2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u106_s2_p1_opt2_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u106_s2_p1_opt2_4", "celana", "", R.drawable.art_cloth_pants, false)
@@ -151,7 +151,7 @@ val bab106Stage2Part2Exercises = listOf(
         correctAnswer = "Wah / ah",
         audioToSpeak = "呀",
         pictureOptions = listOf(
-            PictureOption("u106_s2_p2_opt1_1", "Wah / ah", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u106_s2_p2_opt1_1", "Wah / ah", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u106_s2_p2_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u106_s2_p2_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u106_s2_p2_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)

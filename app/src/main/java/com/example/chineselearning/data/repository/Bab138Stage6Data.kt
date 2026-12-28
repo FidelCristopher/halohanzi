@@ -17,7 +17,7 @@ val bab138Stage6Part1Exercises = listOf(
         correctAnswer = "puas; memenuhi",
         audioToSpeak = "满足",
         pictureOptions = listOf(
-            PictureOption("u138_s6_p1_opt1_1", "puas; memenuhi", "", R.drawable.art_trophy_celebration, true),
+            PictureOption("u138_s6_p1_opt1_1", "puas; memenuhi", "", R.drawable.art_expr_cheer_yay, true),
             PictureOption("u138_s6_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u138_s6_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u138_s6_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

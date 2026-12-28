@@ -17,7 +17,7 @@ val bab201Stage7Part1Exercises = listOf(
         correctAnswer = "ceroboh / asal-asalan",
         audioToSpeak = "马虎",
         pictureOptions = listOf(
-            PictureOption("u201_s7_p1_opt1_1", "ceroboh / asal-asalan", "", R.drawable.art_mod_wrong, true),
+            PictureOption("u201_s7_p1_opt1_1", "ceroboh / asal-asalan", "", R.drawable.art_expr_oops_sorry, true),
             PictureOption("u201_s7_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u201_s7_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u201_s7_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)

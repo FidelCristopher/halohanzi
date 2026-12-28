@@ -17,7 +17,7 @@ val bab204Stage6Part1Exercises = listOf(
         correctAnswer = "jerih payah",
         audioToSpeak = "艰辛",
         pictureOptions = listOf(
-            PictureOption("u204_s6_p1_opt1_1", "jerih payah", "", R.drawable.art_fam_father, true),
+            PictureOption("u204_s6_p1_opt1_1", "jerih payah", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u204_s6_p1_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u204_s6_p1_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u204_s6_p1_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

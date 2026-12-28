@@ -34,7 +34,7 @@ val bab202Stage5Part1Exercises = listOf(
         correctAnswer = "cicilan / bertahap",
         audioToSpeak = "分期",
         pictureOptions = listOf(
-            PictureOption("u202_s5_p1_opt2_1", "cicilan / bertahap", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u202_s5_p1_opt2_1", "cicilan / bertahap", "", R.drawable.art_pay_cashier, true),
             PictureOption("u202_s5_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u202_s5_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u202_s5_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -151,7 +151,7 @@ val bab202Stage5Part2Exercises = listOf(
         correctAnswer = "cicilan / bertahap",
         audioToSpeak = "分期",
         pictureOptions = listOf(
-            PictureOption("u202_s5_p2_opt1_1", "cicilan / bertahap", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u202_s5_p2_opt1_1", "cicilan / bertahap", "", R.drawable.art_pay_cashier, true),
             PictureOption("u202_s5_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u202_s5_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u202_s5_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

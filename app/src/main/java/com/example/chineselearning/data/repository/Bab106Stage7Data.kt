@@ -168,7 +168,7 @@ val bab106Stage7Part2Exercises = listOf(
         correctAnswer = "Lambat / perlahan",
         audioToSpeak = "缓慢",
         pictureOptions = listOf(
-            PictureOption("u106_s7_p2_opt2_1", "Lambat / perlahan", "", R.drawable.art_gram_future, true),
+            PictureOption("u106_s7_p2_opt2_1", "Lambat / perlahan", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u106_s7_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u106_s7_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u106_s7_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)

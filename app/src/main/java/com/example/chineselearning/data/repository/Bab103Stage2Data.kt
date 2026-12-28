@@ -34,7 +34,7 @@ val bab103Stage2Part1Exercises = listOf(
         correctAnswer = "Namun / padahal",
         audioToSpeak = "却",
         pictureOptions = listOf(
-            PictureOption("u103_s2_p1_opt2_1", "Namun / padahal", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u103_s2_p1_opt2_1", "Namun / padahal", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u103_s2_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u103_s2_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u103_s2_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -151,7 +151,7 @@ val bab103Stage2Part2Exercises = listOf(
         correctAnswer = "Namun / padahal",
         audioToSpeak = "却",
         pictureOptions = listOf(
-            PictureOption("u103_s2_p2_opt1_1", "Namun / padahal", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u103_s2_p2_opt1_1", "Namun / padahal", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u103_s2_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u103_s2_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u103_s2_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)

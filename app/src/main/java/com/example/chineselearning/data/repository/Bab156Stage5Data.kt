@@ -168,7 +168,7 @@ val bab156Stage5Part2Exercises = listOf(
         correctAnswer = "Meminta / permohonan",
         audioToSpeak = "请求",
         pictureOptions = listOf(
-            PictureOption("u156_s5_p2_opt2_1", "Meminta / permohonan", "", R.drawable.art_food_noodles, true),
+            PictureOption("u156_s5_p2_opt2_1", "Meminta / permohonan", "", R.drawable.art_expr_hey_oh, true),
             PictureOption("u156_s5_p2_opt2_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u156_s5_p2_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u156_s5_p2_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)

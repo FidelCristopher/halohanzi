@@ -168,7 +168,7 @@ val bab101Stage5Part2Exercises = listOf(
         correctAnswer = "Sudah / telah",
         audioToSpeak = "已",
         pictureOptions = listOf(
-            PictureOption("u101_s5_p2_opt2_1", "Sudah / telah", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u101_s5_p2_opt2_1", "Sudah / telah", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u101_s5_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u101_s5_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u101_s5_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)

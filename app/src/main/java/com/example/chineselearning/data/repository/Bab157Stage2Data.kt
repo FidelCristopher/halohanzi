@@ -17,7 +17,7 @@ val bab157Stage2Part1Exercises = listOf(
         correctAnswer = "Konferensi / rapat umum",
         audioToSpeak = "大会",
         pictureOptions = listOf(
-            PictureOption("u157_s2_p1_opt1_1", "Konferensi / rapat umum", "", R.drawable.art_work_gentleman, true),
+            PictureOption("u157_s2_p1_opt1_1", "Konferensi / rapat umum", "", R.drawable.art_social_discussion, true),
             PictureOption("u157_s2_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u157_s2_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u157_s2_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)

@@ -168,7 +168,7 @@ val bab174Stage7Part2Exercises = listOf(
         correctAnswer = "Diam-diam / pelan-pelan",
         audioToSpeak = "悄悄",
         pictureOptions = listOf(
-            PictureOption("u174_s7_p2_opt2_1", "Diam-diam / pelan-pelan", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u174_s7_p2_opt2_1", "Diam-diam / pelan-pelan", "", R.drawable.art_expr_shh_quiet, true),
             PictureOption("u174_s7_p2_opt2_2", "roti", "", R.drawable.art_food_bread, false),
             PictureOption("u174_s7_p2_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u174_s7_p2_opt2_4", "burung", "", R.drawable.art_nature_bird, false)

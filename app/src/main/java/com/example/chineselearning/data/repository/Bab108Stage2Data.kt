@@ -168,7 +168,7 @@ val bab108Stage2Part2Exercises = listOf(
         correctAnswer = "Penyesalan / disayangkan",
         audioToSpeak = "遗憾",
         pictureOptions = listOf(
-            PictureOption("u108_s2_p2_opt2_1", "Penyesalan / disayangkan", "", R.drawable.art_rel_care, true),
+            PictureOption("u108_s2_p2_opt2_1", "Penyesalan / disayangkan", "", R.drawable.art_expr_sigh, true),
             PictureOption("u108_s2_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u108_s2_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u108_s2_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)

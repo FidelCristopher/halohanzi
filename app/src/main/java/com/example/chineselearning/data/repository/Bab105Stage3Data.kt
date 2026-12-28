@@ -168,7 +168,7 @@ val bab105Stage3Part2Exercises = listOf(
         correctAnswer = "Apakah atau tidak",
         audioToSpeak = "是否",
         pictureOptions = listOf(
-            PictureOption("u105_s3_p2_opt2_1", "Apakah atau tidak", "", R.drawable.art_digi_internet, true),
+            PictureOption("u105_s3_p2_opt2_1", "Apakah atau tidak", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u105_s3_p2_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u105_s3_p2_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u105_s3_p2_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)

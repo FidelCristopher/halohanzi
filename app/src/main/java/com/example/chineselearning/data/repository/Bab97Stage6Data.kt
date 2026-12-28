@@ -17,7 +17,7 @@ val bab97Stage6Part1Exercises = listOf(
         correctAnswer = "Mohon maaf",
         audioToSpeak = "抱歉",
         pictureOptions = listOf(
-            PictureOption("u97_s6_p1_opt1_1", "Mohon maaf", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u97_s6_p1_opt1_1", "Mohon maaf", "", R.drawable.art_expr_oops_sorry, true),
             PictureOption("u97_s6_p1_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u97_s6_p1_opt1_3", "air", "", R.drawable.art_food_water, false),
             PictureOption("u97_s6_p1_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)

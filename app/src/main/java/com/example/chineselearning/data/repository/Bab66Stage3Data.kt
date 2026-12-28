@@ -17,7 +17,7 @@ val bab66Stage3Part1Exercises = listOf(
         correctAnswer = "Gaji / upah",
         audioToSpeak = "工资",
         pictureOptions = listOf(
-            PictureOption("u66_s3_p1_opt1_1", "Gaji / upah", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u66_s3_p1_opt1_1", "Gaji / upah", "", R.drawable.art_expr_oh_my, true),
             PictureOption("u66_s3_p1_opt1_2", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u66_s3_p1_opt1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
             PictureOption("u66_s3_p1_opt1_4", "bunga", "", R.drawable.art_nature_flower, false)
@@ -34,7 +34,7 @@ val bab66Stage3Part1Exercises = listOf(
         correctAnswer = "Membayar",
         audioToSpeak = "支付",
         pictureOptions = listOf(
-            PictureOption("u66_s3_p1_opt2_1", "Membayar", "", R.drawable.art_log_question, true),
+            PictureOption("u66_s3_p1_opt2_1", "Membayar", "", R.drawable.art_pay_cashier, true),
             PictureOption("u66_s3_p1_opt2_2", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u66_s3_p1_opt2_3", "payung", "", R.drawable.art_cloth_umbrella, false),
             PictureOption("u66_s3_p1_opt2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -151,7 +151,7 @@ val bab66Stage3Part2Exercises = listOf(
         correctAnswer = "Membayar",
         audioToSpeak = "支付",
         pictureOptions = listOf(
-            PictureOption("u66_s3_p2_opt1_1", "Membayar", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u66_s3_p2_opt1_1", "Membayar", "", R.drawable.art_pay_cashier, true),
             PictureOption("u66_s3_p2_opt1_2", "nasi", "", R.drawable.art_food_rice, false),
             PictureOption("u66_s3_p2_opt1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u66_s3_p2_opt1_4", "mie", "", R.drawable.art_food_noodles, false)
