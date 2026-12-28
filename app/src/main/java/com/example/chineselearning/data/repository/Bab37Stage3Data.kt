@@ -19,9 +19,7 @@ val bab37Stage3Part1Exercises = listOf(
         correctAnswer = "utara",
         audioToSpeak = "北",
         pictureOptions = listOf(
-                        PictureOption("u37_s3_p1_p1_1", "utara", "", R.drawable.art_pos_up, true),
-            PictureOption("u37_s3_p1_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u37_s3_p1_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u37_s3_p1_p1_1", "utara", "", R.drawable.art_pos_up, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab37Stage3Part1Exercises = listOf(
         correctAnswer = "daerah utara",
         audioToSpeak = "北方",
         pictureOptions = listOf(
-                        PictureOption("u37_s3_p1_p2_1", "daerah utara", "", R.drawable.art_city_plaza, true),
-            PictureOption("u37_s3_p1_p2_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u37_s3_p1_p2_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u37_s3_p1_p2_1", "daerah utara", "", R.drawable.art_city_plaza, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab37Stage3Part2Exercises = listOf(
         correctAnswer = "daerah utara",
         audioToSpeak = "北方",
         pictureOptions = listOf(
-                        PictureOption("u37_s3_p2_p1_1", "daerah utara", "", R.drawable.art_city_plaza, true),
-            PictureOption("u37_s3_p2_p1_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u37_s3_p2_p1_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u37_s3_p2_p1_1", "daerah utara", "", R.drawable.art_city_plaza, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab37Stage3Part2Exercises = listOf(
         correctAnswer = "timur laut",
         audioToSpeak = "东北",
         pictureOptions = listOf(
-                        PictureOption("u37_s3_p2_p2_1", "timur laut", "", R.drawable.art_food_water, true),
-            PictureOption("u37_s3_p2_p2_2", "uang", "", R.drawable.art_yuan_currency, false),
-            PictureOption("u37_s3_p2_p2_3", "melukis", "", R.drawable.art_hobby_painting, false))
+                                                PictureOption("u37_s3_p2_p2_1", "timur laut", "", R.drawable.art_food_water, true))))
         )
     ),
     Exercise(

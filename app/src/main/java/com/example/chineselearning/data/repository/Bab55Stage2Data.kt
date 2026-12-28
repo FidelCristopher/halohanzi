@@ -19,9 +19,7 @@ val bab55Stage2Part1Exercises = listOf(
         correctAnswer = "sambil",
         audioToSpeak = "一边",
         pictureOptions = listOf(
-                        PictureOption("u55_s2_p1_p1_1", "sambil", "", R.drawable.art_tour_travel, true),
-            PictureOption("u55_s2_p1_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u55_s2_p1_p1_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u55_s2_p1_p1_1", "sambil", "", R.drawable.art_tour_travel, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab55Stage2Part1Exercises = listOf(
         correctAnswer = "sama persis",
         audioToSpeak = "一样",
         pictureOptions = listOf(
-                        PictureOption("u55_s2_p1_p2_1", "sama persis", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u55_s2_p1_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u55_s2_p1_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u55_s2_p1_p2_1", "sama persis", "", R.drawable.art_gram_compare_scale, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab55Stage2Part2Exercises = listOf(
         correctAnswer = "sama persis",
         audioToSpeak = "一样",
         pictureOptions = listOf(
-                        PictureOption("u55_s2_p2_p1_1", "sama persis", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u55_s2_p2_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u55_s2_p2_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u55_s2_p2_p1_1", "sama persis", "", R.drawable.art_gram_compare_scale, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab55Stage2Part2Exercises = listOf(
         correctAnswer = "total keseluruhan",
         audioToSpeak = "一共",
         pictureOptions = listOf(
-                        PictureOption("u55_s2_p2_p2_1", "total keseluruhan", "", R.drawable.art_yuan_currency, true),
-            PictureOption("u55_s2_p2_p2_2", "polisi", "", R.drawable.art_law_police_station, false),
-            PictureOption("u55_s2_p2_p2_3", "berlari", "", R.drawable.art_sport_running, false))
+                                                PictureOption("u55_s2_p2_p2_1", "total keseluruhan", "", R.drawable.art_yuan_currency, true))))
         )
     ),
     Exercise(

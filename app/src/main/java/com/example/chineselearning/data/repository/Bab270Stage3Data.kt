@@ -19,9 +19,7 @@ val bab270Stage3Part1Exercises = listOf(
         correctAnswer = "berputar melingkar",
         audioToSpeak = "旋转",
         pictureOptions = listOf(
-                        PictureOption("u270_s3_p1_p1_1", "berputar melingkar", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u270_s3_p1_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u270_s3_p1_p1_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u270_s3_p1_p1_1", "berputar melingkar", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab270Stage3Part1Exercises = listOf(
         correctAnswer = "memutar / berputar",
         audioToSpeak = "转动",
         pictureOptions = listOf(
-                        PictureOption("u270_s3_p1_p2_1", "memutar / berputar", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u270_s3_p1_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u270_s3_p1_p2_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u270_s3_p1_p2_1", "memutar / berputar", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab270Stage3Part2Exercises = listOf(
         correctAnswer = "memutar / berputar",
         audioToSpeak = "转动",
         pictureOptions = listOf(
-                        PictureOption("u270_s3_p2_p1_1", "memutar / berputar", "", R.drawable.art_edu_study, true),
-            PictureOption("u270_s3_p2_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u270_s3_p2_p1_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u270_s3_p2_p1_1", "memutar / berputar", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab270Stage3Part2Exercises = listOf(
         correctAnswer = "berbalik badan",
         audioToSpeak = "转身",
         pictureOptions = listOf(
-                        PictureOption("u270_s3_p2_p2_1", "berbalik badan", "", R.drawable.art_person_single, true),
-            PictureOption("u270_s3_p2_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u270_s3_p2_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u270_s3_p2_p2_1", "berbalik badan", "", R.drawable.art_person_single, true))))
         )
     ),
     Exercise(

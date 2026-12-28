@@ -19,9 +19,7 @@ val bab249Stage4Part1Exercises = listOf(
         correctAnswer = "menyalin catatan",
         audioToSpeak = "抄",
         pictureOptions = listOf(
-                        PictureOption("u249_s4_p1_p1_1", "menyalin catatan", "", R.drawable.art_edu_notebook, true),
-            PictureOption("u249_s4_p1_p1_2", "sepak bola", "", R.drawable.art_sport_soccer, false),
-            PictureOption("u249_s4_p1_p1_3", "payung", "", R.drawable.art_cloth_umbrella, false))
+                                                PictureOption("u249_s4_p1_p1_1", "menyalin catatan", "", R.drawable.art_edu_notebook, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab249Stage4Part1Exercises = listOf(
         correctAnswer = "naik kendaraan",
         audioToSpeak = "乘",
         pictureOptions = listOf(
-                        PictureOption("u249_s4_p1_p2_1", "naik kendaraan", "", R.drawable.art_pos_up, true),
-            PictureOption("u249_s4_p1_p2_2", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u249_s4_p1_p2_3", "hadiah", "", R.drawable.art_etq_gift, false))
+                                                PictureOption("u249_s4_p1_p2_1", "naik kendaraan", "", R.drawable.art_pos_up, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab249Stage4Part2Exercises = listOf(
         correctAnswer = "naik kendaraan",
         audioToSpeak = "乘",
         pictureOptions = listOf(
-                        PictureOption("u249_s4_p2_p1_1", "naik kendaraan", "", R.drawable.art_pos_up, true),
-            PictureOption("u249_s4_p2_p1_2", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u249_s4_p2_p1_3", "hadiah", "", R.drawable.art_etq_gift, false))
+                                                PictureOption("u249_s4_p2_p1_1", "naik kendaraan", "", R.drawable.art_pos_up, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab249Stage4Part2Exercises = listOf(
         correctAnswer = "melangkah",
         audioToSpeak = "迈",
         pictureOptions = listOf(
-                        PictureOption("u249_s4_p2_p2_1", "melangkah", "", R.drawable.art_tour_travel, true),
-            PictureOption("u249_s4_p2_p2_2", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u249_s4_p2_p2_3", "piala", "", R.drawable.art_eval_trophy, false))
+                                                PictureOption("u249_s4_p2_p2_1", "melangkah", "", R.drawable.art_tour_travel, true))))
         )
     ),
     Exercise(

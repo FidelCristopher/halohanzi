@@ -19,9 +19,7 @@ val bab256Stage4Part1Exercises = listOf(
         correctAnswer = "membangun / menciptakan",
         audioToSpeak = "打造",
         pictureOptions = listOf(
-                        PictureOption("u256_s4_p1_p1_1", "membangun / menciptakan", "", R.drawable.art_city_construction, true),
-            PictureOption("u256_s4_p1_p1_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u256_s4_p1_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u256_s4_p1_p1_1", "membangun / menciptakan", "", R.drawable.art_city_construction, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab256Stage4Part1Exercises = listOf(
         correctAnswer = "populer / ramai diminati",
         audioToSpeak = "热门",
         pictureOptions = listOf(
-                        PictureOption("u256_s4_p1_p2_1", "populer / ramai diminati", "", R.drawable.art_city_plaza, true),
-            PictureOption("u256_s4_p1_p2_2", "cerah", "", R.drawable.art_weather_sunny, false),
-            PictureOption("u256_s4_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false))
+                                                PictureOption("u256_s4_p1_p2_1", "populer / ramai diminati", "", R.drawable.art_city_plaza, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab256Stage4Part2Exercises = listOf(
         correctAnswer = "populer / ramai diminati",
         audioToSpeak = "热门",
         pictureOptions = listOf(
-                        PictureOption("u256_s4_p2_p1_1", "populer / ramai diminati", "", R.drawable.art_city_plaza, true),
-            PictureOption("u256_s4_p2_p1_2", "cerah", "", R.drawable.art_weather_sunny, false),
-            PictureOption("u256_s4_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false))
+                                                PictureOption("u256_s4_p2_p1_1", "populer / ramai diminati", "", R.drawable.art_city_plaza, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab256Stage4Part2Exercises = listOf(
         correctAnswer = "jabatan / lowongan posisi",
         audioToSpeak = "职位",
         pictureOptions = listOf(
-                        PictureOption("u256_s4_p2_p2_1", "jabatan / lowongan posisi", "", R.drawable.art_work_office, true),
-            PictureOption("u256_s4_p2_p2_2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u256_s4_p2_p2_3", "buku catatan", "", R.drawable.art_edu_notebook, false))
+                                                PictureOption("u256_s4_p2_p2_1", "jabatan / lowongan posisi", "", R.drawable.art_work_office, true))))
         )
     ),
     Exercise(

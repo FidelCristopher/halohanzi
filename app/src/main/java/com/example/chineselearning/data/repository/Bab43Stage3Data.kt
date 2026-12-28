@@ -19,9 +19,7 @@ val bab43Stage3Part1Exercises = listOf(
         correctAnswer = "pucuk (surat/email)",
         audioToSpeak = "封",
         pictureOptions = listOf(
-                        PictureOption("u43_s3_p1_p1_1", "pucuk (surat/email)", "", R.drawable.art_edu_notebook, true),
-            PictureOption("u43_s3_p1_p1_2", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u43_s3_p1_p1_3", "salju", "", R.drawable.art_weather_snow, false))
+                                                PictureOption("u43_s3_p1_p1_1", "pucuk (surat/email)", "", R.drawable.art_edu_notebook, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab43Stage3Part1Exercises = listOf(
         correctAnswer = "email / surel",
         audioToSpeak = "邮件",
         pictureOptions = listOf(
-                        PictureOption("u43_s3_p1_p2_1", "email / surel", "", R.drawable.art_digi_internet, true),
-            PictureOption("u43_s3_p1_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u43_s3_p1_p2_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u43_s3_p1_p2_1", "email / surel", "", R.drawable.art_digi_internet, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab43Stage3Part2Exercises = listOf(
         correctAnswer = "email / surel",
         audioToSpeak = "邮件",
         pictureOptions = listOf(
-                        PictureOption("u43_s3_p2_p1_1", "email / surel", "", R.drawable.art_digi_internet, true),
-            PictureOption("u43_s3_p2_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u43_s3_p2_p1_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u43_s3_p2_p1_1", "email / surel", "", R.drawable.art_digi_internet, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab43Stage3Part2Exercises = listOf(
         correctAnswer = "kotak surat / inbox",
         audioToSpeak = "邮箱",
         pictureOptions = listOf(
-                        PictureOption("u43_s3_p2_p2_1", "kotak surat / inbox", "", R.drawable.art_edu_notebook, true),
-            PictureOption("u43_s3_p2_p2_2", "pilot", "", R.drawable.art_person_pilot, false),
-            PictureOption("u43_s3_p2_p2_3", "sepak bola", "", R.drawable.art_sport_soccer, false))
+                                                PictureOption("u43_s3_p2_p2_1", "kotak surat / inbox", "", R.drawable.art_edu_notebook, true))))
         )
     ),
     Exercise(

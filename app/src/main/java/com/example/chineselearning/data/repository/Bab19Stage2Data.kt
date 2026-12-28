@@ -19,9 +19,7 @@ val bab19Stage2Part1Exercises = listOf(
         correctAnswer = "daging",
         audioToSpeak = "肉",
         pictureOptions = listOf(
-                        PictureOption("u19_s2_p1_p1_1", "daging", "", R.drawable.art_food_chinese_cuisine, true),
-            PictureOption("u19_s2_p1_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u19_s2_p1_p1_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u19_s2_p1_p1_1", "daging", "", R.drawable.art_food_chinese_cuisine, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab19Stage2Part1Exercises = listOf(
         correctAnswer = "ikan",
         audioToSpeak = "鱼",
         pictureOptions = listOf(
-                        PictureOption("u19_s2_p1_p2_1", "ikan", "", R.drawable.art_food_chinese_cuisine, true),
-            PictureOption("u19_s2_p1_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u19_s2_p1_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u19_s2_p1_p2_1", "ikan", "", R.drawable.art_food_chinese_cuisine, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab19Stage2Part2Exercises = listOf(
         correctAnswer = "daging",
         audioToSpeak = "肉",
         pictureOptions = listOf(
-                        PictureOption("u19_s2_p2_p1_1", "daging", "", R.drawable.art_food_chinese_cuisine, true),
-            PictureOption("u19_s2_p2_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u19_s2_p2_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u19_s2_p2_p1_1", "daging", "", R.drawable.art_food_chinese_cuisine, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab19Stage2Part2Exercises = listOf(
         correctAnswer = "ikan",
         audioToSpeak = "鱼",
         pictureOptions = listOf(
-                        PictureOption("u19_s2_p2_p2_1", "ikan", "", R.drawable.art_food_chinese_cuisine, true),
-            PictureOption("u19_s2_p2_p2_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u19_s2_p2_p2_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u19_s2_p2_p2_1", "ikan", "", R.drawable.art_food_chinese_cuisine, true))))
         )
     ),
     Exercise(

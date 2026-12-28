@@ -19,9 +19,7 @@ val bab248Stage1Part1Exercises = listOf(
         correctAnswer = "kebijakan",
         audioToSpeak = "政策",
         pictureOptions = listOf(
-                        PictureOption("u248_s1_p1_p1_1", "kebijakan", "", R.drawable.art_law_court, true),
-            PictureOption("u248_s1_p1_p1_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u248_s1_p1_p1_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u248_s1_p1_p1_1", "kebijakan", "", R.drawable.art_law_court, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab248Stage1Part1Exercises = listOf(
         correctAnswer = "resmi (pemerintah/lembaga)",
         audioToSpeak = "官方",
         pictureOptions = listOf(
-                        PictureOption("u248_s1_p1_p2_1", "resmi (pemerintah/lembaga)", "", R.drawable.art_law_court, true),
-            PictureOption("u248_s1_p1_p2_2", "hujan", "", R.drawable.art_weather_rain, false),
-            PictureOption("u248_s1_p1_p2_3", "angpao", "", R.drawable.art_cul_hongbao, false))
+                                                PictureOption("u248_s1_p1_p2_1", "resmi (pemerintah/lembaga)", "", R.drawable.art_law_court, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab248Stage1Part2Exercises = listOf(
         correctAnswer = "resmi (pemerintah/lembaga)",
         audioToSpeak = "官方",
         pictureOptions = listOf(
-                        PictureOption("u248_s1_p2_p1_1", "resmi (pemerintah/lembaga)", "", R.drawable.art_law_court, true),
-            PictureOption("u248_s1_p2_p1_2", "hujan", "", R.drawable.art_weather_rain, false),
-            PictureOption("u248_s1_p2_p1_3", "angpao", "", R.drawable.art_cul_hongbao, false))
+                                                PictureOption("u248_s1_p2_p1_1", "resmi (pemerintah/lembaga)", "", R.drawable.art_law_court, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab248Stage1Part2Exercises = listOf(
         correctAnswer = "mekanisme / sistem",
         audioToSpeak = "机制",
         pictureOptions = listOf(
-                        PictureOption("u248_s1_p2_p2_1", "mekanisme / sistem", "", R.drawable.art_law_court, true),
-            PictureOption("u248_s1_p2_p2_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u248_s1_p2_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u248_s1_p2_p2_1", "mekanisme / sistem", "", R.drawable.art_law_court, true))))
         )
     ),
     Exercise(

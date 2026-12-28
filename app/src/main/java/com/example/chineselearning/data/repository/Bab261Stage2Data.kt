@@ -19,9 +19,7 @@ val bab261Stage2Part1Exercises = listOf(
         correctAnswer = "mengenang dengan rindu",
         audioToSpeak = "怀念",
         pictureOptions = listOf(
-                        PictureOption("u261_s2_p1_p1_1", "mengenang dengan rindu", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u261_s2_p1_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u261_s2_p1_p1_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u261_s2_p1_p1_1", "mengenang dengan rindu", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab261Stage2Part1Exercises = listOf(
         correctAnswer = "merindukan",
         audioToSpeak = "思念",
         pictureOptions = listOf(
-                        PictureOption("u261_s2_p1_p2_1", "merindukan", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u261_s2_p1_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u261_s2_p1_p2_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u261_s2_p1_p2_1", "merindukan", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab261Stage2Part2Exercises = listOf(
         correctAnswer = "merindukan",
         audioToSpeak = "思念",
         pictureOptions = listOf(
-                        PictureOption("u261_s2_p2_p1_1", "merindukan", "", R.drawable.art_edu_study, true),
-            PictureOption("u261_s2_p2_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u261_s2_p2_p1_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u261_s2_p2_p1_1", "merindukan", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab261Stage2Part2Exercises = listOf(
         correctAnswer = "berkhayal / fantasi",
         audioToSpeak = "幻想",
         pictureOptions = listOf(
-                        PictureOption("u261_s2_p2_p2_1", "berkhayal / fantasi", "", R.drawable.art_tour_travel, true),
-            PictureOption("u261_s2_p2_p2_2", "polisi", "", R.drawable.art_law_police_station, false),
-            PictureOption("u261_s2_p2_p2_3", "berenang", "", R.drawable.art_sport_swim, false))
+                                                PictureOption("u261_s2_p2_p2_1", "berkhayal / fantasi", "", R.drawable.art_expr_hmm_think, true))))
         )
     ),
     Exercise(

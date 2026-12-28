@@ -19,9 +19,7 @@ val bab45Stage6Part1Exercises = listOf(
         correctAnswer = "tenang / lega hati",
         audioToSpeak = "放心",
         pictureOptions = listOf(
-                        PictureOption("u45_s6_p1_p1_1", "tenang / lega hati", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u45_s6_p1_p1_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u45_s6_p1_p1_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u45_s6_p1_p1_1", "tenang / lega hati", "", R.drawable.art_expr_shh_quiet, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab45Stage6Part1Exercises = listOf(
         correctAnswer = "memperhatikan",
         audioToSpeak = "注意",
         pictureOptions = listOf(
-                        PictureOption("u45_s6_p1_p2_1", "memperhatikan", "", R.drawable.art_edu_study, true),
-            PictureOption("u45_s6_p1_p2_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u45_s6_p1_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u45_s6_p1_p2_1", "memperhatikan", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab45Stage6Part2Exercises = listOf(
         correctAnswer = "memperhatikan",
         audioToSpeak = "注意",
         pictureOptions = listOf(
-                        PictureOption("u45_s6_p2_p1_1", "memperhatikan", "", R.drawable.art_tour_travel, true),
-            PictureOption("u45_s6_p2_p1_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u45_s6_p2_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u45_s6_p2_p1_1", "memperhatikan", "", R.drawable.art_tour_travel, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab45Stage6Part2Exercises = listOf(
         correctAnswer = "dalam hati",
         audioToSpeak = "心里",
         pictureOptions = listOf(
-                        PictureOption("u45_s6_p2_p2_1", "dalam hati", "", R.drawable.art_pos_in, true),
-            PictureOption("u45_s6_p2_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u45_s6_p2_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u45_s6_p2_p2_1", "dalam hati", "", R.drawable.art_pos_in, true))))
         )
     ),
     Exercise(

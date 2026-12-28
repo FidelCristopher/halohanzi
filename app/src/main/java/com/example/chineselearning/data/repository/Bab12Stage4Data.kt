@@ -19,9 +19,7 @@ val bab12Stage4Part1Exercises = listOf(
         correctAnswer = "komputer / laptop",
         audioToSpeak = "电脑",
         pictureOptions = listOf(
-                        PictureOption("u12_s4_p1_p1_1", "komputer / laptop", "", R.drawable.art_work_computer, true),
-            PictureOption("u12_s4_p1_p1_2", "paspor", "", R.drawable.art_tour_passport, false),
-            PictureOption("u12_s4_p1_p1_3", "apotek", "", R.drawable.art_med_pharmacy, false))
+                                                PictureOption("u12_s4_p1_p1_1", "komputer / laptop", "", R.drawable.art_work_computer, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab12Stage4Part1Exercises = listOf(
         correctAnswer = "Tuan / Bapak",
         audioToSpeak = "先生",
         pictureOptions = listOf(
-                        PictureOption("u12_s4_p1_p2_1", "Tuan / Bapak", "", R.drawable.art_fam_father, true),
-            PictureOption("u12_s4_p1_p2_2", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u12_s4_p1_p2_3", "mobil", "", R.drawable.art_trans_car, false))
+                                                PictureOption("u12_s4_p1_p2_1", "Tuan / Bapak", "", R.drawable.art_fam_father, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab12Stage4Part2Exercises = listOf(
         correctAnswer = "komputer / laptop",
         audioToSpeak = "电脑",
         pictureOptions = listOf(
-                        PictureOption("u12_s4_p2_p1_1", "komputer / laptop", "", R.drawable.art_work_computer, true),
-            PictureOption("u12_s4_p2_p1_2", "hotel", "", R.drawable.art_tour_hotel, false),
-            PictureOption("u12_s4_p2_p1_3", "uang", "", R.drawable.art_yuan_currency, false))
+                                                PictureOption("u12_s4_p2_p1_1", "komputer / laptop", "", R.drawable.art_work_computer, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab12Stage4Part2Exercises = listOf(
         correctAnswer = "Tuan / Bapak",
         audioToSpeak = "先生",
         pictureOptions = listOf(
-                        PictureOption("u12_s4_p2_p2_1", "Tuan / Bapak", "", R.drawable.art_fam_father, true),
-            PictureOption("u12_s4_p2_p2_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u12_s4_p2_p2_3", "kereta", "", R.drawable.art_trans_train, false))
+                                                PictureOption("u12_s4_p2_p2_1", "Tuan / Bapak", "", R.drawable.art_fam_father, true))))
         )
     ),
     Exercise(

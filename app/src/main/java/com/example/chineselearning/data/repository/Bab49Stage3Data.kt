@@ -19,9 +19,7 @@ val bab49Stage3Part1Exercises = listOf(
         correctAnswer = "musim dingin",
         audioToSpeak = "冬天",
         pictureOptions = listOf(
-                        PictureOption("u49_s3_p1_p1_1", "musim dingin", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u49_s3_p1_p1_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u49_s3_p1_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u49_s3_p1_p1_1", "musim dingin", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab49Stage3Part1Exercises = listOf(
         correctAnswer = "empat musim",
         audioToSpeak = "四季",
         pictureOptions = listOf(
-                        PictureOption("u49_s3_p1_p2_1", "empat musim", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u49_s3_p1_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u49_s3_p1_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u49_s3_p1_p2_1", "empat musim", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab49Stage3Part2Exercises = listOf(
         correctAnswer = "empat musim",
         audioToSpeak = "四季",
         pictureOptions = listOf(
-                        PictureOption("u49_s3_p2_p1_1", "empat musim", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u49_s3_p2_p1_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u49_s3_p2_p1_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u49_s3_p2_p1_1", "empat musim", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab49Stage3Part2Exercises = listOf(
         correctAnswer = "musim",
         audioToSpeak = "季节",
         pictureOptions = listOf(
-                        PictureOption("u49_s3_p2_p2_1", "musim", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u49_s3_p2_p2_2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u49_s3_p2_p2_3", "buku catatan", "", R.drawable.art_edu_notebook, false))
+                                                PictureOption("u49_s3_p2_p2_1", "musim", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(

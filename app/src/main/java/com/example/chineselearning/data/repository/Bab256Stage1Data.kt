@@ -19,9 +19,7 @@ val bab256Stage1Part1Exercises = listOf(
         correctAnswer = "gelar akademik",
         audioToSpeak = "学位",
         pictureOptions = listOf(
-                        PictureOption("u256_s1_p1_p1_1", "gelar akademik", "", R.drawable.art_edu_school, true),
-            PictureOption("u256_s1_p1_p1_2", "apotek", "", R.drawable.art_med_pharmacy, false),
-            PictureOption("u256_s1_p1_p1_3", "berlari", "", R.drawable.art_sport_running, false))
+                                                PictureOption("u256_s1_p1_p1_1", "gelar akademik", "", R.drawable.art_edu_school, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab256Stage1Part1Exercises = listOf(
         correctAnswer = "dosen pembimbing",
         audioToSpeak = "导师",
         pictureOptions = listOf(
-                        PictureOption("u256_s1_p1_p2_1", "dosen pembimbing", "", R.drawable.art_person_guru, true),
-            PictureOption("u256_s1_p1_p2_2", "uang", "", R.drawable.art_yuan_currency, false),
-            PictureOption("u256_s1_p1_p2_3", "melukis", "", R.drawable.art_hobby_painting, false))
+                                                PictureOption("u256_s1_p1_p2_1", "dosen pembimbing", "", R.drawable.art_person_guru, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab256Stage1Part2Exercises = listOf(
         correctAnswer = "dosen pembimbing",
         audioToSpeak = "导师",
         pictureOptions = listOf(
-                        PictureOption("u256_s1_p2_p1_1", "dosen pembimbing", "", R.drawable.art_person_guru, true),
-            PictureOption("u256_s1_p2_p1_2", "uang", "", R.drawable.art_yuan_currency, false),
-            PictureOption("u256_s1_p2_p1_3", "melukis", "", R.drawable.art_hobby_painting, false))
+                                                PictureOption("u256_s1_p2_p1_1", "dosen pembimbing", "", R.drawable.art_person_guru, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab256Stage1Part2Exercises = listOf(
         correctAnswer = "melanjutkan studi",
         audioToSpeak = "升学",
         pictureOptions = listOf(
-                        PictureOption("u256_s1_p2_p2_1", "melanjutkan studi", "", R.drawable.art_edu_study, true),
-            PictureOption("u256_s1_p2_p2_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u256_s1_p2_p2_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u256_s1_p2_p2_1", "melanjutkan studi", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(

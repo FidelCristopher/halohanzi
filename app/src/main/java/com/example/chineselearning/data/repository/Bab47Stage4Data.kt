@@ -19,9 +19,7 @@ val bab47Stage4Part1Exercises = listOf(
         correctAnswer = "menggemari",
         audioToSpeak = "喜爱",
         pictureOptions = listOf(
-                        PictureOption("u47_s4_p1_p1_1", "menggemari", "", R.drawable.art_rel_couple, true),
-            PictureOption("u47_s4_p1_p1_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u47_s4_p1_p1_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u47_s4_p1_p1_1", "menggemari", "", R.drawable.art_rel_couple, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab47Stage4Part1Exercises = listOf(
         correctAnswer = "mengobrol / berbincang",
         audioToSpeak = "聊",
         pictureOptions = listOf(
-                        PictureOption("u47_s4_p1_p2_1", "mengobrol / berbincang", "", R.drawable.art_body_mouth, true),
-            PictureOption("u47_s4_p1_p2_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u47_s4_p1_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u47_s4_p1_p2_1", "mengobrol / berbincang", "", R.drawable.art_social_discussion, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab47Stage4Part2Exercises = listOf(
         correctAnswer = "mengobrol / berbincang",
         audioToSpeak = "聊",
         pictureOptions = listOf(
-                        PictureOption("u47_s4_p2_p1_1", "mengobrol / berbincang", "", R.drawable.art_body_mouth, true),
-            PictureOption("u47_s4_p2_p1_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u47_s4_p2_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u47_s4_p2_p1_1", "mengobrol / berbincang", "", R.drawable.art_social_discussion, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab47Stage4Part2Exercises = listOf(
         correctAnswer = "ngobrol santai",
         audioToSpeak = "聊天儿",
         pictureOptions = listOf(
-                        PictureOption("u47_s4_p2_p2_1", "ngobrol santai", "", R.drawable.art_body_mouth, true),
-            PictureOption("u47_s4_p2_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u47_s4_p2_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u47_s4_p2_p2_1", "ngobrol santai", "", R.drawable.art_social_discussion, true))))
         )
     ),
     Exercise(

@@ -19,9 +19,7 @@ val bab240Stage3Part1Exercises = listOf(
         correctAnswer = "menghubungkan / koordinasi",
         audioToSpeak = "对接",
         pictureOptions = listOf(
-                        PictureOption("u240_s3_p1_p1_1", "menghubungkan / koordinasi", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u240_s3_p1_p1_2", "bandara", "", R.drawable.art_tour_airport, false),
-            PictureOption("u240_s3_p1_p1_3", "hujan", "", R.drawable.art_weather_rain, false))
+                                                PictureOption("u240_s3_p1_p1_1", "menghubungkan / koordinasi", "", R.drawable.art_social_discussion, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab240Stage3Part1Exercises = listOf(
         correctAnswer = "celah / kekurangan",
         audioToSpeak = "漏洞",
         pictureOptions = listOf(
-                        PictureOption("u240_s3_p1_p2_1", "celah / kekurangan", "", R.drawable.art_mod_wrong, true),
-            PictureOption("u240_s3_p1_p2_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u240_s3_p1_p2_3", "kereta", "", R.drawable.art_trans_train, false))
+                                                PictureOption("u240_s3_p1_p2_1", "celah / kekurangan", "", R.drawable.art_mod_wrong, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab240Stage3Part2Exercises = listOf(
         correctAnswer = "celah / kekurangan",
         audioToSpeak = "漏洞",
         pictureOptions = listOf(
-                        PictureOption("u240_s3_p2_p1_1", "celah / kekurangan", "", R.drawable.art_mod_wrong, true),
-            PictureOption("u240_s3_p2_p1_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u240_s3_p2_p1_3", "kereta", "", R.drawable.art_trans_train, false))
+                                                PictureOption("u240_s3_p2_p1_1", "celah / kekurangan", "", R.drawable.art_mod_wrong, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab240Stage3Part2Exercises = listOf(
         correctAnswer = "terputus / terhenti",
         audioToSpeak = "中断",
         pictureOptions = listOf(
-                        PictureOption("u240_s3_p2_p2_1", "terputus / terhenti", "", R.drawable.art_pos_in, true),
-            PictureOption("u240_s3_p2_p2_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u240_s3_p2_p2_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u240_s3_p2_p2_1", "terputus / terhenti", "", R.drawable.art_pos_in, true))))
         )
     ),
     Exercise(

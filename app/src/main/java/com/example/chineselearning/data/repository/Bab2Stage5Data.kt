@@ -19,9 +19,7 @@ val bab2Stage5Part1Exercises = listOf(
         correctAnswer = "itu",
         audioToSpeak = "那",
         pictureOptions = listOf(
-                        PictureOption("u2_s5_p1_p1_1", "itu", "", R.drawable.art_tour_travel, true),
-            PictureOption("u2_s5_p1_p1_2", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u2_s5_p1_p1_3", "mobil", "", R.drawable.art_trans_car, false))
+                                                PictureOption("u2_s5_p1_p1_1", "itu", "", R.drawable.art_tour_travel, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab2Stage5Part1Exercises = listOf(
         correctAnswer = "siapa",
         audioToSpeak = "谁",
         pictureOptions = listOf(
-                        PictureOption("u2_s5_p1_p2_1", "siapa", "", R.drawable.art_log_question, true),
-            PictureOption("u2_s5_p1_p2_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u2_s5_p1_p2_3", "kereta", "", R.drawable.art_trans_train, false))
+                                                PictureOption("u2_s5_p1_p2_1", "siapa", "", R.drawable.art_log_question, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab2Stage5Part2Exercises = listOf(
         correctAnswer = "itu",
         audioToSpeak = "那",
         pictureOptions = listOf(
-                        PictureOption("u2_s5_p2_p1_1", "itu", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u2_s5_p2_p1_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u2_s5_p2_p1_3", "kereta", "", R.drawable.art_trans_train, false))
+                                                PictureOption("u2_s5_p2_p1_1", "itu", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab2Stage5Part2Exercises = listOf(
         correctAnswer = "siapa",
         audioToSpeak = "谁",
         pictureOptions = listOf(
-                        PictureOption("u2_s5_p2_p2_1", "siapa", "", R.drawable.art_log_question, true),
-            PictureOption("u2_s5_p2_p2_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u2_s5_p2_p2_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u2_s5_p2_p2_1", "siapa", "", R.drawable.art_log_question, true))))
         )
     ),
     Exercise(

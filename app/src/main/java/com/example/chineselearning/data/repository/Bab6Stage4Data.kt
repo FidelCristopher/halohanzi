@@ -19,9 +19,7 @@ val bab6Stage4Part1Exercises = listOf(
         correctAnswer = "anak laki-laki / putra",
         audioToSpeak = "儿子",
         pictureOptions = listOf(
-                        PictureOption("u6_s4_p1_p1_1", "anak laki-laki / putra", "", R.drawable.art_child_boy, true),
-            PictureOption("u6_s4_p1_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u6_s4_p1_p1_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u6_s4_p1_p1_1", "anak laki-laki / putra", "", R.drawable.art_child_boy, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab6Stage4Part1Exercises = listOf(
         correctAnswer = "anak perempuan / putri",
         audioToSpeak = "女儿",
         pictureOptions = listOf(
-                        PictureOption("u6_s4_p1_p2_1", "anak perempuan / putri", "", R.drawable.art_child_girl, true),
-            PictureOption("u6_s4_p1_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u6_s4_p1_p2_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u6_s4_p1_p2_1", "anak perempuan / putri", "", R.drawable.art_child_girl, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab6Stage4Part2Exercises = listOf(
         correctAnswer = "anak laki-laki / putra",
         audioToSpeak = "儿子",
         pictureOptions = listOf(
-                        PictureOption("u6_s4_p2_p1_1", "anak laki-laki / putra", "", R.drawable.art_child_boy, true),
-            PictureOption("u6_s4_p2_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u6_s4_p2_p1_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u6_s4_p2_p1_1", "anak laki-laki / putra", "", R.drawable.art_child_boy, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab6Stage4Part2Exercises = listOf(
         correctAnswer = "anak perempuan / putri",
         audioToSpeak = "女儿",
         pictureOptions = listOf(
-                        PictureOption("u6_s4_p2_p2_1", "anak perempuan / putri", "", R.drawable.art_child_girl, true),
-            PictureOption("u6_s4_p2_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u6_s4_p2_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u6_s4_p2_p2_1", "anak perempuan / putri", "", R.drawable.art_child_girl, true))))
         )
     ),
     Exercise(

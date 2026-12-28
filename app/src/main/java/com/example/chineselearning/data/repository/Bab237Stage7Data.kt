@@ -19,9 +19,7 @@ val bab237Stage7Part1Exercises = listOf(
         correctAnswer = "kura-kura",
         audioToSpeak = "乌龟",
         pictureOptions = listOf(
-                        PictureOption("u237_s7_p1_p1_1", "kura-kura", "", R.drawable.art_edu_study, true),
-            PictureOption("u237_s7_p1_p1_2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u237_s7_p1_p1_3", "buku catatan", "", R.drawable.art_edu_notebook, false))
+                                                PictureOption("u237_s7_p1_p1_1", "kura-kura", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab237Stage7Part1Exercises = listOf(
         correctAnswer = "menenggelamkan / merendam",
         audioToSpeak = "淹没",
         pictureOptions = listOf(
-                        PictureOption("u237_s7_p1_p2_1", "menenggelamkan / merendam", "", R.drawable.art_mod_wrong, true),
-            PictureOption("u237_s7_p1_p2_2", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u237_s7_p1_p2_3", "hadiah", "", R.drawable.art_etq_gift, false))
+                                                PictureOption("u237_s7_p1_p2_1", "menenggelamkan / merendam", "", R.drawable.art_mod_wrong, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab237Stage7Part2Exercises = listOf(
         correctAnswer = "kura-kura",
         audioToSpeak = "乌龟",
         pictureOptions = listOf(
-                        PictureOption("u237_s7_p2_p1_1", "kura-kura", "", R.drawable.art_two_friends, true),
-            PictureOption("u237_s7_p2_p1_2", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u237_s7_p2_p1_3", "hadiah", "", R.drawable.art_etq_gift, false))
+                                                PictureOption("u237_s7_p2_p1_1", "kura-kura", "", R.drawable.art_two_friends, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab237Stage7Part2Exercises = listOf(
         correctAnswer = "menenggelamkan / merendam",
         audioToSpeak = "淹没",
         pictureOptions = listOf(
-                        PictureOption("u237_s7_p2_p2_1", "menenggelamkan / merendam", "", R.drawable.art_mod_wrong, true),
-            PictureOption("u237_s7_p2_p2_2", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u237_s7_p2_p2_3", "piala", "", R.drawable.art_eval_trophy, false))
+                                                PictureOption("u237_s7_p2_p2_1", "menenggelamkan / merendam", "", R.drawable.art_mod_wrong, true))))
         )
     ),
     Exercise(

@@ -19,9 +19,7 @@ val bab269Stage5Part1Exercises = listOf(
         correctAnswer = "mengklik",
         audioToSpeak = "点击",
         pictureOptions = listOf(
-                        PictureOption("u269_s5_p1_p1_1", "mengklik", "", R.drawable.art_time_clock, true),
-            PictureOption("u269_s5_p1_p1_2", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u269_s5_p1_p1_3", "paspor", "", R.drawable.art_tour_passport, false))
+                                                PictureOption("u269_s5_p1_p1_1", "mengklik", "", R.drawable.art_time_clock, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab269Stage5Part1Exercises = listOf(
         correctAnswer = "menyalakan api / membakar semangat",
         audioToSpeak = "点燃",
         pictureOptions = listOf(
-                        PictureOption("u269_s5_p1_p2_1", "menyalakan api / membakar semangat", "", R.drawable.art_trophy_celebration, true),
-            PictureOption("u269_s5_p1_p2_2", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u269_s5_p1_p2_3", "hotel", "", R.drawable.art_tour_hotel, false))
+                                                PictureOption("u269_s5_p1_p2_1", "menyalakan api / membakar semangat", "", R.drawable.art_expr_cheer_yay, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab269Stage5Part2Exercises = listOf(
         correctAnswer = "menyalakan api / membakar semangat",
         audioToSpeak = "点燃",
         pictureOptions = listOf(
-                        PictureOption("u269_s5_p2_p1_1", "menyalakan api / membakar semangat", "", R.drawable.art_trophy_celebration, true),
-            PictureOption("u269_s5_p2_p1_2", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u269_s5_p2_p1_3", "hotel", "", R.drawable.art_tour_hotel, false))
+                                                PictureOption("u269_s5_p2_p1_1", "menyalakan api / membakar semangat", "", R.drawable.art_expr_cheer_yay, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab269Stage5Part2Exercises = listOf(
         correctAnswer = "masa remaja / pubertas",
         audioToSpeak = "青春期",
         pictureOptions = listOf(
-                        PictureOption("u269_s5_p2_p2_1", "masa remaja / pubertas", "", R.drawable.art_child_boy, true),
-            PictureOption("u269_s5_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u269_s5_p2_p2_3", "tomat", "", R.drawable.art_food_tomato, false))
+                                                PictureOption("u269_s5_p2_p2_1", "masa remaja / pubertas", "", R.drawable.art_child_boy, true))))
         )
     ),
     Exercise(

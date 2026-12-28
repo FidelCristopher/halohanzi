@@ -19,9 +19,7 @@ val bab45Stage5Part1Exercises = listOf(
         correctAnswer = "terjadi / berlangsung",
         audioToSpeak = "发生",
         pictureOptions = listOf(
-                        PictureOption("u45_s5_p1_p1_1", "terjadi / berlangsung", "", R.drawable.art_body_hair, true),
-            PictureOption("u45_s5_p1_p1_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u45_s5_p1_p1_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u45_s5_p1_p1_1", "terjadi / berlangsung", "", R.drawable.art_body_hair, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab45Stage5Part1Exercises = listOf(
         correctAnswer = "menyadari / menemukan",
         audioToSpeak = "发现",
         pictureOptions = listOf(
-                        PictureOption("u45_s5_p1_p2_1", "menyadari / menemukan", "", R.drawable.art_body_hair, true),
-            PictureOption("u45_s5_p1_p2_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u45_s5_p1_p2_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u45_s5_p1_p2_1", "menyadari / menemukan", "", R.drawable.art_body_hair, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab45Stage5Part2Exercises = listOf(
         correctAnswer = "menyadari / menemukan",
         audioToSpeak = "发现",
         pictureOptions = listOf(
-                        PictureOption("u45_s5_p2_p1_1", "menyadari / menemukan", "", R.drawable.art_body_hair, true),
-            PictureOption("u45_s5_p2_p1_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u45_s5_p2_p1_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u45_s5_p2_p1_1", "menyadari / menemukan", "", R.drawable.art_body_hair, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab45Stage5Part2Exercises = listOf(
         correctAnswer = "khawatir / cemas",
         audioToSpeak = "担心",
         pictureOptions = listOf(
-                        PictureOption("u45_s5_p2_p2_1", "khawatir / cemas", "", R.drawable.art_mod_wrong, true),
-            PictureOption("u45_s5_p2_p2_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u45_s5_p2_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u45_s5_p2_p2_1", "khawatir / cemas", "", R.drawable.art_emotion_worry, true))))
         )
     ),
     Exercise(

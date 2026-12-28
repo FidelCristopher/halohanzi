@@ -19,9 +19,7 @@ val bab232Stage7Part1Exercises = listOf(
         correctAnswer = "bahan",
         audioToSpeak = "料",
         pictureOptions = listOf(
-                        PictureOption("u232_s7_p1_p1_1", "bahan", "", R.drawable.art_edu_study, true),
-            PictureOption("u232_s7_p1_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u232_s7_p1_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u232_s7_p1_p1_1", "bahan", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab232Stage7Part1Exercises = listOf(
         correctAnswer = "memperkirakan",
         audioToSpeak = "料到",
         pictureOptions = listOf(
-                        PictureOption("u232_s7_p1_p2_1", "memperkirakan", "", R.drawable.art_trans_go, true),
-            PictureOption("u232_s7_p1_p2_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u232_s7_p1_p2_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u232_s7_p1_p2_1", "memperkirakan", "", R.drawable.art_trans_go, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab232Stage7Part2Exercises = listOf(
         correctAnswer = "bahan",
         audioToSpeak = "料",
         pictureOptions = listOf(
-                        PictureOption("u232_s7_p2_p1_1", "bahan", "", R.drawable.art_two_friends, true),
-            PictureOption("u232_s7_p2_p1_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u232_s7_p2_p1_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u232_s7_p2_p1_1", "bahan", "", R.drawable.art_two_friends, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab232Stage7Part2Exercises = listOf(
         correctAnswer = "memperkirakan",
         audioToSpeak = "料到",
         pictureOptions = listOf(
-                        PictureOption("u232_s7_p2_p2_1", "memperkirakan", "", R.drawable.art_trans_go, true),
-            PictureOption("u232_s7_p2_p2_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u232_s7_p2_p2_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u232_s7_p2_p2_1", "memperkirakan", "", R.drawable.art_trans_go, true))))
         )
     ),
     Exercise(

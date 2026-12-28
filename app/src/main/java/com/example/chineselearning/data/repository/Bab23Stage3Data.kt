@@ -19,9 +19,7 @@ val bab23Stage3Part1Exercises = listOf(
         correctAnswer = "tiket pesawat",
         audioToSpeak = "机票",
         pictureOptions = listOf(
-                        PictureOption("u23_s3_p1_p1_1", "tiket pesawat", "", R.drawable.art_tour_airport, true),
-            PictureOption("u23_s3_p1_p1_2", "paspor", "", R.drawable.art_tour_passport, false),
-            PictureOption("u23_s3_p1_p1_3", "uang", "", R.drawable.art_yuan_currency, false))
+                                                PictureOption("u23_s3_p1_p1_1", "tiket pesawat", "", R.drawable.art_tour_airport, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab23Stage3Part1Exercises = listOf(
         correctAnswer = "terbang",
         audioToSpeak = "飞",
         pictureOptions = listOf(
-                        PictureOption("u23_s3_p1_p2_1", "terbang", "", R.drawable.art_nature_bird, true),
-            PictureOption("u23_s3_p1_p2_2", "bandara", "", R.drawable.art_tour_airport, false),
-            PictureOption("u23_s3_p1_p2_3", "hujan", "", R.drawable.art_weather_rain, false))
+                                                PictureOption("u23_s3_p1_p2_1", "terbang", "", R.drawable.art_nature_bird, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab23Stage3Part2Exercises = listOf(
         correctAnswer = "tiket pesawat",
         audioToSpeak = "机票",
         pictureOptions = listOf(
-                        PictureOption("u23_s3_p2_p1_1", "tiket pesawat", "", R.drawable.art_tour_airport, true),
-            PictureOption("u23_s3_p2_p1_2", "hotel", "", R.drawable.art_tour_hotel, false),
-            PictureOption("u23_s3_p2_p1_3", "hujan", "", R.drawable.art_weather_rain, false))
+                                                PictureOption("u23_s3_p2_p1_1", "tiket pesawat", "", R.drawable.art_tour_airport, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab23Stage3Part2Exercises = listOf(
         correctAnswer = "terbang",
         audioToSpeak = "飞",
         pictureOptions = listOf(
-                        PictureOption("u23_s3_p2_p2_1", "terbang", "", R.drawable.art_nature_bird, true),
-            PictureOption("u23_s3_p2_p2_2", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u23_s3_p2_p2_3", "salju", "", R.drawable.art_weather_snow, false))
+                                                PictureOption("u23_s3_p2_p2_1", "terbang", "", R.drawable.art_nature_bird, true))))
         )
     ),
     Exercise(

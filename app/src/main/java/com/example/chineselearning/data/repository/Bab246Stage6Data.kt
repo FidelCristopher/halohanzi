@@ -19,9 +19,7 @@ val bab246Stage6Part1Exercises = listOf(
         correctAnswer = "pulpen tinta",
         audioToSpeak = "钢笔",
         pictureOptions = listOf(
-                        PictureOption("u246_s6_p1_p1_1", "pulpen tinta", "", R.drawable.art_edu_pen_pencil, true),
-            PictureOption("u246_s6_p1_p1_2", "cerah", "", R.drawable.art_weather_sunny, false),
-            PictureOption("u246_s6_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false))
+                                                PictureOption("u246_s6_p1_p1_1", "pulpen tinta", "", R.drawable.art_edu_pen_pencil, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab246Stage6Part1Exercises = listOf(
         correctAnswer = "cincin",
         audioToSpeak = "戒指",
         pictureOptions = listOf(
-                        PictureOption("u246_s6_p1_p2_1", "cincin", "", R.drawable.art_acc_wristwatch, true),
-            PictureOption("u246_s6_p1_p2_2", "sepak bola", "", R.drawable.art_sport_soccer, false),
-            PictureOption("u246_s6_p1_p2_3", "payung", "", R.drawable.art_cloth_umbrella, false))
+                                                PictureOption("u246_s6_p1_p2_1", "cincin", "", R.drawable.art_acc_wristwatch, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab246Stage6Part2Exercises = listOf(
         correctAnswer = "cincin",
         audioToSpeak = "戒指",
         pictureOptions = listOf(
-                        PictureOption("u246_s6_p2_p1_1", "cincin", "", R.drawable.art_acc_wristwatch, true),
-            PictureOption("u246_s6_p2_p1_2", "sepak bola", "", R.drawable.art_sport_soccer, false),
-            PictureOption("u246_s6_p2_p1_3", "payung", "", R.drawable.art_cloth_umbrella, false))
+                                                PictureOption("u246_s6_p2_p1_1", "cincin", "", R.drawable.art_acc_wristwatch, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab246Stage6Part2Exercises = listOf(
         correctAnswer = "jurusan ilmu sosial/sastra",
         audioToSpeak = "文科",
         pictureOptions = listOf(
-                        PictureOption("u246_s6_p2_p2_1", "jurusan ilmu sosial/sastra", "", R.drawable.art_two_friends, true),
-            PictureOption("u246_s6_p2_p2_2", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u246_s6_p2_p2_3", "hadiah", "", R.drawable.art_etq_gift, false))
+                                                PictureOption("u246_s6_p2_p2_1", "jurusan ilmu sosial/sastra", "", R.drawable.art_two_friends, true))))
         )
     ),
     Exercise(

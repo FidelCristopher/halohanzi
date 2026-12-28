@@ -19,9 +19,7 @@ val bab22Stage6Part1Exercises = listOf(
         correctAnswer = "jauh",
         audioToSpeak = "远",
         pictureOptions = listOf(
-                        PictureOption("u22_s6_p1_p1_1", "jauh", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u22_s6_p1_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u22_s6_p1_p1_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u22_s6_p1_p1_1", "jauh", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab22Stage6Part1Exercises = listOf(
         correctAnswer = "dekat",
         audioToSpeak = "近",
         pictureOptions = listOf(
-                        PictureOption("u22_s6_p1_p2_1", "dekat", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u22_s6_p1_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u22_s6_p1_p2_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u22_s6_p1_p2_1", "dekat", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab22Stage6Part2Exercises = listOf(
         correctAnswer = "jauh",
         audioToSpeak = "远",
         pictureOptions = listOf(
-                        PictureOption("u22_s6_p2_p1_1", "jauh", "", R.drawable.art_edu_study, true),
-            PictureOption("u22_s6_p2_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u22_s6_p2_p1_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u22_s6_p2_p1_1", "jauh", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab22Stage6Part2Exercises = listOf(
         correctAnswer = "dekat",
         audioToSpeak = "近",
         pictureOptions = listOf(
-                        PictureOption("u22_s6_p2_p2_1", "dekat", "", R.drawable.art_tour_travel, true),
-            PictureOption("u22_s6_p2_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u22_s6_p2_p2_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u22_s6_p2_p2_1", "dekat", "", R.drawable.art_tour_travel, true))))
         )
     ),
     Exercise(

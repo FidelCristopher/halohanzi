@@ -19,9 +19,7 @@ val bab244Stage6Part1Exercises = listOf(
         correctAnswer = "berpendapat / menganjurkan",
         audioToSpeak = "主张",
         pictureOptions = listOf(
-                        PictureOption("u244_s6_p1_p1_1", "berpendapat / menganjurkan", "", R.drawable.art_two_friends, true),
-            PictureOption("u244_s6_p1_p1_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u244_s6_p1_p1_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u244_s6_p1_p1_1", "berpendapat / menganjurkan", "", R.drawable.art_expr_hmm_think, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab244Stage6Part1Exercises = listOf(
         correctAnswer = "tersebut / seharusnya",
         audioToSpeak = "该",
         pictureOptions = listOf(
-                        PictureOption("u244_s6_p1_p2_1", "tersebut / seharusnya", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u244_s6_p1_p2_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u244_s6_p1_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u244_s6_p1_p2_1", "tersebut / seharusnya", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab244Stage6Part2Exercises = listOf(
         correctAnswer = "tersebut / seharusnya",
         audioToSpeak = "该",
         pictureOptions = listOf(
-                        PictureOption("u244_s6_p2_p1_1", "tersebut / seharusnya", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u244_s6_p2_p1_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u244_s6_p2_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u244_s6_p2_p1_1", "tersebut / seharusnya", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab244Stage6Part2Exercises = listOf(
         correctAnswer = "memungut",
         audioToSpeak = "拾",
         pictureOptions = listOf(
-                        PictureOption("u244_s6_p2_p2_1", "memungut", "", R.drawable.art_yuan_currency, true),
-            PictureOption("u244_s6_p2_p2_2", "cerah", "", R.drawable.art_weather_sunny, false),
-            PictureOption("u244_s6_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false))
+                                                PictureOption("u244_s6_p2_p2_1", "memungut", "", R.drawable.art_yuan_currency, true))))
         )
     ),
     Exercise(

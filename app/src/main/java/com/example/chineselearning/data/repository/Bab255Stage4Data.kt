@@ -19,9 +19,7 @@ val bab255Stage4Part1Exercises = listOf(
         correctAnswer = "rakyat / warga",
         audioToSpeak = "民众",
         pictureOptions = listOf(
-                        PictureOption("u255_s4_p1_p1_1", "rakyat / warga", "", R.drawable.art_rel_neighbor, true),
-            PictureOption("u255_s4_p1_p1_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u255_s4_p1_p1_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u255_s4_p1_p1_1", "rakyat / warga", "", R.drawable.art_rel_neighbor, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab255Stage4Part1Exercises = listOf(
         correctAnswer = "massa / masyarakat",
         audioToSpeak = "群众",
         pictureOptions = listOf(
-                        PictureOption("u255_s4_p1_p2_1", "massa / masyarakat", "", R.drawable.art_rel_neighbor, true),
-            PictureOption("u255_s4_p1_p2_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u255_s4_p1_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u255_s4_p1_p2_1", "massa / masyarakat", "", R.drawable.art_rel_neighbor, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab255Stage4Part2Exercises = listOf(
         correctAnswer = "massa / masyarakat",
         audioToSpeak = "群众",
         pictureOptions = listOf(
-                        PictureOption("u255_s4_p2_p1_1", "massa / masyarakat", "", R.drawable.art_rel_neighbor, true),
-            PictureOption("u255_s4_p2_p1_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u255_s4_p2_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u255_s4_p2_p1_1", "massa / masyarakat", "", R.drawable.art_rel_neighbor, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab255Stage4Part2Exercises = listOf(
         correctAnswer = "publik / adil",
         audioToSpeak = "公",
         pictureOptions = listOf(
-                        PictureOption("u255_s4_p2_p2_1", "publik / adil", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u255_s4_p2_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u255_s4_p2_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u255_s4_p2_p2_1", "publik / adil", "", R.drawable.art_gram_compare_scale, true))))
         )
     ),
     Exercise(

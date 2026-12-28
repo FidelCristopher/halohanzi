@@ -82,6 +82,21 @@ DISTRACTOR_POOL = [
 # Semantic mapping rules ordered from most specific to broader thematic matches.
 # Each entry: (art_name, list_of_indonesian_keywords, list_of_hanzi_keywords)
 SEMANTIC_RULES = [
+    # --- Batch #16 & Batch #17 Part 1: Expressions, Emotions, Social & Cashier ---
+    ("art_expr_hey_oh", ["hai", "hei", "oh", "halo", "panggil", "memanggil", "menegur", "menyapa", "sapaan", "sebutan"], ["喂", "嘿", "嗨", "哎", "呀", "称呼", "招呼"]),
+    ("art_expr_oh_my", ["ya ampun", "aduh", "astaga", "waduh", "celaka", "gawat", "wahai"], ["哎呀", "天哪", "糟糕", "糟了", "哎哟"]),
+    ("art_expr_sigh", ["menghela napas", "hela napas", "sayang sekali", "disayangkan", "menyesal", "penyesalan", "pasrah", "kecewa", "sedih", "murung", "pesimis"], ["唉", "叹气", "可惜", "遗憾", "后悔", "无奈", "失望", "悲观", "难过", "伤心"]),
+    ("art_expr_wow", ["wah", "wow", "luar biasa", "menakjubkan", "kagum", "mengagumkan", "hebat", "keren", "spektakuler", "memukau", "fantastis"], ["哇", "太棒", "了不起", "精彩", "惊叹", "神奇", "出色", "佩服", "赞叹"]),
+    ("art_expr_hmm_think", ["hmm", "berpikir", "memikirkan", "merenung", "pertimbangan", "mempertimbangkan", "ragu", "bimbang", "bingung", "merasa", "berpendapat", "kognisi", "analisis", "menganalisis", "menimbang"], ["嗯", "想", "思考", "考虑", "觉得", "以为", "怀疑", "犹豫", "琢磨", "分析", "认知", "衡量"]),
+    ("art_expr_shh_quiet", ["sst", "diam", "tenang", "hening", "sunyi", "sepi", "jangan berisik", "rahasia", "berbisik", "sabar"], ["嘘", "安静", "静", "沉默", "秘密", "小声", "悄悄", "冷静"]),
+    ("art_expr_cheer_yay", ["hore", "yeay", "semangat", "ayo", "sorak", "bersorak", "ceria", "gembira", "bahagia", "senang", "antusias", "lah", "deh", "dong"], ["加油", "太好了", "高兴", "开心", "快乐", "兴奋", "激动", "欢呼", "啦", "嘛", "哈哈"]),
+    ("art_expr_oops_sorry", ["ups", "maaf", "meminta maaf", "mohon maaf", "ceroboh", "lupa", "malu", "canggung", "tidak sengaja"], ["对不起", "抱歉", "不好意思", "原谅", "粗心", "害羞", "尴尬", "失误"]),
+    ("art_emotion_surprise", ["terkejut", "kaget", "heran", "terheran-heran", "kejutan", "mengejutkan", "tidak disangka", "tiba-tiba", "mendadak", "aneh", "ajaib"], ["惊讶", "吃惊", "大吃一惊", "惊喜", "震惊", "意外", "奇怪", "居然", "竟然", "突然"]),
+    ("art_emotion_worry", ["khawatir", "cemas", "gelisah", "takut", "waswas", "tegang", "stres", "panik", "gugup", "risau", "prihatin"], ["担心", "着急", "焦虑", "紧张", "害怕", "怕", "恐慌", "不安", "忧虑", "烦恼"]),
+    ("art_social_party", ["pesta", "berkumpul", "kumpul-kumpul", "reuni", "perayaan", "merayakan", "jamuan", "ulang tahun", "meriah", "bersulang"], ["聚会", "派对", "晚会", "庆祝", "干杯", "宴会", "聚餐"]),
+    ("art_social_discussion", ["diskusi", "berdiskusi", "rapat", "musyawarah", "berunding", "negosiasi", "debat", "berdebat", "tukar pikiran", "berkomunikasi", "komunikasi", "ngobrol", "berbincang", "wawancara", "konsultasi", "konferensi", "koordinasi"], ["讨论", "商量", "交流", "沟通", "开会", "会议", "谈判", "辩论", "聊天", "谈话", "采访", "协调"]),
+    ("art_pay_cashier", ["kasir", "bayar", "membayar", "pembayaran", "transaksi", "struk", "nota", "tagihan", "bon", "memungut biaya", "kembalian", "tunai", "kartu kredit"], ["收银", "付款", "付钱", "结账", "买单", "消费", "支付", "账单", "发票", "刷卡", "现金", "找钱", "收取"]),
+
     # --- Body parts ---
     ("art_body_ear", ["telinga", "kuping"], ["耳朵", "耳"]),
     ("art_body_face", ["wajah", "muka", "ekspresi", "raut"], ["脸", "面孔", "表情", "面貌", "模样"]),

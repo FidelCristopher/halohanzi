@@ -19,9 +19,7 @@ val bab241Stage4Part1Exercises = listOf(
         correctAnswer = "memadukan / kombinasi",
         audioToSpeak = "搭配",
         pictureOptions = listOf(
-                        PictureOption("u241_s4_p1_p1_1", "memadukan / kombinasi", "", R.drawable.art_food_rice, true),
-            PictureOption("u241_s4_p1_p1_2", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u241_s4_p1_p1_3", "cerah", "", R.drawable.art_weather_sunny, false))
+                                                PictureOption("u241_s4_p1_p1_1", "memadukan / kombinasi", "", R.drawable.art_food_rice, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab241Stage4Part1Exercises = listOf(
         correctAnswer = "melengkapi fasilitas",
         audioToSpeak = "配备",
         pictureOptions = listOf(
-                        PictureOption("u241_s4_p1_p2_1", "melengkapi fasilitas", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u241_s4_p1_p2_2", "pilot", "", R.drawable.art_person_pilot, false),
-            PictureOption("u241_s4_p1_p2_3", "sepak bola", "", R.drawable.art_sport_soccer, false))
+                                                PictureOption("u241_s4_p1_p2_1", "melengkapi fasilitas", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab241Stage4Part2Exercises = listOf(
         correctAnswer = "melengkapi fasilitas",
         audioToSpeak = "配备",
         pictureOptions = listOf(
-                        PictureOption("u241_s4_p2_p1_1", "melengkapi fasilitas", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u241_s4_p2_p1_2", "pilot", "", R.drawable.art_person_pilot, false),
-            PictureOption("u241_s4_p2_p1_3", "sepak bola", "", R.drawable.art_sport_soccer, false))
+                                                PictureOption("u241_s4_p2_p1_1", "melengkapi fasilitas", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab241Stage4Part2Exercises = listOf(
         correctAnswer = "fasilitas pendukung",
         audioToSpeak = "配套",
         pictureOptions = listOf(
-                        PictureOption("u241_s4_p2_p2_1", "fasilitas pendukung", "", R.drawable.art_edu_study, true),
-            PictureOption("u241_s4_p2_p2_2", "polisi", "", R.drawable.art_law_police_station, false),
-            PictureOption("u241_s4_p2_p2_3", "berenang", "", R.drawable.art_sport_swim, false))
+                                                PictureOption("u241_s4_p2_p2_1", "fasilitas pendukung", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(

@@ -19,9 +19,7 @@ val bab42Stage1Part1Exercises = listOf(
         correctAnswer = "ruang kantor",
         audioToSpeak = "办公室",
         pictureOptions = listOf(
-                        PictureOption("u42_s1_p1_p1_1", "ruang kantor", "", R.drawable.art_work_office, true),
-            PictureOption("u42_s1_p1_p1_2", "piala", "", R.drawable.art_eval_trophy, false),
-            PictureOption("u42_s1_p1_p1_3", "polisi", "", R.drawable.art_law_police_station, false))
+                                                PictureOption("u42_s1_p1_p1_1", "ruang kantor", "", R.drawable.art_work_office, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab42Stage1Part1Exercises = listOf(
         correctAnswer = "rekan kerja",
         audioToSpeak = "同事",
         pictureOptions = listOf(
-                        PictureOption("u42_s1_p1_p2_1", "rekan kerja", "", R.drawable.art_rel_handshake, true),
-            PictureOption("u42_s1_p1_p2_2", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u42_s1_p1_p2_3", "mobil", "", R.drawable.art_trans_car, false))
+                                                PictureOption("u42_s1_p1_p2_1", "rekan kerja", "", R.drawable.art_rel_handshake, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab42Stage1Part2Exercises = listOf(
         correctAnswer = "rekan kerja",
         audioToSpeak = "同事",
         pictureOptions = listOf(
-                        PictureOption("u42_s1_p2_p1_1", "rekan kerja", "", R.drawable.art_rel_handshake, true),
-            PictureOption("u42_s1_p2_p1_2", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u42_s1_p2_p1_3", "mobil", "", R.drawable.art_trans_car, false))
+                                                PictureOption("u42_s1_p2_p1_1", "rekan kerja", "", R.drawable.art_rel_handshake, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab42Stage1Part2Exercises = listOf(
         correctAnswer = "manajer",
         audioToSpeak = "经理",
         pictureOptions = listOf(
-                        PictureOption("u42_s1_p2_p2_1", "manajer", "", R.drawable.art_work_gentleman, true),
-            PictureOption("u42_s1_p2_p2_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u42_s1_p2_p2_3", "kereta", "", R.drawable.art_trans_train, false))
+                                                PictureOption("u42_s1_p2_p2_1", "manajer", "", R.drawable.art_work_gentleman, true))))
         )
     ),
     Exercise(

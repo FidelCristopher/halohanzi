@@ -19,9 +19,7 @@ val bab22Stage2Part1Exercises = listOf(
         correctAnswer = "halte / stasiun",
         audioToSpeak = "车站",
         pictureOptions = listOf(
-                        PictureOption("u22_s2_p1_p1_1", "halte / stasiun", "", R.drawable.art_trans_train_station, true),
-            PictureOption("u22_s2_p1_p1_2", "piala", "", R.drawable.art_eval_trophy, false),
-            PictureOption("u22_s2_p1_p1_3", "polisi", "", R.drawable.art_law_police_station, false))
+                                                PictureOption("u22_s2_p1_p1_1", "halte / stasiun", "", R.drawable.art_trans_train_station, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab22Stage2Part1Exercises = listOf(
         correctAnswer = "stasiun / pemberhentian / berdiri",
         audioToSpeak = "站",
         pictureOptions = listOf(
-                        PictureOption("u22_s2_p1_p2_1", "stasiun / pemberhentian / berdiri", "", R.drawable.art_trans_train_station, true),
-            PictureOption("u22_s2_p1_p2_2", "paspor", "", R.drawable.art_tour_passport, false),
-            PictureOption("u22_s2_p1_p2_3", "apotek", "", R.drawable.art_med_pharmacy, false))
+                                                PictureOption("u22_s2_p1_p2_1", "stasiun / pemberhentian / berdiri", "", R.drawable.art_trans_train_station, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab22Stage2Part2Exercises = listOf(
         correctAnswer = "halte / stasiun",
         audioToSpeak = "车站",
         pictureOptions = listOf(
-                        PictureOption("u22_s2_p2_p1_1", "halte / stasiun", "", R.drawable.art_trans_train_station, true),
-            PictureOption("u22_s2_p2_p1_2", "paspor", "", R.drawable.art_tour_passport, false),
-            PictureOption("u22_s2_p2_p1_3", "apotek", "", R.drawable.art_med_pharmacy, false))
+                                                PictureOption("u22_s2_p2_p1_1", "halte / stasiun", "", R.drawable.art_trans_train_station, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab22Stage2Part2Exercises = listOf(
         correctAnswer = "stasiun / pemberhentian / berdiri",
         audioToSpeak = "站",
         pictureOptions = listOf(
-                        PictureOption("u22_s2_p2_p2_1", "stasiun / pemberhentian / berdiri", "", R.drawable.art_trans_train_station, true),
-            PictureOption("u22_s2_p2_p2_2", "hotel", "", R.drawable.art_tour_hotel, false),
-            PictureOption("u22_s2_p2_p2_3", "uang", "", R.drawable.art_yuan_currency, false))
+                                                PictureOption("u22_s2_p2_p2_1", "stasiun / pemberhentian / berdiri", "", R.drawable.art_trans_train_station, true))))
         )
     ),
     Exercise(

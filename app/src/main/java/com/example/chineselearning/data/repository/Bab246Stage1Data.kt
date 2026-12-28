@@ -19,9 +19,7 @@ val bab246Stage1Part1Exercises = listOf(
         correctAnswer = "resmi menurut hukum",
         audioToSpeak = "法定",
         pictureOptions = listOf(
-                        PictureOption("u246_s1_p1_p1_1", "resmi menurut hukum", "", R.drawable.art_law_court, true),
-            PictureOption("u246_s1_p1_p1_2", "polisi", "", R.drawable.art_law_police_station, false),
-            PictureOption("u246_s1_p1_p1_3", "berenang", "", R.drawable.art_sport_swim, false))
+                                                PictureOption("u246_s1_p1_p1_1", "resmi menurut hukum", "", R.drawable.art_law_court, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab246Stage1Part1Exercises = listOf(
         correctAnswer = "peraturan perundang-undangan",
         audioToSpeak = "法规",
         pictureOptions = listOf(
-                        PictureOption("u246_s1_p1_p2_1", "peraturan perundang-undangan", "", R.drawable.art_law_court, true),
-            PictureOption("u246_s1_p1_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u246_s1_p1_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u246_s1_p1_p2_1", "peraturan perundang-undangan", "", R.drawable.art_law_court, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab246Stage1Part2Exercises = listOf(
         correctAnswer = "peraturan perundang-undangan",
         audioToSpeak = "法规",
         pictureOptions = listOf(
-                        PictureOption("u246_s1_p2_p1_1", "peraturan perundang-undangan", "", R.drawable.art_law_court, true),
-            PictureOption("u246_s1_p2_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u246_s1_p2_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u246_s1_p2_p1_1", "peraturan perundang-undangan", "", R.drawable.art_law_court, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab246Stage1Part2Exercises = listOf(
         correctAnswer = "standar / menertibkan",
         audioToSpeak = "规范",
         pictureOptions = listOf(
-                        PictureOption("u246_s1_p2_p2_1", "standar / menertibkan", "", R.drawable.art_edu_exam_test, true),
-            PictureOption("u246_s1_p2_p2_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u246_s1_p2_p2_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u246_s1_p2_p2_1", "standar / menertibkan", "", R.drawable.art_edu_exam_test, true))))
         )
     ),
     Exercise(

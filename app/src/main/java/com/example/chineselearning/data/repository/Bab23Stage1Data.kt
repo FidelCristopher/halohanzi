@@ -19,9 +19,7 @@ val bab23Stage1Part1Exercises = listOf(
         correctAnswer = "berwisata",
         audioToSpeak = "旅游",
         pictureOptions = listOf(
-                        PictureOption("u23_s1_p1_p1_1", "berwisata", "", R.drawable.art_tour_travel, true),
-            PictureOption("u23_s1_p1_p1_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u23_s1_p1_p1_3", "kamera", "", R.drawable.art_digi_camera, false))
+                                                PictureOption("u23_s1_p1_p1_1", "berwisata", "", R.drawable.art_tour_travel, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab23Stage1Part1Exercises = listOf(
         correctAnswer = "luar negeri",
         audioToSpeak = "外国",
         pictureOptions = listOf(
-                        PictureOption("u23_s1_p1_p2_1", "luar negeri", "", R.drawable.art_pos_out, true),
-            PictureOption("u23_s1_p1_p2_2", "mantel", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u23_s1_p1_p2_3", "komputer", "", R.drawable.art_work_computer, false))
+                                                PictureOption("u23_s1_p1_p2_1", "luar negeri", "", R.drawable.art_pos_out, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab23Stage1Part2Exercises = listOf(
         correctAnswer = "berwisata",
         audioToSpeak = "旅游",
         pictureOptions = listOf(
-                        PictureOption("u23_s1_p2_p1_1", "berwisata", "", R.drawable.art_tour_travel, true),
-            PictureOption("u23_s1_p2_p1_2", "mantel", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u23_s1_p2_p1_3", "komputer", "", R.drawable.art_work_computer, false))
+                                                PictureOption("u23_s1_p2_p1_1", "berwisata", "", R.drawable.art_tour_travel, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab23Stage1Part2Exercises = listOf(
         correctAnswer = "luar negeri",
         audioToSpeak = "外国",
         pictureOptions = listOf(
-                        PictureOption("u23_s1_p2_p2_1", "luar negeri", "", R.drawable.art_pos_out, true),
-            PictureOption("u23_s1_p2_p2_2", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u23_s1_p2_p2_3", "mobil", "", R.drawable.art_trans_car, false))
+                                                PictureOption("u23_s1_p2_p2_1", "luar negeri", "", R.drawable.art_pos_out, true))))
         )
     ),
     Exercise(

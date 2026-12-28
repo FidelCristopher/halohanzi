@@ -19,9 +19,7 @@ val bab232Stage1Part1Exercises = listOf(
         correctAnswer = "bahan dan tekstur",
         audioToSpeak = "材质",
         pictureOptions = listOf(
-                        PictureOption("u232_s1_p1_p1_1", "bahan dan tekstur", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u232_s1_p1_p1_2", "mantel", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u232_s1_p1_p1_3", "komputer", "", R.drawable.art_work_computer, false))
+                                                PictureOption("u232_s1_p1_p1_1", "bahan dan tekstur", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab232Stage1Part1Exercises = listOf(
         correctAnswer = "bahan mentah",
         audioToSpeak = "原材料",
         pictureOptions = listOf(
-                        PictureOption("u232_s1_p1_p2_1", "bahan mentah", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u232_s1_p1_p2_2", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u232_s1_p1_p2_3", "mobil", "", R.drawable.art_trans_car, false))
+                                                PictureOption("u232_s1_p1_p2_1", "bahan mentah", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab232Stage1Part2Exercises = listOf(
         correctAnswer = "bahan mentah",
         audioToSpeak = "原材料",
         pictureOptions = listOf(
-                        PictureOption("u232_s1_p2_p1_1", "bahan mentah", "", R.drawable.art_edu_study, true),
-            PictureOption("u232_s1_p2_p1_2", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u232_s1_p2_p1_3", "mobil", "", R.drawable.art_trans_car, false))
+                                                PictureOption("u232_s1_p2_p1_1", "bahan mentah", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab232Stage1Part2Exercises = listOf(
         correctAnswer = "bahan baku",
         audioToSpeak = "原料",
         pictureOptions = listOf(
-                        PictureOption("u232_s1_p2_p2_1", "bahan baku", "", R.drawable.art_tour_travel, true),
-            PictureOption("u232_s1_p2_p2_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u232_s1_p2_p2_3", "kereta", "", R.drawable.art_trans_train, false))
+                                                PictureOption("u232_s1_p2_p2_1", "bahan baku", "", R.drawable.art_tour_travel, true))))
         )
     ),
     Exercise(

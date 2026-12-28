@@ -19,9 +19,7 @@ val bab42Stage6Part1Exercises = listOf(
         correctAnswer = "mengirim / membagi",
         audioToSpeak = "发",
         pictureOptions = listOf(
-                        PictureOption("u42_s6_p1_p1_1", "mengirim / membagi", "", R.drawable.art_trans_go, true),
-            PictureOption("u42_s6_p1_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u42_s6_p1_p1_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u42_s6_p1_p1_1", "mengirim / membagi", "", R.drawable.art_trans_go, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab42Stage6Part1Exercises = listOf(
         correctAnswer = "menerima / mengumpulkan",
         audioToSpeak = "收",
         pictureOptions = listOf(
-                        PictureOption("u42_s6_p1_p2_1", "menerima / mengumpulkan", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u42_s6_p1_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u42_s6_p1_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u42_s6_p1_p2_1", "menerima / mengumpulkan", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab42Stage6Part2Exercises = listOf(
         correctAnswer = "menerima / mengumpulkan",
         audioToSpeak = "收",
         pictureOptions = listOf(
-                        PictureOption("u42_s6_p2_p1_1", "menerima / mengumpulkan", "", R.drawable.art_edu_study, true),
-            PictureOption("u42_s6_p2_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u42_s6_p2_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u42_s6_p2_p1_1", "menerima / mengumpulkan", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab42Stage6Part2Exercises = listOf(
         correctAnswer = "daftar nama",
         audioToSpeak = "名单",
         pictureOptions = listOf(
-                        PictureOption("u42_s6_p2_p2_1", "daftar nama", "", R.drawable.art_edu_notebook, true),
-            PictureOption("u42_s6_p2_p2_2", "apotek", "", R.drawable.art_med_pharmacy, false),
-            PictureOption("u42_s6_p2_p2_3", "berlari", "", R.drawable.art_sport_running, false))
+                                                PictureOption("u42_s6_p2_p2_1", "daftar nama", "", R.drawable.art_edu_notebook, true))))
         )
     ),
     Exercise(

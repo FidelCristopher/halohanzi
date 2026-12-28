@@ -19,9 +19,7 @@ val bab253Stage6Part1Exercises = listOf(
         correctAnswer = "horizontal / mendatar",
         audioToSpeak = "横",
         pictureOptions = listOf(
-                        PictureOption("u253_s6_p1_p1_1", "horizontal / mendatar", "", R.drawable.art_edu_study, true),
-            PictureOption("u253_s6_p1_p1_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u253_s6_p1_p1_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u253_s6_p1_p1_1", "horizontal / mendatar", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab253Stage6Part1Exercises = listOf(
         correctAnswer = "vertikal / tegak",
         audioToSpeak = "竖",
         pictureOptions = listOf(
-                        PictureOption("u253_s6_p1_p2_1", "vertikal / tegak", "", R.drawable.art_tour_travel, true),
-            PictureOption("u253_s6_p1_p2_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u253_s6_p1_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u253_s6_p1_p2_1", "vertikal / tegak", "", R.drawable.art_tour_travel, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab253Stage6Part2Exercises = listOf(
         correctAnswer = "vertikal / tegak",
         audioToSpeak = "竖",
         pictureOptions = listOf(
-                        PictureOption("u253_s6_p2_p1_1", "vertikal / tegak", "", R.drawable.art_two_friends, true),
-            PictureOption("u253_s6_p2_p1_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u253_s6_p2_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u253_s6_p2_p1_1", "vertikal / tegak", "", R.drawable.art_two_friends, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab253Stage6Part2Exercises = listOf(
         correctAnswer = "penggaris / satuan kaki",
         audioToSpeak = "尺",
         pictureOptions = listOf(
-                        PictureOption("u253_s6_p2_p2_1", "penggaris / satuan kaki", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u253_s6_p2_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u253_s6_p2_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u253_s6_p2_p2_1", "penggaris / satuan kaki", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(

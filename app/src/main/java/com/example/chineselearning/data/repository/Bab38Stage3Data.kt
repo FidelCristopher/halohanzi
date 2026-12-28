@@ -19,9 +19,7 @@ val bab38Stage3Part1Exercises = listOf(
         correctAnswer = "mengendarai (sepeda/motor)",
         audioToSpeak = "骑",
         pictureOptions = listOf(
-                        PictureOption("u38_s3_p1_p1_1", "mengendarai (sepeda/motor)", "", R.drawable.art_trans_car, true),
-            PictureOption("u38_s3_p1_p1_2", "apotek", "", R.drawable.art_med_pharmacy, false),
-            PictureOption("u38_s3_p1_p1_3", "berlari", "", R.drawable.art_sport_running, false))
+                                                PictureOption("u38_s3_p1_p1_1", "mengendarai (sepeda/motor)", "", R.drawable.art_trans_car, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab38Stage3Part1Exercises = listOf(
         correctAnswer = "menjemput / menerima",
         audioToSpeak = "接",
         pictureOptions = listOf(
-                        PictureOption("u38_s3_p1_p2_1", "menjemput / menerima", "", R.drawable.art_edu_study, true),
-            PictureOption("u38_s3_p1_p2_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u38_s3_p1_p2_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u38_s3_p1_p2_1", "menjemput / menerima", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab38Stage3Part2Exercises = listOf(
         correctAnswer = "menjemput / menerima",
         audioToSpeak = "接",
         pictureOptions = listOf(
-                        PictureOption("u38_s3_p2_p1_1", "menjemput / menerima", "", R.drawable.art_tour_travel, true),
-            PictureOption("u38_s3_p2_p1_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u38_s3_p2_p1_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u38_s3_p2_p1_1", "menjemput / menerima", "", R.drawable.art_tour_travel, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab38Stage3Part2Exercises = listOf(
         correctAnswer = "lepas landas",
         audioToSpeak = "起飞",
         pictureOptions = listOf(
-                        PictureOption("u38_s3_p2_p2_1", "lepas landas", "", R.drawable.art_pos_out, true),
-            PictureOption("u38_s3_p2_p2_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u38_s3_p2_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u38_s3_p2_p2_1", "lepas landas", "", R.drawable.art_pos_out, true))))
         )
     ),
     Exercise(

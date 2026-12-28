@@ -19,9 +19,7 @@ val bab22Stage7Part1Exercises = listOf(
         correctAnswer = "cepat",
         audioToSpeak = "快",
         pictureOptions = listOf(
-                        PictureOption("u22_s7_p1_p1_1", "cepat", "", R.drawable.art_gram_speedometer, true),
-            PictureOption("u22_s7_p1_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u22_s7_p1_p1_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u22_s7_p1_p1_1", "cepat", "", R.drawable.art_gram_speedometer, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab22Stage7Part1Exercises = listOf(
         correctAnswer = "lambat / pelan",
         audioToSpeak = "慢",
         pictureOptions = listOf(
-                        PictureOption("u22_s7_p1_p2_1", "lambat / pelan", "", R.drawable.art_gram_speedometer, true),
-            PictureOption("u22_s7_p1_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u22_s7_p1_p2_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u22_s7_p1_p2_1", "lambat / pelan", "", R.drawable.art_gram_speedometer, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab22Stage7Part2Exercises = listOf(
         correctAnswer = "lambat / pelan",
         audioToSpeak = "慢",
         pictureOptions = listOf(
-                        PictureOption("u22_s7_p2_p1_1", "lambat / pelan", "", R.drawable.art_gram_speedometer, true),
-            PictureOption("u22_s7_p2_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u22_s7_p2_p1_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u22_s7_p2_p1_1", "lambat / pelan", "", R.drawable.art_gram_speedometer, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab22Stage7Part2Exercises = listOf(
         correctAnswer = "menuju / ke arah",
         audioToSpeak = "往",
         pictureOptions = listOf(
-                        PictureOption("u22_s7_p2_p2_1", "menuju / ke arah", "", R.drawable.art_gram_future, true),
-            PictureOption("u22_s7_p2_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u22_s7_p2_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u22_s7_p2_p2_1", "menuju / ke arah", "", R.drawable.art_gram_future, true))))
         )
     ),
     Exercise(

@@ -19,9 +19,7 @@ val bab252Stage1Part1Exercises = listOf(
         correctAnswer = "memantau / monitoring",
         audioToSpeak = "监测",
         pictureOptions = listOf(
-                        PictureOption("u252_s1_p1_p1_1", "memantau / monitoring", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u252_s1_p1_p1_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u252_s1_p1_p1_3", "kereta", "", R.drawable.art_trans_train, false))
+                                                PictureOption("u252_s1_p1_p1_1", "memantau / monitoring", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab252Stage1Part1Exercises = listOf(
         correctAnswer = "mengawasi",
         audioToSpeak = "监督",
         pictureOptions = listOf(
-                        PictureOption("u252_s1_p1_p2_1", "mengawasi", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u252_s1_p1_p2_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u252_s1_p1_p2_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u252_s1_p1_p2_1", "mengawasi", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab252Stage1Part2Exercises = listOf(
         correctAnswer = "mengawasi",
         audioToSpeak = "监督",
         pictureOptions = listOf(
-                        PictureOption("u252_s1_p2_p1_1", "mengawasi", "", R.drawable.art_edu_study, true),
-            PictureOption("u252_s1_p2_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u252_s1_p2_p1_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u252_s1_p2_p1_1", "mengawasi", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab252Stage1Part2Exercises = listOf(
         correctAnswer = "transparan / bening",
         audioToSpeak = "透明",
         pictureOptions = listOf(
-                        PictureOption("u252_s1_p2_p2_1", "transparan / bening", "", R.drawable.art_tour_travel, true),
-            PictureOption("u252_s1_p2_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u252_s1_p2_p2_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u252_s1_p2_p2_1", "transparan / bening", "", R.drawable.art_tour_travel, true))))
         )
     ),
     Exercise(

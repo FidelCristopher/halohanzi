@@ -19,9 +19,7 @@ val bab31Stage4Part1Exercises = listOf(
         correctAnswer = "wanita",
         audioToSpeak = "女人",
         pictureOptions = listOf(
-                        PictureOption("u31_s4_p1_p1_1", "wanita", "", R.drawable.art_fam_grandmother, true),
-            PictureOption("u31_s4_p1_p1_2", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u31_s4_p1_p1_3", "mobil", "", R.drawable.art_trans_car, false))
+                                                PictureOption("u31_s4_p1_p1_1", "wanita", "", R.drawable.art_fam_grandmother, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab31Stage4Part1Exercises = listOf(
         correctAnswer = "siswa/pemuda laki-laki",
         audioToSpeak = "男生",
         pictureOptions = listOf(
-                        PictureOption("u31_s4_p1_p2_1", "siswa/pemuda laki-laki", "", R.drawable.art_child_boy, true),
-            PictureOption("u31_s4_p1_p2_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u31_s4_p1_p2_3", "kereta", "", R.drawable.art_trans_train, false))
+                                                PictureOption("u31_s4_p1_p2_1", "siswa/pemuda laki-laki", "", R.drawable.art_child_boy, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab31Stage4Part2Exercises = listOf(
         correctAnswer = "siswa/pemuda laki-laki",
         audioToSpeak = "男生",
         pictureOptions = listOf(
-                        PictureOption("u31_s4_p2_p1_1", "siswa/pemuda laki-laki", "", R.drawable.art_child_boy, true),
-            PictureOption("u31_s4_p2_p1_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u31_s4_p2_p1_3", "kereta", "", R.drawable.art_trans_train, false))
+                                                PictureOption("u31_s4_p2_p1_1", "siswa/pemuda laki-laki", "", R.drawable.art_child_boy, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab31Stage4Part2Exercises = listOf(
         correctAnswer = "siswi/pemudi perempuan",
         audioToSpeak = "女生",
         pictureOptions = listOf(
-                        PictureOption("u31_s4_p2_p2_1", "siswi/pemudi perempuan", "", R.drawable.art_fam_grandmother, true),
-            PictureOption("u31_s4_p2_p2_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u31_s4_p2_p2_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u31_s4_p2_p2_1", "siswi/pemudi perempuan", "", R.drawable.art_fam_grandmother, true))))
         )
     ),
     Exercise(

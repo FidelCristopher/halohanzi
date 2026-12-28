@@ -19,9 +19,7 @@ val bab272Stage2Part1Exercises = listOf(
         correctAnswer = "mempersiapkan acara",
         audioToSpeak = "筹备",
         pictureOptions = listOf(
-                        PictureOption("u272_s2_p1_p1_1", "mempersiapkan acara", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u272_s2_p1_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u272_s2_p1_p1_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u272_s2_p1_p1_1", "mempersiapkan acara", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab272Stage2Part1Exercises = listOf(
         correctAnswer = "menerapkan kebijakan",
         audioToSpeak = "推行",
         pictureOptions = listOf(
-                        PictureOption("u272_s2_p1_p2_1", "menerapkan kebijakan", "", R.drawable.art_law_court, true),
-            PictureOption("u272_s2_p1_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u272_s2_p1_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u272_s2_p1_p2_1", "menerapkan kebijakan", "", R.drawable.art_law_court, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab272Stage2Part2Exercises = listOf(
         correctAnswer = "menerapkan kebijakan",
         audioToSpeak = "推行",
         pictureOptions = listOf(
-                        PictureOption("u272_s2_p2_p1_1", "menerapkan kebijakan", "", R.drawable.art_law_court, true),
-            PictureOption("u272_s2_p2_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u272_s2_p2_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u272_s2_p2_p1_1", "menerapkan kebijakan", "", R.drawable.art_law_court, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab272Stage2Part2Exercises = listOf(
         correctAnswer = "menunaikan / memenuhi",
         audioToSpeak = "履行",
         pictureOptions = listOf(
-                        PictureOption("u272_s2_p2_p2_1", "menunaikan / memenuhi", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u272_s2_p2_p2_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u272_s2_p2_p2_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u272_s2_p2_p2_1", "menunaikan / memenuhi", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(

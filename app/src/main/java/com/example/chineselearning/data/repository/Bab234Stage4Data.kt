@@ -19,9 +19,7 @@ val bab234Stage4Part1Exercises = listOf(
         correctAnswer = "kemungkinan / probabilitas",
         audioToSpeak = "概率",
         pictureOptions = listOf(
-                        PictureOption("u234_s4_p1_p1_1", "kemungkinan / probabilitas", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u234_s4_p1_p1_2", "polisi", "", R.drawable.art_law_police_station, false),
-            PictureOption("u234_s4_p1_p1_3", "berenang", "", R.drawable.art_sport_swim, false))
+                                                PictureOption("u234_s4_p1_p1_1", "kemungkinan / probabilitas", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab234Stage4Part1Exercises = listOf(
         correctAnswer = "laju / rasio",
         audioToSpeak = "率",
         pictureOptions = listOf(
-                        PictureOption("u234_s4_p1_p2_1", "laju / rasio", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u234_s4_p1_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u234_s4_p1_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u234_s4_p1_p2_1", "laju / rasio", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab234Stage4Part2Exercises = listOf(
         correctAnswer = "laju / rasio",
         audioToSpeak = "率",
         pictureOptions = listOf(
-                        PictureOption("u234_s4_p2_p1_1", "laju / rasio", "", R.drawable.art_edu_study, true),
-            PictureOption("u234_s4_p2_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u234_s4_p2_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u234_s4_p2_p1_1", "laju / rasio", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab234Stage4Part2Exercises = listOf(
         correctAnswer = "mengeluarkan / output",
         audioToSpeak = "输出",
         pictureOptions = listOf(
-                        PictureOption("u234_s4_p2_p2_1", "mengeluarkan / output", "", R.drawable.art_pos_out, true),
-            PictureOption("u234_s4_p2_p2_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u234_s4_p2_p2_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u234_s4_p2_p2_1", "mengeluarkan / output", "", R.drawable.art_pos_out, true))))
         )
     ),
     Exercise(

@@ -19,9 +19,7 @@ val bab257Stage3Part1Exercises = listOf(
         correctAnswer = "karya tulis / buku ilmiah",
         audioToSpeak = "著作",
         pictureOptions = listOf(
-                        PictureOption("u257_s3_p1_p1_1", "karya tulis / buku ilmiah", "", R.drawable.art_edu_book_chinese, true),
-            PictureOption("u257_s3_p1_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u257_s3_p1_p1_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u257_s3_p1_p1_1", "karya tulis / buku ilmiah", "", R.drawable.art_edu_book_chinese, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab257Stage3Part1Exercises = listOf(
         correctAnswer = "literatur / referensi",
         audioToSpeak = "文献",
         pictureOptions = listOf(
-                        PictureOption("u257_s3_p1_p2_1", "literatur / referensi", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u257_s3_p1_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u257_s3_p1_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u257_s3_p1_p2_1", "literatur / referensi", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab257Stage3Part2Exercises = listOf(
         correctAnswer = "literatur / referensi",
         audioToSpeak = "文献",
         pictureOptions = listOf(
-                        PictureOption("u257_s3_p2_p1_1", "literatur / referensi", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u257_s3_p2_p1_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u257_s3_p2_p1_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u257_s3_p2_p1_1", "literatur / referensi", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab257Stage3Part2Exercises = listOf(
         correctAnswer = "ilmu pengetahuan",
         audioToSpeak = "学问",
         pictureOptions = listOf(
-                        PictureOption("u257_s3_p2_p2_1", "ilmu pengetahuan", "", R.drawable.art_edu_study, true),
-            PictureOption("u257_s3_p2_p2_2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u257_s3_p2_p2_3", "buku catatan", "", R.drawable.art_edu_notebook, false))
+                                                PictureOption("u257_s3_p2_p2_1", "ilmu pengetahuan", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(

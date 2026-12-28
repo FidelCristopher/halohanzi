@@ -19,9 +19,7 @@ val bab240Stage1Part1Exercises = listOf(
         correctAnswer = "laris manis",
         audioToSpeak = "畅销",
         pictureOptions = listOf(
-                        PictureOption("u240_s1_p1_p1_1", "laris manis", "", R.drawable.art_food_cake, true),
-            PictureOption("u240_s1_p1_p1_2", "paspor", "", R.drawable.art_tour_passport, false),
-            PictureOption("u240_s1_p1_p1_3", "apotek", "", R.drawable.art_med_pharmacy, false))
+                                                PictureOption("u240_s1_p1_p1_1", "laris manis", "", R.drawable.art_food_cake, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab240Stage1Part1Exercises = listOf(
         correctAnswer = "mempromosikan / menjual",
         audioToSpeak = "推销",
         pictureOptions = listOf(
-                        PictureOption("u240_s1_p1_p2_1", "mempromosikan / menjual", "", R.drawable.art_shop_mall, true),
-            PictureOption("u240_s1_p1_p2_2", "mantel", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u240_s1_p1_p2_3", "komputer", "", R.drawable.art_work_computer, false))
+                                                PictureOption("u240_s1_p1_p2_1", "mempromosikan / menjual", "", R.drawable.art_shop_mall, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab240Stage1Part2Exercises = listOf(
         correctAnswer = "mempromosikan / menjual",
         audioToSpeak = "推销",
         pictureOptions = listOf(
-                        PictureOption("u240_s1_p2_p1_1", "mempromosikan / menjual", "", R.drawable.art_shop_mall, true),
-            PictureOption("u240_s1_p2_p1_2", "mantel", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u240_s1_p2_p1_3", "komputer", "", R.drawable.art_work_computer, false))
+                                                PictureOption("u240_s1_p2_p1_1", "mempromosikan / menjual", "", R.drawable.art_shop_mall, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab240Stage1Part2Exercises = listOf(
         correctAnswer = "produk olahan",
         audioToSpeak = "制品",
         pictureOptions = listOf(
-                        PictureOption("u240_s1_p2_p2_1", "produk olahan", "", R.drawable.art_shop_mall, true),
-            PictureOption("u240_s1_p2_p2_2", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u240_s1_p2_p2_3", "mobil", "", R.drawable.art_trans_car, false))
+                                                PictureOption("u240_s1_p2_p2_1", "produk olahan", "", R.drawable.art_shop_mall, true))))
         )
     ),
     Exercise(

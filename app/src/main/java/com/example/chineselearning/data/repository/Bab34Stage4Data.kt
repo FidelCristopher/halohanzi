@@ -19,9 +19,7 @@ val bab34Stage4Part1Exercises = listOf(
         correctAnswer = "mangkuk",
         audioToSpeak = "碗",
         pictureOptions = listOf(
-                        PictureOption("u34_s4_p1_p1_1", "mangkuk", "", R.drawable.art_food_cup, true),
-            PictureOption("u34_s4_p1_p1_2", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u34_s4_p1_p1_3", "cerah", "", R.drawable.art_weather_sunny, false))
+                                                PictureOption("u34_s4_p1_p1_1", "mangkuk", "", R.drawable.art_food_cup, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab34Stage4Part1Exercises = listOf(
         correctAnswer = "sendok",
         audioToSpeak = "勺子",
         pictureOptions = listOf(
-                        PictureOption("u34_s4_p1_p2_1", "sendok", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u34_s4_p1_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u34_s4_p1_p2_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u34_s4_p1_p2_1", "sendok", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab34Stage4Part2Exercises = listOf(
         correctAnswer = "sendok",
         audioToSpeak = "勺子",
         pictureOptions = listOf(
-                        PictureOption("u34_s4_p2_p1_1", "sendok", "", R.drawable.art_edu_study, true),
-            PictureOption("u34_s4_p2_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u34_s4_p2_p1_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u34_s4_p2_p1_1", "sendok", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab34Stage4Part2Exercises = listOf(
         correctAnswer = "piring",
         audioToSpeak = "盘子",
         pictureOptions = listOf(
-                        PictureOption("u34_s4_p2_p2_1", "piring", "", R.drawable.art_food_cup, true),
-            PictureOption("u34_s4_p2_p2_2", "polisi", "", R.drawable.art_law_police_station, false),
-            PictureOption("u34_s4_p2_p2_3", "berenang", "", R.drawable.art_sport_swim, false))
+                                                PictureOption("u34_s4_p2_p2_1", "piring", "", R.drawable.art_food_cup, true))))
         )
     ),
     Exercise(

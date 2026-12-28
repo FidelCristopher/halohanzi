@@ -19,9 +19,7 @@ val bab34Stage7Part1Exercises = listOf(
         correctAnswer = "es / dingin",
         audioToSpeak = "冰",
         pictureOptions = listOf(
-                        PictureOption("u34_s7_p1_p1_1", "es / dingin", "", R.drawable.art_weather_cold, true),
-            PictureOption("u34_s7_p1_p1_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u34_s7_p1_p1_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u34_s7_p1_p1_1", "es / dingin", "", R.drawable.art_weather_cold, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab34Stage7Part1Exercises = listOf(
         correctAnswer = "es krim",
         audioToSpeak = "冰激凌",
         pictureOptions = listOf(
-                        PictureOption("u34_s7_p1_p2_1", "es krim", "", R.drawable.art_food_cake, true),
-            PictureOption("u34_s7_p1_p2_2", "uang", "", R.drawable.art_yuan_currency, false),
-            PictureOption("u34_s7_p1_p2_3", "melukis", "", R.drawable.art_hobby_painting, false))
+                                                PictureOption("u34_s7_p1_p2_1", "es krim", "", R.drawable.art_food_cake, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab34Stage7Part2Exercises = listOf(
         correctAnswer = "es / dingin",
         audioToSpeak = "冰",
         pictureOptions = listOf(
-                        PictureOption("u34_s7_p2_p1_1", "es / dingin", "", R.drawable.art_weather_cold, true),
-            PictureOption("u34_s7_p2_p1_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u34_s7_p2_p1_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u34_s7_p2_p1_1", "es / dingin", "", R.drawable.art_weather_cold, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab34Stage7Part2Exercises = listOf(
         correctAnswer = "es krim",
         audioToSpeak = "冰激凌",
         pictureOptions = listOf(
-                        PictureOption("u34_s7_p2_p2_1", "es krim", "", R.drawable.art_food_cake, true),
-            PictureOption("u34_s7_p2_p2_2", "hujan", "", R.drawable.art_weather_rain, false),
-            PictureOption("u34_s7_p2_p2_3", "angpao", "", R.drawable.art_cul_hongbao, false))
+                                                PictureOption("u34_s7_p2_p2_1", "es krim", "", R.drawable.art_food_cake, true))))
         )
     ),
     Exercise(

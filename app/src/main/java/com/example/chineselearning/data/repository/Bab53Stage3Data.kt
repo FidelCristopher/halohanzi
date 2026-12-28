@@ -19,9 +19,7 @@ val bab53Stage3Part1Exercises = listOf(
         correctAnswer = "hanya saja",
         audioToSpeak = "只是",
         pictureOptions = listOf(
-                        PictureOption("u53_s3_p1_p1_1", "hanya saja", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u53_s3_p1_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u53_s3_p1_p1_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u53_s3_p1_p1_1", "hanya saja", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab53Stage3Part1Exercises = listOf(
         correctAnswer = "hanya / cuma",
         audioToSpeak = "只",
         pictureOptions = listOf(
-                        PictureOption("u53_s3_p1_p2_1", "hanya / cuma", "", R.drawable.art_edu_study, true),
-            PictureOption("u53_s3_p1_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u53_s3_p1_p2_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u53_s3_p1_p2_1", "hanya / cuma", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab53Stage3Part2Exercises = listOf(
         correctAnswer = "hanya / cuma",
         audioToSpeak = "只",
         pictureOptions = listOf(
-                        PictureOption("u53_s3_p2_p1_1", "hanya / cuma", "", R.drawable.art_tour_travel, true),
-            PictureOption("u53_s3_p2_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u53_s3_p2_p1_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u53_s3_p2_p1_1", "hanya / cuma", "", R.drawable.art_tour_travel, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab53Stage3Part2Exercises = listOf(
         correctAnswer = "jika / seandainya",
         audioToSpeak = "如果",
         pictureOptions = listOf(
-                        PictureOption("u53_s3_p2_p2_1", "jika / seandainya", "", R.drawable.art_food_tomato, true),
-            PictureOption("u53_s3_p2_p2_2", "polisi", "", R.drawable.art_law_police_station, false),
-            PictureOption("u53_s3_p2_p2_3", "berenang", "", R.drawable.art_sport_swim, false))
+                                                PictureOption("u53_s3_p2_p2_1", "jika / seandainya", "", R.drawable.art_food_tomato, true))))
         )
     ),
     Exercise(

@@ -19,9 +19,7 @@ val bab26Stage2Part1Exercises = listOf(
         correctAnswer = "nyaman / enak badan",
         audioToSpeak = "舒服",
         pictureOptions = listOf(
-                        PictureOption("u26_s2_p1_p1_1", "nyaman / enak badan", "", R.drawable.art_food_chinese_cuisine, true),
-            PictureOption("u26_s2_p1_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u26_s2_p1_p1_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u26_s2_p1_p1_1", "nyaman / enak badan", "", R.drawable.art_food_chinese_cuisine, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab26Stage2Part1Exercises = listOf(
         correctAnswer = "obat",
         audioToSpeak = "药",
         pictureOptions = listOf(
-                        PictureOption("u26_s2_p1_p2_1", "obat", "", R.drawable.art_med_pharmacy, true),
-            PictureOption("u26_s2_p1_p2_2", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u26_s2_p1_p2_3", "cerah", "", R.drawable.art_weather_sunny, false))
+                                                PictureOption("u26_s2_p1_p2_1", "obat", "", R.drawable.art_med_pharmacy, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab26Stage2Part2Exercises = listOf(
         correctAnswer = "nyaman / enak badan",
         audioToSpeak = "舒服",
         pictureOptions = listOf(
-                        PictureOption("u26_s2_p2_p1_1", "nyaman / enak badan", "", R.drawable.art_food_chinese_cuisine, true),
-            PictureOption("u26_s2_p2_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u26_s2_p2_p1_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u26_s2_p2_p1_1", "nyaman / enak badan", "", R.drawable.art_food_chinese_cuisine, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab26Stage2Part2Exercises = listOf(
         correctAnswer = "obat",
         audioToSpeak = "药",
         pictureOptions = listOf(
-                        PictureOption("u26_s2_p2_p2_1", "obat", "", R.drawable.art_med_pharmacy, true),
-            PictureOption("u26_s2_p2_p2_2", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u26_s2_p2_p2_3", "sepak bola", "", R.drawable.art_sport_soccer, false))
+                                                PictureOption("u26_s2_p2_p2_1", "obat", "", R.drawable.art_med_pharmacy, true))))
         )
     ),
     Exercise(

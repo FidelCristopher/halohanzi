@@ -19,9 +19,7 @@ val bab242Stage1Part1Exercises = listOf(
         correctAnswer = "bernegosiasi",
         audioToSpeak = "谈判",
         pictureOptions = listOf(
-                        PictureOption("u242_s1_p1_p1_1", "bernegosiasi", "", R.drawable.art_rel_handshake, true),
-            PictureOption("u242_s1_p1_p1_2", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u242_s1_p1_p1_3", "mobil", "", R.drawable.art_trans_car, false))
+                                                PictureOption("u242_s1_p1_p1_1", "bernegosiasi", "", R.drawable.art_social_discussion, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab242Stage1Part1Exercises = listOf(
         correctAnswer = "membicarakan / berdiskusi",
         audioToSpeak = "谈论",
         pictureOptions = listOf(
-                        PictureOption("u242_s1_p1_p2_1", "membicarakan / berdiskusi", "", R.drawable.art_body_mouth, true),
-            PictureOption("u242_s1_p1_p2_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u242_s1_p1_p2_3", "kereta", "", R.drawable.art_trans_train, false))
+                                                PictureOption("u242_s1_p1_p2_1", "membicarakan / berdiskusi", "", R.drawable.art_social_discussion, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab242Stage1Part2Exercises = listOf(
         correctAnswer = "membicarakan / berdiskusi",
         audioToSpeak = "谈论",
         pictureOptions = listOf(
-                        PictureOption("u242_s1_p2_p1_1", "membicarakan / berdiskusi", "", R.drawable.art_body_mouth, true),
-            PictureOption("u242_s1_p2_p1_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u242_s1_p2_p1_3", "kereta", "", R.drawable.art_trans_train, false))
+                                                PictureOption("u242_s1_p2_p1_1", "membicarakan / berdiskusi", "", R.drawable.art_social_discussion, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab242Stage1Part2Exercises = listOf(
         correctAnswer = "wawancara / bincang",
         audioToSpeak = "访谈",
         pictureOptions = listOf(
-                        PictureOption("u242_s1_p2_p2_1", "wawancara / bincang", "", R.drawable.art_work_office, true),
-            PictureOption("u242_s1_p2_p2_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u242_s1_p2_p2_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u242_s1_p2_p2_1", "wawancara / bincang", "", R.drawable.art_social_discussion, true))))
         )
     ),
     Exercise(

@@ -19,9 +19,7 @@ val bab6Stage2Part1Exercises = listOf(
         correctAnswer = "kakak laki-laki",
         audioToSpeak = "哥哥",
         pictureOptions = listOf(
-                        PictureOption("u6_s2_p1_p1_1", "kakak laki-laki", "", R.drawable.art_child_boy, true),
-            PictureOption("u6_s2_p1_p1_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u6_s2_p1_p1_3", "kereta", "", R.drawable.art_trans_train, false))
+                                                PictureOption("u6_s2_p1_p1_1", "kakak laki-laki", "", R.drawable.art_child_boy, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab6Stage2Part1Exercises = listOf(
         correctAnswer = "kakak perempuan",
         audioToSpeak = "姐姐",
         pictureOptions = listOf(
-                        PictureOption("u6_s2_p1_p2_1", "kakak perempuan", "", R.drawable.art_child_girl, true),
-            PictureOption("u6_s2_p1_p2_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u6_s2_p1_p2_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u6_s2_p1_p2_1", "kakak perempuan", "", R.drawable.art_child_girl, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab6Stage2Part2Exercises = listOf(
         correctAnswer = "kakak laki-laki",
         audioToSpeak = "哥哥",
         pictureOptions = listOf(
-                        PictureOption("u6_s2_p2_p1_1", "kakak laki-laki", "", R.drawable.art_child_boy, true),
-            PictureOption("u6_s2_p2_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u6_s2_p2_p1_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u6_s2_p2_p1_1", "kakak laki-laki", "", R.drawable.art_child_boy, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab6Stage2Part2Exercises = listOf(
         correctAnswer = "kakak perempuan",
         audioToSpeak = "姐姐",
         pictureOptions = listOf(
-                        PictureOption("u6_s2_p2_p2_1", "kakak perempuan", "", R.drawable.art_child_girl, true),
-            PictureOption("u6_s2_p2_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u6_s2_p2_p2_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u6_s2_p2_p2_1", "kakak perempuan", "", R.drawable.art_child_girl, true))))
         )
     ),
     Exercise(

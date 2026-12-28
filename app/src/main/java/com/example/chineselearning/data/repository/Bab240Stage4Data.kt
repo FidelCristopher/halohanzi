@@ -19,9 +19,7 @@ val bab240Stage4Part1Exercises = listOf(
         correctAnswer = "berjuang / perjuangan",
         audioToSpeak = "斗争",
         pictureOptions = listOf(
-                        PictureOption("u240_s4_p1_p1_1", "berjuang / perjuangan", "", R.drawable.art_sport_fitness, true),
-            PictureOption("u240_s4_p1_p1_2", "bandara", "", R.drawable.art_tour_airport, false),
-            PictureOption("u240_s4_p1_p1_3", "salju", "", R.drawable.art_weather_snow, false))
+                                                PictureOption("u240_s4_p1_p1_1", "berjuang / perjuangan", "", R.drawable.art_sport_fitness, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab240Stage4Part1Exercises = listOf(
         correctAnswer = "menghadapi / melawan",
         audioToSpeak = "对抗",
         pictureOptions = listOf(
-                        PictureOption("u240_s4_p1_p2_1", "menghadapi / melawan", "", R.drawable.art_pos_front, true),
-            PictureOption("u240_s4_p1_p2_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u240_s4_p1_p2_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u240_s4_p1_p2_1", "menghadapi / melawan", "", R.drawable.art_pos_front, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab240Stage4Part2Exercises = listOf(
         correctAnswer = "menghadapi / melawan",
         audioToSpeak = "对抗",
         pictureOptions = listOf(
-                        PictureOption("u240_s4_p2_p1_1", "menghadapi / melawan", "", R.drawable.art_pos_front, true),
-            PictureOption("u240_s4_p2_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u240_s4_p2_p1_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u240_s4_p2_p1_1", "menghadapi / melawan", "", R.drawable.art_pos_front, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab240Stage4Part2Exercises = listOf(
         correctAnswer = "berlawanan / bertentangan",
         audioToSpeak = "对立",
         pictureOptions = listOf(
-                        PictureOption("u240_s4_p2_p2_1", "berlawanan / bertentangan", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u240_s4_p2_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u240_s4_p2_p2_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u240_s4_p2_p2_1", "berlawanan / bertentangan", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(

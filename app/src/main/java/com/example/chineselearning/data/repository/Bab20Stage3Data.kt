@@ -19,9 +19,7 @@ val bab20Stage3Part1Exercises = listOf(
         correctAnswer = "di depan",
         audioToSpeak = "前面",
         pictureOptions = listOf(
-                        PictureOption("u20_s3_p1_p1_1", "di depan", "", R.drawable.art_pos_front, true),
-            PictureOption("u20_s3_p1_p1_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u20_s3_p1_p1_3", "jam tangan", "", R.drawable.art_acc_wristwatch, false))
+                                                PictureOption("u20_s3_p1_p1_1", "di depan", "", R.drawable.art_pos_front, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab20Stage3Part1Exercises = listOf(
         correctAnswer = "di belakang",
         audioToSpeak = "后面",
         pictureOptions = listOf(
-                        PictureOption("u20_s3_p1_p2_1", "di belakang", "", R.drawable.art_pos_right, true),
-            PictureOption("u20_s3_p1_p2_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u20_s3_p1_p2_3", "kamera", "", R.drawable.art_digi_camera, false))
+                                                PictureOption("u20_s3_p1_p2_1", "di belakang", "", R.drawable.art_pos_right, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab20Stage3Part2Exercises = listOf(
         correctAnswer = "di depan",
         audioToSpeak = "前面",
         pictureOptions = listOf(
-                        PictureOption("u20_s3_p2_p1_1", "di depan", "", R.drawable.art_pos_front, true),
-            PictureOption("u20_s3_p2_p1_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u20_s3_p2_p1_3", "kamera", "", R.drawable.art_digi_camera, false))
+                                                PictureOption("u20_s3_p2_p1_1", "di depan", "", R.drawable.art_pos_front, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab20Stage3Part2Exercises = listOf(
         correctAnswer = "di belakang",
         audioToSpeak = "后面",
         pictureOptions = listOf(
-                        PictureOption("u20_s3_p2_p2_1", "di belakang", "", R.drawable.art_pos_right, true),
-            PictureOption("u20_s3_p2_p2_2", "mantel", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u20_s3_p2_p2_3", "komputer", "", R.drawable.art_work_computer, false))
+                                                PictureOption("u20_s3_p2_p2_1", "di belakang", "", R.drawable.art_pos_right, true))))
         )
     ),
     Exercise(

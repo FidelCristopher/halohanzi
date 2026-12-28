@@ -19,9 +19,7 @@ val bab268Stage4Part1Exercises = listOf(
         correctAnswer = "keterbatasan / terbatas",
         audioToSpeak = "局限",
         pictureOptions = listOf(
-                        PictureOption("u268_s4_p1_p1_1", "keterbatasan / terbatas", "", R.drawable.art_pos_up, true),
-            PictureOption("u268_s4_p1_p1_2", "berenang", "", R.drawable.art_sport_swim, false),
-            PictureOption("u268_s4_p1_p1_3", "nasi", "", R.drawable.art_food_rice, false))
+                                                PictureOption("u268_s4_p1_p1_1", "keterbatasan / terbatas", "", R.drawable.art_pos_up, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab268Stage4Part1Exercises = listOf(
         correctAnswer = "batas waktu / tenggat",
         audioToSpeak = "期限",
         pictureOptions = listOf(
-                        PictureOption("u268_s4_p1_p2_1", "batas waktu / tenggat", "", R.drawable.art_time_clock, true),
-            PictureOption("u268_s4_p1_p2_2", "berlari", "", R.drawable.art_sport_running, false),
-            PictureOption("u268_s4_p1_p2_3", "mi", "", R.drawable.art_food_noodles, false))
+                                                PictureOption("u268_s4_p1_p2_1", "batas waktu / tenggat", "", R.drawable.art_time_clock, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab268Stage4Part2Exercises = listOf(
         correctAnswer = "batas waktu / tenggat",
         audioToSpeak = "期限",
         pictureOptions = listOf(
-                        PictureOption("u268_s4_p2_p1_1", "batas waktu / tenggat", "", R.drawable.art_time_clock, true),
-            PictureOption("u268_s4_p2_p1_2", "berlari", "", R.drawable.art_sport_running, false),
-            PictureOption("u268_s4_p2_p1_3", "mi", "", R.drawable.art_food_noodles, false))
+                                                PictureOption("u268_s4_p2_p1_1", "batas waktu / tenggat", "", R.drawable.art_time_clock, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab268Stage4Part2Exercises = listOf(
         correctAnswer = "lengkap serba ada",
         audioToSpeak = "齐全",
         pictureOptions = listOf(
-                        PictureOption("u268_s4_p2_p2_1", "lengkap serba ada", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u268_s4_p2_p2_2", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u268_s4_p2_p2_3", "paspor", "", R.drawable.art_tour_passport, false))
+                                                PictureOption("u268_s4_p2_p2_1", "lengkap serba ada", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(

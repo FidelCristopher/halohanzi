@@ -19,9 +19,7 @@ val bab37Stage4Part1Exercises = listOf(
         correctAnswer = "tenggara",
         audioToSpeak = "东南",
         pictureOptions = listOf(
-                        PictureOption("u37_s4_p1_p1_1", "tenggara", "", R.drawable.art_pos_down, true),
-            PictureOption("u37_s4_p1_p1_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u37_s4_p1_p1_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u37_s4_p1_p1_1", "tenggara", "", R.drawable.art_pos_down, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab37Stage4Part1Exercises = listOf(
         correctAnswer = "barat laut",
         audioToSpeak = "西北",
         pictureOptions = listOf(
-                        PictureOption("u37_s4_p1_p2_1", "barat laut", "", R.drawable.art_food_water, true),
-            PictureOption("u37_s4_p1_p2_2", "uang", "", R.drawable.art_yuan_currency, false),
-            PictureOption("u37_s4_p1_p2_3", "melukis", "", R.drawable.art_hobby_painting, false))
+                                                PictureOption("u37_s4_p1_p2_1", "barat laut", "", R.drawable.art_food_water, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab37Stage4Part2Exercises = listOf(
         correctAnswer = "barat laut",
         audioToSpeak = "西北",
         pictureOptions = listOf(
-                        PictureOption("u37_s4_p2_p1_1", "barat laut", "", R.drawable.art_food_water, true),
-            PictureOption("u37_s4_p2_p1_2", "uang", "", R.drawable.art_yuan_currency, false),
-            PictureOption("u37_s4_p2_p1_3", "melukis", "", R.drawable.art_hobby_painting, false))
+                                                PictureOption("u37_s4_p2_p1_1", "barat laut", "", R.drawable.art_food_water, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab37Stage4Part2Exercises = listOf(
         correctAnswer = "barat daya",
         audioToSpeak = "西南",
         pictureOptions = listOf(
-                        PictureOption("u37_s4_p2_p2_1", "barat daya", "", R.drawable.art_pos_left, true),
-            PictureOption("u37_s4_p2_p2_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u37_s4_p2_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u37_s4_p2_p2_1", "barat daya", "", R.drawable.art_pos_left, true))))
         )
     ),
     Exercise(

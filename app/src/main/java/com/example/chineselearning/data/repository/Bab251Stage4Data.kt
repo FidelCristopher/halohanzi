@@ -19,9 +19,7 @@ val bab251Stage4Part1Exercises = listOf(
         correctAnswer = "mewakili / agen",
         audioToSpeak = "代理",
         pictureOptions = listOf(
-                        PictureOption("u251_s4_p1_p1_1", "mewakili / agen", "", R.drawable.art_two_friends, true),
-            PictureOption("u251_s4_p1_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u251_s4_p1_p1_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u251_s4_p1_p1_1", "mewakili / agen", "", R.drawable.art_two_friends, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab251Stage4Part1Exercises = listOf(
         correctAnswer = "menyelenggarakan",
         audioToSpeak = "主办",
         pictureOptions = listOf(
-                        PictureOption("u251_s4_p1_p2_1", "menyelenggarakan", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u251_s4_p1_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u251_s4_p1_p2_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u251_s4_p1_p2_1", "menyelenggarakan", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab251Stage4Part2Exercises = listOf(
         correctAnswer = "menyelenggarakan",
         audioToSpeak = "主办",
         pictureOptions = listOf(
-                        PictureOption("u251_s4_p2_p1_1", "menyelenggarakan", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u251_s4_p2_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u251_s4_p2_p1_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u251_s4_p2_p1_1", "menyelenggarakan", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab251Stage4Part2Exercises = listOf(
         correctAnswer = "saat ini / masa kini",
         audioToSpeak = "当下",
         pictureOptions = listOf(
-                        PictureOption("u251_s4_p2_p2_1", "saat ini / masa kini", "", R.drawable.art_time_clock, true),
-            PictureOption("u251_s4_p2_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u251_s4_p2_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u251_s4_p2_p2_1", "saat ini / masa kini", "", R.drawable.art_time_clock, true))))
         )
     ),
     Exercise(

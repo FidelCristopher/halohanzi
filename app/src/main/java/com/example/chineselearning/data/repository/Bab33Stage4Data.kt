@@ -19,9 +19,7 @@ val bab33Stage4Part1Exercises = listOf(
         correctAnswer = "pasang (sepatu/kaus kaki)",
         audioToSpeak = "双",
         pictureOptions = listOf(
-                        PictureOption("u33_s4_p1_p1_1", "pasang (sepatu/kaus kaki)", "", R.drawable.art_cloth_shoes, true),
-            PictureOption("u33_s4_p1_p1_2", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u33_s4_p1_p1_3", "salju", "", R.drawable.art_weather_snow, false))
+                                                PictureOption("u33_s4_p1_p1_1", "pasang (sepatu/kaus kaki)", "", R.drawable.art_cloth_shoes, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab33Stage4Part1Exercises = listOf(
         correctAnswer = "menyikat / menggesek kartu",
         audioToSpeak = "刷",
         pictureOptions = listOf(
-                        PictureOption("u33_s4_p1_p2_1", "menyikat / menggesek kartu", "", R.drawable.art_tour_passport, true),
-            PictureOption("u33_s4_p1_p2_2", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u33_s4_p1_p2_3", "cerah", "", R.drawable.art_weather_sunny, false))
+                                                PictureOption("u33_s4_p1_p2_1", "menyikat / menggesek kartu", "", R.drawable.art_tour_passport, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab33Stage4Part2Exercises = listOf(
         correctAnswer = "menyikat / menggesek kartu",
         audioToSpeak = "刷",
         pictureOptions = listOf(
-                        PictureOption("u33_s4_p2_p1_1", "menyikat / menggesek kartu", "", R.drawable.art_tour_passport, true),
-            PictureOption("u33_s4_p2_p1_2", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u33_s4_p2_p1_3", "cerah", "", R.drawable.art_weather_sunny, false))
+                                                PictureOption("u33_s4_p2_p1_1", "menyikat / menggesek kartu", "", R.drawable.art_tour_passport, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab33Stage4Part2Exercises = listOf(
         correctAnswer = "mengganti / menukar",
         audioToSpeak = "换",
         pictureOptions = listOf(
-                        PictureOption("u33_s4_p2_p2_1", "mengganti / menukar", "", R.drawable.art_food_restaurant, true),
-            PictureOption("u33_s4_p2_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u33_s4_p2_p2_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u33_s4_p2_p2_1", "mengganti / menukar", "", R.drawable.art_food_restaurant, true))))
         )
     ),
     Exercise(

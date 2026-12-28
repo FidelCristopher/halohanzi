@@ -19,9 +19,7 @@ val bab43Stage2Part1Exercises = listOf(
         correctAnswer = "koran cetak",
         audioToSpeak = "报纸",
         pictureOptions = listOf(
-                        PictureOption("u43_s2_p1_p1_1", "koran cetak", "", R.drawable.art_edu_book_chinese, true),
-            PictureOption("u43_s2_p1_p1_2", "bandara", "", R.drawable.art_tour_airport, false),
-            PictureOption("u43_s2_p1_p1_3", "hujan", "", R.drawable.art_weather_rain, false))
+                                                PictureOption("u43_s2_p1_p1_1", "koran cetak", "", R.drawable.art_edu_book_chinese, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab43Stage2Part1Exercises = listOf(
         correctAnswer = "berita",
         audioToSpeak = "新闻",
         pictureOptions = listOf(
-                        PictureOption("u43_s2_p1_p2_1", "berita", "", R.drawable.art_digi_camera, true),
-            PictureOption("u43_s2_p1_p2_2", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u43_s2_p1_p2_3", "salju", "", R.drawable.art_weather_snow, false))
+                                                PictureOption("u43_s2_p1_p2_1", "berita", "", R.drawable.art_digi_camera, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab43Stage2Part2Exercises = listOf(
         correctAnswer = "berita",
         audioToSpeak = "新闻",
         pictureOptions = listOf(
-                        PictureOption("u43_s2_p2_p1_1", "berita", "", R.drawable.art_digi_camera, true),
-            PictureOption("u43_s2_p2_p1_2", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u43_s2_p2_p1_3", "salju", "", R.drawable.art_weather_snow, false))
+                                                PictureOption("u43_s2_p2_p1_1", "berita", "", R.drawable.art_digi_camera, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab43Stage2Part2Exercises = listOf(
         correctAnswer = "surat pos",
         audioToSpeak = "信",
         pictureOptions = listOf(
-                        PictureOption("u43_s2_p2_p2_1", "surat pos", "", R.drawable.art_edu_notebook, true),
-            PictureOption("u43_s2_p2_p2_2", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u43_s2_p2_p2_3", "cerah", "", R.drawable.art_weather_sunny, false))
+                                                PictureOption("u43_s2_p2_p2_1", "surat pos", "", R.drawable.art_edu_notebook, true))))
         )
     ),
     Exercise(

@@ -19,9 +19,7 @@ val bab5Stage3Part1Exercises = listOf(
         correctAnswer = "sore hari",
         audioToSpeak = "下午",
         pictureOptions = listOf(
-                        PictureOption("u5_s3_p1_p1_1", "sore hari", "", R.drawable.art_sun_morning, true),
-            PictureOption("u5_s3_p1_p1_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u5_s3_p1_p1_3", "kereta", "", R.drawable.art_trans_train, false))
+                                                PictureOption("u5_s3_p1_p1_1", "sore hari", "", R.drawable.art_sun_morning, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab5Stage3Part1Exercises = listOf(
         correctAnswer = "malam hari",
         audioToSpeak = "晚上",
         pictureOptions = listOf(
-                        PictureOption("u5_s3_p1_p2_1", "malam hari", "", R.drawable.art_sun_morning, true),
-            PictureOption("u5_s3_p1_p2_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u5_s3_p1_p2_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u5_s3_p1_p2_1", "malam hari", "", R.drawable.art_sun_morning, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab5Stage3Part2Exercises = listOf(
         correctAnswer = "sore hari",
         audioToSpeak = "下午",
         pictureOptions = listOf(
-                        PictureOption("u5_s3_p2_p1_1", "sore hari", "", R.drawable.art_sun_morning, true),
-            PictureOption("u5_s3_p2_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u5_s3_p2_p1_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u5_s3_p2_p1_1", "sore hari", "", R.drawable.art_sun_morning, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab5Stage3Part2Exercises = listOf(
         correctAnswer = "malam hari",
         audioToSpeak = "晚上",
         pictureOptions = listOf(
-                        PictureOption("u5_s3_p2_p2_1", "malam hari", "", R.drawable.art_sun_morning, true),
-            PictureOption("u5_s3_p2_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u5_s3_p2_p2_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u5_s3_p2_p2_1", "malam hari", "", R.drawable.art_sun_morning, true))))
         )
     ),
     Exercise(

@@ -19,9 +19,7 @@ val bab259Stage4Part1Exercises = listOf(
         correctAnswer = "klub / komunitas",
         audioToSpeak = "俱乐部",
         pictureOptions = listOf(
-                        PictureOption("u259_s4_p1_p1_1", "klub / komunitas", "", R.drawable.art_rel_neighbor, true),
-            PictureOption("u259_s4_p1_p1_2", "berenang", "", R.drawable.art_sport_swim, false),
-            PictureOption("u259_s4_p1_p1_3", "nasi", "", R.drawable.art_food_rice, false))
+                                                PictureOption("u259_s4_p1_p1_1", "klub / komunitas", "", R.drawable.art_rel_neighbor, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab259Stage4Part1Exercises = listOf(
         correctAnswer = "bermain seluncur es",
         audioToSpeak = "滑冰",
         pictureOptions = listOf(
-                        PictureOption("u259_s4_p1_p2_1", "bermain seluncur es", "", R.drawable.art_sport_soccer, true),
-            PictureOption("u259_s4_p1_p2_2", "berlari", "", R.drawable.art_sport_running, false),
-            PictureOption("u259_s4_p1_p2_3", "mi", "", R.drawable.art_food_noodles, false))
+                                                PictureOption("u259_s4_p1_p2_1", "bermain seluncur es", "", R.drawable.art_sport_soccer, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab259Stage4Part2Exercises = listOf(
         correctAnswer = "bermain seluncur es",
         audioToSpeak = "滑冰",
         pictureOptions = listOf(
-                        PictureOption("u259_s4_p2_p1_1", "bermain seluncur es", "", R.drawable.art_sport_soccer, true),
-            PictureOption("u259_s4_p2_p1_2", "berlari", "", R.drawable.art_sport_running, false),
-            PictureOption("u259_s4_p2_p1_3", "mi", "", R.drawable.art_food_noodles, false))
+                                                PictureOption("u259_s4_p2_p1_1", "bermain seluncur es", "", R.drawable.art_sport_soccer, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab259Stage4Part2Exercises = listOf(
         correctAnswer = "biliar",
         audioToSpeak = "台球",
         pictureOptions = listOf(
-                        PictureOption("u259_s4_p2_p2_1", "biliar", "", R.drawable.art_sport_soccer, true),
-            PictureOption("u259_s4_p2_p2_2", "melukis", "", R.drawable.art_hobby_painting, false),
-            PictureOption("u259_s4_p2_p2_3", "roti", "", R.drawable.art_food_bread, false))
+                                                PictureOption("u259_s4_p2_p2_1", "biliar", "", R.drawable.art_sport_soccer, true))))
         )
     ),
     Exercise(

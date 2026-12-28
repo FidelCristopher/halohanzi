@@ -19,9 +19,7 @@ val bab49Stage4Part1Exercises = listOf(
         correctAnswer = "periode musim",
         audioToSpeak = "季",
         pictureOptions = listOf(
-                        PictureOption("u49_s4_p1_p1_1", "periode musim", "", R.drawable.art_time_clock, true),
-            PictureOption("u49_s4_p1_p1_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u49_s4_p1_p1_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u49_s4_p1_p1_1", "periode musim", "", R.drawable.art_time_clock, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab49Stage4Part1Exercises = listOf(
         correctAnswer = "dibandingkan / lumayan",
         audioToSpeak = "比较",
         pictureOptions = listOf(
-                        PictureOption("u49_s4_p1_p2_1", "dibandingkan / lumayan", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u49_s4_p1_p2_2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u49_s4_p1_p2_3", "buku catatan", "", R.drawable.art_edu_notebook, false))
+                                                PictureOption("u49_s4_p1_p2_1", "dibandingkan / lumayan", "", R.drawable.art_gram_compare_scale, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab49Stage4Part2Exercises = listOf(
         correctAnswer = "dibandingkan / lumayan",
         audioToSpeak = "比较",
         pictureOptions = listOf(
-                        PictureOption("u49_s4_p2_p1_1", "dibandingkan / lumayan", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u49_s4_p2_p1_2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u49_s4_p2_p1_3", "buku catatan", "", R.drawable.art_edu_notebook, false))
+                                                PictureOption("u49_s4_p2_p1_1", "dibandingkan / lumayan", "", R.drawable.art_gram_compare_scale, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab49Stage4Part2Exercises = listOf(
         correctAnswer = "kurang / buruk",
         audioToSpeak = "差",
         pictureOptions = listOf(
-                        PictureOption("u49_s4_p2_p2_1", "kurang / buruk", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u49_s4_p2_p2_2", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u49_s4_p2_p2_3", "hadiah", "", R.drawable.art_etq_gift, false))
+                                                PictureOption("u49_s4_p2_p2_1", "kurang / buruk", "", R.drawable.art_gram_compare_scale, true))))
         )
     ),
     Exercise(

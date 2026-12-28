@@ -19,9 +19,7 @@ val bab54Stage5Part1Exercises = listOf(
         correctAnswer = "bagaimana caranya",
         audioToSpeak = "怎么办",
         pictureOptions = listOf(
-                        PictureOption("u54_s5_p1_p1_1", "bagaimana caranya", "", R.drawable.art_log_question, true),
-            PictureOption("u54_s5_p1_p1_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u54_s5_p1_p1_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u54_s5_p1_p1_1", "bagaimana caranya", "", R.drawable.art_log_question, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab54Stage5Part1Exercises = listOf(
         correctAnswer = "bagaimana",
         audioToSpeak = "怎样",
         pictureOptions = listOf(
-                        PictureOption("u54_s5_p1_p2_1", "bagaimana", "", R.drawable.art_log_question, true),
-            PictureOption("u54_s5_p1_p2_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u54_s5_p1_p2_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u54_s5_p1_p2_1", "bagaimana", "", R.drawable.art_log_question, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab54Stage5Part2Exercises = listOf(
         correctAnswer = "bagaimana",
         audioToSpeak = "怎样",
         pictureOptions = listOf(
-                        PictureOption("u54_s5_p2_p1_1", "bagaimana", "", R.drawable.art_log_question, true),
-            PictureOption("u54_s5_p2_p1_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u54_s5_p2_p1_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u54_s5_p2_p1_1", "bagaimana", "", R.drawable.art_log_question, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab54Stage5Part2Exercises = listOf(
         correctAnswer = "demi / untuk",
         audioToSpeak = "为",
         pictureOptions = listOf(
-                        PictureOption("u54_s5_p2_p2_1", "demi / untuk", "", R.drawable.art_food_noodles, true),
-            PictureOption("u54_s5_p2_p2_2", "hujan", "", R.drawable.art_weather_rain, false),
-            PictureOption("u54_s5_p2_p2_3", "angpao", "", R.drawable.art_cul_hongbao, false))
+                                                PictureOption("u54_s5_p2_p2_1", "demi / untuk", "", R.drawable.art_food_noodles, true))))
         )
     ),
     Exercise(

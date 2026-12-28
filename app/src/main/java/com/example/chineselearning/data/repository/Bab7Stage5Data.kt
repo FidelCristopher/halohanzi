@@ -19,9 +19,7 @@ val bab7Stage5Part1Exercises = listOf(
         correctAnswer = "telur ayam",
         audioToSpeak = "鸡蛋",
         pictureOptions = listOf(
-                        PictureOption("u7_s5_p1_p1_1", "telur ayam", "", R.drawable.art_nature_bird, true),
-            PictureOption("u7_s5_p1_p1_2", "pilot", "", R.drawable.art_person_pilot, false),
-            PictureOption("u7_s5_p1_p1_3", "sepak bola", "", R.drawable.art_sport_soccer, false))
+                                                PictureOption("u7_s5_p1_p1_1", "telur ayam", "", R.drawable.art_nature_bird, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab7Stage5Part1Exercises = listOf(
         correctAnswer = "masakan / sayur",
         audioToSpeak = "菜",
         pictureOptions = listOf(
-                        PictureOption("u7_s5_p1_p2_1", "masakan / sayur", "", R.drawable.art_food_chinese_cuisine, true),
-            PictureOption("u7_s5_p1_p2_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u7_s5_p1_p2_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u7_s5_p1_p2_1", "masakan / sayur", "", R.drawable.art_food_chinese_cuisine, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab7Stage5Part2Exercises = listOf(
         correctAnswer = "telur ayam",
         audioToSpeak = "鸡蛋",
         pictureOptions = listOf(
-                        PictureOption("u7_s5_p2_p1_1", "telur ayam", "", R.drawable.art_nature_bird, true),
-            PictureOption("u7_s5_p2_p1_2", "polisi", "", R.drawable.art_law_police_station, false),
-            PictureOption("u7_s5_p2_p1_3", "berenang", "", R.drawable.art_sport_swim, false))
+                                                PictureOption("u7_s5_p2_p1_1", "telur ayam", "", R.drawable.art_nature_bird, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab7Stage5Part2Exercises = listOf(
         correctAnswer = "masakan / sayur",
         audioToSpeak = "菜",
         pictureOptions = listOf(
-                        PictureOption("u7_s5_p2_p2_1", "masakan / sayur", "", R.drawable.art_food_chinese_cuisine, true),
-            PictureOption("u7_s5_p2_p2_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u7_s5_p2_p2_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u7_s5_p2_p2_1", "masakan / sayur", "", R.drawable.art_food_chinese_cuisine, true))))
         )
     ),
     Exercise(

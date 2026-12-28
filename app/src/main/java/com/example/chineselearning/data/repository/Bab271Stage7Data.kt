@@ -19,9 +19,7 @@ val bab271Stage7Part1Exercises = listOf(
         correctAnswer = "bunga krisan",
         audioToSpeak = "菊花",
         pictureOptions = listOf(
-                        PictureOption("u271_s7_p1_p1_1", "bunga krisan", "", R.drawable.art_nature_flower, true),
-            PictureOption("u271_s7_p1_p1_2", "salju", "", R.drawable.art_weather_snow, false),
-            PictureOption("u271_s7_p1_p1_3", "teh", "", R.drawable.art_food_tea, false))
+                                                PictureOption("u271_s7_p1_p1_1", "bunga krisan", "", R.drawable.art_nature_flower, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab271Stage7Part1Exercises = listOf(
         correctAnswer = "wah / wow",
         audioToSpeak = "哇",
         pictureOptions = listOf(
-                        PictureOption("u271_s7_p1_p2_1", "wah / wow", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u271_s7_p1_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u271_s7_p1_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u271_s7_p1_p2_1", "wah / wow", "", R.drawable.art_expr_wow, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab271Stage7Part2Exercises = listOf(
         correctAnswer = "bunga krisan",
         audioToSpeak = "菊花",
         pictureOptions = listOf(
-                        PictureOption("u271_s7_p2_p1_1", "bunga krisan", "", R.drawable.art_nature_flower, true),
-            PictureOption("u271_s7_p2_p1_2", "cerah", "", R.drawable.art_weather_sunny, false),
-            PictureOption("u271_s7_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false))
+                                                PictureOption("u271_s7_p2_p1_1", "bunga krisan", "", R.drawable.art_nature_flower, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab271Stage7Part2Exercises = listOf(
         correctAnswer = "wah / wow",
         audioToSpeak = "哇",
         pictureOptions = listOf(
-                        PictureOption("u271_s7_p2_p2_1", "wah / wow", "", R.drawable.art_tour_travel, true),
-            PictureOption("u271_s7_p2_p2_2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u271_s7_p2_p2_3", "buku catatan", "", R.drawable.art_edu_notebook, false))
+                                                PictureOption("u271_s7_p2_p2_1", "wah / wow", "", R.drawable.art_expr_wow, true))))
         )
     ),
     Exercise(

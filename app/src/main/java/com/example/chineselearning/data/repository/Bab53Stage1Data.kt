@@ -19,9 +19,7 @@ val bab53Stage1Part1Exercises = listOf(
         correctAnswer = "makin bertambah",
         audioToSpeak = "越",
         pictureOptions = listOf(
-                        PictureOption("u53_s1_p1_p1_1", "makin bertambah", "", R.drawable.art_pos_up, true),
-            PictureOption("u53_s1_p1_p1_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u53_s1_p1_p1_3", "kereta", "", R.drawable.art_trans_train, false))
+                                                PictureOption("u53_s1_p1_p1_1", "makin bertambah", "", R.drawable.art_pos_up, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab53Stage1Part1Exercises = listOf(
         correctAnswer = "bahkan / serta",
         audioToSpeak = "而且",
         pictureOptions = listOf(
-                        PictureOption("u53_s1_p1_p2_1", "bahkan / serta", "", R.drawable.art_tour_travel, true),
-            PictureOption("u53_s1_p1_p2_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u53_s1_p1_p2_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u53_s1_p1_p2_1", "bahkan / serta", "", R.drawable.art_tour_travel, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab53Stage1Part2Exercises = listOf(
         correctAnswer = "bahkan / serta",
         audioToSpeak = "而且",
         pictureOptions = listOf(
-                        PictureOption("u53_s1_p2_p1_1", "bahkan / serta", "", R.drawable.art_two_friends, true),
-            PictureOption("u53_s1_p2_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u53_s1_p2_p1_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u53_s1_p2_p1_1", "bahkan / serta", "", R.drawable.art_two_friends, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab53Stage1Part2Exercises = listOf(
         correctAnswer = "tidak hanya",
         audioToSpeak = "不但",
         pictureOptions = listOf(
-                        PictureOption("u53_s1_p2_p2_1", "tidak hanya", "", R.drawable.art_mod_wrong, true),
-            PictureOption("u53_s1_p2_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u53_s1_p2_p2_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u53_s1_p2_p2_1", "tidak hanya", "", R.drawable.art_mod_wrong, true))))
         )
     ),
     Exercise(

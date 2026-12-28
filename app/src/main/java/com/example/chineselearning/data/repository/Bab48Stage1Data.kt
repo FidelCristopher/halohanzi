@@ -19,9 +19,7 @@ val bab48Stage1Part1Exercises = listOf(
         correctAnswer = "hewan / satwa",
         audioToSpeak = "动物",
         pictureOptions = listOf(
-                        PictureOption("u48_s1_p1_p1_1", "hewan / satwa", "", R.drawable.art_nature_bird, true),
-            PictureOption("u48_s1_p1_p1_2", "polisi", "", R.drawable.art_law_police_station, false),
-            PictureOption("u48_s1_p1_p1_3", "berenang", "", R.drawable.art_sport_swim, false))
+                                                PictureOption("u48_s1_p1_p1_1", "hewan / satwa", "", R.drawable.art_nature_bird, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab48Stage1Part1Exercises = listOf(
         correctAnswer = "kebun binatang",
         audioToSpeak = "动物园",
         pictureOptions = listOf(
-                        PictureOption("u48_s1_p1_p2_1", "kebun binatang", "", R.drawable.art_nature_bird, true),
-            PictureOption("u48_s1_p1_p2_2", "apotek", "", R.drawable.art_med_pharmacy, false),
-            PictureOption("u48_s1_p1_p2_3", "berlari", "", R.drawable.art_sport_running, false))
+                                                PictureOption("u48_s1_p1_p2_1", "kebun binatang", "", R.drawable.art_nature_bird, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab48Stage1Part2Exercises = listOf(
         correctAnswer = "kebun binatang",
         audioToSpeak = "动物园",
         pictureOptions = listOf(
-                        PictureOption("u48_s1_p2_p1_1", "kebun binatang", "", R.drawable.art_nature_bird, true),
-            PictureOption("u48_s1_p2_p1_2", "apotek", "", R.drawable.art_med_pharmacy, false),
-            PictureOption("u48_s1_p2_p1_3", "berlari", "", R.drawable.art_sport_running, false))
+                                                PictureOption("u48_s1_p2_p1_1", "kebun binatang", "", R.drawable.art_nature_bird, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab48Stage1Part2Exercises = listOf(
         correctAnswer = "panda raksasa",
         audioToSpeak = "大熊猫",
         pictureOptions = listOf(
-                        PictureOption("u48_s1_p2_p2_1", "panda raksasa", "", R.drawable.art_nature_bird, true),
-            PictureOption("u48_s1_p2_p2_2", "uang", "", R.drawable.art_yuan_currency, false),
-            PictureOption("u48_s1_p2_p2_3", "melukis", "", R.drawable.art_hobby_painting, false))
+                                                PictureOption("u48_s1_p2_p2_1", "panda raksasa", "", R.drawable.art_nature_bird, true))))
         )
     ),
     Exercise(

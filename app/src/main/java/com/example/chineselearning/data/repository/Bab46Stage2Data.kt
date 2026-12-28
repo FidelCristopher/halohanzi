@@ -19,9 +19,7 @@ val bab46Stage2Part1Exercises = listOf(
         correctAnswer = "lapangan bola",
         audioToSpeak = "球场",
         pictureOptions = listOf(
-                        PictureOption("u46_s2_p1_p1_1", "lapangan bola", "", R.drawable.art_sport_soccer, true),
-            PictureOption("u46_s2_p1_p1_2", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u46_s2_p1_p1_3", "cerah", "", R.drawable.art_weather_sunny, false))
+                                                PictureOption("u46_s2_p1_p1_1", "lapangan bola", "", R.drawable.art_sport_soccer, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab46Stage2Part1Exercises = listOf(
         correctAnswer = "tenis lapangan",
         audioToSpeak = "网球",
         pictureOptions = listOf(
-                        PictureOption("u46_s2_p1_p2_1", "tenis lapangan", "", R.drawable.art_sport_soccer, true),
-            PictureOption("u46_s2_p1_p2_2", "pilot", "", R.drawable.art_person_pilot, false),
-            PictureOption("u46_s2_p1_p2_3", "berenang", "", R.drawable.art_sport_swim, false))
+                                                PictureOption("u46_s2_p1_p2_1", "tenis lapangan", "", R.drawable.art_sport_soccer, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab46Stage2Part2Exercises = listOf(
         correctAnswer = "tenis lapangan",
         audioToSpeak = "网球",
         pictureOptions = listOf(
-                        PictureOption("u46_s2_p2_p1_1", "tenis lapangan", "", R.drawable.art_sport_soccer, true),
-            PictureOption("u46_s2_p2_p1_2", "pilot", "", R.drawable.art_person_pilot, false),
-            PictureOption("u46_s2_p2_p1_3", "berenang", "", R.drawable.art_sport_swim, false))
+                                                PictureOption("u46_s2_p2_p1_1", "tenis lapangan", "", R.drawable.art_sport_soccer, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab46Stage2Part2Exercises = listOf(
         correctAnswer = "bulu tangkis",
         audioToSpeak = "羽毛球",
         pictureOptions = listOf(
-                        PictureOption("u46_s2_p2_p2_1", "bulu tangkis", "", R.drawable.art_sport_soccer, true),
-            PictureOption("u46_s2_p2_p2_2", "polisi", "", R.drawable.art_law_police_station, false),
-            PictureOption("u46_s2_p2_p2_3", "berlari", "", R.drawable.art_sport_running, false))
+                                                PictureOption("u46_s2_p2_p2_1", "bulu tangkis", "", R.drawable.art_sport_soccer, true))))
         )
     ),
     Exercise(

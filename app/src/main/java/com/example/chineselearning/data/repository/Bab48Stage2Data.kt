@@ -19,9 +19,7 @@ val bab48Stage2Part1Exercises = listOf(
         correctAnswer = "memelihara",
         audioToSpeak = "养",
         pictureOptions = listOf(
-                        PictureOption("u48_s2_p1_p1_1", "memelihara", "", R.drawable.art_two_friends, true),
-            PictureOption("u48_s2_p1_p1_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u48_s2_p1_p1_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u48_s2_p1_p1_1", "memelihara", "", R.drawable.art_two_friends, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab48Stage2Part1Exercises = listOf(
         correctAnswer = "lucu / menggemaskan",
         audioToSpeak = "可爱",
         pictureOptions = listOf(
-                        PictureOption("u48_s2_p1_p2_1", "lucu / menggemaskan", "", R.drawable.art_rel_couple, true),
-            PictureOption("u48_s2_p1_p2_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u48_s2_p1_p2_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u48_s2_p1_p2_1", "lucu / menggemaskan", "", R.drawable.art_rel_couple, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab48Stage2Part2Exercises = listOf(
         correctAnswer = "lucu / menggemaskan",
         audioToSpeak = "可爱",
         pictureOptions = listOf(
-                        PictureOption("u48_s2_p2_p1_1", "lucu / menggemaskan", "", R.drawable.art_rel_couple, true),
-            PictureOption("u48_s2_p2_p1_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u48_s2_p2_p1_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u48_s2_p2_p1_1", "lucu / menggemaskan", "", R.drawable.art_rel_couple, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab48Stage2Part2Exercises = listOf(
         correctAnswer = "berbunga / mekar",
         audioToSpeak = "开花",
         pictureOptions = listOf(
-                        PictureOption("u48_s2_p2_p2_1", "berbunga / mekar", "", R.drawable.art_nature_flower, true),
-            PictureOption("u48_s2_p2_p2_2", "hujan", "", R.drawable.art_weather_rain, false),
-            PictureOption("u48_s2_p2_p2_3", "angpao", "", R.drawable.art_cul_hongbao, false))
+                                                PictureOption("u48_s2_p2_p2_1", "berbunga / mekar", "", R.drawable.art_nature_flower, true))))
         )
     ),
     Exercise(

@@ -19,9 +19,7 @@ val bab23Stage5Part1Exercises = listOf(
         correctAnswer = "hotel",
         audioToSpeak = "酒店",
         pictureOptions = listOf(
-                        PictureOption("u23_s5_p1_p1_1", "hotel", "", R.drawable.art_tour_hotel, true),
-            PictureOption("u23_s5_p1_p1_2", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u23_s5_p1_p1_3", "salju", "", R.drawable.art_weather_snow, false))
+                                                PictureOption("u23_s5_p1_p1_1", "hotel", "", R.drawable.art_tour_hotel, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab23Stage5Part1Exercises = listOf(
         correctAnswer = "pernah / merayakan / melewati",
         audioToSpeak = "过",
         pictureOptions = listOf(
-                        PictureOption("u23_s5_p1_p2_1", "pernah / merayakan / melewati", "", R.drawable.art_trophy_celebration, true),
-            PictureOption("u23_s5_p1_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u23_s5_p1_p2_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u23_s5_p1_p2_1", "pernah / merayakan / melewati", "", R.drawable.art_social_party, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab23Stage5Part2Exercises = listOf(
         correctAnswer = "hotel",
         audioToSpeak = "酒店",
         pictureOptions = listOf(
-                        PictureOption("u23_s5_p2_p1_1", "hotel", "", R.drawable.art_tour_hotel, true),
-            PictureOption("u23_s5_p2_p1_2", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u23_s5_p2_p1_3", "cerah", "", R.drawable.art_weather_sunny, false))
+                                                PictureOption("u23_s5_p2_p1_1", "hotel", "", R.drawable.art_tour_hotel, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab23Stage5Part2Exercises = listOf(
         correctAnswer = "pernah / merayakan / melewati",
         audioToSpeak = "过",
         pictureOptions = listOf(
-                        PictureOption("u23_s5_p2_p2_1", "pernah / merayakan / melewati", "", R.drawable.art_trophy_celebration, true),
-            PictureOption("u23_s5_p2_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u23_s5_p2_p2_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u23_s5_p2_p2_1", "pernah / merayakan / melewati", "", R.drawable.art_social_party, true))))
         )
     ),
     Exercise(

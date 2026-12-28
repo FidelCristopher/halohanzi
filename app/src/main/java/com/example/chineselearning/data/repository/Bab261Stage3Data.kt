@@ -19,9 +19,7 @@ val bab261Stage3Part1Exercises = listOf(
         correctAnswer = "perkataan jujur",
         audioToSpeak = "实话",
         pictureOptions = listOf(
-                        PictureOption("u261_s3_p1_p1_1", "perkataan jujur", "", R.drawable.art_body_mouth, true),
-            PictureOption("u261_s3_p1_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u261_s3_p1_p1_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u261_s3_p1_p1_1", "perkataan jujur", "", R.drawable.art_body_mouth, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab261Stage3Part1Exercises = listOf(
         correctAnswer = "fakta sebenarnya",
         audioToSpeak = "真相",
         pictureOptions = listOf(
-                        PictureOption("u261_s3_p1_p2_1", "fakta sebenarnya", "", R.drawable.art_tour_travel, true),
-            PictureOption("u261_s3_p1_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u261_s3_p1_p2_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u261_s3_p1_p2_1", "fakta sebenarnya", "", R.drawable.art_tour_travel, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab261Stage3Part2Exercises = listOf(
         correctAnswer = "fakta sebenarnya",
         audioToSpeak = "真相",
         pictureOptions = listOf(
-                        PictureOption("u261_s3_p2_p1_1", "fakta sebenarnya", "", R.drawable.art_two_friends, true),
-            PictureOption("u261_s3_p2_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u261_s3_p2_p1_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u261_s3_p2_p1_1", "fakta sebenarnya", "", R.drawable.art_two_friends, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab261Stage3Part2Exercises = listOf(
         correctAnswer = "dunia luar / pihak luar",
         audioToSpeak = "外界",
         pictureOptions = listOf(
-                        PictureOption("u261_s3_p2_p2_1", "dunia luar / pihak luar", "", R.drawable.art_pos_out, true),
-            PictureOption("u261_s3_p2_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u261_s3_p2_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u261_s3_p2_p2_1", "dunia luar / pihak luar", "", R.drawable.art_pos_out, true))))
         )
     ),
     Exercise(

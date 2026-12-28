@@ -19,9 +19,7 @@ val bab8Stage1Part1Exercises = listOf(
         correctAnswer = "membeli",
         audioToSpeak = "买",
         pictureOptions = listOf(
-                        PictureOption("u8_s1_p1_p1_1", "membeli", "", R.drawable.art_shop_mall, true),
-            PictureOption("u8_s1_p1_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u8_s1_p1_p1_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u8_s1_p1_p1_1", "membeli", "", R.drawable.art_shop_mall, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab8Stage1Part1Exercises = listOf(
         correctAnswer = "menjual",
         audioToSpeak = "卖",
         pictureOptions = listOf(
-                        PictureOption("u8_s1_p1_p2_1", "menjual", "", R.drawable.art_shop_mall, true),
-            PictureOption("u8_s1_p1_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u8_s1_p1_p2_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u8_s1_p1_p2_1", "menjual", "", R.drawable.art_shop_mall, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab8Stage1Part2Exercises = listOf(
         correctAnswer = "menjual",
         audioToSpeak = "卖",
         pictureOptions = listOf(
-                        PictureOption("u8_s1_p2_p1_1", "menjual", "", R.drawable.art_shop_mall, true),
-            PictureOption("u8_s1_p2_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u8_s1_p2_p1_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u8_s1_p2_p1_1", "menjual", "", R.drawable.art_shop_mall, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab8Stage1Part2Exercises = listOf(
         correctAnswer = "barang / sesuatu",
         audioToSpeak = "东西",
         pictureOptions = listOf(
-                        PictureOption("u8_s1_p2_p2_1", "barang / sesuatu", "", R.drawable.art_shop_mall, true),
-            PictureOption("u8_s1_p2_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u8_s1_p2_p2_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u8_s1_p2_p2_1", "barang / sesuatu", "", R.drawable.art_shop_mall, true))))
         )
     ),
     Exercise(

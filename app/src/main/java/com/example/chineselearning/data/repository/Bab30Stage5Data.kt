@@ -19,9 +19,7 @@ val bab30Stage5Part1Exercises = listOf(
         correctAnswer = "saat / ketika",
         audioToSpeak = "时",
         pictureOptions = listOf(
-                        PictureOption("u30_s5_p1_p1_1", "saat / ketika", "", R.drawable.art_time_clock, true),
-            PictureOption("u30_s5_p1_p1_2", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u30_s5_p1_p1_3", "mobil", "", R.drawable.art_trans_car, false))
+                                                PictureOption("u30_s5_p1_p1_1", "saat / ketika", "", R.drawable.art_time_clock, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab30Stage5Part1Exercises = listOf(
         correctAnswer = "sedang (keadaan berlangsung)",
         audioToSpeak = "着",
         pictureOptions = listOf(
-                        PictureOption("u30_s5_p1_p2_1", "sedang (keadaan berlangsung)", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u30_s5_p1_p2_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u30_s5_p1_p2_3", "kereta", "", R.drawable.art_trans_train, false))
+                                                PictureOption("u30_s5_p1_p2_1", "sedang (keadaan berlangsung)", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab30Stage5Part2Exercises = listOf(
         correctAnswer = "saat / ketika",
         audioToSpeak = "时",
         pictureOptions = listOf(
-                        PictureOption("u30_s5_p2_p1_1", "saat / ketika", "", R.drawable.art_time_clock, true),
-            PictureOption("u30_s5_p2_p1_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u30_s5_p2_p1_3", "kereta", "", R.drawable.art_trans_train, false))
+                                                PictureOption("u30_s5_p2_p1_1", "saat / ketika", "", R.drawable.art_time_clock, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab30Stage5Part2Exercises = listOf(
         correctAnswer = "sedang (keadaan berlangsung)",
         audioToSpeak = "着",
         pictureOptions = listOf(
-                        PictureOption("u30_s5_p2_p2_1", "sedang (keadaan berlangsung)", "", R.drawable.art_edu_study, true),
-            PictureOption("u30_s5_p2_p2_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u30_s5_p2_p2_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u30_s5_p2_p2_1", "sedang (keadaan berlangsung)", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(

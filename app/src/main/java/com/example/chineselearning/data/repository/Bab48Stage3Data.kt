@@ -19,9 +19,7 @@ val bab48Stage3Part1Exercises = listOf(
         correctAnswer = "matahari",
         audioToSpeak = "太阳",
         pictureOptions = listOf(
-                        PictureOption("u48_s3_p1_p1_1", "matahari", "", R.drawable.art_sun_morning, true),
-            PictureOption("u48_s3_p1_p1_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u48_s3_p1_p1_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u48_s3_p1_p1_1", "matahari", "", R.drawable.art_sun_morning, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab48Stage3Part1Exercises = listOf(
         correctAnswer = "bulan",
         audioToSpeak = "月亮",
         pictureOptions = listOf(
-                        PictureOption("u48_s3_p1_p2_1", "bulan", "", R.drawable.art_sun_morning, true),
-            PictureOption("u48_s3_p1_p2_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u48_s3_p1_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u48_s3_p1_p2_1", "bulan", "", R.drawable.art_sun_morning, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab48Stage3Part2Exercises = listOf(
         correctAnswer = "bulan",
         audioToSpeak = "月亮",
         pictureOptions = listOf(
-                        PictureOption("u48_s3_p2_p1_1", "bulan", "", R.drawable.art_sun_morning, true),
-            PictureOption("u48_s3_p2_p1_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u48_s3_p2_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u48_s3_p2_p1_1", "bulan", "", R.drawable.art_sun_morning, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab48Stage3Part2Exercises = listOf(
         correctAnswer = "gunung / bukit",
         audioToSpeak = "山",
         pictureOptions = listOf(
-                        PictureOption("u48_s3_p2_p2_1", "gunung / bukit", "", R.drawable.art_city_village, true),
-            PictureOption("u48_s3_p2_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u48_s3_p2_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u48_s3_p2_p2_1", "gunung / bukit", "", R.drawable.art_city_village, true))))
         )
     ),
     Exercise(

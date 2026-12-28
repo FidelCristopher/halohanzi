@@ -19,9 +19,7 @@ val bab45Stage1Part1Exercises = listOf(
         correctAnswer = "pasien / orang sakit",
         audioToSpeak = "病人",
         pictureOptions = listOf(
-                        PictureOption("u45_s1_p1_p1_1", "pasien / orang sakit", "", R.drawable.art_person_single, true),
-            PictureOption("u45_s1_p1_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u45_s1_p1_p1_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u45_s1_p1_p1_1", "pasien / orang sakit", "", R.drawable.art_person_single, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab45Stage1Part1Exercises = listOf(
         correctAnswer = "rawat inap",
         audioToSpeak = "住院",
         pictureOptions = listOf(
-                        PictureOption("u45_s1_p1_p2_1", "rawat inap", "", R.drawable.art_med_bed_rest, true),
-            PictureOption("u45_s1_p1_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u45_s1_p1_p2_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u45_s1_p1_p2_1", "rawat inap", "", R.drawable.art_med_bed_rest, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab45Stage1Part2Exercises = listOf(
         correctAnswer = "rawat inap",
         audioToSpeak = "住院",
         pictureOptions = listOf(
-                        PictureOption("u45_s1_p2_p1_1", "rawat inap", "", R.drawable.art_med_bed_rest, true),
-            PictureOption("u45_s1_p2_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u45_s1_p2_p1_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u45_s1_p2_p1_1", "rawat inap", "", R.drawable.art_med_bed_rest, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab45Stage1Part2Exercises = listOf(
         correctAnswer = "keluar RS (sembuh)",
         audioToSpeak = "出院",
         pictureOptions = listOf(
-                        PictureOption("u45_s1_p2_p2_1", "keluar RS (sembuh)", "", R.drawable.art_med_bed_rest, true),
-            PictureOption("u45_s1_p2_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u45_s1_p2_p2_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u45_s1_p2_p2_1", "keluar RS (sembuh)", "", R.drawable.art_med_bed_rest, true))))
         )
     ),
     Exercise(

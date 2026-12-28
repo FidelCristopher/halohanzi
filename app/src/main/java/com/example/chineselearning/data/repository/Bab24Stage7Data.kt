@@ -19,9 +19,7 @@ val bab24Stage7Part1Exercises = listOf(
         correctAnswer = "mengikuti ujian",
         audioToSpeak = "考",
         pictureOptions = listOf(
-                        PictureOption("u24_s7_p1_p1_1", "mengikuti ujian", "", R.drawable.art_edu_exam_test, true),
-            PictureOption("u24_s7_p1_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u24_s7_p1_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u24_s7_p1_p1_1", "mengikuti ujian", "", R.drawable.art_edu_exam_test, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab24Stage7Part1Exercises = listOf(
         correctAnswer = "ujian",
         audioToSpeak = "考试",
         pictureOptions = listOf(
-                        PictureOption("u24_s7_p1_p2_1", "ujian", "", R.drawable.art_edu_exam_test, true),
-            PictureOption("u24_s7_p1_p2_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u24_s7_p1_p2_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u24_s7_p1_p2_1", "ujian", "", R.drawable.art_edu_exam_test, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab24Stage7Part2Exercises = listOf(
         correctAnswer = "mengikuti ujian",
         audioToSpeak = "考",
         pictureOptions = listOf(
-                        PictureOption("u24_s7_p2_p1_1", "mengikuti ujian", "", R.drawable.art_edu_exam_test, true),
-            PictureOption("u24_s7_p2_p1_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u24_s7_p2_p1_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u24_s7_p2_p1_1", "mengikuti ujian", "", R.drawable.art_edu_exam_test, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab24Stage7Part2Exercises = listOf(
         correctAnswer = "ujian",
         audioToSpeak = "考试",
         pictureOptions = listOf(
-                        PictureOption("u24_s7_p2_p2_1", "ujian", "", R.drawable.art_edu_exam_test, true),
-            PictureOption("u24_s7_p2_p2_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u24_s7_p2_p2_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u24_s7_p2_p2_1", "ujian", "", R.drawable.art_edu_exam_test, true))))
         )
     ),
     Exercise(

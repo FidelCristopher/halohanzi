@@ -19,9 +19,7 @@ val bab27Stage2Part1Exercises = listOf(
         correctAnswer = "bunga",
         audioToSpeak = "花",
         pictureOptions = listOf(
-                        PictureOption("u27_s2_p1_p1_1", "bunga", "", R.drawable.art_nature_flower, true),
-            PictureOption("u27_s2_p1_p1_2", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u27_s2_p1_p1_3", "cerah", "", R.drawable.art_weather_sunny, false))
+                                                PictureOption("u27_s2_p1_p1_1", "bunga", "", R.drawable.art_nature_flower, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab27Stage2Part1Exercises = listOf(
         correctAnswer = "burung",
         audioToSpeak = "鸟",
         pictureOptions = listOf(
-                        PictureOption("u27_s2_p1_p2_1", "burung", "", R.drawable.art_nature_bird, true),
-            PictureOption("u27_s2_p1_p2_2", "pilot", "", R.drawable.art_person_pilot, false),
-            PictureOption("u27_s2_p1_p2_3", "sepak bola", "", R.drawable.art_sport_soccer, false))
+                                                PictureOption("u27_s2_p1_p2_1", "burung", "", R.drawable.art_nature_bird, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab27Stage2Part2Exercises = listOf(
         correctAnswer = "bunga",
         audioToSpeak = "花",
         pictureOptions = listOf(
-                        PictureOption("u27_s2_p2_p1_1", "bunga", "", R.drawable.art_nature_flower, true),
-            PictureOption("u27_s2_p2_p1_2", "pilot", "", R.drawable.art_person_pilot, false),
-            PictureOption("u27_s2_p2_p1_3", "sepak bola", "", R.drawable.art_sport_soccer, false))
+                                                PictureOption("u27_s2_p2_p1_1", "bunga", "", R.drawable.art_nature_flower, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab27Stage2Part2Exercises = listOf(
         correctAnswer = "burung",
         audioToSpeak = "鸟",
         pictureOptions = listOf(
-                        PictureOption("u27_s2_p2_p2_1", "burung", "", R.drawable.art_nature_bird, true),
-            PictureOption("u27_s2_p2_p2_2", "polisi", "", R.drawable.art_law_police_station, false),
-            PictureOption("u27_s2_p2_p2_3", "berenang", "", R.drawable.art_sport_swim, false))
+                                                PictureOption("u27_s2_p2_p2_1", "burung", "", R.drawable.art_nature_bird, true))))
         )
     ),
     Exercise(

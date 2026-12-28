@@ -19,9 +19,7 @@ val bab12Stage7Part1Exercises = listOf(
         correctAnswer = "tidak apa-apa",
         audioToSpeak = "没关系",
         pictureOptions = listOf(
-                        PictureOption("u12_s7_p1_p1_1", "tidak apa-apa", "", R.drawable.art_mod_wrong, true),
-            PictureOption("u12_s7_p1_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u12_s7_p1_p1_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u12_s7_p1_p1_1", "tidak apa-apa", "", R.drawable.art_mod_wrong, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab12Stage7Part1Exercises = listOf(
         correctAnswer = "tidak masalah / santai saja",
         audioToSpeak = "没事",
         pictureOptions = listOf(
-                        PictureOption("u12_s7_p1_p2_1", "tidak masalah / santai saja", "", R.drawable.art_log_question, true),
-            PictureOption("u12_s7_p1_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u12_s7_p1_p2_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u12_s7_p1_p2_1", "tidak masalah / santai saja", "", R.drawable.art_log_question, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab12Stage7Part2Exercises = listOf(
         correctAnswer = "tidak apa-apa",
         audioToSpeak = "没关系",
         pictureOptions = listOf(
-                        PictureOption("u12_s7_p2_p1_1", "tidak apa-apa", "", R.drawable.art_mod_wrong, true),
-            PictureOption("u12_s7_p2_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u12_s7_p2_p1_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u12_s7_p2_p1_1", "tidak apa-apa", "", R.drawable.art_mod_wrong, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab12Stage7Part2Exercises = listOf(
         correctAnswer = "tidak masalah / santai saja",
         audioToSpeak = "没事",
         pictureOptions = listOf(
-                        PictureOption("u12_s7_p2_p2_1", "tidak masalah / santai saja", "", R.drawable.art_log_question, true),
-            PictureOption("u12_s7_p2_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u12_s7_p2_p2_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u12_s7_p2_p2_1", "tidak masalah / santai saja", "", R.drawable.art_log_question, true))))
         )
     ),
     Exercise(

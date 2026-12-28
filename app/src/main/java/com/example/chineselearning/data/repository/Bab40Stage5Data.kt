@@ -19,9 +19,7 @@ val bab40Stage5Part1Exercises = listOf(
         correctAnswer = "kamus karakter",
         audioToSpeak = "字典",
         pictureOptions = listOf(
-                        PictureOption("u40_s5_p1_p1_1", "kamus karakter", "", R.drawable.art_person_single, true),
-            PictureOption("u40_s5_p1_p1_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u40_s5_p1_p1_3", "kereta", "", R.drawable.art_trans_train, false))
+                                                PictureOption("u40_s5_p1_p1_1", "kamus karakter", "", R.drawable.art_person_single, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab40Stage5Part1Exercises = listOf(
         correctAnswer = "papan tulis",
         audioToSpeak = "黑板",
         pictureOptions = listOf(
-                        PictureOption("u40_s5_p1_p2_1", "papan tulis", "", R.drawable.art_edu_classroom, true),
-            PictureOption("u40_s5_p1_p2_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u40_s5_p1_p2_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u40_s5_p1_p2_1", "papan tulis", "", R.drawable.art_edu_classroom, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab40Stage5Part2Exercises = listOf(
         correctAnswer = "papan tulis",
         audioToSpeak = "黑板",
         pictureOptions = listOf(
-                        PictureOption("u40_s5_p2_p1_1", "papan tulis", "", R.drawable.art_edu_classroom, true),
-            PictureOption("u40_s5_p2_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u40_s5_p2_p1_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u40_s5_p2_p1_1", "papan tulis", "", R.drawable.art_edu_classroom, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab40Stage5Part2Exercises = listOf(
         correctAnswer = "tugas PR",
         audioToSpeak = "作业",
         pictureOptions = listOf(
-                        PictureOption("u40_s5_p2_p2_1", "tugas PR", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u40_s5_p2_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u40_s5_p2_p2_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u40_s5_p2_p2_1", "tugas PR", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(

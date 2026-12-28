@@ -19,9 +19,7 @@ val bab235Stage1Part1Exercises = listOf(
         correctAnswer = "langkah / tahapan",
         audioToSpeak = "步骤",
         pictureOptions = listOf(
-                        PictureOption("u235_s1_p1_p1_1", "langkah / tahapan", "", R.drawable.art_sport_running, true),
-            PictureOption("u235_s1_p1_p1_2", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u235_s1_p1_p1_3", "salju", "", R.drawable.art_weather_snow, false))
+                                                PictureOption("u235_s1_p1_p1_1", "langkah / tahapan", "", R.drawable.art_sport_running, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab235Stage1Part1Exercises = listOf(
         correctAnswer = "awal / pendahuluan",
         audioToSpeak = "初步",
         pictureOptions = listOf(
-                        PictureOption("u235_s1_p1_p2_1", "awal / pendahuluan", "", R.drawable.art_sport_running, true),
-            PictureOption("u235_s1_p1_p2_2", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u235_s1_p1_p2_3", "cerah", "", R.drawable.art_weather_sunny, false))
+                                                PictureOption("u235_s1_p1_p2_1", "awal / pendahuluan", "", R.drawable.art_sport_running, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab235Stage1Part2Exercises = listOf(
         correctAnswer = "awal / pendahuluan",
         audioToSpeak = "初步",
         pictureOptions = listOf(
-                        PictureOption("u235_s1_p2_p1_1", "awal / pendahuluan", "", R.drawable.art_sport_running, true),
-            PictureOption("u235_s1_p2_p1_2", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u235_s1_p2_p1_3", "cerah", "", R.drawable.art_weather_sunny, false))
+                                                PictureOption("u235_s1_p2_p1_1", "awal / pendahuluan", "", R.drawable.art_sport_running, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab235Stage1Part2Exercises = listOf(
         correctAnswer = "progres / kemajuan",
         audioToSpeak = "进度",
         pictureOptions = listOf(
-                        PictureOption("u235_s1_p2_p2_1", "progres / kemajuan", "", R.drawable.art_gram_future, true),
-            PictureOption("u235_s1_p2_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u235_s1_p2_p2_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u235_s1_p2_p2_1", "progres / kemajuan", "", R.drawable.art_gram_future, true))))
         )
     ),
     Exercise(

@@ -19,9 +19,7 @@ val bab8Stage5Part1Exercises = listOf(
         correctAnswer = "terlalu / sangat",
         audioToSpeak = "太",
         pictureOptions = listOf(
-                        PictureOption("u8_s5_p1_p1_1", "terlalu / sangat", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u8_s5_p1_p1_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u8_s5_p1_p1_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u8_s5_p1_p1_1", "terlalu / sangat", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab8Stage5Part1Exercises = listOf(
         correctAnswer = "pakaian / baju",
         audioToSpeak = "衣服",
         pictureOptions = listOf(
-                        PictureOption("u8_s5_p1_p2_1", "pakaian / baju", "", R.drawable.art_cloth_coat, true),
-            PictureOption("u8_s5_p1_p2_2", "apotek", "", R.drawable.art_med_pharmacy, false),
-            PictureOption("u8_s5_p1_p2_3", "berlari", "", R.drawable.art_sport_running, false))
+                                                PictureOption("u8_s5_p1_p2_1", "pakaian / baju", "", R.drawable.art_cloth_coat, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab8Stage5Part2Exercises = listOf(
         correctAnswer = "pakaian / baju",
         audioToSpeak = "衣服",
         pictureOptions = listOf(
-                        PictureOption("u8_s5_p2_p1_1", "pakaian / baju", "", R.drawable.art_cloth_coat, true),
-            PictureOption("u8_s5_p2_p1_2", "apotek", "", R.drawable.art_med_pharmacy, false),
-            PictureOption("u8_s5_p2_p1_3", "berlari", "", R.drawable.art_sport_running, false))
+                                                PictureOption("u8_s5_p2_p1_1", "pakaian / baju", "", R.drawable.art_cloth_coat, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab8Stage5Part2Exercises = listOf(
         correctAnswer = "memakai (baju)",
         audioToSpeak = "穿",
         pictureOptions = listOf(
-                        PictureOption("u8_s5_p2_p2_1", "memakai (baju)", "", R.drawable.art_cloth_coat, true),
-            PictureOption("u8_s5_p2_p2_2", "uang", "", R.drawable.art_yuan_currency, false),
-            PictureOption("u8_s5_p2_p2_3", "melukis", "", R.drawable.art_hobby_painting, false))
+                                                PictureOption("u8_s5_p2_p2_1", "memakai (baju)", "", R.drawable.art_cloth_coat, true))))
         )
     ),
     Exercise(

@@ -19,9 +19,7 @@ val bab243Stage6Part1Exercises = listOf(
         correctAnswer = "kehujanan / menyiram",
         audioToSpeak = "淋",
         pictureOptions = listOf(
-                        PictureOption("u243_s6_p1_p1_1", "kehujanan / menyiram", "", R.drawable.art_weather_rain, true),
-            PictureOption("u243_s6_p1_p1_2", "apotek", "", R.drawable.art_med_pharmacy, false),
-            PictureOption("u243_s6_p1_p1_3", "melukis", "", R.drawable.art_hobby_painting, false))
+                                                PictureOption("u243_s6_p1_p1_1", "kehujanan / menyiram", "", R.drawable.art_weather_rain, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab243Stage6Part1Exercises = listOf(
         correctAnswer = "padam / memadamkan",
         audioToSpeak = "灭",
         pictureOptions = listOf(
-                        PictureOption("u243_s6_p1_p2_1", "padam / memadamkan", "", R.drawable.art_tour_travel, true),
-            PictureOption("u243_s6_p1_p2_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u243_s6_p1_p2_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u243_s6_p1_p2_1", "padam / memadamkan", "", R.drawable.art_tour_travel, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab243Stage6Part2Exercises = listOf(
         correctAnswer = "padam / memadamkan",
         audioToSpeak = "灭",
         pictureOptions = listOf(
-                        PictureOption("u243_s6_p2_p1_1", "padam / memadamkan", "", R.drawable.art_two_friends, true),
-            PictureOption("u243_s6_p2_p1_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u243_s6_p2_p1_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u243_s6_p2_p1_1", "padam / memadamkan", "", R.drawable.art_two_friends, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab243Stage6Part2Exercises = listOf(
         correctAnswer = "memotong / menebang",
         audioToSpeak = "砍",
         pictureOptions = listOf(
-                        PictureOption("u243_s6_p2_p2_1", "memotong / menebang", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u243_s6_p2_p2_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u243_s6_p2_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u243_s6_p2_p2_1", "memotong / menebang", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(

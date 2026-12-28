@@ -19,9 +19,7 @@ val bab250Stage3Part1Exercises = listOf(
         correctAnswer = "pahlawan",
         audioToSpeak = "英雄",
         pictureOptions = listOf(
-                        PictureOption("u250_s3_p1_p1_1", "pahlawan", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u250_s3_p1_p1_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u250_s3_p1_p1_3", "kereta", "", R.drawable.art_trans_train, false))
+                                                PictureOption("u250_s3_p1_p1_1", "pahlawan", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab250Stage3Part1Exercises = listOf(
         correctAnswer = "juara kedua / runner-up",
         audioToSpeak = "亚军",
         pictureOptions = listOf(
-                        PictureOption("u250_s3_p1_p2_1", "juara kedua / runner-up", "", R.drawable.art_eval_trophy, true),
-            PictureOption("u250_s3_p1_p2_2", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u250_s3_p1_p2_3", "cerah", "", R.drawable.art_weather_sunny, false))
+                                                PictureOption("u250_s3_p1_p2_1", "juara kedua / runner-up", "", R.drawable.art_eval_trophy, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab250Stage3Part2Exercises = listOf(
         correctAnswer = "juara kedua / runner-up",
         audioToSpeak = "亚军",
         pictureOptions = listOf(
-                        PictureOption("u250_s3_p2_p1_1", "juara kedua / runner-up", "", R.drawable.art_eval_trophy, true),
-            PictureOption("u250_s3_p2_p1_2", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u250_s3_p2_p1_3", "cerah", "", R.drawable.art_weather_sunny, false))
+                                                PictureOption("u250_s3_p2_p1_1", "juara kedua / runner-up", "", R.drawable.art_eval_trophy, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab250Stage3Part2Exercises = listOf(
         correctAnswer = "biasa / sederhana",
         audioToSpeak = "平凡",
         pictureOptions = listOf(
-                        PictureOption("u250_s3_p2_p2_1", "biasa / sederhana", "", R.drawable.art_tour_travel, true),
-            PictureOption("u250_s3_p2_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u250_s3_p2_p2_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u250_s3_p2_p2_1", "biasa / sederhana", "", R.drawable.art_tour_travel, true))))
         )
     ),
     Exercise(

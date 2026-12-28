@@ -19,9 +19,7 @@ val bab267Stage1Part1Exercises = listOf(
         correctAnswer = "meskipun / sekalipun",
         audioToSpeak = "即便",
         pictureOptions = listOf(
-                        PictureOption("u267_s1_p1_p1_1", "meskipun / sekalipun", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u267_s1_p1_p1_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u267_s1_p1_p1_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u267_s1_p1_p1_1", "meskipun / sekalipun", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab267Stage1Part1Exercises = listOf(
         correctAnswer = "kalaupun / meskipun",
         audioToSpeak = "就算",
         pictureOptions = listOf(
-                        PictureOption("u267_s1_p1_p2_1", "kalaupun / meskipun", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u267_s1_p1_p2_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u267_s1_p1_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u267_s1_p1_p2_1", "kalaupun / meskipun", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab267Stage1Part2Exercises = listOf(
         correctAnswer = "kalaupun / meskipun",
         audioToSpeak = "就算",
         pictureOptions = listOf(
-                        PictureOption("u267_s1_p2_p1_1", "kalaupun / meskipun", "", R.drawable.art_edu_study, true),
-            PictureOption("u267_s1_p2_p1_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u267_s1_p2_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u267_s1_p2_p1_1", "kalaupun / meskipun", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab267Stage1Part2Exercises = listOf(
         correctAnswer = "walaupun / meski",
         audioToSpeak = "虽",
         pictureOptions = listOf(
-                        PictureOption("u267_s1_p2_p2_1", "walaupun / meski", "", R.drawable.art_tour_travel, true),
-            PictureOption("u267_s1_p2_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u267_s1_p2_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u267_s1_p2_p2_1", "walaupun / meski", "", R.drawable.art_tour_travel, true))))
         )
     ),
     Exercise(

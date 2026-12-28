@@ -19,9 +19,7 @@ val bab270Stage1Part1Exercises = listOf(
         correctAnswer = "mengoptimalkan",
         audioToSpeak = "优化",
         pictureOptions = listOf(
-                        PictureOption("u270_s1_p1_p1_1", "mengoptimalkan", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u270_s1_p1_p1_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u270_s1_p1_p1_3", "kereta", "", R.drawable.art_trans_train, false))
+                                                PictureOption("u270_s1_p1_p1_1", "mengoptimalkan", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab270Stage1Part1Exercises = listOf(
         correctAnswer = "evolusi / berkembang maju",
         audioToSpeak = "进化",
         pictureOptions = listOf(
-                        PictureOption("u270_s1_p1_p2_1", "evolusi / berkembang maju", "", R.drawable.art_gram_future, true),
-            PictureOption("u270_s1_p1_p2_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u270_s1_p1_p2_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u270_s1_p1_p2_1", "evolusi / berkembang maju", "", R.drawable.art_gram_future, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab270Stage1Part2Exercises = listOf(
         correctAnswer = "evolusi / berkembang maju",
         audioToSpeak = "进化",
         pictureOptions = listOf(
-                        PictureOption("u270_s1_p2_p1_1", "evolusi / berkembang maju", "", R.drawable.art_gram_future, true),
-            PictureOption("u270_s1_p2_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u270_s1_p2_p1_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u270_s1_p2_p1_1", "evolusi / berkembang maju", "", R.drawable.art_gram_future, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab270Stage1Part2Exercises = listOf(
         correctAnswer = "sangat besar / masif",
         audioToSpeak = "庞大",
         pictureOptions = listOf(
-                        PictureOption("u270_s1_p2_p2_1", "sangat besar / masif", "", R.drawable.art_two_friends, true),
-            PictureOption("u270_s1_p2_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u270_s1_p2_p2_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u270_s1_p2_p2_1", "sangat besar / masif", "", R.drawable.art_two_friends, true))))
         )
     ),
     Exercise(

@@ -19,9 +19,7 @@ val bab50Stage2Part1Exercises = listOf(
         correctAnswer = "masa lalu / lewat",
         audioToSpeak = "过去",
         pictureOptions = listOf(
-                        PictureOption("u50_s2_p1_p1_1", "masa lalu / lewat", "", R.drawable.art_time_clock, true),
-            PictureOption("u50_s2_p1_p1_2", "mantel", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u50_s2_p1_p1_3", "komputer", "", R.drawable.art_work_computer, false))
+                                                PictureOption("u50_s2_p1_p1_1", "masa lalu / lewat", "", R.drawable.art_time_clock, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab50Stage2Part1Exercises = listOf(
         correctAnswer = "akhir-akhir ini",
         audioToSpeak = "最近",
         pictureOptions = listOf(
-                        PictureOption("u50_s2_p1_p2_1", "akhir-akhir ini", "", R.drawable.art_two_friends, true),
-            PictureOption("u50_s2_p1_p2_2", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u50_s2_p1_p2_3", "mobil", "", R.drawable.art_trans_car, false))
+                                                PictureOption("u50_s2_p1_p2_1", "akhir-akhir ini", "", R.drawable.art_two_friends, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab50Stage2Part2Exercises = listOf(
         correctAnswer = "akhir-akhir ini",
         audioToSpeak = "最近",
         pictureOptions = listOf(
-                        PictureOption("u50_s2_p2_p1_1", "akhir-akhir ini", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u50_s2_p2_p1_2", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u50_s2_p2_p1_3", "mobil", "", R.drawable.art_trans_car, false))
+                                                PictureOption("u50_s2_p2_p1_1", "akhir-akhir ini", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab50Stage2Part2Exercises = listOf(
         correctAnswer = "sejarah",
         audioToSpeak = "历史",
         pictureOptions = listOf(
-                        PictureOption("u50_s2_p2_p2_1", "sejarah", "", R.drawable.art_cul_hongbao, true),
-            PictureOption("u50_s2_p2_p2_2", "hotel", "", R.drawable.art_tour_hotel, false),
-            PictureOption("u50_s2_p2_p2_3", "uang", "", R.drawable.art_yuan_currency, false))
+                                                PictureOption("u50_s2_p2_p2_1", "sejarah", "", R.drawable.art_cul_hongbao, true))))
         )
     ),
     Exercise(

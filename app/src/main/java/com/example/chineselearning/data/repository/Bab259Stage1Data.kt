@@ -19,9 +19,7 @@ val bab259Stage1Part1Exercises = listOf(
         correctAnswer = "memerankan tokoh",
         audioToSpeak = "扮演",
         pictureOptions = listOf(
-                        PictureOption("u259_s1_p1_p1_1", "memerankan tokoh", "", R.drawable.art_shop_store, true),
-            PictureOption("u259_s1_p1_p1_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u259_s1_p1_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u259_s1_p1_p1_1", "memerankan tokoh", "", R.drawable.art_shop_store, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab259Stage1Part1Exercises = listOf(
         correctAnswer = "pemeran utama / membintangi",
         audioToSpeak = "主演",
         pictureOptions = listOf(
-                        PictureOption("u259_s1_p1_p2_1", "pemeran utama / membintangi", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u259_s1_p1_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u259_s1_p1_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u259_s1_p1_p2_1", "pemeran utama / membintangi", "", R.drawable.art_gram_compare_scale, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab259Stage1Part2Exercises = listOf(
         correctAnswer = "pemeran utama / membintangi",
         audioToSpeak = "主演",
         pictureOptions = listOf(
-                        PictureOption("u259_s1_p2_p1_1", "pemeran utama / membintangi", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u259_s1_p2_p1_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u259_s1_p2_p1_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u259_s1_p2_p1_1", "pemeran utama / membintangi", "", R.drawable.art_gram_compare_scale, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab259Stage1Part2Exercises = listOf(
         correctAnswer = "naik ke atas panggung",
         audioToSpeak = "上台",
         pictureOptions = listOf(
-                        PictureOption("u259_s1_p2_p2_1", "naik ke atas panggung", "", R.drawable.art_digi_music_sing, true),
-            PictureOption("u259_s1_p2_p2_2", "sepak bola", "", R.drawable.art_sport_soccer, false),
-            PictureOption("u259_s1_p2_p2_3", "payung", "", R.drawable.art_cloth_umbrella, false))
+                                                PictureOption("u259_s1_p2_p2_1", "naik ke atas panggung", "", R.drawable.art_digi_music_sing, true))))
         )
     ),
     Exercise(

@@ -19,9 +19,7 @@ val bab8Stage6Part1Exercises = listOf(
         correctAnswer = "helai / potong (baju)",
         audioToSpeak = "件",
         pictureOptions = listOf(
-                        PictureOption("u8_s6_p1_p1_1", "helai / potong (baju)", "", R.drawable.art_cloth_coat, true),
-            PictureOption("u8_s6_p1_p1_2", "apotek", "", R.drawable.art_med_pharmacy, false),
-            PictureOption("u8_s6_p1_p1_3", "berlari", "", R.drawable.art_sport_running, false))
+                                                PictureOption("u8_s6_p1_p1_1", "helai / potong (baju)", "", R.drawable.art_cloth_coat, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab8Stage6Part1Exercises = listOf(
         correctAnswer = "baru",
         audioToSpeak = "新",
         pictureOptions = listOf(
-                        PictureOption("u8_s6_p1_p2_1", "baru", "", R.drawable.art_tour_travel, true),
-            PictureOption("u8_s6_p1_p2_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u8_s6_p1_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u8_s6_p1_p2_1", "baru", "", R.drawable.art_tour_travel, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab8Stage6Part2Exercises = listOf(
         correctAnswer = "helai / potong (baju)",
         audioToSpeak = "件",
         pictureOptions = listOf(
-                        PictureOption("u8_s6_p2_p1_1", "helai / potong (baju)", "", R.drawable.art_cloth_coat, true),
-            PictureOption("u8_s6_p2_p1_2", "uang", "", R.drawable.art_yuan_currency, false),
-            PictureOption("u8_s6_p2_p1_3", "melukis", "", R.drawable.art_hobby_painting, false))
+                                                PictureOption("u8_s6_p2_p1_1", "helai / potong (baju)", "", R.drawable.art_cloth_coat, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab8Stage6Part2Exercises = listOf(
         correctAnswer = "baru",
         audioToSpeak = "新",
         pictureOptions = listOf(
-                        PictureOption("u8_s6_p2_p2_1", "baru", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u8_s6_p2_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u8_s6_p2_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u8_s6_p2_p2_1", "baru", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(

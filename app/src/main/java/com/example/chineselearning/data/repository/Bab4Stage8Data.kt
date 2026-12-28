@@ -19,9 +19,7 @@ val bab4Stage8Part1Exercises = listOf(
         correctAnswer = "bertemu",
         audioToSpeak = "见",
         pictureOptions = listOf(
-                        PictureOption("u4_s8_p1_p1_1", "bertemu", "", R.drawable.art_tour_travel, true),
-            PictureOption("u4_s8_p1_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u4_s8_p1_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u4_s8_p1_p1_1", "bertemu", "", R.drawable.art_tour_travel, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab4Stage8Part1Exercises = listOf(
         correctAnswer = "sampai jumpa",
         audioToSpeak = "再见",
         pictureOptions = listOf(
-                        PictureOption("u4_s8_p1_p2_1", "sampai jumpa", "", R.drawable.art_etq_bow, true),
-            PictureOption("u4_s8_p1_p2_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u4_s8_p1_p2_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u4_s8_p1_p2_1", "sampai jumpa", "", R.drawable.art_etq_bow, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab4Stage8Part2Exercises = listOf(
         correctAnswer = "bertemu",
         audioToSpeak = "见",
         pictureOptions = listOf(
-                        PictureOption("u4_s8_p2_p1_1", "bertemu", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u4_s8_p2_p1_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u4_s8_p2_p1_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u4_s8_p2_p1_1", "bertemu", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab4Stage8Part2Exercises = listOf(
         correctAnswer = "sampai jumpa",
         audioToSpeak = "再见",
         pictureOptions = listOf(
-                        PictureOption("u4_s8_p2_p2_1", "sampai jumpa", "", R.drawable.art_etq_bow, true),
-            PictureOption("u4_s8_p2_p2_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u4_s8_p2_p2_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u4_s8_p2_p2_1", "sampai jumpa", "", R.drawable.art_etq_bow, true))))
         )
     ),
     Exercise(

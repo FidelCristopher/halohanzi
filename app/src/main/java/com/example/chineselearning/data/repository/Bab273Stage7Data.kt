@@ -19,9 +19,7 @@ val bab273Stage7Part1Exercises = listOf(
         correctAnswer = "anak di bawah umur",
         audioToSpeak = "未成年人",
         pictureOptions = listOf(
-                        PictureOption("u273_s7_p1_p1_1", "anak di bawah umur", "", R.drawable.art_child_boy, true),
-            PictureOption("u273_s7_p1_p1_2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u273_s7_p1_p1_3", "buku catatan", "", R.drawable.art_edu_notebook, false))
+                                                PictureOption("u273_s7_p1_p1_1", "anak di bawah umur", "", R.drawable.art_child_boy, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab273Stage7Part1Exercises = listOf(
         correctAnswer = "karbon dioksida",
         audioToSpeak = "二氧化碳",
         pictureOptions = listOf(
-                        PictureOption("u273_s7_p1_p2_1", "karbon dioksida", "", R.drawable.art_med_pharmacy, true),
-            PictureOption("u273_s7_p1_p2_2", "berenang", "", R.drawable.art_sport_swim, false),
-            PictureOption("u273_s7_p1_p2_3", "nasi", "", R.drawable.art_food_rice, false))
+                                                PictureOption("u273_s7_p1_p2_1", "karbon dioksida", "", R.drawable.art_med_pharmacy, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab273Stage7Part2Exercises = listOf(
         correctAnswer = "anak di bawah umur",
         audioToSpeak = "未成年人",
         pictureOptions = listOf(
-                        PictureOption("u273_s7_p2_p1_1", "anak di bawah umur", "", R.drawable.art_child_boy, true),
-            PictureOption("u273_s7_p2_p1_2", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u273_s7_p2_p1_3", "hadiah", "", R.drawable.art_etq_gift, false))
+                                                PictureOption("u273_s7_p2_p1_1", "anak di bawah umur", "", R.drawable.art_child_boy, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab273Stage7Part2Exercises = listOf(
         correctAnswer = "karbon dioksida",
         audioToSpeak = "二氧化碳",
         pictureOptions = listOf(
-                        PictureOption("u273_s7_p2_p2_1", "karbon dioksida", "", R.drawable.art_med_pharmacy, true),
-            PictureOption("u273_s7_p2_p2_2", "berlari", "", R.drawable.art_sport_running, false),
-            PictureOption("u273_s7_p2_p2_3", "mi", "", R.drawable.art_food_noodles, false))
+                                                PictureOption("u273_s7_p2_p2_1", "karbon dioksida", "", R.drawable.art_med_pharmacy, true))))
         )
     ),
     Exercise(

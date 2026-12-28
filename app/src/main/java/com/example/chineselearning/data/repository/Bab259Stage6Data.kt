@@ -19,9 +19,7 @@ val bab259Stage6Part1Exercises = listOf(
         correctAnswer = "semua sama / tanpa kecuali",
         audioToSpeak = "一律",
         pictureOptions = listOf(
-                        PictureOption("u259_s6_p1_p1_1", "semua sama / tanpa kecuali", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u259_s6_p1_p1_2", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u259_s6_p1_p1_3", "paspor", "", R.drawable.art_tour_passport, false))
+                                                PictureOption("u259_s6_p1_p1_1", "semua sama / tanpa kecuali", "", R.drawable.art_gram_compare_scale, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab259Stage6Part1Exercises = listOf(
         correctAnswer = "terpaksa / hanya bisa",
         audioToSpeak = "只得",
         pictureOptions = listOf(
-                        PictureOption("u259_s6_p1_p2_1", "terpaksa / hanya bisa", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u259_s6_p1_p2_2", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u259_s6_p1_p2_3", "hotel", "", R.drawable.art_tour_hotel, false))
+                                                PictureOption("u259_s6_p1_p2_1", "terpaksa / hanya bisa", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab259Stage6Part2Exercises = listOf(
         correctAnswer = "terpaksa / hanya bisa",
         audioToSpeak = "只得",
         pictureOptions = listOf(
-                        PictureOption("u259_s6_p2_p1_1", "terpaksa / hanya bisa", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u259_s6_p2_p1_2", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u259_s6_p2_p1_3", "hotel", "", R.drawable.art_tour_hotel, false))
+                                                PictureOption("u259_s6_p2_p1_1", "terpaksa / hanya bisa", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab259Stage6Part2Exercises = listOf(
         correctAnswer = "merasa kurang / keberatan",
         audioToSpeak = "嫌",
         pictureOptions = listOf(
-                        PictureOption("u259_s6_p2_p2_1", "merasa kurang / keberatan", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u259_s6_p2_p2_2", "buku", "", R.drawable.art_edu_book_chinese, false),
-            PictureOption("u259_s6_p2_p2_3", "bandara", "", R.drawable.art_tour_airport, false))
+                                                PictureOption("u259_s6_p2_p2_1", "merasa kurang / keberatan", "", R.drawable.art_expr_hmm_think, true))))
         )
     ),
     Exercise(

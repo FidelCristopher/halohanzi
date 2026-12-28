@@ -19,9 +19,7 @@ val bab44Stage5Part1Exercises = listOf(
         correctAnswer = "berencana / niat",
         audioToSpeak = "打算",
         pictureOptions = listOf(
-                        PictureOption("u44_s5_p1_p1_1", "berencana / niat", "", R.drawable.art_edu_study, true),
-            PictureOption("u44_s5_p1_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u44_s5_p1_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u44_s5_p1_p1_1", "berencana / niat", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab44Stage5Part1Exercises = listOf(
         correctAnswer = "beras / nasi",
         audioToSpeak = "米",
         pictureOptions = listOf(
-                        PictureOption("u44_s5_p1_p2_1", "beras / nasi", "", R.drawable.art_food_rice, true),
-            PictureOption("u44_s5_p1_p2_2", "apotek", "", R.drawable.art_med_pharmacy, false),
-            PictureOption("u44_s5_p1_p2_3", "berlari", "", R.drawable.art_sport_running, false))
+                                                PictureOption("u44_s5_p1_p2_1", "beras / nasi", "", R.drawable.art_food_rice, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab44Stage5Part2Exercises = listOf(
         correctAnswer = "beras / nasi",
         audioToSpeak = "米",
         pictureOptions = listOf(
-                        PictureOption("u44_s5_p2_p1_1", "beras / nasi", "", R.drawable.art_food_rice, true),
-            PictureOption("u44_s5_p2_p1_2", "apotek", "", R.drawable.art_med_pharmacy, false),
-            PictureOption("u44_s5_p2_p1_3", "berlari", "", R.drawable.art_sport_running, false))
+                                                PictureOption("u44_s5_p2_p1_1", "beras / nasi", "", R.drawable.art_food_rice, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab44Stage5Part2Exercises = listOf(
         correctAnswer = "semangka",
         audioToSpeak = "西瓜",
         pictureOptions = listOf(
-                        PictureOption("u44_s5_p2_p2_1", "semangka", "", R.drawable.art_food_tomato, true),
-            PictureOption("u44_s5_p2_p2_2", "uang", "", R.drawable.art_yuan_currency, false),
-            PictureOption("u44_s5_p2_p2_3", "melukis", "", R.drawable.art_hobby_painting, false))
+                                                PictureOption("u44_s5_p2_p2_1", "semangka", "", R.drawable.art_food_tomato, true))))
         )
     ),
     Exercise(

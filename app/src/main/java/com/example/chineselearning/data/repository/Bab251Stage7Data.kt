@@ -19,9 +19,7 @@ val bab251Stage7Part1Exercises = listOf(
         correctAnswer = "putri raja",
         audioToSpeak = "公主",
         pictureOptions = listOf(
-                        PictureOption("u251_s7_p1_p1_1", "putri raja", "", R.drawable.art_child_girl, true),
-            PictureOption("u251_s7_p1_p1_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u251_s7_p1_p1_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u251_s7_p1_p1_1", "putri raja", "", R.drawable.art_child_girl, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab251Stage7Part1Exercises = listOf(
         correctAnswer = "mengagetkan / menakuti",
         audioToSpeak = "吓",
         pictureOptions = listOf(
-                        PictureOption("u251_s7_p1_p2_1", "mengagetkan / menakuti", "", R.drawable.art_action_eat, true),
-            PictureOption("u251_s7_p1_p2_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u251_s7_p1_p2_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u251_s7_p1_p2_1", "mengagetkan / menakuti", "", R.drawable.art_action_eat, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab251Stage7Part2Exercises = listOf(
         correctAnswer = "putri raja",
         audioToSpeak = "公主",
         pictureOptions = listOf(
-                        PictureOption("u251_s7_p2_p1_1", "putri raja", "", R.drawable.art_child_girl, true),
-            PictureOption("u251_s7_p2_p1_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u251_s7_p2_p1_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u251_s7_p2_p1_1", "putri raja", "", R.drawable.art_child_girl, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab251Stage7Part2Exercises = listOf(
         correctAnswer = "mengagetkan / menakuti",
         audioToSpeak = "吓",
         pictureOptions = listOf(
-                        PictureOption("u251_s7_p2_p2_1", "mengagetkan / menakuti", "", R.drawable.art_action_eat, true),
-            PictureOption("u251_s7_p2_p2_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u251_s7_p2_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u251_s7_p2_p2_1", "mengagetkan / menakuti", "", R.drawable.art_action_eat, true))))
         )
     ),
     Exercise(

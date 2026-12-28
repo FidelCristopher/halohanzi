@@ -19,9 +19,7 @@ val bab36Stage5Part1Exercises = listOf(
         correctAnswer = "taman kota",
         audioToSpeak = "公园",
         pictureOptions = listOf(
-                        PictureOption("u36_s5_p1_p1_1", "taman kota", "", R.drawable.art_city_plaza, true),
-            PictureOption("u36_s5_p1_p1_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u36_s5_p1_p1_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u36_s5_p1_p1_1", "taman kota", "", R.drawable.art_city_plaza, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab36Stage5Part1Exercises = listOf(
         correctAnswer = "rumput",
         audioToSpeak = "草",
         pictureOptions = listOf(
-                        PictureOption("u36_s5_p1_p2_1", "rumput", "", R.drawable.art_city_village, true),
-            PictureOption("u36_s5_p1_p2_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u36_s5_p1_p2_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u36_s5_p1_p2_1", "rumput", "", R.drawable.art_city_village, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab36Stage5Part2Exercises = listOf(
         correctAnswer = "rumput",
         audioToSpeak = "草",
         pictureOptions = listOf(
-                        PictureOption("u36_s5_p2_p1_1", "rumput", "", R.drawable.art_city_village, true),
-            PictureOption("u36_s5_p2_p1_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u36_s5_p2_p1_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u36_s5_p2_p1_1", "rumput", "", R.drawable.art_city_village, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab36Stage5Part2Exercises = listOf(
         correctAnswer = "padang rumput",
         audioToSpeak = "草地",
         pictureOptions = listOf(
-                        PictureOption("u36_s5_p2_p2_1", "padang rumput", "", R.drawable.art_city_village, true),
-            PictureOption("u36_s5_p2_p2_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u36_s5_p2_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u36_s5_p2_p2_1", "padang rumput", "", R.drawable.art_city_village, true))))
         )
     ),
     Exercise(

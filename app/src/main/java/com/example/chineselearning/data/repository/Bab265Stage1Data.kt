@@ -19,9 +19,7 @@ val bab265Stage1Part1Exercises = listOf(
         correctAnswer = "melestarikan & meneruskan",
         audioToSpeak = "传承",
         pictureOptions = listOf(
-                        PictureOption("u265_s1_p1_p1_1", "melestarikan & meneruskan", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u265_s1_p1_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u265_s1_p1_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u265_s1_p1_p1_1", "melestarikan & meneruskan", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab265Stage1Part1Exercises = listOf(
         correctAnswer = "mewarisi",
         audioToSpeak = "继承",
         pictureOptions = listOf(
-                        PictureOption("u265_s1_p1_p2_1", "mewarisi", "", R.drawable.art_edu_study, true),
-            PictureOption("u265_s1_p1_p2_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u265_s1_p1_p2_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u265_s1_p1_p2_1", "mewarisi", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab265Stage1Part2Exercises = listOf(
         correctAnswer = "mewarisi",
         audioToSpeak = "继承",
         pictureOptions = listOf(
-                        PictureOption("u265_s1_p2_p1_1", "mewarisi", "", R.drawable.art_tour_travel, true),
-            PictureOption("u265_s1_p2_p1_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u265_s1_p2_p1_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u265_s1_p2_p1_1", "mewarisi", "", R.drawable.art_tour_travel, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab265Stage1Part2Exercises = listOf(
         correctAnswer = "belajar dari pengalaman lain",
         audioToSpeak = "借鉴",
         pictureOptions = listOf(
-                        PictureOption("u265_s1_p2_p2_1", "belajar dari pengalaman lain", "", R.drawable.art_edu_study, true),
-            PictureOption("u265_s1_p2_p2_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u265_s1_p2_p2_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u265_s1_p2_p2_1", "belajar dari pengalaman lain", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(

@@ -19,9 +19,7 @@ val bab273Stage6Part1Exercises = listOf(
         correctAnswer = "menata / meletakkan",
         audioToSpeak = "摆",
         pictureOptions = listOf(
-                        PictureOption("u273_s6_p1_p1_1", "menata / meletakkan", "", R.drawable.art_shop_store, true),
-            PictureOption("u273_s6_p1_p1_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u273_s6_p1_p1_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u273_s6_p1_p1_1", "menata / meletakkan", "", R.drawable.art_shop_store, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab273Stage6Part1Exercises = listOf(
         correctAnswer = "menyeduh / menuju",
         audioToSpeak = "冲",
         pictureOptions = listOf(
-                        PictureOption("u273_s6_p1_p2_1", "menyeduh / menuju", "", R.drawable.art_pos_front, true),
-            PictureOption("u273_s6_p1_p2_2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u273_s6_p1_p2_3", "buku catatan", "", R.drawable.art_edu_notebook, false))
+                                                PictureOption("u273_s6_p1_p2_1", "menyeduh / menuju", "", R.drawable.art_pos_front, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab273Stage6Part2Exercises = listOf(
         correctAnswer = "menyeduh / menuju",
         audioToSpeak = "冲",
         pictureOptions = listOf(
-                        PictureOption("u273_s6_p2_p1_1", "menyeduh / menuju", "", R.drawable.art_pos_front, true),
-            PictureOption("u273_s6_p2_p1_2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u273_s6_p2_p1_3", "buku catatan", "", R.drawable.art_edu_notebook, false))
+                                                PictureOption("u273_s6_p2_p1_1", "menyeduh / menuju", "", R.drawable.art_pos_front, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab273Stage6Part2Exercises = listOf(
         correctAnswer = "kekurangan pasokan",
         audioToSpeak = "短缺",
         pictureOptions = listOf(
-                        PictureOption("u273_s6_p2_p2_1", "kekurangan pasokan", "", R.drawable.art_mod_wrong, true),
-            PictureOption("u273_s6_p2_p2_2", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u273_s6_p2_p2_3", "hadiah", "", R.drawable.art_etq_gift, false))
+                                                PictureOption("u273_s6_p2_p2_1", "kekurangan pasokan", "", R.drawable.art_mod_wrong, true))))
         )
     ),
     Exercise(

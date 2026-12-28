@@ -19,9 +19,7 @@ val bab55Stage3Part1Exercises = listOf(
         correctAnswer = "bersama-sama",
         audioToSpeak = "一块儿",
         pictureOptions = listOf(
-                        PictureOption("u55_s3_p1_p1_1", "bersama-sama", "", R.drawable.art_two_friends, true),
-            PictureOption("u55_s3_p1_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u55_s3_p1_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u55_s3_p1_p1_1", "bersama-sama", "", R.drawable.art_two_friends, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab55Stage3Part1Exercises = listOf(
         correctAnswer = "selalu / pasti",
         audioToSpeak = "总",
         pictureOptions = listOf(
-                        PictureOption("u55_s3_p1_p2_1", "selalu / pasti", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u55_s3_p1_p2_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u55_s3_p1_p2_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u55_s3_p1_p2_1", "selalu / pasti", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab55Stage3Part2Exercises = listOf(
         correctAnswer = "selalu / pasti",
         audioToSpeak = "总",
         pictureOptions = listOf(
-                        PictureOption("u55_s3_p2_p1_1", "selalu / pasti", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u55_s3_p2_p1_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u55_s3_p2_p1_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u55_s3_p2_p1_1", "selalu / pasti", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab55Stage3Part2Exercises = listOf(
         correctAnswer = "selalu",
         audioToSpeak = "总是",
         pictureOptions = listOf(
-                        PictureOption("u55_s3_p2_p2_1", "selalu", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u55_s3_p2_p2_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u55_s3_p2_p2_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u55_s3_p2_p2_1", "selalu", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(

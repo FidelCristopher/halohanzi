@@ -19,9 +19,7 @@ val bab25Stage4Part1Exercises = listOf(
         correctAnswer = "bola",
         audioToSpeak = "球",
         pictureOptions = listOf(
-                        PictureOption("u25_s4_p1_p1_1", "bola", "", R.drawable.art_sport_soccer, true),
-            PictureOption("u25_s4_p1_p1_2", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u25_s4_p1_p1_3", "salju", "", R.drawable.art_weather_snow, false))
+                                                PictureOption("u25_s4_p1_p1_1", "bola", "", R.drawable.art_sport_soccer, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab25Stage4Part1Exercises = listOf(
         correctAnswer = "bermain (olahraga tangan) / menelepon",
         audioToSpeak = "打",
         pictureOptions = listOf(
-                        PictureOption("u25_s4_p1_p2_1", "bermain (olahraga tangan) / menelepon", "", R.drawable.art_sport_fitness, true),
-            PictureOption("u25_s4_p1_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u25_s4_p1_p2_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u25_s4_p1_p2_1", "bermain (olahraga tangan) / menelepon", "", R.drawable.art_sport_fitness, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab25Stage4Part2Exercises = listOf(
         correctAnswer = "bola",
         audioToSpeak = "球",
         pictureOptions = listOf(
-                        PictureOption("u25_s4_p2_p1_1", "bola", "", R.drawable.art_sport_soccer, true),
-            PictureOption("u25_s4_p2_p1_2", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u25_s4_p2_p1_3", "cerah", "", R.drawable.art_weather_sunny, false))
+                                                PictureOption("u25_s4_p2_p1_1", "bola", "", R.drawable.art_sport_soccer, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab25Stage4Part2Exercises = listOf(
         correctAnswer = "bermain (olahraga tangan) / menelepon",
         audioToSpeak = "打",
         pictureOptions = listOf(
-                        PictureOption("u25_s4_p2_p2_1", "bermain (olahraga tangan) / menelepon", "", R.drawable.art_sport_fitness, true),
-            PictureOption("u25_s4_p2_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u25_s4_p2_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u25_s4_p2_p2_1", "bermain (olahraga tangan) / menelepon", "", R.drawable.art_sport_fitness, true))))
         )
     ),
     Exercise(

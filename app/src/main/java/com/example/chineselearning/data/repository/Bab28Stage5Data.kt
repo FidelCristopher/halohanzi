@@ -19,9 +19,7 @@ val bab28Stage5Part1Exercises = listOf(
         correctAnswer = "sering",
         audioToSpeak = "经常",
         pictureOptions = listOf(
-                        PictureOption("u28_s5_p1_p1_1", "sering", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u28_s5_p1_p1_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u28_s5_p1_p1_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u28_s5_p1_p1_1", "sering", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab28Stage5Part1Exercises = listOf(
         correctAnswer = "kadang-kadang",
         audioToSpeak = "有时",
         pictureOptions = listOf(
-                        PictureOption("u28_s5_p1_p2_1", "kadang-kadang", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u28_s5_p1_p2_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u28_s5_p1_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u28_s5_p1_p2_1", "kadang-kadang", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab28Stage5Part2Exercises = listOf(
         correctAnswer = "sering",
         audioToSpeak = "经常",
         pictureOptions = listOf(
-                        PictureOption("u28_s5_p2_p1_1", "sering", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u28_s5_p2_p1_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u28_s5_p2_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u28_s5_p2_p1_1", "sering", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab28Stage5Part2Exercises = listOf(
         correctAnswer = "kadang-kadang",
         audioToSpeak = "有时",
         pictureOptions = listOf(
-                        PictureOption("u28_s5_p2_p2_1", "kadang-kadang", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u28_s5_p2_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u28_s5_p2_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u28_s5_p2_p2_1", "kadang-kadang", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(

@@ -19,9 +19,7 @@ val bab251Stage2Part1Exercises = listOf(
         correctAnswer = "terpilih",
         audioToSpeak = "当选",
         pictureOptions = listOf(
-                        PictureOption("u251_s2_p1_p1_1", "terpilih", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u251_s2_p1_p1_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u251_s2_p1_p1_3", "kereta", "", R.drawable.art_trans_train, false))
+                                                PictureOption("u251_s2_p1_p1_1", "terpilih", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab251Stage2Part1Exercises = listOf(
         correctAnswer = "lolos seleksi / terpilih",
         audioToSpeak = "入选",
         pictureOptions = listOf(
-                        PictureOption("u251_s2_p1_p2_1", "lolos seleksi / terpilih", "", R.drawable.art_pos_in, true),
-            PictureOption("u251_s2_p1_p2_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u251_s2_p1_p2_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u251_s2_p1_p2_1", "lolos seleksi / terpilih", "", R.drawable.art_pos_in, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab251Stage2Part2Exercises = listOf(
         correctAnswer = "lolos seleksi / terpilih",
         audioToSpeak = "入选",
         pictureOptions = listOf(
-                        PictureOption("u251_s2_p2_p1_1", "lolos seleksi / terpilih", "", R.drawable.art_pos_in, true),
-            PictureOption("u251_s2_p2_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u251_s2_p2_p1_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u251_s2_p2_p1_1", "lolos seleksi / terpilih", "", R.drawable.art_pos_in, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab251Stage2Part2Exercises = listOf(
         correctAnswer = "memilih / menilai",
         audioToSpeak = "评选",
         pictureOptions = listOf(
-                        PictureOption("u251_s2_p2_p2_1", "memilih / menilai", "", R.drawable.art_food_noodles, true),
-            PictureOption("u251_s2_p2_p2_2", "pilot", "", R.drawable.art_person_pilot, false),
-            PictureOption("u251_s2_p2_p2_3", "sepak bola", "", R.drawable.art_sport_soccer, false))
+                                                PictureOption("u251_s2_p2_p2_1", "memilih / menilai", "", R.drawable.art_food_noodles, true))))
         )
     ),
     Exercise(

@@ -19,9 +19,7 @@ val bab260Stage3Part1Exercises = listOf(
         correctAnswer = "situs reruntuhan kuno",
         audioToSpeak = "遗址",
         pictureOptions = listOf(
-                        PictureOption("u260_s3_p1_p1_1", "situs reruntuhan kuno", "", R.drawable.art_digi_internet, true),
-            PictureOption("u260_s3_p1_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u260_s3_p1_p1_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u260_s3_p1_p1_1", "situs reruntuhan kuno", "", R.drawable.art_digi_internet, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab260Stage3Part1Exercises = listOf(
         correctAnswer = "jejak / bekas",
         audioToSpeak = "痕迹",
         pictureOptions = listOf(
-                        PictureOption("u260_s3_p1_p2_1", "jejak / bekas", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u260_s3_p1_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u260_s3_p1_p2_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u260_s3_p1_p2_1", "jejak / bekas", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab260Stage3Part2Exercises = listOf(
         correctAnswer = "jejak / bekas",
         audioToSpeak = "痕迹",
         pictureOptions = listOf(
-                        PictureOption("u260_s3_p2_p1_1", "jejak / bekas", "", R.drawable.art_edu_study, true),
-            PictureOption("u260_s3_p2_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u260_s3_p2_p1_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u260_s3_p2_p1_1", "jejak / bekas", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab260Stage3Part2Exercises = listOf(
         correctAnswer = "asal mula / sejarah",
         audioToSpeak = "由来",
         pictureOptions = listOf(
-                        PictureOption("u260_s3_p2_p2_1", "asal mula / sejarah", "", R.drawable.art_cul_hongbao, true),
-            PictureOption("u260_s3_p2_p2_2", "pilot", "", R.drawable.art_person_pilot, false),
-            PictureOption("u260_s3_p2_p2_3", "sepak bola", "", R.drawable.art_sport_soccer, false))
+                                                PictureOption("u260_s3_p2_p2_1", "asal mula / sejarah", "", R.drawable.art_cul_hongbao, true))))
         )
     ),
     Exercise(

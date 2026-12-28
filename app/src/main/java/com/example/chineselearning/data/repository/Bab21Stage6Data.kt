@@ -19,9 +19,7 @@ val bab21Stage6Part1Exercises = listOf(
         correctAnswer = "turun ke sana",
         audioToSpeak = "下去",
         pictureOptions = listOf(
-                        PictureOption("u21_s6_p1_p1_1", "turun ke sana", "", R.drawable.art_pos_down, true),
-            PictureOption("u21_s6_p1_p1_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u21_s6_p1_p1_3", "kereta", "", R.drawable.art_trans_train, false))
+                                                PictureOption("u21_s6_p1_p1_1", "turun ke sana", "", R.drawable.art_pos_down, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab21Stage6Part1Exercises = listOf(
         correctAnswer = "kemari / menyeberang ke sini",
         audioToSpeak = "过来",
         pictureOptions = listOf(
-                        PictureOption("u21_s6_p1_p2_1", "kemari / menyeberang ke sini", "", R.drawable.art_trans_go, true),
-            PictureOption("u21_s6_p1_p2_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u21_s6_p1_p2_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u21_s6_p1_p2_1", "kemari / menyeberang ke sini", "", R.drawable.art_trans_go, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab21Stage6Part2Exercises = listOf(
         correctAnswer = "turun ke sana",
         audioToSpeak = "下去",
         pictureOptions = listOf(
-                        PictureOption("u21_s6_p2_p1_1", "turun ke sana", "", R.drawable.art_pos_down, true),
-            PictureOption("u21_s6_p2_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u21_s6_p2_p1_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u21_s6_p2_p1_1", "turun ke sana", "", R.drawable.art_pos_down, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab21Stage6Part2Exercises = listOf(
         correctAnswer = "kemari / menyeberang ke sini",
         audioToSpeak = "过来",
         pictureOptions = listOf(
-                        PictureOption("u21_s6_p2_p2_1", "kemari / menyeberang ke sini", "", R.drawable.art_trans_go, true),
-            PictureOption("u21_s6_p2_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u21_s6_p2_p2_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u21_s6_p2_p2_1", "kemari / menyeberang ke sini", "", R.drawable.art_trans_go, true))))
         )
     ),
     Exercise(

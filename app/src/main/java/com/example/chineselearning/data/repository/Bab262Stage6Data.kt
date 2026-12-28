@@ -19,9 +19,7 @@ val bab262Stage6Part1Exercises = listOf(
         correctAnswer = "bersekolah / belajar",
         audioToSpeak = "念书",
         pictureOptions = listOf(
-                        PictureOption("u262_s6_p1_p1_1", "bersekolah / belajar", "", R.drawable.art_edu_study, true),
-            PictureOption("u262_s6_p1_p1_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u262_s6_p1_p1_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u262_s6_p1_p1_1", "bersekolah / belajar", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab262Stage6Part1Exercises = listOf(
         correctAnswer = "berat dan sulit",
         audioToSpeak = "艰难",
         pictureOptions = listOf(
-                        PictureOption("u262_s6_p1_p2_1", "berat dan sulit", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u262_s6_p1_p2_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u262_s6_p1_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u262_s6_p1_p2_1", "berat dan sulit", "", R.drawable.art_gram_compare_scale, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab262Stage6Part2Exercises = listOf(
         correctAnswer = "berat dan sulit",
         audioToSpeak = "艰难",
         pictureOptions = listOf(
-                        PictureOption("u262_s6_p2_p1_1", "berat dan sulit", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u262_s6_p2_p1_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u262_s6_p2_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u262_s6_p2_p1_1", "berat dan sulit", "", R.drawable.art_gram_compare_scale, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab262Stage6Part2Exercises = listOf(
         correctAnswer = "bagian wajah",
         audioToSpeak = "面部",
         pictureOptions = listOf(
-                        PictureOption("u262_s6_p2_p2_1", "bagian wajah", "", R.drawable.art_body_face, true),
-            PictureOption("u262_s6_p2_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u262_s6_p2_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u262_s6_p2_p2_1", "bagian wajah", "", R.drawable.art_body_face, true))))
         )
     ),
     Exercise(

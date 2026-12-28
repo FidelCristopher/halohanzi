@@ -19,9 +19,7 @@ val bab242Stage7Part1Exercises = listOf(
         correctAnswer = "menderita (penyakit)",
         audioToSpeak = "患",
         pictureOptions = listOf(
-                        PictureOption("u242_s7_p1_p1_1", "menderita (penyakit)", "", R.drawable.art_med_bed_rest, true),
-            PictureOption("u242_s7_p1_p1_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u242_s7_p1_p1_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u242_s7_p1_p1_1", "menderita (penyakit)", "", R.drawable.art_med_bed_rest, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab242Stage7Part1Exercises = listOf(
         correctAnswer = "golongan darah",
         audioToSpeak = "血型",
         pictureOptions = listOf(
-                        PictureOption("u242_s7_p1_p2_1", "golongan darah", "", R.drawable.art_med_emergency, true),
-            PictureOption("u242_s7_p1_p2_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u242_s7_p1_p2_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u242_s7_p1_p2_1", "golongan darah", "", R.drawable.art_med_emergency, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab242Stage7Part2Exercises = listOf(
         correctAnswer = "menderita (penyakit)",
         audioToSpeak = "患",
         pictureOptions = listOf(
-                        PictureOption("u242_s7_p2_p1_1", "menderita (penyakit)", "", R.drawable.art_med_bed_rest, true),
-            PictureOption("u242_s7_p2_p1_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u242_s7_p2_p1_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u242_s7_p2_p1_1", "menderita (penyakit)", "", R.drawable.art_med_bed_rest, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab242Stage7Part2Exercises = listOf(
         correctAnswer = "golongan darah",
         audioToSpeak = "血型",
         pictureOptions = listOf(
-                        PictureOption("u242_s7_p2_p2_1", "golongan darah", "", R.drawable.art_med_emergency, true),
-            PictureOption("u242_s7_p2_p2_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u242_s7_p2_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u242_s7_p2_p2_1", "golongan darah", "", R.drawable.art_med_emergency, true))))
         )
     ),
     Exercise(

@@ -19,9 +19,7 @@ val bab17Stage4Part1Exercises = listOf(
         correctAnswer = "anak kecil",
         audioToSpeak = "小孩儿",
         pictureOptions = listOf(
-                        PictureOption("u17_s4_p1_p1_1", "anak kecil", "", R.drawable.art_child_boy, true),
-            PictureOption("u17_s4_p1_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u17_s4_p1_p1_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u17_s4_p1_p1_1", "anak kecil", "", R.drawable.art_child_boy, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab17Stage4Part1Exercises = listOf(
         correctAnswer = "waktu kecil",
         audioToSpeak = "小时候",
         pictureOptions = listOf(
-                        PictureOption("u17_s4_p1_p2_1", "waktu kecil", "", R.drawable.art_time_clock, true),
-            PictureOption("u17_s4_p1_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u17_s4_p1_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u17_s4_p1_p2_1", "waktu kecil", "", R.drawable.art_time_clock, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab17Stage4Part2Exercises = listOf(
         correctAnswer = "anak kecil",
         audioToSpeak = "小孩儿",
         pictureOptions = listOf(
-                        PictureOption("u17_s4_p2_p1_1", "anak kecil", "", R.drawable.art_child_boy, true),
-            PictureOption("u17_s4_p2_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u17_s4_p2_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u17_s4_p2_p1_1", "anak kecil", "", R.drawable.art_child_boy, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab17Stage4Part2Exercises = listOf(
         correctAnswer = "waktu kecil",
         audioToSpeak = "小时候",
         pictureOptions = listOf(
-                        PictureOption("u17_s4_p2_p2_1", "waktu kecil", "", R.drawable.art_time_clock, true),
-            PictureOption("u17_s4_p2_p2_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u17_s4_p2_p2_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u17_s4_p2_p2_1", "waktu kecil", "", R.drawable.art_time_clock, true))))
         )
     ),
     Exercise(

@@ -19,9 +19,7 @@ val bab254Stage2Part1Exercises = listOf(
         correctAnswer = "penetapan harga",
         audioToSpeak = "定价",
         pictureOptions = listOf(
-                        PictureOption("u254_s2_p1_p1_1", "penetapan harga", "", R.drawable.art_yuan_currency, true),
-            PictureOption("u254_s2_p1_p1_2", "pilot", "", R.drawable.art_person_pilot, false),
-            PictureOption("u254_s2_p1_p1_3", "berenang", "", R.drawable.art_sport_swim, false))
+                                                PictureOption("u254_s2_p1_p1_1", "penetapan harga", "", R.drawable.art_yuan_currency, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab254Stage2Part1Exercises = listOf(
         correctAnswer = "mengatur pewaktu / rutin",
         audioToSpeak = "定时",
         pictureOptions = listOf(
-                        PictureOption("u254_s2_p1_p2_1", "mengatur pewaktu / rutin", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u254_s2_p1_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u254_s2_p1_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u254_s2_p1_p2_1", "mengatur pewaktu / rutin", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab254Stage2Part2Exercises = listOf(
         correctAnswer = "mengatur pewaktu / rutin",
         audioToSpeak = "定时",
         pictureOptions = listOf(
-                        PictureOption("u254_s2_p2_p1_1", "mengatur pewaktu / rutin", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u254_s2_p2_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u254_s2_p2_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u254_s2_p2_p1_1", "mengatur pewaktu / rutin", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab254Stage2Part2Exercises = listOf(
         correctAnswer = "menentukan lokasi / posisi",
         audioToSpeak = "定位",
         pictureOptions = listOf(
-                        PictureOption("u254_s2_p2_p2_1", "menentukan lokasi / posisi", "", R.drawable.art_city_plaza, true),
-            PictureOption("u254_s2_p2_p2_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u254_s2_p2_p2_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u254_s2_p2_p2_1", "menentukan lokasi / posisi", "", R.drawable.art_city_plaza, true))))
         )
     ),
     Exercise(

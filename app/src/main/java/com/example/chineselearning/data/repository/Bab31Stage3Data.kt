@@ -19,9 +19,7 @@ val bab31Stage3Part1Exercises = listOf(
         correctAnswer = "orang dewasa",
         audioToSpeak = "大人",
         pictureOptions = listOf(
-                        PictureOption("u31_s3_p1_p1_1", "orang dewasa", "", R.drawable.art_person_single, true),
-            PictureOption("u31_s3_p1_p1_2", "mantel", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u31_s3_p1_p1_3", "komputer", "", R.drawable.art_work_computer, false))
+                                                PictureOption("u31_s3_p1_p1_1", "orang dewasa", "", R.drawable.art_person_single, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab31Stage3Part1Exercises = listOf(
         correctAnswer = "orang lanjut usia",
         audioToSpeak = "老人",
         pictureOptions = listOf(
-                        PictureOption("u31_s3_p1_p2_1", "orang lanjut usia", "", R.drawable.art_person_single, true),
-            PictureOption("u31_s3_p1_p2_2", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u31_s3_p1_p2_3", "mobil", "", R.drawable.art_trans_car, false))
+                                                PictureOption("u31_s3_p1_p2_1", "orang lanjut usia", "", R.drawable.art_person_single, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab31Stage3Part2Exercises = listOf(
         correctAnswer = "orang lanjut usia",
         audioToSpeak = "老人",
         pictureOptions = listOf(
-                        PictureOption("u31_s3_p2_p1_1", "orang lanjut usia", "", R.drawable.art_person_single, true),
-            PictureOption("u31_s3_p2_p1_2", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u31_s3_p2_p1_3", "mobil", "", R.drawable.art_trans_car, false))
+                                                PictureOption("u31_s3_p2_p1_1", "orang lanjut usia", "", R.drawable.art_person_single, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab31Stage3Part2Exercises = listOf(
         correctAnswer = "pria",
         audioToSpeak = "男人",
         pictureOptions = listOf(
-                        PictureOption("u31_s3_p2_p2_1", "pria", "", R.drawable.art_work_gentleman, true),
-            PictureOption("u31_s3_p2_p2_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u31_s3_p2_p2_3", "kereta", "", R.drawable.art_trans_train, false))
+                                                PictureOption("u31_s3_p2_p2_1", "pria", "", R.drawable.art_work_gentleman, true))))
         )
     ),
     Exercise(

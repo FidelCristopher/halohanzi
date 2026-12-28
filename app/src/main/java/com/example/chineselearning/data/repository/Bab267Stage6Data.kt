@@ -19,9 +19,7 @@ val bab267Stage6Part1Exercises = listOf(
         correctAnswer = "umpan balik / masukan",
         audioToSpeak = "反馈",
         pictureOptions = listOf(
-                        PictureOption("u267_s6_p1_p1_1", "umpan balik / masukan", "", R.drawable.art_pos_in, true),
-            PictureOption("u267_s6_p1_p1_2", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u267_s6_p1_p1_3", "piala", "", R.drawable.art_eval_trophy, false))
+                                                PictureOption("u267_s6_p1_p1_1", "umpan balik / masukan", "", R.drawable.art_pos_in, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab267Stage6Part1Exercises = listOf(
         correctAnswer = "memperkuat / memantapkan",
         audioToSpeak = "巩固",
         pictureOptions = listOf(
-                        PictureOption("u267_s6_p1_p2_1", "memperkuat / memantapkan", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u267_s6_p1_p2_2", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u267_s6_p1_p2_3", "paspor", "", R.drawable.art_tour_passport, false))
+                                                PictureOption("u267_s6_p1_p2_1", "memperkuat / memantapkan", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab267Stage6Part2Exercises = listOf(
         correctAnswer = "memperkuat / memantapkan",
         audioToSpeak = "巩固",
         pictureOptions = listOf(
-                        PictureOption("u267_s6_p2_p1_1", "memperkuat / memantapkan", "", R.drawable.art_edu_study, true),
-            PictureOption("u267_s6_p2_p1_2", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u267_s6_p2_p1_3", "paspor", "", R.drawable.art_tour_passport, false))
+                                                PictureOption("u267_s6_p2_p1_1", "memperkuat / memantapkan", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab267Stage6Part2Exercises = listOf(
         correctAnswer = "melakukan / menerapkan",
         audioToSpeak = "加以",
         pictureOptions = listOf(
-                        PictureOption("u267_s6_p2_p2_1", "melakukan / menerapkan", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u267_s6_p2_p2_2", "rumah", "", R.drawable.art_fam_home, false),
-            PictureOption("u267_s6_p2_p2_3", "hotel", "", R.drawable.art_tour_hotel, false))
+                                                PictureOption("u267_s6_p2_p2_1", "melakukan / menerapkan", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(

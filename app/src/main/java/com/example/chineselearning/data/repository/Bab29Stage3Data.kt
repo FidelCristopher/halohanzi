@@ -19,9 +19,7 @@ val bab29Stage3Part1Exercises = listOf(
         correctAnswer = "tetapi",
         audioToSpeak = "但是",
         pictureOptions = listOf(
-                        PictureOption("u29_s3_p1_p1_1", "tetapi", "", R.drawable.art_tour_travel, true),
-            PictureOption("u29_s3_p1_p1_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u29_s3_p1_p1_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u29_s3_p1_p1_1", "tetapi", "", R.drawable.art_tour_travel, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab29Stage3Part1Exercises = listOf(
         correctAnswer = "tapi",
         audioToSpeak = "但",
         pictureOptions = listOf(
-                        PictureOption("u29_s3_p1_p2_1", "tapi", "", R.drawable.art_two_friends, true),
-            PictureOption("u29_s3_p1_p2_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u29_s3_p1_p2_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u29_s3_p1_p2_1", "tapi", "", R.drawable.art_two_friends, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab29Stage3Part2Exercises = listOf(
         correctAnswer = "tapi",
         audioToSpeak = "但",
         pictureOptions = listOf(
-                        PictureOption("u29_s3_p2_p1_1", "tapi", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u29_s3_p2_p1_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u29_s3_p2_p1_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u29_s3_p2_p1_1", "tapi", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab29Stage3Part2Exercises = listOf(
         correctAnswer = "atau (tanya) / tetap",
         audioToSpeak = "还是",
         pictureOptions = listOf(
-                        PictureOption("u29_s3_p2_p2_1", "atau (tanya) / tetap", "", R.drawable.art_log_question, true),
-            PictureOption("u29_s3_p2_p2_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u29_s3_p2_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u29_s3_p2_p2_1", "atau (tanya) / tetap", "", R.drawable.art_log_question, true))))
         )
     ),
     Exercise(

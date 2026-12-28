@@ -19,9 +19,7 @@ val bab31Stage1Part1Exercises = listOf(
         correctAnswer = "pasangan hidup",
         audioToSpeak = "爱人",
         pictureOptions = listOf(
-                        PictureOption("u31_s1_p1_p1_1", "pasangan hidup", "", R.drawable.art_rel_couple, true),
-            PictureOption("u31_s1_p1_p1_2", "cangkir", "", R.drawable.art_food_cup, false),
-            PictureOption("u31_s1_p1_p1_3", "jam tangan", "", R.drawable.art_acc_wristwatch, false))
+                                                PictureOption("u31_s1_p1_p1_1", "pasangan hidup", "", R.drawable.art_rel_couple, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab31Stage1Part1Exercises = listOf(
         correctAnswer = "suami istri",
         audioToSpeak = "夫妻",
         pictureOptions = listOf(
-                        PictureOption("u31_s1_p1_p2_1", "suami istri", "", R.drawable.art_rel_couple, true),
-            PictureOption("u31_s1_p1_p2_2", "piala", "", R.drawable.art_eval_trophy, false),
-            PictureOption("u31_s1_p1_p2_3", "polisi", "", R.drawable.art_law_police_station, false))
+                                                PictureOption("u31_s1_p1_p2_1", "suami istri", "", R.drawable.art_rel_couple, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab31Stage1Part2Exercises = listOf(
         correctAnswer = "suami istri",
         audioToSpeak = "夫妻",
         pictureOptions = listOf(
-                        PictureOption("u31_s1_p2_p1_1", "suami istri", "", R.drawable.art_rel_couple, true),
-            PictureOption("u31_s1_p2_p1_2", "piala", "", R.drawable.art_eval_trophy, false),
-            PictureOption("u31_s1_p2_p1_3", "polisi", "", R.drawable.art_law_police_station, false))
+                                                PictureOption("u31_s1_p2_p1_1", "suami istri", "", R.drawable.art_rel_couple, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab31Stage1Part2Exercises = listOf(
         correctAnswer = "menikah",
         audioToSpeak = "结婚",
         pictureOptions = listOf(
-                        PictureOption("u31_s1_p2_p2_1", "menikah", "", R.drawable.art_rel_wedding, true),
-            PictureOption("u31_s1_p2_p2_2", "mantel", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u31_s1_p2_p2_3", "komputer", "", R.drawable.art_work_computer, false))
+                                                PictureOption("u31_s1_p2_p2_1", "menikah", "", R.drawable.art_rel_wedding, true))))
         )
     ),
     Exercise(

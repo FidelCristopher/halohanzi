@@ -19,9 +19,7 @@ val bab26Stage4Part1Exercises = listOf(
         correctAnswer = "membantu",
         audioToSpeak = "帮",
         pictureOptions = listOf(
-                        PictureOption("u26_s4_p1_p1_1", "membantu", "", R.drawable.art_rel_care, true),
-            PictureOption("u26_s4_p1_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u26_s4_p1_p1_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u26_s4_p1_p1_1", "membantu", "", R.drawable.art_rel_care, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab26Stage4Part1Exercises = listOf(
         correctAnswer = "membantu / memberi pertolongan",
         audioToSpeak = "帮忙",
         pictureOptions = listOf(
-                        PictureOption("u26_s4_p1_p2_1", "membantu / memberi pertolongan", "", R.drawable.art_rel_care, true),
-            PictureOption("u26_s4_p1_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u26_s4_p1_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u26_s4_p1_p2_1", "membantu / memberi pertolongan", "", R.drawable.art_rel_care, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab26Stage4Part2Exercises = listOf(
         correctAnswer = "membantu",
         audioToSpeak = "帮",
         pictureOptions = listOf(
-                        PictureOption("u26_s4_p2_p1_1", "membantu", "", R.drawable.art_rel_care, true),
-            PictureOption("u26_s4_p2_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u26_s4_p2_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u26_s4_p2_p1_1", "membantu", "", R.drawable.art_rel_care, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab26Stage4Part2Exercises = listOf(
         correctAnswer = "membantu / memberi pertolongan",
         audioToSpeak = "帮忙",
         pictureOptions = listOf(
-                        PictureOption("u26_s4_p2_p2_1", "membantu / memberi pertolongan", "", R.drawable.art_rel_care, true),
-            PictureOption("u26_s4_p2_p2_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u26_s4_p2_p2_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u26_s4_p2_p2_1", "membantu / memberi pertolongan", "", R.drawable.art_rel_care, true))))
         )
     ),
     Exercise(

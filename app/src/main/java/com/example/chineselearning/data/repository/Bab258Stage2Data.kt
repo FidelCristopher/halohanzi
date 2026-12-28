@@ -19,9 +19,7 @@ val bab258Stage2Part1Exercises = listOf(
         correctAnswer = "kreativitas / ide kreatif",
         audioToSpeak = "创意",
         pictureOptions = listOf(
-                        PictureOption("u258_s2_p1_p1_1", "kreativitas / ide kreatif", "", R.drawable.art_hobby_painting, true),
-            PictureOption("u258_s2_p1_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u258_s2_p1_p1_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u258_s2_p1_p1_1", "kreativitas / ide kreatif", "", R.drawable.art_hobby_painting, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab258Stage2Part1Exercises = listOf(
         correctAnswer = "ikut serta pameran",
         audioToSpeak = "参展",
         pictureOptions = listOf(
-                        PictureOption("u258_s2_p1_p2_1", "ikut serta pameran", "", R.drawable.art_hobby_painting, true),
-            PictureOption("u258_s2_p1_p2_2", "salju", "", R.drawable.art_weather_snow, false),
-            PictureOption("u258_s2_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false))
+                                                PictureOption("u258_s2_p1_p2_1", "ikut serta pameran", "", R.drawable.art_hobby_painting, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab258Stage2Part2Exercises = listOf(
         correctAnswer = "ikut serta pameran",
         audioToSpeak = "参展",
         pictureOptions = listOf(
-                        PictureOption("u258_s2_p2_p1_1", "ikut serta pameran", "", R.drawable.art_hobby_painting, true),
-            PictureOption("u258_s2_p2_p1_2", "salju", "", R.drawable.art_weather_snow, false),
-            PictureOption("u258_s2_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false))
+                                                PictureOption("u258_s2_p2_p1_1", "ikut serta pameran", "", R.drawable.art_hobby_painting, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab258Stage2Part2Exercises = listOf(
         correctAnswer = "indah dipandang / estetis",
         audioToSpeak = "美观",
         pictureOptions = listOf(
-                        PictureOption("u258_s2_p2_p2_1", "indah dipandang / estetis", "", R.drawable.art_hobby_painting, true),
-            PictureOption("u258_s2_p2_p2_2", "cerah", "", R.drawable.art_weather_sunny, false),
-            PictureOption("u258_s2_p2_p2_3", "payung", "", R.drawable.art_cloth_umbrella, false))
+                                                PictureOption("u258_s2_p2_p2_1", "indah dipandang / estetis", "", R.drawable.art_hobby_painting, true))))
         )
     ),
     Exercise(

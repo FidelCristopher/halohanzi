@@ -19,9 +19,7 @@ val bab238Stage7Part1Exercises = listOf(
         correctAnswer = "tiket lotere",
         audioToSpeak = "彩票",
         pictureOptions = listOf(
-                        PictureOption("u238_s7_p1_p1_1", "tiket lotere", "", R.drawable.art_tour_flight_ticket, true),
-            PictureOption("u238_s7_p1_p1_2", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u238_s7_p1_p1_3", "hadiah", "", R.drawable.art_etq_gift, false))
+                                                PictureOption("u238_s7_p1_p1_1", "tiket lotere", "", R.drawable.art_tour_flight_ticket, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab238Stage7Part1Exercises = listOf(
         correctAnswer = "sosis",
         audioToSpeak = "香肠",
         pictureOptions = listOf(
-                        PictureOption("u238_s7_p1_p2_1", "sosis", "", R.drawable.art_body_nose, true),
-            PictureOption("u238_s7_p1_p2_2", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u238_s7_p1_p2_3", "piala", "", R.drawable.art_eval_trophy, false))
+                                                PictureOption("u238_s7_p1_p2_1", "sosis", "", R.drawable.art_body_nose, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab238Stage7Part2Exercises = listOf(
         correctAnswer = "tiket lotere",
         audioToSpeak = "彩票",
         pictureOptions = listOf(
-                        PictureOption("u238_s7_p2_p1_1", "tiket lotere", "", R.drawable.art_tour_flight_ticket, true),
-            PictureOption("u238_s7_p2_p1_2", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u238_s7_p2_p1_3", "piala", "", R.drawable.art_eval_trophy, false))
+                                                PictureOption("u238_s7_p2_p1_1", "tiket lotere", "", R.drawable.art_tour_flight_ticket, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab238Stage7Part2Exercises = listOf(
         correctAnswer = "sosis",
         audioToSpeak = "香肠",
         pictureOptions = listOf(
-                        PictureOption("u238_s7_p2_p2_1", "sosis", "", R.drawable.art_body_nose, true),
-            PictureOption("u238_s7_p2_p2_2", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u238_s7_p2_p2_3", "paspor", "", R.drawable.art_tour_passport, false))
+                                                PictureOption("u238_s7_p2_p2_1", "sosis", "", R.drawable.art_body_nose, true))))
         )
     ),
     Exercise(

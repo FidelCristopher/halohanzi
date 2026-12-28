@@ -19,9 +19,7 @@ val bab52Stage6Part1Exercises = listOf(
         correctAnswer = "mudah / gampang",
         audioToSpeak = "容易",
         pictureOptions = listOf(
-                        PictureOption("u52_s6_p1_p1_1", "mudah / gampang", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u52_s6_p1_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u52_s6_p1_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u52_s6_p1_p1_1", "mudah / gampang", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab52Stage6Part1Exercises = listOf(
         correctAnswer = "memilih / opsi",
         audioToSpeak = "选择",
         pictureOptions = listOf(
-                        PictureOption("u52_s6_p1_p2_1", "memilih / opsi", "", R.drawable.art_food_noodles, true),
-            PictureOption("u52_s6_p1_p2_2", "apotek", "", R.drawable.art_med_pharmacy, false),
-            PictureOption("u52_s6_p1_p2_3", "berlari", "", R.drawable.art_sport_running, false))
+                                                PictureOption("u52_s6_p1_p2_1", "memilih / opsi", "", R.drawable.art_food_noodles, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab52Stage6Part2Exercises = listOf(
         correctAnswer = "memilih / opsi",
         audioToSpeak = "选择",
         pictureOptions = listOf(
-                        PictureOption("u52_s6_p2_p1_1", "memilih / opsi", "", R.drawable.art_food_noodles, true),
-            PictureOption("u52_s6_p2_p1_2", "apotek", "", R.drawable.art_med_pharmacy, false),
-            PictureOption("u52_s6_p2_p1_3", "berlari", "", R.drawable.art_sport_running, false))
+                                                PictureOption("u52_s6_p2_p1_1", "memilih / opsi", "", R.drawable.art_food_noodles, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab52Stage6Part2Exercises = listOf(
         correctAnswer = "hilang / raib",
         audioToSpeak = "不见",
         pictureOptions = listOf(
-                        PictureOption("u52_s6_p2_p2_1", "hilang / raib", "", R.drawable.art_mod_wrong, true),
-            PictureOption("u52_s6_p2_p2_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u52_s6_p2_p2_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u52_s6_p2_p2_1", "hilang / raib", "", R.drawable.art_mod_wrong, true))))
         )
     ),
     Exercise(

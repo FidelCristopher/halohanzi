@@ -19,9 +19,7 @@ val bab55Stage7Part1Exercises = listOf(
         correctAnswer = "berbeda",
         audioToSpeak = "不同",
         pictureOptions = listOf(
-                        PictureOption("u55_s7_p1_p1_1", "berbeda", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u55_s7_p1_p1_2", "taksi", "", R.drawable.art_trans_taxi, false),
-            PictureOption("u55_s7_p1_p1_3", "pensil", "", R.drawable.art_edu_pen_pencil, false))
+                                                PictureOption("u55_s7_p1_p1_1", "berbeda", "", R.drawable.art_gram_compare_scale, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab55Stage7Part1Exercises = listOf(
         correctAnswer = "yang lain",
         audioToSpeak = "别的",
         pictureOptions = listOf(
-                        PictureOption("u55_s7_p1_p2_1", "yang lain", "", R.drawable.art_mod_wrong, true),
-            PictureOption("u55_s7_p1_p2_2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u55_s7_p1_p2_3", "buku catatan", "", R.drawable.art_edu_notebook, false))
+                                                PictureOption("u55_s7_p1_p2_1", "yang lain", "", R.drawable.art_mod_wrong, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab55Stage7Part2Exercises = listOf(
         correctAnswer = "berbeda",
         audioToSpeak = "不同",
         pictureOptions = listOf(
-                        PictureOption("u55_s7_p2_p1_1", "berbeda", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u55_s7_p2_p1_2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u55_s7_p2_p1_3", "buku catatan", "", R.drawable.art_edu_notebook, false))
+                                                PictureOption("u55_s7_p2_p1_1", "berbeda", "", R.drawable.art_gram_compare_scale, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab55Stage7Part2Exercises = listOf(
         correctAnswer = "yang lain",
         audioToSpeak = "别的",
         pictureOptions = listOf(
-                        PictureOption("u55_s7_p2_p2_1", "yang lain", "", R.drawable.art_mod_wrong, true),
-            PictureOption("u55_s7_p2_p2_2", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u55_s7_p2_p2_3", "hadiah", "", R.drawable.art_etq_gift, false))
+                                                PictureOption("u55_s7_p2_p2_1", "yang lain", "", R.drawable.art_mod_wrong, true))))
         )
     ),
     Exercise(

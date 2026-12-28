@@ -19,9 +19,7 @@ val bab38Stage6Part1Exercises = listOf(
         correctAnswer = "lampu lalu lintas",
         audioToSpeak = "红绿灯",
         pictureOptions = listOf(
-                        PictureOption("u38_s6_p1_p1_1", "lampu lalu lintas", "", R.drawable.art_fam_table, true),
-            PictureOption("u38_s6_p1_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u38_s6_p1_p1_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u38_s6_p1_p1_1", "lampu lalu lintas", "", R.drawable.art_fam_table, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab38Stage6Part1Exercises = listOf(
         correctAnswer = "periksa tiket",
         audioToSpeak = "检票",
         pictureOptions = listOf(
-                        PictureOption("u38_s6_p1_p2_1", "periksa tiket", "", R.drawable.art_med_diagnosis, true),
-            PictureOption("u38_s6_p1_p2_2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u38_s6_p1_p2_3", "buku catatan", "", R.drawable.art_edu_notebook, false))
+                                                PictureOption("u38_s6_p1_p2_1", "periksa tiket", "", R.drawable.art_med_diagnosis, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab38Stage6Part2Exercises = listOf(
         correctAnswer = "periksa tiket",
         audioToSpeak = "检票",
         pictureOptions = listOf(
-                        PictureOption("u38_s6_p2_p1_1", "periksa tiket", "", R.drawable.art_med_diagnosis, true),
-            PictureOption("u38_s6_p2_p1_2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u38_s6_p2_p1_3", "buku catatan", "", R.drawable.art_edu_notebook, false))
+                                                PictureOption("u38_s6_p2_p1_1", "periksa tiket", "", R.drawable.art_med_diagnosis, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab38Stage6Part2Exercises = listOf(
         correctAnswer = "delay / telat jadwal",
         audioToSpeak = "晚点",
         pictureOptions = listOf(
-                        PictureOption("u38_s6_p2_p2_1", "delay / telat jadwal", "", R.drawable.art_cal_today, true),
-            PictureOption("u38_s6_p2_p2_2", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u38_s6_p2_p2_3", "hadiah", "", R.drawable.art_etq_gift, false))
+                                                PictureOption("u38_s6_p2_p2_1", "delay / telat jadwal", "", R.drawable.art_cal_today, true))))
         )
     ),
     Exercise(

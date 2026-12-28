@@ -19,9 +19,7 @@ val bab27Stage3Part1Exercises = listOf(
         correctAnswer = "berselancar internet",
         audioToSpeak = "上网",
         pictureOptions = listOf(
-                        PictureOption("u27_s3_p1_p1_1", "berselancar internet", "", R.drawable.art_digi_internet, true),
-            PictureOption("u27_s3_p1_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u27_s3_p1_p1_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u27_s3_p1_p1_1", "berselancar internet", "", R.drawable.art_digi_internet, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab27Stage3Part1Exercises = listOf(
         correctAnswer = "di internet / daring",
         audioToSpeak = "网上",
         pictureOptions = listOf(
-                        PictureOption("u27_s3_p1_p2_1", "di internet / daring", "", R.drawable.art_digi_internet, true),
-            PictureOption("u27_s3_p1_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u27_s3_p1_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u27_s3_p1_p2_1", "di internet / daring", "", R.drawable.art_digi_internet, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab27Stage3Part2Exercises = listOf(
         correctAnswer = "berselancar internet",
         audioToSpeak = "上网",
         pictureOptions = listOf(
-                        PictureOption("u27_s3_p2_p1_1", "berselancar internet", "", R.drawable.art_digi_internet, true),
-            PictureOption("u27_s3_p2_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u27_s3_p2_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u27_s3_p2_p1_1", "berselancar internet", "", R.drawable.art_digi_internet, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab27Stage3Part2Exercises = listOf(
         correctAnswer = "di internet / daring",
         audioToSpeak = "网上",
         pictureOptions = listOf(
-                        PictureOption("u27_s3_p2_p2_1", "di internet / daring", "", R.drawable.art_digi_internet, true),
-            PictureOption("u27_s3_p2_p2_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u27_s3_p2_p2_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u27_s3_p2_p2_1", "di internet / daring", "", R.drawable.art_digi_internet, true))))
         )
     ),
     Exercise(

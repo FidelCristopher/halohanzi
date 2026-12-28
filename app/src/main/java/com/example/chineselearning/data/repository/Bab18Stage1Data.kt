@@ -19,9 +19,7 @@ val bab18Stage1Part1Exercises = listOf(
         correctAnswer = "warna",
         audioToSpeak = "颜色",
         pictureOptions = listOf(
-                        PictureOption("u18_s1_p1_p1_1", "warna", "", R.drawable.art_hobby_painting, true),
-            PictureOption("u18_s1_p1_p1_2", "bandara", "", R.drawable.art_tour_airport, false),
-            PictureOption("u18_s1_p1_p1_3", "hujan", "", R.drawable.art_weather_rain, false))
+                                                PictureOption("u18_s1_p1_p1_1", "warna", "", R.drawable.art_hobby_painting, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab18Stage1Part1Exercises = listOf(
         correctAnswer = "warna merah",
         audioToSpeak = "红色",
         pictureOptions = listOf(
-                        PictureOption("u18_s1_p1_p2_1", "warna merah", "", R.drawable.art_hobby_painting, true),
-            PictureOption("u18_s1_p1_p2_2", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u18_s1_p1_p2_3", "salju", "", R.drawable.art_weather_snow, false))
+                                                PictureOption("u18_s1_p1_p2_1", "warna merah", "", R.drawable.art_hobby_painting, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab18Stage1Part2Exercises = listOf(
         correctAnswer = "warna",
         audioToSpeak = "颜色",
         pictureOptions = listOf(
-                        PictureOption("u18_s1_p2_p1_1", "warna", "", R.drawable.art_hobby_painting, true),
-            PictureOption("u18_s1_p2_p1_2", "dokter", "", R.drawable.art_person_dokter, false),
-            PictureOption("u18_s1_p2_p1_3", "salju", "", R.drawable.art_weather_snow, false))
+                                                PictureOption("u18_s1_p2_p1_1", "warna", "", R.drawable.art_hobby_painting, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab18Stage1Part2Exercises = listOf(
         correctAnswer = "warna merah",
         audioToSpeak = "红色",
         pictureOptions = listOf(
-                        PictureOption("u18_s1_p2_p2_1", "warna merah", "", R.drawable.art_hobby_painting, true),
-            PictureOption("u18_s1_p2_p2_2", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u18_s1_p2_p2_3", "cerah", "", R.drawable.art_weather_sunny, false))
+                                                PictureOption("u18_s1_p2_p2_1", "warna merah", "", R.drawable.art_hobby_painting, true))))
         )
     ),
     Exercise(

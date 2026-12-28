@@ -19,9 +19,7 @@ val bab248Stage7Part1Exercises = listOf(
         correctAnswer = "bayi",
         audioToSpeak = "婴儿",
         pictureOptions = listOf(
-                        PictureOption("u248_s7_p1_p1_1", "bayi", "", R.drawable.art_child_boy, true),
-            PictureOption("u248_s7_p1_p1_2", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u248_s7_p1_p1_3", "piala", "", R.drawable.art_eval_trophy, false))
+                                                PictureOption("u248_s7_p1_p1_1", "bayi", "", R.drawable.art_child_boy, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab248Stage7Part1Exercises = listOf(
         correctAnswer = "buah (satuan kapal)",
         audioToSpeak = "艘",
         pictureOptions = listOf(
-                        PictureOption("u248_s7_p1_p2_1", "buah (satuan kapal)", "", R.drawable.art_food_tomato, true),
-            PictureOption("u248_s7_p1_p2_2", "melukis", "", R.drawable.art_hobby_painting, false),
-            PictureOption("u248_s7_p1_p2_3", "roti", "", R.drawable.art_food_bread, false))
+                                                PictureOption("u248_s7_p1_p2_1", "buah (satuan kapal)", "", R.drawable.art_food_tomato, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab248Stage7Part2Exercises = listOf(
         correctAnswer = "bayi",
         audioToSpeak = "婴儿",
         pictureOptions = listOf(
-                        PictureOption("u248_s7_p2_p1_1", "bayi", "", R.drawable.art_child_boy, true),
-            PictureOption("u248_s7_p2_p1_2", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u248_s7_p2_p1_3", "paspor", "", R.drawable.art_tour_passport, false))
+                                                PictureOption("u248_s7_p2_p1_1", "bayi", "", R.drawable.art_child_boy, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab248Stage7Part2Exercises = listOf(
         correctAnswer = "buah (satuan kapal)",
         audioToSpeak = "艘",
         pictureOptions = listOf(
-                        PictureOption("u248_s7_p2_p2_1", "buah (satuan kapal)", "", R.drawable.art_food_tomato, true),
-            PictureOption("u248_s7_p2_p2_2", "angpao", "", R.drawable.art_cul_hongbao, false),
-            PictureOption("u248_s7_p2_p2_3", "kue", "", R.drawable.art_food_cake, false))
+                                                PictureOption("u248_s7_p2_p2_1", "buah (satuan kapal)", "", R.drawable.art_food_tomato, true))))
         )
     ),
     Exercise(

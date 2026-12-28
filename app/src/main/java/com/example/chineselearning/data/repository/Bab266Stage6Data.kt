@@ -19,9 +19,7 @@ val bab266Stage6Part1Exercises = listOf(
         correctAnswer = "perselisihan / sengketa",
         audioToSpeak = "纠纷",
         pictureOptions = listOf(
-                        PictureOption("u266_s6_p1_p1_1", "perselisihan / sengketa", "", R.drawable.art_tour_travel, true),
-            PictureOption("u266_s6_p1_p1_2", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u266_s6_p1_p1_3", "hadiah", "", R.drawable.art_etq_gift, false))
+                                                PictureOption("u266_s6_p1_p1_1", "perselisihan / sengketa", "", R.drawable.art_tour_travel, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab266Stage6Part1Exercises = listOf(
         correctAnswer = "duta besar",
         audioToSpeak = "大使",
         pictureOptions = listOf(
-                        PictureOption("u266_s6_p1_p2_1", "duta besar", "", R.drawable.art_two_friends, true),
-            PictureOption("u266_s6_p1_p2_2", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u266_s6_p1_p2_3", "piala", "", R.drawable.art_eval_trophy, false))
+                                                PictureOption("u266_s6_p1_p2_1", "duta besar", "", R.drawable.art_two_friends, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab266Stage6Part2Exercises = listOf(
         correctAnswer = "duta besar",
         audioToSpeak = "大使",
         pictureOptions = listOf(
-                        PictureOption("u266_s6_p2_p1_1", "duta besar", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u266_s6_p2_p1_2", "kursi", "", R.drawable.art_fam_chair, false),
-            PictureOption("u266_s6_p2_p1_3", "piala", "", R.drawable.art_eval_trophy, false))
+                                                PictureOption("u266_s6_p2_p1_1", "duta besar", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab266Stage6Part2Exercises = listOf(
         correctAnswer = "mengerahkan tenaga",
         audioToSpeak = "使劲",
         pictureOptions = listOf(
-                        PictureOption("u266_s6_p2_p2_1", "mengerahkan tenaga", "", R.drawable.art_sport_fitness, true),
-            PictureOption("u266_s6_p2_p2_2", "meja", "", R.drawable.art_fam_table, false),
-            PictureOption("u266_s6_p2_p2_3", "paspor", "", R.drawable.art_tour_passport, false))
+                                                PictureOption("u266_s6_p2_p2_1", "mengerahkan tenaga", "", R.drawable.art_sport_fitness, true))))
         )
     ),
     Exercise(

@@ -19,9 +19,7 @@ val bab247Stage2Part1Exercises = listOf(
         correctAnswer = "adil / objektif",
         audioToSpeak = "公正",
         pictureOptions = listOf(
-                        PictureOption("u247_s2_p1_p1_1", "adil / objektif", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u247_s2_p1_p1_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u247_s2_p1_p1_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u247_s2_p1_p1_1", "adil / objektif", "", R.drawable.art_gram_compare_scale, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab247Stage2Part1Exercises = listOf(
         correctAnswer = "keadilan",
         audioToSpeak = "正义",
         pictureOptions = listOf(
-                        PictureOption("u247_s2_p1_p2_1", "keadilan", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u247_s2_p1_p2_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u247_s2_p1_p2_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u247_s2_p1_p2_1", "keadilan", "", R.drawable.art_gram_compare_scale, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab247Stage2Part2Exercises = listOf(
         correctAnswer = "keadilan",
         audioToSpeak = "正义",
         pictureOptions = listOf(
-                        PictureOption("u247_s2_p2_p1_1", "keadilan", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u247_s2_p2_p1_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u247_s2_p2_p1_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u247_s2_p2_p1_1", "keadilan", "", R.drawable.art_gram_compare_scale, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab247Stage2Part2Exercises = listOf(
         correctAnswer = "bagian depan / positif",
         audioToSpeak = "正面",
         pictureOptions = listOf(
-                        PictureOption("u247_s2_p2_p2_1", "bagian depan / positif", "", R.drawable.art_pos_front, true),
-            PictureOption("u247_s2_p2_p2_2", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u247_s2_p2_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false))
+                                                PictureOption("u247_s2_p2_p2_1", "bagian depan / positif", "", R.drawable.art_pos_front, true))))
         )
     ),
     Exercise(

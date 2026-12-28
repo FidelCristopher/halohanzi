@@ -19,9 +19,7 @@ val bab234Stage5Part1Exercises = listOf(
         correctAnswer = "menyerukan / mengajak",
         audioToSpeak = "号召",
         pictureOptions = listOf(
-                        PictureOption("u234_s5_p1_p1_1", "menyerukan / mengajak", "", R.drawable.art_cal_today, true),
-            PictureOption("u234_s5_p1_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u234_s5_p1_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u234_s5_p1_p1_1", "menyerukan / mengajak", "", R.drawable.art_cal_today, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab234Stage5Part1Exercises = listOf(
         correctAnswer = "memelopori / lebih dulu",
         audioToSpeak = "率先",
         pictureOptions = listOf(
-                        PictureOption("u234_s5_p1_p2_1", "memelopori / lebih dulu", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u234_s5_p1_p2_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u234_s5_p1_p2_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u234_s5_p1_p2_1", "memelopori / lebih dulu", "", R.drawable.art_gram_compare_scale, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab234Stage5Part2Exercises = listOf(
         correctAnswer = "memelopori / lebih dulu",
         audioToSpeak = "率先",
         pictureOptions = listOf(
-                        PictureOption("u234_s5_p2_p1_1", "memelopori / lebih dulu", "", R.drawable.art_gram_compare_scale, true),
-            PictureOption("u234_s5_p2_p1_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u234_s5_p2_p1_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u234_s5_p2_p1_1", "memelopori / lebih dulu", "", R.drawable.art_gram_compare_scale, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab234Stage5Part2Exercises = listOf(
         correctAnswer = "setiap / semua yang",
         audioToSpeak = "凡是",
         pictureOptions = listOf(
-                        PictureOption("u234_s5_p2_p2_1", "setiap / semua yang", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u234_s5_p2_p2_2", "mobil", "", R.drawable.art_trans_car, false),
-            PictureOption("u234_s5_p2_p2_3", "rumah", "", R.drawable.art_fam_home, false))
+                                                PictureOption("u234_s5_p2_p2_1", "setiap / semua yang", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(

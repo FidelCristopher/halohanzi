@@ -19,9 +19,7 @@ val bab14Stage3Part1Exercises = listOf(
         correctAnswer = "mendengarkan",
         audioToSpeak = "听",
         pictureOptions = listOf(
-                        PictureOption("u14_s3_p1_p1_1", "mendengarkan", "", R.drawable.art_digi_music_sing, true),
-            PictureOption("u14_s3_p1_p1_2", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u14_s3_p1_p1_3", "mobil", "", R.drawable.art_trans_car, false))
+                                                PictureOption("u14_s3_p1_p1_1", "mendengarkan", "", R.drawable.art_digi_music_sing, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab14Stage3Part1Exercises = listOf(
         correctAnswer = "lagu",
         audioToSpeak = "歌",
         pictureOptions = listOf(
-                        PictureOption("u14_s3_p1_p2_1", "lagu", "", R.drawable.art_digi_music_sing, true),
-            PictureOption("u14_s3_p1_p2_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u14_s3_p1_p2_3", "kereta", "", R.drawable.art_trans_train, false))
+                                                PictureOption("u14_s3_p1_p2_1", "lagu", "", R.drawable.art_digi_music_sing, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab14Stage3Part2Exercises = listOf(
         correctAnswer = "mendengarkan",
         audioToSpeak = "听",
         pictureOptions = listOf(
-                        PictureOption("u14_s3_p2_p1_1", "mendengarkan", "", R.drawable.art_digi_music_sing, true),
-            PictureOption("u14_s3_p2_p1_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u14_s3_p2_p1_3", "kereta", "", R.drawable.art_trans_train, false))
+                                                PictureOption("u14_s3_p2_p1_1", "mendengarkan", "", R.drawable.art_digi_music_sing, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab14Stage3Part2Exercises = listOf(
         correctAnswer = "lagu",
         audioToSpeak = "歌",
         pictureOptions = listOf(
-                        PictureOption("u14_s3_p2_p2_1", "lagu", "", R.drawable.art_digi_music_sing, true),
-            PictureOption("u14_s3_p2_p2_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u14_s3_p2_p2_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u14_s3_p2_p2_1", "lagu", "", R.drawable.art_digi_music_sing, true))))
         )
     ),
     Exercise(

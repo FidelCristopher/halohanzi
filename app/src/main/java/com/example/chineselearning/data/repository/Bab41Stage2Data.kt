@@ -19,9 +19,7 @@ val bab41Stage2Part1Exercises = listOf(
         correctAnswer = "kalimat",
         audioToSpeak = "句子",
         pictureOptions = listOf(
-                        PictureOption("u41_s2_p1_p1_1", "kalimat", "", R.drawable.art_edu_book_chinese, true),
-            PictureOption("u41_s2_p1_p1_2", "paspor", "", R.drawable.art_tour_passport, false),
-            PictureOption("u41_s2_p1_p1_3", "apotek", "", R.drawable.art_med_pharmacy, false))
+                                                PictureOption("u41_s2_p1_p1_1", "kalimat", "", R.drawable.art_edu_book_chinese, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab41Stage2Part1Exercises = listOf(
         correctAnswer = "paragraf / petikan",
         audioToSpeak = "段",
         pictureOptions = listOf(
-                        PictureOption("u41_s2_p1_p2_1", "paragraf / petikan", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u41_s2_p1_p2_2", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u41_s2_p1_p2_3", "mobil", "", R.drawable.art_trans_car, false))
+                                                PictureOption("u41_s2_p1_p2_1", "paragraf / petikan", "", R.drawable.art_work_clipboard, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab41Stage2Part2Exercises = listOf(
         correctAnswer = "paragraf / petikan",
         audioToSpeak = "段",
         pictureOptions = listOf(
-                        PictureOption("u41_s2_p2_p1_1", "paragraf / petikan", "", R.drawable.art_edu_study, true),
-            PictureOption("u41_s2_p2_p1_2", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u41_s2_p2_p1_3", "mobil", "", R.drawable.art_trans_car, false))
+                                                PictureOption("u41_s2_p2_p1_1", "paragraf / petikan", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab41Stage2Part2Exercises = listOf(
         correctAnswer = "halaman",
         audioToSpeak = "页",
         pictureOptions = listOf(
-                        PictureOption("u41_s2_p2_p2_1", "halaman", "", R.drawable.art_fam_home, true),
-            PictureOption("u41_s2_p2_p2_2", "bandara", "", R.drawable.art_tour_airport, false),
-            PictureOption("u41_s2_p2_p2_3", "hujan", "", R.drawable.art_weather_rain, false))
+                                                PictureOption("u41_s2_p2_p2_1", "halaman", "", R.drawable.art_fam_home, true))))
         )
     ),
     Exercise(

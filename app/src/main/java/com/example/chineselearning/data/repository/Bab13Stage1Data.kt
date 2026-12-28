@@ -19,9 +19,7 @@ val bab13Stage1Part1Exercises = listOf(
         correctAnswer = "cuaca",
         audioToSpeak = "天气",
         pictureOptions = listOf(
-                        PictureOption("u13_s1_p1_p1_1", "cuaca", "", R.drawable.art_weather_rain, true),
-            PictureOption("u13_s1_p1_p1_2", "buku catatan", "", R.drawable.art_edu_notebook, false),
-            PictureOption("u13_s1_p1_p1_3", "guru", "", R.drawable.art_person_guru, false))
+                                                PictureOption("u13_s1_p1_p1_1", "cuaca", "", R.drawable.art_weather_rain, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab13Stage1Part1Exercises = listOf(
         correctAnswer = "hari / langit",
         audioToSpeak = "天",
         pictureOptions = listOf(
-                        PictureOption("u13_s1_p1_p2_1", "hari / langit", "", R.drawable.art_sun_morning, true),
-            PictureOption("u13_s1_p1_p2_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u13_s1_p1_p2_3", "kamera", "", R.drawable.art_digi_camera, false))
+                                                PictureOption("u13_s1_p1_p2_1", "hari / langit", "", R.drawable.art_sun_morning, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab13Stage1Part2Exercises = listOf(
         correctAnswer = "cuaca",
         audioToSpeak = "天气",
         pictureOptions = listOf(
-                        PictureOption("u13_s1_p2_p1_1", "cuaca", "", R.drawable.art_weather_rain, true),
-            PictureOption("u13_s1_p2_p1_2", "hadiah", "", R.drawable.art_etq_gift, false),
-            PictureOption("u13_s1_p2_p1_3", "pilot", "", R.drawable.art_person_pilot, false))
+                                                PictureOption("u13_s1_p2_p1_1", "cuaca", "", R.drawable.art_weather_rain, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab13Stage1Part2Exercises = listOf(
         correctAnswer = "hari / langit",
         audioToSpeak = "天",
         pictureOptions = listOf(
-                        PictureOption("u13_s1_p2_p2_1", "hari / langit", "", R.drawable.art_sun_morning, true),
-            PictureOption("u13_s1_p2_p2_2", "mantel", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u13_s1_p2_p2_3", "komputer", "", R.drawable.art_work_computer, false))
+                                                PictureOption("u13_s1_p2_p2_1", "hari / langit", "", R.drawable.art_sun_morning, true))))
         )
     ),
     Exercise(

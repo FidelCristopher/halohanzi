@@ -19,9 +19,7 @@ val bab253Stage1Part1Exercises = listOf(
         correctAnswer = "lokal / dalam negeri",
         audioToSpeak = "本土",
         pictureOptions = listOf(
-                        PictureOption("u253_s1_p1_p1_1", "lokal / dalam negeri", "", R.drawable.art_pos_in, true),
-            PictureOption("u253_s1_p1_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u253_s1_p1_p1_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u253_s1_p1_p1_1", "lokal / dalam negeri", "", R.drawable.art_pos_in, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab253Stage1Part1Exercises = listOf(
         correctAnswer = "wilayah / kawasan",
         audioToSpeak = "地域",
         pictureOptions = listOf(
-                        PictureOption("u253_s1_p1_p2_1", "wilayah / kawasan", "", R.drawable.art_city_plaza, true),
-            PictureOption("u253_s1_p1_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u253_s1_p1_p2_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u253_s1_p1_p2_1", "wilayah / kawasan", "", R.drawable.art_city_plaza, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab253Stage1Part2Exercises = listOf(
         correctAnswer = "wilayah / kawasan",
         audioToSpeak = "地域",
         pictureOptions = listOf(
-                        PictureOption("u253_s1_p2_p1_1", "wilayah / kawasan", "", R.drawable.art_city_plaza, true),
-            PictureOption("u253_s1_p2_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u253_s1_p2_p1_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u253_s1_p2_p1_1", "wilayah / kawasan", "", R.drawable.art_city_plaza, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab253Stage1Part2Exercises = listOf(
         correctAnswer = "wilayah perairan laut",
         audioToSpeak = "海域",
         pictureOptions = listOf(
-                        PictureOption("u253_s1_p2_p2_1", "wilayah perairan laut", "", R.drawable.art_food_water, true),
-            PictureOption("u253_s1_p2_p2_2", "polisi", "", R.drawable.art_law_police_station, false),
-            PictureOption("u253_s1_p2_p2_3", "berenang", "", R.drawable.art_sport_swim, false))
+                                                PictureOption("u253_s1_p2_p2_1", "wilayah perairan laut", "", R.drawable.art_food_water, true))))
         )
     ),
     Exercise(

@@ -19,9 +19,7 @@ val bab47Stage2Part1Exercises = listOf(
         correctAnswer = "menampilkan / pentas",
         audioToSpeak = "表演",
         pictureOptions = listOf(
-                        PictureOption("u47_s2_p1_p1_1", "menampilkan / pentas", "", R.drawable.art_digi_music_sing, true),
-            PictureOption("u47_s2_p1_p1_2", "polisi", "", R.drawable.art_law_police_station, false),
-            PictureOption("u47_s2_p1_p1_3", "berenang", "", R.drawable.art_sport_swim, false))
+                                                PictureOption("u47_s2_p1_p1_1", "menampilkan / pentas", "", R.drawable.art_digi_music_sing, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab47Stage2Part1Exercises = listOf(
         correctAnswer = "pelukis / perupa",
         audioToSpeak = "画家",
         pictureOptions = listOf(
-                        PictureOption("u47_s2_p1_p2_1", "pelukis / perupa", "", R.drawable.art_fam_home, true),
-            PictureOption("u47_s2_p1_p2_2", "apotek", "", R.drawable.art_med_pharmacy, false),
-            PictureOption("u47_s2_p1_p2_3", "berlari", "", R.drawable.art_sport_running, false))
+                                                PictureOption("u47_s2_p1_p2_1", "pelukis / perupa", "", R.drawable.art_fam_home, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab47Stage2Part2Exercises = listOf(
         correctAnswer = "pelukis / perupa",
         audioToSpeak = "画家",
         pictureOptions = listOf(
-                        PictureOption("u47_s2_p2_p1_1", "pelukis / perupa", "", R.drawable.art_fam_home, true),
-            PictureOption("u47_s2_p2_p1_2", "apotek", "", R.drawable.art_med_pharmacy, false),
-            PictureOption("u47_s2_p2_p1_3", "berlari", "", R.drawable.art_sport_running, false))
+                                                PictureOption("u47_s2_p2_p1_1", "pelukis / perupa", "", R.drawable.art_fam_home, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab47Stage2Part2Exercises = listOf(
         correctAnswer = "cerita / kisah",
         audioToSpeak = "故事",
         pictureOptions = listOf(
-                        PictureOption("u47_s2_p2_p2_1", "cerita / kisah", "", R.drawable.art_edu_book_chinese, true),
-            PictureOption("u47_s2_p2_p2_2", "uang", "", R.drawable.art_yuan_currency, false),
-            PictureOption("u47_s2_p2_p2_3", "melukis", "", R.drawable.art_hobby_painting, false))
+                                                PictureOption("u47_s2_p2_p2_1", "cerita / kisah", "", R.drawable.art_edu_book_chinese, true))))
         )
     ),
     Exercise(

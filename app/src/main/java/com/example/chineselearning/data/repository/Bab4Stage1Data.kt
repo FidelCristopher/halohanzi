@@ -19,9 +19,7 @@ val bab4Stage1Part1Exercises = listOf(
         correctAnswer = "hari ini",
         audioToSpeak = "今天",
         pictureOptions = listOf(
-                        PictureOption("u4_s1_p1_p1_1", "hari ini", "", R.drawable.art_cal_today, true),
-            PictureOption("u4_s1_p1_p1_2", "tas", "", R.drawable.art_cloth_bag, false),
-            PictureOption("u4_s1_p1_p1_3", "kamera", "", R.drawable.art_digi_camera, false))
+                                                PictureOption("u4_s1_p1_p1_1", "hari ini", "", R.drawable.art_cal_today, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab4Stage1Part1Exercises = listOf(
         correctAnswer = "besok",
         audioToSpeak = "明天",
         pictureOptions = listOf(
-                        PictureOption("u4_s1_p1_p2_1", "besok", "", R.drawable.art_cal_today, true),
-            PictureOption("u4_s1_p1_p2_2", "mantel", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u4_s1_p1_p2_3", "komputer", "", R.drawable.art_work_computer, false))
+                                                PictureOption("u4_s1_p1_p2_1", "besok", "", R.drawable.art_cal_today, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab4Stage1Part2Exercises = listOf(
         correctAnswer = "besok",
         audioToSpeak = "明天",
         pictureOptions = listOf(
-                        PictureOption("u4_s1_p2_p1_1", "besok", "", R.drawable.art_cal_today, true),
-            PictureOption("u4_s1_p2_p1_2", "mantel", "", R.drawable.art_cloth_coat, false),
-            PictureOption("u4_s1_p2_p1_3", "komputer", "", R.drawable.art_work_computer, false))
+                                                PictureOption("u4_s1_p2_p1_1", "besok", "", R.drawable.art_cal_today, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab4Stage1Part2Exercises = listOf(
         correctAnswer = "kemarin",
         audioToSpeak = "昨天",
         pictureOptions = listOf(
-                        PictureOption("u4_s1_p2_p2_1", "kemarin", "", R.drawable.art_cal_today, true),
-            PictureOption("u4_s1_p2_p2_2", "celana", "", R.drawable.art_cloth_pants, false),
-            PictureOption("u4_s1_p2_p2_3", "mobil", "", R.drawable.art_trans_car, false))
+                                                PictureOption("u4_s1_p2_p2_1", "kemarin", "", R.drawable.art_cal_today, true))))
         )
     ),
     Exercise(

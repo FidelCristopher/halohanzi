@@ -19,9 +19,7 @@ val bab259Stage2Part1Exercises = listOf(
         correctAnswer = "opera tradisional Tiongkok",
         audioToSpeak = "戏曲",
         pictureOptions = listOf(
-                        PictureOption("u259_s2_p1_p1_1", "opera tradisional Tiongkok", "", R.drawable.art_tour_passport, true),
-            PictureOption("u259_s2_p1_p1_2", "cerah", "", R.drawable.art_weather_sunny, false),
-            PictureOption("u259_s2_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false))
+                                                PictureOption("u259_s2_p1_p1_1", "opera tradisional Tiongkok", "", R.drawable.art_tour_passport, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab259Stage2Part1Exercises = listOf(
         correctAnswer = "komposisi / alunan musik",
         audioToSpeak = "乐曲",
         pictureOptions = listOf(
-                        PictureOption("u259_s2_p1_p2_1", "komposisi / alunan musik", "", R.drawable.art_digi_music_sing, true),
-            PictureOption("u259_s2_p1_p2_2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u259_s2_p1_p2_3", "buku catatan", "", R.drawable.art_edu_notebook, false))
+                                                PictureOption("u259_s2_p1_p2_1", "komposisi / alunan musik", "", R.drawable.art_digi_music_sing, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab259Stage2Part2Exercises = listOf(
         correctAnswer = "komposisi / alunan musik",
         audioToSpeak = "乐曲",
         pictureOptions = listOf(
-                        PictureOption("u259_s2_p2_p1_1", "komposisi / alunan musik", "", R.drawable.art_digi_music_sing, true),
-            PictureOption("u259_s2_p2_p1_2", "bunga", "", R.drawable.art_nature_flower, false),
-            PictureOption("u259_s2_p2_p1_3", "buku catatan", "", R.drawable.art_edu_notebook, false))
+                                                PictureOption("u259_s2_p2_p1_1", "komposisi / alunan musik", "", R.drawable.art_digi_music_sing, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab259Stage2Part2Exercises = listOf(
         correctAnswer = "tragedi",
         audioToSpeak = "悲剧",
         pictureOptions = listOf(
-                        PictureOption("u259_s2_p2_p2_1", "tragedi", "", R.drawable.art_two_friends, true),
-            PictureOption("u259_s2_p2_p2_2", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u259_s2_p2_p2_3", "hadiah", "", R.drawable.art_etq_gift, false))
+                                                PictureOption("u259_s2_p2_p2_1", "tragedi", "", R.drawable.art_two_friends, true))))
         )
     ),
     Exercise(

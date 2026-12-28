@@ -19,9 +19,7 @@ val bab30Stage2Part1Exercises = listOf(
         correctAnswer = "pekan / minggu",
         audioToSpeak = "周",
         pictureOptions = listOf(
-                        PictureOption("u30_s2_p1_p1_1", "pekan / minggu", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u30_s2_p1_p1_2", "hadiah", "", R.drawable.art_etq_gift, false),
-            PictureOption("u30_s2_p1_p1_3", "pilot", "", R.drawable.art_person_pilot, false))
+                                                PictureOption("u30_s2_p1_p1_1", "pekan / minggu", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab30Stage2Part1Exercises = listOf(
         correctAnswer = "cerah",
         audioToSpeak = "晴",
         pictureOptions = listOf(
-                        PictureOption("u30_s2_p1_p2_1", "cerah", "", R.drawable.art_weather_sunny, true),
-            PictureOption("u30_s2_p1_p2_2", "hadiah", "", R.drawable.art_etq_gift, false),
-            PictureOption("u30_s2_p1_p2_3", "pilot", "", R.drawable.art_person_pilot, false))
+                                                PictureOption("u30_s2_p1_p2_1", "cerah", "", R.drawable.art_weather_sunny, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab30Stage2Part2Exercises = listOf(
         correctAnswer = "cerah",
         audioToSpeak = "晴",
         pictureOptions = listOf(
-                        PictureOption("u30_s2_p2_p1_1", "cerah", "", R.drawable.art_weather_sunny, true),
-            PictureOption("u30_s2_p2_p1_2", "hadiah", "", R.drawable.art_etq_gift, false),
-            PictureOption("u30_s2_p2_p1_3", "pilot", "", R.drawable.art_person_pilot, false))
+                                                PictureOption("u30_s2_p2_p1_1", "cerah", "", R.drawable.art_weather_sunny, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab30Stage2Part2Exercises = listOf(
         correctAnswer = "mendung",
         audioToSpeak = "阴",
         pictureOptions = listOf(
-                        PictureOption("u30_s2_p2_p2_1", "mendung", "", R.drawable.art_weather_rain, true),
-            PictureOption("u30_s2_p2_p2_2", "piala", "", R.drawable.art_eval_trophy, false),
-            PictureOption("u30_s2_p2_p2_3", "polisi", "", R.drawable.art_law_police_station, false))
+                                                PictureOption("u30_s2_p2_p2_1", "mendung", "", R.drawable.art_weather_rain, true))))
         )
     ),
     Exercise(

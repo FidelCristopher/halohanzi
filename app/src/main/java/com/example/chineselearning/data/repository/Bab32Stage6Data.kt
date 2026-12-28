@@ -19,9 +19,7 @@ val bab32Stage6Part1Exercises = listOf(
         correctAnswer = "tidak enak didengar",
         audioToSpeak = "难听",
         pictureOptions = listOf(
-                        PictureOption("u32_s6_p1_p1_1", "tidak enak didengar", "", R.drawable.art_food_chinese_cuisine, true),
-            PictureOption("u32_s6_p1_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u32_s6_p1_p1_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u32_s6_p1_p1_1", "tidak enak didengar", "", R.drawable.art_food_chinese_cuisine, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab32Stage6Part1Exercises = listOf(
         correctAnswer = "bersih",
         audioToSpeak = "干净",
         pictureOptions = listOf(
-                        PictureOption("u32_s6_p1_p2_1", "bersih", "", R.drawable.art_clean_bath, true),
-            PictureOption("u32_s6_p1_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u32_s6_p1_p2_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u32_s6_p1_p2_1", "bersih", "", R.drawable.art_clean_bath, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab32Stage6Part2Exercises = listOf(
         correctAnswer = "bersih",
         audioToSpeak = "干净",
         pictureOptions = listOf(
-                        PictureOption("u32_s6_p2_p1_1", "bersih", "", R.drawable.art_clean_bath, true),
-            PictureOption("u32_s6_p2_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u32_s6_p2_p1_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u32_s6_p2_p1_1", "bersih", "", R.drawable.art_clean_bath, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab32Stage6Part2Exercises = listOf(
         correctAnswer = "kotor",
         audioToSpeak = "脏",
         pictureOptions = listOf(
-                        PictureOption("u32_s6_p2_p2_1", "kotor", "", R.drawable.art_clean_bath, true),
-            PictureOption("u32_s6_p2_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
-            PictureOption("u32_s6_p2_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
+                                                PictureOption("u32_s6_p2_p2_1", "kotor", "", R.drawable.art_clean_bath, true))))
         )
     ),
     Exercise(

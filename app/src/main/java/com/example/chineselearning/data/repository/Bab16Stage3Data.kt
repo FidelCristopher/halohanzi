@@ -19,9 +19,7 @@ val bab16Stage3Part1Exercises = listOf(
         correctAnswer = "bisa / mampu",
         audioToSpeak = "能",
         pictureOptions = listOf(
-                        PictureOption("u16_s3_p1_p1_1", "bisa / mampu", "", R.drawable.art_edu_study, true),
-            PictureOption("u16_s3_p1_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
-            PictureOption("u16_s3_p1_p1_3", "taksi", "", R.drawable.art_trans_taxi, false))
+                                                PictureOption("u16_s3_p1_p1_1", "bisa / mampu", "", R.drawable.art_edu_study, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab16Stage3Part1Exercises = listOf(
         correctAnswer = "boleh / dapat",
         audioToSpeak = "可以",
         pictureOptions = listOf(
-                        PictureOption("u16_s3_p1_p2_1", "boleh / dapat", "", R.drawable.art_tour_travel, true),
-            PictureOption("u16_s3_p1_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u16_s3_p1_p2_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u16_s3_p1_p2_1", "boleh / dapat", "", R.drawable.art_tour_travel, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab16Stage3Part2Exercises = listOf(
         correctAnswer = "bisa / mampu",
         audioToSpeak = "能",
         pictureOptions = listOf(
-                        PictureOption("u16_s3_p2_p1_1", "bisa / mampu", "", R.drawable.art_two_friends, true),
-            PictureOption("u16_s3_p2_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
-            PictureOption("u16_s3_p2_p1_3", "bunga", "", R.drawable.art_nature_flower, false))
+                                                PictureOption("u16_s3_p2_p1_1", "bisa / mampu", "", R.drawable.art_two_friends, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab16Stage3Part2Exercises = listOf(
         correctAnswer = "boleh / dapat",
         audioToSpeak = "可以",
         pictureOptions = listOf(
-                        PictureOption("u16_s3_p2_p2_1", "boleh / dapat", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u16_s3_p2_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u16_s3_p2_p2_3", "burung", "", R.drawable.art_nature_bird, false))
+                                                PictureOption("u16_s3_p2_p2_1", "boleh / dapat", "", R.drawable.art_cal_week_cycle, true))))
         )
     ),
     Exercise(

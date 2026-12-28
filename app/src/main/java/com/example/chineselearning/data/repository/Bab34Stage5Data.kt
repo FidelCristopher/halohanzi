@@ -19,9 +19,7 @@ val bab34Stage5Part1Exercises = listOf(
         correctAnswer = "botol",
         audioToSpeak = "瓶子",
         pictureOptions = listOf(
-                        PictureOption("u34_s5_p1_p1_1", "botol", "", R.drawable.art_food_cup, true),
-            PictureOption("u34_s5_p1_p1_2", "pilot", "", R.drawable.art_person_pilot, false),
-            PictureOption("u34_s5_p1_p1_3", "sepak bola", "", R.drawable.art_sport_soccer, false))
+                                                PictureOption("u34_s5_p1_p1_1", "botol", "", R.drawable.art_food_cup, true))))
         )
     ),
     Exercise(
@@ -34,9 +32,7 @@ val bab34Stage5Part1Exercises = listOf(
         correctAnswer = "minuman ringan",
         audioToSpeak = "饮料",
         pictureOptions = listOf(
-                        PictureOption("u34_s5_p1_p2_1", "minuman ringan", "", R.drawable.art_food_straw, true),
-            PictureOption("u34_s5_p1_p2_2", "polisi", "", R.drawable.art_law_police_station, false),
-            PictureOption("u34_s5_p1_p2_3", "berenang", "", R.drawable.art_sport_swim, false))
+                                                PictureOption("u34_s5_p1_p2_1", "minuman ringan", "", R.drawable.art_food_straw, true))))
         )
     ),
     Exercise(
@@ -155,9 +151,7 @@ val bab34Stage5Part2Exercises = listOf(
         correctAnswer = "minuman ringan",
         audioToSpeak = "饮料",
         pictureOptions = listOf(
-                        PictureOption("u34_s5_p2_p1_1", "minuman ringan", "", R.drawable.art_food_straw, true),
-            PictureOption("u34_s5_p2_p1_2", "polisi", "", R.drawable.art_law_police_station, false),
-            PictureOption("u34_s5_p2_p1_3", "berenang", "", R.drawable.art_sport_swim, false))
+                                                PictureOption("u34_s5_p2_p1_1", "minuman ringan", "", R.drawable.art_food_straw, true))))
         )
     ),
     Exercise(
@@ -170,9 +164,7 @@ val bab34Stage5Part2Exercises = listOf(
         correctAnswer = "bir",
         audioToSpeak = "啤酒",
         pictureOptions = listOf(
-                        PictureOption("u34_s5_p2_p2_1", "bir", "", R.drawable.art_food_straw, true),
-            PictureOption("u34_s5_p2_p2_2", "komputer", "", R.drawable.art_work_computer, false),
-            PictureOption("u34_s5_p2_p2_3", "meja", "", R.drawable.art_fam_table, false))
+                                                PictureOption("u34_s5_p2_p2_1", "bir", "", R.drawable.art_food_straw, true))))
         )
     ),
     Exercise(
