@@ -19,10 +19,9 @@ val bab24Stage3Part1Exercises = listOf(
         correctAnswer = "buku tulis / buku catatan",
         audioToSpeak = "本子",
         pictureOptions = listOf(
-            PictureOption("u24_s3_p1_p1_1", "buku tulis / buku catatan", "", R.drawable.art_edu_book_chinese, true),
-            PictureOption("u24_s3_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u24_s3_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u24_s3_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u24_s3_p1_p1_1", "buku tulis / buku catatan", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u24_s3_p1_p1_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u24_s3_p1_p1_3", "kemeja", "", R.drawable.art_cloth_shirt, false))
         )
     ),
     Exercise(
@@ -35,10 +34,9 @@ val bab24Stage3Part1Exercises = listOf(
         correctAnswer = "pena / bolpoin",
         audioToSpeak = "笔",
         pictureOptions = listOf(
-            PictureOption("u24_s3_p1_p2_1", "pena / bolpoin", "", R.drawable.art_two_friends, true),
-            PictureOption("u24_s3_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u24_s3_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u24_s3_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u24_s3_p1_p2_1", "pena / bolpoin", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u24_s3_p1_p2_2", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u24_s3_p1_p2_3", "salju", "", R.drawable.art_weather_snow, false))
         )
     ),
     Exercise(
@@ -157,10 +155,9 @@ val bab24Stage3Part2Exercises = listOf(
         correctAnswer = "pena / bolpoin",
         audioToSpeak = "笔",
         pictureOptions = listOf(
-            PictureOption("u24_s3_p2_p1_1", "pena / bolpoin", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u24_s3_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u24_s3_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u24_s3_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u24_s3_p2_p1_1", "pena / bolpoin", "", R.drawable.art_edu_pen_pencil, true),
+            PictureOption("u24_s3_p2_p1_2", "dokter", "", R.drawable.art_person_dokter, false),
+            PictureOption("u24_s3_p2_p1_3", "salju", "", R.drawable.art_weather_snow, false))
         )
     ),
     Exercise(
@@ -173,10 +170,9 @@ val bab24Stage3Part2Exercises = listOf(
         correctAnswer = "tas sekolah",
         audioToSpeak = "书包",
         pictureOptions = listOf(
-            PictureOption("u24_s3_p2_p2_1", "tas sekolah", "", R.drawable.art_edu_school, true),
-            PictureOption("u24_s3_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u24_s3_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u24_s3_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u24_s3_p2_p2_1", "tas sekolah", "", R.drawable.art_cloth_bag, true),
+            PictureOption("u24_s3_p2_p2_2", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u24_s3_p2_p2_3", "cerah", "", R.drawable.art_weather_sunny, false))
         )
     ),
     Exercise(

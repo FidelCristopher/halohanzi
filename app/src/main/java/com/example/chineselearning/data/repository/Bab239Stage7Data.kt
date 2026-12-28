@@ -19,10 +19,9 @@ val bab239Stage7Part1Exercises = listOf(
         correctAnswer = "raja",
         audioToSpeak = "国王",
         pictureOptions = listOf(
-            PictureOption("u239_s7_p1_p1_1", "raja", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u239_s7_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u239_s7_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u239_s7_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u239_s7_p1_p1_1", "raja", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u239_s7_p1_p1_2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u239_s7_p1_p1_3", "piala", "", R.drawable.art_eval_trophy, false))
         )
     ),
     Exercise(
@@ -35,10 +34,9 @@ val bab239Stage7Part1Exercises = listOf(
         correctAnswer = "bulan (satelit bumi)",
         audioToSpeak = "月球",
         pictureOptions = listOf(
-            PictureOption("u239_s7_p1_p2_1", "bulan (satelit bumi)", "", R.drawable.art_food_noodles, true),
-            PictureOption("u239_s7_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u239_s7_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u239_s7_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u239_s7_p1_p2_1", "bulan (satelit bumi)", "", R.drawable.art_city_village, true),
+            PictureOption("u239_s7_p1_p2_2", "melukis", "", R.drawable.art_hobby_painting, false),
+            PictureOption("u239_s7_p1_p2_3", "kue", "", R.drawable.art_food_cake, false))
         )
     ),
     Exercise(
@@ -157,10 +155,9 @@ val bab239Stage7Part2Exercises = listOf(
         correctAnswer = "raja",
         audioToSpeak = "国王",
         pictureOptions = listOf(
-            PictureOption("u239_s7_p2_p1_1", "raja", "", R.drawable.art_tour_travel, true),
-            PictureOption("u239_s7_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u239_s7_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u239_s7_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u239_s7_p2_p1_1", "raja", "", R.drawable.art_tour_travel, true),
+            PictureOption("u239_s7_p2_p1_2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u239_s7_p2_p1_3", "paspor", "", R.drawable.art_tour_passport, false))
         )
     ),
     Exercise(
@@ -173,10 +170,9 @@ val bab239Stage7Part2Exercises = listOf(
         correctAnswer = "bulan (satelit bumi)",
         audioToSpeak = "月球",
         pictureOptions = listOf(
-            PictureOption("u239_s7_p2_p2_1", "bulan (satelit bumi)", "", R.drawable.art_food_noodles, true),
-            PictureOption("u239_s7_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u239_s7_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u239_s7_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u239_s7_p2_p2_1", "bulan (satelit bumi)", "", R.drawable.art_city_village, true),
+            PictureOption("u239_s7_p2_p2_2", "angpao", "", R.drawable.art_cul_hongbao, false),
+            PictureOption("u239_s7_p2_p2_3", "tomat", "", R.drawable.art_food_tomato, false))
         )
     ),
     Exercise(

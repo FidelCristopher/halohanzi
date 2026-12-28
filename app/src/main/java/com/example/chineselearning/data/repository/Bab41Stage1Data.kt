@@ -19,10 +19,9 @@ val bab41Stage1Part1Exercises = listOf(
         correctAnswer = "bahasa",
         audioToSpeak = "语言",
         pictureOptions = listOf(
-            PictureOption("u41_s1_p1_p1_1", "bahasa", "", R.drawable.art_tour_travel, true),
-            PictureOption("u41_s1_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u41_s1_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u41_s1_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u41_s1_p1_p1_1", "bahasa", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u41_s1_p1_p1_2", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u41_s1_p1_p1_3", "polisi", "", R.drawable.art_law_police_station, false))
         )
     ),
     Exercise(
@@ -35,10 +34,9 @@ val bab41Stage1Part1Exercises = listOf(
         correctAnswer = "kamus bahasa",
         audioToSpeak = "词典",
         pictureOptions = listOf(
-            PictureOption("u41_s1_p1_p2_1", "kamus bahasa", "", R.drawable.art_two_friends, true),
-            PictureOption("u41_s1_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u41_s1_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u41_s1_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u41_s1_p1_p2_1", "kamus bahasa", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u41_s1_p1_p2_2", "paspor", "", R.drawable.art_tour_passport, false),
+            PictureOption("u41_s1_p1_p2_3", "apotek", "", R.drawable.art_med_pharmacy, false))
         )
     ),
     Exercise(
@@ -157,10 +155,9 @@ val bab41Stage1Part2Exercises = listOf(
         correctAnswer = "kamus bahasa",
         audioToSpeak = "词典",
         pictureOptions = listOf(
-            PictureOption("u41_s1_p2_p1_1", "kamus bahasa", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u41_s1_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u41_s1_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u41_s1_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u41_s1_p2_p1_1", "kamus bahasa", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u41_s1_p2_p1_2", "paspor", "", R.drawable.art_tour_passport, false),
+            PictureOption("u41_s1_p2_p1_3", "apotek", "", R.drawable.art_med_pharmacy, false))
         )
     ),
     Exercise(
@@ -173,10 +170,9 @@ val bab41Stage1Part2Exercises = listOf(
         correctAnswer = "kalimat (satuan)",
         audioToSpeak = "句",
         pictureOptions = listOf(
-            PictureOption("u41_s1_p2_p2_1", "kalimat (satuan)", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u41_s1_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u41_s1_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u41_s1_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u41_s1_p2_p2_1", "kalimat (satuan)", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u41_s1_p2_p2_2", "hotel", "", R.drawable.art_tour_hotel, false),
+            PictureOption("u41_s1_p2_p2_3", "uang", "", R.drawable.art_yuan_currency, false))
         )
     ),
     Exercise(

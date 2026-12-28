@@ -19,10 +19,9 @@ val bab275Stage5Part1Exercises = listOf(
         correctAnswer = "atasan / tingkat atas",
         audioToSpeak = "上级",
         pictureOptions = listOf(
-            PictureOption("u275_s5_p1_p1_1", "atasan / tingkat atas", "", R.drawable.art_pos_up, true),
-            PictureOption("u275_s5_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u275_s5_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u275_s5_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u275_s5_p1_p1_1", "atasan / tingkat atas", "", R.drawable.art_work_gentleman, true),
+            PictureOption("u275_s5_p1_p1_2", "sepak bola", "", R.drawable.art_sport_soccer, false),
+            PictureOption("u275_s5_p1_p1_3", "payung", "", R.drawable.art_cloth_umbrella, false))
         )
     ),
     Exercise(
@@ -35,10 +34,9 @@ val bab275Stage5Part1Exercises = listOf(
         correctAnswer = "yang (partikel kata kerja)",
         audioToSpeak = "所",
         pictureOptions = listOf(
-            PictureOption("u275_s5_p1_p2_1", "yang (partikel kata kerja)", "", R.drawable.art_work_office, true),
-            PictureOption("u275_s5_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u275_s5_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u275_s5_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u275_s5_p1_p2_1", "yang (partikel kata kerja)", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u275_s5_p1_p2_2", "berenang", "", R.drawable.art_sport_swim, false),
+            PictureOption("u275_s5_p1_p2_3", "nasi", "", R.drawable.art_food_rice, false))
         )
     ),
     Exercise(
@@ -157,10 +155,9 @@ val bab275Stage5Part2Exercises = listOf(
         correctAnswer = "yang (partikel kata kerja)",
         audioToSpeak = "所",
         pictureOptions = listOf(
-            PictureOption("u275_s5_p2_p1_1", "yang (partikel kata kerja)", "", R.drawable.art_work_office, true),
-            PictureOption("u275_s5_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u275_s5_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u275_s5_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u275_s5_p2_p1_1", "yang (partikel kata kerja)", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u275_s5_p2_p1_2", "berenang", "", R.drawable.art_sport_swim, false),
+            PictureOption("u275_s5_p2_p1_3", "nasi", "", R.drawable.art_food_rice, false))
         )
     ),
     Exercise(
@@ -173,10 +170,9 @@ val bab275Stage5Part2Exercises = listOf(
         correctAnswer = "sedangkan / maka",
         audioToSpeak = "则",
         pictureOptions = listOf(
-            PictureOption("u275_s5_p2_p2_1", "sedangkan / maka", "", R.drawable.art_edu_study, true),
-            PictureOption("u275_s5_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u275_s5_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u275_s5_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u275_s5_p2_p2_1", "sedangkan / maka", "", R.drawable.art_edu_study, true),
+            PictureOption("u275_s5_p2_p2_2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u275_s5_p2_p2_3", "piala", "", R.drawable.art_eval_trophy, false))
         )
     ),
     Exercise(

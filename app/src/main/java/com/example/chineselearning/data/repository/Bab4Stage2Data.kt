@@ -19,10 +19,9 @@ val bab4Stage2Part1Exercises = listOf(
         correctAnswer = "pekan / hari",
         audioToSpeak = "星期",
         pictureOptions = listOf(
-            PictureOption("u4_s2_p1_p1_1", "pekan / hari", "", R.drawable.art_cal_today, true),
-            PictureOption("u4_s2_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u4_s2_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u4_s2_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u4_s2_p1_p1_1", "pekan / hari", "", R.drawable.art_cal_today, true),
+            PictureOption("u4_s2_p1_p1_2", "mantel", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u4_s2_p1_p1_3", "komputer", "", R.drawable.art_work_computer, false))
         )
     ),
     Exercise(
@@ -35,10 +34,9 @@ val bab4Stage2Part1Exercises = listOf(
         correctAnswer = "hari Minggu",
         audioToSpeak = "星期天",
         pictureOptions = listOf(
-            PictureOption("u4_s2_p1_p2_1", "hari Minggu", "", R.drawable.art_food_noodles, true),
-            PictureOption("u4_s2_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u4_s2_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u4_s2_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u4_s2_p1_p2_1", "hari Minggu", "", R.drawable.art_cal_today, true),
+            PictureOption("u4_s2_p1_p2_2", "paspor", "", R.drawable.art_tour_passport, false),
+            PictureOption("u4_s2_p1_p2_3", "apotek", "", R.drawable.art_med_pharmacy, false))
         )
     ),
     Exercise(
@@ -157,10 +155,9 @@ val bab4Stage2Part2Exercises = listOf(
         correctAnswer = "pekan / hari",
         audioToSpeak = "星期",
         pictureOptions = listOf(
-            PictureOption("u4_s2_p2_p1_1", "pekan / hari", "", R.drawable.art_cal_today, true),
-            PictureOption("u4_s2_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u4_s2_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u4_s2_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u4_s2_p2_p1_1", "pekan / hari", "", R.drawable.art_cal_today, true),
+            PictureOption("u4_s2_p2_p1_2", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u4_s2_p2_p1_3", "mobil", "", R.drawable.art_trans_car, false))
         )
     ),
     Exercise(
@@ -173,10 +170,9 @@ val bab4Stage2Part2Exercises = listOf(
         correctAnswer = "hari Minggu",
         audioToSpeak = "星期天",
         pictureOptions = listOf(
-            PictureOption("u4_s2_p2_p2_1", "hari Minggu", "", R.drawable.art_food_noodles, true),
-            PictureOption("u4_s2_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u4_s2_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u4_s2_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u4_s2_p2_p2_1", "hari Minggu", "", R.drawable.art_cal_today, true),
+            PictureOption("u4_s2_p2_p2_2", "hotel", "", R.drawable.art_tour_hotel, false),
+            PictureOption("u4_s2_p2_p2_3", "uang", "", R.drawable.art_yuan_currency, false))
         )
     ),
     Exercise(

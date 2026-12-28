@@ -19,10 +19,9 @@ val bab242Stage6Part1Exercises = listOf(
         correctAnswer = "wakil",
         audioToSpeak = "副",
         pictureOptions = listOf(
-            PictureOption("u242_s6_p1_p1_1", "wakil", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u242_s6_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u242_s6_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u242_s6_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u242_s6_p1_p1_1", "wakil", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u242_s6_p1_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u242_s6_p1_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
         )
     ),
     Exercise(
@@ -35,10 +34,9 @@ val bab242Stage6Part1Exercises = listOf(
         correctAnswer = "mencampur / gabungan",
         audioToSpeak = "混合",
         pictureOptions = listOf(
-            PictureOption("u242_s6_p1_p2_1", "mencampur / gabungan", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u242_s6_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u242_s6_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u242_s6_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u242_s6_p1_p2_1", "mencampur / gabungan", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u242_s6_p1_p2_2", "uang", "", R.drawable.art_yuan_currency, false),
+            PictureOption("u242_s6_p1_p2_3", "melukis", "", R.drawable.art_hobby_painting, false))
         )
     ),
     Exercise(
@@ -157,10 +155,9 @@ val bab242Stage6Part2Exercises = listOf(
         correctAnswer = "mencampur / gabungan",
         audioToSpeak = "混合",
         pictureOptions = listOf(
-            PictureOption("u242_s6_p2_p1_1", "mencampur / gabungan", "", R.drawable.art_edu_study, true),
-            PictureOption("u242_s6_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u242_s6_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u242_s6_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u242_s6_p2_p1_1", "mencampur / gabungan", "", R.drawable.art_edu_study, true),
+            PictureOption("u242_s6_p2_p1_2", "uang", "", R.drawable.art_yuan_currency, false),
+            PictureOption("u242_s6_p2_p1_3", "melukis", "", R.drawable.art_hobby_painting, false))
         )
     ),
     Exercise(
@@ -173,10 +170,9 @@ val bab242Stage6Part2Exercises = listOf(
         correctAnswer = "perkemahan musim panas",
         audioToSpeak = "夏令营",
         pictureOptions = listOf(
-            PictureOption("u242_s6_p2_p2_1", "perkemahan musim panas", "", R.drawable.art_weather_hot, true),
-            PictureOption("u242_s6_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u242_s6_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u242_s6_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u242_s6_p2_p2_1", "perkemahan musim panas", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u242_s6_p2_p2_2", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u242_s6_p2_p2_3", "rumah", "", R.drawable.art_fam_home, false))
         )
     ),
     Exercise(

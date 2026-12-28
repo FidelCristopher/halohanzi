@@ -19,10 +19,9 @@ val bab6Stage3Part1Exercises = listOf(
         correctAnswer = "adik laki-laki",
         audioToSpeak = "弟弟",
         pictureOptions = listOf(
-            PictureOption("u6_s3_p1_p1_1", "adik laki-laki", "", R.drawable.art_two_friends, true),
-            PictureOption("u6_s3_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u6_s3_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u6_s3_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u6_s3_p1_p1_1", "adik laki-laki", "", R.drawable.art_child_boy, true),
+            PictureOption("u6_s3_p1_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u6_s3_p1_p1_3", "taksi", "", R.drawable.art_trans_taxi, false))
         )
     ),
     Exercise(
@@ -35,10 +34,9 @@ val bab6Stage3Part1Exercises = listOf(
         correctAnswer = "adik perempuan",
         audioToSpeak = "妹妹",
         pictureOptions = listOf(
-            PictureOption("u6_s3_p1_p2_1", "adik perempuan", "", R.drawable.art_two_friends, true),
-            PictureOption("u6_s3_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u6_s3_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u6_s3_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u6_s3_p1_p2_1", "adik perempuan", "", R.drawable.art_child_girl, true),
+            PictureOption("u6_s3_p1_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u6_s3_p1_p2_3", "bunga", "", R.drawable.art_nature_flower, false))
         )
     ),
     Exercise(
@@ -157,10 +155,9 @@ val bab6Stage3Part2Exercises = listOf(
         correctAnswer = "adik laki-laki",
         audioToSpeak = "弟弟",
         pictureOptions = listOf(
-            PictureOption("u6_s3_p2_p1_1", "adik laki-laki", "", R.drawable.art_two_friends, true),
-            PictureOption("u6_s3_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u6_s3_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u6_s3_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u6_s3_p2_p1_1", "adik laki-laki", "", R.drawable.art_child_boy, true),
+            PictureOption("u6_s3_p2_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u6_s3_p2_p1_3", "bunga", "", R.drawable.art_nature_flower, false))
         )
     ),
     Exercise(
@@ -173,10 +170,9 @@ val bab6Stage3Part2Exercises = listOf(
         correctAnswer = "adik perempuan",
         audioToSpeak = "妹妹",
         pictureOptions = listOf(
-            PictureOption("u6_s3_p2_p2_1", "adik perempuan", "", R.drawable.art_two_friends, true),
-            PictureOption("u6_s3_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u6_s3_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u6_s3_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u6_s3_p2_p2_1", "adik perempuan", "", R.drawable.art_child_girl, true),
+            PictureOption("u6_s3_p2_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u6_s3_p2_p2_3", "burung", "", R.drawable.art_nature_bird, false))
         )
     ),
     Exercise(

@@ -19,10 +19,9 @@ val bab275Stage1Part1Exercises = listOf(
         correctAnswer = "menguasai dengan mahir",
         audioToSpeak = "精通",
         pictureOptions = listOf(
-            PictureOption("u275_s1_p1_p1_1", "menguasai dengan mahir", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u275_s1_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u275_s1_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u275_s1_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u275_s1_p1_p1_1", "menguasai dengan mahir", "", R.drawable.art_edu_study, true),
+            PictureOption("u275_s1_p1_p1_2", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u275_s1_p1_p1_3", "meja", "", R.drawable.art_fam_table, false))
         )
     ),
     Exercise(
@@ -35,10 +34,9 @@ val bab275Stage1Part1Exercises = listOf(
         correctAnswer = "konsisten / selalu",
         audioToSpeak = "一贯",
         pictureOptions = listOf(
-            PictureOption("u275_s1_p1_p2_1", "konsisten / selalu", "", R.drawable.art_edu_study, true),
-            PictureOption("u275_s1_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u275_s1_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u275_s1_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u275_s1_p1_p2_1", "konsisten / selalu", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u275_s1_p1_p2_2", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u275_s1_p1_p2_3", "rumah", "", R.drawable.art_fam_home, false))
         )
     ),
     Exercise(
@@ -157,10 +155,9 @@ val bab275Stage1Part2Exercises = listOf(
         correctAnswer = "konsisten / selalu",
         audioToSpeak = "一贯",
         pictureOptions = listOf(
-            PictureOption("u275_s1_p2_p1_1", "konsisten / selalu", "", R.drawable.art_tour_travel, true),
-            PictureOption("u275_s1_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u275_s1_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u275_s1_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u275_s1_p2_p1_1", "konsisten / selalu", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u275_s1_p2_p1_2", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u275_s1_p2_p1_3", "rumah", "", R.drawable.art_fam_home, false))
         )
     ),
     Exercise(
@@ -173,10 +170,9 @@ val bab275Stage1Part2Exercises = listOf(
         correctAnswer = "tingkatan / lapisan",
         audioToSpeak = "层次",
         pictureOptions = listOf(
-            PictureOption("u275_s1_p2_p2_1", "tingkatan / lapisan", "", R.drawable.art_two_friends, true),
-            PictureOption("u275_s1_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u275_s1_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u275_s1_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u275_s1_p2_p2_1", "tingkatan / lapisan", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u275_s1_p2_p2_2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u275_s1_p2_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false))
         )
     ),
     Exercise(

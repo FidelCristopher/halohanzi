@@ -19,10 +19,9 @@ val bab265Stage2Part1Exercises = listOf(
         correctAnswer = "beragam / multikultural",
         audioToSpeak = "多元",
         pictureOptions = listOf(
-            PictureOption("u265_s2_p1_p1_1", "beragam / multikultural", "", R.drawable.art_tour_travel, true),
-            PictureOption("u265_s2_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u265_s2_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u265_s2_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u265_s2_p1_p1_1", "beragam / multikultural", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u265_s2_p1_p1_2", "apotek", "", R.drawable.art_med_pharmacy, false),
+            PictureOption("u265_s2_p1_p1_3", "melukis", "", R.drawable.art_hobby_painting, false))
         )
     ),
     Exercise(
@@ -35,10 +34,9 @@ val bab265Stage2Part1Exercises = listOf(
         correctAnswer = "berpadu / melebur",
         audioToSpeak = "融合",
         pictureOptions = listOf(
-            PictureOption("u265_s2_p1_p2_1", "berpadu / melebur", "", R.drawable.art_two_friends, true),
-            PictureOption("u265_s2_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u265_s2_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u265_s2_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u265_s2_p1_p2_1", "berpadu / melebur", "", R.drawable.art_two_friends, true),
+            PictureOption("u265_s2_p1_p2_2", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u265_s2_p1_p2_3", "rumah", "", R.drawable.art_fam_home, false))
         )
     ),
     Exercise(
@@ -157,10 +155,9 @@ val bab265Stage2Part2Exercises = listOf(
         correctAnswer = "berpadu / melebur",
         audioToSpeak = "融合",
         pictureOptions = listOf(
-            PictureOption("u265_s2_p2_p1_1", "berpadu / melebur", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u265_s2_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u265_s2_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u265_s2_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u265_s2_p2_p1_1", "berpadu / melebur", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u265_s2_p2_p1_2", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u265_s2_p2_p1_3", "rumah", "", R.drawable.art_fam_home, false))
         )
     ),
     Exercise(
@@ -173,10 +170,9 @@ val bab265Stage2Part2Exercises = listOf(
         correctAnswer = "berbaur / menyatu dengan",
         audioToSpeak = "融入",
         pictureOptions = listOf(
-            PictureOption("u265_s2_p2_p2_1", "berbaur / menyatu dengan", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u265_s2_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u265_s2_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u265_s2_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u265_s2_p2_p2_1", "berbaur / menyatu dengan", "", R.drawable.art_pos_in, true),
+            PictureOption("u265_s2_p2_p2_2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u265_s2_p2_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false))
         )
     ),
     Exercise(

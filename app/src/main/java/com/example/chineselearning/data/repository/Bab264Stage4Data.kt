@@ -19,10 +19,9 @@ val bab264Stage4Part1Exercises = listOf(
         correctAnswer = "bahasa daerah / dialek",
         audioToSpeak = "方言",
         pictureOptions = listOf(
-            PictureOption("u264_s4_p1_p1_1", "bahasa daerah / dialek", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u264_s4_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u264_s4_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u264_s4_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u264_s4_p1_p1_1", "bahasa daerah / dialek", "", R.drawable.art_city_plaza, true),
+            PictureOption("u264_s4_p1_p1_2", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u264_s4_p1_p1_3", "rumah", "", R.drawable.art_fam_home, false))
         )
     ),
     Exercise(
@@ -35,10 +34,9 @@ val bab264Stage4Part1Exercises = listOf(
         correctAnswer = "daerah / tempat",
         audioToSpeak = "地方",
         pictureOptions = listOf(
-            PictureOption("u264_s4_p1_p2_1", "daerah / tempat", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u264_s4_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u264_s4_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u264_s4_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u264_s4_p1_p2_1", "daerah / tempat", "", R.drawable.art_city_plaza, true),
+            PictureOption("u264_s4_p1_p2_2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u264_s4_p1_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false))
         )
     ),
     Exercise(
@@ -157,10 +155,9 @@ val bab264Stage4Part2Exercises = listOf(
         correctAnswer = "daerah / tempat",
         audioToSpeak = "地方",
         pictureOptions = listOf(
-            PictureOption("u264_s4_p2_p1_1", "daerah / tempat", "", R.drawable.art_edu_study, true),
-            PictureOption("u264_s4_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u264_s4_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u264_s4_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u264_s4_p2_p1_1", "daerah / tempat", "", R.drawable.art_city_plaza, true),
+            PictureOption("u264_s4_p2_p1_2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u264_s4_p2_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false))
         )
     ),
     Exercise(
@@ -173,10 +170,9 @@ val bab264Stage4Part2Exercises = listOf(
         correctAnswer = "mikrofon",
         audioToSpeak = "话筒",
         pictureOptions = listOf(
-            PictureOption("u264_s4_p2_p2_1", "mikrofon", "", R.drawable.art_food_noodles, true),
-            PictureOption("u264_s4_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u264_s4_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u264_s4_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u264_s4_p2_p2_1", "mikrofon", "", R.drawable.art_body_mouth, true),
+            PictureOption("u264_s4_p2_p2_2", "cerah", "", R.drawable.art_weather_sunny, false),
+            PictureOption("u264_s4_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false))
         )
     ),
     Exercise(

@@ -19,10 +19,9 @@ val bab244Stage3Part1Exercises = listOf(
         correctAnswer = "mengambil risiko / petualangan",
         audioToSpeak = "冒险",
         pictureOptions = listOf(
-            PictureOption("u244_s3_p1_p1_1", "mengambil risiko / petualangan", "", R.drawable.art_tour_travel, true),
-            PictureOption("u244_s3_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u244_s3_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u244_s3_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u244_s3_p1_p1_1", "mengambil risiko / petualangan", "", R.drawable.art_mod_wrong, true),
+            PictureOption("u244_s3_p1_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u244_s3_p1_p1_3", "burung", "", R.drawable.art_nature_bird, false))
         )
     ),
     Exercise(
@@ -35,10 +34,9 @@ val bab244Stage3Part1Exercises = listOf(
         correctAnswer = "menerjang / mengepul",
         audioToSpeak = "冒",
         pictureOptions = listOf(
-            PictureOption("u244_s3_p1_p2_1", "menerjang / mengepul", "", R.drawable.art_two_friends, true),
-            PictureOption("u244_s3_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u244_s3_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u244_s3_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u244_s3_p1_p2_1", "menerjang / mengepul", "", R.drawable.art_two_friends, true),
+            PictureOption("u244_s3_p1_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u244_s3_p1_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
         )
     ),
     Exercise(
@@ -157,10 +155,9 @@ val bab244Stage3Part2Exercises = listOf(
         correctAnswer = "menerjang / mengepul",
         audioToSpeak = "冒",
         pictureOptions = listOf(
-            PictureOption("u244_s3_p2_p1_1", "menerjang / mengepul", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u244_s3_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u244_s3_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u244_s3_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u244_s3_p2_p1_1", "menerjang / mengepul", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u244_s3_p2_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u244_s3_p2_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
         )
     ),
     Exercise(
@@ -173,10 +170,9 @@ val bab244Stage3Part2Exercises = listOf(
         correctAnswer = "untungnya / berkat",
         audioToSpeak = "多亏",
         pictureOptions = listOf(
-            PictureOption("u244_s3_p2_p2_1", "untungnya / berkat", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u244_s3_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u244_s3_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u244_s3_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u244_s3_p2_p2_1", "untungnya / berkat", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u244_s3_p2_p2_2", "apotek", "", R.drawable.art_med_pharmacy, false),
+            PictureOption("u244_s3_p2_p2_3", "melukis", "", R.drawable.art_hobby_painting, false))
         )
     ),
     Exercise(

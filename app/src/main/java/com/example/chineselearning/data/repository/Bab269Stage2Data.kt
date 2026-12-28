@@ -19,10 +19,9 @@ val bab269Stage2Part1Exercises = listOf(
         correctAnswer = "seketika / langsung",
         audioToSpeak = "顿时",
         pictureOptions = listOf(
-            PictureOption("u269_s2_p1_p1_1", "seketika / langsung", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u269_s2_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u269_s2_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u269_s2_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u269_s2_p1_p1_1", "seketika / langsung", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u269_s2_p1_p1_2", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u269_s2_p1_p1_3", "buku catatan", "", R.drawable.art_edu_notebook, false))
         )
     ),
     Exercise(
@@ -35,10 +34,9 @@ val bab269Stage2Part1Exercises = listOf(
         correctAnswer = "sekejap / momen singkat",
         audioToSpeak = "瞬间",
         pictureOptions = listOf(
-            PictureOption("u269_s2_p1_p2_1", "sekejap / momen singkat", "", R.drawable.art_edu_study, true),
-            PictureOption("u269_s2_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u269_s2_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u269_s2_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u269_s2_p1_p2_1", "sekejap / momen singkat", "", R.drawable.art_edu_study, true),
+            PictureOption("u269_s2_p1_p2_2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u269_s2_p1_p2_3", "hadiah", "", R.drawable.art_etq_gift, false))
         )
     ),
     Exercise(
@@ -157,10 +155,9 @@ val bab269Stage2Part2Exercises = listOf(
         correctAnswer = "sekejap / momen singkat",
         audioToSpeak = "瞬间",
         pictureOptions = listOf(
-            PictureOption("u269_s2_p2_p1_1", "sekejap / momen singkat", "", R.drawable.art_tour_travel, true),
-            PictureOption("u269_s2_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u269_s2_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u269_s2_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u269_s2_p2_p1_1", "sekejap / momen singkat", "", R.drawable.art_tour_travel, true),
+            PictureOption("u269_s2_p2_p1_2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u269_s2_p2_p1_3", "hadiah", "", R.drawable.art_etq_gift, false))
         )
     ),
     Exercise(
@@ -173,10 +170,9 @@ val bab269Stage2Part2Exercises = listOf(
         correctAnswer = "berturut-turut",
         audioToSpeak = "接连",
         pictureOptions = listOf(
-            PictureOption("u269_s2_p2_p2_1", "berturut-turut", "", R.drawable.art_two_friends, true),
-            PictureOption("u269_s2_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u269_s2_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u269_s2_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u269_s2_p2_p2_1", "berturut-turut", "", R.drawable.art_two_friends, true),
+            PictureOption("u269_s2_p2_p2_2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u269_s2_p2_p2_3", "piala", "", R.drawable.art_eval_trophy, false))
         )
     ),
     Exercise(

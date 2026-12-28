@@ -19,10 +19,9 @@ val bab18Stage3Part1Exercises = listOf(
         correctAnswer = "warna hijau",
         audioToSpeak = "绿色",
         pictureOptions = listOf(
-            PictureOption("u18_s3_p1_p1_1", "warna hijau", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u18_s3_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u18_s3_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u18_s3_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u18_s3_p1_p1_1", "warna hijau", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u18_s3_p1_p1_2", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u18_s3_p1_p1_3", "cerah", "", R.drawable.art_weather_sunny, false))
         )
     ),
     Exercise(
@@ -35,10 +34,9 @@ val bab18Stage3Part1Exercises = listOf(
         correctAnswer = "celana",
         audioToSpeak = "裤子",
         pictureOptions = listOf(
-            PictureOption("u18_s3_p1_p2_1", "celana", "", R.drawable.art_edu_study, true),
-            PictureOption("u18_s3_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u18_s3_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u18_s3_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u18_s3_p1_p2_1", "celana", "", R.drawable.art_cloth_pants, true),
+            PictureOption("u18_s3_p1_p2_2", "polisi", "", R.drawable.art_law_police_station, false),
+            PictureOption("u18_s3_p1_p2_3", "berenang", "", R.drawable.art_sport_swim, false))
         )
     ),
     Exercise(
@@ -157,10 +155,9 @@ val bab18Stage3Part2Exercises = listOf(
         correctAnswer = "warna hijau",
         audioToSpeak = "绿色",
         pictureOptions = listOf(
-            PictureOption("u18_s3_p2_p1_1", "warna hijau", "", R.drawable.art_tour_travel, true),
-            PictureOption("u18_s3_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u18_s3_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u18_s3_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u18_s3_p2_p1_1", "warna hijau", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u18_s3_p2_p1_2", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u18_s3_p2_p1_3", "sepak bola", "", R.drawable.art_sport_soccer, false))
         )
     ),
     Exercise(
@@ -173,10 +170,9 @@ val bab18Stage3Part2Exercises = listOf(
         correctAnswer = "celana",
         audioToSpeak = "裤子",
         pictureOptions = listOf(
-            PictureOption("u18_s3_p2_p2_1", "celana", "", R.drawable.art_two_friends, true),
-            PictureOption("u18_s3_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u18_s3_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u18_s3_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u18_s3_p2_p2_1", "celana", "", R.drawable.art_cloth_pants, true),
+            PictureOption("u18_s3_p2_p2_2", "apotek", "", R.drawable.art_med_pharmacy, false),
+            PictureOption("u18_s3_p2_p2_3", "berlari", "", R.drawable.art_sport_running, false))
         )
     ),
     Exercise(

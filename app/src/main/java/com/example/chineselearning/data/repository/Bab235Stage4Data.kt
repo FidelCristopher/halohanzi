@@ -19,10 +19,9 @@ val bab235Stage4Part1Exercises = listOf(
         correctAnswer = "daerah asal produksi",
         audioToSpeak = "产地",
         pictureOptions = listOf(
-            PictureOption("u235_s4_p1_p1_1", "daerah asal produksi", "", R.drawable.art_edu_study, true),
-            PictureOption("u235_s4_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u235_s4_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u235_s4_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u235_s4_p1_p1_1", "daerah asal produksi", "", R.drawable.art_city_plaza, true),
+            PictureOption("u235_s4_p1_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u235_s4_p1_p1_3", "kursi", "", R.drawable.art_fam_chair, false))
         )
     ),
     Exercise(
@@ -35,10 +34,9 @@ val bab235Stage4Part1Exercises = listOf(
         correctAnswer = "mumpung / memanfaatkan",
         audioToSpeak = "趁",
         pictureOptions = listOf(
-            PictureOption("u235_s4_p1_p2_1", "mumpung / memanfaatkan", "", R.drawable.art_tour_travel, true),
-            PictureOption("u235_s4_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u235_s4_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u235_s4_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u235_s4_p1_p2_1", "mumpung / memanfaatkan", "", R.drawable.art_tour_travel, true),
+            PictureOption("u235_s4_p1_p2_2", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u235_s4_p1_p2_3", "meja", "", R.drawable.art_fam_table, false))
         )
     ),
     Exercise(
@@ -157,10 +155,9 @@ val bab235Stage4Part2Exercises = listOf(
         correctAnswer = "mumpung / memanfaatkan",
         audioToSpeak = "趁",
         pictureOptions = listOf(
-            PictureOption("u235_s4_p2_p1_1", "mumpung / memanfaatkan", "", R.drawable.art_two_friends, true),
-            PictureOption("u235_s4_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u235_s4_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u235_s4_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u235_s4_p2_p1_1", "mumpung / memanfaatkan", "", R.drawable.art_two_friends, true),
+            PictureOption("u235_s4_p2_p1_2", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u235_s4_p2_p1_3", "meja", "", R.drawable.art_fam_table, false))
         )
     ),
     Exercise(
@@ -173,10 +170,9 @@ val bab235Stage4Part2Exercises = listOf(
         correctAnswer = "kembali / menjadi milik",
         audioToSpeak = "归",
         pictureOptions = listOf(
-            PictureOption("u235_s4_p2_p2_1", "kembali / menjadi milik", "", R.drawable.art_food_noodles, true),
-            PictureOption("u235_s4_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u235_s4_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u235_s4_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u235_s4_p2_p2_1", "kembali / menjadi milik", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u235_s4_p2_p2_2", "hujan", "", R.drawable.art_weather_rain, false),
+            PictureOption("u235_s4_p2_p2_3", "angpao", "", R.drawable.art_cul_hongbao, false))
         )
     ),
     Exercise(

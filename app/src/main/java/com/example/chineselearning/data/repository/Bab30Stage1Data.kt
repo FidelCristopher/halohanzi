@@ -19,10 +19,9 @@ val bab30Stage1Part1Exercises = listOf(
         correctAnswer = "sepuluh ribu",
         audioToSpeak = "万",
         pictureOptions = listOf(
-            PictureOption("u30_s1_p1_p1_1", "sepuluh ribu", "", R.drawable.art_fam_grandmother, true),
-            PictureOption("u30_s1_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u30_s1_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u30_s1_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u30_s1_p1_p1_1", "sepuluh ribu", "", R.drawable.art_fam_grandmother, true),
+            PictureOption("u30_s1_p1_p1_2", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u30_s1_p1_p1_3", "sarung tangan", "", R.drawable.art_cloth_gloves, false))
         )
     ),
     Exercise(
@@ -35,10 +34,9 @@ val bab30Stage1Part1Exercises = listOf(
         correctAnswer = "mal / pusat perbelanjaan",
         audioToSpeak = "商场",
         pictureOptions = listOf(
-            PictureOption("u30_s1_p1_p2_1", "mal / pusat perbelanjaan", "", R.drawable.art_shop_mall, true),
-            PictureOption("u30_s1_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u30_s1_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u30_s1_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u30_s1_p1_p2_1", "mal / pusat perbelanjaan", "", R.drawable.art_pos_in, true),
+            PictureOption("u30_s1_p1_p2_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u30_s1_p1_p2_3", "jam tangan", "", R.drawable.art_acc_wristwatch, false))
         )
     ),
     Exercise(
@@ -157,10 +155,9 @@ val bab30Stage1Part2Exercises = listOf(
         correctAnswer = "sepuluh ribu",
         audioToSpeak = "万",
         pictureOptions = listOf(
-            PictureOption("u30_s1_p2_p1_1", "sepuluh ribu", "", R.drawable.art_fam_grandmother, true),
-            PictureOption("u30_s1_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u30_s1_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u30_s1_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u30_s1_p2_p1_1", "sepuluh ribu", "", R.drawable.art_fam_grandmother, true),
+            PictureOption("u30_s1_p2_p1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u30_s1_p2_p1_3", "jam tangan", "", R.drawable.art_acc_wristwatch, false))
         )
     ),
     Exercise(
@@ -173,10 +170,9 @@ val bab30Stage1Part2Exercises = listOf(
         correctAnswer = "mal / pusat perbelanjaan",
         audioToSpeak = "商场",
         pictureOptions = listOf(
-            PictureOption("u30_s1_p2_p2_1", "mal / pusat perbelanjaan", "", R.drawable.art_shop_mall, true),
-            PictureOption("u30_s1_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u30_s1_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u30_s1_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u30_s1_p2_p2_1", "mal / pusat perbelanjaan", "", R.drawable.art_pos_in, true),
+            PictureOption("u30_s1_p2_p2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u30_s1_p2_p2_3", "kamera", "", R.drawable.art_digi_camera, false))
         )
     ),
     Exercise(

@@ -19,10 +19,9 @@ val bab268Stage3Part1Exercises = listOf(
         correctAnswer = "membatasi / kuota",
         audioToSpeak = "限",
         pictureOptions = listOf(
-            PictureOption("u268_s3_p1_p1_1", "membatasi / kuota", "", R.drawable.art_pos_up, true),
-            PictureOption("u268_s3_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u268_s3_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u268_s3_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u268_s3_p1_p1_1", "membatasi / kuota", "", R.drawable.art_mod_wrong, true),
+            PictureOption("u268_s3_p1_p1_2", "sepak bola", "", R.drawable.art_sport_soccer, false),
+            PictureOption("u268_s3_p1_p1_3", "payung", "", R.drawable.art_cloth_umbrella, false))
         )
     ),
     Exercise(
@@ -35,10 +34,9 @@ val bab268Stage3Part1Exercises = listOf(
         correctAnswer = "batas maksimal",
         audioToSpeak = "限度",
         pictureOptions = listOf(
-            PictureOption("u268_s3_p1_p2_1", "batas maksimal", "", R.drawable.art_pos_up, true),
-            PictureOption("u268_s3_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u268_s3_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u268_s3_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u268_s3_p1_p2_1", "batas maksimal", "", R.drawable.art_pos_up, true),
+            PictureOption("u268_s3_p1_p2_2", "berenang", "", R.drawable.art_sport_swim, false),
+            PictureOption("u268_s3_p1_p2_3", "nasi", "", R.drawable.art_food_rice, false))
         )
     ),
     Exercise(
@@ -157,10 +155,9 @@ val bab268Stage3Part2Exercises = listOf(
         correctAnswer = "batas maksimal",
         audioToSpeak = "限度",
         pictureOptions = listOf(
-            PictureOption("u268_s3_p2_p1_1", "batas maksimal", "", R.drawable.art_pos_up, true),
-            PictureOption("u268_s3_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u268_s3_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u268_s3_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u268_s3_p2_p1_1", "batas maksimal", "", R.drawable.art_pos_up, true),
+            PictureOption("u268_s3_p2_p1_2", "berenang", "", R.drawable.art_sport_swim, false),
+            PictureOption("u268_s3_p2_p1_3", "nasi", "", R.drawable.art_food_rice, false))
         )
     ),
     Exercise(
@@ -173,10 +170,9 @@ val bab268Stage3Part2Exercises = listOf(
         correctAnswer = "terbatas pada",
         audioToSpeak = "限于",
         pictureOptions = listOf(
-            PictureOption("u268_s3_p2_p2_1", "terbatas pada", "", R.drawable.art_pos_up, true),
-            PictureOption("u268_s3_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u268_s3_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u268_s3_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u268_s3_p2_p2_1", "terbatas pada", "", R.drawable.art_pos_up, true),
+            PictureOption("u268_s3_p2_p2_2", "berlari", "", R.drawable.art_sport_running, false),
+            PictureOption("u268_s3_p2_p2_3", "mi", "", R.drawable.art_food_noodles, false))
         )
     ),
     Exercise(

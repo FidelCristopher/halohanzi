@@ -19,10 +19,9 @@ val bab10Stage4Part1Exercises = listOf(
         correctAnswer = "pesawat terbang",
         audioToSpeak = "飞机",
         pictureOptions = listOf(
-            PictureOption("u10_s4_p1_p1_1", "pesawat terbang", "", R.drawable.art_tour_flight_ticket, true),
-            PictureOption("u10_s4_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u10_s4_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u10_s4_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u10_s4_p1_p1_1", "pesawat terbang", "", R.drawable.art_nature_bird, true),
+            PictureOption("u10_s4_p1_p1_2", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u10_s4_p1_p1_3", "pilot", "", R.drawable.art_person_pilot, false))
         )
     ),
     Exercise(
@@ -35,10 +34,9 @@ val bab10Stage4Part1Exercises = listOf(
         correctAnswer = "pergi",
         audioToSpeak = "去",
         pictureOptions = listOf(
-            PictureOption("u10_s4_p1_p2_1", "pergi", "", R.drawable.art_tour_travel, true),
-            PictureOption("u10_s4_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u10_s4_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u10_s4_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u10_s4_p1_p2_1", "pergi", "", R.drawable.art_trans_go, true),
+            PictureOption("u10_s4_p1_p2_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u10_s4_p1_p2_3", "kamera", "", R.drawable.art_digi_camera, false))
         )
     ),
     Exercise(
@@ -157,10 +155,9 @@ val bab10Stage4Part2Exercises = listOf(
         correctAnswer = "pesawat terbang",
         audioToSpeak = "飞机",
         pictureOptions = listOf(
-            PictureOption("u10_s4_p2_p1_1", "pesawat terbang", "", R.drawable.art_tour_flight_ticket, true),
-            PictureOption("u10_s4_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u10_s4_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u10_s4_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u10_s4_p2_p1_1", "pesawat terbang", "", R.drawable.art_nature_bird, true),
+            PictureOption("u10_s4_p2_p1_2", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u10_s4_p2_p1_3", "polisi", "", R.drawable.art_law_police_station, false))
         )
     ),
     Exercise(
@@ -173,10 +170,9 @@ val bab10Stage4Part2Exercises = listOf(
         correctAnswer = "pergi",
         audioToSpeak = "去",
         pictureOptions = listOf(
-            PictureOption("u10_s4_p2_p2_1", "pergi", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u10_s4_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u10_s4_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u10_s4_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u10_s4_p2_p2_1", "pergi", "", R.drawable.art_trans_go, true),
+            PictureOption("u10_s4_p2_p2_2", "mantel", "", R.drawable.art_cloth_coat, false),
+            PictureOption("u10_s4_p2_p2_3", "komputer", "", R.drawable.art_work_computer, false))
         )
     ),
     Exercise(

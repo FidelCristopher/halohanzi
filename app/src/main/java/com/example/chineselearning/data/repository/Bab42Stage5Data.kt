@@ -19,10 +19,9 @@ val bab42Stage5Part1Exercises = listOf(
         correctAnswer = "izin cuti",
         audioToSpeak = "请假",
         pictureOptions = listOf(
-            PictureOption("u42_s5_p1_p1_1", "izin cuti", "", R.drawable.art_tour_travel, true),
-            PictureOption("u42_s5_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u42_s5_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u42_s5_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u42_s5_p1_p1_1", "izin cuti", "", R.drawable.art_tour_passport, true),
+            PictureOption("u42_s5_p1_p1_2", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u42_s5_p1_p1_3", "cerah", "", R.drawable.art_weather_sunny, false))
         )
     ),
     Exercise(
@@ -35,10 +34,9 @@ val bab42Stage5Part1Exercises = listOf(
         correctAnswer = "berlibur cuti",
         audioToSpeak = "休假",
         pictureOptions = listOf(
-            PictureOption("u42_s5_p1_p2_1", "berlibur cuti", "", R.drawable.art_fam_grandmother, true),
-            PictureOption("u42_s5_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u42_s5_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u42_s5_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u42_s5_p1_p2_1", "berlibur cuti", "", R.drawable.art_work_office, true),
+            PictureOption("u42_s5_p1_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u42_s5_p1_p2_3", "burung", "", R.drawable.art_nature_bird, false))
         )
     ),
     Exercise(
@@ -157,10 +155,9 @@ val bab42Stage5Part2Exercises = listOf(
         correctAnswer = "berlibur cuti",
         audioToSpeak = "休假",
         pictureOptions = listOf(
-            PictureOption("u42_s5_p2_p1_1", "berlibur cuti", "", R.drawable.art_fam_grandmother, true),
-            PictureOption("u42_s5_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u42_s5_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u42_s5_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u42_s5_p2_p1_1", "berlibur cuti", "", R.drawable.art_work_office, true),
+            PictureOption("u42_s5_p2_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u42_s5_p2_p1_3", "burung", "", R.drawable.art_nature_bird, false))
         )
     ),
     Exercise(
@@ -173,10 +170,9 @@ val bab42Stage5Part2Exercises = listOf(
         correctAnswer = "pelayanan",
         audioToSpeak = "服务",
         pictureOptions = listOf(
-            PictureOption("u42_s5_p2_p2_1", "pelayanan", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u42_s5_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u42_s5_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u42_s5_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u42_s5_p2_p2_1", "pelayanan", "", R.drawable.art_person_flight_attendant, true),
+            PictureOption("u42_s5_p2_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u42_s5_p2_p2_3", "kursi", "", R.drawable.art_fam_chair, false))
         )
     ),
     Exercise(
