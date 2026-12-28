@@ -3200,6 +3200,1606 @@
           ]
         }
       ]
+    },
+    {
+      "unitNumber": 196,
+      "title": "Struktur Keluarga, Generasi & Pengasuhan Anak",
+      "subtitle": "Hubungan antargenerasi, mendidik anak, pernikahan, dan keharmonisan rumah tangga tingkat HSK 6",
+      "bannerTitle": "Keluarga & Generasi",
+      "emoji": "🏡",
+      "colorHex": "0xFFEA580C",
+      "stages": [
+        {
+          "stageNumber": 1,
+          "stageTitle": "Pernikahan, Tunangan & Lamaran",
+          "words": [
+            {
+              "hanzi": "婚姻",
+              "pinyin": "hūnyīn",
+              "indo": "pernikahan"
+            },
+            {
+              "hanzi": "订婚",
+              "pinyin": "dìnghūn",
+              "indo": "bertunangan"
+            },
+            {
+              "hanzi": "求婚",
+              "pinyin": "qiúhūn",
+              "indo": "melamar"
+            }
+          ],
+          "part1Sentences": [
+            {
+              "hanzi": "幸福 的 婚姻 需要 双方 共同 经营",
+              "pinyin": "Xìngfú de hūnyīn xūyào shuāngfāng gòngtóng jīngyíng",
+              "indo": "Pernikahan yang bahagia butuh dijalani bersama oleh kedua pihak."
+            },
+            {
+              "hanzi": "哥哥 和 女朋友 打算 下 个 月 订婚",
+              "pinyin": "Gēge hé nǚpéngyou dǎsuàn xià ge yuè dìnghūn",
+              "indo": "Kakak dan pacarnya berencana bertunangan bulan depan."
+            }
+          ],
+          "part2Sentences": [
+            {
+              "hanzi": "他 在 海边 浪漫 地 向 她 求婚 了",
+              "pinyin": "Tā zài hǎibiān làngmàn de xiàng tā qiúhūn le",
+              "indo": "Dia melamarnya secara romantis di tepi pantai."
+            },
+            {
+              "hanzi": "祝福 他们 的 婚姻 美满 幸福",
+              "pinyin": "Zhùfú tāmen de hūnyīn měimǎn xìngfú",
+              "indo": "Semoga pernikahan mereka harmonis dan bahagia."
+            }
+          ]
+        },
+        {
+          "stageNumber": 2,
+          "stageTitle": "Tetua, Leluhur & Keturunan",
+          "words": [
+            {
+              "hanzi": "长辈",
+              "pinyin": "zhǎngbèi",
+              "indo": "orang yang lebih tua / tetua"
+            },
+            {
+              "hanzi": "祖先",
+              "pinyin": "zǔxiān",
+              "indo": "leluhur / nenek moyang"
+            },
+            {
+              "hanzi": "后代",
+              "pinyin": "hòudài",
+              "indo": "keturunan / generasi penerus"
+            }
+          ],
+          "part1Sentences": [
+            {
+              "hanzi": "春节 时 晚辈 要 给 长辈 拜年",
+              "pinyin": "Chūnjié shí wǎnbèi yào gěi zhǎngbèi bàinián",
+              "indo": "Saat Imlek yang muda memberi salam tahun baru pada yang lebih tua."
+            },
+            {
+              "hanzi": "我们 应该 铭记 祖先 的 智慧",
+              "pinyin": "Wǒmen yīnggāi míngjì zǔxiān de zhìhuì",
+              "indo": "Kita harus mengenang kebijaksanaan leluhur."
+            }
+          ],
+          "part2Sentences": [
+            {
+              "hanzi": "保护 环境 是 为了 造福 后代",
+              "pinyin": "Bǎohù huánjìng shì wèile zàofú hòudài",
+              "indo": "Melindungi lingkungan adalah demi kesejahteraan generasi penerus."
+            },
+            {
+              "hanzi": "尊重 长辈 是 我们 家 的 传统",
+              "pinyin": "Zūnzhòng zhǎngbèi shì wǒmen jiā de chuántǒng",
+              "indo": "Menghormati tetua adalah tradisi keluarga kami."
+            }
+          ]
+        },
+        {
+          "stageNumber": 3,
+          "stageTitle": "Keluarga, Kampung Halaman & Seumur Hidup",
+          "words": [
+            {
+              "hanzi": "家属",
+              "pinyin": "jiāshǔ",
+              "indo": "anggota keluarga"
+            },
+            {
+              "hanzi": "家园",
+              "pinyin": "jiāyuán",
+              "indo": "kampung halaman / rumah bersama"
+            },
+            {
+              "hanzi": "一辈子",
+              "pinyin": "yíbèizi",
+              "indo": "seumur hidup"
+            }
+          ],
+          "part1Sentences": [
+            {
+              "hanzi": "医院 门口 有 许多 等待 的 病人 家属",
+              "pinyin": "Yīyuàn ménkǒu yǒu xǔduō děngdài de bìngrén jiāshǔ",
+              "indo": "Di depan rumah sakit ada banyak keluarga pasien yang menunggu."
+            },
+            {
+              "hanzi": "地球 是 人类 共同 的 家园",
+              "pinyin": "Dìqiú shì rénlèi gòngtóng de jiāyuán",
+              "indo": "Bumi adalah rumah bersama umat manusia."
+            }
+          ],
+          "part2Sentences": [
+            {
+              "hanzi": "爷爷 奶奶 恩爱 地 走过 了 一辈子",
+              "pinyin": "Yéye nǎinai ēn’ài de zǒuguò le yíbèizi",
+              "indo": "Kakek dan nenek menjalani seumur hidup dengan penuh kasih."
+            },
+            {
+              "hanzi": "我们 要 一起 守护 美丽 的 家园",
+              "pinyin": "Wǒmen yào yìqǐ shǒuhù měilì de jiāyuán",
+              "indo": "Kita harus bersama menjaga kampung halaman yang indah."
+            }
+          ]
+        },
+        {
+          "stageNumber": 4,
+          "stageTitle": "Mendidik, Anak-anak & Keponakan",
+          "words": [
+            {
+              "hanzi": "培育",
+              "pinyin": "péiyù",
+              "indo": "membina / menumbuhkan"
+            },
+            {
+              "hanzi": "少儿",
+              "pinyin": "shào’ér",
+              "indo": "anak-anak dan remaja"
+            },
+            {
+              "hanzi": "侄子",
+              "pinyin": "zhízi",
+              "indo": "keponakan laki-laki"
+            }
+          ],
+          "part1Sentences": [
+            {
+              "hanzi": "学校 致力 于 培育 优秀 的 人才",
+              "pinyin": "Xuéxiào zhìlì yú péiyù yōuxiù de réncái",
+              "indo": "Sekolah berkomitmen membina talenta unggul."
+            },
+            {
+              "hanzi": "图书馆 二楼 设 有 少儿 阅览室",
+              "pinyin": "Túshūguǎn èrlóu shè yǒu shào’ér yuèlǎnshì",
+              "indo": "Lantai dua perpustakaan menyediakan ruang baca anak-anak."
+            }
+          ],
+          "part2Sentences": [
+            {
+              "hanzi": "我 的 小 侄子 今年 上 小学 一年级",
+              "pinyin": "Wǒ de xiǎo zhízi jīnnián shàng xiǎoxué yìniánjí",
+              "indo": "Keponakan laki-laki saya tahun ini masuk kelas satu SD."
+            },
+            {
+              "hanzi": "周六 我 要 带 侄子 去 少儿 书店",
+              "pinyin": "Zhōuliù wǒ yào dài zhízi qù shào’ér shūdiàn",
+              "indo": "Sabtu saya mau mengajak keponakan ke toko buku anak."
+            }
+          ]
+        },
+        {
+          "stageNumber": 5,
+          "stageTitle": "Leher, Tenggorokan & Janggut",
+          "words": [
+            {
+              "hanzi": "脖子",
+              "pinyin": "bózi",
+              "indo": "leher"
+            },
+            {
+              "hanzi": "嗓子",
+              "pinyin": "sǎngzi",
+              "indo": "tenggorokan / suara"
+            },
+            {
+              "hanzi": "胡子",
+              "pinyin": "húzi",
+              "indo": "jenggot / kumis"
+            }
+          ],
+          "part1Sentences": [
+            {
+              "hanzi": "低头 看 手机 太 久 脖子 很 酸",
+              "pinyin": "Dītóu kàn shǒujī tài jiǔ bózi hěn suān",
+              "indo": "Menunduk melihat ponsel terlalu lama membuat leher pegal."
+            },
+            {
+              "hanzi": "昨天 唱 歌 太 多 今天 嗓子 哑 了",
+              "pinyin": "Zuótiān chàng gē tài duō jīntiān sǎngzi yǎ le",
+              "indo": "Kemarin terlalu banyak bernyanyi hari ini suara serak."
+            }
+          ],
+          "part2Sentences": [
+            {
+              "hanzi": "爸爸 每天 早上 都 会 刮 胡子",
+              "pinyin": "Bàba měitiān zǎoshang dōu huì guā húzi",
+              "indo": "Ayah setiap pagi selalu mencukur jenggot."
+            },
+            {
+              "hanzi": "多 喝 温水 对 保护 嗓子 有 好处",
+              "pinyin": "Duō hē wēnshuǐ duì bǎohù sǎngzi yǒu hǎochù",
+              "indo": "Banyak minum air hangat baik untuk menjaga tenggorokan."
+            }
+          ]
+        },
+        {
+          "stageNumber": 6,
+          "stageTitle": "Menyelenggarakan, Harga/Pengorbanan & Pangeran",
+          "words": [
+            {
+              "hanzi": "承办",
+              "pinyin": "chéngbàn",
+              "indo": "menyelenggarakan / menjadi tuan rumah"
+            },
+            {
+              "hanzi": "代价",
+              "pinyin": "dàijià",
+              "indo": "harga yang harus dibayar / pengorbanan"
+            },
+            {
+              "hanzi": "王子",
+              "pinyin": "wángzǐ",
+              "indo": "pangeran"
+            }
+          ],
+          "part1Sentences": [
+            {
+              "hanzi": "这 座 城市 成功 承办 了 国际 运动会",
+              "pinyin": "Zhè zuò chéngshì chénggōng chéngbàn le guójì yùndònghuì",
+              "indo": "Kota ini sukses menyelenggarakan pesta olahraga internasional."
+            },
+            {
+              "hanzi": "任何 粗心 都 可能 付出 沉重 的 代价",
+              "pinyin": "Rènhé cūxīn dōu kěnéng fùchū chénzhòng de dàijià",
+              "indo": "Kecerobohan apa pun bisa berujung pengorbanan berat."
+            }
+          ],
+          "part2Sentences": [
+            {
+              "hanzi": "童话 故事 里 的 王子 勇敢 又 善良",
+              "pinyin": "Tónghuà gùshi lǐ de wángzǐ yǒnggǎn yòu shànliáng",
+              "indo": "Pangeran dalam dongeng itu berani dan baik hati."
+            },
+            {
+              "hanzi": "为了 实现 梦想 他 付出 了 很 大 代价",
+              "pinyin": "Wèile shíxiàn mèngxiǎng tā fùchū le hěn dà dàijià",
+              "indo": "Demi mewujudkan mimpi dia membayar harga yang besar."
+            }
+          ]
+        },
+        {
+          "stageNumber": 7,
+          "stageTitle": "Roda & Bidak Catur",
+          "words": [
+            {
+              "hanzi": "轮子",
+              "pinyin": "lúnzi",
+              "indo": "roda"
+            },
+            {
+              "hanzi": "棋子",
+              "pinyin": "qízǐ",
+              "indo": "bidak catur"
+            }
+          ],
+          "part1Sentences": [
+            {
+              "hanzi": "行李箱 的 轮子 坏 了 得 去 修 一下",
+              "pinyin": "Xínglixiāng de lúnzi huài le děi qù xiū yíxià",
+              "indo": "Roda koper rusak, harus segera diperbaiki."
+            },
+            {
+              "hanzi": "下 完 棋 请 把 棋子 收 进 盒子 里",
+              "pinyin": "Xià wán qí qǐng bǎ qízǐ shōu jìn hézi lǐ",
+              "indo": "Selesai main catur tolong simpan bidak ke dalam kotak."
+            }
+          ],
+          "part2Sentences": [
+            {
+              "hanzi": "这 辆 自行车 的 轮子 转 得 很 顺畅",
+              "pinyin": "Zhè liàng zìxíngchē de lúnzi zhuàn de hěn shùnchàng",
+              "indo": "Roda sepeda ini berputar sangat mulus."
+            },
+            {
+              "hanzi": "爷爷 拿 起 一 颗 棋子 思考 了 很 久",
+              "pinyin": "Yéye ná qǐ yì kē qízǐ sīkǎo le hěn jiǔ",
+              "indo": "Kakek mengangkat sebuah bidak catur dan berpikir lama."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unitNumber": 197,
+      "title": "Kehidupan Sehari-hari, Sandang, Pangan & Papan",
+      "subtitle": "Kebutuhan pokok, rumah tangga, barang harian, dan kehidupan sehari-hari tingkat HSK 6",
+      "bannerTitle": "Sandang Pangan Papan",
+      "emoji": "🏠",
+      "colorHex": "0xFFD97706",
+      "stages": [
+        {
+          "stageNumber": 1,
+          "stageTitle": "Kebutuhan Pokok, Rumah Tangga & Hunian",
+          "words": [
+            {
+              "hanzi": "衣食住行",
+              "pinyin": "yīshízhùxíng",
+              "indo": "sandang pangan papan transportasi"
+            },
+            {
+              "hanzi": "家居",
+              "pinyin": "jiājū",
+              "indo": "perabot / kehidupan rumah"
+            },
+            {
+              "hanzi": "住宅",
+              "pinyin": "zhùzhái",
+              "indo": "rumah tinggal / hunian"
+            }
+          ],
+          "part1Sentences": [
+            {
+              "hanzi": "老百姓 最 关心 的 就是 衣食住行",
+              "pinyin": "Lǎobǎixìng zuì guānxīn de jiùshì yīshízhùxíng",
+              "indo": "Yang paling diperhatikan warga adalah kebutuhan pokok sehari-hari."
+            },
+            {
+              "hanzi": "这 家 店 的 家居 用品 风格 很 简约",
+              "pinyin": "Zhè jiā diàn de jiājū yòngpǐn fēnggé hěn jiǎnyuē",
+              "indo": "Perlengkapan rumah toko ini bergaya sangat minimalis."
+            }
+          ],
+          "part2Sentences": [
+            {
+              "hanzi": "这 片 住宅 小区 绿化 做 得 真 好",
+              "pinyin": "Zhè piàn zhùzhái xiǎoqū lǜhuà zuò de zhēn hǎo",
+              "indo": "Penghijauan kompleks hunian ini sangat bagus."
+            },
+            {
+              "hanzi": "手机 支付 方便 了 大家 的 衣食住行",
+              "pinyin": "Shǒujī zhīfù fāngbiàn le dàjiā de yīshízhùxíng",
+              "indo": "Pembayaran ponsel memudahkan kebutuhan harian semua orang."
+            }
+          ]
+        },
+        {
+          "stageNumber": 2,
+          "stageTitle": "Masakan Rumahan, Bersantap & Air Minum",
+          "words": [
+            {
+              "hanzi": "家常",
+              "pinyin": "jiācháng",
+              "indo": "rumahan / sehari-hari"
+            },
+            {
+              "hanzi": "用餐",
+              "pinyin": "yòngcān",
+              "indo": "bersantap / makan"
+            },
+            {
+              "hanzi": "饮用水",
+              "pinyin": "yǐnyòngshuǐ",
+              "indo": "air minum"
+            }
+          ],
+          "part1Sentences": [
+            {
+              "hanzi": "我 最 爱 吃 妈妈 做 的 家常 菜",
+              "pinyin": "Wǒ zuì ài chī māma zuò de jiācháng cài",
+              "indo": "Saya paling suka makan masakan rumahan buatan ibu."
+            },
+            {
+              "hanzi": "中午 十 二 点 是 餐厅 用餐 高峰期",
+              "pinyin": "Zhōngwǔ shí èr diǎn shì cāntīng yòngcān gāofēngqī",
+              "indo": "Jam dua belas siang adalah jam sibuk bersantap di restoran."
+            }
+          ],
+          "part2Sentences": [
+            {
+              "hanzi": "公园 里 设有 免费 的 饮用水 机器",
+              "pinyin": "Gōngyuán lǐ shèyǒu miǎnfèi de yǐnyòngshuǐ jīqì",
+              "indo": "Di taman tersedia mesin air minum gratis."
+            },
+            {
+              "hanzi": "欢迎 各位 贵宾 移步 餐厅 用餐",
+              "pinyin": "Huānyíng gèwèi guìbīn yíbù cāntīng yòngcān",
+              "indo": "Selamat menikmati santapan di ruang makan para tamu."
+            }
+          ]
+        },
+        {
+          "stageNumber": 3,
+          "stageTitle": "Keluarga/KK, Sumur & Menjemur",
+          "words": [
+            {
+              "hanzi": "户",
+              "pinyin": "hù",
+              "indo": "kepala keluarga / rumah tangga"
+            },
+            {
+              "hanzi": "井",
+              "pinyin": "jǐng",
+              "indo": "sumur"
+            },
+            {
+              "hanzi": "晾",
+              "pinyin": "liàng",
+              "indo": "menjemur / menganginkan"
+            }
+          ],
+          "part1Sentences": [
+            {
+              "hanzi": "这个 村子 一共 有 两百 多 户 人家",
+              "pinyin": "Zhège cūnzi yígòng yǒu liǎngbǎi duō hù rénjia",
+              "indo": "Desa ini seluruhnya memiliki lebih dari dua ratus keluarga."
+            },
+            {
+              "hanzi": "老家 院子 里 还 保留 着 一 口 老 井",
+              "pinyin": "Lǎojiā yuànzi lǐ hái bǎoliú zhe yì kǒu lǎo jǐng",
+              "indo": "Di halaman kampung masih ada sebuah sumur tua."
+            }
+          ],
+          "part2Sentences": [
+            {
+              "hanzi": "太阳 出来 了 快 把 衣服 拿 出去 晾",
+              "pinyin": "Tàiyáng chūlái le kuài bǎ yīfu ná chūqù liàng",
+              "indo": "Matahari sudah keluar, cepat jemur pakaian di luar."
+            },
+            {
+              "hanzi": "热茶 先 晾 一会儿 再 喝 免得 烫嘴",
+              "pinyin": "Rèchá xiān liàng yíhuìr zài hē miǎnde tàngzuǐ",
+              "indo": "Teh panas biarkan hangat dulu baru diminum agar tidak melepuh."
+            }
+          ]
+        },
+        {
+          "stageNumber": 4,
+          "stageTitle": "Baru-baru Ini, Siang Malam & Kian Hari",
+          "words": [
+            {
+              "hanzi": "日前",
+              "pinyin": "rìqián",
+              "indo": "beberapa hari lalu"
+            },
+            {
+              "hanzi": "日夜",
+              "pinyin": "rìyè",
+              "indo": "siang dan malam"
+            },
+            {
+              "hanzi": "日益",
+              "pinyin": "rìyì",
+              "indo": "hari demi hari semakin"
+            }
+          ],
+          "part1Sentences": [
+            {
+              "hanzi": "日前 这 项 新 政策 已经 正式 实施",
+              "pinyin": "Rìqián zhè xiàng xīn zhèngcè yǐjīng zhèngshì shīshī",
+              "indo": "Beberapa hari lalu kebijakan baru ini resmi berlaku."
+            },
+            {
+              "hanzi": "工程 人员 日夜 赶工 终于 修好 了 桥梁",
+              "pinyin": "Gōngchéng rényuán rìyè gǎngōng zhōngyú xiūhǎo le qiáoliáng",
+              "indo": "Teknisi bekerja siang malam akhirnya memperbaiki jembatan."
+            }
+          ],
+          "part2Sentences": [
+            {
+              "hanzi": "随着 科技 进步 生活 变得 日益 便利",
+              "pinyin": "Suízhe kējì jìnbù shēnghuó biànde rìyì biànlì",
+              "indo": "Seiring kemajuan teknologi hidup kian hari makin praktis."
+            },
+            {
+              "hanzi": "人们 的 环保 意识 正在 日益 增强",
+              "pinyin": "Rénmen de huánbǎo yìshí zhèngzài rìyì zēngqiáng",
+              "indo": "Kesadaran lingkungan masyarakat hari demi hari makin kuat."
+            }
+          ]
+        },
+        {
+          "stageNumber": 5,
+          "stageTitle": "Giat Belajar, Diterima Kerja & Khusus",
+          "words": [
+            {
+              "hanzi": "用功",
+              "pinyin": "yònggōng",
+              "indo": "giat / tekun belajar"
+            },
+            {
+              "hanzi": "录用",
+              "pinyin": "lùyòng",
+              "indo": "menerima (pegawai)"
+            },
+            {
+              "hanzi": "专用",
+              "pinyin": "zhuānyòng",
+              "indo": "khusus untuk"
+            }
+          ],
+          "part1Sentences": [
+            {
+              "hanzi": "弟弟 这 学期 学习 非常 用功",
+              "pinyin": "Dìdi zhè xuéqī xuéxí fēicháng yònggōng",
+              "indo": "Adik semester ini belajar sangat giat."
+            },
+            {
+              "hanzi": "恭喜 你 被 心仪 的 公司 正式 录用 了",
+              "pinyin": "Gōngxǐ nǐ bèi xīnyí de gōngsī zhèngshì lùyòng le",
+              "indo": "Selamat kamu resmi diterima di perusahaan impian."
+            }
+          ],
+          "part2Sentences": [
+            {
+              "hanzi": "这条 车道 是 公交车 专用 的",
+              "pinyin": "Zhètiáo chēdào shì gōngjiāochē zhuānyòng de",
+              "indo": "Jalur ini khusus untuk bus umum."
+            },
+            {
+              "hanzi": "只要 平时 用功 考试 就 不用 慌",
+              "pinyin": "Zhǐyào píngshí yònggōng kǎoshì jiù búyòng huāng",
+              "indo": "Asal sehari-hari giat belajar, saat ujian tidak perlu panik."
+            }
+          ]
+        },
+        {
+          "stageNumber": 6,
+          "stageTitle": "Kompensasi, Layak & Kategori",
+          "words": [
+            {
+              "hanzi": "补偿",
+              "pinyin": "bǔcháng",
+              "indo": "ganti rugi / kompensasi"
+            },
+            {
+              "hanzi": "可行",
+              "pinyin": "kěxíng",
+              "indo": "layak / dapat dilaksanakan"
+            },
+            {
+              "hanzi": "类别",
+              "pinyin": "lèibié",
+              "indo": "kategori / golongan"
+            }
+          ],
+          "part1Sentences": [
+            {
+              "hanzi": "航班 延误 后 航空公司 给 了 乘客 补偿",
+              "pinyin": "Hángbān yánwù hòu hángkōnggōngsī gěi le chéngkè bǔcháng",
+              "indo": "Setelah penerbangan tertunda maskapai memberi kompensasi penumpang."
+            },
+            {
+              "hanzi": "大家 讨论 后 觉得 这个 方案 很 可行",
+              "pinyin": "Dàjiā tǎolùn hòu juéde zhège fāng’àn hěn kěxíng",
+              "indo": "Setelah diskusi semua merasa rencana ini sangat layak."
+            }
+          ],
+          "part2Sentences": [
+            {
+              "hanzi": "请 按 垃圾 类别 正确 投放",
+              "pinyin": "Qǐng àn lājī lèibié zhèngquè tóufàng",
+              "indo": "Tolong buang sampah sesuai kategorinya dengan benar."
+            },
+            {
+              "hanzi": "这个 建议 既 省钱 又 切实 可行",
+              "pinyin": "Zhège jiànyì jì shěngqián yòu qièshí kěxíng",
+              "indo": "Saran ini selain hemat juga sangat layak dijalankan."
+            }
+          ]
+        },
+        {
+          "stageNumber": 7,
+          "stageTitle": "Milimeter & Oseania",
+          "words": [
+            {
+              "hanzi": "毫米",
+              "pinyin": "háomǐ",
+              "indo": "milimeter"
+            },
+            {
+              "hanzi": "大洋洲",
+              "pinyin": "Dàyángzhōu",
+              "indo": "Oseania"
+            }
+          ],
+          "part1Sentences": [
+            {
+              "hanzi": "这 块 手表 的 厚度 只有 八 毫米",
+              "pinyin": "Zhè kuài shǒubiǎo de hòudù zhǐyǒu bā háomǐ",
+              "indo": "Ketebalan jam tangan ini hanya delapan milimeter."
+            },
+            {
+              "hanzi": "澳大利亚 位于 大洋洲 面积 很 大",
+              "pinyin": "Àodàlìyà wèiyú Dàyángzhōu miànjī hěn dà",
+              "indo": "Australia terletak di Oseania dan luasnya sangat besar."
+            }
+          ],
+          "part2Sentences": [
+            {
+              "hanzi": "今天 的 降雨量 达到 了 三十 毫米",
+              "pinyin": "Jīntiān de jiàngyǔliàng dádào le sānshí háomǐ",
+              "indo": "Curah hujan hari ini mencapai tiga puluh milimeter."
+            },
+            {
+              "hanzi": "大洋洲 有 许多 独特 的 动物",
+              "pinyin": "Dàyángzhōu yǒu xǔduō dútè de dòngwù",
+              "indo": "Oseania memiliki banyak satwa yang unik."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unitNumber": 198,
+      "title": "Keramaian Kota, Komunitas & Kehidupan Bertetangga",
+      "subtitle": "Kehidupan warga, keramaian kota, komunitas lokal, dan dinamika lingkungan tingkat HSK 6",
+      "bannerTitle": "Kota & Komunitas",
+      "emoji": "🏙️",
+      "colorHex": "0xFF0284C7",
+      "stages": [
+        {
+          "stageNumber": 1,
+          "stageTitle": "Metropolis, Kota Kecil & Ribuan Keluarga",
+          "words": [
+            {
+              "hanzi": "都市",
+              "pinyin": "dūshì",
+              "indo": "kota metropolitan"
+            },
+            {
+              "hanzi": "城镇",
+              "pinyin": "chéngzhèn",
+              "indo": "kota dan pekan"
+            },
+            {
+              "hanzi": "千家万户",
+              "pinyin": "qiānjiāwànhù",
+              "indo": "ribuan rumah tangga / seluruh warga"
+            }
+          ],
+          "part1Sentences": [
+            {
+              "hanzi": "大 都市 的 生活 节奏 通常 比较 快",
+              "pinyin": "Dà dūshì de shēnghuó jiézòu tōngcháng bǐjiào kuài",
+              "indo": "Ritme hidup kota metropolitan biasanya cukup cepat."
+            },
+            {
+              "hanzi": "近 年 来 城镇 交通 越来越 方便",
+              "pinyin": "Jìn nián lái chéngzhèn jiāotōng yuèláiyuè fāngbiàn",
+              "indo": "Beberapa tahun ini transportasi kota dan pekan makin mudah."
+            }
+          ],
+          "part2Sentences": [
+            {
+              "hanzi": "互联网 已经 走进 了 千家万户",
+              "pinyin": "Hùliánwǎng yǐjīng zǒujìn le qiānjiāwànhù",
+              "indo": "Internet sudah masuk ke ribuan rumah tangga."
+            },
+            {
+              "hanzi": "除夕 夜 千家万户 都 亮 起 了 灯光",
+              "pinyin": "Chúxī yè qiānjiāwànhù dōu liàng qǐ le dēngguāng",
+              "indo": "Malam tahun baru Imlek ribuan rumah menyalakan lampu."
+            }
+          ]
+        },
+        {
+          "stageNumber": 2,
+          "stageTitle": "Jalanan, Padat & Kota Pekan",
+          "words": [
+            {
+              "hanzi": "街头",
+              "pinyin": "jiētóu",
+              "indo": "jalanan / sudut jalan"
+            },
+            {
+              "hanzi": "拥挤",
+              "pinyin": "yōngjǐ",
+              "indo": "padat / berdesakan"
+            },
+            {
+              "hanzi": "镇",
+              "pinyin": "zhèn",
+              "indo": "kota kecil / pekan"
+            }
+          ],
+          "part1Sentences": [
+            {
+              "hanzi": "秋天 的 街头 落满 了 金黄 的 树叶",
+              "pinyin": "Qiūtiān de jiētóu luòmǎn le jīnhuáng de shùyè",
+              "indo": "Jalanan musim gugur dipenuhi daun gugur keemasan."
+            },
+            {
+              "hanzi": "早高峰 时 地铁 车厢 非常 拥挤",
+              "pinyin": "Zǎogāofēng shí dìtiě chēxiāng fēicháng yōngjǐ",
+              "indo": "Saat jam sibuk pagi gerbong MRT sangat padat."
+            }
+          ],
+          "part2Sentences": [
+            {
+              "hanzi": "这个 江南 古 镇 风景 如 画",
+              "pinyin": "Zhège Jiāngnán gǔ zhèn fēngjǐng rú huà",
+              "indo": "Kota tua Jiangnan ini pemandangannya bagai lukisan."
+            },
+            {
+              "hanzi": "节假日 景区 门口 往往 很 拥挤",
+              "pinyin": "Jiéjiàrì jǐngqū ménkǒu wǎngwǎng hěn yōngjǐ",
+              "indo": "Hari libur pintu masuk tempat wisata sering sangat padat."
+            }
+          ]
+        },
+        {
+          "stageNumber": 3,
+          "stageTitle": "Pabrik, Merekrut & Les Tambahan",
+          "words": [
+            {
+              "hanzi": "厂家",
+              "pinyin": "chǎngjiā",
+              "indo": "pabrik / produsen"
+            },
+            {
+              "hanzi": "用人",
+              "pinyin": "yòngrén",
+              "indo": "mempekerjakan / kebutuhan SDM"
+            },
+            {
+              "hanzi": "补课",
+              "pinyin": "bǔkè",
+              "indo": "les tambahan / kelas pengganti"
+            }
+          ],
+          "part1Sentences": [
+            {
+              "hanzi": "这 批 货物 是 直接 从 厂家 发货 的",
+              "pinyin": "Zhè pī huòwù shì zhíjiē cóng chǎngjiā fāhuò de",
+              "indo": "Barang ini dikirim langsung dari pabrik."
+            },
+            {
+              "hanzi": "用人 单位 很 看重 应聘者 的 实践 能力",
+              "pinyin": "Yòngrén dānwèi hěn kànzhòng yìngpìnzhě de shíjiàn nénglì",
+              "indo": "Perusahaan sangat menghargai kemampuan praktik pelamar."
+            }
+          ],
+          "part2Sentences": [
+            {
+              "hanzi": "因为 生病 请假 他 周末 需要 补课",
+              "pinyin": "Yīnwèi shēngbìng qǐngjià tā zhōumò xūyào bǔkè",
+              "indo": "Karena izin sakit dia perlu kelas pengganti di akhir pekan."
+            },
+            {
+              "hanzi": "产品 质量 问题 可以 联系 厂家 售后",
+              "pinyin": "Chǎnpǐn zhìliàng wèntí kěyǐ liánxì chǎngjiā shòuhòu",
+              "indo": "Masalah kualitas produk bisa hubungi layanan purna jual pabrik."
+            }
+          ]
+        },
+        {
+          "stageNumber": 4,
+          "stageTitle": "Dini Hari, Menakjubkan & Kering",
+          "words": [
+            {
+              "hanzi": "凌晨",
+              "pinyin": "língchén",
+              "indo": "dini hari"
+            },
+            {
+              "hanzi": "惊人",
+              "pinyin": "jīngrén",
+              "indo": "menakjubkan / mencengangkan"
+            },
+            {
+              "hanzi": "干燥",
+              "pinyin": "gānzào",
+              "indo": "kering (udara/kulit)"
+            }
+          ],
+          "part1Sentences": [
+            {
+              "hanzi": "他们 凌晨 四 点 就 出发 去 看 日出",
+              "pinyin": "Tāmen língchén sì diǎn jiù chūfā qù kàn rìchū",
+              "indo": "Mereka berangkat pukul empat dini hari untuk melihat matahari terbit."
+            },
+            {
+              "hanzi": "她 的 记忆力 简直 惊人",
+              "pinyin": "Tā de jìyìlì jiǎnzhí jīngrén",
+              "indo": "Daya ingatnya sungguh menakjubkan."
+            }
+          ],
+          "part2Sentences": [
+            {
+              "hanzi": "北方 的 冬天 气候 比较 干燥",
+              "pinyin": "Běifāng de dōngtiān qìhòu bǐjiào gānzào",
+              "indo": "Iklim musim dingin di utara cukup kering."
+            },
+            {
+              "hanzi": "天气 干燥 要 记得 多 喝 水",
+              "pinyin": "Tiānqì gānzào yào jìde duō hē shuǐ",
+              "indo": "Cuaca kering ingatlah banyak minum air."
+            }
+          ]
+        },
+        {
+          "stageNumber": 5,
+          "stageTitle": "Ketinggian, Permukaan Laut & Puncak Gunung",
+          "words": [
+            {
+              "hanzi": "海拔",
+              "pinyin": "hǎibá",
+              "indo": "ketinggian di atas permukaan laut"
+            },
+            {
+              "hanzi": "海面",
+              "pinyin": "hǎimiàn",
+              "indo": "permukaan laut"
+            },
+            {
+              "hanzi": "山顶",
+              "pinyin": "shāndǐng",
+              "indo": "puncak gunung"
+            }
+          ],
+          "part1Sentences": [
+            {
+              "hanzi": "这 座 雪山 的 海拔 超过 五千 米",
+              "pinyin": "Zhè zuò xuěshān de hǎibá chāoguò wǔqiān mǐ",
+              "indo": "Ketinggian gunung salju ini melebihi lima ribu meter."
+            },
+            {
+              "hanzi": "夕阳 照 在 平静 的 海面 上 特别 美",
+              "pinyin": "Xīyáng zhào zài píngjìng de hǎimiàn shàng tèbié měi",
+              "indo": "Matahari terbenam menyinari permukaan laut yang tenang sangat indah."
+            }
+          ],
+          "part2Sentences": [
+            {
+              "hanzi": "我们 爬 了 两 小时 终于 到达 山顶",
+              "pinyin": "Wǒmen pá le liǎng xiǎoshí zhōngyú dàodá shāndǐng",
+              "indo": "Kami mendaki dua jam akhirnya sampai di puncak gunung."
+            },
+            {
+              "hanzi": "站 在 山顶 可以 俯瞰 整 座 城市",
+              "pinyin": "Zhàn zài shāndǐng kěyǐ fǔkàn zhěng zuò chéngshì",
+              "indo": "Berdiri di puncak gunung bisa memandang seluruh kota."
+            }
+          ]
+        },
+        {
+          "stageNumber": 6,
+          "stageTitle": "Menghalangi, Mengubur & Mencetak",
+          "words": [
+            {
+              "hanzi": "阻挡",
+              "pinyin": "zǔdǎng",
+              "indo": "menghalangi / membendung"
+            },
+            {
+              "hanzi": "埋",
+              "pinyin": "mái",
+              "indo": "mengubur / membenamkan"
+            },
+            {
+              "hanzi": "印",
+              "pinyin": "yìn",
+              "indo": "mencetak / cap / bekas"
+            }
+          ],
+          "part1Sentences": [
+            {
+              "hanzi": "大雨 也 无法 阻挡 大家 前进 的 脚步",
+              "pinyin": "Dàyǔ yě wúfǎ zǔdǎng dàjiā qiánjìn de jiǎobù",
+              "indo": "Hujan deras pun tidak bisa menghalangi langkah maju semua orang."
+            },
+            {
+              "hanzi": "小狗 把 骨头 埋 在 了 院子 的 土 里",
+              "pinyin": "Xiǎogǒu bǎ gǔtou mái zài le yuànzi de tǔ lǐ",
+              "indo": "Anak anjing mengubur tulang di tanah halaman."
+            }
+          ],
+          "part2Sentences": [
+            {
+              "hanzi": "这 本 画册 印 得 非常 清晰",
+              "pinyin": "Zhè běn huàcè yìn de fēicháng qīngxī",
+              "indo": "Buku album gambar ini dicetak sangat jelas."
+            },
+            {
+              "hanzi": "雪地 上 留 下 了 一 串 脚 印",
+              "pinyin": "Xuědì shàng liú xià le yí chuàn jiǎo yìn",
+              "indo": "Di atas salju tertinggal sederetan jejak kaki."
+            }
+          ]
+        },
+        {
+          "stageNumber": 7,
+          "stageTitle": "Orang Lain & Korek Api",
+          "words": [
+            {
+              "hanzi": "人家",
+              "pinyin": "rénjia",
+              "indo": "orang lain / keluarga"
+            },
+            {
+              "hanzi": "火柴",
+              "pinyin": "huǒchái",
+              "indo": "korek api"
+            }
+          ],
+          "part1Sentences": [
+            {
+              "hanzi": "别人 帮 了 你 记得 要 谢谢 人家",
+              "pinyin": "Biérén bāng le nǐ jìde yào xièxie rénjia",
+              "indo": "Orang lain sudah membantumu ingatlah berterima kasih padanya."
+            },
+            {
+              "hanzi": "露营 时 我们 带 了 一 盒 防水 火柴",
+              "pinyin": "Lùyíng shí wǒmen dài le yì hé fángshuǐ huǒchái",
+              "indo": "Saat berkemah kami membawa sekotak korek api tahan air."
+            }
+          ],
+          "part2Sentences": [
+            {
+              "hanzi": "不要 随便 拿 人家 的 东西",
+              "pinyin": "Búyào suíbiàn ná rénjia de dōngxi",
+              "indo": "Jangan sembarangan mengambil barang orang lain."
+            },
+            {
+              "hanzi": "他 划 着 一 根 火柴 点亮 了 蜡烛",
+              "pinyin": "Tā huá zháo yì gēn huǒchái diǎnliàng le làzhú",
+              "indo": "Dia menyalakan sebatang korek api untuk menyalakan lilin."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unitNumber": 199,
+      "title": "Etiket Resmi, Diplomasi Sosial & Jamuan Kehormatan",
+      "subtitle": "Tata krama formal, penyambutan tamu, jamuan, dan sopan santun tingkat HSK 6",
+      "bannerTitle": "Etiket & Jamuan",
+      "emoji": "🥂",
+      "colorHex": "0xFF7C3AED",
+      "stages": [
+        {
+          "stageNumber": 1,
+          "stageTitle": "Jamuan, Menyambut & Bergaul",
+          "words": [
+            {
+              "hanzi": "宴会",
+              "pinyin": "yànhuì",
+              "indo": "jamuan makan / pesta resmi"
+            },
+            {
+              "hanzi": "招待",
+              "pinyin": "zhāodài",
+              "indo": "menjamu / melayani tamu"
+            },
+            {
+              "hanzi": "打交道",
+              "pinyin": "dǎjiāodao",
+              "indo": "bergaul / berurusan dengan"
+            }
+          ],
+          "part1Sentences": [
+            {
+              "hanzi": "今晚 的 欢迎 宴会 气氛 非常 融洽",
+              "pinyin": "Jīnwǎn de huānyíng yànhuì qìfēn fēicháng róngqià",
+              "indo": "Suasana jamuan penyambutan malam ini sangat akrab."
+            },
+            {
+              "hanzi": "主人 热情 地 招待 了 远道而来 的 客人",
+              "pinyin": "Zhǔrén rèqíng de zhāodài le yuǎndào’érlái de kèrén",
+              "indo": "Tuan rumah menjamu tamu dari jauh dengan ramah."
+            }
+          ],
+          "part2Sentences": [
+            {
+              "hanzi": "做 销售 每天 都 要 和 不同 的 人 打交道",
+              "pinyin": "Zuò xiāoshòu měitiān dōu yào hé bùtóng de rén dǎjiāodao",
+              "indo": "Bekerja di penjualan setiap hari harus berurusan dengan berbagai orang."
+            },
+            {
+              "hanzi": "谢谢 你们 今天 这么 周到 的 招待",
+              "pinyin": "Xièxie nǐmen jīntiān zhème zhōudào de zhāodài",
+              "indo": "Terima kasih atas jamuan kalian yang sangat perhatian hari ini."
+            }
+          ]
+        },
+        {
+          "stageNumber": 2,
+          "stageTitle": "Aturan, Resmi & Rutin",
+          "words": [
+            {
+              "hanzi": "规矩",
+              "pinyin": "guīju",
+              "indo": "aturan / tata krama"
+            },
+            {
+              "hanzi": "正规",
+              "pinyin": "zhèngguī",
+              "indo": "resmi / standar"
+            },
+            {
+              "hanzi": "常规",
+              "pinyin": "chángguī",
+              "indo": "rutin / konvensional"
+            }
+          ],
+          "part1Sentences": [
+            {
+              "hanzi": "每 个 行业 都 有 自己 的 规矩",
+              "pinyin": "Měi gè hángyè dōu yǒu zìjǐ de guīju",
+              "indo": "Setiap industri memiliki aturannya sendiri."
+            },
+            {
+              "hanzi": "买 药 一定 要 去 正规 的 药店",
+              "pinyin": "Mǎi yào yídìng yào qù zhèngguī de yàodiàn",
+              "indo": "Membeli obat harus ke apotek yang resmi."
+            }
+          ],
+          "part2Sentences": [
+            {
+              "hanzi": "这 只 是 一 次 常规 的 身体 检查",
+              "pinyin": "Zhè zhǐ shì yí cì chángguī de shēntǐ jiǎnchá",
+              "indo": "Ini hanyalah pemeriksaan kesehatan rutin."
+            },
+            {
+              "hanzi": "他 为人 诚实 做事 很 守 规矩",
+              "pinyin": "Tā wéirén chéngshí zuòshì hěn shǒu guīju",
+              "indo": "Dia jujur dan sangat menaati aturan dalam bekerja."
+            }
+          ]
+        },
+        {
+          "stageNumber": 3,
+          "stageTitle": "Perencanaan, Pembagian & Tingkatan",
+          "words": [
+            {
+              "hanzi": "规划",
+              "pinyin": "guīhuà",
+              "indo": "perencanaan / merancang"
+            },
+            {
+              "hanzi": "划分",
+              "pinyin": "huàfēn",
+              "indo": "membagi / mengelompokkan"
+            },
+            {
+              "hanzi": "分级",
+              "pinyin": "fēnjí",
+              "indo": "membagi tingkatan / klasifikasi"
+            }
+          ],
+          "part1Sentences": [
+            {
+              "hanzi": "大学 期间 要 做好 职业 规划",
+              "pinyin": "Dàxué qījiān yào zuòhǎo zhíyè guīhuà",
+              "indo": "Selama kuliah harus membuat perencanaan karier yang baik."
+            },
+            {
+              "hanzi": "我们 把 任务 划分 成 了 三 个 阶段",
+              "pinyin": "Wǒmen bǎ rènwu huàfēn chéng le sān gè jiēduàn",
+              "indo": "Kami membagi tugas menjadi tiga tahap."
+            }
+          ],
+          "part2Sentences": [
+            {
+              "hanzi": "这 套 英文 读物 是 按 难度 分级 的",
+              "pinyin": "Zhè tào Yīngwén dúwù shì àn nándù fēnjí de",
+              "indo": "Seri bacaan bahasa Inggris ini dibagi tingkatannya sesuai kesulitan."
+            },
+            {
+              "hanzi": "城市 规划 要 兼顾 发展 与 环保",
+              "pinyin": "Chéngshì guīhuà yào jiāngù fāzhǎn yǔ huánbǎo",
+              "indo": "Perencanaan kota harus menyeimbangkan pembangunan dan lingkungan."
+            }
+          ]
+        },
+        {
+          "stageNumber": 4,
+          "stageTitle": "Memandang, Melampaui & Konsultan",
+          "words": [
+            {
+              "hanzi": "看待",
+              "pinyin": "kàndài",
+              "indo": "memandang / menyikapi"
+            },
+            {
+              "hanzi": "超越",
+              "pinyin": "chāoyuè",
+              "indo": "melampaui / mengungguli"
+            },
+            {
+              "hanzi": "顾问",
+              "pinyin": "gùwèn",
+              "indo": "konsultan / penasihat"
+            }
+          ],
+          "part1Sentences": [
+            {
+              "hanzi": "我们 应该 理性 地 看待 失败",
+              "pinyin": "Wǒmen yīnggāi lǐxìng de kàndài shībài",
+              "indo": "Kita harus menyikapi kegagalan secara rasional."
+            },
+            {
+              "hanzi": "真正 的 强者 不断 超越 自己",
+              "pinyin": "Zhēnzhèng de qiángzhě búduàn chāoyuè zìjǐ",
+              "indo": "Orang kuat sejati terus melampaui dirinya sendiri."
+            }
+          ],
+          "part2Sentences": [
+            {
+              "hanzi": "公司 聘请 了 一 位 专业 法律 顾问",
+              "pinyin": "Gōngsī pìnqǐng le yí wèi zhuānyè fǎlǜ gùwèn",
+              "indo": "Perusahaan merekrut seorang konsultan hukum profesional."
+            },
+            {
+              "hanzi": "你 怎么 看待 远程 办公 这 种 模式",
+              "pinyin": "Nǐ zěnme kàndài yuǎnchéng bàngōng zhè zhǒng móshì",
+              "indo": "Bagaimana pandanganmu tentang pola kerja jarak jauh?"
+            }
+          ]
+        },
+        {
+          "stageNumber": 5,
+          "stageTitle": "Ukuran, Inci & Poin Persentase",
+          "words": [
+            {
+              "hanzi": "尺寸",
+              "pinyin": "chǐcùn",
+              "indo": "ukuran / dimensi"
+            },
+            {
+              "hanzi": "寸",
+              "pinyin": "cùn",
+              "indo": "cun (satuan panjang ~3,3 cm)"
+            },
+            {
+              "hanzi": "百分点",
+              "pinyin": "bǎifēndiǎn",
+              "indo": "poin persentase"
+            }
+          ],
+          "part1Sentences": [
+            {
+              "hanzi": "买 家具 前 要 先 量 好 房间 尺寸",
+              "pinyin": "Mǎi jiājù qián yào xiān liáng hǎo fángjiān chǐcùn",
+              "indo": "Sebelum membeli perabot harus ukur dimensi ruangan dulu."
+            },
+            {
+              "hanzi": "办理 护照 需要 准备 两 寸 照片",
+              "pinyin": "Bànlǐ hùzhào xūyào zhǔnbèi liǎng cùn zhàopiàn",
+              "indo": "Mengurus paspor perlu menyiapkan foto ukuran dua cun."
+            }
+          ],
+          "part2Sentences": [
+            {
+              "hanzi": "今年 销量 比 去年 增长 了 两 个 百分点",
+              "pinyin": "Jīnnián xiāoliàng bǐ qùnián zēngzhǎng le liǎng gè bǎifēndiǎn",
+              "indo": "Penjualan tahun ini naik dua poin persentase dibanding tahun lalu."
+            },
+            {
+              "hanzi": "这 件 外套 的 尺寸 穿 在 身上 正 合适",
+              "pinyin": "Zhè jiàn wàitào de chǐcùn chuān zài shēnshàng zhèng héshì",
+              "indo": "Ukuran jaket ini pas sekali saat dipakai."
+            }
+          ]
+        },
+        {
+          "stageNumber": 6,
+          "stageTitle": "Bus Penumpang, Kapal Laut & Menunggu",
+          "words": [
+            {
+              "hanzi": "客车",
+              "pinyin": "kèchē",
+              "indo": "bus penumpang"
+            },
+            {
+              "hanzi": "轮船",
+              "pinyin": "lúnchuán",
+              "indo": "kapal laut"
+            },
+            {
+              "hanzi": "待",
+              "pinyin": "dài",
+              "indo": "tinggal sebentar / memperlakukan"
+            }
+          ],
+          "part1Sentences": [
+            {
+              "hanzi": "长途 客车 每 半 小时 发 一 班",
+              "pinyin": "Chángtú kèchē měi bàn xiǎoshí fā yì bān",
+              "indo": "Bus antar kota berangkat setiap setengah jam."
+            },
+            {
+              "hanzi": "我们 打算 坐 轮船 去 对面 的 海岛",
+              "pinyin": "Wǒmen dǎsuàn zuò lúnchuán qù duìmiàn de hǎidǎo",
+              "indo": "Kami berencana naik kapal laut ke pulau di seberang."
+            }
+          ],
+          "part2Sentences": [
+            {
+              "hanzi": "你 在 这儿 待 一会儿 我 马上 回来",
+              "pinyin": "Nǐ zài zhèr dài yíhuìr wǒ mǎshàng huílái",
+              "indo": "Kamu tunggu di sini sebentar, saya segera kembali."
+            },
+            {
+              "hanzi": "他 待 人 真诚 很 受 大家 欢迎",
+              "pinyin": "Tā dài rén zhēnchéng hěn shòu dàjiā huānyíng",
+              "indo": "Dia memperlakukan orang dengan tulus dan sangat disukai."
+            }
+          ]
+        },
+        {
+          "stageNumber": 7,
+          "stageTitle": "Mendeskripsikan & Lembaga / Klub",
+          "words": [
+            {
+              "hanzi": "描写",
+              "pinyin": "miáoxiě",
+              "indo": "menggambarkan / mendeskripsikan"
+            },
+            {
+              "hanzi": "社",
+              "pinyin": "shè",
+              "indo": "lembaga / perkumpulan / klub"
+            }
+          ],
+          "part1Sentences": [
+            {
+              "hanzi": "这 篇 散文 细腻 地 描写 了 故乡 的 秋天",
+              "pinyin": "Zhè piān sǎnwén xìnì de miáoxiě le gùxiāng de qiūtiān",
+              "indo": "Esai ini menggambarkan musim gugur kampung halaman dengan halus."
+            },
+            {
+              "hanzi": "我 在 大学 加入 了 摄影 社",
+              "pinyin": "Wǒ zài dàxué jiārù le shèyǐng shè",
+              "indo": "Di universitas saya bergabung dengan klub fotografi."
+            }
+          ],
+          "part2Sentences": [
+            {
+              "hanzi": "作者 对 人物 心理 的 描写 非常 精彩",
+              "pinyin": "Zuòzhě duì rénwù xīnlǐ de miáoxiě fēicháng jīngcǎi",
+              "indo": "Penggambaran psikologi tokoh oleh penulis sangat memukau."
+            },
+            {
+              "hanzi": "这 家 旅行 社 的 服务 口碑 很 好",
+              "pinyin": "Zhè jiā lǚxíng shè de fúwù kǒubēi hěn hǎo",
+              "indo": "Reputasi layanan agen perjalanan ini sangat baik."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "unitNumber": 200,
+      "title": "Fenomena Sosial, Kesenjangan & Perubahan Gaya Hidup",
+      "subtitle": "Arus tren sosial, kesenjangan, gaya hidup urban, dan dinamika zaman tingkat HSK 6",
+      "bannerTitle": "Tren & Gaya Hidup",
+      "emoji": "🌊",
+      "colorHex": "0xFF0F766E",
+      "stages": [
+        {
+          "stageNumber": 1,
+          "stageTitle": "Tren, Modis & Arus Utama",
+          "words": [
+            {
+              "hanzi": "潮流",
+              "pinyin": "cháoliú",
+              "indo": "tren / arus zaman"
+            },
+            {
+              "hanzi": "时尚",
+              "pinyin": "shíshàng",
+              "indo": "modis / bergaya"
+            },
+            {
+              "hanzi": "主流",
+              "pinyin": "zhǔliú",
+              "indo": "arus utama / mainstream"
+            }
+          ],
+          "part1Sentences": [
+            {
+              "hanzi": "绿色 消费 已经 成为 新 的 生活 潮流",
+              "pinyin": "Lǜsè xiāofèi yǐjīng chéngwéi xīn de shēnghuó cháoliú",
+              "indo": "Konsumsi ramah lingkungan sudah menjadi tren hidup baru."
+            },
+            {
+              "hanzi": "姐姐 穿衣 打扮 一直 很 时尚",
+              "pinyin": "Jiějie chuānyī dǎban yìzhí hěn shíshàng",
+              "indo": "Cara berpakaian kakak perempuan selalu sangat modis."
+            }
+          ],
+          "part2Sentences": [
+            {
+              "hanzi": "移动 支付 已 是 当下 的 主流 方式",
+              "pinyin": "Yídòng zhīfù yǐ shì dāngxià de zhǔliú fāngshì",
+              "indo": "Pembayaran seluler sudah menjadi cara arus utama saat ini."
+            },
+            {
+              "hanzi": "年轻 人 总是 喜欢 追随 时尚 潮流",
+              "pinyin": "Niánqīng rén zǒngshì xǐhuan zhuīsuí shíshàng cháoliú",
+              "indo": "Anak muda selalu suka mengikuti tren mode."
+            }
+          ]
+        },
+        {
+          "stageNumber": 2,
+          "stageTitle": "Masa Kini, Ketinggalan Zaman & Masih Ada",
+          "words": [
+            {
+              "hanzi": "当代",
+              "pinyin": "dāngdài",
+              "indo": "masa kini / kontemporer"
+            },
+            {
+              "hanzi": "过时",
+              "pinyin": "guòshí",
+              "indo": "ketinggalan zaman / usang"
+            },
+            {
+              "hanzi": "现存",
+              "pinyin": "xiàncún",
+              "indo": "yang masih ada saat ini"
+            }
+          ],
+          "part1Sentences": [
+            {
+              "hanzi": "当代 年轻人 更 注重 生活 品质",
+              "pinyin": "Dāngdài niánqīngrén gèng zhùzhòng shēnghuó pǐnzhì",
+              "indo": "Anak muda masa kini lebih memperhatikan kualitas hidup."
+            },
+            {
+              "hanzi": "经典 的 音乐 永远 不会 过时",
+              "pinyin": "Jīngdiǎn de yīnyuè yǒngyuǎn búhuì guòshí",
+              "indo": "Musik klasik tidak akan pernah ketinggalan zaman."
+            }
+          ],
+          "part2Sentences": [
+            {
+              "hanzi": "这 座 寺庙 是 当地 现存 最 古老 的 建筑",
+              "pinyin": "Zhè zuò sìmiào shì dāngdì xiàncún zuì gǔlǎo de jiànzhù",
+              "indo": "Kuil ini adalah bangunan tertua yang masih ada di daerah ini."
+            },
+            {
+              "hanzi": "不断 学习 才 不会 被 时代 过时 淘汰",
+              "pinyin": "Búduàn xuéxí cái búhuì bèi shídài guòshí táotài",
+              "indo": "Terus belajar agar tidak tersingkir karena ketinggalan zaman."
+            }
+          ]
+        },
+        {
+          "stageNumber": 3,
+          "stageTitle": "Perbedaan, Menampilkan & Abstrak",
+          "words": [
+            {
+              "hanzi": "差异",
+              "pinyin": "chāyì",
+              "indo": "perbedaan / disparitas"
+            },
+            {
+              "hanzi": "呈现",
+              "pinyin": "chéngxiàn",
+              "indo": "menampilkan / memperlihatkan"
+            },
+            {
+              "hanzi": "抽象",
+              "pinyin": "chōuxiàng",
+              "indo": "abstrak"
+            }
+          ],
+          "part1Sentences": [
+            {
+              "hanzi": "南北 方 的 饮食 习惯 存在 很 大 差异",
+              "pinyin": "Nánběi fāng de yǐnshí xíguàn cúnzài hěn dà chāyì",
+              "indo": "Kebiasaan makan utara dan selatan memiliki perbedaan besar."
+            },
+            {
+              "hanzi": "春天 的 公园 呈现 出 一 片 生机勃勃",
+              "pinyin": "Chūntiān de gōngyuán chéngxiàn chū yí piàn shēngjībóbó",
+              "indo": "Taman di musim semi menampilkan suasana penuh kehidupan."
+            }
+          ],
+          "part2Sentences": [
+            {
+              "hanzi": "这个 哲学 概念 听 起来 比较 抽象",
+              "pinyin": "Zhège zhéxué gàiniàn tīng qǐlái bǐjiào chōuxiàng",
+              "indo": "Konsep filsafat ini terdengar cukup abstrak."
+            },
+            {
+              "hanzi": "我们 要 尊重 不同 文化 之间 的 差异",
+              "pinyin": "Wǒmen yào zūnzhòng bùtóng wénhuà zhījiān de chāyì",
+              "indo": "Kita harus menghormati perbedaan antarbudaya."
+            }
+          ]
+        },
+        {
+          "stageNumber": 4,
+          "stageTitle": "Aktif, Waktu Nyata & Kecepatan per Jam",
+          "words": [
+            {
+              "hanzi": "活跃",
+              "pinyin": "huóyuè",
+              "indo": "aktif / hidup / semarak"
+            },
+            {
+              "hanzi": "实时",
+              "pinyin": "shíshí",
+              "indo": "waktu nyata (real-time)"
+            },
+            {
+              "hanzi": "时速",
+              "pinyin": "shísù",
+              "indo": "kecepatan per jam"
+            }
+          ],
+          "part1Sentences": [
+            {
+              "hanzi": "她 性格 开朗 总是 很 会 活跃 气氛",
+              "pinyin": "Tā xìnggé kāilǎng zǒngshì hěn huì huóyuè qìfēn",
+              "indo": "Sifatnya ceria dan selalu pandai menghidupkan suasana."
+            },
+            {
+              "hanzi": "导航 软件 可以 实时 显示 路况",
+              "pinyin": "Dǎoháng ruǎnjiàn kěyǐ shíshí xiǎnshì lùkuàng",
+              "indo": "Aplikasi navigasi bisa menampilkan kondisi jalan secara real-time."
+            }
+          ],
+          "part2Sentences": [
+            {
+              "hanzi": "高铁 的 最高 时速 可以 超过 三百 公里",
+              "pinyin": "Gāotiě de zuìgāo shísù kěyǐ chāoguò sānbǎi gōnglǐ",
+              "indo": "Kecepatan maksimum kereta cepat bisa melampaui 300 km per jam."
+            },
+            {
+              "hanzi": "他 在 课堂 上 发言 非常 活跃",
+              "pinyin": "Tā zài kètáng shàng fāyán fēicháng huóyuè",
+              "indo": "Dia sangat aktif berbicara di kelas."
+            }
+          ]
+        },
+        {
+          "stageNumber": 5,
+          "stageTitle": "Sesekali, Sesaat & Kantor Surat Kabar",
+          "words": [
+            {
+              "hanzi": "不时",
+              "pinyin": "bùshí",
+              "indo": "sesekali / dari waktu ke waktu"
+            },
+            {
+              "hanzi": "一时",
+              "pinyin": "yìshí",
+              "indo": "sesaat / sementara waktu"
+            },
+            {
+              "hanzi": "报社",
+              "pinyin": "bàoshè",
+              "indo": "kantor surat kabar"
+            }
+          ],
+          "part1Sentences": [
+            {
+              "hanzi": "他 边 看 书 边 不时 点头 表示 赞同",
+              "pinyin": "Tā biān kàn shū biān bùshí diǎntóu biǎoshì zàntóng",
+              "indo": "Dia membaca buku sambil sesekali mengangguk tanda setuju."
+            },
+            {
+              "hanzi": "别 因为 一时 冲动 做出 后悔 的 决定",
+              "pinyin": "Bié yīnwèi yìshí chōngdòng zuòchū hòuhuǐ de juédìng",
+              "indo": "Jangan membuat keputusan yang disesali karena emosi sesaat."
+            }
+          ],
+          "part2Sentences": [
+            {
+              "hanzi": "姐姐 毕业 后 去 了 一 家 报社 当 记者",
+              "pinyin": "Jiějie bìyè hòu qù le yì jiā bàoshè dāng jìzhě",
+              "indo": "Kakak setelah lulus bekerja di kantor surat kabar sebagai jurnalis."
+            },
+            {
+              "hanzi": "窗外 不时 传来 阵阵 清脆 的 鸟叫声",
+              "pinyin": "Chuāngwài bùshí chuánlái zhènzhèn qīngcuì de niǎojiàoshēng",
+              "indo": "Dari luar jendela sesekali terdengar kicauan burung yang merdu."
+            }
+          ]
+        },
+        {
+          "stageNumber": 6,
+          "stageTitle": "Nakal, Pelit & Pemanas Ruangan",
+          "words": [
+            {
+              "hanzi": "淘气",
+              "pinyin": "táoqì",
+              "indo": "nakal / usil (anak-anak)"
+            },
+            {
+              "hanzi": "小气",
+              "pinyin": "xiǎoqi",
+              "indo": "pelit / kikir"
+            },
+            {
+              "hanzi": "暖气",
+              "pinyin": "nuǎnqì",
+              "indo": "pemanas ruangan"
+            }
+          ],
+          "part1Sentences": [
+            {
+              "hanzi": "这 只 小猫 特别 淘气 总 爱 抓 窗帘",
+              "pinyin": "Zhè zhī xiǎomāo tèbié táoqì zǒng ài zhuā chuānglián",
+              "indo": "Anak kucing ini sangat nakal selalu suka mencakar gorden."
+            },
+            {
+              "hanzi": "他 从来 不 小气 总是 乐于 分享",
+              "pinyin": "Tā cónglái bù xiǎoqi zǒngshì lèyú fēnxiǎng",
+              "indo": "Dia tidak pernah pelit selalu senang berbagi."
+            }
+          ],
+          "part2Sentences": [
+            {
+              "hanzi": "冬天 屋里 开 了 暖气 非常 暖和",
+              "pinyin": "Dōngtiān wūlǐ kāi le nuǎnqì fēicháng nuǎnhuo",
+              "indo": "Musim dingin di dalam rumah dinyalakan pemanas sangat hangat."
+            },
+            {
+              "hanzi": "小时候 我 很 淘气 经常 爬树",
+              "pinyin": "Xiǎoshíhou wǒ hěn táoqì jīngcháng páshù",
+              "indo": "Waktu kecil saya sangat nakal sering memanjat pohon."
+            }
+          ]
+        },
+        {
+          "stageNumber": 7,
+          "stageTitle": "Kursi Roda & Korban Luka",
+          "words": [
+            {
+              "hanzi": "轮椅",
+              "pinyin": "lúnyǐ",
+              "indo": "kursi roda"
+            },
+            {
+              "hanzi": "伤员",
+              "pinyin": "shāngyuán",
+              "indo": "korban luka"
+            }
+          ],
+          "part1Sentences": [
+            {
+              "hanzi": "公园 入口 处 修 了 方便 轮椅 通行 的 坡道",
+              "pinyin": "Gōngyuán rùkǒu chù xiū le fāngbiàn lúnyǐ tōngxíng de pōdào",
+              "indo": "Di pintu masuk taman dibangun jalur landai untuk kursi roda."
+            },
+            {
+              "hanzi": "医护 人员 正在 紧张 地 救治 伤员",
+              "pinyin": "Yīhù rényuán zhèngzài jǐnzhāng de jiùzhì shāngyuán",
+              "indo": "Tenaga medis sedang sibuk merawat korban luka."
+            }
+          ],
+          "part2Sentences": [
+            {
+              "hanzi": "他 每天 推 着 爷爷 坐 轮椅 去 晒太阳",
+              "pinyin": "Tā měitiān tuī zhe yéye zuò lúnyǐ qù shàitàiyáng",
+              "indo": "Dia setiap hari mendorong kakek di kursi roda untuk berjemur."
+            },
+            {
+              "hanzi": "所有 伤员 都 已经 送往 医院 治疗",
+              "pinyin": "Suǒyǒu shāngyuán dōu yǐjīng sòngwǎng yīyuàn zhìliáo",
+              "indo": "Semua korban luka sudah dibawa ke rumah sakit untuk dirawat."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

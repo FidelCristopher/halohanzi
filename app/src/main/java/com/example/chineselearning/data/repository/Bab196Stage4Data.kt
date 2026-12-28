@@ -1,0 +1,275 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.Exercise
+import com.example.chineselearning.data.model.ExerciseType
+import com.example.chineselearning.data.model.MatchPairItem
+import com.example.chineselearning.data.model.PictureOption
+
+val bab196Stage4Part1Exercises = listOf(
+    Exercise(
+        id = "u196_s4_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "培育",
+        targetPinyin = "péiyù",
+        targetTranslation = "membina / menumbuhkan",
+        correctAnswer = "membina / menumbuhkan",
+        audioToSpeak = "培育",
+        pictureOptions = listOf(
+            PictureOption("u196_s4_p1_opt1_1", "membina / menumbuhkan", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u196_s4_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u196_s4_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u196_s4_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+        )
+    ),
+
+    Exercise(
+        id = "u196_s4_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "少儿",
+        targetPinyin = "shào’ér",
+        targetTranslation = "anak-anak dan remaja",
+        correctAnswer = "anak-anak dan remaja",
+        audioToSpeak = "少儿",
+        pictureOptions = listOf(
+            PictureOption("u196_s4_p1_opt2_1", "anak-anak dan remaja", "", R.drawable.art_med_healthy, true),
+            PictureOption("u196_s4_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u196_s4_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u196_s4_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
+
+    Exercise(
+        id = "u196_s4_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u196_s4_p1_m3_1", "培育", "péiyù", "membina / menumbuhkan"),
+            MatchPairItem("u196_s4_p1_m3_2", "少儿", "shào’ér", "anak-anak dan remaja"),
+            MatchPairItem("u196_s4_p1_m3_3", "侄子", "zhízi", "keponakan laki-laki")
+        )
+    ),
+
+    Exercise(
+        id = "u196_s4_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "membina / menumbuhkan",
+        sentenceWithBlank = "培育 (________)",
+        targetHanzi = "培育",
+        targetPinyin = "péiyù",
+        correctAnswer = "peiyu",
+        keyboardKeys = listOf("p", "e", "i", "y", "u", "a", "o", "n", "g", "h", "s", "t"),
+        audioToSpeak = "培育"
+    ),
+
+    Exercise(
+        id = "u196_s4_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "anak-anak dan remaja",
+        sentenceWithBlank = "少儿 (________)",
+        targetHanzi = "少儿",
+        targetPinyin = "shào’ér",
+        correctAnswer = "shaoer",
+        keyboardKeys = listOf("s", "h", "a", "o", "e", "r", "i", "u", "n", "g", "t", "l"),
+        audioToSpeak = "少儿"
+    ),
+
+    Exercise(
+        id = "u196_s4_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "学校 致力 于 培育 优秀 的 人才",
+        targetPinyin = "Xuéxiào zhìlì yú péiyù yōuxiù de réncái",
+        targetTranslation = "Sekolah berkomitmen membina talenta unggul.",
+        correctAnswer = "Sekolah berkomitmen membina talenta unggul.",
+        audioToSpeak = "学校致力于培育优秀的人才",
+        options = listOf(
+            "Sekolah berkomitmen membina talenta unggul.",
+            "Bumi adalah rumah bersama umat manusia.",
+            "Kakek dan nenek menjalani seumur hidup dengan penuh kasih.",
+            "Kita harus bersama menjaga kampung halaman yang indah."
+        )
+    ),
+
+    Exercise(
+        id = "u196_s4_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "图书馆 二楼 设 有 少儿 阅览室",
+        targetPinyin = "Túshūguǎn èrlóu shè yǒu shào’ér yuèlǎnshì",
+        targetTranslation = "Lantai dua perpustakaan menyediakan ruang baca anak-anak.",
+        correctAnswer = "Lantai dua perpustakaan menyediakan ruang baca anak-anak.",
+        illustrationRes = 0,
+        audioToSpeak = "图书馆二楼设有少儿阅览室",
+        options = listOf(
+            "Lantai dua perpustakaan menyediakan ruang baca anak-anak.",
+            "Sabtu saya mau mengajak keponakan ke toko buku anak.",
+            "Menunduk melihat ponsel terlalu lama membuat leher pegal.",
+            "Kemarin terlalu banyak bernyanyi hari ini suara serak."
+        )
+    ),
+
+    Exercise(
+        id = "u196_s4_p1_q8",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Sekolah berkomitmen membina talenta unggul.",
+        targetHanzi = "学校 致力 于 培育 优秀 的 人才",
+        targetPinyin = "Xuéxiào zhìlì yú péiyù yōuxiù de réncái",
+        wordChips = listOf("学校:Xuéxiào", "致力:zhìlì", "于:yú", "培育:péiyù", "优秀:yōuxiù", "的:de", "人才:réncái"),
+        correctAnswer = "学校,致力,于,培育,优秀,的,人才",
+        illustrationRes = 0,
+        audioToSpeak = "学校致力于培育优秀的人才"
+    ),
+
+    Exercise(
+        id = "u196_s4_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Susun kalimat berikut",
+        targetTranslation = "Lantai dua perpustakaan menyediakan ruang baca anak-anak.",
+        targetHanzi = "图书馆 二楼 设 有 少儿 阅览室",
+        targetPinyin = "Túshūguǎn èrlóu shè yǒu shào’ér yuèlǎnshì",
+        wordChips = listOf("图书馆:Túshūguǎn", "二楼:èrlóu", "设:shè", "有:yǒu", "少儿:shào’ér", "阅览室:yuèlǎnshì"),
+        correctAnswer = "图书馆,二楼,设,有,少儿,阅览室",
+        audioToSpeak = "图书馆二楼设有少儿阅览室"
+    )
+)
+
+val bab196Stage4Part2Exercises = listOf(
+    Exercise(
+        id = "u196_s4_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "少儿",
+        targetPinyin = "shào’ér",
+        targetTranslation = "anak-anak dan remaja",
+        correctAnswer = "anak-anak dan remaja",
+        audioToSpeak = "少儿",
+        pictureOptions = listOf(
+            PictureOption("u196_s4_p2_opt1_1", "anak-anak dan remaja", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u196_s4_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u196_s4_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u196_s4_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+        )
+    ),
+
+    Exercise(
+        id = "u196_s4_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "侄子",
+        targetPinyin = "zhízi",
+        targetTranslation = "keponakan laki-laki",
+        correctAnswer = "keponakan laki-laki",
+        audioToSpeak = "侄子",
+        pictureOptions = listOf(
+            PictureOption("u196_s4_p2_opt2_1", "keponakan laki-laki", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u196_s4_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u196_s4_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u196_s4_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+        )
+    ),
+
+    Exercise(
+        id = "u196_s4_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u196_s4_p2_m3_1", "培育", "péiyù", "membina / menumbuhkan"),
+            MatchPairItem("u196_s4_p2_m3_2", "少儿", "shào’ér", "anak-anak dan remaja"),
+            MatchPairItem("u196_s4_p2_m3_3", "侄子", "zhízi", "keponakan laki-laki")
+        )
+    ),
+
+    Exercise(
+        id = "u196_s4_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "anak-anak dan remaja",
+        sentenceWithBlank = "少儿 (________)",
+        targetHanzi = "少儿",
+        targetPinyin = "shào’ér",
+        correctAnswer = "shaoer",
+        keyboardKeys = listOf("s", "h", "a", "o", "e", "r", "i", "u", "n", "g", "t", "l"),
+        audioToSpeak = "少儿"
+    ),
+
+    Exercise(
+        id = "u196_s4_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "keponakan laki-laki",
+        sentenceWithBlank = "侄子 (________)",
+        targetHanzi = "侄子",
+        targetPinyin = "zhízi",
+        correctAnswer = "zhizi",
+        keyboardKeys = listOf("z", "h", "i", "a", "e", "o", "u", "n", "g", "s", "t", "l"),
+        audioToSpeak = "侄子"
+    ),
+
+    Exercise(
+        id = "u196_s4_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "我 的 小 侄子 今年 上 小学 一年级",
+        targetPinyin = "Wǒ de xiǎo zhízi jīnnián shàng xiǎoxué yìniánjí",
+        targetTranslation = "Keponakan laki-laki saya tahun ini masuk kelas satu SD.",
+        correctAnswer = "Keponakan laki-laki saya tahun ini masuk kelas satu SD.",
+        audioToSpeak = "我的小侄子今年上小学一年级",
+        options = listOf(
+            "Keponakan laki-laki saya tahun ini masuk kelas satu SD.",
+            "Kakek dan nenek menjalani seumur hidup dengan penuh kasih.",
+            "Kita harus bersama menjaga kampung halaman yang indah.",
+            "Sekolah berkomitmen membina talenta unggul."
+        )
+    ),
+
+    Exercise(
+        id = "u196_s4_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "周六 我 要 带 侄子 去 少儿 书店",
+        targetPinyin = "Zhōuliù wǒ yào dài zhízi qù shào’ér shūdiàn",
+        targetTranslation = "Sabtu saya mau mengajak keponakan ke toko buku anak.",
+        correctAnswer = "Sabtu saya mau mengajak keponakan ke toko buku anak.",
+        illustrationRes = 0,
+        audioToSpeak = "周六我要带侄子去少儿书店",
+        options = listOf(
+            "Sabtu saya mau mengajak keponakan ke toko buku anak.",
+            "Menunduk melihat ponsel terlalu lama membuat leher pegal.",
+            "Kemarin terlalu banyak bernyanyi hari ini suara serak.",
+            "Ayah setiap pagi selalu mencukur jenggot."
+        )
+    ),
+
+    Exercise(
+        id = "u196_s4_p2_q8",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Keponakan laki-laki saya tahun ini masuk kelas satu SD.",
+        targetHanzi = "我 的 小 侄子 今年 上 小学 一年级",
+        targetPinyin = "Wǒ de xiǎo zhízi jīnnián shàng xiǎoxué yìniánjí",
+        wordChips = listOf("我:Wǒ", "的:de", "小:xiǎo", "侄子:zhízi", "今年:jīnnián", "上:shàng", "小学:xiǎoxué", "一年级:yìniánjí"),
+        correctAnswer = "我,的,小,侄子,今年,上,小学,一年级",
+        illustrationRes = 0,
+        audioToSpeak = "我的小侄子今年上小学一年级"
+    ),
+
+    Exercise(
+        id = "u196_s4_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Susun kalimat berikut",
+        targetTranslation = "Sabtu saya mau mengajak keponakan ke toko buku anak.",
+        targetHanzi = "周六 我 要 带 侄子 去 少儿 书店",
+        targetPinyin = "Zhōuliù wǒ yào dài zhízi qù shào’ér shūdiàn",
+        wordChips = listOf("周六:Zhōuliù", "我:wǒ", "要:yào", "带:dài", "侄子:zhízi", "去:qù", "少儿:shào’ér", "书店:shūdiàn"),
+        correctAnswer = "周六,我,要,带,侄子,去,少儿,书店",
+        audioToSpeak = "周六我要带侄子去少儿书店"
+    )
+)
