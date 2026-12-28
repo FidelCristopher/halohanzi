@@ -35,7 +35,7 @@ val bab45Stage5Part1Exercises = listOf(
         correctAnswer = "menyadari / menemukan",
         audioToSpeak = "发现",
         pictureOptions = listOf(
-            PictureOption("u45_s5_p1_p2_1", "menyadari / menemukan", "", R.drawable.art_body_hair, true),
+            PictureOption("u45_s5_p1_p2_1", "menyadari / menemukan", "", R.drawable.art_action_search, true),
             PictureOption("u45_s5_p1_p2_2", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u45_s5_p1_p2_3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u45_s5_p1_p2_4", "hotel", "", R.drawable.art_tour_hotel, false)
@@ -157,7 +157,7 @@ val bab45Stage5Part2Exercises = listOf(
         correctAnswer = "menyadari / menemukan",
         audioToSpeak = "发现",
         pictureOptions = listOf(
-            PictureOption("u45_s5_p2_p1_1", "menyadari / menemukan", "", R.drawable.art_body_hair, true),
+            PictureOption("u45_s5_p2_p1_1", "menyadari / menemukan", "", R.drawable.art_action_search, true),
             PictureOption("u45_s5_p2_p1_2", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u45_s5_p2_p1_3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u45_s5_p2_p1_4", "hotel", "", R.drawable.art_tour_hotel, false)

@@ -19,7 +19,7 @@ val bab275Stage6Part1Exercises = listOf(
         correctAnswer = "baik... maupun... / boleh juga",
         audioToSpeak = "也好",
         pictureOptions = listOf(
-            PictureOption("u275_s6_p1_p1_1", "baik... maupun... / boleh juga", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u275_s6_p1_p1_1", "baik... maupun... / boleh juga", "", R.drawable.art_eval_check_correct, true),
             PictureOption("u275_s6_p1_p1_2", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u275_s6_p1_p1_3", "hadiah", "", R.drawable.art_etq_gift, false),
             PictureOption("u275_s6_p1_p1_4", "pilot", "", R.drawable.art_person_pilot, false)

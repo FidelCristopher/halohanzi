@@ -35,7 +35,7 @@ val bab236Stage7Part1Exercises = listOf(
         correctAnswer = "satu per satu",
         audioToSpeak = "一一",
         pictureOptions = listOf(
-            PictureOption("u236_s7_p1_p2_1", "satu per satu", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u236_s7_p1_p2_1", "satu per satu", "", R.drawable.art_num_digits, true),
             PictureOption("u236_s7_p1_p2_2", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u236_s7_p1_p2_3", "buku catatan", "", R.drawable.art_edu_notebook, false),
             PictureOption("u236_s7_p1_p2_4", "guru", "", R.drawable.art_person_guru, false)
@@ -173,7 +173,7 @@ val bab236Stage7Part2Exercises = listOf(
         correctAnswer = "satu per satu",
         audioToSpeak = "一一",
         pictureOptions = listOf(
-            PictureOption("u236_s7_p2_p2_1", "satu per satu", "", R.drawable.art_tour_travel, true),
+            PictureOption("u236_s7_p2_p2_1", "satu per satu", "", R.drawable.art_num_digits, true),
             PictureOption("u236_s7_p2_p2_2", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u236_s7_p2_p2_3", "hadiah", "", R.drawable.art_etq_gift, false),
             PictureOption("u236_s7_p2_p2_4", "pilot", "", R.drawable.art_person_pilot, false)

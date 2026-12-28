@@ -19,7 +19,7 @@ val bab236Stage4Part1Exercises = listOf(
         correctAnswer = "meminta / mencari",
         audioToSpeak = "求",
         pictureOptions = listOf(
-            PictureOption("u236_s4_p1_p1_1", "meminta / mencari", "", R.drawable.art_food_noodles, true),
+            PictureOption("u236_s4_p1_p1_1", "meminta / mencari", "", R.drawable.art_action_search, true),
             PictureOption("u236_s4_p1_p1_2", "uang", "", R.drawable.art_yuan_currency, false),
             PictureOption("u236_s4_p1_p1_3", "melukis", "", R.drawable.art_hobby_painting, false),
             PictureOption("u236_s4_p1_p1_4", "kue", "", R.drawable.art_food_cake, false)
@@ -173,7 +173,7 @@ val bab236Stage4Part2Exercises = listOf(
         correctAnswer = "meminta pendapat",
         audioToSpeak = "征求",
         pictureOptions = listOf(
-            PictureOption("u236_s4_p2_p2_1", "meminta pendapat", "", R.drawable.art_gram_podium, true),
+            PictureOption("u236_s4_p2_p2_1", "meminta pendapat", "", R.drawable.art_action_think, true),
             PictureOption("u236_s4_p2_p2_2", "salju", "", R.drawable.art_weather_snow, false),
             PictureOption("u236_s4_p2_p2_3", "teh", "", R.drawable.art_food_tea, false),
             PictureOption("u236_s4_p2_p2_4", "air", "", R.drawable.art_food_water, false)

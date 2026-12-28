@@ -19,7 +19,7 @@ val bab240Stage6Part1Exercises = listOf(
         correctAnswer = "simetris",
         audioToSpeak = "对称",
         pictureOptions = listOf(
-            PictureOption("u240_s6_p1_p1_1", "simetris", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u240_s6_p1_p1_1", "simetris", "", R.drawable.art_eval_check_correct, true),
             PictureOption("u240_s6_p1_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
             PictureOption("u240_s6_p1_p1_3", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u240_s6_p1_p1_4", "buku catatan", "", R.drawable.art_edu_notebook, false)

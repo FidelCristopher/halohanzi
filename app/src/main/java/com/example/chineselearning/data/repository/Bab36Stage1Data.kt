@@ -19,7 +19,7 @@ val bab36Stage1Part1Exercises = listOf(
         correctAnswer = "di sekitar / dekat",
         audioToSpeak = "附近",
         pictureOptions = listOf(
-            PictureOption("u36_s1_p1_p1_1", "di sekitar / dekat", "", R.drawable.art_tour_travel, true),
+            PictureOption("u36_s1_p1_p1_1", "di sekitar / dekat", "", R.drawable.art_gram_pointer_near, true),
             PictureOption("u36_s1_p1_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u36_s1_p1_p1_3", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u36_s1_p1_p1_4", "pensil", "", R.drawable.art_edu_pen_pencil, false)

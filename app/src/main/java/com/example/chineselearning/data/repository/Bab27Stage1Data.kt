@@ -19,7 +19,7 @@ val bab27Stage1Part1Exercises = listOf(
         correctAnswer = "hobi",
         audioToSpeak = "爱好",
         pictureOptions = listOf(
-            PictureOption("u27_s1_p1_p1_1", "hobi", "", R.drawable.art_rel_couple, true),
+            PictureOption("u27_s1_p1_p1_1", "hobi", "", R.drawable.art_emotion_like, true),
             PictureOption("u27_s1_p1_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u27_s1_p1_p1_3", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u27_s1_p1_p1_4", "pensil", "", R.drawable.art_edu_pen_pencil, false)
@@ -157,7 +157,7 @@ val bab27Stage1Part2Exercises = listOf(
         correctAnswer = "hobi",
         audioToSpeak = "爱好",
         pictureOptions = listOf(
-            PictureOption("u27_s1_p2_p1_1", "hobi", "", R.drawable.art_rel_couple, true),
+            PictureOption("u27_s1_p2_p1_1", "hobi", "", R.drawable.art_emotion_like, true),
             PictureOption("u27_s1_p2_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
             PictureOption("u27_s1_p2_p1_3", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u27_s1_p2_p1_4", "buku catatan", "", R.drawable.art_edu_notebook, false)

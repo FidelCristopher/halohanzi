@@ -173,7 +173,7 @@ val bab40Stage6Part2Exercises = listOf(
         correctAnswer = "matematika",
         audioToSpeak = "数学",
         pictureOptions = listOf(
-            PictureOption("u40_s6_p2_p2_1", "matematika", "", R.drawable.art_edu_study, true),
+            PictureOption("u40_s6_p2_p2_1", "matematika", "", R.drawable.art_num_digits, true),
             PictureOption("u40_s6_p2_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
             PictureOption("u40_s6_p2_p2_3", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u40_s6_p2_p2_4", "hadiah", "", R.drawable.art_etq_gift, false)

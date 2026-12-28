@@ -35,7 +35,7 @@ val bab231Stage4Part1Exercises = listOf(
         correctAnswer = "beroperasi",
         audioToSpeak = "运行",
         pictureOptions = listOf(
-            PictureOption("u231_s4_p1_p2_1", "beroperasi", "", R.drawable.art_trans_go, true),
+            PictureOption("u231_s4_p1_p2_1", "beroperasi", "", R.drawable.art_eval_check_correct, true),
             PictureOption("u231_s4_p1_p2_2", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u231_s4_p1_p2_3", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u231_s4_p1_p2_4", "pensil", "", R.drawable.art_edu_pen_pencil, false)
@@ -157,7 +157,7 @@ val bab231Stage4Part2Exercises = listOf(
         correctAnswer = "beroperasi",
         audioToSpeak = "运行",
         pictureOptions = listOf(
-            PictureOption("u231_s4_p2_p1_1", "beroperasi", "", R.drawable.art_trans_go, true),
+            PictureOption("u231_s4_p2_p1_1", "beroperasi", "", R.drawable.art_eval_check_correct, true),
             PictureOption("u231_s4_p2_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u231_s4_p2_p1_3", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u231_s4_p2_p1_4", "pensil", "", R.drawable.art_edu_pen_pencil, false)

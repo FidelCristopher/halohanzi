@@ -173,7 +173,7 @@ val bab240Stage2Part2Exercises = listOf(
         correctAnswer = "merekrut / mencari",
         audioToSpeak = "招",
         pictureOptions = listOf(
-            PictureOption("u240_s2_p2_p2_1", "merekrut / mencari", "", R.drawable.art_shop_mall, true),
+            PictureOption("u240_s2_p2_p2_1", "merekrut / mencari", "", R.drawable.art_action_search, true),
             PictureOption("u240_s2_p2_p2_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u240_s2_p2_p2_3", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u240_s2_p2_p2_4", "buku", "", R.drawable.art_edu_book_chinese, false)

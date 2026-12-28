@@ -35,7 +35,7 @@ val bab274Stage5Part1Exercises = listOf(
         correctAnswer = "generasi penerus",
         audioToSpeak = "后人",
         pictureOptions = listOf(
-            PictureOption("u274_s5_p1_p2_1", "generasi penerus", "", R.drawable.art_person_single, true),
+            PictureOption("u274_s5_p1_p2_1", "generasi penerus", "", R.drawable.art_pos_back, true),
             PictureOption("u274_s5_p1_p2_2", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u274_s5_p1_p2_3", "buku catatan", "", R.drawable.art_edu_notebook, false),
             PictureOption("u274_s5_p1_p2_4", "guru", "", R.drawable.art_person_guru, false)
@@ -157,7 +157,7 @@ val bab274Stage5Part2Exercises = listOf(
         correctAnswer = "generasi penerus",
         audioToSpeak = "后人",
         pictureOptions = listOf(
-            PictureOption("u274_s5_p2_p1_1", "generasi penerus", "", R.drawable.art_person_single, true),
+            PictureOption("u274_s5_p2_p1_1", "generasi penerus", "", R.drawable.art_pos_back, true),
             PictureOption("u274_s5_p2_p1_2", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u274_s5_p2_p1_3", "buku catatan", "", R.drawable.art_edu_notebook, false),
             PictureOption("u274_s5_p2_p1_4", "guru", "", R.drawable.art_person_guru, false)

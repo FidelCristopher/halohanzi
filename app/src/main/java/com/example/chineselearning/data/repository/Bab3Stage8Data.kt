@@ -35,7 +35,7 @@ val bab3Stage8Part1Exercises = listOf(
         correctAnswer = "tahun ini",
         audioToSpeak = "今年",
         pictureOptions = listOf(
-            PictureOption("u3_s8_p1_p2_1", "tahun ini", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u3_s8_p1_p2_1", "tahun ini", "", R.drawable.art_gram_pointer_near, true),
             PictureOption("u3_s8_p1_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
             PictureOption("u3_s8_p1_p2_3", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u3_s8_p1_p2_4", "piala", "", R.drawable.art_eval_trophy, false)
@@ -173,7 +173,7 @@ val bab3Stage8Part2Exercises = listOf(
         correctAnswer = "tahun ini",
         audioToSpeak = "今年",
         pictureOptions = listOf(
-            PictureOption("u3_s8_p2_p2_1", "tahun ini", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u3_s8_p2_p2_1", "tahun ini", "", R.drawable.art_gram_pointer_near, true),
             PictureOption("u3_s8_p2_p2_2", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u3_s8_p2_p2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u3_s8_p2_p2_4", "paspor", "", R.drawable.art_tour_passport, false)

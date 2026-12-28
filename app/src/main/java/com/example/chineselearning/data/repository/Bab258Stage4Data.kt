@@ -35,7 +35,7 @@ val bab258Stage4Part1Exercises = listOf(
         correctAnswer = "indra pendengaran",
         audioToSpeak = "听觉",
         pictureOptions = listOf(
-            PictureOption("u258_s4_p1_p2_1", "indra pendengaran", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u258_s4_p1_p2_1", "indra pendengaran", "", R.drawable.art_action_listen, true),
             PictureOption("u258_s4_p1_p2_2", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u258_s4_p1_p2_3", "hadiah", "", R.drawable.art_etq_gift, false),
             PictureOption("u258_s4_p1_p2_4", "pilot", "", R.drawable.art_person_pilot, false)
@@ -157,7 +157,7 @@ val bab258Stage4Part2Exercises = listOf(
         correctAnswer = "indra pendengaran",
         audioToSpeak = "听觉",
         pictureOptions = listOf(
-            PictureOption("u258_s4_p2_p1_1", "indra pendengaran", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u258_s4_p2_p1_1", "indra pendengaran", "", R.drawable.art_action_listen, true),
             PictureOption("u258_s4_p2_p1_2", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u258_s4_p2_p1_3", "hadiah", "", R.drawable.art_etq_gift, false),
             PictureOption("u258_s4_p2_p1_4", "pilot", "", R.drawable.art_person_pilot, false)

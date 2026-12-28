@@ -35,7 +35,7 @@ val bab50Stage2Part1Exercises = listOf(
         correctAnswer = "akhir-akhir ini",
         audioToSpeak = "最近",
         pictureOptions = listOf(
-            PictureOption("u50_s2_p1_p2_1", "akhir-akhir ini", "", R.drawable.art_two_friends, true),
+            PictureOption("u50_s2_p1_p2_1", "akhir-akhir ini", "", R.drawable.art_gram_pointer_near, true),
             PictureOption("u50_s2_p1_p2_2", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u50_s2_p1_p2_3", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u50_s2_p1_p2_4", "rumah", "", R.drawable.art_fam_home, false)
@@ -157,7 +157,7 @@ val bab50Stage2Part2Exercises = listOf(
         correctAnswer = "akhir-akhir ini",
         audioToSpeak = "最近",
         pictureOptions = listOf(
-            PictureOption("u50_s2_p2_p1_1", "akhir-akhir ini", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u50_s2_p2_p1_1", "akhir-akhir ini", "", R.drawable.art_gram_pointer_near, true),
             PictureOption("u50_s2_p2_p1_2", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u50_s2_p2_p1_3", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u50_s2_p2_p1_4", "rumah", "", R.drawable.art_fam_home, false)

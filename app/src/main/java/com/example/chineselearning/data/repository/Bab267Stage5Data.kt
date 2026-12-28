@@ -35,7 +35,7 @@ val bab267Stage5Part1Exercises = listOf(
         correctAnswer = "nanti / menoleh",
         audioToSpeak = "回头",
         pictureOptions = listOf(
-            PictureOption("u267_s5_p1_p2_1", "nanti / menoleh", "", R.drawable.art_time_clock, true),
+            PictureOption("u267_s5_p1_p2_1", "nanti / menoleh", "", R.drawable.art_pos_back, true),
             PictureOption("u267_s5_p1_p2_2", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u267_s5_p1_p2_3", "piala", "", R.drawable.art_eval_trophy, false),
             PictureOption("u267_s5_p1_p2_4", "polisi", "", R.drawable.art_law_police_station, false)
@@ -157,7 +157,7 @@ val bab267Stage5Part2Exercises = listOf(
         correctAnswer = "nanti / menoleh",
         audioToSpeak = "回头",
         pictureOptions = listOf(
-            PictureOption("u267_s5_p2_p1_1", "nanti / menoleh", "", R.drawable.art_time_clock, true),
+            PictureOption("u267_s5_p2_p1_1", "nanti / menoleh", "", R.drawable.art_pos_back, true),
             PictureOption("u267_s5_p2_p1_2", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u267_s5_p2_p1_3", "piala", "", R.drawable.art_eval_trophy, false),
             PictureOption("u267_s5_p2_p1_4", "polisi", "", R.drawable.art_law_police_station, false)

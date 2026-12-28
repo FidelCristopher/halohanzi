@@ -35,7 +35,7 @@ val bab16Stage5Part1Exercises = listOf(
         correctAnswer = "benar / terhadap",
         audioToSpeak = "对",
         pictureOptions = listOf(
-            PictureOption("u16_s5_p1_p2_1", "benar / terhadap", "", R.drawable.art_edu_study, true),
+            PictureOption("u16_s5_p1_p2_1", "benar / terhadap", "", R.drawable.art_eval_check_correct, true),
             PictureOption("u16_s5_p1_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
             PictureOption("u16_s5_p1_p2_3", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u16_s5_p1_p2_4", "piala", "", R.drawable.art_eval_trophy, false)
@@ -173,7 +173,7 @@ val bab16Stage5Part2Exercises = listOf(
         correctAnswer = "benar / terhadap",
         audioToSpeak = "对",
         pictureOptions = listOf(
-            PictureOption("u16_s5_p2_p2_1", "benar / terhadap", "", R.drawable.art_two_friends, true),
+            PictureOption("u16_s5_p2_p2_1", "benar / terhadap", "", R.drawable.art_eval_check_correct, true),
             PictureOption("u16_s5_p2_p2_2", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u16_s5_p2_p2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u16_s5_p2_p2_4", "paspor", "", R.drawable.art_tour_passport, false)

@@ -173,7 +173,7 @@ val bab251Stage4Part2Exercises = listOf(
         correctAnswer = "saat ini / masa kini",
         audioToSpeak = "当下",
         pictureOptions = listOf(
-            PictureOption("u251_s4_p2_p2_1", "saat ini / masa kini", "", R.drawable.art_time_clock, true),
+            PictureOption("u251_s4_p2_p2_1", "saat ini / masa kini", "", R.drawable.art_gram_pointer_near, true),
             PictureOption("u251_s4_p2_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
             PictureOption("u251_s4_p2_p2_3", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u251_s4_p2_p2_4", "piala", "", R.drawable.art_eval_trophy, false)

@@ -19,7 +19,7 @@ val bab238Stage5Part1Exercises = listOf(
         correctAnswer = "jumlah nominal uang",
         audioToSpeak = "金额",
         pictureOptions = listOf(
-            PictureOption("u238_s5_p1_p1_1", "jumlah nominal uang", "", R.drawable.art_yuan_currency, true),
+            PictureOption("u238_s5_p1_p1_1", "jumlah nominal uang", "", R.drawable.art_num_digits, true),
             PictureOption("u238_s5_p1_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
             PictureOption("u238_s5_p1_p1_3", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u238_s5_p1_p1_4", "piala", "", R.drawable.art_eval_trophy, false)

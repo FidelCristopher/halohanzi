@@ -173,7 +173,7 @@ val bab253Stage6Part2Exercises = listOf(
         correctAnswer = "penggaris / satuan kaki",
         audioToSpeak = "尺",
         pictureOptions = listOf(
-            PictureOption("u253_s6_p2_p2_1", "penggaris / satuan kaki", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u253_s6_p2_p2_1", "penggaris / satuan kaki", "", R.drawable.art_num_digits, true),
             PictureOption("u253_s6_p2_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u253_s6_p2_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
             PictureOption("u253_s6_p2_p2_4", "dokter", "", R.drawable.art_person_dokter, false)

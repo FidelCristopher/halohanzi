@@ -19,7 +19,7 @@ val bab241Stage2Part1Exercises = listOf(
         correctAnswer = "meninjau / survei",
         audioToSpeak = "考察",
         pictureOptions = listOf(
-            PictureOption("u241_s2_p1_p1_1", "meninjau / survei", "", R.drawable.art_edu_exam_test, true),
+            PictureOption("u241_s2_p1_p1_1", "meninjau / survei", "", R.drawable.art_search_magnifier, true),
             PictureOption("u241_s2_p1_p1_2", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u241_s2_p1_p1_3", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u241_s2_p1_p1_4", "rumah", "", R.drawable.art_fam_home, false)

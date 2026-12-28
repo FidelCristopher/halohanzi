@@ -35,10 +35,10 @@ val bab264Stage1Part1Exercises = listOf(
         correctAnswer = "keyakinan teguh",
         audioToSpeak = "信念",
         pictureOptions = listOf(
-            PictureOption("u264_s1_p1_p2_1", "keyakinan teguh", "", R.drawable.art_edu_notebook, true),
-            PictureOption("u264_s1_p1_p2_2", "apotek", "", R.drawable.art_med_pharmacy, false),
-            PictureOption("u264_s1_p1_p2_3", "berlari", "", R.drawable.art_sport_running, false),
-            PictureOption("u264_s1_p1_p2_4", "mi", "", R.drawable.art_food_noodles, false)
+            PictureOption("u264_s1_p1_p2_1", "keyakinan teguh", "", R.drawable.art_action_think, true),
+            PictureOption("u264_s1_p1_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u264_s1_p1_p2_3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u264_s1_p1_p2_4", "piala", "", R.drawable.art_eval_trophy, false)
         )
     ),
     Exercise(
@@ -157,10 +157,10 @@ val bab264Stage1Part2Exercises = listOf(
         correctAnswer = "keyakinan teguh",
         audioToSpeak = "信念",
         pictureOptions = listOf(
-            PictureOption("u264_s1_p2_p1_1", "keyakinan teguh", "", R.drawable.art_edu_notebook, true),
-            PictureOption("u264_s1_p2_p1_2", "apotek", "", R.drawable.art_med_pharmacy, false),
-            PictureOption("u264_s1_p2_p1_3", "berlari", "", R.drawable.art_sport_running, false),
-            PictureOption("u264_s1_p2_p1_4", "mi", "", R.drawable.art_food_noodles, false)
+            PictureOption("u264_s1_p2_p1_1", "keyakinan teguh", "", R.drawable.art_action_think, true),
+            PictureOption("u264_s1_p2_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u264_s1_p2_p1_3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u264_s1_p2_p1_4", "piala", "", R.drawable.art_eval_trophy, false)
         )
     ),
     Exercise(

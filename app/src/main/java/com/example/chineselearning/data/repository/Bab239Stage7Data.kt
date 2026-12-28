@@ -35,7 +35,7 @@ val bab239Stage7Part1Exercises = listOf(
         correctAnswer = "bulan (satelit bumi)",
         audioToSpeak = "月球",
         pictureOptions = listOf(
-            PictureOption("u239_s7_p1_p2_1", "bulan (satelit bumi)", "", R.drawable.art_city_village, true),
+            PictureOption("u239_s7_p1_p2_1", "bulan (satelit bumi)", "", R.drawable.art_space_rocket, true),
             PictureOption("u239_s7_p1_p2_2", "melukis", "", R.drawable.art_hobby_painting, false),
             PictureOption("u239_s7_p1_p2_3", "kue", "", R.drawable.art_food_cake, false),
             PictureOption("u239_s7_p1_p2_4", "kemeja", "", R.drawable.art_cloth_shirt, false)
@@ -173,7 +173,7 @@ val bab239Stage7Part2Exercises = listOf(
         correctAnswer = "bulan (satelit bumi)",
         audioToSpeak = "月球",
         pictureOptions = listOf(
-            PictureOption("u239_s7_p2_p2_1", "bulan (satelit bumi)", "", R.drawable.art_city_village, true),
+            PictureOption("u239_s7_p2_p2_1", "bulan (satelit bumi)", "", R.drawable.art_space_rocket, true),
             PictureOption("u239_s7_p2_p2_2", "angpao", "", R.drawable.art_cul_hongbao, false),
             PictureOption("u239_s7_p2_p2_3", "tomat", "", R.drawable.art_food_tomato, false),
             PictureOption("u239_s7_p2_p2_4", "rok", "", R.drawable.art_cloth_skirt, false)

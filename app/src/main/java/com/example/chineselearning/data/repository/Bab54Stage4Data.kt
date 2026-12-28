@@ -19,7 +19,7 @@ val bab54Stage4Part1Exercises = listOf(
         correctAnswer = "terakhir",
         audioToSpeak = "最后",
         pictureOptions = listOf(
-            PictureOption("u54_s4_p1_p1_1", "terakhir", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u54_s4_p1_p1_1", "terakhir", "", R.drawable.art_pos_back, true),
             PictureOption("u54_s4_p1_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
             PictureOption("u54_s4_p1_p1_3", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u54_s4_p1_p1_4", "piala", "", R.drawable.art_eval_trophy, false)

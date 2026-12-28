@@ -19,7 +19,7 @@ val bab41Stage3Part1Exercises = listOf(
         correctAnswer = "dialog percakapan",
         audioToSpeak = "对话",
         pictureOptions = listOf(
-            PictureOption("u41_s3_p1_p1_1", "dialog percakapan", "", R.drawable.art_body_mouth, true),
+            PictureOption("u41_s3_p1_p1_1", "dialog percakapan", "", R.drawable.art_eval_check_correct, true),
             PictureOption("u41_s3_p1_p1_2", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u41_s3_p1_p1_3", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u41_s3_p1_p1_4", "rumah", "", R.drawable.art_fam_home, false)

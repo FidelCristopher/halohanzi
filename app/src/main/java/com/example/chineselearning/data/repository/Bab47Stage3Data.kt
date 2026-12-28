@@ -173,7 +173,7 @@ val bab47Stage3Part2Exercises = listOf(
         correctAnswer = "tertarik / berminat",
         audioToSpeak = "感兴趣",
         pictureOptions = listOf(
-            PictureOption("u47_s3_p2_p2_1", "tertarik / berminat", "", R.drawable.art_food_noodles, true),
+            PictureOption("u47_s3_p2_p2_1", "tertarik / berminat", "", R.drawable.art_emotion_like, true),
             PictureOption("u47_s3_p2_p2_2", "hujan", "", R.drawable.art_weather_rain, false),
             PictureOption("u47_s3_p2_p2_3", "angpao", "", R.drawable.art_cul_hongbao, false),
             PictureOption("u47_s3_p2_p2_4", "tomat", "", R.drawable.art_food_tomato, false)

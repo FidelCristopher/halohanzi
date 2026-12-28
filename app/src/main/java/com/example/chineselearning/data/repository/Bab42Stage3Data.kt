@@ -35,7 +35,7 @@ val bab42Stage3Part1Exercises = listOf(
         correctAnswer = "setuju",
         audioToSpeak = "同意",
         pictureOptions = listOf(
-            PictureOption("u42_s3_p1_p2_1", "setuju", "", R.drawable.art_rel_handshake, true),
+            PictureOption("u42_s3_p1_p2_1", "setuju", "", R.drawable.art_eval_check_correct, true),
             PictureOption("u42_s3_p1_p2_2", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u42_s3_p1_p2_3", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u42_s3_p1_p2_4", "pensil", "", R.drawable.art_edu_pen_pencil, false)
@@ -157,7 +157,7 @@ val bab42Stage3Part2Exercises = listOf(
         correctAnswer = "setuju",
         audioToSpeak = "同意",
         pictureOptions = listOf(
-            PictureOption("u42_s3_p2_p1_1", "setuju", "", R.drawable.art_rel_handshake, true),
+            PictureOption("u42_s3_p2_p1_1", "setuju", "", R.drawable.art_eval_check_correct, true),
             PictureOption("u42_s3_p2_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u42_s3_p2_p1_3", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u42_s3_p2_p1_4", "pensil", "", R.drawable.art_edu_pen_pencil, false)

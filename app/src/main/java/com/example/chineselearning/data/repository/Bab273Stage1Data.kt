@@ -19,10 +19,10 @@ val bab273Stage1Part1Exercises = listOf(
         correctAnswer = "idiom / peribahasa empat aksara",
         audioToSpeak = "成语",
         pictureOptions = listOf(
-            PictureOption("u273_s1_p1_p1_1", "idiom / peribahasa empat aksara", "", R.drawable.art_edu_book_chinese, true),
-            PictureOption("u273_s1_p1_p1_2", "polisi", "", R.drawable.art_law_police_station, false),
-            PictureOption("u273_s1_p1_p1_3", "berenang", "", R.drawable.art_sport_swim, false),
-            PictureOption("u273_s1_p1_p1_4", "nasi", "", R.drawable.art_food_rice, false)
+            PictureOption("u273_s1_p1_p1_1", "idiom / peribahasa empat aksara", "", R.drawable.art_num_digits, true),
+            PictureOption("u273_s1_p1_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u273_s1_p1_p1_3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u273_s1_p1_p1_4", "hadiah", "", R.drawable.art_etq_gift, false)
         )
     ),
     Exercise(

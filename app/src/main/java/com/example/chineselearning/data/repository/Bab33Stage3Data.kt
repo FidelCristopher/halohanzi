@@ -19,7 +19,7 @@ val bab33Stage3Part1Exercises = listOf(
         correctAnswer = "cocok / pas",
         audioToSpeak = "合适",
         pictureOptions = listOf(
-            PictureOption("u33_s3_p1_p1_1", "cocok / pas", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u33_s3_p1_p1_1", "cocok / pas", "", R.drawable.art_eval_check_correct, true),
             PictureOption("u33_s3_p1_p1_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u33_s3_p1_p1_3", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u33_s3_p1_p1_4", "buku", "", R.drawable.art_edu_book_chinese, false)

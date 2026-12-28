@@ -173,7 +173,7 @@ val bab233Stage1Part2Exercises = listOf(
         correctAnswer = "akurat dan tepat",
         audioToSpeak = "精确",
         pictureOptions = listOf(
-            PictureOption("u233_s1_p2_p2_1", "akurat dan tepat", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u233_s1_p2_p2_1", "akurat dan tepat", "", R.drawable.art_eval_check_correct, true),
             PictureOption("u233_s1_p2_p2_2", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u233_s1_p2_p2_3", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u233_s1_p2_p2_4", "pensil", "", R.drawable.art_edu_pen_pencil, false)

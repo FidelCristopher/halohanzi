@@ -173,7 +173,7 @@ val bab255Stage2Part2Exercises = listOf(
         correctAnswer = "menerbitkan / merilis",
         audioToSpeak = "发行",
         pictureOptions = listOf(
-            PictureOption("u255_s2_p2_p2_1", "menerbitkan / merilis", "", R.drawable.art_body_hair, true),
+            PictureOption("u255_s2_p2_p2_1", "menerbitkan / merilis", "", R.drawable.art_eval_check_correct, true),
             PictureOption("u255_s2_p2_p2_2", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u255_s2_p2_p2_3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u255_s2_p2_p2_4", "hotel", "", R.drawable.art_tour_hotel, false)

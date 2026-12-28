@@ -19,7 +19,7 @@ val bab9Stage6Part1Exercises = listOf(
         correctAnswer = "di sana",
         audioToSpeak = "那儿",
         pictureOptions = listOf(
-            PictureOption("u9_s6_p1_p1_1", "di sana", "", R.drawable.art_two_friends, true),
+            PictureOption("u9_s6_p1_p1_1", "di sana", "", R.drawable.art_gram_pointer_far, true),
             PictureOption("u9_s6_p1_p1_2", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u9_s6_p1_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u9_s6_p1_p1_4", "bandara", "", R.drawable.art_tour_airport, false)
@@ -157,7 +157,7 @@ val bab9Stage6Part2Exercises = listOf(
         correctAnswer = "di sana",
         audioToSpeak = "那儿",
         pictureOptions = listOf(
-            PictureOption("u9_s6_p2_p1_1", "di sana", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u9_s6_p2_p1_1", "di sana", "", R.drawable.art_gram_pointer_far, true),
             PictureOption("u9_s6_p2_p1_2", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u9_s6_p2_p1_3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
             PictureOption("u9_s6_p2_p1_4", "dokter", "", R.drawable.art_person_dokter, false)

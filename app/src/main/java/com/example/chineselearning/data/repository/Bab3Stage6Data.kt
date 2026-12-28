@@ -19,7 +19,7 @@ val bab3Stage6Part1Exercises = listOf(
         correctAnswer = "berapa (jumlah kecil)",
         audioToSpeak = "几",
         pictureOptions = listOf(
-            PictureOption("u3_s6_p1_p1_1", "berapa (jumlah kecil)", "", R.drawable.art_log_question, true),
+            PictureOption("u3_s6_p1_p1_1", "berapa (jumlah kecil)", "", R.drawable.art_num_digits, true),
             PictureOption("u3_s6_p1_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u3_s6_p1_p1_3", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u3_s6_p1_p1_4", "pensil", "", R.drawable.art_edu_pen_pencil, false)
@@ -157,7 +157,7 @@ val bab3Stage6Part2Exercises = listOf(
         correctAnswer = "berapa (jumlah kecil)",
         audioToSpeak = "几",
         pictureOptions = listOf(
-            PictureOption("u3_s6_p2_p1_1", "berapa (jumlah kecil)", "", R.drawable.art_log_question, true),
+            PictureOption("u3_s6_p2_p1_1", "berapa (jumlah kecil)", "", R.drawable.art_num_digits, true),
             PictureOption("u3_s6_p2_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
             PictureOption("u3_s6_p2_p1_3", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u3_s6_p2_p1_4", "buku catatan", "", R.drawable.art_edu_notebook, false)

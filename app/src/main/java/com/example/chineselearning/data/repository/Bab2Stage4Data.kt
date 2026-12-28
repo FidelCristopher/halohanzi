@@ -35,7 +35,7 @@ val bab2Stage4Part1Exercises = listOf(
         correctAnswer = "ini",
         audioToSpeak = "这",
         pictureOptions = listOf(
-            PictureOption("u2_s4_p1_p2_1", "ini", "", R.drawable.art_edu_study, true),
+            PictureOption("u2_s4_p1_p2_1", "ini", "", R.drawable.art_gram_pointer_near, true),
             PictureOption("u2_s4_p1_p2_2", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u2_s4_p1_p2_3", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u2_s4_p1_p2_4", "rumah", "", R.drawable.art_fam_home, false)
@@ -173,7 +173,7 @@ val bab2Stage4Part2Exercises = listOf(
         correctAnswer = "ini",
         audioToSpeak = "这",
         pictureOptions = listOf(
-            PictureOption("u2_s4_p2_p2_1", "ini", "", R.drawable.art_two_friends, true),
+            PictureOption("u2_s4_p2_p2_1", "ini", "", R.drawable.art_gram_pointer_near, true),
             PictureOption("u2_s4_p2_p2_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u2_s4_p2_p2_3", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u2_s4_p2_p2_4", "buku", "", R.drawable.art_edu_book_chinese, false)

@@ -173,7 +173,7 @@ val bab269Stage3Part2Exercises = listOf(
         correctAnswer = "selama waktu itu",
         audioToSpeak = "其间",
         pictureOptions = listOf(
-            PictureOption("u269_s3_p2_p2_1", "selama waktu itu", "", R.drawable.art_time_clock, true),
+            PictureOption("u269_s3_p2_p2_1", "selama waktu itu", "", R.drawable.art_gram_pointer_far, true),
             PictureOption("u269_s3_p2_p2_2", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u269_s3_p2_p2_3", "paspor", "", R.drawable.art_tour_passport, false),
             PictureOption("u269_s3_p2_p2_4", "apotek", "", R.drawable.art_med_pharmacy, false)

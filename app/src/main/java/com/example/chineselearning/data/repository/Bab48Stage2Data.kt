@@ -35,7 +35,7 @@ val bab48Stage2Part1Exercises = listOf(
         correctAnswer = "lucu / menggemaskan",
         audioToSpeak = "可爱",
         pictureOptions = listOf(
-            PictureOption("u48_s2_p1_p2_1", "lucu / menggemaskan", "", R.drawable.art_rel_couple, true),
+            PictureOption("u48_s2_p1_p2_1", "lucu / menggemaskan", "", R.drawable.art_emotion_like, true),
             PictureOption("u48_s2_p1_p2_2", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u48_s2_p1_p2_3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u48_s2_p1_p2_4", "hotel", "", R.drawable.art_tour_hotel, false)
@@ -157,7 +157,7 @@ val bab48Stage2Part2Exercises = listOf(
         correctAnswer = "lucu / menggemaskan",
         audioToSpeak = "可爱",
         pictureOptions = listOf(
-            PictureOption("u48_s2_p2_p1_1", "lucu / menggemaskan", "", R.drawable.art_rel_couple, true),
+            PictureOption("u48_s2_p2_p1_1", "lucu / menggemaskan", "", R.drawable.art_emotion_like, true),
             PictureOption("u48_s2_p2_p1_2", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u48_s2_p2_p1_3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u48_s2_p2_p1_4", "hotel", "", R.drawable.art_tour_hotel, false)

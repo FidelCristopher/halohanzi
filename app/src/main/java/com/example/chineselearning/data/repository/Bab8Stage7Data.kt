@@ -19,7 +19,7 @@ val bab8Stage7Part1Exercises = listOf(
         correctAnswer = "sedikit",
         audioToSpeak = "一点儿",
         pictureOptions = listOf(
-            PictureOption("u8_s7_p1_p1_1", "sedikit", "", R.drawable.art_time_clock, true),
+            PictureOption("u8_s7_p1_p1_1", "sedikit", "", R.drawable.art_num_digits, true),
             PictureOption("u8_s7_p1_p1_2", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u8_s7_p1_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u8_s7_p1_p1_4", "bandara", "", R.drawable.art_tour_airport, false)
@@ -157,7 +157,7 @@ val bab8Stage7Part2Exercises = listOf(
         correctAnswer = "sedikit",
         audioToSpeak = "一点儿",
         pictureOptions = listOf(
-            PictureOption("u8_s7_p2_p1_1", "sedikit", "", R.drawable.art_time_clock, true),
+            PictureOption("u8_s7_p2_p1_1", "sedikit", "", R.drawable.art_num_digits, true),
             PictureOption("u8_s7_p2_p1_2", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u8_s7_p2_p1_3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
             PictureOption("u8_s7_p2_p1_4", "dokter", "", R.drawable.art_person_dokter, false)

@@ -173,7 +173,7 @@ val bab236Stage5Part2Exercises = listOf(
         correctAnswer = "petunjuk / instruksi",
         audioToSpeak = "指示",
         pictureOptions = listOf(
-            PictureOption("u236_s5_p2_p2_1", "petunjuk / instruksi", "", R.drawable.art_two_friends, true),
+            PictureOption("u236_s5_p2_p2_1", "petunjuk / instruksi", "", R.drawable.art_search_magnifier, true),
             PictureOption("u236_s5_p2_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u236_s5_p2_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
             PictureOption("u236_s5_p2_p2_4", "dokter", "", R.drawable.art_person_dokter, false)

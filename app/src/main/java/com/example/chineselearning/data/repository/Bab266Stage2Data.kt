@@ -35,7 +35,7 @@ val bab266Stage2Part1Exercises = listOf(
         correctAnswer = "petunjuk / notifikasi",
         audioToSpeak = "提示",
         pictureOptions = listOf(
-            PictureOption("u266_s2_p1_p2_1", "petunjuk / notifikasi", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u266_s2_p1_p2_1", "petunjuk / notifikasi", "", R.drawable.art_search_magnifier, true),
             PictureOption("u266_s2_p1_p2_2", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u266_s2_p1_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u266_s2_p1_p2_4", "bandara", "", R.drawable.art_tour_airport, false)
@@ -157,7 +157,7 @@ val bab266Stage2Part2Exercises = listOf(
         correctAnswer = "petunjuk / notifikasi",
         audioToSpeak = "提示",
         pictureOptions = listOf(
-            PictureOption("u266_s2_p2_p1_1", "petunjuk / notifikasi", "", R.drawable.art_edu_study, true),
+            PictureOption("u266_s2_p2_p1_1", "petunjuk / notifikasi", "", R.drawable.art_search_magnifier, true),
             PictureOption("u266_s2_p2_p1_2", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u266_s2_p2_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u266_s2_p2_p1_4", "bandara", "", R.drawable.art_tour_airport, false)

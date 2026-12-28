@@ -19,7 +19,7 @@ val bab268Stage2Part1Exercises = listOf(
         correctAnswer = "penuh / seratus persen",
         audioToSpeak = "十足",
         pictureOptions = listOf(
-            PictureOption("u268_s2_p1_p1_1", "penuh / seratus persen", "", R.drawable.art_two_friends, true),
+            PictureOption("u268_s2_p1_p1_1", "penuh / seratus persen", "", R.drawable.art_num_digits, true),
             PictureOption("u268_s2_p1_p1_2", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u268_s2_p1_p1_3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
             PictureOption("u268_s2_p1_p1_4", "dokter", "", R.drawable.art_person_dokter, false)

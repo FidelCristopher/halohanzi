@@ -19,7 +19,7 @@ val bab54Stage3Part1Exercises = listOf(
         correctAnswer = "hampir / nyaris",
         audioToSpeak = "几乎",
         pictureOptions = listOf(
-            PictureOption("u54_s3_p1_p1_1", "hampir / nyaris", "", R.drawable.art_tour_travel, true),
+            PictureOption("u54_s3_p1_p1_1", "hampir / nyaris", "", R.drawable.art_num_digits, true),
             PictureOption("u54_s3_p1_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
             PictureOption("u54_s3_p1_p1_3", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u54_s3_p1_p1_4", "hadiah", "", R.drawable.art_etq_gift, false)
@@ -35,7 +35,7 @@ val bab54Stage3Part1Exercises = listOf(
         correctAnswer = "pasti / tentu",
         audioToSpeak = "一定",
         pictureOptions = listOf(
-            PictureOption("u54_s3_p1_p2_1", "pasti / tentu", "", R.drawable.art_two_friends, true),
+            PictureOption("u54_s3_p1_p2_1", "pasti / tentu", "", R.drawable.art_num_digits, true),
             PictureOption("u54_s3_p1_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
             PictureOption("u54_s3_p1_p2_3", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u54_s3_p1_p2_4", "piala", "", R.drawable.art_eval_trophy, false)
@@ -157,7 +157,7 @@ val bab54Stage3Part2Exercises = listOf(
         correctAnswer = "pasti / tentu",
         audioToSpeak = "一定",
         pictureOptions = listOf(
-            PictureOption("u54_s3_p2_p1_1", "pasti / tentu", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u54_s3_p2_p1_1", "pasti / tentu", "", R.drawable.art_num_digits, true),
             PictureOption("u54_s3_p2_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
             PictureOption("u54_s3_p2_p1_3", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u54_s3_p2_p1_4", "piala", "", R.drawable.art_eval_trophy, false)
@@ -173,7 +173,7 @@ val bab54Stage3Part2Exercises = listOf(
         correctAnswer = "sebaiknya",
         audioToSpeak = "最好",
         pictureOptions = listOf(
-            PictureOption("u54_s3_p2_p2_1", "sebaiknya", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u54_s3_p2_p2_1", "sebaiknya", "", R.drawable.art_eval_check_correct, true),
             PictureOption("u54_s3_p2_p2_2", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u54_s3_p2_p2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u54_s3_p2_p2_4", "paspor", "", R.drawable.art_tour_passport, false)

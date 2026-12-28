@@ -35,10 +35,10 @@ val bab51Stage5Part1Exercises = listOf(
         correctAnswer = "mengingat / mencatat",
         audioToSpeak = "记",
         pictureOptions = listOf(
-            PictureOption("u51_s5_p1_p2_1", "mengingat / mencatat", "", R.drawable.art_edu_notebook, true),
-            PictureOption("u51_s5_p1_p2_2", "pilot", "", R.drawable.art_person_pilot, false),
-            PictureOption("u51_s5_p1_p2_3", "sepak bola", "", R.drawable.art_sport_soccer, false),
-            PictureOption("u51_s5_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u51_s5_p1_p2_1", "mengingat / mencatat", "", R.drawable.art_action_think, true),
+            PictureOption("u51_s5_p1_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u51_s5_p1_p2_3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u51_s5_p1_p2_4", "hadiah", "", R.drawable.art_etq_gift, false)
         )
     ),
     Exercise(
@@ -157,10 +157,10 @@ val bab51Stage5Part2Exercises = listOf(
         correctAnswer = "mengingat / mencatat",
         audioToSpeak = "记",
         pictureOptions = listOf(
-            PictureOption("u51_s5_p2_p1_1", "mengingat / mencatat", "", R.drawable.art_edu_notebook, true),
-            PictureOption("u51_s5_p2_p1_2", "pilot", "", R.drawable.art_person_pilot, false),
-            PictureOption("u51_s5_p2_p1_3", "sepak bola", "", R.drawable.art_sport_soccer, false),
-            PictureOption("u51_s5_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u51_s5_p2_p1_1", "mengingat / mencatat", "", R.drawable.art_action_think, true),
+            PictureOption("u51_s5_p2_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u51_s5_p2_p1_3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u51_s5_p2_p1_4", "hadiah", "", R.drawable.art_etq_gift, false)
         )
     ),
     Exercise(

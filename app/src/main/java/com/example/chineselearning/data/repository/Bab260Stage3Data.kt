@@ -35,7 +35,7 @@ val bab260Stage3Part1Exercises = listOf(
         correctAnswer = "jejak / bekas",
         audioToSpeak = "痕迹",
         pictureOptions = listOf(
-            PictureOption("u260_s3_p1_p2_1", "jejak / bekas", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u260_s3_p1_p2_1", "jejak / bekas", "", R.drawable.art_search_magnifier, true),
             PictureOption("u260_s3_p1_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
             PictureOption("u260_s3_p1_p2_3", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u260_s3_p1_p2_4", "buku catatan", "", R.drawable.art_edu_notebook, false)
@@ -157,7 +157,7 @@ val bab260Stage3Part2Exercises = listOf(
         correctAnswer = "jejak / bekas",
         audioToSpeak = "痕迹",
         pictureOptions = listOf(
-            PictureOption("u260_s3_p2_p1_1", "jejak / bekas", "", R.drawable.art_edu_study, true),
+            PictureOption("u260_s3_p2_p1_1", "jejak / bekas", "", R.drawable.art_search_magnifier, true),
             PictureOption("u260_s3_p2_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
             PictureOption("u260_s3_p2_p1_3", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u260_s3_p2_p1_4", "buku catatan", "", R.drawable.art_edu_notebook, false)

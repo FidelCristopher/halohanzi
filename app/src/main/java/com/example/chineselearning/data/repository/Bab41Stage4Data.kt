@@ -19,7 +19,7 @@ val bab41Stage4Part1Exercises = listOf(
         correctAnswer = "kabarnya / mendengar",
         audioToSpeak = "听说",
         pictureOptions = listOf(
-            PictureOption("u41_s4_p1_p1_1", "kabarnya / mendengar", "", R.drawable.art_body_mouth, true),
+            PictureOption("u41_s4_p1_p1_1", "kabarnya / mendengar", "", R.drawable.art_action_listen, true),
             PictureOption("u41_s4_p1_p1_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u41_s4_p1_p1_3", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u41_s4_p1_p1_4", "buku", "", R.drawable.art_edu_book_chinese, false)

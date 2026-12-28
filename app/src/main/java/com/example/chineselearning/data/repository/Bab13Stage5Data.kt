@@ -173,7 +173,7 @@ val bab13Stage5Part2Exercises = listOf(
         correctAnswer = "sungguh / benar-benar",
         audioToSpeak = "真",
         pictureOptions = listOf(
-            PictureOption("u13_s5_p2_p2_1", "sungguh / benar-benar", "", R.drawable.art_tour_travel, true),
+            PictureOption("u13_s5_p2_p2_1", "sungguh / benar-benar", "", R.drawable.art_eval_check_correct, true),
             PictureOption("u13_s5_p2_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
             PictureOption("u13_s5_p2_p2_3", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u13_s5_p2_p2_4", "buku catatan", "", R.drawable.art_edu_notebook, false)

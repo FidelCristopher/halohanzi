@@ -19,7 +19,7 @@ val bab3Stage1Part1Exercises = listOf(
         correctAnswer = "satu",
         audioToSpeak = "一",
         pictureOptions = listOf(
-            PictureOption("u3_s1_p1_p1_1", "satu", "", R.drawable.art_edu_study, true),
+            PictureOption("u3_s1_p1_p1_1", "satu", "", R.drawable.art_num_digits, true),
             PictureOption("u3_s1_p1_p1_2", "cangkir", "", R.drawable.art_food_cup, false),
             PictureOption("u3_s1_p1_p1_3", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
             PictureOption("u3_s1_p1_p1_4", "burung", "", R.drawable.art_nature_bird, false)
@@ -35,7 +35,7 @@ val bab3Stage1Part1Exercises = listOf(
         correctAnswer = "dua",
         audioToSpeak = "二",
         pictureOptions = listOf(
-            PictureOption("u3_s1_p1_p2_1", "dua", "", R.drawable.art_tour_travel, true),
+            PictureOption("u3_s1_p1_p2_1", "dua", "", R.drawable.art_num_digits, true),
             PictureOption("u3_s1_p1_p2_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u3_s1_p1_p2_3", "kamera", "", R.drawable.art_digi_camera, false),
             PictureOption("u3_s1_p1_p2_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -157,7 +157,7 @@ val bab3Stage1Part2Exercises = listOf(
         correctAnswer = "satu",
         audioToSpeak = "一",
         pictureOptions = listOf(
-            PictureOption("u3_s1_p2_p1_1", "satu", "", R.drawable.art_two_friends, true),
+            PictureOption("u3_s1_p2_p1_1", "satu", "", R.drawable.art_num_digits, true),
             PictureOption("u3_s1_p2_p1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u3_s1_p2_p1_3", "kamera", "", R.drawable.art_digi_camera, false),
             PictureOption("u3_s1_p2_p1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -173,7 +173,7 @@ val bab3Stage1Part2Exercises = listOf(
         correctAnswer = "dua",
         audioToSpeak = "二",
         pictureOptions = listOf(
-            PictureOption("u3_s1_p2_p2_1", "dua", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u3_s1_p2_p2_1", "dua", "", R.drawable.art_num_digits, true),
             PictureOption("u3_s1_p2_p2_2", "mantel", "", R.drawable.art_cloth_coat, false),
             PictureOption("u3_s1_p2_p2_3", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u3_s1_p2_p2_4", "meja", "", R.drawable.art_fam_table, false)

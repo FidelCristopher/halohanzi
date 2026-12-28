@@ -19,7 +19,7 @@ val bab29Stage3Part1Exercises = listOf(
         correctAnswer = "tetapi",
         audioToSpeak = "但是",
         pictureOptions = listOf(
-            PictureOption("u29_s3_p1_p1_1", "tetapi", "", R.drawable.art_tour_travel, true),
+            PictureOption("u29_s3_p1_p1_1", "tetapi", "", R.drawable.art_eval_check_correct, true),
             PictureOption("u29_s3_p1_p1_2", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u29_s3_p1_p1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u29_s3_p1_p1_4", "paspor", "", R.drawable.art_tour_passport, false)

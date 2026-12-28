@@ -173,7 +173,7 @@ val bab265Stage3Part2Exercises = listOf(
         correctAnswer = "kelas satu / terbaik",
         audioToSpeak = "一流",
         pictureOptions = listOf(
-            PictureOption("u265_s3_p2_p2_1", "kelas satu / terbaik", "", R.drawable.art_edu_classroom, true),
+            PictureOption("u265_s3_p2_p2_1", "kelas satu / terbaik", "", R.drawable.art_num_digits, true),
             PictureOption("u265_s3_p2_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u265_s3_p2_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
             PictureOption("u265_s3_p2_p2_4", "dokter", "", R.drawable.art_person_dokter, false)

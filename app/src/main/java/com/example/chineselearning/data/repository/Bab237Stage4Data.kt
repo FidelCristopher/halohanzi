@@ -173,7 +173,7 @@ val bab237Stage4Part2Exercises = listOf(
         correctAnswer = "setelah kejadian",
         audioToSpeak = "事后",
         pictureOptions = listOf(
-            PictureOption("u237_s4_p2_p2_1", "setelah kejadian", "", R.drawable.art_two_friends, true),
+            PictureOption("u237_s4_p2_p2_1", "setelah kejadian", "", R.drawable.art_pos_back, true),
             PictureOption("u237_s4_p2_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u237_s4_p2_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
             PictureOption("u237_s4_p2_p2_4", "dokter", "", R.drawable.art_person_dokter, false)

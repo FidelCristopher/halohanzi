@@ -35,7 +35,7 @@ val bab49Stage3Part1Exercises = listOf(
         correctAnswer = "empat musim",
         audioToSpeak = "四季",
         pictureOptions = listOf(
-            PictureOption("u49_s3_p1_p2_1", "empat musim", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u49_s3_p1_p2_1", "empat musim", "", R.drawable.art_num_digits, true),
             PictureOption("u49_s3_p1_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u49_s3_p1_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
             PictureOption("u49_s3_p1_p2_4", "dokter", "", R.drawable.art_person_dokter, false)
@@ -157,7 +157,7 @@ val bab49Stage3Part2Exercises = listOf(
         correctAnswer = "empat musim",
         audioToSpeak = "四季",
         pictureOptions = listOf(
-            PictureOption("u49_s3_p2_p1_1", "empat musim", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u49_s3_p2_p1_1", "empat musim", "", R.drawable.art_num_digits, true),
             PictureOption("u49_s3_p2_p1_2", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u49_s3_p2_p1_3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
             PictureOption("u49_s3_p2_p1_4", "dokter", "", R.drawable.art_person_dokter, false)

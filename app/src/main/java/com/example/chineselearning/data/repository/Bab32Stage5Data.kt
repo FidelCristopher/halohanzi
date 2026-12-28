@@ -19,7 +19,7 @@ val bab32Stage5Part1Exercises = listOf(
         correctAnswer = "suara",
         audioToSpeak = "声音",
         pictureOptions = listOf(
-            PictureOption("u32_s5_p1_p1_1", "suara", "", R.drawable.art_body_mouth, true),
+            PictureOption("u32_s5_p1_p1_1", "suara", "", R.drawable.art_action_listen, true),
             PictureOption("u32_s5_p1_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u32_s5_p1_p1_3", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u32_s5_p1_p1_4", "pensil", "", R.drawable.art_edu_pen_pencil, false)

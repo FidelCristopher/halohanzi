@@ -35,7 +35,7 @@ val bab28Stage7Part1Exercises = listOf(
         correctAnswer = "sedang / tepat",
         audioToSpeak = "正",
         pictureOptions = listOf(
-            PictureOption("u28_s7_p1_p2_1", "sedang / tepat", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u28_s7_p1_p2_1", "sedang / tepat", "", R.drawable.art_eval_check_correct, true),
             PictureOption("u28_s7_p1_p2_2", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u28_s7_p1_p2_3", "buku catatan", "", R.drawable.art_edu_notebook, false),
             PictureOption("u28_s7_p1_p2_4", "guru", "", R.drawable.art_person_guru, false)
@@ -173,7 +173,7 @@ val bab28Stage7Part2Exercises = listOf(
         correctAnswer = "sedang / tepat",
         audioToSpeak = "正",
         pictureOptions = listOf(
-            PictureOption("u28_s7_p2_p2_1", "sedang / tepat", "", R.drawable.art_edu_study, true),
+            PictureOption("u28_s7_p2_p2_1", "sedang / tepat", "", R.drawable.art_eval_check_correct, true),
             PictureOption("u28_s7_p2_p2_2", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u28_s7_p2_p2_3", "hadiah", "", R.drawable.art_etq_gift, false),
             PictureOption("u28_s7_p2_p2_4", "pilot", "", R.drawable.art_person_pilot, false)

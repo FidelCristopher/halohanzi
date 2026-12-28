@@ -35,7 +35,7 @@ val bab272Stage5Part1Exercises = listOf(
         correctAnswer = "menyalakan mesin / menggerakkan",
         audioToSpeak = "发动",
         pictureOptions = listOf(
-            PictureOption("u272_s5_p1_p2_1", "menyalakan mesin / menggerakkan", "", R.drawable.art_city_construction, true),
+            PictureOption("u272_s5_p1_p2_1", "menyalakan mesin / menggerakkan", "", R.drawable.art_tech_ai_robot, true),
             PictureOption("u272_s5_p1_p2_2", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u272_s5_p1_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u272_s5_p1_p2_4", "bandara", "", R.drawable.art_tour_airport, false)
@@ -157,7 +157,7 @@ val bab272Stage5Part2Exercises = listOf(
         correctAnswer = "menyalakan mesin / menggerakkan",
         audioToSpeak = "发动",
         pictureOptions = listOf(
-            PictureOption("u272_s5_p2_p1_1", "menyalakan mesin / menggerakkan", "", R.drawable.art_city_construction, true),
+            PictureOption("u272_s5_p2_p1_1", "menyalakan mesin / menggerakkan", "", R.drawable.art_tech_ai_robot, true),
             PictureOption("u272_s5_p2_p1_2", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u272_s5_p2_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u272_s5_p2_p1_4", "bandara", "", R.drawable.art_tour_airport, false)

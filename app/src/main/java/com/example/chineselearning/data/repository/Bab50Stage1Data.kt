@@ -35,7 +35,7 @@ val bab50Stage1Part1Exercises = listOf(
         correctAnswer = "setelah / kelak",
         audioToSpeak = "以后",
         pictureOptions = listOf(
-            PictureOption("u50_s1_p1_p2_1", "setelah / kelak", "", R.drawable.art_gram_future, true),
+            PictureOption("u50_s1_p1_p2_1", "setelah / kelak", "", R.drawable.art_pos_back, true),
             PictureOption("u50_s1_p1_p2_2", "mantel", "", R.drawable.art_cloth_coat, false),
             PictureOption("u50_s1_p1_p2_3", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u50_s1_p1_p2_4", "meja", "", R.drawable.art_fam_table, false)
@@ -157,7 +157,7 @@ val bab50Stage1Part2Exercises = listOf(
         correctAnswer = "setelah / kelak",
         audioToSpeak = "以后",
         pictureOptions = listOf(
-            PictureOption("u50_s1_p2_p1_1", "setelah / kelak", "", R.drawable.art_gram_future, true),
+            PictureOption("u50_s1_p2_p1_1", "setelah / kelak", "", R.drawable.art_pos_back, true),
             PictureOption("u50_s1_p2_p1_2", "mantel", "", R.drawable.art_cloth_coat, false),
             PictureOption("u50_s1_p2_p1_3", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u50_s1_p2_p1_4", "meja", "", R.drawable.art_fam_table, false)
@@ -173,7 +173,7 @@ val bab50Stage1Part2Exercises = listOf(
         correctAnswer = "kemudian / belakangan",
         audioToSpeak = "后来",
         pictureOptions = listOf(
-            PictureOption("u50_s1_p2_p2_1", "kemudian / belakangan", "", R.drawable.art_trans_go, true),
+            PictureOption("u50_s1_p2_p2_1", "kemudian / belakangan", "", R.drawable.art_pos_back, true),
             PictureOption("u50_s1_p2_p2_2", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u50_s1_p2_p2_3", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u50_s1_p2_p2_4", "rumah", "", R.drawable.art_fam_home, false)

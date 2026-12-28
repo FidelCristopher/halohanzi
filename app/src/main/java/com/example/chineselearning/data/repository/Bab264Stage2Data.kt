@@ -35,7 +35,7 @@ val bab264Stage2Part1Exercises = listOf(
         correctAnswer = "menurut legenda turun-temurun",
         audioToSpeak = "相传",
         pictureOptions = listOf(
-            PictureOption("u264_s2_p1_p2_1", "menurut legenda turun-temurun", "", R.drawable.art_food_restaurant, true),
+            PictureOption("u264_s2_p1_p2_1", "menurut legenda turun-temurun", "", R.drawable.art_action_search, true),
             PictureOption("u264_s2_p1_p2_2", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u264_s2_p1_p2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u264_s2_p1_p2_4", "paspor", "", R.drawable.art_tour_passport, false)
@@ -157,7 +157,7 @@ val bab264Stage2Part2Exercises = listOf(
         correctAnswer = "menurut legenda turun-temurun",
         audioToSpeak = "相传",
         pictureOptions = listOf(
-            PictureOption("u264_s2_p2_p1_1", "menurut legenda turun-temurun", "", R.drawable.art_food_restaurant, true),
+            PictureOption("u264_s2_p2_p1_1", "menurut legenda turun-temurun", "", R.drawable.art_action_search, true),
             PictureOption("u264_s2_p2_p1_2", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u264_s2_p2_p1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u264_s2_p2_p1_4", "paspor", "", R.drawable.art_tour_passport, false)

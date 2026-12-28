@@ -35,7 +35,7 @@ val bab268Stage6Part1Exercises = listOf(
         correctAnswer = "pikiran / otak",
         audioToSpeak = "头脑",
         pictureOptions = listOf(
-            PictureOption("u268_s6_p1_p2_1", "pikiran / otak", "", R.drawable.art_tour_travel, true),
+            PictureOption("u268_s6_p1_p2_1", "pikiran / otak", "", R.drawable.art_action_think, true),
             PictureOption("u268_s6_p1_p2_2", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u268_s6_p1_p2_3", "hotel", "", R.drawable.art_tour_hotel, false),
             PictureOption("u268_s6_p1_p2_4", "uang", "", R.drawable.art_yuan_currency, false)
@@ -157,7 +157,7 @@ val bab268Stage6Part2Exercises = listOf(
         correctAnswer = "pikiran / otak",
         audioToSpeak = "头脑",
         pictureOptions = listOf(
-            PictureOption("u268_s6_p2_p1_1", "pikiran / otak", "", R.drawable.art_two_friends, true),
+            PictureOption("u268_s6_p2_p1_1", "pikiran / otak", "", R.drawable.art_action_think, true),
             PictureOption("u268_s6_p2_p1_2", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u268_s6_p2_p1_3", "hotel", "", R.drawable.art_tour_hotel, false),
             PictureOption("u268_s6_p2_p1_4", "uang", "", R.drawable.art_yuan_currency, false)

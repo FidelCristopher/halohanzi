@@ -35,7 +35,7 @@ val bab264Stage5Part1Exercises = listOf(
         correctAnswer = "jejak kaki",
         audioToSpeak = "脚印",
         pictureOptions = listOf(
-            PictureOption("u264_s5_p1_p2_1", "jejak kaki", "", R.drawable.art_tour_travel, true),
+            PictureOption("u264_s5_p1_p2_1", "jejak kaki", "", R.drawable.art_search_magnifier, true),
             PictureOption("u264_s5_p1_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u264_s5_p1_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
             PictureOption("u264_s5_p1_p2_4", "dokter", "", R.drawable.art_person_dokter, false)
@@ -157,7 +157,7 @@ val bab264Stage5Part2Exercises = listOf(
         correctAnswer = "jejak kaki",
         audioToSpeak = "脚印",
         pictureOptions = listOf(
-            PictureOption("u264_s5_p2_p1_1", "jejak kaki", "", R.drawable.art_two_friends, true),
+            PictureOption("u264_s5_p2_p1_1", "jejak kaki", "", R.drawable.art_search_magnifier, true),
             PictureOption("u264_s5_p2_p1_2", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u264_s5_p2_p1_3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
             PictureOption("u264_s5_p2_p1_4", "dokter", "", R.drawable.art_person_dokter, false)

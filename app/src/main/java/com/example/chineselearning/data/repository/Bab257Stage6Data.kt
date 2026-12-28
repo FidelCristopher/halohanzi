@@ -19,7 +19,7 @@ val bab257Stage6Part1Exercises = listOf(
         correctAnswer = "kuota / jumlah tempat",
         audioToSpeak = "名额",
         pictureOptions = listOf(
-            PictureOption("u257_s6_p1_p1_1", "kuota / jumlah tempat", "", R.drawable.art_city_plaza, true),
+            PictureOption("u257_s6_p1_p1_1", "kuota / jumlah tempat", "", R.drawable.art_num_digits, true),
             PictureOption("u257_s6_p1_p1_2", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u257_s6_p1_p1_3", "hadiah", "", R.drawable.art_etq_gift, false),
             PictureOption("u257_s6_p1_p1_4", "pilot", "", R.drawable.art_person_pilot, false)

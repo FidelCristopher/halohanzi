@@ -173,7 +173,7 @@ val bab47Stage1Part2Exercises = listOf(
         correctAnswer = "acara pertunjukan",
         audioToSpeak = "节目",
         pictureOptions = listOf(
-            PictureOption("u47_s1_p2_p2_1", "acara pertunjukan", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u47_s1_p2_p2_1", "acara pertunjukan", "", R.drawable.art_art_actor, true),
             PictureOption("u47_s1_p2_p2_2", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u47_s1_p2_p2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u47_s1_p2_p2_4", "paspor", "", R.drawable.art_tour_passport, false)

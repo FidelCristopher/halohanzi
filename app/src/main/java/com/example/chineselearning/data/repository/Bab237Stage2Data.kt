@@ -35,7 +35,7 @@ val bab237Stage2Part1Exercises = listOf(
         correctAnswer = "berkumpul kembali",
         audioToSpeak = "团圆",
         pictureOptions = listOf(
-            PictureOption("u237_s2_p1_p2_1", "berkumpul kembali", "", R.drawable.art_social_party, true),
+            PictureOption("u237_s2_p1_p2_1", "berkumpul kembali", "", R.drawable.art_pos_back, true),
             PictureOption("u237_s2_p1_p2_2", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u237_s2_p1_p2_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u237_s2_p1_p2_4", "paspor", "", R.drawable.art_tour_passport, false)
@@ -157,7 +157,7 @@ val bab237Stage2Part2Exercises = listOf(
         correctAnswer = "berkumpul kembali",
         audioToSpeak = "团圆",
         pictureOptions = listOf(
-            PictureOption("u237_s2_p2_p1_1", "berkumpul kembali", "", R.drawable.art_social_party, true),
+            PictureOption("u237_s2_p2_p1_1", "berkumpul kembali", "", R.drawable.art_pos_back, true),
             PictureOption("u237_s2_p2_p1_2", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u237_s2_p2_p1_3", "meja", "", R.drawable.art_fam_table, false),
             PictureOption("u237_s2_p2_p1_4", "paspor", "", R.drawable.art_tour_passport, false)

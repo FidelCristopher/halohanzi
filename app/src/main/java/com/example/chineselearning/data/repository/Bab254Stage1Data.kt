@@ -173,10 +173,10 @@ val bab254Stage1Part2Exercises = listOf(
         correctAnswer = "sukses sempurna",
         audioToSpeak = "圆满",
         pictureOptions = listOf(
-            PictureOption("u254_s1_p2_p2_1", "sukses sempurna", "", R.drawable.art_eval_trophy, true),
-            PictureOption("u254_s1_p2_p2_2", "apotek", "", R.drawable.art_med_pharmacy, false),
-            PictureOption("u254_s1_p2_p2_3", "berlari", "", R.drawable.art_sport_running, false),
-            PictureOption("u254_s1_p2_p2_4", "mi", "", R.drawable.art_food_noodles, false)
+            PictureOption("u254_s1_p2_p2_1", "sukses sempurna", "", R.drawable.art_eval_check_correct, true),
+            PictureOption("u254_s1_p2_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u254_s1_p2_p2_3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u254_s1_p2_p2_4", "piala", "", R.drawable.art_eval_trophy, false)
         )
     ),
     Exercise(

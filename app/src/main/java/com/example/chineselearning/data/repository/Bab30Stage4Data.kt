@@ -19,7 +19,7 @@ val bab30Stage4Part1Exercises = listOf(
         correctAnswer = "langsung / segera / tepat",
         audioToSpeak = "就",
         pictureOptions = listOf(
-            PictureOption("u30_s4_p1_p1_1", "langsung / segera / tepat", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u30_s4_p1_p1_1", "langsung / segera / tepat", "", R.drawable.art_eval_check_correct, true),
             PictureOption("u30_s4_p1_p1_2", "mantel", "", R.drawable.art_cloth_coat, false),
             PictureOption("u30_s4_p1_p1_3", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u30_s4_p1_p1_4", "meja", "", R.drawable.art_fam_table, false)
@@ -157,7 +157,7 @@ val bab30Stage4Part2Exercises = listOf(
         correctAnswer = "langsung / segera / tepat",
         audioToSpeak = "就",
         pictureOptions = listOf(
-            PictureOption("u30_s4_p2_p1_1", "langsung / segera / tepat", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u30_s4_p2_p1_1", "langsung / segera / tepat", "", R.drawable.art_eval_check_correct, true),
             PictureOption("u30_s4_p2_p1_2", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u30_s4_p2_p1_3", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u30_s4_p2_p1_4", "rumah", "", R.drawable.art_fam_home, false)

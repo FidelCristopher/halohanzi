@@ -173,7 +173,7 @@ val bab247Stage1Part2Exercises = listOf(
         correctAnswer = "mengecek / menelusuri",
         audioToSpeak = "查询",
         pictureOptions = listOf(
-            PictureOption("u247_s1_p2_p2_1", "mengecek / menelusuri", "", R.drawable.art_tour_travel, true),
+            PictureOption("u247_s1_p2_p2_1", "mengecek / menelusuri", "", R.drawable.art_action_search, true),
             PictureOption("u247_s1_p2_p2_2", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u247_s1_p2_p2_3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u247_s1_p2_p2_4", "hotel", "", R.drawable.art_tour_hotel, false)

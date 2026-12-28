@@ -173,7 +173,7 @@ val bab237Stage3Part2Exercises = listOf(
         correctAnswer = "momen yang tepat",
         audioToSpeak = "时机",
         pictureOptions = listOf(
-            PictureOption("u237_s3_p2_p2_1", "momen yang tepat", "", R.drawable.art_edu_study, true),
+            PictureOption("u237_s3_p2_p2_1", "momen yang tepat", "", R.drawable.art_eval_check_correct, true),
             PictureOption("u237_s3_p2_p2_2", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u237_s3_p2_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u237_s3_p2_p2_4", "bandara", "", R.drawable.art_tour_airport, false)

@@ -173,7 +173,7 @@ val bab238Stage6Part2Exercises = listOf(
         correctAnswer = "memberikan suara / voting",
         audioToSpeak = "投票",
         pictureOptions = listOf(
-            PictureOption("u238_s6_p2_p2_1", "memberikan suara / voting", "", R.drawable.art_body_mouth, true),
+            PictureOption("u238_s6_p2_p2_1", "memberikan suara / voting", "", R.drawable.art_action_listen, true),
             PictureOption("u238_s6_p2_p2_2", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u238_s6_p2_p2_3", "piala", "", R.drawable.art_eval_trophy, false),
             PictureOption("u238_s6_p2_p2_4", "polisi", "", R.drawable.art_law_police_station, false)

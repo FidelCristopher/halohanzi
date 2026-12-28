@@ -173,7 +173,7 @@ val bab235Stage4Part2Exercises = listOf(
         correctAnswer = "kembali / menjadi milik",
         audioToSpeak = "归",
         pictureOptions = listOf(
-            PictureOption("u235_s4_p2_p2_1", "kembali / menjadi milik", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u235_s4_p2_p2_1", "kembali / menjadi milik", "", R.drawable.art_pos_back, true),
             PictureOption("u235_s4_p2_p2_2", "hujan", "", R.drawable.art_weather_rain, false),
             PictureOption("u235_s4_p2_p2_3", "angpao", "", R.drawable.art_cul_hongbao, false),
             PictureOption("u235_s4_p2_p2_4", "tomat", "", R.drawable.art_food_tomato, false)

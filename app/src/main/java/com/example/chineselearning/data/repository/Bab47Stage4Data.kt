@@ -19,7 +19,7 @@ val bab47Stage4Part1Exercises = listOf(
         correctAnswer = "menggemari",
         audioToSpeak = "喜爱",
         pictureOptions = listOf(
-            PictureOption("u47_s4_p1_p1_1", "menggemari", "", R.drawable.art_rel_couple, true),
+            PictureOption("u47_s4_p1_p1_1", "menggemari", "", R.drawable.art_emotion_like, true),
             PictureOption("u47_s4_p1_p1_2", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u47_s4_p1_p1_3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u47_s4_p1_p1_4", "hotel", "", R.drawable.art_tour_hotel, false)

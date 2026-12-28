@@ -19,7 +19,7 @@ val bab53Stage3Part1Exercises = listOf(
         correctAnswer = "hanya saja",
         audioToSpeak = "只是",
         pictureOptions = listOf(
-            PictureOption("u53_s3_p1_p1_1", "hanya saja", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u53_s3_p1_p1_1", "hanya saja", "", R.drawable.art_eval_check_correct, true),
             PictureOption("u53_s3_p1_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
             PictureOption("u53_s3_p1_p1_3", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u53_s3_p1_p1_4", "buku catatan", "", R.drawable.art_edu_notebook, false)

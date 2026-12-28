@@ -35,7 +35,7 @@ val bab55Stage1Part1Exercises = listOf(
         correctAnswer = "umumnya / biasanya",
         audioToSpeak = "一般",
         pictureOptions = listOf(
-            PictureOption("u55_s1_p1_p2_1", "umumnya / biasanya", "", R.drawable.art_edu_study, true),
+            PictureOption("u55_s1_p1_p2_1", "umumnya / biasanya", "", R.drawable.art_num_digits, true),
             PictureOption("u55_s1_p1_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
             PictureOption("u55_s1_p1_p2_3", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u55_s1_p1_p2_4", "hadiah", "", R.drawable.art_etq_gift, false)
@@ -157,7 +157,7 @@ val bab55Stage1Part2Exercises = listOf(
         correctAnswer = "umumnya / biasanya",
         audioToSpeak = "一般",
         pictureOptions = listOf(
-            PictureOption("u55_s1_p2_p1_1", "umumnya / biasanya", "", R.drawable.art_tour_travel, true),
+            PictureOption("u55_s1_p2_p1_1", "umumnya / biasanya", "", R.drawable.art_num_digits, true),
             PictureOption("u55_s1_p2_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
             PictureOption("u55_s1_p2_p1_3", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u55_s1_p2_p1_4", "hadiah", "", R.drawable.art_etq_gift, false)

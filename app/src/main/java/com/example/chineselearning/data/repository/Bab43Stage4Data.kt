@@ -173,7 +173,7 @@ val bab43Stage4Part2Exercises = listOf(
         correctAnswer = "nomor telepon",
         audioToSpeak = "号码",
         pictureOptions = listOf(
-            PictureOption("u43_s4_p2_p2_1", "nomor telepon", "", R.drawable.art_digi_internet, true),
+            PictureOption("u43_s4_p2_p2_1", "nomor telepon", "", R.drawable.art_num_digits, true),
             PictureOption("u43_s4_p2_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
             PictureOption("u43_s4_p2_p2_3", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u43_s4_p2_p2_4", "piala", "", R.drawable.art_eval_trophy, false)

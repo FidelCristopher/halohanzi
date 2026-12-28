@@ -82,6 +82,22 @@ DISTRACTOR_POOL = [
 # Semantic mapping rules ordered from most specific to broader thematic matches.
 # Each entry: (art_name, list_of_indonesian_keywords, list_of_hanzi_keywords)
 SEMANTIC_RULES = [
+    # --- Batch #17 Part 2B + Batch #18 Prioritas 1 (14 new assets) ---
+    ("art_art_actor", ["aktor", "aktris", "pemeran", "komedi", "xiangsheng", "pertunjukan", "pementasan", "teater", "drama", "panggung"], ["演员", "喜剧", "相声", "演出", "戏剧", "舞台", "表演"]),
+    ("art_eco_recycle", ["plastik", "daur ulang", "rendah karbon", "ramah lingkungan", "ekologi", "lingkungan hidup", "terbarukan", "hemat energi"], ["塑料", "回收", "低碳", "环保", "循环", "生态", "节能"]),
+    ("art_search_magnifier", ["mencari data", "mengeksplorasi", "menjelajahi", "petunjuk", "jejak", "menyelidiki", "investigasi", "survei"], ["查找", "探索", "线索", "调查", "调研", "研究", "侦察"]),
+    ("art_tech_ai_robot", ["kecerdasan buatan", "digitalisasi", "teknologi tinggi", "mesin", "robot", "otomatis", "algoritma", "perangkat"], ["人工智能", "数字化", "高新技术", "机械", "机器人", "自动", "智能"]),
+    ("art_space_rocket", ["luar angkasa", "antariksa", "orbit", "astronomi", "satelit", "planet", "roket", "galaksi", "alam semesta"], ["太空", "轨道", "天文", "卫星", "航天", "宇宙", "火箭", "星球"]),
+    ("art_pos_back", ["belakang", "di belakang", "mundur", "kembali", "setelah", "nanti"], ["后", "后面", "后边", "背后", "后退", "往后"]),
+    ("art_num_digits", ["angka", "nomor", "bilangan", "satu", "dua", "tiga", "empat", "lima", "enam", "tujuh", "delapan", "sembilan", "sepuluh", "seratus", "seribu", "puluh", "ribu", "juta", "menghitung", "jumlah"], ["数", "数字", "一", "二", "三", "四", "五", "六", "七", "八", "九", "十", "百", "千", "万", "零", "两", "几", "多少"]),
+    ("art_gram_pointer_near", ["ini", "di sini", "begini", "seperti ini", "dekat"], ["这", "这个", "这里", "这儿", "这样", "这么", "这些", "近"]),
+    ("art_gram_pointer_far", ["itu", "di sana", "begitu", "seperti itu", "jauh"], ["那", "那个", "那里", "那儿", "那样", "那么", "那些", "远"]),
+    ("art_action_listen", ["dengar", "mendengar", "mendengarkan", "menyimak", "audio", "suara"], ["听", "倾听", "听见", "听说", "听懂", "听力"]),
+    ("art_action_search", ["cari", "mencari", "menemukan", "temu", "mencari tahu"], ["找", "寻找", "找到", "查", "探寻"]),
+    ("art_action_think", ["pikir", "berpikir", "memikirkan", "ingat", "mengingat", "merenung", "ide", "gagasan", "pendapat"], ["想", "思考", "想法", "思念", "记", "念", "意见", "观念"]),
+    ("art_emotion_like", ["suka", "menyukai", "cinta", "mencintai", "sayang", "gemar", "favorit", "kagum", "tertarik"], ["喜欢", "爱", "热爱", "爱好", "喜爱", "满意", "欣赏"]),
+    ("art_eval_check_correct", ["benar", "betul", "tepat", "cocok", "sesuai", "setuju", "ya", "iya", "oke", "baik", "lulus", "berhasil", "sukses"], ["对", "正确", "准确", "是", "行", "好", "同意", "赞同", "通过", "合格"]),
+
     # --- Batch #18 (2 new assets): Target Goal & Author ---
     ("art_target_goal", ["target", "tujuan", "sasaran", "visi", "misi", "cita-cita", "impian", "fokus", "tepat sasaran", "mencapai", "tercapai", "titik akhir", "garis akhir"], ["目标", "目的", "理想", "梦想", "实现", "达到", "终点", "瞄准", "精准"]),
     ("art_edu_author", ["penulis", "pengarang", "pencipta", "karya tulis", "menulis buku", "mengarang", "sastrawan", "penyair", "penerbit", "wartawan", "jurnalis"], ["作者", "作家", "作品", "文学", "小说", "文章", "诗", "出版", "记者"]),

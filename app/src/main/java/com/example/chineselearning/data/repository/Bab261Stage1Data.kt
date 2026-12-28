@@ -19,7 +19,7 @@ val bab261Stage1Part1Exercises = listOf(
         correctAnswer = "konsep / prinsip",
         audioToSpeak = "理念",
         pictureOptions = listOf(
-            PictureOption("u261_s1_p1_p1_1", "konsep / prinsip", "", R.drawable.art_tour_travel, true),
+            PictureOption("u261_s1_p1_p1_1", "konsep / prinsip", "", R.drawable.art_action_think, true),
             PictureOption("u261_s1_p1_p1_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u261_s1_p1_p1_3", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u261_s1_p1_p1_4", "buku", "", R.drawable.art_edu_book_chinese, false)
@@ -173,7 +173,7 @@ val bab261Stage1Part2Exercises = listOf(
         correctAnswer = "membayangkan / gagasan",
         audioToSpeak = "设想",
         pictureOptions = listOf(
-            PictureOption("u261_s1_p2_p2_1", "membayangkan / gagasan", "", R.drawable.art_expr_hmm_think, true),
+            PictureOption("u261_s1_p2_p2_1", "membayangkan / gagasan", "", R.drawable.art_action_think, true),
             PictureOption("u261_s1_p2_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
             PictureOption("u261_s1_p2_p2_3", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u261_s1_p2_p2_4", "buku catatan", "", R.drawable.art_edu_notebook, false)

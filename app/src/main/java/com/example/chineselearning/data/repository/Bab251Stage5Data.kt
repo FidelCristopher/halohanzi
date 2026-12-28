@@ -35,7 +35,7 @@ val bab251Stage5Part1Exercises = listOf(
         correctAnswer = "kebetulan / pas",
         audioToSpeak = "恰好",
         pictureOptions = listOf(
-            PictureOption("u251_s5_p1_p2_1", "kebetulan / pas", "", R.drawable.art_edu_study, true),
+            PictureOption("u251_s5_p1_p2_1", "kebetulan / pas", "", R.drawable.art_eval_check_correct, true),
             PictureOption("u251_s5_p1_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
             PictureOption("u251_s5_p1_p2_3", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u251_s5_p1_p2_4", "piala", "", R.drawable.art_eval_trophy, false)
@@ -157,7 +157,7 @@ val bab251Stage5Part2Exercises = listOf(
         correctAnswer = "kebetulan / pas",
         audioToSpeak = "恰好",
         pictureOptions = listOf(
-            PictureOption("u251_s5_p2_p1_1", "kebetulan / pas", "", R.drawable.art_tour_travel, true),
+            PictureOption("u251_s5_p2_p1_1", "kebetulan / pas", "", R.drawable.art_eval_check_correct, true),
             PictureOption("u251_s5_p2_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
             PictureOption("u251_s5_p2_p1_3", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u251_s5_p2_p1_4", "piala", "", R.drawable.art_eval_trophy, false)

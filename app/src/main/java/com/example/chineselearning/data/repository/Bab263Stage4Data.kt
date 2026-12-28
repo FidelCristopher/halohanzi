@@ -173,7 +173,7 @@ val bab263Stage4Part2Exercises = listOf(
         correctAnswer = "mencari (solusi/bantuan)",
         audioToSpeak = "寻求",
         pictureOptions = listOf(
-            PictureOption("u263_s4_p2_p2_1", "mencari (solusi/bantuan)", "", R.drawable.art_log_question, true),
+            PictureOption("u263_s4_p2_p2_1", "mencari (solusi/bantuan)", "", R.drawable.art_action_search, true),
             PictureOption("u263_s4_p2_p2_2", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u263_s4_p2_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u263_s4_p2_p2_4", "bandara", "", R.drawable.art_tour_airport, false)

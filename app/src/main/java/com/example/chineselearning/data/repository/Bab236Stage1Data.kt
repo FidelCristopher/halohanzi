@@ -19,7 +19,7 @@ val bab236Stage1Part1Exercises = listOf(
         correctAnswer = "jumlah sesi / jadwal",
         audioToSpeak = "场次",
         pictureOptions = listOf(
-            PictureOption("u236_s1_p1_p1_1", "jumlah sesi / jadwal", "", R.drawable.art_cal_today, true),
+            PictureOption("u236_s1_p1_p1_1", "jumlah sesi / jadwal", "", R.drawable.art_num_digits, true),
             PictureOption("u236_s1_p1_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
             PictureOption("u236_s1_p1_p1_3", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u236_s1_p1_p1_4", "buku catatan", "", R.drawable.art_edu_notebook, false)

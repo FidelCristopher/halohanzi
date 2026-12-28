@@ -35,10 +35,10 @@ val bab14Stage2Part1Exercises = listOf(
         correctAnswer = "seru / menyenangkan",
         audioToSpeak = "好玩儿",
         pictureOptions = listOf(
-            PictureOption("u14_s2_p1_p2_1", "seru / menyenangkan", "", R.drawable.art_sport_soccer, true),
-            PictureOption("u14_s2_p1_p2_2", "paspor", "", R.drawable.art_tour_passport, false),
-            PictureOption("u14_s2_p1_p2_3", "apotek", "", R.drawable.art_med_pharmacy, false),
-            PictureOption("u14_s2_p1_p2_4", "melukis", "", R.drawable.art_hobby_painting, false)
+            PictureOption("u14_s2_p1_p2_1", "seru / menyenangkan", "", R.drawable.art_eval_check_correct, true),
+            PictureOption("u14_s2_p1_p2_2", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u14_s2_p1_p2_3", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u14_s2_p1_p2_4", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),
     Exercise(
@@ -173,10 +173,10 @@ val bab14Stage2Part2Exercises = listOf(
         correctAnswer = "seru / menyenangkan",
         audioToSpeak = "好玩儿",
         pictureOptions = listOf(
-            PictureOption("u14_s2_p2_p2_1", "seru / menyenangkan", "", R.drawable.art_sport_soccer, true),
-            PictureOption("u14_s2_p2_p2_2", "hotel", "", R.drawable.art_tour_hotel, false),
-            PictureOption("u14_s2_p2_p2_3", "uang", "", R.drawable.art_yuan_currency, false),
-            PictureOption("u14_s2_p2_p2_4", "angpao", "", R.drawable.art_cul_hongbao, false)
+            PictureOption("u14_s2_p2_p2_1", "seru / menyenangkan", "", R.drawable.art_eval_check_correct, true),
+            PictureOption("u14_s2_p2_p2_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u14_s2_p2_p2_3", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u14_s2_p2_p2_4", "buku", "", R.drawable.art_edu_book_chinese, false)
         )
     ),
     Exercise(

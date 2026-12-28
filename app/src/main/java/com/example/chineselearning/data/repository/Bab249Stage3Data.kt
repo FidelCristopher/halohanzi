@@ -19,7 +19,7 @@ val bab249Stage3Part1Exercises = listOf(
         correctAnswer = "menarik kembali pesan",
         audioToSpeak = "撤回",
         pictureOptions = listOf(
-            PictureOption("u249_s3_p1_p1_1", "menarik kembali pesan", "", R.drawable.art_digi_internet, true),
+            PictureOption("u249_s3_p1_p1_1", "menarik kembali pesan", "", R.drawable.art_pos_back, true),
             PictureOption("u249_s3_p1_p1_2", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u249_s3_p1_p1_3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
             PictureOption("u249_s3_p1_p1_4", "dokter", "", R.drawable.art_person_dokter, false)

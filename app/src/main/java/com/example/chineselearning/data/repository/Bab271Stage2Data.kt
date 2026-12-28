@@ -19,7 +19,7 @@ val bab271Stage2Part1Exercises = listOf(
         correctAnswer = "mendengarkan masukan",
         audioToSpeak = "听取",
         pictureOptions = listOf(
-            PictureOption("u271_s2_p1_p1_1", "mendengarkan masukan", "", R.drawable.art_pos_in, true),
+            PictureOption("u271_s2_p1_p1_1", "mendengarkan masukan", "", R.drawable.art_action_listen, true),
             PictureOption("u271_s2_p1_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
             PictureOption("u271_s2_p1_p1_3", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u271_s2_p1_p1_4", "buku catatan", "", R.drawable.art_edu_notebook, false)

@@ -19,7 +19,7 @@ val bab47Stage2Part1Exercises = listOf(
         correctAnswer = "menampilkan / pentas",
         audioToSpeak = "表演",
         pictureOptions = listOf(
-            PictureOption("u47_s2_p1_p1_1", "menampilkan / pentas", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u47_s2_p1_p1_1", "menampilkan / pentas", "", R.drawable.art_art_actor, true),
             PictureOption("u47_s2_p1_p1_2", "polisi", "", R.drawable.art_law_police_station, false),
             PictureOption("u47_s2_p1_p1_3", "berenang", "", R.drawable.art_sport_swim, false),
             PictureOption("u47_s2_p1_p1_4", "nasi", "", R.drawable.art_food_rice, false)

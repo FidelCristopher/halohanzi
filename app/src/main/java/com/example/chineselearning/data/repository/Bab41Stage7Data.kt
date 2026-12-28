@@ -19,7 +19,7 @@ val bab41Stage7Part1Exercises = listOf(
         correctAnswer = "memeriksa / mencari info",
         audioToSpeak = "查",
         pictureOptions = listOf(
-            PictureOption("u41_s7_p1_p1_1", "memeriksa / mencari info", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u41_s7_p1_p1_1", "memeriksa / mencari info", "", R.drawable.art_action_search, true),
             PictureOption("u41_s7_p1_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
             PictureOption("u41_s7_p1_p1_3", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u41_s7_p1_p1_4", "hadiah", "", R.drawable.art_etq_gift, false)
@@ -157,7 +157,7 @@ val bab41Stage7Part2Exercises = listOf(
         correctAnswer = "memeriksa / mencari info",
         audioToSpeak = "查",
         pictureOptions = listOf(
-            PictureOption("u41_s7_p2_p1_1", "memeriksa / mencari info", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u41_s7_p2_p1_1", "memeriksa / mencari info", "", R.drawable.art_action_search, true),
             PictureOption("u41_s7_p2_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
             PictureOption("u41_s7_p2_p1_3", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u41_s7_p2_p1_4", "piala", "", R.drawable.art_eval_trophy, false)

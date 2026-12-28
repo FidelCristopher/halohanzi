@@ -173,7 +173,7 @@ val bab248Stage5Part2Exercises = listOf(
         correctAnswer = "tempat yang jauh",
         audioToSpeak = "远方",
         pictureOptions = listOf(
-            PictureOption("u248_s5_p2_p2_1", "tempat yang jauh", "", R.drawable.art_city_plaza, true),
+            PictureOption("u248_s5_p2_p2_1", "tempat yang jauh", "", R.drawable.art_gram_pointer_far, true),
             PictureOption("u248_s5_p2_p2_2", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u248_s5_p2_p2_3", "piala", "", R.drawable.art_eval_trophy, false),
             PictureOption("u248_s5_p2_p2_4", "polisi", "", R.drawable.art_law_police_station, false)

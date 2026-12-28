@@ -19,10 +19,10 @@ val bab258Stage2Part1Exercises = listOf(
         correctAnswer = "kreativitas / ide kreatif",
         audioToSpeak = "创意",
         pictureOptions = listOf(
-            PictureOption("u258_s2_p1_p1_1", "kreativitas / ide kreatif", "", R.drawable.art_hobby_painting, true),
-            PictureOption("u258_s2_p1_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
-            PictureOption("u258_s2_p1_p1_3", "burung", "", R.drawable.art_nature_bird, false),
-            PictureOption("u258_s2_p1_p1_4", "hadiah", "", R.drawable.art_etq_gift, false)
+            PictureOption("u258_s2_p1_p1_1", "kreativitas / ide kreatif", "", R.drawable.art_action_think, true),
+            PictureOption("u258_s2_p1_p1_2", "salju", "", R.drawable.art_weather_snow, false),
+            PictureOption("u258_s2_p1_p1_3", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u258_s2_p1_p1_4", "tomat", "", R.drawable.art_food_tomato, false)
         )
     ),
     Exercise(

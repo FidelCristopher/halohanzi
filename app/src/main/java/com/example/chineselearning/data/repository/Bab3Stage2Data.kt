@@ -19,7 +19,7 @@ val bab3Stage2Part1Exercises = listOf(
         correctAnswer = "tiga",
         audioToSpeak = "三",
         pictureOptions = listOf(
-            PictureOption("u3_s2_p1_p1_1", "tiga", "", R.drawable.art_two_friends, true),
+            PictureOption("u3_s2_p1_p1_1", "tiga", "", R.drawable.art_num_digits, true),
             PictureOption("u3_s2_p1_p1_2", "tas", "", R.drawable.art_cloth_bag, false),
             PictureOption("u3_s2_p1_p1_3", "kamera", "", R.drawable.art_digi_camera, false),
             PictureOption("u3_s2_p1_p1_4", "kursi", "", R.drawable.art_fam_chair, false)
@@ -35,7 +35,7 @@ val bab3Stage2Part1Exercises = listOf(
         correctAnswer = "empat",
         audioToSpeak = "四",
         pictureOptions = listOf(
-            PictureOption("u3_s2_p1_p2_1", "empat", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u3_s2_p1_p2_1", "empat", "", R.drawable.art_num_digits, true),
             PictureOption("u3_s2_p1_p2_2", "mantel", "", R.drawable.art_cloth_coat, false),
             PictureOption("u3_s2_p1_p2_3", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u3_s2_p1_p2_4", "meja", "", R.drawable.art_fam_table, false)
@@ -157,7 +157,7 @@ val bab3Stage2Part2Exercises = listOf(
         correctAnswer = "tiga",
         audioToSpeak = "三",
         pictureOptions = listOf(
-            PictureOption("u3_s2_p2_p1_1", "tiga", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u3_s2_p2_p1_1", "tiga", "", R.drawable.art_num_digits, true),
             PictureOption("u3_s2_p2_p1_2", "mantel", "", R.drawable.art_cloth_coat, false),
             PictureOption("u3_s2_p2_p1_3", "komputer", "", R.drawable.art_work_computer, false),
             PictureOption("u3_s2_p2_p1_4", "meja", "", R.drawable.art_fam_table, false)
@@ -173,7 +173,7 @@ val bab3Stage2Part2Exercises = listOf(
         correctAnswer = "empat",
         audioToSpeak = "四",
         pictureOptions = listOf(
-            PictureOption("u3_s2_p2_p2_1", "empat", "", R.drawable.art_edu_study, true),
+            PictureOption("u3_s2_p2_p2_1", "empat", "", R.drawable.art_num_digits, true),
             PictureOption("u3_s2_p2_p2_2", "celana", "", R.drawable.art_cloth_pants, false),
             PictureOption("u3_s2_p2_p2_3", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u3_s2_p2_p2_4", "rumah", "", R.drawable.art_fam_home, false)

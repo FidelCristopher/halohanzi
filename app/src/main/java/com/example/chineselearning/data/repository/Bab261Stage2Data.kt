@@ -35,7 +35,7 @@ val bab261Stage2Part1Exercises = listOf(
         correctAnswer = "merindukan",
         audioToSpeak = "思念",
         pictureOptions = listOf(
-            PictureOption("u261_s2_p1_p2_1", "merindukan", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u261_s2_p1_p2_1", "merindukan", "", R.drawable.art_action_think, true),
             PictureOption("u261_s2_p1_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
             PictureOption("u261_s2_p1_p2_3", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u261_s2_p1_p2_4", "buku catatan", "", R.drawable.art_edu_notebook, false)
@@ -157,7 +157,7 @@ val bab261Stage2Part2Exercises = listOf(
         correctAnswer = "merindukan",
         audioToSpeak = "思念",
         pictureOptions = listOf(
-            PictureOption("u261_s2_p2_p1_1", "merindukan", "", R.drawable.art_edu_study, true),
+            PictureOption("u261_s2_p2_p1_1", "merindukan", "", R.drawable.art_action_think, true),
             PictureOption("u261_s2_p2_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
             PictureOption("u261_s2_p2_p1_3", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u261_s2_p2_p1_4", "buku catatan", "", R.drawable.art_edu_notebook, false)
@@ -173,7 +173,7 @@ val bab261Stage2Part2Exercises = listOf(
         correctAnswer = "berkhayal / fantasi",
         audioToSpeak = "幻想",
         pictureOptions = listOf(
-            PictureOption("u261_s2_p2_p2_1", "berkhayal / fantasi", "", R.drawable.art_expr_hmm_think, true),
+            PictureOption("u261_s2_p2_p2_1", "berkhayal / fantasi", "", R.drawable.art_action_think, true),
             PictureOption("u261_s2_p2_p2_2", "polisi", "", R.drawable.art_law_police_station, false),
             PictureOption("u261_s2_p2_p2_3", "berenang", "", R.drawable.art_sport_swim, false),
             PictureOption("u261_s2_p2_p2_4", "nasi", "", R.drawable.art_food_rice, false)

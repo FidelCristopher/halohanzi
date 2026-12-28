@@ -35,7 +35,7 @@ val bab267Stage4Part1Exercises = listOf(
         correctAnswer = "untuk itu / karenanya",
         audioToSpeak = "为此",
         pictureOptions = listOf(
-            PictureOption("u267_s4_p1_p2_1", "untuk itu / karenanya", "", R.drawable.art_edu_study, true),
+            PictureOption("u267_s4_p1_p2_1", "untuk itu / karenanya", "", R.drawable.art_gram_pointer_far, true),
             PictureOption("u267_s4_p1_p2_2", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u267_s4_p1_p2_3", "hadiah", "", R.drawable.art_etq_gift, false),
             PictureOption("u267_s4_p1_p2_4", "pilot", "", R.drawable.art_person_pilot, false)
@@ -157,7 +157,7 @@ val bab267Stage4Part2Exercises = listOf(
         correctAnswer = "untuk itu / karenanya",
         audioToSpeak = "为此",
         pictureOptions = listOf(
-            PictureOption("u267_s4_p2_p1_1", "untuk itu / karenanya", "", R.drawable.art_tour_travel, true),
+            PictureOption("u267_s4_p2_p1_1", "untuk itu / karenanya", "", R.drawable.art_gram_pointer_far, true),
             PictureOption("u267_s4_p2_p1_2", "burung", "", R.drawable.art_nature_bird, false),
             PictureOption("u267_s4_p2_p1_3", "hadiah", "", R.drawable.art_etq_gift, false),
             PictureOption("u267_s4_p2_p1_4", "pilot", "", R.drawable.art_person_pilot, false)

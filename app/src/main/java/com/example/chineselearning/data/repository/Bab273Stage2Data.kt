@@ -19,7 +19,7 @@ val bab273Stage2Part1Exercises = listOf(
         correctAnswer = "beribu-ribu / sangat banyak",
         audioToSpeak = "成千上万",
         pictureOptions = listOf(
-            PictureOption("u273_s2_p1_p1_1", "beribu-ribu / sangat banyak", "", R.drawable.art_pos_up, true),
+            PictureOption("u273_s2_p1_p1_1", "beribu-ribu / sangat banyak", "", R.drawable.art_num_digits, true),
             PictureOption("u273_s2_p1_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
             PictureOption("u273_s2_p1_p1_3", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u273_s2_p1_p1_4", "piala", "", R.drawable.art_eval_trophy, false)

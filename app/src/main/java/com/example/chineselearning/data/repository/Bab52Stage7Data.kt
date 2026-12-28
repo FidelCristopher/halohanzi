@@ -35,7 +35,7 @@ val bab52Stage7Part1Exercises = listOf(
         correctAnswer = "boleh / bisa / oke",
         audioToSpeak = "行",
         pictureOptions = listOf(
-            PictureOption("u52_s7_p1_p2_1", "boleh / bisa / oke", "", R.drawable.art_trans_go, true),
+            PictureOption("u52_s7_p1_p2_1", "boleh / bisa / oke", "", R.drawable.art_eval_check_correct, true),
             PictureOption("u52_s7_p1_p2_2", "mobil", "", R.drawable.art_trans_car, false),
             PictureOption("u52_s7_p1_p2_3", "rumah", "", R.drawable.art_fam_home, false),
             PictureOption("u52_s7_p1_p2_4", "hotel", "", R.drawable.art_tour_hotel, false)
@@ -173,7 +173,7 @@ val bab52Stage7Part2Exercises = listOf(
         correctAnswer = "boleh / bisa / oke",
         audioToSpeak = "行",
         pictureOptions = listOf(
-            PictureOption("u52_s7_p2_p2_1", "boleh / bisa / oke", "", R.drawable.art_trans_go, true),
+            PictureOption("u52_s7_p2_p2_1", "boleh / bisa / oke", "", R.drawable.art_eval_check_correct, true),
             PictureOption("u52_s7_p2_p2_2", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u52_s7_p2_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u52_s7_p2_p2_4", "bandara", "", R.drawable.art_tour_airport, false)

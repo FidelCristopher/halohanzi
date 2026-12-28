@@ -35,7 +35,7 @@ val bab12Stage5Part1Exercises = listOf(
         correctAnswer = "mencari",
         audioToSpeak = "找",
         pictureOptions = listOf(
-            PictureOption("u12_s5_p1_p2_1", "mencari", "", R.drawable.art_two_friends, true),
+            PictureOption("u12_s5_p1_p2_1", "mencari", "", R.drawable.art_action_search, true),
             PictureOption("u12_s5_p1_p2_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
             PictureOption("u12_s5_p1_p2_3", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u12_s5_p1_p2_4", "buku", "", R.drawable.art_edu_book_chinese, false)
@@ -173,7 +173,7 @@ val bab12Stage5Part2Exercises = listOf(
         correctAnswer = "mencari",
         audioToSpeak = "找",
         pictureOptions = listOf(
-            PictureOption("u12_s5_p2_p2_1", "mencari", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u12_s5_p2_p2_1", "mencari", "", R.drawable.art_action_search, true),
             PictureOption("u12_s5_p2_p2_2", "rok", "", R.drawable.art_cloth_skirt, false),
             PictureOption("u12_s5_p2_p2_3", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u12_s5_p2_p2_4", "pensil", "", R.drawable.art_edu_pen_pencil, false)

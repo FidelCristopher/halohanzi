@@ -19,10 +19,10 @@ val bab8Stage4Part1Exercises = listOf(
         correctAnswer = "total / semuanya",
         audioToSpeak = "一共",
         pictureOptions = listOf(
-            PictureOption("u8_s4_p1_p1_1", "total / semuanya", "", R.drawable.art_yuan_currency, true),
-            PictureOption("u8_s4_p1_p1_2", "guru", "", R.drawable.art_person_guru, false),
-            PictureOption("u8_s4_p1_p1_3", "sepak bola", "", R.drawable.art_sport_soccer, false),
-            PictureOption("u8_s4_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u8_s4_p1_p1_1", "total / semuanya", "", R.drawable.art_num_digits, true),
+            PictureOption("u8_s4_p1_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u8_s4_p1_p1_3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u8_s4_p1_p1_4", "piala", "", R.drawable.art_eval_trophy, false)
         )
     ),
     Exercise(

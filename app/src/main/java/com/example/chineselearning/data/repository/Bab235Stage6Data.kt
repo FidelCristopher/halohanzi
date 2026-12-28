@@ -35,7 +35,7 @@ val bab235Stage6Part1Exercises = listOf(
         correctAnswer = "di hadapan / di dekat",
         audioToSpeak = "跟前",
         pictureOptions = listOf(
-            PictureOption("u235_s6_p1_p2_1", "di hadapan / di dekat", "", R.drawable.art_pos_front, true),
+            PictureOption("u235_s6_p1_p2_1", "di hadapan / di dekat", "", R.drawable.art_gram_pointer_near, true),
             PictureOption("u235_s6_p1_p2_2", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u235_s6_p1_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u235_s6_p1_p2_4", "bandara", "", R.drawable.art_tour_airport, false)
@@ -157,7 +157,7 @@ val bab235Stage6Part2Exercises = listOf(
         correctAnswer = "di hadapan / di dekat",
         audioToSpeak = "跟前",
         pictureOptions = listOf(
-            PictureOption("u235_s6_p2_p1_1", "di hadapan / di dekat", "", R.drawable.art_pos_front, true),
+            PictureOption("u235_s6_p2_p1_1", "di hadapan / di dekat", "", R.drawable.art_gram_pointer_near, true),
             PictureOption("u235_s6_p2_p1_2", "kereta", "", R.drawable.art_trans_train, false),
             PictureOption("u235_s6_p2_p1_3", "buku", "", R.drawable.art_edu_book_chinese, false),
             PictureOption("u235_s6_p2_p1_4", "bandara", "", R.drawable.art_tour_airport, false)

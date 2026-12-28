@@ -35,7 +35,7 @@ val bab50Stage5Part1Exercises = listOf(
         correctAnswer = "dua tahun lagi",
         audioToSpeak = "后年",
         pictureOptions = listOf(
-            PictureOption("u50_s5_p1_p2_1", "dua tahun lagi", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u50_s5_p1_p2_1", "dua tahun lagi", "", R.drawable.art_num_digits, true),
             PictureOption("u50_s5_p1_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
             PictureOption("u50_s5_p1_p2_3", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u50_s5_p1_p2_4", "buku catatan", "", R.drawable.art_edu_notebook, false)
@@ -157,7 +157,7 @@ val bab50Stage5Part2Exercises = listOf(
         correctAnswer = "dua tahun lagi",
         audioToSpeak = "后年",
         pictureOptions = listOf(
-            PictureOption("u50_s5_p2_p1_1", "dua tahun lagi", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u50_s5_p2_p1_1", "dua tahun lagi", "", R.drawable.art_num_digits, true),
             PictureOption("u50_s5_p2_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
             PictureOption("u50_s5_p2_p1_3", "bunga", "", R.drawable.art_nature_flower, false),
             PictureOption("u50_s5_p2_p1_4", "buku catatan", "", R.drawable.art_edu_notebook, false)
