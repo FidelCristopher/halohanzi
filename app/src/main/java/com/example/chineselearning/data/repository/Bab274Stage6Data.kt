@@ -117,7 +117,7 @@ val bab274Stage6Part1Exercises = listOf(
         targetPinyin = "Kuài qiáo chuāngwài tiānkōngzhōng chūxiànle yídào piàoliangde cǎihóng",
         targetTranslation = "Cepat lihat ke luar jendela, di langit muncul pelangi yang indah!",
         sentenceWithBlank = "Cepat lihat ke luar jendela, di langit muncul pelangi yang indah! (arti 瞧 = ________)",
-        options = listOf("lihatlah", "sangat krusial", "sebagaimana diketahui umum", "segala aspek"),
+        options = listOf("sebagaimana diketahui umum", "segala aspek", "sangat krusial", "lihatlah"),
         correctAnswer = "lihatlah",
         audioToSpeak = "快瞧窗外天空中出现了一道漂亮的彩虹。"
     ),
@@ -128,7 +128,7 @@ val bab274Stage6Part1Exercises = listOf(
         targetTranslation = "Cepat lihat ke luar jendela, di langit muncul pelangi yang indah!",
         targetHanzi = "快 瞧 窗外 天空中 出现了 一道 漂亮的 彩虹",
         targetPinyin = "Kuài qiáo chuāngwài tiānkōngzhōng chūxiànle yídào piàoliangde cǎihóng",
-        wordChips = listOf("快:Kuài", "瞧:qiáo", "窗外:chuāngwài", "天空中:tiānkōngzhōng", "出现了:chūxiànle", "一道:yídào", "漂亮的:piàoliangde", "彩虹:cǎihóng"),
+        wordChips = listOf("快:Kuài", "天空中:tiānkōngzhōng", "窗外:chuāngwài", "彩虹:cǎihóng", "出现了:chūxiànle", "漂亮的:piàoliangde", "瞧:qiáo", "一道:yídào"),
         correctAnswer = "快,瞧,窗外,天空中,出现了,一道,漂亮的,彩虹",
         illustrationRes = 0,
         audioToSpeak = "快瞧窗外天空中出现了一道漂亮的彩虹。"
@@ -140,7 +140,7 @@ val bab274Stage6Part1Exercises = listOf(
         targetTranslation = "Di tepi danau taman berdiri papan pengingat keselamatan.",
         targetHanzi = "公园 湖边 立着 一块 提醒 注意安全 的 牌子",
         targetPinyin = "Gōngyuán húbiān lìzhe yíkuài tíxǐng zhùyì'ānquán de páizi",
-        wordChips = listOf("公园:Gōngyuán", "湖边:húbiān", "立着:lìzhe", "一块:yíkuài", "提醒:tíxǐng", "注意安全:zhùyì'ānquán", "的:de", "牌子:páizi"),
+        wordChips = listOf("提醒:tíxǐng", "一块:yíkuài", "的:de", "湖边:húbiān", "注意安全:zhùyì'ānquán", "立着:lìzhe", "牌子:páizi", "公园:Gōngyuán"),
         correctAnswer = "公园,湖边,立着,一块,提醒,注意安全,的,牌子",
         audioToSpeak = "公园湖边立着一块提醒注意安全的牌子。"
     )
@@ -255,7 +255,7 @@ val bab274Stage6Part2Exercises = listOf(
         targetPinyin = "Bàba názhe xiàngjībāng háizi shèxiàng jìlù bìyè diǎnlǐ",
         targetTranslation = "Ayah memegang kamera merekam video acara kelulusan anaknya.",
         sentenceWithBlank = "Ayah memegang kamera merekam video acara kelulusan anaknya. (arti 立 = ________)",
-        options = listOf("berdiri", "sangat krusial", "sebagaimana diketahui umum", "segala aspek"),
+        options = listOf("sebagaimana diketahui umum", "segala aspek", "berdiri", "sangat krusial"),
         correctAnswer = "berdiri",
         audioToSpeak = "爸爸拿着相机帮孩子摄像记录毕业典礼。"
     ),
@@ -266,7 +266,7 @@ val bab274Stage6Part2Exercises = listOf(
         targetTranslation = "Ayah memegang kamera merekam video acara kelulusan anaknya.",
         targetHanzi = "爸爸 拿着 相机帮 孩子 摄像 记录 毕业 典礼",
         targetPinyin = "Bàba názhe xiàngjībāng háizi shèxiàng jìlù bìyè diǎnlǐ",
-        wordChips = listOf("爸爸:Bàba", "拿着:názhe", "相机帮:xiàngjībāng", "孩子:háizi", "摄像:shèxiàng", "记录:jìlù", "毕业:bìyè", "典礼:diǎnlǐ"),
+        wordChips = listOf("拿着:názhe", "爸爸:Bàba", "相机帮:xiàngjībāng", "孩子:háizi", "毕业:bìyè", "典礼:diǎnlǐ", "记录:jìlù", "摄像:shèxiàng"),
         correctAnswer = "爸爸,拿着,相机帮,孩子,摄像,记录,毕业,典礼",
         illustrationRes = 0,
         audioToSpeak = "爸爸拿着相机帮孩子摄像记录毕业典礼。"
@@ -278,7 +278,7 @@ val bab274Stage6Part2Exercises = listOf(
         targetTranslation = "Ayo sini lihat tanaman sukulen yang baru saya beli.",
         targetHanzi = "快 过来 瞧瞧 我新 买的 这盆 多肉 植物",
         targetPinyin = "Kuài guòlái qiáoqiao wǒxīn mǎide zhèpén duōròu zhíwù",
-        wordChips = listOf("快:Kuài", "过来:guòlái", "瞧瞧:qiáoqiao", "我新:wǒxīn", "买的:mǎide", "这盆:zhèpén", "多肉:duōròu", "植物:zhíwù"),
+        wordChips = listOf("我新:wǒxīn", "买的:mǎide", "过来:guòlái", "多肉:duōròu", "植物:zhíwù", "这盆:zhèpén", "快:Kuài", "瞧瞧:qiáoqiao"),
         correctAnswer = "快,过来,瞧瞧,我新,买的,这盆,多肉,植物",
         audioToSpeak = "快过来瞧瞧我新买的这盆多肉植物。"
     )

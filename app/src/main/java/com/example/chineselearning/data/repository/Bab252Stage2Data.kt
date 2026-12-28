@@ -117,7 +117,7 @@ val bab252Stage2Part1Exercises = listOf(
         targetPinyin = "Zhècì gòuwù gòngjì huāfèi le liǎngbǎi yuán",
         targetTranslation = "Belanja kali ini berjumlah total dua ratus yuan.",
         sentenceWithBlank = "Belanja kali ini berjumlah total dua ratus yuan. (arti 共计 = ________)",
-        options = listOf("berjumlah total", "memantau", "mengawasi", "transparan"),
+        options = listOf("memantau", "transparan", "berjumlah total", "mengawasi"),
         correctAnswer = "berjumlah total",
         audioToSpeak = "这次购物共计花费了两百元。"
     ),
@@ -128,7 +128,7 @@ val bab252Stage2Part1Exercises = listOf(
         targetTranslation = "Belanja kali ini berjumlah total dua ratus yuan.",
         targetHanzi = "这次 购物 共计 花费 了 两百 元",
         targetPinyin = "Zhècì gòuwù gòngjì huāfèi le liǎngbǎi yuán",
-        wordChips = listOf("这次:Zhècì", "购物:gòuwù", "共计:gòngjì", "花费:huāfèi", "了:le", "两百:liǎngbǎi", "元:yuán"),
+        wordChips = listOf("两百:liǎngbǎi", "花费:huāfèi", "购物:gòuwù", "了:le", "元:yuán", "这次:Zhècì", "共计:gòngjì"),
         correctAnswer = "这次,购物,共计,花费,了,两百,元",
         illustrationRes = 0,
         audioToSpeak = "这次购物共计花费了两百元。"
@@ -140,7 +140,7 @@ val bab252Stage2Part1Exercises = listOf(
         targetTranslation = "Silakan periksa sisa saldo kartu bus Anda.",
         targetHanzi = "请 检查 一下 公交卡 的 剩余 余额",
         targetPinyin = "Qǐng jiǎnchá yíxià gōngjiāokǎ de shèngyú yú'é",
-        wordChips = listOf("请:Qǐng", "检查:jiǎnchá", "一下:yíxià", "公交卡:gōngjiāokǎ", "的:de", "剩余:shèngyú", "余额:yú'é"),
+        wordChips = listOf("余额:yú'é", "一下:yíxià", "请:Qǐng", "公交卡:gōngjiāokǎ", "的:de", "剩余:shèngyú", "检查:jiǎnchá"),
         correctAnswer = "请,检查,一下,公交卡,的,剩余,余额",
         audioToSpeak = "请检查一下公交卡的剩余余额。"
     )
@@ -255,7 +255,7 @@ val bab252Stage2Part2Exercises = listOf(
         targetPinyin = "Jīnnián bàomíng cānjiā mǎlāsōng zǒngjì wǔqiān rén",
         targetTranslation = "Tahun ini total pendaftar maraton mencapai lima ribu orang.",
         sentenceWithBlank = "Tahun ini total pendaftar maraton mencapai lima ribu orang. (arti 总计 = ________)",
-        options = listOf("total keseluruhan", "memantau", "mengawasi", "transparan"),
+        options = listOf("mengawasi", "transparan", "total keseluruhan", "memantau"),
         correctAnswer = "total keseluruhan",
         audioToSpeak = "今年报名参加马拉松总计五千人。"
     ),
@@ -266,7 +266,7 @@ val bab252Stage2Part2Exercises = listOf(
         targetTranslation = "Tahun ini total pendaftar maraton mencapai lima ribu orang.",
         targetHanzi = "今年 报名 参加 马拉松 总计 五千 人",
         targetPinyin = "Jīnnián bàomíng cānjiā mǎlāsōng zǒngjì wǔqiān rén",
-        wordChips = listOf("今年:Jīnnián", "报名:bàomíng", "参加:cānjiā", "马拉松:mǎlāsōng", "总计:zǒngjì", "五千:wǔqiān", "人:rén"),
+        wordChips = listOf("马拉松:mǎlāsōng", "五千:wǔqiān", "今年:Jīnnián", "总计:zǒngjì", "报名:bàomíng", "参加:cānjiā", "人:rén"),
         correctAnswer = "今年,报名,参加,马拉松,总计,五千,人",
         illustrationRes = 0,
         audioToSpeak = "今年报名参加马拉松总计五千人。"
@@ -278,7 +278,7 @@ val bab252Stage2Part2Exercises = listOf(
         targetTranslation = "Saat saldo pulsa kurang, akan ada pesan pengingat masuk.",
         targetHanzi = "手机 账单 余额 不足 时会 收到 短信 提醒",
         targetPinyin = "Shǒujī zhàngdān yú'é bùzú shíhuì shōudào duǎnxìn tíxǐng",
-        wordChips = listOf("手机:Shǒujī", "账单:zhàngdān", "余额:yú'é", "不足:bùzú", "时会:shíhuì", "收到:shōudào", "短信:duǎnxìn", "提醒:tíxǐng"),
+        wordChips = listOf("余额:yú'é", "时会:shíhuì", "账单:zhàngdān", "短信:duǎnxìn", "提醒:tíxǐng", "收到:shōudào", "手机:Shǒujī", "不足:bùzú"),
         correctAnswer = "手机,账单,余额,不足,时会,收到,短信,提醒",
         audioToSpeak = "手机账单余额不足时会收到短信提醒。"
     )

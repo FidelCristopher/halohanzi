@@ -117,7 +117,7 @@ val bab248Stage3Part1Exercises = listOf(
         targetPinyin = "Wǒmen zhèngzài wèi gōngsī zhōuniánqìng cèhuà jīngcǎi jiémù",
         targetTranslation = "Kami sedang merencanakan acara seru untuk ulang tahun perusahaan.",
         sentenceWithBlank = "Kami sedang merencanakan acara seru untuk ulang tahun perusahaan. (arti 策划 = ________)",
-        options = listOf("merencanakan acara", "kebijakan", "resmi (pemerintah", "mekanisme"),
+        options = listOf("resmi (pemerintah", "merencanakan acara", "kebijakan", "mekanisme"),
         correctAnswer = "merencanakan acara",
         audioToSpeak = "我们正在为公司周年庆策划精彩节目。"
     ),
@@ -128,7 +128,7 @@ val bab248Stage3Part1Exercises = listOf(
         targetTranslation = "Kami sedang merencanakan acara seru untuk ulang tahun perusahaan.",
         targetHanzi = "我们 正在 为 公司 周年庆 策划 精彩 节目",
         targetPinyin = "Wǒmen zhèngzài wèi gōngsī zhōuniánqìng cèhuà jīngcǎi jiémù",
-        wordChips = listOf("我们:Wǒmen", "正在:zhèngzài", "为:wèi", "公司:gōngsī", "周年庆:zhōuniánqìng", "策划:cèhuà", "精彩:jīngcǎi", "节目:jiémù"),
+        wordChips = listOf("公司:gōngsī", "周年庆:zhōuniánqìng", "节目:jiémù", "为:wèi", "精彩:jīngcǎi", "我们:Wǒmen", "策划:cèhuà", "正在:zhèngzài"),
         correctAnswer = "我们,正在,为,公司,周年庆,策划,精彩,节目",
         illustrationRes = 0,
         audioToSpeak = "我们正在为公司周年庆策划精彩节目。"
@@ -140,7 +140,7 @@ val bab248Stage3Part1Exercises = listOf(
         targetTranslation = "Kawasan pabrik tua ini setelah direnovasi berubah menjadi distrik seni.",
         targetHanzi = "这片 老 厂房 经过 改造 变成了 艺术区",
         targetPinyin = "Zhèpiàn lǎo chǎngfáng jīngguò gǎizào biànchéngle yìshùqū",
-        wordChips = listOf("这片:Zhèpiàn", "老:lǎo", "厂房:chǎngfáng", "经过:jīngguò", "改造:gǎizào", "变成了:biànchéngle", "艺术区:yìshùqū"),
+        wordChips = listOf("改造:gǎizào", "经过:jīngguò", "厂房:chǎngfáng", "老:lǎo", "艺术区:yìshùqū", "变成了:biànchéngle", "这片:Zhèpiàn"),
         correctAnswer = "这片,老,厂房,经过,改造,变成了,艺术区",
         audioToSpeak = "这片老厂房经过改造变成了艺术区。"
     )
@@ -255,7 +255,7 @@ val bab248Stage3Part2Exercises = listOf(
         targetPinyin = "Kàntiānshàng de wūyún wǒ tuīcè xiàwǔ huì xiàyǔ",
         targetTranslation = "Melihat awan gelap di langit, saya perkirakan sore akan hujan.",
         sentenceWithBlank = "Melihat awan gelap di langit, saya perkirakan sore akan hujan. (arti 改造 = ________)",
-        options = listOf("merenovasi", "kebijakan", "resmi (pemerintah", "mekanisme"),
+        options = listOf("merenovasi", "mekanisme", "kebijakan", "resmi (pemerintah"),
         correctAnswer = "merenovasi",
         audioToSpeak = "看天上的乌云我推测下午会下雨。"
     ),
@@ -266,7 +266,7 @@ val bab248Stage3Part2Exercises = listOf(
         targetTranslation = "Melihat awan gelap di langit, saya perkirakan sore akan hujan.",
         targetHanzi = "看天上 的 乌云 我 推测 下午 会 下雨",
         targetPinyin = "Kàntiānshàng de wūyún wǒ tuīcè xiàwǔ huì xiàyǔ",
-        wordChips = listOf("看天上:Kàntiānshàng", "的:de", "乌云:wūyún", "我:wǒ", "推测:tuīcè", "下午:xiàwǔ", "会:huì", "下雨:xiàyǔ"),
+        wordChips = listOf("看天上:Kàntiānshàng", "乌云:wūyún", "推测:tuīcè", "下午:xiàwǔ", "我:wǒ", "的:de", "会:huì", "下雨:xiàyǔ"),
         correctAnswer = "看天上,的,乌云,我,推测,下午,会,下雨",
         illustrationRes = 0,
         audioToSpeak = "看天上的乌云我推测下午会下雨。"
@@ -278,7 +278,7 @@ val bab248Stage3Part2Exercises = listOf(
         targetTranslation = "Pesta ulang tahun yang dia rancang membuat temannya sangat terkejut senang.",
         targetHanzi = "她策划 的 生日 派对 让 朋友 非常 惊喜",
         targetPinyin = "Tācèhuà de shēngrì pàiduì ràng péngyou fēicháng jīngxǐ",
-        wordChips = listOf("她策划:Tācèhuà", "的:de", "生日:shēngrì", "派对:pàiduì", "让:ràng", "朋友:péngyou", "非常:fēicháng", "惊喜:jīngxǐ"),
+        wordChips = listOf("惊喜:jīngxǐ", "派对:pàiduì", "她策划:Tācèhuà", "生日:shēngrì", "的:de", "让:ràng", "朋友:péngyou", "非常:fēicháng"),
         correctAnswer = "她策划,的,生日,派对,让,朋友,非常,惊喜",
         audioToSpeak = "她策划的生日派对让朋友非常惊喜。"
     )

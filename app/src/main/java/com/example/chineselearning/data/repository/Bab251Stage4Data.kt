@@ -117,7 +117,7 @@ val bab251Stage4Part1Exercises = listOf(
         targetPinyin = "Zhèjiā gōngsī fùzé dàilǐ duōgè zhīmíng pǐnpái",
         targetTranslation = "Perusahaan ini menjadi agen perwakilan beberapa merek ternama.",
         sentenceWithBlank = "Perusahaan ini menjadi agen perwakilan beberapa merek ternama. (arti 代理 = ________)",
-        options = listOf("mewakili", "warga negara", "demokrasi", "setara"),
+        options = listOf("mewakili", "setara", "demokrasi", "warga negara"),
         correctAnswer = "mewakili",
         audioToSpeak = "这家公司负责代理多个知名品牌。"
     ),
@@ -128,7 +128,7 @@ val bab251Stage4Part1Exercises = listOf(
         targetTranslation = "Perusahaan ini menjadi agen perwakilan beberapa merek ternama.",
         targetHanzi = "这家 公司 负责 代理 多个 知名 品牌",
         targetPinyin = "Zhèjiā gōngsī fùzé dàilǐ duōgè zhīmíng pǐnpái",
-        wordChips = listOf("这家:Zhèjiā", "公司:gōngsī", "负责:fùzé", "代理:dàilǐ", "多个:duōgè", "知名:zhīmíng", "品牌:pǐnpái"),
+        wordChips = listOf("代理:dàilǐ", "负责:fùzé", "多个:duōgè", "品牌:pǐnpái", "知名:zhīmíng", "这家:Zhèjiā", "公司:gōngsī"),
         correctAnswer = "这家,公司,负责,代理,多个,知名,品牌",
         illustrationRes = 0,
         audioToSpeak = "这家公司负责代理多个知名品牌。"
@@ -140,7 +140,7 @@ val bab251Stage4Part1Exercises = listOf(
         targetTranslation = "Festival buku kali ini diselenggarakan oleh perpustakaan kota.",
         targetHanzi = "这次 读书节 由 市图书馆 负责 主办",
         targetPinyin = "Zhècì dúshūjié yóu shìtúshūguǎn fùzé zhǔbàn",
-        wordChips = listOf("这次:Zhècì", "读书节:dúshūjié", "由:yóu", "市图书馆:shìtúshūguǎn", "负责:fùzé", "主办:zhǔbàn"),
+        wordChips = listOf("负责:fùzé", "市图书馆:shìtúshūguǎn", "读书节:dúshūjié", "由:yóu", "主办:zhǔbàn", "这次:Zhècì"),
         correctAnswer = "这次,读书节,由,市图书馆,负责,主办",
         audioToSpeak = "这次读书节由市图书馆负责主办。"
     )
@@ -255,7 +255,7 @@ val bab251Stage4Part2Exercises = listOf(
         targetPinyin = "Bié zǒng dānxīn wèilái hǎohāo zhēnxī dāngxià ba",
         targetTranslation = "Jangan terus mencemaskan masa depan, nikmati saja saat ini.",
         sentenceWithBlank = "Jangan terus mencemaskan masa depan, nikmati saja saat ini. (arti 主办 = ________)",
-        options = listOf("menyelenggarakan", "warga negara", "demokrasi", "setara"),
+        options = listOf("demokrasi", "setara", "menyelenggarakan", "warga negara"),
         correctAnswer = "menyelenggarakan",
         audioToSpeak = "别总担心未来好好珍惜当下吧。"
     ),
@@ -266,7 +266,7 @@ val bab251Stage4Part2Exercises = listOf(
         targetTranslation = "Jangan terus mencemaskan masa depan, nikmati saja saat ini.",
         targetHanzi = "别 总 担心 未来 好好 珍惜 当下 吧",
         targetPinyin = "Bié zǒng dānxīn wèilái hǎohāo zhēnxī dāngxià ba",
-        wordChips = listOf("别:Bié", "总:zǒng", "担心:dānxīn", "未来:wèilái", "好好:hǎohāo", "珍惜:zhēnxī", "当下:dāngxià", "吧:ba"),
+        wordChips = listOf("好好:hǎohāo", "珍惜:zhēnxī", "当下:dāngxià", "担心:dānxīn", "未来:wèilái", "总:zǒng", "别:Bié", "吧:ba"),
         correctAnswer = "别,总,担心,未来,好好,珍惜,当下,吧",
         illustrationRes = 0,
         audioToSpeak = "别总担心未来好好珍惜当下吧。"
@@ -278,7 +278,7 @@ val bab251Stage4Part2Exercises = listOf(
         targetTranslation = "Saat manajer dinas, wakil manajer mewakili urusan harian.",
         targetHanzi = "经理 出差 时 由 副经理 代理 日常 事务",
         targetPinyin = "Jīnglǐ chūchāi shí yóu fùjīnglǐ dàilǐ rìcháng shìwù",
-        wordChips = listOf("经理:Jīnglǐ", "出差:chūchāi", "时:shí", "由:yóu", "副经理:fùjīnglǐ", "代理:dàilǐ", "日常:rìcháng", "事务:shìwù"),
+        wordChips = listOf("日常:rìcháng", "事务:shìwù", "出差:chūchāi", "时:shí", "由:yóu", "副经理:fùjīnglǐ", "经理:Jīnglǐ", "代理:dàilǐ"),
         correctAnswer = "经理,出差,时,由,副经理,代理,日常,事务",
         audioToSpeak = "经理出差时由副经理代理日常事务。"
     )

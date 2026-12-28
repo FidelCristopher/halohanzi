@@ -117,7 +117,7 @@ val bab250Stage4Part1Exercises = listOf(
         targetPinyin = "Hóngshuǐ láilín shí jiùyuán bùduì dìyīshíjiān gǎndào",
         targetTranslation = "Saat banjir datang, pasukan penyelamat segera tiba pertama kali.",
         sentenceWithBlank = "Saat banjir datang, pasukan penyelamat segera tiba pertama kali. (arti 部队 = ________)",
-        options = listOf("pasukan", "perdamaian", "harmonis", "lembut"),
+        options = listOf("perdamaian", "lembut", "harmonis", "pasukan"),
         correctAnswer = "pasukan",
         audioToSpeak = "洪水来临时救援部队第一时间赶到。"
     ),
@@ -128,7 +128,7 @@ val bab250Stage4Part1Exercises = listOf(
         targetTranslation = "Saat banjir datang, pasukan penyelamat segera tiba pertama kali.",
         targetHanzi = "洪水 来临 时 救援 部队 第一时间 赶到",
         targetPinyin = "Hóngshuǐ láilín shí jiùyuán bùduì dìyīshíjiān gǎndào",
-        wordChips = listOf("洪水:Hóngshuǐ", "来临:láilín", "时:shí", "救援:jiùyuán", "部队:bùduì", "第一时间:dìyīshíjiān", "赶到:gǎndào"),
+        wordChips = listOf("第一时间:dìyīshíjiān", "来临:láilín", "救援:jiùyuán", "部队:bùduì", "赶到:gǎndào", "时:shí", "洪水:Hóngshuǐ"),
         correctAnswer = "洪水,来临,时,救援,部队,第一时间,赶到",
         illustrationRes = 0,
         audioToSpeak = "洪水来临时救援部队第一时间赶到。"
@@ -140,7 +140,7 @@ val bab250Stage4Part1Exercises = listOf(
         targetTranslation = "Tentara yang berdisiplin tinggi ini menjaga keamanan perbatasan.",
         targetHanzi = "这支 纪律 严明的 军队 守护 着 边境 安全",
         targetPinyin = "Zhèzhī jìlǜ yánmíngde jūnduì shǒuhù zhe biānjìng ānquán",
-        wordChips = listOf("这支:Zhèzhī", "纪律:jìlǜ", "严明的:yánmíngde", "军队:jūnduì", "守护:shǒuhù", "着:zhe", "边境:biānjìng", "安全:ānquán"),
+        wordChips = listOf("安全:ānquán", "军队:jūnduì", "这支:Zhèzhī", "边境:biānjìng", "守护:shǒuhù", "纪律:jìlǜ", "严明的:yánmíngde", "着:zhe"),
         correctAnswer = "这支,纪律,严明的,军队,守护,着,边境,安全",
         audioToSpeak = "这支纪律严明的军队守护着边境安全。"
     )
@@ -255,7 +255,7 @@ val bab250Stage4Part2Exercises = listOf(
         targetPinyin = "Lìshǐshū lǐjìzǎi le zhèwèi gǔdài jiāngjūn de gùshi",
         targetTranslation = "Di buku sejarah tercatat kisah jenderal zaman kuno ini.",
         sentenceWithBlank = "Di buku sejarah tercatat kisah jenderal zaman kuno ini. (arti 军队 = ________)",
-        options = listOf("tentara", "perdamaian", "harmonis", "lembut"),
+        options = listOf("harmonis", "tentara", "lembut", "perdamaian"),
         correctAnswer = "tentara",
         audioToSpeak = "历史书里记载了这位古代将军的故事。"
     ),
@@ -266,7 +266,7 @@ val bab250Stage4Part2Exercises = listOf(
         targetTranslation = "Di buku sejarah tercatat kisah jenderal zaman kuno ini.",
         targetHanzi = "历史书 里记载 了 这位 古代 将军 的 故事",
         targetPinyin = "Lìshǐshū lǐjìzǎi le zhèwèi gǔdài jiāngjūn de gùshi",
-        wordChips = listOf("历史书:Lìshǐshū", "里记载:lǐjìzǎi", "了:le", "这位:zhèwèi", "古代:gǔdài", "将军:jiāngjūn", "的:de", "故事:gùshi"),
+        wordChips = listOf("的:de", "历史书:Lìshǐshū", "将军:jiāngjūn", "故事:gùshi", "了:le", "古代:gǔdài", "这位:zhèwèi", "里记载:lǐjìzǎi"),
         correctAnswer = "历史书,里记载,了,这位,古代,将军,的,故事",
         illustrationRes = 0,
         audioToSpeak = "历史书里记载了这位古代将军的故事。"
@@ -278,7 +278,7 @@ val bab250Stage4Part2Exercises = listOf(
         targetTranslation = "Sebelum selesai dinas, kakak berlatih di kesatuan selama dua tahun.",
         targetHanzi = "哥哥 退伍 前在 部队 锻炼 了 两 年",
         targetPinyin = "Gēge tuìwǔ qiánzài bùduì duànliàn le liǎng nián",
-        wordChips = listOf("哥哥:Gēge", "退伍:tuìwǔ", "前在:qiánzài", "部队:bùduì", "锻炼:duànliàn", "了:le", "两:liǎng", "年:nián"),
+        wordChips = listOf("锻炼:duànliàn", "前在:qiánzài", "退伍:tuìwǔ", "部队:bùduì", "两:liǎng", "哥哥:Gēge", "了:le", "年:nián"),
         correctAnswer = "哥哥,退伍,前在,部队,锻炼,了,两,年",
         audioToSpeak = "哥哥退伍前在部队锻炼了两年。"
     )

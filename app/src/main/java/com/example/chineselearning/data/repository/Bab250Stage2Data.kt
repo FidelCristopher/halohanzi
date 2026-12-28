@@ -117,7 +117,7 @@ val bab250Stage2Part1Exercises = listOf(
         targetPinyin = "Měizhōuyī zǎoshang xuéxiào cāochǎng dōuhuì shēngqǐ guóqí",
         targetTranslation = "Setiap Senin pagi di lapangan sekolah selalu mengibarkan bendera nasional.",
         sentenceWithBlank = "Setiap Senin pagi di lapangan sekolah selalu mengibarkan bendera nasional. (arti 国旗 = ________)",
-        options = listOf("bendera nasional", "perdamaian", "harmonis", "lembut"),
+        options = listOf("perdamaian", "bendera nasional", "lembut", "harmonis"),
         correctAnswer = "bendera nasional",
         audioToSpeak = "每周一早上学校操场都会升起国旗。"
     ),
@@ -128,7 +128,7 @@ val bab250Stage2Part1Exercises = listOf(
         targetTranslation = "Setiap Senin pagi di lapangan sekolah selalu mengibarkan bendera nasional.",
         targetHanzi = "每周一 早上 学校 操场 都会 升起 国旗",
         targetPinyin = "Měizhōuyī zǎoshang xuéxiào cāochǎng dōuhuì shēngqǐ guóqí",
-        wordChips = listOf("每周一:Měizhōuyī", "早上:zǎoshang", "学校:xuéxiào", "操场:cāochǎng", "都会:dōuhuì", "升起:shēngqǐ", "国旗:guóqí"),
+        wordChips = listOf("早上:zǎoshang", "升起:shēngqǐ", "学校:xuéxiào", "国旗:guóqí", "操场:cāochǎng", "每周一:Měizhōuyī", "都会:dōuhuì"),
         correctAnswer = "每周一,早上,学校,操场,都会,升起,国旗",
         illustrationRes = 0,
         audioToSpeak = "每周一早上学校操场都会升起国旗。"
@@ -140,7 +140,7 @@ val bab250Stage2Part1Exercises = listOf(
         targetTranslation = "Panda raksasa yang lucu adalah harta nasional terkenal di dunia.",
         targetHanzi = "可爱的 大熊猫 是 闻名 世界 的 国宝",
         targetPinyin = "Kě'àide dàxióngmāo shì wénmíng shìjiè de guóbǎo",
-        wordChips = listOf("可爱的:Kě'àide", "大熊猫:dàxióngmāo", "是:shì", "闻名:wénmíng", "世界:shìjiè", "的:de", "国宝:guóbǎo"),
+        wordChips = listOf("世界:shìjiè", "可爱的:Kě'àide", "大熊猫:dàxióngmāo", "的:de", "国宝:guóbǎo", "是:shì", "闻名:wénmíng"),
         correctAnswer = "可爱的,大熊猫,是,闻名,世界,的,国宝",
         audioToSpeak = "可爱的大熊猫是闻名世界的国宝。"
     )
@@ -255,7 +255,7 @@ val bab250Stage2Part2Exercises = listOf(
         targetPinyin = "Zhìdìng fāzhǎn guīhuàyào jiéhé běnguó de shíjì guóqíng",
         targetTranslation = "Menyusun rencana pembangunan harus sesuai dengan kondisi nyata negara.",
         sentenceWithBlank = "Menyusun rencana pembangunan harus sesuai dengan kondisi nyata negara. (arti 国宝 = ________)",
-        options = listOf("harta nasional", "perdamaian", "harmonis", "lembut"),
+        options = listOf("harmonis", "lembut", "perdamaian", "harta nasional"),
         correctAnswer = "harta nasional",
         audioToSpeak = "制定发展规划要结合本国的实际国情。"
     ),
@@ -266,7 +266,7 @@ val bab250Stage2Part2Exercises = listOf(
         targetTranslation = "Menyusun rencana pembangunan harus sesuai dengan kondisi nyata negara.",
         targetHanzi = "制定 发展 规划要 结合 本国 的 实际 国情",
         targetPinyin = "Zhìdìng fāzhǎn guīhuàyào jiéhé běnguó de shíjì guóqíng",
-        wordChips = listOf("制定:Zhìdìng", "发展:fāzhǎn", "规划要:guīhuàyào", "结合:jiéhé", "本国:běnguó", "的:de", "实际:shíjì", "国情:guóqíng"),
+        wordChips = listOf("的:de", "制定:Zhìdìng", "国情:guóqíng", "实际:shíjì", "发展:fāzhǎn", "本国:běnguó", "规划要:guīhuàyào", "结合:jiéhé"),
         correctAnswer = "制定,发展,规划要,结合,本国,的,实际,国情",
         illustrationRes = 0,
         audioToSpeak = "制定发展规划要结合本国的实际国情。"
@@ -278,7 +278,7 @@ val bab250Stage2Part2Exercises = listOf(
         targetTranslation = "Bendera nasional yang cerah berkibar tertiup angin di alun-alun.",
         targetHanzi = "广场 上 鲜艳的 国旗 迎风 飘扬",
         targetPinyin = "Guǎngchǎng shàng xiānyànde guóqí yíngfēng piāoyáng",
-        wordChips = listOf("广场:Guǎngchǎng", "上:shàng", "鲜艳的:xiānyànde", "国旗:guóqí", "迎风:yíngfēng", "飘扬:piāoyáng"),
+        wordChips = listOf("广场:Guǎngchǎng", "迎风:yíngfēng", "鲜艳的:xiānyànde", "国旗:guóqí", "上:shàng", "飘扬:piāoyáng"),
         correctAnswer = "广场,上,鲜艳的,国旗,迎风,飘扬",
         audioToSpeak = "广场上鲜艳的国旗迎风飘扬。"
     )

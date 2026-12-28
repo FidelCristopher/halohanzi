@@ -117,7 +117,7 @@ val bab256Stage1Part1Exercises = listOf(
         targetPinyin = "Jiějie míngnián xiàtiān jiù nádào shuòshì xuéwèi le",
         targetTranslation = "Musim panas tahun depan kakak sudah meraih gelar magister.",
         sentenceWithBlank = "Musim panas tahun depan kakak sudah meraih gelar magister. (arti 学位 = ________)",
-        options = listOf("gelar akademik", "dosen pembimbing", "melanjutkan studi", "tingkat dasar"),
+        options = listOf("dosen pembimbing", "gelar akademik", "tingkat dasar", "melanjutkan studi"),
         correctAnswer = "gelar akademik",
         audioToSpeak = "姐姐明年夏天就拿到硕士学位了。"
     ),
@@ -128,7 +128,7 @@ val bab256Stage1Part1Exercises = listOf(
         targetTranslation = "Musim panas tahun depan kakak sudah meraih gelar magister.",
         targetHanzi = "姐姐 明年 夏天 就 拿到 硕士 学位 了",
         targetPinyin = "Jiějie míngnián xiàtiān jiù nádào shuòshì xuéwèi le",
-        wordChips = listOf("姐姐:Jiějie", "明年:míngnián", "夏天:xiàtiān", "就:jiù", "拿到:nádào", "硕士:shuòshì", "学位:xuéwèi", "了:le"),
+        wordChips = listOf("夏天:xiàtiān", "姐姐:Jiějie", "拿到:nádào", "明年:míngnián", "就:jiù", "了:le", "学位:xuéwèi", "硕士:shuòshì"),
         correctAnswer = "姐姐,明年,夏天,就,拿到,硕士,学位,了",
         illustrationRes = 0,
         audioToSpeak = "姐姐明年夏天就拿到硕士学位了。"
@@ -140,7 +140,7 @@ val bab256Stage1Part1Exercises = listOf(
         targetTranslation = "Dosen pembimbing skripsi saya sangat teliti dalam penelitian.",
         targetHanzi = "我的 论文 导师 对 学术 研究 非常 严谨",
         targetPinyin = "Wǒde lùnwén dǎoshī duì xuéshù yánjiū fēicháng yánjǐn",
-        wordChips = listOf("我的:Wǒde", "论文:lùnwén", "导师:dǎoshī", "对:duì", "学术:xuéshù", "研究:yánjiū", "非常:fēicháng", "严谨:yánjǐn"),
+        wordChips = listOf("研究:yánjiū", "学术:xuéshù", "严谨:yánjǐn", "论文:lùnwén", "对:duì", "导师:dǎoshī", "非常:fēicháng", "我的:Wǒde"),
         correctAnswer = "我的,论文,导师,对,学术,研究,非常,严谨",
         audioToSpeak = "我的论文导师对学术研究非常严谨。"
     )
@@ -255,7 +255,7 @@ val bab256Stage1Part2Exercises = listOf(
         targetPinyin = "Chūsān xuésheng zuìjìn dōuzài rènzhēn zhǔnbèi shēngxué kǎoshì",
         targetTranslation = "Siswa kelas sembilan sedang giat menyiapkan ujian masuk sekolah lanjut.",
         sentenceWithBlank = "Siswa kelas sembilan sedang giat menyiapkan ujian masuk sekolah lanjut. (arti 导师 = ________)",
-        options = listOf("dosen pembimbing", "gelar akademik", "melanjutkan studi", "tingkat dasar"),
+        options = listOf("melanjutkan studi", "tingkat dasar", "gelar akademik", "dosen pembimbing"),
         correctAnswer = "dosen pembimbing",
         audioToSpeak = "初三学生最近都在认真准备升学考试。"
     ),
@@ -266,7 +266,7 @@ val bab256Stage1Part2Exercises = listOf(
         targetTranslation = "Siswa kelas sembilan sedang giat menyiapkan ujian masuk sekolah lanjut.",
         targetHanzi = "初三 学生 最近 都在 认真 准备 升学 考试",
         targetPinyin = "Chūsān xuésheng zuìjìn dōuzài rènzhēn zhǔnbèi shēngxué kǎoshì",
-        wordChips = listOf("初三:Chūsān", "学生:xuésheng", "最近:zuìjìn", "都在:dōuzài", "认真:rènzhēn", "准备:zhǔnbèi", "升学:shēngxué", "考试:kǎoshì"),
+        wordChips = listOf("都在:dōuzài", "认真:rènzhēn", "准备:zhǔnbèi", "初三:Chūsān", "考试:kǎoshì", "学生:xuésheng", "最近:zuìjìn", "升学:shēngxué"),
         correctAnswer = "初三,学生,最近,都在,认真,准备,升学,考试",
         illustrationRes = 0,
         audioToSpeak = "初三学生最近都在认真准备升学考试。"
@@ -278,7 +278,7 @@ val bab256Stage1Part2Exercises = listOf(
         targetTranslation = "Jika menemui kesulitan skripsi, bisa berkonsultasi ke pembimbing kapan saja.",
         targetHanzi = "遇到 论文 难题 可以 随时 请教 导师",
         targetPinyin = "Yùdào lùnwén nántí kěyǐ suíshí qǐngjiào dǎoshī",
-        wordChips = listOf("遇到:Yùdào", "论文:lùnwén", "难题:nántí", "可以:kěyǐ", "随时:suíshí", "请教:qǐngjiào", "导师:dǎoshī"),
+        wordChips = listOf("随时:suíshí", "导师:dǎoshī", "请教:qǐngjiào", "遇到:Yùdào", "可以:kěyǐ", "难题:nántí", "论文:lùnwén"),
         correctAnswer = "遇到,论文,难题,可以,随时,请教,导师",
         audioToSpeak = "遇到论文难题可以随时请教导师。"
     )

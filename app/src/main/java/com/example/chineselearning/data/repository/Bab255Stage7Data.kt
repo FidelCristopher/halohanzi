@@ -117,7 +117,7 @@ val bab255Stage7Part1Exercises = listOf(
         targetPinyin = "Qǐngbāng wǒ qī yì hú rède wūlóngchá ba",
         targetTranslation = "Tolong bantu seduhkan seteko teh oolong panas.",
         sentenceWithBlank = "Tolong bantu seduhkan seteko teh oolong panas. (arti 壶 = ________)",
-        options = listOf("teko", "media baru", "multimedia", "penyiar"),
+        options = listOf("multimedia", "media baru", "teko", "penyiar"),
         correctAnswer = "teko",
         audioToSpeak = "请帮我沏一壶热的乌龙茶吧。"
     ),
@@ -128,7 +128,7 @@ val bab255Stage7Part1Exercises = listOf(
         targetTranslation = "Tolong bantu seduhkan seteko teh oolong panas.",
         targetHanzi = "请帮 我 沏 一 壶 热的 乌龙茶 吧",
         targetPinyin = "Qǐngbāng wǒ qī yì hú rède wūlóngchá ba",
-        wordChips = listOf("请帮:Qǐngbāng", "我:wǒ", "沏:qī", "一:yì", "壶:hú", "热的:rède", "乌龙茶:wūlóngchá", "吧:ba"),
+        wordChips = listOf("沏:qī", "请帮:Qǐngbāng", "吧:ba", "一:yì", "壶:hú", "热的:rède", "我:wǒ", "乌龙茶:wūlóngchá"),
         correctAnswer = "请帮,我,沏,一,壶,热的,乌龙茶,吧",
         illustrationRes = 0,
         audioToSpeak = "请帮我沏一壶热的乌龙茶吧。"
@@ -140,7 +140,7 @@ val bab255Stage7Part1Exercises = listOf(
         targetTranslation = "Ibu mengambilkan saya sepotong daging semur dengan sumpit.",
         targetHanzi = "妈妈 用 筷子 给我 夹 了 一块 红烧肉",
         targetPinyin = "Māma yòng kuàizi gěiwǒ jiā le yíkuài hóngshāoròu",
-        wordChips = listOf("妈妈:Māma", "用:yòng", "筷子:kuàizi", "给我:gěiwǒ", "夹:jiā", "了:le", "一块:yíkuài", "红烧肉:hóngshāoròu"),
+        wordChips = listOf("用:yòng", "筷子:kuàizi", "红烧肉:hóngshāoròu", "妈妈:Māma", "夹:jiā", "了:le", "给我:gěiwǒ", "一块:yíkuài"),
         correctAnswer = "妈妈,用,筷子,给我,夹,了,一块,红烧肉",
         audioToSpeak = "妈妈用筷子给我夹了一块红烧肉。"
     )
@@ -255,7 +255,7 @@ val bab255Stage7Part2Exercises = listOf(
         targetPinyin = "Qǐngbǎ zhèzhāng shūqiān jiā zài gāngcái dúdàode nàyè",
         targetTranslation = "Tolong selipkan pembatas buku ini di halaman yang barusan dibaca.",
         sentenceWithBlank = "Tolong selipkan pembatas buku ini di halaman yang barusan dibaca. (arti 壶 = ________)",
-        options = listOf("teko", "media baru", "multimedia", "penyiar"),
+        options = listOf("multimedia", "penyiar", "media baru", "teko"),
         correctAnswer = "teko",
         audioToSpeak = "请把这张书签夹在刚才读到的那页。"
     ),
@@ -266,7 +266,7 @@ val bab255Stage7Part2Exercises = listOf(
         targetTranslation = "Tolong selipkan pembatas buku ini di halaman yang barusan dibaca.",
         targetHanzi = "请把 这张 书签 夹 在 刚才 读到的 那页",
         targetPinyin = "Qǐngbǎ zhèzhāng shūqiān jiā zài gāngcái dúdàode nàyè",
-        wordChips = listOf("请把:Qǐngbǎ", "这张:zhèzhāng", "书签:shūqiān", "夹:jiā", "在:zài", "刚才:gāngcái", "读到的:dúdàode", "那页:nàyè"),
+        wordChips = listOf("在:zài", "这张:zhèzhāng", "请把:Qǐngbǎ", "夹:jiā", "刚才:gāngcái", "那页:nàyè", "读到的:dúdàode", "书签:shūqiān"),
         correctAnswer = "请把,这张,书签,夹,在,刚才,读到的,那页",
         illustrationRes = 0,
         audioToSpeak = "请把这张书签夹在刚才读到的那页。"
@@ -278,7 +278,7 @@ val bab255Stage7Part2Exercises = listOf(
         targetTranslation = "Teko teh tanah liat di atas meja ini bentuknya sangat elegan.",
         targetHanzi = "桌上 这把 紫砂 茶 壶 造型 非常 典雅",
         targetPinyin = "Zhuōshàng zhèbǎ zǐshā chá hú zàoxíng fēicháng diǎnyǎ",
-        wordChips = listOf("桌上:Zhuōshàng", "这把:zhèbǎ", "紫砂:zǐshā", "茶:chá", "壶:hú", "造型:zàoxíng", "非常:fēicháng", "典雅:diǎnyǎ"),
+        wordChips = listOf("造型:zàoxíng", "非常:fēicháng", "壶:hú", "这把:zhèbǎ", "桌上:Zhuōshàng", "典雅:diǎnyǎ", "紫砂:zǐshā", "茶:chá"),
         correctAnswer = "桌上,这把,紫砂,茶,壶,造型,非常,典雅",
         audioToSpeak = "桌上这把紫砂茶壶造型非常典雅。"
     )

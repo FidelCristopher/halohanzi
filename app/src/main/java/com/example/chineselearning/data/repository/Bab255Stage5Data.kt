@@ -117,7 +117,7 @@ val bab255Stage5Part1Exercises = listOf(
         targetPinyin = "Réngōngzhìnéng shì dāngxià fāzhǎn zuìkuài de xīnxīng hángyè",
         targetTranslation = "Kecerdasan buatan adalah industri baru berkembang tercepat saat ini.",
         sentenceWithBlank = "Kecerdasan buatan adalah industri baru berkembang tercepat saat ini. (arti 新兴 = ________)",
-        options = listOf("baru berkembang", "media baru", "multimedia", "penyiar"),
+        options = listOf("media baru", "penyiar", "multimedia", "baru berkembang"),
         correctAnswer = "baru berkembang",
         audioToSpeak = "人工智能是当下发展最快的新兴行业。"
     ),
@@ -128,7 +128,7 @@ val bab255Stage5Part1Exercises = listOf(
         targetTranslation = "Kecerdasan buatan adalah industri baru berkembang tercepat saat ini.",
         targetHanzi = "人工智能 是 当下 发展 最快 的 新兴 行业",
         targetPinyin = "Réngōngzhìnéng shì dāngxià fāzhǎn zuìkuài de xīnxīng hángyè",
-        wordChips = listOf("人工智能:Réngōngzhìnéng", "是:shì", "当下:dāngxià", "发展:fāzhǎn", "最快:zuìkuài", "的:de", "新兴:xīnxīng", "行业:hángyè"),
+        wordChips = listOf("发展:fāzhǎn", "新兴:xīnxīng", "最快:zuìkuài", "行业:hángyè", "是:shì", "人工智能:Réngōngzhìnéng", "当下:dāngxià", "的:de"),
         correctAnswer = "人工智能,是,当下,发展,最快,的,新兴,行业",
         illustrationRes = 0,
         audioToSpeak = "人工智能是当下发展最快的新兴行业。"
@@ -140,7 +140,7 @@ val bab255Stage5Part1Exercises = listOf(
         targetTranslation = "Dia sangat berharap segera menerima surat penerimaan universitas.",
         targetHanzi = "他 迫切 希望 尽快 收到 大学 录取 通知",
         targetPinyin = "Tā pòqiè xīwàng jǐnkuài shōudào dàxué lùqǔ tōngzhī",
-        wordChips = listOf("他:Tā", "迫切:pòqiè", "希望:xīwàng", "尽快:jǐnkuài", "收到:shōudào", "大学:dàxué", "录取:lùqǔ", "通知:tōngzhī"),
+        wordChips = listOf("录取:lùqǔ", "迫切:pòqiè", "希望:xīwàng", "他:Tā", "尽快:jǐnkuài", "通知:tōngzhī", "大学:dàxué", "收到:shōudào"),
         correctAnswer = "他,迫切,希望,尽快,收到,大学,录取,通知",
         audioToSpeak = "他迫切希望尽快收到大学录取通知。"
     )
@@ -255,7 +255,7 @@ val bab255Stage5Part2Exercises = listOf(
         targetPinyin = "Jīntiānnéng wánchéngde shìqing qiānwàn bié tuōyán dào míngtiān",
         targetTranslation = "Pekerjaan yang bisa selesai hari ini jangan ditunda sampai besok.",
         sentenceWithBlank = "Pekerjaan yang bisa selesai hari ini jangan ditunda sampai besok. (arti 迫切 = ________)",
-        options = listOf("mendesak", "media baru", "multimedia", "penyiar"),
+        options = listOf("multimedia", "media baru", "mendesak", "penyiar"),
         correctAnswer = "mendesak",
         audioToSpeak = "今天能完成的事情千万别拖延到明天。"
     ),
@@ -266,7 +266,7 @@ val bab255Stage5Part2Exercises = listOf(
         targetTranslation = "Pekerjaan yang bisa selesai hari ini jangan ditunda sampai besok.",
         targetHanzi = "今天能 完成的 事情 千万 别 拖延 到 明天",
         targetPinyin = "Jīntiānnéng wánchéngde shìqing qiānwàn bié tuōyán dào míngtiān",
-        wordChips = listOf("今天能:Jīntiānnéng", "完成的:wánchéngde", "事情:shìqing", "千万:qiānwàn", "别:bié", "拖延:tuōyán", "到:dào", "明天:míngtiān"),
+        wordChips = listOf("拖延:tuōyán", "事情:shìqing", "明天:míngtiān", "到:dào", "完成的:wánchéngde", "今天能:Jīntiānnéng", "别:bié", "千万:qiānwàn"),
         correctAnswer = "今天能,完成的,事情,千万,别,拖延,到,明天",
         illustrationRes = 0,
         audioToSpeak = "今天能完成的事情千万别拖延到明天。"
@@ -278,7 +278,7 @@ val bab255Stage5Part2Exercises = listOf(
         targetTranslation = "Menghilangkan kebiasaan menunda membuat pekerjaan jauh lebih ringan.",
         targetHanzi = "改掉 拖延 的 坏习惯 工作 会 轻松 很多",
         targetPinyin = "Gǎidiào tuōyán de huàixíguàn gōngzuò huì qīngsōng hěnduō",
-        wordChips = listOf("改掉:Gǎidiào", "拖延:tuōyán", "的:de", "坏习惯:huàixíguàn", "工作:gōngzuò", "会:huì", "轻松:qīngsōng", "很多:hěnduō"),
+        wordChips = listOf("的:de", "轻松:qīngsōng", "坏习惯:huàixíguàn", "工作:gōngzuò", "拖延:tuōyán", "改掉:Gǎidiào", "会:huì", "很多:hěnduō"),
         correctAnswer = "改掉,拖延,的,坏习惯,工作,会,轻松,很多",
         audioToSpeak = "改掉拖延的坏习惯工作会轻松很多。"
     )

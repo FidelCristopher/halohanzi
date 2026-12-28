@@ -117,7 +117,7 @@ val bab271Stage1Part1Exercises = listOf(
         targetPinyin = "Huìyì jiéshùqián jīnglǐ zǒngjié le sāntiáo héxīn yàodiǎn",
         targetTranslation = "Sebelum rapat usai, manajer merangkum tiga poin utama.",
         sentenceWithBlank = "Sebelum rapat usai, manajer merangkum tiga poin utama. (arti 要点 = ________)",
-        options = listOf("poin utama", "unsur penting", "menimbang", "mendengarkan masukan"),
+        options = listOf("poin utama", "mendengarkan masukan", "menimbang", "unsur penting"),
         correctAnswer = "poin utama",
         audioToSpeak = "会议结束前经理总结了三条核心要点。"
     ),
@@ -128,7 +128,7 @@ val bab271Stage1Part1Exercises = listOf(
         targetTranslation = "Sebelum rapat usai, manajer merangkum tiga poin utama.",
         targetHanzi = "会议 结束前 经理 总结 了 三条 核心 要点",
         targetPinyin = "Huìyì jiéshùqián jīnglǐ zǒngjié le sāntiáo héxīn yàodiǎn",
-        wordChips = listOf("会议:Huìyì", "结束前:jiéshùqián", "经理:jīnglǐ", "总结:zǒngjié", "了:le", "三条:sāntiáo", "核心:héxīn", "要点:yàodiǎn"),
+        wordChips = listOf("经理:jīnglǐ", "会议:Huìyì", "要点:yàodiǎn", "了:le", "总结:zǒngjié", "结束前:jiéshùqián", "三条:sāntiáo", "核心:héxīn"),
         correctAnswer = "会议,结束前,经理,总结,了,三条,核心,要点",
         illustrationRes = 0,
         audioToSpeak = "会议结束前经理总结了三条核心要点。"
@@ -140,7 +140,7 @@ val bab271Stage1Part1Exercises = listOf(
         targetTranslation = "Kesehatan dan kebahagiaan adalah tolok ukur penting kebahagiaan.",
         targetHanzi = "健康与 快乐 是 衡量 幸福 的 重要 标准",
         targetPinyin = "Jiànkāngyǔ kuàilè shì héngliáng xìngfú de zhòngyào biāozhǔn",
-        wordChips = listOf("健康与:Jiànkāngyǔ", "快乐:kuàilè", "是:shì", "衡量:héngliáng", "幸福:xìngfú", "的:de", "重要:zhòngyào", "标准:biāozhǔn"),
+        wordChips = listOf("健康与:Jiànkāngyǔ", "幸福:xìngfú", "快乐:kuàilè", "的:de", "重要:zhòngyào", "是:shì", "衡量:héngliáng", "标准:biāozhǔn"),
         correctAnswer = "健康与,快乐,是,衡量,幸福,的,重要,标准",
         audioToSpeak = "健康与快乐是衡量幸福的重要标准。"
     )
@@ -255,7 +255,7 @@ val bab271Stage1Part2Exercises = listOf(
         targetPinyin = "Gōutōngyǔ xìnrèn shì tuánduì chénggōng de guānjiàn yàosù",
         targetTranslation = "Komunikasi dan kepercayaan adalah unsur kunci keberhasilan tim.",
         sentenceWithBlank = "Komunikasi dan kepercayaan adalah unsur kunci keberhasilan tim. (arti 要素 = ________)",
-        options = listOf("unsur penting", "poin utama", "menimbang", "mendengarkan masukan"),
+        options = listOf("unsur penting", "menimbang", "poin utama", "mendengarkan masukan"),
         correctAnswer = "unsur penting",
         audioToSpeak = "沟通与信任是团队成功的关键要素。"
     ),
@@ -266,7 +266,7 @@ val bab271Stage1Part2Exercises = listOf(
         targetTranslation = "Komunikasi dan kepercayaan adalah unsur kunci keberhasilan tim.",
         targetHanzi = "沟通与 信任 是 团队 成功 的 关键 要素",
         targetPinyin = "Gōutōngyǔ xìnrèn shì tuánduì chénggōng de guānjiàn yàosù",
-        wordChips = listOf("沟通与:Gōutōngyǔ", "信任:xìnrèn", "是:shì", "团队:tuánduì", "成功:chénggōng", "的:de", "关键:guānjiàn", "要素:yàosù"),
+        wordChips = listOf("沟通与:Gōutōngyǔ", "成功:chénggōng", "是:shì", "信任:xìnrèn", "关键:guānjiàn", "要素:yàosù", "团队:tuánduì", "的:de"),
         correctAnswer = "沟通与,信任,是,团队,成功,的,关键,要素",
         illustrationRes = 0,
         audioToSpeak = "沟通与信任是团队成功的关键要素。"
@@ -278,7 +278,7 @@ val bab271Stage1Part2Exercises = listOf(
         targetTranslation = "Saat mengulang pelajaran, ingat dulu poin utama setiap bab.",
         targetHanzi = "复习 时 先 记住 每章 的 知识 要点",
         targetPinyin = "Fùxí shí xiān jìzhù měizhāng de zhīshi yàodiǎn",
-        wordChips = listOf("复习:Fùxí", "时:shí", "先:xiān", "记住:jìzhù", "每章:měizhāng", "的:de", "知识:zhīshi", "要点:yàodiǎn"),
+        wordChips = listOf("记住:jìzhù", "每章:měizhāng", "的:de", "知识:zhīshi", "复习:Fùxí", "时:shí", "先:xiān", "要点:yàodiǎn"),
         correctAnswer = "复习,时,先,记住,每章,的,知识,要点",
         audioToSpeak = "复习时先记住每章的知识要点。"
     )

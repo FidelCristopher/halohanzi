@@ -117,7 +117,7 @@ val bab232Stage6Part1Exercises = listOf(
         targetPinyin = "Jīntiān tiānqì èliè hángbān línshí qǔxiāo",
         targetTranslation = "Cuaca hari ini buruk, penerbangan dibatalkan sementara.",
         sentenceWithBlank = "Cuaca hari ini buruk, penerbangan dibatalkan sementara. (arti 恶劣 = ________)",
-        options = listOf("buruk", "bahan dan tekstur", "bahan mentah", "bahan baku"),
+        options = listOf("bahan baku", "bahan dan tekstur", "buruk", "bahan mentah"),
         correctAnswer = "buruk",
         audioToSpeak = "今天天气恶劣航班临时取消。"
     ),
@@ -128,7 +128,7 @@ val bab232Stage6Part1Exercises = listOf(
         targetTranslation = "Cuaca hari ini buruk, penerbangan dibatalkan sementara.",
         targetHanzi = "今天 天气 恶劣 航班 临时 取消",
         targetPinyin = "Jīntiān tiānqì èliè hángbān línshí qǔxiāo",
-        wordChips = listOf("今天:Jīntiān", "天气:tiānqì", "恶劣:èliè", "航班:hángbān", "临时:línshí", "取消:qǔxiāo"),
+        wordChips = listOf("取消:qǔxiāo", "今天:Jīntiān", "临时:línshí", "航班:hángbān", "恶劣:èliè", "天气:tiānqì"),
         correctAnswer = "今天,天气,恶劣,航班,临时,取消",
         illustrationRes = 0,
         audioToSpeak = "今天天气恶劣航班临时取消。"
@@ -140,7 +140,7 @@ val bab232Stage6Part1Exercises = listOf(
         targetTranslation = "Lampu indikator di dinding terus berkedip.",
         targetHanzi = "墙上 的 指示灯 一直在 闪",
         targetPinyin = "Qiángshàng de zhǐshìdēng yìzhízài shǎn",
-        wordChips = listOf("墙上:Qiángshàng", "的:de", "指示灯:zhǐshìdēng", "一直在:yìzhízài", "闪:shǎn"),
+        wordChips = listOf("的:de", "指示灯:zhǐshìdēng", "一直在:yìzhízài", "墙上:Qiángshàng", "闪:shǎn"),
         correctAnswer = "墙上,的,指示灯,一直在,闪",
         audioToSpeak = "墙上的指示灯一直在闪。"
     )
@@ -255,7 +255,7 @@ val bab232Stage6Part2Exercises = listOf(
         targetPinyin = "Zhèfú huà guàwāi le wǒ lái fúzhèng",
         targetTranslation = "Lukisan ini tergantung miring, biar saya luruskan.",
         sentenceWithBlank = "Lukisan ini tergantung miring, biar saya luruskan. (arti 闪 = ________)",
-        options = listOf("berkedip", "bahan dan tekstur", "bahan mentah", "bahan baku"),
+        options = listOf("bahan dan tekstur", "berkedip", "bahan baku", "bahan mentah"),
         correctAnswer = "berkedip",
         audioToSpeak = "这幅画挂歪了我来扶正。"
     ),
@@ -266,7 +266,7 @@ val bab232Stage6Part2Exercises = listOf(
         targetTranslation = "Lukisan ini tergantung miring, biar saya luruskan.",
         targetHanzi = "这幅 画 挂歪 了 我 来 扶正",
         targetPinyin = "Zhèfú huà guàwāi le wǒ lái fúzhèng",
-        wordChips = listOf("这幅:Zhèfú", "画:huà", "挂歪:guàwāi", "了:le", "我:wǒ", "来:lái", "扶正:fúzhèng"),
+        wordChips = listOf("我:wǒ", "画:huà", "扶正:fúzhèng", "挂歪:guàwāi", "来:lái", "这幅:Zhèfú", "了:le"),
         correctAnswer = "这幅,画,挂歪,了,我,来,扶正",
         illustrationRes = 0,
         audioToSpeak = "这幅画挂歪了我来扶正。"
@@ -278,7 +278,7 @@ val bab232Stage6Part2Exercises = listOf(
         targetTranslation = "Di langit malam tiba-tiba berkelebat seberkas cahaya terang.",
         targetHanzi = "夜空 中 突然 闪 过 一 道 亮光",
         targetPinyin = "Yèkōng zhōng tūrán shǎn guò yí dào liàngguāng",
-        wordChips = listOf("夜空:Yèkōng", "中:zhōng", "突然:tūrán", "闪:shǎn", "过:guò", "一:yí", "道:dào", "亮光:liàngguāng"),
+        wordChips = listOf("中:zhōng", "道:dào", "突然:tūrán", "一:yí", "闪:shǎn", "过:guò", "夜空:Yèkōng", "亮光:liàngguāng"),
         correctAnswer = "夜空,中,突然,闪,过,一,道,亮光",
         audioToSpeak = "夜空中突然闪过一道亮光。"
     )

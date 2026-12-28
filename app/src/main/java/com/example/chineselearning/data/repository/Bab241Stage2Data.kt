@@ -117,7 +117,7 @@ val bab241Stage2Part1Exercises = listOf(
         targetPinyin = "Tuánduì xiàzhōu qù wàidì kǎochá xīn gōngchǎng",
         targetTranslation = "Tim minggu depan pergi ke luar kota meninjau pabrik baru.",
         sentenceWithBlank = "Tim minggu depan pergi ke luar kota meninjau pabrik baru. (arti 考察 = ________)",
-        options = listOf("meninjau", "pembagian kerja", "berkoordinasi", "pengawas"),
+        options = listOf("meninjau", "berkoordinasi", "pembagian kerja", "pengawas"),
         correctAnswer = "meninjau",
         audioToSpeak = "团队下周去外地考察新工厂。"
     ),
@@ -128,7 +128,7 @@ val bab241Stage2Part1Exercises = listOf(
         targetTranslation = "Tim minggu depan pergi ke luar kota meninjau pabrik baru.",
         targetHanzi = "团队 下周 去 外地 考察 新 工厂",
         targetPinyin = "Tuánduì xiàzhōu qù wàidì kǎochá xīn gōngchǎng",
-        wordChips = listOf("团队:Tuánduì", "下周:xiàzhōu", "去:qù", "外地:wàidì", "考察:kǎochá", "新:xīn", "工厂:gōngchǎng"),
+        wordChips = listOf("工厂:gōngchǎng", "团队:Tuánduì", "去:qù", "考察:kǎochá", "下周:xiàzhōu", "外地:wàidì", "新:xīn"),
         correctAnswer = "团队,下周,去,外地,考察,新,工厂",
         illustrationRes = 0,
         audioToSpeak = "团队下周去外地考察新工厂。"
@@ -140,7 +140,7 @@ val bab241Stage2Part1Exercises = listOf(
         targetTranslation = "Akhir tahun perusahaan akan melakukan penilaian kinerja karyawan.",
         targetHanzi = "年底 公司 会 对 员工 进行 绩效 考核",
         targetPinyin = "Niándǐ gōngsī huì duì yuángōng jìnxíng jìxiào kǎohé",
-        wordChips = listOf("年底:Niándǐ", "公司:gōngsī", "会:huì", "对:duì", "员工:yuángōng", "进行:jìnxíng", "绩效:jìxiào", "考核:kǎohé"),
+        wordChips = listOf("会:huì", "考核:kǎohé", "公司:gōngsī", "对:duì", "进行:jìnxíng", "年底:Niándǐ", "绩效:jìxiào", "员工:yuángōng"),
         correctAnswer = "年底,公司,会,对,员工,进行,绩效,考核",
         audioToSpeak = "年底公司会对员工进行绩效考核。"
     )
@@ -255,7 +255,7 @@ val bab241Stage2Part2Exercises = listOf(
         targetPinyin = "Zuò juédìng qián yào chōngfèn pínggū qiánzài fēngxiǎn",
         targetTranslation = "Sebelum mengambil keputusan, harus mengevaluasi risiko secara menyeluruh.",
         sentenceWithBlank = "Sebelum mengambil keputusan, harus mengevaluasi risiko secara menyeluruh. (arti 考核 = ________)",
-        options = listOf("penilaian kinerja", "pembagian kerja", "berkoordinasi", "pengawas"),
+        options = listOf("pengawas", "penilaian kinerja", "pembagian kerja", "berkoordinasi"),
         correctAnswer = "penilaian kinerja",
         audioToSpeak = "做决定前要充分评估潜在风险。"
     ),
@@ -266,7 +266,7 @@ val bab241Stage2Part2Exercises = listOf(
         targetTranslation = "Sebelum mengambil keputusan, harus mengevaluasi risiko secara menyeluruh.",
         targetHanzi = "做 决定 前 要 充分 评估 潜在 风险",
         targetPinyin = "Zuò juédìng qián yào chōngfèn pínggū qiánzài fēngxiǎn",
-        wordChips = listOf("做:Zuò", "决定:juédìng", "前:qián", "要:yào", "充分:chōngfèn", "评估:pínggū", "潜在:qiánzài", "风险:fēngxiǎn"),
+        wordChips = listOf("前:qián", "潜在:qiánzài", "充分:chōngfèn", "要:yào", "评估:pínggū", "风险:fēngxiǎn", "决定:juédìng", "做:Zuò"),
         correctAnswer = "做,决定,前,要,充分,评估,潜在,风险",
         illustrationRes = 0,
         audioToSpeak = "做决定前要充分评估潜在风险。"
@@ -278,7 +278,7 @@ val bab241Stage2Part2Exercises = listOf(
         targetTranslation = "Kami meninjau langsung beberapa restoran mitra.",
         targetHanzi = "我们 实地 考察 了 几家 合作 餐厅",
         targetPinyin = "Wǒmen shídì kǎochá le jǐjiā hézuò cāntīng",
-        wordChips = listOf("我们:Wǒmen", "实地:shídì", "考察:kǎochá", "了:le", "几家:jǐjiā", "合作:hézuò", "餐厅:cāntīng"),
+        wordChips = listOf("餐厅:cāntīng", "实地:shídì", "了:le", "我们:Wǒmen", "几家:jǐjiā", "考察:kǎochá", "合作:hézuò"),
         correctAnswer = "我们,实地,考察,了,几家,合作,餐厅",
         audioToSpeak = "我们实地考察了几家合作餐厅。"
     )

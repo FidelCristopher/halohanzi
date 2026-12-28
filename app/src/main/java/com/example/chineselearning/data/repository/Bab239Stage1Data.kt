@@ -117,7 +117,7 @@ val bab239Stage1Part1Exercises = listOf(
         targetPinyin = "Liǎngguó zhījiān de màoyì wǎnglái yuèláiyuè pínfán",
         targetTranslation = "Hubungan perdagangan antara kedua negara semakin sering.",
         sentenceWithBlank = "Hubungan perdagangan antara kedua negara semakin sering. (arti 贸易 = ________)",
-        options = listOf("perdagangan", "merek dagang", "pengeluaran", "hasil produksi"),
+        options = listOf("perdagangan", "hasil produksi", "merek dagang", "pengeluaran"),
         correctAnswer = "perdagangan",
         audioToSpeak = "两国之间的贸易往来越来越频繁。"
     ),
@@ -128,7 +128,7 @@ val bab239Stage1Part1Exercises = listOf(
         targetTranslation = "Hubungan perdagangan antara kedua negara semakin sering.",
         targetHanzi = "两国 之间 的 贸易 往来 越来越 频繁",
         targetPinyin = "Liǎngguó zhījiān de màoyì wǎnglái yuèláiyuè pínfán",
-        wordChips = listOf("两国:Liǎngguó", "之间:zhījiān", "的:de", "贸易:màoyì", "往来:wǎnglái", "越来越:yuèláiyuè", "频繁:pínfán"),
+        wordChips = listOf("之间:zhījiān", "两国:Liǎngguó", "频繁:pínfán", "的:de", "往来:wǎnglái", "贸易:màoyì", "越来越:yuèláiyuè"),
         correctAnswer = "两国,之间,的,贸易,往来,越来越,频繁",
         illustrationRes = 0,
         audioToSpeak = "两国之间的贸易往来越来越频繁。"
@@ -140,7 +140,7 @@ val bab239Stage1Part1Exercises = listOf(
         targetTranslation = "Setelah merancang merek, harus segera mendaftarkan merek dagang.",
         targetHanzi = "设计 好 品牌 后 要 及时 注册 商标",
         targetPinyin = "Shèjì hǎo pǐnpái hòu yào jíshí zhùcè shāngbiāo",
-        wordChips = listOf("设计:Shèjì", "好:hǎo", "品牌:pǐnpái", "后:hòu", "要:yào", "及时:jíshí", "注册:zhùcè", "商标:shāngbiāo"),
+        wordChips = listOf("后:hòu", "品牌:pǐnpái", "商标:shāngbiāo", "好:hǎo", "注册:zhùcè", "要:yào", "及时:jíshí", "设计:Shèjì"),
         correctAnswer = "设计,好,品牌,后,要,及时,注册,商标",
         audioToSpeak = "设计好品牌后要及时注册商标。"
     )
@@ -255,7 +255,7 @@ val bab239Stage1Part2Exercises = listOf(
         targetPinyin = "Jìzhàng néng bāng wǒmen kòngzhì rìcháng zhīchū",
         targetTranslation = "Mencatat keuangan dapat membantu kita mengontrol pengeluaran harian.",
         sentenceWithBlank = "Mencatat keuangan dapat membantu kita mengontrol pengeluaran harian. (arti 商标 = ________)",
-        options = listOf("merek dagang", "perdagangan", "pengeluaran", "hasil produksi"),
+        options = listOf("merek dagang", "hasil produksi", "pengeluaran", "perdagangan"),
         correctAnswer = "merek dagang",
         audioToSpeak = "记账能帮我们控制日常支出。"
     ),
@@ -266,7 +266,7 @@ val bab239Stage1Part2Exercises = listOf(
         targetTranslation = "Mencatat keuangan dapat membantu kita mengontrol pengeluaran harian.",
         targetHanzi = "记账 能 帮 我们 控制 日常 支出",
         targetPinyin = "Jìzhàng néng bāng wǒmen kòngzhì rìcháng zhīchū",
-        wordChips = listOf("记账:Jìzhàng", "能:néng", "帮:bāng", "我们:wǒmen", "控制:kòngzhì", "日常:rìcháng", "支出:zhīchū"),
+        wordChips = listOf("我们:wǒmen", "能:néng", "控制:kòngzhì", "日常:rìcháng", "帮:bāng", "支出:zhīchū", "记账:Jìzhàng"),
         correctAnswer = "记账,能,帮,我们,控制,日常,支出",
         illustrationRes = 0,
         audioToSpeak = "记账能帮我们控制日常支出。"
@@ -278,7 +278,7 @@ val bab239Stage1Part2Exercises = listOf(
         targetTranslation = "Dia bekerja di bidang perdagangan internasional di perusahaan ekspor-impor.",
         targetHanzi = "他 在 一家 外贸 公司 做 国际 贸易",
         targetPinyin = "Tā zài yìjiā wàimào gōngsī zuò guójì màoyì",
-        wordChips = listOf("他:Tā", "在:zài", "一家:yìjiā", "外贸:wàimào", "公司:gōngsī", "做:zuò", "国际:guójì", "贸易:màoyì"),
+        wordChips = listOf("他:Tā", "一家:yìjiā", "做:zuò", "外贸:wàimào", "在:zài", "国际:guójì", "公司:gōngsī", "贸易:màoyì"),
         correctAnswer = "他,在,一家,外贸,公司,做,国际,贸易",
         audioToSpeak = "他在一家外贸公司做国际贸易。"
     )

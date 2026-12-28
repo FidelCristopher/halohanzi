@@ -128,7 +128,7 @@ val bab272Stage3Part1Exercises = listOf(
         targetTranslation = "Saya memesan khusus sebuah kue ulang tahun spesial untuk Ibu.",
         targetHanzi = "我给 妈妈 定制 了 一个 专属 生日 蛋糕",
         targetPinyin = "Wǒgěi māma dìngzhì le yígè zhuānshǔ shēngrì dàngāo",
-        wordChips = listOf("我给:Wǒgěi", "妈妈:māma", "定制:dìngzhì", "了:le", "一个:yígè", "专属:zhuānshǔ", "生日:shēngrì", "蛋糕:dàngāo"),
+        wordChips = listOf("我给:Wǒgěi", "生日:shēngrì", "专属:zhuānshǔ", "了:le", "一个:yígè", "妈妈:māma", "定制:dìngzhì", "蛋糕:dàngāo"),
         correctAnswer = "我给,妈妈,定制,了,一个,专属,生日,蛋糕",
         illustrationRes = 0,
         audioToSpeak = "我给妈妈定制了一个专属生日蛋糕。"
@@ -140,7 +140,7 @@ val bab272Stage3Part1Exercises = listOf(
         targetTranslation = "Setelah pesawat mendarat selamat, saya langsung mengabari keluarga.",
         targetHanzi = "飞机 平安 落地 后我 立刻 给 家人 报平安",
         targetPinyin = "Fēijī píng'ān luòdì hòuwǒ lìkè gěi jiārén bàopíng'ān",
-        wordChips = listOf("飞机:Fēijī", "平安:píng'ān", "落地:luòdì", "后我:hòuwǒ", "立刻:lìkè", "给:gěi", "家人:jiārén", "报平安:bàopíng'ān"),
+        wordChips = listOf("立刻:lìkè", "给:gěi", "后我:hòuwǒ", "报平安:bàopíng'ān", "落地:luòdì", "家人:jiārén", "飞机:Fēijī", "平安:píng'ān"),
         correctAnswer = "飞机,平安,落地,后我,立刻,给,家人,报平安",
         audioToSpeak = "飞机平安落地后我立刻给家人报平安。"
     )
@@ -255,7 +255,7 @@ val bab272Stage3Part2Exercises = listOf(
         targetPinyin = "Shídài biànhuà hěnkuài zhǐyǒu búduàn xuéxícái búhuì luòhòu",
         targetTranslation = "Zaman berubah cepat, hanya dengan terus belajar kita tidak tertinggal.",
         sentenceWithBlank = "Zaman berubah cepat, hanya dengan terus belajar kita tidak tertinggal. (arti 落地 = ________)",
-        options = listOf("mendarat", "memulai", "membuka babak baru", "merintis"),
+        options = listOf("mendarat", "membuka babak baru", "merintis", "memulai"),
         correctAnswer = "mendarat",
         audioToSpeak = "时代变化很快只有不断学习才不会落后。"
     ),
@@ -266,7 +266,7 @@ val bab272Stage3Part2Exercises = listOf(
         targetTranslation = "Zaman berubah cepat, hanya dengan terus belajar kita tidak tertinggal.",
         targetHanzi = "时代 变化 很快 只有 不断 学习才 不会 落后",
         targetPinyin = "Shídài biànhuà hěnkuài zhǐyǒu búduàn xuéxícái búhuì luòhòu",
-        wordChips = listOf("时代:Shídài", "变化:biànhuà", "很快:hěnkuài", "只有:zhǐyǒu", "不断:búduàn", "学习才:xuéxícái", "不会:búhuì", "落后:luòhòu"),
+        wordChips = listOf("只有:zhǐyǒu", "落后:luòhòu", "学习才:xuéxícái", "变化:biànhuà", "时代:Shídài", "很快:hěnkuài", "不会:búhuì", "不断:búduàn"),
         correctAnswer = "时代,变化,很快,只有,不断,学习才,不会,落后",
         illustrationRes = 0,
         audioToSpeak = "时代变化很快只有不断学习才不会落后。"
@@ -278,7 +278,7 @@ val bab272Stage3Part2Exercises = listOf(
         targetTranslation = "Ide bagus baru menghasilkan nilai jika benar-benar terealisasi.",
         targetHanzi = "好的 想法 只有 真正 落地 才能 产生 价值",
         targetPinyin = "Hǎode xiǎngfǎ zhǐyǒu zhēnzhèng luòdì cáinéng chǎnshēng jiàzhí",
-        wordChips = listOf("好的:Hǎode", "想法:xiǎngfǎ", "只有:zhǐyǒu", "真正:zhēnzhèng", "落地:luòdì", "才能:cáinéng", "产生:chǎnshēng", "价值:jiàzhí"),
+        wordChips = listOf("好的:Hǎode", "只有:zhǐyǒu", "产生:chǎnshēng", "真正:zhēnzhèng", "想法:xiǎngfǎ", "才能:cáinéng", "落地:luòdì", "价值:jiàzhí"),
         correctAnswer = "好的,想法,只有,真正,落地,才能,产生,价值",
         audioToSpeak = "好的想法只有真正落地才能产生价值。"
     )

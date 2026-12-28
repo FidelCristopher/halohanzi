@@ -129,6 +129,34 @@ class CurriculumContractRegressionTest {
     }
 
     @Test
+    fun allSentenceBuilderWordChipsAreNotInExactAnswerOrder() {
+        val units = LearningRepository.units
+        val violations = mutableListOf<String>()
+        var checked = 0
+
+        for (i in units.indices) {
+            allExercisesOfUnit(i).forEach { (loc, ex) ->
+                if (ex.type == ExerciseType.SENTENCE_BUILDER && ex.wordChips.size > 1) {
+                    checked++
+                    val chipHanzi = ex.wordChips.map { it.substringBefore(":").trim() }
+                    if (chipHanzi.toSet().size > 1) {
+                        val ansTokens = ex.correctAnswer.split(",").map { it.trim() }.filter { it.isNotEmpty() }
+                        if (chipHanzi == ansTokens || chipHanzi.joinToString("") == ansTokens.joinToString("")) {
+                            violations.add("$loc/${ex.id}: wordChips in exact answer order (${ex.wordChips})")
+                        }
+                    }
+                }
+            }
+        }
+
+        assertTrue("Expected to check > 500 SENTENCE_BUILDER exercises, got $checked", checked > 500)
+        assertTrue(
+            "Found ${violations.size} unshuffled SENTENCE_BUILDER exercises (first 10): ${violations.take(10)}",
+            violations.isEmpty()
+        )
+    }
+
+    @Test
     fun buildChapterReviewLessonWorksForAllUnits() {
         val units = LearningRepository.units
         units.forEach { unit ->

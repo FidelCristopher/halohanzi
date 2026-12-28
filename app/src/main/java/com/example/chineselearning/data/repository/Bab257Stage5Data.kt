@@ -117,7 +117,7 @@ val bab257Stage5Part1Exercises = listOf(
         targetPinyin = "Shèjìshī wèi zhèzuò lǎojiànzhù fùyǔ le xīnde shēngmìng",
         targetTranslation = "Desainer memberikan kehidupan baru bagi bangunan tua ini.",
         sentenceWithBlank = "Desainer memberikan kehidupan baru bagi bangunan tua ini. (arti 赋予 = ________)",
-        options = listOf("memberikan makna", "puisi klasik", "puisi", "prosa"),
+        options = listOf("prosa", "puisi klasik", "puisi", "memberikan makna"),
         correctAnswer = "memberikan makna",
         audioToSpeak = "设计师为这座老建筑赋予了新的生命。"
     ),
@@ -128,7 +128,7 @@ val bab257Stage5Part1Exercises = listOf(
         targetTranslation = "Desainer memberikan kehidupan baru bagi bangunan tua ini.",
         targetHanzi = "设计师 为 这座 老建筑 赋予 了 新的 生命",
         targetPinyin = "Shèjìshī wèi zhèzuò lǎojiànzhù fùyǔ le xīnde shēngmìng",
-        wordChips = listOf("设计师:Shèjìshī", "为:wèi", "这座:zhèzuò", "老建筑:lǎojiànzhù", "赋予:fùyǔ", "了:le", "新的:xīnde", "生命:shēngmìng"),
+        wordChips = listOf("老建筑:lǎojiànzhù", "了:le", "赋予:fùyǔ", "为:wèi", "新的:xīnde", "设计师:Shèjìshī", "生命:shēngmìng", "这座:zhèzuò"),
         correctAnswer = "设计师,为,这座,老建筑,赋予,了,新的,生命",
         illustrationRes = 0,
         audioToSpeak = "设计师为这座老建筑赋予了新的生命。"
@@ -140,7 +140,7 @@ val bab257Stage5Part1Exercises = listOf(
         targetTranslation = "Dari kampus ke dunia kerja membutuhkan masa transisi adaptasi.",
         targetHanzi = "从校园 到 职场 需要 一个 适应 过渡 期",
         targetPinyin = "Cóngxiàoyuán dào zhíchǎng xūyào yígè shìyìng guòdù qī",
-        wordChips = listOf("从校园:Cóngxiàoyuán", "到:dào", "职场:zhíchǎng", "需要:xūyào", "一个:yígè", "适应:shìyìng", "过渡:guòdù", "期:qī"),
+        wordChips = listOf("职场:zhíchǎng", "适应:shìyìng", "到:dào", "过渡:guòdù", "从校园:Cóngxiàoyuán", "一个:yígè", "期:qī", "需要:xūyào"),
         correctAnswer = "从校园,到,职场,需要,一个,适应,过渡,期",
         audioToSpeak = "从校园到职场需要一个适应过渡期。"
     )
@@ -255,7 +255,7 @@ val bab257Stage5Part2Exercises = listOf(
         targetPinyin = "Měitiān jiānchí liànxí kǒuyǔ sāngèyuè xiàoguǒ fēicháng xiǎnzhù",
         targetTranslation = "Rutin berlatih berbicara setiap hari selama tiga bulan hasilnya sangat signifikan.",
         sentenceWithBlank = "Rutin berlatih berbicara setiap hari selama tiga bulan hasilnya sangat signifikan. (arti 过渡 = ________)",
-        options = listOf("transisi", "puisi klasik", "puisi", "prosa"),
+        options = listOf("puisi", "transisi", "prosa", "puisi klasik"),
         correctAnswer = "transisi",
         audioToSpeak = "每天坚持练习口语三个月效果非常显著。"
     ),
@@ -266,7 +266,7 @@ val bab257Stage5Part2Exercises = listOf(
         targetTranslation = "Rutin berlatih berbicara setiap hari selama tiga bulan hasilnya sangat signifikan.",
         targetHanzi = "每天 坚持 练习 口语 三个月 效果 非常 显著",
         targetPinyin = "Měitiān jiānchí liànxí kǒuyǔ sāngèyuè xiàoguǒ fēicháng xiǎnzhù",
-        wordChips = listOf("每天:Měitiān", "坚持:jiānchí", "练习:liànxí", "口语:kǒuyǔ", "三个月:sāngèyuè", "效果:xiàoguǒ", "非常:fēicháng", "显著:xiǎnzhù"),
+        wordChips = listOf("非常:fēicháng", "效果:xiàoguǒ", "三个月:sāngèyuè", "练习:liànxí", "每天:Měitiān", "显著:xiǎnzhù", "坚持:jiānchí", "口语:kǒuyǔ"),
         correctAnswer = "每天,坚持,练习,口语,三个月,效果,非常,显著",
         illustrationRes = 0,
         audioToSpeak = "每天坚持练习口语三个月效果非常显著。"
@@ -278,7 +278,7 @@ val bab257Stage5Part2Exercises = listOf(
         targetTranslation = "Transisi antara kedua paragraf artikel ini sangat halus.",
         targetHanzi = "文章 这两段 之间 的 过渡 非常 自然",
         targetPinyin = "Wénzhāng zhèliǎngduàn zhījiān de guòdù fēicháng zìrán",
-        wordChips = listOf("文章:Wénzhāng", "这两段:zhèliǎngduàn", "之间:zhījiān", "的:de", "过渡:guòdù", "非常:fēicháng", "自然:zìrán"),
+        wordChips = listOf("之间:zhījiān", "过渡:guòdù", "非常:fēicháng", "这两段:zhèliǎngduàn", "文章:Wénzhāng", "的:de", "自然:zìrán"),
         correctAnswer = "文章,这两段,之间,的,过渡,非常,自然",
         audioToSpeak = "文章这两段之间的过渡非常自然。"
     )

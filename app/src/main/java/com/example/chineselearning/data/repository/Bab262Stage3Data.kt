@@ -117,7 +117,7 @@ val bab262Stage3Part1Exercises = listOf(
         targetPinyin = "Shānjiān xiǎoxī de quánshuǐ fēicháng qīngnéng kànjiàn xiǎoyú",
         targetTranslation = "Air mata air sungai gunung sangat jernih sampai ikan kecil terlihat.",
         sentenceWithBlank = "Air mata air sungai gunung sangat jernih sampai ikan kecil terlihat. (arti 清 = ________)",
-        options = listOf("jernih", "bahasa ibu", "tertulis", "profil singkat"),
+        options = listOf("jernih", "tertulis", "bahasa ibu", "profil singkat"),
         correctAnswer = "jernih",
         audioToSpeak = "山间小溪的泉水非常清能看见小鱼。"
     ),
@@ -128,7 +128,7 @@ val bab262Stage3Part1Exercises = listOf(
         targetTranslation = "Air mata air sungai gunung sangat jernih sampai ikan kecil terlihat.",
         targetHanzi = "山间 小溪 的 泉水 非常 清能 看见 小鱼",
         targetPinyin = "Shānjiān xiǎoxī de quánshuǐ fēicháng qīngnéng kànjiàn xiǎoyú",
-        wordChips = listOf("山间:Shānjiān", "小溪:xiǎoxī", "的:de", "泉水:quánshuǐ", "非常:fēicháng", "清能:qīngnéng", "看见:kànjiàn", "小鱼:xiǎoyú"),
+        wordChips = listOf("非常:fēicháng", "清能:qīngnéng", "的:de", "泉水:quánshuǐ", "看见:kànjiàn", "小溪:xiǎoxī", "山间:Shānjiān", "小鱼:xiǎoyú"),
         correctAnswer = "山间,小溪,的,泉水,非常,清能,看见,小鱼",
         illustrationRes = 0,
         audioToSpeak = "山间小溪的泉水非常清能看见小鱼。"
@@ -140,7 +140,7 @@ val bab262Stage3Part1Exercises = listOf(
         targetTranslation = "Foto yang diambil kamera baru ini sangat jelas dan tajam.",
         targetHanzi = "这部 新 相机 拍 出来的 照片 非常 清晰",
         targetPinyin = "Zhèbù xīn xiàngjī pāi chūláide zhàopiàn fēicháng qīngxī",
-        wordChips = listOf("这部:Zhèbù", "新:xīn", "相机:xiàngjī", "拍:pāi", "出来的:chūláide", "照片:zhàopiàn", "非常:fēicháng", "清晰:qīngxī"),
+        wordChips = listOf("非常:fēicháng", "清晰:qīngxī", "相机:xiàngjī", "照片:zhàopiàn", "新:xīn", "出来的:chūláide", "这部:Zhèbù", "拍:pāi"),
         correctAnswer = "这部,新,相机,拍,出来的,照片,非常,清晰",
         audioToSpeak = "这部新相机拍出来的照片非常清晰。"
     )
@@ -255,7 +255,7 @@ val bab262Stage3Part2Exercises = listOf(
         targetPinyin = "Jīntiān tiānqì qínglǎng fēicháng shìhé qù jiāowài fàngfēngzheng",
         targetTranslation = "Cuaca hari ini cerah, sangat cocok bermain layang-layang di luar kota.",
         sentenceWithBlank = "Cuaca hari ini cerah, sangat cocok bermain layang-layang di luar kota. (arti 清晰 = ________)",
-        options = listOf("jelas dan tajam", "bahasa ibu", "tertulis", "profil singkat"),
+        options = listOf("tertulis", "bahasa ibu", "jelas dan tajam", "profil singkat"),
         correctAnswer = "jelas dan tajam",
         audioToSpeak = "今天天气晴朗非常适合去郊外放风筝。"
     ),
@@ -266,7 +266,7 @@ val bab262Stage3Part2Exercises = listOf(
         targetTranslation = "Cuaca hari ini cerah, sangat cocok bermain layang-layang di luar kota.",
         targetHanzi = "今天 天气 晴朗 非常 适合 去 郊外 放风筝",
         targetPinyin = "Jīntiān tiānqì qínglǎng fēicháng shìhé qù jiāowài fàngfēngzheng",
-        wordChips = listOf("今天:Jīntiān", "天气:tiānqì", "晴朗:qínglǎng", "非常:fēicháng", "适合:shìhé", "去:qù", "郊外:jiāowài", "放风筝:fàngfēngzheng"),
+        wordChips = listOf("非常:fēicháng", "天气:tiānqì", "去:qù", "今天:Jīntiān", "适合:shìhé", "郊外:jiāowài", "晴朗:qínglǎng", "放风筝:fàngfēngzheng"),
         correctAnswer = "今天,天气,晴朗,非常,适合,去,郊外,放风筝",
         illustrationRes = 0,
         audioToSpeak = "今天天气晴朗非常适合去郊外放风筝。"
@@ -278,7 +278,7 @@ val bab262Stage3Part2Exercises = listOf(
         targetTranslation = "Meski sudah bertahun-tahun berlalu, kenangan ini tetap sangat jelas.",
         targetHanzi = "虽然 过去 多年 这段 回忆 依然 很 清晰",
         targetPinyin = "Suīrán guòqù duōnián zhèduàn huíyì yīrán hěn qīngxī",
-        wordChips = listOf("虽然:Suīrán", "过去:guòqù", "多年:duōnián", "这段:zhèduàn", "回忆:huíyì", "依然:yīrán", "很:hěn", "清晰:qīngxī"),
+        wordChips = listOf("清晰:qīngxī", "回忆:huíyì", "很:hěn", "依然:yīrán", "这段:zhèduàn", "多年:duōnián", "虽然:Suīrán", "过去:guòqù"),
         correctAnswer = "虽然,过去,多年,这段,回忆,依然,很,清晰",
         audioToSpeak = "虽然过去多年这段回忆依然很清晰。"
     )

@@ -117,7 +117,7 @@ val bab247Stage2Part1Exercises = listOf(
         targetPinyin = "Cáipàn de pànfá fēicháng gōngzhèng yíngdé dàjiā rènkě",
         targetTranslation = "Keputusan wasit sangat adil dan diakui semua orang.",
         sentenceWithBlank = "Keputusan wasit sangat adil dan diakui semua orang. (arti 公正 = ________)",
-        options = listOf("adil", "kasus", "arsip", "mengecek"),
+        options = listOf("mengecek", "adil", "arsip", "kasus"),
         correctAnswer = "adil",
         audioToSpeak = "裁判的判罚非常公正赢得大家认可。"
     ),
@@ -128,7 +128,7 @@ val bab247Stage2Part1Exercises = listOf(
         targetTranslation = "Keputusan wasit sangat adil dan diakui semua orang.",
         targetHanzi = "裁判 的 判罚 非常 公正 赢得 大家 认可",
         targetPinyin = "Cáipàn de pànfá fēicháng gōngzhèng yíngdé dàjiā rènkě",
-        wordChips = listOf("裁判:Cáipàn", "的:de", "判罚:pànfá", "非常:fēicháng", "公正:gōngzhèng", "赢得:yíngdé", "大家:dàjiā", "认可:rènkě"),
+        wordChips = listOf("大家:dàjiā", "赢得:yíngdé", "判罚:pànfá", "认可:rènkě", "非常:fēicháng", "公正:gōngzhèng", "的:de", "裁判:Cáipàn"),
         correctAnswer = "裁判,的,判罚,非常,公正,赢得,大家,认可",
         illustrationRes = 0,
         audioToSpeak = "裁判的判罚非常公正赢得大家认可。"
@@ -140,7 +140,7 @@ val bab247Stage2Part1Exercises = listOf(
         targetTranslation = "Dia adalah pemuda baik yang penuh rasa keadilan.",
         targetHanzi = "他是 一个 充满 正义 感 的 好 青年",
         targetPinyin = "Tāshì yígè chōngmǎn zhèngyì gǎn de hǎo qīngnián",
-        wordChips = listOf("他是:Tāshì", "一个:yígè", "充满:chōngmǎn", "正义:zhèngyì", "感:gǎn", "的:de", "好:hǎo", "青年:qīngnián"),
+        wordChips = listOf("正义:zhèngyì", "一个:yígè", "好:hǎo", "的:de", "他是:Tāshì", "充满:chōngmǎn", "青年:qīngnián", "感:gǎn"),
         correctAnswer = "他是,一个,充满,正义,感,的,好,青年",
         audioToSpeak = "他是一个充满正义感的好青年。"
     )
@@ -255,7 +255,7 @@ val bab247Stage2Part2Exercises = listOf(
         targetPinyin = "Qǐngbǎ shēnfènzhèng de zhèngmiàn hé fǎnmiàn dōu fùyìn",
         targetTranslation = "Tolong fotokopi sisi depan dan belakang kartu identitas.",
         sentenceWithBlank = "Tolong fotokopi sisi depan dan belakang kartu identitas. (arti 正义 = ________)",
-        options = listOf("keadilan", "kasus", "arsip", "mengecek"),
+        options = listOf("arsip", "keadilan", "kasus", "mengecek"),
         correctAnswer = "keadilan",
         audioToSpeak = "请把身份证的正面和反面都复印。"
     ),
@@ -266,7 +266,7 @@ val bab247Stage2Part2Exercises = listOf(
         targetTranslation = "Tolong fotokopi sisi depan dan belakang kartu identitas.",
         targetHanzi = "请把 身份证 的 正面 和 反面 都 复印",
         targetPinyin = "Qǐngbǎ shēnfènzhèng de zhèngmiàn hé fǎnmiàn dōu fùyìn",
-        wordChips = listOf("请把:Qǐngbǎ", "身份证:shēnfènzhèng", "的:de", "正面:zhèngmiàn", "和:hé", "反面:fǎnmiàn", "都:dōu", "复印:fùyìn"),
+        wordChips = listOf("正面:zhèngmiàn", "反面:fǎnmiàn", "复印:fùyìn", "的:de", "请把:Qǐngbǎ", "都:dōu", "身份证:shēnfènzhèng", "和:hé"),
         correctAnswer = "请把,身份证,的,正面,和,反面,都,复印",
         illustrationRes = 0,
         audioToSpeak = "请把身份证的正面和反面都复印。"
@@ -278,7 +278,7 @@ val bab247Stage2Part2Exercises = listOf(
         targetTranslation = "Kita harus menghadapi hidup dengan sikap positif.",
         targetHanzi = "我们 应该用 正面 积极 的 心态 面对 生活",
         targetPinyin = "Wǒmen yīnggāiyòng zhèngmiàn jījí de xīntài miànduì shēnghuó",
-        wordChips = listOf("我们:Wǒmen", "应该用:yīnggāiyòng", "正面:zhèngmiàn", "积极:jījí", "的:de", "心态:xīntài", "面对:miànduì", "生活:shēnghuó"),
+        wordChips = listOf("心态:xīntài", "的:de", "正面:zhèngmiàn", "应该用:yīnggāiyòng", "生活:shēnghuó", "积极:jījí", "我们:Wǒmen", "面对:miànduì"),
         correctAnswer = "我们,应该用,正面,积极,的,心态,面对,生活",
         audioToSpeak = "我们应该用正面积极的心态面对生活。"
     )

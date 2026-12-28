@@ -117,7 +117,7 @@ val bab260Stage1Part1Exercises = listOf(
         targetPinyin = "Wàichū lǚyóu shí wǒmen yào zuòdào wénmíng yóulǎn",
         targetTranslation = "Saat berwisata, kita harus menjaga sikap berwisata yang beradab.",
         sentenceWithBlank = "Saat berwisata, kita harus menjaga sikap berwisata yang beradab. (arti 文明 = ________)",
-        options = listOf("peradaban", "benda cagar budaya", "situs bersejarah", "dinasti"),
+        options = listOf("situs bersejarah", "benda cagar budaya", "peradaban", "dinasti"),
         correctAnswer = "peradaban",
         audioToSpeak = "外出旅游时我们要做到文明游览。"
     ),
@@ -128,7 +128,7 @@ val bab260Stage1Part1Exercises = listOf(
         targetTranslation = "Saat berwisata, kita harus menjaga sikap berwisata yang beradab.",
         targetHanzi = "外出 旅游 时 我们 要 做到 文明 游览",
         targetPinyin = "Wàichū lǚyóu shí wǒmen yào zuòdào wénmíng yóulǎn",
-        wordChips = listOf("外出:Wàichū", "旅游:lǚyóu", "时:shí", "我们:wǒmen", "要:yào", "做到:zuòdào", "文明:wénmíng", "游览:yóulǎn"),
+        wordChips = listOf("游览:yóulǎn", "时:shí", "文明:wénmíng", "旅游:lǚyóu", "做到:zuòdào", "要:yào", "我们:wǒmen", "外出:Wàichū"),
         correctAnswer = "外出,旅游,时,我们,要,做到,文明,游览",
         illustrationRes = 0,
         audioToSpeak = "外出旅游时我们要做到文明游览。"
@@ -140,7 +140,7 @@ val bab260Stage1Part1Exercises = listOf(
         targetTranslation = "Di museum tersimpan banyak artefak kuno yang sangat indah.",
         targetHanzi = "博物馆 里 珍藏 着 许多 精美的 古代 文物",
         targetPinyin = "Bówùguǎn lǐ zhēncáng zhe xǔduō jīngměide gǔdài wénwù",
-        wordChips = listOf("博物馆:Bówùguǎn", "里:lǐ", "珍藏:zhēncáng", "着:zhe", "许多:xǔduō", "精美的:jīngměide", "古代:gǔdài", "文物:wénwù"),
+        wordChips = listOf("珍藏:zhēncáng", "里:lǐ", "古代:gǔdài", "着:zhe", "许多:xǔduō", "博物馆:Bówùguǎn", "文物:wénwù", "精美的:jīngměide"),
         correctAnswer = "博物馆,里,珍藏,着,许多,精美的,古代,文物",
         audioToSpeak = "博物馆里珍藏着许多精美的古代文物。"
     )
@@ -255,7 +255,7 @@ val bab260Stage1Part2Exercises = listOf(
         targetPinyin = "Xī'ān yōngyǒu Bīngmǎyǒng děng zhòngduō zhùmíngde míngshèng gǔjì",
         targetTranslation = "Xi'an memiliki banyak situs bersejarah terkenal seperti Prajurit Terakota.",
         sentenceWithBlank = "Xi'an memiliki banyak situs bersejarah terkenal seperti Prajurit Terakota. (arti 文物 = ________)",
-        options = listOf("benda cagar budaya", "peradaban", "situs bersejarah", "dinasti"),
+        options = listOf("benda cagar budaya", "situs bersejarah", "dinasti", "peradaban"),
         correctAnswer = "benda cagar budaya",
         audioToSpeak = "西安拥有兵马俑等众多著名的名胜古迹。"
     ),
@@ -266,7 +266,7 @@ val bab260Stage1Part2Exercises = listOf(
         targetTranslation = "Xi'an memiliki banyak situs bersejarah terkenal seperti Prajurit Terakota.",
         targetHanzi = "西安 拥有 兵马俑 等 众多 著名的 名胜 古迹",
         targetPinyin = "Xī'ān yōngyǒu Bīngmǎyǒng děng zhòngduō zhùmíngde míngshèng gǔjì",
-        wordChips = listOf("西安:Xī'ān", "拥有:yōngyǒu", "兵马俑:Bīngmǎyǒng", "等:děng", "众多:zhòngduō", "著名的:zhùmíngde", "名胜:míngshèng", "古迹:gǔjì"),
+        wordChips = listOf("兵马俑:Bīngmǎyǒng", "西安:Xī'ān", "众多:zhòngduō", "拥有:yōngyǒu", "名胜:míngshèng", "古迹:gǔjì", "等:děng", "著名的:zhùmíngde"),
         correctAnswer = "西安,拥有,兵马俑,等,众多,著名的,名胜,古迹",
         illustrationRes = 0,
         audioToSpeak = "西安拥有兵马俑等众多著名的名胜古迹。"
@@ -278,7 +278,7 @@ val bab260Stage1Part2Exercises = listOf(
         targetTranslation = "Saat mengunjungi pameran, mohon jangan menyentuh artefak berharga.",
         targetHanzi = "参观 展览 时 请 勿 触摸 珍贵 文物",
         targetPinyin = "Cānguān zhǎnlǎn shí qǐng wù chùmō zhēnguì wénwù",
-        wordChips = listOf("参观:Cānguān", "展览:zhǎnlǎn", "时:shí", "请:qǐng", "勿:wù", "触摸:chùmō", "珍贵:zhēnguì", "文物:wénwù"),
+        wordChips = listOf("勿:wù", "请:qǐng", "展览:zhǎnlǎn", "参观:Cānguān", "文物:wénwù", "触摸:chùmō", "时:shí", "珍贵:zhēnguì"),
         correctAnswer = "参观,展览,时,请,勿,触摸,珍贵,文物",
         audioToSpeak = "参观展览时请勿触摸珍贵文物。"
     )

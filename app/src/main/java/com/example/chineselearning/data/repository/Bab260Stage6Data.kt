@@ -117,7 +117,7 @@ val bab260Stage6Part1Exercises = listOf(
         targetPinyin = "Nǚ'ér juǎnjuǎnde tóufa shì yíchuán le māma",
         targetTranslation = "Rambut keriting putrinya adalah warisan genetik dari ibunya.",
         sentenceWithBlank = "Rambut keriting putrinya adalah warisan genetik dari ibunya. (arti 遗传 = ________)",
-        options = listOf("warisan genetik", "peradaban", "benda cagar budaya", "situs bersejarah"),
+        options = listOf("situs bersejarah", "warisan genetik", "benda cagar budaya", "peradaban"),
         correctAnswer = "warisan genetik",
         audioToSpeak = "女儿卷卷的头发是遗传了妈妈。"
     ),
@@ -128,7 +128,7 @@ val bab260Stage6Part1Exercises = listOf(
         targetTranslation = "Rambut keriting putrinya adalah warisan genetik dari ibunya.",
         targetHanzi = "女儿 卷卷的 头发 是 遗传 了 妈妈",
         targetPinyin = "Nǚ'ér juǎnjuǎnde tóufa shì yíchuán le māma",
-        wordChips = listOf("女儿:Nǚ'ér", "卷卷的:juǎnjuǎnde", "头发:tóufa", "是:shì", "遗传:yíchuán", "了:le", "妈妈:māma"),
+        wordChips = listOf("卷卷的:juǎnjuǎnde", "女儿:Nǚ'ér", "头发:tóufa", "了:le", "是:shì", "妈妈:māma", "遗传:yíchuán"),
         correctAnswer = "女儿,卷卷的,头发,是,遗传,了,妈妈",
         illustrationRes = 0,
         audioToSpeak = "女儿卷卷的头发是遗传了妈妈。"
@@ -140,7 +140,7 @@ val bab260Stage6Part1Exercises = listOf(
         targetTranslation = "Koridor baru diganti lampu penerangan sensor sehingga malam hari sangat terang.",
         targetHanzi = "走廊 新 换了 感应 照明灯 晚上 很 亮",
         targetPinyin = "Zǒuláng xīn huànle gǎnyìng zhàomíngdēng wǎnshang hěn liàng",
-        wordChips = listOf("走廊:Zǒuláng", "新:xīn", "换了:huànle", "感应:gǎnyìng", "照明灯:zhàomíngdēng", "晚上:wǎnshang", "很:hěn", "亮:liàng"),
+        wordChips = listOf("走廊:Zǒuláng", "照明灯:zhàomíngdēng", "感应:gǎnyìng", "换了:huànle", "新:xīn", "很:hěn", "亮:liàng", "晚上:wǎnshang"),
         correctAnswer = "走廊,新,换了,感应,照明灯,晚上,很,亮",
         audioToSpeak = "走廊新换了感应照明灯晚上很亮。"
     )
@@ -255,7 +255,7 @@ val bab260Stage6Part2Exercises = listOf(
         targetPinyin = "Guǎngchǎng zhōngyāng jiànyǒu yízuò piàoliangde yīnyuè pēnquán",
         targetTranslation = "Di tengah alun-alun terdapat air mancur musik yang indah.",
         sentenceWithBlank = "Di tengah alun-alun terdapat air mancur musik yang indah. (arti 照明 = ________)",
-        options = listOf("penerangan", "peradaban", "benda cagar budaya", "situs bersejarah"),
+        options = listOf("peradaban", "situs bersejarah", "benda cagar budaya", "penerangan"),
         correctAnswer = "penerangan",
         audioToSpeak = "广场中央建有一座漂亮的音乐喷泉。"
     ),
@@ -266,7 +266,7 @@ val bab260Stage6Part2Exercises = listOf(
         targetTranslation = "Di tengah alun-alun terdapat air mancur musik yang indah.",
         targetHanzi = "广场 中央 建有 一座 漂亮的 音乐 喷泉",
         targetPinyin = "Guǎngchǎng zhōngyāng jiànyǒu yízuò piàoliangde yīnyuè pēnquán",
-        wordChips = listOf("广场:Guǎngchǎng", "中央:zhōngyāng", "建有:jiànyǒu", "一座:yízuò", "漂亮的:piàoliangde", "音乐:yīnyuè", "喷泉:pēnquán"),
+        wordChips = listOf("喷泉:pēnquán", "漂亮的:piàoliangde", "建有:jiànyǒu", "音乐:yīnyuè", "中央:zhōngyāng", "一座:yízuò", "广场:Guǎngchǎng"),
         correctAnswer = "广场,中央,建有,一座,漂亮的,音乐,喷泉",
         illustrationRes = 0,
         audioToSpeak = "广场中央建有一座漂亮的音乐喷泉。"
@@ -278,7 +278,7 @@ val bab260Stage6Part2Exercises = listOf(
         targetTranslation = "Saat berkemah ingat bawa senter terang untuk penerangan.",
         targetHanzi = "露营 时 记得 带上 强光 手电筒 用于 照明",
         targetPinyin = "Lùyíng shí jìde dàishàng qiángguāng shǒudiàntǒng yòngyú zhàomíng",
-        wordChips = listOf("露营:Lùyíng", "时:shí", "记得:jìde", "带上:dàishàng", "强光:qiángguāng", "手电筒:shǒudiàntǒng", "用于:yòngyú", "照明:zhàomíng"),
+        wordChips = listOf("露营:Lùyíng", "用于:yòngyú", "手电筒:shǒudiàntǒng", "照明:zhàomíng", "带上:dàishàng", "记得:jìde", "时:shí", "强光:qiángguāng"),
         correctAnswer = "露营,时,记得,带上,强光,手电筒,用于,照明",
         audioToSpeak = "露营时记得带上强光手电筒用于照明。"
     )

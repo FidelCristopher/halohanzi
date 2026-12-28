@@ -117,7 +117,7 @@ val bab245Stage4Part1Exercises = listOf(
         targetPinyin = "Tā měitiān yào chǔlǐ hěnduō rìcháng xíngzhèng shìwù",
         targetTranslation = "Dia setiap hari harus menangani banyak urusan administrasi harian.",
         sentenceWithBlank = "Dia setiap hari harus menangani banyak urusan administrasi harian. (arti 事务 = ________)",
-        options = listOf("urusan", "gudang", "menyimpan persediaan", "menyimpan data"),
+        options = listOf("urusan", "menyimpan data", "gudang", "menyimpan persediaan"),
         correctAnswer = "urusan",
         audioToSpeak = "他每天要处理很多日常行政事务。"
     ),
@@ -128,7 +128,7 @@ val bab245Stage4Part1Exercises = listOf(
         targetTranslation = "Dia setiap hari harus menangani banyak urusan administrasi harian.",
         targetHanzi = "他 每天 要 处理 很多 日常 行政 事务",
         targetPinyin = "Tā měitiān yào chǔlǐ hěnduō rìcháng xíngzhèng shìwù",
-        wordChips = listOf("他:Tā", "每天:měitiān", "要:yào", "处理:chǔlǐ", "很多:hěnduō", "日常:rìcháng", "行政:xíngzhèng", "事务:shìwù"),
+        wordChips = listOf("行政:xíngzhèng", "日常:rìcháng", "事务:shìwù", "他:Tā", "要:yào", "处理:chǔlǐ", "每天:měitiān", "很多:hěnduō"),
         correctAnswer = "他,每天,要,处理,很多,日常,行政,事务",
         illustrationRes = 0,
         audioToSpeak = "他每天要处理很多日常行政事务。"
@@ -140,7 +140,7 @@ val bab245Stage4Part1Exercises = listOf(
         targetTranslation = "Apa pun jabatan yang diemban, harus dikerjakan dengan sungguh-sungguh.",
         targetHanzi = "无论 担任 什么 职务 都 要 认真 负责",
         targetPinyin = "Wúlùn dānrèn shénme zhíwù dōu yào rènzhēn fùzé",
-        wordChips = listOf("无论:Wúlùn", "担任:dānrèn", "什么:shénme", "职务:zhíwù", "都:dōu", "要:yào", "认真:rènzhēn", "负责:fùzé"),
+        wordChips = listOf("职务:zhíwù", "认真:rènzhēn", "都:dōu", "无论:Wúlùn", "担任:dānrèn", "负责:fùzé", "要:yào", "什么:shénme"),
         correctAnswer = "无论,担任,什么,职务,都,要,认真,负责",
         audioToSpeak = "无论担任什么职务都要认真负责。"
     )
@@ -255,7 +255,7 @@ val bab245Stage4Part2Exercises = listOf(
         targetPinyin = "Fùmǔ yào wèi háizi shùlì liánghǎode bǎngyàng",
         targetTranslation = "Orang tua harus memberikan teladan yang baik bagi anak-anak.",
         sentenceWithBlank = "Orang tua harus memberikan teladan yang baik bagi anak-anak. (arti 职务 = ________)",
-        options = listOf("jabatan", "gudang", "menyimpan persediaan", "menyimpan data"),
+        options = listOf("gudang", "jabatan", "menyimpan persediaan", "menyimpan data"),
         correctAnswer = "jabatan",
         audioToSpeak = "父母要为孩子树立良好的榜样。"
     ),
@@ -266,7 +266,7 @@ val bab245Stage4Part2Exercises = listOf(
         targetTranslation = "Orang tua harus memberikan teladan yang baik bagi anak-anak.",
         targetHanzi = "父母 要 为 孩子 树立 良好的 榜样",
         targetPinyin = "Fùmǔ yào wèi háizi shùlì liánghǎode bǎngyàng",
-        wordChips = listOf("父母:Fùmǔ", "要:yào", "为:wèi", "孩子:háizi", "树立:shùlì", "良好的:liánghǎode", "榜样:bǎngyàng"),
+        wordChips = listOf("良好的:liánghǎode", "要:yào", "榜样:bǎngyàng", "孩子:háizi", "树立:shùlì", "为:wèi", "父母:Fùmǔ"),
         correctAnswer = "父母,要,为,孩子,树立,良好的,榜样",
         illustrationRes = 0,
         audioToSpeak = "父母要为孩子树立良好的榜样。"
@@ -278,7 +278,7 @@ val bab245Stage4Part2Exercises = listOf(
         targetTranslation = "Layanan berkualitas membantu merek membangun reputasi baik.",
         targetHanzi = "优质的 服务 帮 品牌 树立 了 好 口碑",
         targetPinyin = "Yōuzhìde fúwù bāng pǐnpái shùlì le hǎo kǒubēi",
-        wordChips = listOf("优质的:Yōuzhìde", "服务:fúwù", "帮:bāng", "品牌:pǐnpái", "树立:shùlì", "了:le", "好:hǎo", "口碑:kǒubēi"),
+        wordChips = listOf("帮:bāng", "好:hǎo", "品牌:pǐnpái", "树立:shùlì", "优质的:Yōuzhìde", "服务:fúwù", "了:le", "口碑:kǒubēi"),
         correctAnswer = "优质的,服务,帮,品牌,树立,了,好,口碑",
         audioToSpeak = "优质的服务帮品牌树立了好口碑。"
     )

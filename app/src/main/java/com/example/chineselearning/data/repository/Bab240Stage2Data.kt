@@ -117,7 +117,7 @@ val bab240Stage2Part1Exercises = listOf(
         targetPinyin = "Jīntiān gǔshì hángqíng búcuò hěnduō bǎnkuài shàngzhǎng",
         targetTranslation = "Kondisi pasar saham hari ini bagus, banyak sektor naik.",
         sentenceWithBlank = "Kondisi pasar saham hari ini bagus, banyak sektor naik. (arti 股市 = ________)",
-        options = listOf("pasar saham", "laris manis", "mempromosikan", "produk olahan"),
+        options = listOf("laris manis", "mempromosikan", "produk olahan", "pasar saham"),
         correctAnswer = "pasar saham",
         audioToSpeak = "今天股市行情不错很多板块上涨。"
     ),
@@ -128,7 +128,7 @@ val bab240Stage2Part1Exercises = listOf(
         targetTranslation = "Kondisi pasar saham hari ini bagus, banyak sektor naik.",
         targetHanzi = "今天 股市 行情 不错 很多 板块 上涨",
         targetPinyin = "Jīntiān gǔshì hángqíng búcuò hěnduō bǎnkuài shàngzhǎng",
-        wordChips = listOf("今天:Jīntiān", "股市:gǔshì", "行情:hángqíng", "不错:búcuò", "很多:hěnduō", "板块:bǎnkuài", "上涨:shàngzhǎng"),
+        wordChips = listOf("今天:Jīntiān", "上涨:shàngzhǎng", "行情:hángqíng", "板块:bǎnkuài", "不错:búcuò", "很多:hěnduō", "股市:gǔshì"),
         correctAnswer = "今天,股市,行情,不错,很多,板块,上涨",
         illustrationRes = 0,
         audioToSpeak = "今天股市行情不错很多板块上涨。"
@@ -140,7 +140,7 @@ val bab240Stage2Part1Exercises = listOf(
         targetTranslation = "Karena perubahan rencana, kami membatalkan pesanan sebelumnya.",
         targetHanzi = "因为 计划 变更 我们 撤销 了 原先的 订单",
         targetPinyin = "Yīnwèi jìhuà biàngēng wǒmen chèxiāo le yuánxiānde dìngdān",
-        wordChips = listOf("因为:Yīnwèi", "计划:jìhuà", "变更:biàngēng", "我们:wǒmen", "撤销:chèxiāo", "了:le", "原先的:yuánxiānde", "订单:dìngdān"),
+        wordChips = listOf("因为:Yīnwèi", "原先的:yuánxiānde", "了:le", "变更:biàngēng", "计划:jìhuà", "我们:wǒmen", "订单:dìngdān", "撤销:chèxiāo"),
         correctAnswer = "因为,计划,变更,我们,撤销,了,原先的,订单",
         audioToSpeak = "因为计划变更我们撤销了原先的订单。"
     )
@@ -255,7 +255,7 @@ val bab240Stage2Part2Exercises = listOf(
         targetPinyin = "Zhèjiā xīnkāi de shūdiàn zhèngzài zhāo jiānzhí diànyuán",
         targetTranslation = "Toko buku yang baru buka ini sedang merekrut pegawai paruh waktu.",
         sentenceWithBlank = "Toko buku yang baru buka ini sedang merekrut pegawai paruh waktu. (arti 撤销 = ________)",
-        options = listOf("membatalkan", "laris manis", "mempromosikan", "produk olahan"),
+        options = listOf("membatalkan", "mempromosikan", "produk olahan", "laris manis"),
         correctAnswer = "membatalkan",
         audioToSpeak = "这家新开的书店正在招兼职店员。"
     ),
@@ -266,7 +266,7 @@ val bab240Stage2Part2Exercises = listOf(
         targetTranslation = "Toko buku yang baru buka ini sedang merekrut pegawai paruh waktu.",
         targetHanzi = "这家 新开 的 书店 正在 招 兼职 店员",
         targetPinyin = "Zhèjiā xīnkāi de shūdiàn zhèngzài zhāo jiānzhí diànyuán",
-        wordChips = listOf("这家:Zhèjiā", "新开:xīnkāi", "的:de", "书店:shūdiàn", "正在:zhèngzài", "招:zhāo", "兼职:jiānzhí", "店员:diànyuán"),
+        wordChips = listOf("招:zhāo", "正在:zhèngzài", "兼职:jiānzhí", "店员:diànyuán", "这家:Zhèjiā", "新开:xīnkāi", "书店:shūdiàn", "的:de"),
         correctAnswer = "这家,新开,的,书店,正在,招,兼职,店员",
         illustrationRes = 0,
         audioToSpeak = "这家新开的书店正在招兼职店员。"
@@ -278,7 +278,7 @@ val bab240Stage2Part2Exercises = listOf(
         targetTranslation = "Jika kamu berubah pikiran, permohonan bisa dibatalkan kapan saja.",
         targetHanzi = "如果你 改变 主意 随时 可以 撤销 申请",
         targetPinyin = "Rúguǒnǐ gǎibiàn zhǔyì suíshí kěyǐ chèxiāo shēnqǐng",
-        wordChips = listOf("如果你:Rúguǒnǐ", "改变:gǎibiàn", "主意:zhǔyì", "随时:suíshí", "可以:kěyǐ", "撤销:chèxiāo", "申请:shēnqǐng"),
+        wordChips = listOf("申请:shēnqǐng", "随时:suíshí", "主意:zhǔyì", "可以:kěyǐ", "改变:gǎibiàn", "撤销:chèxiāo", "如果你:Rúguǒnǐ"),
         correctAnswer = "如果你,改变,主意,随时,可以,撤销,申请",
         audioToSpeak = "如果你改变主意随时可以撤销申请。"
     )

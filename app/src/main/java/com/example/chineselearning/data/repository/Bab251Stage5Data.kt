@@ -117,7 +117,7 @@ val bab251Stage5Part1Exercises = listOf(
         targetPinyin = "Zhèshì yídào fēicháng diǎnxíng de Sìchuān jiāchángcài",
         targetTranslation = "Ini adalah hidangan rumahan yang sangat khas Sichuan.",
         sentenceWithBlank = "Ini adalah hidangan rumahan yang sangat khas Sichuan. (arti 典型 = ________)",
-        options = listOf("khas", "warga negara", "demokrasi", "setara"),
+        options = listOf("demokrasi", "setara", "warga negara", "khas"),
         correctAnswer = "khas",
         audioToSpeak = "这是一道非常典型的四川家常菜。"
     ),
@@ -128,7 +128,7 @@ val bab251Stage5Part1Exercises = listOf(
         targetTranslation = "Ini adalah hidangan rumahan yang sangat khas Sichuan.",
         targetHanzi = "这是 一道 非常 典型 的 四川 家常菜",
         targetPinyin = "Zhèshì yídào fēicháng diǎnxíng de Sìchuān jiāchángcài",
-        wordChips = listOf("这是:Zhèshì", "一道:yídào", "非常:fēicháng", "典型:diǎnxíng", "的:de", "四川:Sìchuān", "家常菜:jiāchángcài"),
+        wordChips = listOf("非常:fēicháng", "一道:yídào", "四川:Sìchuān", "家常菜:jiāchángcài", "典型:diǎnxíng", "这是:Zhèshì", "的:de"),
         correctAnswer = "这是,一道,非常,典型,的,四川,家常菜",
         illustrationRes = 0,
         audioToSpeak = "这是一道非常典型的四川家常菜。"
@@ -140,7 +140,7 @@ val bab251Stage5Part1Exercises = listOf(
         targetTranslation = "Saya baru tiba di halte, busnya pas sekali datang.",
         targetHanzi = "我 刚 到 车站 公交车 就 恰好 来了",
         targetPinyin = "Wǒ gāng dào chēzhàn gōngjiāochē jiù qiàhǎo láile",
-        wordChips = listOf("我:Wǒ", "刚:gāng", "到:dào", "车站:chēzhàn", "公交车:gōngjiāochē", "就:jiù", "恰好:qiàhǎo", "来了:láile"),
+        wordChips = listOf("就:jiù", "到:dào", "来了:láile", "恰好:qiàhǎo", "刚:gāng", "公交车:gōngjiāochē", "车站:chēzhàn", "我:Wǒ"),
         correctAnswer = "我,刚,到,车站,公交车,就,恰好,来了",
         audioToSpeak = "我刚到车站公交车就恰好来了。"
     )
@@ -255,7 +255,7 @@ val bab251Stage5Part2Exercises = listOf(
         targetPinyin = "Zhèngfāngxíng de sìtiáo biān chángdù wánquán xiāngděng",
         targetTranslation = "Keempat sisi persegi memiliki panjang yang sama persis.",
         sentenceWithBlank = "Keempat sisi persegi memiliki panjang yang sama persis. (arti 恰好 = ________)",
-        options = listOf("kebetulan", "warga negara", "demokrasi", "setara"),
+        options = listOf("demokrasi", "warga negara", "setara", "kebetulan"),
         correctAnswer = "kebetulan",
         audioToSpeak = "正方形的四条边长度完全相等。"
     ),
@@ -266,7 +266,7 @@ val bab251Stage5Part2Exercises = listOf(
         targetTranslation = "Keempat sisi persegi memiliki panjang yang sama persis.",
         targetHanzi = "正方形 的 四条 边 长度 完全 相等",
         targetPinyin = "Zhèngfāngxíng de sìtiáo biān chángdù wánquán xiāngděng",
-        wordChips = listOf("正方形:Zhèngfāngxíng", "的:de", "四条:sìtiáo", "边:biān", "长度:chángdù", "完全:wánquán", "相等:xiāngděng"),
+        wordChips = listOf("长度:chángdù", "正方形:Zhèngfāngxíng", "完全:wánquán", "的:de", "相等:xiāngděng", "四条:sìtiáo", "边:biān"),
         correctAnswer = "正方形,的,四条,边,长度,完全,相等",
         illustrationRes = 0,
         audioToSpeak = "正方形的四条边长度完全相等。"
@@ -278,7 +278,7 @@ val bab251Stage5Part2Exercises = listOf(
         targetTranslation = "Ukuran jaket ini pas sekali di badan.",
         targetHanzi = "这件 外套 尺码 恰好 非常 合身",
         targetPinyin = "Zhèjiàn wàitào chǐmǎ qiàhǎo fēicháng héshēn",
-        wordChips = listOf("这件:Zhèjiàn", "外套:wàitào", "尺码:chǐmǎ", "恰好:qiàhǎo", "非常:fēicháng", "合身:héshēn"),
+        wordChips = listOf("非常:fēicháng", "外套:wàitào", "恰好:qiàhǎo", "尺码:chǐmǎ", "这件:Zhèjiàn", "合身:héshēn"),
         correctAnswer = "这件,外套,尺码,恰好,非常,合身",
         audioToSpeak = "这件外套尺码恰好非常合身。"
     )

@@ -117,7 +117,7 @@ val bab261Stage7Part1Exercises = listOf(
         targetPinyin = "Zài diànnǎo qián zuòjiǔle zhànqǐlái huódòng yíxià jiānbǎng",
         targetTranslation = "Duduk lama di depan komputer, berdirilah gerakkan bahu sebentar.",
         sentenceWithBlank = "Duduk lama di depan komputer, berdirilah gerakkan bahu sebentar. (arti 肩膀 = ________)",
-        options = listOf("bahu", "konsep", "alur pemikiran", "membayangkan"),
+        options = listOf("membayangkan", "alur pemikiran", "bahu", "konsep"),
         correctAnswer = "bahu",
         audioToSpeak = "在电脑前坐久了站起来活动一下肩膀。"
     ),
@@ -128,7 +128,7 @@ val bab261Stage7Part1Exercises = listOf(
         targetTranslation = "Duduk lama di depan komputer, berdirilah gerakkan bahu sebentar.",
         targetHanzi = "在 电脑 前 坐久了 站起来 活动 一下 肩膀",
         targetPinyin = "Zài diànnǎo qián zuòjiǔle zhànqǐlái huódòng yíxià jiānbǎng",
-        wordChips = listOf("在:Zài", "电脑:diànnǎo", "前:qián", "坐久了:zuòjiǔle", "站起来:zhànqǐlái", "活动:huódòng", "一下:yíxià", "肩膀:jiānbǎng"),
+        wordChips = listOf("一下:yíxià", "站起来:zhànqǐlái", "前:qián", "在:Zài", "坐久了:zuòjiǔle", "活动:huódòng", "肩膀:jiānbǎng", "电脑:diànnǎo"),
         correctAnswer = "在,电脑,前,坐久了,站起来,活动,一下,肩膀",
         illustrationRes = 0,
         audioToSpeak = "在电脑前坐久了站起来活动一下肩膀。"
@@ -140,7 +140,7 @@ val bab261Stage7Part1Exercises = listOf(
         targetTranslation = "Pagi hari minum semangkuk bubur hangat sangat baik bagi lambung.",
         targetHanzi = "早上 喝 一碗 热乎乎 的 小米 粥很 养胃",
         targetPinyin = "Zǎoshang hē yìwǎn rèhūhū de xiǎomǐ zhōuhěn yǎngwèi",
-        wordChips = listOf("早上:Zǎoshang", "喝:hē", "一碗:yìwǎn", "热乎乎:rèhūhū", "的:de", "小米:xiǎomǐ", "粥很:zhōuhěn", "养胃:yǎngwèi"),
+        wordChips = listOf("喝:hē", "粥很:zhōuhěn", "早上:Zǎoshang", "养胃:yǎngwèi", "的:de", "热乎乎:rèhūhū", "小米:xiǎomǐ", "一碗:yìwǎn"),
         correctAnswer = "早上,喝,一碗,热乎乎,的,小米,粥很,养胃",
         audioToSpeak = "早上喝一碗热乎乎的小米粥很养胃。"
     )
@@ -255,7 +255,7 @@ val bab261Stage7Part2Exercises = listOf(
         targetPinyin = "Māma áode hóngdòu zhōu xiāngtián ruǎnnuò tèbié hǎohē",
         targetTranslation = "Bubur kacang merah buatan Ibu harum, lembut, dan sangat lezat.",
         sentenceWithBlank = "Bubur kacang merah buatan Ibu harum, lembut, dan sangat lezat. (arti 肩膀 = ________)",
-        options = listOf("bahu", "konsep", "alur pemikiran", "membayangkan"),
+        options = listOf("bahu", "alur pemikiran", "konsep", "membayangkan"),
         correctAnswer = "bahu",
         audioToSpeak = "妈妈熬的红豆粥香甜软糯特别好喝。"
     ),
@@ -266,7 +266,7 @@ val bab261Stage7Part2Exercises = listOf(
         targetTranslation = "Bubur kacang merah buatan Ibu harum, lembut, dan sangat lezat.",
         targetHanzi = "妈妈 熬的 红豆 粥 香甜 软糯 特别 好喝",
         targetPinyin = "Māma áode hóngdòu zhōu xiāngtián ruǎnnuò tèbié hǎohē",
-        wordChips = listOf("妈妈:Māma", "熬的:áode", "红豆:hóngdòu", "粥:zhōu", "香甜:xiāngtián", "软糯:ruǎnnuò", "特别:tèbié", "好喝:hǎohē"),
+        wordChips = listOf("粥:zhōu", "红豆:hóngdòu", "妈妈:Māma", "熬的:áode", "好喝:hǎohē", "香甜:xiāngtián", "特别:tèbié", "软糯:ruǎnnuò"),
         correctAnswer = "妈妈,熬的,红豆,粥,香甜,软糯,特别,好喝",
         illustrationRes = 0,
         audioToSpeak = "妈妈熬的红豆粥香甜软糯特别好喝。"
@@ -278,7 +278,7 @@ val bab261Stage7Part2Exercises = listOf(
         targetTranslation = "Teman menepuk bahu saya dan menyemangati agar tidak menyerah.",
         targetHanzi = "朋友 拍了拍 我的 肩膀 鼓励 我 别 放弃",
         targetPinyin = "Péngyou pāilepāi wǒde jiānbǎng gǔlì wǒ bié fàngqì",
-        wordChips = listOf("朋友:Péngyou", "拍了拍:pāilepāi", "我的:wǒde", "肩膀:jiānbǎng", "鼓励:gǔlì", "我:wǒ", "别:bié", "放弃:fàngqì"),
+        wordChips = listOf("拍了拍:pāilepāi", "朋友:Péngyou", "别:bié", "肩膀:jiānbǎng", "我:wǒ", "我的:wǒde", "放弃:fàngqì", "鼓励:gǔlì"),
         correctAnswer = "朋友,拍了拍,我的,肩膀,鼓励,我,别,放弃",
         audioToSpeak = "朋友拍了拍我的肩膀鼓励我别放弃。"
     )

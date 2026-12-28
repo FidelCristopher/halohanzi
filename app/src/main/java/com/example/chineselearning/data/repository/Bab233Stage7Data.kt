@@ -117,7 +117,7 @@ val bab233Stage7Part1Exercises = listOf(
         targetPinyin = "Zhuōzishàng bǎi le wǔ yàng jiāchángcài",
         targetTranslation = "Di atas meja tersaji lima macam masakan rumahan.",
         sentenceWithBlank = "Di atas meja tersaji lima macam masakan rumahan. (arti 样 = ________)",
-        options = listOf("macam", "mengukur", "menguji", "akurat dan tepat"),
+        options = listOf("macam", "mengukur", "akurat dan tepat", "menguji"),
         correctAnswer = "macam",
         audioToSpeak = "桌子上摆了五样家常菜。"
     ),
@@ -128,7 +128,7 @@ val bab233Stage7Part1Exercises = listOf(
         targetTranslation = "Di atas meja tersaji lima macam masakan rumahan.",
         targetHanzi = "桌子上 摆 了 五 样 家常菜",
         targetPinyin = "Zhuōzishàng bǎi le wǔ yàng jiāchángcài",
-        wordChips = listOf("桌子上:Zhuōzishàng", "摆:bǎi", "了:le", "五:wǔ", "样:yàng", "家常菜:jiāchángcài"),
+        wordChips = listOf("五:wǔ", "了:le", "桌子上:Zhuōzishàng", "家常菜:jiāchángcài", "样:yàng", "摆:bǎi"),
         correctAnswer = "桌子上,摆,了,五,样,家常菜",
         illustrationRes = 0,
         audioToSpeak = "桌子上摆了五样家常菜。"
@@ -140,7 +140,7 @@ val bab233Stage7Part1Exercises = listOf(
         targetTranslation = "Adik laki-laki sejak kecil suka berlatih berbagai alat musik.",
         targetHanzi = "弟弟 从小 就 喜欢 练习 各种 乐器",
         targetPinyin = "Dìdi cóngxiǎo jiù xǐhuan liànxí gèzhǒng yuèqì",
-        wordChips = listOf("弟弟:Dìdi", "从小:cóngxiǎo", "就:jiù", "喜欢:xǐhuan", "练习:liànxí", "各种:gèzhǒng", "乐器:yuèqì"),
+        wordChips = listOf("从小:cóngxiǎo", "练习:liànxí", "弟弟:Dìdi", "各种:gèzhǒng", "喜欢:xǐhuan", "乐器:yuèqì", "就:jiù"),
         correctAnswer = "弟弟,从小,就,喜欢,练习,各种,乐器",
         audioToSpeak = "弟弟从小就喜欢练习各种乐器。"
     )
@@ -255,7 +255,7 @@ val bab233Stage7Part2Exercises = listOf(
         targetPinyin = "Zhè jiā yuèqì diàn kěyǐ shì tán jítā",
         targetTranslation = "Toko alat musik ini memperbolehkan mencoba bermain gitar.",
         sentenceWithBlank = "Toko alat musik ini memperbolehkan mencoba bermain gitar. (arti 样 = ________)",
-        options = listOf("macam", "mengukur", "menguji", "akurat dan tepat"),
+        options = listOf("akurat dan tepat", "macam", "mengukur", "menguji"),
         correctAnswer = "macam",
         audioToSpeak = "这家乐器店可以试弹吉他。"
     ),
@@ -266,7 +266,7 @@ val bab233Stage7Part2Exercises = listOf(
         targetTranslation = "Toko alat musik ini memperbolehkan mencoba bermain gitar.",
         targetHanzi = "这 家 乐器 店 可以 试 弹 吉他",
         targetPinyin = "Zhè jiā yuèqì diàn kěyǐ shì tán jítā",
-        wordChips = listOf("这:Zhè", "家:jiā", "乐器:yuèqì", "店:diàn", "可以:kěyǐ", "试:shì", "弹:tán", "吉他:jítā"),
+        wordChips = listOf("乐器:yuèqì", "店:diàn", "弹:tán", "吉他:jítā", "家:jiā", "可以:kěyǐ", "这:Zhè", "试:shì"),
         correctAnswer = "这,家,乐器,店,可以,试,弹,吉他",
         illustrationRes = 0,
         audioToSpeak = "这家乐器店可以试弹吉他。"
@@ -278,7 +278,7 @@ val bab233Stage7Part2Exercises = listOf(
         targetTranslation = "Setiap macam hadiah penuh dengan ketulusan.",
         targetHanzi = "每 一 样 礼物 都 充满 了 心意",
         targetPinyin = "Měi yí yàng lǐwù dōu chōngmǎn le xīnyì",
-        wordChips = listOf("每:Měi", "一:yí", "样:yàng", "礼物:lǐwù", "都:dōu", "充满:chōngmǎn", "了:le", "心意:xīnyì"),
+        wordChips = listOf("都:dōu", "每:Měi", "心意:xīnyì", "礼物:lǐwù", "了:le", "充满:chōngmǎn", "一:yí", "样:yàng"),
         correctAnswer = "每,一,样,礼物,都,充满,了,心意",
         audioToSpeak = "每一样礼物都充满了心意。"
     )

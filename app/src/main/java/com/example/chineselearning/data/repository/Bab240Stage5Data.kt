@@ -117,7 +117,7 @@ val bab240Stage5Part1Exercises = listOf(
         targetPinyin = "Yùdào fēnqí yào lěngjìng gōutōng búyào zhēngchǎo",
         targetTranslation = "Saat ada perbedaan pendapat, komunikasikan dengan tenang jangan bertengkar.",
         sentenceWithBlank = "Saat ada perbedaan pendapat, komunikasikan dengan tenang jangan bertengkar. (arti 争吵 = ________)",
-        options = listOf("berdebat", "laris manis", "mempromosikan", "produk olahan"),
+        options = listOf("produk olahan", "mempromosikan", "berdebat", "laris manis"),
         correctAnswer = "berdebat",
         audioToSpeak = "遇到分歧要冷静沟通不要争吵。"
     ),
@@ -128,7 +128,7 @@ val bab240Stage5Part1Exercises = listOf(
         targetTranslation = "Saat ada perbedaan pendapat, komunikasikan dengan tenang jangan bertengkar.",
         targetHanzi = "遇到 分歧 要 冷静 沟通 不要 争吵",
         targetPinyin = "Yùdào fēnqí yào lěngjìng gōutōng búyào zhēngchǎo",
-        wordChips = listOf("遇到:Yùdào", "分歧:fēnqí", "要:yào", "冷静:lěngjìng", "沟通:gōutōng", "不要:búyào", "争吵:zhēngchǎo"),
+        wordChips = listOf("要:yào", "分歧:fēnqí", "沟通:gōutōng", "遇到:Yùdào", "冷静:lěngjìng", "争吵:zhēngchǎo", "不要:búyào"),
         correctAnswer = "遇到,分歧,要,冷静,沟通,不要,争吵",
         illustrationRes = 0,
         audioToSpeak = "遇到分歧要冷静沟通不要争吵。"
@@ -140,7 +140,7 @@ val bab240Stage5Part1Exercises = listOf(
         targetTranslation = "Dua tim kuat sedang memperebutkan gelar juara di babak final.",
         targetHanzi = "两支 强队 正在 决赛 中 争夺 冠军",
         targetPinyin = "Liǎngzhī qiángduì zhèngzài juésài zhōng zhēngduó guànjūn",
-        wordChips = listOf("两支:Liǎngzhī", "强队:qiángduì", "正在:zhèngzài", "决赛:juésài", "中:zhōng", "争夺:zhēngduó", "冠军:guànjūn"),
+        wordChips = listOf("正在:zhèngzài", "强队:qiángduì", "两支:Liǎngzhī", "争夺:zhēngduó", "决赛:juésài", "中:zhōng", "冠军:guànjūn"),
         correctAnswer = "两支,强队,正在,决赛,中,争夺,冠军",
         audioToSpeak = "两支强队正在决赛中争夺冠军。"
     )
@@ -255,7 +255,7 @@ val bab240Stage5Part2Exercises = listOf(
         targetPinyin = "Móshùshī de biǎoyǎn yíngdé le guānzhòng dāngchǎng hècǎi",
         targetTranslation = "Pertunjukan pesulap itu langsung mendapat sorakan penonton di tempat.",
         sentenceWithBlank = "Pertunjukan pesulap itu langsung mendapat sorakan penonton di tempat. (arti 争夺 = ________)",
-        options = listOf("memperebutkan", "laris manis", "mempromosikan", "produk olahan"),
+        options = listOf("mempromosikan", "produk olahan", "laris manis", "memperebutkan"),
         correctAnswer = "memperebutkan",
         audioToSpeak = "魔术师的表演赢得了观众当场喝彩。"
     ),
@@ -266,7 +266,7 @@ val bab240Stage5Part2Exercises = listOf(
         targetTranslation = "Pertunjukan pesulap itu langsung mendapat sorakan penonton di tempat.",
         targetHanzi = "魔术师 的 表演 赢得 了 观众 当场 喝彩",
         targetPinyin = "Móshùshī de biǎoyǎn yíngdé le guānzhòng dāngchǎng hècǎi",
-        wordChips = listOf("魔术师:Móshùshī", "的:de", "表演:biǎoyǎn", "赢得:yíngdé", "了:le", "观众:guānzhòng", "当场:dāngchǎng", "喝彩:hècǎi"),
+        wordChips = listOf("了:le", "的:de", "观众:guānzhòng", "喝彩:hècǎi", "当场:dāngchǎng", "魔术师:Móshùshī", "表演:biǎoyǎn", "赢得:yíngdé"),
         correctAnswer = "魔术师,的,表演,赢得,了,观众,当场,喝彩",
         illustrationRes = 0,
         audioToSpeak = "魔术师的表演赢得了观众当场喝彩。"
@@ -278,7 +278,7 @@ val bab240Stage5Part2Exercises = listOf(
         targetTranslation = "Setelah pertandingan usai, wasit langsung mengumumkan hasil di tempat.",
         targetHanzi = "比赛 结束 后 裁判 当场 宣布 了 成绩",
         targetPinyin = "Bǐsài jiéshù hòu cáipàn dāngchǎng xuānbù le chéngjì",
-        wordChips = listOf("比赛:Bǐsài", "结束:jiéshù", "后:hòu", "裁判:cáipàn", "当场:dāngchǎng", "宣布:xuānbù", "了:le", "成绩:chéngjì"),
+        wordChips = listOf("后:hòu", "成绩:chéngjì", "比赛:Bǐsài", "当场:dāngchǎng", "了:le", "裁判:cáipàn", "宣布:xuānbù", "结束:jiéshù"),
         correctAnswer = "比赛,结束,后,裁判,当场,宣布,了,成绩",
         audioToSpeak = "比赛结束后裁判当场宣布了成绩。"
     )

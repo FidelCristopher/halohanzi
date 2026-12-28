@@ -117,7 +117,7 @@ val bab249Stage3Part1Exercises = listOf(
         targetPinyin = "Fācuò xiāoxi hòu liǎngfēnzhōng nèi kěyǐ chèhuí",
         targetTranslation = "Setelah salah kirim pesan, dalam dua menit masih bisa ditarik kembali.",
         sentenceWithBlank = "Setelah salah kirim pesan, dalam dua menit masih bisa ditarik kembali. (arti 撤回 = ________)",
-        options = listOf("menarik kembali pesan", "diplomasi", "dalam dan luar negeri", "interaksi sosial"),
+        options = listOf("diplomasi", "interaksi sosial", "dalam dan luar negeri", "menarik kembali pesan"),
         correctAnswer = "menarik kembali pesan",
         audioToSpeak = "发错消息后两分钟内可以撤回。"
     ),
@@ -128,7 +128,7 @@ val bab249Stage3Part1Exercises = listOf(
         targetTranslation = "Setelah salah kirim pesan, dalam dua menit masih bisa ditarik kembali.",
         targetHanzi = "发错 消息 后 两分钟 内 可以 撤回",
         targetPinyin = "Fācuò xiāoxi hòu liǎngfēnzhōng nèi kěyǐ chèhuí",
-        wordChips = listOf("发错:Fācuò", "消息:xiāoxi", "后:hòu", "两分钟:liǎngfēnzhōng", "内:nèi", "可以:kěyǐ", "撤回:chèhuí"),
+        wordChips = listOf("内:nèi", "后:hòu", "可以:kěyǐ", "消息:xiāoxi", "两分钟:liǎngfēnzhōng", "撤回:chèhuí", "发错:Fācuò"),
         correctAnswer = "发错,消息,后,两分钟,内,可以,撤回",
         illustrationRes = 0,
         audioToSpeak = "发错消息后两分钟内可以撤回。"
@@ -140,7 +140,7 @@ val bab249Stage3Part1Exercises = listOf(
         targetTranslation = "Menjelang sore, kekuatan angin topan sudah melemah drastis.",
         targetHanzi = "傍晚 时分 台风 的 风力 已经 明显 减弱",
         targetPinyin = "Bàngwǎn shífēn táifēng de fēnglì yǐjīng míngxiǎn jiǎnruò",
-        wordChips = listOf("傍晚:Bàngwǎn", "时分:shífēn", "台风:táifēng", "的:de", "风力:fēnglì", "已经:yǐjīng", "明显:míngxiǎn", "减弱:jiǎnruò"),
+        wordChips = listOf("时分:shífēn", "的:de", "风力:fēnglì", "减弱:jiǎnruò", "傍晚:Bàngwǎn", "明显:míngxiǎn", "已经:yǐjīng", "台风:táifēng"),
         correctAnswer = "傍晚,时分,台风,的,风力,已经,明显,减弱",
         audioToSpeak = "傍晚时分台风的风力已经明显减弱。"
     )
@@ -255,7 +255,7 @@ val bab249Stage3Part2Exercises = listOf(
         targetPinyin = "Yīnwèi dàolù wéixiū zhège lùkǒu zànshí fēngbì",
         targetTranslation = "Karena perbaikan jalan, persimpangan ini ditutup sementara.",
         sentenceWithBlank = "Karena perbaikan jalan, persimpangan ini ditutup sementara. (arti 减弱 = ________)",
-        options = listOf("melemah", "diplomasi", "dalam dan luar negeri", "interaksi sosial"),
+        options = listOf("diplomasi", "interaksi sosial", "dalam dan luar negeri", "melemah"),
         correctAnswer = "melemah",
         audioToSpeak = "因为道路维修这个路口暂时封闭。"
     ),
@@ -266,7 +266,7 @@ val bab249Stage3Part2Exercises = listOf(
         targetTranslation = "Karena perbaikan jalan, persimpangan ini ditutup sementara.",
         targetHanzi = "因为 道路 维修 这个 路口 暂时 封闭",
         targetPinyin = "Yīnwèi dàolù wéixiū zhège lùkǒu zànshí fēngbì",
-        wordChips = listOf("因为:Yīnwèi", "道路:dàolù", "维修:wéixiū", "这个:zhège", "路口:lùkǒu", "暂时:zànshí", "封闭:fēngbì"),
+        wordChips = listOf("道路:dàolù", "封闭:fēngbì", "这个:zhège", "维修:wéixiū", "路口:lùkǒu", "暂时:zànshí", "因为:Yīnwèi"),
         correctAnswer = "因为,道路,维修,这个,路口,暂时,封闭",
         illustrationRes = 0,
         audioToSpeak = "因为道路维修这个路口暂时封闭。"
@@ -278,7 +278,7 @@ val bab249Stage3Part2Exercises = listOf(
         targetTranslation = "Setelah hujan mereda, kami memutuskan melanjutkan perjalanan.",
         targetHanzi = "雨势 减弱 后 我们 决定 继续 出发",
         targetPinyin = "Yǔshì jiǎnruò hòu wǒmen juédìng jìxù chūfā",
-        wordChips = listOf("雨势:Yǔshì", "减弱:jiǎnruò", "后:hòu", "我们:wǒmen", "决定:juédìng", "继续:jìxù", "出发:chūfā"),
+        wordChips = listOf("后:hòu", "减弱:jiǎnruò", "我们:wǒmen", "出发:chūfā", "继续:jìxù", "雨势:Yǔshì", "决定:juédìng"),
         correctAnswer = "雨势,减弱,后,我们,决定,继续,出发",
         audioToSpeak = "雨势减弱后我们决定继续出发。"
     )

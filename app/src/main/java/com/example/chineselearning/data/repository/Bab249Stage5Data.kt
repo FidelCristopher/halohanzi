@@ -117,7 +117,7 @@ val bab249Stage5Part1Exercises = listOf(
         targetPinyin = "Wúlùn duō zháojí guòmǎlù dōu bùnéng chuǎng hóngdēng",
         targetTranslation = "Seberapa pun terburu-buru, menyeberang jalan tidak boleh menerobos lampu merah.",
         sentenceWithBlank = "Seberapa pun terburu-buru, menyeberang jalan tidak boleh menerobos lampu merah. (arti 闯 = ________)",
-        options = listOf("menerobos", "diplomasi", "dalam dan luar negeri", "interaksi sosial"),
+        options = listOf("interaksi sosial", "dalam dan luar negeri", "menerobos", "diplomasi"),
         correctAnswer = "menerobos",
         audioToSpeak = "无论多着急过马路都不能闯红灯。"
     ),
@@ -128,7 +128,7 @@ val bab249Stage5Part1Exercises = listOf(
         targetTranslation = "Seberapa pun terburu-buru, menyeberang jalan tidak boleh menerobos lampu merah.",
         targetHanzi = "无论 多 着急 过马路 都 不能 闯 红灯",
         targetPinyin = "Wúlùn duō zháojí guòmǎlù dōu bùnéng chuǎng hóngdēng",
-        wordChips = listOf("无论:Wúlùn", "多:duō", "着急:zháojí", "过马路:guòmǎlù", "都:dōu", "不能:bùnéng", "闯:chuǎng", "红灯:hóngdēng"),
+        wordChips = listOf("不能:bùnéng", "过马路:guòmǎlù", "红灯:hóngdēng", "着急:zháojí", "都:dōu", "闯:chuǎng", "多:duō", "无论:Wúlùn"),
         correctAnswer = "无论,多,着急,过马路,都,不能,闯,红灯",
         illustrationRes = 0,
         audioToSpeak = "无论多着急过马路都不能闯红灯。"
@@ -140,7 +140,7 @@ val bab249Stage5Part1Exercises = listOf(
         targetTranslation = "Tim loncat indah Tiongkok kembali berhasil meraih juara.",
         targetHanzi = "中国 跳水队 再次 成功 夺 得 冠军",
         targetPinyin = "Zhōngguó tiàoshuǐduì zàicì chénggōng duó dé guànjūn",
-        wordChips = listOf("中国:Zhōngguó", "跳水队:tiàoshuǐduì", "再次:zàicì", "成功:chénggōng", "夺:duó", "得:dé", "冠军:guànjūn"),
+        wordChips = listOf("冠军:guànjūn", "跳水队:tiàoshuǐduì", "再次:zàicì", "中国:Zhōngguó", "成功:chénggōng", "得:dé", "夺:duó"),
         correctAnswer = "中国,跳水队,再次,成功,夺,得,冠军",
         audioToSpeak = "中国跳水队再次成功夺得冠军。"
     )
@@ -255,7 +255,7 @@ val bab249Stage5Part2Exercises = listOf(
         targetPinyin = "Tā zuìjìn tàimáng lián chīfàn dōugù bú shàng",
         targetTranslation = "Dia belakangan terlalu sibuk sampai tidak sempat mengurus makan.",
         sentenceWithBlank = "Dia belakangan terlalu sibuk sampai tidak sempat mengurus makan. (arti 夺 = ________)",
-        options = listOf("merebut", "diplomasi", "dalam dan luar negeri", "interaksi sosial"),
+        options = listOf("diplomasi", "merebut", "interaksi sosial", "dalam dan luar negeri"),
         correctAnswer = "merebut",
         audioToSpeak = "他最近太忙连吃饭都顾不上。"
     ),
@@ -266,7 +266,7 @@ val bab249Stage5Part2Exercises = listOf(
         targetTranslation = "Dia belakangan terlalu sibuk sampai tidak sempat mengurus makan.",
         targetHanzi = "他 最近 太忙 连 吃饭 都顾 不 上",
         targetPinyin = "Tā zuìjìn tàimáng lián chīfàn dōugù bú shàng",
-        wordChips = listOf("他:Tā", "最近:zuìjìn", "太忙:tàimáng", "连:lián", "吃饭:chīfàn", "都顾:dōugù", "不:bú", "上:shàng"),
+        wordChips = listOf("都顾:dōugù", "吃饭:chīfàn", "连:lián", "不:bú", "最近:zuìjìn", "他:Tā", "上:shàng", "太忙:tàimáng"),
         correctAnswer = "他,最近,太忙,连,吃饭,都顾,不,上",
         illustrationRes = 0,
         audioToSpeak = "他最近太忙连吃饭都顾不上。"
@@ -278,7 +278,7 @@ val bab249Stage5Part2Exercises = listOf(
         targetTranslation = "Anak muda sebaiknya berani merantau mencoba dunia luar.",
         targetHanzi = "年轻人 应该 勇敢去 外面 的 世界 闯 一闯",
         targetPinyin = "Niánqīngrén yīnggāi yǒnggǎnqù wàimiàn de shìjiè chuǎng yìchuǎng",
-        wordChips = listOf("年轻人:Niánqīngrén", "应该:yīnggāi", "勇敢去:yǒnggǎnqù", "外面:wàimiàn", "的:de", "世界:shìjiè", "闯:chuǎng", "一闯:yìchuǎng"),
+        wordChips = listOf("世界:shìjiè", "年轻人:Niánqīngrén", "一闯:yìchuǎng", "的:de", "勇敢去:yǒnggǎnqù", "应该:yīnggāi", "闯:chuǎng", "外面:wàimiàn"),
         correctAnswer = "年轻人,应该,勇敢去,外面,的,世界,闯,一闯",
         audioToSpeak = "年轻人应该勇敢去外面的世界闯一闯。"
     )

@@ -117,7 +117,7 @@ val bab235Stage5Part1Exercises = listOf(
         targetPinyin = "Māma dài fāshāode bǎobao qù yīyuàn guà érkē",
         targetTranslation = "Ibu membawa bayi yang demam ke rumah sakit mendaftar di poli anak.",
         sentenceWithBlank = "Ibu membawa bayi yang demam ke rumah sakit mendaftar di poli anak. (arti 儿科 = ________)",
-        options = listOf("poli anak", "langkah", "awal", "progres"),
+        options = listOf("langkah", "awal", "progres", "poli anak"),
         correctAnswer = "poli anak",
         audioToSpeak = "妈妈带发烧的宝宝去医院挂儿科。"
     ),
@@ -128,7 +128,7 @@ val bab235Stage5Part1Exercises = listOf(
         targetTranslation = "Ibu membawa bayi yang demam ke rumah sakit mendaftar di poli anak.",
         targetHanzi = "妈妈 带 发烧的 宝宝 去 医院 挂 儿科",
         targetPinyin = "Māma dài fāshāode bǎobao qù yīyuàn guà érkē",
-        wordChips = listOf("妈妈:Māma", "带:dài", "发烧的:fāshāode", "宝宝:bǎobao", "去:qù", "医院:yīyuàn", "挂:guà", "儿科:érkē"),
+        wordChips = listOf("妈妈:Māma", "发烧的:fāshāode", "去:qù", "宝宝:bǎobao", "挂:guà", "儿科:érkē", "带:dài", "医院:yīyuàn"),
         correctAnswer = "妈妈,带,发烧的,宝宝,去,医院,挂,儿科",
         illustrationRes = 0,
         audioToSpeak = "妈妈带发烧的宝宝去医院挂儿科。"
@@ -140,7 +140,7 @@ val bab235Stage5Part1Exercises = listOf(
         targetTranslation = "Flu dan batuk biasanya perlu diperiksa ke poli penyakit dalam.",
         targetHanzi = "感冒 咳嗽 一般 需要 去 看 内科",
         targetPinyin = "Gǎnmào késou yìbān xūyào qù kàn nèikē",
-        wordChips = listOf("感冒:Gǎnmào", "咳嗽:késou", "一般:yìbān", "需要:xūyào", "去:qù", "看:kàn", "内科:nèikē"),
+        wordChips = listOf("内科:nèikē", "去:qù", "需要:xūyào", "咳嗽:késou", "一般:yìbān", "感冒:Gǎnmào", "看:kàn"),
         correctAnswer = "感冒,咳嗽,一般,需要,去,看,内科",
         audioToSpeak = "感冒咳嗽一般需要去看内科。"
     )
@@ -255,7 +255,7 @@ val bab235Stage5Part2Exercises = listOf(
         targetPinyin = "Zhè píng kuàngquánshuǐ de róngliàng shì wǔbǎi háoshēng",
         targetTranslation = "Kapasitas sebotol air mineral ini adalah lima ratus mililiter.",
         sentenceWithBlank = "Kapasitas sebotol air mineral ini adalah lima ratus mililiter. (arti 内科 = ________)",
-        options = listOf("penyakit dalam", "langkah", "awal", "progres"),
+        options = listOf("progres", "awal", "penyakit dalam", "langkah"),
         correctAnswer = "penyakit dalam",
         audioToSpeak = "这瓶矿泉水的容量是五百毫升。"
     ),
@@ -266,7 +266,7 @@ val bab235Stage5Part2Exercises = listOf(
         targetTranslation = "Kapasitas sebotol air mineral ini adalah lima ratus mililiter.",
         targetHanzi = "这 瓶 矿泉水 的 容量 是 五百 毫升",
         targetPinyin = "Zhè píng kuàngquánshuǐ de róngliàng shì wǔbǎi háoshēng",
-        wordChips = listOf("这:Zhè", "瓶:píng", "矿泉水:kuàngquánshuǐ", "的:de", "容量:róngliàng", "是:shì", "五百:wǔbǎi", "毫升:háoshēng"),
+        wordChips = listOf("是:shì", "容量:róngliàng", "五百:wǔbǎi", "这:Zhè", "毫升:háoshēng", "瓶:píng", "的:de", "矿泉水:kuàngquánshuǐ"),
         correctAnswer = "这,瓶,矿泉水,的,容量,是,五百,毫升",
         illustrationRes = 0,
         audioToSpeak = "这瓶矿泉水的容量是五百毫升。"
@@ -278,7 +278,7 @@ val bab235Stage5Part2Exercises = listOf(
         targetTranslation = "Dokter poli anak sangat sabar terhadap anak-anak.",
         targetHanzi = "儿科 医生 对 小朋友 特别 有 耐心",
         targetPinyin = "Érkē yīshēng duì xiǎopéngyou tèbié yǒu nàixīn",
-        wordChips = listOf("儿科:Érkē", "医生:yīshēng", "对:duì", "小朋友:xiǎopéngyou", "特别:tèbié", "有:yǒu", "耐心:nàixīn"),
+        wordChips = listOf("医生:yīshēng", "儿科:Érkē", "小朋友:xiǎopéngyou", "特别:tèbié", "对:duì", "耐心:nàixīn", "有:yǒu"),
         correctAnswer = "儿科,医生,对,小朋友,特别,有,耐心",
         audioToSpeak = "儿科医生对小朋友特别有耐心。"
     )

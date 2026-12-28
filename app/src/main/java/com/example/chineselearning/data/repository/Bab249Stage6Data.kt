@@ -117,7 +117,7 @@ val bab249Stage6Part1Exercises = listOf(
         targetPinyin = "Wàimiàn qǐfēng lekuài bǎ wàitào kòuzi kòu hǎo",
         targetTranslation = "Di luar berangin, cepat kancingkan jaketmu dengan baik.",
         sentenceWithBlank = "Di luar berangin, cepat kancingkan jaketmu dengan baik. (arti 扣 = ________)",
-        options = listOf("mengancingkan", "diplomasi", "dalam dan luar negeri", "interaksi sosial"),
+        options = listOf("interaksi sosial", "diplomasi", "dalam dan luar negeri", "mengancingkan"),
         correctAnswer = "mengancingkan",
         audioToSpeak = "外面起风了快把外套扣子扣好。"
     ),
@@ -128,7 +128,7 @@ val bab249Stage6Part1Exercises = listOf(
         targetTranslation = "Di luar berangin, cepat kancingkan jaketmu dengan baik.",
         targetHanzi = "外面 起风 了快 把 外套 扣子 扣 好",
         targetPinyin = "Wàimiàn qǐfēng lekuài bǎ wàitào kòuzi kòu hǎo",
-        wordChips = listOf("外面:Wàimiàn", "起风:qǐfēng", "了快:lekuài", "把:bǎ", "外套:wàitào", "扣子:kòuzi", "扣:kòu", "好:hǎo"),
+        wordChips = listOf("外套:wàitào", "起风:qǐfēng", "把:bǎ", "外面:Wàimiàn", "扣子:kòuzi", "了快:lekuài", "扣:kòu", "好:hǎo"),
         correctAnswer = "外面,起风,了快,把,外套,扣子,扣,好",
         illustrationRes = 0,
         audioToSpeak = "外面起风了快把外套扣子扣好。"
@@ -140,7 +140,7 @@ val bab249Stage6Part1Exercises = listOf(
         targetTranslation = "Saat bermain bola tidak sengaja pergelangan kaki terkilir.",
         targetHanzi = "打球 时 不小心 把 脚踝 扭 伤 了",
         targetPinyin = "Dǎqiú shí bùxiǎoxīn bǎ jiǎohuái niǔ shāng le",
-        wordChips = listOf("打球:Dǎqiú", "时:shí", "不小心:bùxiǎoxīn", "把:bǎ", "脚踝:jiǎohuái", "扭:niǔ", "伤:shāng", "了:le"),
+        wordChips = listOf("脚踝:jiǎohuái", "了:le", "打球:Dǎqiú", "扭:niǔ", "不小心:bùxiǎoxīn", "时:shí", "伤:shāng", "把:bǎ"),
         correctAnswer = "打球,时,不小心,把,脚踝,扭,伤,了",
         audioToSpeak = "打球时不小心把脚踝扭伤了。"
     )
@@ -255,7 +255,7 @@ val bab249Stage6Part2Exercises = listOf(
         targetPinyin = "Māma qiān zhe háizi de xiǎoshǒu guò mǎlù",
         targetTranslation = "Ibu menggandeng tangan kecil anaknya menyeberang jalan.",
         sentenceWithBlank = "Ibu menggandeng tangan kecil anaknya menyeberang jalan. (arti 扭 = ________)",
-        options = listOf("memutar", "diplomasi", "dalam dan luar negeri", "interaksi sosial"),
+        options = listOf("diplomasi", "interaksi sosial", "memutar", "dalam dan luar negeri"),
         correctAnswer = "memutar",
         audioToSpeak = "妈妈牵着孩子的小手过马路。"
     ),
@@ -266,7 +266,7 @@ val bab249Stage6Part2Exercises = listOf(
         targetTranslation = "Ibu menggandeng tangan kecil anaknya menyeberang jalan.",
         targetHanzi = "妈妈 牵 着 孩子 的 小手 过 马路",
         targetPinyin = "Māma qiān zhe háizi de xiǎoshǒu guò mǎlù",
-        wordChips = listOf("妈妈:Māma", "牵:qiān", "着:zhe", "孩子:háizi", "的:de", "小手:xiǎoshǒu", "过:guò", "马路:mǎlù"),
+        wordChips = listOf("着:zhe", "妈妈:Māma", "过:guò", "牵:qiān", "的:de", "小手:xiǎoshǒu", "马路:mǎlù", "孩子:háizi"),
         correctAnswer = "妈妈,牵,着,孩子,的,小手,过,马路",
         illustrationRes = 0,
         audioToSpeak = "妈妈牵着孩子的小手过马路。"
@@ -278,7 +278,7 @@ val bab249Stage6Part2Exercises = listOf(
         targetTranslation = "Tolong putar buka tutup botol pelan-pelan, jangan terlalu keras.",
         targetHanzi = "请 轻轻 扭 开 瓶盖 别 用力 过猛",
         targetPinyin = "Qǐng qīngqīng niǔ kāi pínggài bié yònglì guòměng",
-        wordChips = listOf("请:Qǐng", "轻轻:qīngqīng", "扭:niǔ", "开:kāi", "瓶盖:pínggài", "别:bié", "用力:yònglì", "过猛:guòměng"),
+        wordChips = listOf("轻轻:qīngqīng", "用力:yònglì", "别:bié", "请:Qǐng", "扭:niǔ", "瓶盖:pínggài", "过猛:guòměng", "开:kāi"),
         correctAnswer = "请,轻轻,扭,开,瓶盖,别,用力,过猛",
         audioToSpeak = "请轻轻扭开瓶盖别用力过猛。"
     )

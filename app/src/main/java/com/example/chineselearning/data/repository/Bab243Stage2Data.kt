@@ -128,7 +128,7 @@ val bab243Stage2Part1Exercises = listOf(
         targetTranslation = "Akhir pekan saya berencana mengunjungi dosen pembimbing saat kuliah.",
         targetHanzi = "周末 我 打算 去 拜访 大学 时的 导师",
         targetPinyin = "Zhōumò wǒ dǎsuàn qù bàifǎng dàxué shíde dǎoshī",
-        wordChips = listOf("周末:Zhōumò", "我:wǒ", "打算:dǎsuàn", "去:qù", "拜访:bàifǎng", "大学:dàxué", "时的:shíde", "导师:dǎoshī"),
+        wordChips = listOf("大学:dàxué", "时的:shíde", "去:qù", "周末:Zhōumò", "拜访:bàifǎng", "我:wǒ", "导师:dǎoshī", "打算:dǎsuàn"),
         correctAnswer = "周末,我,打算,去,拜访,大学,时的,导师",
         illustrationRes = 0,
         audioToSpeak = "周末我打算去拜访大学时的导师。"
@@ -140,7 +140,7 @@ val bab243Stage2Part1Exercises = listOf(
         targetTranslation = "Semalam begadang, siang ini harus menebus tidur sebentar.",
         targetHanzi = "昨晚 熬夜 了 今天 中午 得 补 一觉",
         targetPinyin = "Zuówǎn áoyè le jīntiān zhōngwǔ děi bǔ yíjiào",
-        wordChips = listOf("昨晚:Zuówǎn", "熬夜:áoyè", "了:le", "今天:jīntiān", "中午:zhōngwǔ", "得:děi", "补:bǔ", "一觉:yíjiào"),
+        wordChips = listOf("得:děi", "熬夜:áoyè", "今天:jīntiān", "昨晚:Zuówǎn", "一觉:yíjiào", "了:le", "中午:zhōngwǔ", "补:bǔ"),
         correctAnswer = "昨晚,熬夜,了,今天,中午,得,补,一觉",
         audioToSpeak = "昨晚熬夜了今天中午得补一觉。"
     )
@@ -255,7 +255,7 @@ val bab243Stage2Part2Exercises = listOf(
         targetPinyin = "Wàimiàn xiàyǔ le chūmén jìde chēng sǎn",
         targetTranslation = "Di luar sedang hujan, ingat buka payung saat keluar.",
         sentenceWithBlank = "Di luar sedang hujan, ingat buka payung saat keluar. (arti 补 = ________)",
-        options = listOf("menambal", "pegawai", "memimpin", "bersemangat maju"),
+        options = listOf("bersemangat maju", "menambal", "pegawai", "memimpin"),
         correctAnswer = "menambal",
         audioToSpeak = "外面下雨了出门记得撑伞。"
     ),
@@ -266,7 +266,7 @@ val bab243Stage2Part2Exercises = listOf(
         targetTranslation = "Di luar sedang hujan, ingat buka payung saat keluar.",
         targetHanzi = "外面 下雨 了 出门 记得 撑 伞",
         targetPinyin = "Wàimiàn xiàyǔ le chūmén jìde chēng sǎn",
-        wordChips = listOf("外面:Wàimiàn", "下雨:xiàyǔ", "了:le", "出门:chūmén", "记得:jìde", "撑:chēng", "伞:sǎn"),
+        wordChips = listOf("记得:jìde", "下雨:xiàyǔ", "外面:Wàimiàn", "伞:sǎn", "撑:chēng", "了:le", "出门:chūmén"),
         correctAnswer = "外面,下雨,了,出门,记得,撑,伞",
         illustrationRes = 0,
         audioToSpeak = "外面下雨了出门记得撑伞。"
@@ -278,7 +278,7 @@ val bab243Stage2Part2Exercises = listOf(
         targetTranslation = "Besok sore kita bersama-sama mengunjungi klien penting.",
         targetHanzi = "明天 下午 我们 一起 去 拜访 重要 客户",
         targetPinyin = "Míngtiān xiàwǔ wǒmen yìqǐ qù bàifǎng zhòngyào kèhù",
-        wordChips = listOf("明天:Míngtiān", "下午:xiàwǔ", "我们:wǒmen", "一起:yìqǐ", "去:qù", "拜访:bàifǎng", "重要:zhòngyào", "客户:kèhù"),
+        wordChips = listOf("重要:zhòngyào", "客户:kèhù", "下午:xiàwǔ", "一起:yìqǐ", "明天:Míngtiān", "去:qù", "拜访:bàifǎng", "我们:wǒmen"),
         correctAnswer = "明天,下午,我们,一起,去,拜访,重要,客户",
         audioToSpeak = "明天下午我们一起去拜访重要客户。"
     )

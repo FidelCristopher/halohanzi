@@ -117,7 +117,7 @@ val bab261Stage1Part1Exercises = listOf(
         targetPinyin = "Zhèjiā cāntīng jiānchí jiànkāng huánbǎo de jīngyíng lǐniàn",
         targetTranslation = "Restoran ini memegang prinsip usaha yang sehat dan ramah lingkungan.",
         sentenceWithBlank = "Restoran ini memegang prinsip usaha yang sehat dan ramah lingkungan. (arti 理念 = ________)",
-        options = listOf("konsep", "alur pemikiran", "membayangkan", "mengenang dengan rindu"),
+        options = listOf("mengenang dengan rindu", "membayangkan", "alur pemikiran", "konsep"),
         correctAnswer = "konsep",
         audioToSpeak = "这家餐厅坚持健康环保的经营理念。"
     ),
@@ -128,7 +128,7 @@ val bab261Stage1Part1Exercises = listOf(
         targetTranslation = "Restoran ini memegang prinsip usaha yang sehat dan ramah lingkungan.",
         targetHanzi = "这家 餐厅 坚持 健康 环保 的 经营 理念",
         targetPinyin = "Zhèjiā cāntīng jiānchí jiànkāng huánbǎo de jīngyíng lǐniàn",
-        wordChips = listOf("这家:Zhèjiā", "餐厅:cāntīng", "坚持:jiānchí", "健康:jiànkāng", "环保:huánbǎo", "的:de", "经营:jīngyíng", "理念:lǐniàn"),
+        wordChips = listOf("理念:lǐniàn", "餐厅:cāntīng", "坚持:jiānchí", "经营:jīngyíng", "这家:Zhèjiā", "健康:jiànkāng", "的:de", "环保:huánbǎo"),
         correctAnswer = "这家,餐厅,坚持,健康,环保,的,经营,理念",
         illustrationRes = 0,
         audioToSpeak = "这家餐厅坚持健康环保的经营理念。"
@@ -140,7 +140,7 @@ val bab261Stage1Part1Exercises = listOf(
         targetTranslation = "Alur pemikirannya saat bicara sangat jelas sehingga semua langsung paham.",
         targetHanzi = "他 说话 思路 非常 清晰 大家 一听 就懂",
         targetPinyin = "Tā shuōhuà sīlù fēicháng qīngxī dàjiā yìtīng jiùdǒng",
-        wordChips = listOf("他:Tā", "说话:shuōhuà", "思路:sīlù", "非常:fēicháng", "清晰:qīngxī", "大家:dàjiā", "一听:yìtīng", "就懂:jiùdǒng"),
+        wordChips = listOf("说话:shuōhuà", "就懂:jiùdǒng", "非常:fēicháng", "他:Tā", "大家:dàjiā", "一听:yìtīng", "思路:sīlù", "清晰:qīngxī"),
         correctAnswer = "他,说话,思路,非常,清晰,大家,一听,就懂",
         audioToSpeak = "他说话思路非常清晰大家一听就懂。"
     )
@@ -255,7 +255,7 @@ val bab261Stage1Part2Exercises = listOf(
         targetPinyin = "Zhège gǎizào shèxiǎng hěn yǒuqù wǒmenkěyǐ shìshìkàn",
         targetTranslation = "Gagasan renovasi ini sangat menarik, kita bisa mencobanya.",
         sentenceWithBlank = "Gagasan renovasi ini sangat menarik, kita bisa mencobanya. (arti 思路 = ________)",
-        options = listOf("alur pemikiran", "konsep", "membayangkan", "mengenang dengan rindu"),
+        options = listOf("mengenang dengan rindu", "alur pemikiran", "membayangkan", "konsep"),
         correctAnswer = "alur pemikiran",
         audioToSpeak = "这个改造设想很有趣我们可以试试看。"
     ),
@@ -266,7 +266,7 @@ val bab261Stage1Part2Exercises = listOf(
         targetTranslation = "Gagasan renovasi ini sangat menarik, kita bisa mencobanya.",
         targetHanzi = "这个 改造 设想 很 有趣 我们可以 试试看",
         targetPinyin = "Zhège gǎizào shèxiǎng hěn yǒuqù wǒmenkěyǐ shìshìkàn",
-        wordChips = listOf("这个:Zhège", "改造:gǎizào", "设想:shèxiǎng", "很:hěn", "有趣:yǒuqù", "我们可以:wǒmenkěyǐ", "试试看:shìshìkàn"),
+        wordChips = listOf("改造:gǎizào", "试试看:shìshìkàn", "我们可以:wǒmenkěyǐ", "这个:Zhège", "很:hěn", "有趣:yǒuqù", "设想:shèxiǎng"),
         correctAnswer = "这个,改造,设想,很,有趣,我们可以,试试看",
         illustrationRes = 0,
         audioToSpeak = "这个改造设想很有趣我们可以试试看。"
@@ -278,7 +278,7 @@ val bab261Stage1Part2Exercises = listOf(
         targetTranslation = "Berpikir dari sudut pandang lain mungkin membuka alur pikir baru.",
         targetHanzi = "换个 角度 思考 也许 会 打开 新的 思路",
         targetPinyin = "Huàngè jiǎodù sīkǎo yěxǔ huì dǎkāi xīnde sīlù",
-        wordChips = listOf("换个:Huàngè", "角度:jiǎodù", "思考:sīkǎo", "也许:yěxǔ", "会:huì", "打开:dǎkāi", "新的:xīnde", "思路:sīlù"),
+        wordChips = listOf("思路:sīlù", "思考:sīkǎo", "角度:jiǎodù", "也许:yěxǔ", "打开:dǎkāi", "换个:Huàngè", "会:huì", "新的:xīnde"),
         correctAnswer = "换个,角度,思考,也许,会,打开,新的,思路",
         audioToSpeak = "换个角度思考也许会打开新的思路。"
     )

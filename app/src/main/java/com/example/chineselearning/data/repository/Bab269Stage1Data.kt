@@ -117,7 +117,7 @@ val bab269Stage1Part1Exercises = listOf(
         targetPinyin = "Dāngjīn shèhuì zhōngshēn xuéxí biànde yuèláiyuè zhòngyào",
         targetTranslation = "Di masyarakat masa kini, belajar sepanjang hayat makin penting.",
         sentenceWithBlank = "Di masyarakat masa kini, belajar sepanjang hayat makin penting. (arti 当今 = ________)",
-        options = listOf("masa kini", "sepanjang tahun", "berlanjut", "seketika"),
+        options = listOf("seketika", "berlanjut", "masa kini", "sepanjang tahun"),
         correctAnswer = "masa kini",
         audioToSpeak = "当今社会终身学习变得越来越重要。"
     ),
@@ -128,7 +128,7 @@ val bab269Stage1Part1Exercises = listOf(
         targetTranslation = "Di masyarakat masa kini, belajar sepanjang hayat makin penting.",
         targetHanzi = "当今 社会 终身 学习 变得 越来越 重要",
         targetPinyin = "Dāngjīn shèhuì zhōngshēn xuéxí biànde yuèláiyuè zhòngyào",
-        wordChips = listOf("当今:Dāngjīn", "社会:shèhuì", "终身:zhōngshēn", "学习:xuéxí", "变得:biànde", "越来越:yuèláiyuè", "重要:zhòngyào"),
+        wordChips = listOf("变得:biànde", "当今:Dāngjīn", "终身:zhōngshēn", "越来越:yuèláiyuè", "重要:zhòngyào", "学习:xuéxí", "社会:shèhuì"),
         correctAnswer = "当今,社会,终身,学习,变得,越来越,重要",
         illustrationRes = 0,
         audioToSpeak = "当今社会终身学习变得越来越重要。"
@@ -140,7 +140,7 @@ val bab269Stage1Part1Exercises = listOf(
         targetTranslation = "Kota pesisir ini sepanjang tahun iklimnya hangat seperti musim semi.",
         targetHanzi = "这座 海滨 城市 常年 气候 温暖 如春",
         targetPinyin = "Zhèzuò hǎibīn chéngshì chángnián qìhòu wēnnuǎn rúchūn",
-        wordChips = listOf("这座:Zhèzuò", "海滨:hǎibīn", "城市:chéngshì", "常年:chángnián", "气候:qìhòu", "温暖:wēnnuǎn", "如春:rúchūn"),
+        wordChips = listOf("常年:chángnián", "这座:Zhèzuò", "气候:qìhòu", "城市:chéngshì", "温暖:wēnnuǎn", "海滨:hǎibīn", "如春:rúchūn"),
         correctAnswer = "这座,海滨,城市,常年,气候,温暖,如春",
         audioToSpeak = "这座海滨城市常年气候温暖如春。"
     )
@@ -255,7 +255,7 @@ val bab269Stage1Part2Exercises = listOf(
         targetPinyin = "Chūnjié tiē chūnlián de xísú yǐjīng yánxù shàngqiānnián",
         targetTranslation = "Tradisi menempel sajak Imlek sudah berlanjut ribuan tahun.",
         sentenceWithBlank = "Tradisi menempel sajak Imlek sudah berlanjut ribuan tahun. (arti 常年 = ________)",
-        options = listOf("sepanjang tahun", "masa kini", "berlanjut", "seketika"),
+        options = listOf("seketika", "masa kini", "berlanjut", "sepanjang tahun"),
         correctAnswer = "sepanjang tahun",
         audioToSpeak = "春节贴春联的习俗已经延续上千年。"
     ),
@@ -266,7 +266,7 @@ val bab269Stage1Part2Exercises = listOf(
         targetTranslation = "Tradisi menempel sajak Imlek sudah berlanjut ribuan tahun.",
         targetHanzi = "春节 贴 春联 的 习俗 已经 延续 上千年",
         targetPinyin = "Chūnjié tiē chūnlián de xísú yǐjīng yánxù shàngqiānnián",
-        wordChips = listOf("春节:Chūnjié", "贴:tiē", "春联:chūnlián", "的:de", "习俗:xísú", "已经:yǐjīng", "延续:yánxù", "上千年:shàngqiānnián"),
+        wordChips = listOf("贴:tiē", "延续:yánxù", "上千年:shàngqiānnián", "春节:Chūnjié", "的:de", "春联:chūnlián", "已经:yǐjīng", "习俗:xísú"),
         correctAnswer = "春节,贴,春联,的,习俗,已经,延续,上千年",
         illustrationRes = 0,
         audioToSpeak = "春节贴春联的习俗已经延续上千年。"
@@ -278,7 +278,7 @@ val bab269Stage1Part2Exercises = listOf(
         targetTranslation = "Cuaca cerah diperkirakan akan berlanjut hingga hari Minggu ini.",
         targetHanzi = "好天气 预计 将 延续 到 本周 日",
         targetPinyin = "Hǎotiānqì yùjì jiāng yánxù dào běnzhōu rì",
-        wordChips = listOf("好天气:Hǎotiānqì", "预计:yùjì", "将:jiāng", "延续:yánxù", "到:dào", "本周:běnzhōu", "日:rì"),
+        wordChips = listOf("本周:běnzhōu", "日:rì", "将:jiāng", "延续:yánxù", "预计:yùjì", "好天气:Hǎotiānqì", "到:dào"),
         correctAnswer = "好天气,预计,将,延续,到,本周,日",
         audioToSpeak = "好天气预计将延续到本周日。"
     )

@@ -117,7 +117,7 @@ val bab268Stage5Part1Exercises = listOf(
         targetPinyin = "Dìtú ruǎnjiàn de lùxiàn dǎoháng fēicháng jīngzhǔn hǎoyòng",
         targetTranslation = "Navigasi rute di aplikasi peta sangat akurat dan mudah dipakai.",
         sentenceWithBlank = "Navigasi rute di aplikasi peta sangat akurat dan mudah dipakai. (arti 精准 = ________)",
-        options = listOf("akurat", "sangat amat", "ekstrem", "hebat"),
+        options = listOf("ekstrem", "akurat", "hebat", "sangat amat"),
         correctAnswer = "akurat",
         audioToSpeak = "地图软件的路线导航非常精准好用。"
     ),
@@ -128,7 +128,7 @@ val bab268Stage5Part1Exercises = listOf(
         targetTranslation = "Navigasi rute di aplikasi peta sangat akurat dan mudah dipakai.",
         targetHanzi = "地图 软件 的 路线 导航 非常 精准 好用",
         targetPinyin = "Dìtú ruǎnjiàn de lùxiàn dǎoháng fēicháng jīngzhǔn hǎoyòng",
-        wordChips = listOf("地图:Dìtú", "软件:ruǎnjiàn", "的:de", "路线:lùxiàn", "导航:dǎoháng", "非常:fēicháng", "精准:jīngzhǔn", "好用:hǎoyòng"),
+        wordChips = listOf("好用:hǎoyòng", "地图:Dìtú", "导航:dǎoháng", "非常:fēicháng", "软件:ruǎnjiàn", "的:de", "精准:jīngzhǔn", "路线:lùxiàn"),
         correctAnswer = "地图,软件,的,路线,导航,非常,精准,好用",
         illustrationRes = 0,
         audioToSpeak = "地图软件的路线导航非常精准好用。"
@@ -140,7 +140,7 @@ val bab268Stage5Part1Exercises = listOf(
         targetTranslation = "Semua lihat ke lensa dan tersenyum, satu dua tiga, foto bersama!",
         targetHanzi = "大家 看着 镜头 微笑 一二三 拍 合照 啦",
         targetPinyin = "Dàjiā kànzhe jìngtóu wēixiào yī'èrsān pāi hézhào la",
-        wordChips = listOf("大家:Dàjiā", "看着:kànzhe", "镜头:jìngtóu", "微笑:wēixiào", "一二三:yī'èrsān", "拍:pāi", "合照:hézhào", "啦:la"),
+        wordChips = listOf("合照:hézhào", "镜头:jìngtóu", "微笑:wēixiào", "拍:pāi", "看着:kànzhe", "一二三:yī'èrsān", "啦:la", "大家:Dàjiā"),
         correctAnswer = "大家,看着,镜头,微笑,一二三,拍,合照,啦",
         audioToSpeak = "大家看着镜头微笑一二三拍合照啦。"
     )
@@ -255,7 +255,7 @@ val bab268Stage5Part2Exercises = listOf(
         targetPinyin = "Shìpín huìyì kāishǐ qiánqǐng xiān dǎkāi diànnǎo shèxiàngtóu",
         targetTranslation = "Sebelum rapat video dimulai, nyalakan kamera komputer terlebih dahulu.",
         sentenceWithBlank = "Sebelum rapat video dimulai, nyalakan kamera komputer terlebih dahulu. (arti 镜头 = ________)",
-        options = listOf("lensa kamera", "sangat amat", "ekstrem", "hebat"),
+        options = listOf("sangat amat", "hebat", "lensa kamera", "ekstrem"),
         correctAnswer = "lensa kamera",
         audioToSpeak = "视频会议开始前请先打开电脑摄像头。"
     ),
@@ -266,7 +266,7 @@ val bab268Stage5Part2Exercises = listOf(
         targetTranslation = "Sebelum rapat video dimulai, nyalakan kamera komputer terlebih dahulu.",
         targetHanzi = "视频 会议 开始 前请 先 打开 电脑 摄像头",
         targetPinyin = "Shìpín huìyì kāishǐ qiánqǐng xiān dǎkāi diànnǎo shèxiàngtóu",
-        wordChips = listOf("视频:Shìpín", "会议:huìyì", "开始:kāishǐ", "前请:qiánqǐng", "先:xiān", "打开:dǎkāi", "电脑:diànnǎo", "摄像头:shèxiàngtóu"),
+        wordChips = listOf("先:xiān", "摄像头:shèxiàngtóu", "电脑:diànnǎo", "前请:qiánqǐng", "视频:Shìpín", "开始:kāishǐ", "打开:dǎkāi", "会议:huìyì"),
         correctAnswer = "视频,会议,开始,前请,先,打开,电脑,摄像头",
         illustrationRes = 0,
         audioToSpeak = "视频会议开始前请先打开电脑摄像头。"
@@ -278,7 +278,7 @@ val bab268Stage5Part2Exercises = listOf(
         targetTranslation = "Fotografer mengganti lensa tele untuk memotret burung di kejauhan.",
         targetHanzi = "摄影师 换了 一个 长焦 镜头 拍 远处 飞鸟",
         targetPinyin = "Shèyǐngshī huànle yígè chángjiāo jìngtóu pāi yuǎnchù fēiniǎo",
-        wordChips = listOf("摄影师:Shèyǐngshī", "换了:huànle", "一个:yígè", "长焦:chángjiāo", "镜头:jìngtóu", "拍:pāi", "远处:yuǎnchù", "飞鸟:fēiniǎo"),
+        wordChips = listOf("换了:huànle", "一个:yígè", "飞鸟:fēiniǎo", "镜头:jìngtóu", "远处:yuǎnchù", "摄影师:Shèyǐngshī", "长焦:chángjiāo", "拍:pāi"),
         correctAnswer = "摄影师,换了,一个,长焦,镜头,拍,远处,飞鸟",
         audioToSpeak = "摄影师换了一个长焦镜头拍远处飞鸟。"
     )

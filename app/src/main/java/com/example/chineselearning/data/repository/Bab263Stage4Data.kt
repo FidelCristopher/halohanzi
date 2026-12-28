@@ -117,7 +117,7 @@ val bab263Stage4Part1Exercises = listOf(
         targetPinyin = "Bànshì liúchéng jiǎnhuà yǐhòu qúnzhòng shěngle hěnduō shíjiān",
         targetTranslation = "Setelah prosedur disederhanakan, warga menghemat banyak waktu.",
         sentenceWithBlank = "Setelah prosedur disederhanakan, warga menghemat banyak waktu. (arti 简化 = ________)",
-        options = listOf("menyederhanakan", "klasik", "istana", "warisan budaya"),
+        options = listOf("klasik", "warisan budaya", "istana", "menyederhanakan"),
         correctAnswer = "menyederhanakan",
         audioToSpeak = "办事流程简化以后群众省了很多时间。"
     ),
@@ -128,7 +128,7 @@ val bab263Stage4Part1Exercises = listOf(
         targetTranslation = "Setelah prosedur disederhanakan, warga menghemat banyak waktu.",
         targetHanzi = "办事 流程 简化 以后 群众 省了 很多 时间",
         targetPinyin = "Bànshì liúchéng jiǎnhuà yǐhòu qúnzhòng shěngle hěnduō shíjiān",
-        wordChips = listOf("办事:Bànshì", "流程:liúchéng", "简化:jiǎnhuà", "以后:yǐhòu", "群众:qúnzhòng", "省了:shěngle", "很多:hěnduō", "时间:shíjiān"),
+        wordChips = listOf("群众:qúnzhòng", "时间:shíjiān", "以后:yǐhòu", "简化:jiǎnhuà", "流程:liúchéng", "办事:Bànshì", "省了:shěngle", "很多:hěnduō"),
         correctAnswer = "办事,流程,简化,以后,群众,省了,很多,时间",
         illustrationRes = 0,
         audioToSpeak = "办事流程简化以后群众省了很多时间。"
@@ -140,7 +140,7 @@ val bab263Stage4Part1Exercises = listOf(
         targetTranslation = "Dua minggu sebelum ujian saya ingin memperkuat latihan mendengar.",
         targetHanzi = "考前 这两周 我 打算 重点 强化 听力 训练",
         targetPinyin = "Kǎoqián zhèliǎngzhōu wǒ dǎsuàn zhòngdiǎn qiánghuà tīnglì xùnliàn",
-        wordChips = listOf("考前:Kǎoqián", "这两周:zhèliǎngzhōu", "我:wǒ", "打算:dǎsuàn", "重点:zhòngdiǎn", "强化:qiánghuà", "听力:tīnglì", "训练:xùnliàn"),
+        wordChips = listOf("训练:xùnliàn", "考前:Kǎoqián", "这两周:zhèliǎngzhōu", "重点:zhòngdiǎn", "我:wǒ", "听力:tīnglì", "强化:qiánghuà", "打算:dǎsuàn"),
         correctAnswer = "考前,这两周,我,打算,重点,强化,听力,训练",
         audioToSpeak = "考前这两周我打算重点强化听力训练。"
     )
@@ -255,7 +255,7 @@ val bab263Stage4Part2Exercises = listOf(
         targetPinyin = "Yùdào jiějué bùliǎode nántí jíshí xúnqiú tuánduì bāngzhù",
         targetTranslation = "Saat menemui masalah sulit, segera cari bantuan tim.",
         sentenceWithBlank = "Saat menemui masalah sulit, segera cari bantuan tim. (arti 强化 = ________)",
-        options = listOf("memperkuat", "klasik", "istana", "warisan budaya"),
+        options = listOf("klasik", "memperkuat", "warisan budaya", "istana"),
         correctAnswer = "memperkuat",
         audioToSpeak = "遇到解决不了的难题及时寻求团队帮助。"
     ),
@@ -266,7 +266,7 @@ val bab263Stage4Part2Exercises = listOf(
         targetTranslation = "Saat menemui masalah sulit, segera cari bantuan tim.",
         targetHanzi = "遇到 解决 不了的 难题 及时 寻求 团队 帮助",
         targetPinyin = "Yùdào jiějué bùliǎode nántí jíshí xúnqiú tuánduì bāngzhù",
-        wordChips = listOf("遇到:Yùdào", "解决:jiějué", "不了的:bùliǎode", "难题:nántí", "及时:jíshí", "寻求:xúnqiú", "团队:tuánduì", "帮助:bāngzhù"),
+        wordChips = listOf("帮助:bāngzhù", "解决:jiějué", "难题:nántí", "团队:tuánduì", "不了的:bùliǎode", "寻求:xúnqiú", "及时:jíshí", "遇到:Yùdào"),
         correctAnswer = "遇到,解决,不了的,难题,及时,寻求,团队,帮助",
         illustrationRes = 0,
         audioToSpeak = "遇到解决不了的难题及时寻求团队帮助。"
@@ -278,7 +278,7 @@ val bab263Stage4Part2Exercises = listOf(
         targetTranslation = "Olahraga rutin dapat memperkuat fungsi jantung paru dan kebugaran.",
         targetHanzi = "日常 锻炼 可以 强化 心肺 功能 增强 体质",
         targetPinyin = "Rìcháng duànliàn kěyǐ qiánghuà xīnfèi gōngnéng zēngqiáng tǐzhì",
-        wordChips = listOf("日常:Rìcháng", "锻炼:duànliàn", "可以:kěyǐ", "强化:qiánghuà", "心肺:xīnfèi", "功能:gōngnéng", "增强:zēngqiáng", "体质:tǐzhì"),
+        wordChips = listOf("强化:qiánghuà", "日常:Rìcháng", "功能:gōngnéng", "增强:zēngqiáng", "心肺:xīnfèi", "锻炼:duànliàn", "可以:kěyǐ", "体质:tǐzhì"),
         correctAnswer = "日常,锻炼,可以,强化,心肺,功能,增强,体质",
         audioToSpeak = "日常锻炼可以强化心肺功能增强体质。"
     )

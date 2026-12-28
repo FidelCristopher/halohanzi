@@ -117,7 +117,7 @@ val bab231Stage2Part1Exercises = listOf(
         targetPinyin = "Zuò gāotiě qù jīchǎng fēicháng biànjié",
         targetTranslation = "Naik kereta cepat ke bandara sangat praktis dan cepat.",
         sentenceWithBlank = "Naik kereta cepat ke bandara sangat praktis dan cepat. (arti 便捷 = ________)",
-        options = listOf("praktis dan cepat", "pelabuhan", "penerbangan", "truk barang"),
+        options = listOf("truk barang", "pelabuhan", "penerbangan", "praktis dan cepat"),
         correctAnswer = "praktis dan cepat",
         audioToSpeak = "坐高铁去机场非常便捷。"
     ),
@@ -128,7 +128,7 @@ val bab231Stage2Part1Exercises = listOf(
         targetTranslation = "Naik kereta cepat ke bandara sangat praktis dan cepat.",
         targetHanzi = "坐 高铁 去 机场 非常 便捷",
         targetPinyin = "Zuò gāotiě qù jīchǎng fēicháng biànjié",
-        wordChips = listOf("坐:Zuò", "高铁:gāotiě", "去:qù", "机场:jīchǎng", "非常:fēicháng", "便捷:biànjié"),
+        wordChips = listOf("高铁:gāotiě", "便捷:biànjié", "去:qù", "机场:jīchǎng", "非常:fēicháng", "坐:Zuò"),
         correctAnswer = "坐,高铁,去,机场,非常,便捷",
         illustrationRes = 0,
         audioToSpeak = "坐高铁去机场非常便捷。"
@@ -140,7 +140,7 @@ val bab231Stage2Part1Exercises = listOf(
         targetTranslation = "Pagi ini jalan tol lancar tanpa hambatan sepanjang jalan.",
         targetHanzi = "今天 早上 高速 公路 一路 畅通",
         targetPinyin = "Jīntiān zǎoshang gāosù gōnglù yílù chàngtōng",
-        wordChips = listOf("今天:Jīntiān", "早上:zǎoshang", "高速:gāosù", "公路:gōnglù", "一路:yílù", "畅通:chàngtōng"),
+        wordChips = listOf("今天:Jīntiān", "畅通:chàngtōng", "高速:gāosù", "早上:zǎoshang", "一路:yílù", "公路:gōnglù"),
         correctAnswer = "今天,早上,高速,公路,一路,畅通",
         audioToSpeak = "今天早上高速公路一路畅通。"
     )
@@ -255,7 +255,7 @@ val bab231Stage2Part2Exercises = listOf(
         targetPinyin = "Wǎngshàng dìng jīpiào jì shěngshí yòu kuàijié",
         targetTranslation = "Memesan tiket pesawat secara daring hemat waktu dan cepat.",
         sentenceWithBlank = "Memesan tiket pesawat secara daring hemat waktu dan cepat. (arti 畅通 = ________)",
-        options = listOf("lancar tanpa hambatan", "pelabuhan", "penerbangan", "truk barang"),
+        options = listOf("truk barang", "lancar tanpa hambatan", "pelabuhan", "penerbangan"),
         correctAnswer = "lancar tanpa hambatan",
         audioToSpeak = "网上订机票既省时又快捷。"
     ),
@@ -266,7 +266,7 @@ val bab231Stage2Part2Exercises = listOf(
         targetTranslation = "Memesan tiket pesawat secara daring hemat waktu dan cepat.",
         targetHanzi = "网上 订 机票 既 省时 又 快捷",
         targetPinyin = "Wǎngshàng dìng jīpiào jì shěngshí yòu kuàijié",
-        wordChips = listOf("网上:Wǎngshàng", "订:dìng", "机票:jīpiào", "既:jì", "省时:shěngshí", "又:yòu", "快捷:kuàijié"),
+        wordChips = listOf("省时:shěngshí", "订:dìng", "机票:jīpiào", "快捷:kuàijié", "网上:Wǎngshàng", "既:jì", "又:yòu"),
         correctAnswer = "网上,订,机票,既,省时,又,快捷",
         illustrationRes = 0,
         audioToSpeak = "网上订机票既省时又快捷。"
@@ -278,7 +278,7 @@ val bab231Stage2Part2Exercises = listOf(
         targetTranslation = "Setelah kereta bawah tanah baru dibuka, bepergian jadi lebih praktis.",
         targetHanzi = "新 地铁 开通 后 出行 更 便捷",
         targetPinyin = "Xīn dìtiě kāitōng hòu chūxíng gèng biànjié",
-        wordChips = listOf("新:Xīn", "地铁:dìtiě", "开通:kāitōng", "后:hòu", "出行:chūxíng", "更:gèng", "便捷:biànjié"),
+        wordChips = listOf("便捷:biànjié", "新:Xīn", "后:hòu", "更:gèng", "出行:chūxíng", "开通:kāitōng", "地铁:dìtiě"),
         correctAnswer = "新,地铁,开通,后,出行,更,便捷",
         audioToSpeak = "新地铁开通后出行更便捷。"
     )

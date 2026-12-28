@@ -117,7 +117,7 @@ val bab265Stage3Part1Exercises = listOf(
         targetPinyin = "Jìrán duì péngyou zuòchūle chéngnuò jiù yídìngyào zuòdào",
         targetTranslation = "Jika sudah berjanji kepada teman, harus benar-benar ditepati.",
         sentenceWithBlank = "Jika sudah berjanji kepada teman, harus benar-benar ditepati. (arti 承诺 = ________)",
-        options = listOf("berjanji", "melestarikan & meneruskan", "mewarisi", "belajar dari pengalaman lain"),
+        options = listOf("melestarikan & meneruskan", "mewarisi", "belajar dari pengalaman lain", "berjanji"),
         correctAnswer = "berjanji",
         audioToSpeak = "既然对朋友做出了承诺就一定要做到。"
     ),
@@ -128,7 +128,7 @@ val bab265Stage3Part1Exercises = listOf(
         targetTranslation = "Jika sudah berjanji kepada teman, harus benar-benar ditepati.",
         targetHanzi = "既然 对 朋友 做出了 承诺 就 一定要 做到",
         targetPinyin = "Jìrán duì péngyou zuòchūle chéngnuò jiù yídìngyào zuòdào",
-        wordChips = listOf("既然:Jìrán", "对:duì", "朋友:péngyou", "做出了:zuòchūle", "承诺:chéngnuò", "就:jiù", "一定要:yídìngyào", "做到:zuòdào"),
+        wordChips = listOf("一定要:yídìngyào", "承诺:chéngnuò", "对:duì", "既然:Jìrán", "就:jiù", "做到:zuòdào", "朋友:péngyou", "做出了:zuòchūle"),
         correctAnswer = "既然,对,朋友,做出了,承诺,就,一定要,做到",
         illustrationRes = 0,
         audioToSpeak = "既然对朋友做出了承诺就一定要做到。"
@@ -140,7 +140,7 @@ val bab265Stage3Part1Exercises = listOf(
         targetTranslation = "Setelah sepakat harga, kedua pihak berjabat tangan menyepakati transaksi.",
         targetHanzi = "双方 谈妥 价格 后 痛快地 握手 成交 了",
         targetPinyin = "Shuāngfāng tántuǒ jiàgé hòu tòngkuàide wòshǒu chéngjiāo le",
-        wordChips = listOf("双方:Shuāngfāng", "谈妥:tántuǒ", "价格:jiàgé", "后:hòu", "痛快地:tòngkuàide", "握手:wòshǒu", "成交:chéngjiāo", "了:le"),
+        wordChips = listOf("双方:Shuāngfāng", "价格:jiàgé", "后:hòu", "痛快地:tòngkuàide", "成交:chéngjiāo", "谈妥:tántuǒ", "了:le", "握手:wòshǒu"),
         correctAnswer = "双方,谈妥,价格,后,痛快地,握手,成交,了",
         audioToSpeak = "双方谈妥价格后痛快地握手成交了。"
     )
@@ -255,7 +255,7 @@ val bab265Stage3Part2Exercises = listOf(
         targetPinyin = "Zhèjiā yīyuànde yīliáo shèbèihé fúwù dōushì yīliú de",
         targetTranslation = "Peralatan medis dan layanan rumah sakit ini semuanya kelas satu.",
         sentenceWithBlank = "Peralatan medis dan layanan rumah sakit ini semuanya kelas satu. (arti 成交 = ________)",
-        options = listOf("sepakat transaksi", "melestarikan & meneruskan", "mewarisi", "belajar dari pengalaman lain"),
+        options = listOf("melestarikan & meneruskan", "mewarisi", "sepakat transaksi", "belajar dari pengalaman lain"),
         correctAnswer = "sepakat transaksi",
         audioToSpeak = "这家医院的医疗设备和服务都是一流的。"
     ),
@@ -266,7 +266,7 @@ val bab265Stage3Part2Exercises = listOf(
         targetTranslation = "Peralatan medis dan layanan rumah sakit ini semuanya kelas satu.",
         targetHanzi = "这家 医院的 医疗 设备和 服务 都是 一流 的",
         targetPinyin = "Zhèjiā yīyuànde yīliáo shèbèihé fúwù dōushì yīliú de",
-        wordChips = listOf("这家:Zhèjiā", "医院的:yīyuànde", "医疗:yīliáo", "设备和:shèbèihé", "服务:fúwù", "都是:dōushì", "一流:yīliú", "的:de"),
+        wordChips = listOf("都是:dōushì", "的:de", "这家:Zhèjiā", "医院的:yīyuànde", "服务:fúwù", "一流:yīliú", "医疗:yīliáo", "设备和:shèbèihé"),
         correctAnswer = "这家,医院的,医疗,设备和,服务,都是,一流,的",
         illustrationRes = 0,
         audioToSpeak = "这家医院的医疗设备和服务都是一流的。"
@@ -278,7 +278,7 @@ val bab265Stage3Part2Exercises = listOf(
         targetTranslation = "Penjual menjanjikan pengembalian tujuh hari tanpa syarat, sangat terjamin.",
         targetHanzi = "商家 承诺 七天 无理由 退换货 很 有 保障",
         targetPinyin = "Shāngjiā chéngnuò qītiān wúlǐyóu tuìhuànhuò hěn yǒu bǎozhàng",
-        wordChips = listOf("商家:Shāngjiā", "承诺:chéngnuò", "七天:qītiān", "无理由:wúlǐyóu", "退换货:tuìhuànhuò", "很:hěn", "有:yǒu", "保障:bǎozhàng"),
+        wordChips = listOf("无理由:wúlǐyóu", "很:hěn", "保障:bǎozhàng", "七天:qītiān", "商家:Shāngjiā", "退换货:tuìhuànhuò", "承诺:chéngnuò", "有:yǒu"),
         correctAnswer = "商家,承诺,七天,无理由,退换货,很,有,保障",
         audioToSpeak = "商家承诺七天无理由退换货很有保障。"
     )

@@ -117,7 +117,7 @@ val bab257Stage3Part1Exercises = listOf(
         targetPinyin = "Zhèwèilǎo jiàoshòu yìshēng chūbǎn le duōbù xuéshù zhùzuò",
         targetTranslation = "Profesor senior ini menerbitkan banyak karya tulis ilmiah sepanjang hidupnya.",
         sentenceWithBlank = "Profesor senior ini menerbitkan banyak karya tulis ilmiah sepanjang hidupnya. (arti 著作 = ________)",
-        options = listOf("karya tulis", "puisi klasik", "puisi", "prosa"),
+        options = listOf("prosa", "puisi klasik", "karya tulis", "puisi"),
         correctAnswer = "karya tulis",
         audioToSpeak = "这位老教授一生出版了多部学术著作。"
     ),
@@ -128,7 +128,7 @@ val bab257Stage3Part1Exercises = listOf(
         targetTranslation = "Profesor senior ini menerbitkan banyak karya tulis ilmiah sepanjang hidupnya.",
         targetHanzi = "这位老 教授 一生 出版 了 多部 学术 著作",
         targetPinyin = "Zhèwèilǎo jiàoshòu yìshēng chūbǎn le duōbù xuéshù zhùzuò",
-        wordChips = listOf("这位老:Zhèwèilǎo", "教授:jiàoshòu", "一生:yìshēng", "出版:chūbǎn", "了:le", "多部:duōbù", "学术:xuéshù", "著作:zhùzuò"),
+        wordChips = listOf("出版:chūbǎn", "著作:zhùzuò", "多部:duōbù", "了:le", "一生:yìshēng", "学术:xuéshù", "这位老:Zhèwèilǎo", "教授:jiàoshòu"),
         correctAnswer = "这位老,教授,一生,出版,了,多部,学术,著作",
         illustrationRes = 0,
         audioToSpeak = "这位老教授一生出版了多部学术著作。"
@@ -140,7 +140,7 @@ val bab257Stage3Part1Exercises = listOf(
         targetTranslation = "Menulis skripsi perlu menelusuri banyak literatur Mandarin dan Inggris.",
         targetHanzi = "写 毕业 论文 需要 查阅 大量 中英文 文献",
         targetPinyin = "Xiě bìyè lùnwén xūyào cháyuè dàliàng ZhōngYīngwén wénxiàn",
-        wordChips = listOf("写:Xiě", "毕业:bìyè", "论文:lùnwén", "需要:xūyào", "查阅:cháyuè", "大量:dàliàng", "中英文:ZhōngYīngwén", "文献:wénxiàn"),
+        wordChips = listOf("文献:wénxiàn", "需要:xūyào", "毕业:bìyè", "论文:lùnwén", "中英文:ZhōngYīngwén", "查阅:cháyuè", "写:Xiě", "大量:dàliàng"),
         correctAnswer = "写,毕业,论文,需要,查阅,大量,中英文,文献",
         audioToSpeak = "写毕业论文需要查阅大量中英文文献。"
     )
@@ -255,7 +255,7 @@ val bab257Stage3Part2Exercises = listOf(
         targetPinyin = "Biékàn zuòcài jiǎndān qíshí lǐmiàn xuéwen hěndà",
         targetTranslation = "Jangan anggap memasak itu mudah, sebenarnya ilmunya sangat dalam.",
         sentenceWithBlank = "Jangan anggap memasak itu mudah, sebenarnya ilmunya sangat dalam. (arti 文献 = ________)",
-        options = listOf("literatur", "puisi klasik", "puisi", "prosa"),
+        options = listOf("puisi klasik", "literatur", "prosa", "puisi"),
         correctAnswer = "literatur",
         audioToSpeak = "别看做菜简单其实里面学问很大。"
     ),
@@ -266,7 +266,7 @@ val bab257Stage3Part2Exercises = listOf(
         targetTranslation = "Jangan anggap memasak itu mudah, sebenarnya ilmunya sangat dalam.",
         targetHanzi = "别看 做菜 简单 其实 里面 学问 很大",
         targetPinyin = "Biékàn zuòcài jiǎndān qíshí lǐmiàn xuéwen hěndà",
-        wordChips = listOf("别看:Biékàn", "做菜:zuòcài", "简单:jiǎndān", "其实:qíshí", "里面:lǐmiàn", "学问:xuéwen", "很大:hěndà"),
+        wordChips = listOf("学问:xuéwen", "里面:lǐmiàn", "做菜:zuòcài", "简单:jiǎndān", "很大:hěndà", "别看:Biékàn", "其实:qíshí"),
         correctAnswer = "别看,做菜,简单,其实,里面,学问,很大",
         illustrationRes = 0,
         audioToSpeak = "别看做菜简单其实里面学问很大。"
@@ -278,7 +278,7 @@ val bab257Stage3Part2Exercises = listOf(
         targetTranslation = "Perpustakaan menyimpan banyak dokumen literatur sejarah berharga.",
         targetHanzi = "图书馆 保存 着 许多 珍贵的 历史 文献",
         targetPinyin = "Túshūguǎn bǎocún zhe xǔduō zhēnguìde lìshǐ wénxiàn",
-        wordChips = listOf("图书馆:Túshūguǎn", "保存:bǎocún", "着:zhe", "许多:xǔduō", "珍贵的:zhēnguìde", "历史:lìshǐ", "文献:wénxiàn"),
+        wordChips = listOf("历史:lìshǐ", "图书馆:Túshūguǎn", "保存:bǎocún", "文献:wénxiàn", "着:zhe", "许多:xǔduō", "珍贵的:zhēnguìde"),
         correctAnswer = "图书馆,保存,着,许多,珍贵的,历史,文献",
         audioToSpeak = "图书馆保存着许多珍贵的历史文献。"
     )

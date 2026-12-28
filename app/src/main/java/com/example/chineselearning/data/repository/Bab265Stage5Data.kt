@@ -117,7 +117,7 @@ val bab265Stage5Part1Exercises = listOf(
         targetPinyin = "Chūntiānqù yěwài lùyíng hūxī xīnxiān kōngqì zhēn qièyì",
         targetTranslation = "Musim semi berkemah di alam terbuka menghirup udara segar sungguh nikmat.",
         sentenceWithBlank = "Musim semi berkemah di alam terbuka menghirup udara segar sungguh nikmat. (arti 野外 = ________)",
-        options = listOf("alam terbuka", "melestarikan & meneruskan", "mewarisi", "belajar dari pengalaman lain"),
+        options = listOf("mewarisi", "belajar dari pengalaman lain", "melestarikan & meneruskan", "alam terbuka"),
         correctAnswer = "alam terbuka",
         audioToSpeak = "春天去野外露营呼吸新鲜空气真惬意。"
     ),
@@ -128,7 +128,7 @@ val bab265Stage5Part1Exercises = listOf(
         targetTranslation = "Musim semi berkemah di alam terbuka menghirup udara segar sungguh nikmat.",
         targetHanzi = "春天去 野外 露营 呼吸 新鲜 空气 真 惬意",
         targetPinyin = "Chūntiānqù yěwài lùyíng hūxī xīnxiān kōngqì zhēn qièyì",
-        wordChips = listOf("春天去:Chūntiānqù", "野外:yěwài", "露营:lùyíng", "呼吸:hūxī", "新鲜:xīnxiān", "空气:kōngqì", "真:zhēn", "惬意:qièyì"),
+        wordChips = listOf("新鲜:xīnxiān", "空气:kōngqì", "露营:lùyíng", "呼吸:hūxī", "野外:yěwài", "春天去:Chūntiānqù", "惬意:qièyì", "真:zhēn"),
         correctAnswer = "春天去,野外,露营,呼吸,新鲜,空气,真,惬意",
         illustrationRes = 0,
         audioToSpeak = "春天去野外露营呼吸新鲜空气真惬意。"
@@ -140,7 +140,7 @@ val bab265Stage5Part1Exercises = listOf(
         targetTranslation = "Di lereng bukit bermekaran berbagai bunga liar warna-warni.",
         targetHanzi = "山坡 上 开满了 各种 五颜六色的 野 花",
         targetPinyin = "Shānpō shàng kāimǎnle gèzhǒng wǔyánliùsède yě huā",
-        wordChips = listOf("山坡:Shānpō", "上:shàng", "开满了:kāimǎnle", "各种:gèzhǒng", "五颜六色的:wǔyánliùsède", "野:yě", "花:huā"),
+        wordChips = listOf("山坡:Shānpō", "开满了:kāimǎnle", "野:yě", "各种:gèzhǒng", "五颜六色的:wǔyánliùsède", "花:huā", "上:shàng"),
         correctAnswer = "山坡,上,开满了,各种,五颜六色的,野,花",
         audioToSpeak = "山坡上开满了各种五颜六色的野花。"
     )
@@ -255,7 +255,7 @@ val bab265Stage5Part2Exercises = listOf(
         targetPinyin = "Shāngǔ lǐ zhètiáo xiǎohé shuǐliú qīngchè ér tuānjí",
         targetTranslation = "Sungai kecil di lembah ini aliran airnya jernih dan deras.",
         sentenceWithBlank = "Sungai kecil di lembah ini aliran airnya jernih dan deras. (arti 野 = ________)",
-        options = listOf("liar", "melestarikan & meneruskan", "mewarisi", "belajar dari pengalaman lain"),
+        options = listOf("liar", "mewarisi", "melestarikan & meneruskan", "belajar dari pengalaman lain"),
         correctAnswer = "liar",
         audioToSpeak = "山谷里这条小河水流清澈而湍急。"
     ),
@@ -266,7 +266,7 @@ val bab265Stage5Part2Exercises = listOf(
         targetTranslation = "Sungai kecil di lembah ini aliran airnya jernih dan deras.",
         targetHanzi = "山谷 里 这条 小河 水流 清澈 而 湍急",
         targetPinyin = "Shāngǔ lǐ zhètiáo xiǎohé shuǐliú qīngchè ér tuānjí",
-        wordChips = listOf("山谷:Shāngǔ", "里:lǐ", "这条:zhètiáo", "小河:xiǎohé", "水流:shuǐliú", "清澈:qīngchè", "而:ér", "湍急:tuānjí"),
+        wordChips = listOf("而:ér", "湍急:tuānjí", "山谷:Shāngǔ", "这条:zhètiáo", "小河:xiǎohé", "里:lǐ", "水流:shuǐliú", "清澈:qīngchè"),
         correctAnswer = "山谷,里,这条,小河,水流,清澈,而,湍急",
         illustrationRes = 0,
         audioToSpeak = "山谷里这条小河水流清澈而湍急。"
@@ -278,7 +278,7 @@ val bab265Stage5Part2Exercises = listOf(
         targetTranslation = "Saat mendaki di alam terbuka, wajib memakai sepatu gunung antiselip.",
         targetHanzi = "野外 徒步 时 一定要 穿 防滑的 登山鞋",
         targetPinyin = "Yěwài túbù shí yídìngyào chuān fánghuáde dēngshānxié",
-        wordChips = listOf("野外:Yěwài", "徒步:túbù", "时:shí", "一定要:yídìngyào", "穿:chuān", "防滑的:fánghuáde", "登山鞋:dēngshānxié"),
+        wordChips = listOf("一定要:yídìngyào", "防滑的:fánghuáde", "穿:chuān", "野外:Yěwài", "时:shí", "徒步:túbù", "登山鞋:dēngshānxié"),
         correctAnswer = "野外,徒步,时,一定要,穿,防滑的,登山鞋",
         audioToSpeak = "野外徒步时一定要穿防滑的登山鞋。"
     )

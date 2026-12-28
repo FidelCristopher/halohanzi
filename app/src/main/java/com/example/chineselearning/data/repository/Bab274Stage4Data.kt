@@ -117,7 +117,7 @@ val bab274Stage4Part1Exercises = listOf(
         targetPinyin = "Gōngsī zhāopìnshí fēicháng kànzhòng hòuxuǎnrén de tuánduì jīngshén",
         targetTranslation = "Saat merekrut, perusahaan sangat menghargai semangat kerja sama kandidat.",
         sentenceWithBlank = "Saat merekrut, perusahaan sangat menghargai semangat kerja sama kandidat. (arti 看重 = ________)",
-        options = listOf("sangat menghargai", "sangat krusial", "sebagaimana diketahui umum", "segala aspek"),
+        options = listOf("sangat menghargai", "sangat krusial", "segala aspek", "sebagaimana diketahui umum"),
         correctAnswer = "sangat menghargai",
         audioToSpeak = "公司招聘时非常看重候选人的团队精神。"
     ),
@@ -128,7 +128,7 @@ val bab274Stage4Part1Exercises = listOf(
         targetTranslation = "Saat merekrut, perusahaan sangat menghargai semangat kerja sama kandidat.",
         targetHanzi = "公司 招聘时 非常 看重 候选人 的 团队 精神",
         targetPinyin = "Gōngsī zhāopìnshí fēicháng kànzhòng hòuxuǎnrén de tuánduì jīngshén",
-        wordChips = listOf("公司:Gōngsī", "招聘时:zhāopìnshí", "非常:fēicháng", "看重:kànzhòng", "候选人:hòuxuǎnrén", "的:de", "团队:tuánduì", "精神:jīngshén"),
+        wordChips = listOf("团队:tuánduì", "的:de", "招聘时:zhāopìnshí", "看重:kànzhòng", "非常:fēicháng", "公司:Gōngsī", "精神:jīngshén", "候选人:hòuxuǎnrén"),
         correctAnswer = "公司,招聘时,非常,看重,候选人,的,团队,精神",
         illustrationRes = 0,
         audioToSpeak = "公司招聘时非常看重候选人的团队精神。"
@@ -140,7 +140,7 @@ val bab274Stage4Part1Exercises = listOf(
         targetTranslation = "Dia menebus kesalahan sebelumnya dengan usaha berlipat ganda.",
         targetHanzi = "他用 加倍 努力 弥补 了 之前 的 失误",
         targetPinyin = "Tāyòng jiābèi nǔlì míbǔ le zhīqián de shīwù",
-        wordChips = listOf("他用:Tāyòng", "加倍:jiābèi", "努力:nǔlì", "弥补:míbǔ", "了:le", "之前:zhīqián", "的:de", "失误:shīwù"),
+        wordChips = listOf("了:le", "努力:nǔlì", "的:de", "加倍:jiābèi", "弥补:míbǔ", "失误:shīwù", "之前:zhīqián", "他用:Tāyòng"),
         correctAnswer = "他用,加倍,努力,弥补,了,之前,的,失误",
         audioToSpeak = "他用加倍努力弥补了之前的失误。"
     )
@@ -255,7 +255,7 @@ val bab274Stage4Part2Exercises = listOf(
         targetPinyin = "Wǒ xǐhuan páshān zhìyú yóuyǒng wǒhái bútài shàncháng",
         targetTranslation = "Saya suka mendaki gunung, adapun berenang saya masih belum mahir.",
         sentenceWithBlank = "Saya suka mendaki gunung, adapun berenang saya masih belum mahir. (arti 弥补 = ________)",
-        options = listOf("menebus", "sangat krusial", "sebagaimana diketahui umum", "segala aspek"),
+        options = listOf("sebagaimana diketahui umum", "sangat krusial", "menebus", "segala aspek"),
         correctAnswer = "menebus",
         audioToSpeak = "我喜欢爬山至于游泳我还不太擅长。"
     ),
@@ -266,7 +266,7 @@ val bab274Stage4Part2Exercises = listOf(
         targetTranslation = "Saya suka mendaki gunung, adapun berenang saya masih belum mahir.",
         targetHanzi = "我 喜欢 爬山 至于 游泳 我还 不太 擅长",
         targetPinyin = "Wǒ xǐhuan páshān zhìyú yóuyǒng wǒhái bútài shàncháng",
-        wordChips = listOf("我:Wǒ", "喜欢:xǐhuan", "爬山:páshān", "至于:zhìyú", "游泳:yóuyǒng", "我还:wǒhái", "不太:bútài", "擅长:shàncháng"),
+        wordChips = listOf("喜欢:xǐhuan", "至于:zhìyú", "擅长:shàncháng", "爬山:páshān", "不太:bútài", "游泳:yóuyǒng", "我:Wǒ", "我还:wǒhái"),
         correctAnswer = "我,喜欢,爬山,至于,游泳,我还,不太,擅长",
         illustrationRes = 0,
         audioToSpeak = "我喜欢爬山至于游泳我还不太擅长。"
@@ -278,7 +278,7 @@ val bab274Stage4Part2Exercises = listOf(
         targetTranslation = "Dibanding harga, saat belanja saya lebih mementingkan kualitas praktis.",
         targetHanzi = "相比 价格 我买 东西 更 看重 实用 品质",
         targetPinyin = "Xiāngbǐ jiàgé wǒmǎi dōngxi gèng kànzhòng shíyòng pǐnzhì",
-        wordChips = listOf("相比:Xiāngbǐ", "价格:jiàgé", "我买:wǒmǎi", "东西:dōngxi", "更:gèng", "看重:kànzhòng", "实用:shíyòng", "品质:pǐnzhì"),
+        wordChips = listOf("品质:pǐnzhì", "更:gèng", "实用:shíyòng", "相比:Xiāngbǐ", "东西:dōngxi", "看重:kànzhòng", "价格:jiàgé", "我买:wǒmǎi"),
         correctAnswer = "相比,价格,我买,东西,更,看重,实用,品质",
         audioToSpeak = "相比价格我买东西更看重实用品质。"
     )

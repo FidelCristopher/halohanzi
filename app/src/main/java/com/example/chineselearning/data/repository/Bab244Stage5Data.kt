@@ -117,7 +117,7 @@ val bab244Stage5Part1Exercises = listOf(
         targetPinyin = "Jièyuè túshūguǎn de shūjí yào àihù bié sǔnhuài",
         targetTranslation = "Buku yang dipinjam dari perpustakaan harus dijaga agar tidak rusak.",
         sentenceWithBlank = "Buku yang dipinjam dari perpustakaan harus dijaga agar tidak rusak. (arti 损坏 = ________)",
-        options = listOf("merusak", "pabrikan", "mendirikan usaha", "memperluas"),
+        options = listOf("merusak", "memperluas", "mendirikan usaha", "pabrikan"),
         correctAnswer = "merusak",
         audioToSpeak = "借阅图书馆的书籍要爱护别损坏。"
     ),
@@ -128,7 +128,7 @@ val bab244Stage5Part1Exercises = listOf(
         targetTranslation = "Buku yang dipinjam dari perpustakaan harus dijaga agar tidak rusak.",
         targetHanzi = "借阅 图书馆 的 书籍 要 爱护 别 损坏",
         targetPinyin = "Jièyuè túshūguǎn de shūjí yào àihù bié sǔnhuài",
-        wordChips = listOf("借阅:Jièyuè", "图书馆:túshūguǎn", "的:de", "书籍:shūjí", "要:yào", "爱护:àihù", "别:bié", "损坏:sǔnhuài"),
+        wordChips = listOf("的:de", "别:bié", "要:yào", "爱护:àihù", "损坏:sǔnhuài", "书籍:shūjí", "借阅:Jièyuè", "图书馆:túshūguǎn"),
         correctAnswer = "借阅,图书馆,的,书籍,要,爱护,别,损坏",
         illustrationRes = 0,
         audioToSpeak = "借阅图书馆的书籍要爱护别损坏。"
@@ -140,7 +140,7 @@ val bab244Stage5Part1Exercises = listOf(
         targetTranslation = "Memakai headset terlalu lama dengan volume keras dapat merusak pendengaran.",
         targetHanzi = "长时间 戴耳机 听 大声 音乐 会 损伤 听力",
         targetPinyin = "Chángshíjiān dàiěrjī tīng dàshēng yīnyuè huì sǔnshāng tīnglì",
-        wordChips = listOf("长时间:Chángshíjiān", "戴耳机:dàiěrjī", "听:tīng", "大声:dàshēng", "音乐:yīnyuè", "会:huì", "损伤:sǔnshāng", "听力:tīnglì"),
+        wordChips = listOf("大声:dàshēng", "会:huì", "听力:tīnglì", "长时间:Chángshíjiān", "听:tīng", "戴耳机:dàiěrjī", "损伤:sǔnshāng", "音乐:yīnyuè"),
         correctAnswer = "长时间,戴耳机,听,大声,音乐,会,损伤,听力",
         audioToSpeak = "长时间戴耳机听大声音乐会损伤听力。"
     )
@@ -255,7 +255,7 @@ val bab244Stage5Part2Exercises = listOf(
         targetPinyin = "Tā jiǎng gùshi shíde biǎoqíng fēicháng kuāzhāng yǒuqù",
         targetTranslation = "Ekspresinya saat bercerita sangat berlebihan dan lucu.",
         sentenceWithBlank = "Ekspresinya saat bercerita sangat berlebihan dan lucu. (arti 损伤 = ________)",
-        options = listOf("cedera", "pabrikan", "mendirikan usaha", "memperluas"),
+        options = listOf("pabrikan", "memperluas", "cedera", "mendirikan usaha"),
         correctAnswer = "cedera",
         audioToSpeak = "他讲故事时的表情非常夸张有趣。"
     ),
@@ -266,7 +266,7 @@ val bab244Stage5Part2Exercises = listOf(
         targetTranslation = "Ekspresinya saat bercerita sangat berlebihan dan lucu.",
         targetHanzi = "他 讲 故事 时的 表情 非常 夸张 有趣",
         targetPinyin = "Tā jiǎng gùshi shíde biǎoqíng fēicháng kuāzhāng yǒuqù",
-        wordChips = listOf("他:Tā", "讲:jiǎng", "故事:gùshi", "时的:shíde", "表情:biǎoqíng", "非常:fēicháng", "夸张:kuāzhāng", "有趣:yǒuqù"),
+        wordChips = listOf("时的:shíde", "他:Tā", "有趣:yǒuqù", "讲:jiǎng", "表情:biǎoqíng", "故事:gùshi", "非常:fēicháng", "夸张:kuāzhāng"),
         correctAnswer = "他,讲,故事,时的,表情,非常,夸张,有趣",
         illustrationRes = 0,
         audioToSpeak = "他讲故事时的表情非常夸张有趣。"
@@ -278,7 +278,7 @@ val bab244Stage5Part2Exercises = listOf(
         targetTranslation = "Saat menerima barang, periksa apakah kemasan luarnya ada yang rusak.",
         targetHanzi = "收货 时 请 检查 外包装 有没有 损坏",
         targetPinyin = "Shōuhuò shí qǐng jiǎnchá wàibāozhuāng yǒuméiyǒu sǔnhuài",
-        wordChips = listOf("收货:Shōuhuò", "时:shí", "请:qǐng", "检查:jiǎnchá", "外包装:wàibāozhuāng", "有没有:yǒuméiyǒu", "损坏:sǔnhuài"),
+        wordChips = listOf("时:shí", "外包装:wàibāozhuāng", "检查:jiǎnchá", "有没有:yǒuméiyǒu", "请:qǐng", "损坏:sǔnhuài", "收货:Shōuhuò"),
         correctAnswer = "收货,时,请,检查,外包装,有没有,损坏",
         audioToSpeak = "收货时请检查外包装有没有损坏。"
     )

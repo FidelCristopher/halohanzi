@@ -117,7 +117,7 @@ val bab240Stage1Part1Exercises = listOf(
         targetPinyin = "Zhèběn xīn chūbǎn de xiǎoshuō fēicháng chàngxiāo",
         targetTranslation = "Novel yang baru terbit ini sangat laris manis.",
         sentenceWithBlank = "Novel yang baru terbit ini sangat laris manis. (arti 畅销 = ________)",
-        options = listOf("laris manis", "mempromosikan", "produk olahan", "pasar saham"),
+        options = listOf("pasar saham", "laris manis", "produk olahan", "mempromosikan"),
         correctAnswer = "laris manis",
         audioToSpeak = "这本新出版的小说非常畅销。"
     ),
@@ -128,7 +128,7 @@ val bab240Stage1Part1Exercises = listOf(
         targetTranslation = "Novel yang baru terbit ini sangat laris manis.",
         targetHanzi = "这本 新 出版 的 小说 非常 畅销",
         targetPinyin = "Zhèběn xīn chūbǎn de xiǎoshuō fēicháng chàngxiāo",
-        wordChips = listOf("这本:Zhèběn", "新:xīn", "出版:chūbǎn", "的:de", "小说:xiǎoshuō", "非常:fēicháng", "畅销:chàngxiāo"),
+        wordChips = listOf("畅销:chàngxiāo", "非常:fēicháng", "小说:xiǎoshuō", "的:de", "这本:Zhèběn", "出版:chūbǎn", "新:xīn"),
         correctAnswer = "这本,新,出版,的,小说,非常,畅销",
         illustrationRes = 0,
         audioToSpeak = "这本新出版的小说非常畅销。"
@@ -140,7 +140,7 @@ val bab240Stage1Part1Exercises = listOf(
         targetTranslation = "Tenaga penjual dengan ramah mempromosikan model baru kepada pelanggan.",
         targetHanzi = "销售员 热情地 向 顾客 推销 新 款式",
         targetPinyin = "Xiāoshòuyuán rèqíngde xiàng gùkè tuīxiāo xīn kuǎnshì",
-        wordChips = listOf("销售员:Xiāoshòuyuán", "热情地:rèqíngde", "向:xiàng", "顾客:gùkè", "推销:tuīxiāo", "新:xīn", "款式:kuǎnshì"),
+        wordChips = listOf("销售员:Xiāoshòuyuán", "顾客:gùkè", "推销:tuīxiāo", "新:xīn", "向:xiàng", "热情地:rèqíngde", "款式:kuǎnshì"),
         correctAnswer = "销售员,热情地,向,顾客,推销,新,款式",
         audioToSpeak = "销售员热情地向顾客推销新款式。"
     )
@@ -255,7 +255,7 @@ val bab240Stage1Part2Exercises = listOf(
         targetPinyin = "Wǒmen píngshí yīnggāi jǐnliàng shǎoyòng sùliào zhìpǐn",
         targetTranslation = "Sehari-hari kita sebaiknya mengurangi penggunaan produk plastik.",
         sentenceWithBlank = "Sehari-hari kita sebaiknya mengurangi penggunaan produk plastik. (arti 推销 = ________)",
-        options = listOf("mempromosikan", "laris manis", "produk olahan", "pasar saham"),
+        options = listOf("mempromosikan", "pasar saham", "produk olahan", "laris manis"),
         correctAnswer = "mempromosikan",
         audioToSpeak = "我们平时应该尽量少用塑料制品。"
     ),
@@ -266,7 +266,7 @@ val bab240Stage1Part2Exercises = listOf(
         targetTranslation = "Sehari-hari kita sebaiknya mengurangi penggunaan produk plastik.",
         targetHanzi = "我们 平时 应该 尽量 少用 塑料 制品",
         targetPinyin = "Wǒmen píngshí yīnggāi jǐnliàng shǎoyòng sùliào zhìpǐn",
-        wordChips = listOf("我们:Wǒmen", "平时:píngshí", "应该:yīnggāi", "尽量:jǐnliàng", "少用:shǎoyòng", "塑料:sùliào", "制品:zhìpǐn"),
+        wordChips = listOf("平时:píngshí", "制品:zhìpǐn", "我们:Wǒmen", "尽量:jǐnliàng", "应该:yīnggāi", "塑料:sùliào", "少用:shǎoyòng"),
         correctAnswer = "我们,平时,应该,尽量,少用,塑料,制品",
         illustrationRes = 0,
         audioToSpeak = "我们平时应该尽量少用塑料制品。"
@@ -278,7 +278,7 @@ val bab240Stage1Part2Exercises = listOf(
         targetTranslation = "Tumbler ini adalah barang paling laris di toko.",
         targetHanzi = "这款 保温杯 是 店里 最 畅销 的 商品",
         targetPinyin = "Zhèkuǎn bǎowēnbēi shì diànlǐ zuì chàngxiāo de shāngpǐn",
-        wordChips = listOf("这款:Zhèkuǎn", "保温杯:bǎowēnbēi", "是:shì", "店里:diànlǐ", "最:zuì", "畅销:chàngxiāo", "的:de", "商品:shāngpǐn"),
+        wordChips = listOf("保温杯:bǎowēnbēi", "最:zuì", "是:shì", "商品:shāngpǐn", "这款:Zhèkuǎn", "店里:diànlǐ", "畅销:chàngxiāo", "的:de"),
         correctAnswer = "这款,保温杯,是,店里,最,畅销,的,商品",
         audioToSpeak = "这款保温杯是店里最畅销的商品。"
     )

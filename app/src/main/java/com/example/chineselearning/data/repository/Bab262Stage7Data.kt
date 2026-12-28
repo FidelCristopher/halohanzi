@@ -117,7 +117,7 @@ val bab262Stage7Part1Exercises = listOf(
         targetPinyin = "Zhōumò māmayòng miànfěn hé jīdàn zuòle xiāngtián sōngbǐng",
         targetTranslation = "Akhir pekan Ibu membuat panekuk manis dari tepung terigu dan telur.",
         sentenceWithBlank = "Akhir pekan Ibu membuat panekuk manis dari tepung terigu dan telur. (arti 面粉 = ________)",
-        options = listOf("tepung terigu", "bahasa ibu", "tertulis", "profil singkat"),
+        options = listOf("tertulis", "bahasa ibu", "tepung terigu", "profil singkat"),
         correctAnswer = "tepung terigu",
         audioToSpeak = "周末妈妈用面粉和鸡蛋做了香甜松饼。"
     ),
@@ -128,7 +128,7 @@ val bab262Stage7Part1Exercises = listOf(
         targetTranslation = "Akhir pekan Ibu membuat panekuk manis dari tepung terigu dan telur.",
         targetHanzi = "周末 妈妈用 面粉 和 鸡蛋 做了 香甜 松饼",
         targetPinyin = "Zhōumò māmayòng miànfěn hé jīdàn zuòle xiāngtián sōngbǐng",
-        wordChips = listOf("周末:Zhōumò", "妈妈用:māmayòng", "面粉:miànfěn", "和:hé", "鸡蛋:jīdàn", "做了:zuòle", "香甜:xiāngtián", "松饼:sōngbǐng"),
+        wordChips = listOf("妈妈用:māmayòng", "香甜:xiāngtián", "面粉:miànfěn", "鸡蛋:jīdàn", "做了:zuòle", "周末:Zhōumò", "松饼:sōngbǐng", "和:hé"),
         correctAnswer = "周末,妈妈用,面粉,和,鸡蛋,做了,香甜,松饼",
         illustrationRes = 0,
         audioToSpeak = "周末妈妈用面粉和鸡蛋做了香甜松饼。"
@@ -140,7 +140,7 @@ val bab262Stage7Part1Exercises = listOf(
         targetTranslation = "Di kedua sisi jalan tua berdiri rumah tradisional dari batu bata abu-abu.",
         targetHanzi = "老街 两旁 是用 青砖 砌成 的 传统 民居",
         targetPinyin = "Lǎojiē liǎngpáng shìyòng qīngzhuān qìchéng de chuántǒng mínjū",
-        wordChips = listOf("老街:Lǎojiē", "两旁:liǎngpáng", "是用:shìyòng", "青砖:qīngzhuān", "砌成:qìchéng", "的:de", "传统:chuántǒng", "民居:mínjū"),
+        wordChips = listOf("是用:shìyòng", "的:de", "民居:mínjū", "青砖:qīngzhuān", "老街:Lǎojiē", "传统:chuántǒng", "两旁:liǎngpáng", "砌成:qìchéng"),
         correctAnswer = "老街,两旁,是用,青砖,砌成,的,传统,民居",
         audioToSpeak = "老街两旁是用青砖砌成的传统民居。"
     )
@@ -255,7 +255,7 @@ val bab262Stage7Part2Exercises = listOf(
         targetPinyin = "Bāo jiǎozi zhīqián xiānbǎ miànfěn jiāshuǐ róuchéng miàntuán",
         targetTranslation = "Sebelum membuat pangsit, uleni tepung terigu dengan air menjadi adonan.",
         sentenceWithBlank = "Sebelum membuat pangsit, uleni tepung terigu dengan air menjadi adonan. (arti 面粉 = ________)",
-        options = listOf("tepung terigu", "bahasa ibu", "tertulis", "profil singkat"),
+        options = listOf("bahasa ibu", "profil singkat", "tertulis", "tepung terigu"),
         correctAnswer = "tepung terigu",
         audioToSpeak = "包饺子之前先把面粉加水揉成面团。"
     ),
@@ -266,7 +266,7 @@ val bab262Stage7Part2Exercises = listOf(
         targetTranslation = "Sebelum membuat pangsit, uleni tepung terigu dengan air menjadi adonan.",
         targetHanzi = "包 饺子 之前 先把 面粉 加水 揉成 面团",
         targetPinyin = "Bāo jiǎozi zhīqián xiānbǎ miànfěn jiāshuǐ róuchéng miàntuán",
-        wordChips = listOf("包:Bāo", "饺子:jiǎozi", "之前:zhīqián", "先把:xiānbǎ", "面粉:miànfěn", "加水:jiāshuǐ", "揉成:róuchéng", "面团:miàntuán"),
+        wordChips = listOf("先把:xiānbǎ", "包:Bāo", "面团:miàntuán", "面粉:miànfěn", "之前:zhīqián", "揉成:róuchéng", "加水:jiāshuǐ", "饺子:jiǎozi"),
         correctAnswer = "包,饺子,之前,先把,面粉,加水,揉成,面团",
         illustrationRes = 0,
         audioToSpeak = "包饺子之前先把面粉加水揉成面团。"
@@ -278,7 +278,7 @@ val bab262Stage7Part2Exercises = listOf(
         targetTranslation = "Bangunan bata merah berusia seratus tahun ini kini menjadi toko buku populer.",
         targetHanzi = "这座 百年 红砖 建筑 如今 成了 网红 书店",
         targetPinyin = "Zhèzuò bǎinián hóngzhuān jiànzhù rújīn chéngle wǎnghóng shūdiàn",
-        wordChips = listOf("这座:Zhèzuò", "百年:bǎinián", "红砖:hóngzhuān", "建筑:jiànzhù", "如今:rújīn", "成了:chéngle", "网红:wǎnghóng", "书店:shūdiàn"),
+        wordChips = listOf("这座:Zhèzuò", "网红:wǎnghóng", "百年:bǎinián", "书店:shūdiàn", "如今:rújīn", "红砖:hóngzhuān", "建筑:jiànzhù", "成了:chéngle"),
         correctAnswer = "这座,百年,红砖,建筑,如今,成了,网红,书店",
         audioToSpeak = "这座百年红砖建筑如今成了网红书店。"
     )

@@ -117,7 +117,7 @@ val bab272Stage6Part1Exercises = listOf(
         targetPinyin = "Kànshū yùndòng zuòfàn zhège zhōumò guòde fēicháng chōngshí",
         targetTranslation = "Membaca, olahraga, dan memasak, akhir pekan ini sangat bermakna.",
         sentenceWithBlank = "Membaca, olahraga, dan memasak, akhir pekan ini sangat bermakna. (arti 充实 = ________)",
-        options = listOf("padat bermakna", "memulai", "membuka babak baru", "merintis"),
+        options = listOf("membuka babak baru", "padat bermakna", "memulai", "merintis"),
         correctAnswer = "padat bermakna",
         audioToSpeak = "看书运动做饭这个周末过得非常充实。"
     ),
@@ -128,7 +128,7 @@ val bab272Stage6Part1Exercises = listOf(
         targetTranslation = "Membaca, olahraga, dan memasak, akhir pekan ini sangat bermakna.",
         targetHanzi = "看书 运动 做饭 这个 周末 过得 非常 充实",
         targetPinyin = "Kànshū yùndòng zuòfàn zhège zhōumò guòde fēicháng chōngshí",
-        wordChips = listOf("看书:Kànshū", "运动:yùndòng", "做饭:zuòfàn", "这个:zhège", "周末:zhōumò", "过得:guòde", "非常:fēicháng", "充实:chōngshí"),
+        wordChips = listOf("看书:Kànshū", "充实:chōngshí", "运动:yùndòng", "做饭:zuòfàn", "这个:zhège", "周末:zhōumò", "非常:fēicháng", "过得:guòde"),
         correctAnswer = "看书,运动,做饭,这个,周末,过得,非常,充实",
         illustrationRes = 0,
         audioToSpeak = "看书运动做饭这个周末过得非常充实。"
@@ -140,7 +140,7 @@ val bab272Stage6Part1Exercises = listOf(
         targetTranslation = "Mendengar kabar menang penghargaan, dia tak kuasa menahan rasa gembira.",
         targetHanzi = "听到 获奖 消息她 难以 抑制 内心 的 喜悦",
         targetPinyin = "Tīngdào huòjiǎng xiāoxitā nányǐ yìzhì nèixīn de xǐyuè",
-        wordChips = listOf("听到:Tīngdào", "获奖:huòjiǎng", "消息她:xiāoxitā", "难以:nányǐ", "抑制:yìzhì", "内心:nèixīn", "的:de", "喜悦:xǐyuè"),
+        wordChips = listOf("抑制:yìzhì", "听到:Tīngdào", "的:de", "难以:nányǐ", "喜悦:xǐyuè", "消息她:xiāoxitā", "获奖:huòjiǎng", "内心:nèixīn"),
         correctAnswer = "听到,获奖,消息她,难以,抑制,内心,的,喜悦",
         audioToSpeak = "听到获奖消息她难以抑制内心的喜悦。"
     )
@@ -255,7 +255,7 @@ val bab272Stage6Part2Exercises = listOf(
         targetPinyin = "Zìjué yuēshù zìjǐde xíngwéi shì chéngshú de biǎoxiàn",
         targetTranslation = "Mengendalikan perilaku diri sendiri dengan sadar adalah tanda kedewasaan.",
         sentenceWithBlank = "Mengendalikan perilaku diri sendiri dengan sadar adalah tanda kedewasaan. (arti 抑制 = ________)",
-        options = listOf("menahan", "memulai", "membuka babak baru", "merintis"),
+        options = listOf("membuka babak baru", "memulai", "merintis", "menahan"),
         correctAnswer = "menahan",
         audioToSpeak = "自觉约束自己的行为是成熟的表现。"
     ),
@@ -266,7 +266,7 @@ val bab272Stage6Part2Exercises = listOf(
         targetTranslation = "Mengendalikan perilaku diri sendiri dengan sadar adalah tanda kedewasaan.",
         targetHanzi = "自觉 约束 自己的 行为 是 成熟 的 表现",
         targetPinyin = "Zìjué yuēshù zìjǐde xíngwéi shì chéngshú de biǎoxiàn",
-        wordChips = listOf("自觉:Zìjué", "约束:yuēshù", "自己的:zìjǐde", "行为:xíngwéi", "是:shì", "成熟:chéngshú", "的:de", "表现:biǎoxiàn"),
+        wordChips = listOf("表现:biǎoxiàn", "约束:yuēshù", "自己的:zìjǐde", "是:shì", "行为:xíngwéi", "自觉:Zìjué", "的:de", "成熟:chéngshú"),
         correctAnswer = "自觉,约束,自己的,行为,是,成熟,的,表现",
         illustrationRes = 0,
         audioToSpeak = "自觉约束自己的行为是成熟的表现。"
@@ -278,7 +278,7 @@ val bab272Stage6Part2Exercises = listOf(
         targetTranslation = "Banyak ikut kegiatan sosial membuat liburan lebih berisi.",
         targetHanzi = "多 参加 社会 实践 能让 假期 更 充实",
         targetPinyin = "Duō cānjiā shèhuì shíjiàn néngràng jiàqī gèng chōngshí",
-        wordChips = listOf("多:Duō", "参加:cānjiā", "社会:shèhuì", "实践:shíjiàn", "能让:néngràng", "假期:jiàqī", "更:gèng", "充实:chōngshí"),
+        wordChips = listOf("能让:néngràng", "假期:jiàqī", "多:Duō", "充实:chōngshí", "更:gèng", "参加:cānjiā", "实践:shíjiàn", "社会:shèhuì"),
         correctAnswer = "多,参加,社会,实践,能让,假期,更,充实",
         audioToSpeak = "多参加社会实践能让假期更充实。"
     )

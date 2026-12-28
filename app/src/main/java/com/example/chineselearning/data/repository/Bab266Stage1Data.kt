@@ -117,7 +117,7 @@ val bab266Stage1Part1Exercises = listOf(
         targetPinyin = "Ānquán shì wǒmen chūxíng lǚyóu de dìyī qiántí",
         targetTranslation = "Keamanan adalah syarat utama kita saat bepergian wisata.",
         sentenceWithBlank = "Keamanan adalah syarat utama kita saat bepergian wisata. (arti 前提 = ________)",
-        options = listOf("syarat utama", "andaikan", "makna", "mengisyaratkan"),
+        options = listOf("andaikan", "makna", "syarat utama", "mengisyaratkan"),
         correctAnswer = "syarat utama",
         audioToSpeak = "安全是我们出行旅游的第一前提。"
     ),
@@ -128,7 +128,7 @@ val bab266Stage1Part1Exercises = listOf(
         targetTranslation = "Keamanan adalah syarat utama kita saat bepergian wisata.",
         targetHanzi = "安全 是 我们 出行 旅游 的 第一 前提",
         targetPinyin = "Ānquán shì wǒmen chūxíng lǚyóu de dìyī qiántí",
-        wordChips = listOf("安全:Ānquán", "是:shì", "我们:wǒmen", "出行:chūxíng", "旅游:lǚyóu", "的:de", "第一:dìyī", "前提:qiántí"),
+        wordChips = listOf("安全:Ānquán", "旅游:lǚyóu", "前提:qiántí", "是:shì", "第一:dìyī", "的:de", "我们:wǒmen", "出行:chūxíng"),
         correctAnswer = "安全,是,我们,出行,旅游,的,第一,前提",
         illustrationRes = 0,
         audioToSpeak = "安全是我们出行旅游的第一前提。"
@@ -140,7 +140,7 @@ val bab266Stage1Part1Exercises = listOf(
         targetTranslation = "Andaikan besok hujan, kita ganti pergi ke museum.",
         targetHanzi = "假设 明天 下雨 我们 就 改去 博物馆",
         targetPinyin = "Jiǎshè míngtiān xiàyǔ wǒmen jiù gǎiqù bówùguǎn",
-        wordChips = listOf("假设:Jiǎshè", "明天:míngtiān", "下雨:xiàyǔ", "我们:wǒmen", "就:jiù", "改去:gǎiqù", "博物馆:bówùguǎn"),
+        wordChips = listOf("改去:gǎiqù", "博物馆:bówùguǎn", "就:jiù", "下雨:xiàyǔ", "假设:Jiǎshè", "我们:wǒmen", "明天:míngtiān"),
         correctAnswer = "假设,明天,下雨,我们,就,改去,博物馆",
         audioToSpeak = "假设明天下雨我们就改去博物馆。"
     )
@@ -255,7 +255,7 @@ val bab266Stage1Part2Exercises = listOf(
         targetPinyin = "Zhèjù gǔdài shījù yùnhán zhe shēnkè de hányì",
         targetTranslation = "Bait puisi kuno ini mengandung makna yang sangat mendalam.",
         sentenceWithBlank = "Bait puisi kuno ini mengandung makna yang sangat mendalam. (arti 假设 = ________)",
-        options = listOf("andaikan", "syarat utama", "makna", "mengisyaratkan"),
+        options = listOf("mengisyaratkan", "makna", "andaikan", "syarat utama"),
         correctAnswer = "andaikan",
         audioToSpeak = "这句古代诗句蕴含着深刻的含义。"
     ),
@@ -266,7 +266,7 @@ val bab266Stage1Part2Exercises = listOf(
         targetTranslation = "Bait puisi kuno ini mengandung makna yang sangat mendalam.",
         targetHanzi = "这句 古代 诗句 蕴含 着 深刻 的 含义",
         targetPinyin = "Zhèjù gǔdài shījù yùnhán zhe shēnkè de hányì",
-        wordChips = listOf("这句:Zhèjù", "古代:gǔdài", "诗句:shījù", "蕴含:yùnhán", "着:zhe", "深刻:shēnkè", "的:de", "含义:hányì"),
+        wordChips = listOf("深刻:shēnkè", "的:de", "诗句:shījù", "着:zhe", "这句:Zhèjù", "含义:hányì", "古代:gǔdài", "蕴含:yùnhán"),
         correctAnswer = "这句,古代,诗句,蕴含,着,深刻,的,含义",
         illustrationRes = 0,
         audioToSpeak = "这句古代诗句蕴含着深刻的含义。"
@@ -278,7 +278,7 @@ val bab266Stage1Part2Exercises = listOf(
         targetTranslation = "Saling percaya adalah premis penting bagi kerja sama jangka panjang.",
         targetHanzi = "互相 信任 是 长期 合作 的 重要 前提",
         targetPinyin = "Hùxiāng xìnrèn shì chángqī hézuò de zhòngyào qiántí",
-        wordChips = listOf("互相:Hùxiāng", "信任:xìnrèn", "是:shì", "长期:chángqī", "合作:hézuò", "的:de", "重要:zhòngyào", "前提:qiántí"),
+        wordChips = listOf("前提:qiántí", "互相:Hùxiāng", "是:shì", "长期:chángqī", "的:de", "重要:zhòngyào", "合作:hézuò", "信任:xìnrèn"),
         correctAnswer = "互相,信任,是,长期,合作,的,重要,前提",
         audioToSpeak = "互相信任是长期合作的重要前提。"
     )

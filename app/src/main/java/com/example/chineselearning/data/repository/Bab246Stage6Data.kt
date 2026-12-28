@@ -117,7 +117,7 @@ val bab246Stage6Part1Exercises = listOf(
         targetPinyin = "Yéye sònggěi wǒ yìzhī fēicháng jīngzhìde gāngbǐ",
         targetTranslation = "Kakek menghadiahkan saya sebatang pulpen yang sangat indah.",
         sentenceWithBlank = "Kakek menghadiahkan saya sebatang pulpen yang sangat indah. (arti 钢笔 = ________)",
-        options = listOf("pulpen tinta", "resmi menurut hukum", "peraturan perundang-undangan", "standar"),
+        options = listOf("resmi menurut hukum", "peraturan perundang-undangan", "pulpen tinta", "standar"),
         correctAnswer = "pulpen tinta",
         audioToSpeak = "爷爷送给我一支非常精致的钢笔。"
     ),
@@ -128,7 +128,7 @@ val bab246Stage6Part1Exercises = listOf(
         targetTranslation = "Kakek menghadiahkan saya sebatang pulpen yang sangat indah.",
         targetHanzi = "爷爷 送给 我 一支 非常 精致的 钢笔",
         targetPinyin = "Yéye sònggěi wǒ yìzhī fēicháng jīngzhìde gāngbǐ",
-        wordChips = listOf("爷爷:Yéye", "送给:sònggěi", "我:wǒ", "一支:yìzhī", "非常:fēicháng", "精致的:jīngzhìde", "钢笔:gāngbǐ"),
+        wordChips = listOf("爷爷:Yéye", "送给:sònggěi", "精致的:jīngzhìde", "一支:yìzhī", "我:wǒ", "钢笔:gāngbǐ", "非常:fēicháng"),
         correctAnswer = "爷爷,送给,我,一支,非常,精致的,钢笔",
         illustrationRes = 0,
         audioToSpeak = "爷爷送给我一支非常精致的钢笔。"
@@ -140,7 +140,7 @@ val bab246Stage6Part1Exercises = listOf(
         targetTranslation = "Di jarinya melingkar sebuah cincin perak yang simpel.",
         targetHanzi = "她 手上 戴着 一枚 简洁的 银 戒指",
         targetPinyin = "Tā shǒushàng dàizhe yìméi jiǎnjiéde yín jièzhi",
-        wordChips = listOf("她:Tā", "手上:shǒushàng", "戴着:dàizhe", "一枚:yìméi", "简洁的:jiǎnjiéde", "银:yín", "戒指:jièzhi"),
+        wordChips = listOf("戒指:jièzhi", "银:yín", "简洁的:jiǎnjiéde", "一枚:yìméi", "她:Tā", "戴着:dàizhe", "手上:shǒushàng"),
         correctAnswer = "她,手上,戴着,一枚,简洁的,银,戒指",
         audioToSpeak = "她手上戴着一枚简洁的银戒指。"
     )
@@ -255,7 +255,7 @@ val bab246Stage6Part2Exercises = listOf(
         targetPinyin = "Gāozhōng fēnbān shí jiějie xuǎnzé le wénkē",
         targetTranslation = "Saat penjurusan SMA, kakak perempuan memilih jurusan sastra dan sosial.",
         sentenceWithBlank = "Saat penjurusan SMA, kakak perempuan memilih jurusan sastra dan sosial. (arti 戒指 = ________)",
-        options = listOf("cincin", "resmi menurut hukum", "peraturan perundang-undangan", "standar"),
+        options = listOf("cincin", "peraturan perundang-undangan", "standar", "resmi menurut hukum"),
         correctAnswer = "cincin",
         audioToSpeak = "高中分班时姐姐选择了文科。"
     ),
@@ -266,7 +266,7 @@ val bab246Stage6Part2Exercises = listOf(
         targetTranslation = "Saat penjurusan SMA, kakak perempuan memilih jurusan sastra dan sosial.",
         targetHanzi = "高中 分班 时 姐姐 选择 了 文科",
         targetPinyin = "Gāozhōng fēnbān shí jiějie xuǎnzé le wénkē",
-        wordChips = listOf("高中:Gāozhōng", "分班:fēnbān", "时:shí", "姐姐:jiějie", "选择:xuǎnzé", "了:le", "文科:wénkē"),
+        wordChips = listOf("了:le", "姐姐:jiějie", "选择:xuǎnzé", "分班:fēnbān", "文科:wénkē", "时:shí", "高中:Gāozhōng"),
         correctAnswer = "高中,分班,时,姐姐,选择,了,文科",
         illustrationRes = 0,
         audioToSpeak = "高中分班时姐姐选择了文科。"
@@ -278,7 +278,7 @@ val bab246Stage6Part2Exercises = listOf(
         targetTranslation = "Berlatih menulis dengan pulpen membuat tulisan tangan lebih rapi.",
         targetHanzi = "用 钢笔 练字 可以 让 字体 更 好看",
         targetPinyin = "Yòng gāngbǐ liànzì kěyǐ ràng zìtǐ gèng hǎokàn",
-        wordChips = listOf("用:Yòng", "钢笔:gāngbǐ", "练字:liànzì", "可以:kěyǐ", "让:ràng", "字体:zìtǐ", "更:gèng", "好看:hǎokàn"),
+        wordChips = listOf("用:Yòng", "好看:hǎokàn", "可以:kěyǐ", "字体:zìtǐ", "更:gèng", "练字:liànzì", "让:ràng", "钢笔:gāngbǐ"),
         correctAnswer = "用,钢笔,练字,可以,让,字体,更,好看",
         audioToSpeak = "用钢笔练字可以让字体更好看。"
     )

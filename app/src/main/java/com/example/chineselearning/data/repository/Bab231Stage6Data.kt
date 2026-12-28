@@ -117,7 +117,7 @@ val bab231Stage6Part1Exercises = listOf(
         targetPinyin = "Zhōumò wǒ xiǎng qù bǎihuò shāngchǎng guàngguang",
         targetTranslation = "Akhir pekan saya ingin jalan-jalan ke toko serba ada.",
         sentenceWithBlank = "Akhir pekan saya ingin jalan-jalan ke toko serba ada. (arti 百货 = ________)",
-        options = listOf("toko serba ada", "pelabuhan", "penerbangan", "truk barang"),
+        options = listOf("toko serba ada", "pelabuhan", "truk barang", "penerbangan"),
         correctAnswer = "toko serba ada",
         audioToSpeak = "周末我想去百货商场逛逛。"
     ),
@@ -128,7 +128,7 @@ val bab231Stage6Part1Exercises = listOf(
         targetTranslation = "Akhir pekan saya ingin jalan-jalan ke toko serba ada.",
         targetHanzi = "周末 我 想 去 百货 商场 逛逛",
         targetPinyin = "Zhōumò wǒ xiǎng qù bǎihuò shāngchǎng guàngguang",
-        wordChips = listOf("周末:Zhōumò", "我:wǒ", "想:xiǎng", "去:qù", "百货:bǎihuò", "商场:shāngchǎng", "逛逛:guàngguang"),
+        wordChips = listOf("去:qù", "周末:Zhōumò", "想:xiǎng", "我:wǒ", "百货:bǎihuò", "商场:shāngchǎng", "逛逛:guàngguang"),
         correctAnswer = "周末,我,想,去,百货,商场,逛逛",
         illustrationRes = 0,
         audioToSpeak = "周末我想去百货商场逛逛。"
@@ -140,7 +140,7 @@ val bab231Stage6Part1Exercises = listOf(
         targetTranslation = "Sebelum wisata ke luar negeri, perlu menukar sedikit mata uang lokal.",
         targetHanzi = "出国 旅游 前 要 换 点 当地 货币",
         targetPinyin = "Chūguó lǚyóu qián yào huàn diǎn dāngdì huòbì",
-        wordChips = listOf("出国:Chūguó", "旅游:lǚyóu", "前:qián", "要:yào", "换:huàn", "点:diǎn", "当地:dāngdì", "货币:huòbì"),
+        wordChips = listOf("要:yào", "点:diǎn", "出国:Chūguó", "当地:dāngdì", "换:huàn", "货币:huòbì", "旅游:lǚyóu", "前:qián"),
         correctAnswer = "出国,旅游,前,要,换,点,当地,货币",
         audioToSpeak = "出国旅游前要换点当地货币。"
     )
@@ -255,7 +255,7 @@ val bab231Stage6Part2Exercises = listOf(
         targetPinyin = "Zhè kuǎn ěrjī diànlǐ xiànzài yǒu xiànhuò",
         targetTranslation = "Headset model ini sekarang tersedia stok siap kirim di toko.",
         sentenceWithBlank = "Headset model ini sekarang tersedia stok siap kirim di toko. (arti 货币 = ________)",
-        options = listOf("mata uang", "pelabuhan", "penerbangan", "truk barang"),
+        options = listOf("pelabuhan", "penerbangan", "truk barang", "mata uang"),
         correctAnswer = "mata uang",
         audioToSpeak = "这款耳机店里现在有现货。"
     ),
@@ -266,7 +266,7 @@ val bab231Stage6Part2Exercises = listOf(
         targetTranslation = "Headset model ini sekarang tersedia stok siap kirim di toko.",
         targetHanzi = "这 款 耳机 店里 现在 有 现货",
         targetPinyin = "Zhè kuǎn ěrjī diànlǐ xiànzài yǒu xiànhuò",
-        wordChips = listOf("这:Zhè", "款:kuǎn", "耳机:ěrjī", "店里:diànlǐ", "现在:xiànzài", "有:yǒu", "现货:xiànhuò"),
+        wordChips = listOf("有:yǒu", "耳机:ěrjī", "这:Zhè", "现在:xiànzài", "现货:xiànhuò", "店里:diànlǐ", "款:kuǎn"),
         correctAnswer = "这,款,耳机,店里,现在,有,现货",
         illustrationRes = 0,
         audioToSpeak = "这款耳机店里现在有现货。"
@@ -278,7 +278,7 @@ val bab231Stage6Part2Exercises = listOf(
         targetTranslation = "Mata uang yang digunakan di setiap negara berbeda-beda.",
         targetHanzi = "不同 国家 使用 的 货币 不 一样",
         targetPinyin = "Bùtóng guójiā shǐyòng de huòbì bù yíyàng",
-        wordChips = listOf("不同:Bùtóng", "国家:guójiā", "使用:shǐyòng", "的:de", "货币:huòbì", "不:bù", "一样:yíyàng"),
+        wordChips = listOf("使用:shǐyòng", "一样:yíyàng", "的:de", "不:bù", "货币:huòbì", "不同:Bùtóng", "国家:guójiā"),
         correctAnswer = "不同,国家,使用,的,货币,不,一样",
         audioToSpeak = "不同国家使用的货币不一样。"
     )

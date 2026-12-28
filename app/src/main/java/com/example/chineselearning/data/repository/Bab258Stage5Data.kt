@@ -117,7 +117,7 @@ val bab258Stage5Part1Exercises = listOf(
         targetPinyin = "Yuèdú yōuxiù shūjí kěyǐ ràng nèixīn gèngjiā chōngshí",
         targetTranslation = "Membaca buku-buku bermutu dapat membuat batin lebih kaya.",
         sentenceWithBlank = "Membaca buku-buku bermutu dapat membuat batin lebih kaya. (arti 书籍 = ________)",
-        options = listOf("buku-buku", "seni lukis", "komik", "kaligrafi dan lukisan"),
+        options = listOf("seni lukis", "kaligrafi dan lukisan", "komik", "buku-buku"),
         correctAnswer = "buku-buku",
         audioToSpeak = "阅读优秀书籍可以让内心更加充实。"
     ),
@@ -128,7 +128,7 @@ val bab258Stage5Part1Exercises = listOf(
         targetTranslation = "Membaca buku-buku bermutu dapat membuat batin lebih kaya.",
         targetHanzi = "阅读 优秀 书籍 可以 让 内心 更加 充实",
         targetPinyin = "Yuèdú yōuxiù shūjí kěyǐ ràng nèixīn gèngjiā chōngshí",
-        wordChips = listOf("阅读:Yuèdú", "优秀:yōuxiù", "书籍:shūjí", "可以:kěyǐ", "让:ràng", "内心:nèixīn", "更加:gèngjiā", "充实:chōngshí"),
+        wordChips = listOf("充实:chōngshí", "可以:kěyǐ", "让:ràng", "内心:nèixīn", "书籍:shūjí", "优秀:yōuxiù", "更加:gèngjiā", "阅读:Yuèdú"),
         correctAnswer = "阅读,优秀,书籍,可以,让,内心,更加,充实",
         illustrationRes = 0,
         audioToSpeak = "阅读优秀书籍可以让内心更加充实。"
@@ -140,7 +140,7 @@ val bab258Stage5Part1Exercises = listOf(
         targetTranslation = "Adik sangat gemar belajar, kalau tidak paham selalu rajin bertanya.",
         targetHanzi = "弟弟 非常 好学 遇到 不懂的 总 爱 提问",
         targetPinyin = "Dìdi fēicháng hàoxué yùdào bùdǒngde zǒng ài tíwèn",
-        wordChips = listOf("弟弟:Dìdi", "非常:fēicháng", "好学:hàoxué", "遇到:yùdào", "不懂的:bùdǒngde", "总:zǒng", "爱:ài", "提问:tíwèn"),
+        wordChips = listOf("弟弟:Dìdi", "总:zǒng", "非常:fēicháng", "不懂的:bùdǒngde", "遇到:yùdào", "好学:hàoxué", "提问:tíwèn", "爱:ài"),
         correctAnswer = "弟弟,非常,好学,遇到,不懂的,总,爱,提问",
         audioToSpeak = "弟弟非常好学遇到不懂的总爱提问。"
     )
@@ -255,7 +255,7 @@ val bab258Stage5Part2Exercises = listOf(
         targetPinyin = "Cǐkè chuāngwài xiàzhe xiǎoyǔ shìnèi què géwài wēnnuǎn",
         targetTranslation = "Saat ini di luar jendela turun hujan rintik, namun di dalam sangat hangat.",
         sentenceWithBlank = "Saat ini di luar jendela turun hujan rintik, namun di dalam sangat hangat. (arti 好学 = ________)",
-        options = listOf("gemar belajar", "seni lukis", "komik", "kaligrafi dan lukisan"),
+        options = listOf("gemar belajar", "komik", "kaligrafi dan lukisan", "seni lukis"),
         correctAnswer = "gemar belajar",
         audioToSpeak = "此刻窗外下着小雨室内却格外温暖。"
     ),
@@ -266,7 +266,7 @@ val bab258Stage5Part2Exercises = listOf(
         targetTranslation = "Saat ini di luar jendela turun hujan rintik, namun di dalam sangat hangat.",
         targetHanzi = "此刻 窗外 下着 小雨 室内 却 格外 温暖",
         targetPinyin = "Cǐkè chuāngwài xiàzhe xiǎoyǔ shìnèi què géwài wēnnuǎn",
-        wordChips = listOf("此刻:Cǐkè", "窗外:chuāngwài", "下着:xiàzhe", "小雨:xiǎoyǔ", "室内:shìnèi", "却:què", "格外:géwài", "温暖:wēnnuǎn"),
+        wordChips = listOf("格外:géwài", "室内:shìnèi", "下着:xiàzhe", "却:què", "此刻:Cǐkè", "小雨:xiǎoyǔ", "温暖:wēnnuǎn", "窗外:chuāngwài"),
         correctAnswer = "此刻,窗外,下着,小雨,室内,却,格外,温暖",
         illustrationRes = 0,
         audioToSpeak = "此刻窗外下着小雨室内却格外温暖。"
@@ -278,7 +278,7 @@ val bab258Stage5Part2Exercises = listOf(
         targetTranslation = "Di toko buku tertata rapi berbagai kategori buku keahlian.",
         targetHanzi = "书店 里 分类 摆放 着 各种 专业 书籍",
         targetPinyin = "Shūdiàn lǐ fēnlèi bǎifàng zhe gèzhǒng zhuānyè shūjí",
-        wordChips = listOf("书店:Shūdiàn", "里:lǐ", "分类:fēnlèi", "摆放:bǎifàng", "着:zhe", "各种:gèzhǒng", "专业:zhuānyè", "书籍:shūjí"),
+        wordChips = listOf("分类:fēnlèi", "着:zhe", "专业:zhuānyè", "书店:Shūdiàn", "各种:gèzhǒng", "摆放:bǎifàng", "里:lǐ", "书籍:shūjí"),
         correctAnswer = "书店,里,分类,摆放,着,各种,专业,书籍",
         audioToSpeak = "书店里分类摆放着各种专业书籍。"
     )

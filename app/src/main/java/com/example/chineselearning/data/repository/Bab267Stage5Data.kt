@@ -117,7 +117,7 @@ val bab267Stage5Part1Exercises = listOf(
         targetPinyin = "Zǎoshang háishì dàqíngtiān búliào xiàwǔ tūrán xiàyǔ le",
         targetTranslation = "Pagi masih cerah, tak disangka sore tiba-tiba turun hujan.",
         sentenceWithBlank = "Pagi masih cerah, tak disangka sore tiba-tiba turun hujan. (arti 不料 = ________)",
-        options = listOf("tak disangka", "meskipun", "kalaupun", "walaupun"),
+        options = listOf("tak disangka", "kalaupun", "meskipun", "walaupun"),
         correctAnswer = "tak disangka",
         audioToSpeak = "早上还是大晴天不料下午突然下雨了。"
     ),
@@ -128,7 +128,7 @@ val bab267Stage5Part1Exercises = listOf(
         targetTranslation = "Pagi masih cerah, tak disangka sore tiba-tiba turun hujan.",
         targetHanzi = "早上 还是 大晴天 不料 下午 突然 下雨 了",
         targetPinyin = "Zǎoshang háishì dàqíngtiān búliào xiàwǔ tūrán xiàyǔ le",
-        wordChips = listOf("早上:Zǎoshang", "还是:háishì", "大晴天:dàqíngtiān", "不料:búliào", "下午:xiàwǔ", "突然:tūrán", "下雨:xiàyǔ", "了:le"),
+        wordChips = listOf("大晴天:dàqíngtiān", "早上:Zǎoshang", "突然:tūrán", "下午:xiàwǔ", "了:le", "不料:búliào", "下雨:xiàyǔ", "还是:háishì"),
         correctAnswer = "早上,还是,大晴天,不料,下午,突然,下雨,了",
         illustrationRes = 0,
         audioToSpeak = "早上还是大晴天不料下午突然下雨了。"
@@ -140,7 +140,7 @@ val bab267Stage5Part1Exercises = listOf(
         targetTranslation = "Saya sekarang agak sibuk, nanti saya telepon balik ya.",
         targetHanzi = "我 现在 有点 忙 回头 再给 你 回电话",
         targetPinyin = "Wǒ xiànzài yǒudiǎn máng huítóu zàigěi nǐ huídiànhuà",
-        wordChips = listOf("我:Wǒ", "现在:xiànzài", "有点:yǒudiǎn", "忙:máng", "回头:huítóu", "再给:zàigěi", "你:nǐ", "回电话:huídiànhuà"),
+        wordChips = listOf("你:nǐ", "有点:yǒudiǎn", "现在:xiànzài", "回头:huítóu", "再给:zàigěi", "回电话:huídiànhuà", "忙:máng", "我:Wǒ"),
         correctAnswer = "我,现在,有点,忙,回头,再给,你,回电话",
         audioToSpeak = "我现在有点忙回头再给你回电话。"
     )
@@ -255,7 +255,7 @@ val bab267Stage5Part2Exercises = listOf(
         targetPinyin = "Zhǐyào jìnle zuìdà nǔlì jiù búhuì liúxià yíhàn",
         targetTranslation = "Asal sudah berusaha semaksimal mungkin, tidak akan ada penyesalan.",
         sentenceWithBlank = "Asal sudah berusaha semaksimal mungkin, tidak akan ada penyesalan. (arti 回头 = ________)",
-        options = listOf("nanti", "meskipun", "kalaupun", "walaupun"),
+        options = listOf("walaupun", "meskipun", "nanti", "kalaupun"),
         correctAnswer = "nanti",
         audioToSpeak = "只要尽了最大努力就不会留下遗憾。"
     ),
@@ -266,7 +266,7 @@ val bab267Stage5Part2Exercises = listOf(
         targetTranslation = "Asal sudah berusaha semaksimal mungkin, tidak akan ada penyesalan.",
         targetHanzi = "只要 尽了 最大 努力 就 不会 留下 遗憾",
         targetPinyin = "Zhǐyào jìnle zuìdà nǔlì jiù búhuì liúxià yíhàn",
-        wordChips = listOf("只要:Zhǐyào", "尽了:jìnle", "最大:zuìdà", "努力:nǔlì", "就:jiù", "不会:búhuì", "留下:liúxià", "遗憾:yíhàn"),
+        wordChips = listOf("遗憾:yíhàn", "不会:búhuì", "尽了:jìnle", "就:jiù", "最大:zuìdà", "留下:liúxià", "只要:Zhǐyào", "努力:nǔlì"),
         correctAnswer = "只要,尽了,最大,努力,就,不会,留下,遗憾",
         illustrationRes = 0,
         audioToSpeak = "只要尽了最大努力就不会留下遗憾。"
@@ -278,7 +278,7 @@ val bab267Stage5Part2Exercises = listOf(
         targetTranslation = "Materi ini kamu lihat dulu, nanti kita diskusikan lagi.",
         targetHanzi = "这份 资料 你先 看看 回头 我们 再 讨论",
         targetPinyin = "Zhèfèn zīliào nǐxiān kànkan huítóu wǒmen zài tǎolùn",
-        wordChips = listOf("这份:Zhèfèn", "资料:zīliào", "你先:nǐxiān", "看看:kànkan", "回头:huítóu", "我们:wǒmen", "再:zài", "讨论:tǎolùn"),
+        wordChips = listOf("讨论:tǎolùn", "回头:huítóu", "我们:wǒmen", "这份:Zhèfèn", "你先:nǐxiān", "看看:kànkan", "再:zài", "资料:zīliào"),
         correctAnswer = "这份,资料,你先,看看,回头,我们,再,讨论",
         audioToSpeak = "这份资料你先看看回头我们再讨论。"
     )

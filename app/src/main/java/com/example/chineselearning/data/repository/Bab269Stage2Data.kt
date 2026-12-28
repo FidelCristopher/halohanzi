@@ -117,7 +117,7 @@ val bab269Stage2Part1Exercises = listOf(
         targetPinyin = "Tīngdào lùqǔ xiāoxi quánjiārén dùnshí huānhū qǐlái",
         targetTranslation = "Mendengar kabar diterima, sekeluarga seketika bersorak gembira.",
         sentenceWithBlank = "Mendengar kabar diterima, sekeluarga seketika bersorak gembira. (arti 顿时 = ________)",
-        options = listOf("seketika", "masa kini", "sepanjang tahun", "berlanjut"),
+        options = listOf("sepanjang tahun", "berlanjut", "seketika", "masa kini"),
         correctAnswer = "seketika",
         audioToSpeak = "听到录取消息全家人顿时欢呼起来。"
     ),
@@ -128,7 +128,7 @@ val bab269Stage2Part1Exercises = listOf(
         targetTranslation = "Mendengar kabar diterima, sekeluarga seketika bersorak gembira.",
         targetHanzi = "听到 录取 消息 全家人 顿时 欢呼 起来",
         targetPinyin = "Tīngdào lùqǔ xiāoxi quánjiārén dùnshí huānhū qǐlái",
-        wordChips = listOf("听到:Tīngdào", "录取:lùqǔ", "消息:xiāoxi", "全家人:quánjiārén", "顿时:dùnshí", "欢呼:huānhū", "起来:qǐlái"),
+        wordChips = listOf("录取:lùqǔ", "全家人:quánjiārén", "欢呼:huānhū", "顿时:dùnshí", "听到:Tīngdào", "起来:qǐlái", "消息:xiāoxi"),
         correctAnswer = "听到,录取,消息,全家人,顿时,欢呼,起来",
         illustrationRes = 0,
         audioToSpeak = "听到录取消息全家人顿时欢呼起来。"
@@ -140,7 +140,7 @@ val bab269Stage2Part1Exercises = listOf(
         targetTranslation = "Fotografer menangkap momen indah saat kembang api mekar.",
         targetHanzi = "摄影师 抓拍 了 烟花 绽放 的 精彩 瞬间",
         targetPinyin = "Shèyǐngshī zhuāpāi le yānhuā zhànfàng de jīngcǎi shùnjiān",
-        wordChips = listOf("摄影师:Shèyǐngshī", "抓拍:zhuāpāi", "了:le", "烟花:yānhuā", "绽放:zhànfàng", "的:de", "精彩:jīngcǎi", "瞬间:shùnjiān"),
+        wordChips = listOf("抓拍:zhuāpāi", "烟花:yānhuā", "的:de", "精彩:jīngcǎi", "瞬间:shùnjiān", "了:le", "绽放:zhànfàng", "摄影师:Shèyǐngshī"),
         correctAnswer = "摄影师,抓拍,了,烟花,绽放,的,精彩,瞬间",
         audioToSpeak = "摄影师抓拍了烟花绽放的精彩瞬间。"
     )
@@ -255,7 +255,7 @@ val bab269Stage2Part2Exercises = listOf(
         targetPinyin = "Zuìjìn yìzhōu jiēlián xiàle hǎojǐtiān miánmián xìyǔ",
         targetTranslation = "Seminggu terakhir hujan rintik turun berturut-turut beberapa hari.",
         sentenceWithBlank = "Seminggu terakhir hujan rintik turun berturut-turut beberapa hari. (arti 瞬间 = ________)",
-        options = listOf("sekejap", "masa kini", "sepanjang tahun", "berlanjut"),
+        options = listOf("sepanjang tahun", "masa kini", "berlanjut", "sekejap"),
         correctAnswer = "sekejap",
         audioToSpeak = "最近一周接连下了好几天绵绵细雨。"
     ),
@@ -266,7 +266,7 @@ val bab269Stage2Part2Exercises = listOf(
         targetTranslation = "Seminggu terakhir hujan rintik turun berturut-turut beberapa hari.",
         targetHanzi = "最近 一周 接连 下了 好几天 绵绵 细雨",
         targetPinyin = "Zuìjìn yìzhōu jiēlián xiàle hǎojǐtiān miánmián xìyǔ",
-        wordChips = listOf("最近:Zuìjìn", "一周:yìzhōu", "接连:jiēlián", "下了:xiàle", "好几天:hǎojǐtiān", "绵绵:miánmián", "细雨:xìyǔ"),
+        wordChips = listOf("好几天:hǎojǐtiān", "细雨:xìyǔ", "下了:xiàle", "一周:yìzhōu", "接连:jiēlián", "最近:Zuìjìn", "绵绵:miánmián"),
         correctAnswer = "最近,一周,接连,下了,好几天,绵绵,细雨",
         illustrationRes = 0,
         audioToSpeak = "最近一周接连下了好几天绵绵细雨。"
@@ -278,7 +278,7 @@ val bab269Stage2Part2Exercises = listOf(
         targetTranslation = "Minum segelas teh jahe hangat, tubuh seketika terasa jauh lebih hangat.",
         targetHanzi = "喝了 一杯 热姜茶 身体 顿时 暖和 多了",
         targetPinyin = "Hēle yìbēi rèjiāngchá shēntǐ dùnshí nuǎnhuo duōle",
-        wordChips = listOf("喝了:Hēle", "一杯:yìbēi", "热姜茶:rèjiāngchá", "身体:shēntǐ", "顿时:dùnshí", "暖和:nuǎnhuo", "多了:duōle"),
+        wordChips = listOf("一杯:yìbēi", "多了:duōle", "暖和:nuǎnhuo", "顿时:dùnshí", "喝了:Hēle", "热姜茶:rèjiāngchá", "身体:shēntǐ"),
         correctAnswer = "喝了,一杯,热姜茶,身体,顿时,暖和,多了",
         audioToSpeak = "喝了一杯热姜茶身体顿时暖和多了。"
     )

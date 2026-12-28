@@ -117,7 +117,7 @@ val bab259Stage4Part1Exercises = listOf(
         targetPinyin = "Wǒ jiārùle gōngsī de yǔmáoqiú jùlèbù měizhōu dǎqiú",
         targetTranslation = "Saya bergabung dengan klub bulu tangkis kantor dan main tiap minggu.",
         sentenceWithBlank = "Saya bergabung dengan klub bulu tangkis kantor dan main tiap minggu. (arti 俱乐部 = ________)",
-        options = listOf("klub", "memerankan tokoh", "pemeran utama", "naik ke atas panggung"),
+        options = listOf("klub", "pemeran utama", "naik ke atas panggung", "memerankan tokoh"),
         correctAnswer = "klub",
         audioToSpeak = "我加入了公司的羽毛球俱乐部每周打球。"
     ),
@@ -128,7 +128,7 @@ val bab259Stage4Part1Exercises = listOf(
         targetTranslation = "Saya bergabung dengan klub bulu tangkis kantor dan main tiap minggu.",
         targetHanzi = "我 加入了 公司 的 羽毛球 俱乐部 每周 打球",
         targetPinyin = "Wǒ jiārùle gōngsī de yǔmáoqiú jùlèbù měizhōu dǎqiú",
-        wordChips = listOf("我:Wǒ", "加入了:jiārùle", "公司:gōngsī", "的:de", "羽毛球:yǔmáoqiú", "俱乐部:jùlèbù", "每周:měizhōu", "打球:dǎqiú"),
+        wordChips = listOf("每周:měizhōu", "公司:gōngsī", "我:Wǒ", "俱乐部:jùlèbù", "加入了:jiārùle", "打球:dǎqiú", "的:de", "羽毛球:yǔmáoqiú"),
         correctAnswer = "我,加入了,公司,的,羽毛球,俱乐部,每周,打球",
         illustrationRes = 0,
         audioToSpeak = "我加入了公司的羽毛球俱乐部每周打球。"
@@ -140,7 +140,7 @@ val bab259Stage4Part1Exercises = listOf(
         targetTranslation = "Musim dingin saya paling suka bermain seluncur es bersama teman.",
         targetHanzi = "冬天 我最 喜欢 和 朋友 去 滑冰场 滑冰",
         targetPinyin = "Dōngtiān wǒzuì xǐhuan hé péngyou qù huábīngchǎng huábīng",
-        wordChips = listOf("冬天:Dōngtiān", "我最:wǒzuì", "喜欢:xǐhuan", "和:hé", "朋友:péngyou", "去:qù", "滑冰场:huábīngchǎng", "滑冰:huábīng"),
+        wordChips = listOf("喜欢:xǐhuan", "朋友:péngyou", "滑冰场:huábīngchǎng", "我最:wǒzuì", "冬天:Dōngtiān", "滑冰:huábīng", "去:qù", "和:hé"),
         correctAnswer = "冬天,我最,喜欢,和,朋友,去,滑冰场,滑冰",
         audioToSpeak = "冬天我最喜欢和朋友去滑冰场滑冰。"
     )
@@ -255,7 +255,7 @@ val bab259Stage4Part2Exercises = listOf(
         targetPinyin = "Xiàbānhòu wǒmen ǒu'ěr qù fùjìn dǎ yíhuìr táiqiú",
         targetTranslation = "Sepulang kerja kami sesekali bermain biliar sebentar di dekat sini.",
         sentenceWithBlank = "Sepulang kerja kami sesekali bermain biliar sebentar di dekat sini. (arti 滑冰 = ________)",
-        options = listOf("bermain seluncur es", "memerankan tokoh", "pemeran utama", "naik ke atas panggung"),
+        options = listOf("memerankan tokoh", "naik ke atas panggung", "pemeran utama", "bermain seluncur es"),
         correctAnswer = "bermain seluncur es",
         audioToSpeak = "下班后我们偶尔去附近打一会儿台球。"
     ),
@@ -266,7 +266,7 @@ val bab259Stage4Part2Exercises = listOf(
         targetTranslation = "Sepulang kerja kami sesekali bermain biliar sebentar di dekat sini.",
         targetHanzi = "下班后 我们 偶尔 去 附近 打 一会儿 台球",
         targetPinyin = "Xiàbānhòu wǒmen ǒu'ěr qù fùjìn dǎ yíhuìr táiqiú",
-        wordChips = listOf("下班后:Xiàbānhòu", "我们:wǒmen", "偶尔:ǒu'ěr", "去:qù", "附近:fùjìn", "打:dǎ", "一会儿:yíhuìr", "台球:táiqiú"),
+        wordChips = listOf("打:dǎ", "台球:táiqiú", "一会儿:yíhuìr", "下班后:Xiàbānhòu", "我们:wǒmen", "去:qù", "附近:fùjìn", "偶尔:ǒu'ěr"),
         correctAnswer = "下班后,我们,偶尔,去,附近,打,一会儿,台球",
         illustrationRes = 0,
         audioToSpeak = "下班后我们偶尔去附近打一会儿台球。"
@@ -278,7 +278,7 @@ val bab259Stage4Part2Exercises = listOf(
         targetTranslation = "Klub buku ini setiap bulan mengadakan sesi berbagi tatap muka.",
         targetHanzi = "这个 读书 俱乐部 每月 都会 组织 线下 分享",
         targetPinyin = "Zhège dúshū jùlèbù měiyuè dōuhuì zǔzhī xiànxià fēnxiǎng",
-        wordChips = listOf("这个:Zhège", "读书:dúshū", "俱乐部:jùlèbù", "每月:měiyuè", "都会:dōuhuì", "组织:zǔzhī", "线下:xiànxià", "分享:fēnxiǎng"),
+        wordChips = listOf("都会:dōuhuì", "线下:xiànxià", "每月:měiyuè", "分享:fēnxiǎng", "俱乐部:jùlèbù", "组织:zǔzhī", "读书:dúshū", "这个:Zhège"),
         correctAnswer = "这个,读书,俱乐部,每月,都会,组织,线下,分享",
         audioToSpeak = "这个读书俱乐部每月都会组织线下分享。"
     )

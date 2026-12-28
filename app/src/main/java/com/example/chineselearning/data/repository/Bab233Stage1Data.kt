@@ -117,7 +117,7 @@ val bab233Stage1Part1Exercises = listOf(
         targetPinyin = "Gōngrén zhèngzài yòng chǐzi cèliáng fángjiān kuāndù",
         targetTranslation = "Pekerja sedang mengukur lebar ruangan dengan penggaris.",
         sentenceWithBlank = "Pekerja sedang mengukur lebar ruangan dengan penggaris. (arti 测量 = ________)",
-        options = listOf("mengukur", "menguji", "akurat dan tepat", "memeriksa"),
+        options = listOf("akurat dan tepat", "mengukur", "menguji", "memeriksa"),
         correctAnswer = "mengukur",
         audioToSpeak = "工人正在用尺子测量房间宽度。"
     ),
@@ -128,7 +128,7 @@ val bab233Stage1Part1Exercises = listOf(
         targetTranslation = "Pekerja sedang mengukur lebar ruangan dengan penggaris.",
         targetHanzi = "工人 正在 用 尺子 测量 房间 宽度",
         targetPinyin = "Gōngrén zhèngzài yòng chǐzi cèliáng fángjiān kuāndù",
-        wordChips = listOf("工人:Gōngrén", "正在:zhèngzài", "用:yòng", "尺子:chǐzi", "测量:cèliáng", "房间:fángjiān", "宽度:kuāndù"),
+        wordChips = listOf("尺子:chǐzi", "测量:cèliáng", "用:yòng", "工人:Gōngrén", "房间:fángjiān", "宽度:kuāndù", "正在:zhèngzài"),
         correctAnswer = "工人,正在,用,尺子,测量,房间,宽度",
         illustrationRes = 0,
         audioToSpeak = "工人正在用尺子测量房间宽度。"
@@ -140,7 +140,7 @@ val bab233Stage1Part1Exercises = listOf(
         targetTranslation = "Alat ini dapat menguji kualitas air secara akurat.",
         targetHanzi = "这 台 仪器 可以 精确 检测 水质",
         targetPinyin = "Zhè tái yíqì kěyǐ jīngquè jiǎncè shuǐzhì",
-        wordChips = listOf("这:Zhè", "台:tái", "仪器:yíqì", "可以:kěyǐ", "精确:jīngquè", "检测:jiǎncè", "水质:shuǐzhì"),
+        wordChips = listOf("精确:jīngquè", "仪器:yíqì", "可以:kěyǐ", "检测:jiǎncè", "台:tái", "水质:shuǐzhì", "这:Zhè"),
         correctAnswer = "这,台,仪器,可以,精确,检测,水质",
         audioToSpeak = "这台仪器可以精确检测水质。"
     )
@@ -255,7 +255,7 @@ val bab233Stage1Part2Exercises = listOf(
         targetPinyin = "Shíyàn shùjù bìxū fēicháng jīngquè",
         targetTranslation = "Data eksperimen harus sangat akurat.",
         sentenceWithBlank = "Data eksperimen harus sangat akurat. (arti 检测 = ________)",
-        options = listOf("menguji", "mengukur", "akurat dan tepat", "memeriksa"),
+        options = listOf("akurat dan tepat", "memeriksa", "mengukur", "menguji"),
         correctAnswer = "menguji",
         audioToSpeak = "实验数据必须非常精确。"
     ),
@@ -266,7 +266,7 @@ val bab233Stage1Part2Exercises = listOf(
         targetTranslation = "Data eksperimen harus sangat akurat.",
         targetHanzi = "实验 数据 必须 非常 精确",
         targetPinyin = "Shíyàn shùjù bìxū fēicháng jīngquè",
-        wordChips = listOf("实验:Shíyàn", "数据:shùjù", "必须:bìxū", "非常:fēicháng", "精确:jīngquè"),
+        wordChips = listOf("数据:shùjù", "精确:jīngquè", "必须:bìxū", "实验:Shíyàn", "非常:fēicháng"),
         correctAnswer = "实验,数据,必须,非常,精确",
         illustrationRes = 0,
         audioToSpeak = "实验数据必须非常精确。"
@@ -278,7 +278,7 @@ val bab233Stage1Part2Exercises = listOf(
         targetTranslation = "Sebelum masuk stasiun, perlu pemeriksaan suhu tubuh dan bagasi.",
         targetHanzi = "进站 前 需要 检测 体温 和 行李",
         targetPinyin = "Jìnzhàn qián xūyào jiǎncè tǐwēn hé xíngli",
-        wordChips = listOf("进站:Jìnzhàn", "前:qián", "需要:xūyào", "检测:jiǎncè", "体温:tǐwēn", "和:hé", "行李:xíngli"),
+        wordChips = listOf("体温:tǐwēn", "需要:xūyào", "检测:jiǎncè", "进站:Jìnzhàn", "行李:xíngli", "和:hé", "前:qián"),
         correctAnswer = "进站,前,需要,检测,体温,和,行李",
         audioToSpeak = "进站前需要检测体温和行李。"
     )

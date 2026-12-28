@@ -117,7 +117,7 @@ val bab270Stage7Part1Exercises = listOf(
         targetPinyin = "Kāfēiguǎn ānjìngde jiǎoluò hěn shìhé kànshū hé xiězì",
         targetTranslation = "Sudut kafe yang tenang sangat cocok untuk membaca dan menulis.",
         sentenceWithBlank = "Sudut kafe yang tenang sangat cocok untuk membaca dan menulis. (arti 角落 = ________)",
-        options = listOf("sudut", "mengoptimalkan", "evolusi", "sangat besar"),
+        options = listOf("mengoptimalkan", "evolusi", "sangat besar", "sudut"),
         correctAnswer = "sudut",
         audioToSpeak = "咖啡馆安静的角落很适合看书和写字。"
     ),
@@ -128,7 +128,7 @@ val bab270Stage7Part1Exercises = listOf(
         targetTranslation = "Sudut kafe yang tenang sangat cocok untuk membaca dan menulis.",
         targetHanzi = "咖啡馆 安静的 角落 很 适合 看书 和 写字",
         targetPinyin = "Kāfēiguǎn ānjìngde jiǎoluò hěn shìhé kànshū hé xiězì",
-        wordChips = listOf("咖啡馆:Kāfēiguǎn", "安静的:ānjìngde", "角落:jiǎoluò", "很:hěn", "适合:shìhé", "看书:kànshū", "和:hé", "写字:xiězì"),
+        wordChips = listOf("很:hěn", "和:hé", "看书:kànshū", "安静的:ānjìngde", "角落:jiǎoluò", "适合:shìhé", "咖啡馆:Kāfēiguǎn", "写字:xiězì"),
         correctAnswer = "咖啡馆,安静的,角落,很,适合,看书,和,写字",
         illustrationRes = 0,
         audioToSpeak = "咖啡馆安静的角落很适合看书和写字。"
@@ -140,7 +140,7 @@ val bab270Stage7Part1Exercises = listOf(
         targetTranslation = "Olahraga teratur dan pikiran optimis efektif memperlambat penuaan.",
         targetHanzi = "规律 运动和 乐观 心态 能 有效 延缓 衰老",
         targetPinyin = "Guīlǜ yùndònghé lèguān xīntài néng yǒuxiào yánhuǎn shuāilǎo",
-        wordChips = listOf("规律:Guīlǜ", "运动和:yùndònghé", "乐观:lèguān", "心态:xīntài", "能:néng", "有效:yǒuxiào", "延缓:yánhuǎn", "衰老:shuāilǎo"),
+        wordChips = listOf("规律:Guīlǜ", "乐观:lèguān", "运动和:yùndònghé", "心态:xīntài", "延缓:yánhuǎn", "能:néng", "有效:yǒuxiào", "衰老:shuāilǎo"),
         correctAnswer = "规律,运动和,乐观,心态,能,有效,延缓,衰老",
         audioToSpeak = "规律运动和乐观心态能有效延缓衰老。"
     )
@@ -255,7 +255,7 @@ val bab270Stage7Part2Exercises = listOf(
         targetPinyin = "Kètīng jiǎoluò lǐ bǎizhe yìpén lǜyì'àngrán de qínyèróng",
         targetTranslation = "Di sudut ruang tamu diletakkan sepot tanaman hijau yang segar.",
         sentenceWithBlank = "Di sudut ruang tamu diletakkan sepot tanaman hijau yang segar. (arti 角落 = ________)",
-        options = listOf("sudut", "mengoptimalkan", "evolusi", "sangat besar"),
+        options = listOf("evolusi", "sangat besar", "mengoptimalkan", "sudut"),
         correctAnswer = "sudut",
         audioToSpeak = "客厅角落里摆着一盆绿意盎然的琴叶榕。"
     ),
@@ -266,7 +266,7 @@ val bab270Stage7Part2Exercises = listOf(
         targetTranslation = "Di sudut ruang tamu diletakkan sepot tanaman hijau yang segar.",
         targetHanzi = "客厅 角落 里 摆着 一盆 绿意盎然 的 琴叶榕",
         targetPinyin = "Kètīng jiǎoluò lǐ bǎizhe yìpén lǜyì'àngrán de qínyèróng",
-        wordChips = listOf("客厅:Kètīng", "角落:jiǎoluò", "里:lǐ", "摆着:bǎizhe", "一盆:yìpén", "绿意盎然:lǜyì'àngrán", "的:de", "琴叶榕:qínyèróng"),
+        wordChips = listOf("绿意盎然:lǜyì'àngrán", "的:de", "里:lǐ", "摆着:bǎizhe", "角落:jiǎoluò", "客厅:Kètīng", "一盆:yìpén", "琴叶榕:qínyèróng"),
         correctAnswer = "客厅,角落,里,摆着,一盆,绿意盎然,的,琴叶榕",
         illustrationRes = 0,
         audioToSpeak = "客厅角落里摆着一盆绿意盎然的琴叶榕。"
@@ -278,7 +278,7 @@ val bab270Stage7Part2Exercises = listOf(
         targetTranslation = "Banyak makan sayur dan buah segar membantu kulit melawan penuaan.",
         targetHanzi = "多吃 新鲜 蔬果对 皮肤 抗 衰老 很有 帮助",
         targetPinyin = "Duōchī xīnxiān shūguǒduì pífū kàng shuāilǎo hěnyǒu bāngzhù",
-        wordChips = listOf("多吃:Duōchī", "新鲜:xīnxiān", "蔬果对:shūguǒduì", "皮肤:pífū", "抗:kàng", "衰老:shuāilǎo", "很有:hěnyǒu", "帮助:bāngzhù"),
+        wordChips = listOf("新鲜:xīnxiān", "帮助:bāngzhù", "抗:kàng", "衰老:shuāilǎo", "多吃:Duōchī", "很有:hěnyǒu", "皮肤:pífū", "蔬果对:shūguǒduì"),
         correctAnswer = "多吃,新鲜,蔬果对,皮肤,抗,衰老,很有,帮助",
         audioToSpeak = "多吃新鲜蔬果对皮肤抗衰老很有帮助。"
     )

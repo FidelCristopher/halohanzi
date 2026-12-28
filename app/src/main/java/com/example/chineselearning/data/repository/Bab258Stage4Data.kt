@@ -117,7 +117,7 @@ val bab258Stage4Part1Exercises = listOf(
         targetPinyin = "Zhèbù kēhuàn dàpiàn de shìjué xiàoguǒ fēicháng zhènhàn",
         targetTranslation = "Efek visual film fiksi ilmiah ini sangat memukau.",
         sentenceWithBlank = "Efek visual film fiksi ilmiah ini sangat memukau. (arti 视觉 = ________)",
-        options = listOf("indra penglihatan", "seni lukis", "komik", "kaligrafi dan lukisan"),
+        options = listOf("indra penglihatan", "komik", "seni lukis", "kaligrafi dan lukisan"),
         correctAnswer = "indra penglihatan",
         audioToSpeak = "这部科幻大片的视觉效果非常震撼。"
     ),
@@ -128,7 +128,7 @@ val bab258Stage4Part1Exercises = listOf(
         targetTranslation = "Efek visual film fiksi ilmiah ini sangat memukau.",
         targetHanzi = "这部 科幻 大片 的 视觉 效果 非常 震撼",
         targetPinyin = "Zhèbù kēhuàn dàpiàn de shìjué xiàoguǒ fēicháng zhènhàn",
-        wordChips = listOf("这部:Zhèbù", "科幻:kēhuàn", "大片:dàpiàn", "的:de", "视觉:shìjué", "效果:xiàoguǒ", "非常:fēicháng", "震撼:zhènhàn"),
+        wordChips = listOf("视觉:shìjué", "大片:dàpiàn", "非常:fēicháng", "科幻:kēhuàn", "震撼:zhènhàn", "这部:Zhèbù", "效果:xiàoguǒ", "的:de"),
         correctAnswer = "这部,科幻,大片,的,视觉,效果,非常,震撼",
         illustrationRes = 0,
         audioToSpeak = "这部科幻大片的视觉效果非常震撼。"
@@ -140,7 +140,7 @@ val bab258Stage4Part1Exercises = listOf(
         targetTranslation = "Konser orkestra langsung adalah suguhan pendengaran yang luar biasa.",
         targetHanzi = "现场 交响乐 演奏 是 一场 绝佳的 听觉 盛宴",
         targetPinyin = "Xiànchǎng jiāoxiǎngyuè yǎnzòu shì yìchǎng juéjiāde tīngjué shèngyàn",
-        wordChips = listOf("现场:Xiànchǎng", "交响乐:jiāoxiǎngyuè", "演奏:yǎnzòu", "是:shì", "一场:yìchǎng", "绝佳的:juéjiāde", "听觉:tīngjué", "盛宴:shèngyàn"),
+        wordChips = listOf("是:shì", "盛宴:shèngyàn", "现场:Xiànchǎng", "绝佳的:juéjiāde", "听觉:tīngjué", "演奏:yǎnzòu", "一场:yìchǎng", "交响乐:jiāoxiǎngyuè"),
         correctAnswer = "现场,交响乐,演奏,是,一场,绝佳的,听觉,盛宴",
         audioToSpeak = "现场交响乐演奏是一场绝佳的听觉盛宴。"
     )
@@ -255,7 +255,7 @@ val bab258Stage4Part2Exercises = listOf(
         targetPinyin = "Xiànzài dàjiā xíguàn dǎzì píngshí hěnshǎo tíbǐ shūxiě",
         targetTranslation = "Sekarang orang terbiasa mengetik sehingga jarang menulis tangan.",
         sentenceWithBlank = "Sekarang orang terbiasa mengetik sehingga jarang menulis tangan. (arti 听觉 = ________)",
-        options = listOf("indra pendengaran", "seni lukis", "komik", "kaligrafi dan lukisan"),
+        options = listOf("kaligrafi dan lukisan", "seni lukis", "indra pendengaran", "komik"),
         correctAnswer = "indra pendengaran",
         audioToSpeak = "现在大家习惯打字平时很少提笔书写。"
     ),
@@ -266,7 +266,7 @@ val bab258Stage4Part2Exercises = listOf(
         targetTranslation = "Sekarang orang terbiasa mengetik sehingga jarang menulis tangan.",
         targetHanzi = "现在 大家 习惯 打字 平时 很少 提笔 书写",
         targetPinyin = "Xiànzài dàjiā xíguàn dǎzì píngshí hěnshǎo tíbǐ shūxiě",
-        wordChips = listOf("现在:Xiànzài", "大家:dàjiā", "习惯:xíguàn", "打字:dǎzì", "平时:píngshí", "很少:hěnshǎo", "提笔:tíbǐ", "书写:shūxiě"),
+        wordChips = listOf("大家:dàjiā", "书写:shūxiě", "习惯:xíguàn", "现在:Xiànzài", "提笔:tíbǐ", "平时:píngshí", "打字:dǎzì", "很少:hěnshǎo"),
         correctAnswer = "现在,大家,习惯,打字,平时,很少,提笔,书写",
         illustrationRes = 0,
         audioToSpeak = "现在大家习惯打字平时很少提笔书写。"
@@ -278,7 +278,7 @@ val bab258Stage4Part2Exercises = listOf(
         targetTranslation = "Mohon tulis nama Anda dengan jelas menggunakan pena hitam.",
         targetHanzi = "请 用 黑色 水笔 清晰 书写 您的 姓名",
         targetPinyin = "Qǐng yòng hēisè shuǐbǐ qīngxī shūxiě nínde xìngmíng",
-        wordChips = listOf("请:Qǐng", "用:yòng", "黑色:hēisè", "水笔:shuǐbǐ", "清晰:qīngxī", "书写:shūxiě", "您的:nínde", "姓名:xìngmíng"),
+        wordChips = listOf("姓名:xìngmíng", "黑色:hēisè", "书写:shūxiě", "请:Qǐng", "清晰:qīngxī", "水笔:shuǐbǐ", "您的:nínde", "用:yòng"),
         correctAnswer = "请,用,黑色,水笔,清晰,书写,您的,姓名",
         audioToSpeak = "请用黑色水笔清晰书写您的姓名。"
     )

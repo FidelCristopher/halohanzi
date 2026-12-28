@@ -117,7 +117,7 @@ val bab242Stage4Part1Exercises = listOf(
         targetPinyin = "Tāmen fūqī shēnqǐng le yínháng dàikuǎn mǎi xīnfáng",
         targetTranslation = "Pasangan suami istri itu mengajukan kredit bank untuk membeli rumah baru.",
         sentenceWithBlank = "Pasangan suami istri itu mengajukan kredit bank untuk membeli rumah baru. (arti 贷款 = ________)",
-        options = listOf("pinjaman", "bernegosiasi", "membicarakan", "wawancara"),
+        options = listOf("membicarakan", "wawancara", "pinjaman", "bernegosiasi"),
         correctAnswer = "pinjaman",
         audioToSpeak = "他们夫妻申请了银行贷款买新房。"
     ),
@@ -128,7 +128,7 @@ val bab242Stage4Part1Exercises = listOf(
         targetTranslation = "Pasangan suami istri itu mengajukan kredit bank untuk membeli rumah baru.",
         targetHanzi = "他们 夫妻 申请 了 银行 贷款 买 新房",
         targetPinyin = "Tāmen fūqī shēnqǐng le yínháng dàikuǎn mǎi xīnfáng",
-        wordChips = listOf("他们:Tāmen", "夫妻:fūqī", "申请:shēnqǐng", "了:le", "银行:yínháng", "贷款:dàikuǎn", "买:mǎi", "新房:xīnfáng"),
+        wordChips = listOf("贷款:dàikuǎn", "了:le", "夫妻:fūqī", "银行:yínháng", "他们:Tāmen", "新房:xīnfáng", "申请:shēnqǐng", "买:mǎi"),
         correctAnswer = "他们,夫妻,申请,了,银行,贷款,买,新房",
         illustrationRes = 0,
         audioToSpeak = "他们夫妻申请了银行贷款买新房。"
@@ -140,7 +140,7 @@ val bab242Stage4Part1Exercises = listOf(
         targetTranslation = "Transfer uang lewat mobile banking masuk hanya dalam beberapa detik.",
         targetHanzi = "通过 手机 银行 汇款 几秒钟 就 到账",
         targetPinyin = "Tōngguò shǒujī yínháng huìkuǎn jǐmiǎozhōng jiù dàozhàng",
-        wordChips = listOf("通过:Tōngguò", "手机:shǒujī", "银行:yínháng", "汇款:huìkuǎn", "几秒钟:jǐmiǎozhōng", "就:jiù", "到账:dàozhàng"),
+        wordChips = listOf("就:jiù", "手机:shǒujī", "银行:yínháng", "汇款:huìkuǎn", "通过:Tōngguò", "到账:dàozhàng", "几秒钟:jǐmiǎozhōng"),
         correctAnswer = "通过,手机,银行,汇款,几秒钟,就,到账",
         audioToSpeak = "通过手机银行汇款几秒钟就到账。"
     )
@@ -255,7 +255,7 @@ val bab242Stage4Part2Exercises = listOf(
         targetPinyin = "Jùlí kǎoshì jiéshù háiyǒu shèngyú shí fēnzhōng",
         targetTranslation = "Menjelang ujian selesai masih tersisa sepuluh menit.",
         sentenceWithBlank = "Menjelang ujian selesai masih tersisa sepuluh menit. (arti 汇款 = ________)",
-        options = listOf("mengirim uang", "bernegosiasi", "membicarakan", "wawancara"),
+        options = listOf("membicarakan", "bernegosiasi", "mengirim uang", "wawancara"),
         correctAnswer = "mengirim uang",
         audioToSpeak = "距离考试结束还有剩余十分钟。"
     ),
@@ -266,7 +266,7 @@ val bab242Stage4Part2Exercises = listOf(
         targetTranslation = "Menjelang ujian selesai masih tersisa sepuluh menit.",
         targetHanzi = "距离 考试 结束 还有 剩余 十 分钟",
         targetPinyin = "Jùlí kǎoshì jiéshù háiyǒu shèngyú shí fēnzhōng",
-        wordChips = listOf("距离:Jùlí", "考试:kǎoshì", "结束:jiéshù", "还有:háiyǒu", "剩余:shèngyú", "十:shí", "分钟:fēnzhōng"),
+        wordChips = listOf("剩余:shèngyú", "距离:Jùlí", "还有:háiyǒu", "考试:kǎoshì", "分钟:fēnzhōng", "结束:jiéshù", "十:shí"),
         correctAnswer = "距离,考试,结束,还有,剩余,十,分钟",
         illustrationRes = 0,
         audioToSpeak = "距离考试结束还有剩余十分钟。"
@@ -278,7 +278,7 @@ val bab242Stage4Part2Exercises = listOf(
         targetTranslation = "Sisa makanan tolong masukkan ke kulkas agar tetap segar.",
         targetHanzi = "剩余 的 饭菜 请 放进 冰箱 保鲜",
         targetPinyin = "Shèngyú de fàncài qǐng fàngjìn bīngxiāng bǎoxiān",
-        wordChips = listOf("剩余:Shèngyú", "的:de", "饭菜:fàncài", "请:qǐng", "放进:fàngjìn", "冰箱:bīngxiāng", "保鲜:bǎoxiān"),
+        wordChips = listOf("剩余:Shèngyú", "饭菜:fàncài", "的:de", "请:qǐng", "冰箱:bīngxiāng", "放进:fàngjìn", "保鲜:bǎoxiān"),
         correctAnswer = "剩余,的,饭菜,请,放进,冰箱,保鲜",
         audioToSpeak = "剩余的饭菜请放进冰箱保鲜。"
     )

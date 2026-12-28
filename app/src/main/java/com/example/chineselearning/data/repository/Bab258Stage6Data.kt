@@ -117,7 +117,7 @@ val bab258Stage6Part1Exercises = listOf(
         targetPinyin = "Qǐng shāoděng piànkè jīnglǐ mǎshàng jiù guòlái jiànnín",
         targetTranslation = "Mohon tunggu sejenak, manajer segera datang menemui Anda.",
         sentenceWithBlank = "Mohon tunggu sejenak, manajer segera datang menemui Anda. (arti 片刻 = ________)",
-        options = listOf("sejenak", "seni lukis", "komik", "kaligrafi dan lukisan"),
+        options = listOf("komik", "sejenak", "seni lukis", "kaligrafi dan lukisan"),
         correctAnswer = "sejenak",
         audioToSpeak = "请稍等片刻经理马上就过来见您。"
     ),
@@ -128,7 +128,7 @@ val bab258Stage6Part1Exercises = listOf(
         targetTranslation = "Mohon tunggu sejenak, manajer segera datang menemui Anda.",
         targetHanzi = "请 稍等 片刻 经理 马上 就 过来 见您",
         targetPinyin = "Qǐng shāoděng piànkè jīnglǐ mǎshàng jiù guòlái jiànnín",
-        wordChips = listOf("请:Qǐng", "稍等:shāoděng", "片刻:piànkè", "经理:jīnglǐ", "马上:mǎshàng", "就:jiù", "过来:guòlái", "见您:jiànnín"),
+        wordChips = listOf("片刻:piànkè", "过来:guòlái", "经理:jīnglǐ", "见您:jiànnín", "就:jiù", "马上:mǎshàng", "请:Qǐng", "稍等:shāoděng"),
         correctAnswer = "请,稍等,片刻,经理,马上,就,过来,见您",
         illustrationRes = 0,
         audioToSpeak = "请稍等片刻经理马上就过来见您。"
@@ -140,7 +140,7 @@ val bab258Stage6Part1Exercises = listOf(
         targetTranslation = "Kota Terlarang Beijing dulunya adalah istana kaisar Dinasti Ming dan Qing.",
         targetHanzi = "北京 故宫 曾是 明清 两代 皇帝 的 皇宫",
         targetPinyin = "Běijīng Gùgōng céngshì MíngQīng liǎngdài huángdì de huánggōng",
-        wordChips = listOf("北京:Běijīng", "故宫:Gùgōng", "曾是:céngshì", "明清:MíngQīng", "两代:liǎngdài", "皇帝:huángdì", "的:de", "皇宫:huánggōng"),
+        wordChips = listOf("皇宫:huánggōng", "明清:MíngQīng", "两代:liǎngdài", "皇帝:huángdì", "曾是:céngshì", "故宫:Gùgōng", "北京:Běijīng", "的:de"),
         correctAnswer = "北京,故宫,曾是,明清,两代,皇帝,的,皇宫",
         audioToSpeak = "北京故宫曾是明清两代皇帝的皇宫。"
     )
@@ -255,7 +255,7 @@ val bab258Stage6Part2Exercises = listOf(
         targetPinyin = "Biébǎ guòqùde bùyúkuài yìzhí fàngzài xīnshàng hèn biérén",
         targetTranslation = "Jangan terus menyimpan kekesalan masa lalu dan membenci orang lain.",
         sentenceWithBlank = "Jangan terus menyimpan kekesalan masa lalu dan membenci orang lain. (arti 皇帝 = ________)",
-        options = listOf("kaisar", "seni lukis", "komik", "kaligrafi dan lukisan"),
+        options = listOf("komik", "kaisar", "seni lukis", "kaligrafi dan lukisan"),
         correctAnswer = "kaisar",
         audioToSpeak = "别把过去的不愉快一直放在心上恨别人。"
     ),
@@ -266,7 +266,7 @@ val bab258Stage6Part2Exercises = listOf(
         targetTranslation = "Jangan terus menyimpan kekesalan masa lalu dan membenci orang lain.",
         targetHanzi = "别把 过去的 不愉快 一直 放在 心上 恨 别人",
         targetPinyin = "Biébǎ guòqùde bùyúkuài yìzhí fàngzài xīnshàng hèn biérén",
-        wordChips = listOf("别把:Biébǎ", "过去的:guòqùde", "不愉快:bùyúkuài", "一直:yìzhí", "放在:fàngzài", "心上:xīnshàng", "恨:hèn", "别人:biérén"),
+        wordChips = listOf("别人:biérén", "放在:fàngzài", "心上:xīnshàng", "恨:hèn", "不愉快:bùyúkuài", "过去的:guòqùde", "别把:Biébǎ", "一直:yìzhí"),
         correctAnswer = "别把,过去的,不愉快,一直,放在,心上,恨,别人",
         illustrationRes = 0,
         audioToSpeak = "别把过去的不愉快一直放在心上恨别人。"
@@ -278,7 +278,7 @@ val bab258Stage6Part2Exercises = listOf(
         targetTranslation = "Saat istirahat siang pejamkan mata sejenak agar sore lebih segar.",
         targetHanzi = "午休 时 闭目 休息 片刻 下午 更有 精神",
         targetPinyin = "Wǔxiū shí bìmù xiūxi piànkè xiàwǔ gèngyǒu jīngshen",
-        wordChips = listOf("午休:Wǔxiū", "时:shí", "闭目:bìmù", "休息:xiūxi", "片刻:piànkè", "下午:xiàwǔ", "更有:gèngyǒu", "精神:jīngshen"),
+        wordChips = listOf("片刻:piànkè", "午休:Wǔxiū", "精神:jīngshen", "休息:xiūxi", "时:shí", "闭目:bìmù", "更有:gèngyǒu", "下午:xiàwǔ"),
         correctAnswer = "午休,时,闭目,休息,片刻,下午,更有,精神",
         audioToSpeak = "午休时闭目休息片刻下午更有精神。"
     )

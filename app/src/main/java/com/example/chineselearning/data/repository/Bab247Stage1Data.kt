@@ -117,7 +117,7 @@ val bab247Stage1Part1Exercises = listOf(
         targetPinyin = "Lǎoshī zài kèshàng fēnxī le yígè jīngdiǎn ànlì",
         targetTranslation = "Guru menganalisis sebuah studi kasus klasik di kelas.",
         sentenceWithBlank = "Guru menganalisis sebuah studi kasus klasik di kelas. (arti 案例 = ________)",
-        options = listOf("kasus", "arsip", "mengecek", "adil"),
+        options = listOf("arsip", "mengecek", "adil", "kasus"),
         correctAnswer = "kasus",
         audioToSpeak = "老师在课上分析了一个经典案例。"
     ),
@@ -128,7 +128,7 @@ val bab247Stage1Part1Exercises = listOf(
         targetTranslation = "Guru menganalisis sebuah studi kasus klasik di kelas.",
         targetHanzi = "老师 在 课上 分析 了 一个 经典 案例",
         targetPinyin = "Lǎoshī zài kèshàng fēnxī le yígè jīngdiǎn ànlì",
-        wordChips = listOf("老师:Lǎoshī", "在:zài", "课上:kèshàng", "分析:fēnxī", "了:le", "一个:yígè", "经典:jīngdiǎn", "案例:ànlì"),
+        wordChips = listOf("了:le", "一个:yígè", "老师:Lǎoshī", "经典:jīngdiǎn", "在:zài", "分析:fēnxī", "课上:kèshàng", "案例:ànlì"),
         correctAnswer = "老师,在,课上,分析,了,一个,经典,案例",
         illustrationRes = 0,
         audioToSpeak = "老师在课上分析了一个经典案例。"
@@ -140,7 +140,7 @@ val bab247Stage1Part1Exercises = listOf(
         targetTranslation = "Di ponsel kita bisa mengecek info pengiriman paket kapan saja.",
         targetHanzi = "手机 上 随时 可以 查询 快递 物流 信息",
         targetPinyin = "Shǒujī shàng suíshí kěyǐ cháxún kuàidì wùliú xìnxī",
-        wordChips = listOf("手机:Shǒujī", "上:shàng", "随时:suíshí", "可以:kěyǐ", "查询:cháxún", "快递:kuàidì", "物流:wùliú", "信息:xìnxī"),
+        wordChips = listOf("可以:kěyǐ", "物流:wùliú", "信息:xìnxī", "查询:cháxún", "快递:kuàidì", "随时:suíshí", "上:shàng", "手机:Shǒujī"),
         correctAnswer = "手机,上,随时,可以,查询,快递,物流,信息",
         audioToSpeak = "手机上随时可以查询快递物流信息。"
     )
@@ -255,7 +255,7 @@ val bab247Stage1Part2Exercises = listOf(
         targetPinyin = "Gōngsī bǎ yuángōng dàng'àn zhěnglǐ de jǐngjǐngyǒutiáo",
         targetTranslation = "Perusahaan menata arsip karyawan dengan sangat rapi.",
         sentenceWithBlank = "Perusahaan menata arsip karyawan dengan sangat rapi. (arti 档案 = ________)",
-        options = listOf("arsip", "kasus", "mengecek", "adil"),
+        options = listOf("kasus", "adil", "mengecek", "arsip"),
         correctAnswer = "arsip",
         audioToSpeak = "公司把员工档案整理得井井有条。"
     ),
@@ -266,7 +266,7 @@ val bab247Stage1Part2Exercises = listOf(
         targetTranslation = "Perusahaan menata arsip karyawan dengan sangat rapi.",
         targetHanzi = "公司 把 员工 档案 整理 得 井井有条",
         targetPinyin = "Gōngsī bǎ yuángōng dàng'àn zhěnglǐ de jǐngjǐngyǒutiáo",
-        wordChips = listOf("公司:Gōngsī", "把:bǎ", "员工:yuángōng", "档案:dàng'àn", "整理:zhěnglǐ", "得:de", "井井有条:jǐngjǐngyǒutiáo"),
+        wordChips = listOf("档案:dàng'àn", "整理:zhěnglǐ", "员工:yuángōng", "井井有条:jǐngjǐngyǒutiáo", "得:de", "把:bǎ", "公司:Gōngsī"),
         correctAnswer = "公司,把,员工,档案,整理,得,井井有条",
         illustrationRes = 0,
         audioToSpeak = "公司把员工档案整理得井井有条。"
@@ -278,7 +278,7 @@ val bab247Stage1Part2Exercises = listOf(
         targetTranslation = "Permisi, di mana saya bisa mengecek nilai ujian?",
         targetHanzi = "请问 在 哪里 可以 查询 考试 成绩",
         targetPinyin = "Qǐngwèn zài nǎlǐ kěyǐ cháxún kǎoshì chéngjì",
-        wordChips = listOf("请问:Qǐngwèn", "在:zài", "哪里:nǎlǐ", "可以:kěyǐ", "查询:cháxún", "考试:kǎoshì", "成绩:chéngjì"),
+        wordChips = listOf("考试:kǎoshì", "在:zài", "可以:kěyǐ", "请问:Qǐngwèn", "查询:cháxún", "哪里:nǎlǐ", "成绩:chéngjì"),
         correctAnswer = "请问,在,哪里,可以,查询,考试,成绩",
         audioToSpeak = "请问在哪里可以查询考试成绩。"
     )

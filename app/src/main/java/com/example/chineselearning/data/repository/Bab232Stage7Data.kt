@@ -117,7 +117,7 @@ val bab232Stage7Part1Exercises = listOf(
         targetPinyin = "Zhèwǎn miàn de liào gěide fēicháng zú",
         targetTranslation = "Isian bahan semangkuk mi ini diberikan sangat melimpah.",
         sentenceWithBlank = "Isian bahan semangkuk mi ini diberikan sangat melimpah. (arti 料 = ________)",
-        options = listOf("bahan", "bahan dan tekstur", "bahan mentah", "bahan baku"),
+        options = listOf("bahan", "bahan dan tekstur", "bahan baku", "bahan mentah"),
         correctAnswer = "bahan",
         audioToSpeak = "这碗面的料给得非常足。"
     ),
@@ -128,7 +128,7 @@ val bab232Stage7Part1Exercises = listOf(
         targetTranslation = "Isian bahan semangkuk mi ini diberikan sangat melimpah.",
         targetHanzi = "这碗 面 的 料 给得 非常 足",
         targetPinyin = "Zhèwǎn miàn de liào gěide fēicháng zú",
-        wordChips = listOf("这碗:Zhèwǎn", "面:miàn", "的:de", "料:liào", "给得:gěide", "非常:fēicháng", "足:zú"),
+        wordChips = listOf("给得:gěide", "的:de", "料:liào", "这碗:Zhèwǎn", "非常:fēicháng", "面:miàn", "足:zú"),
         correctAnswer = "这碗,面,的,料,给得,非常,足",
         illustrationRes = 0,
         audioToSpeak = "这碗面的料给得非常足。"
@@ -140,7 +140,7 @@ val bab232Stage7Part1Exercises = listOf(
         targetTranslation = "Tidak ada yang memperkirakan hari ini akan turun salju lebat.",
         targetHanzi = "谁 也 没 料到 今天 会 下 大雪",
         targetPinyin = "Shéi yě méi liàodào jīntiān huì xià dàxuě",
-        wordChips = listOf("谁:Shéi", "也:yě", "没:méi", "料到:liàodào", "今天:jīntiān", "会:huì", "下:xià", "大雪:dàxuě"),
+        wordChips = listOf("今天:jīntiān", "料到:liàodào", "下:xià", "也:yě", "谁:Shéi", "会:huì", "大雪:dàxuě", "没:méi"),
         correctAnswer = "谁,也,没,料到,今天,会,下,大雪",
         audioToSpeak = "谁也没料到今天会下大雪。"
     )
@@ -255,7 +255,7 @@ val bab232Stage7Part2Exercises = listOf(
         targetPinyin = "Chúshī tíqián zhǔnbèi hǎo le gèzhǒng tiáoliào",
         targetTranslation = "Koki menyiapkan berbagai bahan bumbu lebih awal.",
         sentenceWithBlank = "Koki menyiapkan berbagai bahan bumbu lebih awal. (arti 料 = ________)",
-        options = listOf("bahan", "bahan dan tekstur", "bahan mentah", "bahan baku"),
+        options = listOf("bahan", "bahan mentah", "bahan dan tekstur", "bahan baku"),
         correctAnswer = "bahan",
         audioToSpeak = "厨师提前准备好了各种调料。"
     ),
@@ -266,7 +266,7 @@ val bab232Stage7Part2Exercises = listOf(
         targetTranslation = "Koki menyiapkan berbagai bahan bumbu lebih awal.",
         targetHanzi = "厨师 提前 准备 好 了 各种 调料",
         targetPinyin = "Chúshī tíqián zhǔnbèi hǎo le gèzhǒng tiáoliào",
-        wordChips = listOf("厨师:Chúshī", "提前:tíqián", "准备:zhǔnbèi", "好:hǎo", "了:le", "各种:gèzhǒng", "调料:tiáoliào"),
+        wordChips = listOf("提前:tíqián", "调料:tiáoliào", "各种:gèzhǒng", "了:le", "准备:zhǔnbèi", "厨师:Chúshī", "好:hǎo"),
         correctAnswer = "厨师,提前,准备,好,了,各种,调料",
         illustrationRes = 0,
         audioToSpeak = "厨师提前准备好了各种调料。"
@@ -278,7 +278,7 @@ val bab232Stage7Part2Exercises = listOf(
         targetTranslation = "Saya sudah memperkirakan sejak awal bahwa kamu akan menyetujui rencana ini.",
         targetHanzi = "我 早就 料到 你 会 同意 这个 计划",
         targetPinyin = "Wǒ zǎojiù liàodào nǐ huì tóngyì zhège jìhuà",
-        wordChips = listOf("我:Wǒ", "早就:zǎojiù", "料到:liàodào", "你:nǐ", "会:huì", "同意:tóngyì", "这个:zhège", "计划:jìhuà"),
+        wordChips = listOf("这个:zhège", "你:nǐ", "会:huì", "我:Wǒ", "计划:jìhuà", "料到:liàodào", "早就:zǎojiù", "同意:tóngyì"),
         correctAnswer = "我,早就,料到,你,会,同意,这个,计划",
         audioToSpeak = "我早就料到你会同意这个计划。"
     )

@@ -117,7 +117,7 @@ val bab264Stage4Part1Exercises = listOf(
         targetPinyin = "Suīrán gèshěng fāngyán bùtóng dàn dàjiādōu shuō Pǔtōnghuà",
         targetTranslation = "Meski dialek tiap provinsi berbeda, semua berbicara bahasa Mandarin baku.",
         sentenceWithBlank = "Meski dialek tiap provinsi berbeda, semua berbicara bahasa Mandarin baku. (arti 方言 = ________)",
-        options = listOf("bahasa daerah", "jiwa", "keyakinan teguh", "ajaib"),
+        options = listOf("keyakinan teguh", "jiwa", "bahasa daerah", "ajaib"),
         correctAnswer = "bahasa daerah",
         audioToSpeak = "虽然各省方言不同但大家都说普通话。"
     ),
@@ -128,7 +128,7 @@ val bab264Stage4Part1Exercises = listOf(
         targetTranslation = "Meski dialek tiap provinsi berbeda, semua berbicara bahasa Mandarin baku.",
         targetHanzi = "虽然 各省 方言 不同 但 大家都 说 普通话",
         targetPinyin = "Suīrán gèshěng fāngyán bùtóng dàn dàjiādōu shuō Pǔtōnghuà",
-        wordChips = listOf("虽然:Suīrán", "各省:gèshěng", "方言:fāngyán", "不同:bùtóng", "但:dàn", "大家都:dàjiādōu", "说:shuō", "普通话:Pǔtōnghuà"),
+        wordChips = listOf("方言:fāngyán", "不同:bùtóng", "大家都:dàjiādōu", "各省:gèshěng", "普通话:Pǔtōnghuà", "虽然:Suīrán", "说:shuō", "但:dàn"),
         correctAnswer = "虽然,各省,方言,不同,但,大家都,说,普通话",
         illustrationRes = 0,
         audioToSpeak = "虽然各省方言不同但大家都说普通话。"
@@ -140,7 +140,7 @@ val bab264Stage4Part1Exercises = listOf(
         targetTranslation = "Saya sangat suka mencicipi jajanan khas dari berbagai daerah.",
         targetHanzi = "我很 喜欢 品尝 不同 地方 的 特色 小吃",
         targetPinyin = "Wǒhěn xǐhuan pǐncháng bùtóng dìfāng de tèsè xiǎochī",
-        wordChips = listOf("我很:Wǒhěn", "喜欢:xǐhuan", "品尝:pǐncháng", "不同:bùtóng", "地方:dìfāng", "的:de", "特色:tèsè", "小吃:xiǎochī"),
+        wordChips = listOf("特色:tèsè", "小吃:xiǎochī", "品尝:pǐncháng", "我很:Wǒhěn", "喜欢:xǐhuan", "的:de", "不同:bùtóng", "地方:dìfāng"),
         correctAnswer = "我很,喜欢,品尝,不同,地方,的,特色,小吃",
         audioToSpeak = "我很喜欢品尝不同地方的特色小吃。"
     )
@@ -255,7 +255,7 @@ val bab264Stage4Part2Exercises = listOf(
         targetPinyin = "Zhǔchírén náqǐ huàtǒng xuānbù wǎnhuì zhèngshì kāishǐ",
         targetTranslation = "Pembawa acara mengangkat mikrofon dan mengumumkan acara resmi dimulai.",
         sentenceWithBlank = "Pembawa acara mengangkat mikrofon dan mengumumkan acara resmi dimulai. (arti 地方 = ________)",
-        options = listOf("daerah", "jiwa", "keyakinan teguh", "ajaib"),
+        options = listOf("ajaib", "daerah", "jiwa", "keyakinan teguh"),
         correctAnswer = "daerah",
         audioToSpeak = "主持人拿起话筒宣布晚会正式开始。"
     ),
@@ -266,7 +266,7 @@ val bab264Stage4Part2Exercises = listOf(
         targetTranslation = "Pembawa acara mengangkat mikrofon dan mengumumkan acara resmi dimulai.",
         targetHanzi = "主持人 拿起 话筒 宣布 晚会 正式 开始",
         targetPinyin = "Zhǔchírén náqǐ huàtǒng xuānbù wǎnhuì zhèngshì kāishǐ",
-        wordChips = listOf("主持人:Zhǔchírén", "拿起:náqǐ", "话筒:huàtǒng", "宣布:xuānbù", "晚会:wǎnhuì", "正式:zhèngshì", "开始:kāishǐ"),
+        wordChips = listOf("拿起:náqǐ", "主持人:Zhǔchírén", "晚会:wǎnhuì", "宣布:xuānbù", "正式:zhèngshì", "话筒:huàtǒng", "开始:kāishǐ"),
         correctAnswer = "主持人,拿起,话筒,宣布,晚会,正式,开始",
         illustrationRes = 0,
         audioToSpeak = "主持人拿起话筒宣布晚会正式开始。"
@@ -278,7 +278,7 @@ val bab264Stage4Part2Exercises = listOf(
         targetTranslation = "Silakan coba mikrofon ini untuk mengecek apakah suaranya cukup keras.",
         targetHanzi = "请 试一下 这个 话筒 看看 声音 够不够 大",
         targetPinyin = "Qǐng shìyíxià zhège huàtǒng kànkan shēngyīn gòubúgòu dà",
-        wordChips = listOf("请:Qǐng", "试一下:shìyíxià", "这个:zhège", "话筒:huàtǒng", "看看:kànkan", "声音:shēngyīn", "够不够:gòubúgòu", "大:dà"),
+        wordChips = listOf("大:dà", "声音:shēngyīn", "请:Qǐng", "这个:zhège", "够不够:gòubúgòu", "看看:kànkan", "话筒:huàtǒng", "试一下:shìyíxià"),
         correctAnswer = "请,试一下,这个,话筒,看看,声音,够不够,大",
         audioToSpeak = "请试一下这个话筒看看声音够不够大。"
     )

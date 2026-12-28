@@ -117,7 +117,7 @@ val bab255Stage1Part1Exercises = listOf(
         targetPinyin = "Dàxué bìyè hòu tā cóngshì xīnméitǐ nèiróng yùnyíng",
         targetTranslation = "Setelah lulus kuliah, dia bekerja di bidang konten media baru.",
         sentenceWithBlank = "Setelah lulus kuliah, dia bekerja di bidang konten media baru. (arti 新媒体 = ________)",
-        options = listOf("media baru", "multimedia", "penyiar", "koran dan majalah"),
+        options = listOf("media baru", "penyiar", "multimedia", "koran dan majalah"),
         correctAnswer = "media baru",
         audioToSpeak = "大学毕业后她从事新媒体内容运营。"
     ),
@@ -128,7 +128,7 @@ val bab255Stage1Part1Exercises = listOf(
         targetTranslation = "Setelah lulus kuliah, dia bekerja di bidang konten media baru.",
         targetHanzi = "大学 毕业 后 她 从事 新媒体 内容 运营",
         targetPinyin = "Dàxué bìyè hòu tā cóngshì xīnméitǐ nèiróng yùnyíng",
-        wordChips = listOf("大学:Dàxué", "毕业:bìyè", "后:hòu", "她:tā", "从事:cóngshì", "新媒体:xīnméitǐ", "内容:nèiróng", "运营:yùnyíng"),
+        wordChips = listOf("大学:Dàxué", "运营:yùnyíng", "内容:nèiróng", "她:tā", "从事:cóngshì", "新媒体:xīnméitǐ", "后:hòu", "毕业:bìyè"),
         correctAnswer = "大学,毕业,后,她,从事,新媒体,内容,运营",
         illustrationRes = 0,
         audioToSpeak = "大学毕业后她从事新媒体内容运营。"
@@ -140,7 +140,7 @@ val bab255Stage1Part1Exercises = listOf(
         targetTranslation = "Sekarang ruang kelas sudah dilengkapi perangkat multimedia canggih.",
         targetHanzi = "现在 教室 里 都 装有 先进的 多媒体 设备",
         targetPinyin = "Xiànzài jiàoshì lǐ dōu zhuāngyǒu xiānjìnde duōméitǐ shèbèi",
-        wordChips = listOf("现在:Xiànzài", "教室:jiàoshì", "里:lǐ", "都:dōu", "装有:zhuāngyǒu", "先进的:xiānjìnde", "多媒体:duōméitǐ", "设备:shèbèi"),
+        wordChips = listOf("里:lǐ", "先进的:xiānjìnde", "装有:zhuāngyǒu", "现在:Xiànzài", "都:dōu", "教室:jiàoshì", "多媒体:duōméitǐ", "设备:shèbèi"),
         correctAnswer = "现在,教室,里,都,装有,先进的,多媒体,设备",
         audioToSpeak = "现在教室里都装有先进的多媒体设备。"
     )
@@ -255,7 +255,7 @@ val bab255Stage1Part2Exercises = listOf(
         targetPinyin = "Zhèwèi lǚyóu zhǔbō měitiān zhíbō jièshào dāngdì měishí",
         targetTranslation = "Host live wisata ini setiap hari siaran memperkenalkan kuliner lokal.",
         sentenceWithBlank = "Host live wisata ini setiap hari siaran memperkenalkan kuliner lokal. (arti 多媒体 = ________)",
-        options = listOf("multimedia", "media baru", "penyiar", "koran dan majalah"),
+        options = listOf("media baru", "penyiar", "multimedia", "koran dan majalah"),
         correctAnswer = "multimedia",
         audioToSpeak = "这位旅游主播每天直播介绍当地美食。"
     ),
@@ -266,7 +266,7 @@ val bab255Stage1Part2Exercises = listOf(
         targetTranslation = "Host live wisata ini setiap hari siaran memperkenalkan kuliner lokal.",
         targetHanzi = "这位 旅游 主播 每天 直播 介绍 当地 美食",
         targetPinyin = "Zhèwèi lǚyóu zhǔbō měitiān zhíbō jièshào dāngdì měishí",
-        wordChips = listOf("这位:Zhèwèi", "旅游:lǚyóu", "主播:zhǔbō", "每天:měitiān", "直播:zhíbō", "介绍:jièshào", "当地:dāngdì", "美食:měishí"),
+        wordChips = listOf("当地:dāngdì", "每天:měitiān", "直播:zhíbō", "这位:Zhèwèi", "介绍:jièshào", "美食:měishí", "旅游:lǚyóu", "主播:zhǔbō"),
         correctAnswer = "这位,旅游,主播,每天,直播,介绍,当地,美食",
         illustrationRes = 0,
         audioToSpeak = "这位旅游主播每天直播介绍当地美食。"
@@ -278,7 +278,7 @@ val bab255Stage1Part2Exercises = listOf(
         targetTranslation = "Media baru membuat penyebaran informasi menjadi jauh lebih cepat.",
         targetHanzi = "新媒体 让 信息 传播 变得 更加 迅速",
         targetPinyin = "Xīnméitǐ ràng xìnxī chuánbō biànde gèngjiā xùnsù",
-        wordChips = listOf("新媒体:Xīnméitǐ", "让:ràng", "信息:xìnxī", "传播:chuánbō", "变得:biànde", "更加:gèngjiā", "迅速:xùnsù"),
+        wordChips = listOf("更加:gèngjiā", "信息:xìnxī", "新媒体:Xīnméitǐ", "变得:biànde", "迅速:xùnsù", "传播:chuánbō", "让:ràng"),
         correctAnswer = "新媒体,让,信息,传播,变得,更加,迅速",
         audioToSpeak = "新媒体让信息传播变得更加迅速。"
     )

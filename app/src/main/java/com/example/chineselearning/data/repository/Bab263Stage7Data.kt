@@ -117,7 +117,7 @@ val bab263Stage7Part1Exercises = listOf(
         targetPinyin = "Měitiān qīngchén gōngyuán lǐyǒu lǎorén liànxí tàijí jiàn",
         targetTranslation = "Setiap pagi di taman ada lansia yang berlatih pedang tai chi.",
         sentenceWithBlank = "Setiap pagi di taman ada lansia yang berlatih pedang tai chi. (arti 剑 = ________)",
-        options = listOf("pedang", "klasik", "istana", "warisan budaya"),
+        options = listOf("pedang", "istana", "warisan budaya", "klasik"),
         correctAnswer = "pedang",
         audioToSpeak = "每天清晨公园里有老人练习太极剑。"
     ),
@@ -128,7 +128,7 @@ val bab263Stage7Part1Exercises = listOf(
         targetTranslation = "Setiap pagi di taman ada lansia yang berlatih pedang tai chi.",
         targetHanzi = "每天 清晨 公园 里有 老人 练习 太极 剑",
         targetPinyin = "Měitiān qīngchén gōngyuán lǐyǒu lǎorén liànxí tàijí jiàn",
-        wordChips = listOf("每天:Měitiān", "清晨:qīngchén", "公园:gōngyuán", "里有:lǐyǒu", "老人:lǎorén", "练习:liànxí", "太极:tàijí", "剑:jiàn"),
+        wordChips = listOf("太极:tàijí", "剑:jiàn", "里有:lǐyǒu", "老人:lǎorén", "公园:gōngyuán", "练习:liànxí", "清晨:qīngchén", "每天:Měitiān"),
         correctAnswer = "每天,清晨,公园,里有,老人,练习,太极,剑",
         illustrationRes = 0,
         audioToSpeak = "每天清晨公园里有老人练习太极剑。"
@@ -140,7 +140,7 @@ val bab263Stage7Part1Exercises = listOf(
         targetTranslation = "Hujan yang turun tepat waktu ini membuat tanaman ladang tumbuh subur.",
         targetHanzi = "这场 及时雨 让 田里 的 庄稼 长势 更好",
         targetPinyin = "Zhèchǎng jíshíyǔ ràng tiánlǐ de zhuāngjia zhǎngshì gènghǎo",
-        wordChips = listOf("这场:Zhèchǎng", "及时雨:jíshíyǔ", "让:ràng", "田里:tiánlǐ", "的:de", "庄稼:zhuāngjia", "长势:zhǎngshì", "更好:gènghǎo"),
+        wordChips = listOf("长势:zhǎngshì", "田里:tiánlǐ", "这场:Zhèchǎng", "的:de", "及时雨:jíshíyǔ", "让:ràng", "庄稼:zhuāngjia", "更好:gènghǎo"),
         correctAnswer = "这场,及时雨,让,田里,的,庄稼,长势,更好",
         audioToSpeak = "这场及时雨让田里的庄稼长势更好。"
     )
@@ -255,7 +255,7 @@ val bab263Stage7Part2Exercises = listOf(
         targetPinyin = "Qiūtiān dàole nóngtián lǐ de zhuāngjia yínglái dàfēngshōu",
         targetTranslation = "Musim gugur tiba, tanaman di ladang menyambut panen raya.",
         sentenceWithBlank = "Musim gugur tiba, tanaman di ladang menyambut panen raya. (arti 剑 = ________)",
-        options = listOf("pedang", "klasik", "istana", "warisan budaya"),
+        options = listOf("warisan budaya", "pedang", "klasik", "istana"),
         correctAnswer = "pedang",
         audioToSpeak = "秋天到了农田里的庄稼迎来大丰收。"
     ),
@@ -266,7 +266,7 @@ val bab263Stage7Part2Exercises = listOf(
         targetTranslation = "Musim gugur tiba, tanaman di ladang menyambut panen raya.",
         targetHanzi = "秋天 到了 农田 里 的 庄稼 迎来 大丰收",
         targetPinyin = "Qiūtiān dàole nóngtián lǐ de zhuāngjia yínglái dàfēngshōu",
-        wordChips = listOf("秋天:Qiūtiān", "到了:dàole", "农田:nóngtián", "里:lǐ", "的:de", "庄稼:zhuāngjia", "迎来:yínglái", "大丰收:dàfēngshōu"),
+        wordChips = listOf("迎来:yínglái", "秋天:Qiūtiān", "大丰收:dàfēngshōu", "庄稼:zhuāngjia", "农田:nóngtián", "里:lǐ", "到了:dàole", "的:de"),
         correctAnswer = "秋天,到了,农田,里,的,庄稼,迎来,大丰收",
         illustrationRes = 0,
         audioToSpeak = "秋天到了农田里的庄稼迎来大丰收。"
@@ -278,7 +278,7 @@ val bab263Stage7Part2Exercises = listOf(
         targetTranslation = "Pedang perunggu kuno ini masih terawat dengan sangat baik.",
         targetHanzi = "这把 古代 青铜 宝剑 保存 得 非常 完好",
         targetPinyin = "Zhèbǎ gǔdài qīngtóng bǎojiàn bǎocún de fēicháng wánhǎo",
-        wordChips = listOf("这把:Zhèbǎ", "古代:gǔdài", "青铜:qīngtóng", "宝剑:bǎojiàn", "保存:bǎocún", "得:de", "非常:fēicháng", "完好:wánhǎo"),
+        wordChips = listOf("完好:wánhǎo", "这把:Zhèbǎ", "古代:gǔdài", "青铜:qīngtóng", "非常:fēicháng", "宝剑:bǎojiàn", "保存:bǎocún", "得:de"),
         correctAnswer = "这把,古代,青铜,宝剑,保存,得,非常,完好",
         audioToSpeak = "这把古代青铜宝剑保存得非常完好。"
     )

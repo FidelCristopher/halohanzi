@@ -117,7 +117,7 @@ val bab264Stage2Part1Exercises = listOf(
         targetPinyin = "Xiàxuě hòude xiǎozhèn měide xiàng tónghuà shìjiè yíyàng",
         targetTranslation = "Setelah turun salju, kota kecil itu indah seperti dunia dongeng.",
         sentenceWithBlank = "Setelah turun salju, kota kecil itu indah seperti dunia dongeng. (arti 童话 = ________)",
-        options = listOf("cerita dongeng", "jiwa", "keyakinan teguh", "ajaib"),
+        options = listOf("cerita dongeng", "keyakinan teguh", "ajaib", "jiwa"),
         correctAnswer = "cerita dongeng",
         audioToSpeak = "下雪后的小镇美得像童话世界一样。"
     ),
@@ -128,7 +128,7 @@ val bab264Stage2Part1Exercises = listOf(
         targetTranslation = "Setelah turun salju, kota kecil itu indah seperti dunia dongeng.",
         targetHanzi = "下雪 后的 小镇 美得 像 童话 世界 一样",
         targetPinyin = "Xiàxuě hòude xiǎozhèn měide xiàng tónghuà shìjiè yíyàng",
-        wordChips = listOf("下雪:Xiàxuě", "后的:hòude", "小镇:xiǎozhèn", "美得:měide", "像:xiàng", "童话:tónghuà", "世界:shìjiè", "一样:yíyàng"),
+        wordChips = listOf("小镇:xiǎozhèn", "后的:hòude", "世界:shìjiè", "像:xiàng", "童话:tónghuà", "一样:yíyàng", "下雪:Xiàxuě", "美得:měide"),
         correctAnswer = "下雪,后的,小镇,美得,像,童话,世界,一样",
         illustrationRes = 0,
         audioToSpeak = "下雪后的小镇美得像童话世界一样。"
@@ -140,7 +140,7 @@ val bab264Stage2Part1Exercises = listOf(
         targetTranslation = "Menurut cerita turun-temurun, pohon kuno ini ditanam warga setempat.",
         targetHanzi = "相传 这棵 千年 古树 是 当地 居民 种下的",
         targetPinyin = "Xiāngchuán zhèkē qiānnián gǔshù shì dāngdì jūmín zhòngxiàde",
-        wordChips = listOf("相传:Xiāngchuán", "这棵:zhèkē", "千年:qiānnián", "古树:gǔshù", "是:shì", "当地:dāngdì", "居民:jūmín", "种下的:zhòngxiàde"),
+        wordChips = listOf("当地:dāngdì", "种下的:zhòngxiàde", "这棵:zhèkē", "古树:gǔshù", "相传:Xiāngchuán", "居民:jūmín", "是:shì", "千年:qiānnián"),
         correctAnswer = "相传,这棵,千年,古树,是,当地,居民,种下的",
         audioToSpeak = "相传这棵千年古树是当地居民种下的。"
     )
@@ -255,7 +255,7 @@ val bab264Stage2Part2Exercises = listOf(
         targetPinyin = "Zhōngguó gǔdài shén huà gùshi chōngmǎnle fēngfù xiǎngxiànglì",
         targetTranslation = "Kisah mitologi kuno Tiongkok penuh dengan imajinasi yang kaya.",
         sentenceWithBlank = "Kisah mitologi kuno Tiongkok penuh dengan imajinasi yang kaya. (arti 相传 = ________)",
-        options = listOf("menurut legenda turun-temurun", "jiwa", "keyakinan teguh", "ajaib"),
+        options = listOf("ajaib", "jiwa", "keyakinan teguh", "menurut legenda turun-temurun"),
         correctAnswer = "menurut legenda turun-temurun",
         audioToSpeak = "中国古代神话故事充满了丰富想象力。"
     ),
@@ -266,7 +266,7 @@ val bab264Stage2Part2Exercises = listOf(
         targetTranslation = "Kisah mitologi kuno Tiongkok penuh dengan imajinasi yang kaya.",
         targetHanzi = "中国 古代 神 话 故事 充满了 丰富 想象力",
         targetPinyin = "Zhōngguó gǔdài shén huà gùshi chōngmǎnle fēngfù xiǎngxiànglì",
-        wordChips = listOf("中国:Zhōngguó", "古代:gǔdài", "神:shén", "话:huà", "故事:gùshi", "充满了:chōngmǎnle", "丰富:fēngfù", "想象力:xiǎngxiànglì"),
+        wordChips = listOf("充满了:chōngmǎnle", "古代:gǔdài", "想象力:xiǎngxiànglì", "神:shén", "话:huà", "丰富:fēngfù", "中国:Zhōngguó", "故事:gùshi"),
         correctAnswer = "中国,古代,神,话,故事,充满了,丰富,想象力",
         illustrationRes = 0,
         audioToSpeak = "中国古代神话故事充满了丰富想象力。"
@@ -278,7 +278,7 @@ val bab264Stage2Part2Exercises = listOf(
         targetTranslation = "Ayah setiap malam membacakan cerita dongeng untuk anak.",
         targetHanzi = "爸爸 每天 晚上 都给 孩子 讲 童话 故事",
         targetPinyin = "Bàba měitiān wǎnshang dōugěi háizi jiǎng tónghuà gùshi",
-        wordChips = listOf("爸爸:Bàba", "每天:měitiān", "晚上:wǎnshang", "都给:dōugěi", "孩子:háizi", "讲:jiǎng", "童话:tónghuà", "故事:gùshi"),
+        wordChips = listOf("孩子:háizi", "童话:tónghuà", "每天:měitiān", "晚上:wǎnshang", "故事:gùshi", "都给:dōugěi", "讲:jiǎng", "爸爸:Bàba"),
         correctAnswer = "爸爸,每天,晚上,都给,孩子,讲,童话,故事",
         audioToSpeak = "爸爸每天晚上都给孩子讲童话故事。"
     )

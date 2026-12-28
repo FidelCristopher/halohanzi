@@ -117,7 +117,7 @@ val bab248Stage2Part1Exercises = listOf(
         targetPinyin = "Gèdì guānyuán láidào zhèlǐ jiāoliú chéngshì jiànshè jīngyàn",
         targetTranslation = "Pejabat dari berbagai daerah datang berbagi pengalaman pembangunan kota.",
         sentenceWithBlank = "Pejabat dari berbagai daerah datang berbagi pengalaman pembangunan kota. (arti 官 = ________)",
-        options = listOf("pejabat", "kebijakan", "resmi (pemerintah", "mekanisme"),
+        options = listOf("pejabat", "kebijakan", "mekanisme", "resmi (pemerintah"),
         correctAnswer = "pejabat",
         audioToSpeak = "各地官员来到这里交流城市建设经验。"
     ),
@@ -128,7 +128,7 @@ val bab248Stage2Part1Exercises = listOf(
         targetTranslation = "Pejabat dari berbagai daerah datang berbagi pengalaman pembangunan kota.",
         targetHanzi = "各地 官员 来到 这里 交流 城市 建设 经验",
         targetPinyin = "Gèdì guānyuán láidào zhèlǐ jiāoliú chéngshì jiànshè jīngyàn",
-        wordChips = listOf("各地:Gèdì", "官员:guānyuán", "来到:láidào", "这里:zhèlǐ", "交流:jiāoliú", "城市:chéngshì", "建设:jiànshè", "经验:jīngyàn"),
+        wordChips = listOf("城市:chéngshì", "经验:jīngyàn", "交流:jiāoliú", "建设:jiànshè", "这里:zhèlǐ", "各地:Gèdì", "来到:láidào", "官员:guānyuán"),
         correctAnswer = "各地,官员,来到,这里,交流,城市,建设,经验",
         illustrationRes = 0,
         audioToSpeak = "各地官员来到这里交流城市建设经验。"
@@ -140,7 +140,7 @@ val bab248Stage2Part1Exercises = listOf(
         targetTranslation = "Markas besar Perserikatan Bangsa-Bangsa terletak di kota New York.",
         targetHanzi = "联合国 总部 位于 美国 纽约市",
         targetPinyin = "Liánhéguó zǒngbù wèiyú Měiguó Niǔyuēshì",
-        wordChips = listOf("联合国:Liánhéguó", "总部:zǒngbù", "位于:wèiyú", "美国:Měiguó", "纽约市:Niǔyuēshì"),
+        wordChips = listOf("联合国:Liánhéguó", "纽约市:Niǔyuēshì", "位于:wèiyú", "总部:zǒngbù", "美国:Měiguó"),
         correctAnswer = "联合国,总部,位于,美国,纽约市",
         audioToSpeak = "联合国总部位于美国纽约市。"
     )
@@ -255,7 +255,7 @@ val bab248Stage2Part2Exercises = listOf(
         targetPinyin = "Tādānrèn lezhècì gōngyì huódòng de xíngxiàng tuīguǎng guān",
         targetTranslation = "Dia menjabat sebagai duta promosi acara sosial kali ini.",
         sentenceWithBlank = "Dia menjabat sebagai duta promosi acara sosial kali ini. (arti 官员 = ________)",
-        options = listOf("pejabat pemerintah", "kebijakan", "resmi (pemerintah", "mekanisme"),
+        options = listOf("pejabat pemerintah", "resmi (pemerintah", "kebijakan", "mekanisme"),
         correctAnswer = "pejabat pemerintah",
         audioToSpeak = "他担任了这次公益活动的形象推广官。"
     ),
@@ -266,7 +266,7 @@ val bab248Stage2Part2Exercises = listOf(
         targetTranslation = "Dia menjabat sebagai duta promosi acara sosial kali ini.",
         targetHanzi = "他担任 了这次 公益 活动 的 形象 推广 官",
         targetPinyin = "Tādānrèn lezhècì gōngyì huódòng de xíngxiàng tuīguǎng guān",
-        wordChips = listOf("他担任:Tādānrèn", "了这次:lezhècì", "公益:gōngyì", "活动:huódòng", "的:de", "形象:xíngxiàng", "推广:tuīguǎng", "官:guān"),
+        wordChips = listOf("了这次:lezhècì", "的:de", "形象:xíngxiàng", "公益:gōngyì", "活动:huódòng", "他担任:Tādānrèn", "官:guān", "推广:tuīguǎng"),
         correctAnswer = "他担任,了这次,公益,活动,的,形象,推广,官",
         illustrationRes = 0,
         audioToSpeak = "他担任了这次公益活动的形象推广官。"
@@ -278,7 +278,7 @@ val bab248Stage2Part2Exercises = listOf(
         targetTranslation = "Bahasa Mandarin adalah salah satu dari enam bahasa resmi PBB.",
         targetHanzi = "中文 是 联合国 的 六种 官方 语言 之一",
         targetPinyin = "Zhōngwén shì Liánhéguó de liùzhǒng guānfāng yǔyán zhīyī",
-        wordChips = listOf("中文:Zhōngwén", "是:shì", "联合国:Liánhéguó", "的:de", "六种:liùzhǒng", "官方:guānfāng", "语言:yǔyán", "之一:zhīyī"),
+        wordChips = listOf("联合国:Liánhéguó", "是:shì", "的:de", "六种:liùzhǒng", "语言:yǔyán", "之一:zhīyī", "中文:Zhōngwén", "官方:guānfāng"),
         correctAnswer = "中文,是,联合国,的,六种,官方,语言,之一",
         audioToSpeak = "中文是联合国的六种官方语言之一。"
     )

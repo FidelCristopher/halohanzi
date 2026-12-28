@@ -117,7 +117,7 @@ val bab232Stage3Part1Exercises = listOf(
         targetPinyin = "Zhè zhǒng xīn cáiliào shì réngōng héchéng de",
         targetTranslation = "Bahan baru ini dibuat secara sintesis buatan.",
         sentenceWithBlank = "Bahan baru ini dibuat secara sintesis buatan. (arti 合成 = ________)",
-        options = listOf("menyusun", "bahan dan tekstur", "bahan mentah", "bahan baku"),
+        options = listOf("bahan dan tekstur", "bahan mentah", "bahan baku", "menyusun"),
         correctAnswer = "menyusun",
         audioToSpeak = "这种新材料是人工合成的。"
     ),
@@ -128,7 +128,7 @@ val bab232Stage3Part1Exercises = listOf(
         targetTranslation = "Bahan baru ini dibuat secara sintesis buatan.",
         targetHanzi = "这 种 新 材料 是 人工 合成 的",
         targetPinyin = "Zhè zhǒng xīn cáiliào shì réngōng héchéng de",
-        wordChips = listOf("这:Zhè", "种:zhǒng", "新:xīn", "材料:cáiliào", "是:shì", "人工:réngōng", "合成:héchéng", "的:de"),
+        wordChips = listOf("种:zhǒng", "这:Zhè", "是:shì", "材料:cáiliào", "人工:réngōng", "新:xīn", "合成:héchéng", "的:de"),
         correctAnswer = "这,种,新,材料,是,人工,合成,的",
         illustrationRes = 0,
         audioToSpeak = "这种新材料是人工合成的。"
@@ -140,7 +140,7 @@ val bab232Stage3Part1Exercises = listOf(
         targetTranslation = "Perangkat lunak dapat menghasilkan laporan rinci secara otomatis.",
         targetHanzi = "软件 可以 自动 生成 详细 的 报告",
         targetPinyin = "Ruǎnjiàn kěyǐ zìdòng shēngchéng xiángxì de bàogào",
-        wordChips = listOf("软件:Ruǎnjiàn", "可以:kěyǐ", "自动:zìdòng", "生成:shēngchéng", "详细:xiángxì", "的:de", "报告:bàogào"),
+        wordChips = listOf("可以:kěyǐ", "详细:xiángxì", "软件:Ruǎnjiàn", "生成:shēngchéng", "自动:zìdòng", "的:de", "报告:bàogào"),
         correctAnswer = "软件,可以,自动,生成,详细,的,报告",
         audioToSpeak = "软件可以自动生成详细的报告。"
     )
@@ -255,7 +255,7 @@ val bab232Stage3Part2Exercises = listOf(
         targetPinyin = "Qǐng búyào zài yǐnliào lǐ tiānjiā tàiduō táng",
         targetTranslation = "Tolong jangan menambahkan terlalu banyak gula ke dalam minuman.",
         sentenceWithBlank = "Tolong jangan menambahkan terlalu banyak gula ke dalam minuman. (arti 生成 = ________)",
-        options = listOf("menghasilkan", "bahan dan tekstur", "bahan mentah", "bahan baku"),
+        options = listOf("menghasilkan", "bahan dan tekstur", "bahan baku", "bahan mentah"),
         correctAnswer = "menghasilkan",
         audioToSpeak = "请不要在饮料里添加太多糖。"
     ),
@@ -266,7 +266,7 @@ val bab232Stage3Part2Exercises = listOf(
         targetTranslation = "Tolong jangan menambahkan terlalu banyak gula ke dalam minuman.",
         targetHanzi = "请 不要 在 饮料 里 添加 太多 糖",
         targetPinyin = "Qǐng búyào zài yǐnliào lǐ tiānjiā tàiduō táng",
-        wordChips = listOf("请:Qǐng", "不要:búyào", "在:zài", "饮料:yǐnliào", "里:lǐ", "添加:tiānjiā", "太多:tàiduō", "糖:táng"),
+        wordChips = listOf("糖:táng", "在:zài", "不要:búyào", "里:lǐ", "请:Qǐng", "添加:tiānjiā", "饮料:yǐnliào", "太多:tàiduō"),
         correctAnswer = "请,不要,在,饮料,里,添加,太多,糖",
         illustrationRes = 0,
         audioToSpeak = "请不要在饮料里添加太多糖。"
@@ -278,7 +278,7 @@ val bab232Stage3Part2Exercises = listOf(
         targetTranslation = "Sistem menghasilkan pesanan hanya dalam beberapa detik.",
         targetHanzi = "系统 几 秒钟 就 生成 了 订单",
         targetPinyin = "Xìtǒng jǐ miǎozhōng jiù shēngchéng le dìngdān",
-        wordChips = listOf("系统:Xìtǒng", "几:jǐ", "秒钟:miǎozhōng", "就:jiù", "生成:shēngchéng", "了:le", "订单:dìngdān"),
+        wordChips = listOf("订单:dìngdān", "生成:shēngchéng", "就:jiù", "几:jǐ", "秒钟:miǎozhōng", "了:le", "系统:Xìtǒng"),
         correctAnswer = "系统,几,秒钟,就,生成,了,订单",
         audioToSpeak = "系统几秒钟就生成了订单。"
     )

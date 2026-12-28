@@ -117,7 +117,7 @@ val bab244Stage3Part1Exercises = listOf(
         targetPinyin = "Tiānsè yǐjīng wǎnle bié màoxiǎn zǒu shānlù le",
         targetTranslation = "Hari sudah gelap, jangan mengambil risiko melewati jalan gunung.",
         sentenceWithBlank = "Hari sudah gelap, jangan mengambil risiko melewati jalan gunung. (arti 冒险 = ________)",
-        options = listOf("mengambil risiko", "pabrikan", "mendirikan usaha", "memperluas"),
+        options = listOf("mengambil risiko", "memperluas", "mendirikan usaha", "pabrikan"),
         correctAnswer = "mengambil risiko",
         audioToSpeak = "天色已经晚了别冒险走山路了。"
     ),
@@ -128,7 +128,7 @@ val bab244Stage3Part1Exercises = listOf(
         targetTranslation = "Hari sudah gelap, jangan mengambil risiko melewati jalan gunung.",
         targetHanzi = "天色 已经 晚了 别 冒险 走 山路 了",
         targetPinyin = "Tiānsè yǐjīng wǎnle bié màoxiǎn zǒu shānlù le",
-        wordChips = listOf("天色:Tiānsè", "已经:yǐjīng", "晚了:wǎnle", "别:bié", "冒险:màoxiǎn", "走:zǒu", "山路:shānlù", "了:le"),
+        wordChips = listOf("山路:shānlù", "晚了:wǎnle", "别:bié", "走:zǒu", "天色:Tiānsè", "冒险:màoxiǎn", "了:le", "已经:yǐjīng"),
         correctAnswer = "天色,已经,晚了,别,冒险,走,山路,了",
         illustrationRes = 0,
         audioToSpeak = "天色已经晚了别冒险走山路了。"
@@ -140,7 +140,7 @@ val bab244Stage3Part1Exercises = listOf(
         targetTranslation = "Kurir menerjang hujan deras untuk mengantar paket tepat waktu.",
         targetHanzi = "快递员 冒 着 大雨 把 包裹 准时 送到",
         targetPinyin = "Kuàidìyuán mào zhe dàyǔ bǎ bāoguǒ zhǔnshí sòngdào",
-        wordChips = listOf("快递员:Kuàidìyuán", "冒:mào", "着:zhe", "大雨:dàyǔ", "把:bǎ", "包裹:bāoguǒ", "准时:zhǔnshí", "送到:sòngdào"),
+        wordChips = listOf("冒:mào", "送到:sòngdào", "快递员:Kuàidìyuán", "把:bǎ", "包裹:bāoguǒ", "准时:zhǔnshí", "着:zhe", "大雨:dàyǔ"),
         correctAnswer = "快递员,冒,着,大雨,把,包裹,准时,送到",
         audioToSpeak = "快递员冒着大雨把包裹准时送到。"
     )
@@ -255,7 +255,7 @@ val bab244Stage3Part2Exercises = listOf(
         targetPinyin = "Duōkuī nǐ tíxǐng wǒ chàdiǎn wàngle dài hùzhào",
         targetTranslation = "Untungnya kamu mengingatkan, saya hampir lupa membawa paspor.",
         sentenceWithBlank = "Untungnya kamu mengingatkan, saya hampir lupa membawa paspor. (arti 冒 = ________)",
-        options = listOf("menerjang", "pabrikan", "mendirikan usaha", "memperluas"),
+        options = listOf("menerjang", "memperluas", "pabrikan", "mendirikan usaha"),
         correctAnswer = "menerjang",
         audioToSpeak = "多亏你提醒我差点忘了带护照。"
     ),
@@ -266,7 +266,7 @@ val bab244Stage3Part2Exercises = listOf(
         targetTranslation = "Untungnya kamu mengingatkan, saya hampir lupa membawa paspor.",
         targetHanzi = "多亏 你 提醒 我 差点 忘了 带 护照",
         targetPinyin = "Duōkuī nǐ tíxǐng wǒ chàdiǎn wàngle dài hùzhào",
-        wordChips = listOf("多亏:Duōkuī", "你:nǐ", "提醒:tíxǐng", "我:wǒ", "差点:chàdiǎn", "忘了:wàngle", "带:dài", "护照:hùzhào"),
+        wordChips = listOf("提醒:tíxǐng", "多亏:Duōkuī", "你:nǐ", "带:dài", "差点:chàdiǎn", "护照:hùzhào", "忘了:wàngle", "我:wǒ"),
         correctAnswer = "多亏,你,提醒,我,差点,忘了,带,护照",
         illustrationRes = 0,
         audioToSpeak = "多亏你提醒我差点忘了带护照。"
@@ -278,7 +278,7 @@ val bab244Stage3Part2Exercises = listOf(
         targetTranslation = "Bakpao yang baru diangkat dari kukusan sedang mengepulkan uap panas.",
         targetHanzi = "刚 出锅 的 包子 正在 冒 着 热气",
         targetPinyin = "Gāng chūguō de bāozi zhèngzài mào zhe rèqì",
-        wordChips = listOf("刚:Gāng", "出锅:chūguō", "的:de", "包子:bāozi", "正在:zhèngzài", "冒:mào", "着:zhe", "热气:rèqì"),
+        wordChips = listOf("着:zhe", "出锅:chūguō", "刚:Gāng", "冒:mào", "包子:bāozi", "正在:zhèngzài", "热气:rèqì", "的:de"),
         correctAnswer = "刚,出锅,的,包子,正在,冒,着,热气",
         audioToSpeak = "刚出锅的包子正在冒着热气。"
     )

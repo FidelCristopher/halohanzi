@@ -117,7 +117,7 @@ val bab250Stage7Part1Exercises = listOf(
         targetPinyin = "Zhànzài shāndǐng fàngyǎn wàngqù yǎnqián shì guǎngkuòde cǎoyuán",
         targetTranslation = "Berdiri di puncak gunung memandang jauh, terbentang padang rumput luas.",
         sentenceWithBlank = "Berdiri di puncak gunung memandang jauh, terbentang padang rumput luas. (arti 广阔 = ________)",
-        options = listOf("luas membentang", "perdamaian", "harmonis", "lembut"),
+        options = listOf("harmonis", "lembut", "luas membentang", "perdamaian"),
         correctAnswer = "luas membentang",
         audioToSpeak = "站在山顶放眼望去眼前是广阔的草原。"
     ),
@@ -128,7 +128,7 @@ val bab250Stage7Part1Exercises = listOf(
         targetTranslation = "Berdiri di puncak gunung memandang jauh, terbentang padang rumput luas.",
         targetHanzi = "站在 山顶 放眼 望去 眼前 是 广阔的 草原",
         targetPinyin = "Zhànzài shāndǐng fàngyǎn wàngqù yǎnqián shì guǎngkuòde cǎoyuán",
-        wordChips = listOf("站在:Zhànzài", "山顶:shāndǐng", "放眼:fàngyǎn", "望去:wàngqù", "眼前:yǎnqián", "是:shì", "广阔的:guǎngkuòde", "草原:cǎoyuán"),
+        wordChips = listOf("望去:wàngqù", "放眼:fàngyǎn", "广阔的:guǎngkuòde", "站在:Zhànzài", "是:shì", "山顶:shāndǐng", "草原:cǎoyuán", "眼前:yǎnqián"),
         correctAnswer = "站在,山顶,放眼,望去,眼前,是,广阔的,草原",
         illustrationRes = 0,
         audioToSpeak = "站在山顶放眼望去眼前是广阔的草原。"
@@ -140,7 +140,7 @@ val bab250Stage7Part1Exercises = listOf(
         targetTranslation = "Pengetahuan adalah senjata terkuat kita untuk mengubah nasib.",
         targetHanzi = "知识 是 我们 改变 命运 最 有力的 武器",
         targetPinyin = "Zhīshi shì wǒmen gǎibiàn mìngyùn zuì yǒulìde wǔqì",
-        wordChips = listOf("知识:Zhīshi", "是:shì", "我们:wǒmen", "改变:gǎibiàn", "命运:mìngyùn", "最:zuì", "有力的:yǒulìde", "武器:wǔqì"),
+        wordChips = listOf("最:zuì", "武器:wǔqì", "有力的:yǒulìde", "知识:Zhīshi", "改变:gǎibiàn", "是:shì", "命运:mìngyùn", "我们:wǒmen"),
         correctAnswer = "知识,是,我们,改变,命运,最,有力的,武器",
         audioToSpeak = "知识是我们改变命运最有力的武器。"
     )
@@ -255,7 +255,7 @@ val bab250Stage7Part2Exercises = listOf(
         targetPinyin = "Réngōngzhìnéng lǐngyù yōngyǒu fēicháng guǎngkuò de fāzhǎn kōngjiān",
         targetTranslation = "Bidang kecerdasan buatan memiliki ruang pengembangan yang sangat luas.",
         sentenceWithBlank = "Bidang kecerdasan buatan memiliki ruang pengembangan yang sangat luas. (arti 广阔 = ________)",
-        options = listOf("luas membentang", "perdamaian", "harmonis", "lembut"),
+        options = listOf("lembut", "luas membentang", "harmonis", "perdamaian"),
         correctAnswer = "luas membentang",
         audioToSpeak = "人工智能领域拥有非常广阔的发展空间。"
     ),
@@ -266,7 +266,7 @@ val bab250Stage7Part2Exercises = listOf(
         targetTranslation = "Bidang kecerdasan buatan memiliki ruang pengembangan yang sangat luas.",
         targetHanzi = "人工智能 领域 拥有 非常 广阔 的 发展 空间",
         targetPinyin = "Réngōngzhìnéng lǐngyù yōngyǒu fēicháng guǎngkuò de fāzhǎn kōngjiān",
-        wordChips = listOf("人工智能:Réngōngzhìnéng", "领域:lǐngyù", "拥有:yōngyǒu", "非常:fēicháng", "广阔:guǎngkuò", "的:de", "发展:fāzhǎn", "空间:kōngjiān"),
+        wordChips = listOf("非常:fēicháng", "拥有:yōngyǒu", "人工智能:Réngōngzhìnéng", "的:de", "空间:kōngjiān", "发展:fāzhǎn", "领域:lǐngyù", "广阔:guǎngkuò"),
         correctAnswer = "人工智能,领域,拥有,非常,广阔,的,发展,空间",
         illustrationRes = 0,
         audioToSpeak = "人工智能领域拥有非常广阔的发展空间。"
@@ -278,7 +278,7 @@ val bab250Stage7Part2Exercises = listOf(
         targetTranslation = "Di museum dipamerkan banyak senjata perunggu zaman kuno.",
         targetHanzi = "博物馆 里 展出 了 许多 古代 青铜 武器",
         targetPinyin = "Bówùguǎn lǐ zhǎnchū le xǔduō gǔdài qīngtóng wǔqì",
-        wordChips = listOf("博物馆:Bówùguǎn", "里:lǐ", "展出:zhǎnchū", "了:le", "许多:xǔduō", "古代:gǔdài", "青铜:qīngtóng", "武器:wǔqì"),
+        wordChips = listOf("展出:zhǎnchū", "了:le", "许多:xǔduō", "武器:wǔqì", "里:lǐ", "古代:gǔdài", "博物馆:Bówùguǎn", "青铜:qīngtóng"),
         correctAnswer = "博物馆,里,展出,了,许多,古代,青铜,武器",
         audioToSpeak = "博物馆里展出了许多古代青铜武器。"
     )

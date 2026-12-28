@@ -117,7 +117,7 @@ val bab246Stage3Part1Exercises = listOf(
         targetPinyin = "Jiāyóuzhàn fùjìn yánjìn xīyān hé shǐyòng mínghuǒ",
         targetTranslation = "Di sekitar SPBU dilarang keras merokok dan menyalakan api.",
         sentenceWithBlank = "Di sekitar SPBU dilarang keras merokok dan menyalakan api. (arti 严 = ________)",
-        options = listOf("ketat", "resmi menurut hukum", "peraturan perundang-undangan", "standar"),
+        options = listOf("ketat", "standar", "peraturan perundang-undangan", "resmi menurut hukum"),
         correctAnswer = "ketat",
         audioToSpeak = "加油站附近严禁吸烟和使用明火。"
     ),
@@ -128,7 +128,7 @@ val bab246Stage3Part1Exercises = listOf(
         targetTranslation = "Di sekitar SPBU dilarang keras merokok dan menyalakan api.",
         targetHanzi = "加油站 附近 严禁 吸烟 和 使用 明火",
         targetPinyin = "Jiāyóuzhàn fùjìn yánjìn xīyān hé shǐyòng mínghuǒ",
-        wordChips = listOf("加油站:Jiāyóuzhàn", "附近:fùjìn", "严禁:yánjìn", "吸烟:xīyān", "和:hé", "使用:shǐyòng", "明火:mínghuǒ"),
+        wordChips = listOf("使用:shǐyòng", "明火:mínghuǒ", "附近:fùjìn", "严禁:yánjìn", "加油站:Jiāyóuzhàn", "和:hé", "吸烟:xīyān"),
         correctAnswer = "加油站,附近,严禁,吸烟,和,使用,明火",
         illustrationRes = 0,
         audioToSpeak = "加油站附近严禁吸烟和使用明火。"
@@ -140,7 +140,7 @@ val bab246Stage3Part1Exercises = listOf(
         targetTranslation = "Meski pelatih menuntut sangat ketat, semua orang berkembang cepat.",
         targetHanzi = "虽然 教练 要求 很严 但 大家 进步 很快",
         targetPinyin = "Suīrán jiàoliàn yāoqiú hěnyán dàn dàjiā jìnbù hěnkuài",
-        wordChips = listOf("虽然:Suīrán", "教练:jiàoliàn", "要求:yāoqiú", "很严:hěnyán", "但:dàn", "大家:dàjiā", "进步:jìnbù", "很快:hěnkuài"),
+        wordChips = listOf("很严:hěnyán", "要求:yāoqiú", "很快:hěnkuài", "进步:jìnbù", "但:dàn", "大家:dàjiā", "虽然:Suīrán", "教练:jiàoliàn"),
         correctAnswer = "虽然,教练,要求,很严,但,大家,进步,很快",
         audioToSpeak = "虽然教练要求很严但大家进步很快。"
     )
@@ -255,7 +255,7 @@ val bab246Stage3Part2Exercises = listOf(
         targetPinyin = "Túshūguǎn nèi yánjìn dàshēng xuānhuá qǐng bǎochí ānjìng",
         targetTranslation = "Di dalam perpustakaan dilarang keras berisik, harap tenang.",
         sentenceWithBlank = "Di dalam perpustakaan dilarang keras berisik, harap tenang. (arti 严禁 = ________)",
-        options = listOf("melarang keras", "resmi menurut hukum", "peraturan perundang-undangan", "standar"),
+        options = listOf("melarang keras", "resmi menurut hukum", "standar", "peraturan perundang-undangan"),
         correctAnswer = "melarang keras",
         audioToSpeak = "图书馆内严禁大声喧哗请保持安静。"
     ),
@@ -266,7 +266,7 @@ val bab246Stage3Part2Exercises = listOf(
         targetTranslation = "Di dalam perpustakaan dilarang keras berisik, harap tenang.",
         targetHanzi = "图书馆 内 严禁 大声 喧哗 请 保持 安静",
         targetPinyin = "Túshūguǎn nèi yánjìn dàshēng xuānhuá qǐng bǎochí ānjìng",
-        wordChips = listOf("图书馆:Túshūguǎn", "内:nèi", "严禁:yánjìn", "大声:dàshēng", "喧哗:xuānhuá", "请:qǐng", "保持:bǎochí", "安静:ānjìng"),
+        wordChips = listOf("请:qǐng", "严禁:yánjìn", "大声:dàshēng", "喧哗:xuānhuá", "安静:ānjìng", "保持:bǎochí", "图书馆:Túshūguǎn", "内:nèi"),
         correctAnswer = "图书馆,内,严禁,大声,喧哗,请,保持,安静",
         illustrationRes = 0,
         audioToSpeak = "图书馆内严禁大声喧哗请保持安静。"
@@ -278,7 +278,7 @@ val bab246Stage3Part2Exercises = listOf(
         targetTranslation = "Ayah sangat tegas terhadap sikap belajar kami.",
         targetHanzi = "爸爸 对 我们 的 学习 态度 非常 严厉",
         targetPinyin = "Bàba duì wǒmen de xuéxí tàidù fēicháng yánlì",
-        wordChips = listOf("爸爸:Bàba", "对:duì", "我们:wǒmen", "的:de", "学习:xuéxí", "态度:tàidù", "非常:fēicháng", "严厉:yánlì"),
+        wordChips = listOf("非常:fēicháng", "学习:xuéxí", "的:de", "爸爸:Bàba", "对:duì", "我们:wǒmen", "严厉:yánlì", "态度:tàidù"),
         correctAnswer = "爸爸,对,我们,的,学习,态度,非常,严厉",
         audioToSpeak = "爸爸对我们的学习态度非常严厉。"
     )

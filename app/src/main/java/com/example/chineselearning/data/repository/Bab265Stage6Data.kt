@@ -117,7 +117,7 @@ val bab265Stage6Part1Exercises = listOf(
         targetPinyin = "Yàoshi míngmíng fàngzài zhuōshàng zěnme tūrán zhǎobúdàole",
         targetTranslation = "Kunci jelas-jelas ditaruh di meja, kok tiba-tiba tidak ketemu?",
         sentenceWithBlank = "Kunci jelas-jelas ditaruh di meja, kok tiba-tiba tidak ketemu? (arti 明明 = ________)",
-        options = listOf("jelas-jelas", "melestarikan & meneruskan", "mewarisi", "belajar dari pengalaman lain"),
+        options = listOf("mewarisi", "belajar dari pengalaman lain", "melestarikan & meneruskan", "jelas-jelas"),
         correctAnswer = "jelas-jelas",
         audioToSpeak = "钥匙明明放在桌上怎么突然找不到了。"
     ),
@@ -128,7 +128,7 @@ val bab265Stage6Part1Exercises = listOf(
         targetTranslation = "Kunci jelas-jelas ditaruh di meja, kok tiba-tiba tidak ketemu?",
         targetHanzi = "钥匙 明明 放在 桌上 怎么 突然 找不到了",
         targetPinyin = "Yàoshi míngmíng fàngzài zhuōshàng zěnme tūrán zhǎobúdàole",
-        wordChips = listOf("钥匙:Yàoshi", "明明:míngmíng", "放在:fàngzài", "桌上:zhuōshàng", "怎么:zěnme", "突然:tūrán", "找不到了:zhǎobúdàole"),
+        wordChips = listOf("放在:fàngzài", "突然:tūrán", "怎么:zěnme", "找不到了:zhǎobúdàole", "明明:míngmíng", "钥匙:Yàoshi", "桌上:zhuōshàng"),
         correctAnswer = "钥匙,明明,放在,桌上,怎么,突然,找不到了",
         illustrationRes = 0,
         audioToSpeak = "钥匙明明放在桌上怎么突然找不到了。"
@@ -140,7 +140,7 @@ val bab265Stage6Part1Exercises = listOf(
         targetTranslation = "Adik memakai sebuah topi bisbol biru yang keren.",
         targetHanzi = "弟弟 戴着 一顶 帅气的 蓝色 棒球帽",
         targetPinyin = "Dìdi dàizhe yìdǐng shuàiqìde lánsè bàngqiúmào",
-        wordChips = listOf("弟弟:Dìdi", "戴着:dàizhe", "一顶:yìdǐng", "帅气的:shuàiqìde", "蓝色:lánsè", "棒球帽:bàngqiúmào"),
+        wordChips = listOf("蓝色:lánsè", "棒球帽:bàngqiúmào", "弟弟:Dìdi", "一顶:yìdǐng", "帅气的:shuàiqìde", "戴着:dàizhe"),
         correctAnswer = "弟弟,戴着,一顶,帅气的,蓝色,棒球帽",
         audioToSpeak = "弟弟戴着一顶帅气的蓝色棒球帽。"
     )
@@ -255,7 +255,7 @@ val bab265Stage6Part2Exercises = listOf(
         targetPinyin = "Yuánxiāojié wǎnshang quánjiārén yìqǐ zhǔ hēizhīma yuánxiāo chī",
         targetTranslation = "Malam Cap Go Meh sekeluarga merebus onde wijen hitam bersama.",
         sentenceWithBlank = "Malam Cap Go Meh sekeluarga merebus onde wijen hitam bersama. (arti 棒球 = ________)",
-        options = listOf("bisbol", "melestarikan & meneruskan", "mewarisi", "belajar dari pengalaman lain"),
+        options = listOf("mewarisi", "melestarikan & meneruskan", "belajar dari pengalaman lain", "bisbol"),
         correctAnswer = "bisbol",
         audioToSpeak = "元宵节晚上全家人一起煮黑芝麻元宵吃。"
     ),
@@ -266,7 +266,7 @@ val bab265Stage6Part2Exercises = listOf(
         targetTranslation = "Malam Cap Go Meh sekeluarga merebus onde wijen hitam bersama.",
         targetHanzi = "元宵节 晚上 全家人 一起 煮 黑芝麻 元宵 吃",
         targetPinyin = "Yuánxiāojié wǎnshang quánjiārén yìqǐ zhǔ hēizhīma yuánxiāo chī",
-        wordChips = listOf("元宵节:Yuánxiāojié", "晚上:wǎnshang", "全家人:quánjiārén", "一起:yìqǐ", "煮:zhǔ", "黑芝麻:hēizhīma", "元宵:yuánxiāo", "吃:chī"),
+        wordChips = listOf("黑芝麻:hēizhīma", "一起:yìqǐ", "吃:chī", "元宵节:Yuánxiāojié", "元宵:yuánxiāo", "全家人:quánjiārén", "晚上:wǎnshang", "煮:zhǔ"),
         correctAnswer = "元宵节,晚上,全家人,一起,煮,黑芝麻,元宵,吃",
         illustrationRes = 0,
         audioToSpeak = "元宵节晚上全家人一起煮黑芝麻元宵吃。"
@@ -278,7 +278,7 @@ val bab265Stage6Part2Exercises = listOf(
         targetTranslation = "Akhir pekan di lapangan rumput taman ada anak muda bermain bisbol.",
         targetHanzi = "周末 公园 草坪 上有 年轻人 在 打 棒球",
         targetPinyin = "Zhōumò gōngyuán cǎopíng shàngyǒu niánqīngrén zài dǎ bàngqiú",
-        wordChips = listOf("周末:Zhōumò", "公园:gōngyuán", "草坪:cǎopíng", "上有:shàngyǒu", "年轻人:niánqīngrén", "在:zài", "打:dǎ", "棒球:bàngqiú"),
+        wordChips = listOf("棒球:bàngqiú", "上有:shàngyǒu", "周末:Zhōumò", "年轻人:niánqīngrén", "在:zài", "打:dǎ", "草坪:cǎopíng", "公园:gōngyuán"),
         correctAnswer = "周末,公园,草坪,上有,年轻人,在,打,棒球",
         audioToSpeak = "周末公园草坪上有年轻人在打棒球。"
     )

@@ -117,7 +117,7 @@ val bab238Stage3Part1Exercises = listOf(
         targetPinyin = "Tóuzī yǒu fēngxiǎn zuò juédìng qián yào jǐnshèn",
         targetTranslation = "Investasi ada risikonya, harus berhati-hati sebelum mengambil keputusan.",
         sentenceWithBlank = "Investasi ada risikonya, harus berhati-hati sebelum mengambil keputusan. (arti 投资 = ________)",
-        options = listOf("investasi", "keuangan", "harta", "kekayaan"),
+        options = listOf("investasi", "harta", "keuangan", "kekayaan"),
         correctAnswer = "investasi",
         audioToSpeak = "投资有风险做决定前要谨慎。"
     ),
@@ -128,7 +128,7 @@ val bab238Stage3Part1Exercises = listOf(
         targetTranslation = "Investasi ada risikonya, harus berhati-hati sebelum mengambil keputusan.",
         targetHanzi = "投资 有 风险 做 决定 前 要 谨慎",
         targetPinyin = "Tóuzī yǒu fēngxiǎn zuò juédìng qián yào jǐnshèn",
-        wordChips = listOf("投资:Tóuzī", "有:yǒu", "风险:fēngxiǎn", "做:zuò", "决定:juédìng", "前:qián", "要:yào", "谨慎:jǐnshèn"),
+        wordChips = listOf("风险:fēngxiǎn", "做:zuò", "投资:Tóuzī", "前:qián", "有:yǒu", "谨慎:jǐnshèn", "决定:juédìng", "要:yào"),
         correctAnswer = "投资,有,风险,做,决定,前,要,谨慎",
         illustrationRes = 0,
         audioToSpeak = "投资有风险做决定前要谨慎。"
@@ -140,7 +140,7 @@ val bab238Stage3Part1Exercises = listOf(
         targetTranslation = "Saham perusahaan teknologi ini belakangan ini naik.",
         targetHanzi = "这家 科技 公司 的 股票 最近 涨了",
         targetPinyin = "Zhèjiā kējì gōngsī de gǔpiào zuìjìn zhǎngle",
-        wordChips = listOf("这家:Zhèjiā", "科技:kējì", "公司:gōngsī", "的:de", "股票:gǔpiào", "最近:zuìjìn", "涨了:zhǎngle"),
+        wordChips = listOf("股票:gǔpiào", "最近:zuìjìn", "的:de", "科技:kējì", "这家:Zhèjiā", "公司:gōngsī", "涨了:zhǎngle"),
         correctAnswer = "这家,科技,公司,的,股票,最近,涨了",
         audioToSpeak = "这家科技公司的股票最近涨了。"
     )
@@ -255,7 +255,7 @@ val bab238Stage3Part2Exercises = listOf(
         targetPinyin = "Shūshu tuìxiū hòu ǒu'ěr yòng xiánqián chǎogǔ",
         targetTranslation = "Setelah pensiun, Paman sesekali bermain saham memakai uang dingin.",
         sentenceWithBlank = "Setelah pensiun, Paman sesekali bermain saham memakai uang dingin. (arti 股票 = ________)",
-        options = listOf("saham", "keuangan", "harta", "kekayaan"),
+        options = listOf("keuangan", "saham", "kekayaan", "harta"),
         correctAnswer = "saham",
         audioToSpeak = "叔叔退休后偶尔用闲钱炒股。"
     ),
@@ -266,7 +266,7 @@ val bab238Stage3Part2Exercises = listOf(
         targetTranslation = "Setelah pensiun, Paman sesekali bermain saham memakai uang dingin.",
         targetHanzi = "叔叔 退休 后 偶尔 用 闲钱 炒股",
         targetPinyin = "Shūshu tuìxiū hòu ǒu'ěr yòng xiánqián chǎogǔ",
-        wordChips = listOf("叔叔:Shūshu", "退休:tuìxiū", "后:hòu", "偶尔:ǒu'ěr", "用:yòng", "闲钱:xiánqián", "炒股:chǎogǔ"),
+        wordChips = listOf("闲钱:xiánqián", "后:hòu", "用:yòng", "叔叔:Shūshu", "炒股:chǎogǔ", "偶尔:ǒu'ěr", "退休:tuìxiū"),
         correctAnswer = "叔叔,退休,后,偶尔,用,闲钱,炒股",
         illustrationRes = 0,
         audioToSpeak = "叔叔退休后偶尔用闲钱炒股。"
@@ -278,7 +278,7 @@ val bab238Stage3Part2Exercises = listOf(
         targetTranslation = "Mempelajari keterampilan baru adalah investasi diri terbaik.",
         targetHanzi = "学习 新 技能 是 最 好的 自我 投资",
         targetPinyin = "Xuéxí xīn jìnéng shì zuì hǎode zìwǒ tóuzī",
-        wordChips = listOf("学习:Xuéxí", "新:xīn", "技能:jìnéng", "是:shì", "最:zuì", "好的:hǎode", "自我:zìwǒ", "投资:tóuzī"),
+        wordChips = listOf("是:shì", "好的:hǎode", "最:zuì", "学习:Xuéxí", "投资:tóuzī", "自我:zìwǒ", "新:xīn", "技能:jìnéng"),
         correctAnswer = "学习,新,技能,是,最,好的,自我,投资",
         audioToSpeak = "学习新技能是最好的自我投资。"
     )

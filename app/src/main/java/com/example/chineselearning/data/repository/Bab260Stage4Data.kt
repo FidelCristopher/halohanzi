@@ -117,7 +117,7 @@ val bab260Stage4Part1Exercises = listOf(
         targetPinyin = "Zhètiáo kùzi de chángduǎn gānghǎo bùxūyào xiūgǎi",
         targetTranslation = "Panjang celana ini pas sekali, tidak perlu dipotong.",
         sentenceWithBlank = "Panjang celana ini pas sekali, tidak perlu dipotong. (arti 长短 = ________)",
-        options = listOf("panjang pendeknya", "peradaban", "benda cagar budaya", "situs bersejarah"),
+        options = listOf("peradaban", "benda cagar budaya", "panjang pendeknya", "situs bersejarah"),
         correctAnswer = "panjang pendeknya",
         audioToSpeak = "这条裤子的长短刚好不需要修改。"
     ),
@@ -128,7 +128,7 @@ val bab260Stage4Part1Exercises = listOf(
         targetTranslation = "Panjang celana ini pas sekali, tidak perlu dipotong.",
         targetHanzi = "这条 裤子 的 长短 刚好 不需要 修改",
         targetPinyin = "Zhètiáo kùzi de chángduǎn gānghǎo bùxūyào xiūgǎi",
-        wordChips = listOf("这条:Zhètiáo", "裤子:kùzi", "的:de", "长短:chángduǎn", "刚好:gānghǎo", "不需要:bùxūyào", "修改:xiūgǎi"),
+        wordChips = listOf("这条:Zhètiáo", "不需要:bùxūyào", "修改:xiūgǎi", "的:de", "裤子:kùzi", "刚好:gānghǎo", "长短:chángduǎn"),
         correctAnswer = "这条,裤子,的,长短,刚好,不需要,修改",
         illustrationRes = 0,
         audioToSpeak = "这条裤子的长短刚好不需要修改。"
@@ -140,7 +140,7 @@ val bab260Stage4Part1Exercises = listOf(
         targetTranslation = "Menjaga pikiran optimis dan makan teratur membantu panjang umur.",
         targetHanzi = "保持 乐观 心态 和 规律 饮食 有助于 长寿",
         targetPinyin = "Bǎochí lèguān xīntài hé guīlǜ yǐnshí yǒuzhùyú chángshòu",
-        wordChips = listOf("保持:Bǎochí", "乐观:lèguān", "心态:xīntài", "和:hé", "规律:guīlǜ", "饮食:yǐnshí", "有助于:yǒuzhùyú", "长寿:chángshòu"),
+        wordChips = listOf("和:hé", "长寿:chángshòu", "心态:xīntài", "有助于:yǒuzhùyú", "规律:guīlǜ", "保持:Bǎochí", "饮食:yǐnshí", "乐观:lèguān"),
         correctAnswer = "保持,乐观,心态,和,规律,饮食,有助于,长寿",
         audioToSpeak = "保持乐观心态和规律饮食有助于长寿。"
     )
@@ -255,7 +255,7 @@ val bab260Stage4Part2Exercises = listOf(
         targetPinyin = "Jīngguò màncháng de dōngtiān chūntiān zhōngyú láile",
         targetTranslation = "Setelah musim dingin yang panjang, musim semi akhirnya tiba.",
         sentenceWithBlank = "Setelah musim dingin yang panjang, musim semi akhirnya tiba. (arti 长寿 = ________)",
-        options = listOf("panjang umur", "peradaban", "benda cagar budaya", "situs bersejarah"),
+        options = listOf("peradaban", "benda cagar budaya", "panjang umur", "situs bersejarah"),
         correctAnswer = "panjang umur",
         audioToSpeak = "经过漫长的冬天春天终于来了。"
     ),
@@ -266,7 +266,7 @@ val bab260Stage4Part2Exercises = listOf(
         targetTranslation = "Setelah musim dingin yang panjang, musim semi akhirnya tiba.",
         targetHanzi = "经过 漫长 的 冬天 春天 终于 来了",
         targetPinyin = "Jīngguò màncháng de dōngtiān chūntiān zhōngyú láile",
-        wordChips = listOf("经过:Jīngguò", "漫长:màncháng", "的:de", "冬天:dōngtiān", "春天:chūntiān", "终于:zhōngyú", "来了:láile"),
+        wordChips = listOf("来了:láile", "经过:Jīngguò", "冬天:dōngtiān", "漫长:màncháng", "春天:chūntiān", "终于:zhōngyú", "的:de"),
         correctAnswer = "经过,漫长,的,冬天,春天,终于,来了",
         illustrationRes = 0,
         audioToSpeak = "经过漫长的冬天春天终于来了。"
@@ -278,7 +278,7 @@ val bab260Stage4Part2Exercises = listOf(
         targetTranslation = "Makan semangkuk mi panjang umur saat ulang tahun adalah tradisi.",
         targetHanzi = "生日 吃 一碗 长寿面 是 传统 习俗",
         targetPinyin = "Shēngrì chī yìwǎn chángshòumiàn shì chuántǒng xísú",
-        wordChips = listOf("生日:Shēngrì", "吃:chī", "一碗:yìwǎn", "长寿面:chángshòumiàn", "是:shì", "传统:chuántǒng", "习俗:xísú"),
+        wordChips = listOf("一碗:yìwǎn", "长寿面:chángshòumiàn", "习俗:xísú", "是:shì", "传统:chuántǒng", "吃:chī", "生日:Shēngrì"),
         correctAnswer = "生日,吃,一碗,长寿面,是,传统,习俗",
         audioToSpeak = "生日吃一碗长寿面是传统习俗。"
     )

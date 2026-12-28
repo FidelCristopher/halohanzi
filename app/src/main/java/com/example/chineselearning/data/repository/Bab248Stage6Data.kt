@@ -117,7 +117,7 @@ val bab248Stage6Part1Exercises = listOf(
         targetPinyin = "Shuǐ zài língdù yǐxià huì jiébīng biànchéng gùtǐ",
         targetTranslation = "Air di bawah nol derajat akan membeku menjadi zat padat.",
         sentenceWithBlank = "Air di bawah nol derajat akan membeku menjadi zat padat. (arti 固体 = ________)",
-        options = listOf("zat padat", "kebijakan", "resmi (pemerintah", "mekanisme"),
+        options = listOf("resmi (pemerintah", "mekanisme", "zat padat", "kebijakan"),
         correctAnswer = "zat padat",
         audioToSpeak = "水在零度以下会结冰变成固体。"
     ),
@@ -128,7 +128,7 @@ val bab248Stage6Part1Exercises = listOf(
         targetTranslation = "Air di bawah nol derajat akan membeku menjadi zat padat.",
         targetHanzi = "水 在 零度 以下 会 结冰 变成 固体",
         targetPinyin = "Shuǐ zài língdù yǐxià huì jiébīng biànchéng gùtǐ",
-        wordChips = listOf("水:Shuǐ", "在:zài", "零度:língdù", "以下:yǐxià", "会:huì", "结冰:jiébīng", "变成:biànchéng", "固体:gùtǐ"),
+        wordChips = listOf("以下:yǐxià", "固体:gùtǐ", "结冰:jiébīng", "在:zài", "会:huì", "水:Shuǐ", "变成:biànchéng", "零度:língdù"),
         correctAnswer = "水,在,零度,以下,会,结冰,变成,固体",
         illustrationRes = 0,
         audioToSpeak = "水在零度以下会结冰变成固体。"
@@ -140,7 +140,7 @@ val bab248Stage6Part1Exercises = listOf(
         targetTranslation = "Saat naik pesawat, cairan yang dibawa ke kabin tidak boleh melebihi batas.",
         targetHanzi = "坐飞机 时 随身 携带 的 液体 不能 超量",
         targetPinyin = "Zuòfēijī shí suíshēn xiédài de yètǐ bùnéng chāoliàng",
-        wordChips = listOf("坐飞机:Zuòfēijī", "时:shí", "随身:suíshēn", "携带:xiédài", "的:de", "液体:yètǐ", "不能:bùnéng", "超量:chāoliàng"),
+        wordChips = listOf("坐飞机:Zuòfēijī", "的:de", "携带:xiédài", "时:shí", "随身:suíshēn", "液体:yètǐ", "超量:chāoliàng", "不能:bùnéng"),
         correctAnswer = "坐飞机,时,随身,携带,的,液体,不能,超量",
         audioToSpeak = "坐飞机时随身携带的液体不能超量。"
     )
@@ -255,7 +255,7 @@ val bab248Stage6Part2Exercises = listOf(
         targetPinyin = "Chájī shàng fàngzhe yí guàn gāng mǎide lǜchá",
         targetTranslation = "Di atas meja teh ada sekaleng teh hijau yang baru dibeli.",
         sentenceWithBlank = "Di atas meja teh ada sekaleng teh hijau yang baru dibeli. (arti 液体 = ________)",
-        options = listOf("zat cair", "kebijakan", "resmi (pemerintah", "mekanisme"),
+        options = listOf("mekanisme", "kebijakan", "zat cair", "resmi (pemerintah"),
         correctAnswer = "zat cair",
         audioToSpeak = "茶几上放着一罐刚买的绿茶。"
     ),
@@ -266,7 +266,7 @@ val bab248Stage6Part2Exercises = listOf(
         targetTranslation = "Di atas meja teh ada sekaleng teh hijau yang baru dibeli.",
         targetHanzi = "茶几 上 放着 一 罐 刚 买的 绿茶",
         targetPinyin = "Chájī shàng fàngzhe yí guàn gāng mǎide lǜchá",
-        wordChips = listOf("茶几:Chájī", "上:shàng", "放着:fàngzhe", "一:yí", "罐:guàn", "刚:gāng", "买的:mǎide", "绿茶:lǜchá"),
+        wordChips = listOf("绿茶:lǜchá", "茶几:Chájī", "放着:fàngzhe", "罐:guàn", "一:yí", "买的:mǎide", "上:shàng", "刚:gāng"),
         correctAnswer = "茶几,上,放着,一,罐,刚,买的,绿茶",
         illustrationRes = 0,
         audioToSpeak = "茶几上放着一罐刚买的绿茶。"
@@ -278,7 +278,7 @@ val bab248Stage6Part2Exercises = listOf(
         targetTranslation = "Tolong ambilkan saya stoples madu itu.",
         targetHanzi = "请 帮 我 递 过来 那 罐 蜂蜜",
         targetPinyin = "Qǐng bāng wǒ dì guòlái nà guàn fēngmì",
-        wordChips = listOf("请:Qǐng", "帮:bāng", "我:wǒ", "递:dì", "过来:guòlái", "那:nà", "罐:guàn", "蜂蜜:fēngmì"),
+        wordChips = listOf("蜂蜜:fēngmì", "请:Qǐng", "过来:guòlái", "递:dì", "帮:bāng", "我:wǒ", "罐:guàn", "那:nà"),
         correctAnswer = "请,帮,我,递,过来,那,罐,蜂蜜",
         audioToSpeak = "请帮我递过来那罐蜂蜜。"
     )

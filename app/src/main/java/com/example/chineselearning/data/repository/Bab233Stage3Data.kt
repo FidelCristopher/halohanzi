@@ -117,7 +117,7 @@ val bab233Stage3Part1Exercises = listOf(
         targetPinyin = "Zhècì rènwu shì duì tuánduì de zhòngdà kǎoyàn",
         targetTranslation = "Tugas kali ini adalah ujian besar bagi tim.",
         sentenceWithBlank = "Tugas kali ini adalah ujian besar bagi tim. (arti 考验 = ________)",
-        options = listOf("menguji", "mengukur", "akurat dan tepat", "memeriksa"),
+        options = listOf("memeriksa", "akurat dan tepat", "mengukur", "menguji"),
         correctAnswer = "menguji",
         audioToSpeak = "这次任务是对团队的重大考验。"
     ),
@@ -128,7 +128,7 @@ val bab233Stage3Part1Exercises = listOf(
         targetTranslation = "Tugas kali ini adalah ujian besar bagi tim.",
         targetHanzi = "这次 任务 是 对 团队 的 重大 考验",
         targetPinyin = "Zhècì rènwu shì duì tuánduì de zhòngdà kǎoyàn",
-        wordChips = listOf("这次:Zhècì", "任务:rènwu", "是:shì", "对:duì", "团队:tuánduì", "的:de", "重大:zhòngdà", "考验:kǎoyàn"),
+        wordChips = listOf("任务:rènwu", "的:de", "考验:kǎoyàn", "对:duì", "这次:Zhècì", "是:shì", "团队:tuánduì", "重大:zhòngdà"),
         correctAnswer = "这次,任务,是,对,团队,的,重大,考验",
         illustrationRes = 0,
         audioToSpeak = "这次任务是对团队的重大考验。"
@@ -140,7 +140,7 @@ val bab233Stage3Part1Exercises = listOf(
         targetTranslation = "Dia orangnya sangat jujur, semua orang memercayainya.",
         targetHanzi = "他 为人 非常 老实 大家 都 信任 他",
         targetPinyin = "Tā wéirén fēicháng lǎoshi dàjiā dōu xìnrèn tā",
-        wordChips = listOf("他:Tā", "为人:wéirén", "非常:fēicháng", "老实:lǎoshi", "大家:dàjiā", "都:dōu", "信任:xìnrèn", "他:tā"),
+        wordChips = listOf("都:dōu", "非常:fēicháng", "为人:wéirén", "大家:dàjiā", "老实:lǎoshi", "他:Tā", "他:tā", "信任:xìnrèn"),
         correctAnswer = "他,为人,非常,老实,大家,都,信任,他",
         audioToSpeak = "他为人非常老实大家都信任他。"
     )
@@ -255,7 +255,7 @@ val bab233Stage3Part2Exercises = listOf(
         targetPinyin = "Bǎ gōngzuò zuò wán xīnlǐ cái juéde tāshi",
         targetTranslation = "Setelah pekerjaan selesai, hati baru terasa tenang dan mantap.",
         sentenceWithBlank = "Setelah pekerjaan selesai, hati baru terasa tenang dan mantap. (arti 老实 = ________)",
-        options = listOf("jujur", "mengukur", "menguji", "akurat dan tepat"),
+        options = listOf("menguji", "jujur", "mengukur", "akurat dan tepat"),
         correctAnswer = "jujur",
         audioToSpeak = "把工作做完心里才觉得踏实。"
     ),
@@ -266,7 +266,7 @@ val bab233Stage3Part2Exercises = listOf(
         targetTranslation = "Setelah pekerjaan selesai, hati baru terasa tenang dan mantap.",
         targetHanzi = "把 工作 做 完 心里 才 觉得 踏实",
         targetPinyin = "Bǎ gōngzuò zuò wán xīnlǐ cái juéde tāshi",
-        wordChips = listOf("把:Bǎ", "工作:gōngzuò", "做:zuò", "完:wán", "心里:xīnlǐ", "才:cái", "觉得:juéde", "踏实:tāshi"),
+        wordChips = listOf("觉得:juéde", "踏实:tāshi", "把:Bǎ", "心里:xīnlǐ", "完:wán", "做:zuò", "才:cái", "工作:gōngzuò"),
         correctAnswer = "把,工作,做,完,心里,才,觉得,踏实",
         illustrationRes = 0,
         audioToSpeak = "把工作做完心里才觉得踏实。"
@@ -278,7 +278,7 @@ val bab233Stage3Part2Exercises = listOf(
         targetTranslation = "Waktu akan menguji persahabatan di antara kita.",
         targetHanzi = "时间 会 考验 我们 之间 的 友谊",
         targetPinyin = "Shíjiān huì kǎoyàn wǒmen zhījiān de yǒuyì",
-        wordChips = listOf("时间:Shíjiān", "会:huì", "考验:kǎoyàn", "我们:wǒmen", "之间:zhījiān", "的:de", "友谊:yǒuyì"),
+        wordChips = listOf("时间:Shíjiān", "会:huì", "之间:zhījiān", "的:de", "我们:wǒmen", "考验:kǎoyàn", "友谊:yǒuyì"),
         correctAnswer = "时间,会,考验,我们,之间,的,友谊",
         audioToSpeak = "时间会考验我们之间的友谊。"
     )

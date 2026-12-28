@@ -117,7 +117,7 @@ val bab236Stage3Part1Exercises = listOf(
         targetPinyin = "Zhèjiā cāntīng rénjūn xiāofèi dàgài bāshí yuán",
         targetTranslation = "Rata-rata pengeluaran per orang di restoran ini sekitar delapan puluh yuan.",
         sentenceWithBlank = "Rata-rata pengeluaran per orang di restoran ini sekitar delapan puluh yuan. (arti 人均 = ________)",
-        options = listOf("per kapita", "jumlah sesi", "suasana", "menikmati pemandangan"),
+        options = listOf("suasana", "menikmati pemandangan", "per kapita", "jumlah sesi"),
         correctAnswer = "per kapita",
         audioToSpeak = "这家餐厅人均消费大概八十元。"
     ),
@@ -128,7 +128,7 @@ val bab236Stage3Part1Exercises = listOf(
         targetTranslation = "Rata-rata pengeluaran per orang di restoran ini sekitar delapan puluh yuan.",
         targetHanzi = "这家 餐厅 人均 消费 大概 八十 元",
         targetPinyin = "Zhèjiā cāntīng rénjūn xiāofèi dàgài bāshí yuán",
-        wordChips = listOf("这家:Zhèjiā", "餐厅:cāntīng", "人均:rénjūn", "消费:xiāofèi", "大概:dàgài", "八十:bāshí", "元:yuán"),
+        wordChips = listOf("八十:bāshí", "人均:rénjūn", "消费:xiāofèi", "这家:Zhèjiā", "元:yuán", "大概:dàgài", "餐厅:cāntīng"),
         correctAnswer = "这家,餐厅,人均,消费,大概,八十,元",
         illustrationRes = 0,
         audioToSpeak = "这家餐厅人均消费大概八十元。"
@@ -140,7 +140,7 @@ val bab236Stage3Part1Exercises = listOf(
         targetTranslation = "Besok pagi departemen SDM akan menjadwalkan wawancara.",
         targetHanzi = "明天 上午 人事 部门 会 安排 面试",
         targetPinyin = "Míngtiān shàngwǔ rénshì bùmén huì ānpái miànshì",
-        wordChips = listOf("明天:Míngtiān", "上午:shàngwǔ", "人事:rénshì", "部门:bùmén", "会:huì", "安排:ānpái", "面试:miànshì"),
+        wordChips = listOf("部门:bùmén", "上午:shàngwǔ", "人事:rénshì", "面试:miànshì", "明天:Míngtiān", "安排:ānpái", "会:huì"),
         correctAnswer = "明天,上午,人事,部门,会,安排,面试",
         audioToSpeak = "明天上午人事部门会安排面试。"
     )
@@ -266,7 +266,7 @@ val bab236Stage3Part2Exercises = listOf(
         targetTranslation = "Saat berdiskusi, kita harus menghormati sudut pandang orang lain.",
         targetHanzi = "讨论 问题 时 要 尊重 别人的 立场",
         targetPinyin = "Tǎolùn wèntí shí yào zūnzhòng biérénde lìchǎng",
-        wordChips = listOf("讨论:Tǎolùn", "问题:wèntí", "时:shí", "要:yào", "尊重:zūnzhòng", "别人的:biérénde", "立场:lìchǎng"),
+        wordChips = listOf("尊重:zūnzhòng", "时:shí", "要:yào", "别人的:biérénde", "问题:wèntí", "立场:lìchǎng", "讨论:Tǎolùn"),
         correctAnswer = "讨论,问题,时,要,尊重,别人的,立场",
         illustrationRes = 0,
         audioToSpeak = "讨论问题时要尊重别人的立场。"
@@ -278,7 +278,7 @@ val bab236Stage3Part2Exercises = listOf(
         targetTranslation = "Beberapa tahun ini pendapatan rata-rata per kapita meningkat.",
         targetHanzi = "这几年 大家 的 人均 收入 提高 了",
         targetPinyin = "Zhèjǐnián dàjiā de rénjūn shōurù tígāo le",
-        wordChips = listOf("这几年:Zhèjǐnián", "大家:dàjiā", "的:de", "人均:rénjūn", "收入:shōurù", "提高:tígāo", "了:le"),
+        wordChips = listOf("人均:rénjūn", "提高:tígāo", "了:le", "这几年:Zhèjǐnián", "收入:shōurù", "的:de", "大家:dàjiā"),
         correctAnswer = "这几年,大家,的,人均,收入,提高,了",
         audioToSpeak = "这几年大家的人均收入提高了。"
     )

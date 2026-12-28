@@ -117,7 +117,7 @@ val bab273Stage7Part1Exercises = listOf(
         targetPinyin = "Shèhuì gèjiè dōu yīnggāi gòngtóng bǎohù wèichéngniánrén chéngzhǎng",
         targetTranslation = "Seluruh lapisan masyarakat harus bersama melindungi tumbuh kembang anak.",
         sentenceWithBlank = "Seluruh lapisan masyarakat harus bersama melindungi tumbuh kembang anak. (arti 未成年人 = ________)",
-        options = listOf("anak di bawah umur", "idiom", "lancar jaya tanpa hambatan", "serba bisa"),
+        options = listOf("idiom", "lancar jaya tanpa hambatan", "anak di bawah umur", "serba bisa"),
         correctAnswer = "anak di bawah umur",
         audioToSpeak = "社会各界都应该共同保护未成年人成长。"
     ),
@@ -128,7 +128,7 @@ val bab273Stage7Part1Exercises = listOf(
         targetTranslation = "Seluruh lapisan masyarakat harus bersama melindungi tumbuh kembang anak.",
         targetHanzi = "社会 各界 都 应该 共同 保护 未成年人 成长",
         targetPinyin = "Shèhuì gèjiè dōu yīnggāi gòngtóng bǎohù wèichéngniánrén chéngzhǎng",
-        wordChips = listOf("社会:Shèhuì", "各界:gèjiè", "都:dōu", "应该:yīnggāi", "共同:gòngtóng", "保护:bǎohù", "未成年人:wèichéngniánrén", "成长:chéngzhǎng"),
+        wordChips = listOf("应该:yīnggāi", "各界:gèjiè", "保护:bǎohù", "未成年人:wèichéngniánrén", "都:dōu", "共同:gòngtóng", "成长:chéngzhǎng", "社会:Shèhuì"),
         correctAnswer = "社会,各界,都,应该,共同,保护,未成年人,成长",
         illustrationRes = 0,
         audioToSpeak = "社会各界都应该共同保护未成年人成长。"
@@ -140,7 +140,7 @@ val bab273Stage7Part1Exercises = listOf(
         targetTranslation = "Tanaman hijau dapat menyerap karbon dioksida di udara.",
         targetHanzi = "绿色 植物 可以 吸收 空气 中的 二氧化碳",
         targetPinyin = "Lǜsè zhíwù kěyǐ xīshōu kōngqì zhōngde èryǎnghuàtàn",
-        wordChips = listOf("绿色:Lǜsè", "植物:zhíwù", "可以:kěyǐ", "吸收:xīshōu", "空气:kōngqì", "中的:zhōngde", "二氧化碳:èryǎnghuàtàn"),
+        wordChips = listOf("可以:kěyǐ", "植物:zhíwù", "二氧化碳:èryǎnghuàtàn", "中的:zhōngde", "空气:kōngqì", "吸收:xīshōu", "绿色:Lǜsè"),
         correctAnswer = "绿色,植物,可以,吸收,空气,中的,二氧化碳",
         audioToSpeak = "绿色植物可以吸收空气中的二氧化碳。"
     )
@@ -255,7 +255,7 @@ val bab273Stage7Part2Exercises = listOf(
         targetPinyin = "Lǜsè chūxíng néng jiǎnshǎo qìchē páifàng de èryǎnghuàtàn",
         targetTranslation = "Transportasi ramah lingkungan mengurangi emisi karbon dioksida mobil.",
         sentenceWithBlank = "Transportasi ramah lingkungan mengurangi emisi karbon dioksida mobil. (arti 未成年人 = ________)",
-        options = listOf("anak di bawah umur", "idiom", "lancar jaya tanpa hambatan", "serba bisa"),
+        options = listOf("idiom", "lancar jaya tanpa hambatan", "anak di bawah umur", "serba bisa"),
         correctAnswer = "anak di bawah umur",
         audioToSpeak = "绿色出行能减少汽车排放的二氧化碳。"
     ),
@@ -266,7 +266,7 @@ val bab273Stage7Part2Exercises = listOf(
         targetTranslation = "Transportasi ramah lingkungan mengurangi emisi karbon dioksida mobil.",
         targetHanzi = "绿色 出行 能 减少 汽车 排放 的 二氧化碳",
         targetPinyin = "Lǜsè chūxíng néng jiǎnshǎo qìchē páifàng de èryǎnghuàtàn",
-        wordChips = listOf("绿色:Lǜsè", "出行:chūxíng", "能:néng", "减少:jiǎnshǎo", "汽车:qìchē", "排放:páifàng", "的:de", "二氧化碳:èryǎnghuàtàn"),
+        wordChips = listOf("减少:jiǎnshǎo", "排放:páifàng", "汽车:qìchē", "二氧化碳:èryǎnghuàtàn", "能:néng", "绿色:Lǜsè", "出行:chūxíng", "的:de"),
         correctAnswer = "绿色,出行,能,减少,汽车,排放,的,二氧化碳",
         illustrationRes = 0,
         audioToSpeak = "绿色出行能减少汽车排放的二氧化碳。"
@@ -278,7 +278,7 @@ val bab273Stage7Part2Exercises = listOf(
         targetTranslation = "Orang tua perlu membimbing anak di bawah umur mengatur waktu internet.",
         targetHanzi = "家长 要 引导 未成年人 合理 控制 上网 时间",
         targetPinyin = "Jiāzhǎng yào yǐndǎo wèichéngniánrén hélǐ kòngzhì shàngwǎng shíjiān",
-        wordChips = listOf("家长:Jiāzhǎng", "要:yào", "引导:yǐndǎo", "未成年人:wèichéngniánrén", "合理:hélǐ", "控制:kòngzhì", "上网:shàngwǎng", "时间:shíjiān"),
+        wordChips = listOf("未成年人:wèichéngniánrén", "要:yào", "控制:kòngzhì", "上网:shàngwǎng", "家长:Jiāzhǎng", "合理:hélǐ", "引导:yǐndǎo", "时间:shíjiān"),
         correctAnswer = "家长,要,引导,未成年人,合理,控制,上网,时间",
         audioToSpeak = "家长要引导未成年人合理控制上网时间。"
     )

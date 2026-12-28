@@ -117,7 +117,7 @@ val bab251Stage3Part1Exercises = listOf(
         targetPinyin = "Jīngguò rènzhēn shāixuǎn wǒmen zhǎodào héshìde gōngyìngshāng",
         targetTranslation = "Setelah penyaringan cermat, kami menemukan pemasok yang tepat.",
         sentenceWithBlank = "Setelah penyaringan cermat, kami menemukan pemasok yang tepat. (arti 筛选 = ________)",
-        options = listOf("menyaring", "warga negara", "demokrasi", "setara"),
+        options = listOf("demokrasi", "warga negara", "setara", "menyaring"),
         correctAnswer = "menyaring",
         audioToSpeak = "经过认真筛选我们找到合适的供应商。"
     ),
@@ -128,7 +128,7 @@ val bab251Stage3Part1Exercises = listOf(
         targetTranslation = "Setelah penyaringan cermat, kami menemukan pemasok yang tepat.",
         targetHanzi = "经过 认真 筛选 我们 找到 合适的 供应商",
         targetPinyin = "Jīngguò rènzhēn shāixuǎn wǒmen zhǎodào héshìde gōngyìngshāng",
-        wordChips = listOf("经过:Jīngguò", "认真:rènzhēn", "筛选:shāixuǎn", "我们:wǒmen", "找到:zhǎodào", "合适的:héshìde", "供应商:gōngyìngshāng"),
+        wordChips = listOf("经过:Jīngguò", "供应商:gōngyìngshāng", "合适的:héshìde", "我们:wǒmen", "找到:zhǎodào", "认真:rènzhēn", "筛选:shāixuǎn"),
         correctAnswer = "经过,认真,筛选,我们,找到,合适的,供应商",
         illustrationRes = 0,
         audioToSpeak = "经过认真筛选我们找到合适的供应商。"
@@ -140,7 +140,7 @@ val bab251Stage3Part1Exercises = listOf(
         targetTranslation = "Sekolah sedang menyeleksi peserta untuk lomba pidato.",
         targetHanzi = "学校 正在 选拔 参加 演讲 比赛 的 选手",
         targetPinyin = "Xuéxiào zhèngzài xuǎnbá cānjiā yǎnjiǎng bǐsài de xuǎnshǒu",
-        wordChips = listOf("学校:Xuéxiào", "正在:zhèngzài", "选拔:xuǎnbá", "参加:cānjiā", "演讲:yǎnjiǎng", "比赛:bǐsài", "的:de", "选手:xuǎnshǒu"),
+        wordChips = listOf("参加:cānjiā", "学校:Xuéxiào", "的:de", "选拔:xuǎnbá", "演讲:yǎnjiǎng", "选手:xuǎnshǒu", "正在:zhèngzài", "比赛:bǐsài"),
         correctAnswer = "学校,正在,选拔,参加,演讲,比赛,的,选手",
         audioToSpeak = "学校正在选拔参加演讲比赛的选手。"
     )
@@ -255,7 +255,7 @@ val bab251Stage3Part2Exercises = listOf(
         targetPinyin = "Zhèxuéqī wǒ xuǎnxiū le yìmén shèyǐng yìshùkè",
         targetTranslation = "Semester ini saya mengambil satu mata kuliah pilihan seni fotografi.",
         sentenceWithBlank = "Semester ini saya mengambil satu mata kuliah pilihan seni fotografi. (arti 选拔 = ________)",
-        options = listOf("menyeleksi bakat", "warga negara", "demokrasi", "setara"),
+        options = listOf("menyeleksi bakat", "demokrasi", "setara", "warga negara"),
         correctAnswer = "menyeleksi bakat",
         audioToSpeak = "这学期我选修了一门摄影艺术课。"
     ),
@@ -266,7 +266,7 @@ val bab251Stage3Part2Exercises = listOf(
         targetTranslation = "Semester ini saya mengambil satu mata kuliah pilihan seni fotografi.",
         targetHanzi = "这学期 我 选修 了 一门 摄影 艺术课",
         targetPinyin = "Zhèxuéqī wǒ xuǎnxiū le yìmén shèyǐng yìshùkè",
-        wordChips = listOf("这学期:Zhèxuéqī", "我:wǒ", "选修:xuǎnxiū", "了:le", "一门:yìmén", "摄影:shèyǐng", "艺术课:yìshùkè"),
+        wordChips = listOf("选修:xuǎnxiū", "艺术课:yìshùkè", "了:le", "摄影:shèyǐng", "这学期:Zhèxuéqī", "我:wǒ", "一门:yìmén"),
         correctAnswer = "这学期,我,选修,了,一门,摄影,艺术课",
         illustrationRes = 0,
         audioToSpeak = "这学期我选修了一门摄影艺术课。"
@@ -278,7 +278,7 @@ val bab251Stage3Part2Exercises = listOf(
         targetTranslation = "Situs belanja bisa menyaring barang berdasarkan harga.",
         targetHanzi = "购物 网站 可以 按 价格 筛选 商品",
         targetPinyin = "Gòuwù wǎngzhàn kěyǐ àn jiàgé shāixuǎn shāngpǐn",
-        wordChips = listOf("购物:Gòuwù", "网站:wǎngzhàn", "可以:kěyǐ", "按:àn", "价格:jiàgé", "筛选:shāixuǎn", "商品:shāngpǐn"),
+        wordChips = listOf("筛选:shāixuǎn", "商品:shāngpǐn", "按:àn", "价格:jiàgé", "网站:wǎngzhàn", "可以:kěyǐ", "购物:Gòuwù"),
         correctAnswer = "购物,网站,可以,按,价格,筛选,商品",
         audioToSpeak = "购物网站可以按价格筛选商品。"
     )

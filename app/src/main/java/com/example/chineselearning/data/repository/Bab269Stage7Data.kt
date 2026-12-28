@@ -117,7 +117,7 @@ val bab269Stage7Part1Exercises = listOf(
         targetPinyin = "Qīngchèdé xīshuǐ shùnzhe shāngǔ huǎnhuǎn liúrù dàhé",
         targetTranslation = "Air sungai kecil yang jernih mengalir pelan ke sungai besar.",
         sentenceWithBlank = "Air sungai kecil yang jernih mengalir pelan ke sungai besar. (arti 流入 = ________)",
-        options = listOf("mengalir masuk", "masa kini", "sepanjang tahun", "berlanjut"),
+        options = listOf("masa kini", "berlanjut", "sepanjang tahun", "mengalir masuk"),
         correctAnswer = "mengalir masuk",
         audioToSpeak = "清澈的溪水顺着山谷缓缓流入大河。"
     ),
@@ -128,7 +128,7 @@ val bab269Stage7Part1Exercises = listOf(
         targetTranslation = "Air sungai kecil yang jernih mengalir pelan ke sungai besar.",
         targetHanzi = "清澈的 溪水 顺着 山谷 缓缓 流入 大河",
         targetPinyin = "Qīngchèdé xīshuǐ shùnzhe shāngǔ huǎnhuǎn liúrù dàhé",
-        wordChips = listOf("清澈的:Qīngchèdé", "溪水:xīshuǐ", "顺着:shùnzhe", "山谷:shāngǔ", "缓缓:huǎnhuǎn", "流入:liúrù", "大河:dàhé"),
+        wordChips = listOf("大河:dàhé", "清澈的:Qīngchèdé", "缓缓:huǎnhuǎn", "流入:liúrù", "顺着:shùnzhe", "溪水:xīshuǐ", "山谷:shāngǔ"),
         correctAnswer = "清澈的,溪水,顺着,山谷,缓缓,流入,大河",
         illustrationRes = 0,
         audioToSpeak = "清澈的溪水顺着山谷缓缓流入大河。"
@@ -140,7 +140,7 @@ val bab269Stage7Part1Exercises = listOf(
         targetTranslation = "Saat suasana hati kurang baik, mendengar musik bisa mengalihkan perhatian.",
         targetHanzi = "心情 不好 时 听听 音乐 可以 转移 注意力",
         targetPinyin = "Xīnqíng bùhǎo shí tīngting yīnyuè kěyǐ zhuǎnyí zhùyìlì",
-        wordChips = listOf("心情:Xīnqíng", "不好:bùhǎo", "时:shí", "听听:tīngting", "音乐:yīnyuè", "可以:kěyǐ", "转移:zhuǎnyí", "注意力:zhùyìlì"),
+        wordChips = listOf("转移:zhuǎnyí", "听听:tīngting", "音乐:yīnyuè", "心情:Xīnqíng", "可以:kěyǐ", "时:shí", "不好:bùhǎo", "注意力:zhùyìlì"),
         correctAnswer = "心情,不好,时,听听,音乐,可以,转移,注意力",
         audioToSpeak = "心情不好时听听音乐可以转移注意力。"
     )
@@ -255,7 +255,7 @@ val bab269Stage7Part2Exercises = listOf(
         targetPinyin = "Dàyǔ láilín qián gōngzuòrényuán jíshí zhuǎnyí le wùzī",
         targetTranslation = "Sebelum hujan deras datang, petugas segera memindahkan barang persediaan.",
         sentenceWithBlank = "Sebelum hujan deras datang, petugas segera memindahkan barang persediaan. (arti 流入 = ________)",
-        options = listOf("mengalir masuk", "masa kini", "sepanjang tahun", "berlanjut"),
+        options = listOf("masa kini", "berlanjut", "sepanjang tahun", "mengalir masuk"),
         correctAnswer = "mengalir masuk",
         audioToSpeak = "大雨来临前工作人员及时转移了物资。"
     ),
@@ -266,7 +266,7 @@ val bab269Stage7Part2Exercises = listOf(
         targetTranslation = "Sebelum hujan deras datang, petugas segera memindahkan barang persediaan.",
         targetHanzi = "大雨 来临 前 工作人员 及时 转移 了 物资",
         targetPinyin = "Dàyǔ láilín qián gōngzuòrényuán jíshí zhuǎnyí le wùzī",
-        wordChips = listOf("大雨:Dàyǔ", "来临:láilín", "前:qián", "工作人员:gōngzuòrényuán", "及时:jíshí", "转移:zhuǎnyí", "了:le", "物资:wùzī"),
+        wordChips = listOf("前:qián", "大雨:Dàyǔ", "物资:wùzī", "转移:zhuǎnyí", "了:le", "及时:jíshí", "来临:láilín", "工作人员:gōngzuòrényuán"),
         correctAnswer = "大雨,来临,前,工作人员,及时,转移,了,物资",
         illustrationRes = 0,
         audioToSpeak = "大雨来临前工作人员及时转移了物资。"
@@ -278,7 +278,7 @@ val bab269Stage7Part2Exercises = listOf(
         targetTranslation = "Air salju yang mencair mengalir masuk ke waduk di hilir.",
         targetHanzi = "融化的 雪水 汇成 小溪 流入 下游 水库",
         targetPinyin = "Rónghuàde xuěshuǐ huìchéng xiǎoxī liúrù xiàyóu shuǐkù",
-        wordChips = listOf("融化的:Rónghuàde", "雪水:xuěshuǐ", "汇成:huìchéng", "小溪:xiǎoxī", "流入:liúrù", "下游:xiàyóu", "水库:shuǐkù"),
+        wordChips = listOf("水库:shuǐkù", "雪水:xuěshuǐ", "流入:liúrù", "融化的:Rónghuàde", "汇成:huìchéng", "小溪:xiǎoxī", "下游:xiàyóu"),
         correctAnswer = "融化的,雪水,汇成,小溪,流入,下游,水库",
         audioToSpeak = "融化的雪水汇成小溪流入下游水库。"
     )

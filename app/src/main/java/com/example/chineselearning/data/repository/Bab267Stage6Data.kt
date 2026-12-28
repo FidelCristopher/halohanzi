@@ -117,7 +117,7 @@ val bab267Stage6Part1Exercises = listOf(
         targetPinyin = "Huānyíng dàjiā jījí tíchū shǐyòng tǐyàn hé fǎnkuì",
         targetTranslation = "Kami menyambut masukan dan umpan balik pengalaman penggunaan dari semua.",
         sentenceWithBlank = "Kami menyambut masukan dan umpan balik pengalaman penggunaan dari semua. (arti 反馈 = ________)",
-        options = listOf("umpan balik", "meskipun", "kalaupun", "walaupun"),
+        options = listOf("umpan balik", "walaupun", "meskipun", "kalaupun"),
         correctAnswer = "umpan balik",
         audioToSpeak = "欢迎大家积极提出使用体验和反馈。"
     ),
@@ -128,7 +128,7 @@ val bab267Stage6Part1Exercises = listOf(
         targetTranslation = "Kami menyambut masukan dan umpan balik pengalaman penggunaan dari semua.",
         targetHanzi = "欢迎 大家 积极 提出 使用 体验 和 反馈",
         targetPinyin = "Huānyíng dàjiā jījí tíchū shǐyòng tǐyàn hé fǎnkuì",
-        wordChips = listOf("欢迎:Huānyíng", "大家:dàjiā", "积极:jījí", "提出:tíchū", "使用:shǐyòng", "体验:tǐyàn", "和:hé", "反馈:fǎnkuì"),
+        wordChips = listOf("和:hé", "使用:shǐyòng", "体验:tǐyàn", "欢迎:Huānyíng", "提出:tíchū", "反馈:fǎnkuì", "积极:jījí", "大家:dàjiā"),
         correctAnswer = "欢迎,大家,积极,提出,使用,体验,和,反馈",
         illustrationRes = 0,
         audioToSpeak = "欢迎大家积极提出使用体验和反馈。"
@@ -140,7 +140,7 @@ val bab267Stage6Part1Exercises = listOf(
         targetTranslation = "Segera mengulang setelah belajar kosakata baru dapat memantapkan ingatan.",
         targetHanzi = "学完 新 单词 及时 复习 能 巩固 记忆",
         targetPinyin = "Xuéwán xīn dāncí jíshí fùxí néng gǒnggù jìyì",
-        wordChips = listOf("学完:Xuéwán", "新:xīn", "单词:dāncí", "及时:jíshí", "复习:fùxí", "能:néng", "巩固:gǒnggù", "记忆:jìyì"),
+        wordChips = listOf("单词:dāncí", "记忆:jìyì", "巩固:gǒnggù", "及时:jíshí", "学完:Xuéwán", "新:xīn", "复习:fùxí", "能:néng"),
         correctAnswer = "学完,新,单词,及时,复习,能,巩固,记忆",
         audioToSpeak = "学完新单词及时复习能巩固记忆。"
     )
@@ -255,7 +255,7 @@ val bab267Stage6Part2Exercises = listOf(
         targetPinyin = "Duìyú fāxiànde wèntí wǒmen huì jíshí jiāyǐ gǎijìn",
         targetTranslation = "Terhadap masalah yang ditemukan, kami akan segera melakukan perbaikan.",
         sentenceWithBlank = "Terhadap masalah yang ditemukan, kami akan segera melakukan perbaikan. (arti 巩固 = ________)",
-        options = listOf("memperkuat", "meskipun", "kalaupun", "walaupun"),
+        options = listOf("walaupun", "memperkuat", "meskipun", "kalaupun"),
         correctAnswer = "memperkuat",
         audioToSpeak = "对于发现的问题我们会及时加以改进。"
     ),
@@ -266,7 +266,7 @@ val bab267Stage6Part2Exercises = listOf(
         targetTranslation = "Terhadap masalah yang ditemukan, kami akan segera melakukan perbaikan.",
         targetHanzi = "对于 发现的 问题 我们 会 及时 加以 改进",
         targetPinyin = "Duìyú fāxiànde wèntí wǒmen huì jíshí jiāyǐ gǎijìn",
-        wordChips = listOf("对于:Duìyú", "发现的:fāxiànde", "问题:wèntí", "我们:wǒmen", "会:huì", "及时:jíshí", "加以:jiāyǐ", "改进:gǎijìn"),
+        wordChips = listOf("发现的:fāxiànde", "对于:Duìyú", "会:huì", "及时:jíshí", "问题:wèntí", "我们:wǒmen", "加以:jiāyǐ", "改进:gǎijìn"),
         correctAnswer = "对于,发现的,问题,我们,会,及时,加以,改进",
         illustrationRes = 0,
         audioToSpeak = "对于发现的问题我们会及时加以改进。"
@@ -278,7 +278,7 @@ val bab267Stage6Part2Exercises = listOf(
         targetTranslation = "Umpan balik pelanggan terhadap layanan baru ini sangat positif.",
         targetHanzi = "客户对 这款 新 服务 的 反馈 非常 正面",
         targetPinyin = "Kèhùduì zhèkuǎn xīn fúwù de fǎnkuì fēicháng zhèngmiàn",
-        wordChips = listOf("客户对:Kèhùduì", "这款:zhèkuǎn", "新:xīn", "服务:fúwù", "的:de", "反馈:fǎnkuì", "非常:fēicháng", "正面:zhèngmiàn"),
+        wordChips = listOf("客户对:Kèhùduì", "新:xīn", "反馈:fǎnkuì", "的:de", "正面:zhèngmiàn", "非常:fēicháng", "这款:zhèkuǎn", "服务:fúwù"),
         correctAnswer = "客户对,这款,新,服务,的,反馈,非常,正面",
         audioToSpeak = "客户对这款新服务的反馈非常正面。"
     )

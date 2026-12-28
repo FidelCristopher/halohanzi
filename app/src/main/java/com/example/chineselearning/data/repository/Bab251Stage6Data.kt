@@ -117,7 +117,7 @@ val bab251Stage6Part1Exercises = listOf(
         targetPinyin = "Tā píngjiè yōuyì de chéngjì huòdéle jiǎngxuéjīn",
         targetTranslation = "Dia meraih beasiswa berkat prestasi yang sangat cemerlang.",
         sentenceWithBlank = "Dia meraih beasiswa berkat prestasi yang sangat cemerlang. (arti 优异 = ________)",
-        options = listOf("sangat unggul", "warga negara", "demokrasi", "setara"),
+        options = listOf("demokrasi", "warga negara", "setara", "sangat unggul"),
         correctAnswer = "sangat unggul",
         audioToSpeak = "他凭借优异的成绩获得了奖学金。"
     ),
@@ -128,7 +128,7 @@ val bab251Stage6Part1Exercises = listOf(
         targetTranslation = "Dia meraih beasiswa berkat prestasi yang sangat cemerlang.",
         targetHanzi = "他 凭借 优异 的 成绩 获得了 奖学金",
         targetPinyin = "Tā píngjiè yōuyì de chéngjì huòdéle jiǎngxuéjīn",
-        wordChips = listOf("他:Tā", "凭借:píngjiè", "优异:yōuyì", "的:de", "成绩:chéngjì", "获得了:huòdéle", "奖学金:jiǎngxuéjīn"),
+        wordChips = listOf("优异:yōuyì", "凭借:píngjiè", "的:de", "他:Tā", "获得了:huòdéle", "奖学金:jiǎngxuéjīn", "成绩:chéngjì"),
         correctAnswer = "他,凭借,优异,的,成绩,获得了,奖学金",
         illustrationRes = 0,
         audioToSpeak = "他凭借优异的成绩获得了奖学金。"
@@ -140,7 +140,7 @@ val bab251Stage6Part1Exercises = listOf(
         targetTranslation = "Harga makanan di restoran ini termasuk tingkat menengah.",
         targetHanzi = "这家 餐厅 的 消费 属于 中等 水平",
         targetPinyin = "Zhèjiā cāntīng de xiāofèi shǔyú zhōngděng shuǐpíng",
-        wordChips = listOf("这家:Zhèjiā", "餐厅:cāntīng", "的:de", "消费:xiāofèi", "属于:shǔyú", "中等:zhōngděng", "水平:shuǐpíng"),
+        wordChips = listOf("这家:Zhèjiā", "中等:zhōngděng", "的:de", "属于:shǔyú", "餐厅:cāntīng", "水平:shuǐpíng", "消费:xiāofèi"),
         correctAnswer = "这家,餐厅,的,消费,属于,中等,水平",
         audioToSpeak = "这家餐厅的消费属于中等水平。"
     )
@@ -255,7 +255,7 @@ val bab251Stage6Part2Exercises = listOf(
         targetPinyin = "Méiyǔ jìjié kōngqì shīdù hěndà yīfu nángān",
         targetTranslation = "Musim hujan kelembapan udara tinggi sehingga baju sulit kering.",
         sentenceWithBlank = "Musim hujan kelembapan udara tinggi sehingga baju sulit kering. (arti 中等 = ________)",
-        options = listOf("menengah", "warga negara", "demokrasi", "setara"),
+        options = listOf("demokrasi", "warga negara", "menengah", "setara"),
         correctAnswer = "menengah",
         audioToSpeak = "梅雨季节空气湿度很大衣服难干。"
     ),
@@ -266,7 +266,7 @@ val bab251Stage6Part2Exercises = listOf(
         targetTranslation = "Musim hujan kelembapan udara tinggi sehingga baju sulit kering.",
         targetHanzi = "梅雨 季节 空气 湿度 很大 衣服 难干",
         targetPinyin = "Méiyǔ jìjié kōngqì shīdù hěndà yīfu nángān",
-        wordChips = listOf("梅雨:Méiyǔ", "季节:jìjié", "空气:kōngqì", "湿度:shīdù", "很大:hěndà", "衣服:yīfu", "难干:nángān"),
+        wordChips = listOf("空气:kōngqì", "季节:jìjié", "衣服:yīfu", "湿度:shīdù", "梅雨:Méiyǔ", "很大:hěndà", "难干:nángān"),
         correctAnswer = "梅雨,季节,空气,湿度,很大,衣服,难干",
         illustrationRes = 0,
         audioToSpeak = "梅雨季节空气湿度很大衣服难干。"
@@ -278,7 +278,7 @@ val bab251Stage6Part2Exercises = listOf(
         targetTranslation = "Dia tampil sangat cemerlang dalam lomba bahasa Inggris kali ini.",
         targetHanzi = "他在 这次 英语 比赛 中 表现 非常 优异",
         targetPinyin = "Tāzài zhècì Yīngyǔ bǐsài zhōng biǎoxiàn fēicháng yōuyì",
-        wordChips = listOf("他在:Tāzài", "这次:zhècì", "英语:Yīngyǔ", "比赛:bǐsài", "中:zhōng", "表现:biǎoxiàn", "非常:fēicháng", "优异:yōuyì"),
+        wordChips = listOf("优异:yōuyì", "中:zhōng", "这次:zhècì", "他在:Tāzài", "比赛:bǐsài", "非常:fēicháng", "表现:biǎoxiàn", "英语:Yīngyǔ"),
         correctAnswer = "他在,这次,英语,比赛,中,表现,非常,优异",
         audioToSpeak = "他在这次英语比赛中表现非常优异。"
     )

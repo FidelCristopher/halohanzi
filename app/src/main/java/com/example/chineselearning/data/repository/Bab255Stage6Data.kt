@@ -117,7 +117,7 @@ val bab255Stage6Part1Exercises = listOf(
         targetPinyin = "Zhǐyào tāshi fùchū nǔlì zǒnghuì yǒu huíbào de",
         targetTranslation = "Asal berusaha dengan tekun, pasti akan ada hasilnya.",
         sentenceWithBlank = "Asal berusaha dengan tekun, pasti akan ada hasilnya. (arti 回报 = ________)",
-        options = listOf("balasan", "media baru", "multimedia", "penyiar"),
+        options = listOf("media baru", "balasan", "multimedia", "penyiar"),
         correctAnswer = "balasan",
         audioToSpeak = "只要踏实付出努力总会有回报的。"
     ),
@@ -128,7 +128,7 @@ val bab255Stage6Part1Exercises = listOf(
         targetTranslation = "Asal berusaha dengan tekun, pasti akan ada hasilnya.",
         targetHanzi = "只要 踏实 付出 努力 总会 有 回报 的",
         targetPinyin = "Zhǐyào tāshi fùchū nǔlì zǒnghuì yǒu huíbào de",
-        wordChips = listOf("只要:Zhǐyào", "踏实:tāshi", "付出:fùchū", "努力:nǔlì", "总会:zǒnghuì", "有:yǒu", "回报:huíbào", "的:de"),
+        wordChips = listOf("的:de", "只要:Zhǐyào", "努力:nǔlì", "回报:huíbào", "总会:zǒnghuì", "有:yǒu", "付出:fùchū", "踏实:tāshi"),
         correctAnswer = "只要,踏实,付出,努力,总会,有,回报,的",
         illustrationRes = 0,
         audioToSpeak = "只要踏实付出努力总会有回报的。"
@@ -140,7 +140,7 @@ val bab255Stage6Part1Exercises = listOf(
         targetTranslation = "Anak anjing ini sangat patuh, disuruh duduk langsung duduk.",
         targetHanzi = "这只 小狗 非常 听话 叫它 坐下 就 坐下",
         targetPinyin = "Zhèzhī xiǎogǒu fēicháng tīnghuà jiàotā zuòxià jiù zuòxià",
-        wordChips = listOf("这只:Zhèzhī", "小狗:xiǎogǒu", "非常:fēicháng", "听话:tīnghuà", "叫它:jiàotā", "坐下:zuòxià", "就:jiù", "坐下:zuòxià"),
+        wordChips = listOf("坐下:zuòxià", "小狗:xiǎogǒu", "这只:Zhèzhī", "叫它:jiàotā", "坐下:zuòxià", "就:jiù", "非常:fēicháng", "听话:tīnghuà"),
         correctAnswer = "这只,小狗,非常,听话,叫它,坐下,就,坐下",
         audioToSpeak = "这只小狗非常听话叫它坐下就坐下。"
     )
@@ -255,7 +255,7 @@ val bab255Stage6Part2Exercises = listOf(
         targetPinyin = "Shūfáng lǐde záwù tàiduō zhōumò děi zhěnglǐ yíxià",
         targetTranslation = "Barang campur aduk di ruang belajar terlalu banyak, akhir pekan harus dirapikan.",
         sentenceWithBlank = "Barang campur aduk di ruang belajar terlalu banyak, akhir pekan harus dirapikan. (arti 听话 = ________)",
-        options = listOf("patuh", "media baru", "multimedia", "penyiar"),
+        options = listOf("penyiar", "patuh", "multimedia", "media baru"),
         correctAnswer = "patuh",
         audioToSpeak = "书房里的杂物太多周末得整理一下。"
     ),
@@ -266,7 +266,7 @@ val bab255Stage6Part2Exercises = listOf(
         targetTranslation = "Barang campur aduk di ruang belajar terlalu banyak, akhir pekan harus dirapikan.",
         targetHanzi = "书房 里的 杂物 太多 周末 得 整理 一下",
         targetPinyin = "Shūfáng lǐde záwù tàiduō zhōumò děi zhěnglǐ yíxià",
-        wordChips = listOf("书房:Shūfáng", "里的:lǐde", "杂物:záwù", "太多:tàiduō", "周末:zhōumò", "得:děi", "整理:zhěnglǐ", "一下:yíxià"),
+        wordChips = listOf("杂物:záwù", "书房:Shūfáng", "里的:lǐde", "太多:tàiduō", "整理:zhěnglǐ", "得:děi", "周末:zhōumò", "一下:yíxià"),
         correctAnswer = "书房,里的,杂物,太多,周末,得,整理,一下",
         illustrationRes = 0,
         audioToSpeak = "书房里的杂物太多周末得整理一下。"
@@ -278,7 +278,7 @@ val bab255Stage6Part2Exercises = listOf(
         targetTranslation = "Setelah dewasa saya ingin membalas jasa orang tua dengan baik.",
         targetHanzi = "长大了 我 要 好好 回报 父母 的 养育之恩",
         targetPinyin = "Zhǎngdàle wǒ yào hǎohāo huíbào fùmǔ de yǎngyùzhī'ēn",
-        wordChips = listOf("长大了:Zhǎngdàle", "我:wǒ", "要:yào", "好好:hǎohāo", "回报:huíbào", "父母:fùmǔ", "的:de", "养育之恩:yǎngyùzhī'ēn"),
+        wordChips = listOf("养育之恩:yǎngyùzhī'ēn", "长大了:Zhǎngdàle", "父母:fùmǔ", "好好:hǎohāo", "的:de", "我:wǒ", "要:yào", "回报:huíbào"),
         correctAnswer = "长大了,我,要,好好,回报,父母,的,养育之恩",
         audioToSpeak = "长大了我要好好回报父母的养育之恩。"
     )

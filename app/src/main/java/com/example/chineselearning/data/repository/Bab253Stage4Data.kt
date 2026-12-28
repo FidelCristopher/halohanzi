@@ -117,7 +117,7 @@ val bab253Stage4Part1Exercises = listOf(
         targetPinyin = "Jīngguò dàjiā nǔlì zhōngyú dǎkāi le xīn júmiàn",
         targetTranslation = "Berkat usaha semua orang, akhirnya terbuka situasi baru yang cerah.",
         sentenceWithBlank = "Berkat usaha semua orang, akhirnya terbuka situasi baru yang cerah. (arti 局面 = ________)",
-        options = listOf("situasi", "lokal", "wilayah", "wilayah perairan laut"),
+        options = listOf("wilayah perairan laut", "situasi", "wilayah", "lokal"),
         correctAnswer = "situasi",
         audioToSpeak = "经过大家努力终于打开了新局面。"
     ),
@@ -128,7 +128,7 @@ val bab253Stage4Part1Exercises = listOf(
         targetTranslation = "Berkat usaha semua orang, akhirnya terbuka situasi baru yang cerah.",
         targetHanzi = "经过 大家 努力 终于 打开 了 新 局面",
         targetPinyin = "Jīngguò dàjiā nǔlì zhōngyú dǎkāi le xīn júmiàn",
-        wordChips = listOf("经过:Jīngguò", "大家:dàjiā", "努力:nǔlì", "终于:zhōngyú", "打开:dǎkāi", "了:le", "新:xīn", "局面:júmiàn"),
+        wordChips = listOf("新:xīn", "大家:dàjiā", "了:le", "经过:Jīngguò", "局面:júmiàn", "终于:zhōngyú", "努力:nǔlì", "打开:dǎkāi"),
         correctAnswer = "经过,大家,努力,终于,打开,了,新,局面",
         illustrationRes = 0,
         audioToSpeak = "经过大家努力终于打开了新局面。"
@@ -140,7 +140,7 @@ val bab253Stage4Part1Exercises = listOf(
         targetTranslation = "Setelah makan malam, Ayah dan saya bermain dua babak catur Tiongkok.",
         targetHanzi = "晚饭 后 爸爸 和我 下了 两 局 象棋",
         targetPinyin = "Wǎnfàn hòu bàba héwǒ xiàle liǎng jú xiàngqí",
-        wordChips = listOf("晚饭:Wǎnfàn", "后:hòu", "爸爸:bàba", "和我:héwǒ", "下了:xiàle", "两:liǎng", "局:jú", "象棋:xiàngqí"),
+        wordChips = listOf("晚饭:Wǎnfàn", "爸爸:bàba", "象棋:xiàngqí", "下了:xiàle", "两:liǎng", "和我:héwǒ", "局:jú", "后:hòu"),
         correctAnswer = "晚饭,后,爸爸,和我,下了,两,局,象棋",
         audioToSpeak = "晚饭后爸爸和我下了两局象棋。"
     )
@@ -255,7 +255,7 @@ val bab253Stage4Part2Exercises = listOf(
         targetPinyin = "Zhèbù diànyǐng de zhǔjué yǎnjì fēicháng zìrán gǎnrén",
         targetTranslation = "Akting tokoh utama film ini sangat alami dan menyentuh.",
         sentenceWithBlank = "Akting tokoh utama film ini sangat alami dan menyentuh. (arti 局 = ________)",
-        options = listOf("babak", "lokal", "wilayah", "wilayah perairan laut"),
+        options = listOf("babak", "wilayah", "lokal", "wilayah perairan laut"),
         correctAnswer = "babak",
         audioToSpeak = "这部电影的主角演技非常自然感人。"
     ),
@@ -266,7 +266,7 @@ val bab253Stage4Part2Exercises = listOf(
         targetTranslation = "Akting tokoh utama film ini sangat alami dan menyentuh.",
         targetHanzi = "这部 电影 的 主角 演技 非常 自然 感人",
         targetPinyin = "Zhèbù diànyǐng de zhǔjué yǎnjì fēicháng zìrán gǎnrén",
-        wordChips = listOf("这部:Zhèbù", "电影:diànyǐng", "的:de", "主角:zhǔjué", "演技:yǎnjì", "非常:fēicháng", "自然:zìrán", "感人:gǎnrén"),
+        wordChips = listOf("主角:zhǔjué", "演技:yǎnjì", "非常:fēicháng", "的:de", "感人:gǎnrén", "自然:zìrán", "电影:diànyǐng", "这部:Zhèbù"),
         correctAnswer = "这部,电影,的,主角,演技,非常,自然,感人",
         illustrationRes = 0,
         audioToSpeak = "这部电影的主角演技非常自然感人。"
@@ -278,7 +278,7 @@ val bab253Stage4Part2Exercises = listOf(
         targetTranslation = "Hari ini ulang tahunmu, kamulah bintang utama pestanya.",
         targetHanzi = "今天 是你 生日 你 就是 派对 的 主角",
         targetPinyin = "Jīntiān shìnǐ shēngrì nǐ jiùshì pàiduì de zhǔjué",
-        wordChips = listOf("今天:Jīntiān", "是你:shìnǐ", "生日:shēngrì", "你:nǐ", "就是:jiùshì", "派对:pàiduì", "的:de", "主角:zhǔjué"),
+        wordChips = listOf("主角:zhǔjué", "是你:shìnǐ", "就是:jiùshì", "的:de", "派对:pàiduì", "生日:shēngrì", "你:nǐ", "今天:Jīntiān"),
         correctAnswer = "今天,是你,生日,你,就是,派对,的,主角",
         audioToSpeak = "今天是你生日你就是派对的主角。"
     )

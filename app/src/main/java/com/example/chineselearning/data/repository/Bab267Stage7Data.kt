@@ -117,7 +117,7 @@ val bab267Stage7Part1Exercises = listOf(
         targetPinyin = "Nàzuò pòjiùde lǎocāngkù shànggèyuè yǐjīng chāichú le",
         targetTranslation = "Gudang tua yang rusak itu bulan lalu sudah dibongkar.",
         sentenceWithBlank = "Gudang tua yang rusak itu bulan lalu sudah dibongkar. (arti 拆除 = ________)",
-        options = listOf("membongkar", "meskipun", "kalaupun", "walaupun"),
+        options = listOf("walaupun", "kalaupun", "meskipun", "membongkar"),
         correctAnswer = "membongkar",
         audioToSpeak = "那座破旧的老仓库上个月已经拆除了。"
     ),
@@ -128,7 +128,7 @@ val bab267Stage7Part1Exercises = listOf(
         targetTranslation = "Gudang tua yang rusak itu bulan lalu sudah dibongkar.",
         targetHanzi = "那座 破旧的 老仓库 上个月 已经 拆除 了",
         targetPinyin = "Nàzuò pòjiùde lǎocāngkù shànggèyuè yǐjīng chāichú le",
-        wordChips = listOf("那座:Nàzuò", "破旧的:pòjiùde", "老仓库:lǎocāngkù", "上个月:shànggèyuè", "已经:yǐjīng", "拆除:chāichú", "了:le"),
+        wordChips = listOf("老仓库:lǎocāngkù", "上个月:shànggèyuè", "那座:Nàzuò", "了:le", "已经:yǐjīng", "拆除:chāichú", "破旧的:pòjiùde"),
         correctAnswer = "那座,破旧的,老仓库,上个月,已经,拆除,了",
         illustrationRes = 0,
         audioToSpeak = "那座破旧的老仓库上个月已经拆除了。"
@@ -140,7 +140,7 @@ val bab267Stage7Part1Exercises = listOf(
         targetTranslation = "Karena pindah ke luar kota, dia berencana mengalihkan kedai kopi ini.",
         targetHanzi = "他 因为 搬去 外地 打算 转让 这家 咖啡馆",
         targetPinyin = "Tā yīnwèi bānqù wàidì dǎsuàn zhuǎnràng zhèjiā kāfēiguǎn",
-        wordChips = listOf("他:Tā", "因为:yīnwèi", "搬去:bānqù", "外地:wàidì", "打算:dǎsuàn", "转让:zhuǎnràng", "这家:zhèjiā", "咖啡馆:kāfēiguǎn"),
+        wordChips = listOf("因为:yīnwèi", "咖啡馆:kāfēiguǎn", "搬去:bānqù", "这家:zhèjiā", "他:Tā", "转让:zhuǎnràng", "外地:wàidì", "打算:dǎsuàn"),
         correctAnswer = "他,因为,搬去,外地,打算,转让,这家,咖啡馆",
         audioToSpeak = "他因为搬去外地打算转让这家咖啡馆。"
     )
@@ -255,7 +255,7 @@ val bab267Stage7Part2Exercises = listOf(
         targetPinyin = "Wǒyǒu liǎngzhāng yīnyuèhuì ménpiào línshí qùbùliǎo xiǎng zhuǎnràng",
         targetTranslation = "Saya punya dua tiket konser tapi berhalangan hadir, ingin saya oper.",
         sentenceWithBlank = "Saya punya dua tiket konser tapi berhalangan hadir, ingin saya oper. (arti 拆除 = ________)",
-        options = listOf("membongkar", "meskipun", "kalaupun", "walaupun"),
+        options = listOf("kalaupun", "meskipun", "membongkar", "walaupun"),
         correctAnswer = "membongkar",
         audioToSpeak = "我有两张音乐会门票临时去不了想转让。"
     ),
@@ -266,7 +266,7 @@ val bab267Stage7Part2Exercises = listOf(
         targetTranslation = "Saya punya dua tiket konser tapi berhalangan hadir, ingin saya oper.",
         targetHanzi = "我有 两张 音乐会 门票 临时 去不了 想 转让",
         targetPinyin = "Wǒyǒu liǎngzhāng yīnyuèhuì ménpiào línshí qùbùliǎo xiǎng zhuǎnràng",
-        wordChips = listOf("我有:Wǒyǒu", "两张:liǎngzhāng", "音乐会:yīnyuèhuì", "门票:ménpiào", "临时:línshí", "去不了:qùbùliǎo", "想:xiǎng", "转让:zhuǎnràng"),
+        wordChips = listOf("我有:Wǒyǒu", "转让:zhuǎnràng", "想:xiǎng", "两张:liǎngzhāng", "去不了:qùbùliǎo", "门票:ménpiào", "临时:línshí", "音乐会:yīnyuèhuì"),
         correctAnswer = "我有,两张,音乐会,门票,临时,去不了,想,转让",
         illustrationRes = 0,
         audioToSpeak = "我有两张音乐会门票临时去不了想转让。"
@@ -278,7 +278,7 @@ val bab267Stage7Part2Exercises = listOf(
         targetTranslation = "Setelah perancah dinding luar dibongkar, gedung baru tampak megah.",
         targetHanzi = "拆除外墙 脚手架 后 新 大楼 显得 格外 气派",
         targetPinyin = "Chāichúwàiqiáng jiǎoshǒujià hòu xīn dàlóu xiǎnde géwài qìpài",
-        wordChips = listOf("拆除外墙:Chāichúwàiqiáng", "脚手架:jiǎoshǒujià", "后:hòu", "新:xīn", "大楼:dàlóu", "显得:xiǎnde", "格外:géwài", "气派:qìpài"),
+        wordChips = listOf("显得:xiǎnde", "格外:géwài", "新:xīn", "脚手架:jiǎoshǒujià", "拆除外墙:Chāichúwàiqiáng", "大楼:dàlóu", "后:hòu", "气派:qìpài"),
         correctAnswer = "拆除外墙,脚手架,后,新,大楼,显得,格外,气派",
         audioToSpeak = "拆除外墙脚手架后新大楼显得格外气派。"
     )

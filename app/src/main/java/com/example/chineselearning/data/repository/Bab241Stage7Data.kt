@@ -117,7 +117,7 @@ val bab241Stage7Part1Exercises = listOf(
         targetPinyin = "Zǒulù shí yào tǐngqǐ xiōng bǎochí liánghǎo zīshì",
         targetTranslation = "Saat berjalan, busungkan dada untuk menjaga postur tubuh yang baik.",
         sentenceWithBlank = "Saat berjalan, busungkan dada untuk menjaga postur tubuh yang baik. (arti 胸 = ________)",
-        options = listOf("dada", "pembagian kerja", "berkoordinasi", "pengawas"),
+        options = listOf("dada", "pembagian kerja", "pengawas", "berkoordinasi"),
         correctAnswer = "dada",
         audioToSpeak = "走路时要挺起胸保持良好姿势。"
     ),
@@ -128,7 +128,7 @@ val bab241Stage7Part1Exercises = listOf(
         targetTranslation = "Saat berjalan, busungkan dada untuk menjaga postur tubuh yang baik.",
         targetHanzi = "走路 时 要 挺起 胸 保持 良好 姿势",
         targetPinyin = "Zǒulù shí yào tǐngqǐ xiōng bǎochí liánghǎo zīshì",
-        wordChips = listOf("走路:Zǒulù", "时:shí", "要:yào", "挺起:tǐngqǐ", "胸:xiōng", "保持:bǎochí", "良好:liánghǎo", "姿势:zīshì"),
+        wordChips = listOf("挺起:tǐngqǐ", "良好:liánghǎo", "时:shí", "要:yào", "走路:Zǒulù", "胸:xiōng", "保持:bǎochí", "姿势:zīshì"),
         correctAnswer = "走路,时,要,挺起,胸,保持,良好,姿势",
         illustrationRes = 0,
         audioToSpeak = "走路时要挺起胸保持良好姿势。"
@@ -140,7 +140,7 @@ val bab241Stage7Part1Exercises = listOf(
         targetTranslation = "Banyak makan sayuran membantu menjaga kesehatan pembuluh darah.",
         targetHanzi = "多 吃 蔬菜 有助于 保护 血管 健康",
         targetPinyin = "Duō chī shūcài yǒuzhùyú bǎohù xuèguǎn jiànkāng",
-        wordChips = listOf("多:Duō", "吃:chī", "蔬菜:shūcài", "有助于:yǒuzhùyú", "保护:bǎohù", "血管:xuèguǎn", "健康:jiànkāng"),
+        wordChips = listOf("蔬菜:shūcài", "有助于:yǒuzhùyú", "血管:xuèguǎn", "吃:chī", "保护:bǎohù", "健康:jiànkāng", "多:Duō"),
         correctAnswer = "多,吃,蔬菜,有助于,保护,血管,健康",
         audioToSpeak = "多吃蔬菜有助于保护血管健康。"
     )
@@ -255,7 +255,7 @@ val bab241Stage7Part2Exercises = listOf(
         targetPinyin = "Shìdù yùndòng néng ràng xuèguǎn gèng yǒu tánxìng",
         targetTranslation = "Olahraga teratur dapat membuat pembuluh darah lebih elastis.",
         sentenceWithBlank = "Olahraga teratur dapat membuat pembuluh darah lebih elastis. (arti 胸 = ________)",
-        options = listOf("dada", "pembagian kerja", "berkoordinasi", "pengawas"),
+        options = listOf("pembagian kerja", "dada", "berkoordinasi", "pengawas"),
         correctAnswer = "dada",
         audioToSpeak = "适度运动能让血管更有弹性。"
     ),
@@ -266,7 +266,7 @@ val bab241Stage7Part2Exercises = listOf(
         targetTranslation = "Olahraga teratur dapat membuat pembuluh darah lebih elastis.",
         targetHanzi = "适度 运动 能 让 血管 更 有 弹性",
         targetPinyin = "Shìdù yùndòng néng ràng xuèguǎn gèng yǒu tánxìng",
-        wordChips = listOf("适度:Shìdù", "运动:yùndòng", "能:néng", "让:ràng", "血管:xuèguǎn", "更:gèng", "有:yǒu", "弹性:tánxìng"),
+        wordChips = listOf("血管:xuèguǎn", "更:gèng", "让:ràng", "有:yǒu", "能:néng", "运动:yùndòng", "适度:Shìdù", "弹性:tánxìng"),
         correctAnswer = "适度,运动,能,让,血管,更,有,弹性",
         illustrationRes = 0,
         audioToSpeak = "适度运动能让血管更有弹性。"
@@ -278,7 +278,7 @@ val bab241Stage7Part2Exercises = listOf(
         targetTranslation = "Dia menepuk dadanya dan berkata dengan percaya diri bahwa tidak masalah.",
         targetHanzi = "他 拍了拍 胸 自信地 表示 没问题",
         targetPinyin = "Tā pāilepāi xiōng zìxìnde biǎoshì méiwèntí",
-        wordChips = listOf("他:Tā", "拍了拍:pāilepāi", "胸:xiōng", "自信地:zìxìnde", "表示:biǎoshì", "没问题:méiwèntí"),
+        wordChips = listOf("他:Tā", "拍了拍:pāilepāi", "胸:xiōng", "自信地:zìxìnde", "没问题:méiwèntí", "表示:biǎoshì"),
         correctAnswer = "他,拍了拍,胸,自信地,表示,没问题",
         audioToSpeak = "他拍了拍胸自信地表示没问题。"
     )

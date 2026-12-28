@@ -117,7 +117,7 @@ val bab274Stage7Part1Exercises = listOf(
         targetPinyin = "Dōngtiān shàizhe tàiyánghē rèchá xīnlǐ nuǎn hōnghōng de",
         targetTranslation = "Musim dingin berjemur sambil minum teh panas, hati terasa hangat sekali.",
         sentenceWithBlank = "Musim dingin berjemur sambil minum teh panas, hati terasa hangat sekali. (arti 暖 = ________)",
-        options = listOf("hangat", "sangat krusial", "sebagaimana diketahui umum", "segala aspek"),
+        options = listOf("sangat krusial", "hangat", "segala aspek", "sebagaimana diketahui umum"),
         correctAnswer = "hangat",
         audioToSpeak = "冬天晒着太阳喝热茶心里暖烘烘的。"
     ),
@@ -128,7 +128,7 @@ val bab274Stage7Part1Exercises = listOf(
         targetTranslation = "Musim dingin berjemur sambil minum teh panas, hati terasa hangat sekali.",
         targetHanzi = "冬天 晒着 太阳喝 热茶 心里 暖 烘烘 的",
         targetPinyin = "Dōngtiān shàizhe tàiyánghē rèchá xīnlǐ nuǎn hōnghōng de",
-        wordChips = listOf("冬天:Dōngtiān", "晒着:shàizhe", "太阳喝:tàiyánghē", "热茶:rèchá", "心里:xīnlǐ", "暖:nuǎn", "烘烘:hōnghōng", "的:de"),
+        wordChips = listOf("太阳喝:tàiyánghē", "烘烘:hōnghōng", "晒着:shàizhe", "热茶:rèchá", "的:de", "暖:nuǎn", "心里:xīnlǐ", "冬天:Dōngtiān"),
         correctAnswer = "冬天,晒着,太阳喝,热茶,心里,暖,烘烘,的",
         illustrationRes = 0,
         audioToSpeak = "冬天晒着太阳喝热茶心里暖烘烘的。"
@@ -140,7 +140,7 @@ val bab274Stage7Part1Exercises = listOf(
         targetTranslation = "Pagi hari roti panggang diolesi sedikit selai stroberi sangat lezat.",
         targetHanzi = "早上 烤面包 涂 一点 草莓 酱 特别 好吃",
         targetPinyin = "Zǎoshang kǎomiànbāo tú yìdiǎn cǎoméi jiàng tèbié hǎochī",
-        wordChips = listOf("早上:Zǎoshang", "烤面包:kǎomiànbāo", "涂:tú", "一点:yìdiǎn", "草莓:cǎoméi", "酱:jiàng", "特别:tèbié", "好吃:hǎochī"),
+        wordChips = listOf("特别:tèbié", "涂:tú", "酱:jiàng", "一点:yìdiǎn", "草莓:cǎoméi", "早上:Zǎoshang", "烤面包:kǎomiànbāo", "好吃:hǎochī"),
         correctAnswer = "早上,烤面包,涂,一点,草莓,酱,特别,好吃",
         audioToSpeak = "早上烤面包涂一点草莓酱特别好吃。"
     )
@@ -255,7 +255,7 @@ val bab274Stage7Part2Exercises = listOf(
         targetPinyin = "Zhèwǎn LǎoBěijīng zhájiàng miàn xiāngwèi pūbí fēicháng dìdào",
         targetTranslation = "Semangkuk mi saus khas Beijing ini aromanya harum dan sangat autentik.",
         sentenceWithBlank = "Semangkuk mi saus khas Beijing ini aromanya harum dan sangat autentik. (arti 暖 = ________)",
-        options = listOf("hangat", "sangat krusial", "sebagaimana diketahui umum", "segala aspek"),
+        options = listOf("segala aspek", "sangat krusial", "hangat", "sebagaimana diketahui umum"),
         correctAnswer = "hangat",
         audioToSpeak = "这碗老北京炸酱面香味扑鼻非常地道。"
     ),
@@ -266,7 +266,7 @@ val bab274Stage7Part2Exercises = listOf(
         targetTranslation = "Semangkuk mi saus khas Beijing ini aromanya harum dan sangat autentik.",
         targetHanzi = "这碗 老北京 炸酱 面 香味 扑鼻 非常 地道",
         targetPinyin = "Zhèwǎn LǎoBěijīng zhájiàng miàn xiāngwèi pūbí fēicháng dìdào",
-        wordChips = listOf("这碗:Zhèwǎn", "老北京:LǎoBěijīng", "炸酱:zhájiàng", "面:miàn", "香味:xiāngwèi", "扑鼻:pūbí", "非常:fēicháng", "地道:dìdào"),
+        wordChips = listOf("老北京:LǎoBěijīng", "扑鼻:pūbí", "炸酱:zhájiàng", "这碗:Zhèwǎn", "非常:fēicháng", "香味:xiāngwèi", "面:miàn", "地道:dìdào"),
         correctAnswer = "这碗,老北京,炸酱,面,香味,扑鼻,非常,地道",
         illustrationRes = 0,
         audioToSpeak = "这碗老北京炸酱面香味扑鼻非常地道。"
@@ -278,7 +278,7 @@ val bab274Stage7Part2Exercises = listOf(
         targetTranslation = "Cuaca perlahan menghangat, pohon willow di taman mulai bertunas.",
         targetHanzi = "天气 慢慢 转暖了 公园 里的 柳树 发芽 了",
         targetPinyin = "Tiānqì mànmàn zhuǎnnuǎnle gōngyuán lǐde liǔshù fāyá le",
-        wordChips = listOf("天气:Tiānqì", "慢慢:mànmàn", "转暖了:zhuǎnnuǎnle", "公园:gōngyuán", "里的:lǐde", "柳树:liǔshù", "发芽:fāyá", "了:le"),
+        wordChips = listOf("天气:Tiānqì", "公园:gōngyuán", "里的:lǐde", "慢慢:mànmàn", "转暖了:zhuǎnnuǎnle", "了:le", "发芽:fāyá", "柳树:liǔshù"),
         correctAnswer = "天气,慢慢,转暖了,公园,里的,柳树,发芽,了",
         audioToSpeak = "天气慢慢转暖了公园里的柳树发芽了。"
     )

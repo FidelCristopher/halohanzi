@@ -117,7 +117,7 @@ val bab248Stage5Part1Exercises = listOf(
         targetPinyin = "Zhètào xīn gōngyù de miànjī dàyuē jiǔshí píngfāngmǐ",
         targetTranslation = "Luas apartemen baru ini sekitar sembilan puluh meter persegi.",
         sentenceWithBlank = "Luas apartemen baru ini sekitar sembilan puluh meter persegi. (arti 方位 = ________)",
-        options = listOf("arah", "kebijakan", "resmi (pemerintah", "mekanisme"),
+        options = listOf("resmi (pemerintah", "mekanisme", "kebijakan", "arah"),
         correctAnswer = "arah",
         audioToSpeak = "这套新公寓的面积大约九十平方米。"
     ),
@@ -128,7 +128,7 @@ val bab248Stage5Part1Exercises = listOf(
         targetTranslation = "Luas apartemen baru ini sekitar sembilan puluh meter persegi.",
         targetHanzi = "这套 新 公寓 的 面积 大约 九十 平方米",
         targetPinyin = "Zhètào xīn gōngyù de miànjī dàyuē jiǔshí píngfāngmǐ",
-        wordChips = listOf("这套:Zhètào", "新:xīn", "公寓:gōngyù", "的:de", "面积:miànjī", "大约:dàyuē", "九十:jiǔshí", "平方米:píngfāngmǐ"),
+        wordChips = listOf("面积:miànjī", "平方米:píngfāngmǐ", "新:xīn", "九十:jiǔshí", "公寓:gōngyù", "这套:Zhètào", "的:de", "大约:dàyuē"),
         correctAnswer = "这套,新,公寓,的,面积,大约,九十,平方米",
         illustrationRes = 0,
         audioToSpeak = "这套新公寓的面积大约九十平方米。"
@@ -140,7 +140,7 @@ val bab248Stage5Part1Exercises = listOf(
         targetTranslation = "Di alam terbuka kita bisa mengenali arah melalui matahari.",
         targetHanzi = "在 野外 可以 通过 太阳 辨别 方位",
         targetPinyin = "Zài yěwài kěyǐ tōngguò tàiyáng biànbié fāngwèi",
-        wordChips = listOf("在:Zài", "野外:yěwài", "可以:kěyǐ", "通过:tōngguò", "太阳:tàiyáng", "辨别:biànbié", "方位:fāngwèi"),
+        wordChips = listOf("野外:yěwài", "通过:tōngguò", "太阳:tàiyáng", "方位:fāngwèi", "可以:kěyǐ", "辨别:biànbié", "在:Zài"),
         correctAnswer = "在,野外,可以,通过,太阳,辨别,方位",
         audioToSpeak = "在野外可以通过太阳辨别方位。"
     )
@@ -255,7 +255,7 @@ val bab248Stage5Part2Exercises = listOf(
         targetPinyin = "Chènzhe jiàqī wǒ xiǎng qù yuǎnfāng kànkan fēngjǐng",
         targetTranslation = "Mumpung liburan, saya ingin pergi ke tempat jauh melihat pemandangan.",
         sentenceWithBlank = "Mumpung liburan, saya ingin pergi ke tempat jauh melihat pemandangan. (arti 平方米 = ________)",
-        options = listOf("meter persegi", "kebijakan", "resmi (pemerintah", "mekanisme"),
+        options = listOf("mekanisme", "resmi (pemerintah", "kebijakan", "meter persegi"),
         correctAnswer = "meter persegi",
         audioToSpeak = "趁着假期我想去远方看看风景。"
     ),
@@ -266,7 +266,7 @@ val bab248Stage5Part2Exercises = listOf(
         targetTranslation = "Mumpung liburan, saya ingin pergi ke tempat jauh melihat pemandangan.",
         targetHanzi = "趁着 假期 我 想 去 远方 看看 风景",
         targetPinyin = "Chènzhe jiàqī wǒ xiǎng qù yuǎnfāng kànkan fēngjǐng",
-        wordChips = listOf("趁着:Chènzhe", "假期:jiàqī", "我:wǒ", "想:xiǎng", "去:qù", "远方:yuǎnfāng", "看看:kànkan", "风景:fēngjǐng"),
+        wordChips = listOf("风景:fēngjǐng", "趁着:Chènzhe", "想:xiǎng", "看看:kànkan", "远方:yuǎnfāng", "我:wǒ", "去:qù", "假期:jiàqī"),
         correctAnswer = "趁着,假期,我,想,去,远方,看看,风景",
         illustrationRes = 0,
         audioToSpeak = "趁着假期我想去远方看看风景。"
@@ -278,7 +278,7 @@ val bab248Stage5Part2Exercises = listOf(
         targetTranslation = "Ruang tamu luas dan terang, genap tiga puluh meter persegi.",
         targetHanzi = "客厅 宽敞 明亮 足足 有 三十 平方米",
         targetPinyin = "Kètīng kuānchang míngliàng zúzú yǒu sānshí píngfāngmǐ",
-        wordChips = listOf("客厅:Kètīng", "宽敞:kuānchang", "明亮:míngliàng", "足足:zúzú", "有:yǒu", "三十:sānshí", "平方米:píngfāngmǐ"),
+        wordChips = listOf("客厅:Kètīng", "宽敞:kuānchang", "明亮:míngliàng", "三十:sānshí", "有:yǒu", "足足:zúzú", "平方米:píngfāngmǐ"),
         correctAnswer = "客厅,宽敞,明亮,足足,有,三十,平方米",
         audioToSpeak = "客厅宽敞明亮足足有三十平方米。"
     )

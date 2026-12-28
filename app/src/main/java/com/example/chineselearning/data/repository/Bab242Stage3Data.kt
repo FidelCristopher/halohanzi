@@ -117,7 +117,7 @@ val bab242Stage3Part1Exercises = listOf(
         targetPinyin = "Wǒ mǎile zhèběn cídiǎn de zuìxīn xiūdìng bǎn",
         targetTranslation = "Saya membeli edisi revisi terbaru dari kamus ini.",
         sentenceWithBlank = "Saya membeli edisi revisi terbaru dari kamus ini. (arti 版 = ________)",
-        options = listOf("edisi", "bernegosiasi", "membicarakan", "wawancara"),
+        options = listOf("bernegosiasi", "wawancara", "membicarakan", "edisi"),
         correctAnswer = "edisi",
         audioToSpeak = "我买了这本词典的最新修订版。"
     ),
@@ -128,7 +128,7 @@ val bab242Stage3Part1Exercises = listOf(
         targetTranslation = "Saya membeli edisi revisi terbaru dari kamus ini.",
         targetHanzi = "我 买了 这本 词典 的 最新 修订 版",
         targetPinyin = "Wǒ mǎile zhèběn cídiǎn de zuìxīn xiūdìng bǎn",
-        wordChips = listOf("我:Wǒ", "买了:mǎile", "这本:zhèběn", "词典:cídiǎn", "的:de", "最新:zuìxīn", "修订:xiūdìng", "版:bǎn"),
+        wordChips = listOf("这本:zhèběn", "版:bǎn", "修订:xiūdìng", "最新:zuìxīn", "词典:cídiǎn", "我:Wǒ", "的:de", "买了:mǎile"),
         correctAnswer = "我,买了,这本,词典,的,最新,修订,版",
         illustrationRes = 0,
         audioToSpeak = "我买了这本词典的最新修订版。"
@@ -140,7 +140,7 @@ val bab242Stage3Part1Exercises = listOf(
         targetTranslation = "Silakan perbarui aplikasi ponsel ke versi terbaru.",
         targetHanzi = "请 把 手机 软件 更新 到 最新 版本",
         targetPinyin = "Qǐng bǎ shǒujī ruǎnjiàn gēngxīn dào zuìxīn bǎnběn",
-        wordChips = listOf("请:Qǐng", "把:bǎ", "手机:shǒujī", "软件:ruǎnjiàn", "更新:gēngxīn", "到:dào", "最新:zuìxīn", "版本:bǎnběn"),
+        wordChips = listOf("更新:gēngxīn", "把:bǎ", "到:dào", "最新:zuìxīn", "版本:bǎnběn", "请:Qǐng", "软件:ruǎnjiàn", "手机:shǒujī"),
         correctAnswer = "请,把,手机,软件,更新,到,最新,版本",
         audioToSpeak = "请把手机软件更新到最新版本。"
     )
@@ -255,7 +255,7 @@ val bab242Stage3Part2Exercises = listOf(
         targetPinyin = "Zhèkuǎn bēibāo qīngbiàn nàiyòng hěn shòu huānyíng",
         targetTranslation = "Tas ransel model ini ringan, awet, dan sangat digemari.",
         sentenceWithBlank = "Tas ransel model ini ringan, awet, dan sangat digemari. (arti 版本 = ________)",
-        options = listOf("versi", "bernegosiasi", "membicarakan", "wawancara"),
+        options = listOf("versi", "wawancara", "bernegosiasi", "membicarakan"),
         correctAnswer = "versi",
         audioToSpeak = "这款背包轻便耐用很受欢迎。"
     ),
@@ -266,7 +266,7 @@ val bab242Stage3Part2Exercises = listOf(
         targetTranslation = "Tas ransel model ini ringan, awet, dan sangat digemari.",
         targetHanzi = "这款 背包 轻便 耐用 很 受 欢迎",
         targetPinyin = "Zhèkuǎn bēibāo qīngbiàn nàiyòng hěn shòu huānyíng",
-        wordChips = listOf("这款:Zhèkuǎn", "背包:bēibāo", "轻便:qīngbiàn", "耐用:nàiyòng", "很:hěn", "受:shòu", "欢迎:huānyíng"),
+        wordChips = listOf("轻便:qīngbiàn", "很:hěn", "受:shòu", "耐用:nàiyòng", "欢迎:huānyíng", "背包:bēibāo", "这款:Zhèkuǎn"),
         correctAnswer = "这款,背包,轻便,耐用,很,受,欢迎",
         illustrationRes = 0,
         audioToSpeak = "这款背包轻便耐用很受欢迎。"
@@ -278,7 +278,7 @@ val bab242Stage3Part2Exercises = listOf(
         targetTranslation = "Versi baru memperbaiki masalah macet sebelumnya.",
         targetHanzi = "新 版本 修复 了 之前 的 卡顿 问题",
         targetPinyin = "Xīn bǎnběn xiūfù le zhīqián de kǎdùn wèntí",
-        wordChips = listOf("新:Xīn", "版本:bǎnběn", "修复:xiūfù", "了:le", "之前:zhīqián", "的:de", "卡顿:kǎdùn", "问题:wèntí"),
+        wordChips = listOf("卡顿:kǎdùn", "之前:zhīqián", "修复:xiūfù", "的:de", "了:le", "新:Xīn", "问题:wèntí", "版本:bǎnběn"),
         correctAnswer = "新,版本,修复,了,之前,的,卡顿,问题",
         audioToSpeak = "新版本修复了之前的卡顿问题。"
     )

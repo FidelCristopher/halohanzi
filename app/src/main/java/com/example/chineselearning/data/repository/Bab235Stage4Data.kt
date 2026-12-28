@@ -117,7 +117,7 @@ val bab235Stage4Part1Exercises = listOf(
         targetPinyin = "Mǎi shuǐguǒ shí wǒ xǐhuan kànkan chǎndì",
         targetTranslation = "Saat membeli buah, saya suka melihat daerah asal produksinya.",
         sentenceWithBlank = "Saat membeli buah, saya suka melihat daerah asal produksinya. (arti 产地 = ________)",
-        options = listOf("daerah asal produksi", "langkah", "awal", "progres"),
+        options = listOf("awal", "progres", "langkah", "daerah asal produksi"),
         correctAnswer = "daerah asal produksi",
         audioToSpeak = "买水果时我喜欢看看产地。"
     ),
@@ -128,7 +128,7 @@ val bab235Stage4Part1Exercises = listOf(
         targetTranslation = "Saat membeli buah, saya suka melihat daerah asal produksinya.",
         targetHanzi = "买 水果 时 我 喜欢 看看 产地",
         targetPinyin = "Mǎi shuǐguǒ shí wǒ xǐhuan kànkan chǎndì",
-        wordChips = listOf("买:Mǎi", "水果:shuǐguǒ", "时:shí", "我:wǒ", "喜欢:xǐhuan", "看看:kànkan", "产地:chǎndì"),
+        wordChips = listOf("我:wǒ", "水果:shuǐguǒ", "看看:kànkan", "买:Mǎi", "时:shí", "喜欢:xǐhuan", "产地:chǎndì"),
         correctAnswer = "买,水果,时,我,喜欢,看看,产地",
         illustrationRes = 0,
         audioToSpeak = "买水果时我喜欢看看产地。"
@@ -140,7 +140,7 @@ val bab235Stage4Part1Exercises = listOf(
         targetTranslation = "Mumpung cuaca hari ini cerah, ayo kita jalan santai di taman.",
         targetHanzi = "趁 今天 天气好 我们 去 公园 散步 吧",
         targetPinyin = "Chèn jīntiān tiānqìhǎo wǒmen qù gōngyuán sànbù ba",
-        wordChips = listOf("趁:Chèn", "今天:jīntiān", "天气好:tiānqìhǎo", "我们:wǒmen", "去:qù", "公园:gōngyuán", "散步:sànbù", "吧:ba"),
+        wordChips = listOf("天气好:tiānqìhǎo", "今天:jīntiān", "趁:Chèn", "公园:gōngyuán", "散步:sànbù", "去:qù", "吧:ba", "我们:wǒmen"),
         correctAnswer = "趁,今天,天气好,我们,去,公园,散步,吧",
         audioToSpeak = "趁今天天气好我们去公园散步吧。"
     )
@@ -255,7 +255,7 @@ val bab235Stage4Part2Exercises = listOf(
         targetPinyin = "Zhè jiàn shìqing guī wǒ fùzé qǐng fàngxīn",
         targetTranslation = "Urusan ini menjadi tanggung jawab saya, silakan tenang saja.",
         sentenceWithBlank = "Urusan ini menjadi tanggung jawab saya, silakan tenang saja. (arti 趁 = ________)",
-        options = listOf("mumpung", "langkah", "awal", "progres"),
+        options = listOf("awal", "langkah", "mumpung", "progres"),
         correctAnswer = "mumpung",
         audioToSpeak = "这件事情归我负责请放心。"
     ),
@@ -266,7 +266,7 @@ val bab235Stage4Part2Exercises = listOf(
         targetTranslation = "Urusan ini menjadi tanggung jawab saya, silakan tenang saja.",
         targetHanzi = "这 件 事情 归 我 负责 请 放心",
         targetPinyin = "Zhè jiàn shìqing guī wǒ fùzé qǐng fàngxīn",
-        wordChips = listOf("这:Zhè", "件:jiàn", "事情:shìqing", "归:guī", "我:wǒ", "负责:fùzé", "请:qǐng", "放心:fàngxīn"),
+        wordChips = listOf("我:wǒ", "件:jiàn", "请:qǐng", "放心:fàngxīn", "归:guī", "事情:shìqing", "负责:fùzé", "这:Zhè"),
         correctAnswer = "这,件,事情,归,我,负责,请,放心",
         illustrationRes = 0,
         audioToSpeak = "这件事情归我负责请放心。"
@@ -278,7 +278,7 @@ val bab235Stage4Part2Exercises = listOf(
         targetTranslation = "Mumpung masih muda, pelajari lebih banyak keterampilan praktis.",
         targetHanzi = "趁 年轻 多 学 几 项 实用 技能",
         targetPinyin = "Chèn niánqīng duō xué jǐ xiàng shíyòng jìnéng",
-        wordChips = listOf("趁:Chèn", "年轻:niánqīng", "多:duō", "学:xué", "几:jǐ", "项:xiàng", "实用:shíyòng", "技能:jìnéng"),
+        wordChips = listOf("学:xué", "技能:jìnéng", "项:xiàng", "实用:shíyòng", "几:jǐ", "年轻:niánqīng", "趁:Chèn", "多:duō"),
         correctAnswer = "趁,年轻,多,学,几,项,实用,技能",
         audioToSpeak = "趁年轻多学几项实用技能。"
     )

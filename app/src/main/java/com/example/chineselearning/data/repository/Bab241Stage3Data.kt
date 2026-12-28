@@ -117,7 +117,7 @@ val bab241Stage3Part1Exercises = listOf(
         targetPinyin = "Jiānchí yùndòng yígèyuè yǐjīng kàndào míngxiǎn chéngxiào",
         targetTranslation = "Rutin berolahraga sebulan sudah terlihat hasil nyatanya.",
         sentenceWithBlank = "Rutin berolahraga sebulan sudah terlihat hasil nyatanya. (arti 成效 = ________)",
-        options = listOf("hasil nyata", "pembagian kerja", "berkoordinasi", "pengawas"),
+        options = listOf("hasil nyata", "pengawas", "pembagian kerja", "berkoordinasi"),
         correctAnswer = "hasil nyata",
         audioToSpeak = "坚持运动一个月已经看到明显成效。"
     ),
@@ -128,7 +128,7 @@ val bab241Stage3Part1Exercises = listOf(
         targetTranslation = "Rutin berolahraga sebulan sudah terlihat hasil nyatanya.",
         targetHanzi = "坚持 运动 一个月 已经 看到 明显 成效",
         targetPinyin = "Jiānchí yùndòng yígèyuè yǐjīng kàndào míngxiǎn chéngxiào",
-        wordChips = listOf("坚持:Jiānchí", "运动:yùndòng", "一个月:yígèyuè", "已经:yǐjīng", "看到:kàndào", "明显:míngxiǎn", "成效:chéngxiào"),
+        wordChips = listOf("运动:yùndòng", "看到:kàndào", "成效:chéngxiào", "一个月:yígèyuè", "已经:yǐjīng", "明显:míngxiǎn", "坚持:Jiānchí"),
         correctAnswer = "坚持,运动,一个月,已经,看到,明显,成效",
         illustrationRes = 0,
         audioToSpeak = "坚持运动一个月已经看到明显成效。"
@@ -140,7 +140,7 @@ val bab241Stage3Part1Exercises = listOf(
         targetTranslation = "Minum teh krisan memiliki khasiat menyegarkan dan melepas dahaga.",
         targetHanzi = "喝 菊花茶 有 清热 解渴 的 功效",
         targetPinyin = "Hē júhuāchá yǒu qīngrè jiěkě de gōngxiào",
-        wordChips = listOf("喝:Hē", "菊花茶:júhuāchá", "有:yǒu", "清热:qīngrè", "解渴:jiěkě", "的:de", "功效:gōngxiào"),
+        wordChips = listOf("有:yǒu", "清热:qīngrè", "菊花茶:júhuāchá", "喝:Hē", "解渴:jiěkě", "功效:gōngxiào", "的:de"),
         correctAnswer = "喝,菊花茶,有,清热,解渴,的,功效",
         audioToSpeak = "喝菊花茶有清热解渴的功效。"
     )
@@ -255,7 +255,7 @@ val bab241Stage3Part2Exercises = listOf(
         targetPinyin = "Wǎnggòu qián wǒ xíguàn xiān kànkan mǎijiā pínglùn",
         targetTranslation = "Sebelum belanja daring, saya terbiasa melihat ulasan pembeli dulu.",
         sentenceWithBlank = "Sebelum belanja daring, saya terbiasa melihat ulasan pembeli dulu. (arti 功效 = ________)",
-        options = listOf("khasiat", "pembagian kerja", "berkoordinasi", "pengawas"),
+        options = listOf("berkoordinasi", "pengawas", "pembagian kerja", "khasiat"),
         correctAnswer = "khasiat",
         audioToSpeak = "网购前我习惯先看看买家评论。"
     ),
@@ -266,7 +266,7 @@ val bab241Stage3Part2Exercises = listOf(
         targetTranslation = "Sebelum belanja daring, saya terbiasa melihat ulasan pembeli dulu.",
         targetHanzi = "网购 前 我 习惯 先 看看 买家 评论",
         targetPinyin = "Wǎnggòu qián wǒ xíguàn xiān kànkan mǎijiā pínglùn",
-        wordChips = listOf("网购:Wǎnggòu", "前:qián", "我:wǒ", "习惯:xíguàn", "先:xiān", "看看:kànkan", "买家:mǎijiā", "评论:pínglùn"),
+        wordChips = listOf("前:qián", "我:wǒ", "习惯:xíguàn", "看看:kànkan", "买家:mǎijiā", "网购:Wǎnggòu", "评论:pínglùn", "先:xiān"),
         correctAnswer = "网购,前,我,习惯,先,看看,买家,评论",
         illustrationRes = 0,
         audioToSpeak = "网购前我习惯先看看买家评论。"
@@ -278,7 +278,7 @@ val bab241Stage3Part2Exercises = listOf(
         targetTranslation = "Metode belajar ini sederhana dan sangat efektif.",
         targetHanzi = "这个 学习 方法 简单 而且 很有 成效",
         targetPinyin = "Zhège xuéxí fāngfǎ jiǎndān érqiě hěnyǒu chéngxiào",
-        wordChips = listOf("这个:Zhège", "学习:xuéxí", "方法:fāngfǎ", "简单:jiǎndān", "而且:érqiě", "很有:hěnyǒu", "成效:chéngxiào"),
+        wordChips = listOf("而且:érqiě", "成效:chéngxiào", "这个:Zhège", "简单:jiǎndān", "学习:xuéxí", "很有:hěnyǒu", "方法:fāngfǎ"),
         correctAnswer = "这个,学习,方法,简单,而且,很有,成效",
         audioToSpeak = "这个学习方法简单而且很有成效。"
     )

@@ -117,7 +117,7 @@ val bab258Stage2Part1Exercises = listOf(
         targetPinyin = "Zhège huánbǎo bāozhuāng de shèjì chuàngyì zhēn qiǎomiào",
         targetTranslation = "Ide kreatif desain kemasan ramah lingkungan ini sungguh cerdas.",
         sentenceWithBlank = "Ide kreatif desain kemasan ramah lingkungan ini sungguh cerdas. (arti 创意 = ________)",
-        options = listOf("kreativitas", "seni lukis", "komik", "kaligrafi dan lukisan"),
+        options = listOf("seni lukis", "kreativitas", "kaligrafi dan lukisan", "komik"),
         correctAnswer = "kreativitas",
         audioToSpeak = "这个环保包装的设计创意真巧妙。"
     ),
@@ -128,7 +128,7 @@ val bab258Stage2Part1Exercises = listOf(
         targetTranslation = "Ide kreatif desain kemasan ramah lingkungan ini sungguh cerdas.",
         targetHanzi = "这个 环保 包装 的 设计 创意 真 巧妙",
         targetPinyin = "Zhège huánbǎo bāozhuāng de shèjì chuàngyì zhēn qiǎomiào",
-        wordChips = listOf("这个:Zhège", "环保:huánbǎo", "包装:bāozhuāng", "的:de", "设计:shèjì", "创意:chuàngyì", "真:zhēn", "巧妙:qiǎomiào"),
+        wordChips = listOf("包装:bāozhuāng", "巧妙:qiǎomiào", "真:zhēn", "设计:shèjì", "创意:chuàngyì", "这个:Zhège", "环保:huánbǎo", "的:de"),
         correctAnswer = "这个,环保,包装,的,设计,创意,真,巧妙",
         illustrationRes = 0,
         audioToSpeak = "这个环保包装的设计创意真巧妙。"
@@ -140,7 +140,7 @@ val bab258Stage2Part1Exercises = listOf(
         targetTranslation = "Tahun ini lebih dari dua ratus perusahaan datang ikut pameran di Shanghai.",
         targetHanzi = "今年 有 两百 多家 企业 来到 上海 参展",
         targetPinyin = "Jīnnián yǒu liǎngbǎi duōjiā qǐyè láidào Shànghǎi cānzhǎn",
-        wordChips = listOf("今年:Jīnnián", "有:yǒu", "两百:liǎngbǎi", "多家:duōjiā", "企业:qǐyè", "来到:láidào", "上海:Shànghǎi", "参展:cānzhǎn"),
+        wordChips = listOf("企业:qǐyè", "参展:cānzhǎn", "来到:láidào", "上海:Shànghǎi", "两百:liǎngbǎi", "多家:duōjiā", "有:yǒu", "今年:Jīnnián"),
         correctAnswer = "今年,有,两百,多家,企业,来到,上海,参展",
         audioToSpeak = "今年有两百多家企业来到上海参展。"
     )
@@ -255,7 +255,7 @@ val bab258Stage2Part2Exercises = listOf(
         targetPinyin = "Zhèbǎ shūzhuō yǐzi jì shíyòng yòu jiǎnjié měiguān",
         targetTranslation = "Kursi meja belajar ini praktis sekaligus simpel dan indah dipandang.",
         sentenceWithBlank = "Kursi meja belajar ini praktis sekaligus simpel dan indah dipandang. (arti 参展 = ________)",
-        options = listOf("ikut serta pameran", "seni lukis", "komik", "kaligrafi dan lukisan"),
+        options = listOf("ikut serta pameran", "seni lukis", "kaligrafi dan lukisan", "komik"),
         correctAnswer = "ikut serta pameran",
         audioToSpeak = "这把书桌椅子既实用又简洁美观。"
     ),
@@ -266,7 +266,7 @@ val bab258Stage2Part2Exercises = listOf(
         targetTranslation = "Kursi meja belajar ini praktis sekaligus simpel dan indah dipandang.",
         targetHanzi = "这把 书桌 椅子 既 实用 又 简洁 美观",
         targetPinyin = "Zhèbǎ shūzhuō yǐzi jì shíyòng yòu jiǎnjié měiguān",
-        wordChips = listOf("这把:Zhèbǎ", "书桌:shūzhuō", "椅子:yǐzi", "既:jì", "实用:shíyòng", "又:yòu", "简洁:jiǎnjié", "美观:měiguān"),
+        wordChips = listOf("实用:shíyòng", "简洁:jiǎnjié", "又:yòu", "书桌:shūzhuō", "椅子:yǐzi", "这把:Zhèbǎ", "美观:měiguān", "既:jì"),
         correctAnswer = "这把,书桌,椅子,既,实用,又,简洁,美观",
         illustrationRes = 0,
         audioToSpeak = "这把书桌椅子既实用又简洁美观。"
@@ -278,7 +278,7 @@ val bab258Stage2Part2Exercises = listOf(
         targetTranslation = "Ide kreatif iklan tim kami mendapat pujian dari klien.",
         targetHanzi = "我们 团队 的 广告 创意 获得了 客户 赞赏",
         targetPinyin = "Wǒmen tuánduì de guǎnggào chuàngyì huòdéle kèhù zànshǎng",
-        wordChips = listOf("我们:Wǒmen", "团队:tuánduì", "的:de", "广告:guǎnggào", "创意:chuàngyì", "获得了:huòdéle", "客户:kèhù", "赞赏:zànshǎng"),
+        wordChips = listOf("获得了:huòdéle", "团队:tuánduì", "我们:Wǒmen", "客户:kèhù", "赞赏:zànshǎng", "广告:guǎnggào", "的:de", "创意:chuàngyì"),
         correctAnswer = "我们,团队,的,广告,创意,获得了,客户,赞赏",
         audioToSpeak = "我们团队的广告创意获得了客户赞赏。"
     )

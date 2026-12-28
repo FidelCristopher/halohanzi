@@ -117,7 +117,7 @@ val bab234Stage5Part1Exercises = listOf(
         targetPinyin = "Shèqū hàozhào jūmín yìqǐ zuòhǎo lājī fēnlèi",
         targetTranslation = "Komunitas menyerukan warga agar bersama-sama memilah sampah dengan baik.",
         sentenceWithBlank = "Komunitas menyerukan warga agar bersama-sama memilah sampah dengan baik. (arti 号召 = ________)",
-        options = listOf("menyerukan", "menyampaikan", "mengirimkan", "komunikasi"),
+        options = listOf("mengirimkan", "menyerukan", "menyampaikan", "komunikasi"),
         correctAnswer = "menyerukan",
         audioToSpeak = "社区号召居民一起做好垃圾分类。"
     ),
@@ -128,7 +128,7 @@ val bab234Stage5Part1Exercises = listOf(
         targetTranslation = "Komunitas menyerukan warga agar bersama-sama memilah sampah dengan baik.",
         targetHanzi = "社区 号召 居民 一起 做好 垃圾 分类",
         targetPinyin = "Shèqū hàozhào jūmín yìqǐ zuòhǎo lājī fēnlèi",
-        wordChips = listOf("社区:Shèqū", "号召:hàozhào", "居民:jūmín", "一起:yìqǐ", "做好:zuòhǎo", "垃圾:lājī", "分类:fēnlèi"),
+        wordChips = listOf("一起:yìqǐ", "居民:jūmín", "号召:hàozhào", "垃圾:lājī", "社区:Shèqū", "分类:fēnlèi", "做好:zuòhǎo"),
         correctAnswer = "社区,号召,居民,一起,做好,垃圾,分类",
         illustrationRes = 0,
         audioToSpeak = "社区号召居民一起做好垃圾分类。"
@@ -140,7 +140,7 @@ val bab234Stage5Part1Exercises = listOf(
         targetTranslation = "Dia lebih dulu mengajukan rencana baru yang ramah lingkungan.",
         targetHanzi = "他 率先 提出 了 一个 环保 新 方案",
         targetPinyin = "Tā shuàixiān tíchū le yígè huánbǎo xīn fāng'àn",
-        wordChips = listOf("他:Tā", "率先:shuàixiān", "提出:tíchū", "了:le", "一个:yígè", "环保:huánbǎo", "新:xīn", "方案:fāng'àn"),
+        wordChips = listOf("提出:tíchū", "新:xīn", "率先:shuàixiān", "环保:huánbǎo", "了:le", "一个:yígè", "他:Tā", "方案:fāng'àn"),
         correctAnswer = "他,率先,提出,了,一个,环保,新,方案",
         audioToSpeak = "他率先提出了一个环保新方案。"
     )
@@ -255,7 +255,7 @@ val bab234Stage5Part2Exercises = listOf(
         targetPinyin = "Fánshì bàomíng cānjiā de rén dōu yǒu jìniànpǐn",
         targetTranslation = "Setiap orang yang mendaftar ikut serta akan mendapat suvenir.",
         sentenceWithBlank = "Setiap orang yang mendaftar ikut serta akan mendapat suvenir. (arti 率先 = ________)",
-        options = listOf("memelopori", "menyampaikan", "mengirimkan", "komunikasi"),
+        options = listOf("menyampaikan", "mengirimkan", "komunikasi", "memelopori"),
         correctAnswer = "memelopori",
         audioToSpeak = "凡是报名参加的人都有纪念品。"
     ),
@@ -266,7 +266,7 @@ val bab234Stage5Part2Exercises = listOf(
         targetTranslation = "Setiap orang yang mendaftar ikut serta akan mendapat suvenir.",
         targetHanzi = "凡是 报名 参加 的 人 都 有 纪念品",
         targetPinyin = "Fánshì bàomíng cānjiā de rén dōu yǒu jìniànpǐn",
-        wordChips = listOf("凡是:Fánshì", "报名:bàomíng", "参加:cānjiā", "的:de", "人:rén", "都:dōu", "有:yǒu", "纪念品:jìniànpǐn"),
+        wordChips = listOf("有:yǒu", "纪念品:jìniànpǐn", "报名:bàomíng", "凡是:Fánshì", "参加:cānjiā", "的:de", "人:rén", "都:dōu"),
         correctAnswer = "凡是,报名,参加,的,人,都,有,纪念品",
         illustrationRes = 0,
         audioToSpeak = "凡是报名参加的人都有纪念品。"
@@ -278,7 +278,7 @@ val bab234Stage5Part2Exercises = listOf(
         targetTranslation = "Sekolah mengajak siswa untuk rutin berolahraga setiap hari.",
         targetHanzi = "学校 号召 学生 每天 坚持 运动",
         targetPinyin = "Xuéxiào hàozhào xuésheng měitiān jiānchí yùndòng",
-        wordChips = listOf("学校:Xuéxiào", "号召:hàozhào", "学生:xuésheng", "每天:měitiān", "坚持:jiānchí", "运动:yùndòng"),
+        wordChips = listOf("学生:xuésheng", "每天:měitiān", "坚持:jiānchí", "运动:yùndòng", "号召:hàozhào", "学校:Xuéxiào"),
         correctAnswer = "学校,号召,学生,每天,坚持,运动",
         audioToSpeak = "学校号召学生每天坚持运动。"
     )

@@ -117,7 +117,7 @@ val bab236Stage4Part1Exercises = listOf(
         targetPinyin = "Yùdào kùnnan shí bié hàipà xiàng péngyou qiúzhù",
         targetTranslation = "Saat menghadapi kesulitan, jangan takut meminta bantuan teman.",
         sentenceWithBlank = "Saat menghadapi kesulitan, jangan takut meminta bantuan teman. (arti 求 = ________)",
-        options = listOf("meminta", "jumlah sesi", "suasana", "menikmati pemandangan"),
+        options = listOf("jumlah sesi", "suasana", "meminta", "menikmati pemandangan"),
         correctAnswer = "meminta",
         audioToSpeak = "遇到困难时别害怕向朋友求助。"
     ),
@@ -128,7 +128,7 @@ val bab236Stage4Part1Exercises = listOf(
         targetTranslation = "Saat menghadapi kesulitan, jangan takut meminta bantuan teman.",
         targetHanzi = "遇到 困难 时 别 害怕 向 朋友 求助",
         targetPinyin = "Yùdào kùnnan shí bié hàipà xiàng péngyou qiúzhù",
-        wordChips = listOf("遇到:Yùdào", "困难:kùnnan", "时:shí", "别:bié", "害怕:hàipà", "向:xiàng", "朋友:péngyou", "求助:qiúzhù"),
+        wordChips = listOf("别:bié", "时:shí", "求助:qiúzhù", "遇到:Yùdào", "困难:kùnnan", "朋友:péngyou", "害怕:hàipà", "向:xiàng"),
         correctAnswer = "遇到,困难,时,别,害怕,向,朋友,求助",
         illustrationRes = 0,
         audioToSpeak = "遇到困难时别害怕向朋友求助。"
@@ -140,7 +140,7 @@ val bab236Stage4Part1Exercises = listOf(
         targetTranslation = "Sebelum pindah rumah, saya ingin meminta pendapat keluarga dulu.",
         targetHanzi = "搬家 前 我 想 征求 一下 家人的 意见",
         targetPinyin = "Bānjiā qián wǒ xiǎng zhēngqiú yíxià jiārénde yìjiàn",
-        wordChips = listOf("搬家:Bānjiā", "前:qián", "我:wǒ", "想:xiǎng", "征求:zhēngqiú", "一下:yíxià", "家人的:jiārénde", "意见:yìjiàn"),
+        wordChips = listOf("征求:zhēngqiú", "想:xiǎng", "家人的:jiārénde", "一下:yíxià", "我:wǒ", "前:qián", "搬家:Bānjiā", "意见:yìjiàn"),
         correctAnswer = "搬家,前,我,想,征求,一下,家人的,意见",
         audioToSpeak = "搬家前我想征求一下家人的意见。"
     )
@@ -255,7 +255,7 @@ val bab236Stage4Part2Exercises = listOf(
         targetPinyin = "Zuòshì búyào zhǐqiú kuài bùqiú hǎo",
         targetTranslation = "Mengerjakan sesuatu jangan hanya mengejar cepat tanpa kualitas.",
         sentenceWithBlank = "Mengerjakan sesuatu jangan hanya mengejar cepat tanpa kualitas. (arti 求助 = ________)",
-        options = listOf("meminta bantuan", "jumlah sesi", "suasana", "menikmati pemandangan"),
+        options = listOf("suasana", "jumlah sesi", "menikmati pemandangan", "meminta bantuan"),
         correctAnswer = "meminta bantuan",
         audioToSpeak = "做事不要只求快不求好。"
     ),
@@ -266,7 +266,7 @@ val bab236Stage4Part2Exercises = listOf(
         targetTranslation = "Mengerjakan sesuatu jangan hanya mengejar cepat tanpa kualitas.",
         targetHanzi = "做事 不要 只求 快 不求 好",
         targetPinyin = "Zuòshì búyào zhǐqiú kuài bùqiú hǎo",
-        wordChips = listOf("做事:Zuòshì", "不要:búyào", "只求:zhǐqiú", "快:kuài", "不求:bùqiú", "好:hǎo"),
+        wordChips = listOf("不求:bùqiú", "做事:Zuòshì", "不要:búyào", "只求:zhǐqiú", "好:hǎo", "快:kuài"),
         correctAnswer = "做事,不要,只求,快,不求,好",
         illustrationRes = 0,
         audioToSpeak = "做事不要只求快不求好。"
@@ -278,7 +278,7 @@ val bab236Stage4Part2Exercises = listOf(
         targetTranslation = "Wisatawan yang tersesat sedang meminta bantuan kepada polisi.",
         targetHanzi = "迷路 的 游客 正在 向 警察 求助",
         targetPinyin = "Mílù de yóukè zhèngzài xiàng jǐngchá qiúzhù",
-        wordChips = listOf("迷路:Mílù", "的:de", "游客:yóukè", "正在:zhèngzài", "向:xiàng", "警察:jǐngchá", "求助:qiúzhù"),
+        wordChips = listOf("向:xiàng", "正在:zhèngzài", "求助:qiúzhù", "的:de", "警察:jǐngchá", "游客:yóukè", "迷路:Mílù"),
         correctAnswer = "迷路,的,游客,正在,向,警察,求助",
         audioToSpeak = "迷路的游客正在向警察求助。"
     )

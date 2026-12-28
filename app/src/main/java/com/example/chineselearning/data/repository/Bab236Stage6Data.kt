@@ -117,7 +117,7 @@ val bab236Stage6Part1Exercises = listOf(
         targetPinyin = "Chūle wèntí yīnggāi jiějué érbúshì hùxiāng zhǐzé",
         targetTranslation = "Jika muncul masalah harus diselesaikan, bukan saling menyalahkan.",
         sentenceWithBlank = "Jika muncul masalah harus diselesaikan, bukan saling menyalahkan. (arti 指责 = ________)",
-        options = listOf("menyalahkan", "jumlah sesi", "suasana", "menikmati pemandangan"),
+        options = listOf("suasana", "menikmati pemandangan", "jumlah sesi", "menyalahkan"),
         correctAnswer = "menyalahkan",
         audioToSpeak = "出了问题应该解决而不是互相指责。"
     ),
@@ -128,7 +128,7 @@ val bab236Stage6Part1Exercises = listOf(
         targetTranslation = "Jika muncul masalah harus diselesaikan, bukan saling menyalahkan.",
         targetHanzi = "出了 问题 应该 解决 而不是 互相 指责",
         targetPinyin = "Chūle wèntí yīnggāi jiějué érbúshì hùxiāng zhǐzé",
-        wordChips = listOf("出了:Chūle", "问题:wèntí", "应该:yīnggāi", "解决:jiějué", "而不是:érbúshì", "互相:hùxiāng", "指责:zhǐzé"),
+        wordChips = listOf("应该:yīnggāi", "互相:hùxiāng", "问题:wèntí", "解决:jiějué", "指责:zhǐzé", "而不是:érbúshì", "出了:Chūle"),
         correctAnswer = "出了,问题,应该,解决,而不是,互相,指责",
         illustrationRes = 0,
         audioToSpeak = "出了问题应该解决而不是互相指责。"
@@ -140,7 +140,7 @@ val bab236Stage6Part1Exercises = listOf(
         targetTranslation = "Jembatan kuno ini melewati seratus tahun dan tetap kokoh.",
         targetHanzi = "这座 古桥 历经 百年 依然 很 坚固",
         targetPinyin = "Zhèzuò gǔqiáo lìjīng bǎinián yīrán hěn jiāngù",
-        wordChips = listOf("这座:Zhèzuò", "古桥:gǔqiáo", "历经:lìjīng", "百年:bǎinián", "依然:yīrán", "很:hěn", "坚固:jiāngù"),
+        wordChips = listOf("坚固:jiāngù", "百年:bǎinián", "历经:lìjīng", "古桥:gǔqiáo", "依然:yīrán", "这座:Zhèzuò", "很:hěn"),
         correctAnswer = "这座,古桥,历经,百年,依然,很,坚固",
         audioToSpeak = "这座古桥历经百年依然很坚固。"
     )
@@ -255,7 +255,7 @@ val bab236Stage6Part2Exercises = listOf(
         targetPinyin = "Tīngwán zhèfānhuà tā xiànrù le shēnshēn de sīkǎo",
         targetTranslation = "Setelah mendengar perkataan itu, dia tenggelam dalam pemikiran mendalam.",
         sentenceWithBlank = "Setelah mendengar perkataan itu, dia tenggelam dalam pemikiran mendalam. (arti 历经 = ________)",
-        options = listOf("melewati", "jumlah sesi", "suasana", "menikmati pemandangan"),
+        options = listOf("menikmati pemandangan", "melewati", "suasana", "jumlah sesi"),
         correctAnswer = "melewati",
         audioToSpeak = "听完这番话他陷入了深深的思考。"
     ),
@@ -266,7 +266,7 @@ val bab236Stage6Part2Exercises = listOf(
         targetTranslation = "Setelah mendengar perkataan itu, dia tenggelam dalam pemikiran mendalam.",
         targetHanzi = "听完 这番话 他 陷入 了 深深 的 思考",
         targetPinyin = "Tīngwán zhèfānhuà tā xiànrù le shēnshēn de sīkǎo",
-        wordChips = listOf("听完:Tīngwán", "这番话:zhèfānhuà", "他:tā", "陷入:xiànrù", "了:le", "深深:shēnshēn", "的:de", "思考:sīkǎo"),
+        wordChips = listOf("了:le", "思考:sīkǎo", "陷入:xiànrù", "的:de", "这番话:zhèfānhuà", "听完:Tīngwán", "深深:shēnshēn", "他:tā"),
         correctAnswer = "听完,这番话,他,陷入,了,深深,的,思考",
         illustrationRes = 0,
         audioToSpeak = "听完这番话他陷入了深深的思考。"
@@ -278,7 +278,7 @@ val bab236Stage6Part2Exercises = listOf(
         targetTranslation = "Jangan terus menyalahkan diri sendiri, lain kali kerjakan lebih baik saja.",
         targetHanzi = "别 总是 指责 自己 下次 做好 就 行",
         targetPinyin = "Bié zǒngshì zhǐzé zìjǐ xiàcì zuòhǎo jiù xíng",
-        wordChips = listOf("别:Bié", "总是:zǒngshì", "指责:zhǐzé", "自己:zìjǐ", "下次:xiàcì", "做好:zuòhǎo", "就:jiù", "行:xíng"),
+        wordChips = listOf("自己:zìjǐ", "别:Bié", "行:xíng", "总是:zǒngshì", "下次:xiàcì", "就:jiù", "指责:zhǐzé", "做好:zuòhǎo"),
         correctAnswer = "别,总是,指责,自己,下次,做好,就,行",
         audioToSpeak = "别总是指责自己下次做好就行。"
     )

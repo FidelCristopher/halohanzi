@@ -117,7 +117,7 @@ val bab244Stage7Part1Exercises = listOf(
         targetPinyin = "Jiānchí duànliàn kěyǐ cùjìn quánshēn xuèyè xúnhuán",
         targetTranslation = "Rutin berolahraga dapat melancarkan peredaran darah seluruh tubuh.",
         sentenceWithBlank = "Rutin berolahraga dapat melancarkan peredaran darah seluruh tubuh. (arti 血液 = ________)",
-        options = listOf("darah", "pabrikan", "mendirikan usaha", "memperluas"),
+        options = listOf("pabrikan", "darah", "mendirikan usaha", "memperluas"),
         correctAnswer = "darah",
         audioToSpeak = "坚持锻炼可以促进全身血液循环。"
     ),
@@ -128,7 +128,7 @@ val bab244Stage7Part1Exercises = listOf(
         targetTranslation = "Rutin berolahraga dapat melancarkan peredaran darah seluruh tubuh.",
         targetHanzi = "坚持 锻炼 可以 促进 全身 血液 循环",
         targetPinyin = "Jiānchí duànliàn kěyǐ cùjìn quánshēn xuèyè xúnhuán",
-        wordChips = listOf("坚持:Jiānchí", "锻炼:duànliàn", "可以:kěyǐ", "促进:cùjìn", "全身:quánshēn", "血液:xuèyè", "循环:xúnhuán"),
+        wordChips = listOf("促进:cùjìn", "可以:kěyǐ", "坚持:Jiānchí", "锻炼:duànliàn", "循环:xúnhuán", "血液:xuèyè", "全身:quánshēn"),
         correctAnswer = "坚持,锻炼,可以,促进,全身,血液,循环",
         illustrationRes = 0,
         audioToSpeak = "坚持锻炼可以促进全身血液循环。"
@@ -140,7 +140,7 @@ val bab244Stage7Part1Exercises = listOf(
         targetTranslation = "Di dalam vas bunga tertancap setangkai mawar merah segar.",
         targetHanzi = "花瓶 里 插着 一 枝 新鲜的 红玫瑰",
         targetPinyin = "Huāpíng lǐ chāzhe yì zhī xīnxiānde hóngméiguī",
-        wordChips = listOf("花瓶:Huāpíng", "里:lǐ", "插着:chāzhe", "一:yì", "枝:zhī", "新鲜的:xīnxiānde", "红玫瑰:hóngméiguī"),
+        wordChips = listOf("一:yì", "花瓶:Huāpíng", "里:lǐ", "插着:chāzhe", "红玫瑰:hóngméiguī", "枝:zhī", "新鲜的:xīnxiānde"),
         correctAnswer = "花瓶,里,插着,一,枝,新鲜的,红玫瑰",
         audioToSpeak = "花瓶里插着一枝新鲜的红玫瑰。"
     )
@@ -255,7 +255,7 @@ val bab244Stage7Part2Exercises = listOf(
         targetPinyin = "Shù zhī shàng tíngzhe liǎngzhī chànggē de xiǎoniǎo",
         targetTranslation = "Di atas dahan pohon bertengger dua ekor burung kecil yang berkicau.",
         sentenceWithBlank = "Di atas dahan pohon bertengger dua ekor burung kecil yang berkicau. (arti 血液 = ________)",
-        options = listOf("darah", "pabrikan", "mendirikan usaha", "memperluas"),
+        options = listOf("pabrikan", "memperluas", "darah", "mendirikan usaha"),
         correctAnswer = "darah",
         audioToSpeak = "树枝上停着两只唱歌的小鸟。"
     ),
@@ -266,7 +266,7 @@ val bab244Stage7Part2Exercises = listOf(
         targetTranslation = "Di atas dahan pohon bertengger dua ekor burung kecil yang berkicau.",
         targetHanzi = "树 枝 上 停着 两只 唱歌 的 小鸟",
         targetPinyin = "Shù zhī shàng tíngzhe liǎngzhī chànggē de xiǎoniǎo",
-        wordChips = listOf("树:Shù", "枝:zhī", "上:shàng", "停着:tíngzhe", "两只:liǎngzhī", "唱歌:chànggē", "的:de", "小鸟:xiǎoniǎo"),
+        wordChips = listOf("的:de", "唱歌:chànggē", "上:shàng", "树:Shù", "两只:liǎngzhī", "枝:zhī", "停着:tíngzhe", "小鸟:xiǎoniǎo"),
         correctAnswer = "树,枝,上,停着,两只,唱歌,的,小鸟",
         illustrationRes = 0,
         audioToSpeak = "树枝上停着两只唱歌的小鸟。"
@@ -278,7 +278,7 @@ val bab244Stage7Part2Exercises = listOf(
         targetTranslation = "Donor darah sukarela memberi harapan bagi pasien yang membutuhkan darah.",
         targetHanzi = "无偿献血 能 为 急需 血液 的 病人 带来希望",
         targetPinyin = "Wúchángxiànxuè néng wèi jíxū xuèyè de bìngrén dàiláixīwàng",
-        wordChips = listOf("无偿献血:Wúchángxiànxuè", "能:néng", "为:wèi", "急需:jíxū", "血液:xuèyè", "的:de", "病人:bìngrén", "带来希望:dàiláixīwàng"),
+        wordChips = listOf("病人:bìngrén", "能:néng", "血液:xuèyè", "急需:jíxū", "为:wèi", "无偿献血:Wúchángxiànxuè", "带来希望:dàiláixīwàng", "的:de"),
         correctAnswer = "无偿献血,能,为,急需,血液,的,病人,带来希望",
         audioToSpeak = "无偿献血能为急需血液的病人带来希望。"
     )

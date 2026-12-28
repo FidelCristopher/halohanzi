@@ -117,7 +117,7 @@ val bab239Stage7Part1Exercises = listOf(
         targetPinyin = "Tónghuà gùshi lǐ yǒuyíwèi shànliángde guówáng",
         targetTranslation = "Di dalam cerita dongeng ada seorang raja yang baik hati.",
         sentenceWithBlank = "Di dalam cerita dongeng ada seorang raja yang baik hati. (arti 国王 = ________)",
-        options = listOf("raja", "perdagangan", "merek dagang", "pengeluaran"),
+        options = listOf("perdagangan", "merek dagang", "raja", "pengeluaran"),
         correctAnswer = "raja",
         audioToSpeak = "童话故事里有一位善良的国王。"
     ),
@@ -128,7 +128,7 @@ val bab239Stage7Part1Exercises = listOf(
         targetTranslation = "Di dalam cerita dongeng ada seorang raja yang baik hati.",
         targetHanzi = "童话 故事 里 有一位 善良的 国王",
         targetPinyin = "Tónghuà gùshi lǐ yǒuyíwèi shànliángde guówáng",
-        wordChips = listOf("童话:Tónghuà", "故事:gùshi", "里:lǐ", "有一位:yǒuyíwèi", "善良的:shànliángde", "国王:guówáng"),
+        wordChips = listOf("国王:guówáng", "有一位:yǒuyíwèi", "故事:gùshi", "里:lǐ", "善良的:shànliángde", "童话:Tónghuà"),
         correctAnswer = "童话,故事,里,有一位,善良的,国王",
         illustrationRes = 0,
         audioToSpeak = "童话故事里有一位善良的国王。"
@@ -140,7 +140,7 @@ val bab239Stage7Part1Exercises = listOf(
         targetTranslation = "Manusia sejak lama telah mewujudkan impian mendarat di bulan.",
         targetHanzi = "人类 早就 实现了 登上 月球 的 梦想",
         targetPinyin = "Rénlèi zǎojiù shíxiànle dēngshàng yuèqiú de mèngxiǎng",
-        wordChips = listOf("人类:Rénlèi", "早就:zǎojiù", "实现了:shíxiànle", "登上:dēngshàng", "月球:yuèqiú", "的:de", "梦想:mèngxiǎng"),
+        wordChips = listOf("实现了:shíxiànle", "早就:zǎojiù", "人类:Rénlèi", "的:de", "登上:dēngshàng", "月球:yuèqiú", "梦想:mèngxiǎng"),
         correctAnswer = "人类,早就,实现了,登上,月球,的,梦想",
         audioToSpeak = "人类早就实现了登上月球的梦想。"
     )
@@ -255,7 +255,7 @@ val bab239Stage7Part2Exercises = listOf(
         targetPinyin = "Yòng wàngyuǎnjìng kěyǐ qīngchu kàndào yuèqiú biǎomiàn",
         targetTranslation = "Dengan teleskop kita bisa melihat permukaan bulan dengan jelas.",
         sentenceWithBlank = "Dengan teleskop kita bisa melihat permukaan bulan dengan jelas. (arti 国王 = ________)",
-        options = listOf("raja", "perdagangan", "merek dagang", "pengeluaran"),
+        options = listOf("perdagangan", "raja", "pengeluaran", "merek dagang"),
         correctAnswer = "raja",
         audioToSpeak = "用望远镜可以清楚看到月球表面。"
     ),
@@ -266,7 +266,7 @@ val bab239Stage7Part2Exercises = listOf(
         targetTranslation = "Dengan teleskop kita bisa melihat permukaan bulan dengan jelas.",
         targetHanzi = "用 望远镜 可以 清楚 看到 月球 表面",
         targetPinyin = "Yòng wàngyuǎnjìng kěyǐ qīngchu kàndào yuèqiú biǎomiàn",
-        wordChips = listOf("用:Yòng", "望远镜:wàngyuǎnjìng", "可以:kěyǐ", "清楚:qīngchu", "看到:kàndào", "月球:yuèqiú", "表面:biǎomiàn"),
+        wordChips = listOf("表面:biǎomiàn", "月球:yuèqiú", "望远镜:wàngyuǎnjìng", "可以:kěyǐ", "清楚:qīngchu", "看到:kàndào", "用:Yòng"),
         correctAnswer = "用,望远镜,可以,清楚,看到,月球,表面",
         illustrationRes = 0,
         audioToSpeak = "用望远镜可以清楚看到月球表面。"
@@ -278,7 +278,7 @@ val bab239Stage7Part2Exercises = listOf(
         targetTranslation = "Singa sering dijuluki oleh orang-orang sebagai raja hutan.",
         targetHanzi = "狮子 常常 被 人们 称为 森林 国王",
         targetPinyin = "Shīzi chángcháng bèi rénmen chēngwéi sēnlín guówáng",
-        wordChips = listOf("狮子:Shīzi", "常常:chángcháng", "被:bèi", "人们:rénmen", "称为:chēngwéi", "森林:sēnlín", "国王:guówáng"),
+        wordChips = listOf("森林:sēnlín", "常常:chángcháng", "被:bèi", "称为:chēngwéi", "人们:rénmen", "国王:guówáng", "狮子:Shīzi"),
         correctAnswer = "狮子,常常,被,人们,称为,森林,国王",
         audioToSpeak = "狮子常常被人们称为森林国王。"
     )

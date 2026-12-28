@@ -117,7 +117,7 @@ val bab259Stage6Part1Exercises = listOf(
         targetPinyin = "Diànqìng qījiān quánchǎng túshū yílǜ bāzhé yōuhuì",
         targetTranslation = "Selama ulang tahun toko, semua buku tanpa kecuali diskon dua puluh persen.",
         sentenceWithBlank = "Selama ulang tahun toko, semua buku tanpa kecuali diskon dua puluh persen. (arti 一律 = ________)",
-        options = listOf("semua sama", "memerankan tokoh", "pemeran utama", "naik ke atas panggung"),
+        options = listOf("memerankan tokoh", "pemeran utama", "naik ke atas panggung", "semua sama"),
         correctAnswer = "semua sama",
         audioToSpeak = "店庆期间全场图书一律八折优惠。"
     ),
@@ -128,7 +128,7 @@ val bab259Stage6Part1Exercises = listOf(
         targetTranslation = "Selama ulang tahun toko, semua buku tanpa kecuali diskon dua puluh persen.",
         targetHanzi = "店庆 期间 全场 图书 一律 八折 优惠",
         targetPinyin = "Diànqìng qījiān quánchǎng túshū yílǜ bāzhé yōuhuì",
-        wordChips = listOf("店庆:Diànqìng", "期间:qījiān", "全场:quánchǎng", "图书:túshū", "一律:yílǜ", "八折:bāzhé", "优惠:yōuhuì"),
+        wordChips = listOf("八折:bāzhé", "期间:qījiān", "一律:yílǜ", "店庆:Diànqìng", "全场:quánchǎng", "图书:túshū", "优惠:yōuhuì"),
         correctAnswer = "店庆,期间,全场,图书,一律,八折,优惠",
         illustrationRes = 0,
         audioToSpeak = "店庆期间全场图书一律八折优惠。"
@@ -140,7 +140,7 @@ val bab259Stage6Part1Exercises = listOf(
         targetTranslation = "Di luar tiba-tiba hujan deras, kami terpaksa beralih naik MRT.",
         targetHanzi = "外面 突然 下 大雨 我们 只得 改乘 地铁",
         targetPinyin = "Wàimiàn tūrán xià dàyǔ wǒmen zhǐdé gǎichéng dìtiě",
-        wordChips = listOf("外面:Wàimiàn", "突然:tūrán", "下:xià", "大雨:dàyǔ", "我们:wǒmen", "只得:zhǐdé", "改乘:gǎichéng", "地铁:dìtiě"),
+        wordChips = listOf("改乘:gǎichéng", "地铁:dìtiě", "突然:tūrán", "外面:Wàimiàn", "下:xià", "大雨:dàyǔ", "只得:zhǐdé", "我们:wǒmen"),
         correctAnswer = "外面,突然,下,大雨,我们,只得,改乘,地铁",
         audioToSpeak = "外面突然下大雨我们只得改乘地铁。"
     )
@@ -255,7 +255,7 @@ val bab259Stage6Part2Exercises = listOf(
         targetPinyin = "Tāxián zhèshuāng xiézi yánsè tài liàng huànle hēisède",
         targetTranslation = "Dia merasa warna sepatu ini terlalu mencolok lalu menukar yang hitam.",
         sentenceWithBlank = "Dia merasa warna sepatu ini terlalu mencolok lalu menukar yang hitam. (arti 只得 = ________)",
-        options = listOf("terpaksa", "memerankan tokoh", "pemeran utama", "naik ke atas panggung"),
+        options = listOf("pemeran utama", "terpaksa", "naik ke atas panggung", "memerankan tokoh"),
         correctAnswer = "terpaksa",
         audioToSpeak = "他嫌这双鞋子颜色太亮换了黑色的。"
     ),
@@ -266,7 +266,7 @@ val bab259Stage6Part2Exercises = listOf(
         targetTranslation = "Dia merasa warna sepatu ini terlalu mencolok lalu menukar yang hitam.",
         targetHanzi = "他嫌 这双 鞋子 颜色 太 亮 换了 黑色的",
         targetPinyin = "Tāxián zhèshuāng xiézi yánsè tài liàng huànle hēisède",
-        wordChips = listOf("他嫌:Tāxián", "这双:zhèshuāng", "鞋子:xiézi", "颜色:yánsè", "太:tài", "亮:liàng", "换了:huànle", "黑色的:hēisède"),
+        wordChips = listOf("太:tài", "这双:zhèshuāng", "颜色:yánsè", "换了:huànle", "亮:liàng", "他嫌:Tāxián", "黑色的:hēisède", "鞋子:xiézi"),
         correctAnswer = "他嫌,这双,鞋子,颜色,太,亮,换了,黑色的",
         illustrationRes = 0,
         audioToSpeak = "他嫌这双鞋子颜色太亮换了黑色的。"
@@ -278,7 +278,7 @@ val bab259Stage6Part2Exercises = listOf(
         targetTranslation = "Semua orang yang masuk laboratorium wajib mengenakan kacamata pelindung.",
         targetHanzi = "进入 实验室 的 人员 一律 要 佩戴 防护镜",
         targetPinyin = "Jìnrù shíyànshì de rényuán yílǜ yào pèidài fánghùjìng",
-        wordChips = listOf("进入:Jìnrù", "实验室:shíyànshì", "的:de", "人员:rényuán", "一律:yílǜ", "要:yào", "佩戴:pèidài", "防护镜:fánghùjìng"),
+        wordChips = listOf("佩戴:pèidài", "的:de", "人员:rényuán", "进入:Jìnrù", "要:yào", "防护镜:fánghùjìng", "一律:yílǜ", "实验室:shíyànshì"),
         correctAnswer = "进入,实验室,的,人员,一律,要,佩戴,防护镜",
         audioToSpeak = "进入实验室的人员一律要佩戴防护镜。"
     )

@@ -117,7 +117,7 @@ val bab238Stage2Part1Exercises = listOf(
         targetPinyin = "Yuèdǐ cáiwù bùmén tōngcháng fēicháng mánglù",
         targetTranslation = "Di akhir bulan, departemen keuangan biasanya sangat sibuk.",
         sentenceWithBlank = "Di akhir bulan, departemen keuangan biasanya sangat sibuk. (arti 财务 = ________)",
-        options = listOf("urusan keuangan", "keuangan", "harta", "kekayaan"),
+        options = listOf("urusan keuangan", "kekayaan", "harta", "keuangan"),
         correctAnswer = "urusan keuangan",
         audioToSpeak = "月底财务部门通常非常忙碌。"
     ),
@@ -128,7 +128,7 @@ val bab238Stage2Part1Exercises = listOf(
         targetTranslation = "Di akhir bulan, departemen keuangan biasanya sangat sibuk.",
         targetHanzi = "月底 财务 部门 通常 非常 忙碌",
         targetPinyin = "Yuèdǐ cáiwù bùmén tōngcháng fēicháng mánglù",
-        wordChips = listOf("月底:Yuèdǐ", "财务:cáiwù", "部门:bùmén", "通常:tōngcháng", "非常:fēicháng", "忙碌:mánglù"),
+        wordChips = listOf("非常:fēicháng", "部门:bùmén", "通常:tōngcháng", "忙碌:mánglù", "财务:cáiwù", "月底:Yuèdǐ"),
         correctAnswer = "月底,财务,部门,通常,非常,忙碌",
         illustrationRes = 0,
         audioToSpeak = "月底财务部门通常非常忙碌。"
@@ -140,7 +140,7 @@ val bab238Stage2Part1Exercises = listOf(
         targetTranslation = "Anak muda sangat perlu belajar mengelola keuangan sejak dini.",
         targetHanzi = "年轻人 早点 学习 理财 很有 必要",
         targetPinyin = "Niánqīngrén zǎodiǎn xuéxí lǐcái hěnyǒu bìyào",
-        wordChips = listOf("年轻人:Niánqīngrén", "早点:zǎodiǎn", "学习:xuéxí", "理财:lǐcái", "很有:hěnyǒu", "必要:bìyào"),
+        wordChips = listOf("理财:lǐcái", "必要:bìyào", "学习:xuéxí", "年轻人:Niánqīngrén", "早点:zǎodiǎn", "很有:hěnyǒu"),
         correctAnswer = "年轻人,早点,学习,理财,很有,必要",
         audioToSpeak = "年轻人早点学习理财很有必要。"
     )
@@ -255,7 +255,7 @@ val bab238Stage2Part2Exercises = listOf(
         targetPinyin = "Chuàngyè chūqī xūyào zhǔnbèi chōngzú de zīběn",
         targetTranslation = "Pada tahap awal merintis usaha, perlu menyiapkan modal yang cukup.",
         sentenceWithBlank = "Pada tahap awal merintis usaha, perlu menyiapkan modal yang cukup. (arti 理财 = ________)",
-        options = listOf("mengelola keuangan", "keuangan", "harta", "kekayaan"),
+        options = listOf("kekayaan", "keuangan", "harta", "mengelola keuangan"),
         correctAnswer = "mengelola keuangan",
         audioToSpeak = "创业初期需要准备充足的资本。"
     ),
@@ -266,7 +266,7 @@ val bab238Stage2Part2Exercises = listOf(
         targetTranslation = "Pada tahap awal merintis usaha, perlu menyiapkan modal yang cukup.",
         targetHanzi = "创业 初期 需要 准备 充足 的 资本",
         targetPinyin = "Chuàngyè chūqī xūyào zhǔnbèi chōngzú de zīběn",
-        wordChips = listOf("创业:Chuàngyè", "初期:chūqī", "需要:xūyào", "准备:zhǔnbèi", "充足:chōngzú", "的:de", "资本:zīběn"),
+        wordChips = listOf("创业:Chuàngyè", "初期:chūqī", "的:de", "资本:zīběn", "充足:chōngzú", "准备:zhǔnbèi", "需要:xūyào"),
         correctAnswer = "创业,初期,需要,准备,充足,的,资本",
         illustrationRes = 0,
         audioToSpeak = "创业初期需要准备充足的资本。"
@@ -278,7 +278,7 @@ val bab238Stage2Part2Exercises = listOf(
         targetTranslation = "Pengelolaan keuangan yang bijak membuat hidup lebih tenang.",
         targetHanzi = "合理的 理财 可以 让 生活 更 安心",
         targetPinyin = "Hélǐde lǐcái kěyǐ ràng shēnghuó gèng ānxīn",
-        wordChips = listOf("合理的:Hélǐde", "理财:lǐcái", "可以:kěyǐ", "让:ràng", "生活:shēnghuó", "更:gèng", "安心:ānxīn"),
+        wordChips = listOf("让:ràng", "理财:lǐcái", "安心:ānxīn", "可以:kěyǐ", "生活:shēnghuó", "合理的:Hélǐde", "更:gèng"),
         correctAnswer = "合理的,理财,可以,让,生活,更,安心",
         audioToSpeak = "合理的理财可以让生活更安心。"
     )

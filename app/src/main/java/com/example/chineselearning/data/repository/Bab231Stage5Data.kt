@@ -117,7 +117,7 @@ val bab231Stage5Part1Exercises = listOf(
         targetPinyin = "Wǒ gāngcái hé sījī tōnghuà le wǔfēnzhōng",
         targetTranslation = "Saya barusan berbicara di telepon dengan sopir selama lima menit.",
         sentenceWithBlank = "Saya barusan berbicara di telepon dengan sopir selama lima menit. (arti 通话 = ________)",
-        options = listOf("berbicara di telepon", "pelabuhan", "penerbangan", "truk barang"),
+        options = listOf("truk barang", "penerbangan", "berbicara di telepon", "pelabuhan"),
         correctAnswer = "berbicara di telepon",
         audioToSpeak = "我刚才和司机通话了五分钟。"
     ),
@@ -128,7 +128,7 @@ val bab231Stage5Part1Exercises = listOf(
         targetTranslation = "Saya barusan berbicara di telepon dengan sopir selama lima menit.",
         targetHanzi = "我 刚才 和 司机 通话 了 五分钟",
         targetPinyin = "Wǒ gāngcái hé sījī tōnghuà le wǔfēnzhōng",
-        wordChips = listOf("我:Wǒ", "刚才:gāngcái", "和:hé", "司机:sījī", "通话:tōnghuà", "了:le", "五分钟:wǔfēnzhōng"),
+        wordChips = listOf("我:Wǒ", "司机:sījī", "了:le", "通话:tōnghuà", "刚才:gāngcái", "五分钟:wǔfēnzhōng", "和:hé"),
         correctAnswer = "我,刚才,和,司机,通话,了,五分钟",
         illustrationRes = 0,
         audioToSpeak = "我刚才和司机通话了五分钟。"
@@ -140,7 +140,7 @@ val bab231Stage5Part1Exercises = listOf(
         targetTranslation = "Sinyal komunikasi ponsel di daerah pegunungan sudah membaik.",
         targetHanzi = "山区 的 手机 通讯 信号 变 好 了",
         targetPinyin = "Shānqū de shǒujī tōngxùn xìnhào biàn hǎo le",
-        wordChips = listOf("山区:Shānqū", "的:de", "手机:shǒujī", "通讯:tōngxùn", "信号:xìnhào", "变:biàn", "好:hǎo", "了:le"),
+        wordChips = listOf("变:biàn", "通讯:tōngxùn", "信号:xìnhào", "的:de", "手机:shǒujī", "好:hǎo", "了:le", "山区:Shānqū"),
         correctAnswer = "山区,的,手机,通讯,信号,变,好,了",
         audioToSpeak = "山区的手机通讯信号变好了。"
     )
@@ -255,7 +255,7 @@ val bab231Stage5Part2Exercises = listOf(
         targetPinyin = "Wǒmen zài hòujīshì lǐ yúkuài de jiāotán",
         targetTranslation = "Kami berbincang dengan santai di ruang tunggu bandara.",
         sentenceWithBlank = "Kami berbincang dengan santai di ruang tunggu bandara. (arti 通讯 = ________)",
-        options = listOf("komunikasi", "pelabuhan", "penerbangan", "truk barang"),
+        options = listOf("komunikasi", "penerbangan", "truk barang", "pelabuhan"),
         correctAnswer = "komunikasi",
         audioToSpeak = "我们在候机室里愉快地交谈。"
     ),
@@ -266,7 +266,7 @@ val bab231Stage5Part2Exercises = listOf(
         targetTranslation = "Kami berbincang dengan santai di ruang tunggu bandara.",
         targetHanzi = "我们 在 候机室 里 愉快 地 交谈",
         targetPinyin = "Wǒmen zài hòujīshì lǐ yúkuài de jiāotán",
-        wordChips = listOf("我们:Wǒmen", "在:zài", "候机室:hòujīshì", "里:lǐ", "愉快:yúkuài", "地:de", "交谈:jiāotán"),
+        wordChips = listOf("在:zài", "里:lǐ", "我们:Wǒmen", "候机室:hòujīshì", "愉快:yúkuài", "地:de", "交谈:jiāotán"),
         correctAnswer = "我们,在,候机室,里,愉快,地,交谈",
         illustrationRes = 0,
         audioToSpeak = "我们在候机室里愉快地交谈。"
@@ -278,7 +278,7 @@ val bab231Stage5Part2Exercises = listOf(
         targetTranslation = "Saat penerbangan tertunda, mohon jaga komunikasi tetap lancar.",
         targetHanzi = "航班 延误 时 请 保持 通讯 畅通",
         targetPinyin = "Hángbān yánwù shí qǐng bǎochí tōngxùn chàngtōng",
-        wordChips = listOf("航班:Hángbān", "延误:yánwù", "时:shí", "请:qǐng", "保持:bǎochí", "通讯:tōngxùn", "畅通:chàngtōng"),
+        wordChips = listOf("请:qǐng", "延误:yánwù", "畅通:chàngtōng", "通讯:tōngxùn", "时:shí", "保持:bǎochí", "航班:Hángbān"),
         correctAnswer = "航班,延误,时,请,保持,通讯,畅通",
         audioToSpeak = "航班延误时请保持通讯畅通。"
     )

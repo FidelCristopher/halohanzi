@@ -117,7 +117,7 @@ val bab265Stage1Part1Exercises = listOf(
         targetPinyin = "Niánqīng yídài zhèngzài yòngxīn fāngshì chuánchéng chuántǒng wénhuà",
         targetTranslation = "Generasi muda sedang melestarikan budaya tradisional dengan cara baru.",
         sentenceWithBlank = "Generasi muda sedang melestarikan budaya tradisional dengan cara baru. (arti 传承 = ________)",
-        options = listOf("melestarikan & meneruskan", "mewarisi", "belajar dari pengalaman lain", "beragam"),
+        options = listOf("mewarisi", "belajar dari pengalaman lain", "melestarikan & meneruskan", "beragam"),
         correctAnswer = "melestarikan & meneruskan",
         audioToSpeak = "年轻一代正在用新方式传承传统文化。"
     ),
@@ -128,7 +128,7 @@ val bab265Stage1Part1Exercises = listOf(
         targetTranslation = "Generasi muda sedang melestarikan budaya tradisional dengan cara baru.",
         targetHanzi = "年轻 一代 正在 用新 方式 传承 传统 文化",
         targetPinyin = "Niánqīng yídài zhèngzài yòngxīn fāngshì chuánchéng chuántǒng wénhuà",
-        wordChips = listOf("年轻:Niánqīng", "一代:yídài", "正在:zhèngzài", "用新:yòngxīn", "方式:fāngshì", "传承:chuánchéng", "传统:chuántǒng", "文化:wénhuà"),
+        wordChips = listOf("用新:yòngxīn", "方式:fāngshì", "年轻:Niánqīng", "正在:zhèngzài", "传统:chuántǒng", "一代:yídài", "文化:wénhuà", "传承:chuánchéng"),
         correctAnswer = "年轻,一代,正在,用新,方式,传承,传统,文化",
         illustrationRes = 0,
         audioToSpeak = "年轻一代正在用新方式传承传统文化。"
@@ -140,7 +140,7 @@ val bab265Stage1Part1Exercises = listOf(
         targetTranslation = "Kita dapat mengambil pelajaran dari pengalaman sukses orang lain.",
         targetHanzi = "我们可以 借鉴 别人 的 成功 经验 少走 弯路",
         targetPinyin = "Wǒmenkěyǐ jièjiàn biérén de chénggōng jīngyàn shǎozǒu wānlù",
-        wordChips = listOf("我们可以:Wǒmenkěyǐ", "借鉴:jièjiàn", "别人:biérén", "的:de", "成功:chénggōng", "经验:jīngyàn", "少走:shǎozǒu", "弯路:wānlù"),
+        wordChips = listOf("成功:chénggōng", "弯路:wānlù", "我们可以:Wǒmenkěyǐ", "别人:biérén", "借鉴:jièjiàn", "的:de", "少走:shǎozǒu", "经验:jīngyàn"),
         correctAnswer = "我们可以,借鉴,别人,的,成功,经验,少走,弯路",
         audioToSpeak = "我们可以借鉴别人的成功经验少走弯路。"
     )
@@ -255,7 +255,7 @@ val bab265Stage1Part2Exercises = listOf(
         targetPinyin = "Érzi jìchéng le fùqīn jīngyíng duōniánde lǎocháguǎn",
         targetTranslation = "Anak laki-laki mewarisi kedai teh tua yang dikelola ayahnya bertahun-tahun.",
         sentenceWithBlank = "Anak laki-laki mewarisi kedai teh tua yang dikelola ayahnya bertahun-tahun. (arti 继承 = ________)",
-        options = listOf("mewarisi", "melestarikan & meneruskan", "belajar dari pengalaman lain", "beragam"),
+        options = listOf("beragam", "mewarisi", "belajar dari pengalaman lain", "melestarikan & meneruskan"),
         correctAnswer = "mewarisi",
         audioToSpeak = "儿子继承了父亲经营多年的老茶馆。"
     ),
@@ -266,7 +266,7 @@ val bab265Stage1Part2Exercises = listOf(
         targetTranslation = "Anak laki-laki mewarisi kedai teh tua yang dikelola ayahnya bertahun-tahun.",
         targetHanzi = "儿子 继承 了 父亲 经营 多年的 老茶馆",
         targetPinyin = "Érzi jìchéng le fùqīn jīngyíng duōniánde lǎocháguǎn",
-        wordChips = listOf("儿子:Érzi", "继承:jìchéng", "了:le", "父亲:fùqīn", "经营:jīngyíng", "多年的:duōniánde", "老茶馆:lǎocháguǎn"),
+        wordChips = listOf("了:le", "继承:jìchéng", "经营:jīngyíng", "儿子:Érzi", "老茶馆:lǎocháguǎn", "父亲:fùqīn", "多年的:duōniánde"),
         correctAnswer = "儿子,继承,了,父亲,经营,多年的,老茶馆",
         illustrationRes = 0,
         audioToSpeak = "儿子继承了父亲经营多年的老茶馆。"
@@ -278,7 +278,7 @@ val bab265Stage1Part2Exercises = listOf(
         targetTranslation = "Kerajinan tangan ini sudah diwariskan lebih dari dua ratus tahun.",
         targetHanzi = "这项 手工 技艺 已经 传承 了 两百 多年",
         targetPinyin = "Zhèxiàng shǒugōng jìyì yǐjīng chuánchéng le liǎngbǎi duōnián",
-        wordChips = listOf("这项:Zhèxiàng", "手工:shǒugōng", "技艺:jìyì", "已经:yǐjīng", "传承:chuánchéng", "了:le", "两百:liǎngbǎi", "多年:duōnián"),
+        wordChips = listOf("多年:duōnián", "了:le", "技艺:jìyì", "已经:yǐjīng", "两百:liǎngbǎi", "这项:Zhèxiàng", "传承:chuánchéng", "手工:shǒugōng"),
         correctAnswer = "这项,手工,技艺,已经,传承,了,两百,多年",
         audioToSpeak = "这项手工技艺已经传承了两百多年。"
     )

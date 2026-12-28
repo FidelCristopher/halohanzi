@@ -117,7 +117,7 @@ val bab266Stage2Part1Exercises = listOf(
         targetPinyin = "Ànzhào píngmù shàng de tíshì cāozuò fēicháng jiǎndān",
         targetTranslation = "Mengikuti petunjuk di layar sangat mudah dilakukan.",
         sentenceWithBlank = "Mengikuti petunjuk di layar sangat mudah dilakukan. (arti 暗示 = ________)",
-        options = listOf("mengisyaratkan", "syarat utama", "andaikan", "makna"),
+        options = listOf("mengisyaratkan", "andaikan", "makna", "syarat utama"),
         correctAnswer = "mengisyaratkan",
         audioToSpeak = "按照屏幕上的提示操作非常简单。"
     ),
@@ -128,7 +128,7 @@ val bab266Stage2Part1Exercises = listOf(
         targetTranslation = "Mengikuti petunjuk di layar sangat mudah dilakukan.",
         targetHanzi = "按照 屏幕 上 的 提示 操作 非常 简单",
         targetPinyin = "Ànzhào píngmù shàng de tíshì cāozuò fēicháng jiǎndān",
-        wordChips = listOf("按照:Ànzhào", "屏幕:píngmù", "上:shàng", "的:de", "提示:tíshì", "操作:cāozuò", "非常:fēicháng", "简单:jiǎndān"),
+        wordChips = listOf("简单:jiǎndān", "上:shàng", "按照:Ànzhào", "操作:cāozuò", "的:de", "提示:tíshì", "非常:fēicháng", "屏幕:píngmù"),
         correctAnswer = "按照,屏幕,上,的,提示,操作,非常,简单",
         illustrationRes = 0,
         audioToSpeak = "按照屏幕上的提示操作非常简单。"
@@ -140,7 +140,7 @@ val bab266Stage2Part1Exercises = listOf(
         targetTranslation = "Saya sudah memahami garis besar alur proyek ini.",
         targetHanzi = "我已经 大致 了解 了 这个 项目 的 流程",
         targetPinyin = "Wǒyǐjīng dàzhì liǎojiě le zhège xiàngmù de liúchéng",
-        wordChips = listOf("我已经:Wǒyǐjīng", "大致:dàzhì", "了解:liǎojiě", "了:le", "这个:zhège", "项目:xiàngmù", "的:de", "流程:liúchéng"),
+        wordChips = listOf("的:de", "大致:dàzhì", "流程:liúchéng", "我已经:Wǒyǐjīng", "了:le", "项目:xiàngmù", "了解:liǎojiě", "这个:zhège"),
         correctAnswer = "我已经,大致,了解,了,这个,项目,的,流程",
         audioToSpeak = "我已经大致了解了这个项目的流程。"
     )
@@ -255,7 +255,7 @@ val bab266Stage2Part2Exercises = listOf(
         targetPinyin = "Tā yǎnshén ànshì wǒ huìyì mǎshàng yào jiéshùle",
         targetTranslation = "Tatapannya mengisyaratkan bahwa rapat segera berakhir.",
         sentenceWithBlank = "Tatapannya mengisyaratkan bahwa rapat segera berakhir. (arti 提示 = ________)",
-        options = listOf("petunjuk", "syarat utama", "andaikan", "makna"),
+        options = listOf("makna", "andaikan", "syarat utama", "petunjuk"),
         correctAnswer = "petunjuk",
         audioToSpeak = "他眼神暗示我会议马上要结束了。"
     ),
@@ -266,7 +266,7 @@ val bab266Stage2Part2Exercises = listOf(
         targetTranslation = "Tatapannya mengisyaratkan bahwa rapat segera berakhir.",
         targetHanzi = "他 眼神 暗示 我 会议 马上 要 结束了",
         targetPinyin = "Tā yǎnshén ànshì wǒ huìyì mǎshàng yào jiéshùle",
-        wordChips = listOf("他:Tā", "眼神:yǎnshén", "暗示:ànshì", "我:wǒ", "会议:huìyì", "马上:mǎshàng", "要:yào", "结束了:jiéshùle"),
+        wordChips = listOf("要:yào", "他:Tā", "结束了:jiéshùle", "我:wǒ", "暗示:ànshì", "马上:mǎshàng", "眼神:yǎnshén", "会议:huìyì"),
         correctAnswer = "他,眼神,暗示,我,会议,马上,要,结束了",
         illustrationRes = 0,
         audioToSpeak = "他眼神暗示我会议马上要结束了。"
@@ -278,7 +278,7 @@ val bab266Stage2Part2Exercises = listOf(
         targetTranslation = "Ponsel memunculkan notifikasi pengingat rapat pukul tiga sore.",
         targetHanzi = "手机 弹出 提示 提醒 我 下午 三点 开会",
         targetPinyin = "Shǒujī tánchū tíshì tíxǐng wǒ xiàwǔ sāndiǎn kāihuì",
-        wordChips = listOf("手机:Shǒujī", "弹出:tánchū", "提示:tíshì", "提醒:tíxǐng", "我:wǒ", "下午:xiàwǔ", "三点:sāndiǎn", "开会:kāihuì"),
+        wordChips = listOf("下午:xiàwǔ", "三点:sāndiǎn", "我:wǒ", "开会:kāihuì", "提示:tíshì", "提醒:tíxǐng", "手机:Shǒujī", "弹出:tánchū"),
         correctAnswer = "手机,弹出,提示,提醒,我,下午,三点,开会",
         audioToSpeak = "手机弹出提示提醒我下午三点开会。"
     )

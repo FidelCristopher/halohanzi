@@ -117,7 +117,7 @@ val bab263Stage6Part1Exercises = listOf(
         targetPinyin = "Qǐng bǎochí gōnggòng lóudào chàngtōng búyào duīfàng záwù",
         targetTranslation = "Mohon jaga lorong gedung tetap lancar, jangan menumpuk barang.",
         sentenceWithBlank = "Mohon jaga lorong gedung tetap lancar, jangan menumpuk barang. (arti 楼道 = ________)",
-        options = listOf("lorong tangga gedung", "klasik", "istana", "warisan budaya"),
+        options = listOf("istana", "lorong tangga gedung", "warisan budaya", "klasik"),
         correctAnswer = "lorong tangga gedung",
         audioToSpeak = "请保持公共楼道畅通不要堆放杂物。"
     ),
@@ -128,7 +128,7 @@ val bab263Stage6Part1Exercises = listOf(
         targetTranslation = "Mohon jaga lorong gedung tetap lancar, jangan menumpuk barang.",
         targetHanzi = "请 保持 公共 楼道 畅通 不要 堆放 杂物",
         targetPinyin = "Qǐng bǎochí gōnggòng lóudào chàngtōng búyào duīfàng záwù",
-        wordChips = listOf("请:Qǐng", "保持:bǎochí", "公共:gōnggòng", "楼道:lóudào", "畅通:chàngtōng", "不要:búyào", "堆放:duīfàng", "杂物:záwù"),
+        wordChips = listOf("楼道:lóudào", "保持:bǎochí", "不要:búyào", "杂物:záwù", "公共:gōnggòng", "堆放:duīfàng", "畅通:chàngtōng", "请:Qǐng"),
         correctAnswer = "请,保持,公共,楼道,畅通,不要,堆放,杂物",
         illustrationRes = 0,
         audioToSpeak = "请保持公共楼道畅通不要堆放杂物。"
@@ -140,7 +140,7 @@ val bab263Stage6Part1Exercises = listOf(
         targetTranslation = "Saat berada di keramaian, jaga baik-baik barang berharga Anda.",
         targetHanzi = "人多 拥挤 时 请 看管好 随身 贵重 财物",
         targetPinyin = "Rénduō yōngjǐ shí qǐng kānguǎnhǎo suíshēn guìzhòng cáiwù",
-        wordChips = listOf("人多:Rénduō", "拥挤:yōngjǐ", "时:shí", "请:qǐng", "看管好:kānguǎnhǎo", "随身:suíshēn", "贵重:guìzhòng", "财物:cáiwù"),
+        wordChips = listOf("拥挤:yōngjǐ", "随身:suíshēn", "财物:cáiwù", "人多:Rénduō", "时:shí", "贵重:guìzhòng", "看管好:kānguǎnhǎo", "请:qǐng"),
         correctAnswer = "人多,拥挤,时,请,看管好,随身,贵重,财物",
         audioToSpeak = "人多拥挤时请看管好随身贵重财物。"
     )
@@ -255,7 +255,7 @@ val bab263Stage6Part2Exercises = listOf(
         targetPinyin = "Zhōumò wǒmen qù Běihǎi gōngyuán zūtiáo xiǎochuán huáchuán",
         targetTranslation = "Akhir pekan kami menyewa perahu kecil untuk mendayung di Taman Beihai.",
         sentenceWithBlank = "Akhir pekan kami menyewa perahu kecil untuk mendayung di Taman Beihai. (arti 财物 = ________)",
-        options = listOf("barang berharga", "klasik", "istana", "warisan budaya"),
+        options = listOf("klasik", "barang berharga", "istana", "warisan budaya"),
         correctAnswer = "barang berharga",
         audioToSpeak = "周末我们去北海公园租条小船划船。"
     ),
@@ -266,7 +266,7 @@ val bab263Stage6Part2Exercises = listOf(
         targetTranslation = "Akhir pekan kami menyewa perahu kecil untuk mendayung di Taman Beihai.",
         targetHanzi = "周末 我们 去 北海 公园 租条 小船 划船",
         targetPinyin = "Zhōumò wǒmen qù Běihǎi gōngyuán zūtiáo xiǎochuán huáchuán",
-        wordChips = listOf("周末:Zhōumò", "我们:wǒmen", "去:qù", "北海:Běihǎi", "公园:gōngyuán", "租条:zūtiáo", "小船:xiǎochuán", "划船:huáchuán"),
+        wordChips = listOf("租条:zūtiáo", "周末:Zhōumò", "去:qù", "公园:gōngyuán", "小船:xiǎochuán", "我们:wǒmen", "划船:huáchuán", "北海:Běihǎi"),
         correctAnswer = "周末,我们,去,北海,公园,租条,小船,划船",
         illustrationRes = 0,
         audioToSpeak = "周末我们去北海公园租条小船划船。"
@@ -278,7 +278,7 @@ val bab263Stage6Part2Exercises = listOf(
         targetTranslation = "Sebelum meninggalkan kamar, pastikan tidak ada barang berharga tertinggal.",
         targetHanzi = "离开 房间 前请 确认 个人 财物 无 遗漏",
         targetPinyin = "Líkāi fángjiān qiánqǐng quèrèn gèrén cáiwù wú yílòu",
-        wordChips = listOf("离开:Líkāi", "房间:fángjiān", "前请:qiánqǐng", "确认:quèrèn", "个人:gèrén", "财物:cáiwù", "无:wú", "遗漏:yílòu"),
+        wordChips = listOf("个人:gèrén", "房间:fángjiān", "财物:cáiwù", "离开:Líkāi", "前请:qiánqǐng", "遗漏:yílòu", "无:wú", "确认:quèrèn"),
         correctAnswer = "离开,房间,前请,确认,个人,财物,无,遗漏",
         audioToSpeak = "离开房间前请确认个人财物无遗漏。"
     )

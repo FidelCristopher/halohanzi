@@ -117,7 +117,7 @@ val bab263Stage2Part1Exercises = listOf(
         targetPinyin = "Chūntiān nuǎnhuole quánjiārén dǎsuàn zhōumò kāichē chūyóu",
         targetTranslation = "Musim semi sudah hangat, sekeluarga berencana jalan-jalan akhir pekan.",
         sentenceWithBlank = "Musim semi sudah hangat, sekeluarga berencana jalan-jalan akhir pekan. (arti 出游 = ________)",
-        options = listOf("bepergian wisata", "klasik", "istana", "warisan budaya"),
+        options = listOf("warisan budaya", "bepergian wisata", "klasik", "istana"),
         correctAnswer = "bepergian wisata",
         audioToSpeak = "春天暖和了全家人打算周末开车出游。"
     ),
@@ -128,7 +128,7 @@ val bab263Stage2Part1Exercises = listOf(
         targetTranslation = "Musim semi sudah hangat, sekeluarga berencana jalan-jalan akhir pekan.",
         targetHanzi = "春天 暖和了 全家人 打算 周末 开车 出游",
         targetPinyin = "Chūntiān nuǎnhuole quánjiārén dǎsuàn zhōumò kāichē chūyóu",
-        wordChips = listOf("春天:Chūntiān", "暖和了:nuǎnhuole", "全家人:quánjiārén", "打算:dǎsuàn", "周末:zhōumò", "开车:kāichē", "出游:chūyóu"),
+        wordChips = listOf("暖和了:nuǎnhuole", "开车:kāichē", "周末:zhōumò", "出游:chūyóu", "春天:Chūntiān", "全家人:quánjiārén", "打算:dǎsuàn"),
         correctAnswer = "春天,暖和了,全家人,打算,周末,开车,出游",
         illustrationRes = 0,
         audioToSpeak = "春天暖和了全家人打算周末开车出游。"
@@ -140,7 +140,7 @@ val bab263Stage2Part1Exercises = listOf(
         targetTranslation = "Semoga perjalananmu ke Yunnan kali ini aman dan menyenangkan.",
         targetHanzi = "祝 你 这次 云南 之行 旅途 平安 愉快",
         targetPinyin = "Zhù nǐ zhècì Yúnnán zhīxíng lǚtú píng'ān yúkuài",
-        wordChips = listOf("祝:Zhù", "你:nǐ", "这次:zhècì", "云南:Yúnnán", "之行:zhīxíng", "旅途:lǚtú", "平安:píng'ān", "愉快:yúkuài"),
+        wordChips = listOf("旅途:lǚtú", "云南:Yúnnán", "平安:píng'ān", "祝:Zhù", "这次:zhècì", "愉快:yúkuài", "你:nǐ", "之行:zhīxíng"),
         correctAnswer = "祝,你,这次,云南,之行,旅途,平安,愉快",
         audioToSpeak = "祝你这次云南之行旅途平安愉快。"
     )
@@ -255,7 +255,7 @@ val bab263Stage2Part2Exercises = listOf(
         targetPinyin = "Zhètàng wéiqī yìzhōu de Sīchóuzhīlù lǚchéng lìngrén nánwàng",
         targetTranslation = "Perjalanan seminggu menyusuri Jalur Sutra ini sangat tak terlupakan.",
         sentenceWithBlank = "Perjalanan seminggu menyusuri Jalur Sutra ini sangat tak terlupakan. (arti 旅程 = ________)",
-        options = listOf("perjalanan wisata", "klasik", "istana", "warisan budaya"),
+        options = listOf("istana", "perjalanan wisata", "klasik", "warisan budaya"),
         correctAnswer = "perjalanan wisata",
         audioToSpeak = "这趟为期一周的丝绸之路旅程令人难忘。"
     ),
@@ -266,7 +266,7 @@ val bab263Stage2Part2Exercises = listOf(
         targetTranslation = "Perjalanan seminggu menyusuri Jalur Sutra ini sangat tak terlupakan.",
         targetHanzi = "这趟 为期 一周 的 丝绸之路 旅程 令人 难忘",
         targetPinyin = "Zhètàng wéiqī yìzhōu de Sīchóuzhīlù lǚchéng lìngrén nánwàng",
-        wordChips = listOf("这趟:Zhètàng", "为期:wéiqī", "一周:yìzhōu", "的:de", "丝绸之路:Sīchóuzhīlù", "旅程:lǚchéng", "令人:lìngrén", "难忘:nánwàng"),
+        wordChips = listOf("丝绸之路:Sīchóuzhīlù", "旅程:lǚchéng", "这趟:Zhètàng", "难忘:nánwàng", "一周:yìzhōu", "为期:wéiqī", "令人:lìngrén", "的:de"),
         correctAnswer = "这趟,为期,一周,的,丝绸之路,旅程,令人,难忘",
         illustrationRes = 0,
         audioToSpeak = "这趟为期一周的丝绸之路旅程令人难忘。"
@@ -278,7 +278,7 @@ val bab263Stage2Part2Exercises = listOf(
         targetTranslation = "Teman baru yang dikenal di perjalanan membuat wisata makin berkesan.",
         targetHanzi = "旅途中 结识 的新 朋友 让 旅程 更 精彩",
         targetPinyin = "Lǚtúzhōng jiéshí dexīn péngyou ràng lǚchéng gèng jīngcǎi",
-        wordChips = listOf("旅途中:Lǚtúzhōng", "结识:jiéshí", "的新:dexīn", "朋友:péngyou", "让:ràng", "旅程:lǚchéng", "更:gèng", "精彩:jīngcǎi"),
+        wordChips = listOf("更:gèng", "旅途中:Lǚtúzhōng", "结识:jiéshí", "的新:dexīn", "让:ràng", "朋友:péngyou", "旅程:lǚchéng", "精彩:jīngcǎi"),
         correctAnswer = "旅途中,结识,的新,朋友,让,旅程,更,精彩",
         audioToSpeak = "旅途中结识的新朋友让旅程更精彩。"
     )

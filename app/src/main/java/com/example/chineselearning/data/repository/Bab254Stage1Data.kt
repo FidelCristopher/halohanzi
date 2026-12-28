@@ -117,7 +117,7 @@ val bab254Stage1Part1Exercises = listOf(
         targetPinyin = "Tuánduì lěngjìng yìngduì shùnlì huàjiě le zhècì wēijī",
         targetTranslation = "Tim merespons dengan tenang dan berhasil mengatasi krisis ini.",
         sentenceWithBlank = "Tim merespons dengan tenang dan berhasil mengatasi krisis ini. (arti 危机 = ________)",
-        options = listOf("krisis", "salah paham", "sukses sempurna", "penetapan harga"),
+        options = listOf("penetapan harga", "krisis", "salah paham", "sukses sempurna"),
         correctAnswer = "krisis",
         audioToSpeak = "团队冷静应对顺利化解了这次危机。"
     ),
@@ -128,7 +128,7 @@ val bab254Stage1Part1Exercises = listOf(
         targetTranslation = "Tim merespons dengan tenang dan berhasil mengatasi krisis ini.",
         targetHanzi = "团队 冷静 应对 顺利 化解 了 这次 危机",
         targetPinyin = "Tuánduì lěngjìng yìngduì shùnlì huàjiě le zhècì wēijī",
-        wordChips = listOf("团队:Tuánduì", "冷静:lěngjìng", "应对:yìngduì", "顺利:shùnlì", "化解:huàjiě", "了:le", "这次:zhècì", "危机:wēijī"),
+        wordChips = listOf("团队:Tuánduì", "危机:wēijī", "化解:huàjiě", "顺利:shùnlì", "这次:zhècì", "了:le", "冷静:lěngjìng", "应对:yìngduì"),
         correctAnswer = "团队,冷静,应对,顺利,化解,了,这次,危机",
         illustrationRes = 0,
         audioToSpeak = "团队冷静应对顺利化解了这次危机。"
@@ -140,7 +140,7 @@ val bab254Stage1Part1Exercises = listOf(
         targetTranslation = "Kalau ada pikiran langsung sampaikan agar tidak timbul salah paham.",
         targetHanzi = "有 什么 想法 直接 说出来 免得 产生 误解",
         targetPinyin = "Yǒu shénme xiǎngfǎ zhíjiē shuōchūlái miǎnde chǎnshēng wùjiě",
-        wordChips = listOf("有:Yǒu", "什么:shénme", "想法:xiǎngfǎ", "直接:zhíjiē", "说出来:shuōchūlái", "免得:miǎnde", "产生:chǎnshēng", "误解:wùjiě"),
+        wordChips = listOf("说出来:shuōchūlái", "想法:xiǎngfǎ", "误解:wùjiě", "什么:shénme", "有:Yǒu", "产生:chǎnshēng", "直接:zhíjiē", "免得:miǎnde"),
         correctAnswer = "有,什么,想法,直接,说出来,免得,产生,误解",
         audioToSpeak = "有什么想法直接说出来免得产生误解。"
     )
@@ -255,7 +255,7 @@ val bab254Stage1Part2Exercises = listOf(
         targetPinyin = "Jīngguò chōngfèn zhǔnbèi zhècì huódòng qǔdé yuánmǎn chénggōng",
         targetTranslation = "Berkat persiapan matang, acara kali ini meraih sukses sempurna.",
         sentenceWithBlank = "Berkat persiapan matang, acara kali ini meraih sukses sempurna. (arti 误解 = ________)",
-        options = listOf("salah paham", "krisis", "sukses sempurna", "penetapan harga"),
+        options = listOf("krisis", "salah paham", "sukses sempurna", "penetapan harga"),
         correctAnswer = "salah paham",
         audioToSpeak = "经过充分准备这次活动取得圆满成功。"
     ),
@@ -266,7 +266,7 @@ val bab254Stage1Part2Exercises = listOf(
         targetTranslation = "Berkat persiapan matang, acara kali ini meraih sukses sempurna.",
         targetHanzi = "经过 充分 准备 这次 活动 取得 圆满 成功",
         targetPinyin = "Jīngguò chōngfèn zhǔnbèi zhècì huódòng qǔdé yuánmǎn chénggōng",
-        wordChips = listOf("经过:Jīngguò", "充分:chōngfèn", "准备:zhǔnbèi", "这次:zhècì", "活动:huódòng", "取得:qǔdé", "圆满:yuánmǎn", "成功:chénggōng"),
+        wordChips = listOf("经过:Jīngguò", "取得:qǔdé", "准备:zhǔnbèi", "这次:zhècì", "圆满:yuánmǎn", "活动:huódòng", "充分:chōngfèn", "成功:chénggōng"),
         correctAnswer = "经过,充分,准备,这次,活动,取得,圆满,成功",
         illustrationRes = 0,
         audioToSpeak = "经过充分准备这次活动取得圆满成功。"
@@ -278,7 +278,7 @@ val bab254Stage1Part2Exercises = listOf(
         targetTranslation = "Setelah kami berbicara terbuka, semua salah paham sebelumnya hilang.",
         targetHanzi = "我们 聊开 以后 之前的 误解 全部 消除了",
         targetPinyin = "Wǒmen liáokāi yǐhòu zhīqiánde wùjiě quánbù xiāochúle",
-        wordChips = listOf("我们:Wǒmen", "聊开:liáokāi", "以后:yǐhòu", "之前的:zhīqiánde", "误解:wùjiě", "全部:quánbù", "消除了:xiāochúle"),
+        wordChips = listOf("消除了:xiāochúle", "误解:wùjiě", "聊开:liáokāi", "之前的:zhīqiánde", "我们:Wǒmen", "全部:quánbù", "以后:yǐhòu"),
         correctAnswer = "我们,聊开,以后,之前的,误解,全部,消除了",
         audioToSpeak = "我们聊开以后之前的误解全部消除了。"
     )

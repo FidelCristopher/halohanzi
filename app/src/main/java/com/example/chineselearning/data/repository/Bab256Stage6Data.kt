@@ -117,7 +117,7 @@ val bab256Stage6Part1Exercises = listOf(
         targetPinyin = "Tā gēnzhe shīfu xuéle wǔnián chuántǒng mùdiāo shǒuyì",
         targetTranslation = "Dia belajar kerajinan ukir kayu tradisional lima tahun dari gurunya.",
         sentenceWithBlank = "Dia belajar kerajinan ukir kayu tradisional lima tahun dari gurunya. (arti 师父 = ________)",
-        options = listOf("guru seni", "gelar akademik", "dosen pembimbing", "melanjutkan studi"),
+        options = listOf("guru seni", "gelar akademik", "melanjutkan studi", "dosen pembimbing"),
         correctAnswer = "guru seni",
         audioToSpeak = "他跟着师父学了五年传统木雕手艺。"
     ),
@@ -128,7 +128,7 @@ val bab256Stage6Part1Exercises = listOf(
         targetTranslation = "Dia belajar kerajinan ukir kayu tradisional lima tahun dari gurunya.",
         targetHanzi = "他 跟着 师父 学了 五年 传统 木雕 手艺",
         targetPinyin = "Tā gēnzhe shīfu xuéle wǔnián chuántǒng mùdiāo shǒuyì",
-        wordChips = listOf("他:Tā", "跟着:gēnzhe", "师父:shīfu", "学了:xuéle", "五年:wǔnián", "传统:chuántǒng", "木雕:mùdiāo", "手艺:shǒuyì"),
+        wordChips = listOf("手艺:shǒuyì", "师父:shīfu", "跟着:gēnzhe", "木雕:mùdiāo", "传统:chuántǒng", "五年:wǔnián", "学了:xuéle", "他:Tā"),
         correctAnswer = "他,跟着,师父,学了,五年,传统,木雕,手艺",
         illustrationRes = 0,
         audioToSpeak = "他跟着师父学了五年传统木雕手艺。"
@@ -140,7 +140,7 @@ val bab256Stage6Part1Exercises = listOf(
         targetTranslation = "Desain bentuk arsitektur museum baru ini sangat unik.",
         targetHanzi = "这座 新 博物馆 的 建筑 造型 非常 独特",
         targetPinyin = "Zhèzuò xīn bówùguǎn de jiànzhù zàoxíng fēicháng dútè",
-        wordChips = listOf("这座:Zhèzuò", "新:xīn", "博物馆:bówùguǎn", "的:de", "建筑:jiànzhù", "造型:zàoxíng", "非常:fēicháng", "独特:dútè"),
+        wordChips = listOf("新:xīn", "博物馆:bówùguǎn", "造型:zàoxíng", "独特:dútè", "建筑:jiànzhù", "的:de", "这座:Zhèzuò", "非常:fēicháng"),
         correctAnswer = "这座,新,博物馆,的,建筑,造型,非常,独特",
         audioToSpeak = "这座新博物馆的建筑造型非常独特。"
     )
@@ -255,7 +255,7 @@ val bab256Stage6Part2Exercises = listOf(
         targetPinyin = "Yǐjīng shēnyè le dàjiā dōu zǎodiǎn xiūxi ba",
         targetTranslation = "Sudah larut malam, ayo semua segera beristirahat.",
         sentenceWithBlank = "Sudah larut malam, ayo semua segera beristirahat. (arti 造型 = ________)",
-        options = listOf("desain bentuk", "gelar akademik", "dosen pembimbing", "melanjutkan studi"),
+        options = listOf("dosen pembimbing", "melanjutkan studi", "desain bentuk", "gelar akademik"),
         correctAnswer = "desain bentuk",
         audioToSpeak = "已经深夜了大家都早点休息吧。"
     ),
@@ -266,7 +266,7 @@ val bab256Stage6Part2Exercises = listOf(
         targetTranslation = "Sudah larut malam, ayo semua segera beristirahat.",
         targetHanzi = "已经 深夜 了 大家 都 早点 休息 吧",
         targetPinyin = "Yǐjīng shēnyè le dàjiā dōu zǎodiǎn xiūxi ba",
-        wordChips = listOf("已经:Yǐjīng", "深夜:shēnyè", "了:le", "大家:dàjiā", "都:dōu", "早点:zǎodiǎn", "休息:xiūxi", "吧:ba"),
+        wordChips = listOf("早点:zǎodiǎn", "已经:Yǐjīng", "休息:xiūxi", "大家:dàjiā", "了:le", "深夜:shēnyè", "吧:ba", "都:dōu"),
         correctAnswer = "已经,深夜,了,大家,都,早点,休息,吧",
         illustrationRes = 0,
         audioToSpeak = "已经深夜了大家都早点休息吧。"
@@ -278,7 +278,7 @@ val bab256Stage6Part2Exercises = listOf(
         targetTranslation = "Kue berbentuk beruang kecil di toko kue itu sangat lucu.",
         targetHanzi = "甜品店 的 小熊 造型 蛋糕 特别 可爱",
         targetPinyin = "Tiánpǐndiàn de xiǎoxióng zàoxíng dàngāo tèbié kě'ài",
-        wordChips = listOf("甜品店:Tiánpǐndiàn", "的:de", "小熊:xiǎoxióng", "造型:zàoxíng", "蛋糕:dàngāo", "特别:tèbié", "可爱:kě'ài"),
+        wordChips = listOf("小熊:xiǎoxióng", "特别:tèbié", "的:de", "可爱:kě'ài", "蛋糕:dàngāo", "造型:zàoxíng", "甜品店:Tiánpǐndiàn"),
         correctAnswer = "甜品店,的,小熊,造型,蛋糕,特别,可爱",
         audioToSpeak = "甜品店的小熊造型蛋糕特别可爱。"
     )

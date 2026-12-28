@@ -117,7 +117,7 @@ val bab250Stage1Part1Exercises = listOf(
         targetPinyin = "Wǒmen zhēnxī láizhībúyì de hépíng xìngfú shēnghuó",
         targetTranslation = "Kita menghargai kehidupan damai dan bahagia yang tidak mudah didapat.",
         sentenceWithBlank = "Kita menghargai kehidupan damai dan bahagia yang tidak mudah didapat. (arti 和平 = ________)",
-        options = listOf("perdamaian", "harmonis", "lembut", "bendera nasional"),
+        options = listOf("lembut", "harmonis", "bendera nasional", "perdamaian"),
         correctAnswer = "perdamaian",
         audioToSpeak = "我们珍惜来之不易的和平幸福生活。"
     ),
@@ -128,7 +128,7 @@ val bab250Stage1Part1Exercises = listOf(
         targetTranslation = "Kita menghargai kehidupan damai dan bahagia yang tidak mudah didapat.",
         targetHanzi = "我们 珍惜 来之不易 的 和平 幸福 生活",
         targetPinyin = "Wǒmen zhēnxī láizhībúyì de hépíng xìngfú shēnghuó",
-        wordChips = listOf("我们:Wǒmen", "珍惜:zhēnxī", "来之不易:láizhībúyì", "的:de", "和平:hépíng", "幸福:xìngfú", "生活:shēnghuó"),
+        wordChips = listOf("我们:Wǒmen", "来之不易:láizhībúyì", "生活:shēnghuó", "珍惜:zhēnxī", "的:de", "和平:hépíng", "幸福:xìngfú"),
         correctAnswer = "我们,珍惜,来之不易,的,和平,幸福,生活",
         illustrationRes = 0,
         audioToSpeak = "我们珍惜来之不易的和平幸福生活。"
@@ -140,7 +140,7 @@ val bab250Stage1Part1Exercises = listOf(
         targetTranslation = "Tetangga saling membantu sehingga suasana lingkungan sangat harmonis.",
         targetHanzi = "邻里 之间 互相 帮助 社区 气氛 非常 和谐",
         targetPinyin = "Línlǐ zhījiān hùxiāng bāngzhù shèqū qìfēn fēicháng héxié",
-        wordChips = listOf("邻里:Línlǐ", "之间:zhījiān", "互相:hùxiāng", "帮助:bāngzhù", "社区:shèqū", "气氛:qìfēn", "非常:fēicháng", "和谐:héxié"),
+        wordChips = listOf("之间:zhījiān", "非常:fēicháng", "社区:shèqū", "互相:hùxiāng", "气氛:qìfēn", "帮助:bāngzhù", "和谐:héxié", "邻里:Línlǐ"),
         correctAnswer = "邻里,之间,互相,帮助,社区,气氛,非常,和谐",
         audioToSpeak = "邻里之间互相帮助社区气氛非常和谐。"
     )
@@ -255,7 +255,7 @@ val bab250Stage1Part2Exercises = listOf(
         targetPinyin = "Zhèlǐ sìjì qìhòu wēnhé fēicháng shìhé jūzhù",
         targetTranslation = "Iklim empat musim di sini sejuk dan sangat cocok untuk ditinggali.",
         sentenceWithBlank = "Iklim empat musim di sini sejuk dan sangat cocok untuk ditinggali. (arti 和谐 = ________)",
-        options = listOf("harmonis", "perdamaian", "lembut", "bendera nasional"),
+        options = listOf("bendera nasional", "harmonis", "lembut", "perdamaian"),
         correctAnswer = "harmonis",
         audioToSpeak = "这里四季气候温和非常适合居住。"
     ),
@@ -266,7 +266,7 @@ val bab250Stage1Part2Exercises = listOf(
         targetTranslation = "Iklim empat musim di sini sejuk dan sangat cocok untuk ditinggali.",
         targetHanzi = "这里 四季 气候 温和 非常 适合 居住",
         targetPinyin = "Zhèlǐ sìjì qìhòu wēnhé fēicháng shìhé jūzhù",
-        wordChips = listOf("这里:Zhèlǐ", "四季:sìjì", "气候:qìhòu", "温和:wēnhé", "非常:fēicháng", "适合:shìhé", "居住:jūzhù"),
+        wordChips = listOf("非常:fēicháng", "这里:Zhèlǐ", "居住:jūzhù", "四季:sìjì", "温和:wēnhé", "气候:qìhòu", "适合:shìhé"),
         correctAnswer = "这里,四季,气候,温和,非常,适合,居住",
         illustrationRes = 0,
         audioToSpeak = "这里四季气候温和非常适合居住。"
@@ -278,7 +278,7 @@ val bab250Stage1Part2Exercises = listOf(
         targetTranslation = "Guru Wang bertutur lembut dan tidak pernah marah pada murid.",
         targetHanzi = "王老师 脾气 温和 从来 不 对 学生 发火",
         targetPinyin = "Wánglǎoshī píqi wēnhé cónglái bù duì xuésheng fāhuǒ",
-        wordChips = listOf("王老师:Wánglǎoshī", "脾气:píqi", "温和:wēnhé", "从来:cónglái", "不:bù", "对:duì", "学生:xuésheng", "发火:fāhuǒ"),
+        wordChips = listOf("发火:fāhuǒ", "从来:cónglái", "对:duì", "王老师:Wánglǎoshī", "不:bù", "学生:xuésheng", "脾气:píqi", "温和:wēnhé"),
         correctAnswer = "王老师,脾气,温和,从来,不,对,学生,发火",
         audioToSpeak = "王老师脾气温和从来不对学生发火。"
     )

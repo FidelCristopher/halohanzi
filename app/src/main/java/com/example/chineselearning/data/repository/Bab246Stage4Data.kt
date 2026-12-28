@@ -117,7 +117,7 @@ val bab246Stage4Part1Exercises = listOf(
         targetPinyin = "Zhècì bǐsài de bàomíng shíjiān zhōuwǔ jiézhǐ",
         targetTranslation = "Waktu pendaftaran lomba kali ini ditutup hari Jumat.",
         sentenceWithBlank = "Waktu pendaftaran lomba kali ini ditutup hari Jumat. (arti 截止 = ________)",
-        options = listOf("batas akhir", "resmi menurut hukum", "peraturan perundang-undangan", "standar"),
+        options = listOf("peraturan perundang-undangan", "batas akhir", "standar", "resmi menurut hukum"),
         correctAnswer = "batas akhir",
         audioToSpeak = "这次比赛的报名时间周五截止。"
     ),
@@ -128,7 +128,7 @@ val bab246Stage4Part1Exercises = listOf(
         targetTranslation = "Waktu pendaftaran lomba kali ini ditutup hari Jumat.",
         targetHanzi = "这次 比赛 的 报名 时间 周五 截止",
         targetPinyin = "Zhècì bǐsài de bàomíng shíjiān zhōuwǔ jiézhǐ",
-        wordChips = listOf("这次:Zhècì", "比赛:bǐsài", "的:de", "报名:bàomíng", "时间:shíjiān", "周五:zhōuwǔ", "截止:jiézhǐ"),
+        wordChips = listOf("报名:bàomíng", "周五:zhōuwǔ", "这次:Zhècì", "时间:shíjiān", "的:de", "截止:jiézhǐ", "比赛:bǐsài"),
         correctAnswer = "这次,比赛,的,报名,时间,周五,截止",
         illustrationRes = 0,
         audioToSpeak = "这次比赛的报名时间周五截止。"
@@ -140,7 +140,7 @@ val bab246Stage4Part1Exercises = listOf(
         targetTranslation = "Hingga saat ini semua persiapan berjalan sangat lancar.",
         targetHanzi = "到 目前 为止 一切 准备 工作 都很 顺利",
         targetPinyin = "Dào mùqián wéizhǐ yíqiè zhǔnbèi gōngzuò dōuhěn shùnlì",
-        wordChips = listOf("到:Dào", "目前:mùqián", "为止:wéizhǐ", "一切:yíqiè", "准备:zhǔnbèi", "工作:gōngzuò", "都很:dōuhěn", "顺利:shùnlì"),
+        wordChips = listOf("为止:wéizhǐ", "一切:yíqiè", "都很:dōuhěn", "到:Dào", "顺利:shùnlì", "工作:gōngzuò", "准备:zhǔnbèi", "目前:mùqián"),
         correctAnswer = "到,目前,为止,一切,准备,工作,都很,顺利",
         audioToSpeak = "到目前为止一切准备工作都很顺利。"
     )
@@ -255,7 +255,7 @@ val bab246Stage4Part2Exercises = listOf(
         targetPinyin = "Zhèběn jīngcǎide xiǎoshuō wǒ yǐjīng dúle bùzhǐ liǎngbiàn",
         targetTranslation = "Novel menarik ini sudah saya baca lebih dari dua kali.",
         sentenceWithBlank = "Novel menarik ini sudah saya baca lebih dari dua kali. (arti 为止 = ________)",
-        options = listOf("sampai", "resmi menurut hukum", "peraturan perundang-undangan", "standar"),
+        options = listOf("sampai", "peraturan perundang-undangan", "standar", "resmi menurut hukum"),
         correctAnswer = "sampai",
         audioToSpeak = "这本精彩的小说我已经读了不止两遍。"
     ),
@@ -266,7 +266,7 @@ val bab246Stage4Part2Exercises = listOf(
         targetTranslation = "Novel menarik ini sudah saya baca lebih dari dua kali.",
         targetHanzi = "这本 精彩的 小说 我 已经 读了 不止 两遍",
         targetPinyin = "Zhèběn jīngcǎide xiǎoshuō wǒ yǐjīng dúle bùzhǐ liǎngbiàn",
-        wordChips = listOf("这本:Zhèběn", "精彩的:jīngcǎide", "小说:xiǎoshuō", "我:wǒ", "已经:yǐjīng", "读了:dúle", "不止:bùzhǐ", "两遍:liǎngbiàn"),
+        wordChips = listOf("小说:xiǎoshuō", "我:wǒ", "读了:dúle", "精彩的:jīngcǎide", "两遍:liǎngbiàn", "这本:Zhèběn", "已经:yǐjīng", "不止:bùzhǐ"),
         correctAnswer = "这本,精彩的,小说,我,已经,读了,不止,两遍",
         illustrationRes = 0,
         audioToSpeak = "这本精彩的小说我已经读了不止两遍。"
@@ -278,7 +278,7 @@ val bab246Stage4Part2Exercises = listOf(
         targetTranslation = "Promo acara ini akan berlangsung hingga akhir bulan ini.",
         targetHanzi = "活动 优惠 将 持续 到 本月底 为止",
         targetPinyin = "Huódòng yōuhuì jiāng chíxù dào běnyuèdǐ wéizhǐ",
-        wordChips = listOf("活动:Huódòng", "优惠:yōuhuì", "将:jiāng", "持续:chíxù", "到:dào", "本月底:běnyuèdǐ", "为止:wéizhǐ"),
+        wordChips = listOf("活动:Huódòng", "为止:wéizhǐ", "持续:chíxù", "将:jiāng", "到:dào", "本月底:běnyuèdǐ", "优惠:yōuhuì"),
         correctAnswer = "活动,优惠,将,持续,到,本月底,为止",
         audioToSpeak = "活动优惠将持续到本月底为止。"
     )

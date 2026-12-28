@@ -117,7 +117,7 @@ val bab269Stage3Part1Exercises = listOf(
         targetPinyin = "Zǎogāofēng dìtiě fāchē jiàngé zhǐyǒu liǎng fēnzhōng",
         targetTranslation = "Saat jam sibuk pagi, jeda keberangkatan MRT hanya dua menit.",
         sentenceWithBlank = "Saat jam sibuk pagi, jeda keberangkatan MRT hanya dua menit. (arti 间隔 = ________)",
-        options = listOf("jarak waktu", "masa kini", "sepanjang tahun", "berlanjut"),
+        options = listOf("masa kini", "sepanjang tahun", "jarak waktu", "berlanjut"),
         correctAnswer = "jarak waktu",
         audioToSpeak = "早高峰地铁发车间隔只有两分钟。"
     ),
@@ -128,7 +128,7 @@ val bab269Stage3Part1Exercises = listOf(
         targetTranslation = "Saat jam sibuk pagi, jeda keberangkatan MRT hanya dua menit.",
         targetHanzi = "早高峰 地铁 发车 间隔 只有 两 分钟",
         targetPinyin = "Zǎogāofēng dìtiě fāchē jiàngé zhǐyǒu liǎng fēnzhōng",
-        wordChips = listOf("早高峰:Zǎogāofēng", "地铁:dìtiě", "发车:fāchē", "间隔:jiàngé", "只有:zhǐyǒu", "两:liǎng", "分钟:fēnzhōng"),
+        wordChips = listOf("地铁:dìtiě", "只有:zhǐyǒu", "间隔:jiàngé", "两:liǎng", "发车:fāchē", "早高峰:Zǎogāofēng", "分钟:fēnzhōng"),
         correctAnswer = "早高峰,地铁,发车,间隔,只有,两,分钟",
         illustrationRes = 0,
         audioToSpeak = "早高峰地铁发车间隔只有两分钟。"
@@ -140,7 +140,7 @@ val bab269Stage3Part1Exercises = listOf(
         targetTranslation = "Saat perjalanan darat jarak jauh, kami berdua menyetir bergiliran.",
         targetHanzi = "长途 自驾 游 我们 两个 人 轮流 开车",
         targetPinyin = "Chángtú zìjià yóu wǒmen liǎnggè rén lúnliú kāichē",
-        wordChips = listOf("长途:Chángtú", "自驾:zìjià", "游:yóu", "我们:wǒmen", "两个:liǎnggè", "人:rén", "轮流:lúnliú", "开车:kāichē"),
+        wordChips = listOf("我们:wǒmen", "人:rén", "开车:kāichē", "长途:Chángtú", "游:yóu", "轮流:lúnliú", "自驾:zìjià", "两个:liǎnggè"),
         correctAnswer = "长途,自驾,游,我们,两个,人,轮流,开车",
         audioToSpeak = "长途自驾游我们两个人轮流开车。"
     )
@@ -255,7 +255,7 @@ val bab269Stage3Part2Exercises = listOf(
         targetPinyin = "Tāzài Shànghǎi zhùle sānnián qíjiān jiéshí hěnduō hǎoyǒu",
         targetTranslation = "Dia tinggal di Shanghai tiga tahun, selama itu mengenal banyak sahabat.",
         sentenceWithBlank = "Dia tinggal di Shanghai tiga tahun, selama itu mengenal banyak sahabat. (arti 轮流 = ________)",
-        options = listOf("bergiliran", "masa kini", "sepanjang tahun", "berlanjut"),
+        options = listOf("masa kini", "bergiliran", "sepanjang tahun", "berlanjut"),
         correctAnswer = "bergiliran",
         audioToSpeak = "他在上海住了三年其间结识很多好友。"
     ),
@@ -266,7 +266,7 @@ val bab269Stage3Part2Exercises = listOf(
         targetTranslation = "Dia tinggal di Shanghai tiga tahun, selama itu mengenal banyak sahabat.",
         targetHanzi = "他在 上海 住了 三年 其间 结识 很多 好友",
         targetPinyin = "Tāzài Shànghǎi zhùle sānnián qíjiān jiéshí hěnduō hǎoyǒu",
-        wordChips = listOf("他在:Tāzài", "上海:Shànghǎi", "住了:zhùle", "三年:sānnián", "其间:qíjiān", "结识:jiéshí", "很多:hěnduō", "好友:hǎoyǒu"),
+        wordChips = listOf("结识:jiéshí", "他在:Tāzài", "其间:qíjiān", "三年:sānnián", "住了:zhùle", "很多:hěnduō", "好友:hǎoyǒu", "上海:Shànghǎi"),
         correctAnswer = "他在,上海,住了,三年,其间,结识,很多,好友",
         illustrationRes = 0,
         audioToSpeak = "他在上海住了三年其间结识很多好友。"
@@ -278,7 +278,7 @@ val bab269Stage3Part2Exercises = listOf(
         targetTranslation = "Kebersihan asrama dibersihkan bergiliran oleh teman sekamar tiap minggu.",
         targetHanzi = "宿舍 卫生 由 室友们 每周 轮流 打扫",
         targetPinyin = "Sùshè wèishēng yóu shìyǒumen měizhōu lúnliú dǎsǎo",
-        wordChips = listOf("宿舍:Sùshè", "卫生:wèishēng", "由:yóu", "室友们:shìyǒumen", "每周:měizhōu", "轮流:lúnliú", "打扫:dǎsǎo"),
+        wordChips = listOf("由:yóu", "轮流:lúnliú", "室友们:shìyǒumen", "宿舍:Sùshè", "卫生:wèishēng", "打扫:dǎsǎo", "每周:měizhōu"),
         correctAnswer = "宿舍,卫生,由,室友们,每周,轮流,打扫",
         audioToSpeak = "宿舍卫生由室友们每周轮流打扫。"
     )

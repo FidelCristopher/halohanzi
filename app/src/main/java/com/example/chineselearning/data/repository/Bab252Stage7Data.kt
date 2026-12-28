@@ -117,7 +117,7 @@ val bab252Stage7Part1Exercises = listOf(
         targetPinyin = "Gāng zhǔhǎode tāng fēicháng tàng hēdeshíhou xiǎoxīndiǎn",
         targetTranslation = "Sup yang baru matang sangat panas, hati-hati saat meminumnya.",
         sentenceWithBlank = "Sup yang baru matang sangat panas, hati-hati saat meminumnya. (arti 烫 = ________)",
-        options = listOf("sangat panas", "memantau", "mengawasi", "transparan"),
+        options = listOf("mengawasi", "memantau", "sangat panas", "transparan"),
         correctAnswer = "sangat panas",
         audioToSpeak = "刚煮好的汤非常烫喝的时候小心点。"
     ),
@@ -128,7 +128,7 @@ val bab252Stage7Part1Exercises = listOf(
         targetTranslation = "Sup yang baru matang sangat panas, hati-hati saat meminumnya.",
         targetHanzi = "刚 煮好的 汤 非常 烫 喝的时候 小心点",
         targetPinyin = "Gāng zhǔhǎode tāng fēicháng tàng hēdeshíhou xiǎoxīndiǎn",
-        wordChips = listOf("刚:Gāng", "煮好的:zhǔhǎode", "汤:tāng", "非常:fēicháng", "烫:tàng", "喝的时候:hēdeshíhou", "小心点:xiǎoxīndiǎn"),
+        wordChips = listOf("煮好的:zhǔhǎode", "小心点:xiǎoxīndiǎn", "烫:tàng", "汤:tāng", "喝的时候:hēdeshíhou", "非常:fēicháng", "刚:Gāng"),
         correctAnswer = "刚,煮好的,汤,非常,烫,喝的时候,小心点",
         illustrationRes = 0,
         audioToSpeak = "刚煮好的汤非常烫喝的时候小心点。"
@@ -140,7 +140,7 @@ val bab252Stage7Part1Exercises = listOf(
         targetTranslation = "Saya melihat lansia berlatih bela diri memainkan tongkat kayu di taman.",
         targetHanzi = "我在 公园 看到 老人 练 武术 耍木 棍",
         targetPinyin = "Wǒzài gōngyuán kàndào lǎorén liàn wǔshù shuǎmù gùn",
-        wordChips = listOf("我在:Wǒzài", "公园:gōngyuán", "看到:kàndào", "老人:lǎorén", "练:liàn", "武术:wǔshù", "耍木:shuǎmù", "棍:gùn"),
+        wordChips = listOf("棍:gùn", "老人:lǎorén", "耍木:shuǎmù", "公园:gōngyuán", "看到:kàndào", "武术:wǔshù", "我在:Wǒzài", "练:liàn"),
         correctAnswer = "我在,公园,看到,老人,练,武术,耍木,棍",
         audioToSpeak = "我在公园看到老人练武术耍木棍。"
     )
@@ -255,7 +255,7 @@ val bab252Stage7Part2Exercises = listOf(
         targetPinyin = "Xiàtiān hùwài chī yìgēn bīng gùn tèbié liángkuai",
         targetTranslation = "Makan sebatang es lilin di luar ruangan saat musim panas sangat segar.",
         sentenceWithBlank = "Makan sebatang es lilin di luar ruangan saat musim panas sangat segar. (arti 烫 = ________)",
-        options = listOf("sangat panas", "memantau", "mengawasi", "transparan"),
+        options = listOf("sangat panas", "transparan", "memantau", "mengawasi"),
         correctAnswer = "sangat panas",
         audioToSpeak = "夏天户外吃一根冰棍特别凉快。"
     ),
@@ -266,7 +266,7 @@ val bab252Stage7Part2Exercises = listOf(
         targetTranslation = "Makan sebatang es lilin di luar ruangan saat musim panas sangat segar.",
         targetHanzi = "夏天 户外 吃 一根 冰 棍 特别 凉快",
         targetPinyin = "Xiàtiān hùwài chī yìgēn bīng gùn tèbié liángkuai",
-        wordChips = listOf("夏天:Xiàtiān", "户外:hùwài", "吃:chī", "一根:yìgēn", "冰:bīng", "棍:gùn", "特别:tèbié", "凉快:liángkuai"),
+        wordChips = listOf("一根:yìgēn", "凉快:liángkuai", "棍:gùn", "冰:bīng", "夏天:Xiàtiān", "吃:chī", "特别:tèbié", "户外:hùwài"),
         correctAnswer = "夏天,户外,吃,一根,冰,棍,特别,凉快",
         illustrationRes = 0,
         audioToSpeak = "夏天户外吃一根冰棍特别凉快。"
@@ -278,7 +278,7 @@ val bab252Stage7Part2Exercises = listOf(
         targetTranslation = "Jangan langsung memegang loyang dengan tangan, hati-hati melepuh.",
         targetHanzi = "别 直接 用手 拿 烤盘 小心 烫伤 手",
         targetPinyin = "Bié zhíjiē yòngshǒu ná kǎopán xiǎoxīn tàngshāng shǒu",
-        wordChips = listOf("别:Bié", "直接:zhíjiē", "用手:yòngshǒu", "拿:ná", "烤盘:kǎopán", "小心:xiǎoxīn", "烫伤:tàngshāng", "手:shǒu"),
+        wordChips = listOf("手:shǒu", "烤盘:kǎopán", "烫伤:tàngshāng", "直接:zhíjiē", "小心:xiǎoxīn", "用手:yòngshǒu", "拿:ná", "别:Bié"),
         correctAnswer = "别,直接,用手,拿,烤盘,小心,烫伤,手",
         audioToSpeak = "别直接用手拿烤盘小心烫伤手。"
     )

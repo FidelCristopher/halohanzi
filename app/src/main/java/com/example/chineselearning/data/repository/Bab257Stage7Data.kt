@@ -117,7 +117,7 @@ val bab257Stage7Part1Exercises = listOf(
         targetPinyin = "Qiūtiān dàole yínxìng shùyè quánbù biàn huáng le",
         targetTranslation = "Musim gugur tiba, daun ginkgo semuanya berubah kuning.",
         sentenceWithBlank = "Musim gugur tiba, daun ginkgo semuanya berubah kuning. (arti 黄 = ________)",
-        options = listOf("kuning", "puisi klasik", "puisi", "prosa"),
+        options = listOf("kuning", "prosa", "puisi", "puisi klasik"),
         correctAnswer = "kuning",
         audioToSpeak = "秋天到了银杏树叶全部变黄了。"
     ),
@@ -128,7 +128,7 @@ val bab257Stage7Part1Exercises = listOf(
         targetTranslation = "Musim gugur tiba, daun ginkgo semuanya berubah kuning.",
         targetHanzi = "秋天 到了 银杏 树叶 全部 变 黄 了",
         targetPinyin = "Qiūtiān dàole yínxìng shùyè quánbù biàn huáng le",
-        wordChips = listOf("秋天:Qiūtiān", "到了:dàole", "银杏:yínxìng", "树叶:shùyè", "全部:quánbù", "变:biàn", "黄:huáng", "了:le"),
+        wordChips = listOf("银杏:yínxìng", "树叶:shùyè", "到了:dàole", "变:biàn", "秋天:Qiūtiān", "黄:huáng", "全部:quánbù", "了:le"),
         correctAnswer = "秋天,到了,银杏,树叶,全部,变,黄,了",
         illustrationRes = 0,
         audioToSpeak = "秋天到了银杏树叶全部变黄了。"
@@ -140,7 +140,7 @@ val bab257Stage7Part1Exercises = listOf(
         targetTranslation = "Kancingnya lepas, saya cari jarum untuk menjahitnya kembali.",
         targetHanzi = "扣子 掉了 我找 根 针 帮 你 缝上",
         targetPinyin = "Kòuzi diàole wǒzhǎo gēn zhēn bāng nǐ féngshàng",
-        wordChips = listOf("扣子:Kòuzi", "掉了:diàole", "我找:wǒzhǎo", "根:gēn", "针:zhēn", "帮:bāng", "你:nǐ", "缝上:féngshàng"),
+        wordChips = listOf("针:zhēn", "我找:wǒzhǎo", "你:nǐ", "根:gēn", "帮:bāng", "扣子:Kòuzi", "掉了:diàole", "缝上:féngshàng"),
         correctAnswer = "扣子,掉了,我找,根,针,帮,你,缝上",
         audioToSpeak = "扣子掉了我找根针帮你缝上。"
     )
@@ -255,7 +255,7 @@ val bab257Stage7Part2Exercises = listOf(
         targetPinyin = "Xiǎopéngyou hěnyǒnggǎn dǎ yùfáng zhēn yìdiǎn yě méikū",
         targetTranslation = "Anak kecil itu sangat berani, disuntik vaksin tidak menangis sama sekali.",
         sentenceWithBlank = "Anak kecil itu sangat berani, disuntik vaksin tidak menangis sama sekali. (arti 黄 = ________)",
-        options = listOf("kuning", "puisi klasik", "puisi", "prosa"),
+        options = listOf("puisi", "puisi klasik", "kuning", "prosa"),
         correctAnswer = "kuning",
         audioToSpeak = "小朋友很勇敢打预防针一点也没哭。"
     ),
@@ -266,7 +266,7 @@ val bab257Stage7Part2Exercises = listOf(
         targetTranslation = "Anak kecil itu sangat berani, disuntik vaksin tidak menangis sama sekali.",
         targetHanzi = "小朋友 很勇敢 打 预防 针 一点 也 没哭",
         targetPinyin = "Xiǎopéngyou hěnyǒnggǎn dǎ yùfáng zhēn yìdiǎn yě méikū",
-        wordChips = listOf("小朋友:Xiǎopéngyou", "很勇敢:hěnyǒnggǎn", "打:dǎ", "预防:yùfáng", "针:zhēn", "一点:yìdiǎn", "也:yě", "没哭:méikū"),
+        wordChips = listOf("小朋友:Xiǎopéngyou", "没哭:méikū", "针:zhēn", "也:yě", "预防:yùfáng", "打:dǎ", "一点:yìdiǎn", "很勇敢:hěnyǒnggǎn"),
         correctAnswer = "小朋友,很勇敢,打,预防,针,一点,也,没哭",
         illustrationRes = 0,
         audioToSpeak = "小朋友很勇敢打预防针一点也没哭。"
@@ -278,7 +278,7 @@ val bab257Stage7Part2Exercises = listOf(
         targetTranslation = "Di bawah senja, sawah kuning keemasan terlihat sangat mempesona.",
         targetHanzi = "夕阳 下 金 黄 色的 稻田 格外 迷人",
         targetPinyin = "Xīyáng xià jīn huáng sède dàotián géwài mírén",
-        wordChips = listOf("夕阳:Xīyáng", "下:xià", "金:jīn", "黄:huáng", "色的:sède", "稻田:dàotián", "格外:géwài", "迷人:mírén"),
+        wordChips = listOf("色的:sède", "金:jīn", "稻田:dàotián", "格外:géwài", "下:xià", "迷人:mírén", "黄:huáng", "夕阳:Xīyáng"),
         correctAnswer = "夕阳,下,金,黄,色的,稻田,格外,迷人",
         audioToSpeak = "夕阳下金黄色的稻田格外迷人。"
     )

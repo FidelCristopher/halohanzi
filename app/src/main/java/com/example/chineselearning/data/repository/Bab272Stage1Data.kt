@@ -117,7 +117,7 @@ val bab272Stage1Part1Exercises = listOf(
         targetPinyin = "Xīn dìtiě xiànlù jiànshè xiàngmù xiàyuè zhèngshì qǐdòng",
         targetTranslation = "Proyek pembangunan jalur MRT baru resmi dimulai bulan depan.",
         sentenceWithBlank = "Proyek pembangunan jalur MRT baru resmi dimulai bulan depan. (arti 启动 = ________)",
-        options = listOf("memulai", "membuka babak baru", "merintis", "mempersiapkan acara"),
+        options = listOf("merintis", "memulai", "membuka babak baru", "mempersiapkan acara"),
         correctAnswer = "memulai",
         audioToSpeak = "新地铁线路建设项目下月正式启动。"
     ),
@@ -128,7 +128,7 @@ val bab272Stage1Part1Exercises = listOf(
         targetTranslation = "Proyek pembangunan jalur MRT baru resmi dimulai bulan depan.",
         targetHanzi = "新 地铁 线路 建设 项目 下月 正式 启动",
         targetPinyin = "Xīn dìtiě xiànlù jiànshè xiàngmù xiàyuè zhèngshì qǐdòng",
-        wordChips = listOf("新:Xīn", "地铁:dìtiě", "线路:xiànlù", "建设:jiànshè", "项目:xiàngmù", "下月:xiàyuè", "正式:zhèngshì", "启动:qǐdòng"),
+        wordChips = listOf("下月:xiàyuè", "项目:xiàngmù", "新:Xīn", "启动:qǐdòng", "正式:zhèngshì", "地铁:dìtiě", "建设:jiànshè", "线路:xiànlù"),
         correctAnswer = "新,地铁,线路,建设,项目,下月,正式,启动",
         illustrationRes = 0,
         audioToSpeak = "新地铁线路建设项目下月正式启动。"
@@ -140,7 +140,7 @@ val bab272Stage1Part1Exercises = listOf(
         targetTranslation = "Setelah lulus kuliah, dia memulai babak baru perjalanan kariernya.",
         targetHanzi = "大学 毕业 后她 开启了 全新 的 职场 旅程",
         targetPinyin = "Dàxué bìyè hòutā kāiqǐle quánxīn de zhíchǎng lǚchéng",
-        wordChips = listOf("大学:Dàxué", "毕业:bìyè", "后她:hòutā", "开启了:kāiqǐle", "全新:quánxīn", "的:de", "职场:zhíchǎng", "旅程:lǚchéng"),
+        wordChips = listOf("后她:hòutā", "职场:zhíchǎng", "毕业:bìyè", "旅程:lǚchéng", "全新:quánxīn", "的:de", "开启了:kāiqǐle", "大学:Dàxué"),
         correctAnswer = "大学,毕业,后她,开启了,全新,的,职场,旅程",
         audioToSpeak = "大学毕业后她开启了全新的职场旅程。"
     )
@@ -255,7 +255,7 @@ val bab272Stage1Part2Exercises = listOf(
         targetPinyin = "Zhèqún niánqīngrén píngzhe rè'ài kāichuàng le zìjǐde pǐnpái",
         targetTranslation = "Anak-anak muda ini merintis merek sendiri berbekal kecintaan mereka.",
         sentenceWithBlank = "Anak-anak muda ini merintis merek sendiri berbekal kecintaan mereka. (arti 开启 = ________)",
-        options = listOf("membuka babak baru", "memulai", "merintis", "mempersiapkan acara"),
+        options = listOf("memulai", "membuka babak baru", "merintis", "mempersiapkan acara"),
         correctAnswer = "membuka babak baru",
         audioToSpeak = "这群年轻人凭着热爱开创了自己的品牌。"
     ),
@@ -266,7 +266,7 @@ val bab272Stage1Part2Exercises = listOf(
         targetTranslation = "Anak-anak muda ini merintis merek sendiri berbekal kecintaan mereka.",
         targetHanzi = "这群 年轻人 凭着 热爱 开创 了 自己的 品牌",
         targetPinyin = "Zhèqún niánqīngrén píngzhe rè'ài kāichuàng le zìjǐde pǐnpái",
-        wordChips = listOf("这群:Zhèqún", "年轻人:niánqīngrén", "凭着:píngzhe", "热爱:rè'ài", "开创:kāichuàng", "了:le", "自己的:zìjǐde", "品牌:pǐnpái"),
+        wordChips = listOf("了:le", "品牌:pǐnpái", "凭着:píngzhe", "年轻人:niánqīngrén", "热爱:rè'ài", "开创:kāichuàng", "自己的:zìjǐde", "这群:Zhèqún"),
         correctAnswer = "这群,年轻人,凭着,热爱,开创,了,自己的,品牌",
         illustrationRes = 0,
         audioToSpeak = "这群年轻人凭着热爱开创了自己的品牌。"
@@ -278,7 +278,7 @@ val bab272Stage1Part2Exercises = listOf(
         targetTranslation = "Saat musim dingin, nyalakan mesin mobil sebentar sebelum jalan.",
         targetHanzi = "冬天 开车 前让 汽车 稍微 启动 预热 一下",
         targetPinyin = "Dōngtiān kāichē qiánràng qìchē shāowēi qǐdòng yùrè yíxià",
-        wordChips = listOf("冬天:Dōngtiān", "开车:kāichē", "前让:qiánràng", "汽车:qìchē", "稍微:shāowēi", "启动:qǐdòng", "预热:yùrè", "一下:yíxià"),
+        wordChips = listOf("一下:yíxià", "开车:kāichē", "稍微:shāowēi", "启动:qǐdòng", "汽车:qìchē", "冬天:Dōngtiān", "前让:qiánràng", "预热:yùrè"),
         correctAnswer = "冬天,开车,前让,汽车,稍微,启动,预热,一下",
         audioToSpeak = "冬天开车前让汽车稍微启动预热一下。"
     )

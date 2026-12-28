@@ -117,7 +117,7 @@ val bab274Stage5Part1Exercises = listOf(
         targetPinyin = "Jīngguò duōnián fāzhǎn zhège xiǎocūnzhuāng biànde yuèláiyuè fùyù",
         targetTranslation = "Setelah berkembang bertahun-tahun, desa kecil ini menjadi makin makmur.",
         sentenceWithBlank = "Setelah berkembang bertahun-tahun, desa kecil ini menjadi makin makmur. (arti 富裕 = ________)",
-        options = listOf("makmur", "sangat krusial", "sebagaimana diketahui umum", "segala aspek"),
+        options = listOf("makmur", "segala aspek", "sangat krusial", "sebagaimana diketahui umum"),
         correctAnswer = "makmur",
         audioToSpeak = "经过多年发展这个小村庄变得越来越富裕。"
     ),
@@ -128,7 +128,7 @@ val bab274Stage5Part1Exercises = listOf(
         targetTranslation = "Setelah berkembang bertahun-tahun, desa kecil ini menjadi makin makmur.",
         targetHanzi = "经过 多年 发展 这个 小村庄 变得 越来越 富裕",
         targetPinyin = "Jīngguò duōnián fāzhǎn zhège xiǎocūnzhuāng biànde yuèláiyuè fùyù",
-        wordChips = listOf("经过:Jīngguò", "多年:duōnián", "发展:fāzhǎn", "这个:zhège", "小村庄:xiǎocūnzhuāng", "变得:biànde", "越来越:yuèláiyuè", "富裕:fùyù"),
+        wordChips = listOf("多年:duōnián", "小村庄:xiǎocūnzhuāng", "发展:fāzhǎn", "这个:zhège", "经过:Jīngguò", "富裕:fùyù", "变得:biànde", "越来越:yuèláiyuè"),
         correctAnswer = "经过,多年,发展,这个,小村庄,变得,越来越,富裕",
         illustrationRes = 0,
         audioToSpeak = "经过多年发展这个小村庄变得越来越富裕。"
@@ -140,7 +140,7 @@ val bab274Stage5Part1Exercises = listOf(
         targetTranslation = "Menjaga alam hijau adalah hadiah terindah bagi generasi penerus.",
         targetHanzi = "保护 好 绿水青山 是 留给 后人 最美的 礼物",
         targetPinyin = "Bǎohù hǎo lǜshuǐqīngshān shì liúgěi hòurén zuìměide lǐwù",
-        wordChips = listOf("保护:Bǎohù", "好:hǎo", "绿水青山:lǜshuǐqīngshān", "是:shì", "留给:liúgěi", "后人:hòurén", "最美的:zuìměide", "礼物:lǐwù"),
+        wordChips = listOf("绿水青山:lǜshuǐqīngshān", "后人:hòurén", "最美的:zuìměide", "礼物:lǐwù", "保护:Bǎohù", "好:hǎo", "是:shì", "留给:liúgěi"),
         correctAnswer = "保护,好,绿水青山,是,留给,后人,最美的,礼物",
         audioToSpeak = "保护好绿水青山是留给后人最美的礼物。"
     )
@@ -255,7 +255,7 @@ val bab274Stage5Part2Exercises = listOf(
         targetPinyin = "Móshùshī jīngcǎide biǎoyǎn yíngdéle zhòngrén de zhènzhèn zhǎngshēng",
         targetTranslation = "Aksi pesulap yang memukau disambut tepuk tangan meriah semua orang.",
         sentenceWithBlank = "Aksi pesulap yang memukau disambut tepuk tangan meriah semua orang. (arti 后人 = ________)",
-        options = listOf("generasi penerus", "sangat krusial", "sebagaimana diketahui umum", "segala aspek"),
+        options = listOf("sangat krusial", "segala aspek", "generasi penerus", "sebagaimana diketahui umum"),
         correctAnswer = "generasi penerus",
         audioToSpeak = "魔术师精彩的表演赢得了众人的阵阵掌声。"
     ),
@@ -266,7 +266,7 @@ val bab274Stage5Part2Exercises = listOf(
         targetTranslation = "Aksi pesulap yang memukau disambut tepuk tangan meriah semua orang.",
         targetHanzi = "魔术师 精彩的 表演 赢得了 众人 的 阵阵 掌声",
         targetPinyin = "Móshùshī jīngcǎide biǎoyǎn yíngdéle zhòngrén de zhènzhèn zhǎngshēng",
-        wordChips = listOf("魔术师:Móshùshī", "精彩的:jīngcǎide", "表演:biǎoyǎn", "赢得了:yíngdéle", "众人:zhòngrén", "的:de", "阵阵:zhènzhèn", "掌声:zhǎngshēng"),
+        wordChips = listOf("表演:biǎoyǎn", "精彩的:jīngcǎide", "阵阵:zhènzhèn", "的:de", "众人:zhòngrén", "魔术师:Móshùshī", "掌声:zhǎngshēng", "赢得了:yíngdéle"),
         correctAnswer = "魔术师,精彩的,表演,赢得了,众人,的,阵阵,掌声",
         illustrationRes = 0,
         audioToSpeak = "魔术师精彩的表演赢得了众人的阵阵掌声。"
@@ -278,7 +278,7 @@ val bab274Stage5Part2Exercises = listOf(
         targetTranslation = "Pepatah berkata, bersatu kita teguh, tenaga bersama sangat besar.",
         targetHanzi = "俗话说 众人 拾柴 火焰高 团结 力量 大",
         targetPinyin = "Súhuàshuō zhòngrén shíchái huǒyàngāo tuánjié lìliàng dà",
-        wordChips = listOf("俗话说:Súhuàshuō", "众人:zhòngrén", "拾柴:shíchái", "火焰高:huǒyàngāo", "团结:tuánjié", "力量:lìliàng", "大:dà"),
+        wordChips = listOf("火焰高:huǒyàngāo", "团结:tuánjié", "俗话说:Súhuàshuō", "力量:lìliàng", "大:dà", "拾柴:shíchái", "众人:zhòngrén"),
         correctAnswer = "俗话说,众人,拾柴,火焰高,团结,力量,大",
         audioToSpeak = "俗话说众人拾柴火焰高团结力量大。"
     )

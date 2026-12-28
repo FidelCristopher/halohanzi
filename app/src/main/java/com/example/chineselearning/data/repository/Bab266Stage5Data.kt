@@ -117,7 +117,7 @@ val bab266Stage5Part1Exercises = listOf(
         targetPinyin = "Wàimiàn yǔ yuèxiàyuèdà wǒmen gāncuì zàijiā zuòfàn ba",
         targetTranslation = "Di luar hujan makin deras, langsung saja kita masak di rumah.",
         sentenceWithBlank = "Di luar hujan makin deras, langsung saja kita masak di rumah. (arti 干脆 = ________)",
-        options = listOf("langsung saja", "syarat utama", "andaikan", "makna"),
+        options = listOf("andaikan", "langsung saja", "makna", "syarat utama"),
         correctAnswer = "langsung saja",
         audioToSpeak = "外面雨越下越大我们干脆在家做饭吧。"
     ),
@@ -128,7 +128,7 @@ val bab266Stage5Part1Exercises = listOf(
         targetTranslation = "Di luar hujan makin deras, langsung saja kita masak di rumah.",
         targetHanzi = "外面 雨 越下越大 我们 干脆 在家 做饭 吧",
         targetPinyin = "Wàimiàn yǔ yuèxiàyuèdà wǒmen gāncuì zàijiā zuòfàn ba",
-        wordChips = listOf("外面:Wàimiàn", "雨:yǔ", "越下越大:yuèxiàyuèdà", "我们:wǒmen", "干脆:gāncuì", "在家:zàijiā", "做饭:zuòfàn", "吧:ba"),
+        wordChips = listOf("吧:ba", "越下越大:yuèxiàyuèdà", "雨:yǔ", "干脆:gāncuì", "外面:Wàimiàn", "做饭:zuòfàn", "我们:wǒmen", "在家:zàijiā"),
         correctAnswer = "外面,雨,越下越大,我们,干脆,在家,做饭,吧",
         illustrationRes = 0,
         audioToSpeak = "外面雨越下越大我们干脆在家做饭吧。"
@@ -140,7 +140,7 @@ val bab266Stage5Part1Exercises = listOf(
         targetTranslation = "Awan senja hari ini luar biasa indah, semua ramai memotret.",
         targetHanzi = "今天 晚霞 异常 美丽 大家 纷纷 拍照",
         targetPinyin = "Jīntiān wǎnxiá yìcháng měilì dàjiā fēnfēn pāizhào",
-        wordChips = listOf("今天:Jīntiān", "晚霞:wǎnxiá", "异常:yìcháng", "美丽:měilì", "大家:dàjiā", "纷纷:fēnfēn", "拍照:pāizhào"),
+        wordChips = listOf("美丽:měilì", "晚霞:wǎnxiá", "今天:Jīntiān", "异常:yìcháng", "拍照:pāizhào", "大家:dàjiā", "纷纷:fēnfēn"),
         correctAnswer = "今天,晚霞,异常,美丽,大家,纷纷,拍照",
         audioToSpeak = "今天晚霞异常美丽大家纷纷拍照。"
     )
@@ -255,7 +255,7 @@ val bab266Stage5Part2Exercises = listOf(
         targetPinyin = "Xiàkè hòu tóngxuémen dōuzài rèliè yìlùn zhèbù xīndiànyǐng",
         targetTranslation = "Seusai kelas, siswa ramai memperbincangkan film baru ini.",
         sentenceWithBlank = "Seusai kelas, siswa ramai memperbincangkan film baru ini. (arti 异常 = ________)",
-        options = listOf("tidak biasa", "syarat utama", "andaikan", "makna"),
+        options = listOf("syarat utama", "tidak biasa", "makna", "andaikan"),
         correctAnswer = "tidak biasa",
         audioToSpeak = "下课后同学们都在热烈议论这部新电影。"
     ),
@@ -266,7 +266,7 @@ val bab266Stage5Part2Exercises = listOf(
         targetTranslation = "Seusai kelas, siswa ramai memperbincangkan film baru ini.",
         targetHanzi = "下课 后 同学们 都在 热烈 议论 这部 新电影",
         targetPinyin = "Xiàkè hòu tóngxuémen dōuzài rèliè yìlùn zhèbù xīndiànyǐng",
-        wordChips = listOf("下课:Xiàkè", "后:hòu", "同学们:tóngxuémen", "都在:dōuzài", "热烈:rèliè", "议论:yìlùn", "这部:zhèbù", "新电影:xīndiànyǐng"),
+        wordChips = listOf("热烈:rèliè", "这部:zhèbù", "都在:dōuzài", "新电影:xīndiànyǐng", "后:hòu", "同学们:tóngxuémen", "下课:Xiàkè", "议论:yìlùn"),
         correctAnswer = "下课,后,同学们,都在,热烈,议论,这部,新电影",
         illustrationRes = 0,
         audioToSpeak = "下课后同学们都在热烈议论这部新电影。"
@@ -278,7 +278,7 @@ val bab266Stage5Part2Exercises = listOf(
         targetTranslation = "Jika mesin mengeluarkan bunyi tidak biasa, segera matikan.",
         targetHanzi = "如果 机器 出现 异常 声音 请 立刻 停机",
         targetPinyin = "Rúguǒ jīqì chūxiàn yìcháng shēngyīn qǐng lìkè tíngjī",
-        wordChips = listOf("如果:Rúguǒ", "机器:jīqì", "出现:chūxiàn", "异常:yìcháng", "声音:shēngyīn", "请:qǐng", "立刻:lìkè", "停机:tíngjī"),
+        wordChips = listOf("立刻:lìkè", "请:qǐng", "停机:tíngjī", "声音:shēngyīn", "异常:yìcháng", "如果:Rúguǒ", "出现:chūxiàn", "机器:jīqì"),
         correctAnswer = "如果,机器,出现,异常,声音,请,立刻,停机",
         audioToSpeak = "如果机器出现异常声音请立刻停机。"
     )

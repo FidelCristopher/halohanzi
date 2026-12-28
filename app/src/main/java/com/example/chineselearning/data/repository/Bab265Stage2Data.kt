@@ -117,7 +117,7 @@ val bab265Stage2Part1Exercises = listOf(
         targetPinyin = "Zhèzuò guójìhuà dūshì yōngyǒu fēicháng duōyuánde yǐnshí wénhuà",
         targetTranslation = "Kota internasional ini memiliki budaya kuliner yang sangat beragam.",
         sentenceWithBlank = "Kota internasional ini memiliki budaya kuliner yang sangat beragam. (arti 多元 = ________)",
-        options = listOf("beragam", "melestarikan & meneruskan", "mewarisi", "belajar dari pengalaman lain"),
+        options = listOf("melestarikan & meneruskan", "belajar dari pengalaman lain", "mewarisi", "beragam"),
         correctAnswer = "beragam",
         audioToSpeak = "这座国际化都市拥有非常多元的饮食文化。"
     ),
@@ -128,7 +128,7 @@ val bab265Stage2Part1Exercises = listOf(
         targetTranslation = "Kota internasional ini memiliki budaya kuliner yang sangat beragam.",
         targetHanzi = "这座 国际化 都市 拥有 非常 多元的 饮食 文化",
         targetPinyin = "Zhèzuò guójìhuà dūshì yōngyǒu fēicháng duōyuánde yǐnshí wénhuà",
-        wordChips = listOf("这座:Zhèzuò", "国际化:guójìhuà", "都市:dūshì", "拥有:yōngyǒu", "非常:fēicháng", "多元的:duōyuánde", "饮食:yǐnshí", "文化:wénhuà"),
+        wordChips = listOf("非常:fēicháng", "拥有:yōngyǒu", "多元的:duōyuánde", "文化:wénhuà", "都市:dūshì", "这座:Zhèzuò", "饮食:yǐnshí", "国际化:guójìhuà"),
         correctAnswer = "这座,国际化,都市,拥有,非常,多元的,饮食,文化",
         illustrationRes = 0,
         audioToSpeak = "这座国际化都市拥有非常多元的饮食文化。"
@@ -140,7 +140,7 @@ val bab265Stage2Part1Exercises = listOf(
         targetTranslation = "Musik ini memadukan musik rakyat tradisional dan unsur pop dengan apik.",
         targetHanzi = "这首 音乐 巧妙 融合了 传统 民乐和 流行 元素",
         targetPinyin = "Zhèshǒu yīnyuè qiǎomiào rónghéle chuántǒng mínyuèhé liúxíng yuánsù",
-        wordChips = listOf("这首:Zhèshǒu", "音乐:yīnyuè", "巧妙:qiǎomiào", "融合了:rónghéle", "传统:chuántǒng", "民乐和:mínyuèhé", "流行:liúxíng", "元素:yuánsù"),
+        wordChips = listOf("流行:liúxíng", "民乐和:mínyuèhé", "融合了:rónghéle", "元素:yuánsù", "巧妙:qiǎomiào", "传统:chuántǒng", "这首:Zhèshǒu", "音乐:yīnyuè"),
         correctAnswer = "这首,音乐,巧妙,融合了,传统,民乐和,流行,元素",
         audioToSpeak = "这首音乐巧妙融合了传统民乐和流行元素。"
     )
@@ -255,7 +255,7 @@ val bab265Stage2Part2Exercises = listOf(
         targetPinyin = "Tā xìnggé rèqíng hěnkuàijiù róngrù le xīn jítǐ",
         targetTranslation = "Dia berkepribadian hangat sehingga cepat berbaur dengan tim baru.",
         sentenceWithBlank = "Dia berkepribadian hangat sehingga cepat berbaur dengan tim baru. (arti 融合 = ________)",
-        options = listOf("berpadu", "melestarikan & meneruskan", "mewarisi", "belajar dari pengalaman lain"),
+        options = listOf("belajar dari pengalaman lain", "mewarisi", "melestarikan & meneruskan", "berpadu"),
         correctAnswer = "berpadu",
         audioToSpeak = "他性格热情很快就融入了新集体。"
     ),
@@ -266,7 +266,7 @@ val bab265Stage2Part2Exercises = listOf(
         targetTranslation = "Dia berkepribadian hangat sehingga cepat berbaur dengan tim baru.",
         targetHanzi = "他 性格 热情 很快就 融入 了 新 集体",
         targetPinyin = "Tā xìnggé rèqíng hěnkuàijiù róngrù le xīn jítǐ",
-        wordChips = listOf("他:Tā", "性格:xìnggé", "热情:rèqíng", "很快就:hěnkuàijiù", "融入:róngrù", "了:le", "新:xīn", "集体:jítǐ"),
+        wordChips = listOf("了:le", "新:xīn", "热情:rèqíng", "很快就:hěnkuàijiù", "集体:jítǐ", "性格:xìnggé", "他:Tā", "融入:róngrù"),
         correctAnswer = "他,性格,热情,很快就,融入,了,新,集体",
         illustrationRes = 0,
         audioToSpeak = "他性格热情很快就融入了新集体。"
@@ -278,7 +278,7 @@ val bab265Stage2Part2Exercises = listOf(
         targetTranslation = "Saat kuliah di luar negeri, aktif di klub membantu lebih cepat berbaur.",
         targetHanzi = "出国 留学时 积极 参加 社团 能 更快 融入",
         targetPinyin = "Chūguó liúxuéshí jījí cānjiā shètuán néng gèngkuài róngrù",
-        wordChips = listOf("出国:Chūguó", "留学时:liúxuéshí", "积极:jījí", "参加:cānjiā", "社团:shètuán", "能:néng", "更快:gèngkuài", "融入:róngrù"),
+        wordChips = listOf("参加:cānjiā", "融入:róngrù", "出国:Chūguó", "能:néng", "更快:gèngkuài", "社团:shètuán", "积极:jījí", "留学时:liúxuéshí"),
         correctAnswer = "出国,留学时,积极,参加,社团,能,更快,融入",
         audioToSpeak = "出国留学时积极参加社团能更快融入。"
     )

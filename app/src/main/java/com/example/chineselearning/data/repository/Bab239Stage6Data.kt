@@ -117,7 +117,7 @@ val bab239Stage6Part1Exercises = listOf(
         targetPinyin = "Duō hūxī xīnxiān kōngqì duì fèi hěn yǒuhǎochù",
         targetTranslation = "Banyak menghirup udara segar sangat baik bagi paru-paru.",
         sentenceWithBlank = "Banyak menghirup udara segar sangat baik bagi paru-paru. (arti 肺 = ________)",
-        options = listOf("paru-paru", "perdagangan", "merek dagang", "pengeluaran"),
+        options = listOf("pengeluaran", "perdagangan", "paru-paru", "merek dagang"),
         correctAnswer = "paru-paru",
         audioToSpeak = "多呼吸新鲜空气对肺很有好处。"
     ),
@@ -128,7 +128,7 @@ val bab239Stage6Part1Exercises = listOf(
         targetTranslation = "Banyak menghirup udara segar sangat baik bagi paru-paru.",
         targetHanzi = "多 呼吸 新鲜 空气 对 肺 很 有好处",
         targetPinyin = "Duō hūxī xīnxiān kōngqì duì fèi hěn yǒuhǎochù",
-        wordChips = listOf("多:Duō", "呼吸:hūxī", "新鲜:xīnxiān", "空气:kōngqì", "对:duì", "肺:fèi", "很:hěn", "有好处:yǒuhǎochù"),
+        wordChips = listOf("空气:kōngqì", "肺:fèi", "多:Duō", "新鲜:xīnxiān", "对:duì", "有好处:yǒuhǎochù", "呼吸:hūxī", "很:hěn"),
         correctAnswer = "多,呼吸,新鲜,空气,对,肺,很,有好处",
         illustrationRes = 0,
         audioToSpeak = "多呼吸新鲜空气对肺很有好处。"
@@ -140,7 +140,7 @@ val bab239Stage6Part1Exercises = listOf(
         targetTranslation = "Kakak laki-lakinya adalah seorang dokter bedah yang hebat.",
         targetHanzi = "他 的 哥哥 是 一名 优秀的 外科 医生",
         targetPinyin = "Tā de gēge shì yìmíng yōuxiùde wàikē yīshēng",
-        wordChips = listOf("他:Tā", "的:de", "哥哥:gēge", "是:shì", "一名:yìmíng", "优秀的:yōuxiùde", "外科:wàikē", "医生:yīshēng"),
+        wordChips = listOf("他:Tā", "的:de", "哥哥:gēge", "优秀的:yōuxiùde", "医生:yīshēng", "一名:yìmíng", "外科:wàikē", "是:shì"),
         correctAnswer = "他,的,哥哥,是,一名,优秀的,外科,医生",
         audioToSpeak = "他的哥哥是一名优秀的外科医生。"
     )
@@ -255,7 +255,7 @@ val bab239Stage6Part2Exercises = listOf(
         targetPinyin = "Běifāng nóngtián lǐ zhòngzhe dàpiàn jīnhuángde xiǎomài",
         targetTranslation = "Di ladang utara terhampar luas tanaman gandum berwarna keemasan.",
         sentenceWithBlank = "Di ladang utara terhampar luas tanaman gandum berwarna keemasan. (arti 外科 = ________)",
-        options = listOf("bedah", "perdagangan", "merek dagang", "pengeluaran"),
+        options = listOf("perdagangan", "pengeluaran", "merek dagang", "bedah"),
         correctAnswer = "bedah",
         audioToSpeak = "北方农田里种着大片金黄的小麦。"
     ),
@@ -266,7 +266,7 @@ val bab239Stage6Part2Exercises = listOf(
         targetTranslation = "Di ladang utara terhampar luas tanaman gandum berwarna keemasan.",
         targetHanzi = "北方 农田 里 种着 大片 金黄的 小麦",
         targetPinyin = "Běifāng nóngtián lǐ zhòngzhe dàpiàn jīnhuángde xiǎomài",
-        wordChips = listOf("北方:Běifāng", "农田:nóngtián", "里:lǐ", "种着:zhòngzhe", "大片:dàpiàn", "金黄的:jīnhuángde", "小麦:xiǎomài"),
+        wordChips = listOf("小麦:xiǎomài", "北方:Běifāng", "大片:dàpiàn", "种着:zhòngzhe", "金黄的:jīnhuángde", "里:lǐ", "农田:nóngtián"),
         correctAnswer = "北方,农田,里,种着,大片,金黄的,小麦",
         illustrationRes = 0,
         audioToSpeak = "北方农田里种着大片金黄的小麦。"
@@ -278,7 +278,7 @@ val bab239Stage6Part2Exercises = listOf(
         targetTranslation = "Dokter menyarankan kurangi merokok demi menjaga kesehatan paru-paru.",
         targetHanzi = "医生 建议 少 抽烟 保护 肺部 健康",
         targetPinyin = "Yīshēng jiànyì shǎo chōuyān bǎohù fèibù jiànkāng",
-        wordChips = listOf("医生:Yīshēng", "建议:jiànyì", "少:shǎo", "抽烟:chōuyān", "保护:bǎohù", "肺部:fèibù", "健康:jiànkāng"),
+        wordChips = listOf("保护:bǎohù", "肺部:fèibù", "抽烟:chōuyān", "建议:jiànyì", "医生:Yīshēng", "少:shǎo", "健康:jiànkāng"),
         correctAnswer = "医生,建议,少,抽烟,保护,肺部,健康",
         audioToSpeak = "医生建议少抽烟保护肺部健康。"
     )

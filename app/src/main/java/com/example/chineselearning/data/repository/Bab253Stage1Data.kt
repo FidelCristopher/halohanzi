@@ -117,7 +117,7 @@ val bab253Stage1Part1Exercises = listOf(
         targetPinyin = "Zhèjǐnián běntǔ kāfēi pǐnpái fāzhǎn de hěn kuài",
         targetTranslation = "Beberapa tahun ini merek kopi lokal berkembang sangat cepat.",
         sentenceWithBlank = "Beberapa tahun ini merek kopi lokal berkembang sangat cepat. (arti 本土 = ________)",
-        options = listOf("lokal", "wilayah", "wilayah perairan laut", "keluar negeri"),
+        options = listOf("keluar negeri", "lokal", "wilayah", "wilayah perairan laut"),
         correctAnswer = "lokal",
         audioToSpeak = "这几年本土咖啡品牌发展得很快。"
     ),
@@ -128,7 +128,7 @@ val bab253Stage1Part1Exercises = listOf(
         targetTranslation = "Beberapa tahun ini merek kopi lokal berkembang sangat cepat.",
         targetHanzi = "这几年 本土 咖啡 品牌 发展 得 很 快",
         targetPinyin = "Zhèjǐnián běntǔ kāfēi pǐnpái fāzhǎn de hěn kuài",
-        wordChips = listOf("这几年:Zhèjǐnián", "本土:běntǔ", "咖啡:kāfēi", "品牌:pǐnpái", "发展:fāzhǎn", "得:de", "很:hěn", "快:kuài"),
+        wordChips = listOf("快:kuài", "发展:fāzhǎn", "品牌:pǐnpái", "本土:běntǔ", "这几年:Zhèjǐnián", "咖啡:kāfēi", "得:de", "很:hěn"),
         correctAnswer = "这几年,本土,咖啡,品牌,发展,得,很,快",
         illustrationRes = 0,
         audioToSpeak = "这几年本土咖啡品牌发展得很快。"
@@ -140,7 +140,7 @@ val bab253Stage1Part1Exercises = listOf(
         targetTranslation = "Kebiasaan makan di setiap wilayah memiliki ciri khas masing-masing.",
         targetHanzi = "不同 地域 的 饮食 习惯 各 有 特色",
         targetPinyin = "Bùtóng dìyù de yǐnshí xíguàn gè yǒu tèsè",
-        wordChips = listOf("不同:Bùtóng", "地域:dìyù", "的:de", "饮食:yǐnshí", "习惯:xíguàn", "各:gè", "有:yǒu", "特色:tèsè"),
+        wordChips = listOf("特色:tèsè", "有:yǒu", "不同:Bùtóng", "地域:dìyù", "习惯:xíguàn", "的:de", "各:gè", "饮食:yǐnshí"),
         correctAnswer = "不同,地域,的,饮食,习惯,各,有,特色",
         audioToSpeak = "不同地域的饮食习惯各有特色。"
     )
@@ -255,7 +255,7 @@ val bab253Stage1Part2Exercises = listOf(
         targetPinyin = "Zhèpiàn hǎiyù shuǐzhì qīngchè hěn shìhé qiánshuǐ",
         targetTranslation = "Perairan laut ini airnya jernih, sangat cocok untuk menyelam.",
         sentenceWithBlank = "Perairan laut ini airnya jernih, sangat cocok untuk menyelam. (arti 地域 = ________)",
-        options = listOf("wilayah", "lokal", "wilayah perairan laut", "keluar negeri"),
+        options = listOf("wilayah", "wilayah perairan laut", "lokal", "keluar negeri"),
         correctAnswer = "wilayah",
         audioToSpeak = "这片海域水质清澈很适合潜水。"
     ),
@@ -266,7 +266,7 @@ val bab253Stage1Part2Exercises = listOf(
         targetTranslation = "Perairan laut ini airnya jernih, sangat cocok untuk menyelam.",
         targetHanzi = "这片 海域 水质 清澈 很 适合 潜水",
         targetPinyin = "Zhèpiàn hǎiyù shuǐzhì qīngchè hěn shìhé qiánshuǐ",
-        wordChips = listOf("这片:Zhèpiàn", "海域:hǎiyù", "水质:shuǐzhì", "清澈:qīngchè", "很:hěn", "适合:shìhé", "潜水:qiánshuǐ"),
+        wordChips = listOf("清澈:qīngchè", "这片:Zhèpiàn", "海域:hǎiyù", "水质:shuǐzhì", "潜水:qiánshuǐ", "适合:shìhé", "很:hěn"),
         correctAnswer = "这片,海域,水质,清澈,很,适合,潜水",
         illustrationRes = 0,
         audioToSpeak = "这片海域水质清澈很适合潜水。"
@@ -278,7 +278,7 @@ val bab253Stage1Part2Exercises = listOf(
         targetTranslation = "Internet menembus batasan wilayah dalam komunikasi manusia.",
         targetHanzi = "互联网 打破 了 人们 交流 的 地域 限制",
         targetPinyin = "Hùliánwǎng dǎpò le rénmen jiāoliú de dìyù xiànzhì",
-        wordChips = listOf("互联网:Hùliánwǎng", "打破:dǎpò", "了:le", "人们:rénmen", "交流:jiāoliú", "的:de", "地域:dìyù", "限制:xiànzhì"),
+        wordChips = listOf("人们:rénmen", "地域:dìyù", "了:le", "打破:dǎpò", "互联网:Hùliánwǎng", "限制:xiànzhì", "交流:jiāoliú", "的:de"),
         correctAnswer = "互联网,打破,了,人们,交流,的,地域,限制",
         audioToSpeak = "互联网打破了人们交流的地域限制。"
     )

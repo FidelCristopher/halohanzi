@@ -117,7 +117,7 @@ val bab235Stage7Part1Exercises = listOf(
         targetPinyin = "Jīntiān de jīlěi rìhòu yídìng huì pàishàngyòngchǎng",
         targetTranslation = "Bekal yang dikumpulkan hari ini kelak pasti akan berguna.",
         sentenceWithBlank = "Bekal yang dikumpulkan hari ini kelak pasti akan berguna. (arti 日后 = ________)",
-        options = listOf("di masa depan", "langkah", "awal", "progres"),
+        options = listOf("progres", "awal", "di masa depan", "langkah"),
         correctAnswer = "di masa depan",
         audioToSpeak = "今天的积累日后一定会派上用场。"
     ),
@@ -128,7 +128,7 @@ val bab235Stage7Part1Exercises = listOf(
         targetTranslation = "Bekal yang dikumpulkan hari ini kelak pasti akan berguna.",
         targetHanzi = "今天 的 积累 日后 一定 会 派上用场",
         targetPinyin = "Jīntiān de jīlěi rìhòu yídìng huì pàishàngyòngchǎng",
-        wordChips = listOf("今天:Jīntiān", "的:de", "积累:jīlěi", "日后:rìhòu", "一定:yídìng", "会:huì", "派上用场:pàishàngyòngchǎng"),
+        wordChips = listOf("今天:Jīntiān", "的:de", "日后:rìhòu", "一定:yídìng", "派上用场:pàishàngyòngchǎng", "会:huì", "积累:jīlěi"),
         correctAnswer = "今天,的,积累,日后,一定,会,派上用场",
         illustrationRes = 0,
         audioToSpeak = "今天的积累日后一定会派上用场。"
@@ -140,7 +140,7 @@ val bab235Stage7Part1Exercises = listOf(
         targetTranslation = "Museum ini dibangun pada tahun seribu sembilan ratus sembilan puluh.",
         targetHanzi = "这 座 博物馆 建 于 一九九零 年",
         targetPinyin = "Zhè zuò bówùguǎn jiàn yú yījiǔjiǔlíng nián",
-        wordChips = listOf("这:Zhè", "座:zuò", "博物馆:bówùguǎn", "建:jiàn", "于:yú", "一九九零:yījiǔjiǔlíng", "年:nián"),
+        wordChips = listOf("于:yú", "建:jiàn", "座:zuò", "博物馆:bówùguǎn", "这:Zhè", "年:nián", "一九九零:yījiǔjiǔlíng"),
         correctAnswer = "这,座,博物馆,建,于,一九九零,年",
         audioToSpeak = "这座博物馆建于一九九零年。"
     )
@@ -255,7 +255,7 @@ val bab235Stage7Part2Exercises = listOf(
         targetPinyin = "Xīwàng rìhòu wǒmen hái yǒu jīhuì zài hézuò",
         targetTranslation = "Semoga kelak kita masih punya kesempatan bekerja sama lagi.",
         sentenceWithBlank = "Semoga kelak kita masih punya kesempatan bekerja sama lagi. (arti 日后 = ________)",
-        options = listOf("di masa depan", "langkah", "awal", "progres"),
+        options = listOf("langkah", "awal", "di masa depan", "progres"),
         correctAnswer = "di masa depan",
         audioToSpeak = "希望日后我们还有机会再合作。"
     ),
@@ -266,7 +266,7 @@ val bab235Stage7Part2Exercises = listOf(
         targetTranslation = "Semoga kelak kita masih punya kesempatan bekerja sama lagi.",
         targetHanzi = "希望 日后 我们 还 有 机会 再 合作",
         targetPinyin = "Xīwàng rìhòu wǒmen hái yǒu jīhuì zài hézuò",
-        wordChips = listOf("希望:Xīwàng", "日后:rìhòu", "我们:wǒmen", "还:hái", "有:yǒu", "机会:jīhuì", "再:zài", "合作:hézuò"),
+        wordChips = listOf("我们:wǒmen", "还:hái", "合作:hézuò", "机会:jīhuì", "再:zài", "日后:rìhòu", "有:yǒu", "希望:Xīwàng"),
         correctAnswer = "希望,日后,我们,还,有,机会,再,合作",
         illustrationRes = 0,
         audioToSpeak = "希望日后我们还有机会再合作。"
@@ -278,7 +278,7 @@ val bab235Stage7Part2Exercises = listOf(
         targetTranslation = "Dia lahir di sebuah kota pesisir yang indah.",
         targetHanzi = "他 出生 于 一个 美丽 的 海滨 城市",
         targetPinyin = "Tā chūshēng yú yígè měilì de hǎibīn chéngshì",
-        wordChips = listOf("他:Tā", "出生:chūshēng", "于:yú", "一个:yígè", "美丽:měilì", "的:de", "海滨:hǎibīn", "城市:chéngshì"),
+        wordChips = listOf("出生:chūshēng", "美丽:měilì", "海滨:hǎibīn", "一个:yígè", "的:de", "城市:chéngshì", "他:Tā", "于:yú"),
         correctAnswer = "他,出生,于,一个,美丽,的,海滨,城市",
         audioToSpeak = "他出生于一个美丽的海滨城市。"
     )

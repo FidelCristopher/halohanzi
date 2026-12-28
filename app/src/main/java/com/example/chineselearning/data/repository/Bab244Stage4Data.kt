@@ -117,7 +117,7 @@ val bab244Stage4Part1Exercises = listOf(
         targetPinyin = "Xué wàiyǔ shí duō mófǎng mǔyǔzhě de fāyīn",
         targetTranslation = "Saat belajar bahasa asing, perbanyak meniru pelafalan penutur asli.",
         sentenceWithBlank = "Saat belajar bahasa asing, perbanyak meniru pelafalan penutur asli. (arti 模仿 = ________)",
-        options = listOf("meniru", "pabrikan", "mendirikan usaha", "memperluas"),
+        options = listOf("meniru", "memperluas", "pabrikan", "mendirikan usaha"),
         correctAnswer = "meniru",
         audioToSpeak = "学外语时多模仿母语者的发音。"
     ),
@@ -128,7 +128,7 @@ val bab244Stage4Part1Exercises = listOf(
         targetTranslation = "Saat belajar bahasa asing, perbanyak meniru pelafalan penutur asli.",
         targetHanzi = "学 外语 时 多 模仿 母语者 的 发音",
         targetPinyin = "Xué wàiyǔ shí duō mófǎng mǔyǔzhě de fāyīn",
-        wordChips = listOf("学:Xué", "外语:wàiyǔ", "时:shí", "多:duō", "模仿:mófǎng", "母语者:mǔyǔzhě", "的:de", "发音:fāyīn"),
+        wordChips = listOf("时:shí", "模仿:mófǎng", "母语者:mǔyǔzhě", "外语:wàiyǔ", "发音:fāyīn", "的:de", "学:Xué", "多:duō"),
         correctAnswer = "学,外语,时,多,模仿,母语者,的,发音",
         illustrationRes = 0,
         audioToSpeak = "学外语时多模仿母语者的发音。"
@@ -140,7 +140,7 @@ val bab244Stage4Part1Exercises = listOf(
         targetTranslation = "Model di panggung pekan mode berjalan dengan sangat percaya diri.",
         targetHanzi = "时装周 舞台 上 的 模特儿 走得 很有 自信",
         targetPinyin = "Shízhuāngzhōu wǔtái shàng de mótèr zǒude hěnyǒu zìxìn",
-        wordChips = listOf("时装周:Shízhuāngzhōu", "舞台:wǔtái", "上:shàng", "的:de", "模特儿:mótèr", "走得:zǒude", "很有:hěnyǒu", "自信:zìxìn"),
+        wordChips = listOf("上:shàng", "时装周:Shízhuāngzhōu", "舞台:wǔtái", "的:de", "模特儿:mótèr", "走得:zǒude", "很有:hěnyǒu", "自信:zìxìn"),
         correctAnswer = "时装周,舞台,上,的,模特儿,走得,很有,自信",
         audioToSpeak = "时装周舞台上的模特儿走得很有自信。"
     )
@@ -255,7 +255,7 @@ val bab244Stage4Part2Exercises = listOf(
         targetPinyin = "Dìdi shūjià shàng bǎimǎnle gèzhǒng fēijī móxíng",
         targetTranslation = "Di rak buku adik penuh dengan berbagai miniatur pesawat terbang.",
         sentenceWithBlank = "Di rak buku adik penuh dengan berbagai miniatur pesawat terbang. (arti 模特儿 = ________)",
-        options = listOf("model peraga", "pabrikan", "mendirikan usaha", "memperluas"),
+        options = listOf("mendirikan usaha", "memperluas", "model peraga", "pabrikan"),
         correctAnswer = "model peraga",
         audioToSpeak = "弟弟书架上摆满了各种飞机模型。"
     ),
@@ -266,7 +266,7 @@ val bab244Stage4Part2Exercises = listOf(
         targetTranslation = "Di rak buku adik penuh dengan berbagai miniatur pesawat terbang.",
         targetHanzi = "弟弟 书架 上 摆满了 各种 飞机 模型",
         targetPinyin = "Dìdi shūjià shàng bǎimǎnle gèzhǒng fēijī móxíng",
-        wordChips = listOf("弟弟:Dìdi", "书架:shūjià", "上:shàng", "摆满了:bǎimǎnle", "各种:gèzhǒng", "飞机:fēijī", "模型:móxíng"),
+        wordChips = listOf("各种:gèzhǒng", "上:shàng", "弟弟:Dìdi", "书架:shūjià", "摆满了:bǎimǎnle", "飞机:fēijī", "模型:móxíng"),
         correctAnswer = "弟弟,书架,上,摆满了,各种,飞机,模型",
         illustrationRes = 0,
         audioToSpeak = "弟弟书架上摆满了各种飞机模型。"
@@ -278,7 +278,7 @@ val bab244Stage4Part2Exercises = listOf(
         targetTranslation = "Anak kecil sangat suka meniru cara bicara orang dewasa.",
         targetHanzi = "小孩子 非常 喜欢 模仿 大人 说话",
         targetPinyin = "Xiǎoháizi fēicháng xǐhuan mófǎng dàrén shuōhuà",
-        wordChips = listOf("小孩子:Xiǎoháizi", "非常:fēicháng", "喜欢:xǐhuan", "模仿:mófǎng", "大人:dàrén", "说话:shuōhuà"),
+        wordChips = listOf("小孩子:Xiǎoháizi", "喜欢:xǐhuan", "非常:fēicháng", "模仿:mófǎng", "说话:shuōhuà", "大人:dàrén"),
         correctAnswer = "小孩子,非常,喜欢,模仿,大人,说话",
         audioToSpeak = "小孩子非常喜欢模仿大人说话。"
     )

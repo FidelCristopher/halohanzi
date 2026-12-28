@@ -117,7 +117,7 @@ val bab240Stage4Part1Exercises = listOf(
         targetPinyin = "Tā yǒnggǎnde yǔ bìngmó dòuzhēng zhōngyú kāngfù le",
         targetTranslation = "Dia berjuang dengan berani melawan penyakit hingga akhirnya sembuh.",
         sentenceWithBlank = "Dia berjuang dengan berani melawan penyakit hingga akhirnya sembuh. (arti 斗争 = ________)",
-        options = listOf("berjuang", "laris manis", "mempromosikan", "produk olahan"),
+        options = listOf("laris manis", "mempromosikan", "produk olahan", "berjuang"),
         correctAnswer = "berjuang",
         audioToSpeak = "他勇敢地与病魔斗争终于康复了。"
     ),
@@ -128,7 +128,7 @@ val bab240Stage4Part1Exercises = listOf(
         targetTranslation = "Dia berjuang dengan berani melawan penyakit hingga akhirnya sembuh.",
         targetHanzi = "他 勇敢地 与 病魔 斗争 终于 康复 了",
         targetPinyin = "Tā yǒnggǎnde yǔ bìngmó dòuzhēng zhōngyú kāngfù le",
-        wordChips = listOf("他:Tā", "勇敢地:yǒnggǎnde", "与:yǔ", "病魔:bìngmó", "斗争:dòuzhēng", "终于:zhōngyú", "康复:kāngfù", "了:le"),
+        wordChips = listOf("了:le", "他:Tā", "病魔:bìngmó", "斗争:dòuzhēng", "勇敢地:yǒnggǎnde", "终于:zhōngyú", "与:yǔ", "康复:kāngfù"),
         correctAnswer = "他,勇敢地,与,病魔,斗争,终于,康复,了",
         illustrationRes = 0,
         audioToSpeak = "他勇敢地与病魔斗争终于康复了。"
@@ -140,7 +140,7 @@ val bab240Stage4Part1Exercises = listOf(
         targetTranslation = "Pertandingan basket saling berhadapan ini berlangsung sangat seru.",
         targetHanzi = "这 场 篮球 对抗 赛 打得 十分 精彩",
         targetPinyin = "Zhè chǎng lánqiú duìkàng sài dǎde shífēn jīngcǎi",
-        wordChips = listOf("这:Zhè", "场:chǎng", "篮球:lánqiú", "对抗:duìkàng", "赛:sài", "打得:dǎde", "十分:shífēn", "精彩:jīngcǎi"),
+        wordChips = listOf("对抗:duìkàng", "这:Zhè", "场:chǎng", "精彩:jīngcǎi", "篮球:lánqiú", "赛:sài", "十分:shífēn", "打得:dǎde"),
         correctAnswer = "这,场,篮球,对抗,赛,打得,十分,精彩",
         audioToSpeak = "这场篮球对抗赛打得十分精彩。"
     )
@@ -255,7 +255,7 @@ val bab240Stage4Part2Exercises = listOf(
         targetPinyin = "Qíshí wǒmen de guāndiǎn bìngbù wánquán duìlì",
         targetTranslation = "Sebenarnya pandangan kita tidak sepenuhnya bertentangan.",
         sentenceWithBlank = "Sebenarnya pandangan kita tidak sepenuhnya bertentangan. (arti 对抗 = ________)",
-        options = listOf("menghadapi", "laris manis", "mempromosikan", "produk olahan"),
+        options = listOf("menghadapi", "mempromosikan", "laris manis", "produk olahan"),
         correctAnswer = "menghadapi",
         audioToSpeak = "其实我们的观点并不完全对立。"
     ),
@@ -266,7 +266,7 @@ val bab240Stage4Part2Exercises = listOf(
         targetTranslation = "Sebenarnya pandangan kita tidak sepenuhnya bertentangan.",
         targetHanzi = "其实 我们 的 观点 并不 完全 对立",
         targetPinyin = "Qíshí wǒmen de guāndiǎn bìngbù wánquán duìlì",
-        wordChips = listOf("其实:Qíshí", "我们:wǒmen", "的:de", "观点:guāndiǎn", "并不:bìngbù", "完全:wánquán", "对立:duìlì"),
+        wordChips = listOf("其实:Qíshí", "并不:bìngbù", "对立:duìlì", "观点:guāndiǎn", "完全:wánquán", "的:de", "我们:wǒmen"),
         correctAnswer = "其实,我们,的,观点,并不,完全,对立",
         illustrationRes = 0,
         audioToSpeak = "其实我们的观点并不完全对立。"
@@ -278,7 +278,7 @@ val bab240Stage4Part2Exercises = listOf(
         targetTranslation = "Pola istirahat teratur membantu tubuh melawan kelelahan.",
         targetHanzi = "规律 作息 能 帮助 身体 对抗 疲劳",
         targetPinyin = "Guīlǜ zuòxī néng bāngzhù shēntǐ duìkàng píláo",
-        wordChips = listOf("规律:Guīlǜ", "作息:zuòxī", "能:néng", "帮助:bāngzhù", "身体:shēntǐ", "对抗:duìkàng", "疲劳:píláo"),
+        wordChips = listOf("作息:zuòxī", "帮助:bāngzhù", "身体:shēntǐ", "能:néng", "疲劳:píláo", "规律:Guīlǜ", "对抗:duìkàng"),
         correctAnswer = "规律,作息,能,帮助,身体,对抗,疲劳",
         audioToSpeak = "规律作息能帮助身体对抗疲劳。"
     )

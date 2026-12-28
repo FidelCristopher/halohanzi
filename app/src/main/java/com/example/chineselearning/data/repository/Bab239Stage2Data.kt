@@ -117,7 +117,7 @@ val bab239Stage2Part1Exercises = listOf(
         targetPinyin = "Jìnzhàn shí qǐng zhǔdòng chūshì nínde shēnfènzhèng",
         targetTranslation = "Saat masuk stasiun, mohon tunjukkan kartu identitas Anda secara aktif.",
         sentenceWithBlank = "Saat masuk stasiun, mohon tunjukkan kartu identitas Anda secara aktif. (arti 产出 = ________)",
-        options = listOf("hasil produksi", "perdagangan", "merek dagang", "pengeluaran"),
+        options = listOf("hasil produksi", "pengeluaran", "merek dagang", "perdagangan"),
         correctAnswer = "hasil produksi",
         audioToSpeak = "进站时请主动出示您的身份证。"
     ),
@@ -128,7 +128,7 @@ val bab239Stage2Part1Exercises = listOf(
         targetTranslation = "Saat masuk stasiun, mohon tunjukkan kartu identitas Anda secara aktif.",
         targetHanzi = "进站 时 请 主动 出示 您的 身份证",
         targetPinyin = "Jìnzhàn shí qǐng zhǔdòng chūshì nínde shēnfènzhèng",
-        wordChips = listOf("进站:Jìnzhàn", "时:shí", "请:qǐng", "主动:zhǔdòng", "出示:chūshì", "您的:nínde", "身份证:shēnfènzhèng"),
+        wordChips = listOf("时:shí", "请:qǐng", "身份证:shēnfènzhèng", "进站:Jìnzhàn", "出示:chūshì", "主动:zhǔdòng", "您的:nínde"),
         correctAnswer = "进站,时,请,主动,出示,您的,身份证",
         illustrationRes = 0,
         audioToSpeak = "进站时请主动出示您的身份证。"
@@ -140,7 +140,7 @@ val bab239Stage2Part1Exercises = listOf(
         targetTranslation = "Jumat sore saya harus melaporkan progres kepada manajer.",
         targetHanzi = "周五 下午 我 要 向 经理 汇报 进度",
         targetPinyin = "Zhōuwǔ xiàwǔ wǒ yào xiàng jīnglǐ huìbào jìndù",
-        wordChips = listOf("周五:Zhōuwǔ", "下午:xiàwǔ", "我:wǒ", "要:yào", "向:xiàng", "经理:jīnglǐ", "汇报:huìbào", "进度:jìndù"),
+        wordChips = listOf("周五:Zhōuwǔ", "下午:xiàwǔ", "进度:jìndù", "经理:jīnglǐ", "汇报:huìbào", "向:xiàng", "要:yào", "我:wǒ"),
         correctAnswer = "周五,下午,我,要,向,经理,汇报,进度",
         audioToSpeak = "周五下午我要向经理汇报进度。"
     )
@@ -255,7 +255,7 @@ val bab239Stage2Part2Exercises = listOf(
         targetPinyin = "Tígāo xiàolǜ hòu gōngchǎng de chǎnchū zēngjiāle",
         targetTranslation = "Setelah efisiensi meningkat, hasil produksi pabrik bertambah.",
         sentenceWithBlank = "Setelah efisiensi meningkat, hasil produksi pabrik bertambah. (arti 出示 = ________)",
-        options = listOf("menunjukkan", "perdagangan", "merek dagang", "pengeluaran"),
+        options = listOf("menunjukkan", "pengeluaran", "merek dagang", "perdagangan"),
         correctAnswer = "menunjukkan",
         audioToSpeak = "提高效率后工厂的产出增加了。"
     ),
@@ -266,7 +266,7 @@ val bab239Stage2Part2Exercises = listOf(
         targetTranslation = "Setelah efisiensi meningkat, hasil produksi pabrik bertambah.",
         targetHanzi = "提高 效率 后 工厂 的 产出 增加了",
         targetPinyin = "Tígāo xiàolǜ hòu gōngchǎng de chǎnchū zēngjiāle",
-        wordChips = listOf("提高:Tígāo", "效率:xiàolǜ", "后:hòu", "工厂:gōngchǎng", "的:de", "产出:chǎnchū", "增加了:zēngjiāle"),
+        wordChips = listOf("产出:chǎnchū", "后:hòu", "提高:Tígāo", "效率:xiàolǜ", "工厂:gōngchǎng", "增加了:zēngjiāle", "的:de"),
         correctAnswer = "提高,效率,后,工厂,的,产出,增加了",
         illustrationRes = 0,
         audioToSpeak = "提高效率后工厂的产出增加了。"
@@ -278,7 +278,7 @@ val bab239Stage2Part2Exercises = listOf(
         targetTranslation = "Saat membayar di kasir, silakan tunjukkan kartu anggota untuk poin.",
         targetHanzi = "结账 时 请 出示 会员卡 积分",
         targetPinyin = "Jiézhàng shí qǐng chūshì huìyuánkǎ jīfēn",
-        wordChips = listOf("结账:Jiézhàng", "时:shí", "请:qǐng", "出示:chūshì", "会员卡:huìyuánkǎ", "积分:jīfēn"),
+        wordChips = listOf("结账:Jiézhàng", "时:shí", "积分:jīfēn", "会员卡:huìyuánkǎ", "请:qǐng", "出示:chūshì"),
         correctAnswer = "结账,时,请,出示,会员卡,积分",
         audioToSpeak = "结账时请出示会员卡积分。"
     )

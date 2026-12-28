@@ -117,7 +117,7 @@ val bab231Stage1Part1Exercises = listOf(
         targetPinyin = "Zhèzuò gǎngkǒu měitiān dōu yǒu hěnduō huòchuán",
         targetTranslation = "Pelabuhan ini setiap hari kedatangan banyak kapal barang.",
         sentenceWithBlank = "Pelabuhan ini setiap hari kedatangan banyak kapal barang. (arti 港口 = ________)",
-        options = listOf("pelabuhan", "penerbangan", "truk barang", "praktis dan cepat"),
+        options = listOf("praktis dan cepat", "truk barang", "pelabuhan", "penerbangan"),
         correctAnswer = "pelabuhan",
         audioToSpeak = "这座港口每天都有很多货船。"
     ),
@@ -128,7 +128,7 @@ val bab231Stage1Part1Exercises = listOf(
         targetTranslation = "Pelabuhan ini setiap hari kedatangan banyak kapal barang.",
         targetHanzi = "这座 港口 每天 都 有 很多 货船",
         targetPinyin = "Zhèzuò gǎngkǒu měitiān dōu yǒu hěnduō huòchuán",
-        wordChips = listOf("这座:Zhèzuò", "港口:gǎngkǒu", "每天:měitiān", "都:dōu", "有:yǒu", "很多:hěnduō", "货船:huòchuán"),
+        wordChips = listOf("货船:huòchuán", "港口:gǎngkǒu", "每天:měitiān", "都:dōu", "很多:hěnduō", "这座:Zhèzuò", "有:yǒu"),
         correctAnswer = "这座,港口,每天,都,有,很多,货船",
         illustrationRes = 0,
         audioToSpeak = "这座港口每天都有很多货船。"
@@ -140,7 +140,7 @@ val bab231Stage1Part1Exercises = listOf(
         targetTranslation = "Sekarang logistik penerbangan semakin praktis.",
         targetHanzi = "现在 航空 物流 越来越 方便 了",
         targetPinyin = "Xiànzài hángkōng wùliú yuèláiyuè fāngbiàn le",
-        wordChips = listOf("现在:Xiànzài", "航空:hángkōng", "物流:wùliú", "越来越:yuèláiyuè", "方便:fāngbiàn", "了:le"),
+        wordChips = listOf("了:le", "航空:hángkōng", "现在:Xiànzài", "越来越:yuèláiyuè", "方便:fāngbiàn", "物流:wùliú"),
         correctAnswer = "现在,航空,物流,越来越,方便,了",
         audioToSpeak = "现在航空物流越来越方便了。"
     )
@@ -255,7 +255,7 @@ val bab231Stage1Part2Exercises = listOf(
         targetPinyin = "Nà liàng huòchē zhèng wǎng gǎngkǒu kāi qù",
         targetTranslation = "Truk barang itu sedang melaju menuju pelabuhan.",
         sentenceWithBlank = "Truk barang itu sedang melaju menuju pelabuhan. (arti 航空 = ________)",
-        options = listOf("penerbangan", "pelabuhan", "truk barang", "praktis dan cepat"),
+        options = listOf("pelabuhan", "penerbangan", "truk barang", "praktis dan cepat"),
         correctAnswer = "penerbangan",
         audioToSpeak = "那辆货车正往港口开去。"
     ),
@@ -266,7 +266,7 @@ val bab231Stage1Part2Exercises = listOf(
         targetTranslation = "Truk barang itu sedang melaju menuju pelabuhan.",
         targetHanzi = "那 辆 货车 正 往 港口 开 去",
         targetPinyin = "Nà liàng huòchē zhèng wǎng gǎngkǒu kāi qù",
-        wordChips = listOf("那:Nà", "辆:liàng", "货车:huòchē", "正:zhèng", "往:wǎng", "港口:gǎngkǒu", "开:kāi", "去:qù"),
+        wordChips = listOf("辆:liàng", "货车:huòchē", "那:Nà", "开:kāi", "港口:gǎngkǒu", "去:qù", "正:zhèng", "往:wǎng"),
         correctAnswer = "那,辆,货车,正,往,港口,开,去",
         illustrationRes = 0,
         audioToSpeak = "那辆货车正往港口开去。"
@@ -278,7 +278,7 @@ val bab231Stage1Part2Exercises = listOf(
         targetTranslation = "Dia bekerja di sebuah perusahaan penerbangan.",
         targetHanzi = "他 在 一家 航空 公司 工作",
         targetPinyin = "Tā zài yìjiā hángkōng gōngsī gōngzuò",
-        wordChips = listOf("他:Tā", "在:zài", "一家:yìjiā", "航空:hángkōng", "公司:gōngsī", "工作:gōngzuò"),
+        wordChips = listOf("他:Tā", "公司:gōngsī", "一家:yìjiā", "在:zài", "工作:gōngzuò", "航空:hángkōng"),
         correctAnswer = "他,在,一家,航空,公司,工作",
         audioToSpeak = "他在一家航空公司工作。"
     )

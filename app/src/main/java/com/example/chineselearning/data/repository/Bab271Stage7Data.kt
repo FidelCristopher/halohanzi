@@ -117,7 +117,7 @@ val bab271Stage7Part1Exercises = listOf(
         targetPinyin = "Qiūtiān gōngyuán lǐ jǔbàn le shèngdàde júhuā zhǎnlǎn",
         targetTranslation = "Di musim gugur taman mengadakan pameran bunga krisan yang meriah.",
         sentenceWithBlank = "Di musim gugur taman mengadakan pameran bunga krisan yang meriah. (arti 菊花 = ________)",
-        options = listOf("bunga krisan", "poin utama", "unsur penting", "menimbang"),
+        options = listOf("poin utama", "unsur penting", "menimbang", "bunga krisan"),
         correctAnswer = "bunga krisan",
         audioToSpeak = "秋天公园里举办了盛大的菊花展览。"
     ),
@@ -128,7 +128,7 @@ val bab271Stage7Part1Exercises = listOf(
         targetTranslation = "Di musim gugur taman mengadakan pameran bunga krisan yang meriah.",
         targetHanzi = "秋天 公园 里 举办 了 盛大的 菊花 展览",
         targetPinyin = "Qiūtiān gōngyuán lǐ jǔbàn le shèngdàde júhuā zhǎnlǎn",
-        wordChips = listOf("秋天:Qiūtiān", "公园:gōngyuán", "里:lǐ", "举办:jǔbàn", "了:le", "盛大的:shèngdàde", "菊花:júhuā", "展览:zhǎnlǎn"),
+        wordChips = listOf("盛大的:shèngdàde", "举办:jǔbàn", "里:lǐ", "秋天:Qiūtiān", "菊花:júhuā", "展览:zhǎnlǎn", "了:le", "公园:gōngyuán"),
         correctAnswer = "秋天,公园,里,举办,了,盛大的,菊花,展览",
         illustrationRes = 0,
         audioToSpeak = "秋天公园里举办了盛大的菊花展览。"
@@ -140,7 +140,7 @@ val bab271Stage7Part1Exercises = listOf(
         targetTranslation = "Wah, langit berbintang malam ini sungguh sangat indah berkilauan!",
         targetHanzi = "哇今晚 的 星空 真是 太 璀璨 迷人 了",
         targetPinyin = "Wājīnwǎn de xīngkōng zhēnshì tài cuǐcàn mírén le",
-        wordChips = listOf("哇今晚:Wājīnwǎn", "的:de", "星空:xīngkōng", "真是:zhēnshì", "太:tài", "璀璨:cuǐcàn", "迷人:mírén", "了:le"),
+        wordChips = listOf("璀璨:cuǐcàn", "星空:xīngkōng", "的:de", "真是:zhēnshì", "了:le", "哇今晚:Wājīnwǎn", "太:tài", "迷人:mírén"),
         correctAnswer = "哇今晚,的,星空,真是,太,璀璨,迷人,了",
         audioToSpeak = "哇今晚的星空真是太璀璨迷人了。"
     )
@@ -255,7 +255,7 @@ val bab271Stage7Part2Exercises = listOf(
         targetPinyin = "Xiàwǔ bàngōng lèile pào yìbēi júhuāchá fēicháng shūfu",
         targetTranslation = "Sore hari lelah bekerja, menyeduh secangkir teh krisan sangat nyaman.",
         sentenceWithBlank = "Sore hari lelah bekerja, menyeduh secangkir teh krisan sangat nyaman. (arti 菊花 = ________)",
-        options = listOf("bunga krisan", "poin utama", "unsur penting", "menimbang"),
+        options = listOf("unsur penting", "menimbang", "bunga krisan", "poin utama"),
         correctAnswer = "bunga krisan",
         audioToSpeak = "下午办公累了泡一杯菊花茶非常舒服。"
     ),
@@ -266,7 +266,7 @@ val bab271Stage7Part2Exercises = listOf(
         targetTranslation = "Sore hari lelah bekerja, menyeduh secangkir teh krisan sangat nyaman.",
         targetHanzi = "下午 办公 累了 泡 一杯 菊花茶 非常 舒服",
         targetPinyin = "Xiàwǔ bàngōng lèile pào yìbēi júhuāchá fēicháng shūfu",
-        wordChips = listOf("下午:Xiàwǔ", "办公:bàngōng", "累了:lèile", "泡:pào", "一杯:yìbēi", "菊花茶:júhuāchá", "非常:fēicháng", "舒服:shūfu"),
+        wordChips = listOf("泡:pào", "非常:fēicháng", "舒服:shūfu", "菊花茶:júhuāchá", "下午:Xiàwǔ", "办公:bàngōng", "一杯:yìbēi", "累了:lèile"),
         correctAnswer = "下午,办公,累了,泡,一杯,菊花茶,非常,舒服",
         illustrationRes = 0,
         audioToSpeak = "下午办公累了泡一杯菊花茶非常舒服。"
@@ -278,7 +278,7 @@ val bab271Stage7Part2Exercises = listOf(
         targetTranslation = "Wow, kue keju di toko roti ini harum sekali!",
         targetHanzi = "哇 这家 面包店 的 芝士 蛋糕 太香 了",
         targetPinyin = "Wā zhèjiā miànbāodiàn de zhīshì dàngāo tàixiāng le",
-        wordChips = listOf("哇:Wā", "这家:zhèjiā", "面包店:miànbāodiàn", "的:de", "芝士:zhīshì", "蛋糕:dàngāo", "太香:tàixiāng", "了:le"),
+        wordChips = listOf("哇:Wā", "面包店:miànbāodiàn", "蛋糕:dàngāo", "了:le", "太香:tàixiāng", "这家:zhèjiā", "的:de", "芝士:zhīshì"),
         correctAnswer = "哇,这家,面包店,的,芝士,蛋糕,太香,了",
         audioToSpeak = "哇这家面包店的芝士蛋糕太香了。"
     )

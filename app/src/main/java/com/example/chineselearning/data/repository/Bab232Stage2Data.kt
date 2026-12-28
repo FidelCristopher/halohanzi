@@ -117,7 +117,7 @@ val bab232Stage2Part1Exercises = listOf(
         targetPinyin = "Měi yí dào gōngxù dōu yào yángé jiǎnchá",
         targetTranslation = "Setiap tahap pengerjaan harus diperiksa dengan ketat.",
         sentenceWithBlank = "Setiap tahap pengerjaan harus diperiksa dengan ketat. (arti 工序 = ________)",
-        options = listOf("tahap pengerjaan", "bahan dan tekstur", "bahan mentah", "bahan baku"),
+        options = listOf("bahan dan tekstur", "tahap pengerjaan", "bahan mentah", "bahan baku"),
         correctAnswer = "tahap pengerjaan",
         audioToSpeak = "每一道工序都要严格检查。"
     ),
@@ -128,7 +128,7 @@ val bab232Stage2Part1Exercises = listOf(
         targetTranslation = "Setiap tahap pengerjaan harus diperiksa dengan ketat.",
         targetHanzi = "每 一 道 工序 都 要 严格 检查",
         targetPinyin = "Měi yí dào gōngxù dōu yào yángé jiǎnchá",
-        wordChips = listOf("每:Měi", "一:yí", "道:dào", "工序:gōngxù", "都:dōu", "要:yào", "严格:yángé", "检查:jiǎnchá"),
+        wordChips = listOf("一:yí", "都:dōu", "要:yào", "检查:jiǎnchá", "每:Měi", "严格:yángé", "工序:gōngxù", "道:dào"),
         correctAnswer = "每,一,道,工序,都,要,严格,检查",
         illustrationRes = 0,
         audioToSpeak = "每一道工序都要严格检查。"
@@ -140,7 +140,7 @@ val bab232Stage2Part1Exercises = listOf(
         targetTranslation = "Setelah alur kerja disederhanakan, efisiensi kerja meningkat.",
         targetHanzi = "简化 流程 后 工作 效率 提高 了",
         targetPinyin = "Jiǎnhuà liúchéng hòu gōngzuò xiàolǜ tígāo le",
-        wordChips = listOf("简化:Jiǎnhuà", "流程:liúchéng", "后:hòu", "工作:gōngzuò", "效率:xiàolǜ", "提高:tígāo", "了:le"),
+        wordChips = listOf("了:le", "提高:tígāo", "简化:Jiǎnhuà", "效率:xiàolǜ", "后:hòu", "流程:liúchéng", "工作:gōngzuò"),
         correctAnswer = "简化,流程,后,工作,效率,提高,了",
         audioToSpeak = "简化流程后工作效率提高了。"
     )
@@ -255,7 +255,7 @@ val bab232Stage2Part2Exercises = listOf(
         targetPinyin = "Gōngsī jiànlì le wánshàn de zhìliàng tǐxì",
         targetTranslation = "Perusahaan membangun sistem kualitas yang lengkap.",
         sentenceWithBlank = "Perusahaan membangun sistem kualitas yang lengkap. (arti 流程 = ________)",
-        options = listOf("alur kerja", "bahan dan tekstur", "bahan mentah", "bahan baku"),
+        options = listOf("alur kerja", "bahan baku", "bahan mentah", "bahan dan tekstur"),
         correctAnswer = "alur kerja",
         audioToSpeak = "公司建立了完善的质量体系。"
     ),
@@ -266,7 +266,7 @@ val bab232Stage2Part2Exercises = listOf(
         targetTranslation = "Perusahaan membangun sistem kualitas yang lengkap.",
         targetHanzi = "公司 建立 了 完善 的 质量 体系",
         targetPinyin = "Gōngsī jiànlì le wánshàn de zhìliàng tǐxì",
-        wordChips = listOf("公司:Gōngsī", "建立:jiànlì", "了:le", "完善:wánshàn", "的:de", "质量:zhìliàng", "体系:tǐxì"),
+        wordChips = listOf("建立:jiànlì", "质量:zhìliàng", "公司:Gōngsī", "了:le", "体系:tǐxì", "的:de", "完善:wánshàn"),
         correctAnswer = "公司,建立,了,完善,的,质量,体系",
         illustrationRes = 0,
         audioToSpeak = "公司建立了完善的质量体系。"
@@ -278,7 +278,7 @@ val bab232Stage2Part2Exercises = listOf(
         targetTranslation = "Silakan ajukan permohonan Anda sesuai alur kerja.",
         targetHanzi = "请 按照 流程 提交 你 的 申请",
         targetPinyin = "Qǐng ànzhào liúchéng tíjiāo nǐ de shēnqǐng",
-        wordChips = listOf("请:Qǐng", "按照:ànzhào", "流程:liúchéng", "提交:tíjiāo", "你:nǐ", "的:de", "申请:shēnqǐng"),
+        wordChips = listOf("请:Qǐng", "的:de", "流程:liúchéng", "你:nǐ", "按照:ànzhào", "提交:tíjiāo", "申请:shēnqǐng"),
         correctAnswer = "请,按照,流程,提交,你,的,申请",
         audioToSpeak = "请按照流程提交你的申请。"
     )

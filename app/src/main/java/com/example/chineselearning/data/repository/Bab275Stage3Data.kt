@@ -117,7 +117,7 @@ val bab275Stage3Part1Exercises = listOf(
         targetPinyin = "Qùběijí qīnyǎn kàn yícì jíguāng shìwǒ de mèngxiǎng",
         targetTranslation = "Pergi ke Kutub Utara melihat aurora langsung adalah impian saya.",
         sentenceWithBlank = "Pergi ke Kutub Utara melihat aurora langsung adalah impian saya. (arti 北极 = ________)",
-        options = listOf("Kutub Utara", "menguasai dengan mahir", "konsisten", "tingkatan"),
+        options = listOf("menguasai dengan mahir", "Kutub Utara", "tingkatan", "konsisten"),
         correctAnswer = "Kutub Utara",
         audioToSpeak = "去北极亲眼看一次极光是我的梦想。"
     ),
@@ -128,7 +128,7 @@ val bab275Stage3Part1Exercises = listOf(
         targetTranslation = "Pergi ke Kutub Utara melihat aurora langsung adalah impian saya.",
         targetHanzi = "去北极 亲眼 看 一次 极光 是我 的 梦想",
         targetPinyin = "Qùběijí qīnyǎn kàn yícì jíguāng shìwǒ de mèngxiǎng",
-        wordChips = listOf("去北极:Qùběijí", "亲眼:qīnyǎn", "看:kàn", "一次:yícì", "极光:jíguāng", "是我:shìwǒ", "的:de", "梦想:mèngxiǎng"),
+        wordChips = listOf("去北极:Qùběijí", "极光:jíguāng", "一次:yícì", "是我:shìwǒ", "看:kàn", "梦想:mèngxiǎng", "的:de", "亲眼:qīnyǎn"),
         correctAnswer = "去北极,亲眼,看,一次,极光,是我,的,梦想",
         illustrationRes = 0,
         audioToSpeak = "去北极亲眼看一次极光是我的梦想。"
@@ -140,7 +140,7 @@ val bab275Stage3Part1Exercises = listOf(
         targetTranslation = "Antartika sepanjang tahun tertutup es dan dihuni penguin yang lucu.",
         targetHanzi = "南极洲 终年 冰雪 覆盖 生活 着 可爱的 企鹅",
         targetPinyin = "Nánjízhōu zhōngnián bīngxuě fùgài shēnghuó zhe kě'àide qǐ'é",
-        wordChips = listOf("南极洲:Nánjízhōu", "终年:zhōngnián", "冰雪:bīngxuě", "覆盖:fùgài", "生活:shēnghuó", "着:zhe", "可爱的:kě'àide", "企鹅:qǐ'é"),
+        wordChips = listOf("覆盖:fùgài", "生活:shēnghuó", "企鹅:qǐ'é", "冰雪:bīngxuě", "可爱的:kě'àide", "南极洲:Nánjízhōu", "终年:zhōngnián", "着:zhe"),
         correctAnswer = "南极洲,终年,冰雪,覆盖,生活,着,可爱的,企鹅",
         audioToSpeak = "南极洲终年冰雪覆盖生活着可爱的企鹅。"
     )
@@ -255,7 +255,7 @@ val bab275Stage3Part2Exercises = listOf(
         targetPinyin = "Quánqiú biànnuǎn dǎozhì dìqiú liǎngjíde bīngchuān zhújiàn rónghuà",
         targetTranslation = "Pemanasan global menyebabkan gletser di kedua kutub perlahan mencair.",
         sentenceWithBlank = "Pemanasan global menyebabkan gletser di kedua kutub perlahan mencair. (arti 南极洲 = ________)",
-        options = listOf("Benua Antartika", "menguasai dengan mahir", "konsisten", "tingkatan"),
+        options = listOf("Benua Antartika", "konsisten", "tingkatan", "menguasai dengan mahir"),
         correctAnswer = "Benua Antartika",
         audioToSpeak = "全球变暖导致地球两极的冰川逐渐融化。"
     ),
@@ -266,7 +266,7 @@ val bab275Stage3Part2Exercises = listOf(
         targetTranslation = "Pemanasan global menyebabkan gletser di kedua kutub perlahan mencair.",
         targetHanzi = "全球 变暖 导致 地球 两极的 冰川 逐渐 融化",
         targetPinyin = "Quánqiú biànnuǎn dǎozhì dìqiú liǎngjíde bīngchuān zhújiàn rónghuà",
-        wordChips = listOf("全球:Quánqiú", "变暖:biànnuǎn", "导致:dǎozhì", "地球:dìqiú", "两极的:liǎngjíde", "冰川:bīngchuān", "逐渐:zhújiàn", "融化:rónghuà"),
+        wordChips = listOf("地球:dìqiú", "逐渐:zhújiàn", "变暖:biànnuǎn", "全球:Quánqiú", "导致:dǎozhì", "融化:rónghuà", "冰川:bīngchuān", "两极的:liǎngjíde"),
         correctAnswer = "全球,变暖,导致,地球,两极的,冰川,逐渐,融化",
         illustrationRes = 0,
         audioToSpeak = "全球变暖导致地球两极的冰川逐渐融化。"
@@ -278,7 +278,7 @@ val bab275Stage3Part2Exercises = listOf(
         targetTranslation = "Dokumenter itu merekam beruang kutub berlari di atas es.",
         targetHanzi = "纪录片 拍摄 了 北极 熊在 冰面 上 奔跑",
         targetPinyin = "Jìlùpiàn pāishè le běijí xióngzài bīngmiàn shàng bēnpǎo",
-        wordChips = listOf("纪录片:Jìlùpiàn", "拍摄:pāishè", "了:le", "北极:běijí", "熊在:xióngzài", "冰面:bīngmiàn", "上:shàng", "奔跑:bēnpǎo"),
+        wordChips = listOf("熊在:xióngzài", "冰面:bīngmiàn", "拍摄:pāishè", "了:le", "奔跑:bēnpǎo", "北极:běijí", "上:shàng", "纪录片:Jìlùpiàn"),
         correctAnswer = "纪录片,拍摄,了,北极,熊在,冰面,上,奔跑",
         audioToSpeak = "纪录片拍摄了北极熊在冰面上奔跑。"
     )

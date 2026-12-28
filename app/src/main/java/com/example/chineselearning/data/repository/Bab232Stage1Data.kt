@@ -117,7 +117,7 @@ val bab232Stage1Part1Exercises = listOf(
         targetPinyin = "Zhèjiàn wàitào de cáizhì mōqǐlái hěn shūfu",
         targetTranslation = "Bahan jaket ini terasa sangat nyaman saat disentuh.",
         sentenceWithBlank = "Bahan jaket ini terasa sangat nyaman saat disentuh. (arti 材质 = ________)",
-        options = listOf("bahan dan tekstur", "bahan mentah", "bahan baku", "tahap pengerjaan"),
+        options = listOf("bahan dan tekstur", "bahan mentah", "tahap pengerjaan", "bahan baku"),
         correctAnswer = "bahan dan tekstur",
         audioToSpeak = "这件外套的材质摸起来很舒服。"
     ),
@@ -128,7 +128,7 @@ val bab232Stage1Part1Exercises = listOf(
         targetTranslation = "Bahan jaket ini terasa sangat nyaman saat disentuh.",
         targetHanzi = "这件 外套 的 材质 摸起来 很 舒服",
         targetPinyin = "Zhèjiàn wàitào de cáizhì mōqǐlái hěn shūfu",
-        wordChips = listOf("这件:Zhèjiàn", "外套:wàitào", "的:de", "材质:cáizhì", "摸起来:mōqǐlái", "很:hěn", "舒服:shūfu"),
+        wordChips = listOf("很:hěn", "外套:wàitào", "舒服:shūfu", "这件:Zhèjiàn", "摸起来:mōqǐlái", "材质:cáizhì", "的:de"),
         correctAnswer = "这件,外套,的,材质,摸起来,很,舒服",
         illustrationRes = 0,
         audioToSpeak = "这件外套的材质摸起来很舒服。"
@@ -140,7 +140,7 @@ val bab232Stage1Part1Exercises = listOf(
         targetTranslation = "Pabrik setiap hari membutuhkan banyak bahan mentah berkualitas.",
         targetHanzi = "工厂 每天 需要 大量 优质 原材料",
         targetPinyin = "Gōngchǎng měitiān xūyào dàliàng yōuzhì yuáncáiliào",
-        wordChips = listOf("工厂:Gōngchǎng", "每天:měitiān", "需要:xūyào", "大量:dàliàng", "优质:yōuzhì", "原材料:yuáncáiliào"),
+        wordChips = listOf("原材料:yuáncáiliào", "大量:dàliàng", "每天:měitiān", "工厂:Gōngchǎng", "优质:yōuzhì", "需要:xūyào"),
         correctAnswer = "工厂,每天,需要,大量,优质,原材料",
         audioToSpeak = "工厂每天需要大量优质原材料。"
     )
@@ -255,7 +255,7 @@ val bab232Stage1Part2Exercises = listOf(
         targetPinyin = "Zuò miànbāo de yuánliào bìxū bǎochí xīnxiān",
         targetTranslation = "Bahan baku membuat roti harus tetap segar.",
         sentenceWithBlank = "Bahan baku membuat roti harus tetap segar. (arti 原材料 = ________)",
-        options = listOf("bahan mentah", "bahan dan tekstur", "bahan baku", "tahap pengerjaan"),
+        options = listOf("tahap pengerjaan", "bahan baku", "bahan dan tekstur", "bahan mentah"),
         correctAnswer = "bahan mentah",
         audioToSpeak = "做面包的原料必须保持新鲜。"
     ),
@@ -266,7 +266,7 @@ val bab232Stage1Part2Exercises = listOf(
         targetTranslation = "Bahan baku membuat roti harus tetap segar.",
         targetHanzi = "做 面包 的 原料 必须 保持 新鲜",
         targetPinyin = "Zuò miànbāo de yuánliào bìxū bǎochí xīnxiān",
-        wordChips = listOf("做:Zuò", "面包:miànbāo", "的:de", "原料:yuánliào", "必须:bìxū", "保持:bǎochí", "新鲜:xīnxiān"),
+        wordChips = listOf("做:Zuò", "原料:yuánliào", "新鲜:xīnxiān", "面包:miànbāo", "必须:bìxū", "保持:bǎochí", "的:de"),
         correctAnswer = "做,面包,的,原料,必须,保持,新鲜",
         illustrationRes = 0,
         audioToSpeak = "做面包的原料必须保持新鲜。"
@@ -278,7 +278,7 @@ val bab232Stage1Part2Exercises = listOf(
         targetTranslation = "Bahan gelas ini sangat ringan dan tahan panas.",
         targetHanzi = "杯子 的 材质 很 轻 而且 耐热",
         targetPinyin = "Bēizi de cáizhì hěn qīng érqiě nàirè",
-        wordChips = listOf("杯子:Bēizi", "的:de", "材质:cáizhì", "很:hěn", "轻:qīng", "而且:érqiě", "耐热:nàirè"),
+        wordChips = listOf("杯子:Bēizi", "材质:cáizhì", "的:de", "轻:qīng", "耐热:nàirè", "很:hěn", "而且:érqiě"),
         correctAnswer = "杯子,的,材质,很,轻,而且,耐热",
         audioToSpeak = "杯子的材质很轻而且耐热。"
     )

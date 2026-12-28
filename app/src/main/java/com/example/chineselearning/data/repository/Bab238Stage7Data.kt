@@ -117,7 +117,7 @@ val bab238Stage7Part1Exercises = listOf(
         targetPinyin = "Tā ǒu'ěr mǎi yìzhāng cǎipiào pèngpeng yùnqì",
         targetTranslation = "Dia sesekali membeli selembar tiket lotere untuk mengadu peruntungan.",
         sentenceWithBlank = "Dia sesekali membeli selembar tiket lotere untuk mengadu peruntungan. (arti 彩票 = ________)",
-        options = listOf("tiket lotere", "keuangan", "harta", "kekayaan"),
+        options = listOf("tiket lotere", "keuangan", "kekayaan", "harta"),
         correctAnswer = "tiket lotere",
         audioToSpeak = "他偶尔买一张彩票碰碰运气。"
     ),
@@ -128,7 +128,7 @@ val bab238Stage7Part1Exercises = listOf(
         targetTranslation = "Dia sesekali membeli selembar tiket lotere untuk mengadu peruntungan.",
         targetHanzi = "他 偶尔 买 一张 彩票 碰碰 运气",
         targetPinyin = "Tā ǒu'ěr mǎi yìzhāng cǎipiào pèngpeng yùnqì",
-        wordChips = listOf("他:Tā", "偶尔:ǒu'ěr", "买:mǎi", "一张:yìzhāng", "彩票:cǎipiào", "碰碰:pèngpeng", "运气:yùnqì"),
+        wordChips = listOf("碰碰:pèngpeng", "运气:yùnqì", "他:Tā", "一张:yìzhāng", "买:mǎi", "偶尔:ǒu'ěr", "彩票:cǎipiào"),
         correctAnswer = "他,偶尔,买,一张,彩票,碰碰,运气",
         illustrationRes = 0,
         audioToSpeak = "他偶尔买一张彩票碰碰运气。"
@@ -140,7 +140,7 @@ val bab238Stage7Part1Exercises = listOf(
         targetTranslation = "Untuk sarapan, saya suka makan telur goreng dengan sosis panggang.",
         targetHanzi = "早餐 我 喜欢 吃 煎蛋 配 烤 香肠",
         targetPinyin = "Zǎocān wǒ xǐhuan chī jiāndàn pèi kǎo xiāngcháng",
-        wordChips = listOf("早餐:Zǎocān", "我:wǒ", "喜欢:xǐhuan", "吃:chī", "煎蛋:jiāndàn", "配:pèi", "烤:kǎo", "香肠:xiāngcháng"),
+        wordChips = listOf("烤:kǎo", "吃:chī", "喜欢:xǐhuan", "配:pèi", "早餐:Zǎocān", "煎蛋:jiāndàn", "我:wǒ", "香肠:xiāngcháng"),
         correctAnswer = "早餐,我,喜欢,吃,煎蛋,配,烤,香肠",
         audioToSpeak = "早餐我喜欢吃煎蛋配烤香肠。"
     )
@@ -255,7 +255,7 @@ val bab238Stage7Part2Exercises = listOf(
         targetPinyin = "Bīngxiāng lǐ hái shèngxià liǎnggēn Guǎngshì xiāngcháng",
         targetTranslation = "Di dalam kulkas masih tersisa dua batang sosis gaya Kanton.",
         sentenceWithBlank = "Di dalam kulkas masih tersisa dua batang sosis gaya Kanton. (arti 彩票 = ________)",
-        options = listOf("tiket lotere", "keuangan", "harta", "kekayaan"),
+        options = listOf("harta", "keuangan", "kekayaan", "tiket lotere"),
         correctAnswer = "tiket lotere",
         audioToSpeak = "冰箱里还剩下两根广式香肠。"
     ),
@@ -266,7 +266,7 @@ val bab238Stage7Part2Exercises = listOf(
         targetTranslation = "Di dalam kulkas masih tersisa dua batang sosis gaya Kanton.",
         targetHanzi = "冰箱 里 还 剩下 两根 广式 香肠",
         targetPinyin = "Bīngxiāng lǐ hái shèngxià liǎnggēn Guǎngshì xiāngcháng",
-        wordChips = listOf("冰箱:Bīngxiāng", "里:lǐ", "还:hái", "剩下:shèngxià", "两根:liǎnggēn", "广式:Guǎngshì", "香肠:xiāngcháng"),
+        wordChips = listOf("广式:Guǎngshì", "里:lǐ", "还:hái", "剩下:shèngxià", "冰箱:Bīngxiāng", "香肠:xiāngcháng", "两根:liǎnggēn"),
         correctAnswer = "冰箱,里,还,剩下,两根,广式,香肠",
         illustrationRes = 0,
         audioToSpeak = "冰箱里还剩下两根广式香肠。"
@@ -278,7 +278,7 @@ val bab238Stage7Part2Exercises = listOf(
         targetTranslation = "Kemungkinan memenangkan lotere sebenarnya sangat rendah.",
         targetHanzi = "中 彩票 的 概率 其实 非常 低",
         targetPinyin = "Zhòng cǎipiào de gàilǜ qíshí fēicháng dī",
-        wordChips = listOf("中:Zhòng", "彩票:cǎipiào", "的:de", "概率:gàilǜ", "其实:qíshí", "非常:fēicháng", "低:dī"),
+        wordChips = listOf("彩票:cǎipiào", "非常:fēicháng", "的:de", "概率:gàilǜ", "中:Zhòng", "低:dī", "其实:qíshí"),
         correctAnswer = "中,彩票,的,概率,其实,非常,低",
         audioToSpeak = "中彩票的概率其实非常低。"
     )

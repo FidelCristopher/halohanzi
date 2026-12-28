@@ -117,7 +117,7 @@ val bab243Stage7Part1Exercises = listOf(
         targetPinyin = "Qǐng búyào bǎ shēngshí hé shúshí hùn zàiyìqǐ",
         targetTranslation = "Tolong jangan mencampur makanan mentah dan matang jadi satu.",
         sentenceWithBlank = "Tolong jangan mencampur makanan mentah dan matang jadi satu. (arti 混 = ________)",
-        options = listOf("bercampur", "pegawai", "memimpin", "bersemangat maju"),
+        options = listOf("bercampur", "memimpin", "bersemangat maju", "pegawai"),
         correctAnswer = "bercampur",
         audioToSpeak = "请不要把生食和熟食混在一起。"
     ),
@@ -128,7 +128,7 @@ val bab243Stage7Part1Exercises = listOf(
         targetTranslation = "Tolong jangan mencampur makanan mentah dan matang jadi satu.",
         targetHanzi = "请 不要 把 生食 和 熟食 混 在一起",
         targetPinyin = "Qǐng búyào bǎ shēngshí hé shúshí hùn zàiyìqǐ",
-        wordChips = listOf("请:Qǐng", "不要:búyào", "把:bǎ", "生食:shēngshí", "和:hé", "熟食:shúshí", "混:hùn", "在一起:zàiyìqǐ"),
+        wordChips = listOf("和:hé", "不要:búyào", "请:Qǐng", "混:hùn", "把:bǎ", "在一起:zàiyìqǐ", "熟食:shúshí", "生食:shēngshí"),
         correctAnswer = "请,不要,把,生食,和,熟食,混,在一起",
         illustrationRes = 0,
         audioToSpeak = "请不要把生食和熟食混在一起。"
@@ -140,7 +140,7 @@ val bab243Stage7Part1Exercises = listOf(
         targetTranslation = "Rakyat seluruh dunia mendambakan perdamaian dan menolak peperangan.",
         targetHanzi = "全世界 人民 都 渴望 和平 反对 打仗",
         targetPinyin = "Quánshìjiè rénmín dōu kěwàng hépíng fǎnduì dǎzhàng",
-        wordChips = listOf("全世界:Quánshìjiè", "人民:rénmín", "都:dōu", "渴望:kěwàng", "和平:hépíng", "反对:fǎnduì", "打仗:dǎzhàng"),
+        wordChips = listOf("打仗:dǎzhàng", "渴望:kěwàng", "都:dōu", "和平:hépíng", "全世界:Quánshìjiè", "反对:fǎnduì", "人民:rénmín"),
         correctAnswer = "全世界,人民,都,渴望,和平,反对,打仗",
         audioToSpeak = "全世界人民都渴望和平反对打仗。"
     )
@@ -255,7 +255,7 @@ val bab243Stage7Part2Exercises = listOf(
         targetPinyin = "Tā gānglái gōngsī jǐtiān jiù hé dàjiā hùnshúle",
         targetTranslation = "Dia baru beberapa hari di kantor sudah akrab membaur dengan semua orang.",
         sentenceWithBlank = "Dia baru beberapa hari di kantor sudah akrab membaur dengan semua orang. (arti 混 = ________)",
-        options = listOf("bercampur", "pegawai", "memimpin", "bersemangat maju"),
+        options = listOf("memimpin", "bercampur", "pegawai", "bersemangat maju"),
         correctAnswer = "bercampur",
         audioToSpeak = "他刚来公司几天就和大家混熟了。"
     ),
@@ -266,7 +266,7 @@ val bab243Stage7Part2Exercises = listOf(
         targetTranslation = "Dia baru beberapa hari di kantor sudah akrab membaur dengan semua orang.",
         targetHanzi = "他 刚来 公司 几天 就 和 大家 混熟了",
         targetPinyin = "Tā gānglái gōngsī jǐtiān jiù hé dàjiā hùnshúle",
-        wordChips = listOf("他:Tā", "刚来:gānglái", "公司:gōngsī", "几天:jǐtiān", "就:jiù", "和:hé", "大家:dàjiā", "混熟了:hùnshúle"),
+        wordChips = listOf("就:jiù", "他:Tā", "公司:gōngsī", "大家:dàjiā", "混熟了:hùnshúle", "和:hé", "刚来:gānglái", "几天:jǐtiān"),
         correctAnswer = "他,刚来,公司,几天,就,和,大家,混熟了",
         illustrationRes = 0,
         audioToSpeak = "他刚来公司几天就和大家混熟了。"
@@ -278,7 +278,7 @@ val bab243Stage7Part2Exercises = listOf(
         targetTranslation = "Film sejarah ini menggambarkan kembali adegan perang zaman kuno.",
         targetHanzi = "这部 历史电影 还原 了 古代 打仗 的 场景",
         targetPinyin = "Zhèbù lìshǐdiànyǐng huányuán le gǔdài dǎzhàng de chǎngjǐng",
-        wordChips = listOf("这部:Zhèbù", "历史电影:lìshǐdiànyǐng", "还原:huányuán", "了:le", "古代:gǔdài", "打仗:dǎzhàng", "的:de", "场景:chǎngjǐng"),
+        wordChips = listOf("古代:gǔdài", "的:de", "场景:chǎngjǐng", "打仗:dǎzhàng", "这部:Zhèbù", "历史电影:lìshǐdiànyǐng", "还原:huányuán", "了:le"),
         correctAnswer = "这部,历史电影,还原,了,古代,打仗,的,场景",
         audioToSpeak = "这部历史电影还原了古代打仗的场景。"
     )

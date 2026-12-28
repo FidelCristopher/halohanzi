@@ -117,7 +117,7 @@ val bab246Stage5Part1Exercises = listOf(
         targetPinyin = "Kàndào gǎnrénde diànyǐng jiéjú tā bùjīn liúxià yǎnlèi",
         targetTranslation = "Melihat akhir film yang menyentuh, dia tak kuasa meneteskan air mata.",
         sentenceWithBlank = "Melihat akhir film yang menyentuh, dia tak kuasa meneteskan air mata. (arti 不禁 = ________)",
-        options = listOf("tak kuasa menahan", "resmi menurut hukum", "peraturan perundang-undangan", "standar"),
+        options = listOf("peraturan perundang-undangan", "resmi menurut hukum", "tak kuasa menahan", "standar"),
         correctAnswer = "tak kuasa menahan",
         audioToSpeak = "看到感人的电影结局她不禁流下眼泪。"
     ),
@@ -128,7 +128,7 @@ val bab246Stage5Part1Exercises = listOf(
         targetTranslation = "Melihat akhir film yang menyentuh, dia tak kuasa meneteskan air mata.",
         targetHanzi = "看到 感人的 电影 结局 她 不禁 流下 眼泪",
         targetPinyin = "Kàndào gǎnrénde diànyǐng jiéjú tā bùjīn liúxià yǎnlèi",
-        wordChips = listOf("看到:Kàndào", "感人的:gǎnrénde", "电影:diànyǐng", "结局:jiéjú", "她:tā", "不禁:bùjīn", "流下:liúxià", "眼泪:yǎnlèi"),
+        wordChips = listOf("眼泪:yǎnlèi", "电影:diànyǐng", "不禁:bùjīn", "看到:Kàndào", "结局:jiéjú", "她:tā", "流下:liúxià", "感人的:gǎnrénde"),
         correctAnswer = "看到,感人的,电影,结局,她,不禁,流下,眼泪",
         illustrationRes = 0,
         audioToSpeak = "看到感人的电影结局她不禁流下眼泪。"
@@ -140,7 +140,7 @@ val bab246Stage5Part1Exercises = listOf(
         targetTranslation = "Musim dingin di utara sangat dingin, keluar harus memakai jaket tebal.",
         targetHanzi = "北方 冬天 严寒 出门 要 穿 厚 羽绒服",
         targetPinyin = "Běifāng dōngtiān yánhán chūmén yào chuān hòu yǔróngfú",
-        wordChips = listOf("北方:Běifāng", "冬天:dōngtiān", "严寒:yánhán", "出门:chūmén", "要:yào", "穿:chuān", "厚:hòu", "羽绒服:yǔróngfú"),
+        wordChips = listOf("出门:chūmén", "冬天:dōngtiān", "要:yào", "穿:chuān", "北方:Běifāng", "厚:hòu", "羽绒服:yǔróngfú", "严寒:yánhán"),
         correctAnswer = "北方,冬天,严寒,出门,要,穿,厚,羽绒服",
         audioToSpeak = "北方冬天严寒出门要穿厚羽绒服。"
     )
@@ -255,7 +255,7 @@ val bab246Stage5Part2Exercises = listOf(
         targetPinyin = "Tīngwán zhège xiàohua dàjiā bùjīn hāhā dàxiào",
         targetTranslation = "Mendengar lelucon itu, semua orang tak kuasa tertawa terbahak-bahak.",
         sentenceWithBlank = "Mendengar lelucon itu, semua orang tak kuasa tertawa terbahak-bahak. (arti 严寒 = ________)",
-        options = listOf("dingin menusuk", "resmi menurut hukum", "peraturan perundang-undangan", "standar"),
+        options = listOf("standar", "resmi menurut hukum", "peraturan perundang-undangan", "dingin menusuk"),
         correctAnswer = "dingin menusuk",
         audioToSpeak = "听完这个笑话大家不禁哈哈大笑。"
     ),
@@ -266,7 +266,7 @@ val bab246Stage5Part2Exercises = listOf(
         targetTranslation = "Mendengar lelucon itu, semua orang tak kuasa tertawa terbahak-bahak.",
         targetHanzi = "听完 这个 笑话 大家 不禁 哈哈 大笑",
         targetPinyin = "Tīngwán zhège xiàohua dàjiā bùjīn hāhā dàxiào",
-        wordChips = listOf("听完:Tīngwán", "这个:zhège", "笑话:xiàohua", "大家:dàjiā", "不禁:bùjīn", "哈哈:hāhā", "大笑:dàxiào"),
+        wordChips = listOf("笑话:xiàohua", "哈哈:hāhā", "不禁:bùjīn", "听完:Tīngwán", "大笑:dàxiào", "大家:dàjiā", "这个:zhège"),
         correctAnswer = "听完,这个,笑话,大家,不禁,哈哈,大笑",
         illustrationRes = 0,
         audioToSpeak = "听完这个笑话大家不禁哈哈大笑。"
@@ -278,7 +278,7 @@ val bab246Stage5Part2Exercises = listOf(
         targetTranslation = "Di hadapan hukum semua setara, pelanggaran pasti ditindak.",
         targetHanzi = "法律 面前 人人 平等 违法 必 究 罪",
         targetPinyin = "Fǎlǜ miànqián rénrén píngděng wéifǎ bì jiū zuì",
-        wordChips = listOf("法律:Fǎlǜ", "面前:miànqián", "人人:rénrén", "平等:píngděng", "违法:wéifǎ", "必:bì", "究:jiū", "罪:zuì"),
+        wordChips = listOf("人人:rénrén", "违法:wéifǎ", "平等:píngděng", "罪:zuì", "法律:Fǎlǜ", "面前:miànqián", "究:jiū", "必:bì"),
         correctAnswer = "法律,面前,人人,平等,违法,必,究,罪",
         audioToSpeak = "法律面前人人平等违法必究罪。"
     )

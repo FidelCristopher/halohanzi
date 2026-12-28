@@ -117,7 +117,7 @@ val bab272Stage2Part1Exercises = listOf(
         targetPinyin = "Wèile zhècì hūnlǐ tāmen tíqián bànnián kāishǐ chóubèi",
         targetTranslation = "Demi pernikahan ini, mereka mulai mempersiapkan sejak setengah tahun lalu.",
         sentenceWithBlank = "Demi pernikahan ini, mereka mulai mempersiapkan sejak setengah tahun lalu. (arti 筹备 = ________)",
-        options = listOf("mempersiapkan acara", "memulai", "membuka babak baru", "merintis"),
+        options = listOf("membuka babak baru", "mempersiapkan acara", "merintis", "memulai"),
         correctAnswer = "mempersiapkan acara",
         audioToSpeak = "为了这次婚礼他们提前半年开始筹备。"
     ),
@@ -128,7 +128,7 @@ val bab272Stage2Part1Exercises = listOf(
         targetTranslation = "Demi pernikahan ini, mereka mulai mempersiapkan sejak setengah tahun lalu.",
         targetHanzi = "为了 这次 婚礼 他们 提前 半年 开始 筹备",
         targetPinyin = "Wèile zhècì hūnlǐ tāmen tíqián bànnián kāishǐ chóubèi",
-        wordChips = listOf("为了:Wèile", "这次:zhècì", "婚礼:hūnlǐ", "他们:tāmen", "提前:tíqián", "半年:bànnián", "开始:kāishǐ", "筹备:chóubèi"),
+        wordChips = listOf("提前:tíqián", "婚礼:hūnlǐ", "为了:Wèile", "他们:tāmen", "筹备:chóubèi", "这次:zhècì", "半年:bànnián", "开始:kāishǐ"),
         correctAnswer = "为了,这次,婚礼,他们,提前,半年,开始,筹备",
         illustrationRes = 0,
         audioToSpeak = "为了这次婚礼他们提前半年开始筹备。"
@@ -140,7 +140,7 @@ val bab272Stage2Part1Exercises = listOf(
         targetTranslation = "Setelah kompleks menerapkan pemilahan sampah, lingkungan jauh lebih bersih.",
         targetHanzi = "小区 推行 垃圾 分类 后 环境 整洁 多了",
         targetPinyin = "Xiǎoqū tuīxíng lājī fēnlèi hòu huánjìng zhěngjié duōle",
-        wordChips = listOf("小区:Xiǎoqū", "推行:tuīxíng", "垃圾:lājī", "分类:fēnlèi", "后:hòu", "环境:huánjìng", "整洁:zhěngjié", "多了:duōle"),
+        wordChips = listOf("环境:huánjìng", "推行:tuīxíng", "小区:Xiǎoqū", "垃圾:lājī", "整洁:zhěngjié", "多了:duōle", "后:hòu", "分类:fēnlèi"),
         correctAnswer = "小区,推行,垃圾,分类,后,环境,整洁,多了",
         audioToSpeak = "小区推行垃圾分类后环境整洁多了。"
     )
@@ -255,7 +255,7 @@ val bab272Stage2Part2Exercises = listOf(
         targetPinyin = "Shuāngfāng rènzhēn lǚxíng hétong tiáokuǎn hézuò fēicháng yúkuài",
         targetTranslation = "Kedua pihak memenuhi isi kontrak dengan baik sehingga kerja sama lancar.",
         sentenceWithBlank = "Kedua pihak memenuhi isi kontrak dengan baik sehingga kerja sama lancar. (arti 推行 = ________)",
-        options = listOf("menerapkan kebijakan", "memulai", "membuka babak baru", "merintis"),
+        options = listOf("memulai", "membuka babak baru", "merintis", "menerapkan kebijakan"),
         correctAnswer = "menerapkan kebijakan",
         audioToSpeak = "双方认真履行合同条款合作非常愉快。"
     ),
@@ -266,7 +266,7 @@ val bab272Stage2Part2Exercises = listOf(
         targetTranslation = "Kedua pihak memenuhi isi kontrak dengan baik sehingga kerja sama lancar.",
         targetHanzi = "双方 认真 履行 合同 条款 合作 非常 愉快",
         targetPinyin = "Shuāngfāng rènzhēn lǚxíng hétong tiáokuǎn hézuò fēicháng yúkuài",
-        wordChips = listOf("双方:Shuāngfāng", "认真:rènzhēn", "履行:lǚxíng", "合同:hétong", "条款:tiáokuǎn", "合作:hézuò", "非常:fēicháng", "愉快:yúkuài"),
+        wordChips = listOf("认真:rènzhēn", "条款:tiáokuǎn", "愉快:yúkuài", "合同:hétong", "双方:Shuāngfāng", "履行:lǚxíng", "非常:fēicháng", "合作:hézuò"),
         correctAnswer = "双方,认真,履行,合同,条款,合作,非常,愉快",
         illustrationRes = 0,
         audioToSpeak = "双方认真履行合同条款合作非常愉快。"
@@ -278,7 +278,7 @@ val bab272Stage2Part2Exercises = listOf(
         targetTranslation = "Acara ulang tahun sekolah sedang dipersiapkan dengan rapi.",
         targetHanzi = "校庆 活动 正在 紧张 有序 地 筹备 中",
         targetPinyin = "Xiàoqìng huódòng zhèngzài jǐnzhāng yǒuxù de chóubèi zhōng",
-        wordChips = listOf("校庆:Xiàoqìng", "活动:huódòng", "正在:zhèngzài", "紧张:jǐnzhāng", "有序:yǒuxù", "地:de", "筹备:chóubèi", "中:zhōng"),
+        wordChips = listOf("活动:huódòng", "校庆:Xiàoqìng", "有序:yǒuxù", "地:de", "正在:zhèngzài", "紧张:jǐnzhāng", "中:zhōng", "筹备:chóubèi"),
         correctAnswer = "校庆,活动,正在,紧张,有序,地,筹备,中",
         audioToSpeak = "校庆活动正在紧张有序地筹备中。"
     )

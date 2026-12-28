@@ -117,7 +117,7 @@ val bab240Stage3Part1Exercises = listOf(
         targetPinyin = "Míngtiān wǒ qù hé hézuòfāng duìjiē huódòng xìjié",
         targetTranslation = "Besok saya pergi berkoordinasi dengan mitra mengenai detail acara.",
         sentenceWithBlank = "Besok saya pergi berkoordinasi dengan mitra mengenai detail acara. (arti 对接 = ________)",
-        options = listOf("menghubungkan", "laris manis", "mempromosikan", "produk olahan"),
+        options = listOf("produk olahan", "mempromosikan", "laris manis", "menghubungkan"),
         correctAnswer = "menghubungkan",
         audioToSpeak = "明天我去和合作方对接活动细节。"
     ),
@@ -128,7 +128,7 @@ val bab240Stage3Part1Exercises = listOf(
         targetTranslation = "Besok saya pergi berkoordinasi dengan mitra mengenai detail acara.",
         targetHanzi = "明天 我 去 和 合作方 对接 活动 细节",
         targetPinyin = "Míngtiān wǒ qù hé hézuòfāng duìjiē huódòng xìjié",
-        wordChips = listOf("明天:Míngtiān", "我:wǒ", "去:qù", "和:hé", "合作方:hézuòfāng", "对接:duìjiē", "活动:huódòng", "细节:xìjié"),
+        wordChips = listOf("活动:huódòng", "细节:xìjié", "对接:duìjiē", "明天:Míngtiān", "和:hé", "去:qù", "我:wǒ", "合作方:hézuòfāng"),
         correctAnswer = "明天,我,去,和,合作方,对接,活动,细节",
         illustrationRes = 0,
         audioToSpeak = "明天我去和合作方对接活动细节。"
@@ -140,7 +140,7 @@ val bab240Stage3Part1Exercises = listOf(
         targetTranslation = "Insinyur dengan cepat memperbaiki celah sistem ini.",
         targetHanzi = "工程师 很快 修复 了 这个 系统 漏洞",
         targetPinyin = "Gōngchéngshī hěnkuài xiūfù le zhège xìtǒng lòudòng",
-        wordChips = listOf("工程师:Gōngchéngshī", "很快:hěnkuài", "修复:xiūfù", "了:le", "这个:zhège", "系统:xìtǒng", "漏洞:lòudòng"),
+        wordChips = listOf("系统:xìtǒng", "漏洞:lòudòng", "了:le", "很快:hěnkuài", "这个:zhège", "工程师:Gōngchéngshī", "修复:xiūfù"),
         correctAnswer = "工程师,很快,修复,了,这个,系统,漏洞",
         audioToSpeak = "工程师很快修复了这个系统漏洞。"
     )
@@ -255,7 +255,7 @@ val bab240Stage3Part2Exercises = listOf(
         targetPinyin = "Gāngcái tūrán tíngdiàn dǎozhì huìyì zànshí zhōngduàn",
         targetTranslation = "Barusan listrik padam mendadak sehingga rapat terhenti sementara.",
         sentenceWithBlank = "Barusan listrik padam mendadak sehingga rapat terhenti sementara. (arti 漏洞 = ________)",
-        options = listOf("celah", "laris manis", "mempromosikan", "produk olahan"),
+        options = listOf("produk olahan", "laris manis", "mempromosikan", "celah"),
         correctAnswer = "celah",
         audioToSpeak = "刚才突然停电导致会议暂时中断。"
     ),
@@ -266,7 +266,7 @@ val bab240Stage3Part2Exercises = listOf(
         targetTranslation = "Barusan listrik padam mendadak sehingga rapat terhenti sementara.",
         targetHanzi = "刚才 突然 停电 导致 会议 暂时 中断",
         targetPinyin = "Gāngcái tūrán tíngdiàn dǎozhì huìyì zànshí zhōngduàn",
-        wordChips = listOf("刚才:Gāngcái", "突然:tūrán", "停电:tíngdiàn", "导致:dǎozhì", "会议:huìyì", "暂时:zànshí", "中断:zhōngduàn"),
+        wordChips = listOf("刚才:Gāngcái", "暂时:zànshí", "停电:tíngdiàn", "中断:zhōngduàn", "会议:huìyì", "导致:dǎozhì", "突然:tūrán"),
         correctAnswer = "刚才,突然,停电,导致,会议,暂时,中断",
         illustrationRes = 0,
         audioToSpeak = "刚才突然停电导致会议暂时中断。"
@@ -278,7 +278,7 @@ val bab240Stage3Part2Exercises = listOf(
         targetTranslation = "Koordinasi kedua tim lancar sehingga progres proyek sangat cepat.",
         targetHanzi = "两个 团队 对接 顺畅 项目 进展 很 快",
         targetPinyin = "Liǎnggè tuánduì duìjiē shùnchàng xiàngmù jìnzhǎn hěn kuài",
-        wordChips = listOf("两个:Liǎnggè", "团队:tuánduì", "对接:duìjiē", "顺畅:shùnchàng", "项目:xiàngmù", "进展:jìnzhǎn", "很:hěn", "快:kuài"),
+        wordChips = listOf("团队:tuánduì", "很:hěn", "顺畅:shùnchàng", "两个:Liǎnggè", "对接:duìjiē", "进展:jìnzhǎn", "项目:xiàngmù", "快:kuài"),
         correctAnswer = "两个,团队,对接,顺畅,项目,进展,很,快",
         audioToSpeak = "两个团队对接顺畅项目进展很快。"
     )

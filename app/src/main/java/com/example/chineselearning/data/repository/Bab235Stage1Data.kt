@@ -117,7 +117,7 @@ val bab235Stage1Part1Exercises = listOf(
         targetPinyin = "Ànzhào shuōmíngshū de bùzhòu ānzhuāng hěn jiǎndān",
         targetTranslation = "Memasang sesuai langkah di buku petunjuk sangat mudah.",
         sentenceWithBlank = "Memasang sesuai langkah di buku petunjuk sangat mudah. (arti 步骤 = ________)",
-        options = listOf("langkah", "awal", "progres", "perkembangan"),
+        options = listOf("langkah", "perkembangan", "awal", "progres"),
         correctAnswer = "langkah",
         audioToSpeak = "按照说明书的步骤安装很简单。"
     ),
@@ -128,7 +128,7 @@ val bab235Stage1Part1Exercises = listOf(
         targetTranslation = "Memasang sesuai langkah di buku petunjuk sangat mudah.",
         targetHanzi = "按照 说明书 的 步骤 安装 很 简单",
         targetPinyin = "Ànzhào shuōmíngshū de bùzhòu ānzhuāng hěn jiǎndān",
-        wordChips = listOf("按照:Ànzhào", "说明书:shuōmíngshū", "的:de", "步骤:bùzhòu", "安装:ānzhuāng", "很:hěn", "简单:jiǎndān"),
+        wordChips = listOf("按照:Ànzhào", "简单:jiǎndān", "很:hěn", "的:de", "步骤:bùzhòu", "安装:ānzhuāng", "说明书:shuōmíngshū"),
         correctAnswer = "按照,说明书,的,步骤,安装,很,简单",
         illustrationRes = 0,
         audioToSpeak = "按照说明书的步骤安装很简单。"
@@ -140,7 +140,7 @@ val bab235Stage1Part1Exercises = listOf(
         targetTranslation = "Kami sudah menyusun rencana perjalanan awal.",
         targetHanzi = "我们 已经 制定 了 初步 的 旅行 计划",
         targetPinyin = "Wǒmen yǐjīng zhìdìng le chūbù de lǚxíng jìhuà",
-        wordChips = listOf("我们:Wǒmen", "已经:yǐjīng", "制定:zhìdìng", "了:le", "初步:chūbù", "的:de", "旅行:lǚxíng", "计划:jìhuà"),
+        wordChips = listOf("计划:jìhuà", "旅行:lǚxíng", "制定:zhìdìng", "初步:chūbù", "了:le", "我们:Wǒmen", "的:de", "已经:yǐjīng"),
         correctAnswer = "我们,已经,制定,了,初步,的,旅行,计划",
         audioToSpeak = "我们已经制定了初步的旅行计划。"
     )
@@ -255,7 +255,7 @@ val bab235Stage1Part2Exercises = listOf(
         targetPinyin = "Zhège xiàngmù de jìndù bǐ yùjì de kuài",
         targetTranslation = "Progres proyek ini lebih cepat dari yang diperkirakan.",
         sentenceWithBlank = "Progres proyek ini lebih cepat dari yang diperkirakan. (arti 初步 = ________)",
-        options = listOf("awal", "langkah", "progres", "perkembangan"),
+        options = listOf("perkembangan", "awal", "progres", "langkah"),
         correctAnswer = "awal",
         audioToSpeak = "这个项目的进度比预计的快。"
     ),
@@ -266,7 +266,7 @@ val bab235Stage1Part2Exercises = listOf(
         targetTranslation = "Progres proyek ini lebih cepat dari yang diperkirakan.",
         targetHanzi = "这个 项目 的 进度 比 预计 的 快",
         targetPinyin = "Zhège xiàngmù de jìndù bǐ yùjì de kuài",
-        wordChips = listOf("这个:Zhège", "项目:xiàngmù", "的:de", "进度:jìndù", "比:bǐ", "预计:yùjì", "的:de", "快:kuài"),
+        wordChips = listOf("这个:Zhège", "预计:yùjì", "的:de", "的:de", "项目:xiàngmù", "快:kuài", "进度:jìndù", "比:bǐ"),
         correctAnswer = "这个,项目,的,进度,比,预计,的,快",
         illustrationRes = 0,
         audioToSpeak = "这个项目的进度比预计的快。"
@@ -278,7 +278,7 @@ val bab235Stage1Part2Exercises = listOf(
         targetTranslation = "Langkah paling penting dalam membuat kue adalah memanggangnya.",
         targetHanzi = "做 蛋糕 最 重要 的 步骤 是 烤制",
         targetPinyin = "Zuò dàngāo zuì zhòngyào de bùzhòu shì kǎozhì",
-        wordChips = listOf("做:Zuò", "蛋糕:dàngāo", "最:zuì", "重要:zhòngyào", "的:de", "步骤:bùzhòu", "是:shì", "烤制:kǎozhì"),
+        wordChips = listOf("蛋糕:dàngāo", "的:de", "重要:zhòngyào", "步骤:bùzhòu", "最:zuì", "烤制:kǎozhì", "做:Zuò", "是:shì"),
         correctAnswer = "做,蛋糕,最,重要,的,步骤,是,烤制",
         audioToSpeak = "做蛋糕最重要的步骤是烤制。"
     )

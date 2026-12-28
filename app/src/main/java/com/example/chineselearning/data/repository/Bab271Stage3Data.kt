@@ -117,7 +117,7 @@ val bab271Stage3Part1Exercises = listOf(
         targetPinyin = "Shèqū zhìyuànzhě jīngcháng qù guān'ài dújū de lǎorén",
         targetTranslation = "Relawan komunitas sering mengunjungi dan peduli pada lansia.",
         sentenceWithBlank = "Relawan komunitas sering mengunjungi dan peduli pada lansia. (arti 关爱 = ________)",
-        options = listOf("menyayangi", "poin utama", "unsur penting", "menimbang"),
+        options = listOf("menimbang", "poin utama", "menyayangi", "unsur penting"),
         correctAnswer = "menyayangi",
         audioToSpeak = "社区志愿者经常去关爱独居的老人。"
     ),
@@ -128,7 +128,7 @@ val bab271Stage3Part1Exercises = listOf(
         targetTranslation = "Relawan komunitas sering mengunjungi dan peduli pada lansia.",
         targetHanzi = "社区 志愿者 经常 去 关爱 独居 的 老人",
         targetPinyin = "Shèqū zhìyuànzhě jīngcháng qù guān'ài dújū de lǎorén",
-        wordChips = listOf("社区:Shèqū", "志愿者:zhìyuànzhě", "经常:jīngcháng", "去:qù", "关爱:guān'ài", "独居:dújū", "的:de", "老人:lǎorén"),
+        wordChips = listOf("去:qù", "独居:dújū", "社区:Shèqū", "关爱:guān'ài", "的:de", "志愿者:zhìyuànzhě", "老人:lǎorén", "经常:jīngcháng"),
         correctAnswer = "社区,志愿者,经常,去,关爱,独居,的,老人",
         illustrationRes = 0,
         audioToSpeak = "社区志愿者经常去关爱独居的老人。"
@@ -140,7 +140,7 @@ val bab271Stage3Part1Exercises = listOf(
         targetTranslation = "Penduduk di sini sangat ramah menyambut tamu sehingga terasa hangat.",
         targetHanzi = "这里的 居民 非常 热情 好客 让人 很 温暖",
         targetPinyin = "Zhèlǐde jūmín fēicháng rèqíng hàokè ràngrén hěn wēnnuǎn",
-        wordChips = listOf("这里的:Zhèlǐde", "居民:jūmín", "非常:fēicháng", "热情:rèqíng", "好客:hàokè", "让人:ràngrén", "很:hěn", "温暖:wēnnuǎn"),
+        wordChips = listOf("让人:ràngrén", "居民:jūmín", "这里的:Zhèlǐde", "温暖:wēnnuǎn", "好客:hàokè", "很:hěn", "热情:rèqíng", "非常:fēicháng"),
         correctAnswer = "这里的,居民,非常,热情,好客,让人,很,温暖",
         audioToSpeak = "这里的居民非常热情好客让人很温暖。"
     )
@@ -255,7 +255,7 @@ val bab271Stage3Part2Exercises = listOf(
         targetPinyin = "Shēngbìng shí péngyoumende guānhuái ràngwǒ hěnkuài hǎole qǐlái",
         targetTranslation = "Saat sakit, perhatian teman-teman membuat saya cepat pulih.",
         sentenceWithBlank = "Saat sakit, perhatian teman-teman membuat saya cepat pulih. (arti 关怀 = ________)",
-        options = listOf("perhatian hangat", "poin utama", "unsur penting", "menimbang"),
+        options = listOf("poin utama", "perhatian hangat", "menimbang", "unsur penting"),
         correctAnswer = "perhatian hangat",
         audioToSpeak = "生病时朋友们的关怀让我很快好了起来。"
     ),
@@ -266,7 +266,7 @@ val bab271Stage3Part2Exercises = listOf(
         targetTranslation = "Saat sakit, perhatian teman-teman membuat saya cepat pulih.",
         targetHanzi = "生病 时 朋友们的 关怀 让我 很快 好了 起来",
         targetPinyin = "Shēngbìng shí péngyoumende guānhuái ràngwǒ hěnkuài hǎole qǐlái",
-        wordChips = listOf("生病:Shēngbìng", "时:shí", "朋友们的:péngyoumende", "关怀:guānhuái", "让我:ràngwǒ", "很快:hěnkuài", "好了:hǎole", "起来:qǐlái"),
+        wordChips = listOf("朋友们的:péngyoumende", "时:shí", "起来:qǐlái", "很快:hěnkuài", "让我:ràngwǒ", "好了:hǎole", "生病:Shēngbìng", "关怀:guānhuái"),
         correctAnswer = "生病,时,朋友们的,关怀,让我,很快,好了,起来",
         illustrationRes = 0,
         audioToSpeak = "生病时朋友们的关怀让我很快好了起来。"
@@ -278,7 +278,7 @@ val bab271Stage3Part2Exercises = listOf(
         targetTranslation = "Menyayangi keluarga dimulai dari sapaan hangat setiap hari.",
         targetHanzi = "关爱 家人 就从 每天 一句 温暖 问候 开始",
         targetPinyin = "Guān'ài jiārén jiùcóng měitiān yíjù wēnnuǎn wènhòu kāishǐ",
-        wordChips = listOf("关爱:Guān'ài", "家人:jiārén", "就从:jiùcóng", "每天:měitiān", "一句:yíjù", "温暖:wēnnuǎn", "问候:wènhòu", "开始:kāishǐ"),
+        wordChips = listOf("开始:kāishǐ", "问候:wènhòu", "温暖:wēnnuǎn", "家人:jiārén", "一句:yíjù", "每天:měitiān", "关爱:Guān'ài", "就从:jiùcóng"),
         correctAnswer = "关爱,家人,就从,每天,一句,温暖,问候,开始",
         audioToSpeak = "关爱家人就从每天一句温暖问候开始。"
     )

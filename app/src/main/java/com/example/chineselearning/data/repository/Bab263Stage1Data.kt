@@ -117,7 +117,7 @@ val bab263Stage1Part1Exercises = listOf(
         targetPinyin = "Zhōumò wǒ xǐhuan zàijiā pàobēichá tīng gǔdiǎn yīnyuè",
         targetTranslation = "Akhir pekan saya suka menyeduh teh dan mendengarkan musik klasik di rumah.",
         sentenceWithBlank = "Akhir pekan saya suka menyeduh teh dan mendengarkan musik klasik di rumah. (arti 古典 = ________)",
-        options = listOf("klasik", "istana", "warisan budaya", "bepergian wisata"),
+        options = listOf("bepergian wisata", "istana", "klasik", "warisan budaya"),
         correctAnswer = "klasik",
         audioToSpeak = "周末我喜欢在家泡杯茶听古典音乐。"
     ),
@@ -128,7 +128,7 @@ val bab263Stage1Part1Exercises = listOf(
         targetTranslation = "Akhir pekan saya suka menyeduh teh dan mendengarkan musik klasik di rumah.",
         targetHanzi = "周末 我 喜欢 在家 泡杯茶 听 古典 音乐",
         targetPinyin = "Zhōumò wǒ xǐhuan zàijiā pàobēichá tīng gǔdiǎn yīnyuè",
-        wordChips = listOf("周末:Zhōumò", "我:wǒ", "喜欢:xǐhuan", "在家:zàijiā", "泡杯茶:pàobēichá", "听:tīng", "古典:gǔdiǎn", "音乐:yīnyuè"),
+        wordChips = listOf("我:wǒ", "古典:gǔdiǎn", "音乐:yīnyuè", "喜欢:xǐhuan", "听:tīng", "在家:zàijiā", "周末:Zhōumò", "泡杯茶:pàobēichá"),
         correctAnswer = "周末,我,喜欢,在家,泡杯茶,听,古典,音乐",
         illustrationRes = 0,
         audioToSpeak = "周末我喜欢在家泡杯茶听古典音乐。"
@@ -140,7 +140,7 @@ val bab263Stage1Part1Exercises = listOf(
         targetTranslation = "Tembok Besar adalah warisan budaya dunia yang dijaga seluruh umat manusia.",
         targetHanzi = "长城是 全人类 共同 珍视 的 世界 文化 遗产",
         targetPinyin = "Chángchéngshì quánrénlèi gòngtóng zhēnshì de shìjiè wénhuà yíchǎn",
-        wordChips = listOf("长城是:Chángchéngshì", "全人类:quánrénlèi", "共同:gòngtóng", "珍视:zhēnshì", "的:de", "世界:shìjiè", "文化:wénhuà", "遗产:yíchǎn"),
+        wordChips = listOf("世界:shìjiè", "文化:wénhuà", "全人类:quánrénlèi", "的:de", "珍视:zhēnshì", "长城是:Chángchéngshì", "遗产:yíchǎn", "共同:gòngtóng"),
         correctAnswer = "长城是,全人类,共同,珍视,的,世界,文化,遗产",
         audioToSpeak = "长城是全人类共同珍视的世界文化遗产。"
     )
@@ -255,7 +255,7 @@ val bab263Stage1Part2Exercises = listOf(
         targetPinyin = "Qù Běijīng lǚyóu yídìngyào cānguān hóngwěide Gù gōng",
         targetTranslation = "Berwisata ke Beijing wajib mengunjungi Istana Terlarang yang megah.",
         sentenceWithBlank = "Berwisata ke Beijing wajib mengunjungi Istana Terlarang yang megah. (arti 宫 = ________)",
-        options = listOf("istana", "klasik", "warisan budaya", "bepergian wisata"),
+        options = listOf("klasik", "warisan budaya", "istana", "bepergian wisata"),
         correctAnswer = "istana",
         audioToSpeak = "去北京旅游一定要参观宏伟的故宫。"
     ),
@@ -266,7 +266,7 @@ val bab263Stage1Part2Exercises = listOf(
         targetTranslation = "Berwisata ke Beijing wajib mengunjungi Istana Terlarang yang megah.",
         targetHanzi = "去 北京 旅游 一定要 参观 宏伟的 故 宫",
         targetPinyin = "Qù Běijīng lǚyóu yídìngyào cānguān hóngwěide Gù gōng",
-        wordChips = listOf("去:Qù", "北京:Běijīng", "旅游:lǚyóu", "一定要:yídìngyào", "参观:cānguān", "宏伟的:hóngwěide", "故:Gù", "宫:gōng"),
+        wordChips = listOf("北京:Běijīng", "去:Qù", "一定要:yídìngyào", "故:Gù", "参观:cānguān", "宏伟的:hóngwěide", "旅游:lǚyóu", "宫:gōng"),
         correctAnswer = "去,北京,旅游,一定要,参观,宏伟的,故,宫",
         illustrationRes = 0,
         audioToSpeak = "去北京旅游一定要参观宏伟的故宫。"
@@ -278,7 +278,7 @@ val bab263Stage1Part2Exercises = listOf(
         targetTranslation = "Taman Suzhou penuh dengan pesona arsitektur klasik.",
         targetHanzi = "苏州 园林 充满了 浓厚的 古典 建筑 韵味",
         targetPinyin = "Sūzhōu yuánlín chōngmǎnle nónghòude gǔdiǎn jiànzhù yùnwèi",
-        wordChips = listOf("苏州:Sūzhōu", "园林:yuánlín", "充满了:chōngmǎnle", "浓厚的:nónghòude", "古典:gǔdiǎn", "建筑:jiànzhù", "韵味:yùnwèi"),
+        wordChips = listOf("苏州:Sūzhōu", "园林:yuánlín", "韵味:yùnwèi", "建筑:jiànzhù", "浓厚的:nónghòude", "古典:gǔdiǎn", "充满了:chōngmǎnle"),
         correctAnswer = "苏州,园林,充满了,浓厚的,古典,建筑,韵味",
         audioToSpeak = "苏州园林充满了浓厚的古典建筑韵味。"
     )

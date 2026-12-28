@@ -117,7 +117,7 @@ val bab248Stage4Part1Exercises = listOf(
         targetPinyin = "Shēngqí yíshì shàng dàjiā qíshēng gāochàng guógē",
         targetTranslation = "Pada upacara bendera, semua orang serentak menyanyikan lagu kebangsaan.",
         sentenceWithBlank = "Pada upacara bendera, semua orang serentak menyanyikan lagu kebangsaan. (arti 祖国 = ________)",
-        options = listOf("tanah air", "kebijakan", "resmi (pemerintah", "mekanisme"),
+        options = listOf("mekanisme", "kebijakan", "resmi (pemerintah", "tanah air"),
         correctAnswer = "tanah air",
         audioToSpeak = "升旗仪式上大家齐声高唱国歌。"
     ),
@@ -128,7 +128,7 @@ val bab248Stage4Part1Exercises = listOf(
         targetTranslation = "Pada upacara bendera, semua orang serentak menyanyikan lagu kebangsaan.",
         targetHanzi = "升旗 仪式 上 大家 齐声 高唱 国歌",
         targetPinyin = "Shēngqí yíshì shàng dàjiā qíshēng gāochàng guógē",
-        wordChips = listOf("升旗:Shēngqí", "仪式:yíshì", "上:shàng", "大家:dàjiā", "齐声:qíshēng", "高唱:gāochàng", "国歌:guógē"),
+        wordChips = listOf("升旗:Shēngqí", "国歌:guógē", "大家:dàjiā", "上:shàng", "仪式:yíshì", "齐声:qíshēng", "高唱:gāochàng"),
         correctAnswer = "升旗,仪式,上,大家,齐声,高唱,国歌",
         illustrationRes = 0,
         audioToSpeak = "升旗仪式上大家齐声高唱国歌。"
@@ -140,7 +140,7 @@ val bab248Stage4Part1Exercises = listOf(
         targetTranslation = "Ke mana pun melangkah, kita selalu mencintai tanah air sendiri.",
         targetHanzi = "无论 走到 哪里 我们都 热爱 自己 的 祖国",
         targetPinyin = "Wúlùn zǒudào nǎlǐ wǒmendōu rè'ài zìjǐ de zǔguó",
-        wordChips = listOf("无论:Wúlùn", "走到:zǒudào", "哪里:nǎlǐ", "我们都:wǒmendōu", "热爱:rè'ài", "自己:zìjǐ", "的:de", "祖国:zǔguó"),
+        wordChips = listOf("走到:zǒudào", "无论:Wúlùn", "自己:zìjǐ", "祖国:zǔguó", "我们都:wǒmendōu", "的:de", "哪里:nǎlǐ", "热爱:rè'ài"),
         correctAnswer = "无论,走到,哪里,我们都,热爱,自己,的,祖国",
         audioToSpeak = "无论走到哪里我们都热爱自己的祖国。"
     )
@@ -255,7 +255,7 @@ val bab248Stage4Part2Exercises = listOf(
         targetPinyin = "Shǔjià wǒmen zìjià yóulǎn le jǐgè měilìde zhōu",
         targetTranslation = "Liburan musim panas kami berwisata menyetir melewati beberapa negara bagian indah.",
         sentenceWithBlank = "Liburan musim panas kami berwisata menyetir melewati beberapa negara bagian indah. (arti 国歌 = ________)",
-        options = listOf("lagu kebangsaan", "kebijakan", "resmi (pemerintah", "mekanisme"),
+        options = listOf("resmi (pemerintah", "lagu kebangsaan", "mekanisme", "kebijakan"),
         correctAnswer = "lagu kebangsaan",
         audioToSpeak = "暑假我们自驾游览了几个美丽的州。"
     ),
@@ -266,7 +266,7 @@ val bab248Stage4Part2Exercises = listOf(
         targetTranslation = "Liburan musim panas kami berwisata menyetir melewati beberapa negara bagian indah.",
         targetHanzi = "暑假 我们 自驾 游览 了 几个 美丽的 州",
         targetPinyin = "Shǔjià wǒmen zìjià yóulǎn le jǐgè měilìde zhōu",
-        wordChips = listOf("暑假:Shǔjià", "我们:wǒmen", "自驾:zìjià", "游览:yóulǎn", "了:le", "几个:jǐgè", "美丽的:měilìde", "州:zhōu"),
+        wordChips = listOf("州:zhōu", "自驾:zìjià", "几个:jǐgè", "美丽的:měilìde", "我们:wǒmen", "了:le", "暑假:Shǔjià", "游览:yóulǎn"),
         correctAnswer = "暑假,我们,自驾,游览,了,几个,美丽的,州",
         illustrationRes = 0,
         audioToSpeak = "暑假我们自驾游览了几个美丽的州。"
@@ -278,7 +278,7 @@ val bab248Stage4Part2Exercises = listOf(
         targetTranslation = "Setiap kali mendengar lagu kebangsaan berkumandang, hati terasa bangga.",
         targetHanzi = "每次 听到 国歌 响起 心里 都 感到 自豪",
         targetPinyin = "Měicì tīngdào guógē xiǎngqǐ xīnlǐ dōu gǎndào zìháo",
-        wordChips = listOf("每次:Měicì", "听到:tīngdào", "国歌:guógē", "响起:xiǎngqǐ", "心里:xīnlǐ", "都:dōu", "感到:gǎndào", "自豪:zìháo"),
+        wordChips = listOf("响起:xiǎngqǐ", "每次:Měicì", "心里:xīnlǐ", "听到:tīngdào", "国歌:guógē", "自豪:zìháo", "都:dōu", "感到:gǎndào"),
         correctAnswer = "每次,听到,国歌,响起,心里,都,感到,自豪",
         audioToSpeak = "每次听到国歌响起心里都感到自豪。"
     )

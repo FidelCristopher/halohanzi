@@ -117,7 +117,7 @@ val bab257Stage6Part1Exercises = listOf(
         targetPinyin = "Zhècì miǎnfèi jiǎngzuò míng'é yǒuxiàn qǐng jǐnkuài bàomíng",
         targetTranslation = "Kuota seminar gratis ini terbatas, silakan segera mendaftar.",
         sentenceWithBlank = "Kuota seminar gratis ini terbatas, silakan segera mendaftar. (arti 名额 = ________)",
-        options = listOf("kuota", "puisi klasik", "puisi", "prosa"),
+        options = listOf("puisi klasik", "kuota", "prosa", "puisi"),
         correctAnswer = "kuota",
         audioToSpeak = "这次免费讲座名额有限请尽快报名。"
     ),
@@ -128,7 +128,7 @@ val bab257Stage6Part1Exercises = listOf(
         targetTranslation = "Kuota seminar gratis ini terbatas, silakan segera mendaftar.",
         targetHanzi = "这次 免费 讲座 名额 有限 请 尽快 报名",
         targetPinyin = "Zhècì miǎnfèi jiǎngzuò míng'é yǒuxiàn qǐng jǐnkuài bàomíng",
-        wordChips = listOf("这次:Zhècì", "免费:miǎnfèi", "讲座:jiǎngzuò", "名额:míng'é", "有限:yǒuxiàn", "请:qǐng", "尽快:jǐnkuài", "报名:bàomíng"),
+        wordChips = listOf("名额:míng'é", "报名:bàomíng", "请:qǐng", "有限:yǒuxiàn", "讲座:jiǎngzuò", "尽快:jǐnkuài", "这次:Zhècì", "免费:miǎnfèi"),
         correctAnswer = "这次,免费,讲座,名额,有限,请,尽快,报名",
         illustrationRes = 0,
         audioToSpeak = "这次免费讲座名额有限请尽快报名。"
@@ -140,7 +140,7 @@ val bab257Stage6Part1Exercises = listOf(
         targetTranslation = "Berangkatlah lebih awal agar tidak ketinggalan kereta karena macet.",
         targetHanzi = "出门 早一点 免得 路上 堵车 误 了 火车",
         targetPinyin = "Chūmén zǎoyìdiǎn miǎnde lùshàng dǔchē wù le huǒchē",
-        wordChips = listOf("出门:Chūmén", "早一点:zǎoyìdiǎn", "免得:miǎnde", "路上:lùshàng", "堵车:dǔchē", "误:wù", "了:le", "火车:huǒchē"),
+        wordChips = listOf("早一点:zǎoyìdiǎn", "免得:miǎnde", "误:wù", "堵车:dǔchē", "出门:Chūmén", "火车:huǒchē", "路上:lùshàng", "了:le"),
         correctAnswer = "出门,早一点,免得,路上,堵车,误,了,火车",
         audioToSpeak = "出门早一点免得路上堵车误了火车。"
     )
@@ -255,7 +255,7 @@ val bab257Stage6Part2Exercises = listOf(
         targetPinyin = "Zhèjiā xīnkāide tiánpǐndiàn zhōumò shēngyi huǒ bào",
         targetTranslation = "Toko kue yang baru buka ini sangat ramai membludak di akhir pekan.",
         sentenceWithBlank = "Toko kue yang baru buka ini sangat ramai membludak di akhir pekan. (arti 误 = ________)",
-        options = listOf("keliru", "puisi klasik", "puisi", "prosa"),
+        options = listOf("keliru", "puisi", "puisi klasik", "prosa"),
         correctAnswer = "keliru",
         audioToSpeak = "这家新开的甜品店周末生意火爆。"
     ),
@@ -266,7 +266,7 @@ val bab257Stage6Part2Exercises = listOf(
         targetTranslation = "Toko kue yang baru buka ini sangat ramai membludak di akhir pekan.",
         targetHanzi = "这家 新开的 甜品店 周末 生意 火 爆",
         targetPinyin = "Zhèjiā xīnkāide tiánpǐndiàn zhōumò shēngyi huǒ bào",
-        wordChips = listOf("这家:Zhèjiā", "新开的:xīnkāide", "甜品店:tiánpǐndiàn", "周末:zhōumò", "生意:shēngyi", "火:huǒ", "爆:bào"),
+        wordChips = listOf("火:huǒ", "爆:bào", "周末:zhōumò", "新开的:xīnkāide", "甜品店:tiánpǐndiàn", "这家:Zhèjiā", "生意:shēngyi"),
         correctAnswer = "这家,新开的,甜品店,周末,生意,火,爆",
         illustrationRes = 0,
         audioToSpeak = "这家新开的甜品店周末生意火爆。"
@@ -278,7 +278,7 @@ val bab257Stage6Part2Exercises = listOf(
         targetTranslation = "Maaf, saya keliru mengambil payungmu.",
         targetHanzi = "不好意思 我 误 把 你的 雨伞 拿走了",
         targetPinyin = "Bùhǎoyìsi wǒ wù bǎ nǐde yǔsǎn názǒule",
-        wordChips = listOf("不好意思:Bùhǎoyìsi", "我:wǒ", "误:wù", "把:bǎ", "你的:nǐde", "雨伞:yǔsǎn", "拿走了:názǒule"),
+        wordChips = listOf("不好意思:Bùhǎoyìsi", "误:wù", "把:bǎ", "你的:nǐde", "雨伞:yǔsǎn", "我:wǒ", "拿走了:názǒule"),
         correctAnswer = "不好意思,我,误,把,你的,雨伞,拿走了",
         audioToSpeak = "不好意思我误把你的雨伞拿走了。"
     )

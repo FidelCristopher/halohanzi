@@ -117,7 +117,7 @@ val bab236Stage2Part1Exercises = listOf(
         targetPinyin = "Zhèzuò xīn tǐyùchǎng de guīmó shífēn hóngdà",
         targetTranslation = "Skala stadion baru ini sangat megah.",
         sentenceWithBlank = "Skala stadion baru ini sangat megah. (arti 宏大 = ________)",
-        options = listOf("megah", "jumlah sesi", "suasana", "menikmati pemandangan"),
+        options = listOf("megah", "suasana", "jumlah sesi", "menikmati pemandangan"),
         correctAnswer = "megah",
         audioToSpeak = "这座新体育场的规模十分宏大。"
     ),
@@ -128,7 +128,7 @@ val bab236Stage2Part1Exercises = listOf(
         targetTranslation = "Skala stadion baru ini sangat megah.",
         targetHanzi = "这座 新 体育场 的 规模 十分 宏大",
         targetPinyin = "Zhèzuò xīn tǐyùchǎng de guīmó shífēn hóngdà",
-        wordChips = listOf("这座:Zhèzuò", "新:xīn", "体育场:tǐyùchǎng", "的:de", "规模:guīmó", "十分:shífēn", "宏大:hóngdà"),
+        wordChips = listOf("十分:shífēn", "宏大:hóngdà", "的:de", "新:xīn", "体育场:tǐyùchǎng", "规模:guīmó", "这座:Zhèzuò"),
         correctAnswer = "这座,新,体育场,的,规模,十分,宏大",
         illustrationRes = 0,
         audioToSpeak = "这座新体育场的规模十分宏大。"
@@ -140,7 +140,7 @@ val bab236Stage2Part1Exercises = listOf(
         targetTranslation = "Sebelum memanggang kue, krim harus dioleskan secara merata.",
         targetHanzi = "烤 蛋糕 前 要把 奶油 涂 均匀",
         targetPinyin = "Kǎo dàngāo qián yàobǎ nǎiyóu tú jūnyún",
-        wordChips = listOf("烤:Kǎo", "蛋糕:dàngāo", "前:qián", "要把:yàobǎ", "奶油:nǎiyóu", "涂:tú", "均匀:jūnyún"),
+        wordChips = listOf("均匀:jūnyún", "烤:Kǎo", "奶油:nǎiyóu", "涂:tú", "要把:yàobǎ", "前:qián", "蛋糕:dàngāo"),
         correctAnswer = "烤,蛋糕,前,要把,奶油,涂,均匀",
         audioToSpeak = "烤蛋糕前要把奶油涂均匀。"
     )
@@ -255,7 +255,7 @@ val bab236Stage2Part2Exercises = listOf(
         targetPinyin = "Zhège xīn chǎnpǐn de yánfā zhōuqī hěn duǎn",
         targetTranslation = "Siklus riset dan pengembangan produk baru ini sangat singkat.",
         sentenceWithBlank = "Siklus riset dan pengembangan produk baru ini sangat singkat. (arti 均匀 = ________)",
-        options = listOf("merata", "jumlah sesi", "suasana", "menikmati pemandangan"),
+        options = listOf("menikmati pemandangan", "merata", "jumlah sesi", "suasana"),
         correctAnswer = "merata",
         audioToSpeak = "这个新产品的研发周期很短。"
     ),
@@ -266,7 +266,7 @@ val bab236Stage2Part2Exercises = listOf(
         targetTranslation = "Siklus riset dan pengembangan produk baru ini sangat singkat.",
         targetHanzi = "这个 新 产品 的 研发 周期 很 短",
         targetPinyin = "Zhège xīn chǎnpǐn de yánfā zhōuqī hěn duǎn",
-        wordChips = listOf("这个:Zhège", "新:xīn", "产品:chǎnpǐn", "的:de", "研发:yánfā", "周期:zhōuqī", "很:hěn", "短:duǎn"),
+        wordChips = listOf("研发:yánfā", "短:duǎn", "这个:Zhège", "产品:chǎnpǐn", "的:de", "新:xīn", "周期:zhōuqī", "很:hěn"),
         correctAnswer = "这个,新,产品,的,研发,周期,很,短",
         illustrationRes = 0,
         audioToSpeak = "这个新产品的研发周期很短。"
@@ -278,7 +278,7 @@ val bab236Stage2Part2Exercises = listOf(
         targetTranslation = "Kecepatan bicaranya stabil merata sehingga nyaman didengar.",
         targetHanzi = "他 说话 语速 均匀 听起来 很 舒服",
         targetPinyin = "Tā shuōhuà yǔsù jūnyún tīngqǐlái hěn shūfu",
-        wordChips = listOf("他:Tā", "说话:shuōhuà", "语速:yǔsù", "均匀:jūnyún", "听起来:tīngqǐlái", "很:hěn", "舒服:shūfu"),
+        wordChips = listOf("语速:yǔsù", "听起来:tīngqǐlái", "说话:shuōhuà", "他:Tā", "均匀:jūnyún", "舒服:shūfu", "很:hěn"),
         correctAnswer = "他,说话,语速,均匀,听起来,很,舒服",
         audioToSpeak = "他说话语速均匀听起来很舒服。"
     )

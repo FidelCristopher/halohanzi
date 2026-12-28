@@ -117,7 +117,7 @@ val bab253Stage7Part1Exercises = listOf(
         targetPinyin = "Tiānqì zhuǎnliáng le jìde jíshí tiān yīfu",
         targetTranslation = "Cuaca mulai dingin, ingat segera menambah pakaian hangat.",
         sentenceWithBlank = "Cuaca mulai dingin, ingat segera menambah pakaian hangat. (arti 添 = ________)",
-        options = listOf("menambahkan", "lokal", "wilayah", "wilayah perairan laut"),
+        options = listOf("wilayah perairan laut", "menambahkan", "wilayah", "lokal"),
         correctAnswer = "menambahkan",
         audioToSpeak = "天气转凉了记得及时添衣服。"
     ),
@@ -128,7 +128,7 @@ val bab253Stage7Part1Exercises = listOf(
         targetTranslation = "Cuaca mulai dingin, ingat segera menambah pakaian hangat.",
         targetHanzi = "天气 转凉 了 记得 及时 添 衣服",
         targetPinyin = "Tiānqì zhuǎnliáng le jìde jíshí tiān yīfu",
-        wordChips = listOf("天气:Tiānqì", "转凉:zhuǎnliáng", "了:le", "记得:jìde", "及时:jíshí", "添:tiān", "衣服:yīfu"),
+        wordChips = listOf("转凉:zhuǎnliáng", "天气:Tiānqì", "记得:jìde", "了:le", "添:tiān", "衣服:yīfu", "及时:jíshí"),
         correctAnswer = "天气,转凉,了,记得,及时,添,衣服",
         illustrationRes = 0,
         audioToSpeak = "天气转凉了记得及时添衣服。"
@@ -140,7 +140,7 @@ val bab253Stage7Part1Exercises = listOf(
         targetTranslation = "Badan meteorologi mengeluarkan peringatan angin kencang untuk besok.",
         targetHanzi = "气象局 发布了 明天 有 大风 的 预警",
         targetPinyin = "Qìxiàngjú fābùle míngtiān yǒu dàfēng de yùjǐng",
-        wordChips = listOf("气象局:Qìxiàngjú", "发布了:fābùle", "明天:míngtiān", "有:yǒu", "大风:dàfēng", "的:de", "预警:yùjǐng"),
+        wordChips = listOf("有:yǒu", "预警:yùjǐng", "明天:míngtiān", "发布了:fābùle", "大风:dàfēng", "的:de", "气象局:Qìxiàngjú"),
         correctAnswer = "气象局,发布了,明天,有,大风,的,预警",
         audioToSpeak = "气象局发布了明天有大风的预警。"
     )
@@ -255,7 +255,7 @@ val bab253Stage7Part2Exercises = listOf(
         targetPinyin = "Qǐngbāng wǒgěi chábēi lǐ zài tiān diǎn rèshuǐ",
         targetTranslation = "Tolong bantu tambahkan sedikit air panas ke cangkir teh saya.",
         sentenceWithBlank = "Tolong bantu tambahkan sedikit air panas ke cangkir teh saya. (arti 添 = ________)",
-        options = listOf("menambahkan", "lokal", "wilayah", "wilayah perairan laut"),
+        options = listOf("menambahkan", "wilayah perairan laut", "lokal", "wilayah"),
         correctAnswer = "menambahkan",
         audioToSpeak = "请帮我给茶杯里再添点热水。"
     ),
@@ -266,7 +266,7 @@ val bab253Stage7Part2Exercises = listOf(
         targetTranslation = "Tolong bantu tambahkan sedikit air panas ke cangkir teh saya.",
         targetHanzi = "请帮 我给 茶杯 里 再 添 点 热水",
         targetPinyin = "Qǐngbāng wǒgěi chábēi lǐ zài tiān diǎn rèshuǐ",
-        wordChips = listOf("请帮:Qǐngbāng", "我给:wǒgěi", "茶杯:chábēi", "里:lǐ", "再:zài", "添:tiān", "点:diǎn", "热水:rèshuǐ"),
+        wordChips = listOf("我给:wǒgěi", "添:tiān", "点:diǎn", "请帮:Qǐngbāng", "热水:rèshuǐ", "里:lǐ", "茶杯:chábēi", "再:zài"),
         correctAnswer = "请帮,我给,茶杯,里,再,添,点,热水",
         illustrationRes = 0,
         audioToSpeak = "请帮我给茶杯里再添点热水。"
@@ -278,7 +278,7 @@ val bab253Stage7Part2Exercises = listOf(
         targetTranslation = "Di rumah bertambah seekor kucing oranye lucu sehingga jauh lebih ramai.",
         targetHanzi = "家里 添了 一只 可爱的 小橘猫 热闹 多了",
         targetPinyin = "Jiālǐ tiānle yìzhī kě'àide xiǎojúmāo rènao duōle",
-        wordChips = listOf("家里:Jiālǐ", "添了:tiānle", "一只:yìzhī", "可爱的:kě'àide", "小橘猫:xiǎojúmāo", "热闹:rènao", "多了:duōle"),
+        wordChips = listOf("热闹:rènao", "家里:Jiālǐ", "可爱的:kě'àide", "添了:tiānle", "一只:yìzhī", "多了:duōle", "小橘猫:xiǎojúmāo"),
         correctAnswer = "家里,添了,一只,可爱的,小橘猫,热闹,多了",
         audioToSpeak = "家里添了一只可爱的小橘猫热闹多了。"
     )

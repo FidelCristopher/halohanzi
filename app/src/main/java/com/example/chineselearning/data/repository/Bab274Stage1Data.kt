@@ -117,7 +117,7 @@ val bab274Stage1Part1Exercises = listOf(
         targetPinyin = "Tuánduì pèihé duì bǐsài huòshèng zhìguānzhòngyào",
         targetTranslation = "Kekompakan tim sangat krusial bagi kemenangan pertandingan.",
         sentenceWithBlank = "Kekompakan tim sangat krusial bagi kemenangan pertandingan. (arti 至关重要 = ________)",
-        options = listOf("sangat krusial", "sebagaimana diketahui umum", "segala aspek", "sangat terkejut"),
+        options = listOf("segala aspek", "sangat krusial", "sangat terkejut", "sebagaimana diketahui umum"),
         correctAnswer = "sangat krusial",
         audioToSpeak = "团队配合对比赛获胜至关重要。"
     ),
@@ -128,7 +128,7 @@ val bab274Stage1Part1Exercises = listOf(
         targetTranslation = "Kekompakan tim sangat krusial bagi kemenangan pertandingan.",
         targetHanzi = "团队 配合 对 比赛 获胜 至关重要",
         targetPinyin = "Tuánduì pèihé duì bǐsài huòshèng zhìguānzhòngyào",
-        wordChips = listOf("团队:Tuánduì", "配合:pèihé", "对:duì", "比赛:bǐsài", "获胜:huòshèng", "至关重要:zhìguānzhòngyào"),
+        wordChips = listOf("比赛:bǐsài", "对:duì", "获胜:huòshèng", "配合:pèihé", "团队:Tuánduì", "至关重要:zhìguānzhòngyào"),
         correctAnswer = "团队,配合,对,比赛,获胜,至关重要",
         illustrationRes = 0,
         audioToSpeak = "团队配合对比赛获胜至关重要。"
@@ -140,7 +140,7 @@ val bab274Stage1Part1Exercises = listOf(
         targetTranslation = "Sebagaimana diketahui umum, rutin olahraga banyak manfaatnya bagi tubuh.",
         targetHanzi = "众所周知 坚持 运动 对 身体 益处 多多",
         targetPinyin = "Zhòngsuǒzhōuzhī jiānchí yùndòng duì shēntǐ yìchù duōduō",
-        wordChips = listOf("众所周知:Zhòngsuǒzhōuzhī", "坚持:jiānchí", "运动:yùndòng", "对:duì", "身体:shēntǐ", "益处:yìchù", "多多:duōduō"),
+        wordChips = listOf("多多:duōduō", "对:duì", "身体:shēntǐ", "运动:yùndòng", "坚持:jiānchí", "益处:yìchù", "众所周知:Zhòngsuǒzhōuzhī"),
         correctAnswer = "众所周知,坚持,运动,对,身体,益处,多多",
         audioToSpeak = "众所周知坚持运动对身体益处多多。"
     )
@@ -255,7 +255,7 @@ val bab274Stage1Part2Exercises = listOf(
         targetPinyin = "Zhìnéngshǒujī yǐjīng shēnrù wǒmen shēnghuó de fāngfāngmiànmiàn",
         targetTranslation = "Ponsel pintar sudah merasuk ke segala aspek kehidupan kita.",
         sentenceWithBlank = "Ponsel pintar sudah merasuk ke segala aspek kehidupan kita. (arti 众所周知 = ________)",
-        options = listOf("sebagaimana diketahui umum", "sangat krusial", "segala aspek", "sangat terkejut"),
+        options = listOf("sangat krusial", "segala aspek", "sebagaimana diketahui umum", "sangat terkejut"),
         correctAnswer = "sebagaimana diketahui umum",
         audioToSpeak = "智能手机已经深入我们生活的方方面面。"
     ),
@@ -266,7 +266,7 @@ val bab274Stage1Part2Exercises = listOf(
         targetTranslation = "Ponsel pintar sudah merasuk ke segala aspek kehidupan kita.",
         targetHanzi = "智能手机 已经 深入 我们 生活 的 方方面面",
         targetPinyin = "Zhìnéngshǒujī yǐjīng shēnrù wǒmen shēnghuó de fāngfāngmiànmiàn",
-        wordChips = listOf("智能手机:Zhìnéngshǒujī", "已经:yǐjīng", "深入:shēnrù", "我们:wǒmen", "生活:shēnghuó", "的:de", "方方面面:fāngfāngmiànmiàn"),
+        wordChips = listOf("我们:wǒmen", "的:de", "智能手机:Zhìnéngshǒujī", "深入:shēnrù", "生活:shēnghuó", "方方面面:fāngfāngmiànmiàn", "已经:yǐjīng"),
         correctAnswer = "智能手机,已经,深入,我们,生活,的,方方面面",
         illustrationRes = 0,
         audioToSpeak = "智能手机已经深入我们生活的方方面面。"
@@ -278,7 +278,7 @@ val bab274Stage1Part2Exercises = listOf(
         targetTranslation = "Kesan pertama yang baik sangat krusial dalam wawancara.",
         targetHanzi = "良好的 第一印象 在 面试 中 至关重要",
         targetPinyin = "Liánghǎode dìyīyìnxiàng zài miànshì zhōng zhìguānzhòngyào",
-        wordChips = listOf("良好的:Liánghǎode", "第一印象:dìyīyìnxiàng", "在:zài", "面试:miànshì", "中:zhōng", "至关重要:zhìguānzhòngyào"),
+        wordChips = listOf("在:zài", "至关重要:zhìguānzhòngyào", "中:zhōng", "第一印象:dìyīyìnxiàng", "面试:miànshì", "良好的:Liánghǎode"),
         correctAnswer = "良好的,第一印象,在,面试,中,至关重要",
         audioToSpeak = "良好的第一印象在面试中至关重要。"
     )

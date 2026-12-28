@@ -117,7 +117,7 @@ val bab261Stage5Part1Exercises = listOf(
         targetPinyin = "Yīnwèi xiàdàyǔ hùwài yīnyuèjié juédìng yánqī jǔxíng",
         targetTranslation = "Karena hujan deras, festival musik luar ruangan diputuskan ditunda.",
         sentenceWithBlank = "Karena hujan deras, festival musik luar ruangan diputuskan ditunda. (arti 延期 = ________)",
-        options = listOf("ditunda", "konsep", "alur pemikiran", "membayangkan"),
+        options = listOf("membayangkan", "ditunda", "alur pemikiran", "konsep"),
         correctAnswer = "ditunda",
         audioToSpeak = "因为下大雨户外音乐节决定延期举行。"
     ),
@@ -128,7 +128,7 @@ val bab261Stage5Part1Exercises = listOf(
         targetTranslation = "Karena hujan deras, festival musik luar ruangan diputuskan ditunda.",
         targetHanzi = "因为 下大雨 户外 音乐节 决定 延期 举行",
         targetPinyin = "Yīnwèi xiàdàyǔ hùwài yīnyuèjié juédìng yánqī jǔxíng",
-        wordChips = listOf("因为:Yīnwèi", "下大雨:xiàdàyǔ", "户外:hùwài", "音乐节:yīnyuèjié", "决定:juédìng", "延期:yánqī", "举行:jǔxíng"),
+        wordChips = listOf("因为:Yīnwèi", "延期:yánqī", "音乐节:yīnyuèjié", "决定:juédìng", "举行:jǔxíng", "下大雨:xiàdàyǔ", "户外:hùwài"),
         correctAnswer = "因为,下大雨,户外,音乐节,决定,延期,举行",
         illustrationRes = 0,
         audioToSpeak = "因为下大雨户外音乐节决定延期举行。"
@@ -140,7 +140,7 @@ val bab261Stage5Part1Exercises = listOf(
         targetTranslation = "Malam ini giliran saya bertugas jaga di UGD rumah sakit.",
         targetHanzi = "今晚 轮到 我 在 医院 急诊科 值班",
         targetPinyin = "Jīnwǎn lúndào wǒ zài yīyuàn jízhěnkē zhíbān",
-        wordChips = listOf("今晚:Jīnwǎn", "轮到:lúndào", "我:wǒ", "在:zài", "医院:yīyuàn", "急诊科:jízhěnkē", "值班:zhíbān"),
+        wordChips = listOf("值班:zhíbān", "在:zài", "医院:yīyuàn", "急诊科:jízhěnkē", "今晚:Jīnwǎn", "轮到:lúndào", "我:wǒ"),
         correctAnswer = "今晚,轮到,我,在,医院,急诊科,值班",
         audioToSpeak = "今晚轮到我在医院急诊科值班。"
     )
@@ -255,7 +255,7 @@ val bab261Stage5Part2Exercises = listOf(
         targetPinyin = "Zhèjiā jiǔdiàn de fúwù fēicháng zhōudào ràngrén bīnzhìrúguī",
         targetTranslation = "Layanan hotel ini sangat penuh perhatian membuat tamu merasa nyaman.",
         sentenceWithBlank = "Layanan hotel ini sangat penuh perhatian membuat tamu merasa nyaman. (arti 值班 = ________)",
-        options = listOf("bertugas piket", "konsep", "alur pemikiran", "membayangkan"),
+        options = listOf("bertugas piket", "alur pemikiran", "konsep", "membayangkan"),
         correctAnswer = "bertugas piket",
         audioToSpeak = "这家酒店的服务非常周到让人宾至如归。"
     ),
@@ -266,7 +266,7 @@ val bab261Stage5Part2Exercises = listOf(
         targetTranslation = "Layanan hotel ini sangat penuh perhatian membuat tamu merasa nyaman.",
         targetHanzi = "这家 酒店 的 服务 非常 周到 让人 宾至如归",
         targetPinyin = "Zhèjiā jiǔdiàn de fúwù fēicháng zhōudào ràngrén bīnzhìrúguī",
-        wordChips = listOf("这家:Zhèjiā", "酒店:jiǔdiàn", "的:de", "服务:fúwù", "非常:fēicháng", "周到:zhōudào", "让人:ràngrén", "宾至如归:bīnzhìrúguī"),
+        wordChips = listOf("服务:fúwù", "的:de", "周到:zhōudào", "酒店:jiǔdiàn", "让人:ràngrén", "这家:Zhèjiā", "宾至如归:bīnzhìrúguī", "非常:fēicháng"),
         correctAnswer = "这家,酒店,的,服务,非常,周到,让人,宾至如归",
         illustrationRes = 0,
         audioToSpeak = "这家酒店的服务非常周到让人宾至如归。"
@@ -278,7 +278,7 @@ val bab261Stage5Part2Exercises = listOf(
         targetTranslation = "Kamu selalu memikirkan segala hal dengan sangat teliti dan matang.",
         targetHanzi = "你 考虑 问题 总是 这么 细致 周到",
         targetPinyin = "Nǐ kǎolǜ wèntí zǒngshì zhème xìzhì zhōudào",
-        wordChips = listOf("你:Nǐ", "考虑:kǎolǜ", "问题:wèntí", "总是:zǒngshì", "这么:zhème", "细致:xìzhì", "周到:zhōudào"),
+        wordChips = listOf("考虑:kǎolǜ", "细致:xìzhì", "这么:zhème", "你:Nǐ", "总是:zǒngshì", "问题:wèntí", "周到:zhōudào"),
         correctAnswer = "你,考虑,问题,总是,这么,细致,周到",
         audioToSpeak = "你考虑问题总是这么细致周到。"
     )

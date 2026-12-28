@@ -117,7 +117,7 @@ val bab260Stage2Part1Exercises = listOf(
         targetPinyin = "Tángcháoshì Zhōngguó lìshǐ shàng wénhuà fánróng de cháodài",
         targetTranslation = "Dinasti Tang adalah dinasti dengan budaya yang sangat makmur dalam sejarah Tiongkok.",
         sentenceWithBlank = "Dinasti Tang adalah dinasti dengan budaya yang sangat makmur dalam sejarah Tiongkok. (arti 朝代 = ________)",
-        options = listOf("dinasti", "peradaban", "benda cagar budaya", "situs bersejarah"),
+        options = listOf("peradaban", "benda cagar budaya", "dinasti", "situs bersejarah"),
         correctAnswer = "dinasti",
         audioToSpeak = "唐朝是中国历史上文化繁荣的朝代。"
     ),
@@ -128,7 +128,7 @@ val bab260Stage2Part1Exercises = listOf(
         targetTranslation = "Dinasti Tang adalah dinasti dengan budaya yang sangat makmur dalam sejarah Tiongkok.",
         targetHanzi = "唐朝是 中国 历史 上 文化 繁荣 的 朝代",
         targetPinyin = "Tángcháoshì Zhōngguó lìshǐ shàng wénhuà fánróng de cháodài",
-        wordChips = listOf("唐朝是:Tángcháoshì", "中国:Zhōngguó", "历史:lìshǐ", "上:shàng", "文化:wénhuà", "繁荣:fánróng", "的:de", "朝代:cháodài"),
+        wordChips = listOf("中国:Zhōngguó", "繁荣:fánróng", "朝代:cháodài", "历史:lìshǐ", "的:de", "文化:wénhuà", "上:shàng", "唐朝是:Tángcháoshì"),
         correctAnswer = "唐朝是,中国,历史,上,文化,繁荣,的,朝代",
         illustrationRes = 0,
         audioToSpeak = "唐朝是中国历史上文化繁荣的朝代。"
@@ -140,7 +140,7 @@ val bab260Stage2Part1Exercises = listOf(
         targetTranslation = "Orang zaman kuno mewariskan banyak kisah peribahasa penuh kebijaksanaan.",
         targetHanzi = "古人 留下了 许多 充满 智慧 的 成语 故事",
         targetPinyin = "Gǔrén liúxiàle xǔduō chōngmǎn zhìhuì de chéngyǔ gùshi",
-        wordChips = listOf("古人:Gǔrén", "留下了:liúxiàle", "许多:xǔduō", "充满:chōngmǎn", "智慧:zhìhuì", "的:de", "成语:chéngyǔ", "故事:gùshi"),
+        wordChips = listOf("留下了:liúxiàle", "故事:gùshi", "成语:chéngyǔ", "充满:chōngmǎn", "古人:Gǔrén", "的:de", "智慧:zhìhuì", "许多:xǔduō"),
         correctAnswer = "古人,留下了,许多,充满,智慧,的,成语,故事",
         audioToSpeak = "古人留下了许多充满智慧的成语故事。"
     )
@@ -255,7 +255,7 @@ val bab260Stage2Part2Exercises = listOf(
         targetPinyin = "Kǎogǔ duìyuán zài shāngǔ lǐ fāxiànle yízuò gǔmù",
         targetTranslation = "Tim arkeologi menemukan sebuah makam kuno di lembah.",
         sentenceWithBlank = "Tim arkeologi menemukan sebuah makam kuno di lembah. (arti 古人 = ________)",
-        options = listOf("orang zaman kuno", "peradaban", "benda cagar budaya", "situs bersejarah"),
+        options = listOf("peradaban", "situs bersejarah", "benda cagar budaya", "orang zaman kuno"),
         correctAnswer = "orang zaman kuno",
         audioToSpeak = "考古队员在山谷里发现了一座古墓。"
     ),
@@ -266,7 +266,7 @@ val bab260Stage2Part2Exercises = listOf(
         targetTranslation = "Tim arkeologi menemukan sebuah makam kuno di lembah.",
         targetHanzi = "考古 队员 在 山谷 里 发现了 一座 古墓",
         targetPinyin = "Kǎogǔ duìyuán zài shāngǔ lǐ fāxiànle yízuò gǔmù",
-        wordChips = listOf("考古:Kǎogǔ", "队员:duìyuán", "在:zài", "山谷:shāngǔ", "里:lǐ", "发现了:fāxiànle", "一座:yízuò", "古墓:gǔmù"),
+        wordChips = listOf("考古:Kǎogǔ", "里:lǐ", "在:zài", "一座:yízuò", "发现了:fāxiànle", "队员:duìyuán", "山谷:shāngǔ", "古墓:gǔmù"),
         correctAnswer = "考古,队员,在,山谷,里,发现了,一座,古墓",
         illustrationRes = 0,
         audioToSpeak = "考古队员在山谷里发现了一座古墓。"
@@ -278,7 +278,7 @@ val bab260Stage2Part2Exercises = listOf(
         targetTranslation = "Dia sangat hafal sejarah setiap dinasti di Tiongkok.",
         targetHanzi = "他对 中国 各个 朝代 的 历史 了如指掌",
         targetPinyin = "Tāduì Zhōngguó gègè cháodài de lìshǐ liǎorúzhǐzhǎng",
-        wordChips = listOf("他对:Tāduì", "中国:Zhōngguó", "各个:gègè", "朝代:cháodài", "的:de", "历史:lìshǐ", "了如指掌:liǎorúzhǐzhǎng"),
+        wordChips = listOf("他对:Tāduì", "朝代:cháodài", "各个:gègè", "的:de", "中国:Zhōngguó", "历史:lìshǐ", "了如指掌:liǎorúzhǐzhǎng"),
         correctAnswer = "他对,中国,各个,朝代,的,历史,了如指掌",
         audioToSpeak = "他对中国各个朝代的历史了如指掌。"
     )

@@ -117,7 +117,7 @@ val bab258Stage7Part1Exercises = listOf(
         targetPinyin = "Wǒ měitiān zǎoshang qīdiǎn qǐchuáng xǐshù chī zǎofàn",
         targetTranslation = "Saya setiap pagi pukul tujuh bangun, cuci muka gosok gigi, lalu sarapan.",
         sentenceWithBlank = "Saya setiap pagi pukul tujuh bangun, cuci muka gosok gigi, lalu sarapan. (arti 洗漱 = ________)",
-        options = listOf("cuci muka dan gosok gigi", "seni lukis", "komik", "kaligrafi dan lukisan"),
+        options = listOf("seni lukis", "kaligrafi dan lukisan", "cuci muka dan gosok gigi", "komik"),
         correctAnswer = "cuci muka dan gosok gigi",
         audioToSpeak = "我每天早上七点起床洗漱吃早饭。"
     ),
@@ -128,7 +128,7 @@ val bab258Stage7Part1Exercises = listOf(
         targetTranslation = "Saya setiap pagi pukul tujuh bangun, cuci muka gosok gigi, lalu sarapan.",
         targetHanzi = "我 每天 早上 七点 起床 洗漱 吃 早饭",
         targetPinyin = "Wǒ měitiān zǎoshang qīdiǎn qǐchuáng xǐshù chī zǎofàn",
-        wordChips = listOf("我:Wǒ", "每天:měitiān", "早上:zǎoshang", "七点:qīdiǎn", "起床:qǐchuáng", "洗漱:xǐshù", "吃:chī", "早饭:zǎofàn"),
+        wordChips = listOf("早上:zǎoshang", "每天:měitiān", "起床:qǐchuáng", "洗漱:xǐshù", "我:Wǒ", "早饭:zǎofàn", "吃:chī", "七点:qīdiǎn"),
         correctAnswer = "我,每天,早上,七点,起床,洗漱,吃,早饭",
         illustrationRes = 0,
         audioToSpeak = "我每天早上七点起床洗漱吃早饭。"
@@ -140,7 +140,7 @@ val bab258Stage7Part1Exercises = listOf(
         targetTranslation = "Rutin olahraga aerobik dapat membakar lemak berlebih secara efektif.",
         targetHanzi = "坚持 有氧 运动 可以 有效 燃烧 多余 脂肪",
         targetPinyin = "Jiānchí yǒuyǎng yùndòng kěyǐ yǒuxiào ránshāo duōyú zhīfáng",
-        wordChips = listOf("坚持:Jiānchí", "有氧:yǒuyǎng", "运动:yùndòng", "可以:kěyǐ", "有效:yǒuxiào", "燃烧:ránshāo", "多余:duōyú", "脂肪:zhīfáng"),
+        wordChips = listOf("燃烧:ránshāo", "运动:yùndòng", "可以:kěyǐ", "坚持:Jiānchí", "有氧:yǒuyǎng", "多余:duōyú", "有效:yǒuxiào", "脂肪:zhīfáng"),
         correctAnswer = "坚持,有氧,运动,可以,有效,燃烧,多余,脂肪",
         audioToSpeak = "坚持有氧运动可以有效燃烧多余脂肪。"
     )
@@ -255,7 +255,7 @@ val bab258Stage7Part2Exercises = listOf(
         targetPinyin = "Chūchāiqián jìde dàishàng yáshuā máojīn děng xǐshù yòngpǐn",
         targetTranslation = "Sebelum dinas, ingat bawa perlengkapan mandi seperti sikat gigi dan handuk.",
         sentenceWithBlank = "Sebelum dinas, ingat bawa perlengkapan mandi seperti sikat gigi dan handuk. (arti 洗漱 = ________)",
-        options = listOf("cuci muka dan gosok gigi", "seni lukis", "komik", "kaligrafi dan lukisan"),
+        options = listOf("seni lukis", "komik", "cuci muka dan gosok gigi", "kaligrafi dan lukisan"),
         correctAnswer = "cuci muka dan gosok gigi",
         audioToSpeak = "出差前记得带上牙刷毛巾等洗漱用品。"
     ),
@@ -266,7 +266,7 @@ val bab258Stage7Part2Exercises = listOf(
         targetTranslation = "Sebelum dinas, ingat bawa perlengkapan mandi seperti sikat gigi dan handuk.",
         targetHanzi = "出差前 记得 带上 牙刷 毛巾 等 洗漱 用品",
         targetPinyin = "Chūchāiqián jìde dàishàng yáshuā máojīn děng xǐshù yòngpǐn",
-        wordChips = listOf("出差前:Chūchāiqián", "记得:jìde", "带上:dàishàng", "牙刷:yáshuā", "毛巾:máojīn", "等:děng", "洗漱:xǐshù", "用品:yòngpǐn"),
+        wordChips = listOf("毛巾:máojīn", "出差前:Chūchāiqián", "洗漱:xǐshù", "牙刷:yáshuā", "用品:yòngpǐn", "等:děng", "带上:dàishàng", "记得:jìde"),
         correctAnswer = "出差前,记得,带上,牙刷,毛巾,等,洗漱,用品",
         illustrationRes = 0,
         audioToSpeak = "出差前记得带上牙刷毛巾等洗漱用品。"
@@ -278,7 +278,7 @@ val bab258Stage7Part2Exercises = listOf(
         targetTranslation = "Susu botol ini berlabel rendah lemak, sangat cocok saat diet.",
         targetHanzi = "这瓶 牛奶 标注 着低 脂肪 很 适合 减脂期",
         targetPinyin = "Zhèpíng niúnǎi biāozhù zhedī zhīfáng hěn shìhé jiǎnzhīqī",
-        wordChips = listOf("这瓶:Zhèpíng", "牛奶:niúnǎi", "标注:biāozhù", "着低:zhedī", "脂肪:zhīfáng", "很:hěn", "适合:shìhé", "减脂期:jiǎnzhīqī"),
+        wordChips = listOf("脂肪:zhīfáng", "减脂期:jiǎnzhīqī", "牛奶:niúnǎi", "标注:biāozhù", "很:hěn", "着低:zhedī", "这瓶:Zhèpíng", "适合:shìhé"),
         correctAnswer = "这瓶,牛奶,标注,着低,脂肪,很,适合,减脂期",
         audioToSpeak = "这瓶牛奶标注着低脂肪很适合减脂期。"
     )

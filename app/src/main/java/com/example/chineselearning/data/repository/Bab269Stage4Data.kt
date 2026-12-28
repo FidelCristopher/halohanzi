@@ -117,7 +117,7 @@ val bab269Stage4Part1Exercises = listOf(
         targetPinyin = "Xīnnéngyuánqìchē shì jīnnián chēzhǎn de guānzhù rèdiǎn",
         targetTranslation = "Mobil energi baru menjadi topik hangat di pameran otomotif tahun ini.",
         sentenceWithBlank = "Mobil energi baru menjadi topik hangat di pameran otomotif tahun ini. (arti 热点 = ________)",
-        options = listOf("topik hangat", "masa kini", "sepanjang tahun", "berlanjut"),
+        options = listOf("masa kini", "sepanjang tahun", "topik hangat", "berlanjut"),
         correctAnswer = "topik hangat",
         audioToSpeak = "新能源汽车是今年车展的关注热点。"
     ),
@@ -128,7 +128,7 @@ val bab269Stage4Part1Exercises = listOf(
         targetTranslation = "Mobil energi baru menjadi topik hangat di pameran otomotif tahun ini.",
         targetHanzi = "新能源汽车 是 今年 车展 的 关注 热点",
         targetPinyin = "Xīnnéngyuánqìchē shì jīnnián chēzhǎn de guānzhù rèdiǎn",
-        wordChips = listOf("新能源汽车:Xīnnéngyuánqìchē", "是:shì", "今年:jīnnián", "车展:chēzhǎn", "的:de", "关注:guānzhù", "热点:rèdiǎn"),
+        wordChips = listOf("车展:chēzhǎn", "热点:rèdiǎn", "的:de", "新能源汽车:Xīnnéngyuánqìchē", "关注:guānzhù", "今年:jīnnián", "是:shì"),
         correctAnswer = "新能源汽车,是,今年,车展,的,关注,热点",
         illustrationRes = 0,
         audioToSpeak = "新能源汽车是今年车展的关注热点。"
@@ -140,7 +140,7 @@ val bab269Stage4Part1Exercises = listOf(
         targetTranslation = "Guru menjelaskan secara khusus bagian tata bahasa yang sulit di teks ini.",
         targetHanzi = "老师 重点 讲解了 这篇 课文 的 语法 难点",
         targetPinyin = "Lǎoshī zhòngdiǎn jiǎngjiěle zhèpiān kèwén de yǔfǎ nándiǎn",
-        wordChips = listOf("老师:Lǎoshī", "重点:zhòngdiǎn", "讲解了:jiǎngjiěle", "这篇:zhèpiān", "课文:kèwén", "的:de", "语法:yǔfǎ", "难点:nándiǎn"),
+        wordChips = listOf("老师:Lǎoshī", "课文:kèwén", "难点:nándiǎn", "这篇:zhèpiān", "重点:zhòngdiǎn", "的:de", "语法:yǔfǎ", "讲解了:jiǎngjiěle"),
         correctAnswer = "老师,重点,讲解了,这篇,课文,的,语法,难点",
         audioToSpeak = "老师重点讲解了这篇课文的语法难点。"
     )
@@ -255,7 +255,7 @@ val bab269Stage4Part2Exercises = listOf(
         targetPinyin = "Liǎojiě zìjǐ de ruòdiǎn cáinéng yǒuzhēnduìxìngde tíshēng",
         targetTranslation = "Mengenali kelemahan diri sendiri membuat kita bisa berkembang terarah.",
         sentenceWithBlank = "Mengenali kelemahan diri sendiri membuat kita bisa berkembang terarah. (arti 难点 = ________)",
-        options = listOf("bagian tersulit", "masa kini", "sepanjang tahun", "berlanjut"),
+        options = listOf("masa kini", "berlanjut", "sepanjang tahun", "bagian tersulit"),
         correctAnswer = "bagian tersulit",
         audioToSpeak = "了解自己的弱点才能有针对性地提升。"
     ),
@@ -266,7 +266,7 @@ val bab269Stage4Part2Exercises = listOf(
         targetTranslation = "Mengenali kelemahan diri sendiri membuat kita bisa berkembang terarah.",
         targetHanzi = "了解 自己 的 弱点 才能 有针对性地 提升",
         targetPinyin = "Liǎojiě zìjǐ de ruòdiǎn cáinéng yǒuzhēnduìxìngde tíshēng",
-        wordChips = listOf("了解:Liǎojiě", "自己:zìjǐ", "的:de", "弱点:ruòdiǎn", "才能:cáinéng", "有针对性地:yǒuzhēnduìxìngde", "提升:tíshēng"),
+        wordChips = listOf("自己:zìjǐ", "有针对性地:yǒuzhēnduìxìngde", "才能:cáinéng", "弱点:ruòdiǎn", "提升:tíshēng", "的:de", "了解:Liǎojiě"),
         correctAnswer = "了解,自己,的,弱点,才能,有针对性地,提升",
         illustrationRes = 0,
         audioToSpeak = "了解自己的弱点才能有针对性地提升。"
@@ -278,7 +278,7 @@ val bab269Stage4Part2Exercises = listOf(
         targetTranslation = "Nyalakan hotspot ponselmu sebentar untuk bantu saya terhubung internet.",
         targetHanzi = "手机 开个 个人 热点 帮我 连一下 网 吧",
         targetPinyin = "Shǒujī kāigè gèrén rèdiǎn bāngwǒ liányíxià wǎng ba",
-        wordChips = listOf("手机:Shǒujī", "开个:kāigè", "个人:gèrén", "热点:rèdiǎn", "帮我:bāngwǒ", "连一下:liányíxià", "网:wǎng", "吧:ba"),
+        wordChips = listOf("网:wǎng", "连一下:liányíxià", "个人:gèrén", "帮我:bāngwǒ", "热点:rèdiǎn", "手机:Shǒujī", "吧:ba", "开个:kāigè"),
         correctAnswer = "手机,开个,个人,热点,帮我,连一下,网,吧",
         audioToSpeak = "手机开个个人热点帮我连一下网吧。"
     )

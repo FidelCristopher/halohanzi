@@ -117,7 +117,7 @@ val bab240Stage6Part1Exercises = listOf(
         targetPinyin = "Zhōngguó chuántǒng jiànzhù fēicháng jiǎngjiu zuǒyòu duìchèn",
         targetTranslation = "Arsitektur tradisional Tiongkok sangat mengutamakan simetri kiri-kanan.",
         sentenceWithBlank = "Arsitektur tradisional Tiongkok sangat mengutamakan simetri kiri-kanan. (arti 对称 = ________)",
-        options = listOf("simetris", "laris manis", "mempromosikan", "produk olahan"),
+        options = listOf("produk olahan", "laris manis", "mempromosikan", "simetris"),
         correctAnswer = "simetris",
         audioToSpeak = "中国传统建筑非常讲究左右对称。"
     ),
@@ -128,7 +128,7 @@ val bab240Stage6Part1Exercises = listOf(
         targetTranslation = "Arsitektur tradisional Tiongkok sangat mengutamakan simetri kiri-kanan.",
         targetHanzi = "中国 传统 建筑 非常 讲究 左右 对称",
         targetPinyin = "Zhōngguó chuántǒng jiànzhù fēicháng jiǎngjiu zuǒyòu duìchèn",
-        wordChips = listOf("中国:Zhōngguó", "传统:chuántǒng", "建筑:jiànzhù", "非常:fēicháng", "讲究:jiǎngjiu", "左右:zuǒyòu", "对称:duìchèn"),
+        wordChips = listOf("对称:duìchèn", "传统:chuántǒng", "左右:zuǒyòu", "讲究:jiǎngjiu", "建筑:jiànzhù", "中国:Zhōngguó", "非常:fēicháng"),
         correctAnswer = "中国,传统,建筑,非常,讲究,左右,对称",
         illustrationRes = 0,
         audioToSpeak = "中国传统建筑非常讲究左右对称。"
@@ -140,7 +140,7 @@ val bab240Stage6Part1Exercises = listOf(
         targetTranslation = "Di musim semi taman dipenuhi bunga persik berwarna merah muda.",
         targetHanzi = "春天 公园 里 开满了 粉 红色 的 桃花",
         targetPinyin = "Chūntiān gōngyuán lǐ kāimǎnle fěn hóngsè de táohuā",
-        wordChips = listOf("春天:Chūntiān", "公园:gōngyuán", "里:lǐ", "开满了:kāimǎnle", "粉:fěn", "红色:hóngsè", "的:de", "桃花:táohuā"),
+        wordChips = listOf("粉:fěn", "开满了:kāimǎnle", "里:lǐ", "的:de", "桃花:táohuā", "红色:hóngsè", "公园:gōngyuán", "春天:Chūntiān"),
         correctAnswer = "春天,公园,里,开满了,粉,红色,的,桃花",
         audioToSpeak = "春天公园里开满了粉红色的桃花。"
     )
@@ -255,7 +255,7 @@ val bab240Stage6Part2Exercises = listOf(
         targetPinyin = "Qǐng yòng jiāoshuǐ bǎ zhèzhāng zhàopiàn zhānzài běnzishàng",
         targetTranslation = "Tolong tempel foto ini di buku catatan dengan lem.",
         sentenceWithBlank = "Tolong tempel foto ini di buku catatan dengan lem. (arti 粉 = ________)",
-        options = listOf("bubuk", "laris manis", "mempromosikan", "produk olahan"),
+        options = listOf("mempromosikan", "bubuk", "laris manis", "produk olahan"),
         correctAnswer = "bubuk",
         audioToSpeak = "请用胶水把这张照片粘在本子上。"
     ),
@@ -266,7 +266,7 @@ val bab240Stage6Part2Exercises = listOf(
         targetTranslation = "Tolong tempel foto ini di buku catatan dengan lem.",
         targetHanzi = "请 用 胶水 把 这张 照片 粘在 本子上",
         targetPinyin = "Qǐng yòng jiāoshuǐ bǎ zhèzhāng zhàopiàn zhānzài běnzishàng",
-        wordChips = listOf("请:Qǐng", "用:yòng", "胶水:jiāoshuǐ", "把:bǎ", "这张:zhèzhāng", "照片:zhàopiàn", "粘在:zhānzài", "本子上:běnzishàng"),
+        wordChips = listOf("请:Qǐng", "粘在:zhānzài", "这张:zhèzhāng", "把:bǎ", "照片:zhàopiàn", "用:yòng", "本子上:běnzishàng", "胶水:jiāoshuǐ"),
         correctAnswer = "请,用,胶水,把,这张,照片,粘在,本子上",
         illustrationRes = 0,
         audioToSpeak = "请用胶水把这张照片粘在本子上。"
@@ -278,7 +278,7 @@ val bab240Stage6Part2Exercises = listOf(
         targetTranslation = "Pola kedua sayap kupu-kupu itu sepenuhnya simetris.",
         targetHanzi = "蝴蝶 的 两只 翅膀 图案 完全 对称",
         targetPinyin = "Húdié de liǎngzhī chìbǎng tú'àn wánquán duìchèn",
-        wordChips = listOf("蝴蝶:Húdié", "的:de", "两只:liǎngzhī", "翅膀:chìbǎng", "图案:tú'àn", "完全:wánquán", "对称:duìchèn"),
+        wordChips = listOf("对称:duìchèn", "图案:tú'àn", "的:de", "翅膀:chìbǎng", "蝴蝶:Húdié", "两只:liǎngzhī", "完全:wánquán"),
         correctAnswer = "蝴蝶,的,两只,翅膀,图案,完全,对称",
         audioToSpeak = "蝴蝶的两只翅膀图案完全对称。"
     )

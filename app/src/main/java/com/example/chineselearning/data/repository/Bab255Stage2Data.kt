@@ -117,7 +117,7 @@ val bab255Stage2Part1Exercises = listOf(
         targetPinyin = "Yéye měitiān zǎoshang dōu qù túshūguǎn fānyuè bàokān",
         targetTranslation = "Kakek setiap pagi pergi ke perpustakaan membaca koran dan majalah.",
         sentenceWithBlank = "Kakek setiap pagi pergi ke perpustakaan membaca koran dan majalah. (arti 报刊 = ________)",
-        options = listOf("koran dan majalah", "media baru", "multimedia", "penyiar"),
+        options = listOf("penyiar", "koran dan majalah", "multimedia", "media baru"),
         correctAnswer = "koran dan majalah",
         audioToSpeak = "爷爷每天早上都去图书馆翻阅报刊。"
     ),
@@ -128,7 +128,7 @@ val bab255Stage2Part1Exercises = listOf(
         targetTranslation = "Kakek setiap pagi pergi ke perpustakaan membaca koran dan majalah.",
         targetHanzi = "爷爷 每天 早上 都 去 图书馆 翻阅 报刊",
         targetPinyin = "Yéye měitiān zǎoshang dōu qù túshūguǎn fānyuè bàokān",
-        wordChips = listOf("爷爷:Yéye", "每天:měitiān", "早上:zǎoshang", "都:dōu", "去:qù", "图书馆:túshūguǎn", "翻阅:fānyuè", "报刊:bàokān"),
+        wordChips = listOf("都:dōu", "去:qù", "每天:měitiān", "早上:zǎoshang", "爷爷:Yéye", "图书馆:túshūguǎn", "翻阅:fānyuè", "报刊:bàokān"),
         correctAnswer = "爷爷,每天,早上,都,去,图书馆,翻阅,报刊",
         illustrationRes = 0,
         audioToSpeak = "爷爷每天早上都去图书馆翻阅报刊。"
@@ -140,7 +140,7 @@ val bab255Stage2Part1Exercises = listOf(
         targetTranslation = "Di dalam kafe sedang diputar pelan musik jazz.",
         targetHanzi = "咖啡馆 里 正在 轻声 播 着 爵士 音乐",
         targetPinyin = "Kāfēiguǎn lǐ zhèngzài qīngshēng bō zhe juéshì yīnyuè",
-        wordChips = listOf("咖啡馆:Kāfēiguǎn", "里:lǐ", "正在:zhèngzài", "轻声:qīngshēng", "播:bō", "着:zhe", "爵士:juéshì", "音乐:yīnyuè"),
+        wordChips = listOf("咖啡馆:Kāfēiguǎn", "正在:zhèngzài", "播:bō", "里:lǐ", "音乐:yīnyuè", "轻声:qīngshēng", "爵士:juéshì", "着:zhe"),
         correctAnswer = "咖啡馆,里,正在,轻声,播,着,爵士,音乐",
         audioToSpeak = "咖啡馆里正在轻声播着爵士音乐。"
     )
@@ -255,7 +255,7 @@ val bab255Stage2Part2Exercises = listOf(
         targetPinyin = "Wǒ zuì xǐhuande gēshǒu xiàgèyuè fāxíng xīn zhuānjí",
         targetTranslation = "Penyanyi favorit saya akan merilis album baru bulan depan.",
         sentenceWithBlank = "Penyanyi favorit saya akan merilis album baru bulan depan. (arti 播 = ________)",
-        options = listOf("menyiarkan", "media baru", "multimedia", "penyiar"),
+        options = listOf("multimedia", "menyiarkan", "penyiar", "media baru"),
         correctAnswer = "menyiarkan",
         audioToSpeak = "我最喜欢的歌手下个月发行新专辑。"
     ),
@@ -266,7 +266,7 @@ val bab255Stage2Part2Exercises = listOf(
         targetTranslation = "Penyanyi favorit saya akan merilis album baru bulan depan.",
         targetHanzi = "我 最 喜欢的 歌手 下个月 发行 新 专辑",
         targetPinyin = "Wǒ zuì xǐhuande gēshǒu xiàgèyuè fāxíng xīn zhuānjí",
-        wordChips = listOf("我:Wǒ", "最:zuì", "喜欢的:xǐhuande", "歌手:gēshǒu", "下个月:xiàgèyuè", "发行:fāxíng", "新:xīn", "专辑:zhuānjí"),
+        wordChips = listOf("下个月:xiàgèyuè", "喜欢的:xǐhuande", "我:Wǒ", "发行:fāxíng", "歌手:gēshǒu", "最:zuì", "专辑:zhuānjí", "新:xīn"),
         correctAnswer = "我,最,喜欢的,歌手,下个月,发行,新,专辑",
         illustrationRes = 0,
         audioToSpeak = "我最喜欢的歌手下个月发行新专辑。"
@@ -278,7 +278,7 @@ val bab255Stage2Part2Exercises = listOf(
         targetTranslation = "Pukul delapan malam stasiun TV akan menyiarkan dokumenter ini.",
         targetHanzi = "晚上 八点 电视台 将 播 出 这部 纪录片",
         targetPinyin = "Wǎnshang bādiǎn diànshìtái jiāng bō chū zhèbù jìlùpiàn",
-        wordChips = listOf("晚上:Wǎnshang", "八点:bādiǎn", "电视台:diànshìtái", "将:jiāng", "播:bō", "出:chū", "这部:zhèbù", "纪录片:jìlùpiàn"),
+        wordChips = listOf("出:chū", "播:bō", "纪录片:jìlùpiàn", "晚上:Wǎnshang", "八点:bādiǎn", "将:jiāng", "电视台:diànshìtái", "这部:zhèbù"),
         correctAnswer = "晚上,八点,电视台,将,播,出,这部,纪录片",
         audioToSpeak = "晚上八点电视台将播出这部纪录片。"
     )

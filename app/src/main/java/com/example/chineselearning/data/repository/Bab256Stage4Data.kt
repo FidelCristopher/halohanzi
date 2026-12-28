@@ -117,7 +117,7 @@ val bab256Stage4Part1Exercises = listOf(
         targetPinyin = "Tuánduì qíxīnxiélì dǎzào chūle yìkuǎn bàokuǎn yìngyòng",
         targetTranslation = "Tim bekerja kompak membangun sebuah aplikasi yang sangat populer.",
         sentenceWithBlank = "Tim bekerja kompak membangun sebuah aplikasi yang sangat populer. (arti 打造 = ________)",
-        options = listOf("membangun", "gelar akademik", "dosen pembimbing", "melanjutkan studi"),
+        options = listOf("gelar akademik", "membangun", "melanjutkan studi", "dosen pembimbing"),
         correctAnswer = "membangun",
         audioToSpeak = "团队齐心协力打造出了一款爆款应用。"
     ),
@@ -128,7 +128,7 @@ val bab256Stage4Part1Exercises = listOf(
         targetTranslation = "Tim bekerja kompak membangun sebuah aplikasi yang sangat populer.",
         targetHanzi = "团队 齐心协力 打造 出了 一款 爆款 应用",
         targetPinyin = "Tuánduì qíxīnxiélì dǎzào chūle yìkuǎn bàokuǎn yìngyòng",
-        wordChips = listOf("团队:Tuánduì", "齐心协力:qíxīnxiélì", "打造:dǎzào", "出了:chūle", "一款:yìkuǎn", "爆款:bàokuǎn", "应用:yìngyòng"),
+        wordChips = listOf("出了:chūle", "一款:yìkuǎn", "爆款:bàokuǎn", "应用:yìngyòng", "团队:Tuánduì", "打造:dǎzào", "齐心协力:qíxīnxiélì"),
         correctAnswer = "团队,齐心协力,打造,出了,一款,爆款,应用",
         illustrationRes = 0,
         audioToSpeak = "团队齐心协力打造出了一款爆款应用。"
@@ -140,7 +140,7 @@ val bab256Stage4Part1Exercises = listOf(
         targetTranslation = "Kecerdasan buatan adalah jurusan kuliah paling populer belakangan ini.",
         targetHanzi = "人工智能 是 近年 最 热门 的 大学 专业",
         targetPinyin = "Réngōngzhìnéng shì jìnnián zuì rèmén de dàxué zhuānyè",
-        wordChips = listOf("人工智能:Réngōngzhìnéng", "是:shì", "近年:jìnnián", "最:zuì", "热门:rèmén", "的:de", "大学:dàxué", "专业:zhuānyè"),
+        wordChips = listOf("是:shì", "热门:rèmén", "近年:jìnnián", "的:de", "大学:dàxué", "专业:zhuānyè", "最:zuì", "人工智能:Réngōngzhìnéng"),
         correctAnswer = "人工智能,是,近年,最,热门,的,大学,专业",
         audioToSpeak = "人工智能是近年最热门的大学专业。"
     )
@@ -255,7 +255,7 @@ val bab256Stage4Part2Exercises = listOf(
         targetPinyin = "Tāzài zhāopìn wǎngzhàn shēnqǐng le chǎnpǐn jīnglǐ zhíwèi",
         targetTranslation = "Dia melamar posisi manajer produk di situs lowongan kerja.",
         sentenceWithBlank = "Dia melamar posisi manajer produk di situs lowongan kerja. (arti 热门 = ________)",
-        options = listOf("populer", "gelar akademik", "dosen pembimbing", "melanjutkan studi"),
+        options = listOf("gelar akademik", "populer", "dosen pembimbing", "melanjutkan studi"),
         correctAnswer = "populer",
         audioToSpeak = "他在招聘网站申请了产品经理职位。"
     ),
@@ -266,7 +266,7 @@ val bab256Stage4Part2Exercises = listOf(
         targetTranslation = "Dia melamar posisi manajer produk di situs lowongan kerja.",
         targetHanzi = "他在 招聘 网站 申请 了 产品 经理 职位",
         targetPinyin = "Tāzài zhāopìn wǎngzhàn shēnqǐng le chǎnpǐn jīnglǐ zhíwèi",
-        wordChips = listOf("他在:Tāzài", "招聘:zhāopìn", "网站:wǎngzhàn", "申请:shēnqǐng", "了:le", "产品:chǎnpǐn", "经理:jīnglǐ", "职位:zhíwèi"),
+        wordChips = listOf("招聘:zhāopìn", "产品:chǎnpǐn", "职位:zhíwèi", "他在:Tāzài", "经理:jīnglǐ", "网站:wǎngzhàn", "了:le", "申请:shēnqǐng"),
         correctAnswer = "他在,招聘,网站,申请,了,产品,经理,职位",
         illustrationRes = 0,
         audioToSpeak = "他在招聘网站申请了产品经理职位。"
@@ -278,7 +278,7 @@ val bab256Stage4Part2Exercises = listOf(
         targetTranslation = "Tiket tempat wisata populer saat hari libur harus dipesan lebih awal.",
         targetHanzi = "节假日 热门 景区 的 门票 要 提前 预订",
         targetPinyin = "Jiéjiàrì rèmén jǐngqū de ménpiào yào tíqián yùdìng",
-        wordChips = listOf("节假日:Jiéjiàrì", "热门:rèmén", "景区:jǐngqū", "的:de", "门票:ménpiào", "要:yào", "提前:tíqián", "预订:yùdìng"),
+        wordChips = listOf("的:de", "热门:rèmén", "提前:tíqián", "要:yào", "门票:ménpiào", "节假日:Jiéjiàrì", "预订:yùdìng", "景区:jǐngqū"),
         correctAnswer = "节假日,热门,景区,的,门票,要,提前,预订",
         audioToSpeak = "节假日热门景区的门票要提前预订。"
     )

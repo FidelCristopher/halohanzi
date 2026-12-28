@@ -117,7 +117,7 @@ val bab247Stage7Part1Exercises = listOf(
         targetPinyin = "Lùbiānyǒu yìtiáo páishuǐ gōu zǒulù xiǎoxīn bié cǎikōng",
         targetTranslation = "Di pinggir jalan ada selokan air, hati-hati berjalan jangan terperosok.",
         sentenceWithBlank = "Di pinggir jalan ada selokan air, hati-hati berjalan jangan terperosok. (arti 沟 = ________)",
-        options = listOf("parit", "kasus", "arsip", "mengecek"),
+        options = listOf("arsip", "parit", "mengecek", "kasus"),
         correctAnswer = "parit",
         audioToSpeak = "路边有一条排水沟走路小心别踩空。"
     ),
@@ -128,7 +128,7 @@ val bab247Stage7Part1Exercises = listOf(
         targetTranslation = "Di pinggir jalan ada selokan air, hati-hati berjalan jangan terperosok.",
         targetHanzi = "路边有 一条 排水 沟 走路 小心 别 踩空",
         targetPinyin = "Lùbiānyǒu yìtiáo páishuǐ gōu zǒulù xiǎoxīn bié cǎikōng",
-        wordChips = listOf("路边有:Lùbiānyǒu", "一条:yìtiáo", "排水:páishuǐ", "沟:gōu", "走路:zǒulù", "小心:xiǎoxīn", "别:bié", "踩空:cǎikōng"),
+        wordChips = listOf("路边有:Lùbiānyǒu", "小心:xiǎoxīn", "沟:gōu", "别:bié", "踩空:cǎikōng", "排水:páishuǐ", "走路:zǒulù", "一条:yìtiáo"),
         correctAnswer = "路边有,一条,排水,沟,走路,小心,别,踩空",
         illustrationRes = 0,
         audioToSpeak = "路边有一条排水沟走路小心别踩空。"
@@ -140,7 +140,7 @@ val bab247Stage7Part1Exercises = listOf(
         targetTranslation = "Pertolongan cepat efektif menurunkan tingkat kematian akibat kecelakaan.",
         targetHanzi = "及时 抢救 有效 降低了 事故 的 死亡 率",
         targetPinyin = "Jíshí qiǎngjiù yǒuxiào jiàngdīle shìgù de sǐwáng lǜ",
-        wordChips = listOf("及时:Jíshí", "抢救:qiǎngjiù", "有效:yǒuxiào", "降低了:jiàngdīle", "事故:shìgù", "的:de", "死亡:sǐwáng", "率:lǜ"),
+        wordChips = listOf("死亡:sǐwáng", "有效:yǒuxiào", "事故:shìgù", "的:de", "率:lǜ", "抢救:qiǎngjiù", "及时:Jíshí", "降低了:jiàngdīle"),
         correctAnswer = "及时,抢救,有效,降低了,事故,的,死亡,率",
         audioToSpeak = "及时抢救有效降低了事故的死亡率。"
     )
@@ -255,7 +255,7 @@ val bab247Stage7Part2Exercises = listOf(
         targetPinyin = "Yǔjì láilínqián cūnlǐ qīnglǐ le suǒyǒu páishuǐ gōu",
         targetTranslation = "Sebelum musim hujan tiba, warga desa membersihkan semua parit saluran air.",
         sentenceWithBlank = "Sebelum musim hujan tiba, warga desa membersihkan semua parit saluran air. (arti 沟 = ________)",
-        options = listOf("parit", "kasus", "arsip", "mengecek"),
+        options = listOf("arsip", "parit", "mengecek", "kasus"),
         correctAnswer = "parit",
         audioToSpeak = "雨季来临前村里清理了所有排水沟。"
     ),
@@ -266,7 +266,7 @@ val bab247Stage7Part2Exercises = listOf(
         targetTranslation = "Sebelum musim hujan tiba, warga desa membersihkan semua parit saluran air.",
         targetHanzi = "雨季 来临前 村里 清理 了 所有 排水 沟",
         targetPinyin = "Yǔjì láilínqián cūnlǐ qīnglǐ le suǒyǒu páishuǐ gōu",
-        wordChips = listOf("雨季:Yǔjì", "来临前:láilínqián", "村里:cūnlǐ", "清理:qīnglǐ", "了:le", "所有:suǒyǒu", "排水:páishuǐ", "沟:gōu"),
+        wordChips = listOf("来临前:láilínqián", "排水:páishuǐ", "雨季:Yǔjì", "沟:gōu", "所有:suǒyǒu", "清理:qīnglǐ", "村里:cūnlǐ", "了:le"),
         correctAnswer = "雨季,来临前,村里,清理,了,所有,排水,沟",
         illustrationRes = 0,
         audioToSpeak = "雨季来临前村里清理了所有排水沟。"
@@ -278,7 +278,7 @@ val bab247Stage7Part2Exercises = listOf(
         targetTranslation = "Hargai nyawa, patuhi aturan lalu lintas, dan jauhi bahaya.",
         targetHanzi = "珍爱 生命 遵守 交通 规则 远离 危险",
         targetPinyin = "Zhēn'ài shēngmìng zūnshǒu jiāotōng guīzé yuǎnlí wēixiǎn",
-        wordChips = listOf("珍爱:Zhēn'ài", "生命:shēngmìng", "遵守:zūnshǒu", "交通:jiāotōng", "规则:guīzé", "远离:yuǎnlí", "危险:wēixiǎn"),
+        wordChips = listOf("遵守:zūnshǒu", "珍爱:Zhēn'ài", "交通:jiāotōng", "规则:guīzé", "生命:shēngmìng", "危险:wēixiǎn", "远离:yuǎnlí"),
         correctAnswer = "珍爱,生命,遵守,交通,规则,远离,危险",
         audioToSpeak = "珍爱生命遵守交通规则远离危险。"
     )

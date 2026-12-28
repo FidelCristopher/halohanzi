@@ -117,7 +117,7 @@ val bab241Stage5Part1Exercises = listOf(
         targetPinyin = "Zhèkuǎn ěrjī yīnzhì hǎo érqiě xìngjiàbǐ hěn gāo",
         targetTranslation = "Headset ini suaranya bagus dan rasio harga-kualitasnya sangat tinggi.",
         sentenceWithBlank = "Headset ini suaranya bagus dan rasio harga-kualitasnya sangat tinggi. (arti 性价比 = ________)",
-        options = listOf("rasio harga-kualitas", "pembagian kerja", "berkoordinasi", "pengawas"),
+        options = listOf("rasio harga-kualitas", "pembagian kerja", "pengawas", "berkoordinasi"),
         correctAnswer = "rasio harga-kualitas",
         audioToSpeak = "这款耳机音质好而且性价比很高。"
     ),
@@ -128,7 +128,7 @@ val bab241Stage5Part1Exercises = listOf(
         targetTranslation = "Headset ini suaranya bagus dan rasio harga-kualitasnya sangat tinggi.",
         targetHanzi = "这款 耳机 音质 好 而且 性价比 很 高",
         targetPinyin = "Zhèkuǎn ěrjī yīnzhì hǎo érqiě xìngjiàbǐ hěn gāo",
-        wordChips = listOf("这款:Zhèkuǎn", "耳机:ěrjī", "音质:yīnzhì", "好:hǎo", "而且:érqiě", "性价比:xìngjiàbǐ", "很:hěn", "高:gāo"),
+        wordChips = listOf("耳机:ěrjī", "很:hěn", "性价比:xìngjiàbǐ", "而且:érqiě", "高:gāo", "音质:yīnzhì", "好:hǎo", "这款:Zhèkuǎn"),
         correctAnswer = "这款,耳机,音质,好,而且,性价比,很,高",
         illustrationRes = 0,
         audioToSpeak = "这款耳机音质好而且性价比很高。"
@@ -140,7 +140,7 @@ val bab241Stage5Part1Exercises = listOf(
         targetTranslation = "Melihat daftar isi dapat menemukan bab yang dicari dengan cepat.",
         targetHanzi = "看 目录 可以 快速 找到 需要 的 章节",
         targetPinyin = "Kàn mùlù kěyǐ kuàisù zhǎodào xūyào de zhāngjié",
-        wordChips = listOf("看:Kàn", "目录:mùlù", "可以:kěyǐ", "快速:kuàisù", "找到:zhǎodào", "需要:xūyào", "的:de", "章节:zhāngjié"),
+        wordChips = listOf("的:de", "快速:kuàisù", "章节:zhāngjié", "目录:mùlù", "看:Kàn", "找到:zhǎodào", "需要:xūyào", "可以:kěyǐ"),
         correctAnswer = "看,目录,可以,快速,找到,需要,的,章节",
         audioToSpeak = "看目录可以快速找到需要的章节。"
     )
@@ -255,7 +255,7 @@ val bab241Stage5Part2Exercises = listOf(
         targetPinyin = "Zhèxuéqī wǒ zuì xǐhuan de kēmù shì lìshǐ",
         targetTranslation = "Semester ini mata pelajaran yang paling saya sukai adalah sejarah.",
         sentenceWithBlank = "Semester ini mata pelajaran yang paling saya sukai adalah sejarah. (arti 目录 = ________)",
-        options = listOf("daftar isi", "pembagian kerja", "berkoordinasi", "pengawas"),
+        options = listOf("berkoordinasi", "pembagian kerja", "pengawas", "daftar isi"),
         correctAnswer = "daftar isi",
         audioToSpeak = "这学期我最喜欢的科目是历史。"
     ),
@@ -266,7 +266,7 @@ val bab241Stage5Part2Exercises = listOf(
         targetTranslation = "Semester ini mata pelajaran yang paling saya sukai adalah sejarah.",
         targetHanzi = "这学期 我 最 喜欢 的 科目 是 历史",
         targetPinyin = "Zhèxuéqī wǒ zuì xǐhuan de kēmù shì lìshǐ",
-        wordChips = listOf("这学期:Zhèxuéqī", "我:wǒ", "最:zuì", "喜欢:xǐhuan", "的:de", "科目:kēmù", "是:shì", "历史:lìshǐ"),
+        wordChips = listOf("这学期:Zhèxuéqī", "是:shì", "历史:lìshǐ", "喜欢:xǐhuan", "的:de", "科目:kēmù", "我:wǒ", "最:zuì"),
         correctAnswer = "这学期,我,最,喜欢,的,科目,是,历史",
         illustrationRes = 0,
         audioToSpeak = "这学期我最喜欢的科目是历史。"
@@ -278,7 +278,7 @@ val bab241Stage5Part2Exercises = listOf(
         targetTranslation = "Hotel ini bersih, nyaman, dan sepadan dengan harganya.",
         targetHanzi = "这家 酒店 干净 舒适 性价比 不错",
         targetPinyin = "Zhèjiā jiǔdiàn gānjìng shūshì xìngjiàbǐ búcuò",
-        wordChips = listOf("这家:Zhèjiā", "酒店:jiǔdiàn", "干净:gānjìng", "舒适:shūshì", "性价比:xìngjiàbǐ", "不错:búcuò"),
+        wordChips = listOf("舒适:shūshì", "这家:Zhèjiā", "干净:gānjìng", "酒店:jiǔdiàn", "性价比:xìngjiàbǐ", "不错:búcuò"),
         correctAnswer = "这家,酒店,干净,舒适,性价比,不错",
         audioToSpeak = "这家酒店干净舒适性价比不错。"
     )

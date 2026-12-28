@@ -117,7 +117,7 @@ val bab259Stage7Part1Exercises = listOf(
         targetPinyin = "Shūjià hěnjiǔ méi cā shàngmiàn luòle yìcéng huīchén",
         targetTranslation = "Rak buku sudah lama tidak dilap, di atasnya tertutup selapis debu.",
         sentenceWithBlank = "Rak buku sudah lama tidak dilap, di atasnya tertutup selapis debu. (arti 灰尘 = ________)",
-        options = listOf("debu", "memerankan tokoh", "pemeran utama", "naik ke atas panggung"),
+        options = listOf("naik ke atas panggung", "pemeran utama", "debu", "memerankan tokoh"),
         correctAnswer = "debu",
         audioToSpeak = "书架很久没擦上面落了一层灰尘。"
     ),
@@ -128,7 +128,7 @@ val bab259Stage7Part1Exercises = listOf(
         targetTranslation = "Rak buku sudah lama tidak dilap, di atasnya tertutup selapis debu.",
         targetHanzi = "书架 很久 没 擦 上面 落了 一层 灰尘",
         targetPinyin = "Shūjià hěnjiǔ méi cā shàngmiàn luòle yìcéng huīchén",
-        wordChips = listOf("书架:Shūjià", "很久:hěnjiǔ", "没:méi", "擦:cā", "上面:shàngmiàn", "落了:luòle", "一层:yìcéng", "灰尘:huīchén"),
+        wordChips = listOf("书架:Shūjià", "很久:hěnjiǔ", "没:méi", "上面:shàngmiàn", "擦:cā", "落了:luòle", "灰尘:huīchén", "一层:yìcéng"),
         correctAnswer = "书架,很久,没,擦,上面,落了,一层,灰尘",
         illustrationRes = 0,
         audioToSpeak = "书架很久没擦上面落了一层灰尘。"
@@ -140,7 +140,7 @@ val bab259Stage7Part1Exercises = listOf(
         targetTranslation = "Matahari senja membuat bayangan kami memanjang jauh.",
         targetHanzi = "傍晚 夕阳 把 我们的 影子 拉得 很 长",
         targetPinyin = "Bàngwǎn xīyáng bǎ wǒmende yǐngzi lāde hěn cháng",
-        wordChips = listOf("傍晚:Bàngwǎn", "夕阳:xīyáng", "把:bǎ", "我们的:wǒmende", "影子:yǐngzi", "拉得:lāde", "很:hěn", "长:cháng"),
+        wordChips = listOf("影子:yǐngzi", "长:cháng", "我们的:wǒmende", "拉得:lāde", "把:bǎ", "很:hěn", "傍晚:Bàngwǎn", "夕阳:xīyáng"),
         correctAnswer = "傍晚,夕阳,把,我们的,影子,拉得,很,长",
         audioToSpeak = "傍晚夕阳把我们的影子拉得很长。"
     )
@@ -255,7 +255,7 @@ val bab259Stage7Part2Exercises = listOf(
         targetPinyin = "Dàsǎochú shí jìde bǎ chuāngtái shàngde huīchén cāgānjìng",
         targetTranslation = "Saat bersih-bersih besar, ingat lap bersih debu di ambang jendela.",
         sentenceWithBlank = "Saat bersih-bersih besar, ingat lap bersih debu di ambang jendela. (arti 灰尘 = ________)",
-        options = listOf("debu", "memerankan tokoh", "pemeran utama", "naik ke atas panggung"),
+        options = listOf("naik ke atas panggung", "memerankan tokoh", "debu", "pemeran utama"),
         correctAnswer = "debu",
         audioToSpeak = "大扫除时记得把窗台上的灰尘擦干净。"
     ),
@@ -266,7 +266,7 @@ val bab259Stage7Part2Exercises = listOf(
         targetTranslation = "Saat bersih-bersih besar, ingat lap bersih debu di ambang jendela.",
         targetHanzi = "大扫除 时 记得 把 窗台 上的 灰尘 擦干净",
         targetPinyin = "Dàsǎochú shí jìde bǎ chuāngtái shàngde huīchén cāgānjìng",
-        wordChips = listOf("大扫除:Dàsǎochú", "时:shí", "记得:jìde", "把:bǎ", "窗台:chuāngtái", "上的:shàngde", "灰尘:huīchén", "擦干净:cāgānjìng"),
+        wordChips = listOf("大扫除:Dàsǎochú", "把:bǎ", "擦干净:cāgānjìng", "时:shí", "记得:jìde", "窗台:chuāngtái", "上的:shàngde", "灰尘:huīchén"),
         correctAnswer = "大扫除,时,记得,把,窗台,上的,灰尘,擦干净",
         illustrationRes = 0,
         audioToSpeak = "大扫除时记得把窗台上的灰尘擦干净。"
@@ -278,7 +278,7 @@ val bab259Stage7Part2Exercises = listOf(
         targetTranslation = "Di bawah lampu jalan, bayangan pohon besar yang bergoyang tampak di tanah.",
         targetHanzi = "路灯 下 地上 映出 大树 摇晃 的 影子",
         targetPinyin = "Lùdēng xià dìshàng yìngchū dàshù yáohuàng de yǐngzi",
-        wordChips = listOf("路灯:Lùdēng", "下:xià", "地上:dìshàng", "映出:yìngchū", "大树:dàshù", "摇晃:yáohuàng", "的:de", "影子:yǐngzi"),
+        wordChips = listOf("映出:yìngchū", "路灯:Lùdēng", "的:de", "下:xià", "地上:dìshàng", "影子:yǐngzi", "大树:dàshù", "摇晃:yáohuàng"),
         correctAnswer = "路灯,下,地上,映出,大树,摇晃,的,影子",
         audioToSpeak = "路灯下地上映出大树摇晃的影子。"
     )

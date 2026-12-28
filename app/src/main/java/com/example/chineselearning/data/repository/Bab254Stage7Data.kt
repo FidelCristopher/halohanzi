@@ -117,7 +117,7 @@ val bab254Stage7Part1Exercises = listOf(
         targetPinyin = "Tíngdiàn shí fángjiān yípiàn hēi'àn wǒmen diǎnle làzhú",
         targetTranslation = "Saat mati lampu kamar gelap gulita, kami menyalakan lilin.",
         sentenceWithBlank = "Saat mati lampu kamar gelap gulita, kami menyalakan lilin. (arti 黑暗 = ________)",
-        options = listOf("gelap gulita", "krisis", "salah paham", "sukses sempurna"),
+        options = listOf("krisis", "sukses sempurna", "gelap gulita", "salah paham"),
         correctAnswer = "gelap gulita",
         audioToSpeak = "停电时房间一片黑暗我们点了蜡烛。"
     ),
@@ -128,7 +128,7 @@ val bab254Stage7Part1Exercises = listOf(
         targetTranslation = "Saat mati lampu kamar gelap gulita, kami menyalakan lilin.",
         targetHanzi = "停电 时 房间 一片 黑暗 我们 点了 蜡烛",
         targetPinyin = "Tíngdiàn shí fángjiān yípiàn hēi'àn wǒmen diǎnle làzhú",
-        wordChips = listOf("停电:Tíngdiàn", "时:shí", "房间:fángjiān", "一片:yípiàn", "黑暗:hēi'àn", "我们:wǒmen", "点了:diǎnle", "蜡烛:làzhú"),
+        wordChips = listOf("时:shí", "我们:wǒmen", "点了:diǎnle", "停电:Tíngdiàn", "房间:fángjiān", "黑暗:hēi'àn", "一片:yípiàn", "蜡烛:làzhú"),
         correctAnswer = "停电,时,房间,一片,黑暗,我们,点了,蜡烛",
         illustrationRes = 0,
         audioToSpeak = "停电时房间一片黑暗我们点了蜡烛。"
@@ -140,7 +140,7 @@ val bab254Stage7Part1Exercises = listOf(
         targetTranslation = "Makan harus dikunyah pelan, jangan langsung ditelan sekaligus.",
         targetHanzi = "吃 东西 要 慢慢 嚼别 一口 吞 下去",
         targetPinyin = "Chī dōngxi yào mànmàn jiáobié yìkǒu tūn xiàqù",
-        wordChips = listOf("吃:Chī", "东西:dōngxi", "要:yào", "慢慢:mànmàn", "嚼别:jiáobié", "一口:yìkǒu", "吞:tūn", "下去:xiàqù"),
+        wordChips = listOf("吃:Chī", "要:yào", "东西:dōngxi", "下去:xiàqù", "一口:yìkǒu", "慢慢:mànmàn", "嚼别:jiáobié", "吞:tūn"),
         correctAnswer = "吃,东西,要,慢慢,嚼别,一口,吞,下去",
         audioToSpeak = "吃东西要慢慢嚼别一口吞下去。"
     )
@@ -255,7 +255,7 @@ val bab254Stage7Part2Exercises = listOf(
         targetPinyin = "Chī yàopiàn shípèi wēnshuǐ huìgèng róngyì tūn xià",
         targetTranslation = "Minum tablet obat dengan air hangat membuatnya lebih mudah ditelan.",
         sentenceWithBlank = "Minum tablet obat dengan air hangat membuatnya lebih mudah ditelan. (arti 黑暗 = ________)",
-        options = listOf("gelap gulita", "krisis", "salah paham", "sukses sempurna"),
+        options = listOf("sukses sempurna", "salah paham", "krisis", "gelap gulita"),
         correctAnswer = "gelap gulita",
         audioToSpeak = "吃药片时配温水会更容易吞下。"
     ),
@@ -266,7 +266,7 @@ val bab254Stage7Part2Exercises = listOf(
         targetTranslation = "Minum tablet obat dengan air hangat membuatnya lebih mudah ditelan.",
         targetHanzi = "吃 药片 时配 温水 会更 容易 吞 下",
         targetPinyin = "Chī yàopiàn shípèi wēnshuǐ huìgèng róngyì tūn xià",
-        wordChips = listOf("吃:Chī", "药片:yàopiàn", "时配:shípèi", "温水:wēnshuǐ", "会更:huìgèng", "容易:róngyì", "吞:tūn", "下:xià"),
+        wordChips = listOf("时配:shípèi", "药片:yàopiàn", "吞:tūn", "温水:wēnshuǐ", "会更:huìgèng", "下:xià", "容易:róngyì", "吃:Chī"),
         correctAnswer = "吃,药片,时配,温水,会更,容易,吞,下",
         illustrationRes = 0,
         audioToSpeak = "吃药片时配温水会更容易吞下。"
@@ -278,7 +278,7 @@ val bab254Stage7Part2Exercises = listOf(
         targetTranslation = "Meski di dalam terowongan gelap, kita segera keluar dari sana.",
         targetHanzi = "隧道 里 虽然 黑暗 但 很快 就 走出去了",
         targetPinyin = "Suìdào lǐ suīrán hēi'àn dàn hěnkuài jiù zǒuchūqùle",
-        wordChips = listOf("隧道:Suìdào", "里:lǐ", "虽然:suīrán", "黑暗:hēi'àn", "但:dàn", "很快:hěnkuài", "就:jiù", "走出去了:zǒuchūqùle"),
+        wordChips = listOf("黑暗:hēi'àn", "里:lǐ", "虽然:suīrán", "就:jiù", "走出去了:zǒuchūqùle", "很快:hěnkuài", "隧道:Suìdào", "但:dàn"),
         correctAnswer = "隧道,里,虽然,黑暗,但,很快,就,走出去了",
         audioToSpeak = "隧道里虽然黑暗但很快就走出去了。"
     )

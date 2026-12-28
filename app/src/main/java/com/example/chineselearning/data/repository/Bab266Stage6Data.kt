@@ -117,7 +117,7 @@ val bab266Stage6Part1Exercises = listOf(
         targetPinyin = "Línlǐ zhījiān fāshēng xiǎo jiūfēn zuìhǎo yǒuhǎo xiéshāng",
         targetTranslation = "Jika terjadi perselisihan kecil antartetangga, sebaiknya musyawarah baik-baik.",
         sentenceWithBlank = "Jika terjadi perselisihan kecil antartetangga, sebaiknya musyawarah baik-baik. (arti 纠纷 = ________)",
-        options = listOf("perselisihan", "syarat utama", "andaikan", "makna"),
+        options = listOf("makna", "perselisihan", "andaikan", "syarat utama"),
         correctAnswer = "perselisihan",
         audioToSpeak = "邻里之间发生小纠纷最好友好协商。"
     ),
@@ -128,7 +128,7 @@ val bab266Stage6Part1Exercises = listOf(
         targetTranslation = "Jika terjadi perselisihan kecil antartetangga, sebaiknya musyawarah baik-baik.",
         targetHanzi = "邻里 之间 发生 小 纠纷 最好 友好 协商",
         targetPinyin = "Línlǐ zhījiān fāshēng xiǎo jiūfēn zuìhǎo yǒuhǎo xiéshāng",
-        wordChips = listOf("邻里:Línlǐ", "之间:zhījiān", "发生:fāshēng", "小:xiǎo", "纠纷:jiūfēn", "最好:zuìhǎo", "友好:yǒuhǎo", "协商:xiéshāng"),
+        wordChips = listOf("邻里:Línlǐ", "纠纷:jiūfēn", "协商:xiéshāng", "发生:fāshēng", "之间:zhījiān", "最好:zuìhǎo", "友好:yǒuhǎo", "小:xiǎo"),
         correctAnswer = "邻里,之间,发生,小,纠纷,最好,友好,协商",
         illustrationRes = 0,
         audioToSpeak = "邻里之间发生小纠纷最好友好协商。"
@@ -140,7 +140,7 @@ val bab266Stage6Part1Exercises = listOf(
         targetTranslation = "Duta budaya memberi kontribusi penting bagi persahabatan kedua negara.",
         targetHanzi = "文化 大使为 两国 友谊 做出 了 重要 贡献",
         targetPinyin = "Wénhuà dàshǐwèi liǎngguó yǒuyì zuòchū le zhòngyào gòngxiàn",
-        wordChips = listOf("文化:Wénhuà", "大使为:dàshǐwèi", "两国:liǎngguó", "友谊:yǒuyì", "做出:zuòchū", "了:le", "重要:zhòngyào", "贡献:gòngxiàn"),
+        wordChips = listOf("两国:liǎngguó", "重要:zhòngyào", "了:le", "大使为:dàshǐwèi", "友谊:yǒuyì", "文化:Wénhuà", "做出:zuòchū", "贡献:gòngxiàn"),
         correctAnswer = "文化,大使为,两国,友谊,做出,了,重要,贡献",
         audioToSpeak = "文化大使为两国友谊做出了重要贡献。"
     )
@@ -255,7 +255,7 @@ val bab266Stage6Part2Exercises = listOf(
         targetPinyin = "Pínggài nǐngde tàijǐn wǒ shǐjìn cáibǎ tā dǎkāi",
         targetTranslation = "Tutup botol terlalu kencang, saya mengerahkan tenaga baru bisa membukanya.",
         sentenceWithBlank = "Tutup botol terlalu kencang, saya mengerahkan tenaga baru bisa membukanya. (arti 大使 = ________)",
-        options = listOf("duta besar", "syarat utama", "andaikan", "makna"),
+        options = listOf("duta besar", "makna", "andaikan", "syarat utama"),
         correctAnswer = "duta besar",
         audioToSpeak = "瓶盖拧得太紧我使劲才把它打开。"
     ),
@@ -266,7 +266,7 @@ val bab266Stage6Part2Exercises = listOf(
         targetTranslation = "Tutup botol terlalu kencang, saya mengerahkan tenaga baru bisa membukanya.",
         targetHanzi = "瓶盖 拧得 太紧 我 使劲 才把 它 打开",
         targetPinyin = "Pínggài nǐngde tàijǐn wǒ shǐjìn cáibǎ tā dǎkāi",
-        wordChips = listOf("瓶盖:Pínggài", "拧得:nǐngde", "太紧:tàijǐn", "我:wǒ", "使劲:shǐjìn", "才把:cáibǎ", "它:tā", "打开:dǎkāi"),
+        wordChips = listOf("瓶盖:Pínggài", "它:tā", "太紧:tàijǐn", "打开:dǎkāi", "我:wǒ", "使劲:shǐjìn", "才把:cáibǎ", "拧得:nǐngde"),
         correctAnswer = "瓶盖,拧得,太紧,我,使劲,才把,它,打开",
         illustrationRes = 0,
         audioToSpeak = "瓶盖拧得太紧我使劲才把它打开。"
@@ -278,7 +278,7 @@ val bab266Stage6Part2Exercises = listOf(
         targetTranslation = "Saat lomba tarik tambang, semua mengerahkan tenaga menarik tali ke belakang.",
         targetHanzi = "拔河 比赛 时 大家 使劲 往后 拉 绳子",
         targetPinyin = "Báhé bǐsài shí dàjiā shǐjìn wǎnghòu lā shéngzi",
-        wordChips = listOf("拔河:Báhé", "比赛:bǐsài", "时:shí", "大家:dàjiā", "使劲:shǐjìn", "往后:wǎnghòu", "拉:lā", "绳子:shéngzi"),
+        wordChips = listOf("拔河:Báhé", "使劲:shǐjìn", "拉:lā", "比赛:bǐsài", "往后:wǎnghòu", "绳子:shéngzi", "时:shí", "大家:dàjiā"),
         correctAnswer = "拔河,比赛,时,大家,使劲,往后,拉,绳子",
         audioToSpeak = "拔河比赛时大家使劲往后拉绳子。"
     )

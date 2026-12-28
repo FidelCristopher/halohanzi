@@ -117,7 +117,7 @@ val bab245Stage6Part1Exercises = listOf(
         targetPinyin = "Qǐng gèwèi yóukè jǐnjǐn gēnsuí dǎoyóu búyào diàoduì",
         targetTranslation = "Mohon para wisatawan mengikuti pemandu dengan dekat agar tidak tertinggal.",
         sentenceWithBlank = "Mohon para wisatawan mengikuti pemandu dengan dekat agar tidak tertinggal. (arti 跟随 = ________)",
-        options = listOf("mengikuti", "gudang", "menyimpan persediaan", "menyimpan data"),
+        options = listOf("gudang", "menyimpan persediaan", "mengikuti", "menyimpan data"),
         correctAnswer = "mengikuti",
         audioToSpeak = "请各位游客紧紧跟随导游不要掉队。"
     ),
@@ -128,7 +128,7 @@ val bab245Stage6Part1Exercises = listOf(
         targetTranslation = "Mohon para wisatawan mengikuti pemandu dengan dekat agar tidak tertinggal.",
         targetHanzi = "请 各位 游客 紧紧 跟随 导游 不要 掉队",
         targetPinyin = "Qǐng gèwèi yóukè jǐnjǐn gēnsuí dǎoyóu búyào diàoduì",
-        wordChips = listOf("请:Qǐng", "各位:gèwèi", "游客:yóukè", "紧紧:jǐnjǐn", "跟随:gēnsuí", "导游:dǎoyóu", "不要:búyào", "掉队:diàoduì"),
+        wordChips = listOf("请:Qǐng", "不要:búyào", "掉队:diàoduì", "游客:yóukè", "各位:gèwèi", "紧紧:jǐnjǐn", "跟随:gēnsuí", "导游:dǎoyóu"),
         correctAnswer = "请,各位,游客,紧紧,跟随,导游,不要,掉队",
         illustrationRes = 0,
         audioToSpeak = "请各位游客紧紧跟随导游不要掉队。"
@@ -140,7 +140,7 @@ val bab245Stage6Part1Exercises = listOf(
         targetTranslation = "Salah memanggil nama orang lain sungguh sangat canggung.",
         targetHanzi = "叫错 别人 的 名字 真是 太 尴尬 了",
         targetPinyin = "Jiàocuò biérén de míngzi zhēnshì tài gāngà le",
-        wordChips = listOf("叫错:Jiàocuò", "别人:biérén", "的:de", "名字:míngzi", "真是:zhēnshì", "太:tài", "尴尬:gāngà", "了:le"),
+        wordChips = listOf("了:le", "尴尬:gāngà", "真是:zhēnshì", "叫错:Jiàocuò", "的:de", "别人:biérén", "名字:míngzi", "太:tài"),
         correctAnswer = "叫错,别人,的,名字,真是,太,尴尬,了",
         audioToSpeak = "叫错别人的名字真是太尴尬了。"
     )
@@ -255,7 +255,7 @@ val bab245Stage6Part2Exercises = listOf(
         targetPinyin = "Zhōumò hěnduō shìmín xǐhuan qù shuǐkù biān diàoyú",
         targetTranslation = "Akhir pekan banyak warga suka memancing di tepi waduk.",
         sentenceWithBlank = "Akhir pekan banyak warga suka memancing di tepi waduk. (arti 尴尬 = ________)",
-        options = listOf("canggung", "gudang", "menyimpan persediaan", "menyimpan data"),
+        options = listOf("canggung", "menyimpan data", "gudang", "menyimpan persediaan"),
         correctAnswer = "canggung",
         audioToSpeak = "周末很多市民喜欢去水库边钓鱼。"
     ),
@@ -266,7 +266,7 @@ val bab245Stage6Part2Exercises = listOf(
         targetTranslation = "Akhir pekan banyak warga suka memancing di tepi waduk.",
         targetHanzi = "周末 很多 市民 喜欢 去 水库 边 钓鱼",
         targetPinyin = "Zhōumò hěnduō shìmín xǐhuan qù shuǐkù biān diàoyú",
-        wordChips = listOf("周末:Zhōumò", "很多:hěnduō", "市民:shìmín", "喜欢:xǐhuan", "去:qù", "水库:shuǐkù", "边:biān", "钓鱼:diàoyú"),
+        wordChips = listOf("周末:Zhōumò", "钓鱼:diàoyú", "边:biān", "很多:hěnduō", "市民:shìmín", "水库:shuǐkù", "喜欢:xǐhuan", "去:qù"),
         correctAnswer = "周末,很多,市民,喜欢,去,水库,边,钓鱼",
         illustrationRes = 0,
         audioToSpeak = "周末很多市民喜欢去水库边钓鱼。"
@@ -278,7 +278,7 @@ val bab245Stage6Part2Exercises = listOf(
         targetTranslation = "Anak anjing setiap hari mengikuti pemiliknya berjalan-jalan di taman.",
         targetHanzi = "小狗 每天 都 跟随 主人 去 公园 散步",
         targetPinyin = "Xiǎogǒu měitiān dōu gēnsuí zhǔrén qù gōngyuán sànbù",
-        wordChips = listOf("小狗:Xiǎogǒu", "每天:měitiān", "都:dōu", "跟随:gēnsuí", "主人:zhǔrén", "去:qù", "公园:gōngyuán", "散步:sànbù"),
+        wordChips = listOf("主人:zhǔrén", "都:dōu", "公园:gōngyuán", "每天:měitiān", "去:qù", "小狗:Xiǎogǒu", "散步:sànbù", "跟随:gēnsuí"),
         correctAnswer = "小狗,每天,都,跟随,主人,去,公园,散步",
         audioToSpeak = "小狗每天都跟随主人去公园散步。"
     )

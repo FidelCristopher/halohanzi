@@ -117,7 +117,7 @@ val bab275Stage2Part1Exercises = listOf(
         targetPinyin = "Zǎoshang bādiǎn shì shàngbān jiāotōng gāofēng róngyì dǔchē",
         targetTranslation = "Pukul delapan pagi adalah jam sibuk berangkat kerja, mudah macet.",
         sentenceWithBlank = "Pukul delapan pagi adalah jam sibuk berangkat kerja, mudah macet. (arti 高峰 = ________)",
-        options = listOf("puncak", "menguasai dengan mahir", "konsisten", "tingkatan"),
+        options = listOf("puncak", "konsisten", "menguasai dengan mahir", "tingkatan"),
         correctAnswer = "puncak",
         audioToSpeak = "早上八点是上班交通高峰容易堵车。"
     ),
@@ -128,7 +128,7 @@ val bab275Stage2Part1Exercises = listOf(
         targetTranslation = "Pukul delapan pagi adalah jam sibuk berangkat kerja, mudah macet.",
         targetHanzi = "早上 八点 是 上班 交通 高峰 容易 堵车",
         targetPinyin = "Zǎoshang bādiǎn shì shàngbān jiāotōng gāofēng róngyì dǔchē",
-        wordChips = listOf("早上:Zǎoshang", "八点:bādiǎn", "是:shì", "上班:shàngbān", "交通:jiāotōng", "高峰:gāofēng", "容易:róngyì", "堵车:dǔchē"),
+        wordChips = listOf("容易:róngyì", "八点:bādiǎn", "堵车:dǔchē", "高峰:gāofēng", "早上:Zǎoshang", "交通:jiāotōng", "是:shì", "上班:shàngbān"),
         correctAnswer = "早上,八点,是,上班,交通,高峰,容易,堵车",
         illustrationRes = 0,
         audioToSpeak = "早上八点是上班交通高峰容易堵车。"
@@ -140,7 +140,7 @@ val bab275Stage2Part1Exercises = listOf(
         targetTranslation = "Berdiri di puncak gunung memandang lautan awan, pemandangannya megah.",
         targetHanzi = "站在 山峰 顶上 俯瞰 云海 景色 非常 壮观",
         targetPinyin = "Zhànzài shānfēng dǐngshàng fǔkàn yúnhǎi jǐngsè fēicháng zhuàngguān",
-        wordChips = listOf("站在:Zhànzài", "山峰:shānfēng", "顶上:dǐngshàng", "俯瞰:fǔkàn", "云海:yúnhǎi", "景色:jǐngsè", "非常:fēicháng", "壮观:zhuàngguān"),
+        wordChips = listOf("云海:yúnhǎi", "顶上:dǐngshàng", "俯瞰:fǔkàn", "景色:jǐngsè", "壮观:zhuàngguān", "站在:Zhànzài", "山峰:shānfēng", "非常:fēicháng"),
         correctAnswer = "站在,山峰,顶上,俯瞰,云海,景色,非常,壮观",
         audioToSpeak = "站在山峰顶上俯瞰云海景色非常壮观。"
     )
@@ -255,7 +255,7 @@ val bab275Stage2Part2Exercises = listOf(
         targetPinyin = "Jiānchí pǎowán zuìhòu yìgōnglǐ wǒ zhōngyú chōngguò zhōngdiǎn",
         targetTranslation = "Bertahan berlari satu kilometer terakhir, saya akhirnya melewati garis finis.",
         sentenceWithBlank = "Bertahan berlari satu kilometer terakhir, saya akhirnya melewati garis finis. (arti 山峰 = ________)",
-        options = listOf("puncak gunung", "menguasai dengan mahir", "konsisten", "tingkatan"),
+        options = listOf("puncak gunung", "konsisten", "menguasai dengan mahir", "tingkatan"),
         correctAnswer = "puncak gunung",
         audioToSpeak = "坚持跑完最后一公里我终于冲过终点。"
     ),
@@ -266,7 +266,7 @@ val bab275Stage2Part2Exercises = listOf(
         targetTranslation = "Bertahan berlari satu kilometer terakhir, saya akhirnya melewati garis finis.",
         targetHanzi = "坚持 跑完 最后 一公里 我 终于 冲过 终点",
         targetPinyin = "Jiānchí pǎowán zuìhòu yìgōnglǐ wǒ zhōngyú chōngguò zhōngdiǎn",
-        wordChips = listOf("坚持:Jiānchí", "跑完:pǎowán", "最后:zuìhòu", "一公里:yìgōnglǐ", "我:wǒ", "终于:zhōngyú", "冲过:chōngguò", "终点:zhōngdiǎn"),
+        wordChips = listOf("一公里:yìgōnglǐ", "坚持:Jiānchí", "终点:zhōngdiǎn", "最后:zuìhòu", "冲过:chōngguò", "跑完:pǎowán", "终于:zhōngyú", "我:wǒ"),
         correctAnswer = "坚持,跑完,最后,一公里,我,终于,冲过,终点",
         illustrationRes = 0,
         audioToSpeak = "坚持跑完最后一公里我终于冲过终点。"
@@ -278,7 +278,7 @@ val bab275Stage2Part2Exercises = listOf(
         targetTranslation = "Menyelesaikan buku ini bukan akhir, melainkan awal baru mahir Mandarin.",
         targetHanzi = "学完 本书 不是 终点 而是 精通 中文 新起点",
         targetPinyin = "Xuéwán běnshū búshì zhōngdiǎn érshì jīngtōng Zhōngwén xīnqǐdiǎn",
-        wordChips = listOf("学完:Xuéwán", "本书:běnshū", "不是:búshì", "终点:zhōngdiǎn", "而是:érshì", "精通:jīngtōng", "中文:Zhōngwén", "新起点:xīnqǐdiǎn"),
+        wordChips = listOf("本书:běnshū", "学完:Xuéwán", "而是:érshì", "不是:búshì", "终点:zhōngdiǎn", "中文:Zhōngwén", "新起点:xīnqǐdiǎn", "精通:jīngtōng"),
         correctAnswer = "学完,本书,不是,终点,而是,精通,中文,新起点",
         audioToSpeak = "学完本书不是终点而是精通中文新起点。"
     )

@@ -117,7 +117,7 @@ val bab247Stage5Part1Exercises = listOf(
         targetPinyin = "Rènhé zhíyè dōu zhídé zūnzhòng bié kànbuqǐ biérén",
         targetTranslation = "Profesi apa pun layak dihormati, jangan meremehkan orang lain.",
         sentenceWithBlank = "Profesi apa pun layak dihormati, jangan meremehkan orang lain. (arti 看得起 = ________)",
-        options = listOf("menghargai", "kasus", "arsip", "mengecek"),
+        options = listOf("arsip", "menghargai", "mengecek", "kasus"),
         correctAnswer = "menghargai",
         audioToSpeak = "任何职业都值得尊重别看不起别人。"
     ),
@@ -128,7 +128,7 @@ val bab247Stage5Part1Exercises = listOf(
         targetTranslation = "Profesi apa pun layak dihormati, jangan meremehkan orang lain.",
         targetHanzi = "任何 职业 都 值得 尊重 别 看不起 别人",
         targetPinyin = "Rènhé zhíyè dōu zhídé zūnzhòng bié kànbuqǐ biérén",
-        wordChips = listOf("任何:Rènhé", "职业:zhíyè", "都:dōu", "值得:zhídé", "尊重:zūnzhòng", "别:bié", "看不起:kànbuqǐ", "别人:biérén"),
+        wordChips = listOf("都:dōu", "值得:zhídé", "任何:Rènhé", "尊重:zūnzhòng", "职业:zhíyè", "别:bié", "别人:biérén", "看不起:kànbuqǐ"),
         correctAnswer = "任何,职业,都,值得,尊重,别,看不起,别人",
         illustrationRes = 0,
         audioToSpeak = "任何职业都值得尊重别看不起别人。"
@@ -140,7 +140,7 @@ val bab247Stage5Part1Exercises = listOf(
         targetTranslation = "Terima kasih sudah sangat menghargai saya dan mempercayakan tugas berat ini.",
         targetHanzi = "谢谢 你 这么 看得起 我把 重任 交给 我",
         targetPinyin = "Xièxie nǐ zhème kàndeqǐ wǒbǎ zhòngrèn jiāogěi wǒ",
-        wordChips = listOf("谢谢:Xièxie", "你:nǐ", "这么:zhème", "看得起:kàndeqǐ", "我把:wǒbǎ", "重任:zhòngrèn", "交给:jiāogěi", "我:wǒ"),
+        wordChips = listOf("交给:jiāogěi", "看得起:kàndeqǐ", "重任:zhòngrèn", "你:nǐ", "这么:zhème", "我把:wǒbǎ", "谢谢:Xièxie", "我:wǒ"),
         correctAnswer = "谢谢,你,这么,看得起,我把,重任,交给,我",
         audioToSpeak = "谢谢你这么看得起我把重任交给我。"
     )
@@ -255,7 +255,7 @@ val bab247Stage5Part2Exercises = listOf(
         targetPinyin = "Jìnjǐnián hùwài lùyíng zài niánqīngrén zhōng xùnsù xīngqǐ",
         targetTranslation = "Beberapa tahun ini berkemah di alam terbuka cepat populer di kalangan anak muda.",
         sentenceWithBlank = "Beberapa tahun ini berkemah di alam terbuka cepat populer di kalangan anak muda. (arti 看不起 = ________)",
-        options = listOf("meremehkan", "kasus", "arsip", "mengecek"),
+        options = listOf("mengecek", "meremehkan", "kasus", "arsip"),
         correctAnswer = "meremehkan",
         audioToSpeak = "近几年户外露营在年轻人中迅速兴起。"
     ),
@@ -266,7 +266,7 @@ val bab247Stage5Part2Exercises = listOf(
         targetTranslation = "Beberapa tahun ini berkemah di alam terbuka cepat populer di kalangan anak muda.",
         targetHanzi = "近几年 户外 露营 在 年轻人 中 迅速 兴起",
         targetPinyin = "Jìnjǐnián hùwài lùyíng zài niánqīngrén zhōng xùnsù xīngqǐ",
-        wordChips = listOf("近几年:Jìnjǐnián", "户外:hùwài", "露营:lùyíng", "在:zài", "年轻人:niánqīngrén", "中:zhōng", "迅速:xùnsù", "兴起:xīngqǐ"),
+        wordChips = listOf("迅速:xùnsù", "年轻人:niánqīngrén", "户外:hùwài", "露营:lùyíng", "中:zhōng", "近几年:Jìnjǐnián", "兴起:xīngqǐ", "在:zài"),
         correctAnswer = "近几年,户外,露营,在,年轻人,中,迅速,兴起",
         illustrationRes = 0,
         audioToSpeak = "近几年户外露营在年轻人中迅速兴起。"
@@ -278,7 +278,7 @@ val bab247Stage5Part2Exercises = listOf(
         targetTranslation = "Hidup bekerja keras dengan kemampuan sendiri dihormati semua orang.",
         targetHanzi = "凭 自己 本事 努力 生活 大家 都 看得起",
         targetPinyin = "Píng zìjǐ běnshi nǔlì shēnghuó dàjiā dōu kàndeqǐ",
-        wordChips = listOf("凭:Píng", "自己:zìjǐ", "本事:běnshi", "努力:nǔlì", "生活:shēnghuó", "大家:dàjiā", "都:dōu", "看得起:kàndeqǐ"),
+        wordChips = listOf("自己:zìjǐ", "生活:shēnghuó", "本事:běnshi", "凭:Píng", "都:dōu", "大家:dàjiā", "看得起:kàndeqǐ", "努力:nǔlì"),
         correctAnswer = "凭,自己,本事,努力,生活,大家,都,看得起",
         audioToSpeak = "凭自己本事努力生活大家都看得起。"
     )

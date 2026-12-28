@@ -117,7 +117,7 @@ val bab275Stage7Part1Exercises = listOf(
         targetPinyin = "Tàibàngla wǒmen zhōngyú xuéwán quánbù liùjí kèchéng la",
         targetTranslation = "Hebat sekali, kita akhirnya menyelesaikan seluruh kursus HSK 6!",
         sentenceWithBlank = "Hebat sekali, kita akhirnya menyelesaikan seluruh kursus HSK 6! (arti 啦 = ________)",
-        options = listOf("lah", "menguasai dengan mahir", "konsisten", "tingkatan"),
+        options = listOf("tingkatan", "lah", "konsisten", "menguasai dengan mahir"),
         correctAnswer = "lah",
         audioToSpeak = "太棒啦我们终于学完全部六级课程啦。"
     ),
@@ -128,7 +128,7 @@ val bab275Stage7Part1Exercises = listOf(
         targetTranslation = "Hebat sekali, kita akhirnya menyelesaikan seluruh kursus HSK 6!",
         targetHanzi = "太棒啦 我们 终于 学完 全部 六级 课程 啦",
         targetPinyin = "Tàibàngla wǒmen zhōngyú xuéwán quánbù liùjí kèchéng la",
-        wordChips = listOf("太棒啦:Tàibàngla", "我们:wǒmen", "终于:zhōngyú", "学完:xuéwán", "全部:quánbù", "六级:liùjí", "课程:kèchéng", "啦:la"),
+        wordChips = listOf("太棒啦:Tàibàngla", "六级:liùjí", "课程:kèchéng", "我们:wǒmen", "啦:la", "终于:zhōngyú", "学完:xuéwán", "全部:quánbù"),
         correctAnswer = "太棒啦,我们,终于,学完,全部,六级,课程,啦",
         illustrationRes = 0,
         audioToSpeak = "太棒啦我们终于学完全部六级课程啦。"
@@ -140,7 +140,7 @@ val bab275Stage7Part1Exercises = listOf(
         targetTranslation = "Sesama sahabat saling membantu itu sudah sewajarnya dong.",
         targetHanzi = "好朋友 之间 互相 帮忙 是 应该 的 嘛",
         targetPinyin = "Hǎopéngyou zhījiān hùxiāng bāngmáng shì yīnggāi de ma",
-        wordChips = listOf("好朋友:Hǎopéngyou", "之间:zhījiān", "互相:hùxiāng", "帮忙:bāngmáng", "是:shì", "应该:yīnggāi", "的:de", "嘛:ma"),
+        wordChips = listOf("是:shì", "之间:zhījiān", "嘛:ma", "互相:hùxiāng", "帮忙:bāngmáng", "应该:yīnggāi", "好朋友:Hǎopéngyou", "的:de"),
         correctAnswer = "好朋友,之间,互相,帮忙,是,应该,的,嘛",
         audioToSpeak = "好朋友之间互相帮忙是应该的嘛。"
     )
@@ -255,7 +255,7 @@ val bab275Stage7Part2Exercises = listOf(
         targetPinyin = "Biékèqi ma xiàcì lái wǒjiā yídìng duōwán huìr",
         targetTranslation = "Jangan sungkan dong, lain kali main ke rumahku lebih lama ya.",
         sentenceWithBlank = "Jangan sungkan dong, lain kali main ke rumahku lebih lama ya. (arti 啦 = ________)",
-        options = listOf("lah", "menguasai dengan mahir", "konsisten", "tingkatan"),
+        options = listOf("konsisten", "lah", "tingkatan", "menguasai dengan mahir"),
         correctAnswer = "lah",
         audioToSpeak = "别客气嘛下次来我家一定多玩会儿。"
     ),
@@ -266,7 +266,7 @@ val bab275Stage7Part2Exercises = listOf(
         targetTranslation = "Jangan sungkan dong, lain kali main ke rumahku lebih lama ya.",
         targetHanzi = "别客气 嘛 下次 来 我家 一定 多玩 会儿",
         targetPinyin = "Biékèqi ma xiàcì lái wǒjiā yídìng duōwán huìr",
-        wordChips = listOf("别客气:Biékèqi", "嘛:ma", "下次:xiàcì", "来:lái", "我家:wǒjiā", "一定:yídìng", "多玩:duōwán", "会儿:huìr"),
+        wordChips = listOf("一定:yídìng", "会儿:huìr", "别客气:Biékèqi", "嘛:ma", "来:lái", "多玩:duōwán", "下次:xiàcì", "我家:wǒjiā"),
         correctAnswer = "别客气,嘛,下次,来,我家,一定,多玩,会儿",
         illustrationRes = 0,
         audioToSpeak = "别客气嘛下次来我家一定多玩会儿。"
@@ -278,7 +278,7 @@ val bab275Stage7Part2Exercises = listOf(
         targetTranslation = "Ayo berangkat, semoga perjalanan baru kita lancar jaya!",
         targetHanzi = "出发 啦 祝 我们的 新 旅程 一路 顺风",
         targetPinyin = "Chūfā la zhù wǒmende xīn lǚchéng yílù shùnfēng",
-        wordChips = listOf("出发:Chūfā", "啦:la", "祝:zhù", "我们的:wǒmende", "新:xīn", "旅程:lǚchéng", "一路:yílù", "顺风:shùnfēng"),
+        wordChips = listOf("新:xīn", "顺风:shùnfēng", "我们的:wǒmende", "啦:la", "出发:Chūfā", "祝:zhù", "旅程:lǚchéng", "一路:yílù"),
         correctAnswer = "出发,啦,祝,我们的,新,旅程,一路,顺风",
         audioToSpeak = "出发啦祝我们的新旅程一路顺风。"
     )

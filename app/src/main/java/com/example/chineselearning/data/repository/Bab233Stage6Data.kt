@@ -128,7 +128,7 @@ val bab233Stage6Part1Exercises = listOf(
         targetTranslation = "Di dalam kampus baru dibangun satu gedung perkuliahan.",
         targetHanzi = "校园 里 新 盖 了 一 栋 教学楼",
         targetPinyin = "Xiàoyuán lǐ xīn gài le yí dòng jiàoxuélóu",
-        wordChips = listOf("校园:Xiàoyuán", "里:lǐ", "新:xīn", "盖:gài", "了:le", "一:yí", "栋:dòng", "教学楼:jiàoxuélóu"),
+        wordChips = listOf("里:lǐ", "校园:Xiàoyuán", "了:le", "教学楼:jiàoxuélóu", "栋:dòng", "一:yí", "新:xīn", "盖:gài"),
         correctAnswer = "校园,里,新,盖,了,一,栋,教学楼",
         illustrationRes = 0,
         audioToSpeak = "校园里新盖了一栋教学楼。"
@@ -140,7 +140,7 @@ val bab233Stage6Part1Exercises = listOf(
         targetTranslation = "Setelah melalui satu babak usaha keras, dia akhirnya berhasil.",
         targetHanzi = "经过 一 番 努力 他 终于 成功 了",
         targetPinyin = "Jīngguò yì fān nǔlì tā zhōngyú chénggōng le",
-        wordChips = listOf("经过:Jīngguò", "一:yì", "番:fān", "努力:nǔlì", "他:tā", "终于:zhōngyú", "成功:chénggōng", "了:le"),
+        wordChips = listOf("终于:zhōngyú", "他:tā", "经过:Jīngguò", "一:yì", "成功:chénggōng", "番:fān", "了:le", "努力:nǔlì"),
         correctAnswer = "经过,一,番,努力,他,终于,成功,了",
         audioToSpeak = "经过一番努力他终于成功了。"
     )
@@ -255,7 +255,7 @@ val bab233Stage6Part2Exercises = listOf(
         targetPinyin = "Bǐsài yǐjīng jìnxíng dào zuìhòu yì lún le",
         targetTranslation = "Pertandingan sudah memasuki putaran terakhir.",
         sentenceWithBlank = "Pertandingan sudah memasuki putaran terakhir. (arti 番 = ________)",
-        options = listOf("kali", "mengukur", "menguji", "akurat dan tepat"),
+        options = listOf("kali", "akurat dan tepat", "mengukur", "menguji"),
         correctAnswer = "kali",
         audioToSpeak = "比赛已经进行到最后一轮了。"
     ),
@@ -266,7 +266,7 @@ val bab233Stage6Part2Exercises = listOf(
         targetTranslation = "Pertandingan sudah memasuki putaran terakhir.",
         targetHanzi = "比赛 已经 进行 到 最后 一 轮 了",
         targetPinyin = "Bǐsài yǐjīng jìnxíng dào zuìhòu yì lún le",
-        wordChips = listOf("比赛:Bǐsài", "已经:yǐjīng", "进行:jìnxíng", "到:dào", "最后:zuìhòu", "一:yì", "轮:lún", "了:le"),
+        wordChips = listOf("轮:lún", "到:dào", "了:le", "最后:zuìhòu", "一:yì", "比赛:Bǐsài", "进行:jìnxíng", "已经:yǐjīng"),
         correctAnswer = "比赛,已经,进行,到,最后,一,轮,了",
         illustrationRes = 0,
         audioToSpeak = "比赛已经进行到最后一轮了。"
@@ -278,7 +278,7 @@ val bab233Stage6Part2Exercises = listOf(
         targetTranslation = "Gedung tinggi itu adalah perpustakaan pusat kota.",
         targetHanzi = "那 栋 大楼 是 市中心 的 图书馆",
         targetPinyin = "Nà dòng dàlóu shì shìzhōngxīn de túshūguǎn",
-        wordChips = listOf("那:Nà", "栋:dòng", "大楼:dàlóu", "是:shì", "市中心:shìzhōngxīn", "的:de", "图书馆:túshūguǎn"),
+        wordChips = listOf("是:shì", "那:Nà", "栋:dòng", "的:de", "图书馆:túshūguǎn", "市中心:shìzhōngxīn", "大楼:dàlóu"),
         correctAnswer = "那,栋,大楼,是,市中心,的,图书馆",
         audioToSpeak = "那栋大楼是市中心的图书馆。"
     )

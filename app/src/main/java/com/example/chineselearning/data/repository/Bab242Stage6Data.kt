@@ -117,7 +117,7 @@ val bab242Stage6Part1Exercises = listOf(
         targetPinyin = "Míngtiān de huìyì yóu fù jīnglǐ zhǔchí",
         targetTranslation = "Rapat besok akan dipimpin oleh wakil manajer.",
         sentenceWithBlank = "Rapat besok akan dipimpin oleh wakil manajer. (arti 副 = ________)",
-        options = listOf("wakil", "bernegosiasi", "membicarakan", "wawancara"),
+        options = listOf("bernegosiasi", "membicarakan", "wawancara", "wakil"),
         correctAnswer = "wakil",
         audioToSpeak = "明天的会议由副经理主持。"
     ),
@@ -128,7 +128,7 @@ val bab242Stage6Part1Exercises = listOf(
         targetTranslation = "Rapat besok akan dipimpin oleh wakil manajer.",
         targetHanzi = "明天 的 会议 由 副 经理 主持",
         targetPinyin = "Míngtiān de huìyì yóu fù jīnglǐ zhǔchí",
-        wordChips = listOf("明天:Míngtiān", "的:de", "会议:huìyì", "由:yóu", "副:fù", "经理:jīnglǐ", "主持:zhǔchí"),
+        wordChips = listOf("主持:zhǔchí", "明天:Míngtiān", "经理:jīnglǐ", "副:fù", "会议:huìyì", "由:yóu", "的:de"),
         correctAnswer = "明天,的,会议,由,副,经理,主持",
         illustrationRes = 0,
         audioToSpeak = "明天的会议由副经理主持。"
@@ -140,7 +140,7 @@ val bab242Stage6Part1Exercises = listOf(
         targetTranslation = "Mencampur susu dan kopi menghasilkan rasa yang sangat harum.",
         targetHanzi = "把 牛奶 和 咖啡 混合 味道 很 香醇",
         targetPinyin = "Bǎ niúnǎi hé kāfēi hùnhé wèidào hěn xiāngchún",
-        wordChips = listOf("把:Bǎ", "牛奶:niúnǎi", "和:hé", "咖啡:kāfēi", "混合:hùnhé", "味道:wèidào", "很:hěn", "香醇:xiāngchún"),
+        wordChips = listOf("很:hěn", "咖啡:kāfēi", "味道:wèidào", "混合:hùnhé", "把:Bǎ", "和:hé", "香醇:xiāngchún", "牛奶:niúnǎi"),
         correctAnswer = "把,牛奶,和,咖啡,混合,味道,很,香醇",
         audioToSpeak = "把牛奶和咖啡混合味道很香醇。"
     )
@@ -255,7 +255,7 @@ val bab242Stage6Part2Exercises = listOf(
         targetPinyin = "Shǔjià érzi bàomíng cānjiā le kējì xiàlìngyíng",
         targetTranslation = "Liburan musim panas anak laki-laki mendaftar perkemahan sains.",
         sentenceWithBlank = "Liburan musim panas anak laki-laki mendaftar perkemahan sains. (arti 混合 = ________)",
-        options = listOf("mencampur", "bernegosiasi", "membicarakan", "wawancara"),
+        options = listOf("mencampur", "bernegosiasi", "wawancara", "membicarakan"),
         correctAnswer = "mencampur",
         audioToSpeak = "暑假儿子报名参加了科技夏令营。"
     ),
@@ -266,7 +266,7 @@ val bab242Stage6Part2Exercises = listOf(
         targetTranslation = "Liburan musim panas anak laki-laki mendaftar perkemahan sains.",
         targetHanzi = "暑假 儿子 报名 参加 了 科技 夏令营",
         targetPinyin = "Shǔjià érzi bàomíng cānjiā le kējì xiàlìngyíng",
-        wordChips = listOf("暑假:Shǔjià", "儿子:érzi", "报名:bàomíng", "参加:cānjiā", "了:le", "科技:kējì", "夏令营:xiàlìngyíng"),
+        wordChips = listOf("夏令营:xiàlìngyíng", "报名:bàomíng", "参加:cānjiā", "科技:kējì", "暑假:Shǔjià", "了:le", "儿子:érzi"),
         correctAnswer = "暑假,儿子,报名,参加,了,科技,夏令营",
         illustrationRes = 0,
         audioToSpeak = "暑假儿子报名参加了科技夏令营。"
@@ -278,7 +278,7 @@ val bab242Stage6Part2Exercises = listOf(
         targetTranslation = "Dia baru saja dipromosikan menjadi wakil presiden perusahaan.",
         targetHanzi = "他 刚 被 提拔 为 公司 副 总裁",
         targetPinyin = "Tā gāng bèi tíbá wéi gōngsī fù zǒngcái",
-        wordChips = listOf("他:Tā", "刚:gāng", "被:bèi", "提拔:tíbá", "为:wéi", "公司:gōngsī", "副:fù", "总裁:zǒngcái"),
+        wordChips = listOf("提拔:tíbá", "刚:gāng", "总裁:zǒngcái", "被:bèi", "公司:gōngsī", "为:wéi", "副:fù", "他:Tā"),
         correctAnswer = "他,刚,被,提拔,为,公司,副,总裁",
         audioToSpeak = "他刚被提拔为公司副总裁。"
     )

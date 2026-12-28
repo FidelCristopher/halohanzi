@@ -117,7 +117,7 @@ val bab244Stage1Part1Exercises = listOf(
         targetPinyin = "Hěnduō shǒujī chǎngshāng jīnnián tuīchūle zhédiépíng shǒujī",
         targetTranslation = "Banyak produsen ponsel tahun ini merilis ponsel layar lipat.",
         sentenceWithBlank = "Banyak produsen ponsel tahun ini merilis ponsel layar lipat. (arti 厂商 = ________)",
-        options = listOf("pabrikan", "mendirikan usaha", "memperluas", "mengalami kerugian"),
+        options = listOf("mengalami kerugian", "memperluas", "mendirikan usaha", "pabrikan"),
         correctAnswer = "pabrikan",
         audioToSpeak = "很多手机厂商今年推出了折叠屏手机。"
     ),
@@ -128,7 +128,7 @@ val bab244Stage1Part1Exercises = listOf(
         targetTranslation = "Banyak produsen ponsel tahun ini merilis ponsel layar lipat.",
         targetHanzi = "很多 手机 厂商 今年 推出了 折叠屏 手机",
         targetPinyin = "Hěnduō shǒujī chǎngshāng jīnnián tuīchūle zhédiépíng shǒujī",
-        wordChips = listOf("很多:Hěnduō", "手机:shǒujī", "厂商:chǎngshāng", "今年:jīnnián", "推出了:tuīchūle", "折叠屏:zhédiépíng", "手机:shǒujī"),
+        wordChips = listOf("今年:jīnnián", "很多:Hěnduō", "手机:shǒujī", "推出了:tuīchūle", "厂商:chǎngshāng", "折叠屏:zhédiépíng", "手机:shǒujī"),
         correctAnswer = "很多,手机,厂商,今年,推出了,折叠屏,手机",
         illustrationRes = 0,
         audioToSpeak = "很多手机厂商今年推出了折叠屏手机。"
@@ -140,7 +140,7 @@ val bab244Stage1Part1Exercises = listOf(
         targetTranslation = "Setelah lulus kuliah, dia mendirikan studio bersama temannya.",
         targetHanzi = "大学毕业 后 他 和 朋友 创办 了 工作室",
         targetPinyin = "Dàxuébìyè hòu tā hé péngyou chuàngbàn le gōngzuòshì",
-        wordChips = listOf("大学毕业:Dàxuébìyè", "后:hòu", "他:tā", "和:hé", "朋友:péngyou", "创办:chuàngbàn", "了:le", "工作室:gōngzuòshì"),
+        wordChips = listOf("了:le", "后:hòu", "他:tā", "和:hé", "朋友:péngyou", "大学毕业:Dàxuébìyè", "创办:chuàngbàn", "工作室:gōngzuòshì"),
         correctAnswer = "大学毕业,后,他,和,朋友,创办,了,工作室",
         audioToSpeak = "大学毕业后他和朋友创办了工作室。"
     )
@@ -255,7 +255,7 @@ val bab244Stage1Part2Exercises = listOf(
         targetPinyin = "Gōngsī jìhuà míngnián bǎ yèwù kuòzhǎn dào Dōngnányà",
         targetTranslation = "Perusahaan berencana memperluas bisnis ke Asia Tenggara tahun depan.",
         sentenceWithBlank = "Perusahaan berencana memperluas bisnis ke Asia Tenggara tahun depan. (arti 创办 = ________)",
-        options = listOf("mendirikan usaha", "pabrikan", "memperluas", "mengalami kerugian"),
+        options = listOf("mendirikan usaha", "mengalami kerugian", "memperluas", "pabrikan"),
         correctAnswer = "mendirikan usaha",
         audioToSpeak = "公司计划明年把业务扩展到东南亚。"
     ),
@@ -266,7 +266,7 @@ val bab244Stage1Part2Exercises = listOf(
         targetTranslation = "Perusahaan berencana memperluas bisnis ke Asia Tenggara tahun depan.",
         targetHanzi = "公司 计划 明年 把 业务 扩展 到 东南亚",
         targetPinyin = "Gōngsī jìhuà míngnián bǎ yèwù kuòzhǎn dào Dōngnányà",
-        wordChips = listOf("公司:Gōngsī", "计划:jìhuà", "明年:míngnián", "把:bǎ", "业务:yèwù", "扩展:kuòzhǎn", "到:dào", "东南亚:Dōngnányà"),
+        wordChips = listOf("东南亚:Dōngnányà", "计划:jìhuà", "扩展:kuòzhǎn", "业务:yèwù", "明年:míngnián", "公司:Gōngsī", "把:bǎ", "到:dào"),
         correctAnswer = "公司,计划,明年,把,业务,扩展,到,东南亚",
         illustrationRes = 0,
         audioToSpeak = "公司计划明年把业务扩展到东南亚。"
@@ -278,7 +278,7 @@ val bab244Stage1Part2Exercises = listOf(
         targetTranslation = "Banyak membaca dapat terus memperluas wawasan kita.",
         targetHanzi = "多 读书 可以 不断 扩展 我们 的 视野",
         targetPinyin = "Duō dúshū kěyǐ búduàn kuòzhǎn wǒmen de shìyě",
-        wordChips = listOf("多:Duō", "读书:dúshū", "可以:kěyǐ", "不断:búduàn", "扩展:kuòzhǎn", "我们:wǒmen", "的:de", "视野:shìyě"),
+        wordChips = listOf("读书:dúshū", "我们:wǒmen", "的:de", "可以:kěyǐ", "扩展:kuòzhǎn", "多:Duō", "视野:shìyě", "不断:búduàn"),
         correctAnswer = "多,读书,可以,不断,扩展,我们,的,视野",
         audioToSpeak = "多读书可以不断扩展我们的视野。"
     )

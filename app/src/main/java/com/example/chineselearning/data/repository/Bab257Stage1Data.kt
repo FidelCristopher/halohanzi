@@ -117,7 +117,7 @@ val bab257Stage1Part1Exercises = listOf(
         targetPinyin = "Māma cóngxiǎo jiù jiāo wǒ bèisòng gǔdài shīcí",
         targetTranslation = "Ibu sejak kecil mengajari saya menghafal puisi klasik.",
         sentenceWithBlank = "Ibu sejak kecil mengajari saya menghafal puisi klasik. (arti 诗词 = ________)",
-        options = listOf("puisi klasik", "puisi", "prosa", "naskah artikel"),
+        options = listOf("puisi", "prosa", "puisi klasik", "naskah artikel"),
         correctAnswer = "puisi klasik",
         audioToSpeak = "妈妈从小就教我背诵古代诗词。"
     ),
@@ -128,7 +128,7 @@ val bab257Stage1Part1Exercises = listOf(
         targetTranslation = "Ibu sejak kecil mengajari saya menghafal puisi klasik.",
         targetHanzi = "妈妈 从小 就 教 我 背诵 古代 诗词",
         targetPinyin = "Māma cóngxiǎo jiù jiāo wǒ bèisòng gǔdài shīcí",
-        wordChips = listOf("妈妈:Māma", "从小:cóngxiǎo", "就:jiù", "教:jiāo", "我:wǒ", "背诵:bèisòng", "古代:gǔdài", "诗词:shīcí"),
+        wordChips = listOf("就:jiù", "从小:cóngxiǎo", "我:wǒ", "诗词:shīcí", "古代:gǔdài", "妈妈:Māma", "教:jiāo", "背诵:bèisòng"),
         correctAnswer = "妈妈,从小,就,教,我,背诵,古代,诗词",
         illustrationRes = 0,
         audioToSpeak = "妈妈从小就教我背诵古代诗词。"
@@ -140,7 +140,7 @@ val bab257Stage1Part1Exercises = listOf(
         targetTranslation = "Saya suka membaca puisi modern di dalam kafe.",
         targetHanzi = "我 喜欢 在 咖啡馆 里 读 现代 诗歌",
         targetPinyin = "Wǒ xǐhuan zài kāfēiguǎn lǐ dú xiàndài shīgē",
-        wordChips = listOf("我:Wǒ", "喜欢:xǐhuan", "在:zài", "咖啡馆:kāfēiguǎn", "里:lǐ", "读:dú", "现代:xiàndài", "诗歌:shīgē"),
+        wordChips = listOf("里:lǐ", "我:Wǒ", "现代:xiàndài", "读:dú", "在:zài", "喜欢:xǐhuan", "诗歌:shīgē", "咖啡馆:kāfēiguǎn"),
         correctAnswer = "我,喜欢,在,咖啡馆,里,读,现代,诗歌",
         audioToSpeak = "我喜欢在咖啡馆里读现代诗歌。"
     )
@@ -255,7 +255,7 @@ val bab257Stage1Part2Exercises = listOf(
         targetPinyin = "Zhèwèi zuòjiāde sǎnwén yǔyán yōuměi dúzhe hěn wēnnuǎn",
         targetTranslation = "Prosa penulis ini bahasanya indah dan terasa hangat saat dibaca.",
         sentenceWithBlank = "Prosa penulis ini bahasanya indah dan terasa hangat saat dibaca. (arti 诗歌 = ________)",
-        options = listOf("puisi", "puisi klasik", "prosa", "naskah artikel"),
+        options = listOf("prosa", "naskah artikel", "puisi klasik", "puisi"),
         correctAnswer = "puisi",
         audioToSpeak = "这位作家的散文语言优美读着很温暖。"
     ),
@@ -266,7 +266,7 @@ val bab257Stage1Part2Exercises = listOf(
         targetTranslation = "Prosa penulis ini bahasanya indah dan terasa hangat saat dibaca.",
         targetHanzi = "这位 作家的 散文 语言 优美 读着 很 温暖",
         targetPinyin = "Zhèwèi zuòjiāde sǎnwén yǔyán yōuměi dúzhe hěn wēnnuǎn",
-        wordChips = listOf("这位:Zhèwèi", "作家的:zuòjiāde", "散文:sǎnwén", "语言:yǔyán", "优美:yōuměi", "读着:dúzhe", "很:hěn", "温暖:wēnnuǎn"),
+        wordChips = listOf("优美:yōuměi", "作家的:zuòjiāde", "这位:Zhèwèi", "语言:yǔyán", "散文:sǎnwén", "温暖:wēnnuǎn", "很:hěn", "读着:dúzhe"),
         correctAnswer = "这位,作家的,散文,语言,优美,读着,很,温暖",
         illustrationRes = 0,
         audioToSpeak = "这位作家的散文语言优美读着很温暖。"
@@ -278,7 +278,7 @@ val bab257Stage1Part2Exercises = listOf(
         targetTranslation = "Akhir pekan toko buku mengadakan acara pembacaan puisi.",
         targetHanzi = "周末 书店 举办 了 一场 诗歌 朗诵会",
         targetPinyin = "Zhōumò shūdiàn jǔbàn le yìchǎng shīgē lǎngsònghuì",
-        wordChips = listOf("周末:Zhōumò", "书店:shūdiàn", "举办:jǔbàn", "了:le", "一场:yìchǎng", "诗歌:shīgē", "朗诵会:lǎngsònghuì"),
+        wordChips = listOf("朗诵会:lǎngsònghuì", "书店:shūdiàn", "一场:yìchǎng", "诗歌:shīgē", "举办:jǔbàn", "周末:Zhōumò", "了:le"),
         correctAnswer = "周末,书店,举办,了,一场,诗歌,朗诵会",
         audioToSpeak = "周末书店举办了一场诗歌朗诵会。"
     )

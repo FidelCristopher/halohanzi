@@ -117,7 +117,7 @@ val bab241Stage6Part1Exercises = listOf(
         targetPinyin = "Fènnù shí xiān shēnhūxī ràngzìjǐ lěngjìng xiàlái",
         targetTranslation = "Saat marah, tarik napas dalam dulu agar diri sendiri tenang.",
         sentenceWithBlank = "Saat marah, tarik napas dalam dulu agar diri sendiri tenang. (arti 愤怒 = ________)",
-        options = listOf("marah", "pembagian kerja", "berkoordinasi", "pengawas"),
+        options = listOf("marah", "pengawas", "pembagian kerja", "berkoordinasi"),
         correctAnswer = "marah",
         audioToSpeak = "愤怒时先深呼吸让自己冷静下来。"
     ),
@@ -128,7 +128,7 @@ val bab241Stage6Part1Exercises = listOf(
         targetTranslation = "Saat marah, tarik napas dalam dulu agar diri sendiri tenang.",
         targetHanzi = "愤怒 时 先 深呼吸 让自己 冷静 下来",
         targetPinyin = "Fènnù shí xiān shēnhūxī ràngzìjǐ lěngjìng xiàlái",
-        wordChips = listOf("愤怒:Fènnù", "时:shí", "先:xiān", "深呼吸:shēnhūxī", "让自己:ràngzìjǐ", "冷静:lěngjìng", "下来:xiàlái"),
+        wordChips = listOf("深呼吸:shēnhūxī", "先:xiān", "时:shí", "让自己:ràngzìjǐ", "愤怒:Fènnù", "下来:xiàlái", "冷静:lěngjìng"),
         correctAnswer = "愤怒,时,先,深呼吸,让自己,冷静,下来",
         illustrationRes = 0,
         audioToSpeak = "愤怒时先深呼吸让自己冷静下来。"
@@ -140,7 +140,7 @@ val bab241Stage6Part1Exercises = listOf(
         targetTranslation = "Dia memenangkan medali emas pada cabang menembak Olimpiade.",
         targetHanzi = "他 在 奥运会 射击 比赛 中 赢得 金牌",
         targetPinyin = "Tā zài Àoyùnhuì shèjī bǐsài zhōng yíngdé jīnpái",
-        wordChips = listOf("他:Tā", "在:zài", "奥运会:Àoyùnhuì", "射击:shèjī", "比赛:bǐsài", "中:zhōng", "赢得:yíngdé", "金牌:jīnpái"),
+        wordChips = listOf("金牌:jīnpái", "射击:shèjī", "在:zài", "比赛:bǐsài", "中:zhōng", "赢得:yíngdé", "奥运会:Àoyùnhuì", "他:Tā"),
         correctAnswer = "他,在,奥运会,射击,比赛,中,赢得,金牌",
         audioToSpeak = "他在奥运会射击比赛中赢得金牌。"
     )
@@ -266,7 +266,7 @@ val bab241Stage6Part2Exercises = listOf(
         targetTranslation = "Saat ulang tahun Ibu, saya memberinya seuntai kalung.",
         targetHanzi = "妈妈 生日 时 我 送了 她 一条 项链",
         targetPinyin = "Māma shēngrì shí wǒ sòngle tā yìtiáo xiàngliàn",
-        wordChips = listOf("妈妈:Māma", "生日:shēngrì", "时:shí", "我:wǒ", "送了:sòngle", "她:tā", "一条:yìtiáo", "项链:xiàngliàn"),
+        wordChips = listOf("项链:xiàngliàn", "生日:shēngrì", "时:shí", "她:tā", "我:wǒ", "妈妈:Māma", "一条:yìtiáo", "送了:sòngle"),
         correctAnswer = "妈妈,生日,时,我,送了,她,一条,项链",
         illustrationRes = 0,
         audioToSpeak = "妈妈生日时我送了她一条项链。"
@@ -278,7 +278,7 @@ val bab241Stage6Part2Exercises = listOf(
         targetTranslation = "Kalung perak ini terlihat sangat anggun saat dipakai.",
         targetHanzi = "这条 银色 项链 戴 起来 非常 优雅",
         targetPinyin = "Zhètiáo yínsè xiàngliàn dài qǐlái fēicháng yōuyǎ",
-        wordChips = listOf("这条:Zhètiáo", "银色:yínsè", "项链:xiàngliàn", "戴:dài", "起来:qǐlái", "非常:fēicháng", "优雅:yōuyǎ"),
+        wordChips = listOf("起来:qǐlái", "项链:xiàngliàn", "非常:fēicháng", "戴:dài", "银色:yínsè", "这条:Zhètiáo", "优雅:yōuyǎ"),
         correctAnswer = "这条,银色,项链,戴,起来,非常,优雅",
         audioToSpeak = "这条银色项链戴起来非常优雅。"
     )

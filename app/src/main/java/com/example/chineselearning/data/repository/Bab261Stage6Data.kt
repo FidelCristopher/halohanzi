@@ -117,7 +117,7 @@ val bab261Stage6Part1Exercises = listOf(
         targetPinyin = "Zuìjìn shìqū de fángjià qūyú píngwěn méizěnme zhǎng",
         targetTranslation = "Belakangan harga rumah di pusat kota cenderung stabil.",
         sentenceWithBlank = "Belakangan harga rumah di pusat kota cenderung stabil. (arti 房价 = ________)",
-        options = listOf("harga properti", "konsep", "alur pemikiran", "membayangkan"),
+        options = listOf("membayangkan", "harga properti", "alur pemikiran", "konsep"),
         correctAnswer = "harga properti",
         audioToSpeak = "最近市区的房价趋于平稳没怎么涨。"
     ),
@@ -128,7 +128,7 @@ val bab261Stage6Part1Exercises = listOf(
         targetTranslation = "Belakangan harga rumah di pusat kota cenderung stabil.",
         targetHanzi = "最近 市区 的 房价 趋于 平稳 没怎么 涨",
         targetPinyin = "Zuìjìn shìqū de fángjià qūyú píngwěn méizěnme zhǎng",
-        wordChips = listOf("最近:Zuìjìn", "市区:shìqū", "的:de", "房价:fángjià", "趋于:qūyú", "平稳:píngwěn", "没怎么:méizěnme", "涨:zhǎng"),
+        wordChips = listOf("趋于:qūyú", "最近:Zuìjìn", "的:de", "房价:fángjià", "市区:shìqū", "平稳:píngwěn", "没怎么:méizěnme", "涨:zhǎng"),
         correctAnswer = "最近,市区,的,房价,趋于,平稳,没怎么,涨",
         illustrationRes = 0,
         audioToSpeak = "最近市区的房价趋于平稳没怎么涨。"
@@ -140,7 +140,7 @@ val bab261Stage6Part1Exercises = listOf(
         targetTranslation = "Musim dingin saya berencana liburan main ski ke timur laut bersama teman.",
         targetHanzi = "冬天我 计划 和 朋友 去 东北 滑雪 度假",
         targetPinyin = "Dōngtiānwǒ jìhuà hé péngyou qù Dōngběi huáxuě dùjià",
-        wordChips = listOf("冬天我:Dōngtiānwǒ", "计划:jìhuà", "和:hé", "朋友:péngyou", "去:qù", "东北:Dōngběi", "滑雪:huáxuě", "度假:dùjià"),
+        wordChips = listOf("和:hé", "度假:dùjià", "东北:Dōngběi", "计划:jìhuà", "去:qù", "滑雪:huáxuě", "冬天我:Dōngtiānwǒ", "朋友:péngyou"),
         correctAnswer = "冬天我,计划,和,朋友,去,东北,滑雪,度假",
         audioToSpeak = "冬天我计划和朋友去东北滑雪度假。"
     )
@@ -255,7 +255,7 @@ val bab261Stage6Part2Exercises = listOf(
         targetPinyin = "Xìnxī bàozhàde shídài wǒmen yào xuéhuì biànbié zhēnjiǎ",
         targetTranslation = "Di era ledakan informasi, kita harus pintar memilah benar dan salah.",
         sentenceWithBlank = "Di era ledakan informasi, kita harus pintar memilah benar dan salah. (arti 滑雪 = ________)",
-        options = listOf("bermain ski", "konsep", "alur pemikiran", "membayangkan"),
+        options = listOf("alur pemikiran", "konsep", "membayangkan", "bermain ski"),
         correctAnswer = "bermain ski",
         audioToSpeak = "信息爆炸的时代我们要学会辨别真假。"
     ),
@@ -266,7 +266,7 @@ val bab261Stage6Part2Exercises = listOf(
         targetTranslation = "Di era ledakan informasi, kita harus pintar memilah benar dan salah.",
         targetHanzi = "信息 爆炸的 时代 我们 要 学会 辨别 真假",
         targetPinyin = "Xìnxī bàozhàde shídài wǒmen yào xuéhuì biànbié zhēnjiǎ",
-        wordChips = listOf("信息:Xìnxī", "爆炸的:bàozhàde", "时代:shídài", "我们:wǒmen", "要:yào", "学会:xuéhuì", "辨别:biànbié", "真假:zhēnjiǎ"),
+        wordChips = listOf("学会:xuéhuì", "真假:zhēnjiǎ", "爆炸的:bàozhàde", "要:yào", "辨别:biànbié", "时代:shídài", "信息:Xìnxī", "我们:wǒmen"),
         correctAnswer = "信息,爆炸的,时代,我们,要,学会,辨别,真假",
         illustrationRes = 0,
         audioToSpeak = "信息爆炸的时代我们要学会辨别真假。"
@@ -278,7 +278,7 @@ val bab261Stage6Part2Exercises = listOf(
         targetTranslation = "Pertama kali main ski meski jatuh beberapa kali tapi sangat seru.",
         targetHanzi = "第一次 滑雪 虽然 摔了几跤 但 非常 开心",
         targetPinyin = "Dìyīcì huáxuě suīrán shuāilejǐjiāo dàn fēicháng kāixīn",
-        wordChips = listOf("第一次:Dìyīcì", "滑雪:huáxuě", "虽然:suīrán", "摔了几跤:shuāilejǐjiāo", "但:dàn", "非常:fēicháng", "开心:kāixīn"),
+        wordChips = listOf("第一次:Dìyīcì", "开心:kāixīn", "摔了几跤:shuāilejǐjiāo", "但:dàn", "滑雪:huáxuě", "虽然:suīrán", "非常:fēicháng"),
         correctAnswer = "第一次,滑雪,虽然,摔了几跤,但,非常,开心",
         audioToSpeak = "第一次滑雪虽然摔了几跤但非常开心。"
     )

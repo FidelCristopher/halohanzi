@@ -117,7 +117,7 @@ val bab243Stage4Part1Exercises = listOf(
         targetPinyin = "Dàolù liǎng cè zhòngmǎnle gāodàde wútóngshù",
         targetTranslation = "Kedua sisi jalan ditanami penuh pohon besar yang rindang.",
         sentenceWithBlank = "Kedua sisi jalan ditanami penuh pohon besar yang rindang. (arti 侧 = ________)",
-        options = listOf("sisi", "pegawai", "memimpin", "bersemangat maju"),
+        options = listOf("bersemangat maju", "pegawai", "sisi", "memimpin"),
         correctAnswer = "sisi",
         audioToSpeak = "道路两侧种满了高大的梧桐树。"
     ),
@@ -128,7 +128,7 @@ val bab243Stage4Part1Exercises = listOf(
         targetTranslation = "Kedua sisi jalan ditanami penuh pohon besar yang rindang.",
         targetHanzi = "道路 两 侧 种满了 高大的 梧桐树",
         targetPinyin = "Dàolù liǎng cè zhòngmǎnle gāodàde wútóngshù",
-        wordChips = listOf("道路:Dàolù", "两:liǎng", "侧:cè", "种满了:zhòngmǎnle", "高大的:gāodàde", "梧桐树:wútóngshù"),
+        wordChips = listOf("侧:cè", "两:liǎng", "梧桐树:wútóngshù", "种满了:zhòngmǎnle", "高大的:gāodàde", "道路:Dàolù"),
         correctAnswer = "道路,两,侧,种满了,高大的,梧桐树",
         illustrationRes = 0,
         audioToSpeak = "道路两侧种满了高大的梧桐树。"
@@ -140,7 +140,7 @@ val bab243Stage4Part1Exercises = listOf(
         targetTranslation = "Saat makan hidangan Barat, biasanya tangan kiri memegang garpu dan kanan pisau.",
         targetHanzi = "吃 西餐 时 通常 左手 拿叉 右手 拿刀",
         targetPinyin = "Chī xīcān shí tōngcháng zuǒshǒu náchā yòushǒu nádāo",
-        wordChips = listOf("吃:Chī", "西餐:xīcān", "时:shí", "通常:tōngcháng", "左手:zuǒshǒu", "拿叉:náchā", "右手:yòushǒu", "拿刀:nádāo"),
+        wordChips = listOf("拿刀:nádāo", "右手:yòushǒu", "拿叉:náchā", "西餐:xīcān", "通常:tōngcháng", "时:shí", "左手:zuǒshǒu", "吃:Chī"),
         correctAnswer = "吃,西餐,时,通常,左手,拿叉,右手,拿刀",
         audioToSpeak = "吃西餐时通常左手拿叉右手拿刀。"
     )
@@ -255,7 +255,7 @@ val bab243Stage4Part2Exercises = listOf(
         targetPinyin = "Wǎnfàn hòu wǒ ràozhe gōngyuán pǎole sān quān",
         targetTranslation = "Setelah makan malam, saya berlari mengelilingi taman tiga putaran.",
         sentenceWithBlank = "Setelah makan malam, saya berlari mengelilingi taman tiga putaran. (arti 叉 = ________)",
-        options = listOf("garpu", "pegawai", "memimpin", "bersemangat maju"),
+        options = listOf("bersemangat maju", "memimpin", "garpu", "pegawai"),
         correctAnswer = "garpu",
         audioToSpeak = "晚饭后我绕着公园跑了三圈。"
     ),
@@ -266,7 +266,7 @@ val bab243Stage4Part2Exercises = listOf(
         targetTranslation = "Setelah makan malam, saya berlari mengelilingi taman tiga putaran.",
         targetHanzi = "晚饭 后 我 绕着 公园 跑了 三 圈",
         targetPinyin = "Wǎnfàn hòu wǒ ràozhe gōngyuán pǎole sān quān",
-        wordChips = listOf("晚饭:Wǎnfàn", "后:hòu", "我:wǒ", "绕着:ràozhe", "公园:gōngyuán", "跑了:pǎole", "三:sān", "圈:quān"),
+        wordChips = listOf("我:wǒ", "晚饭:Wǎnfàn", "跑了:pǎole", "三:sān", "公园:gōngyuán", "绕着:ràozhe", "圈:quān", "后:hòu"),
         correctAnswer = "晚饭,后,我,绕着,公园,跑了,三,圈",
         illustrationRes = 0,
         audioToSpeak = "晚饭后我绕着公园跑了三圈。"
@@ -278,7 +278,7 @@ val bab243Stage4Part2Exercises = listOf(
         targetTranslation = "Tolong lingkari kosakata penting dengan pena merah.",
         targetHanzi = "请 把 重点 词语 用 红笔 圈 出来",
         targetPinyin = "Qǐng bǎ zhòngdiǎn cíyǔ yòng hóngbǐ quān chūlái",
-        wordChips = listOf("请:Qǐng", "把:bǎ", "重点:zhòngdiǎn", "词语:cíyǔ", "用:yòng", "红笔:hóngbǐ", "圈:quān", "出来:chūlái"),
+        wordChips = listOf("用:yòng", "重点:zhòngdiǎn", "请:Qǐng", "词语:cíyǔ", "红笔:hóngbǐ", "把:bǎ", "出来:chūlái", "圈:quān"),
         correctAnswer = "请,把,重点,词语,用,红笔,圈,出来",
         audioToSpeak = "请把重点词语用红笔圈出来。"
     )

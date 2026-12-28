@@ -117,7 +117,7 @@ val bab260Stage5Part1Exercises = listOf(
         targetPinyin = "Kǎoqián duōzuò lìnián zhēntí néng shúxī kǎoshì tíxíng",
         targetTranslation = "Sebelum ujian, banyak berlatih soal tahun-tahun lalu membantu mengenali pola soal.",
         sentenceWithBlank = "Sebelum ujian, banyak berlatih soal tahun-tahun lalu membantu mengenali pola soal. (arti 历年 = ________)",
-        options = listOf("tahun-tahun sebelumnya", "peradaban", "benda cagar budaya", "situs bersejarah"),
+        options = listOf("peradaban", "situs bersejarah", "benda cagar budaya", "tahun-tahun sebelumnya"),
         correctAnswer = "tahun-tahun sebelumnya",
         audioToSpeak = "考前多做历年真题能熟悉考试题型。"
     ),
@@ -128,7 +128,7 @@ val bab260Stage5Part1Exercises = listOf(
         targetTranslation = "Sebelum ujian, banyak berlatih soal tahun-tahun lalu membantu mengenali pola soal.",
         targetHanzi = "考前 多做 历年 真题 能 熟悉 考试 题型",
         targetPinyin = "Kǎoqián duōzuò lìnián zhēntí néng shúxī kǎoshì tíxíng",
-        wordChips = listOf("考前:Kǎoqián", "多做:duōzuò", "历年:lìnián", "真题:zhēntí", "能:néng", "熟悉:shúxī", "考试:kǎoshì", "题型:tíxíng"),
+        wordChips = listOf("考前:Kǎoqián", "历年:lìnián", "题型:tíxíng", "熟悉:shúxī", "能:néng", "考试:kǎoshì", "真题:zhēntí", "多做:duōzuò"),
         correctAnswer = "考前,多做,历年,真题,能,熟悉,考试,题型",
         illustrationRes = 0,
         audioToSpeak = "考前多做历年真题能熟悉考试题型。"
@@ -140,7 +140,7 @@ val bab260Stage5Part1Exercises = listOf(
         targetTranslation = "Pembayaran digital perlahan sudah menggantikan pembayaran tunai.",
         targetHanzi = "移动 支付 已经 逐渐 取代 了 现金 付款",
         targetPinyin = "Yídòng zhīfù yǐjīng zhújiàn qǔdài le xiànjīn fùkuǎn",
-        wordChips = listOf("移动:Yídòng", "支付:zhīfù", "已经:yǐjīng", "逐渐:zhújiàn", "取代:qǔdài", "了:le", "现金:xiànjīn", "付款:fùkuǎn"),
+        wordChips = listOf("取代:qǔdài", "已经:yǐjīng", "逐渐:zhújiàn", "移动:Yídòng", "了:le", "支付:zhīfù", "付款:fùkuǎn", "现金:xiànjīn"),
         correctAnswer = "移动,支付,已经,逐渐,取代,了,现金,付款",
         audioToSpeak = "移动支付已经逐渐取代了现金付款。"
     )
@@ -255,7 +255,7 @@ val bab260Stage5Part2Exercises = listOf(
         targetPinyin = "Měigè háizi dōuyǒu zìjǐ dútède xìngqù hé tècháng",
         targetTranslation = "Setiap anak memiliki minat dan keahlian uniknya masing-masing.",
         sentenceWithBlank = "Setiap anak memiliki minat dan keahlian uniknya masing-masing. (arti 取代 = ________)",
-        options = listOf("menggantikan", "peradaban", "benda cagar budaya", "situs bersejarah"),
+        options = listOf("peradaban", "situs bersejarah", "menggantikan", "benda cagar budaya"),
         correctAnswer = "menggantikan",
         audioToSpeak = "每个孩子都有自己独特的兴趣和特长。"
     ),
@@ -266,7 +266,7 @@ val bab260Stage5Part2Exercises = listOf(
         targetTranslation = "Setiap anak memiliki minat dan keahlian uniknya masing-masing.",
         targetHanzi = "每个 孩子 都有 自己 独特的 兴趣 和 特长",
         targetPinyin = "Měigè háizi dōuyǒu zìjǐ dútède xìngqù hé tècháng",
-        wordChips = listOf("每个:Měigè", "孩子:háizi", "都有:dōuyǒu", "自己:zìjǐ", "独特的:dútède", "兴趣:xìngqù", "和:hé", "特长:tècháng"),
+        wordChips = listOf("和:hé", "孩子:háizi", "特长:tècháng", "独特的:dútède", "自己:zìjǐ", "都有:dōuyǒu", "每个:Měigè", "兴趣:xìngqù"),
         correctAnswer = "每个,孩子,都有,自己,独特的,兴趣,和,特长",
         illustrationRes = 0,
         audioToSpeak = "每个孩子都有自己独特的兴趣和特长。"
@@ -278,7 +278,7 @@ val bab260Stage5Part2Exercises = listOf(
         targetTranslation = "Buku elektronik praktis, tapi tidak bisa sepenuhnya menggantikan buku cetak.",
         targetHanzi = "电子书 很 方便 但 无法 完全 取代 纸质书",
         targetPinyin = "Diànzǐshū hěn fāngbiàn dàn wúfǎ wánquán qǔdài zhǐzhìshū",
-        wordChips = listOf("电子书:Diànzǐshū", "很:hěn", "方便:fāngbiàn", "但:dàn", "无法:wúfǎ", "完全:wánquán", "取代:qǔdài", "纸质书:zhǐzhìshū"),
+        wordChips = listOf("无法:wúfǎ", "电子书:Diànzǐshū", "完全:wánquán", "取代:qǔdài", "方便:fāngbiàn", "但:dàn", "很:hěn", "纸质书:zhǐzhìshū"),
         correctAnswer = "电子书,很,方便,但,无法,完全,取代,纸质书",
         audioToSpeak = "电子书很方便但无法完全取代纸质书。"
     )

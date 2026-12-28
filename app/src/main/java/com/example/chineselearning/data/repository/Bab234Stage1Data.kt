@@ -117,7 +117,7 @@ val bab234Stage1Part1Exercises = listOf(
         targetPinyin = "Qǐng bāngwǒ bǎ zhège tōngzhī chuándá gěi dàjiā",
         targetTranslation = "Tolong bantu saya menyampaikan pengumuman ini kepada semua orang.",
         sentenceWithBlank = "Tolong bantu saya menyampaikan pengumuman ini kepada semua orang. (arti 传达 = ________)",
-        options = listOf("menyampaikan", "mengirimkan", "komunikasi", "saluran"),
+        options = listOf("mengirimkan", "saluran", "menyampaikan", "komunikasi"),
         correctAnswer = "menyampaikan",
         audioToSpeak = "请帮我把这个通知传达给大家。"
     ),
@@ -128,7 +128,7 @@ val bab234Stage1Part1Exercises = listOf(
         targetTranslation = "Tolong bantu saya menyampaikan pengumuman ini kepada semua orang.",
         targetHanzi = "请 帮我 把 这个 通知 传达 给 大家",
         targetPinyin = "Qǐng bāngwǒ bǎ zhège tōngzhī chuándá gěi dàjiā",
-        wordChips = listOf("请:Qǐng", "帮我:bāngwǒ", "把:bǎ", "这个:zhège", "通知:tōngzhī", "传达:chuándá", "给:gěi", "大家:dàjiā"),
+        wordChips = listOf("把:bǎ", "帮我:bāngwǒ", "这个:zhège", "给:gěi", "传达:chuándá", "通知:tōngzhī", "大家:dàjiā", "请:Qǐng"),
         correctAnswer = "请,帮我,把,这个,通知,传达,给,大家",
         illustrationRes = 0,
         audioToSpeak = "请帮我把这个通知传达给大家。"
@@ -140,7 +140,7 @@ val bab234Stage1Part1Exercises = listOf(
         targetTranslation = "Serat optik membuat kecepatan transmisi data menjadi sangat cepat.",
         targetHanzi = "光纤 让 数据 传输 速度 变得 很 快",
         targetPinyin = "Guāngxiān ràng shùjù chuánshū sùdù biànde hěn kuài",
-        wordChips = listOf("光纤:Guāngxiān", "让:ràng", "数据:shùjù", "传输:chuánshū", "速度:sùdù", "变得:biànde", "很:hěn", "快:kuài"),
+        wordChips = listOf("让:ràng", "传输:chuánshū", "光纤:Guāngxiān", "很:hěn", "快:kuài", "速度:sùdù", "数据:shùjù", "变得:biànde"),
         correctAnswer = "光纤,让,数据,传输,速度,变得,很,快",
         audioToSpeak = "光纤让数据传输速度变得很快。"
     )
@@ -255,7 +255,7 @@ val bab234Stage1Part2Exercises = listOf(
         targetPinyin = "Wèixīng tōngxìn ràng yuǎnyáng chuánzhī suíshí liánxì",
         targetTranslation = "Komunikasi satelit memungkinkan kapal samudra terhubung kapan saja.",
         sentenceWithBlank = "Komunikasi satelit memungkinkan kapal samudra terhubung kapan saja. (arti 传输 = ________)",
-        options = listOf("mengirimkan", "menyampaikan", "komunikasi", "saluran"),
+        options = listOf("menyampaikan", "komunikasi", "saluran", "mengirimkan"),
         correctAnswer = "mengirimkan",
         audioToSpeak = "卫星通信让远洋船只随时联系。"
     ),
@@ -266,7 +266,7 @@ val bab234Stage1Part2Exercises = listOf(
         targetTranslation = "Komunikasi satelit memungkinkan kapal samudra terhubung kapan saja.",
         targetHanzi = "卫星 通信 让 远洋 船只 随时 联系",
         targetPinyin = "Wèixīng tōngxìn ràng yuǎnyáng chuánzhī suíshí liánxì",
-        wordChips = listOf("卫星:Wèixīng", "通信:tōngxìn", "让:ràng", "远洋:yuǎnyáng", "船只:chuánzhī", "随时:suíshí", "联系:liánxì"),
+        wordChips = listOf("随时:suíshí", "通信:tōngxìn", "联系:liánxì", "远洋:yuǎnyáng", "船只:chuánzhī", "卫星:Wèixīng", "让:ràng"),
         correctAnswer = "卫星,通信,让,远洋,船只,随时,联系",
         illustrationRes = 0,
         audioToSpeak = "卫星通信让远洋船只随时联系。"
@@ -278,7 +278,7 @@ val bab234Stage1Part2Exercises = listOf(
         targetTranslation = "Mengirim foto menggunakan Bluetooth sangat praktis.",
         targetHanzi = "用 蓝牙 传输 照片 非常 方便",
         targetPinyin = "Yòng lányá chuánshū zhàopiàn fēicháng fāngbiàn",
-        wordChips = listOf("用:Yòng", "蓝牙:lányá", "传输:chuánshū", "照片:zhàopiàn", "非常:fēicháng", "方便:fāngbiàn"),
+        wordChips = listOf("传输:chuánshū", "蓝牙:lányá", "方便:fāngbiàn", "照片:zhàopiàn", "用:Yòng", "非常:fēicháng"),
         correctAnswer = "用,蓝牙,传输,照片,非常,方便",
         audioToSpeak = "用蓝牙传输照片非常方便。"
     )

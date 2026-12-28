@@ -117,7 +117,7 @@ val bab248Stage1Part1Exercises = listOf(
         targetPinyin = "Xīn chūtái de huánbǎo zhèngcè shòudào shìmín huānyíng",
         targetTranslation = "Kebijakan lingkungan yang baru terbit disambut baik warga.",
         sentenceWithBlank = "Kebijakan lingkungan yang baru terbit disambut baik warga. (arti 政策 = ________)",
-        options = listOf("kebijakan", "resmi (pemerintah", "mekanisme", "pejabat"),
+        options = listOf("mekanisme", "kebijakan", "pejabat", "resmi (pemerintah"),
         correctAnswer = "kebijakan",
         audioToSpeak = "新出台的环保政策受到市民欢迎。"
     ),
@@ -128,7 +128,7 @@ val bab248Stage1Part1Exercises = listOf(
         targetTranslation = "Kebijakan lingkungan yang baru terbit disambut baik warga.",
         targetHanzi = "新 出台 的 环保 政策 受到 市民 欢迎",
         targetPinyin = "Xīn chūtái de huánbǎo zhèngcè shòudào shìmín huānyíng",
-        wordChips = listOf("新:Xīn", "出台:chūtái", "的:de", "环保:huánbǎo", "政策:zhèngcè", "受到:shòudào", "市民:shìmín", "欢迎:huānyíng"),
+        wordChips = listOf("环保:huánbǎo", "新:Xīn", "政策:zhèngcè", "受到:shòudào", "的:de", "欢迎:huānyíng", "市民:shìmín", "出台:chūtái"),
         correctAnswer = "新,出台,的,环保,政策,受到,市民,欢迎",
         illustrationRes = 0,
         audioToSpeak = "新出台的环保政策受到市民欢迎。"
@@ -140,7 +140,7 @@ val bab248Stage1Part1Exercises = listOf(
         targetTranslation = "Untuk jadwal pasti acara, harap mengacu pada pengumuman resmi.",
         targetHanzi = "具体 活动 时间 请 以 官方 通知 为准",
         targetPinyin = "Jùtǐ huódòng shíjiān qǐng yǐ guānfāng tōngzhī wéizhǔn",
-        wordChips = listOf("具体:Jùtǐ", "活动:huódòng", "时间:shíjiān", "请:qǐng", "以:yǐ", "官方:guānfāng", "通知:tōngzhī", "为准:wéizhǔn"),
+        wordChips = listOf("时间:shíjiān", "为准:wéizhǔn", "活动:huódòng", "官方:guānfāng", "通知:tōngzhī", "请:qǐng", "以:yǐ", "具体:Jùtǐ"),
         correctAnswer = "具体,活动,时间,请,以,官方,通知,为准",
         audioToSpeak = "具体活动时间请以官方通知为准。"
     )
@@ -255,7 +255,7 @@ val bab248Stage1Part2Exercises = listOf(
         targetPinyin = "Liánghǎode jiǎnglì jīzhì néng jīfā yuángōng rèqíng",
         targetTranslation = "Mekanisme penghargaan yang baik dapat memacu semangat karyawan.",
         sentenceWithBlank = "Mekanisme penghargaan yang baik dapat memacu semangat karyawan. (arti 官方 = ________)",
-        options = listOf("resmi (pemerintah", "kebijakan", "mekanisme", "pejabat"),
+        options = listOf("pejabat", "mekanisme", "kebijakan", "resmi (pemerintah"),
         correctAnswer = "resmi (pemerintah",
         audioToSpeak = "良好的奖励机制能激发员工热情。"
     ),
@@ -266,7 +266,7 @@ val bab248Stage1Part2Exercises = listOf(
         targetTranslation = "Mekanisme penghargaan yang baik dapat memacu semangat karyawan.",
         targetHanzi = "良好的 奖励 机制 能 激发 员工 热情",
         targetPinyin = "Liánghǎode jiǎnglì jīzhì néng jīfā yuángōng rèqíng",
-        wordChips = listOf("良好的:Liánghǎode", "奖励:jiǎnglì", "机制:jīzhì", "能:néng", "激发:jīfā", "员工:yuángōng", "热情:rèqíng"),
+        wordChips = listOf("能:néng", "良好的:Liánghǎode", "机制:jīzhì", "员工:yuángōng", "激发:jīfā", "奖励:jiǎnglì", "热情:rèqíng"),
         correctAnswer = "良好的,奖励,机制,能,激发,员工,热情",
         illustrationRes = 0,
         audioToSpeak = "良好的奖励机制能激发员工热情。"
@@ -278,7 +278,7 @@ val bab248Stage1Part2Exercises = listOf(
         targetTranslation = "Semua orang dapat mengunduh formulir pendaftaran di situs resmi.",
         targetHanzi = "大家 可以 在 官方 网站 下载 报名表",
         targetPinyin = "Dàjiā kěyǐ zài guānfāng wǎngzhàn xiàzǎi bàomíngbiǎo",
-        wordChips = listOf("大家:Dàjiā", "可以:kěyǐ", "在:zài", "官方:guānfāng", "网站:wǎngzhàn", "下载:xiàzǎi", "报名表:bàomíngbiǎo"),
+        wordChips = listOf("网站:wǎngzhàn", "报名表:bàomíngbiǎo", "下载:xiàzǎi", "可以:kěyǐ", "大家:Dàjiā", "官方:guānfāng", "在:zài"),
         correctAnswer = "大家,可以,在,官方,网站,下载,报名表",
         audioToSpeak = "大家可以在官方网站下载报名表。"
     )

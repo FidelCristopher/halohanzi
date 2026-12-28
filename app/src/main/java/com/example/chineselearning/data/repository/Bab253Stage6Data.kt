@@ -117,7 +117,7 @@ val bab253Stage6Part1Exercises = listOf(
         targetPinyin = "Xiě Hànzì shí tōngcháng xiānxiě héngzài xiě shù",
         targetTranslation = "Saat menulis Hanzi, biasanya tulis garis mendatar dulu baru tegak.",
         sentenceWithBlank = "Saat menulis Hanzi, biasanya tulis garis mendatar dulu baru tegak. (arti 横 = ________)",
-        options = listOf("horizontal", "lokal", "wilayah", "wilayah perairan laut"),
+        options = listOf("wilayah perairan laut", "horizontal", "lokal", "wilayah"),
         correctAnswer = "horizontal",
         audioToSpeak = "写汉字时通常先写横再写竖。"
     ),
@@ -128,7 +128,7 @@ val bab253Stage6Part1Exercises = listOf(
         targetTranslation = "Saat menulis Hanzi, biasanya tulis garis mendatar dulu baru tegak.",
         targetHanzi = "写 汉字 时 通常 先写 横再 写 竖",
         targetPinyin = "Xiě Hànzì shí tōngcháng xiānxiě héngzài xiě shù",
-        wordChips = listOf("写:Xiě", "汉字:Hànzì", "时:shí", "通常:tōngcháng", "先写:xiānxiě", "横再:héngzài", "写:xiě", "竖:shù"),
+        wordChips = listOf("写:Xiě", "横再:héngzài", "竖:shù", "汉字:Hànzì", "写:xiě", "时:shí", "先写:xiānxiě", "通常:tōngcháng"),
         correctAnswer = "写,汉字,时,通常,先写,横再,写,竖",
         illustrationRes = 0,
         audioToSpeak = "写汉字时通常先写横再写竖。"
@@ -140,7 +140,7 @@ val bab253Stage6Part1Exercises = listOf(
         targetTranslation = "Tolong pinjami saya sebuah penggaris untuk menggambar garis lurus.",
         targetHanzi = "请 借 我 一把 尺 画 一条 直线",
         targetPinyin = "Qǐng jiè wǒ yìbǎ chǐ huà yìtiáo zhíxiàn",
-        wordChips = listOf("请:Qǐng", "借:jiè", "我:wǒ", "一把:yìbǎ", "尺:chǐ", "画:huà", "一条:yìtiáo", "直线:zhíxiàn"),
+        wordChips = listOf("尺:chǐ", "一把:yìbǎ", "画:huà", "请:Qǐng", "直线:zhíxiàn", "借:jiè", "一条:yìtiáo", "我:wǒ"),
         correctAnswer = "请,借,我,一把,尺,画,一条,直线",
         audioToSpeak = "请借我一把尺画一条直线。"
     )
@@ -255,7 +255,7 @@ val bab253Stage6Part2Exercises = listOf(
         targetPinyin = "Kàn shìpín shíbǎ shǒujī héng guòlái huàmiàn gèngdà",
         targetTranslation = "Saat menonton video, miringkan ponsel mendatar agar layar lebih besar.",
         sentenceWithBlank = "Saat menonton video, miringkan ponsel mendatar agar layar lebih besar. (arti 竖 = ________)",
-        options = listOf("vertikal", "lokal", "wilayah", "wilayah perairan laut"),
+        options = listOf("wilayah", "lokal", "wilayah perairan laut", "vertikal"),
         correctAnswer = "vertikal",
         audioToSpeak = "看视频时把手机横过来画面更大。"
     ),
@@ -266,7 +266,7 @@ val bab253Stage6Part2Exercises = listOf(
         targetTranslation = "Saat menonton video, miringkan ponsel mendatar agar layar lebih besar.",
         targetHanzi = "看 视频 时把 手机 横 过来 画面 更大",
         targetPinyin = "Kàn shìpín shíbǎ shǒujī héng guòlái huàmiàn gèngdà",
-        wordChips = listOf("看:Kàn", "视频:shìpín", "时把:shíbǎ", "手机:shǒujī", "横:héng", "过来:guòlái", "画面:huàmiàn", "更大:gèngdà"),
+        wordChips = listOf("手机:shǒujī", "更大:gèngdà", "画面:huàmiàn", "看:Kàn", "过来:guòlái", "视频:shìpín", "时把:shíbǎ", "横:héng"),
         correctAnswer = "看,视频,时把,手机,横,过来,画面,更大",
         illustrationRes = 0,
         audioToSpeak = "看视频时把手机横过来画面更大。"
@@ -278,7 +278,7 @@ val bab253Stage6Part2Exercises = listOf(
         targetTranslation = "Kemeja ini bergaris vertikal tipis sehingga terlihat sangat rapi.",
         targetHanzi = "这件 衬衫 是细 竖 条纹 显得 很 精神",
         targetPinyin = "Zhèjiàn chènshān shìxì shù tiáowén xiǎnde hěn jīngshen",
-        wordChips = listOf("这件:Zhèjiàn", "衬衫:chènshān", "是细:shìxì", "竖:shù", "条纹:tiáowén", "显得:xiǎnde", "很:hěn", "精神:jīngshen"),
+        wordChips = listOf("显得:xiǎnde", "这件:Zhèjiàn", "精神:jīngshen", "条纹:tiáowén", "衬衫:chènshān", "很:hěn", "竖:shù", "是细:shìxì"),
         correctAnswer = "这件,衬衫,是细,竖,条纹,显得,很,精神",
         audioToSpeak = "这件衬衫是细竖条纹显得很精神。"
     )

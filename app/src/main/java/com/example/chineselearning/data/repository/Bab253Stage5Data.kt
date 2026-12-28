@@ -117,7 +117,7 @@ val bab253Stage5Part1Exercises = listOf(
         targetPinyin = "Zhōngwǔ xiězìlóu fùjìn yǒu hěnduō báilǐng mǎi kāfēi",
         targetTranslation = "Siang hari di dekat gedung kantor banyak pekerja membeli kopi.",
         sentenceWithBlank = "Siang hari di dekat gedung kantor banyak pekerja membeli kopi. (arti 白领 = ________)",
-        options = listOf("pekerja kantoran", "lokal", "wilayah", "wilayah perairan laut"),
+        options = listOf("pekerja kantoran", "lokal", "wilayah perairan laut", "wilayah"),
         correctAnswer = "pekerja kantoran",
         audioToSpeak = "中午写字楼附近有很多白领买咖啡。"
     ),
@@ -128,7 +128,7 @@ val bab253Stage5Part1Exercises = listOf(
         targetTranslation = "Siang hari di dekat gedung kantor banyak pekerja membeli kopi.",
         targetHanzi = "中午 写字楼 附近 有 很多 白领 买 咖啡",
         targetPinyin = "Zhōngwǔ xiězìlóu fùjìn yǒu hěnduō báilǐng mǎi kāfēi",
-        wordChips = listOf("中午:Zhōngwǔ", "写字楼:xiězìlóu", "附近:fùjìn", "有:yǒu", "很多:hěnduō", "白领:báilǐng", "买:mǎi", "咖啡:kāfēi"),
+        wordChips = listOf("附近:fùjìn", "咖啡:kāfēi", "有:yǒu", "白领:báilǐng", "很多:hěnduō", "买:mǎi", "写字楼:xiězìlóu", "中午:Zhōngwǔ"),
         correctAnswer = "中午,写字楼,附近,有,很多,白领,买,咖啡",
         illustrationRes = 0,
         audioToSpeak = "中午写字楼附近有很多白领买咖啡。"
@@ -140,7 +140,7 @@ val bab253Stage5Part1Exercises = listOf(
         targetTranslation = "Kamar mandi hotel bersih, luas, dan air panasnya melimpah.",
         targetHanzi = "酒店 的 浴室 干净 宽敞 热水 很 充足",
         targetPinyin = "Jiǔdiàn de yùshì gānjìng kuānchang rèshuǐ hěn chōngzú",
-        wordChips = listOf("酒店:Jiǔdiàn", "的:de", "浴室:yùshì", "干净:gānjìng", "宽敞:kuānchang", "热水:rèshuǐ", "很:hěn", "充足:chōngzú"),
+        wordChips = listOf("宽敞:kuānchang", "很:hěn", "的:de", "充足:chōngzú", "浴室:yùshì", "热水:rèshuǐ", "酒店:Jiǔdiàn", "干净:gānjìng"),
         correctAnswer = "酒店,的,浴室,干净,宽敞,热水,很,充足",
         audioToSpeak = "酒店的浴室干净宽敞热水很充足。"
     )
@@ -255,7 +255,7 @@ val bab253Stage5Part2Exercises = listOf(
         targetPinyin = "Hándōng làyuè hē yìwǎn rèyángtāng húnshēn dōu nuǎnhuo",
         targetTranslation = "Di tengah musim dingin beku, minum semangkuk sup hangat menghangatkan tubuh.",
         sentenceWithBlank = "Di tengah musim dingin beku, minum semangkuk sup hangat menghangatkan tubuh. (arti 浴室 = ________)",
-        options = listOf("kamar mandi", "lokal", "wilayah", "wilayah perairan laut"),
+        options = listOf("wilayah perairan laut", "kamar mandi", "lokal", "wilayah"),
         correctAnswer = "kamar mandi",
         audioToSpeak = "寒冬腊月喝一碗热羊汤浑身都暖和。"
     ),
@@ -266,7 +266,7 @@ val bab253Stage5Part2Exercises = listOf(
         targetTranslation = "Di tengah musim dingin beku, minum semangkuk sup hangat menghangatkan tubuh.",
         targetHanzi = "寒冬 腊月 喝 一碗 热羊汤 浑身 都 暖和",
         targetPinyin = "Hándōng làyuè hē yìwǎn rèyángtāng húnshēn dōu nuǎnhuo",
-        wordChips = listOf("寒冬:Hándōng", "腊月:làyuè", "喝:hē", "一碗:yìwǎn", "热羊汤:rèyángtāng", "浑身:húnshēn", "都:dōu", "暖和:nuǎnhuo"),
+        wordChips = listOf("浑身:húnshēn", "暖和:nuǎnhuo", "腊月:làyuè", "一碗:yìwǎn", "都:dōu", "喝:hē", "热羊汤:rèyángtāng", "寒冬:Hándōng"),
         correctAnswer = "寒冬,腊月,喝,一碗,热羊汤,浑身,都,暖和",
         illustrationRes = 0,
         audioToSpeak = "寒冬腊月喝一碗热羊汤浑身都暖和。"
@@ -278,7 +278,7 @@ val bab253Stage5Part2Exercises = listOf(
         targetTranslation = "Lantai kamar mandi mudah licin, hati-hati saat mandi.",
         targetHanzi = "浴室 地面 容易 滑 洗澡 时 注意 安全",
         targetPinyin = "Yùshì dìmiàn róngyì huá xǐzǎo shí zhùyì ānquán",
-        wordChips = listOf("浴室:Yùshì", "地面:dìmiàn", "容易:róngyì", "滑:huá", "洗澡:xǐzǎo", "时:shí", "注意:zhùyì", "安全:ānquán"),
+        wordChips = listOf("安全:ānquán", "时:shí", "注意:zhùyì", "浴室:Yùshì", "洗澡:xǐzǎo", "容易:róngyì", "地面:dìmiàn", "滑:huá"),
         correctAnswer = "浴室,地面,容易,滑,洗澡,时,注意,安全",
         audioToSpeak = "浴室地面容易滑洗澡时注意安全。"
     )

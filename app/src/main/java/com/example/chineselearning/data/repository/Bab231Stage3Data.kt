@@ -117,7 +117,7 @@ val bab231Stage3Part1Exercises = listOf(
         targetPinyin = "Chūmén qián jìde xiān kànkan lùkuàng",
         targetTranslation = "Sebelum keluar rumah, ingat cek kondisi jalan dulu.",
         sentenceWithBlank = "Sebelum keluar rumah, ingat cek kondisi jalan dulu. (arti 路况 = ________)",
-        options = listOf("kondisi jalan", "pelabuhan", "penerbangan", "truk barang"),
+        options = listOf("penerbangan", "pelabuhan", "truk barang", "kondisi jalan"),
         correctAnswer = "kondisi jalan",
         audioToSpeak = "出门前记得先看看路况。"
     ),
@@ -128,7 +128,7 @@ val bab231Stage3Part1Exercises = listOf(
         targetTranslation = "Sebelum keluar rumah, ingat cek kondisi jalan dulu.",
         targetHanzi = "出门 前 记得 先 看看 路况",
         targetPinyin = "Chūmén qián jìde xiān kànkan lùkuàng",
-        wordChips = listOf("出门:Chūmén", "前:qián", "记得:jìde", "先:xiān", "看看:kànkan", "路况:lùkuàng"),
+        wordChips = listOf("前:qián", "看看:kànkan", "先:xiān", "记得:jìde", "出门:Chūmén", "路况:lùkuàng"),
         correctAnswer = "出门,前,记得,先,看看,路况",
         illustrationRes = 0,
         audioToSpeak = "出门前记得先看看路况。"
@@ -140,7 +140,7 @@ val bab231Stage3Part1Exercises = listOf(
         targetTranslation = "Setelah hujan reda, permukaan jalan agak licin.",
         targetHanzi = "下 完 雨 后 路面 有点 滑",
         targetPinyin = "Xià wán yǔ hòu lùmiàn yǒudiǎn huá",
-        wordChips = listOf("下:Xià", "完:wán", "雨:yǔ", "后:hòu", "路面:lùmiàn", "有点:yǒudiǎn", "滑:huá"),
+        wordChips = listOf("滑:huá", "后:hòu", "有点:yǒudiǎn", "路面:lùmiàn", "下:Xià", "完:wán", "雨:yǔ"),
         correctAnswer = "下,完,雨,后,路面,有点,滑",
         audioToSpeak = "下完雨后路面有点滑。"
     )
@@ -255,7 +255,7 @@ val bab231Stage3Part2Exercises = listOf(
         targetPinyin = "Tīngshuō yào dǔchē tā gǎnmáng chūmén le",
         targetTranslation = "Mendengar akan macet, dia buru-buru keluar rumah.",
         sentenceWithBlank = "Mendengar akan macet, dia buru-buru keluar rumah. (arti 路面 = ________)",
-        options = listOf("permukaan jalan", "pelabuhan", "penerbangan", "truk barang"),
+        options = listOf("permukaan jalan", "penerbangan", "truk barang", "pelabuhan"),
         correctAnswer = "permukaan jalan",
         audioToSpeak = "听说要堵车他赶忙出门了。"
     ),
@@ -266,7 +266,7 @@ val bab231Stage3Part2Exercises = listOf(
         targetTranslation = "Mendengar akan macet, dia buru-buru keluar rumah.",
         targetHanzi = "听说 要 堵车 他 赶忙 出门 了",
         targetPinyin = "Tīngshuō yào dǔchē tā gǎnmáng chūmén le",
-        wordChips = listOf("听说:Tīngshuō", "要:yào", "堵车:dǔchē", "他:tā", "赶忙:gǎnmáng", "出门:chūmén", "了:le"),
+        wordChips = listOf("赶忙:gǎnmáng", "堵车:dǔchē", "了:le", "出门:chūmén", "听说:Tīngshuō", "要:yào", "他:tā"),
         correctAnswer = "听说,要,堵车,他,赶忙,出门,了",
         illustrationRes = 0,
         audioToSpeak = "听说要堵车他赶忙出门了。"
@@ -278,7 +278,7 @@ val bab231Stage3Part2Exercises = listOf(
         targetTranslation = "Saat menyetir di hari hujan, harus perhatikan keamanan permukaan jalan.",
         targetHanzi = "雨天 开车 一定要 注意 路面 安全",
         targetPinyin = "Yǔtiān kāichē yídìngyào zhùyì lùmiàn ānquán",
-        wordChips = listOf("雨天:Yǔtiān", "开车:kāichē", "一定要:yídìngyào", "注意:zhùyì", "路面:lùmiàn", "安全:ānquán"),
+        wordChips = listOf("一定要:yídìngyào", "注意:zhùyì", "雨天:Yǔtiān", "安全:ānquán", "开车:kāichē", "路面:lùmiàn"),
         correctAnswer = "雨天,开车,一定要,注意,路面,安全",
         audioToSpeak = "雨天开车一定要注意路面安全。"
     )

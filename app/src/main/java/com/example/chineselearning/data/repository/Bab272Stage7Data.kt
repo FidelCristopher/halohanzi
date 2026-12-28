@@ -117,7 +117,7 @@ val bab272Stage7Part1Exercises = listOf(
         targetPinyin = "Fēijī zhèngzài pǎodào shàng huǎnhuǎn huáxíng zhǔnbèi qǐfēi",
         targetTranslation = "Pesawat sedang meluncur pelan di landasan bersiap lepas landas.",
         sentenceWithBlank = "Pesawat sedang meluncur pelan di landasan bersiap lepas landas. (arti 滑行 = ________)",
-        options = listOf("meluncur di landasan", "memulai", "membuka babak baru", "merintis"),
+        options = listOf("membuka babak baru", "memulai", "merintis", "meluncur di landasan"),
         correctAnswer = "meluncur di landasan",
         audioToSpeak = "飞机正在跑道上缓缓滑行准备起飞。"
     ),
@@ -128,7 +128,7 @@ val bab272Stage7Part1Exercises = listOf(
         targetTranslation = "Pesawat sedang meluncur pelan di landasan bersiap lepas landas.",
         targetHanzi = "飞机 正在 跑道 上 缓缓 滑行 准备 起飞",
         targetPinyin = "Fēijī zhèngzài pǎodào shàng huǎnhuǎn huáxíng zhǔnbèi qǐfēi",
-        wordChips = listOf("飞机:Fēijī", "正在:zhèngzài", "跑道:pǎodào", "上:shàng", "缓缓:huǎnhuǎn", "滑行:huáxíng", "准备:zhǔnbèi", "起飞:qǐfēi"),
+        wordChips = listOf("起飞:qǐfēi", "上:shàng", "跑道:pǎodào", "滑行:huáxíng", "缓缓:huǎnhuǎn", "飞机:Fēijī", "准备:zhǔnbèi", "正在:zhèngzài"),
         correctAnswer = "飞机,正在,跑道,上,缓缓,滑行,准备,起飞",
         illustrationRes = 0,
         audioToSpeak = "飞机正在跑道上缓缓滑行准备起飞。"
@@ -140,7 +140,7 @@ val bab272Stage7Part1Exercises = listOf(
         targetTranslation = "Waduh, saya kelupaan meninggalkan pengisi daya ponsel di hotel.",
         targetHanzi = "糟糕 我把 手机 充电器 落在 酒店 里 了",
         targetPinyin = "Zāogāo wǒbǎ shǒujī chōngdiànqì làzài jiǔdiàn lǐ le",
-        wordChips = listOf("糟糕:Zāogāo", "我把:wǒbǎ", "手机:shǒujī", "充电器:chōngdiànqì", "落在:làzài", "酒店:jiǔdiàn", "里:lǐ", "了:le"),
+        wordChips = listOf("充电器:chōngdiànqì", "我把:wǒbǎ", "手机:shǒujī", "酒店:jiǔdiàn", "糟糕:Zāogāo", "落在:làzài", "了:le", "里:lǐ"),
         correctAnswer = "糟糕,我把,手机,充电器,落在,酒店,里,了",
         audioToSpeak = "糟糕我把手机充电器落在酒店里了。"
     )
@@ -255,7 +255,7 @@ val bab272Stage7Part2Exercises = listOf(
         targetPinyin = "Xiàchē qiánqǐng jiǎnchá zuòwèi biébǎ dōngxi là xià",
         targetTranslation = "Sebelum turun kendaraan periksa kursi agar tidak ada barang tertinggal.",
         sentenceWithBlank = "Sebelum turun kendaraan periksa kursi agar tidak ada barang tertinggal. (arti 滑行 = ________)",
-        options = listOf("meluncur di landasan", "memulai", "membuka babak baru", "merintis"),
+        options = listOf("memulai", "merintis", "meluncur di landasan", "membuka babak baru"),
         correctAnswer = "meluncur di landasan",
         audioToSpeak = "下车前请检查座位别把东西落下。"
     ),
@@ -266,7 +266,7 @@ val bab272Stage7Part2Exercises = listOf(
         targetTranslation = "Sebelum turun kendaraan periksa kursi agar tidak ada barang tertinggal.",
         targetHanzi = "下车 前请 检查 座位 别把 东西 落 下",
         targetPinyin = "Xiàchē qiánqǐng jiǎnchá zuòwèi biébǎ dōngxi là xià",
-        wordChips = listOf("下车:Xiàchē", "前请:qiánqǐng", "检查:jiǎnchá", "座位:zuòwèi", "别把:biébǎ", "东西:dōngxi", "落:là", "下:xià"),
+        wordChips = listOf("检查:jiǎnchá", "下车:Xiàchē", "座位:zuòwèi", "落:là", "前请:qiánqǐng", "别把:biébǎ", "东西:dōngxi", "下:xià"),
         correctAnswer = "下车,前请,检查,座位,别把,东西,落,下",
         illustrationRes = 0,
         audioToSpeak = "下车前请检查座位别把东西落下。"
@@ -278,7 +278,7 @@ val bab272Stage7Part2Exercises = listOf(
         targetTranslation = "Dia meluncur santai di lintasan salju dengan gerakan sangat luwes.",
         targetHanzi = "他在 雪道 上 轻松 滑行 动作 非常 潇洒",
         targetPinyin = "Tāzài xuědào shàng qīngsōng huáxíng dòngzuò fēicháng xiāosǎ",
-        wordChips = listOf("他在:Tāzài", "雪道:xuědào", "上:shàng", "轻松:qīngsōng", "滑行:huáxíng", "动作:dòngzuò", "非常:fēicháng", "潇洒:xiāosǎ"),
+        wordChips = listOf("雪道:xuědào", "他在:Tāzài", "动作:dòngzuò", "轻松:qīngsōng", "潇洒:xiāosǎ", "上:shàng", "非常:fēicháng", "滑行:huáxíng"),
         correctAnswer = "他在,雪道,上,轻松,滑行,动作,非常,潇洒",
         audioToSpeak = "他在雪道上轻松滑行动作非常潇洒。"
     )

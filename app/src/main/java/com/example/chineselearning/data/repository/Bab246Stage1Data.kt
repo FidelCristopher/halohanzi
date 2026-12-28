@@ -117,7 +117,7 @@ val bab246Stage1Part1Exercises = listOf(
         targetPinyin = "Guóqìngjié shì quánguó fàngjià de fǎdìng jiéjiàrì",
         targetTranslation = "Hari Nasional adalah hari libur resmi nasional.",
         sentenceWithBlank = "Hari Nasional adalah hari libur resmi nasional. (arti 法定 = ________)",
-        options = listOf("resmi menurut hukum", "peraturan perundang-undangan", "standar", "menghukum"),
+        options = listOf("menghukum", "resmi menurut hukum", "standar", "peraturan perundang-undangan"),
         correctAnswer = "resmi menurut hukum",
         audioToSpeak = "国庆节是全国放假的法定节假日。"
     ),
@@ -128,7 +128,7 @@ val bab246Stage1Part1Exercises = listOf(
         targetTranslation = "Hari Nasional adalah hari libur resmi nasional.",
         targetHanzi = "国庆节 是 全国 放假 的 法定 节假日",
         targetPinyin = "Guóqìngjié shì quánguó fàngjià de fǎdìng jiéjiàrì",
-        wordChips = listOf("国庆节:Guóqìngjié", "是:shì", "全国:quánguó", "放假:fàngjià", "的:de", "法定:fǎdìng", "节假日:jiéjiàrì"),
+        wordChips = listOf("法定:fǎdìng", "全国:quánguó", "国庆节:Guóqìngjié", "放假:fàngjià", "是:shì", "的:de", "节假日:jiéjiàrì"),
         correctAnswer = "国庆节,是,全国,放假,的,法定,节假日",
         illustrationRes = 0,
         audioToSpeak = "国庆节是全国放假的法定节假日。"
@@ -140,7 +140,7 @@ val bab246Stage1Part1Exercises = listOf(
         targetTranslation = "Setiap warga negara harus mematuhi peraturan lalu lintas.",
         targetHanzi = "每个 公民 都 应该 遵守 交通 法规",
         targetPinyin = "Měigè gōngmín dōu yīnggāi zūnshǒu jiāotōng fǎguī",
-        wordChips = listOf("每个:Měigè", "公民:gōngmín", "都:dōu", "应该:yīnggāi", "遵守:zūnshǒu", "交通:jiāotōng", "法规:fǎguī"),
+        wordChips = listOf("遵守:zūnshǒu", "法规:fǎguī", "每个:Měigè", "都:dōu", "公民:gōngmín", "应该:yīnggāi", "交通:jiāotōng"),
         correctAnswer = "每个,公民,都,应该,遵守,交通,法规",
         audioToSpeak = "每个公民都应该遵守交通法规。"
     )
@@ -255,7 +255,7 @@ val bab246Stage1Part2Exercises = listOf(
         targetPinyin = "Xiě Hànzì shí bǐhuà shùnxù yào jǐnliàng guīfàn",
         targetTranslation = "Saat menulis Hanzi, urutan goresan harus sesuai standar.",
         sentenceWithBlank = "Saat menulis Hanzi, urutan goresan harus sesuai standar. (arti 法规 = ________)",
-        options = listOf("peraturan perundang-undangan", "resmi menurut hukum", "standar", "menghukum"),
+        options = listOf("peraturan perundang-undangan", "standar", "resmi menurut hukum", "menghukum"),
         correctAnswer = "peraturan perundang-undangan",
         audioToSpeak = "写汉字时笔画顺序要尽量规范。"
     ),
@@ -266,7 +266,7 @@ val bab246Stage1Part2Exercises = listOf(
         targetTranslation = "Saat menulis Hanzi, urutan goresan harus sesuai standar.",
         targetHanzi = "写 汉字 时 笔画 顺序 要 尽量 规范",
         targetPinyin = "Xiě Hànzì shí bǐhuà shùnxù yào jǐnliàng guīfàn",
-        wordChips = listOf("写:Xiě", "汉字:Hànzì", "时:shí", "笔画:bǐhuà", "顺序:shùnxù", "要:yào", "尽量:jǐnliàng", "规范:guīfàn"),
+        wordChips = listOf("尽量:jǐnliàng", "规范:guīfàn", "时:shí", "笔画:bǐhuà", "写:Xiě", "要:yào", "汉字:Hànzì", "顺序:shùnxù"),
         correctAnswer = "写,汉字,时,笔画,顺序,要,尽量,规范",
         illustrationRes = 0,
         audioToSpeak = "写汉字时笔画顺序要尽量规范。"
@@ -278,7 +278,7 @@ val bab246Stage1Part2Exercises = listOf(
         targetTranslation = "Peraturan baru sangat membantu melindungi privasi pribadi.",
         targetHanzi = "新 法规 对 保护 个人 隐私 很有 帮助",
         targetPinyin = "Xīn fǎguī duì bǎohù gèrén yǐnsī hěnyǒu bāngzhù",
-        wordChips = listOf("新:Xīn", "法规:fǎguī", "对:duì", "保护:bǎohù", "个人:gèrén", "隐私:yǐnsī", "很有:hěnyǒu", "帮助:bāngzhù"),
+        wordChips = listOf("帮助:bāngzhù", "个人:gèrén", "新:Xīn", "对:duì", "法规:fǎguī", "很有:hěnyǒu", "保护:bǎohù", "隐私:yǐnsī"),
         correctAnswer = "新,法规,对,保护,个人,隐私,很有,帮助",
         audioToSpeak = "新法规对保护个人隐私很有帮助。"
     )

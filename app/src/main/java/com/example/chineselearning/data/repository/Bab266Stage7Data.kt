@@ -117,7 +117,7 @@ val bab266Stage7Part1Exercises = listOf(
         targetPinyin = "Guònián shí jiālǐ zhuōshàng bǎimǎnle jiānguǒ hé tángguǒ",
         targetTranslation = "Saat tahun baru, meja rumah penuh kacang-kacangan dan permen.",
         sentenceWithBlank = "Saat tahun baru, meja rumah penuh kacang-kacangan dan permen. (arti 糖果 = ________)",
-        options = listOf("permen", "syarat utama", "andaikan", "makna"),
+        options = listOf("makna", "syarat utama", "permen", "andaikan"),
         correctAnswer = "permen",
         audioToSpeak = "过年时家里桌上摆满了坚果和糖果。"
     ),
@@ -128,7 +128,7 @@ val bab266Stage7Part1Exercises = listOf(
         targetTranslation = "Saat tahun baru, meja rumah penuh kacang-kacangan dan permen.",
         targetHanzi = "过年 时 家里 桌上 摆满了 坚果 和 糖果",
         targetPinyin = "Guònián shí jiālǐ zhuōshàng bǎimǎnle jiānguǒ hé tángguǒ",
-        wordChips = listOf("过年:Guònián", "时:shí", "家里:jiālǐ", "桌上:zhuōshàng", "摆满了:bǎimǎnle", "坚果:jiānguǒ", "和:hé", "糖果:tángguǒ"),
+        wordChips = listOf("家里:jiālǐ", "过年:Guònián", "摆满了:bǎimǎnle", "坚果:jiānguǒ", "时:shí", "和:hé", "桌上:zhuōshàng", "糖果:tángguǒ"),
         correctAnswer = "过年,时,家里,桌上,摆满了,坚果,和,糖果",
         illustrationRes = 0,
         audioToSpeak = "过年时家里桌上摆满了坚果和糖果。"
@@ -140,7 +140,7 @@ val bab266Stage7Part1Exercises = listOf(
         targetTranslation = "Akhir pekan Ibu menggoreng ayam renyah di dapur.",
         targetHanzi = "周末 妈妈 在 厨房 炸 了 香脆的 鸡排",
         targetPinyin = "Zhōumò māma zài chúfáng zhà le xiāngcuìde jīpái",
-        wordChips = listOf("周末:Zhōumò", "妈妈:māma", "在:zài", "厨房:chúfáng", "炸:zhà", "了:le", "香脆的:xiāngcuìde", "鸡排:jīpái"),
+        wordChips = listOf("了:le", "周末:Zhōumò", "在:zài", "鸡排:jīpái", "炸:zhà", "妈妈:māma", "厨房:chúfáng", "香脆的:xiāngcuìde"),
         correctAnswer = "周末,妈妈,在,厨房,炸,了,香脆的,鸡排",
         audioToSpeak = "周末妈妈在厨房炸了香脆的鸡排。"
     )
@@ -255,7 +255,7 @@ val bab266Stage7Part2Exercises = listOf(
         targetPinyin = "Xiǎopéngyou shǎochī tángguǒ wǎnshang shuìqián jìde shuāyá",
         targetTranslation = "Anak-anak kurangi makan permen dan ingat sikat gigi sebelum tidur.",
         sentenceWithBlank = "Anak-anak kurangi makan permen dan ingat sikat gigi sebelum tidur. (arti 糖果 = ________)",
-        options = listOf("permen", "syarat utama", "andaikan", "makna"),
+        options = listOf("syarat utama", "andaikan", "permen", "makna"),
         correctAnswer = "permen",
         audioToSpeak = "小朋友少吃糖果晚上睡前记得刷牙。"
     ),
@@ -266,7 +266,7 @@ val bab266Stage7Part2Exercises = listOf(
         targetTranslation = "Anak-anak kurangi makan permen dan ingat sikat gigi sebelum tidur.",
         targetHanzi = "小朋友 少吃 糖果 晚上 睡前 记得 刷牙",
         targetPinyin = "Xiǎopéngyou shǎochī tángguǒ wǎnshang shuìqián jìde shuāyá",
-        wordChips = listOf("小朋友:Xiǎopéngyou", "少吃:shǎochī", "糖果:tángguǒ", "晚上:wǎnshang", "睡前:shuìqián", "记得:jìde", "刷牙:shuāyá"),
+        wordChips = listOf("睡前:shuìqián", "糖果:tángguǒ", "晚上:wǎnshang", "小朋友:Xiǎopéngyou", "刷牙:shuāyá", "记得:jìde", "少吃:shǎochī"),
         correctAnswer = "小朋友,少吃,糖果,晚上,睡前,记得,刷牙",
         illustrationRes = 0,
         audioToSpeak = "小朋友少吃糖果晚上睡前记得刷牙。"
@@ -278,7 +278,7 @@ val bab266Stage7Part2Exercises = listOf(
         targetTranslation = "Makanan gorengan meski harum tapi sebaiknya tidak terlalu banyak dimakan.",
         targetHanzi = "油炸 食品 虽然 香 但 平时 不宜 多吃",
         targetPinyin = "Yóuzhà shípǐn suīrán xiāng dàn píngshí bùyí duōchī",
-        wordChips = listOf("油炸:Yóuzhà", "食品:shípǐn", "虽然:suīrán", "香:xiāng", "但:dàn", "平时:píngshí", "不宜:bùyí", "多吃:duōchī"),
+        wordChips = listOf("不宜:bùyí", "虽然:suīrán", "多吃:duōchī", "但:dàn", "平时:píngshí", "油炸:Yóuzhà", "香:xiāng", "食品:shípǐn"),
         correctAnswer = "油炸,食品,虽然,香,但,平时,不宜,多吃",
         audioToSpeak = "油炸食品虽然香但平时不宜多吃。"
     )

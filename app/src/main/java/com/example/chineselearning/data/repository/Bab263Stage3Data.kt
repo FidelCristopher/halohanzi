@@ -117,7 +117,7 @@ val bab263Stage3Part1Exercises = listOf(
         targetPinyin = "Jīnnián de guójì túshū bólǎnhuì xīyǐnle xǔduō dúzhě",
         targetTranslation = "Pameran buku internasional tahun ini menarik sangat banyak pembaca.",
         sentenceWithBlank = "Pameran buku internasional tahun ini menarik sangat banyak pembaca. (arti 博览会 = ________)",
-        options = listOf("ekspo", "klasik", "istana", "warisan budaya"),
+        options = listOf("klasik", "ekspo", "warisan budaya", "istana"),
         correctAnswer = "ekspo",
         audioToSpeak = "今年的国际图书博览会吸引了许多读者。"
     ),
@@ -128,7 +128,7 @@ val bab263Stage3Part1Exercises = listOf(
         targetTranslation = "Pameran buku internasional tahun ini menarik sangat banyak pembaca.",
         targetHanzi = "今年 的 国际 图书 博览会 吸引了 许多 读者",
         targetPinyin = "Jīnnián de guójì túshū bólǎnhuì xīyǐnle xǔduō dúzhě",
-        wordChips = listOf("今年:Jīnnián", "的:de", "国际:guójì", "图书:túshū", "博览会:bólǎnhuì", "吸引了:xīyǐnle", "许多:xǔduō", "读者:dúzhě"),
+        wordChips = listOf("今年:Jīnnián", "国际:guójì", "许多:xǔduō", "图书:túshū", "博览会:bólǎnhuì", "的:de", "读者:dúzhě", "吸引了:xīyǐnle"),
         correctAnswer = "今年,的,国际,图书,博览会,吸引了,许多,读者",
         illustrationRes = 0,
         audioToSpeak = "今年的国际图书博览会吸引了许多读者。"
@@ -140,7 +140,7 @@ val bab263Stage3Part1Exercises = listOf(
         targetTranslation = "Kami membuat sebuah grup obrolan wisata di ponsel.",
         targetHanzi = "我们在 手机 上 创建 了 一个 旅游 聊天群",
         targetPinyin = "Wǒmenzài shǒujī shàng chuàngjiàn le yígè lǚyóu liáotiānqún",
-        wordChips = listOf("我们在:Wǒmenzài", "手机:shǒujī", "上:shàng", "创建:chuàngjiàn", "了:le", "一个:yígè", "旅游:lǚyóu", "聊天群:liáotiānqún"),
+        wordChips = listOf("创建:chuàngjiàn", "上:shàng", "手机:shǒujī", "旅游:lǚyóu", "聊天群:liáotiānqún", "我们在:Wǒmenzài", "了:le", "一个:yígè"),
         correctAnswer = "我们在,手机,上,创建,了,一个,旅游,聊天群",
         audioToSpeak = "我们在手机上创建了一个旅游聊天群。"
     )
@@ -255,7 +255,7 @@ val bab263Stage3Part2Exercises = listOf(
         targetPinyin = "Dàjiā wéizuò zàiyìqǐ rèliè tàntǎo huánbǎo xīn bànfǎ",
         targetTranslation = "Semua duduk melingkar membahas cara baru menjaga lingkungan.",
         sentenceWithBlank = "Semua duduk melingkar membahas cara baru menjaga lingkungan. (arti 创建 = ________)",
-        options = listOf("membangun", "klasik", "istana", "warisan budaya"),
+        options = listOf("istana", "klasik", "membangun", "warisan budaya"),
         correctAnswer = "membangun",
         audioToSpeak = "大家围坐在一起热烈探讨环保新办法。"
     ),
@@ -266,7 +266,7 @@ val bab263Stage3Part2Exercises = listOf(
         targetTranslation = "Semua duduk melingkar membahas cara baru menjaga lingkungan.",
         targetHanzi = "大家 围坐 在一起 热烈 探讨 环保 新 办法",
         targetPinyin = "Dàjiā wéizuò zàiyìqǐ rèliè tàntǎo huánbǎo xīn bànfǎ",
-        wordChips = listOf("大家:Dàjiā", "围坐:wéizuò", "在一起:zàiyìqǐ", "热烈:rèliè", "探讨:tàntǎo", "环保:huánbǎo", "新:xīn", "办法:bànfǎ"),
+        wordChips = listOf("大家:Dàjiā", "环保:huánbǎo", "探讨:tàntǎo", "围坐:wéizuò", "办法:bànfǎ", "新:xīn", "热烈:rèliè", "在一起:zàiyìqǐ"),
         correctAnswer = "大家,围坐,在一起,热烈,探讨,环保,新,办法",
         illustrationRes = 0,
         audioToSpeak = "大家围坐在一起热烈探讨环保新办法。"
@@ -278,7 +278,7 @@ val bab263Stage3Part2Exercises = listOf(
         targetTranslation = "Kota ini sedang aktif membangun lingkungan hijau yang nyaman ditinggali.",
         targetHanzi = "这座 城市 正在 积极 创建 绿色 宜居 社区",
         targetPinyin = "Zhèzuò chéngshì zhèngzài jījí chuàngjiàn lǜsè yíjū shèqū",
-        wordChips = listOf("这座:Zhèzuò", "城市:chéngshì", "正在:zhèngzài", "积极:jījí", "创建:chuàngjiàn", "绿色:lǜsè", "宜居:yíjū", "社区:shèqū"),
+        wordChips = listOf("积极:jījí", "社区:shèqū", "绿色:lǜsè", "这座:Zhèzuò", "创建:chuàngjiàn", "城市:chéngshì", "宜居:yíjū", "正在:zhèngzài"),
         correctAnswer = "这座,城市,正在,积极,创建,绿色,宜居,社区",
         audioToSpeak = "这座城市正在积极创建绿色宜居社区。"
     )

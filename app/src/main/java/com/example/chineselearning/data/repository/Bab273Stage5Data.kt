@@ -117,7 +117,7 @@ val bab273Stage5Part1Exercises = listOf(
         targetPinyin = "Nínhǎo qǐngwèn wǒ yīnggāi zěnme chēnghu nín ne",
         targetTranslation = "Halo permisi, bagaimana saya sebaiknya menyapa Anda?",
         sentenceWithBlank = "Halo permisi, bagaimana saya sebaiknya menyapa Anda? (arti 称呼 = ________)",
-        options = listOf("sapaan", "idiom", "lancar jaya tanpa hambatan", "serba bisa"),
+        options = listOf("lancar jaya tanpa hambatan", "sapaan", "idiom", "serba bisa"),
         correctAnswer = "sapaan",
         audioToSpeak = "您好请问我应该怎么称呼您呢。"
     ),
@@ -128,7 +128,7 @@ val bab273Stage5Part1Exercises = listOf(
         targetTranslation = "Halo permisi, bagaimana saya sebaiknya menyapa Anda?",
         targetHanzi = "您好 请问 我 应该 怎么 称呼 您 呢",
         targetPinyin = "Nínhǎo qǐngwèn wǒ yīnggāi zěnme chēnghu nín ne",
-        wordChips = listOf("您好:Nínhǎo", "请问:qǐngwèn", "我:wǒ", "应该:yīnggāi", "怎么:zěnme", "称呼:chēnghu", "您:nín", "呢:ne"),
+        wordChips = listOf("应该:yīnggāi", "您:nín", "称呼:chēnghu", "请问:qǐngwèn", "您好:Nínhǎo", "我:wǒ", "怎么:zěnme", "呢:ne"),
         correctAnswer = "您好,请问,我,应该,怎么,称呼,您,呢",
         illustrationRes = 0,
         audioToSpeak = "您好请问我应该怎么称呼您呢。"
@@ -140,7 +140,7 @@ val bab273Stage5Part1Exercises = listOf(
         targetTranslation = "Sepuluh tahun tak berjumpa, kampung halaman sudah berubah wajah baru.",
         targetHanzi = "十年 没见 老家 已经 变了 全新的 模样",
         targetPinyin = "Shínián méijiàn lǎojiā yǐjīng biànle quánxīnde múyàng",
-        wordChips = listOf("十年:Shínián", "没见:méijiàn", "老家:lǎojiā", "已经:yǐjīng", "变了:biànle", "全新的:quánxīnde", "模样:múyàng"),
+        wordChips = listOf("老家:lǎojiā", "已经:yǐjīng", "变了:biànle", "十年:Shínián", "全新的:quánxīnde", "没见:méijiàn", "模样:múyàng"),
         correctAnswer = "十年,没见,老家,已经,变了,全新的,模样",
         audioToSpeak = "十年没见老家已经变了全新的模样。"
     )
@@ -255,7 +255,7 @@ val bab273Stage5Part2Exercises = listOf(
         targetPinyin = "Xīn xuéqī yùjì zài jiǔyuè shàngxún zhèngshì kāixué",
         targetTranslation = "Semester baru diperkirakan resmi dimulai pada awal bulan September.",
         sentenceWithBlank = "Semester baru diperkirakan resmi dimulai pada awal bulan September. (arti 模样 = ________)",
-        options = listOf("penampilan", "idiom", "lancar jaya tanpa hambatan", "serba bisa"),
+        options = listOf("lancar jaya tanpa hambatan", "serba bisa", "idiom", "penampilan"),
         correctAnswer = "penampilan",
         audioToSpeak = "新学期预计在九月上旬正式开学。"
     ),
@@ -266,7 +266,7 @@ val bab273Stage5Part2Exercises = listOf(
         targetTranslation = "Semester baru diperkirakan resmi dimulai pada awal bulan September.",
         targetHanzi = "新 学期 预计 在 九月 上旬 正式 开学",
         targetPinyin = "Xīn xuéqī yùjì zài jiǔyuè shàngxún zhèngshì kāixué",
-        wordChips = listOf("新:Xīn", "学期:xuéqī", "预计:yùjì", "在:zài", "九月:jiǔyuè", "上旬:shàngxún", "正式:zhèngshì", "开学:kāixué"),
+        wordChips = listOf("新:Xīn", "在:zài", "开学:kāixué", "正式:zhèngshì", "上旬:shàngxún", "学期:xuéqī", "九月:jiǔyuè", "预计:yùjì"),
         correctAnswer = "新,学期,预计,在,九月,上旬,正式,开学",
         illustrationRes = 0,
         audioToSpeak = "新学期预计在九月上旬正式开学。"
@@ -278,7 +278,7 @@ val bab273Stage5Part2Exercises = listOf(
         targetTranslation = "Rupa anak kucing yang tenang saat tertidur sungguh sangat lucu.",
         targetHanzi = "小猫 睡着时 乖巧的 模样 真是 太 可爱 了",
         targetPinyin = "Xiǎomāo shuìzháoshí guāiqiǎode múyàng zhēnshì tài kě'ài le",
-        wordChips = listOf("小猫:Xiǎomāo", "睡着时:shuìzháoshí", "乖巧的:guāiqiǎode", "模样:múyàng", "真是:zhēnshì", "太:tài", "可爱:kě'ài", "了:le"),
+        wordChips = listOf("乖巧的:guāiqiǎode", "真是:zhēnshì", "了:le", "模样:múyàng", "太:tài", "小猫:Xiǎomāo", "可爱:kě'ài", "睡着时:shuìzháoshí"),
         correctAnswer = "小猫,睡着时,乖巧的,模样,真是,太,可爱,了",
         audioToSpeak = "小猫睡着时乖巧的模样真是太可爱了。"
     )

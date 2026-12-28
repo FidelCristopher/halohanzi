@@ -117,7 +117,7 @@ val bab231Stage7Part1Exercises = listOf(
         targetPinyin = "Mèimei bàozhe tā zuì xǐhuan de bù wáwa",
         targetTranslation = "Adik perempuan memeluk boneka kain kesukaannya.",
         sentenceWithBlank = "Adik perempuan memeluk boneka kain kesukaannya. (arti 娃娃 = ________)",
-        options = listOf("boneka", "pelabuhan", "penerbangan", "truk barang"),
+        options = listOf("penerbangan", "pelabuhan", "boneka", "truk barang"),
         correctAnswer = "boneka",
         audioToSpeak = "妹妹抱着她最喜欢的布娃娃。"
     ),
@@ -128,7 +128,7 @@ val bab231Stage7Part1Exercises = listOf(
         targetTranslation = "Adik perempuan memeluk boneka kain kesukaannya.",
         targetHanzi = "妹妹 抱着 她 最 喜欢 的 布 娃娃",
         targetPinyin = "Mèimei bàozhe tā zuì xǐhuan de bù wáwa",
-        wordChips = listOf("妹妹:Mèimei", "抱着:bàozhe", "她:tā", "最:zuì", "喜欢:xǐhuan", "的:de", "布:bù", "娃娃:wáwa"),
+        wordChips = listOf("布:bù", "妹妹:Mèimei", "喜欢:xǐhuan", "抱着:bàozhe", "最:zuì", "娃娃:wáwa", "的:de", "她:tā"),
         correctAnswer = "妹妹,抱着,她,最,喜欢,的,布,娃娃",
         illustrationRes = 0,
         audioToSpeak = "妹妹抱着她最喜欢的布娃娃。"
@@ -140,7 +140,7 @@ val bab231Stage7Part1Exercises = listOf(
         targetTranslation = "Beberapa tahun ini bermunculan banyak perusahaan logistik baru.",
         targetHanzi = "这几年 涌现 了 很多 新 物流 公司",
         targetPinyin = "Zhèjǐnián yǒngxiàn le hěnduō xīn wùliú gōngsī",
-        wordChips = listOf("这几年:Zhèjǐnián", "涌现:yǒngxiàn", "了:le", "很多:hěnduō", "新:xīn", "物流:wùliú", "公司:gōngsī"),
+        wordChips = listOf("涌现:yǒngxiàn", "物流:wùliú", "新:xīn", "公司:gōngsī", "很多:hěnduō", "这几年:Zhèjǐnián", "了:le"),
         correctAnswer = "这几年,涌现,了,很多,新,物流,公司",
         audioToSpeak = "这几年涌现了很多新物流公司。"
     )
@@ -255,7 +255,7 @@ val bab231Stage7Part2Exercises = listOf(
         targetPinyin = "Tā cóng jīchǎng gěi nǚ'ér dàihuí yígè wáwa",
         targetTranslation = "Dia membawakan sebuah boneka dari bandara untuk putrinya.",
         sentenceWithBlank = "Dia membawakan sebuah boneka dari bandara untuk putrinya. (arti 娃娃 = ________)",
-        options = listOf("boneka", "pelabuhan", "penerbangan", "truk barang"),
+        options = listOf("truk barang", "boneka", "pelabuhan", "penerbangan"),
         correctAnswer = "boneka",
         audioToSpeak = "他从机场给女儿带回一个娃娃。"
     ),
@@ -266,7 +266,7 @@ val bab231Stage7Part2Exercises = listOf(
         targetTranslation = "Dia membawakan sebuah boneka dari bandara untuk putrinya.",
         targetHanzi = "他 从 机场 给 女儿 带回 一个 娃娃",
         targetPinyin = "Tā cóng jīchǎng gěi nǚ'ér dàihuí yígè wáwa",
-        wordChips = listOf("他:Tā", "从:cóng", "机场:jīchǎng", "给:gěi", "女儿:nǚ'ér", "带回:dàihuí", "一个:yígè", "娃娃:wáwa"),
+        wordChips = listOf("带回:dàihuí", "给:gěi", "女儿:nǚ'ér", "娃娃:wáwa", "他:Tā", "一个:yígè", "从:cóng", "机场:jīchǎng"),
         correctAnswer = "他,从,机场,给,女儿,带回,一个,娃娃",
         illustrationRes = 0,
         audioToSpeak = "他从机场给女儿带回一个娃娃。"
@@ -278,7 +278,7 @@ val bab231Stage7Part2Exercises = listOf(
         targetTranslation = "Bidang teknologi terus memunculkan talenta-talenta unggul.",
         targetHanzi = "科技 领域 不断 涌现 优秀 人才",
         targetPinyin = "Kējì lǐngyù búduàn yǒngxiàn yōuxiù réncái",
-        wordChips = listOf("科技:Kējì", "领域:lǐngyù", "不断:búduàn", "涌现:yǒngxiàn", "优秀:yōuxiù", "人才:réncái"),
+        wordChips = listOf("人才:réncái", "科技:Kējì", "不断:búduàn", "优秀:yōuxiù", "涌现:yǒngxiàn", "领域:lǐngyù"),
         correctAnswer = "科技,领域,不断,涌现,优秀,人才",
         audioToSpeak = "科技领域不断涌现优秀人才。"
     )

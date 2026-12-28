@@ -117,7 +117,7 @@ val bab253Stage3Part1Exercises = listOf(
         targetPinyin = "Dǎoyóu dàilǐng wǒmen cānguān le gǔlǎode bówùguǎn",
         targetTranslation = "Pemandu wisata membawa kami mengunjungi museum kuno.",
         sentenceWithBlank = "Pemandu wisata membawa kami mengunjungi museum kuno. (arti 带领 = ________)",
-        options = listOf("memimpin", "lokal", "wilayah", "wilayah perairan laut"),
+        options = listOf("wilayah", "memimpin", "lokal", "wilayah perairan laut"),
         correctAnswer = "memimpin",
         audioToSpeak = "导游带领我们参观了古老的博物馆。"
     ),
@@ -128,7 +128,7 @@ val bab253Stage3Part1Exercises = listOf(
         targetTranslation = "Pemandu wisata membawa kami mengunjungi museum kuno.",
         targetHanzi = "导游 带领 我们 参观 了 古老的 博物馆",
         targetPinyin = "Dǎoyóu dàilǐng wǒmen cānguān le gǔlǎode bówùguǎn",
-        wordChips = listOf("导游:Dǎoyóu", "带领:dàilǐng", "我们:wǒmen", "参观:cānguān", "了:le", "古老的:gǔlǎode", "博物馆:bówùguǎn"),
+        wordChips = listOf("导游:Dǎoyóu", "带领:dàilǐng", "博物馆:bówùguǎn", "参观:cānguān", "古老的:gǔlǎode", "我们:wǒmen", "了:le"),
         correctAnswer = "导游,带领,我们,参观,了,古老的,博物馆",
         illustrationRes = 0,
         audioToSpeak = "导游带领我们参观了古老的博物馆。"
@@ -140,7 +140,7 @@ val bab253Stage3Part1Exercises = listOf(
         targetTranslation = "Kapten memimpin seluruh tim memenangkan gelar juara liga.",
         targetHanzi = "队长 率领 全队 赢得 了 联赛 冠军",
         targetPinyin = "Duìzhǎng shuàilǐng quánduì yíngdé le liánsài guànjūn",
-        wordChips = listOf("队长:Duìzhǎng", "率领:shuàilǐng", "全队:quánduì", "赢得:yíngdé", "了:le", "联赛:liánsài", "冠军:guànjūn"),
+        wordChips = listOf("了:le", "全队:quánduì", "赢得:yíngdé", "率领:shuàilǐng", "队长:Duìzhǎng", "联赛:liánsài", "冠军:guànjūn"),
         correctAnswer = "队长,率领,全队,赢得,了,联赛,冠军",
         audioToSpeak = "队长率领全队赢得了联赛冠军。"
     )
@@ -255,7 +255,7 @@ val bab253Stage3Part2Exercises = listOf(
         targetPinyin = "Yéye tuìxiū hòu jiārùle shèqū shūfǎ xiéhuì",
         targetTranslation = "Setelah pensiun, Kakek bergabung dengan perkumpulan kaligrafi komunitas.",
         sentenceWithBlank = "Setelah pensiun, Kakek bergabung dengan perkumpulan kaligrafi komunitas. (arti 率领 = ________)",
-        options = listOf("memimpin rombongan", "lokal", "wilayah", "wilayah perairan laut"),
+        options = listOf("wilayah perairan laut", "memimpin rombongan", "wilayah", "lokal"),
         correctAnswer = "memimpin rombongan",
         audioToSpeak = "爷爷退休后加入了社区书法协会。"
     ),
@@ -266,7 +266,7 @@ val bab253Stage3Part2Exercises = listOf(
         targetTranslation = "Setelah pensiun, Kakek bergabung dengan perkumpulan kaligrafi komunitas.",
         targetHanzi = "爷爷 退休 后 加入了 社区 书法 协会",
         targetPinyin = "Yéye tuìxiū hòu jiārùle shèqū shūfǎ xiéhuì",
-        wordChips = listOf("爷爷:Yéye", "退休:tuìxiū", "后:hòu", "加入了:jiārùle", "社区:shèqū", "书法:shūfǎ", "协会:xiéhuì"),
+        wordChips = listOf("书法:shūfǎ", "加入了:jiārùle", "爷爷:Yéye", "退休:tuìxiū", "协会:xiéhuì", "社区:shèqū", "后:hòu"),
         correctAnswer = "爷爷,退休,后,加入了,社区,书法,协会",
         illustrationRes = 0,
         audioToSpeak = "爷爷退休后加入了社区书法协会。"
@@ -278,7 +278,7 @@ val bab253Stage3Part2Exercises = listOf(
         targetTranslation = "Guru membimbing para siswa pergi melukis di alam terbuka.",
         targetHanzi = "老师 带领 学生们 去 郊外 写生 画画",
         targetPinyin = "Lǎoshī dàilǐng xuéshengmen qù jiāowài xiěshēng huàhuà",
-        wordChips = listOf("老师:Lǎoshī", "带领:dàilǐng", "学生们:xuéshengmen", "去:qù", "郊外:jiāowài", "写生:xiěshēng", "画画:huàhuà"),
+        wordChips = listOf("写生:xiěshēng", "郊外:jiāowài", "学生们:xuéshengmen", "画画:huàhuà", "去:qù", "带领:dàilǐng", "老师:Lǎoshī"),
         correctAnswer = "老师,带领,学生们,去,郊外,写生,画画",
         audioToSpeak = "老师带领学生们去郊外写生画画。"
     )

@@ -117,7 +117,7 @@ val bab250Stage3Part1Exercises = listOf(
         targetPinyin = "Zài wēijí shíkè tǐngshēn'érchū de xiāofángyuán shì yīngxióng",
         targetTranslation = "Petugas pemadam yang maju di saat genting adalah pahlawan.",
         sentenceWithBlank = "Petugas pemadam yang maju di saat genting adalah pahlawan. (arti 英雄 = ________)",
-        options = listOf("pahlawan", "perdamaian", "harmonis", "lembut"),
+        options = listOf("harmonis", "pahlawan", "lembut", "perdamaian"),
         correctAnswer = "pahlawan",
         audioToSpeak = "在危急时刻挺身而出的消防员是英雄。"
     ),
@@ -128,7 +128,7 @@ val bab250Stage3Part1Exercises = listOf(
         targetTranslation = "Petugas pemadam yang maju di saat genting adalah pahlawan.",
         targetHanzi = "在 危急 时刻 挺身而出 的 消防员 是 英雄",
         targetPinyin = "Zài wēijí shíkè tǐngshēn'érchū de xiāofángyuán shì yīngxióng",
-        wordChips = listOf("在:Zài", "危急:wēijí", "时刻:shíkè", "挺身而出:tǐngshēn'érchū", "的:de", "消防员:xiāofángyuán", "是:shì", "英雄:yīngxióng"),
+        wordChips = listOf("时刻:shíkè", "英雄:yīngxióng", "是:shì", "在:Zài", "挺身而出:tǐngshēn'érchū", "消防员:xiāofángyuán", "危急:wēijí", "的:de"),
         correctAnswer = "在,危急,时刻,挺身而出,的,消防员,是,英雄",
         illustrationRes = 0,
         audioToSpeak = "在危急时刻挺身而出的消防员是英雄。"
@@ -140,7 +140,7 @@ val bab250Stage3Part1Exercises = listOf(
         targetTranslation = "Tim basket kelas kami meraih juara kedua di turnamen sekolah.",
         targetHanzi = "我们 班 篮球队 在 校赛 中 获得了 亚军",
         targetPinyin = "Wǒmen bān lánqiúduì zài xiàosài zhōng huòdéle yàjūn",
-        wordChips = listOf("我们:Wǒmen", "班:bān", "篮球队:lánqiúduì", "在:zài", "校赛:xiàosài", "中:zhōng", "获得了:huòdéle", "亚军:yàjūn"),
+        wordChips = listOf("我们:Wǒmen", "获得了:huòdéle", "校赛:xiàosài", "在:zài", "中:zhōng", "亚军:yàjūn", "篮球队:lánqiúduì", "班:bān"),
         correctAnswer = "我们,班,篮球队,在,校赛,中,获得了,亚军",
         audioToSpeak = "我们班篮球队在校赛中获得了亚军。"
     )
@@ -255,7 +255,7 @@ val bab250Stage3Part2Exercises = listOf(
         targetPinyin = "Xǔduō píngfán de gǎngwèi yě zài mòmò fèngxiàn",
         targetTranslation = "Banyak pekerjaan sederhana juga berkontribusi dalam diam.",
         sentenceWithBlank = "Banyak pekerjaan sederhana juga berkontribusi dalam diam. (arti 亚军 = ________)",
-        options = listOf("juara kedua", "perdamaian", "harmonis", "lembut"),
+        options = listOf("harmonis", "perdamaian", "juara kedua", "lembut"),
         correctAnswer = "juara kedua",
         audioToSpeak = "许多平凡的岗位也在默默奉献。"
     ),
@@ -266,7 +266,7 @@ val bab250Stage3Part2Exercises = listOf(
         targetTranslation = "Banyak pekerjaan sederhana juga berkontribusi dalam diam.",
         targetHanzi = "许多 平凡 的 岗位 也 在 默默 奉献",
         targetPinyin = "Xǔduō píngfán de gǎngwèi yě zài mòmò fèngxiàn",
-        wordChips = listOf("许多:Xǔduō", "平凡:píngfán", "的:de", "岗位:gǎngwèi", "也:yě", "在:zài", "默默:mòmò", "奉献:fèngxiàn"),
+        wordChips = listOf("默默:mòmò", "的:de", "在:zài", "奉献:fèngxiàn", "平凡:píngfán", "许多:Xǔduō", "岗位:gǎngwèi", "也:yě"),
         correctAnswer = "许多,平凡,的,岗位,也,在,默默,奉献",
         illustrationRes = 0,
         audioToSpeak = "许多平凡的岗位也在默默奉献。"
@@ -278,7 +278,7 @@ val bab250Stage3Part2Exercises = listOf(
         targetTranslation = "Meski hanya meraih juara dua, semua sudah berjuang sekuat tenaga.",
         targetHanzi = "虽然只 拿到 亚军 但 大家 已经 拼尽 全力",
         targetPinyin = "Suīránzhǐ nádào yàjūn dàn dàjiā yǐjīng pīnjìn quánlì",
-        wordChips = listOf("虽然只:Suīránzhǐ", "拿到:nádào", "亚军:yàjūn", "但:dàn", "大家:dàjiā", "已经:yǐjīng", "拼尽:pīnjìn", "全力:quánlì"),
+        wordChips = listOf("虽然只:Suīránzhǐ", "全力:quánlì", "已经:yǐjīng", "亚军:yàjūn", "但:dàn", "拿到:nádào", "拼尽:pīnjìn", "大家:dàjiā"),
         correctAnswer = "虽然只,拿到,亚军,但,大家,已经,拼尽,全力",
         audioToSpeak = "虽然只拿到亚军但大家已经拼尽全力。"
     )

@@ -117,7 +117,7 @@ val bab256Stage5Part1Exercises = listOf(
         targetPinyin = "Túshūguǎn jiède shūqǐng zài yígèyuè nèi ànshí guīhuán",
         targetTranslation = "Buku pinjaman perpustakaan mohon dikembalikan tepat waktu dalam sebulan.",
         sentenceWithBlank = "Buku pinjaman perpustakaan mohon dikembalikan tepat waktu dalam sebulan. (arti 归还 = ________)",
-        options = listOf("mengembalikan", "gelar akademik", "dosen pembimbing", "melanjutkan studi"),
+        options = listOf("melanjutkan studi", "gelar akademik", "mengembalikan", "dosen pembimbing"),
         correctAnswer = "mengembalikan",
         audioToSpeak = "图书馆借的书请在一个月内按时归还。"
     ),
@@ -128,7 +128,7 @@ val bab256Stage5Part1Exercises = listOf(
         targetTranslation = "Buku pinjaman perpustakaan mohon dikembalikan tepat waktu dalam sebulan.",
         targetHanzi = "图书馆 借的 书请 在 一个月 内 按时 归还",
         targetPinyin = "Túshūguǎn jiède shūqǐng zài yígèyuè nèi ànshí guīhuán",
-        wordChips = listOf("图书馆:Túshūguǎn", "借的:jiède", "书请:shūqǐng", "在:zài", "一个月:yígèyuè", "内:nèi", "按时:ànshí", "归还:guīhuán"),
+        wordChips = listOf("图书馆:Túshūguǎn", "一个月:yígèyuè", "按时:ànshí", "书请:shūqǐng", "归还:guīhuán", "在:zài", "借的:jiède", "内:nèi"),
         correctAnswer = "图书馆,借的,书请,在,一个月,内,按时,归还",
         illustrationRes = 0,
         audioToSpeak = "图书馆借的书请在一个月内按时归还。"
@@ -140,7 +140,7 @@ val bab256Stage5Part1Exercises = listOf(
         targetTranslation = "Anggaran rencana ini sedikit berselisih dengan pengeluaran aktual.",
         targetHanzi = "这个 方案的 预算 和 实际 花费 有些 出入",
         targetPinyin = "Zhège fāng'ànde yùsuàn hé shíjì huāfèi yǒuxiē chūrù",
-        wordChips = listOf("这个:Zhège", "方案的:fāng'ànde", "预算:yùsuàn", "和:hé", "实际:shíjì", "花费:huāfèi", "有些:yǒuxiē", "出入:chūrù"),
+        wordChips = listOf("实际:shíjì", "预算:yùsuàn", "和:hé", "方案的:fāng'ànde", "花费:huāfèi", "出入:chūrù", "有些:yǒuxiē", "这个:Zhège"),
         correctAnswer = "这个,方案的,预算,和,实际,花费,有些,出入",
         audioToSpeak = "这个方案的预算和实际花费有些出入。"
     )
@@ -255,7 +255,7 @@ val bab256Stage5Part2Exercises = listOf(
         targetPinyin = "Fúwùyuán nǐhǎo qǐng bǎ wǒmende zhàngdān ná guòlái",
         targetTranslation = "Permisi pelayan, tolong bawakan tagihan kami.",
         sentenceWithBlank = "Permisi pelayan, tolong bawakan tagihan kami. (arti 出入 = ________)",
-        options = listOf("selisih", "gelar akademik", "dosen pembimbing", "melanjutkan studi"),
+        options = listOf("melanjutkan studi", "dosen pembimbing", "gelar akademik", "selisih"),
         correctAnswer = "selisih",
         audioToSpeak = "服务员你好请把我们的账单拿过来。"
     ),
@@ -266,7 +266,7 @@ val bab256Stage5Part2Exercises = listOf(
         targetTranslation = "Permisi pelayan, tolong bawakan tagihan kami.",
         targetHanzi = "服务员 你好 请 把 我们的 账单 拿 过来",
         targetPinyin = "Fúwùyuán nǐhǎo qǐng bǎ wǒmende zhàngdān ná guòlái",
-        wordChips = listOf("服务员:Fúwùyuán", "你好:nǐhǎo", "请:qǐng", "把:bǎ", "我们的:wǒmende", "账单:zhàngdān", "拿:ná", "过来:guòlái"),
+        wordChips = listOf("拿:ná", "你好:nǐhǎo", "过来:guòlái", "账单:zhàngdān", "把:bǎ", "服务员:Fúwùyuán", "请:qǐng", "我们的:wǒmende"),
         correctAnswer = "服务员,你好,请,把,我们的,账单,拿,过来",
         illustrationRes = 0,
         audioToSpeak = "服务员你好请把我们的账单拿过来。"
@@ -278,7 +278,7 @@ val bab256Stage5Part2Exercises = listOf(
         targetTranslation = "Setiap akhir bulan saya selalu memeriksa rincian tagihan kartu kredit.",
         targetHanzi = "每月底 我 都会 检查 信用卡 账单 明细",
         targetPinyin = "Měiyuèdǐ wǒ dōuhuì jiǎnchá xìnyòngkǎ zhàngdān míngxì",
-        wordChips = listOf("每月底:Měiyuèdǐ", "我:wǒ", "都会:dōuhuì", "检查:jiǎnchá", "信用卡:xìnyòngkǎ", "账单:zhàngdān", "明细:míngxì"),
+        wordChips = listOf("账单:zhàngdān", "明细:míngxì", "都会:dōuhuì", "我:wǒ", "检查:jiǎnchá", "信用卡:xìnyòngkǎ", "每月底:Měiyuèdǐ"),
         correctAnswer = "每月底,我,都会,检查,信用卡,账单,明细",
         audioToSpeak = "每月底我都会检查信用卡账单明细。"
     )

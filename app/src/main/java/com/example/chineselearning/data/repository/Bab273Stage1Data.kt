@@ -117,7 +117,7 @@ val bab273Stage1Part1Exercises = listOf(
         targetPinyin = "Jīlěi chángyòng chéngyǔ néngràng Zhōngwén biǎodá gèng dìdào",
         targetTranslation = "Mengumpulkan idiom umum membuat ungkapan Mandarin lebih alami.",
         sentenceWithBlank = "Mengumpulkan idiom umum membuat ungkapan Mandarin lebih alami. (arti 成语 = ________)",
-        options = listOf("idiom", "lancar jaya tanpa hambatan", "serba bisa", "beribu-ribu"),
+        options = listOf("serba bisa", "lancar jaya tanpa hambatan", "idiom", "beribu-ribu"),
         correctAnswer = "idiom",
         audioToSpeak = "积累常用成语能让中文表达更地道。"
     ),
@@ -128,7 +128,7 @@ val bab273Stage1Part1Exercises = listOf(
         targetTranslation = "Mengumpulkan idiom umum membuat ungkapan Mandarin lebih alami.",
         targetHanzi = "积累 常用 成语 能让 中文 表达 更 地道",
         targetPinyin = "Jīlěi chángyòng chéngyǔ néngràng Zhōngwén biǎodá gèng dìdào",
-        wordChips = listOf("积累:Jīlěi", "常用:chángyòng", "成语:chéngyǔ", "能让:néngràng", "中文:Zhōngwén", "表达:biǎodá", "更:gèng", "地道:dìdào"),
+        wordChips = listOf("成语:chéngyǔ", "常用:chángyòng", "积累:Jīlěi", "能让:néngràng", "地道:dìdào", "更:gèng", "表达:biǎodá", "中文:Zhōngwén"),
         correctAnswer = "积累,常用,成语,能让,中文,表达,更,地道",
         illustrationRes = 0,
         audioToSpeak = "积累常用成语能让中文表达更地道。"
@@ -140,7 +140,7 @@ val bab273Stage1Part1Exercises = listOf(
         targetTranslation = "Semoga kariermu di posisi kerja baru lancar jaya tanpa hambatan.",
         targetHanzi = "祝你 在 新 的 工作 岗位 上 一帆风顺",
         targetPinyin = "Zhùnǐ zài xīn de gōngzuò gǎngwèi shàng yīfānfēngshùn",
-        wordChips = listOf("祝你:Zhùnǐ", "在:zài", "新:xīn", "的:de", "工作:gōngzuò", "岗位:gǎngwèi", "上:shàng", "一帆风顺:yīfānfēngshùn"),
+        wordChips = listOf("一帆风顺:yīfānfēngshùn", "上:shàng", "岗位:gǎngwèi", "新:xīn", "工作:gōngzuò", "的:de", "在:zài", "祝你:Zhùnǐ"),
         correctAnswer = "祝你,在,新,的,工作,岗位,上,一帆风顺",
         audioToSpeak = "祝你在新的工作岗位上一帆风顺。"
     )
@@ -255,7 +255,7 @@ val bab273Stage1Part2Exercises = listOf(
         targetPinyin = "Biǎomèi huì huàhuà huì tánqín zhēnshì duōcáiduōyì",
         targetTranslation = "Sepupu bisa melukis dan main piano, sungguh multitalenta.",
         sentenceWithBlank = "Sepupu bisa melukis dan main piano, sungguh multitalenta. (arti 一帆风顺 = ________)",
-        options = listOf("lancar jaya tanpa hambatan", "idiom", "serba bisa", "beribu-ribu"),
+        options = listOf("idiom", "lancar jaya tanpa hambatan", "serba bisa", "beribu-ribu"),
         correctAnswer = "lancar jaya tanpa hambatan",
         audioToSpeak = "表妹会画画会弹琴真是多才多艺。"
     ),
@@ -266,7 +266,7 @@ val bab273Stage1Part2Exercises = listOf(
         targetTranslation = "Sepupu bisa melukis dan main piano, sungguh multitalenta.",
         targetHanzi = "表妹 会 画画 会 弹琴 真是 多才多艺",
         targetPinyin = "Biǎomèi huì huàhuà huì tánqín zhēnshì duōcáiduōyì",
-        wordChips = listOf("表妹:Biǎomèi", "会:huì", "画画:huàhuà", "会:huì", "弹琴:tánqín", "真是:zhēnshì", "多才多艺:duōcáiduōyì"),
+        wordChips = listOf("多才多艺:duōcáiduōyì", "弹琴:tánqín", "真是:zhēnshì", "会:huì", "画画:huàhuà", "会:huì", "表妹:Biǎomèi"),
         correctAnswer = "表妹,会,画画,会,弹琴,真是,多才多艺",
         illustrationRes = 0,
         audioToSpeak = "表妹会画画会弹琴真是多才多艺。"
@@ -278,7 +278,7 @@ val bab273Stage1Part2Exercises = listOf(
         targetTranslation = "Hidup tak selalu mulus tanpa hambatan, kuncinya tetap optimis.",
         targetHanzi = "人生 不可能 总是 一帆风顺 关键 是 保持 乐观",
         targetPinyin = "Rénshēng bùkěnéng zǒngshì yīfānfēngshùn guānjiàn shì bǎochí lèguān",
-        wordChips = listOf("人生:Rénshēng", "不可能:bùkěnéng", "总是:zǒngshì", "一帆风顺:yīfānfēngshùn", "关键:guānjiàn", "是:shì", "保持:bǎochí", "乐观:lèguān"),
+        wordChips = listOf("是:shì", "总是:zǒngshì", "乐观:lèguān", "关键:guānjiàn", "一帆风顺:yīfānfēngshùn", "不可能:bùkěnéng", "人生:Rénshēng", "保持:bǎochí"),
         correctAnswer = "人生,不可能,总是,一帆风顺,关键,是,保持,乐观",
         audioToSpeak = "人生不可能总是一帆风顺关键是保持乐观。"
     )

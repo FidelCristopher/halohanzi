@@ -117,7 +117,7 @@ val bab235Stage2Part1Exercises = listOf(
         targetPinyin = "Zuìjìn nǐde yánjiū yǒu shénme xīn jìnzhǎn ma",
         targetTranslation = "Belakangan ini apakah penelitianmu ada perkembangan baru?",
         sentenceWithBlank = "Belakangan ini apakah penelitianmu ada perkembangan baru? (arti 进展 = ________)",
-        options = listOf("perkembangan", "langkah", "awal", "progres"),
+        options = listOf("awal", "langkah", "perkembangan", "progres"),
         correctAnswer = "perkembangan",
         audioToSpeak = "最近你的研究有什么新进展吗。"
     ),
@@ -128,7 +128,7 @@ val bab235Stage2Part1Exercises = listOf(
         targetTranslation = "Belakangan ini apakah penelitianmu ada perkembangan baru?",
         targetHanzi = "最近 你的 研究 有 什么 新 进展 吗",
         targetPinyin = "Zuìjìn nǐde yánjiū yǒu shénme xīn jìnzhǎn ma",
-        wordChips = listOf("最近:Zuìjìn", "你的:nǐde", "研究:yánjiū", "有:yǒu", "什么:shénme", "新:xīn", "进展:jìnzhǎn", "吗:ma"),
+        wordChips = listOf("有:yǒu", "吗:ma", "你的:nǐde", "什么:shénme", "新:xīn", "进展:jìnzhǎn", "研究:yánjiū", "最近:Zuìjìn"),
         correctAnswer = "最近,你的,研究,有,什么,新,进展,吗",
         illustrationRes = 0,
         audioToSpeak = "最近你的研究有什么新进展吗。"
@@ -140,7 +140,7 @@ val bab235Stage2Part1Exercises = listOf(
         targetTranslation = "Prospek perkembangan industri energi bersih sangat bagus.",
         targetHanzi = "清洁 能源 行业 的 发展 前景 很 好",
         targetPinyin = "Qīngjié néngyuán hángyè de fāzhǎn qiánjǐng hěn hǎo",
-        wordChips = listOf("清洁:Qīngjié", "能源:néngyuán", "行业:hángyè", "的:de", "发展:fāzhǎn", "前景:qiánjǐng", "很:hěn", "好:hǎo"),
+        wordChips = listOf("好:hǎo", "能源:néngyuán", "前景:qiánjǐng", "很:hěn", "发展:fāzhǎn", "的:de", "行业:hángyè", "清洁:Qīngjié"),
         correctAnswer = "清洁,能源,行业,的,发展,前景,很,好",
         audioToSpeak = "清洁能源行业的发展前景很好。"
     )
@@ -255,7 +255,7 @@ val bab235Stage2Part2Exercises = listOf(
         targetPinyin = "Xìnxī jìshù dàilái le yì chǎng kējì gémìng",
         targetTranslation = "Teknologi informasi membawa sebuah revolusi teknologi.",
         sentenceWithBlank = "Teknologi informasi membawa sebuah revolusi teknologi. (arti 前景 = ________)",
-        options = listOf("prospek masa depan", "langkah", "awal", "progres"),
+        options = listOf("progres", "awal", "prospek masa depan", "langkah"),
         correctAnswer = "prospek masa depan",
         audioToSpeak = "信息技术带来了一场科技革命。"
     ),
@@ -266,7 +266,7 @@ val bab235Stage2Part2Exercises = listOf(
         targetTranslation = "Teknologi informasi membawa sebuah revolusi teknologi.",
         targetHanzi = "信息 技术 带来 了 一 场 科技 革命",
         targetPinyin = "Xìnxī jìshù dàilái le yì chǎng kējì gémìng",
-        wordChips = listOf("信息:Xìnxī", "技术:jìshù", "带来:dàilái", "了:le", "一:yì", "场:chǎng", "科技:kējì", "革命:gémìng"),
+        wordChips = listOf("一:yì", "技术:jìshù", "场:chǎng", "信息:Xìnxī", "科技:kējì", "革命:gémìng", "了:le", "带来:dàilái"),
         correctAnswer = "信息,技术,带来,了,一,场,科技,革命",
         illustrationRes = 0,
         audioToSpeak = "信息技术带来了一场科技革命。"
@@ -278,7 +278,7 @@ val bab235Stage2Part2Exercises = listOf(
         targetTranslation = "Negosiasi mencapai perkembangan yang positif.",
         targetHanzi = "谈判 取得 了 积极 的 进展",
         targetPinyin = "Tánpàn qǔdé le jījí de jìnzhǎn",
-        wordChips = listOf("谈判:Tánpàn", "取得:qǔdé", "了:le", "积极:jījí", "的:de", "进展:jìnzhǎn"),
+        wordChips = listOf("的:de", "积极:jījí", "谈判:Tánpàn", "进展:jìnzhǎn", "取得:qǔdé", "了:le"),
         correctAnswer = "谈判,取得,了,积极,的,进展",
         audioToSpeak = "谈判取得了积极的进展。"
     )

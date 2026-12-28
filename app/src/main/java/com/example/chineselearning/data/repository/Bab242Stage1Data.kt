@@ -117,7 +117,7 @@ val bab242Stage1Part1Exercises = listOf(
         targetPinyin = "Jīngguò sāntiān tánpàn shuāngfāng zhōngyú dáchéng xiéyì",
         targetTranslation = "Setelah tiga hari bernegosiasi, kedua pihak akhirnya mencapai kesepakatan.",
         sentenceWithBlank = "Setelah tiga hari bernegosiasi, kedua pihak akhirnya mencapai kesepakatan. (arti 谈判 = ________)",
-        options = listOf("bernegosiasi", "membicarakan", "wawancara", "menjamin"),
+        options = listOf("membicarakan", "bernegosiasi", "wawancara", "menjamin"),
         correctAnswer = "bernegosiasi",
         audioToSpeak = "经过三天谈判双方终于达成协议。"
     ),
@@ -128,7 +128,7 @@ val bab242Stage1Part1Exercises = listOf(
         targetTranslation = "Setelah tiga hari bernegosiasi, kedua pihak akhirnya mencapai kesepakatan.",
         targetHanzi = "经过 三天 谈判 双方 终于 达成 协议",
         targetPinyin = "Jīngguò sāntiān tánpàn shuāngfāng zhōngyú dáchéng xiéyì",
-        wordChips = listOf("经过:Jīngguò", "三天:sāntiān", "谈判:tánpàn", "双方:shuāngfāng", "终于:zhōngyú", "达成:dáchéng", "协议:xiéyì"),
+        wordChips = listOf("双方:shuāngfāng", "终于:zhōngyú", "谈判:tánpàn", "协议:xiéyì", "达成:dáchéng", "三天:sāntiān", "经过:Jīngguò"),
         correctAnswer = "经过,三天,谈判,双方,终于,达成,协议",
         illustrationRes = 0,
         audioToSpeak = "经过三天谈判双方终于达成协议。"
@@ -140,7 +140,7 @@ val bab242Stage1Part1Exercises = listOf(
         targetTranslation = "Saat istirahat siang, rekan kerja sedang membicarakan film yang baru tayang.",
         targetHanzi = "午休 时 同事们 正在 谈论 新 上映的 电影",
         targetPinyin = "Wǔxiū shí tóngshìmen zhèngzài tánlùn xīn shàngyìngde diànyǐng",
-        wordChips = listOf("午休:Wǔxiū", "时:shí", "同事们:tóngshìmen", "正在:zhèngzài", "谈论:tánlùn", "新:xīn", "上映的:shàngyìngde", "电影:diànyǐng"),
+        wordChips = listOf("时:shí", "电影:diànyǐng", "谈论:tánlùn", "上映的:shàngyìngde", "同事们:tóngshìmen", "正在:zhèngzài", "新:xīn", "午休:Wǔxiū"),
         correctAnswer = "午休,时,同事们,正在,谈论,新,上映的,电影",
         audioToSpeak = "午休时同事们正在谈论新上映的电影。"
     )
@@ -255,7 +255,7 @@ val bab242Stage1Part2Exercises = listOf(
         targetPinyin = "Zuówǎn de rénwù fǎngtán jiémù fēicháng gǎnrén",
         targetTranslation = "Acara bincang tokoh semalam sangat menyentuh.",
         sentenceWithBlank = "Acara bincang tokoh semalam sangat menyentuh. (arti 谈论 = ________)",
-        options = listOf("membicarakan", "bernegosiasi", "wawancara", "menjamin"),
+        options = listOf("bernegosiasi", "membicarakan", "wawancara", "menjamin"),
         correctAnswer = "membicarakan",
         audioToSpeak = "昨晚的人物访谈节目非常感人。"
     ),
@@ -266,7 +266,7 @@ val bab242Stage1Part2Exercises = listOf(
         targetTranslation = "Acara bincang tokoh semalam sangat menyentuh.",
         targetHanzi = "昨晚 的 人物 访谈 节目 非常 感人",
         targetPinyin = "Zuówǎn de rénwù fǎngtán jiémù fēicháng gǎnrén",
-        wordChips = listOf("昨晚:Zuówǎn", "的:de", "人物:rénwù", "访谈:fǎngtán", "节目:jiémù", "非常:fēicháng", "感人:gǎnrén"),
+        wordChips = listOf("人物:rénwù", "的:de", "节目:jiémù", "非常:fēicháng", "访谈:fǎngtán", "昨晚:Zuówǎn", "感人:gǎnrén"),
         correctAnswer = "昨晚,的,人物,访谈,节目,非常,感人",
         illustrationRes = 0,
         audioToSpeak = "昨晚的人物访谈节目非常感人。"
@@ -278,7 +278,7 @@ val bab242Stage1Part2Exercises = listOf(
         targetTranslation = "Mereka duduk bersama membicarakan rencana masa depan.",
         targetHanzi = "他们 坐下来 一起 谈论 未来 的 规划",
         targetPinyin = "Tāmen zuòxiàlái yìqǐ tánlùn wèilái de guīhuà",
-        wordChips = listOf("他们:Tāmen", "坐下来:zuòxiàlái", "一起:yìqǐ", "谈论:tánlùn", "未来:wèilái", "的:de", "规划:guīhuà"),
+        wordChips = listOf("坐下来:zuòxiàlái", "一起:yìqǐ", "他们:Tāmen", "谈论:tánlùn", "的:de", "未来:wèilái", "规划:guīhuà"),
         correctAnswer = "他们,坐下来,一起,谈论,未来,的,规划",
         audioToSpeak = "他们坐下来一起谈论未来的规划。"
     )

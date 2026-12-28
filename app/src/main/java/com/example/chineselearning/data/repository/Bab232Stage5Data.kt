@@ -117,7 +117,7 @@ val bab232Stage5Part1Exercises = listOf(
         targetPinyin = "Báixuě fùgài le zhěnggè xiǎo cūnzhuāng",
         targetTranslation = "Salju putih menutupi seluruh desa kecil itu.",
         sentenceWithBlank = "Salju putih menutupi seluruh desa kecil itu. (arti 覆盖 = ________)",
-        options = listOf("menutupi", "bahan dan tekstur", "bahan mentah", "bahan baku"),
+        options = listOf("menutupi", "bahan dan tekstur", "bahan baku", "bahan mentah"),
         correctAnswer = "menutupi",
         audioToSpeak = "白雪覆盖了整个小村庄。"
     ),
@@ -128,7 +128,7 @@ val bab232Stage5Part1Exercises = listOf(
         targetTranslation = "Salju putih menutupi seluruh desa kecil itu.",
         targetHanzi = "白雪 覆盖 了 整个 小 村庄",
         targetPinyin = "Báixuě fùgài le zhěnggè xiǎo cūnzhuāng",
-        wordChips = listOf("白雪:Báixuě", "覆盖:fùgài", "了:le", "整个:zhěnggè", "小:xiǎo", "村庄:cūnzhuāng"),
+        wordChips = listOf("了:le", "整个:zhěnggè", "小:xiǎo", "村庄:cūnzhuāng", "白雪:Báixuě", "覆盖:fùgài"),
         correctAnswer = "白雪,覆盖,了,整个,小,村庄",
         illustrationRes = 0,
         audioToSpeak = "白雪覆盖了整个小村庄。"
@@ -140,7 +140,7 @@ val bab232Stage5Part1Exercises = listOf(
         targetTranslation = "Ujian sudah dekat, dia belajar lebih giat berlipat ganda.",
         targetHanzi = "快 考试 了 他 加倍 努力 复习",
         targetPinyin = "Kuài kǎoshì le tā jiābèi nǔlì fùxí",
-        wordChips = listOf("快:Kuài", "考试:kǎoshì", "了:le", "他:tā", "加倍:jiābèi", "努力:nǔlì", "复习:fùxí"),
+        wordChips = listOf("了:le", "复习:fùxí", "加倍:jiābèi", "他:tā", "努力:nǔlì", "快:Kuài", "考试:kǎoshì"),
         correctAnswer = "快,考试,了,他,加倍,努力,复习",
         audioToSpeak = "快考试了他加倍努力复习。"
     )
@@ -255,7 +255,7 @@ val bab232Stage5Part2Exercises = listOf(
         targetPinyin = "Qǐng bǎocún hǎo zhè fèn yuánshǐ shùjù",
         targetTranslation = "Mohon simpan data asli ini dengan baik.",
         sentenceWithBlank = "Mohon simpan data asli ini dengan baik. (arti 加倍 = ________)",
-        options = listOf("berlipat ganda", "bahan dan tekstur", "bahan mentah", "bahan baku"),
+        options = listOf("berlipat ganda", "bahan dan tekstur", "bahan baku", "bahan mentah"),
         correctAnswer = "berlipat ganda",
         audioToSpeak = "请保存好这份原始数据。"
     ),
@@ -266,7 +266,7 @@ val bab232Stage5Part2Exercises = listOf(
         targetTranslation = "Mohon simpan data asli ini dengan baik.",
         targetHanzi = "请 保存 好 这 份 原始 数据",
         targetPinyin = "Qǐng bǎocún hǎo zhè fèn yuánshǐ shùjù",
-        wordChips = listOf("请:Qǐng", "保存:bǎocún", "好:hǎo", "这:zhè", "份:fèn", "原始:yuánshǐ", "数据:shùjù"),
+        wordChips = listOf("原始:yuánshǐ", "保存:bǎocún", "请:Qǐng", "这:zhè", "份:fèn", "数据:shùjù", "好:hǎo"),
         correctAnswer = "请,保存,好,这,份,原始,数据",
         illustrationRes = 0,
         audioToSpeak = "请保存好这份原始数据。"
@@ -278,7 +278,7 @@ val bab232Stage5Part2Exercises = listOf(
         targetTranslation = "Jaringan nirkabel sudah mencakup seluruh gedung.",
         targetHanzi = "无线 网络 已经 覆盖 了 整 栋 楼",
         targetPinyin = "Wúxiàn wǎngluò yǐjīng fùgài le zhěng dòng lóu",
-        wordChips = listOf("无线:Wúxiàn", "网络:wǎngluò", "已经:yǐjīng", "覆盖:fùgài", "了:le", "整:zhěng", "栋:dòng", "楼:lóu"),
+        wordChips = listOf("整:zhěng", "楼:lóu", "已经:yǐjīng", "网络:wǎngluò", "覆盖:fùgài", "无线:Wúxiàn", "栋:dòng", "了:le"),
         correctAnswer = "无线,网络,已经,覆盖,了,整,栋,楼",
         audioToSpeak = "无线网络已经覆盖了整栋楼。"
     )

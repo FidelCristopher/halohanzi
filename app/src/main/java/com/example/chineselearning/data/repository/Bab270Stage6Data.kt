@@ -117,7 +117,7 @@ val bab270Stage6Part1Exercises = listOf(
         targetPinyin = "Xiǎotíqínjiā zài yīnyuètīng jīngcǎi yǎnzòu le jīngdiǎn míngqǔ",
         targetTranslation = "Pemain biola memainkan karya klasik dengan memukau di gedung konser.",
         sentenceWithBlank = "Pemain biola memainkan karya klasik dengan memukau di gedung konser. (arti 演奏 = ________)",
-        options = listOf("memainkan alat musik", "mengoptimalkan", "evolusi", "sangat besar"),
+        options = listOf("sangat besar", "evolusi", "memainkan alat musik", "mengoptimalkan"),
         correctAnswer = "memainkan alat musik",
         audioToSpeak = "小提琴家在音乐厅精彩演奏了经典名曲。"
     ),
@@ -128,7 +128,7 @@ val bab270Stage6Part1Exercises = listOf(
         targetTranslation = "Pemain biola memainkan karya klasik dengan memukau di gedung konser.",
         targetHanzi = "小提琴家 在 音乐厅 精彩 演奏 了 经典 名曲",
         targetPinyin = "Xiǎotíqínjiā zài yīnyuètīng jīngcǎi yǎnzòu le jīngdiǎn míngqǔ",
-        wordChips = listOf("小提琴家:Xiǎotíqínjiā", "在:zài", "音乐厅:yīnyuètīng", "精彩:jīngcǎi", "演奏:yǎnzòu", "了:le", "经典:jīngdiǎn", "名曲:míngqǔ"),
+        wordChips = listOf("名曲:míngqǔ", "小提琴家:Xiǎotíqínjiā", "演奏:yǎnzòu", "音乐厅:yīnyuètīng", "了:le", "经典:jīngdiǎn", "在:zài", "精彩:jīngcǎi"),
         correctAnswer = "小提琴家,在,音乐厅,精彩,演奏,了,经典,名曲",
         illustrationRes = 0,
         audioToSpeak = "小提琴家在音乐厅精彩演奏了经典名曲。"
@@ -140,7 +140,7 @@ val bab270Stage6Part1Exercises = listOf(
         targetTranslation = "Sepupu laki-laki saat ini menempuh kuliah di universitas ternama Beijing.",
         targetHanzi = "表弟 目前 就读于 北京 的 一所 重点 大学",
         targetPinyin = "Biǎodì mùqián jiùdúyú Běijīng de yìsuǒ zhòngdiǎn dàxué",
-        wordChips = listOf("表弟:Biǎodì", "目前:mùqián", "就读于:jiùdúyú", "北京:Běijīng", "的:de", "一所:yìsuǒ", "重点:zhòngdiǎn", "大学:dàxué"),
+        wordChips = listOf("的:de", "北京:Běijīng", "一所:yìsuǒ", "就读于:jiùdúyú", "大学:dàxué", "目前:mùqián", "表弟:Biǎodì", "重点:zhòngdiǎn"),
         correctAnswer = "表弟,目前,就读于,北京,的,一所,重点,大学",
         audioToSpeak = "表弟目前就读于北京的一所重点大学。"
     )
@@ -255,7 +255,7 @@ val bab270Stage6Part2Exercises = listOf(
         targetPinyin = "Zhōumò jiùjiu kāichēdài wǒmen qù jiāowài zhāi cǎoméi",
         targetTranslation = "Akhir pekan Paman menyetir mengajak kami memetik stroberi di pinggiran kota.",
         sentenceWithBlank = "Akhir pekan Paman menyetir mengajak kami memetik stroberi di pinggiran kota. (arti 就读 = ________)",
-        options = listOf("menempuh pendidikan di", "mengoptimalkan", "evolusi", "sangat besar"),
+        options = listOf("evolusi", "menempuh pendidikan di", "sangat besar", "mengoptimalkan"),
         correctAnswer = "menempuh pendidikan di",
         audioToSpeak = "周末舅舅开车带我们去郊外摘草莓。"
     ),
@@ -266,7 +266,7 @@ val bab270Stage6Part2Exercises = listOf(
         targetTranslation = "Akhir pekan Paman menyetir mengajak kami memetik stroberi di pinggiran kota.",
         targetHanzi = "周末 舅舅 开车带 我们 去 郊外 摘 草莓",
         targetPinyin = "Zhōumò jiùjiu kāichēdài wǒmen qù jiāowài zhāi cǎoméi",
-        wordChips = listOf("周末:Zhōumò", "舅舅:jiùjiu", "开车带:kāichēdài", "我们:wǒmen", "去:qù", "郊外:jiāowài", "摘:zhāi", "草莓:cǎoméi"),
+        wordChips = listOf("摘:zhāi", "舅舅:jiùjiu", "草莓:cǎoméi", "郊外:jiāowài", "我们:wǒmen", "开车带:kāichēdài", "去:qù", "周末:Zhōumò"),
         correctAnswer = "周末,舅舅,开车带,我们,去,郊外,摘,草莓",
         illustrationRes = 0,
         audioToSpeak = "周末舅舅开车带我们去郊外摘草莓。"
@@ -278,7 +278,7 @@ val bab270Stage6Part2Exercises = listOf(
         targetTranslation = "Ekspresi fokusnya saat memainkan piano sangat memukau.",
         targetHanzi = "她演奏 钢琴 时 专注 的 神情 非常 迷人",
         targetPinyin = "Tāyǎnzòu gāngqín shí zhuānzhù de shénqíng fēicháng mírén",
-        wordChips = listOf("她演奏:Tāyǎnzòu", "钢琴:gāngqín", "时:shí", "专注:zhuānzhù", "的:de", "神情:shénqíng", "非常:fēicháng", "迷人:mírén"),
+        wordChips = listOf("专注:zhuānzhù", "迷人:mírén", "她演奏:Tāyǎnzòu", "钢琴:gāngqín", "非常:fēicháng", "时:shí", "的:de", "神情:shénqíng"),
         correctAnswer = "她演奏,钢琴,时,专注,的,神情,非常,迷人",
         audioToSpeak = "她演奏钢琴时专注的神情非常迷人。"
     )

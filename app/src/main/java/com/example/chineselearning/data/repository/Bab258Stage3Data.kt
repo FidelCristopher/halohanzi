@@ -117,7 +117,7 @@ val bab258Stage3Part1Exercises = listOf(
         targetPinyin = "Zhèfúhuà xìnìde miáohuì le Jiāngnán shuǐxiāng de qiūjǐng",
         targetTranslation = "Lukisan ini menggambarkan pemandangan musim gugur desa air Jiangnan dengan halus.",
         sentenceWithBlank = "Lukisan ini menggambarkan pemandangan musim gugur desa air Jiangnan dengan halus. (arti 描绘 = ________)",
-        options = listOf("menggambarkan", "seni lukis", "komik", "kaligrafi dan lukisan"),
+        options = listOf("menggambarkan", "kaligrafi dan lukisan", "seni lukis", "komik"),
         correctAnswer = "menggambarkan",
         audioToSpeak = "这幅画细腻地描绘了江南水乡的秋景。"
     ),
@@ -128,7 +128,7 @@ val bab258Stage3Part1Exercises = listOf(
         targetTranslation = "Lukisan ini menggambarkan pemandangan musim gugur desa air Jiangnan dengan halus.",
         targetHanzi = "这幅画 细腻地 描绘 了 江南 水乡 的 秋景",
         targetPinyin = "Zhèfúhuà xìnìde miáohuì le Jiāngnán shuǐxiāng de qiūjǐng",
-        wordChips = listOf("这幅画:Zhèfúhuà", "细腻地:xìnìde", "描绘:miáohuì", "了:le", "江南:Jiāngnán", "水乡:shuǐxiāng", "的:de", "秋景:qiūjǐng"),
+        wordChips = listOf("的:de", "江南:Jiāngnán", "秋景:qiūjǐng", "描绘:miáohuì", "了:le", "细腻地:xìnìde", "这幅画:Zhèfúhuà", "水乡:shuǐxiāng"),
         correctAnswer = "这幅画,细腻地,描绘,了,江南,水乡,的,秋景",
         illustrationRes = 0,
         audioToSpeak = "这幅画细腻地描绘了江南水乡的秋景。"
@@ -140,7 +140,7 @@ val bab258Stage3Part1Exercises = listOf(
         targetTranslation = "Aktor membentuk karakter yang tak terlupakan dengan sepenuh hati.",
         targetHanzi = "演员 用心 塑造了 一个 令人 难忘 的 角色",
         targetPinyin = "Yǎnyuán yòngxīn sùzàole yígè lìngrén nánwàng de juésè",
-        wordChips = listOf("演员:Yǎnyuán", "用心:yòngxīn", "塑造了:sùzàole", "一个:yígè", "令人:lìngrén", "难忘:nánwàng", "的:de", "角色:juésè"),
+        wordChips = listOf("用心:yòngxīn", "难忘:nánwàng", "演员:Yǎnyuán", "令人:lìngrén", "塑造了:sùzàole", "一个:yígè", "的:de", "角色:juésè"),
         correctAnswer = "演员,用心,塑造了,一个,令人,难忘,的,角色",
         audioToSpeak = "演员用心塑造了一个令人难忘的角色。"
     )
@@ -255,7 +255,7 @@ val bab258Stage3Part2Exercises = listOf(
         targetPinyin = "Zhège yùndòng pǐnpái chuànglì yú sānshí nián qián",
         targetTranslation = "Merek olahraga ini didirikan tiga puluh tahun yang lalu.",
         sentenceWithBlank = "Merek olahraga ini didirikan tiga puluh tahun yang lalu. (arti 塑造 = ________)",
-        options = listOf("membentuk karakter", "seni lukis", "komik", "kaligrafi dan lukisan"),
+        options = listOf("seni lukis", "membentuk karakter", "komik", "kaligrafi dan lukisan"),
         correctAnswer = "membentuk karakter",
         audioToSpeak = "这个运动品牌创立于三十年前。"
     ),
@@ -266,7 +266,7 @@ val bab258Stage3Part2Exercises = listOf(
         targetTranslation = "Merek olahraga ini didirikan tiga puluh tahun yang lalu.",
         targetHanzi = "这个 运动 品牌 创立 于 三十 年 前",
         targetPinyin = "Zhège yùndòng pǐnpái chuànglì yú sānshí nián qián",
-        wordChips = listOf("这个:Zhège", "运动:yùndòng", "品牌:pǐnpái", "创立:chuànglì", "于:yú", "三十:sānshí", "年:nián", "前:qián"),
+        wordChips = listOf("创立:chuànglì", "于:yú", "运动:yùndòng", "这个:Zhège", "品牌:pǐnpái", "前:qián", "年:nián", "三十:sānshí"),
         correctAnswer = "这个,运动,品牌,创立,于,三十,年,前",
         illustrationRes = 0,
         audioToSpeak = "这个运动品牌创立于三十年前。"
@@ -278,7 +278,7 @@ val bab258Stage3Part2Exercises = listOf(
         targetTranslation = "Olahraga tidak hanya menyehatkan, tapi juga membentuk postur tubuh ideal.",
         targetHanzi = "运动 不仅 强身健体 还 能 塑造 良好 体型",
         targetPinyin = "Yùndòng bùjǐn qiángshēnjiàntǐ hái néng sùzào liánghǎo tǐxíng",
-        wordChips = listOf("运动:Yùndòng", "不仅:bùjǐn", "强身健体:qiángshēnjiàntǐ", "还:hái", "能:néng", "塑造:sùzào", "良好:liánghǎo", "体型:tǐxíng"),
+        wordChips = listOf("运动:Yùndòng", "不仅:bùjǐn", "体型:tǐxíng", "塑造:sùzào", "强身健体:qiángshēnjiàntǐ", "能:néng", "良好:liánghǎo", "还:hái"),
         correctAnswer = "运动,不仅,强身健体,还,能,塑造,良好,体型",
         audioToSpeak = "运动不仅强身健体还能塑造良好体型。"
     )

@@ -117,7 +117,7 @@ val bab237Stage5Part1Exercises = listOf(
         targetPinyin = "Fūqī zhījiān ǒu'ěr chǎojià hěn zhèngcháng",
         targetTranslation = "Pasangan suami istri sesekali bertengkar itu hal biasa.",
         sentenceWithBlank = "Pasangan suami istri sesekali bertengkar itu hal biasa. (arti 吵架 = ________)",
-        options = listOf("bertengkar mulut", "grup perusahaan", "menggabungkan", "mengelola"),
+        options = listOf("grup perusahaan", "bertengkar mulut", "mengelola", "menggabungkan"),
         correctAnswer = "bertengkar mulut",
         audioToSpeak = "夫妻之间偶尔吵架很正常。"
     ),
@@ -128,7 +128,7 @@ val bab237Stage5Part1Exercises = listOf(
         targetTranslation = "Pasangan suami istri sesekali bertengkar itu hal biasa.",
         targetHanzi = "夫妻 之间 偶尔 吵架 很 正常",
         targetPinyin = "Fūqī zhījiān ǒu'ěr chǎojià hěn zhèngcháng",
-        wordChips = listOf("夫妻:Fūqī", "之间:zhījiān", "偶尔:ǒu'ěr", "吵架:chǎojià", "很:hěn", "正常:zhèngcháng"),
+        wordChips = listOf("之间:zhījiān", "很:hěn", "夫妻:Fūqī", "正常:zhèngcháng", "偶尔:ǒu'ěr", "吵架:chǎojià"),
         correctAnswer = "夫妻,之间,偶尔,吵架,很,正常",
         illustrationRes = 0,
         audioToSpeak = "夫妻之间偶尔吵架很正常。"
@@ -140,7 +140,7 @@ val bab237Stage5Part1Exercises = listOf(
         targetTranslation = "Sesama anak-anak harus rukun, jangan berkelahi.",
         targetHanzi = "小朋友 之间 要 友好 相处 别 打架",
         targetPinyin = "Xiǎopéngyou zhījiān yào yǒuhǎo xiāngchǔ bié dǎjià",
-        wordChips = listOf("小朋友:Xiǎopéngyou", "之间:zhījiān", "要:yào", "友好:yǒuhǎo", "相处:xiāngchǔ", "别:bié", "打架:dǎjià"),
+        wordChips = listOf("小朋友:Xiǎopéngyou", "之间:zhījiān", "打架:dǎjià", "要:yào", "别:bié", "友好:yǒuhǎo", "相处:xiāngchǔ"),
         correctAnswer = "小朋友,之间,要,友好,相处,别,打架",
         audioToSpeak = "小朋友之间要友好相处别打架。"
     )
@@ -255,7 +255,7 @@ val bab237Stage5Part2Exercises = listOf(
         targetPinyin = "Zhège shéngjié jìde hěn láo bù huì sōngkāi",
         targetTranslation = "Simpul tali ini diikat sangat kuat, tidak akan lepas.",
         sentenceWithBlank = "Simpul tali ini diikat sangat kuat, tidak akan lepas. (arti 打架 = ________)",
-        options = listOf("berkelahi", "grup perusahaan", "menggabungkan", "mengelola"),
+        options = listOf("menggabungkan", "grup perusahaan", "mengelola", "berkelahi"),
         correctAnswer = "berkelahi",
         audioToSpeak = "这个绳结系得很牢不会松开。"
     ),
@@ -266,7 +266,7 @@ val bab237Stage5Part2Exercises = listOf(
         targetTranslation = "Simpul tali ini diikat sangat kuat, tidak akan lepas.",
         targetHanzi = "这个 绳结 系得 很 牢 不 会 松开",
         targetPinyin = "Zhège shéngjié jìde hěn láo bù huì sōngkāi",
-        wordChips = listOf("这个:Zhège", "绳结:shéngjié", "系得:jìde", "很:hěn", "牢:láo", "不:bù", "会:huì", "松开:sōngkāi"),
+        wordChips = listOf("不:bù", "会:huì", "这个:Zhège", "绳结:shéngjié", "系得:jìde", "松开:sōngkāi", "牢:láo", "很:hěn"),
         correctAnswer = "这个,绳结,系得,很,牢,不,会,松开",
         illustrationRes = 0,
         audioToSpeak = "这个绳结系得很牢不会松开。"
@@ -278,7 +278,7 @@ val bab237Stage5Part2Exercises = listOf(
         targetTranslation = "Mereka kemarin bertengkar, hari ini sudah berbaikan lagi.",
         targetHanzi = "他们 昨天 吵架 了 今天 又 和好 了",
         targetPinyin = "Tāmen zuótiān chǎojià le jīntiān yòu héhǎo le",
-        wordChips = listOf("他们:Tāmen", "昨天:zuótiān", "吵架:chǎojià", "了:le", "今天:jīntiān", "又:yòu", "和好:héhǎo", "了:le"),
+        wordChips = listOf("他们:Tāmen", "了:le", "今天:jīntiān", "了:le", "昨天:zuótiān", "吵架:chǎojià", "和好:héhǎo", "又:yòu"),
         correctAnswer = "他们,昨天,吵架,了,今天,又,和好,了",
         audioToSpeak = "他们昨天吵架了今天又和好了。"
     )

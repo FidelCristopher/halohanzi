@@ -117,7 +117,7 @@ val bab254Stage6Part1Exercises = listOf(
         targetPinyin = "Wǒ zhèlǐ yǒu yìzhāng duōyú de diànyǐngpiào nǐqùma",
         targetTranslation = "Saya punya satu tiket bioskop lebih, kamu mau ikut?",
         sentenceWithBlank = "Saya punya satu tiket bioskop lebih, kamu mau ikut? (arti 多余 = ________)",
-        options = listOf("berlebihan", "krisis", "salah paham", "sukses sempurna"),
+        options = listOf("sukses sempurna", "salah paham", "berlebihan", "krisis"),
         correctAnswer = "berlebihan",
         audioToSpeak = "我这里有一张多余的电影票你去吗。"
     ),
@@ -128,7 +128,7 @@ val bab254Stage6Part1Exercises = listOf(
         targetTranslation = "Saya punya satu tiket bioskop lebih, kamu mau ikut?",
         targetHanzi = "我 这里 有 一张 多余 的 电影票 你去吗",
         targetPinyin = "Wǒ zhèlǐ yǒu yìzhāng duōyú de diànyǐngpiào nǐqùma",
-        wordChips = listOf("我:Wǒ", "这里:zhèlǐ", "有:yǒu", "一张:yìzhāng", "多余:duōyú", "的:de", "电影票:diànyǐngpiào", "你去吗:nǐqùma"),
+        wordChips = listOf("你去吗:nǐqùma", "我:Wǒ", "多余:duōyú", "的:de", "有:yǒu", "这里:zhèlǐ", "一张:yìzhāng", "电影票:diànyǐngpiào"),
         correctAnswer = "我,这里,有,一张,多余,的,电影票,你去吗",
         illustrationRes = 0,
         audioToSpeak = "我这里有一张多余的电影票你去吗。"
@@ -140,7 +140,7 @@ val bab254Stage6Part1Exercises = listOf(
         targetTranslation = "Di persimpangan depan belok kanan, langsung sampai kantor pos.",
         targetHanzi = "前面 路口 向右 拐弯 就是 邮局 了",
         targetPinyin = "Qiánmiàn lùkǒu xiàngyòu guǎiwān jiùshì yóujú le",
-        wordChips = listOf("前面:Qiánmiàn", "路口:lùkǒu", "向右:xiàngyòu", "拐弯:guǎiwān", "就是:jiùshì", "邮局:yóujú", "了:le"),
+        wordChips = listOf("邮局:yóujú", "拐弯:guǎiwān", "了:le", "向右:xiàngyòu", "路口:lùkǒu", "前面:Qiánmiàn", "就是:jiùshì"),
         correctAnswer = "前面,路口,向右,拐弯,就是,邮局,了",
         audioToSpeak = "前面路口向右拐弯就是邮局了。"
     )
@@ -255,7 +255,7 @@ val bab254Stage6Part2Exercises = listOf(
         targetPinyin = "Dìtiězhàn zhōubiān kāile hěnduō biànlìdiàn hé kāfēiguǎn",
         targetTranslation = "Di sekitar stasiun MRT buka banyak minimarket dan kafe.",
         sentenceWithBlank = "Di sekitar stasiun MRT buka banyak minimarket dan kafe. (arti 拐弯 = ________)",
-        options = listOf("berbelok", "krisis", "salah paham", "sukses sempurna"),
+        options = listOf("krisis", "salah paham", "sukses sempurna", "berbelok"),
         correctAnswer = "berbelok",
         audioToSpeak = "地铁站周边开了很多便利店和咖啡馆。"
     ),
@@ -266,7 +266,7 @@ val bab254Stage6Part2Exercises = listOf(
         targetTranslation = "Di sekitar stasiun MRT buka banyak minimarket dan kafe.",
         targetHanzi = "地铁站 周边 开了 很多 便利店 和 咖啡馆",
         targetPinyin = "Dìtiězhàn zhōubiān kāile hěnduō biànlìdiàn hé kāfēiguǎn",
-        wordChips = listOf("地铁站:Dìtiězhàn", "周边:zhōubiān", "开了:kāile", "很多:hěnduō", "便利店:biànlìdiàn", "和:hé", "咖啡馆:kāfēiguǎn"),
+        wordChips = listOf("便利店:biànlìdiàn", "地铁站:Dìtiězhàn", "周边:zhōubiān", "很多:hěnduō", "咖啡馆:kāfēiguǎn", "和:hé", "开了:kāile"),
         correctAnswer = "地铁站,周边,开了,很多,便利店,和,咖啡馆",
         illustrationRes = 0,
         audioToSpeak = "地铁站周边开了很多便利店和咖啡馆。"
@@ -278,7 +278,7 @@ val bab254Stage6Part2Exercises = listOf(
         targetTranslation = "Saat berbelok menyetir, kurangi kecepatan dan perhatikan pejalan kaki.",
         targetHanzi = "开车 拐弯 时 请 提前 减速 观察 行人",
         targetPinyin = "Kāichē guǎiwān shí qǐng tíqián jiǎnsù guānchá xíngrén",
-        wordChips = listOf("开车:Kāichē", "拐弯:guǎiwān", "时:shí", "请:qǐng", "提前:tíqián", "减速:jiǎnsù", "观察:guānchá", "行人:xíngrén"),
+        wordChips = listOf("拐弯:guǎiwān", "时:shí", "减速:jiǎnsù", "观察:guānchá", "请:qǐng", "开车:Kāichē", "行人:xíngrén", "提前:tíqián"),
         correctAnswer = "开车,拐弯,时,请,提前,减速,观察,行人",
         audioToSpeak = "开车拐弯时请提前减速观察行人。"
     )

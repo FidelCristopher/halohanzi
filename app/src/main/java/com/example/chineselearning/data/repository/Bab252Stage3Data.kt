@@ -117,7 +117,7 @@ val bab252Stage3Part1Exercises = listOf(
         targetPinyin = "Biǎojiě dàxué bìyè hòu kǎoqǔ le kuàijì zhèngshū",
         targetTranslation = "Sepupu perempuan setelah lulus kuliah mendapat sertifikat akuntan.",
         sentenceWithBlank = "Sepupu perempuan setelah lulus kuliah mendapat sertifikat akuntan. (arti 会计 = ________)",
-        options = listOf("akuntan", "memantau", "mengawasi", "transparan"),
+        options = listOf("memantau", "transparan", "mengawasi", "akuntan"),
         correctAnswer = "akuntan",
         audioToSpeak = "表姐大学毕业后考取了会计证书。"
     ),
@@ -128,7 +128,7 @@ val bab252Stage3Part1Exercises = listOf(
         targetTranslation = "Sepupu perempuan setelah lulus kuliah mendapat sertifikat akuntan.",
         targetHanzi = "表姐 大学 毕业 后 考取 了 会计 证书",
         targetPinyin = "Biǎojiě dàxué bìyè hòu kǎoqǔ le kuàijì zhèngshū",
-        wordChips = listOf("表姐:Biǎojiě", "大学:dàxué", "毕业:bìyè", "后:hòu", "考取:kǎoqǔ", "了:le", "会计:kuàijì", "证书:zhèngshū"),
+        wordChips = listOf("毕业:bìyè", "证书:zhèngshū", "考取:kǎoqǔ", "了:le", "表姐:Biǎojiě", "大学:dàxué", "会计:kuàijì", "后:hòu"),
         correctAnswer = "表姐,大学,毕业,后,考取,了,会计,证书",
         illustrationRes = 0,
         audioToSpeak = "表姐大学毕业后考取了会计证书。"
@@ -140,7 +140,7 @@ val bab252Stage3Part1Exercises = listOf(
         targetTranslation = "Perusahaan minggu depan mengadakan rapat evaluasi kerja tahunan.",
         targetHanzi = "公司 下周 召开 年度 工作 总结 大会",
         targetPinyin = "Gōngsī xiàzhōu zhàokāi niándù gōngzuò zǒngjié dàhuì",
-        wordChips = listOf("公司:Gōngsī", "下周:xiàzhōu", "召开:zhàokāi", "年度:niándù", "工作:gōngzuò", "总结:zǒngjié", "大会:dàhuì"),
+        wordChips = listOf("年度:niándù", "下周:xiàzhōu", "总结:zǒngjié", "大会:dàhuì", "公司:Gōngsī", "工作:gōngzuò", "召开:zhàokāi"),
         correctAnswer = "公司,下周,召开,年度,工作,总结,大会",
         audioToSpeak = "公司下周召开年度工作总结大会。"
     )
@@ -255,7 +255,7 @@ val bab252Stage3Part2Exercises = listOf(
         targetPinyin = "Jīntiān jiàngwēn fúdù hěndà chūmén duōchuān yīfu",
         targetTranslation = "Penurunan suhu hari ini besar sekali, pakai baju lebih tebal.",
         sentenceWithBlank = "Penurunan suhu hari ini besar sekali, pakai baju lebih tebal. (arti 年度 = ________)",
-        options = listOf("tahunan", "memantau", "mengawasi", "transparan"),
+        options = listOf("memantau", "tahunan", "transparan", "mengawasi"),
         correctAnswer = "tahunan",
         audioToSpeak = "今天降温幅度很大出门多穿衣服。"
     ),
@@ -266,7 +266,7 @@ val bab252Stage3Part2Exercises = listOf(
         targetTranslation = "Penurunan suhu hari ini besar sekali, pakai baju lebih tebal.",
         targetHanzi = "今天 降温 幅度 很大 出门 多穿 衣服",
         targetPinyin = "Jīntiān jiàngwēn fúdù hěndà chūmén duōchuān yīfu",
-        wordChips = listOf("今天:Jīntiān", "降温:jiàngwēn", "幅度:fúdù", "很大:hěndà", "出门:chūmén", "多穿:duōchuān", "衣服:yīfu"),
+        wordChips = listOf("出门:chūmén", "多穿:duōchuān", "衣服:yīfu", "降温:jiàngwēn", "今天:Jīntiān", "很大:hěndà", "幅度:fúdù"),
         correctAnswer = "今天,降温,幅度,很大,出门,多穿,衣服",
         illustrationRes = 0,
         audioToSpeak = "今天降温幅度很大出门多穿衣服。"
@@ -278,7 +278,7 @@ val bab252Stage3Part2Exercises = listOf(
         targetTranslation = "Toko buku ini mengumumkan daftar buku terpopuler tahunan.",
         targetHanzi = "这家 书店 公布了 年度 最 受欢迎 书单",
         targetPinyin = "Zhèjiā shūdiàn gōngbùle niándù zuì shòuhuānyíng shūdān",
-        wordChips = listOf("这家:Zhèjiā", "书店:shūdiàn", "公布了:gōngbùle", "年度:niándù", "最:zuì", "受欢迎:shòuhuānyíng", "书单:shūdān"),
+        wordChips = listOf("最:zuì", "这家:Zhèjiā", "公布了:gōngbùle", "书店:shūdiàn", "受欢迎:shòuhuānyíng", "年度:niándù", "书单:shūdān"),
         correctAnswer = "这家,书店,公布了,年度,最,受欢迎,书单",
         audioToSpeak = "这家书店公布了年度最受欢迎书单。"
     )

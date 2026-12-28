@@ -117,7 +117,7 @@ val bab237Stage4Part1Exercises = listOf(
         targetPinyin = "Xiǎoqū ménkǒu tiēle yìzhāng xúnwù qǐshì",
         targetTranslation = "Di gerbang kompleks ditempel selembar pengumuman barang hilang.",
         sentenceWithBlank = "Di gerbang kompleks ditempel selembar pengumuman barang hilang. (arti 启事 = ________)",
-        options = listOf("pengumuman", "grup perusahaan", "menggabungkan", "mengelola"),
+        options = listOf("mengelola", "pengumuman", "grup perusahaan", "menggabungkan"),
         correctAnswer = "pengumuman",
         audioToSpeak = "小区门口贴了一张寻物启事。"
     ),
@@ -128,7 +128,7 @@ val bab237Stage4Part1Exercises = listOf(
         targetTranslation = "Di gerbang kompleks ditempel selembar pengumuman barang hilang.",
         targetHanzi = "小区 门口 贴了 一张 寻物 启事",
         targetPinyin = "Xiǎoqū ménkǒu tiēle yìzhāng xúnwù qǐshì",
-        wordChips = listOf("小区:Xiǎoqū", "门口:ménkǒu", "贴了:tiēle", "一张:yìzhāng", "寻物:xúnwù", "启事:qǐshì"),
+        wordChips = listOf("小区:Xiǎoqū", "一张:yìzhāng", "贴了:tiēle", "启事:qǐshì", "门口:ménkǒu", "寻物:xúnwù"),
         correctAnswer = "小区,门口,贴了,一张,寻物,启事",
         illustrationRes = 0,
         audioToSpeak = "小区门口贴了一张寻物启事。"
@@ -140,7 +140,7 @@ val bab237Stage4Part1Exercises = listOf(
         targetTranslation = "Sebelum berangkat, harap baca poin-poin penting dengan saksama.",
         targetHanzi = "出发 前 请 仔细 阅读 注意 事项",
         targetPinyin = "Chūfā qián qǐng zǐxì yuèdú zhùyì shìxiàng",
-        wordChips = listOf("出发:Chūfā", "前:qián", "请:qǐng", "仔细:zǐxì", "阅读:yuèdú", "注意:zhùyì", "事项:shìxiàng"),
+        wordChips = listOf("注意:zhùyì", "前:qián", "阅读:yuèdú", "出发:Chūfā", "请:qǐng", "仔细:zǐxì", "事项:shìxiàng"),
         correctAnswer = "出发,前,请,仔细,阅读,注意,事项",
         audioToSpeak = "出发前请仔细阅读注意事项。"
     )
@@ -255,7 +255,7 @@ val bab237Stage4Part2Exercises = listOf(
         targetPinyin = "Shìhòu tā cái fāxiàn zìjǐ wàngdài yàoshi le",
         targetTranslation = "Setelah kejadian itu, dia baru sadar lupa membawa kunci.",
         sentenceWithBlank = "Setelah kejadian itu, dia baru sadar lupa membawa kunci. (arti 事项 = ________)",
-        options = listOf("hal", "grup perusahaan", "menggabungkan", "mengelola"),
+        options = listOf("mengelola", "menggabungkan", "grup perusahaan", "hal"),
         correctAnswer = "hal",
         audioToSpeak = "事后他才发现自己忘带钥匙了。"
     ),
@@ -266,7 +266,7 @@ val bab237Stage4Part2Exercises = listOf(
         targetTranslation = "Setelah kejadian itu, dia baru sadar lupa membawa kunci.",
         targetHanzi = "事后 他 才 发现 自己 忘带 钥匙 了",
         targetPinyin = "Shìhòu tā cái fāxiàn zìjǐ wàngdài yàoshi le",
-        wordChips = listOf("事后:Shìhòu", "他:tā", "才:cái", "发现:fāxiàn", "自己:zìjǐ", "忘带:wàngdài", "钥匙:yàoshi", "了:le"),
+        wordChips = listOf("自己:zìjǐ", "事后:Shìhòu", "钥匙:yàoshi", "忘带:wàngdài", "才:cái", "他:tā", "了:le", "发现:fāxiàn"),
         correctAnswer = "事后,他,才,发现,自己,忘带,钥匙,了",
         illustrationRes = 0,
         audioToSpeak = "事后他才发现自己忘带钥匙了。"
@@ -278,7 +278,7 @@ val bab237Stage4Part2Exercises = listOf(
         targetTranslation = "Di dalam kontrak tertulis jelas seluruh poin kerja sama.",
         targetHanzi = "合同 里 写清了 所有 合作 事项",
         targetPinyin = "Hétong lǐ xiěqīngle suǒyǒu hézuò shìxiàng",
-        wordChips = listOf("合同:Hétong", "里:lǐ", "写清了:xiěqīngle", "所有:suǒyǒu", "合作:hézuò", "事项:shìxiàng"),
+        wordChips = listOf("写清了:xiěqīngle", "事项:shìxiàng", "合同:Hétong", "合作:hézuò", "所有:suǒyǒu", "里:lǐ"),
         correctAnswer = "合同,里,写清了,所有,合作,事项",
         audioToSpeak = "合同里写清了所有合作事项。"
     )

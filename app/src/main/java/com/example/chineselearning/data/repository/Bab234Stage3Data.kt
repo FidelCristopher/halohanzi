@@ -117,7 +117,7 @@ val bab234Stage3Part1Exercises = listOf(
         targetPinyin = "Qǐng búyào zài ānquán tōngdào lǐ duīfàng wùpǐn",
         targetTranslation = "Mohon jangan menumpuk barang di jalur evakuasi.",
         sentenceWithBlank = "Mohon jangan menumpuk barang di jalur evakuasi. (arti 通道 = ________)",
-        options = listOf("lorong", "menyampaikan", "mengirimkan", "komunikasi"),
+        options = listOf("mengirimkan", "menyampaikan", "komunikasi", "lorong"),
         correctAnswer = "lorong",
         audioToSpeak = "请不要在安全通道里堆放物品。"
     ),
@@ -128,7 +128,7 @@ val bab234Stage3Part1Exercises = listOf(
         targetTranslation = "Mohon jangan menumpuk barang di jalur evakuasi.",
         targetHanzi = "请 不要 在 安全 通道 里 堆放 物品",
         targetPinyin = "Qǐng búyào zài ānquán tōngdào lǐ duīfàng wùpǐn",
-        wordChips = listOf("请:Qǐng", "不要:búyào", "在:zài", "安全:ānquán", "通道:tōngdào", "里:lǐ", "堆放:duīfàng", "物品:wùpǐn"),
+        wordChips = listOf("在:zài", "物品:wùpǐn", "不要:búyào", "里:lǐ", "安全:ānquán", "请:Qǐng", "堆放:duīfàng", "通道:tōngdào"),
         correctAnswer = "请,不要,在,安全,通道,里,堆放,物品",
         illustrationRes = 0,
         audioToSpeak = "请不要在安全通道里堆放物品。"
@@ -140,7 +140,7 @@ val bab234Stage3Part1Exercises = listOf(
         targetTranslation = "Membaca adalah jalur penting untuk menambah pengetahuan.",
         targetHanzi = "阅读 是 增长 知识 的 重要 途径",
         targetPinyin = "Yuèdú shì zēngzhǎng zhīshi de zhòngyào tújìng",
-        wordChips = listOf("阅读:Yuèdú", "是:shì", "增长:zēngzhǎng", "知识:zhīshi", "的:de", "重要:zhòngyào", "途径:tújìng"),
+        wordChips = listOf("增长:zēngzhǎng", "是:shì", "的:de", "知识:zhīshi", "途径:tújìng", "阅读:Yuèdú", "重要:zhòngyào"),
         correctAnswer = "阅读,是,增长,知识,的,重要,途径",
         audioToSpeak = "阅读是增长知识的重要途径。"
     )
@@ -255,7 +255,7 @@ val bab234Stage3Part2Exercises = listOf(
         targetPinyin = "Zhè zhǒng chōngdiàn jiēkǒu jīhū quánqiú tōngyòng",
         targetTranslation = "Port pengisi daya jenis ini hampir berlaku umum di seluruh dunia.",
         sentenceWithBlank = "Port pengisi daya jenis ini hampir berlaku umum di seluruh dunia. (arti 途径 = ________)",
-        options = listOf("cara", "menyampaikan", "mengirimkan", "komunikasi"),
+        options = listOf("komunikasi", "menyampaikan", "mengirimkan", "cara"),
         correctAnswer = "cara",
         audioToSpeak = "这种充电接口几乎全球通用。"
     ),
@@ -266,7 +266,7 @@ val bab234Stage3Part2Exercises = listOf(
         targetTranslation = "Port pengisi daya jenis ini hampir berlaku umum di seluruh dunia.",
         targetHanzi = "这 种 充电 接口 几乎 全球 通用",
         targetPinyin = "Zhè zhǒng chōngdiàn jiēkǒu jīhū quánqiú tōngyòng",
-        wordChips = listOf("这:Zhè", "种:zhǒng", "充电:chōngdiàn", "接口:jiēkǒu", "几乎:jīhū", "全球:quánqiú", "通用:tōngyòng"),
+        wordChips = listOf("几乎:jīhū", "这:Zhè", "充电:chōngdiàn", "全球:quánqiú", "种:zhǒng", "接口:jiēkǒu", "通用:tōngyòng"),
         correctAnswer = "这,种,充电,接口,几乎,全球,通用",
         illustrationRes = 0,
         audioToSpeak = "这种充电接口几乎全球通用。"
@@ -278,7 +278,7 @@ val bab234Stage3Part2Exercises = listOf(
         targetTranslation = "Bandara membuka jalur prioritas untuk lansia.",
         targetHanzi = "机场 为 老人 开通 了 绿色 通道",
         targetPinyin = "Jīchǎng wèi lǎorén kāitōng le lǜsè tōngdào",
-        wordChips = listOf("机场:Jīchǎng", "为:wèi", "老人:lǎorén", "开通:kāitōng", "了:le", "绿色:lǜsè", "通道:tōngdào"),
+        wordChips = listOf("了:le", "老人:lǎorén", "机场:Jīchǎng", "通道:tōngdào", "绿色:lǜsè", "开通:kāitōng", "为:wèi"),
         correctAnswer = "机场,为,老人,开通,了,绿色,通道",
         audioToSpeak = "机场为老人开通了绿色通道。"
     )

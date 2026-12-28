@@ -117,7 +117,7 @@ val bab269Stage6Part1Exercises = listOf(
         targetPinyin = "Zhè liǎngdòng jiàoxuélóu tōngguò kōngzhōng zǒuláng bǐcǐ xiānglián",
         targetTranslation = "Kedua gedung kelas ini saling terhubung lewat jembatan koridor.",
         sentenceWithBlank = "Kedua gedung kelas ini saling terhubung lewat jembatan koridor. (arti 相连 = ________)",
-        options = listOf("saling terhubung", "masa kini", "sepanjang tahun", "berlanjut"),
+        options = listOf("masa kini", "saling terhubung", "sepanjang tahun", "berlanjut"),
         correctAnswer = "saling terhubung",
         audioToSpeak = "这两栋教学楼通过空中走廊彼此相连。"
     ),
@@ -128,7 +128,7 @@ val bab269Stage6Part1Exercises = listOf(
         targetTranslation = "Kedua gedung kelas ini saling terhubung lewat jembatan koridor.",
         targetHanzi = "这 两栋 教学楼 通过 空中 走廊 彼此 相连",
         targetPinyin = "Zhè liǎngdòng jiàoxuélóu tōngguò kōngzhōng zǒuláng bǐcǐ xiānglián",
-        wordChips = listOf("这:Zhè", "两栋:liǎngdòng", "教学楼:jiàoxuélóu", "通过:tōngguò", "空中:kōngzhōng", "走廊:zǒuláng", "彼此:bǐcǐ", "相连:xiānglián"),
+        wordChips = listOf("这:Zhè", "教学楼:jiàoxuélóu", "彼此:bǐcǐ", "空中:kōngzhōng", "通过:tōngguò", "相连:xiānglián", "走廊:zǒuláng", "两栋:liǎngdòng"),
         correctAnswer = "这,两栋,教学楼,通过,空中,走廊,彼此,相连",
         illustrationRes = 0,
         audioToSpeak = "这两栋教学楼通过空中走廊彼此相连。"
@@ -140,7 +140,7 @@ val bab269Stage6Part1Exercises = listOf(
         targetTranslation = "Usia saya dan adik berselisih tiga tahun, hubungan kami sangat akrab.",
         targetHanzi = "我和 妹妹 年龄 相差 三岁 感情 非常 好",
         targetPinyin = "Wǒhé mèimei niánlíng xiāngchà sānsuì gǎnqíng fēicháng hǎo",
-        wordChips = listOf("我和:Wǒhé", "妹妹:mèimei", "年龄:niánlíng", "相差:xiāngchà", "三岁:sānsuì", "感情:gǎnqíng", "非常:fēicháng", "好:hǎo"),
+        wordChips = listOf("好:hǎo", "我和:Wǒhé", "妹妹:mèimei", "相差:xiāngchà", "三岁:sānsuì", "非常:fēicháng", "感情:gǎnqíng", "年龄:niánlíng"),
         correctAnswer = "我和,妹妹,年龄,相差,三岁,感情,非常,好",
         audioToSpeak = "我和妹妹年龄相差三岁感情非常好。"
     )
@@ -255,7 +255,7 @@ val bab269Stage6Part2Exercises = listOf(
         targetPinyin = "Zhè liǎngkuǎn shǒujī jiàgé xiāngchà búdà gōngnéng gèyǒuyōushì",
         targetTranslation = "Harga kedua ponsel ini tidak berselisih jauh, fiturnya punya keunggulan masing-masing.",
         sentenceWithBlank = "Harga kedua ponsel ini tidak berselisih jauh, fiturnya punya keunggulan masing-masing. (arti 相差 = ________)",
-        options = listOf("berselisih", "masa kini", "sepanjang tahun", "berlanjut"),
+        options = listOf("berselisih", "berlanjut", "sepanjang tahun", "masa kini"),
         correctAnswer = "berselisih",
         audioToSpeak = "这两款手机价格相差不大功能各有优势。"
     ),
@@ -266,7 +266,7 @@ val bab269Stage6Part2Exercises = listOf(
         targetTranslation = "Harga kedua ponsel ini tidak berselisih jauh, fiturnya punya keunggulan masing-masing.",
         targetHanzi = "这 两款 手机 价格 相差 不大 功能 各有优势",
         targetPinyin = "Zhè liǎngkuǎn shǒujī jiàgé xiāngchà búdà gōngnéng gèyǒuyōushì",
-        wordChips = listOf("这:Zhè", "两款:liǎngkuǎn", "手机:shǒujī", "价格:jiàgé", "相差:xiāngchà", "不大:búdà", "功能:gōngnéng", "各有优势:gèyǒuyōushì"),
+        wordChips = listOf("不大:búdà", "功能:gōngnéng", "各有优势:gèyǒuyōushì", "价格:jiàgé", "两款:liǎngkuǎn", "这:Zhè", "手机:shǒujī", "相差:xiāngchà"),
         correctAnswer = "这,两款,手机,价格,相差,不大,功能,各有优势",
         illustrationRes = 0,
         audioToSpeak = "这两款手机价格相差不大功能各有优势。"
@@ -278,7 +278,7 @@ val bab269Stage6Part2Exercises = listOf(
         targetTranslation = "Begadang secara tidak langsung memengaruhi fokus kerja keesokan harinya.",
         targetHanzi = "熬夜 会 间接 影响 第二天 的 工作 专注力",
         targetPinyin = "Áoyè huì jiànjiē yǐngxiǎng dì'èrtiān de gōngzuò zhuānzhùlì",
-        wordChips = listOf("熬夜:Áoyè", "会:huì", "间接:jiànjiē", "影响:yǐngxiǎng", "第二天:dì'èrtiān", "的:de", "工作:gōngzuò", "专注力:zhuānzhùlì"),
+        wordChips = listOf("的:de", "工作:gōngzuò", "间接:jiànjiē", "影响:yǐngxiǎng", "第二天:dì'èrtiān", "专注力:zhuānzhùlì", "熬夜:Áoyè", "会:huì"),
         correctAnswer = "熬夜,会,间接,影响,第二天,的,工作,专注力",
         audioToSpeak = "熬夜会间接影响第二天的工作专注力。"
     )

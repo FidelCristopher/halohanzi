@@ -117,7 +117,7 @@ val bab233Stage4Part1Exercises = listOf(
         targetPinyin = "Wǒmen yào zhìdìng yígè qièshí kěxíng de jìhuà",
         targetTranslation = "Kita harus menyusun rencana yang realistis dan dapat dijalankan.",
         sentenceWithBlank = "Kita harus menyusun rencana yang realistis dan dapat dijalankan. (arti 切实 = ________)",
-        options = listOf("realistis dan nyata", "mengukur", "menguji", "akurat dan tepat"),
+        options = listOf("akurat dan tepat", "realistis dan nyata", "mengukur", "menguji"),
         correctAnswer = "realistis dan nyata",
         audioToSpeak = "我们要制定一个切实可行的计划。"
     ),
@@ -128,7 +128,7 @@ val bab233Stage4Part1Exercises = listOf(
         targetTranslation = "Kita harus menyusun rencana yang realistis dan dapat dijalankan.",
         targetHanzi = "我们 要 制定 一个 切实 可行 的 计划",
         targetPinyin = "Wǒmen yào zhìdìng yígè qièshí kěxíng de jìhuà",
-        wordChips = listOf("我们:Wǒmen", "要:yào", "制定:zhìdìng", "一个:yígè", "切实:qièshí", "可行:kěxíng", "的:de", "计划:jìhuà"),
+        wordChips = listOf("一个:yígè", "切实:qièshí", "计划:jìhuà", "可行:kěxíng", "制定:zhìdìng", "要:yào", "的:de", "我们:Wǒmen"),
         correctAnswer = "我们,要,制定,一个,切实,可行,的,计划",
         illustrationRes = 0,
         audioToSpeak = "我们要制定一个切实可行的计划。"
@@ -140,7 +140,7 @@ val bab233Stage4Part1Exercises = listOf(
         targetTranslation = "Rumah makan kecil ini masakannya enak dan terjangkau.",
         targetHanzi = "这 家 小 饭馆 菜 好吃 又 实惠",
         targetPinyin = "Zhè jiā xiǎo fànguǎn cài hǎochī yòu shíhuì",
-        wordChips = listOf("这:Zhè", "家:jiā", "小:xiǎo", "饭馆:fànguǎn", "菜:cài", "好吃:hǎochī", "又:yòu", "实惠:shíhuì"),
+        wordChips = listOf("家:jiā", "好吃:hǎochī", "这:Zhè", "又:yòu", "菜:cài", "小:xiǎo", "实惠:shíhuì", "饭馆:fànguǎn"),
         correctAnswer = "这,家,小,饭馆,菜,好吃,又,实惠",
         audioToSpeak = "这家小饭馆菜好吃又实惠。"
     )
@@ -255,7 +255,7 @@ val bab233Stage4Part2Exercises = listOf(
         targetPinyin = "Kàn gāoqīng shìpín huì xiāohào hěnduō shǒujī liúliàng",
         targetTranslation = "Menonton video HD akan menghabiskan banyak kuota data ponsel.",
         sentenceWithBlank = "Menonton video HD akan menghabiskan banyak kuota data ponsel. (arti 实惠 = ________)",
-        options = listOf("hemat", "mengukur", "menguji", "akurat dan tepat"),
+        options = listOf("akurat dan tepat", "hemat", "menguji", "mengukur"),
         correctAnswer = "hemat",
         audioToSpeak = "看高清视频会消耗很多手机流量。"
     ),
@@ -266,7 +266,7 @@ val bab233Stage4Part2Exercises = listOf(
         targetTranslation = "Menonton video HD akan menghabiskan banyak kuota data ponsel.",
         targetHanzi = "看 高清 视频 会 消耗 很多 手机 流量",
         targetPinyin = "Kàn gāoqīng shìpín huì xiāohào hěnduō shǒujī liúliàng",
-        wordChips = listOf("看:Kàn", "高清:gāoqīng", "视频:shìpín", "会:huì", "消耗:xiāohào", "很多:hěnduō", "手机:shǒujī", "流量:liúliàng"),
+        wordChips = listOf("流量:liúliàng", "会:huì", "手机:shǒujī", "很多:hěnduō", "高清:gāoqīng", "看:Kàn", "消耗:xiāohào", "视频:shìpín"),
         correctAnswer = "看,高清,视频,会,消耗,很多,手机,流量",
         illustrationRes = 0,
         audioToSpeak = "看高清视频会消耗很多手机流量。"
@@ -278,7 +278,7 @@ val bab233Stage4Part2Exercises = listOf(
         targetTranslation = "Membeli kebutuhan harian saat supermarket diskon sangat hemat.",
         targetHanzi = "超市 打折 时 买 日用品 很 实惠",
         targetPinyin = "Chāoshì dǎzhé shí mǎi rìyòngpǐn hěn shíhuì",
-        wordChips = listOf("超市:Chāoshì", "打折:dǎzhé", "时:shí", "买:mǎi", "日用品:rìyòngpǐn", "很:hěn", "实惠:shíhuì"),
+        wordChips = listOf("日用品:rìyòngpǐn", "打折:dǎzhé", "买:mǎi", "时:shí", "超市:Chāoshì", "实惠:shíhuì", "很:hěn"),
         correctAnswer = "超市,打折,时,买,日用品,很,实惠",
         audioToSpeak = "超市打折时买日用品很实惠。"
     )

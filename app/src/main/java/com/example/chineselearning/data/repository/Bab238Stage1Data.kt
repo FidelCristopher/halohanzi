@@ -117,7 +117,7 @@ val bab238Stage1Part1Exercises = listOf(
         targetPinyin = "Jiějie zài jīnróng zhōngxīn de yínháng gōngzuò",
         targetTranslation = "Kakak perempuan bekerja di bank di pusat keuangan.",
         sentenceWithBlank = "Kakak perempuan bekerja di bank di pusat keuangan. (arti 金融 = ________)",
-        options = listOf("keuangan", "harta", "kekayaan", "urusan keuangan"),
+        options = listOf("kekayaan", "keuangan", "urusan keuangan", "harta"),
         correctAnswer = "keuangan",
         audioToSpeak = "姐姐在金融中心的银行工作。"
     ),
@@ -128,7 +128,7 @@ val bab238Stage1Part1Exercises = listOf(
         targetTranslation = "Kakak perempuan bekerja di bank di pusat keuangan.",
         targetHanzi = "姐姐 在 金融 中心 的 银行 工作",
         targetPinyin = "Jiějie zài jīnróng zhōngxīn de yínháng gōngzuò",
-        wordChips = listOf("姐姐:Jiějie", "在:zài", "金融:jīnróng", "中心:zhōngxīn", "的:de", "银行:yínháng", "工作:gōngzuò"),
+        wordChips = listOf("在:zài", "中心:zhōngxīn", "的:de", "银行:yínháng", "工作:gōngzuò", "姐姐:Jiějie", "金融:jīnróng"),
         correctAnswer = "姐姐,在,金融,中心,的,银行,工作",
         illustrationRes = 0,
         audioToSpeak = "姐姐在金融中心的银行工作。"
@@ -140,7 +140,7 @@ val bab238Stage1Part1Exercises = listOf(
         targetTranslation = "Saat bepergian wisata, jagalah harta pribadi dengan baik.",
         targetHanzi = "出门 旅游 时 要 保管好 个人 财产",
         targetPinyin = "Chūmén lǚyóu shí yào bǎoguǎnhǎo gèrén cáichǎn",
-        wordChips = listOf("出门:Chūmén", "旅游:lǚyóu", "时:shí", "要:yào", "保管好:bǎoguǎnhǎo", "个人:gèrén", "财产:cáichǎn"),
+        wordChips = listOf("要:yào", "财产:cáichǎn", "时:shí", "个人:gèrén", "保管好:bǎoguǎnhǎo", "出门:Chūmén", "旅游:lǚyóu"),
         correctAnswer = "出门,旅游,时,要,保管好,个人,财产",
         audioToSpeak = "出门旅游时要保管好个人财产。"
     )
@@ -255,7 +255,7 @@ val bab238Stage1Part2Exercises = listOf(
         targetPinyin = "Jiànkāng shì rénshēng zuì bǎoguì de cáifù",
         targetTranslation = "Kesehatan adalah kekayaan paling berharga dalam hidup.",
         sentenceWithBlank = "Kesehatan adalah kekayaan paling berharga dalam hidup. (arti 财产 = ________)",
-        options = listOf("harta", "keuangan", "kekayaan", "urusan keuangan"),
+        options = listOf("urusan keuangan", "harta", "keuangan", "kekayaan"),
         correctAnswer = "harta",
         audioToSpeak = "健康是人生最宝贵的财富。"
     ),
@@ -266,7 +266,7 @@ val bab238Stage1Part2Exercises = listOf(
         targetTranslation = "Kesehatan adalah kekayaan paling berharga dalam hidup.",
         targetHanzi = "健康 是 人生 最 宝贵 的 财富",
         targetPinyin = "Jiànkāng shì rénshēng zuì bǎoguì de cáifù",
-        wordChips = listOf("健康:Jiànkāng", "是:shì", "人生:rénshēng", "最:zuì", "宝贵:bǎoguì", "的:de", "财富:cáifù"),
+        wordChips = listOf("人生:rénshēng", "是:shì", "的:de", "财富:cáifù", "最:zuì", "宝贵:bǎoguì", "健康:Jiànkāng"),
         correctAnswer = "健康,是,人生,最,宝贵,的,财富",
         illustrationRes = 0,
         audioToSpeak = "健康是人生最宝贵的财富。"
@@ -278,7 +278,7 @@ val bab238Stage1Part2Exercises = listOf(
         targetTranslation = "Jurusan yang dia ambil saat kuliah adalah keuangan internasional.",
         targetHanzi = "他 大学 学的 专业 是 国际 金融",
         targetPinyin = "Tā dàxué xuéde zhuānyè shì guójì jīnróng",
-        wordChips = listOf("他:Tā", "大学:dàxué", "学的:xuéde", "专业:zhuānyè", "是:shì", "国际:guójì", "金融:jīnróng"),
+        wordChips = listOf("大学:dàxué", "专业:zhuānyè", "学的:xuéde", "他:Tā", "金融:jīnróng", "是:shì", "国际:guójì"),
         correctAnswer = "他,大学,学的,专业,是,国际,金融",
         audioToSpeak = "他大学学的专业是国际金融。"
     )

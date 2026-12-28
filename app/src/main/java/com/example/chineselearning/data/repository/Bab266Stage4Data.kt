@@ -117,7 +117,7 @@ val bab266Stage4Part1Exercises = listOf(
         targetPinyin = "Xuéxiào zhèxuéqī xīn kāishè le réngōngzhìnéng xìngqùkè",
         targetTranslation = "Sekolah semester ini membuka kelas minat kecerdasan buatan.",
         sentenceWithBlank = "Sekolah semester ini membuka kelas minat kecerdasan buatan. (arti 开设 = ________)",
-        options = listOf("membuka kelas", "syarat utama", "andaikan", "makna"),
+        options = listOf("andaikan", "makna", "membuka kelas", "syarat utama"),
         correctAnswer = "membuka kelas",
         audioToSpeak = "学校这学期新开设了人工智能兴趣课。"
     ),
@@ -128,7 +128,7 @@ val bab266Stage4Part1Exercises = listOf(
         targetTranslation = "Sekolah semester ini membuka kelas minat kecerdasan buatan.",
         targetHanzi = "学校 这学期 新 开设 了 人工智能 兴趣课",
         targetPinyin = "Xuéxiào zhèxuéqī xīn kāishè le réngōngzhìnéng xìngqùkè",
-        wordChips = listOf("学校:Xuéxiào", "这学期:zhèxuéqī", "新:xīn", "开设:kāishè", "了:le", "人工智能:réngōngzhìnéng", "兴趣课:xìngqùkè"),
+        wordChips = listOf("人工智能:réngōngzhìnéng", "新:xīn", "开设:kāishè", "这学期:zhèxuéqī", "了:le", "兴趣课:xìngqùkè", "学校:Xuéxiào"),
         correctAnswer = "学校,这学期,新,开设,了,人工智能,兴趣课",
         illustrationRes = 0,
         audioToSpeak = "学校这学期新开设了人工智能兴趣课。"
@@ -140,7 +140,7 @@ val bab266Stage4Part1Exercises = listOf(
         targetTranslation = "Tolong kirim tautan halaman pendaftaran ke grup.",
         targetHanzi = "请把 报名 网页 的 链接 发到 群里 吧",
         targetPinyin = "Qǐngbǎ bàomíng wǎngyè de liànjiē fādào qúnlǐ ba",
-        wordChips = listOf("请把:Qǐngbǎ", "报名:bàomíng", "网页:wǎngyè", "的:de", "链接:liànjiē", "发到:fādào", "群里:qúnlǐ", "吧:ba"),
+        wordChips = listOf("链接:liànjiē", "网页:wǎngyè", "请把:Qǐngbǎ", "的:de", "报名:bàomíng", "发到:fādào", "吧:ba", "群里:qúnlǐ"),
         correctAnswer = "请把,报名,网页,的,链接,发到,群里,吧",
         audioToSpeak = "请把报名网页的链接发到群里吧。"
     )
@@ -255,7 +255,7 @@ val bab266Stage4Part2Exercises = listOf(
         targetPinyin = "Dàizhe shēnfènzhèng kěyǐ qù yínháng guìtái tíqǔ xiànjīn",
         targetTranslation = "Membawa kartu identitas bisa mengambil uang tunai di loket bank.",
         sentenceWithBlank = "Membawa kartu identitas bisa mengambil uang tunai di loket bank. (arti 链接 = ________)",
-        options = listOf("tautan", "syarat utama", "andaikan", "makna"),
+        options = listOf("andaikan", "makna", "tautan", "syarat utama"),
         correctAnswer = "tautan",
         audioToSpeak = "带着身份证可以去银行柜台提取现金。"
     ),
@@ -266,7 +266,7 @@ val bab266Stage4Part2Exercises = listOf(
         targetTranslation = "Membawa kartu identitas bisa mengambil uang tunai di loket bank.",
         targetHanzi = "带着 身份证 可以 去 银行 柜台 提取 现金",
         targetPinyin = "Dàizhe shēnfènzhèng kěyǐ qù yínháng guìtái tíqǔ xiànjīn",
-        wordChips = listOf("带着:Dàizhe", "身份证:shēnfènzhèng", "可以:kěyǐ", "去:qù", "银行:yínháng", "柜台:guìtái", "提取:tíqǔ", "现金:xiànjīn"),
+        wordChips = listOf("柜台:guìtái", "身份证:shēnfènzhèng", "去:qù", "可以:kěyǐ", "现金:xiànjīn", "带着:Dàizhe", "提取:tíqǔ", "银行:yínháng"),
         correctAnswer = "带着,身份证,可以,去,银行,柜台,提取,现金",
         illustrationRes = 0,
         audioToSpeak = "带着身份证可以去银行柜台提取现金。"
@@ -278,7 +278,7 @@ val bab266Stage4Part2Exercises = listOf(
         targetTranslation = "Merek kopi ini membuka gerai baru di pusat kota.",
         targetHanzi = "这家 咖啡 品牌在 市中心 新 开设 了 门店",
         targetPinyin = "Zhèjiā kāfēi pǐnpáizài shìzhōngxīn xīn kāishè le méndiàn",
-        wordChips = listOf("这家:Zhèjiā", "咖啡:kāfēi", "品牌在:pǐnpáizài", "市中心:shìzhōngxīn", "新:xīn", "开设:kāishè", "了:le", "门店:méndiàn"),
+        wordChips = listOf("门店:méndiàn", "品牌在:pǐnpáizài", "新:xīn", "市中心:shìzhōngxīn", "开设:kāishè", "咖啡:kāfēi", "了:le", "这家:Zhèjiā"),
         correctAnswer = "这家,咖啡,品牌在,市中心,新,开设,了,门店",
         audioToSpeak = "这家咖啡品牌在市中心新开设了门店。"
     )

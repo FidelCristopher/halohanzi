@@ -117,7 +117,7 @@ val bab268Stage4Part1Exercises = listOf(
         targetPinyin = "Búyàobǎ zìjǐ júxiàn zài shūshìquān lǐ duōqù chángshì",
         targetTranslation = "Jangan membatasi diri di zona nyaman, cobalah hal-hal baru.",
         sentenceWithBlank = "Jangan membatasi diri di zona nyaman, cobalah hal-hal baru. (arti 局限 = ________)",
-        options = listOf("keterbatasan", "sangat amat", "ekstrem", "hebat"),
+        options = listOf("keterbatasan", "ekstrem", "sangat amat", "hebat"),
         correctAnswer = "keterbatasan",
         audioToSpeak = "不要把自己局限在舒适圈里多去尝试。"
     ),
@@ -128,7 +128,7 @@ val bab268Stage4Part1Exercises = listOf(
         targetTranslation = "Jangan membatasi diri di zona nyaman, cobalah hal-hal baru.",
         targetHanzi = "不要把 自己 局限 在 舒适圈 里 多去 尝试",
         targetPinyin = "Búyàobǎ zìjǐ júxiàn zài shūshìquān lǐ duōqù chángshì",
-        wordChips = listOf("不要把:Búyàobǎ", "自己:zìjǐ", "局限:júxiàn", "在:zài", "舒适圈:shūshìquān", "里:lǐ", "多去:duōqù", "尝试:chángshì"),
+        wordChips = listOf("在:zài", "局限:júxiàn", "多去:duōqù", "不要把:Búyàobǎ", "里:lǐ", "自己:zìjǐ", "舒适圈:shūshìquān", "尝试:chángshì"),
         correctAnswer = "不要把,自己,局限,在,舒适圈,里,多去,尝试",
         illustrationRes = 0,
         audioToSpeak = "不要把自己局限在舒适圈里多去尝试。"
@@ -140,7 +140,7 @@ val bab268Stage4Part1Exercises = listOf(
         targetTranslation = "Batas waktu pelunasan pinjaman ini adalah tiga tahun.",
         targetHanzi = "这笔 借款 的 还款 期限 是 三 年",
         targetPinyin = "Zhèbǐ jièkuǎn de huánkuǎn qīxiàn shì sān nián",
-        wordChips = listOf("这笔:Zhèbǐ", "借款:jièkuǎn", "的:de", "还款:huánkuǎn", "期限:qīxiàn", "是:shì", "三:sān", "年:nián"),
+        wordChips = listOf("年:nián", "这笔:Zhèbǐ", "期限:qīxiàn", "的:de", "三:sān", "借款:jièkuǎn", "是:shì", "还款:huánkuǎn"),
         correctAnswer = "这笔,借款,的,还款,期限,是,三,年",
         audioToSpeak = "这笔借款的还款期限是三年。"
     )
@@ -255,7 +255,7 @@ val bab268Stage4Part2Exercises = listOf(
         targetPinyin = "Zhèjiā chāoshì shāngpǐn qíquán jīhū shénme dōunéng mǎidào",
         targetTranslation = "Supermarket ini barangnya lengkap, hampir semua bisa dibeli.",
         sentenceWithBlank = "Supermarket ini barangnya lengkap, hampir semua bisa dibeli. (arti 期限 = ________)",
-        options = listOf("batas waktu", "sangat amat", "ekstrem", "hebat"),
+        options = listOf("sangat amat", "hebat", "ekstrem", "batas waktu"),
         correctAnswer = "batas waktu",
         audioToSpeak = "这家超市商品齐全几乎什么都能买到。"
     ),
@@ -266,7 +266,7 @@ val bab268Stage4Part2Exercises = listOf(
         targetTranslation = "Supermarket ini barangnya lengkap, hampir semua bisa dibeli.",
         targetHanzi = "这家 超市 商品 齐全 几乎 什么 都能 买到",
         targetPinyin = "Zhèjiā chāoshì shāngpǐn qíquán jīhū shénme dōunéng mǎidào",
-        wordChips = listOf("这家:Zhèjiā", "超市:chāoshì", "商品:shāngpǐn", "齐全:qíquán", "几乎:jīhū", "什么:shénme", "都能:dōunéng", "买到:mǎidào"),
+        wordChips = listOf("这家:Zhèjiā", "超市:chāoshì", "买到:mǎidào", "齐全:qíquán", "几乎:jīhū", "商品:shāngpǐn", "什么:shénme", "都能:dōunéng"),
         correctAnswer = "这家,超市,商品,齐全,几乎,什么,都能,买到",
         illustrationRes = 0,
         audioToSpeak = "这家超市商品齐全几乎什么都能买到。"
@@ -278,7 +278,7 @@ val bab268Stage4Part2Exercises = listOf(
         targetTranslation = "Mohon selesaikan pendaftaran daring dalam batas waktu yang ditentukan.",
         targetHanzi = "请 在 规定 期限 内 完成 网上 注册",
         targetPinyin = "Qǐng zài guīdìng qīxiàn nèi wánchéng wǎngshàng zhùcè",
-        wordChips = listOf("请:Qǐng", "在:zài", "规定:guīdìng", "期限:qīxiàn", "内:nèi", "完成:wánchéng", "网上:wǎngshàng", "注册:zhùcè"),
+        wordChips = listOf("内:nèi", "在:zài", "期限:qīxiàn", "请:Qǐng", "完成:wánchéng", "注册:zhùcè", "规定:guīdìng", "网上:wǎngshàng"),
         correctAnswer = "请,在,规定,期限,内,完成,网上,注册",
         audioToSpeak = "请在规定期限内完成网上注册。"
     )

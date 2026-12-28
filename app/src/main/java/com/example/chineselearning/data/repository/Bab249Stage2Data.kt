@@ -117,7 +117,7 @@ val bab249Stage2Part1Exercises = listOf(
         targetPinyin = "Xiànzài hěnduō guóchǎn diànzǐ chǎnpǐn zhìliàng fēicháng hǎo",
         targetTranslation = "Sekarang banyak produk elektronik dalam negeri kualitasnya sangat bagus.",
         sentenceWithBlank = "Sekarang banyak produk elektronik dalam negeri kualitasnya sangat bagus. (arti 国产 = ________)",
-        options = listOf("buatan dalam negeri", "diplomasi", "dalam dan luar negeri", "interaksi sosial"),
+        options = listOf("diplomasi", "dalam dan luar negeri", "buatan dalam negeri", "interaksi sosial"),
         correctAnswer = "buatan dalam negeri",
         audioToSpeak = "现在很多国产电子产品质量非常好。"
     ),
@@ -128,7 +128,7 @@ val bab249Stage2Part1Exercises = listOf(
         targetTranslation = "Sekarang banyak produk elektronik dalam negeri kualitasnya sangat bagus.",
         targetHanzi = "现在 很多 国产 电子 产品 质量 非常 好",
         targetPinyin = "Xiànzài hěnduō guóchǎn diànzǐ chǎnpǐn zhìliàng fēicháng hǎo",
-        wordChips = listOf("现在:Xiànzài", "很多:hěnduō", "国产:guóchǎn", "电子:diànzǐ", "产品:chǎnpǐn", "质量:zhìliàng", "非常:fēicháng", "好:hǎo"),
+        wordChips = listOf("好:hǎo", "电子:diànzǐ", "现在:Xiànzài", "产品:chǎnpǐn", "质量:zhìliàng", "非常:fēicháng", "国产:guóchǎn", "很多:hěnduō"),
         correctAnswer = "现在,很多,国产,电子,产品,质量,非常,好",
         illustrationRes = 0,
         audioToSpeak = "现在很多国产电子产品质量非常好。"
@@ -140,7 +140,7 @@ val bab249Stage2Part1Exercises = listOf(
         targetTranslation = "Konferensi industri ini mempertemukan banyak rekan seprofesi.",
         targetHanzi = "这次 行业 峰会 让 很多 同行 聚在 一起",
         targetPinyin = "Zhècì hángyè fēnghuì ràng hěnduō tóngháng jùzài yìqǐ",
-        wordChips = listOf("这次:Zhècì", "行业:hángyè", "峰会:fēnghuì", "让:ràng", "很多:hěnduō", "同行:tóngháng", "聚在:jùzài", "一起:yìqǐ"),
+        wordChips = listOf("这次:Zhècì", "很多:hěnduō", "行业:hángyè", "峰会:fēnghuì", "让:ràng", "一起:yìqǐ", "聚在:jùzài", "同行:tóngháng"),
         correctAnswer = "这次,行业,峰会,让,很多,同行,聚在,一起",
         audioToSpeak = "这次行业峰会让很多同行聚在一起。"
     )
@@ -255,7 +255,7 @@ val bab249Stage2Part2Exercises = listOf(
         targetPinyin = "Guòniánqián quánjiā bǎ fángzi nèiwài dǎsǎo dehěn gānjìng",
         targetTranslation = "Sebelum tahun baru, sekeluarga membersihkan rumah luar dalam hingga bersih.",
         sentenceWithBlank = "Sebelum tahun baru, sekeluarga membersihkan rumah luar dalam hingga bersih. (arti 同行 = ________)",
-        options = listOf("rekan seprofesi", "diplomasi", "dalam dan luar negeri", "interaksi sosial"),
+        options = listOf("diplomasi", "rekan seprofesi", "interaksi sosial", "dalam dan luar negeri"),
         correctAnswer = "rekan seprofesi",
         audioToSpeak = "过年前全家把房子内外打扫得很干净。"
     ),
@@ -266,7 +266,7 @@ val bab249Stage2Part2Exercises = listOf(
         targetTranslation = "Sebelum tahun baru, sekeluarga membersihkan rumah luar dalam hingga bersih.",
         targetHanzi = "过年前 全家 把 房子 内外 打扫 得很 干净",
         targetPinyin = "Guòniánqián quánjiā bǎ fángzi nèiwài dǎsǎo dehěn gānjìng",
-        wordChips = listOf("过年前:Guòniánqián", "全家:quánjiā", "把:bǎ", "房子:fángzi", "内外:nèiwài", "打扫:dǎsǎo", "得很:dehěn", "干净:gānjìng"),
+        wordChips = listOf("打扫:dǎsǎo", "全家:quánjiā", "干净:gānjìng", "把:bǎ", "得很:dehěn", "内外:nèiwài", "房子:fángzi", "过年前:Guòniánqián"),
         correctAnswer = "过年前,全家,把,房子,内外,打扫,得很,干净",
         illustrationRes = 0,
         audioToSpeak = "过年前全家把房子内外打扫得很干净。"
@@ -278,7 +278,7 @@ val bab249Stage2Part2Exercises = listOf(
         targetTranslation = "Mobil energi baru buatan dalam negeri makin diminati konsumen.",
         targetHanzi = "国产 新能源 汽车 越来越 受到 消费者 青睐",
         targetPinyin = "Guóchǎn xīnnéngyuán qìchē yuèláiyuè shòudào xiāofèizhě qīnglài",
-        wordChips = listOf("国产:Guóchǎn", "新能源:xīnnéngyuán", "汽车:qìchē", "越来越:yuèláiyuè", "受到:shòudào", "消费者:xiāofèizhě", "青睐:qīnglài"),
+        wordChips = listOf("新能源:xīnnéngyuán", "消费者:xiāofèizhě", "越来越:yuèláiyuè", "受到:shòudào", "国产:Guóchǎn", "青睐:qīnglài", "汽车:qìchē"),
         correctAnswer = "国产,新能源,汽车,越来越,受到,消费者,青睐",
         audioToSpeak = "国产新能源汽车越来越受到消费者青睐。"
     )

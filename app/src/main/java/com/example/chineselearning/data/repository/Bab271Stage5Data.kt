@@ -117,7 +117,7 @@ val bab271Stage5Part1Exercises = listOf(
         targetPinyin = "Yùdào kùnnan biétài bēiguān bànfǎ zǒngbǐ kùnnan duō",
         targetTranslation = "Saat menemui kesulitan jangan terlalu pesimis, selalu ada jalan keluar.",
         sentenceWithBlank = "Saat menemui kesulitan jangan terlalu pesimis, selalu ada jalan keluar. (arti 悲观 = ________)",
-        options = listOf("pesimis", "poin utama", "unsur penting", "menimbang"),
+        options = listOf("poin utama", "unsur penting", "pesimis", "menimbang"),
         correctAnswer = "pesimis",
         audioToSpeak = "遇到困难别太悲观办法总比困难多。"
     ),
@@ -128,7 +128,7 @@ val bab271Stage5Part1Exercises = listOf(
         targetTranslation = "Saat menemui kesulitan jangan terlalu pesimis, selalu ada jalan keluar.",
         targetHanzi = "遇到 困难 别太 悲观 办法 总比 困难 多",
         targetPinyin = "Yùdào kùnnan biétài bēiguān bànfǎ zǒngbǐ kùnnan duō",
-        wordChips = listOf("遇到:Yùdào", "困难:kùnnan", "别太:biétài", "悲观:bēiguān", "办法:bànfǎ", "总比:zǒngbǐ", "困难:kùnnan", "多:duō"),
+        wordChips = listOf("困难:kùnnan", "困难:kùnnan", "悲观:bēiguān", "多:duō", "遇到:Yùdào", "总比:zǒngbǐ", "别太:biétài", "办法:bànfǎ"),
         correctAnswer = "遇到,困难,别太,悲观,办法,总比,困难,多",
         illustrationRes = 0,
         audioToSpeak = "遇到困难别太悲观办法总比困难多。"
@@ -140,7 +140,7 @@ val bab271Stage5Part1Exercises = listOf(
         targetTranslation = "Kalau sedang flu banyaklah istirahat, begadang akan memperparah sakit.",
         targetHanzi = "感冒 了要 多 休息 熬夜 会 加重 病情",
         targetPinyin = "Gǎnmào leyào duō xiūxi áoyè huì jiāzhòng bìngqíng",
-        wordChips = listOf("感冒:Gǎnmào", "了要:leyào", "多:duō", "休息:xiūxi", "熬夜:áoyè", "会:huì", "加重:jiāzhòng", "病情:bìngqíng"),
+        wordChips = listOf("感冒:Gǎnmào", "熬夜:áoyè", "加重:jiāzhòng", "多:duō", "病情:bìngqíng", "会:huì", "了要:leyào", "休息:xiūxi"),
         correctAnswer = "感冒,了要,多,休息,熬夜,会,加重,病情",
         audioToSpeak = "感冒了要多休息熬夜会加重病情。"
     )
@@ -255,7 +255,7 @@ val bab271Stage5Part2Exercises = listOf(
         targetPinyin = "Qiúduì tuánjié pīnbó zuìzhōng duóqǔ le běnsàijì guànjūn",
         targetTranslation = "Tim berjuang kompak dan akhirnya meraih gelar juara musim ini.",
         sentenceWithBlank = "Tim berjuang kompak dan akhirnya meraih gelar juara musim ini. (arti 加重 = ________)",
-        options = listOf("memperberat", "poin utama", "unsur penting", "menimbang"),
+        options = listOf("poin utama", "memperberat", "menimbang", "unsur penting"),
         correctAnswer = "memperberat",
         audioToSpeak = "球队团结拼搏最终夺取了本赛季冠军。"
     ),
@@ -266,7 +266,7 @@ val bab271Stage5Part2Exercises = listOf(
         targetTranslation = "Tim berjuang kompak dan akhirnya meraih gelar juara musim ini.",
         targetHanzi = "球队 团结 拼搏 最终 夺取 了 本赛季 冠军",
         targetPinyin = "Qiúduì tuánjié pīnbó zuìzhōng duóqǔ le běnsàijì guànjūn",
-        wordChips = listOf("球队:Qiúduì", "团结:tuánjié", "拼搏:pīnbó", "最终:zuìzhōng", "夺取:duóqǔ", "了:le", "本赛季:běnsàijì", "冠军:guànjūn"),
+        wordChips = listOf("最终:zuìzhōng", "球队:Qiúduì", "团结:tuánjié", "夺取:duóqǔ", "本赛季:běnsàijì", "拼搏:pīnbó", "了:le", "冠军:guànjūn"),
         correctAnswer = "球队,团结,拼搏,最终,夺取,了,本赛季,冠军",
         illustrationRes = 0,
         audioToSpeak = "球队团结拼搏最终夺取了本赛季冠军。"
@@ -278,7 +278,7 @@ val bab271Stage5Part2Exercises = listOf(
         targetTranslation = "Jaga sikap optimis, jangan merasa pesimis karena hal kecil.",
         targetHanzi = "保持 乐观 心态 不要 为 小事 感到 悲观",
         targetPinyin = "Bǎochí lèguān xīntài búyào wèi xiǎoshì gǎndào bēiguān",
-        wordChips = listOf("保持:Bǎochí", "乐观:lèguān", "心态:xīntài", "不要:búyào", "为:wèi", "小事:xiǎoshì", "感到:gǎndào", "悲观:bēiguān"),
+        wordChips = listOf("心态:xīntài", "悲观:bēiguān", "乐观:lèguān", "感到:gǎndào", "为:wèi", "小事:xiǎoshì", "保持:Bǎochí", "不要:búyào"),
         correctAnswer = "保持,乐观,心态,不要,为,小事,感到,悲观",
         audioToSpeak = "保持乐观心态不要为小事感到悲观。"
     )

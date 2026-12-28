@@ -117,7 +117,7 @@ val bab239Stage5Part1Exercises = listOf(
         targetPinyin = "Zhōumò wǒmen kāichē qù jiāowài lùyíng yěcān",
         targetTranslation = "Akhir pekan kami menyetir ke pinggiran kota untuk berkemah dan piknik.",
         sentenceWithBlank = "Akhir pekan kami menyetir ke pinggiran kota untuk berkemah dan piknik. (arti 外来 = ________)",
-        options = listOf("dari luar", "perdagangan", "merek dagang", "pengeluaran"),
+        options = listOf("dari luar", "merek dagang", "pengeluaran", "perdagangan"),
         correctAnswer = "dari luar",
         audioToSpeak = "周末我们开车去郊外露营野餐。"
     ),
@@ -128,7 +128,7 @@ val bab239Stage5Part1Exercises = listOf(
         targetTranslation = "Akhir pekan kami menyetir ke pinggiran kota untuk berkemah dan piknik.",
         targetHanzi = "周末 我们 开车 去 郊外 露营 野餐",
         targetPinyin = "Zhōumò wǒmen kāichē qù jiāowài lùyíng yěcān",
-        wordChips = listOf("周末:Zhōumò", "我们:wǒmen", "开车:kāichē", "去:qù", "郊外:jiāowài", "露营:lùyíng", "野餐:yěcān"),
+        wordChips = listOf("露营:lùyíng", "野餐:yěcān", "周末:Zhōumò", "郊外:jiāowài", "我们:wǒmen", "开车:kāichē", "去:qù"),
         correctAnswer = "周末,我们,开车,去,郊外,露营,野餐",
         illustrationRes = 0,
         audioToSpeak = "周末我们开车去郊外露营野餐。"
@@ -140,7 +140,7 @@ val bab239Stage5Part1Exercises = listOf(
         targetTranslation = "Aturan kompleks mewajibkan kendaraan dari luar mendaftar saat masuk.",
         targetHanzi = "小区 规定 外来 车辆 需要 登记 进入",
         targetPinyin = "Xiǎoqū guīdìng wàilái chēliàng xūyào dēngjì jìnrù",
-        wordChips = listOf("小区:Xiǎoqū", "规定:guīdìng", "外来:wàilái", "车辆:chēliàng", "需要:xūyào", "登记:dēngjì", "进入:jìnrù"),
+        wordChips = listOf("需要:xūyào", "规定:guīdìng", "外来:wàilái", "进入:jìnrù", "小区:Xiǎoqū", "车辆:chēliàng", "登记:dēngjì"),
         correctAnswer = "小区,规定,外来,车辆,需要,登记,进入",
         audioToSpeak = "小区规定外来车辆需要登记进入。"
     )
@@ -255,7 +255,7 @@ val bab239Stage5Part2Exercises = listOf(
         targetPinyin = "Wǒ de xiǎo wàisheng jīnnián gāng shàng xiǎoxué",
         targetTranslation = "Keponakan laki-laki saya tahun ini baru masuk sekolah dasar.",
         sentenceWithBlank = "Keponakan laki-laki saya tahun ini baru masuk sekolah dasar. (arti 郊外 = ________)",
-        options = listOf("pinggiran kota", "perdagangan", "merek dagang", "pengeluaran"),
+        options = listOf("merek dagang", "perdagangan", "pinggiran kota", "pengeluaran"),
         correctAnswer = "pinggiran kota",
         audioToSpeak = "我的小外甥今年刚上小学。"
     ),
@@ -266,7 +266,7 @@ val bab239Stage5Part2Exercises = listOf(
         targetTranslation = "Keponakan laki-laki saya tahun ini baru masuk sekolah dasar.",
         targetHanzi = "我 的 小 外甥 今年 刚 上 小学",
         targetPinyin = "Wǒ de xiǎo wàisheng jīnnián gāng shàng xiǎoxué",
-        wordChips = listOf("我:Wǒ", "的:de", "小:xiǎo", "外甥:wàisheng", "今年:jīnnián", "刚:gāng", "上:shàng", "小学:xiǎoxué"),
+        wordChips = listOf("的:de", "小:xiǎo", "刚:gāng", "上:shàng", "小学:xiǎoxué", "我:Wǒ", "今年:jīnnián", "外甥:wàisheng"),
         correctAnswer = "我,的,小,外甥,今年,刚,上,小学",
         illustrationRes = 0,
         audioToSpeak = "我的小外甥今年刚上小学。"
@@ -278,7 +278,7 @@ val bab239Stage5Part2Exercises = listOf(
         targetTranslation = "Udara di pinggiran kota jauh lebih segar daripada pusat kota.",
         targetHanzi = "郊外 的 空气 比 市中心 清新 多了",
         targetPinyin = "Jiāowài de kōngqì bǐ shìzhōngxīn qīngxīn duōle",
-        wordChips = listOf("郊外:Jiāowài", "的:de", "空气:kōngqì", "比:bǐ", "市中心:shìzhōngxīn", "清新:qīngxīn", "多了:duōle"),
+        wordChips = listOf("的:de", "比:bǐ", "市中心:shìzhōngxīn", "多了:duōle", "清新:qīngxīn", "空气:kōngqì", "郊外:Jiāowài"),
         correctAnswer = "郊外,的,空气,比,市中心,清新,多了",
         audioToSpeak = "郊外的空气比市中心清新多了。"
     )

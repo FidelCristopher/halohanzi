@@ -117,7 +117,7 @@ val bab232Stage4Part1Exercises = listOf(
         targetPinyin = "Zhèbù xīn shǒujī de diànchí róngliàng hěn dà",
         targetTranslation = "Kapasitas baterai ponsel baru ini sangat besar.",
         sentenceWithBlank = "Kapasitas baterai ponsel baru ini sangat besar. (arti 容量 = ________)",
-        options = listOf("kapasitas", "bahan dan tekstur", "bahan mentah", "bahan baku"),
+        options = listOf("bahan dan tekstur", "kapasitas", "bahan mentah", "bahan baku"),
         correctAnswer = "kapasitas",
         audioToSpeak = "这部新手机的电池容量很大。"
     ),
@@ -128,7 +128,7 @@ val bab232Stage4Part1Exercises = listOf(
         targetTranslation = "Kapasitas baterai ponsel baru ini sangat besar.",
         targetHanzi = "这部 新 手机 的 电池 容量 很 大",
         targetPinyin = "Zhèbù xīn shǒujī de diànchí róngliàng hěn dà",
-        wordChips = listOf("这部:Zhèbù", "新:xīn", "手机:shǒujī", "的:de", "电池:diànchí", "容量:róngliàng", "很:hěn", "大:dà"),
+        wordChips = listOf("的:de", "容量:róngliàng", "电池:diànchí", "手机:shǒujī", "大:dà", "很:hěn", "这部:Zhèbù", "新:xīn"),
         correctAnswer = "这部,新,手机,的,电池,容量,很,大",
         illustrationRes = 0,
         audioToSpeak = "这部新手机的电池容量很大。"
@@ -140,7 +140,7 @@ val bab232Stage4Part1Exercises = listOf(
         targetTranslation = "Merek tersebut meluncurkan satu seri produk ramah lingkungan.",
         targetHanzi = "品牌 推出 了 一 系列 环保 产品",
         targetPinyin = "Pǐnpái tuīchū le yí xìliè huánbǎo chǎnpǐn",
-        wordChips = listOf("品牌:Pǐnpái", "推出:tuīchū", "了:le", "一:yí", "系列:xìliè", "环保:huánbǎo", "产品:chǎnpǐn"),
+        wordChips = listOf("产品:chǎnpǐn", "了:le", "推出:tuīchū", "一:yí", "品牌:Pǐnpái", "系列:xìliè", "环保:huánbǎo"),
         correctAnswer = "品牌,推出,了,一,系列,环保,产品",
         audioToSpeak = "品牌推出了一系列环保产品。"
     )
@@ -255,7 +255,7 @@ val bab232Stage4Part2Exercises = listOf(
         targetPinyin = "Zhèbǎ yǐzi shì yòng zhúzi zhìchéng de",
         targetTranslation = "Kursi ini diproduksi menggunakan bahan bambu.",
         sentenceWithBlank = "Kursi ini diproduksi menggunakan bahan bambu. (arti 系列 = ________)",
-        options = listOf("seri", "bahan dan tekstur", "bahan mentah", "bahan baku"),
+        options = listOf("bahan dan tekstur", "bahan mentah", "seri", "bahan baku"),
         correctAnswer = "seri",
         audioToSpeak = "这把椅子是用竹子制成的。"
     ),
@@ -266,7 +266,7 @@ val bab232Stage4Part2Exercises = listOf(
         targetTranslation = "Kursi ini diproduksi menggunakan bahan bambu.",
         targetHanzi = "这把 椅子 是 用 竹子 制成 的",
         targetPinyin = "Zhèbǎ yǐzi shì yòng zhúzi zhìchéng de",
-        wordChips = listOf("这把:Zhèbǎ", "椅子:yǐzi", "是:shì", "用:yòng", "竹子:zhúzi", "制成:zhìchéng", "的:de"),
+        wordChips = listOf("是:shì", "的:de", "竹子:zhúzi", "用:yòng", "椅子:yǐzi", "这把:Zhèbǎ", "制成:zhìchéng"),
         correctAnswer = "这把,椅子,是,用,竹子,制成,的",
         illustrationRes = 0,
         audioToSpeak = "这把椅子是用竹子制成的。"
@@ -278,7 +278,7 @@ val bab232Stage4Part2Exercises = listOf(
         targetTranslation = "Kapasitas hard disk sudah tidak cukup, harus membersihkan berkas.",
         targetHanzi = "硬盘 容量 不够 了 得 清理 文件",
         targetPinyin = "Yìngpán róngliàng búgòu le děi qīnglǐ wénjiàn",
-        wordChips = listOf("硬盘:Yìngpán", "容量:róngliàng", "不够:búgòu", "了:le", "得:děi", "清理:qīnglǐ", "文件:wénjiàn"),
+        wordChips = listOf("清理:qīnglǐ", "得:děi", "了:le", "容量:róngliàng", "不够:búgòu", "硬盘:Yìngpán", "文件:wénjiàn"),
         correctAnswer = "硬盘,容量,不够,了,得,清理,文件",
         audioToSpeak = "硬盘容量不够了得清理文件。"
     )

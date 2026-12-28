@@ -117,7 +117,7 @@ val bab238Stage4Part1Exercises = listOf(
         targetPinyin = "Wǒ měiyuè dìngtóu yìdiǎn zhǐshù jījīn",
         targetTranslation = "Saya rutin menabung sedikit di reksa dana indeks setiap bulan.",
         sentenceWithBlank = "Saya rutin menabung sedikit di reksa dana indeks setiap bulan. (arti 基金 = ________)",
-        options = listOf("reksa dana", "keuangan", "harta", "kekayaan"),
+        options = listOf("kekayaan", "reksa dana", "keuangan", "harta"),
         correctAnswer = "reksa dana",
         audioToSpeak = "我每月定投一点指数基金。"
     ),
@@ -128,7 +128,7 @@ val bab238Stage4Part1Exercises = listOf(
         targetTranslation = "Saya rutin menabung sedikit di reksa dana indeks setiap bulan.",
         targetHanzi = "我 每月 定投 一点 指数 基金",
         targetPinyin = "Wǒ měiyuè dìngtóu yìdiǎn zhǐshù jījīn",
-        wordChips = listOf("我:Wǒ", "每月:měiyuè", "定投:dìngtóu", "一点:yìdiǎn", "指数:zhǐshù", "基金:jījīn"),
+        wordChips = listOf("指数:zhǐshù", "每月:měiyuè", "基金:jījīn", "我:Wǒ", "一点:yìdiǎn", "定投:dìngtóu"),
         correctAnswer = "我,每月,定投,一点,指数,基金",
         illustrationRes = 0,
         audioToSpeak = "我每月定投一点指数基金。"
@@ -140,7 +140,7 @@ val bab238Stage4Part1Exercises = listOf(
         targetTranslation = "Stroberi segar tahun ini sudah rilis di pasar lebih awal.",
         targetHanzi = "今年 的 新鲜 草莓 已经 提前 上市 了",
         targetPinyin = "Jīnnián de xīnxiān cǎoméi yǐjīng tíqián shàngshì le",
-        wordChips = listOf("今年:Jīnnián", "的:de", "新鲜:xīnxiān", "草莓:cǎoméi", "已经:yǐjīng", "提前:tíqián", "上市:shàngshì", "了:le"),
+        wordChips = listOf("今年:Jīnnián", "已经:yǐjīng", "提前:tíqián", "上市:shàngshì", "的:de", "草莓:cǎoméi", "了:le", "新鲜:xīnxiān"),
         correctAnswer = "今年,的,新鲜,草莓,已经,提前,上市,了",
         audioToSpeak = "今年的新鲜草莓已经提前上市了。"
     )
@@ -255,7 +255,7 @@ val bab238Stage4Part2Exercises = listOf(
         targetPinyin = "Fángzi hé cúnkuǎn dōu shǔyú jiātíng zīchǎn",
         targetTranslation = "Rumah dan tabungan semuanya termasuk aset keluarga.",
         sentenceWithBlank = "Rumah dan tabungan semuanya termasuk aset keluarga. (arti 上市 = ________)",
-        options = listOf("melantai di bursa", "keuangan", "harta", "kekayaan"),
+        options = listOf("harta", "melantai di bursa", "kekayaan", "keuangan"),
         correctAnswer = "melantai di bursa",
         audioToSpeak = "房子和存款都属于家庭资产。"
     ),
@@ -266,7 +266,7 @@ val bab238Stage4Part2Exercises = listOf(
         targetTranslation = "Rumah dan tabungan semuanya termasuk aset keluarga.",
         targetHanzi = "房子 和 存款 都 属于 家庭 资产",
         targetPinyin = "Fángzi hé cúnkuǎn dōu shǔyú jiātíng zīchǎn",
-        wordChips = listOf("房子:Fángzi", "和:hé", "存款:cúnkuǎn", "都:dōu", "属于:shǔyú", "家庭:jiātíng", "资产:zīchǎn"),
+        wordChips = listOf("资产:zīchǎn", "和:hé", "属于:shǔyú", "都:dōu", "房子:Fángzi", "家庭:jiātíng", "存款:cúnkuǎn"),
         correctAnswer = "房子,和,存款,都,属于,家庭,资产",
         illustrationRes = 0,
         audioToSpeak = "房子和存款都属于家庭资产。"
@@ -278,7 +278,7 @@ val bab238Stage4Part2Exercises = listOf(
         targetTranslation = "Perusahaan rintisan itu berhasil melantai di bursa tahun lalu.",
         targetHanzi = "那家 创业 公司 去年 成功 上市 了",
         targetPinyin = "Nàjiā chuàngyè gōngsī qùnián chénggōng shàngshì le",
-        wordChips = listOf("那家:Nàjiā", "创业:chuàngyè", "公司:gōngsī", "去年:qùnián", "成功:chénggōng", "上市:shàngshì", "了:le"),
+        wordChips = listOf("去年:qùnián", "成功:chénggōng", "上市:shàngshì", "公司:gōngsī", "创业:chuàngyè", "了:le", "那家:Nàjiā"),
         correctAnswer = "那家,创业,公司,去年,成功,上市,了",
         audioToSpeak = "那家创业公司去年成功上市了。"
     )

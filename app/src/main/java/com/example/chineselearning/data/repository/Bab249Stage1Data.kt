@@ -117,7 +117,7 @@ val bab249Stage1Part1Exercises = listOf(
         targetPinyin = "Xuéhǎo wàiyǔ yǒuzhùyú kāizhǎn wénhuà wàijiāo jiāoliú",
         targetTranslation = "Menguasai bahasa asing membantu pertukaran diplomasi budaya.",
         sentenceWithBlank = "Menguasai bahasa asing membantu pertukaran diplomasi budaya. (arti 外交 = ________)",
-        options = listOf("diplomasi", "dalam dan luar negeri", "interaksi sosial", "buatan dalam negeri"),
+        options = listOf("diplomasi", "dalam dan luar negeri", "buatan dalam negeri", "interaksi sosial"),
         correctAnswer = "diplomasi",
         audioToSpeak = "学好外语有助于开展文化外交交流。"
     ),
@@ -128,7 +128,7 @@ val bab249Stage1Part1Exercises = listOf(
         targetTranslation = "Menguasai bahasa asing membantu pertukaran diplomasi budaya.",
         targetHanzi = "学好 外语 有助于 开展 文化 外交 交流",
         targetPinyin = "Xuéhǎo wàiyǔ yǒuzhùyú kāizhǎn wénhuà wàijiāo jiāoliú",
-        wordChips = listOf("学好:Xuéhǎo", "外语:wàiyǔ", "有助于:yǒuzhùyú", "开展:kāizhǎn", "文化:wénhuà", "外交:wàijiāo", "交流:jiāoliú"),
+        wordChips = listOf("开展:kāizhǎn", "文化:wénhuà", "交流:jiāoliú", "外语:wàiyǔ", "有助于:yǒuzhùyú", "外交:wàijiāo", "学好:Xuéhǎo"),
         correctAnswer = "学好,外语,有助于,开展,文化,外交,交流",
         illustrationRes = 0,
         audioToSpeak = "学好外语有助于开展文化外交交流。"
@@ -140,7 +140,7 @@ val bab249Stage1Part1Exercises = listOf(
         targetTranslation = "Pameran internasional ini menarik banyak pebisnis dalam dan luar negeri.",
         targetHanzi = "这场 国际 展会 吸引了 众多 海内外 客商",
         targetPinyin = "Zhèchǎng guójì zhǎnhuì xīyǐnle zhòngduō hǎinèiwài kèshāng",
-        wordChips = listOf("这场:Zhèchǎng", "国际:guójì", "展会:zhǎnhuì", "吸引了:xīyǐnle", "众多:zhòngduō", "海内外:hǎinèiwài", "客商:kèshāng"),
+        wordChips = listOf("吸引了:xīyǐnle", "客商:kèshāng", "海内外:hǎinèiwài", "展会:zhǎnhuì", "这场:Zhèchǎng", "国际:guójì", "众多:zhòngduō"),
         correctAnswer = "这场,国际,展会,吸引了,众多,海内外,客商",
         audioToSpeak = "这场国际展会吸引了众多海内外客商。"
     )
@@ -255,7 +255,7 @@ val bab249Stage1Part2Exercises = listOf(
         targetPinyin = "Zhēnchéng qīngtīng shì rìcháng jiāojì zhōnghěn zhòngyàode jìqiǎo",
         targetTranslation = "Mendengarkan dengan tulus adalah keterampilan penting dalam pergaulan.",
         sentenceWithBlank = "Mendengarkan dengan tulus adalah keterampilan penting dalam pergaulan. (arti 海内外 = ________)",
-        options = listOf("dalam dan luar negeri", "diplomasi", "interaksi sosial", "buatan dalam negeri"),
+        options = listOf("interaksi sosial", "dalam dan luar negeri", "diplomasi", "buatan dalam negeri"),
         correctAnswer = "dalam dan luar negeri",
         audioToSpeak = "真诚倾听是日常交际中很重要的技巧。"
     ),
@@ -266,7 +266,7 @@ val bab249Stage1Part2Exercises = listOf(
         targetTranslation = "Mendengarkan dengan tulus adalah keterampilan penting dalam pergaulan.",
         targetHanzi = "真诚 倾听 是 日常 交际 中很 重要的 技巧",
         targetPinyin = "Zhēnchéng qīngtīng shì rìcháng jiāojì zhōnghěn zhòngyàode jìqiǎo",
-        wordChips = listOf("真诚:Zhēnchéng", "倾听:qīngtīng", "是:shì", "日常:rìcháng", "交际:jiāojì", "中很:zhōnghěn", "重要的:zhòngyàode", "技巧:jìqiǎo"),
+        wordChips = listOf("倾听:qīngtīng", "技巧:jìqiǎo", "交际:jiāojì", "日常:rìcháng", "真诚:Zhēnchéng", "中很:zhōnghěn", "重要的:zhòngyàode", "是:shì"),
         correctAnswer = "真诚,倾听,是,日常,交际,中很,重要的,技巧",
         illustrationRes = 0,
         audioToSpeak = "真诚倾听是日常交际中很重要的技巧。"
@@ -278,7 +278,7 @@ val bab249Stage1Part2Exercises = listOf(
         targetTranslation = "Lagu klasik ini sangat digemari di dalam maupun luar negeri.",
         targetHanzi = "这首 经典 老歌 在 海内外 都很 受 欢迎",
         targetPinyin = "Zhèshǒu jīngdiǎn lǎogē zài hǎinèiwài dōuhěn shòu huānyíng",
-        wordChips = listOf("这首:Zhèshǒu", "经典:jīngdiǎn", "老歌:lǎogē", "在:zài", "海内外:hǎinèiwài", "都很:dōuhěn", "受:shòu", "欢迎:huānyíng"),
+        wordChips = listOf("都很:dōuhěn", "经典:jīngdiǎn", "欢迎:huānyíng", "这首:Zhèshǒu", "在:zài", "受:shòu", "海内外:hǎinèiwài", "老歌:lǎogē"),
         correctAnswer = "这首,经典,老歌,在,海内外,都很,受,欢迎",
         audioToSpeak = "这首经典老歌在海内外都很受欢迎。"
     )

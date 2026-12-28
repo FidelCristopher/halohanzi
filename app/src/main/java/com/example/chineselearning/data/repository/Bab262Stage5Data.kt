@@ -117,7 +117,7 @@ val bab262Stage5Part1Exercises = listOf(
         targetPinyin = "Lǎoshī dǎle yígè shēngdòngde bǐfang jiěshì zhège yuánlǐ",
         targetTranslation = "Guru memberi perumpamaan yang hidup untuk menjelaskan prinsip ini.",
         sentenceWithBlank = "Guru memberi perumpamaan yang hidup untuk menjelaskan prinsip ini. (arti 比方 = ________)",
-        options = listOf("perumpamaan", "bahasa ibu", "tertulis", "profil singkat"),
+        options = listOf("perumpamaan", "tertulis", "profil singkat", "bahasa ibu"),
         correctAnswer = "perumpamaan",
         audioToSpeak = "老师打了一个生动的比方解释这个原理。"
     ),
@@ -128,7 +128,7 @@ val bab262Stage5Part1Exercises = listOf(
         targetTranslation = "Guru memberi perumpamaan yang hidup untuk menjelaskan prinsip ini.",
         targetHanzi = "老师 打了 一个 生动的 比方 解释 这个 原理",
         targetPinyin = "Lǎoshī dǎle yígè shēngdòngde bǐfang jiěshì zhège yuánlǐ",
-        wordChips = listOf("老师:Lǎoshī", "打了:dǎle", "一个:yígè", "生动的:shēngdòngde", "比方:bǐfang", "解释:jiěshì", "这个:zhège", "原理:yuánlǐ"),
+        wordChips = listOf("解释:jiěshì", "这个:zhège", "原理:yuánlǐ", "生动的:shēngdòngde", "打了:dǎle", "老师:Lǎoshī", "比方:bǐfang", "一个:yígè"),
         correctAnswer = "老师,打了,一个,生动的,比方,解释,这个,原理",
         illustrationRes = 0,
         audioToSpeak = "老师打了一个生动的比方解释这个原理。"
@@ -140,7 +140,7 @@ val bab262Stage5Part1Exercises = listOf(
         targetTranslation = "Jalur pejalan kaki tepi pantai ini memanjang hingga kaki mercusuar.",
         targetHanzi = "这条 滨海 步道 一直 延伸 到 灯塔 脚下",
         targetPinyin = "Zhètiáo bīnhǎi bùdào yìzhí yánshēn dào dēngtǎ jiǎoxià",
-        wordChips = listOf("这条:Zhètiáo", "滨海:bīnhǎi", "步道:bùdào", "一直:yìzhí", "延伸:yánshēn", "到:dào", "灯塔:dēngtǎ", "脚下:jiǎoxià"),
+        wordChips = listOf("步道:bùdào", "到:dào", "灯塔:dēngtǎ", "这条:Zhètiáo", "脚下:jiǎoxià", "一直:yìzhí", "延伸:yánshēn", "滨海:bīnhǎi"),
         correctAnswer = "这条,滨海,步道,一直,延伸,到,灯塔,脚下",
         audioToSpeak = "这条滨海步道一直延伸到灯塔脚下。"
     )
@@ -255,7 +255,7 @@ val bab262Stage5Part2Exercises = listOf(
         targetPinyin = "Qīngjié néngyuán zài chéngshì yòngdiàn zhōngde zhànbǐ yuèláiyuègāo",
         targetTranslation = "Persentase energi bersih dalam listrik kota semakin tinggi.",
         sentenceWithBlank = "Persentase energi bersih dalam listrik kota semakin tinggi. (arti 延伸 = ________)",
-        options = listOf("memanjang", "bahasa ibu", "tertulis", "profil singkat"),
+        options = listOf("tertulis", "profil singkat", "bahasa ibu", "memanjang"),
         correctAnswer = "memanjang",
         audioToSpeak = "清洁能源在城市用电中的占比越来越高。"
     ),
@@ -266,7 +266,7 @@ val bab262Stage5Part2Exercises = listOf(
         targetTranslation = "Persentase energi bersih dalam listrik kota semakin tinggi.",
         targetHanzi = "清洁 能源 在 城市 用电 中的 占比 越来越高",
         targetPinyin = "Qīngjié néngyuán zài chéngshì yòngdiàn zhōngde zhànbǐ yuèláiyuègāo",
-        wordChips = listOf("清洁:Qīngjié", "能源:néngyuán", "在:zài", "城市:chéngshì", "用电:yòngdiàn", "中的:zhōngde", "占比:zhànbǐ", "越来越高:yuèláiyuègāo"),
+        wordChips = listOf("占比:zhànbǐ", "能源:néngyuán", "清洁:Qīngjié", "越来越高:yuèláiyuègāo", "城市:chéngshì", "用电:yòngdiàn", "中的:zhōngde", "在:zài"),
         correctAnswer = "清洁,能源,在,城市,用电,中的,占比,越来越高",
         illustrationRes = 0,
         audioToSpeak = "清洁能源在城市用电中的占比越来越高。"
@@ -278,7 +278,7 @@ val bab262Stage5Part2Exercises = listOf(
         targetTranslation = "MRT jalur tiga tahun depan akan diperpanjang lima stasiun ke utara.",
         targetHanzi = "地铁 三号线 明年 将向 北 延伸 五 站",
         targetPinyin = "Dìtiě sānhàoxiàn míngnián jiāngxiàng běi yánshēn wǔ zhàn",
-        wordChips = listOf("地铁:Dìtiě", "三号线:sānhàoxiàn", "明年:míngnián", "将向:jiāngxiàng", "北:běi", "延伸:yánshēn", "五:wǔ", "站:zhàn"),
+        wordChips = listOf("三号线:sānhàoxiàn", "明年:míngnián", "五:wǔ", "延伸:yánshēn", "将向:jiāngxiàng", "地铁:Dìtiě", "北:běi", "站:zhàn"),
         correctAnswer = "地铁,三号线,明年,将向,北,延伸,五,站",
         audioToSpeak = "地铁三号线明年将向北延伸五站。"
     )

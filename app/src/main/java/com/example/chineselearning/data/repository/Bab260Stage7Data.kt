@@ -117,7 +117,7 @@ val bab260Stage7Part1Exercises = listOf(
         targetPinyin = "Pále bàntiān shān dàjiā yòulèi yòu gǎndào jī'è",
         targetTranslation = "Mendaki gunung setengah hari, semua orang lelah dan merasa lapar.",
         sentenceWithBlank = "Mendaki gunung setengah hari, semua orang lelah dan merasa lapar. (arti 饥饿 = ________)",
-        options = listOf("rasa lapar", "peradaban", "benda cagar budaya", "situs bersejarah"),
+        options = listOf("benda cagar budaya", "situs bersejarah", "peradaban", "rasa lapar"),
         correctAnswer = "rasa lapar",
         audioToSpeak = "爬了半天山大家又累又感到饥饿。"
     ),
@@ -128,7 +128,7 @@ val bab260Stage7Part1Exercises = listOf(
         targetTranslation = "Mendaki gunung setengah hari, semua orang lelah dan merasa lapar.",
         targetHanzi = "爬了 半天 山 大家 又累 又 感到 饥饿",
         targetPinyin = "Pále bàntiān shān dàjiā yòulèi yòu gǎndào jī'è",
-        wordChips = listOf("爬了:Pále", "半天:bàntiān", "山:shān", "大家:dàjiā", "又累:yòulèi", "又:yòu", "感到:gǎndào", "饥饿:jī'è"),
+        wordChips = listOf("半天:bàntiān", "爬了:Pále", "山:shān", "又:yòu", "饥饿:jī'è", "又累:yòulèi", "大家:dàjiā", "感到:gǎndào"),
         correctAnswer = "爬了,半天,山,大家,又累,又,感到,饥饿",
         illustrationRes = 0,
         audioToSpeak = "爬了半天山大家又累又感到饥饿。"
@@ -140,7 +140,7 @@ val bab260Stage7Part1Exercises = listOf(
         targetTranslation = "Sudah jalan sejauh ini, ayo cari bangku panjang istirahat sebentar.",
         targetHanzi = "走了 这么远 我们 找把 长椅 歇 一会儿 吧",
         targetPinyin = "Zǒule zhèmeyuǎn wǒmen zhǎobǎ chángyǐ xiē yíhuìr ba",
-        wordChips = listOf("走了:Zǒule", "这么远:zhèmeyuǎn", "我们:wǒmen", "找把:zhǎobǎ", "长椅:chángyǐ", "歇:xiē", "一会儿:yíhuìr", "吧:ba"),
+        wordChips = listOf("长椅:chángyǐ", "我们:wǒmen", "吧:ba", "一会儿:yíhuìr", "找把:zhǎobǎ", "走了:Zǒule", "歇:xiē", "这么远:zhèmeyuǎn"),
         correctAnswer = "走了,这么远,我们,找把,长椅,歇,一会儿,吧",
         audioToSpeak = "走了这么远我们找把长椅歇一会儿吧。"
     )
@@ -255,7 +255,7 @@ val bab260Stage7Part2Exercises = listOf(
         targetPinyin = "Bié děngdào jídù jī'è shícái xiǎngqǐ chī wǔfàn",
         targetTranslation = "Jangan menunggu sangat lapar baru ingat makan siang.",
         sentenceWithBlank = "Jangan menunggu sangat lapar baru ingat makan siang. (arti 饥饿 = ________)",
-        options = listOf("rasa lapar", "peradaban", "benda cagar budaya", "situs bersejarah"),
+        options = listOf("rasa lapar", "peradaban", "situs bersejarah", "benda cagar budaya"),
         correctAnswer = "rasa lapar",
         audioToSpeak = "别等到极度饥饿时才想起吃午饭。"
     ),
@@ -266,7 +266,7 @@ val bab260Stage7Part2Exercises = listOf(
         targetTranslation = "Jangan menunggu sangat lapar baru ingat makan siang.",
         targetHanzi = "别 等到 极度 饥饿 时才 想起 吃 午饭",
         targetPinyin = "Bié děngdào jídù jī'è shícái xiǎngqǐ chī wǔfàn",
-        wordChips = listOf("别:Bié", "等到:děngdào", "极度:jídù", "饥饿:jī'è", "时才:shícái", "想起:xiǎngqǐ", "吃:chī", "午饭:wǔfàn"),
+        wordChips = listOf("极度:jídù", "想起:xiǎngqǐ", "吃:chī", "饥饿:jī'è", "时才:shícái", "等到:děngdào", "别:Bié", "午饭:wǔfàn"),
         correctAnswer = "别,等到,极度,饥饿,时才,想起,吃,午饭",
         illustrationRes = 0,
         audioToSpeak = "别等到极度饥饿时才想起吃午饭。"
@@ -278,7 +278,7 @@ val bab260Stage7Part2Exercises = listOf(
         targetTranslation = "Kalau lelah berhenti istirahat sejenak dan minum air hangat.",
         targetHanzi = "累了 就 停下来 歇 一歇 喝口 温水",
         targetPinyin = "Lèile jiù tíngxiàlái xiē yìxiē hēkǒu wēnshuǐ",
-        wordChips = listOf("累了:Lèile", "就:jiù", "停下来:tíngxiàlái", "歇:xiē", "一歇:yìxiē", "喝口:hēkǒu", "温水:wēnshuǐ"),
+        wordChips = listOf("温水:wēnshuǐ", "喝口:hēkǒu", "歇:xiē", "一歇:yìxiē", "停下来:tíngxiàlái", "就:jiù", "累了:Lèile"),
         correctAnswer = "累了,就,停下来,歇,一歇,喝口,温水",
         audioToSpeak = "累了就停下来歇一歇喝口温水。"
     )

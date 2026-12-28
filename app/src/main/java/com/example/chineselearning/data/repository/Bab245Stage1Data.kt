@@ -117,7 +117,7 @@ val bab245Stage1Part1Exercises = listOf(
         targetPinyin = "Zhèpī huòwù zuówǎn yǐjīng quánbù yùnjìn cāngkù",
         targetTranslation = "Barang-barang ini semalam sudah semuanya masuk ke gudang.",
         sentenceWithBlank = "Barang-barang ini semalam sudah semuanya masuk ke gudang. (arti 仓库 = ________)",
-        options = listOf("gudang", "menyimpan persediaan", "menyimpan data", "memasok"),
+        options = listOf("gudang", "menyimpan persediaan", "memasok", "menyimpan data"),
         correctAnswer = "gudang",
         audioToSpeak = "这批货物昨晚已经全部运进仓库。"
     ),
@@ -128,7 +128,7 @@ val bab245Stage1Part1Exercises = listOf(
         targetTranslation = "Barang-barang ini semalam sudah semuanya masuk ke gudang.",
         targetHanzi = "这批 货物 昨晚 已经 全部 运进 仓库",
         targetPinyin = "Zhèpī huòwù zuówǎn yǐjīng quánbù yùnjìn cāngkù",
-        wordChips = listOf("这批:Zhèpī", "货物:huòwù", "昨晚:zuówǎn", "已经:yǐjīng", "全部:quánbù", "运进:yùnjìn", "仓库:cāngkù"),
+        wordChips = listOf("昨晚:zuówǎn", "仓库:cāngkù", "全部:quánbù", "运进:yùnjìn", "货物:huòwù", "已经:yǐjīng", "这批:Zhèpī"),
         correctAnswer = "这批,货物,昨晚,已经,全部,运进,仓库",
         illustrationRes = 0,
         audioToSpeak = "这批货物昨晚已经全部运进仓库。"
@@ -140,7 +140,7 @@ val bab245Stage1Part1Exercises = listOf(
         targetTranslation = "Anggur merah paling baik disimpan di tempat yang sejuk dan kering.",
         targetHanzi = "红酒 最好 储存 在 阴凉 干燥 的 地方",
         targetPinyin = "Hóngjiǔ zuìhǎo chǔcún zài yīnliáng gānzào de dìfang",
-        wordChips = listOf("红酒:Hóngjiǔ", "最好:zuìhǎo", "储存:chǔcún", "在:zài", "阴凉:yīnliáng", "干燥:gānzào", "的:de", "地方:dìfang"),
+        wordChips = listOf("阴凉:yīnliáng", "地方:dìfang", "干燥:gānzào", "红酒:Hóngjiǔ", "最好:zuìhǎo", "在:zài", "的:de", "储存:chǔcún"),
         correctAnswer = "红酒,最好,储存,在,阴凉,干燥,的,地方",
         audioToSpeak = "红酒最好储存在阴凉干燥的地方。"
     )
@@ -255,7 +255,7 @@ val bab245Stage1Part2Exercises = listOf(
         targetPinyin = "Yúnpán kěyǐ fāngbiàn de cúnchǔ zhàopiàn hé wéndàng",
         targetTranslation = "Penyimpanan awan memudahkan menyimpan foto dan dokumen.",
         sentenceWithBlank = "Penyimpanan awan memudahkan menyimpan foto dan dokumen. (arti 储存 = ________)",
-        options = listOf("menyimpan persediaan", "gudang", "menyimpan data", "memasok"),
+        options = listOf("gudang", "menyimpan persediaan", "memasok", "menyimpan data"),
         correctAnswer = "menyimpan persediaan",
         audioToSpeak = "云盘可以方便地存储照片和文档。"
     ),
@@ -266,7 +266,7 @@ val bab245Stage1Part2Exercises = listOf(
         targetTranslation = "Penyimpanan awan memudahkan menyimpan foto dan dokumen.",
         targetHanzi = "云盘 可以 方便 地 存储 照片 和 文档",
         targetPinyin = "Yúnpán kěyǐ fāngbiàn de cúnchǔ zhàopiàn hé wéndàng",
-        wordChips = listOf("云盘:Yúnpán", "可以:kěyǐ", "方便:fāngbiàn", "地:de", "存储:cúnchǔ", "照片:zhàopiàn", "和:hé", "文档:wéndàng"),
+        wordChips = listOf("和:hé", "地:de", "云盘:Yúnpán", "存储:cúnchǔ", "文档:wéndàng", "方便:fāngbiàn", "照片:zhàopiàn", "可以:kěyǐ"),
         correctAnswer = "云盘,可以,方便,地,存储,照片,和,文档",
         illustrationRes = 0,
         audioToSpeak = "云盘可以方便地存储照片和文档。"
@@ -278,7 +278,7 @@ val bab245Stage1Part2Exercises = listOf(
         targetTranslation = "Ruang penyimpanan ponsel hampir penuh, perlu dibersihkan sebentar.",
         targetHanzi = "手机 存储 空间 快 满了 得 清理 一下",
         targetPinyin = "Shǒujī cúnchǔ kōngjiān kuài mǎnle děi qīnglǐ yíxià",
-        wordChips = listOf("手机:Shǒujī", "存储:cúnchǔ", "空间:kōngjiān", "快:kuài", "满了:mǎnle", "得:děi", "清理:qīnglǐ", "一下:yíxià"),
+        wordChips = listOf("清理:qīnglǐ", "满了:mǎnle", "得:děi", "空间:kōngjiān", "手机:Shǒujī", "快:kuài", "存储:cúnchǔ", "一下:yíxià"),
         correctAnswer = "手机,存储,空间,快,满了,得,清理,一下",
         audioToSpeak = "手机存储空间快满了得清理一下。"
     )

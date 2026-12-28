@@ -117,7 +117,7 @@ val bab275Stage4Part1Exercises = listOf(
         targetPinyin = "Fāle niánzhōng jiǎngjīn hòuwǒ gěi fùmǔ mǎile xīnyīfu",
         targetTranslation = "Setelah bonus akhir tahun cair, saya membelikan baju baru untuk orang tua.",
         sentenceWithBlank = "Setelah bonus akhir tahun cair, saya membelikan baju baru untuk orang tua. (arti 年终 = ________)",
-        options = listOf("akhir tahun", "menguasai dengan mahir", "konsisten", "tingkatan"),
+        options = listOf("akhir tahun", "menguasai dengan mahir", "tingkatan", "konsisten"),
         correctAnswer = "akhir tahun",
         audioToSpeak = "发了年终奖金后我给父母买了新衣服。"
     ),
@@ -128,7 +128,7 @@ val bab275Stage4Part1Exercises = listOf(
         targetTranslation = "Setelah bonus akhir tahun cair, saya membelikan baju baru untuk orang tua.",
         targetHanzi = "发了 年终 奖金 后我 给 父母 买了 新衣服",
         targetPinyin = "Fāle niánzhōng jiǎngjīn hòuwǒ gěi fùmǔ mǎile xīnyīfu",
-        wordChips = listOf("发了:Fāle", "年终:niánzhōng", "奖金:jiǎngjīn", "后我:hòuwǒ", "给:gěi", "父母:fùmǔ", "买了:mǎile", "新衣服:xīnyīfu"),
+        wordChips = listOf("奖金:jiǎngjīn", "发了:Fāle", "后我:hòuwǒ", "给:gěi", "买了:mǎile", "新衣服:xīnyīfu", "年终:niánzhōng", "父母:fùmǔ"),
         correctAnswer = "发了,年终,奖金,后我,给,父母,买了,新衣服",
         illustrationRes = 0,
         audioToSpeak = "发了年终奖金后我给父母买了新衣服。"
@@ -140,7 +140,7 @@ val bab275Stage4Part1Exercises = listOf(
         targetTranslation = "Musim semi tahun ini datang sekitar setengah bulan lebih awal dari biasanya.",
         targetHanzi = "今年 春天 来得 比 往年 早了 半个月 左右",
         targetPinyin = "Jīnnián chūntiān láide bǐ wǎngnián zǎole bàngèyuè zuǒyòu",
-        wordChips = listOf("今年:Jīnnián", "春天:chūntiān", "来得:láide", "比:bǐ", "往年:wǎngnián", "早了:zǎole", "半个月:bàngèyuè", "左右:zuǒyòu"),
+        wordChips = listOf("半个月:bàngèyuè", "左右:zuǒyòu", "比:bǐ", "春天:chūntiān", "今年:Jīnnián", "往年:wǎngnián", "来得:láide", "早了:zǎole"),
         correctAnswer = "今年,春天,来得,比,往年,早了,半个月,左右",
         audioToSpeak = "今年春天来得比往年早了半个月左右。"
     )
@@ -255,7 +255,7 @@ val bab275Stage4Part2Exercises = listOf(
         targetPinyin = "Shíyuè xiàxún Xiāngshān de hóngyè yínglái zuìjiā guānshǎngqī",
         targetTranslation = "Akhir Oktober daun merah di Gunung Xiangshan memasuki masa terbaik dilihat.",
         sentenceWithBlank = "Akhir Oktober daun merah di Gunung Xiangshan memasuki masa terbaik dilihat. (arti 往年 = ________)",
-        options = listOf("tahun-tahun sebelumnya", "menguasai dengan mahir", "konsisten", "tingkatan"),
+        options = listOf("tingkatan", "menguasai dengan mahir", "konsisten", "tahun-tahun sebelumnya"),
         correctAnswer = "tahun-tahun sebelumnya",
         audioToSpeak = "十月下旬香山的红叶迎来最佳观赏期。"
     ),
@@ -266,7 +266,7 @@ val bab275Stage4Part2Exercises = listOf(
         targetTranslation = "Akhir Oktober daun merah di Gunung Xiangshan memasuki masa terbaik dilihat.",
         targetHanzi = "十月 下旬 香山 的 红叶 迎来 最佳 观赏期",
         targetPinyin = "Shíyuè xiàxún Xiāngshān de hóngyè yínglái zuìjiā guānshǎngqī",
-        wordChips = listOf("十月:Shíyuè", "下旬:xiàxún", "香山:Xiāngshān", "的:de", "红叶:hóngyè", "迎来:yínglái", "最佳:zuìjiā", "观赏期:guānshǎngqī"),
+        wordChips = listOf("的:de", "香山:Xiāngshān", "观赏期:guānshǎngqī", "迎来:yínglái", "十月:Shíyuè", "最佳:zuìjiā", "红叶:hóngyè", "下旬:xiàxún"),
         correctAnswer = "十月,下旬,香山,的,红叶,迎来,最佳,观赏期",
         illustrationRes = 0,
         audioToSpeak = "十月下旬香山的红叶迎来最佳观赏期。"
@@ -278,7 +278,7 @@ val bab275Stage4Part2Exercises = listOf(
         targetTranslation = "Di pesta akhir tahun kantor semua bernyanyi dan merayakan bersama.",
         targetHanzi = "公司 年终 晚会 上 大家 一起 欢唱 庆祝",
         targetPinyin = "Gōngsī niánzhōng wǎnhuì shàng dàjiā yìqǐ huānchàng qìngzhù",
-        wordChips = listOf("公司:Gōngsī", "年终:niánzhōng", "晚会:wǎnhuì", "上:shàng", "大家:dàjiā", "一起:yìqǐ", "欢唱:huānchàng", "庆祝:qìngzhù"),
+        wordChips = listOf("大家:dàjiā", "一起:yìqǐ", "晚会:wǎnhuì", "上:shàng", "庆祝:qìngzhù", "年终:niánzhōng", "公司:Gōngsī", "欢唱:huānchàng"),
         correctAnswer = "公司,年终,晚会,上,大家,一起,欢唱,庆祝",
         audioToSpeak = "公司年终晚会上大家一起欢唱庆祝。"
     )

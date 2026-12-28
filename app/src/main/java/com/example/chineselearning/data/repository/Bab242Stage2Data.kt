@@ -117,7 +117,7 @@ val bab242Stage2Part1Exercises = listOf(
         targetPinyin = "Wánshàn de zhìdù néng bǎozhàng xiāofèizhě quányì",
         targetTranslation = "Sistem yang baik dapat menjamin hak-hak konsumen.",
         sentenceWithBlank = "Sistem yang baik dapat menjamin hak-hak konsumen. (arti 保障 = ________)",
-        options = listOf("menjamin", "bernegosiasi", "membicarakan", "wawancara"),
+        options = listOf("membicarakan", "menjamin", "bernegosiasi", "wawancara"),
         correctAnswer = "menjamin",
         audioToSpeak = "完善的制度能保障消费者权益。"
     ),
@@ -128,7 +128,7 @@ val bab242Stage2Part1Exercises = listOf(
         targetTranslation = "Sistem yang baik dapat menjamin hak-hak konsumen.",
         targetHanzi = "完善 的 制度 能 保障 消费者 权益",
         targetPinyin = "Wánshàn de zhìdù néng bǎozhàng xiāofèizhě quányì",
-        wordChips = listOf("完善:Wánshàn", "的:de", "制度:zhìdù", "能:néng", "保障:bǎozhàng", "消费者:xiāofèizhě", "权益:quányì"),
+        wordChips = listOf("保障:bǎozhàng", "完善:Wánshàn", "权益:quányì", "的:de", "制度:zhìdù", "消费者:xiāofèizhě", "能:néng"),
         correctAnswer = "完善,的,制度,能,保障,消费者,权益",
         illustrationRes = 0,
         audioToSpeak = "完善的制度能保障消费者权益。"
@@ -140,7 +140,7 @@ val bab242Stage2Part1Exercises = listOf(
         targetTranslation = "Terima kasih kepada guru yang memberi saya banyak bantuan dalam belajar.",
         targetHanzi = "感谢 老师 在 学习上 给予 我 很多 帮助",
         targetPinyin = "Gǎnxiè lǎoshī zài xuéxíshàng jǐyǔ wǒ hěnduō bāngzhù",
-        wordChips = listOf("感谢:Gǎnxiè", "老师:lǎoshī", "在:zài", "学习上:xuéxíshàng", "给予:jǐyǔ", "我:wǒ", "很多:hěnduō", "帮助:bāngzhù"),
+        wordChips = listOf("老师:lǎoshī", "给予:jǐyǔ", "帮助:bāngzhù", "很多:hěnduō", "感谢:Gǎnxiè", "学习上:xuéxíshàng", "我:wǒ", "在:zài"),
         correctAnswer = "感谢,老师,在,学习上,给予,我,很多,帮助",
         audioToSpeak = "感谢老师在学习上给予我很多帮助。"
     )
@@ -255,7 +255,7 @@ val bab242Stage2Part2Exercises = listOf(
         targetPinyin = "Zài lùbiān wéiguī tíngchē huì bèi tiē fádān",
         targetTranslation = "Parkir melanggar aturan di pinggir jalan akan kena surat tilang.",
         sentenceWithBlank = "Parkir melanggar aturan di pinggir jalan akan kena surat tilang. (arti 给予 = ________)",
-        options = listOf("memberikan", "bernegosiasi", "membicarakan", "wawancara"),
+        options = listOf("bernegosiasi", "membicarakan", "memberikan", "wawancara"),
         correctAnswer = "memberikan",
         audioToSpeak = "在路边违规停车会被贴罚单。"
     ),
@@ -266,7 +266,7 @@ val bab242Stage2Part2Exercises = listOf(
         targetTranslation = "Parkir melanggar aturan di pinggir jalan akan kena surat tilang.",
         targetHanzi = "在 路边 违规 停车 会 被 贴 罚单",
         targetPinyin = "Zài lùbiān wéiguī tíngchē huì bèi tiē fádān",
-        wordChips = listOf("在:Zài", "路边:lùbiān", "违规:wéiguī", "停车:tíngchē", "会:huì", "被:bèi", "贴:tiē", "罚单:fádān"),
+        wordChips = listOf("会:huì", "在:Zài", "贴:tiē", "路边:lùbiān", "停车:tíngchē", "违规:wéiguī", "罚单:fádān", "被:bèi"),
         correctAnswer = "在,路边,违规,停车,会,被,贴,罚单",
         illustrationRes = 0,
         audioToSpeak = "在路边违规停车会被贴罚单。"
@@ -278,7 +278,7 @@ val bab242Stage2Part2Exercises = listOf(
         targetTranslation = "Tidur yang cukup adalah jaminan hidup sehat.",
         targetHanzi = "充足 的 睡眠 是 健康 生活 的 保障",
         targetPinyin = "Chōngzú de shuìmián shì jiànkāng shēnghuó de bǎozhàng",
-        wordChips = listOf("充足:Chōngzú", "的:de", "睡眠:shuìmián", "是:shì", "健康:jiànkāng", "生活:shēnghuó", "的:de", "保障:bǎozhàng"),
+        wordChips = listOf("生活:shēnghuó", "充足:Chōngzú", "是:shì", "的:de", "健康:jiànkāng", "睡眠:shuìmián", "保障:bǎozhàng", "的:de"),
         correctAnswer = "充足,的,睡眠,是,健康,生活,的,保障",
         audioToSpeak = "充足的睡眠是健康生活的保障。"
     )

@@ -117,7 +117,7 @@ val bab270Stage2Part1Exercises = listOf(
         targetPinyin = "Jīnglì guò cuòzhé hòutā biànde gèngjiā chéngshú jiānqiáng",
         targetTranslation = "Setelah melewati rintangan, dia menjadi lebih dewasa dan tangguh.",
         sentenceWithBlank = "Setelah melewati rintangan, dia menjadi lebih dewasa dan tangguh. (arti 挫折 = ________)",
-        options = listOf("kegagalan", "mengoptimalkan", "evolusi", "sangat besar"),
+        options = listOf("mengoptimalkan", "sangat besar", "kegagalan", "evolusi"),
         correctAnswer = "kegagalan",
         audioToSpeak = "经历过挫折后他变得更加成熟坚强。"
     ),
@@ -128,7 +128,7 @@ val bab270Stage2Part1Exercises = listOf(
         targetTranslation = "Setelah melewati rintangan, dia menjadi lebih dewasa dan tangguh.",
         targetHanzi = "经历 过 挫折 后他 变得 更加 成熟 坚强",
         targetPinyin = "Jīnglì guò cuòzhé hòutā biànde gèngjiā chéngshú jiānqiáng",
-        wordChips = listOf("经历:Jīnglì", "过:guò", "挫折:cuòzhé", "后他:hòutā", "变得:biànde", "更加:gèngjiā", "成熟:chéngshú", "坚强:jiānqiáng"),
+        wordChips = listOf("挫折:cuòzhé", "后他:hòutā", "更加:gèngjiā", "过:guò", "变得:biànde", "坚强:jiānqiáng", "经历:Jīnglì", "成熟:chéngshú"),
         correctAnswer = "经历,过,挫折,后他,变得,更加,成熟,坚强",
         illustrationRes = 0,
         audioToSpeak = "经历过挫折后他变得更加成熟坚强。"
@@ -140,7 +140,7 @@ val bab270Stage2Part1Exercises = listOf(
         targetTranslation = "Suhu musim panas tahun ini sedikit lebih sejuk dibanding sebelumnya.",
         targetHanzi = "今年 夏天的 气温 比 以往 稍微 凉爽 一点",
         targetPinyin = "Jīnnián xiàtiānde qìwēn bǐ yǐwǎng shāowēi liángshuǎng yìdiǎn",
-        wordChips = listOf("今年:Jīnnián", "夏天的:xiàtiānde", "气温:qìwēn", "比:bǐ", "以往:yǐwǎng", "稍微:shāowēi", "凉爽:liángshuǎng", "一点:yìdiǎn"),
+        wordChips = listOf("夏天的:xiàtiānde", "稍微:shāowēi", "凉爽:liángshuǎng", "比:bǐ", "以往:yǐwǎng", "气温:qìwēn", "一点:yìdiǎn", "今年:Jīnnián"),
         correctAnswer = "今年,夏天的,气温,比,以往,稍微,凉爽,一点",
         audioToSpeak = "今年夏天的气温比以往稍微凉爽一点。"
     )
@@ -255,7 +255,7 @@ val bab270Stage2Part2Exercises = listOf(
         targetPinyin = "Zhōumòlái gōngyuán duànliàn de dàdū shì fùjìn jūmín",
         targetTranslation = "Yang berolahraga di taman akhir pekan sebagian besar warga sekitar.",
         sentenceWithBlank = "Yang berolahraga di taman akhir pekan sebagian besar warga sekitar. (arti 以往 = ________)",
-        options = listOf("masa lalu", "mengoptimalkan", "evolusi", "sangat besar"),
+        options = listOf("masa lalu", "evolusi", "sangat besar", "mengoptimalkan"),
         correctAnswer = "masa lalu",
         audioToSpeak = "周末来公园锻炼的大都是附近居民。"
     ),
@@ -266,7 +266,7 @@ val bab270Stage2Part2Exercises = listOf(
         targetTranslation = "Yang berolahraga di taman akhir pekan sebagian besar warga sekitar.",
         targetHanzi = "周末来 公园 锻炼 的 大都 是 附近 居民",
         targetPinyin = "Zhōumòlái gōngyuán duànliàn de dàdū shì fùjìn jūmín",
-        wordChips = listOf("周末来:Zhōumòlái", "公园:gōngyuán", "锻炼:duànliàn", "的:de", "大都:dàdū", "是:shì", "附近:fùjìn", "居民:jūmín"),
+        wordChips = listOf("是:shì", "锻炼:duànliàn", "的:de", "居民:jūmín", "公园:gōngyuán", "大都:dàdū", "附近:fùjìn", "周末来:Zhōumòlái"),
         correctAnswer = "周末来,公园,锻炼,的,大都,是,附近,居民",
         illustrationRes = 0,
         audioToSpeak = "周末来公园锻炼的大都是附近居民。"
@@ -278,7 +278,7 @@ val bab270Stage2Part2Exercises = listOf(
         targetTranslation = "Jangan takut kegagalan, setiap jatuh adalah kesempatan bertumbuh.",
         targetHanzi = "别 害怕 挫折 每一次 跌倒 都是 成长 机会",
         targetPinyin = "Bié hàipà cuòzhé měiyícì diēdǎo dōushì chéngzhǎng jīhuì",
-        wordChips = listOf("别:Bié", "害怕:hàipà", "挫折:cuòzhé", "每一次:měiyícì", "跌倒:diēdǎo", "都是:dōushì", "成长:chéngzhǎng", "机会:jīhuì"),
+        wordChips = listOf("害怕:hàipà", "成长:chéngzhǎng", "挫折:cuòzhé", "跌倒:diēdǎo", "机会:jīhuì", "别:Bié", "都是:dōushì", "每一次:měiyícì"),
         correctAnswer = "别,害怕,挫折,每一次,跌倒,都是,成长,机会",
         audioToSpeak = "别害怕挫折每一次跌倒都是成长机会。"
     )

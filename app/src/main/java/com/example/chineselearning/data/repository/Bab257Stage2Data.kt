@@ -117,7 +117,7 @@ val bab257Stage2Part1Exercises = listOf(
         targetPinyin = "Biānjí zhèngzài zǐxì shěnyuè zuòzhě jìláide gǎojiàn",
         targetTranslation = "Editor sedang memeriksa naskah kiriman penulis dengan teliti.",
         sentenceWithBlank = "Editor sedang memeriksa naskah kiriman penulis dengan teliti. (arti 稿件 = ________)",
-        options = listOf("naskah artikel", "puisi klasik", "puisi", "prosa"),
+        options = listOf("puisi klasik", "prosa", "naskah artikel", "puisi"),
         correctAnswer = "naskah artikel",
         audioToSpeak = "编辑正在仔细审阅作者寄来的稿件。"
     ),
@@ -128,7 +128,7 @@ val bab257Stage2Part1Exercises = listOf(
         targetTranslation = "Editor sedang memeriksa naskah kiriman penulis dengan teliti.",
         targetHanzi = "编辑 正在 仔细 审阅 作者 寄来的 稿件",
         targetPinyin = "Biānjí zhèngzài zǐxì shěnyuè zuòzhě jìláide gǎojiàn",
-        wordChips = listOf("编辑:Biānjí", "正在:zhèngzài", "仔细:zǐxì", "审阅:shěnyuè", "作者:zuòzhě", "寄来的:jìláide", "稿件:gǎojiàn"),
+        wordChips = listOf("作者:zuòzhě", "编辑:Biānjí", "稿件:gǎojiàn", "审阅:shěnyuè", "寄来的:jìláide", "正在:zhèngzài", "仔细:zǐxì"),
         correctAnswer = "编辑,正在,仔细,审阅,作者,寄来的,稿件",
         illustrationRes = 0,
         audioToSpeak = "编辑正在仔细审阅作者寄来的稿件。"
@@ -140,7 +140,7 @@ val bab257Stage2Part1Exercises = listOf(
         targetTranslation = "Sebelum berpidato, saya merevisi draf pidato tiga kali.",
         targetHanzi = "演讲 之前 我把 演讲 稿子 修改 了 三遍",
         targetPinyin = "Yǎnjiǎng zhīqián wǒbǎ yǎnjiǎng gǎozi xiūgǎi le sānbiàn",
-        wordChips = listOf("演讲:Yǎnjiǎng", "之前:zhīqián", "我把:wǒbǎ", "演讲:yǎnjiǎng", "稿子:gǎozi", "修改:xiūgǎi", "了:le", "三遍:sānbiàn"),
+        wordChips = listOf("我把:wǒbǎ", "稿子:gǎozi", "了:le", "演讲:yǎnjiǎng", "三遍:sānbiàn", "之前:zhīqián", "修改:xiūgǎi", "演讲:Yǎnjiǎng"),
         correctAnswer = "演讲,之前,我把,演讲,稿子,修改,了,三遍",
         audioToSpeak = "演讲之前我把演讲稿子修改了三遍。"
     )
@@ -255,7 +255,7 @@ val bab257Stage2Part2Exercises = listOf(
         targetPinyin = "Zhèbù xuányí diànyǐng de jùběn xiěde fēicháng jīngcǎi",
         targetTranslation = "Skenario film misteri ini ditulis dengan sangat memukau.",
         sentenceWithBlank = "Skenario film misteri ini ditulis dengan sangat memukau. (arti 稿子 = ________)",
-        options = listOf("draf tulisan", "puisi klasik", "puisi", "prosa"),
+        options = listOf("puisi", "draf tulisan", "puisi klasik", "prosa"),
         correctAnswer = "draf tulisan",
         audioToSpeak = "这部悬疑电影的剧本写得非常精彩。"
     ),
@@ -266,7 +266,7 @@ val bab257Stage2Part2Exercises = listOf(
         targetTranslation = "Skenario film misteri ini ditulis dengan sangat memukau.",
         targetHanzi = "这部 悬疑 电影 的 剧本 写得 非常 精彩",
         targetPinyin = "Zhèbù xuányí diànyǐng de jùběn xiěde fēicháng jīngcǎi",
-        wordChips = listOf("这部:Zhèbù", "悬疑:xuányí", "电影:diànyǐng", "的:de", "剧本:jùběn", "写得:xiěde", "非常:fēicháng", "精彩:jīngcǎi"),
+        wordChips = listOf("精彩:jīngcǎi", "剧本:jùběn", "非常:fēicháng", "悬疑:xuányí", "的:de", "写得:xiěde", "电影:diànyǐng", "这部:Zhèbù"),
         correctAnswer = "这部,悬疑,电影,的,剧本,写得,非常,精彩",
         illustrationRes = 0,
         audioToSpeak = "这部悬疑电影的剧本写得非常精彩。"
@@ -278,7 +278,7 @@ val bab257Stage2Part2Exercises = listOf(
         targetTranslation = "Wartawan begadang dan akhirnya menyelesaikan naskah berita.",
         targetHanzi = "记者 熬夜 终于 把 新闻 稿件 写完了",
         targetPinyin = "Jìzhě áoyè zhōngyú bǎ xīnwén gǎojiàn xiěwánle",
-        wordChips = listOf("记者:Jìzhě", "熬夜:áoyè", "终于:zhōngyú", "把:bǎ", "新闻:xīnwén", "稿件:gǎojiàn", "写完了:xiěwánle"),
+        wordChips = listOf("新闻:xīnwén", "熬夜:áoyè", "写完了:xiěwánle", "稿件:gǎojiàn", "记者:Jìzhě", "把:bǎ", "终于:zhōngyú"),
         correctAnswer = "记者,熬夜,终于,把,新闻,稿件,写完了",
         audioToSpeak = "记者熬夜终于把新闻稿件写完了。"
     )

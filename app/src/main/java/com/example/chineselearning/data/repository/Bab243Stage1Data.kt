@@ -117,7 +117,7 @@ val bab243Stage1Part1Exercises = listOf(
         targetPinyin = "Zhèdòng xiězìlóu lǐ yǒu shàngqiān míng gōngsī zhíyuán",
         targetTranslation = "Di gedung perkantoran ini ada lebih dari seribu pegawai perusahaan.",
         sentenceWithBlank = "Di gedung perkantoran ini ada lebih dari seribu pegawai perusahaan. (arti 职员 = ________)",
-        options = listOf("pegawai", "memimpin", "bersemangat maju", "mengunjungi (formal)"),
+        options = listOf("bersemangat maju", "memimpin", "pegawai")"),
         correctAnswer = "pegawai",
         audioToSpeak = "这栋写字楼里有上千名公司职员。"
     ),
@@ -128,7 +128,7 @@ val bab243Stage1Part1Exercises = listOf(
         targetTranslation = "Di gedung perkantoran ini ada lebih dari seribu pegawai perusahaan.",
         targetHanzi = "这栋 写字楼 里 有 上千 名 公司 职员",
         targetPinyin = "Zhèdòng xiězìlóu lǐ yǒu shàngqiān míng gōngsī zhíyuán",
-        wordChips = listOf("这栋:Zhèdòng", "写字楼:xiězìlóu", "里:lǐ", "有:yǒu", "上千:shàngqiān", "名:míng", "公司:gōngsī", "职员:zhíyuán"),
+        wordChips = listOf("写字楼:xiězìlóu", "这栋:Zhèdòng", "职员:zhíyuán", "上千:shàngqiān", "公司:gōngsī", "有:yǒu", "名:míng", "里:lǐ"),
         correctAnswer = "这栋,写字楼,里,有,上千,名,公司,职员",
         illustrationRes = 0,
         audioToSpeak = "这栋写字楼里有上千名公司职员。"
@@ -140,7 +140,7 @@ val bab243Stage1Part1Exercises = listOf(
         targetTranslation = "Proyek utama ini dipimpin oleh Manajer Li.",
         targetHanzi = "这个 重点 项目 由 李经理 负责 主导",
         targetPinyin = "Zhège zhòngdiǎn xiàngmù yóu Lǐjīnglǐ fùzé zhǔdǎo",
-        wordChips = listOf("这个:Zhège", "重点:zhòngdiǎn", "项目:xiàngmù", "由:yóu", "李经理:Lǐjīnglǐ", "负责:fùzé", "主导:zhǔdǎo"),
+        wordChips = listOf("项目:xiàngmù", "李经理:Lǐjīnglǐ", "负责:fùzé", "主导:zhǔdǎo", "重点:zhòngdiǎn", "这个:Zhège", "由:yóu"),
         correctAnswer = "这个,重点,项目,由,李经理,负责,主导",
         audioToSpeak = "这个重点项目由李经理负责主导。"
     )
@@ -255,7 +255,7 @@ val bab243Stage1Part2Exercises = listOf(
         targetPinyin = "Tā shì gè fēicháng shàngjìn de niánqīngrén",
         targetTranslation = "Dia adalah anak muda yang sangat bersemangat untuk maju.",
         sentenceWithBlank = "Dia adalah anak muda yang sangat bersemangat untuk maju. (arti 主导 = ________)",
-        options = listOf("memimpin", "pegawai", "bersemangat maju", "mengunjungi (formal)"),
+        options = listOf("pegawai", "memimpin", "bersemangat maju")"),
         correctAnswer = "memimpin",
         audioToSpeak = "他是个非常上进的年轻人。"
     ),
@@ -266,7 +266,7 @@ val bab243Stage1Part2Exercises = listOf(
         targetTranslation = "Dia adalah anak muda yang sangat bersemangat untuk maju.",
         targetHanzi = "他 是 个 非常 上进 的 年轻人",
         targetPinyin = "Tā shì gè fēicháng shàngjìn de niánqīngrén",
-        wordChips = listOf("他:Tā", "是:shì", "个:gè", "非常:fēicháng", "上进:shàngjìn", "的:de", "年轻人:niánqīngrén"),
+        wordChips = listOf("上进:shàngjìn", "是:shì", "年轻人:niánqīngrén", "的:de", "个:gè", "他:Tā", "非常:fēicháng"),
         correctAnswer = "他,是,个,非常,上进,的,年轻人",
         illustrationRes = 0,
         audioToSpeak = "他是个非常上进的年轻人。"
@@ -278,7 +278,7 @@ val bab243Stage1Part2Exercises = listOf(
         targetTranslation = "Pegawai baru perlu mengikuti pelatihan sebelum mulai bekerja.",
         targetHanzi = "新 职员 入职 前 需要 参加 岗前 培训",
         targetPinyin = "Xīn zhíyuán rùzhí qián xūyào cānjiā gǎngqián péixùn",
-        wordChips = listOf("新:Xīn", "职员:zhíyuán", "入职:rùzhí", "前:qián", "需要:xūyào", "参加:cānjiā", "岗前:gǎngqián", "培训:péixùn"),
+        wordChips = listOf("培训:péixùn", "新:Xīn", "职员:zhíyuán", "岗前:gǎngqián", "入职:rùzhí", "参加:cānjiā", "前:qián", "需要:xūyào"),
         correctAnswer = "新,职员,入职,前,需要,参加,岗前,培训",
         audioToSpeak = "新职员入职前需要参加岗前培训。"
     )

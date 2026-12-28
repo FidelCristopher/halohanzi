@@ -117,7 +117,7 @@ val bab242Stage5Part1Exercises = listOf(
         targetPinyin = "Yōuměide yīnyuè bànsuí wǒmen dùguò yúkuài yèwǎn",
         targetTranslation = "Musik yang merdu mengiringi kami melewati malam yang menyenangkan.",
         sentenceWithBlank = "Musik yang merdu mengiringi kami melewati malam yang menyenangkan. (arti 伴随 = ________)",
-        options = listOf("menyertai", "bernegosiasi", "membicarakan", "wawancara"),
+        options = listOf("menyertai", "membicarakan", "bernegosiasi", "wawancara"),
         correctAnswer = "menyertai",
         audioToSpeak = "优美的音乐伴随我们度过愉快夜晚。"
     ),
@@ -128,7 +128,7 @@ val bab242Stage5Part1Exercises = listOf(
         targetTranslation = "Musik yang merdu mengiringi kami melewati malam yang menyenangkan.",
         targetHanzi = "优美的 音乐 伴随 我们 度过 愉快 夜晚",
         targetPinyin = "Yōuměide yīnyuè bànsuí wǒmen dùguò yúkuài yèwǎn",
-        wordChips = listOf("优美的:Yōuměide", "音乐:yīnyuè", "伴随:bànsuí", "我们:wǒmen", "度过:dùguò", "愉快:yúkuài", "夜晚:yèwǎn"),
+        wordChips = listOf("度过:dùguò", "愉快:yúkuài", "伴随:bànsuí", "音乐:yīnyuè", "夜晚:yèwǎn", "我们:wǒmen", "优美的:Yōuměide"),
         correctAnswer = "优美的,音乐,伴随,我们,度过,愉快,夜晚",
         illustrationRes = 0,
         audioToSpeak = "优美的音乐伴随我们度过愉快夜晚。"
@@ -140,7 +140,7 @@ val bab242Stage5Part1Exercises = listOf(
         targetTranslation = "Rutin lari pagi setiap hari sangat bermanfaat bagi tubuh.",
         targetHanzi = "每天 坚持 晨跑 对 身体 很有 益处",
         targetPinyin = "Měitiān jiānchí chénpǎo duì shēntǐ hěnyǒu yìchù",
-        wordChips = listOf("每天:Měitiān", "坚持:jiānchí", "晨跑:chénpǎo", "对:duì", "身体:shēntǐ", "很有:hěnyǒu", "益处:yìchù"),
+        wordChips = listOf("益处:yìchù", "对:duì", "身体:shēntǐ", "晨跑:chénpǎo", "很有:hěnyǒu", "每天:Měitiān", "坚持:jiānchí"),
         correctAnswer = "每天,坚持,晨跑,对,身体,很有,益处",
         audioToSpeak = "每天坚持晨跑对身体很有益处。"
     )
@@ -255,7 +255,7 @@ val bab242Stage5Part2Exercises = listOf(
         targetPinyin = "Xuéhǎo wàiyǔ kěyǐ xiāochú gōutōng shàng de zhàng'ài",
         targetTranslation = "Menguasai bahasa asing dapat menghilangkan hambatan komunikasi.",
         sentenceWithBlank = "Menguasai bahasa asing dapat menghilangkan hambatan komunikasi. (arti 益处 = ________)",
-        options = listOf("manfaat", "bernegosiasi", "membicarakan", "wawancara"),
+        options = listOf("wawancara", "manfaat", "membicarakan", "bernegosiasi"),
         correctAnswer = "manfaat",
         audioToSpeak = "学好外语可以消除沟通上的障碍。"
     ),
@@ -266,7 +266,7 @@ val bab242Stage5Part2Exercises = listOf(
         targetTranslation = "Menguasai bahasa asing dapat menghilangkan hambatan komunikasi.",
         targetHanzi = "学好 外语 可以 消除 沟通 上 的 障碍",
         targetPinyin = "Xuéhǎo wàiyǔ kěyǐ xiāochú gōutōng shàng de zhàng'ài",
-        wordChips = listOf("学好:Xuéhǎo", "外语:wàiyǔ", "可以:kěyǐ", "消除:xiāochú", "沟通:gōutōng", "上:shàng", "的:de", "障碍:zhàng'ài"),
+        wordChips = listOf("障碍:zhàng'ài", "消除:xiāochú", "外语:wàiyǔ", "的:de", "沟通:gōutōng", "学好:Xuéhǎo", "上:shàng", "可以:kěyǐ"),
         correctAnswer = "学好,外语,可以,消除,沟通,上,的,障碍",
         illustrationRes = 0,
         audioToSpeak = "学好外语可以消除沟通上的障碍。"
@@ -278,7 +278,7 @@ val bab242Stage5Part2Exercises = listOf(
         targetTranslation = "Proses bertumbuh selalu disertai berbagai tantangan.",
         targetHanzi = "成长 的 过程 总是 伴随 各种 挑战",
         targetPinyin = "Chéngzhǎng de guòchéng zǒngshì bànsuí gèzhǒng tiǎozhàn",
-        wordChips = listOf("成长:Chéngzhǎng", "的:de", "过程:guòchéng", "总是:zǒngshì", "伴随:bànsuí", "各种:gèzhǒng", "挑战:tiǎozhàn"),
+        wordChips = listOf("总是:zǒngshì", "挑战:tiǎozhàn", "各种:gèzhǒng", "的:de", "成长:Chéngzhǎng", "伴随:bànsuí", "过程:guòchéng"),
         correctAnswer = "成长,的,过程,总是,伴随,各种,挑战",
         audioToSpeak = "成长的过程总是伴随各种挑战。"
     )

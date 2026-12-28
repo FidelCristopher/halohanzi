@@ -117,7 +117,7 @@ val bab238Stage6Part1Exercises = listOf(
         targetPinyin = "Péngyou tuōwǒ zài jīchǎng miǎnshuìdiàn mǎi xiāngshuǐ",
         targetTranslation = "Teman menitip saya membeli parfum di toko bebas bea bandara.",
         sentenceWithBlank = "Teman menitip saya membeli parfum di toko bebas bea bandara. (arti 免税 = ________)",
-        options = listOf("bebas bea", "keuangan", "harta", "kekayaan"),
+        options = listOf("harta", "kekayaan", "keuangan", "bebas bea"),
         correctAnswer = "bebas bea",
         audioToSpeak = "朋友托我在机场免税店买香水。"
     ),
@@ -128,7 +128,7 @@ val bab238Stage6Part1Exercises = listOf(
         targetTranslation = "Teman menitip saya membeli parfum di toko bebas bea bandara.",
         targetHanzi = "朋友 托我 在 机场 免税店 买 香水",
         targetPinyin = "Péngyou tuōwǒ zài jīchǎng miǎnshuìdiàn mǎi xiāngshuǐ",
-        wordChips = listOf("朋友:Péngyou", "托我:tuōwǒ", "在:zài", "机场:jīchǎng", "免税店:miǎnshuìdiàn", "买:mǎi", "香水:xiāngshuǐ"),
+        wordChips = listOf("在:zài", "机场:jīchǎng", "香水:xiāngshuǐ", "朋友:Péngyou", "买:mǎi", "免税店:miǎnshuìdiàn", "托我:tuōwǒ"),
         correctAnswer = "朋友,托我,在,机场,免税店,买,香水",
         illustrationRes = 0,
         audioToSpeak = "朋友托我在机场免税店买香水。"
@@ -140,7 +140,7 @@ val bab238Stage6Part1Exercises = listOf(
         targetTranslation = "Mengurus pengembalian pajak di bandara perlu menunjukkan struk.",
         targetHanzi = "在 机场 办理 退税 需要 出示 发票",
         targetPinyin = "Zài jīchǎng bànlǐ tuìshuì xūyào chūshì fāpiào",
-        wordChips = listOf("在:Zài", "机场:jīchǎng", "办理:bànlǐ", "退税:tuìshuì", "需要:xūyào", "出示:chūshì", "发票:fāpiào"),
+        wordChips = listOf("退税:tuìshuì", "需要:xūyào", "机场:jīchǎng", "办理:bànlǐ", "发票:fāpiào", "在:Zài", "出示:chūshì"),
         correctAnswer = "在,机场,办理,退税,需要,出示,发票",
         audioToSpeak = "在机场办理退税需要出示发票。"
     )
@@ -255,7 +255,7 @@ val bab238Stage6Part2Exercises = listOf(
         targetPinyin = "Dàjiā zhèngzài tóupiào juédìng tuánjiàn dìdiǎn",
         targetTranslation = "Semua orang sedang voting menentukan lokasi acara kebersamaan tim.",
         sentenceWithBlank = "Semua orang sedang voting menentukan lokasi acara kebersamaan tim. (arti 退税 = ________)",
-        options = listOf("pengembalian pajak", "keuangan", "harta", "kekayaan"),
+        options = listOf("harta", "keuangan", "pengembalian pajak", "kekayaan"),
         correctAnswer = "pengembalian pajak",
         audioToSpeak = "大家正在投票决定团建地点。"
     ),
@@ -266,7 +266,7 @@ val bab238Stage6Part2Exercises = listOf(
         targetTranslation = "Semua orang sedang voting menentukan lokasi acara kebersamaan tim.",
         targetHanzi = "大家 正在 投票 决定 团建 地点",
         targetPinyin = "Dàjiā zhèngzài tóupiào juédìng tuánjiàn dìdiǎn",
-        wordChips = listOf("大家:Dàjiā", "正在:zhèngzài", "投票:tóupiào", "决定:juédìng", "团建:tuánjiàn", "地点:dìdiǎn"),
+        wordChips = listOf("团建:tuánjiàn", "地点:dìdiǎn", "大家:Dàjiā", "投票:tóupiào", "正在:zhèngzài", "决定:juédìng"),
         correctAnswer = "大家,正在,投票,决定,团建,地点",
         illustrationRes = 0,
         audioToSpeak = "大家正在投票决定团建地点。"
@@ -278,7 +278,7 @@ val bab238Stage6Part2Exercises = listOf(
         targetTranslation = "Sebelum keberangkatan, ingat sisakan waktu untuk mengurus pengembalian pajak.",
         targetHanzi = "离境 前 记得 留出 时间 去 退税",
         targetPinyin = "Líjìng qián jìde liúchū shíjiān qù tuìshuì",
-        wordChips = listOf("离境:Líjìng", "前:qián", "记得:jìde", "留出:liúchū", "时间:shíjiān", "去:qù", "退税:tuìshuì"),
+        wordChips = listOf("前:qián", "离境:Líjìng", "时间:shíjiān", "记得:jìde", "留出:liúchū", "退税:tuìshuì", "去:qù"),
         correctAnswer = "离境,前,记得,留出,时间,去,退税",
         audioToSpeak = "离境前记得留出时间去退税。"
     )

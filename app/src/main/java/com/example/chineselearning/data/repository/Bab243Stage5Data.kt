@@ -117,7 +117,7 @@ val bab243Stage5Part1Exercises = listOf(
         targetPinyin = "Búyào cháoxiào biérén de shīwù yào duō gǔlì",
         targetTranslation = "Jangan mengejek kesalahan orang lain, berilah lebih banyak semangat.",
         sentenceWithBlank = "Jangan mengejek kesalahan orang lain, berilah lebih banyak semangat. (arti 嘲笑 = ________)",
-        options = listOf("mengejek", "pegawai", "memimpin", "bersemangat maju"),
+        options = listOf("bersemangat maju", "memimpin", "pegawai", "mengejek"),
         correctAnswer = "mengejek",
         audioToSpeak = "不要嘲笑别人的失误要多鼓励。"
     ),
@@ -128,7 +128,7 @@ val bab243Stage5Part1Exercises = listOf(
         targetTranslation = "Jangan mengejek kesalahan orang lain, berilah lebih banyak semangat.",
         targetHanzi = "不要 嘲笑 别人 的 失误 要 多 鼓励",
         targetPinyin = "Búyào cháoxiào biérén de shīwù yào duō gǔlì",
-        wordChips = listOf("不要:Búyào", "嘲笑:cháoxiào", "别人:biérén", "的:de", "失误:shīwù", "要:yào", "多:duō", "鼓励:gǔlì"),
+        wordChips = listOf("鼓励:gǔlì", "的:de", "嘲笑:cháoxiào", "不要:Búyào", "多:duō", "失误:shīwù", "要:yào", "别人:biérén"),
         correctAnswer = "不要,嘲笑,别人,的,失误,要,多,鼓励",
         illustrationRes = 0,
         audioToSpeak = "不要嘲笑别人的失误要多鼓励。"
@@ -140,7 +140,7 @@ val bab243Stage5Part1Exercises = listOf(
         targetTranslation = "Pejalan kaki bergegas masuk ke bawah atap untuk menghindari hujan deras.",
         targetHanzi = "行人 纷纷 跑进 屋檐 下 躲避 大雨",
         targetPinyin = "Xíngrén fēnfēn pǎojìn wūyán xià duǒbì dàyǔ",
-        wordChips = listOf("行人:Xíngrén", "纷纷:fēnfēn", "跑进:pǎojìn", "屋檐:wūyán", "下:xià", "躲避:duǒbì", "大雨:dàyǔ"),
+        wordChips = listOf("大雨:dàyǔ", "躲避:duǒbì", "跑进:pǎojìn", "行人:Xíngrén", "纷纷:fēnfēn", "屋檐:wūyán", "下:xià"),
         correctAnswer = "行人,纷纷,跑进,屋檐,下,躲避,大雨",
         audioToSpeak = "行人纷纷跑进屋檐下躲避大雨。"
     )
@@ -255,7 +255,7 @@ val bab243Stage5Part2Exercises = listOf(
         targetPinyin = "Zài shǒujī shàng kěyǐ shíshí gēnzōng kuàidì wèizhì",
         targetTranslation = "Di ponsel kita bisa melacak posisi paket secara langsung.",
         sentenceWithBlank = "Di ponsel kita bisa melacak posisi paket secara langsung. (arti 躲避 = ________)",
-        options = listOf("menghindari", "pegawai", "memimpin", "bersemangat maju"),
+        options = listOf("bersemangat maju", "pegawai", "memimpin", "menghindari"),
         correctAnswer = "menghindari",
         audioToSpeak = "在手机上可以实时跟踪快递位置。"
     ),
@@ -266,7 +266,7 @@ val bab243Stage5Part2Exercises = listOf(
         targetTranslation = "Di ponsel kita bisa melacak posisi paket secara langsung.",
         targetHanzi = "在 手机 上 可以 实时 跟踪 快递 位置",
         targetPinyin = "Zài shǒujī shàng kěyǐ shíshí gēnzōng kuàidì wèizhì",
-        wordChips = listOf("在:Zài", "手机:shǒujī", "上:shàng", "可以:kěyǐ", "实时:shíshí", "跟踪:gēnzōng", "快递:kuàidì", "位置:wèizhì"),
+        wordChips = listOf("位置:wèizhì", "手机:shǒujī", "快递:kuàidì", "跟踪:gēnzōng", "实时:shíshí", "可以:kěyǐ", "上:shàng", "在:Zài"),
         correctAnswer = "在,手机,上,可以,实时,跟踪,快递,位置",
         illustrationRes = 0,
         audioToSpeak = "在手机上可以实时跟踪快递位置。"
@@ -278,7 +278,7 @@ val bab243Stage5Part2Exercises = listOf(
         targetTranslation = "Saat menghadapi kesulitan, hadapi dengan berani bukan menghindarinya.",
         targetHanzi = "遇到 困难 应该 勇敢 面对 而不是 躲避",
         targetPinyin = "Yùdào kùnnan yīnggāi yǒnggǎn miànduì érbúshì duǒbì",
-        wordChips = listOf("遇到:Yùdào", "困难:kùnnan", "应该:yīnggāi", "勇敢:yǒnggǎn", "面对:miànduì", "而不是:érbúshì", "躲避:duǒbì"),
+        wordChips = listOf("面对:miànduì", "勇敢:yǒnggǎn", "躲避:duǒbì", "而不是:érbúshì", "困难:kùnnan", "应该:yīnggāi", "遇到:Yùdào"),
         correctAnswer = "遇到,困难,应该,勇敢,面对,而不是,躲避",
         audioToSpeak = "遇到困难应该勇敢面对而不是躲避。"
     )

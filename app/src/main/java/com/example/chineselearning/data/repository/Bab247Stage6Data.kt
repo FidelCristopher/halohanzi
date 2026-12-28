@@ -117,7 +117,7 @@ val bab247Stage6Part1Exercises = listOf(
         targetPinyin = "Gōngsī zǒngcáizài niánhuì shàng fābiǎo le rèqíng yǎnjiǎng",
         targetTranslation = "Presiden direktur perusahaan menyampaikan pidato hangat di acara tahunan.",
         sentenceWithBlank = "Presiden direktur perusahaan menyampaikan pidato hangat di acara tahunan. (arti 总裁 = ________)",
-        options = listOf("presiden direktur", "kasus", "arsip", "mengecek"),
+        options = listOf("presiden direktur", "arsip", "mengecek", "kasus"),
         correctAnswer = "presiden direktur",
         audioToSpeak = "公司总裁在年会上发表了热情演讲。"
     ),
@@ -128,7 +128,7 @@ val bab247Stage6Part1Exercises = listOf(
         targetTranslation = "Presiden direktur perusahaan menyampaikan pidato hangat di acara tahunan.",
         targetHanzi = "公司 总裁在 年会 上 发表 了 热情 演讲",
         targetPinyin = "Gōngsī zǒngcáizài niánhuì shàng fābiǎo le rèqíng yǎnjiǎng",
-        wordChips = listOf("公司:Gōngsī", "总裁在:zǒngcáizài", "年会:niánhuì", "上:shàng", "发表:fābiǎo", "了:le", "热情:rèqíng", "演讲:yǎnjiǎng"),
+        wordChips = listOf("年会:niánhuì", "总裁在:zǒngcáizài", "演讲:yǎnjiǎng", "热情:rèqíng", "了:le", "公司:Gōngsī", "发表:fābiǎo", "上:shàng"),
         correctAnswer = "公司,总裁在,年会,上,发表,了,热情,演讲",
         illustrationRes = 0,
         audioToSpeak = "公司总裁在年会上发表了热情演讲。"
@@ -140,7 +140,7 @@ val bab247Stage6Part1Exercises = listOf(
         targetTranslation = "Motif bunga tradisional pada syal sutra ini sangat indah.",
         targetHanzi = "这块 丝巾 上的 传统 花卉 图案 很 精美",
         targetPinyin = "Zhèkuài sījīn shàngde chuántǒng huāhuì tú'àn hěn jīngměi",
-        wordChips = listOf("这块:Zhèkuài", "丝巾:sījīn", "上的:shàngde", "传统:chuántǒng", "花卉:huāhuì", "图案:tú'àn", "很:hěn", "精美:jīngměi"),
+        wordChips = listOf("上的:shàngde", "丝巾:sījīn", "传统:chuántǒng", "图案:tú'àn", "精美:jīngměi", "花卉:huāhuì", "这块:Zhèkuài", "很:hěn"),
         correctAnswer = "这块,丝巾,上的,传统,花卉,图案,很,精美",
         audioToSpeak = "这块丝巾上的传统花卉图案很精美。"
     )
@@ -255,7 +255,7 @@ val bab247Stage6Part2Exercises = listOf(
         targetPinyin = "Zhèméi yín xiōngzhēn shìwǒ zài Yúnnán lǚyóu mǎide",
         targetTranslation = "Bros perak ini saya beli saat berwisata ke Yunnan.",
         sentenceWithBlank = "Bros perak ini saya beli saat berwisata ke Yunnan. (arti 图案 = ________)",
-        options = listOf("motif", "kasus", "arsip", "mengecek"),
+        options = listOf("motif", "arsip", "kasus", "mengecek"),
         correctAnswer = "motif",
         audioToSpeak = "这枚银胸针是我在云南旅游买的。"
     ),
@@ -266,7 +266,7 @@ val bab247Stage6Part2Exercises = listOf(
         targetTranslation = "Bros perak ini saya beli saat berwisata ke Yunnan.",
         targetHanzi = "这枚 银 胸针 是我 在 云南 旅游 买的",
         targetPinyin = "Zhèméi yín xiōngzhēn shìwǒ zài Yúnnán lǚyóu mǎide",
-        wordChips = listOf("这枚:Zhèméi", "银:yín", "胸针:xiōngzhēn", "是我:shìwǒ", "在:zài", "云南:Yúnnán", "旅游:lǚyóu", "买的:mǎide"),
+        wordChips = listOf("在:zài", "买的:mǎide", "旅游:lǚyóu", "银:yín", "胸针:xiōngzhēn", "这枚:Zhèméi", "云南:Yúnnán", "是我:shìwǒ"),
         correctAnswer = "这枚,银,胸针,是我,在,云南,旅游,买的",
         illustrationRes = 0,
         audioToSpeak = "这枚银胸针是我在云南旅游买的。"
@@ -278,7 +278,7 @@ val bab247Stage6Part2Exercises = listOf(
         targetTranslation = "Desainer menggambar motif panda lucu untuk cangkir kopi.",
         targetHanzi = "设计师 为 咖啡杯 画了 可爱的 熊猫 图案",
         targetPinyin = "Shèjìshī wèi kāfēibēi huàle kě'àide xióngmāo tú'àn",
-        wordChips = listOf("设计师:Shèjìshī", "为:wèi", "咖啡杯:kāfēibēi", "画了:huàle", "可爱的:kě'àide", "熊猫:xióngmāo", "图案:tú'àn"),
+        wordChips = listOf("为:wèi", "设计师:Shèjìshī", "图案:tú'àn", "熊猫:xióngmāo", "可爱的:kě'àide", "画了:huàle", "咖啡杯:kāfēibēi"),
         correctAnswer = "设计师,为,咖啡杯,画了,可爱的,熊猫,图案",
         audioToSpeak = "设计师为咖啡杯画了可爱的熊猫图案。"
     )

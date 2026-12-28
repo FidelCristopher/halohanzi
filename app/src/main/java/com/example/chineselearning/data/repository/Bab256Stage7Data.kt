@@ -117,7 +117,7 @@ val bab256Stage7Part1Exercises = listOf(
         targetPinyin = "Chūntiān láile gōngyuán lǐ shèngkāi zhe wǔyánliùsède huāduǒ",
         targetTranslation = "Musim semi tiba, di taman bermekaran bunga warna-warni.",
         sentenceWithBlank = "Musim semi tiba, di taman bermekaran bunga warna-warni. (arti 花朵 = ________)",
-        options = listOf("kuntum bunga", "gelar akademik", "dosen pembimbing", "melanjutkan studi"),
+        options = listOf("melanjutkan studi", "kuntum bunga", "gelar akademik", "dosen pembimbing"),
         correctAnswer = "kuntum bunga",
         audioToSpeak = "春天来了公园里盛开着五颜六色的花朵。"
     ),
@@ -128,7 +128,7 @@ val bab256Stage7Part1Exercises = listOf(
         targetTranslation = "Musim semi tiba, di taman bermekaran bunga warna-warni.",
         targetHanzi = "春天 来了 公园 里 盛开 着 五颜六色的 花朵",
         targetPinyin = "Chūntiān láile gōngyuán lǐ shèngkāi zhe wǔyánliùsède huāduǒ",
-        wordChips = listOf("春天:Chūntiān", "来了:láile", "公园:gōngyuán", "里:lǐ", "盛开:shèngkāi", "着:zhe", "五颜六色的:wǔyánliùsède", "花朵:huāduǒ"),
+        wordChips = listOf("盛开:shèngkāi", "来了:láile", "着:zhe", "里:lǐ", "花朵:huāduǒ", "五颜六色的:wǔyánliùsède", "春天:Chūntiān", "公园:gōngyuán"),
         correctAnswer = "春天,来了,公园,里,盛开,着,五颜六色的,花朵",
         illustrationRes = 0,
         audioToSpeak = "春天来了公园里盛开着五颜六色的花朵。"
@@ -140,7 +140,7 @@ val bab256Stage7Part1Exercises = listOf(
         targetTranslation = "Anak-anak dengan gembira menggali pasir membuat istana di pantai.",
         targetHanzi = "孩子们 在 沙滩 上 开心地 挖 沙堡",
         targetPinyin = "Háizimen zài shātān shàng kāixīnde wā shābǎo",
-        wordChips = listOf("孩子们:Háizimen", "在:zài", "沙滩:shātān", "上:shàng", "开心地:kāixīnde", "挖:wā", "沙堡:shābǎo"),
+        wordChips = listOf("沙滩:shātān", "在:zài", "孩子们:Háizimen", "上:shàng", "沙堡:shābǎo", "挖:wā", "开心地:kāixīnde"),
         correctAnswer = "孩子们,在,沙滩,上,开心地,挖,沙堡",
         audioToSpeak = "孩子们在沙滩上开心地挖沙堡。"
     )
@@ -255,7 +255,7 @@ val bab256Stage7Part2Exercises = listOf(
         targetPinyin = "Qīngchén lùzhū guàzài jiāonènde huāduǒ shàng géwài měilì",
         targetTranslation = "Embun pagi menempel di kuntum bunga yang lembut terlihat sangat indah.",
         sentenceWithBlank = "Embun pagi menempel di kuntum bunga yang lembut terlihat sangat indah. (arti 花朵 = ________)",
-        options = listOf("kuntum bunga", "gelar akademik", "dosen pembimbing", "melanjutkan studi"),
+        options = listOf("kuntum bunga", "melanjutkan studi", "gelar akademik", "dosen pembimbing"),
         correctAnswer = "kuntum bunga",
         audioToSpeak = "清晨露珠挂在娇嫩的花朵上格外美丽。"
     ),
@@ -266,7 +266,7 @@ val bab256Stage7Part2Exercises = listOf(
         targetTranslation = "Embun pagi menempel di kuntum bunga yang lembut terlihat sangat indah.",
         targetHanzi = "清晨 露珠 挂在 娇嫩的 花朵 上 格外 美丽",
         targetPinyin = "Qīngchén lùzhū guàzài jiāonènde huāduǒ shàng géwài měilì",
-        wordChips = listOf("清晨:Qīngchén", "露珠:lùzhū", "挂在:guàzài", "娇嫩的:jiāonènde", "花朵:huāduǒ", "上:shàng", "格外:géwài", "美丽:měilì"),
+        wordChips = listOf("清晨:Qīngchén", "上:shàng", "露珠:lùzhū", "美丽:měilì", "娇嫩的:jiāonènde", "格外:géwài", "挂在:guàzài", "花朵:huāduǒ"),
         correctAnswer = "清晨,露珠,挂在,娇嫩的,花朵,上,格外,美丽",
         illustrationRes = 0,
         audioToSpeak = "清晨露珠挂在娇嫩的花朵上格外美丽。"
@@ -278,7 +278,7 @@ val bab256Stage7Part2Exercises = listOf(
         targetTranslation = "Pekerja sedang menggali lubang di tepi jalan untuk menanam bibit pohon baru.",
         targetHanzi = "工人 正在 路边 挖坑 准备 种 新 树苗",
         targetPinyin = "Gōngrén zhèngzài lùbiān wākēng zhǔnbèi zhòng xīn shùmiáo",
-        wordChips = listOf("工人:Gōngrén", "正在:zhèngzài", "路边:lùbiān", "挖坑:wākēng", "准备:zhǔnbèi", "种:zhòng", "新:xīn", "树苗:shùmiáo"),
+        wordChips = listOf("路边:lùbiān", "工人:Gōngrén", "新:xīn", "树苗:shùmiáo", "挖坑:wākēng", "种:zhòng", "准备:zhǔnbèi", "正在:zhèngzài"),
         correctAnswer = "工人,正在,路边,挖坑,准备,种,新,树苗",
         audioToSpeak = "工人正在路边挖坑准备种新树苗。"
     )

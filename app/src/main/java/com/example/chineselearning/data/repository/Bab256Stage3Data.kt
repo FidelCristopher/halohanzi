@@ -117,7 +117,7 @@ val bab256Stage3Part1Exercises = listOf(
         targetPinyin = "Wǎnshang bàba jīngcháng nàixīnde fǔdǎo dìdi zuò zuòyè",
         targetTranslation = "Malam hari Ayah sering sabar membimbing adik mengerjakan PR.",
         sentenceWithBlank = "Malam hari Ayah sering sabar membimbing adik mengerjakan PR. (arti 辅导 = ________)",
-        options = listOf("membimbing", "gelar akademik", "dosen pembimbing", "melanjutkan studi"),
+        options = listOf("gelar akademik", "membimbing", "dosen pembimbing", "melanjutkan studi"),
         correctAnswer = "membimbing",
         audioToSpeak = "晚上爸爸经常耐心地辅导弟弟做作业。"
     ),
@@ -128,7 +128,7 @@ val bab256Stage3Part1Exercises = listOf(
         targetTranslation = "Malam hari Ayah sering sabar membimbing adik mengerjakan PR.",
         targetHanzi = "晚上 爸爸 经常 耐心地 辅导 弟弟 做 作业",
         targetPinyin = "Wǎnshang bàba jīngcháng nàixīnde fǔdǎo dìdi zuò zuòyè",
-        wordChips = listOf("晚上:Wǎnshang", "爸爸:bàba", "经常:jīngcháng", "耐心地:nàixīnde", "辅导:fǔdǎo", "弟弟:dìdi", "做:zuò", "作业:zuòyè"),
+        wordChips = listOf("弟弟:dìdi", "做:zuò", "经常:jīngcháng", "辅导:fǔdǎo", "爸爸:bàba", "晚上:Wǎnshang", "作业:zuòyè", "耐心地:nàixīnde"),
         correctAnswer = "晚上,爸爸,经常,耐心地,辅导,弟弟,做,作业",
         illustrationRes = 0,
         audioToSpeak = "晚上爸爸经常耐心地辅导弟弟做作业。"
@@ -140,7 +140,7 @@ val bab256Stage3Part1Exercises = listOf(
         targetTranslation = "Minggu depan sekolah mengadakan seminar inovasi pendidikan.",
         targetHanzi = "下周 学校 举办 一场 教育 创新 研讨会",
         targetPinyin = "Xiàzhōu xuéxiào jǔbàn yìchǎng jiàoyù chuàngxīn yántǎohuì",
-        wordChips = listOf("下周:Xiàzhōu", "学校:xuéxiào", "举办:jǔbàn", "一场:yìchǎng", "教育:jiàoyù", "创新:chuàngxīn", "研讨会:yántǎohuì"),
+        wordChips = listOf("学校:xuéxiào", "教育:jiàoyù", "研讨会:yántǎohuì", "一场:yìchǎng", "下周:Xiàzhōu", "创新:chuàngxīn", "举办:jǔbàn"),
         correctAnswer = "下周,学校,举办,一场,教育,创新,研讨会",
         audioToSpeak = "下周学校举办一场教育创新研讨会。"
     )
@@ -255,7 +255,7 @@ val bab256Stage3Part2Exercises = listOf(
         targetPinyin = "Měishùguǎn zhèngzài zhǎnchū guóhuà dàshī de jīngdiǎn zuòpǐn",
         targetTranslation = "Galeri seni sedang memamerkan karya klasik maestro lukisan Tiongkok.",
         sentenceWithBlank = "Galeri seni sedang memamerkan karya klasik maestro lukisan Tiongkok. (arti 研讨 = ________)",
-        options = listOf("berdiskusi ilmiah", "gelar akademik", "dosen pembimbing", "melanjutkan studi"),
+        options = listOf("melanjutkan studi", "berdiskusi ilmiah", "dosen pembimbing", "gelar akademik"),
         correctAnswer = "berdiskusi ilmiah",
         audioToSpeak = "美术馆正在展出国画大师的经典作品。"
     ),
@@ -266,7 +266,7 @@ val bab256Stage3Part2Exercises = listOf(
         targetTranslation = "Galeri seni sedang memamerkan karya klasik maestro lukisan Tiongkok.",
         targetHanzi = "美术馆 正在 展出 国画 大师 的 经典 作品",
         targetPinyin = "Měishùguǎn zhèngzài zhǎnchū guóhuà dàshī de jīngdiǎn zuòpǐn",
-        wordChips = listOf("美术馆:Měishùguǎn", "正在:zhèngzài", "展出:zhǎnchū", "国画:guóhuà", "大师:dàshī", "的:de", "经典:jīngdiǎn", "作品:zuòpǐn"),
+        wordChips = listOf("的:de", "美术馆:Měishùguǎn", "正在:zhèngzài", "经典:jīngdiǎn", "国画:guóhuà", "大师:dàshī", "作品:zuòpǐn", "展出:zhǎnchū"),
         correctAnswer = "美术馆,正在,展出,国画,大师,的,经典,作品",
         illustrationRes = 0,
         audioToSpeak = "美术馆正在展出国画大师的经典作品。"
@@ -278,7 +278,7 @@ val bab256Stage3Part2Exercises = listOf(
         targetTranslation = "Guru tinggal seusai kelas khusus membimbing tata bahasa siswa.",
         targetHanzi = "老师 课后 留下 专门 给 同学 辅导 语法",
         targetPinyin = "Lǎoshī kèhòu liúxià zhuānmén gěi tóngxué fǔdǎo yǔfǎ",
-        wordChips = listOf("老师:Lǎoshī", "课后:kèhòu", "留下:liúxià", "专门:zhuānmén", "给:gěi", "同学:tóngxué", "辅导:fǔdǎo", "语法:yǔfǎ"),
+        wordChips = listOf("语法:yǔfǎ", "课后:kèhòu", "老师:Lǎoshī", "专门:zhuānmén", "给:gěi", "同学:tóngxué", "留下:liúxià", "辅导:fǔdǎo"),
         correctAnswer = "老师,课后,留下,专门,给,同学,辅导,语法",
         audioToSpeak = "老师课后留下专门给同学辅导语法。"
     )

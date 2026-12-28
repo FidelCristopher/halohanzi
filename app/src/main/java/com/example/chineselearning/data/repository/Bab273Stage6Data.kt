@@ -117,7 +117,7 @@ val bab273Stage6Part1Exercises = listOf(
         targetPinyin = "Kètīng chájī shàng bǎi zhe yìpén xīnxiānde xiàngrìkuí",
         targetTranslation = "Di atas meja tamu diletakkan sepot bunga matahari segar.",
         sentenceWithBlank = "Di atas meja tamu diletakkan sepot bunga matahari segar. (arti 摆 = ________)",
-        options = listOf("menata", "idiom", "lancar jaya tanpa hambatan", "serba bisa"),
+        options = listOf("lancar jaya tanpa hambatan", "menata", "serba bisa", "idiom"),
         correctAnswer = "menata",
         audioToSpeak = "客厅茶几上摆着一盆新鲜的向日葵。"
     ),
@@ -128,7 +128,7 @@ val bab273Stage6Part1Exercises = listOf(
         targetTranslation = "Di atas meja tamu diletakkan sepot bunga matahari segar.",
         targetHanzi = "客厅 茶几 上 摆 着 一盆 新鲜的 向日葵",
         targetPinyin = "Kètīng chájī shàng bǎi zhe yìpén xīnxiānde xiàngrìkuí",
-        wordChips = listOf("客厅:Kètīng", "茶几:chájī", "上:shàng", "摆:bǎi", "着:zhe", "一盆:yìpén", "新鲜的:xīnxiānde", "向日葵:xiàngrìkuí"),
+        wordChips = listOf("着:zhe", "上:shàng", "新鲜的:xīnxiānde", "一盆:yìpén", "客厅:Kètīng", "摆:bǎi", "茶几:chájī", "向日葵:xiàngrìkuí"),
         correctAnswer = "客厅,茶几,上,摆,着,一盆,新鲜的,向日葵",
         illustrationRes = 0,
         audioToSpeak = "客厅茶几上摆着一盆新鲜的向日葵。"
@@ -140,7 +140,7 @@ val bab273Stage6Part1Exercises = listOf(
         targetTranslation = "Pagi hari saya terbiasa menyeduh secangkir kopi hitam biar segar.",
         targetHanzi = "早上 我 习惯 冲 一杯 黑咖啡 提提神",
         targetPinyin = "Zǎoshang wǒ xíguàn chōng yìbēi hēikāfēi títíshén",
-        wordChips = listOf("早上:Zǎoshang", "我:wǒ", "习惯:xíguàn", "冲:chōng", "一杯:yìbēi", "黑咖啡:hēikāfēi", "提提神:títíshén"),
+        wordChips = listOf("早上:Zǎoshang", "我:wǒ", "黑咖啡:hēikāfēi", "提提神:títíshén", "一杯:yìbēi", "习惯:xíguàn", "冲:chōng"),
         correctAnswer = "早上,我,习惯,冲,一杯,黑咖啡,提提神",
         audioToSpeak = "早上我习惯冲一杯黑咖啡提提神。"
     )
@@ -255,7 +255,7 @@ val bab273Stage6Part2Exercises = listOf(
         targetPinyin = "Jiéyuē yòngshuǐ kěyǐ yǒuxiào huǎnjiě shuǐzīyuán duǎnquē wèntí",
         targetTranslation = "Menghemat air efektif membantu mengatasi kekurangan sumber air.",
         sentenceWithBlank = "Menghemat air efektif membantu mengatasi kekurangan sumber air. (arti 冲 = ________)",
-        options = listOf("menyeduh", "idiom", "lancar jaya tanpa hambatan", "serba bisa"),
+        options = listOf("menyeduh", "serba bisa", "lancar jaya tanpa hambatan", "idiom"),
         correctAnswer = "menyeduh",
         audioToSpeak = "节约用水可以有效缓解水资源短缺问题。"
     ),
@@ -266,7 +266,7 @@ val bab273Stage6Part2Exercises = listOf(
         targetTranslation = "Menghemat air efektif membantu mengatasi kekurangan sumber air.",
         targetHanzi = "节约 用水 可以 有效 缓解 水资源 短缺 问题",
         targetPinyin = "Jiéyuē yòngshuǐ kěyǐ yǒuxiào huǎnjiě shuǐzīyuán duǎnquē wèntí",
-        wordChips = listOf("节约:Jiéyuē", "用水:yòngshuǐ", "可以:kěyǐ", "有效:yǒuxiào", "缓解:huǎnjiě", "水资源:shuǐzīyuán", "短缺:duǎnquē", "问题:wèntí"),
+        wordChips = listOf("有效:yǒuxiào", "用水:yòngshuǐ", "可以:kěyǐ", "缓解:huǎnjiě", "节约:Jiéyuē", "问题:wèntí", "水资源:shuǐzīyuán", "短缺:duǎnquē"),
         correctAnswer = "节约,用水,可以,有效,缓解,水资源,短缺,问题",
         illustrationRes = 0,
         audioToSpeak = "节约用水可以有效缓解水资源短缺问题。"
@@ -278,7 +278,7 @@ val bab273Stage6Part2Exercises = listOf(
         targetTranslation = "Sebentar lagi makan, tolong bantu tata mangkuk dan sumpit.",
         targetHanzi = "快 开饭 了请 帮我 把 碗筷 摆 好",
         targetPinyin = "Kuài kāifàn leqǐng bāngwǒ bǎ wǎnkuài bǎi hǎo",
-        wordChips = listOf("快:Kuài", "开饭:kāifàn", "了请:leqǐng", "帮我:bāngwǒ", "把:bǎ", "碗筷:wǎnkuài", "摆:bǎi", "好:hǎo"),
+        wordChips = listOf("摆:bǎi", "好:hǎo", "了请:leqǐng", "开饭:kāifàn", "把:bǎ", "碗筷:wǎnkuài", "帮我:bāngwǒ", "快:Kuài"),
         correctAnswer = "快,开饭,了请,帮我,把,碗筷,摆,好",
         audioToSpeak = "快开饭了请帮我把碗筷摆好。"
     )

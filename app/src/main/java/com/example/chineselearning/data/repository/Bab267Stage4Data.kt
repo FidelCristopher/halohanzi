@@ -117,7 +117,7 @@ val bab267Stage4Part1Exercises = listOf(
         targetPinyin = "Tā zhīsuǒyǐ jìnbù kuàishì yīnwèi měitiān jiānchí liànxí",
         targetTranslation = "Alasan mengapa dia maju cepat adalah karena tekun berlatih tiap hari.",
         sentenceWithBlank = "Alasan mengapa dia maju cepat adalah karena tekun berlatih tiap hari. (arti 之所以 = ________)",
-        options = listOf("alasan mengapa", "meskipun", "kalaupun", "walaupun"),
+        options = listOf("kalaupun", "walaupun", "meskipun", "alasan mengapa"),
         correctAnswer = "alasan mengapa",
         audioToSpeak = "他之所以进步快是因为每天坚持练习。"
     ),
@@ -128,7 +128,7 @@ val bab267Stage4Part1Exercises = listOf(
         targetTranslation = "Alasan mengapa dia maju cepat adalah karena tekun berlatih tiap hari.",
         targetHanzi = "他 之所以 进步 快是 因为 每天 坚持 练习",
         targetPinyin = "Tā zhīsuǒyǐ jìnbù kuàishì yīnwèi měitiān jiānchí liànxí",
-        wordChips = listOf("他:Tā", "之所以:zhīsuǒyǐ", "进步:jìnbù", "快是:kuàishì", "因为:yīnwèi", "每天:měitiān", "坚持:jiānchí", "练习:liànxí"),
+        wordChips = listOf("坚持:jiānchí", "因为:yīnwèi", "快是:kuàishì", "他:Tā", "之所以:zhīsuǒyǐ", "练习:liànxí", "每天:měitiān", "进步:jìnbù"),
         correctAnswer = "他,之所以,进步,快是,因为,每天,坚持,练习",
         illustrationRes = 0,
         audioToSpeak = "他之所以进步快是因为每天坚持练习。"
@@ -140,7 +140,7 @@ val bab267Stage4Part1Exercises = listOf(
         targetTranslation = "Demi pertunjukan ini, tim karenanya berlatih selama dua bulan.",
         targetHanzi = "为了 这次 演出 团队 为此 排练 了两 个月",
         targetPinyin = "Wèile zhècì yǎnchū tuánduì wèicǐ páiliàn leliǎng gèyuè",
-        wordChips = listOf("为了:Wèile", "这次:zhècì", "演出:yǎnchū", "团队:tuánduì", "为此:wèicǐ", "排练:páiliàn", "了两:leliǎng", "个月:gèyuè"),
+        wordChips = listOf("个月:gèyuè", "了两:leliǎng", "演出:yǎnchū", "为此:wèicǐ", "这次:zhècì", "排练:páiliàn", "为了:Wèile", "团队:tuánduì"),
         correctAnswer = "为了,这次,演出,团队,为此,排练,了两,个月",
         audioToSpeak = "为了这次演出团队为此排练了两个月。"
     )
@@ -255,7 +255,7 @@ val bab267Stage4Part2Exercises = listOf(
         targetPinyin = "Xiān tīngdǒng jīběn duìhuà jìn'ér tíshēng kǒuyǔ biǎodá",
         targetTranslation = "Pahami percakapan dasar dulu, lalu tingkatkan kemampuan berbicara.",
         sentenceWithBlank = "Pahami percakapan dasar dulu, lalu tingkatkan kemampuan berbicara. (arti 为此 = ________)",
-        options = listOf("untuk itu", "meskipun", "kalaupun", "walaupun"),
+        options = listOf("meskipun", "walaupun", "kalaupun", "untuk itu"),
         correctAnswer = "untuk itu",
         audioToSpeak = "先听懂基本对话进而提升口语表达。"
     ),
@@ -266,7 +266,7 @@ val bab267Stage4Part2Exercises = listOf(
         targetTranslation = "Pahami percakapan dasar dulu, lalu tingkatkan kemampuan berbicara.",
         targetHanzi = "先 听懂 基本 对话 进而 提升 口语 表达",
         targetPinyin = "Xiān tīngdǒng jīběn duìhuà jìn'ér tíshēng kǒuyǔ biǎodá",
-        wordChips = listOf("先:Xiān", "听懂:tīngdǒng", "基本:jīběn", "对话:duìhuà", "进而:jìn'ér", "提升:tíshēng", "口语:kǒuyǔ", "表达:biǎodá"),
+        wordChips = listOf("对话:duìhuà", "先:Xiān", "基本:jīběn", "听懂:tīngdǒng", "提升:tíshēng", "表达:biǎodá", "进而:jìn'ér", "口语:kǒuyǔ"),
         correctAnswer = "先,听懂,基本,对话,进而,提升,口语,表达",
         illustrationRes = 0,
         audioToSpeak = "先听懂基本对话进而提升口语表达。"
@@ -278,7 +278,7 @@ val bab267Stage4Part2Exercises = listOf(
         targetTranslation = "Buku ini laris karena isinya sangat praktis.",
         targetHanzi = "这本书 之所以 畅销 是 因为 内容 很 实用",
         targetPinyin = "Zhèběnshū zhīsuǒyǐ chàngxiāo shì yīnwèi nèiróng hěn shíyòng",
-        wordChips = listOf("这本书:Zhèběnshū", "之所以:zhīsuǒyǐ", "畅销:chàngxiāo", "是:shì", "因为:yīnwèi", "内容:nèiróng", "很:hěn", "实用:shíyòng"),
+        wordChips = listOf("这本书:Zhèběnshū", "实用:shíyòng", "畅销:chàngxiāo", "内容:nèiróng", "是:shì", "很:hěn", "因为:yīnwèi", "之所以:zhīsuǒyǐ"),
         correctAnswer = "这本书,之所以,畅销,是,因为,内容,很,实用",
         audioToSpeak = "这本书之所以畅销是因为内容很实用。"
     )

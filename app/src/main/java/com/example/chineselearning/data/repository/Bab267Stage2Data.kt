@@ -117,7 +117,7 @@ val bab267Stage2Part1Exercises = listOf(
         targetPinyin = "Chúfēi tíqián yùyuē fǒuzé zhōumò hěnnán páidào wèizi",
         targetTranslation = "Kecuali pesan tempat lebih awal, akhir pekan sulit dapat meja.",
         sentenceWithBlank = "Kecuali pesan tempat lebih awal, akhir pekan sulit dapat meja. (arti 除非 = ________)",
-        options = listOf("kecuali jika", "meskipun", "kalaupun", "walaupun"),
+        options = listOf("meskipun", "kalaupun", "kecuali jika", "walaupun"),
         correctAnswer = "kecuali jika",
         audioToSpeak = "除非提前预约否则周末很难排到位子。"
     ),
@@ -128,7 +128,7 @@ val bab267Stage2Part1Exercises = listOf(
         targetTranslation = "Kecuali pesan tempat lebih awal, akhir pekan sulit dapat meja.",
         targetHanzi = "除非 提前 预约 否则 周末 很难 排到 位子",
         targetPinyin = "Chúfēi tíqián yùyuē fǒuzé zhōumò hěnnán páidào wèizi",
-        wordChips = listOf("除非:Chúfēi", "提前:tíqián", "预约:yùyuē", "否则:fǒuzé", "周末:zhōumò", "很难:hěnnán", "排到:páidào", "位子:wèizi"),
+        wordChips = listOf("预约:yùyuē", "提前:tíqián", "位子:wèizi", "周末:zhōumò", "除非:Chúfēi", "很难:hěnnán", "排到:páidào", "否则:fǒuzé"),
         correctAnswer = "除非,提前,预约,否则,周末,很难,排到,位子",
         illustrationRes = 0,
         audioToSpeak = "除非提前预约否则周末很难排到位子。"
@@ -140,7 +140,7 @@ val bab267Stage2Part1Exercises = listOf(
         targetTranslation = "Aturan ini berlaku bagi semua anggota tanpa terkecuali.",
         targetHanzi = "这项 规定 适用于 所有 成员 无 一 例外",
         targetPinyin = "Zhèxiàng guīdìng shìyòngyú suǒyǒu chéngyuán wú yī lìwài",
-        wordChips = listOf("这项:Zhèxiàng", "规定:guīdìng", "适用于:shìyòngyú", "所有:suǒyǒu", "成员:chéngyuán", "无:wú", "一:yī", "例外:lìwài"),
+        wordChips = listOf("这项:Zhèxiàng", "一:yī", "适用于:shìyòngyú", "成员:chéngyuán", "例外:lìwài", "所有:suǒyǒu", "规定:guīdìng", "无:wú"),
         correctAnswer = "这项,规定,适用于,所有,成员,无,一,例外",
         audioToSpeak = "这项规定适用于所有成员无一例外。"
     )
@@ -255,7 +255,7 @@ val bab267Stage2Part2Exercises = listOf(
         targetPinyin = "Chú xīngqīyī bìguǎn wài bówùguǎn měitiān dōu kāifàng",
         targetTranslation = "Selain hari Senin tutup, museum buka setiap hari.",
         sentenceWithBlank = "Selain hari Senin tutup, museum buka setiap hari. (arti 除 = ________)",
-        options = listOf("kecuali", "meskipun", "kalaupun", "walaupun"),
+        options = listOf("meskipun", "kalaupun", "kecuali", "walaupun"),
         correctAnswer = "kecuali",
         audioToSpeak = "除星期一闭馆外博物馆每天都开放。"
     ),
@@ -266,7 +266,7 @@ val bab267Stage2Part2Exercises = listOf(
         targetTranslation = "Selain hari Senin tutup, museum buka setiap hari.",
         targetHanzi = "除 星期一 闭馆 外 博物馆 每天 都 开放",
         targetPinyin = "Chú xīngqīyī bìguǎn wài bówùguǎn měitiān dōu kāifàng",
-        wordChips = listOf("除:Chú", "星期一:xīngqīyī", "闭馆:bìguǎn", "外:wài", "博物馆:bówùguǎn", "每天:měitiān", "都:dōu", "开放:kāifàng"),
+        wordChips = listOf("每天:měitiān", "除:Chú", "外:wài", "开放:kāifàng", "闭馆:bìguǎn", "星期一:xīngqīyī", "都:dōu", "博物馆:bówùguǎn"),
         correctAnswer = "除,星期一,闭馆,外,博物馆,每天,都,开放",
         illustrationRes = 0,
         audioToSpeak = "除星期一闭馆外博物馆每天都开放。"
@@ -278,7 +278,7 @@ val bab267Stage2Part2Exercises = listOf(
         targetTranslation = "Dia biasanya jarang terlambat, hari ini hanya pengecualian.",
         targetHanzi = "他 平时 很少 迟到 今天 只是 个 例外",
         targetPinyin = "Tā píngshí hěnshǎo chídào jīntiān zhǐshì gè lìwài",
-        wordChips = listOf("他:Tā", "平时:píngshí", "很少:hěnshǎo", "迟到:chídào", "今天:jīntiān", "只是:zhǐshì", "个:gè", "例外:lìwài"),
+        wordChips = listOf("迟到:chídào", "今天:jīntiān", "个:gè", "例外:lìwài", "平时:píngshí", "很少:hěnshǎo", "只是:zhǐshì", "他:Tā"),
         correctAnswer = "他,平时,很少,迟到,今天,只是,个,例外",
         audioToSpeak = "他平时很少迟到今天只是个例外。"
     )

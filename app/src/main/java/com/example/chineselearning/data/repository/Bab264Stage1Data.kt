@@ -117,7 +117,7 @@ val bab264Stage1Part1Exercises = listOf(
         targetPinyin = "Yuèdú hǎoshū nénggòu zīyǎng xīnlíng dàilái nèixīn píngjìng",
         targetTranslation = "Membaca buku bermutu dapat menyegarkan jiwa dan memberi ketenangan.",
         sentenceWithBlank = "Membaca buku bermutu dapat menyegarkan jiwa dan memberi ketenangan. (arti 心灵 = ________)",
-        options = listOf("jiwa", "keyakinan teguh", "ajaib", "cerita dongeng"),
+        options = listOf("ajaib", "jiwa", "cerita dongeng", "keyakinan teguh"),
         correctAnswer = "jiwa",
         audioToSpeak = "阅读好书能够滋养心灵带来内心平静。"
     ),
@@ -128,7 +128,7 @@ val bab264Stage1Part1Exercises = listOf(
         targetTranslation = "Membaca buku bermutu dapat menyegarkan jiwa dan memberi ketenangan.",
         targetHanzi = "阅读 好书 能够 滋养 心灵 带来 内心 平静",
         targetPinyin = "Yuèdú hǎoshū nénggòu zīyǎng xīnlíng dàilái nèixīn píngjìng",
-        wordChips = listOf("阅读:Yuèdú", "好书:hǎoshū", "能够:nénggòu", "滋养:zīyǎng", "心灵:xīnlíng", "带来:dàilái", "内心:nèixīn", "平静:píngjìng"),
+        wordChips = listOf("带来:dàilái", "阅读:Yuèdú", "好书:hǎoshū", "能够:nénggòu", "滋养:zīyǎng", "平静:píngjìng", "内心:nèixīn", "心灵:xīnlíng"),
         correctAnswer = "阅读,好书,能够,滋养,心灵,带来,内心,平静",
         illustrationRes = 0,
         audioToSpeak = "阅读好书能够滋养心灵带来内心平静。"
@@ -140,7 +140,7 @@ val bab264Stage1Part1Exercises = listOf(
         targetTranslation = "Keyakinan teguhlah yang menopangnya melewati masa-masa sulit.",
         targetHanzi = "正是 坚定的 信念 支撑 他 走过 艰难 岁月",
         targetPinyin = "Zhèngshì jiāndìngde xìnniàn zhīchēng tā zǒuguò jiānnán suìyuè",
-        wordChips = listOf("正是:Zhèngshì", "坚定的:jiāndìngde", "信念:xìnniàn", "支撑:zhīchēng", "他:tā", "走过:zǒuguò", "艰难:jiānnán", "岁月:suìyuè"),
+        wordChips = listOf("他:tā", "岁月:suìyuè", "艰难:jiānnán", "正是:Zhèngshì", "坚定的:jiāndìngde", "走过:zǒuguò", "信念:xìnniàn", "支撑:zhīchēng"),
         correctAnswer = "正是,坚定的,信念,支撑,他,走过,艰难,岁月",
         audioToSpeak = "正是坚定的信念支撑他走过艰难岁月。"
     )
@@ -255,7 +255,7 @@ val bab264Stage1Part2Exercises = listOf(
         targetPinyin = "Dàzìránde biànhuà zhēnshì jì měilì yòu shénqí",
         targetTranslation = "Keajaiban alam sungguh indah sekaligus menakjubkan.",
         sentenceWithBlank = "Keajaiban alam sungguh indah sekaligus menakjubkan. (arti 信念 = ________)",
-        options = listOf("keyakinan teguh", "jiwa", "ajaib", "cerita dongeng"),
+        options = listOf("ajaib", "cerita dongeng", "jiwa", "keyakinan teguh"),
         correctAnswer = "keyakinan teguh",
         audioToSpeak = "大自然的变化真是既美丽又神奇。"
     ),
@@ -266,7 +266,7 @@ val bab264Stage1Part2Exercises = listOf(
         targetTranslation = "Keajaiban alam sungguh indah sekaligus menakjubkan.",
         targetHanzi = "大自然的 变化 真是 既 美丽 又 神奇",
         targetPinyin = "Dàzìránde biànhuà zhēnshì jì měilì yòu shénqí",
-        wordChips = listOf("大自然的:Dàzìránde", "变化:biànhuà", "真是:zhēnshì", "既:jì", "美丽:měilì", "又:yòu", "神奇:shénqí"),
+        wordChips = listOf("又:yòu", "既:jì", "美丽:měilì", "真是:zhēnshì", "大自然的:Dàzìránde", "神奇:shénqí", "变化:biànhuà"),
         correctAnswer = "大自然的,变化,真是,既,美丽,又,神奇",
         illustrationRes = 0,
         audioToSpeak = "大自然的变化真是既美丽又神奇。"
@@ -278,7 +278,7 @@ val bab264Stage1Part2Exercises = listOf(
         targetTranslation = "Asal ada keyakinan di hati, kesulitan sebesar apa pun bisa diatasi.",
         targetHanzi = "只要 心里 有 信念 再大的 困难 也能 克服",
         targetPinyin = "Zhǐyào xīnlǐ yǒu xìnniàn zàidàde kùnnan yěnéng kèfú",
-        wordChips = listOf("只要:Zhǐyào", "心里:xīnlǐ", "有:yǒu", "信念:xìnniàn", "再大的:zàidàde", "困难:kùnnan", "也能:yěnéng", "克服:kèfú"),
+        wordChips = listOf("克服:kèfú", "信念:xìnniàn", "心里:xīnlǐ", "有:yǒu", "只要:Zhǐyào", "也能:yěnéng", "再大的:zàidàde", "困难:kùnnan"),
         correctAnswer = "只要,心里,有,信念,再大的,困难,也能,克服",
         audioToSpeak = "只要心里有信念再大的困难也能克服。"
     )

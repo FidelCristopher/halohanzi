@@ -117,7 +117,7 @@ val bab237Stage3Part1Exercises = listOf(
         targetPinyin = "Tā zài jiàoyù hángyè cóngyè yǐjīng shínián le",
         targetTranslation = "Dia sudah berkarier di bidang pendidikan selama sepuluh tahun.",
         sentenceWithBlank = "Dia sudah berkarier di bidang pendidikan selama sepuluh tahun. (arti 从业 = ________)",
-        options = listOf("bekerja di bidang profesi", "grup perusahaan", "menggabungkan", "mengelola"),
+        options = listOf("grup perusahaan", "bekerja di bidang profesi", "menggabungkan", "mengelola"),
         correctAnswer = "bekerja di bidang profesi",
         audioToSpeak = "她在教育行业从业已经十年了。"
     ),
@@ -128,7 +128,7 @@ val bab237Stage3Part1Exercises = listOf(
         targetTranslation = "Dia sudah berkarier di bidang pendidikan selama sepuluh tahun.",
         targetHanzi = "她 在 教育 行业 从业 已经 十年 了",
         targetPinyin = "Tā zài jiàoyù hángyè cóngyè yǐjīng shínián le",
-        wordChips = listOf("她:Tā", "在:zài", "教育:jiàoyù", "行业:hángyè", "从业:cóngyè", "已经:yǐjīng", "十年:shínián", "了:le"),
+        wordChips = listOf("已经:yǐjīng", "了:le", "十年:shínián", "从业:cóngyè", "行业:hángyè", "教育:jiàoyù", "她:Tā", "在:zài"),
         correctAnswer = "她,在,教育,行业,从业,已经,十年,了",
         illustrationRes = 0,
         audioToSpeak = "她在教育行业从业已经十年了。"
@@ -140,7 +140,7 @@ val bab237Stage3Part1Exercises = listOf(
         targetTranslation = "Perjalanan dinas kali ini memberinya peluang baru.",
         targetHanzi = "这次 出差 给 他 带来 了 新 机遇",
         targetPinyin = "Zhècì chūchāi gěi tā dàilái le xīn jīyù",
-        wordChips = listOf("这次:Zhècì", "出差:chūchāi", "给:gěi", "他:tā", "带来:dàilái", "了:le", "新:xīn", "机遇:jīyù"),
+        wordChips = listOf("机遇:jīyù", "他:tā", "了:le", "出差:chūchāi", "这次:Zhècì", "新:xīn", "给:gěi", "带来:dàilái"),
         correctAnswer = "这次,出差,给,他,带来,了,新,机遇",
         audioToSpeak = "这次出差给他带来了新机遇。"
     )
@@ -255,7 +255,7 @@ val bab237Stage3Part2Exercises = listOf(
         targetPinyin = "Xiànzài shì tuīchū xīn chǎnpǐn de zuìjiā shíjī",
         targetTranslation = "Sekarang adalah momen terbaik untuk meluncurkan produk baru.",
         sentenceWithBlank = "Sekarang adalah momen terbaik untuk meluncurkan produk baru. (arti 机遇 = ________)",
-        options = listOf("peluang emas", "grup perusahaan", "menggabungkan", "mengelola"),
+        options = listOf("peluang emas", "mengelola", "grup perusahaan", "menggabungkan"),
         correctAnswer = "peluang emas",
         audioToSpeak = "现在是推出新产品的最佳时机。"
     ),
@@ -266,7 +266,7 @@ val bab237Stage3Part2Exercises = listOf(
         targetTranslation = "Sekarang adalah momen terbaik untuk meluncurkan produk baru.",
         targetHanzi = "现在 是 推出 新 产品 的 最佳 时机",
         targetPinyin = "Xiànzài shì tuīchū xīn chǎnpǐn de zuìjiā shíjī",
-        wordChips = listOf("现在:Xiànzài", "是:shì", "推出:tuīchū", "新:xīn", "产品:chǎnpǐn", "的:de", "最佳:zuìjiā", "时机:shíjī"),
+        wordChips = listOf("产品:chǎnpǐn", "的:de", "新:xīn", "推出:tuīchū", "是:shì", "最佳:zuìjiā", "时机:shíjī", "现在:Xiànzài"),
         correctAnswer = "现在,是,推出,新,产品,的,最佳,时机",
         illustrationRes = 0,
         audioToSpeak = "现在是推出新产品的最佳时机。"
@@ -278,7 +278,7 @@ val bab237Stage3Part2Exercises = listOf(
         targetTranslation = "Kesempatan selalu berpihak pada orang yang menangkap peluang.",
         targetHanzi = "机会 总是 留给 抓住 机遇 的 人",
         targetPinyin = "Jīhuì zǒngshì liúgěi zhuāzhù jīyù de rén",
-        wordChips = listOf("机会:Jīhuì", "总是:zǒngshì", "留给:liúgěi", "抓住:zhuāzhù", "机遇:jīyù", "的:de", "人:rén"),
+        wordChips = listOf("总是:zǒngshì", "留给:liúgěi", "的:de", "人:rén", "机会:Jīhuì", "机遇:jīyù", "抓住:zhuāzhù"),
         correctAnswer = "机会,总是,留给,抓住,机遇,的,人",
         audioToSpeak = "机会总是留给抓住机遇的人。"
     )

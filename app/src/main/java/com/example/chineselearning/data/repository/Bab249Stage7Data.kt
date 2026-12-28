@@ -117,7 +117,7 @@ val bab249Stage7Part1Exercises = listOf(
         targetPinyin = "Kètīng tiānhuābǎn shàng diào zhe yìzhǎn piàoliangde shuǐjīngdēng",
         targetTranslation = "Di langit-langit ruang tamu tergantung sebuah lampu kristal yang indah.",
         sentenceWithBlank = "Di langit-langit ruang tamu tergantung sebuah lampu kristal yang indah. (arti 吊 = ________)",
-        options = listOf("menggantung", "diplomasi", "dalam dan luar negeri", "interaksi sosial"),
+        options = listOf("diplomasi", "menggantung", "interaksi sosial", "dalam dan luar negeri"),
         correctAnswer = "menggantung",
         audioToSpeak = "客厅天花板上吊着一盏漂亮的水晶灯。"
     ),
@@ -128,7 +128,7 @@ val bab249Stage7Part1Exercises = listOf(
         targetTranslation = "Di langit-langit ruang tamu tergantung sebuah lampu kristal yang indah.",
         targetHanzi = "客厅 天花板 上 吊 着 一盏 漂亮的 水晶灯",
         targetPinyin = "Kètīng tiānhuābǎn shàng diào zhe yìzhǎn piàoliangde shuǐjīngdēng",
-        wordChips = listOf("客厅:Kètīng", "天花板:tiānhuābǎn", "上:shàng", "吊:diào", "着:zhe", "一盏:yìzhǎn", "漂亮的:piàoliangde", "水晶灯:shuǐjīngdēng"),
+        wordChips = listOf("漂亮的:piàoliangde", "天花板:tiānhuābǎn", "客厅:Kètīng", "吊:diào", "水晶灯:shuǐjīngdēng", "上:shàng", "一盏:yìzhǎn", "着:zhe"),
         correctAnswer = "客厅,天花板,上,吊,着,一盏,漂亮的,水晶灯",
         illustrationRes = 0,
         audioToSpeak = "客厅天花板上吊着一盏漂亮的水晶灯。"
@@ -140,7 +140,7 @@ val bab249Stage7Part1Exercises = listOf(
         targetTranslation = "Koper sudah terisi penuh sesak, tidak muat lagi.",
         targetHanzi = "行李箱 已经 塞 满了 再也 装不 下 了",
         targetPinyin = "Xínglixiāng yǐjīng sāi mǎnle zàiyě zhuāngbú xià le",
-        wordChips = listOf("行李箱:Xínglixiāng", "已经:yǐjīng", "塞:sāi", "满了:mǎnle", "再也:zàiyě", "装不:zhuāngbú", "下:xià", "了:le"),
+        wordChips = listOf("再也:zàiyě", "已经:yǐjīng", "装不:zhuāngbú", "了:le", "行李箱:Xínglixiāng", "满了:mǎnle", "塞:sāi", "下:xià"),
         correctAnswer = "行李箱,已经,塞,满了,再也,装不,下,了",
         audioToSpeak = "行李箱已经塞满了再也装不下了。"
     )
@@ -255,7 +255,7 @@ val bab249Stage7Part2Exercises = listOf(
         targetPinyin = "Chūmén shí nǎinai wǎngwǒ bāolǐ sāile hǎoduō língshí",
         targetTranslation = "Saat hendak pergi, Nenek memasukkan banyak camilan ke tas saya.",
         sentenceWithBlank = "Saat hendak pergi, Nenek memasukkan banyak camilan ke tas saya. (arti 吊 = ________)",
-        options = listOf("menggantung", "diplomasi", "dalam dan luar negeri", "interaksi sosial"),
+        options = listOf("dalam dan luar negeri", "diplomasi", "menggantung", "interaksi sosial"),
         correctAnswer = "menggantung",
         audioToSpeak = "出门时奶奶往我包里塞了好多零食。"
     ),
@@ -266,7 +266,7 @@ val bab249Stage7Part2Exercises = listOf(
         targetTranslation = "Saat hendak pergi, Nenek memasukkan banyak camilan ke tas saya.",
         targetHanzi = "出门 时 奶奶 往我 包里 塞了 好多 零食",
         targetPinyin = "Chūmén shí nǎinai wǎngwǒ bāolǐ sāile hǎoduō língshí",
-        wordChips = listOf("出门:Chūmén", "时:shí", "奶奶:nǎinai", "往我:wǎngwǒ", "包里:bāolǐ", "塞了:sāile", "好多:hǎoduō", "零食:língshí"),
+        wordChips = listOf("塞了:sāile", "往我:wǎngwǒ", "出门:Chūmén", "包里:bāolǐ", "好多:hǎoduō", "奶奶:nǎinai", "时:shí", "零食:língshí"),
         correctAnswer = "出门,时,奶奶,往我,包里,塞了,好多,零食",
         illustrationRes = 0,
         audioToSpeak = "出门时奶奶往我包里塞了好多零食。"
@@ -278,7 +278,7 @@ val bab249Stage7Part2Exercises = listOf(
         targetTranslation = "Di balkon tergantung beberapa pot tanaman hijau segar.",
         targetHanzi = "阳台 上 吊 着 几盆 绿油油 的 吊兰",
         targetPinyin = "Yángtái shàng diào zhe jǐpén lǜyóuyóu de diàolán",
-        wordChips = listOf("阳台:Yángtái", "上:shàng", "吊:diào", "着:zhe", "几盆:jǐpén", "绿油油:lǜyóuyóu", "的:de", "吊兰:diàolán"),
+        wordChips = listOf("吊兰:diàolán", "绿油油:lǜyóuyóu", "阳台:Yángtái", "吊:diào", "的:de", "上:shàng", "几盆:jǐpén", "着:zhe"),
         correctAnswer = "阳台,上,吊,着,几盆,绿油油,的,吊兰",
         audioToSpeak = "阳台上吊着几盆绿油油的吊兰。"
     )

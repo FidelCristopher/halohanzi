@@ -117,7 +117,7 @@ val bab240Stage7Part1Exercises = listOf(
         targetPinyin = "Qīngchén wēnnuǎnde yángguāng shè jìn le wòshì",
         targetTranslation = "Sinar matahari pagi yang hangat memancar masuk ke kamar tidur.",
         sentenceWithBlank = "Sinar matahari pagi yang hangat memancar masuk ke kamar tidur. (arti 射 = ________)",
-        options = listOf("menembak", "laris manis", "mempromosikan", "produk olahan"),
+        options = listOf("menembak", "mempromosikan", "produk olahan", "laris manis"),
         correctAnswer = "menembak",
         audioToSpeak = "清晨温暖的阳光射进了卧室。"
     ),
@@ -128,7 +128,7 @@ val bab240Stage7Part1Exercises = listOf(
         targetTranslation = "Sinar matahari pagi yang hangat memancar masuk ke kamar tidur.",
         targetHanzi = "清晨 温暖的 阳光 射 进 了 卧室",
         targetPinyin = "Qīngchén wēnnuǎnde yángguāng shè jìn le wòshì",
-        wordChips = listOf("清晨:Qīngchén", "温暖的:wēnnuǎnde", "阳光:yángguāng", "射:shè", "进:jìn", "了:le", "卧室:wòshì"),
+        wordChips = listOf("射:shè", "了:le", "卧室:wòshì", "阳光:yángguāng", "温暖的:wēnnuǎnde", "清晨:Qīngchén", "进:jìn"),
         correctAnswer = "清晨,温暖的,阳光,射,进,了,卧室",
         illustrationRes = 0,
         audioToSpeak = "清晨温暖的阳光射进了卧室。"
@@ -140,7 +140,7 @@ val bab240Stage7Part1Exercises = listOf(
         targetTranslation = "Di stasiun yang ramai harus berhati-hati mewaspadai pencuri.",
         targetHanzi = "在 人多 的 车站 要 小心 防范 小偷儿",
         targetPinyin = "Zài rénduō de chēzhàn yào xiǎoxīn fángfàn xiǎotōur",
-        wordChips = listOf("在:Zài", "人多:rénduō", "的:de", "车站:chēzhàn", "要:yào", "小心:xiǎoxīn", "防范:fángfàn", "小偷儿:xiǎotōur"),
+        wordChips = listOf("的:de", "小心:xiǎoxīn", "人多:rénduō", "小偷儿:xiǎotōur", "在:Zài", "防范:fángfàn", "要:yào", "车站:chēzhàn"),
         correctAnswer = "在,人多,的,车站,要,小心,防范,小偷儿",
         audioToSpeak = "在人多的车站要小心防范小偷儿。"
     )
@@ -255,7 +255,7 @@ val bab240Stage7Part2Exercises = listOf(
         targetPinyin = "Qiánfēng zhuāzhù jīhuì yìjiǎo bǎ qiú shèjìn qiúmén",
         targetTranslation = "Penyerang memanfaatkan peluang dan menendang bola masuk ke gawang.",
         sentenceWithBlank = "Penyerang memanfaatkan peluang dan menendang bola masuk ke gawang. (arti 射 = ________)",
-        options = listOf("menembak", "laris manis", "mempromosikan", "produk olahan"),
+        options = listOf("produk olahan", "mempromosikan", "laris manis", "menembak"),
         correctAnswer = "menembak",
         audioToSpeak = "前锋抓住机会一脚把球射进球门。"
     ),
@@ -266,7 +266,7 @@ val bab240Stage7Part2Exercises = listOf(
         targetTranslation = "Penyerang memanfaatkan peluang dan menendang bola masuk ke gawang.",
         targetHanzi = "前锋 抓住 机会 一脚 把 球 射进 球门",
         targetPinyin = "Qiánfēng zhuāzhù jīhuì yìjiǎo bǎ qiú shèjìn qiúmén",
-        wordChips = listOf("前锋:Qiánfēng", "抓住:zhuāzhù", "机会:jīhuì", "一脚:yìjiǎo", "把:bǎ", "球:qiú", "射进:shèjìn", "球门:qiúmén"),
+        wordChips = listOf("一脚:yìjiǎo", "球门:qiúmén", "球:qiú", "前锋:Qiánfēng", "把:bǎ", "机会:jīhuì", "抓住:zhuāzhù", "射进:shèjìn"),
         correctAnswer = "前锋,抓住,机会,一脚,把,球,射进,球门",
         illustrationRes = 0,
         audioToSpeak = "前锋抓住机会一脚把球射进球门。"
@@ -278,7 +278,7 @@ val bab240Stage7Part2Exercises = listOf(
         targetTranslation = "Polisi dengan cepat menangkap pencuri sepeda itu.",
         targetHanzi = "警察 很快 抓住了 那个 偷 自行车 的 小偷儿",
         targetPinyin = "Jǐngchá hěnkuài zhuāzhùle nàgè tōu zìxíngchē de xiǎotōur",
-        wordChips = listOf("警察:Jǐngchá", "很快:hěnkuài", "抓住了:zhuāzhùle", "那个:nàgè", "偷:tōu", "自行车:zìxíngchē", "的:de", "小偷儿:xiǎotōur"),
+        wordChips = listOf("偷:tōu", "警察:Jǐngchá", "很快:hěnkuài", "的:de", "那个:nàgè", "自行车:zìxíngchē", "抓住了:zhuāzhùle", "小偷儿:xiǎotōur"),
         correctAnswer = "警察,很快,抓住了,那个,偷,自行车,的,小偷儿",
         audioToSpeak = "警察很快抓住了那个偷自行车的小偷儿。"
     )

@@ -117,7 +117,7 @@ val bab271Stage2Part1Exercises = listOf(
         targetPinyin = "Zuòjuédìng qián wǒmen yào xūxīn tīngqǔ dàjiā jiànyì",
         targetTranslation = "Sebelum memutuskan, kita harus rendah hati mendengar saran semua orang.",
         sentenceWithBlank = "Sebelum memutuskan, kita harus rendah hati mendengar saran semua orang. (arti 听取 = ________)",
-        options = listOf("mendengarkan masukan", "poin utama", "unsur penting", "menimbang"),
+        options = listOf("mendengarkan masukan", "menimbang", "unsur penting", "poin utama"),
         correctAnswer = "mendengarkan masukan",
         audioToSpeak = "做决定前我们要虚心听取大家建议。"
     ),
@@ -128,7 +128,7 @@ val bab271Stage2Part1Exercises = listOf(
         targetTranslation = "Sebelum memutuskan, kita harus rendah hati mendengar saran semua orang.",
         targetHanzi = "做决定 前 我们 要 虚心 听取 大家 建议",
         targetPinyin = "Zuòjuédìng qián wǒmen yào xūxīn tīngqǔ dàjiā jiànyì",
-        wordChips = listOf("做决定:Zuòjuédìng", "前:qián", "我们:wǒmen", "要:yào", "虚心:xūxīn", "听取:tīngqǔ", "大家:dàjiā", "建议:jiànyì"),
+        wordChips = listOf("前:qián", "要:yào", "建议:jiànyì", "大家:dàjiā", "虚心:xūxīn", "我们:wǒmen", "做决定:Zuòjuédìng", "听取:tīngqǔ"),
         correctAnswer = "做决定,前,我们,要,虚心,听取,大家,建议",
         illustrationRes = 0,
         audioToSpeak = "做决定前我们要虚心听取大家建议。"
@@ -140,7 +140,7 @@ val bab271Stage2Part1Exercises = listOf(
         targetTranslation = "Taman ini dibuka gratis tanpa memungut biaya tiket masuk.",
         targetHanzi = "这家 公园 免费 开放 不 收取 任何 门票费",
         targetPinyin = "Zhèjiā gōngyuán miǎnfèi kāifàng bù shōuqǔ rènhé ménpiàofèi",
-        wordChips = listOf("这家:Zhèjiā", "公园:gōngyuán", "免费:miǎnfèi", "开放:kāifàng", "不:bù", "收取:shōuqǔ", "任何:rènhé", "门票费:ménpiàofèi"),
+        wordChips = listOf("开放:kāifàng", "这家:Zhèjiā", "免费:miǎnfèi", "公园:gōngyuán", "任何:rènhé", "不:bù", "门票费:ménpiàofèi", "收取:shōuqǔ"),
         correctAnswer = "这家,公园,免费,开放,不,收取,任何,门票费",
         audioToSpeak = "这家公园免费开放不收取任何门票费。"
     )
@@ -255,7 +255,7 @@ val bab271Stage2Part2Exercises = listOf(
         targetPinyin = "Cóngshībài zhōng xīqǔ jīngyàn xiàcì yídìng zuòde gènghǎo",
         targetTranslation = "Serap pengalaman dari kegagalan agar lain kali lebih baik.",
         sentenceWithBlank = "Serap pengalaman dari kegagalan agar lain kali lebih baik. (arti 吸取 = ________)",
-        options = listOf("menyerap pelajaran", "poin utama", "unsur penting", "menimbang"),
+        options = listOf("menimbang", "unsur penting", "menyerap pelajaran", "poin utama"),
         correctAnswer = "menyerap pelajaran",
         audioToSpeak = "从失败中吸取经验下次一定做得更好。"
     ),
@@ -266,7 +266,7 @@ val bab271Stage2Part2Exercises = listOf(
         targetTranslation = "Serap pengalaman dari kegagalan agar lain kali lebih baik.",
         targetHanzi = "从失败 中 吸取 经验 下次 一定 做得 更好",
         targetPinyin = "Cóngshībài zhōng xīqǔ jīngyàn xiàcì yídìng zuòde gènghǎo",
-        wordChips = listOf("从失败:Cóngshībài", "中:zhōng", "吸取:xīqǔ", "经验:jīngyàn", "下次:xiàcì", "一定:yídìng", "做得:zuòde", "更好:gènghǎo"),
+        wordChips = listOf("下次:xiàcì", "经验:jīngyàn", "做得:zuòde", "更好:gènghǎo", "中:zhōng", "一定:yídìng", "吸取:xīqǔ", "从失败:Cóngshībài"),
         correctAnswer = "从失败,中,吸取,经验,下次,一定,做得,更好",
         illustrationRes = 0,
         audioToSpeak = "从失败中吸取经验下次一定做得更好。"
@@ -278,7 +278,7 @@ val bab271Stage2Part2Exercises = listOf(
         targetTranslation = "Loker paket mengenakan biaya simpan jika lewat dua puluh empat jam.",
         targetHanzi = "快递 柜 超过 二十四 小时 会 收取 存放费",
         targetPinyin = "Kuàidì guì chāoguò èrshísì xiǎoshí huì shōuqǔ cúnfàngfèi",
-        wordChips = listOf("快递:Kuàidì", "柜:guì", "超过:chāoguò", "二十四:èrshísì", "小时:xiǎoshí", "会:huì", "收取:shōuqǔ", "存放费:cúnfàngfèi"),
+        wordChips = listOf("柜:guì", "快递:Kuàidì", "小时:xiǎoshí", "收取:shōuqǔ", "超过:chāoguò", "会:huì", "二十四:èrshísì", "存放费:cúnfàngfèi"),
         correctAnswer = "快递,柜,超过,二十四,小时,会,收取,存放费",
         audioToSpeak = "快递柜超过二十四小时会收取存放费。"
     )

@@ -117,7 +117,7 @@ val bab248Stage7Part1Exercises = listOf(
         targetPinyin = "Yáolán lǐ de xiǎo yīng'ér shuìde zhēn xiāngtián",
         targetTranslation = "Bayi kecil di dalam buaian tidur dengan sangat nyenyak.",
         sentenceWithBlank = "Bayi kecil di dalam buaian tidur dengan sangat nyenyak. (arti 婴儿 = ________)",
-        options = listOf("bayi", "kebijakan", "resmi (pemerintah", "mekanisme"),
+        options = listOf("mekanisme", "kebijakan", "resmi (pemerintah", "bayi"),
         correctAnswer = "bayi",
         audioToSpeak = "摇篮里的小婴儿睡得真香甜。"
     ),
@@ -128,7 +128,7 @@ val bab248Stage7Part1Exercises = listOf(
         targetTranslation = "Bayi kecil di dalam buaian tidur dengan sangat nyenyak.",
         targetHanzi = "摇篮 里 的 小 婴儿 睡得 真 香甜",
         targetPinyin = "Yáolán lǐ de xiǎo yīng'ér shuìde zhēn xiāngtián",
-        wordChips = listOf("摇篮:Yáolán", "里:lǐ", "的:de", "小:xiǎo", "婴儿:yīng'ér", "睡得:shuìde", "真:zhēn", "香甜:xiāngtián"),
+        wordChips = listOf("的:de", "香甜:xiāngtián", "真:zhēn", "婴儿:yīng'ér", "里:lǐ", "睡得:shuìde", "摇篮:Yáolán", "小:xiǎo"),
         correctAnswer = "摇篮,里,的,小,婴儿,睡得,真,香甜",
         illustrationRes = 0,
         audioToSpeak = "摇篮里的小婴儿睡得真香甜。"
@@ -140,7 +140,7 @@ val bab248Stage7Part1Exercises = listOf(
         targetTranslation = "Di permukaan laut yang jauh melaju sebuah kapal pesiar putih.",
         targetHanzi = "远处 海面 上 驶来 一 艘 白色 邮轮",
         targetPinyin = "Yuǎnchù hǎimiàn shàng shǐlái yì sōu báisè yóulún",
-        wordChips = listOf("远处:Yuǎnchù", "海面:hǎimiàn", "上:shàng", "驶来:shǐlái", "一:yì", "艘:sōu", "白色:báisè", "邮轮:yóulún"),
+        wordChips = listOf("海面:hǎimiàn", "远处:Yuǎnchù", "邮轮:yóulún", "上:shàng", "驶来:shǐlái", "一:yì", "艘:sōu", "白色:báisè"),
         correctAnswer = "远处,海面,上,驶来,一,艘,白色,邮轮",
         audioToSpeak = "远处海面上驶来一艘白色邮轮。"
     )
@@ -255,7 +255,7 @@ val bab248Stage7Part2Exercises = listOf(
         targetPinyin = "Shāngchǎng èrlóu shèyǒu gānjìng shūshìde yīng'ér hùlǐshì",
         targetTranslation = "Di lantai dua mal tersedia ruang perawatan bayi yang bersih dan nyaman.",
         sentenceWithBlank = "Di lantai dua mal tersedia ruang perawatan bayi yang bersih dan nyaman. (arti 婴儿 = ________)",
-        options = listOf("bayi", "kebijakan", "resmi (pemerintah", "mekanisme"),
+        options = listOf("resmi (pemerintah", "kebijakan", "bayi", "mekanisme"),
         correctAnswer = "bayi",
         audioToSpeak = "商场二楼设有干净舒适的婴儿护理室。"
     ),
@@ -266,7 +266,7 @@ val bab248Stage7Part2Exercises = listOf(
         targetTranslation = "Di lantai dua mal tersedia ruang perawatan bayi yang bersih dan nyaman.",
         targetHanzi = "商场 二楼 设有 干净 舒适的 婴儿 护理室",
         targetPinyin = "Shāngchǎng èrlóu shèyǒu gānjìng shūshìde yīng'ér hùlǐshì",
-        wordChips = listOf("商场:Shāngchǎng", "二楼:èrlóu", "设有:shèyǒu", "干净:gānjìng", "舒适的:shūshìde", "婴儿:yīng'ér", "护理室:hùlǐshì"),
+        wordChips = listOf("商场:Shāngchǎng", "设有:shèyǒu", "二楼:èrlóu", "护理室:hùlǐshì", "舒适的:shūshìde", "婴儿:yīng'ér", "干净:gānjìng"),
         correctAnswer = "商场,二楼,设有,干净,舒适的,婴儿,护理室",
         illustrationRes = 0,
         audioToSpeak = "商场二楼设有干净舒适的婴儿护理室。"
@@ -278,7 +278,7 @@ val bab248Stage7Part2Exercises = listOf(
         targetTranslation = "Di dermaga bersandar beberapa buah kapal barang samudra.",
         targetHanzi = "码头 上 停靠 着 好几 艘 远洋 货船",
         targetPinyin = "Mǎtóu shàng tíngkào zhe hǎojǐ sōu yuǎnyáng huòchuán",
-        wordChips = listOf("码头:Mǎtóu", "上:shàng", "停靠:tíngkào", "着:zhe", "好几:hǎojǐ", "艘:sōu", "远洋:yuǎnyáng", "货船:huòchuán"),
+        wordChips = listOf("码头:Mǎtóu", "艘:sōu", "好几:hǎojǐ", "着:zhe", "上:shàng", "远洋:yuǎnyáng", "货船:huòchuán", "停靠:tíngkào"),
         correctAnswer = "码头,上,停靠,着,好几,艘,远洋,货船",
         audioToSpeak = "码头上停靠着好几艘远洋货船。"
     )

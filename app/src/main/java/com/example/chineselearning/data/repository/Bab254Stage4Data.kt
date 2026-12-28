@@ -117,7 +117,7 @@ val bab254Stage4Part1Exercises = listOf(
         targetPinyin = "Bówùguǎn de jiǎngjiěyuán shēngdòngde jiǎngjiě wénwù lìshǐ",
         targetTranslation = "Pemandu museum menjelaskan sejarah artefak dengan hidup.",
         sentenceWithBlank = "Pemandu museum menjelaskan sejarah artefak dengan hidup. (arti 讲解 = ________)",
-        options = listOf("menjelaskan", "krisis", "salah paham", "sukses sempurna"),
+        options = listOf("menjelaskan", "krisis", "sukses sempurna", "salah paham"),
         correctAnswer = "menjelaskan",
         audioToSpeak = "博物馆的讲解员生动地讲解文物历史。"
     ),
@@ -128,7 +128,7 @@ val bab254Stage4Part1Exercises = listOf(
         targetTranslation = "Pemandu museum menjelaskan sejarah artefak dengan hidup.",
         targetHanzi = "博物馆 的 讲解员 生动地 讲解 文物 历史",
         targetPinyin = "Bówùguǎn de jiǎngjiěyuán shēngdòngde jiǎngjiě wénwù lìshǐ",
-        wordChips = listOf("博物馆:Bówùguǎn", "的:de", "讲解员:jiǎngjiěyuán", "生动地:shēngdòngde", "讲解:jiǎngjiě", "文物:wénwù", "历史:lìshǐ"),
+        wordChips = listOf("博物馆:Bówùguǎn", "生动地:shēngdòngde", "的:de", "历史:lìshǐ", "讲解:jiǎngjiě", "文物:wénwù", "讲解员:jiǎngjiěyuán"),
         correctAnswer = "博物馆,的,讲解员,生动地,讲解,文物,历史",
         illustrationRes = 0,
         audioToSpeak = "博物馆的讲解员生动地讲解文物历史。"
@@ -140,7 +140,7 @@ val bab254Stage4Part1Exercises = listOf(
         targetTranslation = "Pakar membedah kebijakan terbaru secara rinci untuk semua orang.",
         targetHanzi = "专家 为 大家 详细 解读 了 最新的 政策",
         targetPinyin = "Zhuānjiā wèi dàjiā xiángxì jiědú le zuìxīnde zhèngcè",
-        wordChips = listOf("专家:Zhuānjiā", "为:wèi", "大家:dàjiā", "详细:xiángxì", "解读:jiědú", "了:le", "最新的:zuìxīnde", "政策:zhèngcè"),
+        wordChips = listOf("大家:dàjiā", "了:le", "详细:xiángxì", "专家:Zhuānjiā", "政策:zhèngcè", "为:wèi", "解读:jiědú", "最新的:zuìxīnde"),
         correctAnswer = "专家,为,大家,详细,解读,了,最新的,政策",
         audioToSpeak = "专家为大家详细解读了最新的政策。"
     )
@@ -255,7 +255,7 @@ val bab254Stage4Part2Exercises = listOf(
         targetPinyin = "Zhèfú gǔhuà xūyào qǐng zhuānyè jīgòu jiàndìng zhēnwěi",
         targetTranslation = "Lukisan kuno ini perlu dinilai keasliannya oleh lembaga profesional.",
         sentenceWithBlank = "Lukisan kuno ini perlu dinilai keasliannya oleh lembaga profesional. (arti 解读 = ________)",
-        options = listOf("menafsirkan", "krisis", "salah paham", "sukses sempurna"),
+        options = listOf("krisis", "sukses sempurna", "menafsirkan", "salah paham"),
         correctAnswer = "menafsirkan",
         audioToSpeak = "这幅古画需要请专业机构鉴定真伪。"
     ),
@@ -266,7 +266,7 @@ val bab254Stage4Part2Exercises = listOf(
         targetTranslation = "Lukisan kuno ini perlu dinilai keasliannya oleh lembaga profesional.",
         targetHanzi = "这幅 古画 需要 请 专业 机构 鉴定 真伪",
         targetPinyin = "Zhèfú gǔhuà xūyào qǐng zhuānyè jīgòu jiàndìng zhēnwěi",
-        wordChips = listOf("这幅:Zhèfú", "古画:gǔhuà", "需要:xūyào", "请:qǐng", "专业:zhuānyè", "机构:jīgòu", "鉴定:jiàndìng", "真伪:zhēnwěi"),
+        wordChips = listOf("请:qǐng", "需要:xūyào", "鉴定:jiàndìng", "专业:zhuānyè", "真伪:zhēnwěi", "古画:gǔhuà", "机构:jīgòu", "这幅:Zhèfú"),
         correctAnswer = "这幅,古画,需要,请,专业,机构,鉴定,真伪",
         illustrationRes = 0,
         audioToSpeak = "这幅古画需要请专业机构鉴定真伪。"
@@ -278,7 +278,7 @@ val bab254Stage4Part2Exercises = listOf(
         targetTranslation = "Guru menjelaskan soal sulit ini dengan sangat jelas.",
         targetHanzi = "老师 把 这道 难题 讲解 得 非常 清楚",
         targetPinyin = "Lǎoshī bǎ zhèdào nántí jiǎngjiě de fēicháng qīngchu",
-        wordChips = listOf("老师:Lǎoshī", "把:bǎ", "这道:zhèdào", "难题:nántí", "讲解:jiǎngjiě", "得:de", "非常:fēicháng", "清楚:qīngchu"),
+        wordChips = listOf("得:de", "这道:zhèdào", "清楚:qīngchu", "难题:nántí", "把:bǎ", "老师:Lǎoshī", "讲解:jiǎngjiě", "非常:fēicháng"),
         correctAnswer = "老师,把,这道,难题,讲解,得,非常,清楚",
         audioToSpeak = "老师把这道难题讲解得非常清楚。"
     )

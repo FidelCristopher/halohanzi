@@ -117,7 +117,7 @@ val bab250Stage5Part1Exercises = listOf(
         targetPinyin = "Zhǐyào bǎochí xìnxīn wǒmen yídìng néng zhànshèng kùnnan",
         targetTranslation = "Asal menjaga keyakinan, kita pasti bisa mengatasi kesulitan.",
         sentenceWithBlank = "Asal menjaga keyakinan, kita pasti bisa mengatasi kesulitan. (arti 战胜 = ________)",
-        options = listOf("mengalahkan", "perdamaian", "harmonis", "lembut"),
+        options = listOf("perdamaian", "mengalahkan", "lembut", "harmonis"),
         correctAnswer = "mengalahkan",
         audioToSpeak = "只要保持信心我们一定能战胜困难。"
     ),
@@ -128,7 +128,7 @@ val bab250Stage5Part1Exercises = listOf(
         targetTranslation = "Asal menjaga keyakinan, kita pasti bisa mengatasi kesulitan.",
         targetHanzi = "只要 保持 信心 我们 一定 能 战胜 困难",
         targetPinyin = "Zhǐyào bǎochí xìnxīn wǒmen yídìng néng zhànshèng kùnnan",
-        wordChips = listOf("只要:Zhǐyào", "保持:bǎochí", "信心:xìnxīn", "我们:wǒmen", "一定:yídìng", "能:néng", "战胜:zhànshèng", "困难:kùnnan"),
+        wordChips = listOf("战胜:zhànshèng", "一定:yídìng", "信心:xìnxīn", "我们:wǒmen", "困难:kùnnan", "保持:bǎochí", "能:néng", "只要:Zhǐyào"),
         correctAnswer = "只要,保持,信心,我们,一定,能,战胜,困难",
         illustrationRes = 0,
         audioToSpeak = "只要保持信心我们一定能战胜困难。"
@@ -140,7 +140,7 @@ val bab250Stage5Part1Exercises = listOf(
         targetTranslation = "Peperangan dalam sejarah manusia membawa penderitaan tak terhingga.",
         targetHanzi = "人类 历史 上的 战争 带来 了 无数 痛苦",
         targetPinyin = "Rénlèi lìshǐ shàngde zhànzhēng dàilái le wúshù tòngkǔ",
-        wordChips = listOf("人类:Rénlèi", "历史:lìshǐ", "上的:shàngde", "战争:zhànzhēng", "带来:dàilái", "了:le", "无数:wúshù", "痛苦:tòngkǔ"),
+        wordChips = listOf("历史:lìshǐ", "无数:wúshù", "人类:Rénlèi", "痛苦:tòngkǔ", "战争:zhànzhēng", "上的:shàngde", "了:le", "带来:dàilái"),
         correctAnswer = "人类,历史,上的,战争,带来,了,无数,痛苦",
         audioToSpeak = "人类历史上的战争带来了无数痛苦。"
     )
@@ -255,7 +255,7 @@ val bab250Stage5Part2Exercises = listOf(
         targetPinyin = "Yīhù rényuán shǐzhōng zhàndòu zài jiùsǐfúshāng de yíxiàn",
         targetTranslation = "Tenaga medis selalu berjuang di garis depan menyelamatkan nyawa.",
         sentenceWithBlank = "Tenaga medis selalu berjuang di garis depan menyelamatkan nyawa. (arti 战斗 = ________)",
-        options = listOf("bertempur", "perdamaian", "harmonis", "lembut"),
+        options = listOf("lembut", "bertempur", "harmonis", "perdamaian"),
         correctAnswer = "bertempur",
         audioToSpeak = "医护人员始终战斗在救死扶伤的一线。"
     ),
@@ -266,7 +266,7 @@ val bab250Stage5Part2Exercises = listOf(
         targetTranslation = "Tenaga medis selalu berjuang di garis depan menyelamatkan nyawa.",
         targetHanzi = "医护 人员 始终 战斗 在 救死扶伤 的 一线",
         targetPinyin = "Yīhù rényuán shǐzhōng zhàndòu zài jiùsǐfúshāng de yíxiàn",
-        wordChips = listOf("医护:Yīhù", "人员:rényuán", "始终:shǐzhōng", "战斗:zhàndòu", "在:zài", "救死扶伤:jiùsǐfúshāng", "的:de", "一线:yíxiàn"),
+        wordChips = listOf("在:zài", "医护:Yīhù", "人员:rényuán", "战斗:zhàndòu", "救死扶伤:jiùsǐfúshāng", "一线:yíxiàn", "的:de", "始终:shǐzhōng"),
         correctAnswer = "医护,人员,始终,战斗,在,救死扶伤,的,一线",
         illustrationRes = 0,
         audioToSpeak = "医护人员始终战斗在救死扶伤的一线。"
@@ -278,7 +278,7 @@ val bab250Stage5Part2Exercises = listOf(
         targetTranslation = "Dia mengatasi rasa gugupnya dan menyelesaikan pidato dengan lancar.",
         targetHanzi = "他战胜 了 内心 的 紧张 顺利 完成 演讲",
         targetPinyin = "Tāzhànshèng le nèixīn de jǐnzhāng shùnlì wánchéng yǎnjiǎng",
-        wordChips = listOf("他战胜:Tāzhànshèng", "了:le", "内心:nèixīn", "的:de", "紧张:jǐnzhāng", "顺利:shùnlì", "完成:wánchéng", "演讲:yǎnjiǎng"),
+        wordChips = listOf("完成:wánchéng", "紧张:jǐnzhāng", "了:le", "的:de", "他战胜:Tāzhànshèng", "内心:nèixīn", "演讲:yǎnjiǎng", "顺利:shùnlì"),
         correctAnswer = "他战胜,了,内心,的,紧张,顺利,完成,演讲",
         audioToSpeak = "他战胜了内心的紧张顺利完成演讲。"
     )

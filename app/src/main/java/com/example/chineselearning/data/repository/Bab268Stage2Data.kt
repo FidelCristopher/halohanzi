@@ -117,7 +117,7 @@ val bab268Stage2Part1Exercises = listOf(
         targetPinyin = "Chōngfèn zhǔnbèi zhīhòu tā shàngtái shí xìnxīn shízú",
         targetTranslation = "Setelah persiapan matang, dia naik panggung dengan percaya diri penuh.",
         sentenceWithBlank = "Setelah persiapan matang, dia naik panggung dengan percaya diri penuh. (arti 十足 = ________)",
-        options = listOf("penuh", "sangat amat", "ekstrem", "hebat"),
+        options = listOf("penuh", "sangat amat", "hebat", "ekstrem"),
         correctAnswer = "penuh",
         audioToSpeak = "充分准备之后他上台时信心十足。"
     ),
@@ -128,7 +128,7 @@ val bab268Stage2Part1Exercises = listOf(
         targetTranslation = "Setelah persiapan matang, dia naik panggung dengan percaya diri penuh.",
         targetHanzi = "充分 准备 之后 他 上台 时 信心 十足",
         targetPinyin = "Chōngfèn zhǔnbèi zhīhòu tā shàngtái shí xìnxīn shízú",
-        wordChips = listOf("充分:Chōngfèn", "准备:zhǔnbèi", "之后:zhīhòu", "他:tā", "上台:shàngtái", "时:shí", "信心:xìnxīn", "十足:shízú"),
+        wordChips = listOf("之后:zhīhòu", "上台:shàngtái", "时:shí", "充分:Chōngfèn", "信心:xìnxīn", "十足:shízú", "他:tā", "准备:zhǔnbèi"),
         correctAnswer = "充分,准备,之后,他,上台,时,信心,十足",
         illustrationRes = 0,
         audioToSpeak = "充分准备之后他上台时信心十足。"
@@ -140,7 +140,7 @@ val bab268Stage2Part1Exercises = listOf(
         targetTranslation = "Porsi jus jeruk peras ini sangat penuh dan nikmat diminum.",
         targetHanzi = "这杯 鲜榨 橙汁 分量 很足 喝着 很 过瘾",
         targetPinyin = "Zhèbēi xiānzhà chéngzhī fènliàng hěnzú hēzhe hěn guòyǐn",
-        wordChips = listOf("这杯:Zhèbēi", "鲜榨:xiānzhà", "橙汁:chéngzhī", "分量:fènliàng", "很足:hěnzú", "喝着:hēzhe", "很:hěn", "过瘾:guòyǐn"),
+        wordChips = listOf("喝着:hēzhe", "橙汁:chéngzhī", "鲜榨:xiānzhà", "分量:fènliàng", "很足:hěnzú", "这杯:Zhèbēi", "过瘾:guòyǐn", "很:hěn"),
         correctAnswer = "这杯,鲜榨,橙汁,分量,很足,喝着,很,过瘾",
         audioToSpeak = "这杯鲜榨橙汁分量很足喝着很过瘾。"
     )
@@ -255,7 +255,7 @@ val bab268Stage2Part2Exercises = listOf(
         targetPinyin = "Zhèxiē zhèngjù yǐjīng zúyǐ shuōmíng shìqing de jīngguò",
         targetTranslation = "Bukti-bukti ini sudah cukup untuk menjelaskan jalannya peristiwa.",
         sentenceWithBlank = "Bukti-bukti ini sudah cukup untuk menjelaskan jalannya peristiwa. (arti 足 = ________)",
-        options = listOf("cukup", "sangat amat", "ekstrem", "hebat"),
+        options = listOf("ekstrem", "hebat", "cukup", "sangat amat"),
         correctAnswer = "cukup",
         audioToSpeak = "这些证据已经足以说明事情的经过。"
     ),
@@ -266,7 +266,7 @@ val bab268Stage2Part2Exercises = listOf(
         targetTranslation = "Bukti-bukti ini sudah cukup untuk menjelaskan jalannya peristiwa.",
         targetHanzi = "这些 证据 已经 足以 说明 事情 的 经过",
         targetPinyin = "Zhèxiē zhèngjù yǐjīng zúyǐ shuōmíng shìqing de jīngguò",
-        wordChips = listOf("这些:Zhèxiē", "证据:zhèngjù", "已经:yǐjīng", "足以:zúyǐ", "说明:shuōmíng", "事情:shìqing", "的:de", "经过:jīngguò"),
+        wordChips = listOf("这些:Zhèxiē", "事情:shìqing", "说明:shuōmíng", "足以:zúyǐ", "证据:zhèngjù", "已经:yǐjīng", "经过:jīngguò", "的:de"),
         correctAnswer = "这些,证据,已经,足以,说明,事情,的,经过",
         illustrationRes = 0,
         audioToSpeak = "这些证据已经足以说明事情的经过。"
@@ -278,7 +278,7 @@ val bab268Stage2Part2Exercises = listOf(
         targetTranslation = "Anak muda tenaganya penuh, habis begadang cepat pulih lagi.",
         targetHanzi = "年轻人 精力 十足 熬夜 后 很快 就 恢复了",
         targetPinyin = "Niánqīngrén jīnglì shízú áoyè hòu hěnkuài jiù huīfùle",
-        wordChips = listOf("年轻人:Niánqīngrén", "精力:jīnglì", "十足:shízú", "熬夜:áoyè", "后:hòu", "很快:hěnkuài", "就:jiù", "恢复了:huīfùle"),
+        wordChips = listOf("十足:shízú", "年轻人:Niánqīngrén", "恢复了:huīfùle", "很快:hěnkuài", "精力:jīnglì", "熬夜:áoyè", "后:hòu", "就:jiù"),
         correctAnswer = "年轻人,精力,十足,熬夜,后,很快,就,恢复了",
         audioToSpeak = "年轻人精力十足熬夜后很快就恢复了。"
     )

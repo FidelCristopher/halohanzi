@@ -117,7 +117,7 @@ val bab233Stage5Part1Exercises = listOf(
         targetPinyin = "Wǒ zài yèshì mǎi le yí chuàn tánghúlu",
         targetTranslation = "Saya membeli setusuk manisan buah di pasar malam.",
         sentenceWithBlank = "Saya membeli setusuk manisan buah di pasar malam. (arti 串 = ________)",
-        options = listOf("untai", "mengukur", "menguji", "akurat dan tepat"),
+        options = listOf("mengukur", "menguji", "akurat dan tepat", "untai"),
         correctAnswer = "untai",
         audioToSpeak = "我在夜市买了一串糖葫芦。"
     ),
@@ -128,7 +128,7 @@ val bab233Stage5Part1Exercises = listOf(
         targetTranslation = "Saya membeli setusuk manisan buah di pasar malam.",
         targetHanzi = "我 在 夜市 买 了 一 串 糖葫芦",
         targetPinyin = "Wǒ zài yèshì mǎi le yí chuàn tánghúlu",
-        wordChips = listOf("我:Wǒ", "在:zài", "夜市:yèshì", "买:mǎi", "了:le", "一:yí", "串:chuàn", "糖葫芦:tánghúlu"),
+        wordChips = listOf("我:Wǒ", "一:yí", "在:zài", "夜市:yèshì", "了:le", "买:mǎi", "糖葫芦:tánghúlu", "串:chuàn"),
         correctAnswer = "我,在,夜市,买,了,一,串,糖葫芦",
         illustrationRes = 0,
         audioToSpeak = "我在夜市买了一串糖葫芦。"
@@ -140,7 +140,7 @@ val bab233Stage5Part1Exercises = listOf(
         targetTranslation = "Beberapa tetes air hujan jatuh di kaca jendela.",
         targetHanzi = "窗户 上 落 了 几 滴 雨水",
         targetPinyin = "Chuānghu shàng luò le jǐ dī yǔshuǐ",
-        wordChips = listOf("窗户:Chuānghu", "上:shàng", "落:luò", "了:le", "几:jǐ", "滴:dī", "雨水:yǔshuǐ"),
+        wordChips = listOf("几:jǐ", "雨水:yǔshuǐ", "上:shàng", "窗户:Chuānghu", "了:le", "落:luò", "滴:dī"),
         correctAnswer = "窗户,上,落,了,几,滴,雨水",
         audioToSpeak = "窗户上落了几滴雨水。"
     )
@@ -255,7 +255,7 @@ val bab233Stage5Part2Exercises = listOf(
         targetPinyin = "Tàiyáng hěn shài wǒ dàile yìdǐng cǎomào",
         targetTranslation = "Matahari sangat terik, saya memakai sebuah topi jerami.",
         sentenceWithBlank = "Matahari sangat terik, saya memakai sebuah topi jerami. (arti 滴 = ________)",
-        options = listOf("tetes", "mengukur", "menguji", "akurat dan tepat"),
+        options = listOf("akurat dan tepat", "menguji", "tetes", "mengukur"),
         correctAnswer = "tetes",
         audioToSpeak = "太阳很晒我戴了一顶草帽。"
     ),
@@ -266,7 +266,7 @@ val bab233Stage5Part2Exercises = listOf(
         targetTranslation = "Matahari sangat terik, saya memakai sebuah topi jerami.",
         targetHanzi = "太阳 很 晒 我 戴了 一顶 草帽",
         targetPinyin = "Tàiyáng hěn shài wǒ dàile yìdǐng cǎomào",
-        wordChips = listOf("太阳:Tàiyáng", "很:hěn", "晒:shài", "我:wǒ", "戴了:dàile", "一顶:yìdǐng", "草帽:cǎomào"),
+        wordChips = listOf("很:hěn", "戴了:dàile", "草帽:cǎomào", "晒:shài", "一顶:yìdǐng", "我:wǒ", "太阳:Tàiyáng"),
         correctAnswer = "太阳,很,晒,我,戴了,一顶,草帽",
         illustrationRes = 0,
         audioToSpeak = "太阳很晒我戴了一顶草帽。"
@@ -278,7 +278,7 @@ val bab233Stage5Part2Exercises = listOf(
         targetTranslation = "Di atas meja tergeletak serangkaian kunci pintu rumah.",
         targetHanzi = "桌子上 放着 一 串 家门 钥匙",
         targetPinyin = "Zhuōzishàng fàngzhe yí chuàn jiāmén yàoshi",
-        wordChips = listOf("桌子上:Zhuōzishàng", "放着:fàngzhe", "一:yí", "串:chuàn", "家门:jiāmén", "钥匙:yàoshi"),
+        wordChips = listOf("一:yí", "串:chuàn", "桌子上:Zhuōzishàng", "放着:fàngzhe", "家门:jiāmén", "钥匙:yàoshi"),
         correctAnswer = "桌子上,放着,一,串,家门,钥匙",
         audioToSpeak = "桌子上放着一串家门钥匙。"
     )

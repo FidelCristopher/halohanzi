@@ -117,7 +117,7 @@ val bab234Stage2Part1Exercises = listOf(
         targetPinyin = "Yéye měitiān wǎnshang dōu kàn xīnwén píndào",
         targetTranslation = "Kakek setiap malam menonton saluran berita.",
         sentenceWithBlank = "Kakek setiap malam menonton saluran berita. (arti 频道 = ________)",
-        options = listOf("saluran", "menyampaikan", "mengirimkan", "komunikasi"),
+        options = listOf("saluran", "komunikasi", "menyampaikan", "mengirimkan"),
         correctAnswer = "saluran",
         audioToSpeak = "爷爷每天晚上都看新闻频道。"
     ),
@@ -128,7 +128,7 @@ val bab234Stage2Part1Exercises = listOf(
         targetTranslation = "Kakek setiap malam menonton saluran berita.",
         targetHanzi = "爷爷 每天 晚上 都 看 新闻 频道",
         targetPinyin = "Yéye měitiān wǎnshang dōu kàn xīnwén píndào",
-        wordChips = listOf("爷爷:Yéye", "每天:měitiān", "晚上:wǎnshang", "都:dōu", "看:kàn", "新闻:xīnwén", "频道:píndào"),
+        wordChips = listOf("每天:měitiān", "晚上:wǎnshang", "都:dōu", "爷爷:Yéye", "看:kàn", "频道:píndào", "新闻:xīnwén"),
         correctAnswer = "爷爷,每天,晚上,都,看,新闻,频道",
         illustrationRes = 0,
         audioToSpeak = "爷爷每天晚上都看新闻频道。"
@@ -140,7 +140,7 @@ val bab234Stage2Part1Exercises = listOf(
         targetTranslation = "Belakangan ini frekuensi saya pergi ke pusat kebugaran meningkat.",
         targetHanzi = "我 最近 去 健身房 的 频率 提高 了",
         targetPinyin = "Wǒ zuìjìn qù jiànshēnfáng de pínlǜ tígāo le",
-        wordChips = listOf("我:Wǒ", "最近:zuìjìn", "去:qù", "健身房:jiànshēnfáng", "的:de", "频率:pínlǜ", "提高:tígāo", "了:le"),
+        wordChips = listOf("了:le", "最近:zuìjìn", "的:de", "提高:tígāo", "健身房:jiànshēnfáng", "去:qù", "频率:pínlǜ", "我:Wǒ"),
         correctAnswer = "我,最近,去,健身房,的,频率,提高,了",
         audioToSpeak = "我最近去健身房的频率提高了。"
     )
@@ -255,7 +255,7 @@ val bab234Stage2Part2Exercises = listOf(
         targetPinyin = "Yǒu wèntí kěyǐ bōdǎ kèfú rèxiàn",
         targetTranslation = "Jika ada masalah, Anda dapat menghubungi saluran layanan pelanggan.",
         sentenceWithBlank = "Jika ada masalah, Anda dapat menghubungi saluran layanan pelanggan. (arti 频率 = ________)",
-        options = listOf("frekuensi", "menyampaikan", "mengirimkan", "komunikasi"),
+        options = listOf("menyampaikan", "frekuensi", "mengirimkan", "komunikasi"),
         correctAnswer = "frekuensi",
         audioToSpeak = "有问题可以拨打客服热线。"
     ),
@@ -266,7 +266,7 @@ val bab234Stage2Part2Exercises = listOf(
         targetTranslation = "Jika ada masalah, Anda dapat menghubungi saluran layanan pelanggan.",
         targetHanzi = "有 问题 可以 拨打 客服 热线",
         targetPinyin = "Yǒu wèntí kěyǐ bōdǎ kèfú rèxiàn",
-        wordChips = listOf("有:Yǒu", "问题:wèntí", "可以:kěyǐ", "拨打:bōdǎ", "客服:kèfú", "热线:rèxiàn"),
+        wordChips = listOf("热线:rèxiàn", "有:Yǒu", "客服:kèfú", "可以:kěyǐ", "问题:wèntí", "拨打:bōdǎ"),
         correctAnswer = "有,问题,可以,拨打,客服,热线",
         illustrationRes = 0,
         audioToSpeak = "有问题可以拨打客服热线。"
@@ -278,7 +278,7 @@ val bab234Stage2Part2Exercises = listOf(
         targetTranslation = "Tolong setel radio ke saluran musik.",
         targetHanzi = "请 把 收音机 调 到 音乐 频道",
         targetPinyin = "Qǐng bǎ shōuyīnjī tiáo dào yīnyuè píndào",
-        wordChips = listOf("请:Qǐng", "把:bǎ", "收音机:shōuyīnjī", "调:tiáo", "到:dào", "音乐:yīnyuè", "频道:píndào"),
+        wordChips = listOf("音乐:yīnyuè", "频道:píndào", "调:tiáo", "请:Qǐng", "收音机:shōuyīnjī", "到:dào", "把:bǎ"),
         correctAnswer = "请,把,收音机,调,到,音乐,频道",
         audioToSpeak = "请把收音机调到音乐频道。"
     )

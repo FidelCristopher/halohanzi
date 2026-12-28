@@ -117,7 +117,7 @@ val bab254Stage5Part1Exercises = listOf(
         targetPinyin = "Xiànzài shǒujī shuāliǎn shíbié zhīfù fēicháng kuàijié",
         targetTranslation = "Sekarang pembayaran pengenalan wajah di ponsel sangat cepat.",
         sentenceWithBlank = "Sekarang pembayaran pengenalan wajah di ponsel sangat cepat. (arti 识 = ________)",
-        options = listOf("mengenal", "krisis", "salah paham", "sukses sempurna"),
+        options = listOf("mengenal", "salah paham", "sukses sempurna", "krisis"),
         correctAnswer = "mengenal",
         audioToSpeak = "现在手机刷脸识别支付非常快捷。"
     ),
@@ -128,7 +128,7 @@ val bab254Stage5Part1Exercises = listOf(
         targetTranslation = "Sekarang pembayaran pengenalan wajah di ponsel sangat cepat.",
         targetHanzi = "现在 手机 刷脸 识别 支付 非常 快捷",
         targetPinyin = "Xiànzài shǒujī shuāliǎn shíbié zhīfù fēicháng kuàijié",
-        wordChips = listOf("现在:Xiànzài", "手机:shǒujī", "刷脸:shuāliǎn", "识别:shíbié", "支付:zhīfù", "非常:fēicháng", "快捷:kuàijié"),
+        wordChips = listOf("支付:zhīfù", "快捷:kuàijié", "手机:shǒujī", "非常:fēicháng", "识别:shíbié", "刷脸:shuāliǎn", "现在:Xiànzài"),
         correctAnswer = "现在,手机,刷脸,识别,支付,非常,快捷",
         illustrationRes = 0,
         audioToSpeak = "现在手机刷脸识别支付非常快捷。"
@@ -140,7 +140,7 @@ val bab254Stage5Part1Exercises = listOf(
         targetTranslation = "Setelah memilih menu, bisa langsung pindai kode untuk memesan.",
         targetHanzi = "选好 菜品 后 可以 直接 扫码 下单",
         targetPinyin = "Xuǎnhǎo càipǐn hòu kěyǐ zhíjiē sǎomǎ xiàdān",
-        wordChips = listOf("选好:Xuǎnhǎo", "菜品:càipǐn", "后:hòu", "可以:kěyǐ", "直接:zhíjiē", "扫码:sǎomǎ", "下单:xiàdān"),
+        wordChips = listOf("扫码:sǎomǎ", "选好:Xuǎnhǎo", "直接:zhíjiē", "下单:xiàdān", "可以:kěyǐ", "菜品:càipǐn", "后:hòu"),
         correctAnswer = "选好,菜品,后,可以,直接,扫码,下单",
         audioToSpeak = "选好菜品后可以直接扫码下单。"
     )
@@ -255,7 +255,7 @@ val bab254Stage5Part2Exercises = listOf(
         targetPinyin = "Dìdicái wǔsuì jiù yǐjīng shí hěnduō Hànzì le",
         targetTranslation = "Adik baru lima tahun sudah mengenal banyak aksara Hanzi.",
         sentenceWithBlank = "Adik baru lima tahun sudah mengenal banyak aksara Hanzi. (arti 识别 = ________)",
-        options = listOf("mengenali", "krisis", "salah paham", "sukses sempurna"),
+        options = listOf("krisis", "sukses sempurna", "salah paham", "mengenali"),
         correctAnswer = "mengenali",
         audioToSpeak = "弟弟才五岁就已经识很多汉字了。"
     ),
@@ -266,7 +266,7 @@ val bab254Stage5Part2Exercises = listOf(
         targetTranslation = "Adik baru lima tahun sudah mengenal banyak aksara Hanzi.",
         targetHanzi = "弟弟才 五岁 就 已经 识 很多 汉字 了",
         targetPinyin = "Dìdicái wǔsuì jiù yǐjīng shí hěnduō Hànzì le",
-        wordChips = listOf("弟弟才:Dìdicái", "五岁:wǔsuì", "就:jiù", "已经:yǐjīng", "识:shí", "很多:hěnduō", "汉字:Hànzì", "了:le"),
+        wordChips = listOf("已经:yǐjīng", "很多:hěnduō", "五岁:wǔsuì", "就:jiù", "汉字:Hànzì", "识:shí", "了:le", "弟弟才:Dìdicái"),
         correctAnswer = "弟弟才,五岁,就,已经,识,很多,汉字,了",
         illustrationRes = 0,
         audioToSpeak = "弟弟才五岁就已经识很多汉字了。"
@@ -278,7 +278,7 @@ val bab254Stage5Part2Exercises = listOf(
         targetTranslation = "Barusan memesan sekotak apel segar secara daring.",
         targetHanzi = "刚刚 在 网上 下单 买了 一箱 新鲜 苹果",
         targetPinyin = "Gānggāng zài wǎngshàng xiàdān mǎile yìxiāng xīnxiān píngguǒ",
-        wordChips = listOf("刚刚:Gānggāng", "在:zài", "网上:wǎngshàng", "下单:xiàdān", "买了:mǎile", "一箱:yìxiāng", "新鲜:xīnxiān", "苹果:píngguǒ"),
+        wordChips = listOf("网上:wǎngshàng", "新鲜:xīnxiān", "下单:xiàdān", "苹果:píngguǒ", "在:zài", "一箱:yìxiāng", "刚刚:Gānggāng", "买了:mǎile"),
         correctAnswer = "刚刚,在,网上,下单,买了,一箱,新鲜,苹果",
         audioToSpeak = "刚刚在网上下单买了一箱新鲜苹果。"
     )

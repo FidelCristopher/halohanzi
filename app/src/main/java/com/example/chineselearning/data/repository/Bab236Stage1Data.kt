@@ -117,7 +117,7 @@ val bab236Stage1Part1Exercises = listOf(
         targetPinyin = "Zhōumò diànyǐngyuàn zēngjiāle bùshǎo rèmén chǎngcì",
         targetTranslation = "Akhir pekan bioskop menambah banyak jadwal tayang populer.",
         sentenceWithBlank = "Akhir pekan bioskop menambah banyak jadwal tayang populer. (arti 场次 = ________)",
-        options = listOf("jumlah sesi", "suasana", "menikmati pemandangan", "megah"),
+        options = listOf("suasana", "megah", "jumlah sesi", "menikmati pemandangan"),
         correctAnswer = "jumlah sesi",
         audioToSpeak = "周末电影院增加了不少热门场次。"
     ),
@@ -128,7 +128,7 @@ val bab236Stage1Part1Exercises = listOf(
         targetTranslation = "Akhir pekan bioskop menambah banyak jadwal tayang populer.",
         targetHanzi = "周末 电影院 增加了 不少 热门 场次",
         targetPinyin = "Zhōumò diànyǐngyuàn zēngjiāle bùshǎo rèmén chǎngcì",
-        wordChips = listOf("周末:Zhōumò", "电影院:diànyǐngyuàn", "增加了:zēngjiāle", "不少:bùshǎo", "热门:rèmén", "场次:chǎngcì"),
+        wordChips = listOf("电影院:diànyǐngyuàn", "热门:rèmén", "场次:chǎngcì", "增加了:zēngjiāle", "周末:Zhōumò", "不少:bùshǎo"),
         correctAnswer = "周末,电影院,增加了,不少,热门,场次",
         illustrationRes = 0,
         audioToSpeak = "周末电影院增加了不少热门场次。"
@@ -140,7 +140,7 @@ val bab236Stage1Part1Exercises = listOf(
         targetTranslation = "Saat konser berakhir, suasana di lokasi sangat meriah.",
         targetHanzi = "音乐会 结束 时 现场 场面 非常 热烈",
         targetPinyin = "Yīnyuèhuì jiéshù shí xiànchǎng chǎngmiàn fēicháng rèliè",
-        wordChips = listOf("音乐会:Yīnyuèhuì", "结束:jiéshù", "时:shí", "现场:xiànchǎng", "场面:chǎngmiàn", "非常:fēicháng", "热烈:rèliè"),
+        wordChips = listOf("结束:jiéshù", "音乐会:Yīnyuèhuì", "时:shí", "场面:chǎngmiàn", "现场:xiànchǎng", "热烈:rèliè", "非常:fēicháng"),
         correctAnswer = "音乐会,结束,时,现场,场面,非常,热烈",
         audioToSpeak = "音乐会结束时现场场面非常热烈。"
     )
@@ -255,7 +255,7 @@ val bab236Stage1Part2Exercises = listOf(
         targetPinyin = "Chūntiān wǒmen qù gōngyuán guānshǎng yīnghuā ba",
         targetTranslation = "Musim semi ayo kita pergi ke taman menikmati bunga sakura.",
         sentenceWithBlank = "Musim semi ayo kita pergi ke taman menikmati bunga sakura. (arti 场面 = ________)",
-        options = listOf("suasana", "jumlah sesi", "menikmati pemandangan", "megah"),
+        options = listOf("menikmati pemandangan", "jumlah sesi", "megah", "suasana"),
         correctAnswer = "suasana",
         audioToSpeak = "春天我们去公园观赏樱花吧。"
     ),
@@ -266,7 +266,7 @@ val bab236Stage1Part2Exercises = listOf(
         targetTranslation = "Musim semi ayo kita pergi ke taman menikmati bunga sakura.",
         targetHanzi = "春天 我们 去 公园 观赏 樱花 吧",
         targetPinyin = "Chūntiān wǒmen qù gōngyuán guānshǎng yīnghuā ba",
-        wordChips = listOf("春天:Chūntiān", "我们:wǒmen", "去:qù", "公园:gōngyuán", "观赏:guānshǎng", "樱花:yīnghuā", "吧:ba"),
+        wordChips = listOf("我们:wǒmen", "春天:Chūntiān", "吧:ba", "观赏:guānshǎng", "樱花:yīnghuā", "公园:gōngyuán", "去:qù"),
         correctAnswer = "春天,我们,去,公园,观赏,樱花,吧",
         illustrationRes = 0,
         audioToSpeak = "春天我们去公园观赏樱花吧。"
@@ -278,7 +278,7 @@ val bab236Stage1Part2Exercises = listOf(
         targetTranslation = "Hari ini film ini masih ada dua jadwal tayang malam.",
         targetHanzi = "今天 这部 电影 晚上 还有 两场 场次",
         targetPinyin = "Jīntiān zhèbù diànyǐng wǎnshang háiyǒu liǎngchǎng chǎngcì",
-        wordChips = listOf("今天:Jīntiān", "这部:zhèbù", "电影:diànyǐng", "晚上:wǎnshang", "还有:háiyǒu", "两场:liǎngchǎng", "场次:chǎngcì"),
+        wordChips = listOf("两场:liǎngchǎng", "今天:Jīntiān", "电影:diànyǐng", "晚上:wǎnshang", "场次:chǎngcì", "这部:zhèbù", "还有:háiyǒu"),
         correctAnswer = "今天,这部,电影,晚上,还有,两场,场次",
         audioToSpeak = "今天这部电影晚上还有两场场次。"
     )

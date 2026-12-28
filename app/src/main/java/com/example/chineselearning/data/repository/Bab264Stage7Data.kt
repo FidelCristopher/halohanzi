@@ -117,7 +117,7 @@ val bab264Stage7Part1Exercises = listOf(
         targetPinyin = "Wàichū chīfàn qiányòng jiǔjīng shījīn cāca shǒugèng wèishēng",
         targetTranslation = "Sebelum makan di luar, lap tangan dengan tisu alkohol agar lebih higienis.",
         sentenceWithBlank = "Sebelum makan di luar, lap tangan dengan tisu alkohol agar lebih higienis. (arti 酒精 = ________)",
-        options = listOf("alkohol", "jiwa", "keyakinan teguh", "ajaib"),
+        options = listOf("ajaib", "keyakinan teguh", "alkohol", "jiwa"),
         correctAnswer = "alkohol",
         audioToSpeak = "外出吃饭前用酒精湿巾擦擦手更卫生。"
     ),
@@ -128,7 +128,7 @@ val bab264Stage7Part1Exercises = listOf(
         targetTranslation = "Sebelum makan di luar, lap tangan dengan tisu alkohol agar lebih higienis.",
         targetHanzi = "外出 吃饭 前用 酒精 湿巾 擦擦 手更 卫生",
         targetPinyin = "Wàichū chīfàn qiányòng jiǔjīng shījīn cāca shǒugèng wèishēng",
-        wordChips = listOf("外出:Wàichū", "吃饭:chīfàn", "前用:qiányòng", "酒精:jiǔjīng", "湿巾:shījīn", "擦擦:cāca", "手更:shǒugèng", "卫生:wèishēng"),
+        wordChips = listOf("手更:shǒugèng", "卫生:wèishēng", "吃饭:chīfàn", "酒精:jiǔjīng", "湿巾:shījīn", "前用:qiányòng", "外出:Wàichū", "擦擦:cāca"),
         correctAnswer = "外出,吃饭,前用,酒精,湿巾,擦擦,手更,卫生",
         illustrationRes = 0,
         audioToSpeak = "外出吃饭前用酒精湿巾擦擦手更卫生。"
@@ -140,7 +140,7 @@ val bab264Stage7Part1Exercises = listOf(
         targetTranslation = "Saya membeli sepasang sepatu bot cokelat musim gugur yang mudah dipadukan.",
         targetHanzi = "我买了 一双 棕色 的 秋季 短靴 很 百搭",
         targetPinyin = "Wǒmǎile yìshuāng zōngsè de qiūjì duǎnxuē hěn bǎidā",
-        wordChips = listOf("我买了:Wǒmǎile", "一双:yìshuāng", "棕色:zōngsè", "的:de", "秋季:qiūjì", "短靴:duǎnxuē", "很:hěn", "百搭:bǎidā"),
+        wordChips = listOf("短靴:duǎnxuē", "百搭:bǎidā", "棕色:zōngsè", "很:hěn", "秋季:qiūjì", "一双:yìshuāng", "我买了:Wǒmǎile", "的:de"),
         correctAnswer = "我买了,一双,棕色,的,秋季,短靴,很,百搭",
         audioToSpeak = "我买了一双棕色的秋季短靴很百搭。"
     )
@@ -255,7 +255,7 @@ val bab264Stage7Part2Exercises = listOf(
         targetPinyin = "Kètīng zhèzhāng zōngsè píshāfā zuòzhe fēicháng róuruǎn shūshì",
         targetTranslation = "Sofa kulit warna cokelat di ruang tamu ini sangat empuk dan nyaman.",
         sentenceWithBlank = "Sofa kulit warna cokelat di ruang tamu ini sangat empuk dan nyaman. (arti 酒精 = ________)",
-        options = listOf("alkohol", "jiwa", "keyakinan teguh", "ajaib"),
+        options = listOf("keyakinan teguh", "alkohol", "jiwa", "ajaib"),
         correctAnswer = "alkohol",
         audioToSpeak = "客厅这张棕色皮沙发坐着非常柔软舒适。"
     ),
@@ -266,7 +266,7 @@ val bab264Stage7Part2Exercises = listOf(
         targetTranslation = "Sofa kulit warna cokelat di ruang tamu ini sangat empuk dan nyaman.",
         targetHanzi = "客厅 这张 棕色 皮沙发 坐着 非常 柔软 舒适",
         targetPinyin = "Kètīng zhèzhāng zōngsè píshāfā zuòzhe fēicháng róuruǎn shūshì",
-        wordChips = listOf("客厅:Kètīng", "这张:zhèzhāng", "棕色:zōngsè", "皮沙发:píshāfā", "坐着:zuòzhe", "非常:fēicháng", "柔软:róuruǎn", "舒适:shūshì"),
+        wordChips = listOf("皮沙发:píshāfā", "客厅:Kètīng", "柔软:róuruǎn", "舒适:shūshì", "棕色:zōngsè", "这张:zhèzhāng", "非常:fēicháng", "坐着:zuòzhe"),
         correctAnswer = "客厅,这张,棕色,皮沙发,坐着,非常,柔软,舒适",
         illustrationRes = 0,
         audioToSpeak = "客厅这张棕色皮沙发坐着非常柔软舒适。"
@@ -278,7 +278,7 @@ val bab264Stage7Part2Exercises = listOf(
         targetTranslation = "Kotak obat di rumah selalu sedia alkohol medis dan plester luka.",
         targetHanzi = "家里 药箱 常备 医用 酒精 和 创可贴",
         targetPinyin = "Jiālǐ yàoxiāng chángbèi yīyòng jiǔjīng hé chuāngkětiē",
-        wordChips = listOf("家里:Jiālǐ", "药箱:yàoxiāng", "常备:chángbèi", "医用:yīyòng", "酒精:jiǔjīng", "和:hé", "创可贴:chuāngkětiē"),
+        wordChips = listOf("常备:chángbèi", "家里:Jiālǐ", "创可贴:chuāngkětiē", "药箱:yàoxiāng", "医用:yīyòng", "和:hé", "酒精:jiǔjīng"),
         correctAnswer = "家里,药箱,常备,医用,酒精,和,创可贴",
         audioToSpeak = "家里药箱常备医用酒精和创可贴。"
     )

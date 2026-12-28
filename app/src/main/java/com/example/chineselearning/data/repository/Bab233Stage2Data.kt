@@ -117,7 +117,7 @@ val bab233Stage2Part1Exercises = listOf(
         targetPinyin = "Chǎnpǐn chūchǎng qián dōu jīngguò yángé jiǎnyàn",
         targetTranslation = "Sebelum keluar pabrik, produk melewati pemeriksaan ketat.",
         sentenceWithBlank = "Sebelum keluar pabrik, produk melewati pemeriksaan ketat. (arti 检验 = ________)",
-        options = listOf("memeriksa", "mengukur", "menguji", "akurat dan tepat"),
+        options = listOf("menguji", "mengukur", "akurat dan tepat", "memeriksa"),
         correctAnswer = "memeriksa",
         audioToSpeak = "产品出厂前都经过严格检验。"
     ),
@@ -128,7 +128,7 @@ val bab233Stage2Part1Exercises = listOf(
         targetTranslation = "Sebelum keluar pabrik, produk melewati pemeriksaan ketat.",
         targetHanzi = "产品 出厂 前 都 经过 严格 检验",
         targetPinyin = "Chǎnpǐn chūchǎng qián dōu jīngguò yángé jiǎnyàn",
-        wordChips = listOf("产品:Chǎnpǐn", "出厂:chūchǎng", "前:qián", "都:dōu", "经过:jīngguò", "严格:yángé", "检验:jiǎnyàn"),
+        wordChips = listOf("产品:Chǎnpǐn", "前:qián", "经过:jīngguò", "都:dōu", "出厂:chūchǎng", "严格:yángé", "检验:jiǎnyàn"),
         correctAnswer = "产品,出厂,前,都,经过,严格,检验",
         illustrationRes = 0,
         audioToSpeak = "产品出厂前都经过严格检验。"
@@ -140,7 +140,7 @@ val bab233Stage2Part1Exercises = listOf(
         targetTranslation = "Saat masuk akun, diperlukan verifikasi SMS ponsel.",
         targetHanzi = "登录 账号 时 需要 手机 短信 验证",
         targetPinyin = "Dēnglù zhànghào shí xūyào shǒujī duǎnxìn yànzhèng",
-        wordChips = listOf("登录:Dēnglù", "账号:zhànghào", "时:shí", "需要:xūyào", "手机:shǒujī", "短信:duǎnxìn", "验证:yànzhèng"),
+        wordChips = listOf("登录:Dēnglù", "账号:zhànghào", "短信:duǎnxìn", "时:shí", "验证:yànzhèng", "手机:shǒujī", "需要:xūyào"),
         correctAnswer = "登录,账号,时,需要,手机,短信,验证",
         audioToSpeak = "登录账号时需要手机短信验证。"
     )
@@ -255,7 +255,7 @@ val bab233Stage2Part2Exercises = listOf(
         targetPinyin = "Zhège xiāoxi yǐjīng dédào le guānfāng zhèngshí",
         targetTranslation = "Kabar ini sudah mendapatkan konfirmasi resmi.",
         sentenceWithBlank = "Kabar ini sudah mendapatkan konfirmasi resmi. (arti 验证 = ________)",
-        options = listOf("memverifikasi", "mengukur", "menguji", "akurat dan tepat"),
+        options = listOf("menguji", "akurat dan tepat", "mengukur", "memverifikasi"),
         correctAnswer = "memverifikasi",
         audioToSpeak = "这个消息已经得到了官方证实。"
     ),
@@ -266,7 +266,7 @@ val bab233Stage2Part2Exercises = listOf(
         targetTranslation = "Kabar ini sudah mendapatkan konfirmasi resmi.",
         targetHanzi = "这个 消息 已经 得到 了 官方 证实",
         targetPinyin = "Zhège xiāoxi yǐjīng dédào le guānfāng zhèngshí",
-        wordChips = listOf("这个:Zhège", "消息:xiāoxi", "已经:yǐjīng", "得到:dédào", "了:le", "官方:guānfāng", "证实:zhèngshí"),
+        wordChips = listOf("证实:zhèngshí", "这个:Zhège", "消息:xiāoxi", "已经:yǐjīng", "官方:guānfāng", "了:le", "得到:dédào"),
         correctAnswer = "这个,消息,已经,得到,了,官方,证实",
         illustrationRes = 0,
         audioToSpeak = "这个消息已经得到了官方证实。"
@@ -278,7 +278,7 @@ val bab233Stage2Part2Exercises = listOf(
         targetTranslation = "Kami memverifikasi gagasan ini dengan eksperimen.",
         targetHanzi = "我们 用 实验 验证 了 这个 想法",
         targetPinyin = "Wǒmen yòng shíyàn yànzhèng le zhège xiǎngfǎ",
-        wordChips = listOf("我们:Wǒmen", "用:yòng", "实验:shíyàn", "验证:yànzhèng", "了:le", "这个:zhège", "想法:xiǎngfǎ"),
+        wordChips = listOf("我们:Wǒmen", "这个:zhège", "验证:yànzhèng", "用:yòng", "实验:shíyàn", "了:le", "想法:xiǎngfǎ"),
         correctAnswer = "我们,用,实验,验证,了,这个,想法",
         audioToSpeak = "我们用实验验证了这个想法。"
     )

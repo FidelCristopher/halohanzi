@@ -117,7 +117,7 @@ val bab261Stage2Part1Exercises = listOf(
         targetPinyin = "Bìyè duōnián wǒ yīrán shífēn huáiniàn dàxué shíguāng",
         targetTranslation = "Bertahun-tahun setelah lulus, saya masih sangat mengenang masa kuliah.",
         sentenceWithBlank = "Bertahun-tahun setelah lulus, saya masih sangat mengenang masa kuliah. (arti 怀念 = ________)",
-        options = listOf("mengenang dengan rindu", "konsep", "alur pemikiran", "membayangkan"),
+        options = listOf("konsep", "mengenang dengan rindu", "membayangkan", "alur pemikiran"),
         correctAnswer = "mengenang dengan rindu",
         audioToSpeak = "毕业多年我依然十分怀念大学时光。"
     ),
@@ -128,7 +128,7 @@ val bab261Stage2Part1Exercises = listOf(
         targetTranslation = "Bertahun-tahun setelah lulus, saya masih sangat mengenang masa kuliah.",
         targetHanzi = "毕业 多年 我 依然 十分 怀念 大学 时光",
         targetPinyin = "Bìyè duōnián wǒ yīrán shífēn huáiniàn dàxué shíguāng",
-        wordChips = listOf("毕业:Bìyè", "多年:duōnián", "我:wǒ", "依然:yīrán", "十分:shífēn", "怀念:huáiniàn", "大学:dàxué", "时光:shíguāng"),
+        wordChips = listOf("十分:shífēn", "时光:shíguāng", "毕业:Bìyè", "多年:duōnián", "我:wǒ", "大学:dàxué", "怀念:huáiniàn", "依然:yīrán"),
         correctAnswer = "毕业,多年,我,依然,十分,怀念,大学,时光",
         illustrationRes = 0,
         audioToSpeak = "毕业多年我依然十分怀念大学时光。"
@@ -140,7 +140,7 @@ val bab261Stage2Part1Exercises = listOf(
         targetTranslation = "Setiap Festival Pertengahan Musim Gugur, perantau sangat merindukan keluarga.",
         targetHanzi = "每到 中秋节 游子 格外 思念 远方的 家人",
         targetPinyin = "Měidào Zhōngqiūjié yóuzǐ géwài sīniàn yuǎnfāngde jiārén",
-        wordChips = listOf("每到:Měidào", "中秋节:Zhōngqiūjié", "游子:yóuzǐ", "格外:géwài", "思念:sīniàn", "远方的:yuǎnfāngde", "家人:jiārén"),
+        wordChips = listOf("中秋节:Zhōngqiūjié", "家人:jiārén", "每到:Měidào", "游子:yóuzǐ", "格外:géwài", "远方的:yuǎnfāngde", "思念:sīniàn"),
         correctAnswer = "每到,中秋节,游子,格外,思念,远方的,家人",
         audioToSpeak = "每到中秋节游子格外思念远方的家人。"
     )
@@ -255,7 +255,7 @@ val bab261Stage2Part2Exercises = listOf(
         targetPinyin = "Xiǎoshíhou wǒ chángcháng huànxiǎng zìjǐ néngzài tiānshàng fēi",
         targetTranslation = "Waktu kecil saya sering berkhayal bisa terbang di langit.",
         sentenceWithBlank = "Waktu kecil saya sering berkhayal bisa terbang di langit. (arti 思念 = ________)",
-        options = listOf("merindukan", "konsep", "alur pemikiran", "membayangkan"),
+        options = listOf("membayangkan", "merindukan", "alur pemikiran", "konsep"),
         correctAnswer = "merindukan",
         audioToSpeak = "小时候我常常幻想自己能在天上飞。"
     ),
@@ -266,7 +266,7 @@ val bab261Stage2Part2Exercises = listOf(
         targetTranslation = "Waktu kecil saya sering berkhayal bisa terbang di langit.",
         targetHanzi = "小时候 我 常常 幻想 自己 能在 天上 飞",
         targetPinyin = "Xiǎoshíhou wǒ chángcháng huànxiǎng zìjǐ néngzài tiānshàng fēi",
-        wordChips = listOf("小时候:Xiǎoshíhou", "我:wǒ", "常常:chángcháng", "幻想:huànxiǎng", "自己:zìjǐ", "能在:néngzài", "天上:tiānshàng", "飞:fēi"),
+        wordChips = listOf("自己:zìjǐ", "幻想:huànxiǎng", "天上:tiānshàng", "飞:fēi", "我:wǒ", "小时候:Xiǎoshíhou", "能在:néngzài", "常常:chángcháng"),
         correctAnswer = "小时候,我,常常,幻想,自己,能在,天上,飞",
         illustrationRes = 0,
         audioToSpeak = "小时候我常常幻想自己能在天上飞。"
@@ -278,7 +278,7 @@ val bab261Stage2Part2Exercises = listOf(
         targetTranslation = "Teleponlah orang tua untuk mengungkapkan rasa rindu.",
         targetHanzi = "给 父母 打个 电话 表达 一下 思念 之情",
         targetPinyin = "Gěi fùmǔ dǎgè diànhuà biǎodá yíxià sīniàn zhīqíng",
-        wordChips = listOf("给:Gěi", "父母:fùmǔ", "打个:dǎgè", "电话:diànhuà", "表达:biǎodá", "一下:yíxià", "思念:sīniàn", "之情:zhīqíng"),
+        wordChips = listOf("表达:biǎodá", "一下:yíxià", "之情:zhīqíng", "父母:fùmǔ", "思念:sīniàn", "给:Gěi", "电话:diànhuà", "打个:dǎgè"),
         correctAnswer = "给,父母,打个,电话,表达,一下,思念,之情",
         audioToSpeak = "给父母打个电话表达一下思念之情。"
     )

@@ -117,7 +117,7 @@ val bab267Stage3Part1Exercises = listOf(
         targetPinyin = "Yǔqí zàijiā jiāolǜ bùrú lìkè xíngdòng qǐlái",
         targetTranslation = "Daripada cemas di rumah, lebih baik segera mulai bertindak.",
         sentenceWithBlank = "Daripada cemas di rumah, lebih baik segera mulai bertindak. (arti 与其 = ________)",
-        options = listOf("daripada", "meskipun", "kalaupun", "walaupun"),
+        options = listOf("meskipun", "kalaupun", "walaupun", "daripada"),
         correctAnswer = "daripada",
         audioToSpeak = "与其在家焦虑不如立刻行动起来。"
     ),
@@ -128,7 +128,7 @@ val bab267Stage3Part1Exercises = listOf(
         targetTranslation = "Daripada cemas di rumah, lebih baik segera mulai bertindak.",
         targetHanzi = "与其 在家 焦虑 不如 立刻 行动 起来",
         targetPinyin = "Yǔqí zàijiā jiāolǜ bùrú lìkè xíngdòng qǐlái",
-        wordChips = listOf("与其:Yǔqí", "在家:zàijiā", "焦虑:jiāolǜ", "不如:bùrú", "立刻:lìkè", "行动:xíngdòng", "起来:qǐlái"),
+        wordChips = listOf("在家:zàijiā", "行动:xíngdòng", "立刻:lìkè", "起来:qǐlái", "与其:Yǔqí", "不如:bùrú", "焦虑:jiāolǜ"),
         correctAnswer = "与其,在家,焦虑,不如,立刻,行动,起来",
         illustrationRes = 0,
         audioToSpeak = "与其在家焦虑不如立刻行动起来。"
@@ -140,7 +140,7 @@ val bab267Stage3Part1Exercises = listOf(
         targetTranslation = "Akhir pekan entah mendaki gunung atau membaca buku di perpustakaan.",
         targetHanzi = "周末 要么 去 爬山 要么 去 图书馆 看书",
         targetPinyin = "Zhōumò yàome qù páshān yàome qù túshūguǎn kànshū",
-        wordChips = listOf("周末:Zhōumò", "要么:yàome", "去:qù", "爬山:páshān", "要么:yàome", "去:qù", "图书馆:túshūguǎn", "看书:kànshū"),
+        wordChips = listOf("要么:yàome", "周末:Zhōumò", "爬山:páshān", "看书:kànshū", "图书馆:túshūguǎn", "去:qù", "要么:yàome", "去:qù"),
         correctAnswer = "周末,要么,去,爬山,要么,去,图书馆,看书",
         audioToSpeak = "周末要么去爬山要么去图书馆看书。"
     )
@@ -255,7 +255,7 @@ val bab267Stage3Part2Exercises = listOf(
         targetPinyin = "Chūmén dàibǎ yǔsǎn yǐmiǎn xiàwǔ tūrán xiàyǔ línshī",
         targetTranslation = "Bawa payung saat keluar agar tidak kehujanan jika sore tiba-tiba hujan.",
         sentenceWithBlank = "Bawa payung saat keluar agar tidak kehujanan jika sore tiba-tiba hujan. (arti 要么 = ________)",
-        options = listOf("entah... atau...", "meskipun", "kalaupun", "walaupun"),
+        options = listOf("meskipun", "kalaupun", "entah... atau...", "walaupun"),
         correctAnswer = "entah... atau...",
         audioToSpeak = "出门带把雨伞以免下午突然下雨淋湿。"
     ),
@@ -266,7 +266,7 @@ val bab267Stage3Part2Exercises = listOf(
         targetTranslation = "Bawa payung saat keluar agar tidak kehujanan jika sore tiba-tiba hujan.",
         targetHanzi = "出门 带把 雨伞 以免 下午 突然 下雨 淋湿",
         targetPinyin = "Chūmén dàibǎ yǔsǎn yǐmiǎn xiàwǔ tūrán xiàyǔ línshī",
-        wordChips = listOf("出门:Chūmén", "带把:dàibǎ", "雨伞:yǔsǎn", "以免:yǐmiǎn", "下午:xiàwǔ", "突然:tūrán", "下雨:xiàyǔ", "淋湿:línshī"),
+        wordChips = listOf("下午:xiàwǔ", "淋湿:línshī", "带把:dàibǎ", "雨伞:yǔsǎn", "下雨:xiàyǔ", "以免:yǐmiǎn", "出门:Chūmén", "突然:tūrán"),
         correctAnswer = "出门,带把,雨伞,以免,下午,突然,下雨,淋湿",
         illustrationRes = 0,
         audioToSpeak = "出门带把雨伞以免下午突然下雨淋湿。"
@@ -278,7 +278,7 @@ val bab267Stage3Part2Exercises = listOf(
         targetTranslation = "Mohon cadangkan berkas lebih awal agar tidak hilang bila komputer rusak.",
         targetHanzi = "请 提前 备份 文件 以免 电脑 故障 丢失",
         targetPinyin = "Qǐng tíqián bèifèn wénjiàn yǐmiǎn diànnǎo gùzhàng diūshī",
-        wordChips = listOf("请:Qǐng", "提前:tíqián", "备份:bèifèn", "文件:wénjiàn", "以免:yǐmiǎn", "电脑:diànnǎo", "故障:gùzhàng", "丢失:diūshī"),
+        wordChips = listOf("以免:yǐmiǎn", "丢失:diūshī", "提前:tíqián", "备份:bèifèn", "请:Qǐng", "文件:wénjiàn", "故障:gùzhàng", "电脑:diànnǎo"),
         correctAnswer = "请,提前,备份,文件,以免,电脑,故障,丢失",
         audioToSpeak = "请提前备份文件以免电脑故障丢失。"
     )

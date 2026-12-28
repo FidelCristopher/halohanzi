@@ -117,7 +117,7 @@ val bab249Stage4Part1Exercises = listOf(
         targetPinyin = "Wǒbǎ lǎoshī xiěde zhòngdiǎn jùzi chāozài bǐjìběn shàng",
         targetTranslation = "Saya menyalin kalimat penting dari guru ke buku catatan.",
         sentenceWithBlank = "Saya menyalin kalimat penting dari guru ke buku catatan. (arti 抄 = ________)",
-        options = listOf("menyalin catatan", "diplomasi", "dalam dan luar negeri", "interaksi sosial"),
+        options = listOf("menyalin catatan", "interaksi sosial", "diplomasi", "dalam dan luar negeri"),
         correctAnswer = "menyalin catatan",
         audioToSpeak = "我把老师写的重点句子抄在笔记本上。"
     ),
@@ -128,7 +128,7 @@ val bab249Stage4Part1Exercises = listOf(
         targetTranslation = "Saya menyalin kalimat penting dari guru ke buku catatan.",
         targetHanzi = "我把 老师 写的 重点 句子 抄在 笔记本 上",
         targetPinyin = "Wǒbǎ lǎoshī xiěde zhòngdiǎn jùzi chāozài bǐjìběn shàng",
-        wordChips = listOf("我把:Wǒbǎ", "老师:lǎoshī", "写的:xiěde", "重点:zhòngdiǎn", "句子:jùzi", "抄在:chāozài", "笔记本:bǐjìběn", "上:shàng"),
+        wordChips = listOf("笔记本:bǐjìběn", "重点:zhòngdiǎn", "句子:jùzi", "我把:Wǒbǎ", "上:shàng", "抄在:chāozài", "写的:xiěde", "老师:lǎoshī"),
         correctAnswer = "我把,老师,写的,重点,句子,抄在,笔记本,上",
         illustrationRes = 0,
         audioToSpeak = "我把老师写的重点句子抄在笔记本上。"
@@ -140,7 +140,7 @@ val bab249Stage4Part1Exercises = listOf(
         targetTranslation = "Besok pagi saya naik kereta cepat ke Shanghai untuk dinas.",
         targetHanzi = "明天 早上 我 乘 高铁 去 上海 出差",
         targetPinyin = "Míngtiān zǎoshang wǒ chéng gāotiě qù Shànghǎi chūchāi",
-        wordChips = listOf("明天:Míngtiān", "早上:zǎoshang", "我:wǒ", "乘:chéng", "高铁:gāotiě", "去:qù", "上海:Shànghǎi", "出差:chūchāi"),
+        wordChips = listOf("去:qù", "乘:chéng", "明天:Míngtiān", "我:wǒ", "上海:Shànghǎi", "出差:chūchāi", "早上:zǎoshang", "高铁:gāotiě"),
         correctAnswer = "明天,早上,我,乘,高铁,去,上海,出差",
         audioToSpeak = "明天早上我乘高铁去上海出差。"
     )
@@ -255,7 +255,7 @@ val bab249Stage4Part2Exercises = listOf(
         targetPinyin = "Tā yǒnggǎnde mài chūle chuàngyè de dìyībù",
         targetTranslation = "Dia dengan berani melangkahkan langkah pertama berwirausaha.",
         sentenceWithBlank = "Dia dengan berani melangkahkan langkah pertama berwirausaha. (arti 乘 = ________)",
-        options = listOf("naik kendaraan", "diplomasi", "dalam dan luar negeri", "interaksi sosial"),
+        options = listOf("diplomasi", "dalam dan luar negeri", "naik kendaraan", "interaksi sosial"),
         correctAnswer = "naik kendaraan",
         audioToSpeak = "他勇敢地迈出了创业的第一步。"
     ),
@@ -266,7 +266,7 @@ val bab249Stage4Part2Exercises = listOf(
         targetTranslation = "Dia dengan berani melangkahkan langkah pertama berwirausaha.",
         targetHanzi = "他 勇敢地 迈 出了 创业 的 第一步",
         targetPinyin = "Tā yǒnggǎnde mài chūle chuàngyè de dìyībù",
-        wordChips = listOf("他:Tā", "勇敢地:yǒnggǎnde", "迈:mài", "出了:chūle", "创业:chuàngyè", "的:de", "第一步:dìyībù"),
+        wordChips = listOf("创业:chuàngyè", "他:Tā", "迈:mài", "勇敢地:yǒnggǎnde", "的:de", "第一步:dìyībù", "出了:chūle"),
         correctAnswer = "他,勇敢地,迈,出了,创业,的,第一步",
         illustrationRes = 0,
         audioToSpeak = "他勇敢地迈出了创业的第一步。"
@@ -278,7 +278,7 @@ val bab249Stage4Part2Exercises = listOf(
         targetTranslation = "Saat jam pulang kerja, naik MRT lebih hemat waktu daripada menyetir.",
         targetHanzi = "下班 高峰期 乘 地铁 比 开车 更 省时间",
         targetPinyin = "Xiàbān gāofēngqī chéng dìtiě bǐ kāichē gèng shěngshíjiān",
-        wordChips = listOf("下班:Xiàbān", "高峰期:gāofēngqī", "乘:chéng", "地铁:dìtiě", "比:bǐ", "开车:kāichē", "更:gèng", "省时间:shěngshíjiān"),
+        wordChips = listOf("下班:Xiàbān", "乘:chéng", "地铁:dìtiě", "高峰期:gāofēngqī", "省时间:shěngshíjiān", "更:gèng", "开车:kāichē", "比:bǐ"),
         correctAnswer = "下班,高峰期,乘,地铁,比,开车,更,省时间",
         audioToSpeak = "下班高峰期乘地铁比开车更省时间。"
     )

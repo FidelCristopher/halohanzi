@@ -117,7 +117,7 @@ val bab275Stage5Part1Exercises = listOf(
         targetPinyin = "Zhège chuàngxīn tí'àn hěnkuài huòdéle shàngjí de pīzhǔn",
         targetTranslation = "Proposal inovasi ini segera mendapat persetujuan dari atasan.",
         sentenceWithBlank = "Proposal inovasi ini segera mendapat persetujuan dari atasan. (arti 上级 = ________)",
-        options = listOf("atasan", "menguasai dengan mahir", "konsisten", "tingkatan"),
+        options = listOf("konsisten", "tingkatan", "menguasai dengan mahir", "atasan"),
         correctAnswer = "atasan",
         audioToSpeak = "这个创新提案很快获得了上级的批准。"
     ),
@@ -128,7 +128,7 @@ val bab275Stage5Part1Exercises = listOf(
         targetTranslation = "Proposal inovasi ini segera mendapat persetujuan dari atasan.",
         targetHanzi = "这个 创新 提案 很快 获得了 上级 的 批准",
         targetPinyin = "Zhège chuàngxīn tí'àn hěnkuài huòdéle shàngjí de pīzhǔn",
-        wordChips = listOf("这个:Zhège", "创新:chuàngxīn", "提案:tí'àn", "很快:hěnkuài", "获得了:huòdéle", "上级:shàngjí", "的:de", "批准:pīzhǔn"),
+        wordChips = listOf("上级:shàngjí", "很快:hěnkuài", "获得了:huòdéle", "批准:pīzhǔn", "这个:Zhège", "创新:chuàngxīn", "的:de", "提案:tí'àn"),
         correctAnswer = "这个,创新,提案,很快,获得了,上级,的,批准",
         illustrationRes = 0,
         audioToSpeak = "这个创新提案很快获得了上级的批准。"
@@ -140,7 +140,7 @@ val bab275Stage5Part1Exercises = listOf(
         targetTranslation = "Terima kasih atas segala pengaturan penuh perhatian yang kamu lakukan.",
         targetHanzi = "谢谢 你为 我所 做 的 一切 贴心 安排",
         targetPinyin = "Xièxie nǐwèi wǒsuǒ zuò de yíqiè tiēxīn ānpái",
-        wordChips = listOf("谢谢:Xièxie", "你为:nǐwèi", "我所:wǒsuǒ", "做:zuò", "的:de", "一切:yíqiè", "贴心:tiēxīn", "安排:ānpái"),
+        wordChips = listOf("我所:wǒsuǒ", "一切:yíqiè", "的:de", "谢谢:Xièxie", "做:zuò", "贴心:tiēxīn", "安排:ānpái", "你为:nǐwèi"),
         correctAnswer = "谢谢,你为,我所,做,的,一切,贴心,安排",
         audioToSpeak = "谢谢你为我所做的一切贴心安排。"
     )
@@ -266,7 +266,7 @@ val bab275Stage5Part2Exercises = listOf(
         targetTranslation = "Kakak suka olahraga, sedangkan adik lebih suka membaca buku dengan tenang.",
         targetHanzi = "哥哥 喜欢 运动 弟弟 则更 喜欢 安静 看书",
         targetPinyin = "Gēge xǐhuan yùndòng dìdi zégèng xǐhuan ānjìng kànshū",
-        wordChips = listOf("哥哥:Gēge", "喜欢:xǐhuan", "运动:yùndòng", "弟弟:dìdi", "则更:zégèng", "喜欢:xǐhuan", "安静:ānjìng", "看书:kànshū"),
+        wordChips = listOf("则更:zégèng", "哥哥:Gēge", "喜欢:xǐhuan", "喜欢:xǐhuan", "运动:yùndòng", "安静:ānjìng", "看书:kànshū", "弟弟:dìdi"),
         correctAnswer = "哥哥,喜欢,运动,弟弟,则更,喜欢,安静,看书",
         illustrationRes = 0,
         audioToSpeak = "哥哥喜欢运动弟弟则更喜欢安静看书。"
@@ -278,7 +278,7 @@ val bab275Stage5Part2Exercises = listOf(
         targetTranslation = "Setiap usaha yang kamu curahkan pasti akan membuahkan hasil.",
         targetHanzi = "你 所 付出的 每一份 努力 都 会 开花结果",
         targetPinyin = "Nǐ suǒ fùchūde měiyífèn nǔlì dōu huì kāihuājiēguǒ",
-        wordChips = listOf("你:Nǐ", "所:suǒ", "付出的:fùchūde", "每一份:měiyífèn", "努力:nǔlì", "都:dōu", "会:huì", "开花结果:kāihuājiēguǒ"),
+        wordChips = listOf("会:huì", "开花结果:kāihuājiēguǒ", "每一份:měiyífèn", "付出的:fùchūde", "你:Nǐ", "努力:nǔlì", "所:suǒ", "都:dōu"),
         correctAnswer = "你,所,付出的,每一份,努力,都,会,开花结果",
         audioToSpeak = "你所付出的每一份努力都会开花结果。"
     )

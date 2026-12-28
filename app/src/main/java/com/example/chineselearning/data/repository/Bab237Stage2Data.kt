@@ -117,7 +117,7 @@ val bab237Stage2Part1Exercises = listOf(
         targetPinyin = "Mǎi tuántǐ ménpiào kěyǐ xiǎngshòu bāzhé yōuhuì",
         targetTranslation = "Membeli tiket rombongan bisa mendapat diskon dua puluh persen.",
         sentenceWithBlank = "Membeli tiket rombongan bisa mendapat diskon dua puluh persen. (arti 团体 = ________)",
-        options = listOf("kelompok", "grup perusahaan", "menggabungkan", "mengelola"),
+        options = listOf("menggabungkan", "mengelola", "kelompok", "grup perusahaan"),
         correctAnswer = "kelompok",
         audioToSpeak = "买团体门票可以享受八折优惠。"
     ),
@@ -128,7 +128,7 @@ val bab237Stage2Part1Exercises = listOf(
         targetTranslation = "Membeli tiket rombongan bisa mendapat diskon dua puluh persen.",
         targetHanzi = "买 团体 门票 可以 享受 八折 优惠",
         targetPinyin = "Mǎi tuántǐ ménpiào kěyǐ xiǎngshòu bāzhé yōuhuì",
-        wordChips = listOf("买:Mǎi", "团体:tuántǐ", "门票:ménpiào", "可以:kěyǐ", "享受:xiǎngshòu", "八折:bāzhé", "优惠:yōuhuì"),
+        wordChips = listOf("可以:kěyǐ", "八折:bāzhé", "买:Mǎi", "团体:tuántǐ", "优惠:yōuhuì", "享受:xiǎngshòu", "门票:ménpiào"),
         correctAnswer = "买,团体,门票,可以,享受,八折,优惠",
         illustrationRes = 0,
         audioToSpeak = "买团体门票可以享受八折优惠。"
@@ -140,7 +140,7 @@ val bab237Stage2Part1Exercises = listOf(
         targetTranslation = "Festival Pertengahan Musim Gugur adalah hari baik berkumpulnya seluruh keluarga.",
         targetHanzi = "中秋节 是 全家人 团圆 的 好 日子",
         targetPinyin = "Zhōngqiūjié shì quánjiārén tuányuán de hǎo rìzi",
-        wordChips = listOf("中秋节:Zhōngqiūjié", "是:shì", "全家人:quánjiārén", "团圆:tuányuán", "的:de", "好:hǎo", "日子:rìzi"),
+        wordChips = listOf("团圆:tuányuán", "中秋节:Zhōngqiūjié", "是:shì", "全家人:quánjiārén", "日子:rìzi", "的:de", "好:hǎo"),
         correctAnswer = "中秋节,是,全家人,团圆,的,好,日子",
         audioToSpeak = "中秋节是全家人团圆的好日子。"
     )
@@ -255,7 +255,7 @@ val bab237Stage2Part2Exercises = listOf(
         targetPinyin = "Lǎo shīfu nàixīnde jiāo túdì zuò mùgōng",
         targetTranslation = "Pengrajin senior dengan sabar mengajari muridnya bertukang kayu.",
         sentenceWithBlank = "Pengrajin senior dengan sabar mengajari muridnya bertukang kayu. (arti 团圆 = ________)",
-        options = listOf("berkumpul kembali", "grup perusahaan", "menggabungkan", "mengelola"),
+        options = listOf("mengelola", "menggabungkan", "berkumpul kembali", "grup perusahaan"),
         correctAnswer = "berkumpul kembali",
         audioToSpeak = "老师傅耐心地教徒弟做木工。"
     ),
@@ -266,7 +266,7 @@ val bab237Stage2Part2Exercises = listOf(
         targetTranslation = "Pengrajin senior dengan sabar mengajari muridnya bertukang kayu.",
         targetHanzi = "老 师傅 耐心地 教 徒弟 做 木工",
         targetPinyin = "Lǎo shīfu nàixīnde jiāo túdì zuò mùgōng",
-        wordChips = listOf("老:Lǎo", "师傅:shīfu", "耐心地:nàixīnde", "教:jiāo", "徒弟:túdì", "做:zuò", "木工:mùgōng"),
+        wordChips = listOf("木工:mùgōng", "徒弟:túdì", "耐心地:nàixīnde", "老:Lǎo", "教:jiāo", "师傅:shīfu", "做:zuò"),
         correctAnswer = "老,师傅,耐心地,教,徒弟,做,木工",
         illustrationRes = 0,
         audioToSpeak = "老师傅耐心地教徒弟做木工。"
@@ -278,7 +278,7 @@ val bab237Stage2Part2Exercises = listOf(
         targetTranslation = "Saat Tahun Baru Imlek, semua orang berharap pulang berkumpul bersama keluarga.",
         targetHanzi = "春节 时 大家 都 盼望 回家 团圆",
         targetPinyin = "Chūnjié shí dàjiā dōu pànwàng huíjiā tuányuán",
-        wordChips = listOf("春节:Chūnjié", "时:shí", "大家:dàjiā", "都:dōu", "盼望:pànwàng", "回家:huíjiā", "团圆:tuányuán"),
+        wordChips = listOf("盼望:pànwàng", "大家:dàjiā", "春节:Chūnjié", "团圆:tuányuán", "回家:huíjiā", "都:dōu", "时:shí"),
         correctAnswer = "春节,时,大家,都,盼望,回家,团圆",
         audioToSpeak = "春节时大家都盼望回家团圆。"
     )

@@ -117,7 +117,7 @@ val bab268Stage7Part1Exercises = listOf(
         targetPinyin = "Huànle yígè jìyìmián zhěntou zuówǎn shuìde tèbié xiāng",
         targetTranslation = "Mengganti bantal busa memori membuat tidur semalam sangat nyenyak.",
         sentenceWithBlank = "Mengganti bantal busa memori membuat tidur semalam sangat nyenyak. (arti 枕头 = ________)",
-        options = listOf("bantal", "sangat amat", "ekstrem", "hebat"),
+        options = listOf("ekstrem", "sangat amat", "bantal", "hebat"),
         correctAnswer = "bantal",
         audioToSpeak = "换了一个记忆棉枕头昨晚睡得特别香。"
     ),
@@ -128,7 +128,7 @@ val bab268Stage7Part1Exercises = listOf(
         targetTranslation = "Mengganti bantal busa memori membuat tidur semalam sangat nyenyak.",
         targetHanzi = "换了 一个 记忆棉 枕头 昨晚 睡得 特别 香",
         targetPinyin = "Huànle yígè jìyìmián zhěntou zuówǎn shuìde tèbié xiāng",
-        wordChips = listOf("换了:Huànle", "一个:yígè", "记忆棉:jìyìmián", "枕头:zhěntou", "昨晚:zuówǎn", "睡得:shuìde", "特别:tèbié", "香:xiāng"),
+        wordChips = listOf("香:xiāng", "特别:tèbié", "枕头:zhěntou", "记忆棉:jìyìmián", "一个:yígè", "换了:Huànle", "睡得:shuìde", "昨晚:zuówǎn"),
         correctAnswer = "换了,一个,记忆棉,枕头,昨晚,睡得,特别,香",
         illustrationRes = 0,
         audioToSpeak = "换了一个记忆棉枕头昨晚睡得特别香。"
@@ -140,7 +140,7 @@ val bab268Stage7Part1Exercises = listOf(
         targetTranslation = "Supnya terlalu panas, diminum terburu-buru jadi lidah kepanasan.",
         targetHanzi = "汤 太烫 喝得 太急 不小心 烫到 舌头 了",
         targetPinyin = "Tāng tàitàng hēde tàijí bùxiǎoxīn tàngdào shétou le",
-        wordChips = listOf("汤:Tāng", "太烫:tàitàng", "喝得:hēde", "太急:tàijí", "不小心:bùxiǎoxīn", "烫到:tàngdào", "舌头:shétou", "了:le"),
+        wordChips = listOf("不小心:bùxiǎoxīn", "舌头:shétou", "汤:Tāng", "太急:tàijí", "喝得:hēde", "烫到:tàngdào", "太烫:tàitàng", "了:le"),
         correctAnswer = "汤,太烫,喝得,太急,不小心,烫到,舌头,了",
         audioToSpeak = "汤太烫喝得太急不小心烫到舌头了。"
     )
@@ -255,7 +255,7 @@ val bab268Stage7Part2Exercises = listOf(
         targetPinyin = "Zhōumò tiānqì hǎobǎ bèizi hé zhěntou náchūqù shàishai",
         targetTranslation = "Akhir pekan cuaca cerah, jemur selimut dan bantal di luar.",
         sentenceWithBlank = "Akhir pekan cuaca cerah, jemur selimut dan bantal di luar. (arti 枕头 = ________)",
-        options = listOf("bantal", "sangat amat", "ekstrem", "hebat"),
+        options = listOf("hebat", "ekstrem", "sangat amat", "bantal"),
         correctAnswer = "bantal",
         audioToSpeak = "周末天气好把被子和枕头拿出去晒晒。"
     ),
@@ -266,7 +266,7 @@ val bab268Stage7Part2Exercises = listOf(
         targetTranslation = "Akhir pekan cuaca cerah, jemur selimut dan bantal di luar.",
         targetHanzi = "周末 天气 好把 被子 和 枕头 拿出去 晒晒",
         targetPinyin = "Zhōumò tiānqì hǎobǎ bèizi hé zhěntou náchūqù shàishai",
-        wordChips = listOf("周末:Zhōumò", "天气:tiānqì", "好把:hǎobǎ", "被子:bèizi", "和:hé", "枕头:zhěntou", "拿出去:náchūqù", "晒晒:shàishai"),
+        wordChips = listOf("被子:bèizi", "晒晒:shàishai", "拿出去:náchūqù", "好把:hǎobǎ", "枕头:zhěntou", "周末:Zhōumò", "和:hé", "天气:tiānqì"),
         correctAnswer = "周末,天气,好把,被子,和,枕头,拿出去,晒晒",
         illustrationRes = 0,
         audioToSpeak = "周末天气好把被子和枕头拿出去晒晒。"
@@ -278,7 +278,7 @@ val bab268Stage7Part2Exercises = listOf(
         targetTranslation = "Saat berobat ke tabib Tiongkok, dokter sering meminta pasien menjulurkan lidah.",
         targetHanzi = "看中医 时 医生 常常 让 病人 伸出 舌头",
         targetPinyin = "KànZhōngyī shí yīshēng chángcháng ràng bìngrén shēnchū shétou",
-        wordChips = listOf("看中医:KànZhōngyī", "时:shí", "医生:yīshēng", "常常:chángcháng", "让:ràng", "病人:bìngrén", "伸出:shēnchū", "舌头:shétou"),
+        wordChips = listOf("看中医:KànZhōngyī", "伸出:shēnchū", "时:shí", "常常:chángcháng", "医生:yīshēng", "舌头:shétou", "病人:bìngrén", "让:ràng"),
         correctAnswer = "看中医,时,医生,常常,让,病人,伸出,舌头",
         audioToSpeak = "看中医时医生常常让病人伸出舌头。"
     )

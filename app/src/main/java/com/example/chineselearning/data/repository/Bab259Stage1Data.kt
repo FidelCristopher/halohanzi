@@ -117,7 +117,7 @@ val bab259Stage1Part1Exercises = listOf(
         targetPinyin = "Tāzài zhèbù huàjù zhōng bànyǎn yíwèi shànliángde lǎoshī",
         targetTranslation = "Dia memerankan seorang guru yang baik hati dalam drama ini.",
         sentenceWithBlank = "Dia memerankan seorang guru yang baik hati dalam drama ini. (arti 扮演 = ________)",
-        options = listOf("memerankan tokoh", "pemeran utama", "naik ke atas panggung", "opera tradisional Tiongkok"),
+        options = listOf("pemeran utama", "memerankan tokoh", "naik ke atas panggung", "opera tradisional Tiongkok"),
         correctAnswer = "memerankan tokoh",
         audioToSpeak = "她在这部话剧中扮演一位善良的老师。"
     ),
@@ -128,7 +128,7 @@ val bab259Stage1Part1Exercises = listOf(
         targetTranslation = "Dia memerankan seorang guru yang baik hati dalam drama ini.",
         targetHanzi = "她在 这部 话剧 中 扮演 一位 善良的 老师",
         targetPinyin = "Tāzài zhèbù huàjù zhōng bànyǎn yíwèi shànliángde lǎoshī",
-        wordChips = listOf("她在:Tāzài", "这部:zhèbù", "话剧:huàjù", "中:zhōng", "扮演:bànyǎn", "一位:yíwèi", "善良的:shànliángde", "老师:lǎoshī"),
+        wordChips = listOf("中:zhōng", "她在:Tāzài", "这部:zhèbù", "老师:lǎoshī", "一位:yíwèi", "话剧:huàjù", "扮演:bànyǎn", "善良的:shànliángde"),
         correctAnswer = "她在,这部,话剧,中,扮演,一位,善良的,老师",
         illustrationRes = 0,
         audioToSpeak = "她在这部话剧中扮演一位善良的老师。"
@@ -140,7 +140,7 @@ val bab259Stage1Part1Exercises = listOf(
         targetTranslation = "Film baru ini dibintangi oleh dua aktor berbakat.",
         targetHanzi = "这部 新 电影 由 两位 实力派 演员 主演",
         targetPinyin = "Zhèbù xīn diànyǐng yóu liǎngwèi shílìpài yǎnyuán zhǔyǎn",
-        wordChips = listOf("这部:Zhèbù", "新:xīn", "电影:diànyǐng", "由:yóu", "两位:liǎngwèi", "实力派:shílìpài", "演员:yǎnyuán", "主演:zhǔyǎn"),
+        wordChips = listOf("这部:Zhèbù", "实力派:shílìpài", "演员:yǎnyuán", "由:yóu", "两位:liǎngwèi", "主演:zhǔyǎn", "电影:diànyǐng", "新:xīn"),
         correctAnswer = "这部,新,电影,由,两位,实力派,演员,主演",
         audioToSpeak = "这部新电影由两位实力派演员主演。"
     )
@@ -255,7 +255,7 @@ val bab259Stage1Part2Exercises = listOf(
         targetPinyin = "Dìyīcì shàngtái yǎnjiǎng shí wǒ xīnlǐ yǒudiǎn jǐnzhāng",
         targetTranslation = "Pertama kali naik panggung berpidato, hati saya agak gugup.",
         sentenceWithBlank = "Pertama kali naik panggung berpidato, hati saya agak gugup. (arti 主演 = ________)",
-        options = listOf("pemeran utama", "memerankan tokoh", "naik ke atas panggung", "opera tradisional Tiongkok"),
+        options = listOf("naik ke atas panggung", "opera tradisional Tiongkok", "memerankan tokoh", "pemeran utama"),
         correctAnswer = "pemeran utama",
         audioToSpeak = "第一次上台演讲时我心里有点紧张。"
     ),
@@ -266,7 +266,7 @@ val bab259Stage1Part2Exercises = listOf(
         targetTranslation = "Pertama kali naik panggung berpidato, hati saya agak gugup.",
         targetHanzi = "第一次 上台 演讲 时 我 心里 有点 紧张",
         targetPinyin = "Dìyīcì shàngtái yǎnjiǎng shí wǒ xīnlǐ yǒudiǎn jǐnzhāng",
-        wordChips = listOf("第一次:Dìyīcì", "上台:shàngtái", "演讲:yǎnjiǎng", "时:shí", "我:wǒ", "心里:xīnlǐ", "有点:yǒudiǎn", "紧张:jǐnzhāng"),
+        wordChips = listOf("时:shí", "演讲:yǎnjiǎng", "心里:xīnlǐ", "有点:yǒudiǎn", "上台:shàngtái", "第一次:Dìyīcì", "我:wǒ", "紧张:jǐnzhāng"),
         correctAnswer = "第一次,上台,演讲,时,我,心里,有点,紧张",
         illustrationRes = 0,
         audioToSpeak = "第一次上台演讲时我心里有点紧张。"
@@ -278,7 +278,7 @@ val bab259Stage1Part2Exercises = listOf(
         targetTranslation = "Keluarga memainkan peran penting dalam tumbuh kembang anak.",
         targetHanzi = "家庭 在 孩子 成长 中 扮演 重要 角色",
         targetPinyin = "Jiātíng zài háizi chéngzhǎng zhōng bànyǎn zhòngyào juésè",
-        wordChips = listOf("家庭:Jiātíng", "在:zài", "孩子:háizi", "成长:chéngzhǎng", "中:zhōng", "扮演:bànyǎn", "重要:zhòngyào", "角色:juésè"),
+        wordChips = listOf("家庭:Jiātíng", "中:zhōng", "在:zài", "扮演:bànyǎn", "角色:juésè", "重要:zhòngyào", "成长:chéngzhǎng", "孩子:háizi"),
         correctAnswer = "家庭,在,孩子,成长,中,扮演,重要,角色",
         audioToSpeak = "家庭在孩子成长中扮演重要角色。"
     )

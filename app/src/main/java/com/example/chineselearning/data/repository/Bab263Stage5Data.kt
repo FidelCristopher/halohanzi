@@ -117,7 +117,7 @@ val bab263Stage5Part1Exercises = listOf(
         targetPinyin = "Yóuyú dàwù fēnglù hùwài huódòng bèipò línshí qǔxiāo",
         targetTranslation = "Akibat kabut tebal menutup jalan, acara luar ruangan terpaksa dibatalkan.",
         sentenceWithBlank = "Akibat kabut tebal menutup jalan, acara luar ruangan terpaksa dibatalkan. (arti 被迫 = ________)",
-        options = listOf("terpaksa", "klasik", "istana", "warisan budaya"),
+        options = listOf("istana", "terpaksa", "klasik", "warisan budaya"),
         correctAnswer = "terpaksa",
         audioToSpeak = "由于大雾封路户外活动被迫临时取消。"
     ),
@@ -128,7 +128,7 @@ val bab263Stage5Part1Exercises = listOf(
         targetTranslation = "Akibat kabut tebal menutup jalan, acara luar ruangan terpaksa dibatalkan.",
         targetHanzi = "由于 大雾 封路 户外 活动 被迫 临时 取消",
         targetPinyin = "Yóuyú dàwù fēnglù hùwài huódòng bèipò línshí qǔxiāo",
-        wordChips = listOf("由于:Yóuyú", "大雾:dàwù", "封路:fēnglù", "户外:hùwài", "活动:huódòng", "被迫:bèipò", "临时:línshí", "取消:qǔxiāo"),
+        wordChips = listOf("临时:línshí", "户外:hùwài", "取消:qǔxiāo", "封路:fēnglù", "由于:Yóuyú", "活动:huódòng", "大雾:dàwù", "被迫:bèipò"),
         correctAnswer = "由于,大雾,封路,户外,活动,被迫,临时,取消",
         illustrationRes = 0,
         audioToSpeak = "由于大雾封路户外活动被迫临时取消。"
@@ -140,7 +140,7 @@ val bab263Stage5Part1Exercises = listOf(
         targetTranslation = "Permukaan danau yang tenang bagaikan sebuah cermin raksasa.",
         targetHanzi = "平静 的 湖面 犹如 一面 巨大的 镜子",
         targetPinyin = "Píngjìng de húmiàn yóurú yímiàn jùdàde jìngzi",
-        wordChips = listOf("平静:Píngjìng", "的:de", "湖面:húmiàn", "犹如:yóurú", "一面:yímiàn", "巨大的:jùdàde", "镜子:jìngzi"),
+        wordChips = listOf("的:de", "湖面:húmiàn", "犹如:yóurú", "平静:Píngjìng", "一面:yímiàn", "巨大的:jùdàde", "镜子:jìngzi"),
         correctAnswer = "平静,的,湖面,犹如,一面,巨大的,镜子",
         audioToSpeak = "平静的湖面犹如一面巨大的镜子。"
     )
@@ -255,7 +255,7 @@ val bab263Stage5Part2Exercises = listOf(
         targetPinyin = "Bǎzhèduàn wénzì fùzhì hòu zhāntiē dào wéndàng lǐ",
         targetTranslation = "Salin paragraf ini lalu tempelkan ke dalam dokumen.",
         sentenceWithBlank = "Salin paragraf ini lalu tempelkan ke dalam dokumen. (arti 犹如 = ________)",
-        options = listOf("bagaikan", "klasik", "istana", "warisan budaya"),
+        options = listOf("klasik", "bagaikan", "istana", "warisan budaya"),
         correctAnswer = "bagaikan",
         audioToSpeak = "把这段文字复制后粘贴到文档里。"
     ),
@@ -266,7 +266,7 @@ val bab263Stage5Part2Exercises = listOf(
         targetTranslation = "Salin paragraf ini lalu tempelkan ke dalam dokumen.",
         targetHanzi = "把这段 文字 复制 后 粘贴 到 文档 里",
         targetPinyin = "Bǎzhèduàn wénzì fùzhì hòu zhāntiē dào wéndàng lǐ",
-        wordChips = listOf("把这段:Bǎzhèduàn", "文字:wénzì", "复制:fùzhì", "后:hòu", "粘贴:zhāntiē", "到:dào", "文档:wéndàng", "里:lǐ"),
+        wordChips = listOf("后:hòu", "到:dào", "粘贴:zhāntiē", "文字:wénzì", "把这段:Bǎzhèduàn", "复制:fùzhì", "文档:wéndàng", "里:lǐ"),
         correctAnswer = "把这段,文字,复制,后,粘贴,到,文档,里",
         illustrationRes = 0,
         audioToSpeak = "把这段文字复制后粘贴到文档里。"
@@ -278,7 +278,7 @@ val bab263Stage5Part2Exercises = listOf(
         targetTranslation = "Angin semi bertiup, bunga persik di bukit bagaikan awan merah muda.",
         targetHanzi = "春风 吹过 满山 桃花 犹如 粉色的 云霞",
         targetPinyin = "Chūnfēng chuīguò mǎnshān táohuā yóurú fěnsède yúnxiá",
-        wordChips = listOf("春风:Chūnfēng", "吹过:chuīguò", "满山:mǎnshān", "桃花:táohuā", "犹如:yóurú", "粉色的:fěnsède", "云霞:yúnxiá"),
+        wordChips = listOf("满山:mǎnshān", "云霞:yúnxiá", "桃花:táohuā", "吹过:chuīguò", "犹如:yóurú", "春风:Chūnfēng", "粉色的:fěnsède"),
         correctAnswer = "春风,吹过,满山,桃花,犹如,粉色的,云霞",
         audioToSpeak = "春风吹过满山桃花犹如粉色的云霞。"
     )

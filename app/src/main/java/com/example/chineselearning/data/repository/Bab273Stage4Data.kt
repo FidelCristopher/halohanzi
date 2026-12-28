@@ -117,7 +117,7 @@ val bab273Stage4Part1Exercises = listOf(
         targetPinyin = "Xǔduō zhuānjiā fēicháng kànhǎo xīnnéngyuán chǎnyè de wèilái",
         targetTranslation = "Banyak pakar sangat optimis terhadap masa depan industri energi baru.",
         sentenceWithBlank = "Banyak pakar sangat optimis terhadap masa depan industri energi baru. (arti 看好 = ________)",
-        options = listOf("optimis", "idiom", "lancar jaya tanpa hambatan", "serba bisa"),
+        options = listOf("lancar jaya tanpa hambatan", "serba bisa", "optimis", "idiom"),
         correctAnswer = "optimis",
         audioToSpeak = "许多专家非常看好新能源产业的未来。"
     ),
@@ -128,7 +128,7 @@ val bab273Stage4Part1Exercises = listOf(
         targetTranslation = "Banyak pakar sangat optimis terhadap masa depan industri energi baru.",
         targetHanzi = "许多 专家 非常 看好 新能源 产业 的 未来",
         targetPinyin = "Xǔduō zhuānjiā fēicháng kànhǎo xīnnéngyuán chǎnyè de wèilái",
-        wordChips = listOf("许多:Xǔduō", "专家:zhuānjiā", "非常:fēicháng", "看好:kànhǎo", "新能源:xīnnéngyuán", "产业:chǎnyè", "的:de", "未来:wèilái"),
+        wordChips = listOf("许多:Xǔduō", "专家:zhuānjiā", "的:de", "新能源:xīnnéngyuán", "看好:kànhǎo", "未来:wèilái", "产业:chǎnyè", "非常:fēicháng"),
         correctAnswer = "许多,专家,非常,看好,新能源,产业,的,未来",
         illustrationRes = 0,
         audioToSpeak = "许多专家非常看好新能源产业的未来。"
@@ -140,7 +140,7 @@ val bab273Stage4Part1Exercises = listOf(
         targetTranslation = "Berangkat lebih awal, kalaupun macet tidak sampai terlambat.",
         targetHanzi = "出门 早点 走 就算 堵车 也 不至于 迟到",
         targetPinyin = "Chūmén zǎodiǎn zǒu jiùsuàn dǔchē yě búzhìyú chídào",
-        wordChips = listOf("出门:Chūmén", "早点:zǎodiǎn", "走:zǒu", "就算:jiùsuàn", "堵车:dǔchē", "也:yě", "不至于:búzhìyú", "迟到:chídào"),
+        wordChips = listOf("堵车:dǔchē", "出门:Chūmén", "走:zǒu", "迟到:chídào", "不至于:búzhìyú", "就算:jiùsuàn", "也:yě", "早点:zǎodiǎn"),
         correctAnswer = "出门,早点,走,就算,堵车,也,不至于,迟到",
         audioToSpeak = "出门早点走就算堵车也不至于迟到。"
     )
@@ -255,7 +255,7 @@ val bab273Stage4Part2Exercises = listOf(
         targetPinyin = "Wǎngshàng yùdào mòshēng liànjiēbié luàndiǎn yǐmiǎn shàngdàng shòupiàn",
         targetTranslation = "Jangan sembarang klik tautan asing di internet agar tidak tertipu.",
         sentenceWithBlank = "Jangan sembarang klik tautan asing di internet agar tidak tertipu. (arti 不至于 = ________)",
-        options = listOf("tidak sampai", "idiom", "lancar jaya tanpa hambatan", "serba bisa"),
+        options = listOf("idiom", "serba bisa", "lancar jaya tanpa hambatan", "tidak sampai"),
         correctAnswer = "tidak sampai",
         audioToSpeak = "网上遇到陌生链接别乱点以免上当受骗。"
     ),
@@ -266,7 +266,7 @@ val bab273Stage4Part2Exercises = listOf(
         targetTranslation = "Jangan sembarang klik tautan asing di internet agar tidak tertipu.",
         targetHanzi = "网上 遇到 陌生 链接别 乱点 以免 上当 受骗",
         targetPinyin = "Wǎngshàng yùdào mòshēng liànjiēbié luàndiǎn yǐmiǎn shàngdàng shòupiàn",
-        wordChips = listOf("网上:Wǎngshàng", "遇到:yùdào", "陌生:mòshēng", "链接别:liànjiēbié", "乱点:luàndiǎn", "以免:yǐmiǎn", "上当:shàngdàng", "受骗:shòupiàn"),
+        wordChips = listOf("上当:shàngdàng", "陌生:mòshēng", "乱点:luàndiǎn", "链接别:liànjiēbié", "网上:Wǎngshàng", "受骗:shòupiàn", "以免:yǐmiǎn", "遇到:yùdào"),
         correctAnswer = "网上,遇到,陌生,链接别,乱点,以免,上当,受骗",
         illustrationRes = 0,
         audioToSpeak = "网上遇到陌生链接别乱点以免上当受骗。"
@@ -278,7 +278,7 @@ val bab273Stage4Part2Exercises = listOf(
         targetTranslation = "Hanya flu ringan, istirahat dua hari sembuh, tidak perlu sampai cemas.",
         targetHanzi = "只是 一场 小感冒 休息 两天 就好 不至于 担心",
         targetPinyin = "Zhǐshì yìchǎng xiǎogǎnmào xiūxi liǎngtiān jiùhǎo búzhìyú dānxīn",
-        wordChips = listOf("只是:Zhǐshì", "一场:yìchǎng", "小感冒:xiǎogǎnmào", "休息:xiūxi", "两天:liǎngtiān", "就好:jiùhǎo", "不至于:búzhìyú", "担心:dānxīn"),
+        wordChips = listOf("就好:jiùhǎo", "休息:xiūxi", "一场:yìchǎng", "只是:Zhǐshì", "两天:liǎngtiān", "担心:dānxīn", "不至于:búzhìyú", "小感冒:xiǎogǎnmào"),
         correctAnswer = "只是,一场,小感冒,休息,两天,就好,不至于,担心",
         audioToSpeak = "只是一场小感冒休息两天就好不至于担心。"
     )

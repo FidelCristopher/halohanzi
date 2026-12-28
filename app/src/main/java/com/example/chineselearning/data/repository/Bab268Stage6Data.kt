@@ -117,7 +117,7 @@ val bab268Stage6Part1Exercises = listOf(
         targetPinyin = "Wànshì kāitóu nán màichū dìyībù jiù chénggōng yíbàn",
         targetTranslation = "Segala sesuatu sulit di permulaan, melangkah pertama sudah setengah berhasil.",
         sentenceWithBlank = "Segala sesuatu sulit di permulaan, melangkah pertama sudah setengah berhasil. (arti 开头 = ________)",
-        options = listOf("permulaan", "sangat amat", "ekstrem", "hebat"),
+        options = listOf("permulaan", "sangat amat", "hebat", "ekstrem"),
         correctAnswer = "permulaan",
         audioToSpeak = "万事开头难迈出第一步就成功一半。"
     ),
@@ -128,7 +128,7 @@ val bab268Stage6Part1Exercises = listOf(
         targetTranslation = "Segala sesuatu sulit di permulaan, melangkah pertama sudah setengah berhasil.",
         targetHanzi = "万事 开头 难 迈出 第一步 就 成功 一半",
         targetPinyin = "Wànshì kāitóu nán màichū dìyībù jiù chénggōng yíbàn",
-        wordChips = listOf("万事:Wànshì", "开头:kāitóu", "难:nán", "迈出:màichū", "第一步:dìyībù", "就:jiù", "成功:chénggōng", "一半:yíbàn"),
+        wordChips = listOf("迈出:màichū", "一半:yíbàn", "开头:kāitóu", "第一步:dìyībù", "就:jiù", "万事:Wànshì", "成功:chénggōng", "难:nán"),
         correctAnswer = "万事,开头,难,迈出,第一步,就,成功,一半",
         illustrationRes = 0,
         audioToSpeak = "万事开头难迈出第一步就成功一半。"
@@ -140,7 +140,7 @@ val bab268Stage6Part1Exercises = listOf(
         targetTranslation = "Saat menghadapi situasi darurat, harus menjaga pikiran tetap jernih.",
         targetHanzi = "遇到 紧急 情况 一定要 保持 清醒 的 头脑",
         targetPinyin = "Yùdào jǐnjí qíngkuàng yídìngyào bǎochí qīngxǐng de tóunǎo",
-        wordChips = listOf("遇到:Yùdào", "紧急:jǐnjí", "情况:qíngkuàng", "一定要:yídìngyào", "保持:bǎochí", "清醒:qīngxǐng", "的:de", "头脑:tóunǎo"),
+        wordChips = listOf("的:de", "清醒:qīngxǐng", "头脑:tóunǎo", "一定要:yídìngyào", "情况:qíngkuàng", "遇到:Yùdào", "紧急:jǐnjí", "保持:bǎochí"),
         correctAnswer = "遇到,紧急,情况,一定要,保持,清醒,的,头脑",
         audioToSpeak = "遇到紧急情况一定要保持清醒的头脑。"
     )
@@ -255,7 +255,7 @@ val bab268Stage6Part2Exercises = listOf(
         targetPinyin = "Cóngjiāzuò dìtiě dào jīchǎng dàyuē xūyào yígè zhōngtóu",
         targetTranslation = "Dari rumah naik MRT ke bandara butuh sekitar satu jam.",
         sentenceWithBlank = "Dari rumah naik MRT ke bandara butuh sekitar satu jam. (arti 头脑 = ________)",
-        options = listOf("pikiran", "sangat amat", "ekstrem", "hebat"),
+        options = listOf("sangat amat", "ekstrem", "hebat", "pikiran"),
         correctAnswer = "pikiran",
         audioToSpeak = "从家坐地铁到机场大约需要一个钟头。"
     ),
@@ -266,7 +266,7 @@ val bab268Stage6Part2Exercises = listOf(
         targetTranslation = "Dari rumah naik MRT ke bandara butuh sekitar satu jam.",
         targetHanzi = "从家坐 地铁 到 机场 大约 需要 一个 钟头",
         targetPinyin = "Cóngjiāzuò dìtiě dào jīchǎng dàyuē xūyào yígè zhōngtóu",
-        wordChips = listOf("从家坐:Cóngjiāzuò", "地铁:dìtiě", "到:dào", "机场:jīchǎng", "大约:dàyuē", "需要:xūyào", "一个:yígè", "钟头:zhōngtóu"),
+        wordChips = listOf("地铁:dìtiě", "需要:xūyào", "到:dào", "机场:jīchǎng", "一个:yígè", "从家坐:Cóngjiāzuò", "大约:dàyuē", "钟头:zhōngtóu"),
         correctAnswer = "从家坐,地铁,到,机场,大约,需要,一个,钟头",
         illustrationRes = 0,
         audioToSpeak = "从家坐地铁到机场大约需要一个钟头。"
@@ -278,7 +278,7 @@ val bab268Stage6Part2Exercises = listOf(
         targetTranslation = "Bagian awal film misteri ini sangat memikat penonton.",
         targetHanzi = "这部 悬疑 电影 的 开头 非常 吸引 观众",
         targetPinyin = "Zhèbù xuányí diànyǐng de kāitóu fēicháng xīyǐn guānzhòng",
-        wordChips = listOf("这部:Zhèbù", "悬疑:xuányí", "电影:diànyǐng", "的:de", "开头:kāitóu", "非常:fēicháng", "吸引:xīyǐn", "观众:guānzhòng"),
+        wordChips = listOf("这部:Zhèbù", "吸引:xīyǐn", "悬疑:xuányí", "非常:fēicháng", "观众:guānzhòng", "开头:kāitóu", "的:de", "电影:diànyǐng"),
         correctAnswer = "这部,悬疑,电影,的,开头,非常,吸引,观众",
         audioToSpeak = "这部悬疑电影的开头非常吸引观众。"
     )

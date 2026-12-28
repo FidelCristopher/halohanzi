@@ -117,7 +117,7 @@ val bab235Stage3Part1Exercises = listOf(
         targetPinyin = "Wǎnggòu gěi chuántǒng shāngdiàn dàilái le hěndà chōngjī",
         targetTranslation = "Belanja daring membawa dampak besar bagi toko tradisional.",
         sentenceWithBlank = "Belanja daring membawa dampak besar bagi toko tradisional. (arti 冲击 = ________)",
-        options = listOf("dampak", "langkah", "awal", "progres"),
+        options = listOf("dampak", "progres", "awal", "langkah"),
         correctAnswer = "dampak",
         audioToSpeak = "网购给传统商店带来了很大冲击。"
     ),
@@ -128,7 +128,7 @@ val bab235Stage3Part1Exercises = listOf(
         targetTranslation = "Belanja daring membawa dampak besar bagi toko tradisional.",
         targetHanzi = "网购 给 传统 商店 带来 了 很大 冲击",
         targetPinyin = "Wǎnggòu gěi chuántǒng shāngdiàn dàilái le hěndà chōngjī",
-        wordChips = listOf("网购:Wǎnggòu", "给:gěi", "传统:chuántǒng", "商店:shāngdiàn", "带来:dàilái", "了:le", "很大:hěndà", "冲击:chōngjī"),
+        wordChips = listOf("了:le", "网购:Wǎnggòu", "冲击:chōngjī", "商店:shāngdiàn", "很大:hěndà", "带来:dàilái", "给:gěi", "传统:chuántǒng"),
         correctAnswer = "网购,给,传统,商店,带来,了,很大,冲击",
         illustrationRes = 0,
         audioToSpeak = "网购给传统商店带来了很大冲击。"
@@ -140,7 +140,7 @@ val bab235Stage3Part1Exercises = listOf(
         targetTranslation = "Saya sangat suka menonton video pendek edukasi sains yang menarik.",
         targetHanzi = "我 很 喜欢 看 有趣 的 科普 短视频",
         targetPinyin = "Wǒ hěn xǐhuan kàn yǒuqù de kēpǔ duǎnshìpín",
-        wordChips = listOf("我:Wǒ", "很:hěn", "喜欢:xǐhuan", "看:kàn", "有趣:yǒuqù", "的:de", "科普:kēpǔ", "短视频:duǎnshìpín"),
+        wordChips = listOf("有趣:yǒuqù", "科普:kēpǔ", "短视频:duǎnshìpín", "喜欢:xǐhuan", "的:de", "看:kàn", "我:Wǒ", "很:hěn"),
         correctAnswer = "我,很,喜欢,看,有趣,的,科普,短视频",
         audioToSpeak = "我很喜欢看有趣的科普短视频。"
     )
@@ -255,7 +255,7 @@ val bab235Stage3Part2Exercises = listOf(
         targetPinyin = "Zhège cháyè àn zhìliàng fēnwéi sāngè děngjí",
         targetTranslation = "Teh ini dibagi menjadi tiga tingkatan berdasarkan kualitasnya.",
         sentenceWithBlank = "Teh ini dibagi menjadi tiga tingkatan berdasarkan kualitasnya. (arti 科普 = ________)",
-        options = listOf("edukasi sains populer", "langkah", "awal", "progres"),
+        options = listOf("progres", "awal", "langkah", "edukasi sains populer"),
         correctAnswer = "edukasi sains populer",
         audioToSpeak = "这个茶叶按质量分为三个等级。"
     ),
@@ -266,7 +266,7 @@ val bab235Stage3Part2Exercises = listOf(
         targetTranslation = "Teh ini dibagi menjadi tiga tingkatan berdasarkan kualitasnya.",
         targetHanzi = "这个 茶叶 按 质量 分为 三个 等级",
         targetPinyin = "Zhège cháyè àn zhìliàng fēnwéi sāngè děngjí",
-        wordChips = listOf("这个:Zhège", "茶叶:cháyè", "按:àn", "质量:zhìliàng", "分为:fēnwéi", "三个:sāngè", "等级:děngjí"),
+        wordChips = listOf("分为:fēnwéi", "这个:Zhège", "质量:zhìliàng", "等级:děngjí", "茶叶:cháyè", "三个:sāngè", "按:àn"),
         correctAnswer = "这个,茶叶,按,质量,分为,三个,等级",
         illustrationRes = 0,
         audioToSpeak = "这个茶叶按质量分为三个等级。"
@@ -278,7 +278,7 @@ val bab235Stage3Part2Exercises = listOf(
         targetTranslation = "Museum akan mengadakan seminar sains populer gratis akhir pekan ini.",
         targetHanzi = "博物馆 周末 会 举办 免费 科普 讲座",
         targetPinyin = "Bówùguǎn zhōumò huì jǔbàn miǎnfèi kēpǔ jiǎngzuò",
-        wordChips = listOf("博物馆:Bówùguǎn", "周末:zhōumò", "会:huì", "举办:jǔbàn", "免费:miǎnfèi", "科普:kēpǔ", "讲座:jiǎngzuò"),
+        wordChips = listOf("讲座:jiǎngzuò", "免费:miǎnfèi", "周末:zhōumò", "举办:jǔbàn", "博物馆:Bówùguǎn", "会:huì", "科普:kēpǔ"),
         correctAnswer = "博物馆,周末,会,举办,免费,科普,讲座",
         audioToSpeak = "博物馆周末会举办免费科普讲座。"
     )

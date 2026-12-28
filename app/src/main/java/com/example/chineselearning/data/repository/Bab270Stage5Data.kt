@@ -117,7 +117,7 @@ val bab270Stage5Part1Exercises = listOf(
         targetPinyin = "Mèimei língqiǎode yòng cǎizhǐ zhé le yìzhī qiānzhǐhè",
         targetTranslation = "Adik dengan terampil melipat kertas warna menjadi bangau kertas.",
         sentenceWithBlank = "Adik dengan terampil melipat kertas warna menjadi bangau kertas. (arti 折 = ________)",
-        options = listOf("melipat", "mengoptimalkan", "evolusi", "sangat besar"),
+        options = listOf("sangat besar", "evolusi", "mengoptimalkan", "melipat"),
         correctAnswer = "melipat",
         audioToSpeak = "妹妹灵巧地用彩纸折了一只千纸鹤。"
     ),
@@ -128,7 +128,7 @@ val bab270Stage5Part1Exercises = listOf(
         targetTranslation = "Adik dengan terampil melipat kertas warna menjadi bangau kertas.",
         targetHanzi = "妹妹 灵巧地 用 彩纸 折 了 一只 千纸鹤",
         targetPinyin = "Mèimei língqiǎode yòng cǎizhǐ zhé le yìzhī qiānzhǐhè",
-        wordChips = listOf("妹妹:Mèimei", "灵巧地:língqiǎode", "用:yòng", "彩纸:cǎizhǐ", "折:zhé", "了:le", "一只:yìzhī", "千纸鹤:qiānzhǐhè"),
+        wordChips = listOf("一只:yìzhī", "彩纸:cǎizhǐ", "千纸鹤:qiānzhǐhè", "灵巧地:língqiǎode", "了:le", "折:zhé", "妹妹:Mèimei", "用:yòng"),
         correctAnswer = "妹妹,灵巧地,用,彩纸,折,了,一只,千纸鹤",
         illustrationRes = 0,
         audioToSpeak = "妹妹灵巧地用彩纸折了一只千纸鹤。"
@@ -140,7 +140,7 @@ val bab270Stage5Part1Exercises = listOf(
         targetTranslation = "Begitu alarm pagi berbunyi, saya langsung membuka mata dan bangun.",
         targetHanzi = "早上 闹钟 一响 我 立刻 睁开 眼睛 起床",
         targetPinyin = "Zǎoshang nàozhōng yìxiǎng wǒ lìkè zhēngkāi yǎnjing qǐchuáng",
-        wordChips = listOf("早上:Zǎoshang", "闹钟:nàozhōng", "一响:yìxiǎng", "我:wǒ", "立刻:lìkè", "睁开:zhēngkāi", "眼睛:yǎnjing", "起床:qǐchuáng"),
+        wordChips = listOf("眼睛:yǎnjing", "起床:qǐchuáng", "早上:Zǎoshang", "一响:yìxiǎng", "闹钟:nàozhōng", "睁开:zhēngkāi", "我:wǒ", "立刻:lìkè"),
         correctAnswer = "早上,闹钟,一响,我,立刻,睁开,眼睛,起床",
         audioToSpeak = "早上闹钟一响我立刻睁开眼睛起床。"
     )
@@ -255,7 +255,7 @@ val bab270Stage5Part2Exercises = listOf(
         targetPinyin = "Māma gěiwǒ chéng le yídàwǎn rèhūhū de jītāng",
         targetTranslation = "Ibu menyendokkan saya semangkuk besar sup ayam hangat.",
         sentenceWithBlank = "Ibu menyendokkan saya semangkuk besar sup ayam hangat. (arti 睁 = ________)",
-        options = listOf("membuka mata", "mengoptimalkan", "evolusi", "sangat besar"),
+        options = listOf("mengoptimalkan", "membuka mata", "evolusi", "sangat besar"),
         correctAnswer = "membuka mata",
         audioToSpeak = "妈妈给我盛了一大碗热乎乎的鸡汤。"
     ),
@@ -266,7 +266,7 @@ val bab270Stage5Part2Exercises = listOf(
         targetTranslation = "Ibu menyendokkan saya semangkuk besar sup ayam hangat.",
         targetHanzi = "妈妈 给我 盛 了 一大碗 热乎乎 的 鸡汤",
         targetPinyin = "Māma gěiwǒ chéng le yídàwǎn rèhūhū de jītāng",
-        wordChips = listOf("妈妈:Māma", "给我:gěiwǒ", "盛:chéng", "了:le", "一大碗:yídàwǎn", "热乎乎:rèhūhū", "的:de", "鸡汤:jītāng"),
+        wordChips = listOf("给我:gěiwǒ", "热乎乎:rèhūhū", "盛:chéng", "鸡汤:jītāng", "妈妈:Māma", "一大碗:yídàwǎn", "的:de", "了:le"),
         correctAnswer = "妈妈,给我,盛,了,一大碗,热乎乎,的,鸡汤",
         illustrationRes = 0,
         audioToSpeak = "妈妈给我盛了一大碗热乎乎的鸡汤。"
@@ -278,7 +278,7 @@ val bab270Stage5Part2Exercises = listOf(
         targetTranslation = "Tolong bantu ambilkan saya setengah mangkuk nasi lagi, terima kasih.",
         targetHanzi = "请 帮 我 再 盛 半碗 米饭 谢谢",
         targetPinyin = "Qǐng bāng wǒ zài chéng bànwǎn mǐfàn xièxie",
-        wordChips = listOf("请:Qǐng", "帮:bāng", "我:wǒ", "再:zài", "盛:chéng", "半碗:bànwǎn", "米饭:mǐfàn", "谢谢:xièxie"),
+        wordChips = listOf("请:Qǐng", "盛:chéng", "半碗:bànwǎn", "帮:bāng", "谢谢:xièxie", "再:zài", "米饭:mǐfàn", "我:wǒ"),
         correctAnswer = "请,帮,我,再,盛,半碗,米饭,谢谢",
         audioToSpeak = "请帮我再盛半碗米饭谢谢。"
     )

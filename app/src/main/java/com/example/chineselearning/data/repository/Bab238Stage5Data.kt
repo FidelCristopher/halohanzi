@@ -117,7 +117,7 @@ val bab238Stage5Part1Exercises = listOf(
         targetPinyin = "Fùkuǎn qián qǐng héduì yíxià zhàngdān jīn'é",
         targetTranslation = "Sebelum membayar, harap periksa nominal tagihan terlebih dahulu.",
         sentenceWithBlank = "Sebelum membayar, harap periksa nominal tagihan terlebih dahulu. (arti 金额 = ________)",
-        options = listOf("jumlah nominal uang", "keuangan", "harta", "kekayaan"),
+        options = listOf("harta", "keuangan", "kekayaan", "jumlah nominal uang"),
         correctAnswer = "jumlah nominal uang",
         audioToSpeak = "付款前请核对一下账单金额。"
     ),
@@ -128,7 +128,7 @@ val bab238Stage5Part1Exercises = listOf(
         targetTranslation = "Sebelum membayar, harap periksa nominal tagihan terlebih dahulu.",
         targetHanzi = "付款 前 请 核对 一下 账单 金额",
         targetPinyin = "Fùkuǎn qián qǐng héduì yíxià zhàngdān jīn'é",
-        wordChips = listOf("付款:Fùkuǎn", "前:qián", "请:qǐng", "核对:héduì", "一下:yíxià", "账单:zhàngdān", "金额:jīn'é"),
+        wordChips = listOf("账单:zhàngdān", "一下:yíxià", "付款:Fùkuǎn", "请:qǐng", "金额:jīn'é", "核对:héduì", "前:qián"),
         correctAnswer = "付款,前,请,核对,一下,账单,金额",
         illustrationRes = 0,
         audioToSpeak = "付款前请核对一下账单金额。"
@@ -140,7 +140,7 @@ val bab238Stage5Part1Exercises = listOf(
         targetTranslation = "Ada beberapa hal yang tidak dapat dibeli dengan uang.",
         targetHanzi = "有些 东西 是 金钱 买 不 到 的",
         targetPinyin = "Yǒuxiē dōngxi shì jīnqián mǎi bú dào de",
-        wordChips = listOf("有些:Yǒuxiē", "东西:dōngxi", "是:shì", "金钱:jīnqián", "买:mǎi", "不:bú", "到:dào", "的:de"),
+        wordChips = listOf("有些:Yǒuxiē", "买:mǎi", "不:bú", "是:shì", "金钱:jīnqián", "到:dào", "的:de", "东西:dōngxi"),
         correctAnswer = "有些,东西,是,金钱,买,不,到,的",
         audioToSpeak = "有些东西是金钱买不到的。"
     )
@@ -255,7 +255,7 @@ val bab238Stage5Part2Exercises = listOf(
         targetPinyin = "Wǒ lǐngle yìzhāng kāfēidiàn de yōuhuì quàn",
         targetTranslation = "Saya mendapatkan selembar kupon diskon kedai kopi.",
         sentenceWithBlank = "Saya mendapatkan selembar kupon diskon kedai kopi. (arti 金钱 = ________)",
-        options = listOf("uang", "keuangan", "harta", "kekayaan"),
+        options = listOf("keuangan", "harta", "kekayaan", "uang"),
         correctAnswer = "uang",
         audioToSpeak = "我领了一张咖啡店的优惠券。"
     ),
@@ -266,7 +266,7 @@ val bab238Stage5Part2Exercises = listOf(
         targetTranslation = "Saya mendapatkan selembar kupon diskon kedai kopi.",
         targetHanzi = "我 领了 一张 咖啡店 的 优惠 券",
         targetPinyin = "Wǒ lǐngle yìzhāng kāfēidiàn de yōuhuì quàn",
-        wordChips = listOf("我:Wǒ", "领了:lǐngle", "一张:yìzhāng", "咖啡店:kāfēidiàn", "的:de", "优惠:yōuhuì", "券:quàn"),
+        wordChips = listOf("券:quàn", "优惠:yōuhuì", "领了:lǐngle", "咖啡店:kāfēidiàn", "的:de", "一张:yìzhāng", "我:Wǒ"),
         correctAnswer = "我,领了,一张,咖啡店,的,优惠,券",
         illustrationRes = 0,
         audioToSpeak = "我领了一张咖啡店的优惠券。"
@@ -278,7 +278,7 @@ val bab238Stage5Part2Exercises = listOf(
         targetTranslation = "Saat mentransfer, jangan sampai salah memasukkan nominal uang.",
         targetHanzi = "转账 时 千万 别 输错 金额",
         targetPinyin = "Zhuǎnzhàng shí qiānwàn bié shūcuò jīn'é",
-        wordChips = listOf("转账:Zhuǎnzhàng", "时:shí", "千万:qiānwàn", "别:bié", "输错:shūcuò", "金额:jīn'é"),
+        wordChips = listOf("金额:jīn'é", "千万:qiānwàn", "时:shí", "转账:Zhuǎnzhàng", "输错:shūcuò", "别:bié"),
         correctAnswer = "转账,时,千万,别,输错,金额",
         audioToSpeak = "转账时千万别输错金额。"
     )

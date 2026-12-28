@@ -117,7 +117,7 @@ val bab245Stage7Part1Exercises = listOf(
         targetPinyin = "Jīdàn hé niúnǎi hányǒu fēngfùde dànbáizhì",
         targetTranslation = "Telur dan susu mengandung banyak protein.",
         sentenceWithBlank = "Telur dan susu mengandung banyak protein. (arti 蛋白质 = ________)",
-        options = listOf("protein", "gudang", "menyimpan persediaan", "menyimpan data"),
+        options = listOf("gudang", "menyimpan persediaan", "menyimpan data", "protein"),
         correctAnswer = "protein",
         audioToSpeak = "鸡蛋和牛奶含有丰富的蛋白质。"
     ),
@@ -128,7 +128,7 @@ val bab245Stage7Part1Exercises = listOf(
         targetTranslation = "Telur dan susu mengandung banyak protein.",
         targetHanzi = "鸡蛋 和 牛奶 含有 丰富的 蛋白质",
         targetPinyin = "Jīdàn hé niúnǎi hányǒu fēngfùde dànbáizhì",
-        wordChips = listOf("鸡蛋:Jīdàn", "和:hé", "牛奶:niúnǎi", "含有:hányǒu", "丰富的:fēngfùde", "蛋白质:dànbáizhì"),
+        wordChips = listOf("含有:hányǒu", "和:hé", "丰富的:fēngfùde", "蛋白质:dànbáizhì", "鸡蛋:Jīdàn", "牛奶:niúnǎi"),
         correctAnswer = "鸡蛋,和,牛奶,含有,丰富的,蛋白质",
         illustrationRes = 0,
         audioToSpeak = "鸡蛋和牛奶含有丰富的蛋白质。"
@@ -140,7 +140,7 @@ val bab245Stage7Part1Exercises = listOf(
         targetTranslation = "Di musim panas digigit nyamuk membuat kulit sangat gatal.",
         targetHanzi = "夏天 被 蚊子 咬了 一口 皮肤 很 痒",
         targetPinyin = "Xiàtiān bèi wénzi yǎole yìkǒu pífū hěn yǎng",
-        wordChips = listOf("夏天:Xiàtiān", "被:bèi", "蚊子:wénzi", "咬了:yǎole", "一口:yìkǒu", "皮肤:pífū", "很:hěn", "痒:yǎng"),
+        wordChips = listOf("痒:yǎng", "很:hěn", "被:bèi", "一口:yìkǒu", "咬了:yǎole", "夏天:Xiàtiān", "蚊子:wénzi", "皮肤:pífū"),
         correctAnswer = "夏天,被,蚊子,咬了,一口,皮肤,很,痒",
         audioToSpeak = "夏天被蚊子咬了一口皮肤很痒。"
     )
@@ -255,7 +255,7 @@ val bab245Stage7Part2Exercises = listOf(
         targetPinyin = "Jiànshēn hòu shìdàng bǔchōng dànbáizhì bāngzhù jīròu huīfù",
         targetTranslation = "Setelah berolahraga, asupan protein yang cukup membantu pemulihan otot.",
         sentenceWithBlank = "Setelah berolahraga, asupan protein yang cukup membantu pemulihan otot. (arti 蛋白质 = ________)",
-        options = listOf("protein", "gudang", "menyimpan persediaan", "menyimpan data"),
+        options = listOf("protein", "menyimpan data", "menyimpan persediaan", "gudang"),
         correctAnswer = "protein",
         audioToSpeak = "健身后适当补充蛋白质帮助肌肉恢复。"
     ),
@@ -266,7 +266,7 @@ val bab245Stage7Part2Exercises = listOf(
         targetTranslation = "Setelah berolahraga, asupan protein yang cukup membantu pemulihan otot.",
         targetHanzi = "健身 后 适当 补充 蛋白质 帮助 肌肉 恢复",
         targetPinyin = "Jiànshēn hòu shìdàng bǔchōng dànbáizhì bāngzhù jīròu huīfù",
-        wordChips = listOf("健身:Jiànshēn", "后:hòu", "适当:shìdàng", "补充:bǔchōng", "蛋白质:dànbáizhì", "帮助:bāngzhù", "肌肉:jīròu", "恢复:huīfù"),
+        wordChips = listOf("补充:bǔchōng", "恢复:huīfù", "肌肉:jīròu", "帮助:bāngzhù", "后:hòu", "适当:shìdàng", "蛋白质:dànbáizhì", "健身:Jiànshēn"),
         correctAnswer = "健身,后,适当,补充,蛋白质,帮助,肌肉,恢复",
         illustrationRes = 0,
         audioToSpeak = "健身后适当补充蛋白质帮助肌肉恢复。"
@@ -278,7 +278,7 @@ val bab245Stage7Part2Exercises = listOf(
         targetTranslation = "Saat kulit terasa gatal, usahakan jangan menggaruknya dengan tangan.",
         targetHanzi = "皮肤 痒 的 时候 尽量 不要 用手 抓",
         targetPinyin = "Pífū yǎng de shíhou jǐnliàng búyào yòngshǒu zhuā",
-        wordChips = listOf("皮肤:Pífū", "痒:yǎng", "的:de", "时候:shíhou", "尽量:jǐnliàng", "不要:búyào", "用手:yòngshǒu", "抓:zhuā"),
+        wordChips = listOf("不要:búyào", "的:de", "尽量:jǐnliàng", "痒:yǎng", "抓:zhuā", "时候:shíhou", "皮肤:Pífū", "用手:yòngshǒu"),
         correctAnswer = "皮肤,痒,的,时候,尽量,不要,用手,抓",
         audioToSpeak = "皮肤痒的时候尽量不要用手抓。"
     )

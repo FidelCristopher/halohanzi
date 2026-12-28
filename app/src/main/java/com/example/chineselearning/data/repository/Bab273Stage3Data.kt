@@ -117,7 +117,7 @@ val bab273Stage3Part1Exercises = listOf(
         targetPinyin = "Xuéxiào wèi xīnshēng ānpái le yíxìliè yíngxīn huódòng",
         targetTranslation = "Sekolah menyiapkan serangkaian acara penyambutan mahasiswa baru.",
         sentenceWithBlank = "Sekolah menyiapkan serangkaian acara penyambutan mahasiswa baru. (arti 一系列 = ________)",
-        options = listOf("serangkaian", "idiom", "lancar jaya tanpa hambatan", "serba bisa"),
+        options = listOf("idiom", "lancar jaya tanpa hambatan", "serangkaian", "serba bisa"),
         correctAnswer = "serangkaian",
         audioToSpeak = "学校为新生安排了一系列迎新活动。"
     ),
@@ -128,7 +128,7 @@ val bab273Stage3Part1Exercises = listOf(
         targetTranslation = "Sekolah menyiapkan serangkaian acara penyambutan mahasiswa baru.",
         targetHanzi = "学校 为 新生 安排 了 一系列 迎新 活动",
         targetPinyin = "Xuéxiào wèi xīnshēng ānpái le yíxìliè yíngxīn huódòng",
-        wordChips = listOf("学校:Xuéxiào", "为:wèi", "新生:xīnshēng", "安排:ānpái", "了:le", "一系列:yíxìliè", "迎新:yíngxīn", "活动:huódòng"),
+        wordChips = listOf("一系列:yíxìliè", "学校:Xuéxiào", "活动:huódòng", "了:le", "安排:ānpái", "迎新:yíngxīn", "为:wèi", "新生:xīnshēng"),
         correctAnswer = "学校,为,新生,安排,了,一系列,迎新,活动",
         illustrationRes = 0,
         audioToSpeak = "学校为新生安排了一系列迎新活动。"
@@ -140,7 +140,7 @@ val bab273Stage3Part1Exercises = listOf(
         targetTranslation = "Laptop ini sangat tipis dan ringan di antara produk sejenis.",
         targetHanzi = "这款 笔记本 电脑 在 同类 产品 中很 轻薄",
         targetPinyin = "Zhèkuǎn bǐjìběn diànnǎo zài tónglèi chǎnpǐn zhōnghěn qīngbáo",
-        wordChips = listOf("这款:Zhèkuǎn", "笔记本:bǐjìběn", "电脑:diànnǎo", "在:zài", "同类:tónglèi", "产品:chǎnpǐn", "中很:zhōnghěn", "轻薄:qīngbáo"),
+        wordChips = listOf("产品:chǎnpǐn", "电脑:diànnǎo", "中很:zhōnghěn", "这款:Zhèkuǎn", "同类:tónglèi", "轻薄:qīngbáo", "在:zài", "笔记本:bǐjìběn"),
         correctAnswer = "这款,笔记本,电脑,在,同类,产品,中很,轻薄",
         audioToSpeak = "这款笔记本电脑在同类产品中很轻薄。"
     )
@@ -255,7 +255,7 @@ val bab273Stage3Part2Exercises = listOf(
         targetPinyin = "Chuīlái yízhèn qīngliángde wǎnfēng dàjiā juéde shūfu duōle",
         targetTranslation = "Berhembus seberkas angin malam yang sejuk, semua merasa jauh lebih nyaman.",
         sentenceWithBlank = "Berhembus seberkas angin malam yang sejuk, semua merasa jauh lebih nyaman. (arti 同类 = ________)",
-        options = listOf("sejenis", "idiom", "lancar jaya tanpa hambatan", "serba bisa"),
+        options = listOf("serba bisa", "lancar jaya tanpa hambatan", "idiom", "sejenis"),
         correctAnswer = "sejenis",
         audioToSpeak = "吹来一阵清凉的晚风大家觉得舒服多了。"
     ),
@@ -266,7 +266,7 @@ val bab273Stage3Part2Exercises = listOf(
         targetTranslation = "Berhembus seberkas angin malam yang sejuk, semua merasa jauh lebih nyaman.",
         targetHanzi = "吹来 一阵 清凉的 晚风 大家 觉得 舒服 多了",
         targetPinyin = "Chuīlái yízhèn qīngliángde wǎnfēng dàjiā juéde shūfu duōle",
-        wordChips = listOf("吹来:Chuīlái", "一阵:yízhèn", "清凉的:qīngliángde", "晚风:wǎnfēng", "大家:dàjiā", "觉得:juéde", "舒服:shūfu", "多了:duōle"),
+        wordChips = listOf("清凉的:qīngliángde", "晚风:wǎnfēng", "觉得:juéde", "舒服:shūfu", "吹来:Chuīlái", "一阵:yízhèn", "多了:duōle", "大家:dàjiā"),
         correctAnswer = "吹来,一阵,清凉的,晚风,大家,觉得,舒服,多了",
         illustrationRes = 0,
         audioToSpeak = "吹来一阵清凉的晚风大家觉得舒服多了。"
@@ -278,7 +278,7 @@ val bab273Stage3Part2Exercises = listOf(
         targetTranslation = "Penampilan memukau di panggung disambut tepuk tangan meriah.",
         targetHanzi = "台上 精彩 表演 赢得 台下 一阵 热烈 掌声",
         targetPinyin = "Táishàng jīngcǎi biǎoyǎn yíngdé táixià yízhèn rèliè zhǎngshēng",
-        wordChips = listOf("台上:Táishàng", "精彩:jīngcǎi", "表演:biǎoyǎn", "赢得:yíngdé", "台下:táixià", "一阵:yízhèn", "热烈:rèliè", "掌声:zhǎngshēng"),
+        wordChips = listOf("一阵:yízhèn", "台下:táixià", "台上:Táishàng", "表演:biǎoyǎn", "赢得:yíngdé", "热烈:rèliè", "精彩:jīngcǎi", "掌声:zhǎngshēng"),
         correctAnswer = "台上,精彩,表演,赢得,台下,一阵,热烈,掌声",
         audioToSpeak = "台上精彩表演赢得台下一阵热烈掌声。"
     )

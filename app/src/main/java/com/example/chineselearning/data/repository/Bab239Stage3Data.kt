@@ -117,7 +117,7 @@ val bab239Stage3Part1Exercises = listOf(
         targetPinyin = "Zhèjiā lǎozìhào miànguǎn zài dāngdì hěn chūmíng",
         targetTranslation = "Kedai mi legendaris ini sangat terkenal di daerah setempat.",
         sentenceWithBlank = "Kedai mi legendaris ini sangat terkenal di daerah setempat. (arti 出名 = ________)",
-        options = listOf("terkenal", "perdagangan", "merek dagang", "pengeluaran"),
+        options = listOf("perdagangan", "pengeluaran", "terkenal", "merek dagang"),
         correctAnswer = "terkenal",
         audioToSpeak = "这家老字号面馆在当地很出名。"
     ),
@@ -128,7 +128,7 @@ val bab239Stage3Part1Exercises = listOf(
         targetTranslation = "Kedai mi legendaris ini sangat terkenal di daerah setempat.",
         targetHanzi = "这家 老字号 面馆 在 当地 很 出名",
         targetPinyin = "Zhèjiā lǎozìhào miànguǎn zài dāngdì hěn chūmíng",
-        wordChips = listOf("这家:Zhèjiā", "老字号:lǎozìhào", "面馆:miànguǎn", "在:zài", "当地:dāngdì", "很:hěn", "出名:chūmíng"),
+        wordChips = listOf("这家:Zhèjiā", "出名:chūmíng", "面馆:miànguǎn", "很:hěn", "在:zài", "老字号:lǎozìhào", "当地:dāngdì"),
         correctAnswer = "这家,老字号,面馆,在,当地,很,出名",
         illustrationRes = 0,
         audioToSpeak = "这家老字号面馆在当地很出名。"
@@ -140,7 +140,7 @@ val bab239Stage3Part1Exercises = listOf(
         targetTranslation = "Dia adalah seorang arsitek yang sangat unggul.",
         targetHanzi = "她 是 一位 非常 杰出 的 建筑 设计师",
         targetPinyin = "Tā shì yíwèi fēicháng jiéchū de jiànzhù shèjìshī",
-        wordChips = listOf("她:Tā", "是:shì", "一位:yíwèi", "非常:fēicháng", "杰出:jiéchū", "的:de", "建筑:jiànzhù", "设计师:shèjìshī"),
+        wordChips = listOf("杰出:jiéchū", "她:Tā", "的:de", "设计师:shèjìshī", "非常:fēicháng", "一位:yíwèi", "是:shì", "建筑:jiànzhù"),
         correctAnswer = "她,是,一位,非常,杰出,的,建筑,设计师",
         audioToSpeak = "她是一位非常杰出的建筑设计师。"
     )
@@ -255,7 +255,7 @@ val bab239Stage3Part2Exercises = listOf(
         targetPinyin = "Jìnjǐnián lǚyóu yè fāzhǎn de fēicháng xùnsù",
         targetTranslation = "Beberapa tahun terakhir industri pariwisata berkembang sangat pesat.",
         sentenceWithBlank = "Beberapa tahun terakhir industri pariwisata berkembang sangat pesat. (arti 杰出 = ________)",
-        options = listOf("luar biasa", "perdagangan", "merek dagang", "pengeluaran"),
+        options = listOf("luar biasa", "merek dagang", "perdagangan", "pengeluaran"),
         correctAnswer = "luar biasa",
         audioToSpeak = "近几年旅游业发展得非常迅速。"
     ),
@@ -266,7 +266,7 @@ val bab239Stage3Part2Exercises = listOf(
         targetTranslation = "Beberapa tahun terakhir industri pariwisata berkembang sangat pesat.",
         targetHanzi = "近几年 旅游 业 发展 得 非常 迅速",
         targetPinyin = "Jìnjǐnián lǚyóu yè fāzhǎn de fēicháng xùnsù",
-        wordChips = listOf("近几年:Jìnjǐnián", "旅游:lǚyóu", "业:yè", "发展:fāzhǎn", "得:de", "非常:fēicháng", "迅速:xùnsù"),
+        wordChips = listOf("迅速:xùnsù", "得:de", "旅游:lǚyóu", "非常:fēicháng", "近几年:Jìnjǐnián", "业:yè", "发展:fāzhǎn"),
         correctAnswer = "近几年,旅游,业,发展,得,非常,迅速",
         illustrationRes = 0,
         audioToSpeak = "近几年旅游业发展得非常迅速。"
@@ -278,7 +278,7 @@ val bab239Stage3Part2Exercises = listOf(
         targetTranslation = "Kota kecil ini terkenal karena kerajinan keramik buatannya.",
         targetHanzi = "这个 小镇 以 制作 手工 陶瓷 而 出名",
         targetPinyin = "Zhège xiǎozhèn yǐ zhìzuò shǒugōng táocí ér chūmíng",
-        wordChips = listOf("这个:Zhège", "小镇:xiǎozhèn", "以:yǐ", "制作:zhìzuò", "手工:shǒugōng", "陶瓷:táocí", "而:ér", "出名:chūmíng"),
+        wordChips = listOf("而:ér", "制作:zhìzuò", "出名:chūmíng", "以:yǐ", "陶瓷:táocí", "手工:shǒugōng", "小镇:xiǎozhèn", "这个:Zhège"),
         correctAnswer = "这个,小镇,以,制作,手工,陶瓷,而,出名",
         audioToSpeak = "这个小镇以制作手工陶瓷而出名。"
     )

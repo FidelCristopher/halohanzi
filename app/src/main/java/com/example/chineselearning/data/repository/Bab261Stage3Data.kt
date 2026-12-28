@@ -117,7 +117,7 @@ val bab261Stage3Part1Exercises = listOf(
         targetPinyin = "Shuō shíhuà zhèdào càide wèidào zhēnde fēicháng búcuò",
         targetTranslation = "Jujur saja, rasa masakan ini benar-benar sangat enak.",
         sentenceWithBlank = "Jujur saja, rasa masakan ini benar-benar sangat enak. (arti 实话 = ________)",
-        options = listOf("perkataan jujur", "konsep", "alur pemikiran", "membayangkan"),
+        options = listOf("konsep", "membayangkan", "perkataan jujur", "alur pemikiran"),
         correctAnswer = "perkataan jujur",
         audioToSpeak = "说实话这道菜的味道真的非常不错。"
     ),
@@ -128,7 +128,7 @@ val bab261Stage3Part1Exercises = listOf(
         targetTranslation = "Jujur saja, rasa masakan ini benar-benar sangat enak.",
         targetHanzi = "说 实话 这道 菜的 味道 真的 非常 不错",
         targetPinyin = "Shuō shíhuà zhèdào càide wèidào zhēnde fēicháng búcuò",
-        wordChips = listOf("说:Shuō", "实话:shíhuà", "这道:zhèdào", "菜的:càide", "味道:wèidào", "真的:zhēnde", "非常:fēicháng", "不错:búcuò"),
+        wordChips = listOf("说:Shuō", "这道:zhèdào", "非常:fēicháng", "真的:zhēnde", "味道:wèidào", "实话:shíhuà", "不错:búcuò", "菜的:càide"),
         correctAnswer = "说,实话,这道,菜的,味道,真的,非常,不错",
         illustrationRes = 0,
         audioToSpeak = "说实话这道菜的味道真的非常不错。"
@@ -140,7 +140,7 @@ val bab261Stage3Part1Exercises = listOf(
         targetTranslation = "Setelah penyelidikan cermat, fakta sebenarnya akhirnya terungkap.",
         targetHanzi = "经过 仔细 调查 事情 的 真相 终于 大白",
         targetPinyin = "Jīngguò zǐxì diàochá shìqing de zhēnxiàng zhōngyú dàbái",
-        wordChips = listOf("经过:Jīngguò", "仔细:zǐxì", "调查:diàochá", "事情:shìqing", "的:de", "真相:zhēnxiàng", "终于:zhōngyú", "大白:dàbái"),
+        wordChips = listOf("大白:dàbái", "仔细:zǐxì", "终于:zhōngyú", "经过:Jīngguò", "事情:shìqing", "调查:diàochá", "的:de", "真相:zhēnxiàng"),
         correctAnswer = "经过,仔细,调查,事情,的,真相,终于,大白",
         audioToSpeak = "经过仔细调查事情的真相终于大白。"
     )
@@ -255,7 +255,7 @@ val bab261Stage3Part2Exercises = listOf(
         targetPinyin = "Búyào tài zàiyì wàijiè de píngjià zuòhǎo zìjǐ",
         targetTranslation = "Jangan terlalu memikirkan penilaian luar, lakukan yang terbaik saja.",
         sentenceWithBlank = "Jangan terlalu memikirkan penilaian luar, lakukan yang terbaik saja. (arti 真相 = ________)",
-        options = listOf("fakta sebenarnya", "konsep", "alur pemikiran", "membayangkan"),
+        options = listOf("konsep", "membayangkan", "alur pemikiran", "fakta sebenarnya"),
         correctAnswer = "fakta sebenarnya",
         audioToSpeak = "不要太在意外界的评价做好自己。"
     ),
@@ -266,7 +266,7 @@ val bab261Stage3Part2Exercises = listOf(
         targetTranslation = "Jangan terlalu memikirkan penilaian luar, lakukan yang terbaik saja.",
         targetHanzi = "不要 太 在意 外界 的 评价 做好 自己",
         targetPinyin = "Búyào tài zàiyì wàijiè de píngjià zuòhǎo zìjǐ",
-        wordChips = listOf("不要:Búyào", "太:tài", "在意:zàiyì", "外界:wàijiè", "的:de", "评价:píngjià", "做好:zuòhǎo", "自己:zìjǐ"),
+        wordChips = listOf("外界:wàijiè", "的:de", "在意:zàiyì", "太:tài", "做好:zuòhǎo", "评价:píngjià", "不要:Búyào", "自己:zìjǐ"),
         correctAnswer = "不要,太,在意,外界,的,评价,做好,自己",
         illustrationRes = 0,
         audioToSpeak = "不要太在意外界的评价做好自己。"
@@ -278,7 +278,7 @@ val bab261Stage3Part2Exercises = listOf(
         targetTranslation = "Antarteman harus saling terbuka dan berkata jujur.",
         targetHanzi = "朋友 之间 应该 坦诚 相待 多 说 实话",
         targetPinyin = "Péngyou zhījiān yīnggāi tǎnchéng xiāngdài duō shuō shíhuà",
-        wordChips = listOf("朋友:Péngyou", "之间:zhījiān", "应该:yīnggāi", "坦诚:tǎnchéng", "相待:xiāngdài", "多:duō", "说:shuō", "实话:shíhuà"),
+        wordChips = listOf("之间:zhījiān", "相待:xiāngdài", "坦诚:tǎnchéng", "应该:yīnggāi", "实话:shíhuà", "朋友:Péngyou", "多:duō", "说:shuō"),
         correctAnswer = "朋友,之间,应该,坦诚,相待,多,说,实话",
         audioToSpeak = "朋友之间应该坦诚相待多说实话。"
     )

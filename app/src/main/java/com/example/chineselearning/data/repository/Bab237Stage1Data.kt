@@ -117,7 +117,7 @@ val bab237Stage1Part1Exercises = listOf(
         targetPinyin = "Zhè liǎngjiā gōngsī juédìng míngnián zhèngshì hébìng",
         targetTranslation = "Kedua perusahaan ini memutuskan resmi bergabung tahun depan.",
         sentenceWithBlank = "Kedua perusahaan ini memutuskan resmi bergabung tahun depan. (arti 集团 = ________)",
-        options = listOf("grup perusahaan", "menggabungkan", "mengelola", "kelompok"),
+        options = listOf("mengelola", "kelompok", "menggabungkan", "grup perusahaan"),
         correctAnswer = "grup perusahaan",
         audioToSpeak = "这两家公司决定明年正式合并。"
     ),
@@ -128,7 +128,7 @@ val bab237Stage1Part1Exercises = listOf(
         targetTranslation = "Kedua perusahaan ini memutuskan resmi bergabung tahun depan.",
         targetHanzi = "这 两家 公司 决定 明年 正式 合并",
         targetPinyin = "Zhè liǎngjiā gōngsī juédìng míngnián zhèngshì hébìng",
-        wordChips = listOf("这:Zhè", "两家:liǎngjiā", "公司:gōngsī", "决定:juédìng", "明年:míngnián", "正式:zhèngshì", "合并:hébìng"),
+        wordChips = listOf("正式:zhèngshì", "这:Zhè", "决定:juédìng", "合并:hébìng", "明年:míngnián", "公司:gōngsī", "两家:liǎngjiā"),
         correctAnswer = "这,两家,公司,决定,明年,正式,合并",
         illustrationRes = 0,
         audioToSpeak = "这两家公司决定明年正式合并。"
@@ -140,7 +140,7 @@ val bab237Stage1Part1Exercises = listOf(
         targetTranslation = "Setelah lulus, dia masuk bekerja di sebuah grup perusahaan besar.",
         targetHanzi = "他 毕业 后 进入 一家 大型 集团 工作",
         targetPinyin = "Tā bìyè hòu jìnrù yìjiā dàxíng jítuán gōngzuò",
-        wordChips = listOf("他:Tā", "毕业:bìyè", "后:hòu", "进入:jìnrù", "一家:yìjiā", "大型:dàxíng", "集团:jítuán", "工作:gōngzuò"),
+        wordChips = listOf("大型:dàxíng", "毕业:bìyè", "一家:yìjiā", "集团:jítuán", "工作:gōngzuò", "后:hòu", "进入:jìnrù", "他:Tā"),
         correctAnswer = "他,毕业,后,进入,一家,大型,集团,工作",
         audioToSpeak = "他毕业后进入一家大型集团工作。"
     )
@@ -255,7 +255,7 @@ val bab237Stage1Part2Exercises = listOf(
         targetPinyin = "Jīngguò duōnián zhìlǐ zhètiáo héshuǐ biàn qīngchè le",
         targetTranslation = "Setelah ditata bertahun-tahun, air sungai ini menjadi jernih.",
         sentenceWithBlank = "Setelah ditata bertahun-tahun, air sungai ini menjadi jernih. (arti 合并 = ________)",
-        options = listOf("menggabungkan", "grup perusahaan", "mengelola", "kelompok"),
+        options = listOf("kelompok", "grup perusahaan", "mengelola", "menggabungkan"),
         correctAnswer = "menggabungkan",
         audioToSpeak = "经过多年治理这条河水变清澈了。"
     ),
@@ -266,7 +266,7 @@ val bab237Stage1Part2Exercises = listOf(
         targetTranslation = "Setelah ditata bertahun-tahun, air sungai ini menjadi jernih.",
         targetHanzi = "经过 多年 治理 这条 河水 变 清澈 了",
         targetPinyin = "Jīngguò duōnián zhìlǐ zhètiáo héshuǐ biàn qīngchè le",
-        wordChips = listOf("经过:Jīngguò", "多年:duōnián", "治理:zhìlǐ", "这条:zhètiáo", "河水:héshuǐ", "变:biàn", "清澈:qīngchè", "了:le"),
+        wordChips = listOf("经过:Jīngguò", "了:le", "多年:duōnián", "治理:zhìlǐ", "清澈:qīngchè", "这条:zhètiáo", "河水:héshuǐ", "变:biàn"),
         correctAnswer = "经过,多年,治理,这条,河水,变,清澈,了",
         illustrationRes = 0,
         audioToSpeak = "经过多年治理这条河水变清澈了。"
@@ -278,7 +278,7 @@ val bab237Stage1Part2Exercises = listOf(
         targetTranslation = "Tolong gabungkan kedua tabel ini menjadi satu.",
         targetHanzi = "请 把 这 两个 表格 合并 成 一个",
         targetPinyin = "Qǐng bǎ zhè liǎnggè biǎogé hébìng chéng yígè",
-        wordChips = listOf("请:Qǐng", "把:bǎ", "这:zhè", "两个:liǎnggè", "表格:biǎogé", "合并:hébìng", "成:chéng", "一个:yígè"),
+        wordChips = listOf("成:chéng", "请:Qǐng", "表格:biǎogé", "两个:liǎnggè", "合并:hébìng", "一个:yígè", "这:zhè", "把:bǎ"),
         correctAnswer = "请,把,这,两个,表格,合并,成,一个",
         audioToSpeak = "请把这两个表格合并成一个。"
     )

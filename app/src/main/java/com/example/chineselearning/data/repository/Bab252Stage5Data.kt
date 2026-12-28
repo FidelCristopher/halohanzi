@@ -117,7 +117,7 @@ val bab252Stage5Part1Exercises = listOf(
         targetPinyin = "Āyí měitiān bǎ bàngōngshì dǎsǎo de fēicháng qīngjié",
         targetTranslation = "Bibi setiap hari membersihkan kantor dengan sangat bersih.",
         sentenceWithBlank = "Bibi setiap hari membersihkan kantor dengan sangat bersih. (arti 清洁 = ________)",
-        options = listOf("bersih", "memantau", "mengawasi", "transparan"),
+        options = listOf("transparan", "bersih", "mengawasi", "memantau"),
         correctAnswer = "bersih",
         audioToSpeak = "阿姨每天把办公室打扫得非常清洁。"
     ),
@@ -128,7 +128,7 @@ val bab252Stage5Part1Exercises = listOf(
         targetTranslation = "Bibi setiap hari membersihkan kantor dengan sangat bersih.",
         targetHanzi = "阿姨 每天 把 办公室 打扫 得 非常 清洁",
         targetPinyin = "Āyí měitiān bǎ bàngōngshì dǎsǎo de fēicháng qīngjié",
-        wordChips = listOf("阿姨:Āyí", "每天:měitiān", "把:bǎ", "办公室:bàngōngshì", "打扫:dǎsǎo", "得:de", "非常:fēicháng", "清洁:qīngjié"),
+        wordChips = listOf("每天:měitiān", "阿姨:Āyí", "得:de", "非常:fēicháng", "办公室:bàngōngshì", "清洁:qīngjié", "打扫:dǎsǎo", "把:bǎ"),
         correctAnswer = "阿姨,每天,把,办公室,打扫,得,非常,清洁",
         illustrationRes = 0,
         audioToSpeak = "阿姨每天把办公室打扫得非常清洁。"
@@ -140,7 +140,7 @@ val bab252Stage5Part1Exercises = listOf(
         targetTranslation = "Ruang kelas baru ini luas dan terang, semua orang suka.",
         targetHanzi = "这间新 教室 宽敞 又 明亮 大家 很 喜欢",
         targetPinyin = "Zhèjiānxīn jiàoshì kuānchang yòu míngliàng dàjiā hěn xǐhuan",
-        wordChips = listOf("这间新:Zhèjiānxīn", "教室:jiàoshì", "宽敞:kuānchang", "又:yòu", "明亮:míngliàng", "大家:dàjiā", "很:hěn", "喜欢:xǐhuan"),
+        wordChips = listOf("宽敞:kuānchang", "很:hěn", "喜欢:xǐhuan", "这间新:Zhèjiānxīn", "又:yòu", "教室:jiàoshì", "大家:dàjiā", "明亮:míngliàng"),
         correctAnswer = "这间新,教室,宽敞,又,明亮,大家,很,喜欢",
         audioToSpeak = "这间新教室宽敞又明亮大家很喜欢。"
     )
@@ -255,7 +255,7 @@ val bab252Stage5Part2Exercises = listOf(
         targetPinyin = "Gōngzuò láolèi shí shìdù xiūxi néng tígāo xiàolǜ",
         targetTranslation = "Saat lelah bekerja, istirahat secukupnya dapat meningkatkan efisiensi.",
         sentenceWithBlank = "Saat lelah bekerja, istirahat secukupnya dapat meningkatkan efisiensi. (arti 明亮 = ________)",
-        options = listOf("terang benderang", "memantau", "mengawasi", "transparan"),
+        options = listOf("memantau", "terang benderang", "transparan", "mengawasi"),
         correctAnswer = "terang benderang",
         audioToSpeak = "工作劳累时适度休息能提高效率。"
     ),
@@ -266,7 +266,7 @@ val bab252Stage5Part2Exercises = listOf(
         targetTranslation = "Saat lelah bekerja, istirahat secukupnya dapat meningkatkan efisiensi.",
         targetHanzi = "工作 劳累 时 适度 休息 能 提高 效率",
         targetPinyin = "Gōngzuò láolèi shí shìdù xiūxi néng tígāo xiàolǜ",
-        wordChips = listOf("工作:Gōngzuò", "劳累:láolèi", "时:shí", "适度:shìdù", "休息:xiūxi", "能:néng", "提高:tígāo", "效率:xiàolǜ"),
+        wordChips = listOf("效率:xiàolǜ", "休息:xiūxi", "能:néng", "适度:shìdù", "劳累:láolèi", "工作:Gōngzuò", "提高:tígāo", "时:shí"),
         correctAnswer = "工作,劳累,时,适度,休息,能,提高,效率",
         illustrationRes = 0,
         audioToSpeak = "工作劳累时适度休息能提高效率。"
@@ -278,7 +278,7 @@ val bab252Stage5Part2Exercises = listOf(
         targetTranslation = "Lebih banyak memakai energi bersih baik untuk melindungi bumi.",
         targetHanzi = "多 用 清洁 能源 有利于 保护 地球 环境",
         targetPinyin = "Duō yòng qīngjié néngyuán yǒulìyú bǎohù dìqiú huánjìng",
-        wordChips = listOf("多:Duō", "用:yòng", "清洁:qīngjié", "能源:néngyuán", "有利于:yǒulìyú", "保护:bǎohù", "地球:dìqiú", "环境:huánjìng"),
+        wordChips = listOf("能源:néngyuán", "保护:bǎohù", "地球:dìqiú", "环境:huánjìng", "有利于:yǒulìyú", "用:yòng", "多:Duō", "清洁:qīngjié"),
         correctAnswer = "多,用,清洁,能源,有利于,保护,地球,环境",
         audioToSpeak = "多用清洁能源有利于保护地球环境。"
     )

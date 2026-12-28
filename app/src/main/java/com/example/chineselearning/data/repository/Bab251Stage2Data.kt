@@ -117,7 +117,7 @@ val bab251Stage2Part1Exercises = listOf(
         targetPinyin = "Dàjiā yízhì tóupiào tā shùnlì dāngxuǎn wéi bānzhǎng",
         targetTranslation = "Semua sepakat memilihnya sehingga dia terpilih menjadi ketua kelas.",
         sentenceWithBlank = "Semua sepakat memilihnya sehingga dia terpilih menjadi ketua kelas. (arti 当选 = ________)",
-        options = listOf("terpilih", "warga negara", "demokrasi", "setara"),
+        options = listOf("terpilih", "setara", "demokrasi", "warga negara"),
         correctAnswer = "terpilih",
         audioToSpeak = "大家一致投票他顺利当选为班长。"
     ),
@@ -128,7 +128,7 @@ val bab251Stage2Part1Exercises = listOf(
         targetTranslation = "Semua sepakat memilihnya sehingga dia terpilih menjadi ketua kelas.",
         targetHanzi = "大家 一致 投票 他 顺利 当选 为 班长",
         targetPinyin = "Dàjiā yízhì tóupiào tā shùnlì dāngxuǎn wéi bānzhǎng",
-        wordChips = listOf("大家:Dàjiā", "一致:yízhì", "投票:tóupiào", "他:tā", "顺利:shùnlì", "当选:dāngxuǎn", "为:wéi", "班长:bānzhǎng"),
+        wordChips = listOf("当选:dāngxuǎn", "顺利:shùnlì", "他:tā", "投票:tóupiào", "一致:yízhì", "班长:bānzhǎng", "为:wéi", "大家:Dàjiā"),
         correctAnswer = "大家,一致,投票,他,顺利,当选,为,班长",
         illustrationRes = 0,
         audioToSpeak = "大家一致投票他顺利当选为班长。"
@@ -140,7 +140,7 @@ val bab251Stage2Part1Exercises = listOf(
         targetTranslation = "Foto pemandangannya lolos seleksi pameran fotografi tingkat kota.",
         targetHanzi = "他 拍的 风景照 入选 了 市级 摄影展",
         targetPinyin = "Tā pāide fēngjǐngzhào rùxuǎn le shìjí shèyǐngzhǎn",
-        wordChips = listOf("他:Tā", "拍的:pāide", "风景照:fēngjǐngzhào", "入选:rùxuǎn", "了:le", "市级:shìjí", "摄影展:shèyǐngzhǎn"),
+        wordChips = listOf("摄影展:shèyǐngzhǎn", "入选:rùxuǎn", "风景照:fēngjǐngzhào", "了:le", "市级:shìjí", "他:Tā", "拍的:pāide"),
         correctAnswer = "他,拍的,风景照,入选,了,市级,摄影展",
         audioToSpeak = "他拍的风景照入选了市级摄影展。"
     )
@@ -255,7 +255,7 @@ val bab251Stage2Part2Exercises = listOf(
         targetPinyin = "Niándǐ gōngsī píngxuǎn chūle shíwèi yōuxiù yuángōng",
         targetTranslation = "Akhir tahun perusahaan memilih sepuluh karyawan terbaik.",
         sentenceWithBlank = "Akhir tahun perusahaan memilih sepuluh karyawan terbaik. (arti 入选 = ________)",
-        options = listOf("lolos seleksi", "warga negara", "demokrasi", "setara"),
+        options = listOf("setara", "demokrasi", "lolos seleksi", "warga negara"),
         correctAnswer = "lolos seleksi",
         audioToSpeak = "年底公司评选出了十位优秀员工。"
     ),
@@ -266,7 +266,7 @@ val bab251Stage2Part2Exercises = listOf(
         targetTranslation = "Akhir tahun perusahaan memilih sepuluh karyawan terbaik.",
         targetHanzi = "年底 公司 评选 出了 十位 优秀 员工",
         targetPinyin = "Niándǐ gōngsī píngxuǎn chūle shíwèi yōuxiù yuángōng",
-        wordChips = listOf("年底:Niándǐ", "公司:gōngsī", "评选:píngxuǎn", "出了:chūle", "十位:shíwèi", "优秀:yōuxiù", "员工:yuángōng"),
+        wordChips = listOf("公司:gōngsī", "年底:Niándǐ", "十位:shíwèi", "出了:chūle", "员工:yuángōng", "评选:píngxuǎn", "优秀:yōuxiù"),
         correctAnswer = "年底,公司,评选,出了,十位,优秀,员工",
         illustrationRes = 0,
         audioToSpeak = "年底公司评选出了十位优秀员工。"
@@ -278,7 +278,7 @@ val bab251Stage2Part2Exercises = listOf(
         targetTranslation = "Selamat, artikelmu terpilih masuk majalah sekolah edisi ini.",
         targetHanzi = "恭喜 你 的 文章 入选 本期 校刊",
         targetPinyin = "Gōngxǐ nǐ de wénzhāng rùxuǎn běnqī xiàokān",
-        wordChips = listOf("恭喜:Gōngxǐ", "你:nǐ", "的:de", "文章:wénzhāng", "入选:rùxuǎn", "本期:běnqī", "校刊:xiàokān"),
+        wordChips = listOf("你:nǐ", "入选:rùxuǎn", "文章:wénzhāng", "恭喜:Gōngxǐ", "本期:běnqī", "的:de", "校刊:xiàokān"),
         correctAnswer = "恭喜,你,的,文章,入选,本期,校刊",
         audioToSpeak = "恭喜你的文章入选本期校刊。"
     )

@@ -117,7 +117,7 @@ val bab241Stage4Part1Exercises = listOf(
         targetPinyin = "Zhèjiàn chènshān dāpèi niúzǎikù fēicháng hǎokàn",
         targetTranslation = "Kemeja ini dipadukan dengan celana jins sangat bagus.",
         sentenceWithBlank = "Kemeja ini dipadukan dengan celana jins sangat bagus. (arti 搭配 = ________)",
-        options = listOf("memadukan", "pembagian kerja", "berkoordinasi", "pengawas"),
+        options = listOf("pengawas", "memadukan", "pembagian kerja", "berkoordinasi"),
         correctAnswer = "memadukan",
         audioToSpeak = "这件衬衫搭配牛仔裤非常好看。"
     ),
@@ -128,7 +128,7 @@ val bab241Stage4Part1Exercises = listOf(
         targetTranslation = "Kemeja ini dipadukan dengan celana jins sangat bagus.",
         targetHanzi = "这件 衬衫 搭配 牛仔裤 非常 好看",
         targetPinyin = "Zhèjiàn chènshān dāpèi niúzǎikù fēicháng hǎokàn",
-        wordChips = listOf("这件:Zhèjiàn", "衬衫:chènshān", "搭配:dāpèi", "牛仔裤:niúzǎikù", "非常:fēicháng", "好看:hǎokàn"),
+        wordChips = listOf("搭配:dāpèi", "这件:Zhèjiàn", "非常:fēicháng", "衬衫:chènshān", "牛仔裤:niúzǎikù", "好看:hǎokàn"),
         correctAnswer = "这件,衬衫,搭配,牛仔裤,非常,好看",
         illustrationRes = 0,
         audioToSpeak = "这件衬衫搭配牛仔裤非常好看。"
@@ -140,7 +140,7 @@ val bab241Stage4Part1Exercises = listOf(
         targetTranslation = "Setiap ruang kelas dilengkapi proyektor dan pendingin udara.",
         targetHanzi = "每间 教室 都 配备 了 投影仪 和 空调",
         targetPinyin = "Měijiān jiàoshì dōu pèibèi le tóuyǐngyí hé kōngtiáo",
-        wordChips = listOf("每间:Měijiān", "教室:jiàoshì", "都:dōu", "配备:pèibèi", "了:le", "投影仪:tóuyǐngyí", "和:hé", "空调:kōngtiáo"),
+        wordChips = listOf("都:dōu", "空调:kōngtiáo", "了:le", "投影仪:tóuyǐngyí", "配备:pèibèi", "每间:Měijiān", "教室:jiàoshì", "和:hé"),
         correctAnswer = "每间,教室,都,配备,了,投影仪,和,空调",
         audioToSpeak = "每间教室都配备了投影仪和空调。"
     )
@@ -255,7 +255,7 @@ val bab241Stage4Part2Exercises = listOf(
         targetPinyin = "Zhège xīnxiǎoqū zhōubiān de pèitào shèshī hěn quán",
         targetTranslation = "Fasilitas pendukung di sekitar kompleks baru ini sangat lengkap.",
         sentenceWithBlank = "Fasilitas pendukung di sekitar kompleks baru ini sangat lengkap. (arti 配备 = ________)",
-        options = listOf("melengkapi fasilitas", "pembagian kerja", "berkoordinasi", "pengawas"),
+        options = listOf("berkoordinasi", "melengkapi fasilitas", "pembagian kerja", "pengawas"),
         correctAnswer = "melengkapi fasilitas",
         audioToSpeak = "这个新小区周边的配套设施很全。"
     ),
@@ -266,7 +266,7 @@ val bab241Stage4Part2Exercises = listOf(
         targetTranslation = "Fasilitas pendukung di sekitar kompleks baru ini sangat lengkap.",
         targetHanzi = "这个 新小区 周边 的 配套 设施 很 全",
         targetPinyin = "Zhège xīnxiǎoqū zhōubiān de pèitào shèshī hěn quán",
-        wordChips = listOf("这个:Zhège", "新小区:xīnxiǎoqū", "周边:zhōubiān", "的:de", "配套:pèitào", "设施:shèshī", "很:hěn", "全:quán"),
+        wordChips = listOf("配套:pèitào", "全:quán", "设施:shèshī", "这个:Zhège", "周边:zhōubiān", "很:hěn", "的:de", "新小区:xīnxiǎoqū"),
         correctAnswer = "这个,新小区,周边,的,配套,设施,很,全",
         illustrationRes = 0,
         audioToSpeak = "这个新小区周边的配套设施很全。"
@@ -278,7 +278,7 @@ val bab241Stage4Part2Exercises = listOf(
         targetTranslation = "Pola makan harus memadukan sayur dan daging agar lebih sehat.",
         targetHanzi = "饮食 要 注意 荤素 搭配 才 更 健康",
         targetPinyin = "Yǐnshí yào zhùyì hūnsù dāpèi cái gèng jiànkāng",
-        wordChips = listOf("饮食:Yǐnshí", "要:yào", "注意:zhùyì", "荤素:hūnsù", "搭配:dāpèi", "才:cái", "更:gèng", "健康:jiànkāng"),
+        wordChips = listOf("搭配:dāpèi", "饮食:Yǐnshí", "才:cái", "要:yào", "更:gèng", "荤素:hūnsù", "注意:zhùyì", "健康:jiànkāng"),
         correctAnswer = "饮食,要,注意,荤素,搭配,才,更,健康",
         audioToSpeak = "饮食要注意荤素搭配才更健康。"
     )

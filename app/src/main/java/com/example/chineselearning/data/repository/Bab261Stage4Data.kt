@@ -117,7 +117,7 @@ val bab261Stage4Part1Exercises = listOf(
         targetPinyin = "Péixùnbān de xuéyuánmen dōu zài rènzhēn liànxí kǒuyǔ",
         targetTranslation = "Para peserta kursus semuanya serius berlatih berbicara.",
         sentenceWithBlank = "Para peserta kursus semuanya serius berlatih berbicara. (arti 学会 = ________)",
-        options = listOf("himpunan ilmiah", "konsep", "alur pemikiran", "membayangkan"),
+        options = listOf("himpunan ilmiah", "konsep", "membayangkan", "alur pemikiran"),
         correctAnswer = "himpunan ilmiah",
         audioToSpeak = "培训班的学员们都在认真练习口语。"
     ),
@@ -128,7 +128,7 @@ val bab261Stage4Part1Exercises = listOf(
         targetTranslation = "Para peserta kursus semuanya serius berlatih berbicara.",
         targetHanzi = "培训班 的 学员们 都 在 认真 练习 口语",
         targetPinyin = "Péixùnbān de xuéyuánmen dōu zài rènzhēn liànxí kǒuyǔ",
-        wordChips = listOf("培训班:Péixùnbān", "的:de", "学员们:xuéyuánmen", "都:dōu", "在:zài", "认真:rènzhēn", "练习:liànxí", "口语:kǒuyǔ"),
+        wordChips = listOf("培训班:Péixùnbān", "都:dōu", "的:de", "口语:kǒuyǔ", "学员们:xuéyuánmen", "练习:liànxí", "在:zài", "认真:rènzhēn"),
         correctAnswer = "培训班,的,学员们,都,在,认真,练习,口语",
         illustrationRes = 0,
         audioToSpeak = "培训班的学员们都在认真练习口语。"
@@ -140,7 +140,7 @@ val bab261Stage4Part1Exercises = listOf(
         targetTranslation = "Buku panduan praktis ini sangat berguna bagi pekerjaan saya.",
         targetHanzi = "这本 实用 工具书 对我 的 工作 很有 用处",
         targetPinyin = "Zhèběn shíyòng gōngjùshū duìwǒ de gōngzuò hěnyǒu yòngchù",
-        wordChips = listOf("这本:Zhèběn", "实用:shíyòng", "工具书:gōngjùshū", "对我:duìwǒ", "的:de", "工作:gōngzuò", "很有:hěnyǒu", "用处:yòngchù"),
+        wordChips = listOf("实用:shíyòng", "对我:duìwǒ", "工具书:gōngjùshū", "这本:Zhèběn", "用处:yòngchù", "工作:gōngzuò", "的:de", "很有:hěnyǒu"),
         correctAnswer = "这本,实用,工具书,对我,的,工作,很有,用处",
         audioToSpeak = "这本实用工具书对我的工作很有用处。"
     )
@@ -255,7 +255,7 @@ val bab261Stage4Part2Exercises = listOf(
         targetPinyin = "Tā shòuyāo jiārùle quánguó jìsuànjī xuéhuì",
         targetTranslation = "Dia diundang bergabung ke himpunan ilmu komputer nasional.",
         sentenceWithBlank = "Dia diundang bergabung ke himpunan ilmu komputer nasional. (arti 学员 = ________)",
-        options = listOf("peserta pelatihan", "konsep", "alur pemikiran", "membayangkan"),
+        options = listOf("konsep", "peserta pelatihan", "membayangkan", "alur pemikiran"),
         correctAnswer = "peserta pelatihan",
         audioToSpeak = "他受邀加入了全国计算机学会。"
     ),
@@ -266,7 +266,7 @@ val bab261Stage4Part2Exercises = listOf(
         targetTranslation = "Dia diundang bergabung ke himpunan ilmu komputer nasional.",
         targetHanzi = "他 受邀 加入了 全国 计算机 学会",
         targetPinyin = "Tā shòuyāo jiārùle quánguó jìsuànjī xuéhuì",
-        wordChips = listOf("他:Tā", "受邀:shòuyāo", "加入了:jiārùle", "全国:quánguó", "计算机:jìsuànjī", "学会:xuéhuì"),
+        wordChips = listOf("加入了:jiārùle", "全国:quánguó", "学会:xuéhuì", "他:Tā", "计算机:jìsuànjī", "受邀:shòuyāo"),
         correctAnswer = "他,受邀,加入了,全国,计算机,学会",
         illustrationRes = 0,
         audioToSpeak = "他受邀加入了全国计算机学会。"
@@ -278,7 +278,7 @@ val bab261Stage4Part2Exercises = listOf(
         targetTranslation = "Menguasai satu bahasa asing lagi sangat berguna di dunia kerja.",
         targetHanzi = "多学 一门 外语 在 职场 上 用处 很大",
         targetPinyin = "Duōxué yìmén wàiyǔ zài zhíchǎng shàng yòngchù hěndà",
-        wordChips = listOf("多学:Duōxué", "一门:yìmén", "外语:wàiyǔ", "在:zài", "职场:zhíchǎng", "上:shàng", "用处:yòngchù", "很大:hěndà"),
+        wordChips = listOf("职场:zhíchǎng", "上:shàng", "很大:hěndà", "在:zài", "外语:wàiyǔ", "一门:yìmén", "用处:yòngchù", "多学:Duōxué"),
         correctAnswer = "多学,一门,外语,在,职场,上,用处,很大",
         audioToSpeak = "多学一门外语在职场上用处很大。"
     )

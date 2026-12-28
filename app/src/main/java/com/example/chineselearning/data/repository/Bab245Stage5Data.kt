@@ -117,7 +117,7 @@ val bab245Stage5Part1Exercises = listOf(
         targetPinyin = "Miànduì tūfā qíngkuàng dàjiā yào bǎochí lěngjìng",
         targetTranslation = "Menghadapi situasi mendadak, semua orang harus tetap tenang.",
         sentenceWithBlank = "Menghadapi situasi mendadak, semua orang harus tetap tenang. (arti 突发 = ________)",
-        options = listOf("mendadak", "gudang", "menyimpan persediaan", "menyimpan data"),
+        options = listOf("gudang", "mendadak", "menyimpan persediaan", "menyimpan data"),
         correctAnswer = "mendadak",
         audioToSpeak = "面对突发情况大家要保持冷静。"
     ),
@@ -128,7 +128,7 @@ val bab245Stage5Part1Exercises = listOf(
         targetTranslation = "Menghadapi situasi mendadak, semua orang harus tetap tenang.",
         targetHanzi = "面对 突发 情况 大家 要 保持 冷静",
         targetPinyin = "Miànduì tūfā qíngkuàng dàjiā yào bǎochí lěngjìng",
-        wordChips = listOf("面对:Miànduì", "突发:tūfā", "情况:qíngkuàng", "大家:dàjiā", "要:yào", "保持:bǎochí", "冷静:lěngjìng"),
+        wordChips = listOf("情况:qíngkuàng", "突发:tūfā", "大家:dàjiā", "要:yào", "面对:Miànduì", "保持:bǎochí", "冷静:lěngjìng"),
         correctAnswer = "面对,突发,情况,大家,要,保持,冷静",
         illustrationRes = 0,
         audioToSpeak = "面对突发情况大家要保持冷静。"
@@ -140,7 +140,7 @@ val bab245Stage5Part1Exercises = listOf(
         targetTranslation = "Saat pertunjukan usai, tepuk tangan meriah pecah di dalam teater.",
         targetHanzi = "演出 结束 时 剧场里 爆发 出 热烈 掌声",
         targetPinyin = "Yǎnchū jiéshù shí jùchǎnglǐ bàofā chū rèliè zhǎngshēng",
-        wordChips = listOf("演出:Yǎnchū", "结束:jiéshù", "时:shí", "剧场里:jùchǎnglǐ", "爆发:bàofā", "出:chū", "热烈:rèliè", "掌声:zhǎngshēng"),
+        wordChips = listOf("演出:Yǎnchū", "掌声:zhǎngshēng", "结束:jiéshù", "剧场里:jùchǎnglǐ", "爆发:bàofā", "出:chū", "时:shí", "热烈:rèliè"),
         correctAnswer = "演出,结束,时,剧场里,爆发,出,热烈,掌声",
         audioToSpeak = "演出结束时剧场里爆发出热烈掌声。"
     )
@@ -255,7 +255,7 @@ val bab245Stage5Part2Exercises = listOf(
         targetPinyin = "Zhèbù diànyǐng dàidòng le dāngdì de lǚyóu xiàoyìng",
         targetTranslation = "Film ini mendorong efek positif bagi pariwisata setempat.",
         sentenceWithBlank = "Film ini mendorong efek positif bagi pariwisata setempat. (arti 爆发 = ________)",
-        options = listOf("meledak", "gudang", "menyimpan persediaan", "menyimpan data"),
+        options = listOf("meledak", "menyimpan persediaan", "gudang", "menyimpan data"),
         correctAnswer = "meledak",
         audioToSpeak = "这部电影带动了当地的旅游效应。"
     ),
@@ -266,7 +266,7 @@ val bab245Stage5Part2Exercises = listOf(
         targetTranslation = "Film ini mendorong efek positif bagi pariwisata setempat.",
         targetHanzi = "这部 电影 带动 了 当地 的 旅游 效应",
         targetPinyin = "Zhèbù diànyǐng dàidòng le dāngdì de lǚyóu xiàoyìng",
-        wordChips = listOf("这部:Zhèbù", "电影:diànyǐng", "带动:dàidòng", "了:le", "当地:dāngdì", "的:de", "旅游:lǚyóu", "效应:xiàoyìng"),
+        wordChips = listOf("这部:Zhèbù", "带动:dàidòng", "当地:dāngdì", "旅游:lǚyóu", "的:de", "电影:diànyǐng", "效应:xiàoyìng", "了:le"),
         correctAnswer = "这部,电影,带动,了,当地,的,旅游,效应",
         illustrationRes = 0,
         audioToSpeak = "这部电影带动了当地的旅游效应。"
@@ -278,7 +278,7 @@ val bab245Stage5Part2Exercises = listOf(
         targetTranslation = "Komunitas rutin berlatih cara menangani kejadian darurat.",
         targetHanzi = "社区 定期 演练 如何 应对 突发 事件",
         targetPinyin = "Shèqū dìngqī yǎnliàn rúhé yìngduì tūfā shìjiàn",
-        wordChips = listOf("社区:Shèqū", "定期:dìngqī", "演练:yǎnliàn", "如何:rúhé", "应对:yìngduì", "突发:tūfā", "事件:shìjiàn"),
+        wordChips = listOf("应对:yìngduì", "演练:yǎnliàn", "如何:rúhé", "社区:Shèqū", "事件:shìjiàn", "定期:dìngqī", "突发:tūfā"),
         correctAnswer = "社区,定期,演练,如何,应对,突发,事件",
         audioToSpeak = "社区定期演练如何应对突发事件。"
     )

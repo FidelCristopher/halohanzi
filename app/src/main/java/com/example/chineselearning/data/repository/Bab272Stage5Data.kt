@@ -117,7 +117,7 @@ val bab272Stage5Part1Exercises = listOf(
         targetPinyin = "Yǒuqùde kètáng yóuxì chōngfèn diàodòng le xuésheng jījíxìng",
         targetTranslation = "Permainan kelas yang seru membangkitkan semangat belajar siswa.",
         sentenceWithBlank = "Permainan kelas yang seru membangkitkan semangat belajar siswa. (arti 调动 = ________)",
-        options = listOf("membangkitkan", "memulai", "membuka babak baru", "merintis"),
+        options = listOf("merintis", "memulai", "membuka babak baru", "membangkitkan"),
         correctAnswer = "membangkitkan",
         audioToSpeak = "有趣的课堂游戏充分调动了学生积极性。"
     ),
@@ -128,7 +128,7 @@ val bab272Stage5Part1Exercises = listOf(
         targetTranslation = "Permainan kelas yang seru membangkitkan semangat belajar siswa.",
         targetHanzi = "有趣的 课堂 游戏 充分 调动 了 学生 积极性",
         targetPinyin = "Yǒuqùde kètáng yóuxì chōngfèn diàodòng le xuésheng jījíxìng",
-        wordChips = listOf("有趣的:Yǒuqùde", "课堂:kètáng", "游戏:yóuxì", "充分:chōngfèn", "调动:diàodòng", "了:le", "学生:xuésheng", "积极性:jījíxìng"),
+        wordChips = listOf("调动:diàodòng", "课堂:kètáng", "了:le", "学生:xuésheng", "充分:chōngfèn", "有趣的:Yǒuqùde", "游戏:yóuxì", "积极性:jījíxìng"),
         correctAnswer = "有趣的,课堂,游戏,充分,调动,了,学生,积极性",
         illustrationRes = 0,
         audioToSpeak = "有趣的课堂游戏充分调动了学生积极性。"
@@ -140,7 +140,7 @@ val bab272Stage5Part1Exercises = listOf(
         targetTranslation = "Pagi musim dingin setelah mobil dinyalakan, suaranya sangat halus.",
         targetHanzi = "冬天 早上 汽车 发动 后 声音 很 平稳",
         targetPinyin = "Dōngtiān zǎoshang qìchē fādòng hòu shēngyīn hěn píngwěn",
-        wordChips = listOf("冬天:Dōngtiān", "早上:zǎoshang", "汽车:qìchē", "发动:fādòng", "后:hòu", "声音:shēngyīn", "很:hěn", "平稳:píngwěn"),
+        wordChips = listOf("冬天:Dōngtiān", "平稳:píngwěn", "发动:fādòng", "声音:shēngyīn", "很:hěn", "早上:zǎoshang", "汽车:qìchē", "后:hòu"),
         correctAnswer = "冬天,早上,汽车,发动,后,声音,很,平稳",
         audioToSpeak = "冬天早上汽车发动后声音很平稳。"
     )
@@ -255,7 +255,7 @@ val bab272Stage5Part2Exercises = listOf(
         targetPinyin = "Bǎohù jiāxiāng huánjìng xūyào měigè rén yìqǐ chūlì",
         targetTranslation = "Menjaga lingkungan kampung halaman butuh kontribusi tenaga semua orang.",
         sentenceWithBlank = "Menjaga lingkungan kampung halaman butuh kontribusi tenaga semua orang. (arti 发动 = ________)",
-        options = listOf("menyalakan mesin", "memulai", "membuka babak baru", "merintis"),
+        options = listOf("menyalakan mesin", "membuka babak baru", "memulai", "merintis"),
         correctAnswer = "menyalakan mesin",
         audioToSpeak = "保护家乡环境需要每个人一起出力。"
     ),
@@ -266,7 +266,7 @@ val bab272Stage5Part2Exercises = listOf(
         targetTranslation = "Menjaga lingkungan kampung halaman butuh kontribusi tenaga semua orang.",
         targetHanzi = "保护 家乡 环境 需要 每个 人 一起 出力",
         targetPinyin = "Bǎohù jiāxiāng huánjìng xūyào měigè rén yìqǐ chūlì",
-        wordChips = listOf("保护:Bǎohù", "家乡:jiāxiāng", "环境:huánjìng", "需要:xūyào", "每个:měigè", "人:rén", "一起:yìqǐ", "出力:chūlì"),
+        wordChips = listOf("环境:huánjìng", "人:rén", "保护:Bǎohù", "家乡:jiāxiāng", "出力:chūlì", "需要:xūyào", "一起:yìqǐ", "每个:měigè"),
         correctAnswer = "保护,家乡,环境,需要,每个,人,一起,出力",
         illustrationRes = 0,
         audioToSpeak = "保护家乡环境需要每个人一起出力。"
@@ -278,7 +278,7 @@ val bab272Stage5Part2Exercises = listOf(
         targetTranslation = "Karena kebutuhan kerja, dia dipindah tugaskan ke cabang Shenzhen.",
         targetHanzi = "因为 工作 需要 他被 调动 到 深圳 分公司",
         targetPinyin = "Yīnwèi gōngzuò xūyào tābèi diàodòng dào Shēnzhèn fēngōngsī",
-        wordChips = listOf("因为:Yīnwèi", "工作:gōngzuò", "需要:xūyào", "他被:tābèi", "调动:diàodòng", "到:dào", "深圳:Shēnzhèn", "分公司:fēngōngsī"),
+        wordChips = listOf("需要:xūyào", "因为:Yīnwèi", "到:dào", "深圳:Shēnzhèn", "分公司:fēngōngsī", "他被:tābèi", "调动:diàodòng", "工作:gōngzuò"),
         correctAnswer = "因为,工作,需要,他被,调动,到,深圳,分公司",
         audioToSpeak = "因为工作需要他被调动到深圳分公司。"
     )

@@ -117,7 +117,7 @@ val bab239Stage4Part1Exercises = listOf(
         targetPinyin = "Chūyú ānquán kǎolǜ qǐng dàjiā jìhǎo ānquándài",
         targetTranslation = "Demi pertimbangan keamanan, mohon semua mengenakan sabuk pengaman.",
         sentenceWithBlank = "Demi pertimbangan keamanan, mohon semua mengenakan sabuk pengaman. (arti 出于 = ________)",
-        options = listOf("karena", "perdagangan", "merek dagang", "pengeluaran"),
+        options = listOf("pengeluaran", "perdagangan", "merek dagang", "karena"),
         correctAnswer = "karena",
         audioToSpeak = "出于安全考虑请大家系好安全带。"
     ),
@@ -128,7 +128,7 @@ val bab239Stage4Part1Exercises = listOf(
         targetTranslation = "Demi pertimbangan keamanan, mohon semua mengenakan sabuk pengaman.",
         targetHanzi = "出于 安全 考虑 请 大家 系好 安全带",
         targetPinyin = "Chūyú ānquán kǎolǜ qǐng dàjiā jìhǎo ānquándài",
-        wordChips = listOf("出于:Chūyú", "安全:ānquán", "考虑:kǎolǜ", "请:qǐng", "大家:dàjiā", "系好:jìhǎo", "安全带:ānquándài"),
+        wordChips = listOf("系好:jìhǎo", "考虑:kǎolǜ", "安全带:ānquándài", "请:qǐng", "大家:dàjiā", "安全:ānquán", "出于:Chūyú"),
         correctAnswer = "出于,安全,考虑,请,大家,系好,安全带",
         illustrationRes = 0,
         audioToSpeak = "出于安全考虑请大家系好安全带。"
@@ -140,7 +140,7 @@ val bab239Stage4Part1Exercises = listOf(
         targetTranslation = "Bahan ini ringan dan mudah dibersihkan.",
         targetHanzi = "这种 材料 轻便 而且 易于 清洗",
         targetPinyin = "Zhèzhǒng cáiliào qīngbiàn érqiě yìyú qīngxǐ",
-        wordChips = listOf("这种:Zhèzhǒng", "材料:cáiliào", "轻便:qīngbiàn", "而且:érqiě", "易于:yìyú", "清洗:qīngxǐ"),
+        wordChips = listOf("材料:cáiliào", "而且:érqiě", "清洗:qīngxǐ", "易于:yìyú", "这种:Zhèzhǒng", "轻便:qīngbiàn"),
         correctAnswer = "这种,材料,轻便,而且,易于,清洗",
         audioToSpeak = "这种材料轻便而且易于清洗。"
     )
@@ -255,7 +255,7 @@ val bab239Stage4Part2Exercises = listOf(
         targetPinyin = "Māma zuótiān qù yínháng gěi dìdi huìle xuéfèi",
         targetTranslation = "Kemarin Ibu pergi ke bank untuk mentransfer uang kuliah adik.",
         sentenceWithBlank = "Kemarin Ibu pergi ke bank untuk mentransfer uang kuliah adik. (arti 易于 = ________)",
-        options = listOf("mudah untuk", "perdagangan", "merek dagang", "pengeluaran"),
+        options = listOf("merek dagang", "mudah untuk", "pengeluaran", "perdagangan"),
         correctAnswer = "mudah untuk",
         audioToSpeak = "妈妈昨天去银行给弟弟汇了学费。"
     ),
@@ -266,7 +266,7 @@ val bab239Stage4Part2Exercises = listOf(
         targetTranslation = "Kemarin Ibu pergi ke bank untuk mentransfer uang kuliah adik.",
         targetHanzi = "妈妈 昨天 去 银行 给 弟弟 汇了 学费",
         targetPinyin = "Māma zuótiān qù yínháng gěi dìdi huìle xuéfèi",
-        wordChips = listOf("妈妈:Māma", "昨天:zuótiān", "去:qù", "银行:yínháng", "给:gěi", "弟弟:dìdi", "汇了:huìle", "学费:xuéfèi"),
+        wordChips = listOf("学费:xuéfèi", "汇了:huìle", "去:qù", "妈妈:Māma", "银行:yínháng", "弟弟:dìdi", "昨天:zuótiān", "给:gěi"),
         correctAnswer = "妈妈,昨天,去,银行,给,弟弟,汇了,学费",
         illustrationRes = 0,
         audioToSpeak = "妈妈昨天去银行给弟弟汇了学费。"
@@ -278,7 +278,7 @@ val bab239Stage4Part2Exercises = listOf(
         targetTranslation = "Dia mengajukan saran ini sepenuhnya karena niat baik.",
         targetHanzi = "他 提出 这个 建议 完全 是 出于 好意",
         targetPinyin = "Tā tíchū zhège jiànyì wánquán shì chūyú hǎoyì",
-        wordChips = listOf("他:Tā", "提出:tíchū", "这个:zhège", "建议:jiànyì", "完全:wánquán", "是:shì", "出于:chūyú", "好意:hǎoyì"),
+        wordChips = listOf("是:shì", "他:Tā", "出于:chūyú", "提出:tíchū", "完全:wánquán", "好意:hǎoyì", "建议:jiànyì", "这个:zhège"),
         correctAnswer = "他,提出,这个,建议,完全,是,出于,好意",
         audioToSpeak = "他提出这个建议完全是出于好意。"
     )

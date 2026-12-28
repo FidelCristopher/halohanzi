@@ -117,7 +117,7 @@ val bab236Stage5Part1Exercises = listOf(
         targetPinyin = "Qǐng bǎ kuàidì sòngdào zhǐdìng de dìdiǎn",
         targetTranslation = "Mohon antar paket ke lokasi yang telah ditentukan.",
         sentenceWithBlank = "Mohon antar paket ke lokasi yang telah ditentukan. (arti 指定 = ________)",
-        options = listOf("menentukan", "jumlah sesi", "suasana", "menikmati pemandangan"),
+        options = listOf("menikmati pemandangan", "menentukan", "suasana", "jumlah sesi"),
         correctAnswer = "menentukan",
         audioToSpeak = "请把快递送到指定的地点。"
     ),
@@ -128,7 +128,7 @@ val bab236Stage5Part1Exercises = listOf(
         targetTranslation = "Mohon antar paket ke lokasi yang telah ditentukan.",
         targetHanzi = "请 把 快递 送到 指定 的 地点",
         targetPinyin = "Qǐng bǎ kuàidì sòngdào zhǐdìng de dìdiǎn",
-        wordChips = listOf("请:Qǐng", "把:bǎ", "快递:kuàidì", "送到:sòngdào", "指定:zhǐdìng", "的:de", "地点:dìdiǎn"),
+        wordChips = listOf("把:bǎ", "指定:zhǐdìng", "快递:kuàidì", "送到:sòngdào", "地点:dìdiǎn", "请:Qǐng", "的:de"),
         correctAnswer = "请,把,快递,送到,指定,的,地点",
         illustrationRes = 0,
         audioToSpeak = "请把快递送到指定的地点。"
@@ -140,7 +140,7 @@ val bab236Stage5Part1Exercises = listOf(
         targetTranslation = "Polisi lalu lintas sedang sibuk mengatur lalu lintas di persimpangan.",
         targetHanzi = "交警 正在 路口 忙着 指挥 交通",
         targetPinyin = "Jiāojǐng zhèngzài lùkǒu mángzhe zhǐhuī jiāotōng",
-        wordChips = listOf("交警:Jiāojǐng", "正在:zhèngzài", "路口:lùkǒu", "忙着:mángzhe", "指挥:zhǐhuī", "交通:jiāotōng"),
+        wordChips = listOf("指挥:zhǐhuī", "正在:zhèngzài", "交通:jiāotōng", "忙着:mángzhe", "交警:Jiāojǐng", "路口:lùkǒu"),
         correctAnswer = "交警,正在,路口,忙着,指挥,交通",
         audioToSpeak = "交警正在路口忙着指挥交通。"
     )
@@ -255,7 +255,7 @@ val bab236Stage5Part2Exercises = listOf(
         targetPinyin = "Gēnzhe lùpái zhǐshì zǒu jiù búhuì mílù",
         targetTranslation = "Ikuti petunjuk rambu jalan agar tidak tersesat.",
         sentenceWithBlank = "Ikuti petunjuk rambu jalan agar tidak tersesat. (arti 指挥 = ________)",
-        options = listOf("mengarahkan", "jumlah sesi", "suasana", "menikmati pemandangan"),
+        options = listOf("jumlah sesi", "mengarahkan", "menikmati pemandangan", "suasana"),
         correctAnswer = "mengarahkan",
         audioToSpeak = "跟着路牌指示走就不会迷路。"
     ),
@@ -266,7 +266,7 @@ val bab236Stage5Part2Exercises = listOf(
         targetTranslation = "Ikuti petunjuk rambu jalan agar tidak tersesat.",
         targetHanzi = "跟着 路牌 指示 走 就 不会 迷路",
         targetPinyin = "Gēnzhe lùpái zhǐshì zǒu jiù búhuì mílù",
-        wordChips = listOf("跟着:Gēnzhe", "路牌:lùpái", "指示:zhǐshì", "走:zǒu", "就:jiù", "不会:búhuì", "迷路:mílù"),
+        wordChips = listOf("就:jiù", "迷路:mílù", "指示:zhǐshì", "跟着:Gēnzhe", "路牌:lùpái", "走:zǒu", "不会:búhuì"),
         correctAnswer = "跟着,路牌,指示,走,就,不会,迷路",
         illustrationRes = 0,
         audioToSpeak = "跟着路牌指示走就不会迷路。"
@@ -278,7 +278,7 @@ val bab236Stage5Part2Exercises = listOf(
         targetTranslation = "Semua orang tiba tepat pada waktu yang ditentukan.",
         targetHanzi = "大家 在 指定 时间 准时 到达 了",
         targetPinyin = "Dàjiā zài zhǐdìng shíjiān zhǔnshí dàodá le",
-        wordChips = listOf("大家:Dàjiā", "在:zài", "指定:zhǐdìng", "时间:shíjiān", "准时:zhǔnshí", "到达:dàodá", "了:le"),
+        wordChips = listOf("到达:dàodá", "时间:shíjiān", "准时:zhǔnshí", "大家:Dàjiā", "在:zài", "了:le", "指定:zhǐdìng"),
         correctAnswer = "大家,在,指定,时间,准时,到达,了",
         audioToSpeak = "大家在指定时间准时到达了。"
     )

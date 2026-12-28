@@ -117,7 +117,7 @@ val bab259Stage3Part1Exercises = listOf(
         targetPinyin = "Yóulèyuán lǐ dàochù chōngmǎn le háizimende huānlè xiàoshēng",
         targetTranslation = "Di taman hiburan terdengar tawa riang anak-anak di mana-mana.",
         sentenceWithBlank = "Di taman hiburan terdengar tawa riang anak-anak di mana-mana. (arti 欢乐 = ________)",
-        options = listOf("riang gembira", "memerankan tokoh", "pemeran utama", "naik ke atas panggung"),
+        options = listOf("memerankan tokoh", "riang gembira", "naik ke atas panggung", "pemeran utama"),
         correctAnswer = "riang gembira",
         audioToSpeak = "游乐园里到处充满了孩子们的欢乐笑声。"
     ),
@@ -128,7 +128,7 @@ val bab259Stage3Part1Exercises = listOf(
         targetTranslation = "Di taman hiburan terdengar tawa riang anak-anak di mana-mana.",
         targetHanzi = "游乐园 里 到处 充满 了 孩子们的 欢乐 笑声",
         targetPinyin = "Yóulèyuán lǐ dàochù chōngmǎn le háizimende huānlè xiàoshēng",
-        wordChips = listOf("游乐园:Yóulèyuán", "里:lǐ", "到处:dàochù", "充满:chōngmǎn", "了:le", "孩子们的:háizimende", "欢乐:huānlè", "笑声:xiàoshēng"),
+        wordChips = listOf("里:lǐ", "笑声:xiàoshēng", "孩子们的:háizimende", "到处:dàochù", "了:le", "欢乐:huānlè", "充满:chōngmǎn", "游乐园:Yóulèyuán"),
         correctAnswer = "游乐园,里,到处,充满,了,孩子们的,欢乐,笑声",
         illustrationRes = 0,
         audioToSpeak = "游乐园里到处充满了孩子们的欢乐笑声。"
@@ -140,7 +140,7 @@ val bab259Stage3Part1Exercises = listOf(
         targetTranslation = "Kata-kata pelatih sangat membangkitkan semangat para pemain.",
         targetHanzi = "教练 的话 极大地 鼓舞 了 队员们 的 士气",
         targetPinyin = "Jiàoliàn dehuà jídàde gǔwǔ le duìyuánmen de shìqì",
-        wordChips = listOf("教练:Jiàoliàn", "的话:dehuà", "极大地:jídàde", "鼓舞:gǔwǔ", "了:le", "队员们:duìyuánmen", "的:de", "士气:shìqì"),
+        wordChips = listOf("的:de", "了:le", "队员们:duìyuánmen", "极大地:jídàde", "教练:Jiàoliàn", "士气:shìqì", "鼓舞:gǔwǔ", "的话:dehuà"),
         correctAnswer = "教练,的话,极大地,鼓舞,了,队员们,的,士气",
         audioToSpeak = "教练的话极大地鼓舞了队员们的士气。"
     )
@@ -255,7 +255,7 @@ val bab259Stage3Part2Exercises = listOf(
         targetPinyin = "Tā xìnggé kāilǎng píngshí zǒngshì lèyú bāngzhù línjū",
         targetTranslation = "Dia berkarakter ceria dan selalu senang hati membantu tetangga.",
         sentenceWithBlank = "Dia berkarakter ceria dan selalu senang hati membantu tetangga. (arti 鼓舞 = ________)",
-        options = listOf("menyemangati", "memerankan tokoh", "pemeran utama", "naik ke atas panggung"),
+        options = listOf("pemeran utama", "naik ke atas panggung", "menyemangati", "memerankan tokoh"),
         correctAnswer = "menyemangati",
         audioToSpeak = "他性格开朗平时总是乐于帮助邻居。"
     ),
@@ -266,7 +266,7 @@ val bab259Stage3Part2Exercises = listOf(
         targetTranslation = "Dia berkarakter ceria dan selalu senang hati membantu tetangga.",
         targetHanzi = "他 性格 开朗 平时 总是 乐于 帮助 邻居",
         targetPinyin = "Tā xìnggé kāilǎng píngshí zǒngshì lèyú bāngzhù línjū",
-        wordChips = listOf("他:Tā", "性格:xìnggé", "开朗:kāilǎng", "平时:píngshí", "总是:zǒngshì", "乐于:lèyú", "帮助:bāngzhù", "邻居:línjū"),
+        wordChips = listOf("平时:píngshí", "帮助:bāngzhù", "开朗:kāilǎng", "他:Tā", "邻居:línjū", "总是:zǒngshì", "性格:xìnggé", "乐于:lèyú"),
         correctAnswer = "他,性格,开朗,平时,总是,乐于,帮助,邻居",
         illustrationRes = 0,
         audioToSpeak = "他性格开朗平时总是乐于帮助邻居。"
@@ -278,7 +278,7 @@ val bab259Stage3Part2Exercises = listOf(
         targetTranslation = "Semua makan bersama melewati akhir pekan yang gembira.",
         targetHanzi = "大家 一起 聚餐 度过了 一个 欢乐 的 周末",
         targetPinyin = "Dàjiā yìqǐ jùcān dùguòle yígè huānlè de zhōumò",
-        wordChips = listOf("大家:Dàjiā", "一起:yìqǐ", "聚餐:jùcān", "度过了:dùguòle", "一个:yígè", "欢乐:huānlè", "的:de", "周末:zhōumò"),
+        wordChips = listOf("一个:yígè", "欢乐:huānlè", "大家:Dàjiā", "周末:zhōumò", "一起:yìqǐ", "度过了:dùguòle", "聚餐:jùcān", "的:de"),
         correctAnswer = "大家,一起,聚餐,度过了,一个,欢乐,的,周末",
         audioToSpeak = "大家一起聚餐度过了一个欢乐的周末。"
     )

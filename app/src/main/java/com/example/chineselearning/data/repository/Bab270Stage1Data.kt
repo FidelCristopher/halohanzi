@@ -117,7 +117,7 @@ val bab270Stage1Part1Exercises = listOf(
         targetPinyin = "Jìshù tuánduì búduàn yōuhuà ruǎnjiàn de yùnxíng sùdù",
         targetTranslation = "Tim teknis terus mengoptimalkan kecepatan jalan aplikasi.",
         sentenceWithBlank = "Tim teknis terus mengoptimalkan kecepatan jalan aplikasi. (arti 优化 = ________)",
-        options = listOf("mengoptimalkan", "evolusi", "sangat besar", "kegagalan"),
+        options = listOf("kegagalan", "mengoptimalkan", "evolusi", "sangat besar"),
         correctAnswer = "mengoptimalkan",
         audioToSpeak = "技术团队不断优化软件的运行速度。"
     ),
@@ -128,7 +128,7 @@ val bab270Stage1Part1Exercises = listOf(
         targetTranslation = "Tim teknis terus mengoptimalkan kecepatan jalan aplikasi.",
         targetHanzi = "技术 团队 不断 优化 软件 的 运行 速度",
         targetPinyin = "Jìshù tuánduì búduàn yōuhuà ruǎnjiàn de yùnxíng sùdù",
-        wordChips = listOf("技术:Jìshù", "团队:tuánduì", "不断:búduàn", "优化:yōuhuà", "软件:ruǎnjiàn", "的:de", "运行:yùnxíng", "速度:sùdù"),
+        wordChips = listOf("运行:yùnxíng", "优化:yōuhuà", "软件:ruǎnjiàn", "的:de", "技术:Jìshù", "速度:sùdù", "团队:tuánduì", "不断:búduàn"),
         correctAnswer = "技术,团队,不断,优化,软件,的,运行,速度",
         illustrationRes = 0,
         audioToSpeak = "技术团队不断优化软件的运行速度。"
@@ -140,7 +140,7 @@ val bab270Stage1Part1Exercises = listOf(
         targetTranslation = "Museum alam menjelaskan proses evolusi makhluk hidup yang panjang.",
         targetHanzi = "自然 博物馆 介绍了 生物 漫长的 进化 过程",
         targetPinyin = "Zìrán bówùguǎn jièshàole shēngwù mànchángde jìnhuà guòchéng",
-        wordChips = listOf("自然:Zìrán", "博物馆:bówùguǎn", "介绍了:jièshàole", "生物:shēngwù", "漫长的:mànchángde", "进化:jìnhuà", "过程:guòchéng"),
+        wordChips = listOf("博物馆:bówùguǎn", "进化:jìnhuà", "漫长的:mànchángde", "生物:shēngwù", "自然:Zìrán", "过程:guòchéng", "介绍了:jièshàole"),
         correctAnswer = "自然,博物馆,介绍了,生物,漫长的,进化,过程",
         audioToSpeak = "自然博物馆介绍了生物漫长的进化过程。"
     )
@@ -255,7 +255,7 @@ val bab270Stage1Part2Exercises = listOf(
         targetPinyin = "Zhèzuò chéngshì yōngyǒu fēicháng pángdà de dìtiě wǎngluò",
         targetTranslation = "Kota ini memiliki jaringan kereta bawah tanah yang sangat besar.",
         sentenceWithBlank = "Kota ini memiliki jaringan kereta bawah tanah yang sangat besar. (arti 进化 = ________)",
-        options = listOf("evolusi", "mengoptimalkan", "sangat besar", "kegagalan"),
+        options = listOf("evolusi", "sangat besar", "kegagalan", "mengoptimalkan"),
         correctAnswer = "evolusi",
         audioToSpeak = "这座城市拥有非常庞大的地铁网络。"
     ),
@@ -266,7 +266,7 @@ val bab270Stage1Part2Exercises = listOf(
         targetTranslation = "Kota ini memiliki jaringan kereta bawah tanah yang sangat besar.",
         targetHanzi = "这座 城市 拥有 非常 庞大 的 地铁 网络",
         targetPinyin = "Zhèzuò chéngshì yōngyǒu fēicháng pángdà de dìtiě wǎngluò",
-        wordChips = listOf("这座:Zhèzuò", "城市:chéngshì", "拥有:yōngyǒu", "非常:fēicháng", "庞大:pángdà", "的:de", "地铁:dìtiě", "网络:wǎngluò"),
+        wordChips = listOf("的:de", "地铁:dìtiě", "非常:fēicháng", "拥有:yōngyǒu", "这座:Zhèzuò", "城市:chéngshì", "庞大:pángdà", "网络:wǎngluò"),
         correctAnswer = "这座,城市,拥有,非常,庞大,的,地铁,网络",
         illustrationRes = 0,
         audioToSpeak = "这座城市拥有非常庞大的地铁网络。"
@@ -278,7 +278,7 @@ val bab270Stage1Part2Exercises = listOf(
         targetTranslation = "Mengoptimalkan jadwal harian membuat efisiensi lebih tinggi.",
         targetHanzi = "优化 每天 的 作息 安排 让 效率 更高",
         targetPinyin = "Yōuhuà měitiān de zuòxī ānpái ràng xiàolǜ gènggāo",
-        wordChips = listOf("优化:Yōuhuà", "每天:měitiān", "的:de", "作息:zuòxī", "安排:ānpái", "让:ràng", "效率:xiàolǜ", "更高:gènggāo"),
+        wordChips = listOf("的:de", "更高:gènggāo", "让:ràng", "优化:Yōuhuà", "效率:xiàolǜ", "作息:zuòxī", "安排:ānpái", "每天:měitiān"),
         correctAnswer = "优化,每天,的,作息,安排,让,效率,更高",
         audioToSpeak = "优化每天的作息安排让效率更高。"
     )

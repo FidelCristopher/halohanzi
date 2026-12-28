@@ -117,7 +117,7 @@ val bab236Stage7Part1Exercises = listOf(
         targetPinyin = "Zhōumò bàba jīngcháng hé línjū xià wéiqí",
         targetTranslation = "Akhir pekan Ayah sering bermain catur Go bersama tetangga.",
         sentenceWithBlank = "Akhir pekan Ayah sering bermain catur Go bersama tetangga. (arti 围棋 = ________)",
-        options = listOf("permainan catur Go", "jumlah sesi", "suasana", "menikmati pemandangan"),
+        options = listOf("menikmati pemandangan", "jumlah sesi", "permainan catur Go", "suasana"),
         correctAnswer = "permainan catur Go",
         audioToSpeak = "周末爸爸经常和邻居下围棋。"
     ),
@@ -128,7 +128,7 @@ val bab236Stage7Part1Exercises = listOf(
         targetTranslation = "Akhir pekan Ayah sering bermain catur Go bersama tetangga.",
         targetHanzi = "周末 爸爸 经常 和 邻居 下 围棋",
         targetPinyin = "Zhōumò bàba jīngcháng hé línjū xià wéiqí",
-        wordChips = listOf("周末:Zhōumò", "爸爸:bàba", "经常:jīngcháng", "和:hé", "邻居:línjū", "下:xià", "围棋:wéiqí"),
+        wordChips = listOf("和:hé", "邻居:línjū", "周末:Zhōumò", "经常:jīngcháng", "下:xià", "围棋:wéiqí", "爸爸:bàba"),
         correctAnswer = "周末,爸爸,经常,和,邻居,下,围棋",
         illustrationRes = 0,
         audioToSpeak = "周末爸爸经常和邻居下围棋。"
@@ -140,7 +140,7 @@ val bab236Stage7Part1Exercises = listOf(
         targetTranslation = "Guru menjawab pertanyaan para siswa satu per satu.",
         targetHanzi = "老师 对 同学们的 提问 一一 作了 回答",
         targetPinyin = "Lǎoshī duì tóngxuémende tíwèn yīyī zuòle huídá",
-        wordChips = listOf("老师:Lǎoshī", "对:duì", "同学们的:tóngxuémende", "提问:tíwèn", "一一:yīyī", "作了:zuòle", "回答:huídá"),
+        wordChips = listOf("回答:huídá", "老师:Lǎoshī", "对:duì", "作了:zuòle", "同学们的:tóngxuémende", "一一:yīyī", "提问:tíwèn"),
         correctAnswer = "老师,对,同学们的,提问,一一,作了,回答",
         audioToSpeak = "老师对同学们的提问一一作了回答。"
     )
@@ -255,7 +255,7 @@ val bab236Stage7Part2Exercises = listOf(
         targetPinyin = "Xué xià wéiqí kěyǐ duànliàn luójí sīwéi",
         targetTranslation = "Belajar bermain catur Go dapat melatih pola pikir logis.",
         sentenceWithBlank = "Belajar bermain catur Go dapat melatih pola pikir logis. (arti 围棋 = ________)",
-        options = listOf("permainan catur Go", "jumlah sesi", "suasana", "menikmati pemandangan"),
+        options = listOf("suasana", "permainan catur Go", "jumlah sesi", "menikmati pemandangan"),
         correctAnswer = "permainan catur Go",
         audioToSpeak = "学下围棋可以锻炼逻辑思维。"
     ),
@@ -266,7 +266,7 @@ val bab236Stage7Part2Exercises = listOf(
         targetTranslation = "Belajar bermain catur Go dapat melatih pola pikir logis.",
         targetHanzi = "学 下 围棋 可以 锻炼 逻辑 思维",
         targetPinyin = "Xué xià wéiqí kěyǐ duànliàn luójí sīwéi",
-        wordChips = listOf("学:Xué", "下:xià", "围棋:wéiqí", "可以:kěyǐ", "锻炼:duànliàn", "逻辑:luójí", "思维:sīwéi"),
+        wordChips = listOf("学:Xué", "逻辑:luójí", "下:xià", "围棋:wéiqí", "可以:kěyǐ", "锻炼:duànliàn", "思维:sīwéi"),
         correctAnswer = "学,下,围棋,可以,锻炼,逻辑,思维",
         illustrationRes = 0,
         audioToSpeak = "学下围棋可以锻炼逻辑思维。"
@@ -278,7 +278,7 @@ val bab236Stage7Part2Exercises = listOf(
         targetTranslation = "Sebelum keluar, periksa pintu dan jendela satu per satu.",
         targetHanzi = "出门 前 请 一一 检查 门窗 是否 关好",
         targetPinyin = "Chūmén qián qǐng yīyī jiǎnchá ménchuāng shìfǒu guānhǎo",
-        wordChips = listOf("出门:Chūmén", "前:qián", "请:qǐng", "一一:yīyī", "检查:jiǎnchá", "门窗:ménchuāng", "是否:shìfǒu", "关好:guānhǎo"),
+        wordChips = listOf("是否:shìfǒu", "一一:yīyī", "请:qǐng", "关好:guānhǎo", "检查:jiǎnchá", "前:qián", "出门:Chūmén", "门窗:ménchuāng"),
         correctAnswer = "出门,前,请,一一,检查,门窗,是否,关好",
         audioToSpeak = "出门前请一一检查门窗是否关好。"
     )

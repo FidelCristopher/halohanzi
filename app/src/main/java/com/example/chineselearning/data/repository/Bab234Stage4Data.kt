@@ -117,7 +117,7 @@ val bab234Stage4Part1Exercises = listOf(
         targetPinyin = "Tiānqìyùbào shuō míngtiān xiàyǔ de gàilǜ hěn gāo",
         targetTranslation = "Prakiraan cuaca mengatakan kemungkinan hujan besok sangat tinggi.",
         sentenceWithBlank = "Prakiraan cuaca mengatakan kemungkinan hujan besok sangat tinggi. (arti 概率 = ________)",
-        options = listOf("kemungkinan", "menyampaikan", "mengirimkan", "komunikasi"),
+        options = listOf("komunikasi", "kemungkinan", "mengirimkan", "menyampaikan"),
         correctAnswer = "kemungkinan",
         audioToSpeak = "天气预报说明天下雨的概率很高。"
     ),
@@ -128,7 +128,7 @@ val bab234Stage4Part1Exercises = listOf(
         targetTranslation = "Prakiraan cuaca mengatakan kemungkinan hujan besok sangat tinggi.",
         targetHanzi = "天气预报 说 明天 下雨 的 概率 很 高",
         targetPinyin = "Tiānqìyùbào shuō míngtiān xiàyǔ de gàilǜ hěn gāo",
-        wordChips = listOf("天气预报:Tiānqìyùbào", "说:shuō", "明天:míngtiān", "下雨:xiàyǔ", "的:de", "概率:gàilǜ", "很:hěn", "高:gāo"),
+        wordChips = listOf("很:hěn", "概率:gàilǜ", "明天:míngtiān", "天气预报:Tiānqìyùbào", "的:de", "下雨:xiàyǔ", "高:gāo", "说:shuō"),
         correctAnswer = "天气预报,说,明天,下雨,的,概率,很,高",
         illustrationRes = 0,
         audioToSpeak = "天气预报说明天下雨的概率很高。"
@@ -140,7 +140,7 @@ val bab234Stage4Part1Exercises = listOf(
         targetTranslation = "Semua bekerja keras bersama sehingga rasio keberhasilan meningkat drastis.",
         targetHanzi = "大家 一起 努力 让 成功 率 大大 提高",
         targetPinyin = "Dàjiā yìqǐ nǔlì ràng chénggōng lǜ dàdà tígāo",
-        wordChips = listOf("大家:Dàjiā", "一起:yìqǐ", "努力:nǔlì", "让:ràng", "成功:chénggōng", "率:lǜ", "大大:dàdà", "提高:tígāo"),
+        wordChips = listOf("努力:nǔlì", "提高:tígāo", "大家:Dàjiā", "让:ràng", "率:lǜ", "大大:dàdà", "一起:yìqǐ", "成功:chénggōng"),
         correctAnswer = "大家,一起,努力,让,成功,率,大大,提高",
         audioToSpeak = "大家一起努力让成功率大大提高。"
     )
@@ -255,7 +255,7 @@ val bab234Stage4Part2Exercises = listOf(
         targetPinyin = "Zhè tái yīnxiǎng de shēngyīn shūchū hěn qīngxī",
         targetTranslation = "Keluaran suara pengeras suara ini sangat jernih.",
         sentenceWithBlank = "Keluaran suara pengeras suara ini sangat jernih. (arti 率 = ________)",
-        options = listOf("laju", "menyampaikan", "mengirimkan", "komunikasi"),
+        options = listOf("mengirimkan", "menyampaikan", "komunikasi", "laju"),
         correctAnswer = "laju",
         audioToSpeak = "这台音响的声音输出很清晰。"
     ),
@@ -266,7 +266,7 @@ val bab234Stage4Part2Exercises = listOf(
         targetTranslation = "Keluaran suara pengeras suara ini sangat jernih.",
         targetHanzi = "这 台 音响 的 声音 输出 很 清晰",
         targetPinyin = "Zhè tái yīnxiǎng de shēngyīn shūchū hěn qīngxī",
-        wordChips = listOf("这:Zhè", "台:tái", "音响:yīnxiǎng", "的:de", "声音:shēngyīn", "输出:shūchū", "很:hěn", "清晰:qīngxī"),
+        wordChips = listOf("音响:yīnxiǎng", "输出:shūchū", "清晰:qīngxī", "很:hěn", "台:tái", "声音:shēngyīn", "的:de", "这:Zhè"),
         correctAnswer = "这,台,音响,的,声音,输出,很,清晰",
         illustrationRes = 0,
         audioToSpeak = "这台音响的声音输出很清晰。"
@@ -278,7 +278,7 @@ val bab234Stage4Part2Exercises = listOf(
         targetTranslation = "Rutin berolahraga dapat menurunkan kemungkinan sakit.",
         targetHanzi = "坚持 锻炼 可以 降低 生病 的 概率",
         targetPinyin = "Jiānchí duànliàn kěyǐ jiàngdī shēngbìng de gàilǜ",
-        wordChips = listOf("坚持:Jiānchí", "锻炼:duànliàn", "可以:kěyǐ", "降低:jiàngdī", "生病:shēngbìng", "的:de", "概率:gàilǜ"),
+        wordChips = listOf("可以:kěyǐ", "的:de", "生病:shēngbìng", "概率:gàilǜ", "降低:jiàngdī", "坚持:Jiānchí", "锻炼:duànliàn"),
         correctAnswer = "坚持,锻炼,可以,降低,生病,的,概率",
         audioToSpeak = "坚持锻炼可以降低生病的概率。"
     )

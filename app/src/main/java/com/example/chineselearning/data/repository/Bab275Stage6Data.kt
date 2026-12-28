@@ -117,7 +117,7 @@ val bab275Stage6Part1Exercises = listOf(
         targetPinyin = "Hēchá yěhǎo hē kāfēi yěhǎo zhǐyào kāixīn jiùxíng",
         targetTranslation = "Minum teh boleh, minum kopi juga boleh, asal senang saja.",
         sentenceWithBlank = "Minum teh boleh, minum kopi juga boleh, asal senang saja. (arti 也好 = ________)",
-        options = listOf("baik... maupun...", "menguasai dengan mahir", "konsisten", "tingkatan"),
+        options = listOf("tingkatan", "menguasai dengan mahir", "konsisten", "baik... maupun..."),
         correctAnswer = "baik... maupun...",
         audioToSpeak = "喝茶也好喝咖啡也好只要开心就行。"
     ),
@@ -128,7 +128,7 @@ val bab275Stage6Part1Exercises = listOf(
         targetTranslation = "Minum teh boleh, minum kopi juga boleh, asal senang saja.",
         targetHanzi = "喝茶 也好 喝 咖啡 也好 只要 开心 就行",
         targetPinyin = "Hēchá yěhǎo hē kāfēi yěhǎo zhǐyào kāixīn jiùxíng",
-        wordChips = listOf("喝茶:Hēchá", "也好:yěhǎo", "喝:hē", "咖啡:kāfēi", "也好:yěhǎo", "只要:zhǐyào", "开心:kāixīn", "就行:jiùxíng"),
+        wordChips = listOf("也好:yěhǎo", "咖啡:kāfēi", "只要:zhǐyào", "喝茶:Hēchá", "就行:jiùxíng", "也好:yěhǎo", "喝:hē", "开心:kāixīn"),
         correctAnswer = "喝茶,也好,喝,咖啡,也好,只要,开心,就行",
         illustrationRes = 0,
         audioToSpeak = "喝茶也好喝咖啡也好只要开心就行。"
@@ -140,7 +140,7 @@ val bab275Stage6Part1Exercises = listOf(
         targetTranslation = "Porsi masakan ini tidak banyak, saya sendirian sanggup menghabiskannya.",
         targetHanzi = "这份 菜 分量 不多 我 一个人 吃 得了",
         targetPinyin = "Zhèfèn cài fènliàng bùduō wǒ yígèrén chī déle",
-        wordChips = listOf("这份:Zhèfèn", "菜:cài", "分量:fènliàng", "不多:bùduō", "我:wǒ", "一个人:yígèrén", "吃:chī", "得了:déle"),
+        wordChips = listOf("吃:chī", "分量:fènliàng", "不多:bùduō", "得了:déle", "菜:cài", "我:wǒ", "一个人:yígèrén", "这份:Zhèfèn"),
         correctAnswer = "这份,菜,分量,不多,我,一个人,吃,得了",
         audioToSpeak = "这份菜分量不多我一个人吃得了。"
     )
@@ -255,7 +255,7 @@ val bab275Stage6Part2Exercises = listOf(
         targetPinyin = "Wǎnlǐ deměi yílì mǐfàn dōuyào zhēnxī bié làngfèi",
         targetTranslation = "Setiap butir nasi di mangkuk harus dihargai, jangan dibuang.",
         sentenceWithBlank = "Setiap butir nasi di mangkuk harus dihargai, jangan dibuang. (arti 得了 = ________)",
-        options = listOf("sanggup", "menguasai dengan mahir", "konsisten", "tingkatan"),
+        options = listOf("konsisten", "sanggup", "tingkatan", "menguasai dengan mahir"),
         correctAnswer = "sanggup",
         audioToSpeak = "碗里的每一粒米饭都要珍惜别浪费。"
     ),
@@ -266,7 +266,7 @@ val bab275Stage6Part2Exercises = listOf(
         targetTranslation = "Setiap butir nasi di mangkuk harus dihargai, jangan dibuang.",
         targetHanzi = "碗里 的每 一粒 米饭 都要 珍惜 别 浪费",
         targetPinyin = "Wǎnlǐ deměi yílì mǐfàn dōuyào zhēnxī bié làngfèi",
-        wordChips = listOf("碗里:Wǎnlǐ", "的每:deměi", "一粒:yílì", "米饭:mǐfàn", "都要:dōuyào", "珍惜:zhēnxī", "别:bié", "浪费:làngfèi"),
+        wordChips = listOf("米饭:mǐfàn", "珍惜:zhēnxī", "都要:dōuyào", "浪费:làngfèi", "碗里:Wǎnlǐ", "一粒:yílì", "的每:deměi", "别:bié"),
         correctAnswer = "碗里,的每,一粒,米饭,都要,珍惜,别,浪费",
         illustrationRes = 0,
         audioToSpeak = "碗里的每一粒米饭都要珍惜别浪费。"
@@ -278,7 +278,7 @@ val bab275Stage6Part2Exercises = listOf(
         targetTranslation = "Tugas-tugas ini pasti sanggup diselesaikan sebelum jam lima sore ini.",
         targetHanzi = "这些 任务 今天 下午 五点前 绝对 做 得了",
         targetPinyin = "Zhèxiē rènwu jīntiān xiàwǔ wǔdiǎnqián juéduì zuò déle",
-        wordChips = listOf("这些:Zhèxiē", "任务:rènwu", "今天:jīntiān", "下午:xiàwǔ", "五点前:wǔdiǎnqián", "绝对:juéduì", "做:zuò", "得了:déle"),
+        wordChips = listOf("做:zuò", "五点前:wǔdiǎnqián", "绝对:juéduì", "下午:xiàwǔ", "得了:déle", "今天:jīntiān", "这些:Zhèxiē", "任务:rènwu"),
         correctAnswer = "这些,任务,今天,下午,五点前,绝对,做,得了",
         audioToSpeak = "这些任务今天下午五点前绝对做得了。"
     )

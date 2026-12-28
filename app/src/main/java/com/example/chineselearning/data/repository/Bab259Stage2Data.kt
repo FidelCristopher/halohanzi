@@ -117,7 +117,7 @@ val bab259Stage2Part1Exercises = listOf(
         targetPinyin = "Nǎinai fēicháng xǐhuan zài diànshì shàngkàn chuántǒng xìqǔ",
         targetTranslation = "Nenek sangat suka menonton opera tradisional di televisi.",
         sentenceWithBlank = "Nenek sangat suka menonton opera tradisional di televisi. (arti 戏曲 = ________)",
-        options = listOf("opera tradisional Tiongkok", "memerankan tokoh", "pemeran utama", "naik ke atas panggung"),
+        options = listOf("opera tradisional Tiongkok", "naik ke atas panggung", "memerankan tokoh", "pemeran utama"),
         correctAnswer = "opera tradisional Tiongkok",
         audioToSpeak = "奶奶非常喜欢在电视上看传统戏曲。"
     ),
@@ -128,7 +128,7 @@ val bab259Stage2Part1Exercises = listOf(
         targetTranslation = "Nenek sangat suka menonton opera tradisional di televisi.",
         targetHanzi = "奶奶 非常 喜欢 在 电视 上看 传统 戏曲",
         targetPinyin = "Nǎinai fēicháng xǐhuan zài diànshì shàngkàn chuántǒng xìqǔ",
-        wordChips = listOf("奶奶:Nǎinai", "非常:fēicháng", "喜欢:xǐhuan", "在:zài", "电视:diànshì", "上看:shàngkàn", "传统:chuántǒng", "戏曲:xìqǔ"),
+        wordChips = listOf("电视:diànshì", "上看:shàngkàn", "在:zài", "传统:chuántǒng", "戏曲:xìqǔ", "非常:fēicháng", "奶奶:Nǎinai", "喜欢:xǐhuan"),
         correctAnswer = "奶奶,非常,喜欢,在,电视,上看,传统,戏曲",
         illustrationRes = 0,
         audioToSpeak = "奶奶非常喜欢在电视上看传统戏曲。"
@@ -140,7 +140,7 @@ val bab259Stage2Part1Exercises = listOf(
         targetTranslation = "Alunan musik piano yang ceria ini membuat hati terasa rileks.",
         targetHanzi = "这首 轻快的 钢琴 乐曲 听着 让人 心情 舒畅",
         targetPinyin = "Zhèshǒu qīngkuàide gāngqín yuèqǔ tīngzhe ràngrén xīnqíng shūchàng",
-        wordChips = listOf("这首:Zhèshǒu", "轻快的:qīngkuàide", "钢琴:gāngqín", "乐曲:yuèqǔ", "听着:tīngzhe", "让人:ràngrén", "心情:xīnqíng", "舒畅:shūchàng"),
+        wordChips = listOf("让人:ràngrén", "听着:tīngzhe", "心情:xīnqíng", "钢琴:gāngqín", "轻快的:qīngkuàide", "舒畅:shūchàng", "这首:Zhèshǒu", "乐曲:yuèqǔ"),
         correctAnswer = "这首,轻快的,钢琴,乐曲,听着,让人,心情,舒畅",
         audioToSpeak = "这首轻快的钢琴乐曲听着让人心情舒畅。"
     )
@@ -255,7 +255,7 @@ val bab259Stage2Part2Exercises = listOf(
         targetPinyin = "Xiāngbǐ gǎnshāngde bēijù wǒgèng xǐhuan kàn qīngsōng xǐjù",
         targetTranslation = "Dibanding tragedi yang sedih, saya lebih suka menonton komedi ringan.",
         sentenceWithBlank = "Dibanding tragedi yang sedih, saya lebih suka menonton komedi ringan. (arti 乐曲 = ________)",
-        options = listOf("komposisi", "memerankan tokoh", "pemeran utama", "naik ke atas panggung"),
+        options = listOf("naik ke atas panggung", "memerankan tokoh", "pemeran utama", "komposisi"),
         correctAnswer = "komposisi",
         audioToSpeak = "相比感伤的悲剧我更喜欢看轻松喜剧。"
     ),
@@ -266,7 +266,7 @@ val bab259Stage2Part2Exercises = listOf(
         targetTranslation = "Dibanding tragedi yang sedih, saya lebih suka menonton komedi ringan.",
         targetHanzi = "相比 感伤的 悲剧 我更 喜欢 看 轻松 喜剧",
         targetPinyin = "Xiāngbǐ gǎnshāngde bēijù wǒgèng xǐhuan kàn qīngsōng xǐjù",
-        wordChips = listOf("相比:Xiāngbǐ", "感伤的:gǎnshāngde", "悲剧:bēijù", "我更:wǒgèng", "喜欢:xǐhuan", "看:kàn", "轻松:qīngsōng", "喜剧:xǐjù"),
+        wordChips = listOf("轻松:qīngsōng", "看:kàn", "喜剧:xǐjù", "感伤的:gǎnshāngde", "喜欢:xǐhuan", "相比:Xiāngbǐ", "悲剧:bēijù", "我更:wǒgèng"),
         correctAnswer = "相比,感伤的,悲剧,我更,喜欢,看,轻松,喜剧",
         illustrationRes = 0,
         audioToSpeak = "相比感伤的悲剧我更喜欢看轻松喜剧。"
@@ -278,7 +278,7 @@ val bab259Stage2Part2Exercises = listOf(
         targetTranslation = "Opera Beijing adalah salah satu opera tradisional paling ikonik Tiongkok.",
         targetHanzi = "京剧 是 中国 最具 代表性 的 戏曲 之一",
         targetPinyin = "Jīngjù shì Zhōngguó zuìjù dàibiǎoxìng de xìqǔ zhīyī",
-        wordChips = listOf("京剧:Jīngjù", "是:shì", "中国:Zhōngguó", "最具:zuìjù", "代表性:dàibiǎoxìng", "的:de", "戏曲:xìqǔ", "之一:zhīyī"),
+        wordChips = listOf("中国:Zhōngguó", "代表性:dàibiǎoxìng", "最具:zuìjù", "戏曲:xìqǔ", "的:de", "京剧:Jīngjù", "之一:zhīyī", "是:shì"),
         correctAnswer = "京剧,是,中国,最具,代表性,的,戏曲,之一",
         audioToSpeak = "京剧是中国最具代表性的戏曲之一。"
     )

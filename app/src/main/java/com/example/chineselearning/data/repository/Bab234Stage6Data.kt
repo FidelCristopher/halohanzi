@@ -117,7 +117,7 @@ val bab234Stage6Part1Exercises = listOf(
         targetPinyin = "Shíjiān bùzǎo le wǒ xiān xiàxiàn xiūxi le",
         targetTranslation = "Sudah larut, saya offline dulu untuk beristirahat.",
         sentenceWithBlank = "Sudah larut, saya offline dulu untuk beristirahat. (arti 下线 = ________)",
-        options = listOf("luring", "menyampaikan", "mengirimkan", "komunikasi"),
+        options = listOf("komunikasi", "luring", "menyampaikan", "mengirimkan"),
         correctAnswer = "luring",
         audioToSpeak = "时间不早了我先下线休息了。"
     ),
@@ -128,7 +128,7 @@ val bab234Stage6Part1Exercises = listOf(
         targetTranslation = "Sudah larut, saya offline dulu untuk beristirahat.",
         targetHanzi = "时间 不早 了 我 先 下线 休息 了",
         targetPinyin = "Shíjiān bùzǎo le wǒ xiān xiàxiàn xiūxi le",
-        wordChips = listOf("时间:Shíjiān", "不早:bùzǎo", "了:le", "我:wǒ", "先:xiān", "下线:xiàxiàn", "休息:xiūxi", "了:le"),
+        wordChips = listOf("下线:xiàxiàn", "了:le", "时间:Shíjiān", "先:xiān", "不早:bùzǎo", "我:wǒ", "休息:xiūxi", "了:le"),
         correctAnswer = "时间,不早,了,我,先,下线,休息,了",
         illustrationRes = 0,
         audioToSpeak = "时间不早了我先下线休息了。"
@@ -140,7 +140,7 @@ val bab234Stage6Part1Exercises = listOf(
         targetTranslation = "Saya tidak menemukan kabel pengisi daya ponsel.",
         targetHanzi = "我 找不到 手机 充电 线 了",
         targetPinyin = "Wǒ zhǎobudào shǒujī chōngdiàn xiàn le",
-        wordChips = listOf("我:Wǒ", "找不到:zhǎobudào", "手机:shǒujī", "充电:chōngdiàn", "线:xiàn", "了:le"),
+        wordChips = listOf("了:le", "找不到:zhǎobudào", "手机:shǒujī", "我:Wǒ", "充电:chōngdiàn", "线:xiàn"),
         correctAnswer = "我,找不到,手机,充电,线,了",
         audioToSpeak = "我找不到手机充电线了。"
     )
@@ -255,7 +255,7 @@ val bab234Stage6Part2Exercises = listOf(
         targetPinyin = "Tōngwǎng shāndǐng de xiǎolù fēicháng wānqū",
         targetTranslation = "Jalan setapak menuju puncak gunung sangat berkelok-kelok.",
         sentenceWithBlank = "Jalan setapak menuju puncak gunung sangat berkelok-kelok. (arti 线 = ________)",
-        options = listOf("kabel", "menyampaikan", "mengirimkan", "komunikasi"),
+        options = listOf("kabel", "komunikasi", "mengirimkan", "menyampaikan"),
         correctAnswer = "kabel",
         audioToSpeak = "通往山顶的小路非常弯曲。"
     ),
@@ -266,7 +266,7 @@ val bab234Stage6Part2Exercises = listOf(
         targetTranslation = "Jalan setapak menuju puncak gunung sangat berkelok-kelok.",
         targetHanzi = "通往 山顶 的 小路 非常 弯曲",
         targetPinyin = "Tōngwǎng shāndǐng de xiǎolù fēicháng wānqū",
-        wordChips = listOf("通往:Tōngwǎng", "山顶:shāndǐng", "的:de", "小路:xiǎolù", "非常:fēicháng", "弯曲:wānqū"),
+        wordChips = listOf("山顶:shāndǐng", "弯曲:wānqū", "小路:xiǎolù", "通往:Tōngwǎng", "的:de", "非常:fēicháng"),
         correctAnswer = "通往,山顶,的,小路,非常,弯曲",
         illustrationRes = 0,
         audioToSpeak = "通往山顶的小路非常弯曲。"
@@ -278,7 +278,7 @@ val bab234Stage6Part2Exercises = listOf(
         targetTranslation = "Mohon antre menunggu mengikuti garis kuning di lantai.",
         targetHanzi = "请 沿着 地上 的 黄 线 排队 等候",
         targetPinyin = "Qǐng yánzhe dìshàng de huáng xiàn páiduì děnghòu",
-        wordChips = listOf("请:Qǐng", "沿着:yánzhe", "地上:dìshàng", "的:de", "黄:huáng", "线:xiàn", "排队:páiduì", "等候:děnghòu"),
+        wordChips = listOf("沿着:yánzhe", "等候:děnghòu", "线:xiàn", "排队:páiduì", "的:de", "请:Qǐng", "黄:huáng", "地上:dìshàng"),
         correctAnswer = "请,沿着,地上,的,黄,线,排队,等候",
         audioToSpeak = "请沿着地上的黄线排队等候。"
     )

@@ -117,7 +117,7 @@ val bab274Stage3Part1Exercises = listOf(
         targetPinyin = "Dézhī hǎoyǒu jiéhūnde hǎoxiāoxi wǒ lìkè sòngshàng zhùfú",
         targetTranslation = "Mengetahui kabar baik sahabat menikah, saya langsung mengirim ucapan selamat.",
         sentenceWithBlank = "Mengetahui kabar baik sahabat menikah, saya langsung mengirim ucapan selamat. (arti 得知 = ________)",
-        options = listOf("mendengar kabar", "sangat krusial", "sebagaimana diketahui umum", "segala aspek"),
+        options = listOf("mendengar kabar", "segala aspek", "sangat krusial", "sebagaimana diketahui umum"),
         correctAnswer = "mendengar kabar",
         audioToSpeak = "得知好友结婚的好消息我立刻送上祝福。"
     ),
@@ -128,7 +128,7 @@ val bab274Stage3Part1Exercises = listOf(
         targetTranslation = "Mengetahui kabar baik sahabat menikah, saya langsung mengirim ucapan selamat.",
         targetHanzi = "得知 好友 结婚的 好消息 我 立刻 送上 祝福",
         targetPinyin = "Dézhī hǎoyǒu jiéhūnde hǎoxiāoxi wǒ lìkè sòngshàng zhùfú",
-        wordChips = listOf("得知:Dézhī", "好友:hǎoyǒu", "结婚的:jiéhūnde", "好消息:hǎoxiāoxi", "我:wǒ", "立刻:lìkè", "送上:sòngshàng", "祝福:zhùfú"),
+        wordChips = listOf("好消息:hǎoxiāoxi", "好友:hǎoyǒu", "得知:Dézhī", "送上:sòngshàng", "我:wǒ", "祝福:zhùfú", "结婚的:jiéhūnde", "立刻:lìkè"),
         correctAnswer = "得知,好友,结婚的,好消息,我,立刻,送上,祝福",
         illustrationRes = 0,
         audioToSpeak = "得知好友结婚的好消息我立刻送上祝福。"
@@ -140,7 +140,7 @@ val bab274Stage3Part1Exercises = listOf(
         targetTranslation = "Di akhir tahun meninjau kembali setahun ini, saya meraih banyak pertumbuhan.",
         targetHanzi = "年底 回顾 这一年 我 收获 了 很多 成长",
         targetPinyin = "Niándǐ huígù zhèyìnián wǒ shōuhuò le hěnduō chéngzhǎng",
-        wordChips = listOf("年底:Niándǐ", "回顾:huígù", "这一年:zhèyìnián", "我:wǒ", "收获:shōuhuò", "了:le", "很多:hěnduō", "成长:chéngzhǎng"),
+        wordChips = listOf("收获:shōuhuò", "成长:chéngzhǎng", "年底:Niándǐ", "这一年:zhèyìnián", "了:le", "我:wǒ", "回顾:huígù", "很多:hěnduō"),
         correctAnswer = "年底,回顾,这一年,我,收获,了,很多,成长",
         audioToSpeak = "年底回顾这一年我收获了很多成长。"
     )
@@ -255,7 +255,7 @@ val bab274Stage3Part2Exercises = listOf(
         targetPinyin = "Duōchūqù lǚyóu kěyǐ shuāxīn wǒmenduì shìjiè de rènzhī",
         targetTranslation = "Banyak bepergian wisata dapat memperluas pemahaman kita tentang dunia.",
         sentenceWithBlank = "Banyak bepergian wisata dapat memperluas pemahaman kita tentang dunia. (arti 回顾 = ________)",
-        options = listOf("mengenang", "sangat krusial", "sebagaimana diketahui umum", "segala aspek"),
+        options = listOf("segala aspek", "mengenang", "sebagaimana diketahui umum", "sangat krusial"),
         correctAnswer = "mengenang",
         audioToSpeak = "多出去旅游可以刷新我们对世界的认知。"
     ),
@@ -266,7 +266,7 @@ val bab274Stage3Part2Exercises = listOf(
         targetTranslation = "Banyak bepergian wisata dapat memperluas pemahaman kita tentang dunia.",
         targetHanzi = "多出去 旅游 可以 刷新 我们对 世界 的 认知",
         targetPinyin = "Duōchūqù lǚyóu kěyǐ shuāxīn wǒmenduì shìjiè de rènzhī",
-        wordChips = listOf("多出去:Duōchūqù", "旅游:lǚyóu", "可以:kěyǐ", "刷新:shuāxīn", "我们对:wǒmenduì", "世界:shìjiè", "的:de", "认知:rènzhī"),
+        wordChips = listOf("旅游:lǚyóu", "世界:shìjiè", "多出去:Duōchūqù", "可以:kěyǐ", "的:de", "认知:rènzhī", "我们对:wǒmenduì", "刷新:shuāxīn"),
         correctAnswer = "多出去,旅游,可以,刷新,我们对,世界,的,认知",
         illustrationRes = 0,
         audioToSpeak = "多出去旅游可以刷新我们对世界的认知。"
@@ -278,7 +278,7 @@ val bab274Stage3Part2Exercises = listOf(
         targetTranslation = "Melihat album foto lama bersama-sama mengenang masa kecil yang bahagia.",
         targetHanzi = "翻看 老照片 一起 回顾 童年 的 快乐 时光",
         targetPinyin = "Fānkàn lǎozhàopiàn yìqǐ huígù tóngnián de kuàilè shíguāng",
-        wordChips = listOf("翻看:Fānkàn", "老照片:lǎozhàopiàn", "一起:yìqǐ", "回顾:huígù", "童年:tóngnián", "的:de", "快乐:kuàilè", "时光:shíguāng"),
+        wordChips = listOf("童年:tóngnián", "回顾:huígù", "翻看:Fānkàn", "一起:yìqǐ", "的:de", "时光:shíguāng", "老照片:lǎozhàopiàn", "快乐:kuàilè"),
         correctAnswer = "翻看,老照片,一起,回顾,童年,的,快乐,时光",
         audioToSpeak = "翻看老照片一起回顾童年的快乐时光。"
     )

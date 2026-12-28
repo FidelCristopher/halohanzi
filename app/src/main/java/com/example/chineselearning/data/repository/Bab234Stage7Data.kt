@@ -117,7 +117,7 @@ val bab234Stage7Part1Exercises = listOf(
         targetPinyin = "Qiēcài shí xiǎoxīn bié gē shāng shǒuzhǐ",
         targetTranslation = "Saat memotong sayur, hati-hati jangan sampai jari teriris.",
         sentenceWithBlank = "Saat memotong sayur, hati-hati jangan sampai jari teriris. (arti 割 = ________)",
-        options = listOf("memotong", "menyampaikan", "mengirimkan", "komunikasi"),
+        options = listOf("komunikasi", "mengirimkan", "menyampaikan", "memotong"),
         correctAnswer = "memotong",
         audioToSpeak = "切菜时小心别割伤手指。"
     ),
@@ -128,7 +128,7 @@ val bab234Stage7Part1Exercises = listOf(
         targetTranslation = "Saat memotong sayur, hati-hati jangan sampai jari teriris.",
         targetHanzi = "切菜 时 小心 别 割 伤 手指",
         targetPinyin = "Qiēcài shí xiǎoxīn bié gē shāng shǒuzhǐ",
-        wordChips = listOf("切菜:Qiēcài", "时:shí", "小心:xiǎoxīn", "别:bié", "割:gē", "伤:shāng", "手指:shǒuzhǐ"),
+        wordChips = listOf("时:shí", "切菜:Qiēcài", "割:gē", "伤:shāng", "别:bié", "小心:xiǎoxīn", "手指:shǒuzhǐ"),
         correctAnswer = "切菜,时,小心,别,割,伤,手指",
         illustrationRes = 0,
         audioToSpeak = "切菜时小心别割伤手指。"
@@ -140,7 +140,7 @@ val bab234Stage7Part1Exercises = listOf(
         targetTranslation = "Di dalam kamar ada sebuah jendela besar yang menghadap ke selatan.",
         targetHanzi = "房间里 有 一扇 朝南 的 大 窗户",
         targetPinyin = "Fángjiānlǐ yǒu yíshàn cháonán de dà chuānghu",
-        wordChips = listOf("房间里:Fángjiānlǐ", "有:yǒu", "一扇:yíshàn", "朝南:cháonán", "的:de", "大:dà", "窗户:chuānghu"),
+        wordChips = listOf("房间里:Fángjiānlǐ", "朝南:cháonán", "一扇:yíshàn", "的:de", "窗户:chuānghu", "有:yǒu", "大:dà"),
         correctAnswer = "房间里,有,一扇,朝南,的,大,窗户",
         audioToSpeak = "房间里有一扇朝南的大窗户。"
     )
@@ -255,7 +255,7 @@ val bab234Stage7Part2Exercises = listOf(
         targetPinyin = "Nóngmín bóbo zhèngzài tiánlǐ gē dàozi",
         targetTranslation = "Paman petani sedang menyabit padi di sawah.",
         sentenceWithBlank = "Paman petani sedang menyabit padi di sawah. (arti 割 = ________)",
-        options = listOf("memotong", "menyampaikan", "mengirimkan", "komunikasi"),
+        options = listOf("menyampaikan", "mengirimkan", "komunikasi", "memotong"),
         correctAnswer = "memotong",
         audioToSpeak = "农民伯伯正在田里割稻子。"
     ),
@@ -266,7 +266,7 @@ val bab234Stage7Part2Exercises = listOf(
         targetTranslation = "Paman petani sedang menyabit padi di sawah.",
         targetHanzi = "农民 伯伯 正在 田里 割 稻子",
         targetPinyin = "Nóngmín bóbo zhèngzài tiánlǐ gē dàozi",
-        wordChips = listOf("农民:Nóngmín", "伯伯:bóbo", "正在:zhèngzài", "田里:tiánlǐ", "割:gē", "稻子:dàozi"),
+        wordChips = listOf("伯伯:bóbo", "正在:zhèngzài", "稻子:dàozi", "割:gē", "农民:Nóngmín", "田里:tiánlǐ"),
         correctAnswer = "农民,伯伯,正在,田里,割,稻子",
         illustrationRes = 0,
         audioToSpeak = "农民伯伯正在田里割稻子。"
@@ -278,7 +278,7 @@ val bab234Stage7Part2Exercises = listOf(
         targetTranslation = "Tolong bantu tutup pintu kaca itu.",
         targetHanzi = "请 帮忙 关 上 那 扇 玻璃门",
         targetPinyin = "Qǐng bāngmáng guān shàng nà shàn bōlimén",
-        wordChips = listOf("请:Qǐng", "帮忙:bāngmáng", "关:guān", "上:shàng", "那:nà", "扇:shàn", "玻璃门:bōlimén"),
+        wordChips = listOf("玻璃门:bōlimén", "关:guān", "扇:shàn", "那:nà", "帮忙:bāngmáng", "上:shàng", "请:Qǐng"),
         correctAnswer = "请,帮忙,关,上,那,扇,玻璃门",
         audioToSpeak = "请帮忙关上那扇玻璃门。"
     )

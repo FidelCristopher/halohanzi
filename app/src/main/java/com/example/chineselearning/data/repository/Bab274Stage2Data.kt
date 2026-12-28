@@ -117,7 +117,7 @@ val bab274Stage2Part1Exercises = listOf(
         targetPinyin = "Kàndào lǎopéngyou tūrán chūxiàn wǒ zhēnshì dàchīyījīng",
         targetTranslation = "Melihat teman lama tiba-tiba muncul, saya sungguh sangat terkejut.",
         sentenceWithBlank = "Melihat teman lama tiba-tiba muncul, saya sungguh sangat terkejut. (arti 大吃一惊 = ________)",
-        options = listOf("sangat terkejut", "sangat krusial", "sebagaimana diketahui umum", "segala aspek"),
+        options = listOf("sangat terkejut", "sebagaimana diketahui umum", "segala aspek", "sangat krusial"),
         correctAnswer = "sangat terkejut",
         audioToSpeak = "看到老朋友突然出现我真是大吃一惊。"
     ),
@@ -128,7 +128,7 @@ val bab274Stage2Part1Exercises = listOf(
         targetTranslation = "Melihat teman lama tiba-tiba muncul, saya sungguh sangat terkejut.",
         targetHanzi = "看到 老朋友 突然 出现 我 真是 大吃一惊",
         targetPinyin = "Kàndào lǎopéngyou tūrán chūxiàn wǒ zhēnshì dàchīyījīng",
-        wordChips = listOf("看到:Kàndào", "老朋友:lǎopéngyou", "突然:tūrán", "出现:chūxiàn", "我:wǒ", "真是:zhēnshì", "大吃一惊:dàchīyījīng"),
+        wordChips = listOf("老朋友:lǎopéngyou", "我:wǒ", "真是:zhēnshì", "出现:chūxiàn", "突然:tūrán", "大吃一惊:dàchīyījīng", "看到:Kàndào"),
         correctAnswer = "看到,老朋友,突然,出现,我,真是,大吃一惊",
         illustrationRes = 0,
         audioToSpeak = "看到老朋友突然出现我真是大吃一惊。"
@@ -140,7 +140,7 @@ val bab274Stage2Part1Exercises = listOf(
         targetTranslation = "Saat libur nasional, tempat wisata populer benar-benar lautan manusia.",
         targetHanzi = "国庆 假期 热门 景区 简直 是 人山人海",
         targetPinyin = "Guóqìng jiàqī rèmén jǐngqū jiǎnzhí shì rénshānrénhǎi",
-        wordChips = listOf("国庆:Guóqìng", "假期:jiàqī", "热门:rèmén", "景区:jǐngqū", "简直:jiǎnzhí", "是:shì", "人山人海:rénshānrénhǎi"),
+        wordChips = listOf("人山人海:rénshānrénhǎi", "假期:jiàqī", "是:shì", "景区:jǐngqū", "国庆:Guóqìng", "热门:rèmén", "简直:jiǎnzhí"),
         correctAnswer = "国庆,假期,热门,景区,简直,是,人山人海",
         audioToSpeak = "国庆假期热门景区简直是人山人海。"
     )
@@ -255,7 +255,7 @@ val bab274Stage2Part2Exercises = listOf(
         targetPinyin = "Tā kànzhe càidān yìbiān sīkǎo yìbiān zìyánzìyǔ",
         targetTranslation = "Dia melihat menu sambil berpikir dan bergumam sendiri.",
         sentenceWithBlank = "Dia melihat menu sambil berpikir dan bergumam sendiri. (arti 人山人海 = ________)",
-        options = listOf("lautan manusia", "sangat krusial", "sebagaimana diketahui umum", "segala aspek"),
+        options = listOf("sangat krusial", "lautan manusia", "sebagaimana diketahui umum", "segala aspek"),
         correctAnswer = "lautan manusia",
         audioToSpeak = "他看着菜单一边思考一边自言自语。"
     ),
@@ -266,7 +266,7 @@ val bab274Stage2Part2Exercises = listOf(
         targetTranslation = "Dia melihat menu sambil berpikir dan bergumam sendiri.",
         targetHanzi = "他 看着 菜单 一边 思考 一边 自言自语",
         targetPinyin = "Tā kànzhe càidān yìbiān sīkǎo yìbiān zìyánzìyǔ",
-        wordChips = listOf("他:Tā", "看着:kànzhe", "菜单:càidān", "一边:yìbiān", "思考:sīkǎo", "一边:yìbiān", "自言自语:zìyánzìyǔ"),
+        wordChips = listOf("思考:sīkǎo", "自言自语:zìyánzìyǔ", "菜单:càidān", "看着:kànzhe", "一边:yìbiān", "他:Tā", "一边:yìbiān"),
         correctAnswer = "他,看着,菜单,一边,思考,一边,自言自语",
         illustrationRes = 0,
         audioToSpeak = "他看着菜单一边思考一边自言自语。"
@@ -278,7 +278,7 @@ val bab274Stage2Part2Exercises = listOf(
         targetTranslation = "Hari pembukaan pasar malam, jalanan padat lautan manusia sangat ramai.",
         targetHanzi = "夜市 开张 那天 街上 挤得 人山人海 非常 热闹",
         targetPinyin = "Yèshì kāizhāng nàtiān jiēshàng jǐde rénshānrénhǎi fēicháng rènao",
-        wordChips = listOf("夜市:Yèshì", "开张:kāizhāng", "那天:nàtiān", "街上:jiēshàng", "挤得:jǐde", "人山人海:rénshānrénhǎi", "非常:fēicháng", "热闹:rènao"),
+        wordChips = listOf("挤得:jǐde", "热闹:rènao", "夜市:Yèshì", "人山人海:rénshānrénhǎi", "那天:nàtiān", "街上:jiēshàng", "非常:fēicháng", "开张:kāizhāng"),
         correctAnswer = "夜市,开张,那天,街上,挤得,人山人海,非常,热闹",
         audioToSpeak = "夜市开张那天街上挤得人山人海非常热闹。"
     )

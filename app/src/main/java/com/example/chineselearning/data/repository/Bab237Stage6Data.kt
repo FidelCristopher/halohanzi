@@ -117,7 +117,7 @@ val bab237Stage6Part1Exercises = listOf(
         targetPinyin = "Dàxué sìnián shì wǒ zuì měihǎo de qīngchūn",
         targetTranslation = "Empat tahun kuliah adalah masa muda terindah saya.",
         sentenceWithBlank = "Empat tahun kuliah adalah masa muda terindah saya. (arti 青春 = ________)",
-        options = listOf("masa muda", "grup perusahaan", "menggabungkan", "mengelola"),
+        options = listOf("mengelola", "masa muda", "grup perusahaan", "menggabungkan"),
         correctAnswer = "masa muda",
         audioToSpeak = "大学四年是我最美好的青春。"
     ),
@@ -128,7 +128,7 @@ val bab237Stage6Part1Exercises = listOf(
         targetTranslation = "Empat tahun kuliah adalah masa muda terindah saya.",
         targetHanzi = "大学 四年 是 我 最 美好 的 青春",
         targetPinyin = "Dàxué sìnián shì wǒ zuì měihǎo de qīngchūn",
-        wordChips = listOf("大学:Dàxué", "四年:sìnián", "是:shì", "我:wǒ", "最:zuì", "美好:měihǎo", "的:de", "青春:qīngchūn"),
+        wordChips = listOf("青春:qīngchūn", "我:wǒ", "大学:Dàxué", "最:zuì", "是:shì", "的:de", "美好:měihǎo", "四年:sìnián"),
         correctAnswer = "大学,四年,是,我,最,美好,的,青春",
         illustrationRes = 0,
         audioToSpeak = "大学四年是我最美好的青春。"
@@ -140,7 +140,7 @@ val bab237Stage6Part1Exercises = listOf(
         targetTranslation = "Kuil ini dibangun sekitar tahun lima ratus Masehi.",
         targetHanzi = "这座 寺庙 建于 公元 五百 年 左右",
         targetPinyin = "Zhèzuò sìmiào jiànyú gōngyuán wǔbǎi nián zuǒyòu",
-        wordChips = listOf("这座:Zhèzuò", "寺庙:sìmiào", "建于:jiànyú", "公元:gōngyuán", "五百:wǔbǎi", "年:nián", "左右:zuǒyòu"),
+        wordChips = listOf("寺庙:sìmiào", "公元:gōngyuán", "五百:wǔbǎi", "这座:Zhèzuò", "建于:jiànyú", "年:nián", "左右:zuǒyòu"),
         correctAnswer = "这座,寺庙,建于,公元,五百,年,左右",
         audioToSpeak = "这座寺庙建于公元五百年左右。"
     )
@@ -255,7 +255,7 @@ val bab237Stage6Part2Exercises = listOf(
         targetPinyin = "Yùndòngyuán lākāi gōng bǎ jiàn shèxiàng bǎxīn",
         targetTranslation = "Atlet menarik busur dan melesatkan anak panah ke titik tengah sasaran.",
         sentenceWithBlank = "Atlet menarik busur dan melesatkan anak panah ke titik tengah sasaran. (arti 公元 = ________)",
-        options = listOf("tarikh Masehi", "grup perusahaan", "menggabungkan", "mengelola"),
+        options = listOf("grup perusahaan", "menggabungkan", "tarikh Masehi", "mengelola"),
         correctAnswer = "tarikh Masehi",
         audioToSpeak = "运动员拉开弓把箭射向靶心。"
     ),
@@ -266,7 +266,7 @@ val bab237Stage6Part2Exercises = listOf(
         targetTranslation = "Atlet menarik busur dan melesatkan anak panah ke titik tengah sasaran.",
         targetHanzi = "运动员 拉开 弓 把 箭 射向 靶心",
         targetPinyin = "Yùndòngyuán lākāi gōng bǎ jiàn shèxiàng bǎxīn",
-        wordChips = listOf("运动员:Yùndòngyuán", "拉开:lākāi", "弓:gōng", "把:bǎ", "箭:jiàn", "射向:shèxiàng", "靶心:bǎxīn"),
+        wordChips = listOf("射向:shèxiàng", "拉开:lākāi", "运动员:Yùndòngyuán", "把:bǎ", "箭:jiàn", "靶心:bǎxīn", "弓:gōng"),
         correctAnswer = "运动员,拉开,弓,把,箭,射向,靶心",
         illustrationRes = 0,
         audioToSpeak = "运动员拉开弓把箭射向靶心。"
@@ -278,7 +278,7 @@ val bab237Stage6Part2Exercises = listOf(
         targetTranslation = "Hargai masa muda dan lakukan lebih banyak hal bermakna.",
         targetHanzi = "珍惜 青春 时光 多 做 有意义 的 事",
         targetPinyin = "Zhēnxī qīngchūn shíguāng duō zuò yǒuyìyì de shì",
-        wordChips = listOf("珍惜:Zhēnxī", "青春:qīngchūn", "时光:shíguāng", "多:duō", "做:zuò", "有意义:yǒuyìyì", "的:de", "事:shì"),
+        wordChips = listOf("的:de", "有意义:yǒuyìyì", "时光:shíguāng", "做:zuò", "青春:qīngchūn", "事:shì", "珍惜:Zhēnxī", "多:duō"),
         correctAnswer = "珍惜,青春,时光,多,做,有意义,的,事",
         audioToSpeak = "珍惜青春时光多做有意义的事。"
     )

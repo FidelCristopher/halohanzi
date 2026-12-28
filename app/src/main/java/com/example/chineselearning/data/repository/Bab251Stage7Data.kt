@@ -117,7 +117,7 @@ val bab251Stage7Part1Exercises = listOf(
         targetPinyin = "Xiǎonǚhái chuānzhe fěnsè qúnzi xiàng tónghuà gōngzhǔ",
         targetTranslation = "Gadis kecil itu memakai gaun merah muda seperti putri dongeng.",
         sentenceWithBlank = "Gadis kecil itu memakai gaun merah muda seperti putri dongeng. (arti 公主 = ________)",
-        options = listOf("putri raja", "warga negara", "demokrasi", "setara"),
+        options = listOf("putri raja", "demokrasi", "setara", "warga negara"),
         correctAnswer = "putri raja",
         audioToSpeak = "小女孩穿着粉色裙子像童话公主。"
     ),
@@ -128,7 +128,7 @@ val bab251Stage7Part1Exercises = listOf(
         targetTranslation = "Gadis kecil itu memakai gaun merah muda seperti putri dongeng.",
         targetHanzi = "小女孩 穿着 粉色 裙子 像 童话 公主",
         targetPinyin = "Xiǎonǚhái chuānzhe fěnsè qúnzi xiàng tónghuà gōngzhǔ",
-        wordChips = listOf("小女孩:Xiǎonǚhái", "穿着:chuānzhe", "粉色:fěnsè", "裙子:qúnzi", "像:xiàng", "童话:tónghuà", "公主:gōngzhǔ"),
+        wordChips = listOf("裙子:qúnzi", "穿着:chuānzhe", "粉色:fěnsè", "童话:tónghuà", "小女孩:Xiǎonǚhái", "像:xiàng", "公主:gōngzhǔ"),
         correctAnswer = "小女孩,穿着,粉色,裙子,像,童话,公主",
         illustrationRes = 0,
         audioToSpeak = "小女孩穿着粉色裙子像童话公主。"
@@ -140,7 +140,7 @@ val bab251Stage7Part1Exercises = listOf(
         targetTranslation = "Suara petir mendadak mengagetkan anak kucing itu.",
         targetHanzi = "突然 响起 的 雷声 吓 了 小猫 一跳",
         targetPinyin = "Tūrán xiǎngqǐ de léishēng xià le xiǎomāo yítiào",
-        wordChips = listOf("突然:Tūrán", "响起:xiǎngqǐ", "的:de", "雷声:léishēng", "吓:xià", "了:le", "小猫:xiǎomāo", "一跳:yítiào"),
+        wordChips = listOf("一跳:yítiào", "突然:Tūrán", "小猫:xiǎomāo", "响起:xiǎngqǐ", "的:de", "吓:xià", "雷声:léishēng", "了:le"),
         correctAnswer = "突然,响起,的,雷声,吓,了,小猫,一跳",
         audioToSpeak = "突然响起的雷声吓了小猫一跳。"
     )
@@ -255,7 +255,7 @@ val bab251Stage7Part2Exercises = listOf(
         targetPinyin = "Bié cóng bèihòu tūrán pāiwǒ zhēnshì xià yítiào",
         targetTranslation = "Jangan tiba-tiba menepukku dari belakang, sungguh mengagetkan.",
         sentenceWithBlank = "Jangan tiba-tiba menepukku dari belakang, sungguh mengagetkan. (arti 公主 = ________)",
-        options = listOf("putri raja", "warga negara", "demokrasi", "setara"),
+        options = listOf("putri raja", "setara", "demokrasi", "warga negara"),
         correctAnswer = "putri raja",
         audioToSpeak = "别从背后突然拍我真是吓一跳。"
     ),
@@ -266,7 +266,7 @@ val bab251Stage7Part2Exercises = listOf(
         targetTranslation = "Jangan tiba-tiba menepukku dari belakang, sungguh mengagetkan.",
         targetHanzi = "别 从 背后 突然 拍我 真是 吓 一跳",
         targetPinyin = "Bié cóng bèihòu tūrán pāiwǒ zhēnshì xià yítiào",
-        wordChips = listOf("别:Bié", "从:cóng", "背后:bèihòu", "突然:tūrán", "拍我:pāiwǒ", "真是:zhēnshì", "吓:xià", "一跳:yítiào"),
+        wordChips = listOf("背后:bèihòu", "突然:tūrán", "从:cóng", "一跳:yítiào", "真是:zhēnshì", "拍我:pāiwǒ", "别:Bié", "吓:xià"),
         correctAnswer = "别,从,背后,突然,拍我,真是,吓,一跳",
         illustrationRes = 0,
         audioToSpeak = "别从背后突然拍我真是吓一跳。"
@@ -278,7 +278,7 @@ val bab251Stage7Part2Exercises = listOf(
         targetTranslation = "Sebelum tidur, putri saya paling suka mendengar cerita putri raja.",
         targetHanzi = "女儿 睡前 最 喜欢 听 公主 故事",
         targetPinyin = "Nǚ'ér shuìqián zuì xǐhuan tīng gōngzhǔ gùshi",
-        wordChips = listOf("女儿:Nǚ'ér", "睡前:shuìqián", "最:zuì", "喜欢:xǐhuan", "听:tīng", "公主:gōngzhǔ", "故事:gùshi"),
+        wordChips = listOf("故事:gùshi", "喜欢:xǐhuan", "女儿:Nǚ'ér", "公主:gōngzhǔ", "睡前:shuìqián", "最:zuì", "听:tīng"),
         correctAnswer = "女儿,睡前,最,喜欢,听,公主,故事",
         audioToSpeak = "女儿睡前最喜欢听公主故事。"
     )

@@ -117,7 +117,7 @@ val bab268Stage1Part1Exercises = listOf(
         targetPinyin = "Bǎochí liánghǎo shuìmián duì shēntǐjiànkāng jíwéi zhòngyào",
         targetTranslation = "Menjaga tidur yang baik sangat amat penting bagi kesehatan tubuh.",
         sentenceWithBlank = "Menjaga tidur yang baik sangat amat penting bagi kesehatan tubuh. (arti 极为 = ________)",
-        options = listOf("sangat amat", "ekstrem", "hebat", "penuh"),
+        options = listOf("ekstrem", "penuh", "sangat amat", "hebat"),
         correctAnswer = "sangat amat",
         audioToSpeak = "保持良好睡眠对身体健康极为重要。"
     ),
@@ -128,7 +128,7 @@ val bab268Stage1Part1Exercises = listOf(
         targetTranslation = "Menjaga tidur yang baik sangat amat penting bagi kesehatan tubuh.",
         targetHanzi = "保持 良好 睡眠 对 身体健康 极为 重要",
         targetPinyin = "Bǎochí liánghǎo shuìmián duì shēntǐjiànkāng jíwéi zhòngyào",
-        wordChips = listOf("保持:Bǎochí", "良好:liánghǎo", "睡眠:shuìmián", "对:duì", "身体健康:shēntǐjiànkāng", "极为:jíwéi", "重要:zhòngyào"),
+        wordChips = listOf("身体健康:shēntǐjiànkāng", "重要:zhòngyào", "保持:Bǎochí", "睡眠:shuìmián", "良好:liánghǎo", "极为:jíwéi", "对:duì"),
         correctAnswer = "保持,良好,睡眠,对,身体健康,极为,重要",
         illustrationRes = 0,
         audioToSpeak = "保持良好睡眠对身体健康极为重要。"
@@ -140,7 +140,7 @@ val bab268Stage1Part1Exercises = listOf(
         targetTranslation = "Saat cuaca ekstrem, usahakan tetap di dalam ruangan demi keamanan.",
         targetHanzi = "遇到 极端 天气时 尽量 留在 室内 保证 安全",
         targetPinyin = "Yùdào jíduān tiānqìshí jǐnliàng liúzài shìnèi bǎozhèng ānquán",
-        wordChips = listOf("遇到:Yùdào", "极端:jíduān", "天气时:tiānqìshí", "尽量:jǐnliàng", "留在:liúzài", "室内:shìnèi", "保证:bǎozhèng", "安全:ānquán"),
+        wordChips = listOf("留在:liúzài", "遇到:Yùdào", "安全:ānquán", "室内:shìnèi", "极端:jíduān", "保证:bǎozhèng", "天气时:tiānqìshí", "尽量:jǐnliàng"),
         correctAnswer = "遇到,极端,天气时,尽量,留在,室内,保证,安全",
         audioToSpeak = "遇到极端天气时尽量留在室内保证安全。"
     )
@@ -255,7 +255,7 @@ val bab268Stage1Part2Exercises = listOf(
         targetPinyin = "Gāng chībǎo fàn búyào lìkè jìnxíng jùliè yùndòng",
         targetTranslation = "Baru selesai makan jangan langsung melakukan olahraga berat.",
         sentenceWithBlank = "Baru selesai makan jangan langsung melakukan olahraga berat. (arti 极端 = ________)",
-        options = listOf("ekstrem", "sangat amat", "hebat", "penuh"),
+        options = listOf("penuh", "hebat", "sangat amat", "ekstrem"),
         correctAnswer = "ekstrem",
         audioToSpeak = "刚吃饱饭不要立刻进行剧烈运动。"
     ),
@@ -266,7 +266,7 @@ val bab268Stage1Part2Exercises = listOf(
         targetTranslation = "Baru selesai makan jangan langsung melakukan olahraga berat.",
         targetHanzi = "刚 吃饱 饭 不要 立刻 进行 剧烈 运动",
         targetPinyin = "Gāng chībǎo fàn búyào lìkè jìnxíng jùliè yùndòng",
-        wordChips = listOf("刚:Gāng", "吃饱:chībǎo", "饭:fàn", "不要:búyào", "立刻:lìkè", "进行:jìnxíng", "剧烈:jùliè", "运动:yùndòng"),
+        wordChips = listOf("剧烈:jùliè", "立刻:lìkè", "运动:yùndòng", "不要:búyào", "饭:fàn", "进行:jìnxíng", "吃饱:chībǎo", "刚:Gāng"),
         correctAnswer = "刚,吃饱,饭,不要,立刻,进行,剧烈,运动",
         illustrationRes = 0,
         audioToSpeak = "刚吃饱饭不要立刻进行剧烈运动。"
@@ -278,7 +278,7 @@ val bab268Stage1Part2Exercises = listOf(
         targetTranslation = "Cara mengajar guru ini sangat amat hidup dan menarik.",
         targetHanzi = "这位 老师 讲课 方式 极为 生动 有趣",
         targetPinyin = "Zhèwèi lǎoshī jiǎngkè fāngshì jíwéi shēngdòng yǒuqù",
-        wordChips = listOf("这位:Zhèwèi", "老师:lǎoshī", "讲课:jiǎngkè", "方式:fāngshì", "极为:jíwéi", "生动:shēngdòng", "有趣:yǒuqù"),
+        wordChips = listOf("讲课:jiǎngkè", "极为:jíwéi", "生动:shēngdòng", "方式:fāngshì", "老师:lǎoshī", "有趣:yǒuqù", "这位:Zhèwèi"),
         correctAnswer = "这位,老师,讲课,方式,极为,生动,有趣",
         audioToSpeak = "这位老师讲课方式极为生动有趣。"
     )

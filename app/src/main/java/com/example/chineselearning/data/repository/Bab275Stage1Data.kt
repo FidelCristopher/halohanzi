@@ -117,7 +117,7 @@ val bab275Stage1Part1Exercises = listOf(
         targetPinyin = "Tābùjǐn jīngtōng Zhōngwén hái shúliàn zhǎngwò le Rìyǔ",
         targetTranslation = "Dia tidak hanya mahir bahasa Mandarin, juga fasih berbahasa Jepang.",
         sentenceWithBlank = "Dia tidak hanya mahir bahasa Mandarin, juga fasih berbahasa Jepang. (arti 精通 = ________)",
-        options = listOf("menguasai dengan mahir", "konsisten", "tingkatan", "puncak"),
+        options = listOf("tingkatan", "menguasai dengan mahir", "konsisten", "puncak"),
         correctAnswer = "menguasai dengan mahir",
         audioToSpeak = "她不仅精通中文还熟练掌握了日语。"
     ),
@@ -128,7 +128,7 @@ val bab275Stage1Part1Exercises = listOf(
         targetTranslation = "Dia tidak hanya mahir bahasa Mandarin, juga fasih berbahasa Jepang.",
         targetHanzi = "她不仅 精通 中文 还 熟练 掌握 了 日语",
         targetPinyin = "Tābùjǐn jīngtōng Zhōngwén hái shúliàn zhǎngwò le Rìyǔ",
-        wordChips = listOf("她不仅:Tābùjǐn", "精通:jīngtōng", "中文:Zhōngwén", "还:hái", "熟练:shúliàn", "掌握:zhǎngwò", "了:le", "日语:Rìyǔ"),
+        wordChips = listOf("熟练:shúliàn", "了:le", "掌握:zhǎngwò", "中文:Zhōngwén", "还:hái", "她不仅:Tābùjǐn", "日语:Rìyǔ", "精通:jīngtōng"),
         correctAnswer = "她不仅,精通,中文,还,熟练,掌握,了,日语",
         illustrationRes = 0,
         audioToSpeak = "她不仅精通中文还熟练掌握了日语。"
@@ -140,7 +140,7 @@ val bab275Stage1Part1Exercises = listOf(
         targetTranslation = "Restoran lama ini selalu konsisten memasak memakai bahan segar.",
         targetHanzi = "这家 老店 一贯 坚持 用 新鲜 食材 做菜",
         targetPinyin = "Zhèjiā lǎodiàn yíguàn jiānchí yòng xīnxiān shícái zuòcài",
-        wordChips = listOf("这家:Zhèjiā", "老店:lǎodiàn", "一贯:yíguàn", "坚持:jiānchí", "用:yòng", "新鲜:xīnxiān", "食材:shícái", "做菜:zuòcài"),
+        wordChips = listOf("坚持:jiānchí", "老店:lǎodiàn", "食材:shícái", "用:yòng", "新鲜:xīnxiān", "做菜:zuòcài", "这家:Zhèjiā", "一贯:yíguàn"),
         correctAnswer = "这家,老店,一贯,坚持,用,新鲜,食材,做菜",
         audioToSpeak = "这家老店一贯坚持用新鲜食材做菜。"
     )
@@ -255,7 +255,7 @@ val bab275Stage1Part2Exercises = listOf(
         targetPinyin = "Zhèdào tiánpǐn kǒugǎn céngcì fēngfù tián'ér búnì",
         targetTranslation = "Hidangan penutup ini lapisan rasanya kaya, manis tapi tidak enek.",
         sentenceWithBlank = "Hidangan penutup ini lapisan rasanya kaya, manis tapi tidak enek. (arti 一贯 = ________)",
-        options = listOf("konsisten", "menguasai dengan mahir", "tingkatan", "puncak"),
+        options = listOf("konsisten", "puncak", "menguasai dengan mahir", "tingkatan"),
         correctAnswer = "konsisten",
         audioToSpeak = "这道甜品口感层次丰富甜而不腻。"
     ),
@@ -266,7 +266,7 @@ val bab275Stage1Part2Exercises = listOf(
         targetTranslation = "Hidangan penutup ini lapisan rasanya kaya, manis tapi tidak enek.",
         targetHanzi = "这道 甜品 口感 层次 丰富 甜而 不腻",
         targetPinyin = "Zhèdào tiánpǐn kǒugǎn céngcì fēngfù tián'ér búnì",
-        wordChips = listOf("这道:Zhèdào", "甜品:tiánpǐn", "口感:kǒugǎn", "层次:céngcì", "丰富:fēngfù", "甜而:tián'ér", "不腻:búnì"),
+        wordChips = listOf("层次:céngcì", "丰富:fēngfù", "这道:Zhèdào", "甜而:tián'ér", "甜品:tiánpǐn", "不腻:búnì", "口感:kǒugǎn"),
         correctAnswer = "这道,甜品,口感,层次,丰富,甜而,不腻",
         illustrationRes = 0,
         audioToSpeak = "这道甜品口感层次丰富甜而不腻。"
@@ -278,7 +278,7 @@ val bab275Stage1Part2Exercises = listOf(
         targetTranslation = "Rutin berlatih setiap hari, kamu juga bisa menguasai keahlian ini.",
         targetHanzi = "坚持 每天 练习 你也 能 精通 这门 技能",
         targetPinyin = "Jiānchí měitiān liànxí nǐyě néng jīngtōng zhèmén jìnéng",
-        wordChips = listOf("坚持:Jiānchí", "每天:měitiān", "练习:liànxí", "你也:nǐyě", "能:néng", "精通:jīngtōng", "这门:zhèmén", "技能:jìnéng"),
+        wordChips = listOf("坚持:Jiānchí", "技能:jìnéng", "你也:nǐyě", "这门:zhèmén", "每天:měitiān", "精通:jīngtōng", "练习:liànxí", "能:néng"),
         correctAnswer = "坚持,每天,练习,你也,能,精通,这门,技能",
         audioToSpeak = "坚持每天练习你也能精通这门技能。"
     )

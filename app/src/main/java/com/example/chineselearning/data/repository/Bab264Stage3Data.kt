@@ -117,7 +117,7 @@ val bab264Stage3Part1Exercises = listOf(
         targetPinyin = "Lǎo shīfu háowúbǎoliú debǎ shǒuyì chuánshòu gěi túdì",
         targetTranslation = "Pengrajin senior mengajarkan keahliannya kepada murid tanpa menyembunyikan apa pun.",
         sentenceWithBlank = "Pengrajin senior mengajarkan keahliannya kepada murid tanpa menyembunyikan apa pun. (arti 传授 = ________)",
-        options = listOf("mewariskan ilmu", "jiwa", "keyakinan teguh", "ajaib"),
+        options = listOf("ajaib", "jiwa", "mewariskan ilmu", "keyakinan teguh"),
         correctAnswer = "mewariskan ilmu",
         audioToSpeak = "老师傅毫无保留地把手艺传授给徒弟。"
     ),
@@ -128,7 +128,7 @@ val bab264Stage3Part1Exercises = listOf(
         targetTranslation = "Pengrajin senior mengajarkan keahliannya kepada murid tanpa menyembunyikan apa pun.",
         targetHanzi = "老 师傅 毫无保留 地把 手艺 传授 给 徒弟",
         targetPinyin = "Lǎo shīfu háowúbǎoliú debǎ shǒuyì chuánshòu gěi túdì",
-        wordChips = listOf("老:Lǎo", "师傅:shīfu", "毫无保留:háowúbǎoliú", "地把:debǎ", "手艺:shǒuyì", "传授:chuánshòu", "给:gěi", "徒弟:túdì"),
+        wordChips = listOf("老:Lǎo", "给:gěi", "师傅:shīfu", "毫无保留:háowúbǎoliú", "地把:debǎ", "传授:chuánshòu", "徒弟:túdì", "手艺:shǒuyì"),
         correctAnswer = "老,师傅,毫无保留,地把,手艺,传授,给,徒弟",
         illustrationRes = 0,
         audioToSpeak = "老师傅毫无保留地把手艺传授给徒弟。"
@@ -140,7 +140,7 @@ val bab264Stage3Part1Exercises = listOf(
         targetTranslation = "Ulasan langsung komentator olahraga ini sangat profesional.",
         targetHanzi = "这位 体育 解说员 的 现场 解说 非常 专业",
         targetPinyin = "Zhèwèi tǐyù jiěshuōyuán de xiànchǎng jiěshuō fēicháng zhuānyè",
-        wordChips = listOf("这位:Zhèwèi", "体育:tǐyù", "解说员:jiěshuōyuán", "的:de", "现场:xiànchǎng", "解说:jiěshuō", "非常:fēicháng", "专业:zhuānyè"),
+        wordChips = listOf("解说:jiěshuō", "专业:zhuānyè", "现场:xiànchǎng", "非常:fēicháng", "的:de", "这位:Zhèwèi", "解说员:jiěshuōyuán", "体育:tǐyù"),
         correctAnswer = "这位,体育,解说员,的,现场,解说,非常,专业",
         audioToSpeak = "这位体育解说员的现场解说非常专业。"
     )
@@ -255,7 +255,7 @@ val bab264Stage3Part2Exercises = listOf(
         targetPinyin = "Wǒmenyào cóng zhècì shīwù zhōng rènzhēn xīqǔ jiàoxùn",
         targetTranslation = "Kita harus mengambil pelajaran berharga dari kesalahan kali ini.",
         sentenceWithBlank = "Kita harus mengambil pelajaran berharga dari kesalahan kali ini. (arti 解说 = ________)",
-        options = listOf("komentator", "jiwa", "keyakinan teguh", "ajaib"),
+        options = listOf("keyakinan teguh", "jiwa", "ajaib", "komentator"),
         correctAnswer = "komentator",
         audioToSpeak = "我们要从这次失误中认真吸取教训。"
     ),
@@ -266,7 +266,7 @@ val bab264Stage3Part2Exercises = listOf(
         targetTranslation = "Kita harus mengambil pelajaran berharga dari kesalahan kali ini.",
         targetHanzi = "我们要 从 这次 失误 中 认真 吸取 教训",
         targetPinyin = "Wǒmenyào cóng zhècì shīwù zhōng rènzhēn xīqǔ jiàoxùn",
-        wordChips = listOf("我们要:Wǒmenyào", "从:cóng", "这次:zhècì", "失误:shīwù", "中:zhōng", "认真:rènzhēn", "吸取:xīqǔ", "教训:jiàoxùn"),
+        wordChips = listOf("吸取:xīqǔ", "认真:rènzhēn", "失误:shīwù", "这次:zhècì", "中:zhōng", "教训:jiàoxùn", "我们要:Wǒmenyào", "从:cóng"),
         correctAnswer = "我们要,从,这次,失误,中,认真,吸取,教训",
         illustrationRes = 0,
         audioToSpeak = "我们要从这次失误中认真吸取教训。"
@@ -278,7 +278,7 @@ val bab264Stage3Part2Exercises = listOf(
         targetTranslation = "Guru dengan sabar mengajarkan banyak metode belajar praktis kepada kami.",
         targetHanzi = "老师 耐心 传授给 我们 很多 实用 学习 方法",
         targetPinyin = "Lǎoshī nàixīn chuánshòugěi wǒmen hěnduō shíyòng xuéxí fāngfǎ",
-        wordChips = listOf("老师:Lǎoshī", "耐心:nàixīn", "传授给:chuánshòugěi", "我们:wǒmen", "很多:hěnduō", "实用:shíyòng", "学习:xuéxí", "方法:fāngfǎ"),
+        wordChips = listOf("实用:shíyòng", "很多:hěnduō", "老师:Lǎoshī", "传授给:chuánshòugěi", "方法:fāngfǎ", "耐心:nàixīn", "学习:xuéxí", "我们:wǒmen"),
         correctAnswer = "老师,耐心,传授给,我们,很多,实用,学习,方法",
         audioToSpeak = "老师耐心传授给我们很多实用学习方法。"
     )

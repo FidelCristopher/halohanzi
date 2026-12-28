@@ -117,7 +117,7 @@ val bab266Stage3Part1Exercises = listOf(
         targetPinyin = "Qiánqī zhǔnbèi zuòde yuè chōngfèn hòumiàn yuè shùnlì",
         targetTranslation = "Semakin matang persiapan tahap awal, selanjutnya makin lancar.",
         sentenceWithBlank = "Semakin matang persiapan tahap awal, selanjutnya makin lancar. (arti 前期 = ________)",
-        options = listOf("tahap awal", "syarat utama", "andaikan", "makna"),
+        options = listOf("makna", "tahap awal", "andaikan", "syarat utama"),
         correctAnswer = "tahap awal",
         audioToSpeak = "前期准备做得越充分后面越顺利。"
     ),
@@ -128,7 +128,7 @@ val bab266Stage3Part1Exercises = listOf(
         targetTranslation = "Semakin matang persiapan tahap awal, selanjutnya makin lancar.",
         targetHanzi = "前期 准备 做得 越 充分 后面 越 顺利",
         targetPinyin = "Qiánqī zhǔnbèi zuòde yuè chōngfèn hòumiàn yuè shùnlì",
-        wordChips = listOf("前期:Qiánqī", "准备:zhǔnbèi", "做得:zuòde", "越:yuè", "充分:chōngfèn", "后面:hòumiàn", "越:yuè", "顺利:shùnlì"),
+        wordChips = listOf("做得:zuòde", "前期:Qiánqī", "越:yuè", "越:yuè", "后面:hòumiàn", "准备:zhǔnbèi", "顺利:shùnlì", "充分:chōngfèn"),
         correctAnswer = "前期,准备,做得,越,充分,后面,越,顺利",
         illustrationRes = 0,
         audioToSpeak = "前期准备做得越充分后面越顺利。"
@@ -140,7 +140,7 @@ val bab266Stage3Part1Exercises = listOf(
         targetTranslation = "Toko ini direnovasi lebih nyaman dibanding sebelumnya.",
         targetHanzi = "这家 店比 先前 装修 得 更加 温馨 了",
         targetPinyin = "Zhèjiā diànbǐ xiānqián zhuāngxiū de gèngjiā wēnxīn le",
-        wordChips = listOf("这家:Zhèjiā", "店比:diànbǐ", "先前:xiānqián", "装修:zhuāngxiū", "得:de", "更加:gèngjiā", "温馨:wēnxīn", "了:le"),
+        wordChips = listOf("得:de", "更加:gèngjiā", "店比:diànbǐ", "了:le", "先前:xiānqián", "装修:zhuāngxiū", "温馨:wēnxīn", "这家:Zhèjiā"),
         correctAnswer = "这家,店比,先前,装修,得,更加,温馨,了",
         audioToSpeak = "这家店比先前装修得更加温馨了。"
     )
@@ -255,7 +255,7 @@ val bab266Stage3Part2Exercises = listOf(
         targetPinyin = "Yuànzilǐ nàkē píngguǒshù jīnnián zhōngyú kāihuā jiēguǒ le",
         targetTranslation = "Pohon apel di halaman tahun ini akhirnya berbunga dan berbuah.",
         sentenceWithBlank = "Pohon apel di halaman tahun ini akhirnya berbunga dan berbuah. (arti 先前 = ________)",
-        options = listOf("sebelumnya", "syarat utama", "andaikan", "makna"),
+        options = listOf("syarat utama", "andaikan", "sebelumnya", "makna"),
         correctAnswer = "sebelumnya",
         audioToSpeak = "院子里那棵苹果树今年终于开花结果了。"
     ),
@@ -266,7 +266,7 @@ val bab266Stage3Part2Exercises = listOf(
         targetTranslation = "Pohon apel di halaman tahun ini akhirnya berbunga dan berbuah.",
         targetHanzi = "院子里 那棵 苹果树 今年 终于 开花 结果 了",
         targetPinyin = "Yuànzilǐ nàkē píngguǒshù jīnnián zhōngyú kāihuā jiēguǒ le",
-        wordChips = listOf("院子里:Yuànzilǐ", "那棵:nàkē", "苹果树:píngguǒshù", "今年:jīnnián", "终于:zhōngyú", "开花:kāihuā", "结果:jiēguǒ", "了:le"),
+        wordChips = listOf("苹果树:píngguǒshù", "终于:zhōngyú", "了:le", "今年:jīnnián", "结果:jiēguǒ", "那棵:nàkē", "院子里:Yuànzilǐ", "开花:kāihuā"),
         correctAnswer = "院子里,那棵,苹果树,今年,终于,开花,结果,了",
         illustrationRes = 0,
         audioToSpeak = "院子里那棵苹果树今年终于开花结果了。"
@@ -278,7 +278,7 @@ val bab266Stage3Part2Exercises = listOf(
         targetTranslation = "Setelah survei tahap awal, kami menetapkan rencana final.",
         targetHanzi = "经过 前期 调研 我们 确定 了 最终 方案",
         targetPinyin = "Jīngguò qiánqī diàoyán wǒmen quèdìng le zuìzhōng fāng'àn",
-        wordChips = listOf("经过:Jīngguò", "前期:qiánqī", "调研:diàoyán", "我们:wǒmen", "确定:quèdìng", "了:le", "最终:zuìzhōng", "方案:fāng'àn"),
+        wordChips = listOf("方案:fāng'àn", "前期:qiánqī", "确定:quèdìng", "调研:diàoyán", "经过:Jīngguò", "最终:zuìzhōng", "我们:wǒmen", "了:le"),
         correctAnswer = "经过,前期,调研,我们,确定,了,最终,方案",
         audioToSpeak = "经过前期调研我们确定了最终方案。"
     )

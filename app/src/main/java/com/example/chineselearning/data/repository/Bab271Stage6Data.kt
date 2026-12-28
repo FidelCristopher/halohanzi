@@ -117,7 +117,7 @@ val bab271Stage6Part1Exercises = listOf(
         targetPinyin = "Zhèbù yōuzhì jìlùpiàn shàngyìng hòu rèdù yìzhí hěngāo",
         targetTranslation = "Dokumenter bermutu ini popularitasnya terus tinggi sejak tayang.",
         sentenceWithBlank = "Dokumenter bermutu ini popularitasnya terus tinggi sejak tayang. (arti 热度 = ________)",
-        options = listOf("tingkat kepopuleran", "poin utama", "unsur penting", "menimbang"),
+        options = listOf("unsur penting", "poin utama", "tingkat kepopuleran", "menimbang"),
         correctAnswer = "tingkat kepopuleran",
         audioToSpeak = "这部优质纪录片上映后热度一直很高。"
     ),
@@ -128,7 +128,7 @@ val bab271Stage6Part1Exercises = listOf(
         targetTranslation = "Dokumenter bermutu ini popularitasnya terus tinggi sejak tayang.",
         targetHanzi = "这部 优质 纪录片 上映 后 热度 一直 很高",
         targetPinyin = "Zhèbù yōuzhì jìlùpiàn shàngyìng hòu rèdù yìzhí hěngāo",
-        wordChips = listOf("这部:Zhèbù", "优质:yōuzhì", "纪录片:jìlùpiàn", "上映:shàngyìng", "后:hòu", "热度:rèdù", "一直:yìzhí", "很高:hěngāo"),
+        wordChips = listOf("纪录片:jìlùpiàn", "优质:yōuzhì", "热度:rèdù", "一直:yìzhí", "很高:hěngāo", "上映:shàngyìng", "这部:Zhèbù", "后:hòu"),
         correctAnswer = "这部,优质,纪录片,上映,后,热度,一直,很高",
         illustrationRes = 0,
         audioToSpeak = "这部优质纪录片上映后热度一直很高。"
@@ -140,7 +140,7 @@ val bab271Stage6Part1Exercises = listOf(
         targetTranslation = "Ujung runcing pensil ini patah, perlu diraut sebentar.",
         targetHanzi = "这支 铅笔 的 笔 尖 断了 需要 削一下",
         targetPinyin = "Zhèzhī qiānbǐ de bǐ jiān duànle xūyào xiāoyíxià",
-        wordChips = listOf("这支:Zhèzhī", "铅笔:qiānbǐ", "的:de", "笔:bǐ", "尖:jiān", "断了:duànle", "需要:xūyào", "削一下:xiāoyíxià"),
+        wordChips = listOf("铅笔:qiānbǐ", "尖:jiān", "需要:xūyào", "笔:bǐ", "这支:Zhèzhī", "断了:duànle", "的:de", "削一下:xiāoyíxià"),
         correctAnswer = "这支,铅笔,的,笔,尖,断了,需要,削一下",
         audioToSpeak = "这支铅笔的笔尖断了需要削一下。"
     )
@@ -255,7 +255,7 @@ val bab271Stage6Part2Exercises = listOf(
         targetPinyin = "Zhōumò wǒmenzài gōngyuán cǎopíng shàngzhī qǐle yìdǐng zhàngpeng",
         targetTranslation = "Akhir pekan kami mendirikan sebuah tenda di rumput taman.",
         sentenceWithBlank = "Akhir pekan kami mendirikan sebuah tenda di rumput taman. (arti 尖 = ________)",
-        options = listOf("runcing", "poin utama", "unsur penting", "menimbang"),
+        options = listOf("runcing", "poin utama", "menimbang", "unsur penting"),
         correctAnswer = "runcing",
         audioToSpeak = "周末我们在公园草坪上支起了一顶帐篷。"
     ),
@@ -266,7 +266,7 @@ val bab271Stage6Part2Exercises = listOf(
         targetTranslation = "Akhir pekan kami mendirikan sebuah tenda di rumput taman.",
         targetHanzi = "周末 我们在 公园 草坪 上支 起了 一顶 帐篷",
         targetPinyin = "Zhōumò wǒmenzài gōngyuán cǎopíng shàngzhī qǐle yìdǐng zhàngpeng",
-        wordChips = listOf("周末:Zhōumò", "我们在:wǒmenzài", "公园:gōngyuán", "草坪:cǎopíng", "上支:shàngzhī", "起了:qǐle", "一顶:yìdǐng", "帐篷:zhàngpeng"),
+        wordChips = listOf("起了:qǐle", "周末:Zhōumò", "一顶:yìdǐng", "我们在:wǒmenzài", "上支:shàngzhī", "草坪:cǎopíng", "帐篷:zhàngpeng", "公园:gōngyuán"),
         correctAnswer = "周末,我们在,公园,草坪,上支,起了,一顶,帐篷",
         illustrationRes = 0,
         audioToSpeak = "周末我们在公园草坪上支起了一顶帐篷。"
@@ -278,7 +278,7 @@ val bab271Stage6Part2Exercises = listOf(
         targetTranslation = "Antusiasme diskusi tentang transportasi hijau terus meningkat.",
         targetHanzi = "大家对 绿色 出行 的 讨论 热度 持续 升温",
         targetPinyin = "Dàjiāduì lǜsè chūxíng de tǎolùn rèdù chíxù shēngwēn",
-        wordChips = listOf("大家对:Dàjiāduì", "绿色:lǜsè", "出行:chūxíng", "的:de", "讨论:tǎolùn", "热度:rèdù", "持续:chíxù", "升温:shēngwēn"),
+        wordChips = listOf("大家对:Dàjiāduì", "升温:shēngwēn", "热度:rèdù", "讨论:tǎolùn", "绿色:lǜsè", "持续:chíxù", "的:de", "出行:chūxíng"),
         correctAnswer = "大家对,绿色,出行,的,讨论,热度,持续,升温",
         audioToSpeak = "大家对绿色出行的讨论热度持续升温。"
     )

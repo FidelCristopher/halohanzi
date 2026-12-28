@@ -117,7 +117,7 @@ val bab254Stage3Part1Exercises = listOf(
         targetPinyin = "Měigè rénduì xìngfú de dìngyì dōu bútài yíyàng",
         targetTranslation = "Definisi kebahagiaan bagi setiap orang berbeda-beda.",
         sentenceWithBlank = "Definisi kebahagiaan bagi setiap orang berbeda-beda. (arti 定义 = ________)",
-        options = listOf("definisi", "krisis", "salah paham", "sukses sempurna"),
+        options = listOf("salah paham", "definisi", "krisis", "sukses sempurna"),
         correctAnswer = "definisi",
         audioToSpeak = "每个人对幸福的定义都不太一样。"
     ),
@@ -128,7 +128,7 @@ val bab254Stage3Part1Exercises = listOf(
         targetTranslation = "Definisi kebahagiaan bagi setiap orang berbeda-beda.",
         targetHanzi = "每个 人对 幸福 的 定义 都 不太 一样",
         targetPinyin = "Měigè rénduì xìngfú de dìngyì dōu bútài yíyàng",
-        wordChips = listOf("每个:Měigè", "人对:rénduì", "幸福:xìngfú", "的:de", "定义:dìngyì", "都:dōu", "不太:bútài", "一样:yíyàng"),
+        wordChips = listOf("定义:dìngyì", "人对:rénduì", "都:dōu", "幸福:xìngfú", "每个:Měigè", "一样:yíyàng", "的:de", "不太:bútài"),
         correctAnswer = "每个,人对,幸福,的,定义,都,不太,一样",
         illustrationRes = 0,
         audioToSpeak = "每个人对幸福的定义都不太一样。"
@@ -140,7 +140,7 @@ val bab254Stage3Part1Exercises = listOf(
         targetTranslation = "Jika sudah menetapkan tujuan, harus tekun menjalankannya.",
         targetHanzi = "只要 认定 了 目标 就要 坚持 做 下去",
         targetPinyin = "Zhǐyào rèndìng le mùbiāo jiùyào jiānchí zuò xiàqù",
-        wordChips = listOf("只要:Zhǐyào", "认定:rèndìng", "了:le", "目标:mùbiāo", "就要:jiùyào", "坚持:jiānchí", "做:zuò", "下去:xiàqù"),
+        wordChips = listOf("坚持:jiānchí", "只要:Zhǐyào", "目标:mùbiāo", "了:le", "做:zuò", "就要:jiùyào", "下去:xiàqù", "认定:rèndìng"),
         correctAnswer = "只要,认定,了,目标,就要,坚持,做,下去",
         audioToSpeak = "只要认定了目标就要坚持做下去。"
     )
@@ -255,7 +255,7 @@ val bab254Stage3Part2Exercises = listOf(
         targetPinyin = "Zhèzhāng yōuhuìquàn zhǐ zài tèdìng méndiàn cáinéng shǐyòng",
         targetTranslation = "Kupon diskon ini hanya bisa digunakan di gerai tertentu.",
         sentenceWithBlank = "Kupon diskon ini hanya bisa digunakan di gerai tertentu. (arti 认定 = ________)",
-        options = listOf("meyakini", "krisis", "salah paham", "sukses sempurna"),
+        options = listOf("krisis", "sukses sempurna", "meyakini", "salah paham"),
         correctAnswer = "meyakini",
         audioToSpeak = "这张优惠券只在特定门店才能使用。"
     ),
@@ -266,7 +266,7 @@ val bab254Stage3Part2Exercises = listOf(
         targetTranslation = "Kupon diskon ini hanya bisa digunakan di gerai tertentu.",
         targetHanzi = "这张 优惠券 只 在 特定 门店 才能 使用",
         targetPinyin = "Zhèzhāng yōuhuìquàn zhǐ zài tèdìng méndiàn cáinéng shǐyòng",
-        wordChips = listOf("这张:Zhèzhāng", "优惠券:yōuhuìquàn", "只:zhǐ", "在:zài", "特定:tèdìng", "门店:méndiàn", "才能:cáinéng", "使用:shǐyòng"),
+        wordChips = listOf("优惠券:yōuhuìquàn", "使用:shǐyòng", "在:zài", "才能:cáinéng", "特定:tèdìng", "这张:Zhèzhāng", "只:zhǐ", "门店:méndiàn"),
         correctAnswer = "这张,优惠券,只,在,特定,门店,才能,使用",
         illustrationRes = 0,
         audioToSpeak = "这张优惠券只在特定门店才能使用。"
@@ -278,7 +278,7 @@ val bab254Stage3Part2Exercises = listOf(
         targetTranslation = "Di buku, definisi ini dijelaskan dengan contoh sederhana.",
         targetHanzi = "书上 用 简单的 例子 解释 了 这个 定义",
         targetPinyin = "Shūshàng yòng jiǎndānde lìzi jiěshì le zhège dìngyì",
-        wordChips = listOf("书上:Shūshàng", "用:yòng", "简单的:jiǎndānde", "例子:lìzi", "解释:jiěshì", "了:le", "这个:zhège", "定义:dìngyì"),
+        wordChips = listOf("简单的:jiǎndānde", "了:le", "这个:zhège", "定义:dìngyì", "书上:Shūshàng", "例子:lìzi", "用:yòng", "解释:jiěshì"),
         correctAnswer = "书上,用,简单的,例子,解释,了,这个,定义",
         audioToSpeak = "书上用简单的例子解释了这个定义。"
     )

@@ -117,7 +117,7 @@ val bab245Stage3Part1Exercises = listOf(
         targetPinyin = "Qǐng tōngguò zhèngguī qúdào gòumǎi yǎnchànghuì ménpiào",
         targetTranslation = "Mohon beli tiket konser melalui saluran resmi.",
         sentenceWithBlank = "Mohon beli tiket konser melalui saluran resmi. (arti 渠道 = ________)",
-        options = listOf("saluran", "gudang", "menyimpan persediaan", "menyimpan data"),
+        options = listOf("menyimpan persediaan", "gudang", "saluran", "menyimpan data"),
         correctAnswer = "saluran",
         audioToSpeak = "请通过正规渠道购买演唱会门票。"
     ),
@@ -128,7 +128,7 @@ val bab245Stage3Part1Exercises = listOf(
         targetTranslation = "Mohon beli tiket konser melalui saluran resmi.",
         targetHanzi = "请 通过 正规 渠道 购买 演唱会 门票",
         targetPinyin = "Qǐng tōngguò zhèngguī qúdào gòumǎi yǎnchànghuì ménpiào",
-        wordChips = listOf("请:Qǐng", "通过:tōngguò", "正规:zhèngguī", "渠道:qúdào", "购买:gòumǎi", "演唱会:yǎnchànghuì", "门票:ménpiào"),
+        wordChips = listOf("正规:zhèngguī", "门票:ménpiào", "请:Qǐng", "通过:tōngguò", "演唱会:yǎnchànghuì", "购买:gòumǎi", "渠道:qúdào"),
         correctAnswer = "请,通过,正规,渠道,购买,演唱会,门票",
         illustrationRes = 0,
         audioToSpeak = "请通过正规渠道购买演唱会门票。"
@@ -140,7 +140,7 @@ val bab245Stage3Part1Exercises = listOf(
         targetTranslation = "Perusahaan membagikan gaji tepat waktu setiap tanggal sepuluh.",
         targetHanzi = "公司 每月 十号 准时 发放 工资",
         targetPinyin = "Gōngsī měiyuè shíhào zhǔnshí fāfàng gōngzī",
-        wordChips = listOf("公司:Gōngsī", "每月:měiyuè", "十号:shíhào", "准时:zhǔnshí", "发放:fāfàng", "工资:gōngzī"),
+        wordChips = listOf("每月:měiyuè", "公司:Gōngsī", "准时:zhǔnshí", "工资:gōngzī", "十号:shíhào", "发放:fāfàng"),
         correctAnswer = "公司,每月,十号,准时,发放,工资",
         audioToSpeak = "公司每月十号准时发放工资。"
     )
@@ -255,7 +255,7 @@ val bab245Stage3Part2Exercises = listOf(
         targetPinyin = "Nínhǎo máfan bāngwǒ kāi yìzhāng diànzǐ fāpiào",
         targetTranslation = "Permisi, tolong bantu buatkan selembar faktur elektronik.",
         sentenceWithBlank = "Permisi, tolong bantu buatkan selembar faktur elektronik. (arti 发放 = ________)",
-        options = listOf("membagikan", "gudang", "menyimpan persediaan", "menyimpan data"),
+        options = listOf("gudang", "menyimpan persediaan", "menyimpan data", "membagikan"),
         correctAnswer = "membagikan",
         audioToSpeak = "您好麻烦帮我开一张电子发票。"
     ),
@@ -266,7 +266,7 @@ val bab245Stage3Part2Exercises = listOf(
         targetTranslation = "Permisi, tolong bantu buatkan selembar faktur elektronik.",
         targetHanzi = "您好 麻烦 帮我 开 一张 电子 发票",
         targetPinyin = "Nínhǎo máfan bāngwǒ kāi yìzhāng diànzǐ fāpiào",
-        wordChips = listOf("您好:Nínhǎo", "麻烦:máfan", "帮我:bāngwǒ", "开:kāi", "一张:yìzhāng", "电子:diànzǐ", "发票:fāpiào"),
+        wordChips = listOf("一张:yìzhāng", "电子:diànzǐ", "麻烦:máfan", "帮我:bāngwǒ", "发票:fāpiào", "您好:Nínhǎo", "开:kāi"),
         correctAnswer = "您好,麻烦,帮我,开,一张,电子,发票",
         illustrationRes = 0,
         audioToSpeak = "您好麻烦帮我开一张电子发票。"
@@ -278,7 +278,7 @@ val bab245Stage3Part2Exercises = listOf(
         targetTranslation = "Relawan sedang membagikan brosur lingkungan di alun-alun.",
         targetHanzi = "志愿者 正在 广场 发放 环保 宣传单",
         targetPinyin = "Zhìyuànzhě zhèngzài guǎngchǎng fāfàng huánbǎo xuānchuándān",
-        wordChips = listOf("志愿者:Zhìyuànzhě", "正在:zhèngzài", "广场:guǎngchǎng", "发放:fāfàng", "环保:huánbǎo", "宣传单:xuānchuándān"),
+        wordChips = listOf("广场:guǎngchǎng", "志愿者:Zhìyuànzhě", "宣传单:xuānchuándān", "发放:fāfàng", "环保:huánbǎo", "正在:zhèngzài"),
         correctAnswer = "志愿者,正在,广场,发放,环保,宣传单",
         audioToSpeak = "志愿者正在广场发放环保宣传单。"
     )

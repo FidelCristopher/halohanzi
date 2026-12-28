@@ -117,7 +117,7 @@ val bab254Stage2Part1Exercises = listOf(
         targetPinyin = "Zhèkuǎn xīn kāfēi dìngjià qīnmín hěnshòu xuésheng huānyíng",
         targetTranslation = "Harga kopi baru ini terjangkau sehingga sangat disukai mahasiswa.",
         sentenceWithBlank = "Harga kopi baru ini terjangkau sehingga sangat disukai mahasiswa. (arti 定价 = ________)",
-        options = listOf("penetapan harga", "krisis", "salah paham", "sukses sempurna"),
+        options = listOf("salah paham", "sukses sempurna", "krisis", "penetapan harga"),
         correctAnswer = "penetapan harga",
         audioToSpeak = "这款新咖啡定价亲民很受学生欢迎。"
     ),
@@ -128,7 +128,7 @@ val bab254Stage2Part1Exercises = listOf(
         targetTranslation = "Harga kopi baru ini terjangkau sehingga sangat disukai mahasiswa.",
         targetHanzi = "这款 新 咖啡 定价 亲民 很受 学生 欢迎",
         targetPinyin = "Zhèkuǎn xīn kāfēi dìngjià qīnmín hěnshòu xuésheng huānyíng",
-        wordChips = listOf("这款:Zhèkuǎn", "新:xīn", "咖啡:kāfēi", "定价:dìngjià", "亲民:qīnmín", "很受:hěnshòu", "学生:xuésheng", "欢迎:huānyíng"),
+        wordChips = listOf("欢迎:huānyíng", "学生:xuésheng", "这款:Zhèkuǎn", "亲民:qīnmín", "很受:hěnshòu", "咖啡:kāfēi", "新:xīn", "定价:dìngjià"),
         correctAnswer = "这款,新,咖啡,定价,亲民,很受,学生,欢迎",
         illustrationRes = 0,
         audioToSpeak = "这款新咖啡定价亲民很受学生欢迎。"
@@ -140,7 +140,7 @@ val bab254Stage2Part1Exercises = listOf(
         targetTranslation = "Saya terbiasa menyetel timer mati otomatis pada AC sebelum tidur.",
         targetHanzi = "我 习惯 睡前 给 空调 设置 定时 关机",
         targetPinyin = "Wǒ xíguàn shuìqián gěi kōngtiáo shèzhì dìngshí guānjī",
-        wordChips = listOf("我:Wǒ", "习惯:xíguàn", "睡前:shuìqián", "给:gěi", "空调:kōngtiáo", "设置:shèzhì", "定时:dìngshí", "关机:guānjī"),
+        wordChips = listOf("睡前:shuìqián", "空调:kōngtiáo", "定时:dìngshí", "设置:shèzhì", "我:Wǒ", "给:gěi", "关机:guānjī", "习惯:xíguàn"),
         correctAnswer = "我,习惯,睡前,给,空调,设置,定时,关机",
         audioToSpeak = "我习惯睡前给空调设置定时关机。"
     )
@@ -255,7 +255,7 @@ val bab254Stage2Part2Exercises = listOf(
         targetPinyin = "Dǎkāi shǒujī dìngwèi jiùnéng kàndào fùjìn de cāntīng",
         targetTranslation = "Nyalakan lokasi ponsel untuk melihat restoran di sekitar.",
         sentenceWithBlank = "Nyalakan lokasi ponsel untuk melihat restoran di sekitar. (arti 定时 = ________)",
-        options = listOf("mengatur pewaktu", "krisis", "salah paham", "sukses sempurna"),
+        options = listOf("salah paham", "krisis", "sukses sempurna", "mengatur pewaktu"),
         correctAnswer = "mengatur pewaktu",
         audioToSpeak = "打开手机定位就能看到附近的餐厅。"
     ),
@@ -266,7 +266,7 @@ val bab254Stage2Part2Exercises = listOf(
         targetTranslation = "Nyalakan lokasi ponsel untuk melihat restoran di sekitar.",
         targetHanzi = "打开 手机 定位 就能 看到 附近 的 餐厅",
         targetPinyin = "Dǎkāi shǒujī dìngwèi jiùnéng kàndào fùjìn de cāntīng",
-        wordChips = listOf("打开:Dǎkāi", "手机:shǒujī", "定位:dìngwèi", "就能:jiùnéng", "看到:kàndào", "附近:fùjìn", "的:de", "餐厅:cāntīng"),
+        wordChips = listOf("就能:jiùnéng", "打开:Dǎkāi", "定位:dìngwèi", "看到:kàndào", "餐厅:cāntīng", "手机:shǒujī", "的:de", "附近:fùjìn"),
         correctAnswer = "打开,手机,定位,就能,看到,附近,的,餐厅",
         illustrationRes = 0,
         audioToSpeak = "打开手机定位就能看到附近的餐厅。"
@@ -278,7 +278,7 @@ val bab254Stage2Part2Exercises = listOf(
         targetTranslation = "Penentuan lokasi navigasi ponsel sekarang sangat akurat.",
         targetHanzi = "手机 导航 的 定位 现在 非常 精准",
         targetPinyin = "Shǒujī dǎoháng de dìngwèi xiànzài fēicháng jīngzhǔn",
-        wordChips = listOf("手机:Shǒujī", "导航:dǎoháng", "的:de", "定位:dìngwèi", "现在:xiànzài", "非常:fēicháng", "精准:jīngzhǔn"),
+        wordChips = listOf("导航:dǎoháng", "非常:fēicháng", "现在:xiànzài", "手机:Shǒujī", "的:de", "精准:jīngzhǔn", "定位:dìngwèi"),
         correctAnswer = "手机,导航,的,定位,现在,非常,精准",
         audioToSpeak = "手机导航的定位现在非常精准。"
     )

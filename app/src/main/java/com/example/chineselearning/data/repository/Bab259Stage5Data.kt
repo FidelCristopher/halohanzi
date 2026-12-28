@@ -117,7 +117,7 @@ val bab259Stage5Part1Exercises = listOf(
         targetPinyin = "Hángbān zhǔndiǎn qǐfēi yùjì xiàwǔ sāndiǎn dǐdá Běijīng",
         targetTranslation = "Pesawat lepas landas tepat waktu, diperkirakan tiba di Beijing pukul tiga sore.",
         sentenceWithBlank = "Pesawat lepas landas tepat waktu, diperkirakan tiba di Beijing pukul tiga sore. (arti 抵达 = ________)",
-        options = listOf("tiba", "memerankan tokoh", "pemeran utama", "naik ke atas panggung"),
+        options = listOf("tiba", "naik ke atas panggung", "memerankan tokoh", "pemeran utama"),
         correctAnswer = "tiba",
         audioToSpeak = "航班准点起飞预计下午三点抵达北京。"
     ),
@@ -128,7 +128,7 @@ val bab259Stage5Part1Exercises = listOf(
         targetTranslation = "Pesawat lepas landas tepat waktu, diperkirakan tiba di Beijing pukul tiga sore.",
         targetHanzi = "航班 准点 起飞 预计 下午 三点 抵达 北京",
         targetPinyin = "Hángbān zhǔndiǎn qǐfēi yùjì xiàwǔ sāndiǎn dǐdá Běijīng",
-        wordChips = listOf("航班:Hángbān", "准点:zhǔndiǎn", "起飞:qǐfēi", "预计:yùjì", "下午:xiàwǔ", "三点:sāndiǎn", "抵达:dǐdá", "北京:Běijīng"),
+        wordChips = listOf("下午:xiàwǔ", "抵达:dǐdá", "北京:Běijīng", "三点:sāndiǎn", "预计:yùjì", "准点:zhǔndiǎn", "起飞:qǐfēi", "航班:Hángbān"),
         correctAnswer = "航班,准点,起飞,预计,下午,三点,抵达,北京",
         illustrationRes = 0,
         audioToSpeak = "航班准点起飞预计下午三点抵达北京。"
@@ -140,7 +140,7 @@ val bab259Stage5Part1Exercises = listOf(
         targetTranslation = "Topan segera datang, tutup pintu jendela dan kurangi keluar rumah.",
         targetHanzi = "台风快 来了 请 大家 关好 门窗 减少 外出",
         targetPinyin = "Táifēngkuài láile qǐng dàjiā guānhǎo ménchuāng jiǎnshǎo wàichū",
-        wordChips = listOf("台风快:Táifēngkuài", "来了:láile", "请:qǐng", "大家:dàjiā", "关好:guānhǎo", "门窗:ménchuāng", "减少:jiǎnshǎo", "外出:wàichū"),
+        wordChips = listOf("外出:wàichū", "关好:guānhǎo", "减少:jiǎnshǎo", "大家:dàjiā", "台风快:Táifēngkuài", "来了:láile", "请:qǐng", "门窗:ménchuāng"),
         correctAnswer = "台风快,来了,请,大家,关好,门窗,减少,外出",
         audioToSpeak = "台风快来了请大家关好门窗减少外出。"
     )
@@ -255,7 +255,7 @@ val bab259Stage5Part2Exercises = listOf(
         targetPinyin = "Zǎogāofēng jiāshàng xiàyǔ ràng shìqū yōngdǔ jìnyíbù jiājù",
         targetTranslation = "Jam sibuk pagi ditambah hujan membuat kemacetan kota makin parah.",
         sentenceWithBlank = "Jam sibuk pagi ditambah hujan membuat kemacetan kota makin parah. (arti 台风 = ________)",
-        options = listOf("angin topan", "memerankan tokoh", "pemeran utama", "naik ke atas panggung"),
+        options = listOf("naik ke atas panggung", "pemeran utama", "memerankan tokoh", "angin topan"),
         correctAnswer = "angin topan",
         audioToSpeak = "早高峰加上下雨让市区拥堵进一步加剧。"
     ),
@@ -266,7 +266,7 @@ val bab259Stage5Part2Exercises = listOf(
         targetTranslation = "Jam sibuk pagi ditambah hujan membuat kemacetan kota makin parah.",
         targetHanzi = "早高峰 加上 下雨 让 市区 拥堵 进一步 加剧",
         targetPinyin = "Zǎogāofēng jiāshàng xiàyǔ ràng shìqū yōngdǔ jìnyíbù jiājù",
-        wordChips = listOf("早高峰:Zǎogāofēng", "加上:jiāshàng", "下雨:xiàyǔ", "让:ràng", "市区:shìqū", "拥堵:yōngdǔ", "进一步:jìnyíbù", "加剧:jiājù"),
+        wordChips = listOf("让:ràng", "进一步:jìnyíbù", "早高峰:Zǎogāofēng", "加上:jiāshàng", "市区:shìqū", "加剧:jiājù", "拥堵:yōngdǔ", "下雨:xiàyǔ"),
         correctAnswer = "早高峰,加上,下雨,让,市区,拥堵,进一步,加剧",
         illustrationRes = 0,
         audioToSpeak = "早高峰加上下雨让市区拥堵进一步加剧。"
@@ -278,7 +278,7 @@ val bab259Stage5Part2Exercises = listOf(
         targetTranslation = "Kami tiba di hotel dengan lancar, taruh koper lalu pergi makan.",
         targetHanzi = "我们 顺利 抵达 酒店 放下 行李 就去 吃饭",
         targetPinyin = "Wǒmen shùnlì dǐdá jiǔdiàn fàngxià xíngli jiùqù chīfàn",
-        wordChips = listOf("我们:Wǒmen", "顺利:shùnlì", "抵达:dǐdá", "酒店:jiǔdiàn", "放下:fàngxià", "行李:xíngli", "就去:jiùqù", "吃饭:chīfàn"),
+        wordChips = listOf("酒店:jiǔdiàn", "吃饭:chīfàn", "行李:xíngli", "我们:Wǒmen", "顺利:shùnlì", "就去:jiùqù", "放下:fàngxià", "抵达:dǐdá"),
         correctAnswer = "我们,顺利,抵达,酒店,放下,行李,就去,吃饭",
         audioToSpeak = "我们顺利抵达酒店放下行李就去吃饭。"
     )

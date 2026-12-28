@@ -128,7 +128,7 @@ val bab243Stage3Part1Exercises = listOf(
         targetTranslation = "Pelayan membawakan dua mangkuk mi daging sapi yang masih panas.",
         targetHanzi = "服务员 端 来 两碗 热腾腾 的 牛肉面",
         targetPinyin = "Fúwùyuán duān lái liǎngwǎn rèténgténg de niúròumiàn",
-        wordChips = listOf("服务员:Fúwùyuán", "端:duān", "来:lái", "两碗:liǎngwǎn", "热腾腾:rèténgténg", "的:de", "牛肉面:niúròumiàn"),
+        wordChips = listOf("来:lái", "服务员:Fúwùyuán", "热腾腾:rèténgténg", "的:de", "端:duān", "牛肉面:niúròumiàn", "两碗:liǎngwǎn"),
         correctAnswer = "服务员,端,来,两碗,热腾腾,的,牛肉面",
         illustrationRes = 0,
         audioToSpeak = "服务员端来两碗热腾腾的牛肉面。"
@@ -140,7 +140,7 @@ val bab243Stage3Part1Exercises = listOf(
         targetTranslation = "Melewati gang kecil ini kita sudah bisa melihat stasiun MRT.",
         targetHanzi = "穿过 这条 小巷 就能 看到 地铁站 了",
         targetPinyin = "Chuānguò zhètiáo xiǎoxiàng jiùnéng kàndào dìtiězhàn le",
-        wordChips = listOf("穿过:Chuānguò", "这条:zhètiáo", "小巷:xiǎoxiàng", "就能:jiùnéng", "看到:kàndào", "地铁站:dìtiězhàn", "了:le"),
+        wordChips = listOf("就能:jiùnéng", "看到:kàndào", "穿过:Chuānguò", "了:le", "小巷:xiǎoxiàng", "地铁站:dìtiězhàn", "这条:zhètiáo"),
         correctAnswer = "穿过,这条,小巷,就能,看到,地铁站,了",
         audioToSpeak = "穿过这条小巷就能看到地铁站了。"
     )
@@ -255,7 +255,7 @@ val bab243Stage3Part2Exercises = listOf(
         targetPinyin = "Māma gěi cānzhuō pū shàng le xīn zhuōbù",
         targetTranslation = "Ibu membentangkan taplak meja baru di atas meja makan.",
         sentenceWithBlank = "Ibu membentangkan taplak meja baru di atas meja makan. (arti 穿过 = ________)",
-        options = listOf("melewati", "pegawai", "memimpin", "bersemangat maju"),
+        options = listOf("melewati", "memimpin", "pegawai", "bersemangat maju"),
         correctAnswer = "melewati",
         audioToSpeak = "妈妈给餐桌铺上了新桌布。"
     ),
@@ -266,7 +266,7 @@ val bab243Stage3Part2Exercises = listOf(
         targetTranslation = "Ibu membentangkan taplak meja baru di atas meja makan.",
         targetHanzi = "妈妈 给 餐桌 铺 上 了 新 桌布",
         targetPinyin = "Māma gěi cānzhuō pū shàng le xīn zhuōbù",
-        wordChips = listOf("妈妈:Māma", "给:gěi", "餐桌:cānzhuō", "铺:pū", "上:shàng", "了:le", "新:xīn", "桌布:zhuōbù"),
+        wordChips = listOf("铺:pū", "妈妈:Māma", "桌布:zhuōbù", "餐桌:cānzhuō", "给:gěi", "上:shàng", "了:le", "新:xīn"),
         correctAnswer = "妈妈,给,餐桌,铺,上,了,新,桌布",
         illustrationRes = 0,
         audioToSpeak = "妈妈给餐桌铺上了新桌布。"
@@ -278,7 +278,7 @@ val bab243Stage3Part2Exercises = listOf(
         targetTranslation = "Supnya sangat panas, hati-hati saat membawanya.",
         targetHanzi = "汤 很 烫 端 的 时候 请 小心",
         targetPinyin = "Tāng hěn tàng duān de shíhou qǐng xiǎoxīn",
-        wordChips = listOf("汤:Tāng", "很:hěn", "烫:tàng", "端:duān", "的:de", "时候:shíhou", "请:qǐng", "小心:xiǎoxīn"),
+        wordChips = listOf("汤:Tāng", "时候:shíhou", "小心:xiǎoxīn", "端:duān", "很:hěn", "的:de", "请:qǐng", "烫:tàng"),
         correctAnswer = "汤,很,烫,端,的,时候,请,小心",
         audioToSpeak = "汤很烫端的时候请小心。"
     )

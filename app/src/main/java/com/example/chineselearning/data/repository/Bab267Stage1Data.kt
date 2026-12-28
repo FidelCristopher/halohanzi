@@ -117,7 +117,7 @@ val bab267Stage1Part1Exercises = listOf(
         targetPinyin = "Jíbiàn gōngzuò zàimáng tā yě měitiān jiānchí dúshū",
         targetTranslation = "Meskipun pekerjaan sangat sibuk, dia tetap rutin membaca setiap hari.",
         sentenceWithBlank = "Meskipun pekerjaan sangat sibuk, dia tetap rutin membaca setiap hari. (arti 即便 = ________)",
-        options = listOf("meskipun", "kalaupun", "walaupun", "kecuali jika"),
+        options = listOf("walaupun", "kalaupun", "meskipun", "kecuali jika"),
         correctAnswer = "meskipun",
         audioToSpeak = "即便工作再忙他也每天坚持读书。"
     ),
@@ -128,7 +128,7 @@ val bab267Stage1Part1Exercises = listOf(
         targetTranslation = "Meskipun pekerjaan sangat sibuk, dia tetap rutin membaca setiap hari.",
         targetHanzi = "即便 工作 再忙 他 也 每天 坚持 读书",
         targetPinyin = "Jíbiàn gōngzuò zàimáng tā yě měitiān jiānchí dúshū",
-        wordChips = listOf("即便:Jíbiàn", "工作:gōngzuò", "再忙:zàimáng", "他:tā", "也:yě", "每天:měitiān", "坚持:jiānchí", "读书:dúshū"),
+        wordChips = listOf("读书:dúshū", "再忙:zàimáng", "工作:gōngzuò", "每天:měitiān", "也:yě", "坚持:jiānchí", "即便:Jíbiàn", "他:tā"),
         correctAnswer = "即便,工作,再忙,他,也,每天,坚持,读书",
         illustrationRes = 0,
         audioToSpeak = "即便工作再忙他也每天坚持读书。"
@@ -140,7 +140,7 @@ val bab267Stage1Part1Exercises = listOf(
         targetTranslation = "Kalaupun besok hujan, rencana kita tetap tidak berubah.",
         targetHanzi = "就算 明天 下雨 我们的 计划 也 不变",
         targetPinyin = "Jiùsuàn míngtiān xiàyǔ wǒmende jìhuà yě búbiàn",
-        wordChips = listOf("就算:Jiùsuàn", "明天:míngtiān", "下雨:xiàyǔ", "我们的:wǒmende", "计划:jìhuà", "也:yě", "不变:búbiàn"),
+        wordChips = listOf("也:yě", "计划:jìhuà", "明天:míngtiān", "下雨:xiàyǔ", "我们的:wǒmende", "就算:Jiùsuàn", "不变:búbiàn"),
         correctAnswer = "就算,明天,下雨,我们的,计划,也,不变",
         audioToSpeak = "就算明天下雨我们的计划也不变。"
     )
@@ -255,7 +255,7 @@ val bab267Stage1Part2Exercises = listOf(
         targetPinyin = "Zhèjiā xiǎodiàn dìfang suīxiǎo dàn càipǐn fēicháng dìdào",
         targetTranslation = "Kedai kecil ini meski tempatnya mungil tapi masakannya sangat autentik.",
         sentenceWithBlank = "Kedai kecil ini meski tempatnya mungil tapi masakannya sangat autentik. (arti 就算 = ________)",
-        options = listOf("kalaupun", "meskipun", "walaupun", "kecuali jika"),
+        options = listOf("kecuali jika", "meskipun", "walaupun", "kalaupun"),
         correctAnswer = "kalaupun",
         audioToSpeak = "这家小店地方虽小但菜品非常地道。"
     ),
@@ -266,7 +266,7 @@ val bab267Stage1Part2Exercises = listOf(
         targetTranslation = "Kedai kecil ini meski tempatnya mungil tapi masakannya sangat autentik.",
         targetHanzi = "这家 小店 地方 虽小 但 菜品 非常 地道",
         targetPinyin = "Zhèjiā xiǎodiàn dìfang suīxiǎo dàn càipǐn fēicháng dìdào",
-        wordChips = listOf("这家:Zhèjiā", "小店:xiǎodiàn", "地方:dìfang", "虽小:suīxiǎo", "但:dàn", "菜品:càipǐn", "非常:fēicháng", "地道:dìdào"),
+        wordChips = listOf("但:dàn", "虽小:suīxiǎo", "这家:Zhèjiā", "地道:dìdào", "非常:fēicháng", "小店:xiǎodiàn", "菜品:càipǐn", "地方:dìfang"),
         correctAnswer = "这家,小店,地方,虽小,但,菜品,非常,地道",
         illustrationRes = 0,
         audioToSpeak = "这家小店地方虽小但菜品非常地道。"
@@ -278,7 +278,7 @@ val bab267Stage1Part2Exercises = listOf(
         targetTranslation = "Sekalipun menghadapi hambatan, kita tidak boleh mudah menyerah.",
         targetHanzi = "即便 遇到 挫折 我们 也 不能 轻易 放弃",
         targetPinyin = "Jíbiàn yùdào cuòzhé wǒmen yě bùnéng qīngyì fàngqì",
-        wordChips = listOf("即便:Jíbiàn", "遇到:yùdào", "挫折:cuòzhé", "我们:wǒmen", "也:yě", "不能:bùnéng", "轻易:qīngyì", "放弃:fàngqì"),
+        wordChips = listOf("不能:bùnéng", "我们:wǒmen", "即便:Jíbiàn", "遇到:yùdào", "挫折:cuòzhé", "轻易:qīngyì", "放弃:fàngqì", "也:yě"),
         correctAnswer = "即便,遇到,挫折,我们,也,不能,轻易,放弃",
         audioToSpeak = "即便遇到挫折我们也不能轻易放弃。"
     )

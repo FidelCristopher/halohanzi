@@ -117,7 +117,7 @@ val bab264Stage6Part1Exercises = listOf(
         targetPinyin = "Kàndào dàjiā de zhīchí wǒ dùnshí xìnxīn bèizēng",
         targetTranslation = "Melihat dukungan semua orang, rasa percaya diri saya langsung berlipat ganda.",
         sentenceWithBlank = "Melihat dukungan semua orang, rasa percaya diri saya langsung berlipat ganda. (arti 倍增 = ________)",
-        options = listOf("meningkat berlipat ganda", "jiwa", "keyakinan teguh", "ajaib"),
+        options = listOf("jiwa", "meningkat berlipat ganda", "keyakinan teguh", "ajaib"),
         correctAnswer = "meningkat berlipat ganda",
         audioToSpeak = "看到大家的支持我顿时信心倍增。"
     ),
@@ -128,7 +128,7 @@ val bab264Stage6Part1Exercises = listOf(
         targetTranslation = "Melihat dukungan semua orang, rasa percaya diri saya langsung berlipat ganda.",
         targetHanzi = "看到 大家 的 支持 我 顿时 信心 倍增",
         targetPinyin = "Kàndào dàjiā de zhīchí wǒ dùnshí xìnxīn bèizēng",
-        wordChips = listOf("看到:Kàndào", "大家:dàjiā", "的:de", "支持:zhīchí", "我:wǒ", "顿时:dùnshí", "信心:xìnxīn", "倍增:bèizēng"),
+        wordChips = listOf("倍增:bèizēng", "大家:dàjiā", "信心:xìnxīn", "我:wǒ", "看到:Kàndào", "顿时:dùnshí", "的:de", "支持:zhīchí"),
         correctAnswer = "看到,大家,的,支持,我,顿时,信心,倍增",
         illustrationRes = 0,
         audioToSpeak = "看到大家的支持我顿时信心倍增。"
@@ -140,7 +140,7 @@ val bab264Stage6Part1Exercises = listOf(
         targetTranslation = "Apartemen dua kamar ini luasnya sekitar delapan puluh meter persegi.",
         targetHanzi = "这套 两室一厅 的 房子 大概 八十 平方",
         targetPinyin = "Zhètào liǎngshìyìtīng de fángzi dàgài bāshí píngfāng",
-        wordChips = listOf("这套:Zhètào", "两室一厅:liǎngshìyìtīng", "的:de", "房子:fángzi", "大概:dàgài", "八十:bāshí", "平方:píngfāng"),
+        wordChips = listOf("这套:Zhètào", "大概:dàgài", "八十:bāshí", "两室一厅:liǎngshìyìtīng", "的:de", "平方:píngfāng", "房子:fángzi"),
         correctAnswer = "这套,两室一厅,的,房子,大概,八十,平方",
         audioToSpeak = "这套两室一厅的房子大概八十平方。"
     )
@@ -255,7 +255,7 @@ val bab264Stage6Part2Exercises = listOf(
         targetPinyin = "Zuówǎnméi shuìhǎo jīntiān zǎoshang qǐlái tóu yǒudiǎn yūn",
         targetTranslation = "Semalam kurang tidur, pagi ini bangun kepala terasa agak pusing.",
         sentenceWithBlank = "Semalam kurang tidur, pagi ini bangun kepala terasa agak pusing. (arti 平方 = ________)",
-        options = listOf("persegi", "jiwa", "keyakinan teguh", "ajaib"),
+        options = listOf("jiwa", "keyakinan teguh", "persegi", "ajaib"),
         correctAnswer = "persegi",
         audioToSpeak = "昨晚没睡好今天早上起来头有点晕。"
     ),
@@ -266,7 +266,7 @@ val bab264Stage6Part2Exercises = listOf(
         targetTranslation = "Semalam kurang tidur, pagi ini bangun kepala terasa agak pusing.",
         targetHanzi = "昨晚没 睡好 今天 早上 起来 头 有点 晕",
         targetPinyin = "Zuówǎnméi shuìhǎo jīntiān zǎoshang qǐlái tóu yǒudiǎn yūn",
-        wordChips = listOf("昨晚没:Zuówǎnméi", "睡好:shuìhǎo", "今天:jīntiān", "早上:zǎoshang", "起来:qǐlái", "头:tóu", "有点:yǒudiǎn", "晕:yūn"),
+        wordChips = listOf("早上:zǎoshang", "昨晚没:Zuówǎnméi", "头:tóu", "晕:yūn", "起来:qǐlái", "今天:jīntiān", "睡好:shuìhǎo", "有点:yǒudiǎn"),
         correctAnswer = "昨晚没,睡好,今天,早上,起来,头,有点,晕",
         illustrationRes = 0,
         audioToSpeak = "昨晚没睡好今天早上起来头有点晕。"
@@ -278,7 +278,7 @@ val bab264Stage6Part2Exercises = listOf(
         targetTranslation = "Minum segelas air hangat dan duduk istirahat sebentar nanti tidak pusing lagi.",
         targetHanzi = "喝杯 温水 坐下来 休息 一会儿 就不 晕 了",
         targetPinyin = "Hēbēi wēnshuǐ zuòxiàlái xiūxi yíhuìr jiùbù yūn le",
-        wordChips = listOf("喝杯:Hēbēi", "温水:wēnshuǐ", "坐下来:zuòxiàlái", "休息:xiūxi", "一会儿:yíhuìr", "就不:jiùbù", "晕:yūn", "了:le"),
+        wordChips = listOf("温水:wēnshuǐ", "就不:jiùbù", "坐下来:zuòxiàlái", "休息:xiūxi", "晕:yūn", "了:le", "一会儿:yíhuìr", "喝杯:Hēbēi"),
         correctAnswer = "喝杯,温水,坐下来,休息,一会儿,就不,晕,了",
         audioToSpeak = "喝杯温水坐下来休息一会儿就不晕了。"
     )

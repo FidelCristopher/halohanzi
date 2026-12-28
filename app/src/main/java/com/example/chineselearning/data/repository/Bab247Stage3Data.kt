@@ -117,7 +117,7 @@ val bab247Stage3Part1Exercises = listOf(
         targetPinyin = "Lǎoshī nàixīnde bāng wǒ jiūzhèng le fāyīn cuòwù",
         targetTranslation = "Guru dengan sabar membantu saya memperbaiki kesalahan pelafalan.",
         sentenceWithBlank = "Guru dengan sabar membantu saya memperbaiki kesalahan pelafalan. (arti 纠正 = ________)",
-        options = listOf("memperbaiki", "kasus", "arsip", "mengecek"),
+        options = listOf("mengecek", "kasus", "arsip", "memperbaiki"),
         correctAnswer = "memperbaiki",
         audioToSpeak = "老师耐心地帮我纠正了发音错误。"
     ),
@@ -128,7 +128,7 @@ val bab247Stage3Part1Exercises = listOf(
         targetTranslation = "Guru dengan sabar membantu saya memperbaiki kesalahan pelafalan.",
         targetHanzi = "老师 耐心地 帮 我 纠正 了 发音 错误",
         targetPinyin = "Lǎoshī nàixīnde bāng wǒ jiūzhèng le fāyīn cuòwù",
-        wordChips = listOf("老师:Lǎoshī", "耐心地:nàixīnde", "帮:bāng", "我:wǒ", "纠正:jiūzhèng", "了:le", "发音:fāyīn", "错误:cuòwù"),
+        wordChips = listOf("发音:fāyīn", "纠正:jiūzhèng", "错误:cuòwù", "老师:Lǎoshī", "耐心地:nàixīnde", "了:le", "我:wǒ", "帮:bāng"),
         correctAnswer = "老师,耐心地,帮,我,纠正,了,发音,错误",
         illustrationRes = 0,
         audioToSpeak = "老师耐心地帮我纠正了发音错误。"
@@ -140,7 +140,7 @@ val bab247Stage3Part1Exercises = listOf(
         targetTranslation = "Jika layanan kurang baik, pelanggan bisa menelepon untuk mengeluh.",
         targetHanzi = "如果 服务 不好 顾客 可以 拨打 电话 投诉",
         targetPinyin = "Rúguǒ fúwù bùhǎo gùkè kěyǐ bōdǎ diànhuà tóusù",
-        wordChips = listOf("如果:Rúguǒ", "服务:fúwù", "不好:bùhǎo", "顾客:gùkè", "可以:kěyǐ", "拨打:bōdǎ", "电话:diànhuà", "投诉:tóusù"),
+        wordChips = listOf("不好:bùhǎo", "电话:diànhuà", "投诉:tóusù", "服务:fúwù", "顾客:gùkè", "可以:kěyǐ", "拨打:bōdǎ", "如果:Rúguǒ"),
         correctAnswer = "如果,服务,不好,顾客,可以,拨打,电话,投诉",
         audioToSpeak = "如果服务不好顾客可以拨打电话投诉。"
     )
@@ -255,7 +255,7 @@ val bab247Stage3Part2Exercises = listOf(
         targetPinyin = "Lǐngdǎo tīngqǔ dàjiā jiànyì hòu zuòchū zhèngquè juécè",
         targetTranslation = "Setelah mendengar saran semua orang, pimpinan mengambil keputusan tepat.",
         sentenceWithBlank = "Setelah mendengar saran semua orang, pimpinan mengambil keputusan tepat. (arti 投诉 = ________)",
-        options = listOf("mengajukan keluhan", "kasus", "arsip", "mengecek"),
+        options = listOf("kasus", "mengajukan keluhan", "arsip", "mengecek"),
         correctAnswer = "mengajukan keluhan",
         audioToSpeak = "领导听取大家建议后做出正确决策。"
     ),
@@ -266,7 +266,7 @@ val bab247Stage3Part2Exercises = listOf(
         targetTranslation = "Setelah mendengar saran semua orang, pimpinan mengambil keputusan tepat.",
         targetHanzi = "领导 听取 大家 建议 后 做出 正确 决策",
         targetPinyin = "Lǐngdǎo tīngqǔ dàjiā jiànyì hòu zuòchū zhèngquè juécè",
-        wordChips = listOf("领导:Lǐngdǎo", "听取:tīngqǔ", "大家:dàjiā", "建议:jiànyì", "后:hòu", "做出:zuòchū", "正确:zhèngquè", "决策:juécè"),
+        wordChips = listOf("做出:zuòchū", "决策:juécè", "后:hòu", "领导:Lǐngdǎo", "正确:zhèngquè", "听取:tīngqǔ", "建议:jiànyì", "大家:dàjiā"),
         correctAnswer = "领导,听取,大家,建议,后,做出,正确,决策",
         illustrationRes = 0,
         audioToSpeak = "领导听取大家建议后做出正确决策。"
@@ -278,7 +278,7 @@ val bab247Stage3Part2Exercises = listOf(
         targetTranslation = "Jika menyadari posisi duduk salah, segera perbaiki.",
         targetHanzi = "发现 坐姿 不对 要 及时 纠正",
         targetPinyin = "Fāxiàn zuòzī búduì yào jíshí jiūzhèng",
-        wordChips = listOf("发现:Fāxiàn", "坐姿:zuòzī", "不对:búduì", "要:yào", "及时:jíshí", "纠正:jiūzhèng"),
+        wordChips = listOf("坐姿:zuòzī", "及时:jíshí", "发现:Fāxiàn", "不对:búduì", "要:yào", "纠正:jiūzhèng"),
         correctAnswer = "发现,坐姿,不对,要,及时,纠正",
         audioToSpeak = "发现坐姿不对要及时纠正。"
     )

@@ -117,7 +117,7 @@ val bab244Stage6Part1Exercises = listOf(
         targetPinyin = "Wǒ zhǔzhāng zhōumò chūmén yùndòng bié zǒng zháizàijiā",
         targetTranslation = "Saya menganjurkan akhir pekan keluar berolahraga, jangan terus di rumah.",
         sentenceWithBlank = "Saya menganjurkan akhir pekan keluar berolahraga, jangan terus di rumah. (arti 主张 = ________)",
-        options = listOf("berpendapat", "pabrikan", "mendirikan usaha", "memperluas"),
+        options = listOf("pabrikan", "memperluas", "berpendapat", "mendirikan usaha"),
         correctAnswer = "berpendapat",
         audioToSpeak = "我主张周末出门运动别总宅在家。"
     ),
@@ -128,7 +128,7 @@ val bab244Stage6Part1Exercises = listOf(
         targetTranslation = "Saya menganjurkan akhir pekan keluar berolahraga, jangan terus di rumah.",
         targetHanzi = "我 主张 周末 出门 运动 别 总 宅在家",
         targetPinyin = "Wǒ zhǔzhāng zhōumò chūmén yùndòng bié zǒng zháizàijiā",
-        wordChips = listOf("我:Wǒ", "主张:zhǔzhāng", "周末:zhōumò", "出门:chūmén", "运动:yùndòng", "别:bié", "总:zǒng", "宅在家:zháizàijiā"),
+        wordChips = listOf("出门:chūmén", "宅在家:zháizàijiā", "我:Wǒ", "主张:zhǔzhāng", "别:bié", "运动:yùndòng", "总:zǒng", "周末:zhōumò"),
         correctAnswer = "我,主张,周末,出门,运动,别,总,宅在家",
         illustrationRes = 0,
         audioToSpeak = "我主张周末出门运动别总宅在家。"
@@ -140,7 +140,7 @@ val bab244Stage6Part1Exercises = listOf(
         targetTranslation = "Taman tersebut setiap pagi pukul enam dibuka gratis tepat waktu.",
         targetHanzi = "该 公园 每天 早上 六点 准时 免费 开放",
         targetPinyin = "Gāi gōngyuán měitiān zǎoshang liùdiǎn zhǔnshí miǎnfèi kāifàng",
-        wordChips = listOf("该:Gāi", "公园:gōngyuán", "每天:měitiān", "早上:zǎoshang", "六点:liùdiǎn", "准时:zhǔnshí", "免费:miǎnfèi", "开放:kāifàng"),
+        wordChips = listOf("开放:kāifàng", "免费:miǎnfèi", "早上:zǎoshang", "每天:měitiān", "六点:liùdiǎn", "该:Gāi", "公园:gōngyuán", "准时:zhǔnshí"),
         correctAnswer = "该,公园,每天,早上,六点,准时,免费,开放",
         audioToSpeak = "该公园每天早上六点准时免费开放。"
     )
@@ -255,7 +255,7 @@ val bab244Stage6Part2Exercises = listOf(
         targetPinyin = "Tā zài lùshàng shídào yígè qiánbāo jiāogěile jǐngchá",
         targetTranslation = "Dia memungut sebuah dompet di jalan dan menyerahkannya ke polisi.",
         sentenceWithBlank = "Dia memungut sebuah dompet di jalan dan menyerahkannya ke polisi. (arti 该 = ________)",
-        options = listOf("tersebut", "pabrikan", "mendirikan usaha", "memperluas"),
+        options = listOf("tersebut", "memperluas", "pabrikan", "mendirikan usaha"),
         correctAnswer = "tersebut",
         audioToSpeak = "他在路上拾到一个钱包交给了警察。"
     ),
@@ -266,7 +266,7 @@ val bab244Stage6Part2Exercises = listOf(
         targetTranslation = "Dia memungut sebuah dompet di jalan dan menyerahkannya ke polisi.",
         targetHanzi = "他 在 路上 拾到 一个 钱包 交给了 警察",
         targetPinyin = "Tā zài lùshàng shídào yígè qiánbāo jiāogěile jǐngchá",
-        wordChips = listOf("他:Tā", "在:zài", "路上:lùshàng", "拾到:shídào", "一个:yígè", "钱包:qiánbāo", "交给了:jiāogěile", "警察:jǐngchá"),
+        wordChips = listOf("路上:lùshàng", "拾到:shídào", "警察:jǐngchá", "在:zài", "钱包:qiánbāo", "交给了:jiāogěile", "他:Tā", "一个:yígè"),
         correctAnswer = "他,在,路上,拾到,一个,钱包,交给了,警察",
         illustrationRes = 0,
         audioToSpeak = "他在路上拾到一个钱包交给了警察。"
@@ -278,7 +278,7 @@ val bab244Stage6Part2Exercises = listOf(
         targetTranslation = "Para ahli menganjurkan menjaga pola makan seimbang setiap hari.",
         targetHanzi = "专家 主张 每天 保持 均衡 饮食",
         targetPinyin = "Zhuānjiā zhǔzhāng měitiān bǎochí jūnhéng yǐnshí",
-        wordChips = listOf("专家:Zhuānjiā", "主张:zhǔzhāng", "每天:měitiān", "保持:bǎochí", "均衡:jūnhéng", "饮食:yǐnshí"),
+        wordChips = listOf("主张:zhǔzhāng", "保持:bǎochí", "专家:Zhuānjiā", "均衡:jūnhéng", "每天:měitiān", "饮食:yǐnshí"),
         correctAnswer = "专家,主张,每天,保持,均衡,饮食",
         audioToSpeak = "专家主张每天保持均衡饮食。"
     )

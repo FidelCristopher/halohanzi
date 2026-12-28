@@ -117,7 +117,7 @@ val bab262Stage4Part1Exercises = listOf(
         targetPinyin = "Měitiān qīngchén huánwèi gōngrén dōu rènzhēn qīngsǎo jiēdào",
         targetTranslation = "Setiap subuh petugas kebersihan menyapu jalanan dengan teliti.",
         sentenceWithBlank = "Setiap subuh petugas kebersihan menyapu jalanan dengan teliti. (arti 清扫 = ________)",
-        options = listOf("menyapu", "bahasa ibu", "tertulis", "profil singkat"),
+        options = listOf("menyapu", "tertulis", "profil singkat", "bahasa ibu"),
         correctAnswer = "menyapu",
         audioToSpeak = "每天清晨环卫工人都认真清扫街道。"
     ),
@@ -128,7 +128,7 @@ val bab262Stage4Part1Exercises = listOf(
         targetTranslation = "Setiap subuh petugas kebersihan menyapu jalanan dengan teliti.",
         targetHanzi = "每天 清晨 环卫 工人 都 认真 清扫 街道",
         targetPinyin = "Měitiān qīngchén huánwèi gōngrén dōu rènzhēn qīngsǎo jiēdào",
-        wordChips = listOf("每天:Měitiān", "清晨:qīngchén", "环卫:huánwèi", "工人:gōngrén", "都:dōu", "认真:rènzhēn", "清扫:qīngsǎo", "街道:jiēdào"),
+        wordChips = listOf("清扫:qīngsǎo", "每天:Měitiān", "工人:gōngrén", "清晨:qīngchén", "环卫:huánwèi", "认真:rènzhēn", "街道:jiēdào", "都:dōu"),
         correctAnswer = "每天,清晨,环卫,工人,都,认真,清扫,街道",
         illustrationRes = 0,
         audioToSpeak = "每天清晨环卫工人都认真清扫街道。"
@@ -140,7 +140,7 @@ val bab262Stage4Part1Exercises = listOf(
         targetTranslation = "Sebelum memakai AC di musim panas, ingat cuci filternya dulu.",
         targetHanzi = "夏天 使用 空调 前 记得 先 清洗 滤网",
         targetPinyin = "Xiàtiān shǐyòng kōngtiáo qián jìde xiān qīngxǐ lǜwǎng",
-        wordChips = listOf("夏天:Xiàtiān", "使用:shǐyòng", "空调:kōngtiáo", "前:qián", "记得:jìde", "先:xiān", "清洗:qīngxǐ", "滤网:lǜwǎng"),
+        wordChips = listOf("先:xiān", "空调:kōngtiáo", "记得:jìde", "清洗:qīngxǐ", "使用:shǐyòng", "滤网:lǜwǎng", "前:qián", "夏天:Xiàtiān"),
         correctAnswer = "夏天,使用,空调,前,记得,先,清洗,滤网",
         audioToSpeak = "夏天使用空调前记得先清洗滤网。"
     )
@@ -255,7 +255,7 @@ val bab262Stage4Part2Exercises = listOf(
         targetPinyin = "Kāixué qián māma dàiwǒ qù shūdiàn mǎixīn wénjù",
         targetTranslation = "Sebelum masuk sekolah, Ibu mengajak saya membeli alat tulis baru.",
         sentenceWithBlank = "Sebelum masuk sekolah, Ibu mengajak saya membeli alat tulis baru. (arti 清洗 = ________)",
-        options = listOf("mencuci bersih", "bahasa ibu", "tertulis", "profil singkat"),
+        options = listOf("bahasa ibu", "tertulis", "profil singkat", "mencuci bersih"),
         correctAnswer = "mencuci bersih",
         audioToSpeak = "开学前妈妈带我去书店买新文具。"
     ),
@@ -266,7 +266,7 @@ val bab262Stage4Part2Exercises = listOf(
         targetTranslation = "Sebelum masuk sekolah, Ibu mengajak saya membeli alat tulis baru.",
         targetHanzi = "开学 前 妈妈 带我 去 书店 买新 文具",
         targetPinyin = "Kāixué qián māma dàiwǒ qù shūdiàn mǎixīn wénjù",
-        wordChips = listOf("开学:Kāixué", "前:qián", "妈妈:māma", "带我:dàiwǒ", "去:qù", "书店:shūdiàn", "买新:mǎixīn", "文具:wénjù"),
+        wordChips = listOf("文具:wénjù", "前:qián", "书店:shūdiàn", "带我:dàiwǒ", "去:qù", "买新:mǎixīn", "开学:Kāixué", "妈妈:māma"),
         correctAnswer = "开学,前,妈妈,带我,去,书店,买新,文具",
         illustrationRes = 0,
         audioToSpeak = "开学前妈妈带我去书店买新文具。"
@@ -278,7 +278,7 @@ val bab262Stage4Part2Exercises = listOf(
         targetTranslation = "Sebelum dimakan, buah harus dicuci bersih dengan air mengalir.",
         targetHanzi = "水果 吃 之前 要用 流动 清水 彻底 清洗",
         targetPinyin = "Shuǐguǒ chī zhīqián yàoyòng liúdòng qīngshuǐ chèdǐ qīngxǐ",
-        wordChips = listOf("水果:Shuǐguǒ", "吃:chī", "之前:zhīqián", "要用:yàoyòng", "流动:liúdòng", "清水:qīngshuǐ", "彻底:chèdǐ", "清洗:qīngxǐ"),
+        wordChips = listOf("清洗:qīngxǐ", "要用:yàoyòng", "清水:qīngshuǐ", "水果:Shuǐguǒ", "吃:chī", "之前:zhīqián", "流动:liúdòng", "彻底:chèdǐ"),
         correctAnswer = "水果,吃,之前,要用,流动,清水,彻底,清洗",
         audioToSpeak = "水果吃之前要用流动清水彻底清洗。"
     )

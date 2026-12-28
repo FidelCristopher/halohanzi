@@ -117,7 +117,7 @@ val bab252Stage4Part1Exercises = listOf(
         targetPinyin = "Wēnnuǎnde yángguāng tòuguò chuānghu zhào zài shūzhuō shàng",
         targetTranslation = "Sinar matahari hangat menembus jendela menyinari meja belajar.",
         sentenceWithBlank = "Sinar matahari hangat menembus jendela menyinari meja belajar. (arti 透过 = ________)",
-        options = listOf("melalui", "memantau", "mengawasi", "transparan"),
+        options = listOf("melalui", "mengawasi", "memantau", "transparan"),
         correctAnswer = "melalui",
         audioToSpeak = "温暖的阳光透过窗户照在书桌上。"
     ),
@@ -128,7 +128,7 @@ val bab252Stage4Part1Exercises = listOf(
         targetTranslation = "Sinar matahari hangat menembus jendela menyinari meja belajar.",
         targetHanzi = "温暖的 阳光 透过 窗户 照 在 书桌 上",
         targetPinyin = "Wēnnuǎnde yángguāng tòuguò chuānghu zhào zài shūzhuō shàng",
-        wordChips = listOf("温暖的:Wēnnuǎnde", "阳光:yángguāng", "透过:tòuguò", "窗户:chuānghu", "照:zhào", "在:zài", "书桌:shūzhuō", "上:shàng"),
+        wordChips = listOf("上:shàng", "在:zài", "温暖的:Wēnnuǎnde", "书桌:shūzhuō", "照:zhào", "阳光:yángguāng", "透过:tòuguò", "窗户:chuānghu"),
         correctAnswer = "温暖的,阳光,透过,窗户,照,在,书桌,上",
         illustrationRes = 0,
         audioToSpeak = "温暖的阳光透过窗户照在书桌上。"
@@ -140,7 +140,7 @@ val bab252Stage4Part1Exercises = listOf(
         targetTranslation = "Sutradara lebih dulu mengungkapkan sebagian alur film barunya.",
         targetHanzi = "导演 提前 透露 了新 电影 的 部分 剧情",
         targetPinyin = "Dǎoyǎn tíqián tòulù lexīn diànyǐng de bùfen jùqíng",
-        wordChips = listOf("导演:Dǎoyǎn", "提前:tíqián", "透露:tòulù", "了新:lexīn", "电影:diànyǐng", "的:de", "部分:bùfen", "剧情:jùqíng"),
+        wordChips = listOf("提前:tíqián", "电影:diànyǐng", "部分:bùfen", "剧情:jùqíng", "导演:Dǎoyǎn", "透露:tòulù", "的:de", "了新:lexīn"),
         correctAnswer = "导演,提前,透露,了新,电影,的,部分,剧情",
         audioToSpeak = "导演提前透露了新电影的部分剧情。"
     )
@@ -255,7 +255,7 @@ val bab252Stage4Part2Exercises = listOf(
         targetPinyin = "Wàimiànde dàyǔ bǎtā de xiézi lín tòu le",
         targetTranslation = "Hujan deras di luar membuat sepatunya basah kuyup menembus ke dalam.",
         sentenceWithBlank = "Hujan deras di luar membuat sepatunya basah kuyup menembus ke dalam. (arti 透露 = ________)",
-        options = listOf("mengungkapkan", "memantau", "mengawasi", "transparan"),
+        options = listOf("memantau", "transparan", "mengungkapkan", "mengawasi"),
         correctAnswer = "mengungkapkan",
         audioToSpeak = "外面的大雨把他的鞋子淋透了。"
     ),
@@ -266,7 +266,7 @@ val bab252Stage4Part2Exercises = listOf(
         targetTranslation = "Hujan deras di luar membuat sepatunya basah kuyup menembus ke dalam.",
         targetHanzi = "外面的 大雨 把他 的 鞋子 淋 透 了",
         targetPinyin = "Wàimiànde dàyǔ bǎtā de xiézi lín tòu le",
-        wordChips = listOf("外面的:Wàimiànde", "大雨:dàyǔ", "把他:bǎtā", "的:de", "鞋子:xiézi", "淋:lín", "透:tòu", "了:le"),
+        wordChips = listOf("淋:lín", "大雨:dàyǔ", "鞋子:xiézi", "把他:bǎtā", "外面的:Wàimiànde", "透:tòu", "了:le", "的:de"),
         correctAnswer = "外面的,大雨,把他,的,鞋子,淋,透,了",
         illustrationRes = 0,
         audioToSpeak = "外面的大雨把他的鞋子淋透了。"
@@ -278,7 +278,7 @@ val bab252Stage4Part2Exercises = listOf(
         targetTranslation = "Tenang saja, saya pasti tidak akan membocorkan rahasiamu.",
         targetHanzi = "请 放心 我 绝对 不会 透露 你的 秘密",
         targetPinyin = "Qǐng fàngxīn wǒ juéduì búhuì tòulù nǐde mìmì",
-        wordChips = listOf("请:Qǐng", "放心:fàngxīn", "我:wǒ", "绝对:juéduì", "不会:búhuì", "透露:tòulù", "你的:nǐde", "秘密:mìmì"),
+        wordChips = listOf("透露:tòulù", "你的:nǐde", "我:wǒ", "请:Qǐng", "秘密:mìmì", "放心:fàngxīn", "绝对:juéduì", "不会:búhuì"),
         correctAnswer = "请,放心,我,绝对,不会,透露,你的,秘密",
         audioToSpeak = "请放心我绝对不会透露你的秘密。"
     )

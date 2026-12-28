@@ -117,7 +117,7 @@ val bab241Stage1Part1Exercises = listOf(
         targetPinyin = "Dàjiā fēngōng míngquè gōngzuò xiàolǜ tígāo hěnduō",
         targetTranslation = "Pembagian kerja semua orang jelas sehingga efisiensi meningkat pesat.",
         sentenceWithBlank = "Pembagian kerja semua orang jelas sehingga efisiensi meningkat pesat. (arti 分工 = ________)",
-        options = listOf("pembagian kerja", "berkoordinasi", "pengawas", "meninjau"),
+        options = listOf("berkoordinasi", "pembagian kerja", "pengawas", "meninjau"),
         correctAnswer = "pembagian kerja",
         audioToSpeak = "大家分工明确工作效率提高很多。"
     ),
@@ -128,7 +128,7 @@ val bab241Stage1Part1Exercises = listOf(
         targetTranslation = "Pembagian kerja semua orang jelas sehingga efisiensi meningkat pesat.",
         targetHanzi = "大家 分工 明确 工作 效率 提高 很多",
         targetPinyin = "Dàjiā fēngōng míngquè gōngzuò xiàolǜ tígāo hěnduō",
-        wordChips = listOf("大家:Dàjiā", "分工:fēngōng", "明确:míngquè", "工作:gōngzuò", "效率:xiàolǜ", "提高:tígāo", "很多:hěnduō"),
+        wordChips = listOf("工作:gōngzuò", "明确:míngquè", "大家:Dàjiā", "提高:tígāo", "分工:fēngōng", "效率:xiàolǜ", "很多:hěnduō"),
         correctAnswer = "大家,分工,明确,工作,效率,提高,很多",
         illustrationRes = 0,
         audioToSpeak = "大家分工明确工作效率提高很多。"
@@ -140,7 +140,7 @@ val bab241Stage1Part1Exercises = listOf(
         targetTranslation = "Kita perlu mengoordinasikan waktu rapat lebih awal.",
         targetHanzi = "我们 需要 提前 协调 好 会议 时间",
         targetPinyin = "Wǒmen xūyào tíqián xiétiáo hǎo huìyì shíjiān",
-        wordChips = listOf("我们:Wǒmen", "需要:xūyào", "提前:tíqián", "协调:xiétiáo", "好:hǎo", "会议:huìyì", "时间:shíjiān"),
+        wordChips = listOf("提前:tíqián", "需要:xūyào", "会议:huìyì", "好:hǎo", "我们:Wǒmen", "时间:shíjiān", "协调:xiétiáo"),
         correctAnswer = "我们,需要,提前,协调,好,会议,时间",
         audioToSpeak = "我们需要提前协调好会议时间。"
     )
@@ -255,7 +255,7 @@ val bab241Stage1Part2Exercises = listOf(
         targetPinyin = "Qǐngjià qián yào xiān gàosu bùmén zhǔguǎn",
         targetTranslation = "Sebelum izin cuti, harus memberi tahu kepala bagian dulu.",
         sentenceWithBlank = "Sebelum izin cuti, harus memberi tahu kepala bagian dulu. (arti 协调 = ________)",
-        options = listOf("berkoordinasi", "pembagian kerja", "pengawas", "meninjau"),
+        options = listOf("pengawas", "pembagian kerja", "berkoordinasi", "meninjau"),
         correctAnswer = "berkoordinasi",
         audioToSpeak = "请假前要先告诉部门主管。"
     ),
@@ -266,7 +266,7 @@ val bab241Stage1Part2Exercises = listOf(
         targetTranslation = "Sebelum izin cuti, harus memberi tahu kepala bagian dulu.",
         targetHanzi = "请假 前 要 先 告诉 部门 主管",
         targetPinyin = "Qǐngjià qián yào xiān gàosu bùmén zhǔguǎn",
-        wordChips = listOf("请假:Qǐngjià", "前:qián", "要:yào", "先:xiān", "告诉:gàosu", "部门:bùmén", "主管:zhǔguǎn"),
+        wordChips = listOf("请假:Qǐngjià", "先:xiān", "前:qián", "部门:bùmén", "告诉:gàosu", "主管:zhǔguǎn", "要:yào"),
         correctAnswer = "请假,前,要,先,告诉,部门,主管",
         illustrationRes = 0,
         audioToSpeak = "请假前要先告诉部门主管。"
@@ -278,7 +278,7 @@ val bab241Stage1Part2Exercises = listOf(
         targetTranslation = "Koordinasi antartim harus lancar agar tugas dapat selesai.",
         targetHanzi = "团队 之间 协调 顺畅 任务 才能 完成",
         targetPinyin = "Tuánduì zhījiān xiétiáo shùnchàng rènwu cáinéng wánchéng",
-        wordChips = listOf("团队:Tuánduì", "之间:zhījiān", "协调:xiétiáo", "顺畅:shùnchàng", "任务:rènwu", "才能:cáinéng", "完成:wánchéng"),
+        wordChips = listOf("团队:Tuánduì", "完成:wánchéng", "才能:cáinéng", "之间:zhījiān", "顺畅:shùnchàng", "任务:rènwu", "协调:xiétiáo"),
         correctAnswer = "团队,之间,协调,顺畅,任务,才能,完成",
         audioToSpeak = "团队之间协调顺畅任务才能完成。"
     )

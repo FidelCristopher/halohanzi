@@ -117,7 +117,7 @@ val bab270Stage4Part1Exercises = listOf(
         targetPinyin = "Xiǎogǒu zài lǜyóuyóu de cǎopíng shàng huānkuàide bēnpǎo",
         targetTranslation = "Anak anjing berlari riang di atas rumput yang hijau segar.",
         sentenceWithBlank = "Anak anjing berlari riang di atas rumput yang hijau segar. (arti 奔跑 = ________)",
-        options = listOf("berlari kencang", "mengoptimalkan", "evolusi", "sangat besar"),
+        options = listOf("evolusi", "sangat besar", "mengoptimalkan", "berlari kencang"),
         correctAnswer = "berlari kencang",
         audioToSpeak = "小狗在绿油油的草坪上欢快地奔跑。"
     ),
@@ -128,7 +128,7 @@ val bab270Stage4Part1Exercises = listOf(
         targetTranslation = "Anak anjing berlari riang di atas rumput yang hijau segar.",
         targetHanzi = "小狗 在 绿油油 的 草坪 上 欢快地 奔跑",
         targetPinyin = "Xiǎogǒu zài lǜyóuyóu de cǎopíng shàng huānkuàide bēnpǎo",
-        wordChips = listOf("小狗:Xiǎogǒu", "在:zài", "绿油油:lǜyóuyóu", "的:de", "草坪:cǎopíng", "上:shàng", "欢快地:huānkuàide", "奔跑:bēnpǎo"),
+        wordChips = listOf("在:zài", "绿油油:lǜyóuyóu", "的:de", "小狗:Xiǎogǒu", "奔跑:bēnpǎo", "欢快地:huānkuàide", "草坪:cǎopíng", "上:shàng"),
         correctAnswer = "小狗,在,绿油油,的,草坪,上,欢快地,奔跑",
         illustrationRes = 0,
         audioToSpeak = "小狗在绿油油的草坪上欢快地奔跑。"
@@ -140,7 +140,7 @@ val bab270Stage4Part1Exercises = listOf(
         targetTranslation = "Jalan lurus dua ratus meter lalu belok kiri, toko buku langsung terlihat.",
         targetHanzi = "往前 走 两百米 向左 拐 就能 看到 书店",
         targetPinyin = "Wǎngqián zǒu liǎngbǎimǐ xiàngzuǒ guǎi jiùnéng kàndào shūdiàn",
-        wordChips = listOf("往前:Wǎngqián", "走:zǒu", "两百米:liǎngbǎimǐ", "向左:xiàngzuǒ", "拐:guǎi", "就能:jiùnéng", "看到:kàndào", "书店:shūdiàn"),
+        wordChips = listOf("拐:guǎi", "向左:xiàngzuǒ", "两百米:liǎngbǎimǐ", "走:zǒu", "往前:Wǎngqián", "就能:jiùnéng", "看到:kàndào", "书店:shūdiàn"),
         correctAnswer = "往前,走,两百米,向左,拐,就能,看到,书店",
         audioToSpeak = "往前走两百米向左拐就能看到书店。"
     )
@@ -255,7 +255,7 @@ val bab270Stage4Part2Exercises = listOf(
         targetPinyin = "Wǎnfàn hòuwǒ xǐhuan qù fùjìn shāngchǎng suíbiàn zhuànzhuàn",
         targetTranslation = "Setelah makan malam saya suka jalan-jalan santai di mal dekat sini.",
         sentenceWithBlank = "Setelah makan malam saya suka jalan-jalan santai di mal dekat sini. (arti 拐 = ________)",
-        options = listOf("berbelok", "mengoptimalkan", "evolusi", "sangat besar"),
+        options = listOf("evolusi", "berbelok", "sangat besar", "mengoptimalkan"),
         correctAnswer = "berbelok",
         audioToSpeak = "晚饭后我喜欢去附近商场随便转转。"
     ),
@@ -266,7 +266,7 @@ val bab270Stage4Part2Exercises = listOf(
         targetTranslation = "Setelah makan malam saya suka jalan-jalan santai di mal dekat sini.",
         targetHanzi = "晚饭 后我 喜欢 去 附近 商场 随便 转转",
         targetPinyin = "Wǎnfàn hòuwǒ xǐhuan qù fùjìn shāngchǎng suíbiàn zhuànzhuàn",
-        wordChips = listOf("晚饭:Wǎnfàn", "后我:hòuwǒ", "喜欢:xǐhuan", "去:qù", "附近:fùjìn", "商场:shāngchǎng", "随便:suíbiàn", "转转:zhuànzhuàn"),
+        wordChips = listOf("去:qù", "附近:fùjìn", "商场:shāngchǎng", "喜欢:xǐhuan", "转转:zhuànzhuàn", "后我:hòuwǒ", "随便:suíbiàn", "晚饭:Wǎnfàn"),
         correctAnswer = "晚饭,后我,喜欢,去,附近,商场,随便,转转",
         illustrationRes = 0,
         audioToSpeak = "晚饭后我喜欢去附近商场随便转转。"
@@ -278,7 +278,7 @@ val bab270Stage4Part2Exercises = listOf(
         targetTranslation = "Anak-anak berlari bebas di pantai menyambut angin laut.",
         targetHanzi = "孩子们 在 海滩 上 迎着 海风 自由 奔跑",
         targetPinyin = "Háizimen zài hǎitān shàng yíngzhe hǎifēng zìyóu bēnpǎo",
-        wordChips = listOf("孩子们:Háizimen", "在:zài", "海滩:hǎitān", "上:shàng", "迎着:yíngzhe", "海风:hǎifēng", "自由:zìyóu", "奔跑:bēnpǎo"),
+        wordChips = listOf("上:shàng", "迎着:yíngzhe", "在:zài", "奔跑:bēnpǎo", "海滩:hǎitān", "海风:hǎifēng", "自由:zìyóu", "孩子们:Háizimen"),
         correctAnswer = "孩子们,在,海滩,上,迎着,海风,自由,奔跑",
         audioToSpeak = "孩子们在海滩上迎着海风自由奔跑。"
     )

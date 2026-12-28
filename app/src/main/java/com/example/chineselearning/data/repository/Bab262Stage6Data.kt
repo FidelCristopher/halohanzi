@@ -117,7 +117,7 @@ val bab262Stage6Part1Exercises = listOf(
         targetPinyin = "Dìdi xiànzài zài wàidì shàng dàxué niànshū",
         targetTranslation = "Adik laki-laki sekarang sedang kuliah di luar kota.",
         sentenceWithBlank = "Adik laki-laki sekarang sedang kuliah di luar kota. (arti 念书 = ________)",
-        options = listOf("bersekolah", "bahasa ibu", "tertulis", "profil singkat"),
+        options = listOf("bersekolah", "bahasa ibu", "profil singkat", "tertulis"),
         correctAnswer = "bersekolah",
         audioToSpeak = "弟弟现在在外地上大学念书。"
     ),
@@ -128,7 +128,7 @@ val bab262Stage6Part1Exercises = listOf(
         targetTranslation = "Adik laki-laki sekarang sedang kuliah di luar kota.",
         targetHanzi = "弟弟 现在 在 外地 上 大学 念书",
         targetPinyin = "Dìdi xiànzài zài wàidì shàng dàxué niànshū",
-        wordChips = listOf("弟弟:Dìdi", "现在:xiànzài", "在:zài", "外地:wàidì", "上:shàng", "大学:dàxué", "念书:niànshū"),
+        wordChips = listOf("在:zài", "上:shàng", "大学:dàxué", "弟弟:Dìdi", "念书:niànshū", "现在:xiànzài", "外地:wàidì"),
         correctAnswer = "弟弟,现在,在,外地,上,大学,念书",
         illustrationRes = 0,
         audioToSpeak = "弟弟现在在外地上大学念书。"
@@ -140,7 +140,7 @@ val bab262Stage6Part1Exercises = listOf(
         targetTranslation = "Meski awal merintis usaha sangat berat, kami berhasil bertahan.",
         targetHanzi = "虽然 创业 初期很 艰难 但 我们 坚持 下来了",
         targetPinyin = "Suīrán chuàngyè chūqīhěn jiānnán dàn wǒmen jiānchí xiàláile",
-        wordChips = listOf("虽然:Suīrán", "创业:chuàngyè", "初期很:chūqīhěn", "艰难:jiānnán", "但:dàn", "我们:wǒmen", "坚持:jiānchí", "下来了:xiàláile"),
+        wordChips = listOf("下来了:xiàláile", "艰难:jiānnán", "初期很:chūqīhěn", "坚持:jiānchí", "创业:chuàngyè", "虽然:Suīrán", "但:dàn", "我们:wǒmen"),
         correctAnswer = "虽然,创业,初期很,艰难,但,我们,坚持,下来了",
         audioToSpeak = "虽然创业初期很艰难但我们坚持下来了。"
     )
@@ -255,7 +255,7 @@ val bab262Stage6Part2Exercises = listOf(
         targetPinyin = "Dōngtiān kōngqì gānzào yào zhùyì zuòhǎo miànbù bǎoshī",
         targetTranslation = "Udara musim dingin kering, ingat jaga kelembapan kulit wajah.",
         sentenceWithBlank = "Udara musim dingin kering, ingat jaga kelembapan kulit wajah. (arti 艰难 = ________)",
-        options = listOf("berat dan sulit", "bahasa ibu", "tertulis", "profil singkat"),
+        options = listOf("bahasa ibu", "tertulis", "profil singkat", "berat dan sulit"),
         correctAnswer = "berat dan sulit",
         audioToSpeak = "冬天空气干燥要注意做好面部保湿。"
     ),
@@ -266,7 +266,7 @@ val bab262Stage6Part2Exercises = listOf(
         targetTranslation = "Udara musim dingin kering, ingat jaga kelembapan kulit wajah.",
         targetHanzi = "冬天 空气 干燥 要 注意 做好 面部 保湿",
         targetPinyin = "Dōngtiān kōngqì gānzào yào zhùyì zuòhǎo miànbù bǎoshī",
-        wordChips = listOf("冬天:Dōngtiān", "空气:kōngqì", "干燥:gānzào", "要:yào", "注意:zhùyì", "做好:zuòhǎo", "面部:miànbù", "保湿:bǎoshī"),
+        wordChips = listOf("冬天:Dōngtiān", "注意:zhùyì", "面部:miànbù", "干燥:gānzào", "保湿:bǎoshī", "要:yào", "空气:kōngqì", "做好:zuòhǎo"),
         correctAnswer = "冬天,空气,干燥,要,注意,做好,面部,保湿",
         illustrationRes = 0,
         audioToSpeak = "冬天空气干燥要注意做好面部保湿。"
@@ -278,7 +278,7 @@ val bab262Stage6Part2Exercises = listOf(
         targetTranslation = "Belajar dengan giat adalah jalan paling mantap mengubah masa depan.",
         targetHanzi = "好好 念书 是 改变 未来 最 稳妥的 道路",
         targetPinyin = "Hǎohāo niànshū shì gǎibiàn wèilái zuì wěntuǒde dàolù",
-        wordChips = listOf("好好:Hǎohāo", "念书:niànshū", "是:shì", "改变:gǎibiàn", "未来:wèilái", "最:zuì", "稳妥的:wěntuǒde", "道路:dàolù"),
+        wordChips = listOf("改变:gǎibiàn", "是:shì", "好好:Hǎohāo", "未来:wèilái", "道路:dàolù", "稳妥的:wěntuǒde", "最:zuì", "念书:niànshū"),
         correctAnswer = "好好,念书,是,改变,未来,最,稳妥的,道路",
         audioToSpeak = "好好念书是改变未来最稳妥的道路。"
     )

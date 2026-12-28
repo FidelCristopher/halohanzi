@@ -117,7 +117,7 @@ val bab251Stage1Part1Exercises = listOf(
         targetPinyin = "Àihù gōnggòng huánjìng shì měigè gōngmín de zérèn",
         targetTranslation = "Menjaga lingkungan umum adalah tanggung jawab setiap warga negara.",
         sentenceWithBlank = "Menjaga lingkungan umum adalah tanggung jawab setiap warga negara. (arti 公民 = ________)",
-        options = listOf("warga negara", "demokrasi", "setara", "terpilih"),
+        options = listOf("setara", "demokrasi", "terpilih", "warga negara"),
         correctAnswer = "warga negara",
         audioToSpeak = "爱护公共环境是每个公民的责任。"
     ),
@@ -128,7 +128,7 @@ val bab251Stage1Part1Exercises = listOf(
         targetTranslation = "Menjaga lingkungan umum adalah tanggung jawab setiap warga negara.",
         targetHanzi = "爱护 公共 环境 是 每个 公民 的 责任",
         targetPinyin = "Àihù gōnggòng huánjìng shì měigè gōngmín de zérèn",
-        wordChips = listOf("爱护:Àihù", "公共:gōnggòng", "环境:huánjìng", "是:shì", "每个:měigè", "公民:gōngmín", "的:de", "责任:zérèn"),
+        wordChips = listOf("公民:gōngmín", "环境:huánjìng", "责任:zérèn", "爱护:Àihù", "公共:gōnggòng", "是:shì", "每个:měigè", "的:de"),
         correctAnswer = "爱护,公共,环境,是,每个,公民,的,责任",
         illustrationRes = 0,
         audioToSpeak = "爱护公共环境是每个公民的责任。"
@@ -140,7 +140,7 @@ val bab251Stage1Part1Exercises = listOf(
         targetTranslation = "Suasana diskusi tim kami sangat demokratis.",
         targetHanzi = "我们 团队 讨论 问题 的 气氛 非常 民主",
         targetPinyin = "Wǒmen tuánduì tǎolùn wèntí de qìfēn fēicháng mínzhǔ",
-        wordChips = listOf("我们:Wǒmen", "团队:tuánduì", "讨论:tǎolùn", "问题:wèntí", "的:de", "气氛:qìfēn", "非常:fēicháng", "民主:mínzhǔ"),
+        wordChips = listOf("团队:tuánduì", "的:de", "我们:Wǒmen", "气氛:qìfēn", "民主:mínzhǔ", "讨论:tǎolùn", "问题:wèntí", "非常:fēicháng"),
         correctAnswer = "我们,团队,讨论,问题,的,气氛,非常,民主",
         audioToSpeak = "我们团队讨论问题的气氛非常民主。"
     )
@@ -255,7 +255,7 @@ val bab251Stage1Part2Exercises = listOf(
         targetPinyin = "Péngyou zhījiān yīnggāi hùxiāng zūnzhòng píngděng xiāngchǔ",
         targetTranslation = "Antarteman harus saling menghormati dan bergaul setara.",
         sentenceWithBlank = "Antarteman harus saling menghormati dan bergaul setara. (arti 民主 = ________)",
-        options = listOf("demokrasi", "warga negara", "setara", "terpilih"),
+        options = listOf("warga negara", "demokrasi", "terpilih", "setara"),
         correctAnswer = "demokrasi",
         audioToSpeak = "朋友之间应该互相尊重平等相处。"
     ),
@@ -266,7 +266,7 @@ val bab251Stage1Part2Exercises = listOf(
         targetTranslation = "Antarteman harus saling menghormati dan bergaul setara.",
         targetHanzi = "朋友 之间 应该 互相 尊重 平等 相处",
         targetPinyin = "Péngyou zhījiān yīnggāi hùxiāng zūnzhòng píngděng xiāngchǔ",
-        wordChips = listOf("朋友:Péngyou", "之间:zhījiān", "应该:yīnggāi", "互相:hùxiāng", "尊重:zūnzhòng", "平等:píngděng", "相处:xiāngchǔ"),
+        wordChips = listOf("互相:hùxiāng", "应该:yīnggāi", "相处:xiāngchǔ", "之间:zhījiān", "朋友:Péngyou", "平等:píngděng", "尊重:zūnzhòng"),
         correctAnswer = "朋友,之间,应该,互相,尊重,平等,相处",
         illustrationRes = 0,
         audioToSpeak = "朋友之间应该互相尊重平等相处。"
@@ -278,7 +278,7 @@ val bab251Stage1Part2Exercises = listOf(
         targetTranslation = "Setiap orang memiliki kesempatan pendidikan yang setara.",
         targetHanzi = "每个 人 都 享有 平等 的 受教育 机会",
         targetPinyin = "Měigè rén dōu xiǎngyǒu píngděng de shòujiàoyù jīhuì",
-        wordChips = listOf("每个:Měigè", "人:rén", "都:dōu", "享有:xiǎngyǒu", "平等:píngděng", "的:de", "受教育:shòujiàoyù", "机会:jīhuì"),
+        wordChips = listOf("都:dōu", "受教育:shòujiàoyù", "平等:píngděng", "享有:xiǎngyǒu", "每个:Měigè", "人:rén", "的:de", "机会:jīhuì"),
         correctAnswer = "每个,人,都,享有,平等,的,受教育,机会",
         audioToSpeak = "每个人都享有平等的受教育机会。"
     )

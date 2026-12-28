@@ -117,7 +117,7 @@ val bab271Stage4Part1Exercises = listOf(
         targetPinyin = "Gōngjiāochē shàngqǐng yōuxiān gěi lǎorén hé yùnfù ràngzuò",
         targetTranslation = "Di dalam bus mohon utamakan memberi kursi kepada lansia dan ibu hamil.",
         sentenceWithBlank = "Di dalam bus mohon utamakan memberi kursi kepada lansia dan ibu hamil. (arti 优先 = ________)",
-        options = listOf("prioritas", "poin utama", "unsur penting", "menimbang"),
+        options = listOf("poin utama", "unsur penting", "menimbang", "prioritas"),
         correctAnswer = "prioritas",
         audioToSpeak = "公交车上请优先给老人和孕妇让座。"
     ),
@@ -128,7 +128,7 @@ val bab271Stage4Part1Exercises = listOf(
         targetTranslation = "Di dalam bus mohon utamakan memberi kursi kepada lansia dan ibu hamil.",
         targetHanzi = "公交车 上请 优先 给 老人 和 孕妇 让座",
         targetPinyin = "Gōngjiāochē shàngqǐng yōuxiān gěi lǎorén hé yùnfù ràngzuò",
-        wordChips = listOf("公交车:Gōngjiāochē", "上请:shàngqǐng", "优先:yōuxiān", "给:gěi", "老人:lǎorén", "和:hé", "孕妇:yùnfù", "让座:ràngzuò"),
+        wordChips = listOf("上请:shàngqǐng", "孕妇:yùnfù", "和:hé", "公交车:Gōngjiāochē", "老人:lǎorén", "让座:ràngzuò", "优先:yōuxiān", "给:gěi"),
         correctAnswer = "公交车,上请,优先,给,老人,和,孕妇,让座",
         illustrationRes = 0,
         audioToSpeak = "公交车上请优先给老人和孕妇让座。"
@@ -140,7 +140,7 @@ val bab271Stage4Part1Exercises = listOf(
         targetTranslation = "Hingga siang ini sudah ada dua ribu orang mendaftar acara.",
         targetHanzi = "截至 今天 中午 已有 两千人 报名 参加 活动",
         targetPinyin = "Jiézhì jīntiān zhōngwǔ yǐyǒu liǎngqiānrén bàomíng cānjiā huódòng",
-        wordChips = listOf("截至:Jiézhì", "今天:jīntiān", "中午:zhōngwǔ", "已有:yǐyǒu", "两千人:liǎngqiānrén", "报名:bàomíng", "参加:cānjiā", "活动:huódòng"),
+        wordChips = listOf("截至:Jiézhì", "参加:cānjiā", "两千人:liǎngqiānrén", "报名:bàomíng", "活动:huódòng", "今天:jīntiān", "已有:yǐyǒu", "中午:zhōngwǔ"),
         correctAnswer = "截至,今天,中午,已有,两千人,报名,参加,活动",
         audioToSpeak = "截至今天中午已有两千人报名参加活动。"
     )
@@ -255,7 +255,7 @@ val bab271Stage4Part2Exercises = listOf(
         targetPinyin = "Liánghǎo shuìmián hé dì'èrtiān de xiàolǜ mìqiè guānlián",
         targetTranslation = "Tidur yang baik berkaitan erat dengan efisiensi keesokan harinya.",
         sentenceWithBlank = "Tidur yang baik berkaitan erat dengan efisiensi keesokan harinya. (arti 关联 = ________)",
-        options = listOf("berkaitan", "poin utama", "unsur penting", "menimbang"),
+        options = listOf("berkaitan", "menimbang", "poin utama", "unsur penting"),
         correctAnswer = "berkaitan",
         audioToSpeak = "良好睡眠和第二天的效率密切关联。"
     ),
@@ -266,7 +266,7 @@ val bab271Stage4Part2Exercises = listOf(
         targetTranslation = "Tidur yang baik berkaitan erat dengan efisiensi keesokan harinya.",
         targetHanzi = "良好 睡眠 和 第二天 的 效率 密切 关联",
         targetPinyin = "Liánghǎo shuìmián hé dì'èrtiān de xiàolǜ mìqiè guānlián",
-        wordChips = listOf("良好:Liánghǎo", "睡眠:shuìmián", "和:hé", "第二天:dì'èrtiān", "的:de", "效率:xiàolǜ", "密切:mìqiè", "关联:guānlián"),
+        wordChips = listOf("良好:Liánghǎo", "的:de", "效率:xiàolǜ", "第二天:dì'èrtiān", "密切:mìqiè", "睡眠:shuìmián", "和:hé", "关联:guānlián"),
         correctAnswer = "良好,睡眠,和,第二天,的,效率,密切,关联",
         illustrationRes = 0,
         audioToSpeak = "良好睡眠和第二天的效率密切关联。"
@@ -278,7 +278,7 @@ val bab271Stage4Part2Exercises = listOf(
         targetTranslation = "Saat naik pesawat, anggota dapat menikmati prioritas naik lebih dulu.",
         targetHanzi = "办理 登机 时 会员 可以 享受 优先 登机",
         targetPinyin = "Bànlǐ dēngjī shí huìyuán kěyǐ xiǎngshòu yōuxiān dēngjī",
-        wordChips = listOf("办理:Bànlǐ", "登机:dēngjī", "时:shí", "会员:huìyuán", "可以:kěyǐ", "享受:xiǎngshòu", "优先:yōuxiān", "登机:dēngjī"),
+        wordChips = listOf("可以:kěyǐ", "登机:dēngjī", "办理:Bànlǐ", "会员:huìyuán", "登机:dēngjī", "优先:yōuxiān", "享受:xiǎngshòu", "时:shí"),
         correctAnswer = "办理,登机,时,会员,可以,享受,优先,登机",
         audioToSpeak = "办理登机时会员可以享受优先登机。"
     )

@@ -117,7 +117,7 @@ val bab245Stage2Part1Exercises = listOf(
         targetPinyin = "Chūnjié qījiān chāoshì shūcài shuǐguǒ gōngyìng chōngzú",
         targetTranslation = "Selama Imlek, pasokan sayur dan buah di supermarket sangat mencukupi.",
         sentenceWithBlank = "Selama Imlek, pasokan sayur dan buah di supermarket sangat mencukupi. (arti 供应 = ________)",
-        options = listOf("memasok", "gudang", "menyimpan persediaan", "menyimpan data"),
+        options = listOf("menyimpan persediaan", "memasok", "menyimpan data", "gudang"),
         correctAnswer = "memasok",
         audioToSpeak = "春节期间超市蔬菜水果供应充足。"
     ),
@@ -128,7 +128,7 @@ val bab245Stage2Part1Exercises = listOf(
         targetTranslation = "Selama Imlek, pasokan sayur dan buah di supermarket sangat mencukupi.",
         targetHanzi = "春节 期间 超市 蔬菜 水果 供应 充足",
         targetPinyin = "Chūnjié qījiān chāoshì shūcài shuǐguǒ gōngyìng chōngzú",
-        wordChips = listOf("春节:Chūnjié", "期间:qījiān", "超市:chāoshì", "蔬菜:shūcài", "水果:shuǐguǒ", "供应:gōngyìng", "充足:chōngzú"),
+        wordChips = listOf("水果:shuǐguǒ", "超市:chāoshì", "春节:Chūnjié", "蔬菜:shūcài", "期间:qījiān", "充足:chōngzú", "供应:gōngyìng"),
         correctAnswer = "春节,期间,超市,蔬菜,水果,供应,充足",
         illustrationRes = 0,
         audioToSpeak = "春节期间超市蔬菜水果供应充足。"
@@ -140,7 +140,7 @@ val bab245Stage2Part1Exercises = listOf(
         targetTranslation = "Pembangkit listrik ini menyediakan pasokan listrik untuk kota sekitar.",
         targetHanzi = "这座 发电厂 为 附近 城市 供给 电力",
         targetPinyin = "Zhèzuò fādiànchǎng wèi fùjìn chéngshì gōngjǐ diànlì",
-        wordChips = listOf("这座:Zhèzuò", "发电厂:fādiànchǎng", "为:wèi", "附近:fùjìn", "城市:chéngshì", "供给:gōngjǐ", "电力:diànlì"),
+        wordChips = listOf("这座:Zhèzuò", "电力:diànlì", "发电厂:fādiànchǎng", "供给:gōngjǐ", "为:wèi", "附近:fùjìn", "城市:chéngshì"),
         correctAnswer = "这座,发电厂,为,附近,城市,供给,电力",
         audioToSpeak = "这座发电厂为附近城市供给电力。"
     )
@@ -255,7 +255,7 @@ val bab245Stage2Part2Exercises = listOf(
         targetPinyin = "Guǎndào bǎ qīngjiéde zìláishuǐ shūsòng dào měijiā měihù",
         targetTranslation = "Pipa menyalurkan air bersih ke setiap rumah tangga.",
         sentenceWithBlank = "Pipa menyalurkan air bersih ke setiap rumah tangga. (arti 供给 = ________)",
-        options = listOf("menyediakan pasokan", "gudang", "menyimpan persediaan", "menyimpan data"),
+        options = listOf("menyimpan persediaan", "menyediakan pasokan", "gudang", "menyimpan data"),
         correctAnswer = "menyediakan pasokan",
         audioToSpeak = "管道把清洁的自来水输送到每家每户。"
     ),
@@ -266,7 +266,7 @@ val bab245Stage2Part2Exercises = listOf(
         targetTranslation = "Pipa menyalurkan air bersih ke setiap rumah tangga.",
         targetHanzi = "管道 把 清洁的 自来水 输送 到 每家 每户",
         targetPinyin = "Guǎndào bǎ qīngjiéde zìláishuǐ shūsòng dào měijiā měihù",
-        wordChips = listOf("管道:Guǎndào", "把:bǎ", "清洁的:qīngjiéde", "自来水:zìláishuǐ", "输送:shūsòng", "到:dào", "每家:měijiā", "每户:měihù"),
+        wordChips = listOf("每户:měihù", "到:dào", "清洁的:qīngjiéde", "输送:shūsòng", "管道:Guǎndào", "自来水:zìláishuǐ", "把:bǎ", "每家:měijiā"),
         correctAnswer = "管道,把,清洁的,自来水,输送,到,每家,每户",
         illustrationRes = 0,
         audioToSpeak = "管道把清洁的自来水输送到每家每户。"
@@ -278,7 +278,7 @@ val bab245Stage2Part2Exercises = listOf(
         targetTranslation = "Hotel menyediakan air panas sepanjang hari dan sarapan gratis.",
         targetHanzi = "酒店 全天 供应 热水 和 免费 早餐",
         targetPinyin = "Jiǔdiàn quántiān gōngyìng rèshuǐ hé miǎnfèi zǎocān",
-        wordChips = listOf("酒店:Jiǔdiàn", "全天:quántiān", "供应:gōngyìng", "热水:rèshuǐ", "和:hé", "免费:miǎnfèi", "早餐:zǎocān"),
+        wordChips = listOf("全天:quántiān", "供应:gōngyìng", "早餐:zǎocān", "和:hé", "酒店:Jiǔdiàn", "免费:miǎnfèi", "热水:rèshuǐ"),
         correctAnswer = "酒店,全天,供应,热水,和,免费,早餐",
         audioToSpeak = "酒店全天供应热水和免费早餐。"
     )

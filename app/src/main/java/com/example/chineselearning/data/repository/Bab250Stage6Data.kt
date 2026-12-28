@@ -117,7 +117,7 @@ val bab250Stage6Part1Exercises = listOf(
         targetPinyin = "Dàjiā jiù zhège fāng'àn zhǎnkāi le jīliède zhēnglùn",
         targetTranslation = "Semua orang berdebat hangat mengenai rencana ini.",
         sentenceWithBlank = "Semua orang berdebat hangat mengenai rencana ini. (arti 争论 = ________)",
-        options = listOf("berdebat", "perdamaian", "harmonis", "lembut"),
+        options = listOf("berdebat", "lembut", "perdamaian", "harmonis"),
         correctAnswer = "berdebat",
         audioToSpeak = "大家就这个方案展开了激烈的争论。"
     ),
@@ -128,7 +128,7 @@ val bab250Stage6Part1Exercises = listOf(
         targetTranslation = "Semua orang berdebat hangat mengenai rencana ini.",
         targetHanzi = "大家 就 这个 方案 展开 了 激烈的 争论",
         targetPinyin = "Dàjiā jiù zhège fāng'àn zhǎnkāi le jīliède zhēnglùn",
-        wordChips = listOf("大家:Dàjiā", "就:jiù", "这个:zhège", "方案:fāng'àn", "展开:zhǎnkāi", "了:le", "激烈的:jīliède", "争论:zhēnglùn"),
+        wordChips = listOf("这个:zhège", "方案:fāng'àn", "就:jiù", "展开:zhǎnkāi", "激烈的:jīliède", "了:le", "争论:zhēnglùn", "大家:Dàjiā"),
         correctAnswer = "大家,就,这个,方案,展开,了,激烈的,争论",
         illustrationRes = 0,
         audioToSpeak = "大家就这个方案展开了激烈的争论。"
@@ -140,7 +140,7 @@ val bab250Stage6Part1Exercises = listOf(
         targetTranslation = "Film baru ini menimbulkan cukup banyak kontroversi setelah tayang.",
         targetHanzi = "这部新 电影 上映 后 引起 了 不少 争议",
         targetPinyin = "Zhèbùxīn diànyǐng shàngyìng hòu yǐnqǐ le bùshǎo zhēngyì",
-        wordChips = listOf("这部新:Zhèbùxīn", "电影:diànyǐng", "上映:shàngyìng", "后:hòu", "引起:yǐnqǐ", "了:le", "不少:bùshǎo", "争议:zhēngyì"),
+        wordChips = listOf("争议:zhēngyì", "电影:diànyǐng", "后:hòu", "引起:yǐnqǐ", "上映:shàngyìng", "这部新:Zhèbùxīn", "不少:bùshǎo", "了:le"),
         correctAnswer = "这部新,电影,上映,后,引起,了,不少,争议",
         audioToSpeak = "这部新电影上映后引起了不少争议。"
     )
@@ -255,7 +255,7 @@ val bab250Stage6Part2Exercises = listOf(
         targetPinyin = "Gōngzuò zàimáng yě búyào hūlüè zìjǐ de shēntǐjiànkāng",
         targetTranslation = "Sesibuk apa pun bekerja, jangan abaikan kesehatan tubuh sendiri.",
         sentenceWithBlank = "Sesibuk apa pun bekerja, jangan abaikan kesehatan tubuh sendiri. (arti 争议 = ________)",
-        options = listOf("kontroversi", "perdamaian", "harmonis", "lembut"),
+        options = listOf("harmonis", "lembut", "kontroversi", "perdamaian"),
         correctAnswer = "kontroversi",
         audioToSpeak = "工作再忙也不要忽略自己的身体健康。"
     ),
@@ -266,7 +266,7 @@ val bab250Stage6Part2Exercises = listOf(
         targetTranslation = "Sesibuk apa pun bekerja, jangan abaikan kesehatan tubuh sendiri.",
         targetHanzi = "工作 再忙 也 不要 忽略 自己 的 身体健康",
         targetPinyin = "Gōngzuò zàimáng yě búyào hūlüè zìjǐ de shēntǐjiànkāng",
-        wordChips = listOf("工作:Gōngzuò", "再忙:zàimáng", "也:yě", "不要:búyào", "忽略:hūlüè", "自己:zìjǐ", "的:de", "身体健康:shēntǐjiànkāng"),
+        wordChips = listOf("也:yě", "的:de", "工作:Gōngzuò", "身体健康:shēntǐjiànkāng", "忽略:hūlüè", "再忙:zàimáng", "不要:búyào", "自己:zìjǐ"),
         correctAnswer = "工作,再忙,也,不要,忽略,自己,的,身体健康",
         illustrationRes = 0,
         audioToSpeak = "工作再忙也不要忽略自己的身体健康。"
@@ -278,7 +278,7 @@ val bab250Stage6Part2Exercises = listOf(
         targetTranslation = "Saat memeriksa tugas, jangan lewatkan detail yang mudah salah ini.",
         targetHanzi = "检查 作业 时别 忽略 这些 容易 错的 细节",
         targetPinyin = "Jiǎnchá zuòyè shíbié hūlüè zhèxiē róngyì cuòde xìjié",
-        wordChips = listOf("检查:Jiǎnchá", "作业:zuòyè", "时别:shíbié", "忽略:hūlüè", "这些:zhèxiē", "容易:róngyì", "错的:cuòde", "细节:xìjié"),
+        wordChips = listOf("错的:cuòde", "作业:zuòyè", "检查:Jiǎnchá", "细节:xìjié", "这些:zhèxiē", "忽略:hūlüè", "时别:shíbié", "容易:róngyì"),
         correctAnswer = "检查,作业,时别,忽略,这些,容易,错的,细节",
         audioToSpeak = "检查作业时别忽略这些容易错的细节。"
     )

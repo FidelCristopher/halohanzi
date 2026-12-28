@@ -117,7 +117,7 @@ val bab255Stage3Part1Exercises = listOf(
         targetPinyin = "Xiǎoqū diàntī lǐ tiēle yìzhāng tíngshuǐ wéixiū gōnggào",
         targetTranslation = "Di lift apartemen ditempel pengumuman perbaikan air mati.",
         sentenceWithBlank = "Di lift apartemen ditempel pengumuman perbaikan air mati. (arti 公告 = ________)",
-        options = listOf("pengumuman resmi", "media baru", "multimedia", "penyiar"),
+        options = listOf("multimedia", "pengumuman resmi", "media baru", "penyiar"),
         correctAnswer = "pengumuman resmi",
         audioToSpeak = "小区电梯里贴了一张停水维修公告。"
     ),
@@ -128,7 +128,7 @@ val bab255Stage3Part1Exercises = listOf(
         targetTranslation = "Di lift apartemen ditempel pengumuman perbaikan air mati.",
         targetHanzi = "小区 电梯 里 贴了 一张 停水 维修 公告",
         targetPinyin = "Xiǎoqū diàntī lǐ tiēle yìzhāng tíngshuǐ wéixiū gōnggào",
-        wordChips = listOf("小区:Xiǎoqū", "电梯:diàntī", "里:lǐ", "贴了:tiēle", "一张:yìzhāng", "停水:tíngshuǐ", "维修:wéixiū", "公告:gōnggào"),
+        wordChips = listOf("维修:wéixiū", "停水:tíngshuǐ", "公告:gōnggào", "里:lǐ", "一张:yìzhāng", "小区:Xiǎoqū", "电梯:diàntī", "贴了:tiēle"),
         correctAnswer = "小区,电梯,里,贴了,一张,停水,维修,公告",
         illustrationRes = 0,
         audioToSpeak = "小区电梯里贴了一张停水维修公告。"
@@ -140,7 +140,7 @@ val bab255Stage3Part1Exercises = listOf(
         targetTranslation = "Taman baru ini akan dibuka untuk publik Sabtu ini.",
         targetHanzi = "这座 新 公园 将于 本周六 向 公众 开放",
         targetPinyin = "Zhèzuò xīn gōngyuán jiāngyú běnzhōuliù xiàng gōngzhòng kāifàng",
-        wordChips = listOf("这座:Zhèzuò", "新:xīn", "公园:gōngyuán", "将于:jiāngyú", "本周六:běnzhōuliù", "向:xiàng", "公众:gōngzhòng", "开放:kāifàng"),
+        wordChips = listOf("新:xīn", "公众:gōngzhòng", "这座:Zhèzuò", "开放:kāifàng", "公园:gōngyuán", "将于:jiāngyú", "本周六:běnzhōuliù", "向:xiàng"),
         correctAnswer = "这座,新,公园,将于,本周六,向,公众,开放",
         audioToSpeak = "这座新公园将于本周六向公众开放。"
     )
@@ -255,7 +255,7 @@ val bab255Stage3Part2Exercises = listOf(
         targetPinyin = "Wǒcháng zài shèyǐng lùntán lǐ xuéxí xiūtú jìqiǎo",
         targetTranslation = "Saya sering belajar teknik edit foto di forum fotografi.",
         sentenceWithBlank = "Saya sering belajar teknik edit foto di forum fotografi. (arti 公众 = ________)",
-        options = listOf("masyarakat umum", "media baru", "multimedia", "penyiar"),
+        options = listOf("masyarakat umum", "multimedia", "penyiar", "media baru"),
         correctAnswer = "masyarakat umum",
         audioToSpeak = "我常在摄影论坛里学习修图技巧。"
     ),
@@ -266,7 +266,7 @@ val bab255Stage3Part2Exercises = listOf(
         targetTranslation = "Saya sering belajar teknik edit foto di forum fotografi.",
         targetHanzi = "我常 在 摄影 论坛 里 学习 修图 技巧",
         targetPinyin = "Wǒcháng zài shèyǐng lùntán lǐ xuéxí xiūtú jìqiǎo",
-        wordChips = listOf("我常:Wǒcháng", "在:zài", "摄影:shèyǐng", "论坛:lùntán", "里:lǐ", "学习:xuéxí", "修图:xiūtú", "技巧:jìqiǎo"),
+        wordChips = listOf("我常:Wǒcháng", "在:zài", "里:lǐ", "修图:xiūtú", "学习:xuéxí", "技巧:jìqiǎo", "论坛:lùntán", "摄影:shèyǐng"),
         correctAnswer = "我常,在,摄影,论坛,里,学习,修图,技巧",
         illustrationRes = 0,
         audioToSpeak = "我常在摄影论坛里学习修图技巧。"
@@ -278,7 +278,7 @@ val bab255Stage3Part2Exercises = listOf(
         targetTranslation = "Mohon semua memperhatikan pengumuman terbaru di beranda situs.",
         targetHanzi = "请 大家 留意 网站 首页 的 最新 公告",
         targetPinyin = "Qǐng dàjiā liúyì wǎngzhàn shǒuyè de zuìxīn gōnggào",
-        wordChips = listOf("请:Qǐng", "大家:dàjiā", "留意:liúyì", "网站:wǎngzhàn", "首页:shǒuyè", "的:de", "最新:zuìxīn", "公告:gōnggào"),
+        wordChips = listOf("请:Qǐng", "网站:wǎngzhàn", "首页:shǒuyè", "留意:liúyì", "公告:gōnggào", "的:de", "最新:zuìxīn", "大家:dàjiā"),
         correctAnswer = "请,大家,留意,网站,首页,的,最新,公告",
         audioToSpeak = "请大家留意网站首页的最新公告。"
     )

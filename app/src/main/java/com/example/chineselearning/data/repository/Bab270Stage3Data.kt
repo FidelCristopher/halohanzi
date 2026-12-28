@@ -117,7 +117,7 @@ val bab270Stage3Part1Exercises = listOf(
         targetPinyin = "Yóulèyuán de xuánzhuǎn mùmǎ liàngqǐle wēnnuǎnde dēngguāng",
         targetTranslation = "Komidi putar di taman hiburan menyalakan lampu-lampu hangat.",
         sentenceWithBlank = "Komidi putar di taman hiburan menyalakan lampu-lampu hangat. (arti 旋转 = ________)",
-        options = listOf("berputar melingkar", "mengoptimalkan", "evolusi", "sangat besar"),
+        options = listOf("sangat besar", "evolusi", "berputar melingkar", "mengoptimalkan"),
         correctAnswer = "berputar melingkar",
         audioToSpeak = "游乐园的旋转木马亮起了温暖的灯光。"
     ),
@@ -128,7 +128,7 @@ val bab270Stage3Part1Exercises = listOf(
         targetTranslation = "Komidi putar di taman hiburan menyalakan lampu-lampu hangat.",
         targetHanzi = "游乐园 的 旋转 木马 亮起了 温暖的 灯光",
         targetPinyin = "Yóulèyuán de xuánzhuǎn mùmǎ liàngqǐle wēnnuǎnde dēngguāng",
-        wordChips = listOf("游乐园:Yóulèyuán", "的:de", "旋转:xuánzhuǎn", "木马:mùmǎ", "亮起了:liàngqǐle", "温暖的:wēnnuǎnde", "灯光:dēngguāng"),
+        wordChips = listOf("游乐园:Yóulèyuán", "旋转:xuánzhuǎn", "灯光:dēngguāng", "温暖的:wēnnuǎnde", "亮起了:liàngqǐle", "木马:mùmǎ", "的:de"),
         correctAnswer = "游乐园,的,旋转,木马,亮起了,温暖的,灯光",
         illustrationRes = 0,
         audioToSpeak = "游乐园的旋转木马亮起了温暖的灯光。"
@@ -140,7 +140,7 @@ val bab270Stage3Part1Exercises = listOf(
         targetTranslation = "Angin bertiup melewati bukit, kincir angin raksasa berputar pelan.",
         targetHanzi = "风 吹过 山坡 巨大的 风车 缓缓 转动 起来",
         targetPinyin = "Fēng chuīguò shānpō jùdàde fēngchē huǎnhuǎn zhuàndòng qǐlái",
-        wordChips = listOf("风:Fēng", "吹过:chuīguò", "山坡:shānpō", "巨大的:jùdàde", "风车:fēngchē", "缓缓:huǎnhuǎn", "转动:zhuàndòng", "起来:qǐlái"),
+        wordChips = listOf("起来:qǐlái", "风车:fēngchē", "转动:zhuàndòng", "巨大的:jùdàde", "山坡:shānpō", "吹过:chuīguò", "风:Fēng", "缓缓:huǎnhuǎn"),
         correctAnswer = "风,吹过,山坡,巨大的,风车,缓缓,转动,起来",
         audioToSpeak = "风吹过山坡巨大的风车缓缓转动起来。"
     )
@@ -255,7 +255,7 @@ val bab270Stage3Part2Exercises = listOf(
         targetPinyin = "Tīngdào yǒurénjiào zìjǐ míngzi tā lìkè zhuǎnshēn wēixiào",
         targetTranslation = "Mendengar ada yang memanggil namanya, dia langsung berbalik tersenyum.",
         sentenceWithBlank = "Mendengar ada yang memanggil namanya, dia langsung berbalik tersenyum. (arti 转动 = ________)",
-        options = listOf("memutar", "mengoptimalkan", "evolusi", "sangat besar"),
+        options = listOf("sangat besar", "mengoptimalkan", "evolusi", "memutar"),
         correctAnswer = "memutar",
         audioToSpeak = "听到有人叫自己名字他立刻转身微笑。"
     ),
@@ -266,7 +266,7 @@ val bab270Stage3Part2Exercises = listOf(
         targetTranslation = "Mendengar ada yang memanggil namanya, dia langsung berbalik tersenyum.",
         targetHanzi = "听到 有人叫 自己 名字 他 立刻 转身 微笑",
         targetPinyin = "Tīngdào yǒurénjiào zìjǐ míngzi tā lìkè zhuǎnshēn wēixiào",
-        wordChips = listOf("听到:Tīngdào", "有人叫:yǒurénjiào", "自己:zìjǐ", "名字:míngzi", "他:tā", "立刻:lìkè", "转身:zhuǎnshēn", "微笑:wēixiào"),
+        wordChips = listOf("听到:Tīngdào", "名字:míngzi", "转身:zhuǎnshēn", "他:tā", "自己:zìjǐ", "有人叫:yǒurénjiào", "立刻:lìkè", "微笑:wēixiào"),
         correctAnswer = "听到,有人叫,自己,名字,他,立刻,转身,微笑",
         illustrationRes = 0,
         audioToSpeak = "听到有人叫自己名字他立刻转身微笑。"
@@ -278,7 +278,7 @@ val bab270Stage3Part2Exercises = listOf(
         targetTranslation = "Putar pegangan pintu pelan-pelan, pintu langsung terbuka lancar.",
         targetHanzi = "轻轻 转动 门把手 门 就 顺利 打开 了",
         targetPinyin = "Qīngqīng zhuàndòng ménbǎshǒu mén jiù shùnlì dǎkāi le",
-        wordChips = listOf("轻轻:Qīngqīng", "转动:zhuàndòng", "门把手:ménbǎshǒu", "门:mén", "就:jiù", "顺利:shùnlì", "打开:dǎkāi", "了:le"),
+        wordChips = listOf("了:le", "转动:zhuàndòng", "顺利:shùnlì", "门:mén", "打开:dǎkāi", "门把手:ménbǎshǒu", "轻轻:Qīngqīng", "就:jiù"),
         correctAnswer = "轻轻,转动,门把手,门,就,顺利,打开,了",
         audioToSpeak = "轻轻转动门把手门就顺利打开了。"
     )

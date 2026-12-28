@@ -117,7 +117,7 @@ val bab260Stage3Part1Exercises = listOf(
         targetPinyin = "Zhèchù gǔchéng yízhǐ jiànzhèng le qiānniánqián de fánhuá",
         targetTranslation = "Situs kota kuno ini menjadi saksi kejayaan seribu tahun lalu.",
         sentenceWithBlank = "Situs kota kuno ini menjadi saksi kejayaan seribu tahun lalu. (arti 遗址 = ________)",
-        options = listOf("situs reruntuhan kuno", "peradaban", "benda cagar budaya", "situs bersejarah"),
+        options = listOf("benda cagar budaya", "peradaban", "situs reruntuhan kuno", "situs bersejarah"),
         correctAnswer = "situs reruntuhan kuno",
         audioToSpeak = "这处古城遗址见证了千年前的繁华。"
     ),
@@ -128,7 +128,7 @@ val bab260Stage3Part1Exercises = listOf(
         targetTranslation = "Situs kota kuno ini menjadi saksi kejayaan seribu tahun lalu.",
         targetHanzi = "这处 古城 遗址 见证 了 千年前 的 繁华",
         targetPinyin = "Zhèchù gǔchéng yízhǐ jiànzhèng le qiānniánqián de fánhuá",
-        wordChips = listOf("这处:Zhèchù", "古城:gǔchéng", "遗址:yízhǐ", "见证:jiànzhèng", "了:le", "千年前:qiānniánqián", "的:de", "繁华:fánhuá"),
+        wordChips = listOf("的:de", "千年前:qiānniánqián", "见证:jiànzhèng", "这处:Zhèchù", "古城:gǔchéng", "遗址:yízhǐ", "了:le", "繁华:fánhuá"),
         correctAnswer = "这处,古城,遗址,见证,了,千年前,的,繁华",
         illustrationRes = 0,
         audioToSpeak = "这处古城遗址见证了千年前的繁华。"
@@ -140,7 +140,7 @@ val bab260Stage3Part1Exercises = listOf(
         targetTranslation = "Di atas salju tertinggal jejak langkah hewan kecil.",
         targetHanzi = "雪地 上 留着 一串 小动物 走过 的 痕迹",
         targetPinyin = "Xuědì shàng liúzhe yíchuàn xiǎodòngwù zǒuguò de hénjì",
-        wordChips = listOf("雪地:Xuědì", "上:shàng", "留着:liúzhe", "一串:yíchuàn", "小动物:xiǎodòngwù", "走过:zǒuguò", "的:de", "痕迹:hénjì"),
+        wordChips = listOf("痕迹:hénjì", "走过:zǒuguò", "雪地:Xuědì", "小动物:xiǎodòngwù", "的:de", "上:shàng", "留着:liúzhe", "一串:yíchuàn"),
         correctAnswer = "雪地,上,留着,一串,小动物,走过,的,痕迹",
         audioToSpeak = "雪地上留着一串小动物走过的痕迹。"
     )
@@ -255,7 +255,7 @@ val bab260Stage3Part2Exercises = listOf(
         targetPinyin = "Nǐ zhīdào Duānwǔjié chī zòngzi de yóulái ma",
         targetTranslation = "Apakah kamu tahu asal mula tradisi makan bakcang saat Festival Perahu Naga?",
         sentenceWithBlank = "Apakah kamu tahu asal mula tradisi makan bakcang saat Festival Perahu Naga? (arti 痕迹 = ________)",
-        options = listOf("jejak", "peradaban", "benda cagar budaya", "situs bersejarah"),
+        options = listOf("benda cagar budaya", "situs bersejarah", "peradaban", "jejak"),
         correctAnswer = "jejak",
         audioToSpeak = "你知道端午节吃粽子的由来吗。"
     ),
@@ -266,7 +266,7 @@ val bab260Stage3Part2Exercises = listOf(
         targetTranslation = "Apakah kamu tahu asal mula tradisi makan bakcang saat Festival Perahu Naga?",
         targetHanzi = "你 知道 端午节 吃 粽子 的 由来 吗",
         targetPinyin = "Nǐ zhīdào Duānwǔjié chī zòngzi de yóulái ma",
-        wordChips = listOf("你:Nǐ", "知道:zhīdào", "端午节:Duānwǔjié", "吃:chī", "粽子:zòngzi", "的:de", "由来:yóulái", "吗:ma"),
+        wordChips = listOf("的:de", "由来:yóulái", "端午节:Duānwǔjié", "粽子:zòngzi", "知道:zhīdào", "你:Nǐ", "吗:ma", "吃:chī"),
         correctAnswer = "你,知道,端午节,吃,粽子,的,由来,吗",
         illustrationRes = 0,
         audioToSpeak = "你知道端午节吃粽子的由来吗。"
@@ -278,7 +278,7 @@ val bab260Stage3Part2Exercises = listOf(
         targetTranslation = "Guru menceritakan asal mula nama tempat ini kepada kami.",
         targetHanzi = "老师 给 我们 讲了 这个 地名 的 由来",
         targetPinyin = "Lǎoshī gěi wǒmen jiǎngle zhège dìmíng de yóulái",
-        wordChips = listOf("老师:Lǎoshī", "给:gěi", "我们:wǒmen", "讲了:jiǎngle", "这个:zhège", "地名:dìmíng", "的:de", "由来:yóulái"),
+        wordChips = listOf("讲了:jiǎngle", "我们:wǒmen", "的:de", "这个:zhège", "老师:Lǎoshī", "地名:dìmíng", "由来:yóulái", "给:gěi"),
         correctAnswer = "老师,给,我们,讲了,这个,地名,的,由来",
         audioToSpeak = "老师给我们讲了这个地名的由来。"
     )

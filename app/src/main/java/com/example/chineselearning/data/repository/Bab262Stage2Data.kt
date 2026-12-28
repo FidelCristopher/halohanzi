@@ -117,7 +117,7 @@ val bab262Stage2Part1Exercises = listOf(
         targetPinyin = "Yǒu zhòngyàode shìqing wǒmen zuìhǎo dāngmiàn gōutōng qīngchu",
         targetTranslation = "Untuk urusan penting, sebaiknya kita berkomunikasi langsung tatap muka.",
         sentenceWithBlank = "Untuk urusan penting, sebaiknya kita berkomunikasi langsung tatap muka. (arti 当面 = ________)",
-        options = listOf("secara langsung", "bahasa ibu", "tertulis", "profil singkat"),
+        options = listOf("tertulis", "profil singkat", "bahasa ibu", "secara langsung"),
         correctAnswer = "secara langsung",
         audioToSpeak = "有重要的事情我们最好当面沟通清楚。"
     ),
@@ -128,7 +128,7 @@ val bab262Stage2Part1Exercises = listOf(
         targetTranslation = "Untuk urusan penting, sebaiknya kita berkomunikasi langsung tatap muka.",
         targetHanzi = "有 重要的 事情 我们 最好 当面 沟通 清楚",
         targetPinyin = "Yǒu zhòngyàode shìqing wǒmen zuìhǎo dāngmiàn gōutōng qīngchu",
-        wordChips = listOf("有:Yǒu", "重要的:zhòngyàode", "事情:shìqing", "我们:wǒmen", "最好:zuìhǎo", "当面:dāngmiàn", "沟通:gōutōng", "清楚:qīngchu"),
+        wordChips = listOf("有:Yǒu", "事情:shìqing", "清楚:qīngchu", "我们:wǒmen", "沟通:gōutōng", "当面:dāngmiàn", "重要的:zhòngyàode", "最好:zuìhǎo"),
         correctAnswer = "有,重要的,事情,我们,最好,当面,沟通,清楚",
         illustrationRes = 0,
         audioToSpeak = "有重要的事情我们最好当面沟通清楚。"
@@ -140,7 +140,7 @@ val bab262Stage2Part1Exercises = listOf(
         targetTranslation = "Melihat masalah tidak boleh sepihak, harus memahami keseluruhan situasi.",
         targetHanzi = "看问题 不能 太 片面 要 全面 了解 情况",
         targetPinyin = "Kànwèntí bùnéng tài piànmiàn yào quánmiàn liǎojiě qíngkuàng",
-        wordChips = listOf("看问题:Kànwèntí", "不能:bùnéng", "太:tài", "片面:piànmiàn", "要:yào", "全面:quánmiàn", "了解:liǎojiě", "情况:qíngkuàng"),
+        wordChips = listOf("不能:bùnéng", "全面:quánmiàn", "了解:liǎojiě", "太:tài", "要:yào", "看问题:Kànwèntí", "情况:qíngkuàng", "片面:piànmiàn"),
         correctAnswer = "看问题,不能,太,片面,要,全面,了解,情况",
         audioToSpeak = "看问题不能太片面要全面了解情况。"
     )
@@ -255,7 +255,7 @@ val bab262Stage2Part2Exercises = listOf(
         targetPinyin = "Zhège fāng'àn zài jìshù céngmiàn yǐjīng wánquán kěxíng",
         targetTranslation = "Rencana ini dari aspek teknis sudah sepenuhnya dapat dijalankan.",
         sentenceWithBlank = "Rencana ini dari aspek teknis sudah sepenuhnya dapat dijalankan. (arti 层面 = ________)",
-        options = listOf("tingkatan", "bahasa ibu", "tertulis", "profil singkat"),
+        options = listOf("profil singkat", "tingkatan", "tertulis", "bahasa ibu"),
         correctAnswer = "tingkatan",
         audioToSpeak = "这个方案在技术层面已经完全可行。"
     ),
@@ -266,7 +266,7 @@ val bab262Stage2Part2Exercises = listOf(
         targetTranslation = "Rencana ini dari aspek teknis sudah sepenuhnya dapat dijalankan.",
         targetHanzi = "这个 方案 在 技术 层面 已经 完全 可行",
         targetPinyin = "Zhège fāng'àn zài jìshù céngmiàn yǐjīng wánquán kěxíng",
-        wordChips = listOf("这个:Zhège", "方案:fāng'àn", "在:zài", "技术:jìshù", "层面:céngmiàn", "已经:yǐjīng", "完全:wánquán", "可行:kěxíng"),
+        wordChips = listOf("这个:Zhège", "已经:yǐjīng", "在:zài", "技术:jìshù", "可行:kěxíng", "方案:fāng'àn", "完全:wánquán", "层面:céngmiàn"),
         correctAnswer = "这个,方案,在,技术,层面,已经,完全,可行",
         illustrationRes = 0,
         audioToSpeak = "这个方案在技术层面已经完全可行。"
@@ -278,7 +278,7 @@ val bab262Stage2Part2Exercises = listOf(
         targetTranslation = "Besok saya ingin mengucapkan terima kasih kepadamu secara langsung.",
         targetHanzi = "明天 我 想 当面 向 你 表达 感谢",
         targetPinyin = "Míngtiān wǒ xiǎng dāngmiàn xiàng nǐ biǎodá gǎnxiè",
-        wordChips = listOf("明天:Míngtiān", "我:wǒ", "想:xiǎng", "当面:dāngmiàn", "向:xiàng", "你:nǐ", "表达:biǎodá", "感谢:gǎnxiè"),
+        wordChips = listOf("想:xiǎng", "你:nǐ", "当面:dāngmiàn", "感谢:gǎnxiè", "我:wǒ", "明天:Míngtiān", "表达:biǎodá", "向:xiàng"),
         correctAnswer = "明天,我,想,当面,向,你,表达,感谢",
         audioToSpeak = "明天我想当面向你表达感谢。"
     )

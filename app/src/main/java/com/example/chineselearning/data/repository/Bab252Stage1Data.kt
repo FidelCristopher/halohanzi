@@ -117,7 +117,7 @@ val bab252Stage1Part1Exercises = listOf(
         targetPinyin = "Huánbǎo bùmén měitiān jiāncè chéngshì kōngqì zhìliàng",
         targetTranslation = "Dinas lingkungan setiap hari memantau kualitas udara kota.",
         sentenceWithBlank = "Dinas lingkungan setiap hari memantau kualitas udara kota. (arti 监测 = ________)",
-        options = listOf("memantau", "mengawasi", "transparan", "berjumlah total"),
+        options = listOf("mengawasi", "berjumlah total", "memantau", "transparan"),
         correctAnswer = "memantau",
         audioToSpeak = "环保部门每天监测城市空气质量。"
     ),
@@ -128,7 +128,7 @@ val bab252Stage1Part1Exercises = listOf(
         targetTranslation = "Dinas lingkungan setiap hari memantau kualitas udara kota.",
         targetHanzi = "环保 部门 每天 监测 城市 空气 质量",
         targetPinyin = "Huánbǎo bùmén měitiān jiāncè chéngshì kōngqì zhìliàng",
-        wordChips = listOf("环保:Huánbǎo", "部门:bùmén", "每天:měitiān", "监测:jiāncè", "城市:chéngshì", "空气:kōngqì", "质量:zhìliàng"),
+        wordChips = listOf("环保:Huánbǎo", "空气:kōngqì", "每天:měitiān", "监测:jiāncè", "质量:zhìliàng", "部门:bùmén", "城市:chéngshì"),
         correctAnswer = "环保,部门,每天,监测,城市,空气,质量",
         illustrationRes = 0,
         audioToSpeak = "环保部门每天监测城市空气质量。"
@@ -140,7 +140,7 @@ val bab252Stage1Part1Exercises = listOf(
         targetTranslation = "Kami menyambut warga untuk mengawasi kualitas layanan kami.",
         targetHanzi = "欢迎 广大 市民 监督 我们 的 服务 质量",
         targetPinyin = "Huānyíng guǎngdà shìmín jiāndū wǒmen de fúwù zhìliàng",
-        wordChips = listOf("欢迎:Huānyíng", "广大:guǎngdà", "市民:shìmín", "监督:jiāndū", "我们:wǒmen", "的:de", "服务:fúwù", "质量:zhìliàng"),
+        wordChips = listOf("市民:shìmín", "我们:wǒmen", "服务:fúwù", "广大:guǎngdà", "的:de", "监督:jiāndū", "质量:zhìliàng", "欢迎:Huānyíng"),
         correctAnswer = "欢迎,广大,市民,监督,我们,的,服务,质量",
         audioToSpeak = "欢迎广大市民监督我们的服务质量。"
     )
@@ -255,7 +255,7 @@ val bab252Stage1Part2Exercises = listOf(
         targetPinyin = "Zhèjiā diàn jiàgé gōngkāi tòumíng dàjiā mǎide fàngxīn",
         targetTranslation = "Harga di toko ini terbuka dan transparan sehingga pembeli tenang.",
         sentenceWithBlank = "Harga di toko ini terbuka dan transparan sehingga pembeli tenang. (arti 监督 = ________)",
-        options = listOf("mengawasi", "memantau", "transparan", "berjumlah total"),
+        options = listOf("berjumlah total", "memantau", "mengawasi", "transparan"),
         correctAnswer = "mengawasi",
         audioToSpeak = "这家店价格公开透明大家买得放心。"
     ),
@@ -266,7 +266,7 @@ val bab252Stage1Part2Exercises = listOf(
         targetTranslation = "Harga di toko ini terbuka dan transparan sehingga pembeli tenang.",
         targetHanzi = "这家 店 价格 公开 透明 大家 买得 放心",
         targetPinyin = "Zhèjiā diàn jiàgé gōngkāi tòumíng dàjiā mǎide fàngxīn",
-        wordChips = listOf("这家:Zhèjiā", "店:diàn", "价格:jiàgé", "公开:gōngkāi", "透明:tòumíng", "大家:dàjiā", "买得:mǎide", "放心:fàngxīn"),
+        wordChips = listOf("价格:jiàgé", "店:diàn", "大家:dàjiā", "放心:fàngxīn", "这家:Zhèjiā", "买得:mǎide", "透明:tòumíng", "公开:gōngkāi"),
         correctAnswer = "这家,店,价格,公开,透明,大家,买得,放心",
         illustrationRes = 0,
         audioToSpeak = "这家店价格公开透明大家买得放心。"
@@ -278,7 +278,7 @@ val bab252Stage1Part2Exercises = listOf(
         targetTranslation = "Saya membeli sebuah gelas kaca yang bening transparan.",
         targetHanzi = "我 买了 一个 透明 的 玻璃 水杯",
         targetPinyin = "Wǒ mǎile yígè tòumíng de bōli shuǐbēi",
-        wordChips = listOf("我:Wǒ", "买了:mǎile", "一个:yígè", "透明:tòumíng", "的:de", "玻璃:bōli", "水杯:shuǐbēi"),
+        wordChips = listOf("玻璃:bōli", "水杯:shuǐbēi", "透明:tòumíng", "的:de", "一个:yígè", "买了:mǎile", "我:Wǒ"),
         correctAnswer = "我,买了,一个,透明,的,玻璃,水杯",
         audioToSpeak = "我买了一个透明的玻璃水杯。"
     )

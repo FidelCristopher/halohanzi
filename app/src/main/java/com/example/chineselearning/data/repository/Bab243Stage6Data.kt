@@ -117,7 +117,7 @@ val bab243Stage6Part1Exercises = listOf(
         targetPinyin = "Méidàisǎn tā zài lùshàng línde húnshēn shītòu",
         targetTranslation = "Tidak membawa payung, dia kehujanan sampai basah kuyup di jalan.",
         sentenceWithBlank = "Tidak membawa payung, dia kehujanan sampai basah kuyup di jalan. (arti 淋 = ________)",
-        options = listOf("kehujanan", "pegawai", "memimpin", "bersemangat maju"),
+        options = listOf("bersemangat maju", "memimpin", "kehujanan", "pegawai"),
         correctAnswer = "kehujanan",
         audioToSpeak = "没带伞他在路上淋得浑身湿透。"
     ),
@@ -128,7 +128,7 @@ val bab243Stage6Part1Exercises = listOf(
         targetTranslation = "Tidak membawa payung, dia kehujanan sampai basah kuyup di jalan.",
         targetHanzi = "没带伞 他 在 路上 淋得 浑身 湿透",
         targetPinyin = "Méidàisǎn tā zài lùshàng línde húnshēn shītòu",
-        wordChips = listOf("没带伞:Méidàisǎn", "他:tā", "在:zài", "路上:lùshàng", "淋得:línde", "浑身:húnshēn", "湿透:shītòu"),
+        wordChips = listOf("路上:lùshàng", "在:zài", "湿透:shītòu", "浑身:húnshēn", "没带伞:Méidàisǎn", "他:tā", "淋得:línde"),
         correctAnswer = "没带伞,他,在,路上,淋得,浑身,湿透",
         illustrationRes = 0,
         audioToSpeak = "没带伞他在路上淋得浑身湿透。"
@@ -140,7 +140,7 @@ val bab243Stage6Part1Exercises = listOf(
         targetTranslation = "Sebelum meninggalkan kamar, ingat matikan semua lampu.",
         targetHanzi = "离开 房间 前 记得 把 灯光 全部 灭掉",
         targetPinyin = "Líkāi fángjiān qián jìde bǎ dēngguāng quánbù mièdiào",
-        wordChips = listOf("离开:Líkāi", "房间:fángjiān", "前:qián", "记得:jìde", "把:bǎ", "灯光:dēngguāng", "全部:quánbù", "灭掉:mièdiào"),
+        wordChips = listOf("把:bǎ", "前:qián", "全部:quánbù", "灭掉:mièdiào", "记得:jìde", "灯光:dēngguāng", "房间:fángjiān", "离开:Líkāi"),
         correctAnswer = "离开,房间,前,记得,把,灯光,全部,灭掉",
         audioToSpeak = "离开房间前记得把灯光全部灭掉。"
     )
@@ -255,7 +255,7 @@ val bab243Stage6Part2Exercises = listOf(
         targetPinyin = "Bǎohù sēnlín yánjìn suíyì luàn kǎn shùmù",
         targetTranslation = "Lindungi hutan, dilarang keras menebang pohon sembarangan.",
         sentenceWithBlank = "Lindungi hutan, dilarang keras menebang pohon sembarangan. (arti 灭 = ________)",
-        options = listOf("padam", "pegawai", "memimpin", "bersemangat maju"),
+        options = listOf("memimpin", "pegawai", "padam", "bersemangat maju"),
         correctAnswer = "padam",
         audioToSpeak = "保护森林严禁随意乱砍树木。"
     ),
@@ -266,7 +266,7 @@ val bab243Stage6Part2Exercises = listOf(
         targetTranslation = "Lindungi hutan, dilarang keras menebang pohon sembarangan.",
         targetHanzi = "保护 森林 严禁 随意 乱 砍 树木",
         targetPinyin = "Bǎohù sēnlín yánjìn suíyì luàn kǎn shùmù",
-        wordChips = listOf("保护:Bǎohù", "森林:sēnlín", "严禁:yánjìn", "随意:suíyì", "乱:luàn", "砍:kǎn", "树木:shùmù"),
+        wordChips = listOf("保护:Bǎohù", "乱:luàn", "随意:suíyì", "树木:shùmù", "森林:sēnlín", "严禁:yánjìn", "砍:kǎn"),
         correctAnswer = "保护,森林,严禁,随意,乱,砍,树木",
         illustrationRes = 0,
         audioToSpeak = "保护森林严禁随意乱砍树木。"
@@ -278,7 +278,7 @@ val bab243Stage6Part2Exercises = listOf(
         targetTranslation = "Petugas pemadam kebakaran segera memadamkan api besar itu.",
         targetHanzi = "消防员 很快 就 把 大火 扑 灭 了",
         targetPinyin = "Xiāofángyuán hěnkuài jiù bǎ dàhuǒ pū miè le",
-        wordChips = listOf("消防员:Xiāofángyuán", "很快:hěnkuài", "就:jiù", "把:bǎ", "大火:dàhuǒ", "扑:pū", "灭:miè", "了:le"),
+        wordChips = listOf("大火:dàhuǒ", "了:le", "很快:hěnkuài", "就:jiù", "消防员:Xiāofángyuán", "把:bǎ", "灭:miè", "扑:pū"),
         correctAnswer = "消防员,很快,就,把,大火,扑,灭,了",
         audioToSpeak = "消防员很快就把大火扑灭了。"
     )

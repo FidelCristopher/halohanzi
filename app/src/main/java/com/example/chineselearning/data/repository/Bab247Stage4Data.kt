@@ -117,7 +117,7 @@ val bab247Stage4Part1Exercises = listOf(
         targetPinyin = "Qǐchū wǒ juéde Zhōngwén hěnnán xiànzài yuèláiyuè xǐhuan",
         targetTranslation = "Awalnya saya merasa Mandarin sulit, sekarang makin suka.",
         sentenceWithBlank = "Awalnya saya merasa Mandarin sulit, sekarang makin suka. (arti 起初 = ________)",
-        options = listOf("pada awalnya", "kasus", "arsip", "mengecek"),
+        options = listOf("pada awalnya", "kasus", "mengecek", "arsip"),
         correctAnswer = "pada awalnya",
         audioToSpeak = "起初我觉得中文很难现在越来越喜欢。"
     ),
@@ -128,7 +128,7 @@ val bab247Stage4Part1Exercises = listOf(
         targetTranslation = "Awalnya saya merasa Mandarin sulit, sekarang makin suka.",
         targetHanzi = "起初 我 觉得 中文 很难 现在 越来越 喜欢",
         targetPinyin = "Qǐchū wǒ juéde Zhōngwén hěnnán xiànzài yuèláiyuè xǐhuan",
-        wordChips = listOf("起初:Qǐchū", "我:wǒ", "觉得:juéde", "中文:Zhōngwén", "很难:hěnnán", "现在:xiànzài", "越来越:yuèláiyuè", "喜欢:xǐhuan"),
+        wordChips = listOf("很难:hěnnán", "现在:xiànzài", "我:wǒ", "中文:Zhōngwén", "起初:Qǐchū", "越来越:yuèláiyuè", "觉得:juéde", "喜欢:xǐhuan"),
         correctAnswer = "起初,我,觉得,中文,很难,现在,越来越,喜欢",
         illustrationRes = 0,
         audioToSpeak = "起初我觉得中文很难现在越来越喜欢。"
@@ -140,7 +140,7 @@ val bab247Stage4Part1Exercises = listOf(
         targetTranslation = "Para atlet berdiri di garis start bersiap berlari.",
         targetHanzi = "运动员们 站在 起点 准备 鸣枪 起跑",
         targetPinyin = "Yùndòngyuánmen zhànzài qǐdiǎn zhǔnbèi míngqiāng qǐpǎo",
-        wordChips = listOf("运动员们:Yùndòngyuánmen", "站在:zhànzài", "起点:qǐdiǎn", "准备:zhǔnbèi", "鸣枪:míngqiāng", "起跑:qǐpǎo"),
+        wordChips = listOf("鸣枪:míngqiāng", "站在:zhànzài", "准备:zhǔnbèi", "起跑:qǐpǎo", "运动员们:Yùndòngyuánmen", "起点:qǐdiǎn"),
         correctAnswer = "运动员们,站在,起点,准备,鸣枪,起跑",
         audioToSpeak = "运动员们站在起点准备鸣枪起跑。"
     )
@@ -255,7 +255,7 @@ val bab247Stage4Part2Exercises = listOf(
         targetPinyin = "Chá wénhuà qǐyuán yú Zhōngguó yǐyǒu jǐqiānnián lìshǐ",
         targetTranslation = "Budaya teh berasal dari Tiongkok dengan sejarah ribuan tahun.",
         sentenceWithBlank = "Budaya teh berasal dari Tiongkok dengan sejarah ribuan tahun. (arti 起点 = ________)",
-        options = listOf("titik awal", "kasus", "arsip", "mengecek"),
+        options = listOf("arsip", "titik awal", "mengecek", "kasus"),
         correctAnswer = "titik awal",
         audioToSpeak = "茶文化起源于中国已有几千年历史。"
     ),
@@ -266,7 +266,7 @@ val bab247Stage4Part2Exercises = listOf(
         targetTranslation = "Budaya teh berasal dari Tiongkok dengan sejarah ribuan tahun.",
         targetHanzi = "茶 文化 起源 于 中国 已有 几千年 历史",
         targetPinyin = "Chá wénhuà qǐyuán yú Zhōngguó yǐyǒu jǐqiānnián lìshǐ",
-        wordChips = listOf("茶:Chá", "文化:wénhuà", "起源:qǐyuán", "于:yú", "中国:Zhōngguó", "已有:yǐyǒu", "几千年:jǐqiānnián", "历史:lìshǐ"),
+        wordChips = listOf("茶:Chá", "文化:wénhuà", "几千年:jǐqiānnián", "已有:yǐyǒu", "起源:qǐyuán", "中国:Zhōngguó", "于:yú", "历史:lìshǐ"),
         correctAnswer = "茶,文化,起源,于,中国,已有,几千年,历史",
         illustrationRes = 0,
         audioToSpeak = "茶文化起源于中国已有几千年历史。"
@@ -278,7 +278,7 @@ val bab247Stage4Part2Exercises = listOf(
         targetTranslation = "Kelulusan bukan akhir, melainkan titik awal baru kehidupan.",
         targetHanzi = "毕业 不是 终点 而是 人生 新 的 起点",
         targetPinyin = "Bìyè búshì zhōngdiǎn érshì rénshēng xīn de qǐdiǎn",
-        wordChips = listOf("毕业:Bìyè", "不是:búshì", "终点:zhōngdiǎn", "而是:érshì", "人生:rénshēng", "新:xīn", "的:de", "起点:qǐdiǎn"),
+        wordChips = listOf("起点:qǐdiǎn", "不是:búshì", "人生:rénshēng", "毕业:Bìyè", "终点:zhōngdiǎn", "的:de", "新:xīn", "而是:érshì"),
         correctAnswer = "毕业,不是,终点,而是,人生,新,的,起点",
         audioToSpeak = "毕业不是终点而是人生新的起点。"
     )

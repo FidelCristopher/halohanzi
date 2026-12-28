@@ -117,7 +117,7 @@ val bab235Stage6Part1Exercises = listOf(
         targetPinyin = "Qǐng bāngwǒ gěi qìchē jiā sānshíshēng yóu",
         targetTranslation = "Tolong bantu saya mengisi tiga puluh liter bahan bakar untuk mobil.",
         sentenceWithBlank = "Tolong bantu saya mengisi tiga puluh liter bahan bakar untuk mobil. (arti 升 = ________)",
-        options = listOf("liter", "langkah", "awal", "progres"),
+        options = listOf("progres", "awal", "langkah", "liter"),
         correctAnswer = "liter",
         audioToSpeak = "请帮我给汽车加三十升油。"
     ),
@@ -128,7 +128,7 @@ val bab235Stage6Part1Exercises = listOf(
         targetTranslation = "Tolong bantu saya mengisi tiga puluh liter bahan bakar untuk mobil.",
         targetHanzi = "请 帮我 给 汽车 加 三十升 油",
         targetPinyin = "Qǐng bāngwǒ gěi qìchē jiā sānshíshēng yóu",
-        wordChips = listOf("请:Qǐng", "帮我:bāngwǒ", "给:gěi", "汽车:qìchē", "加:jiā", "三十升:sānshíshēng", "油:yóu"),
+        wordChips = listOf("请:Qǐng", "加:jiā", "三十升:sānshíshēng", "油:yóu", "帮我:bāngwǒ", "汽车:qìchē", "给:gěi"),
         correctAnswer = "请,帮我,给,汽车,加,三十升,油",
         illustrationRes = 0,
         audioToSpeak = "请帮我给汽车加三十升油。"
@@ -140,7 +140,7 @@ val bab235Stage6Part1Exercises = listOf(
         targetTranslation = "Anak anjing itu berlari ke hadapan saya sambil menggoyangkan ekor.",
         targetHanzi = "小狗 摇着 尾巴 跑 到 我 跟前",
         targetPinyin = "Xiǎogǒu yáozhe wěiba pǎo dào wǒ gēnqián",
-        wordChips = listOf("小狗:Xiǎogǒu", "摇着:yáozhe", "尾巴:wěiba", "跑:pǎo", "到:dào", "我:wǒ", "跟前:gēnqián"),
+        wordChips = listOf("到:dào", "跑:pǎo", "我:wǒ", "跟前:gēnqián", "小狗:Xiǎogǒu", "摇着:yáozhe", "尾巴:wěiba"),
         correctAnswer = "小狗,摇着,尾巴,跑,到,我,跟前",
         audioToSpeak = "小狗摇着尾巴跑到我跟前。"
     )
@@ -255,7 +255,7 @@ val bab235Stage6Part2Exercises = listOf(
         targetPinyin = "Hēchá hé hēkāfēi wǒ gèng xǐhuan qiánzhě",
         targetTranslation = "Antara minum teh dan minum kopi, saya lebih suka yang pertama.",
         sentenceWithBlank = "Antara minum teh dan minum kopi, saya lebih suka yang pertama. (arti 跟前 = ________)",
-        options = listOf("di hadapan", "langkah", "awal", "progres"),
+        options = listOf("awal", "di hadapan", "langkah", "progres"),
         correctAnswer = "di hadapan",
         audioToSpeak = "喝茶和喝咖啡我更喜欢前者。"
     ),
@@ -266,7 +266,7 @@ val bab235Stage6Part2Exercises = listOf(
         targetTranslation = "Antara minum teh dan minum kopi, saya lebih suka yang pertama.",
         targetHanzi = "喝茶 和 喝咖啡 我 更 喜欢 前者",
         targetPinyin = "Hēchá hé hēkāfēi wǒ gèng xǐhuan qiánzhě",
-        wordChips = listOf("喝茶:Hēchá", "和:hé", "喝咖啡:hēkāfēi", "我:wǒ", "更:gèng", "喜欢:xǐhuan", "前者:qiánzhě"),
+        wordChips = listOf("喜欢:xǐhuan", "前者:qiánzhě", "更:gèng", "和:hé", "喝咖啡:hēkāfēi", "我:wǒ", "喝茶:Hēchá"),
         correctAnswer = "喝茶,和,喝咖啡,我,更,喜欢,前者",
         illustrationRes = 0,
         audioToSpeak = "喝茶和喝咖啡我更喜欢前者。"
@@ -278,7 +278,7 @@ val bab235Stage6Part2Exercises = listOf(
         targetTranslation = "Teko listrik ini sekali rebus bisa menampung dua liter air.",
         targetHanzi = "这个 热水壶 一次 能 烧 两 升 水",
         targetPinyin = "Zhège rèshuǐhú yícì néng shāo liǎng shēng shuǐ",
-        wordChips = listOf("这个:Zhège", "热水壶:rèshuǐhú", "一次:yícì", "能:néng", "烧:shāo", "两:liǎng", "升:shēng", "水:shuǐ"),
+        wordChips = listOf("水:shuǐ", "烧:shāo", "升:shēng", "热水壶:rèshuǐhú", "一次:yícì", "两:liǎng", "能:néng", "这个:Zhège"),
         correctAnswer = "这个,热水壶,一次,能,烧,两,升,水",
         audioToSpeak = "这个热水壶一次能烧两升水。"
     )

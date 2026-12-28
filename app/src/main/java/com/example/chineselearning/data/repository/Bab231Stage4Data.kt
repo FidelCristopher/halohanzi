@@ -117,7 +117,7 @@ val bab231Stage4Part1Exercises = listOf(
         targetPinyin = "Zhè pī shuǐguǒ liányè yùnsòng dào shìchǎng",
         targetTranslation = "Buah-buahan ini diangkut semalaman ke pasar.",
         sentenceWithBlank = "Buah-buahan ini diangkut semalaman ke pasar. (arti 运送 = ________)",
-        options = listOf("mengangkut", "pelabuhan", "penerbangan", "truk barang"),
+        options = listOf("penerbangan", "pelabuhan", "mengangkut", "truk barang"),
         correctAnswer = "mengangkut",
         audioToSpeak = "这批水果连夜运送到市场。"
     ),
@@ -128,7 +128,7 @@ val bab231Stage4Part1Exercises = listOf(
         targetTranslation = "Buah-buahan ini diangkut semalaman ke pasar.",
         targetHanzi = "这 批 水果 连夜 运送 到 市场",
         targetPinyin = "Zhè pī shuǐguǒ liányè yùnsòng dào shìchǎng",
-        wordChips = listOf("这:Zhè", "批:pī", "水果:shuǐguǒ", "连夜:liányè", "运送:yùnsòng", "到:dào", "市场:shìchǎng"),
+        wordChips = listOf("到:dào", "批:pī", "市场:shìchǎng", "运送:yùnsòng", "连夜:liányè", "这:Zhè", "水果:shuǐguǒ"),
         correctAnswer = "这,批,水果,连夜,运送,到,市场",
         illustrationRes = 0,
         audioToSpeak = "这批水果连夜运送到市场。"
@@ -140,7 +140,7 @@ val bab231Stage4Part1Exercises = listOf(
         targetTranslation = "Sistem kereta bawah tanah hari ini beroperasi sangat stabil.",
         targetHanzi = "地铁 系统 今天 运行 非常 稳定",
         targetPinyin = "Dìtiě xìtǒng jīntiān yùnxíng fēicháng wěndìng",
-        wordChips = listOf("地铁:Dìtiě", "系统:xìtǒng", "今天:jīntiān", "运行:yùnxíng", "非常:fēicháng", "稳定:wěndìng"),
+        wordChips = listOf("运行:yùnxíng", "今天:jīntiān", "地铁:Dìtiě", "稳定:wěndìng", "非常:fēicháng", "系统:xìtǒng"),
         correctAnswer = "地铁,系统,今天,运行,非常,稳定",
         audioToSpeak = "地铁系统今天运行非常稳定。"
     )
@@ -255,7 +255,7 @@ val bab231Stage4Part2Exercises = listOf(
         targetPinyin = "Shāngpǐn liútōng jiākuài ràng gòuwù gèng fāngbiàn",
         targetTranslation = "Peredaran barang yang makin cepat membuat belanja lebih mudah.",
         sentenceWithBlank = "Peredaran barang yang makin cepat membuat belanja lebih mudah. (arti 运行 = ________)",
-        options = listOf("beroperasi", "pelabuhan", "penerbangan", "truk barang"),
+        options = listOf("truk barang", "penerbangan", "pelabuhan", "beroperasi"),
         correctAnswer = "beroperasi",
         audioToSpeak = "商品流通加快让购物更方便。"
     ),
@@ -266,7 +266,7 @@ val bab231Stage4Part2Exercises = listOf(
         targetTranslation = "Peredaran barang yang makin cepat membuat belanja lebih mudah.",
         targetHanzi = "商品 流通 加快 让 购物 更 方便",
         targetPinyin = "Shāngpǐn liútōng jiākuài ràng gòuwù gèng fāngbiàn",
-        wordChips = listOf("商品:Shāngpǐn", "流通:liútōng", "加快:jiākuài", "让:ràng", "购物:gòuwù", "更:gèng", "方便:fāngbiàn"),
+        wordChips = listOf("方便:fāngbiàn", "加快:jiākuài", "更:gèng", "购物:gòuwù", "流通:liútōng", "让:ràng", "商品:Shāngpǐn"),
         correctAnswer = "商品,流通,加快,让,购物,更,方便",
         illustrationRes = 0,
         audioToSpeak = "商品流通加快让购物更方便。"
@@ -278,7 +278,7 @@ val bab231Stage4Part2Exercises = listOf(
         targetTranslation = "Rute baru mulai resmi beroperasi bulan depan.",
         targetHanzi = "新 线路 从 下个月 开始 正式 运行",
         targetPinyin = "Xīn xiànlù cóng xiàgèyuè kāishǐ zhèngshì yùnxíng",
-        wordChips = listOf("新:Xīn", "线路:xiànlù", "从:cóng", "下个月:xiàgèyuè", "开始:kāishǐ", "正式:zhèngshì", "运行:yùnxíng"),
+        wordChips = listOf("从:cóng", "开始:kāishǐ", "运行:yùnxíng", "线路:xiànlù", "新:Xīn", "下个月:xiàgèyuè", "正式:zhèngshì"),
         correctAnswer = "新,线路,从,下个月,开始,正式,运行",
         audioToSpeak = "新线路从下个月开始正式运行。"
     )

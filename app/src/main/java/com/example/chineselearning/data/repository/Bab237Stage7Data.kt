@@ -117,7 +117,7 @@ val bab237Stage7Part1Exercises = listOf(
         targetPinyin = "Chítáng biān yǒu liǎngzhī xiǎo wūguī zài shàitàiyáng",
         targetTranslation = "Di tepi kolam ada dua ekor kura-kura kecil sedang berjemur.",
         sentenceWithBlank = "Di tepi kolam ada dua ekor kura-kura kecil sedang berjemur. (arti 乌龟 = ________)",
-        options = listOf("kura-kura", "grup perusahaan", "menggabungkan", "mengelola"),
+        options = listOf("kura-kura", "menggabungkan", "mengelola", "grup perusahaan"),
         correctAnswer = "kura-kura",
         audioToSpeak = "池塘边有两只小乌龟在晒太阳。"
     ),
@@ -128,7 +128,7 @@ val bab237Stage7Part1Exercises = listOf(
         targetTranslation = "Di tepi kolam ada dua ekor kura-kura kecil sedang berjemur.",
         targetHanzi = "池塘 边 有 两只 小 乌龟 在 晒太阳",
         targetPinyin = "Chítáng biān yǒu liǎngzhī xiǎo wūguī zài shàitàiyáng",
-        wordChips = listOf("池塘:Chítáng", "边:biān", "有:yǒu", "两只:liǎngzhī", "小:xiǎo", "乌龟:wūguī", "在:zài", "晒太阳:shàitàiyáng"),
+        wordChips = listOf("乌龟:wūguī", "晒太阳:shàitàiyáng", "池塘:Chítáng", "两只:liǎngzhī", "在:zài", "小:xiǎo", "有:yǒu", "边:biān"),
         correctAnswer = "池塘,边,有,两只,小,乌龟,在,晒太阳",
         illustrationRes = 0,
         audioToSpeak = "池塘边有两只小乌龟在晒太阳。"
@@ -140,7 +140,7 @@ val bab237Stage7Part1Exercises = listOf(
         targetTranslation = "Setelah hujan deras, air sungai merendam permukaan jalan yang rendah.",
         targetHanzi = "暴雨 过后 河水 淹没 了 低洼 的 路面",
         targetPinyin = "Bàoyǔ guòhòu héshuǐ yānmò le dīwā de lùmiàn",
-        wordChips = listOf("暴雨:Bàoyǔ", "过后:guòhòu", "河水:héshuǐ", "淹没:yānmò", "了:le", "低洼:dīwā", "的:de", "路面:lùmiàn"),
+        wordChips = listOf("河水:héshuǐ", "路面:lùmiàn", "暴雨:Bàoyǔ", "过后:guòhòu", "低洼:dīwā", "淹没:yānmò", "了:le", "的:de"),
         correctAnswer = "暴雨,过后,河水,淹没,了,低洼,的,路面",
         audioToSpeak = "暴雨过后河水淹没了低洼的路面。"
     )
@@ -255,7 +255,7 @@ val bab237Stage7Part2Exercises = listOf(
         targetPinyin = "Rèliède zhǎngshēng yānmò le zhǔchírén de shēngyīn",
         targetTranslation = "Tepuk tangan meriah menenggelamkan suara pembawa acara.",
         sentenceWithBlank = "Tepuk tangan meriah menenggelamkan suara pembawa acara. (arti 乌龟 = ________)",
-        options = listOf("kura-kura", "grup perusahaan", "menggabungkan", "mengelola"),
+        options = listOf("mengelola", "menggabungkan", "grup perusahaan", "kura-kura"),
         correctAnswer = "kura-kura",
         audioToSpeak = "热烈的掌声淹没了主持人的声音。"
     ),
@@ -266,7 +266,7 @@ val bab237Stage7Part2Exercises = listOf(
         targetTranslation = "Tepuk tangan meriah menenggelamkan suara pembawa acara.",
         targetHanzi = "热烈的 掌声 淹没 了 主持人 的 声音",
         targetPinyin = "Rèliède zhǎngshēng yānmò le zhǔchírén de shēngyīn",
-        wordChips = listOf("热烈的:Rèliède", "掌声:zhǎngshēng", "淹没:yānmò", "了:le", "主持人:zhǔchírén", "的:de", "声音:shēngyīn"),
+        wordChips = listOf("声音:shēngyīn", "了:le", "热烈的:Rèliède", "掌声:zhǎngshēng", "的:de", "主持人:zhǔchírén", "淹没:yānmò"),
         correctAnswer = "热烈的,掌声,淹没,了,主持人,的,声音",
         illustrationRes = 0,
         audioToSpeak = "热烈的掌声淹没了主持人的声音。"
@@ -278,7 +278,7 @@ val bab237Stage7Part2Exercises = listOf(
         targetTranslation = "Meskipun kura-kura merangkak pelan, ia tidak pernah menyerah.",
         targetHanzi = "虽然 乌龟 爬得慢 但 它 一直 没 放弃",
         targetPinyin = "Suīrán wūguī pádemàn dàn tā yìzhí méi fàngqì",
-        wordChips = listOf("虽然:Suīrán", "乌龟:wūguī", "爬得慢:pádemàn", "但:dàn", "它:tā", "一直:yìzhí", "没:méi", "放弃:fàngqì"),
+        wordChips = listOf("虽然:Suīrán", "爬得慢:pádemàn", "但:dàn", "它:tā", "没:méi", "乌龟:wūguī", "放弃:fàngqì", "一直:yìzhí"),
         correctAnswer = "虽然,乌龟,爬得慢,但,它,一直,没,放弃",
         audioToSpeak = "虽然乌龟爬得慢但它一直没放弃。"
     )

@@ -117,7 +117,7 @@ val bab253Stage2Part1Exercises = listOf(
         targetPinyin = "Bànlǐ chūjìng shǒuxù shí qǐng tíqián zhǔnbèihǎo hùzhào",
         targetTranslation = "Saat mengurus prosedur imigrasi keluar, siapkan paspor lebih awal.",
         sentenceWithBlank = "Saat mengurus prosedur imigrasi keluar, siapkan paspor lebih awal. (arti 出境 = ________)",
-        options = listOf("keluar negeri", "lokal", "wilayah", "wilayah perairan laut"),
+        options = listOf("lokal", "keluar negeri", "wilayah perairan laut", "wilayah"),
         correctAnswer = "keluar negeri",
         audioToSpeak = "办理出境手续时请提前准备好护照。"
     ),
@@ -128,7 +128,7 @@ val bab253Stage2Part1Exercises = listOf(
         targetTranslation = "Saat mengurus prosedur imigrasi keluar, siapkan paspor lebih awal.",
         targetHanzi = "办理 出境 手续 时 请 提前 准备好 护照",
         targetPinyin = "Bànlǐ chūjìng shǒuxù shí qǐng tíqián zhǔnbèihǎo hùzhào",
-        wordChips = listOf("办理:Bànlǐ", "出境:chūjìng", "手续:shǒuxù", "时:shí", "请:qǐng", "提前:tíqián", "准备好:zhǔnbèihǎo", "护照:hùzhào"),
+        wordChips = listOf("时:shí", "出境:chūjìng", "请:qǐng", "办理:Bànlǐ", "护照:hùzhào", "提前:tíqián", "手续:shǒuxù", "准备好:zhǔnbèihǎo"),
         correctAnswer = "办理,出境,手续,时,请,提前,准备好,护照",
         illustrationRes = 0,
         audioToSpeak = "办理出境手续时请提前准备好护照。"
@@ -140,7 +140,7 @@ val bab253Stage2Part1Exercises = listOf(
         targetTranslation = "Wisatawan asing perlu mengisi kartu kedatangan saat masuk negeri.",
         targetHanzi = "外国 游客 入境 时 需要 填写 入境卡",
         targetPinyin = "Wàiguó yóukè rùjìng shí xūyào tiánxiě rùjìngkǎ",
-        wordChips = listOf("外国:Wàiguó", "游客:yóukè", "入境:rùjìng", "时:shí", "需要:xūyào", "填写:tiánxiě", "入境卡:rùjìngkǎ"),
+        wordChips = listOf("时:shí", "入境卡:rùjìngkǎ", "外国:Wàiguó", "游客:yóukè", "入境:rùjìng", "需要:xūyào", "填写:tiánxiě"),
         correctAnswer = "外国,游客,入境,时,需要,填写,入境卡",
         audioToSpeak = "外国游客入境时需要填写入境卡。"
     )
@@ -255,7 +255,7 @@ val bab253Stage2Part2Exercises = listOf(
         targetPinyin = "Xīhú yídài de chūntiān fēngjǐng měide xiàng huàyíyàng",
         targetTranslation = "Pemandangan musim semi di sekitar kawasan Danau Barat indah seperti lukisan.",
         sentenceWithBlank = "Pemandangan musim semi di sekitar kawasan Danau Barat indah seperti lukisan. (arti 入境 = ________)",
-        options = listOf("masuk negeri", "lokal", "wilayah", "wilayah perairan laut"),
+        options = listOf("wilayah perairan laut", "wilayah", "lokal", "masuk negeri"),
         correctAnswer = "masuk negeri",
         audioToSpeak = "西湖一带的春天风景美得像画一样。"
     ),
@@ -266,7 +266,7 @@ val bab253Stage2Part2Exercises = listOf(
         targetTranslation = "Pemandangan musim semi di sekitar kawasan Danau Barat indah seperti lukisan.",
         targetHanzi = "西湖 一带 的 春天 风景 美得 像 画一样",
         targetPinyin = "Xīhú yídài de chūntiān fēngjǐng měide xiàng huàyíyàng",
-        wordChips = listOf("西湖:Xīhú", "一带:yídài", "的:de", "春天:chūntiān", "风景:fēngjǐng", "美得:měide", "像:xiàng", "画一样:huàyíyàng"),
+        wordChips = listOf("西湖:Xīhú", "美得:měide", "像:xiàng", "一带:yídài", "的:de", "春天:chūntiān", "风景:fēngjǐng", "画一样:huàyíyàng"),
         correctAnswer = "西湖,一带,的,春天,风景,美得,像,画一样",
         illustrationRes = 0,
         audioToSpeak = "西湖一带的春天风景美得像画一样。"
@@ -278,7 +278,7 @@ val bab253Stage2Part2Exercises = listOf(
         targetTranslation = "Bandara membuka gerbang otomatis sehingga proses masuk sangat cepat.",
         targetHanzi = "机场 开通 了 自助 通关 入境 非常 快",
         targetPinyin = "Jīchǎng kāitōng le zìzhù tōngguān rùjìng fēicháng kuài",
-        wordChips = listOf("机场:Jīchǎng", "开通:kāitōng", "了:le", "自助:zìzhù", "通关:tōngguān", "入境:rùjìng", "非常:fēicháng", "快:kuài"),
+        wordChips = listOf("入境:rùjìng", "机场:Jīchǎng", "了:le", "非常:fēicháng", "自助:zìzhù", "开通:kāitōng", "快:kuài", "通关:tōngguān"),
         correctAnswer = "机场,开通,了,自助,通关,入境,非常,快",
         audioToSpeak = "机场开通了自助通关入境非常快。"
     )

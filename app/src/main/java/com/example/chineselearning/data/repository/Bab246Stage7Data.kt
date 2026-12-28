@@ -117,7 +117,7 @@ val bab246Stage7Part1Exercises = listOf(
         targetPinyin = "Pópo féngrén jiù kuā zìjǐ de xífu qínkuài",
         targetTranslation = "Ibu mertua selalu memuji menantu perempuannya yang rajin.",
         sentenceWithBlank = "Ibu mertua selalu memuji menantu perempuannya yang rajin. (arti 媳妇 = ________)",
-        options = listOf("menantu perempuan", "resmi menurut hukum", "peraturan perundang-undangan", "standar"),
+        options = listOf("peraturan perundang-undangan", "standar", "menantu perempuan", "resmi menurut hukum"),
         correctAnswer = "menantu perempuan",
         audioToSpeak = "婆婆逢人就夸自己的媳妇勤快。"
     ),
@@ -128,7 +128,7 @@ val bab246Stage7Part1Exercises = listOf(
         targetTranslation = "Ibu mertua selalu memuji menantu perempuannya yang rajin.",
         targetHanzi = "婆婆 逢人 就 夸 自己 的 媳妇 勤快",
         targetPinyin = "Pópo féngrén jiù kuā zìjǐ de xífu qínkuài",
-        wordChips = listOf("婆婆:Pópo", "逢人:féngrén", "就:jiù", "夸:kuā", "自己:zìjǐ", "的:de", "媳妇:xífu", "勤快:qínkuài"),
+        wordChips = listOf("就:jiù", "夸:kuā", "婆婆:Pópo", "的:de", "勤快:qínkuài", "媳妇:xífu", "自己:zìjǐ", "逢人:féngrén"),
         correctAnswer = "婆婆,逢人,就,夸,自己,的,媳妇,勤快",
         illustrationRes = 0,
         audioToSpeak = "婆婆逢人就夸自己的媳妇勤快。"
@@ -140,7 +140,7 @@ val bab246Stage7Part1Exercises = listOf(
         targetTranslation = "Akhir pekan saya pergi ke rumah tante untuk makan siang yang lezat.",
         targetHanzi = "周末 我去 姨 家 吃 了 丰盛的 午饭",
         targetPinyin = "Zhōumò wǒqù yí jiā chī le fēngshèngde wǔfàn",
-        wordChips = listOf("周末:Zhōumò", "我去:wǒqù", "姨:yí", "家:jiā", "吃:chī", "了:le", "丰盛的:fēngshèngde", "午饭:wǔfàn"),
+        wordChips = listOf("了:le", "姨:yí", "周末:Zhōumò", "吃:chī", "丰盛的:fēngshèngde", "家:jiā", "我去:wǒqù", "午饭:wǔfàn"),
         correctAnswer = "周末,我去,姨,家,吃,了,丰盛的,午饭",
         audioToSpeak = "周末我去姨家吃了丰盛的午饭。"
     )
@@ -255,7 +255,7 @@ val bab246Stage7Part2Exercises = listOf(
         targetPinyin = "Xiǎoyí měicì láikàn wǒdōu huì dài hǎochīde diǎnxin",
         targetTranslation = "Tante setiap kali menjenguk saya selalu membawa camilan enak.",
         sentenceWithBlank = "Tante setiap kali menjenguk saya selalu membawa camilan enak. (arti 媳妇 = ________)",
-        options = listOf("menantu perempuan", "resmi menurut hukum", "peraturan perundang-undangan", "standar"),
+        options = listOf("menantu perempuan", "standar", "resmi menurut hukum", "peraturan perundang-undangan"),
         correctAnswer = "menantu perempuan",
         audioToSpeak = "小姨每次来看我都会带好吃的点心。"
     ),
@@ -266,7 +266,7 @@ val bab246Stage7Part2Exercises = listOf(
         targetTranslation = "Tante setiap kali menjenguk saya selalu membawa camilan enak.",
         targetHanzi = "小姨 每次 来看 我都 会 带 好吃的 点心",
         targetPinyin = "Xiǎoyí měicì láikàn wǒdōu huì dài hǎochīde diǎnxin",
-        wordChips = listOf("小姨:Xiǎoyí", "每次:měicì", "来看:láikàn", "我都:wǒdōu", "会:huì", "带:dài", "好吃的:hǎochīde", "点心:diǎnxin"),
+        wordChips = listOf("小姨:Xiǎoyí", "点心:diǎnxin", "会:huì", "来看:láikàn", "好吃的:hǎochīde", "每次:měicì", "我都:wǒdōu", "带:dài"),
         correctAnswer = "小姨,每次,来看,我都,会,带,好吃的,点心",
         illustrationRes = 0,
         audioToSpeak = "小姨每次来看我都会带好吃的点心。"
@@ -278,7 +278,7 @@ val bab246Stage7Part2Exercises = listOf(
         targetTranslation = "Setelah kakak menikah, menantu baru akrab sekali dengan keluarga.",
         targetHanzi = "哥哥 结婚 后新 媳妇 和 家人 相处 融洽",
         targetPinyin = "Gēge jiéhūn hòuxīn xífu hé jiārén xiāngchǔ róngqià",
-        wordChips = listOf("哥哥:Gēge", "结婚:jiéhūn", "后新:hòuxīn", "媳妇:xífu", "和:hé", "家人:jiārén", "相处:xiāngchǔ", "融洽:róngqià"),
+        wordChips = listOf("家人:jiārén", "哥哥:Gēge", "融洽:róngqià", "后新:hòuxīn", "相处:xiāngchǔ", "结婚:jiéhūn", "媳妇:xífu", "和:hé"),
         correctAnswer = "哥哥,结婚,后新,媳妇,和,家人,相处,融洽",
         audioToSpeak = "哥哥结婚后新媳妇和家人相处融洽。"
     )

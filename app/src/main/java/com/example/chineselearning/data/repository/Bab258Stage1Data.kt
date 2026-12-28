@@ -117,7 +117,7 @@ val bab258Stage1Part1Exercises = listOf(
         targetPinyin = "Mèimei cóngxiǎo jiù zhǎnxiàn chū jígāode huìhuà tiānfù",
         targetTranslation = "Adik perempuan sejak kecil menunjukkan bakat melukis yang tinggi.",
         sentenceWithBlank = "Adik perempuan sejak kecil menunjukkan bakat melukis yang tinggi. (arti 绘画 = ________)",
-        options = listOf("seni lukis", "komik", "kaligrafi dan lukisan", "kreativitas"),
+        options = listOf("kreativitas", "komik", "seni lukis", "kaligrafi dan lukisan"),
         correctAnswer = "seni lukis",
         audioToSpeak = "妹妹从小就展现出极高的绘画天赋。"
     ),
@@ -128,7 +128,7 @@ val bab258Stage1Part1Exercises = listOf(
         targetTranslation = "Adik perempuan sejak kecil menunjukkan bakat melukis yang tinggi.",
         targetHanzi = "妹妹 从小 就 展现 出 极高的 绘画 天赋",
         targetPinyin = "Mèimei cóngxiǎo jiù zhǎnxiàn chū jígāode huìhuà tiānfù",
-        wordChips = listOf("妹妹:Mèimei", "从小:cóngxiǎo", "就:jiù", "展现:zhǎnxiàn", "出:chū", "极高的:jígāode", "绘画:huìhuà", "天赋:tiānfù"),
+        wordChips = listOf("妹妹:Mèimei", "就:jiù", "极高的:jígāode", "出:chū", "从小:cóngxiǎo", "天赋:tiānfù", "展现:zhǎnxiàn", "绘画:huìhuà"),
         correctAnswer = "妹妹,从小,就,展现,出,极高的,绘画,天赋",
         illustrationRes = 0,
         audioToSpeak = "妹妹从小就展现出极高的绘画天赋。"
@@ -140,7 +140,7 @@ val bab258Stage1Part1Exercises = listOf(
         targetTranslation = "Di rak buku saya tersimpan banyak koleksi buku komik klasik.",
         targetHanzi = "我书架 上 收藏 了 很多 经典 漫画 书",
         targetPinyin = "Wǒshūjià shàng shōucáng le hěnduō jīngdiǎn mànhuà shū",
-        wordChips = listOf("我书架:Wǒshūjià", "上:shàng", "收藏:shōucáng", "了:le", "很多:hěnduō", "经典:jīngdiǎn", "漫画:mànhuà", "书:shū"),
+        wordChips = listOf("收藏:shōucáng", "书:shū", "上:shàng", "很多:hěnduō", "经典:jīngdiǎn", "了:le", "漫画:mànhuà", "我书架:Wǒshūjià"),
         correctAnswer = "我书架,上,收藏,了,很多,经典,漫画,书",
         audioToSpeak = "我书架上收藏了很多经典漫画书。"
     )
@@ -255,7 +255,7 @@ val bab258Stage1Part2Exercises = listOf(
         targetPinyin = "Zhōumò bówùguǎn jǔbàn le chuántǒng shūhuà yìshùzhǎn",
         targetTranslation = "Akhir pekan museum mengadakan pameran seni kaligrafi dan lukisan tradisional.",
         sentenceWithBlank = "Akhir pekan museum mengadakan pameran seni kaligrafi dan lukisan tradisional. (arti 漫画 = ________)",
-        options = listOf("komik", "seni lukis", "kaligrafi dan lukisan", "kreativitas"),
+        options = listOf("komik", "kaligrafi dan lukisan", "kreativitas", "seni lukis"),
         correctAnswer = "komik",
         audioToSpeak = "周末博物馆举办了传统书画艺术展。"
     ),
@@ -266,7 +266,7 @@ val bab258Stage1Part2Exercises = listOf(
         targetTranslation = "Akhir pekan museum mengadakan pameran seni kaligrafi dan lukisan tradisional.",
         targetHanzi = "周末 博物馆 举办 了 传统 书画 艺术展",
         targetPinyin = "Zhōumò bówùguǎn jǔbàn le chuántǒng shūhuà yìshùzhǎn",
-        wordChips = listOf("周末:Zhōumò", "博物馆:bówùguǎn", "举办:jǔbàn", "了:le", "传统:chuántǒng", "书画:shūhuà", "艺术展:yìshùzhǎn"),
+        wordChips = listOf("书画:shūhuà", "博物馆:bówùguǎn", "周末:Zhōumò", "了:le", "传统:chuántǒng", "艺术展:yìshùzhǎn", "举办:jǔbàn"),
         correctAnswer = "周末,博物馆,举办,了,传统,书画,艺术展",
         illustrationRes = 0,
         audioToSpeak = "周末博物馆举办了传统书画艺术展。"
@@ -278,7 +278,7 @@ val bab258Stage1Part2Exercises = listOf(
         targetTranslation = "Akhir pekan saya mendaftar kelas melukis cat minyak untuk pemula.",
         targetHanzi = "周末 我 报了 一个 零基础 油画 绘画班",
         targetPinyin = "Zhōumò wǒ bàole yígè língjīchǔ yóuhuà huìhuàbān",
-        wordChips = listOf("周末:Zhōumò", "我:wǒ", "报了:bàole", "一个:yígè", "零基础:língjīchǔ", "油画:yóuhuà", "绘画班:huìhuàbān"),
+        wordChips = listOf("周末:Zhōumò", "油画:yóuhuà", "零基础:língjīchǔ", "我:wǒ", "报了:bàole", "绘画班:huìhuàbān", "一个:yígè"),
         correctAnswer = "周末,我,报了,一个,零基础,油画,绘画班",
         audioToSpeak = "周末我报了一个零基础油画绘画班。"
     )

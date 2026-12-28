@@ -117,7 +117,7 @@ val bab257Stage4Part1Exercises = listOf(
         targetPinyin = "Zhōumò jiēqū lǐ kāile hěnduō wényì fēnggéde shūdiàn",
         targetTranslation = "Di kawasan itu buka banyak toko buku bergaya seni dan sastra.",
         sentenceWithBlank = "Di kawasan itu buka banyak toko buku bergaya seni dan sastra. (arti 文艺 = ________)",
-        options = listOf("sastra dan seni", "puisi klasik", "puisi", "prosa"),
+        options = listOf("sastra dan seni", "puisi", "puisi klasik", "prosa"),
         correctAnswer = "sastra dan seni",
         audioToSpeak = "周末街区里开了很多文艺风格的书店。"
     ),
@@ -128,7 +128,7 @@ val bab257Stage4Part1Exercises = listOf(
         targetTranslation = "Di kawasan itu buka banyak toko buku bergaya seni dan sastra.",
         targetHanzi = "周末 街区 里 开了 很多 文艺 风格的 书店",
         targetPinyin = "Zhōumò jiēqū lǐ kāile hěnduō wényì fēnggéde shūdiàn",
-        wordChips = listOf("周末:Zhōumò", "街区:jiēqū", "里:lǐ", "开了:kāile", "很多:hěnduō", "文艺:wényì", "风格的:fēnggéde", "书店:shūdiàn"),
+        wordChips = listOf("很多:hěnduō", "里:lǐ", "书店:shūdiàn", "周末:Zhōumò", "街区:jiēqū", "风格的:fēnggéde", "开了:kāile", "文艺:wényì"),
         correctAnswer = "周末,街区,里,开了,很多,文艺,风格的,书店",
         illustrationRes = 0,
         audioToSpeak = "周末街区里开了很多文艺风格的书店。"
@@ -140,7 +140,7 @@ val bab257Stage4Part1Exercises = listOf(
         targetTranslation = "Anak-anak bernyanyi dengan riang di atas panggung.",
         targetHanzi = "孩子们 在 舞台 上 欢快地 歌唱 祖国",
         targetPinyin = "Háizimen zài wǔtái shàng huānkuàide gēchàng zǔguó",
-        wordChips = listOf("孩子们:Háizimen", "在:zài", "舞台:wǔtái", "上:shàng", "欢快地:huānkuàide", "歌唱:gēchàng", "祖国:zǔguó"),
+        wordChips = listOf("上:shàng", "在:zài", "欢快地:huānkuàide", "歌唱:gēchàng", "孩子们:Háizimen", "舞台:wǔtái", "祖国:zǔguó"),
         correctAnswer = "孩子们,在,舞台,上,欢快地,歌唱,祖国",
         audioToSpeak = "孩子们在舞台上欢快地歌唱祖国。"
     )
@@ -255,7 +255,7 @@ val bab257Stage4Part2Exercises = listOf(
         targetPinyin = "Zhètào lìshǐ bǎikē quánshū yígòng yǒu shí juàn",
         targetTranslation = "Ensiklopedia sejarah ini seluruhnya terdiri dari sepuluh jilid.",
         sentenceWithBlank = "Ensiklopedia sejarah ini seluruhnya terdiri dari sepuluh jilid. (arti 歌唱 = ________)",
-        options = listOf("bernyanyi", "puisi klasik", "puisi", "prosa"),
+        options = listOf("bernyanyi", "puisi klasik", "prosa", "puisi"),
         correctAnswer = "bernyanyi",
         audioToSpeak = "这套历史百科全书一共有十卷。"
     ),
@@ -266,7 +266,7 @@ val bab257Stage4Part2Exercises = listOf(
         targetTranslation = "Ensiklopedia sejarah ini seluruhnya terdiri dari sepuluh jilid.",
         targetHanzi = "这套 历史 百科 全书 一共 有 十 卷",
         targetPinyin = "Zhètào lìshǐ bǎikē quánshū yígòng yǒu shí juàn",
-        wordChips = listOf("这套:Zhètào", "历史:lìshǐ", "百科:bǎikē", "全书:quánshū", "一共:yígòng", "有:yǒu", "十:shí", "卷:juàn"),
+        wordChips = listOf("这套:Zhètào", "全书:quánshū", "百科:bǎikē", "历史:lìshǐ", "一共:yígòng", "卷:juàn", "有:yǒu", "十:shí"),
         correctAnswer = "这套,历史,百科,全书,一共,有,十,卷",
         illustrationRes = 0,
         audioToSpeak = "这套历史百科全书一共有十卷。"
@@ -278,7 +278,7 @@ val bab257Stage4Part2Exercises = listOf(
         targetTranslation = "Pertunjukan seni pada malam perayaan sekolah sangat meriah.",
         targetHanzi = "校庆 晚会 上 的 文艺 演出 非常 精彩",
         targetPinyin = "Xiàoqìng wǎnhuì shàng de wényì yǎnchū fēicháng jīngcǎi",
-        wordChips = listOf("校庆:Xiàoqìng", "晚会:wǎnhuì", "上:shàng", "的:de", "文艺:wényì", "演出:yǎnchū", "非常:fēicháng", "精彩:jīngcǎi"),
+        wordChips = listOf("演出:yǎnchū", "精彩:jīngcǎi", "非常:fēicháng", "上:shàng", "文艺:wényì", "晚会:wǎnhuì", "校庆:Xiàoqìng", "的:de"),
         correctAnswer = "校庆,晚会,上,的,文艺,演出,非常,精彩",
         audioToSpeak = "校庆晚会上的文艺演出非常精彩。"
     )

@@ -117,7 +117,7 @@ val bab265Stage4Part1Exercises = listOf(
         targetPinyin = "Qù gǔzhèn lǚyóu wǒgèng xǐhuan zhù wēnxīnde mínsù",
         targetTranslation = "Berwisata ke kota tua, saya lebih suka menginap di homestay yang hangat.",
         sentenceWithBlank = "Berwisata ke kota tua, saya lebih suka menginap di homestay yang hangat. (arti 民宿 = ________)",
-        options = listOf("penginapan homestay", "melestarikan & meneruskan", "mewarisi", "belajar dari pengalaman lain"),
+        options = listOf("melestarikan & meneruskan", "penginapan homestay", "belajar dari pengalaman lain", "mewarisi"),
         correctAnswer = "penginapan homestay",
         audioToSpeak = "去古镇旅游我更喜欢住温馨的民宿。"
     ),
@@ -128,7 +128,7 @@ val bab265Stage4Part1Exercises = listOf(
         targetTranslation = "Berwisata ke kota tua, saya lebih suka menginap di homestay yang hangat.",
         targetHanzi = "去 古镇 旅游 我更 喜欢 住 温馨的 民宿",
         targetPinyin = "Qù gǔzhèn lǚyóu wǒgèng xǐhuan zhù wēnxīnde mínsù",
-        wordChips = listOf("去:Qù", "古镇:gǔzhèn", "旅游:lǚyóu", "我更:wǒgèng", "喜欢:xǐhuan", "住:zhù", "温馨的:wēnxīnde", "民宿:mínsù"),
+        wordChips = listOf("旅游:lǚyóu", "住:zhù", "民宿:mínsù", "我更:wǒgèng", "喜欢:xǐhuan", "温馨的:wēnxīnde", "去:Qù", "古镇:gǔzhèn"),
         correctAnswer = "去,古镇,旅游,我更,喜欢,住,温馨的,民宿",
         illustrationRes = 0,
         audioToSpeak = "去古镇旅游我更喜欢住温馨的民宿。"
@@ -140,7 +140,7 @@ val bab265Stage4Part1Exercises = listOf(
         targetTranslation = "Tolong bantu teruskan dokumen ini kepada Kak Wang di bagian keuangan.",
         targetHanzi = "请帮 我把 这份 文件 转交 给 财务部 王姐",
         targetPinyin = "Qǐngbāng wǒbǎ zhèfèn wénjiàn zhuǎnjiāo gěi cáiwùbù Wángjiě",
-        wordChips = listOf("请帮:Qǐngbāng", "我把:wǒbǎ", "这份:zhèfèn", "文件:wénjiàn", "转交:zhuǎnjiāo", "给:gěi", "财务部:cáiwùbù", "王姐:Wángjiě"),
+        wordChips = listOf("给:gěi", "这份:zhèfèn", "转交:zhuǎnjiāo", "王姐:Wángjiě", "我把:wǒbǎ", "文件:wénjiàn", "请帮:Qǐngbāng", "财务部:cáiwùbù"),
         correctAnswer = "请帮,我把,这份,文件,转交,给,财务部,王姐",
         audioToSpeak = "请帮我把这份文件转交给财务部王姐。"
     )
@@ -255,7 +255,7 @@ val bab265Stage4Part2Exercises = listOf(
         targetPinyin = "Jiàoxuélóu de zǒuláng qiángbì shàng guàmǎnle xuésheng huàzuò",
         targetTranslation = "Dinding koridor gedung sekolah penuh dengan lukisan karya siswa.",
         sentenceWithBlank = "Dinding koridor gedung sekolah penuh dengan lukisan karya siswa. (arti 走廊 = ________)",
-        options = listOf("koridor", "melestarikan & meneruskan", "mewarisi", "belajar dari pengalaman lain"),
+        options = listOf("mewarisi", "belajar dari pengalaman lain", "melestarikan & meneruskan", "koridor"),
         correctAnswer = "koridor",
         audioToSpeak = "教学楼的走廊墙壁上挂满了学生画作。"
     ),
@@ -266,7 +266,7 @@ val bab265Stage4Part2Exercises = listOf(
         targetTranslation = "Dinding koridor gedung sekolah penuh dengan lukisan karya siswa.",
         targetHanzi = "教学楼 的 走廊 墙壁 上 挂满了 学生 画作",
         targetPinyin = "Jiàoxuélóu de zǒuláng qiángbì shàng guàmǎnle xuésheng huàzuò",
-        wordChips = listOf("教学楼:Jiàoxuélóu", "的:de", "走廊:zǒuláng", "墙壁:qiángbì", "上:shàng", "挂满了:guàmǎnle", "学生:xuésheng", "画作:huàzuò"),
+        wordChips = listOf("走廊:zǒuláng", "墙壁:qiángbì", "学生:xuésheng", "上:shàng", "教学楼:Jiàoxuélóu", "挂满了:guàmǎnle", "的:de", "画作:huàzuò"),
         correctAnswer = "教学楼,的,走廊,墙壁,上,挂满了,学生,画作",
         illustrationRes = 0,
         audioToSpeak = "教学楼的走廊墙壁上挂满了学生画作。"
@@ -278,7 +278,7 @@ val bab265Stage4Part2Exercises = listOf(
         targetTranslation = "Homestay tepi pantai ini begitu buka jendela langsung terlihat laut.",
         targetHanzi = "这家 海边 民宿 推开 窗户 就能 看见 大海",
         targetPinyin = "Zhèjiā hǎibiān mínsù tuīkāi chuānghu jiùnéng kànjiàn dàhǎi",
-        wordChips = listOf("这家:Zhèjiā", "海边:hǎibiān", "民宿:mínsù", "推开:tuīkāi", "窗户:chuānghu", "就能:jiùnéng", "看见:kànjiàn", "大海:dàhǎi"),
+        wordChips = listOf("大海:dàhǎi", "就能:jiùnéng", "看见:kànjiàn", "海边:hǎibiān", "窗户:chuānghu", "这家:Zhèjiā", "民宿:mínsù", "推开:tuīkāi"),
         correctAnswer = "这家,海边,民宿,推开,窗户,就能,看见,大海",
         audioToSpeak = "这家海边民宿推开窗户就能看见大海。"
     )
