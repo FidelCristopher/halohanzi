@@ -3218,10 +3218,12 @@ fun HexagonStageNode(
         horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.Center
     ) {
-        if (isCurrentActive && !isPopupActive) {
+        if (isCurrentActive) {
             Column(
                 horizontalAlignment = Alignment.CenterHorizontally,
-                modifier = Modifier.padding(bottom = 2.dp)
+                modifier = Modifier
+                    .padding(bottom = 2.dp)
+                    .graphicsLayer { alpha = if (!isPopupActive) 1f else 0f }
             ) {
                 Surface(
                     shape = RoundedCornerShape(10.dp),
