@@ -1181,7 +1181,8 @@ fun LessonExerciseScreen(
                     val isListeningVideo = exercise.title.startsWith("Dengarkan")
                     Surface(
                         shape = RoundedCornerShape(20.dp),
-                        color = Color(0xFFF1F5F9),
+                        color = Color.White,
+                        border = BorderStroke(1.dp, OceanNavBorder),
                         modifier = Modifier
                             .fillMaxWidth()
                             .height(if (isListeningVideo) 260.dp else 200.dp)
@@ -1191,8 +1192,15 @@ fun LessonExerciseScreen(
                             Image(
                                 painter = painterResource(exercise.illustrationRes),
                                 contentDescription = "Prompt illustration",
-                                contentScale = ContentScale.Crop,
-                                modifier = Modifier.fillMaxSize()
+                                contentScale = ContentScale.Fit,
+                                modifier = Modifier
+                                    .fillMaxSize()
+                                    .padding(
+                                        start = 16.dp,
+                                        end = 16.dp,
+                                        top = 12.dp,
+                                        bottom = if (isListeningVideo) 76.dp else 12.dp
+                                    )
                             )
                             if (isListeningVideo && exercise.audioToSpeak.isNotBlank()) {
                                 Row(
