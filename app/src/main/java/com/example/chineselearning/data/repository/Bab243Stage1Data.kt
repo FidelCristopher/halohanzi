@@ -117,7 +117,7 @@ val bab243Stage1Part1Exercises = listOf(
         targetPinyin = "Zhèdòng xiězìlóu lǐ yǒu shàngqiān míng gōngsī zhíyuán",
         targetTranslation = "Di gedung perkantoran ini ada lebih dari seribu pegawai perusahaan.",
         sentenceWithBlank = "Di gedung perkantoran ini ada lebih dari seribu pegawai perusahaan. (arti 职员 = ________)",
-        options = listOf("bersemangat maju", "memimpin", "pegawai")"),
+        options = listOf("bersemangat maju", "memimpin", "pegawai"),
         correctAnswer = "pegawai",
         audioToSpeak = "这栋写字楼里有上千名公司职员。"
     ),
@@ -255,7 +255,7 @@ val bab243Stage1Part2Exercises = listOf(
         targetPinyin = "Tā shì gè fēicháng shàngjìn de niánqīngrén",
         targetTranslation = "Dia adalah anak muda yang sangat bersemangat untuk maju.",
         sentenceWithBlank = "Dia adalah anak muda yang sangat bersemangat untuk maju. (arti 主导 = ________)",
-        options = listOf("pegawai", "memimpin", "bersemangat maju")"),
+        options = listOf("pegawai", "memimpin", "bersemangat maju"),
         correctAnswer = "memimpin",
         audioToSpeak = "他是个非常上进的年轻人。"
     ),
