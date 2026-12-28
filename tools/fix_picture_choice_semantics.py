@@ -82,6 +82,10 @@ DISTRACTOR_POOL = [
 # Semantic mapping rules ordered from most specific to broader thematic matches.
 # Each entry: (art_name, list_of_indonesian_keywords, list_of_hanzi_keywords)
 SEMANTIC_RULES = [
+    # --- Batch #18 (2 new assets): Target Goal & Author ---
+    ("art_target_goal", ["target", "tujuan", "sasaran", "visi", "misi", "cita-cita", "impian", "fokus", "tepat sasaran", "mencapai", "tercapai", "titik akhir", "garis akhir"], ["目标", "目的", "理想", "梦想", "实现", "达到", "终点", "瞄准", "精准"]),
+    ("art_edu_author", ["penulis", "pengarang", "pencipta", "karya tulis", "menulis buku", "mengarang", "sastrawan", "penyair", "penerbit", "wartawan", "jurnalis"], ["作者", "作家", "作品", "文学", "小说", "文章", "诗", "出版", "记者"]),
+
     # --- Batch #16 & Batch #17 Part 1: Expressions, Emotions, Social & Cashier ---
     ("art_expr_hey_oh", ["hai", "hei", "oh", "halo", "panggil", "memanggil", "menegur", "menyapa", "sapaan", "sebutan"], ["喂", "嘿", "嗨", "哎", "呀", "称呼", "招呼"]),
     ("art_expr_oh_my", ["ya ampun", "aduh", "astaga", "waduh", "celaka", "gawat", "wahai"], ["哎呀", "天哪", "糟糕", "糟了", "哎哟"]),

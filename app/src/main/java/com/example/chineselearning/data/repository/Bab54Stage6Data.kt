@@ -19,10 +19,10 @@ val bab54Stage6Part1Exercises = listOf(
         correctAnswer = "demi / guna tujuan",
         audioToSpeak = "为了",
         pictureOptions = listOf(
-            PictureOption("u54_s6_p1_p1_1", "demi / guna tujuan", "", R.drawable.art_eval_trophy, true),
-            PictureOption("u54_s6_p1_p1_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
-            PictureOption("u54_s6_p1_p1_3", "kereta", "", R.drawable.art_trans_train, false),
-            PictureOption("u54_s6_p1_p1_4", "buku", "", R.drawable.art_edu_book_chinese, false)
+            PictureOption("u54_s6_p1_p1_1", "demi / guna tujuan", "", R.drawable.art_target_goal, true),
+            PictureOption("u54_s6_p1_p1_2", "uang", "", R.drawable.art_yuan_currency, false),
+            PictureOption("u54_s6_p1_p1_3", "melukis", "", R.drawable.art_hobby_painting, false),
+            PictureOption("u54_s6_p1_p1_4", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
     Exercise(

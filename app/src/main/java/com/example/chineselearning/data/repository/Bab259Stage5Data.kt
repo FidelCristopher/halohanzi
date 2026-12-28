@@ -19,10 +19,10 @@ val bab259Stage5Part1Exercises = listOf(
         correctAnswer = "tiba / sampai tujuan",
         audioToSpeak = "抵达",
         pictureOptions = listOf(
-            PictureOption("u259_s5_p1_p1_1", "tiba / sampai tujuan", "", R.drawable.art_eval_trophy, true),
-            PictureOption("u259_s5_p1_p1_2", "berlari", "", R.drawable.art_sport_running, false),
-            PictureOption("u259_s5_p1_p1_3", "mi", "", R.drawable.art_food_noodles, false),
-            PictureOption("u259_s5_p1_p1_4", "mantel", "", R.drawable.art_cloth_coat, false)
+            PictureOption("u259_s5_p1_p1_1", "tiba / sampai tujuan", "", R.drawable.art_target_goal, true),
+            PictureOption("u259_s5_p1_p1_2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u259_s5_p1_p1_3", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u259_s5_p1_p1_4", "polisi", "", R.drawable.art_law_police_station, false)
         )
     ),
     Exercise(

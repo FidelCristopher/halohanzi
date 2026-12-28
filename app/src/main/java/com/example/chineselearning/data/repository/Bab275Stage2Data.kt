@@ -173,7 +173,7 @@ val bab275Stage2Part2Exercises = listOf(
         correctAnswer = "titik akhir / garis finis",
         audioToSpeak = "终点",
         pictureOptions = listOf(
-            PictureOption("u275_s2_p2_p2_1", "titik akhir / garis finis", "", R.drawable.art_gram_future, true),
+            PictureOption("u275_s2_p2_p2_1", "titik akhir / garis finis", "", R.drawable.art_target_goal, true),
             PictureOption("u275_s2_p2_p2_2", "taksi", "", R.drawable.art_trans_taxi, false),
             PictureOption("u275_s2_p2_p2_3", "pensil", "", R.drawable.art_edu_pen_pencil, false),
             PictureOption("u275_s2_p2_p2_4", "dokter", "", R.drawable.art_person_dokter, false)

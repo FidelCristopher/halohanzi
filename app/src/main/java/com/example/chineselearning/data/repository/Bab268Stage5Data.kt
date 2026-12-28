@@ -19,7 +19,7 @@ val bab268Stage5Part1Exercises = listOf(
         correctAnswer = "akurat / presisi",
         audioToSpeak = "精准",
         pictureOptions = listOf(
-            PictureOption("u268_s5_p1_p1_1", "akurat / presisi", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u268_s5_p1_p1_1", "akurat / presisi", "", R.drawable.art_target_goal, true),
             PictureOption("u268_s5_p1_p1_2", "kursi", "", R.drawable.art_fam_chair, false),
             PictureOption("u268_s5_p1_p1_3", "piala", "", R.drawable.art_eval_trophy, false),
             PictureOption("u268_s5_p1_p1_4", "polisi", "", R.drawable.art_law_police_station, false)
