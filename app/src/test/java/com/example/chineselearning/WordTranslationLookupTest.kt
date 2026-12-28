@@ -21,6 +21,11 @@ class WordTranslationLookupTest {
         assertNotNull("Expected HSK 5 word '安慰' in lookup", hsk5)
         assertEquals("安慰", hsk5!!.hanzi)
         assertTrue(hsk5.translation.isNotBlank())
+
+        val hsk6 = WordTranslationLookup.lookupByHanzi("感激")
+        assertNotNull("Expected HSK 6 word '感激' in lookup", hsk6)
+        assertEquals("感激", hsk6!!.hanzi)
+        assertTrue(hsk6.translation.isNotBlank())
     }
 
     @Test

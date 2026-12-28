@@ -8,7 +8,7 @@ import com.example.chineselearning.data.model.WordToken
 
 val mandarinBeanStoriesPart31: List<Story> by lazy {
     listOf(
-        // Cerita Mandarin Bean 324 (HSK 3): A Leaf Block Out Eyes (Peribahasa: Sehelai Daun Menutup Mata)
+        // Cerita HaloHanzi 324 (HSK 3): A Leaf Block Out Eyes (Peribahasa: Sehelai Daun Menutup Mata)
         Story(
             id = "story_leaf_block_eyes",
             titleHanzi = "成语：一叶障目",
@@ -82,7 +82,7 @@ val mandarinBeanStoriesPart31: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 325 (HSK 3): “万” Is Hard to Write (Bocah yang Mengeluh Menulis Kata Sepuluh Ribu)
+        // Cerita HaloHanzi 325 (HSK 3): “万” Is Hard to Write (Bocah yang Mengeluh Menulis Kata Sepuluh Ribu)
         Story(
             id = "story_wan_hard_to_write",
             titleHanzi = "初学者写“万”字",
@@ -156,7 +156,7 @@ val mandarinBeanStoriesPart31: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 326 (HSK 3): Imported From New Zealand (Telur dan Tahu Impor Selandia Baru)
+        // Cerita HaloHanzi 326 (HSK 3): Imported From New Zealand (Telur dan Tahu Impor Selandia Baru)
         Story(
             id = "story_imported_from_nz",
             titleHanzi = "新西兰进口的炒蛋与豆腐",
@@ -230,7 +230,7 @@ val mandarinBeanStoriesPart31: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 327 (HSK 3): Apply Mechanically (Meniru Tebak-Tebakan Secara Kaku)
+        // Cerita HaloHanzi 327 (HSK 3): Apply Mechanically (Meniru Tebak-Tebakan Secara Kaku)
         Story(
             id = "story_apply_mechanically",
             titleHanzi = "死板套用谜语",
@@ -306,7 +306,7 @@ val mandarinBeanStoriesPart31: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 328 (HSK 3): Boxer’s Mistake (Jaket Petinju dan Pelari Cepat)
+        // Cerita HaloHanzi 328 (HSK 3): Boxer’s Mistake (Jaket Petinju dan Pelari Cepat)
         Story(
             id = "story_boxers_mistake",
             titleHanzi = "拳击手的大衣与跑步健将",
@@ -382,7 +382,7 @@ val mandarinBeanStoriesPart31: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 329 (HSK 3): Giving Is Happiness (Pangeran yang Bermuram Durja)
+        // Cerita HaloHanzi 329 (HSK 3): Giving Is Happiness (Pangeran yang Bermuram Durja)
         Story(
             id = "story_giving_is_happiness",
             titleHanzi = "给别人带去快乐的王子",
@@ -457,7 +457,7 @@ val mandarinBeanStoriesPart31: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 330 (HSK 3): Happiness (Socrates dan Pembuat Perahu Kayu)
+        // Cerita HaloHanzi 330 (HSK 3): Happiness (Socrates dan Pembuat Perahu Kayu)
         Story(
             id = "story_socrates_happiness",
             titleHanzi = "苏格拉底与寻找快乐的青年",
@@ -531,7 +531,7 @@ val mandarinBeanStoriesPart31: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 331 (HSK 3): Imagination Is More Important (Imajinasi dan Pertarungan Juara Karate)
+        // Cerita HaloHanzi 331 (HSK 3): Imagination Is More Important (Imajinasi dan Pertarungan Juara Karate)
         Story(
             id = "story_imagination_important",
             titleHanzi = "空手道冠军与街头对决",
@@ -605,7 +605,7 @@ val mandarinBeanStoriesPart31: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 332 (HSK 3): Two Hours of Life Changing (Dua Jam Sehari Mengubah Takdir Hidup)
+        // Cerita HaloHanzi 332 (HSK 3): Two Hours of Life Changing (Dua Jam Sehari Mengubah Takdir Hidup)
         Story(
             id = "story_two_hours_changing",
             titleHanzi = "改变人生的每天两小时",
@@ -678,7 +678,7 @@ val mandarinBeanStoriesPart31: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 333 (HSK 3): Cup (Filosofi Cangkir Kosong dan Menemukan Diri)
+        // Cerita HaloHanzi 333 (HSK 3): Cup (Filosofi Cangkir Kosong dan Menemukan Diri)
         Story(
             id = "story_empty_cup_mind",
             titleHanzi = "空杯心态与找回自己",

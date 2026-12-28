@@ -8,7 +8,7 @@ import com.example.chineselearning.data.model.WordToken
 
 val mandarinBeanStoriesPart16: List<Story> by lazy {
     listOf(
-        // Cerita Mandarin Bean 175 (HSK 2): Birthday (Hari Ulang Tahun)
+        // Cerita HaloHanzi 175 (HSK 2): Birthday (Hari Ulang Tahun)
         Story(
             id = "story_birthday",
             titleHanzi = "生日",
@@ -161,7 +161,7 @@ val mandarinBeanStoriesPart16: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 176 (HSK 2): Watch Movie (Menonton Film di Bioskop)
+        // Cerita HaloHanzi 176 (HSK 2): Watch Movie (Menonton Film di Bioskop)
         Story(
             id = "story_watch_movie",
             titleHanzi = "看电影",
@@ -331,7 +331,7 @@ val mandarinBeanStoriesPart16: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 177 (HSK 2): Alarm Clock (Jam Beker yang Cerewet)
+        // Cerita HaloHanzi 177 (HSK 2): Alarm Clock (Jam Beker yang Cerewet)
         Story(
             id = "story_alarm_clock",
             titleHanzi = "闹钟",
@@ -527,7 +527,7 @@ val mandarinBeanStoriesPart16: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 178 (HSK 2): Travel to China (Berwisata ke Tiongkok)
+        // Cerita HaloHanzi 178 (HSK 2): Travel to China (Berwisata ke Tiongkok)
         Story(
             id = "story_travel_to_china",
             titleHanzi = "去中国旅游",
@@ -748,7 +748,7 @@ val mandarinBeanStoriesPart16: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 179 (HSK 2): New Boss (Bos Baru di Kantor)
+        // Cerita HaloHanzi 179 (HSK 2): New Boss (Bos Baru di Kantor)
         Story(
             id = "story_new_boss",
             titleHanzi = "新老板",
@@ -947,7 +947,7 @@ val mandarinBeanStoriesPart16: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 180 (HSK 2): Beginning of Spring (Awal Musim Semi Lichun)
+        // Cerita HaloHanzi 180 (HSK 2): Beginning of Spring (Awal Musim Semi Lichun)
         Story(
             id = "story_beginning_of_spring",
             titleHanzi = "立春",
@@ -1064,7 +1064,7 @@ val mandarinBeanStoriesPart16: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 181 (HSK 2): Buy Earrings (Membeli Anting-anting Cantik)
+        // Cerita HaloHanzi 181 (HSK 2): Buy Earrings (Membeli Anting-anting Cantik)
         Story(
             id = "story_buy_earrings",
             titleHanzi = "买耳环",
@@ -1240,7 +1240,7 @@ val mandarinBeanStoriesPart16: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 182 (HSK 2): Gifts (Etika Memberi Hadiah)
+        // Cerita HaloHanzi 182 (HSK 2): Gifts (Etika Memberi Hadiah)
         Story(
             id = "story_gifts_culture",
             titleHanzi = "礼物",
@@ -1369,7 +1369,7 @@ val mandarinBeanStoriesPart16: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 183 (HSK 2): Get Back Home (Pulang ke Rumah)
+        // Cerita HaloHanzi 183 (HSK 2): Get Back Home (Pulang ke Rumah)
         Story(
             id = "story_get_back_home",
             titleHanzi = "回家",
@@ -1567,7 +1567,7 @@ val mandarinBeanStoriesPart16: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 184 (HSK 2): Winter Solstice Festival (Festival Titik Balik Musim Dingin)
+        // Cerita HaloHanzi 184 (HSK 2): Winter Solstice Festival (Festival Titik Balik Musim Dingin)
         Story(
             id = "story_winter_solstice_festival",
             titleHanzi = "冬至",
@@ -1704,7 +1704,7 @@ val mandarinBeanStoriesPart16: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 185 (HSK 2): Heavy Snow (Salju Lebat Daxue)
+        // Cerita HaloHanzi 185 (HSK 2): Heavy Snow (Salju Lebat Daxue)
         Story(
             id = "story_heavy_snow",
             titleHanzi = "大雪",

@@ -8,7 +8,7 @@ import com.example.chineselearning.data.model.WordToken
 
 val mandarinBeanStoriesPart6: List<Story> by lazy {
     listOf(
-        // Cerita Mandarin Bean 83 (HSK 2): Dad Cried (Ayah Menangis)
+        // Cerita HaloHanzi 83 (HSK 2): Dad Cried (Ayah Menangis)
         Story(
             id = "story_dad_cried",
             titleHanzi = "爸爸哭了",
@@ -179,7 +179,7 @@ val mandarinBeanStoriesPart6: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 84 (HSK 2): Make Phone Calls (Menelepon)
+        // Cerita HaloHanzi 84 (HSK 2): Make Phone Calls (Menelepon)
         Story(
             id = "story_make_phone_calls",
             titleHanzi = "打电话",
@@ -1159,7 +1159,7 @@ val mandarinBeanStoriesPart6: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 85 (HSK 2): Are You Free Tomorrow Night? (Besok Malam Apakah Kamu Ada Waktu Luang?)
+        // Cerita HaloHanzi 85 (HSK 2): Are You Free Tomorrow Night? (Besok Malam Apakah Kamu Ada Waktu Luang?)
         Story(
             id = "story_free_tomorrow_night",
             titleHanzi = "明天晚上你有空吗？",
@@ -1647,7 +1647,7 @@ val mandarinBeanStoriesPart6: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 86 (HSK 2): What Country Are You From? (Kamu Berasal Dari Negara Mana?)
+        // Cerita HaloHanzi 86 (HSK 2): What Country Are You From? (Kamu Berasal Dari Negara Mana?)
         Story(
             id = "story_what_country_are_you_from",
             titleHanzi = "你是哪国人？",
@@ -1997,7 +1997,7 @@ val mandarinBeanStoriesPart6: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 87 (HSK 2): Get a Table at a Restaurant (Menunggu Meja di Restoran)
+        // Cerita HaloHanzi 87 (HSK 2): Get a Table at a Restaurant (Menunggu Meja di Restoran)
         Story(
             id = "story_get_a_table_restaurant",
             titleHanzi = "餐厅等位",
@@ -2281,7 +2281,7 @@ val mandarinBeanStoriesPart6: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 88 (HSK 2): Drunk (Mabuk)
+        // Cerita HaloHanzi 88 (HSK 2): Drunk (Mabuk)
         Story(
             id = "story_drunk",
             titleHanzi = "醉了",
@@ -2444,7 +2444,7 @@ val mandarinBeanStoriesPart6: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 89 (HSK 2): Counting Stars (Menghitung Bintang)
+        // Cerita HaloHanzi 89 (HSK 2): Counting Stars (Menghitung Bintang)
         Story(
             id = "story_counting_stars",
             titleHanzi = "数星星",
@@ -2579,7 +2579,7 @@ val mandarinBeanStoriesPart6: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 90 (HSK 2): Eat Cake (Makan Kue)
+        // Cerita HaloHanzi 90 (HSK 2): Eat Cake (Makan Kue)
         Story(
             id = "story_eat_cake",
             titleHanzi = "吃蛋糕",
@@ -2735,7 +2735,7 @@ val mandarinBeanStoriesPart6: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 91 (HSK 2): The Elder Brother and the Younger Brother (Kakak dan Adik Laki-laki)
+        // Cerita HaloHanzi 91 (HSK 2): The Elder Brother and the Younger Brother (Kakak dan Adik Laki-laki)
         Story(
             id = "story_elder_and_younger_brother",
             titleHanzi = "哥哥和弟弟",

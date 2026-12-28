@@ -300,7 +300,7 @@ object WordTranslationLookup {
         // 1. Curated common entries first for clean Indonesian -> Mandarin mappings of everyday words
         commonFallbackEntries.forEach { registerEntry(it, preferExisting = true) }
 
-        // 2. All vocabulary from all HSK 1-5 units in LearningRepository
+        // 2. All vocabulary from all HSK 1-6 units in LearningRepository
         LearningRepository.units.forEach { unit ->
             unit.lessons.forEach { lesson ->
                 lesson.newWords.forEach { word ->

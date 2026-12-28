@@ -8,7 +8,7 @@ import com.example.chineselearning.data.model.WordToken
 
 val mandarinBeanStoriesPart13: List<Story> by lazy {
     listOf(
-        // Cerita Mandarin Bean 146 (HSK 2): Dad's Birthday (Ulang Tahun Ayah)
+        // Cerita HaloHanzi 146 (HSK 2): Dad's Birthday (Ulang Tahun Ayah)
         Story(
             id = "story_dads_birthday",
             titleHanzi = "爸爸的生日",
@@ -169,7 +169,7 @@ val mandarinBeanStoriesPart13: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 147 (HSK 2): Fishing (Memancing Ikan)
+        // Cerita HaloHanzi 147 (HSK 2): Fishing (Memancing Ikan)
         Story(
             id = "story_fishing",
             titleHanzi = "钓鱼",
@@ -318,7 +318,7 @@ val mandarinBeanStoriesPart13: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 148 (HSK 2): Not My Dog (Bukan Anjing Saya)
+        // Cerita HaloHanzi 148 (HSK 2): Not My Dog (Bukan Anjing Saya)
         Story(
             id = "story_not_my_dog",
             titleHanzi = "不是我的狗",
@@ -480,7 +480,7 @@ val mandarinBeanStoriesPart13: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 149 (HSK 2): Barking Dogs Don't Bite (Anjing Menggonggong Tak Menggigit)
+        // Cerita HaloHanzi 149 (HSK 2): Barking Dogs Don't Bite (Anjing Menggonggong Tak Menggigit)
         Story(
             id = "story_barking_dogs_dont_bite",
             titleHanzi = "叫的狗不咬人",
@@ -637,7 +637,7 @@ val mandarinBeanStoriesPart13: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 150 (HSK 2): Make the Loss Cute (Sepatu Kedua yang Dibuang)
+        // Cerita HaloHanzi 150 (HSK 2): Make the Loss Cute (Sepatu Kedua yang Dibuang)
         Story(
             id = "story_make_the_loss_cute",
             titleHanzi = "第二只鞋子",
@@ -808,7 +808,7 @@ val mandarinBeanStoriesPart13: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 151 (HSK 2): Puppy and Kitten (Anak Anjing dan Anak Kucing)
+        // Cerita HaloHanzi 151 (HSK 2): Puppy and Kitten (Anak Anjing dan Anak Kucing)
         Story(
             id = "story_puppy_and_kitten",
             titleHanzi = "小狗和小猫",
@@ -939,7 +939,7 @@ val mandarinBeanStoriesPart13: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 152 (HSK 2): Whiteboard (Papan Tulis Putih)
+        // Cerita HaloHanzi 152 (HSK 2): Whiteboard (Papan Tulis Putih)
         Story(
             id = "story_whiteboard",
             titleHanzi = "白板",
@@ -1131,7 +1131,7 @@ val mandarinBeanStoriesPart13: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 153 (HSK 2): I Got Angry Today (Hari Ini Aku Marah)
+        // Cerita HaloHanzi 153 (HSK 2): I Got Angry Today (Hari Ini Aku Marah)
         Story(
             id = "story_i_got_angry_today",
             titleHanzi = "今天生气了",
@@ -1337,7 +1337,7 @@ val mandarinBeanStoriesPart13: List<Story> by lazy {
                 )
             )
         ),
-        // Cerita Mandarin Bean 154 (HSK 2): Stratagem (Siasat Cerdik)
+        // Cerita HaloHanzi 154 (HSK 2): Stratagem (Siasat Cerdik)
         Story(
             id = "story_stratagem",
             titleHanzi = "计谋",

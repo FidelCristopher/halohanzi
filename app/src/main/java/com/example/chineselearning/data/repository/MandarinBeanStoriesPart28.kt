@@ -8,7 +8,7 @@ import com.example.chineselearning.data.model.WordToken
 
 val mandarinBeanStoriesPart28: List<Story> by lazy {
     listOf(
-        // Cerita Mandarin Bean 294 (HSK 3): Reading (Kebahagiaan Membaca Buku)
+        // Cerita HaloHanzi 294 (HSK 3): Reading (Kebahagiaan Membaca Buku)
         Story(
             id = "story_reading_joy",
             titleHanzi = "读书的快乐",
@@ -80,7 +80,7 @@ val mandarinBeanStoriesPart28: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 295 (HSK 3): Forget getting off the bus (Tertidur di Bus Hingga Pool Terakhir)
+        // Cerita HaloHanzi 295 (HSK 3): Forget getting off the bus (Tertidur di Bus Hingga Pool Terakhir)
         Story(
             id = "story_bus_sleep",
             titleHanzi = "小学生坐车睡过站",
@@ -154,7 +154,7 @@ val mandarinBeanStoriesPart28: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 296 (HSK 3): World Artificial Intelligence Conference (Konferensi AI Dunia: Visi Jack Ma)
+        // Cerita HaloHanzi 296 (HSK 3): World Artificial Intelligence Conference (Konferensi AI Dunia: Visi Jack Ma)
         Story(
             id = "story_ai_conference",
             titleHanzi = "世界人工智能大会：展望未来",
@@ -229,7 +229,7 @@ val mandarinBeanStoriesPart28: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 297 (HSK 3): Watch movie (Belajar Bahasa Asing Lewat Film)
+        // Cerita HaloHanzi 297 (HSK 3): Watch movie (Belajar Bahasa Asing Lewat Film)
         Story(
             id = "story_watch_movie_learning",
             titleHanzi = "看电影学外语",
@@ -302,7 +302,7 @@ val mandarinBeanStoriesPart28: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 298 (HSK 3): I love hot pot (Ikon Kuliner Tiongkok: Hot Pot)
+        // Cerita HaloHanzi 298 (HSK 3): I love hot pot (Ikon Kuliner Tiongkok: Hot Pot)
         Story(
             id = "story_hot_pot",
             titleHanzi = "中国美食名片：火锅",
@@ -375,7 +375,7 @@ val mandarinBeanStoriesPart28: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 299 (HSK 3): Change of life (Adaptasi Hidup di Tiongkok)
+        // Cerita HaloHanzi 299 (HSK 3): Change of life (Adaptasi Hidup di Tiongkok)
         Story(
             id = "story_change_of_life",
             titleHanzi = "初到中国的适应与成长",
@@ -447,7 +447,7 @@ val mandarinBeanStoriesPart28: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 300 (HSK 3): Get Drunk (Ayah Mabuk dan Dua Polisi)
+        // Cerita HaloHanzi 300 (HSK 3): Get Drunk (Ayah Mabuk dan Dua Polisi)
         Story(
             id = "story_get_drunk",
             titleHanzi = "父子论“醉”",
@@ -521,7 +521,7 @@ val mandarinBeanStoriesPart28: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 301 (HSK 3): Making money is not easy (Pengalaman Menjual Kacang di Hari Panas)
+        // Cerita HaloHanzi 301 (HSK 3): Making money is not easy (Pengalaman Menjual Kacang di Hari Panas)
         Story(
             id = "story_making_money",
             titleHanzi = "摆摊体验赚钱不易",
@@ -594,7 +594,7 @@ val mandarinBeanStoriesPart28: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 302 (HSK 3): Get Free Changes (Kotak Koin Receh Gratis untuk Bus)
+        // Cerita HaloHanzi 302 (HSK 3): Get Free Changes (Kotak Koin Receh Gratis untuk Bus)
         Story(
             id = "story_free_changes",
             titleHanzi = "小学生设爱心零钱盒",
@@ -667,7 +667,7 @@ val mandarinBeanStoriesPart28: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 303 (HSK 3): Shoulder (Kekuatan Pundak / Bahu Sandaran)
+        // Cerita HaloHanzi 303 (HSK 3): Shoulder (Kekuatan Pundak / Bahu Sandaran)
         Story(
             id = "story_shoulder",
             titleHanzi = "肩膀的力量",

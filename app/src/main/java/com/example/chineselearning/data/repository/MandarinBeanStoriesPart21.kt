@@ -8,7 +8,7 @@ import com.example.chineselearning.data.model.WordToken
 
 val mandarinBeanStoriesPart21: List<Story> by lazy {
     listOf(
-        // Cerita Mandarin Bean 224 (HSK 3): Do you have WeChat account? (Apakah Kamu Punya Akun WeChat?)
+        // Cerita HaloHanzi 224 (HSK 3): Do you have WeChat account? (Apakah Kamu Punya Akun WeChat?)
         Story(
             id = "story_wechat_account",
             titleHanzi = "你有微信吗？",
@@ -81,7 +81,7 @@ val mandarinBeanStoriesPart21: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 225 (HSK 3): Where is the subway station? (Ke Yu Garden Naik Bus atau Subway?)
+        // Cerita HaloHanzi 225 (HSK 3): Where is the subway station? (Ke Yu Garden Naik Bus atau Subway?)
         Story(
             id = "story_subway_station",
             titleHanzi = "去豫园怎么走？",
@@ -155,7 +155,7 @@ val mandarinBeanStoriesPart21: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 226 (HSK 3): Book a hotel (Memesan Kamar Hotel)
+        // Cerita HaloHanzi 226 (HSK 3): Book a hotel (Memesan Kamar Hotel)
         Story(
             id = "story_book_a_hotel",
             titleHanzi = "预订酒店",
@@ -231,7 +231,7 @@ val mandarinBeanStoriesPart21: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 227 (HSK 3): Room Service (Layanan Kamar Hotel)
+        // Cerita HaloHanzi 227 (HSK 3): Room Service (Layanan Kamar Hotel)
         Story(
             id = "story_room_service",
             titleHanzi = "客房服务",
@@ -307,7 +307,7 @@ val mandarinBeanStoriesPart21: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 228 (HSK 3): Where is this? (Pemandangan Kota Shanghai)
+        // Cerita HaloHanzi 228 (HSK 3): Where is this? (Pemandangan Kota Shanghai)
         Story(
             id = "story_where_is_this",
             titleHanzi = "俯瞰上海与文化街",
@@ -381,7 +381,7 @@ val mandarinBeanStoriesPart21: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 229 (HSK 3): Airport: Drop off (Melepas Keberangkatan di Bandara)
+        // Cerita HaloHanzi 229 (HSK 3): Airport: Drop off (Melepas Keberangkatan di Bandara)
         Story(
             id = "story_airport_drop_off",
             titleHanzi = "机场送机：一路顺风",
@@ -454,7 +454,7 @@ val mandarinBeanStoriesPart21: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 230 (HSK 3): Airport: Pick up (Menjemput Teman di Bandara)
+        // Cerita HaloHanzi 230 (HSK 3): Airport: Pick up (Menjemput Teman di Bandara)
         Story(
             id = "story_airport_pick_up",
             titleHanzi = "机场接机：好久不见",
@@ -526,7 +526,7 @@ val mandarinBeanStoriesPart21: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 231 (HSK 3): Where do you feel uncomfortable? (Berobat ke Dokter Saat Demam)
+        // Cerita HaloHanzi 231 (HSK 3): Where do you feel uncomfortable? (Berobat ke Dokter Saat Demam)
         Story(
             id = "story_see_a_doctor",
             titleHanzi = "你哪里不舒服？",
@@ -600,7 +600,7 @@ val mandarinBeanStoriesPart21: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 232 (HSK 3): Rent a house (Menyewa Tempat Tinggal di Luar Kampus)
+        // Cerita HaloHanzi 232 (HSK 3): Rent a house (Menyewa Tempat Tinggal di Luar Kampus)
         Story(
             id = "story_rent_a_house",
             titleHanzi = "校外租房",
@@ -674,7 +674,7 @@ val mandarinBeanStoriesPart21: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 233 (HSK 3): What to do on the weekend? (Memancing & Barbeku di Rumah Kakek)
+        // Cerita HaloHanzi 233 (HSK 3): What to do on the weekend? (Memancing & Barbeku di Rumah Kakek)
         Story(
             id = "story_weekend_grandpa",
             titleHanzi = "去郊区爷爷家",

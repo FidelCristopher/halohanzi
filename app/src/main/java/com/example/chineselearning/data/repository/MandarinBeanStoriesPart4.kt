@@ -8,7 +8,7 @@ import com.example.chineselearning.data.model.WordToken
 
 val mandarinBeanStoriesPart4: List<Story> by lazy {
     listOf(
-        // Cerita Mandarin Bean 56 (HSK 2): Visiting Sister (Menjenguk Kakak Perempuan)
+        // Cerita HaloHanzi 56 (HSK 2): Visiting Sister (Menjenguk Kakak Perempuan)
         Story(
             id = "story_visiting_sister",
             titleHanzi = "看姐姐",
@@ -209,7 +209,7 @@ val mandarinBeanStoriesPart4: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 57 (HSK 2): A Happy Day (Hari yang Menyenangkan)
+        // Cerita HaloHanzi 57 (HSK 2): A Happy Day (Hari yang Menyenangkan)
         Story(
             id = "story_a_happy_day",
             titleHanzi = "高兴的一天",
@@ -420,7 +420,7 @@ val mandarinBeanStoriesPart4: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 58 (HSK 2): Chinese Children Are Too Overweight (Anak-Anak di Tiongkok Terlalu Gemuk)
+        // Cerita HaloHanzi 58 (HSK 2): Chinese Children Are Too Overweight (Anak-Anak di Tiongkok Terlalu Gemuk)
         Story(
             id = "story_chinese_children_overweight",
             titleHanzi = "中国孩子太胖了",
@@ -630,7 +630,7 @@ val mandarinBeanStoriesPart4: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 59 (HSK 2): Swimming Lesson (Les Renang)
+        // Cerita HaloHanzi 59 (HSK 2): Swimming Lesson (Les Renang)
         Story(
             id = "story_swimming_lesson",
             titleHanzi = "游泳课",
@@ -739,7 +739,7 @@ val mandarinBeanStoriesPart4: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 60 (HSK 2): How Old Is Your Dad? (Berapa Umur Ayahmu?)
+        // Cerita HaloHanzi 60 (HSK 2): How Old Is Your Dad? (Berapa Umur Ayahmu?)
         Story(
             id = "story_how_old_is_dad",
             titleHanzi = "爸爸多少岁？",
@@ -854,7 +854,7 @@ val mandarinBeanStoriesPart4: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 61 (HSK 2): Ice Cream (Es Krim)
+        // Cerita HaloHanzi 61 (HSK 2): Ice Cream (Es Krim)
         Story(
             id = "story_ice_cream",
             titleHanzi = "冰淇淋",
@@ -973,7 +973,7 @@ val mandarinBeanStoriesPart4: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 62 (HSK 2): Stop Talking (Jangan Mengobrol Terus!)
+        // Cerita HaloHanzi 62 (HSK 2): Stop Talking (Jangan Mengobrol Terus!)
         Story(
             id = "story_stop_talking",
             titleHanzi = "别说话了",
@@ -1109,7 +1109,7 @@ val mandarinBeanStoriesPart4: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 63 (HSK 2): Lantern Festival (Festival Lampion)
+        // Cerita HaloHanzi 63 (HSK 2): Lantern Festival (Festival Lampion)
         Story(
             id = "story_lantern_festival",
             titleHanzi = "元宵节",
@@ -1276,7 +1276,7 @@ val mandarinBeanStoriesPart4: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 64 (HSK 2): Spring Festival (Tahun Baru Imlek)
+        // Cerita HaloHanzi 64 (HSK 2): Spring Festival (Tahun Baru Imlek)
         Story(
             id = "story_spring_festival",
             titleHanzi = "春节",
@@ -1471,7 +1471,7 @@ val mandarinBeanStoriesPart4: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 65 (HSK 2): Year of the Horse (Tahun Kuda)
+        // Cerita HaloHanzi 65 (HSK 2): Year of the Horse (Tahun Kuda)
         Story(
             id = "story_year_of_horse",
             titleHanzi = "马年",
@@ -1660,7 +1660,7 @@ val mandarinBeanStoriesPart4: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 66 (HSK 2): Two Pieces of Cake (Dua Potong Kue)
+        // Cerita HaloHanzi 66 (HSK 2): Two Pieces of Cake (Dua Potong Kue)
         Story(
             id = "story_two_pieces_of_cake",
             titleHanzi = "两块蛋糕",
@@ -1776,7 +1776,7 @@ val mandarinBeanStoriesPart4: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 67 (HSK 2): My Bicycle (Sepeda Kesayanganku)
+        // Cerita HaloHanzi 67 (HSK 2): My Bicycle (Sepeda Kesayanganku)
         Story(
             id = "story_my_bicycle",
             titleHanzi = "我的自行车",
@@ -1920,7 +1920,7 @@ val mandarinBeanStoriesPart4: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 68 (HSK 2): Which One Should I Buy? (Beli Baju yang Mana?)
+        // Cerita HaloHanzi 68 (HSK 2): Which One Should I Buy? (Beli Baju yang Mana?)
         Story(
             id = "story_which_one_should_i_buy",
             titleHanzi = "买哪件？",
@@ -2035,7 +2035,7 @@ val mandarinBeanStoriesPart4: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 69 (HSK 2): My Daughter (Putri Kecilku)
+        // Cerita HaloHanzi 69 (HSK 2): My Daughter (Putri Kecilku)
         Story(
             id = "story_my_daughter",
             titleHanzi = "我的女儿",
@@ -2191,7 +2191,7 @@ val mandarinBeanStoriesPart4: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 70 (HSK 2): My friend (Teman Baikku Li Ming)
+        // Cerita HaloHanzi 70 (HSK 2): My friend (Teman Baikku Li Ming)
         Story(
             id = "story_my_friend_liming",
             titleHanzi = "我的朋友",
@@ -2352,7 +2352,7 @@ val mandarinBeanStoriesPart4: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 71 (HSK 2): Music (Musik)
+        // Cerita HaloHanzi 71 (HSK 2): Music (Musik)
         Story(
             id = "story_music",
             titleHanzi = "音乐",
@@ -2505,7 +2505,7 @@ val mandarinBeanStoriesPart4: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 72 (HSK 2): Mother's Day (Hari Ibu)
+        // Cerita HaloHanzi 72 (HSK 2): Mother's Day (Hari Ibu)
         Story(
             id = "story_mothers_day",
             titleHanzi = "母亲节",
@@ -2619,7 +2619,7 @@ val mandarinBeanStoriesPart4: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 73 (HSK 2): Have meeting (Menghadiri Rapat Penting)
+        // Cerita HaloHanzi 73 (HSK 2): Have meeting (Menghadiri Rapat Penting)
         Story(
             id = "story_have_meeting",
             titleHanzi = "开会",

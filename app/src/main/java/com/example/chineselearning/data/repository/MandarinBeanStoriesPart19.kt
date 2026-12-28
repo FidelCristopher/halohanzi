@@ -8,7 +8,7 @@ import com.example.chineselearning.data.model.WordToken
 
 val mandarinBeanStoriesPart19: List<Story> by lazy {
     listOf(
-        // Cerita Mandarin Bean 204 (HSK 3): An email —— Thank You for Helping Me Move (Surat Elektronik Terima Kasih Bantu Pindahan)
+        // Cerita HaloHanzi 204 (HSK 3): An email —— Thank You for Helping Me Move (Surat Elektronik Terima Kasih Bantu Pindahan)
         Story(
             id = "story_email_thank_you_for_helping_me_move",
             titleHanzi = "谢谢你帮我搬家",
@@ -109,7 +109,7 @@ val mandarinBeanStoriesPart19: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 205 (HSK 3): Blind Boxes (Kotak Misteri / Blind Box)
+        // Cerita HaloHanzi 205 (HSK 3): Blind Boxes (Kotak Misteri / Blind Box)
         Story(
             id = "story_blind_boxes",
             titleHanzi = "盲盒",
@@ -206,7 +206,7 @@ val mandarinBeanStoriesPart19: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 206 (HSK 3): How to Get to People's Park? (Bagaimana Menuju Taman Rakyat?)
+        // Cerita HaloHanzi 206 (HSK 3): How to Get to People's Park? (Bagaimana Menuju Taman Rakyat?)
         Story(
             id = "story_how_to_get_to_peoples_park",
             titleHanzi = "怎么去人民公园？",
@@ -282,7 +282,7 @@ val mandarinBeanStoriesPart19: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 207 (HSK 3): A Letter — Language Class (Surat: Kelas Bahasa)
+        // Cerita HaloHanzi 207 (HSK 3): A Letter — Language Class (Surat: Kelas Bahasa)
         Story(
             id = "story_letter_language_class",
             titleHanzi = "一封信——语言班",
@@ -374,7 +374,7 @@ val mandarinBeanStoriesPart19: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 208 (HSK 3): Diary — My Day (Buku Harian: Hariku)
+        // Cerita HaloHanzi 208 (HSK 3): Diary — My Day (Buku Harian: Hariku)
         Story(
             id = "story_diary_my_day",
             titleHanzi = "日记——我的一天",
@@ -463,7 +463,7 @@ val mandarinBeanStoriesPart19: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 209 (HSK 3): Mom is Missing (Ibu Menghilang di Rest Area)
+        // Cerita HaloHanzi 209 (HSK 3): Mom is Missing (Ibu Menghilang di Rest Area)
         Story(
             id = "story_mom_is_missing",
             titleHanzi = "妈妈不见了",
@@ -552,7 +552,7 @@ val mandarinBeanStoriesPart19: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 210 (HSK 3): My Bedroom (Kamar Tidurku)
+        // Cerita HaloHanzi 210 (HSK 3): My Bedroom (Kamar Tidurku)
         Story(
             id = "story_my_bedroom",
             titleHanzi = "我的卧室",
@@ -618,7 +618,7 @@ val mandarinBeanStoriesPart19: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 211 (HSK 3): My Day — Business Trip to Shenzhen (Hariku: Perjalanan Dinas ke Shenzhen)
+        // Cerita HaloHanzi 211 (HSK 3): My Day — Business Trip to Shenzhen (Hariku: Perjalanan Dinas ke Shenzhen)
         Story(
             id = "story_my_day_trip",
             titleHanzi = "准备出差",
@@ -698,7 +698,7 @@ val mandarinBeanStoriesPart19: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 212 (HSK 3): Age and Address (Etika Panggilan Berdasarkan Usia)
+        // Cerita HaloHanzi 212 (HSK 3): Age and Address (Etika Panggilan Berdasarkan Usia)
         Story(
             id = "story_age_and_address",
             titleHanzi = "年龄和称呼",
@@ -780,7 +780,7 @@ val mandarinBeanStoriesPart19: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 213 (HSK 3): Age (Menebak Usia)
+        // Cerita HaloHanzi 213 (HSK 3): Age (Menebak Usia)
         Story(
             id = "story_age_guess",
             titleHanzi = "猜年龄",

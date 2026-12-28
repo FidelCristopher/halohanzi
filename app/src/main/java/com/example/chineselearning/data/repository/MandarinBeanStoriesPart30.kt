@@ -8,7 +8,7 @@ import com.example.chineselearning.data.model.WordToken
 
 val mandarinBeanStoriesPart30: List<Story> by lazy {
     listOf(
-        // Cerita Mandarin Bean 314 (HSK 3): Today Is the Festival of Father and Daughter (Hari Perempuan atau Hari Ayah dan Anak?)
+        // Cerita HaloHanzi 314 (HSK 3): Today Is the Festival of Father and Daughter (Hari Perempuan atau Hari Ayah dan Anak?)
         Story(
             id = "story_father_daughter_day",
             titleHanzi = "今天是我们的“父女节”",
@@ -82,7 +82,7 @@ val mandarinBeanStoriesPart30: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 315 (HSK 3): Doctor and Fisherman (Cendekiawan dan Nelayan)
+        // Cerita HaloHanzi 315 (HSK 3): Doctor and Fisherman (Cendekiawan dan Nelayan)
         Story(
             id = "story_doctor_and_fisherman",
             titleHanzi = "学者与智勇渔夫",
@@ -159,7 +159,7 @@ val mandarinBeanStoriesPart30: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 316 (HSK 3): Encouragement (Kakek Tua dan Gadis Kecil yang Bernyanyi)
+        // Cerita HaloHanzi 316 (HSK 3): Encouragement (Kakek Tua dan Gadis Kecil yang Bernyanyi)
         Story(
             id = "story_singing_encouragement",
             titleHanzi = "公园里的知音老人",
@@ -234,7 +234,7 @@ val mandarinBeanStoriesPart30: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 317 (HSK 3): Catching Thief With Wisdom (Menangkap Pencuri Kapas dengan Cerdik)
+        // Cerita HaloHanzi 317 (HSK 3): Catching Thief With Wisdom (Menangkap Pencuri Kapas dengan Cerdik)
         Story(
             id = "story_catch_cotton_thief",
             titleHanzi = "智慧舞会捉拿棉花贼",
@@ -309,7 +309,7 @@ val mandarinBeanStoriesPart30: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 318 (HSK 3): One Chance (Anak Panah Kedua yang Dibuang Guru)
+        // Cerita HaloHanzi 318 (HSK 3): One Chance (Anak Panah Kedua yang Dibuang Guru)
         Story(
             id = "story_one_chance_arrow",
             titleHanzi = "师傅扔掉的那支箭",
@@ -382,7 +382,7 @@ val mandarinBeanStoriesPart30: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 319 (HSK 3): Smart Child (Bocah Cerdik Makan Apel Gratis)
+        // Cerita HaloHanzi 319 (HSK 3): Smart Child (Bocah Cerdik Makan Apel Gratis)
         Story(
             id = "story_smart_kid_apple",
             titleHanzi = "白吃苹果的机灵小孩",
@@ -455,7 +455,7 @@ val mandarinBeanStoriesPart30: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 320 (HSK 3): The Result of Coveting Little Advantages (Akibat Tergiur Keuntungan Kecil)
+        // Cerita HaloHanzi 320 (HSK 3): The Result of Coveting Little Advantages (Akibat Tergiur Keuntungan Kecil)
         Story(
             id = "story_covet_little_advantages",
             titleHanzi = "贪小便宜吃大亏",
@@ -529,7 +529,7 @@ val mandarinBeanStoriesPart30: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 321 (HSK 3): Sowing and Harvesting (Kakek Tua Menanam Pohon Kurma)
+        // Cerita HaloHanzi 321 (HSK 3): Sowing and Harvesting (Kakek Tua Menanam Pohon Kurma)
         Story(
             id = "story_sowing_date_palms",
             titleHanzi = "老汉栽种椰枣树",
@@ -602,7 +602,7 @@ val mandarinBeanStoriesPart30: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 322 (HSK 3): Fairness (Dua Anjing Kecil dan Keadilan Sang Anjing Besar)
+        // Cerita HaloHanzi 322 (HSK 3): Fairness (Dua Anjing Kecil dan Keadilan Sang Anjing Besar)
         Story(
             id = "story_fairness_dogs",
             titleHanzi = "大狗咬饼干的“公平”",
@@ -676,7 +676,7 @@ val mandarinBeanStoriesPart30: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 323 (HSK 3): A Cup (Master Zen Menuang Air Cangkir Kekayaan)
+        // Cerita HaloHanzi 323 (HSK 3): A Cup (Master Zen Menuang Air Cangkir Kekayaan)
         Story(
             id = "story_zen_cup_wealth",
             titleHanzi = "禅师溢水论财富",

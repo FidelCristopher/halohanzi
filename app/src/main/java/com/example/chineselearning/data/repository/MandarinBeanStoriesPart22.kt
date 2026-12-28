@@ -8,7 +8,7 @@ import com.example.chineselearning.data.model.WordToken
 
 val mandarinBeanStoriesPart22: List<Story> by lazy {
     listOf(
-        // Cerita Mandarin Bean 234 (HSK 3): I have been learning Chinese for three years (Tiga Empat Tahun Belajar Bahasa Mandarin)
+        // Cerita HaloHanzi 234 (HSK 3): I have been learning Chinese for three years (Tiga Empat Tahun Belajar Bahasa Mandarin)
         Story(
             id = "story_learn_chinese_three_years",
             titleHanzi = "学汉语三四年",
@@ -82,7 +82,7 @@ val mandarinBeanStoriesPart22: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 235 (HSK 3): How did you do on the exam? (Bagaimana Hasil Ujianmu?)
+        // Cerita HaloHanzi 235 (HSK 3): How did you do on the exam? (Bagaimana Hasil Ujianmu?)
         Story(
             id = "story_exam_result",
             titleHanzi = "考试考得怎么样？",
@@ -157,7 +157,7 @@ val mandarinBeanStoriesPart22: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 236 (HSK 3): Prepare for a test (Mempersiapkan Diri Menghadapi Ujian)
+        // Cerita HaloHanzi 236 (HSK 3): Prepare for a test (Mempersiapkan Diri Menghadapi Ujian)
         Story(
             id = "story_prepare_exam",
             titleHanzi = "准备考试",
@@ -231,7 +231,7 @@ val mandarinBeanStoriesPart22: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 237 (HSK 3): Leave application note (Mengisi Formulir Izin Sakit)
+        // Cerita HaloHanzi 237 (HSK 3): Leave application note (Mengisi Formulir Izin Sakit)
         Story(
             id = "story_leave_note",
             titleHanzi = "请假条与规定",
@@ -305,7 +305,7 @@ val mandarinBeanStoriesPart22: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 238 (HSK 3): Ask for leave for me (Minta Tolong Izinkan Sakit)
+        // Cerita HaloHanzi 238 (HSK 3): Ask for leave for me (Minta Tolong Izinkan Sakit)
         Story(
             id = "story_ask_for_leave",
             titleHanzi = "帮我请假",
@@ -379,7 +379,7 @@ val mandarinBeanStoriesPart22: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 239 (HSK 3): Going to be late (Buru-buru Takut Terlambat)
+        // Cerita HaloHanzi 239 (HSK 3): Going to be late (Buru-buru Takut Terlambat)
         Story(
             id = "story_going_to_be_late",
             titleHanzi = "要迟到了？",
@@ -453,7 +453,7 @@ val mandarinBeanStoriesPart22: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 240 (HSK 3): Shopping at the mall (Panduan Lantai Pusat Perbelanjaan)
+        // Cerita HaloHanzi 240 (HSK 3): Shopping at the mall (Panduan Lantai Pusat Perbelanjaan)
         Story(
             id = "story_mall_floors",
             titleHanzi = "新商场逛街指南",
@@ -526,7 +526,7 @@ val mandarinBeanStoriesPart22: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 241 (HSK 3): Going to the mall for shopping? (Pusat Perbelanjaan atau Pasar Grosir?)
+        // Cerita HaloHanzi 241 (HSK 3): Going to the mall for shopping? (Pusat Perbelanjaan atau Pasar Grosir?)
         Story(
             id = "story_mall_shopping",
             titleHanzi = "商场还是批发市场？",
@@ -598,7 +598,7 @@ val mandarinBeanStoriesPart22: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 242 (HSK 3): Order takeout (Memesan Makanan Online)
+        // Cerita HaloHanzi 242 (HSK 3): Order takeout (Memesan Makanan Online)
         Story(
             id = "story_order_takeout",
             titleHanzi = "点外卖：美团与饿了么",
@@ -672,7 +672,7 @@ val mandarinBeanStoriesPart22: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 243 (HSK 3): What do you want to eat? (Etika Membayar Tagihan Makanan)
+        // Cerita HaloHanzi 243 (HSK 3): What do you want to eat? (Etika Membayar Tagihan Makanan)
         Story(
             id = "story_pay_the_bill",
             titleHanzi = "结账买单：AA制还是请客？",

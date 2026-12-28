@@ -8,7 +8,7 @@ import com.example.chineselearning.data.model.WordToken
 
 val mandarinBeanStoriesPart26: List<Story> by lazy {
     listOf(
-        // Cerita Mandarin Bean 274 (HSK 3): The Dispute Between Southerners and Northerners (Perbedaan Selera Utara dan Selatan)
+        // Cerita HaloHanzi 274 (HSK 3): The Dispute Between Southerners and Northerners (Perbedaan Selera Utara dan Selatan)
         Story(
             id = "story_south_north_taste",
             titleHanzi = "南北风味：咸甜之争",
@@ -83,7 +83,7 @@ val mandarinBeanStoriesPart26: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 275 (HSK 3): Chinese Characters (Evolusi Karakter Hanzi)
+        // Cerita HaloHanzi 275 (HSK 3): Chinese Characters (Evolusi Karakter Hanzi)
         Story(
             id = "story_chinese_characters",
             titleHanzi = "汉字六千年演变与魅力",
@@ -157,7 +157,7 @@ val mandarinBeanStoriesPart26: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 276 (HSK 3): Kobe Bryant Passed Away in an Accident (Bintang Basket Kobe Bryant)
+        // Cerita HaloHanzi 276 (HSK 3): Kobe Bryant Passed Away in an Accident (Bintang Basket Kobe Bryant)
         Story(
             id = "story_kobe_bryant",
             titleHanzi = "巨星科比意外陨落",
@@ -231,7 +231,7 @@ val mandarinBeanStoriesPart26: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 277 (HSK 3): Total Population of Mainland China (Demografi Tiongkok dan Penuaan Populasi)
+        // Cerita HaloHanzi 277 (HSK 3): Total Population of Mainland China (Demografi Tiongkok dan Penuaan Populasi)
         Story(
             id = "story_china_population",
             titleHanzi = "中国大陆人口与老龄化",
@@ -304,7 +304,7 @@ val mandarinBeanStoriesPart26: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 278 (HSK 3): Auspicious Numbers (Filosofi Angka Keberuntungan Tionghoa)
+        // Cerita HaloHanzi 278 (HSK 3): Auspicious Numbers (Filosofi Angka Keberuntungan Tionghoa)
         Story(
             id = "story_auspicious_numbers",
             titleHanzi = "中国吉祥数字文化",
@@ -378,7 +378,7 @@ val mandarinBeanStoriesPart26: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 279 (HSK 3): Too Much Homework (Beban PR Berlebih dan Kesehatan Mata)
+        // Cerita HaloHanzi 279 (HSK 3): Too Much Homework (Beban PR Berlebih dan Kesehatan Mata)
         Story(
             id = "story_too_much_homework",
             titleHanzi = "小学生繁重作业与健康",
@@ -452,7 +452,7 @@ val mandarinBeanStoriesPart26: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 280 (HSK 3): Green Hat (Makna Budaya Topi Hijau)
+        // Cerita HaloHanzi 280 (HSK 3): Green Hat (Makna Budaya Topi Hijau)
         Story(
             id = "story_green_hat",
             titleHanzi = "汉语言语中的“绿帽子”",
@@ -525,7 +525,7 @@ val mandarinBeanStoriesPart26: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 281 (HSK 3): Know the ropes (Kuda Tua yang Mengenal Jalan)
+        // Cerita HaloHanzi 281 (HSK 3): Know the ropes (Kuda Tua yang Mengenal Jalan)
         Story(
             id = "story_know_the_ropes",
             titleHanzi = "成语：老马识途",
@@ -600,7 +600,7 @@ val mandarinBeanStoriesPart26: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 282 (HSK 3): The Skilled-Art of Slaughtering Dragons (Keahlian Menyembelih Naga)
+        // Cerita HaloHanzi 282 (HSK 3): The Skilled-Art of Slaughtering Dragons (Keahlian Menyembelih Naga)
         Story(
             id = "story_slaughtering_dragons",
             titleHanzi = "成语：屠龙之技",
@@ -674,7 +674,7 @@ val mandarinBeanStoriesPart26: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 283 (HSK 3): Gild the Lily (Menggambar Kaki Ular)
+        // Cerita HaloHanzi 283 (HSK 3): Gild the Lily (Menggambar Kaki Ular)
         Story(
             id = "story_gild_the_lily",
             titleHanzi = "成语：画蛇添足",

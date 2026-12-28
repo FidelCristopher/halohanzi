@@ -8,7 +8,7 @@ import com.example.chineselearning.data.model.WordToken
 
 val mandarinBeanStoriesPart27: List<Story> by lazy {
     listOf(
-        // Cerita Mandarin Bean 284 (HSK 3): Twenty Years Later (Dua Puluh Tiga Tahun Kemudian Menjadi Orang Tua)
+        // Cerita HaloHanzi 284 (HSK 3): Twenty Years Later (Dua Puluh Tiga Tahun Kemudian Menjadi Orang Tua)
         Story(
             id = "story_twenty_years_later",
             titleHanzi = "二十三年后做父母",
@@ -83,7 +83,7 @@ val mandarinBeanStoriesPart27: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 285 (HSK 3): Colour (Melihat Warna Dunia untuk Pertama Kali)
+        // Cerita HaloHanzi 285 (HSK 3): Colour (Melihat Warna Dunia untuk Pertama Kali)
         Story(
             id = "story_colour_blindness",
             titleHanzi = "第一次看见彩色世界",
@@ -159,7 +159,7 @@ val mandarinBeanStoriesPart27: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 286 (HSK 3): The longest-lived old person passed away (Manusia Tertua di Dunia Berusia 123 Tahun)
+        // Cerita HaloHanzi 286 (HSK 3): The longest-lived old person passed away (Manusia Tertua di Dunia Berusia 123 Tahun)
         Story(
             id = "story_longest_lived",
             titleHanzi = "123岁长寿老人的世纪传奇",
@@ -233,7 +233,7 @@ val mandarinBeanStoriesPart27: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 287 (HSK 3): Rent or buy? (Menyewa Baju Pengganti Membeli)
+        // Cerita HaloHanzi 287 (HSK 3): Rent or buy? (Menyewa Baju Pengganti Membeli)
         Story(
             id = "story_rent_or_buy",
             titleHanzi = "租衣服的环保新风尚",
@@ -308,7 +308,7 @@ val mandarinBeanStoriesPart27: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 288 (HSK 3): The benefits of saying dirty words (Riset Psikologi dan Pelepasan Emosi)
+        // Cerita HaloHanzi 288 (HSK 3): The benefits of saying dirty words (Riset Psikologi dan Pelepasan Emosi)
         Story(
             id = "story_benefits_dirty_words",
             titleHanzi = "心理学与情绪宣泄",
@@ -383,7 +383,7 @@ val mandarinBeanStoriesPart27: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 289 (HSK 3): He who doesn't reach the Great Wall is not a true man (Tak Sampai Tembok Besar Bukanlah Pahlawan)
+        // Cerita HaloHanzi 289 (HSK 3): He who doesn't reach the Great Wall is not a true man (Tak Sampai Tembok Besar Bukanlah Pahlawan)
         Story(
             id = "story_great_wall_hero",
             titleHanzi = "不到长城非好汉",
@@ -455,7 +455,7 @@ val mandarinBeanStoriesPart27: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 290 (HSK 3): The benefits of having a dog (Manfaat Memelihara Anjing)
+        // Cerita HaloHanzi 290 (HSK 3): The benefits of having a dog (Manfaat Memelihara Anjing)
         Story(
             id = "story_benefits_dog",
             titleHanzi = "养狗有益身心健康",
@@ -528,7 +528,7 @@ val mandarinBeanStoriesPart27: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 291 (HSK 3): Stop using smartphone for one year (Tantangan Setahun Tanpa Smartphone)
+        // Cerita HaloHanzi 291 (HSK 3): Stop using smartphone for one year (Tantangan Setahun Tanpa Smartphone)
         Story(
             id = "story_stop_smartphone",
             titleHanzi = "停用智能手机一年挑战",
@@ -603,7 +603,7 @@ val mandarinBeanStoriesPart27: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 292 (HSK 3): Japanese rent car (Orang Jepang Menyewa Mobil Bukan untuk Menyetir)
+        // Cerita HaloHanzi 292 (HSK 3): Japanese rent car (Orang Jepang Menyewa Mobil Bukan untuk Menyetir)
         Story(
             id = "story_japanese_rent_car",
             titleHanzi = "日本共享汽车的独特空间",
@@ -677,7 +677,7 @@ val mandarinBeanStoriesPart27: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 293 (HSK 3): DINK (Gaya Hidup Keluarga Tanpa Anak)
+        // Cerita HaloHanzi 293 (HSK 3): DINK (Gaya Hidup Keluarga Tanpa Anak)
         Story(
             id = "story_dink_lifestyle",
             titleHanzi = "当代丁克家庭生活方式",

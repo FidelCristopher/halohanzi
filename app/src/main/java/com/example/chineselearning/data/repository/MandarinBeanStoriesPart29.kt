@@ -8,7 +8,7 @@ import com.example.chineselearning.data.model.WordToken
 
 val mandarinBeanStoriesPart29: List<Story> by lazy {
     listOf(
-        // Cerita Mandarin Bean 304 (HSK 3): Stupid Question (Jangan Tanya Pertanyaan Konyol)
+        // Cerita HaloHanzi 304 (HSK 3): Stupid Question (Jangan Tanya Pertanyaan Konyol)
         Story(
             id = "story_stupid_question",
             titleHanzi = "别问愚蠢的问题",
@@ -82,7 +82,7 @@ val mandarinBeanStoriesPart29: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 305 (HSK 3): Be late (Mimpi Nonton Sepak Bola)
+        // Cerita HaloHanzi 305 (HSK 3): Be late (Mimpi Nonton Sepak Bola)
         Story(
             id = "story_football_dream",
             titleHanzi = "做梦踢球迟到了",
@@ -155,7 +155,7 @@ val mandarinBeanStoriesPart29: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 306 (HSK 3): A Beautiful Word (Menemukan Kembali Kepercayaan Diri)
+        // Cerita HaloHanzi 306 (HSK 3): A Beautiful Word (Menemukan Kembali Kepercayaan Diri)
         Story(
             id = "story_beautiful_word",
             titleHanzi = "找回自信的凯丽",
@@ -229,7 +229,7 @@ val mandarinBeanStoriesPart29: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 307 (HSK 3): Three Doctoral Brothers (Tiga Saudara Doktor Memasak Mi)
+        // Cerita HaloHanzi 307 (HSK 3): Three Doctoral Brothers (Tiga Saudara Doktor Memasak Mi)
         Story(
             id = "story_three_doctors",
             titleHanzi = "三个博士兄弟煮面",
@@ -303,7 +303,7 @@ val mandarinBeanStoriesPart29: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 308 (HSK 3): Please Take the First Step (Melangkahlah pada Langkah Pertama)
+        // Cerita HaloHanzi 308 (HSK 3): Please Take the First Step (Melangkahlah pada Langkah Pertama)
         Story(
             id = "story_take_first_step",
             titleHanzi = "请迈出第一步",
@@ -377,7 +377,7 @@ val mandarinBeanStoriesPart29: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 309 (HSK 3): Ten Minutes of Life (Permainan 10 Menit Emas Kehidupan)
+        // Cerita HaloHanzi 309 (HSK 3): Ten Minutes of Life (Permainan 10 Menit Emas Kehidupan)
         Story(
             id = "story_ten_minutes_life",
             titleHanzi = "十分钟的人生游戏",
@@ -452,7 +452,7 @@ val mandarinBeanStoriesPart29: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 310 (HSK 3): Borrow One Dollar (Orang Kaya yang Meminjam Satu Dolar di Bank)
+        // Cerita HaloHanzi 310 (HSK 3): Borrow One Dollar (Orang Kaya yang Meminjam Satu Dolar di Bank)
         Story(
             id = "story_borrow_one_dollar",
             titleHanzi = "借一美元的聪明富翁",
@@ -526,7 +526,7 @@ val mandarinBeanStoriesPart29: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 311 (HSK 3): The Weather I Like (Cuaca yang Selalu Aku Sukai)
+        // Cerita HaloHanzi 311 (HSK 3): The Weather I Like (Cuaca yang Selalu Aku Sukai)
         Story(
             id = "story_weather_i_like",
             titleHanzi = "永远是我喜欢的天气",
@@ -602,7 +602,7 @@ val mandarinBeanStoriesPart29: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 312 (HSK 3): Six Steamed Bread (Pelajaran Enam Buah Roti Mantau)
+        // Cerita HaloHanzi 312 (HSK 3): Six Steamed Bread (Pelajaran Enam Buah Roti Mantau)
         Story(
             id = "story_six_steamed_bread",
             titleHanzi = "六个馒头的教训",
@@ -678,7 +678,7 @@ val mandarinBeanStoriesPart29: List<Story> by lazy {
             )
         ),
 
-        // Cerita Mandarin Bean 313 (HSK 3): Embarrassing Experience (Momen Paling Canggung Bertemu Calon Mertua)
+        // Cerita HaloHanzi 313 (HSK 3): Embarrassing Experience (Momen Paling Canggung Bertemu Calon Mertua)
         Story(
             id = "story_embarrassing_visit",
             titleHanzi = "尴尬的第一次登门",
