@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 266 - Stage 3: Tahap Awal, Sebelumnya & Berbuah
+ * Kosakata: 前期 (qiánqī), 先前 (xiānqián), 结果 (jiēguǒ)
+ */
+
+val bab266Stage3Part1Exercises = listOf(
+    Exercise(
+        id = "u266_s3_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "前期",
+        targetPinyin = "qiánqī",
+        targetTranslation = "tahap awal",
+        correctAnswer = "tahap awal",
+        audioToSpeak = "前期",
+        pictureOptions = listOf(
+            PictureOption("u266_s3_p1_p1_1", "tahap awal", "", R.drawable.art_edu_study, true),
+            PictureOption("u266_s3_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u266_s3_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u266_s3_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u266_s3_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "先前",
+        targetPinyin = "xiānqián",
+        targetTranslation = "sebelumnya",
+        correctAnswer = "sebelumnya",
+        audioToSpeak = "先前",
+        pictureOptions = listOf(
+            PictureOption("u266_s3_p1_p2_1", "sebelumnya", "", R.drawable.art_tour_travel, true),
+            PictureOption("u266_s3_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u266_s3_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u266_s3_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u266_s3_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u266_s3_p1_q3_1", "前期", "qiánqī", "tahap awal"),
+            MatchPairItem("u266_s3_p1_q3_2", "先前", "xiānqián", "sebelumnya"),
+            MatchPairItem("u266_s3_p1_q3_3", "前提", "qiántí", "syarat utama / premis"),
+            MatchPairItem("u266_s3_p1_q3_4", "假设", "jiǎshè", "andaikan / hipotesis")
+        )
+    ),
+    Exercise(
+        id = "u266_s3_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "tahap awal",
+        sentenceWithBlank = "前期 (________)",
+        targetHanzi = "前期",
+        targetPinyin = "qiánqī",
+        correctAnswer = "qianqi",
+        keyboardKeys = listOf("q", "i", "a", "n", "e", "o", "u", "b", "d", "g", "h", "j"),
+        audioToSpeak = "前期"
+    ),
+    Exercise(
+        id = "u266_s3_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "sebelumnya",
+        sentenceWithBlank = "先前 (________)",
+        targetHanzi = "先前",
+        targetPinyin = "xiānqián",
+        correctAnswer = "xianqian",
+        keyboardKeys = listOf("x", "i", "a", "n", "q", "e", "o", "u", "b", "d", "g", "h"),
+        audioToSpeak = "先前"
+    ),
+    Exercise(
+        id = "u266_s3_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "前期 准备 做得 越 充分 后面 越 顺利",
+        targetPinyin = "Qiánqī zhǔnbèi zuòde yuè chōngfèn hòumiàn yuè shùnlì",
+        targetTranslation = "Semakin matang persiapan tahap awal, selanjutnya makin lancar.",
+        options = listOf(
+            "Semakin matang persiapan tahap awal, selanjutnya makin lancar.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Semakin matang persiapan tahap awal, selanjutnya makin lancar.",
+        audioToSpeak = "前期准备做得越充分后面越顺利。"
+    ),
+    Exercise(
+        id = "u266_s3_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这家 店比 先前 装修 得 更加 温馨 了",
+        targetPinyin = "Zhèjiā diànbǐ xiānqián zhuāngxiū de gèngjiā wēnxīn le",
+        targetTranslation = "Toko ini direnovasi lebih nyaman dibanding sebelumnya.",
+        options = listOf(
+            "Toko ini direnovasi lebih nyaman dibanding sebelumnya.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Toko ini direnovasi lebih nyaman dibanding sebelumnya.",
+        audioToSpeak = "这家店比先前装修得更加温馨了。"
+    ),
+    Exercise(
+        id = "u266_s3_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "前期 准备 做得 越 充分 后面 越 顺利",
+        targetPinyin = "Qiánqī zhǔnbèi zuòde yuè chōngfèn hòumiàn yuè shùnlì",
+        targetTranslation = "Semakin matang persiapan tahap awal, selanjutnya makin lancar.",
+        sentenceWithBlank = "Semakin matang persiapan tahap awal, selanjutnya makin lancar. (arti 前期 = ________)",
+        options = listOf("tahap awal", "syarat utama", "andaikan", "makna"),
+        correctAnswer = "tahap awal",
+        audioToSpeak = "前期准备做得越充分后面越顺利。"
+    ),
+    Exercise(
+        id = "u266_s3_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Semakin matang persiapan tahap awal, selanjutnya makin lancar.",
+        targetHanzi = "前期 准备 做得 越 充分 后面 越 顺利",
+        targetPinyin = "Qiánqī zhǔnbèi zuòde yuè chōngfèn hòumiàn yuè shùnlì",
+        wordChips = listOf("前期:Qiánqī", "准备:zhǔnbèi", "做得:zuòde", "越:yuè", "充分:chōngfèn", "后面:hòumiàn", "越:yuè", "顺利:shùnlì"),
+        correctAnswer = "前期,准备,做得,越,充分,后面,越,顺利",
+        illustrationRes = 0,
+        audioToSpeak = "前期准备做得越充分后面越顺利。"
+    ),
+    Exercise(
+        id = "u266_s3_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Toko ini direnovasi lebih nyaman dibanding sebelumnya.",
+        targetHanzi = "这家 店比 先前 装修 得 更加 温馨 了",
+        targetPinyin = "Zhèjiā diànbǐ xiānqián zhuāngxiū de gèngjiā wēnxīn le",
+        wordChips = listOf("这家:Zhèjiā", "店比:diànbǐ", "先前:xiānqián", "装修:zhuāngxiū", "得:de", "更加:gèngjiā", "温馨:wēnxīn", "了:le"),
+        correctAnswer = "这家,店比,先前,装修,得,更加,温馨,了",
+        audioToSpeak = "这家店比先前装修得更加温馨了。"
+    )
+)
+
+val bab266Stage3Part2Exercises = listOf(
+    Exercise(
+        id = "u266_s3_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "先前",
+        targetPinyin = "xiānqián",
+        targetTranslation = "sebelumnya",
+        correctAnswer = "sebelumnya",
+        audioToSpeak = "先前",
+        pictureOptions = listOf(
+            PictureOption("u266_s3_p2_p1_1", "sebelumnya", "", R.drawable.art_two_friends, true),
+            PictureOption("u266_s3_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u266_s3_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u266_s3_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u266_s3_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "结果",
+        targetPinyin = "jiēguǒ",
+        targetTranslation = "berbuah / hasil",
+        correctAnswer = "berbuah / hasil",
+        audioToSpeak = "结果",
+        pictureOptions = listOf(
+            PictureOption("u266_s3_p2_p2_1", "berbuah / hasil", "", R.drawable.art_food_cake, true),
+            PictureOption("u266_s3_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u266_s3_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u266_s3_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u266_s3_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u266_s3_p2_q3_1", "先前", "xiānqián", "sebelumnya"),
+            MatchPairItem("u266_s3_p2_q3_2", "结果", "jiēguǒ", "berbuah / hasil"),
+            MatchPairItem("u266_s3_p2_q3_3", "前提", "qiántí", "syarat utama / premis"),
+            MatchPairItem("u266_s3_p2_q3_4", "假设", "jiǎshè", "andaikan / hipotesis")
+        )
+    ),
+    Exercise(
+        id = "u266_s3_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "sebelumnya",
+        sentenceWithBlank = "先前 (________)",
+        targetHanzi = "先前",
+        targetPinyin = "xiānqián",
+        correctAnswer = "xianqian",
+        keyboardKeys = listOf("x", "i", "a", "n", "q", "e", "o", "u", "b", "d", "g", "h"),
+        audioToSpeak = "先前"
+    ),
+    Exercise(
+        id = "u266_s3_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "berbuah / hasil",
+        sentenceWithBlank = "结果 (________)",
+        targetHanzi = "结果",
+        targetPinyin = "jiēguǒ",
+        correctAnswer = "jieguo",
+        keyboardKeys = listOf("j", "i", "e", "g", "u", "o", "a", "b", "d", "h", "l", "m"),
+        audioToSpeak = "结果"
+    ),
+    Exercise(
+        id = "u266_s3_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "院子里 那棵 苹果树 今年 终于 开花 结果 了",
+        targetPinyin = "Yuànzilǐ nàkē píngguǒshù jīnnián zhōngyú kāihuā jiēguǒ le",
+        targetTranslation = "Pohon apel di halaman tahun ini akhirnya berbunga dan berbuah.",
+        options = listOf(
+            "Pohon apel di halaman tahun ini akhirnya berbunga dan berbuah.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Pohon apel di halaman tahun ini akhirnya berbunga dan berbuah.",
+        audioToSpeak = "院子里那棵苹果树今年终于开花结果了。"
+    ),
+    Exercise(
+        id = "u266_s3_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "经过 前期 调研 我们 确定 了 最终 方案",
+        targetPinyin = "Jīngguò qiánqī diàoyán wǒmen quèdìng le zuìzhōng fāng'àn",
+        targetTranslation = "Setelah survei tahap awal, kami menetapkan rencana final.",
+        options = listOf(
+            "Setelah survei tahap awal, kami menetapkan rencana final.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Setelah survei tahap awal, kami menetapkan rencana final.",
+        audioToSpeak = "经过前期调研我们确定了最终方案。"
+    ),
+    Exercise(
+        id = "u266_s3_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "院子里 那棵 苹果树 今年 终于 开花 结果 了",
+        targetPinyin = "Yuànzilǐ nàkē píngguǒshù jīnnián zhōngyú kāihuā jiēguǒ le",
+        targetTranslation = "Pohon apel di halaman tahun ini akhirnya berbunga dan berbuah.",
+        sentenceWithBlank = "Pohon apel di halaman tahun ini akhirnya berbunga dan berbuah. (arti 先前 = ________)",
+        options = listOf("sebelumnya", "syarat utama", "andaikan", "makna"),
+        correctAnswer = "sebelumnya",
+        audioToSpeak = "院子里那棵苹果树今年终于开花结果了。"
+    ),
+    Exercise(
+        id = "u266_s3_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Pohon apel di halaman tahun ini akhirnya berbunga dan berbuah.",
+        targetHanzi = "院子里 那棵 苹果树 今年 终于 开花 结果 了",
+        targetPinyin = "Yuànzilǐ nàkē píngguǒshù jīnnián zhōngyú kāihuā jiēguǒ le",
+        wordChips = listOf("院子里:Yuànzilǐ", "那棵:nàkē", "苹果树:píngguǒshù", "今年:jīnnián", "终于:zhōngyú", "开花:kāihuā", "结果:jiēguǒ", "了:le"),
+        correctAnswer = "院子里,那棵,苹果树,今年,终于,开花,结果,了",
+        illustrationRes = 0,
+        audioToSpeak = "院子里那棵苹果树今年终于开花结果了。"
+    ),
+    Exercise(
+        id = "u266_s3_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Setelah survei tahap awal, kami menetapkan rencana final.",
+        targetHanzi = "经过 前期 调研 我们 确定 了 最终 方案",
+        targetPinyin = "Jīngguò qiánqī diàoyán wǒmen quèdìng le zuìzhōng fāng'àn",
+        wordChips = listOf("经过:Jīngguò", "前期:qiánqī", "调研:diàoyán", "我们:wǒmen", "确定:quèdìng", "了:le", "最终:zuìzhōng", "方案:fāng'àn"),
+        correctAnswer = "经过,前期,调研,我们,确定,了,最终,方案",
+        audioToSpeak = "经过前期调研我们确定了最终方案。"
+    )
+)

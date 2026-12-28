@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 267 - Stage 2: Kecuali, Selain Itu & Pengecualian
+ * Kosakata: 除非 (chúfēi), 除 (chú), 例外 (lìwài)
+ */
+
+val bab267Stage2Part1Exercises = listOf(
+    Exercise(
+        id = "u267_s2_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "除非",
+        targetPinyin = "chúfēi",
+        targetTranslation = "kecuali jika",
+        correctAnswer = "kecuali jika",
+        audioToSpeak = "除非",
+        pictureOptions = listOf(
+            PictureOption("u267_s2_p1_p1_1", "kecuali jika", "", R.drawable.art_edu_study, true),
+            PictureOption("u267_s2_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u267_s2_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u267_s2_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u267_s2_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "除",
+        targetPinyin = "chú",
+        targetTranslation = "kecuali / selain",
+        correctAnswer = "kecuali / selain",
+        audioToSpeak = "除",
+        pictureOptions = listOf(
+            PictureOption("u267_s2_p1_p2_1", "kecuali / selain", "", R.drawable.art_tour_travel, true),
+            PictureOption("u267_s2_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u267_s2_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u267_s2_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u267_s2_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u267_s2_p1_q3_1", "除非", "chúfēi", "kecuali jika"),
+            MatchPairItem("u267_s2_p1_q3_2", "除", "chú", "kecuali / selain"),
+            MatchPairItem("u267_s2_p1_q3_3", "即便", "jíbiàn", "meskipun / sekalipun"),
+            MatchPairItem("u267_s2_p1_q3_4", "就算", "jiùsuàn", "kalaupun / meskipun")
+        )
+    ),
+    Exercise(
+        id = "u267_s2_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "kecuali jika",
+        sentenceWithBlank = "除非 (________)",
+        targetHanzi = "除非",
+        targetPinyin = "chúfēi",
+        correctAnswer = "chufei",
+        keyboardKeys = listOf("c", "h", "u", "f", "e", "i", "a", "o", "b", "d", "g", "j"),
+        audioToSpeak = "除非"
+    ),
+    Exercise(
+        id = "u267_s2_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "kecuali / selain",
+        sentenceWithBlank = "除 (________)",
+        targetHanzi = "除",
+        targetPinyin = "chú",
+        correctAnswer = "chu",
+        keyboardKeys = listOf("c", "h", "u", "a", "e", "i", "o", "b", "d", "g", "j", "l"),
+        audioToSpeak = "除"
+    ),
+    Exercise(
+        id = "u267_s2_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "除非 提前 预约 否则 周末 很难 排到 位子",
+        targetPinyin = "Chúfēi tíqián yùyuē fǒuzé zhōumò hěnnán páidào wèizi",
+        targetTranslation = "Kecuali pesan tempat lebih awal, akhir pekan sulit dapat meja.",
+        options = listOf(
+            "Kecuali pesan tempat lebih awal, akhir pekan sulit dapat meja.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Kecuali pesan tempat lebih awal, akhir pekan sulit dapat meja.",
+        audioToSpeak = "除非提前预约否则周末很难排到位子。"
+    ),
+    Exercise(
+        id = "u267_s2_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这项 规定 适用于 所有 成员 无 一 例外",
+        targetPinyin = "Zhèxiàng guīdìng shìyòngyú suǒyǒu chéngyuán wú yī lìwài",
+        targetTranslation = "Aturan ini berlaku bagi semua anggota tanpa terkecuali.",
+        options = listOf(
+            "Aturan ini berlaku bagi semua anggota tanpa terkecuali.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Aturan ini berlaku bagi semua anggota tanpa terkecuali.",
+        audioToSpeak = "这项规定适用于所有成员无一例外。"
+    ),
+    Exercise(
+        id = "u267_s2_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "除非 提前 预约 否则 周末 很难 排到 位子",
+        targetPinyin = "Chúfēi tíqián yùyuē fǒuzé zhōumò hěnnán páidào wèizi",
+        targetTranslation = "Kecuali pesan tempat lebih awal, akhir pekan sulit dapat meja.",
+        sentenceWithBlank = "Kecuali pesan tempat lebih awal, akhir pekan sulit dapat meja. (arti 除非 = ________)",
+        options = listOf("kecuali jika", "meskipun", "kalaupun", "walaupun"),
+        correctAnswer = "kecuali jika",
+        audioToSpeak = "除非提前预约否则周末很难排到位子。"
+    ),
+    Exercise(
+        id = "u267_s2_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Kecuali pesan tempat lebih awal, akhir pekan sulit dapat meja.",
+        targetHanzi = "除非 提前 预约 否则 周末 很难 排到 位子",
+        targetPinyin = "Chúfēi tíqián yùyuē fǒuzé zhōumò hěnnán páidào wèizi",
+        wordChips = listOf("除非:Chúfēi", "提前:tíqián", "预约:yùyuē", "否则:fǒuzé", "周末:zhōumò", "很难:hěnnán", "排到:páidào", "位子:wèizi"),
+        correctAnswer = "除非,提前,预约,否则,周末,很难,排到,位子",
+        illustrationRes = 0,
+        audioToSpeak = "除非提前预约否则周末很难排到位子。"
+    ),
+    Exercise(
+        id = "u267_s2_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Aturan ini berlaku bagi semua anggota tanpa terkecuali.",
+        targetHanzi = "这项 规定 适用于 所有 成员 无 一 例外",
+        targetPinyin = "Zhèxiàng guīdìng shìyòngyú suǒyǒu chéngyuán wú yī lìwài",
+        wordChips = listOf("这项:Zhèxiàng", "规定:guīdìng", "适用于:shìyòngyú", "所有:suǒyǒu", "成员:chéngyuán", "无:wú", "一:yī", "例外:lìwài"),
+        correctAnswer = "这项,规定,适用于,所有,成员,无,一,例外",
+        audioToSpeak = "这项规定适用于所有成员无一例外。"
+    )
+)
+
+val bab267Stage2Part2Exercises = listOf(
+    Exercise(
+        id = "u267_s2_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "除",
+        targetPinyin = "chú",
+        targetTranslation = "kecuali / selain",
+        correctAnswer = "kecuali / selain",
+        audioToSpeak = "除",
+        pictureOptions = listOf(
+            PictureOption("u267_s2_p2_p1_1", "kecuali / selain", "", R.drawable.art_two_friends, true),
+            PictureOption("u267_s2_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u267_s2_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u267_s2_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u267_s2_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "例外",
+        targetPinyin = "lìwài",
+        targetTranslation = "pengecualian",
+        correctAnswer = "pengecualian",
+        audioToSpeak = "例外",
+        pictureOptions = listOf(
+            PictureOption("u267_s2_p2_p2_1", "pengecualian", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u267_s2_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u267_s2_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u267_s2_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u267_s2_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u267_s2_p2_q3_1", "除", "chú", "kecuali / selain"),
+            MatchPairItem("u267_s2_p2_q3_2", "例外", "lìwài", "pengecualian"),
+            MatchPairItem("u267_s2_p2_q3_3", "即便", "jíbiàn", "meskipun / sekalipun"),
+            MatchPairItem("u267_s2_p2_q3_4", "就算", "jiùsuàn", "kalaupun / meskipun")
+        )
+    ),
+    Exercise(
+        id = "u267_s2_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "kecuali / selain",
+        sentenceWithBlank = "除 (________)",
+        targetHanzi = "除",
+        targetPinyin = "chú",
+        correctAnswer = "chu",
+        keyboardKeys = listOf("c", "h", "u", "a", "e", "i", "o", "b", "d", "g", "j", "l"),
+        audioToSpeak = "除"
+    ),
+    Exercise(
+        id = "u267_s2_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "pengecualian",
+        sentenceWithBlank = "例外 (________)",
+        targetHanzi = "例外",
+        targetPinyin = "lìwài",
+        correctAnswer = "liwai",
+        keyboardKeys = listOf("l", "i", "w", "a", "e", "o", "u", "b", "d", "g", "h", "j"),
+        audioToSpeak = "例外"
+    ),
+    Exercise(
+        id = "u267_s2_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "除 星期一 闭馆 外 博物馆 每天 都 开放",
+        targetPinyin = "Chú xīngqīyī bìguǎn wài bówùguǎn měitiān dōu kāifàng",
+        targetTranslation = "Selain hari Senin tutup, museum buka setiap hari.",
+        options = listOf(
+            "Selain hari Senin tutup, museum buka setiap hari.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Selain hari Senin tutup, museum buka setiap hari.",
+        audioToSpeak = "除星期一闭馆外博物馆每天都开放。"
+    ),
+    Exercise(
+        id = "u267_s2_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "他 平时 很少 迟到 今天 只是 个 例外",
+        targetPinyin = "Tā píngshí hěnshǎo chídào jīntiān zhǐshì gè lìwài",
+        targetTranslation = "Dia biasanya jarang terlambat, hari ini hanya pengecualian.",
+        options = listOf(
+            "Dia biasanya jarang terlambat, hari ini hanya pengecualian.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Dia biasanya jarang terlambat, hari ini hanya pengecualian.",
+        audioToSpeak = "他平时很少迟到今天只是个例外。"
+    ),
+    Exercise(
+        id = "u267_s2_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "除 星期一 闭馆 外 博物馆 每天 都 开放",
+        targetPinyin = "Chú xīngqīyī bìguǎn wài bówùguǎn měitiān dōu kāifàng",
+        targetTranslation = "Selain hari Senin tutup, museum buka setiap hari.",
+        sentenceWithBlank = "Selain hari Senin tutup, museum buka setiap hari. (arti 除 = ________)",
+        options = listOf("kecuali", "meskipun", "kalaupun", "walaupun"),
+        correctAnswer = "kecuali",
+        audioToSpeak = "除星期一闭馆外博物馆每天都开放。"
+    ),
+    Exercise(
+        id = "u267_s2_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Selain hari Senin tutup, museum buka setiap hari.",
+        targetHanzi = "除 星期一 闭馆 外 博物馆 每天 都 开放",
+        targetPinyin = "Chú xīngqīyī bìguǎn wài bówùguǎn měitiān dōu kāifàng",
+        wordChips = listOf("除:Chú", "星期一:xīngqīyī", "闭馆:bìguǎn", "外:wài", "博物馆:bówùguǎn", "每天:měitiān", "都:dōu", "开放:kāifàng"),
+        correctAnswer = "除,星期一,闭馆,外,博物馆,每天,都,开放",
+        illustrationRes = 0,
+        audioToSpeak = "除星期一闭馆外博物馆每天都开放。"
+    ),
+    Exercise(
+        id = "u267_s2_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Dia biasanya jarang terlambat, hari ini hanya pengecualian.",
+        targetHanzi = "他 平时 很少 迟到 今天 只是 个 例外",
+        targetPinyin = "Tā píngshí hěnshǎo chídào jīntiān zhǐshì gè lìwài",
+        wordChips = listOf("他:Tā", "平时:píngshí", "很少:hěnshǎo", "迟到:chídào", "今天:jīntiān", "只是:zhǐshì", "个:gè", "例外:lìwài"),
+        correctAnswer = "他,平时,很少,迟到,今天,只是,个,例外",
+        audioToSpeak = "他平时很少迟到今天只是个例外。"
+    )
+)

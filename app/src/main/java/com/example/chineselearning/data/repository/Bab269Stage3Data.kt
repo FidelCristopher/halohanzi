@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 269 - Stage 3: Jeda, Bergiliran & Selama Itu
+ * Kosakata: 间隔 (jiàngé), 轮流 (lúnliú), 其间 (qíjiān)
+ */
+
+val bab269Stage3Part1Exercises = listOf(
+    Exercise(
+        id = "u269_s3_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "间隔",
+        targetPinyin = "jiàngé",
+        targetTranslation = "jarak waktu / jeda",
+        correctAnswer = "jarak waktu / jeda",
+        audioToSpeak = "间隔",
+        pictureOptions = listOf(
+            PictureOption("u269_s3_p1_p1_1", "jarak waktu / jeda", "", R.drawable.art_time_clock, true),
+            PictureOption("u269_s3_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u269_s3_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u269_s3_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u269_s3_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "轮流",
+        targetPinyin = "lúnliú",
+        targetTranslation = "bergiliran",
+        correctAnswer = "bergiliran",
+        audioToSpeak = "轮流",
+        pictureOptions = listOf(
+            PictureOption("u269_s3_p1_p2_1", "bergiliran", "", R.drawable.art_two_friends, true),
+            PictureOption("u269_s3_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u269_s3_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u269_s3_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u269_s3_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u269_s3_p1_q3_1", "间隔", "jiàngé", "jarak waktu / jeda"),
+            MatchPairItem("u269_s3_p1_q3_2", "轮流", "lúnliú", "bergiliran"),
+            MatchPairItem("u269_s3_p1_q3_3", "当今", "dāngjīn", "masa kini / zaman sekarang"),
+            MatchPairItem("u269_s3_p1_q3_4", "常年", "chángnián", "sepanjang tahun")
+        )
+    ),
+    Exercise(
+        id = "u269_s3_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "jarak waktu / jeda",
+        sentenceWithBlank = "间隔 (________)",
+        targetHanzi = "间隔",
+        targetPinyin = "jiàngé",
+        correctAnswer = "jiange",
+        keyboardKeys = listOf("j", "i", "a", "n", "g", "e", "o", "u", "b", "d", "h", "l"),
+        audioToSpeak = "间隔"
+    ),
+    Exercise(
+        id = "u269_s3_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "bergiliran",
+        sentenceWithBlank = "轮流 (________)",
+        targetHanzi = "轮流",
+        targetPinyin = "lúnliú",
+        correctAnswer = "lunliu",
+        keyboardKeys = listOf("l", "u", "n", "i", "a", "e", "o", "b", "d", "g", "h", "j"),
+        audioToSpeak = "轮流"
+    ),
+    Exercise(
+        id = "u269_s3_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "早高峰 地铁 发车 间隔 只有 两 分钟",
+        targetPinyin = "Zǎogāofēng dìtiě fāchē jiàngé zhǐyǒu liǎng fēnzhōng",
+        targetTranslation = "Saat jam sibuk pagi, jeda keberangkatan MRT hanya dua menit.",
+        options = listOf(
+            "Saat jam sibuk pagi, jeda keberangkatan MRT hanya dua menit.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saat jam sibuk pagi, jeda keberangkatan MRT hanya dua menit.",
+        audioToSpeak = "早高峰地铁发车间隔只有两分钟。"
+    ),
+    Exercise(
+        id = "u269_s3_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "长途 自驾 游 我们 两个 人 轮流 开车",
+        targetPinyin = "Chángtú zìjià yóu wǒmen liǎnggè rén lúnliú kāichē",
+        targetTranslation = "Saat perjalanan darat jarak jauh, kami berdua menyetir bergiliran.",
+        options = listOf(
+            "Saat perjalanan darat jarak jauh, kami berdua menyetir bergiliran.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saat perjalanan darat jarak jauh, kami berdua menyetir bergiliran.",
+        audioToSpeak = "长途自驾游我们两个人轮流开车。"
+    ),
+    Exercise(
+        id = "u269_s3_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "早高峰 地铁 发车 间隔 只有 两 分钟",
+        targetPinyin = "Zǎogāofēng dìtiě fāchē jiàngé zhǐyǒu liǎng fēnzhōng",
+        targetTranslation = "Saat jam sibuk pagi, jeda keberangkatan MRT hanya dua menit.",
+        sentenceWithBlank = "Saat jam sibuk pagi, jeda keberangkatan MRT hanya dua menit. (arti 间隔 = ________)",
+        options = listOf("jarak waktu", "masa kini", "sepanjang tahun", "berlanjut"),
+        correctAnswer = "jarak waktu",
+        audioToSpeak = "早高峰地铁发车间隔只有两分钟。"
+    ),
+    Exercise(
+        id = "u269_s3_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Saat jam sibuk pagi, jeda keberangkatan MRT hanya dua menit.",
+        targetHanzi = "早高峰 地铁 发车 间隔 只有 两 分钟",
+        targetPinyin = "Zǎogāofēng dìtiě fāchē jiàngé zhǐyǒu liǎng fēnzhōng",
+        wordChips = listOf("早高峰:Zǎogāofēng", "地铁:dìtiě", "发车:fāchē", "间隔:jiàngé", "只有:zhǐyǒu", "两:liǎng", "分钟:fēnzhōng"),
+        correctAnswer = "早高峰,地铁,发车,间隔,只有,两,分钟",
+        illustrationRes = 0,
+        audioToSpeak = "早高峰地铁发车间隔只有两分钟。"
+    ),
+    Exercise(
+        id = "u269_s3_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Saat perjalanan darat jarak jauh, kami berdua menyetir bergiliran.",
+        targetHanzi = "长途 自驾 游 我们 两个 人 轮流 开车",
+        targetPinyin = "Chángtú zìjià yóu wǒmen liǎnggè rén lúnliú kāichē",
+        wordChips = listOf("长途:Chángtú", "自驾:zìjià", "游:yóu", "我们:wǒmen", "两个:liǎnggè", "人:rén", "轮流:lúnliú", "开车:kāichē"),
+        correctAnswer = "长途,自驾,游,我们,两个,人,轮流,开车",
+        audioToSpeak = "长途自驾游我们两个人轮流开车。"
+    )
+)
+
+val bab269Stage3Part2Exercises = listOf(
+    Exercise(
+        id = "u269_s3_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "轮流",
+        targetPinyin = "lúnliú",
+        targetTranslation = "bergiliran",
+        correctAnswer = "bergiliran",
+        audioToSpeak = "轮流",
+        pictureOptions = listOf(
+            PictureOption("u269_s3_p2_p1_1", "bergiliran", "", R.drawable.art_cal_week_cycle, true),
+            PictureOption("u269_s3_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u269_s3_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u269_s3_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u269_s3_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "其间",
+        targetPinyin = "qíjiān",
+        targetTranslation = "selama waktu itu",
+        correctAnswer = "selama waktu itu",
+        audioToSpeak = "其间",
+        pictureOptions = listOf(
+            PictureOption("u269_s3_p2_p2_1", "selama waktu itu", "", R.drawable.art_time_clock, true),
+            PictureOption("u269_s3_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u269_s3_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u269_s3_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u269_s3_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u269_s3_p2_q3_1", "轮流", "lúnliú", "bergiliran"),
+            MatchPairItem("u269_s3_p2_q3_2", "其间", "qíjiān", "selama waktu itu"),
+            MatchPairItem("u269_s3_p2_q3_3", "当今", "dāngjīn", "masa kini / zaman sekarang"),
+            MatchPairItem("u269_s3_p2_q3_4", "常年", "chángnián", "sepanjang tahun")
+        )
+    ),
+    Exercise(
+        id = "u269_s3_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "bergiliran",
+        sentenceWithBlank = "轮流 (________)",
+        targetHanzi = "轮流",
+        targetPinyin = "lúnliú",
+        correctAnswer = "lunliu",
+        keyboardKeys = listOf("l", "u", "n", "i", "a", "e", "o", "b", "d", "g", "h", "j"),
+        audioToSpeak = "轮流"
+    ),
+    Exercise(
+        id = "u269_s3_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "selama waktu itu",
+        sentenceWithBlank = "其间 (________)",
+        targetHanzi = "其间",
+        targetPinyin = "qíjiān",
+        correctAnswer = "qijian",
+        keyboardKeys = listOf("q", "i", "j", "a", "n", "e", "o", "u", "b", "d", "g", "h"),
+        audioToSpeak = "其间"
+    ),
+    Exercise(
+        id = "u269_s3_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "他在 上海 住了 三年 其间 结识 很多 好友",
+        targetPinyin = "Tāzài Shànghǎi zhùle sānnián qíjiān jiéshí hěnduō hǎoyǒu",
+        targetTranslation = "Dia tinggal di Shanghai tiga tahun, selama itu mengenal banyak sahabat.",
+        options = listOf(
+            "Dia tinggal di Shanghai tiga tahun, selama itu mengenal banyak sahabat.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Dia tinggal di Shanghai tiga tahun, selama itu mengenal banyak sahabat.",
+        audioToSpeak = "他在上海住了三年其间结识很多好友。"
+    ),
+    Exercise(
+        id = "u269_s3_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "宿舍 卫生 由 室友们 每周 轮流 打扫",
+        targetPinyin = "Sùshè wèishēng yóu shìyǒumen měizhōu lúnliú dǎsǎo",
+        targetTranslation = "Kebersihan asrama dibersihkan bergiliran oleh teman sekamar tiap minggu.",
+        options = listOf(
+            "Kebersihan asrama dibersihkan bergiliran oleh teman sekamar tiap minggu.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Kebersihan asrama dibersihkan bergiliran oleh teman sekamar tiap minggu.",
+        audioToSpeak = "宿舍卫生由室友们每周轮流打扫。"
+    ),
+    Exercise(
+        id = "u269_s3_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "他在 上海 住了 三年 其间 结识 很多 好友",
+        targetPinyin = "Tāzài Shànghǎi zhùle sānnián qíjiān jiéshí hěnduō hǎoyǒu",
+        targetTranslation = "Dia tinggal di Shanghai tiga tahun, selama itu mengenal banyak sahabat.",
+        sentenceWithBlank = "Dia tinggal di Shanghai tiga tahun, selama itu mengenal banyak sahabat. (arti 轮流 = ________)",
+        options = listOf("bergiliran", "masa kini", "sepanjang tahun", "berlanjut"),
+        correctAnswer = "bergiliran",
+        audioToSpeak = "他在上海住了三年其间结识很多好友。"
+    ),
+    Exercise(
+        id = "u269_s3_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Dia tinggal di Shanghai tiga tahun, selama itu mengenal banyak sahabat.",
+        targetHanzi = "他在 上海 住了 三年 其间 结识 很多 好友",
+        targetPinyin = "Tāzài Shànghǎi zhùle sānnián qíjiān jiéshí hěnduō hǎoyǒu",
+        wordChips = listOf("他在:Tāzài", "上海:Shànghǎi", "住了:zhùle", "三年:sānnián", "其间:qíjiān", "结识:jiéshí", "很多:hěnduō", "好友:hǎoyǒu"),
+        correctAnswer = "他在,上海,住了,三年,其间,结识,很多,好友",
+        illustrationRes = 0,
+        audioToSpeak = "他在上海住了三年其间结识很多好友。"
+    ),
+    Exercise(
+        id = "u269_s3_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Kebersihan asrama dibersihkan bergiliran oleh teman sekamar tiap minggu.",
+        targetHanzi = "宿舍 卫生 由 室友们 每周 轮流 打扫",
+        targetPinyin = "Sùshè wèishēng yóu shìyǒumen měizhōu lúnliú dǎsǎo",
+        wordChips = listOf("宿舍:Sùshè", "卫生:wèishēng", "由:yóu", "室友们:shìyǒumen", "每周:měizhōu", "轮流:lúnliú", "打扫:dǎsǎo"),
+        correctAnswer = "宿舍,卫生,由,室友们,每周,轮流,打扫",
+        audioToSpeak = "宿舍卫生由室友们每周轮流打扫。"
+    )
+)

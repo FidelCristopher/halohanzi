@@ -1,0 +1,285 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.*
+
+/**
+ * Bab 268 - Stage 6: Permulaan, Pikiran & Satu Jam
+ * Kosakata: 开头 (kāitóu), 头脑 (tóunǎo), 钟头 (zhōngtóu)
+ */
+
+val bab268Stage6Part1Exercises = listOf(
+    Exercise(
+        id = "u268_s6_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "开头",
+        targetPinyin = "kāitóu",
+        targetTranslation = "permulaan / awal",
+        correctAnswer = "permulaan / awal",
+        audioToSpeak = "开头",
+        pictureOptions = listOf(
+            PictureOption("u268_s6_p1_p1_1", "permulaan / awal", "", R.drawable.art_edu_study, true),
+            PictureOption("u268_s6_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u268_s6_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u268_s6_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u268_s6_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "头脑",
+        targetPinyin = "tóunǎo",
+        targetTranslation = "pikiran / otak",
+        correctAnswer = "pikiran / otak",
+        audioToSpeak = "头脑",
+        pictureOptions = listOf(
+            PictureOption("u268_s6_p1_p2_1", "pikiran / otak", "", R.drawable.art_tour_travel, true),
+            PictureOption("u268_s6_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u268_s6_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u268_s6_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u268_s6_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u268_s6_p1_q3_1", "开头", "kāitóu", "permulaan / awal"),
+            MatchPairItem("u268_s6_p1_q3_2", "头脑", "tóunǎo", "pikiran / otak"),
+            MatchPairItem("u268_s6_p1_q3_3", "极为", "jíwéi", "sangat amat"),
+            MatchPairItem("u268_s6_p1_q3_4", "极端", "jíduān", "ekstrem")
+        )
+    ),
+    Exercise(
+        id = "u268_s6_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "permulaan / awal",
+        sentenceWithBlank = "开头 (________)",
+        targetHanzi = "开头",
+        targetPinyin = "kāitóu",
+        correctAnswer = "kaitou",
+        keyboardKeys = listOf("k", "a", "i", "t", "o", "u", "e", "b", "d", "g", "h", "j"),
+        audioToSpeak = "开头"
+    ),
+    Exercise(
+        id = "u268_s6_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "pikiran / otak",
+        sentenceWithBlank = "头脑 (________)",
+        targetHanzi = "头脑",
+        targetPinyin = "tóunǎo",
+        correctAnswer = "tounao",
+        keyboardKeys = listOf("t", "o", "u", "n", "a", "e", "i", "b", "d", "g", "h", "j"),
+        audioToSpeak = "头脑"
+    ),
+    Exercise(
+        id = "u268_s6_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "万事 开头 难 迈出 第一步 就 成功 一半",
+        targetPinyin = "Wànshì kāitóu nán màichū dìyībù jiù chénggōng yíbàn",
+        targetTranslation = "Segala sesuatu sulit di permulaan, melangkah pertama sudah setengah berhasil.",
+        options = listOf(
+            "Segala sesuatu sulit di permulaan, melangkah pertama sudah setengah berhasil.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Segala sesuatu sulit di permulaan, melangkah pertama sudah setengah berhasil.",
+        audioToSpeak = "万事开头难迈出第一步就成功一半。"
+    ),
+    Exercise(
+        id = "u268_s6_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "遇到 紧急 情况 一定要 保持 清醒 的 头脑",
+        targetPinyin = "Yùdào jǐnjí qíngkuàng yídìngyào bǎochí qīngxǐng de tóunǎo",
+        targetTranslation = "Saat menghadapi situasi darurat, harus menjaga pikiran tetap jernih.",
+        options = listOf(
+            "Saat menghadapi situasi darurat, harus menjaga pikiran tetap jernih.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Saat menghadapi situasi darurat, harus menjaga pikiran tetap jernih.",
+        audioToSpeak = "遇到紧急情况一定要保持清醒的头脑。"
+    ),
+    Exercise(
+        id = "u268_s6_p1_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "万事 开头 难 迈出 第一步 就 成功 一半",
+        targetPinyin = "Wànshì kāitóu nán màichū dìyībù jiù chénggōng yíbàn",
+        targetTranslation = "Segala sesuatu sulit di permulaan, melangkah pertama sudah setengah berhasil.",
+        sentenceWithBlank = "Segala sesuatu sulit di permulaan, melangkah pertama sudah setengah berhasil. (arti 开头 = ________)",
+        options = listOf("permulaan", "sangat amat", "ekstrem", "hebat"),
+        correctAnswer = "permulaan",
+        audioToSpeak = "万事开头难迈出第一步就成功一半。"
+    ),
+    Exercise(
+        id = "u268_s6_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Segala sesuatu sulit di permulaan, melangkah pertama sudah setengah berhasil.",
+        targetHanzi = "万事 开头 难 迈出 第一步 就 成功 一半",
+        targetPinyin = "Wànshì kāitóu nán màichū dìyībù jiù chénggōng yíbàn",
+        wordChips = listOf("万事:Wànshì", "开头:kāitóu", "难:nán", "迈出:màichū", "第一步:dìyībù", "就:jiù", "成功:chénggōng", "一半:yíbàn"),
+        correctAnswer = "万事,开头,难,迈出,第一步,就,成功,一半",
+        illustrationRes = 0,
+        audioToSpeak = "万事开头难迈出第一步就成功一半。"
+    ),
+    Exercise(
+        id = "u268_s6_p1_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Saat menghadapi situasi darurat, harus menjaga pikiran tetap jernih.",
+        targetHanzi = "遇到 紧急 情况 一定要 保持 清醒 的 头脑",
+        targetPinyin = "Yùdào jǐnjí qíngkuàng yídìngyào bǎochí qīngxǐng de tóunǎo",
+        wordChips = listOf("遇到:Yùdào", "紧急:jǐnjí", "情况:qíngkuàng", "一定要:yídìngyào", "保持:bǎochí", "清醒:qīngxǐng", "的:de", "头脑:tóunǎo"),
+        correctAnswer = "遇到,紧急,情况,一定要,保持,清醒,的,头脑",
+        audioToSpeak = "遇到紧急情况一定要保持清醒的头脑。"
+    )
+)
+
+val bab268Stage6Part2Exercises = listOf(
+    Exercise(
+        id = "u268_s6_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "头脑",
+        targetPinyin = "tóunǎo",
+        targetTranslation = "pikiran / otak",
+        correctAnswer = "pikiran / otak",
+        audioToSpeak = "头脑",
+        pictureOptions = listOf(
+            PictureOption("u268_s6_p2_p1_1", "pikiran / otak", "", R.drawable.art_two_friends, true),
+            PictureOption("u268_s6_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u268_s6_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u268_s6_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u268_s6_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "钟头",
+        targetPinyin = "zhōngtóu",
+        targetTranslation = "jam (durasi)",
+        correctAnswer = "jam (durasi)",
+        audioToSpeak = "钟头",
+        pictureOptions = listOf(
+            PictureOption("u268_s6_p2_p2_1", "jam (durasi)", "", R.drawable.art_time_clock, true),
+            PictureOption("u268_s6_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u268_s6_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u268_s6_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+        )
+    ),
+    Exercise(
+        id = "u268_s6_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u268_s6_p2_q3_1", "头脑", "tóunǎo", "pikiran / otak"),
+            MatchPairItem("u268_s6_p2_q3_2", "钟头", "zhōngtóu", "jam (durasi)"),
+            MatchPairItem("u268_s6_p2_q3_3", "极为", "jíwéi", "sangat amat"),
+            MatchPairItem("u268_s6_p2_q3_4", "极端", "jíduān", "ekstrem")
+        )
+    ),
+    Exercise(
+        id = "u268_s6_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "pikiran / otak",
+        sentenceWithBlank = "头脑 (________)",
+        targetHanzi = "头脑",
+        targetPinyin = "tóunǎo",
+        correctAnswer = "tounao",
+        keyboardKeys = listOf("t", "o", "u", "n", "a", "e", "i", "b", "d", "g", "h", "j"),
+        audioToSpeak = "头脑"
+    ),
+    Exercise(
+        id = "u268_s6_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "jam (durasi)",
+        sentenceWithBlank = "钟头 (________)",
+        targetHanzi = "钟头",
+        targetPinyin = "zhōngtóu",
+        correctAnswer = "zhongtou",
+        keyboardKeys = listOf("z", "h", "o", "n", "g", "t", "u", "a", "e", "i", "b", "d"),
+        audioToSpeak = "钟头"
+    ),
+    Exercise(
+        id = "u268_s6_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "从家坐 地铁 到 机场 大约 需要 一个 钟头",
+        targetPinyin = "Cóngjiāzuò dìtiě dào jīchǎng dàyuē xūyào yígè zhōngtóu",
+        targetTranslation = "Dari rumah naik MRT ke bandara butuh sekitar satu jam.",
+        options = listOf(
+            "Dari rumah naik MRT ke bandara butuh sekitar satu jam.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Dari rumah naik MRT ke bandara butuh sekitar satu jam.",
+        audioToSpeak = "从家坐地铁到机场大约需要一个钟头。"
+    ),
+    Exercise(
+        id = "u268_s6_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "这部 悬疑 电影 的 开头 非常 吸引 观众",
+        targetPinyin = "Zhèbù xuányí diànyǐng de kāitóu fēicháng xīyǐn guānzhòng",
+        targetTranslation = "Bagian awal film misteri ini sangat memikat penonton.",
+        options = listOf(
+            "Bagian awal film misteri ini sangat memikat penonton.",
+            "Cuaca hari ini sangat cerah sehingga kami berjalan santai di taman.",
+            "Besok pagi saya akan pergi ke perpustakaan bersama teman sekelas.",
+            "Ibu sedang memasak sup hangat dan sayuran segar di dapur rumah."
+        ),
+        correctAnswer = "Bagian awal film misteri ini sangat memikat penonton.",
+        audioToSpeak = "这部悬疑电影的开头非常吸引观众。"
+    ),
+    Exercise(
+        id = "u268_s6_p2_q8",
+        type = ExerciseType.FILL_BLANK,
+        title = "Lengkapi terjemahan",
+        targetHanzi = "从家坐 地铁 到 机场 大约 需要 一个 钟头",
+        targetPinyin = "Cóngjiāzuò dìtiě dào jīchǎng dàyuē xūyào yígè zhōngtóu",
+        targetTranslation = "Dari rumah naik MRT ke bandara butuh sekitar satu jam.",
+        sentenceWithBlank = "Dari rumah naik MRT ke bandara butuh sekitar satu jam. (arti 头脑 = ________)",
+        options = listOf("pikiran", "sangat amat", "ekstrem", "hebat"),
+        correctAnswer = "pikiran",
+        audioToSpeak = "从家坐地铁到机场大约需要一个钟头。"
+    ),
+    Exercise(
+        id = "u268_s6_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Dari rumah naik MRT ke bandara butuh sekitar satu jam.",
+        targetHanzi = "从家坐 地铁 到 机场 大约 需要 一个 钟头",
+        targetPinyin = "Cóngjiāzuò dìtiě dào jīchǎng dàyuē xūyào yígè zhōngtóu",
+        wordChips = listOf("从家坐:Cóngjiāzuò", "地铁:dìtiě", "到:dào", "机场:jīchǎng", "大约:dàyuē", "需要:xūyào", "一个:yígè", "钟头:zhōngtóu"),
+        correctAnswer = "从家坐,地铁,到,机场,大约,需要,一个,钟头",
+        illustrationRes = 0,
+        audioToSpeak = "从家坐地铁到机场大约需要一个钟头。"
+    ),
+    Exercise(
+        id = "u268_s6_p2_q10",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Terjemahkan kalimat ini",
+        targetTranslation = "Bagian awal film misteri ini sangat memikat penonton.",
+        targetHanzi = "这部 悬疑 电影 的 开头 非常 吸引 观众",
+        targetPinyin = "Zhèbù xuányí diànyǐng de kāitóu fēicháng xīyǐn guānzhòng",
+        wordChips = listOf("这部:Zhèbù", "悬疑:xuányí", "电影:diànyǐng", "的:de", "开头:kāitóu", "非常:fēicháng", "吸引:xīyǐn", "观众:guānzhòng"),
+        correctAnswer = "这部,悬疑,电影,的,开头,非常,吸引,观众",
+        audioToSpeak = "这部悬疑电影的开头非常吸引观众。"
+    )
+)
