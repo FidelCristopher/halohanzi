@@ -101,24 +101,16 @@ fun WordTranslationMiniCardPopup(
                     modifier = Modifier.weight(1f, fill = false),
                     verticalArrangement = Arrangement.spacedBy(1.dp)
                 ) {
-                    if (!hidePinyin && entry.pinyin.isNotBlank()) {
-                        Text(
-                            text = entry.pinyin,
-                            fontSize = 12.sp,
-                            fontWeight = FontWeight.Medium,
-                            color = LeafGreenRim,
-                            maxLines = 1,
-                            overflow = TextOverflow.Ellipsis
-                        )
-                    }
-                    Text(
-                        text = entry.hanzi,
-                        fontFamily = KaiTiFontFamily,
-                        fontSize = 19.sp,
-                        fontWeight = FontWeight.Bold,
-                        color = DeepNavy,
-                        maxLines = 1,
-                        overflow = TextOverflow.Ellipsis
+                    PerSyllableHanziPinyinRow(
+                        hanzi = entry.hanzi,
+                        pinyin = if (!hidePinyin) entry.pinyin else "",
+                        hanziFontSize = 19.sp,
+                        pinyinFontSize = 12.sp,
+                        hanziFontWeight = FontWeight.Bold,
+                        hanziColor = DeepNavy,
+                        pinyinColor = LeafGreenRim,
+                        syllableSpacing = 4.dp,
+                        verticalGap = 1.dp
                     )
                     if (!hideIndonesianMeaning && entry.translation.isNotBlank()) {
                         Text(

@@ -20,6 +20,7 @@ import com.example.chineselearning.data.model.Exercise
 import com.example.chineselearning.data.model.MatchPairItem
 import com.example.chineselearning.ui.components.bouncyClick
 import com.example.chineselearning.ui.components.shake
+import com.example.chineselearning.ui.components.PerSyllableHanziPinyinRow
 import com.example.chineselearning.ui.theme.*
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
@@ -122,31 +123,30 @@ fun MatchPairsContent(
                                 verticalArrangement = Arrangement.Center,
                                 modifier = Modifier.fillMaxSize()
                             ) {
-                                Text(
-                                    text = item.pinyin,
-                                    fontSize = if (isFivePairs) 13.sp else 15.sp,
-                                    fontWeight = FontWeight.Normal,
-                                    color = when {
-                                        isWrong -> Color(0xFFFF5252)
-                                        isJustMatched -> Color(0xFF00B386)
-                                        isMatched -> Color(0xFFB0BEC5)
-                                        isSelected -> Color(0xFF007AFF)
-                                        else -> SlateGray
-                                    }
-                                )
-                                Spacer(modifier = Modifier.height(2.dp))
-                                Text(
-                                    text = item.hanzi,
-                                    fontFamily = KaiTiFontFamily,
-                                    fontSize = if (isFivePairs) 21.sp else 26.sp,
-                                    fontWeight = FontWeight.Normal,
-                                    color = when {
-                                        isWrong -> Color(0xFFFF5252)
-                                        isJustMatched -> Color(0xFF00B386)
-                                        isMatched -> Color(0xFFB0BEC5)
-                                        isSelected -> Color(0xFF007AFF)
-                                        else -> DeepNavy
-                                    }
+                                val pinyinTint = when {
+                                    isWrong -> Color(0xFFFF5252)
+                                    isJustMatched -> Color(0xFF00B386)
+                                    isMatched -> Color(0xFFB0BEC5)
+                                    isSelected -> Color(0xFF007AFF)
+                                    else -> SlateGray
+                                }
+                                val hanziTint = when {
+                                    isWrong -> Color(0xFFFF5252)
+                                    isJustMatched -> Color(0xFF00B386)
+                                    isMatched -> Color(0xFFB0BEC5)
+                                    isSelected -> Color(0xFF007AFF)
+                                    else -> DeepNavy
+                                }
+                                PerSyllableHanziPinyinRow(
+                                    hanzi = item.hanzi,
+                                    pinyin = item.pinyin,
+                                    hanziFontSize = if (isFivePairs) 21.sp else 26.sp,
+                                    pinyinFontSize = if (isFivePairs) 13.sp else 15.sp,
+                                    hanziFontWeight = FontWeight.Normal,
+                                    hanziColor = hanziTint,
+                                    pinyinColor = pinyinTint,
+                                    syllableSpacing = 4.dp,
+                                    verticalGap = 2.dp
                                 )
                             }
                         }

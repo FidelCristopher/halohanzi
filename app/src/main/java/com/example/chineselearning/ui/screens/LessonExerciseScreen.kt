@@ -57,6 +57,7 @@ import com.example.chineselearning.data.model.Word
 import com.example.chineselearning.data.model.orderedPedagogically
 import com.example.chineselearning.data.repository.WordTranslationLookup
 import com.example.chineselearning.ui.components.LongPressTranslatableWrapper
+import com.example.chineselearning.ui.components.PinyinSyllableSplitter
 import com.example.chineselearning.ui.components.TranslatableIndonesianSentence
 import com.example.chineselearning.ui.components.TranslatableIndonesianWord
 import java.util.Locale
@@ -2231,31 +2232,45 @@ fun AlignedHanziPinyinText(
                         ttsManager = ttsManager,
                         showDottedUnderline = lookupEntry != null
                     ) {
-                        Column(
-                            horizontalAlignment = Alignment.CenterHorizontally,
+                        val syllablePairs = remember(coreHanzi, cleanPinyin, isMultiWordFallback) {
+                            if (!isMultiWordFallback) {
+                                PinyinSyllableSplitter.alignPerCharacter(coreHanzi, cleanPinyin)
+                            } else {
+                                listOf(coreHanzi to cleanPinyin)
+                            }
+                        }
+                        Row(
+                            horizontalArrangement = Arrangement.spacedBy(5.dp, Alignment.CenterHorizontally),
+                            verticalAlignment = Alignment.Bottom,
                             modifier = Modifier.padding(bottom = 2.dp)
                         ) {
-                            if (cleanPinyin.isNotBlank()) {
-                                Text(
-                                    text = cleanPinyin,
-                                    fontSize = pinyinFontSize,
-                                    color = pinyinColor,
-                                    textAlign = TextAlign.Center,
-                                    maxLines = if (isMultiWordFallback) Int.MAX_VALUE else 1,
-                                    softWrap = isMultiWordFallback
-                                )
-                                Spacer(modifier = Modifier.height(2.dp))
+                            syllablePairs.forEach { (hzUnit, pyUnit) ->
+                                Column(
+                                    horizontalAlignment = Alignment.CenterHorizontally
+                                ) {
+                                    if (pyUnit.isNotBlank()) {
+                                        Text(
+                                            text = pyUnit,
+                                            fontSize = pinyinFontSize,
+                                            color = pinyinColor,
+                                            textAlign = TextAlign.Center,
+                                            maxLines = if (isMultiWordFallback) Int.MAX_VALUE else 1,
+                                            softWrap = isMultiWordFallback
+                                        )
+                                        Spacer(modifier = Modifier.height(2.dp))
+                                    }
+                                    Text(
+                                        text = hzUnit,
+                                        fontFamily = KaiTiFontFamily,
+                                        fontSize = hanziFontSize,
+                                        fontWeight = hanziFontWeight,
+                                        color = hanziColor,
+                                        textAlign = TextAlign.Center,
+                                        maxLines = if (isMultiWordFallback) Int.MAX_VALUE else 1,
+                                        softWrap = isMultiWordFallback
+                                    )
+                                }
                             }
-                            Text(
-                                text = coreHanzi,
-                                fontFamily = KaiTiFontFamily,
-                                fontSize = hanziFontSize,
-                                fontWeight = hanziFontWeight,
-                                color = hanziColor,
-                                textAlign = TextAlign.Center,
-                                maxLines = if (isMultiWordFallback) Int.MAX_VALUE else 1,
-                                softWrap = isMultiWordFallback
-                            )
                         }
                     }
                 }
