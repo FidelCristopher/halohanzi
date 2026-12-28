@@ -20,9 +20,9 @@ val bab261Stage6Part1Exercises = listOf(
         audioToSpeak = "房价",
         pictureOptions = listOf(
             PictureOption("u261_s6_p1_p1_1", "harga properti / rumah", "", R.drawable.art_fam_home, true),
-            PictureOption("u261_s6_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u261_s6_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u261_s6_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u261_s6_p1_p1_2", "uang", "", R.drawable.art_yuan_currency, false),
+            PictureOption("u261_s6_p1_p1_3", "melukis", "", R.drawable.art_hobby_painting, false),
+            PictureOption("u261_s6_p1_p1_4", "roti", "", R.drawable.art_food_bread, false)
         )
     ),
     Exercise(
@@ -35,10 +35,10 @@ val bab261Stage6Part1Exercises = listOf(
         correctAnswer = "bermain ski",
         audioToSpeak = "滑雪",
         pictureOptions = listOf(
-            PictureOption("u261_s6_p1_p2_1", "bermain ski", "", R.drawable.art_two_friends, true),
-            PictureOption("u261_s6_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u261_s6_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u261_s6_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u261_s6_p1_p2_1", "bermain ski", "", R.drawable.art_sport_soccer, true),
+            PictureOption("u261_s6_p1_p2_2", "uang", "", R.drawable.art_yuan_currency, false),
+            PictureOption("u261_s6_p1_p2_3", "angpao", "", R.drawable.art_cul_hongbao, false),
+            PictureOption("u261_s6_p1_p2_4", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
     Exercise(
@@ -157,10 +157,10 @@ val bab261Stage6Part2Exercises = listOf(
         correctAnswer = "bermain ski",
         audioToSpeak = "滑雪",
         pictureOptions = listOf(
-            PictureOption("u261_s6_p2_p1_1", "bermain ski", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u261_s6_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u261_s6_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u261_s6_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u261_s6_p2_p1_1", "bermain ski", "", R.drawable.art_sport_soccer, true),
+            PictureOption("u261_s6_p2_p1_2", "uang", "", R.drawable.art_yuan_currency, false),
+            PictureOption("u261_s6_p2_p1_3", "angpao", "", R.drawable.art_cul_hongbao, false),
+            PictureOption("u261_s6_p2_p1_4", "kue", "", R.drawable.art_food_cake, false)
         )
     ),
     Exercise(
@@ -174,9 +174,9 @@ val bab261Stage6Part2Exercises = listOf(
         audioToSpeak = "爆炸",
         pictureOptions = listOf(
             PictureOption("u261_s6_p2_p2_1", "meledak / ledakan", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u261_s6_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u261_s6_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u261_s6_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u261_s6_p2_p2_2", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u261_s6_p2_p2_3", "buku", "", R.drawable.art_edu_book_chinese, false),
+            PictureOption("u261_s6_p2_p2_4", "bandara", "", R.drawable.art_tour_airport, false)
         )
     ),
     Exercise(

@@ -19,9 +19,9 @@ val bab244Stage2Part1Exercises = listOf(
         correctAnswer = "mengalami kerugian",
         audioToSpeak = "亏损",
         pictureOptions = listOf(
-            PictureOption("u244_s2_p1_p1_1", "mengalami kerugian", "", R.drawable.art_food_noodles, true),
-            PictureOption("u244_s2_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u244_s2_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u244_s2_p1_p1_1", "mengalami kerugian", "", R.drawable.art_mod_wrong, true),
+            PictureOption("u244_s2_p1_p1_2", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u244_s2_p1_p1_3", "sepak bola", "", R.drawable.art_sport_soccer, false),
             PictureOption("u244_s2_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
@@ -36,9 +36,9 @@ val bab244Stage2Part1Exercises = listOf(
         audioToSpeak = "倒闭",
         pictureOptions = listOf(
             PictureOption("u244_s2_p1_p2_1", "tutup usaha / gulung tikar", "", R.drawable.art_edu_study, true),
-            PictureOption("u244_s2_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u244_s2_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u244_s2_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u244_s2_p1_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u244_s2_p1_p2_3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u244_s2_p1_p2_4", "hadiah", "", R.drawable.art_etq_gift, false)
         )
     ),
     Exercise(
@@ -158,9 +158,9 @@ val bab244Stage2Part2Exercises = listOf(
         audioToSpeak = "倒闭",
         pictureOptions = listOf(
             PictureOption("u244_s2_p2_p1_1", "tutup usaha / gulung tikar", "", R.drawable.art_tour_travel, true),
-            PictureOption("u244_s2_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u244_s2_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u244_s2_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u244_s2_p2_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u244_s2_p2_p1_3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u244_s2_p2_p1_4", "hadiah", "", R.drawable.art_etq_gift, false)
         )
     ),
     Exercise(
@@ -173,10 +173,10 @@ val bab244Stage2Part2Exercises = listOf(
         correctAnswer = "bangkrut / pailit",
         audioToSpeak = "破产",
         pictureOptions = listOf(
-            PictureOption("u244_s2_p2_p2_1", "bangkrut / pailit", "", R.drawable.art_two_friends, true),
-            PictureOption("u244_s2_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u244_s2_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u244_s2_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u244_s2_p2_p2_1", "bangkrut / pailit", "", R.drawable.art_mod_wrong, true),
+            PictureOption("u244_s2_p2_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u244_s2_p2_p2_3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u244_s2_p2_p2_4", "piala", "", R.drawable.art_eval_trophy, false)
         )
     ),
     Exercise(

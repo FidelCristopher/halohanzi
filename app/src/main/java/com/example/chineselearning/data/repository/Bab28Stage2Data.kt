@@ -19,10 +19,10 @@ val bab28Stage2Part1Exercises = listOf(
         correctAnswer = "partikel derajat/komplemen",
         audioToSpeak = "得",
         pictureOptions = listOf(
-            PictureOption("u28_s2_p1_p1_1", "partikel derajat/komplemen", "", R.drawable.art_two_friends, true),
-            PictureOption("u28_s2_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u28_s2_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u28_s2_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u28_s2_p1_p1_1", "partikel derajat/komplemen", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u28_s2_p1_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u28_s2_p1_p1_3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u28_s2_p1_p1_4", "hadiah", "", R.drawable.art_etq_gift, false)
         )
     ),
     Exercise(
@@ -35,10 +35,10 @@ val bab28Stage2Part1Exercises = listOf(
         correctAnswer = "partikel keterangan (-ly)",
         audioToSpeak = "地",
         pictureOptions = listOf(
-            PictureOption("u28_s2_p1_p2_1", "partikel keterangan (-ly)", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u28_s2_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u28_s2_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u28_s2_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u28_s2_p1_p2_1", "partikel keterangan (-ly)", "", R.drawable.art_city_village, true),
+            PictureOption("u28_s2_p1_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u28_s2_p1_p2_3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u28_s2_p1_p2_4", "piala", "", R.drawable.art_eval_trophy, false)
         )
     ),
     Exercise(
@@ -157,10 +157,10 @@ val bab28Stage2Part2Exercises = listOf(
         correctAnswer = "partikel derajat/komplemen",
         audioToSpeak = "得",
         pictureOptions = listOf(
-            PictureOption("u28_s2_p2_p1_1", "partikel derajat/komplemen", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u28_s2_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u28_s2_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u28_s2_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u28_s2_p2_p1_1", "partikel derajat/komplemen", "", R.drawable.art_gram_speedometer, true),
+            PictureOption("u28_s2_p2_p1_2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u28_s2_p2_p1_3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u28_s2_p2_p1_4", "piala", "", R.drawable.art_eval_trophy, false)
         )
     ),
     Exercise(
@@ -173,10 +173,10 @@ val bab28Stage2Part2Exercises = listOf(
         correctAnswer = "partikel keterangan (-ly)",
         audioToSpeak = "地",
         pictureOptions = listOf(
-            PictureOption("u28_s2_p2_p2_1", "partikel keterangan (-ly)", "", R.drawable.art_edu_study, true),
-            PictureOption("u28_s2_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u28_s2_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u28_s2_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u28_s2_p2_p2_1", "partikel keterangan (-ly)", "", R.drawable.art_city_village, true),
+            PictureOption("u28_s2_p2_p2_2", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u28_s2_p2_p2_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u28_s2_p2_p2_4", "paspor", "", R.drawable.art_tour_passport, false)
         )
     ),
     Exercise(

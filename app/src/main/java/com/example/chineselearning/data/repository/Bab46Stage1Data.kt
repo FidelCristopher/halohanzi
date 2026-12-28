@@ -19,10 +19,10 @@ val bab46Stage1Part1Exercises = listOf(
         correctAnswer = "pertandingan / lomba",
         audioToSpeak = "比赛",
         pictureOptions = listOf(
-            PictureOption("u46_s1_p1_p1_1", "pertandingan / lomba", "", R.drawable.art_tour_travel, true),
-            PictureOption("u46_s1_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u46_s1_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u46_s1_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u46_s1_p1_p1_1", "pertandingan / lomba", "", R.drawable.art_eval_trophy, true),
+            PictureOption("u46_s1_p1_p1_2", "guru", "", R.drawable.art_person_guru, false),
+            PictureOption("u46_s1_p1_p1_3", "cerah", "", R.drawable.art_weather_sunny, false),
+            PictureOption("u46_s1_p1_p1_4", "sepatu", "", R.drawable.art_cloth_shoes, false)
         )
     ),
     Exercise(
@@ -35,10 +35,10 @@ val bab46Stage1Part1Exercises = listOf(
         correctAnswer = "pekan olahraga",
         audioToSpeak = "运动会",
         pictureOptions = listOf(
-            PictureOption("u46_s1_p1_p2_1", "pekan olahraga", "", R.drawable.art_two_friends, true),
-            PictureOption("u46_s1_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u46_s1_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u46_s1_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u46_s1_p1_p2_1", "pekan olahraga", "", R.drawable.art_sport_fitness, true),
+            PictureOption("u46_s1_p1_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u46_s1_p1_p2_3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u46_s1_p1_p2_4", "hadiah", "", R.drawable.art_etq_gift, false)
         )
     ),
     Exercise(
@@ -157,10 +157,10 @@ val bab46Stage1Part2Exercises = listOf(
         correctAnswer = "pekan olahraga",
         audioToSpeak = "运动会",
         pictureOptions = listOf(
-            PictureOption("u46_s1_p2_p1_1", "pekan olahraga", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u46_s1_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u46_s1_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u46_s1_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u46_s1_p2_p1_1", "pekan olahraga", "", R.drawable.art_sport_fitness, true),
+            PictureOption("u46_s1_p2_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u46_s1_p2_p1_3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u46_s1_p2_p1_4", "hadiah", "", R.drawable.art_etq_gift, false)
         )
     ),
     Exercise(
@@ -173,10 +173,10 @@ val bab46Stage1Part2Exercises = listOf(
         correctAnswer = "atlet / olahragawan",
         audioToSpeak = "运动员",
         pictureOptions = listOf(
-            PictureOption("u46_s1_p2_p2_1", "atlet / olahragawan", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u46_s1_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u46_s1_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u46_s1_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u46_s1_p2_p2_1", "atlet / olahragawan", "", R.drawable.art_sport_fitness, true),
+            PictureOption("u46_s1_p2_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u46_s1_p2_p2_3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u46_s1_p2_p2_4", "piala", "", R.drawable.art_eval_trophy, false)
         )
     ),
     Exercise(

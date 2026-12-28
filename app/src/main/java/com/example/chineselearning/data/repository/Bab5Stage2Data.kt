@@ -20,9 +20,9 @@ val bab5Stage2Part1Exercises = listOf(
         audioToSpeak = "上午",
         pictureOptions = listOf(
             PictureOption("u5_s2_p1_p1_1", "pagi menjelang siang", "", R.drawable.art_sun_morning, true),
-            PictureOption("u5_s2_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u5_s2_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u5_s2_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u5_s2_p1_p1_2", "celana", "", R.drawable.art_cloth_pants, false),
+            PictureOption("u5_s2_p1_p1_3", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u5_s2_p1_p1_4", "rumah", "", R.drawable.art_fam_home, false)
         )
     ),
     Exercise(
@@ -35,10 +35,10 @@ val bab5Stage2Part1Exercises = listOf(
         correctAnswer = "tengah hari / siang",
         audioToSpeak = "中午",
         pictureOptions = listOf(
-            PictureOption("u5_s2_p1_p2_1", "tengah hari / siang", "", R.drawable.art_cal_today, true),
-            PictureOption("u5_s2_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u5_s2_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u5_s2_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u5_s2_p1_p2_1", "tengah hari / siang", "", R.drawable.art_pos_in, true),
+            PictureOption("u5_s2_p1_p2_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u5_s2_p1_p2_3", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u5_s2_p1_p2_4", "buku", "", R.drawable.art_edu_book_chinese, false)
         )
     ),
     Exercise(
@@ -158,9 +158,9 @@ val bab5Stage2Part2Exercises = listOf(
         audioToSpeak = "上午",
         pictureOptions = listOf(
             PictureOption("u5_s2_p2_p1_1", "pagi menjelang siang", "", R.drawable.art_sun_morning, true),
-            PictureOption("u5_s2_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u5_s2_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u5_s2_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u5_s2_p2_p1_2", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u5_s2_p2_p1_3", "kereta", "", R.drawable.art_trans_train, false),
+            PictureOption("u5_s2_p2_p1_4", "buku", "", R.drawable.art_edu_book_chinese, false)
         )
     ),
     Exercise(
@@ -173,10 +173,10 @@ val bab5Stage2Part2Exercises = listOf(
         correctAnswer = "tengah hari / siang",
         audioToSpeak = "中午",
         pictureOptions = listOf(
-            PictureOption("u5_s2_p2_p2_1", "tengah hari / siang", "", R.drawable.art_cal_today, true),
-            PictureOption("u5_s2_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u5_s2_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u5_s2_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u5_s2_p2_p2_1", "tengah hari / siang", "", R.drawable.art_pos_in, true),
+            PictureOption("u5_s2_p2_p2_2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u5_s2_p2_p2_3", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u5_s2_p2_p2_4", "pensil", "", R.drawable.art_edu_pen_pencil, false)
         )
     ),
     Exercise(

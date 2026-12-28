@@ -20,9 +20,9 @@ val bab239Stage6Part1Exercises = listOf(
         audioToSpeak = "肺",
         pictureOptions = listOf(
             PictureOption("u239_s6_p1_p1_1", "paru-paru", "", R.drawable.art_two_friends, true),
-            PictureOption("u239_s6_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u239_s6_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u239_s6_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u239_s6_p1_p1_2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u239_s6_p1_p1_3", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u239_s6_p1_p1_4", "pilot", "", R.drawable.art_person_pilot, false)
         )
     ),
     Exercise(
@@ -35,10 +35,10 @@ val bab239Stage6Part1Exercises = listOf(
         correctAnswer = "bedah / poli bedah",
         audioToSpeak = "外科",
         pictureOptions = listOf(
-            PictureOption("u239_s6_p1_p2_1", "bedah / poli bedah", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u239_s6_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u239_s6_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u239_s6_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u239_s6_p1_p2_1", "bedah / poli bedah", "", R.drawable.art_med_surgery, true),
+            PictureOption("u239_s6_p1_p2_2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u239_s6_p1_p2_3", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u239_s6_p1_p2_4", "polisi", "", R.drawable.art_law_police_station, false)
         )
     ),
     Exercise(
@@ -157,10 +157,10 @@ val bab239Stage6Part2Exercises = listOf(
         correctAnswer = "bedah / poli bedah",
         audioToSpeak = "外科",
         pictureOptions = listOf(
-            PictureOption("u239_s6_p2_p1_1", "bedah / poli bedah", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u239_s6_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u239_s6_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u239_s6_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u239_s6_p2_p1_1", "bedah / poli bedah", "", R.drawable.art_med_surgery, true),
+            PictureOption("u239_s6_p2_p1_2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u239_s6_p2_p1_3", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u239_s6_p2_p1_4", "polisi", "", R.drawable.art_law_police_station, false)
         )
     ),
     Exercise(
@@ -173,10 +173,10 @@ val bab239Stage6Part2Exercises = listOf(
         correctAnswer = "gandum",
         audioToSpeak = "小麦",
         pictureOptions = listOf(
-            PictureOption("u239_s6_p2_p2_1", "gandum", "", R.drawable.art_edu_study, true),
-            PictureOption("u239_s6_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u239_s6_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u239_s6_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u239_s6_p2_p2_1", "gandum", "", R.drawable.art_food_bread, true),
+            PictureOption("u239_s6_p2_p2_2", "melukis", "", R.drawable.art_hobby_painting, false),
+            PictureOption("u239_s6_p2_p2_3", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u239_s6_p2_p2_4", "kemeja", "", R.drawable.art_cloth_shirt, false)
         )
     ),
     Exercise(

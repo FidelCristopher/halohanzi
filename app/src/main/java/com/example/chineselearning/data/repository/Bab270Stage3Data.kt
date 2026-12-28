@@ -20,9 +20,9 @@ val bab270Stage3Part1Exercises = listOf(
         audioToSpeak = "旋转",
         pictureOptions = listOf(
             PictureOption("u270_s3_p1_p1_1", "berputar melingkar", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u270_s3_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u270_s3_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u270_s3_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u270_s3_p1_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u270_s3_p1_p1_3", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u270_s3_p1_p1_4", "buku catatan", "", R.drawable.art_edu_notebook, false)
         )
     ),
     Exercise(
@@ -36,9 +36,9 @@ val bab270Stage3Part1Exercises = listOf(
         audioToSpeak = "转动",
         pictureOptions = listOf(
             PictureOption("u270_s3_p1_p2_1", "memutar / berputar", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u270_s3_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u270_s3_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u270_s3_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u270_s3_p1_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u270_s3_p1_p2_3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u270_s3_p1_p2_4", "hadiah", "", R.drawable.art_etq_gift, false)
         )
     ),
     Exercise(
@@ -158,9 +158,9 @@ val bab270Stage3Part2Exercises = listOf(
         audioToSpeak = "转动",
         pictureOptions = listOf(
             PictureOption("u270_s3_p2_p1_1", "memutar / berputar", "", R.drawable.art_edu_study, true),
-            PictureOption("u270_s3_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u270_s3_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u270_s3_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u270_s3_p2_p1_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u270_s3_p2_p1_3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u270_s3_p2_p1_4", "hadiah", "", R.drawable.art_etq_gift, false)
         )
     ),
     Exercise(
@@ -173,10 +173,10 @@ val bab270Stage3Part2Exercises = listOf(
         correctAnswer = "berbalik badan",
         audioToSpeak = "转身",
         pictureOptions = listOf(
-            PictureOption("u270_s3_p2_p2_1", "berbalik badan", "", R.drawable.art_tour_travel, true),
-            PictureOption("u270_s3_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u270_s3_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u270_s3_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u270_s3_p2_p2_1", "berbalik badan", "", R.drawable.art_person_single, true),
+            PictureOption("u270_s3_p2_p2_2", "kamera", "", R.drawable.art_digi_camera, false),
+            PictureOption("u270_s3_p2_p2_3", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u270_s3_p2_p2_4", "piala", "", R.drawable.art_eval_trophy, false)
         )
     ),
     Exercise(

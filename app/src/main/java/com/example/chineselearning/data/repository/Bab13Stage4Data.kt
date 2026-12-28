@@ -19,10 +19,10 @@ val bab13Stage4Part1Exercises = listOf(
         correctAnswer = "turun hujan",
         audioToSpeak = "下雨",
         pictureOptions = listOf(
-            PictureOption("u13_s4_p1_p1_1", "turun hujan", "", R.drawable.art_weather_rain, true),
-            PictureOption("u13_s4_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u13_s4_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u13_s4_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u13_s4_p1_p1_1", "turun hujan", "", R.drawable.art_pos_down, true),
+            PictureOption("u13_s4_p1_p1_2", "paspor", "", R.drawable.art_tour_passport, false),
+            PictureOption("u13_s4_p1_p1_3", "apotek", "", R.drawable.art_med_pharmacy, false),
+            PictureOption("u13_s4_p1_p1_4", "melukis", "", R.drawable.art_hobby_painting, false)
         )
     ),
     Exercise(
@@ -36,9 +36,9 @@ val bab13Stage4Part1Exercises = listOf(
         audioToSpeak = "雪",
         pictureOptions = listOf(
             PictureOption("u13_s4_p1_p2_1", "salju", "", R.drawable.art_weather_snow, true),
-            PictureOption("u13_s4_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u13_s4_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u13_s4_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u13_s4_p1_p2_2", "hotel", "", R.drawable.art_tour_hotel, false),
+            PictureOption("u13_s4_p1_p2_3", "uang", "", R.drawable.art_yuan_currency, false),
+            PictureOption("u13_s4_p1_p2_4", "angpao", "", R.drawable.art_cul_hongbao, false)
         )
     ),
     Exercise(
@@ -157,10 +157,10 @@ val bab13Stage4Part2Exercises = listOf(
         correctAnswer = "turun hujan",
         audioToSpeak = "下雨",
         pictureOptions = listOf(
-            PictureOption("u13_s4_p2_p1_1", "turun hujan", "", R.drawable.art_weather_rain, true),
-            PictureOption("u13_s4_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u13_s4_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u13_s4_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u13_s4_p2_p1_1", "turun hujan", "", R.drawable.art_pos_down, true),
+            PictureOption("u13_s4_p2_p1_2", "hotel", "", R.drawable.art_tour_hotel, false),
+            PictureOption("u13_s4_p2_p1_3", "uang", "", R.drawable.art_yuan_currency, false),
+            PictureOption("u13_s4_p2_p1_4", "angpao", "", R.drawable.art_cul_hongbao, false)
         )
     ),
     Exercise(
@@ -174,9 +174,9 @@ val bab13Stage4Part2Exercises = listOf(
         audioToSpeak = "雪",
         pictureOptions = listOf(
             PictureOption("u13_s4_p2_p2_1", "salju", "", R.drawable.art_weather_snow, true),
-            PictureOption("u13_s4_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u13_s4_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u13_s4_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u13_s4_p2_p2_2", "bandara", "", R.drawable.art_tour_airport, false),
+            PictureOption("u13_s4_p2_p2_3", "hujan", "", R.drawable.art_weather_rain, false),
+            PictureOption("u13_s4_p2_p2_4", "teh", "", R.drawable.art_food_tea, false)
         )
     ),
     Exercise(

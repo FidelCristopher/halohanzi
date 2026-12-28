@@ -19,10 +19,10 @@ val bab39Stage7Part1Exercises = listOf(
         correctAnswer = "merayakan festival",
         audioToSpeak = "过节",
         pictureOptions = listOf(
-            PictureOption("u39_s7_p1_p1_1", "merayakan festival", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u39_s7_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u39_s7_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u39_s7_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u39_s7_p1_p1_1", "merayakan festival", "", R.drawable.art_social_party, true),
+            PictureOption("u39_s7_p1_p1_2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u39_s7_p1_p1_3", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u39_s7_p1_p1_4", "pilot", "", R.drawable.art_person_pilot, false)
         )
     ),
     Exercise(
@@ -35,10 +35,10 @@ val bab39Stage7Part1Exercises = listOf(
         correctAnswer = "hari raya / festival",
         audioToSpeak = "节日",
         pictureOptions = listOf(
-            PictureOption("u39_s7_p1_p2_1", "hari raya / festival", "", R.drawable.art_cal_today, true),
-            PictureOption("u39_s7_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u39_s7_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u39_s7_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u39_s7_p1_p2_1", "hari raya / festival", "", R.drawable.art_cul_hongbao, true),
+            PictureOption("u39_s7_p1_p2_2", "sepak bola", "", R.drawable.art_sport_soccer, false),
+            PictureOption("u39_s7_p1_p2_3", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u39_s7_p1_p2_4", "tas", "", R.drawable.art_cloth_bag, false)
         )
     ),
     Exercise(
@@ -157,10 +157,10 @@ val bab39Stage7Part2Exercises = listOf(
         correctAnswer = "merayakan festival",
         audioToSpeak = "过节",
         pictureOptions = listOf(
-            PictureOption("u39_s7_p2_p1_1", "merayakan festival", "", R.drawable.art_tour_travel, true),
-            PictureOption("u39_s7_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u39_s7_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u39_s7_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u39_s7_p2_p1_1", "merayakan festival", "", R.drawable.art_social_party, true),
+            PictureOption("u39_s7_p2_p1_2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u39_s7_p2_p1_3", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u39_s7_p2_p1_4", "polisi", "", R.drawable.art_law_police_station, false)
         )
     ),
     Exercise(
@@ -173,10 +173,10 @@ val bab39Stage7Part2Exercises = listOf(
         correctAnswer = "hari raya / festival",
         audioToSpeak = "节日",
         pictureOptions = listOf(
-            PictureOption("u39_s7_p2_p2_1", "hari raya / festival", "", R.drawable.art_cal_today, true),
-            PictureOption("u39_s7_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u39_s7_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u39_s7_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u39_s7_p2_p2_1", "hari raya / festival", "", R.drawable.art_cul_hongbao, true),
+            PictureOption("u39_s7_p2_p2_2", "berenang", "", R.drawable.art_sport_swim, false),
+            PictureOption("u39_s7_p2_p2_3", "mi", "", R.drawable.art_food_noodles, false),
+            PictureOption("u39_s7_p2_p2_4", "mantel", "", R.drawable.art_cloth_coat, false)
         )
     ),
     Exercise(

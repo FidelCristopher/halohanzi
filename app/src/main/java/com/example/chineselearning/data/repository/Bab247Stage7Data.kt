@@ -20,9 +20,9 @@ val bab247Stage7Part1Exercises = listOf(
         audioToSpeak = "沟",
         pictureOptions = listOf(
             PictureOption("u247_s7_p1_p1_1", "parit / selokan", "", R.drawable.art_edu_study, true),
-            PictureOption("u247_s7_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u247_s7_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u247_s7_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u247_s7_p1_p1_2", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u247_s7_p1_p1_3", "hadiah", "", R.drawable.art_etq_gift, false),
+            PictureOption("u247_s7_p1_p1_4", "pilot", "", R.drawable.art_person_pilot, false)
         )
     ),
     Exercise(
@@ -36,9 +36,9 @@ val bab247Stage7Part1Exercises = listOf(
         audioToSpeak = "死亡",
         pictureOptions = listOf(
             PictureOption("u247_s7_p1_p2_1", "kematian", "", R.drawable.art_tour_travel, true),
-            PictureOption("u247_s7_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u247_s7_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u247_s7_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u247_s7_p1_p2_2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u247_s7_p1_p2_3", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u247_s7_p1_p2_4", "polisi", "", R.drawable.art_law_police_station, false)
         )
     ),
     Exercise(
@@ -158,9 +158,9 @@ val bab247Stage7Part2Exercises = listOf(
         audioToSpeak = "沟",
         pictureOptions = listOf(
             PictureOption("u247_s7_p2_p1_1", "parit / selokan", "", R.drawable.art_two_friends, true),
-            PictureOption("u247_s7_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u247_s7_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u247_s7_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u247_s7_p2_p1_2", "kursi", "", R.drawable.art_fam_chair, false),
+            PictureOption("u247_s7_p2_p1_3", "piala", "", R.drawable.art_eval_trophy, false),
+            PictureOption("u247_s7_p2_p1_4", "polisi", "", R.drawable.art_law_police_station, false)
         )
     ),
     Exercise(
@@ -174,9 +174,9 @@ val bab247Stage7Part2Exercises = listOf(
         audioToSpeak = "死亡",
         pictureOptions = listOf(
             PictureOption("u247_s7_p2_p2_1", "kematian", "", R.drawable.art_cal_week_cycle, true),
-            PictureOption("u247_s7_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u247_s7_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u247_s7_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u247_s7_p2_p2_2", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u247_s7_p2_p2_3", "paspor", "", R.drawable.art_tour_passport, false),
+            PictureOption("u247_s7_p2_p2_4", "apotek", "", R.drawable.art_med_pharmacy, false)
         )
     ),
     Exercise(

@@ -20,8 +20,8 @@ val bab14Stage7Part1Exercises = listOf(
         audioToSpeak = "狗",
         pictureOptions = listOf(
             PictureOption("u14_s7_p1_p1_1", "anjing", "", R.drawable.art_nature_bird, true),
-            PictureOption("u14_s7_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u14_s7_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u14_s7_p1_p1_2", "pilot", "", R.drawable.art_person_pilot, false),
+            PictureOption("u14_s7_p1_p1_3", "sepak bola", "", R.drawable.art_sport_soccer, false),
             PictureOption("u14_s7_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
         )
     ),
@@ -36,9 +36,9 @@ val bab14Stage7Part1Exercises = listOf(
         audioToSpeak = "猫",
         pictureOptions = listOf(
             PictureOption("u14_s7_p1_p2_1", "kucing", "", R.drawable.art_nature_bird, true),
-            PictureOption("u14_s7_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u14_s7_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u14_s7_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u14_s7_p1_p2_2", "polisi", "", R.drawable.art_law_police_station, false),
+            PictureOption("u14_s7_p1_p2_3", "berenang", "", R.drawable.art_sport_swim, false),
+            PictureOption("u14_s7_p1_p2_4", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
     Exercise(
@@ -158,9 +158,9 @@ val bab14Stage7Part2Exercises = listOf(
         audioToSpeak = "狗",
         pictureOptions = listOf(
             PictureOption("u14_s7_p2_p1_1", "anjing", "", R.drawable.art_nature_bird, true),
-            PictureOption("u14_s7_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u14_s7_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u14_s7_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u14_s7_p2_p1_2", "polisi", "", R.drawable.art_law_police_station, false),
+            PictureOption("u14_s7_p2_p1_3", "berenang", "", R.drawable.art_sport_swim, false),
+            PictureOption("u14_s7_p2_p1_4", "nasi", "", R.drawable.art_food_rice, false)
         )
     ),
     Exercise(
@@ -174,9 +174,9 @@ val bab14Stage7Part2Exercises = listOf(
         audioToSpeak = "猫",
         pictureOptions = listOf(
             PictureOption("u14_s7_p2_p2_1", "kucing", "", R.drawable.art_nature_bird, true),
-            PictureOption("u14_s7_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u14_s7_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u14_s7_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u14_s7_p2_p2_2", "apotek", "", R.drawable.art_med_pharmacy, false),
+            PictureOption("u14_s7_p2_p2_3", "berlari", "", R.drawable.art_sport_running, false),
+            PictureOption("u14_s7_p2_p2_4", "mi", "", R.drawable.art_food_noodles, false)
         )
     ),
     Exercise(

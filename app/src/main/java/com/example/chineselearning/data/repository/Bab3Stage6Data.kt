@@ -19,10 +19,10 @@ val bab3Stage6Part1Exercises = listOf(
         correctAnswer = "berapa (jumlah kecil)",
         audioToSpeak = "几",
         pictureOptions = listOf(
-            PictureOption("u3_s6_p1_p1_1", "berapa (jumlah kecil)", "", R.drawable.art_yuan_currency, true),
-            PictureOption("u3_s6_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u3_s6_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u3_s6_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u3_s6_p1_p1_1", "berapa (jumlah kecil)", "", R.drawable.art_log_question, true),
+            PictureOption("u3_s6_p1_p1_2", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u3_s6_p1_p1_3", "taksi", "", R.drawable.art_trans_taxi, false),
+            PictureOption("u3_s6_p1_p1_4", "pensil", "", R.drawable.art_edu_pen_pencil, false)
         )
     ),
     Exercise(
@@ -35,10 +35,10 @@ val bab3Stage6Part1Exercises = listOf(
         correctAnswer = "berapa banyak / berapa harga",
         audioToSpeak = "多少",
         pictureOptions = listOf(
-            PictureOption("u3_s6_p1_p2_1", "berapa banyak / berapa harga", "", R.drawable.art_yuan_currency, true),
-            PictureOption("u3_s6_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u3_s6_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u3_s6_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u3_s6_p1_p2_1", "berapa banyak / berapa harga", "", R.drawable.art_log_question, true),
+            PictureOption("u3_s6_p1_p2_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u3_s6_p1_p2_3", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u3_s6_p1_p2_4", "buku catatan", "", R.drawable.art_edu_notebook, false)
         )
     ),
     Exercise(
@@ -157,10 +157,10 @@ val bab3Stage6Part2Exercises = listOf(
         correctAnswer = "berapa (jumlah kecil)",
         audioToSpeak = "几",
         pictureOptions = listOf(
-            PictureOption("u3_s6_p2_p1_1", "berapa (jumlah kecil)", "", R.drawable.art_yuan_currency, true),
-            PictureOption("u3_s6_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u3_s6_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u3_s6_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u3_s6_p2_p1_1", "berapa (jumlah kecil)", "", R.drawable.art_log_question, true),
+            PictureOption("u3_s6_p2_p1_2", "sarung tangan", "", R.drawable.art_cloth_gloves, false),
+            PictureOption("u3_s6_p2_p1_3", "bunga", "", R.drawable.art_nature_flower, false),
+            PictureOption("u3_s6_p2_p1_4", "buku catatan", "", R.drawable.art_edu_notebook, false)
         )
     ),
     Exercise(
@@ -173,10 +173,10 @@ val bab3Stage6Part2Exercises = listOf(
         correctAnswer = "berapa banyak / berapa harga",
         audioToSpeak = "多少",
         pictureOptions = listOf(
-            PictureOption("u3_s6_p2_p2_1", "berapa banyak / berapa harga", "", R.drawable.art_yuan_currency, true),
-            PictureOption("u3_s6_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u3_s6_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u3_s6_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+            PictureOption("u3_s6_p2_p2_1", "berapa banyak / berapa harga", "", R.drawable.art_log_question, true),
+            PictureOption("u3_s6_p2_p2_2", "jam tangan", "", R.drawable.art_acc_wristwatch, false),
+            PictureOption("u3_s6_p2_p2_3", "burung", "", R.drawable.art_nature_bird, false),
+            PictureOption("u3_s6_p2_p2_4", "hadiah", "", R.drawable.art_etq_gift, false)
         )
     ),
     Exercise(

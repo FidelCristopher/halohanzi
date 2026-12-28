@@ -336,7 +336,7 @@ def pick_distractors(target_art: str, target_label: str, seed: int) -> list[tupl
 
 
 EXERCISE_BLOCK_RE = re.compile(
-    r"(Exercise\(\s*id\s*=\s*\"([^\"]+)\",\s*type\s*=\s*ExerciseType\.PICTURE_CHOICE,.*?pictureOptions\s*=\s*listOf\(\s*)(.*?)(\s*\)\s*\))",
+    r'(Exercise\(\s*id\s*=\s*"([^"]+)",\s*type\s*=\s*ExerciseType\.PICTURE_CHOICE,.*?pictureOptions\s*=\s*listOf\(\s*\n)((?:\s*PictureOption\([^\n]+\),?\s*\n)+)(\s*\))',
     re.S,
 )
 
@@ -411,10 +411,13 @@ def process_files(babs: range, apply: bool):
                         f'            PictureOption("{oid}", "{dlbl}", "{osub}", R.drawable.{dart}, false)'
                     )
 
-            new_body = ",\n".join(new_lines)
-            if new_body != opts_body.strip():
+            new_body = ",\n".join(new_lines) + "\n"
+            assert len(opts) == 4 and len(new_lines) == 4, f"Expected 4 options in {ex_id}, got {len(opts)}/{len(new_lines)}"
+            result = prefix + new_body + suffix
+            assert "))))" not in result and "false))" not in result and "true))" not in result, f"Syntax corruption in {ex_id}"
+            if new_body != opts_body:
                 changed = True
-            return prefix + new_body + suffix
+            return result
 
         new_txt = EXERCISE_BLOCK_RE.sub(repl_block, txt)
         if changed:
