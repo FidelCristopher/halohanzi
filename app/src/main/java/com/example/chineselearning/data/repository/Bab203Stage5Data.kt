@@ -1,0 +1,275 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.Exercise
+import com.example.chineselearning.data.model.ExerciseType
+import com.example.chineselearning.data.model.MatchPairItem
+import com.example.chineselearning.data.model.PictureOption
+
+val bab203Stage5Part1Exercises = listOf(
+    Exercise(
+        id = "u203_s5_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "一向",
+        targetPinyin = "yíxiàng",
+        targetTranslation = "selalu / sejak dulu",
+        correctAnswer = "selalu / sejak dulu",
+        audioToSpeak = "一向",
+        pictureOptions = listOf(
+            PictureOption("u203_s5_p1_opt1_1", "selalu / sejak dulu", "", R.drawable.art_gram_compare_scale, true),
+            PictureOption("u203_s5_p1_opt1_2", "teh", "", R.drawable.art_food_tea, false),
+            PictureOption("u203_s5_p1_opt1_3", "payung", "", R.drawable.art_cloth_umbrella, false),
+            PictureOption("u203_s5_p1_opt1_4", "kursi", "", R.drawable.art_fam_chair, false)
+        )
+    ),
+
+    Exercise(
+        id = "u203_s5_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "以便",
+        targetPinyin = "yǐbiàn",
+        targetTranslation = "agar / supaya",
+        correctAnswer = "agar / supaya",
+        audioToSpeak = "以便",
+        pictureOptions = listOf(
+            PictureOption("u203_s5_p1_opt2_1", "agar / supaya", "", R.drawable.art_gram_future, true),
+            PictureOption("u203_s5_p1_opt2_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u203_s5_p1_opt2_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u203_s5_p1_opt2_4", "burung", "", R.drawable.art_nature_bird, false)
+        )
+    ),
+
+    Exercise(
+        id = "u203_s5_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u203_s5_p1_m3_1", "一向", "yíxiàng", "selalu / sejak dulu"),
+            MatchPairItem("u203_s5_p1_m3_2", "以便", "yǐbiàn", "agar / supaya"),
+            MatchPairItem("u203_s5_p1_m3_3", "患者", "huànzhě", "pasien / penderita")
+        )
+    ),
+
+    Exercise(
+        id = "u203_s5_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "selalu / sejak dulu",
+        sentenceWithBlank = "一向 (________)",
+        targetHanzi = "一向",
+        targetPinyin = "yíxiàng",
+        correctAnswer = "yixiang",
+        keyboardKeys = listOf("y", "i", "x", "a", "n", "g", "e", "o", "u", "h", "s", "t"),
+        audioToSpeak = "一向"
+    ),
+
+    Exercise(
+        id = "u203_s5_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "agar / supaya",
+        sentenceWithBlank = "以便 (________)",
+        targetHanzi = "以便",
+        targetPinyin = "yǐbiàn",
+        correctAnswer = "yibian",
+        keyboardKeys = listOf("y", "i", "b", "a", "n", "e", "o", "u", "g", "h", "s", "t"),
+        audioToSpeak = "以便"
+    ),
+
+    Exercise(
+        id = "u203_s5_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "他 做事 一向 认真 负责 从 不 拖延",
+        targetPinyin = "Tā zuòshì yíxiàng rènzhēn fùzé cóng bù tuōyán",
+        targetTranslation = "Dia selalu serius dan bertanggung jawab, tidak pernah menunda.",
+        correctAnswer = "Dia selalu serius dan bertanggung jawab, tidak pernah menunda.",
+        audioToSpeak = "他做事一向认真负责从不拖延",
+        options = listOf(
+            "Dia selalu serius dan bertanggung jawab, tidak pernah menunda.",
+            "Kamar terlalu berantakan, akhir pekan harus dirapikan.",
+            "Pelatih lebih dulu mencontohkan gerakan standar untuk semua.",
+            "Dia adalah ketua kelas unggul yang diakui semua orang."
+        )
+    ),
+
+    Exercise(
+        id = "u203_s5_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "请 提前 到达 以便 做好 准备",
+        targetPinyin = "Qǐng tíqián dàodá yǐbiàn zuòhǎo zhǔnbèi",
+        targetTranslation = "Silakan tiba lebih awal agar bisa bersiap dengan baik.",
+        correctAnswer = "Silakan tiba lebih awal agar bisa bersiap dengan baik.",
+        illustrationRes = 0,
+        audioToSpeak = "请提前到达以便做好准备",
+        options = listOf(
+            "Silakan tiba lebih awal agar bisa bersiap dengan baik.",
+            "Dokter dengan sabar menanyakan gejala pasien.",
+            "Silakan tinggalkan nomor telepon agar kami bisa segera menghubungi Anda.",
+            "Pesanan makanan antar Anda sudah tiba di depan pintu."
+        )
+    ),
+
+    Exercise(
+        id = "u203_s5_p1_q8",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Dia selalu serius dan bertanggung jawab, tidak pernah menunda.",
+        targetHanzi = "他 做事 一向 认真 负责 从 不 拖延",
+        targetPinyin = "Tā zuòshì yíxiàng rènzhēn fùzé cóng bù tuōyán",
+        wordChips = listOf("他:Tā", "做事:zuòshì", "一向:yíxiàng", "认真:rènzhēn", "负责:fùzé", "从:cóng", "不:bù", "拖延:tuōyán"),
+        correctAnswer = "他,做事,一向,认真,负责,从,不,拖延",
+        illustrationRes = 0,
+        audioToSpeak = "他做事一向认真负责从不拖延"
+    ),
+
+    Exercise(
+        id = "u203_s5_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Susun kalimat berikut",
+        targetTranslation = "Silakan tiba lebih awal agar bisa bersiap dengan baik.",
+        targetHanzi = "请 提前 到达 以便 做好 准备",
+        targetPinyin = "Qǐng tíqián dàodá yǐbiàn zuòhǎo zhǔnbèi",
+        wordChips = listOf("请:Qǐng", "提前:tíqián", "到达:dàodá", "以便:yǐbiàn", "做好:zuòhǎo", "准备:zhǔnbèi"),
+        correctAnswer = "请,提前,到达,以便,做好,准备",
+        audioToSpeak = "请提前到达以便做好准备"
+    )
+)
+
+val bab203Stage5Part2Exercises = listOf(
+    Exercise(
+        id = "u203_s5_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "以便",
+        targetPinyin = "yǐbiàn",
+        targetTranslation = "agar / supaya",
+        correctAnswer = "agar / supaya",
+        audioToSpeak = "以便",
+        pictureOptions = listOf(
+            PictureOption("u203_s5_p2_opt1_1", "agar / supaya", "", R.drawable.art_hobby_painting, true),
+            PictureOption("u203_s5_p2_opt1_2", "tas", "", R.drawable.art_cloth_bag, false),
+            PictureOption("u203_s5_p2_opt1_3", "air", "", R.drawable.art_food_water, false),
+            PictureOption("u203_s5_p2_opt1_4", "celana", "", R.drawable.art_cloth_pants, false)
+        )
+    ),
+
+    Exercise(
+        id = "u203_s5_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "患者",
+        targetPinyin = "huànzhě",
+        targetTranslation = "pasien / penderita",
+        correctAnswer = "pasien / penderita",
+        audioToSpeak = "患者",
+        pictureOptions = listOf(
+            PictureOption("u203_s5_p2_opt2_1", "pasien / penderita", "", R.drawable.art_log_question, true),
+            PictureOption("u203_s5_p2_opt2_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u203_s5_p2_opt2_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u203_s5_p2_opt2_4", "jaket", "", R.drawable.art_cloth_coat, false)
+        )
+    ),
+
+    Exercise(
+        id = "u203_s5_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u203_s5_p2_m3_1", "一向", "yíxiàng", "selalu / sejak dulu"),
+            MatchPairItem("u203_s5_p2_m3_2", "以便", "yǐbiàn", "agar / supaya"),
+            MatchPairItem("u203_s5_p2_m3_3", "患者", "huànzhě", "pasien / penderita")
+        )
+    ),
+
+    Exercise(
+        id = "u203_s5_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "agar / supaya",
+        sentenceWithBlank = "以便 (________)",
+        targetHanzi = "以便",
+        targetPinyin = "yǐbiàn",
+        correctAnswer = "yibian",
+        keyboardKeys = listOf("y", "i", "b", "a", "n", "e", "o", "u", "g", "h", "s", "t"),
+        audioToSpeak = "以便"
+    ),
+
+    Exercise(
+        id = "u203_s5_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "pasien / penderita",
+        sentenceWithBlank = "患者 (________)",
+        targetHanzi = "患者",
+        targetPinyin = "huànzhě",
+        correctAnswer = "huanzhe",
+        keyboardKeys = listOf("h", "u", "a", "n", "z", "e", "i", "o", "g", "s", "t", "l"),
+        audioToSpeak = "患者"
+    ),
+
+    Exercise(
+        id = "u203_s5_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "医生 耐心 询问 了 患者 的 症状",
+        targetPinyin = "Yīshēng nàixīn xúnwèn le huànzhě de zhèngzhuàng",
+        targetTranslation = "Dokter dengan sabar menanyakan gejala pasien.",
+        correctAnswer = "Dokter dengan sabar menanyakan gejala pasien.",
+        audioToSpeak = "医生耐心询问了患者的症状",
+        options = listOf(
+            "Dokter dengan sabar menanyakan gejala pasien.",
+            "Pelatih lebih dulu mencontohkan gerakan standar untuk semua.",
+            "Dia adalah ketua kelas unggul yang diakui semua orang.",
+            "Hari ini saya mendampingi nenek periksa ulang ke rumah sakit."
+        )
+    ),
+
+    Exercise(
+        id = "u203_s5_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "请 留下 电话 以便 我们 及时 联系 您",
+        targetPinyin = "Qǐng liúxià diànhuà yǐbiàn wǒmen jíshí liánxì nín",
+        targetTranslation = "Silakan tinggalkan nomor telepon agar kami bisa segera menghubungi Anda.",
+        correctAnswer = "Silakan tinggalkan nomor telepon agar kami bisa segera menghubungi Anda.",
+        illustrationRes = 0,
+        audioToSpeak = "请留下电话以便我们及时联系您",
+        options = listOf(
+            "Silakan tinggalkan nomor telepon agar kami bisa segera menghubungi Anda.",
+            "Dokter dengan sabar menanyakan gejala pasien.",
+            "Pesanan makanan antar Anda sudah tiba di depan pintu.",
+            "Silakan pegang mikrofon dan mulai paparan Anda."
+        )
+    ),
+
+    Exercise(
+        id = "u203_s5_p2_q8",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Dokter dengan sabar menanyakan gejala pasien.",
+        targetHanzi = "医生 耐心 询问 了 患者 的 症状",
+        targetPinyin = "Yīshēng nàixīn xúnwèn le huànzhě de zhèngzhuàng",
+        wordChips = listOf("医生:Yīshēng", "耐心:nàixīn", "询问:xúnwèn", "了:le", "患者:huànzhě", "的:de", "症状:zhèngzhuàng"),
+        correctAnswer = "医生,耐心,询问,了,患者,的,症状",
+        illustrationRes = 0,
+        audioToSpeak = "医生耐心询问了患者的症状"
+    ),
+
+    Exercise(
+        id = "u203_s5_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Susun kalimat berikut",
+        targetTranslation = "Silakan tinggalkan nomor telepon agar kami bisa segera menghubungi Anda.",
+        targetHanzi = "请 留下 电话 以便 我们 及时 联系 您",
+        targetPinyin = "Qǐng liúxià diànhuà yǐbiàn wǒmen jíshí liánxì nín",
+        wordChips = listOf("请:Qǐng", "留下:liúxià", "电话:diànhuà", "以便:yǐbiàn", "我们:wǒmen", "及时:jíshí", "联系:liánxì", "您:nín"),
+        correctAnswer = "请,留下,电话,以便,我们,及时,联系,您",
+        audioToSpeak = "请留下电话以便我们及时联系您"
+    )
+)

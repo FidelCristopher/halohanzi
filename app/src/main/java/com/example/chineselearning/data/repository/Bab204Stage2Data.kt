@@ -1,0 +1,275 @@
+package com.example.chineselearning.data.repository
+
+import com.example.chineselearning.R
+import com.example.chineselearning.data.model.Exercise
+import com.example.chineselearning.data.model.ExerciseType
+import com.example.chineselearning.data.model.MatchPairItem
+import com.example.chineselearning.data.model.PictureOption
+
+val bab204Stage2Part1Exercises = listOf(
+    Exercise(
+        id = "u204_s2_p1_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "仪式",
+        targetPinyin = "yíshì",
+        targetTranslation = "upacara / ritual",
+        correctAnswer = "upacara / ritual",
+        audioToSpeak = "仪式",
+        pictureOptions = listOf(
+            PictureOption("u204_s2_p1_opt1_1", "upacara / ritual", "", R.drawable.art_rel_neighbor, true),
+            PictureOption("u204_s2_p1_opt1_2", "cangkir", "", R.drawable.art_food_cup, false),
+            PictureOption("u204_s2_p1_opt1_3", "rok", "", R.drawable.art_cloth_skirt, false),
+            PictureOption("u204_s2_p1_opt1_4", "jaket", "", R.drawable.art_cloth_coat, false)
+        )
+    ),
+
+    Exercise(
+        id = "u204_s2_p1_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "典礼",
+        targetPinyin = "diǎnlǐ",
+        targetTranslation = "upacara resmi / seremoni",
+        correctAnswer = "upacara resmi / seremoni",
+        audioToSpeak = "典礼",
+        pictureOptions = listOf(
+            PictureOption("u204_s2_p1_opt2_1", "upacara resmi / seremoni", "", R.drawable.art_med_healthy, true),
+            PictureOption("u204_s2_p1_opt2_2", "kue", "", R.drawable.art_food_cake, false),
+            PictureOption("u204_s2_p1_opt2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
+            PictureOption("u204_s2_p1_opt2_4", "bunga", "", R.drawable.art_nature_flower, false)
+        )
+    ),
+
+    Exercise(
+        id = "u204_s2_p1_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u204_s2_p1_m3_1", "仪式", "yíshì", "upacara / ritual"),
+            MatchPairItem("u204_s2_p1_m3_2", "典礼", "diǎnlǐ", "upacara resmi / seremoni"),
+            MatchPairItem("u204_s2_p1_m3_3", "吉祥", "jíxiáng", "membawa keberuntungan / baik")
+        )
+    ),
+
+    Exercise(
+        id = "u204_s2_p1_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "upacara / ritual",
+        sentenceWithBlank = "仪式 (________)",
+        targetHanzi = "仪式",
+        targetPinyin = "yíshì",
+        correctAnswer = "yishi",
+        keyboardKeys = listOf("y", "i", "s", "h", "a", "e", "o", "u", "n", "g", "t", "l"),
+        audioToSpeak = "仪式"
+    ),
+
+    Exercise(
+        id = "u204_s2_p1_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "upacara resmi / seremoni",
+        sentenceWithBlank = "典礼 (________)",
+        targetHanzi = "典礼",
+        targetPinyin = "diǎnlǐ",
+        correctAnswer = "dianli",
+        keyboardKeys = listOf("d", "i", "a", "n", "l", "e", "o", "u", "g", "h", "s", "t"),
+        audioToSpeak = "典礼"
+    ),
+
+    Exercise(
+        id = "u204_s2_p1_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "开幕 仪式 将 在 明天 上午 九 点 举行",
+        targetPinyin = "Kāimù yíshì jiāng zài míngtiān shàngwǔ jiǔ diǎn jǔxíng",
+        targetTranslation = "Upacara pembukaan akan diadakan besok pukul sembilan pagi.",
+        correctAnswer = "Upacara pembukaan akan diadakan besok pukul sembilan pagi.",
+        audioToSpeak = "开幕仪式将在明天上午九点举行",
+        options = listOf(
+            "Upacara pembukaan akan diadakan besok pukul sembilan pagi.",
+            "Warna merah dalam budaya Tionghoa melambangkan keberuntungan.",
+            "Hidup membutuhkan sedikit nuansa seremonial yang hangat.",
+            "Menulis karangan harus menggunakan tanda baca dengan benar."
+        )
+    ),
+
+    Exercise(
+        id = "u204_s2_p1_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "父母 专程 来 参加 我 的 毕业 典礼",
+        targetPinyin = "Fùmǔ zhuānchéng lái cānjiā wǒ de bìyè diǎnlǐ",
+        targetTranslation = "Orang tua khusus datang menghadiri upacara wisuda saya.",
+        correctAnswer = "Orang tua khusus datang menghadiri upacara wisuda saya.",
+        illustrationRes = 0,
+        audioToSpeak = "父母专程来参加我的毕业典礼",
+        options = listOf(
+            "Orang tua khusus datang menghadiri upacara wisuda saya.",
+            "Dia meraih gelar kehormatan guru teladan.",
+            "Di pekan olahraga semua orang meneriakkan slogan lantang.",
+            "Panda sudah menjadi simbol budaya pertukaran persahabatan."
+        )
+    ),
+
+    Exercise(
+        id = "u204_s2_p1_q8",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Upacara pembukaan akan diadakan besok pukul sembilan pagi.",
+        targetHanzi = "开幕 仪式 将 在 明天 上午 九 点 举行",
+        targetPinyin = "Kāimù yíshì jiāng zài míngtiān shàngwǔ jiǔ diǎn jǔxíng",
+        wordChips = listOf("开幕:Kāimù", "仪式:yíshì", "将:jiāng", "在:zài", "明天:míngtiān", "上午:shàngwǔ", "九:jiǔ", "点:diǎn", "举行:jǔxíng"),
+        correctAnswer = "开幕,仪式,将,在,明天,上午,九,点,举行",
+        illustrationRes = 0,
+        audioToSpeak = "开幕仪式将在明天上午九点举行"
+    ),
+
+    Exercise(
+        id = "u204_s2_p1_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Susun kalimat berikut",
+        targetTranslation = "Orang tua khusus datang menghadiri upacara wisuda saya.",
+        targetHanzi = "父母 专程 来 参加 我 的 毕业 典礼",
+        targetPinyin = "Fùmǔ zhuānchéng lái cānjiā wǒ de bìyè diǎnlǐ",
+        wordChips = listOf("父母:Fùmǔ", "专程:zhuānchéng", "来:lái", "参加:cānjiā", "我:wǒ", "的:de", "毕业:bìyè", "典礼:diǎnlǐ"),
+        correctAnswer = "父母,专程,来,参加,我,的,毕业,典礼",
+        audioToSpeak = "父母专程来参加我的毕业典礼"
+    )
+)
+
+val bab204Stage2Part2Exercises = listOf(
+    Exercise(
+        id = "u204_s2_p2_q1",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "典礼",
+        targetPinyin = "diǎnlǐ",
+        targetTranslation = "upacara resmi / seremoni",
+        correctAnswer = "upacara resmi / seremoni",
+        audioToSpeak = "典礼",
+        pictureOptions = listOf(
+            PictureOption("u204_s2_p2_opt1_1", "upacara resmi / seremoni", "", R.drawable.art_edu_book_chinese, true),
+            PictureOption("u204_s2_p2_opt1_2", "roti", "", R.drawable.art_food_bread, false),
+            PictureOption("u204_s2_p2_opt1_3", "kemeja", "", R.drawable.art_cloth_shirt, false),
+            PictureOption("u204_s2_p2_opt1_4", "burung", "", R.drawable.art_nature_bird, false)
+        )
+    ),
+
+    Exercise(
+        id = "u204_s2_p2_q2",
+        type = ExerciseType.PICTURE_CHOICE,
+        title = "Pilih gambar yang benar",
+        targetHanzi = "吉祥",
+        targetPinyin = "jíxiáng",
+        targetTranslation = "membawa keberuntungan / baik",
+        correctAnswer = "membawa keberuntungan / baik",
+        audioToSpeak = "吉祥",
+        pictureOptions = listOf(
+            PictureOption("u204_s2_p2_opt2_1", "membawa keberuntungan / baik", "", R.drawable.art_edu_notebook, true),
+            PictureOption("u204_s2_p2_opt2_2", "nasi", "", R.drawable.art_food_rice, false),
+            PictureOption("u204_s2_p2_opt2_3", "meja", "", R.drawable.art_fam_table, false),
+            PictureOption("u204_s2_p2_opt2_4", "mie", "", R.drawable.art_food_noodles, false)
+        )
+    ),
+
+    Exercise(
+        id = "u204_s2_p2_q3",
+        type = ExerciseType.MATCH_PAIRS,
+        title = "Ketuk pasangan yang sesuai",
+        correctAnswer = "ALL_MATCHED",
+        matchPairs = listOf(
+            MatchPairItem("u204_s2_p2_m3_1", "仪式", "yíshì", "upacara / ritual"),
+            MatchPairItem("u204_s2_p2_m3_2", "典礼", "diǎnlǐ", "upacara resmi / seremoni"),
+            MatchPairItem("u204_s2_p2_m3_3", "吉祥", "jíxiáng", "membawa keberuntungan / baik")
+        )
+    ),
+
+    Exercise(
+        id = "u204_s2_p2_q4",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "upacara resmi / seremoni",
+        sentenceWithBlank = "典礼 (________)",
+        targetHanzi = "典礼",
+        targetPinyin = "diǎnlǐ",
+        correctAnswer = "dianli",
+        keyboardKeys = listOf("d", "i", "a", "n", "l", "e", "o", "u", "g", "h", "s", "t"),
+        audioToSpeak = "典礼"
+    ),
+
+    Exercise(
+        id = "u204_s2_p2_q5",
+        type = ExerciseType.PINYIN_KEYBOARD,
+        title = "Ketik pinyin yang tepat",
+        targetTranslation = "membawa keberuntungan / baik",
+        sentenceWithBlank = "吉祥 (________)",
+        targetHanzi = "吉祥",
+        targetPinyin = "jíxiáng",
+        correctAnswer = "jixiang",
+        keyboardKeys = listOf("j", "i", "x", "a", "n", "g", "e", "o", "u", "h", "s", "t"),
+        audioToSpeak = "吉祥"
+    ),
+
+    Exercise(
+        id = "u204_s2_p2_q6",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Pilih terjemahan yang benar",
+        targetHanzi = "红色 在 中国 文化 里 象征 着 吉祥 喜庆",
+        targetPinyin = "Hóngsè zài Zhōngguó wénhuà lǐ xiàngzhēng zhe jíxiáng xǐqìng",
+        targetTranslation = "Warna merah dalam budaya Tionghoa melambangkan keberuntungan.",
+        correctAnswer = "Warna merah dalam budaya Tionghoa melambangkan keberuntungan.",
+        audioToSpeak = "红色在中国文化里象征着吉祥喜庆",
+        options = listOf(
+            "Warna merah dalam budaya Tionghoa melambangkan keberuntungan.",
+            "Hidup membutuhkan sedikit nuansa seremonial yang hangat.",
+            "Menulis karangan harus menggunakan tanda baca dengan benar.",
+            "Dia meraih gelar kehormatan guru teladan."
+        )
+    ),
+
+    Exercise(
+        id = "u204_s2_p2_q7",
+        type = ExerciseType.SENTENCE_CHOICE,
+        title = "Apa yang Anda dengar?",
+        targetHanzi = "生活 需要 一点 小小 的 仪式 感",
+        targetPinyin = "Shēnghuó xūyào yìdiǎn xiǎoxiǎo de yíshì gǎn",
+        targetTranslation = "Hidup membutuhkan sedikit nuansa seremonial yang hangat.",
+        correctAnswer = "Hidup membutuhkan sedikit nuansa seremonial yang hangat.",
+        illustrationRes = 0,
+        audioToSpeak = "生活需要一点小小的仪式感",
+        options = listOf(
+            "Hidup membutuhkan sedikit nuansa seremonial yang hangat.",
+            "Di pekan olahraga semua orang meneriakkan slogan lantang.",
+            "Panda sudah menjadi simbol budaya pertukaran persahabatan.",
+            "Irama lagu ini sangat ceria dan ringan."
+        )
+    ),
+
+    Exercise(
+        id = "u204_s2_p2_q8",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Apa yang Anda dengar?",
+        targetTranslation = "Warna merah dalam budaya Tionghoa melambangkan keberuntungan.",
+        targetHanzi = "红色 在 中国 文化 里 象征 着 吉祥 喜庆",
+        targetPinyin = "Hóngsè zài Zhōngguó wénhuà lǐ xiàngzhēng zhe jíxiáng xǐqìng",
+        wordChips = listOf("红色:Hóngsè", "在:zài", "中国:Zhōngguó", "文化:wénhuà", "里:lǐ", "象征:xiàngzhēng", "着:zhe", "吉祥:jíxiáng", "喜庆:xǐqìng"),
+        correctAnswer = "红色,在,中国,文化,里,象征,着,吉祥,喜庆",
+        illustrationRes = 0,
+        audioToSpeak = "红色在中国文化里象征着吉祥喜庆"
+    ),
+
+    Exercise(
+        id = "u204_s2_p2_q9",
+        type = ExerciseType.SENTENCE_BUILDER,
+        title = "Susun kalimat berikut",
+        targetTranslation = "Hidup membutuhkan sedikit nuansa seremonial yang hangat.",
+        targetHanzi = "生活 需要 一点 小小 的 仪式 感",
+        targetPinyin = "Shēnghuó xūyào yìdiǎn xiǎoxiǎo de yíshì gǎn",
+        wordChips = listOf("生活:Shēnghuó", "需要:xūyào", "一点:yìdiǎn", "小小:xiǎoxiǎo", "的:de", "仪式:yíshì", "感:gǎn"),
+        correctAnswer = "生活,需要,一点,小小,的,仪式,感",
+        audioToSpeak = "生活需要一点小小的仪式感"
+    )
+)
