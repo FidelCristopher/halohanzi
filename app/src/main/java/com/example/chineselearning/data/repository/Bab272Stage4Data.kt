@@ -19,10 +19,9 @@ val bab272Stage4Part1Exercises = listOf(
         correctAnswer = "menyentuh hati",
         audioToSpeak = "打动",
         pictureOptions = listOf(
-            PictureOption("u272_s4_p1_p1_1", "menyentuh hati", "", R.drawable.art_work_clipboard, true),
-            PictureOption("u272_s4_p1_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u272_s4_p1_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u272_s4_p1_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u272_s4_p1_p1_1", "menyentuh hati", "", R.drawable.art_work_clipboard, true),
+            PictureOption("u272_s4_p1_p1_2", "komputer", "", R.drawable.art_work_computer, false),
+            PictureOption("u272_s4_p1_p1_3", "meja", "", R.drawable.art_fam_table, false))
         )
     ),
     Exercise(
@@ -35,10 +34,9 @@ val bab272Stage4Part1Exercises = listOf(
         correctAnswer = "merdu didengar",
         audioToSpeak = "动听",
         pictureOptions = listOf(
-            PictureOption("u272_s4_p1_p2_1", "merdu didengar", "", R.drawable.art_digi_music_sing, true),
-            PictureOption("u272_s4_p1_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u272_s4_p1_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u272_s4_p1_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u272_s4_p1_p2_1", "merdu didengar", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u272_s4_p1_p2_2", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u272_s4_p1_p2_3", "rumah", "", R.drawable.art_fam_home, false))
         )
     ),
     Exercise(
@@ -157,10 +155,9 @@ val bab272Stage4Part2Exercises = listOf(
         correctAnswer = "merdu didengar",
         audioToSpeak = "动听",
         pictureOptions = listOf(
-            PictureOption("u272_s4_p2_p1_1", "merdu didengar", "", R.drawable.art_digi_music_sing, true),
-            PictureOption("u272_s4_p2_p1_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u272_s4_p2_p1_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u272_s4_p2_p1_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u272_s4_p2_p1_1", "merdu didengar", "", R.drawable.art_digi_music_sing, true),
+            PictureOption("u272_s4_p2_p1_2", "mobil", "", R.drawable.art_trans_car, false),
+            PictureOption("u272_s4_p2_p1_3", "rumah", "", R.drawable.art_fam_home, false))
         )
     ),
     Exercise(
@@ -173,10 +170,9 @@ val bab272Stage4Part2Exercises = listOf(
         correctAnswer = "inspirasi / pencerahan",
         audioToSpeak = "启示",
         pictureOptions = listOf(
-            PictureOption("u272_s4_p2_p2_1", "inspirasi / pencerahan", "", R.drawable.art_weather_sunny, true),
-            PictureOption("u272_s4_p2_p2_2", "teh", "", R.drawable.art_food_tea, false),
-            PictureOption("u272_s4_p2_p2_3", "sepatu", "", R.drawable.art_cloth_shoes, false),
-            PictureOption("u272_s4_p2_p2_4", "payung", "", R.drawable.art_cloth_umbrella, false)
+                        PictureOption("u272_s4_p2_p2_1", "inspirasi / pencerahan", "", R.drawable.art_edu_study, true),
+            PictureOption("u272_s4_p2_p2_2", "hujan", "", R.drawable.art_weather_rain, false),
+            PictureOption("u272_s4_p2_p2_3", "teh", "", R.drawable.art_food_tea, false))
         )
     ),
     Exercise(
