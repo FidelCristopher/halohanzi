@@ -117,7 +117,7 @@ val bab45Stage1Part1Exercises = listOf(
         targetPinyin = "Hùshi xìxīn zhàogù měiwèi bìngrén",
         targetTranslation = "Perawat merawat setiap pasien dengan teliti.",
         sentenceWithBlank = "Perawat merawat setiap pasien dengan teliti. (arti 病人 = ________)",
-        options = listOf("pasien", "rawat inap", "keluar RS (sembuh)", "sehat"),
+        options = listOf("sehat", "pasien", "keluar RS (sembuh)", "rawat inap"),
         correctAnswer = "pasien",
         audioToSpeak = "护士细心照顾每位病人。"
     ),
@@ -128,7 +128,7 @@ val bab45Stage1Part1Exercises = listOf(
         targetTranslation = "Perawat merawat setiap pasien dengan teliti.",
         targetHanzi = "护士 细心 照顾 每位 病人",
         targetPinyin = "Hùshi xìxīn zhàogù měiwèi bìngrén",
-        wordChips = listOf("护士:Hùshi", "细心:xìxīn", "照顾:zhàogù", "每位:měiwèi", "病人:bìngrén"),
+        wordChips = listOf("病人:bìngrén", "细心:xìxīn", "每位:měiwèi", "护士:Hùshi", "照顾:zhàogù"),
         correctAnswer = "护士,细心,照顾,每位,病人",
         illustrationRes = 0,
         audioToSpeak = "护士细心照顾每位病人。"
@@ -140,7 +140,7 @@ val bab45Stage1Part1Exercises = listOf(
         targetTranslation = "Setelah pulih kakek besok sudah bisa keluar rumah sakit.",
         targetHanzi = "爷爷 康复后 明天 就能 出院",
         targetPinyin = "Yéye kāngfùhòu míngtiān jiùnéng chūyuàn",
-        wordChips = listOf("爷爷:Yéye", "康复后:kāngfùhòu", "明天:míngtiān", "就能:jiùnéng", "出院:chūyuàn"),
+        wordChips = listOf("爷爷:Yéye", "出院:chūyuàn", "明天:míngtiān", "康复后:kāngfùhòu", "就能:jiùnéng"),
         correctAnswer = "爷爷,康复后,明天,就能,出院",
         audioToSpeak = "爷爷康复后明天就能出院。"
     )
@@ -255,7 +255,7 @@ val bab45Stage1Part2Exercises = listOf(
         targetPinyin = "Shūshuzhùyuàn qījiān qīnyǒumen lúnliúqù yīyuàntànwàng péibàntā",
         targetTranslation = "Selama paman dirawat inap, kerabat bergantian menjenguk dan menemani di rumah sakit.",
         sentenceWithBlank = "Selama paman dirawat inap, kerabat bergantian menjenguk dan menemani di rumah sakit. (arti 住院 = ________)",
-        options = listOf("rawat inap", "pasien", "keluar RS (sembuh)", "sehat"),
+        options = listOf("rawat inap", "sehat", "pasien", "keluar RS (sembuh)"),
         correctAnswer = "rawat inap",
         audioToSpeak = "叔叔住院期间亲友们轮流去医院探望陪伴他。"
     ),
@@ -266,7 +266,7 @@ val bab45Stage1Part2Exercises = listOf(
         targetTranslation = "Selama paman dirawat inap, kerabat bergantian menjenguk dan menemani di rumah sakit.",
         targetHanzi = "叔叔住院 期间 亲友们 轮流去 医院探望 陪伴他",
         targetPinyin = "Shūshuzhùyuàn qījiān qīnyǒumen lúnliúqù yīyuàntànwàng péibàntā",
-        wordChips = listOf("叔叔住院:Shūshuzhùyuàn", "期间:qījiān", "亲友们:qīnyǒumen", "轮流去:lúnliúqù", "医院探望:yīyuàntànwàng", "陪伴他:péibàntā"),
+        wordChips = listOf("医院探望:yīyuàntànwàng", "叔叔住院:Shūshuzhùyuàn", "陪伴他:péibàntā", "亲友们:qīnyǒumen", "期间:qījiān", "轮流去:lúnliúqù"),
         correctAnswer = "叔叔住院,期间,亲友们,轮流去,医院探望,陪伴他",
         illustrationRes = 0,
         audioToSpeak = "叔叔住院期间亲友们轮流去医院探望陪伴他。"
@@ -278,7 +278,7 @@ val bab45Stage1Part2Exercises = listOf(
         targetTranslation = "Sebelum mengurus keluar RS, dokter kembali berpesan soal pantangan makan di rumah.",
         targetHanzi = "办理出院 手续前 医生再次 叮嘱了 回家后的饮食 注意事项",
         targetPinyin = "Bànlǐchūyuàn shǒuxùqián yīshēngzàicì dīngzhǔle huíjiāhòudeyǐnshí zhùyìshìxiàng",
-        wordChips = listOf("办理出院:Bànlǐchūyuàn", "手续前:shǒuxùqián", "医生再次:yīshēngzàicì", "叮嘱了:dīngzhǔle", "回家后的饮食:huíjiāhòudeyǐnshí", "注意事项:zhùyìshìxiàng"),
+        wordChips = listOf("叮嘱了:dīngzhǔle", "办理出院:Bànlǐchūyuàn", "医生再次:yīshēngzàicì", "手续前:shǒuxùqián", "注意事项:zhùyìshìxiàng", "回家后的饮食:huíjiāhòudeyǐnshí"),
         correctAnswer = "办理出院,手续前,医生再次,叮嘱了,回家后的饮食,注意事项",
         audioToSpeak = "办理出院手续前医生再次叮嘱了回家后的饮食注意事项。"
     )

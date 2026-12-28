@@ -117,7 +117,7 @@ val bab24Stage1Part1Exercises = listOf(
         targetPinyin = "Mèimei jīnnián shàng gāozhōng",
         targetTranslation = "Adik perempuan tahun ini masuk SMA.",
         sentenceWithBlank = "Adik perempuan tahun ini masuk SMA. (arti 高中 = ________)",
-        options = listOf("SMA", "kelas", "ruang kelas", "masuk sekolah"),
+        options = listOf("kelas", "masuk sekolah", "ruang kelas", "SMA"),
         correctAnswer = "SMA",
         audioToSpeak = "妹妹今年上高中。"
     ),
@@ -140,7 +140,7 @@ val bab24Stage1Part1Exercises = listOf(
         targetTranslation = "Kelas kami ada dua puluh orang.",
         targetHanzi = "我们 班 有 二十 人",
         targetPinyin = "Wǒmen bān yǒu èrshí rén",
-        wordChips = listOf("我们:Wǒmen", "班:bān", "有:yǒu", "二十:èrshí", "人:rén"),
+        wordChips = listOf("我们:Wǒmen", "人:rén", "有:yǒu", "二十:èrshí", "班:bān"),
         correctAnswer = "我们,班,有,二十,人",
         audioToSpeak = "我们班有二十人。"
     )
@@ -255,7 +255,7 @@ val bab24Stage1Part2Exercises = listOf(
         targetPinyin = "Wǒgāozhōng shíhou rènshile hěnduō hǎo péngyou",
         targetTranslation = "Saat SMA saya mengenal banyak sahabat baik.",
         sentenceWithBlank = "Saat SMA saya mengenal banyak sahabat baik. (arti 高中 = ________)",
-        options = listOf("SMA", "kelas", "ruang kelas", "masuk sekolah"),
+        options = listOf("ruang kelas", "kelas", "masuk sekolah", "SMA"),
         correctAnswer = "SMA",
         audioToSpeak = "我高中时候认识了很多好朋友。"
     ),
@@ -266,7 +266,7 @@ val bab24Stage1Part2Exercises = listOf(
         targetTranslation = "Saat SMA saya mengenal banyak sahabat baik.",
         targetHanzi = "我高中 时候 认识了 很多 好 朋友",
         targetPinyin = "Wǒgāozhōng shíhou rènshile hěnduō hǎo péngyou",
-        wordChips = listOf("我高中:Wǒgāozhōng", "时候:shíhou", "认识了:rènshile", "很多:hěnduō", "好:hǎo", "朋友:péngyou"),
+        wordChips = listOf("很多:hěnduō", "好:hǎo", "我高中:Wǒgāozhōng", "认识了:rènshile", "时候:shíhou", "朋友:péngyou"),
         correctAnswer = "我高中,时候,认识了,很多,好,朋友",
         illustrationRes = 0,
         audioToSpeak = "我高中时候认识了很多好朋友。"
@@ -278,7 +278,7 @@ val bab24Stage1Part2Exercises = listOf(
         targetTranslation = "Suasana kelas bahasa Mandarin kami sangat hidup.",
         targetHanzi = "我们 汉语 班的 气氛 非常 活跃",
         targetPinyin = "Wǒmen Hànyǔ bānde qìfēn fēicháng huóyuè",
-        wordChips = listOf("我们:Wǒmen", "汉语:Hànyǔ", "班的:bānde", "气氛:qìfēn", "非常:fēicháng", "活跃:huóyuè"),
+        wordChips = listOf("班的:bānde", "我们:Wǒmen", "活跃:huóyuè", "汉语:Hànyǔ", "气氛:qìfēn", "非常:fēicháng"),
         correctAnswer = "我们,汉语,班的,气氛,非常,活跃",
         audioToSpeak = "我们汉语班的气氛非常活跃。"
     )

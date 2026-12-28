@@ -117,7 +117,7 @@ val bab40Stage1Part1Exercises = listOf(
         targetPinyin = "Wǒmen bānjí qìfēn hěn hǎo",
         targetTranslation = "Suasana kelas kami sangat baik.",
         sentenceWithBlank = "Suasana kelas kami sangat baik. (arti 班级 = ________)",
-        options = listOf("rombongan belajar", "tingkat kelas", "SMP", "lingkungan sekolah"),
+        options = listOf("tingkat kelas", "lingkungan sekolah", "rombongan belajar", "SMP"),
         correctAnswer = "rombongan belajar",
         audioToSpeak = "我们班级气氛很好。"
     ),
@@ -128,7 +128,7 @@ val bab40Stage1Part1Exercises = listOf(
         targetTranslation = "Suasana kelas kami sangat baik.",
         targetHanzi = "我们 班级 气氛 很 好",
         targetPinyin = "Wǒmen bānjí qìfēn hěn hǎo",
-        wordChips = listOf("我们:Wǒmen", "班级:bānjí", "气氛:qìfēn", "很:hěn", "好:hǎo"),
+        wordChips = listOf("气氛:qìfēn", "班级:bānjí", "很:hěn", "我们:Wǒmen", "好:hǎo"),
         correctAnswer = "我们,班级,气氛,很,好",
         illustrationRes = 0,
         audioToSpeak = "我们班级气氛很好。"
@@ -140,7 +140,7 @@ val bab40Stage1Part1Exercises = listOf(
         targetTranslation = "Adik perempuan tahun ini masuk SMP.",
         targetHanzi = "妹妹 今年 上 初中 了",
         targetPinyin = "Mèimei jīnnián shàng chūzhōng le",
-        wordChips = listOf("妹妹:Mèimei", "今年:jīnnián", "上:shàng", "初中:chūzhōng", "了:le"),
+        wordChips = listOf("了:le", "妹妹:Mèimei", "上:shàng", "初中:chūzhōng", "今年:jīnnián"),
         correctAnswer = "妹妹,今年,上,初中,了",
         audioToSpeak = "妹妹今年上初中了。"
     )
@@ -255,7 +255,7 @@ val bab40Stage1Part2Exercises = listOf(
         targetPinyin = "Tāzàibā niánjísānbān xuéxí chéngjì yìzhíhěn yōuxiù",
         targetTranslation = "Ia di kelas delapan tiga, prestasi belajarnya selalu sangat baik.",
         sentenceWithBlank = "Ia di kelas delapan tiga, prestasi belajarnya selalu sangat baik. (arti 年级 = ________)",
-        options = listOf("tingkat kelas", "rombongan belajar", "SMP", "lingkungan sekolah"),
+        options = listOf("SMP", "lingkungan sekolah", "tingkat kelas", "rombongan belajar"),
         correctAnswer = "tingkat kelas",
         audioToSpeak = "他在八年级三班学习成绩一直很优秀。"
     ),
@@ -266,7 +266,7 @@ val bab40Stage1Part2Exercises = listOf(
         targetTranslation = "Ia di kelas delapan tiga, prestasi belajarnya selalu sangat baik.",
         targetHanzi = "他在八 年级三班 学习 成绩 一直很 优秀",
         targetPinyin = "Tāzàibā niánjísānbān xuéxí chéngjì yìzhíhěn yōuxiù",
-        wordChips = listOf("他在八:Tāzàibā", "年级三班:niánjísānbān", "学习:xuéxí", "成绩:chéngjì", "一直很:yìzhíhěn", "优秀:yōuxiù"),
+        wordChips = listOf("学习:xuéxí", "成绩:chéngjì", "年级三班:niánjísānbān", "优秀:yōuxiù", "他在八:Tāzàibā", "一直很:yìzhíhěn"),
         correctAnswer = "他在八,年级三班,学习,成绩,一直很,优秀",
         illustrationRes = 0,
         audioToSpeak = "他在八年级三班学习成绩一直很优秀。"
@@ -278,7 +278,7 @@ val bab40Stage1Part2Exercises = listOf(
         targetTranslation = "Setelah naik ke SMP, pelajaran jauh lebih banyak dibanding SD.",
         targetHanzi = "升入初中 以后 功课比 小学 多了 不少",
         targetPinyin = "Shēngrùchūzhōng yǐhòu gōngkèbǐ xiǎoxué duōle bùshǎo",
-        wordChips = listOf("升入初中:Shēngrùchūzhōng", "以后:yǐhòu", "功课比:gōngkèbǐ", "小学:xiǎoxué", "多了:duōle", "不少:bùshǎo"),
+        wordChips = listOf("功课比:gōngkèbǐ", "以后:yǐhòu", "升入初中:Shēngrùchūzhōng", "多了:duōle", "不少:bùshǎo", "小学:xiǎoxué"),
         correctAnswer = "升入初中,以后,功课比,小学,多了,不少",
         audioToSpeak = "升入初中以后功课比小学多了不少。"
     )

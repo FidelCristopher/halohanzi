@@ -117,7 +117,7 @@ val bab44Stage1Part1Exercises = listOf(
         targetPinyin = "Qiánmiàn lùkǒu yǒu jiā yínháng",
         targetTranslation = "Di persimpangan depan ada sebuah bank.",
         sentenceWithBlank = "Di persimpangan depan ada sebuah bank. (arti 银行 = ________)",
-        options = listOf("bank", "kartu bank", "kartu kredit", "kartu"),
+        options = listOf("kartu", "kartu bank", "bank", "kartu kredit"),
         correctAnswer = "bank",
         audioToSpeak = "前面路口有家银行。"
     ),
@@ -128,7 +128,7 @@ val bab44Stage1Part1Exercises = listOf(
         targetTranslation = "Di persimpangan depan ada sebuah bank.",
         targetHanzi = "前面 路口 有 家 银行",
         targetPinyin = "Qiánmiàn lùkǒu yǒu jiā yínháng",
-        wordChips = listOf("前面:Qiánmiàn", "路口:lùkǒu", "有:yǒu", "家:jiā", "银行:yínháng"),
+        wordChips = listOf("路口:lùkǒu", "家:jiā", "前面:Qiánmiàn", "银行:yínháng", "有:yǒu"),
         correctAnswer = "前面,路口,有,家,银行",
         illustrationRes = 0,
         audioToSpeak = "前面路口有家银行。"
@@ -140,7 +140,7 @@ val bab44Stage1Part1Exercises = listOf(
         targetTranslation = "Apakah di sini bisa gesek kartu kredit?",
         targetHanzi = "这里 可以 刷 信用卡 吗",
         targetPinyin = "Zhèlǐ kěyǐ shuā xìnyòngkǎ ma",
-        wordChips = listOf("这里:Zhèlǐ", "可以:kěyǐ", "刷:shuā", "信用卡:xìnyòngkǎ", "吗:ma"),
+        wordChips = listOf("可以:kěyǐ", "信用卡:xìnyòngkǎ", "吗:ma", "刷:shuā", "这里:Zhèlǐ"),
         correctAnswer = "这里,可以,刷,信用卡,吗",
         audioToSpeak = "这里可以刷信用卡吗。"
     )
@@ -255,7 +255,7 @@ val bab44Stage1Part2Exercises = listOf(
         targetPinyin = "Qǐngtuǒshàn bǎoguǎnhǎo yínhángkǎ hémìmǎ búyàosuíbiàn gàosubiérén",
         targetTranslation = "Harap simpan kartu bank dan PIN dengan aman, jangan beri tahu sembarang orang.",
         sentenceWithBlank = "Harap simpan kartu bank dan PIN dengan aman, jangan beri tahu sembarang orang. (arti 银行卡 = ________)",
-        options = listOf("kartu bank", "bank", "kartu kredit", "kartu"),
+        options = listOf("kartu kredit", "kartu", "kartu bank", "bank"),
         correctAnswer = "kartu bank",
         audioToSpeak = "请妥善保管好银行卡和密码不要随便告诉别人。"
     ),
@@ -266,7 +266,7 @@ val bab44Stage1Part2Exercises = listOf(
         targetTranslation = "Harap simpan kartu bank dan PIN dengan aman, jangan beri tahu sembarang orang.",
         targetHanzi = "请妥善 保管好 银行卡 和密码 不要随便 告诉别人",
         targetPinyin = "Qǐngtuǒshàn bǎoguǎnhǎo yínhángkǎ hémìmǎ búyàosuíbiàn gàosubiérén",
-        wordChips = listOf("请妥善:Qǐngtuǒshàn", "保管好:bǎoguǎnhǎo", "银行卡:yínhángkǎ", "和密码:hémìmǎ", "不要随便:búyàosuíbiàn", "告诉别人:gàosubiérén"),
+        wordChips = listOf("保管好:bǎoguǎnhǎo", "不要随便:búyàosuíbiàn", "请妥善:Qǐngtuǒshàn", "和密码:hémìmǎ", "告诉别人:gàosubiérén", "银行卡:yínhángkǎ"),
         correctAnswer = "请妥善,保管好,银行卡,和密码,不要随便,告诉别人",
         illustrationRes = 0,
         audioToSpeak = "请妥善保管好银行卡和密码不要随便告诉别人。"
@@ -278,7 +278,7 @@ val bab44Stage1Part2Exercises = listOf(
         targetTranslation = "Setelah belanja memakai kartu kredit ingat bayar tepat waktu tiap bulan.",
         targetHanzi = "使用信用卡 消费后 记得每月 按时还款 保持良好 信用",
         targetPinyin = "Shǐyòngxìnyòngkǎ xiāofèihòu jìdeměiyuè ànshíhuánkuǎn bǎochíliánghǎo xìnyòng",
-        wordChips = listOf("使用信用卡:Shǐyòngxìnyòngkǎ", "消费后:xiāofèihòu", "记得每月:jìdeměiyuè", "按时还款:ànshíhuánkuǎn", "保持良好:bǎochíliánghǎo", "信用:xìnyòng"),
+        wordChips = listOf("按时还款:ànshíhuánkuǎn", "保持良好:bǎochíliánghǎo", "消费后:xiāofèihòu", "使用信用卡:Shǐyòngxìnyòngkǎ", "信用:xìnyòng", "记得每月:jìdeměiyuè"),
         correctAnswer = "使用信用卡,消费后,记得每月,按时还款,保持良好,信用",
         audioToSpeak = "使用信用卡消费后记得每月按时还款保持良好信用。"
     )

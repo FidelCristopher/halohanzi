@@ -117,7 +117,7 @@ val bab38Stage6Part1Exercises = listOf(
         targetPinyin = "Huǒchē yǐjīng kāishǐ jiǎnpiào le",
         targetTranslation = "Kereta sudah mulai pemeriksaan tiket.",
         sentenceWithBlank = "Kereta sudah mulai pemeriksaan tiket. (arti 红绿灯 = ________)",
-        options = listOf("lampu lalu lintas", "mobil", "sepeda", "kereta cepat"),
+        options = listOf("mobil", "lampu lalu lintas", "sepeda", "kereta cepat"),
         correctAnswer = "lampu lalu lintas",
         audioToSpeak = "火车已经开始检票了。"
     ),
@@ -128,7 +128,7 @@ val bab38Stage6Part1Exercises = listOf(
         targetTranslation = "Kereta sudah mulai pemeriksaan tiket.",
         targetHanzi = "火车 已经 开始 检票 了",
         targetPinyin = "Huǒchē yǐjīng kāishǐ jiǎnpiào le",
-        wordChips = listOf("火车:Huǒchē", "已经:yǐjīng", "开始:kāishǐ", "检票:jiǎnpiào", "了:le"),
+        wordChips = listOf("火车:Huǒchē", "开始:kāishǐ", "检票:jiǎnpiào", "了:le", "已经:yǐjīng"),
         correctAnswer = "火车,已经,开始,检票,了",
         illustrationRes = 0,
         audioToSpeak = "火车已经开始检票了。"
@@ -140,7 +140,7 @@ val bab38Stage6Part1Exercises = listOf(
         targetTranslation = "Karena hujan deras penerbangan mengalami delay.",
         targetHanzi = "因为 下大雨 航班 晚点 了",
         targetPinyin = "Yīnwèi xiàdàyǔ hángbān wǎndiǎn le",
-        wordChips = listOf("因为:Yīnwèi", "下大雨:xiàdàyǔ", "航班:hángbān", "晚点:wǎndiǎn", "了:le"),
+        wordChips = listOf("晚点:wǎndiǎn", "了:le", "下大雨:xiàdàyǔ", "航班:hángbān", "因为:Yīnwèi"),
         correctAnswer = "因为,下大雨,航班,晚点,了",
         audioToSpeak = "因为下大雨航班晚点了。"
     )
@@ -255,7 +255,7 @@ val bab38Stage6Part2Exercises = listOf(
         targetPinyin = "Kāichējīngguò hónglǜdēng lùkǒushí yídìngyào jiǎnsù mànxíng",
         targetTranslation = "Saat menyetir melewati persimpangan lampu lalu lintas wajib kurangi kecepatan.",
         sentenceWithBlank = "Saat menyetir melewati persimpangan lampu lalu lintas wajib kurangi kecepatan. (arti 检票 = ________)",
-        options = listOf("periksa tiket", "mobil", "sepeda", "kereta cepat"),
+        options = listOf("periksa tiket", "sepeda", "kereta cepat", "mobil"),
         correctAnswer = "periksa tiket",
         audioToSpeak = "开车经过红绿灯路口时一定要减速慢行。"
     ),
@@ -266,7 +266,7 @@ val bab38Stage6Part2Exercises = listOf(
         targetTranslation = "Saat menyetir melewati persimpangan lampu lalu lintas wajib kurangi kecepatan.",
         targetHanzi = "开车经过 红绿灯 路口时 一定要 减速 慢行",
         targetPinyin = "Kāichējīngguò hónglǜdēng lùkǒushí yídìngyào jiǎnsù mànxíng",
-        wordChips = listOf("开车经过:Kāichējīngguò", "红绿灯:hónglǜdēng", "路口时:lùkǒushí", "一定要:yídìngyào", "减速:jiǎnsù", "慢行:mànxíng"),
+        wordChips = listOf("开车经过:Kāichējīngguò", "减速:jiǎnsù", "一定要:yídìngyào", "路口时:lùkǒushí", "慢行:mànxíng", "红绿灯:hónglǜdēng"),
         correctAnswer = "开车经过,红绿灯,路口时,一定要,减速,慢行",
         illustrationRes = 0,
         audioToSpeak = "开车经过红绿灯路口时一定要减速慢行。"
@@ -278,7 +278,7 @@ val bab38Stage6Part2Exercises = listOf(
         targetTranslation = "Para penumpang harap siapkan KTP lebih awal dan antre periksa tiket.",
         targetHanzi = "请旅客 们提前 准备好 身份证 排队检票 进站",
         targetPinyin = "Qǐnglǚkè mentíqián zhǔnbèihǎo shēnfènzhèng páiduìjiǎnpiào jìnzhàn",
-        wordChips = listOf("请旅客:Qǐnglǚkè", "们提前:mentíqián", "准备好:zhǔnbèihǎo", "身份证:shēnfènzhèng", "排队检票:páiduìjiǎnpiào", "进站:jìnzhàn"),
+        wordChips = listOf("身份证:shēnfènzhèng", "进站:jìnzhàn", "排队检票:páiduìjiǎnpiào", "们提前:mentíqián", "请旅客:Qǐnglǚkè", "准备好:zhǔnbèihǎo"),
         correctAnswer = "请旅客,们提前,准备好,身份证,排队检票,进站",
         audioToSpeak = "请旅客们提前准备好身份证排队检票进站。"
     )

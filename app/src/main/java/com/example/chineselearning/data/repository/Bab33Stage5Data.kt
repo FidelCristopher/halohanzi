@@ -117,7 +117,7 @@ val bab33Stage5Part1Exercises = listOf(
         targetPinyin = "Qíchē xiàyǔchuān yǔyī gèng ānquán",
         targetTranslation = "Naik sepeda saat hujan memakai jas hujan lebih aman.",
         sentenceWithBlank = "Naik sepeda saat hujan memakai jas hujan lebih aman. (arti 雨衣 = ________)",
-        options = listOf("jas hujan", "kemeja", "mantel panjang", "baju atasan"),
+        options = listOf("baju atasan", "mantel panjang", "kemeja", "jas hujan"),
         correctAnswer = "jas hujan",
         audioToSpeak = "骑车下雨穿雨衣更安全。"
     ),
@@ -128,7 +128,7 @@ val bab33Stage5Part1Exercises = listOf(
         targetTranslation = "Naik sepeda saat hujan memakai jas hujan lebih aman.",
         targetHanzi = "骑车 下雨穿 雨衣 更 安全",
         targetPinyin = "Qíchē xiàyǔchuān yǔyī gèng ānquán",
-        wordChips = listOf("骑车:Qíchē", "下雨穿:xiàyǔchuān", "雨衣:yǔyī", "更:gèng", "安全:ānquán"),
+        wordChips = listOf("骑车:Qíchē", "安全:ānquán", "下雨穿:xiàyǔchuān", "更:gèng", "雨衣:yǔyī"),
         correctAnswer = "骑车,下雨穿,雨衣,更,安全",
         illustrationRes = 0,
         audioToSpeak = "骑车下雨穿雨衣更安全。"
@@ -140,7 +140,7 @@ val bab33Stage5Part1Exercises = listOf(
         targetTranslation = "Keluar rumah ingat bawa payung.",
         targetHanzi = "出门 记得 带 把 伞",
         targetPinyin = "Chūmén jìde dài bǎ sǎn",
-        wordChips = listOf("出门:Chūmén", "记得:jìde", "带:dài", "把:bǎ", "伞:sǎn"),
+        wordChips = listOf("出门:Chūmén", "带:dài", "记得:jìde", "把:bǎ", "伞:sǎn"),
         correctAnswer = "出门,记得,带,把,伞",
         audioToSpeak = "出门记得带把伞。"
     )
@@ -255,7 +255,7 @@ val bab33Stage5Part2Exercises = listOf(
         targetPinyin = "Qiūtiān gōngyuánlǐ mǎndì huángsède yínxìngyè zhēnměi",
         targetTranslation = "Musim gugur di taman penuh daun ginkgo kuning, indah sekali.",
         sentenceWithBlank = "Musim gugur di taman penuh daun ginkgo kuning, indah sekali. (arti 伞 = ________)",
-        options = listOf("payung", "kemeja", "mantel panjang", "baju atasan"),
+        options = listOf("mantel panjang", "payung", "kemeja", "baju atasan"),
         correctAnswer = "payung",
         audioToSpeak = "秋天公园里满地黄色的银杏叶真美。"
     ),
@@ -266,7 +266,7 @@ val bab33Stage5Part2Exercises = listOf(
         targetTranslation = "Musim gugur di taman penuh daun ginkgo kuning, indah sekali.",
         targetHanzi = "秋天 公园里 满地 黄色的 银杏叶 真美",
         targetPinyin = "Qiūtiān gōngyuánlǐ mǎndì huángsède yínxìngyè zhēnměi",
-        wordChips = listOf("秋天:Qiūtiān", "公园里:gōngyuánlǐ", "满地:mǎndì", "黄色的:huángsède", "银杏叶:yínxìngyè", "真美:zhēnměi"),
+        wordChips = listOf("银杏叶:yínxìngyè", "满地:mǎndì", "秋天:Qiūtiān", "黄色的:huángsède", "真美:zhēnměi", "公园里:gōngyuánlǐ"),
         correctAnswer = "秋天,公园里,满地,黄色的,银杏叶,真美",
         illustrationRes = 0,
         audioToSpeak = "秋天公园里满地黄色的银杏叶真美。"
@@ -278,7 +278,7 @@ val bab33Stage5Part2Exercises = listOf(
         targetTranslation = "Payung lipat ini sangat ringan, pas ditaruh di dalam tas.",
         targetHanzi = "这把折叠 伞很 轻巧 放在 包里正 合适",
         targetPinyin = "Zhèbǎzhédié sǎnhěn qīngqiǎo fàngzài bāolǐzhèng héshì",
-        wordChips = listOf("这把折叠:Zhèbǎzhédié", "伞很:sǎnhěn", "轻巧:qīngqiǎo", "放在:fàngzài", "包里正:bāolǐzhèng", "合适:héshì"),
+        wordChips = listOf("这把折叠:Zhèbǎzhédié", "轻巧:qīngqiǎo", "包里正:bāolǐzhèng", "合适:héshì", "放在:fàngzài", "伞很:sǎnhěn"),
         correctAnswer = "这把折叠,伞很,轻巧,放在,包里正,合适",
         audioToSpeak = "这把折叠伞很轻巧放在包里正合适。"
     )

@@ -117,7 +117,7 @@ val bab49Stage4Part1Exercises = listOf(
         targetPinyin = "Jīntiān tiānqì bǐjiào shūfu",
         targetTranslation = "Cuaca hari ini lumayan nyaman.",
         sentenceWithBlank = "Cuaca hari ini lumayan nyaman. (arti 季 = ________)",
-        options = listOf("periode musim", "angin", "bertiup kencang", "sejuk"),
+        options = listOf("periode musim", "sejuk", "angin", "bertiup kencang"),
         correctAnswer = "periode musim",
         audioToSpeak = "今天天气比较舒服。"
     ),
@@ -128,7 +128,7 @@ val bab49Stage4Part1Exercises = listOf(
         targetTranslation = "Cuaca hari ini lumayan nyaman.",
         targetHanzi = "今天 天气 比较 舒服",
         targetPinyin = "Jīntiān tiānqì bǐjiào shūfu",
-        wordChips = listOf("今天:Jīntiān", "天气:tiānqì", "比较:bǐjiào", "舒服:shūfu"),
+        wordChips = listOf("比较:bǐjiào", "天气:tiānqì", "舒服:shūfu", "今天:Jīntiān"),
         correctAnswer = "今天,天气,比较,舒服",
         illustrationRes = 0,
         audioToSpeak = "今天天气比较舒服。"
@@ -140,7 +140,7 @@ val bab49Stage4Part1Exercises = listOf(
         targetTranslation = "Saat musim hujan selalu siapkan payung jika keluar.",
         targetHanzi = "雨 季 出门 常备 雨伞",
         targetPinyin = "Yǔ jì chūmén chángbèi yǔsǎn",
-        wordChips = listOf("雨:Yǔ", "季:jì", "出门:chūmén", "常备:chángbèi", "雨伞:yǔsǎn"),
+        wordChips = listOf("季:jì", "出门:chūmén", "常备:chángbèi", "雨:Yǔ", "雨伞:yǔsǎn"),
         correctAnswer = "雨,季,出门,常备,雨伞",
         audioToSpeak = "雨季出门常备雨伞。"
     )
@@ -255,7 +255,7 @@ val bab49Stage4Part2Exercises = listOf(
         targetPinyin = "Zuìjìnjǐtiān kōngqìzhìliàng bǐjiàochà jiànyìjiǎnshǎo hùwàijùliè yùndòng",
         targetTranslation = "Beberapa hari ini kualitas udara kurang baik, disarankan kurangi olahraga luar.",
         sentenceWithBlank = "Beberapa hari ini kualitas udara kurang baik, disarankan kurangi olahraga luar. (arti 比较 = ________)",
-        options = listOf("dibandingkan", "angin", "bertiup kencang", "sejuk"),
+        options = listOf("sejuk", "dibandingkan", "angin", "bertiup kencang"),
         correctAnswer = "dibandingkan",
         audioToSpeak = "最近几天空气质量比较差建议减少户外剧烈运动。"
     ),
@@ -266,7 +266,7 @@ val bab49Stage4Part2Exercises = listOf(
         targetTranslation = "Beberapa hari ini kualitas udara kurang baik, disarankan kurangi olahraga luar.",
         targetHanzi = "最近几天 空气质量 比较差 建议减少 户外剧烈 运动",
         targetPinyin = "Zuìjìnjǐtiān kōngqìzhìliàng bǐjiàochà jiànyìjiǎnshǎo hùwàijùliè yùndòng",
-        wordChips = listOf("最近几天:Zuìjìnjǐtiān", "空气质量:kōngqìzhìliàng", "比较差:bǐjiàochà", "建议减少:jiànyìjiǎnshǎo", "户外剧烈:hùwàijùliè", "运动:yùndòng"),
+        wordChips = listOf("运动:yùndòng", "建议减少:jiànyìjiǎnshǎo", "空气质量:kōngqìzhìliàng", "比较差:bǐjiàochà", "最近几天:Zuìjìnjǐtiān", "户外剧烈:hùwàijùliè"),
         correctAnswer = "最近几天,空气质量,比较差,建议减少,户外剧烈,运动",
         illustrationRes = 0,
         audioToSpeak = "最近几天空气质量比较差建议减少户外剧烈运动。"
@@ -278,7 +278,7 @@ val bab49Stage4Part2Exercises = listOf(
         targetTranslation = "Dibanding tahun lalu musim hujan tahun ini datang agak lambat satu dua minggu.",
         targetHanzi = "跟去年 相比今年 的雨 季来得 稍微晚了 一两周",
         targetPinyin = "Gēnqùnián xiāngbǐjīnnián deyǔ jìláide shāowēiwǎnle yìliǎngzhōu",
-        wordChips = listOf("跟去年:Gēnqùnián", "相比今年:xiāngbǐjīnnián", "的雨:deyǔ", "季来得:jìláide", "稍微晚了:shāowēiwǎnle", "一两周:yìliǎngzhōu"),
+        wordChips = listOf("一两周:yìliǎngzhōu", "的雨:deyǔ", "相比今年:xiāngbǐjīnnián", "稍微晚了:shāowēiwǎnle", "跟去年:Gēnqùnián", "季来得:jìláide"),
         correctAnswer = "跟去年,相比今年,的雨,季来得,稍微晚了,一两周",
         audioToSpeak = "跟去年相比今年的雨季来得稍微晚了一两周。"
     )

@@ -117,7 +117,7 @@ val bab40Stage5Part1Exercises = listOf(
         targetPinyin = "Búrènshi de zì chá zìdiǎn",
         targetTranslation = "Karakter yang belum dikenal cari di kamus.",
         sentenceWithBlank = "Karakter yang belum dikenal cari di kamus. (arti 字典 = ________)",
-        options = listOf("kamus karakter", "rombongan belajar", "tingkat kelas", "SMP"),
+        options = listOf("kamus karakter", "SMP", "rombongan belajar", "tingkat kelas"),
         correctAnswer = "kamus karakter",
         audioToSpeak = "不认识的字查字典。"
     ),
@@ -128,7 +128,7 @@ val bab40Stage5Part1Exercises = listOf(
         targetTranslation = "Karakter yang belum dikenal cari di kamus.",
         targetHanzi = "不认识 的 字 查 字典",
         targetPinyin = "Búrènshi de zì chá zìdiǎn",
-        wordChips = listOf("不认识:Búrènshi", "的:de", "字:zì", "查:chá", "字典:zìdiǎn"),
+        wordChips = listOf("的:de", "字典:zìdiǎn", "查:chá", "不认识:Búrènshi", "字:zì"),
         correctAnswer = "不认识,的,字,查,字典",
         illustrationRes = 0,
         audioToSpeak = "不认识的字查字典。"
@@ -140,7 +140,7 @@ val bab40Stage5Part1Exercises = listOf(
         targetTranslation = "Tugas PR malam ini sudah selesai ditulis.",
         targetHanzi = "今晚 的 作业 写完 了",
         targetPinyin = "Jīnwǎn de zuòyè xiěwán le",
-        wordChips = listOf("今晚:Jīnwǎn", "的:de", "作业:zuòyè", "写完:xiěwán", "了:le"),
+        wordChips = listOf("今晚:Jīnwǎn", "写完:xiěwán", "的:de", "了:le", "作业:zuòyè"),
         correctAnswer = "今晚,的,作业,写完,了",
         audioToSpeak = "今晚的作业写完了。"
     )
@@ -255,7 +255,7 @@ val bab40Stage5Part2Exercises = listOf(
         targetPinyin = "Lǎoshīzài hēibǎnshàng zǐxìxiěxià lezhè dàotíde jiětíbùzhòu",
         targetTranslation = "Guru menuliskan langkah penyelesaian soal ini dengan teliti di papan tulis.",
         sentenceWithBlank = "Guru menuliskan langkah penyelesaian soal ini dengan teliti di papan tulis. (arti 黑板 = ________)",
-        options = listOf("papan tulis", "rombongan belajar", "tingkat kelas", "SMP"),
+        options = listOf("rombongan belajar", "tingkat kelas", "SMP", "papan tulis"),
         correctAnswer = "papan tulis",
         audioToSpeak = "老师在黑板上仔细写下了这道题的解题步骤。"
     ),
@@ -266,7 +266,7 @@ val bab40Stage5Part2Exercises = listOf(
         targetTranslation = "Guru menuliskan langkah penyelesaian soal ini dengan teliti di papan tulis.",
         targetHanzi = "老师在 黑板上 仔细写下 了这 道题的 解题步骤",
         targetPinyin = "Lǎoshīzài hēibǎnshàng zǐxìxiěxià lezhè dàotíde jiětíbùzhòu",
-        wordChips = listOf("老师在:Lǎoshīzài", "黑板上:hēibǎnshàng", "仔细写下:zǐxìxiěxià", "了这:lezhè", "道题的:dàotíde", "解题步骤:jiětíbùzhòu"),
+        wordChips = listOf("解题步骤:jiětíbùzhòu", "老师在:Lǎoshīzài", "了这:lezhè", "道题的:dàotíde", "仔细写下:zǐxìxiěxià", "黑板上:hēibǎnshàng"),
         correctAnswer = "老师在,黑板上,仔细写下,了这,道题的,解题步骤",
         illustrationRes = 0,
         audioToSpeak = "老师在黑板上仔细写下了这道题的解题步骤。"
@@ -278,7 +278,7 @@ val bab40Stage5Part2Exercises = listOf(
         targetTranslation = "Pulang sekolah selesaikan dulu PR dengan tekun baru baca buku tambahan.",
         targetHanzi = "放学回家 后先认真 完成 作业 再看 课外书",
         targetPinyin = "Fàngxuéhuíjiā hòuxiānrènzhēn wánchéng zuòyè zàikàn kèwàishū",
-        wordChips = listOf("放学回家:Fàngxuéhuíjiā", "后先认真:hòuxiānrènzhēn", "完成:wánchéng", "作业:zuòyè", "再看:zàikàn", "课外书:kèwàishū"),
+        wordChips = listOf("完成:wánchéng", "后先认真:hòuxiānrènzhēn", "再看:zàikàn", "课外书:kèwàishū", "作业:zuòyè", "放学回家:Fàngxuéhuíjiā"),
         correctAnswer = "放学回家,后先认真,完成,作业,再看,课外书",
         audioToSpeak = "放学回家后先认真完成作业再看课外书。"
     )

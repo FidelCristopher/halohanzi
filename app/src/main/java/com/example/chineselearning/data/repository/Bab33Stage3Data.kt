@@ -117,7 +117,7 @@ val bab33Stage3Part1Exercises = listOf(
         targetPinyin = "Qǐngwèn kěyǐ shì yíxià ma",
         targetTranslation = "Permisi, boleh saya coba sebentar?",
         sentenceWithBlank = "Permisi, boleh saya coba sebentar? (arti 合适 = ________)",
-        options = listOf("cocok", "kemeja", "mantel panjang", "baju atasan"),
+        options = listOf("baju atasan", "kemeja", "cocok", "mantel panjang"),
         correctAnswer = "cocok",
         audioToSpeak = "请问可以试一下吗。"
     ),
@@ -128,7 +128,7 @@ val bab33Stage3Part1Exercises = listOf(
         targetTranslation = "Permisi, boleh saya coba sebentar?",
         targetHanzi = "请问 可以 试 一下 吗",
         targetPinyin = "Qǐngwèn kěyǐ shì yíxià ma",
-        wordChips = listOf("请问:Qǐngwèn", "可以:kěyǐ", "试:shì", "一下:yíxià", "吗:ma"),
+        wordChips = listOf("一下:yíxià", "试:shì", "吗:ma", "可以:kěyǐ", "请问:Qǐngwèn"),
         correctAnswer = "请问,可以,试,一下,吗",
         illustrationRes = 0,
         audioToSpeak = "请问可以试一下吗。"
@@ -140,7 +140,7 @@ val bab33Stage3Part1Exercises = listOf(
         targetTranslation = "Sepatu olahraga ini sangat ringan.",
         targetHanzi = "这双 运动 鞋 很 轻",
         targetPinyin = "Zhèshuāng yùndòng xié hěn qīng",
-        wordChips = listOf("这双:Zhèshuāng", "运动:yùndòng", "鞋:xié", "很:hěn", "轻:qīng"),
+        wordChips = listOf("很:hěn", "运动:yùndòng", "轻:qīng", "鞋:xié", "这双:Zhèshuāng"),
         correctAnswer = "这双,运动,鞋,很,轻",
         audioToSpeak = "这双运动鞋很轻。"
     )
@@ -255,7 +255,7 @@ val bab33Stage3Part2Exercises = listOf(
         targetPinyin = "Zhèjiànyīfu dàxiǎo gānggāng héshì wǒjiù mǎitāle",
         targetTranslation = "Ukuran baju ini pas sekali, saya langsung beli ini.",
         sentenceWithBlank = "Ukuran baju ini pas sekali, saya langsung beli ini. (arti 试 = ________)",
-        options = listOf("mencoba", "kemeja", "mantel panjang", "baju atasan"),
+        options = listOf("mencoba", "baju atasan", "mantel panjang", "kemeja"),
         correctAnswer = "mencoba",
         audioToSpeak = "这件衣服大小刚刚合适我就买它了。"
     ),
@@ -266,7 +266,7 @@ val bab33Stage3Part2Exercises = listOf(
         targetTranslation = "Ukuran baju ini pas sekali, saya langsung beli ini.",
         targetHanzi = "这件衣服 大小 刚刚 合适 我就 买它了",
         targetPinyin = "Zhèjiànyīfu dàxiǎo gānggāng héshì wǒjiù mǎitāle",
-        wordChips = listOf("这件衣服:Zhèjiànyīfu", "大小:dàxiǎo", "刚刚:gānggāng", "合适:héshì", "我就:wǒjiù", "买它了:mǎitāle"),
+        wordChips = listOf("大小:dàxiǎo", "买它了:mǎitāle", "我就:wǒjiù", "这件衣服:Zhèjiànyīfu", "刚刚:gānggāng", "合适:héshì"),
         correctAnswer = "这件衣服,大小,刚刚,合适,我就,买它了",
         illustrationRes = 0,
         audioToSpeak = "这件衣服大小刚刚合适我就买它了。"
@@ -278,7 +278,7 @@ val bab33Stage3Part2Exercises = listOf(
         targetTranslation = "Beli sepatu wajib dicoba pakai dan jalan beberapa langkah dulu.",
         targetHanzi = "买鞋 一定要 亲自 试穿 走两 步才行",
         targetPinyin = "Mǎixié yídìngyào qīnzì shìchuān zǒuliǎng bùcáixíng",
-        wordChips = listOf("买鞋:Mǎixié", "一定要:yídìngyào", "亲自:qīnzì", "试穿:shìchuān", "走两:zǒuliǎng", "步才行:bùcáixíng"),
+        wordChips = listOf("步才行:bùcáixíng", "一定要:yídìngyào", "亲自:qīnzì", "试穿:shìchuān", "走两:zǒuliǎng", "买鞋:Mǎixié"),
         correctAnswer = "买鞋,一定要,亲自,试穿,走两,步才行",
         audioToSpeak = "买鞋一定要亲自试穿走两步才行。"
     )

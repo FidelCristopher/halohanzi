@@ -117,7 +117,7 @@ val bab9Stage5Part1Exercises = listOf(
         targetPinyin = "Qǐng zuò zài zhèr",
         targetTranslation = "Silakan duduk di sini.",
         sentenceWithBlank = "Silakan duduk di sini. (arti 这儿 = ________)",
-        options = listOf("di sini (lisan)", "atas", "bawah", "dalam"),
+        options = listOf("atas", "dalam", "bawah", "di sini (lisan)"),
         correctAnswer = "di sini (lisan)",
         audioToSpeak = "请坐在这儿。"
     ),
@@ -128,7 +128,7 @@ val bab9Stage5Part1Exercises = listOf(
         targetTranslation = "Silakan duduk di sini.",
         targetHanzi = "请 坐 在 这儿",
         targetPinyin = "Qǐng zuò zài zhèr",
-        wordChips = listOf("请:Qǐng", "坐:zuò", "在:zài", "这儿:zhèr"),
+        wordChips = listOf("在:zài", "坐:zuò", "这儿:zhèr", "请:Qǐng"),
         correctAnswer = "请,坐,在,这儿",
         illustrationRes = 0,
         audioToSpeak = "请坐在这儿。"
@@ -140,7 +140,7 @@ val bab9Stage5Part1Exercises = listOf(
         targetTranslation = "Lingkungan di sini benar-benar tenang.",
         targetHanzi = "这里 环境 真 安静",
         targetPinyin = "Zhèlǐ huánjìng zhēn ānjìng",
-        wordChips = listOf("这里:Zhèlǐ", "环境:huánjìng", "真:zhēn", "安静:ānjìng"),
+        wordChips = listOf("这里:Zhèlǐ", "安静:ānjìng", "环境:huánjìng", "真:zhēn"),
         correctAnswer = "这里,环境,真,安静",
         audioToSpeak = "这里环境真安静。"
     )
@@ -255,7 +255,7 @@ val bab9Stage5Part2Exercises = listOf(
         targetPinyin = "Nǐxiān zài zhèr shāowēi děng wǒ",
         targetTranslation = "Kamu tunggu saya sebentar di sini dulu.",
         sentenceWithBlank = "Kamu tunggu saya sebentar di sini dulu. (arti 这儿 = ________)",
-        options = listOf("di sini (lisan)", "atas", "bawah", "dalam"),
+        options = listOf("dalam", "atas", "di sini (lisan)", "bawah"),
         correctAnswer = "di sini (lisan)",
         audioToSpeak = "你先在这儿稍微等我。"
     ),
@@ -266,7 +266,7 @@ val bab9Stage5Part2Exercises = listOf(
         targetTranslation = "Kamu tunggu saya sebentar di sini dulu.",
         targetHanzi = "你先 在 这儿 稍微 等 我",
         targetPinyin = "Nǐxiān zài zhèr shāowēi děng wǒ",
-        wordChips = listOf("你先:Nǐxiān", "在:zài", "这儿:zhèr", "稍微:shāowēi", "等:děng", "我:wǒ"),
+        wordChips = listOf("等:děng", "在:zài", "稍微:shāowēi", "这儿:zhèr", "我:wǒ", "你先:Nǐxiān"),
         correctAnswer = "你先,在,这儿,稍微,等,我",
         illustrationRes = 0,
         audioToSpeak = "你先在这儿稍微等我。"
@@ -278,7 +278,7 @@ val bab9Stage5Part2Exercises = listOf(
         targetTranslation = "Di sini sangat dekat dengan stasiun MRT, praktis sekali.",
         targetHanzi = "这里 离 地铁站 非常 近很 方便",
         targetPinyin = "Zhèlǐ lí dìtiězhàn fēicháng jìnhěn fāngbiàn",
-        wordChips = listOf("这里:Zhèlǐ", "离:lí", "地铁站:dìtiězhàn", "非常:fēicháng", "近很:jìnhěn", "方便:fāngbiàn"),
+        wordChips = listOf("近很:jìnhěn", "离:lí", "方便:fāngbiàn", "非常:fēicháng", "地铁站:dìtiězhàn", "这里:Zhèlǐ"),
         correctAnswer = "这里,离,地铁站,非常,近很,方便",
         audioToSpeak = "这里离地铁站非常近很方便。"
     )

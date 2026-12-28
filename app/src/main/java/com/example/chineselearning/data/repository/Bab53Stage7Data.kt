@@ -117,7 +117,7 @@ val bab53Stage7Part1Exercises = listOf(
         targetPinyin = "Zhèdào tí qíshí bìngbù nán",
         targetTranslation = "Soal ini sebenarnya tidak sulit sama sekali.",
         sentenceWithBlank = "Soal ini sebenarnya tidak sulit sama sekali. (arti 其实 = ________)",
-        options = listOf("sebenarnya", "makin bertambah", "bahkan", "tidak hanya"),
+        options = listOf("bahkan", "sebenarnya", "makin bertambah", "tidak hanya"),
         correctAnswer = "sebenarnya",
         audioToSpeak = "这道题其实并不难。"
     ),
@@ -128,7 +128,7 @@ val bab53Stage7Part1Exercises = listOf(
         targetTranslation = "Soal ini sebenarnya tidak sulit sama sekali.",
         targetHanzi = "这道 题 其实 并不 难",
         targetPinyin = "Zhèdào tí qíshí bìngbù nán",
-        wordChips = listOf("这道:Zhèdào", "题:tí", "其实:qíshí", "并不:bìngbù", "难:nán"),
+        wordChips = listOf("其实:qíshí", "题:tí", "这道:Zhèdào", "难:nán", "并不:bìngbù"),
         correctAnswer = "这道,题,其实,并不,难",
         illustrationRes = 0,
         audioToSpeak = "这道题其实并不难。"
@@ -140,7 +140,7 @@ val bab53Stage7Part1Exercises = listOf(
         targetTranslation = "Apakah kamu masih punya pertanyaan lain?",
         targetHanzi = "你 还有 其他 问题 吗",
         targetPinyin = "Nǐ háiyǒu qítā wèntí ma",
-        wordChips = listOf("你:Nǐ", "还有:háiyǒu", "其他:qítā", "问题:wèntí", "吗:ma"),
+        wordChips = listOf("还有:háiyǒu", "问题:wèntí", "吗:ma", "其他:qítā", "你:Nǐ"),
         correctAnswer = "你,还有,其他,问题,吗",
         audioToSpeak = "你还有其他问题吗。"
     )
@@ -255,7 +255,7 @@ val bab53Stage7Part2Exercises = listOf(
         targetPinyin = "Tābiǎomiànshàngkàn qǐláihěn yánsùqíshí sīxiàlǐ tèbiéyōumò yǒushàn",
         targetTranslation = "Dari luar ia tampak sangat serius, sebenarnya di keseharian sangat humoris dan ramah.",
         sentenceWithBlank = "Dari luar ia tampak sangat serius, sebenarnya di keseharian sangat humoris dan ramah. (arti 其实 = ________)",
-        options = listOf("sebenarnya", "makin bertambah", "bahkan", "tidak hanya"),
+        options = listOf("makin bertambah", "bahkan", "tidak hanya", "sebenarnya"),
         correctAnswer = "sebenarnya",
         audioToSpeak = "他表面上看起来很严肃其实私下里特别幽默友善。"
     ),
@@ -266,7 +266,7 @@ val bab53Stage7Part2Exercises = listOf(
         targetTranslation = "Dari luar ia tampak sangat serius, sebenarnya di keseharian sangat humoris dan ramah.",
         targetHanzi = "他表面上看 起来很 严肃其实 私下里 特别幽默 友善",
         targetPinyin = "Tābiǎomiànshàngkàn qǐláihěn yánsùqíshí sīxiàlǐ tèbiéyōumò yǒushàn",
-        wordChips = listOf("他表面上看:Tābiǎomiànshàngkàn", "起来很:qǐláihěn", "严肃其实:yánsùqíshí", "私下里:sīxiàlǐ", "特别幽默:tèbiéyōumò", "友善:yǒushàn"),
+        wordChips = listOf("严肃其实:yánsùqíshí", "他表面上看:Tābiǎomiànshàngkàn", "私下里:sīxiàlǐ", "友善:yǒushàn", "特别幽默:tèbiéyōumò", "起来很:qǐláihěn"),
         correctAnswer = "他表面上看,起来很,严肃其实,私下里,特别幽默,友善",
         illustrationRes = 0,
         audioToSpeak = "他表面上看起来很严肃其实私下里特别幽默友善。"
@@ -278,7 +278,7 @@ val bab53Stage7Part2Exercises = listOf(
         targetTranslation = "Jika warna baju ini kurang cocok, di toko masih ada beberapa model lain untuk dicoba.",
         targetHanzi = "如果这件 颜色不 合心意 店里还有 其他几款 可以试穿",
         targetPinyin = "Rúguǒzhèjiàn yánsèbù héxīnyì diànlǐháiyǒu qítājǐkuǎn kěyǐshìchuān",
-        wordChips = listOf("如果这件:Rúguǒzhèjiàn", "颜色不:yánsèbù", "合心意:héxīnyì", "店里还有:diànlǐháiyǒu", "其他几款:qítājǐkuǎn", "可以试穿:kěyǐshìchuān"),
+        wordChips = listOf("如果这件:Rúguǒzhèjiàn", "颜色不:yánsèbù", "店里还有:diànlǐháiyǒu", "可以试穿:kěyǐshìchuān", "其他几款:qítājǐkuǎn", "合心意:héxīnyì"),
         correctAnswer = "如果这件,颜色不,合心意,店里还有,其他几款,可以试穿",
         audioToSpeak = "如果这件颜色不合心意店里还有其他几款可以试穿。"
     )

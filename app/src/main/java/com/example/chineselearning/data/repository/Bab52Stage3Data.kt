@@ -117,7 +117,7 @@ val bab52Stage3Part1Exercises = listOf(
         targetPinyin = "Zàishūdiàn qiǎohé yùjiàn lǎo tóngxué",
         targetTranslation = "Di toko buku kebetulan bertemu teman lama.",
         sentenceWithBlank = "Di toko buku kebetulan bertemu teman lama. (arti 遇见 = ________)",
-        options = listOf("bertemu kebetulan", "partikel disposisi bǎ", "oleh (penanda pasif)", "berubah menjadi"),
+        options = listOf("partikel disposisi bǎ", "berubah menjadi", "bertemu kebetulan", "oleh (penanda pasif)"),
         correctAnswer = "bertemu kebetulan",
         audioToSpeak = "在书店巧合遇见老同学。"
     ),
@@ -128,7 +128,7 @@ val bab52Stage3Part1Exercises = listOf(
         targetTranslation = "Di toko buku kebetulan bertemu teman lama.",
         targetHanzi = "在书店 巧合 遇见 老 同学",
         targetPinyin = "Zàishūdiàn qiǎohé yùjiàn lǎo tóngxué",
-        wordChips = listOf("在书店:Zàishūdiàn", "巧合:qiǎohé", "遇见:yùjiàn", "老:lǎo", "同学:tóngxué"),
+        wordChips = listOf("遇见:yùjiàn", "同学:tóngxué", "老:lǎo", "巧合:qiǎohé", "在书店:Zàishūdiàn"),
         correctAnswer = "在书店,巧合,遇见,老,同学",
         illustrationRes = 0,
         audioToSpeak = "在书店巧合遇见老同学。"
@@ -140,7 +140,7 @@ val bab52Stage3Part1Exercises = listOf(
         targetTranslation = "Akhir pekan kamu sedang mengerjakan apa di rumah?",
         targetHanzi = "周末 你在 家干 什么 呢",
         targetPinyin = "Zhōumò nǐzài jiāgàn shénme ne",
-        wordChips = listOf("周末:Zhōumò", "你在:nǐzài", "家干:jiāgàn", "什么:shénme", "呢:ne"),
+        wordChips = listOf("什么:shénme", "周末:Zhōumò", "家干:jiāgàn", "呢:ne", "你在:nǐzài"),
         correctAnswer = "周末,你在,家干,什么,呢",
         audioToSpeak = "周末你在家干什么呢。"
     )
@@ -255,7 +255,7 @@ val bab52Stage3Part2Exercises = listOf(
         targetPinyin = "Jīntiānzǎoshangmǎi zǎocānshí jìngránzàijiējiǎo yùjiànle xiǎoxué bānzhǔrèn",
         targetTranslation = "Pagi ini saat beli sarapan ternyata bertemu wali kelas SD di sudut jalan.",
         sentenceWithBlank = "Pagi ini saat beli sarapan ternyata bertemu wali kelas SD di sudut jalan. (arti 起 = ________)",
-        options = listOf("bangkit", "partikel disposisi bǎ", "oleh (penanda pasif)", "berubah menjadi"),
+        options = listOf("oleh (penanda pasif)", "berubah menjadi", "bangkit", "partikel disposisi bǎ"),
         correctAnswer = "bangkit",
         audioToSpeak = "今天早上买早餐时竟然在街角遇见了小学班主任。"
     ),
@@ -266,7 +266,7 @@ val bab52Stage3Part2Exercises = listOf(
         targetTranslation = "Pagi ini saat beli sarapan ternyata bertemu wali kelas SD di sudut jalan.",
         targetHanzi = "今天早上买 早餐时 竟然在街角 遇见了 小学 班主任",
         targetPinyin = "Jīntiānzǎoshangmǎi zǎocānshí jìngránzàijiējiǎo yùjiànle xiǎoxué bānzhǔrèn",
-        wordChips = listOf("今天早上买:Jīntiānzǎoshangmǎi", "早餐时:zǎocānshí", "竟然在街角:jìngránzàijiējiǎo", "遇见了:yùjiànle", "小学:xiǎoxué", "班主任:bānzhǔrèn"),
+        wordChips = listOf("早餐时:zǎocānshí", "竟然在街角:jìngránzàijiējiǎo", "遇见了:yùjiànle", "今天早上买:Jīntiānzǎoshangmǎi", "小学:xiǎoxué", "班主任:bānzhǔrèn"),
         correctAnswer = "今天早上买,早餐时,竟然在街角,遇见了,小学,班主任",
         illustrationRes = 0,
         audioToSpeak = "今天早上买早餐时竟然在街角遇见了小学班主任。"
@@ -278,7 +278,7 @@ val bab52Stage3Part2Exercises = listOf(
         targetTranslation = "Mulai besok saya berencana bangun setengah jam lebih awal untuk lari pagi.",
         targetHanzi = "从明天 起我打算 每天 提前半 小时起床 晨跑",
         targetPinyin = "Cóngmíngtiān qǐwǒdǎsuàn měitiān tíqiánbàn xiǎoshíqǐchuáng chénpǎo",
-        wordChips = listOf("从明天:Cóngmíngtiān", "起我打算:qǐwǒdǎsuàn", "每天:měitiān", "提前半:tíqiánbàn", "小时起床:xiǎoshíqǐchuáng", "晨跑:chénpǎo"),
+        wordChips = listOf("起我打算:qǐwǒdǎsuàn", "晨跑:chénpǎo", "提前半:tíqiánbàn", "从明天:Cóngmíngtiān", "每天:měitiān", "小时起床:xiǎoshíqǐchuáng"),
         correctAnswer = "从明天,起我打算,每天,提前半,小时起床,晨跑",
         audioToSpeak = "从明天起我打算每天提前半小时起床晨跑。"
     )

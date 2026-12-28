@@ -117,7 +117,7 @@ val bab36Stage3Part1Exercises = listOf(
         targetPinyin = "Túshūguǎn lǐ fēicháng ānjìng",
         targetTranslation = "Di dalam perpustakaan sangat tenang.",
         sentenceWithBlank = "Di dalam perpustakaan sangat tenang. (arti 安静 = ________)",
-        options = listOf("tenang", "di sekitar", "kompleks perumahan", "tangga"),
+        options = listOf("kompleks perumahan", "tangga", "tenang", "di sekitar"),
         correctAnswer = "tenang",
         audioToSpeak = "图书馆里非常安静。"
     ),
@@ -128,7 +128,7 @@ val bab36Stage3Part1Exercises = listOf(
         targetTranslation = "Di dalam perpustakaan sangat tenang.",
         targetHanzi = "图书馆 里 非常 安静",
         targetPinyin = "Túshūguǎn lǐ fēicháng ānjìng",
-        wordChips = listOf("图书馆:Túshūguǎn", "里:lǐ", "非常:fēicháng", "安静:ānjìng"),
+        wordChips = listOf("里:lǐ", "安静:ānjìng", "非常:fēicháng", "图书馆:Túshūguǎn"),
         correctAnswer = "图书馆,里,非常,安静",
         illustrationRes = 0,
         audioToSpeak = "图书馆里非常安静。"
@@ -140,7 +140,7 @@ val bab36Stage3Part1Exercises = listOf(
         targetTranslation = "Lingkungan tempat ini sungguh asri.",
         targetHanzi = "这个 地方 环境 真 好",
         targetPinyin = "Zhège dìfang huánjìng zhēn hǎo",
-        wordChips = listOf("这个:Zhège", "地方:dìfang", "环境:huánjìng", "真:zhēn", "好:hǎo"),
+        wordChips = listOf("环境:huánjìng", "地方:dìfang", "好:hǎo", "这个:Zhège", "真:zhēn"),
         correctAnswer = "这个,地方,环境,真,好",
         audioToSpeak = "这个地方环境真好。"
     )
@@ -255,7 +255,7 @@ val bab36Stage3Part2Exercises = listOf(
         targetPinyin = "Wǒhěn xǐhuanzài ānjìngde huánjìnglǐ kànshū xiězì",
         targetTranslation = "Saya sangat suka membaca dan menulis di lingkungan yang tenang.",
         sentenceWithBlank = "Saya sangat suka membaca dan menulis di lingkungan yang tenang. (arti 环境 = ________)",
-        options = listOf("lingkungan", "di sekitar", "kompleks perumahan", "tangga"),
+        options = listOf("di sekitar", "tangga", "lingkungan", "kompleks perumahan"),
         correctAnswer = "lingkungan",
         audioToSpeak = "我很喜欢在安静的环境里看书写字。"
     ),
@@ -266,7 +266,7 @@ val bab36Stage3Part2Exercises = listOf(
         targetTranslation = "Saya sangat suka membaca dan menulis di lingkungan yang tenang.",
         targetHanzi = "我很 喜欢在 安静的 环境里 看书 写字",
         targetPinyin = "Wǒhěn xǐhuanzài ānjìngde huánjìnglǐ kànshū xiězì",
-        wordChips = listOf("我很:Wǒhěn", "喜欢在:xǐhuanzài", "安静的:ānjìngde", "环境里:huánjìnglǐ", "看书:kànshū", "写字:xiězì"),
+        wordChips = listOf("环境里:huánjìnglǐ", "看书:kànshū", "我很:Wǒhěn", "喜欢在:xǐhuanzài", "安静的:ānjìngde", "写字:xiězì"),
         correctAnswer = "我很,喜欢在,安静的,环境里,看书,写字",
         illustrationRes = 0,
         audioToSpeak = "我很喜欢在安静的环境里看书写字。"
@@ -278,7 +278,7 @@ val bab36Stage3Part2Exercises = listOf(
         targetTranslation = "Tempat ini pemandangannya indah, sangat cocok bersantai akhir pekan.",
         targetHanzi = "这个地方 风景优美 特别 适合 周末 放松",
         targetPinyin = "Zhègèdìfang fēngjǐngyōuměi tèbié shìhé zhōumò fàngsōng",
-        wordChips = listOf("这个地方:Zhègèdìfang", "风景优美:fēngjǐngyōuměi", "特别:tèbié", "适合:shìhé", "周末:zhōumò", "放松:fàngsōng"),
+        wordChips = listOf("这个地方:Zhègèdìfang", "适合:shìhé", "特别:tèbié", "风景优美:fēngjǐngyōuměi", "周末:zhōumò", "放松:fàngsōng"),
         correctAnswer = "这个地方,风景优美,特别,适合,周末,放松",
         audioToSpeak = "这个地方风景优美特别适合周末放松。"
     )

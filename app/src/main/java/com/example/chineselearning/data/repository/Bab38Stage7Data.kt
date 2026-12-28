@@ -117,7 +117,7 @@ val bab38Stage7Part1Exercises = listOf(
         targetPinyin = "Qǐngwèn dìtiě zhànzài nǎge fāngxiàng",
         targetTranslation = "Permisi, stasiun MRT di arah mana?",
         sentenceWithBlank = "Permisi, stasiun MRT di arah mana? (arti 方向 = ________)",
-        options = listOf("arah", "mobil", "sepeda", "kereta cepat"),
+        options = listOf("arah", "kereta cepat", "sepeda", "mobil"),
         correctAnswer = "arah",
         audioToSpeak = "请问地铁站在哪个方向。"
     ),
@@ -128,7 +128,7 @@ val bab38Stage7Part1Exercises = listOf(
         targetTranslation = "Permisi, stasiun MRT di arah mana?",
         targetHanzi = "请问 地铁 站在 哪个 方向",
         targetPinyin = "Qǐngwèn dìtiě zhànzài nǎge fāngxiàng",
-        wordChips = listOf("请问:Qǐngwèn", "地铁:dìtiě", "站在:zhànzài", "哪个:nǎge", "方向:fāngxiàng"),
+        wordChips = listOf("地铁:dìtiě", "方向:fāngxiàng", "哪个:nǎge", "请问:Qǐngwèn", "站在:zhànzài"),
         correctAnswer = "请问,地铁,站在,哪个,方向",
         illustrationRes = 0,
         audioToSpeak = "请问地铁站在哪个方向。"
@@ -140,7 +140,7 @@ val bab38Stage7Part1Exercises = listOf(
         targetTranslation = "Mobil melaju perlahan ke arah depan.",
         targetHanzi = "汽车 向 前 慢慢 开去",
         targetPinyin = "Qìchē xiàng qián mànmàn kāiqù",
-        wordChips = listOf("汽车:Qìchē", "向:xiàng", "前:qián", "慢慢:mànmàn", "开去:kāiqù"),
+        wordChips = listOf("慢慢:mànmàn", "向:xiàng", "开去:kāiqù", "汽车:Qìchē", "前:qián"),
         correctAnswer = "汽车,向,前,慢慢,开去",
         audioToSpeak = "汽车向前慢慢开去。"
     )
@@ -255,7 +255,7 @@ val bab38Stage7Part2Exercises = listOf(
         targetPinyin = "Yǒushǒujī dǎohángbāngmáng chūménzàiyě búpà míshī fāngxiàngle",
         targetTranslation = "Dengan bantuan navigasi ponsel, bepergian tidak takut lagi kehilangan arah.",
         sentenceWithBlank = "Dengan bantuan navigasi ponsel, bepergian tidak takut lagi kehilangan arah. (arti 方向 = ________)",
-        options = listOf("arah", "mobil", "sepeda", "kereta cepat"),
+        options = listOf("arah", "sepeda", "kereta cepat", "mobil"),
         correctAnswer = "arah",
         audioToSpeak = "有手机导航帮忙出门再也不怕迷失方向了。"
     ),
@@ -266,7 +266,7 @@ val bab38Stage7Part2Exercises = listOf(
         targetTranslation = "Dengan bantuan navigasi ponsel, bepergian tidak takut lagi kehilangan arah.",
         targetHanzi = "有手机 导航帮忙 出门再也 不怕 迷失 方向了",
         targetPinyin = "Yǒushǒujī dǎohángbāngmáng chūménzàiyě búpà míshī fāngxiàngle",
-        wordChips = listOf("有手机:Yǒushǒujī", "导航帮忙:dǎohángbāngmáng", "出门再也:chūménzàiyě", "不怕:búpà", "迷失:míshī", "方向了:fāngxiàngle"),
+        wordChips = listOf("方向了:fāngxiàngle", "出门再也:chūménzàiyě", "导航帮忙:dǎohángbāngmáng", "迷失:míshī", "有手机:Yǒushǒujī", "不怕:búpà"),
         correctAnswer = "有手机,导航帮忙,出门再也,不怕,迷失,方向了",
         illustrationRes = 0,
         audioToSpeak = "有手机导航帮忙出门再也不怕迷失方向了。"
@@ -278,7 +278,7 @@ val bab38Stage7Part2Exercises = listOf(
         targetTranslation = "Ia tersenyum sambil melambaikan tangan ke arah teman di peron.",
         targetHanzi = "他微笑着 向站台 上送行 的朋友 挥手 告别",
         targetPinyin = "Tāwēixiàozhe xiàngzhàntái shàngsòngxíng depéngyou huīshǒu gàobié",
-        wordChips = listOf("他微笑着:Tāwēixiàozhe", "向站台:xiàngzhàntái", "上送行:shàngsòngxíng", "的朋友:depéngyou", "挥手:huīshǒu", "告别:gàobié"),
+        wordChips = listOf("上送行:shàngsòngxíng", "向站台:xiàngzhàntái", "他微笑着:Tāwēixiàozhe", "挥手:huīshǒu", "告别:gàobié", "的朋友:depéngyou"),
         correctAnswer = "他微笑着,向站台,上送行,的朋友,挥手,告别",
         audioToSpeak = "他微笑着向站台上送行的朋友挥手告别。"
     )

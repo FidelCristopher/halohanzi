@@ -117,7 +117,7 @@ val bab6Stage5Part1Exercises = listOf(
         targetPinyin = "Nǐ jiā yǒu jǐ kǒurén",
         targetTranslation = "Keluargamu ada berapa orang?",
         sentenceWithBlank = "Keluargamu ada berapa orang? (arti 孩子 = ________)",
-        options = listOf("anak", "ayah", "ibu", "kakak laki-laki"),
+        options = listOf("ibu", "anak", "kakak laki-laki", "ayah"),
         correctAnswer = "anak",
         audioToSpeak = "你家有几口人。"
     ),
@@ -128,7 +128,7 @@ val bab6Stage5Part1Exercises = listOf(
         targetTranslation = "Keluargamu ada berapa orang?",
         targetHanzi = "你 家 有 几 口人",
         targetPinyin = "Nǐ jiā yǒu jǐ kǒurén",
-        wordChips = listOf("你:Nǐ", "家:jiā", "有:yǒu", "几:jǐ", "口人:kǒurén"),
+        wordChips = listOf("几:jǐ", "你:Nǐ", "口人:kǒurén", "有:yǒu", "家:jiā"),
         correctAnswer = "你,家,有,几,口人",
         illustrationRes = 0,
         audioToSpeak = "你家有几口人。"
@@ -140,7 +140,7 @@ val bab6Stage5Part1Exercises = listOf(
         targetTranslation = "Adik kecil, kamu hebat sekali.",
         targetHanzi = "小朋友 你 真 棒",
         targetPinyin = "Xiǎopéngyǒu nǐ zhēn bàng",
-        wordChips = listOf("小朋友:Xiǎopéngyǒu", "你:nǐ", "真:zhēn", "棒:bàng"),
+        wordChips = listOf("真:zhēn", "棒:bàng", "小朋友:Xiǎopéngyǒu", "你:nǐ"),
         correctAnswer = "小朋友,你,真,棒",
         audioToSpeak = "小朋友你真棒。"
     )
@@ -255,7 +255,7 @@ val bab6Stage5Part2Exercises = listOf(
         targetPinyin = "Wǒjiā yígòng yǒu sì kǒu rén",
         targetTranslation = "Keluarga saya total terdiri dari empat orang.",
         sentenceWithBlank = "Keluarga saya total terdiri dari empat orang. (arti 小朋友 = ________)",
-        options = listOf("anak kecil", "ayah", "ibu", "kakak laki-laki"),
+        options = listOf("ibu", "kakak laki-laki", "anak kecil", "ayah"),
         correctAnswer = "anak kecil",
         audioToSpeak = "我家一共有四口人。"
     ),
@@ -266,7 +266,7 @@ val bab6Stage5Part2Exercises = listOf(
         targetTranslation = "Keluarga saya total terdiri dari empat orang.",
         targetHanzi = "我家 一共 有 四 口 人",
         targetPinyin = "Wǒjiā yígòng yǒu sì kǒu rén",
-        wordChips = listOf("我家:Wǒjiā", "一共:yígòng", "有:yǒu", "四:sì", "口:kǒu", "人:rén"),
+        wordChips = listOf("我家:Wǒjiā", "口:kǒu", "四:sì", "一共:yígòng", "人:rén", "有:yǒu"),
         correctAnswer = "我家,一共,有,四,口,人",
         illustrationRes = 0,
         audioToSpeak = "我家一共有四口人。"
@@ -278,7 +278,7 @@ val bab6Stage5Part2Exercises = listOf(
         targetTranslation = "Di taman ada banyak anak-anak yang sedang bermain.",
         targetHanzi = "公园 里有 很多 孩子 在 玩",
         targetPinyin = "Gōngyuán lǐyǒu hěnduō háizi zài wán",
-        wordChips = listOf("公园:Gōngyuán", "里有:lǐyǒu", "很多:hěnduō", "孩子:háizi", "在:zài", "玩:wán"),
+        wordChips = listOf("孩子:háizi", "公园:Gōngyuán", "玩:wán", "里有:lǐyǒu", "在:zài", "很多:hěnduō"),
         correctAnswer = "公园,里有,很多,孩子,在,玩",
         audioToSpeak = "公园里有很多孩子在玩。"
     )

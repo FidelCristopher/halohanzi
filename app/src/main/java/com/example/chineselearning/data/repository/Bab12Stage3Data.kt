@@ -117,7 +117,7 @@ val bab12Stage3Part1Exercises = listOf(
         targetPinyin = "Zuìjìn gōngzuò hěn máng",
         targetTranslation = "Belakangan ini pekerjaan sangat sibuk.",
         sentenceWithBlank = "Belakangan ini pekerjaan sangat sibuk. (arti 忙 = ________)",
-        options = listOf("sibuk", "bekerja", "perusahaan", "berangkat kerja"),
+        options = listOf("sibuk", "perusahaan", "bekerja", "berangkat kerja"),
         correctAnswer = "sibuk",
         audioToSpeak = "最近工作很忙。"
     ),
@@ -128,7 +128,7 @@ val bab12Stage3Part1Exercises = listOf(
         targetTranslation = "Belakangan ini pekerjaan sangat sibuk.",
         targetHanzi = "最近 工作 很 忙",
         targetPinyin = "Zuìjìn gōngzuò hěn máng",
-        wordChips = listOf("最近:Zuìjìn", "工作:gōngzuò", "很:hěn", "忙:máng"),
+        wordChips = listOf("工作:gōngzuò", "很:hěn", "忙:máng", "最近:Zuìjìn"),
         correctAnswer = "最近,工作,很,忙",
         illustrationRes = 0,
         audioToSpeak = "最近工作很忙。"
@@ -140,7 +140,7 @@ val bab12Stage3Part1Exercises = listOf(
         targetTranslation = "Permisi, ada urusan apa?",
         targetHanzi = "请问 你 有 什么 事",
         targetPinyin = "Qǐngwèn nǐ yǒu shénme shì",
-        wordChips = listOf("请问:Qǐngwèn", "你:nǐ", "有:yǒu", "什么:shénme", "事:shì"),
+        wordChips = listOf("有:yǒu", "请问:Qǐngwèn", "你:nǐ", "什么:shénme", "事:shì"),
         correctAnswer = "请问,你,有,什么,事",
         audioToSpeak = "请问你有什么事。"
     )
@@ -255,7 +255,7 @@ val bab12Stage3Part2Exercises = listOf(
         targetPinyin = "Gōngzuò zàimáng yěyào jìde ànshí chīfàn",
         targetTranslation = "Sesibuk apa pun bekerja, tetap ingat makan tepat waktu.",
         sentenceWithBlank = "Sesibuk apa pun bekerja, tetap ingat makan tepat waktu. (arti 忙 = ________)",
-        options = listOf("sibuk", "bekerja", "perusahaan", "berangkat kerja"),
+        options = listOf("berangkat kerja", "sibuk", "perusahaan", "bekerja"),
         correctAnswer = "sibuk",
         audioToSpeak = "工作再忙也要记得按时吃饭。"
     ),
@@ -266,7 +266,7 @@ val bab12Stage3Part2Exercises = listOf(
         targetTranslation = "Sesibuk apa pun bekerja, tetap ingat makan tepat waktu.",
         targetHanzi = "工作 再忙 也要 记得 按时 吃饭",
         targetPinyin = "Gōngzuò zàimáng yěyào jìde ànshí chīfàn",
-        wordChips = listOf("工作:Gōngzuò", "再忙:zàimáng", "也要:yěyào", "记得:jìde", "按时:ànshí", "吃饭:chīfàn"),
+        wordChips = listOf("记得:jìde", "按时:ànshí", "也要:yěyào", "吃饭:chīfàn", "再忙:zàimáng", "工作:Gōngzuò"),
         correctAnswer = "工作,再忙,也要,记得,按时,吃饭",
         illustrationRes = 0,
         audioToSpeak = "工作再忙也要记得按时吃饭。"
@@ -278,7 +278,7 @@ val bab12Stage3Part2Exercises = listOf(
         targetTranslation = "Besok sore saya ada sedikit urusan yang harus diselesaikan.",
         targetHanzi = "我 明天 下午 有点 事要 办",
         targetPinyin = "Wǒ míngtiān xiàwǔ yǒudiǎn shìyào bàn",
-        wordChips = listOf("我:Wǒ", "明天:míngtiān", "下午:xiàwǔ", "有点:yǒudiǎn", "事要:shìyào", "办:bàn"),
+        wordChips = listOf("下午:xiàwǔ", "有点:yǒudiǎn", "我:Wǒ", "事要:shìyào", "明天:míngtiān", "办:bàn"),
         correctAnswer = "我,明天,下午,有点,事要,办",
         audioToSpeak = "我明天下午有点事要办。"
     )

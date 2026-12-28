@@ -134,7 +134,7 @@ val bab114Stage2Part1Exercises = listOf(
         targetTranslation = "Kita harus menghargai waktu.",
         targetHanzi = "我们 要 珍惜 时间。",
         targetPinyin = "Wǒmen yào zhēnxī shíjiān.",
-        wordChips = listOf("我们:Wǒmen", "要:yào", "珍惜:zhēnxī", "时间。:shíjiān."),
+        wordChips = listOf("时间。:shíjiān.", "我们:Wǒmen", "要:yào", "珍惜:zhēnxī"),
         correctAnswer = "我们,要,珍惜,时间。",
         audioToSpeak = "我们要珍惜时间。"
     )
@@ -255,7 +255,7 @@ val bab114Stage2Part2Exercises = listOf(
         targetTranslation = "Bayi kecil adalah buah hati ayah dan ibu.",
         targetHanzi = "小宝宝 是 爸爸 妈妈 的 宝贝。",
         targetPinyin = "Xiǎobǎobao shì bàba māma de bǎobèi.",
-        wordChips = listOf("小宝宝:Xiǎobǎobao", "是:shì", "爸爸:bàba", "妈妈:māma", "的:de", "宝贝。:bǎobèi."),
+        wordChips = listOf("是:shì", "小宝宝:Xiǎobǎobao", "的:de", "妈妈:māma", "宝贝。:bǎobèi.", "爸爸:bàba"),
         correctAnswer = "小宝宝,是,爸爸,妈妈,的,宝贝。",
         illustrationRes = 0,
         audioToSpeak = "小宝宝是爸爸妈妈的宝贝。"
@@ -268,7 +268,7 @@ val bab114Stage2Part2Exercises = listOf(
         targetTranslation = "Semua orang harus menghargai kesempatan baik ini.",
         targetHanzi = "大家 要 珍惜 这次 好 机会。",
         targetPinyin = "Dàjiā yào zhēnxī zhècì hǎo jīhuì.",
-        wordChips = listOf("大家:Dàjiā", "要:yào", "珍惜:zhēnxī", "这次:zhècì", "好:hǎo", "机会。:jīhuì."),
+        wordChips = listOf("大家:Dàjiā", "这次:zhècì", "要:yào", "珍惜:zhēnxī", "好:hǎo", "机会。:jīhuì."),
         correctAnswer = "大家,要,珍惜,这次,好,机会。",
         audioToSpeak = "大家要珍惜这次好机会。"
     )

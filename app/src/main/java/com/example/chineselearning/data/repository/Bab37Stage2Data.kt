@@ -117,7 +117,7 @@ val bab37Stage2Part1Exercises = listOf(
         targetPinyin = "Tàiyáng cóng xīfāng luòxià",
         targetTranslation = "Matahari terbenam di arah barat.",
         sentenceWithBlank = "Matahari terbenam di arah barat. (arti 西方 = ________)",
-        options = listOf("arah barat", "timur", "arah timur", "barat"),
+        options = listOf("timur", "arah barat", "arah timur", "barat"),
         correctAnswer = "arah barat",
         audioToSpeak = "太阳从西方落下。"
     ),
@@ -128,7 +128,7 @@ val bab37Stage2Part1Exercises = listOf(
         targetTranslation = "Matahari terbenam di arah barat.",
         targetHanzi = "太阳 从 西方 落下",
         targetPinyin = "Tàiyáng cóng xīfāng luòxià",
-        wordChips = listOf("太阳:Tàiyáng", "从:cóng", "西方:xīfāng", "落下:luòxià"),
+        wordChips = listOf("西方:xīfāng", "从:cóng", "太阳:Tàiyáng", "落下:luòxià"),
         correctAnswer = "太阳,从,西方,落下",
         illustrationRes = 0,
         audioToSpeak = "太阳从西方落下。"
@@ -140,7 +140,7 @@ val bab37Stage2Part1Exercises = listOf(
         targetTranslation = "Musim dingin di daerah selatan cukup hangat.",
         targetHanzi = "南方 冬天 比较 暖和",
         targetPinyin = "Nánfāng dōngtiān bǐjiào nuǎnhuo",
-        wordChips = listOf("南方:Nánfāng", "冬天:dōngtiān", "比较:bǐjiào", "暖和:nuǎnhuo"),
+        wordChips = listOf("暖和:nuǎnhuo", "冬天:dōngtiān", "南方:Nánfāng", "比较:bǐjiào"),
         correctAnswer = "南方,冬天,比较,暖和",
         audioToSpeak = "南方冬天比较暖和。"
     )
@@ -255,7 +255,7 @@ val bab37Stage2Part2Exercises = listOf(
         targetPinyin = "Hěnduōhòuniǎo qiūtiānhuì fēiwǎng wēnnuǎnde nánfāng guòdōng",
         targetTranslation = "Banyak burung migran terbang ke selatan yang hangat saat musim gugur.",
         sentenceWithBlank = "Banyak burung migran terbang ke selatan yang hangat saat musim gugur. (arti 南 = ________)",
-        options = listOf("selatan", "timur", "arah timur", "barat"),
+        options = listOf("arah timur", "timur", "selatan", "barat"),
         correctAnswer = "selatan",
         audioToSpeak = "很多候鸟秋天会飞往温暖的南方过冬。"
     ),
@@ -266,7 +266,7 @@ val bab37Stage2Part2Exercises = listOf(
         targetTranslation = "Banyak burung migran terbang ke selatan yang hangat saat musim gugur.",
         targetHanzi = "很多候鸟 秋天会 飞往 温暖的 南方 过冬",
         targetPinyin = "Hěnduōhòuniǎo qiūtiānhuì fēiwǎng wēnnuǎnde nánfāng guòdōng",
-        wordChips = listOf("很多候鸟:Hěnduōhòuniǎo", "秋天会:qiūtiānhuì", "飞往:fēiwǎng", "温暖的:wēnnuǎnde", "南方:nánfāng", "过冬:guòdōng"),
+        wordChips = listOf("过冬:guòdōng", "飞往:fēiwǎng", "很多候鸟:Hěnduōhòuniǎo", "秋天会:qiūtiānhuì", "南方:nánfāng", "温暖的:wēnnuǎnde"),
         correctAnswer = "很多候鸟,秋天会,飞往,温暖的,南方,过冬",
         illustrationRes = 0,
         audioToSpeak = "很多候鸟秋天会飞往温暖的南方过冬。"
@@ -278,7 +278,7 @@ val bab37Stage2Part2Exercises = listOf(
         targetTranslation = "Restoran ini memadukan keunikan kuliner timur dan barat.",
         targetHanzi = "这家餐厅 结合了 东方与 西方的 烹饪 特色",
         targetPinyin = "Zhèjiācāntīng jiéhéle dōngfāngyǔ xīfāngde pēngrèn tèsè",
-        wordChips = listOf("这家餐厅:Zhèjiācāntīng", "结合了:jiéhéle", "东方与:dōngfāngyǔ", "西方的:xīfāngde", "烹饪:pēngrèn", "特色:tèsè"),
+        wordChips = listOf("这家餐厅:Zhèjiācāntīng", "烹饪:pēngrèn", "西方的:xīfāngde", "特色:tèsè", "东方与:dōngfāngyǔ", "结合了:jiéhéle"),
         correctAnswer = "这家餐厅,结合了,东方与,西方的,烹饪,特色",
         audioToSpeak = "这家餐厅结合了东方与西方的烹饪特色。"
     )

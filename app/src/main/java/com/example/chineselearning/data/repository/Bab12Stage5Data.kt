@@ -117,7 +117,7 @@ val bab12Stage5Part1Exercises = listOf(
         targetPinyin = "Chén nǚshì qǐng jìn",
         targetTranslation = "Ibu Chen, silakan masuk.",
         sentenceWithBlank = "Ibu Chen, silakan masuk. (arti 女士 = ________)",
-        options = listOf("Nyonya", "bekerja", "perusahaan", "berangkat kerja"),
+        options = listOf("bekerja", "berangkat kerja", "perusahaan", "Nyonya"),
         correctAnswer = "Nyonya",
         audioToSpeak = "陈女士请进。"
     ),
@@ -128,7 +128,7 @@ val bab12Stage5Part1Exercises = listOf(
         targetTranslation = "Ibu Chen, silakan masuk.",
         targetHanzi = "陈 女士 请 进",
         targetPinyin = "Chén nǚshì qǐng jìn",
-        wordChips = listOf("陈:Chén", "女士:nǚshì", "请:qǐng", "进:jìn"),
+        wordChips = listOf("请:qǐng", "女士:nǚshì", "陈:Chén", "进:jìn"),
         correctAnswer = "陈,女士,请,进",
         illustrationRes = 0,
         audioToSpeak = "陈女士请进。"
@@ -140,7 +140,7 @@ val bab12Stage5Part1Exercises = listOf(
         targetTranslation = "Permisi, Anda mencari siapa?",
         targetHanzi = "请问 你 找 谁",
         targetPinyin = "Qǐngwèn nǐ zhǎo shéi",
-        wordChips = listOf("请问:Qǐngwèn", "你:nǐ", "找:zhǎo", "谁:shéi"),
+        wordChips = listOf("你:nǐ", "找:zhǎo", "请问:Qǐngwèn", "谁:shéi"),
         correctAnswer = "请问,你,找,谁",
         audioToSpeak = "请问你找谁。"
     )
@@ -255,7 +255,7 @@ val bab12Stage5Part2Exercises = listOf(
         targetPinyin = "Zhāngnǚshì shì wǒmen bùmén de jīnglǐ",
         targetTranslation = "Ibu Zhang adalah manajer departemen kami.",
         sentenceWithBlank = "Ibu Zhang adalah manajer departemen kami. (arti 女士 = ________)",
-        options = listOf("Nyonya", "bekerja", "perusahaan", "berangkat kerja"),
+        options = listOf("bekerja", "perusahaan", "berangkat kerja", "Nyonya"),
         correctAnswer = "Nyonya",
         audioToSpeak = "张女士是我们部门的经理。"
     ),
@@ -266,7 +266,7 @@ val bab12Stage5Part2Exercises = listOf(
         targetTranslation = "Ibu Zhang adalah manajer departemen kami.",
         targetHanzi = "张女士 是 我们 部门 的 经理",
         targetPinyin = "Zhāngnǚshì shì wǒmen bùmén de jīnglǐ",
-        wordChips = listOf("张女士:Zhāngnǚshì", "是:shì", "我们:wǒmen", "部门:bùmén", "的:de", "经理:jīnglǐ"),
+        wordChips = listOf("是:shì", "张女士:Zhāngnǚshì", "我们:wǒmen", "部门:bùmén", "经理:jīnglǐ", "的:de"),
         correctAnswer = "张女士,是,我们,部门,的,经理",
         illustrationRes = 0,
         audioToSpeak = "张女士是我们部门的经理。"
@@ -278,7 +278,7 @@ val bab12Stage5Part2Exercises = listOf(
         targetTranslation = "Saya sedang mencari pena yang barusan ditaruh di meja.",
         targetHanzi = "我正在 找 刚才 放在 桌上 的笔",
         targetPinyin = "Wǒzhèngzài zhǎo gāngcái fàngzài zhuōshàng debǐ",
-        wordChips = listOf("我正在:Wǒzhèngzài", "找:zhǎo", "刚才:gāngcái", "放在:fàngzài", "桌上:zhuōshàng", "的笔:debǐ"),
+        wordChips = listOf("桌上:zhuōshàng", "找:zhǎo", "我正在:Wǒzhèngzài", "的笔:debǐ", "刚才:gāngcái", "放在:fàngzài"),
         correctAnswer = "我正在,找,刚才,放在,桌上,的笔",
         audioToSpeak = "我正在找刚才放在桌上的笔。"
     )

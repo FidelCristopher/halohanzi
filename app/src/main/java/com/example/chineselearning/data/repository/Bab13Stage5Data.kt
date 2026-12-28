@@ -117,7 +117,7 @@ val bab13Stage5Part1Exercises = listOf(
         targetPinyin = "Běijīng dōngtiān huì xiàxuě",
         targetTranslation = "Di Beijing musim dingin turun salju.",
         sentenceWithBlank = "Di Beijing musim dingin turun salju. (arti 下雪 = ________)",
-        options = listOf("turun salju", "cuaca", "hari", "bagaimana"),
+        options = listOf("cuaca", "hari", "turun salju", "bagaimana"),
         correctAnswer = "turun salju",
         audioToSpeak = "北京冬天会下雪。"
     ),
@@ -128,7 +128,7 @@ val bab13Stage5Part1Exercises = listOf(
         targetTranslation = "Di Beijing musim dingin turun salju.",
         targetHanzi = "北京 冬天 会 下雪",
         targetPinyin = "Běijīng dōngtiān huì xiàxuě",
-        wordChips = listOf("北京:Běijīng", "冬天:dōngtiān", "会:huì", "下雪:xiàxuě"),
+        wordChips = listOf("北京:Běijīng", "冬天:dōngtiān", "下雪:xiàxuě", "会:huì"),
         correctAnswer = "北京,冬天,会,下雪",
         illustrationRes = 0,
         audioToSpeak = "北京冬天会下雪。"
@@ -140,7 +140,7 @@ val bab13Stage5Part1Exercises = listOf(
         targetTranslation = "Angin hari ini benar-benar sejuk.",
         targetHanzi = "今天 风 真 凉快",
         targetPinyin = "Jīntiān fēng zhēn liángkuai",
-        wordChips = listOf("今天:Jīntiān", "风:fēng", "真:zhēn", "凉快:liángkuai"),
+        wordChips = listOf("真:zhēn", "今天:Jīntiān", "凉快:liángkuai", "风:fēng"),
         correctAnswer = "今天,风,真,凉快",
         audioToSpeak = "今天风真凉快。"
     )
@@ -255,7 +255,7 @@ val bab13Stage5Part2Exercises = listOf(
         targetPinyin = "Zuótiān wǎnshang xiàxuěle gōngyuánlǐ fēicháng měi",
         targetTranslation = "Semalam turun salju, di dalam taman sangat indah.",
         sentenceWithBlank = "Semalam turun salju, di dalam taman sangat indah. (arti 非常 = ________)",
-        options = listOf("sangat", "cuaca", "hari", "bagaimana"),
+        options = listOf("cuaca", "sangat", "bagaimana", "hari"),
         correctAnswer = "sangat",
         audioToSpeak = "昨天晚上下雪了公园里非常美。"
     ),
@@ -266,7 +266,7 @@ val bab13Stage5Part2Exercises = listOf(
         targetTranslation = "Semalam turun salju, di dalam taman sangat indah.",
         targetHanzi = "昨天 晚上 下雪了 公园里 非常 美",
         targetPinyin = "Zuótiān wǎnshang xiàxuěle gōngyuánlǐ fēicháng měi",
-        wordChips = listOf("昨天:Zuótiān", "晚上:wǎnshang", "下雪了:xiàxuěle", "公园里:gōngyuánlǐ", "非常:fēicháng", "美:měi"),
+        wordChips = listOf("晚上:wǎnshang", "公园里:gōngyuánlǐ", "昨天:Zuótiān", "下雪了:xiàxuěle", "非常:fēicháng", "美:měi"),
         correctAnswer = "昨天,晚上,下雪了,公园里,非常,美",
         illustrationRes = 0,
         audioToSpeak = "昨天晚上下雪了公园里非常美。"
@@ -278,7 +278,7 @@ val bab13Stage5Part2Exercises = listOf(
         targetTranslation = "Udara setelah hujan sangat segar, sungguh nyaman.",
         targetHanzi = "雨后的 空气 非常 新鲜 真 舒服",
         targetPinyin = "Yǔhòude kōngqì fēicháng xīnxiān zhēn shūfu",
-        wordChips = listOf("雨后的:Yǔhòude", "空气:kōngqì", "非常:fēicháng", "新鲜:xīnxiān", "真:zhēn", "舒服:shūfu"),
+        wordChips = listOf("雨后的:Yǔhòude", "真:zhēn", "非常:fēicháng", "空气:kōngqì", "舒服:shūfu", "新鲜:xīnxiān"),
         correctAnswer = "雨后的,空气,非常,新鲜,真,舒服",
         audioToSpeak = "雨后的空气非常新鲜真舒服。"
     )

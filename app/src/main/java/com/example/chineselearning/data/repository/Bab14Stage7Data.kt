@@ -117,7 +117,7 @@ val bab14Stage7Part1Exercises = listOf(
         targetPinyin = "Wǒjiā yǎng le xiǎo gǒu",
         targetTranslation = "Rumah saya memelihara anak anjing.",
         sentenceWithBlank = "Rumah saya memelihara anak anjing. (arti 狗 = ________)",
-        options = listOf("anjing", "suka", "cinta", "bermain"),
+        options = listOf("cinta", "anjing", "bermain", "suka"),
         correctAnswer = "anjing",
         audioToSpeak = "我家养了小狗。"
     ),
@@ -128,7 +128,7 @@ val bab14Stage7Part1Exercises = listOf(
         targetTranslation = "Rumah saya memelihara anak anjing.",
         targetHanzi = "我家 养 了 小 狗",
         targetPinyin = "Wǒjiā yǎng le xiǎo gǒu",
-        wordChips = listOf("我家:Wǒjiā", "养:yǎng", "了:le", "小:xiǎo", "狗:gǒu"),
+        wordChips = listOf("了:le", "养:yǎng", "我家:Wǒjiā", "狗:gǒu", "小:xiǎo"),
         correctAnswer = "我家,养,了,小,狗",
         illustrationRes = 0,
         audioToSpeak = "我家养了小狗。"
@@ -140,7 +140,7 @@ val bab14Stage7Part1Exercises = listOf(
         targetTranslation = "Anak kucing ini sangat lucu.",
         targetHanzi = "这只 小 猫 很 可爱",
         targetPinyin = "Zhèzhī xiǎo māo hěn kěài",
-        wordChips = listOf("这只:Zhèzhī", "小:xiǎo", "猫:māo", "很:hěn", "可爱:kěài"),
+        wordChips = listOf("猫:māo", "这只:Zhèzhī", "很:hěn", "可爱:kěài", "小:xiǎo"),
         correctAnswer = "这只,小,猫,很,可爱",
         audioToSpeak = "这只小猫很可爱。"
     )
@@ -255,7 +255,7 @@ val bab14Stage7Part2Exercises = listOf(
         targetPinyin = "Bàngwǎnnǎinai jīngcháng dàixiǎo gǒuqù gōngyuán sànbù",
         targetTranslation = "Menjelang sore nenek sering mengajak anjing kecil jalan di taman.",
         sentenceWithBlank = "Menjelang sore nenek sering mengajak anjing kecil jalan di taman. (arti 狗 = ________)",
-        options = listOf("anjing", "suka", "cinta", "bermain"),
+        options = listOf("bermain", "suka", "cinta", "anjing"),
         correctAnswer = "anjing",
         audioToSpeak = "傍晚奶奶经常带小狗去公园散步。"
     ),
@@ -266,7 +266,7 @@ val bab14Stage7Part2Exercises = listOf(
         targetTranslation = "Menjelang sore nenek sering mengajak anjing kecil jalan di taman.",
         targetHanzi = "傍晚奶奶 经常 带小 狗去 公园 散步",
         targetPinyin = "Bàngwǎnnǎinai jīngcháng dàixiǎo gǒuqù gōngyuán sànbù",
-        wordChips = listOf("傍晚奶奶:Bàngwǎnnǎinai", "经常:jīngcháng", "带小:dàixiǎo", "狗去:gǒuqù", "公园:gōngyuán", "散步:sànbù"),
+        wordChips = listOf("狗去:gǒuqù", "公园:gōngyuán", "经常:jīngcháng", "带小:dàixiǎo", "散步:sànbù", "傍晚奶奶:Bàngwǎnnǎinai"),
         correctAnswer = "傍晚奶奶,经常,带小,狗去,公园,散步",
         illustrationRes = 0,
         audioToSpeak = "傍晚奶奶经常带小狗去公园散步。"
@@ -278,7 +278,7 @@ val bab14Stage7Part2Exercises = listOf(
         targetTranslation = "Kucing putih itu suka berjemur di balkon.",
         targetHanzi = "那只 白猫 喜欢在 阳台 上晒 太阳",
         targetPinyin = "Nàzhī báimāo xǐhuanzài yángtái shàngshài tàiyáng",
-        wordChips = listOf("那只:Nàzhī", "白猫:báimāo", "喜欢在:xǐhuanzài", "阳台:yángtái", "上晒:shàngshài", "太阳:tàiyáng"),
+        wordChips = listOf("白猫:báimāo", "那只:Nàzhī", "太阳:tàiyáng", "喜欢在:xǐhuanzài", "上晒:shàngshài", "阳台:yángtái"),
         correctAnswer = "那只,白猫,喜欢在,阳台,上晒,太阳",
         audioToSpeak = "那只白猫喜欢在阳台上晒太阳。"
     )

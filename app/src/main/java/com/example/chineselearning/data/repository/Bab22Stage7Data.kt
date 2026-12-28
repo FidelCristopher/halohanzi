@@ -117,7 +117,7 @@ val bab22Stage7Part1Exercises = listOf(
         targetPinyin = "Gāotiě pǎode fēicháng kuài",
         targetTranslation = "Kereta cepat melaju sangat kencang.",
         sentenceWithBlank = "Kereta cepat melaju sangat kencang. (arti 快 = ________)",
-        options = listOf("cepat", "bus kota", "kereta bawah tanah", "halte"),
+        options = listOf("cepat", "halte", "bus kota", "kereta bawah tanah"),
         correctAnswer = "cepat",
         audioToSpeak = "高铁跑得非常快。"
     ),
@@ -128,7 +128,7 @@ val bab22Stage7Part1Exercises = listOf(
         targetTranslation = "Kereta cepat melaju sangat kencang.",
         targetHanzi = "高铁 跑得 非常 快",
         targetPinyin = "Gāotiě pǎode fēicháng kuài",
-        wordChips = listOf("高铁:Gāotiě", "跑得:pǎode", "非常:fēicháng", "快:kuài"),
+        wordChips = listOf("非常:fēicháng", "高铁:Gāotiě", "跑得:pǎode", "快:kuài"),
         correctAnswer = "高铁,跑得,非常,快",
         illustrationRes = 0,
         audioToSpeak = "高铁跑得非常快。"
@@ -140,7 +140,7 @@ val bab22Stage7Part1Exercises = listOf(
         targetTranslation = "Tolong menyetir lebih pelan sedikit.",
         targetHanzi = "请 慢 一点儿 开车",
         targetPinyin = "Qǐng màn yìdiǎnr kāichē",
-        wordChips = listOf("请:Qǐng", "慢:màn", "一点儿:yìdiǎnr", "开车:kāichē"),
+        wordChips = listOf("一点儿:yìdiǎnr", "慢:màn", "开车:kāichē", "请:Qǐng"),
         correctAnswer = "请,慢,一点儿,开车",
         audioToSpeak = "请慢一点儿开车。"
     )
@@ -255,7 +255,7 @@ val bab22Stage7Part2Exercises = listOf(
         targetPinyin = "Qǐngwǎng qiánzǒu kàndào hónglǜdēng zàiwǎng zuǒguǎi",
         targetTranslation = "Jalan lurus ke depan, setelah lampu merah belok kiri.",
         sentenceWithBlank = "Jalan lurus ke depan, setelah lampu merah belok kiri. (arti 慢 = ________)",
-        options = listOf("lambat", "bus kota", "kereta bawah tanah", "halte"),
+        options = listOf("bus kota", "lambat", "kereta bawah tanah", "halte"),
         correctAnswer = "lambat",
         audioToSpeak = "请往前走看到红绿灯再往左拐。"
     ),
@@ -266,7 +266,7 @@ val bab22Stage7Part2Exercises = listOf(
         targetTranslation = "Jalan lurus ke depan, setelah lampu merah belok kiri.",
         targetHanzi = "请往 前走 看到 红绿灯 再往 左拐",
         targetPinyin = "Qǐngwǎng qiánzǒu kàndào hónglǜdēng zàiwǎng zuǒguǎi",
-        wordChips = listOf("请往:Qǐngwǎng", "前走:qiánzǒu", "看到:kàndào", "红绿灯:hónglǜdēng", "再往:zàiwǎng", "左拐:zuǒguǎi"),
+        wordChips = listOf("红绿灯:hónglǜdēng", "看到:kàndào", "请往:Qǐngwǎng", "再往:zàiwǎng", "前走:qiánzǒu", "左拐:zuǒguǎi"),
         correctAnswer = "请往,前走,看到,红绿灯,再往,左拐",
         illustrationRes = 0,
         audioToSpeak = "请往前走看到红绿灯再往左拐。"
@@ -278,7 +278,7 @@ val bab22Stage7Part2Exercises = listOf(
         targetTranslation = "Waktu berlalu cepat sekali, sekejap sudah akhir pekan.",
         targetHanzi = "时间 过得 真快 转眼 就到 周末了",
         targetPinyin = "Shíjiān guòde zhēnkuài zhuǎnyǎn jiùdào zhōumòle",
-        wordChips = listOf("时间:Shíjiān", "过得:guòde", "真快:zhēnkuài", "转眼:zhuǎnyǎn", "就到:jiùdào", "周末了:zhōumòle"),
+        wordChips = listOf("就到:jiùdào", "时间:Shíjiān", "周末了:zhōumòle", "真快:zhēnkuài", "过得:guòde", "转眼:zhuǎnyǎn"),
         correctAnswer = "时间,过得,真快,转眼,就到,周末了",
         audioToSpeak = "时间过得真快转眼就到周末了。"
     )

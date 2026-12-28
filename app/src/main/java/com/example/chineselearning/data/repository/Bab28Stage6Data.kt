@@ -117,7 +117,7 @@ val bab28Stage6Part1Exercises = listOf(
         targetPinyin = "Wǒ xiūxi yíhuìér jiù lái",
         targetTranslation = "Saya istirahat sebentar lalu datang.",
         sentenceWithBlank = "Saya istirahat sebentar lalu datang. (arti 一会儿 = ________)",
-        options = listOf("sebentar", "dibandingkan dengan", "paling", "partikel derajat"),
+        options = listOf("partikel derajat", "paling", "sebentar", "dibandingkan dengan"),
         correctAnswer = "sebentar",
         audioToSpeak = "我休息一会儿就来。"
     ),
@@ -128,7 +128,7 @@ val bab28Stage6Part1Exercises = listOf(
         targetTranslation = "Saya istirahat sebentar lalu datang.",
         targetHanzi = "我 休息 一会儿 就 来",
         targetPinyin = "Wǒ xiūxi yíhuìér jiù lái",
-        wordChips = listOf("我:Wǒ", "休息:xiūxi", "一会儿:yíhuìér", "就:jiù", "来:lái"),
+        wordChips = listOf("休息:xiūxi", "一会儿:yíhuìér", "我:Wǒ", "就:jiù", "来:lái"),
         correctAnswer = "我,休息,一会儿,就,来",
         illustrationRes = 0,
         audioToSpeak = "我休息一会儿就来。"
@@ -140,7 +140,7 @@ val bab28Stage6Part1Exercises = listOf(
         targetTranslation = "Saya sudah makan.",
         targetHanzi = "我 已经 吃过 饭 了",
         targetPinyin = "Wǒ yǐjīng chīguò fàn le",
-        wordChips = listOf("我:Wǒ", "已经:yǐjīng", "吃过:chīguò", "饭:fàn", "了:le"),
+        wordChips = listOf("吃过:chīguò", "饭:fàn", "已经:yǐjīng", "我:Wǒ", "了:le"),
         correctAnswer = "我,已经,吃过,饭,了",
         audioToSpeak = "我已经吃过饭了。"
     )
@@ -255,7 +255,7 @@ val bab28Stage6Part2Exercises = listOf(
         targetPinyin = "Qǐngzuò yíhuìér càimǎshàng jiùduān shànglái le",
         targetTranslation = "Silakan duduk sebentar, makanannya segera dihidangkan.",
         sentenceWithBlank = "Silakan duduk sebentar, makanannya segera dihidangkan. (arti 一会儿 = ________)",
-        options = listOf("sebentar", "dibandingkan dengan", "paling", "partikel derajat"),
+        options = listOf("dibandingkan dengan", "paling", "partikel derajat", "sebentar"),
         correctAnswer = "sebentar",
         audioToSpeak = "请坐一会儿菜马上就端上来了。"
     ),
@@ -266,7 +266,7 @@ val bab28Stage6Part2Exercises = listOf(
         targetTranslation = "Silakan duduk sebentar, makanannya segera dihidangkan.",
         targetHanzi = "请坐 一会儿 菜马上 就端 上来 了",
         targetPinyin = "Qǐngzuò yíhuìér càimǎshàng jiùduān shànglái le",
-        wordChips = listOf("请坐:Qǐngzuò", "一会儿:yíhuìér", "菜马上:càimǎshàng", "就端:jiùduān", "上来:shànglái", "了:le"),
+        wordChips = listOf("了:le", "一会儿:yíhuìér", "请坐:Qǐngzuò", "就端:jiùduān", "菜马上:càimǎshàng", "上来:shànglái"),
         correctAnswer = "请坐,一会儿,菜马上,就端,上来,了",
         illustrationRes = 0,
         audioToSpeak = "请坐一会儿菜马上就端上来了。"
@@ -278,7 +278,7 @@ val bab28Stage6Part2Exercises = listOf(
         targetTranslation = "Ia sudah belajar Mandarin setahun dan komunikasinya lancar.",
         targetHanzi = "他已经 学了 一年 中文 交流很 流利",
         targetPinyin = "Tāyǐjīng xuéle yìnián Zhōngwén jiāoliúhěn liúlì",
-        wordChips = listOf("他已经:Tāyǐjīng", "学了:xuéle", "一年:yìnián", "中文:Zhōngwén", "交流很:jiāoliúhěn", "流利:liúlì"),
+        wordChips = listOf("流利:liúlì", "交流很:jiāoliúhěn", "他已经:Tāyǐjīng", "中文:Zhōngwén", "一年:yìnián", "学了:xuéle"),
         correctAnswer = "他已经,学了,一年,中文,交流很,流利",
         audioToSpeak = "他已经学了一年中文交流很流利。"
     )

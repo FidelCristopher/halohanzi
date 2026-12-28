@@ -117,7 +117,7 @@ val bab51Stage7Part1Exercises = listOf(
         targetPinyin = "Jīntiān gōngyuán lǐláile hǎoduō rén",
         targetTranslation = "Hari ini banyak sekali orang datang ke taman.",
         sentenceWithBlank = "Hari ini banyak sekali orang datang ke taman. (arti 好多 = ________)",
-        options = listOf("sangat banyak", "gembira", "sedih", "marah"),
+        options = listOf("gembira", "marah", "sangat banyak", "sedih"),
         correctAnswer = "sangat banyak",
         audioToSpeak = "今天公园里来了好多人。"
     ),
@@ -128,7 +128,7 @@ val bab51Stage7Part1Exercises = listOf(
         targetTranslation = "Hari ini banyak sekali orang datang ke taman.",
         targetHanzi = "今天 公园 里来了 好多 人",
         targetPinyin = "Jīntiān gōngyuán lǐláile hǎoduō rén",
-        wordChips = listOf("今天:Jīntiān", "公园:gōngyuán", "里来了:lǐláile", "好多:hǎoduō", "人:rén"),
+        wordChips = listOf("好多:hǎoduō", "人:rén", "里来了:lǐláile", "今天:Jīntiān", "公园:gōngyuán"),
         correctAnswer = "今天,公园,里来了,好多,人",
         illustrationRes = 0,
         audioToSpeak = "今天公园里来了好多人。"
@@ -140,7 +140,7 @@ val bab51Stage7Part1Exercises = listOf(
         targetTranslation = "Di luar pekerjaan saya suka fotografi.",
         targetHanzi = "工作 以外 我 喜欢 摄影",
         targetPinyin = "Gōngzuò yǐwài wǒ xǐhuan shèyǐng",
-        wordChips = listOf("工作:Gōngzuò", "以外:yǐwài", "我:wǒ", "喜欢:xǐhuan", "摄影:shèyǐng"),
+        wordChips = listOf("工作:Gōngzuò", "我:wǒ", "喜欢:xǐhuan", "以外:yǐwài", "摄影:shèyǐng"),
         correctAnswer = "工作,以外,我,喜欢,摄影",
         audioToSpeak = "工作以外我喜欢摄影。"
     )
@@ -255,7 +255,7 @@ val bab51Stage7Part2Exercises = listOf(
         targetPinyin = "QùYúnnán lǚyóunàtàng wǒmenpāile hǎoduō měilìde fēngjǐngzhàopiàn",
         targetTranslation = "Perjalanan wisata ke Yunnan waktu itu kami memotret banyak sekali foto indah.",
         sentenceWithBlank = "Perjalanan wisata ke Yunnan waktu itu kami memotret banyak sekali foto indah. (arti 好多 = ________)",
-        options = listOf("sangat banyak", "gembira", "sedih", "marah"),
+        options = listOf("sedih", "marah", "sangat banyak", "gembira"),
         correctAnswer = "sangat banyak",
         audioToSpeak = "去云南旅游那趟我们拍了好多美丽的风景照片。"
     ),
@@ -266,7 +266,7 @@ val bab51Stage7Part2Exercises = listOf(
         targetTranslation = "Perjalanan wisata ke Yunnan waktu itu kami memotret banyak sekali foto indah.",
         targetHanzi = "去云南 旅游那趟 我们拍了 好多 美丽的 风景照片",
         targetPinyin = "QùYúnnán lǚyóunàtàng wǒmenpāile hǎoduō měilìde fēngjǐngzhàopiàn",
-        wordChips = listOf("去云南:QùYúnnán", "旅游那趟:lǚyóunàtàng", "我们拍了:wǒmenpāile", "好多:hǎoduō", "美丽的:měilìde", "风景照片:fēngjǐngzhàopiàn"),
+        wordChips = listOf("好多:hǎoduō", "美丽的:měilìde", "我们拍了:wǒmenpāile", "去云南:QùYúnnán", "风景照片:fēngjǐngzhàopiàn", "旅游那趟:lǚyóunàtàng"),
         correctAnswer = "去云南,旅游那趟,我们拍了,好多,美丽的,风景照片",
         illustrationRes = 0,
         audioToSpeak = "去云南旅游那趟我们拍了好多美丽的风景照片。"
@@ -278,7 +278,7 @@ val bab51Stage7Part2Exercises = listOf(
         targetTranslation = "Selain Mandarin dan Inggris ia juga belajar mandiri sedikit percakapan Jepang.",
         targetHanzi = "除了汉语和 英语以外 她还自学 了一点 日语日常 会话",
         targetPinyin = "ChúleHànyǔhé Yīngyǔyǐwài tāháizìxué leyìdiǎn Rìyǔrìcháng huìhuà",
-        wordChips = listOf("除了汉语和:ChúleHànyǔhé", "英语以外:Yīngyǔyǐwài", "她还自学:tāháizìxué", "了一点:leyìdiǎn", "日语日常:Rìyǔrìcháng", "会话:huìhuà"),
+        wordChips = listOf("了一点:leyìdiǎn", "她还自学:tāháizìxué", "会话:huìhuà", "除了汉语和:ChúleHànyǔhé", "英语以外:Yīngyǔyǐwài", "日语日常:Rìyǔrìcháng"),
         correctAnswer = "除了汉语和,英语以外,她还自学,了一点,日语日常,会话",
         audioToSpeak = "除了汉语和英语以外她还自学了一点日语日常会话。"
     )

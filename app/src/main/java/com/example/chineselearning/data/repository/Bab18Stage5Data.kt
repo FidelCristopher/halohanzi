@@ -117,7 +117,7 @@ val bab18Stage5Part1Exercises = listOf(
         targetPinyin = "Zhè kuài shǒubiǎo hěn jīngzhì",
         targetTranslation = "Jam tangan ini sangat elegan.",
         sentenceWithBlank = "Jam tangan ini sangat elegan. (arti 手表 = ________)",
-        options = listOf("jam tangan", "warna", "warna merah", "warna putih"),
+        options = listOf("warna merah", "warna putih", "warna", "jam tangan"),
         correctAnswer = "jam tangan",
         audioToSpeak = "这块手表很精致。"
     ),
@@ -128,7 +128,7 @@ val bab18Stage5Part1Exercises = listOf(
         targetTranslation = "Jam tangan ini sangat elegan.",
         targetHanzi = "这 块 手表 很 精致",
         targetPinyin = "Zhè kuài shǒubiǎo hěn jīngzhì",
-        wordChips = listOf("这:Zhè", "块:kuài", "手表:shǒubiǎo", "很:hěn", "精致:jīngzhì"),
+        wordChips = listOf("很:hěn", "手表:shǒubiǎo", "这:Zhè", "精致:jīngzhì", "块:kuài"),
         correctAnswer = "这,块,手表,很,精致",
         illustrationRes = 0,
         audioToSpeak = "这块手表很精致。"
@@ -140,7 +140,7 @@ val bab18Stage5Part1Exercises = listOf(
         targetTranslation = "Postur kakak laki-laki sangat tinggi.",
         targetHanzi = "哥哥 个子 非常 高",
         targetPinyin = "Gēge gèzi fēicháng gāo",
-        wordChips = listOf("哥哥:Gēge", "个子:gèzi", "非常:fēicháng", "高:gāo"),
+        wordChips = listOf("高:gāo", "非常:fēicháng", "个子:gèzi", "哥哥:Gēge"),
         correctAnswer = "哥哥,个子,非常,高",
         audioToSpeak = "哥哥个子非常高。"
     )
@@ -255,7 +255,7 @@ val bab18Stage5Part2Exercises = listOf(
         targetPinyin = "Yéye sònggěi wǒyí kuài jīxiè shǒubiǎo",
         targetTranslation = "Kakek menghadiahi saya sebuah jam tangan mekanik.",
         sentenceWithBlank = "Kakek menghadiahi saya sebuah jam tangan mekanik. (arti 手表 = ________)",
-        options = listOf("jam tangan", "warna", "warna merah", "warna putih"),
+        options = listOf("warna merah", "warna", "warna putih", "jam tangan"),
         correctAnswer = "jam tangan",
         audioToSpeak = "爷爷送给我一块机械手表。"
     ),
@@ -266,7 +266,7 @@ val bab18Stage5Part2Exercises = listOf(
         targetTranslation = "Kakek menghadiahi saya sebuah jam tangan mekanik.",
         targetHanzi = "爷爷 送给 我一 块 机械 手表",
         targetPinyin = "Yéye sònggěi wǒyí kuài jīxiè shǒubiǎo",
-        wordChips = listOf("爷爷:Yéye", "送给:sònggěi", "我一:wǒyí", "块:kuài", "机械:jīxiè", "手表:shǒubiǎo"),
+        wordChips = listOf("我一:wǒyí", "爷爷:Yéye", "送给:sònggěi", "块:kuài", "机械:jīxiè", "手表:shǒubiǎo"),
         correctAnswer = "爷爷,送给,我一,块,机械,手表",
         illustrationRes = 0,
         audioToSpeak = "爷爷送给我一块机械手表。"
@@ -278,7 +278,7 @@ val bab18Stage5Part2Exercises = listOf(
         targetTranslation = "Badannya sangat tinggi, dia anggota tim basket sekolah.",
         targetHanzi = "他 个子 很高 是校 篮球队 队员",
         targetPinyin = "Tā gèzi hěngāo shìxiào lánqiúduì duìyuán",
-        wordChips = listOf("他:Tā", "个子:gèzi", "很高:hěngāo", "是校:shìxiào", "篮球队:lánqiúduì", "队员:duìyuán"),
+        wordChips = listOf("是校:shìxiào", "他:Tā", "个子:gèzi", "队员:duìyuán", "很高:hěngāo", "篮球队:lánqiúduì"),
         correctAnswer = "他,个子,很高,是校,篮球队,队员",
         audioToSpeak = "他个子很高是校篮球队队员。"
     )

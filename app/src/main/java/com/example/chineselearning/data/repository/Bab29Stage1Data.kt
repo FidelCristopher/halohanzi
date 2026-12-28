@@ -117,7 +117,7 @@ val bab29Stage1Part1Exercises = listOf(
         targetPinyin = "Yīnwèi xiàyǔ suǒyǐ méi qù",
         targetTranslation = "Karena hujan jadi tidak jadi pergi.",
         sentenceWithBlank = "Karena hujan jadi tidak jadi pergi. (arti 因为 = ________)",
-        options = listOf("karena", "maka", "mengapa", "meskipun"),
+        options = listOf("karena", "mengapa", "maka", "meskipun"),
         correctAnswer = "karena",
         audioToSpeak = "因为下雨所以没去。"
     ),
@@ -128,7 +128,7 @@ val bab29Stage1Part1Exercises = listOf(
         targetTranslation = "Karena hujan jadi tidak jadi pergi.",
         targetHanzi = "因为 下雨 所以 没 去",
         targetPinyin = "Yīnwèi xiàyǔ suǒyǐ méi qù",
-        wordChips = listOf("因为:Yīnwèi", "下雨:xiàyǔ", "所以:suǒyǐ", "没:méi", "去:qù"),
+        wordChips = listOf("下雨:xiàyǔ", "因为:Yīnwèi", "没:méi", "去:qù", "所以:suǒyǐ"),
         correctAnswer = "因为,下雨,所以,没,去",
         illustrationRes = 0,
         audioToSpeak = "因为下雨所以没去。"
@@ -140,7 +140,7 @@ val bab29Stage1Part1Exercises = listOf(
         targetTranslation = "Jadi kita harus berangkat lebih awal.",
         targetHanzi = "所以 我们 要 早点 出发",
         targetPinyin = "Suǒyǐ wǒmen yào zǎodiǎn chūfā",
-        wordChips = listOf("所以:Suǒyǐ", "我们:wǒmen", "要:yào", "早点:zǎodiǎn", "出发:chūfā"),
+        wordChips = listOf("我们:wǒmen", "出发:chūfā", "要:yào", "所以:Suǒyǐ", "早点:zǎodiǎn"),
         correctAnswer = "所以,我们,要,早点,出发",
         audioToSpeak = "所以我们要早点出发。"
     )
@@ -255,7 +255,7 @@ val bab29Stage1Part2Exercises = listOf(
         targetPinyin = "Yīnwèijiānchí měitiānliànxí suǒyǐ Zhōngwén jìnbù hěnkuài",
         targetTranslation = "Karena rutin latihan tiap hari, bahasa Mandarinnya maju pesat.",
         sentenceWithBlank = "Karena rutin latihan tiap hari, bahasa Mandarinnya maju pesat. (arti 因为 = ________)",
-        options = listOf("karena", "maka", "mengapa", "meskipun"),
+        options = listOf("meskipun", "maka", "mengapa", "karena"),
         correctAnswer = "karena",
         audioToSpeak = "因为坚持每天练习所以中文进步很快。"
     ),
@@ -266,7 +266,7 @@ val bab29Stage1Part2Exercises = listOf(
         targetTranslation = "Karena rutin latihan tiap hari, bahasa Mandarinnya maju pesat.",
         targetHanzi = "因为坚持 每天练习 所以 中文 进步 很快",
         targetPinyin = "Yīnwèijiānchí měitiānliànxí suǒyǐ Zhōngwén jìnbù hěnkuài",
-        wordChips = listOf("因为坚持:Yīnwèijiānchí", "每天练习:měitiānliànxí", "所以:suǒyǐ", "中文:Zhōngwén", "进步:jìnbù", "很快:hěnkuài"),
+        wordChips = listOf("所以:suǒyǐ", "进步:jìnbù", "很快:hěnkuài", "每天练习:měitiānliànxí", "因为坚持:Yīnwèijiānchí", "中文:Zhōngwén"),
         correctAnswer = "因为坚持,每天练习,所以,中文,进步,很快",
         illustrationRes = 0,
         audioToSpeak = "因为坚持每天练习所以中文进步很快。"
@@ -278,7 +278,7 @@ val bab29Stage1Part2Exercises = listOf(
         targetTranslation = "Karena besok ada rapat, malam ini istirahat lebih awal.",
         targetHanzi = "因为 明天有 会议所以 今晚 早点 休息",
         targetPinyin = "Yīnwèi míngtiānyǒu huìyìsuǒyǐ jīnwǎn zǎodiǎn xiūxi",
-        wordChips = listOf("因为:Yīnwèi", "明天有:míngtiānyǒu", "会议所以:huìyìsuǒyǐ", "今晚:jīnwǎn", "早点:zǎodiǎn", "休息:xiūxi"),
+        wordChips = listOf("明天有:míngtiānyǒu", "今晚:jīnwǎn", "休息:xiūxi", "会议所以:huìyìsuǒyǐ", "因为:Yīnwèi", "早点:zǎodiǎn"),
         correctAnswer = "因为,明天有,会议所以,今晚,早点,休息",
         audioToSpeak = "因为明天有会议所以今晚早点休息。"
     )

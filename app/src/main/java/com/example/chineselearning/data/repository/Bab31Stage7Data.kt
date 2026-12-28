@@ -117,7 +117,7 @@ val bab31Stage7Part1Exercises = listOf(
         targetPinyin = "Xièxie nǐ yìzhí guānxīn wǒ",
         targetTranslation = "Terima kasih selalu peduli pada saya.",
         sentenceWithBlank = "Terima kasih selalu peduli pada saya. (arti 关心 = ________)",
-        options = listOf("peduli", "pasangan hidup", "suami istri", "menikah"),
+        options = listOf("suami istri", "pasangan hidup", "peduli", "menikah"),
         correctAnswer = "peduli",
         audioToSpeak = "谢谢你一直关心我。"
     ),
@@ -128,7 +128,7 @@ val bab31Stage7Part1Exercises = listOf(
         targetTranslation = "Terima kasih selalu peduli pada saya.",
         targetHanzi = "谢谢 你 一直 关心 我",
         targetPinyin = "Xièxie nǐ yìzhí guānxīn wǒ",
-        wordChips = listOf("谢谢:Xièxie", "你:nǐ", "一直:yìzhí", "关心:guānxīn", "我:wǒ"),
+        wordChips = listOf("你:nǐ", "一直:yìzhí", "关心:guānxīn", "我:wǒ", "谢谢:Xièxie"),
         correctAnswer = "谢谢,你,一直,关心,我",
         illustrationRes = 0,
         audioToSpeak = "谢谢你一直关心我。"
@@ -140,7 +140,7 @@ val bab31Stage7Part1Exercises = listOf(
         targetTranslation = "Hubungan kami sangat akrab.",
         targetHanzi = "我们 关系 非常 好",
         targetPinyin = "Wǒmen guānxì fēicháng hǎo",
-        wordChips = listOf("我们:Wǒmen", "关系:guānxì", "非常:fēicháng", "好:hǎo"),
+        wordChips = listOf("关系:guānxì", "好:hǎo", "非常:fēicháng", "我们:Wǒmen"),
         correctAnswer = "我们,关系,非常,好",
         audioToSpeak = "我们关系非常好。"
     )
@@ -255,7 +255,7 @@ val bab31Stage7Part2Exercises = listOf(
         targetPinyin = "Fùmǔměitiān dǎdiànhuà guānxīn wǒzài wàidìde shēnghuó",
         targetTranslation = "Orang tua setiap hari menelepon menanyakan kabar saya di perantauan.",
         sentenceWithBlank = "Orang tua setiap hari menelepon menanyakan kabar saya di perantauan. (arti 关心 = ________)",
-        options = listOf("peduli", "pasangan hidup", "suami istri", "menikah"),
+        options = listOf("menikah", "suami istri", "peduli", "pasangan hidup"),
         correctAnswer = "peduli",
         audioToSpeak = "父母每天打电话关心我在外地的生活。"
     ),
@@ -266,7 +266,7 @@ val bab31Stage7Part2Exercises = listOf(
         targetTranslation = "Orang tua setiap hari menelepon menanyakan kabar saya di perantauan.",
         targetHanzi = "父母每天 打电话 关心 我在 外地的 生活",
         targetPinyin = "Fùmǔměitiān dǎdiànhuà guānxīn wǒzài wàidìde shēnghuó",
-        wordChips = listOf("父母每天:Fùmǔměitiān", "打电话:dǎdiànhuà", "关心:guānxīn", "我在:wǒzài", "外地的:wàidìde", "生活:shēnghuó"),
+        wordChips = listOf("外地的:wàidìde", "父母每天:Fùmǔměitiān", "我在:wǒzài", "生活:shēnghuó", "打电话:dǎdiànhuà", "关心:guānxīn"),
         correctAnswer = "父母每天,打电话,关心,我在,外地的,生活",
         illustrationRes = 0,
         audioToSpeak = "父母每天打电话关心我在外地的生活。"
@@ -278,7 +278,7 @@ val bab31Stage7Part2Exercises = listOf(
         targetTranslation = "Komunikasi tulus membuat hubungan antar teman semakin erat.",
         targetHanzi = "真诚沟通 能让 朋友 之间的 关系更 紧密",
         targetPinyin = "Zhēnchénggōutōng néngràng péngyou zhījiānde guānxìgèng jǐnmì",
-        wordChips = listOf("真诚沟通:Zhēnchénggōutōng", "能让:néngràng", "朋友:péngyou", "之间的:zhījiānde", "关系更:guānxìgèng", "紧密:jǐnmì"),
+        wordChips = listOf("关系更:guānxìgèng", "真诚沟通:Zhēnchénggōutōng", "紧密:jǐnmì", "之间的:zhījiānde", "能让:néngràng", "朋友:péngyou"),
         correctAnswer = "真诚沟通,能让,朋友,之间的,关系更,紧密",
         audioToSpeak = "真诚沟通能让朋友之间的关系更紧密。"
     )

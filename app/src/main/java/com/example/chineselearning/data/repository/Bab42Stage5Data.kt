@@ -117,7 +117,7 @@ val bab42Stage5Part1Exercises = listOf(
         targetPinyin = "Shēntǐ bùshūfu kěyǐ qǐngjià",
         targetTranslation = "Kalau kurang enak badan boleh izin cuti.",
         sentenceWithBlank = "Kalau kurang enak badan boleh izin cuti. (arti 请假 = ________)",
-        options = listOf("izin cuti", "ruang kantor", "rekan kerja", "manajer"),
+        options = listOf("izin cuti", "manajer", "rekan kerja", "ruang kantor"),
         correctAnswer = "izin cuti",
         audioToSpeak = "身体不舒服可以请假。"
     ),
@@ -128,7 +128,7 @@ val bab42Stage5Part1Exercises = listOf(
         targetTranslation = "Kalau kurang enak badan boleh izin cuti.",
         targetHanzi = "身体 不舒服 可以 请假",
         targetPinyin = "Shēntǐ bùshūfu kěyǐ qǐngjià",
-        wordChips = listOf("身体:Shēntǐ", "不舒服:bùshūfu", "可以:kěyǐ", "请假:qǐngjià"),
+        wordChips = listOf("请假:qǐngjià", "可以:kěyǐ", "身体:Shēntǐ", "不舒服:bùshūfu"),
         correctAnswer = "身体,不舒服,可以,请假",
         illustrationRes = 0,
         audioToSpeak = "身体不舒服可以请假。"
@@ -140,7 +140,7 @@ val bab42Stage5Part1Exercises = listOf(
         targetTranslation = "Pelayanan hotel ini sungguh sangat baik.",
         targetHanzi = "这家 酒店 服务 真 周到",
         targetPinyin = "Zhèjiā jiǔdiàn fúwù zhēn zhōudào",
-        wordChips = listOf("这家:Zhèjiā", "酒店:jiǔdiàn", "服务:fúwù", "真:zhēn", "周到:zhōudào"),
+        wordChips = listOf("服务:fúwù", "周到:zhōudào", "这家:Zhèjiā", "真:zhēn", "酒店:jiǔdiàn"),
         correctAnswer = "这家,酒店,服务,真,周到",
         audioToSpeak = "这家酒店服务真周到。"
     )
@@ -255,7 +255,7 @@ val bab42Stage5Part2Exercises = listOf(
         targetPinyin = "Niándǐwǒ dǎsuànshēnqǐng sāntiānniánjià hǎohāo xiūjiàpéi jiārén",
         targetTranslation = "Akhir tahun saya berencana mengajukan tiga hari cuti tahunan menemani keluarga.",
         sentenceWithBlank = "Akhir tahun saya berencana mengajukan tiga hari cuti tahunan menemani keluarga. (arti 休假 = ________)",
-        options = listOf("berlibur cuti", "ruang kantor", "rekan kerja", "manajer"),
+        options = listOf("ruang kantor", "rekan kerja", "berlibur cuti", "manajer"),
         correctAnswer = "berlibur cuti",
         audioToSpeak = "年底我打算申请三天年假好好休假陪家人。"
     ),
@@ -266,7 +266,7 @@ val bab42Stage5Part2Exercises = listOf(
         targetTranslation = "Akhir tahun saya berencana mengajukan tiga hari cuti tahunan menemani keluarga.",
         targetHanzi = "年底我 打算申请 三天年假 好好 休假陪 家人",
         targetPinyin = "Niándǐwǒ dǎsuànshēnqǐng sāntiānniánjià hǎohāo xiūjiàpéi jiārén",
-        wordChips = listOf("年底我:Niándǐwǒ", "打算申请:dǎsuànshēnqǐng", "三天年假:sāntiānniánjià", "好好:hǎohāo", "休假陪:xiūjiàpéi", "家人:jiārén"),
+        wordChips = listOf("家人:jiārén", "打算申请:dǎsuànshēnqǐng", "年底我:Niándǐwǒ", "三天年假:sāntiānniánjià", "休假陪:xiūjiàpéi", "好好:hǎohāo"),
         correctAnswer = "年底我,打算申请,三天年假,好好,休假陪,家人",
         illustrationRes = 0,
         audioToSpeak = "年底我打算申请三天年假好好休假陪家人。"
@@ -278,7 +278,7 @@ val bab42Stage5Part2Exercises = listOf(
         targetTranslation = "Pelayanan yang tulus dan sabar membuat pelanggan merasa seperti di rumah sendiri.",
         targetHanzi = "真诚 耐心的 服务能让 顾客 感到 宾至如归",
         targetPinyin = "Zhēnchéng nàixīnde fúwùnéngràng gùkè gǎndào bīnzhìrúguī",
-        wordChips = listOf("真诚:Zhēnchéng", "耐心的:nàixīnde", "服务能让:fúwùnéngràng", "顾客:gùkè", "感到:gǎndào", "宾至如归:bīnzhìrúguī"),
+        wordChips = listOf("耐心的:nàixīnde", "感到:gǎndào", "顾客:gùkè", "真诚:Zhēnchéng", "宾至如归:bīnzhìrúguī", "服务能让:fúwùnéngràng"),
         correctAnswer = "真诚,耐心的,服务能让,顾客,感到,宾至如归",
         audioToSpeak = "真诚耐心的服务能让顾客感到宾至如归。"
     )

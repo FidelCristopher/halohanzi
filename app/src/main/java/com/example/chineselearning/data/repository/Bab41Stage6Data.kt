@@ -117,7 +117,7 @@ val bab41Stage6Part1Exercises = listOf(
         targetPinyin = "Tā de Hànyǔ shuǐpíng hěngāo",
         targetTranslation = "Tingkat kemahiran Mandarinnya sangat tinggi.",
         sentenceWithBlank = "Tingkat kemahiran Mandarinnya sangat tinggi. (arti 水平 = ________)",
-        options = listOf("tingkat kemahiran", "bahasa", "kamus bahasa", "kalimat (satuan)"),
+        options = listOf("kamus bahasa", "bahasa", "tingkat kemahiran", "kalimat (satuan)"),
         correctAnswer = "tingkat kemahiran",
         audioToSpeak = "她的汉语水平很高。"
     ),
@@ -128,7 +128,7 @@ val bab41Stage6Part1Exercises = listOf(
         targetTranslation = "Tingkat kemahiran Mandarinnya sangat tinggi.",
         targetHanzi = "她 的 汉语 水平 很高",
         targetPinyin = "Tā de Hànyǔ shuǐpíng hěngāo",
-        wordChips = listOf("她:Tā", "的:de", "汉语:Hànyǔ", "水平:shuǐpíng", "很高:hěngāo"),
+        wordChips = listOf("很高:hěngāo", "水平:shuǐpíng", "的:de", "她:Tā", "汉语:Hànyǔ"),
         correctAnswer = "她,的,汉语,水平,很高",
         illustrationRes = 0,
         audioToSpeak = "她的汉语水平很高。"
@@ -140,7 +140,7 @@ val bab41Stage6Part1Exercises = listOf(
         targetTranslation = "Setiap hari rutin berlatih menulis aksara Hanzi.",
         targetHanzi = "每天 坚持 练习 写 汉字",
         targetPinyin = "Měitiān jiānchí liànxí xiě Hànzì",
-        wordChips = listOf("每天:Měitiān", "坚持:jiānchí", "练习:liànxí", "写:xiě", "汉字:Hànzì"),
+        wordChips = listOf("汉字:Hànzì", "写:xiě", "练习:liànxí", "坚持:jiānchí", "每天:Měitiān"),
         correctAnswer = "每天,坚持,练习,写,汉字",
         audioToSpeak = "每天坚持练习写汉字。"
     )
@@ -255,7 +255,7 @@ val bab41Stage6Part2Exercises = listOf(
         targetPinyin = "Xiǎngliànhǎo kǒuyǔzuì zhòngyàode jiùshìgǎnkāikǒu búyàopà shuōcuò",
         targetTranslation = "Ingin melatih berbicara paling penting berani buka mulut jangan takut salah.",
         sentenceWithBlank = "Ingin melatih berbicara paling penting berani buka mulut jangan takut salah. (arti 练 = ________)",
-        options = listOf("melatih", "bahasa", "kamus bahasa", "kalimat (satuan)"),
+        options = listOf("melatih", "kalimat (satuan)", "kamus bahasa", "bahasa"),
         correctAnswer = "melatih",
         audioToSpeak = "想练好口语最重要的就是敢开口不要怕说错。"
     ),
@@ -266,7 +266,7 @@ val bab41Stage6Part2Exercises = listOf(
         targetTranslation = "Ingin melatih berbicara paling penting berani buka mulut jangan takut salah.",
         targetHanzi = "想练好 口语最 重要的 就是敢开口 不要怕 说错",
         targetPinyin = "Xiǎngliànhǎo kǒuyǔzuì zhòngyàode jiùshìgǎnkāikǒu búyàopà shuōcuò",
-        wordChips = listOf("想练好:Xiǎngliànhǎo", "口语最:kǒuyǔzuì", "重要的:zhòngyàode", "就是敢开口:jiùshìgǎnkāikǒu", "不要怕:búyàopà", "说错:shuōcuò"),
+        wordChips = listOf("口语最:kǒuyǔzuì", "就是敢开口:jiùshìgǎnkāikǒu", "不要怕:búyàopà", "想练好:Xiǎngliànhǎo", "重要的:zhòngyàode", "说错:shuōcuò"),
         correctAnswer = "想练好,口语最,重要的,就是敢开口,不要怕,说错",
         illustrationRes = 0,
         audioToSpeak = "想练好口语最重要的就是敢开口不要怕说错。"
@@ -278,7 +278,7 @@ val bab41Stage6Part2Exercises = listOf(
         targetTranslation = "Banyak latihan soal asli membantu mengukur tingkat kemahiran saat ini.",
         targetHanzi = "多做真题 练习 能帮你 准确测出 目前的 水平",
         targetPinyin = "Duōzuòzhēntí liànxí néngbāngnǐ zhǔnquècèchū mùqiánde shuǐpíng",
-        wordChips = listOf("多做真题:Duōzuòzhēntí", "练习:liànxí", "能帮你:néngbāngnǐ", "准确测出:zhǔnquècèchū", "目前的:mùqiánde", "水平:shuǐpíng"),
+        wordChips = listOf("目前的:mùqiánde", "能帮你:néngbāngnǐ", "练习:liànxí", "水平:shuǐpíng", "多做真题:Duōzuòzhēntí", "准确测出:zhǔnquècèchū"),
         correctAnswer = "多做真题,练习,能帮你,准确测出,目前的,水平",
         audioToSpeak = "多做真题练习能帮你准确测出目前的水平。"
     )

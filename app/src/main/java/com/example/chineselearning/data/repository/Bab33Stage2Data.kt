@@ -117,7 +117,7 @@ val bab33Stage2Part1Exercises = listOf(
         targetPinyin = "Zhètiáo kùzi yǒudiǎnr duǎn",
         targetTranslation = "Celana ini agak kependekan.",
         sentenceWithBlank = "Celana ini agak kependekan. (arti 短 = ________)",
-        options = listOf("pendek (ukuran", "kemeja", "mantel panjang", "baju atasan"),
+        options = listOf("kemeja", "pendek (ukuran", "mantel panjang", "baju atasan"),
         correctAnswer = "pendek (ukuran",
         audioToSpeak = "这条裤子有点儿短。"
     ),
@@ -128,7 +128,7 @@ val bab33Stage2Part1Exercises = listOf(
         targetTranslation = "Celana ini agak kependekan.",
         targetHanzi = "这条 裤子 有点儿 短",
         targetPinyin = "Zhètiáo kùzi yǒudiǎnr duǎn",
-        wordChips = listOf("这条:Zhètiáo", "裤子:kùzi", "有点儿:yǒudiǎnr", "短:duǎn"),
+        wordChips = listOf("有点儿:yǒudiǎnr", "裤子:kùzi", "这条:Zhètiáo", "短:duǎn"),
         correctAnswer = "这条,裤子,有点儿,短",
         illustrationRes = 0,
         audioToSpeak = "这条裤子有点儿短。"
@@ -140,7 +140,7 @@ val bab33Stage2Part1Exercises = listOf(
         targetTranslation = "Musim panas memakai celana pendek sangat sejuk.",
         targetHanzi = "夏天 穿 短裤 很 凉快",
         targetPinyin = "Xiàtiān chuān duǎnkù hěn liángkuai",
-        wordChips = listOf("夏天:Xiàtiān", "穿:chuān", "短裤:duǎnkù", "很:hěn", "凉快:liángkuai"),
+        wordChips = listOf("夏天:Xiàtiān", "很:hěn", "短裤:duǎnkù", "凉快:liángkuai", "穿:chuān"),
         correctAnswer = "夏天,穿,短裤,很,凉快",
         audioToSpeak = "夏天穿短裤很凉快。"
     )
@@ -255,7 +255,7 @@ val bab33Stage2Part2Exercises = listOf(
         targetPinyin = "Mèimeichuānzhe xīnmǎide suìhuā qúnzi fēicháng kāixīn",
         targetTranslation = "Adik mengenakan rok bermotif bunga yang baru dibeli dengan gembira.",
         sentenceWithBlank = "Adik mengenakan rok bermotif bunga yang baru dibeli dengan gembira. (arti 裙子 = ________)",
-        options = listOf("rok", "kemeja", "mantel panjang", "baju atasan"),
+        options = listOf("rok", "kemeja", "baju atasan", "mantel panjang"),
         correctAnswer = "rok",
         audioToSpeak = "妹妹穿着新买的碎花裙子非常开心。"
     ),
@@ -266,7 +266,7 @@ val bab33Stage2Part2Exercises = listOf(
         targetTranslation = "Adik mengenakan rok bermotif bunga yang baru dibeli dengan gembira.",
         targetHanzi = "妹妹穿着 新买的 碎花 裙子 非常 开心",
         targetPinyin = "Mèimeichuānzhe xīnmǎide suìhuā qúnzi fēicháng kāixīn",
-        wordChips = listOf("妹妹穿着:Mèimeichuānzhe", "新买的:xīnmǎide", "碎花:suìhuā", "裙子:qúnzi", "非常:fēicháng", "开心:kāixīn"),
+        wordChips = listOf("妹妹穿着:Mèimeichuānzhe", "新买的:xīnmǎide", "非常:fēicháng", "碎花:suìhuā", "开心:kāixīn", "裙子:qúnzi"),
         correctAnswer = "妹妹穿着,新买的,碎花,裙子,非常,开心",
         illustrationRes = 0,
         audioToSpeak = "妹妹穿着新买的碎花裙子非常开心。"
@@ -278,7 +278,7 @@ val bab33Stage2Part2Exercises = listOf(
         targetTranslation = "Pergi wisata ke pantai ingat bawa beberapa celana pendek yang nyaman.",
         targetHanzi = "去海边 旅游记得 带上 几条 舒适的 短裤",
         targetPinyin = "Qùhǎibiān lǚyóujìde dàishàng jǐtiáo shūshìde duǎnkù",
-        wordChips = listOf("去海边:Qùhǎibiān", "旅游记得:lǚyóujìde", "带上:dàishàng", "几条:jǐtiáo", "舒适的:shūshìde", "短裤:duǎnkù"),
+        wordChips = listOf("旅游记得:lǚyóujìde", "几条:jǐtiáo", "带上:dàishàng", "舒适的:shūshìde", "去海边:Qùhǎibiān", "短裤:duǎnkù"),
         correctAnswer = "去海边,旅游记得,带上,几条,舒适的,短裤",
         audioToSpeak = "去海边旅游记得带上几条舒适的短裤。"
     )

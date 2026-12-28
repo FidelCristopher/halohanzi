@@ -117,7 +117,7 @@ val bab49Stage7Part1Exercises = listOf(
         targetPinyin = "Tiān yīnle hǎoxiàng yào xiàyǔ",
         targetTranslation = "Langit mendung, tampaknya mau turun hujan.",
         sentenceWithBlank = "Langit mendung, tampaknya mau turun hujan. (arti 好像 = ________)",
-        options = listOf("tampaknya", "angin", "bertiup kencang", "sejuk"),
+        options = listOf("tampaknya", "bertiup kencang", "sejuk", "angin"),
         correctAnswer = "tampaknya",
         audioToSpeak = "天阴了好像要下雨。"
     ),
@@ -128,7 +128,7 @@ val bab49Stage7Part1Exercises = listOf(
         targetTranslation = "Langit mendung, tampaknya mau turun hujan.",
         targetHanzi = "天 阴了 好像 要 下雨",
         targetPinyin = "Tiān yīnle hǎoxiàng yào xiàyǔ",
-        wordChips = listOf("天:Tiān", "阴了:yīnle", "好像:hǎoxiàng", "要:yào", "下雨:xiàyǔ"),
+        wordChips = listOf("天:Tiān", "下雨:xiàyǔ", "好像:hǎoxiàng", "阴了:yīnle", "要:yào"),
         correctAnswer = "天,阴了,好像,要,下雨",
         illustrationRes = 0,
         audioToSpeak = "天阴了好像要下雨。"
@@ -140,7 +140,7 @@ val bab49Stage7Part1Exercises = listOf(
         targetTranslation = "Rupanya hari ini sangat cocok untuk piknik.",
         targetHanzi = "看来 今天 很 适合 郊游",
         targetPinyin = "Kànlái jīntiān hěn shìhé jiāoyóu",
-        wordChips = listOf("看来:Kànlái", "今天:jīntiān", "很:hěn", "适合:shìhé", "郊游:jiāoyóu"),
+        wordChips = listOf("今天:jīntiān", "适合:shìhé", "很:hěn", "看来:Kànlái", "郊游:jiāoyóu"),
         correctAnswer = "看来,今天,很,适合,郊游",
         audioToSpeak = "看来今天很适合郊游。"
     )
@@ -255,7 +255,7 @@ val bab49Stage7Part2Exercises = listOf(
         targetPinyin = "Chuāngwàiwūyún yuèjùyuèduō kànláizhèchǎng dàyǔmǎshàng jiùyàoxià xiàláile",
         targetTranslation = "Awan gelap di luar makin berkumpul, rupanya hujan deras segera turun.",
         sentenceWithBlank = "Awan gelap di luar makin berkumpul, rupanya hujan deras segera turun. (arti 好像 = ________)",
-        options = listOf("tampaknya", "angin", "bertiup kencang", "sejuk"),
+        options = listOf("bertiup kencang", "angin", "sejuk", "tampaknya"),
         correctAnswer = "tampaknya",
         audioToSpeak = "窗外乌云越聚越多看来这场大雨马上就要下下来了。"
     ),
@@ -266,7 +266,7 @@ val bab49Stage7Part2Exercises = listOf(
         targetTranslation = "Awan gelap di luar makin berkumpul, rupanya hujan deras segera turun.",
         targetHanzi = "窗外乌云 越聚越多 看来这场 大雨马上 就要下 下来了",
         targetPinyin = "Chuāngwàiwūyún yuèjùyuèduō kànláizhèchǎng dàyǔmǎshàng jiùyàoxià xiàláile",
-        wordChips = listOf("窗外乌云:Chuāngwàiwūyún", "越聚越多:yuèjùyuèduō", "看来这场:kànláizhèchǎng", "大雨马上:dàyǔmǎshàng", "就要下:jiùyàoxià", "下来了:xiàláile"),
+        wordChips = listOf("就要下:jiùyàoxià", "下来了:xiàláile", "越聚越多:yuèjùyuèduō", "看来这场:kànláizhèchǎng", "窗外乌云:Chuāngwàiwūyún", "大雨马上:dàyǔmǎshàng"),
         correctAnswer = "窗外乌云,越聚越多,看来这场,大雨马上,就要下,下来了",
         illustrationRes = 0,
         audioToSpeak = "窗外乌云越聚越多看来这场大雨马上就要下下来了。"
@@ -278,7 +278,7 @@ val bab49Stage7Part2Exercises = listOf(
         targetTranslation = "Awan putih di kejauhan seolah kawanan domba melayang pelan di langit biru.",
         targetHanzi = "远处的 白云好像 一群 绵羊在 蓝天上 慢慢飘动",
         targetPinyin = "Yuǎnchùde báiyúnhǎoxiàng yìqún miányángzài lántiānshàng mànmànpiāodòng",
-        wordChips = listOf("远处的:Yuǎnchùde", "白云好像:báiyúnhǎoxiàng", "一群:yìqún", "绵羊在:miányángzài", "蓝天上:lántiānshàng", "慢慢飘动:mànmànpiāodòng"),
+        wordChips = listOf("绵羊在:miányángzài", "蓝天上:lántiānshàng", "慢慢飘动:mànmànpiāodòng", "一群:yìqún", "白云好像:báiyúnhǎoxiàng", "远处的:Yuǎnchùde"),
         correctAnswer = "远处的,白云好像,一群,绵羊在,蓝天上,慢慢飘动",
         audioToSpeak = "远处的白云好像一群绵羊在蓝天上慢慢飘动。"
     )

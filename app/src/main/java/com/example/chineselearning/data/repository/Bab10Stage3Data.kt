@@ -117,7 +117,7 @@ val bab10Stage3Part1Exercises = listOf(
         targetPinyin = "Kāichē qǐng zhùyì ānquán",
         targetTranslation = "Saat menyetir harap perhatikan keselamatan.",
         sentenceWithBlank = "Saat menyetir harap perhatikan keselamatan. (arti 开车 = ________)",
-        options = listOf("menyetir mobil", "kendaraan", "naik", "taksi"),
+        options = listOf("naik", "menyetir mobil", "taksi", "kendaraan"),
         correctAnswer = "menyetir mobil",
         audioToSpeak = "开车请注意安全。"
     ),
@@ -128,7 +128,7 @@ val bab10Stage3Part1Exercises = listOf(
         targetTranslation = "Saat menyetir harap perhatikan keselamatan.",
         targetHanzi = "开车 请 注意 安全",
         targetPinyin = "Kāichē qǐng zhùyì ānquán",
-        wordChips = listOf("开车:Kāichē", "请:qǐng", "注意:zhùyì", "安全:ānquán"),
+        wordChips = listOf("请:qǐng", "开车:Kāichē", "注意:zhùyì", "安全:ānquán"),
         correctAnswer = "开车,请,注意,安全",
         illustrationRes = 0,
         audioToSpeak = "开车请注意安全。"
@@ -140,7 +140,7 @@ val bab10Stage3Part1Exercises = listOf(
         targetTranslation = "Saya pergi naik kereta api.",
         targetHanzi = "我 坐 火车 去",
         targetPinyin = "Wǒ zuò huǒchē qù",
-        wordChips = listOf("我:Wǒ", "坐:zuò", "火车:huǒchē", "去:qù"),
+        wordChips = listOf("去:qù", "我:Wǒ", "坐:zuò", "火车:huǒchē"),
         correctAnswer = "我,坐,火车,去",
         audioToSpeak = "我坐火车去。"
     )
@@ -255,7 +255,7 @@ val bab10Stage3Part2Exercises = listOf(
         targetPinyin = "Bàba měitiān kāichē sòng dìdi shàngxué",
         targetTranslation = "Ayah setiap hari menyetir mengantar adik ke sekolah.",
         sentenceWithBlank = "Ayah setiap hari menyetir mengantar adik ke sekolah. (arti 开车 = ________)",
-        options = listOf("menyetir mobil", "kendaraan", "naik", "taksi"),
+        options = listOf("menyetir mobil", "naik", "taksi", "kendaraan"),
         correctAnswer = "menyetir mobil",
         audioToSpeak = "爸爸每天开车送弟弟上学。"
     ),
@@ -266,7 +266,7 @@ val bab10Stage3Part2Exercises = listOf(
         targetTranslation = "Ayah setiap hari menyetir mengantar adik ke sekolah.",
         targetHanzi = "爸爸 每天 开车 送 弟弟 上学",
         targetPinyin = "Bàba měitiān kāichē sòng dìdi shàngxué",
-        wordChips = listOf("爸爸:Bàba", "每天:měitiān", "开车:kāichē", "送:sòng", "弟弟:dìdi", "上学:shàngxué"),
+        wordChips = listOf("开车:kāichē", "弟弟:dìdi", "每天:měitiān", "爸爸:Bàba", "上学:shàngxué", "送:sòng"),
         correctAnswer = "爸爸,每天,开车,送,弟弟,上学",
         illustrationRes = 0,
         audioToSpeak = "爸爸每天开车送弟弟上学。"
@@ -278,7 +278,7 @@ val bab10Stage3Part2Exercises = listOf(
         targetTranslation = "Naik kereta ke Shanghai hanya butuh dua jam.",
         targetHanzi = "坐火车 去 上海 只要 两 小时",
         targetPinyin = "Zuòhuǒchē qù Shànghǎi zhǐyào liǎng xiǎoshí",
-        wordChips = listOf("坐火车:Zuòhuǒchē", "去:qù", "上海:Shànghǎi", "只要:zhǐyào", "两:liǎng", "小时:xiǎoshí"),
+        wordChips = listOf("只要:zhǐyào", "小时:xiǎoshí", "上海:Shànghǎi", "坐火车:Zuòhuǒchē", "去:qù", "两:liǎng"),
         correctAnswer = "坐火车,去,上海,只要,两,小时",
         audioToSpeak = "坐火车去上海只要两小时。"
     )

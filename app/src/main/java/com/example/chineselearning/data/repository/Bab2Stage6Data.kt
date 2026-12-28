@@ -117,7 +117,7 @@ val bab2Stage6Part1Exercises = listOf(
         targetPinyin = "Wǒmen línjū hěn rèqíng",
         targetTranslation = "Tetangga kami sangat ramah.",
         sentenceWithBlank = "Tetangga kami sangat ramah. (arti 邻居 = ________)",
-        options = listOf("tetangga", "teman sekelas", "teman", "akhiran jamak"),
+        options = listOf("akhiran jamak", "teman sekelas", "teman", "tetangga"),
         correctAnswer = "tetangga",
         audioToSpeak = "我们邻居很热情。"
     ),
@@ -128,7 +128,7 @@ val bab2Stage6Part1Exercises = listOf(
         targetTranslation = "Tetangga kami sangat ramah.",
         targetHanzi = "我们 邻居 很 热情",
         targetPinyin = "Wǒmen línjū hěn rèqíng",
-        wordChips = listOf("我们:Wǒmen", "邻居:línjū", "很:hěn", "热情:rèqíng"),
+        wordChips = listOf("邻居:línjū", "很:hěn", "热情:rèqíng", "我们:Wǒmen"),
         correctAnswer = "我们,邻居,很,热情",
         illustrationRes = 0,
         audioToSpeak = "我们邻居很热情。"
@@ -140,7 +140,7 @@ val bab2Stage6Part1Exercises = listOf(
         targetTranslation = "Teman sekamar saya orang Tiongkok.",
         targetHanzi = "我 室友 是 中国人",
         targetPinyin = "Wǒ shìyǒu shì Zhōngguórén",
-        wordChips = listOf("我:Wǒ", "室友:shìyǒu", "是:shì", "中国人:Zhōngguórén"),
+        wordChips = listOf("是:shì", "室友:shìyǒu", "中国人:Zhōngguórén", "我:Wǒ"),
         correctAnswer = "我,室友,是,中国人",
         audioToSpeak = "我室友是中国人。"
     )
@@ -255,7 +255,7 @@ val bab2Stage6Part2Exercises = listOf(
         targetPinyin = "Zhèwèi wǎngyǒu jīngcháng bāngwǒ liàn Zhōngwén",
         targetTranslation = "Teman online ini sering membantu saya berlatih Mandarin.",
         sentenceWithBlank = "Teman online ini sering membantu saya berlatih Mandarin. (arti 网友 = ________)",
-        options = listOf("teman internet", "teman sekelas", "teman", "akhiran jamak"),
+        options = listOf("teman", "teman sekelas", "akhiran jamak", "teman internet"),
         correctAnswer = "teman internet",
         audioToSpeak = "这位网友经常帮我练中文。"
     ),
@@ -266,7 +266,7 @@ val bab2Stage6Part2Exercises = listOf(
         targetTranslation = "Teman online ini sering membantu saya berlatih Mandarin.",
         targetHanzi = "这位 网友 经常 帮我 练 中文",
         targetPinyin = "Zhèwèi wǎngyǒu jīngcháng bāngwǒ liàn Zhōngwén",
-        wordChips = listOf("这位:Zhèwèi", "网友:wǎngyǒu", "经常:jīngcháng", "帮我:bāngwǒ", "练:liàn", "中文:Zhōngwén"),
+        wordChips = listOf("中文:Zhōngwén", "经常:jīngcháng", "这位:Zhèwèi", "帮我:bāngwǒ", "练:liàn", "网友:wǎngyǒu"),
         correctAnswer = "这位,网友,经常,帮我,练,中文",
         illustrationRes = 0,
         audioToSpeak = "这位网友经常帮我练中文。"
@@ -278,7 +278,7 @@ val bab2Stage6Part2Exercises = listOf(
         targetTranslation = "Teman sekamar dan tetangga saya semuanya sangat ramah.",
         targetHanzi = "我的 室友 和 邻居 都很 友好",
         targetPinyin = "Wǒde shìyǒu hé línjū dōuhěn yǒuhǎo",
-        wordChips = listOf("我的:Wǒde", "室友:shìyǒu", "和:hé", "邻居:línjū", "都很:dōuhěn", "友好:yǒuhǎo"),
+        wordChips = listOf("和:hé", "都很:dōuhěn", "我的:Wǒde", "友好:yǒuhǎo", "邻居:línjū", "室友:shìyǒu"),
         correctAnswer = "我的,室友,和,邻居,都很,友好",
         audioToSpeak = "我的室友和邻居都很友好。"
     )

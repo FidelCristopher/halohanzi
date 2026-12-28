@@ -134,7 +134,7 @@ val bab95Stage4Part1Exercises = listOf(
         targetTranslation = "Beruang ini sangat lucu.",
         targetHanzi = "这 只 熊 很 可爱。",
         targetPinyin = "Zhè zhī xióng hěn kě'ài.",
-        wordChips = listOf("这:Zhè", "只:zhī", "熊:xióng", "很:hěn", "可爱。:kě'ài."),
+        wordChips = listOf("很:hěn", "可爱。:kě'ài.", "熊:xióng", "这:Zhè", "只:zhī"),
         correctAnswer = "这,只,熊,很,可爱。",
         audioToSpeak = "这只熊很可爱。"
     )
@@ -255,7 +255,7 @@ val bab95Stage4Part2Exercises = listOf(
         targetTranslation = "Semua hewan membutuhkan makanan yang cukup.",
         targetHanzi = "动物 都 需要 足够 的 食物。",
         targetPinyin = "Dòngwù dōu xūyào zúgòu de shíwù.",
-        wordChips = listOf("动物:Dòngwù", "都:dōu", "需要:xūyào", "足够:zúgòu", "的:de", "食物。:shíwù."),
+        wordChips = listOf("都:dōu", "动物:Dòngwù", "足够:zúgòu", "的:de", "需要:xūyào", "食物。:shíwù."),
         correctAnswer = "动物,都,需要,足够,的,食物。",
         illustrationRes = 0,
         audioToSpeak = "动物都需要足够的食物。"
@@ -268,7 +268,7 @@ val bab95Stage4Part2Exercises = listOf(
         targetTranslation = "Harimau mencari makanan di dalam hutan.",
         targetHanzi = "老虎 在 树林 里 找 食物。",
         targetPinyin = "Lǎohǔ zài shùlín lǐ zhǎo shíwù.",
-        wordChips = listOf("老虎:Lǎohǔ", "在:zài", "树林:shùlín", "里:lǐ", "找:zhǎo", "食物。:shíwù."),
+        wordChips = listOf("老虎:Lǎohǔ", "里:lǐ", "食物。:shíwù.", "在:zài", "找:zhǎo", "树林:shùlín"),
         correctAnswer = "老虎,在,树林,里,找,食物。",
         audioToSpeak = "老虎在树林里找食物。"
     )

@@ -117,7 +117,7 @@ val bab39Stage2Part1Exercises = listOf(
         targetPinyin = "Jiālǐ jīntiān lái kèrén le",
         targetTranslation = "Hari ini ada tamu datang ke rumah.",
         sentenceWithBlank = "Hari ini ada tamu datang ke rumah. (arti 客人 = ________)",
-        options = listOf("tamu", "hotel", "paspor", "wisatawan"),
+        options = listOf("paspor", "hotel", "tamu", "wisatawan"),
         correctAnswer = "tamu",
         audioToSpeak = "家里今天来客人了。"
     ),
@@ -128,7 +128,7 @@ val bab39Stage2Part1Exercises = listOf(
         targetTranslation = "Hari ini ada tamu datang ke rumah.",
         targetHanzi = "家里 今天 来 客人 了",
         targetPinyin = "Jiālǐ jīntiān lái kèrén le",
-        wordChips = listOf("家里:Jiālǐ", "今天:jīntiān", "来:lái", "客人:kèrén", "了:le"),
+        wordChips = listOf("来:lái", "家里:Jiālǐ", "了:le", "今天:jīntiān", "客人:kèrén"),
         correctAnswer = "家里,今天,来,客人,了",
         illustrationRes = 0,
         audioToSpeak = "家里今天来客人了。"
@@ -140,7 +140,7 @@ val bab39Stage2Part1Exercises = listOf(
         targetTranslation = "Makan malam hari ini saya yang traktir.",
         targetHanzi = "今天 晚餐 我 请客",
         targetPinyin = "Jīntiān wǎncān wǒ qǐngkè",
-        wordChips = listOf("今天:Jīntiān", "晚餐:wǎncān", "我:wǒ", "请客:qǐngkè"),
+        wordChips = listOf("我:wǒ", "晚餐:wǎncān", "今天:Jīntiān", "请客:qǐngkè"),
         correctAnswer = "今天,晚餐,我,请客",
         audioToSpeak = "今天晚餐我请客。"
     )
@@ -255,7 +255,7 @@ val bab39Stage2Part2Exercises = listOf(
         targetPinyin = "Zhōumòhuānyíng nǐdài jiārénlái wǒmenxīnjiā zuòkè chīfàn",
         targetTranslation = "Akhir pekan silakan ajak keluarga bertamu dan makan di rumah baru kami.",
         sentenceWithBlank = "Akhir pekan silakan ajak keluarga bertamu dan makan di rumah baru kami. (arti 做客 = ________)",
-        options = listOf("bertamu", "hotel", "paspor", "wisatawan"),
+        options = listOf("paspor", "bertamu", "hotel", "wisatawan"),
         correctAnswer = "bertamu",
         audioToSpeak = "周末欢迎你带家人来我们新家做客吃饭。"
     ),
@@ -266,7 +266,7 @@ val bab39Stage2Part2Exercises = listOf(
         targetTranslation = "Akhir pekan silakan ajak keluarga bertamu dan makan di rumah baru kami.",
         targetHanzi = "周末欢迎 你带 家人来 我们新家 做客 吃饭",
         targetPinyin = "Zhōumòhuānyíng nǐdài jiārénlái wǒmenxīnjiā zuòkè chīfàn",
-        wordChips = listOf("周末欢迎:Zhōumòhuānyíng", "你带:nǐdài", "家人来:jiārénlái", "我们新家:wǒmenxīnjiā", "做客:zuòkè", "吃饭:chīfàn"),
+        wordChips = listOf("周末欢迎:Zhōumòhuānyíng", "吃饭:chīfàn", "我们新家:wǒmenxīnjiā", "家人来:jiārénlái", "你带:nǐdài", "做客:zuòkè"),
         correctAnswer = "周末欢迎,你带,家人来,我们新家,做客,吃饭",
         illustrationRes = 0,
         audioToSpeak = "周末欢迎你带家人来我们新家做客吃饭。"
@@ -278,7 +278,7 @@ val bab39Stage2Part2Exercises = listOf(
         targetTranslation = "Merayakan promosi jabatanmu, makan malam bersama malam ini saya traktir.",
         targetHanzi = "庆祝你 升职成功 今晚 大家 聚餐我 请客",
         targetPinyin = "Qìngzhùnǐ shēngzhíchénggōng jīnwǎn dàjiā jùcānwǒ qǐngkè",
-        wordChips = listOf("庆祝你:Qìngzhùnǐ", "升职成功:shēngzhíchénggōng", "今晚:jīnwǎn", "大家:dàjiā", "聚餐我:jùcānwǒ", "请客:qǐngkè"),
+        wordChips = listOf("请客:qǐngkè", "聚餐我:jùcānwǒ", "升职成功:shēngzhíchénggōng", "大家:dàjiā", "庆祝你:Qìngzhùnǐ", "今晚:jīnwǎn"),
         correctAnswer = "庆祝你,升职成功,今晚,大家,聚餐我,请客",
         audioToSpeak = "庆祝你升职成功今晚大家聚餐我请客。"
     )

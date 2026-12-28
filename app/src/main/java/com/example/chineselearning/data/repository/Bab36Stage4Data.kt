@@ -117,7 +117,7 @@ val bab36Stage4Part1Exercises = listOf(
         targetPinyin = "Jíhé dìdiǎn zài xiàoménkǒu",
         targetTranslation = "Titik kumpul ada di depan gerbang sekolah.",
         sentenceWithBlank = "Titik kumpul ada di depan gerbang sekolah. (arti 地点 = ________)",
-        options = listOf("lokasi", "di sekitar", "kompleks perumahan", "tangga"),
+        options = listOf("lokasi", "tangga", "di sekitar", "kompleks perumahan"),
         correctAnswer = "lokasi",
         audioToSpeak = "集合地点在校门口。"
     ),
@@ -128,7 +128,7 @@ val bab36Stage4Part1Exercises = listOf(
         targetTranslation = "Titik kumpul ada di depan gerbang sekolah.",
         targetHanzi = "集合 地点 在 校门口",
         targetPinyin = "Jíhé dìdiǎn zài xiàoménkǒu",
-        wordChips = listOf("集合:Jíhé", "地点:dìdiǎn", "在:zài", "校门口:xiàoménkǒu"),
+        wordChips = listOf("地点:dìdiǎn", "集合:Jíhé", "校门口:xiàoménkǒu", "在:zài"),
         correctAnswer = "集合,地点,在,校门口",
         illustrationRes = 0,
         audioToSpeak = "集合地点在校门口。"
@@ -140,7 +140,7 @@ val bab36Stage4Part1Exercises = listOf(
         targetTranslation = "Di tengah kompleks ada sebuah taman bunga.",
         targetHanzi = "小区 中心 有 个 花园",
         targetPinyin = "Xiǎoqū zhōngxīn yǒu gè huāyuán",
-        wordChips = listOf("小区:Xiǎoqū", "中心:zhōngxīn", "有:yǒu", "个:gè", "花园:huāyuán"),
+        wordChips = listOf("中心:zhōngxīn", "小区:Xiǎoqū", "有:yǒu", "花园:huāyuán", "个:gè"),
         correctAnswer = "小区,中心,有,个,花园",
         audioToSpeak = "小区中心有个花园。"
     )
@@ -255,7 +255,7 @@ val bab36Stage4Part2Exercises = listOf(
         targetPinyin = "Míngtiān huódòngde shíjiānhé dìdiǎnyǐjīng fāzài qúnlǐle",
         targetTranslation = "Waktu dan lokasi acara besok sudah dikirim di grup.",
         sentenceWithBlank = "Waktu dan lokasi acara besok sudah dikirim di grup. (arti 园 = ________)",
-        options = listOf("taman", "di sekitar", "kompleks perumahan", "tangga"),
+        options = listOf("taman", "kompleks perumahan", "tangga", "di sekitar"),
         correctAnswer = "taman",
         audioToSpeak = "明天活动的时间和地点已经发在群里了。"
     ),
@@ -266,7 +266,7 @@ val bab36Stage4Part2Exercises = listOf(
         targetTranslation = "Waktu dan lokasi acara besok sudah dikirim di grup.",
         targetHanzi = "明天 活动的 时间和 地点已经 发在 群里了",
         targetPinyin = "Míngtiān huódòngde shíjiānhé dìdiǎnyǐjīng fāzài qúnlǐle",
-        wordChips = listOf("明天:Míngtiān", "活动的:huódòngde", "时间和:shíjiānhé", "地点已经:dìdiǎnyǐjīng", "发在:fāzài", "群里了:qúnlǐle"),
+        wordChips = listOf("时间和:shíjiānhé", "发在:fāzài", "活动的:huódòngde", "地点已经:dìdiǎnyǐjīng", "群里了:qúnlǐle", "明天:Míngtiān"),
         correctAnswer = "明天,活动的,时间和,地点已经,发在,群里了",
         illustrationRes = 0,
         audioToSpeak = "明天活动的时间和地点已经发在群里了。"
@@ -278,7 +278,7 @@ val bab36Stage4Part2Exercises = listOf(
         targetTranslation = "Musim semi tiba, di kebun raya dan taman bunga bermekaran indah.",
         targetHanzi = "春天到了 植物 园和 花园里 百花 盛开",
         targetPinyin = "Chūntiāndàole zhíwù yuánhé huāyuánlǐ bǎihuā shèngkāi",
-        wordChips = listOf("春天到了:Chūntiāndàole", "植物:zhíwù", "园和:yuánhé", "花园里:huāyuánlǐ", "百花:bǎihuā", "盛开:shèngkāi"),
+        wordChips = listOf("百花:bǎihuā", "花园里:huāyuánlǐ", "植物:zhíwù", "春天到了:Chūntiāndàole", "园和:yuánhé", "盛开:shèngkāi"),
         correctAnswer = "春天到了,植物,园和,花园里,百花,盛开",
         audioToSpeak = "春天到了植物园和花园里百花盛开。"
     )

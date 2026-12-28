@@ -133,7 +133,7 @@ val bab107Stage4Part1Exercises = listOf(
         targetTranslation = "Jangan menipuku!",
         targetHanzi = "别 骗 我！",
         targetPinyin = "Bié piàn wǒ!",
-        wordChips = listOf("别:Bié", "骗:piàn", "我！:wǒ!"),
+        wordChips = listOf("我！:wǒ!", "别:Bié", "骗:piàn"),
         correctAnswer = "别,骗,我！",
         audioToSpeak = "别骗我！"
     )
@@ -223,7 +223,7 @@ val bab107Stage4Part2Exercises = listOf(
         targetTranslation = "Sesama teman baik tidak seharusnya saling menipu.",
         targetHanzi = "好朋友 之间 不 应该 骗 人。",
         targetPinyin = "Hǎopéngyou zhījiān bù yīnggāi piàn rén.",
-        wordChips = listOf("好朋友:Hǎopéngyou", "之间:zhījiān", "不:bù", "应该:yīnggāi", "骗:piàn", "人。:rén."),
+        wordChips = listOf("好朋友:Hǎopéngyou", "不:bù", "之间:zhījiān", "骗:piàn", "人。:rén.", "应该:yīnggāi"),
         correctAnswer = "好朋友,之间,不,应该,骗,人。",
         illustrationRes = 0,
         audioToSpeak = "好朋友之间不应该骗人。"
@@ -236,7 +236,7 @@ val bab107Stage4Part2Exercises = listOf(
         targetTranslation = "Anak anjing sangat peka terhadap suara.",
         targetHanzi = "小狗 对 声音 特别 敏感。",
         targetPinyin = "Xiǎogǒu duì shēngyīn tèbié mǐngǎn.",
-        wordChips = listOf("小狗:Xiǎogǒu", "对:duì", "声音:shēngyīn", "特别:tèbié", "敏感。:mǐngǎn."),
+        wordChips = listOf("敏感。:mǐngǎn.", "特别:tèbié", "小狗:Xiǎogǒu", "对:duì", "声音:shēngyīn"),
         correctAnswer = "小狗,对,声音,特别,敏感。",
         audioToSpeak = "小狗对声音特别敏感。"
     )

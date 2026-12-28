@@ -117,7 +117,7 @@ val bab1Stage3Part1Exercises = listOf(
         targetPinyin = "Nǐ shì nǎguó rén",
         targetTranslation = "Kamu orang negara mana?",
         sentenceWithBlank = "Kamu orang negara mana? (arti 你 = ________)",
-        options = listOf("kamu", "halo", "Indonesia", "pelajar"),
+        options = listOf("halo", "Indonesia", "kamu", "pelajar"),
         correctAnswer = "kamu",
         audioToSpeak = "你是哪国人。"
     ),
@@ -128,7 +128,7 @@ val bab1Stage3Part1Exercises = listOf(
         targetTranslation = "Kamu orang negara mana?",
         targetHanzi = "你 是 哪国 人",
         targetPinyin = "Nǐ shì nǎguó rén",
-        wordChips = listOf("你:Nǐ", "是:shì", "哪国:nǎguó", "人:rén"),
+        wordChips = listOf("你:Nǐ", "人:rén", "是:shì", "哪国:nǎguó"),
         correctAnswer = "你,是,哪国,人",
         illustrationRes = 0,
         audioToSpeak = "你是哪国人。"
@@ -140,7 +140,7 @@ val bab1Stage3Part1Exercises = listOf(
         targetTranslation = "Saya sangat suka Tiongkok.",
         targetHanzi = "我 很 喜欢 中国",
         targetPinyin = "Wǒ hěn xǐhuan Zhōngguó",
-        wordChips = listOf("我:Wǒ", "很:hěn", "喜欢:xǐhuan", "中国:Zhōngguó"),
+        wordChips = listOf("中国:Zhōngguó", "很:hěn", "我:Wǒ", "喜欢:xǐhuan"),
         correctAnswer = "我,很,喜欢,中国",
         audioToSpeak = "我很喜欢中国。"
     )
@@ -255,7 +255,7 @@ val bab1Stage3Part2Exercises = listOf(
         targetPinyin = "Nǐ shì Zhōngguó dàxué xuéshēng ma",
         targetTranslation = "Apakah kamu mahasiswa di Tiongkok?",
         sentenceWithBlank = "Apakah kamu mahasiswa di Tiongkok? (arti 你 = ________)",
-        options = listOf("kamu", "halo", "Indonesia", "pelajar"),
+        options = listOf("pelajar", "Indonesia", "halo", "kamu"),
         correctAnswer = "kamu",
         audioToSpeak = "你是中国大学学生吗。"
     ),
@@ -266,7 +266,7 @@ val bab1Stage3Part2Exercises = listOf(
         targetTranslation = "Apakah kamu mahasiswa di Tiongkok?",
         targetHanzi = "你 是 中国 大学 学生 吗",
         targetPinyin = "Nǐ shì Zhōngguó dàxué xuéshēng ma",
-        wordChips = listOf("你:Nǐ", "是:shì", "中国:Zhōngguó", "大学:dàxué", "学生:xuéshēng", "吗:ma"),
+        wordChips = listOf("吗:ma", "中国:Zhōngguó", "是:shì", "你:Nǐ", "学生:xuéshēng", "大学:dàxué"),
         correctAnswer = "你,是,中国,大学,学生,吗",
         illustrationRes = 0,
         audioToSpeak = "你是中国大学学生吗。"
@@ -278,7 +278,7 @@ val bab1Stage3Part2Exercises = listOf(
         targetTranslation = "Saya ingin pergi ke Tiongkok belajar bahasa Mandarin.",
         targetHanzi = "我 想 去 中国 学 中文",
         targetPinyin = "Wǒ xiǎng qù Zhōngguó xué Zhōngwén",
-        wordChips = listOf("我:Wǒ", "想:xiǎng", "去:qù", "中国:Zhōngguó", "学:xué", "中文:Zhōngwén"),
+        wordChips = listOf("学:xué", "中国:Zhōngguó", "想:xiǎng", "我:Wǒ", "去:qù", "中文:Zhōngwén"),
         correctAnswer = "我,想,去,中国,学,中文",
         audioToSpeak = "我想去中国学中文。"
     )

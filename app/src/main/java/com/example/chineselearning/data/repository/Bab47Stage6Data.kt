@@ -117,7 +117,7 @@ val bab47Stage6Part1Exercises = listOf(
         targetPinyin = "Zhègè xiǎopéngyou yòucōngming yòu lǐmào",
         targetTranslation = "Anak kecil ini selain cerdas juga sopan.",
         sentenceWithBlank = "Anak kecil ini selain cerdas juga sopan. (arti 聪明 = ________)",
-        options = listOf("cerdas", "musik", "pesta gala malam", "acara pertunjukan"),
+        options = listOf("pesta gala malam", "acara pertunjukan", "cerdas", "musik"),
         correctAnswer = "cerdas",
         audioToSpeak = "这个小朋友又聪明又礼貌。"
     ),
@@ -128,7 +128,7 @@ val bab47Stage6Part1Exercises = listOf(
         targetTranslation = "Anak kecil ini selain cerdas juga sopan.",
         targetHanzi = "这个 小朋友 又聪明 又 礼貌",
         targetPinyin = "Zhègè xiǎopéngyou yòucōngming yòu lǐmào",
-        wordChips = listOf("这个:Zhègè", "小朋友:xiǎopéngyou", "又聪明:yòucōngming", "又:yòu", "礼貌:lǐmào"),
+        wordChips = listOf("这个:Zhègè", "又:yòu", "小朋友:xiǎopéngyou", "礼貌:lǐmào", "又聪明:yòucōngming"),
         correctAnswer = "这个,小朋友,又聪明,又,礼貌",
         illustrationRes = 0,
         audioToSpeak = "这个小朋友又聪明又礼貌。"
@@ -140,7 +140,7 @@ val bab47Stage6Part1Exercises = listOf(
         targetTranslation = "Warga setempat sangat ramah terhadap wisatawan.",
         targetHanzi = "当地 居民对 游客 非常 热情",
         targetPinyin = "Dāngdì jūmínduì yóukè fēicháng rèqíng",
-        wordChips = listOf("当地:Dāngdì", "居民对:jūmínduì", "游客:yóukè", "非常:fēicháng", "热情:rèqíng"),
+        wordChips = listOf("非常:fēicháng", "当地:Dāngdì", "热情:rèqíng", "居民对:jūmínduì", "游客:yóukè"),
         correctAnswer = "当地,居民对,游客,非常,热情",
         audioToSpeak = "当地居民对游客非常热情。"
     )
@@ -255,7 +255,7 @@ val bab47Stage6Part2Exercises = listOf(
         targetPinyin = "Tābùjǐn tiānzīcōngming érqiězuòrènhé shìqingdōu fēichángrènzhēn xìzhì",
         targetTranslation = "Ia bukan hanya cerdas tapi juga selalu tekun dan teliti dalam segala hal.",
         sentenceWithBlank = "Ia bukan hanya cerdas tapi juga selalu tekun dan teliti dalam segala hal. (arti 认真 = ________)",
-        options = listOf("sungguh-sungguh", "musik", "pesta gala malam", "acara pertunjukan"),
+        options = listOf("acara pertunjukan", "musik", "sungguh-sungguh", "pesta gala malam"),
         correctAnswer = "sungguh-sungguh",
         audioToSpeak = "她不仅天资聪明而且做任何事情都非常认真细致。"
     ),
@@ -266,7 +266,7 @@ val bab47Stage6Part2Exercises = listOf(
         targetTranslation = "Ia bukan hanya cerdas tapi juga selalu tekun dan teliti dalam segala hal.",
         targetHanzi = "她不仅 天资聪明 而且做任何 事情都 非常认真 细致",
         targetPinyin = "Tābùjǐn tiānzīcōngming érqiězuòrènhé shìqingdōu fēichángrènzhēn xìzhì",
-        wordChips = listOf("她不仅:Tābùjǐn", "天资聪明:tiānzīcōngming", "而且做任何:érqiězuòrènhé", "事情都:shìqingdōu", "非常认真:fēichángrènzhēn", "细致:xìzhì"),
+        wordChips = listOf("事情都:shìqingdōu", "她不仅:Tābùjǐn", "非常认真:fēichángrènzhēn", "而且做任何:érqiězuòrènhé", "天资聪明:tiānzīcōngming", "细致:xìzhì"),
         correctAnswer = "她不仅,天资聪明,而且做任何,事情都,非常认真,细致",
         illustrationRes = 0,
         audioToSpeak = "她不仅天资聪明而且做任何事情都非常认真细致。"
@@ -278,7 +278,7 @@ val bab47Stage6Part2Exercises = listOf(
         targetTranslation = "Baru pindah ke kompleks baru, tetangga yang ramah langsung mengantar kue buatan sendiri.",
         targetHanzi = "刚搬到新 社区热情的 邻居就 送来了自己 烤的小 饼干",
         targetPinyin = "Gāngbāndàoxīn shèqūrèqíngde línjūjiù sòngláilezìjǐ kǎodexiǎo bǐnggān",
-        wordChips = listOf("刚搬到新:Gāngbāndàoxīn", "社区热情的:shèqūrèqíngde", "邻居就:línjūjiù", "送来了自己:sòngláilezìjǐ", "烤的小:kǎodexiǎo", "饼干:bǐnggān"),
+        wordChips = listOf("邻居就:línjūjiù", "刚搬到新:Gāngbāndàoxīn", "饼干:bǐnggān", "社区热情的:shèqūrèqíngde", "送来了自己:sòngláilezìjǐ", "烤的小:kǎodexiǎo"),
         correctAnswer = "刚搬到新,社区热情的,邻居就,送来了自己,烤的小,饼干",
         audioToSpeak = "刚搬到新社区热情的邻居就送来了自己烤的小饼干。"
     )

@@ -117,7 +117,7 @@ val bab6Stage7Part1Exercises = listOf(
         targetPinyin = "Wǒ fángjiān hěn gānjìng",
         targetTranslation = "Kamar saya sangat bersih.",
         sentenceWithBlank = "Kamar saya sangat bersih. (arti 房间 = ________)",
-        options = listOf("kamar", "ayah", "ibu", "kakak laki-laki"),
+        options = listOf("kakak laki-laki", "ayah", "ibu", "kamar"),
         correctAnswer = "kamar",
         audioToSpeak = "我房间很干净。"
     ),
@@ -128,7 +128,7 @@ val bab6Stage7Part1Exercises = listOf(
         targetTranslation = "Kamar saya sangat bersih.",
         targetHanzi = "我 房间 很 干净",
         targetPinyin = "Wǒ fángjiān hěn gānjìng",
-        wordChips = listOf("我:Wǒ", "房间:fángjiān", "很:hěn", "干净:gānjìng"),
+        wordChips = listOf("很:hěn", "我:Wǒ", "干净:gānjìng", "房间:fángjiān"),
         correctAnswer = "我,房间,很,干净",
         illustrationRes = 0,
         audioToSpeak = "我房间很干净。"
@@ -140,7 +140,7 @@ val bab6Stage7Part1Exercises = listOf(
         targetTranslation = "Di atas meja ada gelas air.",
         targetHanzi = "桌子 上 有 水杯",
         targetPinyin = "Zhuōzi shàng yǒu shuǐbēi",
-        wordChips = listOf("桌子:Zhuōzi", "上:shàng", "有:yǒu", "水杯:shuǐbēi"),
+        wordChips = listOf("有:yǒu", "桌子:Zhuōzi", "水杯:shuǐbēi", "上:shàng"),
         correctAnswer = "桌子,上,有,水杯",
         audioToSpeak = "桌子上有水杯。"
     )
@@ -255,7 +255,7 @@ val bab6Stage7Part2Exercises = listOf(
         targetPinyin = "Wǒ fángjiān lǐyǒu yìzhāng dà zhuōzi",
         targetTranslation = "Di kamar saya ada sebuah meja besar.",
         sentenceWithBlank = "Di kamar saya ada sebuah meja besar. (arti 房间 = ________)",
-        options = listOf("kamar", "ayah", "ibu", "kakak laki-laki"),
+        options = listOf("kamar", "ibu", "kakak laki-laki", "ayah"),
         correctAnswer = "kamar",
         audioToSpeak = "我房间里有一张大桌子。"
     ),
@@ -266,7 +266,7 @@ val bab6Stage7Part2Exercises = listOf(
         targetTranslation = "Di kamar saya ada sebuah meja besar.",
         targetHanzi = "我 房间 里有 一张 大 桌子",
         targetPinyin = "Wǒ fángjiān lǐyǒu yìzhāng dà zhuōzi",
-        wordChips = listOf("我:Wǒ", "房间:fángjiān", "里有:lǐyǒu", "一张:yìzhāng", "大:dà", "桌子:zhuōzi"),
+        wordChips = listOf("里有:lǐyǒu", "我:Wǒ", "一张:yìzhāng", "大:dà", "桌子:zhuōzi", "房间:fángjiān"),
         correctAnswer = "我,房间,里有,一张,大,桌子",
         illustrationRes = 0,
         audioToSpeak = "我房间里有一张大桌子。"
@@ -278,7 +278,7 @@ val bab6Stage7Part2Exercises = listOf(
         targetTranslation = "Tolong letakkan buku di atas meja.",
         targetHanzi = "请把 书 放 在 桌子 上",
         targetPinyin = "Qǐngbǎ shū fàng zài zhuōzi shàng",
-        wordChips = listOf("请把:Qǐngbǎ", "书:shū", "放:fàng", "在:zài", "桌子:zhuōzi", "上:shàng"),
+        wordChips = listOf("在:zài", "上:shàng", "书:shū", "放:fàng", "请把:Qǐngbǎ", "桌子:zhuōzi"),
         correctAnswer = "请把,书,放,在,桌子,上",
         audioToSpeak = "请把书放在桌子上。"
     )

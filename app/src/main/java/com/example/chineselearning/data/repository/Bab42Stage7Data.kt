@@ -117,7 +117,7 @@ val bab42Stage7Part1Exercises = listOf(
         targetPinyin = "Zhègè nántí zhōngyú jiějué le",
         targetTranslation = "Masalah sulit ini akhirnya terselesaikan.",
         sentenceWithBlank = "Masalah sulit ini akhirnya terselesaikan. (arti 员 = ________)",
-        options = listOf("pegawai", "ruang kantor", "rekan kerja", "manajer"),
+        options = listOf("pegawai", "manajer", "ruang kantor", "rekan kerja"),
         correctAnswer = "pegawai",
         audioToSpeak = "这个难题终于解决了。"
     ),
@@ -128,7 +128,7 @@ val bab42Stage7Part1Exercises = listOf(
         targetTranslation = "Masalah sulit ini akhirnya terselesaikan.",
         targetHanzi = "这个 难题 终于 解决 了",
         targetPinyin = "Zhègè nántí zhōngyú jiějué le",
-        wordChips = listOf("这个:Zhègè", "难题:nántí", "终于:zhōngyú", "解决:jiějué", "了:le"),
+        wordChips = listOf("解决:jiějué", "这个:Zhègè", "了:le", "终于:zhōngyú", "难题:nántí"),
         correctAnswer = "这个,难题,终于,解决,了",
         illustrationRes = 0,
         audioToSpeak = "这个难题终于解决了。"
@@ -140,7 +140,7 @@ val bab42Stage7Part1Exercises = listOf(
         targetTranslation = "Pelayan tersenyum menyambut kedatangan kami.",
         targetHanzi = "服务 员 微笑着 迎了 上来",
         targetPinyin = "Fúwù yuán wēixiàozhe yíngle shànglái",
-        wordChips = listOf("服务:Fúwù", "员:yuán", "微笑着:wēixiàozhe", "迎了:yíngle", "上来:shànglái"),
+        wordChips = listOf("上来:shànglái", "迎了:yíngle", "微笑着:wēixiàozhe", "服务:Fúwù", "员:yuán"),
         correctAnswer = "服务,员,微笑着,迎了,上来",
         audioToSpeak = "服务员微笑着迎了上来。"
     )
@@ -255,7 +255,7 @@ val bab42Stage7Part2Exercises = listOf(
         targetPinyin = "Yùdàotūfā zhuàngkuàngshí bǎochílěngjìng cáinéngkuàisù jiějué wèntí",
         targetTranslation = "Saat menghadapi situasi mendadak, tetap tenang baru bisa cepat menyelesaikan masalah.",
         sentenceWithBlank = "Saat menghadapi situasi mendadak, tetap tenang baru bisa cepat menyelesaikan masalah. (arti 员 = ________)",
-        options = listOf("pegawai", "ruang kantor", "rekan kerja", "manajer"),
+        options = listOf("manajer", "ruang kantor", "pegawai", "rekan kerja"),
         correctAnswer = "pegawai",
         audioToSpeak = "遇到突发状况时保持冷静才能快速解决问题。"
     ),
@@ -266,7 +266,7 @@ val bab42Stage7Part2Exercises = listOf(
         targetTranslation = "Saat menghadapi situasi mendadak, tetap tenang baru bisa cepat menyelesaikan masalah.",
         targetHanzi = "遇到突发 状况时 保持冷静 才能快速 解决 问题",
         targetPinyin = "Yùdàotūfā zhuàngkuàngshí bǎochílěngjìng cáinéngkuàisù jiějué wèntí",
-        wordChips = listOf("遇到突发:Yùdàotūfā", "状况时:zhuàngkuàngshí", "保持冷静:bǎochílěngjìng", "才能快速:cáinéngkuàisù", "解决:jiějué", "问题:wèntí"),
+        wordChips = listOf("遇到突发:Yùdàotūfā", "状况时:zhuàngkuàngshí", "保持冷静:bǎochílěngjìng", "解决:jiějué", "问题:wèntí", "才能快速:cáinéngkuàisù"),
         correctAnswer = "遇到突发,状况时,保持冷静,才能快速,解决,问题",
         illustrationRes = 0,
         audioToSpeak = "遇到突发状况时保持冷静才能快速解决问题。"
@@ -278,7 +278,7 @@ val bab42Stage7Part2Exercises = listOf(
         targetTranslation = "Setiap anggota tim adalah kekuatan penting pendorong kemajuan perusahaan.",
         targetHanzi = "每位团队 成员都是 推动公司 发展的 重要 力量",
         targetPinyin = "Měiwèituánduì chéngyuándōushì tuīdònggōngsī fāzhǎnde zhòngyào lìliàng",
-        wordChips = listOf("每位团队:Měiwèituánduì", "成员都是:chéngyuándōushì", "推动公司:tuīdònggōngsī", "发展的:fāzhǎnde", "重要:zhòngyào", "力量:lìliàng"),
+        wordChips = listOf("成员都是:chéngyuándōushì", "发展的:fāzhǎnde", "力量:lìliàng", "推动公司:tuīdònggōngsī", "重要:zhòngyào", "每位团队:Měiwèituánduì"),
         correctAnswer = "每位团队,成员都是,推动公司,发展的,重要,力量",
         audioToSpeak = "每位团队成员都是推动公司发展的重要力量。"
     )

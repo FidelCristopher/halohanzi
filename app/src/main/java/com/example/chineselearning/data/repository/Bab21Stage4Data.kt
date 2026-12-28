@@ -117,7 +117,7 @@ val bab21Stage4Part1Exercises = listOf(
         targetPinyin = "Chūmén jìde dài yàoshi",
         targetTranslation = "Keluar rumah ingat bawa kunci.",
         sentenceWithBlank = "Keluar rumah ingat bawa kunci. (arti 出门 = ________)",
-        options = listOf("keluar rumah", "masuk", "masuk ke sini", "masuk ke sana"),
+        options = listOf("masuk", "masuk ke sana", "masuk ke sini", "keluar rumah"),
         correctAnswer = "keluar rumah",
         audioToSpeak = "出门记得带钥匙。"
     ),
@@ -128,7 +128,7 @@ val bab21Stage4Part1Exercises = listOf(
         targetTranslation = "Keluar rumah ingat bawa kunci.",
         targetHanzi = "出门 记得 带 钥匙",
         targetPinyin = "Chūmén jìde dài yàoshi",
-        wordChips = listOf("出门:Chūmén", "记得:jìde", "带:dài", "钥匙:yàoshi"),
+        wordChips = listOf("出门:Chūmén", "记得:jìde", "钥匙:yàoshi", "带:dài"),
         correctAnswer = "出门,记得,带,钥匙",
         illustrationRes = 0,
         audioToSpeak = "出门记得带钥匙。"
@@ -140,7 +140,7 @@ val bab21Stage4Part1Exercises = listOf(
         targetTranslation = "Saya di lantai dua, kamu naik ke sini ya.",
         targetHanzi = "我在 二楼 你 上来 吧",
         targetPinyin = "Wǒzài èrlóu nǐ shànglái ba",
-        wordChips = listOf("我在:Wǒzài", "二楼:èrlóu", "你:nǐ", "上来:shànglái", "吧:ba"),
+        wordChips = listOf("二楼:èrlóu", "你:nǐ", "上来:shànglái", "吧:ba", "我在:Wǒzài"),
         correctAnswer = "我在,二楼,你,上来,吧",
         audioToSpeak = "我在二楼你上来吧。"
     )
@@ -255,7 +255,7 @@ val bab21Stage4Part2Exercises = listOf(
         targetPinyin = "Měitiān zǎoshang wǒqī diǎnbàn zhǔnshí chūmén",
         targetTranslation = "Setiap pagi saya keluar rumah tepat pukul setengah delapan.",
         sentenceWithBlank = "Setiap pagi saya keluar rumah tepat pukul setengah delapan. (arti 出门 = ________)",
-        options = listOf("keluar rumah", "masuk", "masuk ke sini", "masuk ke sana"),
+        options = listOf("masuk", "keluar rumah", "masuk ke sini", "masuk ke sana"),
         correctAnswer = "keluar rumah",
         audioToSpeak = "每天早上我七点半准时出门。"
     ),
@@ -266,7 +266,7 @@ val bab21Stage4Part2Exercises = listOf(
         targetTranslation = "Setiap pagi saya keluar rumah tepat pukul setengah delapan.",
         targetHanzi = "每天 早上 我七 点半 准时 出门",
         targetPinyin = "Měitiān zǎoshang wǒqī diǎnbàn zhǔnshí chūmén",
-        wordChips = listOf("每天:Měitiān", "早上:zǎoshang", "我七:wǒqī", "点半:diǎnbàn", "准时:zhǔnshí", "出门:chūmén"),
+        wordChips = listOf("每天:Měitiān", "出门:chūmén", "点半:diǎnbàn", "我七:wǒqī", "早上:zǎoshang", "准时:zhǔnshí"),
         correctAnswer = "每天,早上,我七,点半,准时,出门",
         illustrationRes = 0,
         audioToSpeak = "每天早上我七点半准时出门。"
@@ -278,7 +278,7 @@ val bab21Stage4Part2Exercises = listOf(
         targetTranslation = "Kopernya terlalu berat, saya bantu angkat naik ke sini.",
         targetHanzi = "箱子 太重 了我 帮你 一起搬 上来",
         targetPinyin = "Xiāngzi tàizhòng lewǒ bāngnǐ yìqǐbān shànglái",
-        wordChips = listOf("箱子:Xiāngzi", "太重:tàizhòng", "了我:lewǒ", "帮你:bāngnǐ", "一起搬:yìqǐbān", "上来:shànglái"),
+        wordChips = listOf("太重:tàizhòng", "一起搬:yìqǐbān", "了我:lewǒ", "帮你:bāngnǐ", "上来:shànglái", "箱子:Xiāngzi"),
         correctAnswer = "箱子,太重,了我,帮你,一起搬,上来",
         audioToSpeak = "箱子太重了我帮你一起搬上来。"
     )

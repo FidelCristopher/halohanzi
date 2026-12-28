@@ -117,7 +117,7 @@ val bab54Stage5Part1Exercises = listOf(
         targetPinyin = "Wànyī cuòguò mòbānchē zěnmebàn",
         targetTranslation = "Seandainya ketinggalan kereta terakhir bagaimana?",
         sentenceWithBlank = "Seandainya ketinggalan kereta terakhir bagaimana? (arti 怎么办 = ________)",
-        options = listOf("bagaimana caranya", "harus", "seharusnya", "sepatutnya"),
+        options = listOf("harus", "bagaimana caranya", "sepatutnya", "seharusnya"),
         correctAnswer = "bagaimana caranya",
         audioToSpeak = "万一错过末班车怎么办。"
     ),
@@ -128,7 +128,7 @@ val bab54Stage5Part1Exercises = listOf(
         targetTranslation = "Seandainya ketinggalan kereta terakhir bagaimana?",
         targetHanzi = "万一 错过 末班车 怎么办",
         targetPinyin = "Wànyī cuòguò mòbānchē zěnmebàn",
-        wordChips = listOf("万一:Wànyī", "错过:cuòguò", "末班车:mòbānchē", "怎么办:zěnmebàn"),
+        wordChips = listOf("怎么办:zěnmebàn", "万一:Wànyī", "末班车:mòbānchē", "错过:cuòguò"),
         correctAnswer = "万一,错过,末班车,怎么办",
         illustrationRes = 0,
         audioToSpeak = "万一错过末班车怎么办。"
@@ -140,7 +140,7 @@ val bab54Stage5Part1Exercises = listOf(
         targetTranslation = "Semua orang serempak bertepuk tangan menyemangati peserta.",
         targetHanzi = "大家 齐声为 选手 鼓掌 加油",
         targetPinyin = "Dàjiā qíshēngwèi xuǎnshǒu gǔzhǎng jiāyóu",
-        wordChips = listOf("大家:Dàjiā", "齐声为:qíshēngwèi", "选手:xuǎnshǒu", "鼓掌:gǔzhǎng", "加油:jiāyóu"),
+        wordChips = listOf("加油:jiāyóu", "鼓掌:gǔzhǎng", "齐声为:qíshēngwèi", "大家:Dàjiā", "选手:xuǎnshǒu"),
         correctAnswer = "大家,齐声为,选手,鼓掌,加油",
         audioToSpeak = "大家齐声为选手鼓掌加油。"
     )
@@ -255,7 +255,7 @@ val bab54Stage5Part2Exercises = listOf(
         targetPinyin = "Qǐngwènzěnyàng cáinéngzài duǎnqīnèigèng gāoxiàode jìzhùzhèxiē Hànzìne",
         targetTranslation = "Permisi, bagaimana caranya agar lebih efektif menghafal aksara Hanzi ini?",
         sentenceWithBlank = "Permisi, bagaimana caranya agar lebih efektif menghafal aksara Hanzi ini? (arti 怎样 = ________)",
-        options = listOf("bagaimana", "harus", "seharusnya", "sepatutnya"),
+        options = listOf("sepatutnya", "bagaimana", "seharusnya", "harus"),
         correctAnswer = "bagaimana",
         audioToSpeak = "请问怎样才能在短期内更高效地记住这些汉字呢。"
     ),
@@ -266,7 +266,7 @@ val bab54Stage5Part2Exercises = listOf(
         targetTranslation = "Permisi, bagaimana caranya agar lebih efektif menghafal aksara Hanzi ini?",
         targetHanzi = "请问怎样 才能在 短期内更 高效地 记住这些 汉字呢",
         targetPinyin = "Qǐngwènzěnyàng cáinéngzài duǎnqīnèigèng gāoxiàode jìzhùzhèxiē Hànzìne",
-        wordChips = listOf("请问怎样:Qǐngwènzěnyàng", "才能在:cáinéngzài", "短期内更:duǎnqīnèigèng", "高效地:gāoxiàode", "记住这些:jìzhùzhèxiē", "汉字呢:Hànzìne"),
+        wordChips = listOf("短期内更:duǎnqīnèigèng", "高效地:gāoxiàode", "才能在:cáinéngzài", "请问怎样:Qǐngwènzěnyàng", "记住这些:jìzhùzhèxiē", "汉字呢:Hànzìne"),
         correctAnswer = "请问怎样,才能在,短期内更,高效地,记住这些,汉字呢",
         illustrationRes = 0,
         audioToSpeak = "请问怎样才能在短期内更高效地记住这些汉字呢。"
@@ -278,7 +278,7 @@ val bab54Stage5Part2Exercises = listOf(
         targetTranslation = "Menghadapi situasi mendadak jangan panik dulu, pikirkan tenang langkah selanjutnya.",
         targetHanzi = "遇到突发 情况 先别慌 冷静想想 接下来该 怎么办",
         targetPinyin = "Yùdàotūfā qíngkuàng xiānbiéhuāng lěngjìngxiǎngxiang jiēxiàláigāi zěnmebàn",
-        wordChips = listOf("遇到突发:Yùdàotūfā", "情况:qíngkuàng", "先别慌:xiānbiéhuāng", "冷静想想:lěngjìngxiǎngxiang", "接下来该:jiēxiàláigāi", "怎么办:zěnmebàn"),
+        wordChips = listOf("遇到突发:Yùdàotūfā", "怎么办:zěnmebàn", "冷静想想:lěngjìngxiǎngxiang", "接下来该:jiēxiàláigāi", "先别慌:xiānbiéhuāng", "情况:qíngkuàng"),
         correctAnswer = "遇到突发,情况,先别慌,冷静想想,接下来该,怎么办",
         audioToSpeak = "遇到突发情况先别慌冷静想想接下来该怎么办。"
     )

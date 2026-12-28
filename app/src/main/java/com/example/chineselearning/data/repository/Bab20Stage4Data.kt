@@ -117,7 +117,7 @@ val bab20Stage4Part1Exercises = listOf(
         targetPinyin = "Qǐng zuò zài wǒ pángbiān",
         targetTranslation = "Silakan duduk di samping saya.",
         sentenceWithBlank = "Silakan duduk di samping saya. (arti 旁边 = ________)",
-        options = listOf("di samping", "kiri", "sebelah kiri", "kanan"),
+        options = listOf("sebelah kiri", "di samping", "kiri", "kanan"),
         correctAnswer = "di samping",
         audioToSpeak = "请坐在我旁边。"
     ),
@@ -128,7 +128,7 @@ val bab20Stage4Part1Exercises = listOf(
         targetTranslation = "Silakan duduk di samping saya.",
         targetHanzi = "请 坐 在 我 旁边",
         targetPinyin = "Qǐng zuò zài wǒ pángbiān",
-        wordChips = listOf("请:Qǐng", "坐:zuò", "在:zài", "我:wǒ", "旁边:pángbiān"),
+        wordChips = listOf("坐:zuò", "在:zài", "我:wǒ", "旁边:pángbiān", "请:Qǐng"),
         correctAnswer = "请,坐,在,我,旁边",
         illustrationRes = 0,
         audioToSpeak = "请坐在我旁边。"
@@ -255,7 +255,7 @@ val bab20Stage4Part2Exercises = listOf(
         targetPinyin = "Yīyuàn pángbiān jiùyǒu yìjiā èrshísìxiǎoshí yàodiàn",
         targetTranslation = "Di samping rumah sakit langsung ada apotek 24 jam.",
         sentenceWithBlank = "Di samping rumah sakit langsung ada apotek 24 jam. (arti 旁边 = ________)",
-        options = listOf("di samping", "kiri", "sebelah kiri", "kanan"),
+        options = listOf("kanan", "di samping", "sebelah kiri", "kiri"),
         correctAnswer = "di samping",
         audioToSpeak = "医院旁边就有一家24小时药店。"
     ),
@@ -266,7 +266,7 @@ val bab20Stage4Part2Exercises = listOf(
         targetTranslation = "Di samping rumah sakit langsung ada apotek 24 jam.",
         targetHanzi = "医院 旁边 就有 一家 24小时 药店",
         targetPinyin = "Yīyuàn pángbiān jiùyǒu yìjiā èrshísìxiǎoshí yàodiàn",
-        wordChips = listOf("医院:Yīyuàn", "旁边:pángbiān", "就有:jiùyǒu", "一家:yìjiā", "24小时:èrshísìxiǎoshí", "药店:yàodiàn"),
+        wordChips = listOf("24小时:èrshísìxiǎoshí", "旁边:pángbiān", "就有:jiùyǒu", "药店:yàodiàn", "医院:Yīyuàn", "一家:yìjiā"),
         correctAnswer = "医院,旁边,就有,一家,24小时,药店",
         illustrationRes = 0,
         audioToSpeak = "医院旁边就有一家24小时药店。"
@@ -278,7 +278,7 @@ val bab20Stage4Part2Exercises = listOf(
         targetTranslation = "Di permukaan danau memantul pepohonan hijau di tepi.",
         targetHanzi = "湖面上 倒映 着 岸边 的 绿树",
         targetPinyin = "Húmiànshàng dàoyìng zhe ànbiān de lǜshù",
-        wordChips = listOf("湖面上:Húmiànshàng", "倒映:dàoyìng", "着:zhe", "岸边:ànbiān", "的:de", "绿树:lǜshù"),
+        wordChips = listOf("的:de", "着:zhe", "湖面上:Húmiànshàng", "岸边:ànbiān", "倒映:dàoyìng", "绿树:lǜshù"),
         correctAnswer = "湖面上,倒映,着,岸边,的,绿树",
         audioToSpeak = "湖面上倒映着岸边的绿树。"
     )

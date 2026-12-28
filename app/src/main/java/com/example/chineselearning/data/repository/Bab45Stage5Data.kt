@@ -117,7 +117,7 @@ val bab45Stage5Part1Exercises = listOf(
         targetPinyin = "Gāngcái wàimiàn fāshēng shénme shìle",
         targetTranslation = "Barusan di luar terjadi hal apa?",
         sentenceWithBlank = "Barusan di luar terjadi hal apa? (arti 发生 = ________)",
-        options = listOf("terjadi", "pasien", "rawat inap", "keluar RS (sembuh)"),
+        options = listOf("pasien", "keluar RS (sembuh)", "terjadi", "rawat inap"),
         correctAnswer = "terjadi",
         audioToSpeak = "刚才外面发生什么事了。"
     ),
@@ -128,7 +128,7 @@ val bab45Stage5Part1Exercises = listOf(
         targetTranslation = "Barusan di luar terjadi hal apa?",
         targetHanzi = "刚才 外面 发生 什么 事了",
         targetPinyin = "Gāngcái wàimiàn fāshēng shénme shìle",
-        wordChips = listOf("刚才:Gāngcái", "外面:wàimiàn", "发生:fāshēng", "什么:shénme", "事了:shìle"),
+        wordChips = listOf("发生:fāshēng", "刚才:Gāngcái", "事了:shìle", "外面:wàimiàn", "什么:shénme"),
         correctAnswer = "刚才,外面,发生,什么,事了",
         illustrationRes = 0,
         audioToSpeak = "刚才外面发生什么事了。"
@@ -140,7 +140,7 @@ val bab45Stage5Part1Exercises = listOf(
         targetTranslation = "Jangan khawatir, saya sudah sampai rumah dengan selamat.",
         targetHanzi = "别担心 我已经 平安 到家 了",
         targetPinyin = "Biédānxīn wǒyǐjīng píngān dàojiā le",
-        wordChips = listOf("别担心:Biédānxīn", "我已经:wǒyǐjīng", "平安:píngān", "到家:dàojiā", "了:le"),
+        wordChips = listOf("到家:dàojiā", "我已经:wǒyǐjīng", "平安:píngān", "了:le", "别担心:Biédānxīn"),
         correctAnswer = "别担心,我已经,平安,到家,了",
         audioToSpeak = "别担心我已经平安到家了。"
     )
@@ -255,7 +255,7 @@ val bab45Stage5Part2Exercises = listOf(
         targetPinyin = "Dìngqītǐjiǎn néngbāngwǒmen jízǎofāxiàn shēntǐqiánzài dexiǎo wèntí",
         targetTranslation = "Pemeriksaan rutin membantu kita menemukan masalah kecil kesehatan sejak dini.",
         sentenceWithBlank = "Pemeriksaan rutin membantu kita menemukan masalah kecil kesehatan sejak dini. (arti 发现 = ________)",
-        options = listOf("menyadari", "pasien", "rawat inap", "keluar RS (sembuh)"),
+        options = listOf("keluar RS (sembuh)", "rawat inap", "menyadari", "pasien"),
         correctAnswer = "menyadari",
         audioToSpeak = "定期体检能帮我们及早发现身体潜在的小问题。"
     ),
@@ -266,7 +266,7 @@ val bab45Stage5Part2Exercises = listOf(
         targetTranslation = "Pemeriksaan rutin membantu kita menemukan masalah kecil kesehatan sejak dini.",
         targetHanzi = "定期体检 能帮我们 及早发现 身体潜在 的小 问题",
         targetPinyin = "Dìngqītǐjiǎn néngbāngwǒmen jízǎofāxiàn shēntǐqiánzài dexiǎo wèntí",
-        wordChips = listOf("定期体检:Dìngqītǐjiǎn", "能帮我们:néngbāngwǒmen", "及早发现:jízǎofāxiàn", "身体潜在:shēntǐqiánzài", "的小:dexiǎo", "问题:wèntí"),
+        wordChips = listOf("的小:dexiǎo", "定期体检:Dìngqītǐjiǎn", "问题:wèntí", "及早发现:jízǎofāxiàn", "能帮我们:néngbāngwǒmen", "身体潜在:shēntǐqiánzài"),
         correctAnswer = "定期体检,能帮我们,及早发现,身体潜在,的小,问题",
         illustrationRes = 0,
         audioToSpeak = "定期体检能帮我们及早发现身体潜在的小问题。"
@@ -278,7 +278,7 @@ val bab45Stage5Part2Exercises = listOf(
         targetTranslation = "Saat di perantauan ingat sering beri kabar agar orang tua tidak selalu khawatir.",
         targetHanzi = "出门在外 记得常给 家里 报平安 免得父母 总是担心",
         targetPinyin = "Chūménzàiwài jìdechánggěi jiālǐ bàopíngān miǎndefùmǔ zǒngshìdānxīn",
-        wordChips = listOf("出门在外:Chūménzàiwài", "记得常给:jìdechánggěi", "家里:jiālǐ", "报平安:bàopíngān", "免得父母:miǎndefùmǔ", "总是担心:zǒngshìdānxīn"),
+        wordChips = listOf("报平安:bàopíngān", "出门在外:Chūménzàiwài", "免得父母:miǎndefùmǔ", "记得常给:jìdechánggěi", "总是担心:zǒngshìdānxīn", "家里:jiālǐ"),
         correctAnswer = "出门在外,记得常给,家里,报平安,免得父母,总是担心",
         audioToSpeak = "出门在外记得常给家里报平安免得父母总是担心。"
     )

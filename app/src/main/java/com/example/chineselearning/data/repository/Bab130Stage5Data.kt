@@ -134,7 +134,7 @@ val bab130Stage5Part1Exercises = listOf(
         targetTranslation = "Perjalanan ini memberi banyak pengalaman.",
         targetHanzi = "这次 旅行 收获 很多。",
         targetPinyin = "Zhècì lǚxíng shōuhuò hěnduō.",
-        wordChips = listOf("这次:Zhècì", "旅行:lǚxíng", "收获:shōuhuò", "很多。:hěnduō."),
+        wordChips = listOf("很多。:hěnduō.", "这次:Zhècì", "旅行:lǚxíng", "收获:shōuhuò"),
         correctAnswer = "这次,旅行,收获,很多。",
         audioToSpeak = "这次旅行收获很多。"
     )
@@ -255,7 +255,7 @@ val bab130Stage5Part2Exercises = listOf(
         targetTranslation = "Kita sejak kecil harus membina kebiasaan baik.",
         targetHanzi = "我们 从小 就要 培养 好 习惯。",
         targetPinyin = "Wǒmen cóngxiǎo jiùyào péiyǎng hǎo xíguàn.",
-        wordChips = listOf("我们:Wǒmen", "从小:cóngxiǎo", "就要:jiùyào", "培养:péiyǎng", "好:hǎo", "习惯。:xíguàn."),
+        wordChips = listOf("好:hǎo", "我们:Wǒmen", "就要:jiùyào", "习惯。:xíguàn.", "从小:cóngxiǎo", "培养:péiyǎng"),
         correctAnswer = "我们,从小,就要,培养,好,习惯。",
         illustrationRes = 0,
         audioToSpeak = "我们从小就要培养好习惯。"
@@ -268,7 +268,7 @@ val bab130Stage5Part2Exercises = listOf(
         targetTranslation = "Musim gugur adalah musim petani memanen hasil.",
         targetHanzi = "秋天是 农民 收获 粮食 的 季节。",
         targetPinyin = "Qiūtiānshì nóngmín shōuhuò liángshi de jìjié.",
-        wordChips = listOf("秋天是:Qiūtiānshì", "农民:nóngmín", "收获:shōuhuò", "粮食:liángshi", "的:de", "季节。:jìjié."),
+        wordChips = listOf("农民:nóngmín", "收获:shōuhuò", "秋天是:Qiūtiānshì", "粮食:liángshi", "的:de", "季节。:jìjié."),
         correctAnswer = "秋天是,农民,收获,粮食,的,季节。",
         audioToSpeak = "秋天是农民收获粮食的季节。"
     )

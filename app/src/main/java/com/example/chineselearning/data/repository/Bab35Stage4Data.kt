@@ -117,7 +117,7 @@ val bab35Stage4Part1Exercises = listOf(
         targetPinyin = "Yòng xǐyījī xǐyīfu hěn shěnglì",
         targetTranslation = "Mencuci baju pakai mesin cuci sangat hemat tenaga.",
         sentenceWithBlank = "Mencuci baju pakai mesin cuci sangat hemat tenaga. (arti 洗衣机 = ________)",
-        options = listOf("mesin cuci", "rumah", "ruangan", "kamar mandi"),
+        options = listOf("mesin cuci", "kamar mandi", "rumah", "ruangan"),
         correctAnswer = "mesin cuci",
         audioToSpeak = "用洗衣机洗衣服很省力。"
     ),
@@ -128,7 +128,7 @@ val bab35Stage4Part1Exercises = listOf(
         targetTranslation = "Mencuci baju pakai mesin cuci sangat hemat tenaga.",
         targetHanzi = "用 洗衣机 洗衣服 很 省力",
         targetPinyin = "Yòng xǐyījī xǐyīfu hěn shěnglì",
-        wordChips = listOf("用:Yòng", "洗衣机:xǐyījī", "洗衣服:xǐyīfu", "很:hěn", "省力:shěnglì"),
+        wordChips = listOf("用:Yòng", "很:hěn", "省力:shěnglì", "洗衣服:xǐyīfu", "洗衣机:xǐyījī"),
         correctAnswer = "用,洗衣机,洗衣服,很,省力",
         illustrationRes = 0,
         audioToSpeak = "用洗衣机洗衣服很省力。"
@@ -140,7 +140,7 @@ val bab35Stage4Part1Exercises = listOf(
         targetTranslation = "Akhir pekan bersihkan kamar bersama-sama.",
         targetHanzi = "周末 一起 打扫 房间",
         targetPinyin = "Zhōumò yìqǐ dǎsǎo fángjiān",
-        wordChips = listOf("周末:Zhōumò", "一起:yìqǐ", "打扫:dǎsǎo", "房间:fángjiān"),
+        wordChips = listOf("打扫:dǎsǎo", "一起:yìqǐ", "周末:Zhōumò", "房间:fángjiān"),
         correctAnswer = "周末,一起,打扫,房间",
         audioToSpeak = "周末一起打扫房间。"
     )
@@ -255,7 +255,7 @@ val bab35Stage4Part2Exercises = listOf(
         targetPinyin = "Bàbazhèngzài yuànzilǐsǎo luòyè wǒbāng tādào lājī",
         targetTranslation = "Ayah sedang menyapu daun gugur di halaman, saya bantu buang sampah.",
         sentenceWithBlank = "Ayah sedang menyapu daun gugur di halaman, saya bantu buang sampah. (arti 打扫 = ________)",
-        options = listOf("membersihkan", "rumah", "ruangan", "kamar mandi"),
+        options = listOf("rumah", "kamar mandi", "ruangan", "membersihkan"),
         correctAnswer = "membersihkan",
         audioToSpeak = "爸爸正在院子里扫落叶我帮他倒垃圾。"
     ),
@@ -266,7 +266,7 @@ val bab35Stage4Part2Exercises = listOf(
         targetTranslation = "Ayah sedang menyapu daun gugur di halaman, saya bantu buang sampah.",
         targetHanzi = "爸爸正在 院子里扫 落叶 我帮 他倒 垃圾",
         targetPinyin = "Bàbazhèngzài yuànzilǐsǎo luòyè wǒbāng tādào lājī",
-        wordChips = listOf("爸爸正在:Bàbazhèngzài", "院子里扫:yuànzilǐsǎo", "落叶:luòyè", "我帮:wǒbāng", "他倒:tādào", "垃圾:lājī"),
+        wordChips = listOf("我帮:wǒbāng", "他倒:tādào", "落叶:luòyè", "垃圾:lājī", "院子里扫:yuànzilǐsǎo", "爸爸正在:Bàbazhèngzài"),
         correctAnswer = "爸爸正在,院子里扫,落叶,我帮,他倒,垃圾",
         illustrationRes = 0,
         audioToSpeak = "爸爸正在院子里扫落叶我帮他倒垃圾。"
@@ -278,7 +278,7 @@ val bab35Stage4Part2Exercises = listOf(
         targetTranslation = "Setiap Minggu pagi sekeluarga membersihkan rumah hingga kinclong.",
         targetHanzi = "每周日 早上全家 一起把 家里 打扫得 干干净净",
         targetPinyin = "Měizhōurì zǎoshangquánjiā yìqǐbǎ jiālǐ dǎsǎode gāngānjìngjìng",
-        wordChips = listOf("每周日:Měizhōurì", "早上全家:zǎoshangquánjiā", "一起把:yìqǐbǎ", "家里:jiālǐ", "打扫得:dǎsǎode", "干干净净:gāngānjìngjìng"),
+        wordChips = listOf("干干净净:gāngānjìngjìng", "打扫得:dǎsǎode", "一起把:yìqǐbǎ", "家里:jiālǐ", "早上全家:zǎoshangquánjiā", "每周日:Měizhōurì"),
         correctAnswer = "每周日,早上全家,一起把,家里,打扫得,干干净净",
         audioToSpeak = "每周日早上全家一起把家里打扫得干干净净。"
     )

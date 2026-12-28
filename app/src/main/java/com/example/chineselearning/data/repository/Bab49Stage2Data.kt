@@ -117,7 +117,7 @@ val bab49Stage2Part1Exercises = listOf(
         targetPinyin = "Chūntiān bǎihuā shèngkāi zhēn piàoliang",
         targetTranslation = "Musim semi aneka bunga mekar sungguh indah.",
         sentenceWithBlank = "Musim semi aneka bunga mekar sungguh indah. (arti 春天 = ________)",
-        options = listOf("musim semi", "angin", "bertiup kencang", "sejuk"),
+        options = listOf("bertiup kencang", "sejuk", "angin", "musim semi"),
         correctAnswer = "musim semi",
         audioToSpeak = "春天百花盛开真漂亮。"
     ),
@@ -128,7 +128,7 @@ val bab49Stage2Part1Exercises = listOf(
         targetTranslation = "Musim semi aneka bunga mekar sungguh indah.",
         targetHanzi = "春天 百花 盛开 真 漂亮",
         targetPinyin = "Chūntiān bǎihuā shèngkāi zhēn piàoliang",
-        wordChips = listOf("春天:Chūntiān", "百花:bǎihuā", "盛开:shèngkāi", "真:zhēn", "漂亮:piàoliang"),
+        wordChips = listOf("盛开:shèngkāi", "百花:bǎihuā", "春天:Chūntiān", "真:zhēn", "漂亮:piàoliang"),
         correctAnswer = "春天,百花,盛开,真,漂亮",
         illustrationRes = 0,
         audioToSpeak = "春天百花盛开真漂亮。"
@@ -140,7 +140,7 @@ val bab49Stage2Part1Exercises = listOf(
         targetTranslation = "Musim gugur cerah dan sejuk, cocok piknik ke alam.",
         targetHanzi = "秋天 天高气爽 适合 郊游",
         targetPinyin = "Qiūtiān tiāngāoqìshuǎng shìhé jiāoyóu",
-        wordChips = listOf("秋天:Qiūtiān", "天高气爽:tiāngāoqìshuǎng", "适合:shìhé", "郊游:jiāoyóu"),
+        wordChips = listOf("郊游:jiāoyóu", "适合:shìhé", "秋天:Qiūtiān", "天高气爽:tiāngāoqìshuǎng"),
         correctAnswer = "秋天,天高气爽,适合,郊游",
         audioToSpeak = "秋天天高气爽适合郊游。"
     )
@@ -255,7 +255,7 @@ val bab49Stage2Part2Exercises = listOf(
         targetPinyin = "Xiàtiānsuīrán qìwēn jiàogāodàn bàngwǎnqù hǎibiānchuīfēng fēichángqièyì",
         targetTranslation = "Meski suhu musim panas cukup tinggi, sore hari ke pantai menikmati angin sangat nyaman.",
         sentenceWithBlank = "Meski suhu musim panas cukup tinggi, sore hari ke pantai menikmati angin sangat nyaman. (arti 夏天 = ________)",
-        options = listOf("musim panas", "angin", "bertiup kencang", "sejuk"),
+        options = listOf("sejuk", "musim panas", "bertiup kencang", "angin"),
         correctAnswer = "musim panas",
         audioToSpeak = "夏天虽然气温较高但傍晚去海边吹风非常惬意。"
     ),
@@ -266,7 +266,7 @@ val bab49Stage2Part2Exercises = listOf(
         targetTranslation = "Meski suhu musim panas cukup tinggi, sore hari ke pantai menikmati angin sangat nyaman.",
         targetHanzi = "夏天虽然 气温 较高但 傍晚去 海边吹风 非常惬意",
         targetPinyin = "Xiàtiānsuīrán qìwēn jiàogāodàn bàngwǎnqù hǎibiānchuīfēng fēichángqièyì",
-        wordChips = listOf("夏天虽然:Xiàtiānsuīrán", "气温:qìwēn", "较高但:jiàogāodàn", "傍晚去:bàngwǎnqù", "海边吹风:hǎibiānchuīfēng", "非常惬意:fēichángqièyì"),
+        wordChips = listOf("傍晚去:bàngwǎnqù", "气温:qìwēn", "非常惬意:fēichángqièyì", "海边吹风:hǎibiānchuīfēng", "较高但:jiàogāodàn", "夏天虽然:Xiàtiānsuīrán"),
         correctAnswer = "夏天虽然,气温,较高但,傍晚去,海边吹风,非常惬意",
         illustrationRes = 0,
         audioToSpeak = "夏天虽然气温较高但傍晚去海边吹风非常惬意。"
@@ -278,7 +278,7 @@ val bab49Stage2Part2Exercises = listOf(
         targetTranslation = "Saya paling suka musim gugur, daun merah di bukit memesona seperti lukisan.",
         targetHanzi = "我最喜欢 秋天满山 红叶像 油画 一样 迷人",
         targetPinyin = "Wǒzuìxǐhuan qiūtiānmǎnshān hóngyèxiàng yóuhuà yíyàng mírén",
-        wordChips = listOf("我最喜欢:Wǒzuìxǐhuan", "秋天满山:qiūtiānmǎnshān", "红叶像:hóngyèxiàng", "油画:yóuhuà", "一样:yíyàng", "迷人:mírén"),
+        wordChips = listOf("秋天满山:qiūtiānmǎnshān", "迷人:mírén", "油画:yóuhuà", "红叶像:hóngyèxiàng", "我最喜欢:Wǒzuìxǐhuan", "一样:yíyàng"),
         correctAnswer = "我最喜欢,秋天满山,红叶像,油画,一样,迷人",
         audioToSpeak = "我最喜欢秋天满山红叶像油画一样迷人。"
     )

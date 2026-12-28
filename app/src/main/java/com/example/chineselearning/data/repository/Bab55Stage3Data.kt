@@ -117,7 +117,7 @@ val bab55Stage3Part1Exercises = listOf(
         targetPinyin = "Xiàbānhòu zánmen yíkuàir chī wǎnfàn",
         targetTranslation = "Sepulang kerja kita makan malam bersama-sama yuk.",
         sentenceWithBlank = "Sepulang kerja kita makan malam bersama-sama yuk. (arti 一块儿 = ________)",
-        options = listOf("bersama-sama", "utama", "umumnya", "terus-menerus"),
+        options = listOf("terus-menerus", "bersama-sama", "utama", "umumnya"),
         correctAnswer = "bersama-sama",
         audioToSpeak = "下班后咱们一块儿吃晚饭。"
     ),
@@ -128,7 +128,7 @@ val bab55Stage3Part1Exercises = listOf(
         targetTranslation = "Sepulang kerja kita makan malam bersama-sama yuk.",
         targetHanzi = "下班后 咱们 一块儿 吃 晚饭",
         targetPinyin = "Xiàbānhòu zánmen yíkuàir chī wǎnfàn",
-        wordChips = listOf("下班后:Xiàbānhòu", "咱们:zánmen", "一块儿:yíkuàir", "吃:chī", "晚饭:wǎnfàn"),
+        wordChips = listOf("下班后:Xiàbānhòu", "晚饭:wǎnfàn", "咱们:zánmen", "吃:chī", "一块儿:yíkuàir"),
         correctAnswer = "下班后,咱们,一块儿,吃,晚饭",
         illustrationRes = 0,
         audioToSpeak = "下班后咱们一块儿吃晚饭。"
@@ -140,7 +140,7 @@ val bab55Stage3Part1Exercises = listOf(
         targetTranslation = "Ia selalu tersenyum dan sangat ramah.",
         targetHanzi = "她总是 面带 微笑 非常 亲切",
         targetPinyin = "Tāzǒngshì miàndài wēixiào fēicháng qīnqiè",
-        wordChips = listOf("她总是:Tāzǒngshì", "面带:miàndài", "微笑:wēixiào", "非常:fēicháng", "亲切:qīnqiè"),
+        wordChips = listOf("她总是:Tāzǒngshì", "非常:fēicháng", "微笑:wēixiào", "面带:miàndài", "亲切:qīnqiè"),
         correctAnswer = "她总是,面带,微笑,非常,亲切",
         audioToSpeak = "她总是面带微笑非常亲切。"
     )
@@ -255,7 +255,7 @@ val bab55Stage3Part2Exercises = listOf(
         targetPinyin = "Zhǐyàofāngxiàng duìlekěnxià gōngfunǔlì zǒnghuìkàndào mǎnyìde chéngguǒ",
         targetTranslation = "Asalkan arahnya tepat dan mau berusaha keras, pasti akan terlihat hasil memuaskan.",
         sentenceWithBlank = "Asalkan arahnya tepat dan mau berusaha keras, pasti akan terlihat hasil memuaskan. (arti 总 = ________)",
-        options = listOf("selalu", "utama", "umumnya", "terus-menerus"),
+        options = listOf("terus-menerus", "umumnya", "selalu", "utama"),
         correctAnswer = "selalu",
         audioToSpeak = "只要方向对了肯下功夫努力总会看到满意的成果。"
     ),
@@ -266,7 +266,7 @@ val bab55Stage3Part2Exercises = listOf(
         targetTranslation = "Asalkan arahnya tepat dan mau berusaha keras, pasti akan terlihat hasil memuaskan.",
         targetHanzi = "只要方向 对了肯下 功夫努力 总会看到 满意的 成果",
         targetPinyin = "Zhǐyàofāngxiàng duìlekěnxià gōngfunǔlì zǒnghuìkàndào mǎnyìde chéngguǒ",
-        wordChips = listOf("只要方向:Zhǐyàofāngxiàng", "对了肯下:duìlekěnxià", "功夫努力:gōngfunǔlì", "总会看到:zǒnghuìkàndào", "满意的:mǎnyìde", "成果:chéngguǒ"),
+        wordChips = listOf("对了肯下:duìlekěnxià", "功夫努力:gōngfunǔlì", "成果:chéngguǒ", "满意的:mǎnyìde", "总会看到:zǒnghuìkàndào", "只要方向:Zhǐyàofāngxiàng"),
         correctAnswer = "只要方向,对了肯下,功夫努力,总会看到,满意的,成果",
         illustrationRes = 0,
         audioToSpeak = "只要方向对了肯下功夫努力总会看到满意的成果。"
@@ -278,7 +278,7 @@ val bab55Stage3Part2Exercises = listOf(
         targetTranslation = "Akhir pekan mengajak beberapa sahabat mendaki dan berfoto bersama sungguh menenangkan.",
         targetHanzi = "周末约上 三五好友 一块儿 爬山拍照 真是特别 放松",
         targetPinyin = "Zhōumòyuēshàng sānwǔhǎoyǒu yíkuàir páshānpāizhào zhēnshìtèbié fàngsōng",
-        wordChips = listOf("周末约上:Zhōumòyuēshàng", "三五好友:sānwǔhǎoyǒu", "一块儿:yíkuàir", "爬山拍照:páshānpāizhào", "真是特别:zhēnshìtèbié", "放松:fàngsōng"),
+        wordChips = listOf("真是特别:zhēnshìtèbié", "周末约上:Zhōumòyuēshàng", "三五好友:sānwǔhǎoyǒu", "爬山拍照:páshānpāizhào", "一块儿:yíkuàir", "放松:fàngsōng"),
         correctAnswer = "周末约上,三五好友,一块儿,爬山拍照,真是特别,放松",
         audioToSpeak = "周末约上三五好友一块儿爬山拍照真是特别放松。"
     )

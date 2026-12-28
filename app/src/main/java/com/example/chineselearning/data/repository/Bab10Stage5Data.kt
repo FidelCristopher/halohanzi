@@ -117,7 +117,7 @@ val bab10Stage5Part1Exercises = listOf(
         targetPinyin = "Huānyíng nǐ lái wǒjiā",
         targetTranslation = "Selamat datang di rumah saya.",
         sentenceWithBlank = "Selamat datang di rumah saya. (arti 来 = ________)",
-        options = listOf("datang", "kendaraan", "naik", "taksi"),
+        options = listOf("taksi", "kendaraan", "datang", "naik"),
         correctAnswer = "datang",
         audioToSpeak = "欢迎你来我家。"
     ),
@@ -128,7 +128,7 @@ val bab10Stage5Part1Exercises = listOf(
         targetTranslation = "Selamat datang di rumah saya.",
         targetHanzi = "欢迎 你 来 我家",
         targetPinyin = "Huānyíng nǐ lái wǒjiā",
-        wordChips = listOf("欢迎:Huānyíng", "你:nǐ", "来:lái", "我家:wǒjiā"),
+        wordChips = listOf("你:nǐ", "我家:wǒjiā", "来:lái", "欢迎:Huānyíng"),
         correctAnswer = "欢迎,你,来,我家",
         illustrationRes = 0,
         audioToSpeak = "欢迎你来我家。"
@@ -140,7 +140,7 @@ val bab10Stage5Part1Exercises = listOf(
         targetTranslation = "Saya pulang ke rumah pukul enam.",
         targetHanzi = "我 六 点 回 家",
         targetPinyin = "Wǒ liù diǎn huí jiā",
-        wordChips = listOf("我:Wǒ", "六:liù", "点:diǎn", "回:huí", "家:jiā"),
+        wordChips = listOf("我:Wǒ", "六:liù", "家:jiā", "点:diǎn", "回:huí"),
         correctAnswer = "我,六,点,回,家",
         audioToSpeak = "我六点回家。"
     )
@@ -255,7 +255,7 @@ val bab10Stage5Part2Exercises = listOf(
         targetPinyin = "Nǐ shénme shíhou lái Yìndùníxīyà wán",
         targetTranslation = "Kapan kamu datang berwisata ke Indonesia?",
         sentenceWithBlank = "Kapan kamu datang berwisata ke Indonesia? (arti 来 = ________)",
-        options = listOf("datang", "kendaraan", "naik", "taksi"),
+        options = listOf("datang", "naik", "kendaraan", "taksi"),
         correctAnswer = "datang",
         audioToSpeak = "你什么时候来印度尼西亚玩。"
     ),
@@ -266,7 +266,7 @@ val bab10Stage5Part2Exercises = listOf(
         targetTranslation = "Kapan kamu datang berwisata ke Indonesia?",
         targetHanzi = "你 什么 时候 来 印度尼西亚 玩",
         targetPinyin = "Nǐ shénme shíhou lái Yìndùníxīyà wán",
-        wordChips = listOf("你:Nǐ", "什么:shénme", "时候:shíhou", "来:lái", "印度尼西亚:Yìndùníxīyà", "玩:wán"),
+        wordChips = listOf("什么:shénme", "你:Nǐ", "玩:wán", "时候:shíhou", "来:lái", "印度尼西亚:Yìndùníxīyà"),
         correctAnswer = "你,什么,时候,来,印度尼西亚,玩",
         illustrationRes = 0,
         audioToSpeak = "你什么时候来印度尼西亚玩。"
@@ -278,7 +278,7 @@ val bab10Stage5Part2Exercises = listOf(
         targetTranslation = "Hari sudah larut, yuk kita kembali ke asrama.",
         targetHanzi = "时间 不早了 我们 回 宿舍 吧",
         targetPinyin = "Shíjiān bùzǎole wǒmen huí sùshè ba",
-        wordChips = listOf("时间:Shíjiān", "不早了:bùzǎole", "我们:wǒmen", "回:huí", "宿舍:sùshè", "吧:ba"),
+        wordChips = listOf("不早了:bùzǎole", "吧:ba", "时间:Shíjiān", "我们:wǒmen", "回:huí", "宿舍:sùshè"),
         correctAnswer = "时间,不早了,我们,回,宿舍,吧",
         audioToSpeak = "时间不早了我们回宿舍吧。"
     )

@@ -48,7 +48,7 @@ val stage1Part1Exercises = listOf<Exercise>(
         targetHanzi = "我们 是 同学。",
         targetPinyin = "Wǒmen shì tóngxué",
         sentenceWithBlank = "________ adalah teman kelas.",
-        options = listOf("Paman", "Kami", "Dia"),
+        options = listOf("Dia", "Kami", "Paman"),
         correctAnswer = "Kami",
         audioToSpeak = "我们是同学。"
     ),
@@ -97,7 +97,7 @@ val stage1Part1Exercises = listOf<Exercise>(
         targetHanzi = "我们 是 朋友。",
         targetPinyin = "Wǒmen shì péngyou.",
         targetTranslation = "Kami adalah teman.",
-        wordChips = listOf("们:men", "朋友:péngyou", "学生:xuéshēng", "同学:tóngxué", "不:bù", "人:rén"),
+        wordChips = listOf("同学:tóngxué", "朋友:péngyou", "不:bù", "们:men", "学生:xuéshēng", "人:rén"),
         correctAnswer = "们,朋友",
         audioToSpeak = "我们是朋友。"
     ),
@@ -141,7 +141,7 @@ val stage1Part1Exercises = listOf<Exercise>(
         targetHanzi = "你们 是 同学 吗？",
         targetPinyin = "Nǐmen shì tóngxué ma?",
         targetTranslation = "Apakah kalian teman sekolah?",
-        wordChips = listOf("们:men", "同学:tóngxué", "朋友:péngyou", "人:rén", "老师:lǎoshī", "不:bù"),
+        wordChips = listOf("朋友:péngyou", "老师:lǎoshī", "人:rén", "不:bù", "们:men", "同学:tóngxué"),
         correctAnswer = "们,同学",
         audioToSpeak = "你们是同学吗？"
     ),
@@ -155,7 +155,7 @@ val stage1Part1Exercises = listOf<Exercise>(
         targetHanzi = "他们 不 是 朋友。",
         targetPinyin = "Tāmen bú shì péngyou.",
         audioToSpeak = "他们不是朋友。",
-        wordChips = listOf("们:men", "人:rén", "她:tā", "朋友:péngyou", "老师:lǎoshī", "我:wǒ"),
+        wordChips = listOf("们:men", "老师:lǎoshī", "她:tā", "人:rén", "朋友:péngyou", "我:wǒ"),
         correctAnswer = "们,朋友"
     )
 )

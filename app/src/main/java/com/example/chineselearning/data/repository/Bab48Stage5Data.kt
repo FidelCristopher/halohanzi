@@ -117,7 +117,7 @@ val bab48Stage5Part1Exercises = listOf(
         targetPinyin = "Chūfā qiánxiān kànkan jǐngqū dìtú",
         targetTranslation = "Sebelum berangkat lihat dulu peta kawasan wisata.",
         sentenceWithBlank = "Sebelum berangkat lihat dulu peta kawasan wisata. (arti 地图 = ________)",
-        options = listOf("peta", "hewan", "kebun binatang", "panda raksasa"),
+        options = listOf("peta", "panda raksasa", "hewan", "kebun binatang"),
         correctAnswer = "peta",
         audioToSpeak = "出发前先看看景区地图。"
     ),
@@ -128,7 +128,7 @@ val bab48Stage5Part1Exercises = listOf(
         targetTranslation = "Sebelum berangkat lihat dulu peta kawasan wisata.",
         targetHanzi = "出发 前先 看看 景区 地图",
         targetPinyin = "Chūfā qiánxiān kànkan jǐngqū dìtú",
-        wordChips = listOf("出发:Chūfā", "前先:qiánxiān", "看看:kànkan", "景区:jǐngqū", "地图:dìtú"),
+        wordChips = listOf("地图:dìtú", "看看:kànkan", "景区:jǐngqū", "出发:Chūfā", "前先:qiánxiān"),
         correctAnswer = "出发,前先,看看,景区,地图",
         illustrationRes = 0,
         audioToSpeak = "出发前先看看景区地图。"
@@ -140,7 +140,7 @@ val bab48Stage5Part1Exercises = listOf(
         targetTranslation = "Musim semi di mana-mana di taman penuh bunga.",
         targetHanzi = "春天 公园里 到处 都是 花",
         targetPinyin = "Chūntiān gōngyuánlǐ dàochù dōushì huā",
-        wordChips = listOf("春天:Chūntiān", "公园里:gōngyuánlǐ", "到处:dàochù", "都是:dōushì", "花:huā"),
+        wordChips = listOf("到处:dàochù", "公园里:gōngyuánlǐ", "都是:dōushì", "春天:Chūntiān", "花:huā"),
         correctAnswer = "春天,公园里,到处,都是,花",
         audioToSpeak = "春天公园里到处都是花。"
     )
@@ -255,7 +255,7 @@ val bab48Stage5Part2Exercises = listOf(
         targetPinyin = "Chūméntúbù lǚxíngshí shǒujīlǐ tíqiánxiàzài líxiàndìtú fēichángshíyòng",
         targetTranslation = "Saat trekking sangat berguna mengunduh peta luring di ponsel lebih awal.",
         sentenceWithBlank = "Saat trekking sangat berguna mengunduh peta luring di ponsel lebih awal. (arti 到处 = ________)",
-        options = listOf("di mana-mana", "hewan", "kebun binatang", "panda raksasa"),
+        options = listOf("hewan", "panda raksasa", "kebun binatang", "di mana-mana"),
         correctAnswer = "di mana-mana",
         audioToSpeak = "出门徒步旅行时手机里提前下载离线地图非常实用。"
     ),
@@ -266,7 +266,7 @@ val bab48Stage5Part2Exercises = listOf(
         targetTranslation = "Saat trekking sangat berguna mengunduh peta luring di ponsel lebih awal.",
         targetHanzi = "出门徒步 旅行时 手机里 提前下载 离线地图 非常实用",
         targetPinyin = "Chūméntúbù lǚxíngshí shǒujīlǐ tíqiánxiàzài líxiàndìtú fēichángshíyòng",
-        wordChips = listOf("出门徒步:Chūméntúbù", "旅行时:lǚxíngshí", "手机里:shǒujīlǐ", "提前下载:tíqiánxiàzài", "离线地图:líxiàndìtú", "非常实用:fēichángshíyòng"),
+        wordChips = listOf("提前下载:tíqiánxiàzài", "手机里:shǒujīlǐ", "出门徒步:Chūméntúbù", "离线地图:líxiàndìtú", "旅行时:lǚxíngshí", "非常实用:fēichángshíyòng"),
         correctAnswer = "出门徒步,旅行时,手机里,提前下载,离线地图,非常实用",
         illustrationRes = 0,
         audioToSpeak = "出门徒步旅行时手机里提前下载离线地图非常实用。"
@@ -278,7 +278,7 @@ val bab48Stage5Part2Exercises = listOf(
         targetTranslation = "Di hutan musim gugur di mana-mana berguguran daun warna-warni dan buah pinus.",
         targetHanzi = "秋天的 树林里到处 落满了 五颜六色 的树叶 和松果子",
         targetPinyin = "Qiūtiānde shùlínlǐdàochù luòmǎnle wǔyánliùsè deshùyè hésōngguǒzi",
-        wordChips = listOf("秋天的:Qiūtiānde", "树林里到处:shùlínlǐdàochù", "落满了:luòmǎnle", "五颜六色:wǔyánliùsè", "的树叶:deshùyè", "和松果子:hésōngguǒzi"),
+        wordChips = listOf("的树叶:deshùyè", "树林里到处:shùlínlǐdàochù", "秋天的:Qiūtiānde", "落满了:luòmǎnle", "和松果子:hésōngguǒzi", "五颜六色:wǔyánliùsè"),
         correctAnswer = "秋天的,树林里到处,落满了,五颜六色,的树叶,和松果子",
         audioToSpeak = "秋天的树林里到处落满了五颜六色的树叶和松果子。"
     )

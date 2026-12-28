@@ -117,7 +117,7 @@ val bab12Stage1Part1Exercises = listOf(
         targetPinyin = "Wǒ hěn xǐhuan zhèfèn gōngzuò",
         targetTranslation = "Saya sangat menyukai pekerjaan ini.",
         sentenceWithBlank = "Saya sangat menyukai pekerjaan ini. (arti 工作 = ________)",
-        options = listOf("bekerja", "perusahaan", "berangkat kerja", "pulang kerja"),
+        options = listOf("bekerja", "berangkat kerja", "perusahaan", "pulang kerja"),
         correctAnswer = "bekerja",
         audioToSpeak = "我很喜欢这份工作。"
     ),
@@ -128,7 +128,7 @@ val bab12Stage1Part1Exercises = listOf(
         targetTranslation = "Saya sangat menyukai pekerjaan ini.",
         targetHanzi = "我 很 喜欢 这份 工作",
         targetPinyin = "Wǒ hěn xǐhuan zhèfèn gōngzuò",
-        wordChips = listOf("我:Wǒ", "很:hěn", "喜欢:xǐhuan", "这份:zhèfèn", "工作:gōngzuò"),
+        wordChips = listOf("这份:zhèfèn", "我:Wǒ", "工作:gōngzuò", "很:hěn", "喜欢:xǐhuan"),
         correctAnswer = "我,很,喜欢,这份,工作",
         illustrationRes = 0,
         audioToSpeak = "我很喜欢这份工作。"
@@ -140,7 +140,7 @@ val bab12Stage1Part1Exercises = listOf(
         targetTranslation = "Perusahaan kami ada di pusat kota.",
         targetHanzi = "我们 公司 在 市中心",
         targetPinyin = "Wǒmen gōngsī zài shìzhōngxīn",
-        wordChips = listOf("我们:Wǒmen", "公司:gōngsī", "在:zài", "市中心:shìzhōngxīn"),
+        wordChips = listOf("我们:Wǒmen", "市中心:shìzhōngxīn", "公司:gōngsī", "在:zài"),
         correctAnswer = "我们,公司,在,市中心",
         audioToSpeak = "我们公司在市中心。"
     )
@@ -255,7 +255,7 @@ val bab12Stage1Part2Exercises = listOf(
         targetPinyin = "Gēge zàiyì jiā kējì gōngsī gōngzuò",
         targetTranslation = "Kakak bekerja di sebuah perusahaan teknologi.",
         sentenceWithBlank = "Kakak bekerja di sebuah perusahaan teknologi. (arti 工作 = ________)",
-        options = listOf("bekerja", "perusahaan", "berangkat kerja", "pulang kerja"),
+        options = listOf("bekerja", "perusahaan", "pulang kerja", "berangkat kerja"),
         correctAnswer = "bekerja",
         audioToSpeak = "哥哥在一家科技公司工作。"
     ),
@@ -266,7 +266,7 @@ val bab12Stage1Part2Exercises = listOf(
         targetTranslation = "Kakak bekerja di sebuah perusahaan teknologi.",
         targetHanzi = "哥哥 在一 家 科技 公司 工作",
         targetPinyin = "Gēge zàiyì jiā kējì gōngsī gōngzuò",
-        wordChips = listOf("哥哥:Gēge", "在一:zàiyì", "家:jiā", "科技:kējì", "公司:gōngsī", "工作:gōngzuò"),
+        wordChips = listOf("工作:gōngzuò", "公司:gōngsī", "在一:zàiyì", "科技:kējì", "家:jiā", "哥哥:Gēge"),
         correctAnswer = "哥哥,在一,家,科技,公司,工作",
         illustrationRes = 0,
         audioToSpeak = "哥哥在一家科技公司工作。"
@@ -278,7 +278,7 @@ val bab12Stage1Part2Exercises = listOf(
         targetTranslation = "Di dekat kantor ada banyak rumah makan enak.",
         targetHanzi = "公司 附近有 很多 好吃 的 餐馆",
         targetPinyin = "Gōngsī fùjìnyǒu hěnduō hǎochī de cānguǎn",
-        wordChips = listOf("公司:Gōngsī", "附近有:fùjìnyǒu", "很多:hěnduō", "好吃:hǎochī", "的:de", "餐馆:cānguǎn"),
+        wordChips = listOf("的:de", "附近有:fùjìnyǒu", "餐馆:cānguǎn", "公司:Gōngsī", "好吃:hǎochī", "很多:hěnduō"),
         correctAnswer = "公司,附近有,很多,好吃,的,餐馆",
         audioToSpeak = "公司附近有很多好吃的餐馆。"
     )

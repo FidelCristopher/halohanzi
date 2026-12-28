@@ -117,7 +117,7 @@ val bab43Stage7Part1Exercises = listOf(
         targetPinyin = "Zhōumò ǒuěr wán yíhuìr yóuxì",
         targetTranslation = "Akhir pekan sesekali main game sebentar.",
         sentenceWithBlank = "Akhir pekan sesekali main game sebentar. (arti 游戏 = ________)",
-        options = listOf("permainan", "situs web", "buku elektronik", "headphone"),
+        options = listOf("buku elektronik", "permainan", "situs web", "headphone"),
         correctAnswer = "permainan",
         audioToSpeak = "周末偶尔玩一会儿游戏。"
     ),
@@ -128,7 +128,7 @@ val bab43Stage7Part1Exercises = listOf(
         targetTranslation = "Akhir pekan sesekali main game sebentar.",
         targetHanzi = "周末 偶尔 玩 一会儿 游戏",
         targetPinyin = "Zhōumò ǒuěr wán yíhuìr yóuxì",
-        wordChips = listOf("周末:Zhōumò", "偶尔:ǒuěr", "玩:wán", "一会儿:yíhuìr", "游戏:yóuxì"),
+        wordChips = listOf("玩:wán", "游戏:yóuxì", "偶尔:ǒuěr", "一会儿:yíhuìr", "周末:Zhōumò"),
         correctAnswer = "周末,偶尔,玩,一会儿,游戏",
         illustrationRes = 0,
         audioToSpeak = "周末偶尔玩一会儿游戏。"
@@ -140,7 +140,7 @@ val bab43Stage7Part1Exercises = listOf(
         targetTranslation = "Budaya teh Tiongkok memiliki sejarah panjang.",
         targetHanzi = "中国 茶 文化 历史 悠久",
         targetPinyin = "Zhōngguó chá wénhuà lìshǐ yōujiǔ",
-        wordChips = listOf("中国:Zhōngguó", "茶:chá", "文化:wénhuà", "历史:lìshǐ", "悠久:yōujiǔ"),
+        wordChips = listOf("历史:lìshǐ", "中国:Zhōngguó", "茶:chá", "悠久:yōujiǔ", "文化:wénhuà"),
         correctAnswer = "中国,茶,文化,历史,悠久",
         audioToSpeak = "中国茶文化历史悠久。"
     )
@@ -255,7 +255,7 @@ val bab43Stage7Part2Exercises = listOf(
         targetPinyin = "Wándiànzǐ yóuxìyào kòngzhìshíjiān qiānwànbié yǐngxiǎngzhèngcháng xiūxi",
         targetTranslation = "Bermain game elektronik harus atur waktu jangan sampai mengganggu istirahat.",
         sentenceWithBlank = "Bermain game elektronik harus atur waktu jangan sampai mengganggu istirahat. (arti 游戏 = ________)",
-        options = listOf("permainan", "situs web", "buku elektronik", "headphone"),
+        options = listOf("situs web", "headphone", "permainan", "buku elektronik"),
         correctAnswer = "permainan",
         audioToSpeak = "玩电子游戏要控制时间千万别影响正常休息。"
     ),
@@ -266,7 +266,7 @@ val bab43Stage7Part2Exercises = listOf(
         targetTranslation = "Bermain game elektronik harus atur waktu jangan sampai mengganggu istirahat.",
         targetHanzi = "玩电子 游戏要 控制时间 千万别 影响正常 休息",
         targetPinyin = "Wándiànzǐ yóuxìyào kòngzhìshíjiān qiānwànbié yǐngxiǎngzhèngcháng xiūxi",
-        wordChips = listOf("玩电子:Wándiànzǐ", "游戏要:yóuxìyào", "控制时间:kòngzhìshíjiān", "千万别:qiānwànbié", "影响正常:yǐngxiǎngzhèngcháng", "休息:xiūxi"),
+        wordChips = listOf("影响正常:yǐngxiǎngzhèngcháng", "控制时间:kòngzhìshíjiān", "玩电子:Wándiànzǐ", "游戏要:yóuxìyào", "休息:xiūxi", "千万别:qiānwànbié"),
         correctAnswer = "玩电子,游戏要,控制时间,千万别,影响正常,休息",
         illustrationRes = 0,
         audioToSpeak = "玩电子游戏要控制时间千万别影响正常休息。"
@@ -278,7 +278,7 @@ val bab43Stage7Part2Exercises = listOf(
         targetTranslation = "Melalui pertukaran kuliner dan musik kita makin mengapresiasi budaya masing-masing.",
         targetHanzi = "通过交流 美食和 音乐我们 更加欣赏 彼此的 文化",
         targetPinyin = "Tōngguòjiāoliú měishíhé yīnyuèwǒmen gèngjiāxīnshǎng bǐcǐde wénhuà",
-        wordChips = listOf("通过交流:Tōngguòjiāoliú", "美食和:měishíhé", "音乐我们:yīnyuèwǒmen", "更加欣赏:gèngjiāxīnshǎng", "彼此的:bǐcǐde", "文化:wénhuà"),
+        wordChips = listOf("通过交流:Tōngguòjiāoliú", "更加欣赏:gèngjiāxīnshǎng", "彼此的:bǐcǐde", "文化:wénhuà", "音乐我们:yīnyuèwǒmen", "美食和:měishíhé"),
         correctAnswer = "通过交流,美食和,音乐我们,更加欣赏,彼此的,文化",
         audioToSpeak = "通过交流美食和音乐我们更加欣赏彼此的文化。"
     )

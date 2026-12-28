@@ -117,7 +117,7 @@ val bab54Stage2Part1Exercises = listOf(
         targetPinyin = "Míngzǎo yàogǎn fēijī wǒděi zǎoqǐ",
         targetTranslation = "Besok pagi harus mengejar pesawat, saya mesti bangun pagi.",
         sentenceWithBlank = "Besok pagi harus mengejar pesawat, saya mesti bangun pagi. (arti 得 = ________)",
-        options = listOf("harus", "seharusnya", "sepatutnya", "tentu saja"),
+        options = listOf("tentu saja", "harus", "sepatutnya", "seharusnya"),
         correctAnswer = "harus",
         audioToSpeak = "明早要赶飞机我得早起。"
     ),
@@ -128,7 +128,7 @@ val bab54Stage2Part1Exercises = listOf(
         targetTranslation = "Besok pagi harus mengejar pesawat, saya mesti bangun pagi.",
         targetHanzi = "明早 要赶 飞机 我得 早起",
         targetPinyin = "Míngzǎo yàogǎn fēijī wǒděi zǎoqǐ",
-        wordChips = listOf("明早:Míngzǎo", "要赶:yàogǎn", "飞机:fēijī", "我得:wǒděi", "早起:zǎoqǐ"),
+        wordChips = listOf("早起:zǎoqǐ", "我得:wǒděi", "飞机:fēijī", "明早:Míngzǎo", "要赶:yàogǎn"),
         correctAnswer = "明早,要赶,飞机,我得,早起",
         illustrationRes = 0,
         audioToSpeak = "明早要赶飞机我得早起。"
@@ -140,7 +140,7 @@ val bab54Stage2Part1Exercises = listOf(
         targetTranslation = "Jalan kaki dari sini ke sana kira-kira sepuluh menit.",
         targetHanzi = "从这里 走过去 大概 十 分钟",
         targetPinyin = "Cóngzhèlǐ zǒuguòqù dàgài shí fēnzhōng",
-        wordChips = listOf("从这里:Cóngzhèlǐ", "走过去:zǒuguòqù", "大概:dàgài", "十:shí", "分钟:fēnzhōng"),
+        wordChips = listOf("走过去:zǒuguòqù", "十:shí", "大概:dàgài", "从这里:Cóngzhèlǐ", "分钟:fēnzhōng"),
         correctAnswer = "从这里,走过去,大概,十,分钟",
         audioToSpeak = "从这里走过去大概十分钟。"
     )
@@ -255,7 +255,7 @@ val bab54Stage2Part2Exercises = listOf(
         targetPinyin = "Zhèmehǎode miǎnfèipéixùn jīhuìwǒ dāngránbúhuì cuòguòmǎshàngjiù bàomíng",
         targetTranslation = "Kesempatan pelatihan gratis sebagus ini tentu saja tidak akan saya lewatkan, langsung daftar.",
         sentenceWithBlank = "Kesempatan pelatihan gratis sebagus ini tentu saja tidak akan saya lewatkan, langsung daftar. (arti 当然 = ________)",
-        options = listOf("tentu saja", "harus", "seharusnya", "sepatutnya"),
+        options = listOf("seharusnya", "harus", "tentu saja", "sepatutnya"),
         correctAnswer = "tentu saja",
         audioToSpeak = "这么好的免费培训机会我当然不会错过马上就报名。"
     ),
@@ -266,7 +266,7 @@ val bab54Stage2Part2Exercises = listOf(
         targetTranslation = "Kesempatan pelatihan gratis sebagus ini tentu saja tidak akan saya lewatkan, langsung daftar.",
         targetHanzi = "这么好的 免费培训 机会我 当然不会 错过马上就 报名",
         targetPinyin = "Zhèmehǎode miǎnfèipéixùn jīhuìwǒ dāngránbúhuì cuòguòmǎshàngjiù bàomíng",
-        wordChips = listOf("这么好的:Zhèmehǎode", "免费培训:miǎnfèipéixùn", "机会我:jīhuìwǒ", "当然不会:dāngránbúhuì", "错过马上就:cuòguòmǎshàngjiù", "报名:bàomíng"),
+        wordChips = listOf("报名:bàomíng", "错过马上就:cuòguòmǎshàngjiù", "免费培训:miǎnfèipéixùn", "当然不会:dāngránbúhuì", "这么好的:Zhèmehǎode", "机会我:jīhuìwǒ"),
         correctAnswer = "这么好的,免费培训,机会我,当然不会,错过马上就,报名",
         illustrationRes = 0,
         audioToSpeak = "这么好的免费培训机会我当然不会错过马上就报名。"
@@ -278,7 +278,7 @@ val bab54Stage2Part2Exercises = listOf(
         targetTranslation = "Di jalan agak macet, kami kira-kira akan terlambat sepuluh menit tiba di restoran.",
         targetHanzi = "路上有点 堵车我们 大概 要晚十 分钟才能 到达餐厅",
         targetPinyin = "Lùshàngyǒudiǎn dǔchēwǒmen dàgài yàowǎnshí fēnzhōngcáinéng dàodácāntīng",
-        wordChips = listOf("路上有点:Lùshàngyǒudiǎn", "堵车我们:dǔchēwǒmen", "大概:dàgài", "要晚十:yàowǎnshí", "分钟才能:fēnzhōngcáinéng", "到达餐厅:dàodácāntīng"),
+        wordChips = listOf("大概:dàgài", "到达餐厅:dàodácāntīng", "路上有点:Lùshàngyǒudiǎn", "堵车我们:dǔchēwǒmen", "要晚十:yàowǎnshí", "分钟才能:fēnzhōngcáinéng"),
         correctAnswer = "路上有点,堵车我们,大概,要晚十,分钟才能,到达餐厅",
         audioToSpeak = "路上有点堵车我们大概要晚十分钟才能到达餐厅。"
     )

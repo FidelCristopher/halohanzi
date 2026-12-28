@@ -117,7 +117,7 @@ val bab27Stage1Part1Exercises = listOf(
         targetPinyin = "Nǐde yèyú àihào shì shénme",
         targetTranslation = "Apa hobimu di waktu luang?",
         sentenceWithBlank = "Apa hobimu di waktu luang? (arti 爱好 = ________)",
-        options = listOf("hobi", "melukis", "bunga", "burung"),
+        options = listOf("melukis", "hobi", "burung", "bunga"),
         correctAnswer = "hobi",
         audioToSpeak = "你的业余爱好是什么。"
     ),
@@ -128,7 +128,7 @@ val bab27Stage1Part1Exercises = listOf(
         targetTranslation = "Apa hobimu di waktu luang?",
         targetHanzi = "你的 业余 爱好 是 什么",
         targetPinyin = "Nǐde yèyú àihào shì shénme",
-        wordChips = listOf("你的:Nǐde", "业余:yèyú", "爱好:àihào", "是:shì", "什么:shénme"),
+        wordChips = listOf("业余:yèyú", "爱好:àihào", "你的:Nǐde", "什么:shénme", "是:shì"),
         correctAnswer = "你的,业余,爱好,是,什么",
         illustrationRes = 0,
         audioToSpeak = "你的业余爱好是什么。"
@@ -140,7 +140,7 @@ val bab27Stage1Part1Exercises = listOf(
         targetTranslation = "Lukisan ini benar-benar bagus.",
         targetHanzi = "这 幅 画 真 好看",
         targetPinyin = "Zhè fú huà zhēn hǎokàn",
-        wordChips = listOf("这:Zhè", "幅:fú", "画:huà", "真:zhēn", "好看:hǎokàn"),
+        wordChips = listOf("好看:hǎokàn", "真:zhēn", "画:huà", "这:Zhè", "幅:fú"),
         correctAnswer = "这,幅,画,真,好看",
         audioToSpeak = "这幅画真好看。"
     )
@@ -255,7 +255,7 @@ val bab27Stage1Part2Exercises = listOf(
         targetPinyin = "Wǒde àihào shìtīng yīnyuèhé hùwài shèyǐng",
         targetTranslation = "Hobi saya adalah mendengarkan musik dan fotografi alam.",
         sentenceWithBlank = "Hobi saya adalah mendengarkan musik dan fotografi alam. (arti 爱好 = ________)",
-        options = listOf("hobi", "melukis", "bunga", "burung"),
+        options = listOf("melukis", "hobi", "bunga", "burung"),
         correctAnswer = "hobi",
         audioToSpeak = "我的爱好是听音乐和户外摄影。"
     ),
@@ -266,7 +266,7 @@ val bab27Stage1Part2Exercises = listOf(
         targetTranslation = "Hobi saya adalah mendengarkan musik dan fotografi alam.",
         targetHanzi = "我的 爱好 是听 音乐和 户外 摄影",
         targetPinyin = "Wǒde àihào shìtīng yīnyuèhé hùwài shèyǐng",
-        wordChips = listOf("我的:Wǒde", "爱好:àihào", "是听:shìtīng", "音乐和:yīnyuèhé", "户外:hùwài", "摄影:shèyǐng"),
+        wordChips = listOf("摄影:shèyǐng", "户外:hùwài", "音乐和:yīnyuèhé", "我的:Wǒde", "爱好:àihào", "是听:shìtīng"),
         correctAnswer = "我的,爱好,是听,音乐和,户外,摄影",
         illustrationRes = 0,
         audioToSpeak = "我的爱好是听音乐和户外摄影。"
@@ -278,7 +278,7 @@ val bab27Stage1Part2Exercises = listOf(
         targetTranslation = "Adik menggambar sebuah rumah kecil dengan pensil warna.",
         targetHanzi = "妹妹用 彩色 铅笔 画了 一座小 房子",
         targetPinyin = "Mèimeiyòng cǎisè qiānbǐ huàle yízuòxiǎo fángzi",
-        wordChips = listOf("妹妹用:Mèimeiyòng", "彩色:cǎisè", "铅笔:qiānbǐ", "画了:huàle", "一座小:yízuòxiǎo", "房子:fángzi"),
+        wordChips = listOf("彩色:cǎisè", "一座小:yízuòxiǎo", "妹妹用:Mèimeiyòng", "画了:huàle", "房子:fángzi", "铅笔:qiānbǐ"),
         correctAnswer = "妹妹用,彩色,铅笔,画了,一座小,房子",
         audioToSpeak = "妹妹用彩色铅笔画了一座小房子。"
     )

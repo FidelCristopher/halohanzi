@@ -117,7 +117,7 @@ val bab34Stage5Part1Exercises = listOf(
         targetPinyin = "Kōng píngzi qǐng fàng huíshōuxiāng",
         targetTranslation = "Botol kosong harap masukkan ke kotak daur ulang.",
         sentenceWithBlank = "Botol kosong harap masukkan ke kotak daur ulang. (arti 瓶子 = ________)",
-        options = listOf("botol", "kue tart", "kenyang", "haus"),
+        options = listOf("kenyang", "kue tart", "botol", "haus"),
         correctAnswer = "botol",
         audioToSpeak = "空瓶子请放回收箱。"
     ),
@@ -128,7 +128,7 @@ val bab34Stage5Part1Exercises = listOf(
         targetTranslation = "Botol kosong harap masukkan ke kotak daur ulang.",
         targetHanzi = "空 瓶子 请 放 回收箱",
         targetPinyin = "Kōng píngzi qǐng fàng huíshōuxiāng",
-        wordChips = listOf("空:Kōng", "瓶子:píngzi", "请:qǐng", "放:fàng", "回收箱:huíshōuxiāng"),
+        wordChips = listOf("放:fàng", "回收箱:huíshōuxiāng", "瓶子:píngzi", "空:Kōng", "请:qǐng"),
         correctAnswer = "空,瓶子,请,放,回收箱",
         illustrationRes = 0,
         audioToSpeak = "空瓶子请放回收箱。"
@@ -140,7 +140,7 @@ val bab34Stage5Part1Exercises = listOf(
         targetTranslation = "Kurangi minuman manis, perbanyak air putih.",
         targetHanzi = "少喝 甜 饮料 多 喝水",
         targetPinyin = "Shǎohē tián yǐnliào duō hēshuǐ",
-        wordChips = listOf("少喝:Shǎohē", "甜:tián", "饮料:yǐnliào", "多:duō", "喝水:hēshuǐ"),
+        wordChips = listOf("喝水:hēshuǐ", "饮料:yǐnliào", "甜:tián", "少喝:Shǎohē", "多:duō"),
         correctAnswer = "少喝,甜,饮料,多,喝水",
         audioToSpeak = "少喝甜饮料多喝水。"
     )
@@ -255,7 +255,7 @@ val bab34Stage5Part2Exercises = listOf(
         targetPinyin = "Jùcānshí bàba xǐhuan hēyì xiǎobēibīng píjiǔ",
         targetTranslation = "Saat makan bersama ayah suka minum segelas kecil bir dingin.",
         sentenceWithBlank = "Saat makan bersama ayah suka minum segelas kecil bir dingin. (arti 饮料 = ________)",
-        options = listOf("minuman ringan", "kue tart", "kenyang", "haus"),
+        options = listOf("kue tart", "haus", "kenyang", "minuman ringan"),
         correctAnswer = "minuman ringan",
         audioToSpeak = "聚餐时爸爸喜欢喝一小杯冰啤酒。"
     ),
@@ -266,7 +266,7 @@ val bab34Stage5Part2Exercises = listOf(
         targetTranslation = "Saat makan bersama ayah suka minum segelas kecil bir dingin.",
         targetHanzi = "聚餐时 爸爸 喜欢 喝一 小杯冰 啤酒",
         targetPinyin = "Jùcānshí bàba xǐhuan hēyì xiǎobēibīng píjiǔ",
-        wordChips = listOf("聚餐时:Jùcānshí", "爸爸:bàba", "喜欢:xǐhuan", "喝一:hēyì", "小杯冰:xiǎobēibīng", "啤酒:píjiǔ"),
+        wordChips = listOf("聚餐时:Jùcānshí", "小杯冰:xiǎobēibīng", "爸爸:bàba", "喝一:hēyì", "喜欢:xǐhuan", "啤酒:píjiǔ"),
         correctAnswer = "聚餐时,爸爸,喜欢,喝一,小杯冰,啤酒",
         illustrationRes = 0,
         audioToSpeak = "聚餐时爸爸喜欢喝一小杯冰啤酒。"
@@ -278,7 +278,7 @@ val bab34Stage5Part2Exercises = listOf(
         targetTranslation = "Botol kaca ini sangat cantik, bisa dipakai untuk vas bunga.",
         targetHanzi = "这个玻璃 瓶子很 好看 可以 用来插 鲜花",
         targetPinyin = "Zhègebōli píngzihěn hǎokàn kěyǐ yòngláichā xiānhuā",
-        wordChips = listOf("这个玻璃:Zhègebōli", "瓶子很:píngzihěn", "好看:hǎokàn", "可以:kěyǐ", "用来插:yòngláichā", "鲜花:xiānhuā"),
+        wordChips = listOf("这个玻璃:Zhègebōli", "好看:hǎokàn", "用来插:yòngláichā", "鲜花:xiānhuā", "可以:kěyǐ", "瓶子很:píngzihěn"),
         correctAnswer = "这个玻璃,瓶子很,好看,可以,用来插,鲜花",
         audioToSpeak = "这个玻璃瓶子很好看可以用来插鲜花。"
     )

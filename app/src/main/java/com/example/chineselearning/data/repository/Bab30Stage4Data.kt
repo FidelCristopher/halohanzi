@@ -117,7 +117,7 @@ val bab30Stage4Part1Exercises = listOf(
         targetPinyin = "Wǒ mǎshàng jiù guòqù",
         targetTranslation = "Saya segera langsung ke sana.",
         sentenceWithBlank = "Saya segera langsung ke sana. (arti 就 = ________)",
-        options = listOf("langsung", "sepuluh ribu", "mal", "pekan"),
+        options = listOf("sepuluh ribu", "mal", "langsung", "pekan"),
         correctAnswer = "langsung",
         audioToSpeak = "我马上就过去。"
     ),
@@ -128,7 +128,7 @@ val bab30Stage4Part1Exercises = listOf(
         targetTranslation = "Saya segera langsung ke sana.",
         targetHanzi = "我 马上 就 过去",
         targetPinyin = "Wǒ mǎshàng jiù guòqù",
-        wordChips = listOf("我:Wǒ", "马上:mǎshàng", "就:jiù", "过去:guòqù"),
+        wordChips = listOf("我:Wǒ", "就:jiù", "过去:guòqù", "马上:mǎshàng"),
         correctAnswer = "我,马上,就,过去",
         illustrationRes = 0,
         audioToSpeak = "我马上就过去。"
@@ -140,7 +140,7 @@ val bab30Stage4Part1Exercises = listOf(
         targetTranslation = "Saya datang dari Jakarta.",
         targetHanzi = "我 从 雅加达 来",
         targetPinyin = "Wǒ cóng Yǎjiādá lái",
-        wordChips = listOf("我:Wǒ", "从:cóng", "雅加达:Yǎjiādá", "来:lái"),
+        wordChips = listOf("从:cóng", "我:Wǒ", "雅加达:Yǎjiādá", "来:lái"),
         correctAnswer = "我,从,雅加达,来",
         audioToSpeak = "我从雅加达来。"
     )
@@ -255,7 +255,7 @@ val bab30Stage4Part2Exercises = listOf(
         targetPinyin = "Cóngwǒjiā dàoxuéxiào zuòdìtiě shíwǔ fēnzhōng jiùdào",
         targetTranslation = "Dari rumah ke sekolah naik MRT lima belas menit langsung sampai.",
         sentenceWithBlank = "Dari rumah ke sekolah naik MRT lima belas menit langsung sampai. (arti 就 = ________)",
-        options = listOf("langsung", "sepuluh ribu", "mal", "pekan"),
+        options = listOf("sepuluh ribu", "mal", "langsung", "pekan"),
         correctAnswer = "langsung",
         audioToSpeak = "从我家到学校坐地铁十五分钟就到。"
     ),
@@ -266,7 +266,7 @@ val bab30Stage4Part2Exercises = listOf(
         targetTranslation = "Dari rumah ke sekolah naik MRT lima belas menit langsung sampai.",
         targetHanzi = "从我家 到学校 坐地铁 十五 分钟 就到",
         targetPinyin = "Cóngwǒjiā dàoxuéxiào zuòdìtiě shíwǔ fēnzhōng jiùdào",
-        wordChips = listOf("从我家:Cóngwǒjiā", "到学校:dàoxuéxiào", "坐地铁:zuòdìtiě", "十五:shíwǔ", "分钟:fēnzhōng", "就到:jiùdào"),
+        wordChips = listOf("到学校:dàoxuéxiào", "坐地铁:zuòdìtiě", "就到:jiùdào", "从我家:Cóngwǒjiā", "十五:shíwǔ", "分钟:fēnzhōng"),
         correctAnswer = "从我家,到学校,坐地铁,十五,分钟,就到",
         illustrationRes = 0,
         audioToSpeak = "从我家到学校坐地铁十五分钟就到。"
@@ -278,7 +278,7 @@ val bab30Stage4Part2Exercises = listOf(
         targetTranslation = "Selesai sarapan saya langsung keluar pergi joging di taman.",
         targetHanzi = "吃完 早饭 我就 出门去 公园 跑步",
         targetPinyin = "Chīwán zǎofàn wǒjiù chūménqù gōngyuán pǎobù",
-        wordChips = listOf("吃完:Chīwán", "早饭:zǎofàn", "我就:wǒjiù", "出门去:chūménqù", "公园:gōngyuán", "跑步:pǎobù"),
+        wordChips = listOf("吃完:Chīwán", "出门去:chūménqù", "跑步:pǎobù", "公园:gōngyuán", "早饭:zǎofàn", "我就:wǒjiù"),
         correctAnswer = "吃完,早饭,我就,出门去,公园,跑步",
         audioToSpeak = "吃完早饭我就出门去公园跑步。"
     )

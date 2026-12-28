@@ -117,7 +117,7 @@ val bab22Stage5Part1Exercises = listOf(
         targetPinyin = "Lùshang qǐng zhùyì ānquán",
         targetTranslation = "Hati-hati di jalan ya.",
         sentenceWithBlank = "Hati-hati di jalan ya. (arti 路上 = ________)",
-        options = listOf("di jalan", "bus kota", "kereta bawah tanah", "halte"),
+        options = listOf("di jalan", "kereta bawah tanah", "halte", "bus kota"),
         correctAnswer = "di jalan",
         audioToSpeak = "路上请注意安全。"
     ),
@@ -128,7 +128,7 @@ val bab22Stage5Part1Exercises = listOf(
         targetTranslation = "Hati-hati di jalan ya.",
         targetHanzi = "路上 请 注意 安全",
         targetPinyin = "Lùshang qǐng zhùyì ānquán",
-        wordChips = listOf("路上:Lùshang", "请:qǐng", "注意:zhùyì", "安全:ānquán"),
+        wordChips = listOf("请:qǐng", "路上:Lùshang", "安全:ānquán", "注意:zhùyì"),
         correctAnswer = "路上,请,注意,安全",
         illustrationRes = 0,
         audioToSpeak = "路上请注意安全。"
@@ -140,7 +140,7 @@ val bab22Stage5Part1Exercises = listOf(
         targetTranslation = "Sekolah sangat dekat dari rumah saya.",
         targetHanzi = "学校 离 我家 很 近",
         targetPinyin = "Xuéxiào lí wǒjiā hěn jìn",
-        wordChips = listOf("学校:Xuéxiào", "离:lí", "我家:wǒjiā", "很:hěn", "近:jìn"),
+        wordChips = listOf("我家:wǒjiā", "学校:Xuéxiào", "离:lí", "很:hěn", "近:jìn"),
         correctAnswer = "学校,离,我家,很,近",
         audioToSpeak = "学校离我家很近。"
     )
@@ -255,7 +255,7 @@ val bab22Stage5Part2Exercises = listOf(
         targetPinyin = "Gāngcáilùshang yùdào yíwèi duōnián wèijiànde péngyou",
         targetTranslation = "Barusan di jalan bertemu teman lama yang bertahun-tahun tak jumpa.",
         sentenceWithBlank = "Barusan di jalan bertemu teman lama yang bertahun-tahun tak jumpa. (arti 路上 = ________)",
-        options = listOf("di jalan", "bus kota", "kereta bawah tanah", "halte"),
+        options = listOf("kereta bawah tanah", "halte", "di jalan", "bus kota"),
         correctAnswer = "di jalan",
         audioToSpeak = "刚才路上遇到一位多年未见的朋友。"
     ),
@@ -266,7 +266,7 @@ val bab22Stage5Part2Exercises = listOf(
         targetTranslation = "Barusan di jalan bertemu teman lama yang bertahun-tahun tak jumpa.",
         targetHanzi = "刚才路上 遇到 一位 多年 未见的 朋友",
         targetPinyin = "Gāngcáilùshang yùdào yíwèi duōnián wèijiànde péngyou",
-        wordChips = listOf("刚才路上:Gāngcáilùshang", "遇到:yùdào", "一位:yíwèi", "多年:duōnián", "未见的:wèijiànde", "朋友:péngyou"),
+        wordChips = listOf("朋友:péngyou", "未见的:wèijiànde", "刚才路上:Gāngcáilùshang", "多年:duōnián", "一位:yíwèi", "遇到:yùdào"),
         correctAnswer = "刚才路上,遇到,一位,多年,未见的,朋友",
         illustrationRes = 0,
         audioToSpeak = "刚才路上遇到一位多年未见的朋友。"
@@ -278,7 +278,7 @@ val bab22Stage5Part2Exercises = listOf(
         targetTranslation = "Hotel sangat dekat dari pantai, jalan kaki lima menit.",
         targetHanzi = "酒店离 海边 很近 走路 五 分钟",
         targetPinyin = "Jiǔdiànlí hǎibiān hěnjìn zǒulù wǔ fēnzhōng",
-        wordChips = listOf("酒店离:Jiǔdiànlí", "海边:hǎibiān", "很近:hěnjìn", "走路:zǒulù", "五:wǔ", "分钟:fēnzhōng"),
+        wordChips = listOf("酒店离:Jiǔdiànlí", "五:wǔ", "海边:hǎibiān", "走路:zǒulù", "分钟:fēnzhōng", "很近:hěnjìn"),
         correctAnswer = "酒店离,海边,很近,走路,五,分钟",
         audioToSpeak = "酒店离海边很近走路五分钟。"
     )

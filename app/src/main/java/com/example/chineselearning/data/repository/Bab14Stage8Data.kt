@@ -117,7 +117,7 @@ val bab14Stage8Part1Exercises = listOf(
         targetPinyin = "Shùshàng yǒu liǎng zhī xiǎoniǎo",
         targetTranslation = "Di atas pohon ada dua ekor burung kecil.",
         sentenceWithBlank = "Di atas pohon ada dua ekor burung kecil. (arti 只 = ________)",
-        options = listOf("ekor (kata satuan hewan)", "suka", "cinta", "bermain"),
+        options = listOf("cinta", "bermain", "suka", "ekor (kata satuan hewan)"),
         correctAnswer = "ekor (kata satuan hewan)",
         audioToSpeak = "树上有两只小鸟。"
     ),
@@ -128,7 +128,7 @@ val bab14Stage8Part1Exercises = listOf(
         targetTranslation = "Di atas pohon ada dua ekor burung kecil.",
         targetHanzi = "树上 有 两 只 小鸟",
         targetPinyin = "Shùshàng yǒu liǎng zhī xiǎoniǎo",
-        wordChips = listOf("树上:Shùshàng", "有:yǒu", "两:liǎng", "只:zhī", "小鸟:xiǎoniǎo"),
+        wordChips = listOf("有:yǒu", "两:liǎng", "小鸟:xiǎoniǎo", "树上:Shùshàng", "只:zhī"),
         correctAnswer = "树上,有,两,只,小鸟",
         illustrationRes = 0,
         audioToSpeak = "树上有两只小鸟。"
@@ -140,7 +140,7 @@ val bab14Stage8Part1Exercises = listOf(
         targetTranslation = "Bunga ini benar-benar indah.",
         targetHanzi = "这 朵 花 真 漂亮",
         targetPinyin = "Zhè duǒ huā zhēn piàoliang",
-        wordChips = listOf("这:Zhè", "朵:duǒ", "花:huā", "真:zhēn", "漂亮:piàoliang"),
+        wordChips = listOf("这:Zhè", "花:huā", "真:zhēn", "朵:duǒ", "漂亮:piàoliang"),
         correctAnswer = "这,朵,花,真,漂亮",
         audioToSpeak = "这朵花真漂亮。"
     )
@@ -255,7 +255,7 @@ val bab14Stage8Part2Exercises = listOf(
         targetPinyin = "Línjū jiāyǎng leyìzhī cōngming de xiǎogǒu",
         targetTranslation = "Tetangga memelihara seekor anak anjing yang pintar.",
         sentenceWithBlank = "Tetangga memelihara seekor anak anjing yang pintar. (arti 只 = ________)",
-        options = listOf("ekor (kata satuan hewan)", "suka", "cinta", "bermain"),
+        options = listOf("suka", "ekor (kata satuan hewan)", "cinta", "bermain"),
         correctAnswer = "ekor (kata satuan hewan)",
         audioToSpeak = "邻居家养了一只聪明的小狗。"
     ),
@@ -266,7 +266,7 @@ val bab14Stage8Part2Exercises = listOf(
         targetTranslation = "Tetangga memelihara seekor anak anjing yang pintar.",
         targetHanzi = "邻居 家养 了一只 聪明 的 小狗",
         targetPinyin = "Línjū jiāyǎng leyìzhī cōngming de xiǎogǒu",
-        wordChips = listOf("邻居:Línjū", "家养:jiāyǎng", "了一只:leyìzhī", "聪明:cōngming", "的:de", "小狗:xiǎogǒu"),
+        wordChips = listOf("邻居:Línjū", "小狗:xiǎogǒu", "的:de", "了一只:leyìzhī", "家养:jiāyǎng", "聪明:cōngming"),
         correctAnswer = "邻居,家养,了一只,聪明,的,小狗",
         illustrationRes = 0,
         audioToSpeak = "邻居家养了一只聪明的小狗。"
@@ -278,7 +278,7 @@ val bab14Stage8Part2Exercises = listOf(
         targetTranslation = "Permukaan danau di taman sangat indah dengan lampu malam.",
         targetHanzi = "公园里的 湖面 晚上 灯光 非常 漂亮",
         targetPinyin = "Gōngyuánlǐde húmiàn wǎnshang dēngguāng fēicháng piàoliang",
-        wordChips = listOf("公园里的:Gōngyuánlǐde", "湖面:húmiàn", "晚上:wǎnshang", "灯光:dēngguāng", "非常:fēicháng", "漂亮:piàoliang"),
+        wordChips = listOf("漂亮:piàoliang", "公园里的:Gōngyuánlǐde", "灯光:dēngguāng", "晚上:wǎnshang", "湖面:húmiàn", "非常:fēicháng"),
         correctAnswer = "公园里的,湖面,晚上,灯光,非常,漂亮",
         audioToSpeak = "公园里的湖面晚上灯光非常漂亮。"
     )

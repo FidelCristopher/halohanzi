@@ -134,7 +134,7 @@ val bab78Stage3Part1Exercises = listOf(
         targetTranslation = "Hari ini jalanan sangat ramai.",
         targetHanzi = "今天 街上 很 热闹。",
         targetPinyin = "Jīntiān jiēshang hěn rènao.",
-        wordChips = listOf("今天:Jīntiān", "街上:jiēshang", "很:hěn", "热闹。:rènao."),
+        wordChips = listOf("热闹。:rènao.", "街上:jiēshang", "很:hěn", "今天:Jīntiān"),
         correctAnswer = "今天,街上,很,热闹。",
         audioToSpeak = "今天街上很热闹。"
     )
@@ -255,7 +255,7 @@ val bab78Stage3Part2Exercises = listOf(
         targetTranslation = "Dari luar terdengar suara yang sangat keras.",
         targetHanzi = "外面 发出 了 很大 的 声音。",
         targetPinyin = "Wàimiàn fāchū le hěndà de shēngyīn.",
-        wordChips = listOf("外面:Wàimiàn", "发出:fāchū", "了:le", "很大:hěndà", "的:de", "声音。:shēngyīn."),
+        wordChips = listOf("声音。:shēngyīn.", "发出:fāchū", "外面:Wàimiàn", "的:de", "很大:hěndà", "了:le"),
         correctAnswer = "外面,发出,了,很大,的,声音。",
         illustrationRes = 0,
         audioToSpeak = "外面发出了很大的声音。"
@@ -268,7 +268,7 @@ val bab78Stage3Part2Exercises = listOf(
         targetTranslation = "Tahun ini baju dengan warna seperti ini sangat populer.",
         targetHanzi = "今年 很 流行 这种 颜色 衣服。",
         targetPinyin = "Jīnnián hěn liúxíng zhèzhǒng yánsè yīfu.",
-        wordChips = listOf("今年:Jīnnián", "很:hěn", "流行:liúxíng", "这种:zhèzhǒng", "颜色:yánsè", "衣服。:yīfu."),
+        wordChips = listOf("衣服。:yīfu.", "很:hěn", "今年:Jīnnián", "流行:liúxíng", "颜色:yánsè", "这种:zhèzhǒng"),
         correctAnswer = "今年,很,流行,这种,颜色,衣服。",
         audioToSpeak = "今年很流行这种颜色衣服。"
     )

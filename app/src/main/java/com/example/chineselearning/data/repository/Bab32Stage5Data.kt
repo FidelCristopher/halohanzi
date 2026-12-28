@@ -117,7 +117,7 @@ val bab32Stage5Part1Exercises = listOf(
         targetPinyin = "Tāde shēngyīn fēicháng wēnróu",
         targetTranslation = "Suaranya sangat lembut.",
         sentenceWithBlank = "Suaranya sangat lembut. (arti 声音 = ________)",
-        options = listOf("suara", "pendek (tinggi)", "gemuk", "kurus"),
+        options = listOf("pendek (tinggi)", "kurus", "gemuk", "suara"),
         correctAnswer = "suara",
         audioToSpeak = "她的声音非常温柔。"
     ),
@@ -128,7 +128,7 @@ val bab32Stage5Part1Exercises = listOf(
         targetTranslation = "Suaranya sangat lembut.",
         targetHanzi = "她的 声音 非常 温柔",
         targetPinyin = "Tāde shēngyīn fēicháng wēnróu",
-        wordChips = listOf("她的:Tāde", "声音:shēngyīn", "非常:fēicháng", "温柔:wēnróu"),
+        wordChips = listOf("她的:Tāde", "非常:fēicháng", "温柔:wēnróu", "声音:shēngyīn"),
         correctAnswer = "她的,声音,非常,温柔",
         illustrationRes = 0,
         audioToSpeak = "她的声音非常温柔。"
@@ -140,7 +140,7 @@ val bab32Stage5Part1Exercises = listOf(
         targetTranslation = "Warna baju ini tidak jelek kok.",
         targetHanzi = "这 件 颜色 不 难看",
         targetPinyin = "Zhè jiàn yánsè bù nánkàn",
-        wordChips = listOf("这:Zhè", "件:jiàn", "颜色:yánsè", "不:bù", "难看:nánkàn"),
+        wordChips = listOf("件:jiàn", "颜色:yánsè", "不:bù", "这:Zhè", "难看:nánkàn"),
         correctAnswer = "这,件,颜色,不,难看",
         audioToSpeak = "这件颜色不难看。"
     )
@@ -255,7 +255,7 @@ val bab32Stage5Part2Exercises = listOf(
         targetPinyin = "Hànyǔ yǒusì gèshēngdiào fāyīn zhǔnquèhěn zhòngyào",
         targetTranslation = "Bahasa Mandarin punya empat nada, pelafalan tepat sangat penting.",
         sentenceWithBlank = "Bahasa Mandarin punya empat nada, pelafalan tepat sangat penting. (arti 声 = ________)",
-        options = listOf("bunyi", "pendek (tinggi)", "gemuk", "kurus"),
+        options = listOf("kurus", "pendek (tinggi)", "gemuk", "bunyi"),
         correctAnswer = "bunyi",
         audioToSpeak = "汉语有四个声调发音准确很重要。"
     ),
@@ -266,7 +266,7 @@ val bab32Stage5Part2Exercises = listOf(
         targetTranslation = "Bahasa Mandarin punya empat nada, pelafalan tepat sangat penting.",
         targetHanzi = "汉语 有四 个声调 发音 准确很 重要",
         targetPinyin = "Hànyǔ yǒusì gèshēngdiào fāyīn zhǔnquèhěn zhòngyào",
-        wordChips = listOf("汉语:Hànyǔ", "有四:yǒusì", "个声调:gèshēngdiào", "发音:fāyīn", "准确很:zhǔnquèhěn", "重要:zhòngyào"),
+        wordChips = listOf("发音:fāyīn", "准确很:zhǔnquèhěn", "汉语:Hànyǔ", "个声调:gèshēngdiào", "重要:zhòngyào", "有四:yǒusì"),
         correctAnswer = "汉语,有四,个声调,发音,准确很,重要",
         illustrationRes = 0,
         audioToSpeak = "汉语有四个声调发音准确很重要。"
@@ -278,7 +278,7 @@ val bab32Stage5Part2Exercises = listOf(
         targetTranslation = "Saat dengar musik jangan besarkan suara terlalu keras demi menjaga telinga.",
         targetHanzi = "听音乐 时声音 别开 太大 保护 耳朵",
         targetPinyin = "Tīngyīnyuè shíshēngyīn biékāi tàidà bǎohù ěrduo",
-        wordChips = listOf("听音乐:Tīngyīnyuè", "时声音:shíshēngyīn", "别开:biékāi", "太大:tàidà", "保护:bǎohù", "耳朵:ěrduo"),
+        wordChips = listOf("耳朵:ěrduo", "太大:tàidà", "别开:biékāi", "保护:bǎohù", "时声音:shíshēngyīn", "听音乐:Tīngyīnyuè"),
         correctAnswer = "听音乐,时声音,别开,太大,保护,耳朵",
         audioToSpeak = "听音乐时声音别开太大保护耳朵。"
     )

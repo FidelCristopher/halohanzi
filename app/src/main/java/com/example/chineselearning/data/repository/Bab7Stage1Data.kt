@@ -117,7 +117,7 @@ val bab7Stage1Part1Exercises = listOf(
         targetPinyin = "Nǐ xiǎng chī shénme",
         targetTranslation = "Kamu mau makan apa?",
         sentenceWithBlank = "Kamu mau makan apa? (arti 吃 = ________)",
-        options = listOf("makan", "minum", "air", "teh"),
+        options = listOf("makan", "air", "teh", "minum"),
         correctAnswer = "makan",
         audioToSpeak = "你想吃什么。"
     ),
@@ -140,7 +140,7 @@ val bab7Stage1Part1Exercises = listOf(
         targetTranslation = "Banyak-banyak minum air hangat ya.",
         targetHanzi = "多 喝 点 热 水",
         targetPinyin = "Duō hē diǎn rè shuǐ",
-        wordChips = listOf("多:Duō", "喝:hē", "点:diǎn", "热:rè", "水:shuǐ"),
+        wordChips = listOf("多:Duō", "水:shuǐ", "喝:hē", "热:rè", "点:diǎn"),
         correctAnswer = "多,喝,点,热,水",
         audioToSpeak = "多喝点热水。"
     )
@@ -255,7 +255,7 @@ val bab7Stage1Part2Exercises = listOf(
         targetPinyin = "Wǒè le zánmen qùchī wǔfàn ba",
         targetTranslation = "Saya lapar, yuk kita pergi makan siang.",
         sentenceWithBlank = "Saya lapar, yuk kita pergi makan siang. (arti 喝 = ________)",
-        options = listOf("minum", "makan", "air", "teh"),
+        options = listOf("teh", "air", "makan", "minum"),
         correctAnswer = "minum",
         audioToSpeak = "我饿了咱们去吃午饭吧。"
     ),
@@ -266,7 +266,7 @@ val bab7Stage1Part2Exercises = listOf(
         targetTranslation = "Saya lapar, yuk kita pergi makan siang.",
         targetHanzi = "我饿 了 咱们 去吃 午饭 吧",
         targetPinyin = "Wǒè le zánmen qùchī wǔfàn ba",
-        wordChips = listOf("我饿:Wǒè", "了:le", "咱们:zánmen", "去吃:qùchī", "午饭:wǔfàn", "吧:ba"),
+        wordChips = listOf("午饭:wǔfàn", "吧:ba", "了:le", "我饿:Wǒè", "去吃:qùchī", "咱们:zánmen"),
         correctAnswer = "我饿,了,咱们,去吃,午饭,吧",
         illustrationRes = 0,
         audioToSpeak = "我饿了咱们去吃午饭吧。"
@@ -278,7 +278,7 @@ val bab7Stage1Part2Exercises = listOf(
         targetTranslation = "Minum segelas air setelah olahraga terasa sangat segar.",
         targetHanzi = "运动 后喝 一杯 水 很 舒服",
         targetPinyin = "Yùndòng hòuhē yìbēi shuǐ hěn shūfu",
-        wordChips = listOf("运动:Yùndòng", "后喝:hòuhē", "一杯:yìbēi", "水:shuǐ", "很:hěn", "舒服:shūfu"),
+        wordChips = listOf("很:hěn", "水:shuǐ", "运动:Yùndòng", "舒服:shūfu", "后喝:hòuhē", "一杯:yìbēi"),
         correctAnswer = "运动,后喝,一杯,水,很,舒服",
         audioToSpeak = "运动后喝一杯水很舒服。"
     )

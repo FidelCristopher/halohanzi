@@ -117,7 +117,7 @@ val bab34Stage7Part1Exercises = listOf(
         targetPinyin = "Zhèbēi yǐnliào jiā diǎn bīng",
         targetTranslation = "Minuman ini tambah sedikit es ya.",
         sentenceWithBlank = "Minuman ini tambah sedikit es ya. (arti 冰 = ________)",
-        options = listOf("es", "kue tart", "kenyang", "haus"),
+        options = listOf("haus", "kenyang", "kue tart", "es"),
         correctAnswer = "es",
         audioToSpeak = "这杯饮料加点冰。"
     ),
@@ -128,7 +128,7 @@ val bab34Stage7Part1Exercises = listOf(
         targetTranslation = "Minuman ini tambah sedikit es ya.",
         targetHanzi = "这杯 饮料 加 点 冰",
         targetPinyin = "Zhèbēi yǐnliào jiā diǎn bīng",
-        wordChips = listOf("这杯:Zhèbēi", "饮料:yǐnliào", "加:jiā", "点:diǎn", "冰:bīng"),
+        wordChips = listOf("加:jiā", "饮料:yǐnliào", "冰:bīng", "点:diǎn", "这杯:Zhèbēi"),
         correctAnswer = "这杯,饮料,加,点,冰",
         illustrationRes = 0,
         audioToSpeak = "这杯饮料加点冰。"
@@ -140,7 +140,7 @@ val bab34Stage7Part1Exercises = listOf(
         targetTranslation = "Anak-anak suka makan es krim.",
         targetHanzi = "孩子 们 爱 吃 冰激凌",
         targetPinyin = "Háizi men ài chī bīngjīlíng",
-        wordChips = listOf("孩子:Háizi", "们:men", "爱:ài", "吃:chī", "冰激凌:bīngjīlíng"),
+        wordChips = listOf("吃:chī", "孩子:Háizi", "们:men", "爱:ài", "冰激凌:bīngjīlíng"),
         correctAnswer = "孩子,们,爱,吃,冰激凌",
         audioToSpeak = "孩子们爱吃冰激凌。"
     )
@@ -255,7 +255,7 @@ val bab34Stage7Part2Exercises = listOf(
         targetPinyin = "Tiānqìzhème rèlái yígè mángguǒ bīngjīlíng zhēnshuǎng",
         targetTranslation = "Cuaca sepanas ini makan es krim mangga sungguh menyegarkan.",
         sentenceWithBlank = "Cuaca sepanas ini makan es krim mangga sungguh menyegarkan. (arti 冰 = ________)",
-        options = listOf("es", "kue tart", "kenyang", "haus"),
+        options = listOf("kue tart", "es", "haus", "kenyang"),
         correctAnswer = "es",
         audioToSpeak = "天气这么热来一个芒果冰激凌真爽。"
     ),
@@ -266,7 +266,7 @@ val bab34Stage7Part2Exercises = listOf(
         targetTranslation = "Cuaca sepanas ini makan es krim mangga sungguh menyegarkan.",
         targetHanzi = "天气这么 热来 一个 芒果 冰激凌 真爽",
         targetPinyin = "Tiānqìzhème rèlái yígè mángguǒ bīngjīlíng zhēnshuǎng",
-        wordChips = listOf("天气这么:Tiānqìzhème", "热来:rèlái", "一个:yígè", "芒果:mángguǒ", "冰激凌:bīngjīlíng", "真爽:zhēnshuǎng"),
+        wordChips = listOf("冰激凌:bīngjīlíng", "一个:yígè", "天气这么:Tiānqìzhème", "真爽:zhēnshuǎng", "芒果:mángguǒ", "热来:rèlái"),
         correctAnswer = "天气这么,热来,一个,芒果,冰激凌,真爽",
         illustrationRes = 0,
         audioToSpeak = "天气这么热来一个芒果冰激凌真爽。"
@@ -278,7 +278,7 @@ val bab34Stage7Part2Exercises = listOf(
         targetTranslation = "Musim dingin permukaan danau membeku es tebal, berjalan harus hati-hati.",
         targetHanzi = "冬天湖面 结了 厚厚 的冰 走路要 小心",
         targetPinyin = "Dōngtiānhúmiàn jiéle hòuhòu debīng zǒulùyào xiǎoxīn",
-        wordChips = listOf("冬天湖面:Dōngtiānhúmiàn", "结了:jiéle", "厚厚:hòuhòu", "的冰:debīng", "走路要:zǒulùyào", "小心:xiǎoxīn"),
+        wordChips = listOf("的冰:debīng", "冬天湖面:Dōngtiānhúmiàn", "走路要:zǒulùyào", "小心:xiǎoxīn", "结了:jiéle", "厚厚:hòuhòu"),
         correctAnswer = "冬天湖面,结了,厚厚,的冰,走路要,小心",
         audioToSpeak = "冬天湖面结了厚厚的冰走路要小心。"
     )

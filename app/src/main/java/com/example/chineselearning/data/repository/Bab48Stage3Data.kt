@@ -117,7 +117,7 @@ val bab48Stage3Part1Exercises = listOf(
         targetPinyin = "Jīnwǎn de yuèliang yòuyuán yòuliàng",
         targetTranslation = "Bulan malam ini bulat dan sangat terang.",
         sentenceWithBlank = "Bulan malam ini bulat dan sangat terang. (arti 太阳 = ________)",
-        options = listOf("matahari", "hewan", "kebun binatang", "panda raksasa"),
+        options = listOf("panda raksasa", "kebun binatang", "matahari", "hewan"),
         correctAnswer = "matahari",
         audioToSpeak = "今晚的月亮又圆又亮。"
     ),
@@ -128,7 +128,7 @@ val bab48Stage3Part1Exercises = listOf(
         targetTranslation = "Bulan malam ini bulat dan sangat terang.",
         targetHanzi = "今晚 的 月亮 又圆 又亮",
         targetPinyin = "Jīnwǎn de yuèliang yòuyuán yòuliàng",
-        wordChips = listOf("今晚:Jīnwǎn", "的:de", "月亮:yuèliang", "又圆:yòuyuán", "又亮:yòuliàng"),
+        wordChips = listOf("今晚:Jīnwǎn", "的:de", "又圆:yòuyuán", "又亮:yòuliàng", "月亮:yuèliang"),
         correctAnswer = "今晚,的,月亮,又圆,又亮",
         illustrationRes = 0,
         audioToSpeak = "今晚的月亮又圆又亮。"
@@ -140,7 +140,7 @@ val bab48Stage3Part1Exercises = listOf(
         targetTranslation = "Bangun pagi naik ke puncak gunung melihat matahari terbit.",
         targetHanzi = "早起 去山 顶 看 日出",
         targetPinyin = "Zǎoqǐ qùshān dǐng kàn rìchū",
-        wordChips = listOf("早起:Zǎoqǐ", "去山:qùshān", "顶:dǐng", "看:kàn", "日出:rìchū"),
+        wordChips = listOf("日出:rìchū", "去山:qùshān", "早起:Zǎoqǐ", "看:kàn", "顶:dǐng"),
         correctAnswer = "早起,去山,顶,看,日出",
         audioToSpeak = "早起去山顶看日出。"
     )
@@ -255,7 +255,7 @@ val bab48Stage3Part2Exercises = listOf(
         targetPinyin = "Yǔguòtiānqíng tàiyángchūláile yuǎnchù deqīngshān xiǎndegéwài qīngxī",
         targetTranslation = "Usai hujan matahari bersinar cerah, gunung hijau di kejauhan tampak sangat jelas.",
         sentenceWithBlank = "Usai hujan matahari bersinar cerah, gunung hijau di kejauhan tampak sangat jelas. (arti 月亮 = ________)",
-        options = listOf("bulan", "hewan", "kebun binatang", "panda raksasa"),
+        options = listOf("kebun binatang", "hewan", "panda raksasa", "bulan"),
         correctAnswer = "bulan",
         audioToSpeak = "雨过天晴太阳出来了远处的青山显得格外清晰。"
     ),
@@ -266,7 +266,7 @@ val bab48Stage3Part2Exercises = listOf(
         targetTranslation = "Usai hujan matahari bersinar cerah, gunung hijau di kejauhan tampak sangat jelas.",
         targetHanzi = "雨过天晴 太阳出来了 远处 的青山 显得格外 清晰",
         targetPinyin = "Yǔguòtiānqíng tàiyángchūláile yuǎnchù deqīngshān xiǎndegéwài qīngxī",
-        wordChips = listOf("雨过天晴:Yǔguòtiānqíng", "太阳出来了:tàiyángchūláile", "远处:yuǎnchù", "的青山:deqīngshān", "显得格外:xiǎndegéwài", "清晰:qīngxī"),
+        wordChips = listOf("远处:yuǎnchù", "太阳出来了:tàiyángchūláile", "的青山:deqīngshān", "雨过天晴:Yǔguòtiānqíng", "清晰:qīngxī", "显得格外:xiǎndegéwài"),
         correctAnswer = "雨过天晴,太阳出来了,远处,的青山,显得格外,清晰",
         illustrationRes = 0,
         audioToSpeak = "雨过天晴太阳出来了远处的青山显得格外清晰。"
@@ -278,7 +278,7 @@ val bab48Stage3Part2Exercises = listOf(
         targetTranslation = "Malam Festival Pertengahan Musim Gugur sekeluarga makan kue bulan sambil memandang bulan.",
         targetHanzi = "中秋节 晚上全家 人坐在院子 里边吃 月饼边赏 月亮",
         targetPinyin = "Zhōngqiūjié wǎnshangquánjiā rénzuòzàiyuànzi lǐbiānchī yuèbǐngbiānshǎng yuèliang",
-        wordChips = listOf("中秋节:Zhōngqiūjié", "晚上全家:wǎnshangquánjiā", "人坐在院子:rénzuòzàiyuànzi", "里边吃:lǐbiānchī", "月饼边赏:yuèbǐngbiānshǎng", "月亮:yuèliang"),
+        wordChips = listOf("晚上全家:wǎnshangquánjiā", "人坐在院子:rénzuòzàiyuànzi", "中秋节:Zhōngqiūjié", "月饼边赏:yuèbǐngbiānshǎng", "月亮:yuèliang", "里边吃:lǐbiānchī"),
         correctAnswer = "中秋节,晚上全家,人坐在院子,里边吃,月饼边赏,月亮",
         audioToSpeak = "中秋节晚上全家人坐在院子里边吃月饼边赏月亮。"
     )

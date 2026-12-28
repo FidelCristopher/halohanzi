@@ -117,7 +117,7 @@ val bab24Stage5Part1Exercises = listOf(
         targetPinyin = "Wáng lǎoshī jiāo wǒmen Hànyǔ",
         targetTranslation = "Guru Wang mengajar kami bahasa Mandarin.",
         sentenceWithBlank = "Guru Wang mengajar kami bahasa Mandarin. (arti 教 = ________)",
-        options = listOf("mengajar", "SMA", "kelas", "ruang kelas"),
+        options = listOf("ruang kelas", "SMA", "mengajar", "kelas"),
         correctAnswer = "mengajar",
         audioToSpeak = "王老师教我们汉语。"
     ),
@@ -128,7 +128,7 @@ val bab24Stage5Part1Exercises = listOf(
         targetTranslation = "Guru Wang mengajar kami bahasa Mandarin.",
         targetHanzi = "王 老师 教 我们 汉语",
         targetPinyin = "Wáng lǎoshī jiāo wǒmen Hànyǔ",
-        wordChips = listOf("王:Wáng", "老师:lǎoshī", "教:jiāo", "我们:wǒmen", "汉语:Hànyǔ"),
+        wordChips = listOf("老师:lǎoshī", "王:Wáng", "教:jiāo", "汉语:Hànyǔ", "我们:wǒmen"),
         correctAnswer = "王,老师,教,我们,汉语",
         illustrationRes = 0,
         audioToSpeak = "王老师教我们汉语。"
@@ -140,7 +140,7 @@ val bab24Stage5Part1Exercises = listOf(
         targetTranslation = "Tata bahasa ini saya sudah paham.",
         targetHanzi = "这个 语法 我 懂 了",
         targetPinyin = "Zhègè yǔfǎ wǒ dǒng le",
-        wordChips = listOf("这个:Zhègè", "语法:yǔfǎ", "我:wǒ", "懂:dǒng", "了:le"),
+        wordChips = listOf("懂:dǒng", "了:le", "我:wǒ", "这个:Zhègè", "语法:yǔfǎ"),
         correctAnswer = "这个,语法,我,懂,了",
         audioToSpeak = "这个语法我懂了。"
     )
@@ -255,7 +255,7 @@ val bab24Stage5Part2Exercises = listOf(
         targetPinyin = "Lǐlǎoshī jiāodehěn qīngchu dàjiā yìtīng jiùdǒng",
         targetTranslation = "Guru Li mengajar sangat jelas, semua langsung paham.",
         sentenceWithBlank = "Guru Li mengajar sangat jelas, semua langsung paham. (arti 教 = ________)",
-        options = listOf("mengajar", "SMA", "kelas", "ruang kelas"),
+        options = listOf("kelas", "SMA", "ruang kelas", "mengajar"),
         correctAnswer = "mengajar",
         audioToSpeak = "李老师教得很清楚大家一听就懂。"
     ),
@@ -266,7 +266,7 @@ val bab24Stage5Part2Exercises = listOf(
         targetTranslation = "Guru Li mengajar sangat jelas, semua langsung paham.",
         targetHanzi = "李老师 教得很 清楚 大家 一听 就懂",
         targetPinyin = "Lǐlǎoshī jiāodehěn qīngchu dàjiā yìtīng jiùdǒng",
-        wordChips = listOf("李老师:Lǐlǎoshī", "教得很:jiāodehěn", "清楚:qīngchu", "大家:dàjiā", "一听:yìtīng", "就懂:jiùdǒng"),
+        wordChips = listOf("李老师:Lǐlǎoshī", "一听:yìtīng", "大家:dàjiā", "教得很:jiāodehěn", "就懂:jiùdǒng", "清楚:qīngchu"),
         correctAnswer = "李老师,教得很,清楚,大家,一听,就懂",
         illustrationRes = 0,
         audioToSpeak = "李老师教得很清楚大家一听就懂。"
@@ -278,7 +278,7 @@ val bab24Stage5Part2Exercises = listOf(
         targetTranslation = "Kalau ada bagian yang belum dipahami silakan angkat tangan.",
         targetHanzi = "如果 有没 听懂的 地方请 随时 举手",
         targetPinyin = "Rúguǒ yǒuméi tīngdǒngde dìfangqǐng suíshí jǔshǒu",
-        wordChips = listOf("如果:Rúguǒ", "有没:yǒuméi", "听懂的:tīngdǒngde", "地方请:dìfangqǐng", "随时:suíshí", "举手:jǔshǒu"),
+        wordChips = listOf("如果:Rúguǒ", "地方请:dìfangqǐng", "举手:jǔshǒu", "听懂的:tīngdǒngde", "有没:yǒuméi", "随时:suíshí"),
         correctAnswer = "如果,有没,听懂的,地方请,随时,举手",
         audioToSpeak = "如果有没听懂的地方请随时举手。"
     )

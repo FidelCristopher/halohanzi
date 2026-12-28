@@ -117,7 +117,7 @@ val bab17Stage2Part1Exercises = listOf(
         targetPinyin = "Tā zhàngfu shì yīshēng",
         targetTranslation = "Suaminya adalah dokter.",
         sentenceWithBlank = "Suaminya adalah dokter. (arti 丈夫 = ________)",
-        options = listOf("suami", "kakek", "nenek", "istri"),
+        options = listOf("nenek", "kakek", "istri", "suami"),
         correctAnswer = "suami",
         audioToSpeak = "她丈夫是医生。"
     ),
@@ -128,7 +128,7 @@ val bab17Stage2Part1Exercises = listOf(
         targetTranslation = "Suaminya adalah dokter.",
         targetHanzi = "她 丈夫 是 医生",
         targetPinyin = "Tā zhàngfu shì yīshēng",
-        wordChips = listOf("她:Tā", "丈夫:zhàngfu", "是:shì", "医生:yīshēng"),
+        wordChips = listOf("丈夫:zhàngfu", "她:Tā", "是:shì", "医生:yīshēng"),
         correctAnswer = "她,丈夫,是,医生",
         illustrationRes = 0,
         audioToSpeak = "她丈夫是医生。"
@@ -140,7 +140,7 @@ val bab17Stage2Part1Exercises = listOf(
         targetTranslation = "Istrinya sangat lembut.",
         targetHanzi = "他 妻子 很 温柔",
         targetPinyin = "Tā qīzi hěn wēnróu",
-        wordChips = listOf("他:Tā", "妻子:qīzi", "很:hěn", "温柔:wēnróu"),
+        wordChips = listOf("妻子:qīzi", "他:Tā", "温柔:wēnróu", "很:hěn"),
         correctAnswer = "他,妻子,很,温柔",
         audioToSpeak = "他妻子很温柔。"
     )
@@ -255,7 +255,7 @@ val bab17Stage2Part2Exercises = listOf(
         targetPinyin = "Wángxiānsheng hé qīzi yìqǐ lái lǚyóu",
         targetTranslation = "Bapak Wang dan istrinya datang berwisata bersama.",
         sentenceWithBlank = "Bapak Wang dan istrinya datang berwisata bersama. (arti 丈夫 = ________)",
-        options = listOf("suami", "kakek", "nenek", "istri"),
+        options = listOf("kakek", "istri", "nenek", "suami"),
         correctAnswer = "suami",
         audioToSpeak = "王先生和妻子一起来旅游。"
     ),
@@ -266,7 +266,7 @@ val bab17Stage2Part2Exercises = listOf(
         targetTranslation = "Bapak Wang dan istrinya datang berwisata bersama.",
         targetHanzi = "王先生 和 妻子 一起 来 旅游",
         targetPinyin = "Wángxiānsheng hé qīzi yìqǐ lái lǚyóu",
-        wordChips = listOf("王先生:Wángxiānsheng", "和:hé", "妻子:qīzi", "一起:yìqǐ", "来:lái", "旅游:lǚyóu"),
+        wordChips = listOf("来:lái", "旅游:lǚyóu", "一起:yìqǐ", "妻子:qīzi", "王先生:Wángxiānsheng", "和:hé"),
         correctAnswer = "王先生,和,妻子,一起,来,旅游",
         illustrationRes = 0,
         audioToSpeak = "王先生和妻子一起来旅游。"
@@ -278,7 +278,7 @@ val bab17Stage2Part2Exercises = listOf(
         targetTranslation = "Suaminya setiap pulang kerja selalu membantu memasak.",
         targetHanzi = "她丈夫 每天 下班 后都 帮忙 做饭",
         targetPinyin = "Tāzhàngfu měitiān xiàbān hòudōu bāngmáng zuòfàn",
-        wordChips = listOf("她丈夫:Tāzhàngfu", "每天:měitiān", "下班:xiàbān", "后都:hòudōu", "帮忙:bāngmáng", "做饭:zuòfàn"),
+        wordChips = listOf("帮忙:bāngmáng", "她丈夫:Tāzhàngfu", "做饭:zuòfàn", "后都:hòudōu", "下班:xiàbān", "每天:měitiān"),
         correctAnswer = "她丈夫,每天,下班,后都,帮忙,做饭",
         audioToSpeak = "她丈夫每天下班后都帮忙做饭。"
     )

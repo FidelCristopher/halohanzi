@@ -16,7 +16,7 @@ val stage4Part2Exercises = listOf<Exercise>(
         staticLeadingPinyin = "Wǒ de",
         staticTrailingText = "是 中国 人 。",
         staticTrailingPinyin = "shì Zhōngguó rén.",
-        wordChips = listOf("邻居:línjū", "男朋友:nánpéngyou", "室友:shìyǒu", "网友:wǎngyǒu", "老师:lǎoshī"),
+        wordChips = listOf("男朋友:nánpéngyou", "老师:lǎoshī", "室友:shìyǒu", "邻居:línjū", "网友:wǎngyǒu"),
         correctAnswer = "室友",
         audioToSpeak = "我的室友是中国人。"
     ),
@@ -31,7 +31,7 @@ val stage4Part2Exercises = listOf<Exercise>(
         targetHanzi = "她 的 男朋友 是 谁？",
         targetPinyin = "Tā de nánpéngyou shì shéi?",
         targetTranslation = "Siapa pacar(L)-nya?",
-        wordChips = listOf("她:tā", "的:de", "男朋友:nánpéngyou", "是:shì", "谁:shéi", "你:nǐ", "们:men", "我:wǒ"),
+        wordChips = listOf("我:wǒ", "男朋友:nánpéngyou", "谁:shéi", "的:de", "们:men", "你:nǐ", "是:shì", "她:tā"),
         correctAnswer = "她,的,男朋友,是,谁",
         audioToSpeak = "她的男朋友是谁？"
     ),
@@ -60,7 +60,7 @@ val stage4Part2Exercises = listOf<Exercise>(
         staticLeadingText = "你的",
         staticLeadingPinyin = "Nǐ de",
         staticTrailingText = "？",
-        wordChips = listOf("人:rén", "网友:wǎngyǒu", "室友:shìyǒu", "谁:shéi", "邻居:línjū", "们:men", "是:shì"),
+        wordChips = listOf("们:men", "网友:wǎngyǒu", "人:rén", "谁:shéi", "室友:shìyǒu", "邻居:línjū", "是:shì"),
         correctAnswer = "网友,是,谁",
         audioToSpeak = "你的网友是谁？"
     ),
@@ -119,7 +119,7 @@ val stage4Part2Exercises = listOf<Exercise>(
         targetTranslation = "Siapa tetanggamu?",
         targetHanzi = "你 的 邻居 是 谁？",
         targetPinyin = "Nǐ de línjū shì shéi?",
-        wordChips = listOf("你:nǐ", "的:de", "邻居:línjū", "是:shì", "人:rén", "们:men", "网友:wǎngyǒu", "谁:shéi"),
+        wordChips = listOf("谁:shéi", "人:rén", "你:nǐ", "是:shì", "网友:wǎngyǒu", "的:de", "邻居:línjū", "们:men"),
         correctAnswer = "你,的,邻居,是,谁",
         audioToSpeak = "你的邻居是谁？"
     )

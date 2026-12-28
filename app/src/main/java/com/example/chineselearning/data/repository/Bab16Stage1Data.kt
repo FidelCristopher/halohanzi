@@ -117,7 +117,7 @@ val bab16Stage1Part1Exercises = listOf(
         targetPinyin = "Tā jīntiān shēngbìng le",
         targetTranslation = "Hari ini dia sedang sakit.",
         sentenceWithBlank = "Hari ini dia sedang sakit. (arti 生病 = ________)",
-        options = listOf("sakit", "berobat", "rumah sakit", "penyakit"),
+        options = listOf("rumah sakit", "sakit", "berobat", "penyakit"),
         correctAnswer = "sakit",
         audioToSpeak = "他今天生病了。"
     ),
@@ -128,7 +128,7 @@ val bab16Stage1Part1Exercises = listOf(
         targetTranslation = "Hari ini dia sedang sakit.",
         targetHanzi = "他 今天 生病 了",
         targetPinyin = "Tā jīntiān shēngbìng le",
-        wordChips = listOf("他:Tā", "今天:jīntiān", "生病:shēngbìng", "了:le"),
+        wordChips = listOf("今天:jīntiān", "生病:shēngbìng", "他:Tā", "了:le"),
         correctAnswer = "他,今天,生病,了",
         illustrationRes = 0,
         audioToSpeak = "他今天生病了。"
@@ -140,7 +140,7 @@ val bab16Stage1Part1Exercises = listOf(
         targetTranslation = "Ibu membawa saya periksa ke dokter.",
         targetHanzi = "妈妈 带 我 看病",
         targetPinyin = "Māma dài wǒ kànbìng",
-        wordChips = listOf("妈妈:Māma", "带:dài", "我:wǒ", "看病:kànbìng"),
+        wordChips = listOf("看病:kànbìng", "妈妈:Māma", "我:wǒ", "带:dài"),
         correctAnswer = "妈妈,带,我,看病",
         audioToSpeak = "妈妈带我看病。"
     )
@@ -255,7 +255,7 @@ val bab16Stage1Part2Exercises = listOf(
         targetPinyin = "Tiānqì biànhuàdà zhùyì bǎonuǎn bié shēngbìng",
         targetTranslation = "Cuaca berubah drastis, jaga kehangatan agar tidak sakit.",
         sentenceWithBlank = "Cuaca berubah drastis, jaga kehangatan agar tidak sakit. (arti 生病 = ________)",
-        options = listOf("sakit", "berobat", "rumah sakit", "penyakit"),
+        options = listOf("penyakit", "sakit", "rumah sakit", "berobat"),
         correctAnswer = "sakit",
         audioToSpeak = "天气变化大注意保暖别生病。"
     ),
@@ -266,7 +266,7 @@ val bab16Stage1Part2Exercises = listOf(
         targetTranslation = "Cuaca berubah drastis, jaga kehangatan agar tidak sakit.",
         targetHanzi = "天气 变化大 注意 保暖 别 生病",
         targetPinyin = "Tiānqì biànhuàdà zhùyì bǎonuǎn bié shēngbìng",
-        wordChips = listOf("天气:Tiānqì", "变化大:biànhuàdà", "注意:zhùyì", "保暖:bǎonuǎn", "别:bié", "生病:shēngbìng"),
+        wordChips = listOf("别:bié", "变化大:biànhuàdà", "天气:Tiānqì", "注意:zhùyì", "保暖:bǎonuǎn", "生病:shēngbìng"),
         correctAnswer = "天气,变化大,注意,保暖,别,生病",
         illustrationRes = 0,
         audioToSpeak = "天气变化大注意保暖别生病。"
@@ -278,7 +278,7 @@ val bab16Stage1Part2Exercises = listOf(
         targetTranslation = "Kalau demam segeralah pergi berobat ke rumah sakit.",
         targetHanzi = "发烧 了就 赶紧去 医院 看病 吧",
         targetPinyin = "Fāshāo lejiù gǎnjǐnqù yīyuàn kànbìng ba",
-        wordChips = listOf("发烧:Fāshāo", "了就:lejiù", "赶紧去:gǎnjǐnqù", "医院:yīyuàn", "看病:kànbìng", "吧:ba"),
+        wordChips = listOf("看病:kànbìng", "医院:yīyuàn", "赶紧去:gǎnjǐnqù", "吧:ba", "发烧:Fāshāo", "了就:lejiù"),
         correctAnswer = "发烧,了就,赶紧去,医院,看病,吧",
         audioToSpeak = "发烧了就赶紧去医院看病吧。"
     )

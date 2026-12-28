@@ -117,7 +117,7 @@ val bab47Stage3Part1Exercises = listOf(
         targetPinyin = "Zhōumò wǒài qù túshūguǎn kànshū",
         targetTranslation = "Akhir pekan saya suka ke perpustakaan membaca buku.",
         sentenceWithBlank = "Akhir pekan saya suka ke perpustakaan membaca buku. (arti 图书馆 = ________)",
-        options = listOf("perpustakaan", "musik", "pesta gala malam", "acara pertunjukan"),
+        options = listOf("pesta gala malam", "musik", "perpustakaan", "acara pertunjukan"),
         correctAnswer = "perpustakaan",
         audioToSpeak = "周末我爱去图书馆看书。"
     ),
@@ -128,7 +128,7 @@ val bab47Stage3Part1Exercises = listOf(
         targetTranslation = "Akhir pekan saya suka ke perpustakaan membaca buku.",
         targetHanzi = "周末 我爱 去 图书馆 看书",
         targetPinyin = "Zhōumò wǒài qù túshūguǎn kànshū",
-        wordChips = listOf("周末:Zhōumò", "我爱:wǒài", "去:qù", "图书馆:túshūguǎn", "看书:kànshū"),
+        wordChips = listOf("图书馆:túshūguǎn", "看书:kànshū", "周末:Zhōumò", "我爱:wǒài", "去:qù"),
         correctAnswer = "周末,我爱,去,图书馆,看书",
         illustrationRes = 0,
         audioToSpeak = "周末我爱去图书馆看书。"
@@ -140,7 +140,7 @@ val bab47Stage3Part1Exercises = listOf(
         targetTranslation = "Saya sangat tertarik dengan kaligrafi Tiongkok.",
         targetHanzi = "我对 中国 书法 很 感兴趣",
         targetPinyin = "Wǒduì Zhōngguó shūfǎ hěn gǎnxìngqù",
-        wordChips = listOf("我对:Wǒduì", "中国:Zhōngguó", "书法:shūfǎ", "很:hěn", "感兴趣:gǎnxìngqù"),
+        wordChips = listOf("很:hěn", "感兴趣:gǎnxìngqù", "书法:shūfǎ", "中国:Zhōngguó", "我对:Wǒduì"),
         correctAnswer = "我对,中国,书法,很,感兴趣",
         audioToSpeak = "我对中国书法很感兴趣。"
     )
@@ -255,7 +255,7 @@ val bab47Stage3Part2Exercises = listOf(
         targetPinyin = "Shìtúshūguǎn zhōumòjīngcháng jǔbànmiǎnfèi jiǎngzuòwǒduì shèyǐngkètèbié gǎnxìngqù",
         targetTranslation = "Perpustakaan kota sering adakan seminar gratis, saya sangat tertarik kelas fotografi.",
         sentenceWithBlank = "Perpustakaan kota sering adakan seminar gratis, saya sangat tertarik kelas fotografi. (arti 兴趣 = ________)",
-        options = listOf("minat", "musik", "pesta gala malam", "acara pertunjukan"),
+        options = listOf("acara pertunjukan", "musik", "pesta gala malam", "minat"),
         correctAnswer = "minat",
         audioToSpeak = "市图书馆周末经常举办免费讲座我对摄影课特别感兴趣。"
     ),
@@ -266,7 +266,7 @@ val bab47Stage3Part2Exercises = listOf(
         targetTranslation = "Perpustakaan kota sering adakan seminar gratis, saya sangat tertarik kelas fotografi.",
         targetHanzi = "市图书馆 周末经常 举办免费 讲座我对 摄影课特别 感兴趣",
         targetPinyin = "Shìtúshūguǎn zhōumòjīngcháng jǔbànmiǎnfèi jiǎngzuòwǒduì shèyǐngkètèbié gǎnxìngqù",
-        wordChips = listOf("市图书馆:Shìtúshūguǎn", "周末经常:zhōumòjīngcháng", "举办免费:jǔbànmiǎnfèi", "讲座我对:jiǎngzuòwǒduì", "摄影课特别:shèyǐngkètèbié", "感兴趣:gǎnxìngqù"),
+        wordChips = listOf("讲座我对:jiǎngzuòwǒduì", "市图书馆:Shìtúshūguǎn", "摄影课特别:shèyǐngkètèbié", "感兴趣:gǎnxìngqù", "周末经常:zhōumòjīngcháng", "举办免费:jǔbànmiǎnfèi"),
         correctAnswer = "市图书馆,周末经常,举办免费,讲座我对,摄影课特别,感兴趣",
         illustrationRes = 0,
         audioToSpeak = "市图书馆周末经常举办免费讲座我对摄影课特别感兴趣。"
@@ -278,7 +278,7 @@ val bab47Stage3Part2Exercises = listOf(
         targetTranslation = "Mengembangkan satu dua hobi yang disukai membuat hidup jauh lebih berwarna.",
         targetHanzi = "培养一两项 自己真正 喜欢的 兴趣爱好 能让生活更 有趣",
         targetPinyin = "Péiyǎngyīliǎngxiàng zìjǐzhēnzhèng xǐhuande xìngqùàihào néngràngshēnghuógèng yǒuqù",
-        wordChips = listOf("培养一两项:Péiyǎngyīliǎngxiàng", "自己真正:zìjǐzhēnzhèng", "喜欢的:xǐhuande", "兴趣爱好:xìngqùàihào", "能让生活更:néngràngshēnghuógèng", "有趣:yǒuqù"),
+        wordChips = listOf("能让生活更:néngràngshēnghuógèng", "培养一两项:Péiyǎngyīliǎngxiàng", "喜欢的:xǐhuande", "兴趣爱好:xìngqùàihào", "自己真正:zìjǐzhēnzhèng", "有趣:yǒuqù"),
         correctAnswer = "培养一两项,自己真正,喜欢的,兴趣爱好,能让生活更,有趣",
         audioToSpeak = "培养一两项自己真正喜欢的兴趣爱好能让生活更有趣。"
     )

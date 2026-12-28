@@ -31,7 +31,7 @@ val stage1Part2Exercises = listOf<Exercise>(
         targetPinyin = "Wǒ de nánpéngyou shì yīshēng",
         targetTranslation = "Pacar(L) saya adalah seorang dokter.",
         sentenceWithBlank = "________ saya adalah seorang dokter.",
-        options = listOf("Pacar(L)", "Istri", "Suami"),
+        options = listOf("Suami", "Istri", "Pacar(L)"),
         correctAnswer = "Pacar(L)",
         audioToSpeak = "我的男朋友是医生。"
     ),
@@ -82,7 +82,7 @@ val stage1Part2Exercises = listOf<Exercise>(
         targetHanzi = "你 的 男朋友 是 中国 人 吗？",
         targetPinyin = "Nǐ de nánpéngyou shì Zhōngguó rén ma?",
         targetTranslation = "Apakah pacarmu(L) orang Tiongkok?",
-        wordChips = listOf("你:nǐ", "的:de", "男朋友:nánpéngyou", "是:shì", "中国:Zhōngguó", "人:rén", "吗:ma", "女朋友:nǚpéngyou", "朋友:péngyou", "不:bù", "们:men"),
+        wordChips = listOf("的:de", "中国:Zhōngguó", "不:bù", "你:nǐ", "朋友:péngyou", "女朋友:nǚpéngyou", "是:shì", "人:rén", "吗:ma", "男朋友:nánpéngyou", "们:men"),
         correctAnswer = "你,的,男朋友,是,中国,人,吗",
         audioToSpeak = "你的男朋友是中国人吗？"
     ),
@@ -127,7 +127,7 @@ val stage1Part2Exercises = listOf<Exercise>(
         targetHanzi = "我 是 他 的 女朋友。",
         targetPinyin = "Wǒ shì tā de nǚpéngyou.",
         targetTranslation = "Saya adalah pacar(P)-nya.",
-        wordChips = listOf("我:wǒ", "是:shì", "他:tā", "的:de", "女朋友:nǚpéngyou", "同学:tóngxué", "男朋友:nánpéngyou", "朋友:péngyou", "们:men"),
+        wordChips = listOf("们:men", "朋友:péngyou", "我:wǒ", "女朋友:nǚpéngyou", "是:shì", "他:tā", "男朋友:nánpéngyou", "的:de", "同学:tóngxué"),
         correctAnswer = "我,是,他,的,女朋友",
         audioToSpeak = "我是他的女朋友。"
     ),
@@ -147,7 +147,7 @@ val stage1Part2Exercises = listOf<Exercise>(
         hasTrailingLine2 = true,
         trailingLine2Text = "人 。",
         trailingLine2Pinyin = "rén",
-        wordChips = listOf("同学:tóngxué", "女朋友:nǚpéngyou", "男朋友:nánpéngyou", "的:de", "们:men", "朋友:péngyou"),
+        wordChips = listOf("朋友:péngyou", "同学:tóngxué", "女朋友:nǚpéngyou", "的:de", "们:men", "男朋友:nánpéngyou"),
         correctAnswer = "的,男朋友",
         audioToSpeak = "我的男朋友是中国人。"
     )

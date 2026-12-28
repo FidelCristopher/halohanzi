@@ -255,7 +255,7 @@ val bab120Stage4Part2Exercises = listOf(
         targetTranslation = "Layar ponsel menampilkan bahwa hari ini akan hujan.",
         targetHanzi = "手机 屏幕上 显示 今天 有 雨。",
         targetPinyin = "Shǒujī píngmùshàng xiǎnshì jīntiān yǒu yǔ.",
-        wordChips = listOf("手机:Shǒujī", "屏幕上:píngmùshàng", "显示:xiǎnshì", "今天:jīntiān", "有:yǒu", "雨。:yǔ."),
+        wordChips = listOf("显示:xiǎnshì", "今天:jīntiān", "雨。:yǔ.", "屏幕上:píngmùshàng", "手机:Shǒujī", "有:yǒu"),
         correctAnswer = "手机,屏幕上,显示,今天,有,雨。",
         illustrationRes = 0,
         audioToSpeak = "手机屏幕上显示今天有雨。"
@@ -268,7 +268,7 @@ val bab120Stage4Part2Exercises = listOf(
         targetTranslation = "Seberapa besar luas taman ini?",
         targetHanzi = "这个 公园的 面积 有 多 大？",
         targetPinyin = "Zhège gōngyuánde miànjī yǒu duō dà?",
-        wordChips = listOf("这个:Zhège", "公园的:gōngyuánde", "面积:miànjī", "有:yǒu", "多:duō", "大？:dà?"),
+        wordChips = listOf("大？:dà?", "多:duō", "有:yǒu", "这个:Zhège", "公园的:gōngyuánde", "面积:miànjī"),
         correctAnswer = "这个,公园的,面积,有,多,大？",
         audioToSpeak = "这个公园的面积有多大？"
     )

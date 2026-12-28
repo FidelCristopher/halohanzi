@@ -134,7 +134,7 @@ val bab117Stage5Part1Exercises = listOf(
         targetTranslation = "Semuanya sudah datang lengkap.",
         targetHanzi = "大家 都 来 齐 了。",
         targetPinyin = "Dàjiā dōu lái qí le.",
-        wordChips = listOf("大家:Dàjiā", "都:dōu", "来:lái", "齐:qí", "了。:le."),
+        wordChips = listOf("了。:le.", "大家:Dàjiā", "齐:qí", "都:dōu", "来:lái"),
         correctAnswer = "大家,都,来,齐,了。",
         audioToSpeak = "大家都来齐了。"
     )
@@ -255,7 +255,7 @@ val bab117Stage5Part2Exercises = listOf(
         targetTranslation = "Saya menunggunya satu jam penuh.",
         targetHanzi = "我 整整 等了 他 一 小时。",
         targetPinyin = "Wǒ zhěngzhěng děngle tā yì xiǎoshí.",
-        wordChips = listOf("我:Wǒ", "整整:zhěngzhěng", "等了:děngle", "他:tā", "一:yì", "小时。:xiǎoshí."),
+        wordChips = listOf("等了:děngle", "一:yì", "整整:zhěngzhěng", "小时。:xiǎoshí.", "我:Wǒ", "他:tā"),
         correctAnswer = "我,整整,等了,他,一,小时。",
         illustrationRes = 0,
         audioToSpeak = "我整整等了他一小时。"
@@ -268,7 +268,7 @@ val bab117Stage5Part2Exercises = listOf(
         targetTranslation = "Buku-buku di atas meja tersusun sangat rapi.",
         targetHanzi = "桌子上 的 书 摆得 很 整齐。",
         targetPinyin = "Zhuōzishàng de shū bǎide hěn zhěngqí.",
-        wordChips = listOf("桌子上:Zhuōzishàng", "的:de", "书:shū", "摆得:bǎide", "很:hěn", "整齐。:zhěngqí."),
+        wordChips = listOf("很:hěn", "摆得:bǎide", "桌子上:Zhuōzishàng", "的:de", "书:shū", "整齐。:zhěngqí."),
         correctAnswer = "桌子上,的,书,摆得,很,整齐。",
         audioToSpeak = "桌子上的书摆得很整齐。"
     )

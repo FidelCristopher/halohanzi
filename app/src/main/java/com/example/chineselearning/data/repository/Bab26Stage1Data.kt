@@ -117,7 +117,7 @@ val bab26Stage1Part1Exercises = listOf(
         targetPinyin = "Wǒ jīntiān yǒudiǎnr tóu téng",
         targetTranslation = "Hari ini kepala saya agak pusing.",
         sentenceWithBlank = "Hari ini kepala saya agak pusing. (arti 头 = ________)",
-        options = listOf("kepala", "sakit", "nyaman", "obat"),
+        options = listOf("nyaman", "kepala", "obat", "sakit"),
         correctAnswer = "kepala",
         audioToSpeak = "我今天有点儿头疼。"
     ),
@@ -128,7 +128,7 @@ val bab26Stage1Part1Exercises = listOf(
         targetTranslation = "Hari ini kepala saya agak pusing.",
         targetHanzi = "我 今天 有点儿 头 疼",
         targetPinyin = "Wǒ jīntiān yǒudiǎnr tóu téng",
-        wordChips = listOf("我:Wǒ", "今天:jīntiān", "有点儿:yǒudiǎnr", "头:tóu", "疼:téng"),
+        wordChips = listOf("头:tóu", "疼:téng", "有点儿:yǒudiǎnr", "我:Wǒ", "今天:jīntiān"),
         correctAnswer = "我,今天,有点儿,头,疼",
         illustrationRes = 0,
         audioToSpeak = "我今天有点儿头疼。"
@@ -140,7 +140,7 @@ val bab26Stage1Part1Exercises = listOf(
         targetTranslation = "Bagian mana yang terasa nyeri?",
         targetHanzi = "你 哪里 觉得 疼",
         targetPinyin = "Nǐ nǎlǐ juéde téng",
-        wordChips = listOf("你:Nǐ", "哪里:nǎlǐ", "觉得:juéde", "疼:téng"),
+        wordChips = listOf("觉得:juéde", "你:Nǐ", "哪里:nǎlǐ", "疼:téng"),
         correctAnswer = "你,哪里,觉得,疼",
         audioToSpeak = "你哪里觉得疼。"
     )
@@ -255,7 +255,7 @@ val bab26Stage1Part2Exercises = listOf(
         targetPinyin = "Zuówǎnméi shuìhǎo zǎoshang qǐláitóu yǒudiǎnr yūn",
         targetTranslation = "Semalam kurang tidur, bangun pagi kepala agak pusing.",
         sentenceWithBlank = "Semalam kurang tidur, bangun pagi kepala agak pusing. (arti 头 = ________)",
-        options = listOf("kepala", "sakit", "nyaman", "obat"),
+        options = listOf("sakit", "obat", "nyaman", "kepala"),
         correctAnswer = "kepala",
         audioToSpeak = "昨晚没睡好早上起来头有点儿晕。"
     ),
@@ -266,7 +266,7 @@ val bab26Stage1Part2Exercises = listOf(
         targetTranslation = "Semalam kurang tidur, bangun pagi kepala agak pusing.",
         targetHanzi = "昨晚没 睡好 早上 起来头 有点儿 晕",
         targetPinyin = "Zuówǎnméi shuìhǎo zǎoshang qǐláitóu yǒudiǎnr yūn",
-        wordChips = listOf("昨晚没:Zuówǎnméi", "睡好:shuìhǎo", "早上:zǎoshang", "起来头:qǐláitóu", "有点儿:yǒudiǎnr", "晕:yūn"),
+        wordChips = listOf("睡好:shuìhǎo", "有点儿:yǒudiǎnr", "早上:zǎoshang", "晕:yūn", "昨晚没:Zuówǎnméi", "起来头:qǐláitóu"),
         correctAnswer = "昨晚没,睡好,早上,起来头,有点儿,晕",
         illustrationRes = 0,
         audioToSpeak = "昨晚没睡好早上起来头有点儿晕。"
@@ -278,7 +278,7 @@ val bab26Stage1Part2Exercises = listOf(
         targetTranslation = "Kalau tenggorokan sakit, perbanyak air hangat dan kurangi pedas.",
         targetHanzi = "如果 嗓子 疼就 多喝 温水 少吃辣",
         targetPinyin = "Rúguǒ sǎngzi téngjiù duōhē wēnshuǐ shǎochīlà",
-        wordChips = listOf("如果:Rúguǒ", "嗓子:sǎngzi", "疼就:téngjiù", "多喝:duōhē", "温水:wēnshuǐ", "少吃辣:shǎochīlà"),
+        wordChips = listOf("嗓子:sǎngzi", "多喝:duōhē", "少吃辣:shǎochīlà", "疼就:téngjiù", "如果:Rúguǒ", "温水:wēnshuǐ"),
         correctAnswer = "如果,嗓子,疼就,多喝,温水,少吃辣",
         audioToSpeak = "如果嗓子疼就多喝温水少吃辣。"
     )

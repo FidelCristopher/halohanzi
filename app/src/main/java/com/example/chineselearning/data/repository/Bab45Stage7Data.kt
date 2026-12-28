@@ -117,7 +117,7 @@ val bab45Stage7Part1Exercises = listOf(
         targetPinyin = "Chōngzú shuìmiánduì jiànkāng hěn zhòngyào",
         targetTranslation = "Tidur cukup sangat penting bagi kesehatan.",
         sentenceWithBlank = "Tidur cukup sangat penting bagi kesehatan. (arti 重要 = ________)",
-        options = listOf("penting", "pasien", "rawat inap", "keluar RS (sembuh)"),
+        options = listOf("pasien", "keluar RS (sembuh)", "rawat inap", "penting"),
         correctAnswer = "penting",
         audioToSpeak = "充足睡眠对健康很重要。"
     ),
@@ -128,7 +128,7 @@ val bab45Stage7Part1Exercises = listOf(
         targetTranslation = "Tidur cukup sangat penting bagi kesehatan.",
         targetHanzi = "充足 睡眠对 健康 很 重要",
         targetPinyin = "Chōngzú shuìmiánduì jiànkāng hěn zhòngyào",
-        wordChips = listOf("充足:Chōngzú", "睡眠对:shuìmiánduì", "健康:jiànkāng", "很:hěn", "重要:zhòngyào"),
+        wordChips = listOf("很:hěn", "重要:zhòngyào", "睡眠对:shuìmiánduì", "充足:Chōngzú", "健康:jiànkāng"),
         correctAnswer = "充足,睡眠对,健康,很,重要",
         illustrationRes = 0,
         audioToSpeak = "充足睡眠对健康很重要。"
@@ -140,7 +140,7 @@ val bab45Stage7Part1Exercises = listOf(
         targetTranslation = "Begadang akan memengaruhi semangat keesokan harinya.",
         targetHanzi = "熬夜会 影响 第二天 的 精神",
         targetPinyin = "Áoyèhuì yǐngxiǎng dìèrtiān de jīngshen",
-        wordChips = listOf("熬夜会:Áoyèhuì", "影响:yǐngxiǎng", "第二天:dìèrtiān", "的:de", "精神:jīngshen"),
+        wordChips = listOf("影响:yǐngxiǎng", "第二天:dìèrtiān", "的:de", "熬夜会:Áoyèhuì", "精神:jīngshen"),
         correctAnswer = "熬夜会,影响,第二天,的,精神",
         audioToSpeak = "熬夜会影响第二天的精神。"
     )
@@ -255,7 +255,7 @@ val bab45Stage7Part2Exercises = listOf(
         targetPinyin = "Bǎochíjījí lèguānde xīntàiduì shēntǐkāngfù yǒuzhefēicháng zhòngyàodeyǐngxiǎng",
         targetTranslation = "Menjaga sikap optimis memiliki dampak sangat penting bagi pemulihan tubuh.",
         sentenceWithBlank = "Menjaga sikap optimis memiliki dampak sangat penting bagi pemulihan tubuh. (arti 重要 = ________)",
-        options = listOf("penting", "pasien", "rawat inap", "keluar RS (sembuh)"),
+        options = listOf("keluar RS (sembuh)", "pasien", "rawat inap", "penting"),
         correctAnswer = "penting",
         audioToSpeak = "保持积极乐观的心态对身体康复有着非常重要的影响。"
     ),
@@ -266,7 +266,7 @@ val bab45Stage7Part2Exercises = listOf(
         targetTranslation = "Menjaga sikap optimis memiliki dampak sangat penting bagi pemulihan tubuh.",
         targetHanzi = "保持积极 乐观的 心态对 身体康复 有着非常 重要的影响",
         targetPinyin = "Bǎochíjījí lèguānde xīntàiduì shēntǐkāngfù yǒuzhefēicháng zhòngyàodeyǐngxiǎng",
-        wordChips = listOf("保持积极:Bǎochíjījí", "乐观的:lèguānde", "心态对:xīntàiduì", "身体康复:shēntǐkāngfù", "有着非常:yǒuzhefēicháng", "重要的影响:zhòngyàodeyǐngxiǎng"),
+        wordChips = listOf("身体康复:shēntǐkāngfù", "保持积极:Bǎochíjījí", "有着非常:yǒuzhefēicháng", "重要的影响:zhòngyàodeyǐngxiǎng", "乐观的:lèguānde", "心态对:xīntàiduì"),
         correctAnswer = "保持积极,乐观的,心态对,身体康复,有着非常,重要的影响",
         illustrationRes = 0,
         audioToSpeak = "保持积极乐观的心态对身体康复有着非常重要的影响。"
@@ -278,7 +278,7 @@ val bab45Stage7Part2Exercises = listOf(
         targetTranslation = "Hujan deras mendadak ini tidak memengaruhi semangat warga ikut jalan sehat amal.",
         targetHanzi = "这场突如其来 的大雨 没有影响 大家参加 公益健步走 的热情",
         targetPinyin = "Zhèchǎngtūrúqílái dedàyǔ méiyǒuyǐngxiǎng dàjiācānjiā gōngyìjiànbùzǒu derèqíng",
-        wordChips = listOf("这场突如其来:Zhèchǎngtūrúqílái", "的大雨:dedàyǔ", "没有影响:méiyǒuyǐngxiǎng", "大家参加:dàjiācānjiā", "公益健步走:gōngyìjiànbùzǒu", "的热情:derèqíng"),
+        wordChips = listOf("的热情:derèqíng", "这场突如其来:Zhèchǎngtūrúqílái", "的大雨:dedàyǔ", "没有影响:méiyǒuyǐngxiǎng", "公益健步走:gōngyìjiànbùzǒu", "大家参加:dàjiācānjiā"),
         correctAnswer = "这场突如其来,的大雨,没有影响,大家参加,公益健步走,的热情",
         audioToSpeak = "这场突如其来的大雨没有影响大家参加公益健步走的热情。"
     )

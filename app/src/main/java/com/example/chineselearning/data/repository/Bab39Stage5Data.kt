@@ -117,7 +117,7 @@ val bab39Stage5Part1Exercises = listOf(
         targetPinyin = "Qǐngbāng wǒmen pāizhāng zhào ba",
         targetTranslation = "Tolong bantu ambilkan foto kami ya.",
         sentenceWithBlank = "Tolong bantu ambilkan foto kami ya. (arti 拍照 = ________)",
-        options = listOf("mengambil foto", "hotel", "paspor", "wisatawan"),
+        options = listOf("paspor", "wisatawan", "mengambil foto", "hotel"),
         correctAnswer = "mengambil foto",
         audioToSpeak = "请帮我们拍张照吧。"
     ),
@@ -128,7 +128,7 @@ val bab39Stage5Part1Exercises = listOf(
         targetTranslation = "Tolong bantu ambilkan foto kami ya.",
         targetHanzi = "请帮 我们 拍张 照 吧",
         targetPinyin = "Qǐngbāng wǒmen pāizhāng zhào ba",
-        wordChips = listOf("请帮:Qǐngbāng", "我们:wǒmen", "拍张:pāizhāng", "照:zhào", "吧:ba"),
+        wordChips = listOf("请帮:Qǐngbāng", "照:zhào", "吧:ba", "拍张:pāizhāng", "我们:wǒmen"),
         correctAnswer = "请帮,我们,拍张,照,吧",
         illustrationRes = 0,
         audioToSpeak = "请帮我们拍张照吧。"
@@ -140,7 +140,7 @@ val bab39Stage5Part1Exercises = listOf(
         targetTranslation = "Budaya di berbagai penjuru dunia punya keunikan masing-masing.",
         targetHanzi = "世界 各地 文化 各有 特色",
         targetPinyin = "Shìjiè gèdì wénhuà gèyǒu tèsè",
-        wordChips = listOf("世界:Shìjiè", "各地:gèdì", "文化:wénhuà", "各有:gèyǒu", "特色:tèsè"),
+        wordChips = listOf("文化:wénhuà", "世界:Shìjiè", "各有:gèyǒu", "特色:tèsè", "各地:gèdì"),
         correctAnswer = "世界,各地,文化,各有,特色",
         audioToSpeak = "世界各地文化各有特色。"
     )
@@ -255,7 +255,7 @@ val bab39Stage5Part2Exercises = listOf(
         targetPinyin = "Bówùguǎn bùfenzhǎntīng jìnzhǐ pāizhàoqǐng dàjiāliúyì tíshìpái",
         targetTranslation = "Sebagian ruang pamer museum dilarang memotret, harap perhatikan papan petunjuk.",
         sentenceWithBlank = "Sebagian ruang pamer museum dilarang memotret, harap perhatikan papan petunjuk. (arti 国家 = ________)",
-        options = listOf("negara", "hotel", "paspor", "wisatawan"),
+        options = listOf("paspor", "negara", "wisatawan", "hotel"),
         correctAnswer = "negara",
         audioToSpeak = "博物馆部分展厅禁止拍照请大家留意提示牌。"
     ),
@@ -266,7 +266,7 @@ val bab39Stage5Part2Exercises = listOf(
         targetTranslation = "Sebagian ruang pamer museum dilarang memotret, harap perhatikan papan petunjuk.",
         targetHanzi = "博物馆 部分展厅 禁止 拍照请 大家留意 提示牌",
         targetPinyin = "Bówùguǎn bùfenzhǎntīng jìnzhǐ pāizhàoqǐng dàjiāliúyì tíshìpái",
-        wordChips = listOf("博物馆:Bówùguǎn", "部分展厅:bùfenzhǎntīng", "禁止:jìnzhǐ", "拍照请:pāizhàoqǐng", "大家留意:dàjiāliúyì", "提示牌:tíshìpái"),
+        wordChips = listOf("博物馆:Bówùguǎn", "大家留意:dàjiāliúyì", "提示牌:tíshìpái", "禁止:jìnzhǐ", "拍照请:pāizhàoqǐng", "部分展厅:bùfenzhǎntīng"),
         correctAnswer = "博物馆,部分展厅,禁止,拍照请,大家留意,提示牌",
         illustrationRes = 0,
         audioToSpeak = "博物馆部分展厅禁止拍照请大家留意提示牌。"
@@ -278,7 +278,7 @@ val bab39Stage5Part2Exercises = listOf(
         targetTranslation = "Lebih sering berkunjung ke berbagai negara membuat kita makin mengenal dunia ini.",
         targetHanzi = "多去不同 国家看看 能让 我们更 了解这个 世界",
         targetPinyin = "Duōqùbùtóng guójiākànkan néngràng wǒmengèng liǎojiězhègè shìjiè",
-        wordChips = listOf("多去不同:Duōqùbùtóng", "国家看看:guójiākànkan", "能让:néngràng", "我们更:wǒmengèng", "了解这个:liǎojiězhègè", "世界:shìjiè"),
+        wordChips = listOf("多去不同:Duōqùbùtóng", "世界:shìjiè", "国家看看:guójiākànkan", "了解这个:liǎojiězhègè", "我们更:wǒmengèng", "能让:néngràng"),
         correctAnswer = "多去不同,国家看看,能让,我们更,了解这个,世界",
         audioToSpeak = "多去不同国家看看能让我们更了解这个世界。"
     )

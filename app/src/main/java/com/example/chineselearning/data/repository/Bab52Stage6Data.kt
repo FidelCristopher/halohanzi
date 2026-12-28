@@ -117,7 +117,7 @@ val bab52Stage6Part1Exercises = listOf(
         targetPinyin = "Jiānchí měitiān liànxí qíshíbù róngyì",
         targetTranslation = "Konsisten berlatih setiap hari sebenarnya tidak mudah.",
         sentenceWithBlank = "Konsisten berlatih setiap hari sebenarnya tidak mudah. (arti 容易 = ________)",
-        options = listOf("mudah", "partikel disposisi bǎ", "oleh (penanda pasif)", "berubah menjadi"),
+        options = listOf("mudah", "partikel disposisi bǎ", "berubah menjadi", "oleh (penanda pasif)"),
         correctAnswer = "mudah",
         audioToSpeak = "坚持每天练习其实不容易。"
     ),
@@ -128,7 +128,7 @@ val bab52Stage6Part1Exercises = listOf(
         targetTranslation = "Konsisten berlatih setiap hari sebenarnya tidak mudah.",
         targetHanzi = "坚持 每天 练习 其实不 容易",
         targetPinyin = "Jiānchí měitiān liànxí qíshíbù róngyì",
-        wordChips = listOf("坚持:Jiānchí", "每天:měitiān", "练习:liànxí", "其实不:qíshíbù", "容易:róngyì"),
+        wordChips = listOf("其实不:qíshíbù", "每天:měitiān", "容易:róngyì", "坚持:Jiānchí", "练习:liànxí"),
         correctAnswer = "坚持,每天,练习,其实不,容易",
         illustrationRes = 0,
         audioToSpeak = "坚持每天练习其实不容易。"
@@ -140,7 +140,7 @@ val bab52Stage6Part1Exercises = listOf(
         targetTranslation = "Ini adalah pilihan saya sendiri.",
         targetHanzi = "这是 我 自己 的 选择",
         targetPinyin = "Zhèshì wǒ zìjǐ de xuǎnzé",
-        wordChips = listOf("这是:Zhèshì", "我:wǒ", "自己:zìjǐ", "的:de", "选择:xuǎnzé"),
+        wordChips = listOf("自己:zìjǐ", "选择:xuǎnzé", "我:wǒ", "这是:Zhèshì", "的:de"),
         correctAnswer = "这是,我,自己,的,选择",
         audioToSpeak = "这是我自己的选择。"
     )
@@ -255,7 +255,7 @@ val bab52Stage6Part2Exercises = listOf(
         targetPinyin = "Gāngcái háifàngzài zhuōshàngde yǎnjìngzěnme zhuǎnyǎnjiù bújiànlene",
         targetTranslation = "Kacamata yang tadi masih di atas meja kenapa sekejap sudah hilang ya?",
         sentenceWithBlank = "Kacamata yang tadi masih di atas meja kenapa sekejap sudah hilang ya? (arti 选择 = ________)",
-        options = listOf("memilih", "partikel disposisi bǎ", "oleh (penanda pasif)", "berubah menjadi"),
+        options = listOf("berubah menjadi", "partikel disposisi bǎ", "oleh (penanda pasif)", "memilih"),
         correctAnswer = "memilih",
         audioToSpeak = "刚才还放在桌上的眼镜怎么转眼就不见了呢。"
     ),
@@ -266,7 +266,7 @@ val bab52Stage6Part2Exercises = listOf(
         targetTranslation = "Kacamata yang tadi masih di atas meja kenapa sekejap sudah hilang ya?",
         targetHanzi = "刚才 还放在 桌上的 眼镜怎么 转眼就 不见了呢",
         targetPinyin = "Gāngcái háifàngzài zhuōshàngde yǎnjìngzěnme zhuǎnyǎnjiù bújiànlene",
-        wordChips = listOf("刚才:Gāngcái", "还放在:háifàngzài", "桌上的:zhuōshàngde", "眼镜怎么:yǎnjìngzěnme", "转眼就:zhuǎnyǎnjiù", "不见了呢:bújiànlene"),
+        wordChips = listOf("不见了呢:bújiànlene", "桌上的:zhuōshàngde", "转眼就:zhuǎnyǎnjiù", "眼镜怎么:yǎnjìngzěnme", "还放在:háifàngzài", "刚才:Gāngcái"),
         correctAnswer = "刚才,还放在,桌上的,眼镜怎么,转眼就,不见了呢",
         illustrationRes = 0,
         audioToSpeak = "刚才还放在桌上的眼镜怎么转眼就不见了呢。"
@@ -278,7 +278,7 @@ val bab52Stage6Part2Exercises = listOf(
         targetTranslation = "Menghadapi pilihan penting hidup, dengarkan saran keluarga sebelum memutuskan lebih bijak.",
         targetHanzi = "面对人生的 重要选择 听听家人 建议再做 决定会更 稳妥",
         targetPinyin = "Miànduìrénshēngde zhòngyàoxuǎnzé tīngtingjiārén jiànyìzàizuò juédìnghuìgèng wěntuǒ",
-        wordChips = listOf("面对人生的:Miànduìrénshēngde", "重要选择:zhòngyàoxuǎnzé", "听听家人:tīngtingjiārén", "建议再做:jiànyìzàizuò", "决定会更:juédìnghuìgèng", "稳妥:wěntuǒ"),
+        wordChips = listOf("稳妥:wěntuǒ", "重要选择:zhòngyàoxuǎnzé", "听听家人:tīngtingjiārén", "面对人生的:Miànduìrénshēngde", "决定会更:juédìnghuìgèng", "建议再做:jiànyìzàizuò"),
         correctAnswer = "面对人生的,重要选择,听听家人,建议再做,决定会更,稳妥",
         audioToSpeak = "面对人生的重要选择听听家人建议再做决定会更稳妥。"
     )

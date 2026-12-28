@@ -117,7 +117,7 @@ val bab41Stage2Part1Exercises = listOf(
         targetPinyin = "Qǐngyòng xīncí zào gè jùzi",
         targetTranslation = "Silakan buat satu kalimat dengan kata baru.",
         sentenceWithBlank = "Silakan buat satu kalimat dengan kata baru. (arti 句子 = ________)",
-        options = listOf("kalimat", "bahasa", "kamus bahasa", "kalimat (satuan)"),
+        options = listOf("bahasa", "kalimat (satuan)", "kamus bahasa", "kalimat"),
         correctAnswer = "kalimat",
         audioToSpeak = "请用新词造个句子。"
     ),
@@ -128,7 +128,7 @@ val bab41Stage2Part1Exercises = listOf(
         targetTranslation = "Silakan buat satu kalimat dengan kata baru.",
         targetHanzi = "请用 新词 造 个 句子",
         targetPinyin = "Qǐngyòng xīncí zào gè jùzi",
-        wordChips = listOf("请用:Qǐngyòng", "新词:xīncí", "造:zào", "个:gè", "句子:jùzi"),
+        wordChips = listOf("个:gè", "句子:jùzi", "造:zào", "请用:Qǐngyòng", "新词:xīncí"),
         correctAnswer = "请用,新词,造,个,句子",
         illustrationRes = 0,
         audioToSpeak = "请用新词造个句子。"
@@ -140,7 +140,7 @@ val bab41Stage2Part1Exercises = listOf(
         targetTranslation = "Silakan buka halaman dua puluh.",
         targetHanzi = "请 翻到 第 二十 页",
         targetPinyin = "Qǐng fāndào dì èrshí yè",
-        wordChips = listOf("请:Qǐng", "翻到:fāndào", "第:dì", "二十:èrshí", "页:yè"),
+        wordChips = listOf("第:dì", "翻到:fāndào", "页:yè", "请:Qǐng", "二十:èrshí"),
         correctAnswer = "请,翻到,第,二十,页",
         audioToSpeak = "请翻到第二十页。"
     )
@@ -255,7 +255,7 @@ val bab41Stage2Part2Exercises = listOf(
         targetPinyin = "Qǐnglǎngdú zhèpiān wénzhāngde dìsānduàn zhùyìyǔdiào zìrán",
         targetTranslation = "Silakan baca lantang paragraf ketiga artikel ini dengan intonasi alami.",
         sentenceWithBlank = "Silakan baca lantang paragraf ketiga artikel ini dengan intonasi alami. (arti 段 = ________)",
-        options = listOf("paragraf", "bahasa", "kamus bahasa", "kalimat (satuan)"),
+        options = listOf("paragraf", "kalimat (satuan)", "kamus bahasa", "bahasa"),
         correctAnswer = "paragraf",
         audioToSpeak = "请朗读这篇文章的第三段注意语调自然。"
     ),
@@ -266,7 +266,7 @@ val bab41Stage2Part2Exercises = listOf(
         targetTranslation = "Silakan baca lantang paragraf ketiga artikel ini dengan intonasi alami.",
         targetHanzi = "请朗读 这篇 文章的 第三段 注意语调 自然",
         targetPinyin = "Qǐnglǎngdú zhèpiān wénzhāngde dìsānduàn zhùyìyǔdiào zìrán",
-        wordChips = listOf("请朗读:Qǐnglǎngdú", "这篇:zhèpiān", "文章的:wénzhāngde", "第三段:dìsānduàn", "注意语调:zhùyìyǔdiào", "自然:zìrán"),
+        wordChips = listOf("自然:zìrán", "文章的:wénzhāngde", "第三段:dìsānduàn", "注意语调:zhùyìyǔdiào", "这篇:zhèpiān", "请朗读:Qǐnglǎngdú"),
         correctAnswer = "请朗读,这篇,文章的,第三段,注意语调,自然",
         illustrationRes = 0,
         audioToSpeak = "请朗读这篇文章的第三段注意语调自然。"
@@ -278,7 +278,7 @@ val bab41Stage2Part2Exercises = listOf(
         targetTranslation = "Menyalin kalimat indah ke buku catatan sangat membantu kemampuan menulis.",
         targetHanzi = "把优美 的句子 抄在 笔记本 上对写作 很有帮助",
         targetPinyin = "Bǎyōuměi dejùzi chāozài bǐjìběn shàngduìxiězuò hěnyǒubāngzhù",
-        wordChips = listOf("把优美:Bǎyōuměi", "的句子:dejùzi", "抄在:chāozài", "笔记本:bǐjìběn", "上对写作:shàngduìxiězuò", "很有帮助:hěnyǒubāngzhù"),
+        wordChips = listOf("把优美:Bǎyōuměi", "很有帮助:hěnyǒubāngzhù", "上对写作:shàngduìxiězuò", "抄在:chāozài", "笔记本:bǐjìběn", "的句子:dejùzi"),
         correctAnswer = "把优美,的句子,抄在,笔记本,上对写作,很有帮助",
         audioToSpeak = "把优美的句子抄在笔记本上对写作很有帮助。"
     )

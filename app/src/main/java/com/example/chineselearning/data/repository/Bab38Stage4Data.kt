@@ -117,7 +117,7 @@ val bab38Stage4Part1Exercises = listOf(
         targetPinyin = "Wǒmen míngzǎo bādiǎn chūfā",
         targetTranslation = "Kita berangkat besok pagi jam delapan.",
         sentenceWithBlank = "Kita berangkat besok pagi jam delapan. (arti 离开 = ________)",
-        options = listOf("meninggalkan", "mobil", "sepeda", "kereta cepat"),
+        options = listOf("kereta cepat", "meninggalkan", "sepeda", "mobil"),
         correctAnswer = "meninggalkan",
         audioToSpeak = "我们明早八点出发。"
     ),
@@ -140,7 +140,7 @@ val bab38Stage4Part1Exercises = listOf(
         targetTranslation = "Saat rapat jangan sampai terlambat.",
         targetHanzi = "开会 千万 别 迟到",
         targetPinyin = "Kāihuì qiānwàn bié chídào",
-        wordChips = listOf("开会:Kāihuì", "千万:qiānwàn", "别:bié", "迟到:chídào"),
+        wordChips = listOf("迟到:chídào", "千万:qiānwàn", "别:bié", "开会:Kāihuì"),
         correctAnswer = "开会,千万,别,迟到",
         audioToSpeak = "开会千万别迟到。"
     )
@@ -255,7 +255,7 @@ val bab38Stage4Part2Exercises = listOf(
         targetPinyin = "Líkāifángjiān qiánqǐngquèrèn kōngtiáohé diàndēng dōuyǐ guānbì",
         targetTranslation = "Sebelum meninggalkan ruangan harap pastikan AC dan lampu sudah dimatikan.",
         sentenceWithBlank = "Sebelum meninggalkan ruangan harap pastikan AC dan lampu sudah dimatikan. (arti 出发 = ________)",
-        options = listOf("berangkat", "mobil", "sepeda", "kereta cepat"),
+        options = listOf("kereta cepat", "mobil", "sepeda", "berangkat"),
         correctAnswer = "berangkat",
         audioToSpeak = "离开房间前请确认空调和电灯都已关闭。"
     ),
@@ -266,7 +266,7 @@ val bab38Stage4Part2Exercises = listOf(
         targetTranslation = "Sebelum meninggalkan ruangan harap pastikan AC dan lampu sudah dimatikan.",
         targetHanzi = "离开房间 前请确认 空调和 电灯 都已 关闭",
         targetPinyin = "Líkāifángjiān qiánqǐngquèrèn kōngtiáohé diàndēng dōuyǐ guānbì",
-        wordChips = listOf("离开房间:Líkāifángjiān", "前请确认:qiánqǐngquèrèn", "空调和:kōngtiáohé", "电灯:diàndēng", "都已:dōuyǐ", "关闭:guānbì"),
+        wordChips = listOf("空调和:kōngtiáohé", "电灯:diàndēng", "前请确认:qiánqǐngquèrèn", "关闭:guānbì", "离开房间:Líkāifángjiān", "都已:dōuyǐ"),
         correctAnswer = "离开房间,前请确认,空调和,电灯,都已,关闭",
         illustrationRes = 0,
         audioToSpeak = "离开房间前请确认空调和电灯都已关闭。"
@@ -278,7 +278,7 @@ val bab38Stage4Part2Exercises = listOf(
         targetTranslation = "Berangkat lebih awal yuk, jam sibuk pagi macet mudah terlambat.",
         targetHanzi = "早点出发 吧早高峰 路上 堵车 容易 迟到",
         targetPinyin = "Zǎodiǎnchūfā bazǎogāofēng lùshàng dǔchē róngyì chídào",
-        wordChips = listOf("早点出发:Zǎodiǎnchūfā", "吧早高峰:bazǎogāofēng", "路上:lùshàng", "堵车:dǔchē", "容易:róngyì", "迟到:chídào"),
+        wordChips = listOf("吧早高峰:bazǎogāofēng", "迟到:chídào", "容易:róngyì", "路上:lùshàng", "早点出发:Zǎodiǎnchūfā", "堵车:dǔchē"),
         correctAnswer = "早点出发,吧早高峰,路上,堵车,容易,迟到",
         audioToSpeak = "早点出发吧早高峰路上堵车容易迟到。"
     )

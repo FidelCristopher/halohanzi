@@ -117,7 +117,7 @@ val bab22Stage1Part1Exercises = listOf(
         targetPinyin = "Wǒ zuò gōngjiāochē qù xuéxiào",
         targetTranslation = "Saya naik bus kota pergi ke sekolah.",
         sentenceWithBlank = "Saya naik bus kota pergi ke sekolah. (arti 公交车 = ________)",
-        options = listOf("bus kota", "kereta bawah tanah", "halte", "stasiun"),
+        options = listOf("stasiun", "halte", "bus kota", "kereta bawah tanah"),
         correctAnswer = "bus kota",
         audioToSpeak = "我坐公交车去学校。"
     ),
@@ -128,7 +128,7 @@ val bab22Stage1Part1Exercises = listOf(
         targetTranslation = "Saya naik bus kota pergi ke sekolah.",
         targetHanzi = "我 坐 公交车 去 学校",
         targetPinyin = "Wǒ zuò gōngjiāochē qù xuéxiào",
-        wordChips = listOf("我:Wǒ", "坐:zuò", "公交车:gōngjiāochē", "去:qù", "学校:xuéxiào"),
+        wordChips = listOf("我:Wǒ", "公交车:gōngjiāochē", "去:qù", "坐:zuò", "学校:xuéxiào"),
         correctAnswer = "我,坐,公交车,去,学校",
         illustrationRes = 0,
         audioToSpeak = "我坐公交车去学校。"
@@ -140,7 +140,7 @@ val bab22Stage1Part1Exercises = listOf(
         targetTranslation = "Naik MRT tidak pernah macet.",
         targetHanzi = "坐 地铁 从不 堵车",
         targetPinyin = "Zuò dìtiě cóngbù dǔchē",
-        wordChips = listOf("坐:Zuò", "地铁:dìtiě", "从不:cóngbù", "堵车:dǔchē"),
+        wordChips = listOf("堵车:dǔchē", "从不:cóngbù", "坐:Zuò", "地铁:dìtiě"),
         correctAnswer = "坐,地铁,从不,堵车",
         audioToSpeak = "坐地铁从不堵车。"
     )
@@ -255,7 +255,7 @@ val bab22Stage1Part2Exercises = listOf(
         targetPinyin = "Zhèlù gōngjiāochē měitiān zǎoshang liùdiǎn shǒubānchē",
         targetTranslation = "Bus jalur ini berangkat pertama setiap pukul enam pagi.",
         sentenceWithBlank = "Bus jalur ini berangkat pertama setiap pukul enam pagi. (arti 公交车 = ________)",
-        options = listOf("bus kota", "kereta bawah tanah", "halte", "stasiun"),
+        options = listOf("stasiun", "kereta bawah tanah", "bus kota", "halte"),
         correctAnswer = "bus kota",
         audioToSpeak = "这路公交车每天早上六点首班车。"
     ),
@@ -266,7 +266,7 @@ val bab22Stage1Part2Exercises = listOf(
         targetTranslation = "Bus jalur ini berangkat pertama setiap pukul enam pagi.",
         targetHanzi = "这路 公交车 每天 早上 六点 首班车",
         targetPinyin = "Zhèlù gōngjiāochē měitiān zǎoshang liùdiǎn shǒubānchē",
-        wordChips = listOf("这路:Zhèlù", "公交车:gōngjiāochē", "每天:měitiān", "早上:zǎoshang", "六点:liùdiǎn", "首班车:shǒubānchē"),
+        wordChips = listOf("公交车:gōngjiāochē", "六点:liùdiǎn", "早上:zǎoshang", "每天:měitiān", "这路:Zhèlù", "首班车:shǒubānchē"),
         correctAnswer = "这路,公交车,每天,早上,六点,首班车",
         illustrationRes = 0,
         audioToSpeak = "这路公交车每天早上六点首班车。"
@@ -278,7 +278,7 @@ val bab22Stage1Part2Exercises = listOf(
         targetTranslation = "Saat jam sibuk naik MRT jauh lebih cepat daripada menyetir.",
         targetHanzi = "上班 高峰期 坐地铁 比开车 快多 了",
         targetPinyin = "Shàngbān gāofēngqī zuòdìtiě bǐkāichē kuàiduō le",
-        wordChips = listOf("上班:Shàngbān", "高峰期:gāofēngqī", "坐地铁:zuòdìtiě", "比开车:bǐkāichē", "快多:kuàiduō", "了:le"),
+        wordChips = listOf("了:le", "快多:kuàiduō", "比开车:bǐkāichē", "高峰期:gāofēngqī", "上班:Shàngbān", "坐地铁:zuòdìtiě"),
         correctAnswer = "上班,高峰期,坐地铁,比开车,快多,了",
         audioToSpeak = "上班高峰期坐地铁比开车快多了。"
     )

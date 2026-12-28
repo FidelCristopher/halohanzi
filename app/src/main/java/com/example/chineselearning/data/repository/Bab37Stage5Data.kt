@@ -117,7 +117,7 @@ val bab37Stage5Part1Exercises = listOf(
         targetPinyin = "Zhuōzi zhōngjiān fàngzhe huāpíng",
         targetTranslation = "Di tengah meja diletakkan vas bunga.",
         sentenceWithBlank = "Di tengah meja diletakkan vas bunga. (arti 中 = ________)",
-        options = listOf("tengah", "timur", "arah timur", "barat"),
+        options = listOf("barat", "tengah", "arah timur", "timur"),
         correctAnswer = "tengah",
         audioToSpeak = "桌子中间放着花瓶。"
     ),
@@ -128,7 +128,7 @@ val bab37Stage5Part1Exercises = listOf(
         targetTranslation = "Di tengah meja diletakkan vas bunga.",
         targetHanzi = "桌子 中间 放着 花瓶",
         targetPinyin = "Zhuōzi zhōngjiān fàngzhe huāpíng",
-        wordChips = listOf("桌子:Zhuōzi", "中间:zhōngjiān", "放着:fàngzhe", "花瓶:huāpíng"),
+        wordChips = listOf("桌子:Zhuōzi", "中间:zhōngjiān", "花瓶:huāpíng", "放着:fàngzhe"),
         correctAnswer = "桌子,中间,放着,花瓶",
         illustrationRes = 0,
         audioToSpeak = "桌子中间放着花瓶。"
@@ -140,7 +140,7 @@ val bab37Stage5Part1Exercises = listOf(
         targetTranslation = "Kota ini sangat modern.",
         targetHanzi = "这座 城市 很 现代",
         targetPinyin = "Zhèzuò chéngshì hěn xiàndài",
-        wordChips = listOf("这座:Zhèzuò", "城市:chéngshì", "很:hěn", "现代:xiàndài"),
+        wordChips = listOf("很:hěn", "这座:Zhèzuò", "城市:chéngshì", "现代:xiàndài"),
         correctAnswer = "这座,城市,很,现代",
         audioToSpeak = "这座城市很现代。"
     )
@@ -255,7 +255,7 @@ val bab37Stage5Part2Exercises = listOf(
         targetPinyin = "Qǐngzhànzài duìwuzhōngjiān fāngbiàn dàjiā yìqǐpāi hézhào",
         targetTranslation = "Silakan berdiri di tengah barisan agar mudah berfoto bersama.",
         sentenceWithBlank = "Silakan berdiri di tengah barisan agar mudah berfoto bersama. (arti 中间 = ________)",
-        options = listOf("di tengah", "timur", "arah timur", "barat"),
+        options = listOf("timur", "di tengah", "barat", "arah timur"),
         correctAnswer = "di tengah",
         audioToSpeak = "请站在队伍中间方便大家一起拍合照。"
     ),
@@ -266,7 +266,7 @@ val bab37Stage5Part2Exercises = listOf(
         targetTranslation = "Silakan berdiri di tengah barisan agar mudah berfoto bersama.",
         targetHanzi = "请站在 队伍中间 方便 大家 一起拍 合照",
         targetPinyin = "Qǐngzhànzài duìwuzhōngjiān fāngbiàn dàjiā yìqǐpāi hézhào",
-        wordChips = listOf("请站在:Qǐngzhànzài", "队伍中间:duìwuzhōngjiān", "方便:fāngbiàn", "大家:dàjiā", "一起拍:yìqǐpāi", "合照:hézhào"),
+        wordChips = listOf("请站在:Qǐngzhànzài", "队伍中间:duìwuzhōngjiān", "一起拍:yìqǐpāi", "合照:hézhào", "大家:dàjiā", "方便:fāngbiàn"),
         correctAnswer = "请站在,队伍中间,方便,大家,一起拍,合照",
         illustrationRes = 0,
         audioToSpeak = "请站在队伍中间方便大家一起拍合照。"
@@ -278,7 +278,7 @@ val bab37Stage5Part2Exercises = listOf(
         targetTranslation = "Kota pesisir ini transportasinya praktis dan lingkungannya sangat bersih.",
         targetHanzi = "这座海滨 城市交通 便利 环境也 非常 干净",
         targetPinyin = "Zhèzuòhǎibīn chéngshìjiāotōng biànlì huánjìngyě fēicháng gānjìng",
-        wordChips = listOf("这座海滨:Zhèzuòhǎibīn", "城市交通:chéngshìjiāotōng", "便利:biànlì", "环境也:huánjìngyě", "非常:fēicháng", "干净:gānjìng"),
+        wordChips = listOf("城市交通:chéngshìjiāotōng", "干净:gānjìng", "这座海滨:Zhèzuòhǎibīn", "环境也:huánjìngyě", "便利:biànlì", "非常:fēicháng"),
         correctAnswer = "这座海滨,城市交通,便利,环境也,非常,干净",
         audioToSpeak = "这座海滨城市交通便利环境也非常干净。"
     )

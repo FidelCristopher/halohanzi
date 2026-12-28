@@ -117,7 +117,7 @@ val bab42Stage6Part1Exercises = listOf(
         targetPinyin = "Wénjiàn yǐjīng fāgěi nǐ le",
         targetTranslation = "Dokumen sudah dikirimkan kepada kamu.",
         sentenceWithBlank = "Dokumen sudah dikirimkan kepada kamu. (arti 发 = ________)",
-        options = listOf("mengirim", "ruang kantor", "rekan kerja", "manajer"),
+        options = listOf("rekan kerja", "mengirim", "ruang kantor", "manajer"),
         correctAnswer = "mengirim",
         audioToSpeak = "文件已经发给你了。"
     ),
@@ -128,7 +128,7 @@ val bab42Stage6Part1Exercises = listOf(
         targetTranslation = "Dokumen sudah dikirimkan kepada kamu.",
         targetHanzi = "文件 已经 发给 你 了",
         targetPinyin = "Wénjiàn yǐjīng fāgěi nǐ le",
-        wordChips = listOf("文件:Wénjiàn", "已经:yǐjīng", "发给:fāgěi", "你:nǐ", "了:le"),
+        wordChips = listOf("已经:yǐjīng", "你:nǐ", "了:le", "文件:Wénjiàn", "发给:fāgěi"),
         correctAnswer = "文件,已经,发给,你,了",
         illustrationRes = 0,
         audioToSpeak = "文件已经发给你了。"
@@ -140,7 +140,7 @@ val bab42Stage6Part1Exercises = listOf(
         targetTranslation = "Tolong periksa ulang daftar nama peserta rapat.",
         targetHanzi = "请 核对 一下 参会 名单",
         targetPinyin = "Qǐng héduì yíxià cānhuì míngdān",
-        wordChips = listOf("请:Qǐng", "核对:héduì", "一下:yíxià", "参会:cānhuì", "名单:míngdān"),
+        wordChips = listOf("参会:cānhuì", "请:Qǐng", "核对:héduì", "一下:yíxià", "名单:míngdān"),
         correctAnswer = "请,核对,一下,参会,名单",
         audioToSpeak = "请核对一下参会名单。"
     )
@@ -255,7 +255,7 @@ val bab42Stage6Part2Exercises = listOf(
         targetPinyin = "Cáiwùbù yǐjīngshōudào fāpiào xiàzhōuhuì ānpái bàoxiāo",
         targetTranslation = "Bagian keuangan sudah menerima kwitansi, minggu depan diproses penggantiannya.",
         sentenceWithBlank = "Bagian keuangan sudah menerima kwitansi, minggu depan diproses penggantiannya. (arti 收 = ________)",
-        options = listOf("menerima", "ruang kantor", "rekan kerja", "manajer"),
+        options = listOf("manajer", "rekan kerja", "ruang kantor", "menerima"),
         correctAnswer = "menerima",
         audioToSpeak = "财务部已经收到发票下周会安排报销。"
     ),
@@ -266,7 +266,7 @@ val bab42Stage6Part2Exercises = listOf(
         targetTranslation = "Bagian keuangan sudah menerima kwitansi, minggu depan diproses penggantiannya.",
         targetHanzi = "财务部 已经收到 发票 下周会 安排 报销",
         targetPinyin = "Cáiwùbù yǐjīngshōudào fāpiào xiàzhōuhuì ānpái bàoxiāo",
-        wordChips = listOf("财务部:Cáiwùbù", "已经收到:yǐjīngshōudào", "发票:fāpiào", "下周会:xiàzhōuhuì", "安排:ānpái", "报销:bàoxiāo"),
+        wordChips = listOf("安排:ānpái", "报销:bàoxiāo", "已经收到:yǐjīngshōudào", "财务部:Cáiwùbù", "下周会:xiàzhōuhuì", "发票:fāpiào"),
         correctAnswer = "财务部,已经收到,发票,下周会,安排,报销",
         illustrationRes = 0,
         audioToSpeak = "财务部已经收到发票下周会安排报销。"
@@ -278,7 +278,7 @@ val bab42Stage6Part2Exercises = listOf(
         targetTranslation = "Setelah daftar pemenang diumumkan, kantor bergemuruh tepuk tangan meriah.",
         targetHanzi = "获奖名单 公布后 办公室 里响起 了热烈 的掌声",
         targetPinyin = "Huòjiǎngmíngdān gōngbùhòu bàngōngshì lǐxiǎngqǐ lerèliè dezhǎngshēng",
-        wordChips = listOf("获奖名单:Huòjiǎngmíngdān", "公布后:gōngbùhòu", "办公室:bàngōngshì", "里响起:lǐxiǎngqǐ", "了热烈:lerèliè", "的掌声:dezhǎngshēng"),
+        wordChips = listOf("办公室:bàngōngshì", "的掌声:dezhǎngshēng", "公布后:gōngbùhòu", "获奖名单:Huòjiǎngmíngdān", "里响起:lǐxiǎngqǐ", "了热烈:lerèliè"),
         correctAnswer = "获奖名单,公布后,办公室,里响起,了热烈,的掌声",
         audioToSpeak = "获奖名单公布后办公室里响起了热烈的掌声。"
     )

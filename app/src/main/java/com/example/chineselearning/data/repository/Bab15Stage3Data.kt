@@ -117,7 +117,7 @@ val bab15Stage3Part1Exercises = listOf(
         targetPinyin = "Qǐng jìn qǐng zuò hēchá",
         targetTranslation = "Silakan masuk, silakan duduk minum teh.",
         sentenceWithBlank = "Silakan masuk, silakan duduk minum teh. (arti 请 = ________)",
-        options = listOf("silakan", "telepon", "ponsel", "halo (saat menelepon)"),
+        options = listOf("telepon", "silakan", "ponsel", "halo (saat menelepon)"),
         correctAnswer = "silakan",
         audioToSpeak = "请进请坐喝茶。"
     ),
@@ -128,7 +128,7 @@ val bab15Stage3Part1Exercises = listOf(
         targetTranslation = "Silakan masuk, silakan duduk minum teh.",
         targetHanzi = "请 进 请 坐 喝茶",
         targetPinyin = "Qǐng jìn qǐng zuò hēchá",
-        wordChips = listOf("请:Qǐng", "进:jìn", "请:qǐng", "坐:zuò", "喝茶:hēchá"),
+        wordChips = listOf("坐:zuò", "喝茶:hēchá", "请:Qǐng", "请:qǐng", "进:jìn"),
         correctAnswer = "请,进,请,坐,喝茶",
         illustrationRes = 0,
         audioToSpeak = "请进请坐喝茶。"
@@ -140,7 +140,7 @@ val bab15Stage3Part1Exercises = listOf(
         targetTranslation = "Permisi, bagaimana jalan ke stasiun MRT?",
         targetHanzi = "请问 地铁站 怎么 走",
         targetPinyin = "Qǐngwèn dìtiězhàn zěnme zǒu",
-        wordChips = listOf("请问:Qǐngwèn", "地铁站:dìtiězhàn", "怎么:zěnme", "走:zǒu"),
+        wordChips = listOf("地铁站:dìtiězhàn", "请问:Qǐngwèn", "走:zǒu", "怎么:zěnme"),
         correctAnswer = "请问,地铁站,怎么,走",
         audioToSpeak = "请问地铁站怎么走。"
     )
@@ -255,7 +255,7 @@ val bab15Stage3Part2Exercises = listOf(
         targetPinyin = "Jīntiān wǒqǐng nǐchī wǔfàn bié kèqi",
         targetTranslation = "Hari ini saya traktir kamu makan siang, jangan sungkan.",
         sentenceWithBlank = "Hari ini saya traktir kamu makan siang, jangan sungkan. (arti 请 = ________)",
-        options = listOf("silakan", "telepon", "ponsel", "halo (saat menelepon)"),
+        options = listOf("silakan", "ponsel", "telepon", "halo (saat menelepon)"),
         correctAnswer = "silakan",
         audioToSpeak = "今天我请你吃午饭别客气。"
     ),
@@ -266,7 +266,7 @@ val bab15Stage3Part2Exercises = listOf(
         targetTranslation = "Hari ini saya traktir kamu makan siang, jangan sungkan.",
         targetHanzi = "今天 我请 你吃 午饭 别 客气",
         targetPinyin = "Jīntiān wǒqǐng nǐchī wǔfàn bié kèqi",
-        wordChips = listOf("今天:Jīntiān", "我请:wǒqǐng", "你吃:nǐchī", "午饭:wǔfàn", "别:bié", "客气:kèqi"),
+        wordChips = listOf("我请:wǒqǐng", "午饭:wǔfàn", "你吃:nǐchī", "客气:kèqi", "别:bié", "今天:Jīntiān"),
         correctAnswer = "今天,我请,你吃,午饭,别,客气",
         illustrationRes = 0,
         audioToSpeak = "今天我请你吃午饭别客气。"
@@ -278,7 +278,7 @@ val bab15Stage3Part2Exercises = listOf(
         targetTranslation = "Permisi, apakah bus ini sampai ke stasiun kereta?",
         targetHanzi = "请问 这趟 公交车 到 火车站 吗",
         targetPinyin = "Qǐngwèn zhètàng gōngjiāochē dào huǒchēzhàn ma",
-        wordChips = listOf("请问:Qǐngwèn", "这趟:zhètàng", "公交车:gōngjiāochē", "到:dào", "火车站:huǒchēzhàn", "吗:ma"),
+        wordChips = listOf("公交车:gōngjiāochē", "请问:Qǐngwèn", "吗:ma", "这趟:zhètàng", "火车站:huǒchēzhàn", "到:dào"),
         correctAnswer = "请问,这趟,公交车,到,火车站,吗",
         audioToSpeak = "请问这趟公交车到火车站吗。"
     )

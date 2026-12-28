@@ -117,7 +117,7 @@ val bab53Stage1Part1Exercises = listOf(
         targetPinyin = "Nǐde Zhōngwén yuèshuō yuè hǎo",
         targetTranslation = "Bahasa Mandarinmu makin lama makin lancar.",
         sentenceWithBlank = "Bahasa Mandarinmu makin lama makin lancar. (arti 越 = ________)",
-        options = listOf("makin bertambah", "bahkan", "tidak hanya", "hanya jika"),
+        options = listOf("bahkan", "hanya jika", "tidak hanya", "makin bertambah"),
         correctAnswer = "makin bertambah",
         audioToSpeak = "你的中文越说越好。"
     ),
@@ -128,7 +128,7 @@ val bab53Stage1Part1Exercises = listOf(
         targetTranslation = "Bahasa Mandarinmu makin lama makin lancar.",
         targetHanzi = "你的 中文 越说 越 好",
         targetPinyin = "Nǐde Zhōngwén yuèshuō yuè hǎo",
-        wordChips = listOf("你的:Nǐde", "中文:Zhōngwén", "越说:yuèshuō", "越:yuè", "好:hǎo"),
+        wordChips = listOf("中文:Zhōngwén", "越:yuè", "好:hǎo", "越说:yuèshuō", "你的:Nǐde"),
         correctAnswer = "你的,中文,越说,越,好",
         illustrationRes = 0,
         audioToSpeak = "你的中文越说越好。"
@@ -140,7 +140,7 @@ val bab53Stage1Part1Exercises = listOf(
         targetTranslation = "Masakan kedai ini enak sekaligus murah.",
         targetHanzi = "这家 店菜 好吃 而且 便宜",
         targetPinyin = "Zhèjiā diàncài hǎochī érqiě piányi",
-        wordChips = listOf("这家:Zhèjiā", "店菜:diàncài", "好吃:hǎochī", "而且:érqiě", "便宜:piányi"),
+        wordChips = listOf("便宜:piányi", "店菜:diàncài", "这家:Zhèjiā", "好吃:hǎochī", "而且:érqiě"),
         correctAnswer = "这家,店菜,好吃,而且,便宜",
         audioToSpeak = "这家店菜好吃而且便宜。"
     )
@@ -255,7 +255,7 @@ val bab53Stage1Part2Exercises = listOf(
         targetPinyin = "Tābúdàngāngqín tándehǎoérqiě háihuìhuà fēicháng piàoliangde shuǐcǎihuà",
         targetTranslation = "Ia tidak hanya pandai main piano, tapi juga bisa melukis cat air yang indah.",
         sentenceWithBlank = "Ia tidak hanya pandai main piano, tapi juga bisa melukis cat air yang indah. (arti 而且 = ________)",
-        options = listOf("bahkan", "makin bertambah", "tidak hanya", "hanya jika"),
+        options = listOf("makin bertambah", "bahkan", "tidak hanya", "hanya jika"),
         correctAnswer = "bahkan",
         audioToSpeak = "她不但钢琴弹得好而且还会画非常漂亮的水彩画。"
     ),
@@ -266,7 +266,7 @@ val bab53Stage1Part2Exercises = listOf(
         targetTranslation = "Ia tidak hanya pandai main piano, tapi juga bisa melukis cat air yang indah.",
         targetHanzi = "她不但钢琴 弹得好而且 还会画 非常 漂亮的 水彩画",
         targetPinyin = "Tābúdàngāngqín tándehǎoérqiě háihuìhuà fēicháng piàoliangde shuǐcǎihuà",
-        wordChips = listOf("她不但钢琴:Tābúdàngāngqín", "弹得好而且:tándehǎoérqiě", "还会画:háihuìhuà", "非常:fēicháng", "漂亮的:piàoliangde", "水彩画:shuǐcǎihuà"),
+        wordChips = listOf("还会画:háihuìhuà", "弹得好而且:tándehǎoérqiě", "非常:fēicháng", "漂亮的:piàoliangde", "水彩画:shuǐcǎihuà", "她不但钢琴:Tābúdàngāngqín"),
         correctAnswer = "她不但钢琴,弹得好而且,还会画,非常,漂亮的,水彩画",
         illustrationRes = 0,
         audioToSpeak = "她不但钢琴弹得好而且还会画非常漂亮的水彩画。"
@@ -278,7 +278,7 @@ val bab53Stage1Part2Exercises = listOf(
         targetTranslation = "Seiring pemahaman makin dalam, minat saya pada budaya tradisional Tiongkok makin kuat.",
         targetHanzi = "随着了解越 深入我对 中国传统 文化的 兴趣也越 浓厚",
         targetPinyin = "Suízheliǎojiěyuè shēnrùwǒduì Zhōngguóchuántǒng wénhuàde xìngqùyěyuè nónghòu",
-        wordChips = listOf("随着了解越:Suízheliǎojiěyuè", "深入我对:shēnrùwǒduì", "中国传统:Zhōngguóchuántǒng", "文化的:wénhuàde", "兴趣也越:xìngqùyěyuè", "浓厚:nónghòu"),
+        wordChips = listOf("中国传统:Zhōngguóchuántǒng", "随着了解越:Suízheliǎojiěyuè", "文化的:wénhuàde", "浓厚:nónghòu", "兴趣也越:xìngqùyěyuè", "深入我对:shēnrùwǒduì"),
         correctAnswer = "随着了解越,深入我对,中国传统,文化的,兴趣也越,浓厚",
         audioToSpeak = "随着了解越深入我对中国传统文化的兴趣也越浓厚。"
     )

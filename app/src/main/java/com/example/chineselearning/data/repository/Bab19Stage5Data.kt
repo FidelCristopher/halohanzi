@@ -117,7 +117,7 @@ val bab19Stage5Part1Exercises = listOf(
         targetPinyin = "Zhè jiā diàn wèidào búcuò",
         targetTranslation = "Rasa di kedai ini lumayan enak.",
         sentenceWithBlank = "Rasa di kedai ini lumayan enak. (arti 不错 = ________)",
-        options = listOf("lumayan", "rumah makan", "memesan (makanan)", "daging"),
+        options = listOf("rumah makan", "memesan (makanan)", "lumayan", "daging"),
         correctAnswer = "lumayan",
         audioToSpeak = "这家店味道不错。"
     ),
@@ -128,7 +128,7 @@ val bab19Stage5Part1Exercises = listOf(
         targetTranslation = "Rasa di kedai ini lumayan enak.",
         targetHanzi = "这 家 店 味道 不错",
         targetPinyin = "Zhè jiā diàn wèidào búcuò",
-        wordChips = listOf("这:Zhè", "家:jiā", "店:diàn", "味道:wèidào", "不错:búcuò"),
+        wordChips = listOf("这:Zhè", "店:diàn", "味道:wèidào", "不错:búcuò", "家:jiā"),
         correctAnswer = "这,家,店,味道,不错",
         illustrationRes = 0,
         audioToSpeak = "这家店味道不错。"
@@ -140,7 +140,7 @@ val bab19Stage5Part1Exercises = listOf(
         targetTranslation = "Buku ini benar-benar menarik.",
         targetHanzi = "这 本 书 真 有意思",
         targetPinyin = "Zhè běn shū zhēn yǒuyìsi",
-        wordChips = listOf("这:Zhè", "本:běn", "书:shū", "真:zhēn", "有意思:yǒuyìsi"),
+        wordChips = listOf("有意思:yǒuyìsi", "本:běn", "真:zhēn", "书:shū", "这:Zhè"),
         correctAnswer = "这,本,书,真,有意思",
         audioToSpeak = "这本书真有意思。"
     )
@@ -255,7 +255,7 @@ val bab19Stage5Part2Exercises = listOf(
         targetPinyin = "Jīntiān tiānqìzhēn búcuò zánmenqù gōngyuán ba",
         targetTranslation = "Cuaca hari ini bagus sekali, yuk kita ke taman.",
         sentenceWithBlank = "Cuaca hari ini bagus sekali, yuk kita ke taman. (arti 不错 = ________)",
-        options = listOf("lumayan", "rumah makan", "memesan (makanan)", "daging"),
+        options = listOf("daging", "rumah makan", "lumayan", "memesan (makanan)"),
         correctAnswer = "lumayan",
         audioToSpeak = "今天天气真不错咱们去公园吧。"
     ),
@@ -266,7 +266,7 @@ val bab19Stage5Part2Exercises = listOf(
         targetTranslation = "Cuaca hari ini bagus sekali, yuk kita ke taman.",
         targetHanzi = "今天 天气真 不错 咱们去 公园 吧",
         targetPinyin = "Jīntiān tiānqìzhēn búcuò zánmenqù gōngyuán ba",
-        wordChips = listOf("今天:Jīntiān", "天气真:tiānqìzhēn", "不错:búcuò", "咱们去:zánmenqù", "公园:gōngyuán", "吧:ba"),
+        wordChips = listOf("咱们去:zánmenqù", "不错:búcuò", "吧:ba", "天气真:tiānqìzhēn", "今天:Jīntiān", "公园:gōngyuán"),
         correctAnswer = "今天,天气真,不错,咱们去,公园,吧",
         illustrationRes = 0,
         audioToSpeak = "今天天气真不错咱们去公园吧。"
@@ -278,7 +278,7 @@ val bab19Stage5Part2Exercises = listOf(
         targetTranslation = "Belajar bahasa Mandarin bersama-sama sangat menyenangkan.",
         targetHanzi = "和大家 一起 学 中文 非常 有意思",
         targetPinyin = "Hédàjiā yìqǐ xué Zhōngwén fēicháng yǒuyìsi",
-        wordChips = listOf("和大家:Hédàjiā", "一起:yìqǐ", "学:xué", "中文:Zhōngwén", "非常:fēicháng", "有意思:yǒuyìsi"),
+        wordChips = listOf("非常:fēicháng", "有意思:yǒuyìsi", "中文:Zhōngwén", "学:xué", "一起:yìqǐ", "和大家:Hédàjiā"),
         correctAnswer = "和大家,一起,学,中文,非常,有意思",
         audioToSpeak = "和大家一起学中文非常有意思。"
     )

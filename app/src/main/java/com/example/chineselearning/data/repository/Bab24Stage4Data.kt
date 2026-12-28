@@ -117,7 +117,7 @@ val bab24Stage4Part1Exercises = listOf(
         targetPinyin = "Qǐng suíshǒu guān yíxià mén",
         targetTranslation = "Tolong tutup pintu setelah lewat.",
         sentenceWithBlank = "Tolong tutup pintu setelah lewat. (arti 门 = ________)",
-        options = listOf("pintu", "SMA", "kelas", "ruang kelas"),
+        options = listOf("ruang kelas", "SMA", "pintu", "kelas"),
         correctAnswer = "pintu",
         audioToSpeak = "请随手关一下门。"
     ),
@@ -128,7 +128,7 @@ val bab24Stage4Part1Exercises = listOf(
         targetTranslation = "Tolong tutup pintu setelah lewat.",
         targetHanzi = "请 随手 关 一下 门",
         targetPinyin = "Qǐng suíshǒu guān yíxià mén",
-        wordChips = listOf("请:Qǐng", "随手:suíshǒu", "关:guān", "一下:yíxià", "门:mén"),
+        wordChips = listOf("一下:yíxià", "请:Qǐng", "关:guān", "门:mén", "随手:suíshǒu"),
         correctAnswer = "请,随手,关,一下,门",
         illustrationRes = 0,
         audioToSpeak = "请随手关一下门。"
@@ -140,7 +140,7 @@ val bab24Stage4Part1Exercises = listOf(
         targetTranslation = "Saya menunggumu di depan gerbang.",
         targetHanzi = "我 在 门口 等 你",
         targetPinyin = "Wǒ zài ménkǒu děng nǐ",
-        wordChips = listOf("我:Wǒ", "在:zài", "门口:ménkǒu", "等:děng", "你:nǐ"),
+        wordChips = listOf("你:nǐ", "等:děng", "门口:ménkǒu", "我:Wǒ", "在:zài"),
         correctAnswer = "我,在,门口,等,你",
         audioToSpeak = "我在门口等你。"
     )
@@ -255,7 +255,7 @@ val bab24Stage4Part2Exercises = listOf(
         targetPinyin = "Zhèmén Zhōngwén xuǎnxiūkè fēichángshòu xuéshēng huānyíng",
         targetTranslation = "Mata kuliah pilihan bahasa Mandarin ini sangat diminati siswa.",
         sentenceWithBlank = "Mata kuliah pilihan bahasa Mandarin ini sangat diminati siswa. (arti 门 = ________)",
-        options = listOf("pintu", "SMA", "kelas", "ruang kelas"),
+        options = listOf("ruang kelas", "SMA", "kelas", "pintu"),
         correctAnswer = "pintu",
         audioToSpeak = "这门中文选修课非常受学生欢迎。"
     ),
@@ -266,7 +266,7 @@ val bab24Stage4Part2Exercises = listOf(
         targetTranslation = "Mata kuliah pilihan bahasa Mandarin ini sangat diminati siswa.",
         targetHanzi = "这门 中文 选修课 非常受 学生 欢迎",
         targetPinyin = "Zhèmén Zhōngwén xuǎnxiūkè fēichángshòu xuéshēng huānyíng",
-        wordChips = listOf("这门:Zhèmén", "中文:Zhōngwén", "选修课:xuǎnxiūkè", "非常受:fēichángshòu", "学生:xuéshēng", "欢迎:huānyíng"),
+        wordChips = listOf("这门:Zhèmén", "欢迎:huānyíng", "选修课:xuǎnxiūkè", "学生:xuéshēng", "中文:Zhōngwén", "非常受:fēichángshòu"),
         correctAnswer = "这门,中文,选修课,非常受,学生,欢迎",
         illustrationRes = 0,
         audioToSpeak = "这门中文选修课非常受学生欢迎。"
@@ -278,7 +278,7 @@ val bab24Stage4Part2Exercises = listOf(
         targetTranslation = "Pukul lima sore kita berkumpul di depan pintu perpustakaan.",
         targetHanzi = "下午 五点 我们在 图书馆 门口 集合",
         targetPinyin = "Xiàwǔ wǔdiǎn wǒmenzài túshūguǎn ménkǒu jíhé",
-        wordChips = listOf("下午:Xiàwǔ", "五点:wǔdiǎn", "我们在:wǒmenzài", "图书馆:túshūguǎn", "门口:ménkǒu", "集合:jíhé"),
+        wordChips = listOf("我们在:wǒmenzài", "五点:wǔdiǎn", "集合:jíhé", "图书馆:túshūguǎn", "门口:ménkǒu", "下午:Xiàwǔ"),
         correctAnswer = "下午,五点,我们在,图书馆,门口,集合",
         audioToSpeak = "下午五点我们在图书馆门口集合。"
     )

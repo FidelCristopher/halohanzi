@@ -117,7 +117,7 @@ val bab35Stage7Part1Exercises = listOf(
         targetPinyin = "Xiànzài shēnghuó yuèláiyuè fāngbiàn",
         targetTranslation = "Sekarang kehidupan semakin lama semakin praktis.",
         sentenceWithBlank = "Sekarang kehidupan semakin lama semakin praktis. (arti 生活 = ________)",
-        options = listOf("kehidupan", "rumah", "ruangan", "kamar mandi"),
+        options = listOf("ruangan", "kehidupan", "rumah", "kamar mandi"),
         correctAnswer = "kehidupan",
         audioToSpeak = "现在生活越来越方便。"
     ),
@@ -128,7 +128,7 @@ val bab35Stage7Part1Exercises = listOf(
         targetTranslation = "Sekarang kehidupan semakin lama semakin praktis.",
         targetHanzi = "现在 生活 越来越 方便",
         targetPinyin = "Xiànzài shēnghuó yuèláiyuè fāngbiàn",
-        wordChips = listOf("现在:Xiànzài", "生活:shēnghuó", "越来越:yuèláiyuè", "方便:fāngbiàn"),
+        wordChips = listOf("现在:Xiànzài", "方便:fāngbiàn", "生活:shēnghuó", "越来越:yuèláiyuè"),
         correctAnswer = "现在,生活,越来越,方便",
         illustrationRes = 0,
         audioToSpeak = "现在生活越来越方便。"
@@ -140,7 +140,7 @@ val bab35Stage7Part1Exercises = listOf(
         targetTranslation = "Bangun pagi adalah kebiasaan yang baik.",
         targetHanzi = "早起 是 个 好 习惯",
         targetPinyin = "Zǎoqǐ shì gè hǎo xíguàn",
-        wordChips = listOf("早起:Zǎoqǐ", "是:shì", "个:gè", "好:hǎo", "习惯:xíguàn"),
+        wordChips = listOf("是:shì", "早起:Zǎoqǐ", "个:gè", "好:hǎo", "习惯:xíguàn"),
         correctAnswer = "早起,是,个,好,习惯",
         audioToSpeak = "早起是个好习惯。"
     )
@@ -255,7 +255,7 @@ val bab35Stage7Part2Exercises = listOf(
         targetPinyin = "Wǒyǐjīng wánquánxíguàn lezhèzuò chéngshìde shēnghuó jiézòu",
         targetTranslation = "Saya sudah sepenuhnya terbiasa dengan ritme kehidupan kota ini.",
         sentenceWithBlank = "Saya sudah sepenuhnya terbiasa dengan ritme kehidupan kota ini. (arti 生活 = ________)",
-        options = listOf("kehidupan", "rumah", "ruangan", "kamar mandi"),
+        options = listOf("rumah", "kehidupan", "kamar mandi", "ruangan"),
         correctAnswer = "kehidupan",
         audioToSpeak = "我已经完全习惯了这座城市的生活节奏。"
     ),
@@ -266,7 +266,7 @@ val bab35Stage7Part2Exercises = listOf(
         targetTranslation = "Saya sudah sepenuhnya terbiasa dengan ritme kehidupan kota ini.",
         targetHanzi = "我已经 完全习惯 了这座 城市的 生活 节奏",
         targetPinyin = "Wǒyǐjīng wánquánxíguàn lezhèzuò chéngshìde shēnghuó jiézòu",
-        wordChips = listOf("我已经:Wǒyǐjīng", "完全习惯:wánquánxíguàn", "了这座:lezhèzuò", "城市的:chéngshìde", "生活:shēnghuó", "节奏:jiézòu"),
+        wordChips = listOf("我已经:Wǒyǐjīng", "节奏:jiézòu", "了这座:lezhèzuò", "完全习惯:wánquánxíguàn", "城市的:chéngshìde", "生活:shēnghuó"),
         correctAnswer = "我已经,完全习惯,了这座,城市的,生活,节奏",
         illustrationRes = 0,
         audioToSpeak = "我已经完全习惯了这座城市的生活节奏。"
@@ -278,7 +278,7 @@ val bab35Stage7Part2Exercises = listOf(
         targetTranslation = "Membiasakan minum air hangat dan jalan santai setiap hari bermanfaat seumur hidup.",
         targetHanzi = "养成 每天喝 温水和 散步的好 习惯受益 终身",
         targetPinyin = "Yǎngchéng měitiānhē wēnshuǐhé sànbùdehǎo xíguànshòuyì zhōngshēn",
-        wordChips = listOf("养成:Yǎngchéng", "每天喝:měitiānhē", "温水和:wēnshuǐhé", "散步的好:sànbùdehǎo", "习惯受益:xíguànshòuyì", "终身:zhōngshēn"),
+        wordChips = listOf("散步的好:sànbùdehǎo", "养成:Yǎngchéng", "温水和:wēnshuǐhé", "每天喝:měitiānhē", "终身:zhōngshēn", "习惯受益:xíguànshòuyì"),
         correctAnswer = "养成,每天喝,温水和,散步的好,习惯受益,终身",
         audioToSpeak = "养成每天喝温水和散步的好习惯受益终身。"
     )

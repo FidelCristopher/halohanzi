@@ -117,7 +117,7 @@ val bab20Stage6Part1Exercises = listOf(
         targetPinyin = "Shūjià shàngmiàn fàngzhe cídiǎn",
         targetTranslation = "Di atas rak buku ada kamus.",
         sentenceWithBlank = "Di atas rak buku ada kamus. (arti 上面 = ________)",
-        options = listOf("di atas", "kiri", "sebelah kiri", "kanan"),
+        options = listOf("kanan", "kiri", "di atas", "sebelah kiri"),
         correctAnswer = "di atas",
         audioToSpeak = "书架上面放着词典。"
     ),
@@ -128,7 +128,7 @@ val bab20Stage6Part1Exercises = listOf(
         targetTranslation = "Di atas rak buku ada kamus.",
         targetHanzi = "书架 上面 放着 词典",
         targetPinyin = "Shūjià shàngmiàn fàngzhe cídiǎn",
-        wordChips = listOf("书架:Shūjià", "上面:shàngmiàn", "放着:fàngzhe", "词典:cídiǎn"),
+        wordChips = listOf("词典:cídiǎn", "放着:fàngzhe", "上面:shàngmiàn", "书架:Shūjià"),
         correctAnswer = "书架,上面,放着,词典",
         illustrationRes = 0,
         audioToSpeak = "书架上面放着词典。"
@@ -140,7 +140,7 @@ val bab20Stage6Part1Exercises = listOf(
         targetTranslation = "Di bawah meja ada sepasang sepatu.",
         targetHanzi = "桌子 下面 有 双 鞋",
         targetPinyin = "Zhuōzi xiàmiàn yǒu shuāng xié",
-        wordChips = listOf("桌子:Zhuōzi", "下面:xiàmiàn", "有:yǒu", "双:shuāng", "鞋:xié"),
+        wordChips = listOf("有:yǒu", "桌子:Zhuōzi", "下面:xiàmiàn", "双:shuāng", "鞋:xié"),
         correctAnswer = "桌子,下面,有,双,鞋",
         audioToSpeak = "桌子下面有双鞋。"
     )
@@ -255,7 +255,7 @@ val bab20Stage6Part2Exercises = listOf(
         targetPinyin = "Kuàidìdān shàngmiàn xiězhe shōujiànrén de dìzhǐ",
         targetTranslation = "Di atas resi paket tertulis alamat penerima.",
         sentenceWithBlank = "Di atas resi paket tertulis alamat penerima. (arti 上面 = ________)",
-        options = listOf("di atas", "kiri", "sebelah kiri", "kanan"),
+        options = listOf("kanan", "di atas", "sebelah kiri", "kiri"),
         correctAnswer = "di atas",
         audioToSpeak = "快递单上面写着收件人的地址。"
     ),
@@ -266,7 +266,7 @@ val bab20Stage6Part2Exercises = listOf(
         targetTranslation = "Di atas resi paket tertulis alamat penerima.",
         targetHanzi = "快递单 上面 写着 收件人 的 地址",
         targetPinyin = "Kuàidìdān shàngmiàn xiězhe shōujiànrén de dìzhǐ",
-        wordChips = listOf("快递单:Kuàidìdān", "上面:shàngmiàn", "写着:xiězhe", "收件人:shōujiànrén", "的:de", "地址:dìzhǐ"),
+        wordChips = listOf("快递单:Kuàidìdān", "的:de", "上面:shàngmiàn", "收件人:shōujiànrén", "写着:xiězhe", "地址:dìzhǐ"),
         correctAnswer = "快递单,上面,写着,收件人,的,地址",
         illustrationRes = 0,
         audioToSpeak = "快递单上面写着收件人的地址。"
@@ -278,7 +278,7 @@ val bab20Stage6Part2Exercises = listOf(
         targetTranslation = "Di bawah pohon besar sangat sejuk, semua istirahat di sana.",
         targetHanzi = "大树 下面很 凉快 大家坐 那儿 休息",
         targetPinyin = "Dàshù xiàmiànhěn liángkuai dàjiāzuò nàr xiūxi",
-        wordChips = listOf("大树:Dàshù", "下面很:xiàmiànhěn", "凉快:liángkuai", "大家坐:dàjiāzuò", "那儿:nàr", "休息:xiūxi"),
+        wordChips = listOf("下面很:xiàmiànhěn", "休息:xiūxi", "那儿:nàr", "凉快:liángkuai", "大家坐:dàjiāzuò", "大树:Dàshù"),
         correctAnswer = "大树,下面很,凉快,大家坐,那儿,休息",
         audioToSpeak = "大树下面很凉快大家坐那儿休息。"
     )

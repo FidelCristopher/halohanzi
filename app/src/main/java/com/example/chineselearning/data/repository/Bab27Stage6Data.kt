@@ -117,7 +117,7 @@ val bab27Stage6Part1Exercises = listOf(
         targetPinyin = "Zhè jiàn shìqing hěn zhòngyào",
         targetTranslation = "Hal ini sangat penting.",
         sentenceWithBlank = "Hal ini sangat penting. (arti 事情 = ________)",
-        options = listOf("urusan", "hobi", "melukis", "bunga"),
+        options = listOf("melukis", "hobi", "urusan", "bunga"),
         correctAnswer = "urusan",
         audioToSpeak = "这件事情很重要。"
     ),
@@ -128,7 +128,7 @@ val bab27Stage6Part1Exercises = listOf(
         targetTranslation = "Hal ini sangat penting.",
         targetHanzi = "这 件 事情 很 重要",
         targetPinyin = "Zhè jiàn shìqing hěn zhòngyào",
-        wordChips = listOf("这:Zhè", "件:jiàn", "事情:shìqing", "很:hěn", "重要:zhòngyào"),
+        wordChips = listOf("事情:shìqing", "重要:zhòngyào", "很:hěn", "这:Zhè", "件:jiàn"),
         correctAnswer = "这,件,事情,很,重要",
         illustrationRes = 0,
         audioToSpeak = "这件事情很重要。"
@@ -140,7 +140,7 @@ val bab27Stage6Part1Exercises = listOf(
         targetTranslation = "Jangan lupa membawa payung.",
         targetHanzi = "别 忘 了 带 雨伞",
         targetPinyin = "Bié wàng le dài yǔsǎn",
-        wordChips = listOf("别:Bié", "忘:wàng", "了:le", "带:dài", "雨伞:yǔsǎn"),
+        wordChips = listOf("别:Bié", "带:dài", "忘:wàng", "雨伞:yǔsǎn", "了:le"),
         correctAnswer = "别,忘,了,带,雨伞",
         audioToSpeak = "别忘了带雨伞。"
     )
@@ -255,7 +255,7 @@ val bab27Stage6Part2Exercises = listOf(
         targetPinyin = "Jīntiānde shìqingjīntiān zuòwán míngtiān cáigèng qīngsōng",
         targetTranslation = "Selesaikan urusan hari ini hari ini juga agar besok lebih santai.",
         sentenceWithBlank = "Selesaikan urusan hari ini hari ini juga agar besok lebih santai. (arti 事情 = ________)",
-        options = listOf("urusan", "hobi", "melukis", "bunga"),
+        options = listOf("urusan", "bunga", "hobi", "melukis"),
         correctAnswer = "urusan",
         audioToSpeak = "今天的事情今天做完明天才更轻松。"
     ),
@@ -266,7 +266,7 @@ val bab27Stage6Part2Exercises = listOf(
         targetTranslation = "Selesaikan urusan hari ini hari ini juga agar besok lebih santai.",
         targetHanzi = "今天的 事情今天 做完 明天 才更 轻松",
         targetPinyin = "Jīntiānde shìqingjīntiān zuòwán míngtiān cáigèng qīngsōng",
-        wordChips = listOf("今天的:Jīntiānde", "事情今天:shìqingjīntiān", "做完:zuòwán", "明天:míngtiān", "才更:cáigèng", "轻松:qīngsōng"),
+        wordChips = listOf("才更:cáigèng", "轻松:qīngsōng", "事情今天:shìqingjīntiān", "做完:zuòwán", "明天:míngtiān", "今天的:Jīntiānde"),
         correctAnswer = "今天的,事情今天,做完,明天,才更,轻松",
         illustrationRes = 0,
         audioToSpeak = "今天的事情今天做完明天才更轻松。"
@@ -278,7 +278,7 @@ val bab27Stage6Part2Exercises = listOf(
         targetTranslation = "Maaf sekali, saya lupa membalas pesanmu.",
         targetHanzi = "真 不好意思 我忘记 回复 你的 消息了",
         targetPinyin = "Zhēn bùhǎoyìsi wǒwàngjì huífù nǐde xiāoxile",
-        wordChips = listOf("真:Zhēn", "不好意思:bùhǎoyìsi", "我忘记:wǒwàngjì", "回复:huífù", "你的:nǐde", "消息了:xiāoxile"),
+        wordChips = listOf("真:Zhēn", "回复:huífù", "我忘记:wǒwàngjì", "你的:nǐde", "消息了:xiāoxile", "不好意思:bùhǎoyìsi"),
         correctAnswer = "真,不好意思,我忘记,回复,你的,消息了",
         audioToSpeak = "真不好意思我忘记回复你的消息了。"
     )

@@ -117,7 +117,7 @@ val bab14Stage3Part1Exercises = listOf(
         targetPinyin = "Wǒ xǐhuan tīng Zhōngwén gē",
         targetTranslation = "Saya suka mendengarkan lagu Mandarin.",
         sentenceWithBlank = "Saya suka mendengarkan lagu Mandarin. (arti 听 = ________)",
-        options = listOf("mendengarkan", "suka", "cinta", "bermain"),
+        options = listOf("bermain", "cinta", "suka", "mendengarkan"),
         correctAnswer = "mendengarkan",
         audioToSpeak = "我喜欢听中文歌。"
     ),
@@ -128,7 +128,7 @@ val bab14Stage3Part1Exercises = listOf(
         targetTranslation = "Saya suka mendengarkan lagu Mandarin.",
         targetHanzi = "我 喜欢 听 中文 歌",
         targetPinyin = "Wǒ xǐhuan tīng Zhōngwén gē",
-        wordChips = listOf("我:Wǒ", "喜欢:xǐhuan", "听:tīng", "中文:Zhōngwén", "歌:gē"),
+        wordChips = listOf("喜欢:xǐhuan", "听:tīng", "歌:gē", "中文:Zhōngwén", "我:Wǒ"),
         correctAnswer = "我,喜欢,听,中文,歌",
         illustrationRes = 0,
         audioToSpeak = "我喜欢听中文歌。"
@@ -140,7 +140,7 @@ val bab14Stage3Part1Exercises = listOf(
         targetTranslation = "Lagu ini sangat klasik.",
         targetHanzi = "这 首 歌 很 经典",
         targetPinyin = "Zhè shǒu gē hěn jīngdiǎn",
-        wordChips = listOf("这:Zhè", "首:shǒu", "歌:gē", "很:hěn", "经典:jīngdiǎn"),
+        wordChips = listOf("经典:jīngdiǎn", "这:Zhè", "歌:gē", "很:hěn", "首:shǒu"),
         correctAnswer = "这,首,歌,很,经典",
         audioToSpeak = "这首歌很经典。"
     )
@@ -255,7 +255,7 @@ val bab14Stage3Part2Exercises = listOf(
         targetPinyin = "Zuòdìtiě shíwǒ xíguàn dài ěrjī tīnggē",
         targetTranslation = "Saat naik MRT saya terbiasa memakai earphone mendengar lagu.",
         sentenceWithBlank = "Saat naik MRT saya terbiasa memakai earphone mendengar lagu. (arti 听 = ________)",
-        options = listOf("mendengarkan", "suka", "cinta", "bermain"),
+        options = listOf("mendengarkan", "cinta", "suka", "bermain"),
         correctAnswer = "mendengarkan",
         audioToSpeak = "坐地铁时我习惯戴耳机听歌。"
     ),
@@ -266,7 +266,7 @@ val bab14Stage3Part2Exercises = listOf(
         targetTranslation = "Saat naik MRT saya terbiasa memakai earphone mendengar lagu.",
         targetHanzi = "坐地铁 时我 习惯 戴 耳机 听歌",
         targetPinyin = "Zuòdìtiě shíwǒ xíguàn dài ěrjī tīnggē",
-        wordChips = listOf("坐地铁:Zuòdìtiě", "时我:shíwǒ", "习惯:xíguàn", "戴:dài", "耳机:ěrjī", "听歌:tīnggē"),
+        wordChips = listOf("习惯:xíguàn", "耳机:ěrjī", "坐地铁:Zuòdìtiě", "听歌:tīnggē", "戴:dài", "时我:shíwǒ"),
         correctAnswer = "坐地铁,时我,习惯,戴,耳机,听歌",
         illustrationRes = 0,
         audioToSpeak = "坐地铁时我习惯戴耳机听歌。"
@@ -278,7 +278,7 @@ val bab14Stage3Part2Exercises = listOf(
         targetTranslation = "Lagu daerah Indonesia ini melodinya sangat merdu.",
         targetHanzi = "这首 印尼 民歌 旋律 非常 优美",
         targetPinyin = "Zhèshǒu Yìnní míngē xuánlǜ fēicháng yōuměi",
-        wordChips = listOf("这首:Zhèshǒu", "印尼:Yìnní", "民歌:míngē", "旋律:xuánlǜ", "非常:fēicháng", "优美:yōuměi"),
+        wordChips = listOf("印尼:Yìnní", "这首:Zhèshǒu", "非常:fēicháng", "旋律:xuánlǜ", "民歌:míngē", "优美:yōuměi"),
         correctAnswer = "这首,印尼,民歌,旋律,非常,优美",
         audioToSpeak = "这首印尼民歌旋律非常优美。"
     )

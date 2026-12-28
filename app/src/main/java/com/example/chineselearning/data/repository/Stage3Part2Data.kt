@@ -48,7 +48,7 @@ val stage3Part2Exercises = listOf<Exercise>(
         targetHanzi = "这 是 谁？",
         targetPinyin = "Zhè shì shéi",
         sentenceWithBlank = "Ini ________ ?",
-        options = listOf("di mana", "apa", "siapa", "kamu"),
+        options = listOf("apa", "di mana", "kamu", "siapa"),
         correctAnswer = "siapa",
         audioToSpeak = "这是谁？"
     ),
@@ -80,7 +80,7 @@ val stage3Part2Exercises = listOf<Exercise>(
         targetHanzi = "你 的 网友 是 谁？",
         targetPinyin = "Nǐ de wǎngyǒu shì shéi?",
         targetTranslation = "Siapa teman onlinemu?",
-        wordChips = listOf("你的:nǐ de", "网友:wǎngyǒu", "是:shì", "谁:shéi", "们:men", "室友:shìyǒu", "邻居:línjū", "人:rén"),
+        wordChips = listOf("室友:shìyǒu", "们:men", "邻居:línjū", "网友:wǎngyǒu", "人:rén", "是:shì", "你的:nǐ de", "谁:shéi"),
         correctAnswer = "你的,网友,是,谁",
         audioToSpeak = "你的网友是谁？"
     ),
@@ -160,7 +160,7 @@ val stage3Part2Exercises = listOf<Exercise>(
         staticLeadingText = "你的",
         staticLeadingPinyin = "Nǐ de",
         staticTrailingText = "？",
-        wordChips = listOf("网友:wǎngyǒu", "邻居:línjū", "人:rén", "们:men", "谁:shéi", "室友:shìyǒu"),
+        wordChips = listOf("邻居:línjū", "们:men", "网友:wǎngyǒu", "人:rén", "室友:shìyǒu", "谁:shéi"),
         correctAnswer = "邻居,谁",
         audioToSpeak = "你的邻居是谁？"
     )

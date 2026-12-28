@@ -117,7 +117,7 @@ val bab32Stage1Part1Exercises = listOf(
         targetPinyin = "Dìdi bǐ gēge ǎi yìdiǎn",
         targetTranslation = "Adik sedikit lebih pendek dari kakak.",
         sentenceWithBlank = "Adik sedikit lebih pendek dari kakak. (arti 矮 = ________)",
-        options = listOf("pendek (tinggi)", "gemuk", "kurus", "tinggi badan"),
+        options = listOf("kurus", "gemuk", "tinggi badan", "pendek (tinggi)"),
         correctAnswer = "pendek (tinggi)",
         audioToSpeak = "弟弟比哥哥矮一点。"
     ),
@@ -128,7 +128,7 @@ val bab32Stage1Part1Exercises = listOf(
         targetTranslation = "Adik sedikit lebih pendek dari kakak.",
         targetHanzi = "弟弟 比 哥哥 矮 一点",
         targetPinyin = "Dìdi bǐ gēge ǎi yìdiǎn",
-        wordChips = listOf("弟弟:Dìdi", "比:bǐ", "哥哥:gēge", "矮:ǎi", "一点:yìdiǎn"),
+        wordChips = listOf("比:bǐ", "哥哥:gēge", "矮:ǎi", "一点:yìdiǎn", "弟弟:Dìdi"),
         correctAnswer = "弟弟,比,哥哥,矮,一点",
         illustrationRes = 0,
         audioToSpeak = "弟弟比哥哥矮一点。"
@@ -140,7 +140,7 @@ val bab32Stage1Part1Exercises = listOf(
         targetTranslation = "Belakangan rutin lari jadi lebih ramping.",
         targetHanzi = "最近 坚持 跑步 瘦 了",
         targetPinyin = "Zuìjìn jiānchí pǎobù shòu le",
-        wordChips = listOf("最近:Zuìjìn", "坚持:jiānchí", "跑步:pǎobù", "瘦:shòu", "了:le"),
+        wordChips = listOf("跑步:pǎobù", "了:le", "坚持:jiānchí", "最近:Zuìjìn", "瘦:shòu"),
         correctAnswer = "最近,坚持,跑步,瘦,了",
         audioToSpeak = "最近坚持跑步瘦了。"
     )
@@ -255,7 +255,7 @@ val bab32Stage1Part2Exercises = listOf(
         targetPinyin = "Búpàng búshòu shēntǐ jiànkāng cáishìzuì zhòngyàode",
         targetTranslation = "Tidak terlalu gemuk atau kurus, tubuh sehatlah yang paling penting.",
         sentenceWithBlank = "Tidak terlalu gemuk atau kurus, tubuh sehatlah yang paling penting. (arti 胖 = ________)",
-        options = listOf("gemuk", "pendek (tinggi)", "kurus", "tinggi badan"),
+        options = listOf("tinggi badan", "kurus", "gemuk", "pendek (tinggi)"),
         correctAnswer = "gemuk",
         audioToSpeak = "不胖不瘦身体健康才是最重要的。"
     ),
@@ -266,7 +266,7 @@ val bab32Stage1Part2Exercises = listOf(
         targetTranslation = "Tidak terlalu gemuk atau kurus, tubuh sehatlah yang paling penting.",
         targetHanzi = "不胖 不瘦 身体 健康 才是最 重要的",
         targetPinyin = "Búpàng búshòu shēntǐ jiànkāng cáishìzuì zhòngyàode",
-        wordChips = listOf("不胖:Búpàng", "不瘦:búshòu", "身体:shēntǐ", "健康:jiànkāng", "才是最:cáishìzuì", "重要的:zhòngyàode"),
+        wordChips = listOf("健康:jiànkāng", "不瘦:búshòu", "不胖:Búpàng", "身体:shēntǐ", "重要的:zhòngyàode", "才是最:cáishìzuì"),
         correctAnswer = "不胖,不瘦,身体,健康,才是最,重要的",
         illustrationRes = 0,
         audioToSpeak = "不胖不瘦身体健康才是最重要的。"
@@ -278,7 +278,7 @@ val bab32Stage1Part2Exercises = listOf(
         targetTranslation = "Pohon kecil pendek itu sekarang sudah tumbuh sangat tinggi.",
         targetHanzi = "以前 那棵矮 小树现在 已经 长得 很高了",
         targetPinyin = "Yǐqián nàkēǎi xiǎoshùxiànzài yǐjīng zhǎngde hěngāole",
-        wordChips = listOf("以前:Yǐqián", "那棵矮:nàkēǎi", "小树现在:xiǎoshùxiànzài", "已经:yǐjīng", "长得:zhǎngde", "很高了:hěngāole"),
+        wordChips = listOf("已经:yǐjīng", "那棵矮:nàkēǎi", "小树现在:xiǎoshùxiànzài", "以前:Yǐqián", "很高了:hěngāole", "长得:zhǎngde"),
         correctAnswer = "以前,那棵矮,小树现在,已经,长得,很高了",
         audioToSpeak = "以前那棵矮小树现在已经长得很高了。"
     )

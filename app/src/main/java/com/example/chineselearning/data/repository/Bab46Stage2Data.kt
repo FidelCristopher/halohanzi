@@ -117,7 +117,7 @@ val bab46Stage2Part1Exercises = listOf(
         targetPinyin = "Zhōumò yìqǐ qùdǎ yǔmáoqiú ba",
         targetTranslation = "Akhir pekan yuk main bulu tangkis bareng.",
         sentenceWithBlank = "Akhir pekan yuk main bulu tangkis bareng. (arti 球场 = ________)",
-        options = listOf("lapangan bola", "pertandingan", "pekan olahraga", "atlet"),
+        options = listOf("pekan olahraga", "lapangan bola", "atlet", "pertandingan"),
         correctAnswer = "lapangan bola",
         audioToSpeak = "周末一起去打羽毛球吧。"
     ),
@@ -128,7 +128,7 @@ val bab46Stage2Part1Exercises = listOf(
         targetTranslation = "Akhir pekan yuk main bulu tangkis bareng.",
         targetHanzi = "周末 一起 去打 羽毛球 吧",
         targetPinyin = "Zhōumò yìqǐ qùdǎ yǔmáoqiú ba",
-        wordChips = listOf("周末:Zhōumò", "一起:yìqǐ", "去打:qùdǎ", "羽毛球:yǔmáoqiú", "吧:ba"),
+        wordChips = listOf("羽毛球:yǔmáoqiú", "去打:qùdǎ", "一起:yìqǐ", "吧:ba", "周末:Zhōumò"),
         correctAnswer = "周末,一起,去打,羽毛球,吧",
         illustrationRes = 0,
         audioToSpeak = "周末一起去打羽毛球吧。"
@@ -140,7 +140,7 @@ val bab46Stage2Part1Exercises = listOf(
         targetTranslation = "Sore hari lapangan bola penuh orang berolahraga.",
         targetHanzi = "傍晚 球场 上满是 锻炼 的人",
         targetPinyin = "Bàngwǎn qiúchǎng shàngmǎnshì duànliàn derén",
-        wordChips = listOf("傍晚:Bàngwǎn", "球场:qiúchǎng", "上满是:shàngmǎnshì", "锻炼:duànliàn", "的人:derén"),
+        wordChips = listOf("傍晚:Bàngwǎn", "锻炼:duànliàn", "球场:qiúchǎng", "上满是:shàngmǎnshì", "的人:derén"),
         correctAnswer = "傍晚,球场,上满是,锻炼,的人",
         audioToSpeak = "傍晚球场上满是锻炼的人。"
     )
@@ -255,7 +255,7 @@ val bab46Stage2Part2Exercises = listOf(
         targetPinyin = "Tāměizhōu sānwǎnshang dōuqùshìwài qiúchǎnghépéngyou liànxídǎ wǎngqiú",
         targetTranslation = "Setiap Rabu malam ia ke lapangan luar berlatih tenis bersama teman.",
         sentenceWithBlank = "Setiap Rabu malam ia ke lapangan luar berlatih tenis bersama teman. (arti 网球 = ________)",
-        options = listOf("tenis lapangan", "pertandingan", "pekan olahraga", "atlet"),
+        options = listOf("pekan olahraga", "atlet", "pertandingan", "tenis lapangan"),
         correctAnswer = "tenis lapangan",
         audioToSpeak = "她每周三晚上都去室外球场和朋友练习打网球。"
     ),
@@ -266,7 +266,7 @@ val bab46Stage2Part2Exercises = listOf(
         targetTranslation = "Setiap Rabu malam ia ke lapangan luar berlatih tenis bersama teman.",
         targetHanzi = "她每周 三晚上 都去室外 球场和朋友 练习打 网球",
         targetPinyin = "Tāměizhōu sānwǎnshang dōuqùshìwài qiúchǎnghépéngyou liànxídǎ wǎngqiú",
-        wordChips = listOf("她每周:Tāměizhōu", "三晚上:sānwǎnshang", "都去室外:dōuqùshìwài", "球场和朋友:qiúchǎnghépéngyou", "练习打:liànxídǎ", "网球:wǎngqiú"),
+        wordChips = listOf("三晚上:sānwǎnshang", "她每周:Tāměizhōu", "都去室外:dōuqùshìwài", "练习打:liànxídǎ", "网球:wǎngqiú", "球场和朋友:qiúchǎnghépéngyou"),
         correctAnswer = "她每周,三晚上,都去室外,球场和朋友,练习打,网球",
         illustrationRes = 0,
         audioToSpeak = "她每周三晚上都去室外球场和朋友练习打网球。"
@@ -278,7 +278,7 @@ val bab46Stage2Part2Exercises = listOf(
         targetTranslation = "Bulu tangkis di Indonesia dan Tiongkok sama-sama olahraga rakyat yang sangat digemari.",
         targetHanzi = "羽毛球 在印尼 和中国 都是深受 民众喜爱的 国民运动",
         targetPinyin = "Yǔmáoqiú zàiYìnní héZhōngguó dōushìshēnshòu mínzhòngxǐàide guómínyùndòng",
-        wordChips = listOf("羽毛球:Yǔmáoqiú", "在印尼:zàiYìnní", "和中国:héZhōngguó", "都是深受:dōushìshēnshòu", "民众喜爱的:mínzhòngxǐàide", "国民运动:guómínyùndòng"),
+        wordChips = listOf("都是深受:dōushìshēnshòu", "民众喜爱的:mínzhòngxǐàide", "和中国:héZhōngguó", "在印尼:zàiYìnní", "国民运动:guómínyùndòng", "羽毛球:Yǔmáoqiú"),
         correctAnswer = "羽毛球,在印尼,和中国,都是深受,民众喜爱的,国民运动",
         audioToSpeak = "羽毛球在印尼和中国都是深受民众喜爱的国民运动。"
     )

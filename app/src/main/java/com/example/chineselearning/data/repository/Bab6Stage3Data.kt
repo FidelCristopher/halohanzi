@@ -117,7 +117,7 @@ val bab6Stage3Part1Exercises = listOf(
         targetPinyin = "Dìdi zhèngzài shàng xiǎoxué",
         targetTranslation = "Adik laki-laki sedang bersekolah di SD.",
         sentenceWithBlank = "Adik laki-laki sedang bersekolah di SD. (arti 弟弟 = ________)",
-        options = listOf("adik laki-laki", "ayah", "ibu", "kakak laki-laki"),
+        options = listOf("kakak laki-laki", "ibu", "adik laki-laki", "ayah"),
         correctAnswer = "adik laki-laki",
         audioToSpeak = "弟弟正在上小学。"
     ),
@@ -128,7 +128,7 @@ val bab6Stage3Part1Exercises = listOf(
         targetTranslation = "Adik laki-laki sedang bersekolah di SD.",
         targetHanzi = "弟弟 正在 上 小学",
         targetPinyin = "Dìdi zhèngzài shàng xiǎoxué",
-        wordChips = listOf("弟弟:Dìdi", "正在:zhèngzài", "上:shàng", "小学:xiǎoxué"),
+        wordChips = listOf("正在:zhèngzài", "上:shàng", "小学:xiǎoxué", "弟弟:Dìdi"),
         correctAnswer = "弟弟,正在,上,小学",
         illustrationRes = 0,
         audioToSpeak = "弟弟正在上小学。"
@@ -140,7 +140,7 @@ val bab6Stage3Part1Exercises = listOf(
         targetTranslation = "Adik perempuan sangat lucu dan manis.",
         targetHanzi = "妹妹 长得 很 可爱",
         targetPinyin = "Mèimei zhǎngde hěn kěài",
-        wordChips = listOf("妹妹:Mèimei", "长得:zhǎngde", "很:hěn", "可爱:kěài"),
+        wordChips = listOf("很:hěn", "长得:zhǎngde", "可爱:kěài", "妹妹:Mèimei"),
         correctAnswer = "妹妹,长得,很,可爱",
         audioToSpeak = "妹妹长得很可爱。"
     )
@@ -255,7 +255,7 @@ val bab6Stage3Part2Exercises = listOf(
         targetPinyin = "Dìdi měitiān fàngxué hòudōu qù tīqiú",
         targetTranslation = "Adik laki-laki setiap pulang sekolah selalu main bola.",
         sentenceWithBlank = "Adik laki-laki setiap pulang sekolah selalu main bola. (arti 弟弟 = ________)",
-        options = listOf("adik laki-laki", "ayah", "ibu", "kakak laki-laki"),
+        options = listOf("kakak laki-laki", "adik laki-laki", "ayah", "ibu"),
         correctAnswer = "adik laki-laki",
         audioToSpeak = "弟弟每天放学后都去踢球。"
     ),
@@ -266,7 +266,7 @@ val bab6Stage3Part2Exercises = listOf(
         targetTranslation = "Adik laki-laki setiap pulang sekolah selalu main bola.",
         targetHanzi = "弟弟 每天 放学 后都 去 踢球",
         targetPinyin = "Dìdi měitiān fàngxué hòudōu qù tīqiú",
-        wordChips = listOf("弟弟:Dìdi", "每天:měitiān", "放学:fàngxué", "后都:hòudōu", "去:qù", "踢球:tīqiú"),
+        wordChips = listOf("踢球:tīqiú", "每天:měitiān", "弟弟:Dìdi", "放学:fàngxué", "后都:hòudōu", "去:qù"),
         correctAnswer = "弟弟,每天,放学,后都,去,踢球",
         illustrationRes = 0,
         audioToSpeak = "弟弟每天放学后都去踢球。"
@@ -278,7 +278,7 @@ val bab6Stage3Part2Exercises = listOf(
         targetTranslation = "Saya membantu adik perempuan mengulang pelajaran Mandarin.",
         targetHanzi = "我帮 妹妹 一起 复习 汉语 课",
         targetPinyin = "Wǒbāng mèimei yìqǐ fùxí Hànyǔ kè",
-        wordChips = listOf("我帮:Wǒbāng", "妹妹:mèimei", "一起:yìqǐ", "复习:fùxí", "汉语:Hànyǔ", "课:kè"),
+        wordChips = listOf("妹妹:mèimei", "汉语:Hànyǔ", "复习:fùxí", "一起:yìqǐ", "课:kè", "我帮:Wǒbāng"),
         correctAnswer = "我帮,妹妹,一起,复习,汉语,课",
         audioToSpeak = "我帮妹妹一起复习汉语课。"
     )

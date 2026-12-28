@@ -117,7 +117,7 @@ val bab55Stage6Part1Exercises = listOf(
         targetPinyin = "Gēge míngnián qù Shànghǎi liúxué",
         targetTranslation = "Kakak tahun depan studi ke Shanghai.",
         sentenceWithBlank = "Kakak tahun depan studi ke Shanghai. (arti 留学 = ________)",
-        options = listOf("studi luar negeri", "utama", "umumnya", "terus-menerus"),
+        options = listOf("studi luar negeri", "terus-menerus", "umumnya", "utama"),
         correctAnswer = "studi luar negeri",
         audioToSpeak = "哥哥明年去上海留学。"
     ),
@@ -128,7 +128,7 @@ val bab55Stage6Part1Exercises = listOf(
         targetTranslation = "Kakak tahun depan studi ke Shanghai.",
         targetHanzi = "哥哥 明年 去 上海 留学",
         targetPinyin = "Gēge míngnián qù Shànghǎi liúxué",
-        wordChips = listOf("哥哥:Gēge", "明年:míngnián", "去:qù", "上海:Shànghǎi", "留学:liúxué"),
+        wordChips = listOf("上海:Shànghǎi", "哥哥:Gēge", "明年:míngnián", "去:qù", "留学:liúxué"),
         correctAnswer = "哥哥,明年,去,上海,留学",
         illustrationRes = 0,
         audioToSpeak = "哥哥明年去上海留学。"
@@ -140,7 +140,7 @@ val bab55Stage6Part1Exercises = listOf(
         targetTranslation = "Toko buku ini baru saja buka belum lama ini.",
         targetHanzi = "这家 书店是 不久 前新 开的",
         targetPinyin = "Zhèjiā shūdiànshì bùjiǔ qiánxīn kāide",
-        wordChips = listOf("这家:Zhèjiā", "书店是:shūdiànshì", "不久:bùjiǔ", "前新:qiánxīn", "开的:kāide"),
+        wordChips = listOf("前新:qiánxīn", "不久:bùjiǔ", "这家:Zhèjiā", "开的:kāide", "书店是:shūdiànshì"),
         correctAnswer = "这家,书店是,不久,前新,开的",
         audioToSpeak = "这家书店是不久前新开的。"
     )
@@ -255,7 +255,7 @@ val bab55Stage6Part2Exercises = listOf(
         targetPinyin = "Dàxuéxiàoyuánlǐ láizìshìjiègèdì deliúxuéshēng menjīngcháng yìqǐjiāoliú wénhuà",
         targetTranslation = "Di kampus para mahasiswa asing dari berbagai negara sering bertukar budaya bersama.",
         sentenceWithBlank = "Di kampus para mahasiswa asing dari berbagai negara sering bertukar budaya bersama. (arti 留学生 = ________)",
-        options = listOf("mahasiswa asing", "utama", "umumnya", "terus-menerus"),
+        options = listOf("mahasiswa asing", "umumnya", "utama", "terus-menerus"),
         correctAnswer = "mahasiswa asing",
         audioToSpeak = "大学校园里来自世界各地的留学生们经常一起交流文化。"
     ),
@@ -266,7 +266,7 @@ val bab55Stage6Part2Exercises = listOf(
         targetTranslation = "Di kampus para mahasiswa asing dari berbagai negara sering bertukar budaya bersama.",
         targetHanzi = "大学校园里 来自世界各地 的留学生 们经常 一起交流 文化",
         targetPinyin = "Dàxuéxiàoyuánlǐ láizìshìjiègèdì deliúxuéshēng menjīngcháng yìqǐjiāoliú wénhuà",
-        wordChips = listOf("大学校园里:Dàxuéxiàoyuánlǐ", "来自世界各地:láizìshìjiègèdì", "的留学生:deliúxuéshēng", "们经常:menjīngcháng", "一起交流:yìqǐjiāoliú", "文化:wénhuà"),
+        wordChips = listOf("们经常:menjīngcháng", "一起交流:yìqǐjiāoliú", "的留学生:deliúxuéshēng", "大学校园里:Dàxuéxiàoyuánlǐ", "文化:wénhuà", "来自世界各地:láizìshìjiègèdì"),
         correctAnswer = "大学校园里,来自世界各地,的留学生,们经常,一起交流,文化",
         illustrationRes = 0,
         audioToSpeak = "大学校园里来自世界各地的留学生们经常一起交流文化。"
@@ -278,7 +278,7 @@ val bab55Stage6Part2Exercises = listOf(
         targetTranslation = "Tidak lama setelah studi di luar negeri ia langsung mendapat banyak teman lokal yang ramah.",
         targetHanzi = "出国留学 不久他就 交到了 许多热情 友善的 当地朋友",
         targetPinyin = "Chūguóliúxué bùjiǔtājiù jiāodàole xǔduōrèqíng yǒushànde dāngdìpéngyou",
-        wordChips = listOf("出国留学:Chūguóliúxué", "不久他就:bùjiǔtājiù", "交到了:jiāodàole", "许多热情:xǔduōrèqíng", "友善的:yǒushànde", "当地朋友:dāngdìpéngyou"),
+        wordChips = listOf("出国留学:Chūguóliúxué", "许多热情:xǔduōrèqíng", "交到了:jiāodàole", "友善的:yǒushànde", "当地朋友:dāngdìpéngyou", "不久他就:bùjiǔtājiù"),
         correctAnswer = "出国留学,不久他就,交到了,许多热情,友善的,当地朋友",
         audioToSpeak = "出国留学不久他就交到了许多热情友善的当地朋友。"
     )

@@ -117,7 +117,7 @@ val bab53Stage4Part1Exercises = listOf(
         targetPinyin = "Zhōumò yǒukòng dehuà yìqǐ chīfànba",
         targetTranslation = "Jika akhir pekan senggang, makan bareng yuk.",
         sentenceWithBlank = "Jika akhir pekan senggang, makan bareng yuk. (arti 的话 = ________)",
-        options = listOf("jika", "makin bertambah", "bahkan", "tidak hanya"),
+        options = listOf("tidak hanya", "makin bertambah", "bahkan", "jika"),
         correctAnswer = "jika",
         audioToSpeak = "周末有空的话一起吃饭吧。"
     ),
@@ -128,7 +128,7 @@ val bab53Stage4Part1Exercises = listOf(
         targetTranslation = "Jika akhir pekan senggang, makan bareng yuk.",
         targetHanzi = "周末 有空 的话 一起 吃饭吧",
         targetPinyin = "Zhōumò yǒukòng dehuà yìqǐ chīfànba",
-        wordChips = listOf("周末:Zhōumò", "有空:yǒukòng", "的话:dehuà", "一起:yìqǐ", "吃饭吧:chīfànba"),
+        wordChips = listOf("的话:dehuà", "吃饭吧:chīfànba", "有空:yǒukòng", "一起:yìqǐ", "周末:Zhōumò"),
         correctAnswer = "周末,有空,的话,一起,吃饭吧",
         illustrationRes = 0,
         audioToSpeak = "周末有空的话一起吃饭吧。"
@@ -140,7 +140,7 @@ val bab53Stage4Part1Exercises = listOf(
         targetTranslation = "Saya ingin pergi tetapi hari ini terlalu sibuk.",
         targetHanzi = "我想去 可是 今天 太忙 了",
         targetPinyin = "Wǒxiǎngqù kěshì jīntiān tàimáng le",
-        wordChips = listOf("我想去:Wǒxiǎngqù", "可是:kěshì", "今天:jīntiān", "太忙:tàimáng", "了:le"),
+        wordChips = listOf("可是:kěshì", "太忙:tàimáng", "了:le", "我想去:Wǒxiǎngqù", "今天:jīntiān"),
         correctAnswer = "我想去,可是,今天,太忙,了",
         audioToSpeak = "我想去可是今天太忙了。"
     )
@@ -255,7 +255,7 @@ val bab53Stage4Part2Exercises = listOf(
         targetPinyin = "Nǐyàoshi bùfāngbiàn guòláidehuà wǒmenkěyǐ gǎichéngxiànshàng shìpínhuìyì",
         targetTranslation = "Jika kamu kurang sempat datang, kita bisa ubah jadi rapat video daring.",
         sentenceWithBlank = "Jika kamu kurang sempat datang, kita bisa ubah jadi rapat video daring. (arti 可是 = ________)",
-        options = listOf("tetapi", "makin bertambah", "bahkan", "tidak hanya"),
+        options = listOf("tetapi", "makin bertambah", "tidak hanya", "bahkan"),
         correctAnswer = "tetapi",
         audioToSpeak = "你要是不方便过来的话我们可以改成线上视频会议。"
     ),
@@ -266,7 +266,7 @@ val bab53Stage4Part2Exercises = listOf(
         targetTranslation = "Jika kamu kurang sempat datang, kita bisa ubah jadi rapat video daring.",
         targetHanzi = "你要是 不方便 过来的话 我们可以 改成线上 视频会议",
         targetPinyin = "Nǐyàoshi bùfāngbiàn guòláidehuà wǒmenkěyǐ gǎichéngxiànshàng shìpínhuìyì",
-        wordChips = listOf("你要是:Nǐyàoshi", "不方便:bùfāngbiàn", "过来的话:guòláidehuà", "我们可以:wǒmenkěyǐ", "改成线上:gǎichéngxiànshàng", "视频会议:shìpínhuìyì"),
+        wordChips = listOf("不方便:bùfāngbiàn", "我们可以:wǒmenkěyǐ", "过来的话:guòláidehuà", "改成线上:gǎichéngxiànshàng", "视频会议:shìpínhuìyì", "你要是:Nǐyàoshi"),
         correctAnswer = "你要是,不方便,过来的话,我们可以,改成线上,视频会议",
         illustrationRes = 0,
         audioToSpeak = "你要是不方便过来的话我们可以改成线上视频会议。"
@@ -278,7 +278,7 @@ val bab53Stage4Part2Exercises = listOf(
         targetTranslation = "Meskipun lokasi kedai kecil ini agak terpencil, pelanggan yang antre setiap hari sungguh banyak.",
         targetHanzi = "虽然这家 小店位置 偏僻可是 每天排队的 顾客 可不少",
         targetPinyin = "Suīránzhèjiā xiǎodiànwèizhi piānpìkěshì měitiānpáiduìde gùkè kěbùshǎo",
-        wordChips = listOf("虽然这家:Suīránzhèjiā", "小店位置:xiǎodiànwèizhi", "偏僻可是:piānpìkěshì", "每天排队的:měitiānpáiduìde", "顾客:gùkè", "可不少:kěbùshǎo"),
+        wordChips = listOf("每天排队的:měitiānpáiduìde", "可不少:kěbùshǎo", "小店位置:xiǎodiànwèizhi", "顾客:gùkè", "虽然这家:Suīránzhèjiā", "偏僻可是:piānpìkěshì"),
         correctAnswer = "虽然这家,小店位置,偏僻可是,每天排队的,顾客,可不少",
         audioToSpeak = "虽然这家小店位置偏僻可是每天排队的顾客可不少。"
     )

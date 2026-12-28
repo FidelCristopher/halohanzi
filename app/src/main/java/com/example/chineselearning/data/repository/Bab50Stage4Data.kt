@@ -117,7 +117,7 @@ val bab50Stage4Part1Exercises = listOf(
         targetPinyin = "Wǒzài ménkǒu děng le bàntiān",
         targetTranslation = "Saya sudah menunggu lama di depan pintu.",
         sentenceWithBlank = "Saya sudah menunggu lama di depan pintu. (arti 半天 = ________)",
-        options = listOf("setengah hari", "dahulu", "setelah", "kemudian"),
+        options = listOf("kemudian", "setengah hari", "dahulu", "setelah"),
         correctAnswer = "setengah hari",
         audioToSpeak = "我在门口等了半天。"
     ),
@@ -128,7 +128,7 @@ val bab50Stage4Part1Exercises = listOf(
         targetTranslation = "Saya sudah menunggu lama di depan pintu.",
         targetHanzi = "我在 门口 等 了 半天",
         targetPinyin = "Wǒzài ménkǒu děng le bàntiān",
-        wordChips = listOf("我在:Wǒzài", "门口:ménkǒu", "等:děng", "了:le", "半天:bàntiān"),
+        wordChips = listOf("等:děng", "了:le", "门口:ménkǒu", "半天:bàntiān", "我在:Wǒzài"),
         correctAnswer = "我在,门口,等,了,半天",
         illustrationRes = 0,
         audioToSpeak = "我在门口等了半天。"
@@ -140,7 +140,7 @@ val bab50Stage4Part1Exercises = listOf(
         targetTranslation = "Kemarin lusa baru saja turun hujan deras.",
         targetHanzi = "前天 刚下 过一 场 大雨",
         targetPinyin = "Qiántiān gāngxià guòyì chǎng dàyǔ",
-        wordChips = listOf("前天:Qiántiān", "刚下:gāngxià", "过一:guòyì", "场:chǎng", "大雨:dàyǔ"),
+        wordChips = listOf("前天:Qiántiān", "大雨:dàyǔ", "过一:guòyì", "刚下:gāngxià", "场:chǎng"),
         correctAnswer = "前天,刚下,过一,场,大雨",
         audioToSpeak = "前天刚下过一场大雨。"
     )
@@ -255,7 +255,7 @@ val bab50Stage4Part2Exercises = listOf(
         targetPinyin = "Zhèzhāng hézhàoshì qiánniánxiàtiān wǒmenqù Yúnnánlǚyóu shípāide",
         targetTranslation = "Foto bersama ini diambil dua tahun lalu saat kami berwisata ke Yunnan.",
         sentenceWithBlank = "Foto bersama ini diambil dua tahun lalu saat kami berwisata ke Yunnan. (arti 前天 = ________)",
-        options = listOf("kemarin lusa", "dahulu", "setelah", "kemudian"),
+        options = listOf("setelah", "dahulu", "kemarin lusa", "kemudian"),
         correctAnswer = "kemarin lusa",
         audioToSpeak = "这张合照是前年夏天我们去云南旅游时拍的。"
     ),
@@ -266,7 +266,7 @@ val bab50Stage4Part2Exercises = listOf(
         targetTranslation = "Foto bersama ini diambil dua tahun lalu saat kami berwisata ke Yunnan.",
         targetHanzi = "这张 合照是 前年夏天 我们去 云南旅游 时拍的",
         targetPinyin = "Zhèzhāng hézhàoshì qiánniánxiàtiān wǒmenqù Yúnnánlǚyóu shípāide",
-        wordChips = listOf("这张:Zhèzhāng", "合照是:hézhàoshì", "前年夏天:qiánniánxiàtiān", "我们去:wǒmenqù", "云南旅游:Yúnnánlǚyóu", "时拍的:shípāide"),
+        wordChips = listOf("我们去:wǒmenqù", "合照是:hézhàoshì", "云南旅游:Yúnnánlǚyóu", "这张:Zhèzhāng", "时拍的:shípāide", "前年夏天:qiánniánxiàtiān"),
         correctAnswer = "这张,合照是,前年夏天,我们去,云南旅游,时拍的",
         illustrationRes = 0,
         audioToSpeak = "这张合照是前年夏天我们去云南旅游时拍的。"
@@ -278,7 +278,7 @@ val bab50Stage4Part2Exercises = listOf(
         targetTranslation = "Saya mencari kunci cukup lama baru sadar ternyata tergeletak di atas meja.",
         targetHanzi = "我找了 半天 钥匙才 发现原来 它就放在 桌面上",
         targetPinyin = "Wǒzhǎole bàntiān yàoshicái fāxiànyuánlái tājiùfàngzài zhuōmiànshàng",
-        wordChips = listOf("我找了:Wǒzhǎole", "半天:bàntiān", "钥匙才:yàoshicái", "发现原来:fāxiànyuánlái", "它就放在:tājiùfàngzài", "桌面上:zhuōmiànshàng"),
+        wordChips = listOf("它就放在:tājiùfàngzài", "桌面上:zhuōmiànshàng", "我找了:Wǒzhǎole", "钥匙才:yàoshicái", "半天:bàntiān", "发现原来:fāxiànyuánlái"),
         correctAnswer = "我找了,半天,钥匙才,发现原来,它就放在,桌面上",
         audioToSpeak = "我找了半天钥匙才发现原来它就放在桌面上。"
     )

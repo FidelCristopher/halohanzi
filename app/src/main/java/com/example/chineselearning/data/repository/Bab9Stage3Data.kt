@@ -117,7 +117,7 @@ val bab9Stage3Part1Exercises = listOf(
         targetPinyin = "Qián biān shì gōngyuán",
         targetTranslation = "Di depan adalah taman.",
         sentenceWithBlank = "Di depan adalah taman. (arti 前 = ________)",
-        options = listOf("depan", "atas", "bawah", "dalam"),
+        options = listOf("bawah", "depan", "atas", "dalam"),
         correctAnswer = "depan",
         audioToSpeak = "前边是公园。"
     ),
@@ -128,7 +128,7 @@ val bab9Stage3Part1Exercises = listOf(
         targetTranslation = "Di depan adalah taman.",
         targetHanzi = "前 边 是 公园",
         targetPinyin = "Qián biān shì gōngyuán",
-        wordChips = listOf("前:Qián", "边:biān", "是:shì", "公园:gōngyuán"),
+        wordChips = listOf("是:shì", "前:Qián", "边:biān", "公园:gōngyuán"),
         correctAnswer = "前,边,是,公园",
         illustrationRes = 0,
         audioToSpeak = "前边是公园。"
@@ -140,7 +140,7 @@ val bab9Stage3Part1Exercises = listOf(
         targetTranslation = "Di depan ada sebuah supermarket.",
         targetHanzi = "前面 有 个 超市",
         targetPinyin = "Qiánmiàn yǒu gè chāoshì",
-        wordChips = listOf("前面:Qiánmiàn", "有:yǒu", "个:gè", "超市:chāoshì"),
+        wordChips = listOf("有:yǒu", "前面:Qiánmiàn", "个:gè", "超市:chāoshì"),
         correctAnswer = "前面,有,个,超市",
         audioToSpeak = "前面有个超市。"
     )
@@ -255,7 +255,7 @@ val bab9Stage3Part2Exercises = listOf(
         targetPinyin = "Qǐngwǎng qián zǒu liǎng bǎi mǐ",
         targetTranslation = "Silakan jalan lurus ke depan dua ratus meter.",
         sentenceWithBlank = "Silakan jalan lurus ke depan dua ratus meter. (arti 前 = ________)",
-        options = listOf("depan", "atas", "bawah", "dalam"),
+        options = listOf("dalam", "bawah", "atas", "depan"),
         correctAnswer = "depan",
         audioToSpeak = "请往前走两百米。"
     ),
@@ -266,7 +266,7 @@ val bab9Stage3Part2Exercises = listOf(
         targetTranslation = "Silakan jalan lurus ke depan dua ratus meter.",
         targetHanzi = "请往 前 走 两 百 米",
         targetPinyin = "Qǐngwǎng qián zǒu liǎng bǎi mǐ",
-        wordChips = listOf("请往:Qǐngwǎng", "前:qián", "走:zǒu", "两:liǎng", "百:bǎi", "米:mǐ"),
+        wordChips = listOf("两:liǎng", "走:zǒu", "百:bǎi", "请往:Qǐngwǎng", "前:qián", "米:mǐ"),
         correctAnswer = "请往,前,走,两,百,米",
         illustrationRes = 0,
         audioToSpeak = "请往前走两百米。"
@@ -278,7 +278,7 @@ val bab9Stage3Part2Exercises = listOf(
         targetTranslation = "Toko buku di depan sekolah itu sangat besar.",
         targetHanzi = "学校 前面 那家 书店 很 大",
         targetPinyin = "Xuéxiào qiánmiàn nàjiā shūdiàn hěn dà",
-        wordChips = listOf("学校:Xuéxiào", "前面:qiánmiàn", "那家:nàjiā", "书店:shūdiàn", "很:hěn", "大:dà"),
+        wordChips = listOf("大:dà", "那家:nàjiā", "书店:shūdiàn", "很:hěn", "前面:qiánmiàn", "学校:Xuéxiào"),
         correctAnswer = "学校,前面,那家,书店,很,大",
         audioToSpeak = "学校前面那家书店很大。"
     )

@@ -133,7 +133,7 @@ val bab119Stage6Part1Exercises = listOf(
         targetTranslation = "Buah jenis ini dapat dimakan.",
         targetHanzi = "这种 水果 可以 食用。",
         targetPinyin = "Zhèzhǒng shuǐguǒ kěyǐ shíyòng.",
-        wordChips = listOf("这种:Zhèzhǒng", "水果:shuǐguǒ", "可以:kěyǐ", "食用。:shíyòng."),
+        wordChips = listOf("这种:Zhèzhǒng", "可以:kěyǐ", "食用。:shíyòng.", "水果:shuǐguǒ"),
         correctAnswer = "这种,水果,可以,食用。",
         audioToSpeak = "这种水果可以食用。"
     )
@@ -223,7 +223,7 @@ val bab119Stage6Part2Exercises = listOf(
         targetTranslation = "Dia bekerja di sebuah perusahaan katering.",
         targetHanzi = "他 在 一家 餐饮 公司 工作。",
         targetPinyin = "Tā zài yìjiā cānyǐn gōngsī gōngzuò.",
-        wordChips = listOf("他:Tā", "在:zài", "一家:yìjiā", "餐饮:cānyǐn", "公司:gōngsī", "工作。:gōngzuò."),
+        wordChips = listOf("他:Tā", "公司:gōngsī", "一家:yìjiā", "餐饮:cānyǐn", "工作。:gōngzuò.", "在:zài"),
         correctAnswer = "他,在,一家,餐饮,公司,工作。",
         illustrationRes = 0,
         audioToSpeak = "他在一家餐饮公司工作。"
@@ -236,7 +236,7 @@ val bab119Stage6Part2Exercises = listOf(
         targetTranslation = "Tolong beli minyak goreng yang aman dikonsumsi.",
         targetHanzi = "请 买 安全 的 食用 油。",
         targetPinyin = "Qǐng mǎi ānquán de shíyòng yóu.",
-        wordChips = listOf("请:Qǐng", "买:mǎi", "安全:ānquán", "的:de", "食用:shíyòng", "油。:yóu."),
+        wordChips = listOf("安全:ānquán", "的:de", "食用:shíyòng", "请:Qǐng", "油。:yóu.", "买:mǎi"),
         correctAnswer = "请,买,安全,的,食用,油。",
         audioToSpeak = "请买安全的食用油。"
     )

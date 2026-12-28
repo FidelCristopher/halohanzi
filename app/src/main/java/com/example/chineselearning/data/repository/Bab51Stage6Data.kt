@@ -117,7 +117,7 @@ val bab51Stage6Part1Exercises = listOf(
         targetPinyin = "Wàimiàn tūrán xiàqǐ le dàyǔ",
         targetTranslation = "Di luar tiba-tiba turun hujan deras.",
         sentenceWithBlank = "Di luar tiba-tiba turun hujan deras. (arti 突然 = ________)",
-        options = listOf("tiba-tiba", "gembira", "sedih", "marah"),
+        options = listOf("marah", "gembira", "sedih", "tiba-tiba"),
         correctAnswer = "tiba-tiba",
         audioToSpeak = "外面突然下起了大雨。"
     ),
@@ -128,7 +128,7 @@ val bab51Stage6Part1Exercises = listOf(
         targetTranslation = "Di luar tiba-tiba turun hujan deras.",
         targetHanzi = "外面 突然 下起 了 大雨",
         targetPinyin = "Wàimiàn tūrán xiàqǐ le dàyǔ",
-        wordChips = listOf("外面:Wàimiàn", "突然:tūrán", "下起:xiàqǐ", "了:le", "大雨:dàyǔ"),
+        wordChips = listOf("外面:Wàimiàn", "下起:xiàqǐ", "了:le", "大雨:dàyǔ", "突然:tūrán"),
         correctAnswer = "外面,突然,下起,了,大雨",
         illustrationRes = 0,
         audioToSpeak = "外面突然下起了大雨。"
@@ -140,7 +140,7 @@ val bab51Stage6Part1Exercises = listOf(
         targetTranslation = "Saya sangat bersedia membantumu dalam hal ini.",
         targetHanzi = "我很 愿意 帮你 这个 忙",
         targetPinyin = "Wǒhěn yuànyì bāngnǐ zhègè máng",
-        wordChips = listOf("我很:Wǒhěn", "愿意:yuànyì", "帮你:bāngnǐ", "这个:zhègè", "忙:máng"),
+        wordChips = listOf("忙:máng", "愿意:yuànyì", "这个:zhègè", "我很:Wǒhěn", "帮你:bāngnǐ"),
         correctAnswer = "我很,愿意,帮你,这个,忙",
         audioToSpeak = "我很愿意帮你这个忙。"
     )
@@ -255,7 +255,7 @@ val bab51Stage6Part2Exercises = listOf(
         targetPinyin = "Zhèménkèchéng gāngkāishǐ xuéyǒudiǎn nándànzhǎngwò guīlǜhòujiù shùnshǒuduōle",
         targetTranslation = "Mata kuliah ini awalnya agak sulit, namun setelah paham polanya jadi jauh lebih lancar.",
         sentenceWithBlank = "Mata kuliah ini awalnya agak sulit, namun setelah paham polanya jadi jauh lebih lancar. (arti 愿意 = ________)",
-        options = listOf("bersedia", "gembira", "sedih", "marah"),
+        options = listOf("bersedia", "sedih", "gembira", "marah"),
         correctAnswer = "bersedia",
         audioToSpeak = "这门课程刚开始学有点难但掌握规律后就顺手多了。"
     ),
@@ -266,7 +266,7 @@ val bab51Stage6Part2Exercises = listOf(
         targetTranslation = "Mata kuliah ini awalnya agak sulit, namun setelah paham polanya jadi jauh lebih lancar.",
         targetHanzi = "这门课程 刚开始 学有点 难但掌握 规律后就 顺手多了",
         targetPinyin = "Zhèménkèchéng gāngkāishǐ xuéyǒudiǎn nándànzhǎngwò guīlǜhòujiù shùnshǒuduōle",
-        wordChips = listOf("这门课程:Zhèménkèchéng", "刚开始:gāngkāishǐ", "学有点:xuéyǒudiǎn", "难但掌握:nándànzhǎngwò", "规律后就:guīlǜhòujiù", "顺手多了:shùnshǒuduōle"),
+        wordChips = listOf("难但掌握:nándànzhǎngwò", "这门课程:Zhèménkèchéng", "刚开始:gāngkāishǐ", "顺手多了:shùnshǒuduōle", "学有点:xuéyǒudiǎn", "规律后就:guīlǜhòujiù"),
         correctAnswer = "这门课程,刚开始,学有点,难但掌握,规律后就,顺手多了",
         illustrationRes = 0,
         audioToSpeak = "这门课程刚开始学有点难但掌握规律后就顺手多了。"
@@ -278,7 +278,7 @@ val bab51Stage6Part2Exercises = listOf(
         targetTranslation = "Kesulitan apa pun yang ada, ia selalu senang menolong dan bersedia mengulurkan tangan.",
         targetHanzi = "无论遇到 什么 困难他 总是乐于 助人愿意 伸出援手",
         targetPinyin = "Wúlùnyùdào shénme kùnnantā zǒngshìlèyú zhùrényuànyì shēnchūyuánshǒu",
-        wordChips = listOf("无论遇到:Wúlùnyùdào", "什么:shénme", "困难他:kùnnantā", "总是乐于:zǒngshìlèyú", "助人愿意:zhùrényuànyì", "伸出援手:shēnchūyuánshǒu"),
+        wordChips = listOf("总是乐于:zǒngshìlèyú", "无论遇到:Wúlùnyùdào", "助人愿意:zhùrényuànyì", "伸出援手:shēnchūyuánshǒu", "什么:shénme", "困难他:kùnnantā"),
         correctAnswer = "无论遇到,什么,困难他,总是乐于,助人愿意,伸出援手",
         audioToSpeak = "无论遇到什么困难他总是乐于助人愿意伸出援手。"
     )

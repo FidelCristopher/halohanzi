@@ -117,7 +117,7 @@ val bab5Stage5Part1Exercises = listOf(
         targetPinyin = "Tài wǎn le kuài shuìjiào",
         targetTranslation = "Sudah malam sekali, cepat tidur.",
         sentenceWithBlank = "Sudah malam sekali, cepat tidur. (arti 睡觉 = ________)",
-        options = listOf("tidur", "pagi hari", "pagi", "pagi menjelang siang"),
+        options = listOf("pagi hari", "pagi menjelang siang", "pagi", "tidur"),
         correctAnswer = "tidur",
         audioToSpeak = "太晚了快睡觉。"
     ),
@@ -128,7 +128,7 @@ val bab5Stage5Part1Exercises = listOf(
         targetTranslation = "Sudah malam sekali, cepat tidur.",
         targetHanzi = "太 晚 了 快 睡觉",
         targetPinyin = "Tài wǎn le kuài shuìjiào",
-        wordChips = listOf("太:Tài", "晚:wǎn", "了:le", "快:kuài", "睡觉:shuìjiào"),
+        wordChips = listOf("睡觉:shuìjiào", "快:kuài", "晚:wǎn", "太:Tài", "了:le"),
         correctAnswer = "太,晚,了,快,睡觉",
         illustrationRes = 0,
         audioToSpeak = "太晚了快睡觉。"
@@ -140,7 +140,7 @@ val bab5Stage5Part1Exercises = listOf(
         targetTranslation = "Kalau lelah istirahat saja ya.",
         targetHanzi = "累 了 就 休息 吧",
         targetPinyin = "Lèi le jiù xiūxi ba",
-        wordChips = listOf("累:Lèi", "了:le", "就:jiù", "休息:xiūxi", "吧:ba"),
+        wordChips = listOf("累:Lèi", "休息:xiūxi", "了:le", "吧:ba", "就:jiù"),
         correctAnswer = "累,了,就,休息,吧",
         audioToSpeak = "累了就休息吧。"
     )
@@ -255,7 +255,7 @@ val bab5Stage5Part2Exercises = listOf(
         targetPinyin = "Zuówǎn wǒshuì le bā gè xiǎoshí",
         targetTranslation = "Semalam saya tidur delapan jam.",
         sentenceWithBlank = "Semalam saya tidur delapan jam. (arti 睡 = ________)",
-        options = listOf("tidur (singkat)", "pagi hari", "pagi", "pagi menjelang siang"),
+        options = listOf("tidur (singkat)", "pagi hari", "pagi menjelang siang", "pagi"),
         correctAnswer = "tidur (singkat)",
         audioToSpeak = "昨晚我睡了八个小时。"
     ),
@@ -266,7 +266,7 @@ val bab5Stage5Part2Exercises = listOf(
         targetTranslation = "Semalam saya tidur delapan jam.",
         targetHanzi = "昨晚 我睡 了 八 个 小时",
         targetPinyin = "Zuówǎn wǒshuì le bā gè xiǎoshí",
-        wordChips = listOf("昨晚:Zuówǎn", "我睡:wǒshuì", "了:le", "八:bā", "个:gè", "小时:xiǎoshí"),
+        wordChips = listOf("了:le", "八:bā", "我睡:wǒshuì", "昨晚:Zuówǎn", "个:gè", "小时:xiǎoshí"),
         correctAnswer = "昨晚,我睡,了,八,个,小时",
         illustrationRes = 0,
         audioToSpeak = "昨晚我睡了八个小时。"
@@ -278,7 +278,7 @@ val bab5Stage5Part2Exercises = listOf(
         targetTranslation = "Sudah bekerja sepanjang pagi, istirahat sebentar yuk.",
         targetHanzi = "工作一 上午 了 休息 一会儿 吧",
         targetPinyin = "Gōngzuòyí shàngwǔ le xiūxi yíhuìr ba",
-        wordChips = listOf("工作一:Gōngzuòyí", "上午:shàngwǔ", "了:le", "休息:xiūxi", "一会儿:yíhuìr", "吧:ba"),
+        wordChips = listOf("休息:xiūxi", "了:le", "工作一:Gōngzuòyí", "上午:shàngwǔ", "吧:ba", "一会儿:yíhuìr"),
         correctAnswer = "工作一,上午,了,休息,一会儿,吧",
         audioToSpeak = "工作一上午了休息一会儿吧。"
     )

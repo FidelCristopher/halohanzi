@@ -117,7 +117,7 @@ val bab35Stage5Part1Exercises = listOf(
         targetPinyin = "Wǒ bāng nǐ bān xiāngzi",
         targetTranslation = "Saya bantu kamu mengangkat kotak.",
         sentenceWithBlank = "Saya bantu kamu mengangkat kotak. (arti 搬 = ________)",
-        options = listOf("memindahkan", "rumah", "ruangan", "kamar mandi"),
+        options = listOf("kamar mandi", "rumah", "memindahkan", "ruangan"),
         correctAnswer = "memindahkan",
         audioToSpeak = "我帮你搬箱子。"
     ),
@@ -128,7 +128,7 @@ val bab35Stage5Part1Exercises = listOf(
         targetTranslation = "Saya bantu kamu mengangkat kotak.",
         targetHanzi = "我 帮 你 搬 箱子",
         targetPinyin = "Wǒ bāng nǐ bān xiāngzi",
-        wordChips = listOf("我:Wǒ", "帮:bāng", "你:nǐ", "搬:bān", "箱子:xiāngzi"),
+        wordChips = listOf("我:Wǒ", "箱子:xiāngzi", "帮:bāng", "搬:bān", "你:nǐ"),
         correctAnswer = "我,帮,你,搬,箱子",
         illustrationRes = 0,
         audioToSpeak = "我帮你搬箱子。"
@@ -140,7 +140,7 @@ val bab35Stage5Part1Exercises = listOf(
         targetTranslation = "Kunci ditaruh di atas meja.",
         targetHanzi = "钥匙 放 在 桌子 上",
         targetPinyin = "Yàoshi fàng zài zhuōzi shàng",
-        wordChips = listOf("钥匙:Yàoshi", "放:fàng", "在:zài", "桌子:zhuōzi", "上:shàng"),
+        wordChips = listOf("上:shàng", "放:fàng", "桌子:zhuōzi", "在:zài", "钥匙:Yàoshi"),
         correctAnswer = "钥匙,放,在,桌子,上",
         audioToSpeak = "钥匙放在桌子上。"
     )
@@ -255,7 +255,7 @@ val bab35Stage5Part2Exercises = listOf(
         targetPinyin = "Xiàgèzhōumò wǒmenyào bānjiādàolí gōngsī gèngjìnde xiǎoqū",
         targetTranslation = "Akhir pekan depan kami pindah rumah ke kompleks yang lebih dekat kantor.",
         sentenceWithBlank = "Akhir pekan depan kami pindah rumah ke kompleks yang lebih dekat kantor. (arti 搬家 = ________)",
-        options = listOf("pindah rumah", "rumah", "ruangan", "kamar mandi"),
+        options = listOf("ruangan", "kamar mandi", "rumah", "pindah rumah"),
         correctAnswer = "pindah rumah",
         audioToSpeak = "下个周末我们要搬家到离公司更近的小区。"
     ),
@@ -266,7 +266,7 @@ val bab35Stage5Part2Exercises = listOf(
         targetTranslation = "Akhir pekan depan kami pindah rumah ke kompleks yang lebih dekat kantor.",
         targetHanzi = "下个周末 我们要 搬家到离 公司 更近的 小区",
         targetPinyin = "Xiàgèzhōumò wǒmenyào bānjiādàolí gōngsī gèngjìnde xiǎoqū",
-        wordChips = listOf("下个周末:Xiàgèzhōumò", "我们要:wǒmenyào", "搬家到离:bānjiādàolí", "公司:gōngsī", "更近的:gèngjìnde", "小区:xiǎoqū"),
+        wordChips = listOf("搬家到离:bānjiādàolí", "我们要:wǒmenyào", "小区:xiǎoqū", "公司:gōngsī", "更近的:gèngjìnde", "下个周末:Xiàgèzhōumò"),
         correctAnswer = "下个周末,我们要,搬家到离,公司,更近的,小区",
         illustrationRes = 0,
         audioToSpeak = "下个周末我们要搬家到离公司更近的小区。"
@@ -278,7 +278,7 @@ val bab35Stage5Part2Exercises = listOf(
         targetTranslation = "Tolong taruh bunga segar yang baru dibeli di ambang jendela ruang tamu.",
         targetHanzi = "请把 刚买的 鲜花 放在 客厅 窗台上",
         targetPinyin = "Qǐngbǎ gāngmǎide xiānhuā fàngzài kètīng chuāngtáishàng",
-        wordChips = listOf("请把:Qǐngbǎ", "刚买的:gāngmǎide", "鲜花:xiānhuā", "放在:fàngzài", "客厅:kètīng", "窗台上:chuāngtáishàng"),
+        wordChips = listOf("客厅:kètīng", "刚买的:gāngmǎide", "鲜花:xiānhuā", "放在:fàngzài", "窗台上:chuāngtáishàng", "请把:Qǐngbǎ"),
         correctAnswer = "请把,刚买的,鲜花,放在,客厅,窗台上",
         audioToSpeak = "请把刚买的鲜花放在客厅窗台上。"
     )

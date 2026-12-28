@@ -117,7 +117,7 @@ val bab44Stage7Part1Exercises = listOf(
         targetPinyin = "Zhèjiā diànde niú ròumiàn hěnxiāng",
         targetTranslation = "Mi daging sapi di kedai ini sangat harum.",
         sentenceWithBlank = "Mi daging sapi di kedai ini sangat harum. (arti 牛 = ________)",
-        options = listOf("sapi", "bank", "kartu bank", "kartu kredit"),
+        options = listOf("kartu kredit", "bank", "kartu bank", "sapi"),
         correctAnswer = "sapi",
         audioToSpeak = "这家店的牛肉面很香。"
     ),
@@ -128,7 +128,7 @@ val bab44Stage7Part1Exercises = listOf(
         targetTranslation = "Mi daging sapi di kedai ini sangat harum.",
         targetHanzi = "这家 店的 牛 肉面 很香",
         targetPinyin = "Zhèjiā diànde niú ròumiàn hěnxiāng",
-        wordChips = listOf("这家:Zhèjiā", "店的:diànde", "牛:niú", "肉面:ròumiàn", "很香:hěnxiāng"),
+        wordChips = listOf("牛:niú", "很香:hěnxiāng", "店的:diànde", "肉面:ròumiàn", "这家:Zhèjiā"),
         correctAnswer = "这家,店的,牛,肉面,很香",
         illustrationRes = 0,
         audioToSpeak = "这家店的牛肉面很香。"
@@ -140,7 +140,7 @@ val bab44Stage7Part1Exercises = listOf(
         targetTranslation = "Sudah memilih mau beli baju yang mana?",
         targetHanzi = "你选 好要 买哪 件了 吗",
         targetPinyin = "Nǐxuǎn hǎoyào mǎinǎ jiànle ma",
-        wordChips = listOf("你选:Nǐxuǎn", "好要:hǎoyào", "买哪:mǎinǎ", "件了:jiànle", "吗:ma"),
+        wordChips = listOf("件了:jiànle", "好要:hǎoyào", "买哪:mǎinǎ", "你选:Nǐxuǎn", "吗:ma"),
         correctAnswer = "你选,好要,买哪,件了,吗",
         audioToSpeak = "你选好要买哪件了吗。"
     )
@@ -255,7 +255,7 @@ val bab44Stage7Part2Exercises = listOf(
         targetPinyin = "Càidānshàng càipǐntàifēngfù lewǒzhēn bùzhīdào gāixuǎn nǎdàohǎo",
         targetTranslation = "Pilihan menu sangat beragam, saya sampai bingung harus memilih hidangan mana.",
         sentenceWithBlank = "Pilihan menu sangat beragam, saya sampai bingung harus memilih hidangan mana. (arti 牛 = ________)",
-        options = listOf("sapi", "bank", "kartu bank", "kartu kredit"),
+        options = listOf("sapi", "kartu bank", "bank", "kartu kredit"),
         correctAnswer = "sapi",
         audioToSpeak = "菜单上菜品太丰富了我真不知道该选哪道好。"
     ),
@@ -266,7 +266,7 @@ val bab44Stage7Part2Exercises = listOf(
         targetTranslation = "Pilihan menu sangat beragam, saya sampai bingung harus memilih hidangan mana.",
         targetHanzi = "菜单上 菜品太丰富 了我真 不知道 该选 哪道好",
         targetPinyin = "Càidānshàng càipǐntàifēngfù lewǒzhēn bùzhīdào gāixuǎn nǎdàohǎo",
-        wordChips = listOf("菜单上:Càidānshàng", "菜品太丰富:càipǐntàifēngfù", "了我真:lewǒzhēn", "不知道:bùzhīdào", "该选:gāixuǎn", "哪道好:nǎdàohǎo"),
+        wordChips = listOf("菜品太丰富:càipǐntàifēngfù", "不知道:bùzhīdào", "该选:gāixuǎn", "了我真:lewǒzhēn", "哪道好:nǎdàohǎo", "菜单上:Càidānshàng"),
         correctAnswer = "菜单上,菜品太丰富,了我真,不知道,该选,哪道好",
         illustrationRes = 0,
         audioToSpeak = "菜单上菜品太丰富了我真不知道该选哪道好。"
@@ -278,7 +278,7 @@ val bab44Stage7Part2Exercises = listOf(
         targetTranslation = "Sapi perah di peternakan setiap hari makan rumput hijau santai di bawah matahari.",
         targetHanzi = "牧场里的 奶牛 每天在 阳光下 悠闲地 吃着青草",
         targetPinyin = "Mùchǎnglǐde nǎiniú měitiānzài yángguāngxià yōuxiánde chīzheqīngcǎo",
-        wordChips = listOf("牧场里的:Mùchǎnglǐde", "奶牛:nǎiniú", "每天在:měitiānzài", "阳光下:yángguāngxià", "悠闲地:yōuxiánde", "吃着青草:chīzheqīngcǎo"),
+        wordChips = listOf("吃着青草:chīzheqīngcǎo", "奶牛:nǎiniú", "阳光下:yángguāngxià", "每天在:měitiānzài", "悠闲地:yōuxiánde", "牧场里的:Mùchǎnglǐde"),
         correctAnswer = "牧场里的,奶牛,每天在,阳光下,悠闲地,吃着青草",
         audioToSpeak = "牧场里的奶牛每天在阳光下悠闲地吃着青草。"
     )

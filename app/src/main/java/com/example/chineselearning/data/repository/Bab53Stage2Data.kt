@@ -117,7 +117,7 @@ val bab53Stage2Part1Exercises = listOf(
         targetPinyin = "Zhǐyào jiānchí nǔlì jiùhuì chénggōng",
         targetTranslation = "Asalkan tekun berusaha pasti akan berhasil.",
         sentenceWithBlank = "Asalkan tekun berusaha pasti akan berhasil. (arti 只有 = ________)",
-        options = listOf("hanya jika", "makin bertambah", "bahkan", "tidak hanya"),
+        options = listOf("tidak hanya", "makin bertambah", "bahkan", "hanya jika"),
         correctAnswer = "hanya jika",
         audioToSpeak = "只要坚持努力就会成功。"
     ),
@@ -128,7 +128,7 @@ val bab53Stage2Part1Exercises = listOf(
         targetTranslation = "Asalkan tekun berusaha pasti akan berhasil.",
         targetHanzi = "只要 坚持 努力 就会 成功",
         targetPinyin = "Zhǐyào jiānchí nǔlì jiùhuì chénggōng",
-        wordChips = listOf("只要:Zhǐyào", "坚持:jiānchí", "努力:nǔlì", "就会:jiùhuì", "成功:chénggōng"),
+        wordChips = listOf("坚持:jiānchí", "就会:jiùhuì", "成功:chénggōng", "努力:nǔlì", "只要:Zhǐyào"),
         correctAnswer = "只要,坚持,努力,就会,成功",
         illustrationRes = 0,
         audioToSpeak = "只要坚持努力就会成功。"
@@ -140,7 +140,7 @@ val bab53Stage2Part1Exercises = listOf(
         targetTranslation = "Di luar hujan deras, kami hanya bisa pergi lain hari.",
         targetHanzi = "外面 下大雨 我们 只能 改天去",
         targetPinyin = "Wàimiàn xiàdàyǔ wǒmen zhǐnéng gǎitiānqù",
-        wordChips = listOf("外面:Wàimiàn", "下大雨:xiàdàyǔ", "我们:wǒmen", "只能:zhǐnéng", "改天去:gǎitiānqù"),
+        wordChips = listOf("下大雨:xiàdàyǔ", "改天去:gǎitiānqù", "只能:zhǐnéng", "外面:Wàimiàn", "我们:wǒmen"),
         correctAnswer = "外面,下大雨,我们,只能,改天去",
         audioToSpeak = "外面下大雨我们只能改天去。"
     )
@@ -255,7 +255,7 @@ val bab53Stage2Part2Exercises = listOf(
         targetPinyin = "Zhǐyǒuzìjǐ zhēnzhèngdòngshǒu shíjiàncáinéng chèdǐzhǎngwò zhèxiàng jìnéng",
         targetTranslation = "Hanya jika benar-benar praktik langsung baru bisa menguasai keterampilan ini sepenuhnya.",
         sentenceWithBlank = "Hanya jika benar-benar praktik langsung baru bisa menguasai keterampilan ini sepenuhnya. (arti 只要 = ________)",
-        options = listOf("asalkan", "makin bertambah", "bahkan", "tidak hanya"),
+        options = listOf("bahkan", "makin bertambah", "asalkan", "tidak hanya"),
         correctAnswer = "asalkan",
         audioToSpeak = "只有自己真正动手实践才能彻底掌握这项技能。"
     ),
@@ -266,7 +266,7 @@ val bab53Stage2Part2Exercises = listOf(
         targetTranslation = "Hanya jika benar-benar praktik langsung baru bisa menguasai keterampilan ini sepenuhnya.",
         targetHanzi = "只有自己 真正动手 实践才能 彻底掌握 这项 技能",
         targetPinyin = "Zhǐyǒuzìjǐ zhēnzhèngdòngshǒu shíjiàncáinéng chèdǐzhǎngwò zhèxiàng jìnéng",
-        wordChips = listOf("只有自己:Zhǐyǒuzìjǐ", "真正动手:zhēnzhèngdòngshǒu", "实践才能:shíjiàncáinéng", "彻底掌握:chèdǐzhǎngwò", "这项:zhèxiàng", "技能:jìnéng"),
+        wordChips = listOf("技能:jìnéng", "只有自己:Zhǐyǒuzìjǐ", "彻底掌握:chèdǐzhǎngwò", "实践才能:shíjiàncáinéng", "真正动手:zhēnzhèngdòngshǒu", "这项:zhèxiàng"),
         correctAnswer = "只有自己,真正动手,实践才能,彻底掌握,这项,技能",
         illustrationRes = 0,
         audioToSpeak = "只有自己真正动手实践才能彻底掌握这项技能。"
@@ -278,7 +278,7 @@ val bab53Stage2Part2Exercises = listOf(
         targetTranslation = "Asalkan cuaca cerah, akhir pekan kita bawa tenda berkemah ke pinggiran kota.",
         targetHanzi = "只要天气 放晴我们 周末就带 帐篷去 郊外 露营",
         targetPinyin = "Zhǐyàotiānqì fàngqíngwǒmen zhōumòjiùdài zhàngpengqù jiāowài lùyíng",
-        wordChips = listOf("只要天气:Zhǐyàotiānqì", "放晴我们:fàngqíngwǒmen", "周末就带:zhōumòjiùdài", "帐篷去:zhàngpengqù", "郊外:jiāowài", "露营:lùyíng"),
+        wordChips = listOf("露营:lùyíng", "只要天气:Zhǐyàotiānqì", "放晴我们:fàngqíngwǒmen", "帐篷去:zhàngpengqù", "周末就带:zhōumòjiùdài", "郊外:jiāowài"),
         correctAnswer = "只要天气,放晴我们,周末就带,帐篷去,郊外,露营",
         audioToSpeak = "只要天气放晴我们周末就带帐篷去郊外露营。"
     )

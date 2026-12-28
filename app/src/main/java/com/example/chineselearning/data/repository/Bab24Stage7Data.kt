@@ -117,7 +117,7 @@ val bab24Stage7Part1Exercises = listOf(
         targetPinyin = "Tā zhècì kǎode hěn hǎo",
         targetTranslation = "Kali ini nilai ujiannya sangat bagus.",
         sentenceWithBlank = "Kali ini nilai ujiannya sangat bagus. (arti 考 = ________)",
-        options = listOf("mengikuti ujian", "SMA", "kelas", "ruang kelas"),
+        options = listOf("kelas", "mengikuti ujian", "ruang kelas", "SMA"),
         correctAnswer = "mengikuti ujian",
         audioToSpeak = "她这次考得很好。"
     ),
@@ -128,7 +128,7 @@ val bab24Stage7Part1Exercises = listOf(
         targetTranslation = "Kali ini nilai ujiannya sangat bagus.",
         targetHanzi = "她 这次 考得 很 好",
         targetPinyin = "Tā zhècì kǎode hěn hǎo",
-        wordChips = listOf("她:Tā", "这次:zhècì", "考得:kǎode", "很:hěn", "好:hǎo"),
+        wordChips = listOf("好:hǎo", "考得:kǎode", "这次:zhècì", "她:Tā", "很:hěn"),
         correctAnswer = "她,这次,考得,很,好",
         illustrationRes = 0,
         audioToSpeak = "她这次考得很好。"
@@ -140,7 +140,7 @@ val bab24Stage7Part1Exercises = listOf(
         targetTranslation = "Minggu depan ada ujian bahasa Mandarin.",
         targetHanzi = "下周 有 汉语 考试",
         targetPinyin = "Xiàzhōu yǒu Hànyǔ kǎoshì",
-        wordChips = listOf("下周:Xiàzhōu", "有:yǒu", "汉语:Hànyǔ", "考试:kǎoshì"),
+        wordChips = listOf("有:yǒu", "下周:Xiàzhōu", "汉语:Hànyǔ", "考试:kǎoshì"),
         correctAnswer = "下周,有,汉语,考试",
         audioToSpeak = "下周有汉语考试。"
     )
@@ -255,7 +255,7 @@ val bab24Stage7Part2Exercises = listOf(
         targetPinyin = "Rènzhēnfùxí zhīhòuwǒduì zhècì kǎoshì hěnyǒu xìnxīn",
         targetTranslation = "Setelah giat mengulang saya sangat percaya diri menghadapi ujian ini.",
         sentenceWithBlank = "Setelah giat mengulang saya sangat percaya diri menghadapi ujian ini. (arti 考 = ________)",
-        options = listOf("mengikuti ujian", "SMA", "kelas", "ruang kelas"),
+        options = listOf("kelas", "SMA", "ruang kelas", "mengikuti ujian"),
         correctAnswer = "mengikuti ujian",
         audioToSpeak = "认真复习之后我对这次考试很有信心。"
     ),
@@ -266,7 +266,7 @@ val bab24Stage7Part2Exercises = listOf(
         targetTranslation = "Setelah giat mengulang saya sangat percaya diri menghadapi ujian ini.",
         targetHanzi = "认真复习 之后我对 这次 考试 很有 信心",
         targetPinyin = "Rènzhēnfùxí zhīhòuwǒduì zhècì kǎoshì hěnyǒu xìnxīn",
-        wordChips = listOf("认真复习:Rènzhēnfùxí", "之后我对:zhīhòuwǒduì", "这次:zhècì", "考试:kǎoshì", "很有:hěnyǒu", "信心:xìnxīn"),
+        wordChips = listOf("信心:xìnxīn", "很有:hěnyǒu", "之后我对:zhīhòuwǒduì", "考试:kǎoshì", "认真复习:Rènzhēnfùxí", "这次:zhècì"),
         correctAnswer = "认真复习,之后我对,这次,考试,很有,信心",
         illustrationRes = 0,
         audioToSpeak = "认真复习之后我对这次考试很有信心。"
@@ -278,7 +278,7 @@ val bab24Stage7Part2Exercises = listOf(
         targetTranslation = "Kamu berencana ikut ujian HSK 2 kapan?",
         targetHanzi = "你打算 什么 时候 考 HSK 二级",
         targetPinyin = "Nǐdǎsuàn shénme shíhou kǎo HSK èrjí",
-        wordChips = listOf("你打算:Nǐdǎsuàn", "什么:shénme", "时候:shíhou", "考:kǎo", "HSK:HSK", "二级:èrjí"),
+        wordChips = listOf("你打算:Nǐdǎsuàn", "时候:shíhou", "二级:èrjí", "HSK:HSK", "什么:shénme", "考:kǎo"),
         correctAnswer = "你打算,什么,时候,考,HSK,二级",
         audioToSpeak = "你打算什么时候考HSK二级。"
     )

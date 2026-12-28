@@ -117,7 +117,7 @@ val bab44Stage5Part1Exercises = listOf(
         targetPinyin = "Zhōumònǐ dǎsuàn qù nǎr wán",
         targetTranslation = "Akhir pekan kamu berencana jalan-jalan ke mana?",
         sentenceWithBlank = "Akhir pekan kamu berencana jalan-jalan ke mana? (arti 打算 = ________)",
-        options = listOf("berencana", "bank", "kartu bank", "kartu kredit"),
+        options = listOf("bank", "berencana", "kartu kredit", "kartu bank"),
         correctAnswer = "berencana",
         audioToSpeak = "周末你打算去哪儿玩。"
     ),
@@ -128,7 +128,7 @@ val bab44Stage5Part1Exercises = listOf(
         targetTranslation = "Akhir pekan kamu berencana jalan-jalan ke mana?",
         targetHanzi = "周末你 打算 去 哪儿 玩",
         targetPinyin = "Zhōumònǐ dǎsuàn qù nǎr wán",
-        wordChips = listOf("周末你:Zhōumònǐ", "打算:dǎsuàn", "去:qù", "哪儿:nǎr", "玩:wán"),
+        wordChips = listOf("去:qù", "玩:wán", "哪儿:nǎr", "打算:dǎsuàn", "周末你:Zhōumònǐ"),
         correctAnswer = "周末你,打算,去,哪儿,玩",
         illustrationRes = 0,
         audioToSpeak = "周末你打算去哪儿玩。"
@@ -140,7 +140,7 @@ val bab44Stage5Part1Exercises = listOf(
         targetTranslation = "Musim panas makan semangka dingin sungguh melepas dahaga.",
         targetHanzi = "夏天 吃冰 西瓜 真 解渴",
         targetPinyin = "Xiàtiān chībīng xīguā zhēn jiěkě",
-        wordChips = listOf("夏天:Xiàtiān", "吃冰:chībīng", "西瓜:xīguā", "真:zhēn", "解渴:jiěkě"),
+        wordChips = listOf("吃冰:chībīng", "夏天:Xiàtiān", "西瓜:xīguā", "解渴:jiěkě", "真:zhēn"),
         correctAnswer = "夏天,吃冰,西瓜,真,解渴",
         audioToSpeak = "夏天吃冰西瓜真解渴。"
     )
@@ -255,7 +255,7 @@ val bab44Stage5Part2Exercises = listOf(
         targetPinyin = "Wǒdǎsuàn xiàbānhòu shùnlùqù shìchǎngmǎidài xīnmǐhébàngè xīguā",
         targetTranslation = "Saya berencana sepulang kerja mampir pasar beli sekarung beras baru dan setengah semangka.",
         sentenceWithBlank = "Saya berencana sepulang kerja mampir pasar beli sekarung beras baru dan setengah semangka. (arti 米 = ________)",
-        options = listOf("beras", "bank", "kartu bank", "kartu kredit"),
+        options = listOf("kartu kredit", "kartu bank", "bank", "beras"),
         correctAnswer = "beras",
         audioToSpeak = "我打算下班后顺路去市场买袋新米和半个西瓜。"
     ),
@@ -266,7 +266,7 @@ val bab44Stage5Part2Exercises = listOf(
         targetTranslation = "Saya berencana sepulang kerja mampir pasar beli sekarung beras baru dan setengah semangka.",
         targetHanzi = "我打算 下班后 顺路去 市场买袋 新米和半个 西瓜",
         targetPinyin = "Wǒdǎsuàn xiàbānhòu shùnlùqù shìchǎngmǎidài xīnmǐhébàngè xīguā",
-        wordChips = listOf("我打算:Wǒdǎsuàn", "下班后:xiàbānhòu", "顺路去:shùnlùqù", "市场买袋:shìchǎngmǎidài", "新米和半个:xīnmǐhébàngè", "西瓜:xīguā"),
+        wordChips = listOf("西瓜:xīguā", "我打算:Wǒdǎsuàn", "顺路去:shùnlùqù", "市场买袋:shìchǎngmǎidài", "新米和半个:xīnmǐhébàngè", "下班后:xiàbānhòu"),
         correctAnswer = "我打算,下班后,顺路去,市场买袋,新米和半个,西瓜",
         illustrationRes = 0,
         audioToSpeak = "我打算下班后顺路去市场买袋新米和半个西瓜。"
@@ -278,7 +278,7 @@ val bab44Stage5Part2Exercises = listOf(
         targetTranslation = "Beras timur laut yang baru panen ini nasinya sangat pulen dan wangi.",
         targetHanzi = "这批刚 上市的 东北 大米煮 出来的饭 格外香甜",
         targetPinyin = "Zhèpīgāng shàngshìde dōngběi dàmǐzhǔ chūláidefàn géwàixiāngtián",
-        wordChips = listOf("这批刚:Zhèpīgāng", "上市的:shàngshìde", "东北:dōngběi", "大米煮:dàmǐzhǔ", "出来的饭:chūláidefàn", "格外香甜:géwàixiāngtián"),
+        wordChips = listOf("这批刚:Zhèpīgāng", "上市的:shàngshìde", "格外香甜:géwàixiāngtián", "东北:dōngběi", "大米煮:dàmǐzhǔ", "出来的饭:chūláidefàn"),
         correctAnswer = "这批刚,上市的,东北,大米煮,出来的饭,格外香甜",
         audioToSpeak = "这批刚上市的东北大米煮出来的饭格外香甜。"
     )

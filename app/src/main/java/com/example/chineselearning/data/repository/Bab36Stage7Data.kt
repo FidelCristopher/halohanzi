@@ -117,7 +117,7 @@ val bab36Stage7Part1Exercises = listOf(
         targetPinyin = "Chūmén bǎoguǎnhǎo dōngxi biédiū le",
         targetTranslation = "Saat keluar jaga barang baik-baik jangan sampai hilang.",
         sentenceWithBlank = "Saat keluar jaga barang baik-baik jangan sampai hilang. (arti 丢 = ________)",
-        options = listOf("hilang", "di sekitar", "kompleks perumahan", "tangga"),
+        options = listOf("hilang", "tangga", "kompleks perumahan", "di sekitar"),
         correctAnswer = "hilang",
         audioToSpeak = "出门保管好东西别丢了。"
     ),
@@ -128,7 +128,7 @@ val bab36Stage7Part1Exercises = listOf(
         targetTranslation = "Saat keluar jaga barang baik-baik jangan sampai hilang.",
         targetHanzi = "出门 保管好 东西 别丢 了",
         targetPinyin = "Chūmén bǎoguǎnhǎo dōngxi biédiū le",
-        wordChips = listOf("出门:Chūmén", "保管好:bǎoguǎnhǎo", "东西:dōngxi", "别丢:biédiū", "了:le"),
+        wordChips = listOf("了:le", "保管好:bǎoguǎnhǎo", "出门:Chūmén", "东西:dōngxi", "别丢:biédiū"),
         correctAnswer = "出门,保管好,东西,别丢,了",
         illustrationRes = 0,
         audioToSpeak = "出门保管好东西别丢了。"
@@ -140,7 +140,7 @@ val bab36Stage7Part1Exercises = listOf(
         targetTranslation = "Di lantai ada air, berjalanlah hati-hati licin.",
         targetHanzi = "地上 有水 走路 小心 滑",
         targetPinyin = "Dìshàng yǒushuǐ zǒulù xiǎoxīn huá",
-        wordChips = listOf("地上:Dìshàng", "有水:yǒushuǐ", "走路:zǒulù", "小心:xiǎoxīn", "滑:huá"),
+        wordChips = listOf("有水:yǒushuǐ", "滑:huá", "走路:zǒulù", "地上:Dìshàng", "小心:xiǎoxīn"),
         correctAnswer = "地上,有水,走路,小心,滑",
         audioToSpeak = "地上有水走路小心滑。"
     )
@@ -255,7 +255,7 @@ val bab36Stage7Part2Exercises = listOf(
         targetPinyin = "Qǐng xiǎoxīn náhǎo bōlibēi biéshuāi suìle",
         targetTranslation = "Tolong pegang gelas kaca dengan hati-hati jangan sampai pecah.",
         sentenceWithBlank = "Tolong pegang gelas kaca dengan hati-hati jangan sampai pecah. (arti 丢 = ________)",
-        options = listOf("hilang", "di sekitar", "kompleks perumahan", "tangga"),
+        options = listOf("hilang", "tangga", "kompleks perumahan", "di sekitar"),
         correctAnswer = "hilang",
         audioToSpeak = "请小心拿好玻璃杯别摔碎了。"
     ),
@@ -266,7 +266,7 @@ val bab36Stage7Part2Exercises = listOf(
         targetTranslation = "Tolong pegang gelas kaca dengan hati-hati jangan sampai pecah.",
         targetHanzi = "请 小心 拿好 玻璃杯 别摔 碎了",
         targetPinyin = "Qǐng xiǎoxīn náhǎo bōlibēi biéshuāi suìle",
-        wordChips = listOf("请:Qǐng", "小心:xiǎoxīn", "拿好:náhǎo", "玻璃杯:bōlibēi", "别摔:biéshuāi", "碎了:suìle"),
+        wordChips = listOf("拿好:náhǎo", "别摔:biéshuāi", "请:Qǐng", "小心:xiǎoxīn", "碎了:suìle", "玻璃杯:bōlibēi"),
         correctAnswer = "请,小心,拿好,玻璃杯,别摔,碎了",
         illustrationRes = 0,
         audioToSpeak = "请小心拿好玻璃杯别摔碎了。"
@@ -278,7 +278,7 @@ val bab36Stage7Part2Exercises = listOf(
         targetTranslation = "Sampah harap buang ke tempat sampah terpilah demi menjaga lingkungan.",
         targetHanzi = "垃圾 请丢进 分类 垃圾桶 共同维护 环境",
         targetPinyin = "Lājī qǐngdiūjìn fēnlèi lājītǒng gòngtóngwéihù huánjìng",
-        wordChips = listOf("垃圾:Lājī", "请丢进:qǐngdiūjìn", "分类:fēnlèi", "垃圾桶:lājītǒng", "共同维护:gòngtóngwéihù", "环境:huánjìng"),
+        wordChips = listOf("共同维护:gòngtóngwéihù", "垃圾桶:lājītǒng", "分类:fēnlèi", "环境:huánjìng", "请丢进:qǐngdiūjìn", "垃圾:Lājī"),
         correctAnswer = "垃圾,请丢进,分类,垃圾桶,共同维护,环境",
         audioToSpeak = "垃圾请丢进分类垃圾桶共同维护环境。"
     )

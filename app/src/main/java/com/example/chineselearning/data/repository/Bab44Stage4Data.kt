@@ -117,7 +117,7 @@ val bab44Stage4Part1Exercises = listOf(
         targetPinyin = "Zǎoshì de shūcài tèbié xīnxiān",
         targetTranslation = "Sayuran di pasar pagi sangat segar.",
         sentenceWithBlank = "Sayuran di pasar pagi sangat segar. (arti 新鲜 = ________)",
-        options = listOf("segar", "bank", "kartu bank", "kartu kredit"),
+        options = listOf("kartu kredit", "kartu bank", "bank", "segar"),
         correctAnswer = "segar",
         audioToSpeak = "早市的蔬菜特别新鲜。"
     ),
@@ -128,7 +128,7 @@ val bab44Stage4Part1Exercises = listOf(
         targetTranslation = "Sayuran di pasar pagi sangat segar.",
         targetHanzi = "早市 的 蔬菜 特别 新鲜",
         targetPinyin = "Zǎoshì de shūcài tèbié xīnxiān",
-        wordChips = listOf("早市:Zǎoshì", "的:de", "蔬菜:shūcài", "特别:tèbié", "新鲜:xīnxiān"),
+        wordChips = listOf("新鲜:xīnxiān", "特别:tèbié", "的:de", "早市:Zǎoshì", "蔬菜:shūcài"),
         correctAnswer = "早市,的,蔬菜,特别,新鲜",
         illustrationRes = 0,
         audioToSpeak = "早市的蔬菜特别新鲜。"
@@ -140,7 +140,7 @@ val bab44Stage4Part1Exercises = listOf(
         targetTranslation = "Malam ini terlalu lelah, pesan makanan antar yuk.",
         targetHanzi = "今晚 太累 点份 外卖 吧",
         targetPinyin = "Jīnwǎn tàilèi diǎnfèn wàimài ba",
-        wordChips = listOf("今晚:Jīnwǎn", "太累:tàilèi", "点份:diǎnfèn", "外卖:wàimài", "吧:ba"),
+        wordChips = listOf("太累:tàilèi", "吧:ba", "点份:diǎnfèn", "外卖:wàimài", "今晚:Jīnwǎn"),
         correctAnswer = "今晚,太累,点份,外卖,吧",
         audioToSpeak = "今晚太累点份外卖吧。"
     )
@@ -255,7 +255,7 @@ val bab44Stage4Part2Exercises = listOf(
         targetPinyin = "Wǒbǎjiālǐ búzàikànde jiùshū juāngěile shèqū túshūguǎn",
         targetTranslation = "Saya menyumbangkan buku lama yang tidak dibaca lagi ke perpustakaan warga.",
         sentenceWithBlank = "Saya menyumbangkan buku lama yang tidak dibaca lagi ke perpustakaan warga. (arti 旧 = ________)",
-        options = listOf("lama", "bank", "kartu bank", "kartu kredit"),
+        options = listOf("lama", "kartu kredit", "bank", "kartu bank"),
         correctAnswer = "lama",
         audioToSpeak = "我把家里不再看的旧书捐给了社区图书馆。"
     ),
@@ -266,7 +266,7 @@ val bab44Stage4Part2Exercises = listOf(
         targetTranslation = "Saya menyumbangkan buku lama yang tidak dibaca lagi ke perpustakaan warga.",
         targetHanzi = "我把家里 不再看的 旧书 捐给了 社区 图书馆",
         targetPinyin = "Wǒbǎjiālǐ búzàikànde jiùshū juāngěile shèqū túshūguǎn",
-        wordChips = listOf("我把家里:Wǒbǎjiālǐ", "不再看的:búzàikànde", "旧书:jiùshū", "捐给了:juāngěile", "社区:shèqū", "图书馆:túshūguǎn"),
+        wordChips = listOf("我把家里:Wǒbǎjiālǐ", "捐给了:juāngěile", "图书馆:túshūguǎn", "旧书:jiùshū", "社区:shèqū", "不再看的:búzàikànde"),
         correctAnswer = "我把家里,不再看的,旧书,捐给了,社区,图书馆",
         illustrationRes = 0,
         audioToSpeak = "我把家里不再看的旧书捐给了社区图书馆。"
@@ -278,7 +278,7 @@ val bab44Stage4Part2Exercises = listOf(
         targetTranslation = "Meskipun pesan delivery praktis, beli bahan segar masak sendiri lebih sehat.",
         targetHanzi = "虽然点 外卖很 省事但 自己买 新鲜食材 做饭更健康",
         targetPinyin = "Suīrándiǎn wàimàihěn shěngshìdàn zìjǐmǎi xīnxiānshícái zuòfàngèngjiànkāng",
-        wordChips = listOf("虽然点:Suīrándiǎn", "外卖很:wàimàihěn", "省事但:shěngshìdàn", "自己买:zìjǐmǎi", "新鲜食材:xīnxiānshícái", "做饭更健康:zuòfàngèngjiànkāng"),
+        wordChips = listOf("虽然点:Suīrándiǎn", "外卖很:wàimàihěn", "做饭更健康:zuòfàngèngjiànkāng", "自己买:zìjǐmǎi", "省事但:shěngshìdàn", "新鲜食材:xīnxiānshícái"),
         correctAnswer = "虽然点,外卖很,省事但,自己买,新鲜食材,做饭更健康",
         audioToSpeak = "虽然点外卖很省事但自己买新鲜食材做饭更健康。"
     )

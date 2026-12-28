@@ -117,7 +117,7 @@ val bab3Stage5Part1Exercises = listOf(
         targetPinyin = "Zhè jiàn yì bǎi kuài",
         targetTranslation = "Baju ini seratus yuan.",
         sentenceWithBlank = "Baju ini seratus yuan. (arti 百 = ________)",
-        options = listOf("ratus", "satu", "dua", "tiga"),
+        options = listOf("dua", "ratus", "tiga", "satu"),
         correctAnswer = "ratus",
         audioToSpeak = "这件一百块。"
     ),
@@ -128,7 +128,7 @@ val bab3Stage5Part1Exercises = listOf(
         targetTranslation = "Baju ini seratus yuan.",
         targetHanzi = "这 件 一 百 块",
         targetPinyin = "Zhè jiàn yì bǎi kuài",
-        wordChips = listOf("这:Zhè", "件:jiàn", "一:yì", "百:bǎi", "块:kuài"),
+        wordChips = listOf("一:yì", "块:kuài", "这:Zhè", "百:bǎi", "件:jiàn"),
         correctAnswer = "这,件,一,百,块",
         illustrationRes = 0,
         audioToSpeak = "这件一百块。"
@@ -140,7 +140,7 @@ val bab3Stage5Part1Exercises = listOf(
         targetTranslation = "Komputer ini tiga ribu.",
         targetHanzi = "这 台 电脑 三 千",
         targetPinyin = "Zhè tái diànnǎo sān qiān",
-        wordChips = listOf("这:Zhè", "台:tái", "电脑:diànnǎo", "三:sān", "千:qiān"),
+        wordChips = listOf("台:tái", "这:Zhè", "三:sān", "千:qiān", "电脑:diànnǎo"),
         correctAnswer = "这,台,电脑,三,千",
         audioToSpeak = "这台电脑三千。"
     )
@@ -255,7 +255,7 @@ val bab3Stage5Part2Exercises = listOf(
         targetPinyin = "Zhèshuāng yùndòngxié zhǐmài liǎng bǎi kuài",
         targetTranslation = "Sepatu olahraga ini hanya dijual dua ratus yuan.",
         sentenceWithBlank = "Sepatu olahraga ini hanya dijual dua ratus yuan. (arti 百 = ________)",
-        options = listOf("ratus", "satu", "dua", "tiga"),
+        options = listOf("tiga", "satu", "dua", "ratus"),
         correctAnswer = "ratus",
         audioToSpeak = "这双运动鞋只卖两百块。"
     ),
@@ -266,7 +266,7 @@ val bab3Stage5Part2Exercises = listOf(
         targetTranslation = "Sepatu olahraga ini hanya dijual dua ratus yuan.",
         targetHanzi = "这双 运动鞋 只卖 两 百 块",
         targetPinyin = "Zhèshuāng yùndòngxié zhǐmài liǎng bǎi kuài",
-        wordChips = listOf("这双:Zhèshuāng", "运动鞋:yùndòngxié", "只卖:zhǐmài", "两:liǎng", "百:bǎi", "块:kuài"),
+        wordChips = listOf("百:bǎi", "两:liǎng", "块:kuài", "只卖:zhǐmài", "运动鞋:yùndòngxié", "这双:Zhèshuāng"),
         correctAnswer = "这双,运动鞋,只卖,两,百,块",
         illustrationRes = 0,
         audioToSpeak = "这双运动鞋只卖两百块。"
@@ -278,7 +278,7 @@ val bab3Stage5Part2Exercises = listOf(
         targetTranslation = "Sekolah kami memiliki dua ribu siswa.",
         targetHanzi = "我们 学校 有两 千 名 学生",
         targetPinyin = "Wǒmen xuéxiào yǒuliǎng qiān míng xuéshēng",
-        wordChips = listOf("我们:Wǒmen", "学校:xuéxiào", "有两:yǒuliǎng", "千:qiān", "名:míng", "学生:xuéshēng"),
+        wordChips = listOf("千:qiān", "学生:xuéshēng", "我们:Wǒmen", "学校:xuéxiào", "有两:yǒuliǎng", "名:míng"),
         correctAnswer = "我们,学校,有两,千,名,学生",
         audioToSpeak = "我们学校有两千名学生。"
     )

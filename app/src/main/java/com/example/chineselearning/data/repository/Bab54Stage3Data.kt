@@ -117,7 +117,7 @@ val bab54Stage3Part1Exercises = listOf(
         targetPinyin = "Wǒ jīhū měitiān dōuhē lǜchá",
         targetTranslation = "Saya hampir setiap hari minum teh hijau.",
         sentenceWithBlank = "Saya hampir setiap hari minum teh hijau. (arti 几乎 = ________)",
-        options = listOf("hampir", "harus", "seharusnya", "sepatutnya"),
+        options = listOf("harus", "sepatutnya", "seharusnya", "hampir"),
         correctAnswer = "hampir",
         audioToSpeak = "我几乎每天都喝绿茶。"
     ),
@@ -128,7 +128,7 @@ val bab54Stage3Part1Exercises = listOf(
         targetTranslation = "Saya hampir setiap hari minum teh hijau.",
         targetHanzi = "我 几乎 每天 都喝 绿茶",
         targetPinyin = "Wǒ jīhū měitiān dōuhē lǜchá",
-        wordChips = listOf("我:Wǒ", "几乎:jīhū", "每天:měitiān", "都喝:dōuhē", "绿茶:lǜchá"),
+        wordChips = listOf("几乎:jīhū", "我:Wǒ", "都喝:dōuhē", "绿茶:lǜchá", "每天:měitiān"),
         correctAnswer = "我,几乎,每天,都喝,绿茶",
         illustrationRes = 0,
         audioToSpeak = "我几乎每天都喝绿茶。"
@@ -140,7 +140,7 @@ val bab54Stage3Part1Exercises = listOf(
         targetTranslation = "Hari hujan jalan licin, sebaiknya menyetir lebih pelan.",
         targetHanzi = "下雨天 路滑 最好 慢点 开车",
         targetPinyin = "Xiàyǔtiān lùhuá zuìhǎo màndiǎn kāichē",
-        wordChips = listOf("下雨天:Xiàyǔtiān", "路滑:lùhuá", "最好:zuìhǎo", "慢点:màndiǎn", "开车:kāichē"),
+        wordChips = listOf("最好:zuìhǎo", "下雨天:Xiàyǔtiān", "慢点:màndiǎn", "路滑:lùhuá", "开车:kāichē"),
         correctAnswer = "下雨天,路滑,最好,慢点,开车",
         audioToSpeak = "下雨天路滑最好慢点开车。"
     )
@@ -255,7 +255,7 @@ val bab54Stage3Part2Exercises = listOf(
         targetPinyin = "Zhǐyàoyòngxīn zhǔnbèimíngtiānde miànshìnǐ yídìngnénggòu fāhuīchū zuìjiāshuǐpíng",
         targetTranslation = "Asalkan disiapkan sungguh-sungguh, wawancara besok kamu pasti bisa tampil maksimal.",
         sentenceWithBlank = "Asalkan disiapkan sungguh-sungguh, wawancara besok kamu pasti bisa tampil maksimal. (arti 一定 = ________)",
-        options = listOf("pasti", "harus", "seharusnya", "sepatutnya"),
+        options = listOf("harus", "sepatutnya", "pasti", "seharusnya"),
         correctAnswer = "pasti",
         audioToSpeak = "只要用心准备明天的面试你一定能够发挥出最佳水平。"
     ),
@@ -266,7 +266,7 @@ val bab54Stage3Part2Exercises = listOf(
         targetTranslation = "Asalkan disiapkan sungguh-sungguh, wawancara besok kamu pasti bisa tampil maksimal.",
         targetHanzi = "只要用心 准备明天的 面试你 一定能够 发挥出 最佳水平",
         targetPinyin = "Zhǐyàoyòngxīn zhǔnbèimíngtiānde miànshìnǐ yídìngnénggòu fāhuīchū zuìjiāshuǐpíng",
-        wordChips = listOf("只要用心:Zhǐyàoyòngxīn", "准备明天的:zhǔnbèimíngtiānde", "面试你:miànshìnǐ", "一定能够:yídìngnénggòu", "发挥出:fāhuīchū", "最佳水平:zuìjiāshuǐpíng"),
+        wordChips = listOf("发挥出:fāhuīchū", "面试你:miànshìnǐ", "一定能够:yídìngnénggòu", "最佳水平:zuìjiāshuǐpíng", "准备明天的:zhǔnbèimíngtiānde", "只要用心:Zhǐyàoyòngxīn"),
         correctAnswer = "只要用心,准备明天的,面试你,一定能够,发挥出,最佳水平",
         illustrationRes = 0,
         audioToSpeak = "只要用心准备明天的面试你一定能够发挥出最佳水平。"
@@ -278,7 +278,7 @@ val bab54Stage3Part2Exercises = listOf(
         targetTranslation = "Belakangan suhu turun, keluar sebaiknya bawa jaket anti-angin jaga-jaga malam dingin.",
         targetHanzi = "最近 降温了 出门最好 带件防风 外套以防 晚上变冷",
         targetPinyin = "Zuìjìn jiàngwēnle chūménzuìhǎo dàijiànfángfēng wàitàoyǐfáng wǎnshangbiànlěng",
-        wordChips = listOf("最近:Zuìjìn", "降温了:jiàngwēnle", "出门最好:chūménzuìhǎo", "带件防风:dàijiànfángfēng", "外套以防:wàitàoyǐfáng", "晚上变冷:wǎnshangbiànlěng"),
+        wordChips = listOf("出门最好:chūménzuìhǎo", "带件防风:dàijiànfángfēng", "降温了:jiàngwēnle", "晚上变冷:wǎnshangbiànlěng", "最近:Zuìjìn", "外套以防:wàitàoyǐfáng"),
         correctAnswer = "最近,降温了,出门最好,带件防风,外套以防,晚上变冷",
         audioToSpeak = "最近降温了出门最好带件防风外套以防晚上变冷。"
     )

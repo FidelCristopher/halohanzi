@@ -117,7 +117,7 @@ val bab44Stage3Part1Exercises = listOf(
         targetPinyin = "Zhèzhī bǐsān kuài wǔ máo",
         targetTranslation = "Pena ini harganya tiga yuan lima mao.",
         sentenceWithBlank = "Pena ini harganya tiga yuan lima mao. (arti 角 = ________)",
-        options = listOf("jiao (satuan uang formal)", "bank", "kartu bank", "kartu kredit"),
+        options = listOf("kartu bank", "kartu kredit", "bank", "jiao (satuan uang formal)"),
         correctAnswer = "jiao (satuan uang formal)",
         audioToSpeak = "这支笔三块五毛。"
     ),
@@ -128,7 +128,7 @@ val bab44Stage3Part1Exercises = listOf(
         targetTranslation = "Pena ini harganya tiga yuan lima mao.",
         targetHanzi = "这支 笔三 块 五 毛",
         targetPinyin = "Zhèzhī bǐsān kuài wǔ máo",
-        wordChips = listOf("这支:Zhèzhī", "笔三:bǐsān", "块:kuài", "五:wǔ", "毛:máo"),
+        wordChips = listOf("五:wǔ", "块:kuài", "笔三:bǐsān", "毛:máo", "这支:Zhèzhī"),
         correctAnswer = "这支,笔三,块,五,毛",
         illustrationRes = 0,
         audioToSpeak = "这支笔三块五毛。"
@@ -140,7 +140,7 @@ val bab44Stage3Part1Exercises = listOf(
         targetTranslation = "Buah jenis ini sangat manis.",
         targetHanzi = "这 种 水果 特别 甜",
         targetPinyin = "Zhè zhǒng shuǐguǒ tèbié tián",
-        wordChips = listOf("这:Zhè", "种:zhǒng", "水果:shuǐguǒ", "特别:tèbié", "甜:tián"),
+        wordChips = listOf("水果:shuǐguǒ", "种:zhǒng", "特别:tèbié", "甜:tián", "这:Zhè"),
         correctAnswer = "这,种,水果,特别,甜",
         audioToSpeak = "这种水果特别甜。"
     )
@@ -255,7 +255,7 @@ val bab44Stage3Part2Exercises = listOf(
         targetPinyin = "Chāoshì biāojiàpái shàngxiězhe wǔyuánbājiǎo fēicháng qīngchu",
         targetTranslation = "Di label harga supermarket tertulis lima yuan delapan jiao dengan sangat jelas.",
         sentenceWithBlank = "Di label harga supermarket tertulis lima yuan delapan jiao dengan sangat jelas. (arti 毛 = ________)",
-        options = listOf("mao (satuan uang lisan)", "bank", "kartu bank", "kartu kredit"),
+        options = listOf("mao (satuan uang lisan)", "kartu kredit", "kartu bank", "bank"),
         correctAnswer = "mao (satuan uang lisan)",
         audioToSpeak = "超市标价牌上写着五元八角非常清楚。"
     ),
@@ -266,7 +266,7 @@ val bab44Stage3Part2Exercises = listOf(
         targetTranslation = "Di label harga supermarket tertulis lima yuan delapan jiao dengan sangat jelas.",
         targetHanzi = "超市 标价牌 上写着 五元八角 非常 清楚",
         targetPinyin = "Chāoshì biāojiàpái shàngxiězhe wǔyuánbājiǎo fēicháng qīngchu",
-        wordChips = listOf("超市:Chāoshì", "标价牌:biāojiàpái", "上写着:shàngxiězhe", "五元八角:wǔyuánbājiǎo", "非常:fēicháng", "清楚:qīngchu"),
+        wordChips = listOf("超市:Chāoshì", "清楚:qīngchu", "非常:fēicháng", "上写着:shàngxiězhe", "五元八角:wǔyuánbājiǎo", "标价牌:biāojiàpái"),
         correctAnswer = "超市,标价牌,上写着,五元八角,非常,清楚",
         illustrationRes = 0,
         audioToSpeak = "超市标价牌上写着五元八角非常清楚。"
@@ -278,7 +278,7 @@ val bab44Stage3Part2Exercises = listOf(
         targetTranslation = "Toko roti ini punya belasan macam rasa, setiap jenisnya sangat digemari.",
         targetHanzi = "这家 面包店 有十几种 口味每种 都很受 欢迎",
         targetPinyin = "Zhèjiā miànbāodiàn yǒushíjǐzhǒng kǒuwèiměizhǒng dōuhěnshòu huānyíng",
-        wordChips = listOf("这家:Zhèjiā", "面包店:miànbāodiàn", "有十几种:yǒushíjǐzhǒng", "口味每种:kǒuwèiměizhǒng", "都很受:dōuhěnshòu", "欢迎:huānyíng"),
+        wordChips = listOf("欢迎:huānyíng", "都很受:dōuhěnshòu", "面包店:miànbāodiàn", "有十几种:yǒushíjǐzhǒng", "口味每种:kǒuwèiměizhǒng", "这家:Zhèjiā"),
         correctAnswer = "这家,面包店,有十几种,口味每种,都很受,欢迎",
         audioToSpeak = "这家面包店有十几种口味每种都很受欢迎。"
     )

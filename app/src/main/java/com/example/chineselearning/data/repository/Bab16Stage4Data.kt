@@ -117,7 +117,7 @@ val bab16Stage4Part1Exercises = listOf(
         targetPinyin = "Wǒ huì shuō Hànyǔ",
         targetTranslation = "Saya bisa berbicara bahasa Mandarin.",
         sentenceWithBlank = "Saya bisa berbicara bahasa Mandarin. (arti 会 = ________)",
-        options = listOf("bisa (keahlian)", "sakit", "berobat", "rumah sakit"),
+        options = listOf("sakit", "rumah sakit", "berobat", "bisa (keahlian)"),
         correctAnswer = "bisa (keahlian)",
         audioToSpeak = "我会说汉语。"
     ),
@@ -128,7 +128,7 @@ val bab16Stage4Part1Exercises = listOf(
         targetTranslation = "Saya bisa berbicara bahasa Mandarin.",
         targetHanzi = "我 会 说 汉语",
         targetPinyin = "Wǒ huì shuō Hànyǔ",
-        wordChips = listOf("我:Wǒ", "会:huì", "说:shuō", "汉语:Hànyǔ"),
+        wordChips = listOf("汉语:Hànyǔ", "我:Wǒ", "说:shuō", "会:huì"),
         correctAnswer = "我,会,说,汉语",
         illustrationRes = 0,
         audioToSpeak = "我会说汉语。"
@@ -140,7 +140,7 @@ val bab16Stage4Part1Exercises = listOf(
         targetTranslation = "Saya mau secangkir teh hangat.",
         targetHanzi = "我 要 一 杯 热茶",
         targetPinyin = "Wǒ yào yì bēi rèchá",
-        wordChips = listOf("我:Wǒ", "要:yào", "一:yì", "杯:bēi", "热茶:rèchá"),
+        wordChips = listOf("一:yì", "我:Wǒ", "杯:bēi", "要:yào", "热茶:rèchá"),
         correctAnswer = "我,要,一,杯,热茶",
         audioToSpeak = "我要一杯热茶。"
     )
@@ -255,7 +255,7 @@ val bab16Stage4Part2Exercises = listOf(
         targetPinyin = "Jiějie bùjǐnhuì zuòfàn háihuì zuò dàngāo",
         targetTranslation = "Kakak tidak hanya bisa memasak, juga bisa membuat kue.",
         sentenceWithBlank = "Kakak tidak hanya bisa memasak, juga bisa membuat kue. (arti 会 = ________)",
-        options = listOf("bisa (keahlian)", "sakit", "berobat", "rumah sakit"),
+        options = listOf("berobat", "sakit", "bisa (keahlian)", "rumah sakit"),
         correctAnswer = "bisa (keahlian)",
         audioToSpeak = "姐姐不仅会做饭还会做蛋糕。"
     ),
@@ -266,7 +266,7 @@ val bab16Stage4Part2Exercises = listOf(
         targetTranslation = "Kakak tidak hanya bisa memasak, juga bisa membuat kue.",
         targetHanzi = "姐姐 不仅会 做饭 还会 做 蛋糕",
         targetPinyin = "Jiějie bùjǐnhuì zuòfàn háihuì zuò dàngāo",
-        wordChips = listOf("姐姐:Jiějie", "不仅会:bùjǐnhuì", "做饭:zuòfàn", "还会:háihuì", "做:zuò", "蛋糕:dàngāo"),
+        wordChips = listOf("蛋糕:dàngāo", "还会:háihuì", "姐姐:Jiějie", "不仅会:bùjǐnhuì", "做饭:zuòfàn", "做:zuò"),
         correctAnswer = "姐姐,不仅会,做饭,还会,做,蛋糕",
         illustrationRes = 0,
         audioToSpeak = "姐姐不仅会做饭还会做蛋糕。"
@@ -278,7 +278,7 @@ val bab16Stage4Part2Exercises = listOf(
         targetTranslation = "Besok ada ujian, malam ini saya harus giat mengulang.",
         targetHanzi = "明天有 考试 今晚 我要 好好 复习",
         targetPinyin = "Míngtiānyǒu kǎoshì jīnwǎn wǒyào hǎohāo fùxí",
-        wordChips = listOf("明天有:Míngtiānyǒu", "考试:kǎoshì", "今晚:jīnwǎn", "我要:wǒyào", "好好:hǎohāo", "复习:fùxí"),
+        wordChips = listOf("复习:fùxí", "好好:hǎohāo", "明天有:Míngtiānyǒu", "我要:wǒyào", "今晚:jīnwǎn", "考试:kǎoshì"),
         correctAnswer = "明天有,考试,今晚,我要,好好,复习",
         audioToSpeak = "明天有考试今晚我要好好复习。"
     )

@@ -117,7 +117,7 @@ val bab14Stage1Part1Exercises = listOf(
         targetPinyin = "Wǒ xǐhuan hē kāfēi",
         targetTranslation = "Saya suka minum kopi.",
         sentenceWithBlank = "Saya suka minum kopi. (arti 喜欢 = ________)",
-        options = listOf("suka", "cinta", "bermain", "seru"),
+        options = listOf("suka", "bermain", "seru", "cinta"),
         correctAnswer = "suka",
         audioToSpeak = "我喜欢喝咖啡。"
     ),
@@ -128,7 +128,7 @@ val bab14Stage1Part1Exercises = listOf(
         targetTranslation = "Saya suka minum kopi.",
         targetHanzi = "我 喜欢 喝 咖啡",
         targetPinyin = "Wǒ xǐhuan hē kāfēi",
-        wordChips = listOf("我:Wǒ", "喜欢:xǐhuan", "喝:hē", "咖啡:kāfēi"),
+        wordChips = listOf("喜欢:xǐhuan", "喝:hē", "咖啡:kāfēi", "我:Wǒ"),
         correctAnswer = "我,喜欢,喝,咖啡",
         illustrationRes = 0,
         audioToSpeak = "我喜欢喝咖啡。"
@@ -140,7 +140,7 @@ val bab14Stage1Part1Exercises = listOf(
         targetTranslation = "Saya menyayangi keluarga saya.",
         targetHanzi = "我 爱 我 的 家人",
         targetPinyin = "Wǒ ài wǒ de jiārén",
-        wordChips = listOf("我:Wǒ", "爱:ài", "我:wǒ", "的:de", "家人:jiārén"),
+        wordChips = listOf("家人:jiārén", "我:wǒ", "爱:ài", "的:de", "我:Wǒ"),
         correctAnswer = "我,爱,我,的,家人",
         audioToSpeak = "我爱我的家人。"
     )
@@ -255,7 +255,7 @@ val bab14Stage1Part2Exercises = listOf(
         targetPinyin = "Zhōumòwǒ xǐhuan zàijiā tīng yīnyuè kànshū",
         targetTranslation = "Akhir pekan saya suka dengar musik dan baca buku di rumah.",
         sentenceWithBlank = "Akhir pekan saya suka dengar musik dan baca buku di rumah. (arti 喜欢 = ________)",
-        options = listOf("suka", "cinta", "bermain", "seru"),
+        options = listOf("seru", "cinta", "suka", "bermain"),
         correctAnswer = "suka",
         audioToSpeak = "周末我喜欢在家听音乐看书。"
     ),
@@ -266,7 +266,7 @@ val bab14Stage1Part2Exercises = listOf(
         targetTranslation = "Akhir pekan saya suka dengar musik dan baca buku di rumah.",
         targetHanzi = "周末我 喜欢 在家 听 音乐 看书",
         targetPinyin = "Zhōumòwǒ xǐhuan zàijiā tīng yīnyuè kànshū",
-        wordChips = listOf("周末我:Zhōumòwǒ", "喜欢:xǐhuan", "在家:zàijiā", "听:tīng", "音乐:yīnyuè", "看书:kànshū"),
+        wordChips = listOf("听:tīng", "看书:kànshū", "喜欢:xǐhuan", "在家:zàijiā", "周末我:Zhōumòwǒ", "音乐:yīnyuè"),
         correctAnswer = "周末我,喜欢,在家,听,音乐,看书",
         illustrationRes = 0,
         audioToSpeak = "周末我喜欢在家听音乐看书。"
@@ -278,7 +278,7 @@ val bab14Stage1Part2Exercises = listOf(
         targetTranslation = "Kakek sangat gemar minum teh, setiap pagi selalu menyeduh teh.",
         targetHanzi = "爷爷 很爱 喝茶 每天 早上都 泡茶",
         targetPinyin = "Yéye hěnài hēchá měitiān zǎoshangdōu pàochá",
-        wordChips = listOf("爷爷:Yéye", "很爱:hěnài", "喝茶:hēchá", "每天:měitiān", "早上都:zǎoshangdōu", "泡茶:pàochá"),
+        wordChips = listOf("很爱:hěnài", "泡茶:pàochá", "每天:měitiān", "喝茶:hēchá", "早上都:zǎoshangdōu", "爷爷:Yéye"),
         correctAnswer = "爷爷,很爱,喝茶,每天,早上都,泡茶",
         audioToSpeak = "爷爷很爱喝茶每天早上都泡茶。"
     )

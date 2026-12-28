@@ -117,7 +117,7 @@ val bab46Stage4Part1Exercises = listOf(
         targetPinyin = "Zhōumò wǒmen yuēhǎo qùpá shān",
         targetTranslation = "Akhir pekan kami janjian pergi mendaki gunung.",
         sentenceWithBlank = "Akhir pekan kami janjian pergi mendaki gunung. (arti 跳 = ________)",
-        options = listOf("melompat", "pertandingan", "pekan olahraga", "atlet"),
+        options = listOf("atlet", "pekan olahraga", "melompat", "pertandingan"),
         correctAnswer = "melompat",
         audioToSpeak = "周末我们约好去爬山。"
     ),
@@ -128,7 +128,7 @@ val bab46Stage4Part1Exercises = listOf(
         targetTranslation = "Akhir pekan kami janjian pergi mendaki gunung.",
         targetHanzi = "周末 我们 约好 去爬 山",
         targetPinyin = "Zhōumò wǒmen yuēhǎo qùpá shān",
-        wordChips = listOf("周末:Zhōumò", "我们:wǒmen", "约好:yuēhǎo", "去爬:qùpá", "山:shān"),
+        wordChips = listOf("山:shān", "约好:yuēhǎo", "我们:wǒmen", "去爬:qùpá", "周末:Zhōumò"),
         correctAnswer = "周末,我们,约好,去爬,山",
         illustrationRes = 0,
         audioToSpeak = "周末我们约好去爬山。"
@@ -140,7 +140,7 @@ val bab46Stage4Part1Exercises = listOf(
         targetTranslation = "Tembakan basketnya akurat dan berturut-turut mencetak poin.",
         targetHanzi = "他 投篮 精准 连续 得分",
         targetPinyin = "Tā tóulán jīngzhǔn liánxù défēn",
-        wordChips = listOf("他:Tā", "投篮:tóulán", "精准:jīngzhǔn", "连续:liánxù", "得分:défēn"),
+        wordChips = listOf("投篮:tóulán", "精准:jīngzhǔn", "得分:défēn", "他:Tā", "连续:liánxù"),
         correctAnswer = "他,投篮,精准,连续,得分",
         audioToSpeak = "他投篮精准连续得分。"
     )
@@ -255,7 +255,7 @@ val bab46Stage4Part2Exercises = listOf(
         targetPinyin = "Měitiānzǎoshangtiào shífēnzhōng shéngduìtíshēng xīnfèigōngnéng tèbiéyǒu bāngzhù",
         targetTranslation = "Lompat tali sepuluh menit tiap pagi sangat membantu meningkatkan stamina jantung.",
         sentenceWithBlank = "Lompat tali sepuluh menit tiap pagi sangat membantu meningkatkan stamina jantung. (arti 爬 = ________)",
-        options = listOf("mendaki", "pertandingan", "pekan olahraga", "atlet"),
+        options = listOf("mendaki", "pekan olahraga", "pertandingan", "atlet"),
         correctAnswer = "mendaki",
         audioToSpeak = "每天早上跳十分钟绳对提升心肺功能特别有帮助。"
     ),
@@ -266,7 +266,7 @@ val bab46Stage4Part2Exercises = listOf(
         targetTranslation = "Lompat tali sepuluh menit tiap pagi sangat membantu meningkatkan stamina jantung.",
         targetHanzi = "每天早上跳 十分钟 绳对提升 心肺功能 特别有 帮助",
         targetPinyin = "Měitiānzǎoshangtiào shífēnzhōng shéngduìtíshēng xīnfèigōngnéng tèbiéyǒu bāngzhù",
-        wordChips = listOf("每天早上跳:Měitiānzǎoshangtiào", "十分钟:shífēnzhōng", "绳对提升:shéngduìtíshēng", "心肺功能:xīnfèigōngnéng", "特别有:tèbiéyǒu", "帮助:bāngzhù"),
+        wordChips = listOf("每天早上跳:Měitiānzǎoshangtiào", "十分钟:shífēnzhōng", "心肺功能:xīnfèigōngnéng", "绳对提升:shéngduìtíshēng", "特别有:tèbiéyǒu", "帮助:bāngzhù"),
         correctAnswer = "每天早上跳,十分钟,绳对提升,心肺功能,特别有,帮助",
         illustrationRes = 0,
         audioToSpeak = "每天早上跳十分钟绳对提升心肺功能特别有帮助。"
@@ -278,7 +278,7 @@ val bab46Stage4Part2Exercises = listOf(
         targetTranslation = "Sepuluh detik terakhir tim kami bekerja sama kompak memasukkan bola penentu skor.",
         targetHanzi = "最后十秒 我们队 默契配合 投进关键 一球成功 得分",
         targetPinyin = "Zuìhòushímiǎo wǒmenduì mòqìpèihé tóujìnguānjiàn yìqiúchénggōng défēn",
-        wordChips = listOf("最后十秒:Zuìhòushímiǎo", "我们队:wǒmenduì", "默契配合:mòqìpèihé", "投进关键:tóujìnguānjiàn", "一球成功:yìqiúchénggōng", "得分:défēn"),
+        wordChips = listOf("我们队:wǒmenduì", "投进关键:tóujìnguānjiàn", "得分:défēn", "一球成功:yìqiúchénggōng", "默契配合:mòqìpèihé", "最后十秒:Zuìhòushímiǎo"),
         correctAnswer = "最后十秒,我们队,默契配合,投进关键,一球成功,得分",
         audioToSpeak = "最后十秒我们队默契配合投进关键一球成功得分。"
     )

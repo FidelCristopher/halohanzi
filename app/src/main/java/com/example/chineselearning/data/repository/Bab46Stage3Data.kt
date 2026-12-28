@@ -117,7 +117,7 @@ val bab46Stage3Part1Exercises = listOf(
         targetPinyin = "Měitiān jiānchí duànliàn bàn xiǎoshí",
         targetTranslation = "Setiap hari rutin berolahraga setengah jam.",
         sentenceWithBlank = "Setiap hari rutin berolahraga setengah jam. (arti 锻炼 = ________)",
-        options = listOf("berolahraga", "pertandingan", "pekan olahraga", "atlet"),
+        options = listOf("berolahraga", "atlet", "pekan olahraga", "pertandingan"),
         correctAnswer = "berolahraga",
         audioToSpeak = "每天坚持锻炼半小时。"
     ),
@@ -128,7 +128,7 @@ val bab46Stage3Part1Exercises = listOf(
         targetTranslation = "Setiap hari rutin berolahraga setengah jam.",
         targetHanzi = "每天 坚持 锻炼 半 小时",
         targetPinyin = "Měitiān jiānchí duànliàn bàn xiǎoshí",
-        wordChips = listOf("每天:Měitiān", "坚持:jiānchí", "锻炼:duànliàn", "半:bàn", "小时:xiǎoshí"),
+        wordChips = listOf("小时:xiǎoshí", "半:bàn", "每天:Měitiān", "锻炼:duànliàn", "坚持:jiānchí"),
         correctAnswer = "每天,坚持,锻炼,半,小时",
         illustrationRes = 0,
         audioToSpeak = "每天坚持锻炼半小时。"
@@ -140,7 +140,7 @@ val bab46Stage3Part1Exercises = listOf(
         targetTranslation = "Gedung olahraga yang baru dibangun fasilitasnya sangat lengkap.",
         targetHanzi = "新建 的 体育馆 设施 很全",
         targetPinyin = "Xīnjiàn de tǐyùguǎn shèshī hěnquán",
-        wordChips = listOf("新建:Xīnjiàn", "的:de", "体育馆:tǐyùguǎn", "设施:shèshī", "很全:hěnquán"),
+        wordChips = listOf("新建:Xīnjiàn", "设施:shèshī", "很全:hěnquán", "体育馆:tǐyùguǎn", "的:de"),
         correctAnswer = "新建,的,体育馆,设施,很全",
         audioToSpeak = "新建的体育馆设施很全。"
     )
@@ -255,7 +255,7 @@ val bab46Stage3Part2Exercises = listOf(
         targetPinyin = "Xiàyǔtiān bùnéngqù hùwàipǎobù wǒjiùqùshìnèi tǐyùguǎn duànliànshēntǐ",
         targetTranslation = "Hari hujan tidak bisa lari di luar, saya pun pergi ke gedung olahraga dalam ruangan.",
         sentenceWithBlank = "Hari hujan tidak bisa lari di luar, saya pun pergi ke gedung olahraga dalam ruangan. (arti 体育 = ________)",
-        options = listOf("olahraga jasmani", "pertandingan", "pekan olahraga", "atlet"),
+        options = listOf("pekan olahraga", "atlet", "pertandingan", "olahraga jasmani"),
         correctAnswer = "olahraga jasmani",
         audioToSpeak = "下雨天不能去户外跑步我就去室内体育馆锻炼身体。"
     ),
@@ -266,7 +266,7 @@ val bab46Stage3Part2Exercises = listOf(
         targetTranslation = "Hari hujan tidak bisa lari di luar, saya pun pergi ke gedung olahraga dalam ruangan.",
         targetHanzi = "下雨天 不能去 户外跑步 我就去室内 体育馆 锻炼身体",
         targetPinyin = "Xiàyǔtiān bùnéngqù hùwàipǎobù wǒjiùqùshìnèi tǐyùguǎn duànliànshēntǐ",
-        wordChips = listOf("下雨天:Xiàyǔtiān", "不能去:bùnéngqù", "户外跑步:hùwàipǎobù", "我就去室内:wǒjiùqùshìnèi", "体育馆:tǐyùguǎn", "锻炼身体:duànliànshēntǐ"),
+        wordChips = listOf("锻炼身体:duànliànshēntǐ", "下雨天:Xiàyǔtiān", "我就去室内:wǒjiùqùshìnèi", "户外跑步:hùwàipǎobù", "体育馆:tǐyùguǎn", "不能去:bùnéngqù"),
         correctAnswer = "下雨天,不能去,户外跑步,我就去室内,体育馆,锻炼身体",
         illustrationRes = 0,
         audioToSpeak = "下雨天不能去户外跑步我就去室内体育馆锻炼身体。"
@@ -278,7 +278,7 @@ val bab46Stage3Part2Exercises = listOf(
         targetTranslation = "Aktivitas olahraga secukupnya selain menyehatkan tubuh juga meredakan stres belajar.",
         targetHanzi = "适当的 体育活动 不仅能 强身健体 还能有效 缓解学习压力",
         targetPinyin = "Shìdàngde tǐyùhuódòng bùjǐnnéng qiángshēnjiàntǐ háinéngyǒuxiào huǎnjiěxuéxíyālì",
-        wordChips = listOf("适当的:Shìdàngde", "体育活动:tǐyùhuódòng", "不仅能:bùjǐnnéng", "强身健体:qiángshēnjiàntǐ", "还能有效:háinéngyǒuxiào", "缓解学习压力:huǎnjiěxuéxíyālì"),
+        wordChips = listOf("缓解学习压力:huǎnjiěxuéxíyālì", "不仅能:bùjǐnnéng", "强身健体:qiángshēnjiàntǐ", "体育活动:tǐyùhuódòng", "还能有效:háinéngyǒuxiào", "适当的:Shìdàngde"),
         correctAnswer = "适当的,体育活动,不仅能,强身健体,还能有效,缓解学习压力",
         audioToSpeak = "适当的体育活动不仅能强身健体还能有效缓解学习压力。"
     )

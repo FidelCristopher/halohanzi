@@ -117,7 +117,7 @@ val bab32Stage6Part1Exercises = listOf(
         targetPinyin = "Fángjiān dǎsǎo de zhēn gānjìng",
         targetTranslation = "Kamarnya dibersihkan hingga sangat bersih.",
         sentenceWithBlank = "Kamarnya dibersihkan hingga sangat bersih. (arti 难听 = ________)",
-        options = listOf("tidak enak didengar", "pendek (tinggi)", "gemuk", "kurus"),
+        options = listOf("gemuk", "tidak enak didengar", "pendek (tinggi)", "kurus"),
         correctAnswer = "tidak enak didengar",
         audioToSpeak = "房间打扫得真干净。"
     ),
@@ -128,7 +128,7 @@ val bab32Stage6Part1Exercises = listOf(
         targetTranslation = "Kamarnya dibersihkan hingga sangat bersih.",
         targetHanzi = "房间 打扫 得 真 干净",
         targetPinyin = "Fángjiān dǎsǎo de zhēn gānjìng",
-        wordChips = listOf("房间:Fángjiān", "打扫:dǎsǎo", "得:de", "真:zhēn", "干净:gānjìng"),
+        wordChips = listOf("真:zhēn", "干净:gānjìng", "得:de", "打扫:dǎsǎo", "房间:Fángjiān"),
         correctAnswer = "房间,打扫,得,真,干净",
         illustrationRes = 0,
         audioToSpeak = "房间打扫得真干净。"
@@ -140,7 +140,7 @@ val bab32Stage6Part1Exercises = listOf(
         targetTranslation = "Bajunya kena kotor, cepat dicuci.",
         targetHanzi = "衣服 弄脏 了 快 洗",
         targetPinyin = "Yīfu nòngzāng le kuài xǐ",
-        wordChips = listOf("衣服:Yīfu", "弄脏:nòngzāng", "了:le", "快:kuài", "洗:xǐ"),
+        wordChips = listOf("弄脏:nòngzāng", "洗:xǐ", "了:le", "衣服:Yīfu", "快:kuài"),
         correctAnswer = "衣服,弄脏,了,快,洗",
         audioToSpeak = "衣服弄脏了快洗。"
     )
@@ -255,7 +255,7 @@ val bab32Stage6Part2Exercises = listOf(
         targetPinyin = "Jiēshàng qìchē lǎba shēngyīn tàichǎozhēn nántīng",
         targetTranslation = "Suara klakson mobil di jalan terlalu bising, tidak enak didengar.",
         sentenceWithBlank = "Suara klakson mobil di jalan terlalu bising, tidak enak didengar. (arti 干净 = ________)",
-        options = listOf("bersih", "pendek (tinggi)", "gemuk", "kurus"),
+        options = listOf("gemuk", "pendek (tinggi)", "kurus", "bersih"),
         correctAnswer = "bersih",
         audioToSpeak = "街上汽车喇叭声音太吵真难听。"
     ),
@@ -266,7 +266,7 @@ val bab32Stage6Part2Exercises = listOf(
         targetTranslation = "Suara klakson mobil di jalan terlalu bising, tidak enak didengar.",
         targetHanzi = "街上 汽车 喇叭 声音 太吵真 难听",
         targetPinyin = "Jiēshàng qìchē lǎba shēngyīn tàichǎozhēn nántīng",
-        wordChips = listOf("街上:Jiēshàng", "汽车:qìchē", "喇叭:lǎba", "声音:shēngyīn", "太吵真:tàichǎozhēn", "难听:nántīng"),
+        wordChips = listOf("太吵真:tàichǎozhēn", "声音:shēngyīn", "汽车:qìchē", "街上:Jiēshàng", "喇叭:lǎba", "难听:nántīng"),
         correctAnswer = "街上,汽车,喇叭,声音,太吵真,难听",
         illustrationRes = 0,
         audioToSpeak = "街上汽车喇叭声音太吵真难听。"
@@ -278,7 +278,7 @@ val bab32Stage6Part2Exercises = listOf(
         targetTranslation = "Menjaga kamar bersih dan rapi membuat suasana hati lebih baik.",
         targetHanzi = "保持房间 干净 整洁住 起来 心情 更好",
         targetPinyin = "Bǎochífángjiān gānjìng zhěngjiézhù qǐlái xīnqíng gènghǎo",
-        wordChips = listOf("保持房间:Bǎochífángjiān", "干净:gānjìng", "整洁住:zhěngjiézhù", "起来:qǐlái", "心情:xīnqíng", "更好:gènghǎo"),
+        wordChips = listOf("起来:qǐlái", "保持房间:Bǎochífángjiān", "心情:xīnqíng", "干净:gānjìng", "整洁住:zhěngjiézhù", "更好:gènghǎo"),
         correctAnswer = "保持房间,干净,整洁住,起来,心情,更好",
         audioToSpeak = "保持房间干净整洁住起来心情更好。"
     )

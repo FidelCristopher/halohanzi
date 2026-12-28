@@ -117,7 +117,7 @@ val bab34Stage6Part1Exercises = listOf(
         targetPinyin = "Kāichē qiānwàn bùnéng hē jiǔ",
         targetTranslation = "Saat menyetir sama sekali tidak boleh minum alkohol.",
         sentenceWithBlank = "Saat menyetir sama sekali tidak boleh minum alkohol. (arti 酒 = ________)",
-        options = listOf("minuman beralkohol", "kue tart", "kenyang", "haus"),
+        options = listOf("kue tart", "haus", "kenyang", "minuman beralkohol"),
         correctAnswer = "minuman beralkohol",
         audioToSpeak = "开车千万不能喝酒。"
     ),
@@ -128,7 +128,7 @@ val bab34Stage6Part1Exercises = listOf(
         targetTranslation = "Saat menyetir sama sekali tidak boleh minum alkohol.",
         targetHanzi = "开车 千万 不能 喝 酒",
         targetPinyin = "Kāichē qiānwàn bùnéng hē jiǔ",
-        wordChips = listOf("开车:Kāichē", "千万:qiānwàn", "不能:bùnéng", "喝:hē", "酒:jiǔ"),
+        wordChips = listOf("开车:Kāichē", "千万:qiānwàn", "酒:jiǔ", "喝:hē", "不能:bùnéng"),
         correctAnswer = "开车,千万,不能,喝,酒",
         illustrationRes = 0,
         audioToSpeak = "开车千万不能喝酒。"
@@ -140,7 +140,7 @@ val bab34Stage6Part1Exercises = listOf(
         targetTranslation = "Tolong satu botol air mineral.",
         targetHanzi = "请 来 一 瓶 矿泉水",
         targetPinyin = "Qǐng lái yì píng kuàngquánshuǐ",
-        wordChips = listOf("请:Qǐng", "来:lái", "一:yì", "瓶:píng", "矿泉水:kuàngquánshuǐ"),
+        wordChips = listOf("瓶:píng", "矿泉水:kuàngquánshuǐ", "请:Qǐng", "一:yì", "来:lái"),
         correctAnswer = "请,来,一,瓶,矿泉水",
         audioToSpeak = "请来一瓶矿泉水。"
     )
@@ -255,7 +255,7 @@ val bab34Stage6Part2Exercises = listOf(
         targetPinyin = "Wǎnshangjiābān èle ǒuěr pàoyìwǎn fāngbiànmiàn chōngjī",
         targetTranslation = "Malam lembur lapar, sesekali menyeduh semangkuk mi instan.",
         sentenceWithBlank = "Malam lembur lapar, sesekali menyeduh semangkuk mi instan. (arti 矿泉水 = ________)",
-        options = listOf("air mineral", "kue tart", "kenyang", "haus"),
+        options = listOf("air mineral", "kenyang", "kue tart", "haus"),
         correctAnswer = "air mineral",
         audioToSpeak = "晚上加班饿了偶尔泡一碗方便面充饥。"
     ),
@@ -266,7 +266,7 @@ val bab34Stage6Part2Exercises = listOf(
         targetTranslation = "Malam lembur lapar, sesekali menyeduh semangkuk mi instan.",
         targetHanzi = "晚上加班 饿了 偶尔 泡一碗 方便面 充饥",
         targetPinyin = "Wǎnshangjiābān èle ǒuěr pàoyìwǎn fāngbiànmiàn chōngjī",
-        wordChips = listOf("晚上加班:Wǎnshangjiābān", "饿了:èle", "偶尔:ǒuěr", "泡一碗:pàoyìwǎn", "方便面:fāngbiànmiàn", "充饥:chōngjī"),
+        wordChips = listOf("泡一碗:pàoyìwǎn", "充饥:chōngjī", "方便面:fāngbiànmiàn", "饿了:èle", "晚上加班:Wǎnshangjiābān", "偶尔:ǒuěr"),
         correctAnswer = "晚上加班,饿了,偶尔,泡一碗,方便面,充饥",
         illustrationRes = 0,
         audioToSpeak = "晚上加班饿了偶尔泡一碗方便面充饥。"
@@ -278,7 +278,7 @@ val bab34Stage6Part2Exercises = listOf(
         targetTranslation = "Pergi mendaki ingat bawa dua botol air mineral di ransel.",
         targetHanzi = "去爬山 记得在 背包 里带 两瓶 矿泉水",
         targetPinyin = "Qùpáshān jìdezài bēibāo lǐdài liǎngpíng kuàngquánshuǐ",
-        wordChips = listOf("去爬山:Qùpáshān", "记得在:jìdezài", "背包:bēibāo", "里带:lǐdài", "两瓶:liǎngpíng", "矿泉水:kuàngquánshuǐ"),
+        wordChips = listOf("两瓶:liǎngpíng", "背包:bēibāo", "记得在:jìdezài", "矿泉水:kuàngquánshuǐ", "去爬山:Qùpáshān", "里带:lǐdài"),
         correctAnswer = "去爬山,记得在,背包,里带,两瓶,矿泉水",
         audioToSpeak = "去爬山记得在背包里带两瓶矿泉水。"
     )

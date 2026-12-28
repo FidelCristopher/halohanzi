@@ -117,7 +117,7 @@ val bab48Stage4Part1Exercises = listOf(
         targetPinyin = "Qīngchè dexiǎo hé liúguò cūnzhuāng",
         targetTranslation = "Sungai kecil yang jernih mengalir melewati desa.",
         sentenceWithBlank = "Sungai kecil yang jernih mengalir melewati desa. (arti 河 = ________)",
-        options = listOf("sungai", "hewan", "kebun binatang", "panda raksasa"),
+        options = listOf("sungai", "panda raksasa", "kebun binatang", "hewan"),
         correctAnswer = "sungai",
         audioToSpeak = "清澈的小河流过村庄。"
     ),
@@ -128,7 +128,7 @@ val bab48Stage4Part1Exercises = listOf(
         targetTranslation = "Sungai kecil yang jernih mengalir melewati desa.",
         targetHanzi = "清澈 的小 河 流过 村庄",
         targetPinyin = "Qīngchè dexiǎo hé liúguò cūnzhuāng",
-        wordChips = listOf("清澈:Qīngchè", "的小:dexiǎo", "河:hé", "流过:liúguò", "村庄:cūnzhuāng"),
+        wordChips = listOf("流过:liúguò", "的小:dexiǎo", "村庄:cūnzhuāng", "河:hé", "清澈:Qīngchè"),
         correctAnswer = "清澈,的小,河,流过,村庄",
         illustrationRes = 0,
         audioToSpeak = "清澈的小河流过村庄。"
@@ -140,7 +140,7 @@ val bab48Stage4Part1Exercises = listOf(
         targetTranslation = "Malam musim panas jalan santai di tepi laut sangat sejuk.",
         targetHanzi = "夏夜 在海边 散步 很 凉快",
         targetPinyin = "Xiàyè zàihǎibiān sànbù hěn liángkuai",
-        wordChips = listOf("夏夜:Xiàyè", "在海边:zàihǎibiān", "散步:sànbù", "很:hěn", "凉快:liángkuai"),
+        wordChips = listOf("在海边:zàihǎibiān", "凉快:liángkuai", "散步:sànbù", "夏夜:Xiàyè", "很:hěn"),
         correctAnswer = "夏夜,在海边,散步,很,凉快",
         audioToSpeak = "夏夜在海边散步很凉快。"
     )
@@ -255,7 +255,7 @@ val bab48Stage4Part2Exercises = listOf(
         targetPinyin = "Bǎohùhéliú héhǎiyáng qīngjiébú luànrēngsùliào lājīshìměi gèréndeyìwù",
         targetTranslation = "Menjaga kebersihan sungai dan laut tanpa buang sampah plastik adalah kewajiban semua orang.",
         sentenceWithBlank = "Menjaga kebersihan sungai dan laut tanpa buang sampah plastik adalah kewajiban semua orang. (arti 海 = ________)",
-        options = listOf("laut", "hewan", "kebun binatang", "panda raksasa"),
+        options = listOf("panda raksasa", "hewan", "laut", "kebun binatang"),
         correctAnswer = "laut",
         audioToSpeak = "保护河流和海洋清洁不乱扔塑料垃圾是每个人的义务。"
     ),
@@ -266,7 +266,7 @@ val bab48Stage4Part2Exercises = listOf(
         targetTranslation = "Menjaga kebersihan sungai dan laut tanpa buang sampah plastik adalah kewajiban semua orang.",
         targetHanzi = "保护河流 和海洋 清洁不 乱扔塑料 垃圾是每 个人的义务",
         targetPinyin = "Bǎohùhéliú héhǎiyáng qīngjiébú luànrēngsùliào lājīshìměi gèréndeyìwù",
-        wordChips = listOf("保护河流:Bǎohùhéliú", "和海洋:héhǎiyáng", "清洁不:qīngjiébú", "乱扔塑料:luànrēngsùliào", "垃圾是每:lājīshìměi", "个人的义务:gèréndeyìwù"),
+        wordChips = listOf("和海洋:héhǎiyáng", "清洁不:qīngjiébú", "个人的义务:gèréndeyìwù", "保护河流:Bǎohùhéliú", "乱扔塑料:luànrēngsùliào", "垃圾是每:lājīshìměi"),
         correctAnswer = "保护河流,和海洋,清洁不,乱扔塑料,垃圾是每,个人的义务",
         illustrationRes = 0,
         audioToSpeak = "保护河流和海洋清洁不乱扔塑料垃圾是每个人的义务。"
@@ -278,7 +278,7 @@ val bab48Stage4Part2Exercises = listOf(
         targetTranslation = "Setelah hujan musim semi, tunas hijau muda bermunculan dari tanah yang lembap.",
         targetHanzi = "一场春雨 过后湿润的 土地里 冒出了 嫩绿 的小芽",
         targetPinyin = "Yìchǎngchūnyǔ guòhòushīrùnde tǔdìlǐ màochūle nènlǜ dexiǎoyá",
-        wordChips = listOf("一场春雨:Yìchǎngchūnyǔ", "过后湿润的:guòhòushīrùnde", "土地里:tǔdìlǐ", "冒出了:màochūle", "嫩绿:nènlǜ", "的小芽:dexiǎoyá"),
+        wordChips = listOf("过后湿润的:guòhòushīrùnde", "土地里:tǔdìlǐ", "的小芽:dexiǎoyá", "嫩绿:nènlǜ", "一场春雨:Yìchǎngchūnyǔ", "冒出了:màochūle"),
         correctAnswer = "一场春雨,过后湿润的,土地里,冒出了,嫩绿,的小芽",
         audioToSpeak = "一场春雨过后湿润的土地里冒出了嫩绿的小芽。"
     )

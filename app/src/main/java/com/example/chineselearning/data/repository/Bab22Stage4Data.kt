@@ -117,7 +117,7 @@ val bab22Stage4Part1Exercises = listOf(
         targetPinyin = "Wǒ xǐhuan zǒulù qù shàngbān",
         targetTranslation = "Saya suka jalan kaki pergi kerja.",
         sentenceWithBlank = "Saya suka jalan kaki pergi kerja. (arti 走路 = ________)",
-        options = listOf("berjalan kaki", "bus kota", "kereta bawah tanah", "halte"),
+        options = listOf("berjalan kaki", "kereta bawah tanah", "bus kota", "halte"),
         correctAnswer = "berjalan kaki",
         audioToSpeak = "我喜欢走路去上班。"
     ),
@@ -128,7 +128,7 @@ val bab22Stage4Part1Exercises = listOf(
         targetTranslation = "Saya suka jalan kaki pergi kerja.",
         targetHanzi = "我 喜欢 走路 去 上班",
         targetPinyin = "Wǒ xǐhuan zǒulù qù shàngbān",
-        wordChips = listOf("我:Wǒ", "喜欢:xǐhuan", "走路:zǒulù", "去:qù", "上班:shàngbān"),
+        wordChips = listOf("去:qù", "我:Wǒ", "走路:zǒulù", "上班:shàngbān", "喜欢:xǐhuan"),
         correctAnswer = "我,喜欢,走路,去,上班",
         illustrationRes = 0,
         audioToSpeak = "我喜欢走路去上班。"
@@ -140,7 +140,7 @@ val bab22Stage4Part1Exercises = listOf(
         targetTranslation = "Jalan ini sangat lebar.",
         targetHanzi = "这 条 路 很 宽敞",
         targetPinyin = "Zhè tiáo lù hěn kuānchǎng",
-        wordChips = listOf("这:Zhè", "条:tiáo", "路:lù", "很:hěn", "宽敞:kuānchǎng"),
+        wordChips = listOf("条:tiáo", "这:Zhè", "很:hěn", "路:lù", "宽敞:kuānchǎng"),
         correctAnswer = "这,条,路,很,宽敞",
         audioToSpeak = "这条路很宽敞。"
     )
@@ -255,7 +255,7 @@ val bab22Stage4Part2Exercises = listOf(
         targetPinyin = "Lízhèlǐ bùyuǎn zánmen zǒulù guòqù jiùxíng",
         targetTranslation = "Tidak jauh dari sini, kita jalan kaki saja ke sana.",
         sentenceWithBlank = "Tidak jauh dari sini, kita jalan kaki saja ke sana. (arti 走路 = ________)",
-        options = listOf("berjalan kaki", "bus kota", "kereta bawah tanah", "halte"),
+        options = listOf("kereta bawah tanah", "bus kota", "berjalan kaki", "halte"),
         correctAnswer = "berjalan kaki",
         audioToSpeak = "离这里不远咱们走路过去就行。"
     ),
@@ -266,7 +266,7 @@ val bab22Stage4Part2Exercises = listOf(
         targetTranslation = "Tidak jauh dari sini, kita jalan kaki saja ke sana.",
         targetHanzi = "离这里 不远 咱们 走路 过去 就行",
         targetPinyin = "Lízhèlǐ bùyuǎn zánmen zǒulù guòqù jiùxíng",
-        wordChips = listOf("离这里:Lízhèlǐ", "不远:bùyuǎn", "咱们:zánmen", "走路:zǒulù", "过去:guòqù", "就行:jiùxíng"),
+        wordChips = listOf("咱们:zánmen", "就行:jiùxíng", "离这里:Lízhèlǐ", "过去:guòqù", "走路:zǒulù", "不远:bùyuǎn"),
         correctAnswer = "离这里,不远,咱们,走路,过去,就行",
         illustrationRes = 0,
         audioToSpeak = "离这里不远咱们走路过去就行。"
@@ -278,7 +278,7 @@ val bab22Stage4Part2Exercises = listOf(
         targetTranslation = "Permisi, ke perpustakaan harus lewat jalan yang mana?",
         targetHanzi = "请问 去 图书馆 应该 走哪 条路",
         targetPinyin = "Qǐngwèn qù túshūguǎn yīnggāi zǒunǎ tiáolù",
-        wordChips = listOf("请问:Qǐngwèn", "去:qù", "图书馆:túshūguǎn", "应该:yīnggāi", "走哪:zǒunǎ", "条路:tiáolù"),
+        wordChips = listOf("应该:yīnggāi", "图书馆:túshūguǎn", "走哪:zǒunǎ", "条路:tiáolù", "去:qù", "请问:Qǐngwèn"),
         correctAnswer = "请问,去,图书馆,应该,走哪,条路",
         audioToSpeak = "请问去图书馆应该走哪条路。"
     )

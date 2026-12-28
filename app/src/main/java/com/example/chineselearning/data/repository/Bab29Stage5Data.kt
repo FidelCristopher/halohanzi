@@ -117,7 +117,7 @@ val bab29Stage5Part1Exercises = listOf(
         targetPinyin = "Chūmén jìde dài shǒujī",
         targetTranslation = "Keluar rumah ingat bawa ponsel.",
         sentenceWithBlank = "Keluar rumah ingat bawa ponsel. (arti 记得 = ________)",
-        options = listOf("ingat", "karena", "maka", "mengapa"),
+        options = listOf("mengapa", "karena", "ingat", "maka"),
         correctAnswer = "ingat",
         audioToSpeak = "出门记得带手机。"
     ),
@@ -128,7 +128,7 @@ val bab29Stage5Part1Exercises = listOf(
         targetTranslation = "Keluar rumah ingat bawa ponsel.",
         targetHanzi = "出门 记得 带 手机",
         targetPinyin = "Chūmén jìde dài shǒujī",
-        wordChips = listOf("出门:Chūmén", "记得:jìde", "带:dài", "手机:shǒujī"),
+        wordChips = listOf("出门:Chūmén", "记得:jìde", "手机:shǒujī", "带:dài"),
         correctAnswer = "出门,记得,带,手机",
         illustrationRes = 0,
         audioToSpeak = "出门记得带手机。"
@@ -140,7 +140,7 @@ val bab29Stage5Part1Exercises = listOf(
         targetTranslation = "Silakan perkenalkan dirimu sebentar.",
         targetHanzi = "请 介绍 一下 你 自己",
         targetPinyin = "Qǐng jièshào yíxià nǐ zìjǐ",
-        wordChips = listOf("请:Qǐng", "介绍:jièshào", "一下:yíxià", "你:nǐ", "自己:zìjǐ"),
+        wordChips = listOf("请:Qǐng", "介绍:jièshào", "自己:zìjǐ", "你:nǐ", "一下:yíxià"),
         correctAnswer = "请,介绍,一下,你,自己",
         audioToSpeak = "请介绍一下你自己。"
     )
@@ -255,7 +255,7 @@ val bab29Stage5Part2Exercises = listOf(
         targetPinyin = "Wǒhái jìde dìyīcì láiBěijīng shíde qíngjǐng",
         targetTranslation = "Saya masih ingat suasana saat pertama kali datang ke Beijing.",
         sentenceWithBlank = "Saya masih ingat suasana saat pertama kali datang ke Beijing. (arti 记得 = ________)",
-        options = listOf("ingat", "karena", "maka", "mengapa"),
+        options = listOf("ingat", "maka", "karena", "mengapa"),
         correctAnswer = "ingat",
         audioToSpeak = "我还记得第一次来北京时的情景。"
     ),
@@ -266,7 +266,7 @@ val bab29Stage5Part2Exercises = listOf(
         targetTranslation = "Saya masih ingat suasana saat pertama kali datang ke Beijing.",
         targetHanzi = "我还 记得 第一次 来北京 时的 情景",
         targetPinyin = "Wǒhái jìde dìyīcì láiBěijīng shíde qíngjǐng",
-        wordChips = listOf("我还:Wǒhái", "记得:jìde", "第一次:dìyīcì", "来北京:láiBěijīng", "时的:shíde", "情景:qíngjǐng"),
+        wordChips = listOf("情景:qíngjǐng", "第一次:dìyīcì", "记得:jìde", "时的:shíde", "我还:Wǒhái", "来北京:láiBěijīng"),
         correctAnswer = "我还,记得,第一次,来北京,时的,情景",
         illustrationRes = 0,
         audioToSpeak = "我还记得第一次来北京时的情景。"
@@ -278,7 +278,7 @@ val bab29Stage5Part2Exercises = listOf(
         targetTranslation = "Saya kenalkan kepada semuanya seorang teman sekelas baru.",
         targetHanzi = "我来给 大家 介绍 一位 新 同学",
         targetPinyin = "Wǒláigěi dàjiā jièshào yíwèi xīn tóngxué",
-        wordChips = listOf("我来给:Wǒláigěi", "大家:dàjiā", "介绍:jièshào", "一位:yíwèi", "新:xīn", "同学:tóngxué"),
+        wordChips = listOf("一位:yíwèi", "我来给:Wǒláigěi", "同学:tóngxué", "新:xīn", "大家:dàjiā", "介绍:jièshào"),
         correctAnswer = "我来给,大家,介绍,一位,新,同学",
         audioToSpeak = "我来给大家介绍一位新同学。"
     )

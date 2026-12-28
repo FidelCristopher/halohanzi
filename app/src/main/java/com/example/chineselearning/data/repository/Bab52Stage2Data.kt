@@ -117,7 +117,7 @@ val bab52Stage2Part1Exercises = listOf(
         targetPinyin = "Lājī yào fēnlèi fēnkāi tóufàng",
         targetTranslation = "Sampah harus dipilah dan dibuang terpisah.",
         sentenceWithBlank = "Sampah harus dipilah dan dibuang terpisah. (arti 分开 = ________)",
-        options = listOf("memisahkan", "partikel disposisi bǎ", "oleh (penanda pasif)", "berubah menjadi"),
+        options = listOf("memisahkan", "berubah menjadi", "partikel disposisi bǎ", "oleh (penanda pasif)"),
         correctAnswer = "memisahkan",
         audioToSpeak = "垃圾要分类分开投放。"
     ),
@@ -128,7 +128,7 @@ val bab52Stage2Part1Exercises = listOf(
         targetTranslation = "Sampah harus dipilah dan dibuang terpisah.",
         targetHanzi = "垃圾 要 分类 分开 投放",
         targetPinyin = "Lājī yào fēnlèi fēnkāi tóufàng",
-        wordChips = listOf("垃圾:Lājī", "要:yào", "分类:fēnlèi", "分开:fēnkāi", "投放:tóufàng"),
+        wordChips = listOf("要:yào", "分类:fēnlèi", "垃圾:Lājī", "分开:fēnkāi", "投放:tóufàng"),
         correctAnswer = "垃圾,要,分类,分开,投放",
         illustrationRes = 0,
         audioToSpeak = "垃圾要分类分开投放。"
@@ -140,7 +140,7 @@ val bab52Stage2Part1Exercises = listOf(
         targetTranslation = "Rapat berakhir tepat pukul lima.",
         targetHanzi = "会议 五点 准时 结束 了",
         targetPinyin = "Huìyì wǔdiǎn zhǔnshí jiéshù le",
-        wordChips = listOf("会议:Huìyì", "五点:wǔdiǎn", "准时:zhǔnshí", "结束:jiéshù", "了:le"),
+        wordChips = listOf("准时:zhǔnshí", "五点:wǔdiǎn", "会议:Huìyì", "了:le", "结束:jiéshù"),
         correctAnswer = "会议,五点,准时,结束,了",
         audioToSpeak = "会议五点准时结束了。"
     )
@@ -255,7 +255,7 @@ val bab52Stage2Part2Exercises = listOf(
         targetPinyin = "Xǐyīfu shíshēnsè héqiǎnsè yīwùzuìhǎo fēnkāixǐ yǐmiǎnchuànsè",
         targetTranslation = "Saat mencuci pakaian, warna gelap dan terang sebaiknya dipisahkan agar tidak luntur.",
         sentenceWithBlank = "Saat mencuci pakaian, warna gelap dan terang sebaiknya dipisahkan agar tidak luntur. (arti 结束 = ________)",
-        options = listOf("selesai", "partikel disposisi bǎ", "oleh (penanda pasif)", "berubah menjadi"),
+        options = listOf("oleh (penanda pasif)", "berubah menjadi", "selesai", "partikel disposisi bǎ"),
         correctAnswer = "selesai",
         audioToSpeak = "洗衣服时深色和浅色衣物最好分开洗以免串色。"
     ),
@@ -266,7 +266,7 @@ val bab52Stage2Part2Exercises = listOf(
         targetTranslation = "Saat mencuci pakaian, warna gelap dan terang sebaiknya dipisahkan agar tidak luntur.",
         targetHanzi = "洗衣服 时深色 和浅色 衣物最好 分开洗 以免串色",
         targetPinyin = "Xǐyīfu shíshēnsè héqiǎnsè yīwùzuìhǎo fēnkāixǐ yǐmiǎnchuànsè",
-        wordChips = listOf("洗衣服:Xǐyīfu", "时深色:shíshēnsè", "和浅色:héqiǎnsè", "衣物最好:yīwùzuìhǎo", "分开洗:fēnkāixǐ", "以免串色:yǐmiǎnchuànsè"),
+        wordChips = listOf("以免串色:yǐmiǎnchuànsè", "衣物最好:yīwùzuìhǎo", "洗衣服:Xǐyīfu", "和浅色:héqiǎnsè", "时深色:shíshēnsè", "分开洗:fēnkāixǐ"),
         correctAnswer = "洗衣服,时深色,和浅色,衣物最好,分开洗,以免串色",
         illustrationRes = 0,
         audioToSpeak = "洗衣服时深色和浅色衣物最好分开洗以免串色。"
@@ -278,7 +278,7 @@ val bab52Stage2Part2Exercises = listOf(
         targetTranslation = "Sebesar apa pun tantangan yang ditemui, kita harus tetap percaya diri menghadapinya.",
         targetHanzi = "无论遇到 多大的 挑战我们 都要保持 信心积极 面对",
         targetPinyin = "Wúlùnyùdào duōdàde tiǎozhànwǒmen dōuyàobǎochí xìnxīnjījí miànduì",
-        wordChips = listOf("无论遇到:Wúlùnyùdào", "多大的:duōdàde", "挑战我们:tiǎozhànwǒmen", "都要保持:dōuyàobǎochí", "信心积极:xìnxīnjījí", "面对:miànduì"),
+        wordChips = listOf("无论遇到:Wúlùnyùdào", "多大的:duōdàde", "挑战我们:tiǎozhànwǒmen", "信心积极:xìnxīnjījí", "面对:miànduì", "都要保持:dōuyàobǎochí"),
         correctAnswer = "无论遇到,多大的,挑战我们,都要保持,信心积极,面对",
         audioToSpeak = "无论遇到多大的挑战我们都要保持信心积极面对。"
     )

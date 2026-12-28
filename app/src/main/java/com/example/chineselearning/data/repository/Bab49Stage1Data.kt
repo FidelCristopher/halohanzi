@@ -117,7 +117,7 @@ val bab49Stage1Part1Exercises = listOf(
         targetPinyin = "Bàngwǎn qǐfēng le hěn liángkuai",
         targetTranslation = "Sore hari angin bertiup terasa sangat sejuk.",
         sentenceWithBlank = "Sore hari angin bertiup terasa sangat sejuk. (arti 风 = ________)",
-        options = listOf("angin", "bertiup kencang", "sejuk", "musim semi"),
+        options = listOf("musim semi", "sejuk", "angin", "bertiup kencang"),
         correctAnswer = "angin",
         audioToSpeak = "傍晚起风了很凉快。"
     ),
@@ -128,7 +128,7 @@ val bab49Stage1Part1Exercises = listOf(
         targetTranslation = "Sore hari angin bertiup terasa sangat sejuk.",
         targetHanzi = "傍晚 起风 了 很 凉快",
         targetPinyin = "Bàngwǎn qǐfēng le hěn liángkuai",
-        wordChips = listOf("傍晚:Bàngwǎn", "起风:qǐfēng", "了:le", "很:hěn", "凉快:liángkuai"),
+        wordChips = listOf("了:le", "很:hěn", "凉快:liángkuai", "傍晚:Bàngwǎn", "起风:qǐfēng"),
         correctAnswer = "傍晚,起风,了,很,凉快",
         illustrationRes = 0,
         audioToSpeak = "傍晚起风了很凉快。"
@@ -140,7 +140,7 @@ val bab49Stage1Part1Exercises = listOf(
         targetTranslation = "Di luar angin bertiup kencang, tutup jendela yuk.",
         targetHanzi = "外面 刮大 风了 关窗 吧",
         targetPinyin = "Wàimiàn guādà fēngle guānchuāng ba",
-        wordChips = listOf("外面:Wàimiàn", "刮大:guādà", "风了:fēngle", "关窗:guānchuāng", "吧:ba"),
+        wordChips = listOf("关窗:guānchuāng", "外面:Wàimiàn", "刮大:guādà", "风了:fēngle", "吧:ba"),
         correctAnswer = "外面,刮大,风了,关窗,吧",
         audioToSpeak = "外面刮大风了关窗吧。"
     )
@@ -255,7 +255,7 @@ val bab49Stage1Part2Exercises = listOf(
         targetPinyin = "Yìchǎngzhènyǔ guòhòu mēnrède kōngqìdùnshí biàndefēicháng liángkuai",
         targetTranslation = "Setelah hujan deras sebentar, udara yang gerah langsung terasa sangat sejuk.",
         sentenceWithBlank = "Setelah hujan deras sebentar, udara yang gerah langsung terasa sangat sejuk. (arti 刮 = ________)",
-        options = listOf("bertiup kencang", "angin", "sejuk", "musim semi"),
+        options = listOf("sejuk", "angin", "bertiup kencang", "musim semi"),
         correctAnswer = "bertiup kencang",
         audioToSpeak = "一场阵雨过后闷热的空气顿时变得非常凉快。"
     ),
@@ -266,7 +266,7 @@ val bab49Stage1Part2Exercises = listOf(
         targetTranslation = "Setelah hujan deras sebentar, udara yang gerah langsung terasa sangat sejuk.",
         targetHanzi = "一场阵雨 过后 闷热的 空气顿时 变得非常 凉快",
         targetPinyin = "Yìchǎngzhènyǔ guòhòu mēnrède kōngqìdùnshí biàndefēicháng liángkuai",
-        wordChips = listOf("一场阵雨:Yìchǎngzhènyǔ", "过后:guòhòu", "闷热的:mēnrède", "空气顿时:kōngqìdùnshí", "变得非常:biàndefēicháng", "凉快:liángkuai"),
+        wordChips = listOf("一场阵雨:Yìchǎngzhènyǔ", "闷热的:mēnrède", "凉快:liángkuai", "变得非常:biàndefēicháng", "过后:guòhòu", "空气顿时:kōngqìdùnshí"),
         correctAnswer = "一场阵雨,过后,闷热的,空气顿时,变得非常,凉快",
         illustrationRes = 0,
         audioToSpeak = "一场阵雨过后闷热的空气顿时变得非常凉快。"
@@ -278,7 +278,7 @@ val bab49Stage1Part2Exercises = listOf(
         targetTranslation = "Prakiraan cuaca bilang malam ini angin kencang, keluar ingat pakai jaket.",
         targetHanzi = "天气预报说 今晚会刮 大风出门 记得 多穿件 外套",
         targetPinyin = "Tiānqìyùbàoshuō jīnwǎnhuìguā dàfēngchūmén jìde duōchuānjiàn wàitào",
-        wordChips = listOf("天气预报说:Tiānqìyùbàoshuō", "今晚会刮:jīnwǎnhuìguā", "大风出门:dàfēngchūmén", "记得:jìde", "多穿件:duōchuānjiàn", "外套:wàitào"),
+        wordChips = listOf("记得:jìde", "今晚会刮:jīnwǎnhuìguā", "多穿件:duōchuānjiàn", "外套:wàitào", "天气预报说:Tiānqìyùbàoshuō", "大风出门:dàfēngchūmén"),
         correctAnswer = "天气预报说,今晚会刮,大风出门,记得,多穿件,外套",
         audioToSpeak = "天气预报说今晚会刮大风出门记得多穿件外套。"
     )

@@ -117,7 +117,7 @@ val bab8Stage6Part1Exercises = listOf(
         targetPinyin = "Wǒ mǎi liǎng jiàn yīfu",
         targetTranslation = "Saya beli dua potong baju.",
         sentenceWithBlank = "Saya beli dua potong baju. (arti 件 = ________)",
-        options = listOf("helai", "membeli", "menjual", "barang"),
+        options = listOf("helai", "membeli", "barang", "menjual"),
         correctAnswer = "helai",
         audioToSpeak = "我买两件衣服。"
     ),
@@ -128,7 +128,7 @@ val bab8Stage6Part1Exercises = listOf(
         targetTranslation = "Saya beli dua potong baju.",
         targetHanzi = "我 买 两 件 衣服",
         targetPinyin = "Wǒ mǎi liǎng jiàn yīfu",
-        wordChips = listOf("我:Wǒ", "买:mǎi", "两:liǎng", "件:jiàn", "衣服:yīfu"),
+        wordChips = listOf("件:jiàn", "买:mǎi", "我:Wǒ", "衣服:yīfu", "两:liǎng"),
         correctAnswer = "我,买,两,件,衣服",
         illustrationRes = 0,
         audioToSpeak = "我买两件衣服。"
@@ -140,7 +140,7 @@ val bab8Stage6Part1Exercises = listOf(
         targetTranslation = "Ini ponsel baru saya.",
         targetHanzi = "这 是 我 新 手机",
         targetPinyin = "Zhè shì wǒ xīn shǒujī",
-        wordChips = listOf("这:Zhè", "是:shì", "我:wǒ", "新:xīn", "手机:shǒujī"),
+        wordChips = listOf("我:wǒ", "是:shì", "手机:shǒujī", "新:xīn", "这:Zhè"),
         correctAnswer = "这,是,我,新,手机",
         audioToSpeak = "这是我新手机。"
     )
@@ -255,7 +255,7 @@ val bab8Stage6Part2Exercises = listOf(
         targetPinyin = "Wǒxiǎng gěi māma mǎiyí jiànxīn wàitào",
         targetTranslation = "Saya ingin membelikan ibu satu potong jaket baru.",
         sentenceWithBlank = "Saya ingin membelikan ibu satu potong jaket baru. (arti 件 = ________)",
-        options = listOf("helai", "membeli", "menjual", "barang"),
+        options = listOf("barang", "menjual", "membeli", "helai"),
         correctAnswer = "helai",
         audioToSpeak = "我想给妈妈买一件新外套。"
     ),
@@ -266,7 +266,7 @@ val bab8Stage6Part2Exercises = listOf(
         targetTranslation = "Saya ingin membelikan ibu satu potong jaket baru.",
         targetHanzi = "我想 给 妈妈 买一 件新 外套",
         targetPinyin = "Wǒxiǎng gěi māma mǎiyí jiànxīn wàitào",
-        wordChips = listOf("我想:Wǒxiǎng", "给:gěi", "妈妈:māma", "买一:mǎiyí", "件新:jiànxīn", "外套:wàitào"),
+        wordChips = listOf("我想:Wǒxiǎng", "外套:wàitào", "妈妈:māma", "给:gěi", "买一:mǎiyí", "件新:jiànxīn"),
         correctAnswer = "我想,给,妈妈,买一,件新,外套",
         illustrationRes = 0,
         audioToSpeak = "我想给妈妈买一件新外套。"
@@ -278,7 +278,7 @@ val bab8Stage6Part2Exercises = listOf(
         targetTranslation = "Kemeja baru ini sangat nyaman dipakai.",
         targetHanzi = "这件新 衬衫 穿 起来 很 舒服",
         targetPinyin = "Zhèjiànxīn chènshān chuān qǐlái hěn shūfu",
-        wordChips = listOf("这件新:Zhèjiànxīn", "衬衫:chènshān", "穿:chuān", "起来:qǐlái", "很:hěn", "舒服:shūfu"),
+        wordChips = listOf("穿:chuān", "很:hěn", "衬衫:chènshān", "这件新:Zhèjiànxīn", "舒服:shūfu", "起来:qǐlái"),
         correctAnswer = "这件新,衬衫,穿,起来,很,舒服",
         audioToSpeak = "这件新衬衫穿起来很舒服。"
     )

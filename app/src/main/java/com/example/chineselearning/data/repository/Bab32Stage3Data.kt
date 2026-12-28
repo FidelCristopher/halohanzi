@@ -117,7 +117,7 @@ val bab32Stage3Part1Exercises = listOf(
         targetPinyin = "Xiǎotù de ěrduo chángchángde",
         targetTranslation = "Telinga kelinci kecil panjang-panjang.",
         sentenceWithBlank = "Telinga kelinci kecil panjang-panjang. (arti 耳朵 = ________)",
-        options = listOf("telinga", "pendek (tinggi)", "gemuk", "kurus"),
+        options = listOf("kurus", "pendek (tinggi)", "gemuk", "telinga"),
         correctAnswer = "telinga",
         audioToSpeak = "小兔的耳朵长长的。"
     ),
@@ -128,7 +128,7 @@ val bab32Stage3Part1Exercises = listOf(
         targetTranslation = "Telinga kelinci kecil panjang-panjang.",
         targetHanzi = "小兔 的 耳朵 长长的",
         targetPinyin = "Xiǎotù de ěrduo chángchángde",
-        wordChips = listOf("小兔:Xiǎotù", "的:de", "耳朵:ěrduo", "长长的:chángchángde"),
+        wordChips = listOf("的:de", "小兔:Xiǎotù", "长长的:chángchángde", "耳朵:ěrduo"),
         correctAnswer = "小兔,的,耳朵,长长的",
         illustrationRes = 0,
         audioToSpeak = "小兔的耳朵长长的。"
@@ -140,7 +140,7 @@ val bab32Stage3Part1Exercises = listOf(
         targetTranslation = "Pagi dan malam ingat gosok gigi teratur.",
         targetHanzi = "早晚 记得 按时 刷 牙",
         targetPinyin = "Zǎowǎn jìde ànshí shuā yá",
-        wordChips = listOf("早晚:Zǎowǎn", "记得:jìde", "按时:ànshí", "刷:shuā", "牙:yá"),
+        wordChips = listOf("按时:ànshí", "刷:shuā", "记得:jìde", "牙:yá", "早晚:Zǎowǎn"),
         correctAnswer = "早晚,记得,按时,刷,牙",
         audioToSpeak = "早晚记得按时刷牙。"
     )
@@ -255,7 +255,7 @@ val bab32Stage3Part2Exercises = listOf(
         targetPinyin = "Shǎochī tiánshí duōshuāyá cáinéng bǎohùhǎo yáchǐ",
         targetTranslation = "Kurangi makanan manis dan rajin sikat gigi agar gigi sehat.",
         sentenceWithBlank = "Kurangi makanan manis dan rajin sikat gigi agar gigi sehat. (arti 嘴 = ________)",
-        options = listOf("mulut", "pendek (tinggi)", "gemuk", "kurus"),
+        options = listOf("pendek (tinggi)", "mulut", "gemuk", "kurus"),
         correctAnswer = "mulut",
         audioToSpeak = "少吃甜食多刷牙才能保护好牙齿。"
     ),
@@ -266,7 +266,7 @@ val bab32Stage3Part2Exercises = listOf(
         targetTranslation = "Kurangi makanan manis dan rajin sikat gigi agar gigi sehat.",
         targetHanzi = "少吃 甜食 多刷牙 才能 保护好 牙齿",
         targetPinyin = "Shǎochī tiánshí duōshuāyá cáinéng bǎohùhǎo yáchǐ",
-        wordChips = listOf("少吃:Shǎochī", "甜食:tiánshí", "多刷牙:duōshuāyá", "才能:cáinéng", "保护好:bǎohùhǎo", "牙齿:yáchǐ"),
+        wordChips = listOf("少吃:Shǎochī", "多刷牙:duōshuāyá", "保护好:bǎohùhǎo", "甜食:tiánshí", "牙齿:yáchǐ", "才能:cáinéng"),
         correctAnswer = "少吃,甜食,多刷牙,才能,保护好,牙齿",
         illustrationRes = 0,
         audioToSpeak = "少吃甜食多刷牙才能保护好牙齿。"
@@ -278,7 +278,7 @@ val bab32Stage3Part2Exercises = listOf(
         targetTranslation = "Di mulut ia tak mengucapkannya, tapi di hati sangat berterima kasih.",
         targetHanzi = "他嘴 上没说 心里其实 非常 感谢 大家",
         targetPinyin = "Tāzuǐ shàngméishuō xīnlǐqíshí fēicháng gǎnxiè dàjiā",
-        wordChips = listOf("他嘴:Tāzuǐ", "上没说:shàngméishuō", "心里其实:xīnlǐqíshí", "非常:fēicháng", "感谢:gǎnxiè", "大家:dàjiā"),
+        wordChips = listOf("非常:fēicháng", "大家:dàjiā", "他嘴:Tāzuǐ", "心里其实:xīnlǐqíshí", "上没说:shàngméishuō", "感谢:gǎnxiè"),
         correctAnswer = "他嘴,上没说,心里其实,非常,感谢,大家",
         audioToSpeak = "他嘴上没说心里其实非常感谢大家。"
     )

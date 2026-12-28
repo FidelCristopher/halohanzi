@@ -117,7 +117,7 @@ val bab15Stage4Part1Exercises = listOf(
         targetPinyin = "Yǒu bùdǒng de jiù wèn",
         targetTranslation = "Kalau ada yang tidak paham langsung tanya.",
         sentenceWithBlank = "Kalau ada yang tidak paham langsung tanya. (arti 问 = ________)",
-        options = listOf("bertanya", "telepon", "ponsel", "halo (saat menelepon)"),
+        options = listOf("ponsel", "telepon", "halo (saat menelepon)", "bertanya"),
         correctAnswer = "bertanya",
         audioToSpeak = "有不懂的就问。"
     ),
@@ -128,7 +128,7 @@ val bab15Stage4Part1Exercises = listOf(
         targetTranslation = "Kalau ada yang tidak paham langsung tanya.",
         targetHanzi = "有 不懂 的 就 问",
         targetPinyin = "Yǒu bùdǒng de jiù wèn",
-        wordChips = listOf("有:Yǒu", "不懂:bùdǒng", "的:de", "就:jiù", "问:wèn"),
+        wordChips = listOf("的:de", "就:jiù", "有:Yǒu", "不懂:bùdǒng", "问:wèn"),
         correctAnswer = "有,不懂,的,就,问",
         illustrationRes = 0,
         audioToSpeak = "有不懂的就问。"
@@ -140,7 +140,7 @@ val bab15Stage4Part1Exercises = listOf(
         targetTranslation = "Anda mencari guru yang mana?",
         targetHanzi = "您 找 哪位 老师",
         targetPinyin = "Nín zhǎo nǎwèi lǎoshī",
-        wordChips = listOf("您:Nín", "找:zhǎo", "哪位:nǎwèi", "老师:lǎoshī"),
+        wordChips = listOf("老师:lǎoshī", "找:zhǎo", "哪位:nǎwèi", "您:Nín"),
         correctAnswer = "您,找,哪位,老师",
         audioToSpeak = "您找哪位老师。"
     )
@@ -255,7 +255,7 @@ val bab15Stage4Part2Exercises = listOf(
         targetPinyin = "Lǎoshī wǒyǒu yígè yǔfǎ wèntí xiǎngwènnín",
         targetTranslation = "Guru, saya punya satu pertanyaan tata bahasa untuk Anda.",
         sentenceWithBlank = "Guru, saya punya satu pertanyaan tata bahasa untuk Anda. (arti 问题 = ________)",
-        options = listOf("pertanyaan", "telepon", "ponsel", "halo (saat menelepon)"),
+        options = listOf("telepon", "halo (saat menelepon)", "pertanyaan", "ponsel"),
         correctAnswer = "pertanyaan",
         audioToSpeak = "老师我有一个语法问题想问您。"
     ),
@@ -266,7 +266,7 @@ val bab15Stage4Part2Exercises = listOf(
         targetTranslation = "Guru, saya punya satu pertanyaan tata bahasa untuk Anda.",
         targetHanzi = "老师 我有 一个 语法 问题 想问您",
         targetPinyin = "Lǎoshī wǒyǒu yígè yǔfǎ wèntí xiǎngwènnín",
-        wordChips = listOf("老师:Lǎoshī", "我有:wǒyǒu", "一个:yígè", "语法:yǔfǎ", "问题:wèntí", "想问您:xiǎngwènnín"),
+        wordChips = listOf("语法:yǔfǎ", "老师:Lǎoshī", "想问您:xiǎngwènnín", "问题:wèntí", "一个:yígè", "我有:wǒyǒu"),
         correctAnswer = "老师,我有,一个,语法,问题,想问您",
         illustrationRes = 0,
         audioToSpeak = "老师我有一个语法问题想问您。"
@@ -278,7 +278,7 @@ val bab15Stage4Part2Exercises = listOf(
         targetTranslation = "Terima kasih banyak atas bantuan ramah Anda.",
         targetHanzi = "谢谢 您的 热情 帮助 辛苦 了",
         targetPinyin = "Xièxie nínde rèqíng bāngzhù xīnkǔ le",
-        wordChips = listOf("谢谢:Xièxie", "您的:nínde", "热情:rèqíng", "帮助:bāngzhù", "辛苦:xīnkǔ", "了:le"),
+        wordChips = listOf("您的:nínde", "谢谢:Xièxie", "帮助:bāngzhù", "热情:rèqíng", "了:le", "辛苦:xīnkǔ"),
         correctAnswer = "谢谢,您的,热情,帮助,辛苦,了",
         audioToSpeak = "谢谢您的热情帮助辛苦了。"
     )

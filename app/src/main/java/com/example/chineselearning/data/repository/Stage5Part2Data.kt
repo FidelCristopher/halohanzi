@@ -15,7 +15,7 @@ val stage5Part2Exercises = listOf<Exercise>(
         staticLeadingText = "我们",
         staticLeadingPinyin = "Wǒmen",
         staticTrailingText = "。",
-        wordChips = listOf("是:shì", "邻居:línjū", "网友:wǎngyǒu", "同学:tóngxué"),
+        wordChips = listOf("是:shì", "邻居:línjū", "同学:tóngxué", "网友:wǎngyǒu"),
         correctAnswer = "是,邻居",
         audioToSpeak = "我们是邻居。"
     ),
@@ -30,7 +30,7 @@ val stage5Part2Exercises = listOf<Exercise>(
         targetHanzi = "你 是 我 的 网友 吗？",
         targetPinyin = "Nǐ shì wǒ de wǎngyǒu ma?",
         targetTranslation = "Apakah kamu teman onlineku?",
-        wordChips = listOf("你:nǐ", "是:shì", "我:wǒ", "的:de", "网友:wǎngyǒu", "吗:ma", "邻居:línjū", "同学:tóngxué", "老板:lǎobǎn"),
+        wordChips = listOf("吗:ma", "的:de", "我:wǒ", "邻居:línjū", "你:nǐ", "老板:lǎobǎn", "同学:tóngxué", "网友:wǎngyǒu", "是:shì"),
         correctAnswer = "你,是,我,的,网友,吗",
         audioToSpeak = "你是我的网友吗？"
     ),
@@ -46,7 +46,7 @@ val stage5Part2Exercises = listOf<Exercise>(
         staticLeadingText = "我 是 你的",
         staticLeadingPinyin = "Wǒ shì nǐ de",
         staticTrailingText = "。",
-        wordChips = listOf("老板:lǎobǎn", "邻居:línjū", "网友:wǎngyǒu"),
+        wordChips = listOf("网友:wǎngyǒu", "邻居:línjū", "老板:lǎobǎn"),
         correctAnswer = "老板",
         audioToSpeak = "我是你的老板。"
     ),
@@ -77,7 +77,7 @@ val stage5Part2Exercises = listOf<Exercise>(
         targetHanzi = "这 是 我 的 室友。",
         targetPinyin = "Zhè shì wǒ de shìyǒu.",
         targetTranslation = "Ini adalah teman sekamarku.",
-        wordChips = listOf("这:zhè", "是:shì", "我:wǒ", "的:de", "室友:shìyǒu", "那:nà", "网友:wǎngyǒu", "你:nǐ"),
+        wordChips = listOf("室友:shìyǒu", "那:nà", "你:nǐ", "这:zhè", "是:shì", "的:de", "网友:wǎngyǒu", "我:wǒ"),
         correctAnswer = "这,是,我,的,室友",
         audioToSpeak = "这是我的室友。"
     ),
@@ -91,7 +91,7 @@ val stage5Part2Exercises = listOf<Exercise>(
         targetTranslation = "Siapa kamu?",
         targetHanzi = "你 是 谁？",
         targetPinyin = "Nǐ shì shéi?",
-        wordChips = listOf("是:shì", "谁:shéi", "你:nǐ"),
+        wordChips = listOf("你:nǐ", "是:shì", "谁:shéi"),
         correctAnswer = "你,是,谁",
         audioToSpeak = "你是谁？"
     ),
@@ -107,7 +107,7 @@ val stage5Part2Exercises = listOf<Exercise>(
         staticLeadingText = "那 是 我们 的",
         staticLeadingPinyin = "Nà shì wǒmen de",
         staticTrailingText = "。",
-        wordChips = listOf("邻居:línjū", "同学:tóngxué", "老板:lǎobǎn"),
+        wordChips = listOf("老板:lǎobǎn", "同学:tóngxué", "邻居:línjū"),
         correctAnswer = "邻居",
         audioToSpeak = "那是我们的邻居。"
     ),
@@ -121,7 +121,7 @@ val stage5Part2Exercises = listOf<Exercise>(
         targetTranslation = "Apakah ini kamu?",
         targetHanzi = "这 是 你 吗？",
         targetPinyin = "Zhè shì nǐ ma?",
-        wordChips = listOf("这:zhè", "吗:ma", "你:nǐ", "是:shì"),
+        wordChips = listOf("这:zhè", "是:shì", "你:nǐ", "吗:ma"),
         correctAnswer = "这,是,你,吗",
         audioToSpeak = "这是你吗？"
     )

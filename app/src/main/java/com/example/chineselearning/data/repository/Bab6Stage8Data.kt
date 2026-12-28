@@ -117,7 +117,7 @@ val bab6Stage8Part1Exercises = listOf(
         targetPinyin = "Qǐng zuò zhè bǎ yǐzi",
         targetTranslation = "Silakan duduk di kursi ini.",
         sentenceWithBlank = "Silakan duduk di kursi ini. (arti 椅子 = ________)",
-        options = listOf("kursi", "ayah", "ibu", "kakak laki-laki"),
+        options = listOf("ayah", "ibu", "kursi", "kakak laki-laki"),
         correctAnswer = "kursi",
         audioToSpeak = "请坐这把椅子。"
     ),
@@ -128,7 +128,7 @@ val bab6Stage8Part1Exercises = listOf(
         targetTranslation = "Silakan duduk di kursi ini.",
         targetHanzi = "请 坐 这 把 椅子",
         targetPinyin = "Qǐng zuò zhè bǎ yǐzi",
-        wordChips = listOf("请:Qǐng", "坐:zuò", "这:zhè", "把:bǎ", "椅子:yǐzi"),
+        wordChips = listOf("这:zhè", "坐:zuò", "椅子:yǐzi", "请:Qǐng", "把:bǎ"),
         correctAnswer = "请,坐,这,把,椅子",
         illustrationRes = 0,
         audioToSpeak = "请坐这把椅子。"
@@ -140,7 +140,7 @@ val bab6Stage8Part1Exercises = listOf(
         targetTranslation = "Adik tahun ini lima tahun.",
         targetHanzi = "弟弟 今年 五 岁",
         targetPinyin = "Dìdi jīnnián wǔ suì",
-        wordChips = listOf("弟弟:Dìdi", "今年:jīnnián", "五:wǔ", "岁:suì"),
+        wordChips = listOf("弟弟:Dìdi", "岁:suì", "五:wǔ", "今年:jīnnián"),
         correctAnswer = "弟弟,今年,五,岁",
         audioToSpeak = "弟弟今年五岁。"
     )
@@ -255,7 +255,7 @@ val bab6Stage8Part2Exercises = listOf(
         targetPinyin = "Zhuōzi pángbiān fàngzhe liǎngbǎ mù yǐzi",
         targetTranslation = "Di samping meja ada dua kursi kayu.",
         sentenceWithBlank = "Di samping meja ada dua kursi kayu. (arti 椅子 = ________)",
-        options = listOf("kursi", "ayah", "ibu", "kakak laki-laki"),
+        options = listOf("kursi", "kakak laki-laki", "ayah", "ibu"),
         correctAnswer = "kursi",
         audioToSpeak = "桌子旁边放着两把木椅子。"
     ),
@@ -266,7 +266,7 @@ val bab6Stage8Part2Exercises = listOf(
         targetTranslation = "Di samping meja ada dua kursi kayu.",
         targetHanzi = "桌子 旁边 放着 两把 木 椅子",
         targetPinyin = "Zhuōzi pángbiān fàngzhe liǎngbǎ mù yǐzi",
-        wordChips = listOf("桌子:Zhuōzi", "旁边:pángbiān", "放着:fàngzhe", "两把:liǎngbǎ", "木:mù", "椅子:yǐzi"),
+        wordChips = listOf("木:mù", "桌子:Zhuōzi", "椅子:yǐzi", "旁边:pángbiān", "放着:fàngzhe", "两把:liǎngbǎ"),
         correctAnswer = "桌子,旁边,放着,两把,木,椅子",
         illustrationRes = 0,
         audioToSpeak = "桌子旁边放着两把木椅子。"
@@ -278,7 +278,7 @@ val bab6Stage8Part2Exercises = listOf(
         targetTranslation = "Adik laki-laki tahun ini baru genap lima tahun.",
         targetHanzi = "小 弟弟 今年 刚满 五 岁",
         targetPinyin = "Xiǎo dìdi jīnnián gāngmǎn wǔ suì",
-        wordChips = listOf("小:Xiǎo", "弟弟:dìdi", "今年:jīnnián", "刚满:gāngmǎn", "五:wǔ", "岁:suì"),
+        wordChips = listOf("岁:suì", "弟弟:dìdi", "小:Xiǎo", "今年:jīnnián", "刚满:gāngmǎn", "五:wǔ"),
         correctAnswer = "小,弟弟,今年,刚满,五,岁",
         audioToSpeak = "小弟弟今年刚满五岁。"
     )

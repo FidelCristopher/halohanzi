@@ -117,7 +117,7 @@ val bab55Stage7Part1Exercises = listOf(
         targetPinyin = "Měigèrén de xiǎngfǎ dōu bùtóng",
         targetTranslation = "Pemikiran setiap orang berbeda-beda.",
         sentenceWithBlank = "Pemikiran setiap orang berbeda-beda. (arti 不同 = ________)",
-        options = listOf("berbeda", "utama", "umumnya", "terus-menerus"),
+        options = listOf("umumnya", "berbeda", "utama", "terus-menerus"),
         correctAnswer = "berbeda",
         audioToSpeak = "每个人的想法都不同。"
     ),
@@ -128,7 +128,7 @@ val bab55Stage7Part1Exercises = listOf(
         targetTranslation = "Pemikiran setiap orang berbeda-beda.",
         targetHanzi = "每个人 的 想法 都 不同",
         targetPinyin = "Měigèrén de xiǎngfǎ dōu bùtóng",
-        wordChips = listOf("每个人:Měigèrén", "的:de", "想法:xiǎngfǎ", "都:dōu", "不同:bùtóng"),
+        wordChips = listOf("不同:bùtóng", "每个人:Měigèrén", "想法:xiǎngfǎ", "都:dōu", "的:de"),
         correctAnswer = "每个人,的,想法,都,不同",
         illustrationRes = 0,
         audioToSpeak = "每个人的想法都不同。"
@@ -140,7 +140,7 @@ val bab55Stage7Part1Exercises = listOf(
         targetTranslation = "Selain buku ini apakah kamu masih mau yang lain?",
         targetHanzi = "除了 这本 你还要 别的 吗",
         targetPinyin = "Chúle zhèběn nǐháiyào biéde ma",
-        wordChips = listOf("除了:Chúle", "这本:zhèběn", "你还要:nǐháiyào", "别的:biéde", "吗:ma"),
+        wordChips = listOf("别的:biéde", "吗:ma", "这本:zhèběn", "你还要:nǐháiyào", "除了:Chúle"),
         correctAnswer = "除了,这本,你还要,别的,吗",
         audioToSpeak = "除了这本你还要别的吗。"
     )
@@ -255,7 +255,7 @@ val bab55Stage7Part2Exercises = listOf(
         targetPinyin = "Zūnzhòngbùtóng wénhuàzhījiānde chāyìnéngràng shìjièbiànde gèngjiāfēngfù duōcǎi",
         targetTranslation = "Menghormati perbedaan antar budaya membuat dunia menjadi jauh lebih kaya warna.",
         sentenceWithBlank = "Menghormati perbedaan antar budaya membuat dunia menjadi jauh lebih kaya warna. (arti 不同 = ________)",
-        options = listOf("berbeda", "utama", "umumnya", "terus-menerus"),
+        options = listOf("utama", "terus-menerus", "berbeda", "umumnya"),
         correctAnswer = "berbeda",
         audioToSpeak = "尊重不同文化之间的差异能让世界变得更加丰富多彩。"
     ),
@@ -266,7 +266,7 @@ val bab55Stage7Part2Exercises = listOf(
         targetTranslation = "Menghormati perbedaan antar budaya membuat dunia menjadi jauh lebih kaya warna.",
         targetHanzi = "尊重不同 文化之间的 差异能让 世界变得 更加丰富 多彩",
         targetPinyin = "Zūnzhòngbùtóng wénhuàzhījiānde chāyìnéngràng shìjièbiànde gèngjiāfēngfù duōcǎi",
-        wordChips = listOf("尊重不同:Zūnzhòngbùtóng", "文化之间的:wénhuàzhījiānde", "差异能让:chāyìnéngràng", "世界变得:shìjièbiànde", "更加丰富:gèngjiāfēngfù", "多彩:duōcǎi"),
+        wordChips = listOf("尊重不同:Zūnzhòngbùtóng", "文化之间的:wénhuàzhījiānde", "更加丰富:gèngjiāfēngfù", "多彩:duōcǎi", "世界变得:shìjièbiànde", "差异能让:chāyìnéngràng"),
         correctAnswer = "尊重不同,文化之间的,差异能让,世界变得,更加丰富,多彩",
         illustrationRes = 0,
         audioToSpeak = "尊重不同文化之间的差异能让世界变得更加丰富多彩。"
@@ -278,7 +278,7 @@ val bab55Stage7Part2Exercises = listOf(
         targetTranslation = "Jika tidak ada masukan lain, rangkuman HSK 3 hari ini cukup sampai di sini.",
         targetHanzi = "如果没有 别的补充 意见今天的 HSK三级总 复习就到 这里",
         targetPinyin = "Rúguǒméiyǒu biédebǔchōng yìjiànjīntiānde HSKsānjízǒng fùxíjiùdào zhèlǐ",
-        wordChips = listOf("如果没有:Rúguǒméiyǒu", "别的补充:biédebǔchōng", "意见今天的:yìjiànjīntiānde", "HSK三级总:HSKsānjízǒng", "复习就到:fùxíjiùdào", "这里:zhèlǐ"),
+        wordChips = listOf("意见今天的:yìjiànjīntiānde", "复习就到:fùxíjiùdào", "这里:zhèlǐ", "如果没有:Rúguǒméiyǒu", "HSK三级总:HSKsānjízǒng", "别的补充:biédebǔchōng"),
         correctAnswer = "如果没有,别的补充,意见今天的,HSK三级总,复习就到,这里",
         audioToSpeak = "如果没有别的补充意见今天的HSK三级总复习就到这里。"
     )

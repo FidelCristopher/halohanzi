@@ -117,7 +117,7 @@ val bab16Stage5Part1Exercises = listOf(
         targetPinyin = "Tài wǎn le búyào áoyè",
         targetTranslation = "Sudah larut, jangan begadang.",
         sentenceWithBlank = "Sudah larut, jangan begadang. (arti 不要 = ________)",
-        options = listOf("jangan", "sakit", "berobat", "rumah sakit"),
+        options = listOf("sakit", "rumah sakit", "jangan", "berobat"),
         correctAnswer = "jangan",
         audioToSpeak = "太晚了不要熬夜。"
     ),
@@ -128,7 +128,7 @@ val bab16Stage5Part1Exercises = listOf(
         targetTranslation = "Sudah larut, jangan begadang.",
         targetHanzi = "太 晚 了 不要 熬夜",
         targetPinyin = "Tài wǎn le búyào áoyè",
-        wordChips = listOf("太:Tài", "晚:wǎn", "了:le", "不要:búyào", "熬夜:áoyè"),
+        wordChips = listOf("太:Tài", "了:le", "不要:búyào", "晚:wǎn", "熬夜:áoyè"),
         correctAnswer = "太,晚,了,不要,熬夜",
         illustrationRes = 0,
         audioToSpeak = "太晚了不要熬夜。"
@@ -140,7 +140,7 @@ val bab16Stage5Part1Exercises = listOf(
         targetTranslation = "Yang kamu katakan sangat benar.",
         targetHanzi = "你 说 得 很 对",
         targetPinyin = "Nǐ shuō de hěn duì",
-        wordChips = listOf("你:Nǐ", "说:shuō", "得:de", "很:hěn", "对:duì"),
+        wordChips = listOf("你:Nǐ", "很:hěn", "得:de", "对:duì", "说:shuō"),
         correctAnswer = "你,说,得,很,对",
         audioToSpeak = "你说得很对。"
     )
@@ -255,7 +255,7 @@ val bab16Stage5Part2Exercises = listOf(
         targetPinyin = "Shēngbìngshí búyào hē bīngshuǐ duōhē wēnshuǐ",
         targetTranslation = "Saat sakit jangan minum air es, perbanyak air hangat.",
         sentenceWithBlank = "Saat sakit jangan minum air es, perbanyak air hangat. (arti 不要 = ________)",
-        options = listOf("jangan", "sakit", "berobat", "rumah sakit"),
+        options = listOf("sakit", "berobat", "rumah sakit", "jangan"),
         correctAnswer = "jangan",
         audioToSpeak = "生病时不要喝冰水多喝温水。"
     ),
@@ -266,7 +266,7 @@ val bab16Stage5Part2Exercises = listOf(
         targetTranslation = "Saat sakit jangan minum air es, perbanyak air hangat.",
         targetHanzi = "生病时 不要 喝 冰水 多喝 温水",
         targetPinyin = "Shēngbìngshí búyào hē bīngshuǐ duōhē wēnshuǐ",
-        wordChips = listOf("生病时:Shēngbìngshí", "不要:búyào", "喝:hē", "冰水:bīngshuǐ", "多喝:duōhē", "温水:wēnshuǐ"),
+        wordChips = listOf("不要:búyào", "冰水:bīngshuǐ", "多喝:duōhē", "喝:hē", "生病时:Shēngbìngshí", "温水:wēnshuǐ"),
         correctAnswer = "生病时,不要,喝,冰水,多喝,温水",
         illustrationRes = 0,
         audioToSpeak = "生病时不要喝冰水多喝温水。"
@@ -278,7 +278,7 @@ val bab16Stage5Part2Exercises = listOf(
         targetTranslation = "Lari setiap hari sangat baik bagi kesehatan tubuh.",
         targetHanzi = "每天 跑步对 身体 健康 非常 好",
         targetPinyin = "Měitiān pǎobùduì shēntǐ jiànkāng fēicháng hǎo",
-        wordChips = listOf("每天:Měitiān", "跑步对:pǎobùduì", "身体:shēntǐ", "健康:jiànkāng", "非常:fēicháng", "好:hǎo"),
+        wordChips = listOf("身体:shēntǐ", "健康:jiànkāng", "每天:Měitiān", "好:hǎo", "跑步对:pǎobùduì", "非常:fēicháng"),
         correctAnswer = "每天,跑步对,身体,健康,非常,好",
         audioToSpeak = "每天跑步对身体健康非常好。"
     )

@@ -117,7 +117,7 @@ val bab18Stage6Part1Exercises = listOf(
         targetPinyin = "Zhè zuò shān fēicháng gāo",
         targetTranslation = "Gunung ini sangat tinggi.",
         sentenceWithBlank = "Gunung ini sangat tinggi. (arti 高 = ________)",
-        options = listOf("tinggi", "warna", "warna merah", "warna putih"),
+        options = listOf("warna putih", "tinggi", "warna merah", "warna"),
         correctAnswer = "tinggi",
         audioToSpeak = "这座山非常高。"
     ),
@@ -128,7 +128,7 @@ val bab18Stage6Part1Exercises = listOf(
         targetTranslation = "Gunung ini sangat tinggi.",
         targetHanzi = "这 座 山 非常 高",
         targetPinyin = "Zhè zuò shān fēicháng gāo",
-        wordChips = listOf("这:Zhè", "座:zuò", "山:shān", "非常:fēicháng", "高:gāo"),
+        wordChips = listOf("非常:fēicháng", "山:shān", "这:Zhè", "座:zuò", "高:gāo"),
         correctAnswer = "这,座,山,非常,高",
         illustrationRes = 0,
         audioToSpeak = "这座山非常高。"
@@ -140,7 +140,7 @@ val bab18Stage6Part1Exercises = listOf(
         targetTranslation = "Rambut kakak perempuan sangat panjang.",
         targetHanzi = "姐姐 的 头发 很 长",
         targetPinyin = "Jiějie de tóufa hěn cháng",
-        wordChips = listOf("姐姐:Jiějie", "的:de", "头发:tóufa", "很:hěn", "长:cháng"),
+        wordChips = listOf("姐姐:Jiějie", "很:hěn", "长:cháng", "的:de", "头发:tóufa"),
         correctAnswer = "姐姐,的,头发,很,长",
         audioToSpeak = "姐姐的头发很长。"
     )
@@ -255,7 +255,7 @@ val bab18Stage6Part2Exercises = listOf(
         targetPinyin = "Shìzhōngxīn xīnjiànle jǐzuò hěngāo de dàlóu",
         targetTranslation = "Di pusat kota baru dibangun beberapa gedung sangat tinggi.",
         sentenceWithBlank = "Di pusat kota baru dibangun beberapa gedung sangat tinggi. (arti 高 = ________)",
-        options = listOf("tinggi", "warna", "warna merah", "warna putih"),
+        options = listOf("warna merah", "tinggi", "warna putih", "warna"),
         correctAnswer = "tinggi",
         audioToSpeak = "市中心新建了几座很高的大楼。"
     ),
@@ -266,7 +266,7 @@ val bab18Stage6Part2Exercises = listOf(
         targetTranslation = "Di pusat kota baru dibangun beberapa gedung sangat tinggi.",
         targetHanzi = "市中心 新建了 几座 很高 的 大楼",
         targetPinyin = "Shìzhōngxīn xīnjiànle jǐzuò hěngāo de dàlóu",
-        wordChips = listOf("市中心:Shìzhōngxīn", "新建了:xīnjiànle", "几座:jǐzuò", "很高:hěngāo", "的:de", "大楼:dàlóu"),
+        wordChips = listOf("几座:jǐzuò", "很高:hěngāo", "市中心:Shìzhōngxīn", "的:de", "新建了:xīnjiànle", "大楼:dàlóu"),
         correctAnswer = "市中心,新建了,几座,很高,的,大楼",
         illustrationRes = 0,
         audioToSpeak = "市中心新建了几座很高的大楼。"
@@ -278,7 +278,7 @@ val bab18Stage6Part2Exercises = listOf(
         targetTranslation = "Sungai ini sangat panjang, melintasi beberapa kota.",
         targetHanzi = "这条 河很长 流过 好 几个 城市",
         targetPinyin = "Zhètiáo héhěncháng liúguò hǎo jǐgè chéngshì",
-        wordChips = listOf("这条:Zhètiáo", "河很长:héhěncháng", "流过:liúguò", "好:hǎo", "几个:jǐgè", "城市:chéngshì"),
+        wordChips = listOf("城市:chéngshì", "流过:liúguò", "好:hǎo", "这条:Zhètiáo", "几个:jǐgè", "河很长:héhěncháng"),
         correctAnswer = "这条,河很长,流过,好,几个,城市",
         audioToSpeak = "这条河很长流过好几个城市。"
     )

@@ -117,7 +117,7 @@ val bab8Stage5Part1Exercises = listOf(
         targetPinyin = "Zhè gè tài guì le",
         targetTranslation = "Ini terlalu mahal.",
         sentenceWithBlank = "Ini terlalu mahal. (arti 太 = ________)",
-        options = listOf("terlalu", "membeli", "menjual", "barang"),
+        options = listOf("menjual", "membeli", "barang", "terlalu"),
         correctAnswer = "terlalu",
         audioToSpeak = "这个太贵了。"
     ),
@@ -128,7 +128,7 @@ val bab8Stage5Part1Exercises = listOf(
         targetTranslation = "Ini terlalu mahal.",
         targetHanzi = "这 个 太 贵 了",
         targetPinyin = "Zhè gè tài guì le",
-        wordChips = listOf("这:Zhè", "个:gè", "太:tài", "贵:guì", "了:le"),
+        wordChips = listOf("了:le", "个:gè", "太:tài", "贵:guì", "这:Zhè"),
         correctAnswer = "这,个,太,贵,了",
         illustrationRes = 0,
         audioToSpeak = "这个太贵了。"
@@ -140,7 +140,7 @@ val bab8Stage5Part1Exercises = listOf(
         targetTranslation = "Hari ini pakai baju apa?",
         targetHanzi = "今天 穿 什么 衣服",
         targetPinyin = "Jīntiān chuān shénme yīfu",
-        wordChips = listOf("今天:Jīntiān", "穿:chuān", "什么:shénme", "衣服:yīfu"),
+        wordChips = listOf("穿:chuān", "今天:Jīntiān", "什么:shénme", "衣服:yīfu"),
         correctAnswer = "今天,穿,什么,衣服",
         audioToSpeak = "今天穿什么衣服。"
     )
@@ -255,7 +255,7 @@ val bab8Stage5Part2Exercises = listOf(
         targetPinyin = "Zhèjiàn yīfutài hǎokàn lewǒ xiǎng shìchuān",
         targetTranslation = "Baju ini bagus sekali, saya ingin mencobanya.",
         sentenceWithBlank = "Baju ini bagus sekali, saya ingin mencobanya. (arti 衣服 = ________)",
-        options = listOf("pakaian", "membeli", "menjual", "barang"),
+        options = listOf("membeli", "pakaian", "barang", "menjual"),
         correctAnswer = "pakaian",
         audioToSpeak = "这件衣服太好看了我想试穿。"
     ),
@@ -266,7 +266,7 @@ val bab8Stage5Part2Exercises = listOf(
         targetTranslation = "Baju ini bagus sekali, saya ingin mencobanya.",
         targetHanzi = "这件 衣服太 好看 了我 想 试穿",
         targetPinyin = "Zhèjiàn yīfutài hǎokàn lewǒ xiǎng shìchuān",
-        wordChips = listOf("这件:Zhèjiàn", "衣服太:yīfutài", "好看:hǎokàn", "了我:lewǒ", "想:xiǎng", "试穿:shìchuān"),
+        wordChips = listOf("试穿:shìchuān", "想:xiǎng", "衣服太:yīfutài", "这件:Zhèjiàn", "好看:hǎokàn", "了我:lewǒ"),
         correctAnswer = "这件,衣服太,好看,了我,想,试穿",
         illustrationRes = 0,
         audioToSpeak = "这件衣服太好看了我想试穿。"
@@ -278,7 +278,7 @@ val bab8Stage5Part2Exercises = listOf(
         targetTranslation = "Di luar agak dingin, pakailah satu lapis baju lagi.",
         targetHanzi = "外面 有点儿 冷多 穿一 件 衣服",
         targetPinyin = "Wàimiàn yǒudiǎnr lěngduō chuānyí jiàn yīfu",
-        wordChips = listOf("外面:Wàimiàn", "有点儿:yǒudiǎnr", "冷多:lěngduō", "穿一:chuānyí", "件:jiàn", "衣服:yīfu"),
+        wordChips = listOf("衣服:yīfu", "冷多:lěngduō", "外面:Wàimiàn", "件:jiàn", "有点儿:yǒudiǎnr", "穿一:chuānyí"),
         correctAnswer = "外面,有点儿,冷多,穿一,件,衣服",
         audioToSpeak = "外面有点儿冷多穿一件衣服。"
     )

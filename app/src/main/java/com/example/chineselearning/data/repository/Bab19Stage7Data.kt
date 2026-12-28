@@ -117,7 +117,7 @@ val bab19Stage7Part1Exercises = listOf(
         targetPinyin = "Píngguǒ yǐjīng xǐ gānjìng le",
         targetTranslation = "Apelnya sudah dicuci bersih.",
         sentenceWithBlank = "Apelnya sudah dicuci bersih. (arti 洗 = ________)",
-        options = listOf("mencuci", "rumah makan", "memesan (makanan)", "daging"),
+        options = listOf("rumah makan", "memesan (makanan)", "mencuci", "daging"),
         correctAnswer = "mencuci",
         audioToSpeak = "苹果已经洗干净了。"
     ),
@@ -128,7 +128,7 @@ val bab19Stage7Part1Exercises = listOf(
         targetTranslation = "Apelnya sudah dicuci bersih.",
         targetHanzi = "苹果 已经 洗 干净 了",
         targetPinyin = "Píngguǒ yǐjīng xǐ gānjìng le",
-        wordChips = listOf("苹果:Píngguǒ", "已经:yǐjīng", "洗:xǐ", "干净:gānjìng", "了:le"),
+        wordChips = listOf("了:le", "干净:gānjìng", "洗:xǐ", "苹果:Píngguǒ", "已经:yǐjīng"),
         correctAnswer = "苹果,已经,洗,干净,了",
         illustrationRes = 0,
         audioToSpeak = "苹果已经洗干净了。"
@@ -140,7 +140,7 @@ val bab19Stage7Part1Exercises = listOf(
         targetTranslation = "Permisi, toilet ada di sebelah mana?",
         targetHanzi = "请问 洗手间 在 哪边",
         targetPinyin = "Qǐngwèn xǐshǒujiān zài nǎbiān",
-        wordChips = listOf("请问:Qǐngwèn", "洗手间:xǐshǒujiān", "在:zài", "哪边:nǎbiān"),
+        wordChips = listOf("在:zài", "洗手间:xǐshǒujiān", "请问:Qǐngwèn", "哪边:nǎbiān"),
         correctAnswer = "请问,洗手间,在,哪边",
         audioToSpeak = "请问洗手间在哪边。"
     )
@@ -255,7 +255,7 @@ val bab19Stage7Part2Exercises = listOf(
         targetPinyin = "Wǎnfàn hòuwǒ bāng māma yìqǐ xǐwǎn",
         targetTranslation = "Setelah makan malam saya membantu ibu mencuci piring.",
         sentenceWithBlank = "Setelah makan malam saya membantu ibu mencuci piring. (arti 洗 = ________)",
-        options = listOf("mencuci", "rumah makan", "memesan (makanan)", "daging"),
+        options = listOf("mencuci", "memesan (makanan)", "rumah makan", "daging"),
         correctAnswer = "mencuci",
         audioToSpeak = "晚饭后我帮妈妈一起洗碗。"
     ),
@@ -266,7 +266,7 @@ val bab19Stage7Part2Exercises = listOf(
         targetTranslation = "Setelah makan malam saya membantu ibu mencuci piring.",
         targetHanzi = "晚饭 后我 帮 妈妈 一起 洗碗",
         targetPinyin = "Wǎnfàn hòuwǒ bāng māma yìqǐ xǐwǎn",
-        wordChips = listOf("晚饭:Wǎnfàn", "后我:hòuwǒ", "帮:bāng", "妈妈:māma", "一起:yìqǐ", "洗碗:xǐwǎn"),
+        wordChips = listOf("妈妈:māma", "洗碗:xǐwǎn", "晚饭:Wǎnfàn", "后我:hòuwǒ", "一起:yìqǐ", "帮:bāng"),
         correctAnswer = "晚饭,后我,帮,妈妈,一起,洗碗",
         illustrationRes = 0,
         audioToSpeak = "晚饭后我帮妈妈一起洗碗。"
@@ -278,7 +278,7 @@ val bab19Stage7Part2Exercises = listOf(
         targetTranslation = "Toilet rumah makan tepat ada di lantai dua sebelah kiri.",
         targetHanzi = "饭馆 的 洗手间 就在 二楼 左边",
         targetPinyin = "Fànguǎn de xǐshǒujiān jiùzài èrlóu zuǒbiān",
-        wordChips = listOf("饭馆:Fànguǎn", "的:de", "洗手间:xǐshǒujiān", "就在:jiùzài", "二楼:èrlóu", "左边:zuǒbiān"),
+        wordChips = listOf("洗手间:xǐshǒujiān", "二楼:èrlóu", "就在:jiùzài", "的:de", "饭馆:Fànguǎn", "左边:zuǒbiān"),
         correctAnswer = "饭馆,的,洗手间,就在,二楼,左边",
         audioToSpeak = "饭馆的洗手间就在二楼左边。"
     )

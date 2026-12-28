@@ -117,7 +117,7 @@ val bab23Stage3Part1Exercises = listOf(
         targetPinyin = "Wǒ mǎihǎo wǎngfǎn jīpiào le",
         targetTranslation = "Saya sudah membeli tiket pesawat pulang-pergi.",
         sentenceWithBlank = "Saya sudah membeli tiket pesawat pulang-pergi. (arti 机票 = ________)",
-        options = listOf("tiket pesawat", "berwisata", "luar negeri", "pergi ke luar negeri"),
+        options = listOf("berwisata", "luar negeri", "tiket pesawat", "pergi ke luar negeri"),
         correctAnswer = "tiket pesawat",
         audioToSpeak = "我买好往返机票了。"
     ),
@@ -128,7 +128,7 @@ val bab23Stage3Part1Exercises = listOf(
         targetTranslation = "Saya sudah membeli tiket pesawat pulang-pergi.",
         targetHanzi = "我 买好 往返 机票 了",
         targetPinyin = "Wǒ mǎihǎo wǎngfǎn jīpiào le",
-        wordChips = listOf("我:Wǒ", "买好:mǎihǎo", "往返:wǎngfǎn", "机票:jīpiào", "了:le"),
+        wordChips = listOf("我:Wǒ", "了:le", "买好:mǎihǎo", "往返:wǎngfǎn", "机票:jīpiào"),
         correctAnswer = "我,买好,往返,机票,了",
         illustrationRes = 0,
         audioToSpeak = "我买好往返机票了。"
@@ -140,7 +140,7 @@ val bab23Stage3Part1Exercises = listOf(
         targetTranslation = "Pesawat lepas landas tepat waktu.",
         targetHanzi = "飞机 准时 起 飞 了",
         targetPinyin = "Fēijī zhǔnshí qǐ fēi le",
-        wordChips = listOf("飞机:Fēijī", "准时:zhǔnshí", "起:qǐ", "飞:fēi", "了:le"),
+        wordChips = listOf("准时:zhǔnshí", "飞:fēi", "起:qǐ", "飞机:Fēijī", "了:le"),
         correctAnswer = "飞机,准时,起,飞,了",
         audioToSpeak = "飞机准时起飞了。"
     )
@@ -255,7 +255,7 @@ val bab23Stage3Part2Exercises = listOf(
         targetPinyin = "Tíqián yígè yuèdìng jīpiàohuì piányi bùshǎo",
         targetTranslation = "Pesan tiket pesawat sebulan sebelumnya jauh lebih murah.",
         sentenceWithBlank = "Pesan tiket pesawat sebulan sebelumnya jauh lebih murah. (arti 机票 = ________)",
-        options = listOf("tiket pesawat", "berwisata", "luar negeri", "pergi ke luar negeri"),
+        options = listOf("tiket pesawat", "pergi ke luar negeri", "luar negeri", "berwisata"),
         correctAnswer = "tiket pesawat",
         audioToSpeak = "提前一个月订机票会便宜不少。"
     ),
@@ -266,7 +266,7 @@ val bab23Stage3Part2Exercises = listOf(
         targetTranslation = "Pesan tiket pesawat sebulan sebelumnya jauh lebih murah.",
         targetHanzi = "提前 一个 月订 机票会 便宜 不少",
         targetPinyin = "Tíqián yígè yuèdìng jīpiàohuì piányi bùshǎo",
-        wordChips = listOf("提前:Tíqián", "一个:yígè", "月订:yuèdìng", "机票会:jīpiàohuì", "便宜:piányi", "不少:bùshǎo"),
+        wordChips = listOf("一个:yígè", "月订:yuèdìng", "提前:Tíqián", "不少:bùshǎo", "便宜:piányi", "机票会:jīpiàohuì"),
         correctAnswer = "提前,一个,月订,机票会,便宜,不少",
         illustrationRes = 0,
         audioToSpeak = "提前一个月订机票会便宜不少。"
@@ -278,7 +278,7 @@ val bab23Stage3Part2Exercises = listOf(
         targetTranslation = "Terbang dari Jakarta ke Beijing butuh sekitar tujuh jam.",
         targetHanzi = "从 雅加达 飞北京 大约 需要七 小时",
         targetPinyin = "Cóng Yǎjiādá fēiBěijīng dàyuē xūyàoqī xiǎoshí",
-        wordChips = listOf("从:Cóng", "雅加达:Yǎjiādá", "飞北京:fēiBěijīng", "大约:dàyuē", "需要七:xūyàoqī", "小时:xiǎoshí"),
+        wordChips = listOf("从:Cóng", "需要七:xūyàoqī", "小时:xiǎoshí", "雅加达:Yǎjiādá", "大约:dàyuē", "飞北京:fēiBěijīng"),
         correctAnswer = "从,雅加达,飞北京,大约,需要七,小时",
         audioToSpeak = "从雅加达飞北京大约需要七小时。"
     )

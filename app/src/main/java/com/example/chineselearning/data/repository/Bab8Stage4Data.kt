@@ -117,7 +117,7 @@ val bab8Stage4Part1Exercises = listOf(
         targetPinyin = "Yígòng duōshao qián ya",
         targetTranslation = "Semuanya total berapa ya?",
         sentenceWithBlank = "Semuanya total berapa ya? (arti 一共 = ________)",
-        options = listOf("total", "membeli", "menjual", "barang"),
+        options = listOf("menjual", "total", "membeli", "barang"),
         correctAnswer = "total",
         audioToSpeak = "一共多少钱呀。"
     ),
@@ -128,7 +128,7 @@ val bab8Stage4Part1Exercises = listOf(
         targetTranslation = "Semuanya total berapa ya?",
         targetHanzi = "一共 多少 钱 呀",
         targetPinyin = "Yígòng duōshao qián ya",
-        wordChips = listOf("一共:Yígòng", "多少:duōshao", "钱:qián", "呀:ya"),
+        wordChips = listOf("多少:duōshao", "呀:ya", "一共:Yígòng", "钱:qián"),
         correctAnswer = "一共,多少,钱,呀",
         illustrationRes = 0,
         audioToSpeak = "一共多少钱呀。"
@@ -140,7 +140,7 @@ val bab8Stage4Part1Exercises = listOf(
         targetTranslation = "Baju ini tidak mahal.",
         targetHanzi = "这 件 衣服 不 贵",
         targetPinyin = "Zhè jiàn yīfu bú guì",
-        wordChips = listOf("这:Zhè", "件:jiàn", "衣服:yīfu", "不:bú", "贵:guì"),
+        wordChips = listOf("衣服:yīfu", "不:bú", "件:jiàn", "这:Zhè", "贵:guì"),
         correctAnswer = "这,件,衣服,不,贵",
         audioToSpeak = "这件衣服不贵。"
     )
@@ -255,7 +255,7 @@ val bab8Stage4Part2Exercises = listOf(
         targetPinyin = "Zhèxiē shuǐguǒ yígòng sānshíbā kuài qián",
         targetTranslation = "Buah-buahan ini total tiga puluh delapan yuan.",
         sentenceWithBlank = "Buah-buahan ini total tiga puluh delapan yuan. (arti 贵 = ________)",
-        options = listOf("mahal", "membeli", "menjual", "barang"),
+        options = listOf("menjual", "mahal", "membeli", "barang"),
         correctAnswer = "mahal",
         audioToSpeak = "这些水果一共三十八块钱。"
     ),
@@ -266,7 +266,7 @@ val bab8Stage4Part2Exercises = listOf(
         targetTranslation = "Buah-buahan ini total tiga puluh delapan yuan.",
         targetHanzi = "这些 水果 一共 三十八 块 钱",
         targetPinyin = "Zhèxiē shuǐguǒ yígòng sānshíbā kuài qián",
-        wordChips = listOf("这些:Zhèxiē", "水果:shuǐguǒ", "一共:yígòng", "三十八:sānshíbā", "块:kuài", "钱:qián"),
+        wordChips = listOf("这些:Zhèxiē", "三十八:sānshíbā", "钱:qián", "块:kuài", "水果:shuǐguǒ", "一共:yígòng"),
         correctAnswer = "这些,水果,一共,三十八,块,钱",
         illustrationRes = 0,
         audioToSpeak = "这些水果一共三十八块钱。"
@@ -278,7 +278,7 @@ val bab8Stage4Part2Exercises = listOf(
         targetTranslation = "Beli buku online sedikit lebih murah daripada di toko buku.",
         targetHanzi = "网上 买书 比 书店 便宜 一点",
         targetPinyin = "Wǎngshàng mǎishū bǐ shūdiàn piányi yìdiǎn",
-        wordChips = listOf("网上:Wǎngshàng", "买书:mǎishū", "比:bǐ", "书店:shūdiàn", "便宜:piányi", "一点:yìdiǎn"),
+        wordChips = listOf("便宜:piányi", "买书:mǎishū", "网上:Wǎngshàng", "比:bǐ", "书店:shūdiàn", "一点:yìdiǎn"),
         correctAnswer = "网上,买书,比,书店,便宜,一点",
         audioToSpeak = "网上买书比书店便宜一点。"
     )

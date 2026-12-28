@@ -133,7 +133,7 @@ val bab123Stage6Part1Exercises = listOf(
         targetTranslation = "Anak-anak mengelilingi guru.",
         targetHanzi = "孩子 们 围绕 着 老师。",
         targetPinyin = "Háizi men wéirào zhe lǎoshī.",
-        wordChips = listOf("孩子:Háizi", "们:men", "围绕:wéirào", "着:zhe", "老师。:lǎoshī."),
+        wordChips = listOf("围绕:wéirào", "们:men", "老师。:lǎoshī.", "孩子:Háizi", "着:zhe"),
         correctAnswer = "孩子,们,围绕,着,老师。",
         audioToSpeak = "孩子们围绕着老师。"
     )
@@ -223,7 +223,7 @@ val bab123Stage6Part2Exercises = listOf(
         targetTranslation = "Semua berdiskusi lama seputar masalah ini.",
         targetHanzi = "大家 围绕 这个 问题 讨论了 很久。",
         targetPinyin = "Dàjiā wéirào zhège wèntí tǎolùnle hěnjiǔ.",
-        wordChips = listOf("大家:Dàjiā", "围绕:wéirào", "这个:zhège", "问题:wèntí", "讨论了:tǎolùnle", "很久。:hěnjiǔ."),
+        wordChips = listOf("大家:Dàjiā", "围绕:wéirào", "问题:wèntí", "讨论了:tǎolùnle", "很久。:hěnjiǔ.", "这个:zhège"),
         correctAnswer = "大家,围绕,这个,问题,讨论了,很久。",
         illustrationRes = 0,
         audioToSpeak = "大家围绕这个问题讨论了很久。"
@@ -236,7 +236,7 @@ val bab123Stage6Part2Exercises = listOf(
         targetTranslation = "Cuaca berubah mengikuti pergantian musim.",
         targetHanzi = "天气 随 季节的 变化 而 变化。",
         targetPinyin = "Tiānqì suí jìjiéde biànhuà ér biànhuà.",
-        wordChips = listOf("天气:Tiānqì", "随:suí", "季节的:jìjiéde", "变化:biànhuà", "而:ér", "变化。:biànhuà."),
+        wordChips = listOf("而:ér", "随:suí", "季节的:jìjiéde", "变化:biànhuà", "天气:Tiānqì", "变化。:biànhuà."),
         correctAnswer = "天气,随,季节的,变化,而,变化。",
         audioToSpeak = "天气随季节的变化而变化。"
     )

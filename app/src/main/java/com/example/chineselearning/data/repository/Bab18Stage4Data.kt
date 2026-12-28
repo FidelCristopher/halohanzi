@@ -117,7 +117,7 @@ val bab18Stage4Part1Exercises = listOf(
         targetPinyin = "Zhè tiáo jiē hěn rènao",
         targetTranslation = "Jalan ini sangat ramai.",
         sentenceWithBlank = "Jalan ini sangat ramai. (arti 条 = ________)",
-        options = listOf("helai", "warna", "warna merah", "warna putih"),
+        options = listOf("warna merah", "warna", "warna putih", "helai"),
         correctAnswer = "helai",
         audioToSpeak = "这条街很热闹。"
     ),
@@ -128,7 +128,7 @@ val bab18Stage4Part1Exercises = listOf(
         targetTranslation = "Jalan ini sangat ramai.",
         targetHanzi = "这 条 街 很 热闹",
         targetPinyin = "Zhè tiáo jiē hěn rènao",
-        wordChips = listOf("这:Zhè", "条:tiáo", "街:jiē", "很:hěn", "热闹:rènao"),
+        wordChips = listOf("热闹:rènao", "条:tiáo", "这:Zhè", "很:hěn", "街:jiē"),
         correctAnswer = "这,条,街,很,热闹",
         illustrationRes = 0,
         audioToSpeak = "这条街很热闹。"
@@ -140,7 +140,7 @@ val bab18Stage4Part1Exercises = listOf(
         targetTranslation = "Tas saya sangat ringan.",
         targetHanzi = "我 的 包 很 轻",
         targetPinyin = "Wǒ de bāo hěn qīng",
-        wordChips = listOf("我:Wǒ", "的:de", "包:bāo", "很:hěn", "轻:qīng"),
+        wordChips = listOf("包:bāo", "轻:qīng", "我:Wǒ", "的:de", "很:hěn"),
         correctAnswer = "我,的,包,很,轻",
         audioToSpeak = "我的包很轻。"
     )
@@ -255,7 +255,7 @@ val bab18Stage4Part2Exercises = listOf(
         targetPinyin = "Māma gěiwǒ zhīle yìtiáo nuǎnhuo wéijīn",
         targetTranslation = "Ibu merajutkan saya sehelai syal yang hangat.",
         sentenceWithBlank = "Ibu merajutkan saya sehelai syal yang hangat. (arti 条 = ________)",
-        options = listOf("helai", "warna", "warna merah", "warna putih"),
+        options = listOf("warna putih", "warna", "helai", "warna merah"),
         correctAnswer = "helai",
         audioToSpeak = "妈妈给我织了一条暖和围巾。"
     ),
@@ -266,7 +266,7 @@ val bab18Stage4Part2Exercises = listOf(
         targetTranslation = "Ibu merajutkan saya sehelai syal yang hangat.",
         targetHanzi = "妈妈 给我 织了 一条 暖和 围巾",
         targetPinyin = "Māma gěiwǒ zhīle yìtiáo nuǎnhuo wéijīn",
-        wordChips = listOf("妈妈:Māma", "给我:gěiwǒ", "织了:zhīle", "一条:yìtiáo", "暖和:nuǎnhuo", "围巾:wéijīn"),
+        wordChips = listOf("暖和:nuǎnhuo", "给我:gěiwǒ", "织了:zhīle", "一条:yìtiáo", "妈妈:Māma", "围巾:wéijīn"),
         correctAnswer = "妈妈,给我,织了,一条,暖和,围巾",
         illustrationRes = 0,
         audioToSpeak = "妈妈给我织了一条暖和围巾。"
@@ -278,7 +278,7 @@ val bab18Stage4Part2Exercises = listOf(
         targetTranslation = "Sebelum keluar cek dulu apakah ponsel ada di dalam tas.",
         targetHanzi = "出门 前请 检查 手机在 包里 吗",
         targetPinyin = "Chūmén qiánqǐng jiǎnchá shǒujīzài bāolǐ ma",
-        wordChips = listOf("出门:Chūmén", "前请:qiánqǐng", "检查:jiǎnchá", "手机在:shǒujīzài", "包里:bāolǐ", "吗:ma"),
+        wordChips = listOf("前请:qiánqǐng", "检查:jiǎnchá", "吗:ma", "手机在:shǒujīzài", "出门:Chūmén", "包里:bāolǐ"),
         correctAnswer = "出门,前请,检查,手机在,包里,吗",
         audioToSpeak = "出门前请检查手机在包里吗。"
     )

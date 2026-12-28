@@ -16,7 +16,7 @@ val stage2Part2Exercises = listOf<Exercise>(
         staticLeadingPinyin = "Wǒ de",
         staticTrailingText = "叫 王飞 。",
         staticTrailingPinyin = "jiào WángFēi",
-        wordChips = listOf("女朋友:nǚpéngyou", "男朋友:nánpéngyou", "朋友:péngyou", "同学:tóngxué"),
+        wordChips = listOf("同学:tóngxué", "朋友:péngyou", "女朋友:nǚpéngyou", "男朋友:nánpéngyou"),
         correctAnswer = "女朋友",
         audioToSpeak = "我的女朋友叫王飞。"
     ),
@@ -31,7 +31,7 @@ val stage2Part2Exercises = listOf<Exercise>(
         targetHanzi = "我 的 男朋友 是 我 的 同学。",
         targetPinyin = "Wǒ de nánpéngyou shì wǒ de tóngxué.",
         targetTranslation = "Pacar(L) saya adalah teman kelas saya.",
-        wordChips = listOf("我:wǒ", "的:de", "男朋友:nánpéngyou", "是:shì", "我:wǒ", "的:de", "同学:tóngxué", "不:bù", "女朋友:nǚpéngyou", "们:men"),
+        wordChips = listOf("我:wǒ", "同学:tóngxué", "不:bù", "是:shì", "们:men", "女朋友:nǚpéngyou", "我:wǒ", "男朋友:nánpéngyou", "的:de", "的:de"),
         correctAnswer = "我,的,男朋友,是,我,的,同学",
         audioToSpeak = "我的男朋友是我的同学。"
     ),
@@ -111,7 +111,7 @@ val stage2Part2Exercises = listOf<Exercise>(
         staticLeadingPinyin = "Wǒ",
         staticTrailingText = "医生 。",
         staticTrailingPinyin = "yīshēng",
-        wordChips = listOf("是:shì", "同学:tóngxué", "们:men", "不:bù", "的:de", "男朋友:nánpéngyou", "朋友:péngyou"),
+        wordChips = listOf("不:bù", "的:de", "是:shì", "同学:tóngxué", "朋友:péngyou", "们:men", "男朋友:nánpéngyou"),
         correctAnswer = "的,男朋友,是",
         audioToSpeak = "我的男朋友是医生。"
     ),
@@ -140,7 +140,7 @@ val stage2Part2Exercises = listOf<Exercise>(
         targetTranslation = "Dia(L) bukan pacar(L) saya.",
         targetHanzi = "他 不 是 我 的 男朋友。",
         targetPinyin = "Tā bú shì wǒ de nánpéngyou.",
-        wordChips = listOf("我:wǒ", "不:bù", "们:men", "的:de", "女朋友:nǚpéngyou", "他:tā", "是:shì", "同学:tóngxué", "男朋友:nánpéngyou"),
+        wordChips = listOf("我:wǒ", "不:bù", "们:men", "的:de", "男朋友:nánpéngyou", "是:shì", "他:tā", "女朋友:nǚpéngyou", "同学:tóngxué"),
         correctAnswer = "他,不,是,我,的,男朋友",
         audioToSpeak = "他不是我的男朋友。"
     )

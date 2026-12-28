@@ -117,7 +117,7 @@ val bab54Stage1Part1Exercises = listOf(
         targetPinyin = "Kāichē bìxū jì hǎo ānquándài",
         targetTranslation = "Menyetir wajib mengenakan sabuk pengaman dengan baik.",
         sentenceWithBlank = "Menyetir wajib mengenakan sabuk pengaman dengan baik. (arti 必须 = ________)",
-        options = listOf("harus", "seharusnya", "sepatutnya", "tentu saja"),
+        options = listOf("sepatutnya", "harus", "seharusnya", "tentu saja"),
         correctAnswer = "harus",
         audioToSpeak = "开车必须系好安全带。"
     ),
@@ -128,7 +128,7 @@ val bab54Stage1Part1Exercises = listOf(
         targetTranslation = "Menyetir wajib mengenakan sabuk pengaman dengan baik.",
         targetHanzi = "开车 必须 系 好 安全带",
         targetPinyin = "Kāichē bìxū jì hǎo ānquándài",
-        wordChips = listOf("开车:Kāichē", "必须:bìxū", "系:jì", "好:hǎo", "安全带:ānquándài"),
+        wordChips = listOf("开车:Kāichē", "必须:bìxū", "安全带:ānquándài", "好:hǎo", "系:jì"),
         correctAnswer = "开车,必须,系,好,安全带",
         illustrationRes = 0,
         audioToSpeak = "开车必须系好安全带。"
@@ -140,7 +140,7 @@ val bab54Stage1Part1Exercises = listOf(
         targetTranslation = "Waktu sudah tidak pagi lagi, kita seharusnya berangkat.",
         targetHanzi = "时间 不早了 我们 该走 了",
         targetPinyin = "Shíjiān bùzǎole wǒmen gāizǒu le",
-        wordChips = listOf("时间:Shíjiān", "不早了:bùzǎole", "我们:wǒmen", "该走:gāizǒu", "了:le"),
+        wordChips = listOf("该走:gāizǒu", "时间:Shíjiān", "了:le", "我们:wǒmen", "不早了:bùzǎole"),
         correctAnswer = "时间,不早了,我们,该走,了",
         audioToSpeak = "时间不早了我们该走了。"
     )
@@ -255,7 +255,7 @@ val bab54Stage1Part2Exercises = listOf(
         targetPinyin = "Zuòwéituánduì yìyuánwǒmen yīnggāizhǔdòng chéngdānzérèn hùxiāngpèihé zhīchí",
         targetTranslation = "Sebagai anggota tim kita seharusnya proaktif memikul tanggung jawab dan saling mendukung.",
         sentenceWithBlank = "Sebagai anggota tim kita seharusnya proaktif memikul tanggung jawab dan saling mendukung. (arti 应该 = ________)",
-        options = listOf("seharusnya", "harus", "sepatutnya", "tentu saja"),
+        options = listOf("sepatutnya", "tentu saja", "seharusnya", "harus"),
         correctAnswer = "seharusnya",
         audioToSpeak = "作为团队一员我们应该主动承担责任互相配合支持。"
     ),
@@ -266,7 +266,7 @@ val bab54Stage1Part2Exercises = listOf(
         targetTranslation = "Sebagai anggota tim kita seharusnya proaktif memikul tanggung jawab dan saling mendukung.",
         targetHanzi = "作为团队 一员我们 应该主动 承担责任 互相配合 支持",
         targetPinyin = "Zuòwéituánduì yìyuánwǒmen yīnggāizhǔdòng chéngdānzérèn hùxiāngpèihé zhīchí",
-        wordChips = listOf("作为团队:Zuòwéituánduì", "一员我们:yìyuánwǒmen", "应该主动:yīnggāizhǔdòng", "承担责任:chéngdānzérèn", "互相配合:hùxiāngpèihé", "支持:zhīchí"),
+        wordChips = listOf("承担责任:chéngdānzérèn", "应该主动:yīnggāizhǔdòng", "互相配合:hùxiāngpèihé", "作为团队:Zuòwéituánduì", "支持:zhīchí", "一员我们:yìyuánwǒmen"),
         correctAnswer = "作为团队,一员我们,应该主动,承担责任,互相配合,支持",
         illustrationRes = 0,
         audioToSpeak = "作为团队一员我们应该主动承担责任互相配合支持。"
@@ -278,7 +278,7 @@ val bab54Stage1Part2Exercises = listOf(
         targetTranslation = "Sebelum masuk laboratorium semua petugas wajib mematuhi aturan keselamatan kerja.",
         targetHanzi = "进入实验室 之前所有 人员都 必须严格 遵守安全 操作规范",
         targetPinyin = "Jìnrùshíyànshì zhīqiánsuǒyǒu rényuándōu bìxūyángé zūnshǒuānquán cāozuòguīfàn",
-        wordChips = listOf("进入实验室:Jìnrùshíyànshì", "之前所有:zhīqiánsuǒyǒu", "人员都:rényuándōu", "必须严格:bìxūyángé", "遵守安全:zūnshǒuānquán", "操作规范:cāozuòguīfàn"),
+        wordChips = listOf("之前所有:zhīqiánsuǒyǒu", "进入实验室:Jìnrùshíyànshì", "必须严格:bìxūyángé", "人员都:rényuándōu", "遵守安全:zūnshǒuānquán", "操作规范:cāozuòguīfàn"),
         correctAnswer = "进入实验室,之前所有,人员都,必须严格,遵守安全,操作规范",
         audioToSpeak = "进入实验室之前所有人员都必须严格遵守安全操作规范。"
     )

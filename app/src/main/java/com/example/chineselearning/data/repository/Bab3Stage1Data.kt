@@ -117,7 +117,7 @@ val bab3Stage1Part1Exercises = listOf(
         targetPinyin = "Wǒ yǒu yì běnshū",
         targetTranslation = "Saya punya satu buku.",
         sentenceWithBlank = "Saya punya satu buku. (arti 一 = ________)",
-        options = listOf("satu", "dua", "tiga", "empat"),
+        options = listOf("dua", "satu", "empat", "tiga"),
         correctAnswer = "satu",
         audioToSpeak = "我有一本书。"
     ),
@@ -128,7 +128,7 @@ val bab3Stage1Part1Exercises = listOf(
         targetTranslation = "Saya punya satu buku.",
         targetHanzi = "我 有 一 本书",
         targetPinyin = "Wǒ yǒu yì běnshū",
-        wordChips = listOf("我:Wǒ", "有:yǒu", "一:yì", "本书:běnshū"),
+        wordChips = listOf("我:Wǒ", "一:yì", "本书:běnshū", "有:yǒu"),
         correctAnswer = "我,有,一,本书",
         illustrationRes = 0,
         audioToSpeak = "我有一本书。"
@@ -140,7 +140,7 @@ val bab3Stage1Part1Exercises = listOf(
         targetTranslation = "Sekarang adalah bulan Februari.",
         targetHanzi = "现在 是 二 月",
         targetPinyin = "Xiànzài shì èr yuè",
-        wordChips = listOf("现在:Xiànzài", "是:shì", "二:èr", "月:yuè"),
+        wordChips = listOf("是:shì", "二:èr", "现在:Xiànzài", "月:yuè"),
         correctAnswer = "现在,是,二,月",
         audioToSpeak = "现在是二月。"
     )
@@ -255,7 +255,7 @@ val bab3Stage1Part2Exercises = listOf(
         targetPinyin = "Qǐnggěi wǒ lái yì bēi rèchá",
         targetTranslation = "Tolong beri saya secangkir teh hangat.",
         sentenceWithBlank = "Tolong beri saya secangkir teh hangat. (arti 一 = ________)",
-        options = listOf("satu", "dua", "tiga", "empat"),
+        options = listOf("empat", "dua", "tiga", "satu"),
         correctAnswer = "satu",
         audioToSpeak = "请给我来一杯热茶。"
     ),
@@ -266,7 +266,7 @@ val bab3Stage1Part2Exercises = listOf(
         targetTranslation = "Tolong beri saya secangkir teh hangat.",
         targetHanzi = "请给 我 来 一 杯 热茶",
         targetPinyin = "Qǐnggěi wǒ lái yì bēi rèchá",
-        wordChips = listOf("请给:Qǐnggěi", "我:wǒ", "来:lái", "一:yì", "杯:bēi", "热茶:rèchá"),
+        wordChips = listOf("来:lái", "杯:bēi", "请给:Qǐnggěi", "一:yì", "我:wǒ", "热茶:rèchá"),
         correctAnswer = "请给,我,来,一,杯,热茶",
         illustrationRes = 0,
         audioToSpeak = "请给我来一杯热茶。"
@@ -278,7 +278,7 @@ val bab3Stage1Part2Exercises = listOf(
         targetTranslation = "Ruang kelas kami ada di lantai dua sebelah kiri.",
         targetHanzi = "我们 教室 在 二 楼 左边",
         targetPinyin = "Wǒmen jiàoshì zài èr lóu zuǒbiān",
-        wordChips = listOf("我们:Wǒmen", "教室:jiàoshì", "在:zài", "二:èr", "楼:lóu", "左边:zuǒbiān"),
+        wordChips = listOf("在:zài", "二:èr", "左边:zuǒbiān", "楼:lóu", "我们:Wǒmen", "教室:jiàoshì"),
         correctAnswer = "我们,教室,在,二,楼,左边",
         audioToSpeak = "我们教室在二楼左边。"
     )

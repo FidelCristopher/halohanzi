@@ -117,7 +117,7 @@ val bab31Stage5Part1Exercises = listOf(
         targetPinyin = "Wǒmen línjū fēicháng yǒuhǎo",
         targetTranslation = "Tetangga kami sangat ramah.",
         sentenceWithBlank = "Tetangga kami sangat ramah. (arti 邻居 = ________)",
-        options = listOf("tetangga", "pasangan hidup", "suami istri", "menikah"),
+        options = listOf("menikah", "pasangan hidup", "suami istri", "tetangga"),
         correctAnswer = "tetangga",
         audioToSpeak = "我们邻居非常友好。"
     ),
@@ -128,7 +128,7 @@ val bab31Stage5Part1Exercises = listOf(
         targetTranslation = "Tetangga kami sangat ramah.",
         targetHanzi = "我们 邻居 非常 友好",
         targetPinyin = "Wǒmen línjū fēicháng yǒuhǎo",
-        wordChips = listOf("我们:Wǒmen", "邻居:línjū", "非常:fēicháng", "友好:yǒuhǎo"),
+        wordChips = listOf("邻居:línjū", "非常:fēicháng", "我们:Wǒmen", "友好:yǒuhǎo"),
         correctAnswer = "我们,邻居,非常,友好",
         illustrationRes = 0,
         audioToSpeak = "我们邻居非常友好。"
@@ -140,7 +140,7 @@ val bab31Stage5Part1Exercises = listOf(
         targetTranslation = "Akhir pekan kita makan bersama yuk.",
         targetHanzi = "周末 咱们 一起 聚餐",
         targetPinyin = "Zhōumò zánmen yìqǐ jùcān",
-        wordChips = listOf("周末:Zhōumò", "咱们:zánmen", "一起:yìqǐ", "聚餐:jùcān"),
+        wordChips = listOf("聚餐:jùcān", "咱们:zánmen", "周末:Zhōumò", "一起:yìqǐ"),
         correctAnswer = "周末,咱们,一起,聚餐",
         audioToSpeak = "周末咱们一起聚餐。"
     )
@@ -255,7 +255,7 @@ val bab31Stage5Part2Exercises = listOf(
         targetPinyin = "Yùdàokùnnan shíbiépà máfan biérén dàjiāhuì bāngmáng",
         targetTranslation = "Saat ada kesulitan jangan takut merepotkan orang lain, semua siap bantu.",
         sentenceWithBlank = "Saat ada kesulitan jangan takut merepotkan orang lain, semua siap bantu. (arti 别人 = ________)",
-        options = listOf("orang lain", "pasangan hidup", "suami istri", "menikah"),
+        options = listOf("menikah", "pasangan hidup", "orang lain", "suami istri"),
         correctAnswer = "orang lain",
         audioToSpeak = "遇到困难时别怕麻烦别人大家会帮忙。"
     ),
@@ -266,7 +266,7 @@ val bab31Stage5Part2Exercises = listOf(
         targetTranslation = "Saat ada kesulitan jangan takut merepotkan orang lain, semua siap bantu.",
         targetHanzi = "遇到困难 时别怕 麻烦 别人 大家会 帮忙",
         targetPinyin = "Yùdàokùnnan shíbiépà máfan biérén dàjiāhuì bāngmáng",
-        wordChips = listOf("遇到困难:Yùdàokùnnan", "时别怕:shíbiépà", "麻烦:máfan", "别人:biérén", "大家会:dàjiāhuì", "帮忙:bāngmáng"),
+        wordChips = listOf("遇到困难:Yùdàokùnnan", "时别怕:shíbiépà", "别人:biérén", "麻烦:máfan", "大家会:dàjiāhuì", "帮忙:bāngmáng"),
         correctAnswer = "遇到困难,时别怕,麻烦,别人,大家会,帮忙",
         illustrationRes = 0,
         audioToSpeak = "遇到困难时别怕麻烦别人大家会帮忙。"
@@ -278,7 +278,7 @@ val bab31Stage5Part2Exercises = listOf(
         targetTranslation = "Tetangga yang baik sering saling berbagi masakan buatan sendiri.",
         targetHanzi = "好邻居 经常互相 分享 自己 做的 美食",
         targetPinyin = "Hǎolínjū jīngchánghùxiāng fēnxiǎng zìjǐ zuòde měishí",
-        wordChips = listOf("好邻居:Hǎolínjū", "经常互相:jīngchánghùxiāng", "分享:fēnxiǎng", "自己:zìjǐ", "做的:zuòde", "美食:měishí"),
+        wordChips = listOf("自己:zìjǐ", "经常互相:jīngchánghùxiāng", "分享:fēnxiǎng", "美食:měishí", "好邻居:Hǎolínjū", "做的:zuòde"),
         correctAnswer = "好邻居,经常互相,分享,自己,做的,美食",
         audioToSpeak = "好邻居经常互相分享自己做的美食。"
     )

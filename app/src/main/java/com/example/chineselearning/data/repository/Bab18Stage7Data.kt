@@ -117,7 +117,7 @@ val bab18Stage7Part1Exercises = listOf(
         targetPinyin = "Tā yǎnjing yòudà yòu liàng",
         targetTranslation = "Matanya besar dan berbinar.",
         sentenceWithBlank = "Matanya besar dan berbinar. (arti 眼睛 = ________)",
-        options = listOf("mata", "warna", "warna merah", "warna putih"),
+        options = listOf("warna merah", "warna putih", "warna", "mata"),
         correctAnswer = "mata",
         audioToSpeak = "她眼睛又大又亮。"
     ),
@@ -128,7 +128,7 @@ val bab18Stage7Part1Exercises = listOf(
         targetTranslation = "Matanya besar dan berbinar.",
         targetHanzi = "她 眼睛 又大 又 亮",
         targetPinyin = "Tā yǎnjing yòudà yòu liàng",
-        wordChips = listOf("她:Tā", "眼睛:yǎnjing", "又大:yòudà", "又:yòu", "亮:liàng"),
+        wordChips = listOf("又:yòu", "又大:yòudà", "她:Tā", "亮:liàng", "眼睛:yǎnjing"),
         correctAnswer = "她,眼睛,又大,又,亮",
         illustrationRes = 0,
         audioToSpeak = "她眼睛又大又亮。"
@@ -140,7 +140,7 @@ val bab18Stage7Part1Exercises = listOf(
         targetTranslation = "Sebelum makan ingat cuci tangan dulu.",
         targetHanzi = "饭前 记得 先 洗 手",
         targetPinyin = "Fànqián jìde xiān xǐ shǒu",
-        wordChips = listOf("饭前:Fànqián", "记得:jìde", "先:xiān", "洗:xǐ", "手:shǒu"),
+        wordChips = listOf("记得:jìde", "手:shǒu", "饭前:Fànqián", "先:xiān", "洗:xǐ"),
         correctAnswer = "饭前,记得,先,洗,手",
         audioToSpeak = "饭前记得先洗手。"
     )
@@ -255,7 +255,7 @@ val bab18Stage7Part2Exercises = listOf(
         targetPinyin = "Kàndiànnǎo yì xiǎoshí yàoràng yǎnjing xiūxi",
         targetTranslation = "Setelah melihat komputer satu jam, istirahatkan mata.",
         sentenceWithBlank = "Setelah melihat komputer satu jam, istirahatkan mata. (arti 眼睛 = ________)",
-        options = listOf("mata", "warna", "warna merah", "warna putih"),
+        options = listOf("mata", "warna putih", "warna", "warna merah"),
         correctAnswer = "mata",
         audioToSpeak = "看电脑一小时要让眼睛休息。"
     ),
@@ -266,7 +266,7 @@ val bab18Stage7Part2Exercises = listOf(
         targetTranslation = "Setelah melihat komputer satu jam, istirahatkan mata.",
         targetHanzi = "看电脑 一 小时 要让 眼睛 休息",
         targetPinyin = "Kàndiànnǎo yì xiǎoshí yàoràng yǎnjing xiūxi",
-        wordChips = listOf("看电脑:Kàndiànnǎo", "一:yì", "小时:xiǎoshí", "要让:yàoràng", "眼睛:yǎnjing", "休息:xiūxi"),
+        wordChips = listOf("要让:yàoràng", "眼睛:yǎnjing", "看电脑:Kàndiànnǎo", "休息:xiūxi", "小时:xiǎoshí", "一:yì"),
         correctAnswer = "看电脑,一,小时,要让,眼睛,休息",
         illustrationRes = 0,
         audioToSpeak = "看电脑一小时要让眼睛休息。"
@@ -278,7 +278,7 @@ val bab18Stage7Part2Exercises = listOf(
         targetTranslation = "Musim dingin di luar dingin, pakai sarung tangan melindungi tangan.",
         targetHanzi = "冬天 外面 冷戴 手套 保护 手",
         targetPinyin = "Dōngtiān wàimiàn lěngdài shǒutào bǎohù shǒu",
-        wordChips = listOf("冬天:Dōngtiān", "外面:wàimiàn", "冷戴:lěngdài", "手套:shǒutào", "保护:bǎohù", "手:shǒu"),
+        wordChips = listOf("手:shǒu", "冷戴:lěngdài", "外面:wàimiàn", "冬天:Dōngtiān", "手套:shǒutào", "保护:bǎohù"),
         correctAnswer = "冬天,外面,冷戴,手套,保护,手",
         audioToSpeak = "冬天外面冷戴手套保护手。"
     )

@@ -117,7 +117,7 @@ val bab26Stage4Part1Exercises = listOf(
         targetPinyin = "Wǒlái bāng nǐ ná bāo",
         targetTranslation = "Sini saya bantu bawakan tasmu.",
         sentenceWithBlank = "Sini saya bantu bawakan tasmu. (arti 帮 = ________)",
-        options = listOf("membantu", "kepala", "sakit", "nyaman"),
+        options = listOf("sakit", "kepala", "nyaman", "membantu"),
         correctAnswer = "membantu",
         audioToSpeak = "我来帮你拿包。"
     ),
@@ -128,7 +128,7 @@ val bab26Stage4Part1Exercises = listOf(
         targetTranslation = "Sini saya bantu bawakan tasmu.",
         targetHanzi = "我来 帮 你 拿 包",
         targetPinyin = "Wǒlái bāng nǐ ná bāo",
-        wordChips = listOf("我来:Wǒlái", "帮:bāng", "你:nǐ", "拿:ná", "包:bāo"),
+        wordChips = listOf("拿:ná", "我来:Wǒlái", "包:bāo", "你:nǐ", "帮:bāng"),
         correctAnswer = "我来,帮,你,拿,包",
         illustrationRes = 0,
         audioToSpeak = "我来帮你拿包。"
@@ -140,7 +140,7 @@ val bab26Stage4Part1Exercises = listOf(
         targetTranslation = "Terima kasih sudah datang membantu.",
         targetHanzi = "谢谢 你 过来 帮忙",
         targetPinyin = "Xièxie nǐ guòlái bāngmáng",
-        wordChips = listOf("谢谢:Xièxie", "你:nǐ", "过来:guòlái", "帮忙:bāngmáng"),
+        wordChips = listOf("过来:guòlái", "帮忙:bāngmáng", "你:nǐ", "谢谢:Xièxie"),
         correctAnswer = "谢谢,你,过来,帮忙",
         audioToSpeak = "谢谢你过来帮忙。"
     )
@@ -255,7 +255,7 @@ val bab26Stage4Part2Exercises = listOf(
         targetPinyin = "Néngbāng wǒdào yì bēi wēnkāishuǐ ma",
         targetTranslation = "Bisa bantu tuangkan saya segelas air matang hangat?",
         sentenceWithBlank = "Bisa bantu tuangkan saya segelas air matang hangat? (arti 帮 = ________)",
-        options = listOf("membantu", "kepala", "sakit", "nyaman"),
+        options = listOf("membantu", "sakit", "nyaman", "kepala"),
         correctAnswer = "membantu",
         audioToSpeak = "能帮我倒一杯温开水吗。"
     ),
@@ -266,7 +266,7 @@ val bab26Stage4Part2Exercises = listOf(
         targetTranslation = "Bisa bantu tuangkan saya segelas air matang hangat?",
         targetHanzi = "能帮 我倒 一 杯 温开水 吗",
         targetPinyin = "Néngbāng wǒdào yì bēi wēnkāishuǐ ma",
-        wordChips = listOf("能帮:Néngbāng", "我倒:wǒdào", "一:yì", "杯:bēi", "温开水:wēnkāishuǐ", "吗:ma"),
+        wordChips = listOf("能帮:Néngbāng", "吗:ma", "我倒:wǒdào", "杯:bēi", "温开水:wēnkāishuǐ", "一:yì"),
         correctAnswer = "能帮,我倒,一,杯,温开水,吗",
         illustrationRes = 0,
         audioToSpeak = "能帮我倒一杯温开水吗。"
@@ -278,7 +278,7 @@ val bab26Stage4Part2Exercises = listOf(
         targetTranslation = "Sesama tetangga saling membantu membuat lingkungan lebih hangat.",
         targetHanzi = "邻里之间 互相 帮忙 住着 才更 温暖",
         targetPinyin = "Línlǐzhījiān hùxiāng bāngmáng zhùzhe cáigèng wēnnuǎn",
-        wordChips = listOf("邻里之间:Línlǐzhījiān", "互相:hùxiāng", "帮忙:bāngmáng", "住着:zhùzhe", "才更:cáigèng", "温暖:wēnnuǎn"),
+        wordChips = listOf("邻里之间:Línlǐzhījiān", "才更:cáigèng", "帮忙:bāngmáng", "住着:zhùzhe", "温暖:wēnnuǎn", "互相:hùxiāng"),
         correctAnswer = "邻里之间,互相,帮忙,住着,才更,温暖",
         audioToSpeak = "邻里之间互相帮忙住着才更温暖。"
     )

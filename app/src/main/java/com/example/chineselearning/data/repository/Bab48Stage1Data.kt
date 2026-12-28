@@ -117,7 +117,7 @@ val bab48Stage1Part1Exercises = listOf(
         targetPinyin = "Zhōumò dài háizi qù dòngwùyuán",
         targetTranslation = "Akhir pekan ajak anak pergi ke kebun binatang.",
         sentenceWithBlank = "Akhir pekan ajak anak pergi ke kebun binatang. (arti 动物 = ________)",
-        options = listOf("hewan", "kebun binatang", "panda raksasa", "memelihara"),
+        options = listOf("memelihara", "panda raksasa", "hewan", "kebun binatang"),
         correctAnswer = "hewan",
         audioToSpeak = "周末带孩子去动物园。"
     ),
@@ -128,7 +128,7 @@ val bab48Stage1Part1Exercises = listOf(
         targetTranslation = "Akhir pekan ajak anak pergi ke kebun binatang.",
         targetHanzi = "周末 带 孩子 去 动物园",
         targetPinyin = "Zhōumò dài háizi qù dòngwùyuán",
-        wordChips = listOf("周末:Zhōumò", "带:dài", "孩子:háizi", "去:qù", "动物园:dòngwùyuán"),
+        wordChips = listOf("周末:Zhōumò", "去:qù", "动物园:dòngwùyuán", "带:dài", "孩子:háizi"),
         correctAnswer = "周末,带,孩子,去,动物园",
         illustrationRes = 0,
         audioToSpeak = "周末带孩子去动物园。"
@@ -140,7 +140,7 @@ val bab48Stage1Part1Exercises = listOf(
         targetTranslation = "Panda raksasa suka makan bambu segar.",
         targetHanzi = "大熊猫 爱 吃 新鲜 竹子",
         targetPinyin = "Dàxióngmāo ài chī xīnxiān zhúzi",
-        wordChips = listOf("大熊猫:Dàxióngmāo", "爱:ài", "吃:chī", "新鲜:xīnxiān", "竹子:zhúzi"),
+        wordChips = listOf("新鲜:xīnxiān", "爱:ài", "吃:chī", "大熊猫:Dàxióngmāo", "竹子:zhúzi"),
         correctAnswer = "大熊猫,爱,吃,新鲜,竹子",
         audioToSpeak = "大熊猫爱吃新鲜竹子。"
     )
@@ -255,7 +255,7 @@ val bab48Stage1Part2Exercises = listOf(
         targetPinyin = "Wǒmenyīnggāi àihùyěshēng dòngwùgòngtóng bǎohùdìqiú shēngtài pínghéng",
         targetTranslation = "Kita seharusnya menyayangi satwa liar dan bersama menjaga keseimbangan alam.",
         sentenceWithBlank = "Kita seharusnya menyayangi satwa liar dan bersama menjaga keseimbangan alam. (arti 动物园 = ________)",
-        options = listOf("kebun binatang", "hewan", "panda raksasa", "memelihara"),
+        options = listOf("panda raksasa", "memelihara", "kebun binatang", "hewan"),
         correctAnswer = "kebun binatang",
         audioToSpeak = "我们应该爱护野生动物共同保护地球生态平衡。"
     ),
@@ -266,7 +266,7 @@ val bab48Stage1Part2Exercises = listOf(
         targetTranslation = "Kita seharusnya menyayangi satwa liar dan bersama menjaga keseimbangan alam.",
         targetHanzi = "我们应该 爱护野生 动物共同 保护地球 生态 平衡",
         targetPinyin = "Wǒmenyīnggāi àihùyěshēng dòngwùgòngtóng bǎohùdìqiú shēngtài pínghéng",
-        wordChips = listOf("我们应该:Wǒmenyīnggāi", "爱护野生:àihùyěshēng", "动物共同:dòngwùgòngtóng", "保护地球:bǎohùdìqiú", "生态:shēngtài", "平衡:pínghéng"),
+        wordChips = listOf("生态:shēngtài", "动物共同:dòngwùgòngtóng", "我们应该:Wǒmenyīnggāi", "爱护野生:àihùyěshēng", "保护地球:bǎohùdìqiú", "平衡:pínghéng"),
         correctAnswer = "我们应该,爱护野生,动物共同,保护地球,生态,平衡",
         illustrationRes = 0,
         audioToSpeak = "我们应该爱护野生动物共同保护地球生态平衡。"
@@ -278,7 +278,7 @@ val bab48Stage1Part2Exercises = listOf(
         targetTranslation = "Di kebun binatang Chengdu melihat panda raksasa yang menggemaskan semua wisatawan berfoto.",
         targetHanzi = "在成都 动物园看到 憨态可掬 的大熊猫 游客们都 纷纷拍照",
         targetPinyin = "ZàiChéngdū dòngwùyuánkàndào hāntàikějū dedàxióngmāo yóukèmendōu fēnfēnpāizhào",
-        wordChips = listOf("在成都:ZàiChéngdū", "动物园看到:dòngwùyuánkàndào", "憨态可掬:hāntàikějū", "的大熊猫:dedàxióngmāo", "游客们都:yóukèmendōu", "纷纷拍照:fēnfēnpāizhào"),
+        wordChips = listOf("在成都:ZàiChéngdū", "动物园看到:dòngwùyuánkàndào", "的大熊猫:dedàxióngmāo", "纷纷拍照:fēnfēnpāizhào", "憨态可掬:hāntàikějū", "游客们都:yóukèmendōu"),
         correctAnswer = "在成都,动物园看到,憨态可掬,的大熊猫,游客们都,纷纷拍照",
         audioToSpeak = "在成都动物园看到憨态可掬的大熊猫游客们都纷纷拍照。"
     )

@@ -117,7 +117,7 @@ val bab34Stage1Part1Exercises = listOf(
         targetPinyin = "Zhè kuài dàngāo zhēn xiāng",
         targetTranslation = "Potongan kue ini harum sekali.",
         sentenceWithBlank = "Potongan kue ini harum sekali. (arti 蛋糕 = ________)",
-        options = listOf("kue tart", "kenyang", "haus", "lapar"),
+        options = listOf("kue tart", "kenyang", "lapar", "haus"),
         correctAnswer = "kue tart",
         audioToSpeak = "这块蛋糕真香。"
     ),
@@ -128,7 +128,7 @@ val bab34Stage1Part1Exercises = listOf(
         targetTranslation = "Potongan kue ini harum sekali.",
         targetHanzi = "这 块 蛋糕 真 香",
         targetPinyin = "Zhè kuài dàngāo zhēn xiāng",
-        wordChips = listOf("这:Zhè", "块:kuài", "蛋糕:dàngāo", "真:zhēn", "香:xiāng"),
+        wordChips = listOf("香:xiāng", "块:kuài", "真:zhēn", "这:Zhè", "蛋糕:dàngāo"),
         correctAnswer = "这,块,蛋糕,真,香",
         illustrationRes = 0,
         audioToSpeak = "这块蛋糕真香。"
@@ -140,7 +140,7 @@ val bab34Stage1Part1Exercises = listOf(
         targetTranslation = "Saya sudah kenyang.",
         targetHanzi = "我 已经 吃 饱 了",
         targetPinyin = "Wǒ yǐjīng chī bǎo le",
-        wordChips = listOf("我:Wǒ", "已经:yǐjīng", "吃:chī", "饱:bǎo", "了:le"),
+        wordChips = listOf("吃:chī", "了:le", "已经:yǐjīng", "饱:bǎo", "我:Wǒ"),
         correctAnswer = "我,已经,吃,饱,了",
         audioToSpeak = "我已经吃饱了。"
     )
@@ -255,7 +255,7 @@ val bab34Stage1Part2Exercises = listOf(
         targetPinyin = "Zǒule bàntiānlù yǒudiǎnr kěxiǎng hēkǒu shuǐ",
         targetTranslation = "Sudah lama berjalan agak haus, ingin minum seteguk air.",
         sentenceWithBlank = "Sudah lama berjalan agak haus, ingin minum seteguk air. (arti 饱 = ________)",
-        options = listOf("kenyang", "kue tart", "haus", "lapar"),
+        options = listOf("haus", "kue tart", "lapar", "kenyang"),
         correctAnswer = "kenyang",
         audioToSpeak = "走了半天路有点儿渴想喝口水。"
     ),
@@ -266,7 +266,7 @@ val bab34Stage1Part2Exercises = listOf(
         targetTranslation = "Sudah lama berjalan agak haus, ingin minum seteguk air.",
         targetHanzi = "走了 半天路 有点儿 渴想 喝口 水",
         targetPinyin = "Zǒule bàntiānlù yǒudiǎnr kěxiǎng hēkǒu shuǐ",
-        wordChips = listOf("走了:Zǒule", "半天路:bàntiānlù", "有点儿:yǒudiǎnr", "渴想:kěxiǎng", "喝口:hēkǒu", "水:shuǐ"),
+        wordChips = listOf("喝口:hēkǒu", "有点儿:yǒudiǎnr", "水:shuǐ", "渴想:kěxiǎng", "半天路:bàntiānlù", "走了:Zǒule"),
         correctAnswer = "走了,半天路,有点儿,渴想,喝口,水",
         illustrationRes = 0,
         audioToSpeak = "走了半天路有点儿渴想喝口水。"
@@ -278,7 +278,7 @@ val bab34Stage1Part2Exercises = listOf(
         targetTranslation = "Kue stroberi buatan ibu semua berebut memakannya.",
         targetHanzi = "妈妈亲手 做的 草莓 蛋糕 大家都 抢着吃",
         targetPinyin = "Māmaqīnshǒu zuòde cǎoméi dàngāo dàjiādōu qiǎngzhechī",
-        wordChips = listOf("妈妈亲手:Māmaqīnshǒu", "做的:zuòde", "草莓:cǎoméi", "蛋糕:dàngāo", "大家都:dàjiādōu", "抢着吃:qiǎngzhechī"),
+        wordChips = listOf("抢着吃:qiǎngzhechī", "蛋糕:dàngāo", "草莓:cǎoméi", "妈妈亲手:Māmaqīnshǒu", "做的:zuòde", "大家都:dàjiādōu"),
         correctAnswer = "妈妈亲手,做的,草莓,蛋糕,大家都,抢着吃",
         audioToSpeak = "妈妈亲手做的草莓蛋糕大家都抢着吃。"
     )

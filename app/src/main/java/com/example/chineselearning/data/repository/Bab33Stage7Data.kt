@@ -117,7 +117,7 @@ val bab33Stage7Part1Exercises = listOf(
         targetPinyin = "Lǚyóu yào zìdài yáshuā",
         targetTranslation = "Saat berwisata sebaiknya bawa sikat gigi sendiri.",
         sentenceWithBlank = "Saat berwisata sebaiknya bawa sikat gigi sendiri. (arti 牙刷 = ________)",
-        options = listOf("sikat gigi", "kemeja", "mantel panjang", "baju atasan"),
+        options = listOf("sikat gigi", "baju atasan", "kemeja", "mantel panjang"),
         correctAnswer = "sikat gigi",
         audioToSpeak = "旅游要自带牙刷。"
     ),
@@ -128,7 +128,7 @@ val bab33Stage7Part1Exercises = listOf(
         targetTranslation = "Saat berwisata sebaiknya bawa sikat gigi sendiri.",
         targetHanzi = "旅游 要 自带 牙刷",
         targetPinyin = "Lǚyóu yào zìdài yáshuā",
-        wordChips = listOf("旅游:Lǚyóu", "要:yào", "自带:zìdài", "牙刷:yáshuā"),
+        wordChips = listOf("自带:zìdài", "要:yào", "牙刷:yáshuā", "旅游:Lǚyóu"),
         correctAnswer = "旅游,要,自带,牙刷",
         illustrationRes = 0,
         audioToSpeak = "旅游要自带牙刷。"
@@ -140,7 +140,7 @@ val bab33Stage7Part1Exercises = listOf(
         targetTranslation = "Mandi setelah olahraga terasa sangat segar.",
         targetHanzi = "运动 后 洗澡 很 舒服",
         targetPinyin = "Yùndòng hòu xǐzǎo hěn shūfu",
-        wordChips = listOf("运动:Yùndòng", "后:hòu", "洗澡:xǐzǎo", "很:hěn", "舒服:shūfu"),
+        wordChips = listOf("很:hěn", "运动:Yùndòng", "后:hòu", "舒服:shūfu", "洗澡:xǐzǎo"),
         correctAnswer = "运动,后,洗澡,很,舒服",
         audioToSpeak = "运动后洗澡很舒服。"
     )
@@ -255,7 +255,7 @@ val bab33Stage7Part2Exercises = listOf(
         targetPinyin = "Yīshēngjiànyì měisān gèyuè huànyì bǎxīn yáshuā",
         targetTranslation = "Dokter menyarankan mengganti sikat gigi baru setiap tiga bulan.",
         sentenceWithBlank = "Dokter menyarankan mengganti sikat gigi baru setiap tiga bulan. (arti 牙刷 = ________)",
-        options = listOf("sikat gigi", "kemeja", "mantel panjang", "baju atasan"),
+        options = listOf("kemeja", "sikat gigi", "baju atasan", "mantel panjang"),
         correctAnswer = "sikat gigi",
         audioToSpeak = "医生建议每三个月换一把新牙刷。"
     ),
@@ -266,7 +266,7 @@ val bab33Stage7Part2Exercises = listOf(
         targetTranslation = "Dokter menyarankan mengganti sikat gigi baru setiap tiga bulan.",
         targetHanzi = "医生建议 每三 个月 换一 把新 牙刷",
         targetPinyin = "Yīshēngjiànyì měisān gèyuè huànyì bǎxīn yáshuā",
-        wordChips = listOf("医生建议:Yīshēngjiànyì", "每三:měisān", "个月:gèyuè", "换一:huànyì", "把新:bǎxīn", "牙刷:yáshuā"),
+        wordChips = listOf("医生建议:Yīshēngjiànyì", "换一:huànyì", "牙刷:yáshuā", "每三:měisān", "把新:bǎxīn", "个月:gèyuè"),
         correctAnswer = "医生建议,每三,个月,换一,把新,牙刷",
         illustrationRes = 0,
         audioToSpeak = "医生建议每三个月换一把新牙刷。"
@@ -278,7 +278,7 @@ val bab33Stage7Part2Exercises = listOf(
         targetTranslation = "Sibuk seharian, pulang mandi air hangat sangat menghilangkan lelah.",
         targetHanzi = "忙了一天 回家 洗个 热水澡 特别 解乏",
         targetPinyin = "Mángleyìtiān huíjiā xǐgè rèshuǐzǎo tèbié jiěfá",
-        wordChips = listOf("忙了一天:Mángleyìtiān", "回家:huíjiā", "洗个:xǐgè", "热水澡:rèshuǐzǎo", "特别:tèbié", "解乏:jiěfá"),
+        wordChips = listOf("忙了一天:Mángleyìtiān", "热水澡:rèshuǐzǎo", "解乏:jiěfá", "回家:huíjiā", "特别:tèbié", "洗个:xǐgè"),
         correctAnswer = "忙了一天,回家,洗个,热水澡,特别,解乏",
         audioToSpeak = "忙了一天回家洗个热水澡特别解乏。"
     )

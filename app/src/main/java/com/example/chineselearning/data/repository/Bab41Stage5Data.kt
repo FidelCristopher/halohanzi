@@ -117,7 +117,7 @@ val bab41Stage5Part1Exercises = listOf(
         targetPinyin = "Wǒ wánquán míngbai nǐde yìsi",
         targetTranslation = "Saya sepenuhnya paham maksud kamu.",
         sentenceWithBlank = "Saya sepenuhnya paham maksud kamu. (arti 明白 = ________)",
-        options = listOf("paham", "bahasa", "kamus bahasa", "kalimat (satuan)"),
+        options = listOf("kalimat (satuan)", "bahasa", "kamus bahasa", "paham"),
         correctAnswer = "paham",
         audioToSpeak = "我完全明白你的意思。"
     ),
@@ -128,7 +128,7 @@ val bab41Stage5Part1Exercises = listOf(
         targetTranslation = "Saya sepenuhnya paham maksud kamu.",
         targetHanzi = "我 完全 明白 你的 意思",
         targetPinyin = "Wǒ wánquán míngbai nǐde yìsi",
-        wordChips = listOf("我:Wǒ", "完全:wánquán", "明白:míngbai", "你的:nǐde", "意思:yìsi"),
+        wordChips = listOf("完全:wánquán", "我:Wǒ", "你的:nǐde", "明白:míngbai", "意思:yìsi"),
         correctAnswer = "我,完全,明白,你的,意思",
         illustrationRes = 0,
         audioToSpeak = "我完全明白你的意思。"
@@ -140,7 +140,7 @@ val bab41Stage5Part1Exercises = listOf(
         targetTranslation = "Banyak mendengar dan berbicara dapat meningkatkan lisan.",
         targetHanzi = "多听 多说 能 提高 口语",
         targetPinyin = "Duōtīng duōshuō néng tígāo kǒuyǔ",
-        wordChips = listOf("多听:Duōtīng", "多说:duōshuō", "能:néng", "提高:tígāo", "口语:kǒuyǔ"),
+        wordChips = listOf("提高:tígāo", "多听:Duōtīng", "口语:kǒuyǔ", "能:néng", "多说:duōshuō"),
         correctAnswer = "多听,多说,能,提高,口语",
         audioToSpeak = "多听多说能提高口语。"
     )
@@ -255,7 +255,7 @@ val bab41Stage5Part2Exercises = listOf(
         targetPinyin = "Tōngguòdú dāngdìxīnwén wǒgèng shēnrùde liǎojiěle Zhōngguówénhuà",
         targetTranslation = "Lewat membaca berita lokal saya makin mengenal budaya Tiongkok.",
         sentenceWithBlank = "Lewat membaca berita lokal saya makin mengenal budaya Tiongkok. (arti 了解 = ________)",
-        options = listOf("mengenal baik", "bahasa", "kamus bahasa", "kalimat (satuan)"),
+        options = listOf("mengenal baik", "kalimat (satuan)", "bahasa", "kamus bahasa"),
         correctAnswer = "mengenal baik",
         audioToSpeak = "通过读当地新闻我更深入地了解了中国文化。"
     ),
@@ -266,7 +266,7 @@ val bab41Stage5Part2Exercises = listOf(
         targetTranslation = "Lewat membaca berita lokal saya makin mengenal budaya Tiongkok.",
         targetHanzi = "通过读 当地新闻 我更 深入地 了解了 中国文化",
         targetPinyin = "Tōngguòdú dāngdìxīnwén wǒgèng shēnrùde liǎojiěle Zhōngguówénhuà",
-        wordChips = listOf("通过读:Tōngguòdú", "当地新闻:dāngdìxīnwén", "我更:wǒgèng", "深入地:shēnrùde", "了解了:liǎojiěle", "中国文化:Zhōngguówénhuà"),
+        wordChips = listOf("当地新闻:dāngdìxīnwén", "深入地:shēnrùde", "我更:wǒgèng", "通过读:Tōngguòdú", "了解了:liǎojiěle", "中国文化:Zhōngguówénhuà"),
         correctAnswer = "通过读,当地新闻,我更,深入地,了解了,中国文化",
         illustrationRes = 0,
         audioToSpeak = "通过读当地新闻我更深入地了解了中国文化。"
@@ -278,7 +278,7 @@ val bab41Stage5Part2Exercises = listOf(
         targetTranslation = "Setelah setengah tahun tekun berlatih, kemampuan mendengarnya meningkat nyata.",
         targetHanzi = "经过半年 坚持练习 他的 听力 明显 提高了",
         targetPinyin = "Jīngguòbànnián jiānchíliànxí tāde tīnglì míngxiǎn tígāole",
-        wordChips = listOf("经过半年:Jīngguòbànnián", "坚持练习:jiānchíliànxí", "他的:tāde", "听力:tīnglì", "明显:míngxiǎn", "提高了:tígāole"),
+        wordChips = listOf("经过半年:Jīngguòbànnián", "他的:tāde", "提高了:tígāole", "坚持练习:jiānchíliànxí", "明显:míngxiǎn", "听力:tīnglì"),
         correctAnswer = "经过半年,坚持练习,他的,听力,明显,提高了",
         audioToSpeak = "经过半年坚持练习他的听力明显提高了。"
     )

@@ -117,7 +117,7 @@ val bab8Stage8Part1Exercises = listOf(
         targetPinyin = "Wǒ mǎi le yìxiē cài",
         targetTranslation = "Saya membeli beberapa sayuran.",
         sentenceWithBlank = "Saya membeli beberapa sayuran. (arti 一些 = ________)",
-        options = listOf("beberapa", "membeli", "menjual", "barang"),
+        options = listOf("menjual", "beberapa", "barang", "membeli"),
         correctAnswer = "beberapa",
         audioToSpeak = "我买了一些菜。"
     ),
@@ -128,7 +128,7 @@ val bab8Stage8Part1Exercises = listOf(
         targetTranslation = "Saya membeli beberapa sayuran.",
         targetHanzi = "我 买 了 一些 菜",
         targetPinyin = "Wǒ mǎi le yìxiē cài",
-        wordChips = listOf("我:Wǒ", "买:mǎi", "了:le", "一些:yìxiē", "菜:cài"),
+        wordChips = listOf("一些:yìxiē", "了:le", "我:Wǒ", "菜:cài", "买:mǎi"),
         correctAnswer = "我,买,了,一些,菜",
         illustrationRes = 0,
         audioToSpeak = "我买了一些菜。"
@@ -140,7 +140,7 @@ val bab8Stage8Part1Exercises = listOf(
         targetTranslation = "Kue ini sudah dimakan separuh.",
         targetHanzi = "这个 蛋糕 吃 了 一半",
         targetPinyin = "Zhègè dàngāo chī le yíbàn",
-        wordChips = listOf("这个:Zhègè", "蛋糕:dàngāo", "吃:chī", "了:le", "一半:yíbàn"),
+        wordChips = listOf("吃:chī", "蛋糕:dàngāo", "了:le", "这个:Zhègè", "一半:yíbàn"),
         correctAnswer = "这个,蛋糕,吃,了,一半",
         audioToSpeak = "这个蛋糕吃了一半。"
     )
@@ -255,7 +255,7 @@ val bab8Stage8Part2Exercises = listOf(
         targetPinyin = "Chāoshìdǎzhé zhèxiē língshí zhǐmài yíbàn jiàqian",
         targetTranslation = "Supermarket diskon, camilan ini dijual setengah harga saja.",
         sentenceWithBlank = "Supermarket diskon, camilan ini dijual setengah harga saja. (arti 一些 = ________)",
-        options = listOf("beberapa", "membeli", "menjual", "barang"),
+        options = listOf("beberapa", "membeli", "barang", "menjual"),
         correctAnswer = "beberapa",
         audioToSpeak = "超市打折这些零食只卖一半价钱。"
     ),
@@ -266,7 +266,7 @@ val bab8Stage8Part2Exercises = listOf(
         targetTranslation = "Supermarket diskon, camilan ini dijual setengah harga saja.",
         targetHanzi = "超市打折 这些 零食 只卖 一半 价钱",
         targetPinyin = "Chāoshìdǎzhé zhèxiē língshí zhǐmài yíbàn jiàqian",
-        wordChips = listOf("超市打折:Chāoshìdǎzhé", "这些:zhèxiē", "零食:língshí", "只卖:zhǐmài", "一半:yíbàn", "价钱:jiàqian"),
+        wordChips = listOf("零食:língshí", "这些:zhèxiē", "超市打折:Chāoshìdǎzhé", "只卖:zhǐmài", "价钱:jiàqian", "一半:yíbàn"),
         correctAnswer = "超市打折,这些,零食,只卖,一半,价钱",
         illustrationRes = 0,
         audioToSpeak = "超市打折这些零食只卖一半价钱。"
@@ -278,7 +278,7 @@ val bab8Stage8Part2Exercises = listOf(
         targetTranslation = "Di dalam kulkas masih ada beberapa susu dan buah.",
         targetHanzi = "冰箱 里还有 一些 牛奶 和 水果",
         targetPinyin = "Bīngxiāng lǐháiyǒu yìxiē niúnǎi hé shuǐguǒ",
-        wordChips = listOf("冰箱:Bīngxiāng", "里还有:lǐháiyǒu", "一些:yìxiē", "牛奶:niúnǎi", "和:hé", "水果:shuǐguǒ"),
+        wordChips = listOf("水果:shuǐguǒ", "一些:yìxiē", "冰箱:Bīngxiāng", "里还有:lǐháiyǒu", "和:hé", "牛奶:niúnǎi"),
         correctAnswer = "冰箱,里还有,一些,牛奶,和,水果",
         audioToSpeak = "冰箱里还有一些牛奶和水果。"
     )

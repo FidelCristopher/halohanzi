@@ -117,7 +117,7 @@ val bab3Stage4Part1Exercises = listOf(
         targetPinyin = "Wǒ yǒu liǎng gè gēge",
         targetTranslation = "Saya punya dua kakak laki-laki.",
         sentenceWithBlank = "Saya punya dua kakak laki-laki. (arti 两 = ________)",
-        options = listOf("dua (kuantitas)", "satu", "dua", "tiga"),
+        options = listOf("dua (kuantitas)", "dua", "tiga", "satu"),
         correctAnswer = "dua (kuantitas)",
         audioToSpeak = "我有两个哥哥。"
     ),
@@ -128,7 +128,7 @@ val bab3Stage4Part1Exercises = listOf(
         targetTranslation = "Saya punya dua kakak laki-laki.",
         targetHanzi = "我 有 两 个 哥哥",
         targetPinyin = "Wǒ yǒu liǎng gè gēge",
-        wordChips = listOf("我:Wǒ", "有:yǒu", "两:liǎng", "个:gè", "哥哥:gēge"),
+        wordChips = listOf("哥哥:gēge", "我:Wǒ", "个:gè", "有:yǒu", "两:liǎng"),
         correctAnswer = "我,有,两,个,哥哥",
         illustrationRes = 0,
         audioToSpeak = "我有两个哥哥。"
@@ -140,7 +140,7 @@ val bab3Stage4Part1Exercises = listOf(
         targetTranslation = "Suhu hari ini nol derajat.",
         targetHanzi = "今天 气温 零 度",
         targetPinyin = "Jīntiān qìwēn líng dù",
-        wordChips = listOf("今天:Jīntiān", "气温:qìwēn", "零:líng", "度:dù"),
+        wordChips = listOf("今天:Jīntiān", "零:líng", "度:dù", "气温:qìwēn"),
         correctAnswer = "今天,气温,零,度",
         audioToSpeak = "今天气温零度。"
     )
@@ -255,7 +255,7 @@ val bab3Stage4Part2Exercises = listOf(
         targetPinyin = "Qǐnggěi wǒmen lái liǎng wǎn mǐfàn",
         targetTranslation = "Tolong beri kami dua mangkuk nasi.",
         sentenceWithBlank = "Tolong beri kami dua mangkuk nasi. (arti 两 = ________)",
-        options = listOf("dua (kuantitas)", "satu", "dua", "tiga"),
+        options = listOf("tiga", "satu", "dua", "dua (kuantitas)"),
         correctAnswer = "dua (kuantitas)",
         audioToSpeak = "请给我们来两碗米饭。"
     ),
@@ -266,7 +266,7 @@ val bab3Stage4Part2Exercises = listOf(
         targetTranslation = "Tolong beri kami dua mangkuk nasi.",
         targetHanzi = "请给 我们 来 两 碗 米饭",
         targetPinyin = "Qǐnggěi wǒmen lái liǎng wǎn mǐfàn",
-        wordChips = listOf("请给:Qǐnggěi", "我们:wǒmen", "来:lái", "两:liǎng", "碗:wǎn", "米饭:mǐfàn"),
+        wordChips = listOf("请给:Qǐnggěi", "碗:wǎn", "来:lái", "米饭:mǐfàn", "我们:wǒmen", "两:liǎng"),
         correctAnswer = "请给,我们,来,两,碗,米饭",
         illustrationRes = 0,
         audioToSpeak = "请给我们来两碗米饭。"
@@ -278,7 +278,7 @@ val bab3Stage4Part2Exercises = listOf(
         targetTranslation = "Tiga digit terakhir nomor ponsel saya nol delapan lima.",
         targetHanzi = "我 手机 尾号 是零 八 五",
         targetPinyin = "Wǒ shǒujī wěihào shìlíng bā wǔ",
-        wordChips = listOf("我:Wǒ", "手机:shǒujī", "尾号:wěihào", "是零:shìlíng", "八:bā", "五:wǔ"),
+        wordChips = listOf("我:Wǒ", "是零:shìlíng", "手机:shǒujī", "尾号:wěihào", "八:bā", "五:wǔ"),
         correctAnswer = "我,手机,尾号,是零,八,五",
         audioToSpeak = "我手机尾号是零八五。"
     )

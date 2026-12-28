@@ -117,7 +117,7 @@ val bab36Stage5Part1Exercises = listOf(
         targetPinyin = "Zhōumò qù gōngyuán sànsanbù",
         targetTranslation = "Akhir pekan jalan santai di taman kota.",
         sentenceWithBlank = "Akhir pekan jalan santai di taman kota. (arti 公园 = ________)",
-        options = listOf("taman kota", "di sekitar", "kompleks perumahan", "tangga"),
+        options = listOf("di sekitar", "tangga", "kompleks perumahan", "taman kota"),
         correctAnswer = "taman kota",
         audioToSpeak = "周末去公园散散步。"
     ),
@@ -128,7 +128,7 @@ val bab36Stage5Part1Exercises = listOf(
         targetTranslation = "Akhir pekan jalan santai di taman kota.",
         targetHanzi = "周末 去 公园 散散步",
         targetPinyin = "Zhōumò qù gōngyuán sànsanbù",
-        wordChips = listOf("周末:Zhōumò", "去:qù", "公园:gōngyuán", "散散步:sànsanbù"),
+        wordChips = listOf("周末:Zhōumò", "散散步:sànsanbù", "去:qù", "公园:gōngyuán"),
         correctAnswer = "周末,去,公园,散散步",
         illustrationRes = 0,
         audioToSpeak = "周末去公园散散步。"
@@ -140,7 +140,7 @@ val bab36Stage5Part1Exercises = listOf(
         targetTranslation = "Padang rumput hijau ini sungguh nyaman.",
         targetHanzi = "绿油油 的 草地 真 舒服",
         targetPinyin = "Lǜyóuyóu de cǎodì zhēn shūfu",
-        wordChips = listOf("绿油油:Lǜyóuyóu", "的:de", "草地:cǎodì", "真:zhēn", "舒服:shūfu"),
+        wordChips = listOf("真:zhēn", "舒服:shūfu", "的:de", "绿油油:Lǜyóuyóu", "草地:cǎodì"),
         correctAnswer = "绿油油,的,草地,真,舒服",
         audioToSpeak = "绿油油的草地真舒服。"
     )
@@ -255,7 +255,7 @@ val bab36Stage5Part2Exercises = listOf(
         targetPinyin = "Qíngtiānshí hěnduō jiātíngzài gōngyuáncǎodì shàngpūdiànzi yěcān",
         targetTranslation = "Saat cerah banyak keluarga menggelar tikar piknik di rumput taman.",
         sentenceWithBlank = "Saat cerah banyak keluarga menggelar tikar piknik di rumput taman. (arti 草 = ________)",
-        options = listOf("rumput", "di sekitar", "kompleks perumahan", "tangga"),
+        options = listOf("tangga", "kompleks perumahan", "di sekitar", "rumput"),
         correctAnswer = "rumput",
         audioToSpeak = "晴天时很多家庭在公园草地上铺垫子野餐。"
     ),
@@ -266,7 +266,7 @@ val bab36Stage5Part2Exercises = listOf(
         targetTranslation = "Saat cerah banyak keluarga menggelar tikar piknik di rumput taman.",
         targetHanzi = "晴天时 很多 家庭在 公园草地 上铺垫子 野餐",
         targetPinyin = "Qíngtiānshí hěnduō jiātíngzài gōngyuáncǎodì shàngpūdiànzi yěcān",
-        wordChips = listOf("晴天时:Qíngtiānshí", "很多:hěnduō", "家庭在:jiātíngzài", "公园草地:gōngyuáncǎodì", "上铺垫子:shàngpūdiànzi", "野餐:yěcān"),
+        wordChips = listOf("家庭在:jiātíngzài", "晴天时:Qíngtiānshí", "野餐:yěcān", "公园草地:gōngyuáncǎodì", "很多:hěnduō", "上铺垫子:shàngpūdiànzi"),
         correctAnswer = "晴天时,很多,家庭在,公园草地,上铺垫子,野餐",
         illustrationRes = 0,
         audioToSpeak = "晴天时很多家庭在公园草地上铺垫子野餐。"
@@ -278,7 +278,7 @@ val bab36Stage5Part2Exercises = listOf(
         targetTranslation = "Setelah hujan rumput tampak sangat hijau dan udara terasa segar.",
         targetHanzi = "雨后小草 显得格外 翠绿 空气也 特别 清新",
         targetPinyin = "Yǔhòuxiǎocǎo xiǎndegéwài cuìlǜ kōngqìyě tèbié qīngxīn",
-        wordChips = listOf("雨后小草:Yǔhòuxiǎocǎo", "显得格外:xiǎndegéwài", "翠绿:cuìlǜ", "空气也:kōngqìyě", "特别:tèbié", "清新:qīngxīn"),
+        wordChips = listOf("空气也:kōngqìyě", "清新:qīngxīn", "雨后小草:Yǔhòuxiǎocǎo", "特别:tèbié", "显得格外:xiǎndegéwài", "翠绿:cuìlǜ"),
         correctAnswer = "雨后小草,显得格外,翠绿,空气也,特别,清新",
         audioToSpeak = "雨后小草显得格外翠绿空气也特别清新。"
     )

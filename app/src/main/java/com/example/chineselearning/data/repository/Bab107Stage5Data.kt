@@ -223,7 +223,7 @@ val bab107Stage5Part2Exercises = listOf(
         targetTranslation = "Nasinya sudah dingin, tolong panaskan sebentar.",
         targetHanzi = "饭 凉 了， 去 加热 一下。",
         targetPinyin = "Fàn liáng le, qù jiārè yīxià.",
-        wordChips = listOf("饭:Fàn", "凉:liáng", "了，:le,", "去:qù", "加热:jiārè", "一下。:yīxià."),
+        wordChips = listOf("饭:Fàn", "一下。:yīxià.", "加热:jiārè", "凉:liáng", "去:qù", "了，:le,"),
         correctAnswer = "饭,凉,了，,去,加热,一下。",
         illustrationRes = 0,
         audioToSpeak = "饭凉了，去加热一下。"
@@ -236,7 +236,7 @@ val bab107Stage5Part2Exercises = listOf(
         targetTranslation = "Kalori buah-buahan biasanya tidak tinggi.",
         targetHanzi = "水果 的 热量 一般 不 高。",
         targetPinyin = "Shuǐguǒ de rèliàng yībān bù gāo.",
-        wordChips = listOf("水果:Shuǐguǒ", "的:de", "热量:rèliàng", "一般:yībān", "不:bù", "高。:gāo."),
+        wordChips = listOf("的:de", "一般:yībān", "不:bù", "高。:gāo.", "水果:Shuǐguǒ", "热量:rèliàng"),
         correctAnswer = "水果,的,热量,一般,不,高。",
         audioToSpeak = "水果的热量一般不高。"
     )

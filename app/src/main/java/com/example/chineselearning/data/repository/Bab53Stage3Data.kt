@@ -117,7 +117,7 @@ val bab53Stage3Part1Exercises = listOf(
         targetPinyin = "Rúguǒ míngzǎo xiàyǔ jiùzuò dìtiě",
         targetTranslation = "Jika besok pagi hujan naik MRT saja.",
         sentenceWithBlank = "Jika besok pagi hujan naik MRT saja. (arti 只是 = ________)",
-        options = listOf("hanya saja", "makin bertambah", "bahkan", "tidak hanya"),
+        options = listOf("tidak hanya", "makin bertambah", "bahkan", "hanya saja"),
         correctAnswer = "hanya saja",
         audioToSpeak = "如果明早下雨就坐地铁。"
     ),
@@ -128,7 +128,7 @@ val bab53Stage3Part1Exercises = listOf(
         targetTranslation = "Jika besok pagi hujan naik MRT saja.",
         targetHanzi = "如果 明早 下雨 就坐 地铁",
         targetPinyin = "Rúguǒ míngzǎo xiàyǔ jiùzuò dìtiě",
-        wordChips = listOf("如果:Rúguǒ", "明早:míngzǎo", "下雨:xiàyǔ", "就坐:jiùzuò", "地铁:dìtiě"),
+        wordChips = listOf("就坐:jiùzuò", "明早:míngzǎo", "如果:Rúguǒ", "地铁:dìtiě", "下雨:xiàyǔ"),
         correctAnswer = "如果,明早,下雨,就坐,地铁",
         illustrationRes = 0,
         audioToSpeak = "如果明早下雨就坐地铁。"
@@ -140,7 +140,7 @@ val bab53Stage3Part1Exercises = listOf(
         targetTranslation = "Jangan tegang, saya hanya sekadar bertanya.",
         targetHanzi = "别紧张 我 只是 随便 问问",
         targetPinyin = "Biéjǐnzhāng wǒ zhǐshì suíbiàn wènwen",
-        wordChips = listOf("别紧张:Biéjǐnzhāng", "我:wǒ", "只是:zhǐshì", "随便:suíbiàn", "问问:wènwen"),
+        wordChips = listOf("别紧张:Biéjǐnzhāng", "只是:zhǐshì", "我:wǒ", "随便:suíbiàn", "问问:wènwen"),
         correctAnswer = "别紧张,我,只是,随便,问问",
         audioToSpeak = "别紧张我只是随便问问。"
     )
@@ -255,7 +255,7 @@ val bab53Stage3Part2Exercises = listOf(
         targetPinyin = "Zhèshuāng yùndòngxié kuǎnshìhěn hǎokànzhǐshì chǐmǎshāowēi yǒudiǎnpiānxiǎo",
         targetTranslation = "Sepatu olahraga ini modelnya bagus, hanya saja ukurannya agak sedikit kecil.",
         sentenceWithBlank = "Sepatu olahraga ini modelnya bagus, hanya saja ukurannya agak sedikit kecil. (arti 只 = ________)",
-        options = listOf("hanya", "makin bertambah", "bahkan", "tidak hanya"),
+        options = listOf("hanya", "makin bertambah", "tidak hanya", "bahkan"),
         correctAnswer = "hanya",
         audioToSpeak = "这双运动鞋款式很好看只是尺码稍微有点偏小。"
     ),
@@ -266,7 +266,7 @@ val bab53Stage3Part2Exercises = listOf(
         targetTranslation = "Sepatu olahraga ini modelnya bagus, hanya saja ukurannya agak sedikit kecil.",
         targetHanzi = "这双 运动鞋 款式很 好看只是 尺码稍微 有点偏小",
         targetPinyin = "Zhèshuāng yùndòngxié kuǎnshìhěn hǎokànzhǐshì chǐmǎshāowēi yǒudiǎnpiānxiǎo",
-        wordChips = listOf("这双:Zhèshuāng", "运动鞋:yùndòngxié", "款式很:kuǎnshìhěn", "好看只是:hǎokànzhǐshì", "尺码稍微:chǐmǎshāowēi", "有点偏小:yǒudiǎnpiānxiǎo"),
+        wordChips = listOf("这双:Zhèshuāng", "有点偏小:yǒudiǎnpiānxiǎo", "好看只是:hǎokànzhǐshì", "运动鞋:yùndòngxié", "款式很:kuǎnshìhěn", "尺码稍微:chǐmǎshāowēi"),
         correctAnswer = "这双,运动鞋,款式很,好看只是,尺码稍微,有点偏小",
         illustrationRes = 0,
         audioToSpeak = "这双运动鞋款式很好看只是尺码稍微有点偏小。"
@@ -278,7 +278,7 @@ val bab53Stage3Part2Exercises = listOf(
         targetTranslation = "Jika kamu berminat pada posisi ini, silakan kirim CV kapan saja kepada kami.",
         targetHanzi = "如果你对 这个岗位有 兴趣欢迎 随时把 简历发给 我们",
         targetPinyin = "Rúguǒnǐduì zhègègǎngwèiyǒu xìngqùhuānyíng suíshíbǎ jiǎnlìfāgěi wǒmen",
-        wordChips = listOf("如果你对:Rúguǒnǐduì", "这个岗位有:zhègègǎngwèiyǒu", "兴趣欢迎:xìngqùhuānyíng", "随时把:suíshíbǎ", "简历发给:jiǎnlìfāgěi", "我们:wǒmen"),
+        wordChips = listOf("这个岗位有:zhègègǎngwèiyǒu", "简历发给:jiǎnlìfāgěi", "如果你对:Rúguǒnǐduì", "我们:wǒmen", "兴趣欢迎:xìngqùhuānyíng", "随时把:suíshíbǎ"),
         correctAnswer = "如果你对,这个岗位有,兴趣欢迎,随时把,简历发给,我们",
         audioToSpeak = "如果你对这个岗位有兴趣欢迎随时把简历发给我们。"
     )

@@ -134,7 +134,7 @@ val bab79Stage6Part1Exercises = listOf(
         targetTranslation = "Di dinding tergantung sebuah lukisan.",
         targetHanzi = "墙上 挂 着 一幅 画。",
         targetPinyin = "Qiángshang guà zhe yìfú huà.",
-        wordChips = listOf("墙上:Qiángshang", "挂:guà", "着:zhe", "一幅:yìfú", "画。:huà."),
+        wordChips = listOf("着:zhe", "一幅:yìfú", "墙上:Qiángshang", "挂:guà", "画。:huà."),
         correctAnswer = "墙上,挂,着,一幅,画。",
         audioToSpeak = "墙上挂着一幅画。"
     )
@@ -255,7 +255,7 @@ val bab79Stage6Part2Exercises = listOf(
         targetTranslation = "Kita semua hidup di atas bumi.",
         targetHanzi = "我们 都 生活 在 地球 上。",
         targetPinyin = "Wǒmen dōu shēnghuó zài dìqiú shàng.",
-        wordChips = listOf("我们:Wǒmen", "都:dōu", "生活:shēnghuó", "在:zài", "地球:dìqiú", "上。:shàng."),
+        wordChips = listOf("我们:Wǒmen", "上。:shàng.", "地球:dìqiú", "在:zài", "都:dōu", "生活:shēnghuó"),
         correctAnswer = "我们,都,生活,在,地球,上。",
         illustrationRes = 0,
         audioToSpeak = "我们都生活在地球上。"
@@ -268,7 +268,7 @@ val bab79Stage6Part2Exercises = listOf(
         targetTranslation = "Tolong gantung baju di luar untuk dijemur di bawah sinar matahari.",
         targetHanzi = "请 把 衣服 挂 外面 晒阳光。",
         targetPinyin = "Qǐng bǎ yīfu guà wàimiàn shàiyángguāng.",
-        wordChips = listOf("请:Qǐng", "把:bǎ", "衣服:yīfu", "挂:guà", "外面:wàimiàn", "晒阳光。:shàiyángguāng."),
+        wordChips = listOf("外面:wàimiàn", "把:bǎ", "请:Qǐng", "晒阳光。:shàiyángguāng.", "挂:guà", "衣服:yīfu"),
         correctAnswer = "请,把,衣服,挂,外面,晒阳光。",
         audioToSpeak = "请把衣服挂外面晒阳光。"
     )

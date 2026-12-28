@@ -117,7 +117,7 @@ val bab36Stage6Part1Exercises = listOf(
         targetPinyin = "Lùbiān zhòngmǎn le dà shù",
         targetTranslation = "Di pinggir jalan ditanami banyak pohon besar.",
         sentenceWithBlank = "Di pinggir jalan ditanami banyak pohon besar. (arti 树 = ________)",
-        options = listOf("pohon", "di sekitar", "kompleks perumahan", "tangga"),
+        options = listOf("di sekitar", "tangga", "pohon", "kompleks perumahan"),
         correctAnswer = "pohon",
         audioToSpeak = "路边种满了大树。"
     ),
@@ -128,7 +128,7 @@ val bab36Stage6Part1Exercises = listOf(
         targetTranslation = "Di pinggir jalan ditanami banyak pohon besar.",
         targetHanzi = "路边 种满 了 大 树",
         targetPinyin = "Lùbiān zhòngmǎn le dà shù",
-        wordChips = listOf("路边:Lùbiān", "种满:zhòngmǎn", "了:le", "大:dà", "树:shù"),
+        wordChips = listOf("路边:Lùbiān", "了:le", "种满:zhòngmǎn", "大:dà", "树:shù"),
         correctAnswer = "路边,种满,了,大,树",
         illustrationRes = 0,
         audioToSpeak = "路边种满了大树。"
@@ -140,7 +140,7 @@ val bab36Stage6Part1Exercises = listOf(
         targetTranslation = "Jangan panik, pasti ada jalan keluarnya.",
         targetHanzi = "别急 总会 有 办法 的",
         targetPinyin = "Biéjí zǒnghuì yǒu bànfǎ de",
-        wordChips = listOf("别急:Biéjí", "总会:zǒnghuì", "有:yǒu", "办法:bànfǎ", "的:de"),
+        wordChips = listOf("的:de", "别急:Biéjí", "办法:bànfǎ", "有:yǒu", "总会:zǒnghuì"),
         correctAnswer = "别急,总会,有,办法,的",
         audioToSpeak = "别急总会有办法的。"
     )
@@ -255,7 +255,7 @@ val bab36Stage6Part2Exercises = listOf(
         targetPinyin = "Wǒjīntiān shàngwǔqù yínháng bànle yìzhāngxīn chǔxùkǎ",
         targetTranslation = "Pagi ini saya pergi ke bank mengurus satu kartu tabungan baru.",
         sentenceWithBlank = "Pagi ini saya pergi ke bank mengurus satu kartu tabungan baru. (arti 办 = ________)",
-        options = listOf("mengurus", "di sekitar", "kompleks perumahan", "tangga"),
+        options = listOf("di sekitar", "mengurus", "kompleks perumahan", "tangga"),
         correctAnswer = "mengurus",
         audioToSpeak = "我今天上午去银行办了一张新储蓄卡。"
     ),
@@ -266,7 +266,7 @@ val bab36Stage6Part2Exercises = listOf(
         targetTranslation = "Pagi ini saya pergi ke bank mengurus satu kartu tabungan baru.",
         targetHanzi = "我今天 上午去 银行 办了 一张新 储蓄卡",
         targetPinyin = "Wǒjīntiān shàngwǔqù yínháng bànle yìzhāngxīn chǔxùkǎ",
-        wordChips = listOf("我今天:Wǒjīntiān", "上午去:shàngwǔqù", "银行:yínháng", "办了:bànle", "一张新:yìzhāngxīn", "储蓄卡:chǔxùkǎ"),
+        wordChips = listOf("储蓄卡:chǔxùkǎ", "我今天:Wǒjīntiān", "办了:bànle", "一张新:yìzhāngxīn", "上午去:shàngwǔqù", "银行:yínháng"),
         correctAnswer = "我今天,上午去,银行,办了,一张新,储蓄卡",
         illustrationRes = 0,
         audioToSpeak = "我今天上午去银行办了一张新储蓄卡。"
@@ -278,7 +278,7 @@ val bab36Stage6Part2Exercises = listOf(
         targetTranslation = "Menghadapi masalah dengan tenang pasti bisa menemukan solusi yang baik.",
         targetHanzi = "遇到问题 冷静 思考 一定能 找到好 办法",
         targetPinyin = "Yùdàowèntí lěngjìng sīkǎo yídìngnéng zhǎodàohǎo bànfǎ",
-        wordChips = listOf("遇到问题:Yùdàowèntí", "冷静:lěngjìng", "思考:sīkǎo", "一定能:yídìngnéng", "找到好:zhǎodàohǎo", "办法:bànfǎ"),
+        wordChips = listOf("一定能:yídìngnéng", "冷静:lěngjìng", "思考:sīkǎo", "找到好:zhǎodàohǎo", "办法:bànfǎ", "遇到问题:Yùdàowèntí"),
         correctAnswer = "遇到问题,冷静,思考,一定能,找到好,办法",
         audioToSpeak = "遇到问题冷静思考一定能找到好办法。"
     )

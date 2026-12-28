@@ -117,7 +117,7 @@ val bab55Stage2Part1Exercises = listOf(
         targetPinyin = "Dàjiā yìbiān hēchá yìbiān liáotiān",
         targetTranslation = "Semua orang minum teh sambil mengobrol.",
         sentenceWithBlank = "Semua orang minum teh sambil mengobrol. (arti 一边 = ________)",
-        options = listOf("sambil", "utama", "umumnya", "terus-menerus"),
+        options = listOf("umumnya", "sambil", "terus-menerus", "utama"),
         correctAnswer = "sambil",
         audioToSpeak = "大家一边喝茶一边聊天。"
     ),
@@ -128,7 +128,7 @@ val bab55Stage2Part1Exercises = listOf(
         targetTranslation = "Semua orang minum teh sambil mengobrol.",
         targetHanzi = "大家 一边 喝茶 一边 聊天",
         targetPinyin = "Dàjiā yìbiān hēchá yìbiān liáotiān",
-        wordChips = listOf("大家:Dàjiā", "一边:yìbiān", "喝茶:hēchá", "一边:yìbiān", "聊天:liáotiān"),
+        wordChips = listOf("聊天:liáotiān", "喝茶:hēchá", "一边:yìbiān", "一边:yìbiān", "大家:Dàjiā"),
         correctAnswer = "大家,一边,喝茶,一边,聊天",
         illustrationRes = 0,
         audioToSpeak = "大家一边喝茶一边聊天。"
@@ -140,7 +140,7 @@ val bab55Stage2Part1Exercises = listOf(
         targetTranslation = "Semua buah ini totalnya berapa rupiah?",
         targetHanzi = "这些 水果 一共 多少 钱",
         targetPinyin = "Zhèxiē shuǐguǒ yígòng duōshao qián",
-        wordChips = listOf("这些:Zhèxiē", "水果:shuǐguǒ", "一共:yígòng", "多少:duōshao", "钱:qián"),
+        wordChips = listOf("钱:qián", "这些:Zhèxiē", "水果:shuǐguǒ", "一共:yígòng", "多少:duōshao"),
         correctAnswer = "这些,水果,一共,多少,钱",
         audioToSpeak = "这些水果一共多少钱。"
     )
@@ -255,7 +255,7 @@ val bab55Stage2Part2Exercises = listOf(
         targetPinyin = "Zhèliǎngtiáo lùxiànjùlí chàbuduō huāfèide shíjiānjīhū yíyàng",
         targetTranslation = "Kedua rute ini jaraknya hampir sama, waktu tempuhnya nyaris sama persis.",
         sentenceWithBlank = "Kedua rute ini jaraknya hampir sama, waktu tempuhnya nyaris sama persis. (arti 一样 = ________)",
-        options = listOf("sama persis", "utama", "umumnya", "terus-menerus"),
+        options = listOf("utama", "terus-menerus", "umumnya", "sama persis"),
         correctAnswer = "sama persis",
         audioToSpeak = "这两条路线距离差不多花费的时间几乎一样。"
     ),
@@ -266,7 +266,7 @@ val bab55Stage2Part2Exercises = listOf(
         targetTranslation = "Kedua rute ini jaraknya hampir sama, waktu tempuhnya nyaris sama persis.",
         targetHanzi = "这两条 路线距离 差不多 花费的 时间几乎 一样",
         targetPinyin = "Zhèliǎngtiáo lùxiànjùlí chàbuduō huāfèide shíjiānjīhū yíyàng",
-        wordChips = listOf("这两条:Zhèliǎngtiáo", "路线距离:lùxiànjùlí", "差不多:chàbuduō", "花费的:huāfèide", "时间几乎:shíjiānjīhū", "一样:yíyàng"),
+        wordChips = listOf("花费的:huāfèide", "差不多:chàbuduō", "一样:yíyàng", "时间几乎:shíjiānjīhū", "路线距离:lùxiànjùlí", "这两条:Zhèliǎngtiáo"),
         correctAnswer = "这两条,路线距离,差不多,花费的,时间几乎,一样",
         illustrationRes = 0,
         audioToSpeak = "这两条路线距离差不多花费的时间几乎一样。"
@@ -278,7 +278,7 @@ val bab55Stage2Part2Exercises = listOf(
         targetTranslation = "Divisi kami totalnya ada dua belas rekan kerja, semuanya bekerja sama sangat kompak.",
         targetHanzi = "我们部门 一共有 十二位 同事大家 配合得 特别默契",
         targetPinyin = "Wǒmenbùmén yígòngyǒu shíèrwèi tóngshìdàjiā pèihéde tèbiémòqì",
-        wordChips = listOf("我们部门:Wǒmenbùmén", "一共有:yígòngyǒu", "十二位:shíèrwèi", "同事大家:tóngshìdàjiā", "配合得:pèihéde", "特别默契:tèbiémòqì"),
+        wordChips = listOf("我们部门:Wǒmenbùmén", "配合得:pèihéde", "特别默契:tèbiémòqì", "十二位:shíèrwèi", "同事大家:tóngshìdàjiā", "一共有:yígòngyǒu"),
         correctAnswer = "我们部门,一共有,十二位,同事大家,配合得,特别默契",
         audioToSpeak = "我们部门一共有十二位同事大家配合得特别默契。"
     )

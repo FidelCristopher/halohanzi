@@ -117,7 +117,7 @@ val bab20Stage3Part1Exercises = listOf(
         targetPinyin = "Qiánmiàn jiùshì dìtiězhàn",
         targetTranslation = "Di depan persis stasiun MRT.",
         sentenceWithBlank = "Di depan persis stasiun MRT. (arti 前面 = ________)",
-        options = listOf("di depan", "kiri", "sebelah kiri", "kanan"),
+        options = listOf("di depan", "sebelah kiri", "kanan", "kiri"),
         correctAnswer = "di depan",
         audioToSpeak = "前面就是地铁站。"
     ),
@@ -128,7 +128,7 @@ val bab20Stage3Part1Exercises = listOf(
         targetTranslation = "Di depan persis stasiun MRT.",
         targetHanzi = "前面 就是 地铁站",
         targetPinyin = "Qiánmiàn jiùshì dìtiězhàn",
-        wordChips = listOf("前面:Qiánmiàn", "就是:jiùshì", "地铁站:dìtiězhàn"),
+        wordChips = listOf("地铁站:dìtiězhàn", "就是:jiùshì", "前面:Qiánmiàn"),
         correctAnswer = "前面,就是,地铁站",
         illustrationRes = 0,
         audioToSpeak = "前面就是地铁站。"
@@ -140,7 +140,7 @@ val bab20Stage3Part1Exercises = listOf(
         targetTranslation = "Di belakang ada tempat parkir.",
         targetHanzi = "后面 有 个 停车场",
         targetPinyin = "Hòumiàn yǒu gè tíngchēchǎng",
-        wordChips = listOf("后面:Hòumiàn", "有:yǒu", "个:gè", "停车场:tíngchēchǎng"),
+        wordChips = listOf("停车场:tíngchēchǎng", "个:gè", "有:yǒu", "后面:Hòumiàn"),
         correctAnswer = "后面,有,个,停车场",
         audioToSpeak = "后面有个停车场。"
     )
@@ -255,7 +255,7 @@ val bab20Stage3Part2Exercises = listOf(
         targetPinyin = "Qǐngwǎngqián zǒuqiánmiàn hónglǜdēng nàlǐ guò mǎlù",
         targetTranslation = "Jalan lurus saja, menyeberang di lampu merah depan.",
         sentenceWithBlank = "Jalan lurus saja, menyeberang di lampu merah depan. (arti 前面 = ________)",
-        options = listOf("di depan", "kiri", "sebelah kiri", "kanan"),
+        options = listOf("sebelah kiri", "di depan", "kiri", "kanan"),
         correctAnswer = "di depan",
         audioToSpeak = "请往前走前面红绿灯那里过马路。"
     ),
@@ -266,7 +266,7 @@ val bab20Stage3Part2Exercises = listOf(
         targetTranslation = "Jalan lurus saja, menyeberang di lampu merah depan.",
         targetHanzi = "请往前 走前面 红绿灯 那里 过 马路",
         targetPinyin = "Qǐngwǎngqián zǒuqiánmiàn hónglǜdēng nàlǐ guò mǎlù",
-        wordChips = listOf("请往前:Qǐngwǎngqián", "走前面:zǒuqiánmiàn", "红绿灯:hónglǜdēng", "那里:nàlǐ", "过:guò", "马路:mǎlù"),
+        wordChips = listOf("马路:mǎlù", "过:guò", "走前面:zǒuqiánmiàn", "红绿灯:hónglǜdēng", "那里:nàlǐ", "请往前:Qǐngwǎngqián"),
         correctAnswer = "请往前,走前面,红绿灯,那里,过,马路",
         illustrationRes = 0,
         audioToSpeak = "请往前走前面红绿灯那里过马路。"
@@ -278,7 +278,7 @@ val bab20Stage3Part2Exercises = listOf(
         targetTranslation = "Di belakang gedung kelas adalah lapangan olahraga yang luas.",
         targetHanzi = "教学楼 后面 是一片 宽敞 的 操场",
         targetPinyin = "Jiàoxuélóu hòumiàn shìyípiàn kuānchǎng de cāochǎng",
-        wordChips = listOf("教学楼:Jiàoxuélóu", "后面:hòumiàn", "是一片:shìyípiàn", "宽敞:kuānchǎng", "的:de", "操场:cāochǎng"),
+        wordChips = listOf("操场:cāochǎng", "宽敞:kuānchǎng", "的:de", "后面:hòumiàn", "教学楼:Jiàoxuélóu", "是一片:shìyípiàn"),
         correctAnswer = "教学楼,后面,是一片,宽敞,的,操场",
         audioToSpeak = "教学楼后面是一片宽敞的操场。"
     )

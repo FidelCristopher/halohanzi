@@ -117,7 +117,7 @@ val bab20Stage1Part1Exercises = listOf(
         targetPinyin = "Qiánmiàn lùkǒu wǎng zuǒ guǎi",
         targetTranslation = "Di persimpangan depan belok kiri.",
         sentenceWithBlank = "Di persimpangan depan belok kiri. (arti 左 = ________)",
-        options = listOf("kiri", "sebelah kiri", "kanan", "sebelah kanan"),
+        options = listOf("kanan", "kiri", "sebelah kanan", "sebelah kiri"),
         correctAnswer = "kiri",
         audioToSpeak = "前面路口往左拐。"
     ),
@@ -128,7 +128,7 @@ val bab20Stage1Part1Exercises = listOf(
         targetTranslation = "Di persimpangan depan belok kiri.",
         targetHanzi = "前面 路口 往 左 拐",
         targetPinyin = "Qiánmiàn lùkǒu wǎng zuǒ guǎi",
-        wordChips = listOf("前面:Qiánmiàn", "路口:lùkǒu", "往:wǎng", "左:zuǒ", "拐:guǎi"),
+        wordChips = listOf("路口:lùkǒu", "左:zuǒ", "往:wǎng", "前面:Qiánmiàn", "拐:guǎi"),
         correctAnswer = "前面,路口,往,左,拐",
         illustrationRes = 0,
         audioToSpeak = "前面路口往左拐。"
@@ -140,7 +140,7 @@ val bab20Stage1Part1Exercises = listOf(
         targetTranslation = "Toko buku ada di sebelah kiri bank.",
         targetHanzi = "书店 在 银行 左边",
         targetPinyin = "Shūdiàn zài yínháng zuǒbian",
-        wordChips = listOf("书店:Shūdiàn", "在:zài", "银行:yínháng", "左边:zuǒbian"),
+        wordChips = listOf("左边:zuǒbian", "银行:yínháng", "书店:Shūdiàn", "在:zài"),
         correctAnswer = "书店,在,银行,左边",
         audioToSpeak = "书店在银行左边。"
     )
@@ -255,7 +255,7 @@ val bab20Stage1Part2Exercises = listOf(
         targetPinyin = "Zǒulù shíqǐng kàoyòu biézǒu zuǒ biān",
         targetTranslation = "Saat berjalan harap ambil kanan, jangan sisi kiri.",
         sentenceWithBlank = "Saat berjalan harap ambil kanan, jangan sisi kiri. (arti 左 = ________)",
-        options = listOf("kiri", "sebelah kiri", "kanan", "sebelah kanan"),
+        options = listOf("kiri", "kanan", "sebelah kanan", "sebelah kiri"),
         correctAnswer = "kiri",
         audioToSpeak = "走路时请靠右别走左边。"
     ),
@@ -266,7 +266,7 @@ val bab20Stage1Part2Exercises = listOf(
         targetTranslation = "Saat berjalan harap ambil kanan, jangan sisi kiri.",
         targetHanzi = "走路 时请 靠右 别走 左 边",
         targetPinyin = "Zǒulù shíqǐng kàoyòu biézǒu zuǒ biān",
-        wordChips = listOf("走路:Zǒulù", "时请:shíqǐng", "靠右:kàoyòu", "别走:biézǒu", "左:zuǒ", "边:biān"),
+        wordChips = listOf("左:zuǒ", "边:biān", "别走:biézǒu", "靠右:kàoyòu", "走路:Zǒulù", "时请:shíqǐng"),
         correctAnswer = "走路,时请,靠右,别走,左,边",
         illustrationRes = 0,
         audioToSpeak = "走路时请靠右别走左边。"
@@ -278,7 +278,7 @@ val bab20Stage1Part2Exercises = listOf(
         targetTranslation = "Di sebelah kiri kursi saya duduk teman dari Indonesia.",
         targetHanzi = "我座位 左边 坐着 一位 印尼 同学",
         targetPinyin = "Wǒzuòwèi zuǒbian zuòzhe yíwèi Yìnní tóngxué",
-        wordChips = listOf("我座位:Wǒzuòwèi", "左边:zuǒbian", "坐着:zuòzhe", "一位:yíwèi", "印尼:Yìnní", "同学:tóngxué"),
+        wordChips = listOf("我座位:Wǒzuòwèi", "印尼:Yìnní", "同学:tóngxué", "一位:yíwèi", "坐着:zuòzhe", "左边:zuǒbian"),
         correctAnswer = "我座位,左边,坐着,一位,印尼,同学",
         audioToSpeak = "我座位左边坐着一位印尼同学。"
     )

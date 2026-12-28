@@ -117,7 +117,7 @@ val bab54Stage6Part1Exercises = listOf(
         targetPinyin = "Wèile jiànkāngwǒ kāishǐ jiānchí zǎoshuì",
         targetTranslation = "Demi kesehatan saya mulai rutin tidur lebih awal.",
         sentenceWithBlank = "Demi kesehatan saya mulai rutin tidur lebih awal. (arti 为了 = ________)",
-        options = listOf("demi", "harus", "seharusnya", "sepatutnya"),
+        options = listOf("sepatutnya", "harus", "demi", "seharusnya"),
         correctAnswer = "demi",
         audioToSpeak = "为了健康我开始坚持早睡。"
     ),
@@ -128,7 +128,7 @@ val bab54Stage6Part1Exercises = listOf(
         targetTranslation = "Demi kesehatan saya mulai rutin tidur lebih awal.",
         targetHanzi = "为了 健康我 开始 坚持 早睡",
         targetPinyin = "Wèile jiànkāngwǒ kāishǐ jiānchí zǎoshuì",
-        wordChips = listOf("为了:Wèile", "健康我:jiànkāngwǒ", "开始:kāishǐ", "坚持:jiānchí", "早睡:zǎoshuì"),
+        wordChips = listOf("开始:kāishǐ", "健康我:jiànkāngwǒ", "为了:Wèile", "坚持:jiānchí", "早睡:zǎoshuì"),
         correctAnswer = "为了,健康我,开始,坚持,早睡",
         illustrationRes = 0,
         audioToSpeak = "为了健康我开始坚持早睡。"
@@ -140,7 +140,7 @@ val bab54Stage6Part1Exercises = listOf(
         targetTranslation = "Harap atur secara fleksibel berdasarkan situasi nyata.",
         targetHanzi = "请根据 实际 情况 灵活 安排",
         targetPinyin = "Qǐnggēnjù shíjì qíngkuàng línghuó ānpái",
-        wordChips = listOf("请根据:Qǐnggēnjù", "实际:shíjì", "情况:qíngkuàng", "灵活:línghuó", "安排:ānpái"),
+        wordChips = listOf("灵活:línghuó", "实际:shíjì", "安排:ānpái", "情况:qíngkuàng", "请根据:Qǐnggēnjù"),
         correctAnswer = "请根据,实际,情况,灵活,安排",
         audioToSpeak = "请根据实际情况灵活安排。"
     )
@@ -255,7 +255,7 @@ val bab54Stage6Part2Exercises = listOf(
         targetPinyin = "Wǒxǐhuan hěnduōhùwài yùndòngbǐrú túbù qíxínghé yǔmáoqiú",
         targetTranslation = "Saya menyukai banyak olahraga luar ruangan, misalnya trekking, bersepeda, dan bulu tangkis.",
         sentenceWithBlank = "Saya menyukai banyak olahraga luar ruangan, misalnya trekking, bersepeda, dan bulu tangkis. (arti 根据 = ________)",
-        options = listOf("berdasarkan pada", "harus", "seharusnya", "sepatutnya"),
+        options = listOf("harus", "sepatutnya", "berdasarkan pada", "seharusnya"),
         correctAnswer = "berdasarkan pada",
         audioToSpeak = "我喜欢很多户外运动比如徒步骑行和羽毛球。"
     ),
@@ -266,7 +266,7 @@ val bab54Stage6Part2Exercises = listOf(
         targetTranslation = "Saya menyukai banyak olahraga luar ruangan, misalnya trekking, bersepeda, dan bulu tangkis.",
         targetHanzi = "我喜欢 很多户外 运动比如 徒步 骑行和 羽毛球",
         targetPinyin = "Wǒxǐhuan hěnduōhùwài yùndòngbǐrú túbù qíxínghé yǔmáoqiú",
-        wordChips = listOf("我喜欢:Wǒxǐhuan", "很多户外:hěnduōhùwài", "运动比如:yùndòngbǐrú", "徒步:túbù", "骑行和:qíxínghé", "羽毛球:yǔmáoqiú"),
+        wordChips = listOf("徒步:túbù", "羽毛球:yǔmáoqiú", "运动比如:yùndòngbǐrú", "我喜欢:Wǒxǐhuan", "很多户外:hěnduōhùwài", "骑行和:qíxínghé"),
         correctAnswer = "我喜欢,很多户外,运动比如,徒步,骑行和,羽毛球",
         illustrationRes = 0,
         audioToSpeak = "我喜欢很多户外运动比如徒步骑行和羽毛球。"
@@ -278,7 +278,7 @@ val bab54Stage6Part2Exercises = listOf(
         targetTranslation = "Demi meningkatkan lisan Mandarin, ia tiap hari menirukan podcast dua puluh menit.",
         targetHanzi = "为了提高 汉语口语她 每天根据 播客内容 跟读练习 二十分钟",
         targetPinyin = "Wèiletígāo Hànyǔkǒuyǔtā měitiāngēnjù bōkènèiróng gēndúliànxí èrshífēnzhōng",
-        wordChips = listOf("为了提高:Wèiletígāo", "汉语口语她:Hànyǔkǒuyǔtā", "每天根据:měitiāngēnjù", "播客内容:bōkènèiróng", "跟读练习:gēndúliànxí", "二十分钟:èrshífēnzhōng"),
+        wordChips = listOf("播客内容:bōkènèiróng", "每天根据:měitiāngēnjù", "二十分钟:èrshífēnzhōng", "为了提高:Wèiletígāo", "汉语口语她:Hànyǔkǒuyǔtā", "跟读练习:gēndúliànxí"),
         correctAnswer = "为了提高,汉语口语她,每天根据,播客内容,跟读练习,二十分钟",
         audioToSpeak = "为了提高汉语口语她每天根据播客内容跟读练习二十分钟。"
     )

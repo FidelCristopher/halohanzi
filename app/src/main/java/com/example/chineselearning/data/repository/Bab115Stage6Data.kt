@@ -134,7 +134,7 @@ val bab115Stage6Part1Exercises = listOf(
         targetTranslation = "Panda suka makan bambu.",
         targetHanzi = "熊猫 爱 吃 竹子。",
         targetPinyin = "Xióngmāo ài chī zhúzi.",
-        wordChips = listOf("熊猫:Xióngmāo", "爱:ài", "吃:chī", "竹子。:zhúzi."),
+        wordChips = listOf("熊猫:Xióngmāo", "吃:chī", "竹子。:zhúzi.", "爱:ài"),
         correctAnswer = "熊猫,爱,吃,竹子。",
         audioToSpeak = "熊猫爱吃竹子。"
     )
@@ -255,7 +255,7 @@ val bab115Stage6Part2Exercises = listOf(
         targetTranslation = "Jeruk mandarin musim gugur manis dan lezat.",
         targetHanzi = "秋天 的 橘子 又甜 又 好吃。",
         targetPinyin = "Qiūtiān de júzi yòutián yòu hǎochī.",
-        wordChips = listOf("秋天:Qiūtiān", "的:de", "橘子:júzi", "又甜:yòutián", "又:yòu", "好吃。:hǎochī."),
+        wordChips = listOf("橘子:júzi", "又甜:yòutián", "秋天:Qiūtiān", "的:de", "好吃。:hǎochī.", "又:yòu"),
         correctAnswer = "秋天,的,橘子,又甜,又,好吃。",
         illustrationRes = 0,
         audioToSpeak = "秋天的橘子又甜又好吃。"
@@ -268,7 +268,7 @@ val bab115Stage6Part2Exercises = listOf(
         targetTranslation = "Di gunung tumbuh banyak bambu hijau.",
         targetHanzi = "山上 长 着 很多 绿色 竹子。",
         targetPinyin = "Shānshàng zhǎng zhe hěnduō lǜsè zhúzi.",
-        wordChips = listOf("山上:Shānshàng", "长:zhǎng", "着:zhe", "很多:hěnduō", "绿色:lǜsè", "竹子。:zhúzi."),
+        wordChips = listOf("着:zhe", "竹子。:zhúzi.", "长:zhǎng", "绿色:lǜsè", "山上:Shānshàng", "很多:hěnduō"),
         correctAnswer = "山上,长,着,很多,绿色,竹子。",
         audioToSpeak = "山上长着很多绿色竹子。"
     )

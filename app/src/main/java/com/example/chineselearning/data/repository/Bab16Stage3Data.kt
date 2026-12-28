@@ -117,7 +117,7 @@ val bab16Stage3Part1Exercises = listOf(
         targetPinyin = "Wǒ néng bāng nǐ máng",
         targetTranslation = "Saya bisa membantumu.",
         sentenceWithBlank = "Saya bisa membantumu. (arti 能 = ________)",
-        options = listOf("bisa", "sakit", "berobat", "rumah sakit"),
+        options = listOf("sakit", "berobat", "rumah sakit", "bisa"),
         correctAnswer = "bisa",
         audioToSpeak = "我能帮你忙。"
     ),
@@ -128,7 +128,7 @@ val bab16Stage3Part1Exercises = listOf(
         targetTranslation = "Saya bisa membantumu.",
         targetHanzi = "我 能 帮 你 忙",
         targetPinyin = "Wǒ néng bāng nǐ máng",
-        wordChips = listOf("我:Wǒ", "能:néng", "帮:bāng", "你:nǐ", "忙:máng"),
+        wordChips = listOf("帮:bāng", "忙:máng", "你:nǐ", "我:Wǒ", "能:néng"),
         correctAnswer = "我,能,帮,你,忙",
         illustrationRes = 0,
         audioToSpeak = "我能帮你忙。"
@@ -140,7 +140,7 @@ val bab16Stage3Part1Exercises = listOf(
         targetTranslation = "Apakah di sini boleh berfoto?",
         targetHanzi = "这里 可以 拍照 吗",
         targetPinyin = "Zhèlǐ kěyǐ pāizhào ma",
-        wordChips = listOf("这里:Zhèlǐ", "可以:kěyǐ", "拍照:pāizhào", "吗:ma"),
+        wordChips = listOf("可以:kěyǐ", "这里:Zhèlǐ", "拍照:pāizhào", "吗:ma"),
         correctAnswer = "这里,可以,拍照,吗",
         audioToSpeak = "这里可以拍照吗。"
     )
@@ -255,7 +255,7 @@ val bab16Stage3Part2Exercises = listOf(
         targetPinyin = "Míngtiān zǎoshang wǒnéng zhǔnshí dào gōngsī",
         targetTranslation = "Besok pagi saya bisa tiba di kantor tepat waktu.",
         sentenceWithBlank = "Besok pagi saya bisa tiba di kantor tepat waktu. (arti 能 = ________)",
-        options = listOf("bisa", "sakit", "berobat", "rumah sakit"),
+        options = listOf("rumah sakit", "berobat", "bisa", "sakit"),
         correctAnswer = "bisa",
         audioToSpeak = "明天早上我能准时到公司。"
     ),
@@ -266,7 +266,7 @@ val bab16Stage3Part2Exercises = listOf(
         targetTranslation = "Besok pagi saya bisa tiba di kantor tepat waktu.",
         targetHanzi = "明天 早上 我能 准时 到 公司",
         targetPinyin = "Míngtiān zǎoshang wǒnéng zhǔnshí dào gōngsī",
-        wordChips = listOf("明天:Míngtiān", "早上:zǎoshang", "我能:wǒnéng", "准时:zhǔnshí", "到:dào", "公司:gōngsī"),
+        wordChips = listOf("到:dào", "我能:wǒnéng", "准时:zhǔnshí", "明天:Míngtiān", "公司:gōngsī", "早上:zǎoshang"),
         correctAnswer = "明天,早上,我能,准时,到,公司",
         illustrationRes = 0,
         audioToSpeak = "明天早上我能准时到公司。"
@@ -278,7 +278,7 @@ val bab16Stage3Part2Exercises = listOf(
         targetTranslation = "Permisi, bolehkah saya duduk di sini?",
         targetHanzi = "请问 我 可以 坐在 这儿 吗",
         targetPinyin = "Qǐngwèn wǒ kěyǐ zuòzài zhèr ma",
-        wordChips = listOf("请问:Qǐngwèn", "我:wǒ", "可以:kěyǐ", "坐在:zuòzài", "这儿:zhèr", "吗:ma"),
+        wordChips = listOf("这儿:zhèr", "可以:kěyǐ", "请问:Qǐngwèn", "我:wǒ", "吗:ma", "坐在:zuòzài"),
         correctAnswer = "请问,我,可以,坐在,这儿,吗",
         audioToSpeak = "请问我可以坐在这儿吗。"
     )

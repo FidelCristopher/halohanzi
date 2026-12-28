@@ -117,7 +117,7 @@ val bab29Stage6Part1Exercises = listOf(
         targetPinyin = "Zhège cí shì shénme yìsi",
         targetTranslation = "Kata ini artinya apa?",
         sentenceWithBlank = "Kata ini artinya apa? (arti 意思 = ________)",
-        options = listOf("arti", "karena", "maka", "mengapa"),
+        options = listOf("karena", "arti", "mengapa", "maka"),
         correctAnswer = "arti",
         audioToSpeak = "这个词是什么意思。"
     ),
@@ -128,7 +128,7 @@ val bab29Stage6Part1Exercises = listOf(
         targetTranslation = "Kata ini artinya apa?",
         targetHanzi = "这个 词 是 什么 意思",
         targetPinyin = "Zhège cí shì shénme yìsi",
-        wordChips = listOf("这个:Zhège", "词:cí", "是:shì", "什么:shénme", "意思:yìsi"),
+        wordChips = listOf("这个:Zhège", "什么:shénme", "是:shì", "意思:yìsi", "词:cí"),
         correctAnswer = "这个,词,是,什么,意思",
         illustrationRes = 0,
         audioToSpeak = "这个词是什么意思。"
@@ -140,7 +140,7 @@ val bab29Stage6Part1Exercises = listOf(
         targetTranslation = "Maaf membuat Anda menunggu lama.",
         targetHanzi = "不好意思 让 您 久等 了",
         targetPinyin = "Bùhǎoyìsi ràng nín jiǔděng le",
-        wordChips = listOf("不好意思:Bùhǎoyìsi", "让:ràng", "您:nín", "久等:jiǔděng", "了:le"),
+        wordChips = listOf("久等:jiǔděng", "了:le", "让:ràng", "不好意思:Bùhǎoyìsi", "您:nín"),
         correctAnswer = "不好意思,让,您,久等,了",
         audioToSpeak = "不好意思让您久等了。"
     )
@@ -255,7 +255,7 @@ val bab29Stage6Part2Exercises = listOf(
         targetPinyin = "Qǐngwèn zhèjù Zhōngwén yànyǔshì shénme yìsi",
         targetTranslation = "Permisi, pepatah Mandarin ini apa artinya?",
         sentenceWithBlank = "Permisi, pepatah Mandarin ini apa artinya? (arti 意思 = ________)",
-        options = listOf("arti", "karena", "maka", "mengapa"),
+        options = listOf("karena", "maka", "mengapa", "arti"),
         correctAnswer = "arti",
         audioToSpeak = "请问这句中文谚语是什么意思。"
     ),
@@ -266,7 +266,7 @@ val bab29Stage6Part2Exercises = listOf(
         targetTranslation = "Permisi, pepatah Mandarin ini apa artinya?",
         targetHanzi = "请问 这句 中文 谚语是 什么 意思",
         targetPinyin = "Qǐngwèn zhèjù Zhōngwén yànyǔshì shénme yìsi",
-        wordChips = listOf("请问:Qǐngwèn", "这句:zhèjù", "中文:Zhōngwén", "谚语是:yànyǔshì", "什么:shénme", "意思:yìsi"),
+        wordChips = listOf("中文:Zhōngwén", "什么:shénme", "这句:zhèjù", "谚语是:yànyǔshì", "请问:Qǐngwèn", "意思:yìsi"),
         correctAnswer = "请问,这句,中文,谚语是,什么,意思",
         illustrationRes = 0,
         audioToSpeak = "请问这句中文谚语是什么意思。"
@@ -278,7 +278,7 @@ val bab29Stage6Part2Exercises = listOf(
         targetTranslation = "Permisi numpang lewat sebentar, saya mau turun.",
         targetHanzi = "不好意思 借过 一下 我要 下车 了",
         targetPinyin = "Bùhǎoyìsi jièguò yíxià wǒyào xiàchē le",
-        wordChips = listOf("不好意思:Bùhǎoyìsi", "借过:jièguò", "一下:yíxià", "我要:wǒyào", "下车:xiàchē", "了:le"),
+        wordChips = listOf("我要:wǒyào", "一下:yíxià", "不好意思:Bùhǎoyìsi", "借过:jièguò", "了:le", "下车:xiàchē"),
         correctAnswer = "不好意思,借过,一下,我要,下车,了",
         audioToSpeak = "不好意思借过一下我要下车了。"
     )

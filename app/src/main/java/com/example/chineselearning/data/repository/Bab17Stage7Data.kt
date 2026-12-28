@@ -117,7 +117,7 @@ val bab17Stage7Part1Exercises = listOf(
         targetPinyin = "Wǒ shì yì míng xuéshēng",
         targetTranslation = "Saya adalah seorang pelajar.",
         sentenceWithBlank = "Saya adalah seorang pelajar. (arti 名 = ________)",
-        options = listOf("nama", "kakek", "nenek", "suami"),
+        options = listOf("nenek", "suami", "kakek", "nama"),
         correctAnswer = "nama",
         audioToSpeak = "我是一名学生。"
     ),
@@ -128,7 +128,7 @@ val bab17Stage7Part1Exercises = listOf(
         targetTranslation = "Saya adalah seorang pelajar.",
         targetHanzi = "我 是 一 名 学生",
         targetPinyin = "Wǒ shì yì míng xuéshēng",
-        wordChips = listOf("我:Wǒ", "是:shì", "一:yì", "名:míng", "学生:xuéshēng"),
+        wordChips = listOf("学生:xuéshēng", "名:míng", "是:shì", "我:Wǒ", "一:yì"),
         correctAnswer = "我,是,一,名,学生",
         illustrationRes = 0,
         audioToSpeak = "我是一名学生。"
@@ -140,7 +140,7 @@ val bab17Stage7Part1Exercises = listOf(
         targetTranslation = "Ini saya buat sendiri.",
         targetHanzi = "这是 我 自己 做 的",
         targetPinyin = "Zhèshì wǒ zìjǐ zuò de",
-        wordChips = listOf("这是:Zhèshì", "我:wǒ", "自己:zìjǐ", "做:zuò", "的:de"),
+        wordChips = listOf("自己:zìjǐ", "做:zuò", "这是:Zhèshì", "我:wǒ", "的:de"),
         correctAnswer = "这是,我,自己,做,的",
         audioToSpeak = "这是我自己做的。"
     )
@@ -255,7 +255,7 @@ val bab17Stage7Part2Exercises = listOf(
         targetPinyin = "Wǒmen bānyǒu èrshímíng rèài Zhōngwénde xuéshēng",
         targetTranslation = "Kelas kami punya dua puluh siswa pecinta Mandarin.",
         sentenceWithBlank = "Kelas kami punya dua puluh siswa pecinta Mandarin. (arti 名 = ________)",
-        options = listOf("nama", "kakek", "nenek", "suami"),
+        options = listOf("kakek", "nama", "suami", "nenek"),
         correctAnswer = "nama",
         audioToSpeak = "我们班有二十名热爱中文的学生。"
     ),
@@ -266,7 +266,7 @@ val bab17Stage7Part2Exercises = listOf(
         targetTranslation = "Kelas kami punya dua puluh siswa pecinta Mandarin.",
         targetHanzi = "我们 班有 二十名 热爱 中文的 学生",
         targetPinyin = "Wǒmen bānyǒu èrshímíng rèài Zhōngwénde xuéshēng",
-        wordChips = listOf("我们:Wǒmen", "班有:bānyǒu", "二十名:èrshímíng", "热爱:rèài", "中文的:Zhōngwénde", "学生:xuéshēng"),
+        wordChips = listOf("学生:xuéshēng", "班有:bānyǒu", "我们:Wǒmen", "热爱:rèài", "二十名:èrshímíng", "中文的:Zhōngwénde"),
         correctAnswer = "我们,班有,二十名,热爱,中文的,学生",
         illustrationRes = 0,
         audioToSpeak = "我们班有二十名热爱中文的学生。"
@@ -278,7 +278,7 @@ val bab17Stage7Part2Exercises = listOf(
         targetTranslation = "Akhir pekan saya sering memasak makan malam sendiri di dapur.",
         targetHanzi = "周末我 经常 自己在 厨房 做 晚饭",
         targetPinyin = "Zhōumòwǒ jīngcháng zìjǐzài chúfáng zuò wǎnfàn",
-        wordChips = listOf("周末我:Zhōumòwǒ", "经常:jīngcháng", "自己在:zìjǐzài", "厨房:chúfáng", "做:zuò", "晚饭:wǎnfàn"),
+        wordChips = listOf("周末我:Zhōumòwǒ", "自己在:zìjǐzài", "经常:jīngcháng", "厨房:chúfáng", "做:zuò", "晚饭:wǎnfàn"),
         correctAnswer = "周末我,经常,自己在,厨房,做,晚饭",
         audioToSpeak = "周末我经常自己在厨房做晚饭。"
     )

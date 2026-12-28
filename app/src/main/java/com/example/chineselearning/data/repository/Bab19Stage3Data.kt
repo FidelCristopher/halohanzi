@@ -117,7 +117,7 @@ val bab19Stage3Part1Exercises = listOf(
         targetPinyin = "Dōngtiān shìhé hē hóngchá",
         targetTranslation = "Musim dingin cocok minum teh hitam.",
         sentenceWithBlank = "Musim dingin cocok minum teh hitam. (arti 红茶 = ________)",
-        options = listOf("teh hitam", "rumah makan", "memesan (makanan)", "daging"),
+        options = listOf("rumah makan", "daging", "memesan (makanan)", "teh hitam"),
         correctAnswer = "teh hitam",
         audioToSpeak = "冬天适合喝红茶。"
     ),
@@ -140,7 +140,7 @@ val bab19Stage3Part1Exercises = listOf(
         targetTranslation = "Aroma teh hijau sangat segar.",
         targetHanzi = "绿茶 味道 很 清香",
         targetPinyin = "Lǜchá wèidào hěn qīngxiāng",
-        wordChips = listOf("绿茶:Lǜchá", "味道:wèidào", "很:hěn", "清香:qīngxiāng"),
+        wordChips = listOf("味道:wèidào", "清香:qīngxiāng", "很:hěn", "绿茶:Lǜchá"),
         correctAnswer = "绿茶,味道,很,清香",
         audioToSpeak = "绿茶味道很清香。"
     )
@@ -255,7 +255,7 @@ val bab19Stage3Part2Exercises = listOf(
         targetPinyin = "Xiàwǔchá shíjiānwǒ xǐhuan pàoyì bēi hóngchá",
         targetTranslation = "Saat teh sore saya suka menyeduh secangkir teh hitam.",
         sentenceWithBlank = "Saat teh sore saya suka menyeduh secangkir teh hitam. (arti 红茶 = ________)",
-        options = listOf("teh hitam", "rumah makan", "memesan (makanan)", "daging"),
+        options = listOf("rumah makan", "daging", "teh hitam", "memesan (makanan)"),
         correctAnswer = "teh hitam",
         audioToSpeak = "下午茶时间我喜欢泡一杯红茶。"
     ),
@@ -266,7 +266,7 @@ val bab19Stage3Part2Exercises = listOf(
         targetTranslation = "Saat teh sore saya suka menyeduh secangkir teh hitam.",
         targetHanzi = "下午茶 时间我 喜欢 泡一 杯 红茶",
         targetPinyin = "Xiàwǔchá shíjiānwǒ xǐhuan pàoyì bēi hóngchá",
-        wordChips = listOf("下午茶:Xiàwǔchá", "时间我:shíjiānwǒ", "喜欢:xǐhuan", "泡一:pàoyì", "杯:bēi", "红茶:hóngchá"),
+        wordChips = listOf("泡一:pàoyì", "时间我:shíjiānwǒ", "喜欢:xǐhuan", "红茶:hóngchá", "下午茶:Xiàwǔchá", "杯:bēi"),
         correctAnswer = "下午茶,时间我,喜欢,泡一,杯,红茶",
         illustrationRes = 0,
         audioToSpeak = "下午茶时间我喜欢泡一杯红茶。"
@@ -278,7 +278,7 @@ val bab19Stage3Part2Exercises = listOf(
         targetTranslation = "Kakek paling gemar minum teh hijau segar dari Hangzhou.",
         targetHanzi = "爷爷 最爱喝 杭州 产的 新鲜 绿茶",
         targetPinyin = "Yéye zuìàihē Hángzhōu chǎnde xīnxiān lǜchá",
-        wordChips = listOf("爷爷:Yéye", "最爱喝:zuìàihē", "杭州:Hángzhōu", "产的:chǎnde", "新鲜:xīnxiān", "绿茶:lǜchá"),
+        wordChips = listOf("绿茶:lǜchá", "新鲜:xīnxiān", "杭州:Hángzhōu", "产的:chǎnde", "最爱喝:zuìàihē", "爷爷:Yéye"),
         correctAnswer = "爷爷,最爱喝,杭州,产的,新鲜,绿茶",
         audioToSpeak = "爷爷最爱喝杭州产的新鲜绿茶。"
     )

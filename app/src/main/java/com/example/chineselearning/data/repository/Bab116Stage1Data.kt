@@ -134,7 +134,7 @@ val bab116Stage1Part1Exercises = listOf(
         targetTranslation = "Saya tinggal di Beijing.",
         targetHanzi = "我 居住 在 北京。",
         targetPinyin = "Wǒ jūzhù zài Běijīng.",
-        wordChips = listOf("我:Wǒ", "居住:jūzhù", "在:zài", "北京。:Běijīng."),
+        wordChips = listOf("北京。:Běijīng.", "居住:jūzhù", "在:zài", "我:Wǒ"),
         correctAnswer = "我,居住,在,北京。",
         audioToSpeak = "我居住在北京。"
     )
@@ -255,7 +255,7 @@ val bab116Stage1Part2Exercises = listOf(
         targetTranslation = "Hunian ini sangat besar dan nyaman.",
         targetHanzi = "这 套 住房 很大 很 舒服。",
         targetPinyin = "Zhè tào zhùfáng hěndà hěn shūfu.",
-        wordChips = listOf("这:Zhè", "套:tào", "住房:zhùfáng", "很大:hěndà", "很:hěn", "舒服。:shūfu."),
+        wordChips = listOf("套:tào", "很大:hěndà", "住房:zhùfáng", "这:Zhè", "很:hěn", "舒服。:shūfu."),
         correctAnswer = "这,套,住房,很大,很,舒服。",
         illustrationRes = 0,
         audioToSpeak = "这套住房很大很舒服。"
@@ -268,7 +268,7 @@ val bab116Stage1Part2Exercises = listOf(
         targetTranslation = "Banyak orang suka tinggal di sini.",
         targetHanzi = "很多 人 喜欢 在 这里 居住。",
         targetPinyin = "Hěnduō rén xǐhuan zài zhèlǐ jūzhù.",
-        wordChips = listOf("很多:Hěnduō", "人:rén", "喜欢:xǐhuan", "在:zài", "这里:zhèlǐ", "居住。:jūzhù."),
+        wordChips = listOf("喜欢:xǐhuan", "这里:zhèlǐ", "在:zài", "人:rén", "很多:Hěnduō", "居住。:jūzhù."),
         correctAnswer = "很多,人,喜欢,在,这里,居住。",
         audioToSpeak = "很多人喜欢在这里居住。"
     )

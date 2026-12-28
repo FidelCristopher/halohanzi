@@ -117,7 +117,7 @@ val bab7Stage6Part1Exercises = listOf(
         targetPinyin = "Duō chī xīnxiān shuǐguǒ",
         targetTranslation = "Banyak makan buah segar.",
         sentenceWithBlank = "Banyak makan buah segar. (arti 水果 = ________)",
-        options = listOf("buah-buahan", "makan", "minum", "air"),
+        options = listOf("air", "minum", "buah-buahan", "makan"),
         correctAnswer = "buah-buahan",
         audioToSpeak = "多吃新鲜水果。"
     ),
@@ -128,7 +128,7 @@ val bab7Stage6Part1Exercises = listOf(
         targetTranslation = "Banyak makan buah segar.",
         targetHanzi = "多 吃 新鲜 水果",
         targetPinyin = "Duō chī xīnxiān shuǐguǒ",
-        wordChips = listOf("多:Duō", "吃:chī", "新鲜:xīnxiān", "水果:shuǐguǒ"),
+        wordChips = listOf("新鲜:xīnxiān", "水果:shuǐguǒ", "多:Duō", "吃:chī"),
         correctAnswer = "多,吃,新鲜,水果",
         illustrationRes = 0,
         audioToSpeak = "多吃新鲜水果。"
@@ -140,7 +140,7 @@ val bab7Stage6Part1Exercises = listOf(
         targetTranslation = "Apel ini sangat manis.",
         targetHanzi = "这 个 苹果 很 甜",
         targetPinyin = "Zhè gè píngguǒ hěn tián",
-        wordChips = listOf("这:Zhè", "个:gè", "苹果:píngguǒ", "很:hěn", "甜:tián"),
+        wordChips = listOf("很:hěn", "苹果:píngguǒ", "个:gè", "这:Zhè", "甜:tián"),
         correctAnswer = "这,个,苹果,很,甜",
         audioToSpeak = "这个苹果很甜。"
     )
@@ -255,7 +255,7 @@ val bab7Stage6Part2Exercises = listOf(
         targetPinyin = "Wǒqù chāoshì mǎile yìxiē xīnxiān shuǐguǒ",
         targetTranslation = "Saya pergi ke supermarket membeli beberapa buah segar.",
         sentenceWithBlank = "Saya pergi ke supermarket membeli beberapa buah segar. (arti 水果 = ________)",
-        options = listOf("buah-buahan", "makan", "minum", "air"),
+        options = listOf("makan", "air", "minum", "buah-buahan"),
         correctAnswer = "buah-buahan",
         audioToSpeak = "我去超市买了一些新鲜水果。"
     ),
@@ -266,7 +266,7 @@ val bab7Stage6Part2Exercises = listOf(
         targetTranslation = "Saya pergi ke supermarket membeli beberapa buah segar.",
         targetHanzi = "我去 超市 买了 一些 新鲜 水果",
         targetPinyin = "Wǒqù chāoshì mǎile yìxiē xīnxiān shuǐguǒ",
-        wordChips = listOf("我去:Wǒqù", "超市:chāoshì", "买了:mǎile", "一些:yìxiē", "新鲜:xīnxiān", "水果:shuǐguǒ"),
+        wordChips = listOf("买了:mǎile", "水果:shuǐguǒ", "新鲜:xīnxiān", "一些:yìxiē", "超市:chāoshì", "我去:Wǒqù"),
         correctAnswer = "我去,超市,买了,一些,新鲜,水果",
         illustrationRes = 0,
         audioToSpeak = "我去超市买了一些新鲜水果。"
@@ -278,7 +278,7 @@ val bab7Stage6Part2Exercises = listOf(
         targetTranslation = "Makan sebutir apel setelah makan sangat baik untuk tubuh.",
         targetHanzi = "饭后 吃一个 苹果 对 身体 很好",
         targetPinyin = "Fànhòu chīyígè píngguǒ duì shēntǐ hěnhǎo",
-        wordChips = listOf("饭后:Fànhòu", "吃一个:chīyígè", "苹果:píngguǒ", "对:duì", "身体:shēntǐ", "很好:hěnhǎo"),
+        wordChips = listOf("身体:shēntǐ", "饭后:Fànhòu", "对:duì", "吃一个:chīyígè", "苹果:píngguǒ", "很好:hěnhǎo"),
         correctAnswer = "饭后,吃一个,苹果,对,身体,很好",
         audioToSpeak = "饭后吃一个苹果对身体很好。"
     )

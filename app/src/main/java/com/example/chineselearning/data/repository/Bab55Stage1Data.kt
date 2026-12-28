@@ -117,7 +117,7 @@ val bab55Stage1Part1Exercises = listOf(
         targetPinyin = "Wǒ yìbān zǎoshang qīdiǎn qǐchuáng",
         targetTranslation = "Saya biasanya bangun pukul tujuh pagi.",
         sentenceWithBlank = "Saya biasanya bangun pukul tujuh pagi. (arti 主要 = ________)",
-        options = listOf("utama", "umumnya", "terus-menerus", "sambil"),
+        options = listOf("terus-menerus", "umumnya", "sambil", "utama"),
         correctAnswer = "utama",
         audioToSpeak = "我一般早上七点起床。"
     ),
@@ -128,7 +128,7 @@ val bab55Stage1Part1Exercises = listOf(
         targetTranslation = "Saya biasanya bangun pukul tujuh pagi.",
         targetHanzi = "我 一般 早上 七点 起床",
         targetPinyin = "Wǒ yìbān zǎoshang qīdiǎn qǐchuáng",
-        wordChips = listOf("我:Wǒ", "一般:yìbān", "早上:zǎoshang", "七点:qīdiǎn", "起床:qǐchuáng"),
+        wordChips = listOf("早上:zǎoshang", "我:Wǒ", "七点:qīdiǎn", "一般:yìbān", "起床:qǐchuáng"),
         correctAnswer = "我,一般,早上,七点,起床",
         illustrationRes = 0,
         audioToSpeak = "我一般早上七点起床。"
@@ -140,7 +140,7 @@ val bab55Stage1Part1Exercises = listOf(
         targetTranslation = "Terima kasih atas dukunganmu selama ini.",
         targetHanzi = "谢谢你 一直 以来 的 支持",
         targetPinyin = "Xièxienǐ yìzhí yǐlái de zhīchí",
-        wordChips = listOf("谢谢你:Xièxienǐ", "一直:yìzhí", "以来:yǐlái", "的:de", "支持:zhīchí"),
+        wordChips = listOf("以来:yǐlái", "支持:zhīchí", "一直:yìzhí", "谢谢你:Xièxienǐ", "的:de"),
         correctAnswer = "谢谢你,一直,以来,的,支持",
         audioToSpeak = "谢谢你一直以来的支持。"
     )
@@ -255,7 +255,7 @@ val bab55Stage1Part2Exercises = listOf(
         targetPinyin = "Zhècìhuìyì zhǔyàotǎolùn xiàbànniánde chǎnpǐn yánfāyǔ tuīguǎngjìhuà",
         targetTranslation = "Rapat kali ini utamanya membahas rencana pengembangan dan promosi produk semester depan.",
         sentenceWithBlank = "Rapat kali ini utamanya membahas rencana pengembangan dan promosi produk semester depan. (arti 一般 = ________)",
-        options = listOf("umumnya", "utama", "terus-menerus", "sambil"),
+        options = listOf("terus-menerus", "sambil", "umumnya", "utama"),
         correctAnswer = "umumnya",
         audioToSpeak = "这次会议主要讨论下半年的产品研发与推广计划。"
     ),
@@ -266,7 +266,7 @@ val bab55Stage1Part2Exercises = listOf(
         targetTranslation = "Rapat kali ini utamanya membahas rencana pengembangan dan promosi produk semester depan.",
         targetHanzi = "这次会议 主要讨论 下半年的 产品 研发与 推广计划",
         targetPinyin = "Zhècìhuìyì zhǔyàotǎolùn xiàbànniánde chǎnpǐn yánfāyǔ tuīguǎngjìhuà",
-        wordChips = listOf("这次会议:Zhècìhuìyì", "主要讨论:zhǔyàotǎolùn", "下半年的:xiàbànniánde", "产品:chǎnpǐn", "研发与:yánfāyǔ", "推广计划:tuīguǎngjìhuà"),
+        wordChips = listOf("推广计划:tuīguǎngjìhuà", "研发与:yánfāyǔ", "主要讨论:zhǔyàotǎolùn", "这次会议:Zhècìhuìyì", "下半年的:xiàbànniánde", "产品:chǎnpǐn"),
         correctAnswer = "这次会议,主要讨论,下半年的,产品,研发与,推广计划",
         illustrationRes = 0,
         audioToSpeak = "这次会议主要讨论下半年的产品研发与推广计划。"
@@ -278,7 +278,7 @@ val bab55Stage1Part2Exercises = listOf(
         targetTranslation = "Meskipun pindah ke kota berbeda, kami selalu menjaga komunikasi yang erat.",
         targetHanzi = "虽然搬到了 不同城市但 我们一直 保持着 密切的 联系",
         targetPinyin = "Suīránbāndàole bùtóngchéngshìdàn wǒmenyìzhí bǎochízhe mìqiède liánxì",
-        wordChips = listOf("虽然搬到了:Suīránbāndàole", "不同城市但:bùtóngchéngshìdàn", "我们一直:wǒmenyìzhí", "保持着:bǎochízhe", "密切的:mìqiède", "联系:liánxì"),
+        wordChips = listOf("密切的:mìqiède", "联系:liánxì", "保持着:bǎochízhe", "不同城市但:bùtóngchéngshìdàn", "虽然搬到了:Suīránbāndàole", "我们一直:wǒmenyìzhí"),
         correctAnswer = "虽然搬到了,不同城市但,我们一直,保持着,密切的,联系",
         audioToSpeak = "虽然搬到了不同城市但我们一直保持着密切的联系。"
     )

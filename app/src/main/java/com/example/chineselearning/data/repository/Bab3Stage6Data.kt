@@ -117,7 +117,7 @@ val bab3Stage6Part1Exercises = listOf(
         targetPinyin = "Nǐ jiā yǒu jǐ kǒurén",
         targetTranslation = "Di keluargamu ada berapa orang?",
         sentenceWithBlank = "Di keluargamu ada berapa orang? (arti 几 = ________)",
-        options = listOf("berapa (jumlah kecil)", "satu", "dua", "tiga"),
+        options = listOf("satu", "dua", "berapa (jumlah kecil)", "tiga"),
         correctAnswer = "berapa (jumlah kecil)",
         audioToSpeak = "你家有几口人。"
     ),
@@ -128,7 +128,7 @@ val bab3Stage6Part1Exercises = listOf(
         targetTranslation = "Di keluargamu ada berapa orang?",
         targetHanzi = "你 家 有 几 口人",
         targetPinyin = "Nǐ jiā yǒu jǐ kǒurén",
-        wordChips = listOf("你:Nǐ", "家:jiā", "有:yǒu", "几:jǐ", "口人:kǒurén"),
+        wordChips = listOf("几:jǐ", "你:Nǐ", "家:jiā", "口人:kǒurén", "有:yǒu"),
         correctAnswer = "你,家,有,几,口人",
         illustrationRes = 0,
         audioToSpeak = "你家有几口人。"
@@ -140,7 +140,7 @@ val bab3Stage6Part1Exercises = listOf(
         targetTranslation = "Ini harganya berapa?",
         targetHanzi = "这 个 多少 钱",
         targetPinyin = "Zhè gè duōshao qián",
-        wordChips = listOf("这:Zhè", "个:gè", "多少:duōshao", "钱:qián"),
+        wordChips = listOf("个:gè", "多少:duōshao", "钱:qián", "这:Zhè"),
         correctAnswer = "这,个,多少,钱",
         audioToSpeak = "这个多少钱。"
     )
@@ -255,7 +255,7 @@ val bab3Stage6Part2Exercises = listOf(
         targetPinyin = "Qǐngwèn zhè jīn píngguǒ duōshao qián",
         targetTranslation = "Permisi, satu kati apel ini harganya berapa?",
         sentenceWithBlank = "Permisi, satu kati apel ini harganya berapa? (arti 几 = ________)",
-        options = listOf("berapa (jumlah kecil)", "satu", "dua", "tiga"),
+        options = listOf("berapa (jumlah kecil)", "tiga", "dua", "satu"),
         correctAnswer = "berapa (jumlah kecil)",
         audioToSpeak = "请问这斤苹果多少钱。"
     ),
@@ -266,7 +266,7 @@ val bab3Stage6Part2Exercises = listOf(
         targetTranslation = "Permisi, satu kati apel ini harganya berapa?",
         targetHanzi = "请问 这 斤 苹果 多少 钱",
         targetPinyin = "Qǐngwèn zhè jīn píngguǒ duōshao qián",
-        wordChips = listOf("请问:Qǐngwèn", "这:zhè", "斤:jīn", "苹果:píngguǒ", "多少:duōshao", "钱:qián"),
+        wordChips = listOf("这:zhè", "请问:Qǐngwèn", "苹果:píngguǒ", "斤:jīn", "钱:qián", "多少:duōshao"),
         correctAnswer = "请问,这,斤,苹果,多少,钱",
         illustrationRes = 0,
         audioToSpeak = "请问这斤苹果多少钱。"
@@ -278,7 +278,7 @@ val bab3Stage6Part2Exercises = listOf(
         targetTranslation = "Kamu mau beli berapa buah roti untuk dimakan?",
         targetHanzi = "你想 买 几 个 面包 吃",
         targetPinyin = "Nǐxiǎng mǎi jǐ gè miànbāo chī",
-        wordChips = listOf("你想:Nǐxiǎng", "买:mǎi", "几:jǐ", "个:gè", "面包:miànbāo", "吃:chī"),
+        wordChips = listOf("几:jǐ", "个:gè", "你想:Nǐxiǎng", "面包:miànbāo", "吃:chī", "买:mǎi"),
         correctAnswer = "你想,买,几,个,面包,吃",
         audioToSpeak = "你想买几个面包吃。"
     )

@@ -117,7 +117,7 @@ val bab31Stage6Part1Exercises = listOf(
         targetPinyin = "Hǎojiǔ méi jiànmiàn le",
         targetTranslation = "Sudah lama sekali tidak bertemu.",
         sentenceWithBlank = "Sudah lama sekali tidak bertemu. (arti 身边 = ________)",
-        options = listOf("di sisi", "pasangan hidup", "suami istri", "menikah"),
+        options = listOf("pasangan hidup", "di sisi", "suami istri", "menikah"),
         correctAnswer = "di sisi",
         audioToSpeak = "好久没见面了。"
     ),
@@ -128,7 +128,7 @@ val bab31Stage6Part1Exercises = listOf(
         targetTranslation = "Sudah lama sekali tidak bertemu.",
         targetHanzi = "好久 没 见面 了",
         targetPinyin = "Hǎojiǔ méi jiànmiàn le",
-        wordChips = listOf("好久:Hǎojiǔ", "没:méi", "见面:jiànmiàn", "了:le"),
+        wordChips = listOf("了:le", "好久:Hǎojiǔ", "见面:jiànmiàn", "没:méi"),
         correctAnswer = "好久,没,见面,了",
         illustrationRes = 0,
         audioToSpeak = "好久没见面了。"
@@ -140,7 +140,7 @@ val bab31Stage6Part1Exercises = listOf(
         targetTranslation = "Tolong jaga dirimu baik-baik.",
         targetHanzi = "请 照顾 好 自己",
         targetPinyin = "Qǐng zhàogù hǎo zìjǐ",
-        wordChips = listOf("请:Qǐng", "照顾:zhàogù", "好:hǎo", "自己:zìjǐ"),
+        wordChips = listOf("照顾:zhàogù", "好:hǎo", "请:Qǐng", "自己:zìjǐ"),
         correctAnswer = "请,照顾,好,自己",
         audioToSpeak = "请照顾好自己。"
     )
@@ -255,7 +255,7 @@ val bab31Stage6Part2Exercises = listOf(
         targetPinyin = "Zhēnxīshēnbiān deměi yíwèi jiārén héhǎo péngyou",
         targetTranslation = "Hargailah setiap anggota keluarga dan sahabat di sekitarmu.",
         sentenceWithBlank = "Hargailah setiap anggota keluarga dan sahabat di sekitarmu. (arti 见面 = ________)",
-        options = listOf("bertemu", "pasangan hidup", "suami istri", "menikah"),
+        options = listOf("pasangan hidup", "bertemu", "menikah", "suami istri"),
         correctAnswer = "bertemu",
         audioToSpeak = "珍惜身边的每一位家人和好朋友。"
     ),
@@ -266,7 +266,7 @@ val bab31Stage6Part2Exercises = listOf(
         targetTranslation = "Hargailah setiap anggota keluarga dan sahabat di sekitarmu.",
         targetHanzi = "珍惜身边 的每 一位 家人 和好 朋友",
         targetPinyin = "Zhēnxīshēnbiān deměi yíwèi jiārén héhǎo péngyou",
-        wordChips = listOf("珍惜身边:Zhēnxīshēnbiān", "的每:deměi", "一位:yíwèi", "家人:jiārén", "和好:héhǎo", "朋友:péngyou"),
+        wordChips = listOf("朋友:péngyou", "家人:jiārén", "的每:deměi", "珍惜身边:Zhēnxīshēnbiān", "一位:yíwèi", "和好:héhǎo"),
         correctAnswer = "珍惜身边,的每,一位,家人,和好,朋友",
         illustrationRes = 0,
         audioToSpeak = "珍惜身边的每一位家人和好朋友。"
@@ -278,7 +278,7 @@ val bab31Stage6Part2Exercises = listOf(
         targetTranslation = "Akhir pekan kalau senggang yuk janjian bertemu dan mengobrol.",
         targetHanzi = "周末有空 咱们约个 时间 见面 聊聊天 吧",
         targetPinyin = "Zhōumòyǒukòng zánmenyuēgè shíjiān jiànmiàn liáoliaotiān ba",
-        wordChips = listOf("周末有空:Zhōumòyǒukòng", "咱们约个:zánmenyuēgè", "时间:shíjiān", "见面:jiànmiàn", "聊聊天:liáoliaotiān", "吧:ba"),
+        wordChips = listOf("吧:ba", "咱们约个:zánmenyuēgè", "时间:shíjiān", "聊聊天:liáoliaotiān", "见面:jiànmiàn", "周末有空:Zhōumòyǒukòng"),
         correctAnswer = "周末有空,咱们约个,时间,见面,聊聊天,吧",
         audioToSpeak = "周末有空咱们约个时间见面聊聊天吧。"
     )

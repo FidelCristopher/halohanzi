@@ -117,7 +117,7 @@ val bab25Stage7Part1Exercises = listOf(
         targetPinyin = "Zuòjiǔ le qǐlái dòngyí dòng",
         targetTranslation = "Sudah lama duduk, berdirilah bergerak sebentar.",
         sentenceWithBlank = "Sudah lama duduk, berdirilah bergerak sebentar. (arti 动 = ________)",
-        options = listOf("bergerak", "olahraga", "berlari", "lari pagi"),
+        options = listOf("lari pagi", "olahraga", "berlari", "bergerak"),
         correctAnswer = "bergerak",
         audioToSpeak = "坐久了起来动一动。"
     ),
@@ -128,7 +128,7 @@ val bab25Stage7Part1Exercises = listOf(
         targetTranslation = "Sudah lama duduk, berdirilah bergerak sebentar.",
         targetHanzi = "坐久 了 起来 动一 动",
         targetPinyin = "Zuòjiǔ le qǐlái dòngyí dòng",
-        wordChips = listOf("坐久:Zuòjiǔ", "了:le", "起来:qǐlái", "动一:dòngyí", "动:dòng"),
+        wordChips = listOf("坐久:Zuòjiǔ", "动一:dòngyí", "了:le", "动:dòng", "起来:qǐlái"),
         correctAnswer = "坐久,了,起来,动一,动",
         illustrationRes = 0,
         audioToSpeak = "坐久了起来动一动。"
@@ -140,7 +140,7 @@ val bab25Stage7Part1Exercises = listOf(
         targetTranslation = "Hari ini mendaki gunung agak lelah.",
         targetHanzi = "今天 爬山 有点儿 累",
         targetPinyin = "Jīntiān páshān yǒudiǎnr lèi",
-        wordChips = listOf("今天:Jīntiān", "爬山:páshān", "有点儿:yǒudiǎnr", "累:lèi"),
+        wordChips = listOf("有点儿:yǒudiǎnr", "爬山:páshān", "累:lèi", "今天:Jīntiān"),
         correctAnswer = "今天,爬山,有点儿,累",
         audioToSpeak = "今天爬山有点儿累。"
     )
@@ -255,7 +255,7 @@ val bab25Stage7Part2Exercises = listOf(
         targetPinyin = "Guīlǜduànliàn néngràng wǒmende shēntǐ yuèláiyuè qiángzhuàng",
         targetTranslation = "Olahraga teratur membuat tubuh kita semakin kuat.",
         sentenceWithBlank = "Olahraga teratur membuat tubuh kita semakin kuat. (arti 身体 = ________)",
-        options = listOf("tubuh", "olahraga", "berlari", "lari pagi"),
+        options = listOf("lari pagi", "tubuh", "berlari", "olahraga"),
         correctAnswer = "tubuh",
         audioToSpeak = "规律锻炼能让我们的身体越来越强壮。"
     ),
@@ -266,7 +266,7 @@ val bab25Stage7Part2Exercises = listOf(
         targetTranslation = "Olahraga teratur membuat tubuh kita semakin kuat.",
         targetHanzi = "规律锻炼 能让 我们的 身体 越来越 强壮",
         targetPinyin = "Guīlǜduànliàn néngràng wǒmende shēntǐ yuèláiyuè qiángzhuàng",
-        wordChips = listOf("规律锻炼:Guīlǜduànliàn", "能让:néngràng", "我们的:wǒmende", "身体:shēntǐ", "越来越:yuèláiyuè", "强壮:qiángzhuàng"),
+        wordChips = listOf("强壮:qiángzhuàng", "我们的:wǒmende", "能让:néngràng", "规律锻炼:Guīlǜduànliàn", "身体:shēntǐ", "越来越:yuèláiyuè"),
         correctAnswer = "规律锻炼,能让,我们的,身体,越来越,强壮",
         illustrationRes = 0,
         audioToSpeak = "规律锻炼能让我们的身体越来越强壮。"
@@ -278,7 +278,7 @@ val bab25Stage7Part2Exercises = listOf(
         targetTranslation = "Seharian kerja lelah, mandi air hangat lalu istirahat lebih awal.",
         targetHanzi = "工作一天 累了 洗个 热水澡 早点 休息",
         targetPinyin = "Gōngzuòyìtiān lèile xǐgè rèshuǐzǎo zǎodiǎn xiūxi",
-        wordChips = listOf("工作一天:Gōngzuòyìtiān", "累了:lèile", "洗个:xǐgè", "热水澡:rèshuǐzǎo", "早点:zǎodiǎn", "休息:xiūxi"),
+        wordChips = listOf("热水澡:rèshuǐzǎo", "工作一天:Gōngzuòyìtiān", "洗个:xǐgè", "休息:xiūxi", "早点:zǎodiǎn", "累了:lèile"),
         correctAnswer = "工作一天,累了,洗个,热水澡,早点,休息",
         audioToSpeak = "工作一天累了洗个热水澡早点休息。"
     )

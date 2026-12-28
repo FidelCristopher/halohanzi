@@ -117,7 +117,7 @@ val bab10Stage1Part1Exercises = listOf(
         targetPinyin = "Lùshàng chē hěn duō",
         targetTranslation = "Di jalan kendaraan sangat banyak.",
         sentenceWithBlank = "Di jalan kendaraan sangat banyak. (arti 车 = ________)",
-        options = listOf("kendaraan", "naik", "taksi", "menyetir"),
+        options = listOf("menyetir", "naik", "kendaraan", "taksi"),
         correctAnswer = "kendaraan",
         audioToSpeak = "路上车很多。"
     ),
@@ -128,7 +128,7 @@ val bab10Stage1Part1Exercises = listOf(
         targetTranslation = "Di jalan kendaraan sangat banyak.",
         targetHanzi = "路上 车 很 多",
         targetPinyin = "Lùshàng chē hěn duō",
-        wordChips = listOf("路上:Lùshàng", "车:chē", "很:hěn", "多:duō"),
+        wordChips = listOf("车:chē", "多:duō", "很:hěn", "路上:Lùshàng"),
         correctAnswer = "路上,车,很,多",
         illustrationRes = 0,
         audioToSpeak = "路上车很多。"
@@ -140,7 +140,7 @@ val bab10Stage1Part1Exercises = listOf(
         targetTranslation = "Saya naik bus pergi kerja.",
         targetHanzi = "我 坐 公交车 上班",
         targetPinyin = "Wǒ zuò gōngjiāochē shàngbān",
-        wordChips = listOf("我:Wǒ", "坐:zuò", "公交车:gōngjiāochē", "上班:shàngbān"),
+        wordChips = listOf("上班:shàngbān", "我:Wǒ", "坐:zuò", "公交车:gōngjiāochē"),
         correctAnswer = "我,坐,公交车,上班",
         audioToSpeak = "我坐公交车上班。"
     )
@@ -255,7 +255,7 @@ val bab10Stage1Part2Exercises = listOf(
         targetPinyin = "Zǎogāofēng lùshàng de chē yǒudiǎnr dǔ",
         targetTranslation = "Jam sibuk pagi kendaraan di jalan agak macet.",
         sentenceWithBlank = "Jam sibuk pagi kendaraan di jalan agak macet. (arti 车 = ________)",
-        options = listOf("kendaraan", "naik", "taksi", "menyetir"),
+        options = listOf("kendaraan", "naik", "menyetir", "taksi"),
         correctAnswer = "kendaraan",
         audioToSpeak = "早高峰路上的车有点儿堵。"
     ),
@@ -266,7 +266,7 @@ val bab10Stage1Part2Exercises = listOf(
         targetTranslation = "Jam sibuk pagi kendaraan di jalan agak macet.",
         targetHanzi = "早高峰 路上 的 车 有点儿 堵",
         targetPinyin = "Zǎogāofēng lùshàng de chē yǒudiǎnr dǔ",
-        wordChips = listOf("早高峰:Zǎogāofēng", "路上:lùshàng", "的:de", "车:chē", "有点儿:yǒudiǎnr", "堵:dǔ"),
+        wordChips = listOf("车:chē", "的:de", "早高峰:Zǎogāofēng", "堵:dǔ", "路上:lùshàng", "有点儿:yǒudiǎnr"),
         correctAnswer = "早高峰,路上,的,车,有点儿,堵",
         illustrationRes = 0,
         audioToSpeak = "早高峰路上的车有点儿堵。"
@@ -278,7 +278,7 @@ val bab10Stage1Part2Exercises = listOf(
         targetTranslation = "Kita naik MRT pergi ke pusat kota yuk.",
         targetHanzi = "我们 坐 地铁 去 市中心 吧",
         targetPinyin = "Wǒmen zuò dìtiě qù shìzhōngxīn ba",
-        wordChips = listOf("我们:Wǒmen", "坐:zuò", "地铁:dìtiě", "去:qù", "市中心:shìzhōngxīn", "吧:ba"),
+        wordChips = listOf("市中心:shìzhōngxīn", "吧:ba", "地铁:dìtiě", "我们:Wǒmen", "去:qù", "坐:zuò"),
         correctAnswer = "我们,坐,地铁,去,市中心,吧",
         audioToSpeak = "我们坐地铁去市中心吧。"
     )

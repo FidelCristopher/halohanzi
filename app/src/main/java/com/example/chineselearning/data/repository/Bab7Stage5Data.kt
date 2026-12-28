@@ -117,7 +117,7 @@ val bab7Stage5Part1Exercises = listOf(
         targetPinyin = "Wǒ měitiān chī gè jīdàn",
         targetTranslation = "Saya setiap hari makan sebutir telur.",
         sentenceWithBlank = "Saya setiap hari makan sebutir telur. (arti 鸡蛋 = ________)",
-        options = listOf("telur ayam", "makan", "minum", "air"),
+        options = listOf("makan", "air", "telur ayam", "minum"),
         correctAnswer = "telur ayam",
         audioToSpeak = "我每天吃个鸡蛋。"
     ),
@@ -128,7 +128,7 @@ val bab7Stage5Part1Exercises = listOf(
         targetTranslation = "Saya setiap hari makan sebutir telur.",
         targetHanzi = "我 每天 吃 个 鸡蛋",
         targetPinyin = "Wǒ měitiān chī gè jīdàn",
-        wordChips = listOf("我:Wǒ", "每天:měitiān", "吃:chī", "个:gè", "鸡蛋:jīdàn"),
+        wordChips = listOf("每天:měitiān", "鸡蛋:jīdàn", "个:gè", "我:Wǒ", "吃:chī"),
         correctAnswer = "我,每天,吃,个,鸡蛋",
         illustrationRes = 0,
         audioToSpeak = "我每天吃个鸡蛋。"
@@ -140,7 +140,7 @@ val bab7Stage5Part1Exercises = listOf(
         targetTranslation = "Masakan hari ini benar-benar beragam.",
         targetHanzi = "今天 的 菜 真 丰富",
         targetPinyin = "Jīntiān de cài zhēn fēngfù",
-        wordChips = listOf("今天:Jīntiān", "的:de", "菜:cài", "真:zhēn", "丰富:fēngfù"),
+        wordChips = listOf("的:de", "菜:cài", "丰富:fēngfù", "今天:Jīntiān", "真:zhēn"),
         correctAnswer = "今天,的,菜,真,丰富",
         audioToSpeak = "今天的菜真丰富。"
     )
@@ -255,7 +255,7 @@ val bab7Stage5Part2Exercises = listOf(
         targetPinyin = "Zǎofàn chīyí gèzhǔ jīdàn hěnyǒu yíngyǎng",
         targetTranslation = "Sarapan sebutir telur rebus sangat bergizi.",
         sentenceWithBlank = "Sarapan sebutir telur rebus sangat bergizi. (arti 鸡蛋 = ________)",
-        options = listOf("telur ayam", "makan", "minum", "air"),
+        options = listOf("telur ayam", "air", "makan", "minum"),
         correctAnswer = "telur ayam",
         audioToSpeak = "早饭吃一个煮鸡蛋很有营养。"
     ),
@@ -266,7 +266,7 @@ val bab7Stage5Part2Exercises = listOf(
         targetTranslation = "Sarapan sebutir telur rebus sangat bergizi.",
         targetHanzi = "早饭 吃一 个煮 鸡蛋 很有 营养",
         targetPinyin = "Zǎofàn chīyí gèzhǔ jīdàn hěnyǒu yíngyǎng",
-        wordChips = listOf("早饭:Zǎofàn", "吃一:chīyí", "个煮:gèzhǔ", "鸡蛋:jīdàn", "很有:hěnyǒu", "营养:yíngyǎng"),
+        wordChips = listOf("营养:yíngyǎng", "早饭:Zǎofàn", "个煮:gèzhǔ", "很有:hěnyǒu", "鸡蛋:jīdàn", "吃一:chīyí"),
         correctAnswer = "早饭,吃一,个煮,鸡蛋,很有,营养",
         illustrationRes = 0,
         audioToSpeak = "早饭吃一个煮鸡蛋很有营养。"
@@ -278,7 +278,7 @@ val bab7Stage5Part2Exercises = listOf(
         targetTranslation = "Saya sangat suka makan masakan Indonesia buatan ibu.",
         targetHanzi = "我很 喜欢吃 妈妈 做的 印尼 菜",
         targetPinyin = "Wǒhěn xǐhuanchī māma zuòde Yìnní cài",
-        wordChips = listOf("我很:Wǒhěn", "喜欢吃:xǐhuanchī", "妈妈:māma", "做的:zuòde", "印尼:Yìnní", "菜:cài"),
+        wordChips = listOf("印尼:Yìnní", "菜:cài", "喜欢吃:xǐhuanchī", "做的:zuòde", "妈妈:māma", "我很:Wǒhěn"),
         correctAnswer = "我很,喜欢吃,妈妈,做的,印尼,菜",
         audioToSpeak = "我很喜欢吃妈妈做的印尼菜。"
     )

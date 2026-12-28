@@ -117,7 +117,7 @@ val bab30Stage2Part1Exercises = listOf(
         targetPinyin = "Xià zhōu wǒ yǒu kòng",
         targetTranslation = "Pekan depan saya ada waktu luang.",
         sentenceWithBlank = "Pekan depan saya ada waktu luang. (arti 周 = ________)",
-        options = listOf("pekan", "sepuluh ribu", "mal", "cerah"),
+        options = listOf("cerah", "sepuluh ribu", "pekan", "mal"),
         correctAnswer = "pekan",
         audioToSpeak = "下周我有空。"
     ),
@@ -128,7 +128,7 @@ val bab30Stage2Part1Exercises = listOf(
         targetTranslation = "Pekan depan saya ada waktu luang.",
         targetHanzi = "下 周 我 有 空",
         targetPinyin = "Xià zhōu wǒ yǒu kòng",
-        wordChips = listOf("下:Xià", "周:zhōu", "我:wǒ", "有:yǒu", "空:kòng"),
+        wordChips = listOf("空:kòng", "下:Xià", "我:wǒ", "周:zhōu", "有:yǒu"),
         correctAnswer = "下,周,我,有,空",
         illustrationRes = 0,
         audioToSpeak = "下周我有空。"
@@ -140,7 +140,7 @@ val bab30Stage2Part1Exercises = listOf(
         targetTranslation = "Hari ini cerah dan sangat hangat.",
         targetHanzi = "今天 晴 天 很 暖和",
         targetPinyin = "Jīntiān qíng tiān hěn nuǎnhuo",
-        wordChips = listOf("今天:Jīntiān", "晴:qíng", "天:tiān", "很:hěn", "暖和:nuǎnhuo"),
+        wordChips = listOf("今天:Jīntiān", "天:tiān", "很:hěn", "暖和:nuǎnhuo", "晴:qíng"),
         correctAnswer = "今天,晴,天,很,暖和",
         audioToSpeak = "今天晴天很暖和。"
     )
@@ -255,7 +255,7 @@ val bab30Stage2Part2Exercises = listOf(
         targetPinyin = "Jīntiān tiānqì yǒudiǎnr yīnkěnéng wǎnshanghuì xiàyǔ",
         targetTranslation = "Cuaca hari ini agak mendung, mungkin malam turun hujan.",
         sentenceWithBlank = "Cuaca hari ini agak mendung, mungkin malam turun hujan. (arti 晴 = ________)",
-        options = listOf("cerah", "sepuluh ribu", "mal", "pekan"),
+        options = listOf("cerah", "sepuluh ribu", "pekan", "mal"),
         correctAnswer = "cerah",
         audioToSpeak = "今天天气有点儿阴可能晚上会下雨。"
     ),
@@ -266,7 +266,7 @@ val bab30Stage2Part2Exercises = listOf(
         targetTranslation = "Cuaca hari ini agak mendung, mungkin malam turun hujan.",
         targetHanzi = "今天 天气 有点儿 阴可能 晚上会 下雨",
         targetPinyin = "Jīntiān tiānqì yǒudiǎnr yīnkěnéng wǎnshanghuì xiàyǔ",
-        wordChips = listOf("今天:Jīntiān", "天气:tiānqì", "有点儿:yǒudiǎnr", "阴可能:yīnkěnéng", "晚上会:wǎnshanghuì", "下雨:xiàyǔ"),
+        wordChips = listOf("阴可能:yīnkěnéng", "晚上会:wǎnshanghuì", "有点儿:yǒudiǎnr", "天气:tiānqì", "下雨:xiàyǔ", "今天:Jīntiān"),
         correctAnswer = "今天,天气,有点儿,阴可能,晚上会,下雨",
         illustrationRes = 0,
         audioToSpeak = "今天天气有点儿阴可能晚上会下雨。"
@@ -278,7 +278,7 @@ val bab30Stage2Part2Exercises = listOf(
         targetTranslation = "Setiap pekan saya rutin olahraga ke gym tiga kali.",
         targetHanzi = "我每周 坚持 去 健身房 锻炼 三次",
         targetPinyin = "Wǒměizhōu jiānchí qù jiànshēnfáng duànliàn sāncì",
-        wordChips = listOf("我每周:Wǒměizhōu", "坚持:jiānchí", "去:qù", "健身房:jiànshēnfáng", "锻炼:duànliàn", "三次:sāncì"),
+        wordChips = listOf("去:qù", "锻炼:duànliàn", "健身房:jiànshēnfáng", "我每周:Wǒměizhōu", "坚持:jiānchí", "三次:sāncì"),
         correctAnswer = "我每周,坚持,去,健身房,锻炼,三次",
         audioToSpeak = "我每周坚持去健身房锻炼三次。"
     )

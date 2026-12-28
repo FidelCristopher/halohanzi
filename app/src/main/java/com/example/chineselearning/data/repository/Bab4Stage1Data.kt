@@ -117,7 +117,7 @@ val bab4Stage1Part1Exercises = listOf(
         targetPinyin = "Jīntiān tiānqì zhēn hǎo",
         targetTranslation = "Cuaca hari ini benar-benar cerah.",
         sentenceWithBlank = "Cuaca hari ini benar-benar cerah. (arti 今天 = ________)",
-        options = listOf("hari ini", "besok", "kemarin", "pekan"),
+        options = listOf("hari ini", "kemarin", "pekan", "besok"),
         correctAnswer = "hari ini",
         audioToSpeak = "今天天气真好。"
     ),
@@ -128,7 +128,7 @@ val bab4Stage1Part1Exercises = listOf(
         targetTranslation = "Cuaca hari ini benar-benar cerah.",
         targetHanzi = "今天 天气 真 好",
         targetPinyin = "Jīntiān tiānqì zhēn hǎo",
-        wordChips = listOf("今天:Jīntiān", "天气:tiānqì", "真:zhēn", "好:hǎo"),
+        wordChips = listOf("真:zhēn", "好:hǎo", "天气:tiānqì", "今天:Jīntiān"),
         correctAnswer = "今天,天气,真,好",
         illustrationRes = 0,
         audioToSpeak = "今天天气真好。"
@@ -140,7 +140,7 @@ val bab4Stage1Part1Exercises = listOf(
         targetTranslation = "Besok saya pergi ke sekolah.",
         targetHanzi = "明天 我 去 学校",
         targetPinyin = "Míngtiān wǒ qù xuéxiào",
-        wordChips = listOf("明天:Míngtiān", "我:wǒ", "去:qù", "学校:xuéxiào"),
+        wordChips = listOf("我:wǒ", "学校:xuéxiào", "明天:Míngtiān", "去:qù"),
         correctAnswer = "明天,我,去,学校",
         audioToSpeak = "明天我去学校。"
     )
@@ -255,7 +255,7 @@ val bab4Stage1Part2Exercises = listOf(
         targetPinyin = "Zuótiān wǒzài jiā kàn le diànyǐng",
         targetTranslation = "Kemarin saya menonton film di rumah.",
         sentenceWithBlank = "Kemarin saya menonton film di rumah. (arti 明天 = ________)",
-        options = listOf("besok", "hari ini", "kemarin", "pekan"),
+        options = listOf("kemarin", "besok", "pekan", "hari ini"),
         correctAnswer = "besok",
         audioToSpeak = "昨天我在家看了电影。"
     ),
@@ -266,7 +266,7 @@ val bab4Stage1Part2Exercises = listOf(
         targetTranslation = "Kemarin saya menonton film di rumah.",
         targetHanzi = "昨天 我在 家 看 了 电影",
         targetPinyin = "Zuótiān wǒzài jiā kàn le diànyǐng",
-        wordChips = listOf("昨天:Zuótiān", "我在:wǒzài", "家:jiā", "看:kàn", "了:le", "电影:diànyǐng"),
+        wordChips = listOf("昨天:Zuótiān", "家:jiā", "我在:wǒzài", "了:le", "看:kàn", "电影:diànyǐng"),
         correctAnswer = "昨天,我在,家,看,了,电影",
         illustrationRes = 0,
         audioToSpeak = "昨天我在家看了电影。"
@@ -278,7 +278,7 @@ val bab4Stage1Part2Exercises = listOf(
         targetTranslation = "Hari ini sangat sibuk, besok kita ngobrol lagi.",
         targetHanzi = "今天 很忙 明天 我们 再 聊",
         targetPinyin = "Jīntiān hěnmáng míngtiān wǒmen zài liáo",
-        wordChips = listOf("今天:Jīntiān", "很忙:hěnmáng", "明天:míngtiān", "我们:wǒmen", "再:zài", "聊:liáo"),
+        wordChips = listOf("再:zài", "今天:Jīntiān", "明天:míngtiān", "很忙:hěnmáng", "聊:liáo", "我们:wǒmen"),
         correctAnswer = "今天,很忙,明天,我们,再,聊",
         audioToSpeak = "今天很忙明天我们再聊。"
     )

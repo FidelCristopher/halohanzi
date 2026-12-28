@@ -117,7 +117,7 @@ val bab3Stage2Part1Exercises = listOf(
         targetPinyin = "Xiàwǔ sān diǎn jiàn",
         targetTranslation = "Sampai jumpa pukul tiga sore.",
         sentenceWithBlank = "Sampai jumpa pukul tiga sore. (arti 三 = ________)",
-        options = listOf("tiga", "satu", "dua", "empat"),
+        options = listOf("dua", "tiga", "satu", "empat"),
         correctAnswer = "tiga",
         audioToSpeak = "下午三点见。"
     ),
@@ -128,7 +128,7 @@ val bab3Stage2Part1Exercises = listOf(
         targetTranslation = "Sampai jumpa pukul tiga sore.",
         targetHanzi = "下午 三 点 见",
         targetPinyin = "Xiàwǔ sān diǎn jiàn",
-        wordChips = listOf("下午:Xiàwǔ", "三:sān", "点:diǎn", "见:jiàn"),
+        wordChips = listOf("点:diǎn", "见:jiàn", "三:sān", "下午:Xiàwǔ"),
         correctAnswer = "下午,三,点,见",
         illustrationRes = 0,
         audioToSpeak = "下午三点见。"
@@ -140,7 +140,7 @@ val bab3Stage2Part1Exercises = listOf(
         targetTranslation = "Di atas meja ada empat buah.",
         targetHanzi = "桌子 上 有 四 个",
         targetPinyin = "Zhuōzi shàng yǒu sì gè",
-        wordChips = listOf("桌子:Zhuōzi", "上:shàng", "有:yǒu", "四:sì", "个:gè"),
+        wordChips = listOf("有:yǒu", "个:gè", "四:sì", "上:shàng", "桌子:Zhuōzi"),
         correctAnswer = "桌子,上,有,四,个",
         audioToSpeak = "桌子上有四个。"
     )
@@ -255,7 +255,7 @@ val bab3Stage2Part2Exercises = listOf(
         targetPinyin = "Wǒmen bānyǒu sān wèi Yìnní tóngxué",
         targetTranslation = "Di kelas kami ada tiga teman dari Indonesia.",
         sentenceWithBlank = "Di kelas kami ada tiga teman dari Indonesia. (arti 三 = ________)",
-        options = listOf("tiga", "satu", "dua", "empat"),
+        options = listOf("dua", "tiga", "empat", "satu"),
         correctAnswer = "tiga",
         audioToSpeak = "我们班有三位印尼同学。"
     ),
@@ -266,7 +266,7 @@ val bab3Stage2Part2Exercises = listOf(
         targetTranslation = "Di kelas kami ada tiga teman dari Indonesia.",
         targetHanzi = "我们 班有 三 位 印尼 同学",
         targetPinyin = "Wǒmen bānyǒu sān wèi Yìnní tóngxué",
-        wordChips = listOf("我们:Wǒmen", "班有:bānyǒu", "三:sān", "位:wèi", "印尼:Yìnní", "同学:tóngxué"),
+        wordChips = listOf("班有:bānyǒu", "三:sān", "我们:Wǒmen", "印尼:Yìnní", "同学:tóngxué", "位:wèi"),
         correctAnswer = "我们,班有,三,位,印尼,同学",
         illustrationRes = 0,
         audioToSpeak = "我们班有三位印尼同学。"
@@ -278,7 +278,7 @@ val bab3Stage2Part2Exercises = listOf(
         targetTranslation = "Dia setiap hari pukul empat sore pergi berlari.",
         targetHanzi = "他 每天 下午 四点 去 跑步",
         targetPinyin = "Tā měitiān xiàwǔ sìdiǎn qù pǎobù",
-        wordChips = listOf("他:Tā", "每天:měitiān", "下午:xiàwǔ", "四点:sìdiǎn", "去:qù", "跑步:pǎobù"),
+        wordChips = listOf("去:qù", "每天:měitiān", "他:Tā", "四点:sìdiǎn", "跑步:pǎobù", "下午:xiàwǔ"),
         correctAnswer = "他,每天,下午,四点,去,跑步",
         audioToSpeak = "他每天下午四点去跑步。"
     )

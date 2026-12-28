@@ -117,7 +117,7 @@ val bab28Stage5Part1Exercises = listOf(
         targetPinyin = "Zhōumò wǒ jīngcháng qù páshān",
         targetTranslation = "Akhir pekan saya sering pergi mendaki.",
         sentenceWithBlank = "Akhir pekan saya sering pergi mendaki. (arti 经常 = ________)",
-        options = listOf("sering", "dibandingkan dengan", "paling", "partikel derajat"),
+        options = listOf("partikel derajat", "paling", "sering", "dibandingkan dengan"),
         correctAnswer = "sering",
         audioToSpeak = "周末我经常去爬山。"
     ),
@@ -128,7 +128,7 @@ val bab28Stage5Part1Exercises = listOf(
         targetTranslation = "Akhir pekan saya sering pergi mendaki.",
         targetHanzi = "周末 我 经常 去 爬山",
         targetPinyin = "Zhōumò wǒ jīngcháng qù páshān",
-        wordChips = listOf("周末:Zhōumò", "我:wǒ", "经常:jīngcháng", "去:qù", "爬山:páshān"),
+        wordChips = listOf("去:qù", "经常:jīngcháng", "我:wǒ", "爬山:páshān", "周末:Zhōumò"),
         correctAnswer = "周末,我,经常,去,爬山",
         illustrationRes = 0,
         audioToSpeak = "周末我经常去爬山。"
@@ -140,7 +140,7 @@ val bab28Stage5Part1Exercises = listOf(
         targetTranslation = "Kadang-kadang saya memasak di rumah.",
         targetHanzi = "有时 我 在 家 做饭",
         targetPinyin = "Yǒushí wǒ zài jiā zuòfàn",
-        wordChips = listOf("有时:Yǒushí", "我:wǒ", "在:zài", "家:jiā", "做饭:zuòfàn"),
+        wordChips = listOf("在:zài", "家:jiā", "我:wǒ", "有时:Yǒushí", "做饭:zuòfàn"),
         correctAnswer = "有时,我,在,家,做饭",
         audioToSpeak = "有时我在家做饭。"
     )
@@ -255,7 +255,7 @@ val bab28Stage5Part2Exercises = listOf(
         targetPinyin = "Wǒmen jīngchángzài kāfēiguǎn yìqǐtǎolùn xuéxí wèntí",
         targetTranslation = "Kami sering berdiskusi pelajaran bersama di kafe.",
         sentenceWithBlank = "Kami sering berdiskusi pelajaran bersama di kafe. (arti 经常 = ________)",
-        options = listOf("sering", "dibandingkan dengan", "paling", "partikel derajat"),
+        options = listOf("sering", "paling", "dibandingkan dengan", "partikel derajat"),
         correctAnswer = "sering",
         audioToSpeak = "我们经常在咖啡馆一起讨论学习问题。"
     ),
@@ -266,7 +266,7 @@ val bab28Stage5Part2Exercises = listOf(
         targetTranslation = "Kami sering berdiskusi pelajaran bersama di kafe.",
         targetHanzi = "我们 经常在 咖啡馆 一起讨论 学习 问题",
         targetPinyin = "Wǒmen jīngchángzài kāfēiguǎn yìqǐtǎolùn xuéxí wèntí",
-        wordChips = listOf("我们:Wǒmen", "经常在:jīngchángzài", "咖啡馆:kāfēiguǎn", "一起讨论:yìqǐtǎolùn", "学习:xuéxí", "问题:wèntí"),
+        wordChips = listOf("咖啡馆:kāfēiguǎn", "经常在:jīngchángzài", "学习:xuéxí", "我们:Wǒmen", "一起讨论:yìqǐtǎolùn", "问题:wèntí"),
         correctAnswer = "我们,经常在,咖啡馆,一起讨论,学习,问题",
         illustrationRes = 0,
         audioToSpeak = "我们经常在咖啡馆一起讨论学习问题。"
@@ -278,7 +278,7 @@ val bab28Stage5Part2Exercises = listOf(
         targetTranslation = "Kadang kerja sangat sibuk, tapi akhir pekan pasti bersantai sebentar.",
         targetHanzi = "有时工作 很忙但 周末 一定会 放松 一下",
         targetPinyin = "Yǒushígōngzuò hěnmángdàn zhōumò yídìnghuì fàngsōng yíxià",
-        wordChips = listOf("有时工作:Yǒushígōngzuò", "很忙但:hěnmángdàn", "周末:zhōumò", "一定会:yídìnghuì", "放松:fàngsōng", "一下:yíxià"),
+        wordChips = listOf("放松:fàngsōng", "很忙但:hěnmángdàn", "一定会:yídìnghuì", "一下:yíxià", "周末:zhōumò", "有时工作:Yǒushígōngzuò"),
         correctAnswer = "有时工作,很忙但,周末,一定会,放松,一下",
         audioToSpeak = "有时工作很忙但周末一定会放松一下。"
     )

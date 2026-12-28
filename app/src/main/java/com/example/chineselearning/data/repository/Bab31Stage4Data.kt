@@ -117,7 +117,7 @@ val bab31Stage4Part1Exercises = listOf(
         targetPinyin = "Wǒmen bān nǚshēng hěn duō",
         targetTranslation = "Di kelas kami siswi perempuannya banyak.",
         sentenceWithBlank = "Di kelas kami siswi perempuannya banyak. (arti 女人 = ________)",
-        options = listOf("wanita", "pasangan hidup", "suami istri", "menikah"),
+        options = listOf("pasangan hidup", "suami istri", "menikah", "wanita"),
         correctAnswer = "wanita",
         audioToSpeak = "我们班女生很多。"
     ),
@@ -128,7 +128,7 @@ val bab31Stage4Part1Exercises = listOf(
         targetTranslation = "Di kelas kami siswi perempuannya banyak.",
         targetHanzi = "我们 班 女生 很 多",
         targetPinyin = "Wǒmen bān nǚshēng hěn duō",
-        wordChips = listOf("我们:Wǒmen", "班:bān", "女生:nǚshēng", "很:hěn", "多:duō"),
+        wordChips = listOf("班:bān", "多:duō", "女生:nǚshēng", "很:hěn", "我们:Wǒmen"),
         correctAnswer = "我们,班,女生,很,多",
         illustrationRes = 0,
         audioToSpeak = "我们班女生很多。"
@@ -140,7 +140,7 @@ val bab31Stage4Part1Exercises = listOf(
         targetTranslation = "Para siswa laki-laki suka main sepak bola.",
         targetHanzi = "男生 们 爱 踢 足球",
         targetPinyin = "Nánshēng men ài tī zúqiú",
-        wordChips = listOf("男生:Nánshēng", "们:men", "爱:ài", "踢:tī", "足球:zúqiú"),
+        wordChips = listOf("爱:ài", "们:men", "男生:Nánshēng", "踢:tī", "足球:zúqiú"),
         correctAnswer = "男生,们,爱,踢,足球",
         audioToSpeak = "男生们爱踢足球。"
     )
@@ -255,7 +255,7 @@ val bab31Stage4Part2Exercises = listOf(
         targetPinyin = "Zhèwèi dúlì zìxìnde nǚrénshì wǒmende bǎngyàng",
         targetTranslation = "Wanita mandiri dan percaya diri ini adalah teladan kami.",
         sentenceWithBlank = "Wanita mandiri dan percaya diri ini adalah teladan kami. (arti 男生 = ________)",
-        options = listOf("siswa", "pasangan hidup", "suami istri", "menikah"),
+        options = listOf("suami istri", "siswa", "menikah", "pasangan hidup"),
         correctAnswer = "siswa",
         audioToSpeak = "这位独立自信的女人是我们的榜样。"
     ),
@@ -266,7 +266,7 @@ val bab31Stage4Part2Exercises = listOf(
         targetTranslation = "Wanita mandiri dan percaya diri ini adalah teladan kami.",
         targetHanzi = "这位 独立 自信的 女人是 我们的 榜样",
         targetPinyin = "Zhèwèi dúlì zìxìnde nǚrénshì wǒmende bǎngyàng",
-        wordChips = listOf("这位:Zhèwèi", "独立:dúlì", "自信的:zìxìnde", "女人是:nǚrénshì", "我们的:wǒmende", "榜样:bǎngyàng"),
+        wordChips = listOf("女人是:nǚrénshì", "榜样:bǎngyàng", "我们的:wǒmende", "自信的:zìxìnde", "这位:Zhèwèi", "独立:dúlì"),
         correctAnswer = "这位,独立,自信的,女人是,我们的,榜样",
         illustrationRes = 0,
         audioToSpeak = "这位独立自信的女人是我们的榜样。"
@@ -278,7 +278,7 @@ val bab31Stage4Part2Exercises = listOf(
         targetTranslation = "Di pekan olahraga para pemuda dan pemudi tampil luar biasa.",
         targetHanzi = "运动会 上男生 女生都 表现得 非常 出色",
         targetPinyin = "Yùndònghuì shàngnánshēng nǚshēngdōu biǎoxiànde fēicháng chūsè",
-        wordChips = listOf("运动会:Yùndònghuì", "上男生:shàngnánshēng", "女生都:nǚshēngdōu", "表现得:biǎoxiànde", "非常:fēicháng", "出色:chūsè"),
+        wordChips = listOf("非常:fēicháng", "出色:chūsè", "上男生:shàngnánshēng", "表现得:biǎoxiànde", "运动会:Yùndònghuì", "女生都:nǚshēngdōu"),
         correctAnswer = "运动会,上男生,女生都,表现得,非常,出色",
         audioToSpeak = "运动会上男生女生都表现得非常出色。"
     )

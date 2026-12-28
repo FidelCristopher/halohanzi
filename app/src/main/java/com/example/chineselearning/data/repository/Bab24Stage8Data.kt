@@ -117,7 +117,7 @@ val bab24Stage8Part1Exercises = listOf(
         targetPinyin = "Zhè dào tí bútài nán",
         targetTranslation = "Soal ini tidak terlalu sulit.",
         sentenceWithBlank = "Soal ini tidak terlalu sulit. (arti 题 = ________)",
-        options = listOf("soal", "SMA", "kelas", "ruang kelas"),
+        options = listOf("kelas", "soal", "SMA", "ruang kelas"),
         correctAnswer = "soal",
         audioToSpeak = "这道题不太难。"
     ),
@@ -128,7 +128,7 @@ val bab24Stage8Part1Exercises = listOf(
         targetTranslation = "Soal ini tidak terlalu sulit.",
         targetHanzi = "这 道 题 不太 难",
         targetPinyin = "Zhè dào tí bútài nán",
-        wordChips = listOf("这:Zhè", "道:dào", "题:tí", "不太:bútài", "难:nán"),
+        wordChips = listOf("这:Zhè", "题:tí", "道:dào", "不太:bútài", "难:nán"),
         correctAnswer = "这,道,题,不太,难",
         illustrationRes = 0,
         audioToSpeak = "这道题不太难。"
@@ -140,7 +140,7 @@ val bab24Stage8Part1Exercises = listOf(
         targetTranslation = "Tidak apa-apa, kalau salah tinggal diperbaiki.",
         targetHanzi = "没关系 做错 了 再 改",
         targetPinyin = "Méiguānxi zuòcuò le zài gǎi",
-        wordChips = listOf("没关系:Méiguānxi", "做错:zuòcuò", "了:le", "再:zài", "改:gǎi"),
+        wordChips = listOf("做错:zuòcuò", "没关系:Méiguānxi", "再:zài", "改:gǎi", "了:le"),
         correctAnswer = "没关系,做错,了,再,改",
         audioToSpeak = "没关系做错了再改。"
     )
@@ -255,7 +255,7 @@ val bab24Stage8Part2Exercises = listOf(
         targetPinyin = "Jīntiānde liànxí tíwǒ quándōu zuòwán le",
         targetTranslation = "Semua soal latihan hari ini sudah saya selesaikan.",
         sentenceWithBlank = "Semua soal latihan hari ini sudah saya selesaikan. (arti 题 = ________)",
-        options = listOf("soal", "SMA", "kelas", "ruang kelas"),
+        options = listOf("kelas", "ruang kelas", "soal", "SMA"),
         correctAnswer = "soal",
         audioToSpeak = "今天的练习题我全都做完了。"
     ),
@@ -266,7 +266,7 @@ val bab24Stage8Part2Exercises = listOf(
         targetTranslation = "Semua soal latihan hari ini sudah saya selesaikan.",
         targetHanzi = "今天的 练习 题我 全都 做完 了",
         targetPinyin = "Jīntiānde liànxí tíwǒ quándōu zuòwán le",
-        wordChips = listOf("今天的:Jīntiānde", "练习:liànxí", "题我:tíwǒ", "全都:quándōu", "做完:zuòwán", "了:le"),
+        wordChips = listOf("练习:liànxí", "今天的:Jīntiānde", "全都:quándōu", "做完:zuòwán", "题我:tíwǒ", "了:le"),
         correctAnswer = "今天的,练习,题我,全都,做完,了",
         illustrationRes = 0,
         audioToSpeak = "今天的练习题我全都做完了。"
@@ -278,7 +278,7 @@ val bab24Stage8Part2Exercises = listOf(
         targetTranslation = "Mencatat soal yang salah membuat hasil belajar jauh lebih efektif.",
         targetHanzi = "把错 题记 下来 复习 效果 特别好",
         targetPinyin = "Bǎcuò tíjì xiàlái fùxí xiàoguǒ tèbiéhǎo",
-        wordChips = listOf("把错:Bǎcuò", "题记:tíjì", "下来:xiàlái", "复习:fùxí", "效果:xiàoguǒ", "特别好:tèbiéhǎo"),
+        wordChips = listOf("复习:fùxí", "把错:Bǎcuò", "下来:xiàlái", "效果:xiàoguǒ", "特别好:tèbiéhǎo", "题记:tíjì"),
         correctAnswer = "把错,题记,下来,复习,效果,特别好",
         audioToSpeak = "把错题记下来复习效果特别好。"
     )

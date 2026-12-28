@@ -117,7 +117,7 @@ val bab18Stage2Part1Exercises = listOf(
         targetPinyin = "Báisè chènshān hěn gānjìng",
         targetTranslation = "Kemeja putih sangat rapi.",
         sentenceWithBlank = "Kemeja putih sangat rapi. (arti 白色 = ________)",
-        options = listOf("warna putih", "warna", "warna merah", "warna hitam"),
+        options = listOf("warna hitam", "warna putih", "warna", "warna merah"),
         correctAnswer = "warna putih",
         audioToSpeak = "白色衬衫很干净。"
     ),
@@ -128,7 +128,7 @@ val bab18Stage2Part1Exercises = listOf(
         targetTranslation = "Kemeja putih sangat rapi.",
         targetHanzi = "白色 衬衫 很 干净",
         targetPinyin = "Báisè chènshān hěn gānjìng",
-        wordChips = listOf("白色:Báisè", "衬衫:chènshān", "很:hěn", "干净:gānjìng"),
+        wordChips = listOf("干净:gānjìng", "衬衫:chènshān", "很:hěn", "白色:Báisè"),
         correctAnswer = "白色,衬衫,很,干净",
         illustrationRes = 0,
         audioToSpeak = "白色衬衫很干净。"
@@ -255,7 +255,7 @@ val bab18Stage2Part2Exercises = listOf(
         targetPinyin = "Zhuōzi shàng fàngzhe yìzhī báisè kāfēibēi",
         targetTranslation = "Di atas meja ada sebuah cangkir kopi putih.",
         sentenceWithBlank = "Di atas meja ada sebuah cangkir kopi putih. (arti 白色 = ________)",
-        options = listOf("warna putih", "warna", "warna merah", "warna hitam"),
+        options = listOf("warna hitam", "warna putih", "warna merah", "warna"),
         correctAnswer = "warna putih",
         audioToSpeak = "桌子上放着一只白色咖啡杯。"
     ),
@@ -266,7 +266,7 @@ val bab18Stage2Part2Exercises = listOf(
         targetTranslation = "Di atas meja ada sebuah cangkir kopi putih.",
         targetHanzi = "桌子 上 放着 一只 白色 咖啡杯",
         targetPinyin = "Zhuōzi shàng fàngzhe yìzhī báisè kāfēibēi",
-        wordChips = listOf("桌子:Zhuōzi", "上:shàng", "放着:fàngzhe", "一只:yìzhī", "白色:báisè", "咖啡杯:kāfēibēi"),
+        wordChips = listOf("白色:báisè", "咖啡杯:kāfēibēi", "桌子:Zhuōzi", "放着:fàngzhe", "一只:yìzhī", "上:shàng"),
         correctAnswer = "桌子,上,放着,一只,白色,咖啡杯",
         illustrationRes = 0,
         audioToSpeak = "桌子上放着一只白色咖啡杯。"
@@ -278,7 +278,7 @@ val bab18Stage2Part2Exercises = listOf(
         targetTranslation = "Ayah membeli sepasang sepatu kulit warna hitam.",
         targetHanzi = "爸爸 买了 一 双 黑色 皮鞋",
         targetPinyin = "Bàba mǎile yì shuāng hēisè píxié",
-        wordChips = listOf("爸爸:Bàba", "买了:mǎile", "一:yì", "双:shuāng", "黑色:hēisè", "皮鞋:píxié"),
+        wordChips = listOf("爸爸:Bàba", "双:shuāng", "皮鞋:píxié", "黑色:hēisè", "一:yì", "买了:mǎile"),
         correctAnswer = "爸爸,买了,一,双,黑色,皮鞋",
         audioToSpeak = "爸爸买了一双黑色皮鞋。"
     )

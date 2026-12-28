@@ -117,7 +117,7 @@ val bab46Stage5Part1Exercises = listOf(
         targetPinyin = "Wǒbàomíng cānjiā le gōngyì chángpǎo",
         targetTranslation = "Saya mendaftar mengikuti lari jarak jauh amal.",
         sentenceWithBlank = "Saya mendaftar mengikuti lari jarak jauh amal. (arti 参加 = ________)",
-        options = listOf("mengikuti", "pertandingan", "pekan olahraga", "atlet"),
+        options = listOf("pertandingan", "mengikuti", "pekan olahraga", "atlet"),
         correctAnswer = "mengikuti",
         audioToSpeak = "我报名参加了公益长跑。"
     ),
@@ -128,7 +128,7 @@ val bab46Stage5Part1Exercises = listOf(
         targetTranslation = "Saya mendaftar mengikuti lari jarak jauh amal.",
         targetHanzi = "我报名 参加 了 公益 长跑",
         targetPinyin = "Wǒbàomíng cānjiā le gōngyì chángpǎo",
-        wordChips = listOf("我报名:Wǒbàomíng", "参加:cānjiā", "了:le", "公益:gōngyì", "长跑:chángpǎo"),
+        wordChips = listOf("我报名:Wǒbàomíng", "了:le", "公益:gōngyì", "参加:cānjiā", "长跑:chángpǎo"),
         correctAnswer = "我报名,参加,了,公益,长跑",
         illustrationRes = 0,
         audioToSpeak = "我报名参加了公益长跑。"
@@ -140,7 +140,7 @@ val bab46Stage5Part1Exercises = listOf(
         targetTranslation = "Asalkan konsisten pasti akan mengalami kemajuan.",
         targetHanzi = "只要 坚持就 一定 会 进步",
         targetPinyin = "Zhǐyào jiānchíjiù yídìng huì jìnbù",
-        wordChips = listOf("只要:Zhǐyào", "坚持就:jiānchíjiù", "一定:yídìng", "会:huì", "进步:jìnbù"),
+        wordChips = listOf("会:huì", "一定:yídìng", "进步:jìnbù", "坚持就:jiānchíjiù", "只要:Zhǐyào"),
         correctAnswer = "只要,坚持就,一定,会,进步",
         audioToSpeak = "只要坚持就一定会进步。"
     )
@@ -255,7 +255,7 @@ val bab46Stage5Part2Exercises = listOf(
         targetPinyin = "Xiǎngbǎochí liánghǎotǐnéng zuìnánde búshìkāishǐ érshìměitiān jiānchíxiàqù",
         targetTranslation = "Menjaga kebugaran paling sulit bukan memulai, melainkan konsisten setiap hari.",
         sentenceWithBlank = "Menjaga kebugaran paling sulit bukan memulai, melainkan konsisten setiap hari. (arti 坚持 = ________)",
-        options = listOf("bertahan gigih", "pertandingan", "pekan olahraga", "atlet"),
+        options = listOf("pekan olahraga", "bertahan gigih", "atlet", "pertandingan"),
         correctAnswer = "bertahan gigih",
         audioToSpeak = "想保持良好体能最难的不是开始而是每天坚持下去。"
     ),
@@ -266,7 +266,7 @@ val bab46Stage5Part2Exercises = listOf(
         targetTranslation = "Menjaga kebugaran paling sulit bukan memulai, melainkan konsisten setiap hari.",
         targetHanzi = "想保持 良好体能 最难的 不是开始 而是每天 坚持下去",
         targetPinyin = "Xiǎngbǎochí liánghǎotǐnéng zuìnánde búshìkāishǐ érshìměitiān jiānchíxiàqù",
-        wordChips = listOf("想保持:Xiǎngbǎochí", "良好体能:liánghǎotǐnéng", "最难的:zuìnánde", "不是开始:búshìkāishǐ", "而是每天:érshìměitiān", "坚持下去:jiānchíxiàqù"),
+        wordChips = listOf("坚持下去:jiānchíxiàqù", "良好体能:liánghǎotǐnéng", "最难的:zuìnánde", "不是开始:búshìkāishǐ", "而是每天:érshìměitiān", "想保持:Xiǎngbǎochí"),
         correctAnswer = "想保持,良好体能,最难的,不是开始,而是每天,坚持下去",
         illustrationRes = 0,
         audioToSpeak = "想保持良好体能最难的不是开始而是每天坚持下去。"
@@ -278,7 +278,7 @@ val bab46Stage5Part2Exercises = listOf(
         targetTranslation = "Setelah olahraga berat, tambahkan sedikit garam di air hangat untuk elektrolit.",
         targetHanzi = "剧烈运动 后喝温水时 可以稍微加 一点点 盐补充 电解质",
         targetPinyin = "Jùlièyùndòng hòuhēwēnshuǐshí kěyǐshāowēijiā yìdiǎndiǎn yánbǔchōng diànjiězhì",
-        wordChips = listOf("剧烈运动:Jùlièyùndòng", "后喝温水时:hòuhēwēnshuǐshí", "可以稍微加:kěyǐshāowēijiā", "一点点:yìdiǎndiǎn", "盐补充:yánbǔchōng", "电解质:diànjiězhì"),
+        wordChips = listOf("剧烈运动:Jùlièyùndòng", "盐补充:yánbǔchōng", "可以稍微加:kěyǐshāowēijiā", "一点点:yìdiǎndiǎn", "后喝温水时:hòuhēwēnshuǐshí", "电解质:diànjiězhì"),
         correctAnswer = "剧烈运动,后喝温水时,可以稍微加,一点点,盐补充,电解质",
         audioToSpeak = "剧烈运动后喝温水时可以稍微加一点点盐补充电解质。"
     )

@@ -117,7 +117,7 @@ val bab8Stage2Part1Exercises = listOf(
         targetPinyin = "Qiánmiàn yǒu jiā shāngdiàn",
         targetTranslation = "Di depan ada sebuah toko.",
         sentenceWithBlank = "Di depan ada sebuah toko. (arti 商店 = ________)",
-        options = listOf("toko", "membeli", "menjual", "barang"),
+        options = listOf("menjual", "barang", "toko", "membeli"),
         correctAnswer = "toko",
         audioToSpeak = "前面有家商店。"
     ),
@@ -128,7 +128,7 @@ val bab8Stage2Part1Exercises = listOf(
         targetTranslation = "Di depan ada sebuah toko.",
         targetHanzi = "前面 有 家 商店",
         targetPinyin = "Qiánmiàn yǒu jiā shāngdiàn",
-        wordChips = listOf("前面:Qiánmiàn", "有:yǒu", "家:jiā", "商店:shāngdiàn"),
+        wordChips = listOf("商店:shāngdiàn", "前面:Qiánmiàn", "有:yǒu", "家:jiā"),
         correctAnswer = "前面,有,家,商店",
         illustrationRes = 0,
         audioToSpeak = "前面有家商店。"
@@ -140,7 +140,7 @@ val bab8Stage2Part1Exercises = listOf(
         targetTranslation = "Sepulang kerja saya pergi ke supermarket.",
         targetHanzi = "下班 后 我 去 超市",
         targetPinyin = "Xiàbān hòu wǒ qù chāoshì",
-        wordChips = listOf("下班:Xiàbān", "后:hòu", "我:wǒ", "去:qù", "超市:chāoshì"),
+        wordChips = listOf("我:wǒ", "去:qù", "后:hòu", "超市:chāoshì", "下班:Xiàbān"),
         correctAnswer = "下班,后,我,去,超市",
         audioToSpeak = "下班后我去超市。"
     )
@@ -255,7 +255,7 @@ val bab8Stage2Part2Exercises = listOf(
         targetPinyin = "Wǒjiā lóuxià yǒuyì jiā dà chāoshì",
         targetTranslation = "Di lantai bawah gedung rumah saya ada supermarket besar.",
         sentenceWithBlank = "Di lantai bawah gedung rumah saya ada supermarket besar. (arti 商店 = ________)",
-        options = listOf("toko", "membeli", "menjual", "barang"),
+        options = listOf("toko", "barang", "menjual", "membeli"),
         correctAnswer = "toko",
         audioToSpeak = "我家楼下有一家大超市。"
     ),
@@ -266,7 +266,7 @@ val bab8Stage2Part2Exercises = listOf(
         targetTranslation = "Di lantai bawah gedung rumah saya ada supermarket besar.",
         targetHanzi = "我家 楼下 有一 家 大 超市",
         targetPinyin = "Wǒjiā lóuxià yǒuyì jiā dà chāoshì",
-        wordChips = listOf("我家:Wǒjiā", "楼下:lóuxià", "有一:yǒuyì", "家:jiā", "大:dà", "超市:chāoshì"),
+        wordChips = listOf("我家:Wǒjiā", "超市:chāoshì", "家:jiā", "有一:yǒuyì", "楼下:lóuxià", "大:dà"),
         correctAnswer = "我家,楼下,有一,家,大,超市",
         illustrationRes = 0,
         audioToSpeak = "我家楼下有一家大超市。"
@@ -278,7 +278,7 @@ val bab8Stage2Part2Exercises = listOf(
         targetTranslation = "Toko ini setiap malam tutup pukul sembilan.",
         targetHanzi = "这家 商店 每天 晚上 九点 关门",
         targetPinyin = "Zhèjiā shāngdiàn měitiān wǎnshang jiǔdiǎn guānmén",
-        wordChips = listOf("这家:Zhèjiā", "商店:shāngdiàn", "每天:měitiān", "晚上:wǎnshang", "九点:jiǔdiǎn", "关门:guānmén"),
+        wordChips = listOf("关门:guānmén", "商店:shāngdiàn", "每天:měitiān", "九点:jiǔdiǎn", "晚上:wǎnshang", "这家:Zhèjiā"),
         correctAnswer = "这家,商店,每天,晚上,九点,关门",
         audioToSpeak = "这家商店每天晚上九点关门。"
     )

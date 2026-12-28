@@ -117,7 +117,7 @@ val bab38Stage3Part1Exercises = listOf(
         targetPinyin = "Wǒ qù jīchǎng jiē péngyou",
         targetTranslation = "Saya pergi ke bandara menjemput teman.",
         sentenceWithBlank = "Saya pergi ke bandara menjemput teman. (arti 骑 = ________)",
-        options = listOf("mengendarai (sepeda", "mobil", "sepeda", "kereta cepat"),
+        options = listOf("sepeda", "kereta cepat", "mengendarai (sepeda", "mobil"),
         correctAnswer = "mengendarai (sepeda",
         audioToSpeak = "我去机场接朋友。"
     ),
@@ -128,7 +128,7 @@ val bab38Stage3Part1Exercises = listOf(
         targetTranslation = "Saya pergi ke bandara menjemput teman.",
         targetHanzi = "我 去 机场 接 朋友",
         targetPinyin = "Wǒ qù jīchǎng jiē péngyou",
-        wordChips = listOf("我:Wǒ", "去:qù", "机场:jīchǎng", "接:jiē", "朋友:péngyou"),
+        wordChips = listOf("去:qù", "朋友:péngyou", "我:Wǒ", "机场:jīchǎng", "接:jiē"),
         correctAnswer = "我,去,机场,接,朋友",
         illustrationRes = 0,
         audioToSpeak = "我去机场接朋友。"
@@ -140,7 +140,7 @@ val bab38Stage3Part1Exercises = listOf(
         targetTranslation = "Pesawat lepas landas tepat waktu.",
         targetHanzi = "飞机 准时 起飞 了",
         targetPinyin = "Fēijī zhǔnshí qǐfēi le",
-        wordChips = listOf("飞机:Fēijī", "准时:zhǔnshí", "起飞:qǐfēi", "了:le"),
+        wordChips = listOf("飞机:Fēijī", "了:le", "起飞:qǐfēi", "准时:zhǔnshí"),
         correctAnswer = "飞机,准时,起飞,了",
         audioToSpeak = "飞机准时起飞了。"
     )
@@ -255,7 +255,7 @@ val bab38Stage3Part2Exercises = listOf(
         targetPinyin = "Zhōumòyánzhe húbiānqíchē chuīfēng gǎnjué tèbié qīngsōng",
         targetTranslation = "Akhir pekan bersepeda menyusuri tepi danau terasa sangat santai.",
         sentenceWithBlank = "Akhir pekan bersepeda menyusuri tepi danau terasa sangat santai. (arti 接 = ________)",
-        options = listOf("menjemput", "mobil", "sepeda", "kereta cepat"),
+        options = listOf("mobil", "sepeda", "kereta cepat", "menjemput"),
         correctAnswer = "menjemput",
         audioToSpeak = "周末沿着湖边骑车吹风感觉特别轻松。"
     ),
@@ -266,7 +266,7 @@ val bab38Stage3Part2Exercises = listOf(
         targetTranslation = "Akhir pekan bersepeda menyusuri tepi danau terasa sangat santai.",
         targetHanzi = "周末沿着 湖边骑车 吹风 感觉 特别 轻松",
         targetPinyin = "Zhōumòyánzhe húbiānqíchē chuīfēng gǎnjué tèbié qīngsōng",
-        wordChips = listOf("周末沿着:Zhōumòyánzhe", "湖边骑车:húbiānqíchē", "吹风:chuīfēng", "感觉:gǎnjué", "特别:tèbié", "轻松:qīngsōng"),
+        wordChips = listOf("湖边骑车:húbiānqíchē", "感觉:gǎnjué", "轻松:qīngsōng", "特别:tèbié", "吹风:chuīfēng", "周末沿着:Zhōumòyánzhe"),
         correctAnswer = "周末沿着,湖边骑车,吹风,感觉,特别,轻松",
         illustrationRes = 0,
         audioToSpeak = "周末沿着湖边骑车吹风感觉特别轻松。"
@@ -278,7 +278,7 @@ val bab38Stage3Part2Exercises = listOf(
         targetTranslation = "Penerbangan lepas landas setengah jam lagi, penumpang harap segera naik.",
         targetHanzi = "航班 还有半 小时 起飞请 旅客尽快 登机",
         targetPinyin = "Hángbān háiyǒubàn xiǎoshí qǐfēiqǐng lǚkèjǐnkuài dēngjī",
-        wordChips = listOf("航班:Hángbān", "还有半:háiyǒubàn", "小时:xiǎoshí", "起飞请:qǐfēiqǐng", "旅客尽快:lǚkèjǐnkuài", "登机:dēngjī"),
+        wordChips = listOf("旅客尽快:lǚkèjǐnkuài", "小时:xiǎoshí", "还有半:háiyǒubàn", "起飞请:qǐfēiqǐng", "登机:dēngjī", "航班:Hángbān"),
         correctAnswer = "航班,还有半,小时,起飞请,旅客尽快,登机",
         audioToSpeak = "航班还有半小时起飞请旅客尽快登机。"
     )

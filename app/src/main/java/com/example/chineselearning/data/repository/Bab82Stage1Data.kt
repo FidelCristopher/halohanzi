@@ -134,7 +134,7 @@ val bab82Stage1Part1Exercises = listOf(
         targetTranslation = "Di depan ada sebuah persimpangan jalan.",
         targetHanzi = "前面 有 一个 十字路口。",
         targetPinyin = "Qiánmiàn yǒu yígè shízìlùkǒu.",
-        wordChips = listOf("前面:Qiánmiàn", "有:yǒu", "一个:yígè", "十字路口。:shízìlùkǒu."),
+        wordChips = listOf("十字路口。:shízìlùkǒu.", "有:yǒu", "一个:yígè", "前面:Qiánmiàn"),
         correctAnswer = "前面,有,一个,十字路口。",
         audioToSpeak = "前面有一个十字路口。"
     )
@@ -255,7 +255,7 @@ val bab82Stage1Part2Exercises = listOf(
         targetTranslation = "Jalan raya ini menuju ke bandara.",
         targetHanzi = "这条 公路 通 往 机场。",
         targetPinyin = "Zhètiáo gōnglù tōng wǎng jīchǎng.",
-        wordChips = listOf("这条:Zhètiáo", "公路:gōnglù", "通:tōng", "往:wǎng", "机场。:jīchǎng."),
+        wordChips = listOf("机场。:jīchǎng.", "通:tōng", "这条:Zhètiáo", "公路:gōnglù", "往:wǎng"),
         correctAnswer = "这条,公路,通,往,机场。",
         illustrationRes = 0,
         audioToSpeak = "这条公路通往机场。"
@@ -268,7 +268,7 @@ val bab82Stage1Part2Exercises = listOf(
         targetTranslation = "Saat menyeberangi persimpangan jalan harus memperhatikan keselamatan.",
         targetHanzi = "过 十字路口 时 要 注意 安全。",
         targetPinyin = "Guò shízìlùkǒu shí yào zhùyì ānquán.",
-        wordChips = listOf("过:Guò", "十字路口:shízìlùkǒu", "时:shí", "要:yào", "注意:zhùyì", "安全。:ānquán."),
+        wordChips = listOf("注意:zhùyì", "要:yào", "过:Guò", "安全。:ānquán.", "十字路口:shízìlùkǒu", "时:shí"),
         correctAnswer = "过,十字路口,时,要,注意,安全。",
         audioToSpeak = "过十字路口时要注意安全。"
     )

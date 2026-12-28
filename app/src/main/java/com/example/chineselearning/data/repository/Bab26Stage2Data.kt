@@ -117,7 +117,7 @@ val bab26Stage2Part1Exercises = listOf(
         targetPinyin = "Hē bēi rèchá hěn shūfu",
         targetTranslation = "Minum secangkir teh hangat sangat nyaman.",
         sentenceWithBlank = "Minum secangkir teh hangat sangat nyaman. (arti 舒服 = ________)",
-        options = listOf("nyaman", "kepala", "sakit", "obat"),
+        options = listOf("obat", "sakit", "kepala", "nyaman"),
         correctAnswer = "nyaman",
         audioToSpeak = "喝杯热茶很舒服。"
     ),
@@ -128,7 +128,7 @@ val bab26Stage2Part1Exercises = listOf(
         targetTranslation = "Minum secangkir teh hangat sangat nyaman.",
         targetHanzi = "喝 杯 热茶 很 舒服",
         targetPinyin = "Hē bēi rèchá hěn shūfu",
-        wordChips = listOf("喝:Hē", "杯:bēi", "热茶:rèchá", "很:hěn", "舒服:shūfu"),
+        wordChips = listOf("舒服:shūfu", "喝:Hē", "杯:bēi", "热茶:rèchá", "很:hěn"),
         correctAnswer = "喝,杯,热茶,很,舒服",
         illustrationRes = 0,
         audioToSpeak = "喝杯热茶很舒服。"
@@ -140,7 +140,7 @@ val bab26Stage2Part1Exercises = listOf(
         targetTranslation = "Ingat minum obat tepat waktu.",
         targetHanzi = "记得 按时 吃 药",
         targetPinyin = "Jìde ànshí chī yào",
-        wordChips = listOf("记得:Jìde", "按时:ànshí", "吃:chī", "药:yào"),
+        wordChips = listOf("吃:chī", "按时:ànshí", "记得:Jìde", "药:yào"),
         correctAnswer = "记得,按时,吃,药",
         audioToSpeak = "记得按时吃药。"
     )
@@ -255,7 +255,7 @@ val bab26Stage2Part2Exercises = listOf(
         targetPinyin = "Chīleyàoshuì yíjiào xiànzài gǎnjué shūfu duōle",
         targetTranslation = "Setelah minum obat dan tidur, sekarang terasa jauh lebih nyaman.",
         sentenceWithBlank = "Setelah minum obat dan tidur, sekarang terasa jauh lebih nyaman. (arti 舒服 = ________)",
-        options = listOf("nyaman", "kepala", "sakit", "obat"),
+        options = listOf("sakit", "nyaman", "obat", "kepala"),
         correctAnswer = "nyaman",
         audioToSpeak = "吃了药睡一觉现在感觉舒服多了。"
     ),
@@ -266,7 +266,7 @@ val bab26Stage2Part2Exercises = listOf(
         targetTranslation = "Setelah minum obat dan tidur, sekarang terasa jauh lebih nyaman.",
         targetHanzi = "吃了药睡 一觉 现在 感觉 舒服 多了",
         targetPinyin = "Chīleyàoshuì yíjiào xiànzài gǎnjué shūfu duōle",
-        wordChips = listOf("吃了药睡:Chīleyàoshuì", "一觉:yíjiào", "现在:xiànzài", "感觉:gǎnjué", "舒服:shūfu", "多了:duōle"),
+        wordChips = listOf("舒服:shūfu", "多了:duōle", "一觉:yíjiào", "吃了药睡:Chīleyàoshuì", "现在:xiànzài", "感觉:gǎnjué"),
         correctAnswer = "吃了药睡,一觉,现在,感觉,舒服,多了",
         illustrationRes = 0,
         audioToSpeak = "吃了药睡一觉现在感觉舒服多了。"
@@ -278,7 +278,7 @@ val bab26Stage2Part2Exercises = listOf(
         targetTranslation = "Obat flu ini diminum dengan air hangat setelah makan.",
         targetHanzi = "这种 感冒药 饭后 用 温水 服用",
         targetPinyin = "Zhèzhǒng gǎnmàoyào fànhòu yòng wēnshuǐ fúyòng",
-        wordChips = listOf("这种:Zhèzhǒng", "感冒药:gǎnmàoyào", "饭后:fànhòu", "用:yòng", "温水:wēnshuǐ", "服用:fúyòng"),
+        wordChips = listOf("这种:Zhèzhǒng", "饭后:fànhòu", "用:yòng", "服用:fúyòng", "感冒药:gǎnmàoyào", "温水:wēnshuǐ"),
         correctAnswer = "这种,感冒药,饭后,用,温水,服用",
         audioToSpeak = "这种感冒药饭后用温水服用。"
     )

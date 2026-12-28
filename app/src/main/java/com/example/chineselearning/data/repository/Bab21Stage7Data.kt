@@ -117,7 +117,7 @@ val bab21Stage7Part1Exercises = listOf(
         targetPinyin = "Wǒ mǎshàng guòqù zhǎo nǐ",
         targetTranslation = "Saya segera ke sana menemuimu.",
         sentenceWithBlank = "Saya segera ke sana menemuimu. (arti 过去 = ________)",
-        options = listOf("ke sana", "masuk", "masuk ke sini", "masuk ke sana"),
+        options = listOf("ke sana", "masuk ke sini", "masuk ke sana", "masuk"),
         correctAnswer = "ke sana",
         audioToSpeak = "我马上过去找你。"
     ),
@@ -128,7 +128,7 @@ val bab21Stage7Part1Exercises = listOf(
         targetTranslation = "Saya segera ke sana menemuimu.",
         targetHanzi = "我 马上 过去 找 你",
         targetPinyin = "Wǒ mǎshàng guòqù zhǎo nǐ",
-        wordChips = listOf("我:Wǒ", "马上:mǎshàng", "过去:guòqù", "找:zhǎo", "你:nǐ"),
+        wordChips = listOf("你:nǐ", "马上:mǎshàng", "找:zhǎo", "过去:guòqù", "我:Wǒ"),
         correctAnswer = "我,马上,过去,找,你",
         illustrationRes = 0,
         audioToSpeak = "我马上过去找你。"
@@ -140,7 +140,7 @@ val bab21Stage7Part1Exercises = listOf(
         targetTranslation = "Ayah pulang ke sini pukul enam.",
         targetHanzi = "爸爸 六 点 回来",
         targetPinyin = "Bàba liù diǎn huílái",
-        wordChips = listOf("爸爸:Bàba", "六:liù", "点:diǎn", "回来:huílái"),
+        wordChips = listOf("回来:huílái", "点:diǎn", "六:liù", "爸爸:Bàba"),
         correctAnswer = "爸爸,六,点,回来",
         audioToSpeak = "爸爸六点回来。"
     )
@@ -255,7 +255,7 @@ val bab21Stage7Part2Exercises = listOf(
         targetPinyin = "Nǐxiānděng yíxià wǒná wánshū jiù guòqù",
         targetTranslation = "Tunggu sebentar, selesai ambil buku saya langsung ke sana.",
         sentenceWithBlank = "Tunggu sebentar, selesai ambil buku saya langsung ke sana. (arti 回来 = ________)",
-        options = listOf("kembali ke sini", "masuk", "masuk ke sini", "masuk ke sana"),
+        options = listOf("kembali ke sini", "masuk", "masuk ke sana", "masuk ke sini"),
         correctAnswer = "kembali ke sini",
         audioToSpeak = "你先等一下我拿完书就过去。"
     ),
@@ -266,7 +266,7 @@ val bab21Stage7Part2Exercises = listOf(
         targetTranslation = "Tunggu sebentar, selesai ambil buku saya langsung ke sana.",
         targetHanzi = "你先等 一下 我拿 完书 就 过去",
         targetPinyin = "Nǐxiānděng yíxià wǒná wánshū jiù guòqù",
-        wordChips = listOf("你先等:Nǐxiānděng", "一下:yíxià", "我拿:wǒná", "完书:wánshū", "就:jiù", "过去:guòqù"),
+        wordChips = listOf("过去:guòqù", "一下:yíxià", "你先等:Nǐxiānděng", "完书:wánshū", "我拿:wǒná", "就:jiù"),
         correctAnswer = "你先等,一下,我拿,完书,就,过去",
         illustrationRes = 0,
         audioToSpeak = "你先等一下我拿完书就过去。"
@@ -278,7 +278,7 @@ val bab21Stage7Part2Exercises = listOf(
         targetTranslation = "Hari sudah gelap, yuk cepat pulang istirahat.",
         targetHanzi = "天黑了 咱们 赶紧 回去 休息 吧",
         targetPinyin = "Tiānhēile zánmen gǎnjǐn huíqù xiūxi ba",
-        wordChips = listOf("天黑了:Tiānhēile", "咱们:zánmen", "赶紧:gǎnjǐn", "回去:huíqù", "休息:xiūxi", "吧:ba"),
+        wordChips = listOf("赶紧:gǎnjǐn", "吧:ba", "休息:xiūxi", "回去:huíqù", "天黑了:Tiānhēile", "咱们:zánmen"),
         correctAnswer = "天黑了,咱们,赶紧,回去,休息,吧",
         audioToSpeak = "天黑了咱们赶紧回去休息吧。"
     )

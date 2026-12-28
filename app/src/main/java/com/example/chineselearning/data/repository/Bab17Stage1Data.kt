@@ -117,7 +117,7 @@ val bab17Stage1Part1Exercises = listOf(
         targetPinyin = "Yéye xǐhuan hē rèchá",
         targetTranslation = "Kakek suka minum teh hangat.",
         sentenceWithBlank = "Kakek suka minum teh hangat. (arti 爷爷 = ________)",
-        options = listOf("kakek", "nenek", "suami", "istri"),
+        options = listOf("nenek", "kakek", "suami", "istri"),
         correctAnswer = "kakek",
         audioToSpeak = "爷爷喜欢喝热茶。"
     ),
@@ -128,7 +128,7 @@ val bab17Stage1Part1Exercises = listOf(
         targetTranslation = "Kakek suka minum teh hangat.",
         targetHanzi = "爷爷 喜欢 喝 热茶",
         targetPinyin = "Yéye xǐhuan hē rèchá",
-        wordChips = listOf("爷爷:Yéye", "喜欢:xǐhuan", "喝:hē", "热茶:rèchá"),
+        wordChips = listOf("喝:hē", "热茶:rèchá", "喜欢:xǐhuan", "爷爷:Yéye"),
         correctAnswer = "爷爷,喜欢,喝,热茶",
         illustrationRes = 0,
         audioToSpeak = "爷爷喜欢喝热茶。"
@@ -140,7 +140,7 @@ val bab17Stage1Part1Exercises = listOf(
         targetTranslation = "Masakan nenek sangat enak.",
         targetHanzi = "奶奶 做饭 很 好吃",
         targetPinyin = "Nǎinai zuòfàn hěn hǎochī",
-        wordChips = listOf("奶奶:Nǎinai", "做饭:zuòfàn", "很:hěn", "好吃:hǎochī"),
+        wordChips = listOf("做饭:zuòfàn", "很:hěn", "好吃:hǎochī", "奶奶:Nǎinai"),
         correctAnswer = "奶奶,做饭,很,好吃",
         audioToSpeak = "奶奶做饭很好吃。"
     )
@@ -255,7 +255,7 @@ val bab17Stage1Part2Exercises = listOf(
         targetPinyin = "Zhōumò wǒ qùkàn yéye hé nǎinai",
         targetTranslation = "Akhir pekan saya mengunjungi kakek dan nenek.",
         sentenceWithBlank = "Akhir pekan saya mengunjungi kakek dan nenek. (arti 爷爷 = ________)",
-        options = listOf("kakek", "nenek", "suami", "istri"),
+        options = listOf("nenek", "kakek", "istri", "suami"),
         correctAnswer = "kakek",
         audioToSpeak = "周末我去看爷爷和奶奶。"
     ),
@@ -266,7 +266,7 @@ val bab17Stage1Part2Exercises = listOf(
         targetTranslation = "Akhir pekan saya mengunjungi kakek dan nenek.",
         targetHanzi = "周末 我 去看 爷爷 和 奶奶",
         targetPinyin = "Zhōumò wǒ qùkàn yéye hé nǎinai",
-        wordChips = listOf("周末:Zhōumò", "我:wǒ", "去看:qùkàn", "爷爷:yéye", "和:hé", "奶奶:nǎinai"),
+        wordChips = listOf("去看:qùkàn", "周末:Zhōumò", "我:wǒ", "和:hé", "奶奶:nǎinai", "爷爷:yéye"),
         correctAnswer = "周末,我,去看,爷爷,和,奶奶",
         illustrationRes = 0,
         audioToSpeak = "周末我去看爷爷和奶奶。"
@@ -278,7 +278,7 @@ val bab17Stage1Part2Exercises = listOf(
         targetTranslation = "Kakek dan nenek setiap pagi selalu pergi ke taman.",
         targetHanzi = "爷爷 奶奶 每天 早上 都去 公园",
         targetPinyin = "Yéye nǎinai měitiān zǎoshang dōuqù gōngyuán",
-        wordChips = listOf("爷爷:Yéye", "奶奶:nǎinai", "每天:měitiān", "早上:zǎoshang", "都去:dōuqù", "公园:gōngyuán"),
+        wordChips = listOf("奶奶:nǎinai", "公园:gōngyuán", "每天:měitiān", "早上:zǎoshang", "都去:dōuqù", "爷爷:Yéye"),
         correctAnswer = "爷爷,奶奶,每天,早上,都去,公园",
         audioToSpeak = "爷爷奶奶每天早上都去公园。"
     )

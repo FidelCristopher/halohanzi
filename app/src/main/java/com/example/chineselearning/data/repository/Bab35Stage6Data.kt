@@ -117,7 +117,7 @@ val bab35Stage6Part1Exercises = listOf(
         targetPinyin = "Chūmén jìde guān chuānghu",
         targetTranslation = "Keluar rumah ingat tutup jendela.",
         sentenceWithBlank = "Keluar rumah ingat tutup jendela. (arti 关 = ________)",
-        options = listOf("menutup", "rumah", "ruangan", "kamar mandi"),
+        options = listOf("menutup", "ruangan", "kamar mandi", "rumah"),
         correctAnswer = "menutup",
         audioToSpeak = "出门记得关窗户。"
     ),
@@ -128,7 +128,7 @@ val bab35Stage6Part1Exercises = listOf(
         targetTranslation = "Keluar rumah ingat tutup jendela.",
         targetHanzi = "出门 记得 关 窗户",
         targetPinyin = "Chūmén jìde guān chuānghu",
-        wordChips = listOf("出门:Chūmén", "记得:jìde", "关:guān", "窗户:chuānghu"),
+        wordChips = listOf("窗户:chuānghu", "记得:jìde", "出门:Chūmén", "关:guān"),
         correctAnswer = "出门,记得,关,窗户",
         illustrationRes = 0,
         audioToSpeak = "出门记得关窗户。"
@@ -140,7 +140,7 @@ val bab35Stage6Part1Exercises = listOf(
         targetTranslation = "Saya ke perpustakaan meminjam buku.",
         targetHanzi = "我 去 图书馆 借 书",
         targetPinyin = "Wǒ qù túshūguǎn jiè shū",
-        wordChips = listOf("我:Wǒ", "去:qù", "图书馆:túshūguǎn", "借:jiè", "书:shū"),
+        wordChips = listOf("我:Wǒ", "去:qù", "书:shū", "借:jiè", "图书馆:túshūguǎn"),
         correctAnswer = "我,去,图书馆,借,书",
         audioToSpeak = "我去图书馆借书。"
     )
@@ -255,7 +255,7 @@ val bab35Stage6Part2Exercises = listOf(
         targetPinyin = "Cóng túshūguǎn jièdeshū jìde ànshíhuán huíqù",
         targetTranslation = "Buku yang dipinjam dari perpustakaan ingat dikembalikan tepat waktu.",
         sentenceWithBlank = "Buku yang dipinjam dari perpustakaan ingat dikembalikan tepat waktu. (arti 借 = ________)",
-        options = listOf("meminjam", "rumah", "ruangan", "kamar mandi"),
+        options = listOf("rumah", "kamar mandi", "ruangan", "meminjam"),
         correctAnswer = "meminjam",
         audioToSpeak = "从图书馆借的书记得按时还回去。"
     ),
@@ -266,7 +266,7 @@ val bab35Stage6Part2Exercises = listOf(
         targetTranslation = "Buku yang dipinjam dari perpustakaan ingat dikembalikan tepat waktu.",
         targetHanzi = "从 图书馆 借的书 记得 按时还 回去",
         targetPinyin = "Cóng túshūguǎn jièdeshū jìde ànshíhuán huíqù",
-        wordChips = listOf("从:Cóng", "图书馆:túshūguǎn", "借的书:jièdeshū", "记得:jìde", "按时还:ànshíhuán", "回去:huíqù"),
+        wordChips = listOf("回去:huíqù", "记得:jìde", "从:Cóng", "借的书:jièdeshū", "图书馆:túshūguǎn", "按时还:ànshíhuán"),
         correctAnswer = "从,图书馆,借的书,记得,按时还,回去",
         illustrationRes = 0,
         audioToSpeak = "从图书馆借的书记得按时还回去。"
@@ -278,7 +278,7 @@ val bab35Stage6Part2Exercises = listOf(
         targetTranslation = "Sebelum tidur harap matikan kompor gas dan TV ruang tamu.",
         targetHanzi = "睡前 请关好 燃气和 客厅 的 电视机",
         targetPinyin = "Shuìqián qǐngguānhǎo ránqìhé kètīng de diànshìjī",
-        wordChips = listOf("睡前:Shuìqián", "请关好:qǐngguānhǎo", "燃气和:ránqìhé", "客厅:kètīng", "的:de", "电视机:diànshìjī"),
+        wordChips = listOf("电视机:diànshìjī", "的:de", "燃气和:ránqìhé", "客厅:kètīng", "睡前:Shuìqián", "请关好:qǐngguānhǎo"),
         correctAnswer = "睡前,请关好,燃气和,客厅,的,电视机",
         audioToSpeak = "睡前请关好燃气和客厅的电视机。"
     )

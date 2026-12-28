@@ -117,7 +117,7 @@ val bab9Stage7Part1Exercises = listOf(
         targetPinyin = "Wǒ yào mǎi zhège",
         targetTranslation = "Saya mau membeli yang ini.",
         sentenceWithBlank = "Saya mau membeli yang ini. (arti 这个 = ________)",
-        options = listOf("yang ini", "atas", "bawah", "dalam"),
+        options = listOf("bawah", "dalam", "yang ini", "atas"),
         correctAnswer = "yang ini",
         audioToSpeak = "我要买这个。"
     ),
@@ -128,7 +128,7 @@ val bab9Stage7Part1Exercises = listOf(
         targetTranslation = "Saya mau membeli yang ini.",
         targetHanzi = "我 要 买 这个",
         targetPinyin = "Wǒ yào mǎi zhège",
-        wordChips = listOf("我:Wǒ", "要:yào", "买:mǎi", "这个:zhège"),
+        wordChips = listOf("这个:zhège", "我:Wǒ", "要:yào", "买:mǎi"),
         correctAnswer = "我,要,买,这个",
         illustrationRes = 0,
         audioToSpeak = "我要买这个。"
@@ -140,7 +140,7 @@ val bab9Stage7Part1Exercises = listOf(
         targetTranslation = "Gelas yang itu sangat bagus.",
         targetHanzi = "那个 杯子 很 好看",
         targetPinyin = "Nàge bēizi hěn hǎokàn",
-        wordChips = listOf("那个:Nàge", "杯子:bēizi", "很:hěn", "好看:hǎokàn"),
+        wordChips = listOf("很:hěn", "杯子:bēizi", "那个:Nàge", "好看:hǎokàn"),
         correctAnswer = "那个,杯子,很,好看",
         audioToSpeak = "那个杯子很好看。"
     )
@@ -255,7 +255,7 @@ val bab9Stage7Part2Exercises = listOf(
         targetPinyin = "Zhège píngguǒ bǐ nàge tián yìdiǎnr",
         targetTranslation = "Apel yang ini sedikit lebih manis daripada yang itu.",
         sentenceWithBlank = "Apel yang ini sedikit lebih manis daripada yang itu. (arti 这个 = ________)",
-        options = listOf("yang ini", "atas", "bawah", "dalam"),
+        options = listOf("bawah", "dalam", "yang ini", "atas"),
         correctAnswer = "yang ini",
         audioToSpeak = "这个苹果比那个甜一点儿。"
     ),
@@ -266,7 +266,7 @@ val bab9Stage7Part2Exercises = listOf(
         targetTranslation = "Apel yang ini sedikit lebih manis daripada yang itu.",
         targetHanzi = "这个 苹果 比 那个 甜 一点儿",
         targetPinyin = "Zhège píngguǒ bǐ nàge tián yìdiǎnr",
-        wordChips = listOf("这个:Zhège", "苹果:píngguǒ", "比:bǐ", "那个:nàge", "甜:tián", "一点儿:yìdiǎnr"),
+        wordChips = listOf("那个:nàge", "这个:Zhège", "比:bǐ", "甜:tián", "一点儿:yìdiǎnr", "苹果:píngguǒ"),
         correctAnswer = "这个,苹果,比,那个,甜,一点儿",
         illustrationRes = 0,
         audioToSpeak = "这个苹果比那个甜一点儿。"
@@ -278,7 +278,7 @@ val bab9Stage7Part2Exercises = listOf(
         targetTranslation = "Bos, tolong bungkuskan roti yang itu.",
         targetHanzi = "老板 请帮 我 打包 那个 面包",
         targetPinyin = "Lǎobǎn qǐngbāng wǒ dǎbāo nàge miànbāo",
-        wordChips = listOf("老板:Lǎobǎn", "请帮:qǐngbāng", "我:wǒ", "打包:dǎbāo", "那个:nàge", "面包:miànbāo"),
+        wordChips = listOf("我:wǒ", "请帮:qǐngbāng", "面包:miànbāo", "老板:Lǎobǎn", "打包:dǎbāo", "那个:nàge"),
         correctAnswer = "老板,请帮,我,打包,那个,面包",
         audioToSpeak = "老板请帮我打包那个面包。"
     )

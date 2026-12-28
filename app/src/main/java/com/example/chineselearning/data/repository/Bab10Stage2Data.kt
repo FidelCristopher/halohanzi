@@ -117,7 +117,7 @@ val bab10Stage2Part1Exercises = listOf(
         targetPinyin = "Wǒmen dǎ chūzūchē qù",
         targetTranslation = "Kita naik taksi ke sana.",
         sentenceWithBlank = "Kita naik taksi ke sana. (arti 出租车 = ________)",
-        options = listOf("taksi", "kendaraan", "naik", "menyetir"),
+        options = listOf("menyetir", "naik", "kendaraan", "taksi"),
         correctAnswer = "taksi",
         audioToSpeak = "我们打出租车去。"
     ),
@@ -128,7 +128,7 @@ val bab10Stage2Part1Exercises = listOf(
         targetTranslation = "Kita naik taksi ke sana.",
         targetHanzi = "我们 打 出租车 去",
         targetPinyin = "Wǒmen dǎ chūzūchē qù",
-        wordChips = listOf("我们:Wǒmen", "打:dǎ", "出租车:chūzūchē", "去:qù"),
+        wordChips = listOf("出租车:chūzūchē", "打:dǎ", "我们:Wǒmen", "去:qù"),
         correctAnswer = "我们,打,出租车,去",
         illustrationRes = 0,
         audioToSpeak = "我们打出租车去。"
@@ -140,7 +140,7 @@ val bab10Stage2Part1Exercises = listOf(
         targetTranslation = "Ayah bisa menyetir mobil.",
         targetHanzi = "爸爸 会 开 汽车",
         targetPinyin = "Bàba huì kāi qìchē",
-        wordChips = listOf("爸爸:Bàba", "会:huì", "开:kāi", "汽车:qìchē"),
+        wordChips = listOf("爸爸:Bàba", "汽车:qìchē", "开:kāi", "会:huì"),
         correctAnswer = "爸爸,会,开,汽车",
         audioToSpeak = "爸爸会开汽车。"
     )
@@ -255,7 +255,7 @@ val bab10Stage2Part2Exercises = listOf(
         targetPinyin = "Wàimiàn xiàdàyǔ lezánmen zuò chūzūchē ba",
         targetTranslation = "Di luar hujan deras, kita naik taksi saja ya.",
         sentenceWithBlank = "Di luar hujan deras, kita naik taksi saja ya. (arti 出租车 = ________)",
-        options = listOf("taksi", "kendaraan", "naik", "menyetir"),
+        options = listOf("kendaraan", "naik", "menyetir", "taksi"),
         correctAnswer = "taksi",
         audioToSpeak = "外面下大雨了咱们坐出租车吧。"
     ),
@@ -266,7 +266,7 @@ val bab10Stage2Part2Exercises = listOf(
         targetTranslation = "Di luar hujan deras, kita naik taksi saja ya.",
         targetHanzi = "外面 下大雨 了咱们 坐 出租车 吧",
         targetPinyin = "Wàimiàn xiàdàyǔ lezánmen zuò chūzūchē ba",
-        wordChips = listOf("外面:Wàimiàn", "下大雨:xiàdàyǔ", "了咱们:lezánmen", "坐:zuò", "出租车:chūzūchē", "吧:ba"),
+        wordChips = listOf("外面:Wàimiàn", "坐:zuò", "吧:ba", "出租车:chūzūchē", "下大雨:xiàdàyǔ", "了咱们:lezánmen"),
         correctAnswer = "外面,下大雨,了咱们,坐,出租车,吧",
         illustrationRes = 0,
         audioToSpeak = "外面下大雨了咱们坐出租车吧。"
@@ -278,7 +278,7 @@ val bab10Stage2Part2Exercises = listOf(
         targetTranslation = "Tolong bukakan jendela sebentar agar udara masuk.",
         targetHanzi = "请帮 我 开 一下 窗户 透气",
         targetPinyin = "Qǐngbāng wǒ kāi yíxià chuānghu tòuqì",
-        wordChips = listOf("请帮:Qǐngbāng", "我:wǒ", "开:kāi", "一下:yíxià", "窗户:chuānghu", "透气:tòuqì"),
+        wordChips = listOf("窗户:chuānghu", "我:wǒ", "请帮:Qǐngbāng", "透气:tòuqì", "一下:yíxià", "开:kāi"),
         correctAnswer = "请帮,我,开,一下,窗户,透气",
         audioToSpeak = "请帮我开一下窗户透气。"
     )

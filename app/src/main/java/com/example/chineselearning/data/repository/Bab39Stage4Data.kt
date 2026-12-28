@@ -117,7 +117,7 @@ val bab39Stage4Part1Exercises = listOf(
         targetPinyin = "Wǒmen zài ménkǒu zhàoxiàng ba",
         targetTranslation = "Yuk kita berfoto di depan pintu.",
         sentenceWithBlank = "Yuk kita berfoto di depan pintu. (arti 照相 = ________)",
-        options = listOf("berfoto", "hotel", "paspor", "wisatawan"),
+        options = listOf("hotel", "wisatawan", "paspor", "berfoto"),
         correctAnswer = "berfoto",
         audioToSpeak = "我们在门口照相吧。"
     ),
@@ -128,7 +128,7 @@ val bab39Stage4Part1Exercises = listOf(
         targetTranslation = "Yuk kita berfoto di depan pintu.",
         targetHanzi = "我们 在 门口 照相 吧",
         targetPinyin = "Wǒmen zài ménkǒu zhàoxiàng ba",
-        wordChips = listOf("我们:Wǒmen", "在:zài", "门口:ménkǒu", "照相:zhàoxiàng", "吧:ba"),
+        wordChips = listOf("在:zài", "我们:Wǒmen", "照相:zhàoxiàng", "吧:ba", "门口:ménkǒu"),
         correctAnswer = "我们,在,门口,照相,吧",
         illustrationRes = 0,
         audioToSpeak = "我们在门口照相吧。"
@@ -140,7 +140,7 @@ val bab39Stage4Part1Exercises = listOf(
         targetTranslation = "Foto pemandangan ini hasilnya bagus sekali.",
         targetHanzi = "这张 风景 照片 拍得 真好",
         targetPinyin = "Zhèzhāng fēngjǐng zhàopiàn pāide zhēnhǎo",
-        wordChips = listOf("这张:Zhèzhāng", "风景:fēngjǐng", "照片:zhàopiàn", "拍得:pāide", "真好:zhēnhǎo"),
+        wordChips = listOf("这张:Zhèzhāng", "拍得:pāide", "真好:zhēnhǎo", "风景:fēngjǐng", "照片:zhàopiàn"),
         correctAnswer = "这张,风景,照片,拍得,真好",
         audioToSpeak = "这张风景照片拍得真好。"
     )
@@ -255,7 +255,7 @@ val bab39Stage4Part2Exercises = listOf(
         targetPinyin = "Chūmén lǚyóuwǒ xíguàndàishàng qīngbiànde xiàngjījìlù měijǐng",
         targetTranslation = "Bepergian wisata saya terbiasa membawa kamera ringan untuk mengabadikan pemandangan.",
         sentenceWithBlank = "Bepergian wisata saya terbiasa membawa kamera ringan untuk mengabadikan pemandangan. (arti 照片 = ________)",
-        options = listOf("foto", "hotel", "paspor", "wisatawan"),
+        options = listOf("wisatawan", "foto", "paspor", "hotel"),
         correctAnswer = "foto",
         audioToSpeak = "出门旅游我习惯带上轻便的相机记录美景。"
     ),
@@ -266,7 +266,7 @@ val bab39Stage4Part2Exercises = listOf(
         targetTranslation = "Bepergian wisata saya terbiasa membawa kamera ringan untuk mengabadikan pemandangan.",
         targetHanzi = "出门 旅游我 习惯带上 轻便的 相机记录 美景",
         targetPinyin = "Chūmén lǚyóuwǒ xíguàndàishàng qīngbiànde xiàngjījìlù měijǐng",
-        wordChips = listOf("出门:Chūmén", "旅游我:lǚyóuwǒ", "习惯带上:xíguàndàishàng", "轻便的:qīngbiànde", "相机记录:xiàngjījìlù", "美景:měijǐng"),
+        wordChips = listOf("习惯带上:xíguàndàishàng", "美景:měijǐng", "出门:Chūmén", "相机记录:xiàngjījìlù", "旅游我:lǚyóuwǒ", "轻便的:qīngbiànde"),
         correctAnswer = "出门,旅游我,习惯带上,轻便的,相机记录,美景",
         illustrationRes = 0,
         audioToSpeak = "出门旅游我习惯带上轻便的相机记录美景。"
@@ -278,7 +278,7 @@ val bab39Stage4Part2Exercises = listOf(
         targetTranslation = "Melihat kembali foto wisata lama selalu mengingatkan banyak kenangan indah.",
         targetHanzi = "翻看 以前的 旅游照片 总能想起 许多快乐 回忆",
         targetPinyin = "Fānkàn yǐqiánde lǚyóuzhàopiàn zǒngnéngxiǎngqǐ xǔduōkuàilè huíyì",
-        wordChips = listOf("翻看:Fānkàn", "以前的:yǐqiánde", "旅游照片:lǚyóuzhàopiàn", "总能想起:zǒngnéngxiǎngqǐ", "许多快乐:xǔduōkuàilè", "回忆:huíyì"),
+        wordChips = listOf("以前的:yǐqiánde", "总能想起:zǒngnéngxiǎngqǐ", "回忆:huíyì", "旅游照片:lǚyóuzhàopiàn", "许多快乐:xǔduōkuàilè", "翻看:Fānkàn"),
         correctAnswer = "翻看,以前的,旅游照片,总能想起,许多快乐,回忆",
         audioToSpeak = "翻看以前的旅游照片总能想起许多快乐回忆。"
     )

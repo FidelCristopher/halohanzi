@@ -117,7 +117,7 @@ val bab37Stage4Part1Exercises = listOf(
         targetPinyin = "Yìnní zài Yàzhōu dōngnán bù",
         targetTranslation = "Indonesia berada di bagian tenggara Asia.",
         sentenceWithBlank = "Indonesia berada di bagian tenggara Asia. (arti 东南 = ________)",
-        options = listOf("tenggara", "timur", "arah timur", "barat"),
+        options = listOf("timur", "barat", "arah timur", "tenggara"),
         correctAnswer = "tenggara",
         audioToSpeak = "印尼在亚洲东南部。"
     ),
@@ -128,7 +128,7 @@ val bab37Stage4Part1Exercises = listOf(
         targetTranslation = "Indonesia berada di bagian tenggara Asia.",
         targetHanzi = "印尼 在 亚洲 东南 部",
         targetPinyin = "Yìnní zài Yàzhōu dōngnán bù",
-        wordChips = listOf("印尼:Yìnní", "在:zài", "亚洲:Yàzhōu", "东南:dōngnán", "部:bù"),
+        wordChips = listOf("在:zài", "亚洲:Yàzhōu", "部:bù", "东南:dōngnán", "印尼:Yìnní"),
         correctAnswer = "印尼,在,亚洲,东南,部",
         illustrationRes = 0,
         audioToSpeak = "印尼在亚洲东南部。"
@@ -140,7 +140,7 @@ val bab37Stage4Part1Exercises = listOf(
         targetTranslation = "Pemandangan wilayah barat laut sangat luas.",
         targetHanzi = "西北 地区 风景 辽阔",
         targetPinyin = "Xīběi dìqū fēngjǐng liáokuò",
-        wordChips = listOf("西北:Xīběi", "地区:dìqū", "风景:fēngjǐng", "辽阔:liáokuò"),
+        wordChips = listOf("辽阔:liáokuò", "地区:dìqū", "风景:fēngjǐng", "西北:Xīběi"),
         correctAnswer = "西北,地区,风景,辽阔",
         audioToSpeak = "西北地区风景辽阔。"
     )
@@ -255,7 +255,7 @@ val bab37Stage4Part2Exercises = listOf(
         targetPinyin = "Jīnnián shǔjiàwǒ dǎsuànqù xīnánshānqū tǐyànmínzú wénhuà",
         targetTranslation = "Liburan musim panas ini saya berencana ke pegunungan barat daya mengenal budaya lokal.",
         sentenceWithBlank = "Liburan musim panas ini saya berencana ke pegunungan barat daya mengenal budaya lokal. (arti 西北 = ________)",
-        options = listOf("barat laut", "timur", "arah timur", "barat"),
+        options = listOf("barat", "timur", "barat laut", "arah timur"),
         correctAnswer = "barat laut",
         audioToSpeak = "今年暑假我打算去西南山区体验民族文化。"
     ),
@@ -266,7 +266,7 @@ val bab37Stage4Part2Exercises = listOf(
         targetTranslation = "Liburan musim panas ini saya berencana ke pegunungan barat daya mengenal budaya lokal.",
         targetHanzi = "今年 暑假我 打算去 西南山区 体验民族 文化",
         targetPinyin = "Jīnnián shǔjiàwǒ dǎsuànqù xīnánshānqū tǐyànmínzú wénhuà",
-        wordChips = listOf("今年:Jīnnián", "暑假我:shǔjiàwǒ", "打算去:dǎsuànqù", "西南山区:xīnánshānqū", "体验民族:tǐyànmínzú", "文化:wénhuà"),
+        wordChips = listOf("文化:wénhuà", "体验民族:tǐyànmínzú", "打算去:dǎsuànqù", "西南山区:xīnánshānqū", "暑假我:shǔjiàwǒ", "今年:Jīnnián"),
         correctAnswer = "今年,暑假我,打算去,西南山区,体验民族,文化",
         illustrationRes = 0,
         audioToSpeak = "今年暑假我打算去西南山区体验民族文化。"
@@ -278,7 +278,7 @@ val bab37Stage4Part2Exercises = listOf(
         targetTranslation = "Hembusan angin tenggara ini membawa kesejukan di sore yang gerah.",
         targetHanzi = "这阵东南 风给 闷热的 下午 带来了 凉意",
         targetPinyin = "Zhèzhèndōngnán fēnggěi mēnrède xiàwǔ dàiláile liángyì",
-        wordChips = listOf("这阵东南:Zhèzhèndōngnán", "风给:fēnggěi", "闷热的:mēnrède", "下午:xiàwǔ", "带来了:dàiláile", "凉意:liángyì"),
+        wordChips = listOf("闷热的:mēnrède", "带来了:dàiláile", "风给:fēnggěi", "下午:xiàwǔ", "凉意:liángyì", "这阵东南:Zhèzhèndōngnán"),
         correctAnswer = "这阵东南,风给,闷热的,下午,带来了,凉意",
         audioToSpeak = "这阵东南风给闷热的下午带来了凉意。"
     )

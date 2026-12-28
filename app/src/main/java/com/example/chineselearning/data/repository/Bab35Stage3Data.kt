@@ -117,7 +117,7 @@ val bab35Stage3Part1Exercises = listOf(
         targetPinyin = "Xiàtiān kāi kōngtiáo hěn liángkuai",
         targetTranslation = "Musim panas menyalakan AC sangat sejuk.",
         sentenceWithBlank = "Musim panas menyalakan AC sangat sejuk. (arti 电 = ________)",
-        options = listOf("listrik", "rumah", "ruangan", "kamar mandi"),
+        options = listOf("listrik", "kamar mandi", "ruangan", "rumah"),
         correctAnswer = "listrik",
         audioToSpeak = "夏天开空调很凉快。"
     ),
@@ -128,7 +128,7 @@ val bab35Stage3Part1Exercises = listOf(
         targetTranslation = "Musim panas menyalakan AC sangat sejuk.",
         targetHanzi = "夏天 开 空调 很 凉快",
         targetPinyin = "Xiàtiān kāi kōngtiáo hěn liángkuai",
-        wordChips = listOf("夏天:Xiàtiān", "开:kāi", "空调:kōngtiáo", "很:hěn", "凉快:liángkuai"),
+        wordChips = listOf("夏天:Xiàtiān", "凉快:liángkuai", "空调:kōngtiáo", "很:hěn", "开:kāi"),
         correctAnswer = "夏天,开,空调,很,凉快",
         illustrationRes = 0,
         audioToSpeak = "夏天开空调很凉快。"
@@ -140,7 +140,7 @@ val bab35Stage3Part1Exercises = listOf(
         targetTranslation = "Buah masukkan ke kulkas agar tetap segar.",
         targetHanzi = "水果 放 进 冰箱 保鲜",
         targetPinyin = "Shuǐguǒ fàng jìn bīngxiāng bǎoxiān",
-        wordChips = listOf("水果:Shuǐguǒ", "放:fàng", "进:jìn", "冰箱:bīngxiāng", "保鲜:bǎoxiān"),
+        wordChips = listOf("水果:Shuǐguǒ", "冰箱:bīngxiāng", "放:fàng", "进:jìn", "保鲜:bǎoxiān"),
         correctAnswer = "水果,放,进,冰箱,保鲜",
         audioToSpeak = "水果放进冰箱保鲜。"
     )
@@ -255,7 +255,7 @@ val bab35Stage3Part2Exercises = listOf(
         targetPinyin = "Kōngtiáowēndù tiáodào èrshíliù dùjì shūfu yòushěngdiàn",
         targetTranslation = "Atur suhu AC ke 26 derajat, nyaman sekaligus hemat listrik.",
         sentenceWithBlank = "Atur suhu AC ke 26 derajat, nyaman sekaligus hemat listrik. (arti 空调 = ________)",
-        options = listOf("AC", "rumah", "ruangan", "kamar mandi"),
+        options = listOf("ruangan", "AC", "kamar mandi", "rumah"),
         correctAnswer = "AC",
         audioToSpeak = "空调温度调到二十六度既舒服又省电。"
     ),
@@ -266,7 +266,7 @@ val bab35Stage3Part2Exercises = listOf(
         targetTranslation = "Atur suhu AC ke 26 derajat, nyaman sekaligus hemat listrik.",
         targetHanzi = "空调温度 调到 二十六 度既 舒服 又省电",
         targetPinyin = "Kōngtiáowēndù tiáodào èrshíliù dùjì shūfu yòushěngdiàn",
-        wordChips = listOf("空调温度:Kōngtiáowēndù", "调到:tiáodào", "二十六:èrshíliù", "度既:dùjì", "舒服:shūfu", "又省电:yòushěngdiàn"),
+        wordChips = listOf("调到:tiáodào", "二十六:èrshíliù", "度既:dùjì", "舒服:shūfu", "又省电:yòushěngdiàn", "空调温度:Kōngtiáowēndù"),
         correctAnswer = "空调温度,调到,二十六,度既,舒服,又省电",
         illustrationRes = 0,
         audioToSpeak = "空调温度调到二十六度既舒服又省电。"
@@ -278,7 +278,7 @@ val bab35Stage3Part2Exercises = listOf(
         targetTranslation = "Di kulkas ada susu, telur, dan sayuran segar yang baru dibeli.",
         targetHanzi = "冰箱里有 刚买的 牛奶 鸡蛋和 新鲜 蔬菜",
         targetPinyin = "Bīngxiānglǐyǒu gāngmǎide niúnǎi jīdànhé xīnxiān shūcài",
-        wordChips = listOf("冰箱里有:Bīngxiānglǐyǒu", "刚买的:gāngmǎide", "牛奶:niúnǎi", "鸡蛋和:jīdànhé", "新鲜:xīnxiān", "蔬菜:shūcài"),
+        wordChips = listOf("蔬菜:shūcài", "新鲜:xīnxiān", "牛奶:niúnǎi", "刚买的:gāngmǎide", "冰箱里有:Bīngxiānglǐyǒu", "鸡蛋和:jīdànhé"),
         correctAnswer = "冰箱里有,刚买的,牛奶,鸡蛋和,新鲜,蔬菜",
         audioToSpeak = "冰箱里有刚买的牛奶鸡蛋和新鲜蔬菜。"
     )

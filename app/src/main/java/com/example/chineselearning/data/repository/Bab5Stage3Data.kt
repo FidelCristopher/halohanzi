@@ -117,7 +117,7 @@ val bab5Stage3Part1Exercises = listOf(
         targetPinyin = "Xiàwǔ wǒ qù túshūguǎn",
         targetTranslation = "Sore ini saya pergi ke perpustakaan.",
         sentenceWithBlank = "Sore ini saya pergi ke perpustakaan. (arti 下午 = ________)",
-        options = listOf("sore hari", "pagi hari", "pagi", "pagi menjelang siang"),
+        options = listOf("sore hari", "pagi menjelang siang", "pagi hari", "pagi"),
         correctAnswer = "sore hari",
         audioToSpeak = "下午我去图书馆。"
     ),
@@ -128,7 +128,7 @@ val bab5Stage3Part1Exercises = listOf(
         targetTranslation = "Sore ini saya pergi ke perpustakaan.",
         targetHanzi = "下午 我 去 图书馆",
         targetPinyin = "Xiàwǔ wǒ qù túshūguǎn",
-        wordChips = listOf("下午:Xiàwǔ", "我:wǒ", "去:qù", "图书馆:túshūguǎn"),
+        wordChips = listOf("去:qù", "下午:Xiàwǔ", "图书馆:túshūguǎn", "我:wǒ"),
         correctAnswer = "下午,我,去,图书馆",
         illustrationRes = 0,
         audioToSpeak = "下午我去图书馆。"
@@ -140,7 +140,7 @@ val bab5Stage3Part1Exercises = listOf(
         targetTranslation = "Selamat malam, sudah makan?",
         targetHanzi = "晚上 好吃 饭 了 吗",
         targetPinyin = "Wǎnshang hǎochī fàn le ma",
-        wordChips = listOf("晚上:Wǎnshang", "好吃:hǎochī", "饭:fàn", "了:le", "吗:ma"),
+        wordChips = listOf("晚上:Wǎnshang", "饭:fàn", "好吃:hǎochī", "吗:ma", "了:le"),
         correctAnswer = "晚上,好吃,饭,了,吗",
         audioToSpeak = "晚上好吃饭了吗。"
     )
@@ -255,7 +255,7 @@ val bab5Stage3Part2Exercises = listOf(
         targetPinyin = "Xiàwǔ sìdiǎn wǒmen qù dǎ lánqiú",
         targetTranslation = "Pukul empat sore kita pergi main basket.",
         sentenceWithBlank = "Pukul empat sore kita pergi main basket. (arti 下午 = ________)",
-        options = listOf("sore hari", "pagi hari", "pagi", "pagi menjelang siang"),
+        options = listOf("sore hari", "pagi menjelang siang", "pagi", "pagi hari"),
         correctAnswer = "sore hari",
         audioToSpeak = "下午四点我们去打篮球。"
     ),
@@ -266,7 +266,7 @@ val bab5Stage3Part2Exercises = listOf(
         targetTranslation = "Pukul empat sore kita pergi main basket.",
         targetHanzi = "下午 四点 我们 去 打 篮球",
         targetPinyin = "Xiàwǔ sìdiǎn wǒmen qù dǎ lánqiú",
-        wordChips = listOf("下午:Xiàwǔ", "四点:sìdiǎn", "我们:wǒmen", "去:qù", "打:dǎ", "篮球:lánqiú"),
+        wordChips = listOf("篮球:lánqiú", "四点:sìdiǎn", "下午:Xiàwǔ", "打:dǎ", "去:qù", "我们:wǒmen"),
         correctAnswer = "下午,四点,我们,去,打,篮球",
         illustrationRes = 0,
         audioToSpeak = "下午四点我们去打篮球。"
@@ -278,7 +278,7 @@ val bab5Stage3Part2Exercises = listOf(
         targetTranslation = "Malam hari di taman sangat sejuk, cocok untuk jalan santai.",
         targetHanzi = "晚上 公园 里很 凉快 适合 散步",
         targetPinyin = "Wǎnshang gōngyuán lǐhěn liángkuai shìhé sànbù",
-        wordChips = listOf("晚上:Wǎnshang", "公园:gōngyuán", "里很:lǐhěn", "凉快:liángkuai", "适合:shìhé", "散步:sànbù"),
+        wordChips = listOf("晚上:Wǎnshang", "适合:shìhé", "散步:sànbù", "凉快:liángkuai", "公园:gōngyuán", "里很:lǐhěn"),
         correctAnswer = "晚上,公园,里很,凉快,适合,散步",
         audioToSpeak = "晚上公园里很凉快适合散步。"
     )

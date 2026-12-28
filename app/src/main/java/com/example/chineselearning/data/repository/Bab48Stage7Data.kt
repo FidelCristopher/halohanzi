@@ -117,7 +117,7 @@ val bab48Stage7Part1Exercises = listOf(
         targetPinyin = "Zhèxiē dōushì rìcháng chángyòng cí",
         targetTranslation = "Semua ini adalah kosakata yang lazim digunakan sehari-hari.",
         sentenceWithBlank = "Semua ini adalah kosakata yang lazim digunakan sehari-hari. (arti 常用 = ________)",
-        options = listOf("lazim digunakan", "hewan", "kebun binatang", "panda raksasa"),
+        options = listOf("kebun binatang", "lazim digunakan", "panda raksasa", "hewan"),
         correctAnswer = "lazim digunakan",
         audioToSpeak = "这些都是日常常用词。"
     ),
@@ -128,7 +128,7 @@ val bab48Stage7Part1Exercises = listOf(
         targetTranslation = "Semua ini adalah kosakata yang lazim digunakan sehari-hari.",
         targetHanzi = "这些 都是 日常 常用 词",
         targetPinyin = "Zhèxiē dōushì rìcháng chángyòng cí",
-        wordChips = listOf("这些:Zhèxiē", "都是:dōushì", "日常:rìcháng", "常用:chángyòng", "词:cí"),
+        wordChips = listOf("都是:dōushì", "词:cí", "常用:chángyòng", "日常:rìcháng", "这些:Zhèxiē"),
         correctAnswer = "这些,都是,日常,常用,词",
         illustrationRes = 0,
         audioToSpeak = "这些都是日常常用词。"
@@ -140,7 +140,7 @@ val bab48Stage7Part1Exercises = listOf(
         targetTranslation = "Anak di bawah enam tahun gratis tiket masuk taman.",
         targetHanzi = "六岁 以下 儿童 免票 入园",
         targetPinyin = "Liùsuì yǐxià értóng miǎnpiào rùyuán",
-        wordChips = listOf("六岁:Liùsuì", "以下:yǐxià", "儿童:értóng", "免票:miǎnpiào", "入园:rùyuán"),
+        wordChips = listOf("儿童:értóng", "六岁:Liùsuì", "入园:rùyuán", "免票:miǎnpiào", "以下:yǐxià"),
         correctAnswer = "六岁,以下,儿童,免票,入园",
         audioToSpeak = "六岁以下儿童免票入园。"
     )
@@ -255,7 +255,7 @@ val bab48Stage7Part2Exercises = listOf(
         targetPinyin = "Yěwàilùyíng shíqǐngwùbì suíshēnxiédài chángyòngjíjiù yàopǐnhé shǒudiàntǒng",
         targetTranslation = "Saat berkemah di alam wajib membawa obat P3K umum dan senter.",
         sentenceWithBlank = "Saat berkemah di alam wajib membawa obat P3K umum dan senter. (arti 常用 = ________)",
-        options = listOf("lazim digunakan", "hewan", "kebun binatang", "panda raksasa"),
+        options = listOf("panda raksasa", "kebun binatang", "lazim digunakan", "hewan"),
         correctAnswer = "lazim digunakan",
         audioToSpeak = "野外露营时请务必随身携带常用急救药品和手电筒。"
     ),
@@ -266,7 +266,7 @@ val bab48Stage7Part2Exercises = listOf(
         targetTranslation = "Saat berkemah di alam wajib membawa obat P3K umum dan senter.",
         targetHanzi = "野外露营 时请务必 随身携带 常用急救 药品和 手电筒",
         targetPinyin = "Yěwàilùyíng shíqǐngwùbì suíshēnxiédài chángyòngjíjiù yàopǐnhé shǒudiàntǒng",
-        wordChips = listOf("野外露营:Yěwàilùyíng", "时请务必:shíqǐngwùbì", "随身携带:suíshēnxiédài", "常用急救:chángyòngjíjiù", "药品和:yàopǐnhé", "手电筒:shǒudiàntǒng"),
+        wordChips = listOf("手电筒:shǒudiàntǒng", "野外露营:Yěwàilùyíng", "药品和:yàopǐnhé", "常用急救:chángyòngjíjiù", "随身携带:suíshēnxiédài", "时请务必:shíqǐngwùbì"),
         correctAnswer = "野外露营,时请务必,随身携带,常用急救,药品和,手电筒",
         illustrationRes = 0,
         audioToSpeak = "野外露营时请务必随身携带常用急救药品和手电筒。"
@@ -278,7 +278,7 @@ val bab48Stage7Part2Exercises = listOf(
         targetTranslation = "Malam ini suhu pegunungan turun di bawah nol derajat, harap jaga kehangatan.",
         targetHanzi = "今天夜间 山区气温将 降至零度 以下请 注意防寒 保暖",
         targetPinyin = "Jīntiānyèjiān shānqūqìwēnjiāng jiàngzhìlíngdù yǐxiàqǐng zhùyìfánghán bǎonuǎn",
-        wordChips = listOf("今天夜间:Jīntiānyèjiān", "山区气温将:shānqūqìwēnjiāng", "降至零度:jiàngzhìlíngdù", "以下请:yǐxiàqǐng", "注意防寒:zhùyìfánghán", "保暖:bǎonuǎn"),
+        wordChips = listOf("降至零度:jiàngzhìlíngdù", "今天夜间:Jīntiānyèjiān", "保暖:bǎonuǎn", "注意防寒:zhùyìfánghán", "山区气温将:shānqūqìwēnjiāng", "以下请:yǐxiàqǐng"),
         correctAnswer = "今天夜间,山区气温将,降至零度,以下请,注意防寒,保暖",
         audioToSpeak = "今天夜间山区气温将降至零度以下请注意防寒保暖。"
     )

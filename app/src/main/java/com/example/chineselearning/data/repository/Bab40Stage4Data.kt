@@ -117,7 +117,7 @@ val bab40Stage4Part1Exercises = listOf(
         targetPinyin = "Shàngkè yào rènzhēn jì bǐjì",
         targetTranslation = "Saat pelajaran harus tekun mencatat.",
         sentenceWithBlank = "Saat pelajaran harus tekun mencatat. (arti 笔记 = ________)",
-        options = listOf("catatan ringkas", "rombongan belajar", "tingkat kelas", "SMP"),
+        options = listOf("rombongan belajar", "tingkat kelas", "SMP", "catatan ringkas"),
         correctAnswer = "catatan ringkas",
         audioToSpeak = "上课要认真记笔记。"
     ),
@@ -128,7 +128,7 @@ val bab40Stage4Part1Exercises = listOf(
         targetTranslation = "Saat pelajaran harus tekun mencatat.",
         targetHanzi = "上课 要 认真 记 笔记",
         targetPinyin = "Shàngkè yào rènzhēn jì bǐjì",
-        wordChips = listOf("上课:Shàngkè", "要:yào", "认真:rènzhēn", "记:jì", "笔记:bǐjì"),
+        wordChips = listOf("上课:Shàngkè", "认真:rènzhēn", "要:yào", "记:jì", "笔记:bǐjì"),
         correctAnswer = "上课,要,认真,记,笔记",
         illustrationRes = 0,
         audioToSpeak = "上课要认真记笔记。"
@@ -140,7 +140,7 @@ val bab40Stage4Part1Exercises = listOf(
         targetTranslation = "Saya membeli buku catatan baru.",
         targetHanzi = "我 买 了 新 笔记本",
         targetPinyin = "Wǒ mǎi le xīn bǐjìběn",
-        wordChips = listOf("我:Wǒ", "买:mǎi", "了:le", "新:xīn", "笔记本:bǐjìběn"),
+        wordChips = listOf("笔记本:bǐjìběn", "新:xīn", "我:Wǒ", "了:le", "买:mǎi"),
         correctAnswer = "我,买,了,新,笔记本",
         audioToSpeak = "我买了新笔记本。"
     )
@@ -255,7 +255,7 @@ val bab40Stage4Part2Exercises = listOf(
         targetPinyin = "Huàjǐhé túxíngshíyòng qiānbǐ xiěcuòle fāngbiàn cādiào",
         targetTranslation = "Saat menggambar bangun geometri pakai pensil, kalau salah mudah dihapus.",
         sentenceWithBlank = "Saat menggambar bangun geometri pakai pensil, kalau salah mudah dihapus. (arti 笔记本 = ________)",
-        options = listOf("buku catatan", "rombongan belajar", "tingkat kelas", "SMP"),
+        options = listOf("rombongan belajar", "tingkat kelas", "buku catatan", "SMP"),
         correctAnswer = "buku catatan",
         audioToSpeak = "画几何图形时用铅笔写错了方便擦掉。"
     ),
@@ -266,7 +266,7 @@ val bab40Stage4Part2Exercises = listOf(
         targetTranslation = "Saat menggambar bangun geometri pakai pensil, kalau salah mudah dihapus.",
         targetHanzi = "画几何 图形时用 铅笔 写错了 方便 擦掉",
         targetPinyin = "Huàjǐhé túxíngshíyòng qiānbǐ xiěcuòle fāngbiàn cādiào",
-        wordChips = listOf("画几何:Huàjǐhé", "图形时用:túxíngshíyòng", "铅笔:qiānbǐ", "写错了:xiěcuòle", "方便:fāngbiàn", "擦掉:cādiào"),
+        wordChips = listOf("方便:fāngbiàn", "铅笔:qiānbǐ", "擦掉:cādiào", "画几何:Huàjǐhé", "写错了:xiěcuòle", "图形时用:túxíngshíyòng"),
         correctAnswer = "画几何,图形时用,铅笔,写错了,方便,擦掉",
         illustrationRes = 0,
         audioToSpeak = "画几何图形时用铅笔写错了方便擦掉。"
@@ -278,7 +278,7 @@ val bab40Stage4Part2Exercises = listOf(
         targetTranslation = "Catatan kelasnya tersusun sangat rapi, sangat berguna sebelum ujian.",
         targetHanzi = "她的课堂 笔记 整理得 非常清楚 考试前 特别有用",
         targetPinyin = "Tādekètáng bǐjì zhěnglǐde fēichángqīngchu kǎoshìqián tèbiéyǒuyòng",
-        wordChips = listOf("她的课堂:Tādekètáng", "笔记:bǐjì", "整理得:zhěnglǐde", "非常清楚:fēichángqīngchu", "考试前:kǎoshìqián", "特别有用:tèbiéyǒuyòng"),
+        wordChips = listOf("特别有用:tèbiéyǒuyòng", "笔记:bǐjì", "非常清楚:fēichángqīngchu", "整理得:zhěnglǐde", "她的课堂:Tādekètáng", "考试前:kǎoshìqián"),
         correctAnswer = "她的课堂,笔记,整理得,非常清楚,考试前,特别有用",
         audioToSpeak = "她的课堂笔记整理得非常清楚考试前特别有用。"
     )

@@ -117,7 +117,7 @@ val bab4Stage4Part1Exercises = listOf(
         targetPinyin = "Qùnián wǒ xué Hànyǔ",
         targetTranslation = "Tahun lalu saya belajar bahasa Mandarin.",
         sentenceWithBlank = "Tahun lalu saya belajar bahasa Mandarin. (arti 去年 = ________)",
-        options = listOf("tahun lalu", "hari ini", "besok", "kemarin"),
+        options = listOf("hari ini", "kemarin", "tahun lalu", "besok"),
         correctAnswer = "tahun lalu",
         audioToSpeak = "去年我学汉语。"
     ),
@@ -128,7 +128,7 @@ val bab4Stage4Part1Exercises = listOf(
         targetTranslation = "Tahun lalu saya belajar bahasa Mandarin.",
         targetHanzi = "去年 我 学 汉语",
         targetPinyin = "Qùnián wǒ xué Hànyǔ",
-        wordChips = listOf("去年:Qùnián", "我:wǒ", "学:xué", "汉语:Hànyǔ"),
+        wordChips = listOf("我:wǒ", "学:xué", "去年:Qùnián", "汉语:Hànyǔ"),
         correctAnswer = "去年,我,学,汉语",
         illustrationRes = 0,
         audioToSpeak = "去年我学汉语。"
@@ -140,7 +140,7 @@ val bab4Stage4Part1Exercises = listOf(
         targetTranslation = "Hari ini tanggal delapan Mei.",
         targetHanzi = "今天 五 月 八 号",
         targetPinyin = "Jīntiān wǔ yuè bā hào",
-        wordChips = listOf("今天:Jīntiān", "五:wǔ", "月:yuè", "八:bā", "号:hào"),
+        wordChips = listOf("号:hào", "月:yuè", "五:wǔ", "八:bā", "今天:Jīntiān"),
         correctAnswer = "今天,五,月,八,号",
         audioToSpeak = "今天五月八号。"
     )
@@ -255,7 +255,7 @@ val bab4Stage4Part2Exercises = listOf(
         targetPinyin = "Wǒde shēngrì shìshí yuè sān hào",
         targetTranslation = "Ulang tahun saya tanggal tiga Oktober.",
         sentenceWithBlank = "Ulang tahun saya tanggal tiga Oktober. (arti 月 = ________)",
-        options = listOf("bulan", "hari ini", "besok", "kemarin"),
+        options = listOf("hari ini", "kemarin", "bulan", "besok"),
         correctAnswer = "bulan",
         audioToSpeak = "我的生日是十月三号。"
     ),
@@ -266,7 +266,7 @@ val bab4Stage4Part2Exercises = listOf(
         targetTranslation = "Ulang tahun saya tanggal tiga Oktober.",
         targetHanzi = "我的 生日 是十 月 三 号",
         targetPinyin = "Wǒde shēngrì shìshí yuè sān hào",
-        wordChips = listOf("我的:Wǒde", "生日:shēngrì", "是十:shìshí", "月:yuè", "三:sān", "号:hào"),
+        wordChips = listOf("三:sān", "我的:Wǒde", "月:yuè", "生日:shēngrì", "号:hào", "是十:shìshí"),
         correctAnswer = "我的,生日,是十,月,三,号",
         illustrationRes = 0,
         audioToSpeak = "我的生日是十月三号。"
@@ -278,7 +278,7 @@ val bab4Stage4Part2Exercises = listOf(
         targetTranslation = "Bulan Agustus tahun lalu saya pernah pergi ke Shanghai.",
         targetHanzi = "去年 八月 我 去 过 上海",
         targetPinyin = "Qùnián bāyuè wǒ qù guò Shànghǎi",
-        wordChips = listOf("去年:Qùnián", "八月:bāyuè", "我:wǒ", "去:qù", "过:guò", "上海:Shànghǎi"),
+        wordChips = listOf("去:qù", "我:wǒ", "八月:bāyuè", "过:guò", "去年:Qùnián", "上海:Shànghǎi"),
         correctAnswer = "去年,八月,我,去,过,上海",
         audioToSpeak = "去年八月我去过上海。"
     )

@@ -117,7 +117,7 @@ val bab29Stage3Part1Exercises = listOf(
         targetPinyin = "Nǐ hē chá háishi kāfēi",
         targetTranslation = "Kamu minum teh atau kopi?",
         sentenceWithBlank = "Kamu minum teh atau kopi? (arti 但是 = ________)",
-        options = listOf("tetapi", "karena", "maka", "mengapa"),
+        options = listOf("karena", "mengapa", "tetapi", "maka"),
         correctAnswer = "tetapi",
         audioToSpeak = "你喝茶还是咖啡。"
     ),
@@ -128,7 +128,7 @@ val bab29Stage3Part1Exercises = listOf(
         targetTranslation = "Kamu minum teh atau kopi?",
         targetHanzi = "你 喝 茶 还是 咖啡",
         targetPinyin = "Nǐ hē chá háishi kāfēi",
-        wordChips = listOf("你:Nǐ", "喝:hē", "茶:chá", "还是:háishi", "咖啡:kāfēi"),
+        wordChips = listOf("茶:chá", "咖啡:kāfēi", "喝:hē", "还是:háishi", "你:Nǐ"),
         correctAnswer = "你,喝,茶,还是,咖啡",
         illustrationRes = 0,
         audioToSpeak = "你喝茶还是咖啡。"
@@ -140,7 +140,7 @@ val bab29Stage3Part1Exercises = listOf(
         targetTranslation = "Sepatu ini mahal tapi sangat nyaman.",
         targetHanzi = "这双 鞋贵 但 很 舒服",
         targetPinyin = "Zhèshuāng xiéguì dàn hěn shūfu",
-        wordChips = listOf("这双:Zhèshuāng", "鞋贵:xiéguì", "但:dàn", "很:hěn", "舒服:shūfu"),
+        wordChips = listOf("很:hěn", "舒服:shūfu", "但:dàn", "这双:Zhèshuāng", "鞋贵:xiéguì"),
         correctAnswer = "这双,鞋贵,但,很,舒服",
         audioToSpeak = "这双鞋贵但很舒服。"
     )
@@ -255,7 +255,7 @@ val bab29Stage3Part2Exercises = listOf(
         targetPinyin = "Wǒxiǎngqù lǚyóu dànshì zuìjìn gōngzuò tàimángle",
         targetTranslation = "Saya ingin berwisata, tetapi belakangan pekerjaan terlalu sibuk.",
         sentenceWithBlank = "Saya ingin berwisata, tetapi belakangan pekerjaan terlalu sibuk. (arti 但 = ________)",
-        options = listOf("tapi", "karena", "maka", "mengapa"),
+        options = listOf("tapi", "maka", "mengapa", "karena"),
         correctAnswer = "tapi",
         audioToSpeak = "我想去旅游但是最近工作太忙了。"
     ),
@@ -266,7 +266,7 @@ val bab29Stage3Part2Exercises = listOf(
         targetTranslation = "Saya ingin berwisata, tetapi belakangan pekerjaan terlalu sibuk.",
         targetHanzi = "我想去 旅游 但是 最近 工作 太忙了",
         targetPinyin = "Wǒxiǎngqù lǚyóu dànshì zuìjìn gōngzuò tàimángle",
-        wordChips = listOf("我想去:Wǒxiǎngqù", "旅游:lǚyóu", "但是:dànshì", "最近:zuìjìn", "工作:gōngzuò", "太忙了:tàimángle"),
+        wordChips = listOf("旅游:lǚyóu", "太忙了:tàimángle", "最近:zuìjìn", "工作:gōngzuò", "我想去:Wǒxiǎngqù", "但是:dànshì"),
         correctAnswer = "我想去,旅游,但是,最近,工作,太忙了",
         illustrationRes = 0,
         audioToSpeak = "我想去旅游但是最近工作太忙了。"
@@ -278,7 +278,7 @@ val bab29Stage3Part2Exercises = listOf(
         targetTranslation = "Besok kita pergi naik MRT atau naik taksi?",
         targetHanzi = "明天 我们坐 地铁去 还是 打车 去",
         targetPinyin = "Míngtiān wǒmenzuò dìtiěqù háishi dǎchē qù",
-        wordChips = listOf("明天:Míngtiān", "我们坐:wǒmenzuò", "地铁去:dìtiěqù", "还是:háishi", "打车:dǎchē", "去:qù"),
+        wordChips = listOf("我们坐:wǒmenzuò", "还是:háishi", "打车:dǎchē", "去:qù", "明天:Míngtiān", "地铁去:dìtiěqù"),
         correctAnswer = "明天,我们坐,地铁去,还是,打车,去",
         audioToSpeak = "明天我们坐地铁去还是打车去。"
     )

@@ -117,7 +117,7 @@ val bab19Stage6Part1Exercises = listOf(
         targetPinyin = "Zhè bù diànyǐng méiyìsi",
         targetTranslation = "Film ini membosankan.",
         sentenceWithBlank = "Film ini membosankan. (arti 没意思 = ________)",
-        options = listOf("membosankan", "rumah makan", "memesan (makanan)", "daging"),
+        options = listOf("daging", "membosankan", "rumah makan", "memesan (makanan)"),
         correctAnswer = "membosankan",
         audioToSpeak = "这部电影没意思。"
     ),
@@ -128,7 +128,7 @@ val bab19Stage6Part1Exercises = listOf(
         targetTranslation = "Film ini membosankan.",
         targetHanzi = "这 部 电影 没意思",
         targetPinyin = "Zhè bù diànyǐng méiyìsi",
-        wordChips = listOf("这:Zhè", "部:bù", "电影:diànyǐng", "没意思:méiyìsi"),
+        wordChips = listOf("没意思:méiyìsi", "电影:diànyǐng", "部:bù", "这:Zhè"),
         correctAnswer = "这,部,电影,没意思",
         illustrationRes = 0,
         audioToSpeak = "这部电影没意思。"
@@ -140,7 +140,7 @@ val bab19Stage6Part1Exercises = listOf(
         targetTranslation = "Layar ponsel saya rusak.",
         targetHanzi = "我 手机 屏幕 坏 了",
         targetPinyin = "Wǒ shǒujī píngmù huài le",
-        wordChips = listOf("我:Wǒ", "手机:shǒujī", "屏幕:píngmù", "坏:huài", "了:le"),
+        wordChips = listOf("屏幕:píngmù", "坏:huài", "了:le", "手机:shǒujī", "我:Wǒ"),
         correctAnswer = "我,手机,屏幕,坏,了",
         audioToSpeak = "我手机屏幕坏了。"
     )
@@ -255,7 +255,7 @@ val bab19Stage6Part2Exercises = listOf(
         targetPinyin = "Yígè rénzài jiāshuā shǒujī zhēn méiyìsi",
         targetTranslation = "Sendirian di rumah main ponsel sungguh membosankan.",
         sentenceWithBlank = "Sendirian di rumah main ponsel sungguh membosankan. (arti 没意思 = ________)",
-        options = listOf("membosankan", "rumah makan", "memesan (makanan)", "daging"),
+        options = listOf("daging", "membosankan", "memesan (makanan)", "rumah makan"),
         correctAnswer = "membosankan",
         audioToSpeak = "一个人在家刷手机真没意思。"
     ),
@@ -266,7 +266,7 @@ val bab19Stage6Part2Exercises = listOf(
         targetTranslation = "Sendirian di rumah main ponsel sungguh membosankan.",
         targetHanzi = "一个 人在 家刷 手机 真 没意思",
         targetPinyin = "Yígè rénzài jiāshuā shǒujī zhēn méiyìsi",
-        wordChips = listOf("一个:Yígè", "人在:rénzài", "家刷:jiāshuā", "手机:shǒujī", "真:zhēn", "没意思:méiyìsi"),
+        wordChips = listOf("真:zhēn", "一个:Yígè", "人在:rénzài", "手机:shǒujī", "家刷:jiāshuā", "没意思:méiyìsi"),
         correctAnswer = "一个,人在,家刷,手机,真,没意思",
         illustrationRes = 0,
         audioToSpeak = "一个人在家刷手机真没意思。"
@@ -278,7 +278,7 @@ val bab19Stage6Part2Exercises = listOf(
         targetTranslation = "Musim panas udara panas, susu ditaruh di luar cepat basi.",
         targetHanzi = "夏天 天热 牛奶放 外面 容易 坏",
         targetPinyin = "Xiàtiān tiānrè niúnǎifàng wàimiàn róngyì huài",
-        wordChips = listOf("夏天:Xiàtiān", "天热:tiānrè", "牛奶放:niúnǎifàng", "外面:wàimiàn", "容易:róngyì", "坏:huài"),
+        wordChips = listOf("外面:wàimiàn", "容易:róngyì", "坏:huài", "牛奶放:niúnǎifàng", "夏天:Xiàtiān", "天热:tiānrè"),
         correctAnswer = "夏天,天热,牛奶放,外面,容易,坏",
         audioToSpeak = "夏天天热牛奶放外面容易坏。"
     )

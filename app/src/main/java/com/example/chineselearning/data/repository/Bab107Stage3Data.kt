@@ -121,7 +121,7 @@ val bab107Stage3Part1Exercises = listOf(
         targetTranslation = "Dia sangat optimis.",
         targetHanzi = "她 非常 乐观。",
         targetPinyin = "Tā fēicháng lèguān.",
-        wordChips = listOf("她:Tā", "非常:fēicháng", "乐观。:lèguān."),
+        wordChips = listOf("乐观。:lèguān.", "非常:fēicháng", "她:Tā"),
         correctAnswer = "她,非常,乐观。",
         illustrationRes = 0,
         audioToSpeak = "她非常乐观。"
@@ -134,7 +134,7 @@ val bab107Stage3Part1Exercises = listOf(
         targetTranslation = "Pandangan ini sangat objektif.",
         targetHanzi = "这 看法 很 客观。",
         targetPinyin = "Zhè kànfǎ hěn kèguān.",
-        wordChips = listOf("这:Zhè", "看法:kànfǎ", "很:hěn", "客观。:kèguān."),
+        wordChips = listOf("这:Zhè", "很:hěn", "看法:kànfǎ", "客观。:kèguān."),
         correctAnswer = "这,看法,很,客观。",
         audioToSpeak = "这看法很客观。"
     )
@@ -268,7 +268,7 @@ val bab107Stage3Part2Exercises = listOf(
         targetTranslation = "Kita harus menghadapi hidup dengan optimis.",
         targetHanzi = "我们 要 乐观 地 面对 生活。",
         targetPinyin = "Wǒmen yào lèguān de miànduì shēnghuó.",
-        wordChips = listOf("我们:Wǒmen", "要:yào", "乐观:lèguān", "地:de", "面对:miànduì", "生活。:shēnghuó."),
+        wordChips = listOf("面对:miànduì", "要:yào", "地:de", "生活。:shēnghuó.", "乐观:lèguān", "我们:Wǒmen"),
         correctAnswer = "我们,要,乐观,地,面对,生活。",
         audioToSpeak = "我们要乐观地面对生活。"
     )

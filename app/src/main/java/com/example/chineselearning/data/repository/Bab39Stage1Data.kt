@@ -117,7 +117,7 @@ val bab39Stage1Part1Exercises = listOf(
         targetPinyin = "Wǒmen zhù zài hǎibiān bīnguǎn",
         targetTranslation = "Kami menginap di hotel tepi pantai.",
         sentenceWithBlank = "Kami menginap di hotel tepi pantai. (arti 宾馆 = ________)",
-        options = listOf("hotel", "paspor", "wisatawan", "tamu"),
+        options = listOf("tamu", "hotel", "paspor", "wisatawan"),
         correctAnswer = "hotel",
         audioToSpeak = "我们住在海边宾馆。"
     ),
@@ -128,7 +128,7 @@ val bab39Stage1Part1Exercises = listOf(
         targetTranslation = "Kami menginap di hotel tepi pantai.",
         targetHanzi = "我们 住 在 海边 宾馆",
         targetPinyin = "Wǒmen zhù zài hǎibiān bīnguǎn",
-        wordChips = listOf("我们:Wǒmen", "住:zhù", "在:zài", "海边:hǎibiān", "宾馆:bīnguǎn"),
+        wordChips = listOf("宾馆:bīnguǎn", "我们:Wǒmen", "住:zhù", "海边:hǎibiān", "在:zài"),
         correctAnswer = "我们,住,在,海边,宾馆",
         illustrationRes = 0,
         audioToSpeak = "我们住在海边宾馆。"
@@ -140,7 +140,7 @@ val bab39Stage1Part1Exercises = listOf(
         targetTranslation = "Ke luar negeri jangan lupa bawa paspor.",
         targetHanzi = "出国 别 忘 带 护照",
         targetPinyin = "Chūguó bié wàng dài hùzhào",
-        wordChips = listOf("出国:Chūguó", "别:bié", "忘:wàng", "带:dài", "护照:hùzhào"),
+        wordChips = listOf("出国:Chūguó", "忘:wàng", "带:dài", "护照:hùzhào", "别:bié"),
         correctAnswer = "出国,别,忘,带,护照",
         audioToSpeak = "出国别忘带护照。"
     )
@@ -255,7 +255,7 @@ val bab39Stage1Part2Exercises = listOf(
         targetPinyin = "Huángjīnzhōu qījiānzhègè gǔzhènměitiān jiēdài shàngwànmíng yóukè",
         targetTranslation = "Selama pekan liburan kota tua ini menerima puluhan ribu wisatawan setiap hari.",
         sentenceWithBlank = "Selama pekan liburan kota tua ini menerima puluhan ribu wisatawan setiap hari. (arti 护照 = ________)",
-        options = listOf("paspor", "hotel", "wisatawan", "tamu"),
+        options = listOf("wisatawan", "hotel", "paspor", "tamu"),
         correctAnswer = "paspor",
         audioToSpeak = "黄金周期间这个古镇每天接待上万名游客。"
     ),
@@ -266,7 +266,7 @@ val bab39Stage1Part2Exercises = listOf(
         targetTranslation = "Selama pekan liburan kota tua ini menerima puluhan ribu wisatawan setiap hari.",
         targetHanzi = "黄金周 期间这个 古镇每天 接待 上万名 游客",
         targetPinyin = "Huángjīnzhōu qījiānzhègè gǔzhènměitiān jiēdài shàngwànmíng yóukè",
-        wordChips = listOf("黄金周:Huángjīnzhōu", "期间这个:qījiānzhègè", "古镇每天:gǔzhènměitiān", "接待:jiēdài", "上万名:shàngwànmíng", "游客:yóukè"),
+        wordChips = listOf("游客:yóukè", "古镇每天:gǔzhènměitiān", "黄金周:Huángjīnzhōu", "上万名:shàngwànmíng", "接待:jiēdài", "期间这个:qījiānzhègè"),
         correctAnswer = "黄金周,期间这个,古镇每天,接待,上万名,游客",
         illustrationRes = 0,
         audioToSpeak = "黄金周期间这个古镇每天接待上万名游客。"
@@ -278,7 +278,7 @@ val bab39Stage1Part2Exercises = listOf(
         targetTranslation = "Saat registrasi check-in di resepsionis hotel perlu menunjukkan paspor aktif.",
         targetHanzi = "入住宾馆 前台 登记时 需要出示 有效 护照",
         targetPinyin = "Rùzhùbīnguǎn qiántái dēngjìshí xūyàochūshì yǒuxiào hùzhào",
-        wordChips = listOf("入住宾馆:Rùzhùbīnguǎn", "前台:qiántái", "登记时:dēngjìshí", "需要出示:xūyàochūshì", "有效:yǒuxiào", "护照:hùzhào"),
+        wordChips = listOf("前台:qiántái", "需要出示:xūyàochūshì", "登记时:dēngjìshí", "护照:hùzhào", "入住宾馆:Rùzhùbīnguǎn", "有效:yǒuxiào"),
         correctAnswer = "入住宾馆,前台,登记时,需要出示,有效,护照",
         audioToSpeak = "入住宾馆前台登记时需要出示有效护照。"
     )

@@ -117,7 +117,7 @@ val bab8Stage7Part1Exercises = listOf(
         targetPinyin = "Qǐng piányi yìdiǎnr ba",
         targetTranslation = "Tolong murahkan sedikit ya.",
         sentenceWithBlank = "Tolong murahkan sedikit ya. (arti 一点儿 = ________)",
-        options = listOf("sedikit", "membeli", "menjual", "barang"),
+        options = listOf("menjual", "barang", "sedikit", "membeli"),
         correctAnswer = "sedikit",
         audioToSpeak = "请便宜一点儿吧。"
     ),
@@ -128,7 +128,7 @@ val bab8Stage7Part1Exercises = listOf(
         targetTranslation = "Tolong murahkan sedikit ya.",
         targetHanzi = "请 便宜 一点儿 吧",
         targetPinyin = "Qǐng piányi yìdiǎnr ba",
-        wordChips = listOf("请:Qǐng", "便宜:piányi", "一点儿:yìdiǎnr", "吧:ba"),
+        wordChips = listOf("一点儿:yìdiǎnr", "吧:ba", "请:Qǐng", "便宜:piányi"),
         correctAnswer = "请,便宜,一点儿,吧",
         illustrationRes = 0,
         audioToSpeak = "请便宜一点儿吧。"
@@ -140,7 +140,7 @@ val bab8Stage7Part1Exercises = listOf(
         targetTranslation = "Sepatu ini agak kebesaran.",
         targetHanzi = "这 双 鞋 有点儿 大",
         targetPinyin = "Zhè shuāng xié yǒudiǎnr dà",
-        wordChips = listOf("这:Zhè", "双:shuāng", "鞋:xié", "有点儿:yǒudiǎnr", "大:dà"),
+        wordChips = listOf("双:shuāng", "有点儿:yǒudiǎnr", "大:dà", "这:Zhè", "鞋:xié"),
         correctAnswer = "这,双,鞋,有点儿,大",
         audioToSpeak = "这双鞋有点儿大。"
     )
@@ -255,7 +255,7 @@ val bab8Stage7Part2Exercises = listOf(
         targetPinyin = "Zhèjiànyīfu yǒudiǎnr guìnéng piányi yìdiǎnr ma",
         targetTranslation = "Baju ini agak mahal, bisa kurang sedikit harganya?",
         sentenceWithBlank = "Baju ini agak mahal, bisa kurang sedikit harganya? (arti 一点儿 = ________)",
-        options = listOf("sedikit", "membeli", "menjual", "barang"),
+        options = listOf("barang", "menjual", "membeli", "sedikit"),
         correctAnswer = "sedikit",
         audioToSpeak = "这件衣服有点儿贵能便宜一点儿吗。"
     ),
@@ -266,7 +266,7 @@ val bab8Stage7Part2Exercises = listOf(
         targetTranslation = "Baju ini agak mahal, bisa kurang sedikit harganya?",
         targetHanzi = "这件衣服 有点儿 贵能 便宜 一点儿 吗",
         targetPinyin = "Zhèjiànyīfu yǒudiǎnr guìnéng piányi yìdiǎnr ma",
-        wordChips = listOf("这件衣服:Zhèjiànyīfu", "有点儿:yǒudiǎnr", "贵能:guìnéng", "便宜:piányi", "一点儿:yìdiǎnr", "吗:ma"),
+        wordChips = listOf("便宜:piányi", "吗:ma", "有点儿:yǒudiǎnr", "一点儿:yìdiǎnr", "贵能:guìnéng", "这件衣服:Zhèjiànyīfu"),
         correctAnswer = "这件衣服,有点儿,贵能,便宜,一点儿,吗",
         illustrationRes = 0,
         audioToSpeak = "这件衣服有点儿贵能便宜一点儿吗。"
@@ -278,7 +278,7 @@ val bab8Stage7Part2Exercises = listOf(
         targetTranslation = "Saya haus, ingin minum sedikit air hangat.",
         targetHanzi = "我渴 了 想 喝 一点儿 温水",
         targetPinyin = "Wǒkě le xiǎng hē yìdiǎnr wēnshuǐ",
-        wordChips = listOf("我渴:Wǒkě", "了:le", "想:xiǎng", "喝:hē", "一点儿:yìdiǎnr", "温水:wēnshuǐ"),
+        wordChips = listOf("想:xiǎng", "喝:hē", "一点儿:yìdiǎnr", "温水:wēnshuǐ", "我渴:Wǒkě", "了:le"),
         correctAnswer = "我渴,了,想,喝,一点儿,温水",
         audioToSpeak = "我渴了想喝一点儿温水。"
     )

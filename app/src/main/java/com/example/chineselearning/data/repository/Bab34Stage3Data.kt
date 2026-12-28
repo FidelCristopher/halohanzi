@@ -117,7 +117,7 @@ val bab34Stage3Part1Exercises = listOf(
         targetPinyin = "Qǐngcháng yìkǒu zhè dào cài",
         targetTranslation = "Silakan cicipi sesendok hidangan ini.",
         sentenceWithBlank = "Silakan cicipi sesendok hidangan ini. (arti 尝 = ________)",
-        options = listOf("mencicipi", "kue tart", "kenyang", "haus"),
+        options = listOf("kue tart", "kenyang", "haus", "mencicipi"),
         correctAnswer = "mencicipi",
         audioToSpeak = "请尝一口这道菜。"
     ),
@@ -128,7 +128,7 @@ val bab34Stage3Part1Exercises = listOf(
         targetTranslation = "Silakan cicipi sesendok hidangan ini.",
         targetHanzi = "请尝 一口 这 道 菜",
         targetPinyin = "Qǐngcháng yìkǒu zhè dào cài",
-        wordChips = listOf("请尝:Qǐngcháng", "一口:yìkǒu", "这:zhè", "道:dào", "菜:cài"),
+        wordChips = listOf("菜:cài", "请尝:Qǐngcháng", "这:zhè", "一口:yìkǒu", "道:dào"),
         correctAnswer = "请尝,一口,这,道,菜",
         illustrationRes = 0,
         audioToSpeak = "请尝一口这道菜。"
@@ -140,7 +140,7 @@ val bab34Stage3Part1Exercises = listOf(
         targetTranslation = "Pelayan, tolong berikan saya buku menu.",
         targetHanzi = "服务员 请 给 我 菜单",
         targetPinyin = "Fúwùyuán qǐng gěi wǒ càidān",
-        wordChips = listOf("服务员:Fúwùyuán", "请:qǐng", "给:gěi", "我:wǒ", "菜单:càidān"),
+        wordChips = listOf("服务员:Fúwùyuán", "给:gěi", "我:wǒ", "菜单:càidān", "请:qǐng"),
         correctAnswer = "服务员,请,给,我,菜单",
         audioToSpeak = "服务员请给我菜单。"
     )
@@ -255,7 +255,7 @@ val bab34Stage3Part2Exercises = listOf(
         targetPinyin = "Wǒxiànzài yòngkuàizi jiācài yǐjīng fēicháng shúliànle",
         targetTranslation = "Saya sekarang sudah sangat terampil mengambil lauk memakai sumpit.",
         sentenceWithBlank = "Saya sekarang sudah sangat terampil mengambil lauk memakai sumpit. (arti 菜单 = ________)",
-        options = listOf("buku menu", "kue tart", "kenyang", "haus"),
+        options = listOf("kenyang", "kue tart", "haus", "buku menu"),
         correctAnswer = "buku menu",
         audioToSpeak = "我现在用筷子夹菜已经非常熟练了。"
     ),
@@ -266,7 +266,7 @@ val bab34Stage3Part2Exercises = listOf(
         targetTranslation = "Saya sekarang sudah sangat terampil mengambil lauk memakai sumpit.",
         targetHanzi = "我现在 用筷子 夹菜 已经 非常 熟练了",
         targetPinyin = "Wǒxiànzài yòngkuàizi jiācài yǐjīng fēicháng shúliànle",
-        wordChips = listOf("我现在:Wǒxiànzài", "用筷子:yòngkuàizi", "夹菜:jiācài", "已经:yǐjīng", "非常:fēicháng", "熟练了:shúliànle"),
+        wordChips = listOf("夹菜:jiācài", "我现在:Wǒxiànzài", "熟练了:shúliànle", "用筷子:yòngkuàizi", "已经:yǐjīng", "非常:fēicháng"),
         correctAnswer = "我现在,用筷子,夹菜,已经,非常,熟练了",
         illustrationRes = 0,
         audioToSpeak = "我现在用筷子夹菜已经非常熟练了。"
@@ -278,7 +278,7 @@ val bab34Stage3Part2Exercises = listOf(
         targetTranslation = "Di menu banyak hidangan andalan, yuk kita cicipi bersama.",
         targetHanzi = "菜单上 招牌菜 很多 咱们 一起 尝尝吧",
         targetPinyin = "Càidānshàng zhāopáicài hěnduō zánmen yìqǐ chángchangba",
-        wordChips = listOf("菜单上:Càidānshàng", "招牌菜:zhāopáicài", "很多:hěnduō", "咱们:zánmen", "一起:yìqǐ", "尝尝吧:chángchangba"),
+        wordChips = listOf("咱们:zánmen", "很多:hěnduō", "一起:yìqǐ", "菜单上:Càidānshàng", "招牌菜:zhāopáicài", "尝尝吧:chángchangba"),
         correctAnswer = "菜单上,招牌菜,很多,咱们,一起,尝尝吧",
         audioToSpeak = "菜单上招牌菜很多咱们一起尝尝吧。"
     )

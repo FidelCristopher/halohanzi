@@ -117,7 +117,7 @@ val bab36Stage1Part1Exercises = listOf(
         targetPinyin = "Fùjìn yǒujiā hǎochī de miànguǎn",
         targetTranslation = "Di sekitar sini ada kedai mi yang enak.",
         sentenceWithBlank = "Di sekitar sini ada kedai mi yang enak. (arti 附近 = ________)",
-        options = listOf("di sekitar", "kompleks perumahan", "tangga", "lift"),
+        options = listOf("tangga", "kompleks perumahan", "di sekitar", "lift"),
         correctAnswer = "di sekitar",
         audioToSpeak = "附近有家好吃的面馆。"
     ),
@@ -128,7 +128,7 @@ val bab36Stage1Part1Exercises = listOf(
         targetTranslation = "Di sekitar sini ada kedai mi yang enak.",
         targetHanzi = "附近 有家 好吃 的 面馆",
         targetPinyin = "Fùjìn yǒujiā hǎochī de miànguǎn",
-        wordChips = listOf("附近:Fùjìn", "有家:yǒujiā", "好吃:hǎochī", "的:de", "面馆:miànguǎn"),
+        wordChips = listOf("附近:Fùjìn", "面馆:miànguǎn", "有家:yǒujiā", "的:de", "好吃:hǎochī"),
         correctAnswer = "附近,有家,好吃,的,面馆",
         illustrationRes = 0,
         audioToSpeak = "附近有家好吃的面馆。"
@@ -140,7 +140,7 @@ val bab36Stage1Part1Exercises = listOf(
         targetTranslation = "Kompleks perumahan kami penghijauannya sangat bagus.",
         targetHanzi = "我们 小区 绿化 很 好",
         targetPinyin = "Wǒmen xiǎoqū lǜhuà hěn hǎo",
-        wordChips = listOf("我们:Wǒmen", "小区:xiǎoqū", "绿化:lǜhuà", "很:hěn", "好:hǎo"),
+        wordChips = listOf("很:hěn", "好:hǎo", "小区:xiǎoqū", "绿化:lǜhuà", "我们:Wǒmen"),
         correctAnswer = "我们,小区,绿化,很,好",
         audioToSpeak = "我们小区绿化很好。"
     )
@@ -255,7 +255,7 @@ val bab36Stage1Part2Exercises = listOf(
         targetPinyin = "Zhùzàièrlóu píngshízǒu lóutījì fāngbiànyòu duànliàn shēntǐ",
         targetTranslation = "Tinggal di lantai dua, naik tangga praktis sekaligus olahraga.",
         sentenceWithBlank = "Tinggal di lantai dua, naik tangga praktis sekaligus olahraga. (arti 小区 = ________)",
-        options = listOf("kompleks perumahan", "di sekitar", "tangga", "lift"),
+        options = listOf("lift", "kompleks perumahan", "tangga", "di sekitar"),
         correctAnswer = "kompleks perumahan",
         audioToSpeak = "住在二楼平时走楼梯既方便又锻炼身体。"
     ),
@@ -266,7 +266,7 @@ val bab36Stage1Part2Exercises = listOf(
         targetTranslation = "Tinggal di lantai dua, naik tangga praktis sekaligus olahraga.",
         targetHanzi = "住在二楼 平时走 楼梯既 方便又 锻炼 身体",
         targetPinyin = "Zhùzàièrlóu píngshízǒu lóutījì fāngbiànyòu duànliàn shēntǐ",
-        wordChips = listOf("住在二楼:Zhùzàièrlóu", "平时走:píngshízǒu", "楼梯既:lóutījì", "方便又:fāngbiànyòu", "锻炼:duànliàn", "身体:shēntǐ"),
+        wordChips = listOf("锻炼:duànliàn", "身体:shēntǐ", "楼梯既:lóutījì", "平时走:píngshízǒu", "方便又:fāngbiànyòu", "住在二楼:Zhùzàièrlóu"),
         correctAnswer = "住在二楼,平时走,楼梯既,方便又,锻炼,身体",
         illustrationRes = 0,
         audioToSpeak = "住在二楼平时走楼梯既方便又锻炼身体。"
@@ -278,7 +278,7 @@ val bab36Stage1Part2Exercises = listOf(
         targetTranslation = "Di dekat kompleks ini ada supermarket, taman, dan stasiun MRT.",
         targetHanzi = "这个 小区 附近有 超市 公园和 地铁站",
         targetPinyin = "Zhège xiǎoqū fùjìnyǒu chāoshì gōngyuánhé dìtiězhàn",
-        wordChips = listOf("这个:Zhège", "小区:xiǎoqū", "附近有:fùjìnyǒu", "超市:chāoshì", "公园和:gōngyuánhé", "地铁站:dìtiězhàn"),
+        wordChips = listOf("地铁站:dìtiězhàn", "附近有:fùjìnyǒu", "超市:chāoshì", "公园和:gōngyuánhé", "这个:Zhège", "小区:xiǎoqū"),
         correctAnswer = "这个,小区,附近有,超市,公园和,地铁站",
         audioToSpeak = "这个小区附近有超市公园和地铁站。"
     )

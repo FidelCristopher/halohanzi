@@ -117,7 +117,7 @@ val bab29Stage7Part1Exercises = listOf(
         targetPinyin = "Bié kèqi xiàng zài zìjǐjiā",
         targetTranslation = "Jangan sungkan, anggap seperti rumah sendiri.",
         sentenceWithBlank = "Jangan sungkan, anggap seperti rumah sendiri. (arti 别 = ________)",
-        options = listOf("jangan", "karena", "maka", "mengapa"),
+        options = listOf("mengapa", "maka", "karena", "jangan"),
         correctAnswer = "jangan",
         audioToSpeak = "别客气像在自己家。"
     ),
@@ -128,7 +128,7 @@ val bab29Stage7Part1Exercises = listOf(
         targetTranslation = "Jangan sungkan, anggap seperti rumah sendiri.",
         targetHanzi = "别 客气 像 在 自己家",
         targetPinyin = "Bié kèqi xiàng zài zìjǐjiā",
-        wordChips = listOf("别:Bié", "客气:kèqi", "像:xiàng", "在:zài", "自己家:zìjǐjiā"),
+        wordChips = listOf("在:zài", "自己家:zìjǐjiā", "客气:kèqi", "像:xiàng", "别:Bié"),
         correctAnswer = "别,客气,像,在,自己家",
         illustrationRes = 0,
         audioToSpeak = "别客气像在自己家。"
@@ -140,7 +140,7 @@ val bab29Stage7Part1Exercises = listOf(
         targetTranslation = "Cuaca hari ini benar-benar cerah ya!",
         targetHanzi = "今天 天气 真 好 啊",
         targetPinyin = "Jīntiān tiānqì zhēn hǎo a",
-        wordChips = listOf("今天:Jīntiān", "天气:tiānqì", "真:zhēn", "好:hǎo", "啊:a"),
+        wordChips = listOf("天气:tiānqì", "啊:a", "真:zhēn", "今天:Jīntiān", "好:hǎo"),
         correctAnswer = "今天,天气,真,好,啊",
         audioToSpeak = "今天天气真好啊。"
     )
@@ -255,7 +255,7 @@ val bab29Stage7Part2Exercises = listOf(
         targetPinyin = "Zhōumò wǒgēn péngyou yìqǐ qùguàng shūdiànle",
         targetTranslation = "Akhir pekan saya pergi jalan-jalan ke toko buku bersama teman.",
         sentenceWithBlank = "Akhir pekan saya pergi jalan-jalan ke toko buku bersama teman. (arti 啊 = ________)",
-        options = listOf("partikel seruan", "karena", "maka", "mengapa"),
+        options = listOf("partikel seruan", "karena", "mengapa", "maka"),
         correctAnswer = "partikel seruan",
         audioToSpeak = "周末我跟朋友一起去逛书店了。"
     ),
@@ -266,7 +266,7 @@ val bab29Stage7Part2Exercises = listOf(
         targetTranslation = "Akhir pekan saya pergi jalan-jalan ke toko buku bersama teman.",
         targetHanzi = "周末 我跟 朋友 一起 去逛 书店了",
         targetPinyin = "Zhōumò wǒgēn péngyou yìqǐ qùguàng shūdiànle",
-        wordChips = listOf("周末:Zhōumò", "我跟:wǒgēn", "朋友:péngyou", "一起:yìqǐ", "去逛:qùguàng", "书店了:shūdiànle"),
+        wordChips = listOf("周末:Zhōumò", "一起:yìqǐ", "去逛:qùguàng", "我跟:wǒgēn", "书店了:shūdiànle", "朋友:péngyou"),
         correctAnswer = "周末,我跟,朋友,一起,去逛,书店了",
         illustrationRes = 0,
         audioToSpeak = "周末我跟朋友一起去逛书店了。"
@@ -278,7 +278,7 @@ val bab29Stage7Part2Exercises = listOf(
         targetTranslation = "Cuaca dingin, jangan lupa pakai baju hangat ya!",
         targetHanzi = "天冷 了别 忘了 多穿点 衣服 啊",
         targetPinyin = "Tiānlěng lebié wàngle duōchuāndiǎn yīfu a",
-        wordChips = listOf("天冷:Tiānlěng", "了别:lebié", "忘了:wàngle", "多穿点:duōchuāndiǎn", "衣服:yīfu", "啊:a"),
+        wordChips = listOf("衣服:yīfu", "忘了:wàngle", "天冷:Tiānlěng", "啊:a", "多穿点:duōchuāndiǎn", "了别:lebié"),
         correctAnswer = "天冷,了别,忘了,多穿点,衣服,啊",
         audioToSpeak = "天冷了别忘了多穿点衣服啊。"
     )

@@ -117,7 +117,7 @@ val bab30Stage6Part1Exercises = listOf(
         targetPinyin = "Zuòyè yǐjīng xiě wán le",
         targetTranslation = "PR-nya sudah selesai ditulis.",
         sentenceWithBlank = "PR-nya sudah selesai ditulis. (arti 完 = ________)",
-        options = listOf("selesai", "sepuluh ribu", "mal", "pekan"),
+        options = listOf("sepuluh ribu", "pekan", "selesai", "mal"),
         correctAnswer = "selesai",
         audioToSpeak = "作业已经写完了。"
     ),
@@ -128,7 +128,7 @@ val bab30Stage6Part1Exercises = listOf(
         targetTranslation = "PR-nya sudah selesai ditulis.",
         targetHanzi = "作业 已经 写 完 了",
         targetPinyin = "Zuòyè yǐjīng xiě wán le",
-        wordChips = listOf("作业:Zuòyè", "已经:yǐjīng", "写:xiě", "完:wán", "了:le"),
+        wordChips = listOf("作业:Zuòyè", "完:wán", "了:le", "已经:yǐjīng", "写:xiě"),
         correctAnswer = "作业,已经,写,完,了",
         illustrationRes = 0,
         audioToSpeak = "作业已经写完了。"
@@ -140,7 +140,7 @@ val bab30Stage6Part1Exercises = listOf(
         targetTranslation = "Yuk kita belajar Mandarin bersama.",
         targetHanzi = "我们 一起 学 中文 吧",
         targetPinyin = "Wǒmen yìqǐ xué Zhōngwén ba",
-        wordChips = listOf("我们:Wǒmen", "一起:yìqǐ", "学:xué", "中文:Zhōngwén", "吧:ba"),
+        wordChips = listOf("我们:Wǒmen", "学:xué", "中文:Zhōngwén", "一起:yìqǐ", "吧:ba"),
         correctAnswer = "我们,一起,学,中文,吧",
         audioToSpeak = "我们一起学中文吧。"
     )
@@ -255,7 +255,7 @@ val bab30Stage6Part2Exercises = listOf(
         targetPinyin = "Zuòwán zuòyè jìde zhěnglǐhǎo zìjǐde shūzhuō",
         targetTranslation = "Selesai mengerjakan PR ingat rapikan meja belajar sendiri.",
         sentenceWithBlank = "Selesai mengerjakan PR ingat rapikan meja belajar sendiri. (arti 完 = ________)",
-        options = listOf("selesai", "sepuluh ribu", "mal", "pekan"),
+        options = listOf("pekan", "mal", "sepuluh ribu", "selesai"),
         correctAnswer = "selesai",
         audioToSpeak = "做完作业记得整理好自己的书桌。"
     ),
@@ -266,7 +266,7 @@ val bab30Stage6Part2Exercises = listOf(
         targetTranslation = "Selesai mengerjakan PR ingat rapikan meja belajar sendiri.",
         targetHanzi = "做完 作业 记得 整理好 自己的 书桌",
         targetPinyin = "Zuòwán zuòyè jìde zhěnglǐhǎo zìjǐde shūzhuō",
-        wordChips = listOf("做完:Zuòwán", "作业:zuòyè", "记得:jìde", "整理好:zhěnglǐhǎo", "自己的:zìjǐde", "书桌:shūzhuō"),
+        wordChips = listOf("作业:zuòyè", "做完:Zuòwán", "整理好:zhěnglǐhǎo", "书桌:shūzhuō", "自己的:zìjǐde", "记得:jìde"),
         correctAnswer = "做完,作业,记得,整理好,自己的,书桌",
         illustrationRes = 0,
         audioToSpeak = "做完作业记得整理好自己的书桌。"
@@ -278,7 +278,7 @@ val bab30Stage6Part2Exercises = listOf(
         targetTranslation = "Berjuang bersama, selamat menuntaskan HSK 2 dengan lancar!",
         targetHanzi = "大家一起 努力恭喜 顺利 完成 HSK 二级",
         targetPinyin = "Dàjiāyìqǐ nǔlìgōngxǐ shùnlì wánchéng HSK èrjí",
-        wordChips = listOf("大家一起:Dàjiāyìqǐ", "努力恭喜:nǔlìgōngxǐ", "顺利:shùnlì", "完成:wánchéng", "HSK:HSK", "二级:èrjí"),
+        wordChips = listOf("顺利:shùnlì", "完成:wánchéng", "HSK:HSK", "努力恭喜:nǔlìgōngxǐ", "大家一起:Dàjiāyìqǐ", "二级:èrjí"),
         correctAnswer = "大家一起,努力恭喜,顺利,完成,HSK,二级",
         audioToSpeak = "大家一起努力恭喜顺利完成HSK二级。"
     )

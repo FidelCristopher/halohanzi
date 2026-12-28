@@ -117,7 +117,7 @@ val bab11Stage5Part1Exercises = listOf(
         targetPinyin = "Zhè běn shū hěn hǎokàn",
         targetTranslation = "Buku ini sangat menarik.",
         sentenceWithBlank = "Buku ini sangat menarik. (arti 书 = ________)",
-        options = listOf("buku", "sekolah", "sekolah dasar (SD)", "sekolah menengah"),
+        options = listOf("sekolah", "sekolah menengah", "sekolah dasar (SD)", "buku"),
         correctAnswer = "buku",
         audioToSpeak = "这本书很好看。"
     ),
@@ -128,7 +128,7 @@ val bab11Stage5Part1Exercises = listOf(
         targetTranslation = "Buku ini sangat menarik.",
         targetHanzi = "这 本 书 很 好看",
         targetPinyin = "Zhè běn shū hěn hǎokàn",
-        wordChips = listOf("这:Zhè", "本:běn", "书:shū", "很:hěn", "好看:hǎokàn"),
+        wordChips = listOf("书:shū", "这:Zhè", "很:hěn", "本:běn", "好看:hǎokàn"),
         correctAnswer = "这,本,书,很,好看",
         illustrationRes = 0,
         audioToSpeak = "这本书很好看。"
@@ -140,7 +140,7 @@ val bab11Stage5Part1Exercises = listOf(
         targetTranslation = "Akhir pekan saya pergi ke toko buku.",
         targetHanzi = "周末 我 去 书店",
         targetPinyin = "Zhōumò wǒ qù shūdiàn",
-        wordChips = listOf("周末:Zhōumò", "我:wǒ", "去:qù", "书店:shūdiàn"),
+        wordChips = listOf("书店:shūdiàn", "我:wǒ", "去:qù", "周末:Zhōumò"),
         correctAnswer = "周末,我,去,书店",
         audioToSpeak = "周末我去书店。"
     )
@@ -255,7 +255,7 @@ val bab11Stage5Part2Exercises = listOf(
         targetPinyin = "Wǒzài shūdiàn mǎile liǎngběn Zhōngwén shū",
         targetTranslation = "Saya membeli dua buku Mandarin di toko buku.",
         sentenceWithBlank = "Saya membeli dua buku Mandarin di toko buku. (arti 本 = ________)",
-        options = listOf("jilid", "sekolah", "sekolah dasar (SD)", "sekolah menengah"),
+        options = listOf("sekolah dasar (SD)", "sekolah", "jilid", "sekolah menengah"),
         correctAnswer = "jilid",
         audioToSpeak = "我在书店买了两本中文书。"
     ),
@@ -266,7 +266,7 @@ val bab11Stage5Part2Exercises = listOf(
         targetTranslation = "Saya membeli dua buku Mandarin di toko buku.",
         targetHanzi = "我在 书店 买了 两本 中文 书",
         targetPinyin = "Wǒzài shūdiàn mǎile liǎngběn Zhōngwén shū",
-        wordChips = listOf("我在:Wǒzài", "书店:shūdiàn", "买了:mǎile", "两本:liǎngběn", "中文:Zhōngwén", "书:shū"),
+        wordChips = listOf("两本:liǎngběn", "我在:Wǒzài", "中文:Zhōngwén", "书:shū", "买了:mǎile", "书店:shūdiàn"),
         correctAnswer = "我在,书店,买了,两本,中文,书",
         illustrationRes = 0,
         audioToSpeak = "我在书店买了两本中文书。"
@@ -278,7 +278,7 @@ val bab11Stage5Part2Exercises = listOf(
         targetTranslation = "Membaca buku sebentar sebelum tidur sangat menenangkan.",
         targetHanzi = "睡前 看 一会儿 书 很 放松",
         targetPinyin = "Shuìqián kàn yíhuìr shū hěn fàngsōng",
-        wordChips = listOf("睡前:Shuìqián", "看:kàn", "一会儿:yíhuìr", "书:shū", "很:hěn", "放松:fàngsōng"),
+        wordChips = listOf("看:kàn", "放松:fàngsōng", "书:shū", "一会儿:yíhuìr", "很:hěn", "睡前:Shuìqián"),
         correctAnswer = "睡前,看,一会儿,书,很,放松",
         audioToSpeak = "睡前看一会儿书很放松。"
     )

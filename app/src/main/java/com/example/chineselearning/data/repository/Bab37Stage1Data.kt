@@ -117,7 +117,7 @@ val bab37Stage1Part1Exercises = listOf(
         targetPinyin = "Tàiyáng cóng dōng biān shēngqǐ",
         targetTranslation = "Matahari terbit dari arah timur.",
         sentenceWithBlank = "Matahari terbit dari arah timur. (arti 东 = ________)",
-        options = listOf("timur", "arah timur", "barat", "arah barat"),
+        options = listOf("arah timur", "barat", "arah barat", "timur"),
         correctAnswer = "timur",
         audioToSpeak = "太阳从东边升起。"
     ),
@@ -128,7 +128,7 @@ val bab37Stage1Part1Exercises = listOf(
         targetTranslation = "Matahari terbit dari arah timur.",
         targetHanzi = "太阳 从 东 边 升起",
         targetPinyin = "Tàiyáng cóng dōng biān shēngqǐ",
-        wordChips = listOf("太阳:Tàiyáng", "从:cóng", "东:dōng", "边:biān", "升起:shēngqǐ"),
+        wordChips = listOf("边:biān", "从:cóng", "升起:shēngqǐ", "东:dōng", "太阳:Tàiyáng"),
         correctAnswer = "太阳,从,东,边,升起",
         illustrationRes = 0,
         audioToSpeak = "太阳从东边升起。"
@@ -140,7 +140,7 @@ val bab37Stage1Part1Exercises = listOf(
         targetTranslation = "Supermarket ada di sebelah barat sekolah.",
         targetHanzi = "超市 在 学校 西 边",
         targetPinyin = "Chāoshì zài xuéxiào xī biān",
-        wordChips = listOf("超市:Chāoshì", "在:zài", "学校:xuéxiào", "西:xī", "边:biān"),
+        wordChips = listOf("学校:xuéxiào", "超市:Chāoshì", "西:xī", "边:biān", "在:zài"),
         correctAnswer = "超市,在,学校,西,边",
         audioToSpeak = "超市在学校西边。"
     )
@@ -255,7 +255,7 @@ val bab37Stage1Part2Exercises = listOf(
         targetPinyin = "Qīngchéndōngfāng tiānkōng mànmàn chūxiànle měilìde zhāoxiá",
         targetTranslation = "Pagi hari langit arah timur perlahan memunculkan cahaya fajar yang indah.",
         sentenceWithBlank = "Pagi hari langit arah timur perlahan memunculkan cahaya fajar yang indah. (arti 东方 = ________)",
-        options = listOf("arah timur", "timur", "barat", "arah barat"),
+        options = listOf("barat", "timur", "arah timur", "arah barat"),
         correctAnswer = "arah timur",
         audioToSpeak = "清晨东方天空慢慢出现了美丽的朝霞。"
     ),
@@ -266,7 +266,7 @@ val bab37Stage1Part2Exercises = listOf(
         targetTranslation = "Pagi hari langit arah timur perlahan memunculkan cahaya fajar yang indah.",
         targetHanzi = "清晨东方 天空 慢慢 出现了 美丽的 朝霞",
         targetPinyin = "Qīngchéndōngfāng tiānkōng mànmàn chūxiànle měilìde zhāoxiá",
-        wordChips = listOf("清晨东方:Qīngchéndōngfāng", "天空:tiānkōng", "慢慢:mànmàn", "出现了:chūxiànle", "美丽的:měilìde", "朝霞:zhāoxiá"),
+        wordChips = listOf("清晨东方:Qīngchéndōngfāng", "美丽的:měilìde", "出现了:chūxiànle", "朝霞:zhāoxiá", "慢慢:mànmàn", "天空:tiānkōng"),
         correctAnswer = "清晨东方,天空,慢慢,出现了,美丽的,朝霞",
         illustrationRes = 0,
         audioToSpeak = "清晨东方天空慢慢出现了美丽的朝霞。"
@@ -278,7 +278,7 @@ val bab37Stage1Part2Exercises = listOf(
         targetTranslation = "Jalan ke barat menyusuri jalan ini lima menit langsung sampai stasiun MRT.",
         targetHanzi = "沿这条路 往西 走五 分钟 就到 地铁站",
         targetPinyin = "Yánzhètiáolù wǎngxī zǒuwǔ fēnzhōng jiùdào dìtiězhàn",
-        wordChips = listOf("沿这条路:Yánzhètiáolù", "往西:wǎngxī", "走五:zǒuwǔ", "分钟:fēnzhōng", "就到:jiùdào", "地铁站:dìtiězhàn"),
+        wordChips = listOf("往西:wǎngxī", "分钟:fēnzhōng", "地铁站:dìtiězhàn", "沿这条路:Yánzhètiáolù", "就到:jiùdào", "走五:zǒuwǔ"),
         correctAnswer = "沿这条路,往西,走五,分钟,就到,地铁站",
         audioToSpeak = "沿这条路往西走五分钟就到地铁站。"
     )

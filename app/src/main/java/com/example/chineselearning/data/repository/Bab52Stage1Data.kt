@@ -117,7 +117,7 @@ val bab52Stage1Part1Exercises = listOf(
         targetPinyin = "Qǐng bǎ zhuōzi shōushi gānjìng",
         targetTranslation = "Tolong bereskan meja hingga bersih.",
         sentenceWithBlank = "Tolong bereskan meja hingga bersih. (arti 把 = ________)",
-        options = listOf("partikel disposisi bǎ", "oleh (penanda pasif)", "berubah menjadi", "memisahkan"),
+        options = listOf("oleh (penanda pasif)", "berubah menjadi", "memisahkan", "partikel disposisi bǎ"),
         correctAnswer = "partikel disposisi bǎ",
         audioToSpeak = "请把桌子收拾干净。"
     ),
@@ -128,7 +128,7 @@ val bab52Stage1Part1Exercises = listOf(
         targetTranslation = "Tolong bereskan meja hingga bersih.",
         targetHanzi = "请 把 桌子 收拾 干净",
         targetPinyin = "Qǐng bǎ zhuōzi shōushi gānjìng",
-        wordChips = listOf("请:Qǐng", "把:bǎ", "桌子:zhuōzi", "收拾:shōushi", "干净:gānjìng"),
+        wordChips = listOf("干净:gānjìng", "桌子:zhuōzi", "请:Qǐng", "把:bǎ", "收拾:shōushi"),
         correctAnswer = "请,把,桌子,收拾,干净",
         illustrationRes = 0,
         audioToSpeak = "请把桌子收拾干净。"
@@ -140,7 +140,7 @@ val bab52Stage1Part1Exercises = listOf(
         targetTranslation = "Kue sudah dimakan habis oleh adik.",
         targetHanzi = "蛋糕 被 弟弟 吃光 了",
         targetPinyin = "Dàngāo bèi dìdi chīguāng le",
-        wordChips = listOf("蛋糕:Dàngāo", "被:bèi", "弟弟:dìdi", "吃光:chīguāng", "了:le"),
+        wordChips = listOf("蛋糕:Dàngāo", "吃光:chīguāng", "被:bèi", "弟弟:dìdi", "了:le"),
         correctAnswer = "蛋糕,被,弟弟,吃光,了",
         audioToSpeak = "蛋糕被弟弟吃光了。"
     )
@@ -255,7 +255,7 @@ val bab52Stage1Part2Exercises = listOf(
         targetPinyin = "Jīngguòjǐnián gǎizàozhèpiàn kòngdì biànchéngle piàoliangde shèqūgōngyuán",
         targetTranslation = "Setelah beberapa tahun penataan, lahan kosong ini berubah menjadi taman warga yang indah.",
         sentenceWithBlank = "Setelah beberapa tahun penataan, lahan kosong ini berubah menjadi taman warga yang indah. (arti 被 = ________)",
-        options = listOf("oleh (penanda pasif)", "partikel disposisi bǎ", "berubah menjadi", "memisahkan"),
+        options = listOf("partikel disposisi bǎ", "berubah menjadi", "memisahkan", "oleh (penanda pasif)"),
         correctAnswer = "oleh (penanda pasif)",
         audioToSpeak = "经过几年改造这片空地变成了漂亮的社区公园。"
     ),
@@ -266,7 +266,7 @@ val bab52Stage1Part2Exercises = listOf(
         targetTranslation = "Setelah beberapa tahun penataan, lahan kosong ini berubah menjadi taman warga yang indah.",
         targetHanzi = "经过几年 改造这片 空地 变成了 漂亮的 社区公园",
         targetPinyin = "Jīngguòjǐnián gǎizàozhèpiàn kòngdì biànchéngle piàoliangde shèqūgōngyuán",
-        wordChips = listOf("经过几年:Jīngguòjǐnián", "改造这片:gǎizàozhèpiàn", "空地:kòngdì", "变成了:biànchéngle", "漂亮的:piàoliangde", "社区公园:shèqūgōngyuán"),
+        wordChips = listOf("漂亮的:piàoliangde", "经过几年:Jīngguòjǐnián", "变成了:biànchéngle", "空地:kòngdì", "改造这片:gǎizàozhèpiàn", "社区公园:shèqūgōngyuán"),
         correctAnswer = "经过几年,改造这片,空地,变成了,漂亮的,社区公园",
         illustrationRes = 0,
         audioToSpeak = "经过几年改造这片空地变成了漂亮的社区公园。"
@@ -278,7 +278,7 @@ val bab52Stage1Part2Exercises = listOf(
         targetTranslation = "Harap cadangkan dokumen penting ke cloud agar tidak hilang jika komputer rusak.",
         targetHanzi = "请把重要 文件备份到 云盘免得 电脑 故障时 丢失",
         targetPinyin = "Qǐngbǎzhòngyào wénjiànbèifèndào yúnpánmiǎnde diànnǎo gùzhàngshí diūshī",
-        wordChips = listOf("请把重要:Qǐngbǎzhòngyào", "文件备份到:wénjiànbèifèndào", "云盘免得:yúnpánmiǎnde", "电脑:diànnǎo", "故障时:gùzhàngshí", "丢失:diūshī"),
+        wordChips = listOf("云盘免得:yúnpánmiǎnde", "故障时:gùzhàngshí", "文件备份到:wénjiànbèifèndào", "请把重要:Qǐngbǎzhòngyào", "电脑:diànnǎo", "丢失:diūshī"),
         correctAnswer = "请把重要,文件备份到,云盘免得,电脑,故障时,丢失",
         audioToSpeak = "请把重要文件备份到云盘免得电脑故障时丢失。"
     )

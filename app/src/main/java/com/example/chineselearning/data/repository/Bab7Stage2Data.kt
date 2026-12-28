@@ -117,7 +117,7 @@ val bab7Stage2Part1Exercises = listOf(
         targetPinyin = "Qǐng hē yì bēi chá",
         targetTranslation = "Silakan minum secangkir teh.",
         sentenceWithBlank = "Silakan minum secangkir teh. (arti 茶 = ________)",
-        options = listOf("teh", "makan", "minum", "air"),
+        options = listOf("minum", "air", "teh", "makan"),
         correctAnswer = "teh",
         audioToSpeak = "请喝一杯茶。"
     ),
@@ -128,7 +128,7 @@ val bab7Stage2Part1Exercises = listOf(
         targetTranslation = "Silakan minum secangkir teh.",
         targetHanzi = "请 喝 一 杯 茶",
         targetPinyin = "Qǐng hē yì bēi chá",
-        wordChips = listOf("请:Qǐng", "喝:hē", "一:yì", "杯:bēi", "茶:chá"),
+        wordChips = listOf("一:yì", "请:Qǐng", "茶:chá", "喝:hē", "杯:bēi"),
         correctAnswer = "请,喝,一,杯,茶",
         illustrationRes = 0,
         audioToSpeak = "请喝一杯茶。"
@@ -140,7 +140,7 @@ val bab7Stage2Part1Exercises = listOf(
         targetTranslation = "Gelas ini sangat cantik.",
         targetHanzi = "这 个 杯子 很 漂亮",
         targetPinyin = "Zhè gè bēizi hěn piàoliang",
-        wordChips = listOf("这:Zhè", "个:gè", "杯子:bēizi", "很:hěn", "漂亮:piàoliang"),
+        wordChips = listOf("杯子:bēizi", "这:Zhè", "很:hěn", "漂亮:piàoliang", "个:gè"),
         correctAnswer = "这,个,杯子,很,漂亮",
         audioToSpeak = "这个杯子很漂亮。"
     )
@@ -255,7 +255,7 @@ val bab7Stage2Part2Exercises = listOf(
         targetPinyin = "Wǒměitiān zǎoshang dōuhē yìbēi rè niúnǎi",
         targetTranslation = "Saya setiap pagi selalu minum segelas susu hangat.",
         sentenceWithBlank = "Saya setiap pagi selalu minum segelas susu hangat. (arti 牛奶 = ________)",
-        options = listOf("susu", "makan", "minum", "air"),
+        options = listOf("air", "makan", "susu", "minum"),
         correctAnswer = "susu",
         audioToSpeak = "我每天早上都喝一杯热牛奶。"
     ),
@@ -266,7 +266,7 @@ val bab7Stage2Part2Exercises = listOf(
         targetTranslation = "Saya setiap pagi selalu minum segelas susu hangat.",
         targetHanzi = "我每天 早上 都喝 一杯 热 牛奶",
         targetPinyin = "Wǒměitiān zǎoshang dōuhē yìbēi rè niúnǎi",
-        wordChips = listOf("我每天:Wǒměitiān", "早上:zǎoshang", "都喝:dōuhē", "一杯:yìbēi", "热:rè", "牛奶:niúnǎi"),
+        wordChips = listOf("我每天:Wǒměitiān", "牛奶:niúnǎi", "都喝:dōuhē", "热:rè", "一杯:yìbēi", "早上:zǎoshang"),
         correctAnswer = "我每天,早上,都喝,一杯,热,牛奶",
         illustrationRes = 0,
         audioToSpeak = "我每天早上都喝一杯热牛奶。"
@@ -278,7 +278,7 @@ val bab7Stage2Part2Exercises = listOf(
         targetTranslation = "Cangkir putih di atas meja itu milik saya.",
         targetHanzi = "桌子上 那个 白色 杯子 是我 的",
         targetPinyin = "Zhuōzishàng nàge báisè bēizi shìwǒ de",
-        wordChips = listOf("桌子上:Zhuōzishàng", "那个:nàge", "白色:báisè", "杯子:bēizi", "是我:shìwǒ", "的:de"),
+        wordChips = listOf("那个:nàge", "的:de", "是我:shìwǒ", "杯子:bēizi", "桌子上:Zhuōzishàng", "白色:báisè"),
         correctAnswer = "桌子上,那个,白色,杯子,是我,的",
         audioToSpeak = "桌子上那个白色杯子是我的。"
     )

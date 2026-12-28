@@ -117,7 +117,7 @@ val bab28Stage7Part1Exercises = listOf(
         targetPinyin = "Chūntiān kuàiyào dào lái le",
         targetTranslation = "Musim semi sebentar lagi tiba.",
         sentenceWithBlank = "Musim semi sebentar lagi tiba. (arti 快要 = ________)",
-        options = listOf("sebentar lagi", "dibandingkan dengan", "paling", "partikel derajat"),
+        options = listOf("partikel derajat", "paling", "sebentar lagi", "dibandingkan dengan"),
         correctAnswer = "sebentar lagi",
         audioToSpeak = "春天快要到来了。"
     ),
@@ -128,7 +128,7 @@ val bab28Stage7Part1Exercises = listOf(
         targetTranslation = "Musim semi sebentar lagi tiba.",
         targetHanzi = "春天 快要 到 来 了",
         targetPinyin = "Chūntiān kuàiyào dào lái le",
-        wordChips = listOf("春天:Chūntiān", "快要:kuàiyào", "到:dào", "来:lái", "了:le"),
+        wordChips = listOf("快要:kuàiyào", "了:le", "春天:Chūntiān", "到:dào", "来:lái"),
         correctAnswer = "春天,快要,到,来,了",
         illustrationRes = 0,
         audioToSpeak = "春天快要到来了。"
@@ -140,7 +140,7 @@ val bab28Stage7Part1Exercises = listOf(
         targetTranslation = "Dia sedang membaca koran.",
         targetHanzi = "他 正 看 报纸 呢",
         targetPinyin = "Tā zhèng kàn bàozhǐ ne",
-        wordChips = listOf("他:Tā", "正:zhèng", "看:kàn", "报纸:bàozhǐ", "呢:ne"),
+        wordChips = listOf("正:zhèng", "呢:ne", "看:kàn", "他:Tā", "报纸:bàozhǐ"),
         correctAnswer = "他,正,看,报纸,呢",
         audioToSpeak = "他正看报纸呢。"
     )
@@ -255,7 +255,7 @@ val bab28Stage7Part2Exercises = listOf(
         targetPinyin = "Huǒchēkuàiyào jìnzhàn leqǐng dàjiā zhǔnbèi xiàchē",
         targetTranslation = "Kereta hampir masuk stasiun, harap bersiap turun.",
         sentenceWithBlank = "Kereta hampir masuk stasiun, harap bersiap turun. (arti 快要 = ________)",
-        options = listOf("sebentar lagi", "dibandingkan dengan", "paling", "partikel derajat"),
+        options = listOf("sebentar lagi", "paling", "dibandingkan dengan", "partikel derajat"),
         correctAnswer = "sebentar lagi",
         audioToSpeak = "火车快要进站了请大家准备下车。"
     ),
@@ -266,7 +266,7 @@ val bab28Stage7Part2Exercises = listOf(
         targetTranslation = "Kereta hampir masuk stasiun, harap bersiap turun.",
         targetHanzi = "火车快要 进站 了请 大家 准备 下车",
         targetPinyin = "Huǒchēkuàiyào jìnzhàn leqǐng dàjiā zhǔnbèi xiàchē",
-        wordChips = listOf("火车快要:Huǒchēkuàiyào", "进站:jìnzhàn", "了请:leqǐng", "大家:dàjiā", "准备:zhǔnbèi", "下车:xiàchē"),
+        wordChips = listOf("大家:dàjiā", "火车快要:Huǒchēkuàiyào", "下车:xiàchē", "进站:jìnzhàn", "了请:leqǐng", "准备:zhǔnbèi"),
         correctAnswer = "火车快要,进站,了请,大家,准备,下车",
         illustrationRes = 0,
         audioToSpeak = "火车快要进站了请大家准备下车。"
@@ -278,7 +278,7 @@ val bab28Stage7Part2Exercises = listOf(
         targetTranslation = "Saya baru mau meneleponmu, eh kamu langsung kirim pesan.",
         targetHanzi = "我正 想给你 打电话 你就发 消息 了",
         targetPinyin = "Wǒzhèng xiǎnggěinǐ dǎdiànhuà nǐjiùfā xiāoxi le",
-        wordChips = listOf("我正:Wǒzhèng", "想给你:xiǎnggěinǐ", "打电话:dǎdiànhuà", "你就发:nǐjiùfā", "消息:xiāoxi", "了:le"),
+        wordChips = listOf("消息:xiāoxi", "我正:Wǒzhèng", "了:le", "打电话:dǎdiànhuà", "你就发:nǐjiùfā", "想给你:xiǎnggěinǐ"),
         correctAnswer = "我正,想给你,打电话,你就发,消息,了",
         audioToSpeak = "我正想给你打电话你就发消息了。"
     )

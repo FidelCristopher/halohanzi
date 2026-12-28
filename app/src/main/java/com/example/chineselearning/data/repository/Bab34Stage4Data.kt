@@ -117,7 +117,7 @@ val bab34Stage4Part1Exercises = listOf(
         targetPinyin = "Qǐngzài lái yì wǎn tāng",
         targetTranslation = "Tolong tambah semangkuk sup lagi.",
         sentenceWithBlank = "Tolong tambah semangkuk sup lagi. (arti 碗 = ________)",
-        options = listOf("mangkuk", "kue tart", "kenyang", "haus"),
+        options = listOf("kenyang", "haus", "kue tart", "mangkuk"),
         correctAnswer = "mangkuk",
         audioToSpeak = "请再来一碗汤。"
     ),
@@ -128,7 +128,7 @@ val bab34Stage4Part1Exercises = listOf(
         targetTranslation = "Tolong tambah semangkuk sup lagi.",
         targetHanzi = "请再 来 一 碗 汤",
         targetPinyin = "Qǐngzài lái yì wǎn tāng",
-        wordChips = listOf("请再:Qǐngzài", "来:lái", "一:yì", "碗:wǎn", "汤:tāng"),
+        wordChips = listOf("汤:tāng", "来:lái", "请再:Qǐngzài", "一:yì", "碗:wǎn"),
         correctAnswer = "请再,来,一,碗,汤",
         illustrationRes = 0,
         audioToSpeak = "请再来一碗汤。"
@@ -140,7 +140,7 @@ val bab34Stage4Part1Exercises = listOf(
         targetTranslation = "Minum sup memakai sendok lebih praktis.",
         targetHanzi = "喝汤 用 勺子 更 方便",
         targetPinyin = "Hētāng yòng sháozi gèng fāngbiàn",
-        wordChips = listOf("喝汤:Hētāng", "用:yòng", "勺子:sháozi", "更:gèng", "方便:fāngbiàn"),
+        wordChips = listOf("喝汤:Hētāng", "勺子:sháozi", "方便:fāngbiàn", "更:gèng", "用:yòng"),
         correctAnswer = "喝汤,用,勺子,更,方便",
         audioToSpeak = "喝汤用勺子更方便。"
     )
@@ -255,7 +255,7 @@ val bab34Stage4Part2Exercises = listOf(
         targetPinyin = "Wǒbǎgāng xǐhǎode pánzi héwǎn fàngjìn chúguìlǐ",
         targetTranslation = "Saya menaruh piring dan mangkuk yang baru dicuci ke lemari dapur.",
         sentenceWithBlank = "Saya menaruh piring dan mangkuk yang baru dicuci ke lemari dapur. (arti 勺子 = ________)",
-        options = listOf("sendok", "kue tart", "kenyang", "haus"),
+        options = listOf("kenyang", "haus", "kue tart", "sendok"),
         correctAnswer = "sendok",
         audioToSpeak = "我把刚洗好的盘子和碗放进橱柜里。"
     ),
@@ -266,7 +266,7 @@ val bab34Stage4Part2Exercises = listOf(
         targetTranslation = "Saya menaruh piring dan mangkuk yang baru dicuci ke lemari dapur.",
         targetHanzi = "我把刚 洗好的 盘子 和碗 放进 橱柜里",
         targetPinyin = "Wǒbǎgāng xǐhǎode pánzi héwǎn fàngjìn chúguìlǐ",
-        wordChips = listOf("我把刚:Wǒbǎgāng", "洗好的:xǐhǎode", "盘子:pánzi", "和碗:héwǎn", "放进:fàngjìn", "橱柜里:chúguìlǐ"),
+        wordChips = listOf("我把刚:Wǒbǎgāng", "和碗:héwǎn", "洗好的:xǐhǎode", "放进:fàngjìn", "橱柜里:chúguìlǐ", "盘子:pánzi"),
         correctAnswer = "我把刚,洗好的,盘子,和碗,放进,橱柜里",
         illustrationRes = 0,
         audioToSpeak = "我把刚洗好的盘子和碗放进橱柜里。"
@@ -278,7 +278,7 @@ val bab34Stage4Part2Exercises = listOf(
         targetTranslation = "Pelayan, tolong ambilkan satu sendok bersih lagi.",
         targetHanzi = "服务员 请帮忙 多拿 一把 干净的 勺子",
         targetPinyin = "Fúwùyuán qǐngbāngmáng duōná yìbǎ gānjìngde sháozi",
-        wordChips = listOf("服务员:Fúwùyuán", "请帮忙:qǐngbāngmáng", "多拿:duōná", "一把:yìbǎ", "干净的:gānjìngde", "勺子:sháozi"),
+        wordChips = listOf("勺子:sháozi", "干净的:gānjìngde", "多拿:duōná", "请帮忙:qǐngbāngmáng", "一把:yìbǎ", "服务员:Fúwùyuán"),
         correctAnswer = "服务员,请帮忙,多拿,一把,干净的,勺子",
         audioToSpeak = "服务员请帮忙多拿一把干净的勺子。"
     )

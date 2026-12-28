@@ -255,7 +255,7 @@ val bab130Stage2Part2Exercises = listOf(
         targetTranslation = "Banyak orang berlari di lintasan pada pagi hari.",
         targetHanzi = "很多人 早晨 在 跑道 上 跑步。",
         targetPinyin = "Hěnduōrén zǎochén zài pǎodào shàng pǎobù.",
-        wordChips = listOf("很多人:Hěnduōrén", "早晨:zǎochén", "在:zài", "跑道:pǎodào", "上:shàng", "跑步。:pǎobù."),
+        wordChips = listOf("很多人:Hěnduōrén", "跑道:pǎodào", "跑步。:pǎobù.", "上:shàng", "早晨:zǎochén", "在:zài"),
         correctAnswer = "很多人,早晨,在,跑道,上,跑步。",
         illustrationRes = 0,
         audioToSpeak = "很多人早晨在跑道上跑步。"
@@ -268,7 +268,7 @@ val bab130Stage2Part2Exercises = listOf(
         targetTranslation = "Bernapas dalam-dalam bisa membuatmu merasa rileks.",
         targetHanzi = "深 呼吸 可以 让你 放松 下来。",
         targetPinyin = "Shēn hūxī kěyǐ ràngnǐ fàngsōng xiàlái.",
-        wordChips = listOf("深:Shēn", "呼吸:hūxī", "可以:kěyǐ", "让你:ràngnǐ", "放松:fàngsōng", "下来。:xiàlái."),
+        wordChips = listOf("放松:fàngsōng", "可以:kěyǐ", "让你:ràngnǐ", "深:Shēn", "呼吸:hūxī", "下来。:xiàlái."),
         correctAnswer = "深,呼吸,可以,让你,放松,下来。",
         audioToSpeak = "深呼吸可以让你放松下来。"
     )

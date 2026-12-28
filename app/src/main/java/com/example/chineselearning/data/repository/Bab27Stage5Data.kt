@@ -117,7 +117,7 @@ val bab27Stage5Part1Exercises = listOf(
         targetPinyin = "Zhù dàjiā zhōumò kuàilè",
         targetTranslation = "Selamat berakhir pekan semuanya.",
         sentenceWithBlank = "Selamat berakhir pekan semuanya. (arti 快乐 = ________)",
-        options = listOf("bahagia", "hobi", "melukis", "bunga"),
+        options = listOf("bunga", "melukis", "bahagia", "hobi"),
         correctAnswer = "bahagia",
         audioToSpeak = "祝大家周末快乐。"
     ),
@@ -128,7 +128,7 @@ val bab27Stage5Part1Exercises = listOf(
         targetTranslation = "Selamat berakhir pekan semuanya.",
         targetHanzi = "祝 大家 周末 快乐",
         targetPinyin = "Zhù dàjiā zhōumò kuàilè",
-        wordChips = listOf("祝:Zhù", "大家:dàjiā", "周末:zhōumò", "快乐:kuàilè"),
+        wordChips = listOf("大家:dàjiā", "周末:zhōumò", "祝:Zhù", "快乐:kuàilè"),
         correctAnswer = "祝,大家,周末,快乐",
         illustrationRes = 0,
         audioToSpeak = "祝大家周末快乐。"
@@ -140,7 +140,7 @@ val bab27Stage5Part1Exercises = listOf(
         targetTranslation = "Saya setiap hari membaca Mandarin sepuluh menit.",
         targetHanzi = "我每 天读 十 分钟 中文",
         targetPinyin = "Wǒměi tiāndú shí fēnzhōng Zhōngwén",
-        wordChips = listOf("我每:Wǒměi", "天读:tiāndú", "十:shí", "分钟:fēnzhōng", "中文:Zhōngwén"),
+        wordChips = listOf("分钟:fēnzhōng", "中文:Zhōngwén", "我每:Wǒměi", "天读:tiāndú", "十:shí"),
         correctAnswer = "我每,天读,十,分钟,中文",
         audioToSpeak = "我每天读十分钟中文。"
     )
@@ -255,7 +255,7 @@ val bab27Stage5Part2Exercises = listOf(
         targetPinyin = "Héjiārén zàiyìqǐ deshíguāng zǒngshì jiǎndānyòu kuàilè",
         targetTranslation = "Waktu bersama keluarga selalu sederhana dan membahagiakan.",
         sentenceWithBlank = "Waktu bersama keluarga selalu sederhana dan membahagiakan. (arti 快乐 = ________)",
-        options = listOf("bahagia", "hobi", "melukis", "bunga"),
+        options = listOf("hobi", "bahagia", "bunga", "melukis"),
         correctAnswer = "bahagia",
         audioToSpeak = "和家人在一起的时光总是简单又快乐。"
     ),
@@ -266,7 +266,7 @@ val bab27Stage5Part2Exercises = listOf(
         targetTranslation = "Waktu bersama keluarga selalu sederhana dan membahagiakan.",
         targetHanzi = "和家人 在一起 的时光 总是 简单又 快乐",
         targetPinyin = "Héjiārén zàiyìqǐ deshíguāng zǒngshì jiǎndānyòu kuàilè",
-        wordChips = listOf("和家人:Héjiārén", "在一起:zàiyìqǐ", "的时光:deshíguāng", "总是:zǒngshì", "简单又:jiǎndānyòu", "快乐:kuàilè"),
+        wordChips = listOf("和家人:Héjiārén", "在一起:zàiyìqǐ", "总是:zǒngshì", "简单又:jiǎndānyòu", "的时光:deshíguāng", "快乐:kuàilè"),
         correctAnswer = "和家人,在一起,的时光,总是,简单又,快乐",
         illustrationRes = 0,
         audioToSpeak = "和家人在一起的时光总是简单又快乐。"
@@ -278,7 +278,7 @@ val bab27Stage5Part2Exercises = listOf(
         targetTranslation = "Setiap hari Minggu saya pergi ke perpustakaan meminjam buku baru.",
         targetHanzi = "每个 星期天 我都 会去 图书馆 借新书",
         targetPinyin = "Měigè xīngqītiān wǒdōu huìqù túshūguǎn jièxīnshū",
-        wordChips = listOf("每个:Měigè", "星期天:xīngqītiān", "我都:wǒdōu", "会去:huìqù", "图书馆:túshūguǎn", "借新书:jièxīnshū"),
+        wordChips = listOf("星期天:xīngqītiān", "会去:huìqù", "我都:wǒdōu", "每个:Měigè", "借新书:jièxīnshū", "图书馆:túshūguǎn"),
         correctAnswer = "每个,星期天,我都,会去,图书馆,借新书",
         audioToSpeak = "每个星期天我都会去图书馆借新书。"
     )

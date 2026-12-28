@@ -117,7 +117,7 @@ val bab11Stage3Part1Exercises = listOf(
         targetPinyin = "Wǒ měitiān xuéxí Zhōngwén",
         targetTranslation = "Saya setiap hari belajar bahasa Mandarin.",
         sentenceWithBlank = "Saya setiap hari belajar bahasa Mandarin. (arti 学习 = ________)",
-        options = listOf("belajar", "sekolah", "sekolah dasar (SD)", "sekolah menengah"),
+        options = listOf("sekolah menengah", "sekolah dasar (SD)", "belajar", "sekolah"),
         correctAnswer = "belajar",
         audioToSpeak = "我每天学习中文。"
     ),
@@ -140,7 +140,7 @@ val bab11Stage3Part1Exercises = listOf(
         targetTranslation = "Pagi ini ada dua jam pelajaran.",
         targetHanzi = "上午 有 两 节 课",
         targetPinyin = "Shàngwǔ yǒu liǎng jié kè",
-        wordChips = listOf("上午:Shàngwǔ", "有:yǒu", "两:liǎng", "节:jié", "课:kè"),
+        wordChips = listOf("有:yǒu", "上午:Shàngwǔ", "两:liǎng", "课:kè", "节:jié"),
         correctAnswer = "上午,有,两,节,课",
         audioToSpeak = "上午有两节课。"
     )
@@ -255,7 +255,7 @@ val bab11Stage3Part2Exercises = listOf(
         targetPinyin = "Dàjiā yìqǐ xuéxí jìnbù huìgèng kuài",
         targetTranslation = "Belajar bersama-sama kemajuannya akan lebih cepat.",
         sentenceWithBlank = "Belajar bersama-sama kemajuannya akan lebih cepat. (arti 学习 = ________)",
-        options = listOf("belajar", "sekolah", "sekolah dasar (SD)", "sekolah menengah"),
+        options = listOf("sekolah dasar (SD)", "sekolah", "sekolah menengah", "belajar"),
         correctAnswer = "belajar",
         audioToSpeak = "大家一起学习进步会更快。"
     ),
@@ -266,7 +266,7 @@ val bab11Stage3Part2Exercises = listOf(
         targetTranslation = "Belajar bersama-sama kemajuannya akan lebih cepat.",
         targetHanzi = "大家 一起 学习 进步 会更 快",
         targetPinyin = "Dàjiā yìqǐ xuéxí jìnbù huìgèng kuài",
-        wordChips = listOf("大家:Dàjiā", "一起:yìqǐ", "学习:xuéxí", "进步:jìnbù", "会更:huìgèng", "快:kuài"),
+        wordChips = listOf("一起:yìqǐ", "大家:Dàjiā", "学习:xuéxí", "会更:huìgèng", "快:kuài", "进步:jìnbù"),
         correctAnswer = "大家,一起,学习,进步,会更,快",
         illustrationRes = 0,
         audioToSpeak = "大家一起学习进步会更快。"
@@ -278,7 +278,7 @@ val bab11Stage3Part2Exercises = listOf(
         targetTranslation = "Kelas bahasa Mandarin ini sangat menarik.",
         targetHanzi = "这 节 汉语 课 非常 有意思",
         targetPinyin = "Zhè jié Hànyǔ kè fēicháng yǒuyìsi",
-        wordChips = listOf("这:Zhè", "节:jié", "汉语:Hànyǔ", "课:kè", "非常:fēicháng", "有意思:yǒuyìsi"),
+        wordChips = listOf("课:kè", "有意思:yǒuyìsi", "节:jié", "非常:fēicháng", "这:Zhè", "汉语:Hànyǔ"),
         correctAnswer = "这,节,汉语,课,非常,有意思",
         audioToSpeak = "这节汉语课非常有意思。"
     )
